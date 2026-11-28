@@ -1,0 +1,341 @@
+<title>Plan 10 minutos de Javier</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Layout: hoja de entrenamiento — cabecera con objetivos, calendario de 4 semanas (A = empuje, B = tirón), sesión del día seleccionado y fichas ilustradas de cada ejercicio */
+:root{
+  --bg:#F2F4F6; --surface:#FFFFFF; --ink:#1B2430; --muted:#5D6877; --line:#D6DCE3;
+  --a:#D9512C; --a-soft:#FBE7E0; --b:#2563C9; --b-soft:#E1EBFA; --rest:#8A94A3; --ok:#1E8A55;
+  --display:"Barlow Condensed","Arial Narrow",Arial,sans-serif;
+  --body:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#12171E; --surface:#1B222C; --ink:#E7ECF2; --muted:#9AA6B5; --line:#2E3845;
+  --a:#F07A55; --a-soft:#3A241D; --b:#6C9EF0; --b-soft:#1C2A40; --rest:#7C8798; --ok:#4CC38A; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#12171E; --surface:#1B222C; --ink:#E7ECF2; --muted:#9AA6B5; --line:#2E3845;
+  --a:#F07A55; --a-soft:#3A241D; --b:#6C9EF0; --b-soft:#1C2A40; --rest:#7C8798; --ok:#4CC38A; color-scheme:dark}
+
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.55}
+.wrap{max-width:1040px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:28px 64px;display:grid;gap:36px}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0;line-height:1.05}
+h1{font-size:clamp(2.2rem,6vw,3.4rem);font-weight:800;letter-spacing:.01em;text-transform:uppercase}
+h2{font-size:1.75rem;font-weight:700;text-transform:uppercase;letter-spacing:.02em}
+h3{font-size:1.35rem;font-weight:700}
+p{margin:0}
+.eyebrow{font-size:.75rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.lead{color:var(--muted);max-width:62ch;margin-top:8px}
+header{display:grid;gap:18px}
+.targets{display:flex;flex-wrap:wrap;gap:10px}
+.target{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:10px 14px;min-width:0}
+.target b{display:block;font-family:var(--display);font-size:1.6rem;line-height:1;font-variant-numeric:tabular-nums}
+.target span{font-size:.8rem;color:var(--muted)}
+.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:.85rem;color:var(--muted)}
+.dot{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+
+/* Calendario */
+.cal-scroll{overflow-x:auto}
+.cal{display:grid;grid-template-columns:76px repeat(7,minmax(74px,1fr));gap:6px;min-width:620px}
+.cal .hd{font-size:.72rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);text-align:center;padding-bottom:2px}
+.wk{font-family:var(--display);font-weight:700;font-size:1rem;line-height:1.1;display:flex;flex-direction:column;justify-content:center}
+.wk small{font-family:var(--body);font-weight:500;font-size:.7rem;color:var(--muted)}
+.day{all:unset;box-sizing:border-box;cursor:pointer;border-radius:9px;padding:8px 8px 9px;min-height:74px;display:flex;flex-direction:column;gap:2px;border:2px solid transparent;position:relative}
+.day:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.day .date{font-size:.75rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.day .ses{font-family:var(--display);font-weight:800;font-size:1.5rem;line-height:1}
+.day .what{font-size:.7rem;line-height:1.25}
+.day.A{background:var(--a-soft)} .day.A .ses{color:var(--a)}
+.day.B{background:var(--b-soft)} .day.B .ses{color:var(--b)}
+.day.R{background:var(--surface);border-color:var(--line)} .day.R .ses{color:var(--rest);font-size:1.1rem}
+.day.sel{border-color:var(--ink)}
+.day .tick{position:absolute;top:6px;right:7px;width:18px;height:18px;border-radius:50%;background:var(--ok);color:#fff;font-size:12px;display:grid;place-items:center}
+.day:not(.done) .tick{display:none}
+.zero{background:var(--surface);border:1px dashed var(--muted);border-radius:10px;padding:12px 14px;font-size:.9rem}
+
+/* Sesión */
+.session{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px;display:grid;gap:14px}
+.session-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:12px}
+.badge{display:inline-block;font-family:var(--display);font-weight:800;font-size:1rem;padding:2px 10px;border-radius:6px;color:#fff;margin-right:8px;vertical-align:3px}
+.bA{background:var(--a)} .bB{background:var(--b)} .bR{background:var(--rest)}
+.donebtn{font:600 .9rem var(--body);border:2px solid var(--ok);color:var(--ok);background:transparent;border-radius:8px;padding:8px 14px;cursor:pointer}
+.donebtn[aria-pressed="true"]{background:var(--ok);color:#fff}
+.donebtn:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.steps li{display:grid;grid-template-columns:58px 1fr;gap:12px;align-items:baseline;padding:10px 0;border-top:1px solid var(--line)}
+.steps .t{font-family:var(--display);font-weight:700;font-size:1.05rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.steps a{color:inherit;font-weight:600;text-decoration-color:var(--line);text-underline-offset:3px}
+.steps .d{display:block;color:var(--muted);font-size:.88rem}
+.note{font-size:.88rem;color:var(--muted)}
+
+/* Progresión */
+table{border-collapse:collapse;width:100%;font-size:.9rem}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:600}
+td:first-child{font-family:var(--display);font-weight:700;font-size:1.05rem;white-space:nowrap}
+.tbl{overflow-x:auto}
+
+/* Fichas */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px;display:grid;gap:12px;align-content:start;scroll-margin-top:16px;min-width:0}
+.card .tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{font-size:.72rem;font-weight:600;padding:2px 8px;border-radius:999px;background:var(--bg);color:var(--muted)}
+.tag.A{background:var(--a-soft);color:var(--a)} .tag.B{background:var(--b-soft);color:var(--b)}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:8px}
+figure{margin:0;background:var(--bg);border-radius:10px;padding:6px 6px 4px}
+figure svg{display:block;width:100%;height:auto;max-width:100%}
+figcaption{font-size:.72rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);text-align:center;padding-bottom:2px}
+.card ol{margin:0;padding-left:1.2em;display:grid;gap:4px;font-size:.9rem}
+.card .err{font-size:.85rem;color:var(--muted)}
+.card .err b{color:var(--ink)}
+.limb{fill:none;stroke:var(--ink);stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
+.head{fill:var(--ink)}
+.floor{stroke:var(--line);stroke-width:3}
+.prop{fill:none;stroke:var(--muted);stroke-width:4;stroke-linecap:round}
+.propfill{fill:var(--line);stroke:var(--muted);stroke-width:2}
+.towel{fill:none;stroke:var(--b);stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+.arrow{fill:none;stroke:var(--a);stroke-width:2.5;stroke-linecap:round;marker-end:url(#ah)}
+.arrowhead{fill:var(--a)}
+.lbl{fill:var(--muted);font:600 11px var(--body)}
+footer{font-size:.85rem;color:var(--muted);display:grid;gap:6px;max-width:70ch}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path class="arrowhead" d="M0,0 L10,5 L0,10 z"/></marker></defs>
+</svg>
+
+<div class="wrap">
+  <header>
+    <div>
+      <p class="eyebrow">Javier · 20 años · 1,67 m · 60 kg · casa, sin material</p>
+      <h1>Plan 10 minutos</h1>
+      <p class="lead">4 semanas, del 30 de noviembre al 27 de diciembre. Prioridad: hombros, pecho, brazos y antebrazos. Toca un día del calendario para ver la sesión.</p>
+    </div>
+    <div class="targets">
+      <div class="target"><b>~3000</b><span>kcal todos los días</span></div>
+      <div class="target"><b>110–120 g</b><span>proteína al día</span></div>
+      <div class="target"><b>+0,6–0,9 kg</b><span>al mes (media semanal)</span></div>
+      <div class="target"><b>10 min</b><span>lun–sáb, antes de la ducha</span></div>
+    </div>
+    <div class="legend">
+      <span><i class="dot" style="background:var(--a)"></i>A · Empuje: pecho, hombro, tríceps</span>
+      <span><i class="dot" style="background:var(--b)"></i>B · Tirón: bíceps, antebrazo, espalda + pecho</span>
+      <span><i class="dot" style="background:var(--rest)"></i>Descanso</span>
+    </div>
+  </header>
+
+  <section style="display:grid;gap:14px" aria-labelledby="h-cal">
+    <h2 id="h-cal">Calendario</h2>
+    <p class="zero"><b>Domingo 29 nov · Día 0.</b> Pésate en ayunas, mide el contorno del brazo (contraído) y del pecho, haz una foto con la misma luz que la de hoy y apunta cuántas flexiones haces seguidas como máximo. Lo repites el domingo 27 de diciembre.</p>
+    <div class="cal-scroll"><div class="cal" id="cal"></div></div>
+    <p class="note">Si un día no puedes entrenar, no pasa nada: al día siguiente sigue con la sesión que toque en el calendario. En Nochebuena y Navidad, si no entrenas, no pierdes nada.</p>
+  </section>
+
+  <section class="session" id="session" aria-live="polite"></section>
+
+  <section style="display:grid;gap:12px" aria-labelledby="h-prog">
+    <h2 id="h-prog">Cómo sube la dificultad</h2>
+    <p class="note"><b>RIR</b> = repeticiones que te quedan en reserva. RIR 1 significa que paras cuando solo podrías hacer 1 más con buena técnica.</p>
+    <div class="tbl"><table>
+      <thead><tr><th>Semana</th><th>Rondas</th><th>Esfuerzo</th><th>Objetivo</th></tr></thead>
+      <tbody>
+        <tr><td>1 · 30 nov</td><td>2</td><td>RIR 2</td><td>Aprender la técnica de cada ejercicio. Debe sobrarte tiempo.</td></tr>
+        <tr><td>2 · 7 dic</td><td>3</td><td>RIR 1–2</td><td>Ya en 10 minutos. Apunta las repeticiones de cada serie.</td></tr>
+        <tr><td>3 · 14 dic</td><td>3</td><td>RIR 0–1</td><td>Intenta hacer 1 repetición más que la semana anterior en cada ejercicio.</td></tr>
+        <tr><td>4 · 21 dic</td><td>3</td><td>RIR 0–1</td><td>Igual que la 3. El domingo 27, mediciones y test de flexiones.</td></tr>
+      </tbody>
+    </table></div>
+    <p class="note"><b>Regla para subir de nivel:</b> cuando en un ejercicio pases de 20 repeticiones en la primera serie, cámbialo por su versión más difícil (te lo indica cada ficha). Si con la versión normal no llegas a 6, usa la más fácil.</p>
+  </section>
+
+  <section style="display:grid;gap:16px" aria-labelledby="h-ej">
+    <h2 id="h-ej">Ejercicios</h2>
+    <div class="cards" id="cards"></div>
+  </section>
+
+  <footer>
+    <p><b>Comida:</b> si en 2 semanas tu peso medio no sube, añade unas 200 kcal al día. Una forma fácil es este batido: 400 ml de leche entera, 1 plátano, 50 g de avena y 1 cucharada de crema de cacahuete, unas 600 kcal y 25 g de proteína.</p>
+    <p><b>Para:</b> si notas dolor en una articulación (no la quemazón del músculo), cambia a la versión más fácil o salta ese ejercicio y coméntalo.</p>
+    <p>Los dibujos son esquemas de la postura, no fotos. Plan del agente entrenador del repositorio (<code>deporte/</code>).</p>
+  </footer>
+</div>
+
+<script>
+(function(){
+// ---------- Dibujos ----------
+const P = pts => pts.map(p=>p.join(',')).join(' ');
+function svg(inner, label){
+  return `<svg viewBox="0 0 200 125" role="img" aria-label="${label}"><line class="floor" x1="0" y1="116" x2="200" y2="116"/>${inner}</svg>`;
+}
+function fig(o){
+  let s = o.props||'';
+  (o.chains||[]).forEach(c=>{ s += `<polyline class="limb" points="${P(c)}"/>`; });
+  if(o.head) s += `<circle class="head" cx="${o.head[0]}" cy="${o.head[1]}" r="7"/>`;
+  s += o.extra||'';
+  return svg(s, o.label||'');
+}
+const arrow = (x1,y1,x2,y2) => `<line class="arrow" x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}"/>`;
+const curve = d => `<path class="arrow" d="${d}"/>`;
+const frameSide = `<line class="prop" x1="152" y1="6" x2="152" y2="116"/><line class="prop" x1="160" y1="6" x2="160" y2="116"/><text class="lbl" x="164" y="20">marco</text>`;
+const books = `<rect class="propfill" x="138" y="104" width="28" height="12" rx="1"/><rect class="propfill" x="140" y="94" width="24" height="10" rx="1"/><text class="lbl" x="168" y="110">libros</text>`;
+
+const pushStart = {chains:[[[30,113],[60,103],[90,92],[150,72]],[[150,72],[151,93],[152,113]]],head:[164,66]};
+const pushEnd   = {chains:[[[30,113],[60,109],[90,104],[148,98]],[[148,98],[131,99],[152,113]]],head:[162,94]};
+
+const ILL = {
+  calentamiento:[fig({label:'Círculos de brazos',chains:[[[100,34],[100,75]],[[100,75],[91,94],[89,113]],[[100,75],[109,94],[111,113]],[[86,38],[114,38]],[[86,38],[72,26],[62,16]],[[114,38],[128,26],[138,16]]],head:[100,23],extra:curve('M50,22 A13,13 0 1,1 66,30')+curve('M150,22 A13,13 0 1,0 134,30')})],
+  flexiones:[
+    fig({...pushStart,label:'Flexión arriba',extra:arrow(176,60,176,86)}),
+    fig({...pushEnd,label:'Flexión abajo'})],
+  pike:[
+    fig({label:'Pike arriba',chains:[[[40,113],[68,82],[95,50],[135,82]],[[135,82],[143,98],[150,113]]],head:[139,94],extra:arrow(170,80,170,104)}),
+    fig({label:'Pike abajo',chains:[[[40,113],[69,84],[98,55],[138,96]],[[138,96],[128,105],[152,113]]],head:[147,104],extra:`<text class="lbl" x="20" y="40">cadera arriba</text>`})],
+  diamante:[
+    fig({...pushStart,label:'Flexión diamante arriba',extra:`<polygon points="178,92 186,100 178,108 170,100" class="towel" style="stroke:var(--a)"/><text class="lbl" x="160" y="88">manos</text>`}),
+    fig({...pushEnd,label:'Flexión diamante abajo'})],
+  abduccion:[fig({label:'Abducción isométrica en el marco',props:`<line class="prop" x1="56" y1="6" x2="56" y2="116"/><line class="prop" x1="144" y1="6" x2="144" y2="116"/><line class="prop" x1="56" y1="6" x2="144" y2="6"/>`,chains:[[[100,34],[100,75]],[[100,75],[91,94],[89,113]],[[100,75],[109,94],[111,113]],[[86,38],[114,38]],[[86,38],[72,50],[60,60]],[[114,38],[128,50],[140,60]]],head:[100,23],extra:arrow(50,60,32,60)+arrow(150,60,168,60)})],
+  remo:[
+    fig({label:'Remo en el marco, brazo estirado',props:frameSide,chains:[[[138,113],[132,99],[124,85],[100,55]],[[100,55],[125,52],[150,50]]],head:[93,44],extra:`<text class="lbl" x="20" y="100">cuerpo recto</text>`}),
+    fig({label:'Remo en el marco, tirando',props:frameSide,chains:[[[138,113],[135,99],[130,84],[122,52]],[[122,52],[106,64],[150,50]]],head:[119,40],extra:arrow(80,70,108,70)})],
+  curl:[fig({label:'Curl isométrico con toalla',props:`<polyline class="towel" points="126,62 112,113 96,113"/>`,chains:[[[100,74],[100,40]],[[100,74],[99,94],[98,113]],[[100,74],[107,94],[110,113]],[[100,42],[100,62],[124,62]]],head:[100,28],extra:arrow(140,74,140,46)+`<text class="lbl" x="122" y="104">pisa la toalla</text>`})],
+  escurrir:[fig({label:'Escurrir la toalla',props:`<polyline class="towel" points="70,66 78,61 86,71 94,61 102,71 110,61 118,71 126,61 132,66"/>`,chains:[[[100,34],[100,75]],[[100,75],[91,94],[89,113]],[[100,75],[109,94],[111,113]],[[86,38],[114,38]],[[86,38],[78,54],[86,66]],[[114,38],[122,54],[114,66]]],head:[100,23],extra:curve('M74,84 A10,10 0 1,1 82,86')+curve('M126,84 A10,10 0 1,0 118,86')})],
+  deficit:[
+    fig({label:'Flexión con déficit arriba',props:books,chains:[[[30,113],[60,98],[90,82],[150,60]],[[150,60],[151,77],[152,94]]],head:[164,54]}),
+    fig({label:'Flexión con déficit abajo',props:books,chains:[[[30,113],[60,108],[90,103],[146,100]],[[146,100],[128,89],[152,94]]],head:[160,88]})]
+};
+
+// ---------- Ejercicios ----------
+const EX = {
+  calentamiento:{n:'Calentamiento',s:'A',m:['Hombros','Todo el cuerpo'],caps:['Círculos'],
+    steps:['10 círculos de brazos hacia delante y 10 hacia atrás, cada vez más grandes.','10 flexiones fáciles con las manos en la cama o en el borde del sofá.'],
+    err:'Solo es para entrar en calor: no te canses aquí.'},
+  flexiones:{n:'Flexiones',s:'A',m:['Pecho','Tríceps','Hombro anterior'],caps:['Inicio','Final'],
+    steps:['Manos algo más abiertas que los hombros, dedos hacia delante.','Cuerpo en bloque: aprieta el culo y el abdomen.','Baja en 2 segundos hasta que el pecho casi toque el suelo, con los codos a unos 45° del cuerpo (no en cruz).','Sube empujando fuerte.'],
+    err:'<b>Errores:</b> cadera caída, cabeza adelantada, bajar solo a medias.',
+    easy:'Manos en la cama o el sofá (flexión inclinada).',hard:'Pies elevados en la cama → flexión con déficit → flexión arquero.'},
+  pike:{n:'Flexión pike (para hombro)',s:'A',m:['Hombros','Tríceps'],caps:['Inicio','Final'],
+    steps:['Postura de V invertida: manos y pies en el suelo, cadera lo más alta posible.','Dobla los codos y baja la cabeza hacia el suelo, por delante de las manos.','Empuja hasta estirar los brazos. Cuanto más cerca estén los pies de las manos, más trabaja el hombro.'],
+    err:'<b>Errores:</b> bajar la cadera (se convierte en una flexión normal) y abrir mucho los codos.',
+    easy:'Con las rodillas apoyadas o menos recorrido.',hard:'Pies sobre la cama → pino apoyado en la pared.'},
+  diamante:{n:'Flexiones diamante',s:'A',m:['Tríceps','Pecho'],caps:['Inicio','Final'],
+    steps:['Junta las manos bajo el pecho formando un rombo con pulgares e índices.','Baja con los codos pegados al cuerpo hasta tocar las manos con el pecho.','1 serie al fallo (hasta que no puedas hacer otra bien).'],
+    err:'<b>Errores:</b> abrir los codos hacia los lados.',
+    easy:'Con las rodillas en el suelo o manos en la cama.',hard:'Más lento al bajar (3 s) y pausa de 1 s abajo.'},
+  abduccion:{n:'Abducción isométrica en el marco',s:'A',m:['Hombro lateral (anchura)'],caps:['Posición'],
+    steps:['Colócate dentro del marco de una puerta con los brazos algo separados del cuerpo y los codos casi rectos.','Apoya el dorso de las muñecas en el marco y empuja hacia fuera con toda la fuerza, como si quisieras abrirlo.','Aguanta 20–30 s apretando al máximo. Descansa 15 s y repite.'],
+    err:'<b>Errores:</b> subir los hombros hacia las orejas. Respira, no aguantes el aire.',
+    easy:'Empujar al 70 %.',hard:'Hazlo a varias alturas (brazos a 30°, 60° y 80°), 15 s cada una.'},
+  remo:{n:'Remo en el marco de la puerta',s:'B',m:['Bíceps','Espalda','Antebrazo'],caps:['Inicio','Final'],
+    steps:['Comprueba que el marco es sólido. Agarra el canto con una mano a la altura del pecho (no uses la puerta ni el pomo).','Pies cerca de la base del marco; inclínate hacia atrás con el brazo estirado y el cuerpo recto.','Tira llevando el codo atrás y pegado al cuerpo hasta acercar el pecho al marco. Baja en 2–3 s.','8–15 por brazo. La otra mano puede sujetar también el marco por seguridad.'],
+    err:'<b>Errores:</b> doblar la cadera en vez de tirar con el brazo y soltarse de golpe al bajar.',
+    easy:'Pies más lejos del marco (menos inclinación).',hard:'Pies más cerca de la base (más inclinado) y pausa de 1 s arriba.'},
+  curl:{n:'Curl isométrico con toalla',s:'B',m:['Bíceps','Antebrazo'],caps:['Posición'],
+    steps:['De pie, pisa el centro de la toalla y agarra los extremos con las dos manos, palmas hacia arriba.','Codos pegados al cuerpo y doblados a 90°.','Tira hacia arriba con toda la fuerza durante 20–30 s, sin mover el cuerpo.'],
+    err:'<b>Errores:</b> echar el cuerpo hacia atrás o subir los hombros.',
+    easy:'Empujar al 70 %.',hard:'Hazlo con un brazo cada vez, o a dos ángulos (codo a 60° y a 120°).'},
+  escurrir:{n:'Escurrir la toalla',s:'B',m:['Antebrazo','Agarre'],caps:['Movimiento'],
+    steps:['Enrolla una toalla seca a lo largo.','Agárrala con las dos manos y escúrrela con fuerza 20 s en un sentido.','Cambia de sentido otros 20 s.'],
+    err:'<b>Consejo:</b> aprieta hasta notar que quema el antebrazo.',
+    easy:'Toalla más fina.',hard:'Toalla más gruesa o doblada.'},
+  deficit:{n:'Flexiones con déficit',s:'B',m:['Pecho','Hombro anterior','Tríceps'],caps:['Inicio','Final'],
+    steps:['Pon las manos sobre dos montones de libros iguales y estables (o dos sillas firmes).','Baja hasta que el pecho quede por debajo de las manos: notarás estirarse el pecho.','Sube sin rebotar. Al fallo en cada serie.'],
+    err:'<b>Errores:</b> libros que se mueven y bajar más de lo que tolera el hombro.',
+    easy:'Flexiones normales.',hard:'Pies elevados en la cama además del déficit.'}
+};
+
+// ---------- Sesiones ----------
+const WEEK = [
+  {rounds:2,rir:'RIR 2'},{rounds:3,rir:'RIR 1–2'},{rounds:3,rir:'RIR 0–1'},{rounds:3,rir:'RIR 0–1'}
+];
+function sessionSteps(type,w){
+  const r = WEEK[w].rounds, rir = WEEK[w].rir;
+  if(type==='A') return [
+    ['0:00','calentamiento','1 minuto.'],
+    ['1:00','flexiones',`${r} rondas seguidas de flexiones (${rir}) + flexiones pike (${rir}). Descanso de 30–40 s entre rondas.`],
+    ['1:00','pike','Va en la misma ronda que las flexiones.'],
+    ['7:00','diamante','1 serie hasta el fallo.'],
+    ['8:00','abduccion','2 × 20–30 s empujando al máximo, 15 s de descanso.']
+  ];
+  if(type==='B') return [
+    ['0:00','remo',`${r} rondas: remo en el marco, 8–15 por brazo (${rir}) + curl con toalla 20–30 s. Descanso de 20–30 s entre rondas.`],
+    ['0:00','curl','Va en la misma ronda que el remo.'],
+    ['6:00','escurrir','2 rondas de 20 s en cada sentido.'],
+    ['6:00','deficit','Entre cada ronda de escurrir: 1 serie de flexiones con déficit hasta el fallo (2 series en total).']
+  ];
+  return [];
+}
+
+// ---------- Calendario ----------
+const start = new Date(2026,10,30); // lunes 30 nov 2026
+const DOW = ['Lun','Mar','Mié','Jue','Vie','Sáb','Dom'];
+const MES = ['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'];
+const TYPES = ['A','B','A','B','A','B','R'];
+const days = [];
+for(let w=0;w<4;w++) for(let d=0;d<7;d++){
+  const dt = new Date(start); dt.setDate(start.getDate()+w*7+d);
+  days.push({w,d,dt,type:TYPES[d],key:dt.toISOString().slice(0,10)});
+}
+let done = {};
+try{ done = JSON.parse(localStorage.getItem('plan10-hecho')||'{}')||{}; }catch(e){ done = {}; }
+function save(){ try{ localStorage.setItem('plan10-hecho',JSON.stringify(done)); }catch(e){} }
+
+const cal = document.getElementById('cal');
+let html = '<div></div>' + DOW.map(d=>`<div class="hd">${d}</div>`).join('');
+for(let w=0;w<4;w++){
+  html += `<div class="wk">Semana ${w+1}<small>${WEEK[w].rounds} rondas · ${WEEK[w].rir}</small></div>`;
+  days.filter(x=>x.w===w).forEach((x,i)=>{
+    const lbl = x.type==='A'?'Empuje':x.type==='B'?'Tirón':(w===3?'Mediciones':'Descanso');
+    const ses = x.type==='R'?'—':x.type;
+    html += `<button class="day ${x.type}" data-i="${w*7+i}" aria-label="${DOW[x.d]} ${x.dt.getDate()} ${MES[x.dt.getMonth()]}: ${lbl}"><span class="tick" aria-hidden="true">✓</span><span class="date">${x.dt.getDate()} ${MES[x.dt.getMonth()]}</span><span class="ses">${ses}</span><span class="what">${lbl}</span></button>`;
+  });
+}
+cal.innerHTML = html;
+
+const sessionEl = document.getElementById('session');
+let sel = 0;
+const today = new Date(); today.setHours(0,0,0,0);
+const ti = days.findIndex(x=>x.dt.getTime()===today.getTime());
+if(ti>=0) sel = ti;
+
+function render(){
+  cal.querySelectorAll('.day').forEach(b=>{
+    const x = days[+b.dataset.i];
+    b.classList.toggle('sel', +b.dataset.i===sel);
+    b.classList.toggle('done', !!done[x.key]);
+  });
+  const x = days[sel];
+  const fecha = `${['Lunes','Martes','Miércoles','Jueves','Viernes','Sábado','Domingo'][x.d]} ${x.dt.getDate()} de ${['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'][x.dt.getMonth()]}`;
+  let body;
+  if(x.type==='R'){
+    body = x.w===3
+      ? `<p>Descanso. Hoy toca repetir lo del día 0: peso en ayunas, contorno de brazo y pecho, foto y máximo de flexiones seguidas. Compáralo con el 29 de noviembre y mándamelo para ajustar el plan.</p>`
+      : `<p>Descanso. Come como siempre (las ~3000 kcal también hoy) y duerme 7–9 horas. El músculo crece mientras descansas.</p>`;
+  } else {
+    const steps = sessionSteps(x.type,x.w);
+    body = `<ul class="steps">${steps.map(s=>`<li><span class="t">${s[0]}</span><span><a href="#ex-${s[1]}">${EX[s[1]].n}</a><span class="d">${s[2]}</span></span></li>`).join('')}</ul>
+      <p class="note">Apunta las repeticiones de cada serie en el móvil. La semana siguiente intenta hacer al menos 1 más.</p>`;
+  }
+  const badge = x.type==='A'?'<span class="badge bA">A</span>':x.type==='B'?'<span class="badge bB">B</span>':'<span class="badge bR">—</span>';
+  const title = x.type==='A'?'Empuje':x.type==='B'?'Tirón':(x.w===3?'Mediciones':'Descanso');
+  sessionEl.innerHTML = `<div class="session-top"><div><p class="eyebrow">${fecha} · Semana ${x.w+1}</p><h3>${badge}${title}</h3></div>
+    <button class="donebtn" id="donebtn" aria-pressed="${!!done[x.key]}">${done[x.key]?'Hecho ✓':'Marcar como hecho'}</button></div>${body}`;
+  document.getElementById('donebtn').onclick = ()=>{ if(done[x.key]) delete done[x.key]; else done[x.key]=1; save(); render(); };
+}
+cal.addEventListener('click',e=>{ const b=e.target.closest('.day'); if(!b) return; sel=+b.dataset.i; render(); });
+render();
+
+// ---------- Fichas ----------
+document.getElementById('cards').innerHTML = Object.entries(EX).map(([k,e])=>{
+  const figs = ILL[k].map((s,i)=>`<figure>${s}<figcaption>${e.caps[i]||''}</figcaption></figure>`).join('');
+  const lvl = e.easy?`<p class="err"><b>Más fácil:</b> ${e.easy}<br><b>Más difícil:</b> ${e.hard}</p>`:'';
+  return `<article class="card" id="ex-${k}">
+    <div class="tags"><span class="tag ${e.s}">Sesión ${e.s}</span>${e.m.map(m=>`<span class="tag">${m}</span>`).join('')}</div>
+    <h3>${e.n}</h3>
+    <div class="figs">${figs}</div>
+    <ol>${e.steps.map(s=>`<li>${s}</li>`).join('')}</ol>
+    <p class="err">${e.err}</p>${lvl}
+  </article>`;
+}).join('');
+})();
+</script>
