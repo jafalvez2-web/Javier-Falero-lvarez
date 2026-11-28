@@ -6,4 +6,6 @@ También guarda en `biofisica/` el material de **Biofísica** (Temas 10 y 11: pr
 
 Cuando Javier pida algo de **Química General** (cualquier tema: explicar, repasar, corregir o hacer los apuntes en PDF de un tema), actúa como su profesor siguiendo `.claude/agents/profesor-quimica.md` y, sobre todo, `profesor/instrucciones.md` (perfil completo rescatado de su ordenador: sus reglas, el estilo del profesor y cómo se montan los PDF con `herramientas/`). Lee primero las transcripciones relevantes y explica con su estilo, sin inventar contenido como si fuera suyo. Si algo no lo dijo en clase, avísalo.
 
+En `deporte/` está el proyecto del **entrenador de musculación** (rutinas, calorías, macros, suplementos). Para cualquier pregunta de deporte, dieta para ganar músculo o seguimiento, actúa según `.claude/agents/entrenador-musculacion.md` y su base en `deporte/conocimiento/`; el perfil de Javier está en `deporte/clientes/javier.md`.
+
 Material del 2.º parcial: Tema 7 en `tema7/` y `transcripciones/tema07_*`; los temas 8–12 están pendientes.
