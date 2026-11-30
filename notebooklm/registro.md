@@ -11,3 +11,4 @@ Cada vez que Javier genere un vídeo y cuente qué tal salió, se apunta aquí. 
 
 ## Pendiente de probar
 - 30-nov-2026 · Inmunología T13 · Explicativo · Pizarra · `prompts/inmuno_tema13.md` (opciones A y B). Esperando resultado de Javier.
+- 30-nov-2026 · Lección: NotebookLM no deja subir `.md` → entregar las fuentes en **PDF** (o pegar como «Texto copiado»).

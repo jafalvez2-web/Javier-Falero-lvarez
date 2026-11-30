@@ -115,7 +115,7 @@ El agente prepara en `notebooklm/fuentes/` un documento por vídeo con esta form
 5. **Errores típicos** que el profesor avisó.
 6. **Guion sugerido** (opcional): partes del vídeo. NotebookLM lo tiene en cuenta como una fuente más.
 
-Formato: **Markdown o .txt** (se sube con «Añadir fuente → Subir archivo» o pegando el texto en «Texto copiado»). Los PDF de apuntes del repo también valen, pero son largos: mejor el documento-fuente corto + el PDF desmarcado como respaldo.
+Formato: **entregar siempre en PDF** (y además .txt). Lección del 30-nov-2026: NotebookLM no le dejó a Javier subir el `.md`. Alternativa: copiar el texto y pegarlo en «Añadir fuente → Texto copiado». Los PDF de apuntes del repo también valen, pero son largos: mejor el documento-fuente corto + el PDF desmarcado como respaldo.
 
 ## 6. Otros productos de Studio (para combinar)
 
