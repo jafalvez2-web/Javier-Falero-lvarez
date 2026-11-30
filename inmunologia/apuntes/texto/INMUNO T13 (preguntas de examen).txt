@@ -1,18 +1,21 @@
 TEMA 13 : PREGUNTAS DE EXAMEN RESUELTAS
 Fuentes revisadas: exámenes oficiales de enero 2019/20 (E19) y febrero 2020/21 (F21), PREGUNTAS DESARROLLO
 
-(DES) y las recopilaciones PREGUNTAS POR TEMAS 1 y 2 (PT1, PT2). En ninguna hay una pregunta dedicada solo a
+(DES) y las recopilaciones PREGUNTAS POR TEMAS 1 y 2 (PT1, PT2). De las preguntas que han caído, solo una se
 
-citocinas y quimiocinas, pero varias preguntas que sí han caído se responden, entera o en parte, con este tema; están
+responde entera con este tema; es el bloque 1. Los exámenes oficiales no traen las preguntas tipo test, así que el
 
-en el bloque 1. Los exámenes oficiales no traen las preguntas tipo test, así que el bloque 2 son preguntas de práctica
-
-que NO han caído.
+bloque 2 son preguntas de práctica que NO han caído.
 
 
-1. PREGUNTAS QUE HAN CAÍDO Y SE RESPONDEN CON ESTE
+1. PREGUNTA QUE HA CAÍDO
 
-TEMA
+Solo se incluyen las preguntas que se pueden responder enteras con este tema. Otras preguntas que han caído usan
+
+parte de este contenido, pero necesitan otros temas (Th1, Th2, vías de la apoptosis, CD40L y las 3 señales de la APC),
+
+así que irán en la hoja del tema que las completa.
+
 
 Las respuestas están redactadas como se escribirían en el examen. En negrita, los términos que el corrector busca.
 
@@ -21,14 +24,10 @@ Las respuestas están redactadas como se escribirían en el examen. En negrita, 
 
 macrófagos?
 
-📝 Ha caído en: PT2 (desarrollo corta); y dentro de "Función de los macrófagos, citocinas
-que segregan y vías de activación" en PT1 y PT2 (3 veces en total). Las recopilaciones la
+📝 Ha caído en: PT2 (desarrollo corta). La versión larga, que añade las funciones y las vías
+de activación del macrófago (PT1, PT2), necesita también el Tema 4.
 
-ponen en el tema de fagocitos (Tema 4).
-
-En los apuntes: 1.4, 6.5, 8.3, 4.7, 4.8, 9.3 y 10.1. Para la parte de "vías de activación" (M1 y M2) usa los apuntes del
-
-Tema 4.
+En los apuntes: 1.4, 6.5, 8.3, 4.7, 4.8, 9.3 y 10.1.
 
 
 Cuando el macrófago reconoce un microorganismo a través de sus receptores de
@@ -49,11 +48,12 @@ exceso puede causar un shock séptico. La IL-1, y en particular la IL-1β, tambi
 
 endotelio y actúa sobre el hipotálamo produciendo fiebre; se sintetiza como un precursor
 
+que necesita el inflamasoma y la caspasa-1 para madurar. La IL-6 actúa sobre todo sobre
 
-1
-que necesita el inflamasoma y la caspasa-1 para madurar. La IL-6 actúa sobre todo sobre
 
-el hígado, donde induce la síntesis de proteínas de fase aguda como la proteína C
+
+ 1
+el hígado, donde induce la síntesis de proteínas de fase aguda como la proteína C
 
 reactiva, y además activa linfocitos y favorece la producción de anticuerpos.
 
@@ -74,241 +74,19 @@ Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
 
 
 
-1.2 Ilustra y describe la activación de células T CD4 en el caso de Th1 y la
-
-acción efectora de sus moléculas
-
-📝 Ha caído en: F21 (corta), DES, PT1, PT2 (4–5 veces). Es de las que más se repiten.
-En los apuntes: 4.8 (IL-12), 5.5 (IFN-γ), 10.2. La activación por TCR y coestimulación está en el Tema 7.
-
-
-
-
-2
-Los linfocitos Th1 se originan a partir de linfocitos T CD4 vírgenes que reconocen su
-
-antígeno en una célula dendrítica junto con la coestimulación (señales 1 y 2). Lo que decide
-
-que se conviertan en Th1 es la tercera señal: ante microbios intracelulares, las células
-
-dendríticas y los macrófagos producen IL-12, y las NK producen IFN-γ.
-
-La IL-12 actúa a través de su receptor IL-12Rβ1/β2 y activa STAT4, mientras que el IFN-γ
-
-activa STAT1, que induce T-bet, el factor de transcripción del linaje Th1. T-bet y STAT4
-
-activan el gen del IFN-γ y aumentan el receptor de la IL-12, creando una
-
-retroalimentación positiva que compromete al linfocito como Th1.
-
-Su principal molécula efectora es el IFN-γ, que activa a los macrófagos por la vía clásica
-
-(M1), de modo que producen más óxido nítrico y especies reactivas de oxígeno y destruyen
-
-los microbios fagocitados; además aumenta el MHC de clase I y II, inhibe la respuesta
-
-Th2, favorece en los B el cambio a IgG opsonizantes y potencia la citotoxicidad de CTL y
-
-NK. Los Th1 también activan al macrófago por contacto mediante CD40L y producen IL-2 y
-
-TNF. En conjunto, dirigen la inmunidad celular frente a patógenos intracelulares.
-
-Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
-
-
-
-
-3
-1.3 Definición de los linfocitos T CD4 Th2, sus moléculas efectoras y
-
-funciones
-
-📝 Ha caído en: E19 (corta), PT1, PT2 (3 veces).
-En los apuntes: 2.3, 5.8, 7.5, 8.2 y 10.2. La definición se completa con el tema de subpoblaciones T.
-
-
-Los linfocitos Th2 son linfocitos T CD4 colaboradores que se diferencian cuando el linfocito
-
-T virgen se activa en presencia de IL-4. Esta citocina activa las quinasas JAK1 y JAK3 y el
-
-factor de transcripción STAT6, que induce GATA-3, el regulador maestro del linaje Th2. El
-
-inicio de la respuesta de tipo 2 se ve favorecido por citocinas epiteliales como la IL-25 y la
-
-IL-33, que activan a las ILC2.
-
-Sus principales moléculas efectoras son la IL-4, la IL-5 y la IL-13. La IL-4 induce en los
-
-linfocitos B el cambio de isotipo a IgE, efecto que se potencia por sinergia con la IL-5 y que
-
-el IFN-γ antagoniza; además, la IL-4 refuerza el propio linaje Th2. La IL-5 activa a los
-
-eosinófilos, y la IL-13 estimula la producción de moco y la activación alternativa de los
-
-macrófagos (M2), que participan en la reparación de los tejidos.
-
-La función principal de los Th2 es la defensa frente a helmintos y otros parásitos
-
-extracelulares grandes, mediante la IgE, los eosinófilos, los mastocitos y el moco. Cuando
-
-esta respuesta se dirige contra antígenos inocuos, los Th2 son responsables de las
-
-reacciones alérgicas.
-
-Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
-
-
-
-
-4
-1.4 Vías de la apoptosis (Fas/FasL)
-
-📝 Ha caído en: PT1, PT2 (2 veces), junto con la vía de perforina y granzimas.
-En los apuntes: 6.6 y 6.4. La vía de perforina y granzimas está en los temas de NK y CTL.
-
-
-La vía extrínseca de la apoptosis se inicia en la superficie celular, cuando un ligando se une
-
-a un receptor de muerte de la superfamilia del TNF. El ejemplo más importante en
-
-inmunología es el par Fas–FasL: el FasL (CD95L) lo expresan los linfocitos T activados y los
-
-linfocitos citotóxicos, y Fas (CD95) se encuentra en la célula diana.
-
-Cuando el FasL, que es un trímero, se une a Fas, provoca su trimerización. Los dominios
-
-de muerte de la cola citoplásmica de Fas reclutan entonces al adaptador FADD, que a su
-
-vez, a través de sus dominios efectores de muerte (DED), recluta a la procaspasa-8. El
-
-conjunto formado por Fas, FADD y procaspasa-8 se denomina DISC (complejo de
-
-señalización inductor de muerte). Dentro de este complejo, las procaspasas-8 se activan
-
-entre sí, y la caspasa-8, que es la caspasa iniciadora, activa a las caspasas efectoras como
-
-la caspasa-3, que ejecutan la apoptosis.
-
-
-
-
-5
-Esta vía tiene dos funciones principales: permite a los linfocitos citotóxicos matar a sus
-
-células diana y, sobre todo, contribuye a la contracción de la respuesta inmunitaria,
-
-eliminando los linfocitos activados cuando ya no son necesarios. Por eso, las mutaciones
-
-en Fas o FasL producen síndromes linfoproliferativos, en los que los linfocitos se
-
-acumulan. El receptor TNFR1 también puede inducir apoptosis por un mecanismo similar,
-
-a través del complejo II formado por FADD y procaspasa-8.
-
-Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
-
-
-
-
-1.5 Papel de CD40L en la activación del linfocito B
-
-📝 Ha caído en: PT2 (1 vez).
-En los apuntes: 2.2 y 6.7.
-
-
-El CD40L (CD154) es un ligando de la superfamilia del TNF que expresan los linfocitos T
-
-CD4 activados, sobre todo los T colaboradores foliculares (Tfh). Actúa por contacto
-
-directo sobre la molécula CD40 del linfocito B que ha reconocido el antígeno y lo presenta
-
-al linfocito T en forma de péptido unido al MHC de clase II.
-
-
-
-
-6
-La señal de CD40 induce en el linfocito B la proliferación, la formación del centro
-
-germinal, el cambio de isotipo y la maduración de la afinidad, de modo que se generan
-
-células plasmáticas productoras de anticuerpos de alta afinidad y linfocitos B de memoria.
-
-Esta señal se completa con las citocinas que aporta el linfocito T, como la IL-4, la IL-5 y la IL-
-
-6. La importancia del CD40L se pone de manifiesto en el síndrome de hiper-IgM ligado al
-
-X, en el que la ausencia de CD40L impide el cambio de isotipo y los pacientes solo
-
-producen IgM. Las respuestas frente a antígenos timo-independientes, en cambio, no
-
-necesitan esta señal.
-
-Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
-
-
-
-
-1.6 Las 3 señales de las APC para la expansión clonal y la diferenciación
-
-del T
-
-📝 Ha caído en: PT1, PT2 (2 veces).
-En los apuntes: 4.5 (IL-2) y 10.2 (polarizar). Las señales 1 y 2 están en el Tema 7.
-
-
-Para que un linfocito T virgen se active, prolifere y se diferencie, la célula presentadora de
-
-antígeno debe proporcionarle tres señales. La primera señal es el reconocimiento por el
-
-TCR del péptido unido al MHC. La segunda señal es la coestimulación, principalmente la
-
-
-
-
- 7
-unión de las moléculas B7 de la presentadora a CD28 del linfocito T. Sin esta segunda
-
-señal, el linfocito no se activa y puede quedar anérgico.
-
-La tercera señal la aportan las citocinas presentes en el ambiente, que deciden en qué
-
-tipo de linfocito efector se diferencia el T CD4. La IL-12 induce la diferenciación hacia Th1 a
-
-través de STAT4; la IL-4, hacia Th2 a través de STAT6; el TGF-β junto con la IL-6 (o la IL-21
-
-o la IL-23), hacia Th17 a través de STAT3, y el TGF-β junto con la IL-2, hacia linfocitos T
-
-reguladores.
-
-La expansión clonal depende sobre todo de la IL-2. Cuando el linfocito T recibe las dos
-
-primeras señales, empieza a producir IL-2 y a expresar CD25, la cadena α de su receptor,
-
-de modo que forma el receptor de alta afinidad (αβγc). La señal de la IL-2, que se
-
-transmite a través de JAK1, JAK3 y STAT5, actúa de forma autocrina e impulsa la
-
-proliferación y la supervivencia del clon.
-
-Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
-
-
-
-
 2. PREGUNTAS DE PRÁCTICA (NO HAN CAÍDO)
 
-
-
-8
-2.1 Preguntas de desarrollo
+2.1 Preguntas de desarrollo
 
 a) Describe la vía JAK–STAT y cómo se regula
 
 Apuntes 4.3 y 5.8.
 
 
-La vía JAK–STAT es la vía de señalización que utilizan los receptores de citocinas de clase I y
+
+
+2
+La vía JAK–STAT es la vía de señalización que utilizan los receptores de citocinas de clase I y
 
 de clase II, que carecen de actividad quinasa propia. Para transmitir la señal dependen de
 
@@ -345,7 +123,7 @@ Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
 
 
 
-9
+3
 b) Propiedades de las citocinas, con un ejemplo de cada una
 
 Apuntes 2.3.
@@ -380,9 +158,7 @@ c) El inflamasoma NLRP3: componentes, señales de activación y
 
 consecuencias
 
-
-10
-Apuntes 8.4 y 8.5.
+Apuntes 8.4 y 8.5.
 
 
 El inflamasoma NLRP3 es un complejo multiproteico citosólico que convierte las señales de
@@ -401,7 +177,11 @@ síntesis de pro-IL-1β y del propio NLRP3. La segunda, o activación, la produc
 
 alteración celular, como la salida de potasio de la célula, la rotura de lisosomas por
 
-cristales o las especies reactivas de oxígeno mitocondriales, y permite que el complejo se
+
+
+
+4
+cristales o las especies reactivas de oxígeno mitocondriales, y permite que el complejo se
 
 ensamble. Esta doble exigencia es una barrera de seguridad que evita liberar IL-1β ante
 
@@ -422,8 +202,7 @@ Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
 
 
 
-11
-d) Quimiocinas: estructura, clasificación, receptores y papel en la
+d) Quimiocinas: estructura, clasificación, receptores y papel en la
 
 extravasación del neutrófilo
 
@@ -438,7 +217,10 @@ cisteínas se clasifican en cuatro familias: CC, en la que están juntas; CXC, s
 
 aminoácido; CX3C, separadas por tres, cuyo único miembro es la fractalcina, y XC, que
 
-tienen una cisteína menos. Sus receptores son receptores acoplados a proteínas G de
+
+
+5
+tienen una cisteína menos. Sus receptores son receptores acoplados a proteínas G de
 
 siete hélices transmembrana, que al activarse polarizan la célula, activan sus integrinas y la
 
@@ -456,11 +238,7 @@ señal activa su integrina LFA-1, que se une con fuerza a ICAM-1 del endotelio y
 
 adhesión firme. Finalmente, el neutrófilo atraviesa la pared del vaso entre las células
 
-
-
-
-12
-endoteliales mediante diapédesis, con la participación de CD31, y migra por el tejido
+endoteliales mediante diapédesis, con la participación de CD31, y migra por el tejido
 
 siguiendo el gradiente de CXCL8 hasta el foco de infección.
 
@@ -480,7 +258,10 @@ gamma común (γc). Su combinación determina la afinidad: la cadena α sola tie
 
 afinidad y no transmite señal; las cadenas β y γc forman un receptor de afinidad
 
-intermedia, propio de las NK y los linfocitos T en reposo, y las tres cadenas juntas forman
+
+
+6
+intermedia, propio de las NK y los linfocitos T en reposo, y las tres cadenas juntas forman
 
 el receptor de alta afinidad, que expresan los linfocitos T activados y los Treg. La señal se
 
@@ -496,11 +277,7 @@ Esta es la causa de la inmunodeficiencia combinada grave ligada al X (X-SCID): c
 
 IL-7 es imprescindible para el desarrollo de los linfocitos T y la IL-15 para el de las NK, los
 
-
-
-
-13
-pacientes carecen de ambos tipos celulares, y sus linfocitos B, aunque presentes, no
+pacientes carecen de ambos tipos celulares, y sus linfocitos B, aunque presentes, no
 
 funcionan.
 
@@ -515,35 +292,37 @@ Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
 
 linfocito B? a) Pleiotropismo. b) Redundancia. c) Sinergia. d) Antagonismo. e) Cascada.
 
-     ● Respuesta: b. Varias citocinas distintas con el mismo efecto es redundancia. El
+    ● Respuesta: b. Varias citocinas distintas con el mismo efecto es redundancia. El
 
         pleiotropismo es al revés: una citocina con efectos distintos en células distintas.
 
-2. Los receptores de citocinas de clase I se caracterizan por: a) Tener actividad tirosina
+
+
+
+7
+2. Los receptores de citocinas de clase I se caracterizan por: a) Tener actividad tirosina
 
 quinasa propia. b) Tener el motivo WSXWS y usar JAK–STAT. c) Tener dominio TIR. d) Ser
 
 GPCR de siete hélices. e) Tener dominio de muerte.
 
-     ● Respuesta: b. No tienen actividad quinasa propia (dependen de JAK); el TIR es de la
+    ● Respuesta: b. No tienen actividad quinasa propia (dependen de JAK); el TIR es de la
 
-        familia IL-1R, los GPCR son de quimiocinas y el dominio de muerte es del TNFR1.
+         familia IL-1R, los GPCR son de quimiocinas y el dominio de muerte es del TNFR1.
 
 3. ¿Qué cadena comparten los receptores de IL-2, IL-4, IL-7, IL-9, IL-15 e IL-21? a) gp130.
 
 b) βc. c) γc. d) IL-2Rα. e) IL-1RAcP.
 
-     ● Respuesta: c. La γc (CD132); su defecto causa la X-SCID. La βc es de IL-3, IL-5 y GM-
+    ● Respuesta: c. La γc (CD132); su defecto causa la X-SCID. La βc es de IL-3, IL-5 y GM-
 
-        CSF; la gp130, de la familia IL-6.
+         CSF; la gp130, de la familia IL-6.
 
-
-14
-4. El receptor de IL-2 de alta afinidad está formado por: a) Solo la cadena α. b) Las
+4. El receptor de IL-2 de alta afinidad está formado por: a) Solo la cadena α. b) Las
 
 cadenas β y γc. c) Las cadenas α, β y γc. d) Las cadenas α y γc. e) IL-2Rα y gp130.
 
-     ● Respuesta: c. La α sola es de baja afinidad y no señaliza; βγc es de afinidad
+    ● Respuesta: c. La α sola es de baja afinidad y no señaliza; βγc es de afinidad
 
          intermedia (NK, T en reposo).
 
@@ -553,7 +332,7 @@ a) STAT1 + STAT1. b) STAT1 + STAT2 + IRF9. c) STAT3 + SOCS3. d) STAT4 + T-bet. e
 
 STAT6.
 
-     ● Respuesta: b. El homodímero de STAT1 (GAF) es el del IFN-γ, que se une a GAS;
+    ● Respuesta: b. El homodímero de STAT1 (GAF) es el del IFN-γ, que se une a GAS;
 
          ISGF3 se une a ISRE.
 
@@ -561,7 +340,7 @@ STAT6.
 
 GTPasas Mx. c) ARNasa L (activada por OAS). d) Caspasa-1. e) SOCS1.
 
-     ● Respuesta: c. La PKR bloquea la traducción (fosforila eIF2α) y las Mx bloquean el
+    ● Respuesta: c. La PKR bloquea la traducción (fosforila eIF2α) y las Mx bloquean el
 
          ensamblaje del virión.
 
@@ -571,9 +350,13 @@ c) Reduce el MHC-II y la coestimulación de las presentadoras. d) Usa un recepto
 
 con WSXWS. e) La producen sobre todo los Th1.
 
-     ● Respuesta: c. La IL-10 usa un receptor de clase II, STAT3 y SOCS3, baja la IL-12, y la
 
-         producen sobre todo Treg, macrófagos y DC.
+
+
+8
+    ● Respuesta: c. La IL-10 usa un receptor de clase II, STAT3 y SOCS3, baja la IL-12, y la
+
+       producen sobre todo Treg, macrófagos y DC.
 
 8. ¿Qué diferencia a TNFR1 de TNFR2? a) Solo TNFR2 tiene dominio de muerte. b) Solo
 
@@ -581,21 +364,17 @@ TNFR1 tiene dominio de muerte y expresión amplia. c) TNFR1 usa JAK–STAT. d) T
 
 expresa en todas las células. e) Solo TNFR2 une TNF soluble.
 
-     ● Respuesta: b. Por eso solo TNFR1 puede formar el complejo II (FADD, procaspasa-8)
+    ● Respuesta: b. Por eso solo TNFR1 puede formar el complejo II (FADD, procaspasa-8)
 
-         y llevar a la apoptosis.
+       y llevar a la apoptosis.
 
 9. ¿Qué miembro de la familia IL-1 es un precursor inducido que necesita la caspasa-1
 
 para ser activo? a) IL-1α. b) IL-1β. c) IL-33. d) IL-1Ra. e) IL-17A.
 
+    ● Respuesta: b. La IL-1α ya es activa como precursor; la IL-18 también necesita
 
-
-
-15
-     ● Respuesta: b. La IL-1α ya es activa como precursor; la IL-18 también necesita
-
-         caspasa-1, pero es un precursor constitutivo.
+       caspasa-1, pero es un precursor constitutivo.
 
 10. La segunda señal del inflamasoma NLRP3 es, típicamente: a) La unión de LPS a
 
@@ -603,13 +382,13 @@ TLR4. b) La salida de K⁺ de la célula. c) La activación de NF-κB. d) La sí
 
 La unión de IL-1 a su receptor.
 
-     ● Respuesta: b. TLR4, NF-κB y la síntesis de pro-IL-1β forman la señal 1 (primado).
+    ● Respuesta: b. TLR4, NF-κB y la síntesis de pro-IL-1β forman la señal 1 (primado).
 
 11. La vía de señalización de la IL-17A se caracteriza por: a) JAK1/JAK3 y STAT5. b)
 
 MyD88 e IRAK. c) Dominios SEFIR, ACT1 y TRAF6. d) Proteína Gi. e) TRADD y FADD.
 
-     ● Respuesta: c. MyD88/IRAK es la vía de la IL-1; Gi, la de las quimiocinas.
+    ● Respuesta: c. MyD88/IRAK es la vía de la IL-1; Gi, la de las quimiocinas.
 
 12. En las quimiocinas CXC: a) Las dos primeras cisteínas están juntas. b) Las dos
 
@@ -617,15 +396,18 @@ primeras cisteínas están separadas por un aminoácido. c) Hay tres aminoácido
 
 cisteínas. d) Falta una cisteína. e) Están ancladas a la membrana por un tallo mucina.
 
-     ● Respuesta: b. Juntas es CC; tres aminoácidos y tallo mucina es CX3C (fractalcina);
+    ● Respuesta: b. Juntas es CC; tres aminoácidos y tallo mucina es CX3C (fractalcina);
 
-         una cisteína menos es XC.
+       una cisteína menos es XC.
 
 13. ¿Qué par ligando–receptor recluta neutrófilos al foco inflamatorio? a) CCL19–
 
 CCR7. b) CXCL13–CXCR5. c) CXCL8–CXCR1/2. d) CXCL12–CXCR4. e) XCL1–XCR1.
 
-     ● Respuesta: c. CCL19–CCR7 y CXCL13–CXCR5 son homeostáticas (ganglio); CXCL12–
+
+
+9
+     ● Respuesta: c. CCL19–CCR7 y CXCL13–CXCR5 son homeostáticas (ganglio); CXCL12–
 
          CXCR4, nichos de la médula; XCL1–XCR1, DC cDC1.
 
@@ -643,15 +425,12 @@ y activa gp130 en células sin IL-6R. c) Es antiinflamatoria. d) Se potencia con
 
 STAT4.
 
+     ● Respuesta: b. La clásica usa IL-6R de membrana y es antiinflamatoria; la sgp130
 
-
-16
-     ● Respuesta: b. La clásica usa IL-6R de membrana y es antiinflamatoria; la sgp130
-
-        bloquea la trans-señalización; la IL-6 usa STAT3.
+         bloquea la trans-señalización; la IL-6 usa STAT3.
 
 
 
 
-17
+10
 
