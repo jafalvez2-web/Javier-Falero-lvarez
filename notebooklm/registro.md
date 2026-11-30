@@ -8,11 +8,13 @@ Cada vez que Javier genere un vídeo y cuente qué tal salió, se apunta aquí. 
 
 ## Lecciones aprendidas
 
+- **Javier prefiere pocos vídeos** (no tiene tiempo para 4 por tema). Por defecto: 1 vídeo por tema con un guion de ~16 puntos agrupados (una diapositiva y ~30 s por punto); dividir solo si lo pide.
+
 - **Si el prompt nombra una lista de cosas, NotebookLM la usa como índice** del vídeo y se salta el resto de las fuentes. No enumerar contenidos en el prompt: que remita al guion.
 - **Un Explicativo dura ~9 min y da para ~6 secciones y ~20 diapositivas.** Para un tema entero de ~50 puntos hacen falta ~4 vídeos (≈12-16 puntos por vídeo).
 - Las figuras del libro (Abbas) las mete tal cual, en inglés; las vías las redibuja en pizarra con pasos y quedan bien.
 
 
 ## Pendiente de probar
-- 30-nov-2026 · Inmunología T13 versión 2 (4 vídeos, `fuentes/inmuno_tema13_videoN.pdf`). Esperando resultado.
+- 30-nov-2026 · Inmunología T13 versión 3: UN vídeo, guion de 16 puntos agrupados (`fuentes/inmuno_tema13_unico.pdf`). Javier prefiere 1 vídeo a 4 (poco tiempo). Esperando resultado.
 - 30-nov-2026 · Lección: NotebookLM no deja subir `.md` → entregar las fuentes en **PDF** (o pegar como «Texto copiado»).

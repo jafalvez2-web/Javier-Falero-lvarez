@@ -1,0 +1,20 @@
+# GUION DEL VÍDEO ÚNICO – Inmunología T13: Citocinas, quimiocinas y sus receptores
+
+Un solo vídeo para todo el tema. Tiene 16 puntos: cada punto es UNA diapositiva de unos 30-35 segundos, con su esquema. Mismo tiempo para todos; no alargar la introducción ni repetir diapositivas. Las letras en mayúscula (IMPORTANTE DE EXAMEN) son lo que más cae.
+
+1. Qué son y para qué: proteínas de menos de 30 kDa, secreción breve, dosis bajas, solo responde quien tiene receptor. Modos: autocrina (IL-2), paracrina, endocrina (TNF, IL-6, fiebre) y por contacto (CD40L, FasL). El contexto define el resultado.
+2. Cinco propiedades con su ejemplo: pleiotropismo (IL-4), redundancia (IL-2, IL-4, IL-5 sobre el B), sinergia (IL-4 más IL-5, IgE), antagonismo (IFN-gamma frena a la IL-4) y cascada. Frenos: receptor, dosis, vida media corta, IL-1Ra, señuelos, IL-10, TGF-beta, SOCS.
+3. Seis familias de receptor y su vía: tipo I (WSXWS) y tipo II, JAK-STAT; TNFR, TRADD y TRAF; IL-17R, SEFIR y ACT1; IL-1R, TIR y MyD88; quimiocinas, GPCR de siete hélices.
+4. Vía JAK-STAT en 4 pasos: aproximar, fosforilar, anclar STAT por SH2, dímero al núcleo. Cadenas compartidas gamma común, beta común y gp130.
+5. IMPORTANTE DE EXAMEN. Receptor de la IL-2: alfa (CD25) sola, baja afinidad; beta más gamma, intermedia (NK, T en reposo); las tres, alta (T activado, Treg). El T activado expresa CD25 y fabrica IL-2: JAK1/JAK3, STAT5, proliferación. Los Treg roban la IL-2. Sin cadena gamma común: X-SCID (sin T ni NK).
+6. IL-6: clásica con IL-6R de membrana (hígado, antiinflamatoria) y trans-señalización con IL-6R soluble más gp130 (cualquier célula, proinflamatoria). Freno sgp130; fármaco tocilizumab.
+7. IMPORTANTE DE EXAMEN. Circuito IL-12 e IFN-gamma: el macrófago fabrica IL-12 (STAT4), el T CD4 se hace Th1 y con las NK fabrica IFN-gamma (STAT1), que activa el macrófago M1 (óxido nítrico, ROS, más MHC) y vuelve a pedir IL-12.
+8. Interferones: tipo I (alfa/beta, ISGF3, estado antiviral con PKR, OAS y ARNasa L, Mx; más MHC-I) y tipo III (lambda, mismo efecto solo en mucosas). IL-10: freno activo por STAT3 y SOCS3; menos IL-12, TNF y MHC-II.
+9. Combinaciones JAK-STAT para memorizar: IL-2 e IL-7, STAT5; IL-4, STAT6; IL-12, STAT4; IFN-gamma, STAT1; IFN-I, STAT1 y STAT2; IL-6 e IL-10, STAT3. Hematopoyesis: G-CSF neutrófilos, M-CSF monocitos, IL-5 eosinófilos, IL-7 linfocitos, eritropoyetina.
+10. TNF: TNFR1 con dominio de muerte (complejo I: NF-kappa-B y supervivencia; complejo II: caspasa-8, apoptosis o necroptosis) y TNFR2 sin él. Según la dosis: local, fiebre y fase aguda, o shock séptico; crónico, caquexia.
+11. IMPORTANTE DE EXAMEN. Fas-FasL (FADD, procaspasa-8, DISC, caspasa-3, apoptosis; contracción de la respuesta) y CD40L-CD40 del Tfh al B (centro germinal, cambio de isotipo, maduración de afinidad). BAFF y APRIL mantienen vivos al B y a la célula plasmática.
+12. IL-17 de los Th17: ACT1 y TRAF6; el epitelio fabrica quimiocinas para neutrófilos, G-CSF y péptidos antimicrobianos (Candida, S. aureus); si persiste, psoriasis (secukinumab). IL-25: tipo 2, helmintos y alergia.
+13. Familia IL-1 e inflamasoma: IL-1 alfa ya activa; IL-1 beta e IL-18 necesitan caspasa-1. NLRP3 necesita dos señales (primado por NF-kappa-B y daño: potasio, cristales, ROS); NLRP3, ASC, caspasa-1, gasdermina D, piroptosis. Receptor: MyD88, IRAK, TRAF6, NF-kappa-B. Frenos: IL-1Ra (anakinra), IL-1RII señuelo.
+14. Quimiocinas: familias CC, CXC, CX3C y XC; parejas clave CXCL8-CXCR1/2 (neutrófilos), CCL2-CCR2 (monocitos), CCR7 (ganglio), CXCR5 (folículo B), CXCR4 (médula). Receptor GPCR con proteína Gi; receptores atípicos ACKR.
+15. Extravasación del neutrófilo: selectinas y rodamiento, CXCL8 detectada por CXCR1/2, LFA-1 se une a ICAM-1, diapédesis con CD31, sigue el gradiente. IMPORTANTE DE EXAMEN: citocinas del macrófago (TNF, IL-1, IL-6, IL-12, CXCL8) y polarización del T CD4 (IL-12 Th1, IL-4 Th2, TGF-beta más IL-6 Th17, TGF-beta más IL-2 Treg).
+16. Cierre con la gripe (IL-1, TNF e IL-6: fiebre por prostaglandina E2, cansancio, proteína C reactiva) y la frase final: la célula habla, escucha, la señal viaja y se frena.

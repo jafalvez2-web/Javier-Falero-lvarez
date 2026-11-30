@@ -7,7 +7,16 @@
 
 **Ajustes:** Formato **Explicativo** · Idioma **Español** · Estilo **Pizarra**
 
-## ⭐ VERSIÓN 2 (tras revisar el 1.er vídeo) – 4 vídeos, uno por bloque
+## ⭐ VERSIÓN 3 – UN SOLO VÍDEO (Javier no tiene tiempo para 4)
+
+**Fuentes marcadas:** diapositivas + apuntes + **solo** `inmuno_tema13_unico.pdf` (desmarca los demás guiones).
+**Ajustes:** Explicativo · Español · Pizarra.
+
+```
+Sigue el documento "GUION DEL VÍDEO ÚNICO": sus 16 puntos en orden, una diapositiva por punto y el mismo tiempo para cada uno (unos 30 segundos). Nada de introducción larga ni diapositivas repetidas. Usa las diapositivas y los apuntes solo para los detalles. Público: estudiante de Bioquímica preparando el examen. Ritmo ágil, cada diapositiva con su esquema y los nombres bien escritos (IL-2, CD25, STAT5, IFN-γ…). No inventes nada. Español de España, tono cercano.
+```
+
+## VERSIÓN 2 (tras revisar el 1.er vídeo) – 4 vídeos, uno por bloque
 
 **Fuentes marcadas en cada vídeo:** diapositivas + apuntes + **solo** `inmuno_tema13_videoN.pdf` del vídeo que toque (desmarca el guion completo y los otros tres).
 **Ajustes:** Explicativo · Español · Pizarra.
