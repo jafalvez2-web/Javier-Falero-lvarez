@@ -274,6 +274,14 @@ otra cosa. Al final ofrece guardar la explicación completa como archivo
      me da más puntos"). Debajo de la respuesta redactada va una nota "Esquema para dibujar en el examen" y
      un esquema sencillo de cajas, flechas y membranas, reproducible a mano en 1–2 minutos. Se generan con
      `inmunologia/herramientas/esquemas.py` (una función por esquema; salida en `fuentes/esquemas/`).
+  29. **En los apuntes, NADA de viñetas para mecanismos y procedimientos: texto corrido encadenado**
+     (feedback muy fuerte 2026-11-30, T11-12: "no me gusta nada como explicas los mecanismos y
+     procedimientos por pasos sin conexión entre ellos… cada vez que pones los puntos la cagas"). Cada
+     mecanismo se cuenta como una historia: qué ocurre, POR QUÉ ocurre y qué provoca en el paso siguiente
+     ("al unirse cambia de forma, y eso permite que…", "como consecuencia…", "por eso…"). Tampoco viñetas
+     para listas de piezas o funciones: se redactan en párrafos. Se mantienen "En sencillo:" y el
+     significado de los términos entre paréntesis (regla 26). Así los apuntes rondan las 7.000 palabras;
+     esta regla prima sobre la 24 (extensión). Las viñetas solo quedan para el resumen y el tipo test.
   12. **No narrar las diapositivas ni las figuras.** Nada de "la diapositiva 47 muestra…", "la
      diapositiva 48 es una tabla que…", "en esta figura se ve…", "las tres gráficas de abajo…",
      "arriba a la derecha…". Se explica **el contenido directamente**, como si fuera la clase: el
