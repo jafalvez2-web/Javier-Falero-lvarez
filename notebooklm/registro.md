@@ -8,6 +8,10 @@ Cada vez que Javier genere un vídeo y cuente qué tal salió, se apunta aquí. 
 
 ## Lecciones aprendidas
 
+- **Ritmo de la narración (medido): ~1500 palabras en 9 min (~165 palabras/min).** Un guion de 16 puntos deja ~90 palabras de narración por punto.
+- La narración del v1 confirma que siguió el índice del prompt al pie de la letra («nuestro mapa mental: fundamentos, JAK-STAT, TNFR1 y Fas, inflamasoma, IL-1R, extravasación y frenos»). Gastó ~1 min en introducción retórica (mito, gran pregunta) y cerró con una pregunta inventada sobre autoinmunidad.
+- Errores de la narración v1: «NF kappa beta» (es kappa B); «caspasas 4, 5 u 11» (la 11 es de ratón); «IL-10 y TGF-β suprimen la respuesta de golpe» (los apuntes: la IL-10 limita sin apagar del todo); se olvida la familia IL-17R al listar receptores.
+
 - **Javier prefiere pocos vídeos** (no tiene tiempo para 4 por tema). Por defecto: 1 vídeo por tema con un guion de ~16 puntos agrupados (una diapositiva y ~30 s por punto); dividir solo si lo pide.
 
 - **Si el prompt nombra una lista de cosas, NotebookLM la usa como índice** del vídeo y se salta el resto de las fuentes. No enumerar contenidos en el prompt: que remita al guion.
