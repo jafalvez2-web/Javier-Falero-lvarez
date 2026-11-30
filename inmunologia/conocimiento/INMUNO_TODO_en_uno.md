@@ -280,7 +280,7 @@ otra cosa. Al final ofrece guardar la explicación completa como archivo
      mecanismo se cuenta como una historia: qué ocurre, POR QUÉ ocurre y qué provoca en el paso siguiente
      ("al unirse cambia de forma, y eso permite que…", "como consecuencia…", "por eso…"). Tampoco viñetas
      para listas de piezas o funciones: se redactan en párrafos. Se mantienen "En sencillo:" y el
-     significado de los términos entre paréntesis (regla 26). Así los apuntes rondan las 7.000 palabras (T11-12) y hasta unas 12.000 en temas muy largos (T13, 65 diapositivas);
+     significado de los términos entre paréntesis (regla 26). Así los apuntes rondan las 7.000 palabras (T11-12: 7.200; T13: 6.900). NO pasar de unas 7.500 aunque el tema sea largo (feedback 2026-11-30: la versión de 11.800 palabras del T13 "te has pasado de largo"): explicar encadenado los mecanismos importantes y los que caen, y condensar en uno o dos párrafos los apartados descriptivos o repetidos;
      esta regla prima sobre la 24 (extensión). Las viñetas solo quedan para el resumen y el tipo test.
   12. **No narrar las diapositivas ni las figuras.** Nada de "la diapositiva 47 muestra…", "la
      diapositiva 48 es una tabla que…", "en esta figura se ve…", "las tres gráficas de abajo…",
