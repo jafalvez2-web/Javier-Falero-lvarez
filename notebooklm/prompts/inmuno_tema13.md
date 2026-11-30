@@ -7,7 +7,22 @@
 
 **Ajustes:** Formato **Explicativo** · Idioma **Español** · Estilo **Pizarra**
 
-## Opción A – un solo vídeo de todo el tema
+## ⭐ VERSIÓN 2 (tras revisar el 1.er vídeo) – 4 vídeos, uno por bloque
+
+**Fuentes marcadas en cada vídeo:** diapositivas + apuntes + **solo** `inmuno_tema13_videoN.pdf` del vídeo que toque (desmarca el guion completo y los otros tres).
+**Ajustes:** Explicativo · Español · Pizarra.
+
+```
+Sigue el documento "GUION DEL VÍDEO N de 4": trata todos sus puntos numerados, en orden, sin saltarte ninguno, con al menos una diapositiva por punto. Usa las diapositivas y los apuntes solo para los detalles de esos puntos. Público: estudiante de Bioquímica preparando el examen. En las vías de señalización, dibuja un esquema y explica cada paso. Insiste en los puntos IMPORTANTE DE EXAMEN. Escribe bien los nombres (IL-2, CD25, STAT5, IFN-γ…) y no inventes nada. Tono cercano, en español de España. Termina con un resumen de 3 ideas.
+```
+
+Cambia solo la N (1, 2, 3, 4). Ya no se nombran vías concretas en el prompt: en la versión 1, NotebookLM usó esa lista como índice y se saltó el resto del guion.
+
+---
+
+## Versión 1 (probada el 30-nov-2026: se dejó media materia)
+
+### Opción A – un solo vídeo de todo el tema
 
 ```
 Sigue el documento "GUION DEL VÍDEO" punto por punto y en su orden: los 4 bloques y los 51 puntos, sin saltarte ninguno. Detalles y ejemplos, solo de las diapositivas y los apuntes. Público: estudiante de Bioquímica preparando el examen. Para cada vía (JAK-STAT, TNFR1, Fas, inflamasoma, IL-1R, quimiocinas, extravasación) dibuja un esquema y explícala paso a paso. Insiste en los puntos IMPORTANTE DE EXAMEN. Escribe bien los nombres (IL-2, CD25, STAT5, IFN-γ…) y no inventes nada. Tono cercano, en español de España. Termina con la idea de la conversación: habla, escucha, viaja, se frena.

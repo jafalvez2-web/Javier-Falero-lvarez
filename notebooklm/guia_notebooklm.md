@@ -92,6 +92,9 @@ El prompt de enfoque es **un briefing de director**. Orden recomendado (no hace 
 - **Cambia una sola cosa** entre una generación y la siguiente (público, alcance, formato o estilo) y apunta el resultado en `registro.md`.
 - Para comprobar si un vídeo saldrá bien **antes de gastar una generación**: pregunta en el chat del cuaderno «Haz el guion, apartado por apartado, de un vídeo que…» con el mismo prompt. Si el guion del chat es malo, el vídeo también lo será; corrige fuentes/prompt.
 
+- **No enumeres contenidos en el prompt** («explica X, Y y Z»): NotebookLM convierte esa lista en el índice del vídeo e ignora lo demás. Pon el temario en un PDF-guion y que el prompt diga «sigue el guion».
+- **Capacidad real de un Explicativo** (probado): ~9 min, ~6 secciones, ~20 diapositivas, ≈12-16 puntos. Más contenido = varios vídeos.
+
 ### Errores típicos
 
 | Síntoma | Causa | Arreglo |

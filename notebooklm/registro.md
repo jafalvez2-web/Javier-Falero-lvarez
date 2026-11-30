@@ -4,11 +4,15 @@ Cada vez que Javier genere un vídeo y cuente qué tal salió, se apunta aquí. 
 
 | Fecha | Tema / apartado | Formato · estilo | Prompt (archivo) | Qué salió bien | Qué salió mal | Cambio para la próxima |
 |---|---|---|---|---|---|---|
+| 30-nov-2026 | Inmuno T13 (todo el tema) | Explicativo · Pizarra | `prompts/inmuno_tema13.md` v1, opción A | 9 min 15 s. Esquemas claros y correctos: JAK-STAT, Fas/DISC, inflamasoma canónico/no canónico, IL-1R (MyD88→IRAK→TRAF6→TAK1→NF-κB/AP-1), extravasación (rodar→CXCL8/CXCR1/2→LFA-1/ICAM-1→diapédesis CD31), frenos, cierre «habla, escucha, viaja, se frena» | Estructura = las 6 vías que nombraba el prompt, no los 51 puntos del guion. Faltan: receptor IL-2 y afinidades, X-SCID, IL-6 trans-señalización, IL-12, IFN I/II/III, IL-10 en detalle, TNF según dosis, CD40L/BAFF, IL-17/IL-25, quimiocinas (familias, receptores), clasificación funcional, casos. TNFR1 solo con iconos (calavera/escudo), sin complejo I/II. Pocas diapositivas (~20) que duran 30-60 s. «Caspasa-4/5/11» (la 11 es de ratón). Figura del IL-1R ilegible en un recuadro negro | 4 vídeos, un PDF de guion por vídeo; el prompt ya no nombra vías |
 
 ## Lecciones aprendidas
 
-- (vacío: se irá llenando con lo que funcione o falle en las pruebas reales)
+- **Si el prompt nombra una lista de cosas, NotebookLM la usa como índice** del vídeo y se salta el resto de las fuentes. No enumerar contenidos en el prompt: que remita al guion.
+- **Un Explicativo dura ~9 min y da para ~6 secciones y ~20 diapositivas.** Para un tema entero de ~50 puntos hacen falta ~4 vídeos (≈12-16 puntos por vídeo).
+- Las figuras del libro (Abbas) las mete tal cual, en inglés; las vías las redibuja en pizarra con pasos y quedan bien.
+
 
 ## Pendiente de probar
-- 30-nov-2026 · Inmunología T13 · Explicativo · Pizarra · `prompts/inmuno_tema13.md` (opciones A y B). Esperando resultado de Javier.
+- 30-nov-2026 · Inmunología T13 versión 2 (4 vídeos, `fuentes/inmuno_tema13_videoN.pdf`). Esperando resultado.
 - 30-nov-2026 · Lección: NotebookLM no deja subir `.md` → entregar las fuentes en **PDF** (o pegar como «Texto copiado»).
