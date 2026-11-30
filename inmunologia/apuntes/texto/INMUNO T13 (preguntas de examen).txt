@@ -87,45 +87,31 @@ En los apuntes: 4.8 (IL-12), 5.5 (IFN-γ), 10.2. La activación por TCR y coesti
 2
 Los linfocitos Th1 se originan a partir de linfocitos T CD4 vírgenes que reconocen su
 
-antígeno presentado por una célula dendrítica junto con la coestimulación (señales 1 y 2).
+antígeno en una célula dendrítica junto con la coestimulación (señales 1 y 2). Lo que decide
 
-Lo que decide que se conviertan en Th1 es la tercera señal, es decir, las citocinas del
+que se conviertan en Th1 es la tercera señal: ante microbios intracelulares, las células
 
-ambiente. Ante microbios intracelulares, las células dendríticas y los macrófagos producen
+dendríticas y los macrófagos producen IL-12, y las NK producen IFN-γ.
 
-IL-12, y las NK producen IFN-γ.
+La IL-12 actúa a través de su receptor IL-12Rβ1/β2 y activa STAT4, mientras que el IFN-γ
 
-La IL-12 se une a su receptor IL-12Rβ1/β2, que activa las quinasas TYK2 y JAK2 y el factor de
+activa STAT1, que induce T-bet, el factor de transcripción del linaje Th1. T-bet y STAT4
 
-transcripción STAT4. Por su parte, el IFN-γ se une a su receptor y activa STAT1, que induce
+activan el gen del IFN-γ y aumentan el receptor de la IL-12, creando una
 
-la expresión de T-bet, el factor de transcripción característico del linaje Th1. T-bet y STAT4
+retroalimentación positiva que compromete al linfocito como Th1.
 
-activan el gen del IFN-γ y aumentan la expresión de la cadena β2 del receptor de IL-12, lo
+Su principal molécula efectora es el IFN-γ, que activa a los macrófagos por la vía clásica
 
-que genera una retroalimentación positiva que compromete definitivamente al linfocito
+(M1), de modo que producen más óxido nítrico y especies reactivas de oxígeno y destruyen
 
-como Th1.
+los microbios fagocitados; además aumenta el MHC de clase I y II, inhibe la respuesta
 
-La principal molécula efectora de los Th1 es el IFN-γ. Esta citocina activa a los macrófagos
+Th2, favorece en los B el cambio a IgG opsonizantes y potencia la citotoxicidad de CTL y
 
-por la vía clásica (M1), de modo que producen más óxido nítrico y especies reactivas de
+NK. Los Th1 también activan al macrófago por contacto mediante CD40L y producen IL-2 y
 
-oxígeno y destruyen mejor los microbios que han fagocitado. Además, aumenta la
-
-expresión de MHC de clase I y II, lo que mejora la presentación de antígenos; refuerza la
-
-diferenciación Th1 e inhibe la Th2; en los linfocitos B favorece el cambio de isotipo hacia
-
-IgG opsonizantes y fijadoras del complemento, y potencia la citotoxicidad de los CTL y las
-
-NK. Los Th1 también activan al macrófago por contacto, mediante el CD40L, y producen IL-
-
-2, que favorece la proliferación de los linfocitos T, y TNF y linfotoxina, que activan el
-
-endotelio y reclutan leucocitos al foco. En conjunto, los Th1 dirigen la inmunidad celular
-
-frente a patógenos intracelulares.
+TNF. En conjunto, dirigen la inmunidad celular frente a patógenos intracelulares.
 
 Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
 
@@ -161,11 +147,7 @@ eosinófilos, y la IL-13 estimula la producción de moco y la activación altern
 
 macrófagos (M2), que participan en la reparación de los tejidos.
 
-
-
-
-4
-La función principal de los Th2 es la defensa frente a helmintos y otros parásitos
+La función principal de los Th2 es la defensa frente a helmintos y otros parásitos
 
 extracelulares grandes, mediante la IgE, los eosinófilos, los mastocitos y el moco. Cuando
 
@@ -178,7 +160,8 @@ Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
 
 
 
-1.4 Vías de la apoptosis (Fas/FasL)
+4
+1.4 Vías de la apoptosis (Fas/FasL)
 
 📝 Ha caído en: PT1, PT2 (2 veces), junto con la vía de perforina y granzimas.
 En los apuntes: 6.6 y 6.4. La vía de perforina y granzimas está en los temas de NK y CTL.
@@ -198,10 +181,7 @@ de muerte de la cola citoplásmica de Fas reclutan entonces al adaptador FADD, q
 
 vez, a través de sus dominios efectores de muerte (DED), recluta a la procaspasa-8. El
 
-
-
-5
-conjunto formado por Fas, FADD y procaspasa-8 se denomina DISC (complejo de
+conjunto formado por Fas, FADD y procaspasa-8 se denomina DISC (complejo de
 
 señalización inductor de muerte). Dentro de este complejo, las procaspasas-8 se activan
 
@@ -209,7 +189,11 @@ entre sí, y la caspasa-8, que es la caspasa iniciadora, activa a las caspasas e
 
 la caspasa-3, que ejecutan la apoptosis.
 
-Esta vía tiene dos funciones principales: permite a los linfocitos citotóxicos matar a sus
+
+
+
+5
+Esta vía tiene dos funciones principales: permite a los linfocitos citotóxicos matar a sus
 
 células diana y, sobre todo, contribuye a la contracción de la respuesta inmunitaria,
 
@@ -232,10 +216,7 @@ Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
 En los apuntes: 2.2 y 6.7.
 
 
-
-
-6
-El CD40L (CD154) es un ligando de la superfamilia del TNF que expresan los linfocitos T
+El CD40L (CD154) es un ligando de la superfamilia del TNF que expresan los linfocitos T
 
 CD4 activados, sobre todo los T colaboradores foliculares (Tfh). Actúa por contacto
 
@@ -243,7 +224,11 @@ directo sobre la molécula CD40 del linfocito B que ha reconocido el antígeno y
 
 al linfocito T en forma de péptido unido al MHC de clase II.
 
-La señal de CD40 induce en el linfocito B la proliferación, la formación del centro
+
+
+
+6
+La señal de CD40 induce en el linfocito B la proliferación, la formación del centro
 
 germinal, el cambio de isotipo y la maduración de la afinidad, de modo que se generan
 
@@ -272,15 +257,17 @@ del T
 En los apuntes: 4.5 (IL-2) y 10.2 (polarizar). Las señales 1 y 2 están en el Tema 7.
 
 
-
- 7
-Para que un linfocito T virgen se active, prolifere y se diferencie, la célula presentadora de
+Para que un linfocito T virgen se active, prolifere y se diferencie, la célula presentadora de
 
 antígeno debe proporcionarle tres señales. La primera señal es el reconocimiento por el
 
 TCR del péptido unido al MHC. La segunda señal es la coestimulación, principalmente la
 
-unión de las moléculas B7 de la presentadora a CD28 del linfocito T. Sin esta segunda
+
+
+
+ 7
+unión de las moléculas B7 de la presentadora a CD28 del linfocito T. Sin esta segunda
 
 señal, el linfocito no se activa y puede quedar anérgico.
 
@@ -309,10 +296,12 @@ Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
 
 
 
-8
-2. PREGUNTAS DE PRÁCTICA (NO HAN CAÍDO)
+2. PREGUNTAS DE PRÁCTICA (NO HAN CAÍDO)
 
-2.1 Preguntas de desarrollo
+
+
+8
+2.1 Preguntas de desarrollo
 
 a) Describe la vía JAK–STAT y cómo se regula
 
