@@ -8,3 +8,6 @@ Cada vez que Javier genere un vídeo y cuente qué tal salió, se apunta aquí. 
 ## Lecciones aprendidas
 
 - (vacío: se irá llenando con lo que funcione o falle en las pruebas reales)
+
+## Pendiente de probar
+- 30-nov-2026 · Inmunología T13 · Explicativo · Pizarra · `prompts/inmuno_tema13.md` (opciones A y B). Esperando resultado de Javier.
