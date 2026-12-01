@@ -4,14 +4,23 @@ Número de cestos: 3
 
 ## 🧺 Cesto 1 – Blancos y muy claros
 - Pantalón vaquero beige/crudo (manchas en la pierna: pretratar)
+- Camiseta 2.ª equipación España (blanca con detalles rojos, poliéster) — movida aquí desde el cesto 2 (del revés)
 
 ## 🧺 Cesto 2 – Colores claros / medios
-(vacío)
+- Toallas naranja (Decathlon, ¿microfibra?)
+- Toallas azul flúor (Decathlon, ¿microfibra?)
+- Camiseta de fútbol turquesa/negra degradada "AMRO" (poliéster sublimado, del revés)
 
 ## 🧺 Cesto 3 – Oscuros, negros, vaqueros y los que destiñen
 - Vaquero azul claro lavado (manchas en las piernas: pretratar)
 - Sudadera gris "SOUTH" con letras azul marino bordadas (lavar del revés)
 - Sudadera con capucha gris azulado "Esenzia" con logo blanco estampado (lavar del revés)
+- Pantalones negros
+- Sudadera azul marino oscuro
 
 ## ⚠️ Aparte (lavar sola / a mano)
 (vacío)
+
+## Pendiente de confirmar
+- ¿Toallas nuevas o muy lavadas? ¿Microfibra o algodón?
+- ¿Pantalones negros y sudadera marino nuevos?
