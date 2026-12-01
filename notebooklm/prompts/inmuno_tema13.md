@@ -7,7 +7,22 @@
 
 **Ajustes:** Formato **Explicativo** · Idioma **Español** · Estilo **Pizarra**
 
-## ⭐ VERSIÓN 4 – UN VÍDEO LARGO Y COMPLETO (la v3 salió de 7 min: el prompt pedía «30 s por punto» y «ritmo ágil»)
+## ⭐ VERSIÓN 5 – 2 VÍDEOS DE ~10 MIN (el formato no pasa de ~10 min; v4 se saltó el bloque 3 entero)
+
+**Fuentes marcadas en los dos:** diapositivas + apuntes (los guiones se pueden desmarcar: no los sigue).
+**Ajustes:** Explicativo · Español · Pizarra.
+
+**Vídeo A – Qué son, JAK-STAT y citocinas de clase I y II**
+```
+Explica estas 8 secciones, en este orden y sin añadir otras: 1) Qué son las citocinas y sus modos de acción. 2) Las cinco propiedades y los frenos. 3) Familias de receptores y vía JAK-STAT. 4) Receptor de la IL-2 (tres afinidades, CD25, Treg) y X-SCID. 5) IL-6: señalización clásica y trans-señalización. 6) Circuito IL-12, Th1 e IFN-γ sobre el macrófago. 7) Interferones tipo I y III, e IL-10. 8) Qué JAK y STAT usa cada citocina. Solo con las diapositivas y los apuntes, sin inventar. Esquema en cada vía. Sin introducción ni pregunta final. Español de España.
+```
+
+**Vídeo B – TNF, IL-17, IL-1, quimiocinas y la red en acción**
+```
+Explica estas 8 secciones, en este orden y sin añadir otras: 1) TNF: TNFR1 y TNFR2, complejos I y II, efectos según la dosis. 2) Fas-FasL y apoptosis. 3) CD40L, BAFF y APRIL en el linfocito B. 4) IL-17 e IL-25. 5) Familia IL-1, inflamasoma y las dos señales de NLRP3. 6) Receptor de la IL-1 y sus frenos. 7) Quimiocinas: familias, parejas ligando-receptor y extravasación del neutrófilo (las selectinas causan el rodamiento). 8) Citocinas del macrófago, polarización de los Th y el caso de la gripe. Solo con las diapositivas y los apuntes, sin inventar. Esquema en cada vía. Sin introducción ni pregunta final. Español de España.
+```
+
+## VERSIÓN 4 (10 min 32 s: ignoró el guion y el bloque 3) – UN VÍDEO LARGO Y COMPLETO (la v3 salió de 7 min: el prompt pedía «30 s por punto» y «ritmo ágil»)
 
 **Fuentes marcadas:** diapositivas + apuntes + **solo** `inmuno_tema13_guion.pdf` (el guion completo de 51 puntos; desmarca los demás guiones).
 **Ajustes:** Explicativo · Español · Pizarra · si en el lápiz ✏️ aparece una opción de duración, la más larga.

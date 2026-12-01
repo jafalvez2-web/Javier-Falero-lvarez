@@ -93,6 +93,7 @@ El prompt de enfoque es **un briefing de director**. Orden recomendado (no hace 
 - Javier prefiere **un solo vídeo largo y completo por tema** antes que varios cortos.
 - Para comprobar si un vídeo saldrá bien **antes de gastar una generación**: pregunta en el chat del cuaderno «Haz el guion, apartado por apartado, de un vídeo que…» con el mismo prompt. Si el guion del chat es malo, el vídeo también lo será; corrige fuentes/prompt.
 
+- ⚠️ **Corregido el 01-dic-2026 tras 4 pruebas:** el Explicativo no pasa de ~10 min y NO sigue un guion largo subido como fuente; SÍ sigue la lista de secciones del prompt. Así que la forma de controlar el contenido es **listar 6-8 secciones en el prompt** (y dividir el tema en varios vídeos si hace falta). La regla de abajo solo vale si la lista del prompt es de ejemplos, no de secciones.
 - **No enumeres contenidos en el prompt** («explica X, Y y Z»): NotebookLM convierte esa lista en el índice del vídeo e ignora lo demás. Pon el temario en un PDF-guion y que el prompt diga «sigue el guion».
 - **La duración la marca el prompt.** Si pides «X segundos por punto» o «ritmo ágil», lo acorta (probado: 7 min). Para un vídeo largo, pídelo explícitamente («vídeo largo, ~20 min, no resumas ni agrupes») y no pongas tiempos. Comprobar en el lápiz ✏️ si hay opción de duración (en audio existe: Más corto / Predeterminado / Más largo).
 - **Capacidad real de un Explicativo** (probado): ~9 min, ~6 secciones, ~20 diapositivas, ≈12-16 puntos. Más contenido = varios vídeos.

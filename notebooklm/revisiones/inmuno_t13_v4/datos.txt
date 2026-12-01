@@ -1,0 +1,6 @@
+Fuente: https://drive.google.com/file/d/1oZ7D9rZ9N7gxUGsAm5wGqPhVeWHstL0-/view?usp=drivesdk
+Duración: 10 min 32 s
+Hojas de fotogramas: 12 (en /tmp/claude-0/-home-user-Javier-Falero-lvarez/f7c098ff-4898-554b-a11e-868a93704a46/scratchpad/revisiones/inmuno_t13_v4, no se suben a git)
+Palabras narradas: 1920
+Ritmo: 182 palabras/min
+Modelo: faster-whisper small (puede confundir siglas: revisar IL-, STAT, CXCL…)

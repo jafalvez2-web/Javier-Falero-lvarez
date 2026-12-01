@@ -1,0 +1,142 @@
+[00:00] Bueno, vamos directos al grano. Lo que tenemos hoy aquí es un análisis exhaustivo, una revisión
+[00:04] a fondo sobre cómo se comunican exactamente las células de nuestro sistema inmunitario.
+[00:08] Y ojo porque este contenido está enfocado estrictamente en el material de alto rendimiento
+[00:11] para quienes estéis preparando el examen de inmunología en el grado de bioquímica.
+[00:15] Aquí no hay tiempo que perder con generalidades, así que vamos a desglosar las vías de señalización
+[00:19] y esos pequeños detalles estructurales que marcan la diferencia entre que una célula
+[00:22] se active, empiece a migrar o simplemente se apague.
+[00:26] Para que tengamos clara la estructura mental, esta es nuestra hoja de ruta.
+[00:29] Empezaremos con el lenguaje del sistema inmunitario, pasaremos a los receptores y sus familias,
+[00:33] nos meteremos de lleno en la famosísima vía HAC-STAT, abordaremos las quimiocinas y la
+[00:38] migración celular y terminaremos viendo toda esta red funcionando en acción.
+[00:42] El lenguaje del sistema inmunitario y sus conceptos básicos.
+[00:45] A ver, esto es súper importante de cara al examen y es el típico error de concepto
+[00:50] que hay que evitar. Una citocina no es, ni de lejos, un simple sinónimo de
+[00:54] inflamación. Bioquímicamente hablando estamos tratando con proteínas o glicoproteínas
+[00:58] solubles debajo peso molecular, siempre por debajo de los 30 kg. Además, sus expresiones
+[01:03] muy breve, totalmente autolimitada y actúan a concentraciones ridículamente bajas.
+[01:07] ¿Por qué? Porque sus receptores tienen una afinidad altísima. Básicamente funcionan
+[01:11] como activadores, reguladores e inhibidores muy precisos que consiguen alterar la expresión
+[01:15] génica de la celula diana. La clave de todo este sistema de comunicación
+[01:19] es que el contexto lo es absolutamente todo. Una misma citocina no hace siempre lo
+[01:23] mismo y esto viene gobernado por cinco propiedades fundamentales que hay que
+[01:27] dominar sí o sí. Tenemos el play-off tropismo, que significa que una citocina provoca efectos
+[01:31] totalmente distintos dependiendo de la celula diana que la reciba. La redundancia, que ocurre
+[01:36] cuando varias citocinas diferentes consiguen exactamente el mismo efecto. La sinergia, que
+[01:40] es básicamente cuando dos citocinas juntas logran un efecto mucho mayor que la simple
+[01:43] suma de sus partes. El antagonismo, donde una bloquea directamente la acción de otra.
+[01:48] Y finalmente la cascada, que se da cuando una citocina induce a una célula a
+[01:51] producir otra citocina distinta amplificando la señal por todo el sistema.
+[01:56] Para bajar esto a la realidad fijaos en los ejemplos clásicos que suelen caer en las pruebas.
+[02:00] Vemos como una sola citocina, como es la interleuquina 4, tiene un claro efecto playotrópico.
+[02:05] Si actúa sobre un linfocito B, hace una cosa. Pero si actúa sobre un timocito o un mastocito
+[02:09] provoca respuestas completamente distintas. O fijémonos en la redundancia.
+[02:13] Tanto la IL-2 como la IL-4 como la IL-5 son capaces de dar la señal para que las
+[02:17] células B proliferen. Por otro lado tenemos el antagonismo, donde
+[02:21] el interferón gamma entra en escena para impedir el cambio de isotipo a IGE que
+[02:24] estaba intentando inducir la IL-4. Entender que esta red de comunicación no es una cadena
+[02:29] lineal, sino una red de interacciones superpuestas es fundamental.
+[02:33] Pasamos ahora al segundo bloque. Los receptores y sus familias. Lo que podríamos considerar
+[02:37] la cerradura estructural de este sistema. Ojo con esta información porque vincular los
+[02:42] dominios estructurales de cada receptor con su vida de señalización intracellular
+[02:45] es un clásico de examen. Los receptores de tipo 1, o familia de la sematopolletina,
+[02:50] se caracterizan por tener ese famoso motivo WWSX-WS y cuatro cisteinas muy conservadas
+[02:56] y señalizan siempre por la vía JAK-STAT. Los de tipo 2, donde encontramos a los interferones,
+[03:01] también utilizan la vía JAK-STAT. Pero cuidado, estos carecen del motivo WWSX-WS.
+[03:06] Y por favor, grabad esto a fuego. La familia del receptor de IL-1 tiene un dominio
+[03:11] TIR intracellular y utiliza las moléculas MYD88 e IRAC para señalizar, lo cual
+[03:16] es estructuralmente idéntico a lo que hacen los receptores tipo TOL o TLR.
+[03:20] Y aquí hay un detalle estructural fascinante. Los receptores de distintas titocinas muchas
+[03:25] veces comparten cadenas proteicas comunes. Por ejemplo, existe la famosa cadena Gama Común,
+[03:29] que forma parte de los receptores de la IL-2, IL-4, IL-7, IL-9 y IL-15 e IL-21.
+[03:36] O la cadena beta-común, compartida por la IL-3, IL-5 y el GMCSF. Lo que sucede aquí es
+[03:43] brillante. La cadena específica del receptor aporta el reconocimiento exacto de la titocina.
+[03:47] Pero es esta cadena compartida, la que se encarga de transmitir la señal hacia el interior.
+[03:51] Esto explica, bioquímicamente a la perfección, la redundancia funcional de la que hablábamos
+[03:56] hace un momento. ¿Cómo comparten el mismo cableado interno para enviar la señal,
+[03:59] el resultado final acaba activando las mismas vías celulares?
+[04:02] Vamos con el tercer bloque. Nos metemos en el núcleo duro de la bioquímica
+[04:06] hemonológica, la vía YAKSTAD y su mecanismo intracellular.
+[04:09] Aprendeos esta secuencia paso a paso porque es vital. Primero, la citocina llega. Se
+[04:15] une a las cadenas del receptor y actúa como un pegamento, aproximándolas y estabilizándolas.
+[04:20] Segundo paso, al acercarse a estas cadenas, las guinas ASJAK que están asociadas a ellas
+[04:25] se fosforilan la una a la otra en un proceso de transactivación mutua. Y acto seguido,
+[04:30] fosforilan los residuos de tirosina del propio receptor.
+[04:32] Tercero, las proteínas STAT, que estaban flotando inactivas en el citoplasma,
+[04:37] reconocen esas tirosinas fosforiladas gracias a su dominio SH2. Se unen y entonces las
+[04:42] JAK las fosforilan a ellas también. Por último, los STAT fosforilados se sueltan,
+[04:47] se emparejan formando dímeros y viajan directamente al núcleo celular para alterar la transcripción
+[04:52] genética. Fijaos bien en el aspecto clave a nivel bioquímico. El receptor, por sí solo,
+[04:57] es incapaz de iniciar esto porque carece por completo de actividad kinasa intrínseca,
+[05:01] no puede añadir fosfatos a nada. Por eso depende de forma estricta e innegociable de
+[05:05] las kinas ASJAK que lleva enganchadas de forma no covalente en sus colácitos plasmáticas.
+[05:10] Son estas kinas ASJAK las verdaderas trabajadoras. Ellas crean los sitios de anclaje fosforilados
+[05:15] necesarios para que las proteínas STAT puedan acoplarse y llevar el mensaje hasta el núcleo.
+[05:19] Este punto específico marca la diferencia en los exámenes avanzados. La célula genera
+[05:24] respuestas distintas, determinando combinaciones únicas de proteínas JAK y STAT. Por ejemplo,
+[05:29] la interleucina 2, que es la señal fundamental para que un linfocito T proliferé, señaliza
+[05:34] específicamente a través de J1 y J3 para acabar activando de forma principal a STAT 5.
+[05:38] En cambio, si miramos al interferón GAMMA, este utiliza J1 y J2 para activar a STAT 1,
+[05:44] logrando así activar al macrófago. Es el mismo mecanismo básico, pero usando
+[05:48] combinaciones diferentes para lograr resultados fisiológicos completamente opuestos.
+[05:52] Claro, todo esto suena muy potente, pero no podemos dar una señal inflamatoria encendida
+[05:56] para siempre. Esta vía es tan sumamente eficiente que tiene que transcribir sus
+[06:00] propios frenos entre celulares. Aquí es donde entran las proteínas SOCKS. La propia vía
+[06:04] JAK-STAT hace que se sinteticen, y luego estas SOCKS actúan por retroalimentación negativa,
+[06:08] bloqueando físicamente en las kinasas JAK o compitiendo por los sitios de unión del receptor
+[06:12] para apagar la señal. Además, a nivel extracelular contamos con citocinas supresoras como la IR10,
+[06:18] que se encargan de limitar la intensidad y asegurar que la respuesta celular vuelva al reposo.
+[06:21] Kimiocinas y migración, lo que viene a ser el GPS de nuestras células inmunitarias.
+[06:26] Notemos que la nomencladura estructural de estas moléculas no es ningún capricho.
+[06:30] Se basa puramente en la posición de sus primeras cisteínas conservadas,
+[06:34] dándonos a las familias CC, CXC, CX3C y XC. Estas pequeñas proteínas actúan uniéndose
+[06:41] a receptores GPCR, ya sabéis, los que están acoplados a proteína G,
+[06:44] con sus clásicas 7-élices transmembrana. Al unirse desencadenan una coreografía
+[06:49] celular vital. Inician el rodamiento del leucocito por el endotelio,
+[06:52] luego provocan un aumento de afinidad brutal de las integrinas, como la LFA1,
+[06:56] para lograr una desión firme a moléculas como la ICAM1, y culminan con la diapédesis a través de
+[07:02] moléculas como CD31, permitiendo que la célula atraviesa el vaso y migre a favor del gradiente
+[07:07] de concentración. La regla de oro en este proceso es la absoluta selectividad. Una kimiocina no va
+[07:12] por ahí arrastrando células al azar. Tomemos como ejemplo la CXCL8, lo que antes se conocía
+[07:17] como interleucina 8. Esta kimiocina atrae pura y exclusivamente a los neutrófilos. ¿Por qué?
+[07:23] Pues porque son los neutrófilos los que tienen la exclusividad de expresar sus receptores específicos
+[07:27] CXCR1 y CXCR2. Si una célula circulante no expresa ese receptor concreto en su membrana,
+[07:33] sencillamente es sorda a esa llamada de emergencia, por mucha kimiocina que haya en el ambiente.
+[07:37] Y llegamos al último bloque, el quinto. Vamos a integrar todo esto y ver la red
+[07:42] celular en acción pura simulando una alerta de infección. Tenemos tres escenarios de
+[07:47] acción que ocurren casi simultáneamente, y es crucial entender la línea temporal. Veremos
+[07:51] como una señal de peligro que empieza de forma microscópica y totalmente localizada en un tejido
+[07:56] periférico, consigue traducirse en una estrategia de defensa sistémica a nivel multiorgánico.
+[08:00] Todo arranca en la fase inicial, en el propio tejido infectado. Allí, un macrófago residente
+[08:05] detecta los patrones moleculares de los patógenos, los PAMP, mediante sus receptores de reconocimiento
+[08:10] de patrones. En el instante en que eso ocurre se activa de golpe y secreta el clásico
+[08:14] trio proinflamatorio, TNF y L1 y la kimiocina CXCL8. Esa liberación masiva es la
+[08:20] sirena de alarma local que pone en marcha absolutamente toda la respuesta posterior.
+[08:24] Esa alarma local se propaga rápidamente al vaso sanguíneo más cercano. El TNF y la
+[08:29] IL1 actúan directamente sobre el endotelio vascular, activándolo para que expresen su
+[08:34] superficie una cantidad masiva de moléculas de adhesión. Y gracias a que ese endotelio
+[08:38] ahora es pegajoso, la kimiocina CXCL8 puede retener y guiar a los neutrófilos que
+[08:44] van circulando a toda velocidad por la sangre. Consiguen que se adhieran firmemente,
+[08:48] se salgan del vaso mediante extravasación y lleguen como refuerzos exactamente al foco
+[08:52] de la infección. Al mismo tiempo que pasa todo eso, en el ganglio
+[08:56] linfático más cercano se libra otra batalla crítica. La zula dendrítica ha llegado desde
+[09:01] el tejido y le está presentando el antígeno al infocito T colaborador, el TH. Este
+[09:05] infocito TH se activa y empieza a fabricar y secretar IL2, la cual actúa sobre el
+[09:10] mismo de forma autocrina para proliferar masivamente y crear un ejército de clones.
+[09:15] Pero cuidado, para que esta expansión no sea infinita, los linfocitos T reguladores, que
+[09:19] expresan niveles altísimos del receptor CD25, secuestran esa IL2, privando a los demás de
+[09:24] su combustible de crecimiento. Y encima liberan IL10 para suprimir y controlar la respuesta,
+[09:30] todo un ejercicio de equilibrio bioquímico. Y si observamos el cuadro completo, entendemos
+[09:34] perfectamente por qué el infocito TH se considera sin ninguna duda el auténtico
+[09:38] director de orquesta maestro de nuestra inmunidad. Fijaos cómo coordina todo.
+[09:43] Sua y potencia a las células B utilizando IL4. Activa furiosamente a los macrófagos utilizando
+[09:48] interferongama y recluta a los eosinófilos cuando hace falta segregando IL5. Absolutamente
+[09:54] toda la respuesta defensiva del organismo depende de que estas señales moleculares se integren
+[09:58] de forma perfecta. Conocer hasta el más mínimo detalle de estos engranajes
+[10:01] moleculares es lo que nos permite entender nuestra propia supervivencia, pero para
+[10:05] cerrar este análisis quiero dejarlos con una reflexión, un verdadero rompecabezas.
+[10:10] Si todo este sistema depende de una coincidencia tan exacta de receptores y de frenos tan precisos
+[10:14] como las SOCs o la IL10, ¿cómo es que los patógenos más evolucionados logran manipular
+[10:18] nuestra propia biología, utilizando precisamente estas vías reguladoras inhibitorias en nuestra
+[10:23] contra, para silenciar a las células antes incluso de queden la alarma?
+[10:26] Quedaos con esa encórnita. Hasta el próximo análisis.
