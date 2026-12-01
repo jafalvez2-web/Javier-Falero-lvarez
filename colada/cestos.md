@@ -5,6 +5,7 @@ Número de cestos: 3
 ## 🧺 Cesto 1 – Blancos y muy claros
 - Pantalón vaquero beige/crudo (manchas en la pierna: pretratar)
 - Camiseta 2.ª equipación España (blanca con detalles rojos, poliéster) — movida aquí desde el cesto 2 (del revés)
+- Sudadera crudo "AM1976" con letras azul marino (del revés; prueba del bastoncillo en las letras si no se ha lavado mucho)
 
 ## 🧺 Cesto 2 – Colores claros / medios
 - Toallas naranja (Decathlon, ¿microfibra?)
