@@ -1,0 +1,36 @@
+[00:00] Vamos con una de las vías que más caen el examen, la vía JAK-STAT, y la vamos a ver con su ejemplo estrella, la interleucina 2, el abono de los linfocitos T.
+[00:10] Empezamos por el problema de partida. Las citocinas de clase I, las hematopolletinas, tienen un receptor con un pequeño defecto.
+[00:18] Fijaos en lo que comparten, todas tienen una estructura de cuatro hélices alfa.
+[00:23] Su receptor tiene por fuera la región de homología de citocinas, con cuatro cisteinas conservadas y el motivo V-double, S-X-V-double, S que es como su carné de identidad.
+[00:34] Pero por dentro tiene una limitación, no tiene actividad kinasa, no puede poner fosfatos.
+[00:39] Y entonces que hace, lleva enganchada una enzima que fosforila por él, esa enzima es la JAK.
+[00:45] La vía tiene cuatro pasos, y conviene saberlos en orden. Primero, aproximar, las citocinas se unen y juntan las cadenas del receptor y con ellas, su JAK.
+[00:54] Segundo, fosforilar, las JAK quedan tan cerca que se fosforilan entre sí, se activan, y fosforilan las tirocinas de la cola del receptor.
+[01:02] Tercero, anclar, esas tirocinas fosforiladas son puntos de anclaje para los STAT, que se unen con su dominio SH2.
+[01:10] Y como ahora están junto a las JAK, también los fosforilan.
+[01:13] Y cuarto, los STAT fosforilados se sueltan, se unen de dos en dos formando dímeros y entran al núcleo a activar genes.
+[01:20] La idea clave, la citocina nunca entra en la célula, la señal se va pasando de una proteína a otra.
+[01:26] Ahora sigamos la señal de principio a fin, la citocina llega y se une al receptor.
+[01:32] El juntar las cadenas, las JAK se acercan, se fosforilan entre ellas y ponen fosfatos en las tirocinas del receptor.
+[01:39] Los STAT que esperaban en el citoplasma, se enganchan ahí, son fosforilados y forman dímeros.
+[01:44] Y el dímero entra en el núcleo y enciende los genes de respuesta.
+[01:48] En una frase, el receptor reconoce, la JAK fosforila y el STAT lleva la información al núcleo.
+[01:54] Vamos con el ejemplo que más pregunta la profesora, el receptor de la interleucina 2.
+[02:01] Este receptor tiene tres cadenas, alfa, que es CD25, beta y la gamma común, y la sensibilidad depende de cuántas estén montadas.
+[02:09] La cadena alfa sola capta la interleucina 2 con baja afinidad y no da señal.
+[02:14] Beta más gamma común forman un receptor de afinidad intermedia, es el de las NK y los T en reposo.
+[02:21] Las tres juntas forman el receptor de alta afinidad, que tienen los T y B activados y los linfocitos terreguladores.
+[02:29] Y esto explica cómo arranca la expansión, cuando el linfocito T se activa por su TCR hace dos cosas a la vez.
+[02:36] Empieza a fabricar interleucina 2 y empieza a expresarse de 25.
+[02:40] Así completa su receptor de alta afinidad y se vuelve muy sensible a su propia interleucina 2.
+[02:46] La señal va por JK1 y JK3 hasta STAT5 y el resultado es proliferación y supervivencia.
+[02:53] ¿Y quién pone el freno? Los terreguladores, que tienen muchísimo CD25, captan la interleucina 2 del medio
+[03:00] y al quitársela a los demás frenan a los T efectores.
+[03:03] Por eso decimos que la interleucina 2 actúa en cis sobre el propio linfocito y en trans sobre los vecinos.
+[03:10] Un último detalle clínico. La cadena gamma común forma parte del receptor de seis citocinas,
+[03:15] interleucina 2, 4, 7, 9, 15 y 21.
+[03:19] Así que si falla, no desaparecen las citocinas, desaparece la pieza que todas necesitan para dar su señal.
+[03:25] Sin interleucina 7 no hay linfocitos T, sin interleucina 15 no hay NK y los B no funcionan bien sin ayuda.
+[03:32] Es la X-STID ligada al cromosoma X.
+[03:35] Quedaos con esto, el receptor reconoce la YAC fosforila y el STAT lleva el mensaje al núcleo
+[03:41] y en la interleucina 2, cuantas más cadenas, más sensibilidad.

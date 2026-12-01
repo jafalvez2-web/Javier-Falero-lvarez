@@ -1,0 +1,419 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<style>
+@font-face { font-family: "Caveat"; font-weight: 400; src: url("node_modules/@fontsource/caveat/files/caveat-latin-400-normal.woff2"); }
+@font-face { font-family: "Caveat"; font-weight: 700; src: url("node_modules/@fontsource/caveat/files/caveat-latin-700-normal.woff2"); }
+@font-face { font-family: "Nunito"; font-weight: 400; src: url("node_modules/@fontsource/nunito/files/nunito-latin-400-normal.woff2"); }
+@font-face { font-family: "Nunito"; font-weight: 700; src: url("node_modules/@fontsource/nunito/files/nunito-latin-700-normal.woff2"); }
+@font-face { font-family: "Nunito"; font-weight: 800; src: url("node_modules/@fontsource/nunito/files/nunito-latin-800-normal.woff2"); }
+:root {
+  --papel: #fbfaf6; --cuadricula: #ecebe4; --tinta: #1f2430; --suave: #5b6170;
+  --verde: #2e7d5b; --verde-claro: #dff1e8; --morado: #6a3fa0; --morado-claro: #efe6fa;
+  --naranja: #f08a24; --naranja-claro: #fdebd6; --azul: #2f6fb0; --azul-claro: #e1edf9;
+  --rojo: #c8443a; --marcador: #ffe58a;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1280px; height: 720px; overflow: hidden; background: var(--papel); }
+body { font-family: "Nunito", sans-serif; color: var(--tinta); }
+#escenario { position: absolute; inset: 0; overflow: hidden;
+  background-color: var(--papel);
+  background-image: linear-gradient(var(--cuadricula) 1px, transparent 1px), linear-gradient(90deg, var(--cuadricula) 1px, transparent 1px);
+  background-size: 32px 32px; }
+.escena { position: absolute; inset: 0; opacity: 0; transform-origin: 50% 45%; will-change: transform, opacity; }
+.titulo { position: absolute; left: 56px; top: 30px; right: 56px; font-family: "Caveat"; font-weight: 700; font-size: 52px; line-height: 1; }
+.titulo svg { position: absolute; left: -6px; top: 52px; overflow: visible; }
+.cuerpo { position: absolute; left: 56px; right: 56px; top: 118px; bottom: 40px; }
+.diagrama .cuerpo { overflow: hidden; left: 30px; right: 30px; padding: 0 26px; }
+.diagrama .lienzo { will-change: transform; }
+.el { opacity: 0; }
+mark.hl { color: inherit; background: linear-gradient(transparent 55%, var(--marcador) 55%) no-repeat; background-size: 0% 100%; padding: 0 2px; }
+b, strong { font-weight: 800; }
+.c-verde { color: var(--verde); } .c-morado { color: var(--morado); } .c-naranja { color: var(--naranja); } .c-rojo { color: var(--rojo); } .c-azul { color: var(--azul); }
+.rough { position: absolute; inset: 0; overflow: visible; pointer-events: none; }
+
+/* PORTADA */
+.portada .grande { position: absolute; left: 80px; top: 170px; width: 640px; font-family: "Caveat"; font-weight: 700; font-size: 92px; line-height: .95; }
+.portada .sub { position: absolute; left: 84px; top: 470px; width: 600px; font-size: 26px; color: var(--suave); }
+.portada .etiqueta { position: absolute; left: 84px; top: 110px; font-weight: 800; letter-spacing: .12em; font-size: 18px; color: var(--morado); text-transform: uppercase; }
+.portada .dibujo { position: absolute; right: 60px; top: 110px; width: 470px; height: 470px; }
+
+/* SECCIÓN */
+.seccion .banda { position: absolute; left: 0; top: 0; bottom: 0; width: 430px; background: var(--naranja); }
+.seccion .num { position: absolute; left: 70px; top: 150px; font-family: "Caveat"; font-weight: 700; font-size: 380px; line-height: 1; color: #fff; }
+.seccion .tarjeta { position: absolute; left: 360px; top: 230px; width: 820px; min-height: 250px; background: #fff; border-radius: 28px; padding: 46px 56px; box-shadow: 10px 12px 0 rgba(0,0,0,.12); }
+.seccion .tarjeta h1 { font-family: "Caveat"; font-weight: 700; font-size: 74px; line-height: 1; }
+.seccion .tarjeta p { margin-top: 18px; font-size: 28px; color: var(--suave); }
+
+/* PASOS */
+.pasos .fila { position: absolute; left: 0; right: 0; top: 40px; display: flex; gap: 36px; align-items: stretch; }
+.pasos .paso { position: relative; flex: 1; min-height: 330px; box-shadow: 6px 8px 0 rgba(0,0,0,.07); padding: 26px 22px 22px; background: #fff; border-radius: 18px; }
+.pasos .paso .n { font-family: "Caveat"; font-weight: 700; font-size: 58px; line-height: .8; color: var(--naranja); }
+.pasos .paso h3 { font-family: "Caveat"; font-weight: 700; font-size: 40px; line-height: 1; margin: 8px 0 14px; }
+.pasos .paso p { font-size: 24px; line-height: 1.35; }
+.pasos .paso .ico { height: 110px; margin-top: 16px; position: relative; }
+.pasos .flecha { position: absolute; top: 210px; width: 36px; height: 30px; }
+.pasos .pie { position: absolute; left: 0; right: 0; bottom: 6px; text-align: center; font-size: 26px; }
+
+/* LISTA */
+.lista ul { list-style: none; position: absolute; left: 20px; right: 20px; top: 10px; }
+.lista li { position: relative; font-size: 32px; line-height: 1.3; padding: 16px 0 16px 64px; }
+.lista li .chk { position: absolute; left: 6px; top: 12px; width: 40px; height: 40px; }
+
+/* TABLA */
+.tabla table { position: absolute; left: 0; right: 0; top: 6px; width: 100%; border-collapse: separate; border-spacing: 0 12px; font-size: 27px; }
+.tabla th { text-align: left; font-family: "Caveat"; font-size: 40px; padding: 4px 16px; color: var(--morado); }
+.tabla td { background: #fff; padding: 16px 18px; line-height: 1.25; }
+.tabla td:first-child { border-radius: 12px 0 0 12px; font-weight: 800; }
+.tabla td:last-child { border-radius: 0 12px 12px 0; }
+
+/* COMPARACIÓN */
+.comparacion .col { position: absolute; top: 10px; bottom: 30px; width: 545px; padding: 30px 34px; border-radius: 22px; }
+.comparacion .col.izq { left: 0; background: var(--verde-claro); }
+.comparacion .col.der { right: 0; background: var(--morado-claro); }
+.comparacion h3 { font-family: "Caveat"; font-weight: 700; font-size: 48px; line-height: 1; margin-bottom: 16px; }
+.comparacion .izq h3 { color: var(--verde); } .comparacion .der h3 { color: var(--morado); }
+.comparacion li { font-size: 28px; line-height: 1.3; margin: 0 0 14px 26px; }
+
+/* FRASE */
+.frase .bocadillo { position: absolute; left: 150px; right: 150px; top: 170px; min-height: 280px; background: #fff; border-radius: 30px; padding: 56px 70px; box-shadow: 10px 12px 0 var(--naranja); font-size: 46px; line-height: 1.3; font-weight: 700; }
+.frase .bocadillo .comillas { position: absolute; left: 26px; top: 2px; font-family: "Caveat"; font-size: 120px; color: var(--naranja); }
+
+/* DIAGRAMA */
+.diagrama .lienzo { position: absolute; inset: 0; }
+.diagrama .nodo { position: absolute; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; font-weight: 800; font-size: 25px; line-height: 1.12; padding: 8px; }
+.diagrama .nodo small { display: block; margin-top: 3px; font-weight: 600; font-size: 17px; color: var(--suave); }
+.diagrama .etq { position: absolute; font-family: "Caveat"; font-size: 27px; font-weight: 700; color: var(--suave); white-space: nowrap; transform: translate(-50%, -50%); background: var(--papel); padding: 0 4px; }
+.diagrama .nota { position: absolute; left: 0; right: 0; bottom: 0; font-size: 25px; text-align: center; }
+
+/* SUBTÍTULOS opcionales */
+#sub { position: absolute; left: 140px; right: 140px; bottom: 14px; text-align: center; font-size: 22px; color: #fff; background: rgba(20,22,30,.72); border-radius: 10px; padding: 6px 14px; display: none; }
+#marca { position: absolute; right: 14px; bottom: 8px; font-size: 13px; color: #b9b7ad; }
+</style>
+</head>
+<body>
+<div id="escenario"></div>
+<div id="sub"></div>
+<div id="marca"></div>
+<script src="node_modules/roughjs/bundled/rough.js"></script>
+<script>
+"use strict";
+const NS = "http://www.w3.org/2000/svg";
+const COLORES = { verde: "#2e7d5b", morado: "#6a3fa0", naranja: "#f08a24", azul: "#2f6fb0", rojo: "#c8443a", tinta: "#1f2430", gris: "#8b8f99" };
+const FONDOS = { verde: "#dff1e8", morado: "#efe6fa", naranja: "#fdebd6", azul: "#e1edf9", rojo: "#f9e0dd", tinta: "#ffffff", gris: "#f1f1ee" };
+const T_APARECE = 0.55, T_DIBUJA = 0.9;
+let ESTADO = null;
+
+function esc(s) { return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;"); }
+// **texto** → marcador amarillo animado; [verde]texto[/] → color
+function md(s) {
+  return esc(s)
+    .replace(/([A-Za-zα-ωγ]+-[A-Za-z0-9αβγκλ]+[A-Za-z0-9]*)/g, '<span style="white-space:nowrap">$1</span>')
+    .replace(/\*\*(.+?)\*\*/g, '<mark class="hl">$1</mark>')
+    .replace(/\[(verde|morado|naranja|rojo|azul)\](.+?)\[\/\]/g, '<span class="c-$1">$2</span>');
+}
+function nuevoSvg(w, h, cls) {
+  const s = document.createElementNS(NS, "svg");
+  s.setAttribute("width", w); s.setAttribute("height", h); s.setAttribute("viewBox", `0 0 ${w} ${h}`);
+  if (cls) s.setAttribute("class", cls);
+  return s;
+}
+function preparaTrazo(g) { // para la animación de «dibujado»
+  g.querySelectorAll("path").forEach(p => {
+    const L = p.getTotalLength ? p.getTotalLength() : 0;
+    p.dataset.len = L; p.style.strokeDasharray = L; p.style.strokeDashoffset = L;
+  });
+  g.classList.add("trazo");
+  return g;
+}
+function caja(rc, svg, x, y, w, h, color, forma, semilla) {
+  const op = { stroke: COLORES[color] || color, strokeWidth: 2.4, roughness: 1.3, seed: semilla,
+               fill: FONDOS[color] || "#fff", fillStyle: "solid" };
+  const g = forma === "ovalo" ? rc.ellipse(x + w / 2, y + h / 2, w, h, op)
+          : forma === "circulo" ? rc.circle(x + w / 2, y + h / 2, Math.min(w, h), op)
+          : rc.rectangle(x, y, w, h, op);
+  svg.appendChild(g); return g;
+}
+function flecha(rc, svg, x1, y1, x2, y2, color, semilla, curva) {
+  const g = document.createElementNS(NS, "g");
+  const op = { stroke: COLORES[color] || color, strokeWidth: 2.6, roughness: 1.1, seed: semilla };
+  let mx = (x1 + x2) / 2, my = (y1 + y2) / 2;
+  if (curva) { const dx = x2 - x1, dy = y2 - y1; mx -= dy * curva; my += dx * curva; }
+  g.appendChild(rc.curve([[x1, y1], [mx, my], [x2, y2]], op));
+  const a = Math.atan2(y2 - my, x2 - mx), L = 16;
+  g.appendChild(rc.linearPath([[x2 - L * Math.cos(a - .45), y2 - L * Math.sin(a - .45)], [x2, y2], [x2 - L * Math.cos(a + .45), y2 - L * Math.sin(a + .45)]], op));
+  svg.appendChild(g); return g;
+}
+function subrayado(contenedor, ancho, semilla) {
+  const svg = nuevoSvg(ancho + 20, 24);
+  const rc = rough.svg(svg);
+  const g = rc.curve([[0, 10], [ancho * .5, 14], [ancho, 8]], { stroke: COLORES.naranja, strokeWidth: 4, roughness: 1.5, seed: semilla });
+  svg.appendChild(g); contenedor.appendChild(svg);
+  return preparaTrazo(g);
+}
+function dibujoCelula(svg, rc, s) { // ilustración genérica para la portada
+  const g = document.createElementNS(NS, "g");
+  g.appendChild(rc.circle(235, 235, 330, { stroke: COLORES.morado, strokeWidth: 3, fill: FONDOS.morado, fillStyle: "hachure", hachureGap: 9, seed: s }));
+  g.appendChild(rc.circle(225, 240, 120, { stroke: COLORES.morado, strokeWidth: 3, fill: "#fff", fillStyle: "solid", seed: s + 1 }));
+  const recep = [[235, 70], [400, 235], [235, 400], [70, 235], [352, 118], [118, 352]];
+  recep.forEach(([x, y], i) => {
+    const a = Math.atan2(y - 235, x - 235), c = Math.cos(a), si = Math.sin(a);
+    g.appendChild(rc.linearPath([[x, y], [x + 36 * c, y + 36 * si]], { stroke: COLORES.verde, strokeWidth: 4, seed: s + 2 + i }));
+    g.appendChild(rc.linearPath([[x + 36 * c - 14 * si, y + 36 * si + 14 * c], [x + 36 * c, y + 36 * si], [x + 36 * c + 14 * si, y + 36 * si - 14 * c]], { stroke: COLORES.verde, strokeWidth: 4, seed: s + 9 + i }));
+  });
+  [[430, 60], [455, 110], [30, 420], [60, 455], [420, 420], [20, 70]].forEach(([x, y], i) =>
+    g.appendChild(rc.circle(x, y, 18, { stroke: COLORES.naranja, fill: FONDOS.naranja, fillStyle: "solid", seed: s + 20 + i })));
+  svg.appendChild(g); return g;
+}
+
+/* ---------- construcción de escenas ---------- */
+function registra(lista, nodo, cue, tipo) { nodo.classList.add("el"); lista.push({ nodo, cue, tipo: tipo || "aparece" }); }
+
+function construye(esc_, i, cues) {
+  const d = document.createElement("div");
+  d.className = "escena " + esc_.tipo;
+  const anim = []; // {nodo, cue, tipo}
+  const s0 = 100 * (i + 1);
+  const cueDe = (clave, porDefecto) => (cues[clave] !== undefined ? cues[clave] : porDefecto);
+
+  if (esc_.titulo && !["portada", "seccion", "frase"].includes(esc_.tipo)) {
+    const t = document.createElement("div"); t.className = "titulo"; t.innerHTML = md(esc_.titulo);
+    d.appendChild(t); anim.push({ nodo: t, cue: 0, tipo: "escribe", dur: 0.8 }); t.classList.add("el");
+    anim.push({ nodo: subrayado(t, Math.min(1100, 26 * esc_.titulo.length), s0), cue: 0.25, tipo: "dibuja" });
+  }
+  const cuerpo = document.createElement("div"); cuerpo.className = "cuerpo";
+
+  if (esc_.tipo === "portada") {
+    d.innerHTML = `<div class="etiqueta">${md(esc_.etiqueta || "")}</div><div class="grande">${md(esc_.titulo)}</div><div class="sub">${md(esc_.subtitulo || "")}</div>`;
+    const dib = document.createElement("div"); dib.className = "dibujo"; d.appendChild(dib);
+    const svg = nuevoSvg(470, 470); dib.appendChild(svg);
+    anim.push({ nodo: preparaTrazo(dibujoCelula(svg, rough.svg(svg), s0)), cue: 0.2, tipo: "dibuja", dur: 2.2 });
+    registra(anim, d.querySelector(".etiqueta"), 0); registra(anim, d.querySelector(".grande"), 0.3); registra(anim, d.querySelector(".sub"), cueDe("sub", 0.9));
+  }
+  else if (esc_.tipo === "seccion") {
+    d.innerHTML = `<div class="banda"></div><div class="num">${esc(esc_.numero || "")}</div><div class="tarjeta"><h1>${md(esc_.titulo)}</h1><p>${md(esc_.subtitulo || "")}</p></div>`;
+    anim.push({ nodo: d.querySelector(".banda"), cue: 0, tipo: "barre" });
+    registra(anim, d.querySelector(".num"), 0.2); registra(anim, d.querySelector(".tarjeta"), 0.35, "sube");
+  }
+  else if (esc_.tipo === "pasos") {
+    const fila = document.createElement("div"); fila.className = "fila"; cuerpo.appendChild(fila);
+    esc_.pasos.forEach((p, k) => {
+      const c = document.createElement("div"); c.className = "paso";
+      c.innerHTML = `<div class="n">${k + 1}</div><h3>${md(p.titulo)}</h3><p>${md(p.texto || "")}</p>`;
+      fila.appendChild(c); registra(anim, c, cueDe(k, 0), "sube");
+    });
+    if (esc_.pie) { const pie = document.createElement("div"); pie.className = "pie"; pie.innerHTML = md(esc_.pie); cuerpo.appendChild(pie); registra(anim, pie, cueDe("pie", 0)); }
+  }
+  else if (esc_.tipo === "lista") {
+    const ul = document.createElement("ul"); cuerpo.appendChild(ul);
+    esc_.items.forEach((it, k) => {
+      const li = document.createElement("li"); li.innerHTML = md(it);
+      const svg = nuevoSvg(40, 40, "chk"); const rc = rough.svg(svg);
+      const g = rc.linearPath([[6, 22], [16, 32], [36, 6]], { stroke: COLORES.verde, strokeWidth: 4.5, roughness: 1.2, seed: s0 + k });
+      svg.appendChild(g); li.appendChild(svg); ul.appendChild(li);
+      registra(anim, li, cueDe(k, 0));
+      anim.push({ nodo: preparaTrazo(g), cue: cueDe(k, 0) + 0.15, tipo: "dibuja", dur: 0.5 });
+    });
+  }
+  else if (esc_.tipo === "tabla") {
+    const tb = document.createElement("table");
+    tb.innerHTML = "<thead><tr>" + esc_.columnas.map(c => `<th>${md(c)}</th>`).join("") + "</tr></thead>";
+    const tbody = document.createElement("tbody"); tb.appendChild(tbody);
+    esc_.filas.forEach((f, k) => {
+      const tr = document.createElement("tr"); tr.innerHTML = f.map(c => `<td>${md(c)}</td>`).join("");
+      tbody.appendChild(tr); registra(anim, tr, cueDe(k, 0));
+    });
+    cuerpo.appendChild(tb); registra(anim, tb.querySelector("thead tr"), 0);
+  }
+  else if (esc_.tipo === "comparacion") {
+    ["izq", "der"].forEach(lado => {
+      const col = document.createElement("div"); col.className = "col " + lado; const datos = esc_[lado];
+      col.innerHTML = `<h3>${md(datos.titulo)}</h3><ul>` + datos.items.map(x => `<li>${md(x)}</li>`).join("") + "</ul>";
+      cuerpo.appendChild(col); registra(anim, col, cueDe(lado, 0), "sube");
+    });
+  }
+  else if (esc_.tipo === "frase") {
+    d.innerHTML = `<div class="bocadillo"><span class="comillas">“</span>${md(esc_.texto)}</div>`;
+    registra(anim, d.querySelector(".bocadillo"), 0.2, "sube");
+  }
+  else if (esc_.tipo === "diagrama") {
+    const lz = document.createElement("div"); lz.className = "lienzo"; cuerpo.appendChild(lz);
+    const W = 1168, H = esc_.nota ? 500 : 562;
+    const svg = nuevoSvg(W, H, "rough"); lz.appendChild(svg); const rc = rough.svg(svg);
+    const pos = {};
+    (esc_.nodos || []).forEach((n, k) => {
+      const w = n.w || 210, h = n.h || 96, x = n.x * W - w / 2, y = n.y * H - h / 2;
+      pos[n.id] = { x, y, w, h, cx: x + w / 2, cy: y + h / 2 };
+      const g = caja(rc, svg, x, y, w, h, n.color || "azul", n.forma, s0 + k);
+      const lab = document.createElement("div"); lab.className = "nodo";
+      Object.assign(lab.style, { left: x + "px", top: y + "px", width: w + "px", height: h + "px" });
+      lab.innerHTML = md(n.texto) + (n.sub ? `<small>${md(n.sub)}</small>` : "");
+      lz.appendChild(lab);
+      const c = cueDe(n.id, 0);
+      anim.push({ nodo: preparaTrazo(g), cue: c, tipo: "dibuja", dur: 0.7, relleno: true });
+      registra(anim, lab, c + 0.25);
+      const anillo = document.createElementNS(NS, "ellipse");
+      anillo.setAttribute("cx", x + w / 2); anillo.setAttribute("cy", y + h / 2); anillo.setAttribute("fill", "none");
+      anillo.setAttribute("stroke", COLORES[n.color || "azul"] || n.color); anillo.setAttribute("stroke-width", 4); anillo.setAttribute("opacity", 0);
+      svg.appendChild(anillo);
+      const pulsos = (cues["!" + n.id + "#"] || []).concat(n.pulso === false ? [] : [c + 0.3]);
+      anim.push({ nodo: anillo, cue: 0, tipo: "pulso", veces: pulsos, w, h });
+      anim.push({ nodo: lab, cue: 0, tipo: "late", veces: (cues["!" + n.id + "#"] || []) });
+    });
+    const borde = (p, hacia) => { // punto del borde del nodo en dirección a otro
+      const dx = hacia.cx - p.cx, dy = hacia.cy - p.cy;
+      const t = Math.min(Math.abs((p.w / 2 + 6) / (dx || 1e-6)), Math.abs((p.h / 2 + 6) / (dy || 1e-6)));
+      return [p.cx + dx * t, p.cy + dy * t];
+    };
+    (esc_.flechas || []).forEach((f0, k) => {
+      const f = Array.isArray(f0) ? { de: f0[0], a: f0[1], etq: f0[2], color: f0[3], curva: f0[4] } : f0;
+      const a = f.de, b = f.a, etq = f.etq, color = f.color, curva = f.curva; const A = pos[a], B = pos[b];
+      if (!A || !B) return;
+      const [x1, y1] = borde(A, B), [x2, y2] = borde(B, A);
+      const g = flecha(rc, svg, x1, y1, x2, y2, color || "tinta", s0 + 50 + k, curva || 0);
+      const clave = `${a}>${b}`;
+      const c = cueDe(clave, Math.max(cueDe(a, 0), cueDe(b, 0)) + 0.4);
+      anim.push({ nodo: preparaTrazo(g), cue: c, tipo: "dibuja", dur: 0.7 });
+      if (f.flujo !== false) { // moléculas que viajan por la flecha una vez dibujada
+        let mx = (x1 + x2) / 2, my = (y1 + y2) / 2; const cv = curva || 0;
+        if (cv) { mx -= (y2 - y1) * cv; my += (x2 - x1) * cv; }
+        const cx = 2 * mx - (x1 + x2) / 2, cy = 2 * my - (y1 + y2) / 2;
+        const n = f.flujo === true ? 3 : (f.flujo || 2);
+        for (let q = 0; q < n; q++) {
+          const pt = document.createElementNS(NS, "circle"); pt.setAttribute("r", f.radio || 6);
+          pt.setAttribute("fill", COLORES[f.particula || color] || COLORES.naranja); pt.setAttribute("opacity", 0);
+          svg.appendChild(pt);
+          anim.push({ nodo: pt, cue: c + 0.7, tipo: "viaja", fase: q / n, periodo: f.periodo || 1.8, P: [x1, y1, cx, cy, x2, y2] });
+        }
+      }
+      if (etq) {
+        const e = document.createElement("div"); e.className = "etq"; e.innerHTML = md(etq);
+        const cv = curva || 0, Lg = Math.hypot(x2 - x1, y2 - y1) || 1;
+        const nx = (y2 - y1) / Lg, ny = -(x2 - x1) / Lg; // normal: separa la etiqueta de la flecha
+        const sg = ny > 0 ? -1 : 1;
+        let ex = (x1 + x2) / 2 - (y2 - y1) * cv * .5 + sg * nx * 22, ey = (y1 + y2) / 2 + (x2 - x1) * cv * .5 + sg * ny * 22;
+        if (Math.abs(y2 - y1) < 30 && Lg < 150) ey = Math.min(A.y, B.y) - 18; // hueco corto en horizontal: encima de las cajas
+        if (Math.abs(x2 - x1) < 30 && Lg < 150) { ex = Math.max(A.x + A.w, B.x + B.w) - 10; e.style.transform = "translate(0,-50%)"; }
+        e.style.left = ex + "px"; e.style.top = ey + "px";
+        lz.appendChild(e); registra(anim, e, c + 0.35);
+      }
+    });
+    if (esc_.nota) { const n = document.createElement("div"); n.className = "nota"; n.innerHTML = md(esc_.nota); cuerpo.appendChild(n); registra(anim, n, cueDe("nota", 0)); }
+  }
+  if (cuerpo.childNodes.length) d.appendChild(cuerpo);
+  // marcadores amarillos: aparecen un poco después que su elemento
+  anim.slice().forEach(a => {
+    if (a.tipo === "dibuja") return;
+    a.nodo.querySelectorAll && a.nodo.querySelectorAll("mark.hl").forEach((m, j) => anim.push({ nodo: m, cue: a.cue + 0.5 + 0.3 * j, tipo: "marca" }));
+  });
+  return { div: d, anim };
+}
+
+/* moléculas decorativas que flotan despacio en el fondo */
+function decorado(div, i) {
+  const svg = nuevoSvg(1280, 720, "rough"); svg.style.zIndex = -1; div.insertBefore(svg, div.firstChild);
+  let s = 9301 * (i + 7); const rnd = () => ((s = (s * 16807) % 2147483647) / 2147483647);
+  const cols = ["#f08a24", "#6a3fa0", "#2e7d5b", "#2f6fb0"];
+  const lista = [];
+  for (let k = 0; k < 9; k++) {
+    const c = document.createElementNS(NS, "circle");
+    c.setAttribute("r", 3 + rnd() * 6); c.setAttribute("fill", cols[k % 4]); c.setAttribute("opacity", 0.13 + rnd() * 0.1);
+    svg.appendChild(c); lista.push({ c, x: rnd() * 1280, y: rnd() * 720, vx: (rnd() - .5) * 14, vy: (rnd() - .5) * 10, f: rnd() * 6 });
+  }
+  div._deco = lista;
+}
+
+/* ---------- API para el renderizador ---------- */
+window.inicia = function (guion, linea) {
+  const esc_ = document.getElementById("escenario");
+  ESTADO = { escenas: [], linea, subs: !!guion.subtitulos };
+  document.getElementById("marca").textContent = guion.marca || "";
+  guion.escenas.forEach((e, i) => {
+    const L = linea.escenas[i];
+    const cues = {}; // clave → segundos desde el inicio de la escena
+    const camara = [];
+    L.beats.forEach((b, j) => {
+      const bt = e.beats[j], ini = b.ini - L.ini;
+      if (bt.camara) camara.push({ t: ini, ...bt.camara });
+      (Array.isArray(bt.pulso) ? bt.pulso : bt.pulso ? [bt.pulso] : []).forEach(id => (cues["!" + id + "#"] = (cues["!" + id + "#"] || []).concat([ini + 0.2])));
+      const m = bt.muestra; if (m === undefined) return;
+      (Array.isArray(m) ? m : [m]).forEach(k => { if (cues[k] === undefined) cues[k] = ini; });
+    });
+    const { div, anim } = construye(e, i, cues);
+    esc_.appendChild(div);
+    ESTADO.escenas.push({ div, anim, ini: L.ini, fin: L.fin, beats: L.beats, textos: e.beats.map(b => b.texto), camara, cuerpo: div.querySelector(".lienzo") || div.querySelector(".cuerpo") });
+    decorado(div, i);
+  });
+  document.querySelectorAll(".trazo path").forEach(p => { const L = p.getTotalLength(); p.dataset.len = L; p.style.strokeDasharray = L; p.style.strokeDashoffset = L; });
+  return document.fonts.ready.then(() => true);
+};
+const suave = x => x <= 0 ? 0 : x >= 1 ? 1 : x * x * (3 - 2 * x);
+window.situa = function (t) {
+  const TR = 0.45;
+  ESTADO.escenas.forEach((E, i) => {
+    const visible = t >= E.ini - TR && t < E.fin + TR;
+    E.div.style.display = visible ? "block" : "none";
+    if (!visible) return;
+    const lt = t - E.ini, dur = E.fin - E.ini;
+    const entra = suave((t - E.ini + TR) / TR), sale = 1 - suave((t - E.fin) / TR);
+    E.div.style.opacity = Math.min(entra, sale);
+    const zoom = 1 + 0.03 * Math.max(0, Math.min(1, lt / Math.max(dur, 1)));
+    E.div.style.transform = `scale(${zoom}) translateX(${(1 - entra) * 40}px)`;
+    if (E.cuerpo && E.camara.length) { // cámara: acerca/aleja y desplaza suavemente entre frases
+      let ant = { t: 0, x: .5, y: .5, z: 1 }, sig = null;
+      E.camara.forEach(k => { if (k.t <= lt) ant = { ...ant, ...k }; });
+      const prev = [{ t: 0, x: .5, y: .5, z: 1 }].concat(E.camara).filter(k => k.t <= lt);
+      const base = prev.length > 1 ? { x: .5, y: .5, z: 1, ...prev[prev.length - 2] } : ant;
+      const q = suave((lt - ant.t) / 1.1);
+      const x = base.x + (ant.x - base.x) * q, y = base.y + (ant.y - base.y) * q, z = (base.z || 1) + ((ant.z || 1) - (base.z || 1)) * q;
+      const W = E.cuerpo.offsetWidth, H = E.cuerpo.offsetHeight;
+      const lim = (v) => Math.min(1 - 0.5 / z, Math.max(0.5 / z, v));
+      E.cuerpo.style.transformOrigin = "0 0";
+      E.cuerpo.style.transform = `translate(${W / 2 - lim(x) * W * z}px, ${H / 2 - lim(y) * H * z}px) scale(${z})`;
+    }
+    (E.div._deco || []).forEach(m => {
+      const xx = (m.x + m.vx * t + 30 * Math.sin(t * 0.4 + m.f) + 1400) % 1340 - 30, yy = (m.y + m.vy * t + 20 * Math.cos(t * 0.35 + m.f) + 800) % 780 - 30;
+      m.c.setAttribute("cx", xx); m.c.setAttribute("cy", yy);
+    });
+    E.anim.forEach(a => {
+      const p = suave((lt - a.cue) / (a.dur || (a.tipo === "dibuja" ? T_DIBUJA : T_APARECE)));
+      if (a.tipo === "escribe") { a.nodo.style.opacity = p > 0 ? 1 : 0; a.nodo.style.clipPath = `inset(-20px ${(1 - p) * 100}% -40px -20px)`; }
+      else if (a.tipo === "aparece") { a.nodo.style.opacity = p; a.nodo.style.transform = `translateY(${(1 - p) * 14}px)`; }
+      else if (a.tipo === "sube") { a.nodo.style.opacity = p; a.nodo.style.transform = `translateY(${(1 - p) * 40}px) scale(${0.96 + 0.04 * p})`; }
+      else if (a.tipo === "barre") { a.nodo.style.transform = `scaleY(${p})`; a.nodo.style.transformOrigin = "top"; }
+      else if (a.tipo === "marca") { a.nodo.style.backgroundSize = `${p * 100}% 100%`; }
+      else if (a.tipo === "viaja") {
+        if (lt < a.cue) { a.nodo.setAttribute("opacity", 0); return; }
+        const u = (((lt - a.cue) / a.periodo) + a.fase) % 1, [x1, y1, cx, cy, x2, y2] = a.P, v = 1 - u;
+        a.nodo.setAttribute("cx", v * v * x1 + 2 * v * u * cx + u * u * x2);
+        a.nodo.setAttribute("cy", v * v * y1 + 2 * v * u * cy + u * u * y2);
+        a.nodo.setAttribute("opacity", Math.min(1, (lt - a.cue) / 0.4) * Math.sin(Math.PI * u) * 0.95);
+      }
+      else if (a.tipo === "pulso") {
+        let op = 0, k = 1;
+        a.veces.forEach(v => { const q = (lt - v) / 0.9; if (q >= 0 && q < 1) { op = 0.8 * (1 - q); k = 1 + 0.35 * q; } });
+        a.nodo.setAttribute("opacity", op); a.nodo.setAttribute("rx", a.w / 2 * k + 6); a.nodo.setAttribute("ry", a.h / 2 * k + 6);
+      }
+      else if (a.tipo === "late") {
+        let k = 1; a.veces.forEach(v => { const q = (lt - v) / 0.6; if (q >= 0 && q < 1) k = 1 + 0.12 * Math.sin(Math.PI * q); });
+        a.nodo.style.transform = `scale(${k})`;
+      }
+      else if (a.tipo === "dibuja") {
+        a.nodo.querySelectorAll("path").forEach(pa => {
+          const L = +pa.dataset.len; pa.style.strokeDashoffset = L * (1 - p);
+          if (a.relleno && pa.getAttribute("fill") && pa.getAttribute("fill") !== "none") { pa.style.strokeDashoffset = 0; pa.style.opacity = p; }
+        });
+      }
+    });
+  });
+  if (ESTADO.subs) {
+    let txt = "";
+    ESTADO.escenas.forEach(E => E.beats.forEach((b, j) => { if (t >= b.ini && t < b.fin) txt = E.textos[j]; }));
+    const s = document.getElementById("sub"); s.style.display = txt ? "block" : "none"; s.textContent = txt.replace(/\*\*/g, "");
+  }
+  return true;
+};
+</script>
+</body>
+</html>

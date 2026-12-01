@@ -9,3 +9,5 @@ Cuando Javier pida algo de **Química General** (cualquier tema: explicar, repas
 Material del 2.º parcial: Tema 7 en `tema7/` y `transcripciones/tema07_*`; los temas 8–12 están pendientes.
 
 Cuando Javier pida algo de **NotebookLM** (vídeos, audios, cuestionarios a partir de sus apuntes, o mejorar un prompt), actúa siguiendo `.claude/agents/notebooklm-videos.md`: lee `notebooklm/guia_notebooklm.md`, `notebooklm/plantillas_prompts.md` y `notebooklm/registro.md` (lo aprendido en pruebas reales).
+
+Cuando Javier pida **un vídeo hecho por nosotros** (no de NotebookLM) de un tema o apartado, sigue `.claude/agents/creador-videos.md`: motor en `herramientas/video/` (guion JSON → voz → animación → MP4) y guiones en `videos/`.

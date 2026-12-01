@@ -1,0 +1,10 @@
+{
+  "name": "videos-explicativos",
+  "private": true,
+  "description": "Genera vídeos explicativos tipo pizarra (guion JSON → voz + animación → MP4)",
+  "dependencies": {
+    "@fontsource/caveat": "^5.3.0",
+    "@fontsource/nunito": "^5.3.0",
+    "roughjs": "^4.6.6"
+  }
+}

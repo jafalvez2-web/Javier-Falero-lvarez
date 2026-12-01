@@ -1,0 +1,6 @@
+Fuente: vídeo propio prueba_jakstat_il2 (motor herramientas/video)
+Duración: 3 min 45 s
+Hojas de fotogramas: 7 (en el scratchpad, no se suben a git)
+Palabras narradas: 629
+Ritmo: 167 palabras/min
+Modelo: faster-whisper small (puede confundir siglas: revisar IL-, STAT, CXCL…)
