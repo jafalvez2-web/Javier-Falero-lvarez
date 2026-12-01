@@ -10,6 +10,8 @@ Número de cestos: 3
 - Sudadera crudo "AM1976" con letras azul marino
 - Camiseta 2.ª equipación España (blanca con detalles rojos, poliéster)
 - Camiseta de fútbol turquesa/negra "AMRO" (poliéster sublimado)
+- Sudadera crudo "BROOKLYN New York" (letras marino y granate estampadas; manchas: pretratar; del revés, sin secadora)
+- Sudadera crudo lisa con texto pequeño (manchas: pretratar)
 
 ## 🧺 Cesto 3 – Oscuros (frío/30 °C, del revés)
 - Vaquero azul claro lavado (manchas en las piernas: pretratar)
