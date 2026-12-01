@@ -1,0 +1,234 @@
+[00:00] Arrancamos este repaso fundamental del tema 13 de Inmunología.
+[00:03] Vamos a meternos de lleno a descifrar el lenguaje molecular de las células,
+[00:06] usando un esquema clarísimo.
+[00:08] Las células hablan, escuchan, la señal viaja y por supuesto se frena.
+[00:12] Esta es, literalmente, la base de absolutamente toda la red de comunicación
+[00:16] de nuestro sistema inmunitario.
+[00:18] Para no perdernos, nuestro mapa mental de hoy será el siguiente.
+[00:21] Veremos los fundamentos de esta comunicación,
+[00:23] pasaremos a la vía JAK-STAT, luego a TNFR1 y la apoptosis por FAS,
+[00:28] después toca el inflamasoma, la vía del receptor de IL-1,
+[00:32] y cerraremos con la extravasación y los frenos del sistema.
+[00:34] Paso a paso para arrasar en ese examen.
+[00:37] Entonces, surge la gran pregunta.
+[00:39] ¿Cómo demonios integran las células inmunitarias tantísimas señales
+[00:43] sin desatar un caos sistémico por todo el cuerpo?
+[00:46] Hay que descerrar ya mismo un mito.
+[00:48] Comunicación por citocinas no es sinónimo automático de inflamación.
+[00:51] ¿Qué va?
+[00:52] En realidad es una red hiperregulada,
+[00:54] llena de señales activadoras, reguladoras e inhibitorias
+[00:57] que dependen 100% del contexto.
+[01:00] Los fundamentos de la comunicación.
+[01:02] Vamos a fijar las reglas básicas de cómo se coordina todo esto.
+[01:06] La secuencia es estrictamente cronológica y no hay perdida.
+[01:09] Primero, detectar.
+[01:10] Un macrófago huele el peligro a través de sus PRR,
+[01:13] los receptores de reconocimiento de patrones.
+[01:15] Segundo, comunicar.
+[01:17] La célula habla, soltando al medio sus mensajes en forma de proteínas,
+[01:20] ya sea TNF, interleucina 1 o interleucina 6.
+[01:25] Y tercero, coordinar.
+[01:26] Las demás células escuchan, pero ojo y esto es clave,
+[01:29] solo van a responder a la llamada si tienen el receptor específico
+[01:32] para ese mensaje.
+[01:34] Cuidado aquí, esto es importantísimo,
+[01:36] de examen, marcadlo en rojo.
+[01:38] Esta red es una línea recta predecible,
+[01:40] es un entorno mucho más dinámico
+[01:42] gracias a cinco propiedades de las citocinas.
+[01:44] Tenemos el pleiotropismo,
+[01:45] o sea, una misma citocina hace cosas distintas
+[01:48] según a qué célula leable.
+[01:50] La redundancia, donde varias citocinas dicen exactamente lo mismo.
+[01:53] La sinergia, que es cuando suman fuerzas para un efecto mayor.
+[01:57] El antagonismo, bloqueándose entre sí, y la cascada.
+[02:00] Resumiendo, el contexto lo es absolutamente todo,
+[02:03] es el que manda sobre el resultado final.
+[02:06] A la hora de estudiar,
+[02:07] olvidados de memorizar las citocinas por su nombre sin más.
+[02:09] Lo más práctico es agruparlas por la familia de su receptor.
+[02:12] ¿Por qué?
+[02:13] Pues porque la estructura del receptor
+[02:14] es la que decide qué ruta intracellular se va a encender.
+[02:17] Así tenemos las de tipo 1, o hematopolletinas,
+[02:20] con su famoso motivo WVSX WVS,
+[02:23] que tiran de la vía JAK-STAT.
+[02:24] Las tipo 2, los interferones, también van por JAK-STAT,
+[02:27] pero sin ese motivo.
+[02:28] Luego está la superfamilia TNFR,
+[02:31] con sus dominios ricos en cisteína y adaptadores Trav y Trav.
+[02:34] La familia IL-1R, con su dominio TIR,
+[02:36] enganchando a May de 88 e Irak.
+[02:39] Y por último, los receptores de quiniocinas,
+[02:41] que son los clásicos acoplados a proteínas G,
+[02:43] con sus siete dominios transmembrana.
+[02:46] La vía JAK-STAT.
+[02:48] Vamos a ver en la práctica cómo funciona el dialecto
+[02:50] de los receptores de hematopolletinas de clase 1.
+[02:53] Tienen una particularidad clave,
+[02:55] y es que no tienen actividad kinasa propia, cero.
+[02:57] Así que dependen al cien por cien de la vía JAK-STAT.
+[03:00] Fijaos en un linfocito T cuando se activa.
+[03:02] Empieza a escupir IL-2 y a la vez saca la superficie la proteína CD25
+[03:07] para terminar de armar su receptor de alta afinidad.
+[03:10] En cuanto eso encaja, manda unas señales brutales
+[03:12] de supervivencia y proliferación celular hacia dentro,
+[03:15] usando específicamente a STAT-5.
+[03:17] Tuca dibujar este esquema mentalmente y grabárselo bien,
+[03:20] con sus cuatro pasos exactos.
+[03:22] 1. Aproximar.
+[03:24] La citocina une las cadenas del receptor
+[03:26] y junta a las enzimas Jack.
+[03:28] 2. Fosforilar.
+[03:30] Las Jack se ponen a pasarse fosfatos mutuamente
+[03:32] y fosforilan las tirosinas del propio receptor.
+[03:35] 3. Activar.
+[03:36] Llegan los STAT, se pegan ahí con sus dominios SH2 y PUM.
+[03:40] También son fosforilados.
+[03:41] Y 4. Entrar al núcleo.
+[03:43] Esos STAT, ahora unidos en parejas o dímeros,
+[03:46] viajan directos al núcleo para alterar la transcripción de genes.
+[03:49] Es una carrera de relevos absolutamente perfecta.
+[03:52] TNFR1 y apoptosis por fas.
+[03:55] Dentro de la superfamilia del TNF,
+[03:57] tenemos ligandos triméricos, piezas de tres en tres,
+[04:00] que son como los jueces que deciden si una célula vive,
+[04:03] se inflama o muere.
+[04:04] Aquí lo fundamental es diferenciar los receptores.
+[04:07] El TNFR1 se expresa casi en cualquier sitio.
+[04:10] Y, ojo al dato, tiene un dominio de muerte
+[04:12] en su cola intracellular.
+[04:14] Normalmente tira hacia la supervivencia
+[04:16] y activa NFK-beta para inflamar.
+[04:19] Pero si esas señales iniciales fallan,
+[04:20] ese dominio de muerte desata la maquinaria del apoptosis.
+[04:24] Por el contrario, TNFR2 está mucho más restringido
+[04:27] y no tiene dominio de muerte.
+[04:28] Así que su señal es básicamente de supervivencia.
+[04:31] Y hablando de dominios de muerte,
+[04:33] máxima atención a esto porque es otro clásico.
+[04:35] La vía FAS-FAS-L es apoptosis extrínseca pura y dura.
+[04:39] Y es indispensable.
+[04:40] Imaginaos que la infección ya se ha limpiado
+[04:42] y ahora sobran un montón de linfocitos activados.
+[04:45] Pues bien, el ligando FAS-L forma un trímero
+[04:47] que agrupa a tres receptores FAS.
+[04:49] Estos dominios de muerte llaman al adaptador FADD por dentro.
+[04:52] FADD atrae a la ProCaspasa 8
+[04:54] y monta juntos el complejo disc.
+[04:56] Eso enciende a la Caspasa 8,
+[04:58] que a su vez activa a las Caspasas Efectoras,
+[05:00] como la Caspasa 3.
+[05:01] Resultado, la célula se desmonta ordenadamente.
+[05:04] Es la contracción necesaria para apagar la respuesta inmunitaria.
+[05:08] El inflamasoma.
+[05:10] Claro que, y si el enemigo ya se ha colado hasta la cocina.
+[05:13] Si el peligro está suelpo por el fitosol,
+[05:14] entra en juego el inflamasoma.
+[05:16] Hablamos de un maquinón molecular gigantesco
+[05:19] que se ensambla solo y exclusivamente
+[05:20] cuando detecta amenazas intracelulares.
+[05:23] Es una medida de seguridad brillante.
+[05:25] La célula separa el proceso.
+[05:26] Primero fabrica citoquinas inactivas,
+[05:28] como la PRO-IL1-Beta,
+[05:30] y luego espera a la activación por corte.
+[05:32] Esta doble barrera evita una inflamación bestial
+[05:34] por culpa de una falsa alarma.
+[05:37] Veamos sus dos rutas principales.
+[05:38] En la vía canónica,
+[05:40] tenemos un sensor que suele ser NLRP3,
+[05:43] el adaptador ASC y la ProCaspasa 1,
+[05:46] que acaba activando la Caspasa 1.
+[05:48] En la vía no canónica es el lipopolisacarido,
+[05:50] el LPS citozólico,
+[05:52] el que enciende directamente a las Caspasas 4, 5 u 11.
+[05:56] Da igual el camino.
+[05:57] El punto crítico de examen es que ambas convergen
+[06:00] cortando una proteína llamada gasdermina D.
+[06:03] Esta proteína forma literalmente poros en la membrana.
+[06:06] La célula empieza a tragar agua.
+[06:08] Se hincha, revienta en lo que llamamos pyroptosis
+[06:11] y escupe toda esa IL1-Beta
+[06:13] alertando a gritos al vecindario.
+[06:15] Vía del ILR1.
+[06:18] Bien, esa IL1 madura,
+[06:20] que acaba de salir volando de la célula reventada,
+[06:22] viaja hasta las células sanas más cercanas
+[06:25] para encender la cascada de su receptor, el IL1R.
+[06:28] Y aquí el protagonista absoluto
+[06:31] es el dominio intracellular TIR.
+[06:33] Funciona como un imán para reclutar
+[06:35] una enorme plataforma organizativa
+[06:36] y pasar la señal inflamatoria en cadena,
+[06:39] hacia abajo, directamente hasta el núcleo.
+[06:42] Este es otro esquema vital.
+[06:44] Paso 1.
+[06:44] La IL1 se pega a IL1R1
+[06:47] y a su proteína accesoria IL1RACP.
+[06:50] 2.
+[06:51] Esos dominios TIR reclutan inmediatamente
+[06:54] al adaptador MiD88.
+[06:56] 3.
+[06:57] Viene en la familia IRAC.
+[06:58] Concretamente, IRAC4 enciende a IRAC1 y 2.
+[07:02] 4.
+[07:03] Entra Trap6, que monta una plataforma de ubiquitina complejísima
+[07:07] para poder encender ATAK1.
+[07:09] Y 5. El gran momento, TAK1.
+[07:11] Esta proteína actúa como un auténtico cruce de caminos,
+[07:14] mandando la señal por un lado a NFKB
+[07:17] y por otro a AP1 en el núcleo,
+[07:19] para que empiecen a transcribir genes inflamatorios a lo loco.
+[07:23] Y llegamos al último bloque,
+[07:25] Extravazación y frenos.
+[07:27] La extravazación es cómo las quimiocinas
+[07:29] guían físicamente a las células hasta el campo de batalla
+[07:32] y es una cascada simplemente perfecta.
+[07:34] El tejido avisa y el endotelio
+[07:36] empieza a mostrar selectinas.
+[07:38] El neutrófilo choca con ellas y empieza a rodar,
+[07:40] una unión débil,
+[07:41] pero de repente la quimiocina CXCL8
+[07:44] toca a los receptores CXCR1 o 2 del neutrófilo.
+[07:47] Eso da un chispazo que hace que unas integrinas como la LFA1
+[07:51] se agarren con una firmeza absoluta a moléculas ICAM1.
+[07:54] El neutrófilo frena en seco.
+[07:56] Ya solo tiene que usar moléculas como CD31 para hacer diapédesis,
+[08:00] escurrirse y entrar al tejido infectado.
+[08:03] Pero claro, toda esta monumental conversación
+[08:05] tiene que terminar.
+[08:05] Si no se piensa el freno,
+[08:06] el sistema inmunitario acaba destrozando
+[08:08] nuestros propios tejidos.
+[08:10] Por eso existe un arsenal de frenos.
+[08:12] Tenemos a IL1RA,
+[08:14] que ocupa el receptor, pero no lo enciende.
+[08:16] Están los receptores señuelo, los de COI,
+[08:18] como IL1R2,
+[08:19] que son esponjas que secuestran citocinas en el vacío.
+[08:22] Hay proteínas intracellulares geniales,
+[08:24] como las SOCs,
+[08:25] que se pegan a las enzimas HAC
+[08:26] y las bloquean para regular la intensidad.
+[08:29] Y, por supuesto, citocinas reguladoras,
+[08:30] como IL10 y TGF-Beta,
+[08:33] que básicamente suprimen la respuesta de golpe.
+[08:36] Y así terminamos.
+[08:37] Que démonos grabada esta idea en la cabeza.
+[08:39] La comunicación del sistema inmunitario
+[08:41] implica que la célula habla,
+[08:43] que otra escucha,
+[08:44] que la señal viaja hasta el núcleo
+[08:46] y que, crucialmente, se frena.
+[08:49] Si todas y cada una de nuestras células
+[08:51] tienen que dominar a la perfección
+[08:52] este complejísimo lenguaje para poder sobrevivir,
+[08:55] hay que plantearse lo siguiente.
+[08:57] ¿Qué clase de enfermedades autoinmunitarias catastróficas
+[09:00] pueden llegar a emerger
+[09:01] cuando estos frenos moleculares fallan por completo?
+[09:04] Dejaremos esa gran pregunta flotando para la próxima vez.
+[09:07] Muchísimo ánimo repasando todas estas vías
+[09:10] y a por todas con el estudio.

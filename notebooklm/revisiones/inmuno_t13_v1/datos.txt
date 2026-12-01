@@ -1,0 +1,6 @@
+Fuente: Drive 1QvIbHDzlPj0_9C221fSVovV96CcoLj7W (vídeo v1)
+Duración: 9 min 14 s
+Hojas de fotogramas: 11 (en el scratchpad, no se suben a git)
+Palabras narradas: 1541
+Ritmo: 167 palabras/min
+Modelo: faster-whisper small (puede confundir siglas: revisar IL-, STAT, CXCL…)
