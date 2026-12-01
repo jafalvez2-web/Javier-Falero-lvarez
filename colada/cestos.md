@@ -18,6 +18,7 @@ Número de cestos: 3
 - Sudadera con capucha gris azulado "Esenzia" con logo blanco estampado (lavar del revés)
 - Pantalones negros
 - Sudadera azul marino oscuro
+- Pantalón chino azul marino muy oscuro (del revés)
 
 ## ⚠️ Aparte (lavar sola / a mano)
 (vacío)
