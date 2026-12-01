@@ -7,7 +7,16 @@
 
 **Ajustes:** Formato **Explicativo** · Idioma **Español** · Estilo **Pizarra**
 
-## ⭐ VERSIÓN 3 – UN SOLO VÍDEO (Javier no tiene tiempo para 4)
+## ⭐ VERSIÓN 4 – UN VÍDEO LARGO Y COMPLETO (la v3 salió de 7 min: el prompt pedía «30 s por punto» y «ritmo ágil»)
+
+**Fuentes marcadas:** diapositivas + apuntes + **solo** `inmuno_tema13_guion.pdf` (el guion completo de 51 puntos; desmarca los demás guiones).
+**Ajustes:** Explicativo · Español · Pizarra · si en el lápiz ✏️ aparece una opción de duración, la más larga.
+
+```
+Quiero un vídeo LARGO y detallado, de unos 20 minutos; la duración no importa, lo importante es que no falte nada. Sigue el documento "GUION DEL VÍDEO": los 4 bloques y sus 51 puntos en orden, y desarrolla cada punto con su propia diapositiva y su explicación, sin resumir ni agrupar. Usa las diapositivas y los apuntes para los detalles y los ejemplos. Público: estudiante de Bioquímica preparando el examen. Dibuja cada vía de señalización paso a paso y detente en los puntos IMPORTANTE DE EXAMEN. Escribe bien los nombres (IL-2, CD25, STAT5, IFN-γ…) y no inventes nada. Sin introducción larga ni preguntas finales. Español de España, tono cercano.
+```
+
+## VERSIÓN 3 (7 min: demasiado corta) – UN SOLO VÍDEO (Javier no tiene tiempo para 4)
 
 **Fuentes marcadas:** diapositivas + apuntes + **solo** `inmuno_tema13_unico.pdf` (desmarca los demás guiones).
 **Ajustes:** Explicativo · Español · Pizarra.

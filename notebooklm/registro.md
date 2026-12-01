@@ -8,6 +8,8 @@ Cada vez que Javier genere un vídeo y cuente qué tal salió, se apunta aquí. 
 
 ## Lecciones aprendidas
 
+- **NUNCA poner límites de tiempo ni «ritmo ágil» en el prompt.** v3 pedía «16 puntos, ~30 s por punto, ritmo ágil, nada de introducción» → el vídeo bajó a 7 min (16×30 s = 8 min: NotebookLM obedeció). Javier quiere vídeos largos y completos (le da igual que duren 20 min). Pedir lo contrario: «vídeo largo, cada punto con su diapositiva, sin resumir ni agrupar».
+
 - **Ritmo de la narración (medido): ~1500 palabras en 9 min (~165 palabras/min).** Un guion de 16 puntos deja ~90 palabras de narración por punto.
 - La narración del v1 confirma que siguió el índice del prompt al pie de la letra («nuestro mapa mental: fundamentos, JAK-STAT, TNFR1 y Fas, inflamasoma, IL-1R, extravasación y frenos»). Gastó ~1 min en introducción retórica (mito, gran pregunta) y cerró con una pregunta inventada sobre autoinmunidad.
 - Errores de la narración v1: «NF kappa beta» (es kappa B); «caspasas 4, 5 u 11» (la 11 es de ratón); «IL-10 y TGF-β suprimen la respuesta de golpe» (los apuntes: la IL-10 limita sin apagar del todo); se olvida la familia IL-17R al listar receptores.
@@ -20,5 +22,5 @@ Cada vez que Javier genere un vídeo y cuente qué tal salió, se apunta aquí. 
 
 
 ## Pendiente de probar
-- 30-nov-2026 · Inmunología T13 versión 3: UN vídeo, guion de 16 puntos agrupados (`fuentes/inmuno_tema13_unico.pdf`). Javier prefiere 1 vídeo a 4 (poco tiempo). Esperando resultado.
+- 01-dic-2026 · v3 (16 puntos, «30 s por punto») → 7 min, más corto que v1. Ahora v4: guion completo de 51 puntos + prompt que pide vídeo largo (~20 min) sin agrupar. Esperando resultado.
 - 30-nov-2026 · Lección: NotebookLM no deja subir `.md` → entregar las fuentes en **PDF** (o pegar como «Texto copiado»).
