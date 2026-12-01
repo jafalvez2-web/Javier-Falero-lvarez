@@ -140,9 +140,9 @@ def a3():
     o.append(f"<line x1='525' y1='176' x2='635' y2='176' stroke='#7d868e' stroke-width='3'/>")
     o.append(mechero(580, 300))
     o.append(rotulo(580, 322, ['Pvap del líquido = Patm', '(760 mmHg): las burbujas', 'de vapor pueden salir'], 10.3))
-    o.append(caja(30, 380, 640, 76, ['Clausius-Clapeyron une dos puntos de la curva:',
-                                     'ln (P₂/P₁) = −(ΔHvap/R) · (1/T₂ − 1/T₁)',
-                                     'P₁ = 120 mmHg a 298,15 K · P₂ = 760 mmHg a T₂ = ? · la masa molar sobra']))
+    o.append(caja(30, 380, 640, 76, ['Evaporación = equilibrio: líquido ⇌ gas, con Kp = Pvap',
+                                     "van't Hoff (T9, diap. 15): ln (K₁/K₂) = (ΔH°/R) · (1/T₂ − 1/T₁)",
+                                     'K₁ = 120 mmHg = 0,1579 atm a 298,15 K · K₂ = 1 atm (hierve) a T₂ = ?']))
     return svg(700, 470, ''.join(o))
 
 

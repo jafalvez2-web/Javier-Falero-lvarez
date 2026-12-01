@@ -12,7 +12,7 @@ Los 4 problemas del grupo A resueltos y explicados desde cero: qué pasa en el l
 
 ## Antes de empezar
 
-⚠️ **Todavía no tengo las clases de los temas 8 y 9** (ni transcripciones ni diapositivas), así que esto **no** es la forma exacta del profesor: está resuelto con el método general. Cuando me pases las clases, lo adapto a como lo explica él.
+⚠️ **Tengo las diapositivas de los temas 8 y 9, pero todavía no las transcripciones de clase**, así que lo que no está en las diapositivas está resuelto con el método general. Cuando me pases las clases, lo adapto a como lo explica él.
 
 Cada problema va igual que en el Tema 7:
 1. **Enunciado** y **dibujo** de lo que pasa en el laboratorio.
@@ -24,7 +24,7 @@ Cada problema va igual que en el Tema 7:
 |---|---|---|
 | A1 · Refrigerante | 8 | descenso crioscópico (moles de soluto) + mezcla con x + presión osmótica |
 | A2 · Yodo en CS₂ | 9 | coeficiente de reparto (extracción) |
-| A3 · EcoSolv-3000 | 8 | presión de vapor y Clausius-Clapeyron (temperatura de ebullición) |
+| A3 · EcoSolv-3000 | 8 y 9 | presión de vapor como equilibrio (K_p = Pvap) y van't Hoff (temperatura de ebullición) |
 | A4 · COBr₂ | 9 | constante de equilibrio, grado de disociación y Le Châtelier |
 
 <div class="newpage"></div>
@@ -192,7 +192,7 @@ RESULTADO: **se extraen 2,48 mg de I₂** (el 97,7 % del que había)
 
 <div class="newpage"></div>
 
-## A3 · ¿A qué temperatura hierve el EcoSolv-3000? (Clausius-Clapeyron)
+## A3 · ¿A qué temperatura hierve el EcoSolv-3000? (equilibrio de evaporación + van't Hoff)
 
 <div class="enun" markdown="1">
 Un laboratorio de química orgánica trabaja con un nuevo disolvente experimental llamado EcoSolv-3000, cuya presión de vapor a 25 °C es de 120 mmHg. Este compuesto tiene una masa molar de 120 g/mol y una entalpía de vaporización (ΔH°vap) de 45,0 kJ/mol. ¿A qué temperatura hervirá EcoSolv-3000 a presión atmosférica?
@@ -200,37 +200,51 @@ Un laboratorio de química orgánica trabaja con un nuevo disolvente experimenta
 
 [[IMG img/sem4_A3.svg 100%]]
 
-**Datos:** Pvap = 120 mmHg a 25 °C · ΔHvap = 45,0 kJ/mol · M = 120 g/mol (**sobra**). **Me piden:** la temperatura de ebullición a presión atmosférica (760 mmHg).
+**Datos:** Pvap = 120 mmHg a 25 °C · ΔH°vap = 45,0 kJ/mol · M = 120 g/mol (**sobra**). **Me piden:** la temperatura de ebullición a presión atmosférica (1 atm = 760 mmHg).
 
-**¿Qué pasa?** En un líquido, algunas moléculas escapan a la fase gas. En un recipiente cerrado, ese vapor hace una presión: la **presión de vapor**. **Cuanto más caliente está el líquido, más moléculas escapan y más presión de vapor hay.** Es la curva morada del dibujo, que sube cada vez más deprisa.
+**Qué dicen tus diapositivas:**
+- **Tema 8, diapositiva 13:** *«todo líquido a una cierta temperatura puede establecer un equilibrio dinámico entre las moléculas que pasan de líquido a vapor y las que pasan de vapor a líquido. La presión ejercida por ese líquido evaporado se denomina presión de vapor»*.
+- **Tema 8, diapositiva 15:** la gráfica Pvap frente a T, donde la temperatura de ebullición es la T a la que la presión de vapor llega a 1 atm.
+- **Tema 9, diapositiva 3:** pone como ejemplo de equilibrio dinámico **la evaporación de un líquido en un recipiente cerrado**.
+- **Tema 9, diapositiva 15:** la **ecuación de van't Hoff**, que dice cómo cambia una K con la temperatura.
 
-Un líquido **hierve** cuando su presión de vapor **iguala a la presión de fuera** (la atmosférica, 760 mmHg). En ese momento se pueden formar burbujas de vapor **dentro** del líquido, porque empujan tan fuerte como el aire de encima.
+Así que este problema es **un equilibrio del Tema 9**: el de evaporación. (En los libros a veces lo llaman «Clausius-Clapeyron», pero **en tus diapositivas no sale con ese nombre**: es van't Hoff.)
 
-Así que la pregunta es: **¿a qué temperatura la presión de vapor llega a 760 mmHg?** Conozco **un punto** de la curva (25 °C, 120 mmHg), y la ecuación de **Clausius-Clapeyron** me dice cómo es la curva (depende de ΔHvap). Con eso puedo ir de un punto a otro.
+**¿Qué pasa?** Algunas moléculas del líquido escapan a la fase gas y otras vuelven: es un **equilibrio**.
 
-$$\ln\dfrac{P_2}{P_1} = -\dfrac{\Delta H_{vap}}{R}\left(\dfrac{1}{T_2} - \dfrac{1}{T_1}\right)$$
+$$\text{EcoSolv (l)} \rightleftharpoons \text{EcoSolv (g)} \qquad K_p = P_{\text{vap}}\ (\text{en atm})$$
 
-**Ojo:** T siempre en **kelvin**, ΔHvap en **J/mol** para que cuadre con R = 8,314 J/(mol·K). Las presiones pueden ir en cualquier unidad, pero las dos en la misma (aquí mmHg), porque van divididas.
+¿Por qué K_p es la presión de vapor? En la K **no entran los líquidos**, solo los gases, y el único gas es el vapor. Así que **K_p = presión del vapor en el equilibrio = presión de vapor**.
 
-**Lo que vamos a hacer:** Pongo en orden los dos puntos: el que conozco (P₁, T₁) y el que busco (P₂ = 760 mmHg, T₂ = ?) (①). Calculo el logaritmo de P₂/P₁ (②). Despejo 1/T₂ de la ecuación (③) y le doy la vuelta para tener T₂ (④), que paso a °C.
+**Cuanto más caliente, más moléculas escapan y más presión de vapor hay:** la K cambia con la T. Como la evaporación es **endotérmica** (ΔH° > 0), al subir T **la K aumenta**, como dice la diapositiva 15.
+
+Un líquido **hierve** cuando su presión de vapor **iguala a la presión de fuera** (1 atm): entonces las burbujas de vapor de dentro del líquido ya no se aplastan. Así que la pregunta es: **¿a qué temperatura K_p = 1 atm?**
+
+**La ecuación de van't Hoff, tal y como está en tu diapositiva:**
+
+$$\ln\dfrac{K_{eq}(T_1)}{K_{eq}(T_2)} = \dfrac{\Delta H^0}{R}\left(\dfrac{1}{T_2} - \dfrac{1}{T_1}\right)$$
+
+**Ojo:** T siempre en **kelvin**; ΔH° en **J/mol** para que cuadre con R = 8,314 J/(mol·K); y la K, en **atm**, porque es una K_p.
+
+**Lo que vamos a hacer:** Escribo los dos puntos: el que conozco, K₁ = 120 mmHg pasado a atm a 298,15 K, y el que busco, K₂ = 1 atm a T₂ = ? (①). Calculo el logaritmo de K₁/K₂ (②). Despejo 1/T₂ de la ecuación de van't Hoff (③) y le doy la vuelta para tener T₂, que paso a °C (④).
 
 [[PLAN
-P₁ = 120 mmHg, T₁ = 298,15 K --[① P₂ = 760 mmHg]--> ln (P₂/P₁) --[② Clausius-Clapeyron]--> 1/T₂ --[③ doy la vuelta]--> T₂ en K --[④ − 273,15]--> !T de ebullición (°C)
+K₁ = 0,1579 atm a 298,15 K --[① K₂ = 1 atm]--> ln (K₁/K₂) --[② van't Hoff]--> 1/T₂ --[③ doy la vuelta]--> T₂ en K --[④ − 273,15]--> !T de ebullición (°C)
 ]]
 
-**① Los dos puntos**
+**① Los dos puntos** (K en atm)
 
-$$P_1 = 120\ \text{mmHg},\ T_1 = 25 + 273{,}15 = 298{,}15\ \text{K} \qquad P_2 = 760\ \text{mmHg},\ T_2 = ?$$
+$$K_1 = P_{\text{vap}}(25\ ^\circ\text{C}) = \dfrac{120\ \text{mmHg}}{760\ \text{mmHg/atm}} = 0{,}1579\ \text{atm} \qquad T_1 = 25 + 273{,}15 = 298{,}15\ \text{K}$$
 
-$$\Delta H_{vap} = 45{,}0\ \text{kJ/mol} = 45\,000\ \text{J/mol}$$
+$$K_2 = 1\ \text{atm (hierve)} \qquad T_2 = ? \qquad \Delta H^0 = 45{,}0\ \text{kJ/mol} = 45\,000\ \text{J/mol}$$
 
 **② El logaritmo**
 
-$$\ln\dfrac{P_2}{P_1} = \ln\dfrac{760}{120} = \ln 6{,}333 = 1{,}846$$
+$$\ln\dfrac{K_1}{K_2} = \ln\dfrac{0{,}1579}{1} = -1{,}846$$
 
-**③a · Despejo el paréntesis.** Paso −ΔH/R al otro lado (multiplicando por −R/ΔH):
+**③a · Despejo el paréntesis.** Paso ΔH°/R al otro lado (multiplicando por R/ΔH°):
 
-$$\dfrac{1}{T_2} - \dfrac{1}{T_1} = -\dfrac{R}{\Delta H_{vap}} \cdot \ln\dfrac{P_2}{P_1} = -\dfrac{8{,}314 \cdot 1{,}846}{45\,000} = -3{,}410\cdot10^{-4}\ \text{K}^{-1}$$
+$$\dfrac{1}{T_2} - \dfrac{1}{T_1} = \dfrac{R}{\Delta H^0} \cdot \ln\dfrac{K_1}{K_2} = \dfrac{8{,}314 \cdot (-1{,}846)}{45\,000} = -3{,}410\cdot10^{-4}\ \text{K}^{-1}$$
 
 **③b · Despejo 1/T₂**
 
@@ -240,14 +254,16 @@ $$\dfrac{1}{T_2} = \dfrac{1}{298{,}15} - 3{,}410\cdot10^{-4} = 3{,}3540\cdot10^{
 
 $$T_2 = \dfrac{1}{3{,}0130\cdot10^{-3}} = 331{,}9\ \text{K} \qquad 331{,}9 - 273{,}15 = 58{,}7\ ^\circ\text{C}$$
 
-**Comprobación de sentido:** para que la presión de vapor suba de 120 a 760 mmHg hay que **calentar**, así que T₂ tiene que ser mayor que 25 °C ✓
+**Comprobación de sentido:** para que la K (la presión de vapor) suba de 0,158 a 1 atm hay que **calentar**, porque la evaporación es endotérmica. T₂ tiene que ser mayor que 25 °C ✓
 
 RESULTADO: **hierve a ≈ 332 K = 58,7 °C**
 
 **Lo que tienes que llevarte:**
-- **Hervir = presión de vapor igual a la presión de fuera.** A presión atmosférica, P₂ = 760 mmHg.
-- **Clausius-Clapeyron une dos puntos** de la curva de presión de vapor: si conoces uno y ΔHvap, sacas cualquier otro.
-- **T en kelvin y ΔH en J/mol.** Y la **masa molar sobraba**: lee bien qué datos hacen falta.
+- **La evaporación es un equilibrio más:** líquido ⇌ gas, con **K_p = presión de vapor**, porque el líquido no entra en la K.
+- **Hervir = presión de vapor igual a la de fuera** → a presión atmosférica, **K = 1 atm**.
+- **Van't Hoff (Tema 9, diapositiva 15)** une dos temperaturas: con una K y ΔH° sacas la K a otra T, o la T a la que la K vale lo que quieras.
+- **T en kelvin, ΔH° en J/mol y K en atm.** Y la **masa molar sobraba**.
+- Ha caído así en examen (2.ª convocatoria de 2018: el agua, con K_P = 1 atm a 100 °C, calcular la presión de vapor a 25 °C y a qué T hierve a 0,020 atm).
 
 <div class="newpage"></div>
 

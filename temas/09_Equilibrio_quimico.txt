@@ -1,0 +1,417 @@
+--- diapositiva 1
+[Tema 9. Equilibrio químico]
+Tema 9. Equilibrio Químico 
+
+--- diapositiva 2
+[Tema 9. Equilibrio químico]
+Tema 9. Equilibrio químico
+1. Equilibrio dinámico.
+2. La constante de equilibrio. 
+3. Significado del valor numérico de la constante de equilibrio. 
+4. Predicción del sentido del cambio neto. 
+5. Modificación de las condiciones de equilibrio: principio de Le 
+Châtelier. 
+6. Cálculos de equilibrio. 
+
+--- diapositiva 3
+[Tema 9. Equilibrio químico]
+1. Equilibrio dinámico
+Un sistema alcanza un equilibrio dinámico cuando dos procesos contrarios y 
+simultáneos transcurren a la misma velocidad. Un ejemplo de equilibrio dinámico es la 
+evaporación de un líquido en un recipiente cerrado.
+vapor
+líquido
+En un sistema cerrado, las moléculas de un líquido que pasan 
+a gas se iguala a las moléculas del gas que pasan a formar 
+parte del líquido. Se establece un equilibrio dinámico.
+Cuando en una reacción química se da un equilibrio dinámico se dice que se establece 
+un equilibrio químico entre las especies que reaccionan. Se igualan los procesos de 
+paso de reactivos a productos y de productos a reactivos. Se indica en el uso de doble 
+flecha (           ) para diferenciarlo del proceso en una única dirección (           ).
+
+--- diapositiva 4
+[Tema 9. Equilibrio químico]
+1. Equilibrio dinámico
+En un equilibrio químico las concentraciones de las especies químicas permanecen 
+constantes. Estas concentraciones  en el equilibrio dependen de las concentraciones 
+iniciales de las especies químicas. 
+CH3OH (g)
+CO (g) + 2 H2 (g)
+moles
+tiempo
+1,0
+0,5
+CO
+H2
+CH3OH
+moles
+tiempo
+1,0
+0,5
+CO
+H2
+CH3OH
+La síntesis de metanol es un proceso reversible. Inicialmente sólo tiene lugar la reacción directa, 
+pero en cuanto se forma  algo de metanol, tiene lugar la reacción inversa. Al pasar el tiempo 
+disminuye la velocidad de la reacción directa, porque disminuyen las concentraciones de los 
+reactivos. La reacción inversa aumenta la velocidad, hasta que llega un momento que las 
+velocidades se igualan y alcanza una situación de proceso dinámico.
+
+--- diapositiva 5
+[Tema 9. Equilibrio químico]
+2. La constante de equilibrio
+Independientemente de las concentraciones iniciales, en un equilibrio químico las 
+concentraciones de las especies químicas mantienen una relación mediante la 
+expresión de la constante de equilibrio que incluye los coeficientes estequiométricos. 
+El valor numérico relacionado es la constante de equilibrio.
+a A + b B ….  g G + h H ….
+𝐾𝑒𝑞= (𝑎𝐺)𝑔(𝑎𝐻)ℎ… .
+(𝑎𝐴)𝑎(𝑎𝐵)𝑏 … = (𝛾𝐺[𝐺])𝑔(𝛾𝐻[𝐻])ℎ… .
+(𝛾𝐴[𝐴])𝑎(𝛾𝐵[𝐵])𝑏 …
+𝐾𝐶= [𝐺]𝑔 [𝐻]ℎ… .
+ [𝐴]𝑎 [𝐵]𝑏 …
+Para una reacción general se 
+define la constante de equilibrio:
+Si suponemos comportamiento ideal,  = 1 y obtenemos Kc basada en las concentraciones molares 
+y no tiene unidades.
+La constante de equilibrio termodinámica (Keq) se define como la misma relación pero entre las 
+actividades de los reactivos y productos, y no tiene unidades. 
+
+--- diapositiva 6
+[Tema 9. Equilibrio químico]
+2. La constante de equilibrio
+La constante de equilibrio está influenciada por los coeficientes estequiométricos, por 
+lo que al modificarlos se modifica el valor de la constante de equilibrio.
+𝐾𝐶= [𝐶𝐻3𝑂𝐻] 
+[𝐶𝑂] [𝐻2]2 
+CH3OH (g)
+CO (g) + 2 H2 (g)
+2 CH3OH (g)
+2 CO (g) + 4 H2 (g)
+𝐾𝐶′ = [𝐶𝐻3𝑂𝐻]2 
+[𝐶𝑂]2 [𝐻2]4 = 𝐾𝐶
+2
+KC’
+KC
+Si modificamos el sentido de la ecuación química, se invierte el valor de las constantes 
+de equilibrio. Si se suman ecuaciones, el valor global se obtiene multiplicando las 
+constantes de equilibrio.
+2 N2O(g) + O2 (g)                4 NO(g)       Kc= Kc(a) · Kc(b)2
+[ B) N2 (g) + O2 (g) 
+2 NO(g) 
+Kc(b) ] x2
+A) 2 N2O(g)               2 N2(g) +  O2 (g)    Kc(a) 
++
+
+--- diapositiva 7
+[Tema 9. Equilibrio químico]
+2. La constante de equilibrio
+La expresión de la constante de equilibrio cuando las especies están en estado gaseoso 
+puede escribirse en función de la presión parcial de cada gas en el equilibrio.
+𝐾𝑃=
+𝑃𝑆𝑂3
+2 
+𝑃𝑂2 𝑃𝑆𝑂2
+2
+2 SO3 (g)
+2 SO2 (g) + O2 (g)
+Kp
+Las constantes Kc y Kp se pueden relacionar mediante la ecuación de los gases ideales 
+de tal forma que se obtiene la expresión:
+𝐾𝑝= 𝐾𝑐 (𝑅𝑇)∆𝑛
+𝑃𝑔𝑎𝑠 𝑉= 𝑛𝑔𝑎𝑠 𝑅𝑇
+𝑃𝑔𝑎𝑠 = 𝑛𝑔𝑎𝑠
+𝑉
+ 𝑅𝑇= 𝑔𝑎𝑠𝑅𝑇
+𝐾𝑃=
+𝑆𝑂3 𝑅𝑇2 
+𝑂2 𝑅𝑇([𝑆𝑂2] 𝑅𝑇)2 = 𝐾𝑐 (𝑅𝑇)−1 
+(n es la diferencia entre los 
+coeficientes estequiométricos 
+de los productos y reactivos 
+gaseosos)
+
+--- diapositiva 8
+[Tema 9. Equilibrio químico]
+2. La constante de equilibrio
+La reacción por la cual una molécula da a lugar a la formación de dos o más especies 
+químicas (moléculas o iones) se denomina reacción de disociación. 
+Este proceso es generalmente un equilibrio. 
+En este tipo de reacción, el grado de disociación, α, se define como el cociente entre la 
+cantidad de sustancia disociada, respecto de la cantidad de sustancia inicial o total. Se 
+puede expresar en tanto por ciento.
+I2 (g) +  H2 (g)
+2 HI (g) 
+Kp
+𝛼= 𝑐𝑎𝑛𝑡𝑖𝑑𝑎𝑑 𝑑𝑖𝑠𝑜𝑐𝑖𝑎𝑑𝑎
+𝑐𝑎𝑛𝑡𝑖𝑑𝑎𝑑 𝑖𝑛𝑖𝑐𝑖𝑎𝑙
+𝛼% = 𝑐𝑎𝑛𝑡𝑖𝑑𝑎𝑑 𝑑𝑖𝑠𝑜𝑐𝑖𝑎𝑑𝑎
+𝑐𝑎𝑛𝑡𝑖𝑑𝑎𝑑 𝑖𝑛𝑖𝑐𝑖𝑎𝑙
+· 100
+El grado de disociación nos da información sobre un equilibrio. Un grado de 
+disociación pequeño nos indica que se ha formado poca cantidad de los productos. Lo 
+que queda sin disociar es (1-). 
+
+--- diapositiva 9
+[Tema 9. Equilibrio químico]
+3. Significado del valor numérico de la constante de equilibrio
+La expresión de la constante de equilibrio sólo incluye términos cuyas composiciones y 
+presiones parciales puedan modificarse durante la reacción química (estado líquido o 
+gaseoso). Una especie sólida o líquida pura tiene una concentración que no puede 
+modificarse (es una propiedad intensiva) y por tanto no aparece en la expresión de la 
+constante de equilibrio.
+El valor de la constante de equilibrio nos da idea de la tendencia de una reacción:
+1. Un valor muy grande de Kp o Kc significa que la reacción directa transcurre por 
+completo. 
+2. Un valor muy pequeño significa que la reacción directa no se da.
+Los valores de constante de equilibrio (Kp o Kc) para reacciones químicas tienen valores 
+en el rango de 10-10 y 1010.
+CO2 (g)
+C (s) + O2 (g)
+Kp
+𝐾𝑃= 𝑃𝐶𝑂2 
+𝑃𝑂2 
+
+--- diapositiva 10
+[Tema 9. Equilibrio químico]
+4. Predicción del sentido del cambio neto
+Para una reacción química que no ha alcanzado el equilibrio dinámico se puede 
+conocer el sentido de cambio neto en las cantidades iniciales de las especies 
+reaccionantes a partir del coeficiente de reacción (QC).
+A0, B0, etc. son las concentraciones iniciales de las especies químicas antes de alcanzar 
+el equilibrio. El valor de Qe puede ser:
+1. Qc = Kc,  el sistema está en equilibrio.
+2. Si Qc = 0 ó Qc < Kc, la reacción transcurrirá en sentido directo.
+3. Si Qc = ∞ ó Qc > Kc, la reacción transcurrirá en sentido inverso.
+a A + b B ….  g G + h H ….
+𝑄𝐶= [𝐺0]𝑔 [𝐻0]ℎ… .
+ [𝐴0]𝑎 [𝐵0]𝑏 …
+
+--- diapositiva 11
+[Tema 9. Equilibrio químico]
+5. Modificación de las condiciones de equilibrio. Principio de Le Châtelier
+Cuando se somete un sistema en equilibrio a una modificación de la temperatura, la 
+presión o la concentración de una de las especies reaccionantes, el principio de Le 
+Châtelier nos permite predecir de forma cualitativa la evolución del sistema. 
+En general, el sistema responde alcanzando un nuevo equilibrio que contrarresta 
+parcialmente el efecto de la modificación.
+1.
+Modificación de las cantidades
+2.
+Modificación de la presión o el volumen
+3.
+Modificación de la temperatura
+Modificación de las condiciones de equilibrio
+
+--- diapositiva 12
+[Tema 9. Equilibrio químico]
+5. Modificación de las condiciones de equilibrio. Principio de Le Châtelier
+1. Modificación de las cantidades
+Equilibrio
+Qc = Kc
+perturbación
+Qc > Kc
+Nuevo 
+equilibrio
+Qc = Kc
+aumento de 
+[SO2] y [O2]
+En un sistema en equilibrio si se adiciona una cantidad de una de las especies se 
+produce  una modificación de la tendencia de la reacción que contrarresta la adición. 
+El valor de la constante de equilibrio no se modifica. Si se adiciona un producto se 
+tenderá a la formación de reactivos y viceversa.
+2 SO2(g) + O2(g)            2 SO3(g)
+10 L
+0,68 mol SO3
+0,32 mol SO2
+0,16 mol de O2
+10 L
+1,46 mol SO3
+0,54 mol SO2
+0,37 mol de O2
+1,00 mol SO3
+Kc
+
+--- diapositiva 13
+[Tema 9. Equilibrio químico]
+5. Modificación de las condiciones de equilibrio. Principio de Le Châtelier
+2. Modificación de la presión o volumen
+Añadiendo o retirando un reactivo
+gaseoso o un producto gaseoso
+La modificación de la presión en un equilibrio puede llevarse a cabo de tres maneras:
+Pgas cambia y el comportamiento es
+como en el caso anterior
+Añadiendo un gas inerte, 
+de modo que la presión total aumenta 
+sin cambiar el volumen
+Las presiones parciales relativas 
+permanecen constantes:
+el equilibrio no se modifica
+Cambiando el volumen del recipiente
+El equilibrio se modifica
+
+--- diapositiva 14
+[Tema 9. Equilibrio químico]
+5. Modificación de las condiciones de equilibrio. Principio de Le Châtelier
+2. Modificación de la presión o volumen
+Un cambio en el volumen modifica la concentraciones de las especies en el equilibrio 
+pero no el valor de la constante de equilibrio. Si se reduce el volumen las 
+concentraciones aumentan.
+•
+Cuando disminuye el volumen de una mezcla de gases en equilibrio, el cambio neto 
+tiene lugar en el sentido en que se producen un número menor de moles de gases. 
+•
+Cuando el volumen aumenta, el cambio neto tiene lugar en el sentido en que se 
+produce un número mayor de moles de gases
+2 SO2(g) + O2(g)           2 SO3(g)
+𝐾𝐶=
+𝑆𝑂3 2 
+[𝑂2] [𝑆𝑂2]2 =
+(
+𝑛𝑆𝑂3
+𝑉
+)2
+(
+𝑛𝑂2
+𝑉) (
+𝑛𝑆𝑂3
+𝑉
+)2 =
+(𝑛𝑆𝑂3)2
+𝑛𝑂2(𝑛𝑆𝑂3)2 𝑉 
+10 L
+1 L
+0.68 mol SO3
+0.32 mol SO2
+0.16 mol O2
+0.83 mol SO3
+0.17 mol SO2
+0.09 mol O2
+KC
+
+--- diapositiva 15
+[Tema 9. Equilibrio químico]
+5. Modificación de las condiciones de equilibrio. Principio de Le Châtelier
+3. Modificación de temperatura
+El valor de la constante de equilibrio depende de la temperatura. Los valores de las 
+constantes son diferentes a temperaturas diferentes. Según el principio de Le 
+Châtelier:
+1. El aumento de la temperatura de una mezcla en equilibrio desplaza la situación de 
+equilibrio en el sentido de la reacción endotérmica.
+2. El descenso de la temperatura ocasiona un desplazamiento en el sentido de la 
+reacción exotérmica.
+Para una reacción química la variación de la energía de Gibbs del proceso puede relacionarse con 
+la constante de equilibrio mediante la ecuación de Van’t Hoff:
+∆𝐺0 = ∆𝐻0 −𝑇Δ𝑆0
+∆𝐺0 = −𝑅𝑇ln 𝐾𝑒𝑞
+ln 𝐾𝑒𝑞(𝑇1)
+𝐾𝑒𝑞(𝑇2) = ∆𝐻0
+𝑅 ( 1
+𝑇2
+−1
+𝑇1
+)
+∆𝐻0 𝑇2 = ∆𝐻0 𝑇1 𝑦 
+∆𝑆0 𝑇2 = ∆𝑆0 𝑇1 
+A(g)            B(g)
+∆𝐻0 < 0 
+Keq
+T2 > T1 Keq disminuye
+∆𝐻0 > 0 
+T2 > T1 Keq aumenta
+
+--- diapositiva 16
+[Tema 9. Equilibrio químico]
+5. Modificación de las condiciones de equilibrio. Principio de Le Châtelier
+Efecto de un catalizador
+En una reacción química, un catalizador es una especie química que aumenta la 
+velocidad de reacción. A diferencia de un reactivo, el catalizador no sufre modificación 
+química y permanece inalterado después de acabada la reacción.
+En un proceso químico en equilibrio, la presencia de catalizador no modifica la 
+composición en el equilibrio, ya que aumenta la velocidad de reacción en los dos 
+sentidos, de reactivos a productos y de productos a reactivos. Por tanto, un catalizador 
+solo afecta a la velocidad a la que se alcanza el equilibrio.
+
+--- diapositiva 17
+[Tema 9. Equilibrio químico]
+6. Cálculos de equilibrios
+En general para resolver cuestiones relacionadas con reacciones en equilibrio se debe 
+seguir una serie de pasos:
+1.
+Ajustar la reacción química que se quiere estudiar.
+2.
+Determinar cuáles son las condiciones iniciales (concentraciones, 
+presiones parciales, etc).
+3.
+Determinar el sentido del cambio neto (Qc).
+4.
+Representar por x el cambio necesario para alcanzar el equilibrio.
+5.
+Relacionar las nuevas concentraciones en el equilibro a través de la 
+constante de equilibrio.
+6.
+Escribir la expresión de la constante de equilibrio. Hay que tener en 
+cuenta la estequiometría de la reacción.
+7.
+Resolver la ecuación resultante para hallar x.
+
+--- diapositiva 18
+[Tema 9. Equilibrio químico]
+5. Cálculos de equilibrios
+Se deja que una muestra de 0,0240 moles de N2O4(g) alcance el equilibrio con 
+NO2(g) en un matraz de 0,372 L a 25 °C. Calcula la cantidad de N2O4 presente 
+en el equilibrio (Keq = 4.61 x 103 a 25 ºC).
+Ejemplo
+2 NO2 (g)
+N2O4 (g)
+Keq
+𝑄𝐶=
+𝑁𝑂2
+2 
+[𝑁2𝑂4]
+= 0
+El sistema no está en equilibrio y se 
+formará NO2. La cantidad de N2O4 en el 
+equilibrio será menor.
+QC < KC 
+1. Ajustar la reacción química que se quiere estudiar
+2. Determinar cuáles son las condiciones iniciales 
+[NO2] = 0 M
+[N2O4] = 6.45 x 10-2  M
+3. Determinar el sentido del cambio neto
+
+--- diapositiva 19
+[Tema 9. Equilibrio químico]
+5. Cálculos de equilibrios
+Ejemplo
+2 NO2 (g)
+N2O4 (g)
+Keq
+𝐾𝐶=
+𝑁𝑂2
+2 
+[𝑁2𝑂4]
+=
+[ 2𝑥
+0.372]2
+[0.0240 −𝑥
+0.372
+]
+Condiciones iniciales
+Cambios
+Equilibrio
+0.0240 mol
+0.00 mol
+-x mol
++2x mol
+0.0240-x mol
++2x mol
+Se obtiene una ecuación de segundo grado. 
+Se escoge la solución con valor positivo.
+x = 3.00 x 10-3 mol N2O4
+Solución: la cantidad de N2O4 
+presente en el equilibrio será
+Moles N2O4 = 0.0240 - 3.00 x 10-3 = 0.0210 mol
+4. Relacionar las nuevas concentraciones en el equilibro a través de la constante de equilibrio.
+5. Escribir la expresión de la constante de equilibrio. 
+6. Resolver la ecuación resultante para hallar x

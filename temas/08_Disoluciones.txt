@@ -1,0 +1,604 @@
+--- diapositiva 1
+[Tema 8. Disoluciones]
+Tema 8. Disoluciones 
+
+--- diapositiva 2
+[Tema 8. Disoluciones]
+Tema 8. Disoluciones
+1. Tipos de disoluciones.
+2. Concentración.
+3. Interacciones en disolución.
+4. Solubilidad.
+5. Disolución ideal y desviaciones. 
+6. Propiedades coligativas de las disoluciones de no electrolitos. 
+7. Disoluciones de electrolitos.
+
+--- diapositiva 3
+[Tema 8. Disoluciones]
+1. Tipos de disoluciones
+Las disoluciones son mezclas homogéneas, con composición y propiedades 
+uniformes. Están formadas por disolvente y soluto(s).
+1.
+Disolvente: está presente en mayor cantidad y determina el estado de la 
+materia en la que existe una disolución.
+2.
+Soluto(s): otros componentes de la disolución que están disueltos en el 
+disolvente.
+Disolución
+Componentes
+Disoluciones gaseosas
+Aire: N2, O2 y otros
+Gas Natural: CH4, C2H6 y otros
+Disoluciones líquidas
+Vinagre: CH3COOH, H2O y otros
+Agua de mar: H2O, NaCl y otros
+Disoluciones sólidas
+Latón: Cu, Zn
+
+--- diapositiva 4
+[Tema 8. Disoluciones]
+2. Concentraciones
+Porcentajes:
+• 𝑃𝑜𝑟𝑐𝑒𝑛𝑡𝑎𝑗𝑒 𝑒𝑛 𝑚𝑎𝑠𝑎=
+𝑔 𝑠𝑜𝑙𝑢𝑡𝑜
+100 𝑔 𝑑𝑖𝑠𝑜𝑙𝑢𝑐𝑖ó𝑛
+• 𝑃𝑜𝑟𝑐𝑒𝑛𝑡𝑎𝑗𝑒 𝑒𝑛 𝑣𝑜𝑙𝑢𝑚𝑒𝑛=
+𝑚𝐿 𝑠𝑜𝑙𝑢𝑡𝑜
+100 𝑚𝐿 𝑑𝑖𝑠𝑜𝑙𝑢𝑐𝑖ó𝑛
+• 𝑃𝑜𝑟𝑐𝑒𝑛𝑡𝑎𝑗𝑒 𝑒𝑛
+𝑚𝑎𝑠𝑎
+𝑣𝑜𝑙𝑢𝑚𝑒𝑛=
+𝑔 𝑠𝑜𝑙𝑢𝑡𝑜
+100 𝑚𝐿 𝑑𝑖𝑠𝑜𝑙𝑢𝑐𝑖ó𝑛
+ 
+Partes por millón, partes por billón o partes por trillón:
+• 𝑝𝑝𝑚=
+𝑔 𝑠𝑜𝑙𝑢𝑡𝑜
+106𝑔 𝑑𝑖𝑠𝑜𝑙𝑢𝑐𝑖ó𝑛; 𝑑𝑖𝑠𝑜𝑙𝑢𝑐𝑖ó𝑛 𝑎𝑐𝑢𝑜𝑠𝑎 𝑝𝑝𝑚=
+𝑚𝑔 𝑠𝑜𝑙𝑢𝑡𝑜
+𝐿 𝑎𝑔𝑢𝑎
+• 𝑝𝑝𝑏=
+𝑔 𝑠𝑜𝑙𝑢𝑡𝑜
+109 𝑔 𝑑𝑖𝑠𝑜𝑙𝑢𝑐𝑖ó𝑛 ; 𝑑𝑖𝑠𝑜𝑙𝑢𝑐𝑖ó𝑛 𝑎𝑐𝑢𝑜𝑠𝑎 𝑝𝑝𝑏=
+𝜇𝑔 𝑠𝑜𝑙𝑢𝑡𝑜
+𝐿 𝑎𝑔𝑢𝑎
+• 𝑝𝑝𝑡=
+𝑔 𝑠𝑜𝑙𝑢𝑡𝑜
+1012𝑔 𝑑𝑖𝑠𝑜𝑙𝑢𝑐𝑖ó𝑛; 𝑑𝑖𝑠𝑜𝑙𝑢𝑐𝑖ó𝑛 𝑎𝑐𝑢𝑜𝑠𝑎 𝑝𝑝𝑡=
+𝑛𝑔 𝑠𝑜𝑙𝑢𝑡𝑜
+𝐿 𝑎𝑔𝑢𝑎
+La concentración es la medida de la cantidad de soluto presente en una cantidad de 
+disolvente o de disolución. Se puede expresar como:
+
+--- diapositiva 5
+[Tema 8. Disoluciones]
+2. Concentraciones
+La concentración es la medida de la cantidad de soluto presente en una cantidad de 
+disolvente o de disolución. Se puede expresar como:
+Fracción molar (xi):
+• xi = Moles del compuesto i / Moles totales.
+• La suma de las fracciones molares de todos los componentes es (Σxi = 1).
+• El porcentaje molar es equivalente: %xi = 100·xi
+ Molaridad:
+• M = moles de soluto / litro de disolución
+ 
+Molalidad:
+• m = moles de soluto / kg de disolvente
+ 
+
+--- diapositiva 6
+[Tema 8. Disoluciones]
+3. Interacciones en disolución
+Todo proceso de disolución se puede separar en varios etapas.
+1.
+Separación de las moléculas del disolvente: requiere un gasto de energía (ΔHa> 
+0). 
+2.
+Separación de las moléculas del soluto: requiere un gasto de energía (ΔHb > 0). 
+3.
+Interacción entre las moléculas de disolvente y del soluto. Suele ser exotérmica 
+(ΔHc< 0), y será mayor o menor dependiendo de las .
+B
+B
+A
+A
+a
+b
+c
+∆𝐻𝑠𝑜𝑙= ∆𝐻𝑎+ ∆𝐻𝑏+ ∆𝐻𝑐
+∆𝐻𝑠𝑜𝑙 > 0
+∆𝐻𝑠𝑜𝑙 < 0
+∆𝐻𝑠𝑜𝑙  ≈ 0
+fuerzas 
+intermoleculares
+
+--- diapositiva 7
+[Tema 8. Disoluciones]
+3. Interacciones en disolución
+∆𝐻𝑠𝑜𝑙 ≈ 0
+Si las fuerzas entre todos componentes son similares, 
+prácticamente no hay variación de energía al disolverse: 
+ΔHsol ≈ 0 entonces ΔHa + ΔHb= –|ΔHc|
+Éste es el caso de las disoluciones ideales (p. ej. Tolueno : 
+benceno).
+∆𝐻𝑠𝑜𝑙  < 0
+Si las fuerzas de cohesión (ΔHa + ΔHb) son menores que 
+las de adhesión (ΔHc < 0) el proceso es exotérmico 
+(ΔHsol < 0). Son disoluciones no ideales (p. ej. acetona : 
+CHCl3).
+
+--- diapositiva 8
+[Tema 8. Disoluciones]
+3. Interacciones en disolución
+∆𝐻𝑠𝑜𝑙 > 0
+Si las fuerzas de cohesión son algo mayores que las de 
+adhesión, el proceso es endotérmico (ΔHsol > 0).
+La disolución es posible por el aumento de la entropía. 
+Son disoluciones no ideales (p. ej. Sulfuro de carbono : 
+acetona.
+Si las fuerzas de cohesión son mucho mayores que las de 
+adhesión, el proceso es muy endotérmico (ΔHsol > 0) y 
+no se compensa con el aumento de la entropía.
+No se produce la disolución y se obtienen mezclas 
+heterogéneas (p. ej. octano : agua).
+∆𝐻𝑠𝑜𝑙 >> 0
+
+--- diapositiva 9
+[Tema 8. Disoluciones]
+3. Interacciones en disolución
+En el caso de disoluciones iónicas, los dipolos de agua se disponen alrededor de los 
+iones en la superficie del cristal, se produce una hidratación de los iones (proceso 
+exotérmico). Si las fuerzas ión-dipolo superan las fuerzas de atracción interiónicas del 
+cristal, el sólido se disuelve. 
+Para la mayoría de los 
+compuestos iónicos solubles 
+en agua, ΔHsol > 0. La 
+reacción 
+se 
+da 
+por 
+el 
+aumento de entropía.
+Las fuerzas ion-dipolo sigue existiendo en disolución: los iones se encuentran 
+hidratados.
+
+--- diapositiva 10
+[Tema 8. Disoluciones]
+4. Solubilidad
+Dependiendo de la cantidad de soluto en el disolvente tenemos: 
+•
+Disolución saturada (contiene la máxima cantidad de soluto que se disuelve en ese 
+disolvente a una temperatura determinada), 
+•
+Disolución sobresaturada (contiene más soluto que el que puede contener un 
+disolvente: son situaciones inestables),
+•
+Disolución no saturada (contiene menos soluto que lo que es capaz de disolver).
+La solubilidad depende 
+de la temperatura:
+ curvas de solubilidad
+
+--- diapositiva 11
+[Tema 8. Disoluciones]
+4. Solubilidad
+No existe una relación clara entre ΔHsol y la variación con la temperatura: las curvas se 
+obtienen experimentalmente. 
+La solubilidad de los gases en agua disminuye al aumentar la temperatura. Por el 
+contrario, la solubilidad en disolventes orgánicos suele aumentar cuando lo hace la 
+temperatura.
+Efecto de la temperatura en la solubilidad
+En la mayoría de los casos, la solubilidad de las sustancias iónicas aumenta con la 
+temperatura. La separación de una mezcla de sustancias en sus componentes puros 
+basada en sus diferentes solubilidades se conoce como cristalización fraccionada.
+Sólidos
+Gases
+La solubilidad aumenta si el gas reacciona con el disolvente (por  ejemplo, CO2 en 
+agua u O2 en sangre).
+4 O2 (g) + Hb (ac) → Hb(O2)4 (ac)
+
+--- diapositiva 12
+[Tema 8. Disoluciones]
+4. Solubilidad
+Para gases, la dependencia con la presión viene expresada mediante la ley de Henry.
+Ley de Henry: La solubilidad de un gas en un líquido es proporcional a la presión del 
+gas sobre la disolución.
+Efecto de la presión en la solubilidad
+En la mayoría de los casos a efectos prácticos, la presión externa no tiene influencia sobre la 
+solubilidad de sólidos y líquidos. 
+Gases
+𝐶 (𝑔𝑎𝑠)
+𝑚𝑜𝑙𝑒𝑠
+𝐿
+= 𝑘· 𝑃𝑔𝑎𝑠
+FG14_10_01UN
+Efecto de presión en la 
+solubilidad de CO2 en un líquido
+
+--- diapositiva 13
+[Tema 8. Disoluciones]
+5. Disolución ideal y desviaciones
+Presión de vapor de una disolución
+Todo líquido a una cierta temperatura puede establecer un equilibrio dinámico entre las 
+moléculas que pasan de líquido a vapor y las que pasan de vapor a líquido. La presión ejercida 
+por ese líquido evaporado se denomina “presión de vapor”.
+«Vapor pressure» de HellTchi - Trabajo propio. Disponible 
+bajo la licencia Creative Commons Attribution-Share Alike 
+3.0 
+vía 
+Wikimedia 
+Commons 
+- 
+http://commons.wikimedia.org/wiki/File:Vapor_pressure
+.svg#mediaviewer/File:Vapor_pressure.svg
+Si el líquido contiene un soluto no volátil y se trata de una 
+disolución ideal, su presión de vapor debe cumplir la ley 
+de Raoult. La presión parcial de un disolvente en una 
+disolución está dada por la presión de vapor del 
+disolvente puro (P0) por su fracción molar.
+𝑃𝑑𝑖𝑠= 𝑥𝑑𝑖𝑠𝑜𝑙𝑣𝑒𝑛𝑡𝑒· 𝑃𝑑𝑖𝑠𝑜𝑙𝑣𝑒𝑛𝑡𝑒
+0
+presión de vapor
+gas
+líquido
+Si el líquido contiene un soluto volátil la presión total será 
+la suma de la contribución de soluto y disolvente.
+𝑃𝑇= 𝑥1 · 𝑃1
+0 + 𝑥2 · 𝑃2
+0
+(La presión total será la suma de 
+las presiones parciales. (Ley de Dalton))
+La composición del vapor vapor será:
+𝑥1
+′ = 𝑃1
+𝑃𝑇
+=
+𝑥1 · 𝑃1
+0
+𝑥1 · 𝑃1
+0 + 𝑥2 · 𝑃2
+0
+
+--- diapositiva 14
+[Tema 8. Disoluciones]
+5. Disolución ideal y desviaciones
+Presión de vapor de una disolución
+La mayoría de las disoluciones son no ideales y se producen desviaciones en la ley de Raoult. 
+Sin embargo, cuando las disoluciones no ideales son diluidas cumplen la ley de Raoult  
+(xsoluto < 0,02).
+Disolución ideal con 
+un soluto volátil
+Disolución no 
+ideal con un 
+soluto volátil
+
+--- diapositiva 15
+[Tema 8. Disoluciones]
+5. Disolución ideal y desviaciones
+0.00
+0.20
+0.40
+0.60
+0.80
+1.00
+1.20
+1.40
+1.60
+1.80
+2.00
+5
+15
+25
+35
+45
+55
+65
+75
+85
+95
+105
+Presión de vapor (atm)
+Temperatura (oC)
+PV vs. T 
+H2O
+MeOH
+Teb 
+(MeOH)
+Teb 
+(H2O)
+𝑃𝑉= 𝑃𝐴
+0𝑥𝐴+ 𝑃𝐵
+0𝑥𝐵 (𝑎 𝑐𝑎𝑑𝑎 𝑡𝑒𝑚𝑝𝑒𝑟𝑎𝑡𝑢𝑟𝑎, 𝑦𝑎 𝑞𝑢𝑒 𝑝𝑢𝑒𝑑𝑜 𝑠𝑎𝑏𝑒𝑟 𝑃𝐴
+0 𝑦 𝑃𝐵
+0)
+Teb 
+(Mezcla xA = 0,5)
+p. ej. xA = xB
+Suponiendo comportamiento ideal, puedo conocer la Teb de una mezcla de A y B
+
+--- diapositiva 16
+[Tema 8. Disoluciones]
+5. Disolución ideal y desviaciones
+Para un líquido que actúa como disolvente, la variación de la presión de vapor se traduce en una  
+variación del punto de ebullición a una determinada presión (normalmente 1 atm) en función de 
+la concentración de un soluto. 
+En el diagrama de fases líquido-gas, existen tres 
+zonas. En la zona entre el líquido y el vapor 
+coexisten las dos fases, pero no están en 
+equilibrio (ebullición). 
+Al calentar una disolución con x1 al llegar a la 
+ebullición:
+1.
+el vapor se enriquece en el componente más 
+volátil,
+2.
+ el líquido en el menos volátil (sigue la línea 
+inferior). 
+Esto permite separar líquidos por destilación 
+(destilación fraccionada).
+xSoluto
+0
+1
+líquido
+vapor
+T
+xL
+xG
+x1
+Diagrama de fases líquido-gas
+Tdisol
+Tsoluto
+disolución de un soluto volátil
+Presión de vapor de una disolución
+
+--- diapositiva 17
+[Tema 8. Disoluciones]
+5. Disolución ideal y desviaciones
+Cuando las disoluciones no son ideales, pueden aparecer máximos o mínimos en los diagramas 
+de fases líquido-gas. Las mezclas donde esto ocurre se denominan azeótropos o mezclas 
+azeotrópicas. 
+En el diagrama de fases líquido-gas de una mezcla azeotrópica, sólo se pueden separar dos 
+líquidos con la composición en el azeótropo (x1). Un ejemplo es la mezcla de etanol y agua, que 
+forma un azeótropo para una concentración del 96% en peso de alcohol.
+xSoluto
+0
+1
+líquido
+vapor
+T
+x1
+Tdisol
+Tsoluto
+xSoluto
+0
+1
+líquido
+vapor
+T
+x1
+Tdisol
+Tsoluto
+azeótropo de ebullición máxima
+azeótropo de ebullición mínima
+
+--- diapositiva 18
+[Tema 8. Disoluciones]
+6. Propiedades coligativas de disoluciones de no electrolitos
+Propiedades coligativas
+Son propiedades que dependen sólo del número de partículas de soluto en una disolución y no 
+de su naturaleza. Las propiedades coligativas están relacionadas con la presión de vapor.
+La presión de vapor disminuye cuando está presente un soluto no volátil. Esto se manifiesta en:
+1.
+Una elevación del punto de ebullición: aumento ebulloscópico.
+2.
+Una disminución del punto de congelación: descenso crioscópico.
+El estudio de las 
+propiedades 
+coligativas se realiza 
+en disoluciones 
+diluidas, con 
+concentraciones 
+menores a 0,2 M. 
+disolución
+Te
+Tf
+𝑇𝑓 
+𝑇𝑒
+Sólido
+Vapor
+Líquido
+P (atm)
+T (ºC)
+Disolvente 
+puro
+𝑇𝑓
+0
+ 
+𝑇𝑒0
+ 
+1 atm
+
+--- diapositiva 19
+[Tema 8. Disoluciones]
+6. Propiedades coligativas de disoluciones de no electrolitos
+Propiedades coligativas
+1. Aumento ebulloscópico (Tf) depende de la molalidad de la disolución y la 
+constante molal de elevación del punto de ebullición. 
+∆𝑇𝑒= 𝑇𝑒 𝑑𝑖𝑠𝑜𝑙𝑢𝑐𝑖ó𝑛− 𝑇𝑒 𝑝𝑢𝑟𝑜= 𝐾𝑒𝑚
+∆𝑇𝑓= 𝑇𝑓 𝑑𝑖𝑠𝑜𝑙𝑢𝑐𝑖ó𝑛− 𝑇𝑓 𝑝𝑢𝑟𝑜= −𝐾𝑓𝑚
+2. Descenso crioscópico (Tf) depende de la molalidad de la disolución y la constante 
+molal de disminución del punto de fusión. 
+
+--- diapositiva 20
+[Tema 8. Disoluciones]
+Anticongelante. Propilenglicol-agua
+Eliminación del hielo
+Seres vivos con anticongelantes
+6. Propiedades coligativas de disoluciones de no electrolitos
+
+--- diapositiva 21
+[Tema 8. Disoluciones]
+6. Propiedades coligativas de disoluciones de no electrolitos
+Si ponemos dos disoluciones acuosas de diferentes concentraciones de un soluto no 
+volátil en un espacio cerrado, se observa un trasvase de agua de la disolución diluida 
+hasta la concentrada que se detiene cuando las presiones de vapor se igualan al 
+mismo tiempo que las concentraciones.
+Las diferentes presiones de vapor producen una transferencia neta 
+de agua desde la disolución más diluida (dis 1) a la más 
+concentrada (dis 2) hasta que se igualan las concentraciones.
+Propiedades coligativas
+dis 1
+dis 2
+
+--- diapositiva 22
+[Tema 8. Disoluciones]
+6. Propiedades coligativas de disoluciones de no electrolitos
+«Osmose2-es» de Osmose2-fr.png: PsYcHoTiKderivative work: Ortisa 
+(talk) - Osmose2-fr.png. Disponible bajo la licencia Creative Commons 
+Attribution-Share 
+Alike 
+3.0 
+vía 
+Wikimedia 
+Commons 
+- 
+http://commons.wikimedia.org/wiki/File:Osmose2-
+es.png#mediaviewer/File:Osmose2-es.png
+Muchos procesos biológicos dependen de la ósmosis, el paso selectivo de moléculas 
+del disolvente a través de una membrana porosa desde una disolución diluida (medio 
+hipotónico) hacia una de mayor concentración (medio hipertónico) hasta igualar 
+concentraciones (medio isotónicos).
+Propiedades coligativas
+La presión osmótica () de una disolución es la 
+presión que se requiere para detener la ósmosis.
+𝛱= 𝑀 𝑅 𝑇
+
+--- diapositiva 23
+[Tema 8. Disoluciones]
+6. Propiedades coligativas de disoluciones de no electrolitos
+Propiedades coligativas
+La hemólisis es el fenómeno de la desintegración de los eritrocitos mediante el uso de 
+disoluciones hipotónicas que conlleva la ruptura de la membrana celular.
+medio hipotónico
+medio hipertónico
+medio isotónico
+http://dinamicadelavidawilsonjimenez.blogspot.com.es/
+
+--- diapositiva 24
+[Tema 8. Disoluciones]
+7. Disoluciones de electrolitos
+La presencia de electrolitos en disoluciones da lugar a propiedades coligativas 
+anómalas debido a que los electrolitos se disocian en iones. Por lo tanto, cuando se 
+disuelve una unidad de un electrolito, se separa en dos o más partículas. 
+Así un electrolito fuerte (p. ej. NaCl o MgCl2) se disociará completamente en iones y 
+cada uno se comportará como un soluto.
+Para estudiar las disoluciones de electrolitos se define el coeficiente de van’t Hoff (i) 
+como:
+𝑖= número real de partículas en disolución
+número de unidades de fórmula inicial
+i = 3
+i = 2
+𝑁𝑎𝐶𝑙𝑠→ 𝑁𝑎+ 𝑎𝑐+ 𝐶𝑙− (𝑎𝑐) 
+𝑀𝑔𝐶𝑙2 𝑠→ 𝑀𝑔2+ 𝑎𝑐+ 2 𝐶𝑙− (𝑎𝑐) 
+Para 
+MgCl2 
+las 
+especies 
+en 
+disolución son realmente tres, 
+mientras que para NaCl son dos las 
+que contribuyen a las propiedades 
+de la disolución.
+Determinado experimentalmente a 
+partir de alguna propiedad coligativa
+
+--- diapositiva 25
+[Tema 8. Disoluciones]
+7. Disoluciones de electrolitos
+LaS propiedades coligativas, expresadas en valores de ΔTf , Teb y π, se modifican por la 
+presencia de electrolitos estando relacionadas con el coeficiente de van’t Hoff.
+Propiedades coligativas de disoluciones de electrolitos
+Π = 𝑖 𝑀 𝑅 𝑇
+∆𝑇𝑒= 𝑇𝑒 𝑑𝑖𝑠𝑜𝑙𝑢𝑐𝑖ó𝑛− 𝑇𝑒 𝑝𝑢𝑟𝑜= 𝑖 𝐾𝑒 𝑚
+∆𝑇𝑓= 𝑇𝑓 𝑑𝑖𝑠𝑜𝑙𝑢𝑐𝑖ó𝑛− 𝑇𝑓 𝑝𝑢𝑟𝑜= −𝑖 𝐾𝑓 𝑚
+En el caso de electrolitos débiles y mezclas, es mejor estimar las propiedades coligativas 
+usando la suma de las concentraciones de todos los solutos (también se puede aplicar a 
+electrolitos fuertes): 
+i es un valor experimental. Se puede calcular su valor límite con electrolitos fuertes.
+Π = ෍Π𝑖= 𝑅𝑇෍𝑀𝑖 
+Δ𝑇𝑒= ෍Δ𝑇𝑒𝑖= 𝐾𝑒෍𝑚𝑖 
+Δ𝑇𝑓= ෍Δ𝑇𝑓𝑖= −𝐾𝑓෍𝑚𝑖 
+
+--- diapositiva 26
+[Tema 8. Disoluciones]
+7. Disoluciones de electrolitos
+Experimentalmente se encuentra que i coincide con el número total de iones esperado 
+solo en disoluciones diluidas.
+Soluto
+1,0 m
+0,10 m
+0,010 m
+0,0010 m
+…
+Dil. infitina
+NaCl
+1,81
+1,87
+1,94
+1,97
+…
+2
+MgSO4
+1,09
+1,21
+1,53
+1,82
+…
+2
+Pb(NO3)2
+1,31
+2,13
+2,63
+2,89
+…
+3
+Se observa también que, a mayor carga de cationes o aniones, más se separa el valor 
+experimental de i del teórico.
+Esta separación es mayor cuanto mayor es la carga de los iones implicados.
+
+--- diapositiva 27
+[Tema 8. Disoluciones]
+7. Disoluciones de electrolitos
+Las propiedades coligativas de disoluciones de electrolitos son más pequeñas de lo que 
+se espera, porque a concentraciones elevadas de electrolitos intervienen fuerzas 
+electrostáticas y se forman pares iónicos. 
+Un par iónico está formado por uno o más cationes y uno o más aniones unidos 
+mediante fuerzas electrostáticas.
+A relativamente altas concentraciones, los iones no se comportan como especies libres.
+Cuanto mayor es la carga, mayor es la tendencia a formar este tipo de agregados.
+
+--- diapositiva 28
+[Tema 8. Disoluciones]
+7. Disoluciones de electrolitos
+A medida que aumenta la concentración de electrolitos, los iones no se comportan de forma 
+independiente uno de otro. Cada ion está rodeado por otros de carga opuesta (atracciones 
+interiónicas) por tanto la movilidad de cada ion se reduce debido a la atracción o dificultad para 
+moverse que ejerce su atmósfera iónica lo que reduce su reactividad.
+Se puede decir que cada tipo de ion tiene dos concentraciones: 
+1.
+Una concentración estequiométrica, ci (disociación completa)
+2.
+Una concentración efectiva, a (formación de pares iónicos), denominada actividad, que tiene 
+en cuenta las atracciones entre iones.
+La actividad de una disolución está relacionada con su concentración estequiométrica a través de 
+un factor denominado coeficiente de actividad (γ).
+𝑎𝑖= 𝛾 𝐶𝑖
+-
+-
++
++
++
++
+Anión rodeado 
+de disolvente
+Anión formando 
+par iónico
