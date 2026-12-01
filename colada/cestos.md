@@ -3,13 +3,14 @@
 Número de cestos: 3
 
 ## 🧺 Cesto 1 – Blancos y muy claros
-(vacío)
+- Pantalón vaquero beige/crudo (manchas en la pierna: pretratar)
 
 ## 🧺 Cesto 2 – Colores claros / medios
 (vacío)
 
 ## 🧺 Cesto 3 – Oscuros, negros, vaqueros y los que destiñen
-(vacío)
+- Vaquero azul claro lavado (manchas en las piernas: pretratar)
+- Sudadera gris "SOUTH" con letras azul marino bordadas (lavar del revés)
 
 ## ⚠️ Aparte (lavar sola / a mano)
 (vacío)
