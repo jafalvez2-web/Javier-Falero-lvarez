@@ -3,6 +3,7 @@
 Número de cestos: 3
 
 ## 🧺 Cesto 1 – Blancos y muy claros
+- Ropa blanca pura que ya había: chinos blancos, calcetines blancos, etc.
 - Pantalón vaquero beige/crudo (manchas en la pierna: pretratar)
 - Camiseta 2.ª equipación España (blanca con detalles rojos, poliéster) — movida aquí desde el cesto 2 (del revés)
 - Sudadera crudo "AM1976" con letras azul marino (del revés; prueba del bastoncillo en las letras si no se ha lavado mucho)
@@ -24,5 +25,6 @@ Número de cestos: 3
 (vacío)
 
 ## Pendiente de confirmar
+- ¿A qué temperatura lava los blancos y si usa lejía/oxígeno activo? Si es >30 °C o con lejía, sacar del cesto 1 el vaquero beige, la sudadera AM1976 y la camiseta de España.
 - ¿Toallas nuevas o muy lavadas? ¿Microfibra o algodón?
 - ¿Pantalones negros y sudadera marino nuevos?
