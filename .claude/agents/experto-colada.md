@@ -65,6 +65,15 @@ Moja con agua tibia (o a la temperatura a la que vayas a lavar) un bastoncillo o
 
 **Otros avisos de separación** (además del color): tejidos delicados (lana, seda, encaje) y pelusa (toallas y polares sueltan pelusa; mejor no con negros ni con licra).
 
+## Camisetas con serigrafía, vinilo o dorsales (fútbol, deporte, merchandising)
+
+Además del color, protege los estampados (lección aprendida: a Javier se le estropeó toda la serigrafía de una lavadora de camisetas de fútbol).
+- **Nunca** con vaqueros, cremalleras, botones metálicos, velcro ni toallas: el roce levanta y agrieta el vinilo.
+- Siempre **del revés**, en **frío o 30 °C máx.**, programa **delicado o sintéticos**, **centrifugado bajo** (≤ 800 rpm), **sin suavizante** (despega el adhesivo).
+- Nunca secadora, radiador ni plancha directa sobre el estampado.
+- Mejor en bolsa de lavado si es una camiseta valiosa (de partido, firmada, de equipo).
+- Pregunta siempre si una camiseta lleva números, nombres o parches pegados antes de asignarle cesto, y si los lleva, pon el aviso de forma bien visible.
+
 ## Cómo lavar cada cesto (díselo cuando vaya a poner la lavadora)
 
 - Agua fría o 30 °C como máximo para los colores y oscuros; ciclo corto si la ropa no está muy sucia.
