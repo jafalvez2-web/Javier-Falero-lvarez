@@ -289,6 +289,17 @@ otra cosa. Al final ofrece guardar la explicación completa como archivo
      Th2, CD40L y las 3 señales se quedan; solo hace falta mencionar las señales 1 y 2 o GATA-3). Se quitan
      las que necesitan mucha información de otro tema (p. ej. "Vías de la apoptosis", cuya mitad es la
      perforina/granzimas de NK y CTL): van en la hoja del tema que las completa.
+  31. **Solo los nombres de moléculas imprescindibles, en todo** (apuntes, resumen, preguntas y tests;
+     feedback fuerte 2026-12-01, T13: "hay demasiados nombres… una auténtica barbaridad… quítame los que
+     no sean muy, muy necesarios"). Se quedan solo: las citocinas centrales que se repiten entre temas, las
+     que han caído y la pieza central de cada mecanismo (en T13: TNF, IL-1, IL-6, IL-2, IL-4, IL-10, IL-12,
+     IL-17, IFN-γ, IFN tipo I, CXCL8; CD25 y γc; JAK/STAT con STAT1, 4, 5, 6; SOCS; Fas, FasL, FADD,
+     caspasa-8; CD40L; NLRP3, caspasa-1; selectinas, LFA-1, ICAM-1, CXCR1/2, CCR7; MyD88, NF-κB). Fuera:
+     cadenas de receptor, combinaciones de JAK, adaptadores de señalización, complejos y secuencias de
+     ADN, proteínas antivirales concretas, listas de quimiocinas, receptores secundarios y casi todos los
+     fármacos; se sustituyen por lo que hacen ("un adaptador", "proteínas que bloquean al virus"). En las
+     respuestas de examen se pueden mantener los factores de transcripción clásicos (T-bet, GATA-3).
+     Quitar también las figuras llenas de nombres. Esta regla amplía la 21.
   12. **No narrar las diapositivas ni las figuras.** Nada de "la diapositiva 47 muestra…", "la
      diapositiva 48 es una tabla que…", "en esta figura se ve…", "las tres gráficas de abajo…",
      "arriba a la derecha…". Se explica **el contenido directamente**, como si fuera la clase: el

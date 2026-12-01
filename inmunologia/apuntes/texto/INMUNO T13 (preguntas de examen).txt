@@ -95,13 +95,13 @@ que se conviertan en Th1 es la tercera señal: ante microbios intracelulares, la
 
 dendríticas y los macrófagos producen IL-12, y las NK producen IFN-γ.
 
-La IL-12 actúa a través de su receptor IL-12Rβ1/β2 y activa STAT4, mientras que el IFN-γ
+La IL-12 activa STAT4, mientras que el IFN-γ activa STAT1, que induce T-bet, el factor de
 
-activa STAT1, que induce T-bet, el factor de transcripción del linaje Th1. T-bet y STAT4
+transcripción del linaje Th1. T-bet y STAT4 activan el gen del IFN-γ y aumentan el receptor
 
-activan el gen del IFN-γ y aumentan el receptor de la IL-12, creando una
+de la IL-12, creando una retroalimentación positiva que compromete al linfocito como
 
-retroalimentación positiva que compromete al linfocito como Th1.
+Th1.
 
 Su principal molécula efectora es el IFN-γ, que activa a los macrófagos por la vía clásica
 
@@ -131,13 +131,11 @@ En los apuntes: 2.3, 5.8, 7.5, 8.2 y 10.2. Casi todo es de este tema; solo GATA-
 
 Los linfocitos Th2 son linfocitos T CD4 colaboradores que se diferencian cuando el linfocito
 
-T virgen se activa en presencia de IL-4. Esta citocina activa las quinasas JAK1 y JAK3 y el
+T virgen se activa en presencia de IL-4. Esta citocina activa STAT6, que induce GATA-3, el
 
-factor de transcripción STAT6, que induce GATA-3, el regulador maestro del linaje Th2. El
+regulador maestro del linaje Th2. El inicio de la respuesta de tipo 2 se ve favorecido por
 
-inicio de la respuesta de tipo 2 se ve favorecido por citocinas epiteliales como la IL-25 y la
-
-IL-33, que activan a las ILC2.
+citocinas del epitelio como la IL-25.
 
 Sus principales moléculas efectoras son la IL-4, la IL-5 y la IL-13. La IL-4 induce en los
 
@@ -243,9 +241,9 @@ primeras señales, empieza a producir IL-2 y a expresar CD25, la cadena α de su
 
 de modo que forma el receptor de alta afinidad (αβγc). La señal de la IL-2, que se
 
-transmite a través de JAK1, JAK3 y STAT5, actúa de forma autocrina e impulsa la
+transmite a través de STAT5, actúa de forma autocrina e impulsa la proliferación y la
 
-proliferación y la supervivencia del clon.
+supervivencia del clon.
 
 Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
 
@@ -275,25 +273,23 @@ latentes en el citoplasma, los STAT.
 
 asociadas quedan juntas, se fosforilan entre sí y se activan. Las JAK fosforilan entonces
 
-tirosinas de la cola del receptor, que se convierten en sitios de anclaje para los STAT, que
+tirosinas de la cola del receptor, que se convierten en sitios de anclaje para los STAT. Una
 
-se unen a ellas por su dominio SH2. Una vez unidos, los STAT son fosforilados por las JAK,
+vez unidos, los STAT son fosforilados por las JAK, se separan del receptor, forman dímeros
 
-se separan del receptor, forman dímeros y entran en el núcleo, donde activan la
+y entran en el núcleo, donde activan la transcripción de los genes que responden a la
 
-transcripción de los genes que responden a la citocina. La combinación concreta de JAK y
+citocina. La combinación concreta de JAK y STAT de cada receptor explica la especificidad
 
-STAT de cada receptor explica la especificidad de cada citocina; por ejemplo, la IL-2 actúa a
+de cada citocina; por ejemplo, la IL-2 actúa a través de STAT5, la IL-4 de STAT6 y el IFN-γ de
 
-través de STAT5, la IL-4 de STAT6 y el IFN-γ de STAT1.
+STAT1.
 
 Esta vía está regulada para evitar una activación persistente. Los propios STAT inducen la
 
 síntesis de proteínas SOCS, que inhiben a las JAK y al receptor, lo que constituye una
 
-retroalimentación negativa. Además, las fosfatasas eliminan los fosfatos de JAK y STAT,
-
-y las proteínas PIAS se unen a los STAT activados e impiden que se unan al ADN.
+retroalimentación negativa.
 
 Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
 
@@ -305,14 +301,14 @@ b) Propiedades de las citocinas, con un ejemplo de cada una
 Apuntes 2.3.
 
 
-
-
-8
-Las citocinas no tienen un efecto fijo, sino que su acción depende de la red en la que
+Las citocinas no tienen un efecto fijo, sino que su acción depende de la red en la que
 
 actúan, lo que se explica por cinco propiedades. El pleiotropismo consiste en que una
 
-misma citocina produce efectos distintos en células diferentes, como la IL-4, que actúa
+
+
+8
+misma citocina produce efectos distintos en células diferentes, como la IL-4, que actúa
 
 sobre linfocitos B, timocitos y mastocitos. La redundancia significa que varias citocinas
 
@@ -362,18 +358,17 @@ ensamble. Esta doble exigencia es una barrera de seguridad que evita liberar IL-
 
 una señal insuficiente.
 
+Una vez ensamblado, la procaspasa-1 se activa y la caspasa-1 corta la pro-IL-1β y la pro-IL-
+
+18 en sus formas maduras. Además, corta una proteína que forma poros en la membrana
 
 
 9
-Una vez ensamblado, la procaspasa-1 se activa y la caspasa-1 corta la pro-IL-1β y la pro-IL-
+por los que salen estas citocinas, y la célula muere por piroptosis, una muerte celular
 
-18 en sus formas maduras. Además, corta la gasdermina D, cuyo fragmento forma poros
+inflamatoria. Las mutaciones activadoras de NLRP3 causan los síndromes periódicos
 
-en la membrana por los que salen estas citocinas, y la célula muere por piroptosis, una
-
-muerte celular inflamatoria. Las mutaciones activadoras de NLRP3 causan los síndromes
-
-periódicos asociados a criopirina.
+asociados a criopirina.
 
 Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
 
@@ -401,15 +396,14 @@ siete hélices transmembrana, que al activarse polarizan la célula, activan sus
 
 hacen migrar a favor del gradiente.
 
+Su papel se ve bien en la extravasación del neutrófilo. En primer lugar, el endotelio
+
+activado por el TNF y la IL-1 expresa selectinas, que frenan al neutrófilo y le hacen rodar
 
 
 
 10
-Su papel se ve bien en la extravasación del neutrófilo. En primer lugar, el endotelio
-
-activado por el TNF y la IL-1 expresa selectinas, que frenan al neutrófilo y le hacen rodar
-
-sobre la pared del vaso. Mientras rueda, el neutrófilo detecta la quimiocina CXCL8,
+sobre la pared del vaso. Mientras rueda, el neutrófilo detecta la quimiocina CXCL8,
 
 presentada en la superficie del endotelio, a través de sus receptores CXCR1 y CXCR2. Esta
 
@@ -417,9 +411,9 @@ señal activa su integrina LFA-1, que se une con fuerza a ICAM-1 del endotelio y
 
 adhesión firme. Finalmente, el neutrófilo atraviesa la pared del vaso entre las células
 
-endoteliales mediante diapédesis, con la participación de CD31, y migra por el tejido
+endoteliales mediante diapédesis y migra por el tejido siguiendo el gradiente de CXCL8
 
-siguiendo el gradiente de CXCL8 hasta el foco de infección.
+hasta el foco de infección.
 
 Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
 
@@ -431,29 +425,26 @@ e) Receptor de la IL-2 y X-SCID
 Apuntes 4.5 y 4.6.
 
 
-El receptor de la IL-2 está formado por tres cadenas: α (CD25), β (CD122) y la cadena
+El receptor de la IL-2 está formado por tres cadenas: α (CD25), β y la cadena gamma
 
-gamma común (γc). Su combinación determina la afinidad: la cadena α sola tiene baja
+común (γc). Su combinación determina la afinidad: la cadena α sola tiene baja afinidad y
 
-afinidad y no transmite señal; las cadenas β y γc forman un receptor de afinidad
+no transmite señal; las cadenas β y γc forman un receptor de afinidad intermedia, propio
 
-intermedia, propio de las NK y los linfocitos T en reposo, y las tres cadenas juntas forman
+de las NK y los linfocitos T en reposo, y las tres cadenas juntas forman el receptor de alta
 
-el receptor de alta afinidad, que expresan los linfocitos T activados y los Treg. La señal se
+afinidad, que expresan los linfocitos T activados y los Treg. La señal se transmite a través
 
-
-
-
-11
-transmite a través de JAK1 y JAK3 y del factor STAT5, y produce proliferación y
-
-supervivencia.
+de STAT5, y produce proliferación y supervivencia.
 
 La cadena γc es compartida por los receptores de la IL-2, la IL-4, la IL-7, la IL-9, la IL-15 y la
 
 IL-21. Por ello, un defecto en ella impide la señalización de todas estas citocinas a la vez.
 
-Esta es la causa de la inmunodeficiencia combinada grave ligada al X (X-SCID): como la
+
+
+11
+Esta es la causa de la inmunodeficiencia combinada grave ligada al X (X-SCID): como la
 
 IL-7 es imprescindible para el desarrollo de los linfocitos T y la IL-15 para el de las NK, los
 
@@ -482,20 +473,20 @@ quinasa propia. b) Tener el motivo WSXWS y usar JAK–STAT. c) Tener dominio TIR
 
 GPCR de siete hélices. e) Tener dominio de muerte.
 
+     ● Respuesta: b. No tienen actividad quinasa propia (dependen de JAK); el TIR es de la
+
+        familia IL-1R, los GPCR son de quimiocinas y el dominio de muerte es del TNFR1.
+
+3. ¿Qué cadena comparten los receptores de IL-2, IL-4, IL-7, IL-9, IL-15 e IL-21? a) La
+
+cadena del receptor de la IL-6. b) CD25. c) La cadena γc. d) El receptor de la IL-1. e) CXCR1.
+
 
 
 12
-     ● Respuesta: b. No tienen actividad quinasa propia (dependen de JAK); el TIR es de la
+     ● Respuesta: c. La γc (CD132); su defecto causa la X-SCID. La βc es de IL-3, IL-5 y GM-
 
-         familia IL-1R, los GPCR son de quimiocinas y el dominio de muerte es del TNFR1.
-
-3. ¿Qué cadena comparten los receptores de IL-2, IL-4, IL-7, IL-9, IL-15 e IL-21? a) gp130.
-
-b) βc. c) γc. d) IL-2Rα. e) IL-1RAcP.
-
-     ● Respuesta: c. La γc (CD132); su defecto causa la X-SCID. La βc es de IL-3, IL-5 y GM-
-
-         CSF; la gp130, de la familia IL-6.
+        CSF; la gp130, de la familia IL-6.
 
 4. El receptor de IL-2 de alta afinidad está formado por: a) Solo la cadena α. b) Las
 
@@ -503,25 +494,25 @@ cadenas β y γc. c) Las cadenas α, β y γc. d) Las cadenas α y γc. e) IL-2R
 
      ● Respuesta: c. La α sola es de baja afinidad y no señaliza; βγc es de afinidad
 
-         intermedia (NK, T en reposo).
+        intermedia (NK, T en reposo).
 
-5. El complejo ISGF3, característico de la señalización del IFN tipo I, está formado por:
+5. ¿Qué STAT activa la IL-12 para que el linfocito T CD4 se convierta en Th1? a) STAT1.
 
-a) STAT1 + STAT1. b) STAT1 + STAT2 + IRF9. c) STAT3 + SOCS3. d) STAT4 + T-bet. e) STAT5 +
+b) STAT4. c) STAT5. d) STAT6. e) Ninguno, porque usa MyD88.
 
-STAT6.
+     ● Respuesta: b. STAT1 es el del IFN-γ, STAT5 el de la IL-2 y STAT6 el de la IL-4 (Th2).
 
-     ● Respuesta: b. El homodímero de STAT1 (GAF) es el del IFN-γ, que se une a GAS;
+6. ¿En qué consiste el estado antiviral que induce el interferón tipo I? a) En que la
 
-         ISGF3 se une a ISRE.
+célula infectada fabrica anticuerpos. b) En la lisis de la célula por el complemento. c) En que
 
-6. ¿Cuál de estas proteínas inducidas por interferón degrada el ARN vírico? a) PKR. b)
+las células vecinas encienden genes cuyas proteínas bloquean la multiplicación del virus. d)
 
-GTPasas Mx. c) ARNasa L (activada por OAS). d) Caspasa-1. e) SOCS1.
+En la activación de la caspasa-1. e) En la producción de IL-17.
 
-     ● Respuesta: c. La PKR bloquea la traducción (fosforila eIF2α) y las Mx bloquean el
+     ● Respuesta: c. Esas proteínas impiden fabricar proteínas víricas, rompen el ARN del
 
-         ensamblaje del virión.
+        virus e impiden montar virus nuevos.
 
 7. Sobre la IL-10, es correcto que: a) Activa la producción de IL-12 en las DC. b) Usa STAT4.
 
@@ -529,15 +520,11 @@ c) Reduce el MHC-II y la coestimulación de las presentadoras. d) Usa un recepto
 
 con WSXWS. e) La producen sobre todo los Th1.
 
-     ● Respuesta: c. La IL-10 usa un receptor de clase II, STAT3 y SOCS3, baja la IL-12, y la
+     ● Respuesta: c. La IL-10 es un freno: baja la IL-12 y la activación de las presentadoras,
 
-         producen sobre todo Treg, macrófagos y DC.
+        y la producen sobre todo los Treg y los macrófagos.
 
-
-
-
-13
-8. ¿Qué diferencia a TNFR1 de TNFR2? a) Solo TNFR2 tiene dominio de muerte. b) Solo
+8. ¿Qué diferencia a TNFR1 de TNFR2? a) Solo TNFR2 tiene dominio de muerte. b) Solo
 
 TNFR1 tiene dominio de muerte y expresión amplia. c) TNFR1 usa JAK–STAT. d) TNFR2 se
 
@@ -547,7 +534,11 @@ expresa en todas las células. e) Solo TNFR2 une TNF soluble.
 
         y llevar a la apoptosis.
 
-9. ¿Qué miembro de la familia IL-1 es un precursor inducido que necesita la caspasa-1
+
+
+
+13
+9. ¿Qué miembro de la familia IL-1 es un precursor inducido que necesita la caspasa-1
 
 para ser activo? a) IL-1α. b) IL-1β. c) IL-33. d) IL-1Ra. e) IL-17A.
 
@@ -563,11 +554,15 @@ La unión de IL-1 a su receptor.
 
      ● Respuesta: b. TLR4, NF-κB y la síntesis de pro-IL-1β forman la señal 1 (primado).
 
-11. La vía de señalización de la IL-17A se caracteriza por: a) JAK1/JAK3 y STAT5. b)
+11. ¿Sobre qué células actúa principalmente la IL-17? a) Sobre los linfocitos B. b) Sobre
 
-MyD88 e IRAK. c) Dominios SEFIR, ACT1 y TRAF6. d) Proteína Gi. e) TRADD y FADD.
+los eritrocitos. c) Sobre las células del tejido (piel, mucosas, fibroblastos), que atraen
 
-     ● Respuesta: c. MyD88/IRAK es la vía de la IL-1; Gi, la de las quimiocinas.
+neutrófilos. d) Sobre las células plasmáticas. e) Solo sobre los Th17.
+
+     ● Respuesta: c. Las células del tejido fabrican quimiocinas que atraen neutrófilos y
+
+        péptidos antimicrobianos.
 
 12. En las quimiocinas CXC: a) Las dos primeras cisteínas están juntas. b) Las dos
 
@@ -587,27 +582,29 @@ CCR7. b) CXCL13–CXCR5. c) CXCL8–CXCR1/2. d) CXCL12–CXCR4. e) XCL1–XCR1.
 
         CXCR4, nichos de la médula; XCL1–XCR1, DC cDC1.
 
+14. En la extravasación del neutrófilo, la adhesión firme se debe a: a) E-selectina y
+
+sialil-Lewis X. b) LFA-1 e ICAM-1. c) El paso entre las células endoteliales. d) CXCL8 y CXCR1.
+
+e) TNF y TNFR1.
+
 
 
 
 14
-14. En la extravasación del neutrófilo, la adhesión firme se debe a: a) E-selectina y
+     ● Respuesta: b. Las selectinas hacen el rodamiento, la CXCL8 activa las integrinas y
 
-sialil-Lewis X. b) LFA-1 e ICAM-1. c) CD31 (PECAM-1). d) CXCL8 y CXCR1. e) TNF y TNFR1.
+        después viene la diapédesis.
 
-     ● Respuesta: b. Las selectinas hacen el rodamiento, CD31 la diapédesis y CXCL8 la
+15. La trans-señalización de la IL-6: a) Usa el receptor de membrana del hígado. b) Usa el
 
-         activación de las integrinas.
+receptor soluble y puede activar a cualquier célula. c) Es antiinflamatoria. d) Solo actúa en
 
-15. La trans-señalización de la IL-6: a) Requiere IL-6R de membrana. b) Usa IL-6R soluble
+el hígado. e) Usa STAT4.
 
-y activa gp130 en células sin IL-6R. c) Es antiinflamatoria. d) Se potencia con sgp130. e) Usa
+     ● Respuesta: b. La clásica usa el receptor de membrana y es antiinflamatoria; la
 
-STAT4.
-
-     ● Respuesta: b. La clásica usa IL-6R de membrana y es antiinflamatoria; la sgp130
-
-         bloquea la trans-señalización; la IL-6 usa STAT3.
+        trans-señalización amplía el alcance y es proinflamatoria.
 
 
 

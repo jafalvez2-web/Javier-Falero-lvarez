@@ -467,9 +467,9 @@ const DATA = {
     { q:"¿Qué vía de señalización usan los receptores de la familia IL-1R?", h:"Tienen el mismo dominio intracelular que los TLR.", o:[
       ["JAK–STAT.",0,"La usan los receptores tipo I y II."],
       ["Proteínas G.",0,"La usan los receptores de quimiocinas."],
-      ["MyD88 e IRAK, a través de su dominio TIR.",1,"Por eso la IL-1 y los TLR encienden programas parecidos."],
-      ["ACT1 y TRAF6 a través de un dominio SEFIR.",0,"Esa es la familia IL-17R."],
-      ["TRADD y FADD a través de un dominio de muerte.",0,"Eso es típico de TNFR1 y Fas."]]},
+      ["La misma vía que los TLR, a través de MyD88.",1,"Por eso la IL-1 y los TLR encienden programas parecidos."],
+      ["Una vía propia que actúa sobre las células del tejido.",0,"Eso describe a la IL-17."],
+      ["Un dominio de muerte que activa la caspasa-8.",0,"Eso es típico de TNFR1 y Fas."]]},
     { q:"¿Qué tienen en común los receptores tipo I (hematopoyetinas) y tipo II (interferones)?", h:"Se diferencian en el motivo WSXWS, pero no en la vía.", o:[
       ["Los dos tienen el motivo WSXWS.",0,"Solo lo tienen los de tipo I."],
       ["Los dos señalizan por la vía JAK–STAT.",1,"Por eso se estudian juntos: comparten la lógica JAK–STAT aunque su estructura extracelular difiera."],
@@ -486,9 +486,9 @@ const DATA = {
       ["Porque la JAK forma el motivo WSXWS.",0,"El WSXWS está en la parte extracelular."]]},
     { q:"En la vía JAK–STAT, ¿qué permite que los STAT se unan al receptor?", h:"Las JAK han modificado la cola del receptor.", o:[
       ["Que la citocina entra en la célula y los arrastra.",0,"La citocina no entra."],
-      ["Que las JAK fosforilan tirosinas de la cola del receptor, que los STAT reconocen con su dominio SH2.",1,"Esas tirosinas fosforiladas son puntos de anclaje; después las JAK fosforilan también a los STAT."],
-      ["Que los STAT tienen actividad quinasa.",0,"Los STAT son fosforilados por las JAK."],
-      ["Que los STAT ya están dimerizados en el citoplasma.",0,"Se dimerizan después de ser fosforilados."],
+      ["Que las JAK ponen fosfatos en la cola del receptor, que sirven de puntos de anclaje para los STAT.",1,"Después las JAK fosforilan también a los STAT, que se emparejan y van al núcleo."],
+      ["Que los STAT pueden poner fosfatos por sí mismos.",0,"Los STAT son fosforilados por las JAK."],
+      ["Que los STAT ya están emparejados en el citoplasma.",0,"Se emparejan después de ser fosforilados."],
       ["Que el receptor se corta y libera a los STAT.",0,"El receptor no se corta."]]},
     { q:"¿Por qué un defecto en la cadena γc produce una inmunodeficiencia tan grave (X-SCID)?", h:"Piensa en cuántas citocinas usan esa cadena y en cuáles son imprescindibles para formar linfocitos.", o:[
       ["Porque impide la fabricación de anticuerpos de forma directa.",0,"Los B existen; el problema es que faltan T y NK."],
@@ -522,42 +522,42 @@ const DATA = {
       ["Porque induce la producción de anticuerpos IgE.",0,"Eso lo favorece la IL-4."]]}
   ]},
   { n:"5", t:"Interferones y familia de la IL-10", qs:[
-    { q:"¿Cómo protege el interferón tipo I a las células vecinas aún no infectadas?", h:"Activa unos genes antes de que llegue el virus.", o:[
+    { q:"¿Cómo protege el interferón tipo I a las células vecinas aún no infectadas?", h:"Les enciende unos genes antes de que llegue el virus.", o:[
       ["Las destruye para que el virus no pueda entrar.",0,"No las destruye; las protege."],
-      ["Activa en ellas los genes estimulados por interferón, cuyas proteínas bloquean la replicación del virus (estado antiviral).",1,"Por ejemplo, PKR bloquea la síntesis de proteínas víricas, OAS–ARNasa L degrada el ARN viral y Mx impide el ensamblaje."],
+      ["Enciende en ellas genes cuyas proteínas bloquean la multiplicación del virus (estado antiviral).",1,"Unas impiden fabricar proteínas víricas, otras rompen el ARN viral y otras impiden montar virus nuevos."],
       ["Fabrica anticuerpos contra el virus.",0,"El interferón no fabrica anticuerpos."],
       ["Impide que expresen MHC de clase I.",0,"Al contrario, aumenta el MHC-I."],
-      ["Activa la vía MyD88 en ellas.",0,"Actúa por JAK–STAT."]]},
-    { q:"¿Qué diferencia la señalización del IFN-γ de la del IFN tipo I?", h:"Compara qué complejo de STAT se forma.", o:[
-      ["El IFN-γ no usa JAK.",0,"Usa JAK1 y JAK2."],
-      ["El IFN-γ forma una pareja de STAT1 (GAF) que se une a elementos GAS, mientras que el IFN-I forma ISGF3 (STAT1, STAT2, IRF9), que se une a ISRE.",1,"Por eso cada uno enciende un programa distinto."],
-      ["El IFN-γ usa el receptor IFNAR.",0,"El IFNAR es del IFN tipo I."],
-      ["El IFN-γ actúa solo sobre epitelios.",0,"Eso es característico del IFN-λ."],
-      ["No hay ninguna diferencia.",0,"Usan receptores y complejos de STAT distintos."]]},
+      ["Activa en ellas la vía MyD88.",0,"Actúa por JAK–STAT."]]},
+    { q:"¿Por qué el IFN-γ y el interferón tipo I tienen efectos distintos, si los dos usan JAK–STAT?", h:"Recuerda qué decide el programa en los receptores de clase II.", o:[
+      ["Porque el IFN-γ no usa JAK.",0,"Sí usa JAK."],
+      ["Porque usan receptores distintos y activan STAT distintos, y el STAT que se activa decide qué genes se encienden.",1,"El tipo I enciende un programa antiviral; el IFN-γ, a través de STAT1, activa macrófagos."],
+      ["Porque el IFN-γ actúa solo sobre epitelios.",0,"Eso es propio del interferón tipo III."],
+      ["Porque el tipo I usa proteínas G.",0,"Usa JAK–STAT."],
+      ["No tienen efectos distintos.",0,"Sus programas son diferentes."]]},
     { q:"¿Cuál es el principal efecto del IFN-γ sobre el macrófago?", h:"Piensa en la activación clásica.", o:[
       ["Lo convierte en macrófago M2 reparador.",0,"El M2 lo inducen IL-4 e IL-13."],
       ["Lo activa por la vía clásica (M1): produce más óxido nítrico y ROS y mata mejor a los patógenos intracelulares que ha fagocitado.",1,"Es la base de la inmunidad celular dirigida por los Th1."],
       ["Lo hace fabricar IgG.",0,"Los macrófagos no fabrican anticuerpos."],
       ["Inhibe su capacidad de presentar antígenos.",0,"Al contrario, aumenta el MHC y la presentación."],
       ["Le hace producir IL-10.",0,"Eso frenaría la respuesta; no es el efecto principal."]]},
-    { q:"¿Por qué el IFN-λ produce una defensa antiviral sin tanta inflamación sistémica como el IFN tipo I?", h:"Piensa en dónde está su receptor.", o:[
-      ["Porque no activa ISGF3.",0,"Sí activa ISGF3, como el IFN-I."],
-      ["Porque su receptor (IFNLR1 + IL-10R2) solo está en los epitelios, así que concentra la defensa en las mucosas.",1,"El IFNAR, en cambio, está en casi todas las células."],
-      ["Porque lo fabrican solo los linfocitos B.",0,"Lo fabrican DC y células epiteliales."],
-      ["Porque bloquea la vía JAK–STAT.",0,"Usa JAK1 y TYK2."],
-      ["Porque se une a IFNAR con menos afinidad.",0,"Tiene su propio receptor."]]},
+    { q:"¿Por qué el interferón tipo III produce una defensa antiviral sin tanta inflamación en todo el cuerpo como el tipo I?", h:"Piensa en dónde está su receptor.", o:[
+      ["Porque no enciende el programa antiviral.",0,"Sí lo enciende, como el tipo I."],
+      ["Porque su receptor solo está en los epitelios, así que concentra la defensa en las mucosas.",1,"El receptor del tipo I, en cambio, está en casi todas las células."],
+      ["Porque lo fabrican solo los linfocitos B.",0,"Lo fabrican células dendríticas y epiteliales."],
+      ["Porque bloquea la vía JAK–STAT.",0,"Usa JAK–STAT."],
+      ["Porque se une al mismo receptor con menos fuerza.",0,"Tiene su propio receptor."]]},
     { q:"¿Cómo frena la IL-10 la respuesta inmunitaria?", h:"Actúa sobre las células presentadoras.", o:[
       ["Matando a los linfocitos Th1.",0,"No los mata."],
-      ["Haciendo que las presentadoras fabriquen menos IL-12, TNF, IL-1 e IL-6 y expresen menos MHC-II y coestimulación, con lo que se activan menos Th1.",1,"Actúa por STAT3 y SOCS3; es un freno activo que no apaga del todo la respuesta."],
+      ["Haciendo que las presentadoras fabriquen menos IL-12, TNF, IL-1 e IL-6 y expresen menos MHC-II y coestimulación, con lo que se activan menos Th1.",1,"Es un freno activo que no apaga del todo la respuesta."],
       ["Activando STAT4 en los linfocitos T.",0,"STAT4 lo activa la IL-12."],
       ["Aumentando la permeabilidad vascular.",0,"Eso favorecería la inflamación."],
       ["Activando el complemento.",0,"No es su mecanismo."]]},
     { q:"¿Qué hacen las proteínas SOCS en la vía JAK–STAT?", h:"Las fabrica la propia vía.", o:[
       ["Activan a las JAK.",0,"Las inhiben."],
-      ["Son inducidas por los propios STAT e inhiben a la JAK y al receptor, de modo que la señal fabrica su propio freno.",1,"Es una retroalimentación negativa; también frenan las fosfatasas y las PIAS."],
+      ["Son inducidas por los propios STAT e inhiben a la JAK y al receptor, de modo que la señal fabrica su propio freno.",1,"Es una retroalimentación negativa."],
       ["Transportan los STAT al núcleo.",0,"Los STAT entran solos como dímeros."],
       ["Son receptores señuelo solubles.",0,"Actúan dentro de la célula."],
-      ["Forman el complejo ISGF3.",0,"ISGF3 es STAT1, STAT2 e IRF9."]]}
+      ["Activan la producción de IL-2.",0,"No es su función."]]}
   ]},
   { n:"6", t:"Superfamilia del TNF", qs:[
     { q:"¿Qué diferencia principal hay entre TNFR1 y TNFR2?", h:"Uno lleva el «botón de autodestrucción».", o:[
@@ -566,24 +566,24 @@ const DATA = {
       ["TNFR1 usa JAK–STAT y TNFR2 MyD88.",0,"Ninguno usa esas vías como principal."],
       ["TNFR2 solo une linfotoxina β.",0,"La LT-β usa LTβR."],
       ["Ninguna; son el mismo receptor.",0,"Son receptores distintos."]]},
-    { q:"¿Qué determina que la señal de TNFR1 lleve a supervivencia o a muerte celular?", h:"Compara los dos complejos que se forman.", o:[
+    { q:"¿Qué determina que la señal de TNFR1 lleve a supervivencia o a muerte celular?", h:"Lo habitual es una cosa; la otra ocurre si la primera falla.", o:[
       ["La concentración de IL-2.",0,"No depende de la IL-2."],
-      ["Si se mantiene el complejo I de membrana (TRADD, RIPK1, TRAF2, cIAP), que activa NF-κB y genes de supervivencia, o se forma el complejo II citosólico (FADD, procaspasa-8), que activa la caspasa-8 y la apoptosis.",1,"Lo habitual es el complejo I; el II aparece cuando falla la señal de supervivencia."],
+      ["Si se mantiene la señal que activa NF-κB y los genes de supervivencia, la célula vive; si esa señal falla, se activa la caspasa-8 y muere por apoptosis.",1,"Por eso el mismo receptor puede llevar a sobrevivir o a morir."],
       ["Que el TNF sea soluble o de membrana, exclusivamente.",0,"No es el factor decisivo descrito."],
       ["La presencia de anticuerpos IgM.",0,"No influye."],
-      ["Que el receptor tenga motivo WSXWS.",0,"Los TNFR no tienen WSXWS."]]},
+      ["Que el receptor tenga motivo WSXWS.",0,"Los receptores del TNF no lo tienen."]]},
     { q:"¿Por qué el TNF a concentraciones muy altas puede producir shock séptico?", h:"El mismo programa útil a nivel local se extiende a todo el cuerpo.", o:[
       ["Porque bloquea la producción de neutrófilos.",0,"No es el mecanismo."],
       ["Porque su acción sistémica reduce la contractilidad cardíaca, produce vasodilatación con fuga capilar (hipotensión) y coagulación intravascular diseminada.",1,"A dosis bajas contiene el foco; a dosis moderadas da fiebre y fase aguda; a dosis altas, shock."],
       ["Porque destruye directamente las bacterias y libera toxinas.",0,"El TNF no destruye bacterias directamente."],
       ["Porque inhibe la IL-1.",0,"Coopera con la IL-1."],
       ["Porque activa a los Treg.",0,"No es el mecanismo."]]},
-    { q:"¿Qué es el DISC en la vía Fas–FasL?", h:"Es un complejo que se forma en la cola de Fas.", o:[
-      ["El complejo Fas–FADD–procaspasa-8 que se forma al trimerizar Fas y en el que se activa la caspasa-8.",1,"Los dominios de muerte de Fas reclutan FADD, y los DED de FADD reclutan la procaspasa-8."],
-      ["Un receptor señuelo del FasL.",0,"No es un receptor señuelo."],
-      ["El complejo que forma el poro de la perforina.",0,"Eso es otra vía de muerte."],
-      ["El complejo de ataque a la membrana del complemento.",0,"Ese es el CAM."],
-      ["Un factor de transcripción que bloquea la apoptosis.",0,"Al contrario, la inicia."]]},
+    { q:"¿Qué ocurre cuando el FasL se une a Fas?", h:"Hay un adaptador y una caspasa iniciadora.", o:[
+      ["Se juntan tres Fas, atraen al adaptador FADD, este atrae a la caspasa-8, que se activa y pone en marcha la apoptosis.",1,"Así se eliminan los linfocitos activados que sobran al final de la respuesta."],
+      ["Fas actúa como receptor señuelo y no pasa nada.",0,"Fas transmite una señal de muerte."],
+      ["Se forma un poro en la membrana, como el de la perforina.",0,"Eso es otra vía de muerte."],
+      ["Se activa NF-κB y la célula se multiplica.",0,"La señal de Fas lleva a la muerte."],
+      ["Se activa JAK–STAT y se fabrican interferones.",0,"No es la vía de Fas."]]},
     { q:"¿Por qué las mutaciones en Fas o FasL producen síndromes linfoproliferativos?", h:"Piensa en la función de Fas al final de la respuesta.", o:[
       ["Porque los linfocitos no pueden activarse.",0,"Se activan; el problema es que no se eliminan."],
       ["Porque falla la apoptosis de los linfocitos activados al final de la respuesta, y estos se acumulan.",1,"Fas participa en la contracción de la respuesta."],
@@ -592,24 +592,24 @@ const DATA = {
       ["Porque se bloquea el complemento.",0,"No tiene relación."]]},
     { q:"¿Qué papel tiene la señal CD40L–CD40 en el linfocito B?", h:"La aporta el Tfh por contacto.", o:[
       ["Induce su apoptosis.",0,"Esa sería una función de Fas."],
-      ["Induce su proliferación, la formación del centro germinal, el cambio de isotipo y la maduración de la afinidad.",1,"Sin CD40L, como en el síndrome de hiper-IgM, no hay cambio de isotipo."],
-      ["Mantiene a las células plasmáticas en la médula ósea.",0,"Eso lo hace APRIL a través de BCMA."],
+      ["Induce su proliferación, la formación del centro germinal, el cambio de isotipo y la maduración de la afinidad.",1,"Sin CD40L no hay cambio de isotipo."],
+      ["Mantiene vivas a las células plasmáticas sin más.",0,"Eso lo hacen otros miembros de la familia, como BAFF."],
       ["Activa al B sin necesidad de antígeno.",0,"El B ha reconocido antes su antígeno y lo presenta al Tfh."],
       ["Bloquea la producción de anticuerpos.",0,"Al contrario, los potencia."]]}
   ]},
   { n:"7", t:"Familia de la IL-17", qs:[
     { q:"¿Qué tipo de respuesta organiza la IL-17A en los tejidos?", h:"Piensa en qué leucocito acaba llegando.", o:[
       ["Una respuesta antiviral con interferones.",0,"No es su función principal."],
-      ["Una defensa de barrera en la que las células del tejido fabrican quimiocinas, G-CSF y péptidos antimicrobianos, y llegan neutrófilos.",1,"Es esencial frente a bacterias y hongos como Candida."],
+      ["Una defensa de barrera en la que las células del tejido fabrican quimiocinas y péptidos antimicrobianos, y llegan neutrófilos.",1,"Es esencial frente a bacterias y hongos como Candida."],
       ["Una respuesta tipo 2 frente a helmintos.",0,"Eso lo hace la IL-25 (IL-17E)."],
       ["Una respuesta reguladora que frena la inflamación.",0,"Es proinflamatoria."],
       ["Una respuesta de anticuerpos IgE.",0,"No es su función."]]},
-    { q:"¿Qué vía de señalización usa el receptor de la IL-17A?", h:"Tiene un dominio SEFIR.", o:[
-      ["JAK–STAT.",0,"No la usa."],
-      ["ACT1 y TRAF6, que activan NF-κB y MAPK.",1,"Es la firma de la familia IL-17."],
-      ["MyD88 e IRAK.",0,"Es la vía de IL-1R y TLR."],
-      ["Proteína G.",0,"Es la vía de las quimiocinas."],
-      ["FADD y caspasa-8.",0,"Es la vía de Fas."]]},
+    { q:"¿Sobre qué células actúa principalmente la IL-17?", h:"No son otros leucocitos.", o:[
+      ["Sobre los linfocitos B, para que fabriquen IgE.",0,"No es su función principal."],
+      ["Sobre las células del tejido (piel, epitelio de las mucosas, fibroblastos), que organizan la defensa de barrera.",1,"Fabrican quimiocinas que atraen neutrófilos y péptidos antimicrobianos."],
+      ["Sobre los eritrocitos.",0,"No actúa sobre ellos."],
+      ["Sobre las células plasmáticas.",0,"No es su diana."],
+      ["Solo sobre los propios Th17.",0,"Actúa sobre el tejido."]]},
     { q:"¿Por qué bloquear la IL-17 tiene un «coste biológico»?", h:"Piensa para qué sirve la IL-17 en condiciones normales.", o:[
       ["Porque provoca psoriasis.",0,"Bloquearla la trata, no la provoca."],
       ["Porque la IL-17 es necesaria en la defensa de las mucosas, y al bloquearla aumentan las infecciones, por ejemplo por Candida.",1,"Una vía útil contra la infección puede volverse patológica si persiste, y bloquearla tiene consecuencias."],
@@ -618,15 +618,15 @@ const DATA = {
       ["Porque bloquea el complemento.",0,"No tiene relación."]]},
     { q:"¿En qué se diferencia la IL-25 (IL-17E) del resto de la familia IL-17?", h:"Pertenece a la familia, pero el tipo de respuesta es otro.", o:[
       ["No pertenece a la familia IL-17.",0,"Sí pertenece."],
-      ["Activa a las ILC2, que fabrican IL-5 e IL-13, y orienta hacia una respuesta tipo 2 (helmintos, moco, alergia).",1,"Las IL-17A/F, en cambio, atraen neutrófilos."],
+      ["Orienta hacia una respuesta tipo 2: defensa frente a helmintos, moco y, si se descontrola, alergia.",1,"Las IL-17A/F, en cambio, atraen neutrófilos."],
       ["Es la que más neutrófilos atrae.",0,"Esas son IL-17A y F."],
-      ["Usa JAK–STAT.",0,"Usa ACT1 y TRAF6."],
+      ["Usa proteínas G.",0,"No es su vía."],
       ["Solo la fabrican los Th17.",0,"La fabrica sobre todo el epitelio."]]}
   ]},
   { n:"8", t:"Familia de la IL-1 e inflamasoma", qs:[
     { q:"¿Por qué la IL-1 y los TLR encienden programas inflamatorios tan parecidos?", h:"Compara el dominio intracelular de sus receptores.", o:[
       ["Porque ambos son receptores de quimiocinas.",0,"No lo son."],
-      ["Porque sus receptores comparten el dominio TIR y la misma vía, MyD88–IRAK–TRAF6, que acaba en NF-κB.",1,"Una citocina y un PAMP acaban así en programas muy similares."],
+      ["Porque el receptor de la IL-1 usa la misma vía que los TLR, a través de MyD88, que acaba en NF-κB.",1,"Una citocina y un PAMP acaban así en programas muy similares."],
       ["Porque la IL-1 se une directamente a los TLR.",0,"Tiene su propio receptor."],
       ["Porque ambos usan JAK–STAT.",0,"No usan JAK–STAT."],
       ["Porque los dos solo están en neutrófilos.",0,"Están en muchas células."]]},
@@ -638,27 +638,27 @@ const DATA = {
       ["No hay ninguna diferencia.",0,"Se diferencian en su síntesis y activación."]]},
     { q:"¿Qué ocurre cuando se activa la caspasa-1 en el inflamasoma?", h:"Tiene dos sustratos importantes.", o:[
       ["Degrada el ADN viral.",0,"No es su función."],
-      ["Corta pro-IL-1β y pro-IL-18 en sus formas maduras y corta la gasdermina D, que forma poros y causa piroptosis.",1,"Por los poros salen las citocinas y la célula revienta."],
+      ["Corta la IL-1β y la IL-18 en su forma activa y corta una proteína que hace poros en la membrana, lo que causa piroptosis.",1,"Por los poros salen las citocinas y la célula revienta."],
       ["Activa STAT1 en el núcleo.",0,"No actúa sobre STAT."],
       ["Inhibe la liberación de IL-1β.",0,"Al contrario, la permite."],
       ["Forma el complejo de ataque a la membrana.",0,"Eso es del complemento."]]},
     { q:"¿Por qué el inflamasoma NLRP3 necesita dos señales para liberar IL-1β?", h:"Una prepara y otra autoriza.", o:[
       ["Porque la primera señal mata la célula y la segunda libera la IL-1β.",0,"No es así."],
-      ["Porque la primera (primado, vía NF-κB) hace que se fabriquen pro-IL-1β y NLRP3, y la segunda (salida de K⁺, cristales, ROS) indica daño real y permite el ensamblaje: es una barrera de seguridad.",1,"Así se evita liberar una citocina tan potente ante una falsa alarma."],
+      ["Porque la primera (vía NF-κB) hace que se fabriquen la IL-1β inactiva y NLRP3, y la segunda (salida de potasio, cristales) indica un daño real y permite montar el inflamasoma: es una barrera de seguridad.",1,"Así se evita liberar una citocina tan potente ante una falsa alarma."],
       ["Porque necesita dos moléculas de IL-1β para activarse.",0,"No es el mecanismo."],
       ["Porque la primera señal es siempre un anticuerpo.",0,"Suele ser un PAMP en un TLR o una citocina."],
       ["Porque NLRP3 tiene dos receptores en la membrana.",0,"NLRP3 es citosólico."]]},
     { q:"¿Cuál de estas sería una típica «segunda señal» para el inflamasoma NLRP3?", h:"Es una alteración de la propia célula.", o:[
       ["La unión de LPS a TLR4.",0,"Eso es una primera señal (primado)."],
-      ["La salida de potasio de la célula.",1,"También la rotura de lisosomas por cristales o las ROS mitocondriales."],
+      ["La salida de potasio de la célula.",1,"También la rotura de lisosomas por cristales."],
       ["La activación de NF-κB.",0,"Forma parte del primado."],
       ["La síntesis de pro-IL-1β.",0,"Es consecuencia del primado."],
       ["La unión de IL-2 a CD25.",0,"No tiene relación."]]},
     { q:"¿Cómo actúa la IL-1Ra?", h:"Se une al receptor, pero le falta algo.", o:[
       ["Degrada la IL-1 en el plasma.",0,"No la degrada."],
-      ["Se une al IL-1RI pero no recluta la IL-1RAcP, así que ocupa el receptor sin dar señal.",1,"Es un antagonista natural; la anakinra es su versión como fármaco."],
+      ["Ocupa el receptor de la IL-1 sin activarlo, así que lo bloquea.",1,"Es un antagonista natural; se usa como fármaco (anakinra)."],
       ["Activa la caspasa-1.",0,"No la activa."],
-      ["Es un receptor de membrana sin dominio TIR.",0,"Eso es el IL-1RII (señuelo)."],
+      ["Es un receptor señuelo de membrana.",0,"Eso es otra forma de freno distinta."],
       ["Potencia la acción de la IL-1.",0,"La bloquea."]]}
   ]},
   { n:"9", t:"Quimiocinas y sus receptores", qs:[
@@ -674,47 +674,41 @@ const DATA = {
       ["En su peso molecular.",0,"Todas pesan 8–12 kDa."],
       ["En si son inflamatorias u homeostáticas.",0,"Esa es otra clasificación."],
       ["En el número de hélices de su receptor.",0,"Todos sus receptores tienen siete hélices."]]},
-    { q:"¿Qué par quimiocina–receptor es el principal responsable de reclutar neutrófilos?", h:"Es una quimiocina CXC antes llamada IL-8.", o:[
-      ["CCL19–CCR7.",0,"Lleva T y DC a la zona T del ganglio."],
-      ["CXCL13–CXCR5.",0,"Lleva B a los folículos."],
-      ["CXCL8–CXCR1/2.",1,"Es la quimiocina típica de neutrófilos en la inflamación."],
-      ["CXCL12–CXCR4.",0,"Coloca células en los nichos de la médula ósea."],
-      ["XCL1–XCR1.",0,"Actúa sobre DC cDC1."]]},
+    { q:"¿Qué quimiocina es la principal responsable de atraer neutrófilos al foco de infección?", h:"Antes se llamaba IL-8.", o:[
+      ["La IL-2.",0,"No es una quimiocina; hace multiplicarse a los linfocitos."],
+      ["La IL-10.",0,"Es una citocina reguladora."],
+      ["La CXCL8, que se une a CXCR1/2 en los neutrófilos.",1,"Es la quimiocina típica de neutrófilos en la inflamación."],
+      ["El interferón tipo I.",0,"Es antiviral."],
+      ["El TNF.",0,"Activa el endotelio, pero no es la quimiocina que guía al neutrófilo."]]},
     { q:"¿Qué diferencia a las quimiocinas homeostáticas de las inflamatorias?", h:"Piensa en cuándo se fabrican y para qué.", o:[
       ["Las homeostáticas solo actúan en la sangre.",0,"Actúan en los órganos y tejidos."],
-      ["Las homeostáticas se fabrican siempre para organizar ganglios, médula y tejidos; las inflamatorias se inducen en la infección para traer leucocitos al foco.",1,"Por ejemplo, CCL19/21 son homeostáticas y CXCL8 inflamatoria."],
+      ["Las homeostáticas se fabrican siempre para organizar ganglios, médula y tejidos; las inflamatorias se inducen en la infección para traer leucocitos al foco.",1,"Por ejemplo, la CXCL8 es inflamatoria y las que actúan sobre CCR7 son homeostáticas."],
       ["Las inflamatorias no tienen receptor.",0,"Todas tienen receptor."],
       ["Las homeostáticas son siempre de la familia XC.",0,"No es así."],
-      ["No hay diferencia.",0,"Se diferencian en su expresión y función."]]},
-    { q:"¿Qué hacen los receptores atípicos de quimiocinas (ACKR)?", h:"Unen quimiocinas, pero algo no ocurre.", o:[
-      ["Activan con más fuerza la proteína G.",0,"No activan proteína G."],
-      ["Unen quimiocinas sin activar la proteína G y las retiran o transportan, controlando el gradiente.",1,"Así limitan la inflamación."],
-      ["Forman poros en la membrana.",0,"No es su función."],
-      ["Son receptores de citocinas tipo I.",0,"Pertenecen a la familia de receptores de quimiocinas."],
-      ["Fabrican quimiocinas.",0,"No las fabrican."]]}
+      ["No hay diferencia.",0,"Se diferencian en su expresión y función."]]}
   ]},
   { n:"10", t:"Clasificación funcional y extravasación", qs:[
     { q:"¿Qué citocinas producen sobre todo la inflamación en la fase innata?", h:"Son las tres «de alarma».", o:[
-      ["IL-4, IL-5 e IL-13.",0,"Son citocinas tipo 2."],
+      ["IL-4 e IL-5.",0,"Son citocinas tipo 2."],
       ["TNF, IL-1 e IL-6.",1,"Activan el endotelio y producen fiebre y respuesta de fase aguda."],
       ["IL-10 y TGF-β.",0,"Son reguladoras."],
       ["IL-2 e IL-7.",0,"Actúan sobre linfocitos."],
-      ["IFN-λ e IL-22.",0,"Actúan sobre epitelios."]]},
+      ["Interferón tipo III.",0,"Actúa sobre epitelios, frente a virus."]]},
     { q:"¿Qué citocina orienta la diferenciación del T CD4 hacia Th2?", h:"Activa STAT6.", o:[
       ["IL-12.",0,"Orienta hacia Th1."],
-      ["IL-4.",1,"Activa STAT6 y GATA-3."],
+      ["IL-4.",1,"Activa STAT6."],
       ["TGF-β con IL-6.",0,"Orientan hacia Th17."],
-      ["TGF-β con IL-2.",0,"Orientan hacia Treg."],
+      ["IL-2.",0,"Hace multiplicarse a los linfocitos, pero no orienta hacia Th2."],
       ["IFN-γ.",0,"Refuerza Th1 e inhibe Th2."]]},
     { q:"En la extravasación del neutrófilo, ¿qué provoca que el neutrófilo pase de rodar a quedarse firmemente adherido?", h:"Una señal de quimiocina cambia el estado de sus integrinas.", o:[
       ["La unión de las selectinas a sus azúcares.",0,"Eso produce el rodamiento, no la adhesión firme."],
       ["La detección de CXCL8 por CXCR1/2, que activa la integrina LFA-1 para que se una con fuerza a ICAM-1.",1,"A partir de ahí puede hacer la diapédesis."],
-      ["La unión de CD31 entre células endoteliales.",0,"CD31 participa en la diapédesis."],
+      ["El paso entre dos células endoteliales.",0,"Eso es la diapédesis, que ocurre después."],
       ["La activación del complemento.",0,"No es el paso descrito."],
       ["La producción de IL-10.",0,"No interviene."]]},
     { q:"¿Cuál es el orden correcto de los pasos de la extravasación?", h:"Primero se frena, luego se activa, después se agarra y por último atraviesa.", o:[
       ["Diapédesis, rodamiento, adhesión firme, activación.",0,"El orden está alterado."],
-      ["Rodamiento (selectinas), activación (CXCL8–CXCR1/2), adhesión firme (LFA-1–ICAM-1), diapédesis (CD31) y migración por el gradiente.",1,"Cada paso prepara el siguiente."],
+      ["Rodamiento (selectinas), activación (CXCL8–CXCR1/2), adhesión firme (LFA-1–ICAM-1), diapédesis y migración por el gradiente.",1,"Cada paso prepara el siguiente."],
       ["Adhesión firme, rodamiento, diapédesis, activación.",0,"El orden está alterado."],
       ["Activación, diapédesis, rodamiento, adhesión firme.",0,"El orden está alterado."],
       ["Migración, rodamiento, activación, diapédesis.",0,"La migración en el tejido es el último paso."]]}
