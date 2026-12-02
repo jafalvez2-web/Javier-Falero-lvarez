@@ -33,24 +33,22 @@ ambiente: ante microbios capaces de sobrevivir dentro de los fagocitos, como las
 
 micobacterias, la célula dendrítica y el macrófago producen IL-12, y las NK producen IFN-γ.
 
-La IL-12 activa en el linfocito STAT4 y el IFN-γ activa STAT1, y ambos inducen el factor de
+La IL-12 y el IFN-γ inducen en el linfocito el factor de transcripción T-bet, que establece el
 
-transcripción T-bet, que establece el programa Th1. T-bet activa el gen del IFN-γ, y el
+programa Th1. T-bet activa el gen del IFN-γ, y el propio IFN-γ refuerza T-bet, de modo que
 
-propio IFN-γ refuerza T-bet, de modo que el programa se estabiliza y además se inhibe el
-
-programa Th2.
+el programa se estabiliza y además se inhibe el programa Th2.
 
 La principal molécula efectora del Th1 es el IFN-γ, que produce la activación clásica del
 
 macrófago: aumenta la producción de especies reactivas de oxígeno y de óxido nítrico, la
 
+fusión del fagosoma con el lisosoma y la presentación de antígeno, de modo que el
+
 
 
 1
-fusión del fagosoma con el lisosoma y la presentación de antígeno, de modo que el
-
-macrófago destruye los microbios intracelulares que antes sobrevivían dentro de él. El
+macrófago destruye los microbios intracelulares que antes sobrevivían dentro de él. El
 
 Th1 refuerza esta activación por contacto mediante CD40L, que se une al CD40 del
 
@@ -75,18 +73,16 @@ En los apuntes: Tema 15, apartado 3.3.
 
 Los linfocitos Th2 son linfocitos T CD4 colaboradores que se diferencian cuando el linfocito
 
-virgen se activa, frente a helmintos o alérgenos, en presencia de IL-4. La IL-4 activa en el
+virgen se activa, frente a helmintos o alérgenos, en presencia de IL-4. La IL-4 induce en el
 
-linfocito STAT6, que induce el factor de transcripción GATA-3, que consolida el programa
+linfocito el factor de transcripción GATA-3, que consolida el programa Th2; como la propia
+
+IL-4 refuerza GATA-3, el programa se mantiene a sí mismo y además inhibe el Th1.
 
 
 
 2
-Th2; como la propia IL-4 refuerza GATA-3, el programa se mantiene a sí mismo y además
-
-inhibe el Th1.
-
-Sus moléculas efectoras son tres citocinas, cada una con una función. La IL-4 induce en los
+Sus moléculas efectoras son tres citocinas, cada una con una función. La IL-4 induce en los
 
 linfocitos B el cambio de isotipo a IgE, que arma a los mastocitos. La IL-5 activa a los
 
@@ -114,13 +110,13 @@ mecanismo de acción de las moléculas efectoras liberadas por los CTL
 📝 Ha caído en: F21 (corta), DES, PT1, PT2 (4 veces). La profesora: hay que saber cómo
 funcionan la perforina y las granzimas y en qué se diferencian de Fas/FasL.
 
+En los apuntes: Tema 15, apartados 4.1 y 4.3 a 4.6.
+
+
 
 
 3
-En los apuntes: Tema 15, apartados 4.1 y 4.3 a 4.6.
-
-
-Los linfocitos T citotóxicos (CTL) son linfocitos T CD8 que, tras activarse en el ganglio
+Los linfocitos T citotóxicos (CTL) son linfocitos T CD8 que, tras activarse en el ganglio
 
 sobre una célula dendrítica, eliminan las células infectadas por virus o tumorales que
 
@@ -142,11 +138,11 @@ de la célula diana y facilita la entrada de las granzimas. La granzima B activa
 
 por dos rutas: en la ruta directa activa la caspasa-3, que activa la enzima que fragmenta el
 
-ADN; en la ruta mitocondrial corta BID, que daña la mitocondria y provoca la liberación de
+ADN; en la ruta mitocondrial daña la mitocondria, que libera citocromo c, que también
 
-citocromo c, que forma el apoptosoma y activa la caspasa-9 y después la caspasa-3.
+activa la cascada de caspasas. Ambas rutas convergen en las caspasas efectoras y en la
 
-Ambas rutas convergen en las caspasas efectoras y en la apoptosis.
+apoptosis.
 
 El CTL también puede matar mediante FasL, que se une a Fas de la célula diana; Fas
 
@@ -184,9 +180,9 @@ Sin embargo, cuando el antígeno persiste, como en algunas infecciones víricas 
 
 al agotamiento funcional del linfocito. El CD8 agotado expresa receptores inhibidores
 
-como PD-1 (y también TIM-3 y LAG-3) y pierde de forma progresiva su capacidad de
+como PD-1 y pierde de forma progresiva su capacidad de proliferar, de producir
 
-proliferar, de producir citocinas como el IFN-γ y de matar a las células diana.
+citocinas como el IFN-γ y de matar a las células diana.
 
 Los linfocitos agotados no pierden necesariamente toda su función y persisten con una
 
@@ -240,9 +236,9 @@ dure más. A la vez, el linfocito aumenta CD25, la cadena α del receptor de la 
 6
 el receptor de alta afinidad, unas cien veces más afín, que responde a concentraciones
 
-muy bajas. Así el linfocito responde a su propia IL-2 de forma autocrina y, a través de
+muy bajas. Así el linfocito responde a su propia IL-2 de forma autocrina y prolifera y
 
-STAT5, prolifera y sobrevive: es la expansión clonal.
+sobrevive: es la expansión clonal.
 
 La señal 3 son las citocinas del ambiente, que deciden en qué efector se convierte el T
 
@@ -267,17 +263,15 @@ de perforina y granzimas, el CTL forma una sinapsis con la célula diana y liber
 
 dirigida sus gránulos citotóxicos. La perforina forma poros en la membrana y facilita la
 
-entrada de las granzimas. La granzima B activa directamente la caspasa-3, o bien corta
+entrada de las granzimas. La granzima B activa directamente la caspasa-3, o bien daña la
 
 
 
 
 7
-BID, que daña la mitocondria y libera citocromo c, que forma el apoptosoma y activa la
+mitocondria, que libera citocromo c, que también activa la cascada de caspasas. Las
 
-caspasa-9 y luego la caspasa-3. Las caspasas efectoras desmontan la célula y fragmentan
-
-el ADN.
+caspasas efectoras desmontan la célula y fragmentan el ADN.
 
 En la vía Fas–FasL (vía extrínseca), el FasL del linfocito se une a Fas de la célula diana y
 
@@ -304,14 +298,12 @@ LA PROFESORA EN SU CORREO)
 
 2.1 ¿Cómo llega un linfocito T virgen a un ganglio linfático?
 
-
+📝 Es el ejemplo literal de pregunta que pone la profesora: explicar el proceso con las
+moléculas de cada etapa.
 
 
 8
-📝 Es el ejemplo literal de pregunta que pone la profesora: explicar el proceso con las
-moléculas de cada etapa.
-
-En los apuntes: Tema 14, apartados 2.1, 2.2, 3.1 a 3.5 y 4.1.
+En los apuntes: Tema 14, apartados 2.1, 2.2, 3.1 a 3.5 y 4.1.
 
 
 Los linfocitos T vírgenes recirculan por la sangre y entran en los ganglios a través de unas
@@ -376,15 +368,15 @@ Cuando se activa, cambia su código: pierde CD62L y CCR7, de modo que deja de en
 
 en los ganglios, y adquiere ligandos de la E- y la P-selectina del endotelio activado,
 
-receptores de quimiocinas inflamatorias (como CXCR3) y la integrina VLA-4, que se une a
+receptores de quimiocinas inflamatorias y la integrina VLA-4, que se une a VCAM-1 del
 
-VCAM-1 del endotelio inflamado. Por eso el efector va a los tejidos inflamados donde está
+endotelio inflamado. Por eso el efector va a los tejidos inflamados donde está la infección.
 
-la infección. Además, el código depende de dónde se activó: los activados en el intestino
+Además, el código depende de dónde se activó: los activados en el intestino adquieren
 
-adquieren α4β7 (que se une a MAdCAM-1) y CCR9, y los activados en la piel adquieren CLA,
+α4β7 (que se une a MAdCAM-1), y los activados en la piel adquieren CLA, de modo que
 
-de modo que cada efector vuelve a su tipo de tejido.
+cada efector vuelve a su tipo de tejido.
 
 
 
@@ -560,7 +552,7 @@ CTLA-4.
 
 7. ¿Qué factores de transcripción se unen juntos al promotor del gen de la IL-2? a) T-
 
-bet, GATA-3 y RORγt. b) NFAT, AP-1 y NF-κB. c) STAT4 y STAT6. d) FoxP3 y Bcl-6. e) Notch y
+bet, GATA-3 y RORγt. b) NFAT, AP-1 y NF-κB. c) T-bet y GATA-3. d) FoxP3 y Bcl-6. e) Notch y
 
 GATA-3.
 
@@ -578,13 +570,15 @@ sinapsis.
 
         activación (por eso su bloqueo se usa contra tumores).
 
-9. ¿Qué secuencia describe una respuesta Th1? a) IL-4, STAT6, GATA-3, IgE. b) IL-12,
+9. ¿Qué secuencia describe una respuesta Th1? a) IL-4, GATA-3, IgE. b) IL-12, T-bet, IFN-γ,
 
-STAT4, T-bet, IFN-γ, activación clásica del macrófago. c) IL-6, STAT3, RORγt, IL-17. d) TGF-β,
+activación clásica del macrófago. c) IL-6, RORγt, IL-17. d) TGF-β, FoxP3, IL-10. e) IL-21, Bcl-6,
 
-FoxP3, IL-10. e) IL-21, Bcl-6, CXCR5.
+CXCR5.
 
-     ● Respuesta: b. Es el ejemplo que pone la profesora en su correo.
+     ● Respuesta: b. Es el ejemplo que pone la profesora en su correo (las STAT no hace
+
+        falta saberlas).
 
 10. El TGF-β favorece la diferenciación a Th17 cuando: a) Está solo. b) Se combina con IL-
 
@@ -596,15 +590,15 @@ FoxP3, IL-10. e) IL-21, Bcl-6, CXCR5.
 
 reduce CCR7. c) Pierde LFA-1. d) Aumenta la L-selectina. e) Expresa FoxP3.
 
-     ● Respuesta: b. Bcl-6 aumenta CXCR5, que sigue a CXCL13 hacia el folículo.
-
 
 14
-12. ¿Qué diferencia la muerte por Fas–FasL de la causada por perforina y granzimas?
+     ● Respuesta: b. Bcl-6 aumenta CXCR5, que sigue a CXCL13 hacia el folículo.
+
+12. ¿Qué diferencia la muerte por Fas–FasL de la causada por perforina y granzimas?
 
 a) Fas–FasL no causa apoptosis. b) En Fas–FasL la señal empieza en un receptor de
 
-superficie de la diana, sin introducir enzimas. c) Fas–FasL usa la caspasa-9. d) La perforina
+superficie de la diana, sin introducir enzimas. c) Fas–FasL necesita perforina. d) La perforina
 
 activa la caspasa-8. e) No hay diferencia.
 

@@ -375,44 +375,39 @@ Cuando el linfocito se activa, cambia su código: pierde la L-selectina y CCR7, 
 
 no puede entrar en el ganglio, y gana moléculas para ir a los tejidos inflamados. Ahora
 
-rueda sobre la E- y la P-selectina del endotelio activado, sigue quimiocinas inflamatorias
+rueda sobre la E- y la P-selectina del endotelio activado, sigue las quimiocinas del tejido
 
-con otros receptores (como CXCR3) y se adhiere con VLA-4 a VCAM-1 y con LFA-1 a ICAM-
 
 
 
 8
-1. Por eso el virgen recircula por los ganglios buscando su antígeno, y el efector va a donde
+inflamado y se adhiere con VLA-4 a VCAM-1 y con LFA-1 a ICAM-1. Por eso el virgen
 
-está la infección.
+recircula por los ganglios buscando su antígeno, y el efector va a donde está la infección.
 
 
 4.2 El homing efector puede ser específico de cada tejido
 
 Además, el código del efector depende de dónde se activó. Los linfocitos activados en los
 
-ganglios del intestino adquieren α4β7, que se une a MAdCAM-1 del endotelio intestinal, y
+ganglios del intestino adquieren α4β7, que se une a MAdCAM-1 del endotelio intestinal (lo
 
-el receptor CCR9, que responde a la quimiocina CCL25 del intestino delgado; esto lo
+inducen las células dendríticas del intestino). En cambio, los activados en los ganglios que
 
-inducen las células dendríticas intestinales, que fabrican ácido retinoico. En cambio, los
+drenan la piel adquieren una molécula llamada CLA, que se une a la E-selectina de la piel.
 
-activados en los ganglios que drenan la piel adquieren una molécula llamada CLA, que se
+Así, tejido diferente, código diferente, y cada efector vuelve al tipo de tejido donde se
 
-une a la E-selectina de la piel. Así, tejido diferente, código diferente, y cada efector
-
-vuelve al tipo de tejido donde se encontró el antígeno.
+encontró el antígeno.
 
 
 4.3 El neutrófilo y el linfocito B
 
 El neutrófilo usa un código inflamatorio: rueda gracias a la P- y la E-selectina del
 
-endotelio activado; la quimiocina CXCL8 activa sus integrinas (LFA-1 y otra parecida, Mac-
+endotelio activado; la quimiocina CXCL8 activa sus integrinas, como LFA-1, que se unen a
 
-1), que se unen a ICAM-1 y lo detienen; y después atraviesa la pared y sigue la quimiocina
-
-hasta el foco.
+ICAM-1 y lo detienen; y después atraviesa la pared y sigue la quimiocina hasta el foco.
 
 El linfocito B también cambia de código según su estado: el B virgen entra en el ganglio
 
@@ -420,9 +415,7 @@ por las HEV usando CCR7 y se coloca en el folículo gracias a CXCR5 y CXCL13; tr
 
 sale usando S1PR1, y según su destino va a la médula ósea (las células plasmáticas
 
-productoras de IgG) o a las mucosas (las productoras de IgA, que usan α4β7 y CCR9 como
-
-los T intestinales).
+productoras de IgG) o a las mucosas (las productoras de IgA).
 
 
 5. LA SINAPSIS INMUNOLÓGICA
@@ -433,16 +426,15 @@ En sencillo: cuando el linfocito T encuentra a la célula que le enseña el ant�
 
 con tocarse: tienen que reconocerse, sujetarse y darse una segunda señal de permiso.
 
-
-
-9
-El contacto entre el linfocito T y la célula presentadora de antígeno (APC) reúne tres tipos
+El contacto entre el linfocito T y la célula presentadora de antígeno (APC) reúne tres tipos
 
 de moléculas, cada una con un papel. El reconocimiento lo hace el TCR, que se une al
 
 péptido unido al MHC y define la especificidad. La adhesión la hacen LFA-1 con ICAM-1 y
 
-CD2 con CD58, que prolongan y estabilizan el contacto. Y la coestimulación la hace CD28,
+
+9
+CD2 con CD58, que prolongan y estabilizan el contacto. Y la coestimulación la hace CD28,
 
 que se une a B7 (CD80/CD86) de la APC y autoriza la activación del linfocito; además, el
 
@@ -472,13 +464,14 @@ señal 1 = TCR–péptido–MHC; señal 2 = CD28–B7; adhesión = LFA-1–ICAM-
 
 
 
-10
-                    Sinapsis inmunológica: cSMAC (señal), pSMAC (adhesión) y dSMAC.
+                    Sinapsis inmunológica: cSMAC (señal), pSMAC (adhesión) y dSMAC.
 
 
 5.3 Funciones de la sinapsis
 
-La sinapsis tiene tres funciones. Primero, activar: al concentrar el TCR y la coestimulación,
+
+10
+La sinapsis tiene tres funciones. Primero, activar: al concentrar el TCR y la coestimulación,
 
 permite que unos pocos complejos péptido–MHC den una señal sostenida. Segundo,
 
@@ -536,15 +529,15 @@ microbio.
 
 Ser linfocito T es una decisión que se toma durante el desarrollo: el precursor que llega de
 
-la médula ósea al timo se compromete al linaje T gracias a reguladores como Notch-1 y
+la médula ósea al timo se compromete al linaje T gracias a unos reguladores específicos,
 
-GATA-3, reordena los genes de su TCR, pasa la selección y sale como linfocito T CD4 o CD8
+reordena los genes de su TCR, pasa la selección y sale como linfocito T CD4 o CD8 maduro,
 
-maduro, pero todavía virgen (naïve): tiene un TCR funcional y aún no ha encontrado su
+pero todavía virgen (naïve): tiene un TCR funcional y aún no ha encontrado su antígeno.
 
-antígeno. Convertirse después en Th1, Th2 o citotóxico es una decisión distinta, que se
+Convertirse después en Th1, Th2 o citotóxico es una decisión distinta, que se toma cuando
 
-toma cuando reconoce el antígeno.
+reconoce el antígeno.
 
 El linfocito T virgen está diseñado para sobrevivir y buscar, no para actuar: está en
 
@@ -704,9 +697,9 @@ completa su receptor de alta afinidad. Como consecuencia, se vuelve muy sensible
 
 que él mismo produce (acción autocrina) y a la de los vecinos (paracrina). La señal de la
 
-IL-2 se transmite por la vía JAK–STAT (con STAT5) y produce supervivencia, proliferación
+IL-2 se transmite por la vía JAK–STAT y produce supervivencia, proliferación y
 
-y diferenciación: es la expansión clonal, en la que el clon que ha reconocido el antígeno
+diferenciación: es la expansión clonal, en la que el clon que ha reconocido el antígeno
 
 
 15
@@ -727,7 +720,7 @@ citocinas, con lo que estimula aún mejor al linfocito. Otras parejas favorecen 
 
 concretas: ICOS con su ligando favorece la diferenciación a Tfh (apartado 3.6), y otras
 
-como CD27 o 4-1BB favorecen la supervivencia y la memoria.
+favorecen la supervivencia y la memoria.
 
 
 2.5 Los frenos: CTLA-4 y PD-1
@@ -825,9 +818,9 @@ fagocitos, como algunas micobacterias, Listeria o Leishmania. La célula dendrí
 
 macrófago que los detectan fabrican IL-12, y las NK fabrican IFN-γ. En el linfocito T, la IL-12
 
-activa STAT4 y el IFN-γ activa STAT1, y los dos inducen el factor de transcripción T-bet, que
+y el IFN-γ inducen el factor de transcripción T-bet, que establece el programa Th1 y hace
 
-establece el programa Th1 y hace que el linfocito fabrique IFN-γ.
+que el linfocito fabrique IFN-γ.
 
 El IFN-γ es la principal citocina efectora del Th1, y su acción principal es la activación
 
@@ -844,9 +837,7 @@ antes sobrevivían dentro de él. El Th1 refuerza esta activación por contacto,
 
 CD40L, que se une al CD40 del macrófago, y con TNF. La secuencia completa es: patógeno
 
-intracelular, IL-12, STAT4 y STAT1, T-bet, IFN-γ y CD40L, activación clásica del
-
-macrófago.
+intracelular, IL-12, T-bet, IFN-γ y CD40L, activación clásica del macrófago.
 
 
 3.3 Th2: defensa frente a helmintos y alergia IMP
@@ -860,43 +851,40 @@ otra defensa: anticuerpos IgE, eosinófilos, mastocitos y moco.
 
 El programa Th2 aparece frente a helmintos y alérgenos. La citocina que lo induce es la IL-
 
-4, que activa STAT6, y STAT6 induce el factor de transcripción GATA-3, que consolida el
+4, que activa el factor de transcripción GATA-3, que consolida el programa Th2. El Th2
 
-programa Th2. El Th2 fabrica IL-4, IL-5 e IL-13, cada una con una función: la IL-4 hace que
+fabrica IL-4, IL-5 e IL-13, cada una con una función: la IL-4 hace que los linfocitos B
 
-los linfocitos B produzcan IgE, que arma a los mastocitos; la IL-5 activa a los eosinófilos; y
+produzcan IgE, que arma a los mastocitos; la IL-5 activa a los eosinófilos; y la IL-13
 
-la IL-13 aumenta la producción de moco y el peristaltismo y activa a los macrófagos por la
+aumenta la producción de moco y el peristaltismo y activa a los macrófagos por la vía
 
-vía alternativa, que reparan el tejido. El resultado es la defensa frente a helmintos con
+alternativa, que reparan el tejido. El resultado es la defensa frente a helmintos con IgE,
 
-IgE, mastocitos, eosinófilos, moco y reparación; pero cuando esta respuesta se dirige
+mastocitos, eosinófilos, moco y reparación; pero cuando esta respuesta se dirige contra
 
-contra antígenos inofensivos, produce alergia. Como la propia IL-4 refuerza el programa, el
+antígenos inofensivos, produce alergia. Como la propia IL-4 refuerza el programa, el Th2
 
-Th2 se mantiene a sí mismo.
+se mantiene a sí mismo.
 
 
 3.4 Th17: bacterias y hongos extracelulares
 
 El programa Th17 aparece frente a bacterias y hongos extracelulares, sobre todo en las
 
-superficies epiteliales. Lo inducen la IL-6 (con IL-1) junto con el TGF-β, que activan STAT3 y
+superficies epiteliales. Lo inducen la IL-6 (con IL-1) junto con el TGF-β, que activan el factor
 
-el factor de transcripción RORγt; la IL-23 ayuda a mantenerlo. El Th17 fabrica IL-17, que
+de transcripción RORγt; la IL-23 ayuda a mantenerlo. El Th17 fabrica IL-17, que hace que el
 
-hace que el tejido produzca quimiocinas y factores que reclutan neutrófilos, y IL-22, que
+tejido produzca quimiocinas y factores que reclutan neutrófilos, y IL-22, que refuerza la
 
+barrera epitelial y la producción de péptidos antimicrobianos. Su exceso produce
 
+enfermedades inflamatorias como la psoriasis.
 
 
 19
-refuerza la barrera epitelial y la producción de péptidos antimicrobianos. Su exceso
-
-produce enfermedades inflamatorias como la psoriasis.
-
-
-3.5 Th9 y Th22
+3.5 Th9 y Th22
 
 Hay además programas menos clásicos que se definen sobre todo por la citocina que
 
@@ -942,14 +930,14 @@ Frenan de tres formas: con CTLA-4, que quita B7 a las células presentadoras y r
 
 coestimulación; con las citocinas IL-10 y TGF-β, que reducen la activación y la inflamación;
 
+y, gracias a su CD25 alto, consumiendo IL-2, con lo que la quitan a los demás linfocitos.    🩺
+Su fallo por mutaciones de FoxP3 produce el síndrome IPEX, con autoinmunidad grave.
+
 
 
 
 20
-y, gracias a su CD25 alto, consumiendo IL-2, con lo que la quitan a los demás linfocitos.   🩺
-Su fallo por mutaciones de FoxP3 produce el síndrome IPEX, con autoinmunidad grave.
-
-Hay que fijarse en que el TGF-β aparece en dos programas: solo con IL-2, favorece los
+Hay que fijarse en que el TGF-β aparece en dos programas: solo con IL-2, favorece los
 
 Treg; pero junto con citocinas inflamatorias como la IL-6, favorece los Th17. El contexto
 
@@ -996,12 +984,13 @@ segundo reconocimiento ocurre ya en el tejido, sobre la célula diana que presen
 mismo péptido en su MHC-I, y ahí el CTL la mata sin necesidad de coestimulación.
 
 
+4.2 La ayuda del CD4 y la presentación cruzada
+
+
 
 
 21
-4.2 La ayuda del CD4 y la presentación cruzada
-
-En muchas respuestas, sobre todo frente a ciertos virus, tumores o antígenos que
+En muchas respuestas, sobre todo frente a ciertos virus, tumores o antígenos que
 
 producen poca inflamación, la célula dendrítica no es suficiente por sí sola para activar al
 
@@ -1050,6 +1039,8 @@ Por último, la célula diana muere por apoptosis, y el CTL se separa y puede at
 célula: un mismo CTL puede matar a varias dianas sucesivamente.
 
 
+
+
 22
 Los gránulos contienen dos tipos de moléculas con papeles distintos. La perforina forma
 
@@ -1077,13 +1068,9 @@ directa, la granzima B activa directamente la caspasa-3, una caspasa efectora (l
 
 caspasas son las enzimas que desmontan la célula), que activa la enzima que fragmenta el
 
-ADN. En la ruta mitocondrial, la granzima B corta una proteína llamada BID, cuyo
+ADN. En la ruta mitocondrial, la granzima B daña la mitocondria, que libera citocromo c,
 
-fragmento daña la membrana de la mitocondria; la mitocondria libera citocromo c, que se
-
-une a otras proteínas formando un complejo llamado apoptosoma, y el apoptosoma
-
-activa la caspasa-9, que a su vez activa la caspasa-3. Las dos rutas convergen en la
+y el citocromo c activa también la cascada de caspasas. Las dos rutas convergen en la
 
 activación de las caspasas efectoras y en la apoptosis de la célula diana.
 
@@ -1093,15 +1080,14 @@ activación de las caspasas efectoras y en la apoptosis de la célula diana.
 📝 Lo dice la profesora: saber en qué se diferencia el mecanismo de perforina y granzimas
 del de Fas/FasL.
 
+El CTL tiene un segundo mecanismo de muerte que no necesita gránulos. Expresa en su
+
+membrana FasL, que se une a Fas (CD95) de la célula diana. Al unirse, Fas recluta por
 
 
 
 23
-El CTL tiene un segundo mecanismo de muerte que no necesita gránulos. Expresa en su
-
-membrana FasL, que se une a Fas (CD95) de la célula diana. Al unirse, Fas recluta por
-
-dentro al adaptador FADD, que atrae a la caspasa-8 (una caspasa iniciadora); las caspasas-
+dentro al adaptador FADD, que atrae a la caspasa-8 (una caspasa iniciadora); las caspasas-
 
 8 se activan entre sí y activan a las caspasas efectoras, que producen la apoptosis.
 
@@ -1148,25 +1134,23 @@ y quedan células de memoria capaces de responder ante una nueva exposición. Pe
 
 antígeno persiste, como en algunas infecciones víricas crónicas o en los tumores, la
 
+estimulación repetida lleva al agotamiento funcional: el linfocito expresa receptores
+
+inhibidores como PD-1, y pierde progresivamente su capacidad de proliferar, de fabricar
+
 
 
 24
-estimulación repetida lleva al agotamiento funcional: el linfocito expresa receptores
+citocinas (como el IFN-γ) y de matar. Los CD8 agotados no pierden necesariamente toda
 
-inhibidores como PD-1 (y otros como TIM-3 y LAG-3), y pierde progresivamente su
+su función, pero no consiguen eliminar la infección, lo que contribuye a que se cronifique.
 
-capacidad de proliferar, de fabricar citocinas (como el IFN-γ) y de matar. Los CD8
-
-agotados no pierden necesariamente toda su función, pero no consiguen eliminar la
-
-infección, lo que contribuye a que se cronifique. Este agotamiento podría servir para limitar
-
-el daño de una infección crónica a los tejidos.
+Este agotamiento podría servir para limitar el daño de una infección crónica a los tejidos.
 
 
 
 
-                    Infección aguda (memoria) frente a infección crónica (agotamiento).
+                   Infección aguda (memoria) frente a infección crónica (agotamiento).
 
 
 5. OTROS LINFOCITOS T EFECTORES
@@ -1181,16 +1165,16 @@ rápidas, típicas de la inmunidad innata. Los T γδ tienen un TCR distinto (fo
 
 cadenas γ y δ) y reconocen señales de infección o de estrés celular sin depender del MHC
 
-
-
-25
-clásico; son abundantes en los epitelios y pueden matar células infectadas y fabricar
+clásico; son abundantes en los epitelios y pueden matar células infectadas y fabricar
 
 citocinas. Los iNKT tienen un TCR casi invariable que reconoce lípidos presentados por
 
 CD1d y rasgos de las NK; responden muy rápido fabricando IFN-γ o citocinas tipo 2, y
 
-funcionan como un puente entre la inmunidad innata y la adaptativa, porque activan a las
+
+
+25
+funcionan como un puente entre la inmunidad innata y la adaptativa, porque activan a las
 
 células dendríticas, a las NK y a los B. Y los MAIT reconocen metabolitos de microbios
 
@@ -1237,11 +1221,13 @@ menos de la coestimulación. El resultado es la respuesta secundaria: más rápi
 más células específicas y con funciones efectoras más inmediatas.
 
 
+6.3 Tipos de memoria
+
+
+
 
 26
-6.3 Tipos de memoria
-
-Los linfocitos de memoria se especializan según su localización. Los de memoria central
+Los linfocitos de memoria se especializan según su localización. Los de memoria central
 
 (TCM) conservan CCR7 y CD62L, así que recirculan por los órganos linfoides como los
 

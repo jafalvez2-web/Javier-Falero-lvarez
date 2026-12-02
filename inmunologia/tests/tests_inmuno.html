@@ -763,7 +763,7 @@ const DATA = {
       ["CXCR5–CXCL13.",0,"Coloca a los linfocitos B en los folículos."],
       ["CCR7–CCL19/CCL21.",1,"Al compartir CCR7, T vírgenes y dendríticas coinciden en la zona T y se encuentran."],
       ["CXCR1–CXCL8.",0,"Es la de los neutrófilos en la inflamación."],
-      ["CCR9–CCL25.",0,"Es la del intestino."],
+      ["CXCL12.",0,"No es la de la zona T."],
       ["S1PR1–S1P.",0,"Sirve para salir del ganglio."]]},
     { q:"¿Por qué un linfocito que ha reconocido su antígeno se queda en el ganglio?", h:"Hay una molécula que apaga su sensor de salida.", o:[
       ["Porque pierde CCR7.",0,"No es lo que lo retiene."],
@@ -806,9 +806,9 @@ const DATA = {
   ]},
   { n:"14.4", t:"T14 · Homing y migración selectiva", qs:[
     { q:"¿Qué combinación permite a un linfocito T virgen entrar en el ganglio?", h:"Rueda, recibe la orden y se para.", o:[
-      ["E-selectina, CXCR3 y VLA-4.",0,"Es más típica del efector."],
+      ["E-selectina y VLA-4.",0,"Es más típica del efector."],
       ["L-selectina–PNAd, CCR7–CCL19/21 y LFA-1–ICAM-1.",1,"Es el código de homing del linfocito virgen."],
-      ["α4β7, CCR9 y MAdCAM-1.",0,"Es la del intestino."],
+      ["α4β7 y MAdCAM-1.",0,"Es la del intestino."],
       ["CLA y E-selectina.",0,"Es la de la piel."],
       ["CXCR5 y CXCL13.",0,"Es la del folículo B."]]},
     { q:"¿Por qué un linfocito efector ya no vuelve a entrar en los ganglios?", h:"Piensa en qué pierde al activarse.", o:[
@@ -819,7 +819,7 @@ const DATA = {
       ["Porque ya no tiene integrinas.",0,"Sigue teniéndolas."]]},
     { q:"Un linfocito se activó en un ganglio del intestino. ¿Qué moléculas lo dirigirán de vuelta al intestino?", h:"Integrina y receptor de quimiocina intestinales.", o:[
       ["CLA y CCR4.",0,"Son de la piel."],
-      ["α4β7 (que se une a MAdCAM-1) y CCR9 (que responde a CCL25).",1,"Las induce el ácido retinoico de las dendríticas intestinales."],
+      ["α4β7, que se une a MAdCAM-1 del endotelio intestinal.",1,"La inducen las células dendríticas del intestino."],
       ["CCR7 y CD62L.",0,"Son del virgen y el ganglio."],
       ["CXCR5.",0,"Es del folículo."],
       ["VLA-4 sola.",0,"No es específica del intestino."]]}
@@ -849,7 +849,7 @@ const DATA = {
       ["Señal 1: CD28–B7; señal 2: TCR; señal 3: anticuerpos.",0,"Orden incorrecto."],
       ["Señal 1: TCR–péptido–MHC; señal 2: CD28–B7; señal 3: citocinas.",1,"La señal 3 decide el tipo de efector."],
       ["Señal 1: CCR7; señal 2: LFA-1; señal 3: S1P.",0,"Son moléculas de tráfico."],
-      ["Señal 1: IL-2; señal 2: CD25; señal 3: STAT5.",0,"Son consecuencias de la activación."],
+      ["Señal 1: IL-2; señal 2: CD25; señal 3: IL-7.",0,"La IL-2 y CD25 son consecuencias de la activación."],
       ["Solo hace falta la señal del TCR.",0,"Sin coestimulación hay anergia."]]}
   ]},
   { n:"15.2", t:"T15 · Coestimulación, IL-2 y expansión clonal", qs:[
@@ -860,9 +860,9 @@ const DATA = {
       ["Se convierte en CTL.",0,"No se activa."],
       ["Fabrica mucha IL-2.",0,"La IL-2 necesita coestimulación."]]},
     { q:"¿Cómo se induce la transcripción del gen de la IL-2?", h:"Tres factores de transcripción convergen.", o:[
-      ["Por STAT5 solo.",0,"STAT5 transmite la señal de la IL-2, no la induce."],
+      ["Por T-bet solo.",0,"T-bet es del Th1."],
       ["El TCR activa NFAT, AP-1 y NF-κB, que se unen juntos al promotor; CD28 refuerza y estabiliza el ARNm.",1,"La señal 2 amplifica la señal 1."],
-      ["Por T-bet.",0,"Es del Th1."],
+      ["Por GATA-3.",0,"Es del Th2."],
       ["Por FoxP3.",0,"Es de los Treg."],
       ["Por la S1P.",0,"No tiene relación."]]},
     { q:"¿Por qué un linfocito activado responde a concentraciones de IL-2 mucho más bajas que uno en reposo?", h:"Expresa una cadena más del receptor.", o:[
@@ -886,9 +886,9 @@ const DATA = {
   ]},
   { n:"15.3", t:"T15 · Diferenciación de los CD4", qs:[
     { q:"¿Qué secuencia describe correctamente la respuesta Th1?", h:"El ejemplo de la profesora.", o:[
-      ["IL-4 → STAT6 → GATA-3 → IgE.",0,"Es Th2."],
-      ["IL-12 → STAT4 → T-bet → IFN-γ → activación clásica del macrófago.",1,"Frente a microbios intracelulares."],
-      ["IL-6 → STAT3 → RORγt → IL-17.",0,"Es Th17."],
+      ["IL-4 → GATA-3 → IgE.",0,"Es Th2."],
+      ["IL-12 → T-bet → IFN-γ → activación clásica del macrófago.",1,"Frente a microbios intracelulares."],
+      ["IL-6 → RORγt → IL-17.",0,"Es Th17."],
       ["TGF-β → FoxP3 → IL-10.",0,"Es Treg."],
       ["IL-21 → Bcl-6 → CXCR5.",0,"Es Tfh."]]},
     { q:"¿Qué citocina del Th2 activa a los eosinófilos?", h:"La profesora la cita.", o:[
@@ -907,7 +907,7 @@ const DATA = {
       ["Bcl-6 aumenta CXCR5, que sigue a CXCL13, y reduce CCR7.",1,"Allí da CD40L e IL-21 al linfocito B."],
       ["T-bet aumenta CCR7.",0,"No."],
       ["FoxP3 aumenta CD25.",0,"Es de los Treg."],
-      ["GATA-3 aumenta CCR9.",0,"No."],
+      ["GATA-3 aumenta CCR7.",0,"No."],
       ["RORγt aumenta S1PR1.",0,"No."]]},
     { q:"¿Cuál de estos NO es un mecanismo con el que los Treg frenan la respuesta?", h:"Tres son frenos; uno es un mecanismo de muerte de los CTL.", o:[
       ["CTLA-4, que quita B7 a las APC.",0,"Sí es un mecanismo de los Treg."],
@@ -928,9 +928,9 @@ const DATA = {
       ["Forma poros en la membrana de la diana que permiten la entrada de las granzimas.",1,"Las granzimas activan la apoptosis."],
       ["Activa a FADD.",0,"Es la vía de Fas."],
       ["Presenta el antígeno.",0,"No."],
-      ["Libera citocromo c directamente.",0,"Lo provoca la granzima B a través de BID."]]},
+      ["Libera citocromo c directamente.",0,"Lo provoca la granzima B al dañar la mitocondria."]]},
     { q:"¿Cuáles son las dos rutas por las que la granzima B causa apoptosis?", h:"Una directa y otra a través de un orgánulo.", o:[
-      ["Activación de la caspasa-3 directamente, y corte de BID con liberación de citocromo c y activación de la caspasa-9.",1,"Ambas convergen en las caspasas efectoras."],
+      ["Activando directamente las caspasas, o dañando la mitocondria para que libere citocromo c.",1,"Ambas convergen en las caspasas efectoras."],
       ["A través de FADD y caspasa-8.",0,"Es la vía de Fas."],
       ["A través de JAK y STAT.",0,"No."],
       ["Activando el complemento.",0,"No."],

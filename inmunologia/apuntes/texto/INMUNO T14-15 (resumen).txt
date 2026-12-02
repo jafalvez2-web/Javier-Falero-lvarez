@@ -137,14 +137,14 @@ tejido IMP
 
        (se para).
 
-    ● Efector → tejido inflamado: pierde CD62L y CCR7; E/P-selectina, CXCR3, VLA-4–
+    ● Efector → tejido inflamado: pierde CD62L y CCR7; E/P-selectina, VLA-4–VCAM-1 y
 
-       VCAM-1 y LFA-1–ICAM-1.
+       LFA-1–ICAM-1.
 
 
 4.2 El homing efector puede ser específico de cada tejido
 
-    ● Intestino: α4β7–MAdCAM-1 y CCR9–CCL25. Piel: CLA–E-selectina.
+    ● Intestino: α4β7–MAdCAM-1. Piel: CLA–E-selectina.
 
 
 4.3 El neutrófilo y el linfocito B
@@ -152,9 +152,9 @@ tejido IMP
 
 
 3
-    ● Neutrófilo: P/E-selectina, CXCL8, LFA-1/Mac-1–ICAM-1. Linfocito B: CCR7 para
+    ● Neutrófilo: P/E-selectina, CXCL8, LFA-1–ICAM-1. Linfocito B: CCR7 para entrar,
 
-       entrar, CXCR5–CXCL13 al folículo, S1PR1 para salir.
+       CXCR5–CXCL13 al folículo, S1PR1 para salir.
 
 
 5. LA SINAPSIS INMUNOLÓGICA
@@ -255,7 +255,7 @@ multiplica.
 
     ● El T activado fabrica IL-2 y aumenta CD25 → responde a su IL-2 (autocrina) →
 
-       STAT5 → expansión clonal.
+       expansión clonal.
 
 
 2.4 Otras parejas que refuerzan la respuesta
@@ -296,23 +296,21 @@ tipo de soldado.
 6
 3.2 Th1: activación clásica del macrófago IMP
 
-    ● IL-12 (STAT4) e IFN-γ (STAT1) → T-bet → IFN-γ (+ CD40L, TNF) → activación clásica
+    ● IL-12 e IFN-γ → T-bet → IFN-γ (+ CD40L, TNF) → activación clásica del macrófago
 
-       del macrófago → mata microbios intracelulares.
+       → mata microbios intracelulares.
 
 
 3.3 Th2: defensa frente a helmintos y alergia IMP
 
-    ● IL-4 → STAT6 → GATA-3 → IL-4 (IgE, mastocitos), IL-5 (eosinófilos), IL-13 (moco,
+    ● IL-4 → GATA-3 → IL-4 (IgE, mastocitos), IL-5 (eosinófilos), IL-13 (moco, macrófago
 
-       macrófago alternativo) → helmintos y alergia.
+       alternativo) → helmintos y alergia.
 
 
 3.4 Th17: bacterias y hongos extracelulares
 
-    ● IL-6 + TGF-β (IL-23 lo mantiene) → STAT3 → RORγt → IL-17 (neutrófilos) e IL-22
-
-       (barrera).
+    ● IL-6 + TGF-β (IL-23 lo mantiene) → RORγt → IL-17 (neutrófilos) e IL-22 (barrera).
 
 
 3.5 Th9 y Th22
@@ -346,11 +344,10 @@ tipo de soldado.
 En sencillo: el CD8 se activa en el ganglio y después mata en el tejido.
 
 
+4.1 Del CD8 virgen al CTL
 
 7
-4.1 Del CD8 virgen al CTL
-
-    ● Priming sobre una dendrítica (MHC-I + coestimulación) → IL-2, expansión → CTL →
+    ● Priming sobre una dendrítica (MHC-I + coestimulación) → IL-2, expansión → CTL →
 
        mata a la diana sin coestimulación.
 
@@ -373,9 +370,9 @@ En sencillo: el CD8 se activa en el ganglio y después mata en el tejido.
 
 4.4 Las dos vías por las que la granzima B causa la apoptosis
 
-    ● Directa: granzima B → caspasa-3. Mitocondrial: granzima B → BID → citocromo c
+    ● Directa: granzima B → caspasa-3. Mitocondrial: granzima B → mitocondria →
 
-       → apoptosoma → caspasa-9 → caspasa-3.
+       citocromo c → caspasas.
 
 
 4.5 Fas–FasL: la otra vía de muerte IMP
@@ -394,20 +391,18 @@ En sencillo: el CD8 se activa en el ganglio y después mata en el tejido.
 
     ● Antígeno eliminado → contracción y memoria. Antígeno persistente →
 
-       agotamiento: PD-1, TIM-3, LAG-3; ↓ proliferación, IFN-γ y citotoxicidad →
-
-       cronicidad.
+       agotamiento: PD-1; ↓ proliferación, IFN-γ y citotoxicidad → cronicidad.
 
 
 5. OTROS LINFOCITOS T EFECTORES
-
-8
-    ● T γδ: estrés e infección sin MHC clásico. iNKT: lípidos en CD1d, puente innata–
+    ● T γδ: estrés e infección sin MHC clásico. iNKT: lípidos en CD1d, puente innata–
 
        adaptativa. MAIT: metabolitos microbianos en MR1.
 
 
-6. LINFOCITOS T DE MEMORIA
+
+8
+6. LINFOCITOS T DE MEMORIA
 
 6.1 De la expansión a la memoria
 

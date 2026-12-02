@@ -46,11 +46,11 @@ H1: 4. HOMING Y MIGRACIÓN SELECTIVA
 P: **En sencillo:** cada linfocito tiene su combinación de llaves; al activarse cambia de llaves.
 H2: 4.1 El código de homing: por qué un virgen va al ganglio y un efector al tejido IMP
 B: **Virgen → ganglio:** **CD62L–PNAd** (rueda) · **CCR7–CCL19/21** (activa) · **LFA-1–ICAM-1** (se para).
-B: **Efector → tejido inflamado:** pierde CD62L y CCR7; **E/P-selectina**, **CXCR3**, **VLA-4–VCAM-1** y LFA-1–ICAM-1.
+B: **Efector → tejido inflamado:** pierde CD62L y CCR7; **E/P-selectina**, **VLA-4–VCAM-1** y LFA-1–ICAM-1.
 H2: 4.2 El homing efector puede ser específico de cada tejido
-B: **Intestino: α4β7–MAdCAM-1 y CCR9–CCL25.** **Piel: CLA–E-selectina.**
+B: **Intestino: α4β7–MAdCAM-1.** **Piel: CLA–E-selectina.**
 H2: 4.3 El neutrófilo y el linfocito B
-B: Neutrófilo: **P/E-selectina**, **CXCL8**, **LFA-1/Mac-1–ICAM-1**. Linfocito B: CCR7 para entrar, **CXCR5–CXCL13** al folículo, S1PR1 para salir.
+B: Neutrófilo: **P/E-selectina**, **CXCL8**, **LFA-1–ICAM-1**. Linfocito B: CCR7 para entrar, **CXCR5–CXCL13** al folículo, S1PR1 para salir.
 
 H1: 5. LA SINAPSIS INMUNOLÓGICA
 P: **En sencillo:** reconocerse, sujetarse y darse permiso.
@@ -85,7 +85,7 @@ H2: 2.2 Cómo se induce la IL-2 IMP
 B: El TCR activa **NFAT, AP-1 y NF-κB**, que se unen juntos al gen de la IL-2. **CD28** refuerza y hace que el ARNm de IL-2 dure más.
 H2: 2.3 El circuito de la IL-2 y CD25 IMP
 B: **α (CD25) sola**: no señaliza. **βγc**: afinidad intermedia (T en reposo, NK). **αβγc**: **alta afinidad** (unas 100 veces más).
-B: El T activado **fabrica IL-2 y aumenta CD25** → responde a su IL-2 (**autocrina**) → **STAT5** → **expansión clonal**.
+B: El T activado **fabrica IL-2 y aumenta CD25** → responde a su IL-2 (**autocrina**) → **expansión clonal**.
 H2: 2.4 Otras parejas que refuerzan la respuesta
 B: **CD40L–CD40**: el T **licencia** a la APC (más B7 y citocinas). **ICOS**: favorece Tfh.
 H2: 2.5 Los frenos: CTLA-4 y PD-1
@@ -98,11 +98,11 @@ P: **En sencillo:** las citocinas encienden un programa (factor de transcripció
 H2: 3.1 El entorno de citocinas decide el destino IMP
 B: Para cada población: **qué la induce → factor de transcripción → citocinas que fabrica → función**.
 H2: 3.2 Th1: activación clásica del macrófago IMP
-B: **IL-12** (STAT4) e **IFN-γ** (STAT1) → **T-bet** → **IFN-γ** (+ CD40L, TNF) → **activación clásica del macrófago** → mata microbios **intracelulares**.
+B: **IL-12** e **IFN-γ** → **T-bet** → **IFN-γ** (+ CD40L, TNF) → **activación clásica del macrófago** → mata microbios **intracelulares**.
 H2: 3.3 Th2: defensa frente a helmintos y alergia IMP
-B: **IL-4** → **STAT6** → **GATA-3** → **IL-4** (IgE, mastocitos), **IL-5** (eosinófilos), **IL-13** (moco, macrófago alternativo) → **helmintos** y **alergia**.
+B: **IL-4** → **GATA-3** → **IL-4** (IgE, mastocitos), **IL-5** (eosinófilos), **IL-13** (moco, macrófago alternativo) → **helmintos** y **alergia**.
 H2: 3.4 Th17: bacterias y hongos extracelulares
-B: **IL-6 + TGF-β** (IL-23 lo mantiene) → **STAT3** → **RORγt** → **IL-17** (neutrófilos) e **IL-22** (barrera).
+B: **IL-6 + TGF-β** (IL-23 lo mantiene) → **RORγt** → **IL-17** (neutrófilos) e **IL-22** (barrera).
 H2: 3.5 Th9 y Th22
 B: **Th9**: IL-9 (tipo 2, alergia). **Th22**: IL-22 (barrera).
 H2: 3.6 Tfh: ayuda a los linfocitos B en el folículo
@@ -124,13 +124,13 @@ H2: 4.3 Cómo mata el CTL: la sinapsis y los gránulos IMP
 B: TCR–MHC-I → sinapsis → **polariza** los gránulos → **degranulación dirigida** → apoptosis → ataca a otra (**serial killing**).
 B: **Perforina**: poros, deja entrar a las granzimas. **Granzimas**: activan la apoptosis.
 H2: 4.4 Las dos vías por las que la granzima B causa la apoptosis
-B: **Directa**: granzima B → **caspasa-3**. **Mitocondrial**: granzima B → **BID** → **citocromo c** → apoptosoma → **caspasa-9** → caspasa-3.
+B: **Directa**: granzima B → **caspasa-3**. **Mitocondrial**: granzima B → mitocondria → **citocromo c** → caspasas.
 H2: 4.5 Fas–FasL: la otra vía de muerte IMP
 B: **FasL–Fas → FADD → caspasa-8** → caspasas efectoras. Empieza en un **receptor de superficie** (vía extrínseca), sin introducir enzimas.
 H2: 4.6 Los CTL también fabrican citocinas
 B: **IFN-γ** (macrófagos, MHC) y **TNF** (inflamación).
 H2: 4.7 El agotamiento de los CD8 IMP
-B: Antígeno eliminado → contracción y **memoria**. Antígeno **persistente** → **agotamiento**: **PD-1**, TIM-3, LAG-3; ↓ proliferación, IFN-γ y citotoxicidad → cronicidad.
+B: Antígeno eliminado → contracción y **memoria**. Antígeno **persistente** → **agotamiento**: **PD-1**; ↓ proliferación, IFN-γ y citotoxicidad → cronicidad.
 
 H1: 5. OTROS LINFOCITOS T EFECTORES
 B: **T γδ**: estrés e infección **sin MHC clásico**. **iNKT**: lípidos en **CD1d**, puente innata–adaptativa. **MAIT**: metabolitos microbianos en **MR1**.
