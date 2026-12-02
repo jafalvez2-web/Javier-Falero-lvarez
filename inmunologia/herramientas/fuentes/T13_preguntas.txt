@@ -49,8 +49,31 @@ P: La **expansión clonal** depende sobre todo de la **IL-2**. Cuando el linfoci
 N: Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
 IMG: inmunologia/herramientas/fuentes/esquemas/T13_tres_senales.png | | 14
 
-H1: 2. PREGUNTAS DE PRÁCTICA (NO HAN CAÍDO)
-H2: 2.1 Preguntas de desarrollo
+H1: 2. PREGUNTAS DE EMPAREJAMIENTO
+N: Relaciona cada elemento de la izquierda con uno de la derecha. Soluciones al final de cada ejercicio.
+H2: 2.1 Citocina y su función principal
+P: **1.** TNF · **2.** IL-6 · **3.** IL-2 · **4.** IL-7 · **5.** IL-5 · **6.** IL-10 · **7.** CXCL8 · **8.** IL-12
+P: **a)** Supervivencia de los linfocitos T vírgenes · **b)** Recluta neutrófilos · **c)** Activa el endotelio; en exceso, shock séptico · **d)** Frena a macrófagos y dendríticas · **e)** Proteínas de fase aguda en el hígado · **f)** Expansión clonal de los linfocitos T · **g)** Diferenciación a Th1 · **h)** Activa a los eosinófilos
+B: **Soluciones:** 1-c · 2-e · 3-f · 4-a · 5-h · 6-d · 7-b · 8-g.
+H2: 2.2 Citocina y célula que la fabrica
+P: **1.** IFN tipo I · **2.** IFN-γ · **3.** IL-2 · **4.** IL-17 · **5.** IL-4
+P: **a)** Th17 · **b)** El propio linfocito T activado · **c)** Células infectadas y dendríticas plasmacitoides · **d)** Th2 · **e)** NK y Th1
+B: **Soluciones:** 1-c · 2-e · 3-b · 4-a · 5-d.
+H2: 2.3 Receptor y vía de señalización
+P: **1.** Receptores de clase I y II · **2.** Receptor de la IL-1 · **3.** Receptor del TNF (TNFR1) · **4.** Receptores de quimiocinas
+P: **a)** Proteína G: migración · **b)** JAK–STAT · **c)** MyD88 → NF-κB, como los TLR · **d)** NF-κB o caspasa-8 (muerte)
+B: **Soluciones:** 1-b · 2-c · 3-d · 4-a.
+H2: 2.4 Propiedades de las citocinas
+P: **1.** Pleiotropismo · **2.** Redundancia · **3.** Sinergia · **4.** Antagonismo · **5.** Cascada
+P: **a)** IFN-γ bloquea el cambio a IgE inducido por IL-4 · **b)** IL-4 + IL-5 inducen más IgE que por separado · **c)** IL-4 actúa sobre B y sobre mastocitos · **d)** IL-2, IL-4 e IL-5 hacen proliferar al B · **e)** IFN-γ → macrófago → IL-12 → más Th1
+B: **Soluciones:** 1-c · 2-d · 3-b · 4-a · 5-e.
+H2: 2.5 Modo de acción
+P: **1.** Endocrino · **2.** Paracrino · **3.** Autocrino · **4.** Por contacto
+P: **a)** IL-2 sobre el mismo linfocito que la fabrica · **b)** FasL sobre Fas · **c)** IL-6 sobre el hígado desde un foco lejano · **d)** Citocina sobre las células vecinas
+B: **Soluciones:** 1-c · 2-d · 3-a · 4-b.
+
+H1: 3. PREGUNTAS DE PRÁCTICA (NO HAN CAÍDO)
+H2: 3.1 Preguntas de desarrollo
 H2: a) Describe la vía JAK–STAT y cómo se regula
 N: Apuntes 4.3 y 5.8.
 P: La vía JAK–STAT es la vía de señalización que utilizan los receptores de citocinas de clase I y de clase II, que carecen de actividad quinasa propia. Para transmitir la señal dependen de unas quinasas asociadas a su cola citoplásmica, las **JAK**, y de unos factores de transcripción latentes en el citoplasma, los **STAT**.
@@ -85,7 +108,7 @@ P: La cadena γc es compartida por los receptores de la IL-2, la IL-4, la IL-7, 
 N: Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
 IMG: inmunologia/herramientas/fuentes/esquemas/T13_il2r.png | | 14
 
-H2: 2.2 Preguntas tipo test
+H2: 3.2 Preguntas tipo test
 P: **1. ¿Qué propiedad describe que IL-2, IL-4 e IL-5 induzcan todas la proliferación del linfocito B?** a) Pleiotropismo. b) Redundancia. c) Sinergia. d) Antagonismo. e) Cascada.
 B: **Respuesta: b.** Varias citocinas distintas con el mismo efecto es redundancia. El pleiotropismo es al revés: una citocina con efectos distintos en células distintas.
 P: **2. Los receptores de citocinas de clase I se caracterizan por:** a) Tener actividad tirosina quinasa propia. b) Tener el motivo WSXWS y usar JAK–STAT. c) Tener dominio TIR. d) Ser GPCR de siete hélices. e) Tener dominio de muerte.

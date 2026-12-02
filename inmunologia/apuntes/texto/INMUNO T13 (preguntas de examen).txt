@@ -246,9 +246,83 @@ Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
 
 
 
-2. PREGUNTAS DE PRÁCTICA (NO HAN CAÍDO)
+2. PREGUNTAS DE EMPAREJAMIENTO
 
-2.1 Preguntas de desarrollo
+Relaciona cada elemento de la izquierda con uno de la derecha. Soluciones al final de cada ejercicio.
+
+
+2.1 Citocina y su función principal
+
+1. TNF · 2. IL-6 · 3. IL-2 · 4. IL-7 · 5. IL-5 · 6. IL-10 · 7. CXCL8 · 8. IL-12
+
+a) Supervivencia de los linfocitos T vírgenes · b) Recluta neutrófilos · c) Activa el endotelio;
+
+en exceso, shock séptico · d) Frena a macrófagos y dendríticas · e) Proteínas de fase aguda
+
+en el hígado · f) Expansión clonal de los linfocitos T · g) Diferenciación a Th1 · h) Activa a los
+
+eosinófilos
+
+
+
+7
+    ● Soluciones: 1-c · 2-e · 3-f · 4-a · 5-h · 6-d · 7-b · 8-g.
+
+
+2.2 Citocina y célula que la fabrica
+
+1. IFN tipo I · 2. IFN-γ · 3. IL-2 · 4. IL-17 · 5. IL-4
+
+a) Th17 · b) El propio linfocito T activado · c) Células infectadas y dendríticas plasmacitoides
+
+· d) Th2 · e) NK y Th1
+
+    ● Soluciones: 1-c · 2-e · 3-b · 4-a · 5-d.
+
+
+2.3 Receptor y vía de señalización
+
+1. Receptores de clase I y II · 2. Receptor de la IL-1 · 3. Receptor del TNF (TNFR1) · 4.
+
+Receptores de quimiocinas
+
+a) Proteína G: migración · b) JAK–STAT · c) MyD88 → NF-κB, como los TLR · d) NF-κB o
+
+caspasa-8 (muerte)
+
+    ● Soluciones: 1-b · 2-c · 3-d · 4-a.
+
+
+2.4 Propiedades de las citocinas
+
+1. Pleiotropismo · 2. Redundancia · 3. Sinergia · 4. Antagonismo · 5. Cascada
+
+a) IFN-γ bloquea el cambio a IgE inducido por IL-4 · b) IL-4 + IL-5 inducen más IgE que por
+
+separado · c) IL-4 actúa sobre B y sobre mastocitos · d) IL-2, IL-4 e IL-5 hacen proliferar al B
+
+· e) IFN-γ → macrófago → IL-12 → más Th1
+
+    ● Soluciones: 1-c · 2-d · 3-b · 4-a · 5-e.
+
+
+2.5 Modo de acción
+
+1. Endocrino · 2. Paracrino · 3. Autocrino · 4. Por contacto
+
+a) IL-2 sobre el mismo linfocito que la fabrica · b) FasL sobre Fas · c) IL-6 sobre el hígado
+
+desde un foco lejano · d) Citocina sobre las células vecinas
+
+
+
+8
+    ● Soluciones: 1-c · 2-d · 3-a · 4-b.
+
+
+3. PREGUNTAS DE PRÁCTICA (NO HAN CAÍDO)
+
+3.1 Preguntas de desarrollo
 
 a) Describe la vía JAK–STAT y cómo se regula
 
@@ -263,9 +337,7 @@ unas quinasas asociadas a su cola citoplásmica, las JAK, y de unos factores de 
 
 latentes en el citoplasma, los STAT.
 
-
-7
-Cuando la citocina se une a su receptor, aproxima sus cadenas, de modo que las JAK
+Cuando la citocina se une a su receptor, aproxima sus cadenas, de modo que las JAK
 
 asociadas quedan juntas, se fosforilan entre sí y se activan. Las JAK fosforilan entonces
 
@@ -290,7 +362,8 @@ Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
 
 
 
-b) Propiedades de las citocinas, con un ejemplo de cada una
+9
+b) Propiedades de las citocinas, con un ejemplo de cada una
 
 Apuntes 2.3.
 
@@ -301,10 +374,7 @@ actúan, lo que se explica por cinco propiedades. El pleiotropismo consiste en q
 
 misma citocina produce efectos distintos en células diferentes, como la IL-4, que actúa
 
-
-
-8
-sobre linfocitos B, timocitos y mastocitos. La redundancia significa que varias citocinas
+sobre linfocitos B, timocitos y mastocitos. La redundancia significa que varias citocinas
 
 distintas producen el mismo efecto, como la IL-2, la IL-4 y la IL-5, que inducen la
 
@@ -327,7 +397,9 @@ c) El inflamasoma NLRP3: componentes, señales de activación y
 
 consecuencias
 
-Apuntes 8.4 y 8.5.
+
+10
+Apuntes 8.4 y 8.5.
 
 
 El inflamasoma NLRP3 es un complejo multiproteico citosólico que convierte las señales de
@@ -358,9 +430,7 @@ Una vez ensamblado, la procaspasa-1 se activa y la caspasa-1 corta la pro-IL-1β
 
 por los que salen estas citocinas, y la célula muere por piroptosis, una muerte celular
 
-
-9
-inflamatoria. Las mutaciones activadoras de NLRP3 causan los síndromes periódicos
+inflamatoria. Las mutaciones activadoras de NLRP3 causan los síndromes periódicos
 
 asociados a criopirina.
 
@@ -369,7 +439,8 @@ Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
 
 
 
-d) Quimiocinas: estructura, clasificación, receptores y papel en la
+11
+d) Quimiocinas: estructura, clasificación, receptores y papel en la
 
 extravasación del neutrófilo
 
@@ -396,16 +467,17 @@ activado por el TNF y la IL-1 expresa selectinas, que frenan al neutrófilo y le
 
 sobre la pared del vaso. Mientras rueda, el neutrófilo detecta la quimiocina CXCL8,
 
-
-
-10
-presentada en la superficie del endotelio, a través de sus receptores CXCR1 y CXCR2. Esta
+presentada en la superficie del endotelio, a través de sus receptores CXCR1 y CXCR2. Esta
 
 señal activa su integrina LFA-1, que se une con fuerza a ICAM-1 del endotelio y produce la
 
 adhesión firme. Finalmente, el neutrófilo atraviesa la pared del vaso entre las células
 
-endoteliales mediante diapédesis y migra por el tejido siguiendo el gradiente de CXCL8
+
+
+
+12
+endoteliales mediante diapédesis y migra por el tejido siguiendo el gradiente de CXCL8
 
 hasta el foco de infección.
 
@@ -437,21 +509,21 @@ IL-21. Por ello, un defecto en ella impide la señalización de todas estas cito
 
 Esta es la causa de la inmunodeficiencia combinada grave ligada al X (X-SCID): como la
 
-
-
-11
-IL-7 es imprescindible para el desarrollo de los linfocitos T y la IL-15 para el de las NK, los
+IL-7 es imprescindible para el desarrollo de los linfocitos T y la IL-15 para el de las NK, los
 
 pacientes carecen de ambos tipos celulares, y sus linfocitos B, aunque presentes, no
 
 funcionan.
 
-Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
+
+
+13
+Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
 
 
 
 
-2.2 Preguntas tipo test
+3.2 Preguntas tipo test
 
 1. ¿Qué propiedad describe que IL-2, IL-4 e IL-5 induzcan todas la proliferación del
 
@@ -475,11 +547,7 @@ GPCR de siete hélices. e) Tener dominio de muerte.
 
 cadena del receptor de la IL-6. b) CD25. c) La cadena γc. d) El receptor de la IL-1. e) CXCR1.
 
-
-
-
-12
-     ● Respuesta: c. La γc (CD132); su defecto causa la X-SCID. La βc es de IL-3, IL-5 y GM-
+     ● Respuesta: c. La γc (CD132); su defecto causa la X-SCID. La βc es de IL-3, IL-5 y GM-
 
         CSF; la gp130, de la familia IL-6.
 
@@ -487,7 +555,9 @@ cadena del receptor de la IL-6. b) CD25. c) La cadena γc. d) El receptor de la 
 
 cadenas β y γc. c) Las cadenas α, β y γc. d) Las cadenas α y γc. e) IL-2Rα y gp130.
 
-     ● Respuesta: c. La α sola es de baja afinidad y no señaliza; βγc es de afinidad
+
+14
+     ● Respuesta: c. La α sola es de baja afinidad y no señaliza; βγc es de afinidad
 
         intermedia (NK, T en reposo).
 
@@ -529,11 +599,7 @@ expresa en todas las células. e) Solo TNFR2 une TNF soluble.
 
         y llevar a la apoptosis.
 
-
-
-
-13
-9. ¿Qué miembro de la familia IL-1 es un precursor inducido que necesita la caspasa-1
+9. ¿Qué miembro de la familia IL-1 es un precursor inducido que necesita la caspasa-1
 
 para ser activo? a) IL-1α. b) IL-1β. c) IL-33. d) IL-1Ra. e) IL-17A.
 
@@ -541,7 +607,11 @@ para ser activo? a) IL-1α. b) IL-1β. c) IL-33. d) IL-1Ra. e) IL-17A.
 
         caspasa-1, pero es un precursor constitutivo.
 
-10. La segunda señal del inflamasoma NLRP3 es, típicamente: a) La unión de LPS a
+
+
+
+15
+10. La segunda señal del inflamasoma NLRP3 es, típicamente: a) La unión de LPS a
 
 TLR4. b) La salida de K⁺ de la célula. c) La activación de NF-κB. d) La síntesis de pro-IL-1β. e)
 
@@ -583,11 +653,7 @@ sialil-Lewis X. b) LFA-1 e ICAM-1. c) El paso entre las células endoteliales. d
 
 e) TNF y TNFR1.
 
-
-
-
-14
-     ● Respuesta: b. Las selectinas hacen el rodamiento, la CXCL8 activa las integrinas y
+     ● Respuesta: b. Las selectinas hacen el rodamiento, la CXCL8 activa las integrinas y
 
         después viene la diapédesis.
 
@@ -597,12 +663,14 @@ receptor soluble y puede activar a cualquier célula. c) Es antiinflamatoria. d)
 
 el hígado. e) Solo actúa sobre los neutrófilos.
 
-     ● Respuesta: b. La clásica usa el receptor de membrana y es antiinflamatoria; la
+
+16
+     ● Respuesta: b. La clásica usa el receptor de membrana y es antiinflamatoria; la
 
         trans-señalización amplía el alcance y es proinflamatoria.
 
 
 
 
-15
+17
 

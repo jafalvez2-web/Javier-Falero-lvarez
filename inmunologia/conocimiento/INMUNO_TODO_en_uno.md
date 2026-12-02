@@ -535,6 +535,9 @@ otra cosa. Al final ofrece guardar la explicación completa como archivo
   definiciones) y **desarrollo** (comprensión y conocimiento).
 - Temas: desde el Tema 11 (la captura está cortada; pedir a Javier la lista completa).
 - Consecuencia: en la hoja de preguntas y en los tests añadir preguntas de **emparejamiento**.
+- **Estructura exacta del tercer test (dicha por Javier el 2026-12-02):** 30 preguntas tipo test = 5 puntos;
+  emparejamiento = 2 puntos; desarrollo: 3 preguntas de cada profesor, se eligen 2, a 1,5 puntos cada una
+  (5 + 2 + 3 = 10). Las 3 de un profesor son de los Temas 11-12 (complemento) y las 3 de Gema de los Temas 13-15. Hay que llevar bien preparadas 3 o 4 preguntas de desarrollo, no todas.
 
 ---
 
