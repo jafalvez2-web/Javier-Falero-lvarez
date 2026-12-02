@@ -38,6 +38,7 @@
         g.appendChild(rc.linearPath([[0, yy], [12 * d, yy - 2]], { stroke: o, strokeWidth: 2.5, seed: s + 10 + k }));
         texto(g, "Y", 20 * d, yy - 2, 14, o);
       });
+      if (a.caja) { const [co, cf] = col(a.caja.color || "rojo"); g.appendChild(rc.rectangle(-26, 132, 52, 30, { stroke: co, strokeWidth: 2.2, fill: cf, fillStyle: "solid", roughness: 1, seed: s + 20 })); texto(g, a.caja.texto || "DD", 0, 148, 13, co); }
       if (a.texto) texto(g, a.texto, 0, -52 - 46 * (dominios - 1) - 40, 19, o);
     },
     jak(g, rc, a, s) { // quinasa: forma de «alubia»
@@ -67,6 +68,46 @@
       [[-16, 8], [16, 8], [0, -18]].forEach(([x, y], k) => g.appendChild(rc.circle(x, y, 34, { stroke: o, strokeWidth: 2.2, fill: f, fillStyle: "solid", roughness: 1, seed: s + k })));
       if (a.texto) texto(g, a.texto, 0, 40, 15, o);
     },
+    celula(g, rc, a, s) { // célula entera (macrófago, neutrófilo, linfocito, dendrítica, epitelial…)
+      const [o, f] = col(a.color || "morado"), R = a.r || 70, tipo = a.forma || "generica";
+      const op = k => ({ stroke: o, strokeWidth: 2.6, fill: f, fillStyle: "solid", roughness: 1.4, seed: s + k });
+      if (tipo === "macrofago") g.appendChild(rc.path(`M ${-R} 0 C ${-R} ${-R * .9}, ${-R * .2} ${-R * 1.1}, ${R * .3} ${-R * .9} C ${R * 1.1} ${-R * .7}, ${R * 1.1} ${R * .5}, ${R * .5} ${R * .8} C 0 ${R * 1.1}, ${-R * 1.2} ${R * .9}, ${-R} 0 Z`, op(0)));
+      else if (tipo === "dendritica") { [0, 72, 144, 216, 288].forEach((ang, k) => { const r = ang * Math.PI / 180; g.appendChild(rc.line(0, 0, Math.cos(r) * R * 1.5, Math.sin(r) * R * 1.5, { stroke: o, strokeWidth: 9, roughness: 1.5, seed: s + 10 + k })); }); g.appendChild(rc.circle(0, 0, R * 1.5, op(0))); }
+      else if (tipo === "epitelial") g.appendChild(rc.rectangle(-R, -R * .8, 2 * R, 1.6 * R, op(0)));
+      else g.appendChild(rc.circle(0, 0, 2 * R, op(0)));
+      const n = { stroke: o, strokeWidth: 2, fill: "#fff", fillStyle: "solid", roughness: 1.2, seed: s + 3 };
+      if (tipo === "neutrofilo") [[-R * .35, -R * .1], [0, R * .15], [R * .35, -R * .1]].forEach(([x, y], k) => g.appendChild(rc.circle(x, y, R * .45, { ...n, seed: s + 4 + k })));
+      else if (tipo === "linfocito") g.appendChild(rc.circle(0, 0, R * 1.45, n));
+      else g.appendChild(rc.ellipse(-R * .1, R * .05, R * .8, R * .6, n));
+      if (a.texto) texto(g, a.texto, 0, R + 22, 17, o);
+    },
+    gpcr(g, rc, a, s) { // receptor de siete hélices (la membrana pasa por y=0)
+      const [o, f] = col(a.color || "azul");
+      for (let k = 0; k < 7; k++) g.appendChild(rc.rectangle(-63 + k * 18, -26, 14, 52, { stroke: o, strokeWidth: 1.8, fill: f, fillStyle: "solid", roughness: .9, seed: s + k }));
+      for (let k = 0; k < 6; k++) { const x = -56 + k * 18, y = k % 2 ? 26 : -26, d = k % 2 ? 1 : -1; g.appendChild(rc.curve([[x, y], [x + 9, y + 12 * d], [x + 18, y]], { stroke: o, strokeWidth: 2, roughness: .8, seed: s + 9 + k })); }
+      if (a.texto) texto(g, a.texto, 0, -52, 16, o);
+    },
+    poro(g, rc, a, s) { // poro de gasdermina D en la membrana
+      const [o, f] = col(a.color || "rojo");
+      [-1, 1].forEach((d, k) => g.appendChild(rc.rectangle(d * 22 - 9, -30, 18, 60, { stroke: o, strokeWidth: 2.2, fill: f, fillStyle: "solid", roughness: 1, seed: s + k })));
+      if (a.texto) texto(g, a.texto, 0, -46, 15, o);
+    },
+    virus(g, rc, a, s) {
+      const [o, f] = col(a.color || "rojo");
+      for (let k = 0; k < 10; k++) { const r = k * Math.PI / 5; g.appendChild(rc.line(Math.cos(r) * 22, Math.sin(r) * 22, Math.cos(r) * 34, Math.sin(r) * 34, { stroke: o, strokeWidth: 3, seed: s + k })); }
+      g.appendChild(rc.polygon([0, 1, 2, 3, 4, 5].map(k => [Math.cos(k * Math.PI / 3) * 25, Math.sin(k * Math.PI / 3) * 25]), { stroke: o, strokeWidth: 2.4, fill: f, fillStyle: "solid", roughness: 1, seed: s + 20 }));
+      if (a.texto) texto(g, a.texto, 0, 48, 14, o);
+    },
+    palo(g, rc, a, s) { // molécula de adhesión anclada (selectina, integrina, ICAM…): sale hacia arriba (o hacia abajo con abajo:true)
+      const [o, f] = col(a.color || "verde"), d = a.abajo ? 1 : -1, L = a.largo || 50;
+      g.appendChild(rc.line(0, 0, 0, d * L, { stroke: o, strokeWidth: 4, seed: s }));
+      g.appendChild(rc.ellipse(0, d * (L + 10), 26, 20, { stroke: o, strokeWidth: 2.2, fill: f, fillStyle: "solid", roughness: 1, seed: s + 1 }));
+      if (a.texto) texto(g, a.texto, 0, d * (L + 34), 13, o);
+    },
+    nota(g, rc, a, s) { // rótulo de texto flotante
+      const t = texto(g, a.texto || "", 0, 0, a.tam || 20, col(a.color || "gris")[0], 800);
+      t.setAttribute("paint-order", "stroke"); t.setAttribute("stroke", "#fbfaf6"); t.setAttribute("stroke-width", 6);
+    },
     adn(g, rc, a, s) { // doble hélice horizontal
       const W = a.w || 320, fase = 0;
       const p1 = [], p2 = [];
@@ -89,6 +130,13 @@
     const g = el("g", {}, svg);
     const yM = e.membrana === undefined ? 210 : e.membrana;
     const lip = [];
+    if (e.fondo === "vaso") { // luz del vaso arriba, endotelio, tejido abajo
+      el("rect", { x: 0, y: 0, width: 1200, height: yM - 20, fill: "#fde3e1", opacity: .55 }, g);
+      for (let x = 0; x < 1200; x += 120) g.appendChild(rc.rectangle(x + 3, yM - 20, 114, 40, { stroke: "#c8443a", strokeWidth: 2, fill: "#f6c6c0", fillStyle: "solid", roughness: 1.2, seed: s + x }));
+      const r1 = texto(g, e.fuera || "Sangre", 70, 40, 17, "#c8443a", 700); r1.setAttribute("font-style", "italic");
+      const r2 = texto(g, e.dentro || "Tejido", 60, yM + 60, 17, "#8b8f99", 700); r2.setAttribute("font-style", "italic");
+      return [];
+    }
     if (yM !== null) {
       el("rect", { x: 0, y: yM + 26, width: 1200, height: 600 - yM, fill: "#f3eee4", opacity: .55 }, g); // citoplasma
       for (let x = 6; x < 1200; x += 20) {

@@ -66,6 +66,29 @@ El modelo de Kokoro se baja solo a `herramientas/video/modelos/` la primera vez 
 - `x` e `y` van de 0 a 1 dentro del lienzo. Con `"flujo": false` la flecha no lleva partículas.
 - `pausa` (en un beat) y `minimo` (en una escena) alargan los silencios.
 
+
+### Escenas de mecanismo molecular (lo que más le gusta a Javier)
+
+Javier quiere **ver los mecanismos moleculares**, no esquemas de cajas. Cada vía de señalización va en una escena `"tipo": "mecanismo"` (motor en `herramientas/video/mecanismo.js`, lienzo lógico de 1200 × 600):
+
+```json
+{ "tipo": "mecanismo", "titulo": "…", "membrana": 210, "nucleo": {"x": 930, "y": 600, "w": 560, "h": 300},
+  "fondo": "vaso",            // opcional: luz del vaso + endotelio (extravasación); "membrana": null = sin membrana (células sueltas)
+  "camara": {"x": 600, "y": 300, "z": 1.3},
+  "actores": [ {"id": "c1", "tipo": "cadena", "x": 440, "y": 210, "color": "verde", "lado": "izq", "dominios": 2, "caja": {"texto": "DD"}, "cola": true, "tirosinas": true, "etiqueta": "…", "ey": 44, "fijo": true},
+               {"id": "j1", "tipo": "jak", "en": "c1", "dx": 30, "dy": 78},           // "en": va pegado a otro actor
+               {"id": "p1", "tipo": "fosfato", "en": "j1", "dx": 0, "dy": 30, "o": 0, "s": 0.3} ],
+  "beats": [ { "texto": "…", "rotulo": "2 · Fosforilar",
+               "mueve": { "c1": {"x": 530, "dur": 1.8, "retraso": 1.2}, "p1": {"o": 1, "s": 1, "dur": 0.5}, "j1": {"agita": 1} },
+               "efecto": [ {"en": "p1", "retraso": 1.0, "radio": 50, "color": "#ffb000"} ],
+               "camara": {"x": 600, "y": 290, "z": 2.0} } ] }
+```
+- **Moléculas** (`tipo`): `citocina`, `cadena` (receptor que atraviesa la membrana; su `y` es la de la membrana), `jak`, `stat`, `fosfato`, `trimero`, `ovalo` (genérica con `texto`), `gpcr`, `poro`, `virus`, `palo` (selectina, integrina, ICAM), `celula` (`forma`: macrofago, neutrofilo, linfocito, dendritica, epitelial), `adn`, `arn` (`crece` de 0 a 1) y `nota` (texto flotante).
+- **Propiedades animables**: `x`, `y`, `rot`, `s`, `o`, `agita` (vibra cuando está activa), `crece`, y `en`/`dx`/`dy` para pegar una molécula a otra. Todas tienen un leve movimiento browniano, salvo las marcadas con `fijo`.
+- **Cámara**: cada frase puede acercar la vista (`z` 1.3–2) a donde ocurre la acción y luego alejarla. En la última frase, vuelve a `z: 1`.
+- Comprueba siempre los fotogramas: que nada se corte por arriba al acercar, que las etiquetas no se solapen y que no se pisen dos enzimas.
+- Ejemplo completo y probado: `videos/inmuno_t13/crear_guion.py`. Los guiones largos se generan con un script de Python que escribe el `guion.json`.
+
 ## Voces
 
 - **kokoro** (por defecto): `em_alex` (hombre), `ef_dora` (mujer), `em_santa`. Gratis y local, suena natural pero menos expresiva que NotebookLM.
