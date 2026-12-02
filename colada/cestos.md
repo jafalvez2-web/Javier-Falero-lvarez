@@ -20,6 +20,7 @@ Número de cestos: 3
 - Pantalones negros
 - Sudadera azul marino oscuro
 - Pantalón chino azul marino muy oscuro (ya lavado, no destiñe)
+- Sudadera marrón chocolate con cremalleras y letras blancas estampadas (cremalleras cerradas, del revés, sin secadora)
 
 ## ⚠️ Aparte
 - Toallas naranja y azul flúor (Decathlon): Javier las lava en otra tanda.
