@@ -1332,185 +1332,102 @@ moléculas de cada etapa.
 En los apuntes: Tema 14, apartados 2.1, 2.2, 3.1 a 3.5 y 4.1.
 
 
-Respuesta sacada directamente de tus apuntes (mismas frases y mismo orden).
+Respuesta resumida de tus apuntes (mismas frases, solo lo que puntúa).
 
 
 
 
 30
-El ganglio hace coincidir a los linfocitos y al antígeno aunque llegan por caminos distintos.
+Los linfocitos vírgenes entran en el ganglio desde la sangre, a través de unos vasos
 
-Los linfocitos vírgenes entran desde la sangre, a través de unos vasos especiales, las
+especiales, las vénulas de endotelio alto (HEV). Para salir de la sangre siguen una
 
-vénulas de endotelio alto (HEV), cuyas células endoteliales son altas y tienen las
+secuencia de pasos en la que cada uno prepara el siguiente, guiados por su código de
 
-moléculas necesarias para dejarlos pasar. El antígeno y las células dendríticas llegan
+homing.
 
-desde los tejidos por los vasos linfáticos aferentes. Y los linfocitos que no encuentran su
+Primero, la L-selectina (CD62L) del linfocito se une a PNAd de las HEV; son uniones
 
-antígeno salen por el linfático eferente y vuelven a la circulación.
+débiles y reversibles, así que el linfocito no se para, sino que rueda. Mientras rueda, su
 
-El destino de un linfocito depende de la combinación de selectina, receptor de
+receptor CCR7 detecta las quimiocinas CCL19 y CCL21, pegadas a la superficie del
 
-quimiocina e integrina que expresa: es su código de homing. El linfocito T virgen lleva el
+endotelio. CCR7 es un receptor acoplado a proteína G que envía una señal dentro de la
 
-código para entrar en el ganglio: la L-selectina (CD62L) se une a PNAd de las HEV y
+célula; esa señal llega a las colas de las integrinas y hace que LFA-1 cambie de forma y
 
-produce el rodamiento; su receptor CCR7 detecta CCL19 y CCL21, que activan sus
+pase a alta afinidad (señalización "de dentro afuera"). Así LFA-1 se une con fuerza a
 
-integrinas y lo dirigen a la zona T; y LFA-1 se une a ICAM-1 y produce la adhesión firme y la
+ICAM-1 y el linfocito queda firmemente adherido. Después atraviesa la pared del vaso
 
-entrada. Esta es la respuesta completa a "cómo llega un linfocito virgen a un ganglio".
+(diapédesis).
 
-Las quimiocinas quedan pegadas a la superficie del endotelio, así que su concentración es
+Ya dentro, el linfocito T virgen sigue a CCL19 y CCL21 y se coloca en la paracorteza o zona
 
-alta justo donde el leucocito está rodando. Cuando una quimiocina se une a su receptor,
+T, donde se encuentra con las células dendríticas, que también expresan CCR7. Si no
 
-que es un receptor acoplado a proteína G, este activa una señal dentro de la célula. Esa
+reconoce su antígeno, vuelve a expresar S1PR1, detecta la S1P de la linfa y sale; si lo
 
-señal llega a las colas de las integrinas, que están por dentro de la membrana, y provoca
+reconoce, aumenta CD69, pierde S1PR1 y se queda mientras se activa.
 
-que la integrina cambie de forma, se abra y pase a alta afinidad; además, las integrinas
+Si un linfocito rueda pero no se adhiere firmemente, falla la señal de la quimiocina o la
 
-se agrupan, lo que aumenta todavía más la fuerza total de la unión (la avidez). Como la
-
-señal empieza dentro de la célula y acaba cambiando una molécula de fuera, se llama
-
-señalización "de dentro afuera" (inside-out). En resumen: la quimiocina activa y la
-
-integrina ejecuta el anclaje. El mismo mecanismo funciona cuando el TCR de un linfocito
-
-T reconoce su antígeno: también activa LFA-1 desde dentro y así estabiliza el contacto con
-
-la célula presentadora.
-
-Una vez dentro, cada población se coloca en una zona distinta gracias a los gradientes de
-
-quimiocinas, y esa colocación aumenta la probabilidad de que encuentre a su interlocutor.
-
-Los linfocitos T vírgenes expresan el receptor CCR7, que responde a las quimiocinas
-
-CCL19 y CCL21, y por eso se colocan en la paracorteza o zona T. Las células dendríticas
-
-
-
-31
-maduras expresan también CCR7, así que van a la misma zona, y ahí es donde se produce
-
-el encuentro entre la dendrítica que trae el antígeno y el linfocito T. Los linfocitos B, en
-
-cambio, expresan CXCR5, que responde a CXCL13, y se colocan en los folículos de la
-
-corteza.
-
-La salida del ganglio depende de una molécula, la S1P, cuya concentración es baja dentro
-
-del ganglio y alta en la linfa y la sangre, y del receptor que la detecta, el S1PR1. Al entrar,
-
-el linfocito tiene poco S1PR1, así que se queda un tiempo explorando. Si no reconoce su
-
-antígeno, vuelve a expresar S1PR1, detecta el gradiente de S1P y sale del ganglio. Pero si
-
-reconoce su antígeno, aumenta una molécula llamada CD69, que hace desaparecer el
-
-S1PR1 de su membrana; como ya no "ve" la S1P, se queda retenido en el ganglio mientras
-
-se activa y se multiplica. Al terminar la activación recupera el S1PR1 y sale como célula
-
-efectora.
+integrina.
 
 Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
 
 
 
 
-3.3 ¿Cuál es la función de los linfocitos T citotóxicos CD8? Describa el
+31
+3.3 ¿Cuál es la función de los linfocitos T citotóxicos CD8? Describa el
 
 mecanismo de acción de las moléculas efectoras liberadas por los CTL
 
 📝 Ha caído en: F21 (corta), DES, PT1, PT2 (4 veces). La profesora: hay que saber cómo
 funcionan la perforina y las granzimas y en qué se diferencian de Fas/FasL.
 
+En los apuntes: Tema 15, apartados 4.1 y 4.3 a 4.6.
+
+
+Respuesta resumida de tus apuntes (mismas frases, solo lo que puntúa).
+
+
+El linfocito T CD8 virgen se activa primero en el ganglio, sobre una célula dendrítica que le
+
+presenta el péptido en el MHC de clase I con coestimulación; se expande gracias a la IL-2 y
+
+se diferencia en CTL (linfocito T citotóxico). Después, en el tejido, reconoce a la célula
+
+diana que presenta el mismo péptido y la mata sin necesidad de coestimulación.
+
+El CTL mata a su diana de forma dirigida, para no dañar el tejido sano. El TCR reconoce el
+
+péptido en el MHC-I de la célula diana y se forma una sinapsis inmunológica. El CTL
+
+polariza su esqueleto y los gránulos citotóxicos se concentran en la zona de contacto y se
+
+liberan directamente sobre la célula diana. La célula diana muere por apoptosis, y el
+
+CTL se separa y puede atacar a otra.
+
+La perforina forma poros en la membrana de la célula diana y facilita la entrada de las
+
+granzimas. Las granzimas activan la apoptosis: la granzima B activa directamente las
 
 
 32
-En los apuntes: Tema 15, apartados 4.1 y 4.3 a 4.6.
+caspasas, o daña la mitocondria, que libera citocromo c, que también activa la cascada de
 
+caspasas.
 
-Respuesta sacada directamente de tus apuntes (mismas frases y mismo orden).
+El CTL también puede matar con FasL, que se une a Fas de la célula diana; Fas recluta a
 
+FADD, que atrae a la caspasa-8, que activa las caspasas efectoras. La diferencia es que
 
-El linfocito T CD8 virgen necesita ser activado antes de convertirse en CTL (linfocito T
+aquí la señal de muerte empieza en un receptor de la superficie (vía extrínseca) y no se
 
-citotóxico). El primer reconocimiento ocurre en el ganglio, sobre una célula dendrítica que
-
-le presenta el péptido en el MHC de clase I con coestimulación (priming); entonces el CD8
-
-se expande gracias a la IL-2 y se diferencia, adquiriendo la maquinaria para matar. El
-
-segundo reconocimiento ocurre ya en el tejido, sobre la célula diana que presenta el
-
-mismo péptido en su MHC-I, y ahí el CTL la mata sin necesidad de coestimulación.
-
-El CTL mata a su diana de forma dirigida, para no dañar el tejido sano. Primero, el TCR
-
-reconoce el péptido en el MHC-I de la célula diana, con ayuda del correceptor CD8, y se
-
-forma una sinapsis inmunológica. Como consecuencia, el CTL polariza su esqueleto: el
-
-centro organizador de los microtúbulos se desplaza hacia la zona de contacto, y los
-
-gránulos citotóxicos viajan por los microtúbulos y se concentran allí. Después se produce
-
-la degranulación: los gránulos liberan su contenido directamente sobre la célula diana.
-
-Por último, la célula diana muere por apoptosis, y el CTL se separa y puede atacar a otra
-
-célula: un mismo CTL puede matar a varias dianas sucesivamente.
-
-Los gránulos contienen dos tipos de moléculas con papeles distintos. La perforina forma
-
-poros en la membrana de la célula diana y así facilita la entrada de las granzimas a su
-
-citoplasma. Las granzimas son enzimas que, una vez dentro, activan la maquinaria de la
-
-apoptosis.
-
-La granzima B activa la apoptosis por dos rutas que acaban en el mismo punto. En la ruta
-
-directa, la granzima B activa directamente la caspasa-3, una caspasa efectora (las
-
-caspasas son las enzimas que desmontan la célula), que activa la enzima que fragmenta el
-
-ADN. En la ruta mitocondrial, la granzima B daña la mitocondria, que libera citocromo c,
-
-y el citocromo c activa también la cascada de caspasas. Las dos rutas convergen en la
-
-activación de las caspasas efectoras y en la apoptosis de la célula diana.
-
-
-
-
-33
-El CTL tiene un segundo mecanismo de muerte que no necesita gránulos. Expresa en su
-
-membrana FasL, que se une a Fas (CD95) de la célula diana. Al unirse, Fas recluta por
-
-dentro al adaptador FADD, que atrae a la caspasa-8 (una caspasa iniciadora); las caspasas-
-
-8 se activan entre sí y activan a las caspasas efectoras, que producen la apoptosis.
-
-La diferencia entre los dos mecanismos está en dónde empieza la señal de muerte. Con
-
-perforina y granzimas, el CTL introduce en la diana unas enzimas que activan la
-
-apoptosis desde dentro, a través de la caspasa-3 o de la mitocondria. Con Fas–FasL no se
-
-introduce nada: la señal de muerte empieza en un receptor de la superficie de la diana,
-
-a través de FADD y la caspasa-8 (es la vía extrínseca). Fas–FasL sirve también para eliminar
-
-linfocitos activados cuando ya no hacen falta.
+introduce nada. Además, los CTL fabrican IFN-γ, que activa a los macrófagos, y TNF.
 
 Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
 
@@ -1525,10 +1442,7 @@ oficiales.
 En los apuntes: Tema 15, apartado 4.7.
 
 
-
-
-34
-Respuesta sacada directamente de tus apuntes (mismas frases y mismo orden).
+Respuesta sacada directamente de tus apuntes (mismas frases y mismo orden).
 
 
 Cuando la infección se resuelve y el antígeno desaparece, la población efectora se contrae
@@ -1537,7 +1451,10 @@ y quedan células de memoria capaces de responder ante una nueva exposición. Pe
 
 antígeno persiste, como en algunas infecciones víricas crónicas o en los tumores, la
 
-estimulación repetida lleva al agotamiento funcional: el linfocito expresa receptores
+
+
+33
+estimulación repetida lleva al agotamiento funcional: el linfocito expresa receptores
 
 inhibidores como PD-1, y pierde progresivamente su capacidad de proliferar, de fabricar
 
@@ -1562,92 +1479,44 @@ se induce la IL-2, por qué aumenta CD25 y cómo favorece la expansión clonal.
 En los apuntes: Tema 15, apartados 1.3 y 2.1 a 2.3; Tema 13 para la IL-2.
 
 
-Respuesta sacada directamente de tus apuntes (mismas frases y mismo orden).
+Respuesta resumida de tus apuntes (mismas frases, solo lo que puntúa).
+
+
+El priming es la primera activación de un linfocito T virgen, en un órgano linfoide
+
+secundario, sobre una célula dendrítica. La señal 1 es el reconocimiento: el TCR se une
+
+al péptido–MHC y define la especificidad. La señal 2 es la coestimulación: CD28 se une a
+
+B7 (CD80/CD86) de la célula dendrítica, que solo lo expresa cuando ha detectado
 
 
 
 
-35
-El priming es la primera activación productiva de un linfocito T virgen, y ocurre en un
+34
+microbios. La señal 3 son las citocinas, que deciden en qué tipo de efector se convierte el
 
-órgano linfoide secundario cuando encuentra a una célula dendrítica que le presenta su
+linfocito.
 
-antígeno. En el contacto se forma la sinapsis inmunológica, que reúne tres cosas: el
+Con la señal 1 sola, el linfocito puede entrar en anergia: sigue vivo, pero queda incapaz de
 
-reconocimiento (el TCR se une al péptido–MHC, que es la señal 1 y define la
+responder a ese antígeno (mecanismo de tolerancia periférica). Solo con las señales 1 y 2
 
-especificidad), la adhesión (LFA-1–ICAM-1 y CD2–CD58, que sostienen el contacto) y la
+la activación es productiva.
 
-coestimulación (CD28 se une a B7, es decir, CD80/CD86 de la célula dendrítica, que es la
+Con las dos señales, el TCR activa NFAT, AP-1 y NF-κB, que se unen juntos al gen de la IL-
 
-señal 2). Además, la célula dendrítica aporta citocinas, que más adelante decidirán en qué
+2, y CD28 hace que su ARN mensajero dure más. A la vez, el linfocito aumenta CD25 y
 
-tipo de efector se convierte el linfocito (señal 3).
+completa el receptor de alta afinidad de la IL-2, unas cien veces más afín, así que
 
-Por eso hay tres situaciones. Con la señal 2 sola, no hay TCR que reconozca nada y no
+responde a su propia IL-2 (autocrina) y se multiplica y sobrevive: es la expansión clonal.
 
-pasa nada. Con la señal 1 sola, el linfocito reconoce un péptido sin "autorización" y puede
+La señal 3 decide el destino del T CD4: IL-12 lo convierte en Th1 (T-bet), IL-4 en Th2 (GATA-
 
-entrar en anergia: sigue vivo, pero queda incapaz de responder a ese antígeno; esto es un
+3), IL-6 y TGF-β en Th17 (RORγt), IL-6 e IL-21 en Tfh (Bcl-6) y TGF-β con IL-2 en Treg
 
-mecanismo de tolerancia periférica que evita respuestas contra lo propio, ya que lo
-
-propio se presenta normalmente sin B7. Solo con las señales 1 y 2 la activación es
-
-productiva y continúa hacia la IL-2 y la expansión. Los linfocitos T vírgenes dependen
-
-mucho de CD28–B7, mientras que los efectores y de memoria dependen menos: un
-
-linfocito T citotóxico ya diferenciado puede matar a su célula diana sin coestimulación.
-
-Cuando el TCR reconoce su antígeno, pone en marcha vías de señalización dentro del
-
-linfocito que acaban activando tres factores de transcripción: NFAT, AP-1 y NF-κB.
-
-Ninguno basta por sí solo: los tres tienen que entrar en el núcleo y unirse a la vez al
-
-promotor del gen de la IL-2 para que se transcriba. La señal de CD28 refuerza esta
-
-convergencia y, además, hace que el ARN mensajero de la IL-2 dure más, así que se
-
-fabrica más IL-2 durante más tiempo; también favorece el metabolismo y la supervivencia
-
-de la célula. Por eso se dice que la señal 2 amplifica la señal 1.
-
-Esto es lo que ocurre cuando el linfocito se activa: el mismo linfocito que reconoce el
-
-antígeno empieza a fabricar IL-2 y a la vez aumenta la expresión de CD25, de modo que
-
-completa su receptor de alta afinidad. Como consecuencia, se vuelve muy sensible a la IL-2
-
-que él mismo produce (acción autocrina) y a la de los vecinos (paracrina). La señal de la
-
-
-
-36
-IL-2 se transmite por la vía JAK–STAT y produce supervivencia, proliferación y
-
-diferenciación: es la expansión clonal, en la que el clon que ha reconocido el antígeno
-
-hace muchas copias de sí mismo. Como el sistema solo se monta en el linfocito que ha
-
-reconocido su antígeno, amplifica específicamente el clon activado.
-
-Una vez activados y expandidos, los linfocitos CD4 se especializan sobre todo en coordinar
-
-y activar a otras células, mientras que los CD8 adquieren maquinaria para matar
-
-directamente. En el caso de los CD4, el tipo de efector depende sobre todo de las citocinas
-
-presentes durante la activación (señal 3), que fabrican la célula dendrítica y otras células
-
-según el tipo de microbio. Cada combinación de citocinas activa un factor de
-
-transcripción maestro que enciende el programa de esa población. Para cada población
-
-hay que saber cuatro cosas: qué la induce, su factor de transcripción, qué citocinas
-
-fabrica y para qué sirve.
+(FoxP3).
 
 Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
 
@@ -1658,9 +1527,7 @@ Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
 
 funciones
 
-
-
-37
+35
 📝 Ha caído en: E19 (corta), PT1, PT2 (3 veces).
 En los apuntes: Tema 15, apartado 3.3.
 
@@ -1695,78 +1562,46 @@ Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
 
 📝 Ha caído en: PT1, PT2 (2 veces).
 
-38
+36
 En los apuntes: Tema 15, apartados 4.3 a 4.5.
 
 
-Respuesta sacada directamente de tus apuntes (mismas frases y mismo orden).
+Respuesta resumida de tus apuntes (mismas frases, solo lo que puntúa).
 
 
-El CTL mata a su diana de forma dirigida, para no dañar el tejido sano. Primero, el TCR
+Los linfocitos citotóxicos inducen la apoptosis de su célula diana por dos vías. En la vía de
 
-reconoce el péptido en el MHC-I de la célula diana, con ayuda del correceptor CD8, y se
+perforina y granzimas, el CTL forma una sinapsis con la célula diana y libera sus
 
-forma una sinapsis inmunológica. Como consecuencia, el CTL polariza su esqueleto: el
+gránulos citotóxicos dirigidos hacia ella. La perforina forma poros en la membrana y
 
-centro organizador de los microtúbulos se desplaza hacia la zona de contacto, y los
+facilita la entrada de las granzimas, y las granzimas activan la apoptosis: la granzima B
 
-gránulos citotóxicos viajan por los microtúbulos y se concentran allí. Después se produce
+activa directamente las caspasas (la caspasa-3, que fragmenta el ADN), o daña la
 
-la degranulación: los gránulos liberan su contenido directamente sobre la célula diana.
+mitocondria, que libera citocromo c, que también activa la cascada de caspasas.
 
-Por último, la célula diana muere por apoptosis, y el CTL se separa y puede atacar a otra
+En la vía Fas–FasL, el FasL del linfocito se une a Fas de la célula diana; Fas recluta al
 
-célula: un mismo CTL puede matar a varias dianas sucesivamente.
+adaptador FADD, que atrae a la caspasa-8, y esta activa las caspasas efectoras, que
 
-Los gránulos contienen dos tipos de moléculas con papeles distintos. La perforina forma
+producen la apoptosis.
 
-poros en la membrana de la célula diana y así facilita la entrada de las granzimas a su
+La diferencia está en dónde empieza la señal de muerte: con perforina y granzimas, el
 
-citoplasma. Las granzimas son enzimas que, una vez dentro, activan la maquinaria de la
+CTL introduce enzimas que activan la apoptosis desde dentro; con Fas–FasL no se
 
-apoptosis.
+introduce nada, la señal empieza en un receptor de la superficie (vía extrínseca). Fas–
 
-La granzima B activa la apoptosis por dos rutas que acaban en el mismo punto. En la ruta
-
-directa, la granzima B activa directamente la caspasa-3, una caspasa efectora (las
-
-caspasas son las enzimas que desmontan la célula), que activa la enzima que fragmenta el
-
-ADN. En la ruta mitocondrial, la granzima B daña la mitocondria, que libera citocromo c,
-
-y el citocromo c activa también la cascada de caspasas. Las dos rutas convergen en la
-
-activación de las caspasas efectoras y en la apoptosis de la célula diana.
-
-El CTL tiene un segundo mecanismo de muerte que no necesita gránulos. Expresa en su
-
-membrana FasL, que se une a Fas (CD95) de la célula diana. Al unirse, Fas recluta por
-
-dentro al adaptador FADD, que atrae a la caspasa-8 (una caspasa iniciadora); las caspasas-
-
-8 se activan entre sí y activan a las caspasas efectoras, que producen la apoptosis.
-
-La diferencia entre los dos mecanismos está en dónde empieza la señal de muerte. Con
-
-perforina y granzimas, el CTL introduce en la diana unas enzimas que activan la
-
-
-
-39
-apoptosis desde dentro, a través de la caspasa-3 o de la mitocondria. Con Fas–FasL no se
-
-introduce nada: la señal de muerte empieza en un receptor de la superficie de la diana,
-
-a través de FADD y la caspasa-8 (es la vía extrínseca). Fas–FasL sirve también para eliminar
-
-linfocitos activados cuando ya no hacen falta.
+FasL sirve también para eliminar linfocitos activados cuando ya no hacen falta.
 
 Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
 
 
 
 
-3.8 ¿Por qué un linfocito T virgen y uno efector tienen patrones de
+37
+3.8 ¿Por qué un linfocito T virgen y uno efector tienen patrones de
 
 migración diferentes?
 
@@ -1785,11 +1620,7 @@ código para entrar en el ganglio: la L-selectina (CD62L) se une a PNAd de las H
 
 produce el rodamiento; su receptor CCR7 detecta CCL19 y CCL21, que activan sus
 
-
-
-
-40
-integrinas y lo dirigen a la zona T; y LFA-1 se une a ICAM-1 y produce la adhesión firme y la
+integrinas y lo dirigen a la zona T; y LFA-1 se une a ICAM-1 y produce la adhesión firme y la
 
 entrada. Esta es la respuesta completa a "cómo llega un linfocito virgen a un ganglio".
 
@@ -1823,27 +1654,27 @@ Relaciona cada elemento de la columna A con uno de la columna B. Las soluciones 
 
 3.9 Moléculas de adhesión y sus ligandos
 
- Columna A                                                Columna B
+38
+Columna A                            Columna B
 
- 1. L-selectina (CD62L)                                   a) VCAM-1 del endotelio inflamado
+1. L-selectina (CD62L)               a) VCAM-1 del endotelio inflamado
 
- 2. LFA-1                                                 b) CCL19 y CCL21
+2. LFA-1                             b) CCL19 y CCL21
 
- 3. VLA-4                                                 c) ICAM-1
+3. VLA-4                             c) ICAM-1
 
- 4. α4β7                                                  d) PNAd de las HEV
+4. α4β7                              d) PNAd de las HEV
 
- 5. CCR7                                                  e) CD58 (LFA-3)
+5. CCR7                              e) CD58 (LFA-3)
 
- 6. CXCR5                                                 f) MAdCAM-1 del endotelio intestinal
+6. CXCR5                             f) MAdCAM-1 del endotelio intestinal
 
- 7. CD2                                                   g) CXCL13
-
-
+7. CD2                               g) CXCL13
 
 
-41
-3.10 Poblaciones CD4 y su factor de transcripción
+
+
+3.10 Poblaciones CD4 y su factor de transcripción
 
 Columna A                            Columna B
 
@@ -1872,60 +1703,59 @@ Columna A                            Columna B
 
 4. Tfh                               d) IL-6 con TGF-β (IL-23 lo mantiene)
 
-5. Treg periférico                   e) IL-6 e IL-21, con ICOS
+
+39
+5. Treg periférico                  e) IL-6 e IL-21, con ICOS
 
 
 
 
 3.12 Poblaciones CD4 y su función
 
-Columna A                            Columna B
+Columna A                           Columna B
 
-1. Th1                               a) Ayuda a los linfocitos B en el centro germinal
+1. Th1                              a) Ayuda a los linfocitos B en el centro germinal
 
-                                     (IL-21, CD40L)
+                                    (IL-21, CD40L)
 
-2. Th2                               b) Frena la respuesta (CTLA-4, IL-10, TGF-β,
+2. Th2                              b) Frena la respuesta (CTLA-4, IL-10, TGF-β,
 
+                                    consumo de IL-2)
 
+3. Th17                             c) Activa al macrófago frente a microbios
 
+                                    intracelulares (IFN-γ)
 
-42
-                                     consumo de IL-2)
+4. Tfh                              d) Defensa frente a helmintos y alergia (IL-4, IL-
 
-3. Th17                              c) Activa al macrófago frente a microbios
+                                    5, IL-13)
 
-                                     intracelulares (IFN-γ)
+5. Treg                             e) Recluta neutrófilos frente a bacterias y
 
-4. Tfh                               d) Defensa frente a helmintos y alergia (IL-4, IL-
-
-                                     5, IL-13)
-
-5. Treg                              e) Recluta neutrófilos frente a bacterias y
-
-                                     hongos extracelulares (IL-17, IL-22)
+                                    hongos extracelulares (IL-17, IL-22)
 
 
 
 
 3.13 Pasos de la extravasación y moléculas
 
-Columna A                            Columna B
+Columna A                           Columna B
 
-1. Rodamiento                        a) Integrinas en alta afinidad (LFA-1–ICAM-1)
+1. Rodamiento                       a) Integrinas en alta afinidad (LFA-1–ICAM-1)
 
-2. Activación                        b) Selectinas y sus ligandos glucídicos
+2. Activación                       b) Selectinas y sus ligandos glucídicos
 
-3. Adhesión firme                    c) Paso entre las células endoteliales
+3. Adhesión firme                   c) Paso entre las células endoteliales
 
-4. Diapédesis                        d) Quimiocina unida a su receptor acoplado a
+4. Diapédesis                       d) Quimiocina unida a su receptor acoplado a
 
-                                     proteína G
-
-
+                                    proteína G
 
 
-3.14 Moléculas de la activación T y su papel
+
+
+40
+3.14 Moléculas de la activación T y su papel
 
 Columna A                            Columna B
 
@@ -1941,44 +1771,44 @@ Columna A                            Columna B
 
 5. CD69                              e) Receptor inhibidor de la fase efectora; marca
 
+                                     el agotamiento
 
+6. CD40L                             f) Cadena α del receptor de alta afinidad de la
 
-43
-                                                            el agotamiento
-
- 6. CD40L                                                   f) Cadena α del receptor de alta afinidad de la
-
-                                                            IL-2
+                                     IL-2
 
 
 
 
 3.15 Linfocitos T no convencionales y de memoria
 
- Columna A                                                  Columna B
+Columna A                            Columna B
 
- 1. T γδ                                                    a) Reconoce lípidos presentados por CD1d
+1. T γδ                              a) Reconoce lípidos presentados por CD1d
 
- 2. iNKT                                                    b) Reconoce metabolitos microbianos
+2. iNKT                              b) Reconoce metabolitos microbianos
 
-                                                            presentados por MR1
+                                     presentados por MR1
 
- 3. MAIT                                                    c) Expresa CD69 y se queda fijo en un tejido
+3. MAIT                              c) Expresa CD69 y se queda fijo en un tejido
 
- 4. T de memoria central (TCM)                              d) Reconoce señales de estrés sin depender del
+4. T de memoria central (TCM)        d) Reconoce señales de estrés sin depender del
 
-                                                            MHC clásico
+                                     MHC clásico
 
- 5. T residente en tejido (TRM)                             e) Conserva CCR7 y CD62L y recircula por los
+5. T residente en tejido (TRM)       e) Conserva CCR7 y CD62L y recircula por los
 
-                                                            ganglios
+                                     ganglios
 
 
 
 
 3.C Tipo test
 
-Preguntas de práctica (los exámenes oficiales no traen el test). Respuesta y explicación debajo de cada una.
+
+
+41
+Preguntas de práctica (los exámenes oficiales no traen el test). Respuesta y explicación debajo de cada una.
 
 
 1. Un leucocito rueda sobre el endotelio pero no consigue adherirse firmemente.
@@ -1989,13 +1819,9 @@ integrinas por la quimiocina. c) La diapédesis. d) El reconocimiento del antíg
 
      ● Respuesta: b. Si rueda, las selectinas funcionan; lo que falla es la señal de la
 
-           quimiocina o la integrina que debía pasar a alta afinidad (como en la LAD I).
+         quimiocina o la integrina que debía pasar a alta afinidad (como en la LAD I).
 
-
-
-
-44
-2. Si un linfocito T virgen careciese de CCR7: a) Entraría mejor en los ganglios. b) No
+2. Si un linfocito T virgen careciese de CCR7: a) Entraría mejor en los ganglios. b) No
 
 podría entrar en los ganglios ni colocarse en la zona T. c) No podría salir de la sangre hacia
 
@@ -2003,7 +1829,7 @@ la piel. d) No podría fabricar IL-2. e) No tendría TCR.
 
      ● Respuesta: b. CCR7 responde a CCL19/CCL21, que activan su integrina en las HEV y
 
-        lo dirigen a la zona T.
+         lo dirigen a la zona T.
 
 3. ¿Cómo aumentan las quimiocinas la adhesión de las integrinas? a) Uniéndose
 
@@ -2031,7 +1857,11 @@ convierte en memoria.
 
      ● Respuesta: c. Señal 1 sin señal 2: anergia, un mecanismo de tolerancia periférica.
 
-6. ¿Por qué un linfocito con mucho CD25 responde a concentraciones más bajas de IL-
+
+
+
+42
+6. ¿Por qué un linfocito con mucho CD25 responde a concentraciones más bajas de IL-
 
 2? a) Porque fabrica más IL-2. b) Porque CD25 completa el receptor de alta afinidad αβγc. c)
 
@@ -2043,11 +1873,7 @@ CTLA-4.
 
         veces más afín.
 
-
-
-
-45
-7. ¿Qué factores de transcripción se unen juntos al promotor del gen de la IL-2? a) T-
+7. ¿Qué factores de transcripción se unen juntos al promotor del gen de la IL-2? a) T-
 
 bet, GATA-3 y RORγt. b) NFAT, AP-1 y NF-κB. c) T-bet y GATA-3. d) FoxP3 y Bcl-6. e) Notch y
 
@@ -2087,7 +1913,9 @@ CXCR5.
 
 reduce CCR7. c) Pierde LFA-1. d) Aumenta la L-selectina. e) Expresa FoxP3.
 
-     ● Respuesta: b. Bcl-6 aumenta CXCR5, que sigue a CXCL13 hacia el folículo.
+
+43
+     ● Respuesta: b. Bcl-6 aumenta CXCR5, que sigue a CXCL13 hacia el folículo.
 
 12. ¿Qué diferencia la muerte por Fas–FasL de la causada por perforina y granzimas?
 
@@ -2097,11 +1925,7 @@ superficie de la diana, sin introducir enzimas. c) Fas–FasL necesita perforina
 
 activa la caspasa-8. e) No hay diferencia.
 
-
-
-
-46
-     ● Respuesta: b. Fas recluta FADD y caspasa-8 (vía extrínseca); la granzima entra
+     ● Respuesta: b. Fas recluta FADD y caspasa-8 (vía extrínseca); la granzima entra
 
          gracias a la perforina y activa la caspasa-3 directamente o por la mitocondria.
 
@@ -2142,7 +1966,7 @@ T vírgenes y de memoria? a) IL-4. b) IL-7. c) IL-17. d) IL-10. e) IL-5.
 
 
 
-47
+44
 SOLUCIONES DE LOS EJERCICIOS DE EMPAREJAMIENTO
 
 1.6 Vías del complemento y lo que las inicia: 1-b · 2-c · 3-a.
@@ -2184,5 +2008,5 @@ T vírgenes y de memoria? a) IL-4. b) IL-7. c) IL-17. d) IL-10. e) IL-5.
 
 
 
-48
+45
 
