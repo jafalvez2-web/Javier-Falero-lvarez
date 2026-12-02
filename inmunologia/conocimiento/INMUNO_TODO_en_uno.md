@@ -303,6 +303,12 @@ otra cosa. Al final ofrece guardar la explicación completa como archivo
   32. **Preguntas EXCLUSIVAS de los temas que entran** (pedido 2026-12-02): en hojas y tests no meter
      preguntas ni respuestas que dependan de contenido de otros temas (p. ej. genes del complemento en el
      MHC → T9-10; vías de activación del macrófago → T4). Si algo es de otro tema, se quita o se cambia.
+  33. **Las respuestas de las preguntas, SACADAS DE SUS APUNTES** (feedback fuerte 2026-12-02: "no tienen
+     nada que ver… es como estudiarme otra cosa nueva"). Las respuestas de desarrollo se construyen con los
+     párrafos de los apuntes vigentes (mismas frases, mismo orden, mismos nombres), y el tipo test y los
+     emparejamientos solo usan lo que está en los apuntes. Si se cambian los apuntes, hay que regenerar
+     también las respuestas. Las preguntas de los Temas 11-15 están todas en un solo documento,
+     `INMUNO Preguntas Temas 11-15.pdf` (fuente `Preguntas_T11-15.txt`), ordenado por tema.
   12. **No narrar las diapositivas ni las figuras.** Nada de "la diapositiva 47 muestra…", "la
      diapositiva 48 es una tabla que…", "en esta figura se ve…", "las tres gráficas de abajo…",
      "arriba a la derecha…". Se explica **el contenido directamente**, como si fuera la clase: el
