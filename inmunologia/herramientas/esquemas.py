@@ -374,9 +374,65 @@ def il2r():
     guardar(fig, "T13_il2r")
 
 
+# ---------------------------------------------------------------- Temas 14 y 15
+def homing_virgen():
+    fig, ax = lienzo(150, 62)
+    ax.text(2, 47, "SANGRE", fontsize=8, color="#c23b3b", weight="bold")
+    ax.text(2, 6, "GANGLIO (zona T)", fontsize=8, color="#4b5466", weight="bold")
+    membrana(ax, 2, 148, 26, grosor=6)
+    ax.text(147, 29, "HEV (endotelio alto)", fontsize=7, ha="right", color="#7a6630")
+    pasos = [(16, 42, "1. RODAMIENTO\nL-selectina (CD62L)\n– PNAd"), (52, 40, "2. ACTIVACIÓN\nCCL19/CCL21 → CCR7\n(integrina se abre)"),
+             (88, 35.5, "3. ADHESIÓN FIRME\nLFA-1 – ICAM-1"), (118, 26, "4. DIAPÉDESIS")]
+    for x, y, t in pasos:
+        ax.add_patch(Circle((x, y), 4.2, fc="#cfe0f6", ec=BORDE))
+        ax.text(x, 55, t, ha="center", fontsize=7.5, weight="bold", va="center")
+    for a, b in ((21, 47), (57, 83), (93, 113)):
+        flecha(ax, (a, 41), (b, 39))
+    ax.add_patch(Circle((136, 10), 4.2, fc="#cfe0f6", ec=BORDE))
+    flecha(ax, (121, 21), (131, 13))
+    ax.text(110, 9, "5. sigue CCL19/21 → zona T", fontsize=7.5, ha="right")
+    ax.text(75, 1, "Si falta la señal de la quimiocina o falla la integrina: rueda pero NO se adhiere (como en LAD I)", ha="center", fontsize=7, style="italic", color="#4b5466")
+    guardar(fig, "T14_homing_virgen")
+
+
+def ctl():
+    fig, ax = lienzo(140, 74)
+    ax.add_patch(FancyBboxPatch((4, 30), 34, 36, boxstyle="round,pad=0.3", fc=AZUL, ec=BORDE))
+    ax.text(21, 62, "CTL (CD8)", ha="center", fontsize=9, weight="bold")
+    for k in range(3):
+        ax.add_patch(Circle((30, 40 + k * 6), 2.2, fc=ROJO, ec=BORDE))
+    ax.text(21, 34, "gránulos polarizados\nhacia la sinapsis", ha="center", fontsize=7)
+    ax.add_patch(FancyBboxPatch((50, 30), 34, 36, boxstyle="round,pad=0.3", fc=NARANJA, ec=BORDE))
+    ax.text(67, 62, "Célula diana", ha="center", fontsize=9, weight="bold")
+    ax.text(44, 58, "TCR – péptido–MHC-I", fontsize=7, ha="center")
+    flecha(ax, (39, 55), (49, 55))
+    flecha(ax, (33, 46), (52, 46), "perforina\n+ granzimas", fs=7)
+    flecha(ax, (39, 36), (49, 36), "FasL → Fas", fs=7)
+    caja(ax, 112, 58, "Granzima B → caspasa-3\n(ruta directa)", VERDE, w=40, fs=8)
+    caja(ax, 112, 44, "Granzima B → BID → mitocondria\n→ citocromo c → caspasa-9 → caspasa-3", VERDE, w=46, fs=7.5)
+    caja(ax, 112, 30, "Fas → FADD → caspasa-8 → caspasas\n(vía extrínseca: desde la superficie)", AMARILLO, w=46, fs=7.5)
+    flecha(ax, (85, 50), (90, 56)); flecha(ax, (85, 46), (89, 45)); flecha(ax, (85, 36), (89, 31))
+    caja(ax, 70, 10, "APOPTOSIS de la diana  ·  el CTL se separa y mata a otra (serial killing)", ROJO, fs=8)
+    flecha(ax, (112, 23), (90, 13))
+    guardar(fig, "T15_ctl")
+
+
+def agotamiento():
+    fig, ax = lienzo(120, 64)
+    caja(ax, 60, 58, "CD8 efectores (CTL)", AZUL, bold=True)
+    caja(ax, 26, 40, "Antígeno ELIMINADO\n(infección aguda)", VERDE)
+    caja(ax, 94, 40, "Antígeno PERSISTENTE\n(infección crónica, tumor)", ROJO)
+    flecha(ax, (50, 54), (32, 45)); flecha(ax, (70, 54), (88, 45))
+    caja(ax, 26, 18, "Contracción +\nlinfocitos de MEMORIA", VERDE)
+    caja(ax, 94, 18, "AGOTAMIENTO: PD-1 (TIM-3, LAG-3)\n↓ proliferación ↓ IFN-γ ↓ citotoxicidad", ROJO, fs=8)
+    flecha(ax, (26, 35), (26, 23)); flecha(ax, (94, 35), (94, 24), "estimulación repetida", lado="dcha", fs=7)
+    ax.text(94, 6, "→ no eliminan la infección (cronicidad)", ha="center", fontsize=7.5, style="italic")
+    guardar(fig, "T15_agotamiento")
+
+
 if __name__ == "__main__":
     OUT.mkdir(parents=True, exist_ok=True)
     for f in (mac, via_alternativa, via_clasica, via_lectinas, reguladores, citocinas_macrofago, th1, th2, fas,
-              tres_senales, cd40l, jak_stat, nlrp3, extravasacion, il2r):
+              tres_senales, cd40l, jak_stat, nlrp3, extravasacion, il2r, homing_virgen, ctl, agotamiento):
         f()
     print("ok")
