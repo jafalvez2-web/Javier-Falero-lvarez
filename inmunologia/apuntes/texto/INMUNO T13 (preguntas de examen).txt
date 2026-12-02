@@ -24,9 +24,7 @@ Las respuestas están redactadas como se escribirían en el examen. En negrita, 
 
 macrófagos?
 
-📝 Ha caído en: PT2 (desarrollo corta). La versión larga, que añade las funciones y las vías
-de activación del macrófago (PT1, PT2), necesita también el Tema 4.
-
+📝 Ha caído en: PT2 (desarrollo corta).
 En los apuntes: 1.4, 6.5, 8.3, 4.7, 4.8, 9.3 y 10.1.
 
 
@@ -49,6 +47,7 @@ exceso puede causar un shock séptico. La IL-1, y en particular la IL-1β, tambi
 endotelio y actúa sobre el hipotálamo produciendo fiebre; se sintetiza como un precursor
 
 que necesita el inflamasoma y la caspasa-1 para madurar. La IL-6 actúa sobre todo sobre
+
 
 
 

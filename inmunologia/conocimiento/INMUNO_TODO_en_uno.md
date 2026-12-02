@@ -300,6 +300,9 @@ otra cosa. Al final ofrece guardar la explicación completa como archivo
      fármacos; se sustituyen por lo que hacen ("un adaptador", "proteínas que bloquean al virus"). En las
      respuestas de examen se pueden mantener los factores de transcripción clásicos (T-bet, GATA-3).
      Quitar también las figuras llenas de nombres. Esta regla amplía la 21.
+  32. **Preguntas EXCLUSIVAS de los temas que entran** (pedido 2026-12-02): en hojas y tests no meter
+     preguntas ni respuestas que dependan de contenido de otros temas (p. ej. genes del complemento en el
+     MHC → T9-10; vías de activación del macrófago → T4). Si algo es de otro tema, se quita o se cambia.
   12. **No narrar las diapositivas ni las figuras.** Nada de "la diapositiva 47 muestra…", "la
      diapositiva 48 es una tabla que…", "en esta figura se ve…", "las tres gráficas de abajo…",
      "arriba a la derecha…". Se explica **el contenido directamente**, como si fuera la clase: el

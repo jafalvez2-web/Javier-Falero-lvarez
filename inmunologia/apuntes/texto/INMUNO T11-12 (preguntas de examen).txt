@@ -463,13 +463,15 @@ hereditario. d) Hemoglobinuria paroxística nocturna. e) Ausencia de linfocitos 
 
         es por falta de C1-INH.
 
-14. Los genes de C4, C2 y factor B se encuentran en: a) El cromosoma X. b) La región de
+14. Un paciente tiene infecciones de repetición solo por Neisseria. ¿Qué
 
-clase III del MHC. c) La región de clase I del MHC. d) El locus de las inmunoglobulinas. e) El
+componentes es más probable que le falten? a) C1, C2 o C4. b) MBL. c) C5 a C9 (los del
 
-cromosoma Y.
+CAM). d) C1-INH. e) Factor H.
 
-     ● Respuesta: b. Por eso las convertasas C4b2a y C3bBb se parecen.
+     ● Respuesta: c. Sin CAM no hay lisis, que es clave frente a Neisseria; los déficits de C1,
+
+        C2 o C4 dan enfermedad por inmunocomplejos.
 
 15. El eculizumab, usado en la hemoglobinuria paroxística nocturna, es un
 

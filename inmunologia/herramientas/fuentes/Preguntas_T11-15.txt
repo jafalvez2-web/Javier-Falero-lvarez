@@ -107,7 +107,7 @@ N: Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
 IMG: inmunologia/herramientas/fuentes/esquemas/T13_th2.png | | 13
 
 H2: 2.7 ¿Cuáles son las principales citoquinas secretadas por los macrófagos?
-X: Ha caído en: PT2 (desarrollo corta). La versión larga, que añade las funciones y las vías de activación del macrófago (PT1, PT2), necesita también el Tema 4.
+X: Ha caído en: PT2 (desarrollo corta).
 N: En los apuntes: 1.4, 6.5, 8.3, 4.7, 4.8, 9.3 y 10.1.
 P: Cuando el macrófago reconoce un microorganismo a través de sus receptores de reconocimiento de patrones (PRR), secreta un conjunto de citocinas que inician la inflamación y conectan la inmunidad innata con la adaptativa. Las más importantes son el TNF-α, la IL-1, la IL-6, la IL-12 y la quimiocina CXCL8.
 P: El **TNF-α** es la principal citocina proinflamatoria: activa el **endotelio**, que expresa moléculas de adhesión y quimiocinas, y activa a los leucocitos. A concentraciones moderadas produce efectos sistémicos como la fiebre y la respuesta de fase aguda, y en exceso puede causar un **shock séptico**. La **IL-1**, y en particular la IL-1β, también activa el endotelio y actúa sobre el hipotálamo produciendo **fiebre**; se sintetiza como un precursor que necesita el **inflamasoma** y la caspasa-1 para madurar. La **IL-6** actúa sobre todo sobre el **hígado**, donde induce la síntesis de **proteínas de fase aguda** como la proteína C reactiva, y además activa linfocitos y favorece la producción de anticuerpos.
@@ -314,8 +314,8 @@ P: **12. La anafilatoxina más potente es:** a) C3a. b) C4a. c) C5a. d) C2b. e) 
 B: **Respuesta: c.** C3a es intermedia y C4a débil.
 P: **13. Una deficiencia de C1, C2 o C4 se asocia sobre todo a:** a) Infecciones solo por Neisseria. b) Enfermedad por inmunocomplejos (como el lupus). c) Angioedema hereditario. d) Hemoglobinuria paroxística nocturna. e) Ausencia de linfocitos T.
 B: **Respuesta: b.** Los déficits de C5–C9 dan infecciones por Neisseria; el angioedema es por falta de C1-INH.
-P: **14. Los genes de C4, C2 y factor B se encuentran en:** a) El cromosoma X. b) La región de clase III del MHC. c) La región de clase I del MHC. d) El locus de las inmunoglobulinas. e) El cromosoma Y.
-B: **Respuesta: b.** Por eso las convertasas C4b2a y C3bBb se parecen.
+P: **14. Un paciente tiene infecciones de repetición solo por Neisseria. ¿Qué componentes es más probable que le falten?** a) C1, C2 o C4. b) MBL. c) C5 a C9 (los del CAM). d) C1-INH. e) Factor H.
+B: **Respuesta: c.** Sin CAM no hay lisis, que es clave frente a Neisseria; los déficits de C1, C2 o C4 dan enfermedad por inmunocomplejos.
 P: **15. El eculizumab, usado en la hemoglobinuria paroxística nocturna, es un anticuerpo:** a) Anti-C3. b) Anti-C5. c) Anti-C1q. d) Anti-factor B. e) Anti-C5aR.
 B: **Respuesta: b.** Impide el corte de C5 y la formación del CAM.
 H2: 4.2 Tema 13 · Citocinas

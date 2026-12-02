@@ -6,7 +6,7 @@ H1: 1. PREGUNTAS QUE HAN CAÍDO
 N: Se incluyen las preguntas que se responden con este tema, aunque necesiten algún detalle de otro (se indica en cada una). Se ha dejado fuera "Vías de la apoptosis" (perforina/granzimas y Fas/FasL), porque la mitad de la respuesta es del tema de NK y CTL.
 N: Las respuestas están redactadas como se escribirían en el examen. En negrita, los términos que el corrector busca.
 H2: 1.1 ¿Cuáles son las principales citoquinas secretadas por los macrófagos?
-X: Ha caído en: PT2 (desarrollo corta). La versión larga, que añade las funciones y las vías de activación del macrófago (PT1, PT2), necesita también el Tema 4.
+X: Ha caído en: PT2 (desarrollo corta).
 N: En los apuntes: 1.4, 6.5, 8.3, 4.7, 4.8, 9.3 y 10.1.
 P: Cuando el macrófago reconoce un microorganismo a través de sus receptores de reconocimiento de patrones (PRR), secreta un conjunto de citocinas que inician la inflamación y conectan la inmunidad innata con la adaptativa. Las más importantes son el TNF-α, la IL-1, la IL-6, la IL-12 y la quimiocina CXCL8.
 P: El **TNF-α** es la principal citocina proinflamatoria: activa el **endotelio**, que expresa moléculas de adhesión y quimiocinas, y activa a los leucocitos. A concentraciones moderadas produce efectos sistémicos como la fiebre y la respuesta de fase aguda, y en exceso puede causar un **shock séptico**. La **IL-1**, y en particular la IL-1β, también activa el endotelio y actúa sobre el hipotálamo produciendo **fiebre**; se sintetiza como un precursor que necesita el **inflamasoma** y la caspasa-1 para madurar. La **IL-6** actúa sobre todo sobre el **hígado**, donde induce la síntesis de **proteínas de fase aguda** como la proteína C reactiva, y además activa linfocitos y favorece la producción de anticuerpos.
