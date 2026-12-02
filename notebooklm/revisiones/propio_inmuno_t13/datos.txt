@@ -1,0 +1,6 @@
+Fuente: /tmp/claude-0/-home-user-Javier-Falero-lvarez/f7c098ff-4898-554b-a11e-868a93704a46/scratchpad/t13/inmuno_t13_citocinas.mp4
+Duración: 32 min 26 s
+Hojas de fotogramas: 22 (en /tmp/claude-0/-home-user-Javier-Falero-lvarez/f7c098ff-4898-554b-a11e-868a93704a46/scratchpad/t13/rev/propio_inmuno_t13, no se suben a git)
+Palabras narradas: 5148
+Ritmo: 159 palabras/min
+Modelo: faster-whisper small (puede confundir siglas: revisar IL-, STAT, CXCL…)

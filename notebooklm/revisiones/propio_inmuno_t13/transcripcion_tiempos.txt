@@ -1,0 +1,507 @@
+[00:00] Vamos con el tema 13 entero, las citocinas, las quimiocinas y sus receptores. Es decir, como producen, reciben, integran y apagan señales las células inmunitarias para coordinarse.
+[00:12] Empezamos por la idea de fondo, las células del sistema inmunitario son un equipo que necesita hablarse.
+[00:19] La respuesta sigue una secuencia. Primero, detectar, los receptores de reconocimiento de patrones, los PRR como los TLR,
+[00:27] reconocen los PAMP, que son moléculas típicas de los microbios, y los DAMP, que sueltan nuestras propias células cuando se dañan.
+[00:34] Segundo, comunicar, se liberan citocinas como el TNF, la interleucina 1 y la interleucina 6, que pueden llegar incluso al hígado que fabrica proteínas de fase aguda y al hipotálamo que produce fiebre.
+[00:46] Y tercero, coordinar, cada célula que recibe el mensaje hace algo distinto. De ahí la idea clave de todo el tema, el contexto define el resultado.
+[00:55] Y por eso citocina no es sinónimo de inflamación, hay citocinas activadoras, reguladoras e inhibitorias y las quimiosinas se encargan de la migración.
+[01:04] Las citocinas las fabrican tres grupos que se hablan entre sí. La inmunidad innata con macrófagos, células dendríticas y NK da señales rápidas.
+[01:13] Adaptativa, sobre todo los linfocitos de colaboradores, expande y especializa la respuesta.
+[01:19] Y el propio tejido, epitelio, endotelio y fibroblastos, crea el microambiente inflamatorio.
+[01:24] En el centro está el linfocito TH, con distintas citocinas da instrucciones a casi todas las demás células.
+[01:31] Veamos la red funcionando, en una herida infectada el macrófago reconoce las bacterias.
+[01:37] Y libera TNF, interleucina 1 y CXL8.
+[01:41] El TNF y la interleucina 1 activan el endotelio de los vasos cercanos, que expresa moléculas de adhesión y la CXL8 marca el camino.
+[01:50] Así los neutrófilos de la sangre se pegan, salen del vaso, lo que llamamos extravasación y llegan al foco.
+[01:56] Mientras tanto, una célula dendrítica lleva el antígeno al ganglio.
+[02:00] Allí el TH se activa y fabrica interleucina 2, que lo hace multiplicarse.
+[02:05] Y para que esto no crezca sin control, los terreguladores captan la interleucina 2 y con la interleucina 10 frenan la respuesta.
+[02:13] Todo se basa en una regla, solo responde la célula que tiene el receptor adecuado.
+[02:19] De finición, las hitocinas del griego CITO CÉLULA y KYNANE MOVERSE son proteínas o glicoproteínas reguladoras solubles, debajo peso molecular, menos de 30 kD.
+[02:30] La célula solo las fabrica cuando se activa y deja de hacerlo al acabar el estímulo, secreción breve y autolimitada.
+[02:37] Como sus receptores tienen mucha afinidad, actúan a concentraciones bajas.
+[02:42] La teoría actúa cerca, aunque algunas pasan a la sangre, y solo responde quien tiene el receptor específico, cuya cantidad además está regulada.
+[02:51] Al unirse provoca un cambio funcional, porque la célula cambia los genes que expresa.
+[02:56] Según la distancia, hay cuatro modos de acción.
+[02:59] Autocrina, la hitocina actúa sobre la propia célula que la fabrica, como la interleucina 2 en el linfocíto T.
+[03:06] Fijaos, sale y vuelve a su propia célula.
+[03:09] Fijaos sobre las células vecinas, que es lo más habitual.
+[03:12] Indocrina, por la sangre sobre células lejanas, como el TNF o la interleucina 6 en la fiebre.
+[03:18] Viaja por la sangre hasta sudiana.
+[03:20] Y por contacto, la molécula se queda en la membrana, como CD40 ligando con CD40 o FAS ligando con FAS.
+[03:27] En todos los casos solo hay efecto donde hay un receptor funcional.
+[03:31] Y una hitocina local puede volverse sistémica si su concentración sube mucho o se mantiene.
+[03:38] Cinco propiedades explican que una hitocina no tenga un efecto fijo.
+[03:41] Esto cae seguro, así que vamos una a una.
+[03:44] Pleiotropismo, una misma hitocina tiene efectos distintos en células distintas.
+[03:49] La interleucina 4 actúa sobre linfocitos B, timocitos y mastocitos.
+[03:54] Predundancia, varias hitocinas producen el mismo efecto.
+[03:57] La interleucina 2, la interleucina 4 y la interleucina 5 hacen proliferar al linfocito B.
+[04:03] Por eso a veces una cubre la falta de otra.
+[04:06] Sinergia, dos juntas hacen más que la suma.
+[04:09] La interleucina 4 y la interleucina 5 induce en el cambio a IG.
+[04:13] Montagonismo, una bloquea a otra.
+[04:15] El interferón gamma impide el cambio a IG e que induce la interleucina 4.
+[04:20] Y cascada, una induce la siguiente.
+[04:22] El interferón gamma activa al macrófago, que fabrica interleucina 12 que estimula más TH.
+[04:27] Por eso la red no es una cadena lineal.
+[04:30] Como son señales muy potentes, se controlan en varias etapas.
+[04:34] Primera puerta, la expresión del receptor.
+[04:37] Muchas células solo lo expresan al activarse.
+[04:40] Segunda, la concentración y el gradiente.
+[04:42] Poca cantidad de efecto local, mucho sistémico.
+[04:45] Tercera, la vida media corta.
+[04:47] Se degradan rápido, así que el efecto se apaga solo.
+[04:50] Y cuarta, los antagonistas y frenos.
+[04:52] El antagonista del receptor de interleucina 1, que ocupa el receptor sin activarlo.
+[04:57] Los receptores señuelo, que atrapan las hitocinas sin dar señal.
+[05:01] Las hitocinas reguladoras interleucina 10 y TGF beta.
+[05:04] Y los frenos intracellulares SOX.
+[05:07] Las hitocinas acompañan toda la respuesta.
+[05:10] La activación, con TNF, interleucina 1 e interleucina 12 del macrófago e interleucina 2 en el ganglio.
+[05:16] La fase efectora, con el interferón gamma activando al macrófago.
+[05:20] Y la regulación, con interleucina 10 y TGF beta.
+[05:23] Además son dianas de fármacos, como los anti-TNF, anti-receptor de interleucina 6, anti-interleucina 17 o anti-interleucina 1.
+[05:32] O son fármacos en sí, como los interferones.
+[05:34] Ojo con los nombres, son históricos.
+[05:37] Unos vienen de la célula que las fabricaba, otros del primer efecto observado, como el TNF, que necrosaba tumores.
+[05:43] Y las interleucinas están numeradas por orden de descubrimiento, así que el número no dice nada de su función.
+[05:49] Por función, se agrupan en inflamatorias, antivirales, de regulación de linfocitos, de regulación y reparación, hematopolléticas y quimiosinas,
+[05:57] aunque una misma citocina puede estar en varios grupos.
+[06:01] La clasificación más útil es por la familia del receptor, porque su estructura determina la vía de señalización dentro de la célula.
+[06:09] Es como fijarse en la cerradura.
+[06:11] Los receptores tipo I de las hematopolletinas tienen el motivo V-double, S-X-V-double, S-U-Sanjac-STAT.
+[06:18] Los tipo II de los interferones y la interleucina X no tienen V-double, S-X-V-double, S-U-Sanjac-STAT.
+[06:26] La superfamilia del receptor de TNF tiene dominios ricos en cysteina y usa adaptadores como Traff y Traff.
+[06:33] La familia del receptor de interleucina 17 tiene un dominio Cephir y usa CT1 y Traff6.
+[06:39] La del receptor de interleucina 1 tiene un dominio TIR y usa MyD88 e Irak.
+[06:45] Y los receptores de quimiocinas son receptores acoplados a proteína G de 7 hélices.
+[06:51] Segundo bloque, las dos grandes familias que señalizan por JAK-STAT.
+[06:56] Fijaos en lo que comparten, todas tienen una estructura de 4 hélices alfa.
+[07:01] Su receptor tiene por fuera la región de homología de citocinas, con 4 cysteinas conservadas y el motivo V-double, S-X-V-double, S-C-S como su carné de identidad.
+[07:11] Pero por dentro tiene una limitación, no tiene actividad kinasa, no puede poner fosfatos.
+[07:16] Y entonces que hace, lleva enganchada una enzima que fosforila por él, esa enzima es la Jack.
+[07:22] Ahora vamos a verlo con las moléculas.
+[07:25] Esto es la membrana y la atraviesan dos cadenas del receptor, por dentro cada una lleva enganchada a su Jack.
+[07:31] Llega la citocina y se une a las dos cadenas a la vez, al hacerlo las aproxima y con ellas a sus Jack.
+[07:37] Las Jack quedan tan cerca que se fosforilan la una a la otra y se activan.
+[07:41] Ya activas ponen fosfatos en las tirosinas de la cola del receptor.
+[07:45] Esas tirosinas fosforiladas son el punto de anclaje de los STAT que esperaban en el citoplasma.
+[07:51] Se acercan y se unen con su dominio SH2.
+[07:54] Y como ahora están al lado de las Jack, también ellos son fosforilados.
+[07:58] Los STAT fosforilados se sueltan del receptor y se emparejan, formando un dímero.
+[08:03] Y ese dímero viaja al núcleo, se une a la DN y activa la transcripción de los genes de respuesta.
+[08:09] Fijaos en algo, la citocina nunca ha entrado en la célula.
+[08:13] El mensaje ha ido pasando de una proteína a otra.
+[08:16] Muchos receptores tienen una cadena específica, que reconoce la citocina y una cadena compartida con otros, que transmite la señal.
+[08:25] La cadena gama común la comparten la interleucina 2, 4, 7, 9, 15 y 21.
+[08:30] Va con Jack 3 y se encarga del crecimiento y la supervivencia de los linfocitos.
+[08:35] La cadena beta común, la interleucina 3, la interleucina 5 y el GMSSF, progenitores mieloides y eocinófilos.
+[08:43] La GP 130, toda la familia de la interleucina 6, que señaliza por STAT 3.
+[08:49] Compartir cadena no significa responder igual, pero explica la redundancia y que un defecto en la cadena común afecte a varias citocinas a la vez.
+[08:57] Ahora el receptor de la interleucina 2 con sus moléculas puede tener 3 cadenas, alfa, que es CD25, beta y gama común.
+[09:05] Con la cadena alfa sola, la interleucina 2 se une pero con baja afinidad se suelta enseguida y no hay señal porque alfa no lleva Jack.
+[09:14] Fijaos, se va. Con beta y gama común ya hay un receptor que señaliza con Jack 1 y Jack 3, pero su afinidad es intermedia, es el de la CNK y los T en reposo.
+[09:24] Y cuando el linfocito T se activa, añade CD25. Las 3 cadenas juntas forman el receptor de alta afinidad, que capta la interleucina 2 aunque haya muy poca.
+[09:34] La señal va por Jack 1 y Jack 3 hasta STAT 5, que se fosforila y forma dímeros, proliferación y supervivencia del linfocito.
+[09:42] Por eso el linfocito activado se vuelve tan sensible a su propia interleucina 2, es el abono que lo hace multiplicarse.
+[09:49] Y el freno, los terreguladores tienen muchísimo CD25, así que captan la interleucina 2 del medio y se la quitan a los demás linfocitos.
+[09:58] Un último detalle clínico, la cadena gama común forma parte del receptor de 6 citocinas, interleucina 2, 4, 7, 9, 15 y 21.
+[10:08] Así que si falla, no desaparecen las citocinas, desaparece la pieza que todas necesitan para dar su señal.
+[10:14] Sin interleucina 7 no hay linfocitos T, sin interleucina 15 no hay NK, y los B no funcionan bien sin ayuda.
+[10:21] Es la X-STID ligada al cromosoma X.
+[10:24] Ahora la interleucina 6, que tiene un truco. Su receptor tiene dos piezas repartidas de forma muy distinta.
+[10:31] La GP130, que transmite la señal por Jack 1 y STAT 3, está en casi todas las células.
+[10:37] Pero el receptor de interleucina 6, que es la pieza que capta la interleucina 6, solo está en la membrana de los hepatocitos y algunos leucocitos.
+[10:45] La señalización clásica, la interleucina 6 usa ese receptor de interleucina 6 de membrana, así que solo responden esas pocas células,
+[10:54] con efectos antiinflamatorios y regenerativos. El hígado fabrica proteínas de fase aguda.
+[10:59] Pero el receptor de interleucina 6 puede soltarse y circular libre, entonces la interleucina 6 se une a él.
+[11:06] Y el complejo activa la GP130 de cualquier célula, aunque no tenga receptor de interleucina 6.
+[11:12] Es la transeñalización, amplía mucho el alcance y es proinflamatoria.
+[11:17] Tu freno natural es la SG130, una GP130 soluble que atrapa el complejo sin poder transmitir nada, un señuelo.
+[11:25] Y el Tocilisumab bloquea el receptor de interleucina 6 de membrana y el soluble, y con ello las dos vías.
+[11:32] Esto ha caído muchas veces. La interleucina 12 la fabrican los macrófagos y las células dendríticas cuando reconocen microbios, sobre todo intracellulares.
+[11:41] Su receptor está en los TCD4 recién activados y en las NK.
+[11:45] Al unirse se activan TIC2 y YAC2 que fosforilan STAT4, y STAT4 pone en marcha el programa tipo 1, el TCD4 se diferencia en TH1.
+[11:55] Tanto los TH1 como las NK fabrican interferón gamma, que activa al macrófago.
+[12:00] Por eso la interleucina 12 es un puente, la produce la inmunidad innata e instruye a la adaptativa.
+[12:06] Y además forma un bucle, el macrófago activado fabrica más interleucina 12.
+[12:11] El interferón gamma provoca la activación clásica del macrófago, M1, más óxido nítrico y especies reactivas de oxígeno, y ya es capaz de matar los patógenos intracellulares que ha fagocitado.
+[12:24] Resumamos el interferón gamma, lo fabrican NK, ILK1, TH1 y CD8 y actúa por su receptor ifhnger con YAC1, YAC2 y STAT1.
+[12:33] Activa al macrófago y además aumenta el MHC de clase 1 y 2, con lo que las células presentan mejor los antígenos.
+[12:40] Refuerza la respuesta TH1 a través de STAT1 induce TBET e inibe la TH2.
+[12:46] Los limfocitos B favorece el cambio a HIG geopsonizantes y apoya la citotoxicidad de CTL y NK.
+[12:53] Las citocinas también controlan cuántas células se fabrican.
+[12:57] Sobre las células madre y los progenitores actúan el SCF, del estroma de la médula, la interleucina 3 y el GMSSF.
+[13:04] Sobre los progenitores limfoides, la interleucina 7, que usa la cadena gamma común.
+[13:09] Y ya en cada línea, el GSSF dirige la producción de neutrófilos y el MSSF la de monocitos y macrófagos.
+[13:16] La eritropolletina, que fabrica el riñón, la de glóbulos rojos.
+[13:20] Las citocinas de clase 2 usan también JAK-STAT, pero con otro receptor.
+[13:25] Un heterodímero sin motivo WSXWS en el que cada cadena lleva su quinasa.
+[13:31] El interferón alfa y beta, tipo 1, instala un estado antiviral.
+[13:35] Lo fabrican las células infectadas, los macrófagos y sobre todo las células dendríticas plasmacitoides.
+[13:41] El interferón gamma, tipo 2, activa los fagocitos.
+[13:44] El interferón lambda, tipo 3, protege las mucosas.
+[13:48] Y la interleucina 10 limita la inflamación.
+[13:51] Veamos el interferón tipo 1.
+[13:54] Cuando un virus infecta una célula, esta detecta el genoma viral y fabrica interferón alfa y beta.
+[14:00] Que actúa sobre ella misma y sobre todo sobre las células vecinas aún sanas.
+[14:05] En ellas, el interferón se une a su receptor IFNAR y, por JAK-STAT, se forma ISCV-3.
+[14:10] STAT-1, STAT-2 e IRF-9.
+[14:12] Entra al núcleo y activa los genes estimulados por interferón.
+[14:16] Sus proteínas bloquean el virus en varios puntos.
+[14:19] La PKR fosforila e IF-2 alfa, una pieza necesaria para fabricar proteínas
+[14:24] e impide que se fabriquen proteínas víricas.
+[14:27] Dao a ese activa la RNA-SA-L, que rompe la RNA vírico.
+[14:31] Y las GTPASAS-MX impiden que se ensamblen virus nuevos.
+[14:35] Así, cuando el virus llega a la célula vecina, ya no le deja multiplicarse.
+[14:39] Fijaos, rebota.
+[14:41] Además, el interferón tipo 1 aumenta el MHC de clase 1
+[14:45] para que los CD8 vean mejor las células infectadas.
+[14:48] Y se usa como fármaco en algunas hepatitis víricas.
+[14:52] Dos más de la clase 2.
+[14:54] El interferón Lambda funciona por dentro como el tipo 1, formando ISCA-3,
+[14:58] pero su receptor solo está en los epitelios.
+[15:01] Así concentra la protección antiviral en las mucosas,
+[15:04] la puerta de entrada de muchos virus, sin la inflamación de todo el cuerpo.
+[15:08] La interleucina 10, el freno activo.
+[15:10] Va por STAT-3, que enciende un programa regulador con SOX-3.
+[15:14] Las células presentadoras fabrican menos interleucina 12, TNF,
+[15:17] interleucina 1 e interleucina 6 y expresan menos MHC-2 y coestimulación.
+[15:22] Como son ellas las que activan a los T, se forman menos TH-1,
+[15:25] hay menos interferón gamma y menos daño.
+[15:28] Limita la inflamación sin apagar del todo la respuesta.
+[15:31] Las mismas YAC y STAT se reutilizan en muchos receptores
+[15:35] y la combinación es lo que da a cada citocina su efecto.
+[15:38] Esta tabla conviene sabérsela.
+[15:40] Interferón tipo 1, YAC-1 y TIC-2 con STAT-1 y STAT-2 antiviral.
+[15:45] Interferón gamma, YAC-1 y YAC-2 con STAT-1, macrófago y TH-1.
+[15:50] Interleucina 2 e interleucina 7, YAC-1 y YAC-3 con STAT-5, proliferación y supervivencia.
+[15:57] Interleucina 4, también YAC-1 y YAC-3 pero con STAT-6, programa tipo 2.
+[16:02] Interleucina 12, TIC-2 y YAC-2 con STAT-4, TH-1.
+[16:06] Y la interleucina 6 y la interleucina 10 van por STAT-3.
+[16:10] Para que la señal no se quede encendida.
+[16:13] Los STAT activados encienden los genes de la SOX,
+[16:16] que iniven a la YAC y al receptor, así que la señal fabrica su propio freno.
+[16:20] Y además las fosfatasas quitan fosfatos y las piás impiden que los STAT se unan al ADN.
+[16:26] Tercer bloque, las familias que no usan JAK-STAT, mensajes que inflaman,
+[16:31] que ayudan a sobrevivir o que mandan morir.
+[16:34] La familia del TN-F está formada por ligandos triméricos de tres piezas
+[16:39] que conectan inflamación, supervivencia, cooperación y muerte.
+[16:42] Muchos están en la membrana y pueden liberarse en forma soluble.
+[16:46] Tus receptores tienen por fuera dominios ricos en sisteína.
+[16:50] Y por dentro reclutan adaptadores TRAD-TRAFFI-FADD.
+[16:53] Y según cuáles se monten, la señal va hacia NF-KB y MAPK,
+[16:57] que son genes de inflamación y supervivencia, o hacia la Caspasa 8, que es la muerte.
+[17:02] Cada pareja tiene su función.
+[17:05] El TN-FALFA de los macrófagos activados es un potente proinflamatorio
+[17:09] con dos receptores TN-FR1 y TN-FR2.
+[17:13] La linfotoxina alpha participa en la inflamación y la beta organiza los tejidos lymphoides.
+[17:18] El FAS ligando induce la apoptosis a través de FAS.
+[17:22] El CD40 ligando, de los TCD4 activados, organiza la cooperación entre T y B a través de CD40.
+[17:29] IBAF y APRIL mantienen la supervivencia de los linfocitos B y de las células plasmáticas.
+[17:36] Los dos receptores del TN-F se diferencian en su cola de dentro.
+[17:40] El TN-FR1 está en casi todas las células y tiene un dominio de muerte,
+[17:44] una región que puede reclutar la maquinaria de muerte celular.
+[17:48] El TN-FR2 está en menos células y no lo tiene, así que da sobre todo señales de supervivencia.
+[17:54] El TN-F, al ser un trímero, junta tres receptores.
+[17:58] El dominio de muerte recluta TRAD, que atrae a RIPC-1, TRAV-2 y C-IAP.
+[18:03] Este conjunto, unido a la membrana, es el complejo 1.
+[18:06] El complejo 1 activa NFKB y MAPC y enciende genes de inflamación y supervivencia,
+[18:11] entre ellos proteínas que protegen a la célula de morir. Es lo habitual.
+[18:15] Pero si el complejo 1 no logra mantener la señal, TRAD y RIPC-1 pasan al citosol
+[18:20] y reclutan FADD y PROCASPASA-8, es el complejo 2.
+[18:24] La CASPASA-8 se activa y la célula muere por apoptosis.
+[18:27] O si la CASPASA-8 está bloqueada por necroptosis, una muerte más inflamatoria.
+[18:32] Por eso el mismo receptor puede llevar a sobrevivir o a morir.
+[18:36] El efecto del TNF depende de cuánto hay.
+[18:39] A concentración baja se queda en el tejido, activa el endotelio y los leucocitos
+[18:44] y ayuda a contener el foco.
+[18:46] En cantidad moderada pasa la sangre y produce efectos útiles, fiebre,
+[18:50] proteínas de fase aguda y más leucocitos desde la médula.
+[18:53] Pero si la producción es masiva, como en una infección generalizada,
+[18:57] el mismo programa daña todo el cuerpo.
+[18:59] El corazón bombea menos, se forman pequeños coágulos,
+[19:02] que es la coagulación intrabascular diseminada, los vasos se dilatan y pierden líquido
+[19:07] y baja la glucosa. Es el shock séptico.
+[19:10] Y si el TNF se mantiene alto durante meses, consume las reservas y produce caquexia.
+[19:15] En estos efectos sistémicos, el TNF coopera con la interleucina 1 y la interleucina 6.
+[19:21] Otro clásico de examen.
+[19:23] Imaginad que la infección se ha acabado y sobran linfocitos activados.
+[19:27] ¿Cómo se retiran? Con FAS y FAS ligando.
+[19:30] Unos les dicen a otros muérete y mueren de forma ordenada.
+[19:33] El FAS ligando es un trímero de la membrana de los T activados y de los CTL.
+[19:37] Se une a FAS en otra célula y al ser trímero junta tres FAS.
+[19:41] Al quedar juntas, sus colas acercan sus dominios de muerte,
+[19:45] que reclutan al adaptador FADD.
+[19:47] FADD tiene además un dominio efector de muerte que atrae a la Procaspasa 8.
+[19:51] El conjunto de FAS, FADD y Procaspasa 8 es el disc,
+[19:55] el complejo de señalización inductor de muerte.
+[19:58] Dentro de él, las Procaspasas 8 quedan tan juntas que se activan entre ellas.
+[20:02] La Caspasa 8 activa las Caspasas Efectoras, como la Caspasa 3,
+[20:06] que desmontan la célula apoptosis.
+[20:09] Su función es la contracción de la respuesta.
+[20:11] Por eso las mutaciones en FAS o FAS ligando producen síndromes linfoproliferativos.
+[20:16] Se acumulan linfocitos.
+[20:18] Pero no todos los miembros de la familia inflaman o matan.
+[20:22] Algunos acompañan al linfocito B durante su vida.
+[20:25] Mientras termina de madurar, el B recibe BAF a través de BAF-R,
+[20:29] que le permite sobrevivir.
+[20:31] Cuando reconoce su antígeno y se lo presenta un T colaborador folicular,
+[20:35] este le da la señal de CD-40 ligando sobre CD-40.
+[20:38] Esa señal provoca la proliferación, la formación del centro germinal,
+[20:42] el cambio de isotipo de IgM a IgG, IgA o IgE y la maduración de la afinidad.
+[20:47] Esto ha caído en examen.
+[20:49] Después ya activado, recibe BAF y april por TACI.
+[20:52] Y cuando se convierte en célula plasmática en la médula ósea,
+[20:55] es april por BCMA lo que la mantiene viva.
+[20:58] Así que la familia TNF tiene también un lado cooperativo y trófico.
+[21:03] La familia de la interleucina 17 de la ALA-F son dímeros inflamatorios
+[21:08] que hacen que el propio tejido organize la defensa de barrera.
+[21:11] Las principales, IL-17 a IL-17F, las fabrican los TH-17
+[21:16] y también tegan madelta IL-Z3 frente a bacterias y hongos.
+[21:20] Los TH-17 viajan al tejido, donde fibroblastos, keratinocitos
+[21:24] y células epiteliales tienen el receptor.
+[21:27] La IL-17 hace une a su receptor que tiene un dominio Cephir.
+[21:31] Ese dominio recluta a CT1 y a CT1 atraf6 que activa NFKB y MAPK.
+[21:36] Ojo, no va por ya que está.
+[21:38] Como consecuencia, las células del tejido fabrican quimiosinas
+[21:42] que atraen neutrófilos.
+[21:44] GSSF, que hace que la médula produzca más neutrófilos y péptidos antimicrobianos.
+[21:49] De ahí su doble cara es esencial frente a candida obstafilococcus aureus en las mucosas.
+[21:55] Pero si se mantiene activa, produce pessoriasis o artritis.
+[21:59] Como el EGTH-17 e interleucina 17 mantiene enfermedades como la pessoriasis,
+[22:05] la artritis pessoriásica y la espondiloartritis, se bloquea con anticuerpos.
+[22:10] Cukinumab neutraliza la IL-17A y el Brodalumab bloquea su receptor IL-17RA.
+[22:16] Funcionan, pero el precio es perder parte de la defensa de las mucosas
+[22:20] con más infecciones por candida.
+[22:22] Esto es una ampliación de los apuntes.
+[22:24] La excepción de la familia, la interleucina 25 o IL-17E.
+[22:29] La fabrica el epitelio y en vez de atraer neutrófilos, activa las IL-C2
+[22:33] que fabrican interleucina 5 e interleucina 13.
+[22:36] Defensa frente al mintos y producción de moco y si se descontrola, alergia.
+[22:41] La familia de la interleucina 1 son las alarmas que avisan de daño o infección.
+[22:46] Sus receptores tienen por dentro un dominio TIR, el mismo que los TLR
+[22:50] y señalizan por May de 1988, Irak y Travseis.
+[22:54] La interleucina 1 alfa ya está fabricada y activa dentro de las células,
+[22:58] así que se libera en cuanto una célula muere. Es una alarmina de daño.
+[23:02] La interleucina 1 beta solo se fabrica cuando la célula se activa
+[23:06] y además necesita que la corte la caspasa 1, es la responsable de la fiebre.
+[23:11] La interleucina 18 también necesita la caspasa 1
+[23:14] y colabora con la interleucina 12 para que se fabrique interferón gamma.
+[23:19] La interleucina 33 está guardada en el núcleo de las células epiteliales,
+[23:23] se libera cuando mueren y favorece la respuesta tipo 2.
+[23:27] Y la antagonista del receptor de interleucina 1 ocupa el receptor de la interleucina 1
+[23:32] sin activarlo, es el freno.
+[23:35] Como la interleucina 1 beta y la interleucina 18 se fabrican inactivas,
+[23:39] hace falta algo que las corte.
+[23:41] El inflamasoma, un complejo que se monta en el citosol cuando la célula detecta peligro
+[23:46] y el NLR-P3 necesita dos señales antes de liberar interleucina 1 beta.
+[23:51] La primera, el primado, llega por receptores como los TLR o el de la interleucina 1.
+[23:56] Aquí el LPS bacteriano sobre un TLR.
+[24:00] Se activa NFKB y NFKB hace que la célula fabrique prointerleucina 1 beta y NLR-P3.
+[24:07] Queda preparada pero sin liberar nada.
+[24:09] La segunda llave es un daño real en la célula.
+[24:12] La salida de potasio por ATP extracellular o toxinas que hacen poros,
+[24:16] la rotura del isosomas por cristales de urato o colesterol
+[24:20] o las especies reactivas de oxígeno mitocondriales.
+[24:23] Ese daño libera NLR-P3, que se agrupa con el adaptador ASC y con la procaspasa 1.
+[24:29] La caspasa 1 activa corta la prointerleucina 1 beta y la prointerleucina 18, que quedan maduras.
+[24:35] Y corta también la gasdermina D, cuyo fragmento forma poros en la membrana.
+[24:40] Por esos poros salen la interleucina 1 beta y la interleucina 18
+[24:44] y entra agua, la célula se hincha y revienta, es lapiroptosis.
+[24:48] Además existe una vía no canónica, sin sensor.
+[24:51] LLPS que llega al citosol activa directamente las caspasas 4 y 5, que cortan la gasdermina D.
+[24:57] Separar la fabricación de los precursores de su activación es una medida de seguridad.
+[25:01] La célula no libera interleucina 1 beta ante una falsa alarma,
+[25:05] pero puede responder muy rápido ante un daño real.
+[25:08] Veamos cómo traduce el receptor de la interleucina 1 la señal hasta el núcleo.
+[25:13] Cuando la interleucina 1 se une al receptor de interleucina 1-1,
+[25:17] se incorpora la proteína accesoria, la IL-1-R-ACP.
+[25:20] Quedan juntos sus dos dominios TIR, que atraen al adaptador MyD88.
+[25:25] MyD88 recluta IRAC-4, que activa IRAC-1 y 2.
+[25:29] Estas pasan la señal a Trav6, que se marca con ubiquitina
+[25:33] y sirve de plataforma para el complejo TAC-1TAB.
+[25:36] TAC-1 abre dos ramas, activa IKK, que libera NFK-B
+[25:40] y activa las MAPK, que activan AP-1.
+[25:43] Ambos entran en el núcleo y encienden los genes inflamatorios.
+[25:46] Por eso, como su receptor usa el mismo dominio TIR
+[25:50] y MyD88 que los TLR.
+[25:52] Una citocina como la interleucina 1 y un componente bacteriano
+[25:56] como el LPS se acaban encendiendo programas inflamatorios muy parecidos.
+[26:00] Y los frenos, la antagonista del receptor de interleucina 1
+[26:04] ocupa el receptor sin atraer la proteína accesoria,
+[26:07] así que lo bloquea sin activarlo.
+[26:09] El IL-1RI es un receptor señuelo.
+[26:12] Atrapa la interleucina 1, pero no tiene dominio TIR,
+[26:15] así que no transmite nada.
+[26:17] Y sus formas solubles la atrapan antes de que llegue a las células.
+[26:20] En clínica se aprovecha.
+[26:22] En la artritis rheumatoide se usa la anaquinra,
+[26:25] que es una antagonista del receptor de interleucina 1
+[26:28] fabricada como fármaco y el canaquinumab,
+[26:31] un anticuerpo que neutraliza la interleucina 1-beta.
+[26:34] Último bloque, las quimiozinas y la red de citocinas
+[26:37] funcionando en una infección.
+[26:39] Las quimiozinas son el olor que siguen los leucocitos.
+[26:42] Cuanto más cerca del origen, más concentración
+[26:45] y el leucocito camina hacia allí.
+[26:47] Son citocinas quimiotrayentes pequeñas,
+[26:49] de 8 a 12 kilodaltón, más de 50 y ricas en cisteinas.
+[26:53] Su función es posicionar células
+[26:55] y lo hacen convirtiendo un gradiente en dirección.
+[26:58] Aumentan la motilidad, la quimiocinesis
+[27:00] y la orientan hacia donde hay más concentración,
+[27:03] la quimiotaxis.
+[27:05] Las inflamatorias se fabrican durante una infección
+[27:08] para traer leucocitos al foco.
+[27:10] Las homeostáticas se fabrican siempre
+[27:12] para organizar ganglios, médula y tejidos.
+[27:15] Se clasifican por la posición de sus dos primeras cisteinas,
+[27:19] juntas en las CC, separadas por un aminoácido en la CXC,
+[27:22] por 3 en la CX3C,
+[27:24] que es la fractalcina, anclada a la membrana
+[27:26] y con una cisteina menos en la CXC.
+[27:29] Al nombre se le añade L para el ligando IR para el receptor.
+[27:32] Una quimiocina puede unirse a varios receptores
+[27:35] y un receptor a varias quimiocinas.
+[27:37] Lo que decide a quién atrae cada una
+[27:39] es que receptores tiene cada leucocito.
+[27:41] La CXL8, la antigua interleucina 8,
+[27:44] atrae neutrófilos por CXKR1 y 2.
+[27:47] La CXL2 atrae monocitos por CXR2.
+[27:50] La homeostasis, la CXL19 y la CXL21
+[27:54] llevan a los T y a las células dendríticas
+[27:56] a la zona T del ganglio, a través de CXR7.
+[27:59] La CXL13 lleva a los B a los folículos
+[28:02] a través de CXKR5
+[28:04] y la CXL12 coloca células en la médula
+[28:07] por CXKR4.
+[28:09] Los receptores de quimiocinas
+[28:11] atraviesan la membrana siete veces.
+[28:13] Son receptores acoplados a proteína G.
+[28:16] Cuando la quimiocina se une,
+[28:18] el receptor cambia de forma
+[28:20] con participación del motivo de RY.
+[28:22] Y deja que se una por dentro
+[28:24] una proteína G de tipo G que se activa.
+[28:26] Y activa a su vez enzimas
+[28:28] la PI3K, la PLC y pequeñas getepasas.
+[28:31] Estas enzimas hacen que la célula se polarice,
+[28:34] que forme un frente y una cola
+[28:36] y que sus integrinas se activen para agarrarse.
+[28:39] Así el leucocito migra hacia el origen de la quimiocina.
+[28:42] Y un detalle, existen receptores atípicos,
+[28:44] los ACR, que unen quimiocinas
+[28:46] sin activar la proteína G.
+[28:48] Las retiran o las transportan
+[28:50] y así controlan el gradiente
+[28:52] y limitan la inflamación.
+[28:54] Y ahora, paso a paso,
+[28:55] cómo sale el neutrófilo del vaso.
+[28:57] Cada paso prepara el siguiente.
+[28:59] El TNF y la interleucina 1 del foco
+[29:01] han activado el endotelio cercano,
+[29:03] que ahora expresa selectinas.
+[29:05] Los neutrófilos que pasan rápido por la sangre
+[29:07] se pegan débilmente a ellas,
+[29:09] frenan y empiezan a rodar.
+[29:11] Mientras ruedan,
+[29:12] se encuentran con la CXL8
+[29:14] pegada a la superficie del endotelio
+[29:16] y la detectan con CXKR1 y 2.
+[29:19] Esa señal, a través de la proteína G,
+[29:21] activa sus integrinas,
+[29:22] en especial LFA1,
+[29:24] que se agarra con fuerza ICAM1.
+[29:26] El neutrófilo deja de rodar
+[29:28] y queda firmemente adherido.
+[29:30] Después se cuela entre dos células endoteliales
+[29:32] con ayuda de CD31,
+[29:34] es la diapédesis.
+[29:35] Ya en el tejido,
+[29:36] sigue el gradiente de CXL8
+[29:38] hasta el foco.
+[29:39] Fijaos en las dos condiciones.
+[29:41] Sólo acuden los leucocitos
+[29:43] con el receptor adecuado
+[29:44] y sólo donde el endotelio está activado.
+[29:46] Y cuando se acumulan
+[29:48] con bacterias y restos de tejido,
+[29:50] forman el pus.
+[29:51] Repasemos las principales
+[29:53] citocinas de los macrófagos
+[29:55] tendríticas en las primeras horas,
+[29:57] que es una pregunta que ha caído.
+[29:59] Tienen cuatro salidas.
+[30:00] Inflamar con TNF,
+[30:01] interleucina 1 e interleucina 6,
+[30:03] que activan el endotelio
+[30:05] y producen fiebre y fase aguda.
+[30:07] Bloquear virus con el interferón tipo 1.
+[30:09] Activar a otras células
+[30:11] efectoras con la interleucina 12,
+[30:13] la interleucina 18 y la interleucina 15,
+[30:16] que hacen que las NK
+[30:18] fabriquen interferón gamma,
+[30:19] que a su vez activa al macrófago.
+[30:21] Y reclutar con quimiosinas,
+[30:23] o la CXL8 para los neutrófilos
+[30:25] o la CXL2 para los monocitos.
+[30:27] Mientras, la interleucina 10
+[30:29] limita la intensidad y evita
+[30:31] que la inflamación se perpetúe.
+[30:33] Cuando los linfocitos reconocen el antígeno,
+[30:36] la interleucina 2 produce la expansión clonal,
+[30:39] el linfocito hace muchas copias de sí mismo,
+[30:42] y las citocinas presentes polarizan al TCD4,
+[30:45] es la tercera señal.
+[30:47] Con interleucina 12 se hace TH1
+[30:49] y su interferón gamma activa macrófagos.
+[30:52] Con interleucina 4, TH2,
+[30:54] la interleucina 4,
+[30:56] la interleucina 5 y la interleucina 13
+[30:58] dirigen la defensa frente al mintos.
+[31:00] Y los TH ayudan a los B
+[31:02] con interleucina 4,
+[31:04] interleucina 5, interleucina 13
+[31:06] y CD40 ligando.
+[31:08] Con TGF-beta e interleucina 6,
+[31:10] TH17, cuya interleucina 17
+[31:12] atrae neutrófilos.
+[31:14] Y con TGF-beta e interleucina 2,
+[31:16] terreguladores.
+[31:18] Además, durante la infección,
+[31:20] se van siguiendo a las citocinas.
+[31:22] GCSF para neutrófilos,
+[31:24] interleucina 5 para eucinófilos,
+[31:26] MSSF para monocitos
+[31:28] e interleucina 7 para los linfocitos.
+[31:30] Un caso para pensar.
+[31:32] En una gripe, las células innatas activadas
+[31:34] por el virus fabrican interleucina 1,
+[31:36] TNF e interleucina 6,
+[31:38] que pasan a la sangre.
+[31:40] En el hipotálamo suben el termostato
+[31:42] a través de la prostaglandina E2
+[31:44] y aparece la fiebre.
+[31:46] En el resto del cerebro producen cansancio,
+[31:48] sueño y falta de apetito.
+[31:50] Y en el hígado, sobre todo la interleucina 6,
+[31:52] hacen que se fabrique proteína C reactiva.
+[31:54] Son citocinas del foco
+[31:56] con efectos en todo el cuerpo,
+[31:58] útiles si son moderados y dañinos
+[32:00] si se exceden.
+[32:02] Y cerramos con la idea de todo el tema.
+[32:04] Es una conversación.
+[32:06] La célula activada habla fabricando citocinas.
+[32:08] Sólo escucha la que tiene un receptor
+[32:10] funcional por el que la señal viaja
+[32:12] por JAK-STAT, NFK-B-ACET-1
+[32:14] o proteína G y la conversación
+[32:16] se regula con interleucina 10 socks
+[32:18] antagonistas y señuelos.
+[32:20] Cuanto dura depende de la concentración
+[32:22] del contexto y de los frenos,
+[32:24] mucho ánimo con el estudio.

@@ -1,0 +1,367 @@
+TEMAS 11 Y 12 : PREGUNTAS DE EXAMEN
+RESUELTAS
+Fuentes revisadas: exámenes oficiales de enero 2019/20 (E19) y febrero 2020/21 (F21), PREGUNTAS DESARROLLO
+
+(DES) y las recopilaciones PREGUNTAS POR TEMAS 1 y 2 (PT1, PT2). Las recopilaciones usan la numeración antigua
+
+(ponen el complemento en el "Tema 8"). Bloque 1: preguntas que han caído, resueltas con los apuntes. Bloque 2: tipo
+
+test de práctica (los exámenes oficiales no traen el test, así que estas NO han caído).
+
+
+1. PREGUNTAS QUE HAN CAÍDO
+
+Las respuestas están redactadas como se escribirían en el examen y con la extensión de una pregunta corta (unas
+
+200–250 palabras más el esquema). En negrita, los términos que el corrector busca.
+
+
+1.1 Defina con un esquema la fase terminal de la activación del sistema
+
+del complemento (formación del MAC)
+
+📝 Ha caído en: E19 (corta), DES, PT1, PT2 dos veces (5 veces). Es la pregunta del
+complemento que más se repite.
+
+En los apuntes: 6.1, 6.2 y 6.3.
+
+
+Las tres vías del complemento convergen en una convertasa de C5, que es C4b2a3b en las
+
+vías clásica y de las lectinas y C3b2Bb en la alternativa. Esta enzima corta C5 en C5a, que se
+
+libera y es un mediador de la inflamación, y C5b, que inicia la fase terminal. Esta fase no
+
+es proteolítica: los componentes se unen entre sí y cambian de conformación hasta
+
+formar el complejo de ataque a la membrana (CAM o MAC).
+
+En primer lugar, C5b se une a C6 y a C7. C7 sufre un cambio conformacional que expone
+
+dominios hidrófobos, gracias a los cuales el complejo C5b67 se inserta en la membrana
+
+del patógeno. A continuación se une C8, cuya subunidad C8αγ penetra en la bicapa; el
+
+complejo C5b-8 ya forma un poro pequeño. Finalmente, C5b-8 induce la polimerización
+
+
+
+
+ 1
+de 10 a 16 moléculas de C9, que forman un poro de unos 100 Å. Por él entran agua e
+
+iones, la célula pierde su equilibrio osmótico y se produce la lisis osmótica.
+
+Nuestras células se protegen gracias a CD59, que impide la polimerización de C9. La
+
+perforina de CTL y NK es homóloga a C9, y los déficits de C5 a C9 causan infecciones por
+
+Neisseria.
+
+Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
+
+
+
+
+1.2 Describa la vía alternativa del complemento acompañándola con un
+
+esquema
+
+📝 Ha caído en: F21 (corta), PT1, PT2 (3 veces).
+En los apuntes: 5.1 a 5.4.
+
+
+La vía alternativa pertenece a la inmunidad innata, porque se activa sobre la superficie de
+
+los patógenos sin anticuerpos. Parte de la hidrólisis espontánea del tioéster de C3 en el
+
+plasma ("tick-over"), que genera continuamente pequeñas cantidades de C3b; este C3b
+
+también puede proceder de las otras vías. Si el C3b queda en el plasma, reacciona con el
+
+agua y se inactiva; si está junto a un microbio, se une a su superficie de forma covalente.
+
+
+
+
+2
+El C3b unido se asocia al factor B, que entonces es cortado por el factor D en Ba, que se
+
+libera, y Bb, que permanece unido. El complejo C3bBb es la convertasa de C3 de esta vía:
+
+corta muchas moléculas de C3, y los nuevos C3b forman más convertasas, lo que crea un
+
+bucle de amplificación. Como C3bBb es muy inestable, la properdina (factor P) de los
+
+neutrófilos lo estabiliza. Cuando se une otro C3b se forma C3b2Bb, la convertasa de C5,
+
+que inicia la formación del CAM.
+
+La vía solo progresa sobre los microbios porque nuestras células tienen proteínas
+
+reguladoras (factor H, DAF, MCP, CR1, factor I) que inactivan el C3b. Sus productos son
+
+C3a y C5a (inflamación), C3b (opsonización) y C5b (lisis).
+
+Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
+
+
+
+
+1.3 Vía clásica del complemento
+
+
+
+3
+📝 Ha caído en: PT1 (1 vez); y dentro de "vías de activación del complemento" en PT2.
+En los apuntes: 3.1 a 3.6.
+
+
+La vía clásica está ligada a la inmunidad humoral, porque la inician sobre todo los
+
+complejos antígeno–anticuerpo (IgM o IgG); también puede iniciarla la proteína C
+
+reactiva. Comienza con el complejo C1, formado por C1q y por las proteasas C1r y C1s.
+
+C1q solo se activa si se une a la vez a varias regiones Fc de anticuerpos unidos al
+
+antígeno: basta una IgM, pero hacen falta al menos dos IgG próximas.
+
+La unión de C1q activa a C1r, que corta y activa a C1s. C1s corta C4 en C4a y C4b, que se
+
+une covalentemente a la superficie por su tioéster. Después C2 se une a C4b y C1s lo
+
+corta, de modo que C2a queda unido y se forma C4b2a, la convertasa de C3. Esta corta C3
+
+en C3a y C3b, y al unirse un C3b a ella se forma C4b2a3b, la convertasa de C5, que corta
+
+C5 en C5a y C5b.
+
+Los fragmentos tienen funciones distintas: C3a, C4a y C5a son anafilatoxinas que inducen
+
+inflamación; C3b opsoniza y amplifica por la vía alternativa; y C5b inicia el complejo de
+
+ataque a la membrana y la lisis.
+
+Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
+
+
+
+
+4
+1.4 Vía de la lectina del complemento
+
+📝 Ha caído en: PT1 (1 vez).
+En los apuntes: 4.1 a 4.3 y 8.5.
+
+
+La vía de las lectinas es propia de la inmunidad innata. La inician la lectina fijadora de
+
+manosa (MBL), que reconoce manosa y fucosa, y las ficolinas, que reconocen N-
+
+acetilglucosamina, al unirse a los azúcares microbianos. Distinguen lo microbiano de lo
+
+propio porque reconocen el espaciamiento de los azúcares bacterianos: cada dominio de
+
+reconocimiento tiene poca afinidad, pero al unirse varios aumenta la avidez.
+
+Durante la respuesta de fase aguda, la IL-6 de los macrófagos hace que el hígado
+
+fabrique más MBL, ficolinas y surfactantes SP-A y SP-D. En el plasma, MBL y ficolinas van
+
+unidas a las proteasas MASP-1 y MASP-2. Al unirse a la pared bacteriana se activa MASP-2,
+
+que corta C4 (el C4b se une a la superficie) y C2, formándose C4b2a, la misma convertasa
+
+
+
+
+ 5
+de C3 que en la vía clásica. Desde aquí la vía continúa igual: convertasa de C5 (C4b2a3b),
+
+inflamación, opsonización y lisis.
+
+La deficiencia de MBL se asocia a infecciones bacterianas en la infancia.
+
+Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
+
+
+
+
+1.5 Funciones de los inhibidores del complemento (RCA): C1-INH, MCP,
+
+DAF, factor H, factor I, C4BP, CR1 y CD59
+
+📝 Ha caído en: PT1 (1 vez).
+En los apuntes: apartado 7. Las diapositivas solo los nombran (rodeados en rojo en la 45); la explicación es de
+
+ampliación.
+
+
+Como el C3 se activa continuamente y el C3b puede unirse a cualquier superficie, el
+
+complemento debe regularse para no dañar las células propias y para detenerse tras
+
+eliminar el patógeno. De ello se encargan los reguladores de la actividad del
+
+complemento (RCA), proteínas del plasma y de nuestras membranas.
+
+
+
+
+6
+El C1-INH imita el sustrato de C1r, C1s y las MASP, queda unido a ellas y las inactiva,
+
+frenando el inicio de las vías clásica y de las lectinas; su déficit causa el angioedema
+
+hereditario. DAF, CR1 y C4BP se unen a C4b, y DAF, CR1, MCP y el factor H a C3b,
+
+impidiendo la formación de las convertasas o acelerando su disociación. El factor I es
+
+una proteasa que degrada C3b y C4b, pero necesita como cofactores a CR1, C4BP, MCP o
+
+el factor H. Por último, CD59 impide la polimerización de C9 y, con ello, la formación del
+
+CAM sobre nuestras células.
+
+Como estas proteínas están en las células del hospedador y no en los microbios, el
+
+complemento se apaga sobre lo propio y sigue actuando sobre los patógenos.
+
+Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
+
+
+
+
+2. PREGUNTAS TIPO TEST DE PRÁCTICA (NO HAN CAÍDO)
+
+1. Las tres vías del complemento convergen en: a) La activación de C1. b) La formación
+
+de una C3-convertasa. c) La activación de MASP-2. d) La unión del factor B. e) La
+
+polimerización de C9.
+
+    ● Respuesta: b. C1 y MASP-2 son de vías concretas; C9 es el final.
+
+2. La convertasa de C3 de la vía clásica es: a) C3bBb. b) C4b2a. c) C4b2a3b. d) C3b2Bb. e)
+
+C5b67.
+
+    ● Respuesta: b. C3bBb es la alternativa; C4b2a3b y C3b2Bb son convertasas de C5.
+
+
+7
+3. Para activar C1q hace falta: a) Una IgG libre en el plasma. b) Una sola IgG unida al
+
+antígeno. c) Al menos dos IgG unidas al antígeno, o una IgM unida al antígeno. d) Una IgA
+
+dimérica. e) Una IgM libre en el plasma.
+
+    ● Respuesta: c. Los anticuerpos libres no lo activan; varias cabezas de C1q tienen que
+
+        unirse a la vez.
+
+4. El enlace tioéster de C3b y C4b sirve para: a) Unirse a su receptor CR1. b) Unirse
+
+covalentemente a la superficie microbiana. c) Cortar C5. d) Activar el factor D. e) Unirse a la
+
+properdina.
+
+    ● Respuesta: b. Forma enlaces éster o amida con la superficie; si reacciona con agua,
+
+        se inactiva.
+
+5. En la vía de las lectinas, la proteasa que corta C4 y C2 es: a) C1s. b) Factor D. c) MASP-
+
+2. d) Factor I. e) Bb.
+
+    ● Respuesta: c. C1s lo hace en la clásica; el factor D corta el factor B en la alternativa.
+
+6. La MBL distingue a los microbios de las células propias porque: a) Cada CRD une con
+
+alta afinidad cualquier manosa. b) Reconoce el espaciamiento de los azúcares de la
+
+superficie bacteriana gracias a la avidez de sus múltiples CRD. c) Reconoce ácido siálico. d)
+
+Se une a anticuerpos. e) Solo se produce durante la infección.
+
+    ● Respuesta: b. Un solo CRD tiene una afinidad muy débil.
+
+7. La properdina (factor P): a) Corta el factor B. b) Inhibe la convertasa C3bBb. c) Estabiliza
+
+la convertasa C3bBb. d) Degrada C3b. e) Impide la polimerización de C9.
+
+    ● Respuesta: c. El factor D corta B; el factor I degrada C3b; CD59 impide la
+
+        polimerización de C9.
+
+8. El inicio "espontáneo" de la vía alternativa se debe a: a) La unión de C1q a la PCR. b)
+
+La hidrólisis lenta y espontánea del tioéster de C3. c) La activación de MASP-1. d) La
+
+liberación de C5a. e) La unión de IgM.
+
+    ● Respuesta: b. Es el "tick-over" de C3, que forma C3(H2O).
+
+
+8
+9. ¿Qué componente forma el poro del complejo de ataque a la membrana? a) C5b. b)
+
+C6. c) C7. d) C8. e) C9 polimerizado.
+
+    ● Respuesta: e. Entre 10 y 16 C9; la perforina es homóloga a C9.
+
+10. La proteína que impide la formación del CAM sobre las células propias es: a) DAF.
+
+b) Factor H. c) CD59. d) C1-INH. e) Factor I.
+
+    ● Respuesta: c. DAF y factor H actúan sobre las convertasas; C1-INH sobre C1r/C1s; el
+
+       factor I degrada C3b.
+
+11. El receptor CR2 (CD21): a) Es una integrina que une iC3b. b) Es correceptor del linfocito
+
+B y receptor del virus de Epstein-Barr. c) Transporta inmunocomplejos en los eritrocitos. d)
+
+Une C1q. e) Es receptor de C5a.
+
+    ● Respuesta: b. El transporte por eritrocitos lo hace CR1; las integrinas que unen iC3b
+
+       son CR3 y CR4.
+
+12. La anafilatoxina más potente es: a) C3a. b) C4a. c) C5a. d) C2b. e) Ba.
+
+    ● Respuesta: c. C3a es intermedia y C4a débil.
+
+13. Una deficiencia de C1, C2 o C4 se asocia sobre todo a: a) Infecciones solo por
+
+Neisseria. b) Enfermedad por inmunocomplejos (como el lupus). c) Angioedema
+
+hereditario. d) Hemoglobinuria paroxística nocturna. e) Ausencia de linfocitos T.
+
+    ● Respuesta: b. Los déficits de C5–C9 dan infecciones por Neisseria; el angioedema
+
+       es por falta de C1-INH.
+
+14. Los genes de C4, C2 y factor B se encuentran en: a) El cromosoma X. b) La región de
+
+clase III del MHC. c) La región de clase I del MHC. d) El locus de las inmunoglobulinas. e) El
+
+cromosoma Y.
+
+    ● Respuesta: b. Por eso las convertasas C4b2a y C3bBb se parecen.
+
+15. El eculizumab, usado en la hemoglobinuria paroxística nocturna, es un
+
+anticuerpo: a) Anti-C3. b) Anti-C5. c) Anti-C1q. d) Anti-factor B. e) Anti-C5aR.
+
+
+
+9
+     ● Respuesta: b. Impide el corte de C5 y la formación del CAM.
+
+
+
+
+10
+

@@ -24,7 +24,6 @@
         const h = rc.ellipse(x, y, 22, 46, { stroke: o, strokeWidth: 2.2, fill: f, fillStyle: "solid", roughness: 1, seed: s + k });
         h.setAttribute("transform", `rotate(${r} ${x} ${y})`); g.appendChild(h);
       });
-      if (a.texto !== "") texto(g, a.texto || "", 0, 2, 15, o);
     },
     cadena(g, rc, a, s) { // cadena de receptor que atraviesa la membrana (la membrana pasa por y=0)
       const [o, f] = col(a.color || "verde");
@@ -38,6 +37,15 @@
         g.appendChild(rc.linearPath([[0, yy], [12 * d, yy - 2]], { stroke: o, strokeWidth: 2.5, seed: s + 10 + k }));
         texto(g, "Y", 20 * d, yy - 2, 14, o);
       });
+      if (a.partes) { // rotula las partes de la cadena
+        const d = (a.partes.lado || (a.x < 600 ? "izq" : "der")) === "izq" ? -1 : 1, xx = d * 64, anc = d > 0 ? "start" : "end";
+        const pt = (s2, y) => { const tx = texto(g, s2, xx, y, 11.5, "#5b6170", 700); tx.setAttribute("text-anchor", anc);
+          tx.setAttribute("paint-order", "stroke"); tx.setAttribute("stroke", "#fbfaf6"); tx.setAttribute("stroke-width", 4);
+          g.appendChild(el("line", { x1: d * 60, y1: y, x2: d * 8, y2: y, stroke: "#9aa0ab", "stroke-width": 1.2 })); };
+        pt(a.partes.ext || "dominios extracelulares", -52 - 23 * ((a.dominios || 2) - 1)); pt("hélice transmembrana", 0);
+        if (a.cola !== false) pt(a.partes.cola || "cola citoplasmática", 55);
+        if (a.cola !== false && a.tirosinas !== false) pt("tirosinas (Y)", 112);
+      }
       if (a.caja) { const [co, cf] = col(a.caja.color || "rojo"); g.appendChild(rc.rectangle(-26, 132, 52, 30, { stroke: co, strokeWidth: 2.2, fill: cf, fillStyle: "solid", roughness: 1, seed: s + 20 })); texto(g, a.caja.texto || "DD", 0, 148, 13, co); }
       if (a.texto) texto(g, a.texto, 0, -52 - 46 * (dominios - 1) - 40, 19, o);
     },
@@ -104,6 +112,11 @@
       g.appendChild(rc.ellipse(0, d * (L + 10), 26, 20, { stroke: o, strokeWidth: 2.2, fill: f, fillStyle: "solid", roughness: 1, seed: s + 1 }));
       if (a.texto) texto(g, a.texto, 0, d * (L + 34), 13, o);
     },
+    anillo(g, rc, a, s) { // anillo (zonas de la sinapsis, compartimentos)
+      const [o, f] = col(a.color || "gris");
+      g.appendChild(rc.circle(0, 0, a.d || 200, { stroke: o, strokeWidth: a.grosor || 3, fill: a.relleno ? f : undefined, fillStyle: "solid", roughness: 1.1, seed: s }));
+      if (a.texto) texto(g, a.texto, 0, -(a.d || 200) / 2 - 16, 16, o);
+    },
     nota(g, rc, a, s) { // rótulo de texto flotante
       const t = texto(g, a.texto || "", 0, 0, a.tam || 20, col(a.color || "gris")[0], 800);
       t.setAttribute("paint-order", "stroke"); t.setAttribute("stroke", "#fbfaf6"); t.setAttribute("stroke-width", 6);
@@ -166,17 +179,38 @@
     const svg = el("svg", { viewBox: "0 0 1200 600", width: "100%", height: "100%", preserveAspectRatio: "xMidYMid meet" });
     caja.appendChild(svg); const rc = rough.svg(svg);
     const lipidos = fondo(svg, rc, e, s0);
-    const capaMol = el("g", {}, svg), capaFx = el("g", {}, svg);
+    const capaMol = el("g", {}, svg), capaFx = el("g", {}, svg), capaEtq = el("g", {}, svg);
+    if ((e.actores || []).some(a => a.tipo === "fosfato")) { const lg = document.createElement("div"); lg.className = "mecanismo-leyenda"; lg.innerHTML = '<span class="pf">P</span> = grupo fosfato'; caja.appendChild(lg); }
+    let primeraCadena = true;
 
     // actores
     const A = {};
     (e.actores || []).forEach((a, k) => {
+      if (a.tipo === "cadena" && primeraCadena && a.partes !== false && !e.sinPartes) { a = Object.assign({ partes: {} }, a); primeraCadena = false; }
       const g = el("g", {}, capaMol);
       const forma = el("g", {}, g);
       (FORMAS[a.tipo] || FORMAS.ovalo)(forma, rc, a, s0 + 13 * k);
-      if (a.etiqueta) { const t = texto(g, a.etiqueta, a.ex || 0, a.ey === undefined ? 44 : a.ey, 16, "#1f2430", 800); t.setAttribute("paint-order", "stroke"); t.setAttribute("stroke", "#fbfaf6"); t.setAttribute("stroke-width", 5); }
+      const nombre = a.nombre !== undefined ? a.nombre
+        : a.tipo === "citocina" ? (a.etiqueta || a.texto || "Citocina")
+        : a.tipo === "cadena" && !a.etiqueta ? (a.texto || "Receptor")
+        : a.tipo === "virus" && !a.texto ? "Virus" : a.tipo === "adn" && !a.texto ? "ADN" : a.tipo === "gpcr" && !a.texto ? "Receptor de 7 hélices"
+        : null;
+      let callout = null;
+      if (nombre) {
+        const R = { citocina: 30, cadena: 30, virus: 36, adn: 60, gpcr: 70 }[a.tipo] || 30;
+        const lado = a.lado_etq || (a.tipo === "cadena" ? ((a.x || 600) < 600 ? "izq" : "der") : "der");
+        const off = a.tipo === "cadena" ? { der: [70, -150], izq: [-70, -150], arriba: [0, -175], abajo: [0, 190] }[lado]
+          : { der: [R + 18, -R - 6], izq: [-R - 18, -R - 6], arriba: [0, -175], abajo: [0, R + 30] }[lado];
+        const gg = el("g", {}, capaEtq);
+        const ln = el("line", { stroke: "#5b6170", "stroke-width": 1.5 }, gg);
+        const tx = texto(gg, nombre, 0, 0, 16, "#1f2430", 800); tx.setAttribute("paint-order", "stroke"); tx.setAttribute("stroke", "#fbfaf6"); tx.setAttribute("stroke-width", 5);
+        if (lado === "der") tx.setAttribute("text-anchor", "start"); if (lado === "izq") tx.setAttribute("text-anchor", "end");
+        callout = { gg, ln, tx, off, R, lado, cadena: a.tipo === "cadena" };
+        a = Object.assign({}, a, { etiqueta: undefined });
+      }
+      if (a.etiqueta && !callout && a.tipo !== "citocina") { const t = texto(g, a.etiqueta, a.ex || 0, a.ey === undefined ? 44 : a.ey, 16, "#1f2430", 800); t.setAttribute("paint-order", "stroke"); t.setAttribute("stroke", "#fbfaf6"); t.setAttribute("stroke-width", 5); }
       const ini = Object.assign({ x: 600, y: 300, rot: 0, s: 1, o: 1, agita: 0, crece: 1 }, a);
-      A[a.id] = { g, forma, ini, kfs: [], fase: k * 1.7, arn: forma.querySelector(".arn path") || forma.querySelector(".arn"), arnTxt: forma.querySelector(".arn-txt") };
+      A[a.id] = { callout, g, forma, ini, kfs: [], fase: k * 1.7, arn: forma.querySelector(".arn path") || forma.querySelector(".arn"), arnTxt: forma.querySelector(".arn-txt") };
     });
     // fotogramas clave desde las frases
     const efectos = [], rotulos = [], camaras = [];
@@ -224,6 +258,15 @@
         a.g.setAttribute("opacity", Math.max(0, Math.min(1, c.o)));
         if (a.arn) { const L = a.arn.getTotalLength(); a.arn.style.strokeDasharray = L; a.arn.style.strokeDashoffset = L * (1 - c.crece); }
         if (a.arnTxt) a.arnTxt.setAttribute("opacity", Math.min(1, c.crece * 3));
+        if (a.callout) {
+          const C = a.callout, lx = c.vx + C.off[0] * c.s, ly = c.vy + C.off[1] * (C.lado === "arriba" ? 1 : c.s);
+          C.tx.setAttribute("x", lx + (C.lado === "der" ? 4 : C.lado === "izq" ? -4 : 0)); C.tx.setAttribute("y", ly);
+          const ex = C.lado === "der" ? c.vx + C.R * .8 * c.s : C.lado === "izq" ? c.vx - C.R * .8 * c.s : c.vx;
+          const ey = C.lado === "arriba" ? ly + 12 : C.lado === "abajo" ? c.vy + C.R * c.s : C.cadena ? c.vy - 120 : c.vy - C.R * .5 * c.s;
+          C.ln.setAttribute("x1", ex); C.ln.setAttribute("y1", ey); C.ln.setAttribute("x2", lx); C.ln.setAttribute("y2", ly + (C.lado === "abajo" ? -12 : C.lado === "arriba" ? 0 : 4));
+          C.gg.setAttribute("opacity", Math.max(0, Math.min(1, c.o)));
+          if (C.lado === "arriba") C.ln.setAttribute("opacity", 0); // encima: sin raya (el nombre ya está justo encima)
+        }
       });
       efectos.forEach(f => {
         const q = (lt - f.t) / (f.dur || 0.9);

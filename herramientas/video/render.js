@@ -31,6 +31,23 @@ const tts = require("./tts.js");
 // Texto que se lee: sin marcas de formato
 const limpio = s => s.replace(/\*\*/g, "").replace(/\[(?:verde|morado|naranja|rojo|azul)\]|\[\/\]/g, "");
 
+async function vocesEscena(voz) { // edge: una escena de un tirón, con tiempos por frase
+  const trabajos = guion.escenas.map((e, i) => {
+    const beats = e.beats.map(b => tts.paraLeer(limpio(b.lee || b.texto)));
+    const h = crypto.createHash("sha1").update(JSON.stringify([voz, beats])).digest("hex").slice(0, 16);
+    return { i, beats, mp3: path.join(TRABAJO, "voz", h + ".mp3"), json: path.join(TRABAJO, "voz", h + ".json") };
+  });
+  const pend = trabajos.filter(t => !fs.existsSync(t.json));
+  console.log(`   ${trabajos.length} escenas (${pend.length} nuevas, el resto en caché)`);
+  if (pend.length) {
+    if (spawnSync("python3", ["-c", "import edge_tts"]).status !== 0) spawnSync("pip", ["install", "-q", "edge-tts"], { stdio: "inherit" });
+    const r = spawnSync("python3", [path.join(AQUI, "tts_edge.py"), voz.voz || "es-ES-AlvaroNeural", voz.velocidad || "+5%"],
+      { input: JSON.stringify(pend), encoding: "utf8", stdio: ["pipe", "inherit", "inherit"], env: { ...process.env, SSL_CERT_FILE: process.env.SSL_CERT_FILE || "/root/.ccr/ca-bundle.crt" } });
+    if (r.status !== 0) throw new Error("La voz (edge) falló");
+  }
+  return trabajos.map(t => ({ ...t, tiempos: JSON.parse(fs.readFileSync(t.json, "utf8")).beats }));
+}
+
 async function voces() {
   const voz = guion.voz || { motor: "kokoro", voz: "em_alex" };
   const trabajos = [];
@@ -53,7 +70,8 @@ async function main() {
   console.log(`Guion: ${guion.escenas.length} escenas, ${guion.escenas.reduce((n, e) => n + e.beats.length, 0)} frases`);
   const PREVIA = flag("--previa");
   console.log(PREVIA ? "1) Previa: sin voz (3,5 s por frase)" : "1) Voz");
-  const trabajos = PREVIA ? [] : await voces();
+  const POR_ESCENA = !PREVIA && (guion.voz || {}).motor === "edge";
+  const trabajos = PREVIA ? [] : POR_ESCENA ? await vocesEscena(guion.voz) : await voces();
 
   console.log("2) Línea temporal y audio");
   const silencio = s => Buffer.alloc(Math.round(s * RATE) * 2);
@@ -63,6 +81,18 @@ async function main() {
   const srt = [];
   guion.escenas.forEach((e, i) => {
     const L = { ini: t, beats: [] };
+    if (POR_ESCENA) { // audio continuo de la escena; las frases se colocan con sus marcas de tiempo
+      const T = trabajos[i], buf = pcm(T.mp3), d = buf.length / 2 / RATE;
+      e.beats.forEach((b, j) => {
+        const [a, z] = T.tiempos[j] || [0, d];
+        L.beats.push({ ini: t + a, fin: t + Math.max(z, a + 0.3) });
+        srt.push({ ini: t + a, fin: t + z, texto: limpio(b.texto) });
+      });
+      trozos.push(buf); t += d;
+      const extra = Math.max(PAUSA_ESCENA, (e.minimo || 0) - (t - L.ini));
+      trozos.push(silencio(extra)); t += extra;
+      L.fin = t; linea.escenas.push(L); return;
+    }
     e.beats.forEach((b, j) => {
       const buf = PREVIA ? silencio(3.5) : pcm(trabajos.find(x => x.i === i && x.j === j).wav);
       const d = buf.length / 2 / RATE;
@@ -100,26 +130,44 @@ async function main() {
     run("ffmpeg", ["-v", "error", "-y", "-pattern_type", "glob", "-i", path.join(dir, "e*.png"), "-vf", "scale=640:360,tile=2x" + Math.ceil(linea.escenas.length / 2), path.join(TRABAJO, "previa.png")]);
     await nav.close(); console.log("Previa: " + path.join(TRABAJO, "previa.png")); return;
   }
-  const ff = spawn("ffmpeg", ["-v", "error", "-y",
-    "-f", "image2pipe", "-framerate", String(FPS), "-c:v", "mjpeg", "-i", "-",
-    "-f", "s16le", "-ar", String(RATE), "-ac", "1", "-i", audioRaw,
-    "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p", "-r", String(FPS),
-    "-c:a", "aac", "-b:a", "160k", "-af", "loudnorm=I=-16:TP=-1.5", "-shortest", "-movflags", "+faststart", SALIDA],
-    { stdio: ["pipe", "inherit", "inherit"] });
-  const N = Math.ceil(total * FPS);
-  const t0 = Date.now();
-  for (let f = 0; f < N; f++) {
-    await pag.evaluate(tt => window.situa(tt), f / FPS);
-    const img = await pag.screenshot({ type: "jpeg", quality: 92 });
-    if (!ff.stdin.write(img)) await new Promise(r => ff.stdin.once("drain", r));
-    if (f % (FPS * 20) === 0 && f) {
-      const v = f / ((Date.now() - t0) / 1000);
-      process.stdout.write(`   ${Math.round(100 * f / N)} %  (${v.toFixed(1)} fps, quedan ~${Math.round((N - f) / v / 60)} min)\n`);
-    }
-  }
-  ff.stdin.end();
-  await new Promise(r => ff.on("close", r));
   await nav.close();
+  // Fotogramas EN PARALELO: cada hilo abre su navegador y fabrica un tramo de vídeo; al final se unen.
+  const N = Math.ceil(total * FPS);
+  const H = Math.max(1, +opt("--hilos", guion.hilos || require("os").cpus().length));
+  const CRF = String(opt("--crf", guion.crf || 25));
+  const t0 = Date.now(); let hechos = 0, ultimo = 0;
+  async function tramo(k) {
+    const a = Math.floor(k * N / H), b = Math.floor((k + 1) * N / H);
+    const seg = path.join(TRABAJO, `tramo_${k}.mp4`);
+    const nv = await chromium.launch({ executablePath: fs.existsSync("/opt/pw-browsers/chromium") ? "/opt/pw-browsers/chromium" : undefined, args: ["--no-sandbox", "--disable-gpu", "--font-render-hinting=none"] });
+    const pg = await nv.newPage({ viewport: { width: 1280, height: 720 }, deviceScaleFactor: 1 });
+    await pg.goto("file://" + path.join(AQUI, "escena.html"));
+    await pg.evaluate(([g, l]) => window.inicia(g, l), [guion, linea]);
+    await pg.waitForTimeout(300);
+    const ff = spawn("ffmpeg", ["-v", "error", "-y", "-f", "image2pipe", "-framerate", String(FPS), "-c:v", "mjpeg", "-i", "-",
+      "-c:v", "libx264", "-preset", "veryfast", "-tune", "animation", "-crf", CRF, "-pix_fmt", "yuv420p", "-r", String(FPS), "-threads", "1", seg],
+      { stdio: ["pipe", "inherit", "inherit"] });
+    for (let f = a; f < b; f++) {
+      await pg.evaluate(tt => window.situa(tt), f / FPS);
+      const img = await pg.screenshot({ type: "jpeg", quality: 90 });
+      if (!ff.stdin.write(img)) await new Promise(r => ff.stdin.once("drain", r));
+      hechos++;
+      if (hechos - ultimo >= FPS * 30) {
+        ultimo = hechos; const v = hechos / ((Date.now() - t0) / 1000);
+        process.stdout.write(`   ${Math.round(100 * hechos / N)} %  (${v.toFixed(0)} fps con ${H} hilos, quedan ~${Math.round((N - hechos) / v / 60)} min)\n`);
+      }
+    }
+    ff.stdin.end(); await new Promise(r => ff.on("close", r)); await nv.close();
+    return seg;
+  }
+  const tramos = await Promise.all([...Array(H).keys()].map(tramo));
+  const lista = path.join(TRABAJO, "tramos.txt");
+  fs.writeFileSync(lista, tramos.map(s => `file '${s}'`).join("\n"));
+  run("ffmpeg", ["-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", lista,
+    "-f", "s16le", "-ar", String(RATE), "-ac", "1", "-i", audioRaw,
+    "-c:v", "copy", "-c:a", "aac", "-b:a", "128k", "-af", "loudnorm=I=-16:TP=-1.5", "-shortest", "-movflags", "+faststart", SALIDA]);
+  tramos.forEach(s => fs.unlinkSync(s));
+  console.log(`   fotogramas en ${Math.round((Date.now() - t0) / 60000)} min`);
   console.log(`4) Listo: ${SALIDA}`);
 }
 main().catch(e => { console.error(e); process.exit(1); });
