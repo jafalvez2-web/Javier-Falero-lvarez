@@ -537,7 +537,7 @@ otra cosa. Al final ofrece guardar la explicación completa como archivo
 - Consecuencia: en la hoja de preguntas y en los tests añadir preguntas de **emparejamiento**.
 - **Estructura exacta del tercer test (dicha por Javier el 2026-12-02):** 30 preguntas tipo test = 5 puntos;
   emparejamiento = 2 puntos; desarrollo: 3 preguntas de cada profesor, se eligen 2, a 1,5 puntos cada una
-  (5 + 2 + 3 = 10). Las 3 de un profesor son de los Temas 11-12 (complemento) y las 3 de Gema de los Temas 13-15. Hay que llevar bien preparadas 3 o 4 preguntas de desarrollo, no todas.
+  (5 + 2 + 3 = 10). Los emparejamientos de las hojas van en TABLA de dos columnas (marca TAB: en build.py) y con las soluciones al final del documento (pedido 2026-12-02). Las 3 de un profesor son de los Temas 11-12 (complemento) y las 3 de Gema de los Temas 13-15. Hay que llevar bien preparadas 3 o 4 preguntas de desarrollo, no todas.
 
 ---
 

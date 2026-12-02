@@ -235,85 +235,123 @@ Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
 
 2. PREGUNTAS DE EMPAREJAMIENTO
 
-Relaciona cada elemento de la izquierda con uno de la derecha. Soluciones al final de cada ejercicio.
+Relaciona cada elemento de la columna A con uno de la columna B. Las soluciones están al final del documento,
+
+para que no las veas mientras lo haces.
 
 
 2.1 Vías del complemento y lo que las inicia
 
-1. Vía clásica · 2. Vía de las lectinas · 3. Vía alternativa
+ Columna A                                                Columna B
 
-a) C3b que se pega espontáneamente a la superficie del microbio · b) Complejos antígeno–
+ 1. Vía clásica                                           a) C3b que se pega espontáneamente a la
 
-anticuerpo (C1q) · c) MBL o ficolinas unidas a azúcares del microbio
+                                                          superficie del microbio
 
-    ● Soluciones: 1-b · 2-c · 3-a.
+ 2. Vía de las lectinas                                   b) Complejos antígeno–anticuerpo (C1q)
 
 
 
 7
-2.2 Convertasas
+3. Vía alternativa             c) MBL o ficolinas unidas a azúcares del
 
-1. C4b2a · 2. C3bBb · 3. C4b2a3b · 4. C3b2Bb
+                               microbio
 
-a) Convertasa de C5 de la vía alternativa · b) Convertasa de C3 de las vías clásica y de las
 
-lectinas · c) Convertasa de C5 de las vías clásica y de las lectinas · d) Convertasa de C3 de la
 
-vía alternativa
 
-    ● Soluciones: 1-b · 2-d · 3-c · 4-a.
+2.2 Convertasas
+
+Columna A                      Columna B
+
+1. C4b2a                       a) Convertasa de C5 de la vía alternativa
+
+2. C3bBb                       b) Convertasa de C3 de las vías clásica y de las
+
+                               lectinas
+
+3. C4b2a3b                     c) Convertasa de C5 de las vías clásica y de las
+
+                               lectinas
+
+4. C3b2Bb                      d) Convertasa de C3 de la vía alternativa
+
+
 
 
 2.3 Componentes y su función
 
-1. C1q · 2. MASP-2 · 3. Factor D · 4. Properdina · 5. C3b · 6. C5a · 7. C9
+Columna A                      Columna B
 
-a) Corta el factor B unido a C3b · b) Opsonina principal · c) Se une a los anticuerpos e inicia
+1. C1q                         a) Corta el factor B unido a C3b
 
-la vía clásica · d) Polimeriza y forma el poro del CAM · e) Corta C4 y C2 en la vía de las
+2. MASP-2                      b) Opsonina principal
 
-lectinas · f) Anafilatoxina más potente y quimiotáctica · g) Estabiliza la convertasa C3bBb
+3. Factor D                    c) Se une a los anticuerpos e inicia la vía clásica
 
-    ● Soluciones: 1-c · 2-e · 3-a · 4-g · 5-b · 6-f · 7-d.
+4. Properdina                  d) Polimeriza y forma el poro del CAM
 
+5. C3b                         e) Corta C4 y C2 en la vía de las lectinas
 
-2.4 Reguladores y su acción
+6. C5a                         f) Anafilatoxina más potente y quimiotáctica
 
-1. C1-INH · 2. DAF · 3. Factor I · 4. CD59
-
-a) Degrada C3b y C4b con ayuda de cofactores · b) Bloquea C1r, C1s y MASP · c) Impide la
-
-polimerización de C9 · d) Acelera la disociación de las convertasas
-
-    ● Soluciones: 1-b · 2-d · 3-a · 4-c.
-
-
-2.5 Receptores del complemento
-
-1. CR1 · 2. CR2 · 3. CR3
-
-a) Correceptor del linfocito B (C3d) y receptor del virus de Epstein-Barr · b) Integrina de
-
-fagocitos que une iC3b · c) Une C3b; transporte de inmunocomplejos en los eritrocitos
-
-    ● Soluciones: 1-c · 2-a · 3-b.
+7. C9                          g) Estabiliza la convertasa C3bBb
 
 
 
 
 8
-2.6 Deficiencias y consecuencias
+2.4 Reguladores y su acción
 
-1. C1, C2 o C4 · 2. C3 · 3. C5 a C9 · 4. C1-INH
+Columna A                          Columna B
 
-a) Infecciones solo por Neisseria · b) Angioedema hereditario · c) Enfermedad por
+1. C1-INH                          a) Degrada C3b y C4b con ayuda de cofactores
 
-inmunocomplejos (lupus) · d) Infecciones graves por bacterias piógenas y Neisseria
+2. DAF                             b) Bloquea C1r, C1s y MASP
 
-    ● Soluciones: 1-c · 2-d · 3-a · 4-b.
+3. Factor I                        c) Impide la polimerización de C9
+
+4. CD59                            d) Acelera la disociación de las convertasas
 
 
-3. PREGUNTAS TIPO TEST DE PRÁCTICA (NO HAN CAÍDO)
+
+
+2.5 Receptores del complemento
+
+Columna A                          Columna B
+
+1. CR1                             a) Correceptor del linfocito B (C3d) y receptor
+
+                                   del virus de Epstein-Barr
+
+2. CR2                             b) Integrina de fagocitos que une iC3b
+
+3. CR3                             c) Une C3b; transporte de inmunocomplejos en
+
+                                   los eritrocitos
+
+
+
+
+2.6 Deficiencias y consecuencias
+
+Columna A                          Columna B
+
+1. C1, C2 o C4                     a) Infecciones solo por Neisseria
+
+2. C3                              b) Angioedema hereditario
+
+3. C5 a C9                         c) Enfermedad por inmunocomplejos (lupus)
+
+4. C1-INH                          d) Infecciones graves por bacterias piógenas y
+
+                                   Neisseria
+
+
+
+
+9
+3. PREGUNTAS TIPO TEST DE PRÁCTICA (NO HAN CAÍDO)
 
 1. Las tres vías del complemento convergen en: a) La activación de C1. b) La formación
 
@@ -321,13 +359,13 @@ de una C3-convertasa. c) La activación de MASP-2. d) La unión del factor B. e)
 
 polimerización de C9.
 
-    ● Respuesta: b. C1 y MASP-2 son de vías concretas; C9 es el final.
+     ● Respuesta: b. C1 y MASP-2 son de vías concretas; C9 es el final.
 
 2. La convertasa de C3 de la vía clásica es: a) C3bBb. b) C4b2a. c) C4b2a3b. d) C3b2Bb. e)
 
 C5b67.
 
-    ● Respuesta: b. C3bBb es la alternativa; C4b2a3b y C3b2Bb son convertasas de C5.
+     ● Respuesta: b. C3bBb es la alternativa; C4b2a3b y C3b2Bb son convertasas de C5.
 
 3. Para activar C1q hace falta: a) Una IgG libre en el plasma. b) Una sola IgG unida al
 
@@ -335,7 +373,7 @@ antígeno. c) Al menos dos IgG unidas al antígeno, o una IgM unida al antígeno
 
 dimérica. e) Una IgM libre en el plasma.
 
-    ● Respuesta: c. Los anticuerpos libres no lo activan; varias cabezas de C1q tienen que
+     ● Respuesta: c. Los anticuerpos libres no lo activan; varias cabezas de C1q tienen que
 
          unirse a la vez.
 
@@ -345,15 +383,11 @@ covalentemente a la superficie microbiana. c) Cortar C5. d) Activar el factor D.
 
 properdina.
 
-    ● Respuesta: b. Forma enlaces éster o amida con la superficie; si reacciona con agua,
+     ● Respuesta: b. Forma enlaces éster o amida con la superficie; si reacciona con agua,
 
          se inactiva.
 
-
-
-
-9
-5. En la vía de las lectinas, la proteasa que corta C4 y C2 es: a) C1s. b) Factor D. c) MASP-
+5. En la vía de las lectinas, la proteasa que corta C4 y C2 es: a) C1s. b) Factor D. c) MASP-
 
 2. d) Factor I. e) Bb.
 
@@ -367,7 +401,9 @@ superficie bacteriana gracias a la avidez de sus múltiples CRD. c) Reconoce ác
 
 Se une a anticuerpos. e) Solo se produce durante la infección.
 
-     ● Respuesta: b. Un solo CRD tiene una afinidad muy débil.
+
+10
+     ● Respuesta: b. Un solo CRD tiene una afinidad muy débil.
 
 7. La properdina (factor P): a) Corta el factor B. b) Inhibe la convertasa C3bBb. c) Estabiliza
 
@@ -399,11 +435,7 @@ b) Factor H. c) CD59. d) C1-INH. e) Factor I.
 
         factor I degrada C3b.
 
-
-
-
-10
-11. El receptor CR2 (CD21): a) Es una integrina que une iC3b. b) Es correceptor del linfocito
+11. El receptor CR2 (CD21): a) Es una integrina que une iC3b. b) Es correceptor del linfocito
 
 B y receptor del virus de Epstein-Barr. c) Transporta inmunocomplejos en los eritrocitos. d)
 
@@ -417,7 +449,11 @@ Une C1q. e) Es receptor de C5a.
 
      ● Respuesta: c. C3a es intermedia y C4a débil.
 
-13. Una deficiencia de C1, C2 o C4 se asocia sobre todo a: a) Infecciones solo por
+
+
+
+11
+13. Una deficiencia de C1, C2 o C4 se asocia sobre todo a: a) Infecciones solo por
 
 Neisseria. b) Enfermedad por inmunocomplejos (como el lupus). c) Angioedema
 
@@ -444,5 +480,23 @@ anticuerpo: a) Anti-C3. b) Anti-C5. c) Anti-C1q. d) Anti-factor B. e) Anti-C5aR.
 
 
 
-11
+12
+SOLUCIONES DE LOS EJERCICIOS DE EMPAREJAMIENTO
+
+2.1 Vías del complemento y lo que las inicia: 1-b · 2-c · 3-a.
+
+2.2 Convertasas: 1-b · 2-d · 3-c · 4-a.
+
+2.3 Componentes y su función: 1-c · 2-e · 3-a · 4-g · 5-b · 6-f · 7-d.
+
+2.4 Reguladores y su acción: 1-b · 2-d · 3-a · 4-c.
+
+2.5 Receptores del complemento: 1-c · 2-a · 3-b.
+
+2.6 Deficiencias y consecuencias: 1-c · 2-d · 3-a · 4-b.
+
+
+
+
+13
 

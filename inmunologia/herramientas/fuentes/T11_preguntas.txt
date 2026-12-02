@@ -50,31 +50,38 @@ N: Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
 IMG: inmunologia/herramientas/fuentes/esquemas/T11_reguladores.png | | 16
 
 H1: 2. PREGUNTAS DE EMPAREJAMIENTO
-N: Relaciona cada elemento de la izquierda con uno de la derecha. Soluciones al final de cada ejercicio.
+N: Relaciona cada elemento de la columna A con uno de la columna B. Las soluciones están al final del documento, para que no las veas mientras lo haces.
 H2: 2.1 Vías del complemento y lo que las inicia
-P: **1.** Vía clásica · **2.** Vía de las lectinas · **3.** Vía alternativa
-P: **a)** C3b que se pega espontáneamente a la superficie del microbio · **b)** Complejos antígeno–anticuerpo (C1q) · **c)** MBL o ficolinas unidas a azúcares del microbio
-B: **Soluciones:** 1-b · 2-c · 3-a.
+TAB: **1.** Vía clásica | **a)** C3b que se pega espontáneamente a la superficie del microbio
+TAB: **2.** Vía de las lectinas | **b)** Complejos antígeno–anticuerpo (C1q)
+TAB: **3.** Vía alternativa | **c)** MBL o ficolinas unidas a azúcares del microbio
 H2: 2.2 Convertasas
-P: **1.** C4b2a · **2.** C3bBb · **3.** C4b2a3b · **4.** C3b2Bb
-P: **a)** Convertasa de C5 de la vía alternativa · **b)** Convertasa de C3 de las vías clásica y de las lectinas · **c)** Convertasa de C5 de las vías clásica y de las lectinas · **d)** Convertasa de C3 de la vía alternativa
-B: **Soluciones:** 1-b · 2-d · 3-c · 4-a.
+TAB: **1.** C4b2a | **a)** Convertasa de C5 de la vía alternativa
+TAB: **2.** C3bBb | **b)** Convertasa de C3 de las vías clásica y de las lectinas
+TAB: **3.** C4b2a3b | **c)** Convertasa de C5 de las vías clásica y de las lectinas
+TAB: **4.** C3b2Bb | **d)** Convertasa de C3 de la vía alternativa
 H2: 2.3 Componentes y su función
-P: **1.** C1q · **2.** MASP-2 · **3.** Factor D · **4.** Properdina · **5.** C3b · **6.** C5a · **7.** C9
-P: **a)** Corta el factor B unido a C3b · **b)** Opsonina principal · **c)** Se une a los anticuerpos e inicia la vía clásica · **d)** Polimeriza y forma el poro del CAM · **e)** Corta C4 y C2 en la vía de las lectinas · **f)** Anafilatoxina más potente y quimiotáctica · **g)** Estabiliza la convertasa C3bBb
-B: **Soluciones:** 1-c · 2-e · 3-a · 4-g · 5-b · 6-f · 7-d.
+TAB: **1.** C1q | **a)** Corta el factor B unido a C3b
+TAB: **2.** MASP-2 | **b)** Opsonina principal
+TAB: **3.** Factor D | **c)** Se une a los anticuerpos e inicia la vía clásica
+TAB: **4.** Properdina | **d)** Polimeriza y forma el poro del CAM
+TAB: **5.** C3b | **e)** Corta C4 y C2 en la vía de las lectinas
+TAB: **6.** C5a | **f)** Anafilatoxina más potente y quimiotáctica
+TAB: **7.** C9 | **g)** Estabiliza la convertasa C3bBb
 H2: 2.4 Reguladores y su acción
-P: **1.** C1-INH · **2.** DAF · **3.** Factor I · **4.** CD59
-P: **a)** Degrada C3b y C4b con ayuda de cofactores · **b)** Bloquea C1r, C1s y MASP · **c)** Impide la polimerización de C9 · **d)** Acelera la disociación de las convertasas
-B: **Soluciones:** 1-b · 2-d · 3-a · 4-c.
+TAB: **1.** C1-INH | **a)** Degrada C3b y C4b con ayuda de cofactores
+TAB: **2.** DAF | **b)** Bloquea C1r, C1s y MASP
+TAB: **3.** Factor I | **c)** Impide la polimerización de C9
+TAB: **4.** CD59 | **d)** Acelera la disociación de las convertasas
 H2: 2.5 Receptores del complemento
-P: **1.** CR1 · **2.** CR2 · **3.** CR3
-P: **a)** Correceptor del linfocito B (C3d) y receptor del virus de Epstein-Barr · **b)** Integrina de fagocitos que une iC3b · **c)** Une C3b; transporte de inmunocomplejos en los eritrocitos
-B: **Soluciones:** 1-c · 2-a · 3-b.
+TAB: **1.** CR1 | **a)** Correceptor del linfocito B (C3d) y receptor del virus de Epstein-Barr
+TAB: **2.** CR2 | **b)** Integrina de fagocitos que une iC3b
+TAB: **3.** CR3 | **c)** Une C3b; transporte de inmunocomplejos en los eritrocitos
 H2: 2.6 Deficiencias y consecuencias
-P: **1.** C1, C2 o C4 · **2.** C3 · **3.** C5 a C9 · **4.** C1-INH
-P: **a)** Infecciones solo por Neisseria · **b)** Angioedema hereditario · **c)** Enfermedad por inmunocomplejos (lupus) · **d)** Infecciones graves por bacterias piógenas y Neisseria
-B: **Soluciones:** 1-c · 2-d · 3-a · 4-b.
+TAB: **1.** C1, C2 o C4 | **a)** Infecciones solo por Neisseria
+TAB: **2.** C3 | **b)** Angioedema hereditario
+TAB: **3.** C5 a C9 | **c)** Enfermedad por inmunocomplejos (lupus)
+TAB: **4.** C1-INH | **d)** Infecciones graves por bacterias piógenas y Neisseria
 
 H1: 3. PREGUNTAS TIPO TEST DE PRÁCTICA (NO HAN CAÍDO)
 P: **1. Las tres vías del complemento convergen en:** a) La activación de C1. b) La formación de una C3-convertasa. c) La activación de MASP-2. d) La unión del factor B. e) La polimerización de C9.
@@ -107,3 +114,12 @@ P: **14. Los genes de C4, C2 y factor B se encuentran en:** a) El cromosoma X. b
 B: **Respuesta: b.** Por eso las convertasas C4b2a y C3bBb se parecen.
 P: **15. El eculizumab, usado en la hemoglobinuria paroxística nocturna, es un anticuerpo:** a) Anti-C3. b) Anti-C5. c) Anti-C1q. d) Anti-factor B. e) Anti-C5aR.
 B: **Respuesta: b.** Impide el corte de C5 y la formación del CAM.
+
+PB:
+H1: SOLUCIONES DE LOS EJERCICIOS DE EMPAREJAMIENTO
+P: **2.1 Vías del complemento y lo que las inicia:** 1-b · 2-c · 3-a.
+P: **2.2 Convertasas:** 1-b · 2-d · 3-c · 4-a.
+P: **2.3 Componentes y su función:** 1-c · 2-e · 3-a · 4-g · 5-b · 6-f · 7-d.
+P: **2.4 Reguladores y su acción:** 1-b · 2-d · 3-a · 4-c.
+P: **2.5 Receptores del complemento:** 1-c · 2-a · 3-b.
+P: **2.6 Deficiencias y consecuencias:** 1-c · 2-d · 3-a · 4-b.

@@ -50,27 +50,38 @@ N: Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
 IMG: inmunologia/herramientas/fuentes/esquemas/T13_tres_senales.png | | 14
 
 H1: 2. PREGUNTAS DE EMPAREJAMIENTO
-N: Relaciona cada elemento de la izquierda con uno de la derecha. Soluciones al final de cada ejercicio.
+N: Relaciona cada elemento de la columna A con uno de la columna B. Las soluciones están al final del documento, para que no las veas mientras lo haces.
 H2: 2.1 Citocina y su función principal
-P: **1.** TNF · **2.** IL-6 · **3.** IL-2 · **4.** IL-7 · **5.** IL-5 · **6.** IL-10 · **7.** CXCL8 · **8.** IL-12
-P: **a)** Supervivencia de los linfocitos T vírgenes · **b)** Recluta neutrófilos · **c)** Activa el endotelio; en exceso, shock séptico · **d)** Frena a macrófagos y dendríticas · **e)** Proteínas de fase aguda en el hígado · **f)** Expansión clonal de los linfocitos T · **g)** Diferenciación a Th1 · **h)** Activa a los eosinófilos
-B: **Soluciones:** 1-c · 2-e · 3-f · 4-a · 5-h · 6-d · 7-b · 8-g.
+TAB: **1.** TNF | **a)** Supervivencia de los linfocitos T vírgenes
+TAB: **2.** IL-6 | **b)** Recluta neutrófilos
+TAB: **3.** IL-2 | **c)** Activa el endotelio; en exceso, shock séptico
+TAB: **4.** IL-7 | **d)** Frena a macrófagos y dendríticas
+TAB: **5.** IL-5 | **e)** Proteínas de fase aguda en el hígado
+TAB: **6.** IL-10 | **f)** Expansión clonal de los linfocitos T
+TAB: **7.** CXCL8 | **g)** Diferenciación a Th1
+TAB: **8.** IL-12 | **h)** Activa a los eosinófilos
 H2: 2.2 Citocina y célula que la fabrica
-P: **1.** IFN tipo I · **2.** IFN-γ · **3.** IL-2 · **4.** IL-17 · **5.** IL-4
-P: **a)** Th17 · **b)** El propio linfocito T activado · **c)** Células infectadas y dendríticas plasmacitoides · **d)** Th2 · **e)** NK y Th1
-B: **Soluciones:** 1-c · 2-e · 3-b · 4-a · 5-d.
+TAB: **1.** IFN tipo I | **a)** Th17
+TAB: **2.** IFN-γ | **b)** El propio linfocito T activado
+TAB: **3.** IL-2 | **c)** Células infectadas y dendríticas plasmacitoides
+TAB: **4.** IL-17 | **d)** Th2
+TAB: **5.** IL-4 | **e)** NK y Th1
 H2: 2.3 Receptor y vía de señalización
-P: **1.** Receptores de clase I y II · **2.** Receptor de la IL-1 · **3.** Receptor del TNF (TNFR1) · **4.** Receptores de quimiocinas
-P: **a)** Proteína G: migración · **b)** JAK–STAT · **c)** MyD88 → NF-κB, como los TLR · **d)** NF-κB o caspasa-8 (muerte)
-B: **Soluciones:** 1-b · 2-c · 3-d · 4-a.
+TAB: **1.** Receptores de clase I y II | **a)** Proteína G: migración
+TAB: **2.** Receptor de la IL-1 | **b)** JAK–STAT
+TAB: **3.** Receptor del TNF (TNFR1) | **c)** MyD88 → NF-κB, como los TLR
+TAB: **4.** Receptores de quimiocinas | **d)** NF-κB o caspasa-8 (muerte)
 H2: 2.4 Propiedades de las citocinas
-P: **1.** Pleiotropismo · **2.** Redundancia · **3.** Sinergia · **4.** Antagonismo · **5.** Cascada
-P: **a)** IFN-γ bloquea el cambio a IgE inducido por IL-4 · **b)** IL-4 + IL-5 inducen más IgE que por separado · **c)** IL-4 actúa sobre B y sobre mastocitos · **d)** IL-2, IL-4 e IL-5 hacen proliferar al B · **e)** IFN-γ → macrófago → IL-12 → más Th1
-B: **Soluciones:** 1-c · 2-d · 3-b · 4-a · 5-e.
+TAB: **1.** Pleiotropismo | **a)** IFN-γ bloquea el cambio a IgE inducido por IL-4
+TAB: **2.** Redundancia | **b)** IL-4 + IL-5 inducen más IgE que por separado
+TAB: **3.** Sinergia | **c)** IL-4 actúa sobre B y sobre mastocitos
+TAB: **4.** Antagonismo | **d)** IL-2, IL-4 e IL-5 hacen proliferar al B
+TAB: **5.** Cascada | **e)** IFN-γ → macrófago → IL-12 → más Th1
 H2: 2.5 Modo de acción
-P: **1.** Endocrino · **2.** Paracrino · **3.** Autocrino · **4.** Por contacto
-P: **a)** IL-2 sobre el mismo linfocito que la fabrica · **b)** FasL sobre Fas · **c)** IL-6 sobre el hígado desde un foco lejano · **d)** Citocina sobre las células vecinas
-B: **Soluciones:** 1-c · 2-d · 3-a · 4-b.
+TAB: **1.** Endocrino | **a)** IL-2 sobre el mismo linfocito que la fabrica
+TAB: **2.** Paracrino | **b)** FasL sobre Fas
+TAB: **3.** Autocrino | **c)** IL-6 sobre el hígado desde un foco lejano
+TAB: **4.** Por contacto | **d)** Citocina sobre las células vecinas
 
 H1: 3. PREGUNTAS DE PRÁCTICA (NO HAN CAÍDO)
 H2: 3.1 Preguntas de desarrollo
@@ -139,3 +150,11 @@ P: **14. En la extravasación del neutrófilo, la adhesión firme se debe a:** a
 B: **Respuesta: b.** Las selectinas hacen el rodamiento, la CXCL8 activa las integrinas y después viene la diapédesis.
 P: **15. La trans-señalización de la IL-6:** a) Usa el receptor de membrana del hígado. b) Usa el receptor soluble y puede activar a cualquier célula. c) Es antiinflamatoria. d) Solo actúa en el hígado. e) Solo actúa sobre los neutrófilos.
 B: **Respuesta: b.** La clásica usa el receptor de membrana y es antiinflamatoria; la trans-señalización amplía el alcance y es proinflamatoria.
+
+PB:
+H1: SOLUCIONES DE LOS EJERCICIOS DE EMPAREJAMIENTO
+P: **2.1 Citocina y su función principal:** 1-c · 2-e · 3-f · 4-a · 5-h · 6-d · 7-b · 8-g.
+P: **2.2 Citocina y célula que la fabrica:** 1-c · 2-e · 3-b · 4-a · 5-d.
+P: **2.3 Receptor y vía de señalización:** 1-b · 2-c · 3-d · 4-a.
+P: **2.4 Propiedades de las citocinas:** 1-c · 2-d · 3-b · 4-a · 5-e.
+P: **2.5 Modo de acción:** 1-c · 2-d · 3-a · 4-b.

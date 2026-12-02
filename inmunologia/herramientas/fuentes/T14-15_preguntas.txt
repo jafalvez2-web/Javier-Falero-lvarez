@@ -73,35 +73,51 @@ P: El destino de un linfocito depende de su **código de homing**, la combinaci�
 P: Cuando se activa, **cambia su código**: **pierde CD62L y CCR7**, de modo que deja de entrar en los ganglios, y adquiere ligandos de la **E- y la P-selectina** del endotelio activado, receptores de **quimiocinas inflamatorias** y la integrina **VLA-4**, que se une a **VCAM-1** del endotelio inflamado. Por eso el efector va a los **tejidos inflamados** donde está la infección. Además, el código depende de dónde se activó: los activados en el intestino adquieren **α4β7** (que se une a MAdCAM-1), y los activados en la piel adquieren **CLA**, de modo que cada efector vuelve a su tipo de tejido.
 
 H1: 3. PREGUNTAS DE EMPAREJAMIENTO (FORMATO DEL TERCER TEST)
-N: Relaciona cada elemento de la izquierda con uno de la derecha. Las soluciones están al final de cada ejercicio.
+N: Relaciona cada elemento de la columna A con uno de la columna B. Las soluciones están al final del documento, para que no las veas mientras lo haces.
 H2: 3.1 Moléculas de adhesión y sus ligandos
-P: **1.** L-selectina (CD62L) · **2.** LFA-1 · **3.** VLA-4 · **4.** α4β7 · **5.** CCR7 · **6.** CXCR5 · **7.** CD2
-P: **a)** VCAM-1 del endotelio inflamado · **b)** CCL19 y CCL21 · **c)** ICAM-1 · **d)** PNAd de las HEV · **e)** CD58 (LFA-3) · **f)** MAdCAM-1 del endotelio intestinal · **g)** CXCL13
-B: **Soluciones:** 1-d · 2-c · 3-a · 4-f · 5-b · 6-g · 7-e.
+TAB: **1.** L-selectina (CD62L) | **a)** VCAM-1 del endotelio inflamado
+TAB: **2.** LFA-1 | **b)** CCL19 y CCL21
+TAB: **3.** VLA-4 | **c)** ICAM-1
+TAB: **4.** α4β7 | **d)** PNAd de las HEV
+TAB: **5.** CCR7 | **e)** CD58 (LFA-3)
+TAB: **6.** CXCR5 | **f)** MAdCAM-1 del endotelio intestinal
+TAB: **7.** CD2 | **g)** CXCL13
 H2: 3.2 Poblaciones CD4 y su factor de transcripción
-P: **1.** Th1 · **2.** Th2 · **3.** Th17 · **4.** Tfh · **5.** Treg
-P: **a)** GATA-3 · **b)** FoxP3 · **c)** T-bet · **d)** Bcl-6 · **e)** RORγt
-B: **Soluciones:** 1-c · 2-a · 3-e · 4-d · 5-b.
+TAB: **1.** Th1 | **a)** GATA-3
+TAB: **2.** Th2 | **b)** FoxP3
+TAB: **3.** Th17 | **c)** T-bet
+TAB: **4.** Tfh | **d)** Bcl-6
+TAB: **5.** Treg | **e)** RORγt
 H2: 3.3 Poblaciones CD4 y las citocinas que las inducen
-P: **1.** Th1 · **2.** Th2 · **3.** Th17 · **4.** Tfh · **5.** Treg periférico
-P: **a)** IL-4 · **b)** TGF-β con IL-2 · **c)** IL-12 (e IFN-γ) · **d)** IL-6 con TGF-β (IL-23 lo mantiene) · **e)** IL-6 e IL-21, con ICOS
-B: **Soluciones:** 1-c · 2-a · 3-d · 4-e · 5-b.
+TAB: **1.** Th1 | **a)** IL-4
+TAB: **2.** Th2 | **b)** TGF-β con IL-2
+TAB: **3.** Th17 | **c)** IL-12 (e IFN-γ)
+TAB: **4.** Tfh | **d)** IL-6 con TGF-β (IL-23 lo mantiene)
+TAB: **5.** Treg periférico | **e)** IL-6 e IL-21, con ICOS
 H2: 3.4 Poblaciones CD4 y su función
-P: **1.** Th1 · **2.** Th2 · **3.** Th17 · **4.** Tfh · **5.** Treg
-P: **a)** Ayuda a los linfocitos B en el centro germinal (IL-21, CD40L) · **b)** Frena la respuesta (CTLA-4, IL-10, TGF-β, consumo de IL-2) · **c)** Activa al macrófago frente a microbios intracelulares (IFN-γ) · **d)** Defensa frente a helmintos y alergia (IL-4, IL-5, IL-13) · **e)** Recluta neutrófilos frente a bacterias y hongos extracelulares (IL-17, IL-22)
-B: **Soluciones:** 1-c · 2-d · 3-e · 4-a · 5-b.
+TAB: **1.** Th1 | **a)** Ayuda a los linfocitos B en el centro germinal (IL-21, CD40L)
+TAB: **2.** Th2 | **b)** Frena la respuesta (CTLA-4, IL-10, TGF-β, consumo de IL-2)
+TAB: **3.** Th17 | **c)** Activa al macrófago frente a microbios intracelulares (IFN-γ)
+TAB: **4.** Tfh | **d)** Defensa frente a helmintos y alergia (IL-4, IL-5, IL-13)
+TAB: **5.** Treg | **e)** Recluta neutrófilos frente a bacterias y hongos extracelulares (IL-17, IL-22)
 H2: 3.5 Pasos de la extravasación y moléculas
-P: **1.** Rodamiento · **2.** Activación · **3.** Adhesión firme · **4.** Diapédesis
-P: **a)** Integrinas en alta afinidad (LFA-1–ICAM-1) · **b)** Selectinas y sus ligandos glucídicos · **c)** Paso entre las células endoteliales · **d)** Quimiocina unida a su receptor acoplado a proteína G
-B: **Soluciones:** 1-b · 2-d · 3-a · 4-c.
+TAB: **1.** Rodamiento | **a)** Integrinas en alta afinidad (LFA-1–ICAM-1)
+TAB: **2.** Activación | **b)** Selectinas y sus ligandos glucídicos
+TAB: **3.** Adhesión firme | **c)** Paso entre las células endoteliales
+TAB: **4.** Diapédesis | **d)** Quimiocina unida a su receptor acoplado a proteína G
 H2: 3.6 Moléculas de la activación T y su papel
-P: **1.** CD28 · **2.** CTLA-4 · **3.** PD-1 · **4.** CD25 · **5.** CD69 · **6.** CD40L
-P: **a)** Retiene al linfocito activado en el ganglio · **b)** Compite con CD28 por B7 y quita la coestimulación · **c)** Licencia a la APC al unirse a CD40 · **d)** Coestimulación al unirse a B7 · **e)** Receptor inhibidor de la fase efectora; marca el agotamiento · **f)** Cadena α del receptor de alta afinidad de la IL-2
-B: **Soluciones:** 1-d · 2-b · 3-e · 4-f · 5-a · 6-c.
+TAB: **1.** CD28 | **a)** Retiene al linfocito activado en el ganglio
+TAB: **2.** CTLA-4 | **b)** Compite con CD28 por B7 y quita la coestimulación
+TAB: **3.** PD-1 | **c)** Licencia a la APC al unirse a CD40
+TAB: **4.** CD25 | **d)** Coestimulación al unirse a B7
+TAB: **5.** CD69 | **e)** Receptor inhibidor de la fase efectora; marca el agotamiento
+TAB: **6.** CD40L | **f)** Cadena α del receptor de alta afinidad de la IL-2
 H2: 3.7 Linfocitos T no convencionales y de memoria
-P: **1.** T γδ · **2.** iNKT · **3.** MAIT · **4.** T de memoria central (TCM) · **5.** T residente en tejido (TRM)
-P: **a)** Reconoce lípidos presentados por CD1d · **b)** Reconoce metabolitos microbianos presentados por MR1 · **c)** Expresa CD69 y se queda fijo en un tejido · **d)** Reconoce señales de estrés sin depender del MHC clásico · **e)** Conserva CCR7 y CD62L y recircula por los ganglios
-B: **Soluciones:** 1-d · 2-a · 3-b · 4-e · 5-c.
+TAB: **1.** T γδ | **a)** Reconoce lípidos presentados por CD1d
+TAB: **2.** iNKT | **b)** Reconoce metabolitos microbianos presentados por MR1
+TAB: **3.** MAIT | **c)** Expresa CD69 y se queda fijo en un tejido
+TAB: **4.** T de memoria central (TCM) | **d)** Reconoce señales de estrés sin depender del MHC clásico
+TAB: **5.** T residente en tejido (TRM) | **e)** Conserva CCR7 y CD62L y recircula por los ganglios
 
 H1: 4. PREGUNTAS TIPO TEST DE PRÁCTICA
 N: Del estilo "¿qué pasaría si…?", que es como la profesora dice que se comprueba si se ha entendido.
@@ -137,3 +153,13 @@ P: **15. ¿Por qué el CD4 puede ser necesario para activar al CD8?** a) Porque 
 B: **Respuesta: b.** También puede aportar IL-2.
 P: **16. ¿Qué citocina es especialmente importante para la supervivencia de los linfocitos T vírgenes y de memoria?** a) IL-4. b) IL-7. c) IL-17. d) IL-10. e) IL-5.
 B: **Respuesta: b.** La profesora la cita expresamente; la IL-15 ayuda a los CD8 de memoria.
+
+PB:
+H1: SOLUCIONES DE LOS EJERCICIOS DE EMPAREJAMIENTO
+P: **3.1 Moléculas de adhesión y sus ligandos:** 1-d · 2-c · 3-a · 4-f · 5-b · 6-g · 7-e.
+P: **3.2 Poblaciones CD4 y su factor de transcripción:** 1-c · 2-a · 3-e · 4-d · 5-b.
+P: **3.3 Poblaciones CD4 y las citocinas que las inducen:** 1-c · 2-a · 3-d · 4-e · 5-b.
+P: **3.4 Poblaciones CD4 y su función:** 1-c · 2-d · 3-e · 4-a · 5-b.
+P: **3.5 Pasos de la extravasación y moléculas:** 1-b · 2-d · 3-a · 4-c.
+P: **3.6 Moléculas de la activación T y su papel:** 1-d · 2-b · 3-e · 4-f · 5-a · 6-c.
+P: **3.7 Linfocitos T no convencionales y de memoria:** 1-d · 2-a · 3-b · 4-e · 5-c.

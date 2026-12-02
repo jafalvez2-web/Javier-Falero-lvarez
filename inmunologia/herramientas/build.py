@@ -12,6 +12,7 @@ Marcas de línea en la fuente (una por línea; las líneas en blanco se ignoran)
   N:   nota en cursiva gris (aclaraciones tipo "completado: no está en las diapositivas")
   IMG: ruta | pie de figura | ancho_cm (opcional, por defecto 15)
   PB:  salto de página
+  TAB: celda izquierda | celda derecha   (filas seguidas forman una tabla de dos columnas)
 Dentro del texto: **negrita**.
 """
 import re
@@ -71,18 +72,55 @@ def viñeta(doc, texto, nivel):
     runs(p, texto)
 
 
+def _borde(celda, color="9AA6C8"):
+    tcPr = celda._tc.get_or_add_tcPr()
+    bordes = OxmlElement("w:tcBorders")
+    for lado in ("top", "left", "bottom", "right"):
+        b = OxmlElement(f"w:{lado}"); b.set(qn("w:val"), "single"); b.set(qn("w:sz"), "4"); b.set(qn("w:color"), color)
+        bordes.append(b)
+    tcPr.append(bordes)
+
+
+def _fondo(celda, color):
+    tcPr = celda._tc.get_or_add_tcPr()
+    sh = OxmlElement("w:shd"); sh.set(qn("w:val"), "clear"); sh.set(qn("w:color"), "auto"); sh.set(qn("w:fill"), color)
+    tcPr.append(sh)
+
+
 def construir(fuente, salida):
     doc = docx.Document(str(PLANTILLA))
     body = doc.element.body
     for el in list(body):
         if el.tag != qn("w:sectPr"):
             body.remove(el)
+    tabla = None
     for linea in Path(fuente).read_text(encoding="utf-8").splitlines():
         if not linea.strip() or linea.startswith("#"):
             continue
         marca, _, texto = linea.partition(":")
         texto = texto.strip()
-        if marca == "T":
+        if marca != "TAB":
+            if tabla is not None:
+                doc.add_paragraph(style="normal")
+            tabla = None
+        if marca == "TAB":
+            izq, _, der = texto.partition("|")
+            if tabla is None:
+                tabla = doc.add_table(rows=0, cols=2)
+                tabla.autofit = False
+                cab = tabla.add_row().cells
+                for c, t in zip(cab, ("Columna A", "Columna B")):
+                    c.width = Cm(8)
+                    _borde(c); _fondo(c, "DFE6FB")
+                    pp = c.paragraphs[0]; runs(pp, "**" + t + "**", size=10)
+            fila = tabla.add_row().cells
+            for c, t in zip(fila, (izq.strip(), der.strip())):
+                c.width = Cm(8)
+                _borde(c)
+                pp = c.paragraphs[0]
+                pf = pp.paragraph_format; pf.space_before = Pt(3); pf.space_after = Pt(3)
+                runs(pp, t, size=10)
+        elif marca == "T":
             runs(doc.add_paragraph(style="Title"), texto)
         elif marca == "H1":
             con_imp(doc.add_paragraph(style="Heading 1"), texto)

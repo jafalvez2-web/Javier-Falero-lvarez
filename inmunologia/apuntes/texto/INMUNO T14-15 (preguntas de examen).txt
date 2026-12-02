@@ -386,105 +386,166 @@ cada efector vuelve a su tipo de tejido.
 
 TERCER TEST)
 
-Relaciona cada elemento de la izquierda con uno de la derecha. Las soluciones están al final de cada ejercicio.
+Relaciona cada elemento de la columna A con uno de la columna B. Las soluciones están al final del documento,
+
+para que no las veas mientras lo haces.
 
 
 3.1 Moléculas de adhesión y sus ligandos
 
-1. L-selectina (CD62L) · 2. LFA-1 · 3. VLA-4 · 4. α4β7 · 5. CCR7 · 6. CXCR5 · 7. CD2
+ Columna A                                                Columna B
 
-a) VCAM-1 del endotelio inflamado · b) CCL19 y CCL21 · c) ICAM-1 · d) PNAd de las HEV · e)
+ 1. L-selectina (CD62L)                                   a) VCAM-1 del endotelio inflamado
 
-CD58 (LFA-3) · f) MAdCAM-1 del endotelio intestinal · g) CXCL13
+ 2. LFA-1                                                 b) CCL19 y CCL21
 
-     ● Soluciones: 1-d · 2-c · 3-a · 4-f · 5-b · 6-g · 7-e.
+ 3. VLA-4                                                 c) ICAM-1
+
+ 4. α4β7                                                  d) PNAd de las HEV
+
+ 5. CCR7                                                  e) CD58 (LFA-3)
+
+ 6. CXCR5                                                 f) MAdCAM-1 del endotelio intestinal
+
+ 7. CD2                                                   g) CXCL13
+
+
 
 
 3.2 Poblaciones CD4 y su factor de transcripción
 
-1. Th1 · 2. Th2 · 3. Th17 · 4. Tfh · 5. Treg
+ Columna A                                                Columna B
 
-a) GATA-3 · b) FoxP3 · c) T-bet · d) Bcl-6 · e) RORγt
+ 1. Th1                                                   a) GATA-3
 
-     ● Soluciones: 1-c · 2-a · 3-e · 4-d · 5-b.
+ 2. Th2                                                   b) FoxP3
 
+ 3. Th17                                                  c) T-bet
 
-3.3 Poblaciones CD4 y las citocinas que las inducen
+ 4. Tfh                                                   d) Bcl-6
 
-1. Th1 · 2. Th2 · 3. Th17 · 4. Tfh · 5. Treg periférico
+ 5. Treg                                                  e) RORγt
 
-a) IL-4 · b) TGF-β con IL-2 · c) IL-12 (e IFN-γ) · d) IL-6 con TGF-β (IL-23 lo mantiene) · e) IL-6 e
-
-IL-21, con ICOS
-
-     ● Soluciones: 1-c · 2-a · 3-d · 4-e · 5-b.
-
-
-3.4 Poblaciones CD4 y su función
-
-1. Th1 · 2. Th2 · 3. Th17 · 4. Tfh · 5. Treg
-
-a) Ayuda a los linfocitos B en el centro germinal (IL-21, CD40L) · b) Frena la respuesta
-
-(CTLA-4, IL-10, TGF-β, consumo de IL-2) · c) Activa al macrófago frente a microbios
 
 
 
 11
-intracelulares (IFN-γ) · d) Defensa frente a helmintos y alergia (IL-4, IL-5, IL-13) · e) Recluta
+3.3 Poblaciones CD4 y las citocinas que las inducen
 
-neutrófilos frente a bacterias y hongos extracelulares (IL-17, IL-22)
+Columna A                            Columna B
 
-     ● Soluciones: 1-c · 2-d · 3-e · 4-a · 5-b.
+1. Th1                               a) IL-4
+
+2. Th2                               b) TGF-β con IL-2
+
+3. Th17                              c) IL-12 (e IFN-γ)
+
+4. Tfh                               d) IL-6 con TGF-β (IL-23 lo mantiene)
+
+5. Treg periférico                   e) IL-6 e IL-21, con ICOS
+
+
+
+
+3.4 Poblaciones CD4 y su función
+
+Columna A                            Columna B
+
+1. Th1                               a) Ayuda a los linfocitos B en el centro germinal
+
+                                     (IL-21, CD40L)
+
+2. Th2                               b) Frena la respuesta (CTLA-4, IL-10, TGF-β,
+
+                                     consumo de IL-2)
+
+3. Th17                              c) Activa al macrófago frente a microbios
+
+                                     intracelulares (IFN-γ)
+
+4. Tfh                               d) Defensa frente a helmintos y alergia (IL-4, IL-
+
+                                     5, IL-13)
+
+5. Treg                              e) Recluta neutrófilos frente a bacterias y
+
+                                     hongos extracelulares (IL-17, IL-22)
+
+
 
 
 3.5 Pasos de la extravasación y moléculas
 
-1. Rodamiento · 2. Activación · 3. Adhesión firme · 4. Diapédesis
+Columna A                            Columna B
 
-a) Integrinas en alta afinidad (LFA-1–ICAM-1) · b) Selectinas y sus ligandos glucídicos · c)
-
-Paso entre las células endoteliales · d) Quimiocina unida a su receptor acoplado a proteína
-
-G
-
-     ● Soluciones: 1-b · 2-d · 3-a · 4-c.
-
-
-3.6 Moléculas de la activación T y su papel
-
-1. CD28 · 2. CTLA-4 · 3. PD-1 · 4. CD25 · 5. CD69 · 6. CD40L
-
-a) Retiene al linfocito activado en el ganglio · b) Compite con CD28 por B7 y quita la
-
-coestimulación · c) Licencia a la APC al unirse a CD40 · d) Coestimulación al unirse a B7 · e)
-
-Receptor inhibidor de la fase efectora; marca el agotamiento · f) Cadena α del receptor de
-
-alta afinidad de la IL-2
-
-     ● Soluciones: 1-d · 2-b · 3-e · 4-f · 5-a · 6-c.
-
-
-3.7 Linfocitos T no convencionales y de memoria
-
-1. T γδ · 2. iNKT · 3. MAIT · 4. T de memoria central (TCM) · 5. T residente en tejido (TRM)
-
-a) Reconoce lípidos presentados por CD1d · b) Reconoce metabolitos microbianos
-
-presentados por MR1 · c) Expresa CD69 y se queda fijo en un tejido · d) Reconoce señales
-
-de estrés sin depender del MHC clásico · e) Conserva CCR7 y CD62L y recircula por los
-
-ganglios
-
-     ● Soluciones: 1-d · 2-a · 3-b · 4-e · 5-c.
-
+1. Rodamiento                        a) Integrinas en alta afinidad (LFA-1–ICAM-1)
 
 
 
 12
-4. PREGUNTAS TIPO TEST DE PRÁCTICA
+2. Activación                         b) Selectinas y sus ligandos glucídicos
+
+3. Adhesión firme                     c) Paso entre las células endoteliales
+
+4. Diapédesis                         d) Quimiocina unida a su receptor acoplado a
+
+                                      proteína G
+
+
+
+
+3.6 Moléculas de la activación T y su papel
+
+Columna A                             Columna B
+
+1. CD28                               a) Retiene al linfocito activado en el ganglio
+
+2. CTLA-4                             b) Compite con CD28 por B7 y quita la
+
+                                      coestimulación
+
+3. PD-1                               c) Licencia a la APC al unirse a CD40
+
+4. CD25                               d) Coestimulación al unirse a B7
+
+5. CD69                               e) Receptor inhibidor de la fase efectora; marca
+
+                                      el agotamiento
+
+6. CD40L                              f) Cadena α del receptor de alta afinidad de la
+
+                                      IL-2
+
+
+
+
+3.7 Linfocitos T no convencionales y de memoria
+
+Columna A                             Columna B
+
+1. T γδ                               a) Reconoce lípidos presentados por CD1d
+
+2. iNKT                               b) Reconoce metabolitos microbianos
+
+                                      presentados por MR1
+
+3. MAIT                               c) Expresa CD69 y se queda fijo en un tejido
+
+
+
+13
+ 4. T de memoria central (TCM)                              d) Reconoce señales de estrés sin depender del
+
+                                                            MHC clásico
+
+ 5. T residente en tejido (TRM)                             e) Conserva CCR7 y CD62L y recircula por los
+
+                                                            ganglios
+
+
+
+
+4. PREGUNTAS TIPO TEST DE PRÁCTICA
 
 Del estilo "¿qué pasaría si…?", que es como la profesora dice que se comprueba si se ha entendido.
 
@@ -525,7 +586,9 @@ Pierde CCR7. b) Aumenta CD69, que hace desaparecer S1PR1. c) Aumenta la L-select
 
 Fabrica S1P. e) Pierde el TCR.
 
-     ● Respuesta: b. Sin S1PR1 no detecta la S1P de la linfa y no sale.
+
+14
+     ● Respuesta: b. Sin S1PR1 no detecta la S1P de la linfa y no sale.
 
 5. Un linfocito T reconoce su antígeno en una célula sin B7. ¿Qué es lo más probable?
 
@@ -535,10 +598,7 @@ convierte en memoria.
 
      ● Respuesta: c. Señal 1 sin señal 2: anergia, un mecanismo de tolerancia periférica.
 
-
-
-13
-6. ¿Por qué un linfocito con mucho CD25 responde a concentraciones más bajas de IL-
+6. ¿Por qué un linfocito con mucho CD25 responde a concentraciones más bajas de IL-
 
 2? a) Porque fabrica más IL-2. b) Porque CD25 completa el receptor de alta afinidad αβγc. c)
 
@@ -580,7 +640,9 @@ CXCR5.
 
         falta saberlas).
 
-10. El TGF-β favorece la diferenciación a Th17 cuando: a) Está solo. b) Se combina con IL-
+
+15
+10. El TGF-β favorece la diferenciación a Th17 cuando: a) Está solo. b) Se combina con IL-
 
 2. c) Se combina con citocinas inflamatorias como la IL-6. d) Se combina con IL-4. e) Nunca.
 
@@ -590,9 +652,7 @@ CXCR5.
 
 reduce CCR7. c) Pierde LFA-1. d) Aumenta la L-selectina. e) Expresa FoxP3.
 
-
-14
-     ● Respuesta: b. Bcl-6 aumenta CXCR5, que sigue a CXCL13 hacia el folículo.
+     ● Respuesta: b. Bcl-6 aumenta CXCR5, que sigue a CXCL13 hacia el folículo.
 
 12. ¿Qué diferencia la muerte por Fas–FasL de la causada por perforina y granzimas?
 
@@ -632,16 +692,40 @@ MHC-I.
 
      ● Respuesta: b. También puede aportar IL-2.
 
-16. ¿Qué citocina es especialmente importante para la supervivencia de los linfocitos
+
+
+
+16
+16. ¿Qué citocina es especialmente importante para la supervivencia de los linfocitos
 
 T vírgenes y de memoria? a) IL-4. b) IL-7. c) IL-17. d) IL-10. e) IL-5.
 
      ● Respuesta: b. La profesora la cita expresamente; la IL-15 ayuda a los CD8 de
 
-         memoria.
+        memoria.
 
 
 
 
-15
+17
+SOLUCIONES DE LOS EJERCICIOS DE EMPAREJAMIENTO
+
+3.1 Moléculas de adhesión y sus ligandos: 1-d · 2-c · 3-a · 4-f · 5-b · 6-g · 7-e.
+
+3.2 Poblaciones CD4 y su factor de transcripción: 1-c · 2-a · 3-e · 4-d · 5-b.
+
+3.3 Poblaciones CD4 y las citocinas que las inducen: 1-c · 2-a · 3-d · 4-e · 5-b.
+
+3.4 Poblaciones CD4 y su función: 1-c · 2-d · 3-e · 4-a · 5-b.
+
+3.5 Pasos de la extravasación y moléculas: 1-b · 2-d · 3-a · 4-c.
+
+3.6 Moléculas de la activación T y su papel: 1-d · 2-b · 3-e · 4-f · 5-a · 6-c.
+
+3.7 Linfocitos T no convencionales y de memoria: 1-d · 2-a · 3-b · 4-e · 5-c.
+
+
+
+
+18
 

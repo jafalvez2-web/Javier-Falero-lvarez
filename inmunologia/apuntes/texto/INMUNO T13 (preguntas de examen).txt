@@ -248,76 +248,105 @@ Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
 
 2. PREGUNTAS DE EMPAREJAMIENTO
 
-Relaciona cada elemento de la izquierda con uno de la derecha. Soluciones al final de cada ejercicio.
+Relaciona cada elemento de la columna A con uno de la columna B. Las soluciones están al final del documento,
+
+para que no las veas mientras lo haces.
 
 
 2.1 Citocina y su función principal
 
-1. TNF · 2. IL-6 · 3. IL-2 · 4. IL-7 · 5. IL-5 · 6. IL-10 · 7. CXCL8 · 8. IL-12
+ Columna A                                                Columna B
 
-a) Supervivencia de los linfocitos T vírgenes · b) Recluta neutrófilos · c) Activa el endotelio;
+ 1. TNF                                                   a) Supervivencia de los linfocitos T vírgenes
 
-en exceso, shock séptico · d) Frena a macrófagos y dendríticas · e) Proteínas de fase aguda
+ 2. IL-6                                                  b) Recluta neutrófilos
 
-en el hígado · f) Expansión clonal de los linfocitos T · g) Diferenciación a Th1 · h) Activa a los
+ 3. IL-2                                                  c) Activa el endotelio; en exceso, shock séptico
 
-eosinófilos
 
 
 
 7
-    ● Soluciones: 1-c · 2-e · 3-f · 4-a · 5-h · 6-d · 7-b · 8-g.
+4. IL-7                                d) Frena a macrófagos y dendríticas
+
+5. IL-5                                e) Proteínas de fase aguda en el hígado
+
+6. IL-10                               f) Expansión clonal de los linfocitos T
+
+7. CXCL8                               g) Diferenciación a Th1
+
+8. IL-12                               h) Activa a los eosinófilos
+
+
 
 
 2.2 Citocina y célula que la fabrica
 
-1. IFN tipo I · 2. IFN-γ · 3. IL-2 · 4. IL-17 · 5. IL-4
+Columna A                              Columna B
 
-a) Th17 · b) El propio linfocito T activado · c) Células infectadas y dendríticas plasmacitoides
+1. IFN tipo I                          a) Th17
 
-· d) Th2 · e) NK y Th1
+2. IFN-γ                               b) El propio linfocito T activado
 
-    ● Soluciones: 1-c · 2-e · 3-b · 4-a · 5-d.
+3. IL-2                                c) Células infectadas y dendríticas
+
+                                       plasmacitoides
+
+4. IL-17                               d) Th2
+
+5. IL-4                                e) NK y Th1
+
+
 
 
 2.3 Receptor y vía de señalización
 
-1. Receptores de clase I y II · 2. Receptor de la IL-1 · 3. Receptor del TNF (TNFR1) · 4.
+Columna A                              Columna B
 
-Receptores de quimiocinas
+1. Receptores de clase I y II          a) Proteína G: migración
 
-a) Proteína G: migración · b) JAK–STAT · c) MyD88 → NF-κB, como los TLR · d) NF-κB o
+2. Receptor de la IL-1                 b) JAK–STAT
 
-caspasa-8 (muerte)
+3. Receptor del TNF (TNFR1)            c) MyD88 → NF-κB, como los TLR
 
-    ● Soluciones: 1-b · 2-c · 3-d · 4-a.
+4. Receptores de quimiocinas           d) NF-κB o caspasa-8 (muerte)
 
-
-2.4 Propiedades de las citocinas
-
-1. Pleiotropismo · 2. Redundancia · 3. Sinergia · 4. Antagonismo · 5. Cascada
-
-a) IFN-γ bloquea el cambio a IgE inducido por IL-4 · b) IL-4 + IL-5 inducen más IgE que por
-
-separado · c) IL-4 actúa sobre B y sobre mastocitos · d) IL-2, IL-4 e IL-5 hacen proliferar al B
-
-· e) IFN-γ → macrófago → IL-12 → más Th1
-
-    ● Soluciones: 1-c · 2-d · 3-b · 4-a · 5-e.
-
-
-2.5 Modo de acción
-
-1. Endocrino · 2. Paracrino · 3. Autocrino · 4. Por contacto
-
-a) IL-2 sobre el mismo linfocito que la fabrica · b) FasL sobre Fas · c) IL-6 sobre el hígado
-
-desde un foco lejano · d) Citocina sobre las células vecinas
 
 
 
 8
-    ● Soluciones: 1-c · 2-d · 3-a · 4-b.
+2.4 Propiedades de las citocinas
+
+ Columna A                                       Columna B
+
+ 1. Pleiotropismo                                a) IFN-γ bloquea el cambio a IgE inducido por
+
+                                                 IL-4
+
+ 2. Redundancia                                  b) IL-4 + IL-5 inducen más IgE que por separado
+
+ 3. Sinergia                                     c) IL-4 actúa sobre B y sobre mastocitos
+
+ 4. Antagonismo                                  d) IL-2, IL-4 e IL-5 hacen proliferar al B
+
+ 5. Cascada                                      e) IFN-γ → macrófago → IL-12 → más Th1
+
+
+
+
+2.5 Modo de acción
+
+ Columna A                                       Columna B
+
+ 1. Endocrino                                    a) IL-2 sobre el mismo linfocito que la fabrica
+
+ 2. Paracrino                                    b) FasL sobre Fas
+
+ 3. Autocrino                                    c) IL-6 sobre el hígado desde un foco lejano
+
+ 4. Por contacto                                 d) Citocina sobre las células vecinas
+
+
 
 
 3. PREGUNTAS DE PRÁCTICA (NO HAN CAÍDO)
@@ -333,7 +362,9 @@ La vía JAK–STAT es la vía de señalización que utilizan los receptores de c
 
 de clase II, que carecen de actividad quinasa propia. Para transmitir la señal dependen de
 
-unas quinasas asociadas a su cola citoplásmica, las JAK, y de unos factores de transcripción
+
+9
+unas quinasas asociadas a su cola citoplásmica, las JAK, y de unos factores de transcripción
 
 latentes en el citoplasma, los STAT.
 
@@ -362,13 +393,15 @@ Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
 
 
 
-9
-b) Propiedades de las citocinas, con un ejemplo de cada una
+b) Propiedades de las citocinas, con un ejemplo de cada una
 
 Apuntes 2.3.
 
 
-Las citocinas no tienen un efecto fijo, sino que su acción depende de la red en la que
+
+
+10
+Las citocinas no tienen un efecto fijo, sino que su acción depende de la red en la que
 
 actúan, lo que se explica por cinco propiedades. El pleiotropismo consiste en que una
 
@@ -397,9 +430,7 @@ c) El inflamasoma NLRP3: componentes, señales de activación y
 
 consecuencias
 
-
-10
-Apuntes 8.4 y 8.5.
+Apuntes 8.4 y 8.5.
 
 
 El inflamasoma NLRP3 es un complejo multiproteico citosólico que convierte las señales de
@@ -424,7 +455,10 @@ ensamble. Esta doble exigencia es una barrera de seguridad que evita liberar IL-
 
 una señal insuficiente.
 
-Una vez ensamblado, la procaspasa-1 se activa y la caspasa-1 corta la pro-IL-1β y la pro-IL-
+
+
+11
+Una vez ensamblado, la procaspasa-1 se activa y la caspasa-1 corta la pro-IL-1β y la pro-IL-
 
 18 en sus formas maduras. Además, corta una proteína que forma poros en la membrana
 
@@ -439,8 +473,7 @@ Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
 
 
 
-11
-d) Quimiocinas: estructura, clasificación, receptores y papel en la
+d) Quimiocinas: estructura, clasificación, receptores y papel en la
 
 extravasación del neutrófilo
 
@@ -461,7 +494,11 @@ siete hélices transmembrana, que al activarse polarizan la célula, activan sus
 
 hacen migrar a favor del gradiente.
 
-Su papel se ve bien en la extravasación del neutrófilo. En primer lugar, el endotelio
+
+
+
+12
+Su papel se ve bien en la extravasación del neutrófilo. En primer lugar, el endotelio
 
 activado por el TNF y la IL-1 expresa selectinas, que frenan al neutrófilo y le hacen rodar
 
@@ -473,11 +510,7 @@ señal activa su integrina LFA-1, que se une con fuerza a ICAM-1 del endotelio y
 
 adhesión firme. Finalmente, el neutrófilo atraviesa la pared del vaso entre las células
 
-
-
-
-12
-endoteliales mediante diapédesis y migra por el tejido siguiendo el gradiente de CXCL8
+endoteliales mediante diapédesis y migra por el tejido siguiendo el gradiente de CXCL8
 
 hasta el foco de infección.
 
@@ -503,7 +536,11 @@ afinidad, que expresan los linfocitos T activados y los Treg. La señal se trans
 
 JAK–STAT y produce proliferación y supervivencia.
 
-La cadena γc es compartida por los receptores de la IL-2, la IL-4, la IL-7, la IL-9, la IL-15 y la
+
+
+
+13
+La cadena γc es compartida por los receptores de la IL-2, la IL-4, la IL-7, la IL-9, la IL-15 y la
 
 IL-21. Por ello, un defecto en ella impide la señalización de todas estas citocinas a la vez.
 
@@ -515,10 +552,7 @@ pacientes carecen de ambos tipos celulares, y sus linfocitos B, aunque presentes
 
 funcionan.
 
-
-
-13
-Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
+Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
 
 
 
@@ -543,7 +577,11 @@ GPCR de siete hélices. e) Tener dominio de muerte.
 
         familia IL-1R, los GPCR son de quimiocinas y el dominio de muerte es del TNFR1.
 
-3. ¿Qué cadena comparten los receptores de IL-2, IL-4, IL-7, IL-9, IL-15 e IL-21? a) La
+
+
+
+14
+3. ¿Qué cadena comparten los receptores de IL-2, IL-4, IL-7, IL-9, IL-15 e IL-21? a) La
 
 cadena del receptor de la IL-6. b) CD25. c) La cadena γc. d) El receptor de la IL-1. e) CXCR1.
 
@@ -555,9 +593,7 @@ cadena del receptor de la IL-6. b) CD25. c) La cadena γc. d) El receptor de la 
 
 cadenas β y γc. c) Las cadenas α, β y γc. d) Las cadenas α y γc. e) IL-2Rα y gp130.
 
-
-14
-     ● Respuesta: c. La α sola es de baja afinidad y no señaliza; βγc es de afinidad
+     ● Respuesta: c. La α sola es de baja afinidad y no señaliza; βγc es de afinidad
 
         intermedia (NK, T en reposo).
 
@@ -595,7 +631,11 @@ TNFR1 tiene dominio de muerte y expresión amplia. c) TNFR1 usa JAK–STAT. d) T
 
 expresa en todas las células. e) Solo TNFR2 une TNF soluble.
 
-     ● Respuesta: b. Por eso solo TNFR1 puede formar el complejo II (FADD, procaspasa-8)
+
+
+
+15
+     ● Respuesta: b. Por eso solo TNFR1 puede formar el complejo II (FADD, procaspasa-8)
 
         y llevar a la apoptosis.
 
@@ -607,11 +647,7 @@ para ser activo? a) IL-1α. b) IL-1β. c) IL-33. d) IL-1Ra. e) IL-17A.
 
         caspasa-1, pero es un precursor constitutivo.
 
-
-
-
-15
-10. La segunda señal del inflamasoma NLRP3 es, típicamente: a) La unión de LPS a
+10. La segunda señal del inflamasoma NLRP3 es, típicamente: a) La unión de LPS a
 
 TLR4. b) La salida de K⁺ de la célula. c) La activación de NF-κB. d) La síntesis de pro-IL-1β. e)
 
@@ -647,7 +683,11 @@ CCR7. b) CXCL13–CXCR5. c) CXCL8–CXCR1/2. d) CXCL12–CXCR4. e) XCL1–XCR1.
 
         CXCR4, nichos de la médula; XCL1–XCR1, DC cDC1.
 
-14. En la extravasación del neutrófilo, la adhesión firme se debe a: a) E-selectina y
+
+
+
+16
+14. En la extravasación del neutrófilo, la adhesión firme se debe a: a) E-selectina y
 
 sialil-Lewis X. b) LFA-1 e ICAM-1. c) El paso entre las células endoteliales. d) CXCL8 y CXCR1.
 
@@ -663,9 +703,7 @@ receptor soluble y puede activar a cualquier célula. c) Es antiinflamatoria. d)
 
 el hígado. e) Solo actúa sobre los neutrófilos.
 
-
-16
-     ● Respuesta: b. La clásica usa el receptor de membrana y es antiinflamatoria; la
+     ● Respuesta: b. La clásica usa el receptor de membrana y es antiinflamatoria; la
 
         trans-señalización amplía el alcance y es proinflamatoria.
 
@@ -673,4 +711,20 @@ el hígado. e) Solo actúa sobre los neutrófilos.
 
 
 17
+SOLUCIONES DE LOS EJERCICIOS DE EMPAREJAMIENTO
+
+2.1 Citocina y su función principal: 1-c · 2-e · 3-f · 4-a · 5-h · 6-d · 7-b · 8-g.
+
+2.2 Citocina y célula que la fabrica: 1-c · 2-e · 3-b · 4-a · 5-d.
+
+2.3 Receptor y vía de señalización: 1-b · 2-c · 3-d · 4-a.
+
+2.4 Propiedades de las citocinas: 1-c · 2-d · 3-b · 4-a · 5-e.
+
+2.5 Modo de acción: 1-c · 2-d · 3-a · 4-b.
+
+
+
+
+18
 
