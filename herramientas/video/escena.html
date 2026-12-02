@@ -87,6 +87,12 @@ b, strong { font-weight: 800; }
 .diagrama .etq { position: absolute; font-family: "Caveat"; font-size: 27px; font-weight: 700; color: var(--suave); white-space: nowrap; transform: translate(-50%, -50%); background: var(--papel); padding: 0 4px; }
 .diagrama .nota { position: absolute; left: 0; right: 0; bottom: 0; font-size: 25px; text-align: center; }
 
+/* MECANISMO molecular */
+.mecanismo .cuerpo { left: 20px; right: 20px; top: 96px; bottom: 10px; overflow: hidden; border-radius: 14px; }
+.mecanismo .titulo { font-size: 44px; top: 22px; }
+.mecanismo-lienzo { position: absolute; inset: 0; }
+.mecanismo-rotulo { position: absolute; right: 20px; top: -70px; font-family: "Caveat"; font-weight: 700; font-size: 38px; color: var(--naranja); background: var(--papel); padding: 0 10px; }
+
 /* SUBTÍTULOS opcionales */
 #sub { position: absolute; left: 140px; right: 140px; bottom: 14px; text-align: center; font-size: 22px; color: #fff; background: rgba(20,22,30,.72); border-radius: 10px; padding: 6px 14px; display: none; }
 #marca { position: absolute; right: 14px; bottom: 8px; font-size: 13px; color: #b9b7ad; }
@@ -97,6 +103,7 @@ b, strong { font-weight: 800; }
 <div id="sub"></div>
 <div id="marca"></div>
 <script src="node_modules/roughjs/bundled/rough.js"></script>
+<script src="mecanismo.js"></script>
 <script>
 "use strict";
 const NS = "http://www.w3.org/2000/svg";
@@ -170,7 +177,7 @@ function dibujoCelula(svg, rc, s) { // ilustración genérica para la portada
 /* ---------- construcción de escenas ---------- */
 function registra(lista, nodo, cue, tipo) { nodo.classList.add("el"); lista.push({ nodo, cue, tipo: tipo || "aparece" }); }
 
-function construye(esc_, i, cues) {
+function construye(esc_, i, cues, beatsIni) {
   const d = document.createElement("div");
   d.className = "escena " + esc_.tipo;
   const anim = []; // {nodo, cue, tipo}
@@ -236,6 +243,9 @@ function construye(esc_, i, cues) {
   else if (esc_.tipo === "frase") {
     d.innerHTML = `<div class="bocadillo"><span class="comillas">“</span>${md(esc_.texto)}</div>`;
     registra(anim, d.querySelector(".bocadillo"), 0.2, "sube");
+  }
+  else if (esc_.tipo === "mecanismo") {
+    window.construyeMecanismo(esc_, cuerpo, anim, s0, beatsIni, rough);
   }
   else if (esc_.tipo === "diagrama") {
     const lz = document.createElement("div"); lz.className = "lienzo"; cuerpo.appendChild(lz);
@@ -305,7 +315,7 @@ function construye(esc_, i, cues) {
   // marcadores amarillos: aparecen un poco después que su elemento
   anim.slice().forEach(a => {
     if (a.tipo === "dibuja") return;
-    a.nodo.querySelectorAll && a.nodo.querySelectorAll("mark.hl").forEach((m, j) => anim.push({ nodo: m, cue: a.cue + 0.5 + 0.3 * j, tipo: "marca" }));
+    a.nodo && a.nodo.querySelectorAll && a.nodo.querySelectorAll("mark.hl").forEach((m, j) => anim.push({ nodo: m, cue: a.cue + 0.5 + 0.3 * j, tipo: "marca" }));
   });
   return { div: d, anim };
 }
@@ -340,9 +350,9 @@ window.inicia = function (guion, linea) {
       const m = bt.muestra; if (m === undefined) return;
       (Array.isArray(m) ? m : [m]).forEach(k => { if (cues[k] === undefined) cues[k] = ini; });
     });
-    const { div, anim } = construye(e, i, cues);
+    const { div, anim } = construye(e, i, cues, L.beats.map(b => b.ini - L.ini));
     esc_.appendChild(div);
-    ESTADO.escenas.push({ div, anim, ini: L.ini, fin: L.fin, beats: L.beats, textos: e.beats.map(b => b.texto), camara, cuerpo: div.querySelector(".lienzo") || div.querySelector(".cuerpo") });
+    ESTADO.escenas.push({ div, anim, ini: L.ini, fin: L.fin, beats: L.beats, textos: e.beats.map(b => b.texto), camara: e.tipo === "mecanismo" ? [] : camara, cuerpo: div.querySelector(".lienzo") || div.querySelector(".cuerpo") });
     decorado(div, i);
   });
   document.querySelectorAll(".trazo path").forEach(p => { const L = p.getTotalLength(); p.dataset.len = L; p.style.strokeDasharray = L; p.style.strokeDashoffset = L; });
@@ -378,6 +388,7 @@ window.situa = function (t) {
     });
     E.anim.forEach(a => {
       const p = suave((lt - a.cue) / (a.dur || (a.tipo === "dibuja" ? T_DIBUJA : T_APARECE)));
+      if (a.tipo === "fn") { a.fn(lt); return; }
       if (a.tipo === "escribe") { a.nodo.style.opacity = p > 0 ? 1 : 0; a.nodo.style.clipPath = `inset(-20px ${(1 - p) * 100}% -40px -20px)`; }
       else if (a.tipo === "aparece") { a.nodo.style.opacity = p; a.nodo.style.transform = `translateY(${(1 - p) * 14}px)`; }
       else if (a.tipo === "sube") { a.nodo.style.opacity = p; a.nodo.style.transform = `translateY(${(1 - p) * 40}px) scale(${0.96 + 0.04 * p})`; }

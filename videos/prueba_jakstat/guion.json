@@ -1,145 +1,981 @@
 {
-  "nombre": "prueba_jakstat_il2",
-  "marca": "Inmunología · Tema 13",
-  "voz": { "motor": "kokoro", "voz": "em_alex", "velocidad": 1.05 },
-  "escenas": [
+ "nombre": "prueba_jakstat_il2_v2",
+ "marca": "Inmunología · Tema 13",
+ "voz": {
+  "motor": "kokoro",
+  "voz": "em_alex",
+  "velocidad": 1.05
+ },
+ "escenas": [
+  {
+   "tipo": "portada",
+   "etiqueta": "Inmunología · Tema 13",
+   "titulo": "La vía JAK-STAT y el receptor de la IL-2",
+   "subtitulo": "Cómo una citocina que no entra en la célula consigue encender genes",
+   "beats": [
     {
-      "tipo": "portada", "etiqueta": "Inmunología · Tema 13",
-      "titulo": "La vía JAK-STAT y el receptor de la IL-2",
-      "subtitulo": "Cómo una citocina que no entra en la célula consigue encender genes",
-      "beats": [
-        { "texto": "Vamos con una de las vías que más cae en el examen: la vía JAK-STAT." },
-        { "texto": "Y la vamos a ver con su ejemplo estrella, la interleucina 2, el abono de los linfocitos T.", "muestra": "sub" }
-      ]
+     "texto": "Vamos con una de las vías que más cae en el examen: la vía JAK-STAT."
     },
     {
-      "tipo": "seccion", "numero": "1", "titulo": "Un receptor sin quinasa", "subtitulo": "Citocinas de clase I o hematopoyetinas",
-      "beats": [
-        { "texto": "Empezamos por el problema de partida. Las citocinas de clase I, las hematopoyetinas, tienen un receptor con un pequeño defecto." }
-      ]
-    },
-    {
-      "tipo": "lista", "titulo": "Citocinas de clase I: lo que comparten",
-      "items": [
-        "Estructura de **cuatro hélices α**",
-        "Receptor con la **CHR**: cuatro cisteínas conservadas y el motivo **WSXWS**",
-        "Por dentro, el receptor **no tiene actividad quinasa**",
-        "Por eso lleva enganchada una enzima que fosforila por él: la **JAK**"
-      ],
-      "beats": [
-        { "texto": "Fijaos en lo que comparten. Todas tienen una estructura de cuatro hélices alfa.", "muestra": 0 },
-        { "texto": "Su receptor tiene por fuera la región de homología de citocinas, con cuatro cisteínas conservadas y el motivo WSXWS, que es como su carné de identidad.", "muestra": 1 },
-        { "texto": "Pero por dentro tiene una limitación: no tiene actividad quinasa. No puede poner fosfatos.", "muestra": 2 },
-        { "texto": "¿Y entonces qué hace? Lleva enganchada una enzima que fosforila por él. Esa enzima es la JAK.", "muestra": 3 }
-      ]
-    },
-    {
-      "tipo": "pasos", "titulo": "La vía JAK-STAT en cuatro pasos",
-      "pasos": [
-        { "titulo": "Aproximar", "texto": "La citocina junta las cadenas del receptor y, con ellas, sus **JAK**." },
-        { "titulo": "Fosforilar", "texto": "Las JAK se fosforilan **entre sí** y después las **tirosinas** del receptor." },
-        { "titulo": "Anclar", "texto": "Los **STAT** se unen a esas tirosinas con su dominio **SH2** y la JAK los fosforila." },
-        { "titulo": "Al núcleo", "texto": "Los STAT se sueltan, forman **dímeros** y entran al núcleo a **activar genes**." }
-      ],
-      "pie": "La citocina **no entra** en la célula: la señal se pasa de proteína en proteína.",
-      "beats": [
-        { "texto": "La vía tiene cuatro pasos, y conviene saberlos en orden. Primero, aproximar: la citocina se une y junta las cadenas del receptor, y con ellas, sus JAK.", "muestra": 0 },
-        { "texto": "Segundo, fosforilar: las JAK quedan tan cerca que se fosforilan entre sí, se activan, y fosforilan las tirosinas de la cola del receptor.", "muestra": 1 },
-        { "texto": "Tercero, anclar: esas tirosinas fosforiladas son puntos de anclaje para los STAT, que se unen con su dominio SH2. Y como ahora están junto a las JAK, también los fosforilan.", "muestra": 2 },
-        { "texto": "Y cuarto: los STAT fosforilados se sueltan, se unen de dos en dos formando dímeros y entran al núcleo a activar genes.", "muestra": 3 },
-        { "texto": "La idea clave: la citocina nunca entra en la célula. La señal se va pasando de una proteína a otra.", "muestra": "pie" }
-      ]
-    },
-    {
-      "tipo": "diagrama", "titulo": "Sigamos la señal",
-      "nodos": [
-        { "id": "cit", "texto": "Citocina", "x": 0.12, "y": 0.18, "color": "naranja", "forma": "circulo", "w": 130, "h": 130 },
-        { "id": "rec", "texto": "Receptor", "sub": "dos cadenas", "x": 0.37, "y": 0.18, "color": "verde" },
-        { "id": "jak", "texto": "JAK", "sub": "se fosforilan entre sí", "x": 0.62, "y": 0.18, "color": "morado" },
-        { "id": "tir", "texto": "Tirosinas-P", "sub": "en la cola del receptor", "x": 0.87, "y": 0.18, "color": "morado", "w": 220 },
-        { "id": "stat", "texto": "STAT", "sub": "se ancla por SH2", "x": 0.87, "y": 0.62, "color": "azul" },
-        { "id": "dim", "texto": "Dímero de STAT", "x": 0.58, "y": 0.62, "color": "azul", "w": 210 },
-        { "id": "nuc", "texto": "Núcleo", "sub": "se activan genes", "x": 0.25, "y": 0.62, "color": "rojo", "forma": "ovalo", "w": 240, "h": 130 }
-      ],
-      "flechas": [
-        { "de": "cit", "a": "rec", "etq": "se une", "color": "naranja" },
-        { "de": "rec", "a": "jak", "etq": "aproxima", "color": "verde" },
-        { "de": "jak", "a": "tir", "etq": "fosforila", "color": "morado" },
-        { "de": "tir", "a": "stat", "etq": "anclaje", "color": "morado" },
-        { "de": "stat", "a": "dim", "etq": "de dos en dos", "color": "azul" },
-        { "de": "dim", "a": "nuc", "etq": "entra", "color": "azul" }
-      ],
-      "nota": "El receptor **reconoce**, la JAK **fosforila** y el STAT **lleva el mensaje** al núcleo.",
-      "beats": [
-        { "texto": "Ahora sigamos la señal de principio a fin. La citocina llega y se une al receptor.", "muestra": ["cit", "rec", "cit>rec"], "camara": { "x": 0.3, "y": 0.25, "z": 1.35 } },
-        { "texto": "Al juntar las cadenas, las JAK se acercan, se fosforilan entre ellas y ponen fosfatos en las tirosinas del receptor.", "muestra": ["jak", "rec>jak", "tir", "jak>tir"], "pulso": "jak", "camara": { "x": 0.72, "y": 0.25, "z": 1.35 } },
-        { "texto": "Los STAT, que esperaban en el citoplasma, se enganchan ahí, son fosforilados y forman dímeros.", "muestra": ["stat", "tir>stat", "dim", "stat>dim"], "pulso": "stat", "camara": { "x": 0.72, "y": 0.62, "z": 1.3 } },
-        { "texto": "Y el dímero entra en el núcleo y enciende los genes de respuesta.", "muestra": ["nuc", "dim>nuc"], "pulso": "nuc", "camara": { "x": 0.35, "y": 0.62, "z": 1.3 } },
-        { "texto": "En una frase: el receptor reconoce, la JAK fosforila y el STAT lleva la información al núcleo.", "muestra": "nota", "camara": { "x": 0.5, "y": 0.5, "z": 1 } }
-      ]
-    },
-    {
-      "tipo": "seccion", "numero": "2", "titulo": "El receptor de la IL-2", "subtitulo": "El ensamblaje decide la sensibilidad",
-      "beats": [
-        { "texto": "Vamos con el ejemplo que más pregunta la profesora: el receptor de la interleucina 2." }
-      ]
-    },
-    {
-      "tipo": "tabla", "titulo": "Tres cadenas, tres afinidades",
-      "columnas": ["Cadenas montadas", "Afinidad", "¿Quién lo tiene?"],
-      "filas": [
-        ["α (**CD25**) sola", "Baja, **no da señal**", "Solo capta IL-2"],
-        ["β + γc", "Intermedia", "**NK** y **T en reposo**"],
-        ["α + β + γc", "**Alta**", "T y B **activados**, y **Treg**"]
-      ],
-      "beats": [
-        { "texto": "Este receptor tiene tres cadenas: alfa, que es CD25, beta y la gamma común. Y la sensibilidad depende de cuántas estén montadas." },
-        { "texto": "La cadena alfa sola capta la IL-2 con baja afinidad y no da señal.", "muestra": 0 },
-        { "texto": "Beta más gamma común forman un receptor de afinidad intermedia: es el de las NK y los T en reposo.", "muestra": 1 },
-        { "texto": "Y las tres juntas forman el receptor de alta afinidad, que tienen los T y B activados y los linfocitos T reguladores.", "muestra": 2 }
-      ]
-    },
-    {
-      "tipo": "diagrama", "titulo": "Cómo arranca la expansión del linfocito T",
-      "nodos": [
-        { "id": "tcr", "texto": "Activación por el TCR", "x": 0.15, "y": 0.2, "color": "verde", "w": 220 },
-        { "id": "il2", "texto": "Fabrica IL-2", "x": 0.45, "y": 0.08, "color": "naranja", "w": 180 },
-        { "id": "cd25", "texto": "Expresa CD25", "sub": "completa el receptor", "x": 0.45, "y": 0.36, "color": "verde", "w": 200 },
-        { "id": "alta", "texto": "Receptor de alta afinidad", "x": 0.75, "y": 0.22, "color": "morado", "w": 240 },
-        { "id": "stat5", "texto": "JAK1 + JAK3 → STAT5", "x": 0.75, "y": 0.58, "color": "azul", "w": 240 },
-        { "id": "prol", "texto": "Proliferación y supervivencia", "x": 0.42, "y": 0.72, "color": "rojo", "w": 260 },
-        { "id": "treg", "texto": "Treg (mucho CD25)", "sub": "roban la IL-2", "x": 0.13, "y": 0.84, "color": "morado", "forma": "ovalo", "w": 270, "h": 130 }
-      ],
-      "flechas": [
-        { "de": "tcr", "a": "il2", "color": "verde" }, { "de": "tcr", "a": "cd25", "color": "verde" },
-        { "de": "il2", "a": "alta", "color": "naranja" }, { "de": "cd25", "a": "alta", "color": "verde" },
-        { "de": "alta", "a": "stat5", "color": "morado" }, { "de": "stat5", "a": "prol", "color": "azul" },
-        { "de": "il2", "a": "treg", "color": "naranja", "particula": "naranja", "flujo": 4 }
-      ],
-      "nota": "La IL-2 actúa en **cis** (autocrina, sobre el propio T) y en **trans** (paracrina, sobre los vecinos).",
-      "beats": [
-        { "texto": "Y esto explica cómo arranca la expansión. Cuando el linfocito T se activa por su TCR, hace dos cosas a la vez.", "muestra": "tcr", "pulso": "tcr" },
-        { "texto": "Empieza a fabricar IL-2 y empieza a expresar CD25.", "muestra": ["il2", "cd25", "tcr>il2", "tcr>cd25"] },
-        { "texto": "Así completa su receptor de alta afinidad y se vuelve muy sensible a su propia IL-2.", "muestra": ["alta", "il2>alta", "cd25>alta"], "pulso": "alta" },
-        { "texto": "La señal va por JAK1 y JAK3 hasta STAT5, y el resultado es proliferación y supervivencia.", "muestra": ["stat5", "alta>stat5", "prol", "stat5>prol"], "pulso": "prol" },
-        { "texto": "¿Y quién pone el freno? Los Treg, que tienen muchísimo CD25, captan la IL-2 del medio y, al quitársela a los demás, frenan a los T efectores.", "muestra": ["treg", "il2>treg"], "pulso": "treg" },
-        { "texto": "Por eso decimos que la IL-2 actúa en cis, sobre el propio linfocito, y en trans, sobre los vecinos.", "muestra": "nota" }
-      ]
-    },
-    {
-      "tipo": "comparacion", "titulo": "Y si falla la cadena γ común: X-SCID",
-      "izq": { "titulo": "La γc es compartida", "items": ["Receptores de **IL-2, IL-4, IL-7, IL-9, IL-15 e IL-21**", "Sin γc, **ninguna** de las seis da señal"] },
-      "der": { "titulo": "Consecuencia", "items": ["Sin IL-7 → **no hay linfocitos T**", "Sin IL-15 → **no hay NK**", "Los B existen pero **no funcionan bien** sin ayuda T", "El gen está en el **cromosoma X**"] },
-      "beats": [
-        { "texto": "Un último detalle clínico. La cadena gamma común forma parte del receptor de seis citocinas: IL-2, 4, 7, 9, 15 y 21.", "muestra": "izq" },
-        { "texto": "Así que si falla, no desaparecen las citocinas, desaparece la pieza que todas necesitan para dar su señal. Sin IL-7 no hay linfocitos T, sin IL-15 no hay NK, y los B no funcionan bien sin ayuda. Es la X-SCID, ligada al cromosoma X.", "muestra": "der" }
-      ]
-    },
-    {
-      "tipo": "frase", "texto": "El receptor **reconoce**, la JAK **fosforila** y el STAT **lleva el mensaje** al núcleo.",
-      "beats": [
-        { "texto": "Quedaos con esto: el receptor reconoce, la JAK fosforila y el STAT lleva el mensaje al núcleo. Y en la IL-2, cuantas más cadenas, más sensibilidad." }
-      ]
+     "texto": "Y la vamos a ver con su ejemplo estrella, la interleucina 2, el abono de los linfocitos T.",
+     "muestra": "sub"
     }
-  ]
+   ]
+  },
+  {
+   "tipo": "seccion",
+   "numero": "1",
+   "titulo": "Un receptor sin quinasa",
+   "subtitulo": "Citocinas de clase I o hematopoyetinas",
+   "beats": [
+    {
+     "texto": "Empezamos por el problema de partida. Las citocinas de clase I, las hematopoyetinas, tienen un receptor con un pequeño defecto."
+    }
+   ]
+  },
+  {
+   "tipo": "lista",
+   "titulo": "Citocinas de clase I: lo que comparten",
+   "items": [
+    "Estructura de **cuatro hélices α**",
+    "Receptor con la **CHR**: cuatro cisteínas conservadas y el motivo **WSXWS**",
+    "Por dentro, el receptor **no tiene actividad quinasa**",
+    "Por eso lleva enganchada una enzima que fosforila por él: la **JAK**"
+   ],
+   "beats": [
+    {
+     "texto": "Fijaos en lo que comparten. Todas tienen una estructura de cuatro hélices alfa.",
+     "muestra": 0
+    },
+    {
+     "texto": "Su receptor tiene por fuera la región de homología de citocinas, con cuatro cisteínas conservadas y el motivo WSXWS, que es como su carné de identidad.",
+     "muestra": 1
+    },
+    {
+     "texto": "Pero por dentro tiene una limitación: no tiene actividad quinasa. No puede poner fosfatos.",
+     "muestra": 2
+    },
+    {
+     "texto": "¿Y entonces qué hace? Lleva enganchada una enzima que fosforila por él. Esa enzima es la JAK.",
+     "muestra": 3
+    }
+   ]
+  },
+  {
+   "tipo": "mecanismo",
+   "titulo": "La vía JAK-STAT, molécula a molécula",
+   "membrana": 210,
+   "nucleo": {
+    "x": 930,
+    "y": 600,
+    "w": 560,
+    "h": 300
+   },
+   "actores": [
+    {
+     "id": "cit",
+     "tipo": "citocina",
+     "x": 600,
+     "y": -90,
+     "etiqueta": "Citocina",
+     "ey": -48
+    },
+    {
+     "id": "c1",
+     "tipo": "cadena",
+     "x": 440,
+     "y": 210,
+     "lado": "izq",
+     "color": "verde",
+     "fijo": true
+    },
+    {
+     "id": "c2",
+     "tipo": "cadena",
+     "x": 760,
+     "y": 210,
+     "color": "verde",
+     "fijo": true
+    },
+    {
+     "id": "j1",
+     "tipo": "jak",
+     "en": "c1",
+     "dx": 30,
+     "dy": 78
+    },
+    {
+     "id": "j2",
+     "tipo": "jak",
+     "en": "c2",
+     "dx": -30,
+     "dy": 78
+    },
+    {
+     "id": "pj1",
+     "tipo": "fosfato",
+     "en": "j1",
+     "dx": -6,
+     "dy": 30,
+     "o": 0,
+     "s": 0.3
+    },
+    {
+     "id": "pj2",
+     "tipo": "fosfato",
+     "en": "j2",
+     "dx": 6,
+     "dy": 30,
+     "o": 0,
+     "s": 0.3
+    },
+    {
+     "id": "pt1",
+     "tipo": "fosfato",
+     "en": "c1",
+     "dx": -36,
+     "dy": 76,
+     "o": 0,
+     "s": 0.3
+    },
+    {
+     "id": "pt2",
+     "tipo": "fosfato",
+     "en": "c1",
+     "dx": -36,
+     "dy": 118,
+     "o": 0,
+     "s": 0.3
+    },
+    {
+     "id": "pt3",
+     "tipo": "fosfato",
+     "en": "c2",
+     "dx": 36,
+     "dy": 76,
+     "o": 0,
+     "s": 0.3
+    },
+    {
+     "id": "pt4",
+     "tipo": "fosfato",
+     "en": "c2",
+     "dx": 36,
+     "dy": 118,
+     "o": 0,
+     "s": 0.3
+    },
+    {
+     "id": "s1",
+     "tipo": "stat",
+     "x": 170,
+     "y": 470,
+     "rot": -12
+    },
+    {
+     "id": "s2",
+     "tipo": "stat",
+     "x": 1040,
+     "y": 330,
+     "rot": 10,
+     "lado": "izq"
+    },
+    {
+     "id": "ps1",
+     "tipo": "fosfato",
+     "en": "s1",
+     "dx": -14,
+     "dy": -24,
+     "o": 0,
+     "s": 0.3
+    },
+    {
+     "id": "ps2",
+     "tipo": "fosfato",
+     "en": "s2",
+     "dx": 14,
+     "dy": -24,
+     "o": 0,
+     "s": 0.3
+    },
+    {
+     "id": "adn",
+     "tipo": "adn",
+     "x": 940,
+     "y": 560,
+     "w": 330,
+     "fijo": true
+    },
+    {
+     "id": "arn",
+     "tipo": "arn",
+     "x": 1000,
+     "y": 505,
+     "w": 150,
+     "crece": 0,
+     "texto": "ARNm",
+     "fijo": true
+    }
+   ],
+   "beats": [
+    {
+     "texto": "Ahora vamos a verlo con las moléculas. Esto es la membrana, y la atraviesan dos cadenas del receptor. Por dentro, cada una lleva enganchada su JAK."
+    },
+    {
+     "texto": "Llega la citocina y se une a las dos cadenas a la vez. Al hacerlo, las aproxima, y con ellas, a sus JAK.",
+     "rotulo": "1 · Aproximar",
+     "mueve": {
+      "cit": {
+       "y": 118,
+       "dur": 1.6
+      },
+      "c1": {
+       "x": 530,
+       "dur": 1.8,
+       "retraso": 1.2
+      },
+      "c2": {
+       "x": 670,
+       "dur": 1.8,
+       "retraso": 1.2
+      }
+     }
+    },
+    {
+     "texto": "Las JAK quedan tan cerca que se fosforilan la una a la otra, y se activan.",
+     "rotulo": "2 · Fosforilar",
+     "mueve": {
+      "j1": {
+       "agita": 1
+      },
+      "j2": {
+       "agita": 1
+      },
+      "pj1": {
+       "o": 1,
+       "s": 1,
+       "dur": 0.5,
+       "retraso": 1.0
+      },
+      "pj2": {
+       "o": 1,
+       "s": 1,
+       "dur": 0.5,
+       "retraso": 1.4
+      }
+     },
+     "efecto": [
+      {
+       "en": "pj1",
+       "retraso": 1.0
+      },
+      {
+       "en": "pj2",
+       "retraso": 1.4
+      }
+     ],
+     "camara": {
+      "x": 600,
+      "y": 245,
+      "z": 2.0
+     }
+    },
+    {
+     "texto": "Ya activas, ponen fosfatos en las tirosinas de la cola del receptor.",
+     "mueve": {
+      "pt1": {
+       "o": 1,
+       "s": 1,
+       "dur": 0.5,
+       "retraso": 0.6
+      },
+      "pt3": {
+       "o": 1,
+       "s": 1,
+       "dur": 0.5,
+       "retraso": 1.0
+      },
+      "pt2": {
+       "o": 1,
+       "s": 1,
+       "dur": 0.5,
+       "retraso": 1.4
+      },
+      "pt4": {
+       "o": 1,
+       "s": 1,
+       "dur": 0.5,
+       "retraso": 1.8
+      }
+     },
+     "efecto": [
+      {
+       "en": "pt1",
+       "retraso": 0.6,
+       "radio": 30
+      },
+      {
+       "en": "pt3",
+       "retraso": 1.0,
+       "radio": 30
+      },
+      {
+       "en": "pt2",
+       "retraso": 1.4,
+       "radio": 30
+      },
+      {
+       "en": "pt4",
+       "retraso": 1.8,
+       "radio": 30
+      }
+     ],
+     "camara": {
+      "x": 600,
+      "y": 255,
+      "z": 1.7
+     }
+    },
+    {
+     "texto": "Esas tirosinas fosforiladas son el punto de anclaje de los STAT, que esperaban en el citoplasma. Se acercan y se unen con su dominio SH2.",
+     "rotulo": "3 · Anclar",
+     "mueve": {
+      "s1": {
+       "x": 428,
+       "y": 330,
+       "rot": 0,
+       "dur": 2.4,
+       "retraso": 1.5
+      },
+      "s2": {
+       "x": 772,
+       "y": 330,
+       "rot": 0,
+       "dur": 2.4,
+       "retraso": 1.7
+      }
+     },
+     "camara": {
+      "x": 600,
+      "y": 340,
+      "z": 1.25
+     }
+    },
+    {
+     "texto": "Y como ahora están al lado de las JAK, también ellos son fosforilados.",
+     "mueve": {
+      "ps1": {
+       "o": 1,
+       "s": 1,
+       "dur": 0.5,
+       "retraso": 0.8
+      },
+      "ps2": {
+       "o": 1,
+       "s": 1,
+       "dur": 0.5,
+       "retraso": 1.2
+      }
+     },
+     "efecto": [
+      {
+       "en": "ps1",
+       "retraso": 0.8
+      },
+      {
+       "en": "ps2",
+       "retraso": 1.2
+      }
+     ]
+    },
+    {
+     "texto": "Los STAT fosforilados se sueltan del receptor y se emparejan, formando un dímero.",
+     "rotulo": "4 · Al núcleo",
+     "mueve": {
+      "s1": {
+       "x": 560,
+       "y": 440,
+       "dur": 1.8,
+       "retraso": 0.4
+      },
+      "s2": {
+       "x": 650,
+       "y": 440,
+       "dur": 1.8,
+       "retraso": 0.4
+      },
+      "j1": {
+       "agita": 0,
+       "retraso": 1
+      },
+      "j2": {
+       "agita": 0,
+       "retraso": 1
+      }
+     },
+     "camara": {
+      "x": 640,
+      "y": 400,
+      "z": 1.4
+     }
+    },
+    {
+     "texto": "Y ese dímero viaja al núcleo, se une al ADN y activa la transcripción de los genes de respuesta.",
+     "mueve": {
+      "s1": {
+       "x": 860,
+       "y": 535,
+       "dur": 2.2
+      },
+      "s2": {
+       "x": 950,
+       "y": 535,
+       "dur": 2.2
+      },
+      "arn": {
+       "crece": 1,
+       "dur": 2.5,
+       "retraso": 2.4
+      }
+     },
+     "efecto": [
+      {
+       "en": "adn",
+       "retraso": 2.2,
+       "radio": 90,
+       "color": "#2f6fb0"
+      }
+     ],
+     "camara": {
+      "x": 900,
+      "y": 470,
+      "z": 1.6,
+      "retraso": 0.6
+     }
+    },
+    {
+     "texto": "Fijaos en algo: la citocina nunca ha entrado en la célula. El mensaje ha ido pasando de una proteína a otra.",
+     "efecto": [
+      {
+       "en": "cit",
+       "retraso": 0.3,
+       "radio": 60
+      }
+     ],
+     "camara": {
+      "x": 600,
+      "y": 300,
+      "z": 1.0
+     }
+    }
+   ],
+   "camara": {
+    "x": 600,
+    "y": 250,
+    "z": 1.55
+   }
+  },
+  {
+   "tipo": "seccion",
+   "numero": "2",
+   "titulo": "El receptor de la IL-2",
+   "subtitulo": "El ensamblaje decide la sensibilidad",
+   "beats": [
+    {
+     "texto": "Vamos con el ejemplo que más pregunta la profesora: el receptor de la interleucina 2."
+    }
+   ]
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Tres cadenas, tres afinidades",
+   "columnas": [
+    "Cadenas montadas",
+    "Afinidad",
+    "¿Quién lo tiene?"
+   ],
+   "filas": [
+    [
+     "α (**CD25**) sola",
+     "Baja, **no da señal**",
+     "Solo capta IL-2"
+    ],
+    [
+     "β + γc",
+     "Intermedia",
+     "**NK** y **T en reposo**"
+    ],
+    [
+     "α + β + γc",
+     "**Alta**",
+     "T y B **activados**, y **Treg**"
+    ]
+   ],
+   "beats": [
+    {
+     "texto": "Este receptor tiene tres cadenas: alfa, que es CD25, beta y la gamma común. Y la sensibilidad depende de cuántas estén montadas."
+    },
+    {
+     "texto": "La cadena alfa sola capta la IL-2 con baja afinidad y no da señal.",
+     "muestra": 0
+    },
+    {
+     "texto": "Beta más gamma común forman un receptor de afinidad intermedia: es el de las NK y los T en reposo.",
+     "muestra": 1
+    },
+    {
+     "texto": "Y las tres juntas forman el receptor de alta afinidad, que tienen los T y B activados y los linfocitos T reguladores.",
+     "muestra": 2
+    }
+   ]
+  },
+  {
+   "tipo": "mecanismo",
+   "titulo": "El receptor de la IL-2 por dentro",
+   "membrana": 230,
+   "dentro": "Linfocito T",
+   "actores": [
+    {
+     "id": "a1",
+     "tipo": "cadena",
+     "x": 220,
+     "y": 230,
+     "color": "rosa",
+     "cola": false,
+     "o": 0,
+     "etiqueta": "α (CD25)",
+     "ey": 172
+    },
+    {
+     "id": "i1",
+     "tipo": "citocina",
+     "x": 120,
+     "y": -80,
+     "texto": "IL-2"
+    },
+    {
+     "id": "b2",
+     "tipo": "cadena",
+     "x": 560,
+     "y": 230,
+     "color": "verde",
+     "lado": "izq",
+     "o": 0,
+     "etiqueta": "β",
+     "ey": 172
+    },
+    {
+     "id": "g2",
+     "tipo": "cadena",
+     "x": 630,
+     "y": 230,
+     "color": "turquesa",
+     "o": 0,
+     "etiqueta": "γc",
+     "ey": 172
+    },
+    {
+     "id": "k1",
+     "tipo": "jak",
+     "en": "b2",
+     "dx": -40,
+     "dy": 78,
+     "texto": "JAK1",
+     "o": 0
+    },
+    {
+     "id": "k3",
+     "tipo": "jak",
+     "en": "g2",
+     "dx": 40,
+     "dy": 78,
+     "texto": "JAK3",
+     "o": 0
+    },
+    {
+     "id": "i2",
+     "tipo": "citocina",
+     "x": 595,
+     "y": -80,
+     "texto": "IL-2"
+    },
+    {
+     "id": "b3",
+     "tipo": "cadena",
+     "x": 900,
+     "y": 230,
+     "color": "verde",
+     "lado": "izq",
+     "o": 0,
+     "etiqueta": "β",
+     "ey": 172
+    },
+    {
+     "id": "g3",
+     "tipo": "cadena",
+     "x": 970,
+     "y": 230,
+     "color": "turquesa",
+     "o": 0,
+     "etiqueta": "γc",
+     "ey": 172
+    },
+    {
+     "id": "a3",
+     "tipo": "cadena",
+     "x": 1040,
+     "y": 230,
+     "color": "rosa",
+     "cola": false,
+     "o": 0,
+     "etiqueta": "α",
+     "ey": 172
+    },
+    {
+     "id": "k1b",
+     "tipo": "jak",
+     "en": "b3",
+     "dx": -40,
+     "dy": 78,
+     "texto": "JAK1",
+     "o": 0
+    },
+    {
+     "id": "k3b",
+     "tipo": "jak",
+     "en": "g3",
+     "dx": 40,
+     "dy": 78,
+     "texto": "JAK3",
+     "o": 0
+    },
+    {
+     "id": "i3",
+     "tipo": "citocina",
+     "x": 980,
+     "y": -80,
+     "texto": "IL-2"
+    },
+    {
+     "id": "st1",
+     "tipo": "stat",
+     "x": 760,
+     "y": 520,
+     "texto": "STAT5",
+     "o": 0
+    },
+    {
+     "id": "st2",
+     "tipo": "stat",
+     "x": 1110,
+     "y": 540,
+     "texto": "STAT5",
+     "lado": "izq",
+     "o": 0
+    },
+    {
+     "id": "q1",
+     "tipo": "fosfato",
+     "en": "st1",
+     "dx": -14,
+     "dy": -24,
+     "o": 0,
+     "s": 0.3
+    },
+    {
+     "id": "q2",
+     "tipo": "fosfato",
+     "en": "st2",
+     "dx": 14,
+     "dy": -24,
+     "o": 0,
+     "s": 0.3
+    },
+    {
+     "id": "l1",
+     "tipo": "ovalo",
+     "x": 220,
+     "y": 480,
+     "w": 230,
+     "h": 46,
+     "texto": "Baja: no da señal",
+     "color": "rosa",
+     "o": 0,
+     "fijo": true
+    },
+    {
+     "id": "l2",
+     "tipo": "ovalo",
+     "x": 595,
+     "y": 470,
+     "w": 180,
+     "h": 46,
+     "texto": "Intermedia",
+     "color": "verde",
+     "o": 0,
+     "fijo": true
+    },
+    {
+     "id": "l3",
+     "tipo": "ovalo",
+     "x": 1130,
+     "y": 60,
+     "w": 110,
+     "h": 46,
+     "texto": "ALTA",
+     "color": "morado",
+     "o": 0,
+     "fijo": true
+    }
+   ],
+   "beats": [
+    {
+     "texto": "Ahora el receptor de la interleucina 2, con sus moléculas. Puede tener tres cadenas: alfa, que es CD25, beta y gamma común.",
+     "mueve": {
+      "a1": {
+       "o": 1,
+       "dur": 0.7,
+       "retraso": 1.5
+      },
+      "b2": {
+       "o": 1,
+       "dur": 0.7,
+       "retraso": 2.6
+      },
+      "g2": {
+       "o": 1,
+       "dur": 0.7,
+       "retraso": 3.2
+      },
+      "k1": {
+       "o": 1,
+       "retraso": 3.4
+      },
+      "k3": {
+       "o": 1,
+       "retraso": 3.6
+      }
+     },
+     "camara": {
+      "x": 420,
+      "y": 250,
+      "z": 1.3
+     }
+    },
+    {
+     "texto": "Con la cadena alfa sola, la IL-2 se une, pero con baja afinidad: se suelta enseguida. Y no hay señal, porque alfa no lleva JAK.",
+     "rotulo": "α sola",
+     "mueve": {
+      "i1": {
+       "x": 220,
+       "y": 112,
+       "dur": 1.6,
+       "retraso": 0.8
+      },
+      "l1": {
+       "o": 1,
+       "retraso": 2.6
+      }
+     },
+     "efecto": [],
+     "camara": {
+      "x": 250,
+      "y": 250,
+      "z": 1.7
+     }
+    },
+    {
+     "texto": "Fijaos, se va.",
+     "mueve": {
+      "i1": {
+       "x": 60,
+       "y": -90,
+       "dur": 1.6,
+       "retraso": 0.2
+      }
+     }
+    },
+    {
+     "texto": "Con beta y gamma común ya hay un receptor que señaliza, con JAK1 y JAK3. Pero su afinidad es intermedia: es el de las NK y los T en reposo.",
+     "rotulo": "β + γc",
+     "mueve": {
+      "i2": {
+       "y": 110,
+       "dur": 1.8,
+       "retraso": 1.2
+      },
+      "l2": {
+       "o": 1,
+       "retraso": 3.5
+      }
+     },
+     "camara": {
+      "x": 600,
+      "y": 255,
+      "z": 1.6
+     }
+    },
+    {
+     "texto": "Y cuando el linfocito T se activa, añade CD25. Las tres cadenas juntas forman el receptor de alta afinidad, que capta la IL-2 aunque haya muy poca.",
+     "rotulo": "α + β + γc",
+     "mueve": {
+      "b3": {
+       "o": 1,
+       "dur": 0.6
+      },
+      "g3": {
+       "o": 1,
+       "dur": 0.6
+      },
+      "k1b": {
+       "o": 1,
+       "retraso": 0.3
+      },
+      "k3b": {
+       "o": 1,
+       "retraso": 0.3
+      },
+      "a3": {
+       "o": 1,
+       "dur": 0.8,
+       "retraso": 1.6
+      },
+      "i3": {
+       "y": 104,
+       "x": 990,
+       "dur": 1.4,
+       "retraso": 3.2
+      },
+      "l3": {
+       "o": 1,
+       "retraso": 4.4
+      }
+     },
+     "efecto": [
+      {
+       "en": "i3",
+       "retraso": 4.4,
+       "radio": 80,
+       "color": "#6a3fa0"
+      }
+     ],
+     "camara": {
+      "x": 960,
+      "y": 255,
+      "z": 1.6
+     }
+    },
+    {
+     "texto": "La señal va por JAK1 y JAK3 hasta STAT5, que se fosforila y forma dímeros: proliferación y supervivencia del linfocito.",
+     "mueve": {
+      "k1b": {
+       "agita": 1
+      },
+      "k3b": {
+       "agita": 1
+      },
+      "st1": {
+       "o": 1,
+       "x": 846,
+       "y": 360,
+       "dur": 1.6,
+       "retraso": 0.5
+      },
+      "st2": {
+       "o": 1,
+       "x": 1094,
+       "y": 360,
+       "dur": 1.6,
+       "retraso": 0.5
+      },
+      "q1": {
+       "o": 1,
+       "s": 1,
+       "dur": 0.5,
+       "retraso": 2.3
+      },
+      "q2": {
+       "o": 1,
+       "s": 1,
+       "dur": 0.5,
+       "retraso": 2.6
+      }
+     },
+     "camara": {
+      "x": 960,
+      "y": 330,
+      "z": 1.5
+     }
+    },
+    {
+     "texto": "Por eso el linfocito activado se vuelve tan sensible a su propia IL-2: es el abono que lo hace multiplicarse.",
+     "mueve": {
+      "st1": {
+       "x": 925,
+       "y": 500,
+       "dur": 1.6
+      },
+      "st2": {
+       "x": 1015,
+       "y": 500,
+       "dur": 1.6
+      }
+     }
+    },
+    {
+     "texto": "Y el freno: los Treg tienen muchísimo CD25, así que captan la IL-2 del medio y se la quitan a los demás linfocitos.",
+     "rotulo": "Treg: roban la IL-2",
+     "camara": {
+      "x": 600,
+      "y": 300,
+      "z": 1.0
+     }
+    }
+   ],
+   "camara": {
+    "x": 600,
+    "y": 250,
+    "z": 1.1
+   }
+  },
+  {
+   "tipo": "comparacion",
+   "titulo": "Y si falla la cadena γ común: X-SCID",
+   "izq": {
+    "titulo": "La γc es compartida",
+    "items": [
+     "Receptores de **IL-2, IL-4, IL-7, IL-9, IL-15 e IL-21**",
+     "Sin γc, **ninguna** de las seis da señal"
+    ]
+   },
+   "der": {
+    "titulo": "Consecuencia",
+    "items": [
+     "Sin IL-7 → **no hay linfocitos T**",
+     "Sin IL-15 → **no hay NK**",
+     "Los B existen pero **no funcionan bien** sin ayuda T",
+     "El gen está en el **cromosoma X**"
+    ]
+   },
+   "beats": [
+    {
+     "texto": "Un último detalle clínico. La cadena gamma común forma parte del receptor de seis citocinas: IL-2, 4, 7, 9, 15 y 21.",
+     "muestra": "izq"
+    },
+    {
+     "texto": "Así que si falla, no desaparecen las citocinas, desaparece la pieza que todas necesitan para dar su señal. Sin IL-7 no hay linfocitos T, sin IL-15 no hay NK, y los B no funcionan bien sin ayuda. Es la X-SCID, ligada al cromosoma X.",
+     "muestra": "der"
+    }
+   ]
+  },
+  {
+   "tipo": "frase",
+   "texto": "El receptor **reconoce**, la JAK **fosforila** y el STAT **lleva el mensaje** al núcleo.",
+   "beats": [
+    {
+     "texto": "Quedaos con esto: el receptor reconoce, la JAK fosforila y el STAT lleva el mensaje al núcleo. Y en la IL-2, cuantas más cadenas, más sensibilidad."
+    }
+   ]
+  }
+ ]
 }
