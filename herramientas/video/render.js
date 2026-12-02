@@ -25,6 +25,28 @@ const solo = opt("--solo"); // p. ej. "0-3" para renderizar solo esas escenas
 if (solo) { const [a, b] = solo.split("-").map(Number); guion.escenas = guion.escenas.slice(a, (b ?? a) + 1); }
 fs.mkdirSync(path.join(TRABAJO, "voz"), { recursive: true });
 
+// Apartados (como en los apuntes de Javier): "apartado" en una escena o en una frase, p. ej. "3.3 Las integrinas: el anclaje".
+// Al cambiar de apartado: la voz lo anuncia («Punto 3 punto 3. Las integrinas…»), sale un cartel grande y se actualiza la «miga» de arriba.
+(function apartados() {
+  let apt = null, tema = guion.tema || "";
+  guion.escenas.forEach(e => {
+    if (e.tema) tema = e.tema;
+    e.beats.forEach((b, j) => {
+      const a = b.apartado || (j === 0 ? e.apartado : null);
+      if (a && a !== apt) {
+        apt = a;
+        if (e.tipo !== "seccion") {
+          const [num, ...resto] = a.split(" ");
+          b._banner = { num, titulo: resto.join(" ") };
+          const dicho = num.replace(/\./g, " punto ");
+          b.lee = `Punto ${dicho}. ${resto.join(" ").replace(/:.*/, "")}. ` + (b.lee || b.texto);
+        }
+      }
+      b._miga = [tema, apt].filter(Boolean).join(" · ");
+    });
+  });
+})();
+
 const run = (cmd, a, o = {}) => { const r = spawnSync(cmd, a, { encoding: "utf8", maxBuffer: 1 << 28, ...o }); if (r.status !== 0) throw new Error(`${cmd} falló: ${r.stderr || r.stdout}`); return r.stdout; };
 const tts = require("./tts.js");
 

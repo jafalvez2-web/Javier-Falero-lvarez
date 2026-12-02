@@ -22,6 +22,18 @@ pip install -q kokoro-onnx soundfile faster-whisper
 ```
 El modelo de Kokoro se baja solo a `herramientas/video/modelos/` la primera vez (GitHub, ~350 MB).
 
+
+## Estructura: igual que los apuntes de Javier (OBLIGATORIO, pedido el 2-dic-2026)
+
+Javier se pierde si el vídeo no marca el paso de un punto a otro. Por eso:
+- El vídeo sigue **exactamente el orden, la numeración y los títulos de sus apuntes** (1, 1.1, 1.2, 2…). No se salta ningún apartado ni los reordena.
+- Cada punto principal tiene su escena `seccion` con `"tema": "Tema N"`, `"numero"` y `"apartado": "N Título"`. Su frase dice «Punto N: título».
+- Cada subapartado lleva `"apartado": "N.M Título tal cual en los apuntes"`, en la escena (empieza en su primera frase) o en la frase donde empieza. El motor (`render.js`) hace entonces tres cosas solo:
+  1. **la voz lo anuncia** («Punto 3 punto 3. Las integrinas…»);
+  2. sale un **cartel grande** con el número y el título;
+  3. se actualiza la **miga** fija de arriba a la derecha («Tema 14 · 3.3 Las integrinas…»).
+- Ejemplo completo: `videos/inmuno_t14_15/crear_guion_v2.py`.
+
 ## Flujo de trabajo (siempre en este orden)
 
 1. **Lee el material**: apuntes, diapositivas y transcripciones del tema (ver `CLAUDE.md`). Si es de NotebookLM, mira también `notebooklm/registro.md`.
