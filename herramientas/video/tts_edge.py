@@ -38,15 +38,22 @@ async def main():
     voz, vel = sys.argv[1], sys.argv[2]
     proxy = os.environ.get("HTTPS_PROXY") or os.environ.get("https_proxy")
     trabajos = json.load(sys.stdin)
-    for i, t in enumerate(trabajos):
-        for intento in range(4):
-            try:
-                await escena(t, voz, vel, proxy); break
-            except Exception as e:  # cortes de red: reintentar
-                print(f"  reintento escena {i}: {e}", file=sys.stderr); await asyncio.sleep(3 * (intento + 1))
-        else:
-            raise SystemExit(f"No se pudo sintetizar la escena {i}")
-        print(f"  voz escena {i + 1}/{len(trabajos)}", flush=True)
+    sem = asyncio.Semaphore(int(os.environ.get("EDGE_PARALELO", "6")))  # varias escenas a la vez
+    hechas = [0]
+
+    async def una(i, t):
+        async with sem:
+            for intento in range(5):
+                try:
+                    await escena(t, voz, vel, proxy); break
+                except Exception as e:  # cortes de red: reintentar
+                    print(f"  reintento escena {i}: {e}", file=sys.stderr); await asyncio.sleep(3 * (intento + 1))
+            else:
+                raise SystemExit(f"No se pudo sintetizar la escena {i}")
+            hechas[0] += 1
+            print(f"  voz {hechas[0]}/{len(trabajos)}", flush=True)
+
+    await asyncio.gather(*(una(i, t) for i, t in enumerate(trabajos)))
 
 
 asyncio.run(main())

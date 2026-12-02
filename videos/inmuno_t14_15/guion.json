@@ -406,33 +406,23 @@
    "tipo": "lista",
    "titulo": "Las selectinas: el rodamiento",
    "items": [
-    "Reconocen **azúcares** (sialil-Lewis X): uniones **rápidas y reversibles** → ruedan, no se paran",
-    "**L-selectina (CD62L)**: en el linfocito **virgen**; se une a **PNAd** de las **HEV** → entra al ganglio",
-    "**P-selectina**: guardada en endotelio y plaquetas, sale muy rápido al activarse",
-    "**E-selectina**: endotelio activado por **TNF e IL-1** → tejido inflamado",
-    "**LAD II**: falla el sialil-Lewis X → los leucocitos **no ruedan**"
+    "Uniones **débiles y rápidas** a azúcares: el leucocito **rueda**, no se para",
+    "**CD62L** (L-selectina) del linfocito **virgen** – **PNAd** de las **HEV**",
+    "**E- y P-selectina**: endotelio **inflamado** (TNF, IL-1)"
    ],
    "beats": [
     {
-     "texto": "Y ahora vamos a ver a cada protagonista por orden. Empezamos por las que frenan al leucocito: las selectinas. Las selectinas son como un velcro débil: frenan al leucocito, pero no lo paran. Reconocen azúcares de la superficie de otras células, el sialil-Lewis X, con uniones rápidas y reversibles.",
+     "texto": "Y ahora vamos a ver a cada protagonista por orden. Empezamos por las que frenan al leucocito: las selectinas. Las selectinas son como un velcro débil: se unen a azúcares de otras células con uniones rápidas y reversibles, así que frenan al leucocito, pero no lo paran. Rueda.",
      "muestra": 0,
      "apartado": "3.2 Las selectinas: el rodamiento"
     },
     {
-     "texto": "Hay tres, y hay que saber dónde está cada una. La L-selectina, CD62L, en los leucocitos y sobre todo en los linfocitos vírgenes: se une a las PNAd de las HEV y permite su rodamiento para entrar en el ganglio.",
+     "texto": "La que hay que saber es la L-selectina, CD62L, del linfocito virgen, que se une a las PNAd de las HEV: así rueda para entrar en el ganglio.",
      "muestra": 1
     },
     {
-     "texto": "La P-selectina está guardada en el endotelio y en las plaquetas, y sale a la superficie muy rápido cuando se activan.",
+     "texto": "Y en un tejido inflamado, el TNF y la IL-1 hacen que el endotelio exprese E y P-selectina, y ahí ruedan los leucocitos que van al foco.",
      "muestra": 2
-    },
-    {
-     "texto": "Y la E-selectina aparece en el endotelio activado por TNF e IL-1: rodamiento en un tejido inflamado.",
-     "muestra": 3
-    },
-    {
-     "texto": "En la deficiencia de adhesión leucocitaria tipo dos falla la fabricación del sialil-Lewis X: las selectinas no tienen a qué unirse, los leucocitos no ruedan y no llegan a los tejidos infectados.",
-     "muestra": 4
     }
    ]
   },
@@ -440,39 +430,28 @@
    "tipo": "lista",
    "titulo": "IMPORTANTE: las integrinas, el anclaje",
    "items": [
-    "Dos cadenas (α y β); **en reposo, baja afinidad**; al activarse se **abren**: alta afinidad",
-    "**LFA-1 – ICAM-1**: todos los leucocitos; **adhesión firme**; estabiliza **T–APC**",
-    "**VLA-4 – VCAM-1**: linfocitos **activados y efectores** → tejidos inflamados",
-    "**α4β7 – MAdCAM-1**: entrar en el **intestino**",
-    "**LAD I**: falla la cadena β (LFA-1): **ruedan pero no se adhieren**",
-    "Superfamilia de las Ig: **ICAM-1, VCAM-1**, y **CD2–CD58** (contacto T–APC)"
+    "En reposo **cerradas** (baja afinidad); al activarse se **abren** (alta afinidad)",
+    "**LFA-1 – ICAM-1**: **adhesión firme**; también estabiliza el contacto **T–APC**",
+    "**VLA-4 – VCAM-1**: linfocitos **activados/efectores** → tejidos inflamados",
+    "**LAD I**: falla la integrina → **ruedan pero no se adhieren**"
    ],
    "beats": [
     {
-     "texto": "Si las selectinas frenan, las integrinas son las que lo paran del todo. Las integrinas son las manos del leucocito: dos cadenas, alfa y beta, conectadas por dentro al esqueleto. En reposo tienen baja afinidad, y al activarse cambian de forma, se abren y pasan a alta afinidad.",
+     "texto": "Si las selectinas frenan, las integrinas son las que lo paran del todo. Las integrinas son las manos del leucocito. En reposo están cerradas, con baja afinidad, y al activarse se abren y pasan a alta afinidad.",
      "muestra": 0,
      "apartado": "3.3 Las integrinas: el anclaje"
     },
     {
-     "texto": "Las tres parejas que hay que saber, sin memorizar todas las integrinas ni sus subunidades. LFA-1 con ICAM-1: en todos los leucocitos, da la adhesión firme en las HEV y en el endotelio activado, y además estabiliza el contacto entre el T y la presentadora.",
+     "texto": "Dos parejas, sin aprenderse todas las integrinas. LFA-1 con ICAM-1: la adhesión firme, y además sujeta el contacto entre el linfocito T y la presentadora.",
      "muestra": 1
     },
     {
-     "texto": "VLA-4 con VCAM-1, que aparece en el endotelio activado: la usan sobre todo los linfocitos activados y efectores para entrar en los tejidos inflamados.",
+     "texto": "Y VLA-4 con VCAM-1: la usan los linfocitos activados y efectores para entrar en los tejidos inflamados.",
      "muestra": 2
     },
     {
-     "texto": "Y alfa cuatro beta siete con MAdCAM-1, del endotelio de las mucosas, para entrar en el intestino.",
+     "texto": "Si falla la integrina, como en la deficiencia de adhesión leucocitaria tipo uno, el leucocito rueda pero no se adhiere, y no llega al foco.",
      "muestra": 3
-    },
-    {
-     "texto": "En la deficiencia de adhesión leucocitaria tipo uno falla la cadena beta de integrinas como LFA-1: los leucocitos ruedan pero no se adhieren, y los neutrófilos no llegan a los focos de infección.",
-     "muestra": 4
-    },
-    {
-     "texto": "Y un detalle sobre sus ligandos. ICAM-1 y VCAM-1 pertenecen a la superfamilia de las inmunoglobulinas, y aumentan en el endotelio activado por citocinas inflamatorias. Por eso los leucocitos se detienen donde hay inflamación. Y a esta superfamilia pertenece también la pareja CD2 con CD58, que mantiene el contacto entre el T y la presentadora.",
-     "muestra": 5,
-     "apartado": "3.4 Las moléculas de la superfamilia de las inmunoglobulinas"
     }
    ]
   },
@@ -582,7 +561,7 @@
    ],
    "beats": [
     {
-     "texto": "Ahora bien, ¿cómo pasa una integrina de cerrada a abierta? Esto la profesora lo pide expresamente. Las integrinas son las manos del leucocito, y en reposo están cerradas: baja afinidad, casi no se unen a nada.",
+     "texto": "Ahora bien, ¿cómo pasa una integrina de cerrada a abierta? Esto la profesora lo pide expresamente. Recordad: en reposo están cerradas y casi no se unen a nada.",
      "apartado": "3.5 Cómo activan las quimiocinas a las integrinas: la señal «de dentro afuera»"
     },
     {
@@ -666,12 +645,7 @@
   {
    "tipo": "pasos",
    "titulo": "La diapédesis",
-   "apartado": "3.6 La diapédesis",
    "pasos": [
-    {
-     "titulo": "Buscar",
-     "texto": "Se desplaza por el endotelio sujeto con **LFA-1–ICAM-1**."
-    },
     {
      "titulo": "Cruzar",
      "texto": "**Entre** dos células (paracelular, lo frecuente) o **a través** de una (transcelular)."
@@ -683,16 +657,13 @@
    ],
    "beats": [
     {
-     "texto": "Y para terminar la extravasación, nos falta el último paso: la diapédesis. Tras la adhesión firme, el leucocito no atraviesa la pared en cualquier sitio: primero se desplaza buscando un punto de salida, sujeto con LFA-1 e ICAM-1.",
-     "muestra": 0
+     "texto": "Y para terminar la extravasación, nos falta el último paso: la diapédesis. Tras la adhesión firme, el leucocito se cuela entre las células de la pared…",
+     "muestra": 0,
+     "apartado": "3.6 La diapédesis"
     },
     {
-     "texto": "Después pasa entre dos células endoteliales, lo más frecuente, o con menos frecuencia a través de una de ellas.",
+     "texto": "…y sigue el gradiente de quimiocinas hasta el foco.",
      "muestra": 1
-    },
-    {
-     "texto": "Y por último cruza la membrana basal y sigue el gradiente de quimiocinas hasta el foco.",
-     "muestra": 2
     }
    ]
   },
@@ -975,31 +946,21 @@
   },
   {
    "tipo": "lista",
-   "titulo": "Homing por tejidos, neutrófilo y linfocito B",
+   "titulo": "El homing depende de dónde se activó",
    "items": [
-    "Activado en el **intestino**: **α4β7** (→ MAdCAM-1) y **CCR9** (→ CCL25), inducidos por el **ácido retinoico** de las DC",
-    "Activado en la **piel**: **CLA**, que se une a la **E-selectina** cutánea",
-    "**Neutrófilo**: P/E-selectina → **CXCL8** → LFA-1 y Mac-1 con ICAM-1 → foco",
-    "**B virgen**: entra con CCR7 y va al **folículo** con CXCR5; plasmáticas IgA → mucosas (α4β7, CCR9)"
+    "El efector **vuelve al tipo de tejido** donde encontró el antígeno (intestino, piel…)",
+    "El **neutrófilo**: E/P-selectina → **CXCL8** → **LFA-1–ICAM-1** → foco"
    ],
    "beats": [
     {
-     "texto": "Pero es que, además, el efector no va a cualquier tejido: su código depende de dónde se activó. Los activados en los ganglios del intestino adquieren alfa cuatro beta siete y CCR9, inducidos por el ácido retinoico que fabrican las dendríticas intestinales.",
+     "texto": "Pero es que, además, el efector no va a cualquier tejido: tiende a volver al tipo de tejido donde encontró su antígeno: el que se activó en los ganglios del intestino vuelve al intestino, y el de la piel, a la piel. No hace falta saberse las moléculas de cada tejido.",
      "muestra": 0,
      "apartado": "4.2 El homing efector puede ser específico de cada tejido"
     },
     {
-     "texto": "Los activados en los ganglios de la piel adquieren CLA, que se une a la E-selectina de la piel. Tejido diferente, código diferente.",
-     "muestra": 1
-    },
-    {
-     "texto": "Y no solo los linfocitos T tienen su código: también el neutrófilo y el linfocito B. El neutrófilo usa un código inflamatorio: rueda con la P y la E-selectina, la CXCL8 activa sus integrinas, LFA-1 y Mac-1, que se unen a ICAM-1, y sigue la quimiocina hasta el foco.",
-     "muestra": 2,
+     "texto": "Y el neutrófilo también tiene su código, uno inflamatorio: rueda sobre la E y la P-selectina, la CXCL8 activa sus integrinas, LFA-1 se une a ICAM-1, y va al foco.",
+     "muestra": 1,
      "apartado": "4.3 El neutrófilo y el linfocito B"
-    },
-    {
-     "texto": "Y el B virgen entra en el ganglio con CCR7 y se coloca en el folículo con CXCR5. Las células plasmáticas productoras de IgA van a las mucosas usando alfa cuatro beta siete y CCR9, como los T intestinales.",
-     "muestra": 3
     }
    ]
   },
@@ -1190,7 +1151,7 @@
      }
     },
     {
-     "texto": "¿Y para qué sirve todo este montaje? La sinapsis sirve para tres cosas: activar, porque concentra la señal y basta con pocos complejos péptido-MHC; polarizar, porque la célula orienta sus orgánulos y suelta las citocinas, o los gránulos citotóxicos, justo hacia la diana; y regular y terminar, porque es dinámica y se deshace cuando ya no hace falta.",
+     "texto": "¿Y para qué sirve todo este montaje? La sinapsis sirve para activar, porque concentra la señal; para dirigir las citocinas o los gránulos justo hacia la otra célula; y se deshace cuando ya no hace falta.",
      "apartado": "5.3 Funciones de la sinapsis"
     }
    ]
@@ -1223,33 +1184,28 @@
    "titulo": "El linfocito T virgen: un vigilante dormido",
    "items": [
     "Sale del timo con un **TCR funcional**, pero aún **no ha visto su antígeno**",
-    "En **reposo**: cromatina condensada, poco citoplasma, casi no fabrica proteínas",
     "Para sobrevivir **años** depende de la **IL-7**",
     "Primero **tantea** con adhesión de baja afinidad (LFA-1–ICAM-1, CD2–CD58)",
     "**Priming**: primera activación, en el ganglio, sobre una **DC**: TCR–MHC (señal 1), adhesión, CD28–B7 (señal 2) y citocinas (señal 3)"
    ],
    "beats": [
     {
-     "texto": "El linfocito T virgen sale del timo con un TCR funcional, pero todavía no ha encontrado su antígeno. Convertirse en Th1, Th2 o citotóxico es una decisión que se toma después, al reconocerlo.",
+     "texto": "El linfocito T virgen sale del timo con un TCR funcional, pero todavía no ha encontrado su antígeno: está en reposo, preparado para sobrevivir y buscar.",
      "muestra": 0,
      "apartado": "1.1 El linfocito T virgen"
     },
     {
-     "texto": "Está diseñado para sobrevivir y buscar, no para actuar: en reposo, con la cromatina condensada y muy poca síntesis de proteínas. Por eso una de las primeras señales de activación es que crece.",
+     "texto": "Para sobrevivir durante años depende de la IL-7. Esto lo mencionó la profesora en su correo.",
      "muestra": 1
     },
     {
-     "texto": "Para sobrevivir durante años depende de la IL-7. Esto lo mencionó la profesora en su correo.",
-     "muestra": 2
-    },
-    {
      "texto": "Pero antes de reconocer nada, el linfocito va probando: como tiene que tocar muchas células presentadoras antes de encontrar la correcta, primero tantea con moléculas de adhesión de baja afinidad. Si el TCR reconoce su péptido, activa LFA-1 desde dentro y alarga el contacto.",
-     "muestra": 3,
+     "muestra": 2,
      "apartado": "1.2 Primero se prueban con la adhesión"
     },
     {
      "texto": "Y cuando por fin encuentra su antígeno, se produce el priming. El priming es la primera activación productiva del T virgen, en un órgano linfoide, sobre una célula dendrítica. En la sinapsis se juntan el reconocimiento, que es la señal uno; la adhesión; y la coestimulación, CD28 con B7, la señal dos. Y la dendrítica aporta citocinas que decidirán en qué efector se convierte: la señal tres.",
-     "muestra": 4,
+     "muestra": 3,
      "apartado": "1.3 El priming y la sinapsis"
     }
    ]
@@ -1338,11 +1294,11 @@
      "tipo": "ovalo",
      "x": 430,
      "y": 420,
-     "w": 64,
+     "w": 190,
      "h": 34,
      "color": "azul",
-     "texto": "NFAT",
-     "tam": 14,
+     "texto": "factor de transcripción",
+     "tam": 12,
      "o": 0
     },
     {
@@ -1350,11 +1306,11 @@
      "tipo": "ovalo",
      "x": 560,
      "y": 420,
-     "w": 64,
+     "w": 190,
      "h": 34,
      "color": "verde",
-     "texto": "AP-1",
-     "tam": 14,
+     "texto": "factor de transcripción",
+     "tam": 12,
      "o": 0
     },
     {
@@ -1362,11 +1318,11 @@
      "tipo": "ovalo",
      "x": 700,
      "y": 420,
-     "w": 75,
+     "w": 190,
      "h": 34,
      "color": "naranja",
-     "texto": "NF-κB",
-     "tam": 14,
+     "texto": "factor de transcripción",
+     "tam": 12,
      "o": 0
     },
     {
@@ -1413,7 +1369,7 @@
      "tipo": "nota",
      "x": 960,
      "y": 470,
-     "texto": "IL-2 + CD25 alto → STAT5 → expansión clonal",
+     "texto": "IL-2 + CD25 alto → expansión clonal",
      "color": "verde",
      "o": 0
     }
@@ -1488,7 +1444,7 @@
      }
     },
     {
-     "texto": "Vale, ¿y qué pasa dentro del linfocito cuando recibe las dos señales? Con las señales uno y dos se activan tres factores de transcripción: NFAT, AP-1 y NF-kappa-B. Ninguno basta por sí solo: los tres tienen que unirse a la vez al promotor del gen de la IL-2.",
+     "texto": "Vale, ¿y qué pasa dentro del linfocito cuando recibe las dos señales? Con las señales uno y dos se activan varios factores de transcripción que entran en el núcleo y, juntos, encienden el gen de la IL-2. No hace falta saberse los intermediarios.",
      "camara": {
       "x": 600,
       "y": 450,
@@ -1520,7 +1476,7 @@
      "apartado": "2.2 Cómo se induce la IL-2"
     },
     {
-     "texto": "CD28 además hace que el ARN mensajero de la IL-2 dure más, así que se fabrica más IL-2 durante más tiempo: la señal dos amplifica la señal uno.",
+     "texto": "Y CD28 además hace que se fabrique más IL-2 y durante más tiempo: la señal dos amplifica la señal uno.",
      "mueve": {
       "arn": {
        "crece": 1,
@@ -1552,7 +1508,7 @@
      "apartado": "2.3 El circuito de la IL-2 y CD25"
     },
     {
-     "texto": "La señal va por JAK-STAT, con STAT5: supervivencia y proliferación. Es la expansión clonal, y como solo ocurre en el linfocito que reconoció el antígeno, se amplifica justo ese clon.",
+     "texto": "Esa IL-2 hace que el linfocito sobreviva y prolifere: es la expansión clonal. Y como solo ocurre en el linfocito que reconoció el antígeno, se amplifica justo ese clon.",
      "mueve": {
       "exp": {
        "o": 1
@@ -1579,7 +1535,6 @@
    "titulo": "Licencia y frenos",
    "items": [
     "**CD40L – CD40**: el T activado «licencia» a la APC, que expresa **más B7** y citocinas",
-    "**ICOS** favorece los **Tfh**; CD27 y 4-1BB, supervivencia y memoria",
     "**CTLA-4**: compite con CD28 por **B7** (más afín): frena **al principio**, en el ganglio",
     "**PD-1**: reduce la señal del TCR y CD28 en la **fase efectora** y en infecciones persistentes"
    ],
@@ -1590,46 +1545,13 @@
      "apartado": "2.4 Otras parejas que refuerzan la respuesta"
     },
     {
-     "texto": "ICOS con su ligando favorece la diferenciación a Tfh, y otras como CD27 o 4-1BB, la supervivencia y la memoria.",
-     "muestra": 1
-    },
-    {
      "texto": "Pero cuidado, porque toda activación necesita sus frenos, y el propio programa los instala. CTLA-4 aparece tras la activación, y los Treg lo tienen siempre. Compite con CD28 por B7, al que se une con mucha más fuerza, y quita la coestimulación, sobre todo al principio, en el ganglio.",
-     "muestra": 2,
+     "muestra": 1,
      "apartado": "2.5 Los frenos: CTLA-4 y PD-1"
     },
     {
      "texto": "PD-1 aparece en los linfocitos activados y, al unirse a sus ligandos en los tejidos, reduce las señales del TCR y de CD28: actúa sobre todo en la fase efectora y en las infecciones persistentes.",
-     "muestra": 3
-    }
-   ]
-  },
-  {
-   "tipo": "lista",
-   "titulo": "La activación ocurre en oleadas",
-   "items": [
-    "**Minutos**: el TCR activa factores que ya existían (**NFAT, NF-κB**)",
-    "**Horas**: crece, fabrica **IL-2** y **CD25**, y aumenta **CD69** (se queda en el ganglio)",
-    "**1–2 días**: aumentan **CD40L, CTLA-4 y PD-1**",
-    "**Después**: pierde **CD62L y CCR7**, gana **VLA-4** → va a los tejidos"
-   ],
-   "beats": [
-    {
-     "texto": "Y todo esto no ocurre de golpe, sino por oleadas. En los primeros minutos, el TCR activa factores de transcripción que ya existían, como NFAT y NF-kappa-B.",
-     "muestra": 0,
-     "apartado": "2.6 La activación ocurre en oleadas"
-    },
-    {
-     "texto": "En las primeras horas crece, fabrica IL-2 y CD25, y aumenta CD69, que lo retiene en el ganglio.",
-     "muestra": 1
-    },
-    {
-     "texto": "En uno o dos días aumentan CD40 ligando, CTLA-4 y PD-1.",
      "muestra": 2
-    },
-    {
-     "texto": "Y tras proliferar cambia su código de homing: pierde CD62L y CCR7, y gana moléculas como VLA-4 para ir a los tejidos inflamados.",
-     "muestra": 3
     }
    ]
   },
@@ -1673,7 +1595,7 @@
     ],
     [
      "**Th17**",
-     "**IL-6 + TGF-β** (IL-23 mantiene)",
+     "**IL-6 + TGF-β**",
      "**RORγt**",
      "IL-17, IL-22",
      "Bacterias y hongos **extracelulares**"
@@ -1707,7 +1629,7 @@
      "muestra": 1
     },
     {
-     "texto": "Th17: IL-6 junto con TGF-beta, y la IL-23 lo mantiene. Factor, RORgamma-t. Fabrica IL-17 e IL-22: bacterias y hongos extracelulares en los epitelios. Su exceso, psoriasis.",
+     "texto": "Th17: IL-6 junto con TGF-beta. Factor, RORgamma-t. Fabrica IL-17 e IL-22: bacterias y hongos extracelulares en los epitelios. Su exceso, psoriasis.",
      "muestra": 2
     },
     {
@@ -1876,7 +1798,7 @@
      }
     },
     {
-     "texto": "En el linfocito T, la IL-12 activa STAT4, y el interferón gamma, STAT1. Los dos inducen T-bet, que establece el programa Th1.",
+     "texto": "En el linfocito T, la IL-12 induce el factor de transcripción T-bet, que establece el programa Th1.",
      "rotulo": "IL-12 → T-bet",
      "mueve": {
       "i12a": {
@@ -1981,7 +1903,7 @@
      ]
     },
     {
-     "texto": "La secuencia completa: patógeno intracelular, IL-12, STAT4 y STAT1, T-bet, interferón gamma y CD40 ligando, activación clásica del macrófago.",
+     "texto": "La secuencia completa, que es la que pide la profesora: patógeno intracelular, IL-12, T-bet, interferón gamma y CD40 ligando, activación clásica del macrófago.",
      "mueve": {
       "mac": {
        "agita": 0
@@ -1999,42 +1921,36 @@
    "tipo": "lista",
    "titulo": "Los demás programas CD4",
    "items": [
-    "**Th2**: IL-4 → STAT6 → **GATA-3** → IL-4 (IgE), IL-5 (eosinófilos), IL-13 (moco, reparación)",
-    "**Th17**: IL-6 + TGF-β → STAT3 → **RORγt** → IL-17 (neutrófilos) e IL-22 (barrera)",
-    "**Th9** (TGF-β + IL-4 → IL-9) y **Th22** (IL-22, sin IL-17)",
-    "**Tfh**: ICOS, IL-6, IL-21 → **Bcl-6** → CXCR5 ↑, CCR7 ↓ → ayuda al B (CD40L, IL-21)",
-    "**Treg**: **FoxP3**, CD25 alto; frenan con CTLA-4, IL-10/TGF-β y consumiendo IL-2 (IPEX)",
-    "Cada programa **se refuerza** e **inhibe** a los demás (IFN-γ/T-bet frente a IL-4/GATA-3)"
+    "**Th2**: IL-4 → **GATA-3** → IL-4 (IgE), IL-5 (**eosinófilos**), IL-13 (moco, reparación)",
+    "**Th17**: IL-6 + TGF-β → **RORγt** → IL-17 (**neutrófilos**) e IL-22 (barrera)",
+    "**Tfh**: IL-6, IL-21 → **Bcl-6** → va al **folículo** y ayuda al B (CD40L, IL-21)",
+    "**Treg**: **FoxP3**, CD25 alto; frenan con CTLA-4, IL-10/TGF-β y consumiendo IL-2",
+    "Cada programa **se refuerza** e **inhibe** a los demás"
    ],
    "beats": [
     {
-     "texto": "Pasamos al Th2, que también ha caído. Aparece frente a helmintos y alérgenos. La IL-4 activa STAT6, que induce GATA-3. Fabrica IL-4, que hace que el B produzca IgE; IL-5, que activa a los eosinófilos; e IL-13, que aumenta el moco y el peristaltismo y activa a los macrófagos por la vía alternativa. Y como la IL-4 refuerza el programa, se mantiene a sí mismo.",
+     "texto": "Pasamos al Th2, que también ha caído. Aparece frente a helmintos y alérgenos. Lo induce la IL-4, a través de GATA-3. Fabrica IL-4, que hace que el B produzca IgE; IL-5, que activa a los eosinófilos; e IL-13, que aumenta el moco y repara.",
      "muestra": 0,
      "apartado": "3.3 Th2: defensa frente a helmintos y alergia"
     },
     {
-     "texto": "El siguiente es el Th17, frente a bacterias y hongos extracelulares. Lo inducen la IL-6, con IL-1, y el TGF-beta, por STAT3 y RORgamma-t; la IL-23 lo mantiene. Fabrica IL-17, que recluta neutrófilos, e IL-22, que refuerza la barrera. Su exceso, psoriasis.",
+     "texto": "El siguiente es el Th17: lo inducen la IL-6 y el TGF-beta, a través de RORgamma-t, y fabrica IL-17, que recluta neutrófilos, e IL-22, que refuerza la barrera. Bacterias y hongos extracelulares.",
      "muestra": 1,
      "apartado": "3.4 Th17: bacterias y hongos extracelulares"
     },
     {
-     "texto": "Hay además dos programas menos clásicos. Los Th9, inducidos por TGF-beta e IL-4, fabrican IL-9, en respuestas a parásitos y alergia. Y los Th22 fabrican IL-22 sin IL-17 y mantienen la barrera epitelial.",
+     "texto": "Después, los Tfh: se inducen con IL-6 e IL-21, a través de Bcl-6, que los lleva al folículo. Allí ayudan al linfocito B con CD40 ligando e IL-21: cambio de isotipo, afinidad y células plasmáticas.",
      "muestra": 2,
-     "apartado": "3.5 Th9 y Th22"
-    },
-    {
-     "texto": "Después tenemos a los Tfh, especializados en ayudar al linfocito B. Los Tfh se inducen con ICOS, IL-6 e IL-21, por el factor Bcl-6, que aumenta CXCR5 y reduce CCR7: así van al folículo, siguiendo a CXCL13. Allí dan al B la señal de CD40 ligando e IL-21: expansión, cambio de isotipo, maduración de la afinidad, plasmáticas y memoria.",
-     "muestra": 3,
      "apartado": "3.6 Tfh: ayuda a los linfocitos B en el folículo"
     },
     {
-     "texto": "Y por último, los que frenan: los Treg. Los Treg expresan mucho CD25 y FoxP3. Pueden ser tímicos o periféricos, estos últimos inducidos por TGF-beta con IL-2. Frenan con CTLA-4, que quita B7; con IL-10 y TGF-beta; y consumiendo IL-2. Sin FoxP3, síndrome IPEX. Y ojo: TGF-beta con IL-2 da Treg, pero con IL-6 da Th17.",
-     "muestra": 4,
+     "texto": "Y por último, los que frenan: los Treg, con FoxP3 y mucho CD25. Frenan con CTLA-4, con IL-10 y TGF-beta, y consumiendo la IL-2. Ojo: TGF-beta con IL-2 da Treg, pero con IL-6 da Th17.",
+     "muestra": 3,
      "apartado": "3.7 Treg: frenar la respuesta"
     },
     {
-     "texto": "Y una idea que une a todos estos programas: cada uno se refuerza a sí mismo e inhibe a los demás: el interferón gamma y T-bet inhiben el Th2, y la IL-4 y GATA-3 inhiben el Th1. Así la célula se estabiliza en su destino. Pero en el contexto equivocado causa enfermedad: Th1 y Th17 en autoinmunidad, Th2 en alergia.",
-     "muestra": 5,
+     "texto": "Y una idea que une a todos: cada programa se refuerza a sí mismo e inhibe a los demás. El interferón gamma frena el Th2, y la IL-4 frena el Th1.",
+     "muestra": 4,
      "apartado": "3.8 Cada programa se refuerza a sí mismo e inhibe a los demás"
     }
    ]
@@ -2056,34 +1972,24 @@
    "tipo": "lista",
    "titulo": "Del CD8 virgen al CTL",
    "items": [
-    "1.er reconocimiento en el **ganglio**: DC con péptido en **MHC-I** + coestimulación (**priming**)",
-    "Se expande con **IL-2** y adquiere la maquinaria para **matar**",
+    "1.er reconocimiento en el **ganglio** (DC, **MHC-I**, coestimulación) → se expande con **IL-2**",
     "2.º reconocimiento en el **tejido**: mata a la diana **sin coestimulación**",
-    "**Ayuda del CD4**: CD40L **licencia** a la DC (más B7) → mejor señal 2 para el CD8",
-    "**Presentación cruzada**: la DC pone en su **MHC-I** proteínas captadas del exterior"
+    "A veces necesita la **ayuda del CD4** (CD40L **licencia** a la DC)"
    ],
    "beats": [
     {
-     "texto": "Empezamos por cómo se activa un CD8. El CD8 virgen necesita activarse antes de convertirse en CTL. El primer reconocimiento es en el ganglio, sobre una dendrítica que le presenta el péptido en el MHC de clase uno con coestimulación: el priming.",
+     "texto": "Empezamos por cómo se activa un CD8. Primero reconoce su antígeno en el ganglio, sobre una dendrítica que se lo presenta en el MHC de clase uno con coestimulación, y se expande gracias a la IL-2.",
      "muestra": 0,
      "apartado": "4.1 Del CD8 virgen al CTL"
     },
     {
-     "texto": "Entonces se expande gracias a la IL-2 y adquiere la maquinaria para matar.",
+     "texto": "Después, ya como CTL, lo reconoce en el tejido, sobre la célula diana, y la mata sin necesitar coestimulación.",
      "muestra": 1
     },
     {
-     "texto": "Y el segundo reconocimiento es ya en el tejido, sobre la célula diana: ahí la mata sin necesidad de coestimulación.",
-     "muestra": 2
-    },
-    {
-     "texto": "Eso sí, muchas veces el CD8 no puede él solo. A menudo la dendrítica sola no basta y necesita la ayuda de un CD4: este le da CD40 ligando, la licencia, y la dendrítica aumenta su B7, así que el CD8 recibe una señal dos más potente.",
-     "muestra": 3,
+     "texto": "Eso sí, muchas veces necesita ayuda: un CD4 da CD40 ligando a la dendrítica, la licencia, y así esta coestimula mejor al CD8.",
+     "muestra": 2,
      "apartado": "4.2 La ayuda del CD4 y la presentación cruzada"
-    },
-    {
-     "texto": "Y frente a un virus que no infecta a las dendríticas, o a un tumor, la dendrítica presenta en su MHC uno proteínas que ha captado del exterior: es la presentación cruzada.",
-     "muestra": 4
     }
    ]
   },
@@ -2223,18 +2129,6 @@
      "o": 0
     },
     {
-     "id": "mito",
-     "tipo": "ovalo",
-     "x": 900,
-     "y": 380,
-     "w": 300,
-     "h": 34,
-     "color": "morado",
-     "texto": "mitocondria → citocromo c → caspasa-9",
-     "tam": 12,
-     "o": 0
-    },
-    {
      "id": "apo",
      "tipo": "nota",
      "x": 880,
@@ -2369,7 +2263,7 @@
      ]
     },
     {
-     "texto": "Por esos poros entran las granzimas al citoplasma, y aquí la granzima tiene dos caminos para activar la apoptosis. La directa: la granzima B activa la caspasa-3.",
+     "texto": "Por esos poros entran las granzimas, y una vez dentro activan las caspasas, que desmontan la célula. Lo hacen directamente o a través de la mitocondria, pero no hace falta saberse las proteínas intermedias.",
      "mueve": {
       "grz": {
        "o": 1,
@@ -2384,14 +2278,6 @@
       }
      },
      "apartado": "4.4 Las dos vías por las que la granzima B causa la apoptosis"
-    },
-    {
-     "texto": "Y la mitocondrial: la granzima B corta BID, la mitocondria libera citocromo c, se forma el apoptosoma y se activa la caspasa-9, que activa la caspasa-3. Las dos rutas convergen.",
-     "mueve": {
-      "mito": {
-       "o": 1
-      }
-     }
     },
     {
      "texto": "La célula diana muere por apoptosis, y el CTL se separa: puede matar a varias dianas, una tras otra.",
@@ -2415,10 +2301,6 @@
        "retraso": 1
       },
       "c3": {
-       "o": 0,
-       "retraso": 1
-      },
-      "mito": {
        "o": 0,
        "retraso": 1
       }
@@ -2526,7 +2408,7 @@
     "titulo": "Infección crónica o tumor",
     "items": [
      "El antígeno **persiste**: estimulación repetida",
-     "Receptores inhibidores: **PD-1**, TIM-3, LAG-3",
+     "Receptores inhibidores como **PD-1**",
      "Pierde: **proliferar**, fabricar **IFN-γ** y **matar**",
      "No elimina la infección: se **cronifica**; quizá limita el daño"
     ]
@@ -2538,7 +2420,7 @@
      "apartado": "4.7 El agotamiento de los CD8"
     },
     {
-     "texto": "Pero si el antígeno persiste, como en algunas infecciones víricas crónicas o en los tumores, la estimulación repetida lleva al agotamiento: el linfocito expresa receptores inhibidores como PD-1, TIM-3 y LAG-3, y pierde progresivamente su capacidad de proliferar, de fabricar citocinas como el interferón gamma, y de matar. No pierde necesariamente toda su función, pero no consigue eliminar la infección. Y quizá sirva para limitar el daño a los tejidos.",
+     "texto": "Pero si el antígeno persiste, como en algunas infecciones víricas crónicas o en los tumores, la estimulación repetida lleva al agotamiento: el linfocito expresa receptores inhibidores como PD-1, y pierde progresivamente su capacidad de proliferar, de fabricar citocinas como el interferón gamma, y de matar. No pierde necesariamente toda su función, pero no consigue eliminar la infección. Y quizá sirva para limitar el daño a los tejidos.",
      "muestra": "der"
     }
    ]
@@ -2552,37 +2434,10 @@
    "apartado": "5 Otros linfocitos T efectores",
    "beats": [
     {
-     "texto": "Antes de terminar, un repaso rápido a unos linfocitos T un poco especiales."
+     "texto": "Antes de terminar, una idea rápida: hay linfocitos T especiales, los gamma-delta, los iNKT y los MAIT, que reconocen cosas distintas al péptido en el MHC y responden muy rápido. Con saber eso, basta."
     }
-   ]
-  },
-  {
-   "tipo": "lista",
-   "titulo": "T γδ, iNKT y MAIT",
-   "items": [
-    "Reconocen cosas **distintas al péptido en el MHC** y responden **muy rápido**",
-    "**T γδ**: TCR γδ; señales de infección o estrés; abundantes en **epitelios**",
-    "**iNKT**: TCR casi invariable; **lípidos en CD1d**; puente innata–adaptativa",
-    "**MAIT**: metabolitos microbianos en **MR1**; hígado y mucosas"
    ],
-   "beats": [
-    {
-     "texto": "Hay linfocitos T especiales que reconocen cosas distintas al péptido en el MHC y responden muy rápido, a medio camino entre la inmunidad innata y la adaptativa.",
-     "muestra": 0
-    },
-    {
-     "texto": "Los T gamma-delta, con un TCR distinto, reconocen señales de infección o de estrés sin depender del MHC clásico, y abundan en los epitelios.",
-     "muestra": 1
-    },
-    {
-     "texto": "Los iNKT tienen un TCR casi invariable que reconoce lípidos presentados por CD1d, y activan a dendríticas, NK y B.",
-     "muestra": 2
-    },
-    {
-     "texto": "Y los MAIT reconocen metabolitos de microbios presentados por MR1, y abundan en el hígado y las mucosas.",
-     "muestra": 3
-    }
-   ]
+   "_fijo": true
   },
   {
    "tipo": "seccion",
@@ -2624,15 +2479,11 @@
    ],
    "beats": [
     {
-     "texto": "Tras la fase efectora, la mayoría de los efectores mueren, la contracción, y una fracción persiste como memoria. Cuánta, depende de la intensidad y duración de la señal, de la coestimulación y de las citocinas.",
+     "texto": "Cuando la infección se acaba, la mayoría de los efectores mueren, y una parte queda como memoria: sobreviven gracias a la IL-7 y responden más rápido que un virgen.",
      "apartado": "6.1 De la expansión a la memoria"
     },
     {
-     "texto": "¿Y qué tienen de especial? Sobreviven gracias a proteínas antiapoptóticas y a la IL-7, y la IL-15 sobre todo los CD8. Se dividen despacio, y responden más rápido y mejor que un virgen, porque sus genes efectores están más accesibles y dependen menos de la coestimulación.",
-     "apartado": "6.2 Características de la memoria"
-    },
-    {
-     "texto": "Y no todos son iguales: hay tres tipos. Los de memoria central conservan CCR7 y CD62L, recirculan por los ganglios y proliferan mucho.",
+     "texto": "Y no todos son iguales: hay tres tipos. Los de memoria central conservan CCR7 y CD62L y recirculan por los ganglios.",
      "muestra": 0,
      "apartado": "6.3 Tipos de memoria"
     },
@@ -2641,7 +2492,7 @@
      "muestra": 1
     },
     {
-     "texto": "Y los residentes se quedan fijos en un tejido, con CD69, y responden de inmediato.",
+     "texto": "Y los residentes se quedan fijos en un tejido, con CD69.",
      "muestra": 2
     }
    ],

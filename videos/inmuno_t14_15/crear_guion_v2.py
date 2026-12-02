@@ -166,6 +166,118 @@ E.append({"tipo": "frase", "apartado": "7 Cierre: de virgen a efector",
           "beats": [B("Y cerramos el Tema 15. El linfocito T reconoce, con el TCR y CD28 que autoriza; se expande, con la IL-2 y el aumento de CD25; y se especializa, con las citocinas de la señal tres, en los distintos CD4, o en CTL que matan por perforina y granzimas o por Fas. Los frenos regulan la respuesta, y tras la contracción queda memoria. Mucho ánimo.")]})
 
 
+
+# ---------- RECORTE: solo lo que pide la profesora Gema (correo; perfil en INMUNO_TODO_en_uno.md) ----------
+def T(tit): return next(e for e in E if e.get("titulo", "").startswith(tit))
+def quitar(e): E.remove(e)
+
+# 3.2 Selectinas: lo justo
+sel = T("Las selectinas")
+sel["items"] = ["Uniones **débiles y rápidas** a azúcares: el leucocito **rueda**, no se para",
+                "**CD62L** (L-selectina) del linfocito **virgen** – **PNAd** de las **HEV**",
+                "**E- y P-selectina**: endotelio **inflamado** (TNF, IL-1)"]
+sel["beats"] = [B("Las selectinas son como un velcro débil: se unen a azúcares de otras células con uniones rápidas y reversibles, así que frenan al leucocito, pero no lo paran. Rueda.", muestra=0, apartado=sel["beats"][0]["apartado"]),
+                B("La que hay que saber es la L-selectina, CD62L, del linfocito virgen, que se une a las PNAd de las HEV: así rueda para entrar en el ganglio.", muestra=1),
+                B("Y en un tejido inflamado, el TNF y la IL-1 hacen que el endotelio exprese E y P-selectina, y ahí ruedan los leucocitos que van al foco.", muestra=2)]
+# 3.3 Integrinas: tres ideas y LAD I; fuera α4β7 y la superfamilia de las Ig (3.4)
+it = T("IMPORTANTE: las integrinas")
+it["items"] = ["En reposo **cerradas** (baja afinidad); al activarse se **abren** (alta afinidad)",
+               "**LFA-1 – ICAM-1**: **adhesión firme**; también estabiliza el contacto **T–APC**",
+               "**VLA-4 – VCAM-1**: linfocitos **activados/efectores** → tejidos inflamados",
+               "**LAD I**: falla la integrina → **ruedan pero no se adhieren**"]
+it["beats"] = [B("Las integrinas son las manos del leucocito. En reposo están cerradas, con baja afinidad, y al activarse se abren y pasan a alta afinidad.", muestra=0, apartado=it["beats"][0]["apartado"]),
+               B("Dos parejas, sin aprenderse todas las integrinas. LFA-1 con ICAM-1: la adhesión firme, y además sujeta el contacto entre el linfocito T y la presentadora.", muestra=1),
+               B("Y VLA-4 con VCAM-1: la usan los linfocitos activados y efectores para entrar en los tejidos inflamados.", muestra=2),
+               B("Si falla la integrina, como en la deficiencia de adhesión leucocitaria tipo uno, el leucocito rueda pero no se adhiere, y no llega al foco.", muestra=3)]
+# 3.6 Diapédesis: una frase
+dia = T("La diapédesis")
+dia["pasos"] = dia["pasos"][1:]
+dia["beats"] = [B("Y tras la adhesión firme, el leucocito se cuela entre las células de la pared…", muestra=0, apartado="3.6 La diapédesis"),
+                B("…y sigue el gradiente de quimiocinas hasta el foco.", muestra=1)]
+dia.pop("apartado", None)
+# 4.2 / 4.3: sin la lista de moléculas de cada tejido
+hom = T("Homing por tejidos")
+hom["titulo"] = "El homing depende de dónde se activó"
+hom["items"] = ["El efector **vuelve al tipo de tejido** donde encontró el antígeno (intestino, piel…)",
+                "El **neutrófilo**: E/P-selectina → **CXCL8** → **LFA-1–ICAM-1** → foco"]
+hom["beats"] = [B("Además, el efector tiende a volver al tipo de tejido donde encontró su antígeno: el que se activó en los ganglios del intestino vuelve al intestino, y el de la piel, a la piel. No hace falta saberse las moléculas de cada tejido.", muestra=0, apartado="4.2 El homing efector puede ser específico de cada tejido"),
+                B("Y el neutrófilo sigue la misma lógica, con un código inflamatorio: rueda sobre la E y la P-selectina, la CXCL8 activa sus integrinas, LFA-1 se une a ICAM-1, y va al foco.", muestra=1, apartado="4.3 El neutrófilo y el linfocito B")]
+# 5.3 Sinapsis: más corto
+sin_ = T("La sinapsis inmunológica, vista")
+sin_["beats"][4]["texto"] = "La sinapsis sirve para activar, porque concentra la señal; para dirigir las citocinas o los gránulos justo hacia la otra célula; y se deshace cuando ya no hace falta."
+
+# ----- Tema 15 -----
+tv = T("El linfocito T virgen")
+tv["items"] = [tv["items"][0], tv["items"][2], tv["items"][3], tv["items"][4]]
+b = tv["beats"]; tv["beats"] = [b[0], b[2], b[3], b[4]]
+for k, bb in enumerate(tv["beats"]): bb["muestra"] = k
+tv["beats"][0]["texto"] = "El linfocito T virgen sale del timo con un TCR funcional, pero todavía no ha encontrado su antígeno: está en reposo, preparado para sobrevivir y buscar."
+# 2.2: sin nombres de factores de transcripción
+sg = T("IMPORTANTE: señal 1, señal 2")
+for a in sg["actores"]:
+    if a["id"] in ("nfat", "ap1", "nfkb"): a["texto"] = "factor de transcripción"; a["w"] = 190; a["tam"] = 12
+sg["beats"][3]["texto"] = "Con las señales uno y dos se activan varios factores de transcripción que entran en el núcleo y, juntos, encienden el gen de la IL-2. No hace falta saberse los intermediarios."
+sg["beats"][4]["texto"] = "Y CD28 además hace que se fabrique más IL-2 y durante más tiempo: la señal dos amplifica la señal uno."
+sg["beats"][6]["texto"] = "Esa IL-2 hace que el linfocito sobreviva y prolifere: es la expansión clonal. Y como solo ocurre en el linfocito que reconoció el antígeno, se amplifica justo ese clon."
+for a in sg["actores"]:
+    if a["id"] == "exp": a["texto"] = "IL-2 + CD25 alto → expansión clonal"
+# 2.4 / 2.5: CD40L, CTLA-4 y PD-1
+lf = T("Licencia y frenos")
+lf["items"] = [lf["items"][0], lf["items"][2], lf["items"][3]]
+b = lf["beats"]; lf["beats"] = [b[0], b[2], b[3]]
+for k, bb in enumerate(lf["beats"]): bb["muestra"] = k
+quitar(T("La activación ocurre en oleadas"))   # 2.6: no lo pide
+# 3.1: sin IL-23 ni STAT
+cd4 = T("IMPORTANTE: los CD4 efectores")
+cd4["filas"][2][1] = "**IL-6 + TGF-β**"
+cd4["beats"][3]["texto"] = "Th17: IL-6 junto con TGF-beta. Factor, RORgamma-t. Fabrica IL-17 e IL-22: bacterias y hongos extracelulares en los epitelios. Su exceso, psoriasis."
+# 3.2: sin STAT
+th1 = T("IMPORTANTE: el Th1")
+th1["beats"][2]["texto"] = "En el linfocito T, la IL-12 induce el factor de transcripción T-bet, que establece el programa Th1."
+th1["beats"][6]["texto"] = "La secuencia completa, que es la que pide la profesora: patógeno intracelular, IL-12, T-bet, interferón gamma y CD40 ligando, activación clásica del macrófago."
+# 3.3–3.8 sin STAT y sin Th9/Th22
+dp = T("Los demás programas CD4")
+dp["items"] = ["**Th2**: IL-4 → **GATA-3** → IL-4 (IgE), IL-5 (**eosinófilos**), IL-13 (moco, reparación)",
+               "**Th17**: IL-6 + TGF-β → **RORγt** → IL-17 (**neutrófilos**) e IL-22 (barrera)",
+               "**Tfh**: IL-6, IL-21 → **Bcl-6** → va al **folículo** y ayuda al B (CD40L, IL-21)",
+               "**Treg**: **FoxP3**, CD25 alto; frenan con CTLA-4, IL-10/TGF-β y consumiendo IL-2",
+               "Cada programa **se refuerza** e **inhibe** a los demás"]
+dp["beats"] = [B("Pasamos al Th2, que también ha caído. Aparece frente a helmintos y alérgenos. Lo induce la IL-4, a través de GATA-3. Fabrica IL-4, que hace que el B produzca IgE; IL-5, que activa a los eosinófilos; e IL-13, que aumenta el moco y repara.", muestra=0, apartado="3.3 Th2: defensa frente a helmintos y alergia"),
+               B("El siguiente es el Th17: lo inducen la IL-6 y el TGF-beta, a través de RORgamma-t, y fabrica IL-17, que recluta neutrófilos, e IL-22, que refuerza la barrera. Bacterias y hongos extracelulares.", muestra=1, apartado="3.4 Th17: bacterias y hongos extracelulares"),
+               B("Después, los Tfh: se inducen con IL-6 e IL-21, a través de Bcl-6, que los lleva al folículo. Allí ayudan al linfocito B con CD40 ligando e IL-21: cambio de isotipo, afinidad y células plasmáticas.", muestra=2, apartado="3.6 Tfh: ayuda a los linfocitos B en el folículo"),
+               B("Y por último, los que frenan: los Treg, con FoxP3 y mucho CD25. Frenan con CTLA-4, con IL-10 y TGF-beta, y consumiendo la IL-2. Ojo: TGF-beta con IL-2 da Treg, pero con IL-6 da Th17.", muestra=3, apartado="3.7 Treg: frenar la respuesta"),
+               B("Y una idea que une a todos: cada programa se refuerza a sí mismo e inhibe a los demás. El interferón gamma frena el Th2, y la IL-4 frena el Th1.", muestra=4, apartado="3.8 Cada programa se refuerza a sí mismo e inhibe a los demás")]
+# 4.1–4.2 más corto
+cd8 = T("Del CD8 virgen al CTL")
+cd8["items"] = ["1.er reconocimiento en el **ganglio** (DC, **MHC-I**, coestimulación) → se expande con **IL-2**",
+                "2.º reconocimiento en el **tejido**: mata a la diana **sin coestimulación**",
+                "A veces necesita la **ayuda del CD4** (CD40L **licencia** a la DC)"]
+cd8["beats"] = [B("Empezamos por cómo se activa un CD8. Primero reconoce su antígeno en el ganglio, sobre una dendrítica que se lo presenta en el MHC de clase uno con coestimulación, y se expande gracias a la IL-2.", muestra=0, apartado="4.1 Del CD8 virgen al CTL"),
+                B("Después, ya como CTL, lo reconoce en el tejido, sobre la célula diana, y la mata sin necesitar coestimulación.", muestra=1),
+                B("Eso sí, muchas veces necesita ayuda: un CD4 da CD40 ligando a la dendrítica, la licencia, y así esta coestimula mejor al CD8.", muestra=2, apartado="4.2 La ayuda del CD4 y la presentación cruzada")]
+# 4.3–4.5 CTL: sin ruta mitocondrial
+ctl = T("IMPORTANTE: cómo mata el CTL")
+ctl["actores"] = [a for a in ctl["actores"] if a["id"] != "mito"]
+ctl["beats"][3]["texto"] = "Por esos poros entran las granzimas, y una vez dentro activan las caspasas, que desmontan la célula. Lo hacen directamente o a través de la mitocondria, pero no hace falta saberse las proteínas intermedias."
+del ctl["beats"][4]
+for b_ in ctl["beats"]:
+    if "mueve" in b_: b_["mueve"].pop("mito", None)
+# 4.7 sin TIM-3 ni LAG-3
+ag = T("IMPORTANTE: el agotamiento")
+ag["der"]["items"][1] = "Receptores inhibidores como **PD-1**"
+ag["beats"][1]["texto"] = ag["beats"][1]["texto"].replace("como PD-1, TIM-3 y LAG-3", "como PD-1")
+# 5: basta con la idea
+otros = T("T γδ, iNKT y MAIT"); quitar(otros)
+sec5 = next(e for e in E if e["tipo"] == "seccion" and e.get("titulo") == "Otros linfocitos T efectores")
+sec5["beats"][0]["texto"] = "Antes de terminar, una idea rápida: hay linfocitos T especiales, los gamma-delta, los iNKT y los MAIT, que reconocen cosas distintas al péptido en el MHC y responden muy rápido. Con saber eso, basta."
+sec5["_fijo"] = True
+# 6: memoria más corta
+mem = T("Memoria")
+mem["beats"] = [B("Cuando la infección se acaba, la mayoría de los efectores mueren, y una parte queda como memoria: sobreviven gracias a la IL-7 y responden más rápido que un virgen.", apartado="6.1 De la expansión a la memoria"),
+                B("Los de memoria central conservan CCR7 y CD62L y recirculan por los ganglios.", muestra=0, apartado="6.3 Tipos de memoria"),
+                B("Los de memoria efectora los han perdido y patrullan los tejidos.", muestra=1),
+                B("Y los residentes se quedan fijos en un tejido, con CD69.", muestra=2)]
+
 # ---------- Transiciones habladas, como en una exposición (sin «punto 3 punto 2») ----------
 SECC = {
  ("Tema 14", "1"): "Empezamos con el Tema 14, las moléculas de adhesión. Y lo primero es entender por qué moverse forma parte de la propia función inmunitaria.",
@@ -193,7 +305,7 @@ PREF = {
  "3.6": "Y para terminar la extravasación, nos falta el último paso: la diapédesis.",
  "4.1": "Empecemos por el caso más típico, el del linfocito virgen.",
  "4.2": "Pero es que, además, el efector no va a cualquier tejido.",
- "4.3": "Y no solo los linfocitos T tienen su código: también el neutrófilo y el linfocito B.",
+ "4.3": "Y el neutrófilo también tiene su código.",
  "5.2": "Y lo curioso es cómo se ordenan todas esas moléculas.",
  "5.3": "¿Y para qué sirve todo este montaje?",
  "1.2@15": "Pero antes de reconocer nada, el linfocito va probando.",
@@ -204,16 +316,9 @@ PREF = {
  "2.5": "Pero cuidado, porque toda activación necesita sus frenos.",
  "2.6": "Y todo esto no ocurre de golpe, sino por oleadas.",
  "3.2@15": "Y ahora vamos a verlos uno a uno, empezando por el más preguntado: el Th1.",
- "3.3@15": "Pasamos al Th2.",
- "3.4@15": "El siguiente es el Th17.",
  "3.5@15": "Hay además dos programas menos clásicos.",
- "3.6@15": "Después tenemos a los Tfh, especializados en ayudar al linfocito B.",
- "3.7": "Y por último, los que frenan: los Treg.",
- "3.8": "Y una idea que une a todos estos programas.",
- "4.2@15": "Eso sí, muchas veces el CD8 no puede él solo.",
  "4.3@15": "Vale, ya convertido en CTL, ¿cómo mata?",
  "4.1@15": "Empezamos por cómo se activa un CD8.",
- "4.4": "Y aquí la granzima tiene dos caminos.",
  "4.5": "Pero el CTL tiene otra forma de matar.",
  "6.2": "¿Y qué tienen de especial?",
  "6.3": "Y no todos son iguales: hay tres tipos.",
@@ -221,7 +326,7 @@ PREF = {
 tema = ""
 for e in E:
     tema = e.get("tema", tema)
-    if e["tipo"] == "seccion" and (tema, e["numero"]) in SECC:
+    if e["tipo"] == "seccion" and (tema, e["numero"]) in SECC and not e.get("_fijo"):
         e["beats"][0]["texto"] = SECC[(tema, e["numero"])]
         continue
     for j, b in enumerate(e["beats"]):
@@ -243,6 +348,10 @@ for e in E:
         b["texto"] = b["texto"].replace("Además de CD28, hay otras parejas que ayudan. Hay más parejas que refuerzan la respuesta. La más importante", "Además de CD28, hay otras parejas que refuerzan la respuesta. La más importante")
         b["texto"] = b["texto"].replace("Pero antes de reconocer nada, el linfocito va probando. Y como tiene que tocar", "Pero antes de reconocer nada, el linfocito va probando: como tiene que tocar")
         for a_, b_ in [
+            ("Esto la profesora lo pide expresamente. Las integrinas son las manos del leucocito, y en reposo están cerradas: baja afinidad, casi no se unen a nada.", "Esto la profesora lo pide expresamente. Recordad: en reposo están cerradas y casi no se unen a nada."),
+            ("la diapédesis. Y tras la adhesión firme", "la diapédesis. Tras la adhesión firme"),
+            ("Pero es que, además, el efector no va a cualquier tejido. Además, el efector tiende a volver", "Pero es que, además, el efector no va a cualquier tejido: tiende a volver"),
+            ("Y el neutrófilo también tiene su código. Y el neutrófilo sigue la misma lógica, con un código inflamatorio:", "Y el neutrófilo también tiene su código, uno inflamatorio:"),
             ("Pasamos al Th2. El Th2, que también ha caído. Aparece", "Pasamos al Th2, que también ha caído. Aparece"),
             ("El siguiente es el Th17. El Th17, frente a bacterias", "El siguiente es el Th17, frente a bacterias"),
             ("Y una idea que une a todos estos programas. Y cada programa", "Y una idea que une a todos estos programas: cada uno"),

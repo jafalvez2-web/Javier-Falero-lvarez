@@ -1,10 +1,11 @@
 {
- "nombre": "inmuno_t13_citocinas",
+ "nombre": "inmuno_t13_v2",
  "marca": "Inmunología · Tema 13",
+ "tema": "Tema 13",
  "voz": {
-  "motor": "kokoro",
-  "voz": "em_alex",
-  "velocidad": 1.05
+  "motor": "edge",
+  "voz": "es-ES-AlvaroNeural",
+  "velocidad": "+5%"
  },
  "escenas": [
   {
@@ -24,12 +25,14 @@
   },
   {
    "tipo": "seccion",
+   "tema": "Tema 13",
    "numero": "1",
    "titulo": "La comunicación en el sistema inmunitario",
-   "subtitulo": "Detectar, comunicar y coordinar",
+   "subtitulo": "Tema 13",
+   "apartado": "1 La comunicación en el sistema inmunitario",
    "beats": [
     {
-     "texto": "Empezamos por la idea de fondo: las células del sistema inmunitario son un equipo que necesita hablarse."
+     "texto": "Vamos con el Tema 13. Y lo primero es entender por qué las células del sistema inmunitario necesitan hablarse."
     }
    ]
   },
@@ -54,7 +57,8 @@
    "beats": [
     {
      "texto": "La respuesta sigue una secuencia. Primero, detectar: los receptores de reconocimiento de patrones, los PRR, como los TLR, reconocen los PAMP, que son moléculas típicas de los microbios, y los DAMP, que sueltan nuestras propias células cuando se dañan.",
-     "muestra": 0
+     "muestra": 0,
+     "apartado": "1.1 Recibir información, reconocer el peligro y comunicar la respuesta"
     },
     {
      "texto": "Segundo, comunicar: se liberan citocinas como el TNF, la IL-1 y la IL-6, que pueden llegar incluso al hígado, que fabrica proteínas de fase aguda, y al hipotálamo, que produce fiebre.",
@@ -66,7 +70,8 @@
     },
     {
      "texto": "De ahí la idea clave de todo el tema: el contexto define el resultado. Y por eso citocina no es sinónimo de inflamación: hay citocinas activadoras, reguladoras e inhibitorias, y las quimiocinas se encargan de la migración.",
-     "muestra": "pie"
+     "muestra": "pie",
+     "apartado": "1.2 Por qué necesita comunicarse el sistema inmunitario"
     }
    ]
   },
@@ -141,8 +146,9 @@
    ],
    "beats": [
     {
-     "texto": "Las citocinas las fabrican tres grupos que se hablan entre sí. La inmunidad innata, con macrófagos, células dendríticas y NK, da señales rápidas.",
-     "muestra": "inn"
+     "texto": "Y esa comunicación forma una red. Las citocinas las fabrican tres grupos que se hablan entre sí. La inmunidad innata, con macrófagos, células dendríticas y NK, da señales rápidas.",
+     "muestra": "inn",
+     "apartado": "1.3 Una red de comunicación"
     },
     {
      "texto": "La adaptativa, sobre todo los linfocitos T colaboradores, expande y especializa la respuesta.",
@@ -214,7 +220,8 @@
      "y": 430,
      "s": 0.5,
      "o": 0,
-     "texto": ""
+     "texto": "",
+     "nombre": "TNF"
     },
     {
      "id": "il1",
@@ -224,28 +231,32 @@
      "s": 0.5,
      "o": 0,
      "texto": "",
-     "color": "rojo"
+     "color": "rojo",
+     "nombre": "IL-1"
     },
     {
      "id": "cx",
      "tipo": "ovalo",
      "x": 330,
      "y": 430,
-     "w": 40,
+     "w": 70,
      "h": 24,
      "color": "azul",
      "o": 0,
-     "texto": ""
+     "texto": "CXCL8",
+     "tam": 12
     },
     {
      "id": "cx2",
      "tipo": "ovalo",
      "x": 330,
      "y": 430,
-     "w": 40,
+     "w": 70,
      "h": 24,
      "color": "azul",
-     "o": 0
+     "o": 0,
+     "texto": "CXCL8",
+     "tam": 12
     },
     {
      "id": "n1",
@@ -321,7 +332,7 @@
    ],
    "beats": [
     {
-     "texto": "Veamos la red funcionando. En una herida infectada, el macrófago reconoce las bacterias.",
+     "texto": "Veámoslo con un ejemplo. En una herida infectada, el macrófago reconoce las bacterias.",
      "efecto": [
       {
        "en": "mac",
@@ -332,7 +343,8 @@
       "mac": {
        "agita": 0.4
       }
-     }
+     },
+     "apartado": "1.4 Un ejemplo de la red en acción: «¡Alerta, infección!»"
     },
     {
      "texto": "Y libera TNF, IL-1 y CXCL8.",
@@ -477,6 +489,19 @@
    ]
   },
   {
+   "tipo": "seccion",
+   "tema": "Tema 13",
+   "numero": "2",
+   "titulo": "Las citocinas: definición, propiedades y funciones",
+   "subtitulo": "Tema 13",
+   "apartado": "2 Las citocinas: definición, propiedades y funciones",
+   "beats": [
+    {
+     "texto": "Ahora que sabemos para qué sirven, vamos a ver qué son exactamente las citocinas y cómo se comportan."
+    }
+   ]
+  },
+  {
    "tipo": "lista",
    "titulo": "Las citocinas: qué son",
    "items": [
@@ -489,7 +514,8 @@
    "beats": [
     {
      "texto": "Definición. Las citocinas, del griego cito, célula, y kinein, moverse, son proteínas o glicoproteínas reguladoras solubles, de bajo peso molecular: menos de 30 kilodalton.",
-     "muestra": 0
+     "muestra": 0,
+     "apartado": "2.1 Definición y características"
     },
     {
      "texto": "La célula solo las fabrica cuando se activa, y deja de hacerlo al acabar el estímulo: secreción breve y autolimitada.",
@@ -630,7 +656,7 @@
    ],
    "beats": [
     {
-     "texto": "Según la distancia, hay cuatro modos de acción. Autocrina: la citocina actúa sobre la propia célula que la fabrica, como la IL-2 en el linfocito T.",
+     "texto": "Y según a qué distancia actúan, hablamos de distintos modos. Autocrina: la citocina actúa sobre la propia célula que la fabrica, como la IL-2 en el linfocito T.",
      "camara": {
       "x": 260,
       "y": 220,
@@ -644,7 +670,8 @@
        "dur": 1.2,
        "retraso": 1.5
       }
-     }
+     },
+     "apartado": "2.2 Modos de acción: la distancia decide"
     },
     {
      "texto": "Fijaos: sale y vuelve a su propia célula.",
@@ -799,7 +826,8 @@
    ],
    "beats": [
     {
-     "texto": "Cinco propiedades explican que una citocina no tenga un efecto fijo. Esto cae seguro, así que vamos una a una."
+     "texto": "Pero una citocina no tiene un efecto fijo, y esto lo pide la profesora: por qué dos células que reciben la misma citocina pueden responder distinto. Lo explican cinco propiedades.",
+     "apartado": "2.3 Propiedades de las citocinas: la red decide el resultado"
     },
     {
      "texto": "Pleiotropismo: una misma citocina tiene efectos distintos en células distintas. La IL-4 actúa sobre linfocitos B, timocitos y mastocitos.",
@@ -834,8 +862,9 @@
    ],
    "beats": [
     {
-     "texto": "Como son señales muy potentes, se controlan en varias etapas. Primera puerta: la expresión del receptor. Muchas células solo lo expresan al activarse.",
-     "muestra": 0
+     "texto": "Y como son señales tan potentes, hay que controlarlas. Primera puerta: la expresión del receptor. Muchas células solo lo expresan al activarse.",
+     "muestra": 0,
+     "apartado": "2.4 Las «puertas» que controlan la respuesta"
     },
     {
      "texto": "Segunda: la concentración y el gradiente. Poca cantidad da efecto local; mucha, sistémico.",
@@ -853,29 +882,33 @@
   },
   {
    "tipo": "lista",
-   "titulo": "Funciones, fármacos y nombres",
+   "titulo": "Funciones",
    "items": [
     "Acompañan toda la respuesta: **activación**, **fase efectora** y **regulación**",
-    "Son **dianas de fármacos** (anti-TNF, anti-IL-6R, anti-IL-17, anti-IL-1) o **fármacos** (interferones)",
-    "Los nombres son **históricos**: el número de una interleucina **no** dice su función",
-    "Clasificación funcional: inflamatorias, antivirales, de linfocitos, reguladoras, hematopoyéticas y quimiocinas"
+    "Son **dianas de fármacos** (anti-TNF, anti-IL-6R, anti-IL-17, anti-IL-1) o **fármacos** (interferones)"
    ],
    "beats": [
     {
-     "texto": "Las citocinas acompañan toda la respuesta: la activación, con TNF, IL-1 e IL-12 del macrófago e IL-2 en el ganglio; la fase efectora, con el interferón gamma activando al macrófago; y la regulación, con IL-10 y TGF-beta.",
-     "muestra": 0
+     "texto": "Resumiendo sus funciones: acompañan toda la respuesta, desde la activación, pasando por la fase efectora, hasta la regulación.",
+     "muestra": 0,
+     "apartado": "2.5 Funciones: activación, fase efectora y regulación"
     },
     {
-     "texto": "Además son dianas de fármacos, como los anti-TNF, anti-receptor de IL-6, anti-IL-17 o anti-IL-1, o son fármacos en sí, como los interferones.",
+     "texto": "Y por eso muchas son dianas de fármacos, o fármacos en sí, como los interferones.",
      "muestra": 1
-    },
+    }
+   ]
+  },
+  {
+   "tipo": "seccion",
+   "tema": "Tema 13",
+   "numero": "3",
+   "titulo": "Nomenclatura y clasificación",
+   "subtitulo": "Tema 13",
+   "apartado": "3 Nomenclatura y clasificación",
+   "beats": [
     {
-     "texto": "Ojo con los nombres: son históricos. Unos vienen de la célula que las fabricaba, otros del primer efecto observado, como el TNF, que necrosaba tumores. Y las interleucinas están numeradas por orden de descubrimiento, así que el número no dice nada de su función.",
-     "muestra": 2
-    },
-    {
-     "texto": "Por función se agrupan en inflamatorias, antivirales, de regulación de linfocitos, de regulación y reparación, hematopoyéticas y quimiocinas, aunque una misma citocina puede estar en varios grupos.",
-     "muestra": 3
+     "texto": "¿Y cómo se clasifican? Los nombres son históricos y el número de una interleucina no dice nada de su función. Lo útil es fijarse en su receptor."
     }
    ]
   },
@@ -884,63 +917,57 @@
    "titulo": "La clasificación más útil: la «cerradura»",
    "columnas": [
     "Familia del receptor",
-    "Qué la identifica",
     "Vía de señal"
    ],
    "filas": [
     [
      "Tipo I (hematopoyetinas)",
-     "Motivo **WSXWS**",
      "**JAK–STAT**"
     ],
     [
      "Tipo II (interferones, IL-10)",
-     "**Sin** WSXWS",
      "**JAK–STAT**"
     ],
     [
      "Superfamilia TNFR",
-     "Dominios ricos en **cisteína**",
      "Adaptadores **TRAF, TRADD**"
     ],
     [
      "Familia IL-17R",
-     "Dominio **SEFIR**",
      "**ACT1** y TRAF6"
     ],
     [
      "Familia IL-1R",
-     "Dominio **TIR**",
      "**MyD88** e IRAK"
     ],
     [
      "Quimiocinas",
-     "**GPCR** de siete hélices",
      "**Proteína G**"
     ]
    ],
    "beats": [
     {
-     "texto": "La clasificación más útil es por la familia del receptor, porque su estructura determina la vía de señalización dentro de la célula. Es como fijarse en la cerradura."
+     "texto": "La clasificación más útil es por la familia del receptor, porque su forma decide qué vía se enciende dentro. Y la profesora pide sobre todo saber distinguir JAK-STAT de los mecanismos de la IL-1, del TNF y de las quimiocinas.",
+     "apartado": "3.3 Clasificación por la familia del receptor"
     },
     {
-     "texto": "Los receptores tipo I, de las hematopoyetinas, tienen el motivo WSXWS y usan JAK-STAT.",
+     "texto": "Los receptores tipo I, de las hematopoyetinas, usan JAK-STAT.",
      "muestra": 0
     },
     {
-     "texto": "Los tipo II, de los interferones y la IL-10, no tienen WSXWS, pero también usan JAK-STAT.",
+     "texto": "Los tipo dos, de los interferones y la IL-10, también usan JAK-STAT.",
      "muestra": 1
     },
     {
-     "texto": "La superfamilia del receptor de TNF tiene dominios ricos en cisteína y usa adaptadores como TRAF y TRADD.",
+     "texto": "La superfamilia del receptor de TNF usa adaptadores como TRAF y TRADD.",
      "muestra": 2
     },
     {
-     "texto": "La familia del receptor de IL-17 tiene un dominio SEFIR y usa ACT1 y TRAF6.",
+     "texto": "La familia del receptor de IL-17 usa ACT1 y TRAF6.",
      "muestra": 3
     },
     {
-     "texto": "La del receptor de IL-1 tiene un dominio TIR y usa MyD88 e IRAK.",
+     "texto": "La del receptor de IL-1 usa MyD88 e IRAK.",
      "muestra": 4
     },
     {
@@ -951,12 +978,14 @@
   },
   {
    "tipo": "seccion",
-   "numero": "2",
-   "titulo": "Citocinas de clase I y de clase II",
-   "subtitulo": "Hematopoyetinas, interferones e IL-10: la vía JAK-STAT",
+   "tema": "Tema 13",
+   "numero": "4",
+   "titulo": "Hematopoyetinas: citocinas de clase I",
+   "subtitulo": "Tema 13",
+   "apartado": "4 Hematopoyetinas: citocinas de clase I",
    "beats": [
     {
-     "texto": "Segundo bloque: las dos grandes familias que señalizan por JAK-STAT."
+     "texto": "Empezamos por la primera gran familia, la que usa JAK-STAT: las hematopoyetinas o citocinas de clase uno."
     }
    ]
   },
@@ -964,27 +993,24 @@
    "tipo": "lista",
    "titulo": "Citocinas de clase I: lo que comparten",
    "items": [
-    "Estructura de **cuatro hélices α**",
-    "Receptor con la **CHR**: cuatro cisteínas conservadas y el motivo **WSXWS**",
+    "Funciones muy variadas: **expandir linfocitos**, **fabricar células de la sangre**…",
     "Por dentro, el receptor **no tiene actividad quinasa**",
     "Por eso lleva enganchada una enzima que fosforila por él: la **JAK**"
    ],
    "beats": [
     {
-     "texto": "Fijaos en lo que comparten. Todas tienen una estructura de cuatro hélices alfa.",
-     "muestra": 0
+     "texto": "Las citocinas de clase uno tienen funciones muy variadas, desde expandir linfocitos hasta fabricar células de la sangre, pero comparten forma de actuar.",
+     "muestra": 0,
+     "apartado": "4.1 Generalidades"
     },
     {
-     "texto": "Su receptor tiene por fuera la región de homología de citocinas, con cuatro cisteínas conservadas y el motivo WSXWS, que es como su carné de identidad.",
-     "muestra": 1
+     "texto": "Su receptor tiene una limitación: por dentro no tiene actividad quinasa, no puede poner fosfatos.",
+     "muestra": 1,
+     "apartado": "4.2 El receptor de clase I"
     },
     {
-     "texto": "Pero por dentro tiene una limitación: no tiene actividad quinasa. No puede poner fosfatos.",
+     "texto": "Así que lleva enganchada una enzima que lo hace por él: la JAK.",
      "muestra": 2
-    },
-    {
-     "texto": "¿Y entonces qué hace? Lleva enganchada una enzima que fosforila por él. Esa enzima es la JAK.",
-     "muestra": 3
     }
    ]
   },
@@ -1014,7 +1040,8 @@
      "y": 210,
      "lado": "izq",
      "color": "verde",
-     "fijo": true
+     "fijo": true,
+     "nombre": "Cadena del receptor"
     },
     {
      "id": "c2",
@@ -1022,7 +1049,8 @@
      "x": 760,
      "y": 210,
      "color": "verde",
-     "fijo": true
+     "fijo": true,
+     "nombre": ""
     },
     {
      "id": "j1",
@@ -1146,7 +1174,8 @@
    ],
    "beats": [
     {
-     "texto": "Ahora vamos a verlo con las moléculas. Esto es la membrana, y la atraviesan dos cadenas del receptor. Por dentro, cada una lleva enganchada su JAK."
+     "texto": "Y esto nos lleva a la vía JAK-STAT, que la profesora pide conocer como secuencia, desde la unión al receptor hasta los genes. Esto es la membrana, y la atraviesan dos cadenas del receptor, cada una con su JAK.",
+     "apartado": "4.3 La vía JAK–STAT"
     },
     {
      "texto": "Llega la citocina y se une a las dos cadenas a la vez. Al hacerlo, las aproxima, y con ellas, a sus JAK.",
@@ -1403,44 +1432,25 @@
    }
   },
   {
-   "tipo": "tabla",
-   "titulo": "Cadenas compartidas",
-   "columnas": [
-    "Cadena",
-    "La comparten",
-    "Para qué"
-   ],
-   "filas": [
-    [
-     "**γc** (gamma común)",
-     "IL-2, IL-4, IL-7, IL-9, IL-15, IL-21",
-     "Con **JAK3**: crecimiento y supervivencia de linfocitos"
-    ],
-    [
-     "**βc** (beta común)",
-     "IL-3, IL-5, GM-CSF",
-     "Progenitores mieloides y **eosinófilos**"
-    ],
-    [
-     "**gp130**",
-     "Familia de la **IL-6**",
-     "Señaliza por **STAT3**"
-    ]
+   "tipo": "lista",
+   "titulo": "Cadenas compartidas: la γ común",
+   "apartado": "4.4 Cadenas compartidas",
+   "items": [
+    "Una cadena **reconoce** la citocina; otra, **compartida**, transmite la señal",
+    "La **γ común** la comparten **IL-2, IL-4, IL-7, IL-9, IL-15 e IL-21**",
+    "Explica la **redundancia**… y que un defecto afecte a **varias citocinas a la vez**"
    ],
    "beats": [
     {
-     "texto": "Muchos receptores tienen una cadena específica, que reconoce la citocina, y una cadena compartida con otros, que transmite la señal."
-    },
-    {
-     "texto": "La cadena gamma común la comparten la IL-2, 4, 7, 9, 15 y 21. Va con JAK3, y se encarga del crecimiento y la supervivencia de los linfocitos.",
+     "texto": "Un detalle que luego será importante: muchos receptores tienen una cadena que reconoce la citocina y otra, compartida, que transmite la señal.",
      "muestra": 0
     },
     {
-     "texto": "La cadena beta común, la IL-3, la IL-5 y el GM-CSF: progenitores mieloides y eosinófilos.",
+     "texto": "La más importante es la cadena gamma común, que comparten la IL-2, 4, 7, 9, 15 y 21.",
      "muestra": 1
     },
     {
-     "texto": "Y la gp130, toda la familia de la IL-6, que señaliza por STAT3. Compartir cadena no significa responder igual, pero explica la redundancia, y que un defecto en la cadena común afecte a varias citocinas a la vez.",
+     "texto": "Esto explica la redundancia, y también que un defecto en esa cadena afecte a varias citocinas a la vez.",
      "muestra": 2
     }
    ]
@@ -1646,7 +1656,7 @@
    ],
    "beats": [
     {
-     "texto": "Ahora el receptor de la interleucina 2, con sus moléculas. Puede tener tres cadenas: alfa, que es CD25, beta y gamma común.",
+     "texto": "Y vamos con la que más cae, la IL-2. La profesora pide entender por qué un linfocito que aumenta CD25 responde a menos IL-2. Su receptor puede tener tres cadenas: alfa, que es CD25, beta y gamma común.",
      "mueve": {
       "a1": {
        "o": 1,
@@ -1676,7 +1686,8 @@
       "x": 420,
       "y": 250,
       "z": 1.3
-     }
+     },
+     "apartado": "4.5 La IL-2 y su receptor: el ensamblaje regula la sensibilidad"
     },
     {
      "texto": "Con la cadena alfa sola, la IL-2 se une, pero con baja afinidad: se suelta enseguida. Y no hay señal, porque alfa no lleva JAK.",
@@ -1875,11 +1886,12 @@
    },
    "beats": [
     {
-     "texto": "Un último detalle clínico. La cadena gamma común forma parte del receptor de seis citocinas: IL-2, 4, 7, 9, 15 y 21.",
-     "muestra": "izq"
+     "texto": "¿Y qué pasa si falla la cadena gamma común? Como forma parte del receptor de seis citocinas, ninguna puede dar su señal.",
+     "muestra": "izq",
+     "apartado": "4.6 La cadena γc y la inmunodeficiencia X-SCID"
     },
     {
-     "texto": "Así que si falla, no desaparecen las citocinas, desaparece la pieza que todas necesitan para dar su señal. Sin IL-7 no hay linfocitos T, sin IL-15 no hay NK, y los B no funcionan bien sin ayuda. Es la X-SCID, ligada al cromosoma X.",
+     "texto": "Sin IL-7, que la profesora destaca porque mantiene vivos a los linfocitos T vírgenes, no hay linfocitos T; sin IL-15 no hay NK; y los B no funcionan bien sin ayuda. Es la X-SCID, ligada al cromosoma X.",
      "muestra": "der"
     }
    ]
@@ -1991,32 +2003,11 @@
      "y": 470,
      "texto": "STAT3",
      "o": 0
-    },
-    {
-     "id": "sg",
-     "tipo": "ovalo",
-     "x": 1080,
-     "y": 90,
-     "w": 150,
-     "h": 44,
-     "color": "gris",
-     "texto": "sgp130 (señuelo)",
-     "tam": 14,
-     "o": 0
-    },
-    {
-     "id": "toci",
-     "tipo": "nota",
-     "x": 600,
-     "y": 40,
-     "texto": "Tocilizumab bloquea las dos",
-     "color": "rojo",
-     "o": 0
     }
    ],
    "beats": [
     {
-     "texto": "Ahora la IL-6, que tiene un truco. Su receptor tiene dos piezas repartidas de forma muy distinta: la gp130, que transmite la señal por JAK1 y STAT3, está en casi todas las células.",
+     "texto": "Otra de esta familia es la IL-6, una de las tres grandes de la inflamación junto al TNF y la IL-1. Su receptor tiene una pieza que capta la IL-6, solo en pocas células como los hepatocitos, y otra que transmite la señal, en casi todas.",
      "efecto": [
       {
        "en": "g1",
@@ -2026,20 +2017,11 @@
        "en": "g2",
        "radio": 50
       }
-     ]
+     ],
+     "apartado": "4.7 IL-6: señalización clásica y trans-señalización"
     },
     {
-     "texto": "Pero el IL-6R, que es la pieza que capta la IL-6, solo está en la membrana de los hepatocitos y algunos leucocitos.",
-     "efecto": [
-      {
-       "en": "r6",
-       "radio": 50,
-       "color": "#2e7d5b"
-      }
-     ]
-    },
-    {
-     "texto": "En la señalización clásica, la IL-6 usa ese IL-6R de membrana, así que solo responden esas pocas células, con efectos antiinflamatorios y regenerativos: el hígado fabrica proteínas de fase aguda.",
+     "texto": "Por la vía clásica, solo responden esas pocas células: el hígado fabrica proteínas de fase aguda.",
      "rotulo": "Clásica",
      "camara": {
       "x": 300,
@@ -2065,29 +2047,10 @@
      ]
     },
     {
-     "texto": "Pero el IL-6R puede soltarse y circular libre. Entonces la IL-6 se une a él…",
-     "rotulo": "Trans-señalización",
-     "camara": {
-      "x": 820,
-      "y": 260,
-      "z": 1.5
-     },
+     "texto": "Pero la pieza que capta puede ir suelta por la sangre, y entonces la IL-6 puede activar a cualquier célula: es la trans-señalización, mucho más inflamatoria.",
      "mueve": {
       "sr": {
-       "o": 1
-      },
-      "i6b": {
-       "x": 760,
-       "y": 20,
-       "dur": 1.6,
-       "retraso": 0.8
-      }
-     }
-    },
-    {
-     "texto": "…y el complejo activa la gp130 de cualquier célula, aunque no tenga IL-6R. Es la trans-señalización: amplía mucho el alcance y es proinflamatoria.",
-     "mueve": {
-      "sr": {
+       "o": 1,
        "x": 885,
        "y": 150,
        "dur": 1.8
@@ -2108,33 +2071,13 @@
        "retraso": 2.4,
        "color": "#c8443a"
       }
-     ]
-    },
-    {
-     "texto": "Su freno natural es la sgp130, una gp130 soluble que atrapa el complejo sin poder transmitir nada: un señuelo.",
-     "mueve": {
-      "sg": {
-       "o": 1
-      }
-     },
+     ],
      "camara": {
-      "x": 950,
-      "y": 200,
-      "z": 1.4
-     }
-    },
-    {
-     "texto": "Y el tocilizumab bloquea el IL-6R de membrana y el soluble, y con ello las dos vías.",
-     "camara": {
-      "x": 600,
-      "y": 300,
-      "z": 1
+      "x": 800,
+      "y": 260,
+      "z": 1.3
      },
-     "mueve": {
-      "toci": {
-       "o": 1
-      }
-     }
+     "rotulo": "Trans-señalización"
     }
    ]
   },
@@ -2217,15 +2160,6 @@
      "texto": "IL-12"
     },
     {
-     "id": "st4",
-     "tipo": "nota",
-     "x": 900,
-     "y": 95,
-     "texto": "TYK2 + JAK2 → STAT4",
-     "color": "azul",
-     "o": 0
-    },
-    {
      "id": "g1",
      "tipo": "citocina",
      "x": 880,
@@ -2257,7 +2191,7 @@
    ],
    "beats": [
     {
-     "texto": "Esto ha caído muchas veces. La IL-12 la fabrican los macrófagos y las células dendríticas cuando reconocen microbios, sobre todo intracelulares.",
+     "texto": "Y llegamos a la IL-12, que ha caído muchas veces. La fabrican los macrófagos y las células dendríticas cuando reconocen microbios, sobre todo intracelulares.",
      "efecto": [
       {
        "en": "mac",
@@ -2268,7 +2202,8 @@
       "mac": {
        "agita": 0.3
       }
-     }
+     },
+     "apartado": "4.8 IL-12: el puente entre la inmunidad innata y el programa tipo 1"
     },
     {
      "texto": "Su receptor está en los T CD4 recién activados y en las NK.",
@@ -2290,11 +2225,8 @@
      }
     },
     {
-     "texto": "Al unirse, se activan TYK2 y JAK2, que fosforilan STAT4. Y STAT4 pone en marcha el programa tipo 1: el T CD4 se diferencia en Th1.",
+     "texto": "Y la IL-12 hace que el T CD4 se diferencie en Th1.",
      "mueve": {
-      "st4": {
-       "o": 1
-      },
       "i12a": {
        "o": 0,
        "retraso": 0.5
@@ -2322,7 +2254,7 @@
        "color": "#6a3fa0"
       }
      ],
-     "rotulo": "STAT4 → Th1"
+     "rotulo": "IL-12 → Th1"
     },
     {
      "texto": "Tanto los Th1 como las NK fabrican interferón gamma…",
@@ -2409,57 +2341,38 @@
   },
   {
    "tipo": "lista",
-   "titulo": "El IFN-γ hace mucho más",
+   "titulo": "Citocinas que fabrican células",
+   "apartado": "4.9 Citocinas hematopoyéticas",
    "items": [
-    "Lo fabrican **NK, ILC1, Th1 y CD8**; va por IFNGR1/2, JAK1/JAK2 y **STAT1**",
-    "Activa al macrófago (**M1**) y aumenta el **MHC de clase I y II**",
-    "Refuerza la respuesta **Th1** (vía T-bet) e **inhibe la Th2**",
-    "En el B favorece el cambio a **IgG opsonizantes**; apoya a **CTL y NK**"
+    "**IL-7**: progenitores linfoides y **supervivencia de los T vírgenes**",
+    "**IL-5**: respuesta de los **eosinófilos**",
+    "**G-CSF**: neutrófilos · **M-CSF**: monocitos y macrófagos"
    ],
    "beats": [
     {
-     "texto": "Resumamos el interferón gamma. Lo fabrican NK, ILC1, Th1 y CD8, y actúa por su receptor IFNGR, con JAK1, JAK2 y STAT1.",
+     "texto": "Para terminar esta familia, las citocinas que controlan cuántas células se fabrican. La profesora destaca dos: la IL-7, que mantiene vivos a los linfocitos T vírgenes…",
      "muestra": 0
     },
     {
-     "texto": "Activa al macrófago y además aumenta el MHC de clase uno y dos, con lo que las células presentan mejor los antígenos.",
+     "texto": "…y la IL-5, que dirige la respuesta de los eosinófilos.",
      "muestra": 1
     },
     {
-     "texto": "Refuerza la respuesta Th1, a través de STAT1 induce T-bet, e inhibe la Th2.",
+     "texto": "Y además, el G-CSF dirige la producción de neutrófilos, y el M-CSF la de monocitos y macrófagos.",
      "muestra": 2
-    },
-    {
-     "texto": "En los linfocitos B favorece el cambio a IgG opsonizantes, y apoya la citotoxicidad de CTL y NK.",
-     "muestra": 3
     }
    ]
   },
   {
-   "tipo": "lista",
-   "titulo": "Citocinas hematopoyéticas: el suministro de células",
-   "items": [
-    "Células madre y progenitores: **SCF**, **IL-3** y **GM-CSF**",
-    "Progenitores linfoides: **IL-7** (usa la γc)",
-    "**G-CSF** → neutrófilos · **M-CSF** → monocitos y macrófagos",
-    "**Eritropoyetina** (del riñón) → glóbulos rojos"
-   ],
+   "tipo": "seccion",
+   "tema": "Tema 13",
+   "numero": "5",
+   "titulo": "Interferones y familia de la IL-10: citocinas de clase II",
+   "subtitulo": "Tema 13",
+   "apartado": "5 Interferones y familia de la IL-10: citocinas de clase II",
    "beats": [
     {
-     "texto": "Las citocinas también controlan cuántas células se fabrican. Sobre las células madre y los progenitores actúan el SCF, del estroma de la médula, la IL-3 y el GM-CSF.",
-     "muestra": 0
-    },
-    {
-     "texto": "Sobre los progenitores linfoides, la IL-7, que usa la cadena gamma común.",
-     "muestra": 1
-    },
-    {
-     "texto": "Y ya en cada línea, el G-CSF dirige la producción de neutrófilos, y el M-CSF la de monocitos y macrófagos.",
-     "muestra": 2
-    },
-    {
-     "texto": "La eritropoyetina, que fabrica el riñón, la de glóbulos rojos.",
-     "muestra": 3
+     "texto": "Pasamos a la otra gran familia que también usa JAK-STAT: los interferones y la IL-10."
     }
    ]
   },
@@ -2495,7 +2408,8 @@
    ],
    "beats": [
     {
-     "texto": "Las citocinas de clase II usan también JAK-STAT, pero con otro receptor: un heterodímero sin motivo WSXWS, en el que cada cadena lleva su quinasa."
+     "texto": "Usan JAK-STAT, pero con otros receptores. Hay cuatro protagonistas.",
+     "apartado": "5.1 Generalidades"
     },
     {
      "texto": "El interferón alfa y beta, tipo uno, instala un estado antiviral. Lo fabrican las células infectadas, los macrófagos y sobre todo las células dendríticas plasmacitoides.",
@@ -2576,7 +2490,7 @@
      "w": 110,
      "h": 40,
      "color": "azul",
-     "texto": "ISGF3",
+     "texto": "señal JAK-STAT",
      "o": 0
     },
     {
@@ -2584,33 +2498,36 @@
      "tipo": "ovalo",
      "x": 760,
      "y": 360,
-     "w": 80,
+     "w": 150,
      "h": 38,
      "color": "morado",
-     "texto": "PKR",
-     "o": 0
+     "texto": "proteína antiviral",
+     "o": 0,
+     "tam": 12
     },
     {
      "id": "oas",
      "tipo": "ovalo",
      "x": 860,
      "y": 390,
-     "w": 80,
+     "w": 150,
      "h": 38,
      "color": "naranja",
-     "texto": "OAS",
-     "o": 0
+     "texto": "proteína antiviral",
+     "o": 0,
+     "tam": 12
     },
     {
      "id": "mx",
      "tipo": "ovalo",
      "x": 900,
      "y": 230,
-     "w": 80,
+     "w": 150,
      "h": 38,
      "color": "turquesa",
-     "texto": "Mx",
-     "o": 0
+     "texto": "proteína antiviral",
+     "o": 0,
+     "tam": 12
     },
     {
      "id": "v2",
@@ -2632,7 +2549,7 @@
    ],
    "beats": [
     {
-     "texto": "Veamos el interferón tipo uno. Cuando un virus infecta una célula, esta detecta el genoma viral y fabrica interferón alfa y beta.",
+     "texto": "Empezamos por el interferón tipo uno. Cuando un virus infecta una célula, esta lo detecta y fabrica interferón alfa y beta.",
      "mueve": {
       "v1": {
        "agita": 0.5
@@ -2644,7 +2561,8 @@
        "radio": 80,
        "retraso": 1
       }
-     ]
+     ],
+     "apartado": "5.4 IFN tipo I: el estado antiviral"
     },
     {
      "texto": "Que actúa sobre ella misma y, sobre todo, sobre las células vecinas aún sanas.",
@@ -2665,7 +2583,7 @@
      }
     },
     {
-     "texto": "En ellas, el interferón se une a su receptor IFNAR y, por JAK-STAT, se forma ISGF3: STAT1, STAT2 e IRF9. Entra al núcleo y activa los genes estimulados por interferón.",
+     "texto": "En ellas, el interferón se une a su receptor y, por JAK-STAT, enciende los genes antivirales.",
      "mueve": {
       "isgf": {
        "o": 1,
@@ -2688,7 +2606,7 @@
      }
     },
     {
-     "texto": "Sus proteínas bloquean el virus en varios puntos. La PKR fosforila eIF2 alfa, una pieza necesaria para fabricar proteínas, e impide que se fabriquen proteínas víricas.",
+     "texto": "Sus proteínas bloquean al virus en varios puntos: impiden que se fabriquen proteínas víricas…",
      "mueve": {
       "pkr": {
        "o": 1
@@ -2702,7 +2620,7 @@
      ]
     },
     {
-     "texto": "La OAS activa la ARNasa L, que rompe el ARN vírico.",
+     "texto": "…rompen el ARN del virus…",
      "mueve": {
       "oas": {
        "o": 1
@@ -2716,7 +2634,7 @@
      ]
     },
     {
-     "texto": "Y las GTPasas Mx impiden que se ensamblen virus nuevos.",
+     "texto": "…e impiden que se ensamblen virus nuevos. No hace falta saberse sus nombres.",
      "mueve": {
       "mx": {
        "o": 1
@@ -2768,12 +2686,45 @@
      }
     },
     {
-     "texto": "Además, el interferón tipo uno aumenta el MHC de clase uno, para que los CD8 vean mejor las células infectadas. Y se usa como fármaco en algunas hepatitis víricas.",
+     "texto": "Además, el interferón tipo uno aumenta el MHC de clase uno, para que los CD8 vean mejor las células infectadas.",
      "mueve": {
       "nota": {
        "o": 1
       }
      }
+    }
+   ]
+  },
+  {
+   "tipo": "comparacion",
+   "titulo": "IMPORTANTE: IFN tipo I frente a IFN-γ",
+   "izq": {
+    "titulo": "IFN tipo I (α/β)",
+    "items": [
+     "Lo fabrican células **infectadas** y sobre todo **pDC**",
+     "Casi **todas las células** responden",
+     "Instala el **estado antiviral**",
+     "Aumenta el **MHC-I**"
+    ]
+   },
+   "der": {
+    "titulo": "IFN-γ (tipo II)",
+    "items": [
+     "Lo fabrican **NK, Th1 y CD8**",
+     "**Activa al macrófago** (M1): NO, ROS, mata lo fagocitado",
+     "Aumenta el **MHC I y II**",
+     "Refuerza **Th1** e inhibe Th2; IgG opsonizantes"
+    ]
+   },
+   "beats": [
+    {
+     "texto": "Y aquí viene una diferencia que pide la profesora: interferón tipo uno frente a interferón gamma. El tipo uno lo fabrican las células infectadas y las dendríticas plasmacitoides, responde casi cualquier célula, y su función es el estado antiviral.",
+     "muestra": "izq",
+     "apartado": "5.5 IFN tipo II: el IFN-γ activa al macrófago"
+    },
+    {
+     "texto": "El interferón gamma, en cambio, lo fabrican NK, Th1 y CD8, y su función principal es activar al macrófago para que mate lo que ha fagocitado. Además aumenta el MHC de clase uno y dos y refuerza la respuesta Th1.",
+     "muestra": "der"
     }
    ]
   },
@@ -2791,7 +2742,7 @@
    "der": {
     "titulo": "IL-10",
     "items": [
-     "IL-10R1/R2 → JAK1/TYK2 → **STAT3** → **SOCS3**",
+     "La fabrican **Treg, macrófagos y DC**",
      "Las presentadoras fabrican menos **IL-12, TNF, IL-1, IL-6** y menos **MHC-II**",
      "Menos Th1, menos IFN-γ, **menos daño**",
      "Limita la inflamación **sin apagar del todo** la respuesta"
@@ -2799,103 +2750,27 @@
    },
    "beats": [
     {
-     "texto": "Dos más de la clase dos. El interferón lambda funciona por dentro como el tipo uno, formando ISGF3, pero su receptor solo está en los epitelios. Así concentra la protección antiviral en las mucosas, la puerta de entrada de muchos virus, sin la inflamación de todo el cuerpo.",
-     "muestra": "izq"
+     "texto": "Un apunte rápido sobre el interferón lambda: hace lo mismo que el tipo uno, pero solo en los epitelios, así que protege las mucosas sin inflamar todo el cuerpo.",
+     "muestra": "izq",
+     "apartado": "5.6 IFN tipo III: el IFN-λ en las barreras"
     },
     {
-     "texto": "Y la IL-10, el freno activo. Va por STAT3, que enciende un programa regulador con SOCS3. Las células presentadoras fabrican menos IL-12, TNF, IL-1 e IL-6, y expresan menos MHC dos y coestimulación. Como son ellas las que activan a los T, se forman menos Th1, hay menos interferón gamma y menos daño. Limita la inflamación sin apagar del todo la respuesta.",
-     "muestra": "der"
-    }
-   ]
-  },
-  {
-   "tipo": "tabla",
-   "titulo": "Para memorizar: qué JAK y qué STAT",
-   "columnas": [
-    "Citocina",
-    "JAK",
-    "STAT",
-    "Resultado"
-   ],
-   "filas": [
-    [
-     "IFN tipo I",
-     "JAK1 / TYK2",
-     "**STAT1 + STAT2**",
-     "Antiviral"
-    ],
-    [
-     "IFN-γ",
-     "JAK1 / JAK2",
-     "**STAT1**",
-     "Macrófago, Th1"
-    ],
-    [
-     "IL-2 e IL-7",
-     "JAK1 / JAK3",
-     "**STAT5**",
-     "Proliferación y supervivencia"
-    ],
-    [
-     "IL-4",
-     "JAK1 / JAK3",
-     "**STAT6**",
-     "Programa tipo 2"
-    ],
-    [
-     "IL-12",
-     "TYK2 / JAK2",
-     "**STAT4**",
-     "Th1"
-    ],
-    [
-     "IL-6 e IL-10",
-     "JAK1 (+JAK2 / TYK2)",
-     "**STAT3**",
-     "Fase aguda / regulación"
-    ]
-   ],
-   "beats": [
-    {
-     "texto": "Las mismas JAK y STAT se reutilizan en muchos receptores, y la combinación es lo que da a cada citocina su efecto. Esta tabla conviene sabérsela."
-    },
-    {
-     "texto": "Interferón tipo uno: JAK1 y TYK2, con STAT1 y STAT2: antiviral.",
-     "muestra": 0
-    },
-    {
-     "texto": "Interferón gamma: JAK1 y JAK2, con STAT1: macrófago y Th1.",
-     "muestra": 1
-    },
-    {
-     "texto": "IL-2 e IL-7: JAK1 y JAK3, con STAT5: proliferación y supervivencia.",
-     "muestra": 2
-    },
-    {
-     "texto": "IL-4: también JAK1 y JAK3, pero con STAT6: programa tipo dos.",
-     "muestra": 3
-    },
-    {
-     "texto": "IL-12: TYK2 y JAK2, con STAT4: Th1.",
-     "muestra": 4
-    },
-    {
-     "texto": "Y la IL-6 y la IL-10 van por STAT3.",
-     "muestra": 5
-    },
-    {
-     "texto": "Para que la señal no se quede encendida: los STAT activados encienden los genes de las SOCS, que inhiben a la JAK y al receptor, así que la señal fabrica su propio freno. Y además las fosfatasas quitan fosfatos y las PIAS impiden que los STAT se unan al ADN."
+     "texto": "Y la IL-10, que la profesora pide conocer en la regulación: es el freno activo. Hace que las presentadoras fabriquen menos IL-12, TNF, IL-1 e IL-6 y expresen menos MHC dos. Así se activan menos Th1, hay menos interferón gamma y menos daño, sin apagar del todo la respuesta.",
+     "muestra": "der",
+     "apartado": "5.7 IL-10: el freno activo de la inflamación"
     }
    ]
   },
   {
    "tipo": "seccion",
-   "numero": "3",
-   "titulo": "Familias TNF, IL-17 e IL-1",
-   "subtitulo": "Inflamar, sobrevivir o morir",
+   "tema": "Tema 13",
+   "numero": "6",
+   "titulo": "Superfamilia del TNF",
+   "subtitulo": "Tema 13",
+   "apartado": "6 Superfamilia del TNF",
    "beats": [
     {
-     "texto": "Tercer bloque: las familias que no usan JAK-STAT. Mensajes que inflaman, que ayudan a sobrevivir o que mandan morir."
+     "texto": "Dejamos JAK-STAT. Vamos con familias que señalizan de otra forma, empezando por la del TNF."
     }
    ]
   },
@@ -2903,27 +2778,23 @@
    "tipo": "lista",
    "titulo": "La superfamilia del TNF",
    "items": [
-    "Ligandos **triméricos**: de membrana y solubles",
-    "Receptores con dominios ricos en **cisteína**",
-    "Por dentro reclutan **adaptadores**: TRADD, TRAF, FADD",
-    "Hacia **NF-κB y MAPK** (inflamación, supervivencia) o hacia la **caspasa-8** (muerte)"
+    "Ligandos de **tres piezas** (trímeros), de membrana o solubles",
+    "Por dentro reclutan **adaptadores** (no JAK-STAT)",
+    "Hacia genes de **inflamación y supervivencia**… o hacia la **muerte**"
    ],
    "beats": [
     {
-     "texto": "La familia del TNF está formada por ligandos triméricos, de tres piezas, que conectan inflamación, supervivencia, cooperación y muerte. Muchos están en la membrana y pueden liberarse en forma soluble.",
-     "muestra": 0
+     "texto": "Son mensajes de tres piezas, trímeros, que pueden estar en la membrana o sueltos.",
+     "muestra": 0,
+     "apartado": "6.1 Generalidades"
     },
     {
-     "texto": "Sus receptores tienen por fuera dominios ricos en cisteína…",
+     "texto": "No usan JAK-STAT: por dentro, sus receptores reclutan unas proteínas adaptadoras.",
      "muestra": 1
     },
     {
-     "texto": "…y por dentro reclutan adaptadores, TRADD, TRAF y FADD.",
+     "texto": "Y según cuáles se monten, la señal va hacia genes de inflamación y supervivencia, o hacia la muerte de la célula.",
      "muestra": 2
-    },
-    {
-     "texto": "Y según cuáles se monten, la señal va hacia NF-kappa-B y MAPK, que son genes de inflamación y supervivencia, o hacia la caspasa-8, que es la muerte.",
-     "muestra": 3
     }
    ]
   },
@@ -2940,11 +2811,6 @@
      "TNF-α (macrófagos activados)",
      "TNFR1 y TNFR2",
      "Potente **proinflamatorio**"
-    ],
-    [
-     "Linfotoxina α / β",
-     "—",
-     "Inflamación / **organiza tejidos linfoides**"
     ],
     [
      "**FasL**",
@@ -2965,23 +2831,20 @@
    "beats": [
     {
      "texto": "Cada pareja tiene su función. El TNF alfa, de los macrófagos activados, es un potente proinflamatorio, con dos receptores, TNFR1 y TNFR2.",
-     "muestra": 0
-    },
-    {
-     "texto": "La linfotoxina alfa participa en la inflamación, y la beta organiza los tejidos linfoides.",
-     "muestra": 1
+     "muestra": 0,
+     "apartado": "6.2 Ligandos de membrana y solubles, y sus receptores"
     },
     {
      "texto": "El Fas ligando induce la apoptosis a través de Fas.",
-     "muestra": 2
+     "muestra": 1
     },
     {
      "texto": "El CD40 ligando, de los T CD4 activados, organiza la cooperación entre T y B a través de CD40.",
-     "muestra": 3
+     "muestra": 2
     },
     {
      "texto": "Y BAFF y APRIL mantienen la supervivencia de los linfocitos B y de las células plasmáticas.",
-     "muestra": 4
+     "muestra": 3
     }
    ]
   },
@@ -3020,7 +2883,8 @@
      "caja": {
       "texto": "DD",
       "color": "rojo"
-     }
+     },
+     "nombre": "TNFR1"
     },
     {
      "id": "r2",
@@ -3033,7 +2897,8 @@
      "caja": {
       "texto": "DD",
       "color": "rojo"
-     }
+     },
+     "nombre": ""
     },
     {
      "id": "r3",
@@ -3046,7 +2911,8 @@
      "caja": {
       "texto": "DD",
       "color": "rojo"
-     }
+     },
+     "nombre": ""
     },
     {
      "id": "tradd",
@@ -3056,7 +2922,7 @@
      "w": 100,
      "h": 38,
      "color": "morado",
-     "texto": "TRADD",
+     "texto": "adaptador",
      "o": 0
     },
     {
@@ -3064,10 +2930,10 @@
      "tipo": "ovalo",
      "x": 480,
      "y": 440,
-     "w": 90,
+     "w": 100,
      "h": 36,
      "color": "azul",
-     "texto": "RIPK1",
+     "texto": "adaptador",
      "o": 0
     },
     {
@@ -3075,10 +2941,10 @@
      "tipo": "ovalo",
      "x": 720,
      "y": 440,
-     "w": 90,
+     "w": 100,
      "h": 36,
      "color": "verde",
-     "texto": "TRAF2",
+     "texto": "adaptador",
      "o": 0
     },
     {
@@ -3086,10 +2952,10 @@
      "tipo": "ovalo",
      "x": 600,
      "y": 470,
-     "w": 80,
+     "w": 100,
      "h": 34,
      "color": "turquesa",
-     "texto": "cIAP",
+     "texto": "adaptador",
      "o": 0
     },
     {
@@ -3117,10 +2983,10 @@
      "tipo": "ovalo",
      "x": 300,
      "y": 470,
-     "w": 90,
+     "w": 170,
      "h": 36,
      "color": "rojo",
-     "texto": "FADD",
+     "texto": "adaptador de muerte",
      "o": 0
     },
     {
@@ -3139,7 +3005,7 @@
      "tipo": "nota",
      "x": 240,
      "y": 580,
-     "texto": "Complejo II: apoptosis (o necroptosis)",
+     "texto": "Complejo II: muerte (caspasa-8)",
      "color": "rojo",
      "o": 0
     }
@@ -3153,7 +3019,8 @@
        "dy": 147,
        "radio": 40
       }
-     ]
+     ],
+     "apartado": "6.3 Los receptores TNF: TNFR1 y TNFR2"
     },
     {
      "texto": "El TNFR2 está en menos células y no lo tiene, así que da sobre todo señales de supervivencia."
@@ -3178,7 +3045,7 @@
      }
     },
     {
-     "texto": "El dominio de muerte recluta a TRADD, que atrae a RIPK1, TRAF2 y cIAP. Este conjunto, unido a la membrana, es el complejo uno.",
+     "texto": "Normalmente, el dominio de muerte del TNFR1 recluta unos adaptadores que forman el complejo uno.",
      "camara": {
       "x": 600,
       "y": 380,
@@ -3207,10 +3074,11 @@
        "retraso": 1.4
       }
      },
-     "rotulo": "Complejo I"
+     "rotulo": "Complejo I",
+     "apartado": "6.4 TNFR1 y la decisión entre supervivencia y muerte"
     },
     {
-     "texto": "El complejo uno activa NF-kappa-B y MAPK, y enciende genes de inflamación y supervivencia, entre ellos proteínas que protegen a la célula de morir. Es lo habitual.",
+     "texto": "Y el complejo uno enciende genes de inflamación y supervivencia. Es lo habitual.",
      "mueve": {
       "nfkb": {
        "o": 1,
@@ -3231,7 +3099,7 @@
      }
     },
     {
-     "texto": "Pero si el complejo uno no logra mantener la señal, TRADD y RIPK1 pasan al citosol y reclutan FADD y procaspasa-8: es el complejo dos.",
+     "texto": "Pero si ese complejo no logra mantener la señal, se forma otro, el complejo dos, que activa la caspasa-8.",
      "rotulo": "Complejo II",
      "camara": {
       "x": 420,
@@ -3260,7 +3128,7 @@
      }
     },
     {
-     "texto": "La caspasa-8 se activa y la célula muere por apoptosis. O, si la caspasa-8 está bloqueada, por necroptosis, una muerte más inflamatoria. Por eso el mismo receptor puede llevar a sobrevivir o a morir.",
+     "texto": "Y la célula muere. Por eso el mismo receptor puede llevar a sobrevivir o a morir.",
      "mueve": {
       "c8": {
        "agita": 1
@@ -3314,7 +3182,8 @@
    "beats": [
     {
      "texto": "El efecto del TNF depende de cuánto hay. A concentración baja se queda en el tejido, activa el endotelio y los leucocitos, y ayuda a contener el foco.",
-     "muestra": 0
+     "muestra": 0,
+     "apartado": "6.5 TNF: la dosis separa la inflamación protectora del daño sistémico"
     },
     {
      "texto": "En cantidad moderada pasa a la sangre y produce efectos útiles: fiebre, proteínas de fase aguda y más leucocitos desde la médula.",
@@ -3369,7 +3238,8 @@
      "caja": {
       "texto": "DD",
       "color": "rojo"
-     }
+     },
+     "nombre": "Fas"
     },
     {
      "id": "f2",
@@ -3382,7 +3252,8 @@
      "caja": {
       "texto": "DD",
       "color": "rojo"
-     }
+     },
+     "nombre": ""
     },
     {
      "id": "f3",
@@ -3395,7 +3266,8 @@
      "caja": {
       "texto": "DD",
       "color": "rojo"
-     }
+     },
+     "nombre": ""
     },
     {
      "id": "fadd1",
@@ -3424,10 +3296,10 @@
      "tipo": "ovalo",
      "x": 420,
      "y": 590,
-     "w": 120,
+     "w": 100,
      "h": 32,
      "color": "naranja",
-     "texto": "procaspasa-8",
+     "texto": "caspasa-8",
      "tam": 13,
      "o": 0
     },
@@ -3436,10 +3308,10 @@
      "tipo": "ovalo",
      "x": 780,
      "y": 590,
-     "w": 120,
+     "w": 100,
      "h": 32,
      "color": "naranja",
-     "texto": "procaspasa-8",
+     "texto": "caspasa-8",
      "tam": 13,
      "o": 0
     },
@@ -3467,10 +3339,7 @@
    ],
    "beats": [
     {
-     "texto": "Otro clásico de examen. Imaginad que la infección se ha acabado y sobran linfocitos activados. ¿Cómo se retiran? Con Fas y Fas ligando: unos les dicen a otros «muérete», y mueren de forma ordenada."
-    },
-    {
-     "texto": "El Fas ligando es un trímero de la membrana de los T activados y de los CTL. Se une a Fas en otra célula y, al ser trímero, junta tres Fas.",
+     "texto": "Esto ha caído. Cuando la infección se acaba sobran linfocitos activados, y se retiran con Fas y Fas ligando. El Fas ligando, de tres piezas, junta tres Fas en la otra célula.",
      "mueve": {
       "fasl": {
        "y": 160,
@@ -3511,7 +3380,7 @@
      }
     },
     {
-     "texto": "FADD tiene además un dominio efector de muerte que atrae a la procaspasa-8.",
+     "texto": "FADD atrae a la caspasa-8, que se activa…",
      "mueve": {
       "pc1": {
        "o": 1,
@@ -3528,7 +3397,7 @@
      }
     },
     {
-     "texto": "El conjunto de Fas, FADD y procaspasa-8 es el DISC, el complejo de señalización inductor de muerte. Dentro de él, las procaspasas-8 quedan tan juntas que se activan entre ellas.",
+     "texto": "…y el conjunto, que se llama DISC, pone en marcha la muerte.",
      "mueve": {
       "disc": {
        "o": 1
@@ -3553,7 +3422,7 @@
      "rotulo": "DISC"
     },
     {
-     "texto": "La caspasa-8 activa a las caspasas efectoras, como la caspasa-3, que desmontan la célula: apoptosis.",
+     "texto": "Las caspasas efectoras desmontan la célula: apoptosis.",
      "camara": {
       "x": 760,
       "y": 460,
@@ -3576,7 +3445,7 @@
      ]
     },
     {
-     "texto": "Su función es la contracción de la respuesta. Por eso las mutaciones en Fas o Fas ligando producen síndromes linfoproliferativos: se acumulan linfocitos.",
+     "texto": "Por eso, si falla Fas o Fas ligando, se acumulan linfocitos: síndromes linfoproliferativos.",
      "camara": {
       "x": 600,
       "y": 340,
@@ -3591,42 +3460,43 @@
    "pasos": [
     {
      "titulo": "Madurando",
-     "texto": "**BAFF** por **BAFF-R**: le permite sobrevivir."
+     "texto": "**BAFF**: le permite **sobrevivir**."
     },
     {
      "titulo": "Con el Tfh",
-     "texto": "**CD40L** sobre **CD40**: proliferación, centro germinal, **cambio de isotipo** y maduración de la afinidad."
-    },
-    {
-     "titulo": "Activado",
-     "texto": "**BAFF y APRIL** por **TACI**."
+     "texto": "**CD40L** sobre **CD40**: proliferación, centro germinal, **cambio de isotipo**, afinidad."
     },
     {
      "titulo": "Célula plasmática",
-     "texto": "En la médula, **APRIL** por **BCMA** la mantiene viva."
+     "texto": "**APRIL** la mantiene viva en la médula."
     }
    ],
-   "pie": "No todos los miembros de la familia TNF inflaman o matan.",
    "beats": [
     {
-     "texto": "Pero no todos los miembros de la familia inflaman o matan: algunos acompañan al linfocito B durante su vida. Mientras termina de madurar, el B recibe BAFF a través de BAFF-R, que le permite sobrevivir.",
-     "muestra": 0
+     "texto": "Pero no todo en esta familia es inflamar o matar. Algunas acompañan al linfocito B: mientras madura, el BAFF le permite sobrevivir.",
+     "muestra": 0,
+     "apartado": "6.7 CD40L y BAFF/APRIL: el lado cooperativo y trófico de la familia TNF"
     },
     {
-     "texto": "Cuando reconoce su antígeno y se lo presenta a un T colaborador folicular, este le da la señal de CD40 ligando sobre CD40. Esa señal provoca la proliferación, la formación del centro germinal, el cambio de isotipo, de IgM a IgG, IgA o IgE, y la maduración de la afinidad. Esto ha caído en examen.",
+     "texto": "Cuando le presenta su antígeno a un T colaborador folicular, este le da CD40 ligando sobre CD40, y eso provoca proliferación, centro germinal, cambio de isotipo y maduración de la afinidad. Ha caído en examen.",
      "muestra": 1
     },
     {
-     "texto": "Después, ya activado, recibe BAFF y APRIL por TACI.",
+     "texto": "Y cuando se convierte en célula plasmática, APRIL la mantiene viva.",
      "muestra": 2
-    },
+    }
+   ]
+  },
+  {
+   "tipo": "seccion",
+   "tema": "Tema 13",
+   "numero": "7",
+   "titulo": "Familia de la IL-17",
+   "subtitulo": "Tema 13",
+   "apartado": "7 Familia de la IL-17",
+   "beats": [
     {
-     "texto": "Y cuando se convierte en célula plasmática en la médula ósea, es APRIL, por BCMA, lo que la mantiene viva.",
-     "muestra": 3
-    },
-    {
-     "texto": "Así que la familia TNF tiene también un lado cooperativo y trófico.",
-     "muestra": "pie"
+     "texto": "Pasamos a la IL-17, que hace que el propio tejido organice la defensa."
     }
    ]
   },
@@ -3703,7 +3573,7 @@
      "tipo": "nota",
      "x": 710,
      "y": 230,
-     "texto": "IL-17RA/RC → ACT1 → TRAF6 → NF-κB",
+     "texto": "Su receptor no va por JAK-STAT → genes inflamatorios",
      "color": "naranja",
      "o": 0
     },
@@ -3770,7 +3640,8 @@
    ],
    "beats": [
     {
-     "texto": "La familia de la IL-17, de la A a la F, son dímeros inflamatorios que hacen que el propio tejido organice la defensa de barrera. Las principales, IL-17A e IL-17F, las fabrican los Th17, y también T gamma-delta e ILC3, frente a bacterias y hongos."
+     "texto": "La familia de la IL-17, de la A a la F, son dímeros inflamatorios que hacen que el propio tejido organice la defensa de barrera. Las principales, IL-17A e IL-17F, las fabrican los Th17, y también T gamma-delta e ILC3, frente a bacterias y hongos.",
+     "apartado": "7.1 Generalidades"
     },
     {
      "texto": "Los Th17 viajan al tejido, donde fibroblastos, queratinocitos y células epiteliales tienen el receptor.",
@@ -3791,7 +3662,7 @@
      }
     },
     {
-     "texto": "La IL-17A se une a su receptor, que tiene un dominio SEFIR. Ese dominio recluta a ACT1, y ACT1 a TRAF6, que activa NF-kappa-B y MAPK. Ojo: no va por JAK-STAT.",
+     "texto": "Se unen a su receptor, que no va por JAK-STAT, y encienden genes inflamatorios en el tejido.",
      "mueve": {
       "sefir": {
        "o": 1
@@ -3820,10 +3691,11 @@
        "radio": 60,
        "retraso": 0.6
       }
-     ]
+     ],
+     "apartado": "7.3 La señalización de IL-17A"
     },
     {
-     "texto": "Como consecuencia, las células del tejido fabrican quimiocinas que atraen neutrófilos…",
+     "texto": "El tejido fabrica quimiocinas que atraen neutrófilos, más neutrófilos desde la médula y péptidos antimicrobianos: es esencial frente a bacterias y hongos extracelulares, como Candida.",
      "mueve": {
       "q1": {
        "o": 1,
@@ -3843,38 +3715,16 @@
        "y": 470,
        "dur": 3.5,
        "retraso": 1.2
-      }
-     }
-    },
-    {
-     "texto": "…G-CSF, que hace que la médula produzca más neutrófilos, y péptidos antimicrobianos.",
-     "mueve": {
+      },
       "gcsf": {
-       "o": 1
+       "o": 1,
+       "retraso": 2
       },
       "pep": {
        "o": 1,
-       "retraso": 1.5
+       "retraso": 2.5
       }
      }
-    },
-    {
-     "texto": "De ahí su doble cara: es esencial frente a Candida o Staphylococcus aureus en las mucosas…",
-     "mueve": {
-      "cand": {
-       "o": 0,
-       "s": 0.3,
-       "dur": 1.6,
-       "retraso": 0.8
-      }
-     },
-     "efecto": [
-      {
-       "en": "cand",
-       "radio": 60,
-       "retraso": 0.8
-      }
-     ]
     },
     {
      "texto": "…pero si se mantiene activa produce psoriasis o artritis.",
@@ -3884,29 +3734,34 @@
   },
   {
    "tipo": "lista",
-   "titulo": "IL-17 en clínica, y la IL-25",
+   "titulo": "IL-17 en clínica y la IL-25",
    "items": [
-    "El eje **Th17–IL-17** mantiene psoriasis, artritis psoriásica y espondiloartritis",
-    "**Secukinumab** neutraliza la IL-17A · **brodalumab** bloquea IL-17RA",
-    "El precio: más infecciones por **Candida** (ampliación)",
-    "**IL-25 (IL-17E)**: del epitelio, por IL-17RA/RB → **ILC2** → IL-5 e IL-13: helmintos, moco, **alergia**"
+    "Si no se apaga: **psoriasis** y artritis; se bloquea con anticuerpos",
+    "**IL-25**: del epitelio → respuesta **tipo 2** (helmintos, moco, alergia)"
    ],
    "beats": [
     {
-     "texto": "Como el eje Th17 e IL-17 mantiene enfermedades como la psoriasis, la artritis psoriásica y la espondiloartritis, se bloquea con anticuerpos.",
-     "muestra": 0
+     "texto": "Por eso, cuando no se apaga, mantiene enfermedades como la psoriasis, y en clínica se bloquea con anticuerpos.",
+     "muestra": 0,
+     "apartado": "7.4 Bloquear la IL-17 en clínica"
     },
     {
-     "texto": "El secukinumab neutraliza la IL-17A, y el brodalumab bloquea su receptor IL-17RA.",
-     "muestra": 1
-    },
+     "texto": "Y la excepción de la familia, la IL-25: la fabrica el epitelio y, en vez de atraer neutrófilos, orienta la respuesta hacia el tipo dos: helmintos, moco y alergia.",
+     "muestra": 1,
+     "apartado": "7.5 IL-25 (IL-17E): misma familia, respuesta tipo 2"
+    }
+   ]
+  },
+  {
+   "tipo": "seccion",
+   "tema": "Tema 13",
+   "numero": "8",
+   "titulo": "Familia de la IL-1",
+   "subtitulo": "Tema 13",
+   "apartado": "8 Familia de la IL-1",
+   "beats": [
     {
-     "texto": "Funcionan, pero el precio es perder parte de la defensa de las mucosas, con más infecciones por Candida. Esto es una ampliación de los apuntes.",
-     "muestra": 2
-    },
-    {
-     "texto": "Y la excepción de la familia: la IL-25, o IL-17E. La fabrica el epitelio y, en vez de atraer neutrófilos, activa a las ILC2, que fabrican IL-5 e IL-13: defensa frente a helmintos y producción de moco, y si se descontrola, alergia.",
-     "muestra": 3
+     "texto": "Y la última familia de citocinas: la de la IL-1, las alarmas del sistema."
     }
    ]
   },
@@ -3947,11 +3802,13 @@
    ],
    "beats": [
     {
-     "texto": "La familia de la IL-1 son las alarmas que avisan de daño o infección. Sus receptores tienen por dentro un dominio TIR, el mismo que los TLR, y señalizan por MyD88, IRAK y TRAF6."
+     "texto": "La familia de la IL-1 son las alarmas que avisan de daño o infección. Su receptor usa por dentro el mismo dominio que los TLR.",
+     "apartado": "8.1 Generalidades y miembros"
     },
     {
      "texto": "La IL-1 alfa ya está fabricada y activa dentro de las células, así que se libera en cuanto una célula muere: es una alarmina de daño.",
-     "muestra": 0
+     "muestra": 0,
+     "apartado": "8.2 Quién es quién en la familia IL-1"
     },
     {
      "texto": "La IL-1 beta solo se fabrica cuando la célula se activa, y además necesita que la corte la caspasa-1. Es la responsable de la fiebre.",
@@ -4119,7 +3976,8 @@
      "s": 0.5,
      "o": 0,
      "texto": "",
-     "color": "rojo"
+     "color": "rojo",
+     "nombre": "IL-18"
     },
     {
      "id": "pir",
@@ -4133,7 +3991,8 @@
    ],
    "beats": [
     {
-     "texto": "Como la IL-1 beta y la IL-18 se fabrican inactivas, hace falta algo que las corte: el inflamasoma, un complejo que se monta en el citosol cuando la célula detecta peligro. Y el NLRP3 necesita dos señales antes de liberar IL-1 beta."
+     "texto": "Y aquí hay un mecanismo muy importante. Como la IL-1 beta se fabrica inactiva, hace falta algo que la corte: el inflamasoma, que se monta dentro de la célula cuando detecta peligro. Y necesita dos señales.",
+     "apartado": "8.4 El inflamasoma"
     },
     {
      "texto": "La primera, el primado, llega por receptores como los TLR o el de la IL-1. Aquí, el LPS bacteriano sobre un TLR.",
@@ -4150,7 +4009,8 @@
        "dur": 1.8,
        "retraso": 0.8
       }
-     }
+     },
+     "apartado": "8.5 NLRP3: dos señales antes de liberar IL-1β"
     },
     {
      "texto": "Se activa NF-kappa-B, y NF-kappa-B hace que la célula fabrique pro-IL-1 beta y NLRP3. Queda preparada, pero sin liberar nada.",
@@ -4183,7 +4043,7 @@
      }
     },
     {
-     "texto": "La segunda llave es un daño real en la célula: la salida de potasio, por ATP extracelular o toxinas que hacen poros; la rotura de lisosomas por cristales de urato o colesterol; o las especies reactivas de oxígeno mitocondriales.",
+     "texto": "La segunda llave es un daño real dentro de la célula, como la salida de potasio.",
      "rotulo": "Señal 2: daño",
      "mueve": {
       "k": {
@@ -4230,7 +4090,7 @@
      ]
     },
     {
-     "texto": "La caspasa-1 activa corta la pro-IL-1 beta y la pro-IL-18, que quedan maduras.",
+     "texto": "La caspasa-1 corta la pro-IL-1 beta, que queda madura.",
      "mueve": {
       "cas": {
        "agita": 1
@@ -4312,9 +4172,6 @@
       "retraso": 1.5
      },
      "rotulo": "Piroptosis"
-    },
-    {
-     "texto": "Además existe una vía no canónica, sin sensor: el LPS que llega al citosol activa directamente las caspasas 4 y 5, que cortan la gasdermina D. Separar la fabricación de los precursores de su activación es una medida de seguridad: la célula no libera IL-1 beta ante una falsa alarma, pero puede responder muy rápido ante un daño real."
     }
    ]
   },
@@ -4385,60 +4242,6 @@
      "o": 0
     },
     {
-     "id": "ir4",
-     "tipo": "ovalo",
-     "x": 440,
-     "y": 470,
-     "w": 90,
-     "h": 34,
-     "color": "morado",
-     "texto": "IRAK4",
-     "o": 0
-    },
-    {
-     "id": "ir1",
-     "tipo": "ovalo",
-     "x": 640,
-     "y": 470,
-     "w": 100,
-     "h": 34,
-     "color": "morado",
-     "texto": "IRAK1/2",
-     "o": 0
-    },
-    {
-     "id": "traf",
-     "tipo": "ovalo",
-     "x": 760,
-     "y": 410,
-     "w": 90,
-     "h": 34,
-     "color": "verde",
-     "texto": "TRAF6",
-     "o": 0
-    },
-    {
-     "id": "ub",
-     "tipo": "nota",
-     "x": 860,
-     "y": 380,
-     "texto": "~Ub~Ub~",
-     "color": "verde",
-     "o": 0
-    },
-    {
-     "id": "tak",
-     "tipo": "ovalo",
-     "x": 860,
-     "y": 450,
-     "w": 110,
-     "h": 36,
-     "color": "naranja",
-     "texto": "TAK1–TAB",
-     "o": 0,
-     "tam": 14
-    },
-    {
      "id": "nf",
      "tipo": "ovalo",
      "x": 860,
@@ -4447,17 +4250,6 @@
      "h": 32,
      "color": "naranja",
      "texto": "NF-κB",
-     "o": 0
-    },
-    {
-     "id": "ap",
-     "tipo": "ovalo",
-     "x": 860,
-     "y": 450,
-     "w": 80,
-     "h": 32,
-     "color": "azul",
-     "texto": "AP-1",
      "o": 0
     },
     {
@@ -4518,10 +4310,11 @@
        "dur": 1.4,
        "retraso": 1.6
       }
-     }
+     },
+     "apartado": "8.6 Cómo traduce el receptor de IL-1 la señal hasta el núcleo"
     },
     {
-     "texto": "Quedan juntos sus dos dominios TIR, que atraen al adaptador MyD88.",
+     "texto": "Por dentro, los dominios TIR de ambos atraen al adaptador MyD88…",
      "camara": {
       "x": 560,
       "y": 360,
@@ -4535,82 +4328,33 @@
      }
     },
     {
-     "texto": "MyD88 recluta a IRAK4, que activa a IRAK1 y 2.",
+     "texto": "…que pone en marcha una cascada hasta NF-kappa-B. No hace falta saberse los intermediarios.",
      "mueve": {
-      "ir4": {
+      "nf": {
        "o": 1,
-       "x": 470,
-       "y": 430
-      },
-      "ir1": {
-       "o": 1,
-       "x": 640,
-       "y": 430,
-       "retraso": 1.2,
-       "agita": 0.6
+       "x": 800,
+       "y": 560,
+       "dur": 2.4,
+       "retraso": 0.4
       }
      },
+     "camara": {
+      "x": 700,
+      "y": 450,
+      "z": 1.3
+     }
+    },
+    {
+     "texto": "NF-kappa-B entra en el núcleo y enciende los genes inflamatorios.",
      "efecto": [
       {
-       "en": "ir1",
-       "retraso": 1.6
+       "en": "nf",
+       "radio": 60
       }
      ]
     },
     {
-     "texto": "Estas pasan la señal a TRAF6, que se marca con ubiquitina y sirve de plataforma para el complejo TAK1-TAB.",
-     "camara": {
-      "x": 760,
-      "y": 400,
-      "z": 1.5
-     },
-     "mueve": {
-      "traf": {
-       "o": 1,
-       "x": 740,
-       "y": 400
-      },
-      "ub": {
-       "o": 1,
-       "x": 760,
-       "y": 365,
-       "retraso": 1
-      },
-      "tak": {
-       "o": 1,
-       "x": 860,
-       "y": 440,
-       "retraso": 2
-      }
-     }
-    },
-    {
-     "texto": "TAK1 abre dos ramas: activa IKK, que libera a NF-kappa-B, y activa las MAPK, que activan AP-1. Ambos entran en el núcleo y encienden los genes inflamatorios.",
-     "camara": {
-      "x": 840,
-      "y": 470,
-      "z": 1.3
-     },
-     "mueve": {
-      "nf": {
-       "o": 1,
-       "x": 790,
-       "y": 560,
-       "dur": 2,
-       "retraso": 0.8
-      },
-      "ap": {
-       "o": 1,
-       "x": 960,
-       "y": 565,
-       "dur": 2,
-       "retraso": 1.2
-      }
-     },
-     "rotulo": "NF-κB y AP-1"
-    },
-    {
-     "texto": "Por eso, como su receptor usa el mismo dominio TIR y MyD88 que los TLR, una citocina como la IL-1 y un componente bacteriano como el LPS acaban encendiendo programas inflamatorios muy parecidos.",
+     "texto": "Y lo importante para distinguirlo: como usa el mismo dominio TIR y MyD88 que los TLR, la IL-1 y un componente bacteriano como el LPS acaban encendiendo programas muy parecidos. Nada que ver con JAK-STAT.",
      "camara": {
       "x": 600,
       "y": 300,
@@ -4618,7 +4362,7 @@
      }
     },
     {
-     "texto": "Y los frenos. La IL-1Ra ocupa el receptor sin atraer la proteína accesoria, así que lo bloquea sin activarlo.",
+     "texto": "Y sus frenos. La IL-1Ra ocupa el receptor sin activarlo, y la profesora la destaca como antagonista.",
      "rotulo": "Frenos",
      "camara": {
       "x": 300,
@@ -4641,10 +4385,11 @@
        "retraso": 2.6,
        "color": "#6b6f78"
       }
-     ]
+     ],
+     "apartado": "8.7 Regulación de la IL-1: antagonistas y receptores señuelo"
     },
     {
-     "texto": "El IL-1RII es un receptor señuelo: atrapa la IL-1 pero no tiene dominio TIR, así que no transmite nada. Y sus formas solubles la atrapan antes de que llegue a las células.",
+     "texto": "Y el receptor señuelo atrapa la IL-1 pero no transmite nada.",
      "camara": {
       "x": 1000,
       "y": 220,
@@ -4661,25 +4406,19 @@
        "retraso": 0.8
       }
      }
-    },
-    {
-     "texto": "En clínica se aprovecha: en la artritis reumatoide se usa la anakinra, que es una IL-1Ra fabricada como fármaco, y el canakinumab, un anticuerpo que neutraliza la IL-1 beta.",
-     "camara": {
-      "x": 600,
-      "y": 300,
-      "z": 1.0
-     }
     }
    ]
   },
   {
    "tipo": "seccion",
-   "numero": "4",
-   "titulo": "Quimiocinas y la red en acción",
-   "subtitulo": "El «olor» que siguen los leucocitos",
+   "tema": "Tema 13",
+   "numero": "9",
+   "titulo": "Quimiocinas y sus receptores",
+   "subtitulo": "Tema 13",
+   "apartado": "9 Quimiocinas y sus receptores",
    "beats": [
     {
-     "texto": "Último bloque: las quimiocinas, y la red de citocinas funcionando en una infección."
+     "texto": "Y pasamos a las quimiocinas, que son las que mueven a las células."
     }
    ]
   },
@@ -4695,7 +4434,8 @@
    "beats": [
     {
      "texto": "Las quimiocinas son el olor que siguen los leucocitos: cuanto más cerca del origen, más concentración, y el leucocito camina hacia allí. Son citocinas quimioatrayentes pequeñas, de 8 a 12 kilodalton, más de 50, y ricas en cisteínas.",
-     "muestra": 0
+     "muestra": 0,
+     "apartado": "9.1 Generalidades"
     },
     {
      "texto": "Su función es posicionar células, y lo hacen convirtiendo un gradiente en dirección: aumentan la motilidad, la quimiocinesis, y la orientan hacia donde hay más concentración, la quimiotaxis.",
@@ -4713,7 +4453,7 @@
   },
   {
    "tipo": "tabla",
-   "titulo": "Familias y parejas: una red, no parejas exclusivas",
+   "titulo": "Una red, no parejas exclusivas",
    "columnas": [
     "Quimiocina",
     "Receptor",
@@ -4721,19 +4461,9 @@
    ],
    "filas": [
     [
-     "Familias: **CC**, **CXC**, **CX3C** (fractalcina, de membrana) y **XC**",
-     "L = ligando, R = receptor",
-     "Según la posición de las 2 primeras cisteínas"
-    ],
-    [
      "**CXCL8** (antigua IL-8)",
      "**CXCR1/2**",
      "**Neutrófilos**"
-    ],
-    [
-     "**CCL2**",
-     "**CCR2**",
-     "**Monocitos**"
     ],
     [
      "**CCL19 / CCL21**",
@@ -4744,37 +4474,25 @@
      "**CXCL13**",
      "**CXCR5**",
      "B a los **folículos**"
-    ],
-    [
-     "**CXCL12**",
-     "**CXCR4**",
-     "Células en la **médula**"
     ]
    ],
    "beats": [
     {
-     "texto": "Se clasifican por la posición de sus dos primeras cisteínas: juntas en las CC, separadas por un aminoácido en las CXC, por tres en la CX3C, que es la fractalcina, anclada a la membrana, y con una cisteína menos en las XC. Al nombre se le añade L para el ligando y R para el receptor.",
-     "muestra": 0
+     "texto": "Se clasifican por la posición de sus cisteínas, en familias como CC y CXC, y se nombran con L de ligando y R de receptor. Una quimiocina puede unirse a varios receptores, y lo que decide a quién atrae es qué receptores tiene cada leucocito.",
+     "apartado": "9.2 Familias estructurales y nomenclatura"
     },
     {
-     "texto": "Una quimiocina puede unirse a varios receptores, y un receptor a varias quimiocinas. Lo que decide a quién atrae cada una es qué receptores tiene cada leucocito. La CXCL8, la antigua IL-8, atrae neutrófilos por CXCR1 y 2.",
+     "texto": "La que pide la profesora: la CXCL8, la antigua IL-8, atrae neutrófilos por CXCR1 y 2.",
+     "muestra": 0,
+     "apartado": "9.3 Los receptores forman una red, no parejas exclusivas"
+    },
+    {
+     "texto": "Y dos que organizan los ganglios, que veréis en el tema siguiente: CCR7 lleva a los T y a las dendríticas a la zona T…",
      "muestra": 1
     },
     {
-     "texto": "La CCL2 atrae monocitos por CCR2.",
+     "texto": "…y CXCR5 lleva a los B a los folículos.",
      "muestra": 2
-    },
-    {
-     "texto": "En la homeostasis, la CCL19 y la CCL21 llevan a los T y a las células dendríticas a la zona T del ganglio, a través de CCR7.",
-     "muestra": 3
-    },
-    {
-     "texto": "La CXCL13 lleva a los B a los folículos, a través de CXCR5.",
-     "muestra": 4
-    },
-    {
-     "texto": "Y la CXCL12 coloca células en la médula, por CXCR4.",
-     "muestra": 5
     }
    ]
   },
@@ -4824,10 +4542,10 @@
      "tipo": "ovalo",
      "x": 480,
      "y": 410,
-     "w": 70,
+     "w": 80,
      "h": 32,
      "color": "naranja",
-     "texto": "PI3K",
+     "texto": "enzima",
      "o": 0,
      "tam": 13
     },
@@ -4836,10 +4554,10 @@
      "tipo": "ovalo",
      "x": 600,
      "y": 430,
-     "w": 60,
+     "w": 80,
      "h": 32,
      "color": "naranja",
-     "texto": "PLC",
+     "texto": "enzima",
      "o": 0,
      "tam": 13
     },
@@ -4848,10 +4566,10 @@
      "tipo": "ovalo",
      "x": 730,
      "y": 410,
-     "w": 100,
+     "w": 80,
      "h": 32,
      "color": "naranja",
-     "texto": "GTPasas",
+     "texto": "enzima",
      "o": 0,
      "tam": 13
     },
@@ -4876,7 +4594,8 @@
    ],
    "beats": [
     {
-     "texto": "Los receptores de quimiocinas atraviesan la membrana siete veces: son receptores acoplados a proteína G."
+     "texto": "Los receptores de quimiocinas atraviesan la membrana siete veces: son receptores acoplados a proteína G.",
+     "apartado": "9.4 Los receptores de quimiocinas: GPCR de siete hélices"
     },
     {
      "texto": "Cuando la quimiocina se une, el receptor cambia de forma, con participación del motivo DRY…",
@@ -4910,7 +4629,7 @@
      ]
     },
     {
-     "texto": "Y activa a su vez enzimas como la PI3K, la PLC y pequeñas GTPasas.",
+     "texto": "Y la proteína G activa varias enzimas dentro de la célula.",
      "mueve": {
       "e1": {
        "o": 1
@@ -4944,7 +4663,133 @@
      }
     },
     {
-     "texto": "Y un detalle: existen receptores atípicos, los ACKR, que unen quimiocinas sin activar la proteína G. Las retiran o las transportan, y así controlan el gradiente y limitan la inflamación."
+     "texto": "Y fijaos que es otro mecanismo distinto: ni JAK-STAT, ni adaptadores, sino proteína G."
+    }
+   ]
+  },
+  {
+   "tipo": "seccion",
+   "tema": "Tema 13",
+   "numero": "10",
+   "titulo": "Clasificación funcional: la red de citocinas en acción",
+   "subtitulo": "Tema 13",
+   "apartado": "10 Clasificación funcional: la red de citocinas en acción",
+   "beats": [
+    {
+     "texto": "Ya tenemos todas las piezas. Ahora vamos a juntarlas y ver la red funcionando."
+    }
+   ]
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "IMPORTANTE: la red en acción",
+   "columnas": [
+    "Fase",
+    "Citocinas",
+    "Qué consiguen"
+   ],
+   "filas": [
+    [
+     "Innata: **inflamar**",
+     "TNF, IL-1, IL-6",
+     "Endotelio activado, fiebre, fase aguda"
+    ],
+    [
+     "Innata: **bloquear virus**",
+     "IFN tipo I",
+     "Estado antiviral"
+    ],
+    [
+     "Innata: **activar efectores**",
+     "IL-12, IL-18, IL-15",
+     "NK fabrican IFN-γ → activa al macrófago"
+    ],
+    [
+     "Innata: **reclutar**",
+     "CXCL8, CCL2",
+     "Neutrófilos, monocitos"
+    ],
+    [
+     "Innata: **limitar**",
+     "IL-10",
+     "Evita que la inflamación se perpetúe"
+    ]
+   ],
+   "beats": [
+    {
+     "texto": "Repasemos las principales citocinas de los macrófagos y las células dendríticas en las primeras horas, que es una pregunta que ha caído. Tienen cuatro salidas. Inflamar, con TNF, IL-1 e IL-6, que activan el endotelio y producen fiebre y fase aguda.",
+     "muestra": 0,
+     "apartado": "10.1 Inmunidad innata: contener el foco y activar efectores"
+    },
+    {
+     "texto": "Bloquear virus, con el interferón tipo uno.",
+     "muestra": 1
+    },
+    {
+     "texto": "Activar a otras células efectoras con la IL-12, la IL-18 y la IL-15, que hacen que las NK fabriquen interferón gamma, que a su vez activa al macrófago.",
+     "muestra": 2
+    },
+    {
+     "texto": "Y reclutar con quimiocinas, como la CXCL8 para los neutrófilos o la CCL2 para los monocitos.",
+     "muestra": 3
+    },
+    {
+     "texto": "Mientras, la IL-10 limita la intensidad y evita que la inflamación se perpetúe.",
+     "muestra": 4
+    }
+   ]
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Adaptativa: expandir y asignar funciones",
+   "columnas": [
+    "Citocinas presentes",
+    "El T CD4 se hace…",
+    "Y luego…"
+   ],
+   "filas": [
+    [
+     "**IL-12**",
+     "**Th1**",
+     "IFN-γ activa macrófagos"
+    ],
+    [
+     "**IL-4**",
+     "**Th2**",
+     "IL-4, IL-5, IL-13: helmintos; ayuda al B"
+    ],
+    [
+     "**TGF-β + IL-6**",
+     "**Th17**",
+     "IL-17 atrae neutrófilos"
+    ],
+    [
+     "**TGF-β + IL-2**",
+     "**Treg**",
+     "Regulan la respuesta"
+    ]
+   ],
+   "beats": [
+    {
+     "texto": "Cuando los linfocitos reconocen el antígeno, la IL-2 produce la expansión clonal: el linfocito hace muchas copias de sí mismo. Y las citocinas presentes polarizan al T CD4: es la tercera señal.",
+     "apartado": "10.2 Inmunidad adaptativa: expandir clones y asignar funciones"
+    },
+    {
+     "texto": "Con IL-12 se hace Th1, y su interferón gamma activa macrófagos.",
+     "muestra": 0
+    },
+    {
+     "texto": "Con IL-4, Th2: la IL-4, la IL-5 y la IL-13 dirigen la defensa frente a helmintos. Y los Th ayudan a los B con IL-4, IL-5, IL-13 y CD40 ligando.",
+     "muestra": 1
+    },
+    {
+     "texto": "Con TGF-beta e IL-6, Th17, cuya IL-17 atrae neutrófilos.",
+     "muestra": 2
+    },
+    {
+     "texto": "Y con TGF-beta e IL-2, Treg. Mientras, la médula fabrica más células siguiendo a las citocinas.",
+     "muestra": 3,
+     "apartado": "10.3 Hematopoyesis"
     }
    ]
   },
@@ -5063,7 +4908,7 @@
    ],
    "beats": [
     {
-     "texto": "Y ahora, paso a paso, cómo sale el neutrófilo del vaso. Cada paso prepara el siguiente. El TNF y la IL-1 del foco han activado el endotelio cercano, que ahora expresa selectinas.",
+     "texto": "Y el último paso de la red: cómo llega el neutrófilo al foco. Lo veréis a fondo en el Tema 14, así que solo la idea. El TNF y la IL-1 han activado el endotelio, que expresa selectinas.",
      "mueve": {
       "s1": {
        "o": 1
@@ -5072,10 +4917,11 @@
        "o": 1,
        "retraso": 0.3
       }
-     }
+     },
+     "apartado": "10.4 Quimiotaxis: la extravasación del leucocito"
     },
     {
-     "texto": "Los neutrófilos que pasan rápido por la sangre se pegan débilmente a ellas, frenan y empiezan a rodar.",
+     "texto": "El neutrófilo se pega débilmente y rueda.",
      "rotulo": "1 · Rodar",
      "mueve": {
       "neu": {
@@ -5092,7 +4938,7 @@
      }
     },
     {
-     "texto": "Mientras ruedan, se encuentran con la CXCL8 pegada a la superficie del endotelio, y la detectan con CXCR1 y 2.",
+     "texto": "Detecta la CXCL8…",
      "rotulo": "2 · Detectar",
      "mueve": {
       "q1": {
@@ -5123,7 +4969,7 @@
      }
     },
     {
-     "texto": "Esa señal, a través de la proteína G, activa sus integrinas, en especial LFA-1, que se agarra con fuerza a ICAM-1. El neutrófilo deja de rodar y queda firmemente adherido.",
+     "texto": "…sus integrinas se agarran con fuerza y se detiene.",
      "rotulo": "3 · Adherirse",
      "mueve": {
       "icam": {
@@ -5156,38 +5002,16 @@
      }
     },
     {
-     "texto": "Después se cuela entre dos células endoteliales, con ayuda de CD31. Es la diapédesis.",
-     "rotulo": "4 · Diapédesis",
+     "texto": "Y cruza la pared hasta el foco.",
      "mueve": {
       "lfa": {
        "o": 0
       },
       "neu": {
-       "x": 840,
-       "y": 300,
-       "s": 0.8,
-       "dur": 1.6,
-       "retraso": 0.5
-      },
-      "cd31": {
-       "o": 1,
-       "retraso": 0.5
-      }
-     },
-     "camara": {
-      "x": 840,
-      "y": 330,
-      "z": 1.5
-     }
-    },
-    {
-     "texto": "Ya en el tejido, sigue el gradiente de CXCL8 hasta el foco.",
-     "mueve": {
-      "neu": {
        "x": 960,
        "y": 470,
        "s": 1,
-       "dur": 2.6
+       "dur": 3
       }
      },
      "camara": {
@@ -5195,131 +5019,19 @@
       "y": 380,
       "z": 1.2
      }
-    },
-    {
-     "texto": "Fijaos en las dos condiciones: solo acuden los leucocitos con el receptor adecuado, y solo donde el endotelio está activado. Y cuando se acumulan con bacterias y restos de tejido, forman el pus.",
-     "mueve": {
-      "bac": {
-       "o": 0,
-       "dur": 2,
-       "retraso": 1.5
-      }
-     },
-     "camara": {
-      "x": 600,
-      "y": 300,
-      "z": 1.0
-     }
     }
    ]
   },
   {
-   "tipo": "tabla",
-   "titulo": "IMPORTANTE: la red en acción",
-   "columnas": [
-    "Fase",
-    "Citocinas",
-    "Qué consiguen"
-   ],
-   "filas": [
-    [
-     "Innata: **inflamar**",
-     "TNF, IL-1, IL-6",
-     "Endotelio activado, fiebre, fase aguda"
-    ],
-    [
-     "Innata: **bloquear virus**",
-     "IFN tipo I",
-     "Estado antiviral"
-    ],
-    [
-     "Innata: **activar efectores**",
-     "IL-12, IL-18, IL-15",
-     "NK fabrican IFN-γ → activa al macrófago"
-    ],
-    [
-     "Innata: **reclutar**",
-     "CXCL8, CCL2",
-     "Neutrófilos, monocitos"
-    ],
-    [
-     "Innata: **limitar**",
-     "IL-10",
-     "Evita que la inflamación se perpetúe"
-    ]
-   ],
+   "tipo": "seccion",
+   "tema": "Tema 13",
+   "numero": "11",
+   "titulo": "Casos para pensar y cierre",
+   "subtitulo": "Tema 13",
+   "apartado": "11 Casos para pensar y cierre",
    "beats": [
     {
-     "texto": "Repasemos las principales citocinas de los macrófagos y las células dendríticas en las primeras horas, que es una pregunta que ha caído. Tienen cuatro salidas. Inflamar, con TNF, IL-1 e IL-6, que activan el endotelio y producen fiebre y fase aguda.",
-     "muestra": 0
-    },
-    {
-     "texto": "Bloquear virus, con el interferón tipo uno.",
-     "muestra": 1
-    },
-    {
-     "texto": "Activar a otras células efectoras con la IL-12, la IL-18 y la IL-15, que hacen que las NK fabriquen interferón gamma, que a su vez activa al macrófago.",
-     "muestra": 2
-    },
-    {
-     "texto": "Y reclutar con quimiocinas, como la CXCL8 para los neutrófilos o la CCL2 para los monocitos.",
-     "muestra": 3
-    },
-    {
-     "texto": "Mientras, la IL-10 limita la intensidad y evita que la inflamación se perpetúe.",
-     "muestra": 4
-    }
-   ]
-  },
-  {
-   "tipo": "tabla",
-   "titulo": "Adaptativa: expandir y asignar funciones",
-   "columnas": [
-    "Citocinas presentes",
-    "El T CD4 se hace…",
-    "Y luego…"
-   ],
-   "filas": [
-    [
-     "**IL-12**",
-     "**Th1**",
-     "IFN-γ activa macrófagos"
-    ],
-    [
-     "**IL-4**",
-     "**Th2**",
-     "IL-4, IL-5, IL-13: helmintos; ayuda al B"
-    ],
-    [
-     "**TGF-β + IL-6**",
-     "**Th17**",
-     "IL-17 atrae neutrófilos"
-    ],
-    [
-     "**TGF-β + IL-2**",
-     "**Treg**",
-     "Regulan la respuesta"
-    ]
-   ],
-   "beats": [
-    {
-     "texto": "Cuando los linfocitos reconocen el antígeno, la IL-2 produce la expansión clonal: el linfocito hace muchas copias de sí mismo. Y las citocinas presentes polarizan al T CD4: es la tercera señal."
-    },
-    {
-     "texto": "Con IL-12 se hace Th1, y su interferón gamma activa macrófagos.",
-     "muestra": 0
-    },
-    {
-     "texto": "Con IL-4, Th2: la IL-4, la IL-5 y la IL-13 dirigen la defensa frente a helmintos. Y los Th ayudan a los B con IL-4, IL-5, IL-13 y CD40 ligando.",
-     "muestra": 1
-    },
-    {
-     "texto": "Con TGF-beta e IL-6, Th17, cuya IL-17 atrae neutrófilos.",
-     "muestra": 2
-    },
-    {
-     "texto": "Y con TGF-beta e IL-2, Treg. Además, durante la infección la médula fabrica más células siguiendo a las citocinas: G-CSF para neutrófilos, IL-5 para eosinófilos, M-CSF para monocitos e IL-7 para los linfocitos.",
-     "muestra": 3
+     "texto": "Y para terminar, un caso para aplicar todo esto."
     }
    ]
   },
@@ -5348,7 +5060,8 @@
    "beats": [
     {
      "texto": "Un caso para pensar. En una gripe, las células innatas activadas por el virus fabrican IL-1, TNF e IL-6, que pasan a la sangre.",
-     "muestra": 0
+     "muestra": 0,
+     "apartado": "11.1 Durante la gripe, las citocinas explican parte del malestar"
     },
     {
      "texto": "En el hipotálamo suben el termostato, a través de la prostaglandina E2, y aparece la fiebre.",
@@ -5373,7 +5086,8 @@
    "texto": "La célula **habla**, solo **escucha** quien tiene el receptor, la señal **viaja** y la conversación **se frena**.",
    "beats": [
     {
-     "texto": "Y cerramos con la idea de todo el tema. Es una conversación: la célula activada habla fabricando citocinas; solo escucha la que tiene un receptor funcional, por el que la señal viaja por JAK-STAT, NF-kappa-B, ACT1 o proteína G; y la conversación se regula con IL-10, SOCS, antagonistas y señuelos."
+     "texto": "Y cerramos con la idea de todo el tema. Es una conversación: la célula activada habla fabricando citocinas; solo escucha la que tiene un receptor funcional, por el que la señal viaja por JAK-STAT, NF-kappa-B, ACT1 o proteína G; y la conversación se regula con IL-10, SOCS, antagonistas y señuelos.",
+     "apartado": "11.3 Cierre: una conversación inmunitaria bajo control"
     },
     {
      "texto": "Cuánto dura depende de la concentración, del contexto y de los frenos. Mucho ánimo con el estudio."
