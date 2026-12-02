@@ -98,15 +98,15 @@ b, strong { font-weight: 800; }
 .mecanismo-lienzo { position: absolute; inset: 0; }
 .mecanismo-leyenda { position: absolute; right: 14px; bottom: 10px; font-size: 15px; font-weight: 700; color: #5b6170; background: rgba(251,250,246,.9); padding: 3px 10px; border-radius: 10px; }
 .mecanismo-leyenda .pf { display: inline-block; width: 22px; height: 22px; line-height: 22px; text-align: center; border-radius: 50%; background: #ffd23f; border: 2px solid #b88a00; color: #7a5a00; font-weight: 800; font-size: 13px; }
-.mecanismo-rotulo { position: absolute; left: 10px; bottom: 6px; font-family: "Caveat"; font-weight: 700; font-size: 38px; color: var(--naranja); background: var(--papel); padding: 0 10px; }
+.mecanismo-rotulo { position: absolute; left: 50%; transform: translateX(-50%); bottom: 6px; font-family: "Caveat"; font-weight: 700; font-size: 38px; color: var(--naranja); background: var(--papel); padding: 0 10px; }
 
 /* APARTADOS: miga fija y cartel al cambiar de punto */
 #miga { position: absolute; right: 18px; top: 16px; max-width: 560px; font-size: 16px; font-weight: 800; color: #fff; background: var(--morado); border-radius: 18px; padding: 5px 14px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; box-shadow: 3px 3px 0 rgba(0,0,0,.12); }
 #miga:empty { display: none; }
-#cartel { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; background: rgba(251,250,246,.82); opacity: 0; pointer-events: none; }
-#cartel .caja { display: flex; align-items: center; gap: 28px; background: #fff; border-radius: 26px; padding: 26px 46px; box-shadow: 10px 12px 0 var(--naranja); max-width: 1080px; }
-#cartel .n { font-family: "Caveat"; font-weight: 700; font-size: 120px; line-height: .9; color: var(--naranja); }
-#cartel .t { font-family: "Caveat"; font-weight: 700; font-size: 60px; line-height: 1.05; }
+#cartel { position: absolute; left: 28px; bottom: 26px; opacity: 0; pointer-events: none; }
+#cartel .caja { display: flex; align-items: center; gap: 16px; background: #fff; border-left: 10px solid var(--naranja); border-radius: 10px 18px 18px 10px; padding: 8px 22px 8px 16px; box-shadow: 4px 5px 0 rgba(0,0,0,.12); max-width: 900px; transform-origin: left center; }
+#cartel .n { font-family: "Caveat"; font-weight: 700; font-size: 46px; line-height: 1; color: var(--naranja); }
+#cartel .t { font-family: "Caveat"; font-weight: 700; font-size: 34px; line-height: 1.05; }
 
 /* SUBTÍTULOS opcionales */
 #sub { position: absolute; left: 140px; right: 140px; bottom: 14px; text-align: center; font-size: 22px; color: #fff; background: rgba(20,22,30,.72); border-radius: 10px; padding: 6px 14px; display: none; }
@@ -440,14 +440,14 @@ window.situa = function (t) {
   ESTADO.escenas.forEach(E => E.beats.forEach((b, j) => {
     if (t >= b.ini - 0.6) miga = E.migas[j] || miga;
     const c = E.carteles[j];
-    if (c && t >= b.ini - 0.35 && t < b.ini + 2.9) { cartel = c; qc = t - (b.ini - 0.35); }
+    if (c && t >= b.ini - 0.2 && t < b.ini + 4.2) { cartel = c; qc = t - (b.ini - 0.2); }
   }));
   const mg = document.getElementById("miga"); if (mg.textContent !== miga) mg.textContent = miga;
   const ct = document.getElementById("cartel");
   if (cartel) {
     ct.querySelector(".n").textContent = cartel.num; ct.querySelector(".t").textContent = cartel.titulo;
-    const op = Math.min(1, qc / 0.35, (3.25 - qc) / 0.4); ct.style.opacity = Math.max(0, op);
-    ct.querySelector(".caja").style.transform = `scale(${0.92 + 0.08 * Math.min(1, qc / 0.35)})`;
+    const op = Math.min(1, qc / 0.4, (4.4 - qc) / 0.5); ct.style.opacity = Math.max(0, op);
+    ct.querySelector(".caja").style.transform = `translateX(${-40 * (1 - Math.min(1, qc / 0.4))}px)`;
   } else ct.style.opacity = 0;
   if (ESTADO.subs) {
     let txt = "";

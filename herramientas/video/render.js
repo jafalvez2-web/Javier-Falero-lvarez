@@ -38,8 +38,10 @@ fs.mkdirSync(path.join(TRABAJO, "voz"), { recursive: true });
         if (e.tipo !== "seccion") {
           const [num, ...resto] = a.split(" ");
           b._banner = { num, titulo: resto.join(" ") };
-          const dicho = num.replace(/\./g, " punto ");
-          b.lee = `Punto ${dicho}. ${resto.join(" ").replace(/:.*/, "")}. ` + (b.lee || b.texto);
+          if (guion.anunciar) { // anuncio literal opcional (a Javier no le gusta: por defecto, transiciones escritas en el guion)
+            const dicho = num.replace(/\./g, " punto ");
+            b.lee = `Punto ${dicho}. ${resto.join(" ").replace(/:.*/, "")}. ` + (b.lee || b.texto);
+          }
         }
       }
       b._miga = [tema, apt].filter(Boolean).join(" · ");

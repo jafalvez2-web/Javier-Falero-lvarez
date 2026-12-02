@@ -165,6 +165,100 @@ E.append({"tipo": "frase", "apartado": "7 Cierre: de virgen a efector",
           "texto": "**Reconoce** (TCR + CD28), **se expande** (IL-2 + CD25) y **se especializa** (señal 3: Th1, Th2, Th17, Tfh, Treg o CTL).",
           "beats": [B("Y cerramos el Tema 15. El linfocito T reconoce, con el TCR y CD28 que autoriza; se expande, con la IL-2 y el aumento de CD25; y se especializa, con las citocinas de la señal tres, en los distintos CD4, o en CTL que matan por perforina y granzimas o por Fas. Los frenos regulan la respuesta, y tras la contracción queda memoria. Mucho ánimo.")]})
 
+
+# ---------- Transiciones habladas, como en una exposición (sin «punto 3 punto 2») ----------
+SECC = {
+ ("Tema 14", "1"): "Empezamos con el Tema 14, las moléculas de adhesión. Y lo primero es entender por qué moverse forma parte de la propia función inmunitaria.",
+ ("Tema 14", "2"): "Vale. ¿Y dónde se produce ese encuentro entre el linfocito y su antígeno? En el ganglio linfático. Vamos a ver cómo se entra, cómo se coloca cada célula y cómo se sale.",
+ ("Tema 14", "3"): "Ahora que sabemos a dónde van, la gran pregunta es cómo consiguen salir de la sangre. Esto es la extravasación, y es de lo más importante del tema.",
+ ("Tema 14", "4"): "Con todo esto ya podemos entender algo clave: por qué cada linfocito va a un sitio distinto. Es lo que llamamos homing.",
+ ("Tema 14", "5"): "Muy bien, el linfocito ya ha llegado a su sitio. Toca ver qué pasa cuando por fin contacta con la célula que le enseña el antígeno: la sinapsis inmunológica.",
+ ("Tema 15", "1"): "Y con esto pasamos al Tema 15: cómo ese linfocito T se convierte en un linfocito efector. Empezamos por el principio, el linfocito virgen y su encuentro con el antígeno.",
+ ("Tema 15", "2"): "Ahora viene lo que más se pregunta de este tema: la coestimulación, la IL-2 y la expansión clonal.",
+ ("Tema 15", "3"): "Una vez expandido, el linfocito CD4 tiene que decidir en qué se convierte. Vamos con la diferenciación.",
+ ("Tema 15", "4"): "Hasta aquí los CD4. Ahora pasamos a los CD8 y a su función citotóxica.",
+ ("Tema 15", "5"): "Antes de terminar, un repaso rápido a unos linfocitos T un poco especiales.",
+ ("Tema 15", "6"): "Y lo último: ¿qué queda cuando la infección se acaba? La memoria.",
+}
+PREF = {
+ "1.2": "Y aquí entran en juego los órganos linfoides, que son la red de vigilancia y de encuentro.",
+ "2.1": "Primero, cómo llegan.",
+ "2.2": "Una vez dentro, cada célula tiene que colocarse en su zona, y para eso están las quimiocinas.",
+ "2.3": "Y nos queda la última parte: cómo salen del ganglio.",
+ "3.1": "Vamos primero con la idea general, porque es una secuencia de pasos.",
+ "3.2": "Y ahora vamos a ver a cada protagonista por orden. Empezamos por las que frenan al leucocito: las selectinas.",
+ "3.3": "Si las selectinas frenan, las integrinas son las que lo paran del todo.",
+ "3.4": "Y un detalle sobre sus ligandos.",
+ "3.5": "Ahora bien, ¿cómo pasa una integrina de cerrada a abierta?",
+ "3.6": "Y para terminar la extravasación, nos falta el último paso: la diapédesis.",
+ "4.1": "Empecemos por el caso más típico, el del linfocito virgen.",
+ "4.2": "Pero es que, además, el efector no va a cualquier tejido.",
+ "4.3": "Y no solo los linfocitos T tienen su código: también el neutrófilo y el linfocito B.",
+ "5.2": "Y lo curioso es cómo se ordenan todas esas moléculas.",
+ "5.3": "¿Y para qué sirve todo este montaje?",
+ "1.2@15": "Pero antes de reconocer nada, el linfocito va probando.",
+ "1.3": "Y cuando por fin encuentra su antígeno, se produce el priming.",
+ "2.2@15": "Vale, ¿y qué pasa dentro del linfocito cuando recibe las dos señales?",
+ "2.3@15": "Y aquí viene el truco para que se multiplique justo ese clon.",
+ "2.4": "Además de CD28, hay otras parejas que ayudan.",
+ "2.5": "Pero cuidado, porque toda activación necesita sus frenos.",
+ "2.6": "Y todo esto no ocurre de golpe, sino por oleadas.",
+ "3.2@15": "Y ahora vamos a verlos uno a uno, empezando por el más preguntado: el Th1.",
+ "3.3@15": "Pasamos al Th2.",
+ "3.4@15": "El siguiente es el Th17.",
+ "3.5@15": "Hay además dos programas menos clásicos.",
+ "3.6@15": "Después tenemos a los Tfh, especializados en ayudar al linfocito B.",
+ "3.7": "Y por último, los que frenan: los Treg.",
+ "3.8": "Y una idea que une a todos estos programas.",
+ "4.2@15": "Eso sí, muchas veces el CD8 no puede él solo.",
+ "4.3@15": "Vale, ya convertido en CTL, ¿cómo mata?",
+ "4.1@15": "Empezamos por cómo se activa un CD8.",
+ "4.4": "Y aquí la granzima tiene dos caminos.",
+ "4.5": "Pero el CTL tiene otra forma de matar.",
+ "6.2": "¿Y qué tienen de especial?",
+ "6.3": "Y no todos son iguales: hay tres tipos.",
+}
+tema = ""
+for e in E:
+    tema = e.get("tema", tema)
+    if e["tipo"] == "seccion" and (tema, e["numero"]) in SECC:
+        e["beats"][0]["texto"] = SECC[(tema, e["numero"])]
+        continue
+    for j, b in enumerate(e["beats"]):
+        a = b.get("apartado") or (e.get("apartado") if j == 0 else None)
+        if not a: continue
+        num = a.split(" ")[0]
+        T15_GEN = {"1.3", "2.4", "2.5", "2.6", "3.7", "3.8", "4.4", "4.5", "6.2", "6.3"}
+        p_ = PREF.get(num) if tema == "Tema 14" else (PREF.get(f"{num}@15") or (PREF.get(num) if num in T15_GEN else None))
+        if p_ and not b["texto"].startswith(p_):
+            b["texto"] = p_ + " " + b["texto"]
+# arreglos de enlace
+for e in E:
+    for b in e["beats"]:
+        b["texto"] = b["texto"].replace("Y aquí la granzima tiene dos caminos. …y por ellos entran las granzimas al citoplasma, que activan la apoptosis por dos rutas.",
+                                        "Por esos poros entran las granzimas al citoplasma, y aquí la granzima tiene dos caminos para activar la apoptosis.")
+        b["texto"] = b["texto"].replace("Ahora bien, ¿cómo pasa una integrina de cerrada a abierta? Otra cosa que la profesora quiere que sepáis: cómo consiguen las quimiocinas aumentar la adhesión de las integrinas.",
+                                        "Ahora bien, ¿cómo pasa una integrina de cerrada a abierta? Esto la profesora lo pide expresamente.")
+        b["texto"] = b["texto"].replace("Y el agotamiento, que está en los dos exámenes oficiales.", "Y terminamos los CD8 con algo que está en los dos exámenes oficiales: el agotamiento.")
+        b["texto"] = b["texto"].replace("Además de CD28, hay otras parejas que ayudan. Hay más parejas que refuerzan la respuesta. La más importante", "Además de CD28, hay otras parejas que refuerzan la respuesta. La más importante")
+        b["texto"] = b["texto"].replace("Pero antes de reconocer nada, el linfocito va probando. Y como tiene que tocar", "Pero antes de reconocer nada, el linfocito va probando: como tiene que tocar")
+        for a_, b_ in [
+            ("Pasamos al Th2. El Th2, que también ha caído. Aparece", "Pasamos al Th2, que también ha caído. Aparece"),
+            ("El siguiente es el Th17. El Th17, frente a bacterias", "El siguiente es el Th17, frente a bacterias"),
+            ("Y una idea que une a todos estos programas. Y cada programa", "Y una idea que une a todos estos programas: cada uno"),
+            ("Pero cuidado, porque toda activación necesita sus frenos. Y el propio programa instala sus frenos.", "Pero cuidado, porque toda activación necesita sus frenos, y el propio programa los instala."),
+            ("Y todo esto no ocurre de golpe, sino por oleadas. El linfocito no pasa de virgen a efector de golpe. En los", "Y todo esto no ocurre de golpe, sino por oleadas. En los"),
+            ("Vale, ya convertido en CTL, ¿cómo mata? Ahora el CTL, el linfocito T citotóxico, otra pregunta que ha caído", "Vale, ya convertido en CTL, ¿cómo mata? Es otra pregunta que ha caído"),
+            ("Primero, cómo llegan. Veamos el ganglio. Los linfocitos", "Primero, cómo llegan. Los linfocitos"),
+            ("Y nos queda la última parte: cómo salen del ganglio. ¿Y cómo salen? Siguiendo", "Y nos queda la última parte: cómo salen del ganglio. Siguiendo"),
+            ("Pero es que, además, el efector no va a cualquier tejido. Además, el código del efector", "Pero es que, además, el efector no va a cualquier tejido: su código"),
+            ("Y ahora vamos a verlos uno a uno, empezando por el más preguntado: el Th1. Veamos el Th1 en acción, que ha caído varias veces.", "Y ahora vamos a verlos uno a uno, empezando por el más preguntado, que ha caído varias veces: el Th1."),
+            ("Empecemos por el caso más típico, el del linfocito virgen. Esto es justo un ejemplo de pregunta", "Empecemos por el caso más típico, el del linfocito virgen, que es justo un ejemplo de pregunta"),
+            ("Vamos primero con la idea general, porque es una secuencia de pasos. La extravasación es una secuencia en la que", "Vamos primero con la idea general. La extravasación es una secuencia en la que"),
+        ]:
+            b["texto"] = b["texto"].replace(a_, b_)
+
+
 g = {"nombre": "inmuno_t14_15", "marca": "Inmunología · Temas 14-15",
      "voz": {"motor": "edge", "voz": "es-ES-AlvaroNeural", "velocidad": "+5%"}, "escenas": E}
 json.dump(g, open(os.path.join(AQUI, "guion.json"), "w"), ensure_ascii=False, indent=1)
