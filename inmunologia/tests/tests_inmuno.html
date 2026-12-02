@@ -1,0 +1,1097 @@
+<title>Tests de Inmunología</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap">
+<style>
+/* Layout: una columna de estudio; lista de puntos y, al elegir uno, una pregunta cada vez con sus 5 opciones */
+:root{
+  --bg:#f5f6f9; --surface:#ffffff; --fg:#1b2130; --muted:#5d6577; --line:#dde1ea;
+  --accent:#3355c9; --accent-soft:#e8edfb;
+  --ok:#1f8a4c; --ok-soft:#e5f4ea; --bad:#c23b3b; --bad-soft:#fbe9e9; --hint:#8a6a12; --hint-soft:#fbf3dc;
+  --display:"Space Grotesk",system-ui,sans-serif; --body:"Inter",system-ui,-apple-system,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#12151c; --surface:#1b1f29; --fg:#e8ebf2; --muted:#9aa2b4; --line:#2d3342;
+  --accent:#7f9bff; --accent-soft:#232c46; --ok:#5fd18f; --ok-soft:#173326; --bad:#ff8a8a; --bad-soft:#3a1d1f; --hint:#f0c75e; --hint-soft:#352c14; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#12151c; --surface:#1b1f29; --fg:#e8ebf2; --muted:#9aa2b4; --line:#2d3342;
+  --accent:#7f9bff; --accent-soft:#232c46; --ok:#5fd18f; --ok-soft:#173326; --bad:#ff8a8a; --bad-soft:#3a1d1f; --hint:#f0c75e; --hint-soft:#352c14; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:16px;line-height:1.55}
+.wrap{max-width:760px;margin:0 auto;padding-block:24px 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:20px}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0;line-height:1.2}
+h1{font-size:1.75rem}
+h2{font-size:1.25rem}
+.sub{color:var(--muted);margin:4px 0 0}
+.tabs{display:flex;gap:8px;flex-wrap:wrap}
+.tab{border:1px solid var(--line);background:var(--surface);color:var(--fg);padding:8px 14px;border-radius:999px;font:500 .95rem var(--body);cursor:pointer}
+.tab[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+.points{display:grid;gap:10px}
+.point{display:flex;align-items:center;gap:14px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px;cursor:pointer;text-align:left;color:var(--fg);font:inherit;width:100%}
+.point:hover{border-color:var(--accent)}
+.point:focus-visible,.tab:focus-visible,.opt:focus-visible,.btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.pnum{font-family:var(--display);font-weight:700;color:var(--accent);min-width:2ch;font-size:1.2rem}
+.ptitle{flex:1;min-width:0}
+.pmeta{color:var(--muted);font-size:.85rem;font-variant-numeric:tabular-nums;white-space:nowrap}
+.best{display:inline-block;margin-left:6px;padding:2px 8px;border-radius:999px;background:var(--ok-soft);color:var(--ok);font-size:.8rem;font-weight:600}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.btn{border:1px solid var(--line);background:var(--surface);color:var(--fg);padding:9px 16px;border-radius:10px;font:500 .95rem var(--body);cursor:pointer}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn:disabled{opacity:.45;cursor:default}
+.progress{height:6px;background:var(--line);border-radius:999px;overflow:hidden}
+.progress>span{display:block;height:100%;background:var(--accent);transition:width .25s}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:14px}
+.qcount{color:var(--muted);font-size:.85rem;font-variant-numeric:tabular-nums;letter-spacing:.02em}
+.qtext{font-size:1.1rem;font-weight:600;margin:0}
+.opts{display:grid;gap:10px}
+.opt{display:flex;gap:12px;align-items:flex-start;text-align:left;width:100%;background:var(--bg);border:1.5px solid var(--line);border-radius:10px;padding:12px 14px;color:var(--fg);font:inherit;cursor:pointer}
+.opt:hover:not(:disabled){border-color:var(--accent)}
+.opt:disabled{cursor:default}
+.letter{font-family:var(--display);font-weight:700;color:var(--muted);min-width:1.2em}
+.otext{flex:1;min-width:0}
+.why{display:block;margin-top:6px;font-size:.92rem;color:var(--muted)}
+.opt.ok{border-color:var(--ok);background:var(--ok-soft)}
+.opt.ok .letter,.opt.ok .verdict{color:var(--ok)}
+.opt.bad{border-color:var(--bad);background:var(--bad-soft)}
+.opt.bad .letter,.opt.bad .verdict{color:var(--bad)}
+.verdict{display:block;font-weight:600;font-size:.85rem;margin-top:6px}
+.hint{background:var(--hint-soft);color:var(--fg);border-left:4px solid var(--hint);padding:10px 14px;border-radius:8px;font-size:.95rem}
+.hint b{color:var(--hint)}
+.result{text-align:center;display:flex;flex-direction:column;gap:12px;align-items:center}
+.score{font-family:var(--display);font-size:3rem;font-weight:700;color:var(--accent);font-variant-numeric:tabular-nums;line-height:1}
+.empty{color:var(--muted);background:var(--surface);border:1px dashed var(--line);border-radius:12px;padding:18px}
+@media (prefers-reduced-motion:reduce){.progress>span{transition:none}}
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>Tests de Inmunología</h1>
+    <p class="sub">Estudia un punto de los apuntes y haz su test. Cinco opciones por pregunta, una pista si la necesitas, y al responder ves por qué cada opción es correcta o no.</p>
+  </header>
+  <nav class="tabs" id="tabs" aria-label="Tema"></nav>
+  <main id="view"></main>
+</div>
+
+<script>
+const DATA = {
+"T11-12": {
+  titulo: "Temas 11 y 12 · El sistema del complemento",
+  puntos: [
+  { n:"1", t:"Introducción al sistema del complemento", qs:[
+    { q:"¿Por qué el sistema del complemento recibió ese nombre?", h:"Piensa en qué hacían los anticuerpos solos y qué les faltaba.", o:[
+      ["Porque completa la maduración de los linfocitos B en la médula ósea.",0,"El complemento no participa en la maduración de los B; eso depende de citocinas y del estroma medular."],
+      ["Porque es un componente del suero que complementa la función lítica de los anticuerpos.",1,"Bordet vio que los anticuerpos solos no rompían las bacterias: hacía falta un componente termolábil del suero que 'complementaba' su acción."],
+      ["Porque se sintetiza como complemento de la respuesta de fase aguda en el hígado.",0,"Aunque muchas proteínas se fabrican en el hígado, el nombre no viene de la fase aguda."],
+      ["Porque sustituye a los anticuerpos cuando estos faltan.",0,"El complemento puede activarse sin anticuerpos, pero el nombre viene de que ayuda a los anticuerpos, no de que los sustituya."],
+      ["Porque es la parte del sistema inmunitario que complementa a los fagocitos en la digestión intracelular.",0,"El complemento actúa fuera de la célula, sobre la superficie del microbio, no en la digestión intracelular."]]},
+    { q:"¿Qué característica de la activación del complemento explica que un estímulo pequeño produzca una respuesta muy grande?", h:"Fíjate en cómo se activa cada componente a partir del anterior.", o:[
+      ["Que todas sus proteínas están ya activas en el plasma esperando al microbio.",0,"Al revés: las más de 30 proteínas circulan inactivas."],
+      ["Que se une de forma no covalente a muchas superficies a la vez.",0,"Los fragmentos activos se unen covalentemente, y eso explica su localización, no la amplificación."],
+      ["Que es una proteólisis secuencial en cascada, en la que cada enzima activa muchas moléculas de la siguiente.",1,"Cada proteasa activada corta muchas moléculas del siguiente componente, de modo que la señal se multiplica en cada paso."],
+      ["Que los anticuerpos se multiplican al unirse a C1q.",0,"Los anticuerpos no se multiplican al unirse al complemento."],
+      ["Que el complemento se fabrica en grandes cantidades solo durante la infección.",0,"Las proteínas ya están en el plasma; la amplificación se debe a la cascada enzimática, no a una síntesis masiva."]]},
+    { q:"¿Qué tienen en común las vías clásica, de las lectinas y alternativa?", h:"Busca el punto en el que las tres se juntan.", o:[
+      ["Las tres necesitan anticuerpos unidos al microbio.",0,"Solo la vía clásica depende de anticuerpos; las otras dos son innatas."],
+      ["Las tres empiezan con la activación de C1q.",0,"C1q inicia solo la vía clásica; la de las lectinas empieza con MBL o ficolinas y la alternativa con C3b."],
+      ["Las tres convergen en la formación de una C3-convertasa.",1,"Aunque empiezan de forma distinta, todas generan una enzima que corta C3 en C3a y C3b, y desde ahí el camino es común."],
+      ["Las tres usan la misma convertasa de C3, C4b2a.",0,"C4b2a es la de las vías clásica y de las lectinas; la alternativa usa C3bBb."],
+      ["Las tres terminan obligatoriamente en la lisis del microbio.",0,"La lisis por el CAM es solo una de las tres consecuencias; también hay opsonización e inflamación."]]},
+    { q:"¿Cuáles son las tres consecuencias principales de la activación del complemento?", h:"Una afecta a la fagocitosis, otra a las células que llegan y otra a la membrana del microbio.", o:[
+      ["Neutralización de toxinas, cambio de isotipo y memoria inmunológica.",0,"Son funciones de los anticuerpos y de los linfocitos B, no consecuencias directas del complemento."],
+      ["Opsonización, reclutamiento de células inflamatorias y destrucción por el complejo de ataque a la membrana.",1,"C3b opsoniza, C3a y C5a atraen e inflaman, y C5b-9 forma el poro que lisa al microbio."],
+      ["Presentación de antígeno, coestimulación y producción de IL-2.",0,"Esas son las señales de activación del linfocito T, no funciones del complemento."],
+      ["Fiebre, producción de proteína C reactiva y leucocitosis.",0,"Son efectos de citocinas como IL-1 e IL-6, no las consecuencias principales del complemento."],
+      ["Degranulación de mastocitos, broncoconstricción y anafilaxia.",0,"Las anafilatoxinas pueden contribuir a algo de esto, pero no son las tres consecuencias principales."]]},
+    { q:"En la nomenclatura del complemento, ¿qué suele ocurrir con los fragmentos 'a' y 'b' tras el corte?", h:"Uno es pequeño y otro grande; piensa en cuál se queda pegado.", o:[
+      ["El fragmento 'a' es el grande y se une a la superficie; el 'b' se libera.",0,"Es al revés en la mayoría de los casos."],
+      ["El fragmento 'b' suele ser el grande y quedarse en la superficie, y el 'a' el pequeño que se libera y actúa en la inflamación.",1,"Por ejemplo, C3b se pega y opsoniza, y C3a se libera como anafilatoxina. La excepción es C2, cuyo fragmento activo en las diapositivas es C2a."],
+      ["Los dos fragmentos se liberan siempre al plasma.",0,"Los fragmentos b se unen covalentemente a la superficie."],
+      ["Los dos fragmentos permanecen unidos formando un dímero.",0,"Tras el corte se separan y tienen funciones distintas."],
+      ["Las letras indican el orden de descubrimiento, no el tamaño ni la función.",0,"El orden de descubrimiento explica los números (C1, C2…), no las letras a y b."]]}
+  ]},
+  { n:"2", t:"Receptores del complemento y PRR solubles", qs:[
+    { q:"¿Qué receptor del complemento actúa como correceptor del linfocito B y es además el receptor del virus de Epstein-Barr?", h:"Reconoce los fragmentos más degradados de C3 (C3d).", o:[
+      ["CR1 (CD35).",0,"CR1 une C3b y C4b; sirve para fagocitosis, transporte de inmunocomplejos y como cofactor del factor I."],
+      ["CR2 (CD21).",1,"CR2 une C3d y C3dg; en el linfocito B potencia la señal del BCR cuando el antígeno está cubierto de complemento, y el VEB lo usa para entrar."],
+      ["CR3 (CD11b/CD18).",0,"CR3 es una integrina de fagocitos que une iC3b; sirve para fagocitosis y adhesión."],
+      ["CR4 (CD11c/CD18).",0,"CR4 también es una integrina que une iC3b, en fagocitos."],
+      ["C1qR.",0,"El receptor de C1q no es el correceptor del B ni el receptor del VEB."]]},
+    { q:"¿Qué tienen en común CR3 y CR4?", h:"Fíjate en su estructura (CD11/CD18).", o:[
+      ["Son receptores de C3d en los linfocitos B.",0,"Eso es CR2."],
+      ["Son integrinas que reconocen iC3b y participan en la fagocitosis y la adhesión.",1,"Ambas comparten la cadena β2 (CD18), reconocen iC3b y están en fagocitos y NK."],
+      ["Son receptores acoplados a proteína G para C5a.",0,"El receptor de C5a es un GPCR, pero no es CR3 ni CR4."],
+      ["Son proteínas reguladoras que degradan C3b.",0,"Degradar C3b es función del factor I, con cofactores como CR1."],
+      ["Solo se expresan en eritrocitos.",0,"Los eritrocitos expresan CR1; CR3 y CR4 están en fagocitos."]]},
+    { q:"¿Por qué los eritrocitos son importantes para eliminar inmunocomplejos?", h:"Piensa en qué receptor del complemento tienen y por dónde circulan.", o:[
+      ["Porque fagocitan los inmunocomplejos con CR3.",0,"Los eritrocitos no fagocitan y no tienen CR3."],
+      ["Porque expresan CR1, se unen a los inmunocomplejos con C3b y los transportan al hígado y al bazo.",1,"Allí los macrófagos los retiran de la superficie del eritrocito."],
+      ["Porque producen C1-INH, que disuelve los inmunocomplejos.",0,"C1-INH inhibe C1r/C1s y MASP, no disuelve inmunocomplejos."],
+      ["Porque presentan el antígeno a los linfocitos T.",0,"Los eritrocitos no presentan antígeno."],
+      ["Porque tienen CD59, que destruye los inmunocomplejos.",0,"CD59 impide la formación del CAM, no destruye inmunocomplejos."]]},
+    { q:"¿Cuál de estas moléculas es un PRR soluble capaz de activar el complemento?", h:"Busca una lectina que circula por la sangre.", o:[
+      ["El receptor de manosa de los macrófagos.",0,"Es un PRR de membrana, no soluble, y no activa el complemento."],
+      ["La dectina-1.",0,"Es una lectina tipo C de membrana que reconoce β-glucanos."],
+      ["La lectina fijadora de manosa (MBL).",1,"La MBL circula por el plasma, reconoce azúcares microbianos y, con sus MASP, activa la vía de las lectinas."],
+      ["El TLR4.",0,"Es un PRR de membrana que reconoce LPS; no activa el complemento."],
+      ["El CR3.",0,"Es un receptor de complemento de membrana, no un PRR soluble."]]}
+  ]},
+  { n:"3", t:"La vía clásica", qs:[
+    { q:"¿Cuál es la forma principal de iniciar la vía clásica?", h:"Es la vía que conecta el complemento con la inmunidad humoral.", o:[
+      ["La unión de MBL a manosa de la superficie bacteriana.",0,"Eso inicia la vía de las lectinas."],
+      ["La hidrólisis espontánea del tioéster de C3.",0,"Eso inicia la vía alternativa."],
+      ["La unión de C1q a complejos antígeno–anticuerpo.",1,"C1q se une a las regiones Fc de IgM o IgG unidas al antígeno; también puede unirse a la PCR o a algunas superficies bacterianas."],
+      ["La unión del factor B a C3b.",0,"Es un paso de la vía alternativa."],
+      ["La activación de MASP-2 por las ficolinas.",0,"También es la vía de las lectinas."]]},
+    { q:"¿Por qué una sola IgM puede activar C1q, pero hacen falta al menos dos IgG?", h:"Piensa en cuántas regiones Fc ofrece cada anticuerpo y en que C1q necesita varias cabezas unidas a la vez.", o:[
+      ["Porque la IgG no tiene región Fc.",0,"La IgG sí tiene región Fc."],
+      ["Porque la IgM es pentamérica y, al unirse al antígeno en forma de 'grapa', ofrece varias Fc juntas para las cabezas de C1q.",1,"C1q solo se activa si varias de sus cabezas globulares se unen a la vez; una IgM pentamérica ya las ofrece, mientras que las IgG son monómeros y hacen falta dos próximas."],
+      ["Porque C1q solo reconoce las cadenas ligeras de la IgM.",0,"C1q se une a la región Fc de las cadenas pesadas, no a las cadenas ligeras."],
+      ["Porque la IgG libre en el plasma inhibe a C1q.",0,"Los anticuerpos libres simplemente no lo activan; no lo inhiben."],
+      ["Porque la IgM activa directamente C3 sin pasar por C1.",0,"La IgM también actúa a través de C1q."]]},
+    { q:"¿Cuál es el orden correcto de los primeros pasos de la vía clásica?", h:"C1q se une; luego se activan las dos proteasas de C1 por orden alfabético.", o:[
+      ["C1q se une, C1s activa a C1r, y C1r corta C4 y C2.",0,"El orden entre C1r y C1s está invertido: es C1r el que activa a C1s, y C1s el que corta C4 y C2."],
+      ["C1q se une, C1r se activa y activa a C1s, y C1s corta C4 y luego C2.",1,"C1r se autoactiva al unirse C1q, corta a C1s, y C1s es la proteasa que corta C4 y C2."],
+      ["C1q se une y corta directamente C3.",0,"C1q no tiene actividad enzimática; necesita a C1r y C1s, y C3 se corta más tarde por la convertasa."],
+      ["C1s corta C2, luego C1r corta C4 y C1q forma la convertasa.",0,"Ni el orden ni las funciones son correctos."],
+      ["C4 se une a C1q, C2 activa a C1r y C1s corta C5.",0,"Mezcla funciones: C1s corta C4 y C2, no C5."]]},
+    { q:"¿Qué es C4b2a?", h:"Se forma al juntarse los fragmentos grandes de C4 y de C2.", o:[
+      ["La convertasa de C5 de la vía alternativa.",0,"La convertasa de C5 alternativa es C3b2Bb."],
+      ["La convertasa de C3 de las vías clásica y de las lectinas.",1,"C4b se une a la superficie, C2a (la parte proteasa) se une a C4b, y el complejo corta C3 en C3a y C3b."],
+      ["El complejo de ataque a la membrana.",0,"El CAM es C5b-9."],
+      ["Un inhibidor de la vía clásica.",0,"Es una enzima activadora."],
+      ["La convertasa de C3 en fase fluida.",0,"La de fase fluida es C3(H2O)Bb."]]},
+    { q:"¿Qué permite que C4b y C3b se queden pegados a la superficie del microbio?", h:"Es un enlace químico que está escondido dentro de la molécula hasta que se corta.", o:[
+      ["Un dominio transmembrana que se inserta en la bicapa.",0,"Eso lo hacen C7 y C8 en la fase terminal, no C3b ni C4b."],
+      ["Un enlace tioéster interno que queda expuesto tras el corte y reacciona con grupos hidroxilo o amino de la superficie.",1,"Forma enlaces éster o amida covalentes; si reacciona con agua, el fragmento queda inactivo."],
+      ["Su unión a anticuerpos IgG de la superficie.",0,"Aunque haya anticuerpos, la unión de C3b a la superficie es covalente por el tioéster."],
+      ["Puentes de calcio con los fosfolípidos de la membrana.",0,"La unión dependiente de calcio es típica de la MBL con los azúcares, no de C3b."],
+      ["La properdina, que actúa como pegamento.",0,"La properdina estabiliza la convertasa C3bBb, no pega C3b a la superficie."]]},
+    { q:"¿Qué ocurre si el tioéster expuesto de C3b reacciona con el agua en lugar de con una superficie?", h:"Recuerda que este mecanismo evita que el complemento se extienda por toda la sangre.", o:[
+      ["C3b se convierte en C5b.",0,"C3b nunca se convierte en C5b."],
+      ["C3b se hidroliza y queda inactivo en el plasma.",1,"Así el complemento solo se deposita donde se activa y no daña otras superficies lejanas."],
+      ["C3b forma un poro en la membrana del eritrocito.",0,"C3b no forma poros; eso lo hace el CAM."],
+      ["C3b se une a C1q y reinicia la vía clásica.",0,"No ocurre así."],
+      ["C3b se vuelve más activo y amplifica la cascada.",0,"Al revés: queda inactivo."]]},
+    { q:"¿Qué fragmento actúa como la principal opsonina e inicia además la amplificación por la vía alternativa?", h:"Es el fragmento grande de C3.", o:[
+      ["C3a.",0,"C3a es una anafilatoxina de actividad intermedia; se libera, no opsoniza."],
+      ["C4a.",0,"C4a es una anafilatoxina débil."],
+      ["C3b.",1,"Se deposita en gran cantidad sobre el microbio, lo reconocen los fagocitos por CR1, y además une factor B e inicia la vía alternativa."],
+      ["C2b.",0,"C2b es precursor de una cinina vasoactiva."],
+      ["C5a.",0,"C5a es la anafilatoxina más potente y quimiotáctica, pero no es opsonina."]]}
+  ]},
+  { n:"4", t:"La vía de las lectinas", qs:[
+    { q:"¿Qué diferencia principal hay entre la vía de las lectinas y la vía clásica?", h:"Piensa en qué reconoce la molécula iniciadora.", o:[
+      ["La vía de las lectinas genera una convertasa de C3 distinta, C3bBb.",0,"Genera la misma convertasa que la clásica, C4b2a."],
+      ["La vía de las lectinas no necesita anticuerpos: MBL y ficolinas reconocen directamente azúcares del microbio.",1,"Por eso es una vía de la inmunidad innata, mientras que la clásica depende sobre todo de anticuerpos."],
+      ["La vía de las lectinas no corta C4.",0,"MASP-2 corta C4 y C2 igual que C1s."],
+      ["La vía de las lectinas solo actúa dentro de las células.",0,"Actúa en el plasma, sobre la superficie del microbio."],
+      ["La vía de las lectinas termina en C3 y no forma el CAM.",0,"Continúa como la clásica hasta el CAM."]]},
+    { q:"¿Qué enzima corta C4 y C2 en la vía de las lectinas?", h:"Es una proteasa de serina asociada a MBL y ficolinas.", o:[
+      ["C1s.",0,"C1s lo hace en la vía clásica."],
+      ["Factor D.",0,"El factor D corta el factor B en la vía alternativa."],
+      ["MASP-2.",1,"MBL y ficolinas circulan con MASP-1 y MASP-2; al unirse al microbio se activa MASP-2, que corta C4 y C2."],
+      ["Factor I.",0,"El factor I degrada C3b y C4b; es un regulador."],
+      ["Caspasa-1.",0,"La caspasa-1 actúa en el inflamasoma, no en el complemento."]]},
+    { q:"¿Cómo consigue la MBL unirse a los microbios y no a nuestras propias células, si cada dominio CRD une los azúcares con muy poca afinidad?", h:"La clave está en sumar muchas uniones débiles a la vez.", o:[
+      ["Porque cada CRD tiene una afinidad altísima por la manosa.",0,"La afinidad de un solo CRD es muy débil."],
+      ["Porque nuestras células no tienen manosa en absoluto.",0,"También tenemos manosa, pero colocada de otra forma."],
+      ["Porque sus múltiples CRD solo se unen con fuerza cuando encuentran azúcares con el espaciamiento típico de las bacterias, lo que aumenta la avidez.",1,"La suma de muchas uniones débiles bien colocadas da una unión fuerte; el espaciamiento de nuestros azúcares no encaja."],
+      ["Porque la MBL necesita anticuerpos para reconocer al microbio.",0,"No necesita anticuerpos."],
+      ["Porque se une a ácido siálico de los microbios.",0,"El ácido siálico es típico de nuestras células y, de hecho, dificulta la unión."]]},
+    { q:"¿Qué relación hay entre la vía de las lectinas y la respuesta de fase aguda?", h:"Piensa en qué órgano fabrica la MBL y qué citocina lo estimula.", o:[
+      ["La fase aguda bloquea la producción de MBL.",0,"Al contrario, la aumenta."],
+      ["La IL-6 producida por los macrófagos hace que el hígado aumente la síntesis de MBL, ficolinas y surfactantes, que actúan como PRR solubles.",1,"La MBL es una proteína de fase aguda: durante la infección hay más y se activa más la vía de las lectinas."],
+      ["La MBL se produce en los linfocitos B durante la fase aguda.",0,"Se sintetiza en el hígado."],
+      ["La fase aguda convierte la MBL en C1q.",0,"Son proteínas distintas."],
+      ["La MBL induce la fiebre actuando sobre el hipotálamo.",0,"La fiebre la producen citocinas como IL-1, TNF e IL-6."]]},
+    { q:"¿Qué tienen en común C1q, la MBL y las ficolinas?", h:"Fíjate en su forma y en lo que llevan asociado.", o:[
+      ["Las tres reconocen anticuerpos.",0,"Solo C1q reconoce anticuerpos; MBL y ficolinas reconocen azúcares."],
+      ["Las tres tienen cabezas de reconocimiento y colas de tipo colágeno, y llevan proteasas de serina asociadas.",1,"C1q lleva C1r y C1s; MBL y ficolinas llevan MASP-1 y MASP-2. Las tres pueden iniciar el complemento."],
+      ["Las tres son proteínas de membrana de los macrófagos.",0,"Son proteínas solubles del plasma."],
+      ["Las tres cortan directamente C3.",0,"Ninguna corta C3 directamente; activan proteasas que cortan C4 y C2."],
+      ["Las tres pertenecen a la vía alternativa.",0,"C1q es de la clásica y MBL y ficolinas de la de las lectinas."]]}
+  ]},
+  { n:"5", t:"La vía alternativa", qs:[
+    { q:"¿Qué permite que la vía alternativa esté siempre 'vigilando' sin necesidad de anticuerpos?", h:"Es un fenómeno espontáneo y constante del componente C3.", o:[
+      ["La unión continua de C1q a la proteína C reactiva.",0,"Eso pertenece a la vía clásica."],
+      ["La hidrólisis espontánea y lenta del tioéster de C3 en el plasma, que genera continuamente un poco de C3b.",1,"Es el 'tick-over': se forma C3(H2O), que actúa como C3b y fabrica una pequeña cantidad de convertasa en fase fluida."],
+      ["La secreción constante de properdina por los linfocitos T.",0,"La properdina la producen los neutrófilos y estabiliza la convertasa."],
+      ["La presencia permanente de C5b en la membrana de las bacterias.",0,"C5b aparece al final de la cascada."],
+      ["La activación constante de MASP-2.",0,"MASP-2 es de la vía de las lectinas."]]},
+    { q:"¿Cuál es el papel del factor D en la vía alternativa?", h:"Es una proteasa de serina que actúa sobre otro factor cuando está unido a C3b.", o:[
+      ["Estabiliza la convertasa C3bBb.",0,"Eso lo hace la properdina (factor P)."],
+      ["Corta el factor B unido a C3b en Ba y Bb.",1,"Así se forma C3bBb, la convertasa de C3 de la vía alternativa."],
+      ["Degrada C3b para inactivarlo.",0,"Eso lo hace el factor I, con cofactores."],
+      ["Forma el poro del CAM.",0,"El poro lo forma C9 polimerizado."],
+      ["Acelera la disociación de la convertasa.",0,"Eso lo hacen reguladores como DAF y el factor H."]]},
+    { q:"¿Qué ocurriría con la vía alternativa si faltara la properdina?", h:"Recuerda que la convertasa de esta vía dura muy poco.", o:[
+      ["Se activaría más, porque la properdina es un inhibidor.",0,"La properdina es un regulador positivo, no un inhibidor."],
+      ["La convertasa C3bBb sería muy inestable y la vía se amplificaría mucho peor sobre los microbios.",1,"La properdina estabiliza C3bBb en la superficie microbiana; sin ella, la convertasa se deshace enseguida."],
+      ["No se podría cortar el factor B.",0,"Eso depende del factor D."],
+      ["No se formaría C3(H2O).",0,"La hidrólisis espontánea de C3 no depende de la properdina."],
+      ["La vía clásica dejaría de funcionar.",0,"La vía clásica no necesita properdina."]]},
+    { q:"¿Por qué la vía alternativa avanza sobre los microbios pero no sobre nuestras células sanas?", h:"Piensa en qué tienen nuestras células en su superficie que los microbios no tienen.", o:[
+      ["Porque nuestras células no tienen grupos hidroxilo para unir C3b.",0,"Sí los tienen; C3b se puede pegar a ellas."],
+      ["Porque nuestras células expresan proteínas reguladoras que inactivan C3b y deshacen la convertasa, y los microbios no.",1,"Factor H, DAF, MCP, CR1 y factor I frenan la cascada sobre lo propio."],
+      ["Porque los microbios fabrican su propio factor B.",0,"El factor B es nuestro, está en el plasma."],
+      ["Porque la vía alternativa necesita anticuerpos contra el microbio.",0,"No los necesita."],
+      ["Porque C3 solo se hidroliza cerca de las bacterias.",0,"La hidrólisis es espontánea en todo el plasma."]]},
+    { q:"¿Por qué se dice que la vía alternativa amplifica a las otras dos vías?", h:"Piensa en qué produce la convertasa de las vías clásica y de las lectinas.", o:[
+      ["Porque produce anticuerpos.",0,"El complemento no produce anticuerpos."],
+      ["Porque el C3b generado por cualquier vía puede unir factor B y formar más convertasas C3bBb, creando un bucle.",1,"Cada C3b depositado puede iniciar nuevas convertasas, de modo que la cantidad de C3b crece muy deprisa."],
+      ["Porque activa C1q.",0,"La vía alternativa no activa C1q."],
+      ["Porque inhibe los reguladores del complemento.",0,"No los inhibe; simplemente los microbios no los tienen."],
+      ["Porque produce más MBL.",0,"La MBL la produce el hígado."]]},
+    { q:"¿Por qué las convertasas C4b2a y C3bBb se parecen tanto?", h:"Compara sus piezas y la zona del genoma donde están sus genes.", o:[
+      ["Porque C2 y el factor B son la misma proteína.",0,"Son proteínas distintas, aunque parecidas."],
+      ["Porque C4b es parecido a C3b y C2 es parecido al factor B, y los genes de C4, C2 y factor B están juntos en la región de clase III del MHC.",1,"Son proteínas homólogas que ejercen la misma función en vías distintas."],
+      ["Porque ambas necesitan properdina.",0,"Solo la alternativa necesita properdina."],
+      ["Porque las dos las inicia C1q.",0,"La alternativa no empieza con C1q."],
+      ["Porque son la misma enzima con nombres distintos.",0,"Tienen composición diferente."]]}
+  ]},
+  { n:"6", t:"Convertasas de C5 y complejo de ataque a la membrana", qs:[
+    { q:"¿Cómo se forma la convertasa de C5 a partir de la convertasa de C3?", h:"Basta con añadir una pieza más que la propia convertasa fabrica.", o:[
+      ["Se le une una molécula de C5a.",0,"C5a es un producto, no forma parte de la convertasa."],
+      ["Se le une una molécula más de C3b, que es la que capta a C5.",1,"C4b2a pasa a ser C4b2a3b, y C3bBb pasa a ser C3b2Bb; C5 se une a ese C3b y se corta."],
+      ["Se le une C1q.",0,"C1q solo actúa al inicio de la vía clásica."],
+      ["Se le une el factor H.",0,"El factor H es un regulador que deshace convertasas."],
+      ["Pierde el componente C2a o Bb.",0,"Sin C2a o Bb no podría cortar; son la parte enzimática."]]},
+    { q:"¿Qué diferencia la fase terminal del complemento de las fases anteriores?", h:"Piensa en si en esta fase se corta alguna proteína.", o:[
+      ["En la fase terminal se cortan proteínas más deprisa.",0,"En esta fase ya no se cortan proteínas."],
+      ["La fase terminal no es proteolítica: los componentes se unen entre sí y cambian de conformación hasta formar el poro.",1,"Tras el corte de C5, C6, C7, C8 y C9 se ensamblan sin ser cortados."],
+      ["La fase terminal ocurre dentro del fagocito.",0,"Ocurre en la membrana del microbio."],
+      ["La fase terminal solo la inicia la vía clásica.",0,"Las tres vías llegan a ella."],
+      ["La fase terminal produce C3b.",0,"C3b se produce antes, en la fase de convertasa de C3."]]},
+    { q:"¿Qué componente permite que el complejo C5b67 se inserte en la membrana?", h:"Es el último componente de ese complejo y cambia de forma.", o:[
+      ["C5b, por su tioéster.",0,"C5 no tiene tioéster."],
+      ["C6, por ser una proteasa.",0,"C6 no es una proteasa."],
+      ["C7, que al cambiar de conformación expone dominios hidrófobos.",1,"Los dominios hidrófobos de C7 se meten en la bicapa lipídica y anclan el complejo."],
+      ["C9, que ya está unido.",0,"C9 se une después de C8."],
+      ["C3b, que lo arrastra a la membrana.",0,"C3b no forma parte del CAM."]]},
+    { q:"¿Qué componente forma el poro del complejo de ataque a la membrana?", h:"Se une al final y lo hace en muchas copias.", o:[
+      ["C5b solo.",0,"C5b inicia el ensamblaje, pero no forma el poro."],
+      ["C8, que forma por sí solo un poro de 100 Å.",0,"C5b-8 forma un poro pequeño con daño moderado; el poro grande lo forma C9."],
+      ["Entre 10 y 16 moléculas de C9 polimerizadas.",1,"Forman un tubo de unos 100 Å que rompe el equilibrio osmótico del microbio."],
+      ["El factor B unido a C3b.",0,"Es la convertasa alternativa, no el poro."],
+      ["La perforina del plasma.",0,"La perforina la liberan CTL y NK, no está en el plasma."]]},
+    { q:"¿Por qué muere el microbio cuando se forma el CAM en su membrana?", h:"Piensa en lo que entra por el poro.", o:[
+      ["Porque el CAM activa la apoptosis por caspasas.",0,"La muerte es osmótica, no por apoptosis."],
+      ["Porque por el poro entran agua e iones, la célula pierde su equilibrio osmótico, se hincha y se rompe.",1,"Es la lisis osmótica."],
+      ["Porque el CAM degrada su ADN.",0,"El CAM no actúa sobre el ADN."],
+      ["Porque el CAM bloquea la síntesis de proteínas del microbio.",0,"Eso lo hace la PKR en el estado antiviral."],
+      ["Porque el CAM lo marca para la fagocitosis.",0,"El marcaje para fagocitosis lo hace C3b."]]},
+    { q:"¿Qué relación hay entre C9 y la perforina?", h:"Compara cómo actúan los linfocitos citotóxicos y el CAM.", o:[
+      ["La perforina es un fragmento de C9.",0,"Son proteínas distintas."],
+      ["Son proteínas homólogas que polimerizan en la membrana formando poros.",1,"La perforina de CTL y NK forma lesiones de unos 160 Å, de forma parecida al poli-C9 del CAM (unos 100 Å)."],
+      ["La perforina inhibe la formación del CAM.",0,"El inhibidor del CAM en nuestras células es CD59."],
+      ["C9 activa a los CTL.",0,"C9 no activa linfocitos."],
+      ["Las dos son anafilatoxinas.",0,"Las anafilatoxinas son C3a, C4a y C5a."]]}
+  ]},
+  { n:"7", t:"Regulación del complemento", qs:[
+    { q:"¿Por qué el complemento necesita proteínas reguladoras en nuestras células?", h:"Piensa en lo que hace el C3 continuamente y dónde puede pegarse.", o:[
+      ["Porque sin ellas el complemento no se activaría nunca.",0,"Sin reguladores se activaría de más, no de menos."],
+      ["Porque el C3 se activa de forma continua y el C3b puede pegarse a cualquier superficie, incluidas nuestras células.",1,"Los reguladores impiden que la cascada avance sobre lo propio y la detienen al eliminar el patógeno."],
+      ["Porque los microbios fabrican activadores del complemento.",0,"El problema es nuestro propio C3b, no activadores microbianos."],
+      ["Porque el complemento solo actúa sobre células propias.",0,"Actúa sobre microbios; los reguladores protegen lo propio."],
+      ["Porque los anticuerpos se unen a nuestras células constantemente.",0,"No es la razón principal."]]},
+    { q:"¿Qué hace el inhibidor de C1 (C1-INH)?", h:"Actúa al principio de dos de las vías.", o:[
+      ["Impide la polimerización de C9.",0,"Eso lo hace CD59."],
+      ["Bloquea C1r, C1s y las MASP, frenando el inicio de las vías clásica y de las lectinas.",1,"Se comporta como un sustrato falso, queda unido a las proteasas y las inactiva. Su déficit causa angioedema hereditario."],
+      ["Degrada C3b con ayuda de cofactores.",0,"Eso lo hace el factor I."],
+      ["Estabiliza la convertasa alternativa.",0,"Eso lo hace la properdina."],
+      ["Acelera la disociación de C3bBb.",0,"Eso lo hacen DAF, CR1 y factor H."]]},
+    { q:"¿Qué tienen en común DAF, MCP, CR1 y el factor H?", h:"Actúan sobre las convertasas de C3.", o:[
+      ["Impiden la formación del CAM.",0,"Eso lo hace CD59."],
+      ["Se unen a C3b o C4b e impiden que se formen las convertasas o aceleran su disociación.",1,"Desplazan a C2a o a Bb; además MCP, CR1 y factor H actúan como cofactores del factor I."],
+      ["Son anafilatoxinas.",0,"No; son reguladores."],
+      ["Activan la vía de las lectinas.",0,"No activan, regulan."],
+      ["Son receptores de quimiocinas.",0,"No tienen relación con las quimiocinas."]]},
+    { q:"¿Qué necesita el factor I para degradar C3b y C4b?", h:"No puede hacerlo solo.", o:[
+      ["Calcio y properdina.",0,"La properdina hace lo contrario: estabiliza la convertasa."],
+      ["Cofactores como CR1, MCP, C4bp o el factor H.",1,"El factor I es una proteasa que solo corta C3b o C4b cuando están unidos a uno de estos cofactores."],
+      ["La convertasa de C5.",0,"No la necesita."],
+      ["Anticuerpos IgM.",0,"No depende de anticuerpos."],
+      ["La polimerización de C9.",0,"No tiene relación con el CAM."]]},
+    { q:"La properdina aparece en la lista de proteínas reguladoras. ¿En qué se diferencia de las demás?", h:"Piensa en si frena o favorece la cascada.", o:[
+      ["En que actúa sobre el CAM.",0,"Actúa sobre la convertasa C3bBb."],
+      ["En que es un regulador positivo: estabiliza la convertasa C3bBb en vez de frenarla.",1,"El resto de reguladores frenan; la properdina favorece la amplificación sobre los microbios."],
+      ["En que solo está en la membrana de los eritrocitos.",0,"Es una proteína plasmática producida por neutrófilos."],
+      ["En que degrada C4b.",0,"Eso lo hace el factor I."],
+      ["En que bloquea C1r y C1s.",0,"Eso es C1-INH."]]}
+  ]},
+  { n:"8", t:"Funciones efectoras del complemento", qs:[
+    { q:"¿Cómo favorece C3b la fagocitosis?", h:"El fagocito tiene un receptor que lo reconoce.", o:[
+      ["Rompiendo la membrana del microbio.",0,"Eso lo hace el CAM."],
+      ["Recubriendo al microbio para que el fagocito lo reconozca con CR1 (y con CR3 y CR4 vía iC3b) y lo ingiera.",1,"Es la opsonización; después el microbio se mata en el fagolisosoma con ROS, NO y enzimas."],
+      ["Atrayendo a los neutrófilos por quimiotaxis.",0,"Eso lo hace sobre todo C5a."],
+      ["Activando la síntesis de anticuerpos en el fagocito.",0,"Los fagocitos no fabrican anticuerpos."],
+      ["Aumentando la permeabilidad vascular.",0,"Eso lo hacen las anafilatoxinas."]]},
+    { q:"¿Qué efecto tienen las anafilatoxinas C3a, C4a y C5a?", h:"Actúan sobre los vasos sanguíneos y los leucocitos.", o:[
+      ["Forman poros en la membrana del microbio.",0,"Eso lo hace el CAM."],
+      ["Aumentan la permeabilidad vascular y las moléculas de adhesión, y reclutan y activan leucocitos.",1,"Sale líquido con anticuerpos y complemento, y llegan macrófagos, neutrófilos y linfocitos. La más potente es C5a."],
+      ["Inactivan el C3b.",0,"Eso lo hace el factor I."],
+      ["Transportan inmunocomplejos al bazo.",0,"Eso lo hacen los eritrocitos con CR1."],
+      ["Inhiben la inflamación.",0,"Son proinflamatorias."]]},
+    { q:"¿Cuál es el orden de potencia de las anafilatoxinas?", h:"La de C5 es la más potente y la de C4 la más débil.", o:[
+      ["C3a > C4a > C5a.",0,"C5a es la más potente."],
+      ["C4a > C3a > C5a.",0,"C4a es la más débil."],
+      ["C5a > C3a > C4a.",1,"C5a es además quimiotáctica; C3a tiene actividad intermedia y C4a débil."],
+      ["Todas tienen la misma potencia.",0,"Tienen potencias distintas."],
+      ["C3a > C5a > C4a.",0,"C5a supera a C3a."]]},
+    { q:"¿En qué consiste la 'inhibición de la inmunoprecipitación' que produce el complemento?", h:"Piensa en qué les pasaría a los inmunocomplejos si crecieran mucho.", o:[
+      ["En que el complemento impide que se formen anticuerpos.",0,"No impide la formación de anticuerpos."],
+      ["En que C3b se une a los inmunocomplejos e impide que crezcan y precipiten en los tejidos, facilitando su eliminación.",1,"Después los eritrocitos con CR1 los transportan y los macrófagos los retiran."],
+      ["En que el CAM destruye los anticuerpos.",0,"El CAM actúa sobre membranas, no sobre anticuerpos."],
+      ["En que C1-INH disuelve los precipitados.",0,"No es su función."],
+      ["En que la properdina bloquea a los anticuerpos.",0,"La properdina no actúa sobre anticuerpos."]]},
+    { q:"¿Por qué se dice que el complemento es la interfase entre la inmunidad innata y la adaptativa?", h:"Busca la opción que mencione funciones en las dos ramas.", o:[
+      ["Porque solo actúa cuando hay anticuerpos.",0,"También actúa sin anticuerpos (lectinas y alternativa)."],
+      ["Porque participa en la defensa innata (opsonización, lisis, inflamación) y también potencia la adaptativa (respuesta de anticuerpos a través de CR2, respuesta T y memoria).",1,"Además retira inmunocomplejos y células apoptóticas, contribuyendo a la homeostasis."],
+      ["Porque lo producen los linfocitos T.",0,"Se produce sobre todo en el hígado."],
+      ["Porque presenta antígenos a los linfocitos.",0,"No presenta antígenos."],
+      ["Porque convierte a los macrófagos en linfocitos.",0,"No es posible."]]},
+    { q:"¿Cómo responde el complemento ante una célula apoptótica?", h:"Hay que retirarla sin provocar una gran inflamación.", o:[
+      ["La lisa con el CAM produciendo mucha inflamación.",0,"Sobre células apoptóticas la lisis y la inflamación están atenuadas."],
+      ["La opsoniza para que se elimine, con señales inflamatorias y lisis atenuadas.",1,"Así se retiran los restos celulares sin dañar el tejido."],
+      ["La ignora por completo.",0,"Sí la reconoce y la opsoniza."],
+      ["La protege con properdina.",0,"La properdina no protege células."],
+      ["La convierte en un inmunocomplejo.",0,"No es lo que ocurre."]]}
+  ]},
+  { n:"9", t:"Patología del complemento", qs:[
+    { q:"Un paciente con déficit de C1, C2 o C4 tiene sobre todo…", h:"Estas proteínas son clave para limpiar inmunocomplejos.", o:[
+      ["Infecciones solo por Neisseria.",0,"Eso es típico de los déficits de C5 a C9."],
+      ["Enfermedad por inmunocomplejos, como el lupus.",1,"Sin la vía clásica temprana no se eliminan bien los inmunocomplejos ni las células apoptóticas."],
+      ["Angioedema hereditario.",0,"Se debe al déficit de C1-INH, no de C1."],
+      ["Hemoglobinuria paroxística nocturna.",0,"Se relaciona con la falta de reguladores de membrana en los eritrocitos."],
+      ["Ausencia de linfocitos T.",0,"Eso es la X-SCID u otras inmunodeficiencias celulares."]]},
+    { q:"¿Qué sugiere que los déficits de C5 a C9 solo produzcan infecciones por Neisseria?", h:"Piensa en qué función depende de C5 a C9.", o:[
+      ["Que la opsonización con C3b es inútil frente a cualquier bacteria.",0,"La opsonización sigue funcionando en estos pacientes y protege frente a muchas bacterias."],
+      ["Que la lisis por el CAM es importante sobre todo frente a Neisseria.",1,"Frente a otras bacterias bastan la opsonización y la inflamación; frente a Neisseria el CAM es imprescindible."],
+      ["Que Neisseria fabrica C5 a C9.",0,"No los fabrica."],
+      ["Que C5 a C9 activan los linfocitos B.",0,"No es su función."],
+      ["Que Neisseria solo se elimina por fagocitosis.",0,"Al contrario: depende mucho del CAM."]]},
+    { q:"¿Por qué el déficit de C3 es especialmente grave?", h:"Piensa en dónde convergen las tres vías.", o:[
+      ["Porque C3 solo participa en la vía clásica.",0,"Participa en las tres."],
+      ["Porque C3 es el punto donde convergen todas las vías, así que se pierden opsonización, amplificación y formación del CAM.",1,"Los pacientes sufren infecciones por bacterias piógenas y Neisseria y a veces enfermedad por inmunocomplejos."],
+      ["Porque C3 es un regulador.",0,"No es regulador; es el componente central."],
+      ["Porque C3 forma el poro del CAM.",0,"El poro lo forma C9."],
+      ["Porque sin C3 no hay anticuerpos.",0,"Los anticuerpos se siguen produciendo, aunque con peor ayuda."]]},
+    { q:"¿Sobre qué componente actúa el eculizumab, usado en la hemoglobinuria paroxística nocturna?", h:"Impide la formación del CAM desde su inicio.", o:[
+      ["C3.",0,"Los inhibidores de C3 son otros, como la compstatina."],
+      ["C5.",1,"Es un anticuerpo anti-C5 que impide su corte y, por tanto, la formación del CAM sobre los eritrocitos."],
+      ["C1q.",0,"No actúa sobre C1q."],
+      ["Factor B.",0,"No actúa sobre el factor B."],
+      ["C9.",0,"Actúa antes, sobre C5."]]}
+  ]}
+  ]
+},
+"T13": {
+  titulo: "Tema 13 · Citocinas, quimiocinas y sus receptores",
+  puntos: [
+  { n:"1", t:"La comunicación en el sistema inmunitario", qs:[
+    { q:"¿Qué significa la idea de que «el contexto define el resultado» en la comunicación por citocinas?", h:"Piensa en si una citocina tiene siempre el mismo efecto.", o:[
+      ["Que cada citocina solo puede actuar sobre un tipo celular.",0,"Muchas citocinas actúan sobre varios tipos celulares."],
+      ["Que la misma citocina puede producir efectos distintos según la célula que la recibe y las otras señales presentes.",1,"El efecto depende de quién tiene el receptor y de la combinación de señales; por eso no hay un efecto fijo."],
+      ["Que las citocinas solo actúan durante la inflamación.",0,"Hay citocinas reguladoras, hematopoyéticas y homeostáticas que actúan sin inflamación."],
+      ["Que el efecto de una citocina depende solo de su concentración en sangre.",0,"La concentración influye, pero también el receptor y el resto de señales."],
+      ["Que las citocinas sustituyen al reconocimiento por los PRR.",0,"Los PRR detectan el peligro; las citocinas comunican lo detectado."]]},
+    { q:"¿Por qué no es correcto considerar «citocina» como sinónimo de «inflamación»?", h:"Recuerda los distintos tipos de citocinas según su efecto.", o:[
+      ["Porque las citocinas solo actúan en la inmunidad adaptativa.",0,"Actúan en la innata y en la adaptativa."],
+      ["Porque hay citocinas activadoras, pero también reguladoras e inhibitorias, y quimiocinas dedicadas a la migración.",1,"Por ejemplo, la IL-10 y el TGF-β frenan la respuesta."],
+      ["Porque las citocinas no producen nunca fiebre.",0,"Algunas, como IL-1, TNF e IL-6, sí producen fiebre."],
+      ["Porque todas las citocinas son antiinflamatorias.",0,"Muchas son proinflamatorias."],
+      ["Porque las citocinas solo las fabrican los linfocitos.",0,"También las fabrican células innatas y del tejido."]]},
+    { q:"¿Qué célula ocupa el centro de la red de comunicación por citocinas, dando instrucciones a casi todas las demás?", h:"Es un linfocito T del tipo colaborador.", o:[
+      ["El neutrófilo.",0,"El neutrófilo responde a citocinas, pero no coordina la red."],
+      ["El linfocito T colaborador (Th).",1,"Con distintas citocinas activa a B, CTL, macrófagos, eosinófilos, mastocitos, NK y médula ósea."],
+      ["El eritrocito.",0,"No participa en la red de citocinas."],
+      ["La célula plasmática.",0,"Fabrica anticuerpos, no coordina la red."],
+      ["El mastocito.",0,"Responde a la red, pero no es su centro."]]},
+    { q:"En el ejemplo de la herida infectada, ¿qué papel tiene la CXCL8 liberada por el macrófago?", h:"Es una quimiocina; piensa en qué células recluta.", o:[
+      ["Produce fiebre actuando sobre el hipotálamo.",0,"Eso lo hacen sobre todo IL-1, TNF e IL-6."],
+      ["Activa a los linfocitos T en el ganglio.",0,"Eso lo hace la presentación de antígeno y la IL-2."],
+      ["Guía la migración de los neutrófilos desde la sangre hasta el foco.",1,"El TNF y la IL-1 activan el endotelio y la CXCL8 marca el camino."],
+      ["Frena la respuesta junto con los Treg.",0,"El freno lo ponen los Treg con la IL-10."],
+      ["Induce el estado antiviral en las células vecinas.",0,"Eso lo hace el interferón tipo I."]]}
+  ]},
+  { n:"2", t:"Las citocinas: definición, propiedades y funciones", qs:[
+    { q:"¿Por qué las citocinas pueden actuar a concentraciones muy bajas?", h:"Piensa en la fuerza con la que se unen a su receptor.", o:[
+      ["Porque se almacenan en grandes cantidades en la célula.",0,"La mayoría no se almacenan; se fabrican al activarse la célula."],
+      ["Porque sus receptores tienen una afinidad muy alta.",1,"Basta muy poca citocina para ocupar suficientes receptores y desencadenar la respuesta."],
+      ["Porque entran en el núcleo directamente.",0,"Las citocinas no entran en la célula; actúan sobre receptores de membrana."],
+      ["Porque tienen una vida media muy larga.",0,"Tienen una vida media corta."],
+      ["Porque actúan siempre de forma endocrina.",0,"La mayoría actúan de forma local."]]},
+    { q:"La IL-2 que fabrica un linfocito T activado actúa sobre ese mismo linfocito. ¿Qué modo de acción es este?", h:"La célula productora es también la diana.", o:[
+      ["Endocrino.",0,"Endocrino es por la sangre sobre dianas lejanas."],
+      ["Paracrino.",0,"Paracrino es sobre células vecinas."],
+      ["Autocrino.",1,"La propia célula productora expresa el receptor y responde a su citocina."],
+      ["Por contacto.",0,"Por contacto es cuando el ligando sigue anclado a la membrana, como CD40L–CD40."],
+      ["Yuxtacrino a distancia.",0,"No es un modo de acción descrito en el tema."]]},
+    { q:"IL-2, IL-4 e IL-5 inducen todas la proliferación del linfocito B. ¿Qué propiedad ilustra este ejemplo?", h:"Varias citocinas, mismo efecto.", o:[
+      ["Pleiotropismo.",0,"Pleiotropismo es una citocina con efectos distintos en células distintas."],
+      ["Redundancia.",1,"Varias citocinas distintas producen el mismo efecto; por eso a veces una cubre la falta de otra."],
+      ["Sinergia.",0,"Sinergia es que juntas hagan más que la suma."],
+      ["Antagonismo.",0,"Antagonismo es que una bloquee a otra."],
+      ["Cascada.",0,"Cascada es que una induzca la producción de otra."]]},
+    { q:"El IFN-γ bloquea el cambio de isotipo a IgE que induce la IL-4. ¿Qué propiedad es?", h:"Una citocina se opone al efecto de otra.", o:[
+      ["Sinergia.",0,"En la sinergia se potencian, no se bloquean."],
+      ["Redundancia.",0,"En la redundancia hacen lo mismo."],
+      ["Antagonismo.",1,"Una citocina inhibe el efecto de otra."],
+      ["Pleiotropismo.",0,"No se trata de efectos distintos de una misma citocina."],
+      ["Cascada.",0,"No se trata de que una induzca a otra."]]},
+    { q:"¿Por qué se dice que la red de citocinas «no es una cadena lineal»?", h:"Recuerda las cinco propiedades.", o:[
+      ["Porque cada citocina actúa sobre una única célula y en un único paso.",0,"Ocurre justo lo contrario."],
+      ["Porque por pleiotropismo, redundancia, sinergia, antagonismo y cascadas, el resultado depende de la combinación de citocinas y receptores.",1,"No hay un orden fijo de causa y efecto, sino una red de interacciones."],
+      ["Porque las citocinas actúan siempre al azar.",0,"Su efecto está regulado; no es aleatorio."],
+      ["Porque las citocinas no tienen receptores específicos.",0,"Sí tienen receptores específicos."],
+      ["Porque solo actúan en el ganglio linfático.",0,"Actúan en muchos tejidos."]]},
+    { q:"¿Cuál de estos mecanismos actúa como freno de la respuesta a citocinas?", h:"Busca una molécula que ocupa o atrapa sin dar señal.", o:[
+      ["El aumento de la expresión del receptor.",0,"Aumentar el receptor sensibiliza, no frena."],
+      ["Un receptor señuelo, que atrapa la citocina sin transmitir señal.",1,"También frenan los antagonistas como el IL-1Ra, las citocinas reguladoras y los SOCS."],
+      ["La activación de JAK.",0,"La activación de JAK transmite la señal."],
+      ["La producción de IL-2.",0,"La IL-2 estimula la proliferación de linfocitos."],
+      ["La fiebre.",0,"Es un efecto de las citocinas, no un freno."]]}
+  ]},
+  { n:"3", t:"Nomenclatura y clasificación", qs:[
+    { q:"¿Qué indica el número de una interleucina, por ejemplo IL-17?", h:"Piensa en cómo se fueron nombrando.", o:[
+      ["Su peso molecular.",0,"No tiene relación con el peso molecular."],
+      ["El orden en que se descubrió, sin decir nada de su función.",1,"Por eso el nombre orienta pero no define lo que hace la citocina."],
+      ["El número de cadenas de su receptor.",0,"No tiene relación con el receptor."],
+      ["La célula que la produce.",0,"El número no indica la célula productora."],
+      ["Su potencia inflamatoria.",0,"No es una escala de potencia."]]},
+    { q:"¿Por qué la clasificación por la familia del receptor es la más útil?", h:"Piensa en qué permite predecir la estructura del receptor.", o:[
+      ["Porque agrupa las citocinas por su peso molecular.",0,"No se basa en el peso."],
+      ["Porque la estructura del receptor permite predecir qué vía de señalización se activa dentro de la célula.",1,"Por ejemplo, los receptores tipo I y II usan JAK–STAT y los de IL-1 usan MyD88."],
+      ["Porque indica qué célula produce cada citocina.",0,"No dice nada de la célula productora."],
+      ["Porque coincide con el orden de descubrimiento.",0,"No coincide."],
+      ["Porque separa las citocinas proinflamatorias de las antiinflamatorias.",0,"Eso lo hace la clasificación funcional."]]},
+    { q:"¿Qué vía de señalización usan los receptores de la familia IL-1R?", h:"Tienen el mismo dominio intracelular que los TLR.", o:[
+      ["JAK–STAT.",0,"La usan los receptores tipo I y II."],
+      ["Proteínas G.",0,"La usan los receptores de quimiocinas."],
+      ["La misma vía que los TLR, a través de MyD88.",1,"Por eso la IL-1 y los TLR encienden programas parecidos."],
+      ["Una vía propia que actúa sobre las células del tejido.",0,"Eso describe a la IL-17."],
+      ["Un dominio de muerte que activa la caspasa-8.",0,"Eso es típico de TNFR1 y Fas."]]},
+    { q:"¿Qué tienen en común los receptores tipo I (hematopoyetinas) y tipo II (interferones)?", h:"Se diferencian en el motivo WSXWS, pero no en la vía.", o:[
+      ["Los dos tienen el motivo WSXWS.",0,"Solo lo tienen los de tipo I."],
+      ["Los dos señalizan por la vía JAK–STAT.",1,"Por eso se estudian juntos: comparten la lógica JAK–STAT aunque su estructura extracelular difiera."],
+      ["Los dos son receptores acoplados a proteína G.",0,"Esos son los de quimiocinas."],
+      ["Los dos tienen dominio de muerte.",0,"No lo tienen."],
+      ["Los dos usan MyD88.",0,"MyD88 es de la familia IL-1R y de los TLR."]]}
+  ]},
+  { n:"4", t:"Hematopoyetinas (citocinas de clase I)", qs:[
+    { q:"¿Por qué el receptor de clase I necesita una JAK para transmitir la señal?", h:"Piensa en qué no puede hacer su cola citoplásmica.", o:[
+      ["Porque la JAK reconoce a la citocina por fuera.",0,"La citocina la reconoce la región CHR extracelular."],
+      ["Porque el receptor no tiene actividad quinasa propia y la JAK, unida a su cola, es la que fosforila.",1,"Sin la JAK, el receptor no podría poner fosfatos ni activar a los STAT."],
+      ["Porque la JAK transporta la citocina al núcleo.",0,"La citocina no entra en la célula."],
+      ["Porque la JAK es un factor de transcripción.",0,"Los factores de transcripción son los STAT."],
+      ["Porque la JAK forma el motivo WSXWS.",0,"El WSXWS está en la parte extracelular."]]},
+    { q:"En la vía JAK–STAT, ¿qué permite que los STAT se unan al receptor?", h:"Las JAK han modificado la cola del receptor.", o:[
+      ["Que la citocina entra en la célula y los arrastra.",0,"La citocina no entra."],
+      ["Que las JAK ponen fosfatos en la cola del receptor, que sirven de puntos de anclaje para los STAT.",1,"Después las JAK fosforilan también a los STAT, que se emparejan y van al núcleo."],
+      ["Que los STAT pueden poner fosfatos por sí mismos.",0,"Los STAT son fosforilados por las JAK."],
+      ["Que los STAT ya están emparejados en el citoplasma.",0,"Se emparejan después de ser fosforilados."],
+      ["Que el receptor se corta y libera a los STAT.",0,"El receptor no se corta."]]},
+    { q:"¿Por qué un defecto en la cadena γc produce una inmunodeficiencia tan grave (X-SCID)?", h:"Piensa en cuántas citocinas usan esa cadena y en cuáles son imprescindibles para formar linfocitos.", o:[
+      ["Porque impide la fabricación de anticuerpos de forma directa.",0,"Los B existen; el problema es que faltan T y NK."],
+      ["Porque la γc la comparten seis citocinas, entre ellas la IL-7, necesaria para formar linfocitos T, y la IL-15, necesaria para formar NK.",1,"Sin γc no hay T ni NK, y los B no funcionan bien sin ayuda T."],
+      ["Porque la γc es la cadena que capta la IL-2 con alta afinidad.",0,"La cadena que capta la IL-2 es la α (CD25)."],
+      ["Porque bloquea la vía MyD88.",0,"La γc usa JAK3, no MyD88."],
+      ["Porque impide la producción de interferones.",0,"No es el problema principal."]]},
+    { q:"¿Qué hace que un linfocito T activado se vuelva muy sensible a la IL-2?", h:"Expresa una cadena que antes no tenía.", o:[
+      ["Que pierde la cadena γc.",0,"Sin γc no podría responder."],
+      ["Que empieza a expresar CD25 (la cadena α), completando el receptor de alta afinidad αβγc.",1,"A la vez fabrica IL-2, así que responde a su propia IL-2 de forma autocrina."],
+      ["Que expresa gp130.",0,"La gp130 es de la familia de la IL-6."],
+      ["Que deja de fabricar IL-2.",0,"Al contrario, empieza a fabricarla."],
+      ["Que activa STAT4.",0,"La IL-2 señaliza por STAT5."]]},
+    { q:"¿Cómo frenan los Treg la expansión de los T efectores a través de la IL-2?", h:"Tienen mucho CD25.", o:[
+      ["Destruyen la IL-2 con enzimas.",0,"No la destruyen enzimáticamente."],
+      ["Captan la IL-2 del medio gracias a su alta cantidad de CD25, quitándosela a los T efectores.",1,"Además producen IL-10, que también frena la respuesta."],
+      ["Bloquean la cadena γc de los T efectores.",0,"No actúan así."],
+      ["Producen más IL-2 para agotar a los efectores.",0,"No es así."],
+      ["Matan a los T efectores con perforina.",0,"No es su mecanismo principal."]]},
+    { q:"¿En qué se diferencia la trans-señalización de la IL-6 de la señalización clásica?", h:"Fíjate en de dónde sale el IL-6R.", o:[
+      ["En que la trans-señalización no usa gp130.",0,"Las dos usan gp130."],
+      ["En que en la trans-señalización el IL-6R es soluble, así que el complejo puede activar la gp130 de cualquier célula y la respuesta es proinflamatoria.",1,"En la clásica solo responden las células con IL-6R de membrana, como los hepatocitos."],
+      ["En que la clásica es proinflamatoria y la trans antiinflamatoria.",0,"Es al revés."],
+      ["En que la trans-señalización usa STAT4.",0,"Las dos usan sobre todo STAT3."],
+      ["En que la clásica la bloquea la sgp130.",0,"La sgp130 bloquea la trans-señalización."]]},
+    { q:"¿Por qué se dice que la IL-12 es un «puente» entre la inmunidad innata y la adaptativa?", h:"¿Quién la fabrica y sobre quién actúa?", o:[
+      ["Porque la fabrican los linfocitos B y actúa sobre los macrófagos.",0,"La fabrican macrófagos y DC."],
+      ["Porque la fabrican macrófagos y DC (innata) y hace que el T CD4 (adaptativa) se diferencie en Th1.",1,"Además forma un bucle: induce IFN-γ, que activa al macrófago, que produce más IL-12."],
+      ["Porque es la única citocina que actúa en el ganglio.",0,"No es la única."],
+      ["Porque usa la cadena γc compartida.",0,"No comparte γc, βc ni gp130."],
+      ["Porque induce la producción de anticuerpos IgE.",0,"Eso lo favorece la IL-4."]]}
+  ]},
+  { n:"5", t:"Interferones y familia de la IL-10", qs:[
+    { q:"¿Cómo protege el interferón tipo I a las células vecinas aún no infectadas?", h:"Les enciende unos genes antes de que llegue el virus.", o:[
+      ["Las destruye para que el virus no pueda entrar.",0,"No las destruye; las protege."],
+      ["Enciende en ellas genes cuyas proteínas bloquean la multiplicación del virus (estado antiviral).",1,"Unas impiden fabricar proteínas víricas, otras rompen el ARN viral y otras impiden montar virus nuevos."],
+      ["Fabrica anticuerpos contra el virus.",0,"El interferón no fabrica anticuerpos."],
+      ["Impide que expresen MHC de clase I.",0,"Al contrario, aumenta el MHC-I."],
+      ["Activa en ellas la vía MyD88.",0,"Actúa por JAK–STAT."]]},
+    { q:"¿Por qué el IFN-γ y el interferón tipo I tienen efectos distintos, si los dos usan JAK–STAT?", h:"Recuerda qué decide el programa en los receptores de clase II.", o:[
+      ["Porque el IFN-γ no usa JAK.",0,"Sí usa JAK."],
+      ["Porque usan receptores distintos y activan STAT distintos, y el STAT que se activa decide qué genes se encienden.",1,"El tipo I enciende un programa antiviral; el IFN-γ, a través de STAT1, activa macrófagos."],
+      ["Porque el IFN-γ actúa solo sobre epitelios.",0,"Eso es propio del interferón tipo III."],
+      ["Porque el tipo I usa proteínas G.",0,"Usa JAK–STAT."],
+      ["No tienen efectos distintos.",0,"Sus programas son diferentes."]]},
+    { q:"¿Cuál es el principal efecto del IFN-γ sobre el macrófago?", h:"Piensa en la activación clásica.", o:[
+      ["Lo convierte en macrófago M2 reparador.",0,"El M2 lo inducen IL-4 e IL-13."],
+      ["Lo activa por la vía clásica (M1): produce más óxido nítrico y ROS y mata mejor a los patógenos intracelulares que ha fagocitado.",1,"Es la base de la inmunidad celular dirigida por los Th1."],
+      ["Lo hace fabricar IgG.",0,"Los macrófagos no fabrican anticuerpos."],
+      ["Inhibe su capacidad de presentar antígenos.",0,"Al contrario, aumenta el MHC y la presentación."],
+      ["Le hace producir IL-10.",0,"Eso frenaría la respuesta; no es el efecto principal."]]},
+    { q:"¿Por qué el interferón tipo III produce una defensa antiviral sin tanta inflamación en todo el cuerpo como el tipo I?", h:"Piensa en dónde está su receptor.", o:[
+      ["Porque no enciende el programa antiviral.",0,"Sí lo enciende, como el tipo I."],
+      ["Porque su receptor solo está en los epitelios, así que concentra la defensa en las mucosas.",1,"El receptor del tipo I, en cambio, está en casi todas las células."],
+      ["Porque lo fabrican solo los linfocitos B.",0,"Lo fabrican células dendríticas y epiteliales."],
+      ["Porque bloquea la vía JAK–STAT.",0,"Usa JAK–STAT."],
+      ["Porque se une al mismo receptor con menos fuerza.",0,"Tiene su propio receptor."]]},
+    { q:"¿Cómo frena la IL-10 la respuesta inmunitaria?", h:"Actúa sobre las células presentadoras.", o:[
+      ["Matando a los linfocitos Th1.",0,"No los mata."],
+      ["Haciendo que las presentadoras fabriquen menos IL-12, TNF, IL-1 e IL-6 y expresen menos MHC-II y coestimulación, con lo que se activan menos Th1.",1,"Es un freno activo que no apaga del todo la respuesta."],
+      ["Activando STAT4 en los linfocitos T.",0,"STAT4 lo activa la IL-12."],
+      ["Aumentando la permeabilidad vascular.",0,"Eso favorecería la inflamación."],
+      ["Activando el complemento.",0,"No es su mecanismo."]]},
+    { q:"¿Qué hacen las proteínas SOCS en la vía JAK–STAT?", h:"Las fabrica la propia vía.", o:[
+      ["Activan a las JAK.",0,"Las inhiben."],
+      ["Son inducidas por los propios STAT e inhiben a la JAK y al receptor, de modo que la señal fabrica su propio freno.",1,"Es una retroalimentación negativa."],
+      ["Transportan los STAT al núcleo.",0,"Los STAT entran solos como dímeros."],
+      ["Son receptores señuelo solubles.",0,"Actúan dentro de la célula."],
+      ["Activan la producción de IL-2.",0,"No es su función."]]}
+  ]},
+  { n:"6", t:"Superfamilia del TNF", qs:[
+    { q:"¿Qué diferencia principal hay entre TNFR1 y TNFR2?", h:"Uno lleva el «botón de autodestrucción».", o:[
+      ["TNFR2 tiene dominio de muerte y TNFR1 no.",0,"Es al revés."],
+      ["TNFR1 tiene dominio de muerte y está en casi todas las células; TNFR2 no lo tiene y está en menos células.",1,"Por eso solo TNFR1 puede llevar a la célula a la apoptosis."],
+      ["TNFR1 usa JAK–STAT y TNFR2 MyD88.",0,"Ninguno usa esas vías como principal."],
+      ["TNFR2 solo une linfotoxina β.",0,"La LT-β usa LTβR."],
+      ["Ninguna; son el mismo receptor.",0,"Son receptores distintos."]]},
+    { q:"¿Qué determina que la señal de TNFR1 lleve a supervivencia o a muerte celular?", h:"Lo habitual es una cosa; la otra ocurre si la primera falla.", o:[
+      ["La concentración de IL-2.",0,"No depende de la IL-2."],
+      ["Si se mantiene la señal que activa NF-κB y los genes de supervivencia, la célula vive; si esa señal falla, se activa la caspasa-8 y muere por apoptosis.",1,"Por eso el mismo receptor puede llevar a sobrevivir o a morir."],
+      ["Que el TNF sea soluble o de membrana, exclusivamente.",0,"No es el factor decisivo descrito."],
+      ["La presencia de anticuerpos IgM.",0,"No influye."],
+      ["Que el receptor tenga motivo WSXWS.",0,"Los receptores del TNF no lo tienen."]]},
+    { q:"¿Por qué el TNF a concentraciones muy altas puede producir shock séptico?", h:"El mismo programa útil a nivel local se extiende a todo el cuerpo.", o:[
+      ["Porque bloquea la producción de neutrófilos.",0,"No es el mecanismo."],
+      ["Porque su acción sistémica reduce la contractilidad cardíaca, produce vasodilatación con fuga capilar (hipotensión) y coagulación intravascular diseminada.",1,"A dosis bajas contiene el foco; a dosis moderadas da fiebre y fase aguda; a dosis altas, shock."],
+      ["Porque destruye directamente las bacterias y libera toxinas.",0,"El TNF no destruye bacterias directamente."],
+      ["Porque inhibe la IL-1.",0,"Coopera con la IL-1."],
+      ["Porque activa a los Treg.",0,"No es el mecanismo."]]},
+    { q:"¿Qué ocurre cuando el FasL se une a Fas?", h:"Hay un adaptador y una caspasa iniciadora.", o:[
+      ["Se juntan tres Fas, atraen al adaptador FADD, este atrae a la caspasa-8, que se activa y pone en marcha la apoptosis.",1,"Así se eliminan los linfocitos activados que sobran al final de la respuesta."],
+      ["Fas actúa como receptor señuelo y no pasa nada.",0,"Fas transmite una señal de muerte."],
+      ["Se forma un poro en la membrana, como el de la perforina.",0,"Eso es otra vía de muerte."],
+      ["Se activa NF-κB y la célula se multiplica.",0,"La señal de Fas lleva a la muerte."],
+      ["Se activa JAK–STAT y se fabrican interferones.",0,"No es la vía de Fas."]]},
+    { q:"¿Por qué las mutaciones en Fas o FasL producen síndromes linfoproliferativos?", h:"Piensa en la función de Fas al final de la respuesta.", o:[
+      ["Porque los linfocitos no pueden activarse.",0,"Se activan; el problema es que no se eliminan."],
+      ["Porque falla la apoptosis de los linfocitos activados al final de la respuesta, y estos se acumulan.",1,"Fas participa en la contracción de la respuesta."],
+      ["Porque no se fabrica IL-2.",0,"No es la causa."],
+      ["Porque falta la cadena γc.",0,"Eso es la X-SCID."],
+      ["Porque se bloquea el complemento.",0,"No tiene relación."]]},
+    { q:"¿Qué papel tiene la señal CD40L–CD40 en el linfocito B?", h:"La aporta el Tfh por contacto.", o:[
+      ["Induce su apoptosis.",0,"Esa sería una función de Fas."],
+      ["Induce su proliferación, la formación del centro germinal, el cambio de isotipo y la maduración de la afinidad.",1,"Sin CD40L no hay cambio de isotipo."],
+      ["Mantiene vivas a las células plasmáticas sin más.",0,"Eso lo hacen otros miembros de la familia, como BAFF."],
+      ["Activa al B sin necesidad de antígeno.",0,"El B ha reconocido antes su antígeno y lo presenta al Tfh."],
+      ["Bloquea la producción de anticuerpos.",0,"Al contrario, los potencia."]]}
+  ]},
+  { n:"7", t:"Familia de la IL-17", qs:[
+    { q:"¿Qué tipo de respuesta organiza la IL-17A en los tejidos?", h:"Piensa en qué leucocito acaba llegando.", o:[
+      ["Una respuesta antiviral con interferones.",0,"No es su función principal."],
+      ["Una defensa de barrera en la que las células del tejido fabrican quimiocinas y péptidos antimicrobianos, y llegan neutrófilos.",1,"Es esencial frente a bacterias y hongos como Candida."],
+      ["Una respuesta tipo 2 frente a helmintos.",0,"Eso lo hace la IL-25 (IL-17E)."],
+      ["Una respuesta reguladora que frena la inflamación.",0,"Es proinflamatoria."],
+      ["Una respuesta de anticuerpos IgE.",0,"No es su función."]]},
+    { q:"¿Sobre qué células actúa principalmente la IL-17?", h:"No son otros leucocitos.", o:[
+      ["Sobre los linfocitos B, para que fabriquen IgE.",0,"No es su función principal."],
+      ["Sobre las células del tejido (piel, epitelio de las mucosas, fibroblastos), que organizan la defensa de barrera.",1,"Fabrican quimiocinas que atraen neutrófilos y péptidos antimicrobianos."],
+      ["Sobre los eritrocitos.",0,"No actúa sobre ellos."],
+      ["Sobre las células plasmáticas.",0,"No es su diana."],
+      ["Solo sobre los propios Th17.",0,"Actúa sobre el tejido."]]},
+    { q:"¿Por qué bloquear la IL-17 tiene un «coste biológico»?", h:"Piensa para qué sirve la IL-17 en condiciones normales.", o:[
+      ["Porque provoca psoriasis.",0,"Bloquearla la trata, no la provoca."],
+      ["Porque la IL-17 es necesaria en la defensa de las mucosas, y al bloquearla aumentan las infecciones, por ejemplo por Candida.",1,"Una vía útil contra la infección puede volverse patológica si persiste, y bloquearla tiene consecuencias."],
+      ["Porque aumenta la producción de IgE.",0,"No es el coste descrito."],
+      ["Porque impide la producción de linfocitos T.",0,"No es así."],
+      ["Porque bloquea el complemento.",0,"No tiene relación."]]},
+    { q:"¿En qué se diferencia la IL-25 (IL-17E) del resto de la familia IL-17?", h:"Pertenece a la familia, pero el tipo de respuesta es otro.", o:[
+      ["No pertenece a la familia IL-17.",0,"Sí pertenece."],
+      ["Orienta hacia una respuesta tipo 2: defensa frente a helmintos, moco y, si se descontrola, alergia.",1,"Las IL-17A/F, en cambio, atraen neutrófilos."],
+      ["Es la que más neutrófilos atrae.",0,"Esas son IL-17A y F."],
+      ["Usa proteínas G.",0,"No es su vía."],
+      ["Solo la fabrican los Th17.",0,"La fabrica sobre todo el epitelio."]]}
+  ]},
+  { n:"8", t:"Familia de la IL-1 e inflamasoma", qs:[
+    { q:"¿Por qué la IL-1 y los TLR encienden programas inflamatorios tan parecidos?", h:"Compara el dominio intracelular de sus receptores.", o:[
+      ["Porque ambos son receptores de quimiocinas.",0,"No lo son."],
+      ["Porque el receptor de la IL-1 usa la misma vía que los TLR, a través de MyD88, que acaba en NF-κB.",1,"Una citocina y un PAMP acaban así en programas muy similares."],
+      ["Porque la IL-1 se une directamente a los TLR.",0,"Tiene su propio receptor."],
+      ["Porque ambos usan JAK–STAT.",0,"No usan JAK–STAT."],
+      ["Porque los dos solo están en neutrófilos.",0,"Están en muchas células."]]},
+    { q:"¿Qué diferencia a la IL-1β de la IL-1α?", h:"Piensa en si están ya activas y en si necesitan una enzima.", o:[
+      ["La IL-1α necesita caspasa-1 y la IL-1β no.",0,"Es al revés."],
+      ["La IL-1β solo se fabrica cuando la célula se activa y necesita que la corte la caspasa-1; la IL-1α está preformada y activa como alarmina.",1,"Por eso la IL-1β depende del inflamasoma."],
+      ["La IL-1α es un antagonista del receptor.",0,"El antagonista es la IL-1Ra."],
+      ["La IL-1β actúa por ST2.",0,"ST2 es el receptor de la IL-33."],
+      ["No hay ninguna diferencia.",0,"Se diferencian en su síntesis y activación."]]},
+    { q:"¿Qué ocurre cuando se activa la caspasa-1 en el inflamasoma?", h:"Tiene dos sustratos importantes.", o:[
+      ["Degrada el ADN viral.",0,"No es su función."],
+      ["Corta la IL-1β y la IL-18 en su forma activa y corta una proteína que hace poros en la membrana, lo que causa piroptosis.",1,"Por los poros salen las citocinas y la célula revienta."],
+      ["Activa STAT1 en el núcleo.",0,"No actúa sobre STAT."],
+      ["Inhibe la liberación de IL-1β.",0,"Al contrario, la permite."],
+      ["Forma el complejo de ataque a la membrana.",0,"Eso es del complemento."]]},
+    { q:"¿Por qué el inflamasoma NLRP3 necesita dos señales para liberar IL-1β?", h:"Una prepara y otra autoriza.", o:[
+      ["Porque la primera señal mata la célula y la segunda libera la IL-1β.",0,"No es así."],
+      ["Porque la primera (vía NF-κB) hace que se fabriquen la IL-1β inactiva y NLRP3, y la segunda (salida de potasio, cristales) indica un daño real y permite montar el inflamasoma: es una barrera de seguridad.",1,"Así se evita liberar una citocina tan potente ante una falsa alarma."],
+      ["Porque necesita dos moléculas de IL-1β para activarse.",0,"No es el mecanismo."],
+      ["Porque la primera señal es siempre un anticuerpo.",0,"Suele ser un PAMP en un TLR o una citocina."],
+      ["Porque NLRP3 tiene dos receptores en la membrana.",0,"NLRP3 es citosólico."]]},
+    { q:"¿Cuál de estas sería una típica «segunda señal» para el inflamasoma NLRP3?", h:"Es una alteración de la propia célula.", o:[
+      ["La unión de LPS a TLR4.",0,"Eso es una primera señal (primado)."],
+      ["La salida de potasio de la célula.",1,"También la rotura de lisosomas por cristales."],
+      ["La activación de NF-κB.",0,"Forma parte del primado."],
+      ["La síntesis de pro-IL-1β.",0,"Es consecuencia del primado."],
+      ["La unión de IL-2 a CD25.",0,"No tiene relación."]]},
+    { q:"¿Cómo actúa la IL-1Ra?", h:"Se une al receptor, pero le falta algo.", o:[
+      ["Degrada la IL-1 en el plasma.",0,"No la degrada."],
+      ["Ocupa el receptor de la IL-1 sin activarlo, así que lo bloquea.",1,"Es un antagonista natural; se usa como fármaco (anakinra)."],
+      ["Activa la caspasa-1.",0,"No la activa."],
+      ["Es un receptor señuelo de membrana.",0,"Eso es otra forma de freno distinta."],
+      ["Potencia la acción de la IL-1.",0,"La bloquea."]]}
+  ]},
+  { n:"9", t:"Quimiocinas y sus receptores", qs:[
+    { q:"¿Cómo consiguen las quimiocinas dirigir el movimiento de un leucocito?", h:"Piensa en la diferencia de concentración.", o:[
+      ["Empujando físicamente al leucocito.",0,"No actúan mecánicamente."],
+      ["Formando un gradiente de concentración que el leucocito detecta con sus receptores y sigue hacia donde la concentración es mayor (quimiotaxis).",1,"Además aumentan su motilidad (quimiocinesis)."],
+      ["Destruyendo el endotelio para abrir paso.",0,"No destruyen el endotelio."],
+      ["Activando el complemento.",0,"No es su mecanismo."],
+      ["Cambiando el ADN del leucocito.",0,"No es así."]]},
+    { q:"¿En qué se basa la clasificación de las quimiocinas en CC, CXC, CX3C y XC?", h:"Mira las primeras cisteínas.", o:[
+      ["En la célula que las produce.",0,"No se basa en eso."],
+      ["En la posición de sus dos primeras cisteínas.",1,"Juntas (CC), separadas por uno (CXC) o tres aminoácidos (CX3C), o con una cisteína menos (XC)."],
+      ["En su peso molecular.",0,"Todas pesan 8–12 kDa."],
+      ["En si son inflamatorias u homeostáticas.",0,"Esa es otra clasificación."],
+      ["En el número de hélices de su receptor.",0,"Todos sus receptores tienen siete hélices."]]},
+    { q:"¿Qué quimiocina es la principal responsable de atraer neutrófilos al foco de infección?", h:"Antes se llamaba IL-8.", o:[
+      ["La IL-2.",0,"No es una quimiocina; hace multiplicarse a los linfocitos."],
+      ["La IL-10.",0,"Es una citocina reguladora."],
+      ["La CXCL8, que se une a CXCR1/2 en los neutrófilos.",1,"Es la quimiocina típica de neutrófilos en la inflamación."],
+      ["El interferón tipo I.",0,"Es antiviral."],
+      ["El TNF.",0,"Activa el endotelio, pero no es la quimiocina que guía al neutrófilo."]]},
+    { q:"¿Qué diferencia a las quimiocinas homeostáticas de las inflamatorias?", h:"Piensa en cuándo se fabrican y para qué.", o:[
+      ["Las homeostáticas solo actúan en la sangre.",0,"Actúan en los órganos y tejidos."],
+      ["Las homeostáticas se fabrican siempre para organizar ganglios, médula y tejidos; las inflamatorias se inducen en la infección para traer leucocitos al foco.",1,"Por ejemplo, la CXCL8 es inflamatoria y las que actúan sobre CCR7 son homeostáticas."],
+      ["Las inflamatorias no tienen receptor.",0,"Todas tienen receptor."],
+      ["Las homeostáticas son siempre de la familia XC.",0,"No es así."],
+      ["No hay diferencia.",0,"Se diferencian en su expresión y función."]]}
+  ]},
+  { n:"10", t:"Clasificación funcional y extravasación", qs:[
+    { q:"¿Qué citocinas producen sobre todo la inflamación en la fase innata?", h:"Son las tres «de alarma».", o:[
+      ["IL-4 e IL-5.",0,"Son citocinas tipo 2."],
+      ["TNF, IL-1 e IL-6.",1,"Activan el endotelio y producen fiebre y respuesta de fase aguda."],
+      ["IL-10 y TGF-β.",0,"Son reguladoras."],
+      ["IL-2 e IL-7.",0,"Actúan sobre linfocitos."],
+      ["Interferón tipo III.",0,"Actúa sobre epitelios, frente a virus."]]},
+    { q:"¿Qué citocina orienta la diferenciación del T CD4 hacia Th2?", h:"Activa STAT6.", o:[
+      ["IL-12.",0,"Orienta hacia Th1."],
+      ["IL-4.",1,"Activa STAT6."],
+      ["TGF-β con IL-6.",0,"Orientan hacia Th17."],
+      ["IL-2.",0,"Hace multiplicarse a los linfocitos, pero no orienta hacia Th2."],
+      ["IFN-γ.",0,"Refuerza Th1 e inhibe Th2."]]},
+    { q:"En la extravasación del neutrófilo, ¿qué provoca que el neutrófilo pase de rodar a quedarse firmemente adherido?", h:"Una señal de quimiocina cambia el estado de sus integrinas.", o:[
+      ["La unión de las selectinas a sus azúcares.",0,"Eso produce el rodamiento, no la adhesión firme."],
+      ["La detección de CXCL8 por CXCR1/2, que activa la integrina LFA-1 para que se una con fuerza a ICAM-1.",1,"A partir de ahí puede hacer la diapédesis."],
+      ["El paso entre dos células endoteliales.",0,"Eso es la diapédesis, que ocurre después."],
+      ["La activación del complemento.",0,"No es el paso descrito."],
+      ["La producción de IL-10.",0,"No interviene."]]},
+    { q:"¿Cuál es el orden correcto de los pasos de la extravasación?", h:"Primero se frena, luego se activa, después se agarra y por último atraviesa.", o:[
+      ["Diapédesis, rodamiento, adhesión firme, activación.",0,"El orden está alterado."],
+      ["Rodamiento (selectinas), activación (CXCL8–CXCR1/2), adhesión firme (LFA-1–ICAM-1), diapédesis y migración por el gradiente.",1,"Cada paso prepara el siguiente."],
+      ["Adhesión firme, rodamiento, diapédesis, activación.",0,"El orden está alterado."],
+      ["Activación, diapédesis, rodamiento, adhesión firme.",0,"El orden está alterado."],
+      ["Migración, rodamiento, activación, diapédesis.",0,"La migración en el tejido es el último paso."]]}
+  ]},
+  { n:"11", t:"Casos para pensar y cierre", qs:[
+    { q:"Durante una gripe, ¿por qué aumenta la proteína C reactiva en sangre?", h:"Piensa en qué citocina actúa sobre el hígado.", o:[
+      ["Porque la fabrican los linfocitos B.",0,"Se fabrica en el hígado."],
+      ["Porque la IL-6 hace que los hepatocitos fabriquen proteínas de fase aguda como la PCR.",1,"Es un efecto sistémico de las citocinas del foco."],
+      ["Porque el virus la fabrica.",0,"No la fabrica el virus."],
+      ["Porque la IL-10 la estimula.",0,"La IL-10 es reguladora."],
+      ["Porque la CXCL8 actúa sobre el hígado.",0,"La CXCL8 recluta neutrófilos."]]},
+    { q:"¿Por qué en una herida infectada solo llegan ciertos leucocitos y no todos?", h:"Recuerda la regla de fondo del tema.", o:[
+      ["Porque los demás leucocitos mueren por el camino.",0,"No es la explicación."],
+      ["Porque solo migran los que tienen el receptor adecuado para la quimiocina presente, y solo donde el endotelio está activado.",1,"Por ejemplo, los neutrófilos responden a CXCL8 porque expresan CXCR1/2."],
+      ["Porque la herida solo atrae células del mismo tamaño.",0,"No es un criterio."],
+      ["Porque el complemento elimina a los demás.",0,"No es así."],
+      ["Porque los linfocitos no pueden salir nunca de la sangre.",0,"Sí pueden, con sus receptores adecuados."]]},
+    { q:"¿Cuáles son las tres partes de la «conversación inmunitaria» con las que se resume el tema?", h:"Alguien habla, alguien escucha y alguien pone orden.", o:[
+      ["Detectar, fagocitar y matar.",0,"Son funciones innatas, no el resumen de la comunicación."],
+      ["Hablar (fabricar citocinas), escuchar (receptor funcional y vía de señalización) y regular (IL-10, SOCS, antagonistas).",1,"Sin receptor no hay respuesta, y sin regulación la señal se descontrola."],
+      ["Presentar, coestimular y proliferar.",0,"Son las señales de activación del T."],
+      ["Opsonizar, inflamar y lisar.",0,"Son funciones del complemento."],
+      ["Sintetizar, almacenar y degradar.",0,"No es el resumen del tema."]]}
+  ]}
+  ]
+},
+"T14-15": {
+  titulo: "Temas 14 y 15 · Adhesión, tráfico y linfocitos T efectores",
+  puntos: [
+  { n:"14.1", t:"T14 · Moverse es parte de la función inmunitaria", qs:[
+    { q:"¿Por qué los linfocitos T vírgenes recirculan continuamente entre la sangre y los órganos linfoides secundarios?", h:"Piensa en cuántos linfocitos reconocen un antígeno concreto.", o:[
+      ["Porque necesitan nutrientes que solo hay en los ganglios.",0,"No es el motivo."],
+      ["Porque los clones capaces de reconocer un antígeno concreto son muy escasos y así tienen muchas oportunidades de encontrarlo.",1,"La recirculación es una estrategia de vigilancia."],
+      ["Porque así maduran en el timo.",0,"La maduración ocurre en órganos primarios, antes de recircular."],
+      ["Porque solo pueden activarse en la sangre.",0,"Se activan sobre todo en órganos linfoides secundarios."],
+      ["Porque fabrican anticuerpos en la linfa.",0,"Los linfocitos T no fabrican anticuerpos."]]},
+    { q:"¿Qué ocurre con el patrón de homing de un linfocito tras activarse?", h:"Ya no tiene que buscar su antígeno, sino actuar.", o:[
+      ["Se mantiene igual que el de un linfocito virgen.",0,"Cambia."],
+      ["Cambia, de modo que deja de ir a los ganglios y migra a los tejidos periféricos donde está la infección.",1,"Vigilancia, reconocimiento, activación, cambio de homing y migración al lugar efector."],
+      ["Deja de poder salir de los vasos.",0,"Sale, pero hacia otros tejidos."],
+      ["Vuelve al timo.",0,"No vuelve al timo."],
+      ["Solo puede ir al bazo.",0,"No es así."]]}
+  ]},
+  { n:"14.2", t:"T14 · El ganglio: entrar, colocarse y salir", qs:[
+    { q:"¿Por dónde entran los linfocitos vírgenes desde la sangre al ganglio?", h:"Son unos vasos especiales con células altas.", o:[
+      ["Por los vasos linfáticos aferentes.",0,"Por ahí llegan el antígeno y las dendríticas."],
+      ["Por las vénulas de endotelio alto (HEV).",1,"Tienen los ligandos necesarios para su entrada, como PNAd."],
+      ["Por el linfático eferente.",0,"Por ahí salen."],
+      ["Por los senos medulares.",0,"No es la vía de entrada desde la sangre."],
+      ["Directamente desde el timo.",0,"No hay conexión directa."]]},
+    { q:"¿Qué pareja receptor–quimiocina coloca a los linfocitos T vírgenes y a las células dendríticas en la zona T del ganglio?", h:"La profesora la cita en su correo.", o:[
+      ["CXCR5–CXCL13.",0,"Coloca a los linfocitos B en los folículos."],
+      ["CCR7–CCL19/CCL21.",1,"Al compartir CCR7, T vírgenes y dendríticas coinciden en la zona T y se encuentran."],
+      ["CXCR1–CXCL8.",0,"Es la de los neutrófilos en la inflamación."],
+      ["CCR9–CCL25.",0,"Es la del intestino."],
+      ["S1PR1–S1P.",0,"Sirve para salir del ganglio."]]},
+    { q:"¿Por qué un linfocito que ha reconocido su antígeno se queda en el ganglio?", h:"Hay una molécula que apaga su sensor de salida.", o:[
+      ["Porque pierde CCR7.",0,"No es lo que lo retiene."],
+      ["Porque aumenta CD69, que hace desaparecer S1PR1, y ya no detecta la S1P de la linfa.",1,"Al terminar la activación recupera S1PR1 y sale."],
+      ["Porque fabrica S1P.",0,"La S1P está en la linfa y la sangre."],
+      ["Porque pierde LFA-1.",0,"No es el mecanismo."],
+      ["Porque se une a las HEV.",0,"No es lo que lo retiene."]]}
+  ]},
+  { n:"14.3", t:"T14 · Extravasación", qs:[
+    { q:"¿Cuál es el orden correcto de la extravasación?", h:"Frenar, recibir la orden, agarrarse, cruzar.", o:[
+      ["Adhesión firme, rodamiento, activación, diapédesis.",0,"Orden alterado."],
+      ["Rodamiento, activación, adhesión firme, diapédesis.",1,"Selectinas, quimiocinas, integrinas y paso entre células endoteliales."],
+      ["Activación, diapédesis, rodamiento, adhesión.",0,"Orden alterado."],
+      ["Diapédesis, rodamiento, adhesión, activación.",0,"Orden alterado."],
+      ["Rodamiento, diapédesis, activación, adhesión.",0,"Orden alterado."]]},
+    { q:"Un leucocito rueda pero no consigue adherirse firmemente. ¿Qué es lo más probable que falle?", h:"Si rueda, las selectinas funcionan.", o:[
+      ["Las selectinas.",0,"Si rueda, funcionan."],
+      ["La activación de sus integrinas por la quimiocina, o las propias integrinas.",1,"Es lo que ocurre en la LAD I, con un defecto de la cadena β de LFA-1."],
+      ["El sialil-Lewis X.",0,"Su fallo (LAD II) impediría el rodamiento."],
+      ["La S1P.",0,"Interviene en la salida del ganglio."],
+      ["El TCR.",0,"No interviene en este paso."]]},
+    { q:"¿Cómo aumentan las quimiocinas la adhesión de las integrinas?", h:"La señal empieza dentro de la célula.", o:[
+      ["Uniéndose directamente a la integrina.",0,"No se unen a ella."],
+      ["A través de su receptor acoplado a proteína G, que envía una señal 'de dentro afuera': la integrina cambia a alta afinidad y se agrupa.",1,"La quimiocina activa; la integrina ancla."],
+      ["Degradando ICAM-1.",0,"Al contrario."],
+      ["Aumentando las selectinas.",0,"No es el mecanismo."],
+      ["Fabricando integrinas nuevas.",0,"Se activan las que ya hay."]]},
+    { q:"¿Qué pareja permite a los linfocitos efectores detenerse en el endotelio inflamado?", h:"Su ligando aparece en el endotelio activado.", o:[
+      ["L-selectina–PNAd.",0,"Es la del virgen en las HEV."],
+      ["VLA-4–VCAM-1.",1,"VCAM-1 aumenta en el endotelio inflamado."],
+      ["CXCR5–CXCL13.",0,"Folículos B."],
+      ["CD2–CD58.",0,"Contacto T–APC."],
+      ["CCR7–CCL21.",0,"Entrada al ganglio."]]},
+    { q:"¿Qué ocurre en la LAD II?", h:"Falla el azúcar que reconocen las selectinas.", o:[
+      ["Los leucocitos no ruedan porque falta el sialil-Lewis X.",1,"Sin el ligando de las selectinas no hay rodamiento."],
+      ["Los leucocitos ruedan pero no se adhieren.",0,"Eso es la LAD I."],
+      ["No hay linfocitos T.",0,"No es una inmunodeficiencia de linfocitos."],
+      ["Falla el complemento.",0,"No tiene relación."],
+      ["No hay quimiocinas.",0,"No es el defecto."]]}
+  ]},
+  { n:"14.4", t:"T14 · Homing y migración selectiva", qs:[
+    { q:"¿Qué combinación permite a un linfocito T virgen entrar en el ganglio?", h:"Rueda, recibe la orden y se para.", o:[
+      ["E-selectina, CXCR3 y VLA-4.",0,"Es más típica del efector."],
+      ["L-selectina–PNAd, CCR7–CCL19/21 y LFA-1–ICAM-1.",1,"Es el código de homing del linfocito virgen."],
+      ["α4β7, CCR9 y MAdCAM-1.",0,"Es la del intestino."],
+      ["CLA y E-selectina.",0,"Es la de la piel."],
+      ["CXCR5 y CXCL13.",0,"Es la del folículo B."]]},
+    { q:"¿Por qué un linfocito efector ya no vuelve a entrar en los ganglios?", h:"Piensa en qué pierde al activarse.", o:[
+      ["Porque pierde el TCR.",0,"No lo pierde."],
+      ["Porque pierde la L-selectina (CD62L) y CCR7.",1,"Gana moléculas para ir al tejido inflamado, como VLA-4."],
+      ["Porque fabrica S1P.",0,"No es la razón."],
+      ["Porque aumenta CCR7.",0,"Al contrario."],
+      ["Porque ya no tiene integrinas.",0,"Sigue teniéndolas."]]},
+    { q:"Un linfocito se activó en un ganglio del intestino. ¿Qué moléculas lo dirigirán de vuelta al intestino?", h:"Integrina y receptor de quimiocina intestinales.", o:[
+      ["CLA y CCR4.",0,"Son de la piel."],
+      ["α4β7 (que se une a MAdCAM-1) y CCR9 (que responde a CCL25).",1,"Las induce el ácido retinoico de las dendríticas intestinales."],
+      ["CCR7 y CD62L.",0,"Son del virgen y el ganglio."],
+      ["CXCR5.",0,"Es del folículo."],
+      ["VLA-4 sola.",0,"No es específica del intestino."]]}
+  ]},
+  { n:"14.5", t:"T14 · Sinapsis inmunológica", qs:[
+    { q:"¿Qué moléculas se concentran en el centro de la sinapsis (cSMAC)?", h:"Las que dan la señal.", o:[
+      ["LFA-1 e ICAM-1.",0,"Forman el anillo periférico (pSMAC)."],
+      ["El TCR con el péptido–MHC y CD28 con B7.",1,"Concentran las señales 1 y 2."],
+      ["Las selectinas.",0,"No forman parte de la sinapsis."],
+      ["Solo la actina.",0,"La zona rica en actina es el dSMAC."],
+      ["CCR7 y CCL21.",0,"No forman parte de la sinapsis."]]},
+    { q:"¿Para qué le sirve a un CTL formar una sinapsis con la célula diana?", h:"Piensa en hacia dónde salen los gránulos.", o:[
+      ["Para fabricar anticuerpos.",0,"No."],
+      ["Para polarizar sus gránulos y liberarlos dirigidos a la diana, sin dañar el tejido sano.",1,"Además concentra la señal y permite terminar el contacto."],
+      ["Para entrar en el ganglio.",0,"No."],
+      ["Para dividirse.",0,"No es su función."],
+      ["Para perder su TCR.",0,"No."]]}
+  ]},
+  { n:"15.1", t:"T15 · Del T virgen al encuentro con el antígeno", qs:[
+    { q:"¿Qué citocina es fundamental para la supervivencia de los linfocitos T vírgenes?", h:"La profesora la cita expresamente.", o:[
+      ["IL-4.",0,"Induce Th2."],
+      ["IL-7.",1,"Mantiene a los T vírgenes y también a los de memoria."],
+      ["IL-17.",0,"Es efectora de Th17."],
+      ["IL-10.",0,"Es reguladora."],
+      ["IL-5.",0,"Actúa sobre eosinófilos."]]},
+    { q:"¿Qué tres señales recibe un linfocito T virgen de la célula dendrítica?", h:"Reconocer, autorizar, orientar.", o:[
+      ["Señal 1: CD28–B7; señal 2: TCR; señal 3: anticuerpos.",0,"Orden incorrecto."],
+      ["Señal 1: TCR–péptido–MHC; señal 2: CD28–B7; señal 3: citocinas.",1,"La señal 3 decide el tipo de efector."],
+      ["Señal 1: CCR7; señal 2: LFA-1; señal 3: S1P.",0,"Son moléculas de tráfico."],
+      ["Señal 1: IL-2; señal 2: CD25; señal 3: STAT5.",0,"Son consecuencias de la activación."],
+      ["Solo hace falta la señal del TCR.",0,"Sin coestimulación hay anergia."]]}
+  ]},
+  { n:"15.2", t:"T15 · Coestimulación, IL-2 y expansión clonal", qs:[
+    { q:"Un linfocito T reconoce su antígeno en una célula que no expresa B7. ¿Qué ocurre?", h:"Señal 1 sin señal 2.", o:[
+      ["Se activa y prolifera.",0,"Falta la coestimulación."],
+      ["Puede entrar en anergia: sigue vivo, pero no responde a ese antígeno.",1,"Es un mecanismo de tolerancia periférica."],
+      ["Se convierte en Th1.",0,"No se activa."],
+      ["Se convierte en CTL.",0,"No se activa."],
+      ["Fabrica mucha IL-2.",0,"La IL-2 necesita coestimulación."]]},
+    { q:"¿Cómo se induce la transcripción del gen de la IL-2?", h:"Tres factores de transcripción convergen.", o:[
+      ["Por STAT5 solo.",0,"STAT5 transmite la señal de la IL-2, no la induce."],
+      ["El TCR activa NFAT, AP-1 y NF-κB, que se unen juntos al promotor; CD28 refuerza y estabiliza el ARNm.",1,"La señal 2 amplifica la señal 1."],
+      ["Por T-bet.",0,"Es del Th1."],
+      ["Por FoxP3.",0,"Es de los Treg."],
+      ["Por la S1P.",0,"No tiene relación."]]},
+    { q:"¿Por qué un linfocito activado responde a concentraciones de IL-2 mucho más bajas que uno en reposo?", h:"Expresa una cadena más del receptor.", o:[
+      ["Porque fabrica más IL-2.",0,"Ayuda, pero la clave es el receptor."],
+      ["Porque aumenta CD25 y completa el receptor de alta afinidad αβγc, unas cien veces más afín.",1,"El linfocito en reposo solo tiene βγc, de afinidad intermedia."],
+      ["Porque CD25 transmite la señal por sí solo.",0,"CD25 sola no señaliza."],
+      ["Porque pierde la cadena γc.",0,"La necesita."],
+      ["Porque expresa CTLA-4.",0,"Es un freno."]]},
+    { q:"¿Qué ocurriría si se bloquease CTLA-4?", h:"Es un freno que compite con CD28.", o:[
+      ["Menos activación T.",0,"Al contrario."],
+      ["Más coestimulación y más activación T.",1,"CTLA-4 compite con CD28 por B7; sin él, la activación aumenta."],
+      ["No habría IL-2.",0,"Habría más."],
+      ["Desaparecería el TCR.",0,"No."],
+      ["No habría sinapsis.",0,"No."]]},
+    { q:"¿Qué hace CD40L del linfocito T sobre la célula dendrítica?", h:"La 'licencia'.", o:[
+      ["La mata por apoptosis.",0,"Eso lo haría FasL."],
+      ["La activa: aumenta su B7 y sus citocinas, y estimula mejor al linfocito.",1,"Es la licencia de la APC."],
+      ["Bloquea su MHC.",0,"No."],
+      ["La hace migrar al timo.",0,"No."],
+      ["Le hace producir IL-2.",0,"No es su efecto principal."]]}
+  ]},
+  { n:"15.3", t:"T15 · Diferenciación de los CD4", qs:[
+    { q:"¿Qué secuencia describe correctamente la respuesta Th1?", h:"El ejemplo de la profesora.", o:[
+      ["IL-4 → STAT6 → GATA-3 → IgE.",0,"Es Th2."],
+      ["IL-12 → STAT4 → T-bet → IFN-γ → activación clásica del macrófago.",1,"Frente a microbios intracelulares."],
+      ["IL-6 → STAT3 → RORγt → IL-17.",0,"Es Th17."],
+      ["TGF-β → FoxP3 → IL-10.",0,"Es Treg."],
+      ["IL-21 → Bcl-6 → CXCR5.",0,"Es Tfh."]]},
+    { q:"¿Qué citocina del Th2 activa a los eosinófilos?", h:"La profesora la cita.", o:[
+      ["IL-4.",0,"Induce IgE."],
+      ["IL-5.",1,"Por eso es clave en la defensa frente a helmintos."],
+      ["IL-13.",0,"Moco y macrófago alternativo."],
+      ["IFN-γ.",0,"Es Th1."],
+      ["IL-17.",0,"Recluta neutrófilos."]]},
+    { q:"El TGF-β favorece la diferenciación a Th17 cuando:", h:"Depende de su compañero.", o:[
+      ["Está solo.",0,"Solo o con IL-2 favorece Treg."],
+      ["Se combina con citocinas inflamatorias como la IL-6.",1,"Con IL-2, en cambio, favorece los Treg."],
+      ["Se combina con IL-4.",0,"Eso daría Th9."],
+      ["Se combina con IL-12.",0,"No."],
+      ["Nunca.",0,"Sí lo hace con IL-6."]]},
+    { q:"¿Qué permite al Tfh desplazarse al folículo para ayudar a los B?", h:"Su factor de transcripción cambia un receptor de quimiocina.", o:[
+      ["Bcl-6 aumenta CXCR5, que sigue a CXCL13, y reduce CCR7.",1,"Allí da CD40L e IL-21 al linfocito B."],
+      ["T-bet aumenta CCR7.",0,"No."],
+      ["FoxP3 aumenta CD25.",0,"Es de los Treg."],
+      ["GATA-3 aumenta CCR9.",0,"No."],
+      ["RORγt aumenta S1PR1.",0,"No."]]},
+    { q:"¿Cuál de estos NO es un mecanismo con el que los Treg frenan la respuesta?", h:"Tres son frenos; uno es un mecanismo de muerte de los CTL.", o:[
+      ["CTLA-4, que quita B7 a las APC.",0,"Sí es un mecanismo de los Treg."],
+      ["IL-10 y TGF-β.",0,"Sí lo es."],
+      ["Consumir IL-2 gracias a su CD25 alto.",0,"Sí lo es."],
+      ["Liberar perforina y granzimas sobre los linfocitos efectores.",1,"Es el mecanismo de los CTL, no el principal de los Treg."],
+      ["Ninguno de los anteriores frena.",0,"Los tres primeros sí frenan."]]},
+    { q:"¿Qué ocurre entre los programas Th1 y Th2?", h:"Regulación cruzada.", o:[
+      ["Se potencian mutuamente.",0,"Al contrario."],
+      ["Se inhiben mutuamente: el IFN-γ/T-bet inhibe el Th2 y la IL-4/GATA-3 inhibe el Th1.",1,"Así cada programa se estabiliza."],
+      ["Son el mismo programa.",0,"Son distintos."],
+      ["El Th2 se convierte en Th1 siempre.",0,"No."],
+      ["No interaccionan.",0,"Sí lo hacen."]]}
+  ]},
+  { n:"15.4", t:"T15 · CD8 y función citotóxica", qs:[
+    { q:"¿Qué papel tiene la perforina?", h:"Abre la puerta a otras moléculas.", o:[
+      ["Fragmenta el ADN.",0,"Lo hacen las caspasas y la nucleasa."],
+      ["Forma poros en la membrana de la diana que permiten la entrada de las granzimas.",1,"Las granzimas activan la apoptosis."],
+      ["Activa a FADD.",0,"Es la vía de Fas."],
+      ["Presenta el antígeno.",0,"No."],
+      ["Libera citocromo c directamente.",0,"Lo provoca la granzima B a través de BID."]]},
+    { q:"¿Cuáles son las dos rutas por las que la granzima B causa apoptosis?", h:"Una directa y otra a través de un orgánulo.", o:[
+      ["Activación de la caspasa-3 directamente, y corte de BID con liberación de citocromo c y activación de la caspasa-9.",1,"Ambas convergen en las caspasas efectoras."],
+      ["A través de FADD y caspasa-8.",0,"Es la vía de Fas."],
+      ["A través de JAK y STAT.",0,"No."],
+      ["Activando el complemento.",0,"No."],
+      ["Inhibiendo la síntesis de proteínas.",0,"No es su mecanismo."]]},
+    { q:"¿En qué se diferencia la muerte por Fas–FasL de la de perforina y granzimas?", h:"¿Dónde empieza la señal?", o:[
+      ["Fas–FasL no causa apoptosis.",0,"Sí la causa."],
+      ["En Fas–FasL la señal empieza en un receptor de superficie de la diana (FADD, caspasa-8) sin introducir enzimas.",1,"Es la vía extrínseca."],
+      ["Fas–FasL necesita perforina.",0,"No."],
+      ["La perforina activa la caspasa-8.",0,"No."],
+      ["No hay diferencias.",0,"Sí las hay."]]},
+    { q:"¿Necesita un CTL ya diferenciado coestimulación para matar a su diana?", h:"Piensa en las células infectadas, que no expresan B7.", o:[
+      ["Sí, siempre necesita B7.",0,"Solo el CD8 virgen depende de B7."],
+      ["No: le basta con reconocer el péptido–MHC-I de la diana.",1,"La coestimulación es necesaria en el priming, no para matar."],
+      ["Solo si la diana es un tumor.",0,"No."],
+      ["Necesita CD40L.",0,"No."],
+      ["Necesita IL-4.",0,"No."]]},
+    { q:"¿Qué caracteriza el agotamiento de los CD8?", h:"Ocurre cuando el antígeno no desaparece.", o:[
+      ["Mueren todos inmediatamente.",0,"Persisten con función reducida."],
+      ["Expresan receptores inhibidores como PD-1 y pierden progresivamente proliferación, IFN-γ y citotoxicidad.",1,"Ocurre en infecciones crónicas y tumores."],
+      ["Recuperan CCR7 y CD62L.",0,"Eso es la memoria central."],
+      ["Se convierten en Treg.",0,"No."],
+      ["Fabrican más IFN-γ.",0,"Al contrario."]]},
+    { q:"¿Qué es la presentación cruzada?", h:"Un antígeno de fuera acaba en MHC-I.", o:[
+      ["La presentación de péptidos propios en MHC-II.",0,"No."],
+      ["La presentación por la célula dendrítica en MHC-I de antígenos captados del exterior, que permite activar CD8 frente a virus o tumores.",1,"Permite el priming cruzado del CD8."],
+      ["La presentación de lípidos en CD1d.",0,"Eso lo reconocen las iNKT."],
+      ["La unión de CD40L a CD40.",0,"Es la licencia."],
+      ["La activación del CD4 por el CD8.",0,"No."]]}
+  ]},
+  { n:"15.5", t:"T15 · Otros linfocitos T y memoria", qs:[
+    { q:"¿Qué reconocen las células iNKT?", h:"No son péptidos.", o:[
+      ["Péptidos en MHC-I.",0,"No."],
+      ["Lípidos presentados por CD1d.",1,"Responden muy rápido y hacen de puente entre innata y adaptativa."],
+      ["Metabolitos microbianos en MR1.",0,"Eso lo reconocen las MAIT."],
+      ["Azúcares con selectinas.",0,"No."],
+      ["Anticuerpos.",0,"No."]]},
+    { q:"¿Qué caracteriza a los linfocitos T de memoria central (TCM)?", h:"Siguen yendo a los ganglios.", o:[
+      ["Son residentes en un tejido y expresan CD69.",0,"Eso es TRM."],
+      ["Conservan CCR7 y CD62L, recirculan por los ganglios y proliferan mucho.",1,"Los TEM, en cambio, patrullan los tejidos."],
+      ["Han perdido el TCR.",0,"No."],
+      ["Son agotados.",0,"No."],
+      ["Solo existen en el timo.",0,"No."]]},
+    { q:"¿Por qué la respuesta de memoria es más rápida que la primaria?", h:"Hay más células, más preparadas.", o:[
+      ["Porque no necesita antígeno.",0,"Sí lo necesita."],
+      ["Porque hay más células específicas, con genes efectores más accesibles y menos dependientes de coestimulación.",1,"Sobreviven gracias a IL-7 e IL-15."],
+      ["Porque los linfocitos de memoria son vírgenes.",0,"No lo son."],
+      ["Porque usan anticuerpos.",0,"No en el caso de los T."],
+      ["Porque no se dividen.",0,"Sí se dividen."]]}
+  ]}
+  ]
+}
+};
+
+const KEY = "tests-inmuno-v1";
+let store = {};
+try { store = JSON.parse(localStorage.getItem(KEY) || "{}") || {}; } catch (e) { store = {}; }
+function save(){ try { localStorage.setItem(KEY, JSON.stringify(store)); } catch (e) {} }
+
+let tema = Object.keys(DATA)[0];
+const view = document.getElementById("view");
+const tabs = document.getElementById("tabs");
+const L = ["A","B","C","D","E"];
+
+function renderTabs(){
+  tabs.innerHTML = "";
+  Object.keys(DATA).forEach(k => {
+    const b = document.createElement("button");
+    b.className = "tab"; b.type = "button"; b.textContent = k.replace("T","Temas ").replace(/^Temas (\d+)$/,"Tema $1");
+    b.setAttribute("aria-pressed", k === tema ? "true" : "false");
+    b.onclick = () => { tema = k; renderTabs(); renderList(); };
+    tabs.appendChild(b);
+  });
+}
+
+function renderList(){
+  const d = DATA[tema];
+  view.innerHTML = "";
+  const h = document.createElement("h2"); h.textContent = d.titulo; view.appendChild(h);
+  const list = document.createElement("div"); list.className = "points"; list.style.marginTop = "14px";
+  d.puntos.forEach((p, i) => {
+    const b = document.createElement("button"); b.className = "point"; b.type = "button";
+    const best = store[tema + "|" + p.n];
+    b.innerHTML = `<span class="pnum">${p.n}</span><span class="ptitle">${p.t}</span><span class="pmeta">${p.qs.length} preguntas${best!=null?`<span class="best">${best}/${p.qs.length}</span>`:""}</span>`;
+    b.onclick = () => startQuiz(i);
+    list.appendChild(b);
+  });
+  view.appendChild(list);
+}
+
+function shuffle(a){ for (let i=a.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; } return a; }
+
+let quiz = null;
+function startQuiz(pi){
+  const p = DATA[tema].puntos[pi];
+  quiz = { pi, p, i:0, aciertos:0, answers: p.qs.map(()=>null), orders: p.qs.map(q => shuffle(q.o.map((_,k)=>k))), hints: p.qs.map(()=>false) };
+  renderQ();
+}
+
+function renderQ(){
+  const { p, i } = quiz; const q = p.qs[i]; const order = quiz.orders[i]; const ans = quiz.answers[i];
+  view.innerHTML = "";
+  const top = document.createElement("div"); top.className = "bar";
+  top.innerHTML = `<button class="btn" type="button" id="back">← Puntos</button><span class="qcount">Punto ${p.n} · ${p.t}</span>`;
+  view.appendChild(top);
+  top.querySelector("#back").onclick = renderList;
+  const prog = document.createElement("div"); prog.className = "progress"; prog.style.margin = "12px 0";
+  prog.innerHTML = `<span style="width:${(i/p.qs.length)*100}%"></span>`; view.appendChild(prog);
+
+  const card = document.createElement("section"); card.className = "card";
+  card.innerHTML = `<span class="qcount">Pregunta ${i+1} de ${p.qs.length}</span><p class="qtext">${q.q}</p>`;
+  const opts = document.createElement("div"); opts.className = "opts";
+  order.forEach((k, pos) => {
+    const [txt, ok, why] = q.o[k];
+    const b = document.createElement("button"); b.className = "opt"; b.type = "button";
+    let inner = `<span class="letter">${L[pos]}</span><span class="otext">${txt}`;
+    if (ans !== null) {
+      b.disabled = true;
+      if (ok) b.classList.add("ok"); else if (k === ans) b.classList.add("bad");
+      const verdict = ok ? "Correcta" : (k === ans ? "Tu respuesta: incorrecta" : "Incorrecta");
+      inner += `<span class="verdict">${verdict}</span><span class="why">${why}</span>`;
+    }
+    b.innerHTML = inner + "</span>";
+    b.onclick = () => { if (quiz.answers[i] !== null) return; quiz.answers[i] = k; if (ok) quiz.aciertos++; renderQ(); };
+    opts.appendChild(b);
+  });
+  card.appendChild(opts);
+
+  if (quiz.hints[i] && ans === null) {
+    const hb = document.createElement("div"); hb.className = "hint"; hb.innerHTML = `<b>Pista:</b> ${q.h}`; card.appendChild(hb);
+  }
+  const nav = document.createElement("div"); nav.className = "bar";
+  const left = document.createElement("div"); left.style.display = "flex"; left.style.gap = "8px";
+  const prev = document.createElement("button"); prev.className = "btn"; prev.type = "button"; prev.textContent = "Anterior"; prev.disabled = i === 0;
+  prev.onclick = () => { quiz.i--; renderQ(); };
+  left.appendChild(prev);
+  if (ans === null && !quiz.hints[i]) {
+    const hint = document.createElement("button"); hint.className = "btn"; hint.type = "button"; hint.textContent = "Pista";
+    hint.onclick = () => { quiz.hints[i] = true; renderQ(); };
+    left.appendChild(hint);
+  }
+  nav.appendChild(left);
+  const next = document.createElement("button"); next.className = "btn primary"; next.type = "button";
+  const last = i === p.qs.length - 1;
+  next.textContent = last ? "Ver resultado" : "Siguiente";
+  next.disabled = ans === null;
+  next.onclick = () => { if (last) renderResult(); else { quiz.i++; renderQ(); } };
+  nav.appendChild(next);
+  card.appendChild(nav);
+  view.appendChild(card);
+}
+
+function renderResult(){
+  const { p, aciertos } = quiz; const n = p.qs.length;
+  const k = tema + "|" + p.n; if (store[k] == null || aciertos > store[k]) { store[k] = aciertos; save(); }
+  const msg = aciertos === n ? "Punto dominado." : aciertos >= Math.ceil(n*0.7) ? "Bien. Repasa las que has fallado." : "Vuelve a leer este punto de los apuntes y repite el test.";
+  view.innerHTML = `<section class="card result"><span class="qcount">Punto ${p.n} · ${p.t}</span><span class="score">${aciertos}/${n}</span><p>${msg}</p>
+  <div class="bar" style="justify-content:center"><button class="btn" type="button" id="rev">Revisar respuestas</button><button class="btn" type="button" id="rep">Repetir test</button><button class="btn primary" type="button" id="lst">Elegir otro punto</button></div></section>`;
+  document.getElementById("rev").onclick = () => { quiz.i = 0; renderQ(); };
+  document.getElementById("rep").onclick = () => startQuiz(quiz.pi);
+  document.getElementById("lst").onclick = renderList;
+}
+
+renderTabs(); renderList();
+</script>

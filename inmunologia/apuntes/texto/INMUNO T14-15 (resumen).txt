@@ -1,0 +1,438 @@
+TEMA 14 : MOLÉCULAS DE ADHESIÓN Y SUS
+LIGANDOS (RESUMEN)
+Lo que hay que saberse tal cual, con el nivel de detalle que pide la Prof. Gema.
+
+
+1. MOVERSE ES PARTE DE LA FUNCIÓN INMUNITARIA
+
+En sencillo: el linfocito tiene que estar en el sitio adecuado: buscar, encontrar y actuar.
+
+
+1.1 Buscar, encontrar y actuar
+
+    ● Vigilancia (los vírgenes recirculan por los ganglios), encuentro (antígeno,
+
+         dendríticas y linfocitos juntos) y función efectora (cambian su homing y van al
+
+         tejido).
+
+
+1.2 Los órganos linfoides: red de vigilancia y encuentro
+
+    ● Primarios (médula ósea, timo): se forman. Secundarios (ganglios, bazo, MALT):
+
+         buscan el antígeno y se activan.
+
+    ● Los vírgenes recirculan sangre → ganglio → linfa → sangre, porque cada clon es
+
+         muy escaso.
+
+
+2. EL GANGLIO LINFÁTICO: ENTRAR, COLOCARSE Y SALIR
+
+En sencillo: los linfocitos llegan por la sangre y el antígeno por la linfa; dentro, cada uno va
+
+a su zona.
+
+
+2.1 El ganglio reúne células y antígeno por rutas distintas
+
+    ● Linfocitos: por la sangre, a través de las HEV. Antígeno y dendríticas: por la linfa
+
+         aferente. Salida: linfa eferente.
+
+
+2.2 Dentro del ganglio, las quimiocinas crean zonas funcionales IMP
+
+
+
+1
+    ● T vírgenes y dendríticas: CCR7 → CCL19/CCL21 → zona T (ahí se encuentran).
+
+    ● Linfocitos B: CXCR5 → CXCL13 → folículos.
+
+
+2.3 Cómo salen del ganglio: S1P y S1PR1
+
+    ● S1P baja en el ganglio y alta en la linfa; con S1PR1 el linfocito la sigue y sale.
+
+    ● Si reconoce el antígeno: ↑ CD69 → ↓ S1PR1 → se queda mientras se activa.
+
+
+3. LA EXTRAVASACIÓN: CÓMO SALE UN LEUCOCITO DE LA
+
+SANGRE
+
+En sencillo: frenar, recibir la orden, agarrarse y colarse.
+
+
+3.1 Una secuencia de pasos IMP
+
+    ● Rodamiento (selectinas) → activación (quimiocina) → adhesión firme (integrinas)
+
+       → diapédesis.
+
+    ● Si rueda pero no se adhiere: falla la señal de la quimiocina o la integrina.
+
+
+3.2 Las selectinas: el rodamiento
+
+    ● Reconocen el azúcar sialil-Lewis X; uniones débiles y reversibles.
+
+    ● L-selectina (CD62L) en leucocitos → PNAd de las HEV (entrada al ganglio). P-
+
+       selectina (endotelio y plaquetas). E-selectina (endotelio activado por TNF e IL-1).
+
+    ● LAD II: falla el sialil-Lewis X → no ruedan.
+
+
+3.3 Las integrinas: el anclaje IMP
+
+    ● Dos cadenas (α y β); en reposo baja afinidad, activadas alta afinidad.
+
+    ● LFA-1 ↔ ICAM-1 (adhesión firme y sinapsis). VLA-4 ↔ VCAM-1 (efectores,
+       endotelio inflamado). α4β7 ↔ MAdCAM-1 (intestino).
+
+    ● LAD I: falla la cadena β de LFA-1 → ruedan pero no se adhieren.
+
+
+
+
+2
+3.4 Las moléculas de la superfamilia de las inmunoglobulinas
+
+    ● ICAM-1 y VCAM-1 aumentan en el endotelio inflamado. CD2–CD58 sostiene el
+
+       contacto T–APC.
+
+
+3.5 Cómo activan las quimiocinas a las integrinas: la señal "de dentro
+
+afuera" IMP
+
+    ● Quimiocina pegada al endotelio → receptor con proteína G → señal dentro de la
+
+       célula → la integrina cambia de forma (alta afinidad) y se agrupa (más avidez).
+
+    ● La quimiocina activa; la integrina ancla. El TCR también activa LFA-1 así.
+
+
+3.6 La diapédesis
+
+    ● Busca un punto de paso, cruza entre células endoteliales (o a través de una) y
+
+       sigue el gradiente de quimiocinas.
+
+
+4. HOMING Y MIGRACIÓN SELECTIVA
+
+En sencillo: cada linfocito tiene su combinación de llaves; al activarse cambia de llaves.
+
+
+4.1 El código de homing: por qué un virgen va al ganglio y un efector al
+
+tejido IMP
+
+    ● Virgen → ganglio: CD62L–PNAd (rueda) · CCR7–CCL19/21 (activa) · LFA-1–ICAM-1
+
+       (se para).
+
+    ● Efector → tejido inflamado: pierde CD62L y CCR7; E/P-selectina, CXCR3, VLA-4–
+
+       VCAM-1 y LFA-1–ICAM-1.
+
+
+4.2 El homing efector puede ser específico de cada tejido
+
+    ● Intestino: α4β7–MAdCAM-1 y CCR9–CCL25. Piel: CLA–E-selectina.
+
+
+4.3 El neutrófilo y el linfocito B
+
+
+
+3
+    ● Neutrófilo: P/E-selectina, CXCL8, LFA-1/Mac-1–ICAM-1. Linfocito B: CCR7 para
+
+       entrar, CXCR5–CXCL13 al folículo, S1PR1 para salir.
+
+
+5. LA SINAPSIS INMUNOLÓGICA
+
+En sencillo: reconocerse, sujetarse y darse permiso.
+
+
+5.1 Reconocimiento, adhesión y coestimulación
+
+    ● TCR–péptido–MHC (reconocimiento), LFA-1–ICAM-1 y CD2–CD58 (adhesión), CD28–
+
+       B7 y CD40L–CD40 (coestimulación).
+
+
+5.2 La sinapsis se organiza en anillos
+
+    ● cSMAC (centro): TCR y CD28, la señal. pSMAC: LFA-1–ICAM-1, sujeta. dSMAC:
+
+       citoesqueleto, explora.
+
+
+5.3 Funciones de la sinapsis
+
+    ● Activar (señal sostenida), polarizar (secreción dirigida de citocinas o gránulos) y
+
+       terminar.
+
+
+6. CIERRE: LLEGAR, CRUZAR Y CONTACTAR
+    ● Llegar (homing, CCR7 y CXCR5) · cruzar (selectinas, quimiocinas, integrinas) ·
+
+       contactar (LFA-1–ICAM-1, CD2–CD58, sinapsis).
+
+
+
+
+4
+TEMA 15 : GENERACIÓN DE LINFOCITOS T
+EFECTORES (RESUMEN)
+1. DEL LINFOCITO T VIRGEN AL ENCUENTRO CON EL
+
+ANTÍGENO
+
+En sencillo: el T virgen es un vigilante dormido que busca su antígeno.
+
+
+1.1 El linfocito T virgen
+
+    ● En reposo, poco citoplasma; sobrevive gracias a la IL-7; recircula buscando su
+
+       antígeno.
+
+
+1.2 Primero se prueban con la adhesión
+
+    ● Contactos breves con LFA-1–ICAM-1 y CD2–CD58; si el TCR reconoce, LFA-1 pasa a
+
+       alta afinidad y el contacto se alarga.
+
+
+1.3 El priming y la sinapsis
+
+    ● Primera activación, sobre una célula dendrítica en el ganglio: señal 1 (TCR–
+
+       péptido–MHC), señal 2 (CD28–B7), señal 3 (citocinas).
+
+
+2. COESTIMULACIÓN, IL-2 Y EXPANSIÓN CLONAL
+
+En sencillo: sin permiso (CD28) no hay activación; con permiso, el linfocito fabrica IL-2 y se
+
+multiplica.
+
+
+2.1 Por qué hace falta la coestimulación IMP
+
+    ● Señal 1 sola → anergia (tolerancia periférica). Señal 2 sola → nada. 1 + 2 →
+
+       activación.
+
+    ● Los CTL ya diferenciados matan sin coestimulación.
+
+
+
+5
+2.2 Cómo se induce la IL-2 IMP
+
+    ● El TCR activa NFAT, AP-1 y NF-κB, que se unen juntos al gen de la IL-2. CD28
+
+       refuerza y hace que el ARNm de IL-2 dure más.
+
+
+2.3 El circuito de la IL-2 y CD25 IMP
+
+    ● α (CD25) sola: no señaliza. βγc: afinidad intermedia (T en reposo, NK). αβγc: alta
+
+       afinidad (unas 100 veces más).
+
+    ● El T activado fabrica IL-2 y aumenta CD25 → responde a su IL-2 (autocrina) →
+
+       STAT5 → expansión clonal.
+
+
+2.4 Otras parejas que refuerzan la respuesta
+
+    ● CD40L–CD40: el T licencia a la APC (más B7 y citocinas). ICOS: favorece Tfh.
+
+
+2.5 Los frenos: CTLA-4 y PD-1
+
+    ● CTLA-4 compite con CD28 por B7 (sobre todo en el ganglio). PD-1 frena el TCR y
+
+       CD28 en la fase efectora.
+
+
+2.6 La activación ocurre en oleadas
+
+    ● Minutos: NFAT y NF-κB. Horas: IL-2, CD25, CD69 (retención). Días: CTLA-4, PD-1;
+
+       pierde CD62L y CCR7 y gana VLA-4.
+
+
+3. DIFERENCIACIÓN DE LOS LINFOCITOS T CD4 EFECTORES
+
+En sencillo: las citocinas encienden un programa (factor de transcripción) que decide el
+
+tipo de soldado.
+
+
+3.1 El entorno de citocinas decide el destino IMP
+
+    ● Para cada población: qué la induce → factor de transcripción → citocinas que
+
+       fabrica → función.
+
+
+
+
+6
+3.2 Th1: activación clásica del macrófago IMP
+
+    ● IL-12 (STAT4) e IFN-γ (STAT1) → T-bet → IFN-γ (+ CD40L, TNF) → activación clásica
+
+       del macrófago → mata microbios intracelulares.
+
+
+3.3 Th2: defensa frente a helmintos y alergia IMP
+
+    ● IL-4 → STAT6 → GATA-3 → IL-4 (IgE, mastocitos), IL-5 (eosinófilos), IL-13 (moco,
+
+       macrófago alternativo) → helmintos y alergia.
+
+
+3.4 Th17: bacterias y hongos extracelulares
+
+    ● IL-6 + TGF-β (IL-23 lo mantiene) → STAT3 → RORγt → IL-17 (neutrófilos) e IL-22
+
+       (barrera).
+
+
+3.5 Th9 y Th22
+
+    ● Th9: IL-9 (tipo 2, alergia). Th22: IL-22 (barrera).
+
+
+3.6 Tfh: ayuda a los linfocitos B en el folículo
+
+    ● ICOS + IL-6/IL-21 → Bcl-6 → ↑CXCR5 (folículo) → CD40L e IL-21 → cambio de
+
+       isotipo y afinidad.
+
+
+3.7 Treg: frenar la respuesta
+
+    ● CD25 alto + FoxP3. Tímicos (tolerancia a lo propio) y periféricos (TGF-β + IL-2).
+
+    ● Frenan con CTLA-4, IL-10 y TGF-β y consumiendo IL-2. Fallo de FoxP3: IPEX.
+
+    ● TGF-β + IL-2 → Treg; TGF-β + IL-6 → Th17.
+
+
+3.8 Cada programa se refuerza a sí mismo e inhibe a los demás
+
+    ● IFN-γ refuerza T-bet; IL-4 refuerza GATA-3. Th1 y Th2 se inhiben mutuamente.
+
+
+4. ACTIVACIÓN DE LOS CD8 Y FUNCIÓN CITOTÓXICA
+
+En sencillo: el CD8 se activa en el ganglio y después mata en el tejido.
+
+
+
+7
+4.1 Del CD8 virgen al CTL
+
+    ● Priming sobre una dendrítica (MHC-I + coestimulación) → IL-2, expansión → CTL →
+
+       mata a la diana sin coestimulación.
+
+
+4.2 La ayuda del CD4 y la presentación cruzada
+
+    ● El CD4 licencia a la dendrítica con CD40L–CD40 (más B7). Presentación cruzada: la
+
+       dendrítica presenta en MHC-I antígenos captados de fuera.
+
+
+4.3 Cómo mata el CTL: la sinapsis y los gránulos IMP
+
+    ● TCR–MHC-I → sinapsis → polariza los gránulos → degranulación dirigida →
+
+       apoptosis → ataca a otra (serial killing).
+
+    ● Perforina: poros, deja entrar a las granzimas. Granzimas: activan la apoptosis.
+
+
+4.4 Las dos vías por las que la granzima B causa la apoptosis
+
+    ● Directa: granzima B → caspasa-3. Mitocondrial: granzima B → BID → citocromo c
+
+       → apoptosoma → caspasa-9 → caspasa-3.
+
+
+4.5 Fas–FasL: la otra vía de muerte IMP
+
+    ● FasL–Fas → FADD → caspasa-8 → caspasas efectoras. Empieza en un receptor de
+
+       superficie (vía extrínseca), sin introducir enzimas.
+
+
+4.6 Los CTL también fabrican citocinas
+
+    ● IFN-γ (macrófagos, MHC) y TNF (inflamación).
+
+
+4.7 El agotamiento de los CD8 IMP
+
+    ● Antígeno eliminado → contracción y memoria. Antígeno persistente →
+
+       agotamiento: PD-1, TIM-3, LAG-3; ↓ proliferación, IFN-γ y citotoxicidad →
+
+       cronicidad.
+
+
+5. OTROS LINFOCITOS T EFECTORES
+
+8
+    ● T γδ: estrés e infección sin MHC clásico. iNKT: lípidos en CD1d, puente innata–
+
+       adaptativa. MAIT: metabolitos microbianos en MR1.
+
+
+6. LINFOCITOS T DE MEMORIA
+
+6.1 De la expansión a la memoria
+
+    ● La mayoría de los efectores mueren; una fracción queda como memoria.
+
+
+6.2 Características de la memoria
+
+    ● Sobreviven con IL-7 (e IL-15); responden más rápido y con menos coestimulación.
+
+
+6.3 Tipos de memoria
+
+    ● TCM: CCR7+ CD62L+, ganglios, gran proliferación. TEM: tejidos, respuesta rápida.
+
+       TRM: residentes, CD69.
+
+
+7. CIERRE: DE VIRGEN A EFECTOR
+    ● Reconocer (TCR + CD28–B7) → expandir (IL-2 + CD25) → especializar (citocinas:
+
+       CD4 coordina, CD8 mata) → frenos → memoria.
+
+
+
+
+9
+
