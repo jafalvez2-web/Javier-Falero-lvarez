@@ -51,7 +51,7 @@ H2: 4.4 Cadenas compartidas: γc, βc y gp130
 B: La **cadena γc** la comparten IL-2, IL-4, IL-7 e IL-15, entre otras: si falla, fallan todas.
 H2: 4.5 La IL-2 y su receptor: el ensamblaje regula la sensibilidad IMP
 X: Relacionado con "Las 3 señales de las APC" (PT1, PT2).
-B: Con **CD25** el receptor es de **alta afinidad**. El T activado fabrica IL-2 y expresa CD25: responde a su propia IL-2 (**autocrina**) → **STAT5** → se multiplica y sobrevive.
+B: Con **CD25** el receptor es de **alta afinidad**. El T activado fabrica IL-2 y expresa CD25: responde a su propia IL-2 (**autocrina**) → se multiplica y sobrevive.
 B: Los **Treg** (mucho CD25) se quedan la IL-2 y frenan a los efectores.
 H2: 4.6 La cadena γc y la inmunodeficiencia X-SCID
 B: Sin γc: sin **IL-7** no hay **linfocitos T** y sin **IL-15** no hay **NK**. Es la **X-SCID**.
@@ -59,9 +59,13 @@ H2: 4.7 IL-6: señalización clásica y trans-señalización
 B: **Clásica** (receptor de membrana, solo hígado y pocas células): antiinflamatoria. **Trans-señalización** (receptor soluble, cualquier célula): proinflamatoria.
 H2: 4.8 IL-12: el puente entre la inmunidad innata y el programa tipo 1 IMP
 X: Relacionado con "Activación de T CD4 en Th1" (F21, DES, PT1, PT2).
-B: La fabrican **macrófagos y DC**; activa **STAT4**: T CD4 → **Th1** e **IFN-γ** (Th1 y NK). Bucle: IFN-γ → macrófago → más IL-12.
-H2: 4.9 Citocinas hematopoyéticas: el suministro de células desde la médula ósea
+B: La fabrican **macrófagos y DC**; induce **T-bet**: T CD4 → **Th1** e **IFN-γ** (Th1 y NK). Bucle: IFN-γ → macrófago → más IL-12.
+H2: 4.9 Citocinas hematopoyéticas e IL-7
 B: **IL-7** (linfocitos), **G-CSF** (neutrófilos), **eritropoyetina** (riñón; glóbulos rojos).
+
+B: **IL-7**: mantiene vivos a los **T vírgenes** (lo dice la profesora); usa γc.
+H2: 4.10 IL-4, IL-5 e IL-13: la respuesta tipo 2
+B: Las fabrica el **Th2**. **IL-4** → B → **IgE** (y Th2). **IL-5** → **eosinófilos** (lo dice la profesora). **IL-13** → moco.
 
 H1: 5. INTERFERONES Y FAMILIA DE LA IL-10: CITOCINAS DE CLASE II
 P: **En sencillo:** los interferones defienden de los virus y activan al macrófago; la IL-10 frena.
@@ -70,7 +74,7 @@ B: **Interferón tipo I** (antiviral), **IFN-γ** (activa macrófagos), **tipo I
 H2: 5.2 El receptor de clase II
 B: Sin WSXWS; **el STAT que se activa decide el programa**.
 H2: 5.3 Tres tipos de interferón y la familia de la IL-10
-B: Tipo I: receptor en casi todas las células, antiviral. IFN-γ: **STAT1**, macrófagos. Tipo III: solo **epitelios**.
+B: Tipo I: receptor en casi todas las células, antiviral. IFN-γ: activa macrófagos. Tipo III: solo **epitelios**.
 H2: 5.4 IFN tipo I: el estado antiviral
 B: La célula infectada (y las **DC plasmacitoides**) fabrica interferón; las vecinas encienden genes que **bloquean al virus** (estado antiviral) y aumentan el **MHC-I**.
 H2: 5.5 IFN tipo II: el IFN-γ activa al macrófago IMP
@@ -80,8 +84,8 @@ H2: 5.6 IFN tipo III: el IFN-λ en las barreras
 B: Antiviral solo en las **mucosas**.
 H2: 5.7 IL-10: el freno activo de la inflamación
 B: De **Treg** y macrófagos. Las presentadoras fabrican **menos IL-12 y TNF** y expresan **menos MHC-II**: menos Th1, menos daño.
-H2: 5.8 Combinaciones JAK–STAT y frenos intracelulares
-B: **IL-12: STAT4** · **IFN-γ: STAT1** · **IL-4: STAT6** · **IL-2: STAT5**. Freno: **SOCS** (retroalimentación negativa).
+H2: 5.8 Por qué dos células responden distinto a la misma citocina
+B: No hace falta saber qué STAT usa cada citocina. **Dos células responden distinto** según su receptor, sus genes y las otras señales. Freno: **SOCS** (retroalimentación negativa).
 
 H1: 6. SUPERFAMILIA DEL TNF
 P: **En sencillo:** mensajes de tres piezas que inflaman, ayudan o mandan morir.
@@ -169,3 +173,19 @@ H2: 11.2 Un pequeño foco cutáneo revela cómo CXCL8 recluta neutrófilos
 B: TNF e IL-1 activan el endotelio; **CXCL8** trae neutrófilos; el **pus** son neutrófilos, bacterias y restos.
 H2: 11.3 Cierre: una conversación inmunitaria bajo control
 B: **Hablar** (citocinas), **escuchar** (receptor) y **regular** (IL-10, antagonistas, frenos).
+
+H1: 12. PARA RAZONAR COMO PIDE LA PROFESORA
+H2: 12.1 Las cuatro vías de señalización, comparadas IMP
+B: **JAK–STAT** (IL-2, IL-4, IL-6, IL-12, interferones, IL-10): JAK fosforila → STAT al núcleo → genes.
+B: **IL-1**: misma vía que los TLR (**MyD88**) → **NF-κB** → genes inflamatorios.
+B: **TNF**: **NF-κB** (inflamación, supervivencia) o **caspasa-8** (muerte).
+B: **Quimiocinas**: **proteína G** → citoesqueleto e integrinas → migración (no va a encender genes).
+H2: 12.2 ¿Qué pasaría si…?
+B: **Bloqueo del TNF**: menos activación del endotelio y menos inflamación (anti-TNF).
+B: **Sin IL-6**: no sube la proteína C reactiva, menos fiebre, menos Th17.
+B: **Sin CD25**: necesita mucha IL-2 → mala expansión clonal.
+B: **Sin γc**: sin IL-7 no hay T y sin IL-15 no hay NK → **X-SCID**.
+B: **Macrófago sin IFN-γ**: no mata a los microbios intracelulares → infección crónica.
+B: **Sin IL-10**: inflamación excesiva y daño tisular.
+B: **Neutrófilo sin receptor de CXCL8**: rueda pero no se adhiere ni sale del vaso.
+B: **Sin inflamasoma**: la IL-1β no madura → menos fiebre e inflamación.

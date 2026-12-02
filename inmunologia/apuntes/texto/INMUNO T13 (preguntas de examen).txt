@@ -95,13 +95,11 @@ que se conviertan en Th1 es la tercera señal: ante microbios intracelulares, la
 
 dendríticas y los macrófagos producen IL-12, y las NK producen IFN-γ.
 
-La IL-12 activa STAT4, mientras que el IFN-γ activa STAT1, que induce T-bet, el factor de
+La IL-12 y el IFN-γ inducen T-bet, el factor de transcripción del linaje Th1. T-bet activa el
 
-transcripción del linaje Th1. T-bet y STAT4 activan el gen del IFN-γ y aumentan el receptor
+gen del IFN-γ y aumentan el receptor de la IL-12, creando una retroalimentación positiva
 
-de la IL-12, creando una retroalimentación positiva que compromete al linfocito como
-
-Th1.
+que compromete al linfocito como Th1.
 
 Su principal molécula efectora es el IFN-γ, que activa a los macrófagos por la vía clásica
 
@@ -131,11 +129,11 @@ En los apuntes: 2.3, 5.8, 7.5, 8.2 y 10.2. Casi todo es de este tema; solo GATA-
 
 Los linfocitos Th2 son linfocitos T CD4 colaboradores que se diferencian cuando el linfocito
 
-T virgen se activa en presencia de IL-4. Esta citocina activa STAT6, que induce GATA-3, el
+T virgen se activa en presencia de IL-4. Esta citocina induce GATA-3, el regulador maestro
 
-regulador maestro del linaje Th2. El inicio de la respuesta de tipo 2 se ve favorecido por
+del linaje Th2. El inicio de la respuesta de tipo 2 se ve favorecido por citocinas del epitelio
 
-citocinas del epitelio como la IL-25.
+como la IL-25.
 
 Sus principales moléculas efectoras son la IL-4, la IL-5 y la IL-13. La IL-4 induce en los
 
@@ -223,13 +221,11 @@ señal, el linfocito no se activa y puede quedar anérgico.
 
 La tercera señal la aportan las citocinas presentes en el ambiente, que deciden en qué
 
-tipo de linfocito efector se diferencia el T CD4. La IL-12 induce la diferenciación hacia Th1 a
+tipo de linfocito efector se diferencia el T CD4. La IL-12 induce la diferenciación hacia Th1;
 
-través de STAT4; la IL-4, hacia Th2 a través de STAT6; el TGF-β junto con la IL-6 (o la IL-21
+la IL-4, hacia Th2; el TGF-β junto con la IL-6 (o la IL-21 o la IL-23), hacia Th17, y el TGF-β
 
-o la IL-23), hacia Th17 a través de STAT3, y el TGF-β junto con la IL-2, hacia linfocitos T
-
-reguladores.
+junto con la IL-2, hacia linfocitos T reguladores.
 
 
 
@@ -241,7 +237,7 @@ primeras señales, empieza a producir IL-2 y a expresar CD25, la cadena α de su
 
 de modo que forma el receptor de alta afinidad (αβγc). La señal de la IL-2, que se
 
-transmite a través de STAT5, actúa de forma autocrina e impulsa la proliferación y la
+transmite por la vía JAK–STAT, actúa de forma autocrina e impulsa la proliferación y la
 
 supervivencia del clon.
 
@@ -281,9 +277,7 @@ y entran en el núcleo, donde activan la transcripción de los genes que respond
 
 citocina. La combinación concreta de JAK y STAT de cada receptor explica la especificidad
 
-de cada citocina; por ejemplo, la IL-2 actúa a través de STAT5, la IL-4 de STAT6 y el IFN-γ de
-
-STAT1.
+de cada citocina.
 
 Esta vía está regulada para evitar una activación persistente. Los propios STAT inducen la
 
@@ -305,12 +299,12 @@ Las citocinas no tienen un efecto fijo, sino que su acción depende de la red en
 
 actúan, lo que se explica por cinco propiedades. El pleiotropismo consiste en que una
 
+misma citocina produce efectos distintos en células diferentes, como la IL-4, que actúa
+
 
 
 8
-misma citocina produce efectos distintos en células diferentes, como la IL-4, que actúa
-
-sobre linfocitos B, timocitos y mastocitos. La redundancia significa que varias citocinas
+sobre linfocitos B, timocitos y mastocitos. La redundancia significa que varias citocinas
 
 distintas producen el mismo efecto, como la IL-2, la IL-4 y la IL-5, que inducen la
 
@@ -362,11 +356,11 @@ Una vez ensamblado, la procaspasa-1 se activa y la caspasa-1 corta la pro-IL-1β
 
 18 en sus formas maduras. Además, corta una proteína que forma poros en la membrana
 
+por los que salen estas citocinas, y la célula muere por piroptosis, una muerte celular
+
 
 9
-por los que salen estas citocinas, y la célula muere por piroptosis, una muerte celular
-
-inflamatoria. Las mutaciones activadoras de NLRP3 causan los síndromes periódicos
+inflamatoria. Las mutaciones activadoras de NLRP3 causan los síndromes periódicos
 
 asociados a criopirina.
 
@@ -400,12 +394,12 @@ Su papel se ve bien en la extravasación del neutrófilo. En primer lugar, el en
 
 activado por el TNF y la IL-1 expresa selectinas, que frenan al neutrófilo y le hacen rodar
 
+sobre la pared del vaso. Mientras rueda, el neutrófilo detecta la quimiocina CXCL8,
+
 
 
 10
-sobre la pared del vaso. Mientras rueda, el neutrófilo detecta la quimiocina CXCL8,
-
-presentada en la superficie del endotelio, a través de sus receptores CXCR1 y CXCR2. Esta
+presentada en la superficie del endotelio, a través de sus receptores CXCR1 y CXCR2. Esta
 
 señal activa su integrina LFA-1, que se une con fuerza a ICAM-1 del endotelio y produce la
 
@@ -433,20 +427,20 @@ no transmite señal; las cadenas β y γc forman un receptor de afinidad interme
 
 de las NK y los linfocitos T en reposo, y las tres cadenas juntas forman el receptor de alta
 
-afinidad, que expresan los linfocitos T activados y los Treg. La señal se transmite a través
+afinidad, que expresan los linfocitos T activados y los Treg. La señal se transmite por la vía
 
-de STAT5, y produce proliferación y supervivencia.
+JAK–STAT y produce proliferación y supervivencia.
 
 La cadena γc es compartida por los receptores de la IL-2, la IL-4, la IL-7, la IL-9, la IL-15 y la
 
 IL-21. Por ello, un defecto en ella impide la señalización de todas estas citocinas a la vez.
 
+Esta es la causa de la inmunodeficiencia combinada grave ligada al X (X-SCID): como la
+
 
 
 11
-Esta es la causa de la inmunodeficiencia combinada grave ligada al X (X-SCID): como la
-
-IL-7 es imprescindible para el desarrollo de los linfocitos T y la IL-15 para el de las NK, los
+IL-7 es imprescindible para el desarrollo de los linfocitos T y la IL-15 para el de las NK, los
 
 pacientes carecen de ambos tipos celulares, y sus linfocitos B, aunque presentes, no
 
@@ -483,6 +477,7 @@ cadena del receptor de la IL-6. b) CD25. c) La cadena γc. d) El receptor de la 
 
 
 
+
 12
      ● Respuesta: c. La γc (CD132); su defecto causa la X-SCID. La βc es de IL-3, IL-5 y GM-
 
@@ -496,11 +491,11 @@ cadenas β y γc. c) Las cadenas α, β y γc. d) Las cadenas α y γc. e) IL-2R
 
         intermedia (NK, T en reposo).
 
-5. ¿Qué STAT activa la IL-12 para que el linfocito T CD4 se convierta en Th1? a) STAT1.
+5. ¿Qué factor de transcripción induce la IL-12 para que el linfocito T CD4 se convierta
 
-b) STAT4. c) STAT5. d) STAT6. e) Ninguno, porque usa MyD88.
+en Th1? a) GATA-3. b) T-bet. c) FoxP3. d) RORγt. e) Ninguno, porque usa MyD88.
 
-     ● Respuesta: b. STAT1 es el del IFN-γ, STAT5 el de la IL-2 y STAT6 el de la IL-4 (Th2).
+     ● Respuesta: b. GATA-3 es del Th2, FoxP3 de los Treg y RORγt de los Th17.
 
 6. ¿En qué consiste el estado antiviral que induce el interferón tipo I? a) En que la
 
@@ -514,11 +509,11 @@ En la activación de la caspasa-1. e) En la producción de IL-17.
 
         virus e impiden montar virus nuevos.
 
-7. Sobre la IL-10, es correcto que: a) Activa la producción de IL-12 en las DC. b) Usa STAT4.
+7. Sobre la IL-10, es correcto que: a) Activa la producción de IL-12 en las DC. b) Activa a los
 
-c) Reduce el MHC-II y la coestimulación de las presentadoras. d) Usa un receptor de clase I
+linfocitos Th1. c) Reduce el MHC-II y la coestimulación de las presentadoras. d) Usa un
 
-con WSXWS. e) La producen sobre todo los Th1.
+receptor de clase I con WSXWS. e) La producen sobre todo los Th1.
 
      ● Respuesta: c. La IL-10 es un freno: baja la IL-12 y la activación de las presentadoras,
 
@@ -600,7 +595,7 @@ e) TNF y TNFR1.
 
 receptor soluble y puede activar a cualquier célula. c) Es antiinflamatoria. d) Solo actúa en
 
-el hígado. e) Usa STAT4.
+el hígado. e) Solo actúa sobre los neutrófilos.
 
      ● Respuesta: b. La clásica usa el receptor de membrana y es antiinflamatoria; la
 

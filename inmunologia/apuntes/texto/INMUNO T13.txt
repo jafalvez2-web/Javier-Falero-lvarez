@@ -1,15 +1,13 @@
 TEMA 13 : MOLÉCULAS IMPLICADAS EN LA
 COMUNICACIÓN INTERCELULAR: CITOCINAS,
 QUIMIOCINAS Y SUS RECEPTORES
-Versión con los nombres imprescindibles: solo las moléculas que se repiten en otros temas, las que han caído o las
+Versión ajustada al correo de la Prof. Gema: de cada citocina, quién la fabrica, sobre quién actúa y qué hace; la
 
-que son la pieza central de un mecanismo. Las diapositivas traen muchos más nombres (cadenas de receptor,
+secuencia de JAK–STAT, pero no qué JAK y STAT usa cada citocina; y saber distinguir las cuatro vías de señalización. Al
 
-adaptadores, proteínas de señalización); no hace falta aprenderlos. Cada apartado empieza con "En sencillo" y
+final, el apartado 12 entrena el tipo de razonamiento que ella dice que usará ("¿qué pasaría si…?"). Para repasar solo
 
-explica la idea encadenada. Las cajas en blanco de las diapositivas están completadas con el contenido estándar;
-
-compruébalas con lo que diga la profesora.
+las citocinas, ver también las fichas de citocinas. Lo marcado como "Lo dice la profesora" sale de su correo.
 
 
 1. LA COMUNICACIÓN EN EL SISTEMA INMUNITARIO
@@ -44,6 +42,7 @@ defensa, las proteínas de fase aguda) y al cerebro (que produce fiebre); y por 
 coordina, porque cada célula que recibe el mensaje hace algo distinto. De ahí la idea clave
 
 del tema: el contexto define el resultado, ya que la misma citocina no produce el mismo
+
 
 
 
@@ -260,7 +259,12 @@ motivo WSXWS. Por dentro tiene una limitación: no puede poner fosfatos por sí 
 JAK.
 
 
-4.3 La vía JAK–STAT
+4.3 La vía JAK–STAT IMP
+
+📝 Lo dice la profesora: hay que conocer la secuencia desde la unión de la citocina a su
+receptor hasta la regulación de la expresión génica, sin memorizar las combinaciones de
+
+JAK y STAT.
 
 En sencillo: la citocina junta dos piezas del receptor; las JAK de cada pieza se activan entre
 
@@ -282,15 +286,22 @@ fosforilan; al fosforilarse se sueltan, se emparejan y entran en el núcleo, don
 
 encienden los genes de respuesta. En una frase: el receptor reconoce, la JAK fosforila y
 
-el STAT lleva el mensaje al núcleo. Hay varios STAT distintos, y cada citocina activa el
+el STAT lleva el mensaje al núcleo, donde regula la expresión de genes. Para que la
 
-suyo; por eso cada una tiene un efecto propio.
+señal no se quede encendida, los propios STAT encienden unos genes cuyas proteínas (las
 
 
 
 
 6
-                                            Vía JAK–STAT.
+SOCS) apagan a las JAK: la señal fabrica su propio freno. Hay varias JAK y varios STAT, pero
+
+no hace falta saber qué combinación usa cada citocina (lo dice la profesora).
+
+
+
+
+                                            Vía JAK–STAT.
 
 
 4.4 Cadenas compartidas: γc, βc y gp130
@@ -310,18 +321,20 @@ fallen todas a la vez (apartado 4.6).
 
 4.5 La IL-2 y su receptor: el ensamblaje regula la sensibilidad IMP
 
-📝 Relacionado con preguntas que han caído: "Las 3 señales de las APC" (PT1, PT2).
-En sencillo: la IL-2 es el "abono" de los linfocitos T; según cuántas piezas tenga su receptor,
-
-la célula la "oye" con más o menos sensibilidad, y el linfocito que se activa se pone la pieza
-
-que le falta, CD25.
+📝 Lo dice la profesora: entender por qué un linfocito que aumenta CD25 responde a
+concentraciones más bajas de IL-2. Relacionado con "Las 3 señales de las APC" (PT1, PT2).
 
 
 
 
 7
-El receptor de la IL-2 tiene tres piezas, y la sensibilidad depende de cuántas estén
+En sencillo: la IL-2 es el "abono" de los linfocitos T; según cuántas piezas tenga su receptor,
+
+la célula la "oye" con más o menos sensibilidad, y el linfocito que se activa se pone la pieza
+
+que le falta, CD25.
+
+El receptor de la IL-2 tiene tres piezas, y la sensibilidad depende de cuántas estén
 
 montadas: con pocas piezas la célula necesita mucha IL-2 para responder, como ocurre en
 
@@ -335,7 +348,7 @@ antígeno, empieza a la vez a fabricar IL-2 y a expresar CD25, así que completa
 
 de alta afinidad y se vuelve muy sensible a su propia IL-2, que actúa sobre él mismo
 
-(autocrina) y sobre los vecinos (paracrina). La señal va por JAK hasta STAT5, y el resultado
+(autocrina) y sobre los vecinos (paracrina). La señal va por la vía JAK–STAT, y el resultado
 
 es que el linfocito se multiplica y sobrevive. Los Treg tienen mucho CD25 de forma
 
@@ -355,15 +368,13 @@ Como la γc forma parte del receptor de varias citocinas, un defecto en ella no 
 
 citocinas, sino la pieza que todas necesitan para dar su señal. Dos de ellas explican lo
 
-que ocurre: la IL-7 es imprescindible para formar linfocitos T y la IL-15 para formar NK, así
+
+8
+que ocurre: la IL-7 es imprescindible para formar linfocitos T y la IL-15 para formar NK, así
 
 que sin γc no hay ni T ni NK, y los B, aunque existen, no funcionan bien sin la ayuda de los
 
-
-
-
-8
-T.   🩺 Es la X-SCID (inmunodeficiencia combinada grave ligada al X, porque el gen está en el
+T.   🩺 Es la X-SCID (inmunodeficiencia combinada grave ligada al X, porque el gen está en el
 cromosoma X).
 
 
@@ -408,30 +419,63 @@ La IL-12 la fabrican los macrófagos y las células dendríticas cuando reconoce
 
 microbios, sobre todo los que viven dentro de las células. Actúa sobre los T CD4 recién
 
-activados y sobre las NK: en ellos activa STAT4, que pone en marcha el programa tipo 1,
-
-es decir, que el T CD4 se convierta en Th1 y que tanto los Th1 como las NK fabriquen IFN-γ.
-
 
 
 9
-Es un puente porque la produce la inmunidad innata y lo que hace es dirigir a la
+activados y sobre las NK: en ellos activa el factor de transcripción T-bet, que pone en
 
-adaptativa; y además forma un bucle: el IFN-γ activa al macrófago, que fabrica más IL-12.
+marcha el programa tipo 1, es decir, que el T CD4 se convierta en Th1 y que tanto los Th1
 
+como las NK fabriquen IFN-γ. Es un puente porque la produce la inmunidad innata y lo
 
-4.9 Citocinas hematopoyéticas: el suministro de células desde la médula
+que hace es dirigir a la adaptativa; y además forma un bucle: el IFN-γ activa al macrófago,
 
-ósea
-
-Las citocinas también deciden cuántas células fabrica la médula ósea. Basta con quedarse
-
-con unos pocos ejemplos: la IL-7 hace falta para fabricar linfocitos, el G-CSF para fabricar
-
-neutrófilos y la eritropoyetina, que fabrica el riñón, para los glóbulos rojos.
+que fabrica más IL-12.
 
 
-5. INTERFERONES Y FAMILIA DE LA IL-10: CITOCINAS DE
+4.9 Citocinas hematopoyéticas e IL-7
+
+📝 Lo dice la profesora: la IL-7 tiene una función muy característica que hay que conocer, la
+supervivencia de los linfocitos T vírgenes.
+
+Las citocinas también deciden cuántas células fabrica la médula ósea: por ejemplo, el G-
+
+CSF hace fabricar neutrófilos y la eritropoyetina, que fabrica el riñón, glóbulos rojos.
+
+Entre ellas destaca la IL-7, que fabrican las células de soporte de la médula ósea y del timo:
+
+hace falta para fabricar linfocitos T y, sobre todo, mantiene vivos a los linfocitos T
+
+vírgenes mientras recirculan buscando su antígeno (y también a los de memoria). Como
+
+usa la cadena γc, explica la falta de linfocitos T en la X-SCID.
+
+
+4.10 IL-4, IL-5 e IL-13: la respuesta tipo 2
+
+📝 Lo dice la profesora: la IL-5 tiene una función muy característica, la respuesta de los
+eosinófilos.
+
+En sencillo: las tres las fabrica el Th2 frente a gusanos, y cada una manda a un "soldado"
+
+distinto.
+
+Las tres las fabrican los linfocitos Th2, y cada una actúa sobre una célula distinta. La IL-4
+
+actúa sobre los linfocitos B, para que fabriquen IgE, y sobre los T CD4, a los que convierte
+
+en Th2. La IL-5 actúa sobre los eosinófilos y los activa frente a los helmintos. Y la IL-13
+
+aumenta la producción de moco y activa a los macrófagos por la vía alternativa, que
+
+reparan el tejido. Juntas organizan la defensa frente a helmintos y, cuando se dirigen
+
+contra antígenos inofensivos, la alergia.
+
+
+
+10
+5. INTERFERONES Y FAMILIA DE LA IL-10: CITOCINAS DE
 
 CLASE II
 
@@ -459,23 +503,32 @@ junta las cadenas, se activan las JAK y después un STAT, y el STAT que se activ
 qué programa se enciende.
 
 
-5.3 Tres tipos de interferón y la familia de la IL-10
+5.3 Tres tipos de interferón y la familia de la IL-10 IMP
 
+📝 Lo dice la profesora: saber qué diferencias funcionales hay entre los interferones de
+tipo I y el IFN-γ.
 
-
-
-10
-Los tres interferones usan receptores distintos y, por eso, encienden programas distintos.
+Los tres interferones usan receptores distintos y, por eso, encienden programas distintos.
 
 El tipo I tiene receptor en casi todas las células y enciende un programa antiviral. El IFN-γ
 
-usa otro receptor y otro STAT (STAT1), así que su programa es diferente: activar
+usa otro receptor, así que su programa es diferente: activar macrófagos y la inmunidad
 
-macrófagos y la inmunidad contra microbios intracelulares. El tipo III enciende el mismo
+contra microbios intracelulares. El tipo III enciende el mismo programa antiviral que el tipo
 
-programa antiviral que el tipo I, pero su receptor solo está en los epitelios, así que actúa
+I, pero su receptor solo está en los epitelios, así que actúa en las mucosas. La diferencia
 
-en las mucosas.
+que más se pregunta: el tipo I lo fabrica casi cualquier célula infectada (sobre todo las
+
+dendríticas plasmacitoides) y sirve para que las células vecinas resistan al virus; el IFN-γ
+
+
+
+
+11
+lo fabrican las NK y los Th1 y sirve para activar a los macrófagos frente a microbios
+
+intracelulares.
 
 
 5.4 IFN tipo I: el estado antiviral
@@ -505,50 +558,50 @@ las células infectadas.   🩺 Se usa como fármaco en algunas hepatitis víric
 
 
 
-11
-                       El interferón tipo I prepara a las células vecinas frente al virus.
+                      El interferón tipo I prepara a las células vecinas frente al virus.
 
 
 5.5 IFN tipo II: el IFN-γ activa al macrófago IMP
 
-📝 Relacionado con preguntas que han caído: "Activación de T CD4 en Th1" (F21, DES, PT1,
+12
+📝 Relacionado con preguntas que han caído: "Activación de T CD4 en Th1" (F21, DES, PT1,
 PT2) y "Vías de activación del macrófago" (PT1, PT2).
 
 En sencillo: el IFN-γ es el "despertador" del macrófago: con él mata mucho mejor lo que se
 
 ha comido.
 
-El IFN-γ lo fabrican sobre todo las NK y los Th1, y actúa a través de STAT1. Encaja en el
+El IFN-γ lo fabrican sobre todo las NK y los Th1, y actúa sobre todo sobre el macrófago.
 
-circuito anterior: la IL-12 del macrófago activa a las NK y a los Th1, estos fabrican IFN-γ, y el
+Encaja en el circuito anterior: la IL-12 del macrófago activa a las NK y a los Th1, estos
 
-IFN-γ vuelve sobre el macrófago. Su efecto principal es la activación clásica del
+fabrican IFN-γ, y el IFN-γ vuelve sobre el macrófago. Su efecto principal es la activación
 
-macrófago (M1): el macrófago produce más óxido nítrico y radicales de oxígeno y pasa a
+clásica del macrófago (M1): el macrófago produce más óxido nítrico y radicales de
 
-ser capaz de matar los microbios que viven dentro de las células y que antes no podía
+oxígeno y pasa a ser capaz de matar los microbios que viven dentro de las células y que
 
-destruir. Además aumenta el MHC de clase I y II, con lo que las células presentan mejor
+antes no podía destruir. Además aumenta el MHC de clase I y II, con lo que las células
 
-los antígenos; refuerza la respuesta Th1 e inhibe la Th2; en los linfocitos B favorece la
+presentan mejor los antígenos; refuerza la respuesta Th1 e inhibe la Th2; en los
 
-producción de IgG que marca a los microbios para que se los coman; y apoya a los
+linfocitos B favorece la producción de IgG que marca a los microbios para que se los
 
-linfocitos T citotóxicos y a las NK.
+coman; y apoya a los linfocitos T citotóxicos y a las NK.
 
 
 5.6 IFN tipo III: el IFN-λ en las barreras
 
-12
-El interferón tipo III hace lo mismo que el tipo I, pero como su receptor solo está en los
+El interferón tipo III hace lo mismo que el tipo I, pero como su receptor solo está en los
 
 epitelios, concentra la protección antiviral en las mucosas, que es por donde entran
 
 muchos virus, sin inflamar todo el cuerpo.
 
 
-5.7 IL-10: el freno activo de la inflamación
+5.7 IL-10: el freno activo de la inflamación IMP
 
+📝 Lo dice la profesora: saber qué papel tiene la IL-10 en la regulación de la respuesta.
 En sencillo: la IL-10 le dice a los macrófagos y a las células dendríticas que se calmen, y así
 
 se activan menos linfocitos y se daña menos el tejido.
@@ -561,24 +614,33 @@ expresar menos MHC de clase II y menos moléculas de coestimulación. Como son e
 
 células las que activan a los linfocitos T, en cadena se forman menos Th1, hay menos IFN-γ
 
-y menos daño en el tejido. Por eso es un freno activo: limita la inflamación sin apagar del
+
+13
+y menos daño en el tejido. Por eso es un freno activo: limita la inflamación sin apagar del
 
 todo la respuesta.
 
 
-5.8 Combinaciones JAK–STAT y frenos intracelulares
+5.8 Por qué dos células responden distinto a la misma citocina IMP
 
-Cada citocina activa su propio STAT, y por eso cada una tiene su efecto. Basta con recordar
+📝 Lo dice la profesora: entender por qué dos células que reciben una misma citocina
+pueden responder de manera diferente.
 
-cuatro, porque se repiten en otros temas: la IL-12 activa STAT4 (Th1), el IFN-γ activa STAT1
+La respuesta no la decide solo la citocina, sino la célula que la recibe. En primer lugar, solo
 
-(macrófago y Th1), la IL-4 activa STAT6 (Th2) y la IL-2 activa STAT5 (proliferación de
+responde la célula que tiene el receptor, y cuanto más receptor tiene, más sensible es
 
-linfocitos). Para que la señal no se quede encendida, la propia vía fabrica su freno: los STAT
+(como el linfocito con mucho CD25 frente a la IL-2). En segundo lugar, cada tipo de célula
 
-activados encienden unos genes, los SOCS, cuyas proteínas apagan a las JAK; es una
+tiene genes distintos preparados para encenderse, así que la misma señal enciende
 
-retroalimentación negativa.
+programas diferentes: la IL-4 hace que un linfocito B fabrique IgE y que un T CD4 se
+
+convierta en Th2 (pleiotropismo). Y en tercer lugar, cada célula recibe otras señales a la
+
+vez, que pueden sumarse (sinergia) u oponerse (antagonismo). Por eso el efecto de una
+
+citocina depende del contexto.
 
 
 6. SUPERFAMILIA DEL TNF
@@ -589,11 +651,7 @@ En sencillo: mensajes que van de tres en tres; unos inflaman, otros ayudan a sob
 
 otros mandan morir.
 
-
-
-
-13
-La familia del TNF está formada por moléculas de tres piezas (trímeros) que pueden estar
+La familia del TNF está formada por moléculas de tres piezas (trímeros) que pueden estar
 
 en la membrana o sueltas. No todas hacen lo mismo: unas producen inflamación (el TNF),
 
@@ -608,7 +666,9 @@ De esta familia hay que saberse tres: el TNF, que fabrican sobre todo los macró
 
 un potente proinflamatorio; el FasL, que provoca la apoptosis (muerte celular
 
-programada, un "suicidio ordenado") de la célula que tiene Fas; y el CD40L, de los T CD4
+
+14
+programada, un "suicidio ordenado") de la célula que tiene Fas; y el CD40L, de los T CD4
 
 activados, que ayuda a los linfocitos B a través de CD40.
 
@@ -645,10 +705,10 @@ llevar a sobrevivir o a morir.
 
 6.5 TNF: la dosis separa la inflamación protectora del daño sistémico
 
+IMP
 
-
-14
-El efecto del TNF depende de cuánto hay. A concentración baja se queda en el tejido,
+📝 Lo dice la profesora: saber qué papel tienen TNF, IL-1 e IL-6 en la inflamación.
+El efecto del TNF depende de cuánto hay. A concentración baja se queda en el tejido,
 
 activa el endotelio y los leucocitos y ayuda a contener la infección. En cantidad
 
@@ -658,7 +718,11 @@ más leucocitos. Pero si la producción es masiva, como en una infección genera
 
 mismo programa daña todo el cuerpo: el corazón bombea menos, se forman coágulos en
 
-los vasos, los vasos se dilatan y pierden líquido y cae la tensión; es el shock séptico. Y si el
+
+
+
+15
+los vasos, los vasos se dilatan y pierden líquido y cae la tensión; es el shock séptico. Y si el
 
 TNF se mantiene alto durante meses, consume las reservas y produce caquexia
 
@@ -679,11 +743,7 @@ En sencillo: cuando la infección se acaba sobran linfocitos, y con Fas y FasL u
 
 a otros "muérete", y mueren de forma ordenada.
 
-
-
-
-15
-El FasL, que está en la membrana de los linfocitos T activados y de los linfocitos citotóxicos,
+El FasL, que está en la membrana de los linfocitos T activados y de los linfocitos citotóxicos,
 
 se une a Fas en otra célula y junta tres moléculas de Fas. Al quedar juntas, sus colas atraen
 
@@ -693,8 +753,9 @@ varias muy juntas, se activan entre ellas, y la caspasa-8 activa pone en marcha 
 
 caspasas, que desmontan la célula: apoptosis. Su función principal es retirar los linfocitos
 
-activados que sobran cuando termina la infección (contracción de la respuesta).      🩺 Por
-eso las personas con mutaciones en Fas o FasL no eliminan bien sus linfocitos, que se
+activados que sobran cuando termina la infección (contracción de la respuesta).        🩺 Por
+16
+eso las personas con mutaciones en Fas o FasL no eliminan bien sus linfocitos, que se
 
 acumulan (síndromes linfoproliferativos).
 
@@ -731,11 +792,7 @@ buena contra bacterias y hongos, pero si no se apaga produce enfermedades como l
 
 psoriasis.
 
-
-
-
-16
-La IL-17 la fabrican sobre todo los linfocitos Th17 frente a bacterias y hongos. No actúa
+La IL-17 la fabrican sobre todo los linfocitos Th17 frente a bacterias y hongos. No actúa
 
 sobre otros leucocitos, sino sobre las células del tejido (piel, epitelio de las mucosas,
 
@@ -746,7 +803,11 @@ de clase I y II, no usa JAK–STAT.
 
 7.2 Ligandos y receptores
 
-La familia tiene varios miembros, pero la importante es la IL-17A, que atrae neutrófilos. La
+
+
+
+17
+La familia tiene varios miembros, pero la importante es la IL-17A, que atrae neutrófilos. La
 
 excepción es la IL-25, que pertenece a la familia pero hace algo distinto (apartado 7.5).
 
@@ -788,14 +849,17 @@ produce alergia.
 
 8. FAMILIA DE LA IL-1
 
-17
-8.1 Generalidades y miembros
+8.1 Generalidades y miembros
 
 En sencillo: son las "alarmas" que avisan de daño o infección y encienden la inflamación;
 
 una de ellas es el freno.
 
-La familia de la IL-1 son señales de alarma: avisan de que hay daño o infección y
+
+
+
+18
+La familia de la IL-1 son señales de alarma: avisan de que hay daño o infección y
 
 encienden la inflamación. Muchas se fabrican en forma inactiva y hay que cortarlas para
 
@@ -840,10 +904,7 @@ Como la IL-1β se fabrica inactiva, hace falta algo que la corte: el inflamasoma
 
 de proteínas que se monta dentro de la célula cuando esta detecta peligro. El
 
-
-
-18
-inflamasoma activa la caspasa-1, y la caspasa-1 hace dos cosas: corta la IL-1β (y la IL-18) en
+inflamasoma activa la caspasa-1, y la caspasa-1 hace dos cosas: corta la IL-1β (y la IL-18) en
 
 su forma activa, y corta una proteína que, al cortarse, hace poros en la membrana de la
 
@@ -851,7 +912,10 @@ propia célula. Por esos poros salen las citocinas y entra agua, de modo que la 
 
 hincha y revienta: es una muerte inflamatoria llamada piroptosis, que además libera
 
-señales de alarma. Separar la fabricación de la IL-1β de su activación es una medida de
+
+
+19
+señales de alarma. Separar la fabricación de la IL-1β de su activación es una medida de
 
 seguridad: así la célula no la libera ante una falsa alarma.
 
@@ -883,11 +947,13 @@ segunda, que indica un daño real, autoriza a usarla.
 
 
 
-19
-                            NLRP3: señal 1 (primado) y señal 2 (activación).
+                            NLRP3: señal 1 (primado) y señal 2 (activación).
 
 
-8.6 Cómo traduce el receptor de IL-1 la señal hasta el núcleo
+
+
+20
+8.6 Cómo traduce el receptor de IL-1 la señal hasta el núcleo
 
 Cuando la IL-1 se une a su receptor, este atrae al adaptador MyD88 (el mismo que usan los
 
@@ -913,9 +979,7 @@ inflamatorias.
 
 9. QUIMIOCINAS Y SUS RECEPTORES
 
-
-20
-9.1 Generalidades
+9.1 Generalidades
 
 En sencillo: las quimiocinas son el "olor" que siguen los leucocitos: cuanto más cerca del
 
@@ -936,7 +1000,11 @@ organizar los ganglios y la médula (homeostáticas).
 
 9.2 Familias estructurales y nomenclatura
 
-Se clasifican por la colocación de sus primeras cisteínas en cuatro familias (CC, CXC, CX3C y
+
+
+
+21
+Se clasifican por la colocación de sus primeras cisteínas en cuatro familias (CC, CXC, CX3C y
 
 XC), y sus nombres llevan una L si son la quimiocina y una R si son el receptor. Solo hace
 
@@ -945,19 +1013,17 @@ falta un ejemplo: la CXCL8 (antes llamada IL-8) se une a sus receptores CXCR1 y 
 
 
 
-                       Familias de quimiocinas según la posición de las cisteínas.
+                        Familias de quimiocinas según la posición de las cisteínas.
 
 
-9.3 Los receptores forman una red, no parejas exclusivas
+9.3 Los receptores forman una red, no parejas exclusivas IMP
 
+📝 Lo dice la profesora: saber qué células recluta la CXCL8 (neutrófilos).
 Una quimiocina puede unirse a varios receptores y un receptor a varias quimiocinas, así
 
 que lo que decide a quién atrae cada una es qué receptores tiene cada leucocito. Los
 
-
-
-21
-dos ejemplos que hay que saber son la CXCL8, que atrae a los neutrófilos al foco de
+dos ejemplos que hay que saber son la CXCL8, que atrae a los neutrófilos al foco de
 
 infección, y el receptor CCR7, que lleva a los linfocitos T y a las células dendríticas al
 
@@ -977,7 +1043,10 @@ integrinas (moléculas de adhesión) para poder agarrarse. Así, el leucocito ac
 caminando hacia el origen de la quimiocina.
 
 
-9.5 Inflamación, homeostasis y control del gradiente
+
+
+22
+9.5 Inflamación, homeostasis y control del gradiente
 
 Las mismas quimiocinas que en condiciones normales colocan a los leucocitos en su sitio
 
@@ -1008,8 +1077,7 @@ que fabriquen IFN-γ y este active al macrófago; y atraer leucocitos con quimio
 la CXCL8. Mientras, la IL-10 limita la intensidad para que la inflamación no se perpetúe.
 
 
-22
-10.2 Inmunidad adaptativa: expandir clones y asignar funciones
+10.2 Inmunidad adaptativa: expandir clones y asignar funciones
 
 efectoras
 
@@ -1026,7 +1094,10 @@ neutrófilos y la IL-4 y la IL-5 dirigen la defensa frente a helmintos.
 
 10.3 Hematopoyesis: supervivencia, expansión y compromiso de linaje
 
-Durante una infección, la médula ósea fabrica más células siguiendo a las citocinas, por
+
+
+23
+Durante una infección, la médula ósea fabrica más células siguiendo a las citocinas, por
 
 ejemplo el G-CSF para los neutrófilos o la IL-7 para los linfocitos.
 
@@ -1058,13 +1129,14 @@ gradiente de CXCL8 hasta el foco.
 
 
 
-23
-                                   Extravasación del neutrófilo.
+                                    Extravasación del neutrófilo.
 
 
 11. CASOS PARA PENSAR Y CIERRE
 
-11.1 Durante la gripe, las citocinas explican parte del malestar
+
+24
+11.1 Durante la gripe, las citocinas explican parte del malestar
 
 En una gripe, las células del sistema inmunitario innato activadas por el virus fabrican IL-1,
 
@@ -1092,10 +1164,7 @@ leucocitos con el receptor adecuado, y solo donde el endotelio está activado.
 
 11.3 Cierre: una conversación inmunitaria bajo control
 
-
-
-24
-El tema se resume como una conversación: la célula activada habla fabricando citocinas;
+El tema se resume como una conversación: la célula activada habla fabricando citocinas;
 
 solo escucha la que tiene el receptor adecuado; y la conversación se regula con la IL-10,
 
@@ -1104,7 +1173,113 @@ los antagonistas y los frenos de dentro de la célula. Cuánto dura depende de l
 citocina, del contexto y de los frenos.
 
 
+12. PARA RAZONAR COMO PIDE LA PROFESORA
+
+En sencillo: la profesora dice que la mejor forma de comprobar si lo has entendido es
+
+preguntarte qué pasaría si se bloquea una molécula, si falta un receptor o si una célula no
+
+recibe una señal. Este apartado practica justo eso.
+
+
+12.1 Las cuatro vías de señalización, comparadas IMP
+
+
 
 
 25
+📝 Lo dice la profesora: saber distinguir la vía JAK–STAT de los mecanismos asociados a los
+receptores de IL-1, TNF y quimiocinas.
+
+Las cuatro vías se distinguen por qué hay dentro del receptor y a dónde llega la señal.
+
+En la vía JAK–STAT (receptores de clase I y II: IL-2, IL-4, IL-6, IL-12, interferones, IL-10), el
+
+receptor no tiene actividad propia y usa las JAK, que fosforilan a los STAT, y estos viajan
+
+directamente al núcleo a encender genes. El receptor de la IL-1 usa la misma vía que los
+
+TLR (el adaptador MyD88) y acaba activando NF-κB, que enciende genes inflamatorios. El
+
+receptor del TNF tiene dos posibles salidas: normalmente activa NF-κB (inflamación y
+
+supervivencia), pero si esa señal falla activa la caspasa-8 y la célula muere. Y los
+
+receptores de quimiocinas están acoplados a una proteína G, y su señal no va al núcleo
+
+a encender genes, sino que reorganiza el esqueleto de la célula y activa sus integrinas
+
+para que migre.
+
+
+12.2 ¿Qué pasaría si…?
+
+…se bloquease el TNF? Habría menos activación del endotelio y menos salida de
+
+leucocitos al foco, así que la inflamación sería menor. Por eso los fármacos anti-TNF alivian
+
+enfermedades inflamatorias crónicas; el precio es que el paciente se defiende peor de
+
+algunas infecciones.
+
+…faltase la IL-6? El hígado fabricaría menos proteínas de fase aguda, así que la proteína C
+
+reactiva no subiría en una infección, y habría menos fiebre. Además, sin IL-6 se formarían
+
+menos Th17.
+
+…un linfocito T activado no pudiera aumentar CD25? Solo tendría el receptor de
+
+afinidad intermedia de la IL-2, así que necesitaría mucha más IL-2 para responder:
+
+proliferaría mal y la expansión clonal sería pobre.
+
+…faltase la cadena γc? Fallarían a la vez varias citocinas que la comparten. Sin la señal de
+
+la IL-7 no se formarían linfocitos T, y sin la de la IL-15 no se formarían NK: es la X-SCID,
+
+una inmunodeficiencia grave.
+
+
+26
+…un macrófago no recibiese IFN-γ? No se activaría por la vía clásica, así que no podría
+
+matar a los microbios que sobreviven dentro de él, como las micobacterias; la infección se
+
+cronificaría.
+
+…faltase la IL-10? No se frenaría a las presentadoras, que seguirían fabricando IL-12 y
+
+TNF, así que la respuesta inflamatoria sería excesiva y dañaría el tejido; en el intestino, por
+
+ejemplo, aparece inflamación crónica.
+
+…los neutrófilos no tuvieran el receptor de la CXCL8? No detectarían la quimiocina del
+
+foco, así que no activarían sus integrinas: podrían rodar sobre el endotelio, pero no se
+
+pararían ni saldrían del vaso, y no llegarían a la infección.
+
+…una célula no tuviera el receptor de una citocina? Aunque la citocina estuviera
+
+presente en gran cantidad, esa célula no respondería, porque solo responde la célula que
+
+tiene el receptor adecuado.
+
+…no se pudiera activar el inflamasoma? La IL-1β se quedaría en su forma inactiva
+
+dentro de la célula y no saldría, así que habría menos fiebre e inflamación; al contrario, si el
+
+inflamasoma estuviera siempre activo, habría fiebre e inflamación sin infección.
+
+…se bloquease la vía JAK–STAT? Dejarían de funcionar a la vez muchas citocinas que la
+
+usan (IL-2, IL-4, IL-6, IL-12, interferones), pero no la IL-1, el TNF ni las quimiocinas, que usan
+
+otras vías. Es la base de algunos fármacos inmunosupresores (ampliación).
+
+
+
+
+27
 

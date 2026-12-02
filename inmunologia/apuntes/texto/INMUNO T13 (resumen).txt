@@ -159,7 +159,7 @@ En sencillo: familia grande de cuatro hélices que usa el "cable" JAK–STAT.
 📝 Relacionado con "Las 3 señales de las APC" (PT1, PT2).
     ● Con CD25 el receptor es de alta afinidad. El T activado fabrica IL-2 y expresa CD25:
 
-       responde a su propia IL-2 (autocrina) → STAT5 → se multiplica y sobrevive.
+       responde a su propia IL-2 (autocrina) → se multiplica y sobrevive.
 
     ● Los Treg (mucho CD25) se quedan la IL-2 y frenan a los efectores.
 
@@ -179,31 +179,37 @@ En sencillo: familia grande de cuatro hélices que usa el "cable" JAK–STAT.
 4.8 IL-12: el puente entre la inmunidad innata y el programa tipo 1 IMP
 
 📝 Relacionado con "Activación de T CD4 en Th1" (F21, DES, PT1, PT2).
-    ● La fabrican macrófagos y DC; activa STAT4: T CD4 → Th1 e IFN-γ (Th1 y NK). Bucle:
+    ● La fabrican macrófagos y DC; induce T-bet: T CD4 → Th1 e IFN-γ (Th1 y NK). Bucle:
 
        IFN-γ → macrófago → más IL-12.
 
 
-4.9 Citocinas hematopoyéticas: el suministro de células desde la médula
-
-ósea
+4.9 Citocinas hematopoyéticas e IL-7
 
     ● IL-7 (linfocitos), G-CSF (neutrófilos), eritropoyetina (riñón; glóbulos rojos).
+
+    ● IL-7: mantiene vivos a los T vírgenes (lo dice la profesora); usa γc.
+
+
+4.10 IL-4, IL-5 e IL-13: la respuesta tipo 2
+
+    ● Las fabrica el Th2. IL-4 → B → IgE (y Th2). IL-5 → eosinófilos (lo dice la profesora).
+
+       IL-13 → moco.
 
 
 5. INTERFERONES Y FAMILIA DE LA IL-10: CITOCINAS DE
 
 CLASE II
 
-En sencillo: los interferones defienden de los virus y activan al macrófago; la IL-10 frena.
+
+4
+En sencillo: los interferones defienden de los virus y activan al macrófago; la IL-10 frena.
 
 
 5.1 Generalidades
 
-
-
-4
-    ● Interferón tipo I (antiviral), IFN-γ (activa macrófagos), tipo III (mucosas) e IL-10
+    ● Interferón tipo I (antiviral), IFN-γ (activa macrófagos), tipo III (mucosas) e IL-10
 
        (frena). Todos por JAK–STAT.
 
@@ -215,7 +221,7 @@ En sencillo: los interferones defienden de los virus y activan al macrófago; la
 
 5.3 Tres tipos de interferón y la familia de la IL-10
 
-    ● Tipo I: receptor en casi todas las células, antiviral. IFN-γ: STAT1, macrófagos. Tipo III:
+    ● Tipo I: receptor en casi todas las células, antiviral. IFN-γ: activa macrófagos. Tipo III:
 
        solo epitelios.
 
@@ -247,17 +253,19 @@ En sencillo: los interferones defienden de los virus y activan al macrófago; la
        menos MHC-II: menos Th1, menos daño.
 
 
-5.8 Combinaciones JAK–STAT y frenos intracelulares
-
-    ● IL-12: STAT4 · IFN-γ: STAT1 · IL-4: STAT6 · IL-2: STAT5. Freno: SOCS
-
-       (retroalimentación negativa).
-
+5.8 Por qué dos células responden distinto a la misma citocina
 
 
 
 5
-6. SUPERFAMILIA DEL TNF
+    ● No hace falta saber qué STAT usa cada citocina. Dos células responden distinto
+
+       según su receptor, sus genes y las otras señales. Freno: SOCS (retroalimentación
+
+       negativa).
+
+
+6. SUPERFAMILIA DEL TNF
 
 En sencillo: mensajes de tres piezas que inflaman, ayudan o mandan morir.
 
@@ -299,14 +307,15 @@ En sencillo: mensajes de tres piezas que inflaman, ayudan o mandan morir.
        linfoproliferativos.
 
 
-6.7 CD40L y BAFF/APRIL: el lado cooperativo y trófico de la familia TNF
+
+
+6
+6.7 CD40L y BAFF/APRIL: el lado cooperativo y trófico de la familia TNF
 
 IMP
 
 📝 Relacionado con "Papel de CD40L en la activación del linfocito B" (PT2).
-
-6
-    ● CD40L (del T) sobre CD40 (del B): proliferación, centro germinal, cambio de
+    ● CD40L (del T) sobre CD40 (del B): proliferación, centro germinal, cambio de
 
        isotipo y mejor afinidad. BAFF mantiene vivos a los B.
 
@@ -350,17 +359,16 @@ En sencillo: la IL-17 de los Th17 hace que la piel y las mucosas llamen a los ne
 En sencillo: las alarmas de daño e infección; la IL-1β necesita el inflamasoma para salir.
 
 
-8.1 Generalidades y miembros
+
+7
+8.1 Generalidades y miembros
 
     ● Señales de alarma, muchas fabricadas inactivas; receptor con la vía de los TLR
 
        (MyD88 → NF-κB).
 
 
-
-
-7
-8.2 Quién es quién en la familia IL-1
+8.2 Quién es quién en la familia IL-1
 
     ● IL-1β: inactiva hasta que la corta la caspasa-1; fiebre. IL-18: también caspasa-1;
 
@@ -405,15 +413,14 @@ En sencillo: las alarmas de daño e infección; la IL-1β necesita el inflamasom
 
 9. QUIMIOCINAS Y SUS RECEPTORES
 
-En sencillo: el "olor" que siguen los leucocitos para llegar donde hacen falta.
+
+8
+En sencillo: el "olor" que siguen los leucocitos para llegar donde hacen falta.
 
 
 9.1 Generalidades
 
-
-
-8
-    ● Atraen células siguiendo un gradiente (quimiotaxis). Inflamatorias (infección) y
+    ● Atraen células siguiendo un gradiente (quimiotaxis). Inflamatorias (infección) y
 
        homeostáticas (organizan ganglios y médula).
 
@@ -459,13 +466,12 @@ macrófagos?" (PT1, PT2).
        (neutrófilos), IL-10 (frena).
 
 
-10.2 Inmunidad adaptativa: expandir clones y asignar funciones
+9
+10.2 Inmunidad adaptativa: expandir clones y asignar funciones
 
 efectoras
 
-
-9
-     ● IL-2: expansión clonal. Tercera señal: IL-12 → Th1, IL-4 → Th2, TGF-β + IL-6 → Th17.
+     ● IL-2: expansión clonal. Tercera señal: IL-12 → Th1, IL-4 → Th2, TGF-β + IL-6 → Th17.
 
 
 10.3 Hematopoyesis: supervivencia, expansión y compromiso de linaje
@@ -502,7 +508,47 @@ En sencillo: las mismas citocinas explican la fiebre de la gripe y el pus de una
      ● Hablar (citocinas), escuchar (receptor) y regular (IL-10, antagonistas, frenos).
 
 
+12. PARA RAZONAR COMO PIDE LA PROFESORA
+
+12.1 Las cuatro vías de señalización, comparadas IMP
+
+     ● JAK–STAT (IL-2, IL-4, IL-6, IL-12, interferones, IL-10): JAK fosforila → STAT al núcleo →
+
+        genes.
+
+
 
 
 10
+     ● IL-1: misma vía que los TLR (MyD88) → NF-κB → genes inflamatorios.
+
+     ● TNF: NF-κB (inflamación, supervivencia) o caspasa-8 (muerte).
+
+     ● Quimiocinas: proteína G → citoesqueleto e integrinas → migración (no va a
+
+        encender genes).
+
+
+12.2 ¿Qué pasaría si…?
+
+     ● Bloqueo del TNF: menos activación del endotelio y menos inflamación (anti-TNF).
+
+     ● Sin IL-6: no sube la proteína C reactiva, menos fiebre, menos Th17.
+
+     ● Sin CD25: necesita mucha IL-2 → mala expansión clonal.
+
+     ● Sin γc: sin IL-7 no hay T y sin IL-15 no hay NK → X-SCID.
+
+     ● Macrófago sin IFN-γ: no mata a los microbios intracelulares → infección crónica.
+
+     ● Sin IL-10: inflamación excesiva y daño tisular.
+
+     ● Neutrófilo sin receptor de CXCL8: rueda pero no se adhiere ni sale del vaso.
+
+     ● Sin inflamasoma: la IL-1β no madura → menos fiebre e inflamación.
+
+
+
+
+11
 

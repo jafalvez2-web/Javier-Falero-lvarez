@@ -501,7 +501,7 @@ const DATA = {
       ["Que empieza a expresar CD25 (la cadena α), completando el receptor de alta afinidad αβγc.",1,"A la vez fabrica IL-2, así que responde a su propia IL-2 de forma autocrina."],
       ["Que expresa gp130.",0,"La gp130 es de la familia de la IL-6."],
       ["Que deja de fabricar IL-2.",0,"Al contrario, empieza a fabricarla."],
-      ["Que activa STAT4.",0,"La IL-2 señaliza por STAT5."]]},
+      ["Que pierde la cadena γc.",0,"La necesita para responder."]]},
     { q:"¿Cómo frenan los Treg la expansión de los T efectores a través de la IL-2?", h:"Tienen mucho CD25.", o:[
       ["Destruyen la IL-2 con enzimas.",0,"No la destruyen enzimáticamente."],
       ["Captan la IL-2 del medio gracias a su alta cantidad de CD25, quitándosela a los T efectores.",1,"Además producen IL-10, que también frena la respuesta."],
@@ -512,7 +512,7 @@ const DATA = {
       ["En que la trans-señalización no usa gp130.",0,"Las dos usan gp130."],
       ["En que en la trans-señalización el IL-6R es soluble, así que el complejo puede activar la gp130 de cualquier célula y la respuesta es proinflamatoria.",1,"En la clásica solo responden las células con IL-6R de membrana, como los hepatocitos."],
       ["En que la clásica es proinflamatoria y la trans antiinflamatoria.",0,"Es al revés."],
-      ["En que la trans-señalización usa STAT4.",0,"Las dos usan sobre todo STAT3."],
+      ["En que la trans-señalización no usa la vía JAK–STAT.",0,"Las dos usan JAK–STAT."],
       ["En que la clásica la bloquea la sgp130.",0,"La sgp130 bloquea la trans-señalización."]]},
     { q:"¿Por qué se dice que la IL-12 es un «puente» entre la inmunidad innata y la adaptativa?", h:"¿Quién la fabrica y sobre quién actúa?", o:[
       ["Porque la fabrican los linfocitos B y actúa sobre los macrófagos.",0,"La fabrican macrófagos y DC."],
@@ -530,7 +530,7 @@ const DATA = {
       ["Activa en ellas la vía MyD88.",0,"Actúa por JAK–STAT."]]},
     { q:"¿Por qué el IFN-γ y el interferón tipo I tienen efectos distintos, si los dos usan JAK–STAT?", h:"Recuerda qué decide el programa en los receptores de clase II.", o:[
       ["Porque el IFN-γ no usa JAK.",0,"Sí usa JAK."],
-      ["Porque usan receptores distintos y activan STAT distintos, y el STAT que se activa decide qué genes se encienden.",1,"El tipo I enciende un programa antiviral; el IFN-γ, a través de STAT1, activa macrófagos."],
+      ["Porque usan receptores distintos y activan STAT distintos, y el STAT que se activa decide qué genes se encienden.",1,"El tipo I enciende un programa antiviral; el IFN-γ activa macrófagos."],
       ["Porque el IFN-γ actúa solo sobre epitelios.",0,"Eso es propio del interferón tipo III."],
       ["Porque el tipo I usa proteínas G.",0,"Usa JAK–STAT."],
       ["No tienen efectos distintos.",0,"Sus programas son diferentes."]]},
@@ -549,7 +549,7 @@ const DATA = {
     { q:"¿Cómo frena la IL-10 la respuesta inmunitaria?", h:"Actúa sobre las células presentadoras.", o:[
       ["Matando a los linfocitos Th1.",0,"No los mata."],
       ["Haciendo que las presentadoras fabriquen menos IL-12, TNF, IL-1 e IL-6 y expresen menos MHC-II y coestimulación, con lo que se activan menos Th1.",1,"Es un freno activo que no apaga del todo la respuesta."],
-      ["Activando STAT4 en los linfocitos T.",0,"STAT4 lo activa la IL-12."],
+      ["Activando a los Th1.",0,"Al contrario, hace que se formen menos Th1."],
       ["Aumentando la permeabilidad vascular.",0,"Eso favorecería la inflamación."],
       ["Activando el complemento.",0,"No es su mecanismo."]]},
     { q:"¿Qué hacen las proteínas SOCS en la vía JAK–STAT?", h:"Las fabrica la propia vía.", o:[
@@ -639,7 +639,7 @@ const DATA = {
     { q:"¿Qué ocurre cuando se activa la caspasa-1 en el inflamasoma?", h:"Tiene dos sustratos importantes.", o:[
       ["Degrada el ADN viral.",0,"No es su función."],
       ["Corta la IL-1β y la IL-18 en su forma activa y corta una proteína que hace poros en la membrana, lo que causa piroptosis.",1,"Por los poros salen las citocinas y la célula revienta."],
-      ["Activa STAT1 en el núcleo.",0,"No actúa sobre STAT."],
+      ["Activa genes antivirales en el núcleo.",0,"No actúa sobre STAT."],
       ["Inhibe la liberación de IL-1β.",0,"Al contrario, la permite."],
       ["Forma el complejo de ataque a la membrana.",0,"Eso es del complemento."]]},
     { q:"¿Por qué el inflamasoma NLRP3 necesita dos señales para liberar IL-1β?", h:"Una prepara y otra autoriza.", o:[
@@ -694,9 +694,9 @@ const DATA = {
       ["IL-10 y TGF-β.",0,"Son reguladoras."],
       ["IL-2 e IL-7.",0,"Actúan sobre linfocitos."],
       ["Interferón tipo III.",0,"Actúa sobre epitelios, frente a virus."]]},
-    { q:"¿Qué citocina orienta la diferenciación del T CD4 hacia Th2?", h:"Activa STAT6.", o:[
+    { q:"¿Qué citocina orienta la diferenciación del T CD4 hacia Th2?", h:"Induce GATA-3.", o:[
       ["IL-12.",0,"Orienta hacia Th1."],
-      ["IL-4.",1,"Activa STAT6."],
+      ["IL-4.",1,"Induce GATA-3, el factor del Th2."],
       ["TGF-β con IL-6.",0,"Orientan hacia Th17."],
       ["IL-2.",0,"Hace multiplicarse a los linfocitos, pero no orienta hacia Th2."],
       ["IFN-γ.",0,"Refuerza Th1 e inhibe Th2."]]},
@@ -732,6 +732,44 @@ const DATA = {
       ["Presentar, coestimular y proliferar.",0,"Son las señales de activación del T."],
       ["Opsonizar, inflamar y lisar.",0,"Son funciones del complemento."],
       ["Sintetizar, almacenar y degradar.",0,"No es el resumen del tema."]]}
+  ]},
+  { n:"12", t:"Para razonar: vías y ¿qué pasaría si…?", qs:[
+    { q:"¿Qué diferencia a la vía JAK–STAT de la vía de los receptores de quimiocinas?", h:"Piensa en a dónde llega la señal.", o:[
+      ["Las dos acaban encendiendo genes en el núcleo de la misma forma.",0,"La de las quimiocinas no va a encender genes."],
+      ["En JAK–STAT los STAT llevan la señal al núcleo para encender genes; en las quimiocinas, una proteína G reorganiza el citoesqueleto y activa las integrinas para que la célula migre.",1,"Una cambia la expresión génica; la otra, el movimiento."],
+      ["La de las quimiocinas usa MyD88.",0,"MyD88 es de la IL-1 y los TLR."],
+      ["JAK–STAT puede causar muerte celular por caspasa-8.",0,"Eso es del receptor del TNF."],
+      ["No hay diferencia.",0,"Son vías distintas."]]},
+    { q:"¿Qué tienen en común el receptor de la IL-1 y los TLR?", h:"Comparten adaptador.", o:[
+      ["Ambos usan JAK–STAT.",0,"No."],
+      ["Ambos usan el adaptador MyD88 y acaban activando NF-κB.",1,"Por eso una citocina y un PAMP encienden programas parecidos."],
+      ["Ambos son receptores acoplados a proteína G.",0,"Esos son los de quimiocinas."],
+      ["Ambos tienen dominio de muerte.",0,"Eso es TNFR1 y Fas."],
+      ["Ninguna.",0,"Comparten vía."]]},
+    { q:"¿Qué pasaría si se bloquease la IL-6 en una infección?", h:"Piensa en el hígado.", o:[
+      ["Subiría mucho la proteína C reactiva.",0,"Al contrario."],
+      ["El hígado fabricaría menos proteínas de fase aguda (la proteína C reactiva no subiría) y habría menos fiebre y menos Th17.",1,"La IL-6 actúa sobre todo sobre el hígado."],
+      ["No habría interferón tipo I.",0,"No depende de la IL-6."],
+      ["Los neutrófilos no saldrían de los vasos.",0,"Eso depende de CXCL8 e integrinas."],
+      ["No habría linfocitos T.",0,"Eso pasaría sin IL-7/γc."]]},
+    { q:"Un linfocito T activado no puede expresar CD25. ¿Qué es lo más probable?", h:"Afinidad del receptor de la IL-2.", o:[
+      ["Respondería a menos IL-2 que antes.",0,"Al contrario."],
+      ["Solo tendría el receptor de afinidad intermedia, necesitaría mucha IL-2 y su expansión clonal sería pobre.",1,"CD25 completa el receptor de alta afinidad."],
+      ["Se convertiría en Treg.",0,"Los Treg tienen mucho CD25."],
+      ["No reconocería el antígeno.",0,"El TCR no depende de CD25."],
+      ["Fabricaría IL-5.",0,"No tiene relación."]]},
+    { q:"Si los macrófagos de un paciente no pudieran responder al IFN-γ, ¿qué infecciones le costaría más controlar?", h:"El IFN-γ activa la capacidad de matar lo fagocitado.", o:[
+      ["Las de helmintos.",0,"Esas dependen de IL-4, IL-5 e IgE."],
+      ["Las de microbios que sobreviven dentro de los macrófagos, como las micobacterias.",1,"Sin activación clásica, el macrófago no puede destruirlos."],
+      ["Ninguna, porque el IFN-γ es antiviral.",0,"El antiviral típico es el tipo I."],
+      ["Solo las víricas de las mucosas.",0,"No."],
+      ["Las alergias.",0,"No son infecciones."]]},
+    { q:"¿Qué pasaría si faltase la IL-10?", h:"Es un freno.", o:[
+      ["Habría menos inflamación.",0,"Al contrario."],
+      ["Las presentadoras seguirían fabricando IL-12 y TNF, y la inflamación sería excesiva y dañaría el tejido.",1,"La IL-10 frena a macrófagos y dendríticas."],
+      ["No habría Th1.",0,"Habría más."],
+      ["No se fabricaría IgE.",0,"No tiene relación directa."],
+      ["Desaparecerían los neutrófilos.",0,"No."]]}
   ]}
   ]
 },
