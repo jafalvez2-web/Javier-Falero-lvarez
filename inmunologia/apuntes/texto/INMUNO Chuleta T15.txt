@@ -1,0 +1,192 @@
+CHULETA TEMA 15 · LINFOCITOS T EFECTORES
+Solo lo que hace falta para el tipo test y los emparejamientos. Todo sale de tus apuntes.
+
+
+1. ACTIVACIÓN DEL LINFOCITO T VIRGEN
+    ● El T virgen está en reposo, sobrevive gracias a la IL-7 y recircula buscando su
+
+         antígeno.
+
+    ● Primero se toca con la APC por adhesión (LFA-1–ICAM-1, CD2–CD58); si el TCR
+
+         reconoce, LFA-1 pasa a alta afinidad y el contacto se alarga.
+
+    ● Priming = primera activación, en el ganglio, sobre una célula dendrítica.
+
+    ● Señal 1 = TCR + péptido–MHC (especificidad). Señal 2 = CD28 + B7 (CD80/CD86)
+
+         (coestimulación). Señal 3 = citocinas (deciden el tipo de efector).
+
+
+2. COESTIMULACIÓN, IL-2 Y CD25
+    ● Señal 1 sola → ANERGIA (vivo pero no responde): tolerancia periférica. Señal 2
+
+         sola → nada. 1 + 2 → activación.
+
+    ● Un CTL ya diferenciado mata sin coestimulación; el T virgen sí la necesita.
+
+    ● Gen de la IL-2: lo encienden juntos NFAT, AP-1 y NF-κB. CD28 refuerza y hace que
+
+         el ARNm de IL-2 dure más.
+
+    ● Receptor de IL-2: α (CD25) sola = no da señal · βγc = afinidad intermedia (T en
+
+         reposo, NK) · αβγc = alta afinidad (unas 100 veces más).
+
+    ● El T activado fabrica IL-2 y aumenta CD25 → responde a su propia IL-2 (autocrina)
+
+         → expansión clonal.
+
+    ● CD40L–CD40: el T licencia a la APC (más B7 y citocinas). ICOS → favorece Tfh.
+
+    ● Frenos: CTLA-4 compite con CD28 por B7 (al principio, en el ganglio). PD-1 frena en
+
+         la fase efectora y en infecciones crónicas.
+
+
+
+
+1
+    ● Oleadas: minutos (NFAT, NF-κB) → horas (IL-2, CD25, CD69: CD69 lo retiene en el
+
+        ganglio) → días (CTLA-4, PD-1; pierde CD62L y CCR7, gana VLA-4 para ir al tejido).
+
+
+3. LOS CD4 EFECTORES (LO QUE MÁS CAE)
+
+Tabla de cada población: qué la induce → factor de transcripción → qué fabrica → para qué sirve.
+
+
+ Población                                                 Qué la induce → factor de transcripción →
+
+                                                           qué fabrica → para qué sirve
+
+ Th1                                                       IL-12 (e IFN-γ) → T-bet → IFN-γ (+ CD40L, TNF)
+
+                                                           → activación clásica del macrófago; microbios
+
+                                                           intracelulares
+
+ Th2                                                       IL-4 → GATA-3 → IL-4 (IgE, mastocitos), IL-5
+
+                                                           (eosinófilos), IL-13 (moco, macrófago
+
+                                                           alternativo) → helmintos y alergia
+
+ Th17                                                      IL-6 + TGF-β (IL-23 lo mantiene) → RORγt → IL-
+
+                                                           17 (neutrófilos) e IL-22 (barrera) → bacterias y
+
+                                                           hongos extracelulares
+
+ Tfh                                                       IL-6 e IL-21, con ICOS → Bcl-6 → ↑CXCR5 (va al
+
+                                                           folículo) → CD40L e IL-21 → ayuda a los B
+
+                                                           (cambio de isotipo, afinidad)
+
+ Treg                                                      TGF-β + IL-2 → FoxP3 (CD25 alto) → CTLA-4, IL-
+
+                                                           10, TGF-β, consume IL-2 → frena (tolerancia). Si
+
+                                                           falla FoxP3: IPEX
+
+ Th9 / Th22                                                Th9: IL-9 (tipo 2, alergia) · Th22: IL-22 (barrera)
+
+
+
+
+    ● TGF-β + IL-2 → Treg; TGF-β + IL-6 → Th17. El contexto decide.
+
+    ● Cada programa se refuerza a sí mismo (IFN-γ → T-bet; IL-4 → GATA-3) e inhibe al
+
+        contrario: Th1 y Th2 se inhiben mutuamente.
+
+
+
+2
+    ● En exceso: Th1 y Th17 → autoinmunidad; Th2 → alergia.
+
+
+4. LOS CD8: CTL
+    ● Priming del CD8 en el ganglio sobre una dendrítica (MHC-I + coestimulación) → IL-2
+
+       → se multiplica → CTL → mata en el tejido sin coestimulación.
+
+    ● Ayuda del CD4: su CD40L licencia a la dendrítica (más B7) → mejor activación del
+
+       CD8.
+
+    ● Presentación cruzada: la dendrítica presenta en MHC-I antígenos que ha captado
+
+       de fuera (virus que no la infectan, tumores).
+
+    ● Cómo mata: TCR–MHC-I → sinapsis → polariza los gránulos → los libera dirigidos
+
+       → apoptosis → se separa y ataca a otra (serial killing).
+
+    ● Perforina = hace poros para que entren las granzimas. Granzimas = activan la
+
+       apoptosis.
+
+    ● Granzima B: ruta directa (activa las caspasas) o ruta mitocondrial (la mitocondria
+
+       libera citocromo c → caspasas).
+
+    ● Fas–FasL: FasL (del CTL) + Fas (diana) → FADD → caspasa-8 → apoptosis.
+
+       Diferencia: empieza en un receptor de superficie (vía extrínseca), no se introduce
+
+       nada.
+
+    ● El CTL también fabrica IFN-γ (macrófagos) y TNF (inflamación).
+
+    ● Agotamiento: si el antígeno persiste (infección crónica, tumor) → PD-1 → pierde
+
+       proliferación, IFN-γ y citotoxicidad → no elimina la infección. Si el antígeno se
+
+       elimina → memoria.
+
+
+5. OTROS T Y MEMORIA
+    ● T γδ: estrés e infección sin MHC clásico, en epitelios. iNKT: lípidos en CD1d,
+
+       puente innata–adaptativa. MAIT: metabolitos de microbios en MR1; hígado y
+
+       mucosas.
+
+
+
+
+3
+    ● Memoria: sobrevive con IL-7 (e IL-15); responde más rápido y con menos
+
+       coestimulación.
+
+    ● TCM: CCR7+ CD62L+, va a los ganglios, prolifera mucho. TEM: tejidos, respuesta
+
+       rápida. TRM: fijo en un tejido, CD69.
+
+
+6. TRAMPAS TÍPICAS DEL TEST
+    ● Anergia = señal 1 sin señal 2 (no al revés).
+
+    ● CD25 sola no da señal; hace falta el receptor completo.
+
+    ● CTLA-4 quita coestimulación (bloquearlo = más activación).
+
+    ● El CTL no necesita B7 para matar; el T virgen sí.
+
+    ● Perforina no mata por sí sola: deja entrar a las granzimas.
+
+    ● Fas–FasL usa caspasa-8, no la mitocondria.
+
+    ● TCM conserva CCR7 y CD62L; TEM los ha perdido.
+
+    ● Tfh va al folículo por CXCR5, no por CCR7.
+
+
+
+
+4
+

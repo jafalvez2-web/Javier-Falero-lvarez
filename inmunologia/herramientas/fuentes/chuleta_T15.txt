@@ -1,0 +1,58 @@
+# Fuente de "INMUNO Chuleta T15.pdf"
+T: CHULETA TEMA 15 · LINFOCITOS T EFECTORES
+N: Solo lo que hace falta para el tipo test y los emparejamientos. Todo sale de tus apuntes.
+
+H1: 1. ACTIVACIÓN DEL LINFOCITO T VIRGEN
+B: El **T virgen** está en reposo, sobrevive gracias a la **IL-7** y recircula buscando su antígeno.
+B: Primero se toca con la APC por adhesión (**LFA-1–ICAM-1**, **CD2–CD58**); si el TCR reconoce, LFA-1 pasa a **alta afinidad** y el contacto se alarga.
+B: **Priming** = primera activación, en el ganglio, sobre una **célula dendrítica**.
+B: **Señal 1** = TCR + péptido–MHC (especificidad). **Señal 2** = **CD28 + B7** (CD80/CD86) (coestimulación). **Señal 3** = **citocinas** (deciden el tipo de efector).
+
+H1: 2. COESTIMULACIÓN, IL-2 Y CD25
+B: **Señal 1 sola → ANERGIA** (vivo pero no responde): tolerancia periférica. **Señal 2 sola → nada.** **1 + 2 → activación.**
+B: Un **CTL ya diferenciado mata sin coestimulación**; el T virgen sí la necesita.
+B: Gen de la **IL-2**: lo encienden juntos **NFAT, AP-1 y NF-κB**. **CD28** refuerza y hace que el ARNm de IL-2 dure más.
+B: Receptor de IL-2: **α (CD25) sola** = no da señal · **βγc** = afinidad intermedia (T en reposo, NK) · **αβγc** = **alta afinidad** (unas **100 veces** más).
+B: El T activado **fabrica IL-2 y aumenta CD25** → responde a su propia IL-2 (**autocrina**) → **expansión clonal**.
+B: **CD40L–CD40**: el T **licencia** a la APC (más B7 y citocinas). **ICOS** → favorece **Tfh**.
+B: Frenos: **CTLA-4** compite con CD28 por B7 (al principio, en el ganglio). **PD-1** frena en la fase efectora y en infecciones crónicas.
+B: Oleadas: minutos (NFAT, NF-κB) → horas (**IL-2, CD25, CD69**: CD69 lo retiene en el ganglio) → días (CTLA-4, PD-1; pierde **CD62L y CCR7**, gana **VLA-4** para ir al tejido).
+
+H1: 3. LOS CD4 EFECTORES (LO QUE MÁS CAE)
+N: Tabla de cada población: qué la induce → factor de transcripción → qué fabrica → para qué sirve.
+TABH: Población | Qué la induce → factor de transcripción → qué fabrica → para qué sirve
+TAB: **Th1** | IL-12 (e IFN-γ) → **T-bet** → **IFN-γ** (+ CD40L, TNF) → activación clásica del **macrófago**; microbios **intracelulares**
+TAB: **Th2** | IL-4 → **GATA-3** → **IL-4** (IgE, mastocitos), **IL-5** (eosinófilos), **IL-13** (moco, macrófago alternativo) → **helmintos** y **alergia**
+TAB: **Th17** | IL-6 + TGF-β (IL-23 lo mantiene) → **RORγt** → **IL-17** (neutrófilos) e **IL-22** (barrera) → **bacterias y hongos extracelulares**
+TAB: **Tfh** | IL-6 e IL-21, con ICOS → **Bcl-6** → ↑**CXCR5** (va al folículo) → **CD40L e IL-21** → ayuda a los **B** (cambio de isotipo, afinidad)
+TAB: **Treg** | TGF-β + IL-2 → **FoxP3** (CD25 alto) → **CTLA-4, IL-10, TGF-β**, consume IL-2 → **frena** (tolerancia). Si falla FoxP3: **IPEX**
+TAB: **Th9 / Th22** | Th9: **IL-9** (tipo 2, alergia) · Th22: **IL-22** (barrera)
+B: **TGF-β + IL-2 → Treg; TGF-β + IL-6 → Th17.** El contexto decide.
+B: Cada programa **se refuerza a sí mismo** (IFN-γ → T-bet; IL-4 → GATA-3) e **inhibe al contrario**: **Th1 y Th2 se inhiben mutuamente**.
+B: En exceso: Th1 y Th17 → **autoinmunidad**; Th2 → **alergia**.
+
+H1: 4. LOS CD8: CTL
+B: **Priming** del CD8 en el ganglio sobre una dendrítica (**MHC-I** + coestimulación) → IL-2 → se multiplica → **CTL** → mata en el tejido **sin coestimulación**.
+B: **Ayuda del CD4**: su **CD40L** licencia a la dendrítica (más B7) → mejor activación del CD8.
+B: **Presentación cruzada**: la dendrítica presenta en **MHC-I** antígenos que ha captado de fuera (virus que no la infectan, tumores).
+B: Cómo mata: TCR–MHC-I → **sinapsis** → **polariza** los gránulos → los libera **dirigidos** → apoptosis → se separa y ataca a otra (**serial killing**).
+B: **Perforina** = hace **poros** para que entren las granzimas. **Granzimas** = **activan la apoptosis**.
+B: Granzima B: **ruta directa** (activa las caspasas) o **ruta mitocondrial** (la mitocondria libera **citocromo c** → caspasas).
+B: **Fas–FasL**: FasL (del CTL) + Fas (diana) → **FADD** → **caspasa-8** → apoptosis. Diferencia: empieza en un **receptor de superficie** (vía extrínseca), **no se introduce nada**.
+B: El CTL también fabrica **IFN-γ** (macrófagos) y **TNF** (inflamación).
+B: **Agotamiento**: si el **antígeno persiste** (infección crónica, tumor) → **PD-1** → pierde proliferación, IFN-γ y citotoxicidad → no elimina la infección. Si el antígeno se elimina → **memoria**.
+
+H1: 5. OTROS T Y MEMORIA
+B: **T γδ**: estrés e infección **sin MHC clásico**, en epitelios. **iNKT**: **lípidos en CD1d**, puente innata–adaptativa. **MAIT**: metabolitos de microbios en **MR1**; hígado y mucosas.
+B: Memoria: sobrevive con **IL-7** (e IL-15); responde **más rápido** y con **menos coestimulación**.
+B: **TCM**: CCR7+ CD62L+, va a los ganglios, prolifera mucho. **TEM**: tejidos, respuesta rápida. **TRM**: fijo en un tejido, **CD69**.
+
+H1: 6. TRAMPAS TÍPICAS DEL TEST
+B: Anergia = señal 1 **sin** señal 2 (no al revés).
+B: CD25 **sola** no da señal; hace falta el receptor completo.
+B: CTLA-4 **quita** coestimulación (bloquearlo = **más** activación).
+B: El CTL **no** necesita B7 para matar; el T **virgen** sí.
+B: Perforina **no** mata por sí sola: deja **entrar** a las granzimas.
+B: Fas–FasL usa **caspasa-8**, no la mitocondria.
+B: TCM conserva **CCR7 y CD62L**; TEM los ha perdido.
+B: Tfh va al folículo por **CXCR5**, no por CCR7.
