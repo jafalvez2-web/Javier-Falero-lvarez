@@ -469,6 +469,72 @@ otra cosa. Al final ofrece guardar la explicación completa como archivo
 - Aclara que los mastocitos también son granulocitos (respuesta a una duda). (1)
 
 
+
+---
+
+# ARCHIVO: perfil-profesora-gema.md
+
+# Perfil de la Prof. Gema Méndez Lagares (Temas 13, 14 y 15 en adelante)
+
+> Fuente: correo de la profesora a una alumna (Reyes) sobre el nivel de detalle, reenviado por Javier el
+> 2026-12-02 (capturas en `inmunologia/mensajes/`). Para sus temas, ESTO MANDA sobre el banco de exámenes
+> antiguos a la hora de marcar IMP. Cita literal cuando se use: "(lo dice la profesora en su correo)".
+
+## Objetivo de sus temas
+- "Que entendáis cómo se comunican las células del sistema inmunitario, cómo se activan y cómo adquieren
+  sus distintas funciones." Hay moléculas que conocer, "pero no es necesario que memoricéis todas las que
+  aparecen en las figuras con el mismo nivel de detalle".
+- Priorizar las moléculas "estudiadas de forma específica" y "cuya función hemos explicado en clase" frente
+  a las que solo salen en esquemas generales o como información complementaria.
+- No pide reproducir de memoria los esquemas, sí "explicar los mecanismos utilizando la terminología
+  molecular adecuada".
+- Forma de comprobar si se ha entendido (y tipo de pregunta probable): ¿qué ocurriría si bloqueásemos una
+  molécula, si faltase un receptor o si una célula no recibiese una señal? → incluir este tipo de
+  preguntas en tests y en la hoja de preguntas.
+- Sus ejemplos "orientan sobre el nivel de detalle, no limitan los contenidos del examen".
+
+## Citocinas (T13)
+- Saber papel de TNF, IL-1 e IL-6 en la inflamación; diferencias funcionales IFN tipo I vs IFN-γ; papel de
+  IL-10 en la regulación; qué células recluta CXCL8.
+- También algunas menos repetidas pero con función característica: **IL-7 (supervivencia de los
+  linfocitos T vírgenes)** e **IL-5 (respuesta de los eosinófilos)**.
+- De cada citocina: **principales células productoras, células diana y funciones**; no todos sus efectos.
+- Entender por qué un linfocito que aumenta CD25 responde a concentraciones más bajas de IL-2, y por qué
+  dos células que reciben la misma citocina pueden responder distinto.
+
+## Vías de señalización
+- JAK/STAT: conocer la **secuencia de acontecimientos** desde la unión al receptor hasta la regulación de la
+  expresión génica; NO todas las combinaciones de JAK y STAT.
+- Saber **distinguir** JAK/STAT de los mecanismos de los receptores de IL-1, TNF y quimiocinas.
+
+## Moléculas de adhesión y quimiocinas (T14)
+- Conocer las principales parejas y dónde y para qué intervienen: **LFA-1/ICAM-1, VLA-4/VCAM-1,
+  CD62L/PNAd, CCR7/CCL19 y CCL21**.
+- Ejemplo de pregunta: cómo llega un linfocito virgen a un ganglio, con las moléculas de cada etapa.
+- Saber: cómo aumentan las quimiocinas la adhesión de las integrinas; qué falla si un leucocito rueda pero
+  no se adhiere firmemente; por qué un linfocito virgen y uno efector migran distinto.
+- NO: todas las integrinas, sus combinaciones de subunidades ni las proteínas intracelulares de su
+  activación.
+
+## Activación de linfocitos T (T15)
+- Moléculas del reconocimiento antigénico y la coestimulación y las consecuencias de recibir esas señales.
+- Saber: qué pasa si reconoce el antígeno sin coestimulación adecuada; cómo se induce la IL-2; por qué
+  aumenta CD25; cómo eso favorece la expansión clonal; cómo las señales llevan a cambios de expresión
+  génica, SIN memorizar los intermediarios intracelulares.
+
+## Diferenciación de linfocitos T (T15)
+- Aquí MÁS precisión: para cada población, **citocinas que la inducen, factor de transcripción principal,
+  citocinas que produce y funciones** (p. ej. IL-12 → T-bet → IFN-γ → activación del macrófago en Th1).
+- Citotóxicos: cómo funcionan **perforina y granzimas** y en qué se diferencia de **Fas/FasL**; no todas
+  las proteínas sobre las que actúan las caspasas.
+
+## Evaluación (anuncio del Prof. Mohammed Rafii, 30-11-2026)
+- **Tercer test de evaluación continua: jueves 3 de diciembre de 2026.**
+- Modalidades: **tipo test** (opción múltiple), **emparejamiento** (relacionar conceptos, términos o
+  definiciones) y **desarrollo** (comprensión y conocimiento).
+- Temas: desde el Tema 11 (la captura está cortada; pedir a Javier la lista completa).
+- Consecuencia: en la hoja de preguntas y en los tests añadir preguntas de **emparejamiento**.
+
 ---
 
 # ARCHIVO: SKILL.md
