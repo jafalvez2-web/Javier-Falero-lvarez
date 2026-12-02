@@ -1,0 +1,118 @@
+# Fuente de "INMUNO Fichas de citocinas.pdf"
+T: FICHAS DE CITOCINAS (TEMA 13 Y LO QUE SE REPITE EN 14 Y 15)
+N: Solo las citocinas que hay que saberse. La profesora pide de cada una sus principales células productoras, células diana y funciones, no todos sus efectos (lo dice en su correo). Cada ficha tiene el mismo orden: quién la fabrica, sobre quién actúa, qué hace y lo que más se pregunta.
+
+H1: 1. LAS DE LA INFLAMACIÓN: TNF, IL-1 E IL-6
+P: **En sencillo:** son las tres "alarmas" que suelta el macrófago cuando detecta un microbio. Las tres inflaman, las tres producen fiebre, y cada una tiene su sello propio.
+H2: TNF (factor de necrosis tumoral) IMP
+B: **Quién la fabrica:** sobre todo los **macrófagos** activados (también linfocitos T y otras células).
+B: **Sobre quién actúa:** **endotelio** de los vasos, leucocitos, y a distancia cerebro, hígado y médula ósea.
+B: **Qué hace:** **activa el endotelio** (más moléculas de adhesión, como la E-selectina), para que los leucocitos salgan al foco. Su efecto **depende de la dosis**: poca, inflamación local; moderada, **fiebre** y proteínas de fase aguda; mucha, **shock séptico**; mantenida, **caquexia**.
+B: **Su sello:** su receptor TNFR1 puede llevar a la célula a **sobrevivir (NF-κB) o a morir (caspasa-8)**.
+B: **Ojo:** los fármacos **anti-TNF** se usan en enfermedades inflamatorias.
+H2: IL-1 IMP
+B: **Quién la fabrica:** **macrófagos** y células dendríticas, muy pronto.
+B: **Sobre quién actúa:** endotelio y, a distancia, **hipotálamo** (fiebre) e hígado.
+B: **Qué hace:** activa el endotelio y produce **fiebre** y fase aguda.
+B: **Su sello:** la IL-1β se fabrica **inactiva** y necesita el **inflamasoma** (la **caspasa-1**) para salir. Su receptor usa la **misma vía que los TLR (MyD88 → NF-κB)**.
+B: **Ojo:** su freno natural es la **IL-1Ra**, que ocupa el receptor sin activarlo.
+H2: IL-6 IMP
+B: **Quién la fabrica:** **macrófagos**, células dendríticas, endotelio y fibroblastos.
+B: **Sobre quién actúa:** sobre todo el **hígado**; también linfocitos B y T.
+B: **Qué hace:** hace que el hígado fabrique **proteínas de fase aguda**, como la **proteína C reactiva** (por eso sale alta en los análisis cuando hay infección). Produce **fiebre**, activa linfocitos y aumenta la producción de anticuerpos. Junto con el TGF-β, orienta a los T CD4 hacia **Th17**.
+B: **Su sello:** su receptor tiene una pieza que solo está en el hígado y algunos leucocitos. Si esa pieza va **suelta por la sangre (trans-señalización)**, la IL-6 puede actuar sobre cualquier célula y es **proinflamatoria**.
+B: **Ojo:** señaliza por **JAK–STAT (STAT3)**.
+
+H1: 2. LOS INTERFERONES
+P: **En sencillo:** el interferón tipo I protege a las células de los virus; el IFN-γ "despierta" al macrófago. La profesora pide expresamente saber diferenciarlos.
+H2: Interferón tipo I (IFN-α y β) IMP
+B: **Quién lo fabrica:** las **células infectadas por virus** y, sobre todo, las **células dendríticas plasmacitoides**.
+B: **Sobre quién actúa:** casi todas las células, sobre todo las **vecinas aún sanas**.
+B: **Qué hace:** crea el **estado antiviral**: las células encienden genes que **impiden que el virus se multiplique**. Además aumenta el **MHC de clase I**, para que los CD8 vean mejor a las infectadas, y activa a las NK.
+B: **Ojo:** se usa como fármaco en algunas hepatitis víricas.
+H2: IFN-γ (interferón tipo II) IMP
+B: **Quién lo fabrica:** **NK** y linfocitos **Th1** (y CD8).
+B: **Sobre quién actúa:** sobre todo el **macrófago**; también linfocitos T y B.
+B: **Qué hace:** **activación clásica del macrófago (M1)**: el macrófago produce más radicales de oxígeno y óxido nítrico y por fin mata a los **microbios que viven dentro de él**. También aumenta el **MHC I y II**, refuerza a los **Th1**, **inhibe a los Th2** y favorece la **IgG**.
+B: **Ojo:** señaliza por **STAT1** e induce **T-bet**.
+P: **La diferencia, en una frase:** el interferón tipo I es **antiviral** y lo fabrica casi cualquier célula infectada; el IFN-γ **activa macrófagos** y lo fabrican NK y Th1.
+
+H1: 3. LAS DE LOS LINFOCITOS T: IL-2, IL-7 E IL-12
+H2: IL-2 IMP
+B: **Quién la fabrica:** el propio **linfocito T activado**.
+B: **Sobre quién actúa:** sobre el **mismo linfocito** que la fabrica (**autocrina**) y los vecinos; también NK y Treg.
+B: **Qué hace:** hace que el linfocito **se multiplique y sobreviva**: es la **expansión clonal**.
+B: **Su sello, lo que más se pregunta:** su receptor tiene tres piezas. El linfocito en reposo tiene dos y necesita mucha IL-2. Al activarse, **aumenta CD25** (la tercera pieza), forma el receptor de **alta afinidad** (unas cien veces más) y responde a **muy poca IL-2**. Para fabricarla hacen falta la **señal del TCR y la coestimulación (CD28)**.
+B: **Ojo:** los **Treg** tienen mucho CD25, se "comen" la IL-2 y así frenan a los demás. Señaliza por **STAT5**.
+H2: IL-7
+B: **Quién la fabrica:** células de soporte (estroma) de la médula ósea y del timo.
+B: **Sobre quién actúa:** linfocitos.
+B: **Qué hace:** mantiene la **supervivencia de los linfocitos T vírgenes** (y de memoria), y hace falta para fabricar linfocitos T. La profesora la cita expresamente.
+B: **Ojo:** usa la **cadena γc**; si falta la γc no hay linfocitos T (**X-SCID**).
+H2: IL-12 IMP
+B: **Quién la fabrica:** **macrófagos y células dendríticas** cuando detectan microbios intracelulares.
+B: **Sobre quién actúa:** **T CD4** recién activados y **NK**.
+B: **Qué hace:** convierte al T CD4 en **Th1** (vía **STAT4** y **T-bet**) y hace que Th1 y NK fabriquen **IFN-γ**.
+B: **Su sello:** es el **puente entre la inmunidad innata y la adaptativa**, y forma un bucle: IL-12 → IFN-γ → macrófago activado → más IL-12.
+
+H1: 4. LAS DE LA RESPUESTA TIPO 2: IL-4, IL-5 E IL-13
+P: **En sencillo:** las tres las fabrican los Th2 frente a gusanos (helmintos), y cada una manda a un "soldado" distinto.
+H2: IL-4 IMP
+B: **Quién la fabrica:** **Th2** (y mastocitos).
+B: **Sobre quién actúa:** linfocitos B y T CD4.
+B: **Qué hace:** hace que los B fabriquen **IgE** y convierte al T CD4 en **Th2** (vía **STAT6** y **GATA-3**).
+B: **Ojo:** el **IFN-γ la bloquea** (antagonismo).
+H2: IL-5
+B: **Quién la fabrica:** **Th2**.
+B: **Sobre quién actúa:** **eosinófilos**.
+B: **Qué hace:** activa a los eosinófilos frente a helmintos. La profesora la cita expresamente.
+H2: IL-13
+B: **Quién la fabrica:** **Th2**.
+B: **Qué hace:** más **moco** y activación "alternativa" del macrófago, que repara el tejido.
+
+H1: 5. IL-17 Y LA QUIMIOCINA CXCL8
+H2: IL-17
+B: **Quién la fabrica:** linfocitos **Th17**.
+B: **Sobre quién actúa:** **células del tejido** (piel, mucosas, fibroblastos), no sobre leucocitos.
+B: **Qué hace:** el tejido fabrica señales que **atraen neutrófilos** y péptidos que matan microbios: defensa frente a **bacterias y hongos extracelulares**.
+B: **Ojo:** si no se apaga produce **psoriasis**. No usa JAK–STAT.
+H2: CXCL8 (antes IL-8) IMP
+B: **Quién la fabrica:** **macrófagos** y células del tejido inflamado.
+B: **Sobre quién actúa:** **neutrófilos**, a través de sus receptores **CXCR1/2**.
+B: **Qué hace:** es una **quimiocina**: **recluta neutrófilos** al foco de infección y activa sus integrinas para que salgan del vaso. La profesora pregunta expresamente qué células recluta: **neutrófilos**.
+
+H1: 6. LAS QUE FRENAN: IL-10 Y TGF-β
+H2: IL-10 IMP
+B: **Quién la fabrica:** **Treg**, macrófagos y células dendríticas.
+B: **Sobre quién actúa:** **macrófagos y células dendríticas** (las presentadoras).
+B: **Qué hace:** las presentadoras fabrican **menos IL-12 y TNF** y expresan **menos MHC-II y coestimulación**, así que se activan menos Th1 y se daña menos el tejido. Es un **freno activo** de la inflamación.
+H2: TGF-β
+B: **Quién la fabrica:** **Treg** y otras células.
+B: **Qué hace:** frena la activación. Y su efecto depende de su compañero: **con IL-2 → Treg**; **con IL-6 → Th17**.
+
+H1: 7. TABLA PARA REPASAR EN 2 MINUTOS
+B: **TNF**: macrófago → endotelio → inflamación, fiebre; mucha: shock.
+B: **IL-1**: macrófago → hipotálamo → fiebre; necesita inflamasoma.
+B: **IL-6**: macrófago → hígado → proteína C reactiva; Th17.
+B: **IFN tipo I**: célula infectada → células vecinas → antiviral.
+B: **IFN-γ**: NK y Th1 → macrófago → lo activa (M1).
+B: **IL-2**: T activado → él mismo → se multiplica (CD25).
+B: **IL-7**: estroma → T vírgenes → supervivencia.
+B: **IL-12**: macrófago y dendrítica → T CD4 y NK → Th1 e IFN-γ.
+B: **IL-4**: Th2 → B → IgE; induce Th2.
+B: **IL-5**: Th2 → eosinófilos.
+B: **IL-17**: Th17 → tejido → neutrófilos.
+B: **CXCL8**: macrófago → neutrófilos → los atrae.
+B: **IL-10**: Treg y macrófago → presentadoras → frena.
+
+H1: 8. LO QUE LA PROFESORA DICE QUE HAY QUE ENTENDER
+H2: ¿Por qué dos células que reciben la misma citocina responden distinto?
+P: Porque la respuesta depende de la célula, no solo de la citocina: de **si tiene el receptor**, de **cuánto receptor tiene** y de **qué otras señales recibe a la vez**. Por ejemplo, la IL-4 hace que el B fabrique IgE y que el T CD4 se convierta en Th2 (**pleiotropismo**).
+H2: ¿Por qué un linfocito con más CD25 responde a menos IL-2?
+P: Porque CD25 completa el receptor de **alta afinidad** de la IL-2, que capta la IL-2 unas cien veces mejor; así basta muy poca para activarlo.
+H2: Las cuatro vías de señalización, para distinguirlas
+P: La profesora pide saber la secuencia de **JAK–STAT** y distinguirla de las otras, sin memorizar qué JAK usa cada citocina.
+B: **JAK–STAT** (IL-2, IL-4, IL-6, IL-12, interferones, IL-10): la citocina junta el receptor → las **JAK** ponen fosfatos → los **STAT** se unen, se emparejan y **entran al núcleo** a encender genes.
+B: **Receptor de IL-1**: usa **MyD88**, como los TLR → **NF-κB** → genes inflamatorios.
+B: **Receptor de TNF**: **NF-κB** (inflamación y supervivencia) o **caspasa-8** (muerte).
+B: **Quimiocinas**: receptor acoplado a **proteína G** → la célula se orienta y activa sus integrinas → migra.
