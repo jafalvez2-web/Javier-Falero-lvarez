@@ -1,0 +1,405 @@
+# Fuente de "INMUNO Preguntas Temas 11-15.pdf"
+T: TERCER TEST DE INMUNOLOGÍA: TODAS LAS PREGUNTAS (TEMAS 11 A 15)
+N: Ordenado como el examen: 30 preguntas tipo test (5 puntos), emparejamiento (2 puntos) y desarrollo (3 preguntas del profesor de los Temas 11 y 12 y 3 de la Prof. Gema de los Temas 13 a 15; se eligen 2, a 1,5 puntos cada una). Fuentes: exámenes de enero 2019/20 (E19) y febrero 2020/21 (F21), PREGUNTAS DESARROLLO (DES), PREGUNTAS POR TEMAS 1 y 2 (PT1, PT2) y el correo de la Prof. Gema. Las soluciones de los emparejamientos están al final.
+
+H1: 1. DESARROLLO · PROFESOR DE LOS TEMAS 11 Y 12 (COMPLEMENTO)
+N: Las dos que más conviene llevar preparadas: la fase terminal (MAC), que es la que más ha caído, y la vía alternativa.
+H2: 1.1 Defina con un esquema la fase terminal de la activación del sistema del complemento (formación del MAC)
+X: Ha caído en: E19 (corta), DES, PT1, PT2 dos veces (5 veces). Es la pregunta del complemento que más se repite.
+N: En los apuntes: 6.1, 6.2 y 6.3.
+P: Las tres vías del complemento convergen en una **convertasa de C5**, que es **C4b2a3b** en las vías clásica y de las lectinas y **C3b2Bb** en la alternativa. Esta enzima corta **C5** en **C5a**, que se libera y es un mediador de la inflamación, y **C5b**, que inicia la **fase terminal**. Esta fase **no es proteolítica**: los componentes se unen entre sí y cambian de conformación hasta formar el **complejo de ataque a la membrana (CAM o MAC)**.
+P: En primer lugar, C5b se une a **C6** y a **C7**. C7 sufre un **cambio conformacional** que expone **dominios hidrófobos**, gracias a los cuales el complejo **C5b67** se inserta en la membrana del patógeno. A continuación se une **C8**, cuya subunidad **C8αγ** penetra en la bicapa; el complejo **C5b-8** ya forma un poro pequeño. Finalmente, C5b-8 induce la **polimerización de 10 a 16 moléculas de C9**, que forman un poro de unos **100 Å**. Por él entran agua e iones, la célula pierde su equilibrio osmótico y se produce la **lisis osmótica**.
+P: Nuestras células se protegen gracias a **CD59**, que impide la polimerización de C9. La **perforina** de CTL y NK es homóloga a C9, y los déficits de C5 a C9 causan infecciones por **Neisseria**.
+N: Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
+IMG: inmunologia/herramientas/fuentes/esquemas/T11_mac.png | | 16
+
+H2: 1.2 Describa la vía alternativa del complemento acompañándola con un esquema
+X: Ha caído en: F21 (corta), PT1, PT2 (3 veces).
+N: En los apuntes: 5.1 a 5.4.
+P: La vía alternativa pertenece a la **inmunidad innata**, porque se activa sobre la superficie de los patógenos **sin anticuerpos**. Parte de la **hidrólisis espontánea del tioéster de C3** en el plasma ("tick-over"), que genera continuamente pequeñas cantidades de **C3b**; este C3b también puede proceder de las otras vías. Si el C3b queda en el plasma, reacciona con el agua y se **inactiva**; si está junto a un microbio, se une a su superficie de forma **covalente**.
+P: El C3b unido se asocia al **factor B**, que entonces es cortado por el **factor D** en **Ba**, que se libera, y **Bb**, que permanece unido. El complejo **C3bBb** es la **convertasa de C3** de esta vía: corta muchas moléculas de C3, y los nuevos C3b forman más convertasas, lo que crea un **bucle de amplificación**. Como C3bBb es muy inestable, la **properdina (factor P)** de los neutrófilos lo **estabiliza**. Cuando se une otro C3b se forma **C3b2Bb**, la **convertasa de C5**, que inicia la formación del CAM.
+P: La vía solo progresa sobre los microbios porque nuestras células tienen **proteínas reguladoras** (factor H, DAF, MCP, CR1, factor I) que inactivan el C3b. Sus productos son **C3a y C5a** (inflamación), **C3b** (opsonización) y **C5b** (lisis).
+N: Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
+IMG: inmunologia/herramientas/fuentes/esquemas/T11_alternativa.png | | 13
+
+H2: 1.3 Vía clásica del complemento
+X: Ha caído en: PT1 (1 vez); y dentro de "vías de activación del complemento" en PT2.
+N: En los apuntes: 3.1 a 3.6.
+P: La vía clásica está ligada a la **inmunidad humoral**, porque la inician sobre todo los **complejos antígeno–anticuerpo** (IgM o IgG); también puede iniciarla la **proteína C reactiva**. Comienza con el **complejo C1**, formado por **C1q** y por las proteasas **C1r** y **C1s**. C1q solo se activa si se une a la vez a varias regiones Fc de anticuerpos **unidos al antígeno**: basta **una IgM**, pero hacen falta **al menos dos IgG** próximas.
+P: La unión de C1q **activa a C1r**, que **corta y activa a C1s**. C1s corta **C4** en C4a y **C4b**, que se une covalentemente a la superficie por su **tioéster**. Después **C2** se une a C4b y C1s lo corta, de modo que **C2a** queda unido y se forma **C4b2a**, la **convertasa de C3**. Esta corta C3 en C3a y C3b, y al unirse un C3b a ella se forma **C4b2a3b**, la **convertasa de C5**, que corta C5 en C5a y C5b.
+P: Los fragmentos tienen funciones distintas: **C3a, C4a y C5a** son **anafilatoxinas** que inducen inflamación; **C3b opsoniza** y amplifica por la vía alternativa; y **C5b** inicia el **complejo de ataque a la membrana** y la lisis.
+N: Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
+IMG: inmunologia/herramientas/fuentes/esquemas/T11_clasica.png | | 14
+
+H2: 1.4 Vía de la lectina del complemento
+X: Ha caído en: PT1 (1 vez).
+N: En los apuntes: 4.1 a 4.3 y 8.5.
+P: La vía de las lectinas es propia de la **inmunidad innata**. La inician la **lectina fijadora de manosa (MBL)**, que reconoce **manosa y fucosa**, y las **ficolinas**, que reconocen **N-acetilglucosamina**, al unirse a los azúcares microbianos. Distinguen lo microbiano de lo propio porque reconocen el **espaciamiento** de los azúcares bacterianos: cada dominio de reconocimiento tiene poca afinidad, pero al unirse varios aumenta la **avidez**.
+P: Durante la **respuesta de fase aguda**, la **IL-6** de los macrófagos hace que el hígado fabrique más MBL, ficolinas y surfactantes SP-A y SP-D. En el plasma, MBL y ficolinas van unidas a las proteasas **MASP-1 y MASP-2**. Al unirse a la pared bacteriana se activa **MASP-2**, que corta **C4** (el C4b se une a la superficie) y **C2**, formándose **C4b2a**, la misma **convertasa de C3** que en la vía clásica. Desde aquí la vía continúa igual: convertasa de C5 (**C4b2a3b**), inflamación, opsonización y lisis.
+P: La **deficiencia de MBL** se asocia a infecciones bacterianas en la infancia.
+N: Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
+IMG: inmunologia/herramientas/fuentes/esquemas/T11_lectinas.png | | 14
+
+H2: 1.5 Funciones de los inhibidores del complemento (RCA): C1-INH, MCP, DAF, factor H, factor I, C4BP, CR1 y CD59
+X: Ha caído en: PT1 (1 vez).
+N: En los apuntes: apartado 7. Las diapositivas solo los nombran (rodeados en rojo en la 45); la explicación es de ampliación.
+P: Como el C3 se activa continuamente y el C3b puede unirse a cualquier superficie, el complemento debe regularse para no dañar las células propias y para detenerse tras eliminar el patógeno. De ello se encargan los **reguladores de la actividad del complemento (RCA)**, proteínas del plasma y de nuestras membranas.
+P: El **C1-INH** imita el sustrato de **C1r, C1s y las MASP**, queda unido a ellas y las inactiva, frenando el inicio de las vías **clásica y de las lectinas**; su déficit causa el **angioedema hereditario**. **DAF, CR1 y C4BP** se unen a **C4b**, y **DAF, CR1, MCP y el factor H** a **C3b**, impidiendo la formación de las convertasas o **acelerando su disociación**. El **factor I** es una proteasa que **degrada C3b y C4b**, pero necesita como **cofactores** a CR1, C4BP, MCP o el factor H. Por último, **CD59** impide la **polimerización de C9** y, con ello, la formación del **CAM** sobre nuestras células.
+P: Como estas proteínas están en las células del hospedador y **no en los microbios**, el complemento se apaga sobre lo propio y sigue actuando sobre los patógenos.
+N: Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
+IMG: inmunologia/herramientas/fuentes/esquemas/T11_reguladores.png | | 16
+
+
+H1: 2. DESARROLLO · PROF. GEMA (TEMAS 13, 14 Y 15)
+N: Las que más conviene llevar preparadas: la activación Th1 (su ejemplo literal y la que más ha caído) y, como segunda, cómo llega un linfocito virgen al ganglio o la función de los CTL.
+H2: 2.1 Ilustra y describe la activación de células T CD4 en el caso de Th1 y la acción efectora de sus moléculas
+X: Ha caído en: F21 (corta), DES, PT1, PT2 (4–5 veces). Y la profesora pone este mismo ejemplo en su correo (IL-12, T-bet, IFN-γ y activación del macrófago).
+N: En los apuntes: Tema 15, apartados 1.3, 2.1 y 3.2.
+P: Los linfocitos **Th1** se originan a partir de linfocitos T CD4 vírgenes que, en un órgano linfoide secundario, reconocen su antígeno presentado en el **MHC de clase II** de una célula dendrítica (**señal 1**, TCR–péptido–MHC) y reciben coestimulación por la unión de **CD28 a B7** (**señal 2**). Lo que decide que se conviertan en Th1 es la **tercera señal**, las citocinas del ambiente: ante microbios capaces de sobrevivir dentro de los fagocitos, como las micobacterias, la célula dendrítica y el macrófago producen **IL-12**, y las NK producen **IFN-γ**.
+P: La **IL-12** y el **IFN-γ** inducen en el linfocito el factor de transcripción **T-bet**, que establece el programa Th1. T-bet activa el gen del IFN-γ, y el propio IFN-γ refuerza T-bet, de modo que el programa se estabiliza y además se inhibe el programa Th2.
+P: La principal molécula efectora del Th1 es el **IFN-γ**, que produce la **activación clásica del macrófago**: aumenta la producción de especies reactivas de oxígeno y de óxido nítrico, la fusión del fagosoma con el lisosoma y la presentación de antígeno, de modo que el macrófago destruye los **microbios intracelulares** que antes sobrevivían dentro de él. El Th1 refuerza esta activación por contacto mediante **CD40L**, que se une al CD40 del macrófago, y con **TNF**. Además, el IFN-γ aumenta el MHC, favorece en los B la producción de IgG opsonizantes e inhibe la respuesta Th2. En conjunto, los Th1 dirigen la **inmunidad celular** frente a patógenos intracelulares.
+N: Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
+IMG: inmunologia/herramientas/fuentes/esquemas/T13_th1.png | | 14
+
+H2: 2.2 ¿Cómo llega un linfocito T virgen a un ganglio linfático?
+X: Es el ejemplo literal de pregunta que pone la profesora: explicar el proceso con las moléculas de cada etapa.
+N: En los apuntes: Tema 14, apartados 2.1, 2.2, 3.1 a 3.5 y 4.1.
+P: Los linfocitos T vírgenes recirculan por la sangre y entran en los ganglios a través de unas vénulas especiales, las **vénulas de endotelio alto (HEV)**, en una secuencia de pasos en la que cada uno prepara el siguiente. En primer lugar, la **L-selectina (CD62L)** del linfocito se une a los ligandos **PNAd** de las HEV; son uniones débiles y reversibles que frenan al linfocito y lo hacen **rodar** sobre el endotelio.
+P: Mientras rueda, el linfocito encuentra las quimiocinas **CCL19 y CCL21**, que están pegadas a la superficie de las HEV, y las reconoce con su receptor **CCR7**, acoplado a proteína G. Esta señal activa la integrina **LFA-1** desde el interior de la célula (**señalización "de dentro afuera"**), que cambia de forma y pasa a **alta afinidad**. Así, LFA-1 se une con fuerza a **ICAM-1** del endotelio y produce la **adhesión firme**: el linfocito se detiene.
+P: A continuación, el linfocito atraviesa la pared del vaso entre las células endoteliales (**diapédesis**) y, una vez dentro del ganglio, sigue el gradiente de **CCL19 y CCL21** hasta la **zona T** (paracorteza), donde se encuentra con las células dendríticas, que también expresan CCR7. Si no reconoce su antígeno, vuelve a expresar **S1PR1**, detecta la S1P de la linfa y sale; si lo reconoce, aumenta **CD69**, pierde S1PR1 y queda retenido mientras se activa. Si fallase la señal de la quimiocina o la integrina, el linfocito rodaría pero no conseguiría adherirse.
+N: Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
+IMG: inmunologia/herramientas/fuentes/esquemas/T14_homing_virgen.png | | 16
+
+H2: 2.3 ¿Cuál es la función de los linfocitos T citotóxicos CD8? Describa el mecanismo de acción de las moléculas efectoras liberadas por los CTL
+X: Ha caído en: F21 (corta), DES, PT1, PT2 (4 veces). La profesora: hay que saber cómo funcionan la perforina y las granzimas y en qué se diferencian de Fas/FasL.
+N: En los apuntes: Tema 15, apartados 4.1 y 4.3 a 4.6.
+P: Los **linfocitos T citotóxicos (CTL)** son linfocitos T CD8 que, tras activarse en el ganglio sobre una célula dendrítica, eliminan las **células infectadas por virus o tumorales** que presentan el péptido correspondiente en su **MHC de clase I**. Para ello, el **TCR** reconoce el péptido–MHC-I de la célula diana con ayuda del correceptor CD8 y se forma una **sinapsis inmunológica**. Como consecuencia, el CTL polariza su citoesqueleto, el centro organizador de microtúbulos se orienta hacia la zona de contacto, y los **gránulos citotóxicos** se desplazan hacia ella y liberan su contenido **dirigido** sobre la diana, de modo que no se daña el tejido sano. Después el CTL se separa y puede matar a otra célula.
+P: Los gránulos contienen **perforina** y **granzimas**. La **perforina** forma poros en la membrana de la célula diana y facilita la entrada de las granzimas. La **granzima B** activa la apoptosis por dos rutas: en la ruta directa activa la **caspasa-3**, que activa la enzima que fragmenta el ADN; en la ruta mitocondrial daña la **mitocondria**, que libera **citocromo c**, que también activa la cascada de caspasas. Ambas rutas convergen en las **caspasas efectoras** y en la **apoptosis**.
+P: El CTL también puede matar mediante **FasL**, que se une a **Fas** de la célula diana; Fas recluta al adaptador **FADD** y este a la **caspasa-8**, que activa las caspasas efectoras. La diferencia es que aquí no se introduce nada en la diana: la señal de muerte empieza en un **receptor de superficie** (vía **extrínseca**). Además, los CTL secretan **IFN-γ**, que activa macrófagos y aumenta la presentación de antígeno, y **TNF**, que contribuye a la inflamación.
+N: Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
+IMG: inmunologia/herramientas/fuentes/esquemas/T15_ctl.png | | 15
+
+H2: 2.4 Agotamiento de los linfocitos T CD8
+X: Ha caído en: E19 (corta), F21 (corta), PT1, PT2 (4 veces). Está en los dos exámenes oficiales.
+N: En los apuntes: Tema 15, apartado 4.7.
+P: Cuando un linfocito T CD8 se activa frente a una infección, prolifera y se diferencia en **CTL**. Si la infección es **aguda** y el antígeno se elimina, la población efectora se **contrae** y queda una fracción de **linfocitos de memoria**, capaces de responder ante una nueva exposición.
+P: Sin embargo, cuando el **antígeno persiste**, como en algunas **infecciones víricas crónicas** (por ejemplo, VIH o hepatitis C) o en los **tumores**, la **estimulación repetida** del TCR lleva al **agotamiento funcional** del linfocito. El CD8 agotado expresa **receptores inhibidores** como **PD-1** y pierde de forma progresiva su capacidad de **proliferar**, de **producir citocinas** como el IFN-γ y de **matar** a las células diana.
+P: Los linfocitos agotados no pierden necesariamente toda su función y persisten con una capacidad reducida, pero no consiguen eliminar la infección, lo que contribuye a su **cronicidad** y a que algunos tumores escapen de la respuesta inmunitaria. Se piensa que el agotamiento puede haber evolucionado para **limitar el daño tisular** en las infecciones crónicas.
+N: Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
+IMG: inmunologia/herramientas/fuentes/esquemas/T15_agotamiento.png | | 12
+
+H2: 2.5 Las 3 señales de las APC para la expansión clonal y la diferenciación del T
+X: Ha caído en: PT1, PT2 (2 veces). La profesora: saber qué pasa sin coestimulación, cómo se induce la IL-2, por qué aumenta CD25 y cómo favorece la expansión clonal.
+N: En los apuntes: Tema 15, apartados 1.3 y 2.1 a 2.3; Tema 13 para la IL-2.
+P: Para que un linfocito T virgen se active, prolifere y se diferencie, la célula presentadora de antígeno le da tres señales. La **señal 1** es el reconocimiento del **péptido–MHC por el TCR**, que define la especificidad. La **señal 2** es la **coestimulación**, sobre todo la unión de **CD28** a **B7 (CD80/CD86)**, que solo expresan las presentadoras que han detectado microbios. Si el linfocito recibe la señal 1 sin la señal 2, entra en **anergia**: sigue vivo, pero queda incapaz de responder a ese antígeno, lo que es un mecanismo de tolerancia periférica.
+P: Cuando recibe las dos señales, el TCR activa los factores de transcripción **NFAT, AP-1 y NF-κB**, que se unen juntos al promotor del gen de la **IL-2**, y CD28 hace que su ARN mensajero dure más. A la vez, el linfocito **aumenta CD25**, la cadena α del receptor de la IL-2, y forma el receptor de **alta afinidad**, unas cien veces más afín, que responde a concentraciones muy bajas. Así el linfocito responde a su propia IL-2 de forma **autocrina** y prolifera y sobrevive: es la **expansión clonal**.
+P: La **señal 3** son las **citocinas** del ambiente, que deciden en qué efector se convierte el T CD4: **IL-12** hacia **Th1** (T-bet), **IL-4** hacia **Th2** (GATA-3), **IL-6 y TGF-β** hacia **Th17** (RORγt), **IL-6 e IL-21** hacia **Tfh** (Bcl-6) y **TGF-β con IL-2** hacia **Treg** (FoxP3).
+N: Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
+IMG: inmunologia/herramientas/fuentes/esquemas/T13_tres_senales.png | | 14
+
+H2: 2.6 Definición de los linfocitos T CD4 Th2, sus moléculas efectoras y funciones
+X: Ha caído en: E19 (corta), PT1, PT2 (3 veces).
+N: En los apuntes: Tema 15, apartado 3.3.
+P: Los linfocitos **Th2** son linfocitos T CD4 colaboradores que se diferencian cuando el linfocito virgen se activa, frente a **helmintos** o alérgenos, en presencia de **IL-4**. La IL-4 induce en el linfocito el factor de transcripción **GATA-3**, que consolida el programa Th2; como la propia IL-4 refuerza GATA-3, el programa se mantiene a sí mismo y además inhibe el Th1.
+P: Sus moléculas efectoras son tres citocinas, cada una con una función. La **IL-4** induce en los linfocitos B el cambio de isotipo a **IgE**, que arma a los **mastocitos**. La **IL-5** activa a los **eosinófilos**. Y la **IL-13** aumenta la producción de **moco** y el peristaltismo, y activa a los macrófagos por la **vía alternativa**, que reparan el tejido.
+P: Su función es la defensa frente a **helmintos**, demasiado grandes para fagocitarlos, mediante IgE, mastocitos, eosinófilos, moco y reparación de la barrera. Cuando esta respuesta se dirige contra antígenos inofensivos, los Th2 son responsables de las **reacciones alérgicas**.
+N: Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
+IMG: inmunologia/herramientas/fuentes/esquemas/T13_th2.png | | 13
+
+H2: 2.7 ¿Cuáles son las principales citoquinas secretadas por los macrófagos?
+X: Ha caído en: PT2 (desarrollo corta). La versión larga, que añade las funciones y las vías de activación del macrófago (PT1, PT2), necesita también el Tema 4.
+N: En los apuntes: 1.4, 6.5, 8.3, 4.7, 4.8, 9.3 y 10.1.
+P: Cuando el macrófago reconoce un microorganismo a través de sus receptores de reconocimiento de patrones (PRR), secreta un conjunto de citocinas que inician la inflamación y conectan la inmunidad innata con la adaptativa. Las más importantes son el TNF-α, la IL-1, la IL-6, la IL-12 y la quimiocina CXCL8.
+P: El **TNF-α** es la principal citocina proinflamatoria: activa el **endotelio**, que expresa moléculas de adhesión y quimiocinas, y activa a los leucocitos. A concentraciones moderadas produce efectos sistémicos como la fiebre y la respuesta de fase aguda, y en exceso puede causar un **shock séptico**. La **IL-1**, y en particular la IL-1β, también activa el endotelio y actúa sobre el hipotálamo produciendo **fiebre**; se sintetiza como un precursor que necesita el **inflamasoma** y la caspasa-1 para madurar. La **IL-6** actúa sobre todo sobre el **hígado**, donde induce la síntesis de **proteínas de fase aguda** como la proteína C reactiva, y además activa linfocitos y favorece la producción de anticuerpos.
+P: La **IL-12** conecta con la inmunidad adaptativa, ya que activa a las **NK** e induce la diferenciación de los linfocitos T CD4 hacia **Th1**, que producen **IFN-γ**; este IFN-γ vuelve a activar al macrófago y se forma un bucle de refuerzo. Por su parte, la quimiocina **CXCL8 (IL-8)** recluta **neutrófilos** al foco de infección, y la CCL2 atrae monocitos. Además, el macrófago puede producir **IL-18**, que junto con la IL-12 induce IFN-γ, e IL-23, y, cuando adopta un perfil regulador, secreta **IL-10** y TGF-β, que frenan la inflamación.
+N: Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
+IMG: inmunologia/herramientas/fuentes/esquemas/T13_macrofago.png | | 14
+
+H2: 2.8 Papel de CD40L en la activación del linfocito B
+X: Ha caído en: PT2 (1 vez).
+N: En los apuntes: 2.2 y 6.7. El contexto de la presentación del antígeno al Tfh se amplía en el tema de activación del linfocito B.
+P: El **CD40L** (CD154) es un ligando de la superfamilia del TNF que expresan los **linfocitos T CD4 activados**, sobre todo los T colaboradores foliculares (**Tfh**). Actúa **por contacto directo** sobre la molécula **CD40** del linfocito B que ha reconocido el antígeno y lo presenta al linfocito T en forma de péptido unido al MHC de clase II.
+P: La señal de CD40 induce en el linfocito B la **proliferación**, la formación del **centro germinal**, el **cambio de isotipo** y la **maduración de la afinidad**, de modo que se generan células plasmáticas productoras de anticuerpos de alta afinidad y linfocitos B de memoria. Esta señal se completa con las citocinas que aporta el linfocito T, como la IL-4, la IL-5 y la IL-6. La importancia del CD40L se pone de manifiesto en el **síndrome de hiper-IgM ligado al X**, en el que la ausencia de CD40L impide el cambio de isotipo y los pacientes solo producen IgM. Las respuestas frente a antígenos timo-independientes, en cambio, no necesitan esta señal.
+N: Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
+IMG: inmunologia/herramientas/fuentes/esquemas/T13_cd40l.png | | 14
+
+H2: 2.9 Vías de la apoptosis (perforina/granzimas y Fas/FasL)
+X: Ha caído en: PT1, PT2 (2 veces).
+N: En los apuntes: Tema 15, apartados 4.3 a 4.5.
+P: Los linfocitos citotóxicos inducen la **apoptosis** de sus células diana por dos vías. En la **vía de perforina y granzimas**, el CTL forma una sinapsis con la célula diana y libera de forma dirigida sus **gránulos citotóxicos**. La **perforina** forma poros en la membrana y facilita la entrada de las **granzimas**. La **granzima B** activa directamente la **caspasa-3**, o bien daña la **mitocondria**, que libera **citocromo c**, que también activa la cascada de caspasas. Las caspasas efectoras desmontan la célula y fragmentan el ADN.
+P: En la **vía Fas–FasL** (vía **extrínseca**), el **FasL** del linfocito se une a **Fas** de la célula diana y junta tres moléculas de Fas. Sus dominios de muerte reclutan al adaptador **FADD**, que atrae a la **procaspasa-8**; esta se activa y activa las caspasas efectoras. La diferencia con la vía anterior es que la señal de muerte **empieza en un receptor de superficie** y no requiere introducir enzimas en la célula. Además de matar dianas, Fas–FasL elimina los **linfocitos activados** al final de la respuesta, y sus mutaciones producen síndromes linfoproliferativos.
+N: Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
+IMG: inmunologia/herramientas/fuentes/esquemas/T15_ctl.png | | 15
+
+H2: 2.10 ¿Por qué un linfocito T virgen y uno efector tienen patrones de migración diferentes?
+X: Lo propone la profesora en su correo.
+N: En los apuntes: Tema 14, apartados 4.1 y 4.2; Tema 15, apartado 2.6.
+P: El destino de un linfocito depende de su **código de homing**, la combinación de **selectina, receptor de quimiocina e integrina** que expresa, porque solo puede salir de los vasos cuyo endotelio tiene los ligandos que encajan. El linfocito **virgen** expresa **L-selectina (CD62L)**, que se une a PNAd de las HEV, y **CCR7**, que responde a CCL19 y CCL21; con este código solo entra en los **ganglios**, donde busca su antígeno.
+P: Cuando se activa, **cambia su código**: **pierde CD62L y CCR7**, de modo que deja de entrar en los ganglios, y adquiere ligandos de la **E- y la P-selectina** del endotelio activado, receptores de **quimiocinas inflamatorias** y la integrina **VLA-4**, que se une a **VCAM-1** del endotelio inflamado. Por eso el efector va a los **tejidos inflamados** donde está la infección. Además, el código depende de dónde se activó: los activados en el intestino adquieren **α4β7** (que se une a MAdCAM-1), y los activados en la piel adquieren **CLA**, de modo que cada efector vuelve a su tipo de tejido.
+
+N: Desde aquí, preguntas de desarrollo de práctica del Tema 13 que no han caído en exámenes anteriores.
+H2: 2.11 Describe la vía JAK–STAT y cómo se regula
+N: Apuntes 4.3 y 5.8.
+P: La vía JAK–STAT es la vía de señalización que utilizan los receptores de citocinas de clase I y de clase II, que carecen de actividad quinasa propia. Para transmitir la señal dependen de unas quinasas asociadas a su cola citoplásmica, las **JAK**, y de unos factores de transcripción latentes en el citoplasma, los **STAT**.
+P: Cuando la citocina se une a su receptor, **aproxima** sus cadenas, de modo que las JAK asociadas quedan juntas, se **fosforilan entre sí** y se activan. Las JAK fosforilan entonces tirosinas de la cola del receptor, que se convierten en sitios de anclaje para los STAT. Una vez unidos, los STAT son fosforilados por las JAK, se separan del receptor, forman **dímeros** y **entran en el núcleo**, donde activan la transcripción de los genes que responden a la citocina. La combinación concreta de JAK y STAT de cada receptor explica la especificidad de cada citocina.
+P: Esta vía está regulada para evitar una activación persistente. Los propios STAT inducen la síntesis de proteínas **SOCS**, que inhiben a las JAK y al receptor, lo que constituye una **retroalimentación negativa**.
+N: Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
+IMG: inmunologia/herramientas/fuentes/esquemas/T13_jak_stat.png | | 16
+
+H2: 2.12 Propiedades de las citocinas, con un ejemplo de cada una
+N: Apuntes 2.3.
+P: Las citocinas no tienen un efecto fijo, sino que su acción depende de la red en la que actúan, lo que se explica por cinco propiedades. El **pleiotropismo** consiste en que una misma citocina produce efectos distintos en células diferentes, como la IL-4, que actúa sobre linfocitos B, timocitos y mastocitos. La **redundancia** significa que varias citocinas distintas producen el mismo efecto, como la IL-2, la IL-4 y la IL-5, que inducen la proliferación del linfocito B.
+P: La **sinergia** se da cuando dos citocinas juntas producen un efecto mayor que la suma de cada una por separado, como la IL-4 y la IL-5 en el cambio de isotipo a IgE. El **antagonismo** ocurre cuando una citocina inhibe el efecto de otra, como el IFN-γ, que bloquea el cambio a IgE inducido por la IL-4. Por último, en la **cascada** una citocina induce la producción de otra: el IFN-γ activa al macrófago, que produce IL-12, que a su vez estimula a más linfocitos Th. Por todo ello, la red de citocinas no funciona como una cadena lineal.
+H2: 2.13 El inflamasoma NLRP3: componentes, señales de activación y consecuencias
+N: Apuntes 8.4 y 8.5.
+P: El inflamasoma NLRP3 es un complejo multiproteico citosólico que convierte las señales de peligro en citocinas inflamatorias maduras. Está formado por un sensor, **NLRP3**; un adaptador, **ASC**, y la enzima **procaspasa-1**. NLRP3 no reconoce un ligando concreto, sino alteraciones celulares comunes a la infección, la presencia de cristales o el daño tisular.
+P: Su activación necesita **dos señales**. La primera, o **primado**, la proporciona la estimulación de receptores como los TLR, el receptor de IL-1 o el de TNF, que activan **NF-κB** e inducen la síntesis de **pro-IL-1β** y del propio NLRP3. La segunda, o **activación**, la produce una alteración celular, como la **salida de potasio** de la célula, la rotura de lisosomas por cristales o las especies reactivas de oxígeno mitocondriales, y permite que el complejo se ensamble. Esta doble exigencia es una barrera de seguridad que evita liberar IL-1β ante una señal insuficiente.
+P: Una vez ensamblado, la procaspasa-1 se activa y la **caspasa-1** corta la pro-IL-1β y la pro-IL-18 en sus formas maduras. Además, corta una proteína que forma poros en la membrana por los que salen estas citocinas, y la célula muere por **piroptosis**, una muerte celular inflamatoria. Las mutaciones activadoras de NLRP3 causan los síndromes periódicos asociados a criopirina.
+N: Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
+IMG: inmunologia/herramientas/fuentes/esquemas/T13_nlrp3.png | | 14
+
+H2: 2.14 Quimiocinas: estructura, clasificación, receptores y papel en la extravasación del neutrófilo
+N: Apuntes 9 y 10.4.
+P: Las quimiocinas son citocinas quimioatrayentes de pequeño tamaño, de 8 a 12 kDa, ricas en **cisteínas** y estabilizadas por puentes disulfuro. Según la posición de sus dos primeras cisteínas se clasifican en cuatro familias: **CC**, en la que están juntas; **CXC**, separadas por un aminoácido; **CX3C**, separadas por tres, cuyo único miembro es la fractalcina, y **XC**, que tienen una cisteína menos. Sus receptores son **receptores acoplados a proteínas G** de siete hélices transmembrana, que al activarse polarizan la célula, activan sus integrinas y la hacen migrar a favor del gradiente.
+P: Su papel se ve bien en la **extravasación del neutrófilo**. En primer lugar, el endotelio activado por el TNF y la IL-1 expresa **selectinas**, que frenan al neutrófilo y le hacen **rodar** sobre la pared del vaso. Mientras rueda, el neutrófilo detecta la quimiocina **CXCL8**, presentada en la superficie del endotelio, a través de sus receptores **CXCR1 y CXCR2**. Esta señal activa su integrina **LFA-1**, que se une con fuerza a **ICAM-1** del endotelio y produce la **adhesión firme**. Finalmente, el neutrófilo atraviesa la pared del vaso entre las células endoteliales mediante **diapédesis** y migra por el tejido siguiendo el gradiente de CXCL8 hasta el foco de infección.
+N: Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
+IMG: inmunologia/herramientas/fuentes/esquemas/T13_extravasacion.png | | 16
+
+H2: 2.15 Receptor de la IL-2 y X-SCID
+N: Apuntes 4.5 y 4.6.
+P: El receptor de la IL-2 está formado por tres cadenas: **α (CD25)**, **β** y la **cadena gamma común (γc)**. Su combinación determina la afinidad: la cadena α sola tiene **baja afinidad** y no transmite señal; las cadenas β y γc forman un receptor de **afinidad intermedia**, propio de las NK y los linfocitos T en reposo, y las tres cadenas juntas forman el receptor de **alta afinidad**, que expresan los linfocitos T activados y los Treg. La señal se transmite por la vía **JAK–STAT** y produce proliferación y supervivencia.
+P: La cadena γc es compartida por los receptores de la IL-2, la IL-4, la IL-7, la IL-9, la IL-15 y la IL-21. Por ello, un defecto en ella impide la señalización de todas estas citocinas a la vez. Esta es la causa de la **inmunodeficiencia combinada grave ligada al X (X-SCID)**: como la IL-7 es imprescindible para el desarrollo de los **linfocitos T** y la IL-15 para el de las **NK**, los pacientes carecen de ambos tipos celulares, y sus linfocitos B, aunque presentes, no funcionan.
+N: Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
+IMG: inmunologia/herramientas/fuentes/esquemas/T13_il2r.png | | 14
+
+
+H1: 3. EMPAREJAMIENTO
+N: Relaciona cada elemento de la columna A con uno de la columna B. Las soluciones están al final del documento.
+H2: 3.1 Vías del complemento y lo que las inicia (T11-12)
+TAB: **1.** Vía clásica | **a)** C3b que se pega espontáneamente a la superficie del microbio
+TAB: **2.** Vía de las lectinas | **b)** Complejos antígeno–anticuerpo (C1q)
+TAB: **3.** Vía alternativa | **c)** MBL o ficolinas unidas a azúcares del microbio
+H2: 3.2 Convertasas (T11-12)
+TAB: **1.** C4b2a | **a)** Convertasa de C5 de la vía alternativa
+TAB: **2.** C3bBb | **b)** Convertasa de C3 de las vías clásica y de las lectinas
+TAB: **3.** C4b2a3b | **c)** Convertasa de C5 de las vías clásica y de las lectinas
+TAB: **4.** C3b2Bb | **d)** Convertasa de C3 de la vía alternativa
+H2: 3.3 Componentes y su función (T11-12)
+TAB: **1.** C1q | **a)** Corta el factor B unido a C3b
+TAB: **2.** MASP-2 | **b)** Opsonina principal
+TAB: **3.** Factor D | **c)** Se une a los anticuerpos e inicia la vía clásica
+TAB: **4.** Properdina | **d)** Polimeriza y forma el poro del CAM
+TAB: **5.** C3b | **e)** Corta C4 y C2 en la vía de las lectinas
+TAB: **6.** C5a | **f)** Anafilatoxina más potente y quimiotáctica
+TAB: **7.** C9 | **g)** Estabiliza la convertasa C3bBb
+H2: 3.4 Reguladores y su acción (T11-12)
+TAB: **1.** C1-INH | **a)** Degrada C3b y C4b con ayuda de cofactores
+TAB: **2.** DAF | **b)** Bloquea C1r, C1s y MASP
+TAB: **3.** Factor I | **c)** Impide la polimerización de C9
+TAB: **4.** CD59 | **d)** Acelera la disociación de las convertasas
+H2: 3.5 Receptores del complemento (T11-12)
+TAB: **1.** CR1 | **a)** Correceptor del linfocito B (C3d) y receptor del virus de Epstein-Barr
+TAB: **2.** CR2 | **b)** Integrina de fagocitos que une iC3b
+TAB: **3.** CR3 | **c)** Une C3b; transporte de inmunocomplejos en los eritrocitos
+H2: 3.6 Deficiencias y consecuencias (T11-12)
+TAB: **1.** C1, C2 o C4 | **a)** Infecciones solo por Neisseria
+TAB: **2.** C3 | **b)** Angioedema hereditario
+TAB: **3.** C5 a C9 | **c)** Enfermedad por inmunocomplejos (lupus)
+TAB: **4.** C1-INH | **d)** Infecciones graves por bacterias piógenas y Neisseria
+
+H2: 3.7 Citocina y su función principal (T13)
+TAB: **1.** TNF | **a)** Supervivencia de los linfocitos T vírgenes
+TAB: **2.** IL-6 | **b)** Recluta neutrófilos
+TAB: **3.** IL-2 | **c)** Activa el endotelio; en exceso, shock séptico
+TAB: **4.** IL-7 | **d)** Frena a macrófagos y dendríticas
+TAB: **5.** IL-5 | **e)** Proteínas de fase aguda en el hígado
+TAB: **6.** IL-10 | **f)** Expansión clonal de los linfocitos T
+TAB: **7.** CXCL8 | **g)** Diferenciación a Th1
+TAB: **8.** IL-12 | **h)** Activa a los eosinófilos
+H2: 3.8 Citocina y célula que la fabrica (T13)
+TAB: **1.** IFN tipo I | **a)** Th17
+TAB: **2.** IFN-γ | **b)** El propio linfocito T activado
+TAB: **3.** IL-2 | **c)** Células infectadas y dendríticas plasmacitoides
+TAB: **4.** IL-17 | **d)** Th2
+TAB: **5.** IL-4 | **e)** NK y Th1
+H2: 3.9 Receptor y vía de señalización (T13)
+TAB: **1.** Receptores de clase I y II | **a)** Proteína G: migración
+TAB: **2.** Receptor de la IL-1 | **b)** JAK–STAT
+TAB: **3.** Receptor del TNF (TNFR1) | **c)** MyD88 → NF-κB, como los TLR
+TAB: **4.** Receptores de quimiocinas | **d)** NF-κB o caspasa-8 (muerte)
+H2: 3.10 Propiedades de las citocinas (T13)
+TAB: **1.** Pleiotropismo | **a)** IFN-γ bloquea el cambio a IgE inducido por IL-4
+TAB: **2.** Redundancia | **b)** IL-4 + IL-5 inducen más IgE que por separado
+TAB: **3.** Sinergia | **c)** IL-4 actúa sobre B y sobre mastocitos
+TAB: **4.** Antagonismo | **d)** IL-2, IL-4 e IL-5 hacen proliferar al B
+TAB: **5.** Cascada | **e)** IFN-γ → macrófago → IL-12 → más Th1
+H2: 3.11 Modo de acción (T13)
+TAB: **1.** Endocrino | **a)** IL-2 sobre el mismo linfocito que la fabrica
+TAB: **2.** Paracrino | **b)** FasL sobre Fas
+TAB: **3.** Autocrino | **c)** IL-6 sobre el hígado desde un foco lejano
+TAB: **4.** Por contacto | **d)** Citocina sobre las células vecinas
+
+H2: 3.12 Moléculas de adhesión y sus ligandos (T14-15)
+TAB: **1.** L-selectina (CD62L) | **a)** VCAM-1 del endotelio inflamado
+TAB: **2.** LFA-1 | **b)** CCL19 y CCL21
+TAB: **3.** VLA-4 | **c)** ICAM-1
+TAB: **4.** α4β7 | **d)** PNAd de las HEV
+TAB: **5.** CCR7 | **e)** CD58 (LFA-3)
+TAB: **6.** CXCR5 | **f)** MAdCAM-1 del endotelio intestinal
+TAB: **7.** CD2 | **g)** CXCL13
+H2: 3.13 Poblaciones CD4 y su factor de transcripción (T14-15)
+TAB: **1.** Th1 | **a)** GATA-3
+TAB: **2.** Th2 | **b)** FoxP3
+TAB: **3.** Th17 | **c)** T-bet
+TAB: **4.** Tfh | **d)** Bcl-6
+TAB: **5.** Treg | **e)** RORγt
+H2: 3.14 Poblaciones CD4 y las citocinas que las inducen (T14-15)
+TAB: **1.** Th1 | **a)** IL-4
+TAB: **2.** Th2 | **b)** TGF-β con IL-2
+TAB: **3.** Th17 | **c)** IL-12 (e IFN-γ)
+TAB: **4.** Tfh | **d)** IL-6 con TGF-β (IL-23 lo mantiene)
+TAB: **5.** Treg periférico | **e)** IL-6 e IL-21, con ICOS
+H2: 3.15 Poblaciones CD4 y su función (T14-15)
+TAB: **1.** Th1 | **a)** Ayuda a los linfocitos B en el centro germinal (IL-21, CD40L)
+TAB: **2.** Th2 | **b)** Frena la respuesta (CTLA-4, IL-10, TGF-β, consumo de IL-2)
+TAB: **3.** Th17 | **c)** Activa al macrófago frente a microbios intracelulares (IFN-γ)
+TAB: **4.** Tfh | **d)** Defensa frente a helmintos y alergia (IL-4, IL-5, IL-13)
+TAB: **5.** Treg | **e)** Recluta neutrófilos frente a bacterias y hongos extracelulares (IL-17, IL-22)
+H2: 3.16 Pasos de la extravasación y moléculas (T14-15)
+TAB: **1.** Rodamiento | **a)** Integrinas en alta afinidad (LFA-1–ICAM-1)
+TAB: **2.** Activación | **b)** Selectinas y sus ligandos glucídicos
+TAB: **3.** Adhesión firme | **c)** Paso entre las células endoteliales
+TAB: **4.** Diapédesis | **d)** Quimiocina unida a su receptor acoplado a proteína G
+H2: 3.17 Moléculas de la activación T y su papel (T14-15)
+TAB: **1.** CD28 | **a)** Retiene al linfocito activado en el ganglio
+TAB: **2.** CTLA-4 | **b)** Compite con CD28 por B7 y quita la coestimulación
+TAB: **3.** PD-1 | **c)** Licencia a la APC al unirse a CD40
+TAB: **4.** CD25 | **d)** Coestimulación al unirse a B7
+TAB: **5.** CD69 | **e)** Receptor inhibidor de la fase efectora; marca el agotamiento
+TAB: **6.** CD40L | **f)** Cadena α del receptor de alta afinidad de la IL-2
+H2: 3.18 Linfocitos T no convencionales y de memoria (T14-15)
+TAB: **1.** T γδ | **a)** Reconoce lípidos presentados por CD1d
+TAB: **2.** iNKT | **b)** Reconoce metabolitos microbianos presentados por MR1
+TAB: **3.** MAIT | **c)** Expresa CD69 y se queda fijo en un tejido
+TAB: **4.** T de memoria central (TCM) | **d)** Reconoce señales de estrés sin depender del MHC clásico
+TAB: **5.** T residente en tejido (TRM) | **e)** Conserva CCR7 y CD62L y recircula por los ganglios
+
+
+H1: 4. TIPO TEST
+N: Preguntas de práctica (los exámenes oficiales no traen el test). Respuesta y explicación debajo de cada una.
+H2: 4.1 Temas 11 y 12 · Complemento
+P: **1. Las tres vías del complemento convergen en:** a) La activación de C1. b) La formación de una C3-convertasa. c) La activación de MASP-2. d) La unión del factor B. e) La polimerización de C9.
+B: **Respuesta: b.** C1 y MASP-2 son de vías concretas; C9 es el final.
+P: **2. La convertasa de C3 de la vía clásica es:** a) C3bBb. b) C4b2a. c) C4b2a3b. d) C3b2Bb. e) C5b67.
+B: **Respuesta: b.** C3bBb es la alternativa; C4b2a3b y C3b2Bb son convertasas de C5.
+P: **3. Para activar C1q hace falta:** a) Una IgG libre en el plasma. b) Una sola IgG unida al antígeno. c) Al menos dos IgG unidas al antígeno, o una IgM unida al antígeno. d) Una IgA dimérica. e) Una IgM libre en el plasma.
+B: **Respuesta: c.** Los anticuerpos libres no lo activan; varias cabezas de C1q tienen que unirse a la vez.
+P: **4. El enlace tioéster de C3b y C4b sirve para:** a) Unirse a su receptor CR1. b) Unirse covalentemente a la superficie microbiana. c) Cortar C5. d) Activar el factor D. e) Unirse a la properdina.
+B: **Respuesta: b.** Forma enlaces éster o amida con la superficie; si reacciona con agua, se inactiva.
+P: **5. En la vía de las lectinas, la proteasa que corta C4 y C2 es:** a) C1s. b) Factor D. c) MASP-2. d) Factor I. e) Bb.
+B: **Respuesta: c.** C1s lo hace en la clásica; el factor D corta el factor B en la alternativa.
+P: **6. La MBL distingue a los microbios de las células propias porque:** a) Cada CRD une con alta afinidad cualquier manosa. b) Reconoce el espaciamiento de los azúcares de la superficie bacteriana gracias a la avidez de sus múltiples CRD. c) Reconoce ácido siálico. d) Se une a anticuerpos. e) Solo se produce durante la infección.
+B: **Respuesta: b.** Un solo CRD tiene una afinidad muy débil.
+P: **7. La properdina (factor P):** a) Corta el factor B. b) Inhibe la convertasa C3bBb. c) Estabiliza la convertasa C3bBb. d) Degrada C3b. e) Impide la polimerización de C9.
+B: **Respuesta: c.** El factor D corta B; el factor I degrada C3b; CD59 impide la polimerización de C9.
+P: **8. El inicio "espontáneo" de la vía alternativa se debe a:** a) La unión de C1q a la PCR. b) La hidrólisis lenta y espontánea del tioéster de C3. c) La activación de MASP-1. d) La liberación de C5a. e) La unión de IgM.
+B: **Respuesta: b.** Es el "tick-over" de C3, que forma C3(H2O).
+P: **9. ¿Qué componente forma el poro del complejo de ataque a la membrana?** a) C5b. b) C6. c) C7. d) C8. e) C9 polimerizado.
+B: **Respuesta: e.** Entre 10 y 16 C9; la perforina es homóloga a C9.
+P: **10. La proteína que impide la formación del CAM sobre las células propias es:** a) DAF. b) Factor H. c) CD59. d) C1-INH. e) Factor I.
+B: **Respuesta: c.** DAF y factor H actúan sobre las convertasas; C1-INH sobre C1r/C1s; el factor I degrada C3b.
+P: **11. El receptor CR2 (CD21):** a) Es una integrina que une iC3b. b) Es correceptor del linfocito B y receptor del virus de Epstein-Barr. c) Transporta inmunocomplejos en los eritrocitos. d) Une C1q. e) Es receptor de C5a.
+B: **Respuesta: b.** El transporte por eritrocitos lo hace CR1; las integrinas que unen iC3b son CR3 y CR4.
+P: **12. La anafilatoxina más potente es:** a) C3a. b) C4a. c) C5a. d) C2b. e) Ba.
+B: **Respuesta: c.** C3a es intermedia y C4a débil.
+P: **13. Una deficiencia de C1, C2 o C4 se asocia sobre todo a:** a) Infecciones solo por Neisseria. b) Enfermedad por inmunocomplejos (como el lupus). c) Angioedema hereditario. d) Hemoglobinuria paroxística nocturna. e) Ausencia de linfocitos T.
+B: **Respuesta: b.** Los déficits de C5–C9 dan infecciones por Neisseria; el angioedema es por falta de C1-INH.
+P: **14. Los genes de C4, C2 y factor B se encuentran en:** a) El cromosoma X. b) La región de clase III del MHC. c) La región de clase I del MHC. d) El locus de las inmunoglobulinas. e) El cromosoma Y.
+B: **Respuesta: b.** Por eso las convertasas C4b2a y C3bBb se parecen.
+P: **15. El eculizumab, usado en la hemoglobinuria paroxística nocturna, es un anticuerpo:** a) Anti-C3. b) Anti-C5. c) Anti-C1q. d) Anti-factor B. e) Anti-C5aR.
+B: **Respuesta: b.** Impide el corte de C5 y la formación del CAM.
+H2: 4.2 Tema 13 · Citocinas
+P: **1. ¿Qué propiedad describe que IL-2, IL-4 e IL-5 induzcan todas la proliferación del linfocito B?** a) Pleiotropismo. b) Redundancia. c) Sinergia. d) Antagonismo. e) Cascada.
+B: **Respuesta: b.** Varias citocinas distintas con el mismo efecto es redundancia. El pleiotropismo es al revés: una citocina con efectos distintos en células distintas.
+P: **2. Los receptores de citocinas de clase I se caracterizan por:** a) Tener actividad tirosina quinasa propia. b) Tener el motivo WSXWS y usar JAK–STAT. c) Tener dominio TIR. d) Ser GPCR de siete hélices. e) Tener dominio de muerte.
+B: **Respuesta: b.** No tienen actividad quinasa propia (dependen de JAK); el TIR es de la familia IL-1R, los GPCR son de quimiocinas y el dominio de muerte es del TNFR1.
+P: **3. ¿Qué cadena comparten los receptores de IL-2, IL-4, IL-7, IL-9, IL-15 e IL-21?** a) La cadena del receptor de la IL-6. b) CD25. c) La cadena γc. d) El receptor de la IL-1. e) CXCR1.
+B: **Respuesta: c.** La γc (CD132); su defecto causa la X-SCID. La βc es de IL-3, IL-5 y GM-CSF; la gp130, de la familia IL-6.
+P: **4. El receptor de IL-2 de alta afinidad está formado por:** a) Solo la cadena α. b) Las cadenas β y γc. c) Las cadenas α, β y γc. d) Las cadenas α y γc. e) IL-2Rα y gp130.
+B: **Respuesta: c.** La α sola es de baja afinidad y no señaliza; βγc es de afinidad intermedia (NK, T en reposo).
+P: **5. ¿Qué factor de transcripción induce la IL-12 para que el linfocito T CD4 se convierta en Th1?** a) GATA-3. b) T-bet. c) FoxP3. d) RORγt. e) Ninguno, porque usa MyD88.
+B: **Respuesta: b.** GATA-3 es del Th2, FoxP3 de los Treg y RORγt de los Th17.
+P: **6. ¿En qué consiste el estado antiviral que induce el interferón tipo I?** a) En que la célula infectada fabrica anticuerpos. b) En la lisis de la célula por el complemento. c) En que las células vecinas encienden genes cuyas proteínas bloquean la multiplicación del virus. d) En la activación de la caspasa-1. e) En la producción de IL-17.
+B: **Respuesta: c.** Esas proteínas impiden fabricar proteínas víricas, rompen el ARN del virus e impiden montar virus nuevos.
+P: **7. Sobre la IL-10, es correcto que:** a) Activa la producción de IL-12 en las DC. b) Activa a los linfocitos Th1. c) Reduce el MHC-II y la coestimulación de las presentadoras. d) Usa un receptor de clase I con WSXWS. e) La producen sobre todo los Th1.
+B: **Respuesta: c.** La IL-10 es un freno: baja la IL-12 y la activación de las presentadoras, y la producen sobre todo los Treg y los macrófagos.
+P: **8. ¿Qué diferencia a TNFR1 de TNFR2?** a) Solo TNFR2 tiene dominio de muerte. b) Solo TNFR1 tiene dominio de muerte y expresión amplia. c) TNFR1 usa JAK–STAT. d) TNFR2 se expresa en todas las células. e) Solo TNFR2 une TNF soluble.
+B: **Respuesta: b.** Por eso solo TNFR1 puede formar el complejo II (FADD, procaspasa-8) y llevar a la apoptosis.
+P: **9. ¿Qué miembro de la familia IL-1 es un precursor inducido que necesita la caspasa-1 para ser activo?** a) IL-1α. b) IL-1β. c) IL-33. d) IL-1Ra. e) IL-17A.
+B: **Respuesta: b.** La IL-1α ya es activa como precursor; la IL-18 también necesita caspasa-1, pero es un precursor constitutivo.
+P: **10. La segunda señal del inflamasoma NLRP3 es, típicamente:** a) La unión de LPS a TLR4. b) La salida de K⁺ de la célula. c) La activación de NF-κB. d) La síntesis de pro-IL-1β. e) La unión de IL-1 a su receptor.
+B: **Respuesta: b.** TLR4, NF-κB y la síntesis de pro-IL-1β forman la señal 1 (primado).
+P: **11. ¿Sobre qué células actúa principalmente la IL-17?** a) Sobre los linfocitos B. b) Sobre los eritrocitos. c) Sobre las células del tejido (piel, mucosas, fibroblastos), que atraen neutrófilos. d) Sobre las células plasmáticas. e) Solo sobre los Th17.
+B: **Respuesta: c.** Las células del tejido fabrican quimiocinas que atraen neutrófilos y péptidos antimicrobianos.
+P: **12. En las quimiocinas CXC:** a) Las dos primeras cisteínas están juntas. b) Las dos primeras cisteínas están separadas por un aminoácido. c) Hay tres aminoácidos entre las cisteínas. d) Falta una cisteína. e) Están ancladas a la membrana por un tallo mucina.
+B: **Respuesta: b.** Juntas es CC; tres aminoácidos y tallo mucina es CX3C (fractalcina); una cisteína menos es XC.
+P: **13. ¿Qué par ligando–receptor recluta neutrófilos al foco inflamatorio?** a) CCL19–CCR7. b) CXCL13–CXCR5. c) CXCL8–CXCR1/2. d) CXCL12–CXCR4. e) XCL1–XCR1.
+B: **Respuesta: c.** CCL19–CCR7 y CXCL13–CXCR5 son homeostáticas (ganglio); CXCL12–CXCR4, nichos de la médula; XCL1–XCR1, DC cDC1.
+P: **14. En la extravasación del neutrófilo, la adhesión firme se debe a:** a) E-selectina y sialil-Lewis X. b) LFA-1 e ICAM-1. c) El paso entre las células endoteliales. d) CXCL8 y CXCR1. e) TNF y TNFR1.
+B: **Respuesta: b.** Las selectinas hacen el rodamiento, la CXCL8 activa las integrinas y después viene la diapédesis.
+P: **15. La trans-señalización de la IL-6:** a) Usa el receptor de membrana del hígado. b) Usa el receptor soluble y puede activar a cualquier célula. c) Es antiinflamatoria. d) Solo actúa en el hígado. e) Solo actúa sobre los neutrófilos.
+B: **Respuesta: b.** La clásica usa el receptor de membrana y es antiinflamatoria; la trans-señalización amplía el alcance y es proinflamatoria.
+H2: 4.3 Temas 14 y 15 · Adhesión y linfocitos T efectores
+P: **1. Un leucocito rueda sobre el endotelio pero no consigue adherirse firmemente. ¿Qué es lo más probable que esté fallando?** a) Las selectinas. b) La activación de sus integrinas por la quimiocina. c) La diapédesis. d) El reconocimiento del antígeno. e) La S1P.
+B: **Respuesta: b.** Si rueda, las selectinas funcionan; lo que falla es la señal de la quimiocina o la integrina que debía pasar a alta afinidad (como en la LAD I).
+P: **2. Si un linfocito T virgen careciese de CCR7:** a) Entraría mejor en los ganglios. b) No podría entrar en los ganglios ni colocarse en la zona T. c) No podría salir de la sangre hacia la piel. d) No podría fabricar IL-2. e) No tendría TCR.
+B: **Respuesta: b.** CCR7 responde a CCL19/CCL21, que activan su integrina en las HEV y lo dirigen a la zona T.
+P: **3. ¿Cómo aumentan las quimiocinas la adhesión de las integrinas?** a) Uniéndose directamente a la integrina. b) Mediante una señal de dentro afuera del receptor acoplado a proteína G que hace que la integrina cambie a alta afinidad y se agrupe. c) Degradando ICAM-1. d) Aumentando las selectinas. e) Activando la S1P.
+B: **Respuesta: b.** La quimiocina activa; la integrina ejecuta el anclaje.
+P: **4. Un linfocito que ha reconocido su antígeno permanece en el ganglio porque:** a) Pierde CCR7. b) Aumenta CD69, que hace desaparecer S1PR1. c) Aumenta la L-selectina. d) Fabrica S1P. e) Pierde el TCR.
+B: **Respuesta: b.** Sin S1PR1 no detecta la S1P de la linfa y no sale.
+P: **5. Un linfocito T reconoce su antígeno en una célula sin B7. ¿Qué es lo más probable?** a) Expansión clonal. b) Diferenciación a Th1. c) Anergia. d) Se convierte en CTL. e) Se convierte en memoria.
+B: **Respuesta: c.** Señal 1 sin señal 2: anergia, un mecanismo de tolerancia periférica.
+P: **6. ¿Por qué un linfocito con mucho CD25 responde a concentraciones más bajas de IL-2?** a) Porque fabrica más IL-2. b) Porque CD25 completa el receptor de alta afinidad αβγc. c) Porque CD25 transmite la señal por sí solo. d) Porque degrada la IL-2. e) Porque bloquea CTLA-4.
+B: **Respuesta: b.** CD25 sola no señaliza, pero con β y γc forma el receptor unas cien veces más afín.
+P: **7. ¿Qué factores de transcripción se unen juntos al promotor del gen de la IL-2?** a) T-bet, GATA-3 y RORγt. b) NFAT, AP-1 y NF-κB. c) T-bet y GATA-3. d) FoxP3 y Bcl-6. e) Notch y GATA-3.
+B: **Respuesta: b.** Los activa la señal del TCR, y CD28 refuerza su convergencia y estabiliza el ARNm de la IL-2.
+P: **8. ¿Qué ocurriría si se bloquease CTLA-4?** a) Habría menos activación T. b) Habría más coestimulación y más activación T. c) No habría IL-2. d) No habría Treg. e) No habría sinapsis.
+B: **Respuesta: b.** CTLA-4 compite con CD28 por B7; sin ese freno, aumenta la activación (por eso su bloqueo se usa contra tumores).
+P: **9. ¿Qué secuencia describe una respuesta Th1?** a) IL-4, GATA-3, IgE. b) IL-12, T-bet, IFN-γ, activación clásica del macrófago. c) IL-6, RORγt, IL-17. d) TGF-β, FoxP3, IL-10. e) IL-21, Bcl-6, CXCR5.
+B: **Respuesta: b.** Es el ejemplo que pone la profesora en su correo (las STAT no hace falta saberlas).
+P: **10. El TGF-β favorece la diferenciación a Th17 cuando:** a) Está solo. b) Se combina con IL-2. c) Se combina con citocinas inflamatorias como la IL-6. d) Se combina con IL-4. e) Nunca.
+B: **Respuesta: c.** Con IL-2 favorece los Treg; con IL-6, los Th17.
+P: **11. ¿Qué cambio permite al Tfh llegar al folículo?** a) Aumenta CCR7. b) Aumenta CXCR5 y reduce CCR7. c) Pierde LFA-1. d) Aumenta la L-selectina. e) Expresa FoxP3.
+B: **Respuesta: b.** Bcl-6 aumenta CXCR5, que sigue a CXCL13 hacia el folículo.
+P: **12. ¿Qué diferencia la muerte por Fas–FasL de la causada por perforina y granzimas?** a) Fas–FasL no causa apoptosis. b) En Fas–FasL la señal empieza en un receptor de superficie de la diana, sin introducir enzimas. c) Fas–FasL necesita perforina. d) La perforina activa la caspasa-8. e) No hay diferencia.
+B: **Respuesta: b.** Fas recluta FADD y caspasa-8 (vía extrínseca); la granzima entra gracias a la perforina y activa la caspasa-3 directamente o por la mitocondria.
+P: **13. ¿Qué papel tiene la perforina?** a) Fragmenta el ADN. b) Forma poros que permiten la entrada de las granzimas en la diana. c) Activa a FADD. d) Libera citocromo c. e) Presenta el antígeno.
+B: **Respuesta: b.** Las granzimas son las que activan la apoptosis.
+P: **14. ¿Qué caracteriza a un CD8 agotado?** a) Ha eliminado el antígeno. b) Expresa receptores inhibidores como PD-1 y pierde progresivamente proliferación, citocinas y citotoxicidad. c) Expresa CCR7 y CD62L. d) Ha perdido el TCR. e) Fabrica más IFN-γ.
+B: **Respuesta: b.** Ocurre cuando el antígeno persiste.
+P: **15. ¿Por qué el CD4 puede ser necesario para activar al CD8?** a) Porque le presenta el antígeno. b) Porque su CD40L licencia a la célula dendrítica, que aumenta B7 y coestimula mejor al CD8. c) Porque mata a la diana. d) Porque fabrica perforina. e) Porque expresa MHC-I.
+B: **Respuesta: b.** También puede aportar IL-2.
+P: **16. ¿Qué citocina es especialmente importante para la supervivencia de los linfocitos T vírgenes y de memoria?** a) IL-4. b) IL-7. c) IL-17. d) IL-10. e) IL-5.
+B: **Respuesta: b.** La profesora la cita expresamente; la IL-15 ayuda a los CD8 de memoria.
+
+PB:
+H1: SOLUCIONES DE LOS EJERCICIOS DE EMPAREJAMIENTO
+P: **3.1 Vías del complemento y lo que las inicia:** 1-b · 2-c · 3-a.
+P: **3.2 Convertasas:** 1-b · 2-d · 3-c · 4-a.
+P: **3.3 Componentes y su función:** 1-c · 2-e · 3-a · 4-g · 5-b · 6-f · 7-d.
+P: **3.4 Reguladores y su acción:** 1-b · 2-d · 3-a · 4-c.
+P: **3.5 Receptores del complemento:** 1-c · 2-a · 3-b.
+P: **3.6 Deficiencias y consecuencias:** 1-c · 2-d · 3-a · 4-b.
+P: **3.7 Citocina y su función principal:** 1-c · 2-e · 3-f · 4-a · 5-h · 6-d · 7-b · 8-g.
+P: **3.8 Citocina y célula que la fabrica:** 1-c · 2-e · 3-b · 4-a · 5-d.
+P: **3.9 Receptor y vía de señalización:** 1-b · 2-c · 3-d · 4-a.
+P: **3.10 Propiedades de las citocinas:** 1-c · 2-d · 3-b · 4-a · 5-e.
+P: **3.11 Modo de acción:** 1-c · 2-d · 3-a · 4-b.
+P: **3.12 Moléculas de adhesión y sus ligandos:** 1-d · 2-c · 3-a · 4-f · 5-b · 6-g · 7-e.
+P: **3.13 Poblaciones CD4 y su factor de transcripción:** 1-c · 2-a · 3-e · 4-d · 5-b.
+P: **3.14 Poblaciones CD4 y las citocinas que las inducen:** 1-c · 2-a · 3-d · 4-e · 5-b.
+P: **3.15 Poblaciones CD4 y su función:** 1-c · 2-d · 3-e · 4-a · 5-b.
+P: **3.16 Pasos de la extravasación y moléculas:** 1-b · 2-d · 3-a · 4-c.
+P: **3.17 Moléculas de la activación T y su papel:** 1-d · 2-b · 3-e · 4-f · 5-a · 6-c.
+P: **3.18 Linfocitos T no convencionales y de memoria:** 1-d · 2-a · 3-b · 4-e · 5-c.
