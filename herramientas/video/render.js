@@ -49,7 +49,7 @@ async function vocesEscena(voz) { // edge: una escena de un tirón, con tiempos 
 }
 
 async function voces() {
-  const voz = guion.voz || { motor: "kokoro", voz: "em_alex" };
+  const voz = guion.voz || { motor: "edge", voz: "es-ES-AlvaroNeural", velocidad: "+5%" };
   const trabajos = [];
   guion.escenas.forEach((e, i) => e.beats.forEach((b, j) => {
     const texto = limpio(b.lee || b.texto);

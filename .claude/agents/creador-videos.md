@@ -91,6 +91,13 @@ Javier quiere **ver los mecanismos moleculares**, no esquemas de cajas. Cada ví
 
 ## Voces
 
+**Voz elegida por Javier (2-dic-2026): Álvaro** → `"voz": { "motor": "edge", "voz": "es-ES-AlvaroNeural", "velocidad": "+5%" }`. Es una voz neuronal de Microsoft en castellano, generada **escena a escena de un tirón** (sin cortes). Los tiempos de cada frase salen de las marcas de palabra (`tts_edge.py`). Necesita el host `speech.platform.bing.com` (ya permitido en el entorno «CASA») y `pip install edge-tts`. Kokoro solo de reserva.
+
+**Rótulos (pedido de Javier):** en las escenas de mecanismo, TODA molécula, célula y parte de receptor lleva su nombre visible. Las citocinas, cadenas, virus y ADN llevan un rótulo con rayita que las sigue; pon `"nombre"` en cada actor (p. ej. `"nombre": "IL-12"`). La primera cadena de cada escena rotula sus partes; se quita con `"partes": false`. Las moléculas con texto dentro (ovalo, jak, stat, fosfato) ya están nombradas. Nunca dejes partículas sin nombre.
+
+**Velocidad:** el render va en paralelo con todos los núcleos (`--hilos`) y sale ya comprimido (`--crf`, 25 por defecto). Un vídeo de 15 min tarda unos 8-10 min.
+
+
 - **kokoro** (por defecto): `em_alex` (hombre), `ef_dora` (mujer), `em_santa`. Gratis y local, suena natural pero menos expresiva que NotebookLM.
 - **gemini**: la familia de voces de NotebookLM. Necesita la clave de Google AI Studio guardada en el entorno para el host `generativelanguage.googleapis.com`, con la cabecera `x-goog-api-key`. Javier aún no la ha puesto: si la pide, usa `request_credential`. Parámetros: `{ "motor": "gemini", "voz": "Charon", "estilo": "…" }`. El modelo TTS se elige solo de la lista de la API.
 
