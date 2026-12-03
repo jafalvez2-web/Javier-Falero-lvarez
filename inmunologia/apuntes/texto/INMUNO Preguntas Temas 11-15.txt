@@ -30,256 +30,146 @@ complemento que más se repite.
 En los apuntes: 6.1, 6.2 y 6.3.
 
 
-Respuesta sacada directamente de tus apuntes (mismas frases y mismo orden).
+Respuesta sacada de tus apuntes, en versión corta para el examen.
 
 
-Cada vía tiene su convertasa de C3: C4b2a en las vías clásica y de las lectinas, C3bBb en la
+Cuando un C3b más se une a la convertasa de C3, esta se transforma en convertasa de
 
-alternativa y C3(H2O)Bb en la sangre. Y en todas ocurre lo mismo para pasar a la fase
+C5: C4b2a3b en las vías clásica y de las lectinas, y C3b2Bb en la alternativa. C5 se une a
 
-siguiente: cuando un C3b más se une a la convertasa de C3, esta se transforma en
+esa pieza C3b añadida, y la parte que corta (C2a o Bb) lo parte en dos: C5a, que se libera y
 
-convertasa de C5, que es C4b2a3b en las vías clásica y de las lectinas, y C3b2Bb en la
+es un potente mediador de la inflamación, y C5b, que desencadena los eventos tardíos,
 
-alternativa.
+es decir, el montaje del complejo de ataque a la membrana.
 
 
 
 
  1
-La razón es que C5 se une precisamente a esa pieza C3b añadida; así queda colocado
+La fase terminal ya no es proteolítica: las proteínas se van uniendo unas a otras y, al
 
-junto a la parte que corta (C2a o Bb), que lo parte en dos. El fragmento pequeño, C5a, se
+unirse, cambian de forma, lo que permite el paso siguiente. El C5b se une a C6 y después a
 
-libera y es un potente mediador de la inflamación. El grande, C5b, es el que desencadena
+C7, y C7 sufre un cambio conformacional que deja a la vista dominios hidrófobos; estos
 
-los eventos tardíos, es decir, el montaje del complejo de ataque a la membrana.
+se introducen en la bicapa lipídica del microbio, y el complejo C5b67 queda anclado en
 
-La fase terminal es distinta de todo lo anterior, porque ya no es proteolítica: aquí no se
+ella.
 
-corta nada. Lo que ocurre es que las proteínas se van uniendo unas a otras y, al unirse,
+Ese complejo actúa como receptor para C8: C8β se une a él y, como consecuencia, C8αγ se
 
-cambian de forma, y cada cambio de forma permite el paso siguiente.
+introduce en la membrana. El complejo C5b-8 forma un poro pequeño que causa un daño
 
-El punto de partida es el C5b recién formado, que se une a C6 y después a C7. Al unirse, C7
+moderado. El paso decisivo lo da C9: entre 10 y 16 moléculas de C9 se polimerizan
 
-sufre un cambio conformacional (cambia de forma) y deja a la vista unos dominios
+alrededor y forman un poro de unos 100 Å (10 nm), que es el complejo de ataque a la
 
-hidrófobos (zonas "aceitosas" que huyen del agua). Como el interior de la membrana
+membrana.
 
-también es aceitoso, esos dominios se introducen en la bicapa lipídica del microbio, y el
+Por ese poro entran agua e iones sin control, la célula pierde su equilibrio osmótico, se
 
-complejo C5b67 queda anclado en ella.
+hincha y se rompe: es la lisis osmótica. Al microscopio electrónico estos poros se ven
 
-Ese complejo anclado actúa como receptor para C8. C8 tiene dos partes: C8β se une al
-
-complejo y, como consecuencia, la otra parte, C8αγ, cambia de forma y se introduce en la
-
-membrana. El complejo C5b-8 ya atraviesa la membrana y forma un poro pequeño, que
-
-causa un daño moderado, pero todavía no suficiente para matar al microbio.
-
-El paso decisivo lo da C9. El complejo C5b-8 hace que se unan a él moléculas de C9 que,
-
-una tras otra, se polimerizan (se encadenan) alrededor, hasta que entre 10 y 16
-
-moléculas de C9 forman un tubo que atraviesa la membrana: un poro de unos 100 Å (10
-
-nm) de diámetro. Este es el complejo de ataque a la membrana.
-
-La consecuencia es que, por ese poro, entran agua e iones sin control. La célula pierde su
-
-equilibrio osmótico, se hincha y termina rompiéndose: es la lisis osmótica. Al
-
-microscopio electrónico, estos poros se ven como anillos cuando se miran de frente y
-
-como tubos cuando se miran de lado.
+como anillos de frente y como tubos de lado.
 
 Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
 
 
 
 
-2
-1.2 Describa la vía alternativa del complemento acompañándola con un
+1.2 Describa la vía alternativa del complemento acompañándola con un
 
 esquema
 
 📝 Ha caído en: F21 (corta), PT1, PT2 (3 veces).
-En los apuntes: 5.1 a 5.4.
+2
+En los apuntes: 5.1 a 5.4.
 
 
-Respuesta sacada directamente de tus apuntes (mismas frases y mismo orden).
+Respuesta sacada de tus apuntes, en versión corta para el examen.
 
 
-La vía alternativa no necesita ni anticuerpos ni lectinas para empezar: lo único que necesita
+La vía alternativa no necesita anticuerpos ni lectinas: solo necesita C3b pegado a la
 
-es que haya C3b pegado a la membrana de un microbio. Ese C3b puede llegar de dos
+membrana de un microbio. Ese C3b puede venir de las otras dos vías, y entonces la
 
-maneras. La primera es que lo hayan fabricado las otras dos vías; en ese caso, la vía
+alternativa actúa como amplificador, o formarse de manera espontánea en el plasma,
 
-alternativa actúa como amplificador de ellas. La segunda es que el C3b se forme de
+porque el C3 hidroliza su tioéster por sí solo ("tick-over"). El C3(H2O) forma con el factor
 
-manera espontánea en el plasma, y esto es lo que hace que la vía alternativa esté siempre
+B una pequeña convertasa, C3(H2O)Bb, que genera un goteo continuo de C3b. Si ese C3b
 
-activa a un nivel bajo.
+está en el plasma, reacciona con el agua y queda inactivo; si está junto a un microbio, se
 
-Esta producción espontánea ocurre porque el C3 hidroliza su enlace tioéster por sí solo
+pega de forma covalente y arranca la vía.
 
-(reacciona con el agua sin que nadie lo corte), a un ritmo lento pero constante; es lo que se
+El C3b pegado une el factor B, que cambia de forma y es cortado por el factor D en Ba,
 
-llama "tick-over". El C3 hidrolizado, C3(H2O), se comporta como si fuera C3b: puede unirse
+que se libera, y Bb, que se queda unido. El complejo C3bBb es la convertasa de C3 de la
 
-al factor B y formar una pequeña convertasa en la sangre, C3(H2O)Bb, que corta algunas
+vía alternativa: corta muchas moléculas de C3, y cada C3b nuevo puede formar otra
 
-moléculas de C3 y genera así un goteo continuo de C3b.
+convertasa, creando un bucle de amplificación que cubre de C3b al microbio. Como
+
+C3bBb es muy inestable, la properdina (factor P), que fabrican los neutrófilos, la
+
+estabiliza. Cuando otro C3b se une a ella se forma C3b2Bb, la convertasa de C5, que da
+
+paso a la fase final.
+
+No ataca a nuestras células porque estas tienen proteínas reguladoras que inactivan el
+
+C3b y deshacen la convertasa; los microbios no las tienen, y por eso solo sobre ellos la
+
+cascada avanza.
+
+Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
 
 
 
 
 3
-Cada uno de esos C3b nuevos tiene el tioéster expuesto durante un instante, y lo que pase
-
-a continuación depende de dónde esté. Si está en el plasma, reacciona con el agua y
-
-queda inactivo, y no ocurre nada más. Pero si se ha formado junto a un microbio, se pega
-
-a su superficie de forma covalente, y entonces sí arranca la vía.
-
-Una vez que el C3b está pegado a la superficie del microbio, expone un sitio al que se
-
-une una proteína del plasma, el factor B. Cuando el factor B está unido al C3b cambia de
-
-forma, y eso permite que otra proteasa del plasma, el factor D, lo corte. El factor B se
-
-parte en dos trozos: Ba, pequeño, que se libera, y Bb, que se queda unido al C3b.
-
-El complejo resultante, C3bBb, es la convertasa de C3 de la vía alternativa: C3b lo ancla
-
-a la superficie y Bb es la parte que corta. Igual que la convertasa de la vía clásica, corta
-
-muchas moléculas de C3 en C3a y C3b. Pero aquí ocurre algo importante: cada uno de esos
-
-C3b nuevos que se pega al microbio puede unir otro factor B y formar otra convertasa,
-
-que a su vez produce más C3b. Se crea así un bucle de amplificación, y en muy poco
-
-tiempo el microbio queda cubierto de C3b.
-
-El punto débil de este sistema es que C3bBb es muy inestable y se deshace enseguida.
-
-Para que el bucle funcione hace falta la properdina (factor P), que fabrican los
-
-neutrófilos: se une a la convertasa sobre la superficie microbiana y la estabiliza, de modo
-
-que dura lo suficiente para trabajar.
-
-Finalmente, cuando otro C3b se une a la propia convertasa, se forma C3b2Bb, que ya no
-
-corta C3 sino C5: es la convertasa de C5 de la vía alternativa, y con ella se pasa a la fase
-
-final.
-
-Todo esto plantea una pregunta: si el C3b se forma solo y puede pegarse a cualquier
-
-superficie, ¿por qué no ataca a nuestras propias células? La respuesta es que nuestras
-
-células tienen proteínas reguladoras que inactivan el C3b y deshacen la convertasa en
-
-cuanto se forman (apartado 7). Los microbios no tienen esas proteínas, y por eso solo
-
-sobre ellos la cascada puede avanzar.
-
-
-
-
-4
-Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
-
-
-
-
-1.3 Vía clásica del complemento
+1.3 Vía clásica del complemento
 
 📝 Ha caído en: PT1 (1 vez); y dentro de "vías de activación del complemento" en PT2.
 En los apuntes: 3.1 a 3.6.
 
 
-Respuesta sacada directamente de tus apuntes (mismas frases y mismo orden).
+Respuesta sacada de tus apuntes, en versión corta para el examen.
 
 
-La vía clásica empieza siempre con la unión de C1q a una superficie. Lo más habitual es
+La vía clásica empieza con la unión de C1q a complejos antígeno–anticuerpo, por lo que
 
-que C1q se una a complejos antígeno–anticuerpo, y por eso esta es la vía ligada a la
+está ligada a la inmunidad humoral; también puede unirse a algunas bacterias o a la
 
-inmunidad humoral (la de los anticuerpos). Pero C1q también puede unirse directamente
+proteína C reactiva. C1q solo se activa si varias cabezas se unen a la vez a la región Fc,
 
-a componentes de la superficie de algunas bacterias, o a la proteína C reactiva (PCR)
+así que los anticuerpos libres no lo activan: solo cuando están unidos al antígeno. Basta
 
-cuando esta se ha pegado a la fosfocolina de los polisacáridos bacterianos; en esos casos
+una sola IgM (pentámero en forma de "grapa"), pero hacen falta al menos dos IgG juntas;
 
-la vía clásica funciona sin anticuerpos.
-
-
-5
-Como acabamos de ver, C1q solo se activa si varias de sus cabezas se unen a la vez a la
-
-región Fc (la "cola") de anticuerpos. Esto tiene dos consecuencias importantes. La primera
-
-es que los anticuerpos libres en la sangre no activan el complemento, porque están
-
-separados unos de otros; solo lo activan cuando se han unido al antígeno y quedan juntos
-
-sobre la superficie del microbio. La segunda es que no todos los anticuerpos son igual de
-
-eficaces. La IgM es un pentámero (cinco anticuerpos unidos): en la sangre tiene forma
-
-"plana", pero cuando se pega al antígeno se dobla en forma de "grapa" y deja a la vista
-
-varias regiones Fc juntas, así que basta una sola IgM para activar C1q. La IgG, en cambio,
-
-es un monómero, y hacen falta al menos dos IgG pegadas muy cerca para que C1q pueda
-
-agarrar dos a la vez. Por eso la IgM activa el complemento mucho mejor que la IgG.
-
-Todo empieza cuando C1q se une a los anticuerpos pegados al microbio. Ese cambio de
-
-forma activa a C1r, y C1r, que ahora es una proteasa activa, corta y activa a C1s. C1s es la
-
-enzima que va a poner en marcha el resto de la cascada.
-
-Lo primero que hace C1s es cortar C4. Al cortarlo se forman dos trozos: C4a, pequeño, que
-
-se libera, y C4b, grande, que se queda pegado a la superficie del microbio gracias a un
-
-enlace muy reactivo (apartado 3.5). Ese C4b pegado sirve de punto de anclaje para el
-
-siguiente componente: C2 se une a C4b, y como queda justo al lado de C1s, C1s lo corta
-
-también, en C2b, que se libera, y C2a, que se queda unido a C4b.
-
-El complejo que resulta, C4b2a, es la convertasa de C3: C4b lo mantiene anclado al
-
-microbio y C2a es la parte que corta. Su trabajo es cortar C3 en C3a y C3b, y lo hace
-
-muchísimas veces: una sola convertasa puede cortar hasta 1.000 moléculas de C3. Por
-
-eso, al final de este paso, el microbio queda forrado de C3b, es decir, opsonizado, y la
-
-señal inicial se ha amplificado enormemente.
-
-Algunos de esos C3b recién formados no se pegan a cualquier sitio del microbio, sino a la
-
-propia convertasa. Cuando esto ocurre se forma C4b2a3b, y el cambio es importante:
-
-ahora la enzima ya no corta C3, sino C5. Se ha formado la convertasa de C5, que da paso a
-
-la fase final de la cascada (apartado 6).
+por eso la IgM activa mejor el complemento.
 
 
 
-6
-Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
+
+4
+La unión de C1q activa a C1r, que corta y activa a C1s. C1s corta C4 en C4a, que se
+
+libera, y C4b, que se queda pegado a la superficie. C2 se une a C4b y C1s lo corta en C2b
+
+y C2a, que se queda unido. El complejo C4b2a es la convertasa de C3: C4b la ancla y C2a
+
+corta C3 en C3a y C3b, hasta 1.000 moléculas por convertasa, de modo que el microbio
+
+queda opsonizado y la señal se amplifica.
+
+Cuando un C3b se une a la propia convertasa se forma C4b2a3b, que ya no corta C3 sino
+
+C5: es la convertasa de C5, que da paso a la fase final.
+
+Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
 
 
 
@@ -290,74 +180,46 @@ la fase final de la cascada (apartado 6).
 En los apuntes: 4.1 a 4.3 y 8.5.
 
 
-Respuesta sacada directamente de tus apuntes (mismas frases y mismo orden).
-
-
-La MBL es una glicoproteína (proteína con azúcares) que fabrica el hígado y suelta a la
-
-sangre. Su unidad básica es un polipéptido de 25 kDa con una región tipo colágeno (CLR)
-
-y una cabeza que contiene el dominio de reconocimiento de carbohidratos (CRD). Tres
-
-polipéptidos se enrollan por sus colas formando un trímero, que es la subunidad, y seis
-
-subunidades se juntan formando la MBL hexamérica, que tiene en total 18 CRD.
-
-Su estructura es la que le permite distinguir lo microbiano de lo propio. La afinidad (la
-
-fuerza de unión) de un solo CRD por un azúcar es muy débil, así que un CRD aislado no se
+Respuesta sacada de tus apuntes, en versión corta para el examen.
 
 
 
- 7
-quedaría pegado a nada. Pero como la MBL tiene muchos CRD colocados con una
 
-orientación fija, solo consigue una unión fuerte cuando varios de ellos encuentran azúcares
+ 5
+La MBL es una glicoproteína que fabrica el hígado. Tres polipéptidos, con una región
 
-a la vez, y eso solo pasa si los azúcares tienen el espaciamiento típico de las superficies
+tipo colágeno y un dominio de reconocimiento de carbohidratos (CRD), forman un
 
-bacterianas. Es un problema de avidez (la fuerza total que suman muchas uniones
+trímero, y seis trímeros forman la MBL hexamérica, con 18 CRD. Cada CRD une el azúcar
 
-débiles): nuestras células también tienen manosa, pero colocada a otras distancias, así que
+con afinidad muy débil, así que la MBL solo se pega con fuerza cuando varios CRD
 
-la MBL no consigue sumar suficientes uniones y no se pega.
+encuentran azúcares con el espaciamiento típico de las bacterias. Es un problema de
 
-En la sangre circulan cuatro PRR capaces de reconocer azúcares microbianos: la MBL y las
+avidez: nuestras células tienen manosa a otras distancias, y por eso la MBL no se pega a
 
-ficolinas 1, 2 y 3. Cada una va unida a dos proteasas de serina, MASP-1 y MASP-2, que
+ellas.
 
-permanecen inactivas mientras la lectina no encuentra nada. Cuando hay una infección, la
+En la sangre circulan la MBL y las ficolinas 1, 2 y 3, unidas a las proteasas MASP-1 y
 
-MBL o una ficolina se pega a la pared bacteriana, cambia de forma y, como consecuencia,
+MASP-2. Cuando la lectina se pega a la bacteria cambia de forma y se activa MASP-2, que
 
-se activa MASP-2.
+hace lo mismo que C1s: corta C4, el C4b se pega al microbio, C2 se une a él y MASP-2 lo
 
-A partir de aquí la vía de las lectinas hace exactamente lo mismo que la clásica, porque
+corta, formando C4b2a, la misma convertasa de C3 que en la vía clásica. Desde ahí todo
 
-MASP-2 cumple el papel de C1s: corta C4, y el C4b resultante se pega al microbio; C2 se
+sigue igual: opsonización, convertasa de C5 y CAM.
 
-une a ese C4b y MASP-2 lo corta también, de modo que se forma C4b2a, la misma
+Como no necesita anticuerpos, es una vía de la inmunidad innata, y aumenta durante la
 
-convertasa de C3 que en la vía clásica. Desde ese punto todo sigue igual: corte de C3,
-
-opsonización, formación de la convertasa de C5 y, al final, el CAM. En el pulmón, además,
-
-las proteínas surfactantes SP-A y SP-D se pegan a las bacterias y facilitan que se las
-
-coman.
-
-Como no necesita anticuerpos, es una vía de la inmunidad innata, y su intensidad
-
-aumenta durante la infección porque la MBL es una proteína de fase aguda: cuando hay
-
-infección, el hígado fabrica más (apartado 8.5).
+infección porque la MBL es una proteína de fase aguda.
 
 Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
 
 
 
 
-8
+6
 1.5 Funciones de los inhibidores del complemento (RCA): C1-INH, MCP,
 
 DAF, factor H, factor I, C4BP, CR1 y CD59
@@ -368,172 +230,146 @@ En los apuntes: apartado 7. Las diapositivas solo los nombran (rodeados en rojo 
 ampliación.
 
 
-Respuesta sacada directamente de tus apuntes (mismas frases y mismo orden).
+Respuesta sacada de tus apuntes, en versión corta para el examen.
 
 
-El C3 se activa continuamente y que el C3b puede pegarse a cualquier superficie. Sin
+Como el C3b se forma continuamente y puede pegarse a cualquier superficie, existen
 
-control, el complemento atacaría también a nuestras células. Para evitarlo existen
+proteínas reguladoras, en el plasma y en nuestras membranas, que frenan la cascada en
 
-proteínas reguladoras, unas en el plasma y otras en la membrana de nuestras células,
+distintos puntos. El C1-INH se hace pasar por el sustrato de C1r, C1s y las MASP, se queda
 
-que frenan la cascada en distintos puntos (ampliación: las diapositivas solo las nombran; la
+enganchado a ellas y las bloquea, de modo que las vías clásica y de las lectinas no
 
-explicación es del libro y de la respuesta del banco de preguntas).
+arrancan.
 
-El primer freno actúa al principio de las vías clásica y de las lectinas. El C1-INH (inhibidor
+C4bp, CR1, MCP (CD46), DAF (CD55) y el factor H se unen a C4b o C3b e impiden que se
 
-de C1) se hace pasar por el sustrato de C1r, C1s y las MASP: estas enzimas intentan
+unan C2a o Bb, o los separan, así que las convertasas no se forman o se deshacen.
 
+Después, el factor I degrada C3b y C4b (C3b pasa a iC3b y luego a C3dg y C3d), usando
 
+como cofactores a CR1, MCP, C4bp o el factor H.
 
+Por último, CD59 impide la polimerización de C9, de modo que el CAM no se forma sobre
 
-9
-cortarlo, pero al hacerlo el C1-INH se queda enganchado a ellas y las bloquea. Así, aunque
+nuestras células. La properdina hace lo contrario: es un regulador positivo que estabiliza
 
-C1q o la MBL se unan a algo, la cascada no llega a arrancar.
-
-El segundo grupo de frenos actúa sobre las convertasas, que son el corazón de la
-
-amplificación. C4bp, CR1, MCP (CD46), DAF (CD55) y el factor H se unen a C4b o a C3b, y
-
-al hacerlo impiden que C2a o Bb se unan a ellos, o los separan si ya estaban unidos. El
-
-resultado es que las convertasas no se forman o se deshacen rápidamente. C4bp actúa
-
-sobre C4b; el factor H, sobre C3b; y CR1 y DAF, sobre los dos.
-
-Una vez que C3b y C4b están unidos a estos reguladores, entra en juego el factor I, una
-
-proteasa que los degrada en trozos que ya no pueden formar convertasas (C3b pasa a
-
-iC3b y luego a C3dg y C3d). El factor I no puede actuar solo: necesita cofactores
-
-(ayudantes), que son precisamente CR1, MCP, C4bp o el factor H.
-
-Por último, si a pesar de todo se llega a la fase final, la proteína CD59 de la membrana de
-
-nuestras células impide la polimerización de C9, de modo que el CAM no llega a
-
-formarse sobre ellas. La properdina aparece en la misma lista de la diapositiva, pero hace
-
-lo contrario: es un regulador positivo, porque estabiliza la convertasa C3bBb.
+C3bBb.
 
 Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
 
 
 
 
-1.B Emparejamiento
+7
+1.B Emparejamiento
 
 Relaciona cada elemento de la columna A con uno de la columna B. Las soluciones están al final del documento.
 
 
+1.6 Vías del complemento y lo que las inicia
 
+ Columna A                                                Columna B
 
-10
-1.6 Vías del complemento y lo que las inicia
+ 1. Vía clásica                                           a) C3b que se pega espontáneamente a la
 
-Columna A                            Columna B
+                                                          superficie del microbio
 
-1. Vía clásica                       a) C3b que se pega espontáneamente a la
+ 2. Vía de las lectinas                                   b) Complejos antígeno–anticuerpo (C1q)
 
-                                     superficie del microbio
+ 3. Vía alternativa                                       c) MBL o ficolinas unidas a azúcares del
 
-2. Vía de las lectinas               b) Complejos antígeno–anticuerpo (C1q)
-
-3. Vía alternativa                   c) MBL o ficolinas unidas a azúcares del
-
-                                     microbio
+                                                          microbio
 
 
 
 
 1.7 Convertasas
 
-Columna A                            Columna B
+ Columna A                                                Columna B
 
-1. C4b2a                             a) Convertasa de C5 de la vía alternativa
+ 1. C4b2a                                                 a) Convertasa de C5 de la vía alternativa
 
-2. C3bBb                             b) Convertasa de C3 de las vías clásica y de las
+ 2. C3bBb                                                 b) Convertasa de C3 de las vías clásica y de las
 
-                                     lectinas
+                                                          lectinas
 
-3. C4b2a3b                           c) Convertasa de C5 de las vías clásica y de las
+ 3. C4b2a3b                                               c) Convertasa de C5 de las vías clásica y de las
 
-                                     lectinas
+                                                          lectinas
 
-4. C3b2Bb                            d) Convertasa de C3 de la vía alternativa
+
+
+8
+4. C3b2Bb                         d) Convertasa de C3 de la vía alternativa
 
 
 
 
 1.8 Componentes y su función
 
-Columna A                            Columna B
+Columna A                         Columna B
 
-1. C1q                               a) Corta el factor B unido a C3b
+1. C1q                            a) Corta el factor B unido a C3b
 
-2. MASP-2                            b) Opsonina principal
+2. MASP-2                         b) Opsonina principal
 
-3. Factor D                          c) Se une a los anticuerpos e inicia la vía clásica
+3. Factor D                       c) Se une a los anticuerpos e inicia la vía clásica
 
-4. Properdina                        d) Polimeriza y forma el poro del CAM
+4. Properdina                     d) Polimeriza y forma el poro del CAM
 
-5. C3b                               e) Corta C4 y C2 en la vía de las lectinas
+5. C3b                            e) Corta C4 y C2 en la vía de las lectinas
 
+6. C5a                            f) Anafilatoxina más potente y quimiotáctica
 
-11
-6. C5a                              f) Anafilatoxina más potente y quimiotáctica
-
-7. C9                               g) Estabiliza la convertasa C3bBb
+7. C9                             g) Estabiliza la convertasa C3bBb
 
 
 
 
 1.9 Reguladores y su acción
 
-Columna A                           Columna B
+Columna A                         Columna B
 
-1. C1-INH                           a) Degrada C3b y C4b con ayuda de cofactores
+1. C1-INH                         a) Degrada C3b y C4b con ayuda de cofactores
 
-2. DAF                              b) Bloquea C1r, C1s y MASP
+2. DAF                            b) Bloquea C1r, C1s y MASP
 
-3. Factor I                         c) Impide la polimerización de C9
+3. Factor I                       c) Impide la polimerización de C9
 
-4. CD59                             d) Acelera la disociación de las convertasas
+4. CD59                           d) Acelera la disociación de las convertasas
 
 
 
 
 1.10 Receptores del complemento
 
-Columna A                           Columna B
+Columna A                         Columna B
 
-1. CR1                              a) Correceptor del linfocito B (C3d) y receptor
+1. CR1                            a) Correceptor del linfocito B (C3d) y receptor
 
-                                    del virus de Epstein-Barr
 
-2. CR2                              b) Integrina de fagocitos que une iC3b
 
-3. CR3                              c) Une C3b; transporte de inmunocomplejos en
+9
+                                                            del virus de Epstein-Barr
 
-                                    los eritrocitos
+ 2. CR2                                                     b) Integrina de fagocitos que une iC3b
+
+ 3. CR3                                                     c) Une C3b; transporte de inmunocomplejos en
+
+                                                            los eritrocitos
 
 
 
 
 1.11 Deficiencias y consecuencias
 
-Columna A                           Columna B
+ Columna A                                                  Columna B
 
-1. C1, C2 o C4                      a) Infecciones solo por Neisseria
+ 1. C1, C2 o C4                                             a) Infecciones solo por Neisseria
 
-
-
-
-12
- 2. C3                                                      b) Angioedema hereditario
+ 2. C3                                                      b) Angioedema hereditario
 
  3. C5 a C9                                                 c) Enfermedad por inmunocomplejos (lupus)
 
@@ -563,7 +399,11 @@ C5b67.
 
      ● Respuesta: b. C3bBb es la alternativa; C4b2a3b y C3b2Bb son convertasas de C5.
 
-3. Para activar C1q hace falta: a) Una IgG libre en el plasma. b) Una sola IgG unida al
+
+
+
+10
+3. Para activar C1q hace falta: a) Una IgG libre en el plasma. b) Una sola IgG unida al
 
 antígeno. c) Al menos dos IgG unidas al antígeno, o una IgM unida al antígeno. d) Una IgA
 
@@ -571,7 +411,7 @@ dimérica. e) Una IgM libre en el plasma.
 
      ● Respuesta: c. Los anticuerpos libres no lo activan; varias cabezas de C1q tienen que
 
-         unirse a la vez.
+        unirse a la vez.
 
 4. El enlace tioéster de C3b y C4b sirve para: a) Unirse a su receptor CR1. b) Unirse
 
@@ -581,13 +421,9 @@ properdina.
 
      ● Respuesta: b. Forma enlaces éster o amida con la superficie; si reacciona con agua,
 
-         se inactiva.
+        se inactiva.
 
-
-
-
-13
-5. En la vía de las lectinas, la proteasa que corta C4 y C2 es: a) C1s. b) Factor D. c) MASP-
+5. En la vía de las lectinas, la proteasa que corta C4 y C2 es: a) C1s. b) Factor D. c) MASP-
 
 2. d) Factor I. e) Bb.
 
@@ -619,7 +455,9 @@ liberación de C5a. e) La unión de IgM.
 
      ● Respuesta: b. Es el "tick-over" de C3, que forma C3(H2O).
 
-9. ¿Qué componente forma el poro del complejo de ataque a la membrana? a) C5b. b)
+
+11
+9. ¿Qué componente forma el poro del complejo de ataque a la membrana? a) C5b. b)
 
 C6. c) C7. d) C8. e) C9 polimerizado.
 
@@ -633,11 +471,7 @@ b) Factor H. c) CD59. d) C1-INH. e) Factor I.
 
         factor I degrada C3b.
 
-
-
-
-14
-11. El receptor CR2 (CD21): a) Es una integrina que une iC3b. b) Es correceptor del linfocito
+11. El receptor CR2 (CD21): a) Es una integrina que une iC3b. b) Es correceptor del linfocito
 
 B y receptor del virus de Epstein-Barr. c) Transporta inmunocomplejos en los eritrocitos. d)
 
@@ -671,7 +505,11 @@ CAM). d) C1-INH. e) Factor H.
 
         C2 o C4 dan enfermedad por inmunocomplejos.
 
-15. El eculizumab, usado en la hemoglobinuria paroxística nocturna, es un
+
+
+
+12
+15. El eculizumab, usado en la hemoglobinuria paroxística nocturna, es un
 
 anticuerpo: a) Anti-C3. b) Anti-C5. c) Anti-C1q. d) Anti-factor B. e) Anti-C5aR.
 
@@ -680,7 +518,7 @@ anticuerpo: a) Anti-C3. b) Anti-C5. c) Anti-C1q. d) Anti-factor B. e) Anti-C5aR.
 
 
 
-15
+13
 2. TEMA 13 · CITOCINAS, QUIMIOCINAS Y SUS RECEPTORES
 
 (Prof. Gema)
@@ -732,7 +570,7 @@ responsable de la fiebre. La IL-18 también necesita la caspasa-1 y ayuda a la I
 
 
 
- 16
+ 14
 fabrique IFN-γ. Y la IL-1Ra es un antagonista: ocupa el receptor de la IL-1 sin activarlo y
 
 así la frena. Como el TNF, la IL-1 actúa de forma local a dosis baja, produce fiebre y fase
@@ -764,7 +602,7 @@ Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
 2.2 Papel de CD40L en la activación del linfocito B
 
 📝 Ha caído en: PT2 (1 vez).
-17
+15
 En los apuntes: 2.2 y 6.7. El contexto de la presentación del antígeno al Tfh se amplía en el tema de activación del
 
 linfocito B.
@@ -807,7 +645,7 @@ enzima que lo hace por él, la JAK.
 
 
 
- 18
+ 16
 La citocina no entra en la célula, así que la señal se va pasando de una proteína a otra. Al
 
 unirse, la citocina junta las cadenas del receptor, y con ellas sus JAK, que quedan tan cerca
@@ -847,7 +685,7 @@ una misma citocina tiene efectos distintos en células distintas (la IL-4 actúa
 B y sobre mastocitos). Por redundancia, varias citocinas producen el mismo efecto (IL-2,
 
 
-19
+17
 IL-4 e IL-5 hacen proliferar al B), y por eso a veces una cubre la falta de otra. En la sinergia,
 
 dos juntas hacen más que la suma (IL-4 e IL-5 en el cambio a IgE); en el antagonismo, una
@@ -905,7 +743,7 @@ Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
 
 
 
-20
+18
 2.6 Quimiocinas: estructura, clasificación, receptores y papel en la
 
 extravasación del neutrófilo
@@ -941,7 +779,7 @@ ruedan, se encuentran con la CXCL8 pegada al endotelio y la detectan con sus rec
 
 
 
-21
+19
 CXCR1/2. Esta señal activa sus integrinas, en especial LFA-1, que se agarra con fuerza a
 
 ICAM-1 del endotelio: el neutrófilo deja de rodar y queda firmemente pegado. Después se
@@ -981,7 +819,7 @@ es que el linfocito se multiplica y sobrevive. Los Treg tienen mucho CD25 de for
 
 
 
-22
+20
 permanente, así que captan la IL-2 del medio y, al quitársela a los demás, frenan a los T
 
 efectores.
@@ -1020,7 +858,7 @@ Relaciona cada elemento de la columna A con uno de la columna B. Las soluciones 
 
 
 
-23
+21
 4. IL-7                                d) Frena a macrófagos y dendríticas
 
 5. IL-5                                e) Proteínas de fase aguda en el hígado
@@ -1068,7 +906,7 @@ Columna A                              Columna B
 
 
 
-24
+22
 2.11 Propiedades de las citocinas
 
  Columna A                                                  Columna B
@@ -1121,7 +959,7 @@ Pleiotropismo. b) Redundancia. c) Sinergia. d) Antagonismo. e) Cascada.
 
 
 
-25
+23
 2. ¿Por qué el receptor de clase I necesita una JAK? a) Porque la JAK reconoce a la
 
 citocina. b) Porque el receptor no puede poner fosfatos por sí mismo. c) Porque la JAK lleva
@@ -1175,7 +1013,7 @@ activa macrófagos; el IFN-γ es antiviral. d) El IFN-γ lo fabrica cualquier c�
 tipo I lo fabrican solo los Th1.
 
 
-26
+24
      ● Respuesta: b. El tipo I lo fabrican las células infectadas y las dendríticas
 
         plasmacitoides; el IFN-γ, las NK y los Th1 (apuntes 5.3).
@@ -1228,7 +1066,7 @@ T vírgenes. e) Eritrocitos.
 
 
 
-27
+25
      ● Respuesta: c. Lo pregunta expresamente la profesora (apuntes 9.3).
 
 14. En la extravasación del neutrófilo, la adhesión firme se debe a: a) Las selectinas. b)
@@ -1250,7 +1088,7 @@ que acaba en NF-κB. c) Proteína G. d) La caspasa-8. e) Ninguna.
 
 
 
-28
+26
 3. TEMAS 14 Y 15 · ADHESIÓN Y LINFOCITOS T EFECTORES
 
 (Prof. Gema)
@@ -1304,7 +1142,7 @@ que el linfocito fabrique IFN-γ.
 
 
 
-29
+27
 El IFN-γ es la principal citocina efectora del Th1, y su acción principal es la activación
 
 clásica del macrófago: el macrófago aumenta su producción de especies reactivas de
@@ -1337,7 +1175,7 @@ Respuesta resumida de tus apuntes (mismas frases, solo lo que puntúa).
 
 
 
-30
+28
 Los linfocitos vírgenes entran en el ganglio desde la sangre, a través de unos vasos
 
 especiales, las vénulas de endotelio alto (HEV). Para salir de la sangre siguen una
@@ -1379,7 +1217,7 @@ Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
 
 
 
-31
+29
 3.3 ¿Cuál es la función de los linfocitos T citotóxicos CD8? Describa el
 
 mecanismo de acción de las moléculas efectoras liberadas por los CTL
@@ -1416,7 +1254,7 @@ La perforina forma poros en la membrana de la célula diana y facilita la entrad
 granzimas. Las granzimas activan la apoptosis: la granzima B activa directamente las
 
 
-32
+30
 caspasas, o daña la mitocondria, que libera citocromo c, que también activa la cascada de
 
 caspasas.
@@ -1453,7 +1291,7 @@ antígeno persiste, como en algunas infecciones víricas crónicas o en los tumo
 
 
 
-33
+31
 estimulación repetida lleva al agotamiento funcional: el linfocito expresa receptores
 
 inhibidores como PD-1, y pierde progresivamente su capacidad de proliferar, de fabricar
@@ -1493,7 +1331,7 @@ B7 (CD80/CD86) de la célula dendrítica, que solo lo expresa cuando ha detectad
 
 
 
-34
+32
 microbios. La señal 3 son las citocinas, que deciden en qué tipo de efector se convierte el
 
 linfocito.
@@ -1527,7 +1365,7 @@ Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
 
 funciones
 
-35
+33
 📝 Ha caído en: E19 (corta), PT1, PT2 (3 veces).
 En los apuntes: Tema 15, apartado 3.3.
 
@@ -1562,7 +1400,7 @@ Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
 
 📝 Ha caído en: PT1, PT2 (2 veces).
 
-36
+34
 En los apuntes: Tema 15, apartados 4.3 a 4.5.
 
 
@@ -1600,7 +1438,7 @@ Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
 
 
 
-37
+35
 3.8 ¿Por qué un linfocito T virgen y uno efector tienen patrones de
 
 migración diferentes?
@@ -1654,7 +1492,7 @@ Relaciona cada elemento de la columna A con uno de la columna B. Las soluciones 
 
 3.9 Moléculas de adhesión y sus ligandos
 
-38
+36
 Columna A                            Columna B
 
 1. L-selectina (CD62L)               a) VCAM-1 del endotelio inflamado
@@ -1704,7 +1542,7 @@ Columna A                            Columna B
 4. Tfh                               d) IL-6 con TGF-β (IL-23 lo mantiene)
 
 
-39
+37
 5. Treg periférico                  e) IL-6 e IL-21, con ICOS
 
 
@@ -1754,7 +1592,7 @@ Columna A                           Columna B
 
 
 
-40
+38
 3.14 Moléculas de la activación T y su papel
 
 Columna A                            Columna B
@@ -1807,7 +1645,7 @@ Columna A                            Columna B
 
 
 
-41
+39
 Preguntas de práctica (los exámenes oficiales no traen el test). Respuesta y explicación debajo de cada una.
 
 
@@ -1860,7 +1698,7 @@ convierte en memoria.
 
 
 
-42
+40
 6. ¿Por qué un linfocito con mucho CD25 responde a concentraciones más bajas de IL-
 
 2? a) Porque fabrica más IL-2. b) Porque CD25 completa el receptor de alta afinidad αβγc. c)
@@ -1914,7 +1752,7 @@ CXCR5.
 reduce CCR7. c) Pierde LFA-1. d) Aumenta la L-selectina. e) Expresa FoxP3.
 
 
-43
+41
      ● Respuesta: b. Bcl-6 aumenta CXCR5, que sigue a CXCL13 hacia el folículo.
 
 12. ¿Qué diferencia la muerte por Fas–FasL de la causada por perforina y granzimas?
@@ -1966,7 +1804,7 @@ T vírgenes y de memoria? a) IL-4. b) IL-7. c) IL-17. d) IL-10. e) IL-5.
 
 
 
-44
+42
 SOLUCIONES DE LOS EJERCICIOS DE EMPAREJAMIENTO
 
 1.6 Vías del complemento y lo que las inicia: 1-b · 2-c · 3-a.
@@ -2008,5 +1846,5 @@ T vírgenes y de memoria? a) IL-4. b) IL-7. c) IL-17. d) IL-10. e) IL-5.
 
 
 
-45
+43
 
