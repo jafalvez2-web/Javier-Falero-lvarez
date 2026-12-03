@@ -9,6 +9,7 @@ Marcas de línea en la fuente (una por línea; las líneas en blanco se ignoran)
   P:   párrafo
   B:   viñeta ●          B2: viñeta de segundo nivel
   X:   línea de examen en rojo ("📝 Ha caído en: …")
+  OPC: lista de opciones de un emparejamiento (texto normal, se mantiene con la tabla)
   N:   nota en cursiva gris (aclaraciones tipo "completado: no está en las diapositivas")
   IMG: ruta | pie de figura | ancho_cm (opcional, por defecto 15)
   PB:  salto de página
@@ -112,13 +113,19 @@ def construir(fuente, salida):
             if tabla is None:
                 tabla = doc.add_table(rows=0, cols=2)
                 tabla.autofit = False
-                cab = tabla.add_row().cells
+                fila_cab = tabla.add_row()
+                trPr = fila_cab._tr.get_or_add_trPr()
+                th = OxmlElement("w:tblHeader"); th.set(qn("w:val"), "true"); trPr.append(th)
+                cs = OxmlElement("w:cantSplit"); cs.set(qn("w:val"), "true"); trPr.append(cs)
+                cab = fila_cab.cells
                 for c, t in zip(cab, cabecera):
                     c.width = Cm(8)
                     _borde(c); _fondo(c, "DFE6FB")
                     pp = c.paragraphs[0]; runs(pp, "**" + t + "**", size=10)
                 cabecera = ("Columna A", "Columna B")
-            fila = tabla.add_row().cells
+            fila_obj = tabla.add_row()
+            cs = OxmlElement("w:cantSplit"); cs.set(qn("w:val"), "true"); fila_obj._tr.get_or_add_trPr().append(cs)
+            fila = fila_obj.cells
             for c, t in zip(fila, (izq.strip(), der.strip())):
                 c.width = Cm(8)
                 _borde(c)
@@ -130,7 +137,7 @@ def construir(fuente, salida):
         elif marca == "H1":
             con_imp(doc.add_paragraph(style="Heading 1"), texto)
         elif marca == "H2":
-            p = doc.add_paragraph(style="Heading 2")
+            p = doc.add_paragraph(style="Heading 2"); p.paragraph_format.keep_with_next = True
             con_imp(p, texto)
             for r in p.runs:
                 if r.text != " IMP":
@@ -144,7 +151,11 @@ def construir(fuente, salida):
         elif marca == "X":
             runs(doc.add_paragraph(style="normal"), "📝 " + texto, color=ROJO)
         elif marca == "N":
-            runs(doc.add_paragraph(style="normal"), texto, color=GRIS, italic=True, size=9)
+            p = doc.add_paragraph(style="normal"); p.paragraph_format.keep_with_next = True
+            runs(p, texto, color=GRIS, italic=True, size=9)
+        elif marca == "OPC":
+            p = doc.add_paragraph(style="normal"); p.paragraph_format.keep_with_next = True
+            runs(p, texto, size=10)
         elif marca == "IMG":
             partes = [s.strip() for s in texto.split("|")]
             ancho = float(partes[2]) if len(partes) > 2 and partes[2] else 15
