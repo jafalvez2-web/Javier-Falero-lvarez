@@ -1,0 +1,113 @@
+# Fuente de "INMUNO Repaso rápido T13.pdf"
+T: REPASO RÁPIDO · TEMA 13 · CITOCINAS, QUIMIOCINAS Y SUS RECEPTORES
+N: Lo mismo que tus apuntes (versión con el criterio de la Prof. Gema), en frases cortas. Las líneas "Ojo" son las confusiones típicas; "Gema" = lo dijo en su correo.
+
+H1: 1. LA COMUNICACIÓN Y LAS CITOCINAS
+B: Las células detectan el peligro (**PAMP** de microbios, **DAMP** de células dañadas) con sus **PRR** y avisan a las demás con **citocinas**; para moverlas, **quimiocinas**.
+B: Secuencia: **detectar → comunicar** (TNF, IL-1, IL-6 llegan al hígado → **fase aguda**, y al cerebro → **fiebre**) **→ coordinar**.
+B: Idea clave: **el contexto define el resultado**. Citocina ≠ inflamación: unas activan, otras regulan, otras frenan.
+B: Las fabrican la **innata** (macrófagos, dendríticas, NK: rápido), la **adaptativa** (sobre todo **Th**, el centro de la red) y el **tejido** (epitelio, endotelio, fibroblastos).
+B: Regla de oro: **solo responde la célula que tiene el receptor**.
+B: Definición: **proteínas solubles pequeñas (< 30 kDa)**, innata y adaptativa; **secreción breve y autolimitada**; actúan a **concentraciones muy bajas** (receptores de alta afinidad); acción **local o sistémica**; provocan un **cambio funcional** (cambian los genes que expresa la célula).
+B: **Modos de acción**: **endocrina** (sangre, lejos: fiebre), **paracrina** (vecinas, lo más habitual), **autocrina** (sobre sí misma: **IL-2** en el T), **por contacto** (molécula de membrana: **CD40L, FasL**).
+
+H1: 2. PROPIEDADES Y CONTROL
+B: **Pleiotropismo**: una citocina, efectos distintos en células distintas (**IL-4** sobre B y mastocitos).
+B: **Redundancia**: varias hacen lo mismo (IL-2, IL-4, IL-5 → proliferación del B).
+B: **Sinergia**: juntas, más que la suma (IL-4 + IL-5 → IgE).
+B: **Antagonismo**: una bloquea a otra (**IFN-γ bloquea** el cambio a IgE de la IL-4).
+B: **Cascada**: una induce a otra (IFN-γ → macrófago → IL-12 → más Th1).
+B: Control: **expresión del receptor** (muchas solo al activarse), **concentración**, **vida media corta** y **frenos**: **antagonistas** (ocupan sin activar), **receptores señuelo** (atrapan sin señal), **IL-10 y TGF-β**.
+B: Funciones: **activación** (macrófago, IL-2), **fase efectora** (IFN-γ, ayuda a B y CD8) y **regulación** (IL-10, TGF-β). Dianas de fármacos (**anti-TNF**).
+
+H1: 3. NOMBRES Y CLASIFICACIÓN
+B: Nombres históricos: **TNF** necrosaba tumores; **interferones** "interferían" con virus; **IL** numeradas por orden de descubrimiento (el número **no dice la función**).
+B: Funcional: **inflamatorias** (TNF, IL-1, IL-6), **antivirales** (IFN), **de linfocitos** (IL-2, IL-4, IL-12), **reguladoras** (IL-10, TGF-β), **hematopoyéticas**, **quimiocinas**.
+B: **Por receptor (la más útil, 5 grupos)**: **clase I** (IL-2, IL-4, IL-6, IL-12) y **clase II** (IFN, IL-10) → **JAK–STAT** · **familia TNF** → inflamación o muerte · **familia IL-1** → **MyD88** (como los TLR) · **quimiocinas** → **proteínas G**.
+
+H1: 4. CLASE I Y LA VÍA JAK–STAT
+B: Clase I: la familia más grande (**IL-2, IL-4, IL-6, IL-7, IL-12**, hematopoyéticas). Todas de **cuatro hélices**, receptor de clase I y **JAK–STAT**.
+B: Receptor de clase I: motivo **WSXWS** por fuera; por dentro **no tiene actividad quinasa** → lleva enganchada la **JAK**.
+B: **JAK–STAT (Gema: la secuencia, no qué JAK/STAT usa cada una)**: la citocina **junta las cadenas** → las **JAK se fosforilan entre sí** → fosforilan la cola del receptor → se anclan los **STAT** → las JAK los fosforilan → se sueltan, se **emparejan (dímero)** y **entran al núcleo** → encienden genes.
+B: Frase: **el receptor reconoce, la JAK fosforila y el STAT lleva el mensaje al núcleo**.
+B: Freno: los STAT encienden las **SOCS**, que apagan a las JAK (la señal fabrica su propio freno).
+B: **Cadena γc** (compartida): **IL-2, IL-4, IL-7, IL-15**. Si falla, fallan todas a la vez.
+
+H1: 5. LAS CITOCINAS DE CLASE I UNA A UNA
+B: **IL-2** = "abono" del T. Receptor de **tres piezas**: con pocas, afinidad intermedia (T en reposo, NK, necesitan mucha IL-2); con las tres, **alta afinidad** (basta muy poca). La pieza clave es **CD25**.
+B: **Gema: por qué aumentar CD25 hace responder a menos IL-2**: el T activado **fabrica IL-2 y expresa CD25** a la vez → completa el receptor de alta afinidad → responde a su propia IL-2 (**autocrina**) y a la vecina (**paracrina**) → **se multiplica y sobrevive** (expansión clonal).
+B: **Treg**: mucho CD25 siempre → **captan la IL-2** y se la quitan a los efectores (frenan).
+B: **X-SCID**: falla la **γc** → sin señal de **IL-7 no hay T**, sin **IL-15 no hay NK**; los B existen pero no funcionan sin T. Ligada al **X**.
+B: **IL-6**: la pieza que **transmite** está en casi todas las células; la que **capta**, solo en **hígado** y algunos leucocitos. **Clásica** (pieza de membrana) → pocas células, **antiinflamatoria** (fase aguda). **Trans-señalización** (pieza soluble) → **cualquier célula**, **proinflamatoria**. Fármaco anti-receptor de IL-6 en artritis reumatoide.
+B: **IL-12**: de **macrófagos y dendríticas** al ver microbios **intracelulares** → sobre T CD4 y **NK** → **T-bet** → **Th1** e **IFN-γ**. **Puente innata → adaptativa** y **bucle** (IFN-γ → macrófago → más IL-12).
+B: **IL-7 (Gema)**: de células de soporte de **médula y timo** → **fabricar T** y, sobre todo, **mantener vivos a los T vírgenes** (y de memoria). Usa γc.
+B: Hematopoyéticas: **G-CSF → neutrófilos**; **eritropoyetina** (riñón) → **glóbulos rojos**.
+B: **Tipo 2 (las tres del Th2)**: **IL-4** → B fabrica **IgE** y CD4 → **Th2** · **IL-5 (Gema)** → **eosinófilos** frente a **helmintos** · **IL-13** → **moco** y macrófago **alternativo** (repara). Contra antígenos inofensivos: **alergia**.
+
+H1: 6. CLASE II: INTERFERONES E IL-10
+B: También **JAK–STAT**, sin WSXWS. **El STAT que se activa decide el programa**.
+B: **Gema: IFN tipo I vs IFN-γ**:
+B2: **Tipo I (α, β)**: lo fabrica casi cualquier célula infectada (sobre todo **dendríticas plasmacitoides**); receptor en casi todas → **estado antiviral** en las vecinas.
+B2: **IFN-γ (tipo II)**: lo fabrican **NK y Th1** → **activa al macrófago** frente a intracelulares.
+B2: **Tipo III (λ)**: programa antiviral como el tipo I, pero receptor solo en **epitelios** → mucosas, sin inflamar todo el cuerpo.
+B: **Estado antiviral**: la infectada detecta el virus → interferón → las vecinas encienden genes que **bloquean al virus** (frenan proteínas víricas, rompen su ARN, impiden el montaje). Además **↑ MHC-I** (los CD8 ven mejor). Fármaco en hepatitis.
+B: **IFN-γ** → **activación clásica (M1)** del macrófago: más NO y radicales → mata los microbios intracelulares. Además **↑ MHC-I y II**, **refuerza Th1 e inhibe Th2**, B → **IgG** opsonizante, apoya a CTL y NK.
+B: **IL-10 (Gema: papel en la regulación)**: de **Treg**, macrófagos y dendríticas → sobre las **presentadoras**: **↓ IL-12, TNF, IL-1, IL-6**, **↓ MHC-II** y coestimulación → menos Th1, menos IFN-γ, menos daño. **Freno activo**.
+B: **Gema: por qué dos células responden distinto a la misma citocina**: 1) solo responde la que **tiene el receptor** (y más receptor = más sensible, como CD25); 2) cada célula tiene **genes distintos preparados** (IL-4: B → IgE; CD4 → Th2: pleiotropismo); 3) recibe **otras señales a la vez** (sinergia, antagonismo).
+
+H1: 7. FAMILIA DEL TNF
+B: **Trímeros** (de tres piezas), de membrana o solubles. Unos inflaman (**TNF**), otros matan (**FasL**), otros ayudan (**CD40L**). Decide el receptor.
+B: **TNFR1**: en casi todas, con **dominio de muerte**. **TNFR2**: sin él, supervivencia.
+B: TNFR1: lo normal → **NF-κB** (inflamación y supervivencia, con proteínas antimuerte). Si eso falla → **caspasa-8** → **apoptosis**.
+B: **TNF según la dosis (Gema: papel de TNF, IL-1, IL-6)**: **baja** → local, activa endotelio y leucocitos, **contiene la infección** · **moderada** → sangre: **fiebre, fase aguda**, más leucocitos · **masiva** → **shock séptico** (corazón bombea menos, coágulos, vasodilatación, fuga de líquido, cae la tensión) · **crónica** → **caquexia**.
+B: **Fas–FasL**: FasL (T activados, citotóxicos) junta **3 Fas** → **FADD** → **caspasa-8** (se activan entre ellas) → demás caspasas → **apoptosis**. Función: **contracción de la respuesta** (retirar T sobrantes). Mutaciones → **síndromes linfoproliferativos**.
+B: **CD40L** (T CD4 activado) **+ CD40** (B) → el B **prolifera**, forma **centro germinal**, hace **cambio de isotipo** y mejora la afinidad. **BAFF** mantiene vivos a B y plasmáticas.
+
+H1: 8. FAMILIA DE LA IL-17
+B: **IL-17** de **Th17** frente a **bacterias y hongos**. Actúa sobre las **células del tejido** (piel, mucosas, fibroblastos) → **defensa de barrera**. **No usa JAK–STAT**.
+B: La importante: **IL-17A** → el tejido fabrica **quimiocinas que atraen neutrófilos**, señales para fabricar más neutrófilos y **péptidos antimicrobianos**.
+B: Doble cara: esencial frente a **Candida**, pero mantenida → **psoriasis**. Bloquearla funciona, a costa de **más Candida**.
+B: **Ojo:** la **IL-25** (IL-17E), del epitelio, hace lo contrario: respuesta **tipo 2** (helmintos, moco, alergia).
+
+H1: 9. FAMILIA DE LA IL-1 E INFLAMASOMA
+B: Señales de **alarma**; muchas se fabrican **inactivas** y hay que cortarlas. Receptor → **MyD88** (como los TLR) → **NF-κB**.
+B: **IL-1β**: la principal; inactiva, la corta la **caspasa-1**; produce la **fiebre**. Dosis como el TNF (local → fiebre y fase aguda → daño).
+B: **IL-18**: también la corta la caspasa-1; ayuda a la IL-12 a que se fabrique **IFN-γ**.
+B: **IL-1Ra**: **antagonista** (ocupa el receptor sin activarlo). Fármaco: **anakinra** (artritis reumatoide). También hay **receptores señuelo**.
+B: **Inflamasoma**: complejo que se monta **dentro de la célula** al detectar peligro → activa la **caspasa-1** → corta **IL-1β e IL-18** y corta una proteína que **hace poros** → salen citocinas, entra agua, la célula revienta: **piroptosis** (muerte inflamatoria).
+B: **NLRP3** detecta **daño en la propia célula** y pide **dos señales**: **1ª** TLR → **NF-κB** → fabrica IL-1β inactiva y NLRP3 (prepara) · **2ª** daño real: pérdida de **potasio** o **cristales** (ácido úrico, gota) que rompen lisosomas → se monta, caspasa-1, sale IL-1β + piroptosis. **Doble barrera de seguridad**.
+
+H1: 10. QUIMIOCINAS
+B: Citocinas pequeñas que **atraen células** formando un **gradiente**. **Quimiocinesis** = se mueve más; **quimiotaxis** = se mueve hacia donde sube la concentración.
+B: **Inflamatorias** (en la infección, traen leucocitos) y **homeostáticas** (siempre, organizan ganglios y médula).
+B: Familias por las primeras cisteínas: **CC, CXC, CX3C, XC**. **L** = ligando, **R** = receptor.
+B: **Red, no parejas**: una quimiocina, varios receptores y al revés; decide **qué receptores tiene cada leucocito**.
+B: **CXCL8** (antigua IL-8) → **CXCR1/CXCR2** → atrae **neutrófilos (Gema)**. **CCR7** → lleva T y dendríticas al **ganglio**.
+B: Receptores de **7 hélices** acoplados a **proteína G** → reorganizan el **esqueleto** (frente y cola) y activan **integrinas** → el leucocito camina hacia el origen. **No va al núcleo**.
+
+H1: 11. LA RED EN ACCIÓN
+B: **Innata (primeras horas)**: **TNF, IL-1, IL-6** (inflamar, fiebre, fase aguda) · **IFN tipo I** (virus) · **IL-12** (NK → IFN-γ → macrófago) · **CXCL8** (atraer). La **IL-10** limita.
+B: **Adaptativa**: **IL-2** → expansión clonal. **Tercera señal**: **IL-12 → Th1**; **IL-4 → Th2**; **TGF-β + IL-6 → Th17**. Después: ayuda a B (IL-4, CD40L), IFN-γ → macrófago, IL-17 → neutrófilos, IL-4/IL-5 → helmintos.
+B: **Extravasación del neutrófilo**: TNF e IL-1 **activan el endotelio** → **selectinas** → el neutrófilo **rueda** → detecta **CXCL8** con **CXCR1/2** → activa **LFA-1**, que se agarra a **ICAM-1** → **adhesión firme** → **diapédesis** → sigue el gradiente de CXCL8 al foco.
+B: **Gripe**: IL-1, TNF, IL-6 → cerebro: **fiebre**, cansancio, sueño, sin apetito; hígado (sobre todo **IL-6**) → **proteína C reactiva** alta.
+B: **Herida infectada**: TNF e IL-1 (endotelio) + CXCL8 (neutrófilos) → acumulación con bacterias y restos = **pus**.
+B: Cierre: la célula **habla** (fabrica citocina), solo **escucha** quien tiene receptor, y se **regula** (IL-10, antagonistas, frenos internos).
+
+H1: 12. LAS CUATRO VÍAS DE SEÑALIZACIÓN (GEMA)
+TABH: Receptor | Qué tiene dentro → a dónde llega la señal
+TAB: **Clase I y II** (IL-2, IL-4, IL-6, IL-12, IFN, IL-10) | Sin actividad propia: usa **JAK** → **STAT** → **núcleo**, enciende genes
+TAB: **IL-1** | **MyD88** (como los TLR) → **NF-κB** → genes inflamatorios
+TAB: **TNF (TNFR1)** | Normalmente **NF-κB** (inflamación, supervivencia); si falla, **caspasa-8** → **muerte**
+TAB: **Quimiocinas** | **Proteína G** → **no va al núcleo**: reorganiza el esqueleto y activa **integrinas** → migración
+
+H1: 13. ¿QUÉ PASARÍA SI…? (GEMA)
+B: **…se bloquea el TNF** → menos activación del endotelio y salida de leucocitos → menos inflamación (anti-TNF); a cambio, más infecciones.
+B: **…falta IL-6** → no sube la **proteína C reactiva**, menos fiebre y menos **Th17**.
+B: **…el T no aumenta CD25** → solo afinidad intermedia → necesita mucha más IL-2 → **expansión clonal pobre**.
+B: **…falta la γc** → sin IL-7 no hay **T**, sin IL-15 no hay **NK** → **X-SCID**.
+B: **…el macrófago no recibe IFN-γ** → no se activa (M1) → no mata intracelulares (micobacterias) → infección crónica.
+B: **…falta IL-10** → presentadoras sin freno (IL-12, TNF) → inflamación excesiva (intestino).
+B: **…el neutrófilo no tiene receptor de CXCL8** → rueda pero **no se para ni sale** del vaso.
+B: **…una célula no tiene el receptor** → no responde aunque haya mucha citocina.
+B: **…no se activa el inflamasoma** → IL-1β queda inactiva dentro → menos fiebre e inflamación. Si está siempre activo → fiebre sin infección.
+B: **…se bloquea JAK–STAT** → fallan IL-2, IL-4, IL-6, IL-12, interferones, pero **no IL-1, TNF ni quimiocinas** (otras vías).
