@@ -132,6 +132,13 @@ Son instrucciones explícitas suyas. Cuando no se han cumplido, se ha enfadado.
 
     Además: **la misma receta para todos** (lo que me dan → moles → coeficientes → moles → lo que piden). Lo que cambia de un ejercicio a otro (rendimiento, alícuota, retrovaloración, mezcla con x, cambio neto de masa…) se presenta como un **retoque** sobre esa receta, no como un método nuevo. Explicaciones más cortas y más claras: menos tablas sueltas y menos trucos.
 
+
+19. **CASI SIN TEORÍA, TODO POR TIPOS DE EJERCICIO Y MUY GRÁFICO (diciembre 2026).** Javier: *"no me voy a estudiar casi nada de teoría… para cada tipo de ejercicio quiero que lo plantees muy bien, me expliques la situación detenidamente para que lo entienda y sobre todo que sea muy muy gráfico"*. Por eso, desde ahora:
+    - **Se organiza por TIPOS de ejercicio**, no por teoría. La teoría solo entra cuando hace falta para entender ese tipo, en 2-3 líneas y dentro del ejercicio.
+    - **La situación se explica despacio**, como en el laboratorio: qué hay en cada recipiente, qué le pasa a cada molécula o ion, qué cambia y qué se mide.
+    - **Muy gráfico:** por cada tipo, al menos un dibujo grande (material de laboratorio, zooms de moléculas, barras o gráficas, flechas de electrones o de desplazamiento del equilibrio…). Si una idea se puede dibujar, se dibuja.
+    - **Suele estudiar desde el móvil:** imágenes **en vertical y con letra grande**, enviadas como imagen en el chat; texto corto y por bloques. Lo que haya que guardar se mete además en el PDF del tema.
+    - Se mantiene todo lo anterior: planteamiento antes que las cuentas, «Lo que vamos a hacer», las flechas, las ecuaciones pieza a pieza y las reacciones bien visibles.
 ---
 
 ## 3. Cómo es el profesor de clase (estilo a imitar)
