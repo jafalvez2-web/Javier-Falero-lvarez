@@ -27,7 +27,7 @@ Javier va **bloque a bloque** (ver la tabla de bloques en `organica/README.md`).
 1. **REACCIÓN GENERAL**
 2. **MECANISMO**
 3. **EJEMPLO RESUELTO**
-4. **EJERCICIOS**: los de clase (`organica/ejercicios/`) primero; los propios, marcados «(ejercicio extra, no de clase)». Soluciones al final del bloque.
+4. **EJERCICIOS**: solo los de clase, la hoja del profesor y los exámenes (`organica/ejercicios/`, `organica/examenes/`). Nunca inventados.
 
 y al final de cada bloque, un **RESUMEN** en tabla con todas las variantes (sustrato → reactivo/condiciones → producto).
 
@@ -39,5 +39,5 @@ Las dos cosas: PNG de cada mecanismo + PDF de apuntes del bloque, en `organica/a
 
 ## Pendiente
 
-- Herramienta de dibujo de mecanismos en `herramientas/` con este estilo.
+- Herramientas: `herramientas/mec.py` (dibujo), `mecspecs_org1.py` (mecanismos del bloque 1), `org.py` (PDF). Reglas de colocación de flechas en `organica/README.md`.
 - Partes A y B del Tema 6 y transcripciones, si Javier las tiene.

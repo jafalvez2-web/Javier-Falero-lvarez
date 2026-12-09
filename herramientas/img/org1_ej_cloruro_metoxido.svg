@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-22 16 911 323" width="911" height="323"><rect x="-22" y="16" width="911" height="323" fill="white"/>
+<line x1="87.3" y1="110.0" x2="120.3" y2="110.0" stroke="#111111" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="127.0" y1="97.0" x2="127.0" y2="69.0" stroke="#111111" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="132.6" y1="97.0" x2="132.6" y2="69.0" stroke="#111111" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="139.3" y1="110.0" x2="174.5" y2="110.0" stroke="#111111" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="307.3" y1="110.0" x2="338.3" y2="110.0" stroke="#1d4ed8" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="482.8" y1="107" x2="552.8" y2="107" stroke="#111111" stroke-width="1.6"/><line x1="552.8" y1="107" x2="543.8" y2="101" stroke="#111111" stroke-width="1.6" stroke-linecap="round"/><line x1="482.8" y1="113" x2="552.8" y2="113" stroke="#111111" stroke-width="1.6"/><line x1="482.8" y1="113" x2="491.8" y2="119" stroke="#111111" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="620.1" y1="110.0" x2="653.1" y2="110.0" stroke="#111111" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="662.6" y1="97.0" x2="662.6" y2="69.0" stroke="#111111" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="672.1" y1="110.0" x2="707.3" y2="110.0" stroke="#111111" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="662.6" y1="123.0" x2="662.6" y2="151.0" stroke="#1d4ed8" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="662.6" y1="177.0" x2="662.6" y2="201.0" stroke="#1d4ed8" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="40" y1="297" x2="110" y2="297" stroke="#111111" stroke-width="1.6"/><line x1="110" y1="297" x2="101" y2="291" stroke="#111111" stroke-width="1.6" stroke-linecap="round"/><line x1="40" y1="303" x2="110" y2="303" stroke="#111111" stroke-width="1.6"/><line x1="40" y1="303" x2="49" y2="309" stroke="#111111" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="197.3" y1="300.0" x2="230.3" y2="300.0" stroke="#111111" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="237.0" y1="287.0" x2="237.0" y2="259.0" stroke="#111111" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="242.6" y1="287.0" x2="242.6" y2="259.0" stroke="#111111" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="249.3" y1="300.0" x2="282.3" y2="300.0" stroke="#1d4ed8" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="301.3" y1="300.0" x2="334.3" y2="300.0" stroke="#1d4ed8" stroke-width="1.7" stroke-linecap="round"/>
+<text x="84.1" y="117.6" font-size="21" fill="#111111" text-anchor="end" font-family="'Liberation Sans', Arial, Helvetica, sans-serif">H₃C</text>
+<text x="129.8" y="117.6" font-size="21" fill="#111111" text-anchor="middle" font-family="'Liberation Sans', Arial, Helvetica, sans-serif">C</text>
+<text x="129.8" y="63.6" font-size="21" fill="#111111" text-anchor="middle" font-family="'Liberation Sans', Arial, Helvetica, sans-serif">O</text>
+<text x="187.8" y="117.6" font-size="21" fill="#111111" text-anchor="middle" font-family="'Liberation Sans', Arial, Helvetica, sans-serif">Cl</text>
+<text x="245.8" y="117.6" font-size="21" fill="#111111" text-anchor="middle" font-family="'Liberation Sans', Arial, Helvetica, sans-serif">+</text>
+<text x="297.8" y="117.6" font-size="21" fill="#1d4ed8" text-anchor="middle" font-family="'Liberation Sans', Arial, Helvetica, sans-serif">O</text>
+<text x="341.5" y="117.6" font-size="21" fill="#1d4ed8" text-anchor="start" font-family="'Liberation Sans', Arial, Helvetica, sans-serif">CH₃</text>
+<text x="411.3" y="117.6" font-size="21" fill="#1d4ed8" text-anchor="start" font-family="'Liberation Sans', Arial, Helvetica, sans-serif">Na</text>
+<text x="517.8" y="134.0" font-size="14" fill="#111111" text-anchor="middle" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" font-style="italic">ataque nucleófilo</text>
+<text x="616.9" y="117.6" font-size="21" fill="#111111" text-anchor="end" font-family="'Liberation Sans', Arial, Helvetica, sans-serif">H₃C</text>
+<text x="662.6" y="117.6" font-size="21" fill="#111111" text-anchor="middle" font-family="'Liberation Sans', Arial, Helvetica, sans-serif">C</text>
+<text x="662.6" y="63.6" font-size="21" fill="#111111" text-anchor="middle" font-family="'Liberation Sans', Arial, Helvetica, sans-serif">O</text>
+<text x="720.6" y="117.6" font-size="21" fill="#111111" text-anchor="middle" font-family="'Liberation Sans', Arial, Helvetica, sans-serif">Cl</text>
+<text x="662.6" y="171.6" font-size="21" fill="#1d4ed8" text-anchor="middle" font-family="'Liberation Sans', Arial, Helvetica, sans-serif">O</text>
+<text x="662.6" y="221.6" font-size="21" fill="#1d4ed8" text-anchor="middle" font-family="'Liberation Sans', Arial, Helvetica, sans-serif">CH₃</text>
+<text x="707.6" y="219.0" font-size="14" fill="#1d4ed8" text-anchor="start" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" font-style="italic">intermedio tetraédrico</text>
+<text x="75.0" y="324.0" font-size="14" fill="#111111" text-anchor="middle" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" font-style="italic">sale el grupo saliente</text>
+<text x="194.1" y="307.6" font-size="21" fill="#111111" text-anchor="end" font-family="'Liberation Sans', Arial, Helvetica, sans-serif">H₃C</text>
+<text x="239.8" y="307.6" font-size="21" fill="#111111" text-anchor="middle" font-family="'Liberation Sans', Arial, Helvetica, sans-serif">C</text>
+<text x="239.8" y="253.6" font-size="21" fill="#111111" text-anchor="middle" font-family="'Liberation Sans', Arial, Helvetica, sans-serif">O</text>
+<text x="291.8" y="307.6" font-size="21" fill="#1d4ed8" text-anchor="middle" font-family="'Liberation Sans', Arial, Helvetica, sans-serif">O</text>
+<text x="337.5" y="307.6" font-size="21" fill="#1d4ed8" text-anchor="start" font-family="'Liberation Sans', Arial, Helvetica, sans-serif">CH₃</text>
+<text x="411.6" y="307.6" font-size="21" fill="#111111" text-anchor="middle" font-family="'Liberation Sans', Arial, Helvetica, sans-serif">+</text>
+<text x="467.6" y="307.6" font-size="21" fill="#111111" text-anchor="middle" font-family="'Liberation Sans', Arial, Helvetica, sans-serif">Cl</text>
+<text x="526.8" y="307.6" font-size="21" fill="#111111" text-anchor="middle" font-family="'Liberation Sans', Arial, Helvetica, sans-serif">+</text>
+<text x="550.5" y="307.6" font-size="21" fill="#1d4ed8" text-anchor="start" font-family="'Liberation Sans', Arial, Helvetica, sans-serif">Na</text>
+<circle cx="115.3" cy="59.6" r="1.9" fill="#111111"/>
+<circle cx="115.3" cy="52.4" r="1.9" fill="#111111"/>
+<circle cx="144.3" cy="52.4" r="1.9" fill="#111111"/>
+<circle cx="144.3" cy="59.6" r="1.9" fill="#111111"/>
+<circle cx="184.2" cy="94.5" r="1.9" fill="#111111"/>
+<circle cx="191.4" cy="94.5" r="1.9" fill="#111111"/>
+<circle cx="191.4" cy="125.5" r="1.9" fill="#111111"/>
+<circle cx="184.2" cy="125.5" r="1.9" fill="#111111"/>
+<circle cx="205.5" cy="106.4" r="1.9" fill="#111111"/>
+<circle cx="205.5" cy="113.6" r="1.9" fill="#111111"/>
+<circle cx="283.3" cy="113.6" r="1.9" fill="#1d4ed8"/>
+<circle cx="283.3" cy="106.4" r="1.9" fill="#1d4ed8"/>
+<circle cx="294.2" cy="94.5" r="1.9" fill="#1d4ed8"/>
+<circle cx="301.4" cy="94.5" r="1.9" fill="#1d4ed8"/>
+<circle cx="301.4" cy="125.5" r="1.9" fill="#1d4ed8"/>
+<circle cx="294.2" cy="125.5" r="1.9" fill="#1d4ed8"/>
+<circle cx="648.1" cy="59.6" r="1.9" fill="#111111"/>
+<circle cx="648.1" cy="52.4" r="1.9" fill="#111111"/>
+<circle cx="659.0" cy="40.5" r="1.9" fill="#111111"/>
+<circle cx="666.2" cy="40.5" r="1.9" fill="#111111"/>
+<circle cx="677.1" cy="52.4" r="1.9" fill="#111111"/>
+<circle cx="677.1" cy="59.6" r="1.9" fill="#111111"/>
+<circle cx="717.0" cy="94.5" r="1.9" fill="#111111"/>
+<circle cx="724.2" cy="94.5" r="1.9" fill="#111111"/>
+<circle cx="724.2" cy="125.5" r="1.9" fill="#111111"/>
+<circle cx="717.0" cy="125.5" r="1.9" fill="#111111"/>
+<circle cx="738.2" cy="106.4" r="1.9" fill="#111111"/>
+<circle cx="738.2" cy="113.6" r="1.9" fill="#111111"/>
+<circle cx="648.1" cy="167.6" r="1.9" fill="#1d4ed8"/>
+<circle cx="648.1" cy="160.4" r="1.9" fill="#1d4ed8"/>
+<circle cx="677.1" cy="160.4" r="1.9" fill="#1d4ed8"/>
+<circle cx="677.1" cy="167.6" r="1.9" fill="#1d4ed8"/>
+<circle cx="225.3" cy="249.6" r="1.9" fill="#111111"/>
+<circle cx="225.3" cy="242.4" r="1.9" fill="#111111"/>
+<circle cx="254.3" cy="242.4" r="1.9" fill="#111111"/>
+<circle cx="254.3" cy="249.6" r="1.9" fill="#111111"/>
+<circle cx="288.2" cy="284.5" r="1.9" fill="#1d4ed8"/>
+<circle cx="295.4" cy="284.5" r="1.9" fill="#1d4ed8"/>
+<circle cx="295.4" cy="315.5" r="1.9" fill="#1d4ed8"/>
+<circle cx="288.2" cy="315.5" r="1.9" fill="#1d4ed8"/>
+<circle cx="450.0" cy="303.6" r="1.9" fill="#111111"/>
+<circle cx="450.0" cy="296.4" r="1.9" fill="#111111"/>
+<circle cx="464.0" cy="284.5" r="1.9" fill="#111111"/>
+<circle cx="471.2" cy="284.5" r="1.9" fill="#111111"/>
+<circle cx="471.2" cy="315.5" r="1.9" fill="#111111"/>
+<circle cx="464.0" cy="315.5" r="1.9" fill="#111111"/>
+<circle cx="485.2" cy="296.4" r="1.9" fill="#111111"/>
+<circle cx="485.2" cy="303.6" r="1.9" fill="#111111"/>
+<circle cx="315.2" cy="89.3" r="7" fill="white" stroke="#d7191c" stroke-width="1.4"/><line x1="311.2" y1="89.3" x2="319.2" y2="89.3" stroke="#d7191c" stroke-width="1.5"/>
+<circle cx="445.3" cy="94.0" r="7" fill="white" stroke="#d7191c" stroke-width="1.4"/><line x1="441.3" y1="94.0" x2="449.3" y2="94.0" stroke="#d7191c" stroke-width="1.5"/><line x1="445.3" y1="90.0" x2="445.3" y2="98.0" stroke="#d7191c" stroke-width="1.5"/>
+<circle cx="686.3" cy="36.1" r="7" fill="white" stroke="#d7191c" stroke-width="1.4"/><line x1="682.3" y1="36.1" x2="690.3" y2="36.1" stroke="#d7191c" stroke-width="1.5"/>
+<circle cx="495.5" cy="280.5" r="7" fill="white" stroke="#d7191c" stroke-width="1.4"/><line x1="491.5" y1="280.5" x2="499.5" y2="280.5" stroke="#d7191c" stroke-width="1.5"/>
+<circle cx="584.5" cy="284.0" r="7" fill="white" stroke="#d7191c" stroke-width="1.4"/><line x1="580.5" y1="284.0" x2="588.5" y2="284.0" stroke="#d7191c" stroke-width="1.5"/><line x1="584.5" y1="280.0" x2="584.5" y2="288.0" stroke="#d7191c" stroke-width="1.5"/>
+<path d="M129.8,85.7 C89.0,98.5 83.6,86.1 116.5,67.5" fill="none" stroke="#d7191c" stroke-width="1.7" stroke-linecap="round"/><path d="M120.8,65.0 L115.0,73.1 L110.9,65.8 Z" fill="#d7191c"/>
+<path d="M280.8,110.0 C258.3,177.6 171.9,186.0 139.3,128.4" fill="none" stroke="#d7191c" stroke-width="1.7" stroke-linecap="round"/><path d="M136.8,124.0 L144.9,129.8 L137.6,133.9 Z" fill="#d7191c"/>
+<path d="M644.6,56.0 C621.5,78.1 632.3,96.0 657.9,87.3" fill="none" stroke="#d7191c" stroke-width="1.7" stroke-linecap="round"/><path d="M662.6,85.7 L655.4,92.6 L652.7,84.6 Z" fill="#d7191c"/>
+<path d="M688.7,110.0 C673.4,144.4 685.3,151.6 705.5,125.9" fill="none" stroke="#d7191c" stroke-width="1.7" stroke-linecap="round"/><path d="M708.6,122.0 L706.3,131.7 L699.7,126.5 Z" fill="#d7191c"/>
+</svg>

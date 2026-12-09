@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="26 -4 632 344" width="632" height="344"><rect x="26" y="-4" width="632" height="344" fill="white"/>
+<line x1="57.5" y1="90.0" x2="90.5" y2="90.0" stroke="#111111" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="100.0" y1="77.0" x2="100.0" y2="49.0" stroke="#111111" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="109.5" y1="90.0" x2="142.5" y2="90.0" stroke="#111111" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="100.0" y1="103.0" x2="100.0" y2="131.0" stroke="#1d4ed8" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="200" y1="90" x2="290" y2="90" stroke="#111111" stroke-width="1.6"/><path d="M280,85 L290,90 L280,95" fill="none" stroke="#111111" stroke-width="1.6" stroke-linejoin="round"/><line x1="236.0" y1="81" x2="254.0" y2="99" stroke="#d7191c" stroke-width="2.4"/><line x1="236.0" y1="99" x2="254.0" y2="81" stroke="#d7191c" stroke-width="2.4"/>
+<line x1="337.5" y1="90.0" x2="370.5" y2="90.0" stroke="#111111" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="377.2" y1="77.0" x2="377.2" y2="49.0" stroke="#111111" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="382.8" y1="77.0" x2="382.8" y2="49.0" stroke="#111111" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="389.5" y1="90.0" x2="422.5" y2="90.0" stroke="#111111" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="57.5" y1="260.0" x2="90.5" y2="260.0" stroke="#111111" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="100.0" y1="247.0" x2="100.0" y2="219.0" stroke="#111111" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="109.5" y1="260.0" x2="142.5" y2="260.0" stroke="#111111" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="100.0" y1="273.0" x2="100.0" y2="301.0" stroke="#1d4ed8" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="200" y1="260" x2="290" y2="260" stroke="#111111" stroke-width="1.6"/><path d="M280,255 L290,260 L280,265" fill="none" stroke="#111111" stroke-width="1.6" stroke-linejoin="round"/><line x1="236.0" y1="251" x2="254.0" y2="269" stroke="#d7191c" stroke-width="2.4"/><line x1="236.0" y1="269" x2="254.0" y2="251" stroke="#d7191c" stroke-width="2.4"/>
+<line x1="337.5" y1="260.0" x2="370.5" y2="260.0" stroke="#111111" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="377.2" y1="247.0" x2="377.2" y2="219.0" stroke="#111111" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="382.8" y1="247.0" x2="382.8" y2="219.0" stroke="#111111" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="389.5" y1="260.0" x2="422.5" y2="260.0" stroke="#111111" stroke-width="1.7" stroke-linecap="round"/>
+<text x="54.3" y="97.6" font-size="21" fill="#111111" text-anchor="end" font-family="'Liberation Sans', Arial, Helvetica, sans-serif">R</text>
+<text x="100.0" y="97.6" font-size="21" fill="#111111" text-anchor="middle" font-family="'Liberation Sans', Arial, Helvetica, sans-serif">C</text>
+<text x="100.0" y="43.6" font-size="21" fill="#111111" text-anchor="middle" font-family="'Liberation Sans', Arial, Helvetica, sans-serif">O</text>
+<text x="145.7" y="97.6" font-size="21" fill="#d7191c" text-anchor="start" font-family="'Liberation Sans', Arial, Helvetica, sans-serif">H</text>
+<text x="100.0" y="151.6" font-size="21" fill="#1d4ed8" text-anchor="middle" font-family="'Liberation Sans', Arial, Helvetica, sans-serif">Nu</text>
+<text x="334.3" y="97.6" font-size="21" fill="#111111" text-anchor="end" font-family="'Liberation Sans', Arial, Helvetica, sans-serif">R</text>
+<text x="380.0" y="97.6" font-size="21" fill="#111111" text-anchor="middle" font-family="'Liberation Sans', Arial, Helvetica, sans-serif">C</text>
+<text x="380.0" y="43.6" font-size="21" fill="#111111" text-anchor="middle" font-family="'Liberation Sans', Arial, Helvetica, sans-serif">O</text>
+<text x="425.7" y="97.6" font-size="21" fill="#1d4ed8" text-anchor="start" font-family="'Liberation Sans', Arial, Helvetica, sans-serif">Nu</text>
+<text x="490.0" y="97.6" font-size="21" fill="#111111" text-anchor="middle" font-family="'Liberation Sans', Arial, Helvetica, sans-serif">+</text>
+<text x="535.0" y="97.6" font-size="21" fill="#d7191c" text-anchor="middle" font-family="'Liberation Sans', Arial, Helvetica, sans-serif">H</text>
+<text x="560.0" y="129.0" font-size="14" fill="#d7191c" text-anchor="middle" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" font-style="italic">ion hidruro</text>
+<text x="560.0" y="146.7" font-size="13" fill="#d7191c" text-anchor="middle" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" font-style="italic">base muy fuerte: no sale</text>
+<text x="54.3" y="267.6" font-size="21" fill="#111111" text-anchor="end" font-family="'Liberation Sans', Arial, Helvetica, sans-serif">R</text>
+<text x="100.0" y="267.6" font-size="21" fill="#111111" text-anchor="middle" font-family="'Liberation Sans', Arial, Helvetica, sans-serif">C</text>
+<text x="100.0" y="213.6" font-size="21" fill="#111111" text-anchor="middle" font-family="'Liberation Sans', Arial, Helvetica, sans-serif">O</text>
+<text x="145.7" y="267.6" font-size="21" fill="#d7191c" text-anchor="start" font-family="'Liberation Sans', Arial, Helvetica, sans-serif">R′</text>
+<text x="100.0" y="321.6" font-size="21" fill="#1d4ed8" text-anchor="middle" font-family="'Liberation Sans', Arial, Helvetica, sans-serif">Nu</text>
+<text x="334.3" y="267.6" font-size="21" fill="#111111" text-anchor="end" font-family="'Liberation Sans', Arial, Helvetica, sans-serif">R</text>
+<text x="380.0" y="267.6" font-size="21" fill="#111111" text-anchor="middle" font-family="'Liberation Sans', Arial, Helvetica, sans-serif">C</text>
+<text x="380.0" y="213.6" font-size="21" fill="#111111" text-anchor="middle" font-family="'Liberation Sans', Arial, Helvetica, sans-serif">O</text>
+<text x="425.7" y="267.6" font-size="21" fill="#1d4ed8" text-anchor="start" font-family="'Liberation Sans', Arial, Helvetica, sans-serif">Nu</text>
+<text x="490.0" y="267.6" font-size="21" fill="#111111" text-anchor="middle" font-family="'Liberation Sans', Arial, Helvetica, sans-serif">+</text>
+<text x="535.0" y="267.6" font-size="21" fill="#d7191c" text-anchor="middle" font-family="'Liberation Sans', Arial, Helvetica, sans-serif">R′</text>
+<text x="560.0" y="299.0" font-size="14" fill="#d7191c" text-anchor="middle" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" font-style="italic">ion alcanuro</text>
+<text x="560.0" y="316.7" font-size="13" fill="#d7191c" text-anchor="middle" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" font-style="italic">base muy fuerte: no sale</text>
+<circle cx="85.5" cy="39.6" r="1.9" fill="#111111"/>
+<circle cx="85.5" cy="32.4" r="1.9" fill="#111111"/>
+<circle cx="96.4" cy="20.5" r="1.9" fill="#111111"/>
+<circle cx="103.6" cy="20.5" r="1.9" fill="#111111"/>
+<circle cx="114.5" cy="32.4" r="1.9" fill="#111111"/>
+<circle cx="114.5" cy="39.6" r="1.9" fill="#111111"/>
+<circle cx="365.5" cy="39.6" r="1.9" fill="#111111"/>
+<circle cx="365.5" cy="32.4" r="1.9" fill="#111111"/>
+<circle cx="394.5" cy="32.4" r="1.9" fill="#111111"/>
+<circle cx="394.5" cy="39.6" r="1.9" fill="#111111"/>
+<circle cx="520.5" cy="93.6" r="1.9" fill="#d7191c"/>
+<circle cx="520.5" cy="86.4" r="1.9" fill="#d7191c"/>
+<circle cx="85.5" cy="209.6" r="1.9" fill="#111111"/>
+<circle cx="85.5" cy="202.4" r="1.9" fill="#111111"/>
+<circle cx="96.4" cy="190.5" r="1.9" fill="#111111"/>
+<circle cx="103.6" cy="190.5" r="1.9" fill="#111111"/>
+<circle cx="114.5" cy="202.4" r="1.9" fill="#111111"/>
+<circle cx="114.5" cy="209.6" r="1.9" fill="#111111"/>
+<circle cx="365.5" cy="209.6" r="1.9" fill="#111111"/>
+<circle cx="365.5" cy="202.4" r="1.9" fill="#111111"/>
+<circle cx="394.5" cy="202.4" r="1.9" fill="#111111"/>
+<circle cx="394.5" cy="209.6" r="1.9" fill="#111111"/>
+<circle cx="517.4" cy="263.6" r="1.9" fill="#d7191c"/>
+<circle cx="517.4" cy="256.4" r="1.9" fill="#d7191c"/>
+<circle cx="123.7" cy="16.1" r="7" fill="white" stroke="#d7191c" stroke-width="1.4"/><line x1="119.7" y1="16.1" x2="127.7" y2="16.1" stroke="#d7191c" stroke-width="1.5"/>
+<circle cx="551.9" cy="75.9" r="7" fill="white" stroke="#d7191c" stroke-width="1.4"/><line x1="547.9" y1="75.9" x2="555.9" y2="75.9" stroke="#d7191c" stroke-width="1.5"/>
+<circle cx="123.7" cy="186.1" r="7" fill="white" stroke="#d7191c" stroke-width="1.4"/><line x1="119.7" y1="186.1" x2="127.7" y2="186.1" stroke="#d7191c" stroke-width="1.5"/>
+<circle cx="551.9" cy="245.9" r="7" fill="white" stroke="#d7191c" stroke-width="1.4"/><line x1="547.9" y1="245.9" x2="555.9" y2="245.9" stroke="#d7191c" stroke-width="1.5"/>
+<path d="M82.0,36.0 C58.9,58.1 69.7,76.0 95.3,67.3" fill="none" stroke="#d7191c" stroke-width="1.7" stroke-linecap="round"/><path d="M100.0,65.7 L92.8,72.6 L90.1,64.6 Z" fill="#d7191c"/>
+<path d="M123.4,90.0 C109.6,125.1 122.5,132.3 142.0,106.0" fill="none" stroke="#d7191c" stroke-width="1.7" stroke-linecap="round"/><path d="M145.0,102.0 L143.0,111.7 L136.3,106.7 Z" fill="#d7191c"/>
+<path d="M82.0,206.0 C58.9,228.1 69.7,246.0 95.3,237.3" fill="none" stroke="#d7191c" stroke-width="1.7" stroke-linecap="round"/><path d="M100.0,235.7 L92.8,242.6 L90.1,234.6 Z" fill="#d7191c"/>
+<path d="M123.4,260.0 C109.6,295.1 122.5,302.3 142.0,276.0" fill="none" stroke="#d7191c" stroke-width="1.7" stroke-linecap="round"/><path d="M145.0,272.0 L143.0,281.7 L136.3,276.7 Z" fill="#d7191c"/>
+</svg>

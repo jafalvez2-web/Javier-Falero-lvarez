@@ -45,7 +45,7 @@ Javier aprende **un bloque cada vez** y con cada bloque se hacen sus apuntes. Ca
 1. **REACCIÓN GENERAL**: ecuación global con R, R', condiciones (medio, catalizador, reversible/irreversible).
 2. **MECANISMO**: paso a paso, con el estilo de colores de arriba y el nombre de cada paso (ataque nucleófilo, Int. prot., salida del grupo saliente…).
 3. **EJEMPLO RESUELTO**: una molécula concreta, con el mecanismo completo dibujado.
-4. **EJERCICIOS**: primero **los de clase** que manda Javier (se guardan en `organica/ejercicios/`), resueltos con su estilo; si hacen falta más, se añaden propios marcados como «(ejercicio extra, no de clase)». Soluciones al final del bloque.
+4. **EJERCICIOS**: **solo los de clase** (y la hoja del profesor y los exámenes cuando los mande), guardados en `organica/ejercicios/`. **No inventar ejercicios propios.** Si aún no han llegado, se deja el aviso «Pendiente».
 
 Al terminar cada **bloque** va un **RESUMEN**: tabla con todas las variantes que se pueden dar (sustrato → reactivo/condiciones → producto, reversibilidad, notas). Ejemplo para SNAc: cloruro, anhídrido, éster, amida, ácido × H₂O, OH⁻, ROH, NH₃/aminas, SOCl₂…
 
@@ -68,3 +68,20 @@ Hidrólisis ácida de ésteres y de amidas (solo primer paso), mecanismo de form
 - Los colores de las diapositivas vienen de varios libros (nucleófilo cian, grupo saliente verde, flechas rosas o verdes): **siempre se traducen al estilo de Javier**, nunca se copian.
 - Diap. 6: el texto dice PCl₃; el esquema también da SOCl₂ y PCl₅.
 - Amidas en medio ácido: el producto nitrogenado es NH₄⁺ (= NH₃ + H⁺).
+
+## Herramientas (en `herramientas/`)
+
+- `mec.py`: motor de dibujo de mecanismos (SVG → PNG). Reglas de colocación:
+  - flecha de **ataque**: sale de un **par libre** del Nu (`('lp', átomo, dir)`) y llega **al átomo** atacado;
+  - flecha del **enlace π**: sale del **centro del doble enlace** y llega **al O**;
+  - flecha de **eliminación**: sale de un **par del O⁻** y llega al **centro del enlace C–O**; la del grupo saliente sale del **centro del enlace C–Z** y llega **al Z**;
+  - la punta nunca encima de los puntos de los pares libres ni de las letras.
+- `mecspecs_org1.py`: los mecanismos del Bloque 1 (`python mecspecs_org1.py` → `img/org1_*.svg` y PNG en `organica/apuntes/bloque1_SNAc/mecanismos/`). Revisa siempre los PNG.
+- `org.py`: PDF con el estilo rojo/azul: `python org.py fuentes_md/organica/X.md ../organica/apuntes/.../X.pdf`.
+- Fuentes `.md` de los apuntes: `herramientas/fuentes_md/organica/`.
+
+## Progreso
+
+| Reacción | Estado |
+|---|---|
+| 1.1 SNAc · mecanismo general | Hecho (`apuntes/bloque1_SNAc/B1_1_SNAc_mecanismo_general.pdf`); faltan los ejercicios de clase |
