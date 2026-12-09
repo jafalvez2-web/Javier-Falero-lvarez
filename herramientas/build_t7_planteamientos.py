@@ -170,6 +170,66 @@ def limpia_reaccion(pre):
     return '\n'.join(out).rstrip()
 
 
+TIPOS_REDOX = [
+    ('Valoración directa (la base de todos)',
+     'te dicen que **valoras** algo y que **gastas** un volumen de un oxidante de concentración conocida (KMnO₄, K₂Cr₂O₇…).',
+     'lo que quiero medir está en el matraz y lo que conozco, en la bureta. Cada gota le quita electrones a lo del matraz; cuando se acaba, la siguiente gota ya no reacciona (cambio de color) y leo los mL.',
+     ['P7-6.6', 'P7-6.7', 'P7-6.9', 'P7-6.10', 'P7-6.11', 'P7-6.12', 'P7-6.14', 'P7-6.16', 'P7-6.18', 'P7-6.19']),
+    ('¿Cuánto hace falta? (sin «gasto»)',
+     'no hay bureta ni gasto: te dan **cuánto hay de uno** y te preguntan **cuánto hace falta del otro** para que reaccione todo.',
+     'es la receta tal cual: lo que me dan → moles → relación de la reacción → lo que piden. Ojo con usar la ecuación **neutra** si piden cantidad de un ácido.',
+     ['P7-6.1', 'P7-6.4', 'P7-6.8']),
+    ('Camino del elemento (el Ca no es redox)',
+     'quieres medir **Ca²⁺**, que no se oxida ni se reduce: lo **precipitan como oxalato** y valoran el oxalato con permanganato.',
+     'Ca²⁺ → CaC₂O₄ → H₂C₂O₄ (1 Ca = 1 oxalato en todo el camino) y el oxalato es el que reacciona con el MnO₄⁻ (2 : 5).',
+     ['P7-6.2', 'P7-6.3', 'P7-6.24']),
+    ('Contar electrones',
+     '**no te dan la reacción**, o te preguntan **en qué acaba** una especie, o el producto es raro (ICl, AsO₄³⁻…).',
+     'los electrones no desaparecen: los e⁻ que da el reductor son los que coge el oxidante. Divide electrones entre átomos y sabrás cuántos coge cada uno.',
+     ['P7-6.5', 'P7-6.15', 'P7-6.17']),
+    ('Yodometría (el I₂ hace de mensajero)',
+     'aparecen **KI (I⁻)** y **tiosulfato (S₂O₃²⁻)**.',
+     'lo que quiero medir convierte I⁻ en I₂, y ese I₂ se valora con tiosulfato. El yodo empieza y acaba como I⁻: solo lleva los electrones de un sitio a otro.',
+     ['P7-6.20', 'P7-6.21', 'P7-6.25']),
+    ('Retrovaloración (añado de más y valoro lo que sobra)',
+     'añades un reactivo **en exceso** (cantidad conocida) y después **valoras lo que sobra**.',
+     'lo que valoras NO es lo que buscas: es lo que sobró. Lo que reaccionó con la muestra = lo añadido − lo que sobra.',
+     ['P7-6.22', 'P7-6.23']),
+    ('Dos valoraciones',
+     'hay **dos valoraciones**: una sirve para conocer una concentración que se usa en la otra, o la **misma muestra** se valora de dos formas.',
+     'pregúntate qué «ve» cada valoración (un oxidante solo ve lo que aún se puede oxidar) y qué dato pasa de una a otra.',
+     ['P7-6.13', 'P7-6.26', 'P7-6.27', 'P7-6.28']),
+]
+
+
+def reorganiza_redox(base):
+    """apartado 6: los problemas de examen, clasificados en los 7 tipos (con sus dibujos de redox_tipos)"""
+    a6 = base.index('## 6. Reacciones de oxidación-reducción')
+    p0 = base.index('### Problemas de examen', a6)
+    p1 = base.index('### Avisos de este apartado', p0)
+    bloque = base[p0:p1]
+    fich = {}
+    for m in re.finditer(r'^##### (P7-6\.\d+) .*?(?=^##### |^#### |\Z)', bloque, flags=re.M | re.S):
+        fich[m.group(1)] = m.group(0).rstrip() + '\n'
+    usados = [c for _, _, _, cs in TIPOS_REDOX for c in cs]
+    falta = set(fich) - set(usados)
+    assert not falta and len(fich) == len(usados), (falta, len(fich), len(usados))
+    out = ['### Problemas de examen, por tipo de ejercicio', '',
+           'Los 28 problemas de redox están clasificados en **7 tipos**. Delante de cada tipo tienes **cómo reconocerlo**, **qué pasa** y sus dos dibujos: el laboratorio momento a momento y el zoom de los electrones. La explicación completa de cada tipo, con su ejemplo resuelto, está en `Redox_T7_tipos.pdf`.', '',
+           '| Tipo | Lo reconoces porque… | Problemas |', '|---|---|---|']
+    for i, (t, rec, _, cs) in enumerate(TIPOS_REDOX, 1):
+        out.append(f'| **{i} · {t.split(" (")[0]}** | {rec.replace("**", "")} | {", ".join(c.replace("P7-", "") for c in cs)} |')
+    out.append('')
+    for i, (t, rec, que, cs) in enumerate(TIPOS_REDOX, 1):
+        out += ['<div class="newpage"></div>', '', f'#### Tipo {i} · {t}', '',
+                f'**Cómo lo reconoces:** {rec}', '', f'**Qué pasa:** {que}', '',
+                f'[[IMG img/redox_{i}_lab.svg 100%]]', '', f'[[IMG img/redox_{i}_zoom.svg 100%]]', '',
+                f'**Problemas de este tipo:** {", ".join(cs)}', '']
+        for c in cs:
+            out.append(fich[c])
+    return base[:p0] + '\n'.join(out) + '\n' + base[p1:]
+
+
 def main():
     base = open(BASE, encoding='utf-8').read()
     # dibujos de laboratorio con el estilo nuevo (lab2.py / labspecs7_v2.py)
@@ -213,6 +273,11 @@ def main():
         base = base[:a] + seg2 + base[b:]
         hechas.append(code)
     print('fichas con flechas:', len(hechas))
+    base = reorganiza_redox(base)
+    sys.path.insert(0, os.path.join(H, 'redox_tipos'))
+    import figs as redox_figs
+    for k, f in redox_figs.FIGS.items():
+        open(os.path.join(H, 'img', f'redox_{k}.svg'), 'w', encoding='utf-8').write(f())
 
     # portada, guion y la receta
     base = base.replace('# Tema 7 · Reacciones químicas\n', '# Tema 7 · Reacciones químicas\n\n### con el planteamiento en flechas de cada problema\n', 1)
@@ -231,7 +296,7 @@ def main():
     base = reacciones(base)
     text = re.sub(r'\[\[PLAN\n(.*?)\n\]\]', lambda m: plan_html(m.group(1)), base, flags=re.S)
     text = re.sub(r'^\*\*([①-⑳][^*]*)\*\*(.*)$',
-                  lambda m: f'<p class="paso">{m.group(1)}<span style="font-weight:400;color:#111">{m.group(2)}</span></p>', text, flags=re.M)
+                  lambda m: f'<p class="paso">{m.group(1)}<span style="font-weight:400;color:#111">{re.sub(r"[*][*](.+?)[*][*]", r"<b>\1</b>", m.group(2))}</span></p>', text, flags=re.M)
     text = re.sub(r'^RESULTADO: (.*)$', lambda m: f'<div class="res" markdown="1">Resultado: {m.group(1)}</div>', text, flags=re.M)
 
     page = os.path.join(H, 'Tema7_Planteamientos.html')

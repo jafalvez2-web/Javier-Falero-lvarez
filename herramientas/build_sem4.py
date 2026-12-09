@@ -21,7 +21,7 @@ def main():
     text = B.reacciones(open(SRC, encoding='utf-8').read())
     text = re.sub(r'\[\[PLAN\n(.*?)\n\]\]', lambda m: B.plan_html(m.group(1)), text, flags=re.S)
     text = re.sub(r'^\*\*([①-⑳][^*]*)\*\*(.*)$',
-                  lambda m: f'<p class="paso">{m.group(1)}<span style="font-weight:400;color:#111">{m.group(2)}</span></p>', text, flags=re.M)
+                  lambda m: f'<p class="paso">{m.group(1)}<span style="font-weight:400;color:#111">{re.sub(r"[*][*](.+?)[*][*]", r"<b>\1</b>", m.group(2))}</span></p>', text, flags=re.M)
     text = re.sub(r'^RESULTADO: (.*)$', lambda m: f'<div class="res" markdown="1">Resultado: {m.group(1)}</div>', text, flags=re.M)
     page = os.path.join(H, 'Seminario4_GrupoA.html')
     open(page, 'w', encoding='utf-8').write(build2.md_to_html(text, 'Seminario 4 · Grupo A'))
