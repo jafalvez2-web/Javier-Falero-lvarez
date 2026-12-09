@@ -202,6 +202,9 @@ TIPOS_REDOX = [
 ]
 
 
+GENERAL = dict(re.findall(r'^@@ (\d)\n(.+?)(?=\n@@ |\Z)', open(os.path.join(H, 'redox_tipos', 'tipos_general.md'), encoding='utf-8').read(), flags=re.M | re.S))
+
+
 def reorganiza_redox(base):
     """apartado 6: los problemas de examen, clasificados en los 7 tipos (con sus dibujos de redox_tipos)"""
     a6 = base.index('## 6. Reacciones de oxidación-reducción')
@@ -221,8 +224,8 @@ def reorganiza_redox(base):
         out.append(f'| **{i} · {t.split(" (")[0]}** | {rec.replace("**", "")} | {", ".join(cs)} |')
     out.append('')
     for i, (t, rec, que, cs) in enumerate(TIPOS_REDOX, 1):
-        out += ['<div class="newpage"></div>', '', f'#### Tipo {i} · {t}', '',
-                f'**Cómo lo reconoces:** {rec}', '', f'**Qué pasa:** {que}', '',
+        out += ['<div class="newpage"></div>', '', f'#### Tipo {i} · {t}', '', GENERAL[str(i)].strip(), '',
+                '**Así se ve este tipo en el laboratorio** (ejemplo resuelto entero en `Redox_T7_tipos.pdf`):', '',
                 f'[[IMG img/redox_{i}_lab.svg 100%]]', '', f'[[IMG img/redox_{i}_zoom.svg 100%]]', '',
                 f'**Problemas de este tipo:** {", ".join(cs)}', '']
         for c in cs:

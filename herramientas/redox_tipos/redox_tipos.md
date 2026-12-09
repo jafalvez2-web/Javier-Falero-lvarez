@@ -47,7 +47,9 @@ En todos los tipos pasa lo mismo: **uno da electrones (se oxida) y otro los coge
 
 ## Tipo 1 · Valoración directa (la base de todos)
 
-**Cómo lo reconoces:** te dicen que **valoras** algo y que **gastas** cierto volumen de un oxidante de concentración conocida (KMnO₄, K₂Cr₂O₇…). Te piden %, concentración o masa de lo que había en el matraz.
+[[GENERAL 1]]
+
+### El ejemplo
 
 **Ejemplo: P7-6.10** · *Una muestra de mineral de hierro de 0,9132 g se disuelve en HCl y el hierro se transforma en Fe²⁺. Se valora con 28,72 mL de K₂Cr₂O₇ 0,05051 M (pasa a Cr³⁺, medio ácido). ¿% de Fe?*
 
@@ -92,7 +94,9 @@ RESULTADO: **53,23 % de Fe**
 
 ## Tipo 2 · ¿Cuánto hace falta? (sin «gasto»)
 
-**Cómo lo reconoces:** no hay bureta ni «gasto». Te dan **cuánto hay de uno** y te preguntan **cuánto hace falta del otro** para que reaccione todo (volumen mínimo, masa mínima…).
+[[GENERAL 2]]
+
+### El ejemplo
 
 **Ejemplo: P7-6.8** · *100,0 g de una aleación con 85 % de Cu y 15 % de Au se tratan con HNO₃ comercial (62 %, 1,3667 g/mL): el Cu pasa a Cu(NO₃)₂ y el HNO₃ a NO₂. ¿Volumen mínimo de ácido? (en especies neutras)*
 
@@ -139,7 +143,9 @@ RESULTADO: **4,0·10² mL de HNO₃ comercial**
 
 ## Tipo 3 · Camino del elemento (el Ca no es redox)
 
-**Cómo lo reconoces:** lo que quieres medir **no** tiene reacción redox (el **Ca²⁺**: ni se oxida ni se reduce). Te dicen que lo **precipitan como oxalato** y que valoran el oxalato con permanganato.
+[[GENERAL 3]]
+
+### El ejemplo
 
 **Ejemplo: P7-6.2** · *El Ca²⁺ de 10,0 mL de sangre se precipita como CaC₂O₄, que se disuelve en H₂SO₄ y se valora con 24,2 mL de KMnO₄ 9,56·10⁻⁴ M (se forman Mn²⁺ y CO₂). ¿μg de Ca por mL de sangre?*
 
@@ -188,7 +194,9 @@ RESULTADO: **232 μg de Ca por mL**
 
 ## Tipo 4 · Contar electrones
 
-**Cómo lo reconoces:** **no te dan la reacción**, o te preguntan **en qué acaba** una especie, o el producto es raro (ICl, AsO₄³⁻…). La herramienta es: **los e⁻ que da el reductor = los e⁻ que coge el oxidante**.
+[[GENERAL 4]]
+
+### El ejemplo
 
 **Ejemplo: P7-6.15** · *El IO₃⁻ oxida al SO₃²⁻ en disolución ácida, dando SO₄²⁻. 100,0 mL con 1,390 g de KIO₃ reaccionan con 32,5 mL de Na₂SO₃ 0,500 M. ¿Cuál es el estado de oxidación final del yodo?*
 
@@ -233,7 +241,9 @@ RESULTADO: **el yodo acaba en estado 0 (I₂)**
 
 ## Tipo 5 · Yodometría (el I₂ hace de mensajero)
 
-**Cómo lo reconoces:** aparecen **KI (o I⁻)** y **tiosulfato (S₂O₃²⁻)**. Lo que quieres medir **forma I₂**, y luego **valoras ese I₂** con tiosulfato.
+[[GENERAL 5]]
+
+### El ejemplo
 
 **Ejemplo: P7-6.20** · *2,00 g de un mineral con cobre se tratan con HNO₃ (→ Cu²⁺). El Cu²⁺ reacciona con KI y forma I₂ y CuI. El I₂ se valora con 76,5 mL de Na₂S₂O₃ 0,200 M. ¿% de Cu?*
 
@@ -280,7 +290,9 @@ RESULTADO: **48,6 % de Cu**
 
 ## Tipo 6 · Retrovaloración (añado de más y valoro lo que sobra)
 
-**Cómo lo reconoces:** te dicen que añades un reactivo **«en exceso»** (una cantidad conocida), y después que **valoras el exceso** (lo que sobra). Es lo mismo que el mármol del apartado de ácido-base, pero con redox.
+[[GENERAL 6]]
+
+### El ejemplo
 
 **Ejemplo: P7-6.23** · *0,533 g de un mineral con MnO₂ se tratan con 1,179 g de ácido oxálico (exceso) en medio ácido (MnO₂ → Mn²⁺, oxálico → CO₂). El oxálico sobrante se valora con 30,06 mL de KMnO₄ 0,1000 M. ¿% de MnO₂?*
 
@@ -327,7 +339,9 @@ RESULTADO: **91,0 % de MnO₂** (el profesor da 91,2 % por redondeo)
 
 ## Tipo 7 · Dos valoraciones
 
-**Cómo lo reconoces:** hay **dos valoraciones** en el mismo problema. O **una sirve para conocer una concentración** que se usa en la otra (estandarizar), o **la misma muestra se valora de dos formas** y cada una «ve» una cosa distinta.
+[[GENERAL 7]]
+
+### El ejemplo
 
 **Ejemplo: P7-6.27** · *25,0 mL con Fe²⁺ y Fe³⁺ se valoran con 23,0 mL de KMnO₄ 0,0200 M (todo el Fe²⁺ pasa a Fe³⁺). Después se trata con Zn (todo el Fe³⁺ pasa a Fe²⁺) y se valora con 40,0 mL de K₂Cr₂O₇ 0,0150 M. ¿[Fe²⁺] y [Fe³⁺] originales?*
 
