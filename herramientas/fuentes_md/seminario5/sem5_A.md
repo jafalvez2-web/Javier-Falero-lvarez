@@ -142,6 +142,11 @@ Así que necesito el par **HCOOH / HCOO⁻**. El HCOO⁻ ya lo tengo; me falta *
 
 Esta reacción es **completa**: el H⁺ del HCl es fuerte y se lo come el HCOO⁻ entero. Cada mmol de HCl convierte **1 mmol de HCOO⁻ en 1 mmol de HCOOH**. El NH₄⁺ no hace nada (ya es ácido, no coge más H⁺): es un espectador.
 
+**«Pero si me dan la concentración del HCl (0,150 M), ya sé la [H⁺], ¿no?»** No, por tres motivos:
+- **0,150 M es lo que hay en el frasco de HCl, no en el vaso.** Si calculas −log 0,150 = 0,82, ese es el pH **del frasco**.
+- **Los H⁺ no se quedan sueltos en el vaso.** En cuanto caen, el HCOO⁻ los atrapa (la reacción de arriba es completa) y se convierten en HCOOH. El HCOO⁻ funciona como una **esponja** de H⁺. Lo que decide el pH final no son los H⁺ que echo, sino **cuánto HCOOH y cuánto HCOO⁻ quedan** → Henderson. Al final la [H₃O⁺] del vaso es 10⁻⁴ = 0,0001 M, muchísimo menos que 0,150 M.
+- **No sé cuánto HCl echo**: precisamente es lo que me preguntan. El 0,150 M solo sirve **al final** (paso ⑤) para pasar los mmol de HCl a mL.
+
 **Lo que vamos a hacer:** Saco los mmol de HCOO⁻ que hay en los 100 mL (①). Llamo x a los mmol de HCl que añado y escribo la tabla «antes → reacciona → queda» (②). Con Henderson saco qué relación base/ácido necesito para pH 4,0 (③). Igualo esa relación a lo que queda de la tabla y despejo x (④). Por último paso los mmol de HCl a mL (⑤).
 
 [[PLAN
