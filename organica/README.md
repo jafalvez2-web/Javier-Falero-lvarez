@@ -85,3 +85,4 @@ Hidrólisis ácida de ésteres y de amidas (solo primer paso), mecanismo de form
 | Reacción | Estado |
 |---|---|
 | 1.1 SNAc · mecanismo general | Hecho (`apuntes/bloque1_SNAc/B1_1_SNAc_mecanismo_general.pdf`); faltan los ejercicios de clase |
+| Resumen del Bloque 1 (SNAc) | Hecho (`apuntes/bloque1_SNAc/B1_Resumen_SNAc.pdf`) |
