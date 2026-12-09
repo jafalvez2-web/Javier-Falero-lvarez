@@ -45,7 +45,7 @@ Javier aprende **un bloque cada vez** y con cada bloque se hacen sus apuntes. Ca
 1. **REACCIÓN GENERAL**: ecuación global con R, R', condiciones (medio, catalizador, reversible/irreversible).
 2. **MECANISMO**: paso a paso, con el estilo de colores de arriba y el nombre de cada paso (ataque nucleófilo, Int. prot., salida del grupo saliente…).
 3. **EJEMPLO RESUELTO**: una molécula concreta, con el mecanismo completo dibujado.
-4. **EJERCICIOS**: varios de dificultad creciente (predecir producto, dibujar mecanismo, elegir reactivo), con soluciones al final del bloque.
+4. **EJERCICIOS**: primero **los de clase** que manda Javier (se guardan en `organica/ejercicios/`), resueltos con su estilo; si hacen falta más, se añaden propios marcados como «(ejercicio extra, no de clase)». Soluciones al final del bloque.
 
 Al terminar cada **bloque** va un **RESUMEN**: tabla con todas las variantes que se pueden dar (sustrato → reactivo/condiciones → producto, reversibilidad, notas). Ejemplo para SNAc: cloruro, anhídrido, éster, amida, ácido × H₂O, OH⁻, ROH, NH₃/aminas, SOCl₂…
 

@@ -27,7 +27,7 @@ Javier va **bloque a bloque** (ver la tabla de bloques en `organica/README.md`).
 1. **REACCIÓN GENERAL**
 2. **MECANISMO**
 3. **EJEMPLO RESUELTO**
-4. **EJERCICIOS** (soluciones al final del bloque)
+4. **EJERCICIOS**: los de clase (`organica/ejercicios/`) primero; los propios, marcados «(ejercicio extra, no de clase)». Soluciones al final del bloque.
 
 y al final de cada bloque, un **RESUMEN** en tabla con todas las variantes (sustrato → reactivo/condiciones → producto).
 
