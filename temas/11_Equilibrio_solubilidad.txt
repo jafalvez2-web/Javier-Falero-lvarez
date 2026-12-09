@@ -1,0 +1,191 @@
+--- diapositiva 1
+[Tema 11. Solubilidad]
+Tema 11. Solubilidad 
+
+--- diapositiva 2
+[Tema 11. Solubilidad]
+Tema 11. Solubilidad
+1. Solubilidad. Producto de solubilidad. 
+2. Relación entre solubilidad y producto de solubilidad. 
+3. Efecto del ion común y efecto salino. 
+4. Precipitación fraccionada. 
+5. Solubilidad y pH. 
+
+--- diapositiva 3
+[Tema 11. Solubilidad]
+1. Solubilidad. Producto de solubilidad
+Para un sólido en equilibrio dinámico con sus especies en disolución se puede 
+establecer una expresión de la constante de equilibrio. La constante del producto de 
+solubilidad Kps es la constante para este equilibrio que se establece entre un soluto 
+sólido y sus iones en una disolución saturada.
+CaSO4(s)
+𝐾𝑝𝑠= 𝑎𝑆𝑂42− · 𝑎𝐶𝑎2+ ≈[Ca2+][SO4
+2-] = 9,1 × 10-6  a 25 °C  
+Ca2+(aq) + SO4
+2-(aq)
+𝐾𝑝𝑠
+Cuando las concentraciones en el equilibrio son muy pequeñas, las concentraciones 
+efectivas (actividades) son iguales a las concentraciones molares.
+La Kps, como otras constantes de equilibrio, depende de la temperatura.
+
+--- diapositiva 4
+[Tema 11. Solubilidad]
+1. Solubilidad. Producto de solubilidad
+Kps
+Soluto
+Equilibrio
+
+--- diapositiva 5
+[Tema 11. Solubilidad]
+2. Relación entre solubilidad y producto de solubilidad 
+Para un soluto en disolución, su solubilidad es la cantidad de ese soluto disuelto en 
+una disolución saturada a una temperatura dada. 
+La solubilidad se expresa en gramos de soluto en un litro de disolución saturada 
+mientras la solubilidad molar es la cantidad de moles de soluto en un litro de 
+disolución saturada. 
+Ambas están muy relacionadas con la Kps.
+MX (s)
+M+ (aq) + X-(aq)
+𝐾𝑝𝑠
+𝐾𝑝𝑠 = 𝑠2
+AgCl (s)
+Ag+ (aq) + Cl- (aq)
+𝐾𝑝𝑠
+𝐾𝑝𝑠 = 1,8 𝑥 10−10
+AgBr (s)
+Ag+ (aq) + Br- (aq)
+𝐾𝑝𝑠
+𝐾𝑝𝑠 = 5,0 𝑥 10−13
+El AgBr es menos soluble que el AgCl.
+
+--- diapositiva 6
+[Tema 11. Solubilidad]
+2. Relación entre solubilidad y producto de solubilidad 
+La comparación de solubilidades para un soluto en función de su valor de Kps sólo es 
+válida cuando los solutos en comparación tienen la misma estequiometría.
+Si son de diferente estequiometría MX y MX2, la relación entre solubilidades debe ser 
+calculada.
+MX (s)
+M+ (aq) + X-(aq)
+𝐾𝑝𝑠
+𝐾𝑝𝑠 = 𝑠2
+MX2 (s)
+M+ (aq) + 2 X-(aq)
+𝐾𝑝𝑠
+𝐾𝑝𝑠 = 𝑠(2𝑠)2
+AgCl (s)
+Ag+ (aq) + Cl- (aq)
+𝐾𝑝𝑠
+𝐾𝑝𝑠 = 1,8 𝑥 10−10
+Ag2CrO4 (s)
+2Ag+ (aq) + CrO4
+2-(aq)
+𝐾𝑝𝑠
+𝐾𝑝𝑠 = 1,1 𝑥 10−12
+La solubilidad del Ag2CrO4 es s = (Kps/4)1/3 = 6,5 x 10-5 M mientras para AgCl es 
+s = Kps
+1/2 = 1,3 x 10-5 M con lo que para el primero la solubilidad es mayor.
+
+--- diapositiva 7
+[Tema 11. Solubilidad]
+3. Efecto del ion común y efecto salino 
+La solubilidad de un compuesto iónico poco soluble disminuye en presencia de un 
+segundo soluto que proporcione un ion común: efecto del ion común. 
+Es una consecuencia de aplicar el principio de Le Chatelier (el equilibrio se desplaza 
+hacia la izquierda y el compuesto se hace más insoluble).
+KI (s)
+K+ (ac) + I̶ (ac)
+𝐾𝑝𝑠
+PbI2 (s)
+Pb2+ (ac) + 2 I̶ (ac)
+𝐾𝑝𝑠 = 𝑃𝑏2+ [𝐼−]2
+El equilibrio se desplaza 
+para formar más PbI2
+Reacciones 
+simultáneas
+
+--- diapositiva 8
+[Tema 11. Solubilidad]
+3. Efecto del ion común y efecto salino 
+El efecto salino produce un aumento de la solubilidad de un compuesto iónico poco 
+soluble en presencia iones no comunes. Las interacciones iónicas son importantes 
+incluso cuando un ion aparentemente no participa en el equilibrio.
+ 
+Aumentan las interacciones iónicas, lo que produce una disminución de los 
+coeficientes de actividad de los iones:
+Ag2CrO4 (s)
+2Ag+ (ac) + CrO4
+2-(ac)
+𝐾𝑝𝑠
+KNO3 (efecto salino)
+K2CrO4 (efecto ion común)
+Solubilidad Ag2CrO4
+Concentración sal
+KNO3 (efecto salino) 
+aumenta solubilidad
+K2CrO4 (efecto ion común) 
+disminuye la solubilidad
+𝐾𝑝𝑠= 𝑎𝐴· 𝑎𝐵= 𝐴𝐵𝛾𝐴𝛾𝐵
+Alta dilución: γA y γB = 1 → Kps = [A][B]
+Concentraciones elevadas: γA y γB < 1 → [A] y [B] 
+aumentan para cumplir Kps
+
+--- diapositiva 9
+[Tema 11. Solubilidad]
+4. Cristalización fraccionada 
+La mezcla de distintas disoluciones de iones diferentes puede dar lugar a la formación 
+de compuestos poco solubles que precipitan en la disolución. La precipitación 
+selectiva de iones en disolución se conoce como cristalización fraccionada. Esta 
+técnica nos permite separar iones en disolución y conocer la concentración de los 
+mismos una vez pesado el sólido formado.
+KI (ac)
+Pb(NO3)2 (ac)
+KNO3 (ac)
+PbI2 (s)
+Precipitación de PbI2
+
+--- diapositiva 10
+[Tema 11. Solubilidad]
+4. Cristalización fraccionada 
+La precipitación de un ion se da cuando la disolución alcanza la saturación. El cociente 
+de reacción Qps para el proceso nos indica si la disolución está no saturada, saturada o 
+sobresaturada.
+Qps se denomina generalmente producto iónico.
+1. La disolución está sobresaturada si Qps > Kps.
+2. La disolución está saturada si Qps = Kps.
+3. La precipitación no puede ocurrir si Qps < Kps.
+Se considera que la precipitación de un soluto es completa si precipita un 99,9% o más 
+de un ion determinado, quedando en disolución menos del 0,1%.
+La precipitación fraccionada es una técnica en la que dos o más iones en disolución, 
+todos ellos capaces de precipitar con un reactivo común, se separan mediante ese 
+reactivo: se añade suficiente reactivo para que un ion precipite mientras que el otro o 
+los otros permanecen en disolución.
+
+--- diapositiva 11
+[Tema 11. Solubilidad]
+4. Cristalización fraccionada 
+AgI(s)  Ag+(aq) + I-(aq)
+Mezclamos AgNO3(aq) y KI(aq) para obtener una disolución que tiene [Ag+] = 
+0,010 M e [I-] = 0,015 M. ¿La disolución será saturada, supersaturada o no 
+saturada?
+Q = [Ag+][l-] = (0,010)(0,015) = 1,5 × 10-4 > Kps 
+Kps = [Ag+][I-] = 8,5 × 10-17 
+
+--- diapositiva 12
+[Tema 11. Solubilidad]
+5. Solubilidad y pH 
+Si el soluto poco soluble es una base o un ácido, el pH de la disolución puede afectar a 
+la solubilidad de una sal. Especialmente cuando el anión es la base conjugada de un 
+ácido débil o el ion hidróxido.
+El hidróxido de magnesio Mg(OH)2 es muy insoluble en agua. Sin embargo, los iones 
+hidróxidos reaccionan con los iones hidronio para formar agua lo que favorece la 
+solubilidad ya que desplaza el equilibrio:
+Mg(OH)2 + 2 H3O+
+Mg2+ (ac) + 4 H2O (l)
+Kps = 1,8 × 10-11
+K' = (1/Kw)2
+El Mg(OH)2 es muy soluble en medio ácido
+Mg(OH)2 (s) 
+Mg2+ (ac) + 2 OH-(ac)
+2 OH-(ac) + 2 H3O+(ac)            4 H2O (l)
+K = Kps(1/Kw)2 = 1.8 x 1017

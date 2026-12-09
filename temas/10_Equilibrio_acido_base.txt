@@ -1,0 +1,744 @@
+--- diapositiva 1
+[Tema 10. Equilibrio ácido-base]
+Tema 10. Equilibrio 
+ácido-base
+ 
+
+--- diapositiva 2
+[Tema 10. Equilibrio ácido-base]
+Tema 10. Equilibrio ácido-base
+1. Teoría de Arrhenius. Conductividad. Hidrólisis.
+2. Teoría de Brönsted y Lowry. Autoionización y escala de pH.
+3. Fuerza de ácidos y bases. Ejemplos.
+4. Ácidos polipróticos. Hidrólisis.
+5. Ácidos y bases de Lewis. 
+6. Disoluciones reguladoras. Tampones fisiológicos. 
+7. Reacciones de neutralización y curvas de valoración.
+
+--- diapositiva 3
+[Tema 10. Equilibrio ácido-base]
+1. Teoría de Arrhenius. Conductividad. Hidrólisis
+La teoría de Arrhenius afirma que los compuestos electrolitos se disocian en 
+disolución acuosa para dar iones que son los responsables de la conductividad de las 
+disoluciones acuosas.
+La reacción de los electrolitos con el agua es una reacción de hidrólisis. En la teoría de 
+Arrhenius un ácido es un electrolito que por hidrólisis produce iones H+ (H3O+), 
+mientras una base es un electrolito que por hidrólisis produce iones OH-.
+HCl (g)
+NaOH (s)
+ácido
+base
+H2O
+H+ (ac) + Cl-(ac)
+Na+ (ac) + OH-(ac)
+H2O
+Una reacción de neutralización consiste en la formación de una sal y la combinación 
+de iones hidrógeno e iones hidróxido para formar agua.
+HCl (g) + NaOH (s)
+H2O
+Cl- (ac) + Na+ (ac) + H2O
+
+--- diapositiva 4
+[Tema 10. Equilibrio ácido-base]
+1. Teoría de Arrhenius. Conductividad. Hidrólisis 
+La teoría de Arrhenius solo se puede aplicar en disolución acuosa. Además, no puede 
+explicar los comportamientos de las sustancias anfóteras que pueden actuar como 
+bases o ácidos.
+Disoluciones de H2PO4
+- o HCO3
+- pueden actuar como
+ácidos o como bases
+Tampoco puede explicar cómo algunas sustancias generan iones hidroxilo aunque no 
+los contengan.
+Las disoluciones de NaOCl o NH3 son básicas
+
+--- diapositiva 5
+[Tema 10. Equilibrio ácido-base]
+2. Teoría de Brönsted y Lowry. Autoionización y escala de pH 
+La teoría de Brönsted y Lowry afirma que las reacciones ácido-base se deben al 
+intercambio de protones entre un ácido (dador de protones) y una base (aceptor de 
+protones) en cualquier medio. Cuando un ácido pierde un protón se convierte en su 
+base conjugada. En el caso de una base, en su ácido conjugado.
+ 
+Una sustancia anfótera puede actuar como ácido o como base.
+Una sustancia anfiprótica puede ceder o aceptar un protón.  
+NH3 + H2O         NH4
++ + OH-
+base
+ácido
+ácido
+conjugado
+base 
+conjugada
+La reacción de hidrólisis es una reacción ácido-base con el agua (que actúa como base 
+o como ácido). 
+CH3COOH + NH3
+H2O
+CH3COO- + NH4
++
+H3O+ + OH-
+H2O + H2O
+Una reacción de neutralización consiste en la combinación de un ácido y una base 
+para dar un ácido conjugado y una base conjugada. 
+
+--- diapositiva 6
+[Tema 10. Equilibrio ácido-base]
+2. Teoría de Brönsted y Lowry. Autoionización y escala de pH 
+NH3 + H2O           NH4
++ + OH-
+base
+ácido
+ácido
+conjugado
+base 
+conjugada
+𝐾𝑎= 𝐶𝐻3𝐶𝑂2
+−[𝐻3𝑂+] 
+[𝐶𝐻3𝐶𝑂2𝐻]
+CH3COOH +  H2O           CH3COO- + H3O+
+ácido
+base
+ácido
+conjugado
+base 
+conjugada
+𝐾𝑏= 𝑁𝐻4
++ [𝑂𝐻−] 
+[𝑁𝐻3]
+𝐾𝑏= 1.8 𝑥 10−5
+𝐾𝑎= 1.8 𝑥 10−5
+Las constantes de equilibrio se denominan constantes de disociación ácida o básica.
+
+--- diapositiva 7
+[Tema 10. Equilibrio ácido-base]
+2. Teoría de Brönsted y Lowry. Autoionización y escala de pH 
+Si el ácido o la base son electrolitos fuertes, el equilibrio está totalmente desplazado a 
+la derecha (Ka o Kb elevados). 
+De esta forma, un ácido fuerte tiene una base conjugada muy débil y una base fuerte 
+tiene un ácido conjugado muy débil.
+HCl (ac) + H2O (l)
+H3O+ (ac) + Cl-(ac)
+ácido fuerte
+base conjugada 
+muy débil
+En un equilibrio ácido-base, el sentido favorecido de la reacción es la transferencia de 
+protón desde el miembro más fuerte al más débil de un par conjugado ácido-base. 
+Para conocer el sentido de una reacción ácido-base, es necesaria una tabla en la que 
+se ordenen los ácidos y bases en función de su fuerza (valor de pKa).
+base conjugada 1 + ácido conjugado 2
+ácido 1 + base 2
+Reacción 
+irreversible
+
+--- diapositiva 8
+[Tema 10. Equilibrio ácido-base]
+2. Teoría de Brönsted y Lowry. Autoionización y escala de pH 
+Ácidos
+Bases conjugadas
+aumento de acidez
+aumento de basicidad
+
+--- diapositiva 9
+[Tema 10. Equilibrio ácido-base]
+2. Teoría de Brönsted y Lowry. Autoionización y escala de pH 
+Autoionización del agua
+Debido a que el agua actúa como ácido y base (anfótero) contiene una concentración 
+de iones. Esto se debe a la autoionización del agua y hace que en agua puro exista una 
+concentración de iones hidroxilo e hidronio. Esa concentración es muy baja, pero 
+produce una conductividad medible 0,055 μS · cm-1.
+H2O + H2O
+H3O+ (ac) + OH- (ac)
+La constante de equilibrio que resulta se denomina constante de autoionización del 
+agua (también llamado producto iónico del agua) y se simboliza por Kw. 
+Se debe tener en cuenta en todas las disoluciones acuosas. Como constante de 
+equilibrio depende de la temperatura.
+𝐾𝑤= 𝐻3𝑂+ 𝑂𝐻−= 1.0 𝑥 10−14
+Producto iónico del agua
+𝐻3𝑂+ = 𝑂𝐻−= 1.0 𝑥 10−7 𝑀 
+
+--- diapositiva 10
+[Tema 10. Equilibrio ácido-base]
+2. Teoría de Brönsted y Lowry. Autoionización y escala de pH 
+Escala de pH
+El pH es una medida de la acidez o basicidad de 
+una disolución. Por definición el pH y el pOH se 
+establecen como:
+𝑝𝐻= −log[𝐻3𝑂+]
+Debido a la autoionización del agua, el pH del 
+agua pura es siete. También se pueden definir: 
+𝑝𝐾𝑊= −log(𝐾𝑊)
+En condiciones normales, pKw = −log (1,0 x 10−14) = 14,0. 
+𝑝𝐾𝑊= 𝑝𝐻+ 𝑝𝑂𝐻
+𝑝𝑂𝐻= −log[𝑂𝐻−]
+Ácido de baterías
+Jugos gástricos
+Zumo de limón, vinagre
+Zumo de naranja, coca-cola
+Lluvia ácida
+Lago ácido
+Plátanos
+Lluvia limpia
+Lago saludable
+Leche
+Agua pura
+Agua de mar, huevos
+Bicarbonato sódico
+Leche de magnesia
+Amoníaco
+Jabón
+Lejía
+Desatascador
+pH = 0
+pH = 1
+pH = 2
+pH = 3
+pH = 4
+pH = 5
+pH = 6
+pH = 7
+pH = 8
+pH = 9
+pH = 10
+pH = 12
+pH = 11
+pH = 13
+pH = 14
+
+--- diapositiva 11
+[Tema 10. Equilibrio ácido-base]
+3. Fuerza de los ácidos y bases 
+Ácidos y bases fuertes
+La concentración de hidronio, [H3O+], en una disolución acuosa de un ácido fuerte (o 
+de una base fuerte) se considera la que procede del ácido fuerte (o de la base) como 
+única fuente. 
+La contribución de la autoionización del H2O se desprecia a menos que la disolución 
+sea muy diluida (~10-7 M o menor).
+Ácidos fuertes
+Bases fuertes
+
+--- diapositiva 12
+[Tema 10. Equilibrio ácido-base]
+Puntos a considerar
+•
+¿Cuáles son las principales especies en disolución?
+ 
+Normalmente, si es un ácido [AH], [A-] y [H3O+] (despreciamos [OH-])
+ 
+Si es una base, [BOH], [B+] y [OH-] (despreciamos [H3O+])
+•
+¿Cuáles son las reacciones químicas que las producen?
+AH  A- + H+   →  Ka
+H2O  H+ + OH- → KW
+•
+¿Hay alguna reacción que se pueda despreciar?
+ 
+Salvo si el ácido (o la base) está muy diluido o es tan débil como el agua, se puede 
+despreciar la autoionización del agua.
+•
+¿Se puede hacer alguna simplificación?
+ 
+Si [AH]0 ≥ 100·Ka podemos suponer que el ácido permanece prácticamente sin ionizar, 
+de manera que [AH]0-x ≈ [AH]0.
+•
+¿La respuesta es razonable?
+Se supone que una aproximación es adecuada si x/[AH]0 es menor que 0,05 (α < 5%).
+El pH de un ácido debe ser menor que 7 y el de una base mayor que 7, etc.
+3. Fuerza de los ácidos y bases 
+
+--- diapositiva 13
+[Tema 10. Equilibrio ácido-base]
+3. Fuerza de los ácidos y bases 
+Ácidos y bases débiles
+Para ácidos débiles, la concentración de hidronio ([H3O+]) viene determinada por la 
+expresión de la constante de disociación ácida. 
+Ácidos débiles
+Ka
+pKa
+El pH de la disolución debe ser inferior a siete.
+
+--- diapositiva 14
+[Tema 10. Equilibrio ácido-base]
+3. Fuerza de los ácidos y bases 
+Ácidos y bases débiles
+Para bases débiles, la concentración de hidronio ([H3O+]) viene determinada por la 
+expresión que relaciona la concentración de hidronio e hidroxilo y la constante de 
+autoionización del agua.
+Bases débiles
+Kb
+pKb
+𝑝𝐻= 14 −𝑝𝑂𝐻
+El pH de la disolución debe ser superior a siete
+
+--- diapositiva 15
+[Tema 10. Equilibrio ácido-base]
+3. Fuerza de los ácidos y bases 
+Ácidos y bases débiles
+En toda reacción ácido-base débiles hay que tener presente la autoionización del 
+agua.
+H2O + H2O
+H3O+ (ac) + OH- (ac)
+AH + H2O
+H3O+ (ac) + A- (ac)
+Ka
+KW
+Dado que KW tiene un valor muy pequeño, suele despreciarse excepto cuando el 
+ácido (o la base) está muy diluido o es tan débil como el agua. 
+En estos casos sí hay que tener en cuenta la constante de disociación del agua.
+
+--- diapositiva 16
+[Tema 10. Equilibrio ácido-base]
+3. Fuerza de los ácidos y bases 
+Ácidos y bases débiles
+El grado de disociación (α) de un ácido o base se define como la cantidad de ácido que 
+se ha disociado ([A-] = [H3O+]) respecto a la cantidad inicial [AH]0. 
+AH + H2O
+H3O+ (ac) + A- (ac)
+Ka
+Cuando el grado de disociación es inferior al 5% se puede asumir que la concentración 
+de ácido en el equilibrio es igual a la inicial [AH]0 ≈ [AH]eq. 
+Para un ácido débil el grado de ionización aumenta al aumentar la dilución del ácido.
+𝛼= [𝐻3𝑂+]
+[𝐴𝐻]0
+𝛼(%) = [𝐻3𝑂+]
+[𝐴𝐻]0
+· 100
+
+--- diapositiva 17
+[Tema 10. Equilibrio ácido-base]
+4. Ácidos polipróticos. Hidrólisis 
+Ácidos polipróticos
+Son ácidos que poseen dos o más hidrógenos ionizables por lo que presentan varias 
+especies en equilibrio relacionadas mediante constantes de disociación ácidas.
+Ácidos débiles
+Ka
+pKa
+
+--- diapositiva 18
+[Tema 10. Equilibrio ácido-base]
+4. Ácidos polipróticos. Hidrólisis 
+Ácidos polipróticos
+Los ácidos polipróticos presentan varias especies en disolución:
+H2A (ac)+ H2O H3O+ (ac) + HA- (ac)
+Ka1 
+HA- (ac)+ H2O H3O+ (ac) + A2- (ac)
+Ka2
+En base a los valores de las constantes de disociación se puede hacer varias 
+simplificaciones que facilitan el cálculo:
+1. Ka1 >> Ka2, por lo que la concentración de H3O+ se debe fundamentalmente a la 
+primera etapa de la ionización.  
+2. Las concentraciones obtenidas están en el equilibrio y pueden sustituirse 
+directamente en las otras ecuaciones.
+3. No se puede buscar la ecuación neta y resolver el equilibrio.
+
+--- diapositiva 19
+[Tema 10. Equilibrio ácido-base]
+4. Ácidos polipróticos. Hidrólisis 
+Hidrólisis de sales
+La reacción de sales con agua puede generar equilibrios ácido-base dependiendo del 
+carácter ácido o básico de los iones que se forman en disolución.
+NH4Cl (ac)+ H2O
+NH3 (ac) + H3O+ (ac) + Cl-(ac)
+𝐾𝑎= 𝑁𝐻3 [𝐻3𝑂+] 
+[𝑁𝐻4
++]
+= 𝑁𝐻3 [𝑂𝐻−][𝐻3𝑂+] 
+[𝑁𝐻4
++][𝑂𝐻−]
+= 𝐾𝑊
+𝐾𝑏
+La disolución de una sal de NH4Cl produce iones NH4
++ que son ácidos y que por tanto 
+generan una disolución ácida. La concentración de hidronio puede relacionarse con la 
+Kb del amoniaco acuoso.
+𝑝𝐾𝑎 + 𝑝𝐾𝑏= 𝑝𝐾𝑤
+ácido débil
+base débil
+
+--- diapositiva 20
+[Tema 10. Equilibrio ácido-base]
+4. Ácidos polipróticos. Hidrólisis 
+Hidrólisis de sales
+En general, se puede establecer:
+1. Las sales procedentes de la neutralización de un ácido fuerte y una base fuerte no 
+hidrolizan. La disolución tiene un pH de 7.
+2. Las sales procedentes de la neutralización de una base fuerte y un ácido débil 
+hidrolizan: pH > 7.
+3. Las sales procedentes de la neutralización de un ácido fuerte y una base débil 
+hidrolizan: pH < 7.
+4. Las sales procedentes de ácidos débiles y bases débiles hidrolizan: El pH depende 
+de Ka y de Kb.
+
+--- diapositiva 21
+[Tema 10. Equilibrio ácido-base]
+5. Ácido y bases de Lewis
+La teoría de Lewis (1923) de ácido y bases define las reacciones ácido-base como una 
+transferencia de un par de electrones desde una base (dador de electrones) a un 
+ácido (aceptor de electrones). 
+La reacción entre un ácido Lewis y una base Lewis conduce a la reacción de un enlace 
+covalente coordinado formando aductos de Lewis. 
+Los ácidos, según Lewis, deben su carácter ácido a su octeto de electrones 
+incompleto, mientras las bases, tienen carácter básico debido a la presencia de pares 
+de electrones sin compartir.
+aducto de Lewis
+base
+ácido
+
+--- diapositiva 22
+[Tema 10. Equilibrio ácido-base]
+5. Ácido y bases de Lewis
+Todas las sustancias ácidos o bases según las teorías de Arrhenius o Bronsted-Lowry, 
+también son ácidos o bases en la teoría de Lewis. La primera es un caso particular de 
+la segunda, donde el H+ actúa como ácido de Lewis.
+La teoría de Lewis amplia el concepto a otras especies químicas como BF3, un ácido de 
+Lewis pero no de Bronsted. 
+Muchos ácidos de Lewis actúan como catalizadores en reacciones orgánicas como 
+FeCl3 ó AlCl3 en reacciones de Friedel-Crafts.
+Al2O3 (s) + 3 HCl (ac)
+Al2O3 (s) + 2 NaOH (ac) + 3 H2O (l)
+AlCl3 (ac) + 3 H2O (l)
+2 Na[Al(OH)4] (ac)
+También existen sustancias de Lewis anfóteras (por ejemplo, el óxido de aluminio 
+Al2O3).
+
+--- diapositiva 23
+[Tema 10. Equilibrio ácido-base]
+6. Disoluciones reguladoras. Tampones fisiológicos
+El efecto del ion común describe el efecto en un equilibrio por la presencia de una 
+segunda sustancia que proporciona iones que pueden participar en ese equilibrio. 
+Se dice que los iones añadidos son comunes al equilibrio.
+HCl (ac) + H2O (ac)
+CH3CO2H (ac) + H2O (ac)
+Cl- (ac) + H3O+ (ac)
+CH3CO2
+- (ac) + H3O+ (ac)
+Efecto ion común
+El efecto del ion común, según el principio de Le Châtelier, es disminuir 
+considerablemente la ionización de un electrolito débil por la adición de un ion que es 
+producto de dicha ionización.
+El equilibrio se 
+desplaza a la 
+izquierda
+
+--- diapositiva 24
+[Tema 10. Equilibrio ácido-base]
+6. Disoluciones reguladoras. Tampones fisiológicos
+Las disoluciones reguladoras (tampón químico) son disoluciones cuyo valor de pH 
+cambia muy ligeramente con la adición de pequeñas cantidades de un ácido o una 
+base. 
+Las disoluciones reguladoras comunes consisten en una mezcla de:
+1. Un ácido débil y su base conjugada.
+2. Una base débil y su ácido conjugado.
+Las disoluciones reguladoras utilizan el efecto ion común para neutralizar otros ácidos 
+o bases presentes en el medio tal que el pH final varía muy poco.
+CH3CO2H (ac) + H2O (ac)
+CH3CO2
+- (ac) + H3O+ (ac)
+CH3CO2Na (ac)
+CH3CO2
+- (ac) + Na+ (ac)
+El ion común acetato disminuye la cantidad de iones hidronio en el medio y aumenta 
+la cantidad de ácido.
+
+--- diapositiva 25
+[Tema 10. Equilibrio ácido-base]
+6. Disoluciones reguladoras. Tampones fisiológicos
+El pH de las disoluciones reguladoras se puede obtener mediante la ecuación de 
+Henderson-Hasselbalch y se expresa (para un ácido/base conjugada) como:
+𝑝𝐻= 𝑝𝐾𝑎+ log [𝑏𝑎𝑠𝑒 𝑐𝑜𝑛𝑗𝑢𝑔𝑎𝑑𝑎]0
+[á𝑐𝑖𝑑𝑜]0
+El uso de esta ecuación está limitado a: 
+[base conjugada]0 > 100·Ka y [ácido]0 > 100·Ka. 
+0.1 < [𝑏𝑎𝑠𝑒 𝑐𝑜𝑛𝑗𝑢𝑔𝑎𝑑𝑎]0
+[á𝑐𝑖𝑑𝑜]0
+< 10
+Es útil solo en un rango de concentraciones.
+
+--- diapositiva 26
+[Tema 10. Equilibrio ácido-base]
+6. Disoluciones reguladoras. Tampones fisiológicos
+Para prepara una disolución reguladora se debe conocer el pH al cual se quiere 
+trabajar y seguir una serie de pasos:
+1. Selecciona un ácido débil con un pKa próximo al deseado 
+2. Calcula la razón [𝑏𝑎𝑠𝑒 𝑐𝑜𝑛𝑗𝑢𝑔𝑎𝑑𝑎]
+[á𝑐𝑖𝑑𝑜]
+ necesaria para dar el pH deseado
+3. Calcula las concentraciones necesarias de ácido y su base conjugada
+Preparar una disolución reguladora
+
+--- diapositiva 27
+[Tema 10. Equilibrio ácido-base]
+Hay varios métodos de  preparación de disoluciones amortiguadoras:
+•
+Mezclar ácido y base conjugada  para obtener el pH requerido.
+•
+Partir de una disolución de ácido débil y añadir una base fuerte (p. ej NaOH) para 
+formar parcialmente base conjugada.
+•
+Partir de una disolución de sal de ácido débil y añadir un ácido fuerte (p. ej HCl) para 
+formar parcialmente el ácido débil.
+•
+Mezclar base y ácido conjugado para obtener el pH requerido.
+•
+Partir de una disolución de base débil y añadir un ácido fuerte (p. ej HCl) para formar 
+parcialmente ácido conjugado.
+•
+Partir de una disolución de sal de base débil y añadir una base fuerte (p. ej NaOH) 
+para formar parcialmente la base débil.
+7. Disoluciones reguladoras. Tampones fisiológicos.
+
+--- diapositiva 28
+[Tema 10. Equilibrio ácido-base]
+6. Disoluciones reguladoras. Tampones fisiológicos
+Si a una disolución reguladora ácido/base conjugada se le añade: 
+1. un ácido, éste neutralizará parcialmente la base conjugada formando más ácido 
+débil. La concentración de ácido aumenta, la concentración base conjugada 
+disminuye.
+2. una base, ésta neutralizará parcialmente el ácido débil formando más base 
+conjugado. La concentración de ácido disminuye, la concentración base conjugada 
+aumenta.
+Las nuevas concentraciones de ácido y base conjugada se pueden conocer a partir de 
+la concentración de base o ácido añadida. La ecuación de Henderson-Hasselbalch nos 
+da el valor del nuevo valor de pH.
+Cálculo de los cambios en las  disoluciones reguladoras
+
+--- diapositiva 29
+[Tema 10. Equilibrio ácido-base]
+6. Disoluciones reguladoras. Tampones fisiológicos
+La capacidad reguladora es la cantidad de ácido o base que una disolución puede 
+neutralizar sin que se produzca una variación apreciable de su pH (aproximadamente 
+en una unidad).
+La máxima capacidad reguladora se consigue cuando la concentración de un ácido 
+débil y su base conjugada se mantienen altas y aproximadamente iguales entre sí.
+El intervalo de regulación es el intervalo de pH en el que una disolución reguladora 
+neutraliza eficazmente los ácidos y bases añadidos y mantiene un pH prácticamente 
+constante. 
+Se considera un intervalo de 2 unidades de pH con respecto al pKa: 
+de pKa-1 a pKa +1.
+Capacidad reguladora de las  disoluciones reguladoras
+𝑝𝐾𝑎−1 < 𝑝𝐻< 𝑝𝐾𝑎+ 1
+
+--- diapositiva 30
+[Tema 10. Equilibrio ácido-base]
+6. Disoluciones reguladoras. Tampones fisiológicos
+Muchas biomoléculas solo toleran fluctuaciones mínimas en el pH. Dado el bajo grado 
+de ionización del H2O, una pequeña cantidad de ácido o de base hace que el pH varíe 
+considerablemente, llegando a niveles de pH en los cuales las biomoléculas no 
+podrían cumplir sus funciones. Por esta razón los líquidos fisiológicos contienen 
+tampones que, a diferencia del agua, mantienen el pH constante.
+Tampones fisiológicos
+Existen tampones de gran importancia en el organismo:
+1.- Inorgánicos: 
+Tampón bicarbonato: CO2 + H2O → H2CO3  HCO3
+- + H+
+ 
+ 
+Tampón fosfático:  H2PO4
+-  HPO4
+2- + H+
+2.- Orgánicos: 
+Tampón hemoglobina:    HbO2  HbO2
+- / Hb-H  Hb- + H+
+ 
+ 
+Aminoácidos y proteínas 
+
+--- diapositiva 31
+[Tema 10. Equilibrio ácido-base]
+7. Aplicaciones de la química ácido-base
+El cambio de pH de una disolución puede manifestarse por el cambio de color de 
+ciertas moléculas conocidas como indicadores de pH. Estas moléculas se caracterizan 
+por tener colores diferentes en su estado ácido  (HIn) y base (In-).
+Indicadores ácido-base
+In- (ac)+ H3O+
+HIn (ac) + H2O 
+color 1
+color 2
+El indicador debe añadirse a la disolución en pequeña proporción ya que interviene en 
+el equilibrio ácido-base. En todo indicador los cambios de color deben ser claros. Si el 
+90% o más de un indicador se encuentra en la forma ácida HIn, la disolución tomará el 
+color del ácido. Si el 90% o más se encuentra en la forma In-, la disolución toma el 
+color de la base. El color intermedio se observa entre estos dos estados.
+pH = 0-8.2
+pH = 8.2 -12
+
+--- diapositiva 32
+[Tema 10. Equilibrio ácido-base]
+7. Aplicaciones de la química ácido-base
+Indicadores ácido-base
+El pH al que el color cambia depende del pKa de cada indicador
+Indicadores comunes
+
+--- diapositiva 33
+[Tema 10. Equilibrio ácido-base]
+7. Aplicaciones de la química ácido-base
+Reacciones de neutralización y curvas de valoración
+Mediante la valoración ácido-base se consigue determinar concentraciones 
+desconocidas de disoluciones a partir de otras disoluciones cuya concentración se 
+conoce.
+En toda reacción de neutralización tenemos:
+1. Valorante: La disolución conocida que se añade a la disolución de concentración 
+desconocida.
+2. Punto de equivalencia: punto de la reacción en el que se habrán consumido tanto 
+el ácido como la base y ninguno de los dos se encuentra en exceso. En este punto 
+se da que los moles de ácido y base están en proporción estequiométrica.
+3. Punto final: punto en el que el indicador cambia de color.
+4. Curva de valoración: Gráfico del pH frente al volumen añadido de valorante.
+
+--- diapositiva 34
+[Tema 10. Equilibrio ácido-base]
+7. Aplicaciones de la química ácido-base
+Reacciones de neutralización y curvas de valoración
+Valoración de un ácido fuerte con una base fuerte. Inicialmente el pH tiene un valor 
+bajo. El pH cambia lentamente hasta justo cerca del punto de equivalencia. En el 
+punto de equivalencia del pH aumenta muy bruscamente por la adición de 
+solamente 0,10 ml de base. El pH de nuevo aumenta, pero solo ligeramente.
+Volumen añadido (base)
+pH
+HCl
+7
+Punto de equivalencia
+VNaOH
+Punto final (fenolftaleína)
+Punto de
+equivalencia
+Exceso de base
+Moles añadidos (base)
+Moles
+nNaOH
+HCl + NaOH → NaCl + H2O
+HCl
+NaCl
+NaOH
+n0
+n0
+
+--- diapositiva 35
+[Tema 10. Equilibrio ácido-base]
+7. Aplicaciones de la química ácido-base
+Reacciones de neutralización y curvas de valoración
+Valoración de un ácido débil con una base fuerte: Se da una primera reacción de 
+neutralización y después se establece un equilibrio ácido-base que depende de la 
+especie más abundante.
+Moles añadidos (base)
+Moles
+nNaOH
+CH3COOH + NaOH → CH3COONa + H2O
+[ AcOH + NaOH → AcO ̶ + Na+ + H2O ]
+AcOH
+AcONa
+NaOH
+1) Punto inicial: 
+Solo hay AcOH antes del equilibrio:  
+AcOH + H2O  AcO ̶ + H3O+, Ka
+2) Punto de semiequivalencia:
+Hay igual concentración de AcOH que de AcO ̶ 
+Disolución reguladora, pH = pKa
+n0
+n0
+n0/2
+1
+2
+3
+3) Punto se equivalencia:
+Todo el AcOH se ha convertido en AcO ̶ 
+Reacción de hidrólisis:
+AcO ̶ + H2O  AcOH + OH ̶ , Kb = KW/Ka
+Exceso de base
+
+--- diapositiva 36
+[Tema 10. Equilibrio ácido-base]
+7. Aplicaciones de la química ácido-base
+Reacciones de neutralización y curvas de valoración
+Valoración de un ácido débil con una 
+base fuerte. 
+1. El pH inicial es bajo debido al ácido 
+débil.
+2. El pH cambia lentamente porque 
+se 
+está 
+formando 
+la 
+base 
+conjugada: se está formando una 
+disolución reguladora (pH = pKa). 
+3. Cuando la disolución pierde la 
+capacidad reguladora, el pH de 
+aumenta rápidamente, debido al 
+exceso de base conjugada (punto 
+de equivalencia). 
+4. A partir de ese punto, el pH 
+depende solo de la cantidad de 
+base que queda sin reaccionar.
+Volumen base
+pH
+CH3CO2H
+7.2
+Punto de equivalencia
+VNaOH
+Punto final (fenolftaleína)
+CH3CO2Na
+4.8
+pH = pKa
+1
+2
+3
+Los volúmenes de base 
+necesarios para llegar a 
+cada punto se calculan por 
+estequiometría
+
+--- diapositiva 37
+[Tema 10. Equilibrio ácido-base]
+7. Aplicaciones de la química ácido-base
+Reacciones de neutralización y curvas de valoración
+Valoración de un ácido débil poliprótico con una base fuerte: Se van acumulando 
+curvas de valoración a medida que se pierden los protones más ácidos.
+Moles añadidos (base)
+AH2 + NaOH → AH ̶ + H2O + Na+ (Primera desprotonación)
+AH ̶  + NaOH → A= + H2O + Na+ (Segunda desprotonación)
+Moles
+nNaOH
+AH2
+AH ̶ 
+NaOH
+n0
+n0
+n0/2
+1
+2
+3
+Exceso de base
+AH=
+2n0
+3/2·n0
+4
+5
+
+--- diapositiva 38
+[Tema 10. Equilibrio ácido-base]
+7. Aplicaciones de la química ácido-base
+Reacciones de neutralización y curvas de valoración
+Valoración de un ácido débil poliprótico con una base fuerte: Se van acumulando 
+curvas de valoración a medida que se pierden los protones más ácidos.
+AH2 + NaOH → AH ̶  + H2O + Na+ (Primera desprotonación)
+AH ̶  + NaOH → A= + H2O + Na+ (Segunda desprotonación)
+1) Punto inicial: Solo hay AH2 antes del equilibrio: AH2 + H2O  AH ̶ + H3O+, Ka1
+2) Primer punto de semiequivalencia: Hay igual concentración de AH2 que de AH ̶ 
+Disolución reguladora, pH = pKa1
+3) Primer punto de equivalencia: Todo el AH2 es ahora AH ̶ 
+Sal ácida: pH = (pKa1 + pKa2) / 2
+4) Segundo punto de semiequivalencia: Hay igual concentración de AH ̶ que de A=.
+Disolución reguladora, pH = pKa2
+5) Segundo punto de equivalencia: Todo el AH2 es ahora A=.
+Equilibrio de hidrólisis: A= + H2O  AH ̶ + OH ̶ , Kb = KW / Ka2 
+
+--- diapositiva 39
+[Tema 10. Equilibrio ácido-base]
+7. Aplicaciones de la química ácido-base
+pH
+V
+5
+4
+3
+2
+1
