@@ -270,6 +270,19 @@ def semi(h, k=1):
 
 
 # ---------------------------------------------------------------- reacciones de cada problema
+def repetidos(suma):
+    """especies (sin contar e⁻) que salen a los dos lados de una suma sin simplificar"""
+    def lado(s):
+        d = {}
+        for p in s.split(' + '):
+            m = re.match(r'^(\d+)\s+(.*)$', p.strip())
+            c, e = (int(m.group(1)), m.group(2)) if m else (1, p.strip())
+            d[e] = d.get(e, 0) + c
+        return d
+    iz, de = (lado(x) for x in suma.split(' → '))
+    return [(e, iz[e], de[e]) for e in iz if e in de and e != 'e⁻']
+
+
 def redox(da, red, ox, kr, ko, suma, final, extra=(), rel=''):
     """da: lo que dice el enunciado; red/ox: claves; kr/ko: multiplicadores; suma: suma sin simplificar;
     final: iónica simplificada; extra: [(texto, ecuación)] (neutras, básico...); rel: relación que uso"""
@@ -284,18 +297,39 @@ def redox(da, red, ox, kr, ko, suma, final, extra=(), rel=''):
     L.append('')
     if not (kr == ko == 1):
         L += [f'- {mult(H[red]["fin"], kr)}', f'- {mult(H[ox]["fin"], ko)}', '']
-    L.append(f'*Sumo y tacho los {mcm} e⁻' + (' (y junto o tacho lo que sale repetido a los dos lados)' if suma != final else '') + ':*')
+    L.append(f'*Sumo las dos semirreacciones:* pongo todo lo de la izquierda junto y todo lo de la derecha junto. Los {mcm} e⁻ están a los dos lados (los que se pierden son los que se ganan), así que se tachan.')
     L.append('')
-    if suma != final:
-        L += [f'- Sin simplificar: {suma}', '']
+    L += [f'- Al sumar queda: {suma}', '']
+    rep = repetidos(suma)
+    if rep:
+        L.append('*Simplifico:* hay especies que salen **a los dos lados** de la flecha. Se tachan como en una resta, igual que si entras con 16 € y sales con 10 €: en realidad has gastado 6 €.')
+        L.append('')
+        for esp, a, b in rep:
+            if a > b:
+                L.append(f'- **{esp}:** hay {a} a la izquierda y {b} a la derecha → tacho {b} de cada lado → quedan **{a-b} {esp} a la izquierda**.')
+            elif b > a:
+                L.append(f'- **{esp}:** hay {a} a la izquierda y {b} a la derecha → tacho {a} de cada lado → quedan **{b-a} {esp} a la derecha**.')
+            else:
+                L.append(f'- **{esp}:** hay {a} a cada lado → se van todos.')
+        L.append('')
+    else:
+        L.append('*¿Hay que simplificar?* **No:** ninguna especie sale a la vez a la izquierda y a la derecha de la flecha, así que no hay nada que tachar. La ecuación queda así:')
+        L.append('')
     L += [f'**{final}**', '']
     assert ajustada(final), final
+    neutra = [x for x in extra if 'neutra' in x[0].lower()]
     for t, ec in extra:
+        if 'neutra' in t.lower():
+            L.append('*¿Por qué aquí sí paso a especies neutras?* Porque el enunciado lo pide («especies neutras», «sales neutras»), o porque me preguntan cuánto **ácido** hace falta. Lo que hago es volver a poner los iones espectadores de cada frasco (K⁺, SO₄²⁻, NO₃⁻…), **los mismos a los dos lados**, y juntarlos en sustancias enteras.')
+            L.append('')
         L.append(f'*{t}*')
         L.append('')
         if ec:
             assert ajustada(ec), ec
             L += [f'**{ec}**', '']
+    if not neutra:
+        L.append('*¿Paso a especies neutras?* **No hace falta:** el enunciado no lo pide y lo que me preguntan sale igual con la ecuación iónica (la relación entre las especies que reaccionan no cambia). Solo se pasa a neutras cuando lo piden o cuando hay que calcular cuánto ácido hace falta.')
+        L.append('')
     L.append(f'*Compruebo:* átomos y cargas iguales a los dos lados ✓')
     L.append('')
     if rel:

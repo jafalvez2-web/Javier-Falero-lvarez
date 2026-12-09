@@ -27,11 +27,17 @@ Ajuste DESDE CERO de cada problema de redox. Generado por gen_ajustes.py (no edi
 - 4 IO₃⁻ + 24 H⁺ + 20 e⁻ → 2 I₂ + 12 H₂O
 - 5 N₂H₄ → 5 N₂ + 20 H⁺ + 20 e⁻
 
-*Sumo y tacho los 20 e⁻ (y junto o tacho lo que sale repetido a los dos lados):*
+*Sumo las dos semirreacciones:* pongo todo lo de la izquierda junto y todo lo de la derecha junto. Los 20 e⁻ están a los dos lados (los que se pierden son los que se ganan), así que se tachan.
 
-- Sin simplificar: 4 IO₃⁻ + 24 H⁺ + 5 N₂H₄ → 2 I₂ + 12 H₂O + 5 N₂ + 20 H⁺
+- Al sumar queda: 4 IO₃⁻ + 24 H⁺ + 5 N₂H₄ → 2 I₂ + 12 H₂O + 5 N₂ + 20 H⁺
+
+*Simplifico:* hay especies que salen **a los dos lados** de la flecha. Se tachan como en una resta, igual que si entras con 16 € y sales con 10 €: en realidad has gastado 6 €.
+
+- **H⁺:** hay 24 a la izquierda y 20 a la derecha → tacho 20 de cada lado → quedan **4 H⁺ a la izquierda**.
 
 **4 IO₃⁻ + 5 N₂H₄ + 4 H⁺ → 2 I₂ + 5 N₂ + 12 H₂O**
+
+*¿Paso a especies neutras?* **No hace falta:** el enunciado no lo pide y lo que me preguntan sale igual con la ecuación iónica (la relación entre las especies que reaccionan no cambia). Solo se pasa a neutras cuando lo piden o cuando hay que calcular cuánto ácido hace falta.
 
 *Compruebo:* átomos y cargas iguales a los dos lados ✓
 
@@ -66,11 +72,17 @@ Ajuste DESDE CERO de cada problema de redox. Generado por gen_ajustes.py (no edi
 - 2 MnO₄⁻ + 16 H⁺ + 10 e⁻ → 2 Mn²⁺ + 8 H₂O
 - 5 H₂C₂O₄ → 10 CO₂ + 10 H⁺ + 10 e⁻
 
-*Sumo y tacho los 10 e⁻ (y junto o tacho lo que sale repetido a los dos lados):*
+*Sumo las dos semirreacciones:* pongo todo lo de la izquierda junto y todo lo de la derecha junto. Los 10 e⁻ están a los dos lados (los que se pierden son los que se ganan), así que se tachan.
 
-- Sin simplificar: 2 MnO₄⁻ + 16 H⁺ + 5 H₂C₂O₄ → 2 Mn²⁺ + 8 H₂O + 10 CO₂ + 10 H⁺
+- Al sumar queda: 2 MnO₄⁻ + 16 H⁺ + 5 H₂C₂O₄ → 2 Mn²⁺ + 8 H₂O + 10 CO₂ + 10 H⁺
+
+*Simplifico:* hay especies que salen **a los dos lados** de la flecha. Se tachan como en una resta, igual que si entras con 16 € y sales con 10 €: en realidad has gastado 6 €.
+
+- **H⁺:** hay 16 a la izquierda y 10 a la derecha → tacho 10 de cada lado → quedan **6 H⁺ a la izquierda**.
 
 **2 MnO₄⁻ + 5 H₂C₂O₄ + 6 H⁺ → 2 Mn²⁺ + 10 CO₂ + 8 H₂O**
+
+*¿Por qué aquí sí paso a especies neutras?* Porque el enunciado lo pide («especies neutras», «sales neutras»), o porque me preguntan cuánto **ácido** hace falta. Lo que hago es volver a poner los iones espectadores de cada frasco (K⁺, SO₄²⁻, NO₃⁻…), **los mismos a los dos lados**, y juntarlos en sustancias enteras.
 
 *A especies neutras: el MnO₄⁻ va como KMnO₄ (añado 2 K⁺) y los 6 H⁺ los pone el H₂SO₄ (añado 3 SO₄²⁻). Pongo los mismos iones a los dos lados: a la derecha quedan 2 K⁺ + 2 Mn²⁺ + 3 SO₄²⁻ = K₂SO₄ + 2 MnSO₄*
 
@@ -109,11 +121,17 @@ Ajuste DESDE CERO de cada problema de redox. Generado por gen_ajustes.py (no edi
 - 2 MnO₄⁻ + 16 H⁺ + 10 e⁻ → 2 Mn²⁺ + 8 H₂O
 - 5 H₂C₂O₄ → 10 CO₂ + 10 H⁺ + 10 e⁻
 
-*Sumo y tacho los 10 e⁻ (y junto o tacho lo que sale repetido a los dos lados):*
+*Sumo las dos semirreacciones:* pongo todo lo de la izquierda junto y todo lo de la derecha junto. Los 10 e⁻ están a los dos lados (los que se pierden son los que se ganan), así que se tachan.
 
-- Sin simplificar: 2 MnO₄⁻ + 16 H⁺ + 5 H₂C₂O₄ → 2 Mn²⁺ + 8 H₂O + 10 CO₂ + 10 H⁺
+- Al sumar queda: 2 MnO₄⁻ + 16 H⁺ + 5 H₂C₂O₄ → 2 Mn²⁺ + 8 H₂O + 10 CO₂ + 10 H⁺
+
+*Simplifico:* hay especies que salen **a los dos lados** de la flecha. Se tachan como en una resta, igual que si entras con 16 € y sales con 10 €: en realidad has gastado 6 €.
+
+- **H⁺:** hay 16 a la izquierda y 10 a la derecha → tacho 10 de cada lado → quedan **6 H⁺ a la izquierda**.
 
 **2 MnO₄⁻ + 5 H₂C₂O₄ + 6 H⁺ → 2 Mn²⁺ + 10 CO₂ + 8 H₂O**
+
+*¿Paso a especies neutras?* **No hace falta:** el enunciado no lo pide y lo que me preguntan sale igual con la ecuación iónica (la relación entre las especies que reaccionan no cambia). Solo se pasa a neutras cuando lo piden o cuando hay que calcular cuánto ácido hace falta.
 
 *Compruebo:* átomos y cargas iguales a los dos lados ✓
 
@@ -149,15 +167,22 @@ Ajuste DESDE CERO de cada problema de redox. Generado por gen_ajustes.py (no edi
 - 2 CrO₄²⁻ + 10 H⁺ + 6 e⁻ → 2 Cr(OH)₃ + 2 H₂O
 - 3 S₂O₄²⁻ + 6 H₂O → 6 SO₃²⁻ + 12 H⁺ + 6 e⁻
 
-*Sumo y tacho los 6 e⁻ (y junto o tacho lo que sale repetido a los dos lados):*
+*Sumo las dos semirreacciones:* pongo todo lo de la izquierda junto y todo lo de la derecha junto. Los 6 e⁻ están a los dos lados (los que se pierden son los que se ganan), así que se tachan.
 
-- Sin simplificar: 2 CrO₄²⁻ + 10 H⁺ + 3 S₂O₄²⁻ + 6 H₂O → 2 Cr(OH)₃ + 2 H₂O + 6 SO₃²⁻ + 12 H⁺
+- Al sumar queda: 2 CrO₄²⁻ + 10 H⁺ + 3 S₂O₄²⁻ + 6 H₂O → 2 Cr(OH)₃ + 2 H₂O + 6 SO₃²⁻ + 12 H⁺
+
+*Simplifico:* hay especies que salen **a los dos lados** de la flecha. Se tachan como en una resta, igual que si entras con 16 € y sales con 10 €: en realidad has gastado 6 €.
+
+- **H⁺:** hay 10 a la izquierda y 12 a la derecha → tacho 10 de cada lado → quedan **2 H⁺ a la derecha**.
+- **H₂O:** hay 6 a la izquierda y 2 a la derecha → tacho 2 de cada lado → quedan **4 H₂O a la izquierda**.
 
 **2 CrO₄²⁻ + 3 S₂O₄²⁻ + 4 H₂O → 2 Cr(OH)₃ + 6 SO₃²⁻ + 2 H⁺**
 
 *Paso a medio básico: añado 2 OH⁻ a los dos lados. A la derecha 2 H⁺ + 2 OH⁻ = 2 H₂O; a la izquierda quedan 2 OH⁻. Quito el agua que se repite (4 H₂O a la izquierda, 2 a la derecha → quedan 2 a la izquierda)*
 
 **2 CrO₄²⁻ + 3 S₂O₄²⁻ + 2 H₂O + 2 OH⁻ → 2 Cr(OH)₃ + 6 SO₃²⁻**
+
+*¿Paso a especies neutras?* **No hace falta:** el enunciado no lo pide y lo que me preguntan sale igual con la ecuación iónica (la relación entre las especies que reaccionan no cambia). Solo se pasa a neutras cuando lo piden o cuando hay que calcular cuánto ácido hace falta.
 
 *Compruebo:* átomos y cargas iguales a los dos lados ✓
 
@@ -188,11 +213,15 @@ Ajuste DESDE CERO de cada problema de redox. Generado por gen_ajustes.py (no edi
 - 2 Ce⁴⁺ + 2 e⁻ → 2 Ce³⁺
 - I⁻ + Cl⁻ → ICl + 2 e⁻
 
-*Sumo y tacho los 2 e⁻ (y junto o tacho lo que sale repetido a los dos lados):*
+*Sumo las dos semirreacciones:* pongo todo lo de la izquierda junto y todo lo de la derecha junto. Los 2 e⁻ están a los dos lados (los que se pierden son los que se ganan), así que se tachan.
 
-- Sin simplificar: 2 Ce⁴⁺ + 2 e⁻ + I⁻ + Cl⁻ → 2 Ce³⁺ + ICl + 2 e⁻
+- Al sumar queda: 2 Ce⁴⁺ + 2 e⁻ + I⁻ + Cl⁻ → 2 Ce³⁺ + ICl + 2 e⁻
+
+*¿Hay que simplificar?* **No:** ninguna especie sale a la vez a la izquierda y a la derecha de la flecha, así que no hay nada que tachar. La ecuación queda así:
 
 **I⁻ + Cl⁻ + 2 Ce⁴⁺ → ICl + 2 Ce³⁺**
+
+*¿Paso a especies neutras?* **No hace falta:** el enunciado no lo pide y lo que me preguntan sale igual con la ecuación iónica (la relación entre las especies que reaccionan no cambia). Solo se pasa a neutras cuando lo piden o cuando hay que calcular cuánto ácido hace falta.
 
 *Compruebo:* átomos y cargas iguales a los dos lados ✓
 
@@ -227,11 +256,17 @@ Ajuste DESDE CERO de cada problema de redox. Generado por gen_ajustes.py (no edi
 - 2 MnO₄⁻ + 16 H⁺ + 10 e⁻ → 2 Mn²⁺ + 8 H₂O
 - 5 H₂O₂ → 5 O₂ + 10 H⁺ + 10 e⁻
 
-*Sumo y tacho los 10 e⁻ (y junto o tacho lo que sale repetido a los dos lados):*
+*Sumo las dos semirreacciones:* pongo todo lo de la izquierda junto y todo lo de la derecha junto. Los 10 e⁻ están a los dos lados (los que se pierden son los que se ganan), así que se tachan.
 
-- Sin simplificar: 2 MnO₄⁻ + 16 H⁺ + 5 H₂O₂ → 2 Mn²⁺ + 8 H₂O + 5 O₂ + 10 H⁺
+- Al sumar queda: 2 MnO₄⁻ + 16 H⁺ + 5 H₂O₂ → 2 Mn²⁺ + 8 H₂O + 5 O₂ + 10 H⁺
+
+*Simplifico:* hay especies que salen **a los dos lados** de la flecha. Se tachan como en una resta, igual que si entras con 16 € y sales con 10 €: en realidad has gastado 6 €.
+
+- **H⁺:** hay 16 a la izquierda y 10 a la derecha → tacho 10 de cada lado → quedan **6 H⁺ a la izquierda**.
 
 **2 MnO₄⁻ + 5 H₂O₂ + 6 H⁺ → 2 Mn²⁺ + 5 O₂ + 8 H₂O**
+
+*¿Por qué aquí sí paso a especies neutras?* Porque el enunciado lo pide («especies neutras», «sales neutras»), o porque me preguntan cuánto **ácido** hace falta. Lo que hago es volver a poner los iones espectadores de cada frasco (K⁺, SO₄²⁻, NO₃⁻…), **los mismos a los dos lados**, y juntarlos en sustancias enteras.
 
 *A especies neutras: añado 2 K⁺ (KMnO₄) y 3 SO₄²⁻ (los 6 H⁺ vienen del H₂SO₄) a los dos lados*
 
@@ -269,11 +304,15 @@ Ajuste DESDE CERO de cada problema de redox. Generado por gen_ajustes.py (no edi
 - 2 MnO₄⁻ + 16 H⁺ + 10 e⁻ → 2 Mn²⁺ + 8 H₂O
 - 5 C₂O₄²⁻ → 10 CO₂ + 10 e⁻
 
-*Sumo y tacho los 10 e⁻ (y junto o tacho lo que sale repetido a los dos lados):*
+*Sumo las dos semirreacciones:* pongo todo lo de la izquierda junto y todo lo de la derecha junto. Los 10 e⁻ están a los dos lados (los que se pierden son los que se ganan), así que se tachan.
 
-- Sin simplificar: 2 MnO₄⁻ + 16 H⁺ + 5 C₂O₄²⁻ → 2 Mn²⁺ + 8 H₂O + 10 CO₂
+- Al sumar queda: 2 MnO₄⁻ + 16 H⁺ + 5 C₂O₄²⁻ → 2 Mn²⁺ + 8 H₂O + 10 CO₂
+
+*¿Hay que simplificar?* **No:** ninguna especie sale a la vez a la izquierda y a la derecha de la flecha, así que no hay nada que tachar. La ecuación queda así:
 
 **2 MnO₄⁻ + 5 C₂O₄²⁻ + 16 H⁺ → 2 Mn²⁺ + 10 CO₂ + 8 H₂O**
+
+*¿Paso a especies neutras?* **No hace falta:** el enunciado no lo pide y lo que me preguntan sale igual con la ecuación iónica (la relación entre las especies que reaccionan no cambia). Solo se pasa a neutras cuando lo piden o cuando hay que calcular cuánto ácido hace falta.
 
 *Compruebo:* átomos y cargas iguales a los dos lados ✓
 
@@ -306,15 +345,21 @@ Ajuste DESDE CERO de cada problema de redox. Generado por gen_ajustes.py (no edi
 - 2 NO₃⁻ + 4 H⁺ + 2 e⁻ → 2 NO₂ + 2 H₂O
 - Cu → Cu²⁺ + 2 e⁻
 
-*Sumo y tacho los 2 e⁻ (y junto o tacho lo que sale repetido a los dos lados):*
+*Sumo las dos semirreacciones:* pongo todo lo de la izquierda junto y todo lo de la derecha junto. Los 2 e⁻ están a los dos lados (los que se pierden son los que se ganan), así que se tachan.
 
-- Sin simplificar: 2 NO₃⁻ + 4 H⁺ + Cu → 2 NO₂ + 2 H₂O + Cu²⁺
+- Al sumar queda: 2 NO₃⁻ + 4 H⁺ + Cu → 2 NO₂ + 2 H₂O + Cu²⁺
+
+*¿Hay que simplificar?* **No:** ninguna especie sale a la vez a la izquierda y a la derecha de la flecha, así que no hay nada que tachar. La ecuación queda así:
 
 **Cu + 2 NO₃⁻ + 4 H⁺ → Cu²⁺ + 2 NO₂ + 2 H₂O**
+
+*¿Por qué aquí sí paso a especies neutras?* Porque el enunciado lo pide («especies neutras», «sales neutras»), o porque me preguntan cuánto **ácido** hace falta. Lo que hago es volver a poner los iones espectadores de cada frasco (K⁺, SO₄²⁻, NO₃⁻…), **los mismos a los dos lados**, y juntarlos en sustancias enteras.
 
 *A especies neutras (en clase): los 4 H⁺ los pone el HNO₃, pero solo hay 2 NO₃⁻. Añado 2 NO₃⁻ más a los dos lados: a la izquierda 4 H⁺ + 4 NO₃⁻ = 4 HNO₃, y a la derecha Cu²⁺ + 2 NO₃⁻ = Cu(NO₃)₂*
 
 **Cu + 4 HNO₃ → Cu(NO₃)₂ + 2 NO₂ + 2 H₂O**
+
+*¿Por qué aquí sí paso a especies neutras?* Porque el enunciado lo pide («especies neutras», «sales neutras»), o porque me preguntan cuánto **ácido** hace falta. Lo que hago es volver a poner los iones espectadores de cada frasco (K⁺, SO₄²⁻, NO₃⁻…), **los mismos a los dos lados**, y juntarlos en sustancias enteras.
 
 *Ojo (lo dijo el profesor): la iónica da 1 Cu : 2 NO₃⁻, pero la neutra da 1 Cu : 4 HNO₃, porque el HNO₃ también pone los NO₃⁻ del Cu(NO₃)₂. Para la cantidad de ácido, la buena es la neutra.*
 
@@ -351,11 +396,17 @@ Ajuste DESDE CERO de cada problema de redox. Generado por gen_ajustes.py (no edi
 - 2 MnO₄⁻ + 16 H⁺ + 10 e⁻ → 2 Mn²⁺ + 8 H₂O
 - 5 H₂O₂ → 5 O₂ + 10 H⁺ + 10 e⁻
 
-*Sumo y tacho los 10 e⁻ (y junto o tacho lo que sale repetido a los dos lados):*
+*Sumo las dos semirreacciones:* pongo todo lo de la izquierda junto y todo lo de la derecha junto. Los 10 e⁻ están a los dos lados (los que se pierden son los que se ganan), así que se tachan.
 
-- Sin simplificar: 2 MnO₄⁻ + 16 H⁺ + 5 H₂O₂ → 2 Mn²⁺ + 8 H₂O + 5 O₂ + 10 H⁺
+- Al sumar queda: 2 MnO₄⁻ + 16 H⁺ + 5 H₂O₂ → 2 Mn²⁺ + 8 H₂O + 5 O₂ + 10 H⁺
+
+*Simplifico:* hay especies que salen **a los dos lados** de la flecha. Se tachan como en una resta, igual que si entras con 16 € y sales con 10 €: en realidad has gastado 6 €.
+
+- **H⁺:** hay 16 a la izquierda y 10 a la derecha → tacho 10 de cada lado → quedan **6 H⁺ a la izquierda**.
 
 **2 MnO₄⁻ + 5 H₂O₂ + 6 H⁺ → 2 Mn²⁺ + 5 O₂ + 8 H₂O**
+
+*¿Paso a especies neutras?* **No hace falta:** el enunciado no lo pide y lo que me preguntan sale igual con la ecuación iónica (la relación entre las especies que reaccionan no cambia). Solo se pasa a neutras cuando lo piden o cuando hay que calcular cuánto ácido hace falta.
 
 *Compruebo:* átomos y cargas iguales a los dos lados ✓
 
@@ -388,11 +439,15 @@ Ajuste DESDE CERO de cada problema de redox. Generado por gen_ajustes.py (no edi
 - Cr₂O₇²⁻ + 14 H⁺ + 6 e⁻ → 2 Cr³⁺ + 7 H₂O
 - 6 Fe²⁺ → 6 Fe³⁺ + 6 e⁻
 
-*Sumo y tacho los 6 e⁻ (y junto o tacho lo que sale repetido a los dos lados):*
+*Sumo las dos semirreacciones:* pongo todo lo de la izquierda junto y todo lo de la derecha junto. Los 6 e⁻ están a los dos lados (los que se pierden son los que se ganan), así que se tachan.
 
-- Sin simplificar: Cr₂O₇²⁻ + 14 H⁺ + 6 Fe²⁺ → 2 Cr³⁺ + 7 H₂O + 6 Fe³⁺
+- Al sumar queda: Cr₂O₇²⁻ + 14 H⁺ + 6 Fe²⁺ → 2 Cr³⁺ + 7 H₂O + 6 Fe³⁺
+
+*¿Hay que simplificar?* **No:** ninguna especie sale a la vez a la izquierda y a la derecha de la flecha, así que no hay nada que tachar. La ecuación queda así:
 
 **Cr₂O₇²⁻ + 6 Fe²⁺ + 14 H⁺ → 2 Cr³⁺ + 6 Fe³⁺ + 7 H₂O**
+
+*¿Paso a especies neutras?* **No hace falta:** el enunciado no lo pide y lo que me preguntan sale igual con la ecuación iónica (la relación entre las especies que reaccionan no cambia). Solo se pasa a neutras cuando lo piden o cuando hay que calcular cuánto ácido hace falta.
 
 *Compruebo:* átomos y cargas iguales a los dos lados ✓
 
@@ -425,11 +480,15 @@ Ajuste DESDE CERO de cada problema de redox. Generado por gen_ajustes.py (no edi
 - Cr₂O₇²⁻ + 14 H⁺ + 6 e⁻ → 2 Cr³⁺ + 7 H₂O
 - 6 Fe²⁺ → 6 Fe³⁺ + 6 e⁻
 
-*Sumo y tacho los 6 e⁻ (y junto o tacho lo que sale repetido a los dos lados):*
+*Sumo las dos semirreacciones:* pongo todo lo de la izquierda junto y todo lo de la derecha junto. Los 6 e⁻ están a los dos lados (los que se pierden son los que se ganan), así que se tachan.
 
-- Sin simplificar: Cr₂O₇²⁻ + 14 H⁺ + 6 Fe²⁺ → 2 Cr³⁺ + 7 H₂O + 6 Fe³⁺
+- Al sumar queda: Cr₂O₇²⁻ + 14 H⁺ + 6 Fe²⁺ → 2 Cr³⁺ + 7 H₂O + 6 Fe³⁺
+
+*¿Hay que simplificar?* **No:** ninguna especie sale a la vez a la izquierda y a la derecha de la flecha, así que no hay nada que tachar. La ecuación queda así:
 
 **Cr₂O₇²⁻ + 6 Fe²⁺ + 14 H⁺ → 2 Cr³⁺ + 6 Fe³⁺ + 7 H₂O**
+
+*¿Paso a especies neutras?* **No hace falta:** el enunciado no lo pide y lo que me preguntan sale igual con la ecuación iónica (la relación entre las especies que reaccionan no cambia). Solo se pasa a neutras cuando lo piden o cuando hay que calcular cuánto ácido hace falta.
 
 *Compruebo:* átomos y cargas iguales a los dos lados ✓
 
@@ -462,11 +521,15 @@ Ajuste DESDE CERO de cada problema de redox. Generado por gen_ajustes.py (no edi
 - Cr₂O₇²⁻ + 14 H⁺ + 6 e⁻ → 2 Cr³⁺ + 7 H₂O
 - 6 Fe²⁺ → 6 Fe³⁺ + 6 e⁻
 
-*Sumo y tacho los 6 e⁻ (y junto o tacho lo que sale repetido a los dos lados):*
+*Sumo las dos semirreacciones:* pongo todo lo de la izquierda junto y todo lo de la derecha junto. Los 6 e⁻ están a los dos lados (los que se pierden son los que se ganan), así que se tachan.
 
-- Sin simplificar: Cr₂O₇²⁻ + 14 H⁺ + 6 Fe²⁺ → 2 Cr³⁺ + 7 H₂O + 6 Fe³⁺
+- Al sumar queda: Cr₂O₇²⁻ + 14 H⁺ + 6 Fe²⁺ → 2 Cr³⁺ + 7 H₂O + 6 Fe³⁺
+
+*¿Hay que simplificar?* **No:** ninguna especie sale a la vez a la izquierda y a la derecha de la flecha, así que no hay nada que tachar. La ecuación queda así:
 
 **Cr₂O₇²⁻ + 6 Fe²⁺ + 14 H⁺ → 2 Cr³⁺ + 6 Fe³⁺ + 7 H₂O**
+
+*¿Por qué aquí sí paso a especies neutras?* Porque el enunciado lo pide («especies neutras», «sales neutras»), o porque me preguntan cuánto **ácido** hace falta. Lo que hago es volver a poner los iones espectadores de cada frasco (K⁺, SO₄²⁻, NO₃⁻…), **los mismos a los dos lados**, y juntarlos en sustancias enteras.
 
 *A especies neutras: el Cr₂O₇²⁻ va como K₂Cr₂O₇ (2 K⁺), el Fe²⁺ como FeSO₄ (6 SO₄²⁻) y los 14 H⁺ los pone el H₂SO₄ (7 SO₄²⁻). A la derecha: 2 Cr³⁺ → Cr₂(SO₄)₃; 6 Fe³⁺ → 3 Fe₂(SO₄)₃; 2 K⁺ → K₂SO₄ (en total 3 + 9 + 1 = 13 SO₄, los mismos que a la izquierda)*
 
@@ -507,11 +570,17 @@ Ajuste DESDE CERO de cada problema de redox. Generado por gen_ajustes.py (no edi
 - 2 MnO₄⁻ + 16 H⁺ + 10 e⁻ → 2 Mn²⁺ + 8 H₂O
 - 5 H₂O₂ → 5 O₂ + 10 H⁺ + 10 e⁻
 
-*Sumo y tacho los 10 e⁻ (y junto o tacho lo que sale repetido a los dos lados):*
+*Sumo las dos semirreacciones:* pongo todo lo de la izquierda junto y todo lo de la derecha junto. Los 10 e⁻ están a los dos lados (los que se pierden son los que se ganan), así que se tachan.
 
-- Sin simplificar: 2 MnO₄⁻ + 16 H⁺ + 5 H₂O₂ → 2 Mn²⁺ + 8 H₂O + 5 O₂ + 10 H⁺
+- Al sumar queda: 2 MnO₄⁻ + 16 H⁺ + 5 H₂O₂ → 2 Mn²⁺ + 8 H₂O + 5 O₂ + 10 H⁺
+
+*Simplifico:* hay especies que salen **a los dos lados** de la flecha. Se tachan como en una resta, igual que si entras con 16 € y sales con 10 €: en realidad has gastado 6 €.
+
+- **H⁺:** hay 16 a la izquierda y 10 a la derecha → tacho 10 de cada lado → quedan **6 H⁺ a la izquierda**.
 
 **2 MnO₄⁻ + 5 H₂O₂ + 6 H⁺ → 2 Mn²⁺ + 5 O₂ + 8 H₂O**
+
+*¿Paso a especies neutras?* **No hace falta:** el enunciado no lo pide y lo que me preguntan sale igual con la ecuación iónica (la relación entre las especies que reaccionan no cambia). Solo se pasa a neutras cuando lo piden o cuando hay que calcular cuánto ácido hace falta.
 
 *Compruebo:* átomos y cargas iguales a los dos lados ✓
 
@@ -542,11 +611,15 @@ Ajuste DESDE CERO de cada problema de redox. Generado por gen_ajustes.py (no edi
 - H₂O₂ + 2 H⁺ + 2 e⁻ → 2 H₂O
 - 2 Fe²⁺ → 2 Fe³⁺ + 2 e⁻
 
-*Sumo y tacho los 2 e⁻ (y junto o tacho lo que sale repetido a los dos lados):*
+*Sumo las dos semirreacciones:* pongo todo lo de la izquierda junto y todo lo de la derecha junto. Los 2 e⁻ están a los dos lados (los que se pierden son los que se ganan), así que se tachan.
 
-- Sin simplificar: H₂O₂ + 2 H⁺ + 2 Fe²⁺ → 2 H₂O + 2 Fe³⁺
+- Al sumar queda: H₂O₂ + 2 H⁺ + 2 Fe²⁺ → 2 H₂O + 2 Fe³⁺
+
+*¿Hay que simplificar?* **No:** ninguna especie sale a la vez a la izquierda y a la derecha de la flecha, así que no hay nada que tachar. La ecuación queda así:
 
 **H₂O₂ + 2 Fe²⁺ + 2 H⁺ → 2 Fe³⁺ + 2 H₂O**
+
+*¿Paso a especies neutras?* **No hace falta:** el enunciado no lo pide y lo que me preguntan sale igual con la ecuación iónica (la relación entre las especies que reaccionan no cambia). Solo se pasa a neutras cuando lo piden o cuando hay que calcular cuánto ácido hace falta.
 
 *Compruebo:* átomos y cargas iguales a los dos lados ✓
 
@@ -581,11 +654,17 @@ Ajuste DESDE CERO de cada problema de redox. Generado por gen_ajustes.py (no edi
 - 2 MnO₄⁻ + 16 H⁺ + 10 e⁻ → 2 Mn²⁺ + 8 H₂O
 - 5 H₂O₂ → 5 O₂ + 10 H⁺ + 10 e⁻
 
-*Sumo y tacho los 10 e⁻ (y junto o tacho lo que sale repetido a los dos lados):*
+*Sumo las dos semirreacciones:* pongo todo lo de la izquierda junto y todo lo de la derecha junto. Los 10 e⁻ están a los dos lados (los que se pierden son los que se ganan), así que se tachan.
 
-- Sin simplificar: 2 MnO₄⁻ + 16 H⁺ + 5 H₂O₂ → 2 Mn²⁺ + 8 H₂O + 5 O₂ + 10 H⁺
+- Al sumar queda: 2 MnO₄⁻ + 16 H⁺ + 5 H₂O₂ → 2 Mn²⁺ + 8 H₂O + 5 O₂ + 10 H⁺
+
+*Simplifico:* hay especies que salen **a los dos lados** de la flecha. Se tachan como en una resta, igual que si entras con 16 € y sales con 10 €: en realidad has gastado 6 €.
+
+- **H⁺:** hay 16 a la izquierda y 10 a la derecha → tacho 10 de cada lado → quedan **6 H⁺ a la izquierda**.
 
 **2 MnO₄⁻ + 5 H₂O₂ + 6 H⁺ → 2 Mn²⁺ + 5 O₂ + 8 H₂O**
+
+*¿Por qué aquí sí paso a especies neutras?* Porque el enunciado lo pide («especies neutras», «sales neutras»), o porque me preguntan cuánto **ácido** hace falta. Lo que hago es volver a poner los iones espectadores de cada frasco (K⁺, SO₄²⁻, NO₃⁻…), **los mismos a los dos lados**, y juntarlos en sustancias enteras.
 
 *A especies neutras: añado 2 K⁺ (KMnO₄) y 3 SO₄²⁻ (los 6 H⁺ vienen del H₂SO₄) a los dos lados*
 
@@ -660,11 +739,15 @@ Ajuste DESDE CERO de cada problema de redox. Generado por gen_ajustes.py (no edi
 - MnO₄⁻ + 8 H⁺ + 5 e⁻ → Mn²⁺ + 4 H₂O
 - 5 Fe²⁺ → 5 Fe³⁺ + 5 e⁻
 
-*Sumo y tacho los 5 e⁻ (y junto o tacho lo que sale repetido a los dos lados):*
+*Sumo las dos semirreacciones:* pongo todo lo de la izquierda junto y todo lo de la derecha junto. Los 5 e⁻ están a los dos lados (los que se pierden son los que se ganan), así que se tachan.
 
-- Sin simplificar: MnO₄⁻ + 8 H⁺ + 5 Fe²⁺ → Mn²⁺ + 4 H₂O + 5 Fe³⁺
+- Al sumar queda: MnO₄⁻ + 8 H⁺ + 5 Fe²⁺ → Mn²⁺ + 4 H₂O + 5 Fe³⁺
+
+*¿Hay que simplificar?* **No:** ninguna especie sale a la vez a la izquierda y a la derecha de la flecha, así que no hay nada que tachar. La ecuación queda así:
 
 **MnO₄⁻ + 5 Fe²⁺ + 8 H⁺ → Mn²⁺ + 5 Fe³⁺ + 4 H₂O**
+
+*¿Paso a especies neutras?* **No hace falta:** el enunciado no lo pide y lo que me preguntan sale igual con la ecuación iónica (la relación entre las especies que reaccionan no cambia). Solo se pasa a neutras cuando lo piden o cuando hay que calcular cuánto ácido hace falta.
 
 *Compruebo:* átomos y cargas iguales a los dos lados ✓
 
@@ -700,11 +783,18 @@ Ajuste DESDE CERO de cada problema de redox. Generado por gen_ajustes.py (no edi
 - 4 Cr₂O₇²⁻ + 56 H⁺ + 24 e⁻ → 8 Cr³⁺ + 28 H₂O
 - 3 AsH₃ + 12 H₂O → 3 AsO₄³⁻ + 33 H⁺ + 24 e⁻
 
-*Sumo y tacho los 24 e⁻ (y junto o tacho lo que sale repetido a los dos lados):*
+*Sumo las dos semirreacciones:* pongo todo lo de la izquierda junto y todo lo de la derecha junto. Los 24 e⁻ están a los dos lados (los que se pierden son los que se ganan), así que se tachan.
 
-- Sin simplificar: 4 Cr₂O₇²⁻ + 56 H⁺ + 3 AsH₃ + 12 H₂O → 8 Cr³⁺ + 28 H₂O + 3 AsO₄³⁻ + 33 H⁺
+- Al sumar queda: 4 Cr₂O₇²⁻ + 56 H⁺ + 3 AsH₃ + 12 H₂O → 8 Cr³⁺ + 28 H₂O + 3 AsO₄³⁻ + 33 H⁺
+
+*Simplifico:* hay especies que salen **a los dos lados** de la flecha. Se tachan como en una resta, igual que si entras con 16 € y sales con 10 €: en realidad has gastado 6 €.
+
+- **H⁺:** hay 56 a la izquierda y 33 a la derecha → tacho 33 de cada lado → quedan **23 H⁺ a la izquierda**.
+- **H₂O:** hay 12 a la izquierda y 28 a la derecha → tacho 12 de cada lado → quedan **16 H₂O a la derecha**.
 
 **4 Cr₂O₇²⁻ + 3 AsH₃ + 23 H⁺ → 8 Cr³⁺ + 3 AsO₄³⁻ + 16 H₂O**
+
+*¿Paso a especies neutras?* **No hace falta:** el enunciado no lo pide y lo que me preguntan sale igual con la ecuación iónica (la relación entre las especies que reaccionan no cambia). Solo se pasa a neutras cuando lo piden o cuando hay que calcular cuánto ácido hace falta.
 
 *Compruebo:* átomos y cargas iguales a los dos lados ✓
 
@@ -737,11 +827,15 @@ Ajuste DESDE CERO de cada problema de redox. Generado por gen_ajustes.py (no edi
 - Cr₂O₇²⁻ + 14 H⁺ + 6 e⁻ → 2 Cr³⁺ + 7 H₂O
 - 6 Fe²⁺ → 6 Fe³⁺ + 6 e⁻
 
-*Sumo y tacho los 6 e⁻ (y junto o tacho lo que sale repetido a los dos lados):*
+*Sumo las dos semirreacciones:* pongo todo lo de la izquierda junto y todo lo de la derecha junto. Los 6 e⁻ están a los dos lados (los que se pierden son los que se ganan), así que se tachan.
 
-- Sin simplificar: Cr₂O₇²⁻ + 14 H⁺ + 6 Fe²⁺ → 2 Cr³⁺ + 7 H₂O + 6 Fe³⁺
+- Al sumar queda: Cr₂O₇²⁻ + 14 H⁺ + 6 Fe²⁺ → 2 Cr³⁺ + 7 H₂O + 6 Fe³⁺
+
+*¿Hay que simplificar?* **No:** ninguna especie sale a la vez a la izquierda y a la derecha de la flecha, así que no hay nada que tachar. La ecuación queda así:
 
 **Cr₂O₇²⁻ + 6 Fe²⁺ + 14 H⁺ → 2 Cr³⁺ + 6 Fe³⁺ + 7 H₂O**
+
+*¿Paso a especies neutras?* **No hace falta:** el enunciado no lo pide y lo que me preguntan sale igual con la ecuación iónica (la relación entre las especies que reaccionan no cambia). Solo se pasa a neutras cuando lo piden o cuando hay que calcular cuánto ácido hace falta.
 
 *Compruebo:* átomos y cargas iguales a los dos lados ✓
 
@@ -777,11 +871,18 @@ Ajuste DESDE CERO de cada problema de redox. Generado por gen_ajustes.py (no edi
 - 2 MnO₄⁻ + 16 H⁺ + 10 e⁻ → 2 Mn²⁺ + 8 H₂O
 - 5 SO₂ + 10 H₂O → 5 SO₄²⁻ + 20 H⁺ + 10 e⁻
 
-*Sumo y tacho los 10 e⁻ (y junto o tacho lo que sale repetido a los dos lados):*
+*Sumo las dos semirreacciones:* pongo todo lo de la izquierda junto y todo lo de la derecha junto. Los 10 e⁻ están a los dos lados (los que se pierden son los que se ganan), así que se tachan.
 
-- Sin simplificar: 2 MnO₄⁻ + 16 H⁺ + 5 SO₂ + 10 H₂O → 2 Mn²⁺ + 8 H₂O + 5 SO₄²⁻ + 20 H⁺
+- Al sumar queda: 2 MnO₄⁻ + 16 H⁺ + 5 SO₂ + 10 H₂O → 2 Mn²⁺ + 8 H₂O + 5 SO₄²⁻ + 20 H⁺
+
+*Simplifico:* hay especies que salen **a los dos lados** de la flecha. Se tachan como en una resta, igual que si entras con 16 € y sales con 10 €: en realidad has gastado 6 €.
+
+- **H⁺:** hay 16 a la izquierda y 20 a la derecha → tacho 16 de cada lado → quedan **4 H⁺ a la derecha**.
+- **H₂O:** hay 10 a la izquierda y 8 a la derecha → tacho 8 de cada lado → quedan **2 H₂O a la izquierda**.
 
 **2 MnO₄⁻ + 5 SO₂ + 2 H₂O → 2 Mn²⁺ + 5 SO₄²⁻ + 4 H⁺**
+
+*¿Paso a especies neutras?* **No hace falta:** el enunciado no lo pide y lo que me preguntan sale igual con la ecuación iónica (la relación entre las especies que reaccionan no cambia). Solo se pasa a neutras cuando lo piden o cuando hay que calcular cuánto ácido hace falta.
 
 *Compruebo:* átomos y cargas iguales a los dos lados ✓
 
@@ -815,11 +916,15 @@ Ajuste DESDE CERO de cada problema de redox. Generado por gen_ajustes.py (no edi
 - 2 Cu²⁺ + 2 I⁻ + 2 e⁻ → 2 CuI
 - 2 I⁻ → I₂ + 2 e⁻
 
-*Sumo y tacho los 2 e⁻ (y junto o tacho lo que sale repetido a los dos lados):*
+*Sumo las dos semirreacciones:* pongo todo lo de la izquierda junto y todo lo de la derecha junto. Los 2 e⁻ están a los dos lados (los que se pierden son los que se ganan), así que se tachan.
 
-- Sin simplificar: 2 Cu²⁺ + 2 I⁻ + 2 I⁻ → 2 CuI + I₂
+- Al sumar queda: 2 Cu²⁺ + 2 I⁻ + 2 I⁻ → 2 CuI + I₂
+
+*¿Hay que simplificar?* **No:** ninguna especie sale a la vez a la izquierda y a la derecha de la flecha, así que no hay nada que tachar. La ecuación queda así:
 
 **2 Cu²⁺ + 4 I⁻ → 2 CuI + I₂**
+
+*¿Paso a especies neutras?* **No hace falta:** el enunciado no lo pide y lo que me preguntan sale igual con la ecuación iónica (la relación entre las especies que reaccionan no cambia). Solo se pasa a neutras cuando lo piden o cuando hay que calcular cuánto ácido hace falta.
 
 *Compruebo:* átomos y cargas iguales a los dos lados ✓
 
@@ -847,9 +952,15 @@ Ajuste DESDE CERO de cada problema de redox. Generado por gen_ajustes.py (no edi
 
 *Igualo los electrones:* la reducción gana 2 e⁻ y la oxidación pierde 2 e⁻. Ya son iguales, así que sumo tal cual.
 
-*Sumo y tacho los 2 e⁻:*
+*Sumo las dos semirreacciones:* pongo todo lo de la izquierda junto y todo lo de la derecha junto. Los 2 e⁻ están a los dos lados (los que se pierden son los que se ganan), así que se tachan.
+
+- Al sumar queda: I₂ + 2 S₂O₃²⁻ → 2 I⁻ + S₄O₆²⁻
+
+*¿Hay que simplificar?* **No:** ninguna especie sale a la vez a la izquierda y a la derecha de la flecha, así que no hay nada que tachar. La ecuación queda así:
 
 **I₂ + 2 S₂O₃²⁻ → 2 I⁻ + S₄O₆²⁻**
+
+*¿Paso a especies neutras?* **No hace falta:** el enunciado no lo pide y lo que me preguntan sale igual con la ecuación iónica (la relación entre las especies que reaccionan no cambia). Solo se pasa a neutras cuando lo piden o cuando hay que calcular cuánto ácido hace falta.
 
 *Compruebo:* átomos y cargas iguales a los dos lados ✓
 
@@ -896,9 +1007,15 @@ Ajuste DESDE CERO de cada problema de redox. Generado por gen_ajustes.py (no edi
 
 *Igualo los electrones:* la reducción gana 2 e⁻ y la oxidación pierde 2 e⁻. Ya son iguales, así que sumo tal cual.
 
-*Sumo y tacho los 2 e⁻:*
+*Sumo las dos semirreacciones:* pongo todo lo de la izquierda junto y todo lo de la derecha junto. Los 2 e⁻ están a los dos lados (los que se pierden son los que se ganan), así que se tachan.
+
+- Al sumar queda: I₂ + 2 S₂O₃²⁻ → 2 I⁻ + S₄O₆²⁻
+
+*¿Hay que simplificar?* **No:** ninguna especie sale a la vez a la izquierda y a la derecha de la flecha, así que no hay nada que tachar. La ecuación queda así:
 
 **I₂ + 2 S₂O₃²⁻ → 2 I⁻ + S₄O₆²⁻**
+
+*¿Paso a especies neutras?* **No hace falta:** el enunciado no lo pide y lo que me preguntan sale igual con la ecuación iónica (la relación entre las especies que reaccionan no cambia). Solo se pasa a neutras cuando lo piden o cuando hay que calcular cuánto ácido hace falta.
 
 *Compruebo:* átomos y cargas iguales a los dos lados ✓
 
@@ -938,11 +1055,18 @@ Ajuste DESDE CERO de cada problema de redox. Generado por gen_ajustes.py (no edi
 - 4 NO₃⁻ + 8 H⁺ + 4 e⁻ → 4 NO₂ + 4 H₂O
 - Sn + 2 H₂O → SnO₂ + 4 H⁺ + 4 e⁻
 
-*Sumo y tacho los 4 e⁻ (y junto o tacho lo que sale repetido a los dos lados):*
+*Sumo las dos semirreacciones:* pongo todo lo de la izquierda junto y todo lo de la derecha junto. Los 4 e⁻ están a los dos lados (los que se pierden son los que se ganan), así que se tachan.
 
-- Sin simplificar: 4 NO₃⁻ + 8 H⁺ + Sn + 2 H₂O → 4 NO₂ + 4 H₂O + SnO₂ + 4 H⁺
+- Al sumar queda: 4 NO₃⁻ + 8 H⁺ + Sn + 2 H₂O → 4 NO₂ + 4 H₂O + SnO₂ + 4 H⁺
+
+*Simplifico:* hay especies que salen **a los dos lados** de la flecha. Se tachan como en una resta, igual que si entras con 16 € y sales con 10 €: en realidad has gastado 6 €.
+
+- **H⁺:** hay 8 a la izquierda y 4 a la derecha → tacho 4 de cada lado → quedan **4 H⁺ a la izquierda**.
+- **H₂O:** hay 2 a la izquierda y 4 a la derecha → tacho 2 de cada lado → quedan **2 H₂O a la derecha**.
 
 **Sn + 4 NO₃⁻ + 4 H⁺ → SnO₂ + 4 NO₂ + 2 H₂O**
+
+*¿Por qué aquí sí paso a especies neutras?* Porque el enunciado lo pide («especies neutras», «sales neutras»), o porque me preguntan cuánto **ácido** hace falta. Lo que hago es volver a poner los iones espectadores de cada frasco (K⁺, SO₄²⁻, NO₃⁻…), **los mismos a los dos lados**, y juntarlos en sustancias enteras.
 
 *A especies neutras: 4 H⁺ + 4 NO₃⁻ = 4 HNO₃ (aquí no hace falta añadir nada, porque el SnO₂ ya es neutro)*
 
@@ -986,11 +1110,17 @@ Ajuste DESDE CERO de cada problema de redox. Generado por gen_ajustes.py (no edi
 
 *Igualo los electrones:* la reducción gana 2 e⁻ y la oxidación pierde 2 e⁻. Ya son iguales, así que sumo tal cual.
 
-*Sumo y tacho los 2 e⁻ (y junto o tacho lo que sale repetido a los dos lados):*
+*Sumo las dos semirreacciones:* pongo todo lo de la izquierda junto y todo lo de la derecha junto. Los 2 e⁻ están a los dos lados (los que se pierden son los que se ganan), así que se tachan.
 
-- Sin simplificar: MnO₂ + 4 H⁺ + H₂C₂O₄ → Mn²⁺ + 2 H₂O + 2 CO₂ + 2 H⁺
+- Al sumar queda: MnO₂ + 4 H⁺ + H₂C₂O₄ → Mn²⁺ + 2 H₂O + 2 CO₂ + 2 H⁺
+
+*Simplifico:* hay especies que salen **a los dos lados** de la flecha. Se tachan como en una resta, igual que si entras con 16 € y sales con 10 €: en realidad has gastado 6 €.
+
+- **H⁺:** hay 4 a la izquierda y 2 a la derecha → tacho 2 de cada lado → quedan **2 H⁺ a la izquierda**.
 
 **MnO₂ + H₂C₂O₄ + 2 H⁺ → Mn²⁺ + 2 CO₂ + 2 H₂O**
+
+*¿Paso a especies neutras?* **No hace falta:** el enunciado no lo pide y lo que me preguntan sale igual con la ecuación iónica (la relación entre las especies que reaccionan no cambia). Solo se pasa a neutras cuando lo piden o cuando hay que calcular cuánto ácido hace falta.
 
 *Compruebo:* átomos y cargas iguales a los dos lados ✓
 
@@ -1024,11 +1154,17 @@ Ajuste DESDE CERO de cada problema de redox. Generado por gen_ajustes.py (no edi
 - 2 MnO₄⁻ + 16 H⁺ + 10 e⁻ → 2 Mn²⁺ + 8 H₂O
 - 5 H₂C₂O₄ → 10 CO₂ + 10 H⁺ + 10 e⁻
 
-*Sumo y tacho los 10 e⁻ (y junto o tacho lo que sale repetido a los dos lados):*
+*Sumo las dos semirreacciones:* pongo todo lo de la izquierda junto y todo lo de la derecha junto. Los 10 e⁻ están a los dos lados (los que se pierden son los que se ganan), así que se tachan.
 
-- Sin simplificar: 2 MnO₄⁻ + 16 H⁺ + 5 H₂C₂O₄ → 2 Mn²⁺ + 8 H₂O + 10 CO₂ + 10 H⁺
+- Al sumar queda: 2 MnO₄⁻ + 16 H⁺ + 5 H₂C₂O₄ → 2 Mn²⁺ + 8 H₂O + 10 CO₂ + 10 H⁺
+
+*Simplifico:* hay especies que salen **a los dos lados** de la flecha. Se tachan como en una resta, igual que si entras con 16 € y sales con 10 €: en realidad has gastado 6 €.
+
+- **H⁺:** hay 16 a la izquierda y 10 a la derecha → tacho 10 de cada lado → quedan **6 H⁺ a la izquierda**.
 
 **2 MnO₄⁻ + 5 H₂C₂O₄ + 6 H⁺ → 2 Mn²⁺ + 10 CO₂ + 8 H₂O**
+
+*¿Paso a especies neutras?* **No hace falta:** el enunciado no lo pide y lo que me preguntan sale igual con la ecuación iónica (la relación entre las especies que reaccionan no cambia). Solo se pasa a neutras cuando lo piden o cuando hay que calcular cuánto ácido hace falta.
 
 *Compruebo:* átomos y cargas iguales a los dos lados ✓
 
@@ -1066,11 +1202,15 @@ Ajuste DESDE CERO de cada problema de redox. Generado por gen_ajustes.py (no edi
 - 2 MnO₄⁻ + 16 H⁺ + 10 e⁻ → 2 Mn²⁺ + 8 H₂O
 - 5 C₂O₄²⁻ → 10 CO₂ + 10 e⁻
 
-*Sumo y tacho los 10 e⁻ (y junto o tacho lo que sale repetido a los dos lados):*
+*Sumo las dos semirreacciones:* pongo todo lo de la izquierda junto y todo lo de la derecha junto. Los 10 e⁻ están a los dos lados (los que se pierden son los que se ganan), así que se tachan.
 
-- Sin simplificar: 2 MnO₄⁻ + 16 H⁺ + 5 C₂O₄²⁻ → 2 Mn²⁺ + 8 H₂O + 10 CO₂
+- Al sumar queda: 2 MnO₄⁻ + 16 H⁺ + 5 C₂O₄²⁻ → 2 Mn²⁺ + 8 H₂O + 10 CO₂
+
+*¿Hay que simplificar?* **No:** ninguna especie sale a la vez a la izquierda y a la derecha de la flecha, así que no hay nada que tachar. La ecuación queda así:
 
 **2 MnO₄⁻ + 5 C₂O₄²⁻ + 16 H⁺ → 2 Mn²⁺ + 10 CO₂ + 8 H₂O**
+
+*¿Paso a especies neutras?* **No hace falta:** el enunciado no lo pide y lo que me preguntan sale igual con la ecuación iónica (la relación entre las especies que reaccionan no cambia). Solo se pasa a neutras cuando lo piden o cuando hay que calcular cuánto ácido hace falta.
 
 *Compruebo:* átomos y cargas iguales a los dos lados ✓
 
@@ -1106,15 +1246,19 @@ Ajuste DESDE CERO de cada problema de redox. Generado por gen_ajustes.py (no edi
 - 2 IO₃⁻ + 12 H⁺ + 10 e⁻ → I₂ + 6 H₂O
 - 10 I⁻ → 5 I₂ + 10 e⁻
 
-*Sumo y tacho los 10 e⁻ (y junto o tacho lo que sale repetido a los dos lados):*
+*Sumo las dos semirreacciones:* pongo todo lo de la izquierda junto y todo lo de la derecha junto. Los 10 e⁻ están a los dos lados (los que se pierden son los que se ganan), así que se tachan.
 
-- Sin simplificar: 2 IO₃⁻ + 12 H⁺ + 10 I⁻ → I₂ + 6 H₂O + 5 I₂
+- Al sumar queda: 2 IO₃⁻ + 12 H⁺ + 10 I⁻ → I₂ + 6 H₂O + 5 I₂
+
+*¿Hay que simplificar?* **No:** ninguna especie sale a la vez a la izquierda y a la derecha de la flecha, así que no hay nada que tachar. La ecuación queda así:
 
 **2 IO₃⁻ + 10 I⁻ + 12 H⁺ → 6 I₂ + 6 H₂O**
 
 *Divido todo entre 2 (todos los coeficientes son pares)*
 
 **IO₃⁻ + 5 I⁻ + 6 H⁺ → 3 I₂ + 3 H₂O**
+
+*¿Por qué aquí sí paso a especies neutras?* Porque el enunciado lo pide («especies neutras», «sales neutras»), o porque me preguntan cuánto **ácido** hace falta. Lo que hago es volver a poner los iones espectadores de cada frasco (K⁺, SO₄²⁻, NO₃⁻…), **los mismos a los dos lados**, y juntarlos en sustancias enteras.
 
 *A sales neutras: el IO₃⁻ y el I⁻ van con K⁺ (KIO₃ y 5 KI: 6 K⁺) y los 6 H⁺ los pone el H₂SO₄ (3 SO₄²⁻). A la derecha: 6 K⁺ + 3 SO₄²⁻ = 3 K₂SO₄*
 
@@ -1146,9 +1290,15 @@ Ajuste DESDE CERO de cada problema de redox. Generado por gen_ajustes.py (no edi
 
 *Igualo los electrones:* la reducción gana 2 e⁻ y la oxidación pierde 2 e⁻. Ya son iguales, así que sumo tal cual.
 
-*Sumo y tacho los 2 e⁻:*
+*Sumo las dos semirreacciones:* pongo todo lo de la izquierda junto y todo lo de la derecha junto. Los 2 e⁻ están a los dos lados (los que se pierden son los que se ganan), así que se tachan.
+
+- Al sumar queda: I₂ + 2 S₂O₃²⁻ → 2 I⁻ + S₄O₆²⁻
+
+*¿Hay que simplificar?* **No:** ninguna especie sale a la vez a la izquierda y a la derecha de la flecha, así que no hay nada que tachar. La ecuación queda así:
 
 **I₂ + 2 S₂O₃²⁻ → 2 I⁻ + S₄O₆²⁻**
+
+*¿Paso a especies neutras?* **No hace falta:** el enunciado no lo pide y lo que me preguntan sale igual con la ecuación iónica (la relación entre las especies que reaccionan no cambia). Solo se pasa a neutras cuando lo piden o cuando hay que calcular cuánto ácido hace falta.
 
 *Compruebo:* átomos y cargas iguales a los dos lados ✓
 
@@ -1195,11 +1345,17 @@ Ajuste DESDE CERO de cada problema de redox. Generado por gen_ajustes.py (no edi
 - 2 MnO₄⁻ + 16 H⁺ + 10 e⁻ → 2 Mn²⁺ + 8 H₂O
 - 5 H₂C₂O₄ → 10 CO₂ + 10 H⁺ + 10 e⁻
 
-*Sumo y tacho los 10 e⁻ (y junto o tacho lo que sale repetido a los dos lados):*
+*Sumo las dos semirreacciones:* pongo todo lo de la izquierda junto y todo lo de la derecha junto. Los 10 e⁻ están a los dos lados (los que se pierden son los que se ganan), así que se tachan.
 
-- Sin simplificar: 2 MnO₄⁻ + 16 H⁺ + 5 H₂C₂O₄ → 2 Mn²⁺ + 8 H₂O + 10 CO₂ + 10 H⁺
+- Al sumar queda: 2 MnO₄⁻ + 16 H⁺ + 5 H₂C₂O₄ → 2 Mn²⁺ + 8 H₂O + 10 CO₂ + 10 H⁺
+
+*Simplifico:* hay especies que salen **a los dos lados** de la flecha. Se tachan como en una resta, igual que si entras con 16 € y sales con 10 €: en realidad has gastado 6 €.
+
+- **H⁺:** hay 16 a la izquierda y 10 a la derecha → tacho 10 de cada lado → quedan **6 H⁺ a la izquierda**.
 
 **2 MnO₄⁻ + 5 H₂C₂O₄ + 6 H⁺ → 2 Mn²⁺ + 10 CO₂ + 8 H₂O**
+
+*¿Paso a especies neutras?* **No hace falta:** el enunciado no lo pide y lo que me preguntan sale igual con la ecuación iónica (la relación entre las especies que reaccionan no cambia). Solo se pasa a neutras cuando lo piden o cuando hay que calcular cuánto ácido hace falta.
 
 *Compruebo:* átomos y cargas iguales a los dos lados ✓
 
@@ -1234,11 +1390,15 @@ Ajuste DESDE CERO de cada problema de redox. Generado por gen_ajustes.py (no edi
 - MnO₄⁻ + 8 H⁺ + 5 e⁻ → Mn²⁺ + 4 H₂O
 - 5 Fe²⁺ → 5 Fe³⁺ + 5 e⁻
 
-*Sumo y tacho los 5 e⁻ (y junto o tacho lo que sale repetido a los dos lados):*
+*Sumo las dos semirreacciones:* pongo todo lo de la izquierda junto y todo lo de la derecha junto. Los 5 e⁻ están a los dos lados (los que se pierden son los que se ganan), así que se tachan.
 
-- Sin simplificar: MnO₄⁻ + 8 H⁺ + 5 Fe²⁺ → Mn²⁺ + 4 H₂O + 5 Fe³⁺
+- Al sumar queda: MnO₄⁻ + 8 H⁺ + 5 Fe²⁺ → Mn²⁺ + 4 H₂O + 5 Fe³⁺
+
+*¿Hay que simplificar?* **No:** ninguna especie sale a la vez a la izquierda y a la derecha de la flecha, así que no hay nada que tachar. La ecuación queda así:
 
 **MnO₄⁻ + 5 Fe²⁺ + 8 H⁺ → Mn²⁺ + 5 Fe³⁺ + 4 H₂O**
+
+*¿Paso a especies neutras?* **No hace falta:** el enunciado no lo pide y lo que me preguntan sale igual con la ecuación iónica (la relación entre las especies que reaccionan no cambia). Solo se pasa a neutras cuando lo piden o cuando hay que calcular cuánto ácido hace falta.
 
 *Compruebo:* átomos y cargas iguales a los dos lados ✓
 
@@ -1276,11 +1436,15 @@ No hace falta para las cuentas: solo sirve para que todo el hierro quede como Fe
 - Cr₂O₇²⁻ + 14 H⁺ + 6 e⁻ → 2 Cr³⁺ + 7 H₂O
 - 6 Fe²⁺ → 6 Fe³⁺ + 6 e⁻
 
-*Sumo y tacho los 6 e⁻ (y junto o tacho lo que sale repetido a los dos lados):*
+*Sumo las dos semirreacciones:* pongo todo lo de la izquierda junto y todo lo de la derecha junto. Los 6 e⁻ están a los dos lados (los que se pierden son los que se ganan), así que se tachan.
 
-- Sin simplificar: Cr₂O₇²⁻ + 14 H⁺ + 6 Fe²⁺ → 2 Cr³⁺ + 7 H₂O + 6 Fe³⁺
+- Al sumar queda: Cr₂O₇²⁻ + 14 H⁺ + 6 Fe²⁺ → 2 Cr³⁺ + 7 H₂O + 6 Fe³⁺
+
+*¿Hay que simplificar?* **No:** ninguna especie sale a la vez a la izquierda y a la derecha de la flecha, así que no hay nada que tachar. La ecuación queda así:
 
 **Cr₂O₇²⁻ + 6 Fe²⁺ + 14 H⁺ → 2 Cr³⁺ + 6 Fe³⁺ + 7 H₂O**
+
+*¿Paso a especies neutras?* **No hace falta:** el enunciado no lo pide y lo que me preguntan sale igual con la ecuación iónica (la relación entre las especies que reaccionan no cambia). Solo se pasa a neutras cuando lo piden o cuando hay que calcular cuánto ácido hace falta.
 
 *Compruebo:* átomos y cargas iguales a los dos lados ✓
 
@@ -1315,11 +1479,15 @@ No hace falta para las cuentas: solo sirve para que todo el hierro quede como Fe
 - Cr₂O₇²⁻ + 14 H⁺ + 6 e⁻ → 2 Cr³⁺ + 7 H₂O
 - 6 Fe²⁺ → 6 Fe³⁺ + 6 e⁻
 
-*Sumo y tacho los 6 e⁻ (y junto o tacho lo que sale repetido a los dos lados):*
+*Sumo las dos semirreacciones:* pongo todo lo de la izquierda junto y todo lo de la derecha junto. Los 6 e⁻ están a los dos lados (los que se pierden son los que se ganan), así que se tachan.
 
-- Sin simplificar: Cr₂O₇²⁻ + 14 H⁺ + 6 Fe²⁺ → 2 Cr³⁺ + 7 H₂O + 6 Fe³⁺
+- Al sumar queda: Cr₂O₇²⁻ + 14 H⁺ + 6 Fe²⁺ → 2 Cr³⁺ + 7 H₂O + 6 Fe³⁺
+
+*¿Hay que simplificar?* **No:** ninguna especie sale a la vez a la izquierda y a la derecha de la flecha, así que no hay nada que tachar. La ecuación queda así:
 
 **Cr₂O₇²⁻ + 6 Fe²⁺ + 14 H⁺ → 2 Cr³⁺ + 6 Fe³⁺ + 7 H₂O**
+
+*¿Paso a especies neutras?* **No hace falta:** el enunciado no lo pide y lo que me preguntan sale igual con la ecuación iónica (la relación entre las especies que reaccionan no cambia). Solo se pasa a neutras cuando lo piden o cuando hay que calcular cuánto ácido hace falta.
 
 *Compruebo:* átomos y cargas iguales a los dos lados ✓
 
@@ -1351,11 +1519,15 @@ No hace falta para las cuentas: solo sirve para que todo el hierro quede como Fe
 - MnO₄⁻ + 8 H⁺ + 5 e⁻ → Mn²⁺ + 4 H₂O
 - 5 Fe²⁺ → 5 Fe³⁺ + 5 e⁻
 
-*Sumo y tacho los 5 e⁻ (y junto o tacho lo que sale repetido a los dos lados):*
+*Sumo las dos semirreacciones:* pongo todo lo de la izquierda junto y todo lo de la derecha junto. Los 5 e⁻ están a los dos lados (los que se pierden son los que se ganan), así que se tachan.
 
-- Sin simplificar: MnO₄⁻ + 8 H⁺ + 5 Fe²⁺ → Mn²⁺ + 4 H₂O + 5 Fe³⁺
+- Al sumar queda: MnO₄⁻ + 8 H⁺ + 5 Fe²⁺ → Mn²⁺ + 4 H₂O + 5 Fe³⁺
+
+*¿Hay que simplificar?* **No:** ninguna especie sale a la vez a la izquierda y a la derecha de la flecha, así que no hay nada que tachar. La ecuación queda así:
 
 **MnO₄⁻ + 5 Fe²⁺ + 8 H⁺ → Mn²⁺ + 5 Fe³⁺ + 4 H₂O**
+
+*¿Paso a especies neutras?* **No hace falta:** el enunciado no lo pide y lo que me preguntan sale igual con la ecuación iónica (la relación entre las especies que reaccionan no cambia). Solo se pasa a neutras cuando lo piden o cuando hay que calcular cuánto ácido hace falta.
 
 *Compruebo:* átomos y cargas iguales a los dos lados ✓
 
