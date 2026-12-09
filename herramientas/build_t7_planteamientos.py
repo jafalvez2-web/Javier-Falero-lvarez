@@ -218,7 +218,7 @@ def reorganiza_redox(base):
            'Los 28 problemas de redox están clasificados en **7 tipos**. Delante de cada tipo tienes **cómo reconocerlo**, **qué pasa** y sus dos dibujos: el laboratorio momento a momento y el zoom de los electrones. La explicación completa de cada tipo, con su ejemplo resuelto, está en `Redox_T7_tipos.pdf`.', '',
            '| Tipo | Lo reconoces porque… | Problemas |', '|---|---|---|']
     for i, (t, rec, _, cs) in enumerate(TIPOS_REDOX, 1):
-        out.append(f'| **{i} · {t.split(" (")[0]}** | {rec.replace("**", "")} | {", ".join(c.replace("P7-", "") for c in cs)} |')
+        out.append(f'| **{i} · {t.split(" (")[0]}** | {rec.replace("**", "")} | {", ".join(cs)} |')
     out.append('')
     for i, (t, rec, que, cs) in enumerate(TIPOS_REDOX, 1):
         out += ['<div class="newpage"></div>', '', f'#### Tipo {i} · {t}', '',
@@ -274,6 +274,9 @@ def main():
         hechas.append(code)
     print('fichas con flechas:', len(hechas))
     base = reorganiza_redox(base)
+    sys.path.insert(0, os.path.join(H, 'redox_tipos'))
+    import numeracion
+    base = numeracion.renum(base)          # redox: numeración nueva, por tipos (6.1–6.10 tipo 1, …)
     sys.path.insert(0, os.path.join(H, 'redox_tipos'))
     import figs as redox_figs
     for k, f in redox_figs.FIGS.items():

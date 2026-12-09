@@ -138,6 +138,7 @@ Son instrucciones explícitas suyas. Cuando no se han cumplido, se ha enfadado.
     - **La situación se explica despacio**, como en el laboratorio: qué hay en cada recipiente, qué le pasa a cada molécula o ion, qué cambia y qué se mide.
     - **Muy gráfico:** por cada tipo, al menos un dibujo grande (material de laboratorio, zooms de moléculas, barras o gráficas, flechas de electrones o de desplazamiento del equilibrio…). Si una idea se puede dibujar, se dibuja.
     - **Suele estudiar desde el móvil:** imágenes **en vertical y con letra grande**, enviadas como imagen en el chat; texto corto y por bloques. Lo que haya que guardar se mete además en el PDF del tema.
+    - **Problemas clasificados por TIPO DE EJERCICIO y numerados en ese orden** (lo pidió así): en el Tema 7, el apartado de redox va en 7 tipos, y los números siguen a los tipos (tipo 1 = P7-6.1 a 6.10, tipo 2 = 6.11-6.13…). La tabla de traducción de la numeración antigua está en `herramientas/redox_tipos/numeracion.py` y se aplica al montar los PDF. En los temas nuevos, numerar directamente así.
     - Se mantiene todo lo anterior: planteamiento antes que las cuentas, «Lo que vamos a hacer», las flechas, las ecuaciones pieza a pieza y las reacciones bien visibles.
 ---
 

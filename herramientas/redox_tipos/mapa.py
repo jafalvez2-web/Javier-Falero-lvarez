@@ -1,4 +1,5 @@
 from comun import *
+from numeracion import renum
 
 TIPOS = [
     ('Valoración directa', 'la BASE de todos',
@@ -23,6 +24,7 @@ TIPOS = [
      ['Primero averiguo una concentración', 'y la uso después; o valoro la misma', 'muestra de dos formas distintas.'],
      'P7-6.13, 6.26, 6.27, 6.28'),
 ]
+TIPOS = [(a, b, c, renum(d, cortos=True)) for a, b, c, d in TIPOS]
 COLS = ['#7209b9', '#2f6fb3', '#1d9e75', '#b38f00', '#8e44ad', '#c0392b', '#d35400']
 
 o = [titulo(0, '★', 'Redox del Tema 7: los 7 tipos')]

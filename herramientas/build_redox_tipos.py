@@ -18,7 +18,8 @@ PDF = os.path.join(os.path.dirname(H), 'tema7', 'apuntes', 'Redox_T7_tipos.pdf')
 def main():
     for k, f in figs.FIGS.items():
         open(os.path.join(H, 'img', f'redox_{k}.svg'), 'w', encoding='utf-8').write(f())
-    text = B.reacciones(open(SRC, encoding='utf-8').read())
+    import numeracion
+    text = B.reacciones(numeracion.renum(open(SRC, encoding='utf-8').read(), cortos=True))
     text = re.sub(r'\[\[PLAN\n(.*?)\n\]\]', lambda m: B.plan_html(m.group(1)), text, flags=re.S)
     text = re.sub(r'^\*\*([①-⑳][^*]*)\*\*(.*)$',
                   lambda m: f'<p class="paso">{m.group(1)}<span style="font-weight:400;color:#111">{re.sub(r"[*][*](.+?)[*][*]", r"<b>\1</b>", m.group(2))}</span></p>', text, flags=re.M)

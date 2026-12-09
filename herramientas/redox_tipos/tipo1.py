@@ -1,6 +1,7 @@
 from comun import *
+from numeracion import renum
 o = [titulo(0, 1, 'Tipo 1 · Valoración directa')]
-o.append(parrafo(W / 2, 72, ['Ejemplo: P7-6.10 · % de Fe en un mineral'], 14, '#444', 'middle'))
+o.append(parrafo(W / 2, 72, [renum('Ejemplo: P7-6.10 · % de Fe en un mineral')], 14, '#444', 'middle'))
 cj, h = caja2(14, 88, W - 28, ['El enunciado, en corto:', '0,9132 g de mineral se disuelven en HCl y el Fe', 'queda como Fe²⁺. Se valora con 28,72 mL de', 'K₂Cr₂O₇ 0,05051 M (pasa a Cr³⁺). ¿% de Fe?'], '#444', '#f4f4f4', 13.5)
 o.append(cj)
 y = 88 + h + 18
