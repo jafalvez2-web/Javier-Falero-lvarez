@@ -43,6 +43,8 @@ class Scene:
         'r' la última letra en x (el texto va a la izquierda). lp: direcciones de los pares libres.
         charge: '+' o '-' (círculo rojo) en cpos."""
         self.atoms[aid] = dict(x=x, y=y, label=label, col=col, align=align, r=0 if label == '' else 12)
+        if label == '':
+            self.pts.append((x, y))
         n = len(label)
         if label:
             if align == 'c':
@@ -209,6 +211,22 @@ class Scene:
             u = 1 - t
             self.pts.append((u ** 3 * p0[0] + 3 * u * u * t * c1[0] + 3 * u * t * t * c2[0] + t ** 3 * p3[0],
                              u ** 3 * p0[1] + 3 * u * u * t * c1[1] + 3 * u * t * t * c2[1] + t ** 3 * p3[1]))
+
+    # ---------- anillos ----------
+    def ring(self, p, cx, cy, R=38, a0=180, col='k', double=(1, 3, 5)):
+        """benceno: vértices p0..p5 (sin letra) en a0 + 60k grados; dobles enlaces dibujados por dentro"""
+        for k in range(6):
+            t = math.radians(a0 + 60 * k)
+            self.atom(p + str(k), cx + R * math.cos(t), cy + R * math.sin(t), '', col=col)
+        for k in range(6):
+            self.bond(p + str(k), p + str((k + 1) % 6), col=col)
+        for k in double:
+            A, B = self.atoms[p + str(k)], self.atoms[p + str((k + 1) % 6)]
+            f, sh = 0.76, 0.16
+            ax, ay = cx + (A['x'] - cx) * f, cy + (A['y'] - cy) * f
+            bx, by = cx + (B['x'] - cx) * f, cy + (B['y'] - cy) * f
+            ax, ay, bx, by = ax + (bx - ax) * sh, ay + (by - ay) * sh, bx - (bx - ax) * sh, by - (by - ay) * sh
+            self.items.append((1, f'<line x1="{ax:.1f}" y1="{ay:.1f}" x2="{bx:.1f}" y2="{by:.1f}" stroke="{COL[col]}" stroke-width="1.7" stroke-linecap="round"/>'))
 
     # ---------- salida ----------
     def svg(self, pad=12, width=None):
