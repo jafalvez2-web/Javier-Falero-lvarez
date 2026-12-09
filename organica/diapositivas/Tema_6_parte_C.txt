@@ -1,0 +1,641 @@
+  TEMA 6. REACCIONES Y MECANISMOS
+
+Reacciones y mecanismos (parte C)
+
+6.4. Reacciones de Sustitución Nucleofílica Acílica.
+    6.4.1. Interconversión entre derivados de ácidos.
+    6.4.2. Hidrólisis de ésteres y amidas.
+6.5. Reacciones de adición a enlaces múltiples.
+    6.5.1. Adición a alquenos.
+    6.5.2. Adición nucleófila a compuestos carbonílicos.
+6.6. Reacciones de sustitución en anillos aromáticos.
+6.7. Oxidaciones y reducciones.
+
+                                                           1
+6.4. Sustitución Nucleófila Acílica (SNAc)
+Los ácidos carboxílicos y sus derivados se caracterizan por experimentar
+reacciones de sustitución nucleófila (a través de un mecanismo de adición
+nucleofílica-eliminación), donde se reemplaza los grupos OH, Cl, OC=OR, NH2
+u OR´ por otro grupo básico/nucleófilo. Esta reacción se conoce como
+sustitución nucleófila acílica.
+
+
+
+
+                                                                        2
+Mecanismo de la SNAc :
+
+
+
+
+                       un intermedio tetraédrico
+
+Los aldehídos y cetonas no dan SNAc:
+                                             Si un aldehído o una cetona
+                                             reaccionase mediante un
+                                             proceso       de      adición
+                                             nucleófila-eliminación,     el
+                                             intermedio        tetraédrico
+                                             debería expulsar un ión
+                                             hidruro (H-) o un ión
+                                             alcanuro (R-). Ambos son
+                                             compuestos muy básicos y
+                                             por tanto muy malos grupos
+                                             salientes.
+                                                                              3
+SNAc: Catálisis ácida
+
+
+
+
+                        4
+6.4.1. Interconversión entre derivados de ácido
+
+ Reactividad relativa
+ de los derivados de
+ ácido en SNAc
+
+
+
+
+                 Derivados más reactivos pueden convertirse con
+                 facilidad en otros derivados menos reactivos.
+El haluro de ácido se puede convertir en todos los demás por
+SNAc
+
+ Los ácidos, poco reactivos en SNAc,
+ se convierten en cloruros de ácido
+ fácilmente por reacción con tricloruro
+ de fósforo, por ejemplo.
+
+
+
+
+ Los cloruros de ácido se utilizan para construir moléculas complejas a partir de un
+ ácido y una amina/alcohol simples, estaríamos también ante un caso de
+ reacciones de condensación que originan ésteres o amidas.
+Los anhídridos de ácido también son muy reactivos (aunque
+menos que los haluros) y son muy empleados en la industria
+farmacéutica
+
+Síntesis de aspirina y paracetamol mediante acilación con anhídrido acético (SNAc):
+Biosíntesis de prostaglandinas
+
+
+
+                                   Aspirina, a pH fisiológico
+                                                                La acetilación de la enzima se
+                                                                produce mediante SNAc
+                                                 (transesterificación)
+
+
+
+
+                                 Solución: inhibir la biosíntesis de prostaglandinas,
+                                 inhibiendo a la enzima ciclooxigenasa
+
+
+
+
+                    Algunas prostaglandinas inducen inflamación y fiebre
+Amidas y ésteres están muy presentes en los seres vivos
+
+
+
+
+                                           En el ámbito de las
+                                           proteínas, al enlace C-N de
+                                           las amidas se le conoce
+                                           como enlace peptídico
+
+
+
+
+                                            La función éster está presente
+                                            en los triglicéridos, que son
+                                            los principales componentes de
+                                            grasas y aceites.
+
+         Estructura del triglicérido Trymiristin
+                Reacciones de condensación
+Las reacciones de condensación son una combinación de una reacción de adición y
+una reacción de eliminación. Dos moléculas se combinan para formar un producto y
+eliminan una molécula que es pequeña.
+Ej.: Unión de nucleótidos para formar ácidos nucleicos como ADN o ARN
+
+
+
+
+                                                                            10
+No solo existen ésteres de ácidos carboxílicos, también son muy
+importantes para la vida los ésteres del ácido fosforico
+
+
+
+
+                  Función éster
+                  de ácido
+                  fosfórico
+6.4.2. Hidrólisis de ésteres y amidas
+Los ésteres se pueden hidrolizar por SNAc
+Los ésteres se hidrolizan en medio básico. El proceso se denomina
+SAPONIFICACIÓN. Esta reacción ES IRREVERSIBLE.
+
+
+
+
+                                               SNAc + Ácido-base
+
+
+
+
+ Los ésteres se pueden hidrolizar también en medio ácido, pero es un proceso
+ reversible (menos conveniente)
+                GRASAS Y JABONES
+Hidrólisis de los triacilglicéridos de las grasas y aceites
+
+
+
+
+                                                      Agua
+
+
+
+
+                                              Grasa
+
+
+                                       Agua
+
+
+
+                                                              13
+Las amidas también se pueden hidrolizar por SNAc
+Las amidas se hidrolizan en medio acuoso, con catálisis ácida…
+
+
+
+
+                                Se muestra solo la primera
+                                etapa de la SNAc
+
+
+
+
+                                                 …
+  Una amida es poco reactiva
+  (muy estable) y necesita
+  activarse en medio ácido
+
+
+…y también se hidrolizan en medio básico:
+ Relevancia de los antibióticos que contienen una amida cíclica
+
+                                     Trans-peptidasa: una
+                                     enzima que las bacterias
+                                     utilizan para la construcción
+                                     de su pared celular
+
+
+
+
+La penicilina es una amida cíclica
+(una β-lactama), más reactiva de
+lo habitual por formar parte de un
+ciclo muy tensionado.
+
+
+
+
+                                      La trans-peptidasa queda desactivada tras reacción con
+                                      penicilina, gracias a una esterificación (interconversión de
+                                      derivados de ácido), algo complicado de realizar en el
+                                      laboratorio.
+6.5. Reacciones de adición a enlaces múltiples
+
+ 6.5.1. Adición a alquenos
+Tipos de reacciones de adición a alquenos
+
+
+
+
+                                       En este
+                                       apartado
+
+
+
+
+                                       En el
+                                       apartado de
+                                       oxidaciones
+Mecanismo de adición electrófila
+
+
+
+
+Estos electrones en , al estar más lejos, están
+menos retenidos por los átomos de carbono
+Adición de ZH
+(En este caso: Z = Br)
+
+
+
+
+                                                     Regioselectividad
+                                                     según regla de
+                                                     Markovnikov
+
+
+
+
+         Ocurre exactamente igual con la adición de HCl y HI
+                 Regla de Markovnikov
+La regla de Markovnikov dice que en una adición de ZH el protón se
+añadirá al átomo de carbono olefínico menos sustituido (el carbono con
+más hidrógenos), ya que así se formará el carbocatión más sustituido
+(el carbocatión más estable)
+
+
+
+
+                              X
+Hidratación de alquenos
+
+La hidratación de un alqueno es la reacción inversa a la
+deshidratación de un alcohol.
+Mecanismo
+-Mecanismo
+similar a la adición
+de ZH
+
+-La estabilidad de
+los carbocationes
+intermedios,
+condicionará la
+velocidad de
+reacción (son
+posibles las
+transposiciones)
+
+-Al contrario que
+con ZH, aquí
+todos los pasos
+del mecanismo
+son equilibrios
+      La hidratación de alquenos es un claro ejemplo de
+      reacción reversible:
+
+
+
+
+                                     -H2O
+
+
+
+  Para que tenga cierta eficiencia a nivel sintético, debemos controlar las
+  condiciones de reacción:
+
+
+
+
+Siguiendo el principio de Le Châtelier, podemos desplazar el equilibrio en uno u otro
+sentido aumentando la cantidad de reactivos (H2O) o capturando el producto formado
+(destilación o precipitación)
+6.5. Reacciones de adición a enlaces múltiples
+6.5.2. Adición nucleofílica al grupo carbonilo
+ El carbono carbonílico es electrofílico debido a la polarización del doble
+ enlace C=O
+
+
+
+
+    Geometría trigonal     Geometría                  Geometría
+    plana                  tetraédrica                tetraédrica
+
+
+
+Cuando un nucleófilo ataca al grupo carbonilo, el átomo de carbono pasa
+de tener hibridación sp2 a sp3
+  Tres aspectos importantes de las adiciones nucleofílicas al
+                      grupo carbonilo
+
+
+
+
+Aspecto 1
+
+
+
+Como el carbono carbonílico tiene geometría trigonal plana,
+el nucleófilo puede atacar por la cara superior o por la
+inferior del plano que forma                             25
+Aspecto 2
+Los nucleófilos fuertes atacan directamente:
+
+
+
+
+Aspecto 3
+La adición de nucleófilos débiles es más efectiva si es catalizada en medio
+ácido
+              Adición de nucleófilos oxigenados
+a) Hidratación de cetonas y aldehidos
+                 Mecanismos de la hidratación
+
+
+
+
+                (nucleófilo débil)
+
+
+
+
+(nucleófilo
+fuerte)
+                                                  27
+                      b) Formación de acetales
+                             [H+]                       [H+]
+
+
+
+
+Un aldehído reaccionaría
+de manera similar:
+
+
+ Si la reacción es con un diol, el acetal que se forma sería cíclico:
+
+
+
+
+ Los ácidos más empleados en esta
+ catálisis son los siguientes:
+ c) Formación de hemiacetales estables: monosacáridos
+ Cuando una molécula contiene ambos grupos funcionales (carbonilo e hidroxilo) a una
+ distancia adecuada, se forma un hemiacetal estable:
+
+
+
+
+                                        Los ciclos de 6 eslabones son estables (libres de tensión
+                                        de anillo), y este equilibrio está favorecido hacia la derecha)
+
+ Algo similar sucede en la formación de un ciclo de 5
+ eslabones (también estable):
+
+
+
+
+¿Podría suceder en un carbohidrato,
+por ej. glucosa?:
+
+
+
+
+                             D-glucosa
+Es lo que sucede en los carbohidratos cuando están en disolución acuosa; ni siquiera es
+necesaria la catálisis ácida (H2O puede actuar tanto de HA como de :B):
+
+                                                                    = H-A
+
+
+
+
+                                                             = :B
+
+
+
+
+                                 Los ciclos de 6 eslabones
+                                 obtenidos a partir de
+                                 carbohidratos se conocen,
+                                 generalmente, como
+                                 piranosas
+
+
+
+    Se forman dos hemiacetales cíclicos estables, diasteroisoméricos entre sí
+Otros carbohidratos originan hemiacetales cíclicos de 5 eslabones:
+d) Acetales estables en la naturaleza: disacáridos
+Ejemplos comunes:
+                         C1 y C4 forman parte de la función acetal que une a dos monosacáridos
+
+
+
+
+  Las glicosidasas (ej. beta-                                H2O
+  galactosidasa) son un tipo de enzimas
+  muy importantes capaces de hidrolizar
+  la función acetal
+
+
+ Sacarosa
+
+
+
+
+                                ¿qué enzima es la encargada de hidrolizar al
+                                disacárido sacarosa?
+Adición de nucleófilos nitrogenados
+                          Formación de iminas (I)
+
+
+
+
+                             Es un equilibrio
+La formación de una imina conlleva un proceso de adición nucleófila seguido
+de una eliminación de una molécula de agua en medio ácido
+
+
+
+               pH = 4.5                    El pH sólo debe ser ligeramente
+                                           ácido para evitar la protonación
+                                           total del grupo amino
+
+
+
+                                                                         33
+Formación de iminas (II). Mecanismo
+
+
+
+
+                                      34
+Formación de iminas (III). Ejemplos
+
+
+
+
+ Estas reacciones se engloban dentro de un amplio grupo de reacciones
+ denominadas reacciones de condensación, son una combinación de una
+ reacción de adición y una reacción de eliminación. Dos moléculas se combinan
+ para formar un producto y eliminan una molécula que es pequeña.
+
+                                                                        35
+La formación de una imina es clave para el proceso de visión
+
+
+
+
+    (transformación enzimática
+    en intestino)
+
+
+     (isomerización + oxidación)
+
+
+
+
+                                   Pigmento de la retina, clave para
+                                   el proceso de visión
+6.6. Reacciones de sustitución en anillos aromáticos
+             Sustitución Electrófila Aromática (SEAr)
+
+
+
+
+                             Mecanismo
+
+
+
+
+nucleófilo
+
+
+
+
+                                                    Recuperación de
+                                                    aromaticidad
+            Sustituciones Aromáticas Electrófilas
+
+
+
+
+SAE pueden ser herramientas útiles para modificar moléculas biológicas y así caracterizar
+eventos que ocurren en el nivel molecular o celular en el sistema biológico. Aquí se muestran
+modificaciones del anillo aromático de la tirosina a través de SAE. Estas modificaciones
+pueden causar alteraciones de la proteína de la que forman parte, permitiéndonos estudiar
+diferentes aspectos en el comportamiento de la proteína como, por ejemplo, la localización en
+la célula a la que se transporta después de la síntesis. Esta información puede indicarnos
+cual es su función. Al proceso de modificación de moléculas biológicas en este sentido se llama
+bioconjugación.                                                                              38
+6.7. Reacciones de oxidación y reducción
+Los alcoholes, aldehídos/cetonas y los ácidos carboxílicos se interconvierten
+fácilmente mediante reacciones de oxidación/reducción
+             Reducción en el laboratorio vs organismo vivo
+
+En el lab:
+
+
+
+
+En el organismo:
+
+
+
+
+                                              La catálisis enzimática hace que
+                                              la reacción sea enantioselectiva
+NADH y NADPH, juegan
+el papel del NaBH4 en el
+laboratorio
+
+
+
+
+Mecanismo:
+
+
+NADH es
+reductor
+                           NAD+ es
+                           oxidante
+Un alcohol
+primario se oxida
+a ácido
+carboxílico
+
+
+
+
+Un alcohol
+secundario se
+oxida a cetona
+
+
+
+
+En la naturaleza lo hace el NAD+ (y otros oxidantes biológicos):
+  Ejemplo de reacción biológica de óxido-reducción
+         Acetaldehido + NADH + H+             Etanol + NAD+
+
+            Par reductor : NAD+/NADH      E’o= -0,32 V
+     Par oxidante : Acetaldehido/Etanol   E’o= -0,197 V
+
+       Número de electrones implicados en la reacción: 2
+
+       Las dos semirreacciones serán las siguientes:
+          Acetaldehido + 2e + 2H+           Etanol
+                  NAD+ + 2e + 2H+           NADH + H+
+
+E’o = E’opar oxidante - E’opar reductor = -0,197 - (-0,32) = + 0,123 V
+
+
+ G0' = -nFE’o= -2 equiv mol -1x 96,48 kJ V-1equiv-1x (+0,123 V) =
+                          = -23,7 kJ mol-1
+Los alquenos también se oxidan fácilmente:
+1) Epoxidación de alquenos:
+
+
+
+
+Epoxidación de un alqueno, seguida de apertura catalizada en medio ácido:
+
+       MCPBA
+
+                                             enantiómero
+                                                           ácido m-cloroperbenzoico
+Mecanismo:                    diol “trans”                 (MCPBA), muy utilizado para este fín
+La formación de un epóxido es clave en la biosíntesis del colesterol
+
+                                                         El escualeno es un
+                                                         miembro de la familia
+                                                         de los terpenos
+
+
+    Se trata de una oxidación enzimáica
+    de uno de los dobles enlaces
+
+
+                                                         Intermedio
+                                                         biosintético del
+                                                         colesterol
+46
+  2,4-DNP: agente desacoplante
+                                          La forma protonada, sin carga
+                                          eléctrica del 2,4-dinitrofenol, pasa a
+                                          través de la membrana interna
+                                          mitocondrial intacta. En la matriz, a
+                                          más baja [H+], el ácido débil se
+                                          disocia, la forma disociada pasa la
+                                          membrana interna, destruyendo el
+                                          potencial de membrana. Este
+                                          proceso se puede repetir, de modo
+                                          que una pequeña cantidad del
+                                          agente desacoplante puede
+                                          catalizar el paso de una cantidad
+                                          enorme de protones y hacer un
+                                          corto circuito en la cadena
+                                          respiratoria.
+El 2,4-dinitrofenol, entre otros agentes desacoplantes, desacoplan la cadena de
+transporte de electrones de la fosforilación oxidativa.
+Inhiben la producción de ATP al no generarse el gradiente de pH, pero si permite
+que la cadena de transporte de electrones continúe funcionando.
+Agentes desacopladores (disipan el gradiente de
+              H+) no naturales
+
+
+
+
+                                  Volver a D-23
+

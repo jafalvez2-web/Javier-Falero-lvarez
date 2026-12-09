@@ -7,7 +7,8 @@ Material de orgánica de Javier. Lo usa el agente `.claude/agents/profesor-organ
 | Carpeta | Contenido |
 |---|---|
 | `estilo/` | Fotos de los apuntes de Javier con el estilo de los mecanismos (referencia visual obligatoria) |
-| `diapositivas/` | Diapositivas del profesor (pendientes) |
+| `diapositivas/` | `Tema_6_parte_C_Reacciones_y_mecanismos.pdf` (48 diap.) y su texto en `Tema_6_parte_C.txt` |
+| `apuntes/` | Apuntes que se van haciendo, un bloque cada vez (PDF + PNG de cada mecanismo) |
 
 ## Guía de estilo de los mecanismos (confirmada por Javier)
 
@@ -36,3 +37,34 @@ Ejemplos: `estilo/ejemplo1_SNAc_hidrolisis_basica_esteres.jpg` (SNAc, saponifica
 Las dos cosas:
 - **Imágenes sueltas** (PNG) de cada mecanismo, dibujadas en digital imitando el estilo.
 - **PDF de apuntes** por tema con los mecanismos integrados.
+
+## Cómo se trabaja: reacción a reacción
+
+Javier aprende **un bloque cada vez** y con cada bloque se hacen sus apuntes. Cada **reacción** del bloque sigue siempre este esquema:
+
+1. **REACCIÓN GENERAL**: ecuación global con R, R', condiciones (medio, catalizador, reversible/irreversible).
+2. **MECANISMO**: paso a paso, con el estilo de colores de arriba y el nombre de cada paso (ataque nucleófilo, Int. prot., salida del grupo saliente…).
+3. **EJEMPLO RESUELTO**: una molécula concreta, con el mecanismo completo dibujado.
+4. **EJERCICIOS**: varios de dificultad creciente (predecir producto, dibujar mecanismo, elegir reactivo), con soluciones al final del bloque.
+
+Al terminar cada **bloque** va un **RESUMEN**: tabla con todas las variantes que se pueden dar (sustrato → reactivo/condiciones → producto, reversibilidad, notas). Ejemplo para SNAc: cloruro, anhídrido, éster, amida, ácido × H₂O, OH⁻, ROH, NH₃/aminas, SOCl₂…
+
+### Bloques del Tema 6 (parte C)
+
+| Bloque | Reacciones | Diapositivas |
+|---|---|---|
+| 1. SNAc | Mecanismo general; catálisis ácida; interconversión de derivados; hidrólisis de ésteres (básica = saponificación, ácida); hidrólisis de amidas (ácida, básica); casos biológicos (aspirina, penicilina, grasas y jabones) | 2–15 |
+| 2. Adición electrófila a alquenos | Adición de HX (Markovnikov); hidratación ácida | 16–23 |
+| 3. Adición nucleófila al carbonilo | Hidratación (ácida/básica); hemiacetales y acetales (azúcares); iminas | 24–36 |
+| 4. SEAr | Mecanismo general (complejo σ); halogenación, nitración, sulfonación, Friedel-Crafts | 37–38 |
+| 5. Oxidación y reducción | NaBH₄ y NADH; oxidación de alcoholes (Cr, PCC, NAD⁺); ΔE°'/ΔG°'; epoxidación y apertura ácida | 39–45 |
+
+### Lo que las diapositivas no traen completo (avisar con ⚠️ si se dibuja)
+
+Hidrólisis ácida de ésteres y de amidas (solo primer paso), mecanismo de formación de acetales, epoxidación con perácido, generación del electrófilo en cada SEAr, oxidaciones con Cr/PCC.
+
+### Detalles de las diapositivas
+
+- Los colores de las diapositivas vienen de varios libros (nucleófilo cian, grupo saliente verde, flechas rosas o verdes): **siempre se traducen al estilo de Javier**, nunca se copian.
+- Diap. 6: el texto dice PCl₃; el esquema también da SOCl₂ y PCl₅.
+- Amidas en medio ácido: el producto nitrogenado es NH₄⁺ (= NH₃ + H⁺).
