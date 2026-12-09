@@ -113,7 +113,21 @@ RESULTADO: **pH = 6,50 · Π = 2,45 atm**
 
 ### b) ¿Cuánto HCl (o NaOH) para un tampón de pH 4,0?
 
-**¿Qué pasa?** Un tampón necesita **un ácido débil y su base conjugada a la vez**, en cantidades parecidas. Y funciona bien en el intervalo **pKa ± 1** (T10, diap. 29). En mi vaso hay dos pares posibles:
+**¿Qué pasa?** Un tampón necesita **un ácido débil y su base conjugada a la vez**, en cantidades parecidas. Y funciona bien en el intervalo **pKa ± 1** (T10, diap. 29).
+
+**Ojo: pKa y pH no son lo mismo.** El **pKa** es un número **fijo del ácido** (como su DNI: el del HCOOH es 3,75 siempre). El **pH** es de **la disolución** y cambia según cuánto ácido y cuánta base pongas. Lo que los une es **Henderson**:
+
+$$\text{pH} = \text{p}K_a + \log\dfrac{\text{base}}{\text{ácido}}$$
+
+El pKa es el **punto de partida** y el logaritmo es **cuánto me muevo** de él según la mezcla. Para que siga siendo un tampón (las dos cosas en cantidades parecidas), la relación base/ácido tiene que estar entre 1/10 y 10:
+
+| base / ácido | log | pH del tampón |
+|---|---|---|
+| 1/10 (10 veces más ácido) | −1 | pKa − 1 |
+| 1 (igual de los dos) | 0 | pKa |
+| 10 (10 veces más base) | +1 | pKa + 1 |
+
+O sea: **con un par concreto solo puedo fabricar tampones de pH entre pKa − 1 y pKa + 1**. Fuera de eso uno de los dos casi no está y ya no amortigua. Por eso, para saber **qué par** me sirve para un pH de 4,0, miro **en qué ventana cae el 4,0**. Es el paso 1 de la diapositiva 26: «selecciona un ácido débil con un **pKa próximo** al pH deseado». En mi vaso hay dos pares posibles:
 
 | Par | pKa | Funciona entre | ¿Sirve para pH 4,0? |
 |---|---|---|---|
