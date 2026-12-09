@@ -202,6 +202,7 @@ TIPOS_REDOX = [
 ]
 
 
+DETALLES = dict(re.findall(r'^@@ (\S+)\n(.+?)(?=\n@@ |\Z)', open(os.path.join(H, 'redox_tipos', 'detalles.md'), encoding='utf-8').read(), flags=re.M | re.S))
 GENERAL = dict(re.findall(r'^@@ (\d)\n(.+?)(?=\n@@ |\Z)', open(os.path.join(H, 'redox_tipos', 'tipos_general.md'), encoding='utf-8').read(), flags=re.M | re.S))
 
 
@@ -217,7 +218,7 @@ def reorganiza_redox(base):
     usados = [c for _, _, _, cs in TIPOS_REDOX for c in cs]
     falta = set(fich) - set(usados)
     assert not falta and len(fich) == len(usados), (falta, len(fich), len(usados))
-    out = ['### Problemas de examen, por tipo de ejercicio', '',
+    out = [DETALLES['GLOSARIO'].strip(), '', '### Problemas de examen, por tipo de ejercicio', '',
            'Los 28 problemas de redox están clasificados en **7 tipos**. Delante de cada tipo tienes **cómo reconocerlo**, **qué pasa** y sus dos dibujos: el laboratorio momento a momento y el zoom de los electrones. La explicación completa de cada tipo, con su ejemplo resuelto, está en `Redox_T7_tipos.pdf`.', '',
            '| Tipo | Lo reconoces porque… | Problemas |', '|---|---|---|']
     for i, (t, rec, _, cs) in enumerate(TIPOS_REDOX, 1):
@@ -267,6 +268,8 @@ def main():
             bloque = aj[code].strip().replace('\n#### ', '\n###### ')
             if bloque.startswith('#### '):
                 bloque = '#' * 2 + bloque
+            if code in DETALLES:
+                pre += '\n\n<p class="ajt" style="background:#b38f00">Los detalles del enunciado, uno a uno: qué significan y para qué sirven</p>\n\n' + DETALLES[code].strip()
             pre += '\n\n<p class="ajt">Ajuste de la reacción, paso a paso (desde cero)</p>\n\n' + bloque
         if code in exp:
             plan = plan.replace('[[PLAN', '**Lo que vamos a hacer:** ' + exp[code].strip() + '\n\n[[PLAN', 1)

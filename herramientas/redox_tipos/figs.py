@@ -271,3 +271,27 @@ def t7_zoom():
 
 
 FIGS = {f'{t}_{k}': f for t in range(1, 8) for k, f in (('lab', globals()[f't{t}_lab']), ('zoom', globals()[f't{t}_zoom']))}
+
+
+# ======================================================== ¿para qué el H₂SO₄? (glosario)
+def acido():
+    o = []
+    o.append(texto(FW / 2, 26, '¿Para qué se valora «en presencia de H₂SO₄»?', 16, 'bold', '#7209b9'))
+    # izquierda: con ácido
+    o.append(numero(16, 62, 1, 'CON ácido (H₂SO₄)'))
+    o.append(erlenmeyer(110, 250, 120, 110, '#f8f3fb', .55, [('H⁺', 'r'), ('H⁺', 'r'), ('SO₄²⁻', 'e'), ('H₂O₂', 'r')]))
+    o.append(nota(185, 120, ['MnO₄⁻ + 8 H⁺ + 5 e⁻', '→ Mn²⁺ + 4 H₂O', 'coge 5 e⁻', 'Mn²⁺: incoloro', '→ el morado desaparece', '   y el final se ve (rosa)']))
+    # derecha: sin ácido
+    o.append(numero(380, 62, 2, 'SIN ácido (neutro)'))
+    o.append(erlenmeyer(470, 250, 120, 110, '#f8f3fb', .55, [('H₂O₂', 'r')], 'MnO₂ ↓ (marrón)'))
+    o.append(nota(545, 120, ['MnO₄⁻ + 2 H₂O + 3 e⁻', '→ MnO₂ + 4 OH⁻', 'coge solo 3 e⁻', 'sólido marrón', '→ ensucia y no se ve', '   el punto final']))
+    o.append(caja(30, 300, 660, 112, ['El H₂SO₄ pone los H⁺ que pide la semirreacción del permanganato:',
+                                      'así el Mn baja hasta Mn²⁺ (5 e⁻) y la relación es la que usas en las cuentas (2 : 5, 1 : 5)',
+                                      'No es un dato para las cuentas: no reacciona con lo que mides y su SO₄²⁻ es espectador',
+                                      'Solo aparece en la ecuación neutra (3 H₂SO₄ → K₂SO₄ + 2 MnSO₄)']))
+    o.append(caja(30, 426, 660, 70, ['¿Por qué H₂SO₄ y no HCl ni HNO₃?',
+                                     'el HCl tiene Cl⁻, que el permanganato oxida (gastaría de más) · el HNO₃ ya es oxidante'], '#0a5d0a', '#f2fbf2'))
+    return fig(510, ''.join(o))
+
+
+FIGS['acido'] = acido

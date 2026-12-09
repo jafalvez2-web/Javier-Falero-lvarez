@@ -21,6 +21,9 @@ def main():
     import numeracion
     gen = dict(re.findall(r'^@@ (\d)\n(.+?)(?=\n@@ |\Z)', open(os.path.join(H, 'redox_tipos', 'tipos_general.md'), encoding='utf-8').read(), flags=re.M | re.S))
     src = re.sub(r'\[\[GENERAL (\d)\]\]', lambda m: '### Este tipo, en general\n\n' + gen[m.group(1)].strip(), open(SRC, encoding='utf-8').read())
+    det = dict(re.findall(r'^@@ (\S+)\n(.+?)(?=\n@@ |\Z)', open(os.path.join(H, 'redox_tipos', 'detalles.md'), encoding='utf-8').read(), flags=re.M | re.S))
+    src = re.sub(r'^(\*\*Ejemplo: (P7-6\.\d+)\*\*.*)$', lambda m: m.group(1) + '\n\n**Los detalles del enunciado, uno a uno:**\n\n' + det.get(m.group(2), '').strip(), src, flags=re.M)
+    src = src.replace('### Los 7 tipos, de un vistazo', det['GLOSARIO'].strip().replace('### ', '## ', 1) + '\n\n### Los 7 tipos, de un vistazo', 1)
     text = B.reacciones(numeracion.renum(src, cortos=True))
     text = re.sub(r'\[\[PLAN\n(.*?)\n\]\]', lambda m: B.plan_html(m.group(1)), text, flags=re.S)
     text = re.sub(r'^\*\*([①-⑳][^*]*)\*\*(.*)$',
