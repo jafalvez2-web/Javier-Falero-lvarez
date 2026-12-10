@@ -1,0 +1,611 @@
+# Problemas de examen del Tema 8, por tipo
+
+## Tipo A · De la concentración a la propiedad coligativa (y al revés)
+
+**Cómo reconocerlo:** te dan **cuánto soluto hay** (gramos, %, M, m) y te piden **cuánto sube la Te, cuánto baja la Tf, cuánto baja la presión de vapor o cuánto vale Π**. O al revés: te dan el ΔT que quieres y te piden **cuánto soluto** echar.
+
+**La pregunta clave:** ¿qué concentración pide cada fórmula?
+- **ΔTe y ΔTf → molalidad** (mol / **kg de disolvente**).
+- **Π → molaridad** (mol / **L de disolución**).
+- **ΔP → fracción molar** (Raoult).
+
+Y siempre: **¿es electrolito?** Sal → i = número de iones. Azúcar, urea, glicerol… → i = 1.
+
+[[PLAN
+lo que me dan (g, %) --[① ÷ masa molar]--> mol de soluto --[② ÷ kg de disolvente  ó  ÷ L de disolución]--> m  ó  M --[③ × i × K  ó  × i·R·T]--> !ΔT  ó  Π
+]]
+
+##### P8-1 · Segundo parcial, 18 de enero de 2011 (ej. 4) · Presión osmótica del suero fisiológico (NaCl 0,86 %)
+
+[[SOL 5:134-198]]
+
+[[IMG img/t8_P8-1.svg 100%]]
+
+### Los detalles del enunciado
+
+- **«NaCl al 0,86 %»**: es **% en masa** (cuando no dice nada, es en masa): **0,86 g de NaCl en 100 g de disolución**. Es el suero fisiológico, que es **isotónico con la sangre**.
+- **«a la temperatura normal del cuerpo (37 °C)»**: T = 37 + 273,15 = **310,15 K**. Cambia las cuentas: Π depende de T.
+- **«La densidad de la disolución es 1,005 g/mL»**: la necesito porque Π va con **molaridad** (litros de disolución) y el % me da **gramos** de disolución. La densidad pasa de gramos a mililitros.
+- **No dice que el NaCl sea electrolito**, pero lo es: NaCl → Na⁺ + Cl⁻, **i = 2**. Si te olvidas, sale la mitad.
+- **No da la masa molar del NaCl**: M(NaCl) = 22,99 + 35,45 = **58,44 g/mol**.
+
+**Datos:** 0,86 g NaCl / 100 g disolución · ρ = 1,005 g/mL · T = 310,15 K · i = 2. **Me piden:** Π.
+
+**¿Qué pasa?** Si pusieras este suero y agua pura separados por una membrana, el agua pasaría hacia el suero. Π es la presión que habría que hacer para impedirlo. Para calcularla necesito la **molaridad**, y el dato está en %: hay que traducir. El truco es **inventarme una cantidad cómoda**: cojo **100 g de disolución**. Así sé que tengo 0,86 g de NaCl, y con la densidad sé qué volumen ocupan esos 100 g.
+
+**La fórmula** (diap. 25):
+
+$$\Pi = i \cdot M \cdot R \cdot T$$
+
+**Lo que vamos a hacer:** Cojo 100 g de suero: tienen 0,86 g de NaCl, que paso a moles (①). Con la densidad, paso los 100 g de suero a volumen (②). Moles entre litros me da la molaridad (③). Y con i = 2 aplico Π = i·M·R·T (④).
+
+[[PLAN
+100 g de suero → 0,86 g NaCl --[① ÷ 58,44]--> 0,01472 mol NaCl
+100 g de suero --[② ÷ 1,005 g/mL]--> 99,50 mL = 0,09950 L
+0,01472 mol / 0,09950 L --[③ M = n/V]--> 0,1479 M --[④ × i·R·T (i = 2)]--> !Π
+]]
+
+**① Moles de NaCl en 100 g de suero**
+
+$$n = \dfrac{0{,}86\ \text{g}}{58{,}44\ \text{g/mol}} = 0{,}01472\ \text{mol de NaCl}$$
+
+**② Volumen de esos 100 g de suero** (con la densidad)
+
+$$V = \dfrac{100\ \text{g}}{1{,}005\ \text{g/mL}} = 99{,}50\ \text{mL} = 0{,}09950\ \text{L}$$
+
+**③ Molaridad**
+
+$$M = \dfrac{0{,}01472\ \text{mol}}{0{,}09950\ \text{L}} = 0{,}1479\ \text{M}$$
+
+**④ Presión osmótica** (i = 2: cada NaCl da un Na⁺ y un Cl⁻)
+
+**Reacción** NaCl → Na⁺ + Cl⁻
+
+$$\Pi = 2 \cdot 0{,}1479\ \dfrac{\text{mol}}{\text{L}} \cdot 0{,}08206\ \dfrac{\text{atm}\cdot\text{L}}{\text{mol}\cdot\text{K}} \cdot 310{,}15\ \text{K} = 7{,}53\ \text{atm}$$
+
+RESULTADO: **Π ≈ 7,5 atm** (es la presión osmótica de la sangre: por eso este suero es isotónico)
+
+**Lo que tienes que llevarte:**
+- **Dato en %** → me invento **100 g** de disolución. **Densidad** → paso de gramos a litros.
+- **Π va con molaridad y T en kelvin.** Con sales, **i = número de iones**.
+
+##### P8-2 · Segunda convocatoria, 15 de septiembre de 2016 (ej. 4) · Las cuatro propiedades coligativas de una vez
+
+[[SOL 69:144-317]]
+
+[[IMG img/t8_P8-2.svg 100%]]
+
+### Los detalles del enunciado
+
+- **«no electrolito»**: no se rompe en iones → **i = 1**. Cada molécula es una partícula.
+- **«masa molar de 139,30 g/mol»**: me dice cuántos moles son 1,00 g.
+- **«en 150 g de agua»**: me dan los **kg de disolvente** directamente (0,150 kg): perfecto para la **molalidad**.
+- **«La presión de vapor del agua a 25 °C es 23,76 mmHg»**: es P⁰ del disolvente puro. Para la **disminución** de la presión de vapor uso Raoult.
+- **Kf = 1,86 y Ke = 0,52** (°C/m = °C·kg/mol): las constantes del agua.
+- **Para Π no da la densidad**: como la disolución es muy diluida, tomo **M ≈ m** (1 kg de agua ≈ 1 L de disolución). Hay que decirlo.
+
+**Datos:** 1,00 g de soluto (M = 139,30) · 150 g de agua · 25 °C · P⁰ = 23,76 mmHg · Kf = 1,86 · Ke = 0,52. **Me piden:** ΔP, ΔTf, ΔTe y Π.
+
+**¿Qué pasa?** Es el problema más «de libro»: el mismo número de partículas provoca las cuatro coligativas a la vez. Calculo **los moles una vez** y luego cada propiedad con su concentración: ΔP con **fracción molar**, ΔT con **molalidad**, Π con **molaridad**.
+
+**Las fórmulas** (diap. 13, 19 y 22):
+
+$$\Delta P = P^0 - P = P^0 - x_{agua}P^0 = x_{soluto} \cdot P^0 \qquad \Delta T_f = K_f \cdot m \qquad \Delta T_e = K_e \cdot m \qquad \Pi = M \cdot R \cdot T$$
+
+(El ΔP sale de Raoult: el agua «pierde» justo la fracción que ocupa el soluto.)
+
+**Lo que vamos a hacer:** Saco los moles de soluto (①) y los moles de agua (②). Con los dos, la fracción molar del soluto y el descenso de presión de vapor (③). Con los moles y los kg de agua, la molalidad (④), y con ella ΔTf (⑤) y ΔTe (⑥). Para Π uso M ≈ m (⑦).
+
+[[PLAN
+1,00 g --[① ÷ 139,30]--> 7,179·10⁻³ mol de soluto
+150 g de agua --[② ÷ 18,015]--> 8,326 mol de agua
+mol soluto / mol totales --[③ x_soluto × P⁰]--> !ΔP
+mol soluto / 0,150 kg --[④ molalidad]--> 0,04786 m --[⑤ × Kf]--> !ΔTf
+0,04786 m --[⑥ × Ke]--> !ΔTe
+M ≈ m --[⑦ × R·T]--> !Π
+]]
+
+**① Moles de soluto**
+
+$$n_s = \dfrac{1{,}00\ \text{g}}{139{,}30\ \text{g/mol}} = 7{,}179 \cdot 10^{-3}\ \text{mol}$$
+
+**② Moles de agua**
+
+$$n_{agua} = \dfrac{150\ \text{g}}{18{,}015\ \text{g/mol}} = 8{,}326\ \text{mol}$$
+
+**③ Descenso de la presión de vapor.** Fracción molar del soluto:
+
+$$x_s = \dfrac{7{,}179\cdot 10^{-3}}{8{,}326 + 0{,}00718} = 8{,}615 \cdot 10^{-4}$$
+
+$$\Delta P = x_s \cdot P^0 = 8{,}615\cdot 10^{-4} \cdot 23{,}76\ \text{mmHg} = 2{,}05 \cdot 10^{-2}\ \text{mmHg}$$
+
+**④ Molalidad**
+
+$$m = \dfrac{7{,}179\cdot 10^{-3}\ \text{mol}}{0{,}150\ \text{kg}} = 0{,}04786\ \text{mol/kg}$$
+
+**⑤ Descenso crioscópico**
+
+$$\Delta T_f = 1{,}86 \cdot 0{,}04786 = 8{,}90 \cdot 10^{-2}\ ^\circ\text{C}$$
+
+**⑥ Aumento ebulloscópico**
+
+$$\Delta T_e = 0{,}52 \cdot 0{,}04786 = 2{,}49 \cdot 10^{-2}\ ^\circ\text{C}$$
+
+(El profesor pone 2,50·10⁻²: es el mismo resultado con otro redondeo.)
+
+**⑦ Presión osmótica** (M ≈ m = 0,04786 M; T = 298,15 K; i = 1)
+
+$$\Pi = 0{,}04786 \cdot 0{,}08206 \cdot 298{,}15 = 1{,}17\ \text{atm}$$
+
+RESULTADO: **ΔP = 2,05·10⁻² mmHg · ΔTf = 8,90·10⁻² °C · ΔTe = 2,49·10⁻² °C · Π = 1,17 atm**
+
+**Lo que tienes que llevarte:**
+- **Una sola cuenta de moles y cuatro concentraciones distintas**: x para ΔP, m para ΔT, M para Π.
+- Fíjate en lo **pequeños** que son ΔP y ΔT y lo **grande** que es Π: por eso la presión osmótica es la que se usa para medir masas molares de proteínas.
+
+##### P8-3 · Segundo parcial, 19 de diciembre de 2024 (ej. 2) · ¿Cuánta sal para que el agua hierva 1 °C más?
+
+[[SOL 177:365-422]]
+
+[[IMG img/t8_P8-3.svg 100%]]
+
+### Los detalles del enunciado
+
+- **«cuántos gramos de NaCl»**: es el problema **al revés**: me dan el efecto (ΔTe) y piden la causa (cuánto soluto).
+- **«a 1,0 kg de agua»**: kg de disolvente directamente → molalidad sin más cuentas.
+- **«aumentase 1,0 °C»**: ΔTe = 1,0 °C.
+- **No da Ke del agua**: hay que saberla, **Ke = 0,512 °C·kg/mol** (la da el examen de 2025). Tampoco M(NaCl) = 58,44 g/mol.
+- **NaCl → i = 2.** Si no lo pones, te sale el doble de sal.
+
+**Datos:** 1,0 kg de agua · ΔTe = 1,0 °C · Ke = 0,512 · i = 2. **Me piden:** g de NaCl.
+
+**¿Qué pasa?** La fórmula de siempre, pero despejo la molalidad: ΔTe = i·Ke·m → m = ΔTe / (i·Ke). Con la molalidad y el kilo de agua tengo moles, y con la masa molar, gramos.
+
+**Lo que vamos a hacer:** Despejo la molalidad de la fórmula del aumento ebulloscópico (①). Como hay 1,0 kg de agua, eso son los moles (②), y los paso a gramos (③).
+
+[[PLAN
+ΔTe = 1,0 °C --[① ÷ (i · Ke)]--> molalidad --[② × 1,0 kg]--> mol de NaCl --[③ × 58,44]--> !g de NaCl
+]]
+
+**① Molalidad necesaria**
+
+$$m = \dfrac{\Delta T_e}{i \cdot K_e} = \dfrac{1{,}0}{2 \cdot 0{,}512} = 0{,}977\ \text{mol/kg}$$
+
+**② Moles en 1,0 kg de agua**
+
+$$n = 0{,}977\ \dfrac{\text{mol}}{\text{kg}} \cdot 1{,}0\ \text{kg} = 0{,}977\ \text{mol de NaCl}$$
+
+**③ A gramos**
+
+$$m = 0{,}977\ \text{mol} \cdot 58{,}44\ \text{g/mol} = 57\ \text{g de NaCl}$$
+
+RESULTADO: **≈ 57 g de NaCl**
+
+**Lo que tienes que llevarte:**
+- **Problema al revés:** despejo m de ΔT = i·K·m, y luego moles → gramos.
+- Las **constantes del agua** te las tienes que saber si no las dan: **Kf = 1,86 y Ke = 0,512 °C·kg/mol**.
+
+##### P8-4 · Segundo parcial, 18 de diciembre de 2025 (ej. 1) · El mito de la sal para cocer el huevo
+
+[[SOL 186:185-262]]
+
+[[IMG img/t8_P8-4.svg 100%]]
+
+### Los detalles del enunciado
+
+- **«una cucharada de sal (NaCl, aprox. 20 g)»**: el soluto, 20 g. NaCl → **i = 2**.
+- **«a 1 L de agua»**: el agua pura tiene ρ ≈ 1 g/mL → **1 L de agua ≈ 1 kg**. Lo necesito en kg para la molalidad.
+- **«Keb = 0,512 °C·kg/mol»**: Ke del agua (aquí sí la dan).
+- **«¿Qué aumento se espera?»**: piden ΔTe, no la Te final (si la piden: 100 + ΔTe).
+- La solución no viene en el PDF (es del examen de 2025).
+
+**Datos:** 20 g NaCl · 1 kg de agua · Ke = 0,512 · i = 2. **Me piden:** ΔTe.
+
+**¿Qué pasa?** Directo: gramos → moles → molalidad → ΔTe. Y luego **interpretar**: ¿20 g de sal suben la temperatura lo suficiente como para cocer antes el huevo?
+
+**Lo que vamos a hacer:** Paso los 20 g de sal a moles (①); entre 1 kg de agua es la molalidad (②); y con i = 2 aplico ΔTe = i·Ke·m (③).
+
+[[PLAN
+20 g NaCl --[① ÷ 58,44]--> 0,342 mol --[② ÷ 1 kg de agua]--> 0,342 m --[③ × i · Ke]--> !ΔTe
+]]
+
+**① Moles de NaCl**
+
+$$n = \dfrac{20\ \text{g}}{58{,}44\ \text{g/mol}} = 0{,}342\ \text{mol}$$
+
+**② Molalidad**
+
+$$m = \dfrac{0{,}342\ \text{mol}}{1\ \text{kg}} = 0{,}342\ \text{mol/kg}$$
+
+**③ Aumento ebulloscópico**
+
+$$\Delta T_e = 2 \cdot 0{,}512 \cdot 0{,}342 = 0{,}35\ ^\circ\text{C}$$
+
+RESULTADO: **la Te sube solo ≈ 0,35 °C** (de 100 a 100,35 °C): el mito es falso, el huevo tarda prácticamente lo mismo
+
+**Lo que tienes que llevarte:**
+- **1 L de agua ≈ 1 kg** (agua pura, densidad 1).
+- Las coligativas con concentraciones normales dan **efectos pequeños** (décimas de grado). Para subir 1 °C hacen falta 57 g por litro (P8-3).
+
+## Tipo B · Masa molar (o fórmula) con una propiedad coligativa
+
+**Cómo reconocerlo:** te dan **los gramos** de una sustancia desconocida, **cuánto disolvente** y **un dato coligativo** (ΔT o Π), y te piden **la masa molar**, o cuántos átomos tiene la molécula, o la fórmula molecular, o si «puede ser» un compuesto.
+
+**La idea:** la coligativa cuenta **partículas** → me da los **moles**. La balanza me da los **gramos**. Gramos ÷ moles = **masa molar**.
+
+[[PLAN
+ΔT  ó  Π --[① ÷ (i·K)  ó  ÷ (i·R·T)]--> m  ó  M --[② × kg de disolvente  ó  × L]--> mol --[③ g ÷ mol]--> !masa molar
+]]
+
+##### P8-5 · Segundo parcial, 13 de enero de 2015 (ej. 2) · Masa molar con un disolvente desconocido (calibrar Kf)
+
+[[SOL 52:456-581]]
+
+[[IMG img/t8_P8-5.svg 100%]]
+
+### Los detalles del enunciado
+
+- **«un disolvente que tiene un punto de congelación de 30,16 °C»**: **no es agua**, y **no me dan su Kf**. Eso cambia todo: primero tengo que **averiguar Kf**.
+- **«0,617 g de p-diclorobenceno (M 147,00 g/mol)»**: una sustancia **conocida**. Sirve para **calibrar**: como sé sus moles y mido su ΔTf, despejo Kf.
+- **«en 10,00 g del disolvente»**: 0,01000 kg (para la molalidad). Las dos disoluciones usan la misma cantidad de disolvente.
+- **«27,81 °C» y «26,47 °C»**: las temperaturas de congelación de las dos disoluciones. Los descensos son 30,16 − 27,81 = 2,35 °C y 30,16 − 26,47 = 3,69 °C.
+- Son compuestos orgánicos en un disolvente orgánico: **i = 1** (no se rompen en iones).
+
+**Datos:** Tf puro = 30,16 °C · conocido: 0,617 g, M = 147,00, Tf = 27,81 °C · desconocido: 0,526 g, Tf = 26,47 °C · 10,00 g de disolvente. **Me piden:** M del desconocido.
+
+**¿Qué pasa?** Es como calibrar una balanza con una pesa conocida: con el p-diclorobenceno **mido cuánto baja la Tf por cada mol/kg** (eso es Kf). Luego, con el desconocido, uso esa Kf para saber cuántos moles hay, y con los gramos saco la masa molar.
+
+**Lo que vamos a hacer:** Con el p-diclorobenceno: moles (①), molalidad (②) y Kf = ΔTf / m (③). Con el desconocido: molalidad = ΔTf / Kf (④), moles (⑤) y masa molar = g / mol (⑥).
+
+[[PLAN
+0,617 g / 147,00 --[① mol]--> 4,197·10⁻³ mol --[② ÷ 0,01000 kg]--> 0,4197 m --[③ Kf = 2,35 / m]--> Kf = 5,60
+3,69 °C --[④ ÷ Kf]--> 0,659 m --[⑤ × 0,01000 kg]--> 6,59·10⁻³ mol --[⑥ 0,526 g ÷ mol]--> !masa molar
+]]
+
+**① Moles de p-diclorobenceno**
+
+$$n = \dfrac{0{,}617\ \text{g}}{147{,}00\ \text{g/mol}} = 4{,}197 \cdot 10^{-3}\ \text{mol}$$
+
+**② Su molalidad**
+
+$$m = \dfrac{4{,}197\cdot 10^{-3}\ \text{mol}}{0{,}01000\ \text{kg}} = 0{,}4197\ \text{mol/kg}$$
+
+**③ Kf del disolvente** (ΔTf = 30,16 − 27,81 = 2,35 °C)
+
+$$K_f = \dfrac{\Delta T_f}{m} = \dfrac{2{,}35}{0{,}4197} = 5{,}60\ ^\circ\text{C}\cdot\text{kg/mol}$$
+
+**④ Molalidad del desconocido** (ΔTf = 30,16 − 26,47 = 3,69 °C)
+
+$$m = \dfrac{3{,}69}{5{,}60} = 0{,}659\ \text{mol/kg}$$
+
+**⑤ Sus moles**
+
+$$n = 0{,}659\ \dfrac{\text{mol}}{\text{kg}} \cdot 0{,}01000\ \text{kg} = 6{,}59 \cdot 10^{-3}\ \text{mol}$$
+
+**⑥ Masa molar**
+
+$$M = \dfrac{0{,}526\ \text{g}}{6{,}59 \cdot 10^{-3}\ \text{mol}} = 79{,}8\ \text{g/mol}$$
+
+RESULTADO: **M ≈ 79,8 g/mol**
+
+**Lo que tienes que llevarte:**
+- **Si no te dan la constante (Kf o Ke), habrá una sustancia conocida para calibrarla.**
+- Atajo: como el disolvente es el mismo y la misma cantidad, **los moles son proporcionales a ΔTf**: n_desc = n_conocido · 3,69/2,35. Sale igual.
+
+##### P8-6 · 1ª convocatoria, 5 de febrero de 2021 (ej. 2) · ¿Cuántos átomos tiene la molécula de azufre?
+
+[[SOL 133:182-282]]
+
+[[IMG img/t8_P8-6.svg 100%]]
+
+### Los detalles del enunciado
+
+- **«se reduce 0,810 °C por encima del punto de ebullición»**: es una **errata**: quiere decir que **hierve 0,810 °C por encima** (aumenta). Un soluto **siempre sube** la Te. ΔTe = 0,810 °C.
+- **«3,24 g de azufre en 40,0 g de benceno»**: soluto y kg de disolvente (0,0400 kg).
+- **«Ke para el benceno es de 2,53»**: la constante del disolvente (no es agua).
+- **«número de átomos de S en una molécula de azufre disuelto»**: el azufre no se disuelve como átomos sueltos, sino como moléculas S_n. Me piden **n**. Por eso no puedo usar M = 32: primero saco la **masa molar de la molécula** y luego la divido entre 32.
+- **i = 1** (molécula, no iones).
+
+**Datos:** 3,24 g de S · 40,0 g de benceno · ΔTe = 0,810 °C · Ke = 2,53 · M(S) = 32. **Me piden:** n de S_n.
+
+**¿Qué pasa?** El termómetro cuenta **moléculas** de azufre, no átomos. Con ΔTe saco cuántos moles de moléculas hay; con los gramos, la masa molar de cada molécula; y viendo cuántas veces cabe 32 en ella, cuántos átomos tiene.
+
+**Lo que vamos a hacer:** Despejo la molalidad (①), saco los moles de moléculas (②), la masa molar (③) y la divido entre 32 (④).
+
+[[PLAN
+ΔTe = 0,810 °C --[① ÷ Ke]--> 0,320 m --[② × 0,0400 kg]--> 0,0128 mol de S_n --[③ 3,24 g ÷ mol]--> 253 g/mol --[④ ÷ 32]--> !n (átomos por molécula)
+]]
+
+**① Molalidad**
+
+$$m = \dfrac{0{,}810}{2{,}53} = 0{,}320\ \text{mol/kg}$$
+
+**② Moles de moléculas de azufre**
+
+$$n = 0{,}320\ \dfrac{\text{mol}}{\text{kg}} \cdot 0{,}0400\ \text{kg} = 0{,}0128\ \text{mol}$$
+
+**③ Masa molar de la molécula**
+
+$$M = \dfrac{3{,}24\ \text{g}}{0{,}0128\ \text{mol}} = 253\ \text{g/mol}$$
+
+**④ Átomos por molécula**
+
+$$n = \dfrac{253}{32} = 7{,}9 \approx 8$$
+
+RESULTADO: **8 átomos de S por molécula: S₈**
+
+**Lo que tienes que llevarte:**
+- Las coligativas cuentan **las partículas tal como están en la disolución** (aquí moléculas S₈).
+- **Lee con cuidado**: un soluto siempre **sube** la Te y **baja** la Tf, aunque el enunciado tenga una errata.
+
+##### P8-7 · 3ª convocatoria, 22 de octubre de 2024 (ej. 4) · Del ascenso de la Te al descenso de la Tf (dietil éter)
+
+[[SOL 174:556-653]]
+
+[[IMG img/t8_P8-7.svg 100%]]
+
+### Los detalles del enunciado
+
+- **«sustancia no volátil»**: no aporta presión de vapor (vale Raoult con el disolvente solo) e **i = 1**.
+- **«10,6 g en 740 g de dietil éter»**: gramos de soluto y **0,740 kg** de disolvente.
+- **«su punto de ebullición aumenta 0,284 °C»**: ΔTe = 0,284 °C.
+- **Ke = 2,11 y Kf = 1,79**: las dos constantes del **éter** (no del agua).
+- **Dos preguntas**: ΔTf esperado y la masa molar. **Las dos salen de la misma molalidad.**
+
+**Datos:** 10,6 g · 0,740 kg de éter · ΔTe = 0,284 °C · Ke = 2,11 · Kf = 1,79. **Me piden:** ΔTf y M.
+
+**¿Qué pasa?** La molalidad es **una sola** (es la misma disolución). Con ΔTe la saco, y con ella hago las dos cosas: ΔTf = Kf·m, y moles → masa molar.
+
+**Lo que vamos a hacer:** Saco la molalidad con el aumento ebulloscópico (①). Con ella, el descenso crioscópico (②). Y con los kg de éter, los moles (③) y la masa molar (④).
+
+[[PLAN
+ΔTe = 0,284 °C --[① ÷ Ke]--> 0,1346 m --[② × Kf]--> !ΔTf
+0,1346 m --[③ × 0,740 kg]--> 0,0996 mol --[④ 10,6 g ÷ mol]--> !masa molar
+]]
+
+**① Molalidad**
+
+$$m = \dfrac{0{,}284}{2{,}11} = 0{,}1346\ \text{mol/kg}$$
+
+**② Descenso crioscópico**
+
+$$\Delta T_f = 1{,}79 \cdot 0{,}1346 = 0{,}241\ ^\circ\text{C}$$
+
+**③ Moles de soluto**
+
+$$n = 0{,}1346\ \dfrac{\text{mol}}{\text{kg}} \cdot 0{,}740\ \text{kg} = 0{,}0996\ \text{mol}$$
+
+**④ Masa molar**
+
+$$M = \dfrac{10{,}6\ \text{g}}{0{,}0996\ \text{mol}} = 106\ \text{g/mol}$$
+
+RESULTADO: **la Tf bajará 0,241 °C · M ≈ 106 g/mol**
+
+**Lo que tienes que llevarte:**
+- **De una coligativa a otra** pasando por la molalidad: ΔTf / ΔTe = Kf / Ke (aquí 0,284 · 1,79/2,11 = 0,241, directo).
+
+##### P8-8 · 1ª convocatoria, 22 de enero de 2026 (ej. 2) · ¿Es nitrato de talio(I)?
+
+[[SOL 190:255-374]]
+
+[[IMG img/t8_P8-8.svg 100%]]
+
+### Los detalles del enunciado
+
+- **«Se cree que … es nitrato de talio(I)»**: TlNO₃ → Tl⁺ + NO₃⁻. La pregunta es **comprobarlo**: calculo lo que **debería** congelar si lo fuera y lo comparo con lo medido.
+- **«0,750 g de polvo disuelto en 50,0 g de agua»**: soluto y 0,0500 kg de disolvente.
+- **«−0,130 °C»**: ΔTf medido = 0,130 °C.
+- **«Suponiendo que es un electrolito fuerte»**: se disocia del todo, **i = 2** (también para calcular la masa molar después).
+- **«masa molecular del compuesto»**: la de verdad, con el dato medido.
+- **«ρ disolución = 1,015 g/mL»**: solo para **Π**, que va con litros de disolución.
+
+**Datos:** 0,750 g · 50,0 g de agua · ΔTf = 0,130 °C · M(TlNO₃) = 226 · Kc = 1,86 · i = 2 · ρ = 1,015 g/mL. **Me piden:** ¿es TlNO₃?, M y Π.
+
+**¿Qué pasa?** Si fuera TlNO₃ (M = 226), 0,750 g serían unos moles concretos y la Tf bajaría una cantidad concreta. Si la Tf baja **menos**, es que hay **menos partículas**, o sea, la sustancia pesa **más** por mol.
+
+**Lo que vamos a hacer:** Calculo el ΔTf que daría el TlNO₃ (①) y lo comparo con el medido (②). Con el ΔTf medido y i = 2 saco la molalidad real (③), los moles (④) y la masa molar (⑤). Para Π, saco el volumen de disolución con la densidad (⑥) y aplico Π = i·M·R·T (⑦).
+
+[[PLAN
+0,750 g ÷ 226 --[① ÷ 0,0500 kg · × 2·1,86]--> ΔTf esperado 0,247 °C --[② comparo con 0,130]--> !no es TlNO₃
+0,130 °C --[③ ÷ (2·1,86)]--> 0,0349 m --[④ × 0,0500 kg]--> 1,75·10⁻³ mol --[⑤ 0,750 g ÷ mol]--> !M
+50,75 g de disolución --[⑥ ÷ 1,015 g/mL]--> 50,0 mL --[⑦ Π = i·(n/V)·R·T]--> !Π
+]]
+
+**① ΔTf si fuera TlNO₃**
+
+$$n = \dfrac{0{,}750}{226} = 3{,}32\cdot 10^{-3}\ \text{mol} \qquad m = \dfrac{3{,}32\cdot 10^{-3}}{0{,}0500} = 0{,}0664\ \text{mol/kg}$$
+
+$$\Delta T_f = i \cdot K_f \cdot m = 2 \cdot 1{,}86 \cdot 0{,}0664 = 0{,}247\ ^\circ\text{C} \ \ (\text{congelaría a} \approx -0{,}25\ ^\circ\text{C})$$
+
+**② Comparo:** se mide −0,130 °C, **casi la mitad**. Hay menos partículas de las que habría con TlNO₃ → **no es TlNO₃**. (El profesor pone −0,26 °C; con estos datos sale −0,25 °C. La conclusión es la misma.)
+
+**③ Molalidad real** (con i = 2, porque se supone electrolito fuerte)
+
+$$m = \dfrac{\Delta T_f}{i \cdot K_f} = \dfrac{0{,}130}{2 \cdot 1{,}86} = 0{,}0349\ \text{mol/kg}$$
+
+**④ Moles**
+
+$$n = 0{,}0349 \cdot 0{,}0500 = 1{,}75 \cdot 10^{-3}\ \text{mol}$$
+
+**⑤ Masa molar**
+
+$$M = \dfrac{0{,}750\ \text{g}}{1{,}75\cdot 10^{-3}\ \text{mol}} = 429\ \text{g/mol}$$
+
+**⑥ Volumen de la disolución** (masa total = 50,0 g de agua + 0,750 g de soluto)
+
+$$V = \dfrac{50{,}75\ \text{g}}{1{,}015\ \text{g/mL}} = 50{,}0\ \text{mL} = 0{,}0500\ \text{L}$$
+
+**⑦ Presión osmótica** (T = 298,15 K)
+
+$$\Pi = 2 \cdot \dfrac{1{,}75\cdot 10^{-3}}{0{,}0500} \cdot 0{,}08206 \cdot 298{,}15 = 1{,}71\ \text{atm}$$
+
+RESULTADO: **no es TlNO₃ (congelaría a −0,25 °C) · M ≈ 429 g/mol · Π ≈ 1,71 atm**
+
+**Lo que tienes que llevarte:**
+- **«¿Puede ser X?»** → calcula lo que daría X y compáralo con lo medido.
+- Para **Π** necesitas **litros de disolución**: masa total (soluto + disolvente) ÷ densidad.
+
+##### P8-9 · Convocatoria de febrero, 6 de febrero de 2012 (ej. 4) · Fórmula molecular: combustión + presión osmótica
+
+[[SOL 25:623-776]]
+
+[[IMG img/t8_P8-9.svg 100%]]
+
+### Los detalles del enunciado
+
+- **«sustancia A no electrolítica que contiene C, H, O y N»**: i = 1 y solo esos cuatro elementos. El **O no se mide**: sale **por diferencia** (100 % − los demás).
+- **a) «combustión completa de 2,175 g de A produjo 3,94 g de CO₂ y 1,89 g de H₂O»**: todo el C acaba en CO₂ y todo el H en H₂O (Tema 7). De ahí %C y %H.
+- **b) «1,873 g de A produjeron 0,436 g de NH₃»**: todo el N acaba en NH₃. **Otra muestra con otra masa**: por eso trabajo con **porcentajes**, no con gramos.
+- **c) «3,2 g de A en 100 mL de agua … 5,2 atm a 25 °C»**: la coligativa para la **masa molar**. Tomo V ≈ 100 mL de disolución (diluida).
+- Las masas atómicas que da: C 12,01; N 14,01; O 16,00; H 1,01.
+
+**Datos:** combustión 2,175 g → 3,94 g CO₂ y 1,89 g H₂O · 1,873 g → 0,436 g NH₃ · 3,2 g en 0,100 L → Π = 5,2 atm, 298,15 K. **Me piden:** fórmula molecular.
+
+**¿Qué pasa?** Dos partes que no se mezclan hasta el final:
+- **Tema 7 (análisis elemental):** con los productos saco el % de cada elemento → **fórmula empírica** (la proporción más simple).
+- **Tema 8:** con Π saco la **masa molar** de verdad. Masa molar ÷ masa de la fórmula empírica = cuántas veces se repite.
+
+**Lo que vamos a hacer:** Saco %C (①), %H (②), %N (③) y %O por diferencia (④). Con los % hago la fórmula empírica (⑤). Con Π saco los moles en la disolución (⑥) y la masa molar (⑦). Divido entre la masa de la empírica y multiplico (⑧).
+
+[[PLAN
+3,94 g CO₂ --[① C: ×12,01/44,01 ÷ 2,175]--> %C · 1,89 g H₂O --[② H: ×2·1,01/18,02 ÷ 2,175]--> %H
+0,436 g NH₃ --[③ N: ×14,01/17,04 ÷ 1,873]--> %N --[④ 100 − resto]--> %O --[⑤ ÷ masa atómica, ÷ el menor]--> C₃H₇NO
+Π = 5,2 atm --[⑥ n = Π·V/(R·T)]--> 0,02125 mol --[⑦ 3,2 g ÷ mol]--> 150,6 g/mol --[⑧ ÷ 73,1 → ×2]--> !C₆H₁₄N₂O₂
+]]
+
+**① % de C** (cada CO₂ lleva un C)
+
+$$m_C = 3{,}94 \cdot \dfrac{12{,}01}{44{,}01} = 1{,}075\ \text{g} \qquad \%C = \dfrac{1{,}075}{2{,}175}\cdot 100 = 49{,}43\ \%$$
+
+**② % de H** (cada H₂O lleva dos H)
+
+$$m_H = 1{,}89 \cdot \dfrac{2 \cdot 1{,}01}{18{,}02} = 0{,}2119\ \text{g} \qquad \%H = \dfrac{0{,}2119}{2{,}175}\cdot 100 = 9{,}74\ \%$$
+
+**③ % de N** (cada NH₃ lleva un N; M(NH₃) = 17,04)
+
+$$m_N = 0{,}436 \cdot \dfrac{14{,}01}{17{,}04} = 0{,}3585\ \text{g} \qquad \%N = \dfrac{0{,}3585}{1{,}873}\cdot 100 = 19{,}14\ \%$$
+
+**④ % de O** (por diferencia)
+
+$$\%O = 100 - 49{,}43 - 9{,}74 - 19{,}14 = 21{,}69\ \%$$
+
+**⑤ Fórmula empírica** (en 100 g: gramos ÷ masa atómica, y divido todo entre el más pequeño)
+
+| | C | H | N | O |
+|---|---|---|---|---|
+| g en 100 g | 49,43 | 9,74 | 19,14 | 21,69 |
+| mol | 4,116 | 9,645 | 1,366 | 1,356 |
+| ÷ 1,356 | 3,04 | 7,11 | 1,01 | 1 |
+| redondeo | **3** | **7** | **1** | **1** |
+
+Fórmula empírica **C₃H₇NO**, que pesa 3·12,01 + 7·1,01 + 14,01 + 16,00 = **73,1 g/mol**.
+
+**⑥ Moles a partir de Π** (i = 1, V = 0,100 L, T = 298,15 K)
+
+$$n = \dfrac{\Pi \cdot V}{R \cdot T} = \dfrac{5{,}2 \cdot 0{,}100}{0{,}08206 \cdot 298{,}15} = 0{,}02125\ \text{mol}$$
+
+**⑦ Masa molar**
+
+$$M = \dfrac{3{,}2\ \text{g}}{0{,}02125\ \text{mol}} = 150{,}6\ \text{g/mol}$$
+
+**⑧ ¿Cuántas veces la empírica?**
+
+$$\dfrac{150{,}6}{73{,}1} = 2{,}06 \approx 2 \quad\Rightarrow\quad (\text{C}_3\text{H}_7\text{NO})_2 = \text{C}_6\text{H}_{14}\text{N}_2\text{O}_2$$
+
+RESULTADO: **C₆H₁₄N₂O₂** (M = 146,2 g/mol)
+
+**Lo que tienes que llevarte:**
+- **Análisis elemental → fórmula empírica; coligativa → masa molar → fórmula molecular.**
+- Si los datos vienen de **muestras distintas**, trabaja con **porcentajes**.
+
+## Tipo C · Mezcla de dos solutos
+
+**Cómo reconocerlo:** hay **dos solutos** en la misma disolución, te dan su **masa total** y **un dato coligativo**, y te piden **cuánto hay de cada uno** (gramos o %). Es el mismo truco de las mezclas del Tema 7: **una x y dos pistas**.
+
+- **Pista 1 (la balanza):** g del primero + g del segundo = masa total → si el primero es x, el segundo es total − x.
+- **Pista 2 (la coligativa):** cuenta las partículas **de los dos juntos** → partículas del 1.º + partículas del 2.º = total. **Ojo con la i de cada uno** (la sal cuenta doble).
+
+[[PLAN
+dato coligativo --[① ÷ (R·T)  ó  ÷ K · × kg]--> mol de partículas totales
+x = g del 1.º --[② partículas del 1.º + partículas del 2.º = total]--> !g de cada uno
+]]
+
+##### P8-10 · Segundo parcial, 14 de enero de 2014 (ej. 4) y 1ª convocatoria, 1 de febrero de 2017 (ej. 2) · NaCl + sacarosa por presión osmótica
+
+[[SOL 43:639-737]]
+
+[[SOL|Versión de 2017 (la misma, con M(sacarosa) = 342,30)| 80:357-462]]
+
+[[IMG img/t8_P8-10.svg 100%]]
+
+### Los detalles del enunciado
+
+- **«250 mL de una disolución»**: el volumen de **disolución** → directo para la molaridad (0,250 L).
+- **«10,2 g de una mezcla de NaCl y sacarosa»**: la **balanza** (pista 1).
+- **«presión osmótica de 7,32 atm a 23 °C»**: la **coligativa** (pista 2). T = 23 + 273,15 = **296,15 K** (no 298).
+- **El NaCl se rompe en Na⁺ y Cl⁻: i = 2. La sacarosa (C₁₂H₂₂O₁₁) no se disocia: i = 1.** Esta diferencia es lo que permite separar los dos.
+- **M(sacarosa)**: en 2014 pone 343,30 y en 2017 342,30 (la buena es 342,30). Casi no cambia el resultado.
+- **«porcentaje en masa de NaCl en la mezcla»**: % sobre los 10,2 g de sólido, no sobre la disolución.
+
+**Datos:** 10,2 g de mezcla · 0,250 L · Π = 7,32 atm · T = 296,15 K. **Me piden:** % de NaCl.
+
+**¿Qué pasa?** La presión osmótica no distingue: me dice **cuántas partículas hay en total**. Cada gramo de NaCl da muchas más partículas que un gramo de sacarosa (masa molar pequeña y además se rompe en dos). Con la x reparto los 10,2 g para que salgan justo esas partículas.
+
+**Lo que vamos a hacer:** Con Π saco la concentración total de partículas y, con el volumen, los moles de partículas (①). Llamo x a los gramos de NaCl; la sacarosa es 10,2 − x (②); escribo las partículas de cada uno y las sumo (③); despejo x (④) y saco el % (⑤).
+
+[[PLAN
+Π = 7,32 atm --[① n = Π·V/(R·T)]--> 0,07530 mol de partículas
+x = g de NaCl --[② balanza]--> sacarosa = 10,2 − x --[③ 2·x/58,44 + (10,2 − x)/343,30 = 0,07530]--> --[④ despejo]--> x = 1,46 g --[⑤ ÷ 10,2 · 100]--> !% NaCl
+]]
+
+**① Moles de partículas totales**
+
+$$n = \dfrac{\Pi \cdot V}{R \cdot T} = \dfrac{7{,}32 \cdot 0{,}250}{0{,}08206 \cdot 296{,}15} = 0{,}07530\ \text{mol de partículas}$$
+
+**②a · Lo que no sé lo llamo x**
+
+$$\text{g de NaCl} = x$$
+
+**②b · La sacarosa sale de la balanza**
+
+$$\text{g de sacarosa} = 10{,}2 - x$$
+
+**③a · Partículas que da el NaCl** (mol de NaCl × 2)
+
+$$2 \cdot \dfrac{x}{58{,}44}$$
+
+**③b · Partículas que da la sacarosa** (× 1)
+
+$$\dfrac{10{,}2 - x}{343{,}30}$$
+
+**③c · La suma es el total de ①**
+
+$$2 \cdot \dfrac{x}{58{,}44} + \dfrac{10{,}2 - x}{343{,}30} = 0{,}07530$$
+
+**④a · Hago las divisiones.** 2/58,44 = 0,034223. 10,2/343,30 = 0,029712 y 1/343,30 = 0,0029129:
+
+$$0{,}034223\,x + 0{,}029712 - 0{,}0029129\,x = 0{,}07530$$
+
+**④b · Junto las x** (0,034223 − 0,0029129 = 0,031310)
+
+$$0{,}031310\,x = 0{,}07530 - 0{,}029712 = 0{,}045588$$
+
+**④c · Despejo**
+
+$$x = \dfrac{0{,}045588}{0{,}031310} = 1{,}456\ \text{g de NaCl}$$
+
+**⑤ Porcentaje**
+
+$$\%\ \text{NaCl} = \dfrac{1{,}456}{10{,}2}\cdot 100 = 14{,}3\ \%$$
+
+RESULTADO: **14,3 % de NaCl** (y 85,7 % de sacarosa)
+
+⚠️ En la versión de **2017** el profesor pone **15,3 %**, pero con M(sacarosa) = 342,30 sale también **14,3 %** (x = 1,454 g). Parece una errata de la solución.
+
+**Lo que tienes que llevarte:**
+- **Mezcla de dos solutos = una x**: la balanza da la masa del otro; la coligativa da las partículas totales.
+- **Cada soluto con su i**: la sal cuenta **doble** en las partículas.
+
+##### P8-11 · Seminario 4, grupo A (problema 1) · Refrigerante: etilenglicol + metanol por descenso crioscópico
+
+@@SEM4_A1@@
