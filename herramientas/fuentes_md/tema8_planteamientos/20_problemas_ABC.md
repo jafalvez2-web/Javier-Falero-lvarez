@@ -57,7 +57,7 @@ $$\Delta T_f = K_f\cdot m \qquad\text{ejemplo: } \Delta T_f = 1{,}86 \cdot 1 = 1
 
 La **presión osmótica Π** es lo que tendrías que **apretar** la disolución para que el agua deje de entrar:
 
-$$\Pi = M\cdot R\cdot T \qquad\text{ejemplo: } 0{,}1\ \text{M a } 25\ ^\circ\text{C}: \ \Pi = 0{,}1 \cdot 0{,}08206 \cdot 298 = 2{,}4\ \text{atm}$$
+$$\Pi = M\cdot R\cdot T \qquad (R = 0{,}08206) \qquad\text{ejemplo: } 0{,}1\ \text{M a } 25\ ^\circ\text{C}: \ \Pi = 0{,}1 \cdot 0{,}08206 \cdot 298 = 2{,}4\ \text{atm}$$
 
 ¡2,4 atm con muy poquito azúcar! Es como el peso de una columna de agua de 25 m.
 
@@ -172,7 +172,7 @@ $$V = \dfrac{100\ \text{g}}{1{,}005\ \text{g/mL}} = 99{,}50\ \text{mL} = 0{,}099
 
 $$M = \dfrac{0{,}01472\ \text{mol}}{0{,}09950\ \text{L}} = 0{,}1479\ \text{M}$$
 
-**④ Presión osmótica** (i = 2: cada NaCl da un Na⁺ y un Cl⁻)
+**④ Presión osmótica** (i = 2: cada NaCl da un Na⁺ y un Cl⁻; R = 0,08206 atm·L/(mol·K), la constante de los gases)
 
 **Reacción** NaCl → Na⁺ + Cl⁻
 
@@ -248,9 +248,9 @@ $$\Delta T_e = 0{,}52 \cdot 0{,}04786 = 2{,}49 \cdot 10^{-2}\ ^\circ\text{C}$$
 
 (El profesor pone 2,50·10⁻²: es el mismo resultado con otro redondeo.)
 
-**⑦ Presión osmótica** (M ≈ m = 0,04786 M; T = 298,15 K; i = 1)
+**⑦ Presión osmótica** (M ≈ m = 0,04786 M; T = 298,15 K; i = 1; R = 0,08206 atm·L/(mol·K), la constante de los gases)
 
-$$\Pi = 0{,}04786 \cdot 0{,}08206 \cdot 298{,}15 = 1{,}17\ \text{atm}$$
+$$\Pi = i\cdot M\cdot R\cdot T = 1 \cdot 0{,}04786\ \dfrac{\text{mol}}{\text{L}} \cdot 0{,}08206\ \dfrac{\text{atm}\cdot\text{L}}{\text{mol}\cdot\text{K}} \cdot 298{,}15\ \text{K} = 1{,}17\ \text{atm}$$
 
 RESULTADO: **ΔP = 2,05·10⁻² mmHg · ΔTf = 8,90·10⁻² °C · ΔTe = 2,49·10⁻² °C · Π = 1,17 atm**
 
@@ -607,9 +607,9 @@ $$M = \dfrac{0{,}750\ \text{g}}{1{,}75\cdot 10^{-3}\ \text{mol}} = 429\ \text{g/
 
 $$V = \dfrac{50{,}75\ \text{g}}{1{,}015\ \text{g/mL}} = 50{,}0\ \text{mL} = 0{,}0500\ \text{L}$$
 
-**⑦ Presión osmótica** (T = 298,15 K)
+**⑦ Presión osmótica** (T = 298,15 K; R = 0,08206 atm·L/(mol·K), la constante de los gases)
 
-$$\Pi = 2 \cdot \dfrac{1{,}75\cdot 10^{-3}}{0{,}0500} \cdot 0{,}08206 \cdot 298{,}15 = 1{,}71\ \text{atm}$$
+$$\Pi = i\cdot M\cdot R\cdot T = 2 \cdot \dfrac{1{,}75\cdot 10^{-3}}{0{,}0500} \cdot 0{,}08206 \cdot 298{,}15 = 1{,}71\ \text{atm}$$
 
 RESULTADO: **no es TlNO₃ (congelaría a −0,25 °C) · M ≈ 429 g/mol · Π ≈ 1,71 atm**
 

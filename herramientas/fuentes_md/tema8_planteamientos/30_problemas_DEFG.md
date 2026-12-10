@@ -187,9 +187,9 @@ $$i = \dfrac{0{,}225}{1{,}86 \cdot 0{,}09991} = 1{,}21$$
 
 (Muy lejos de 2: el MgSO₄, con cargas 2+ y 2−, forma muchísimos pares iónicos.)
 
-**⑥ Presión osmótica**
+**⑥ Presión osmótica** (R = 0,08206 atm·L/(mol·K), la constante de los gases)
 
-$$\Pi = 1{,}21 \cdot 0{,}1161 \cdot 0{,}08206 \cdot 298{,}15 = 3{,}44\ \text{atm}$$
+$$\Pi = i\cdot M\cdot R\cdot T = 1{,}21 \cdot 0{,}1161 \cdot 0{,}08206 \cdot 298{,}15 = 3{,}44\ \text{atm}$$
 
 RESULTADO: **Π = 3,44 atm** (con i = 2 habrían salido 5,68 atm)
 
@@ -302,9 +302,9 @@ $$c_{tot} = 0{,}0500 + 0{,}00731 = 0{,}0573\ \text{M} \ \ (\approx 0{,}0573\ \te
 
 $$\Delta T_f = 1{,}86 \cdot 0{,}0573 = 0{,}107\ ^\circ\text{C} \quad\Rightarrow\quad T_f = -0{,}107\ ^\circ\text{C}$$
 
-**⑤ Presión osmótica**
+**⑤ Presión osmótica** (R = 0,08206 atm·L/(mol·K), la constante de los gases)
 
-$$\Pi = 0{,}0573 \cdot 0{,}08206 \cdot 298{,}15 = 1{,}40\ \text{atm}$$
+$$\Pi = M\cdot R\cdot T = 0{,}0573 \cdot 0{,}08206 \cdot 298{,}15 = 1{,}40\ \text{atm}$$
 
 RESULTADO: **Tf = −0,107 °C · Π = 1,40 atm**
 
