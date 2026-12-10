@@ -29,7 +29,7 @@ Cada problema tiene **su película** (un dibujo con esos momentos, con las molé
 ### Cómo usar este documento
 
 1. **Primero la teoría** (apartados 1 a 6, igual que las diapositivas, más el 7 de reparto). Al final de los apartados están las **preguntas de teoría de examen**. La que más cae, con diferencia: **Le Châtelier con sólidos y gases** (¿hacia dónde se desplaza si…?).
-2. **Después los problemas, por tipo.** Cada tipo empieza con **cómo reconocerlo**, **lo que necesitas saber antes** (lo que no sale como pregunta de teoría pero hace falta para los problemas), **la historia momento a momento** y **la receta en flechas**.
+2. **Después los problemas, por tipo.** Cada tipo empieza con **cómo reconocerlo**, **la teoría que necesitas para ese tipo** (explicada desde cero, con dibujos y ejemplos, para aprenderla haciendo los problemas), **las herramientas de cálculo**, **la historia momento a momento** y **la receta en flechas**.
 3. Cada problema lleva:
    - **Enunciado y solución del profesor** (recorte del PDF).
    - **La película**: qué hay en el recipiente en cada momento.

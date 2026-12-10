@@ -618,3 +618,123 @@ def P12():
 for k, f in (('P9-1', P1), ('P9-2', P2), ('P9-3', P3), ('P9-4', P4), ('P9-5', P5), ('P9-6', P6), ('P9-7', P7),
              ('P9-8', P8), ('P9-9', P9), ('P9-10', P10), ('P9-11', P11), ('P9-12', P12)):
     D[k] = f
+
+
+# ======================================================================== TEORÍA POR TIPO («desde cero»)
+A2, B1 = [AZ, AZ], [VE]   # N₂O₄ (dos bolas azules) · NO₂ (una verde)
+
+
+def TA_pelicula():
+    o = [t(FW / 2, 20, 'N₂O₄ ⇌ 2 NO₂ en 1 L: meto 10 mol de N₂O₄ y miro qué pasa (1 molécula dibujada = 1 mol)', 12, 'bold', MO)]
+    frames = [('Inicio', [(A2, 10)], []), ('Reacciona', [(A2, 8), (B1, 4)], []), ('Equilibrio', [(A2, 7), (B1, 6)], [])]
+    f, yb = pelicula(frames, [(A2, 'N₂O₄'), (B1, 'NO₂')], h=130, w=170, top=70, etiquetas=['cada N₂O₄|da 2 NO₂', 'hasta que|deja de cambiar'])
+    o += f
+    # tabla debajo, alineada con los fotogramas
+    y0 = yb + 6
+    filas = [('', ['N₂O₄', 'NO₂'], '#444'), ('Inicio', ['10', '0'], '#222'), ('Cambio', ['− x', '+ 2x'], RO), ('Equilibrio', ['10 − x = 7', '2x = 6'], VE)]
+    for k, (nom, vals, col) in enumerate(filas):
+        y = y0 + k * 22
+        o.append(f"<rect x='60' y='{y-15}' width='600' height='22' fill='{'#f6effb' if k == 0 else ('#f2fbf2' if k == 3 else 'white')}' stroke='#ddd'/>")
+        o.append(t(130, y, nom, 11.5, 'bold', MO))
+        o.append(t(330, y, vals[0], 12, 'bold', col) + t(530, y, vals[1], 12, 'bold', col))
+    y = y0 + 4 * 22 + 8
+    o.append(caja(40, y, FW - 80, 60, ['La tabla es la película escrita: inicio + cambio = equilibrio',
+                                       'aquí x = 3 (se rompieron 3 N₂O₄) → la K se calcula SOLO con la última fila'], MO))
+    return fig(y + 72, ''.join(o))
+
+
+def TA_K():
+    o = [t(FW / 2, 22, 'La K es una «foto» del final: productos arriba, reactivos abajo, cada uno elevado a su número', 12.5, 'bold', MO)]
+    o.append(recipiente(30, 50, 190, 140, [(A2, 7), (B1, 6)], 6))
+    o.append(leyenda_mol(40, 212, [(A2, 'N₂O₄ = 7 M'), (B1, 'NO₂ = 6 M')]))
+    o.append(flechita(235, 120, 290, 120))
+    o.append(lineas(300, 70, ['N₂O₄ ⇌ 2 NO₂', '', 'Kc = [NO₂]² / [N₂O₄]', '    = 6² / 7 = 5,1'], 13, 'start', '#222', RO))
+    o.append(lineas(300, 160, ['el 2 de «2 NO₂» → al cuadrado', 'los sólidos y el agua líquida: NO entran'], 11.5, 'start', '#444', '#444'))
+    for k, (cond, txt, col) in enumerate((('K grande (≫ 1)', 'casi todo productos: «va casi hasta el final»', VE),
+                                          ('K ≈ 1', 'de todo un poco', AZ),
+                                          ('K pequeña (≪ 1)', 'casi todo reactivos: «casi no reacciona»', RO))):
+        y = 250 + k * 26
+        o.append(t(60, y, cond, 12, 'bold', col, 'start') + t(230, y, txt, 11.5, 'normal', '#222', 'start'))
+    o.append(caja(40, 335, 640, 44, ['La K solo cambia si cambia la TEMPERATURA'], MO))
+    return fig(392, ''.join(o))
+
+
+def TA_parciales():
+    o = [t(FW / 2, 22, 'Kp usa presiones: cada gas «empuja» según cuántas moléculas suyas hay', 12.5, 'bold', MO)]
+    o.append(recipiente(40, 50, 210, 150, [([AZ, AZ], 7), ([RO, RO], 3)], 2))
+    o.append(manometro(285, 90, '1 atm') + t(285, 140, 'P total', 10.5, 'bold', '#444'))
+    o.append(leyenda_mol(40, 222, [([AZ, AZ], 'N₂ (7 de 10)'), ([RO, RO], 'O₂ (3 de 10)')]))
+    o.append(lineas(340, 70, ['fracción molar:  x(N₂) = 7/10 = 0,7', 'presión parcial:  P(N₂) = 0,7 · 1 = 0,7 atm',
+                              '                         P(O₂) = 0,3 · 1 = 0,3 atm', '', 'P_i = x_i · P total   (y la suma da la total)'.replace('P_i', 'P(i)').replace('x_i', 'x(i)')], 11.5, 'start', '#222', RO))
+    o.append(caja(40, 245, 640, 60, ['Kc va con concentraciones (mol/L) · Kp va con presiones (atm)',
+                                     'Kp = Kc·(R·T)^Δn   (Δn = moles de gas de productos − de reactivos)'], MO))
+    return fig(318, ''.join(o))
+
+
+def TB_columpio():
+    o = [t(FW / 2, 20, 'A ⇌ B con K = 2 (en 1 L, 1 bolita = 1 mol): echo 6 mol más de A', 12.5, 'bold', MO)]
+    A, B = [AZ], [RO]
+    frames = [('Equilibrio 1', [(A, 4), (B, 8)], ['4 A · 8 B', 'Q = 8/4 = 2 = K ✓']),
+              ('Justo al echar A', [(A, 10), (B, 8)], ['10 A · 8 B', 'Q = 8/10 = 0,8 < K']),
+              ('Equilibrio 2', [(A, 6), (B, 12)], ['6 A · 12 B', 'Q = 12/6 = 2 = K ✓'])]
+    f, yb = pelicula(frames, [(A, 'A'), (B, 'B')], h=130, w=170, top=70, etiquetas=['+ 6 A', 'pasan x = 4|de A a B'])
+    o += f
+    o.append(caja(40, yb, FW - 80, 78, ['Le Châtelier: echo reactivo → el equilibrio lo gasta → va a la DERECHA',
+                                        'La K es la MISMA antes y después (no he cambiado la temperatura)',
+                                        'cuenta: (8 + x)/(10 − x) = 2 → x = 4 · el A añadido no se gasta entero (6 > 4)'], MO))
+    return fig(yb + 90, ''.join(o))
+
+
+def TC_vapor():
+    o = [t(FW / 2, 20, 'La presión de vapor ES una K: H₂O (l) ⇌ H₂O (g) → Kp = P(vapor)', 12.5, 'bold', MO)]
+    W = [AZ]
+    for k, (tt, n, lect, nota) in enumerate((('25 °C', 3, '0,031 atm', 'pocas se escapan'), ('60 °C', 9, '0,20 atm', 'más se escapan'),
+                                               ('100 °C', 22, '1 atm', '¡llega a la de fuera: hierve!'))):
+        x = 15 + k * 235
+        o.append(momento_t(x, 50, k + 1, tt))
+        o.append(f"<rect x='{x}' y='70' width='170' height='170' rx='12' fill='#fbfdff' stroke='{GLASS}' stroke-width='2.2'/>")
+        o.append(f"<rect x='{x+3}' y='190' width='164' height='47' rx='9' fill='#cfe3f7'/>")
+        rnd = random.Random(k + 1)
+        for j in range(n):
+            o.append(bola(x + 15 + rnd.random() * 140, 82 + rnd.random() * 98, AZ, 4.5))
+        o.append(manometro(x + 196, 100, lect))
+        o.append(t(x + 85, 262, nota, 10.5, 'bold', MO))
+    o.append(caja(40, 285, 640, 78, ['Al calentar se escapan más → la K (= P vapor) SUBE: evaporar es endotérmico (ΔH > 0)',
+                                     'Un líquido HIERVE cuando su P vapor = P de fuera',
+                                     'el líquido no entra en la K: solo el vapor'], MO))
+    return fig(376, ''.join(o))
+
+
+def TC_receta():
+    o = [t(FW / 2, 22, 'Van\'t Hoff une DOS momentos del mismo equilibrio a dos temperaturas', 12.5, 'bold', MO)]
+    for k, (tt, kk, col) in enumerate((('Temperatura 1: T₁', 'su constante: K₁', AZ), ('Temperatura 2: T₂', 'su constante: K₂', RO))):
+        x = 60 + k * 400
+        o.append(f"<rect x='{x}' y='50' width='200' height='80' rx='12' fill='white' stroke='{col}' stroke-width='2.5'/>")
+        o.append(t(x + 100, 82, tt, 13, 'bold', col) + t(x + 100, 108, kk, 13, 'bold', col))
+    o.append(f"<path d='M265 90 Q360 40 455 90' fill='none' stroke='{MO}' stroke-width='3' marker-end='url(#pta)'/>")
+    o.append(t(360, 62, 'el puente: ΔH°', 13, 'bold', MO))
+    o.append(t(360, 160, 'ln (K₁/K₂) = (ΔH°/R)·(1/T₂ − 1/T₁)', 15, 'bold', '#222'))
+    o.append(t(360, 190, '5 números: K₁, T₁, K₂, T₂ y ΔH° → te dan 4 y sacas el que falta', 12, 'bold', RO))
+    for k, (cond, txt, col) in enumerate((('ΔH° > 0 (endotérmica)', 'al calentar, K SUBE', RO), ('ΔH° < 0 (exotérmica)', 'al calentar, K BAJA', AZ))):
+        y = 225 + k * 24
+        o.append(t(150, y, cond, 12, 'bold', col, 'start') + t(380, y, txt, 12, 'bold', '#222', 'start'))
+    o.append(caja(40, 278, 640, 44, ['T en KELVIN · ΔH° en J/mol (R = 8,314) · las dos K en las mismas unidades'], MO))
+    return fig(335, ''.join(o))
+
+
+def TD_extraccion():
+    o = [t(FW / 2, 20, 'I₂ en agua + orgánico (mismo volumen), K_D = 4: de cada 5 moléculas, 4 al orgánico'.replace('K_D', 'K(D)'), 12.5, 'bold', MO)]
+    for k, (tt, aq, org, nota) in enumerate((('Al principio', 10, 0, '10 en el agua'), ('1.ª extracción', 2, 8, '8 al orgánico, quedan 2'),
+                                              ('2.ª (orgánico limpio)', 0, 2, 'de los 2: 1,6 al orgánico, quedan 0,4'))):
+        x = 110 + k * 240
+        o.append(momento_t(x - 95, 52, k + 1, tt))
+        o.append(embudo(x, 90, aq, org, 'agua', 'orgánico', h_aq=60, h_org=50, seed=k + 3))
+        o.append(t(x, 300, nota, 11, 'bold', MO))
+    o.append(caja(40, 318, 640, 60, ['K(D) = [I₂] orgánico / [I₂] agua = (8/V) / (2/V) = 4',
+                                     'el I₂ no desaparece: lo que pasa a una capa sale de la otra'], MO))
+    return fig(390, ''.join(o))
+
+
+for _k, _f in (('TA_pelicula', TA_pelicula), ('TA_K', TA_K), ('TA_parciales', TA_parciales), ('TB_columpio', TB_columpio),
+               ('TC_vapor', TC_vapor), ('TC_receta', TC_receta), ('TD_extraccion', TD_extraccion)):
+    D[_k] = _f

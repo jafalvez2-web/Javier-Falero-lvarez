@@ -2,7 +2,58 @@
 
 **Cómo reconocerlo:** salen **dos temperaturas**, o **ΔH°**, o la **presión de vapor** de un líquido y **a qué temperatura hierve**. Te piden ΔH°, la K a otra T o la T a la que la K vale algo.
 
-### Antes de los problemas: lo que necesitas saber
+### La teoría que necesitas para este tipo (explicada desde cero)
+
+Aquí aprendes **lo único que cambia la K: la temperatura** (diap. 15), y cómo se calcula con van't Hoff.
+
+#### Paso 1 · El calor, como si fuera un reactivo más
+
+> **En una reacción endotérmica el calor «entra» (es como un reactivo); en una exotérmica «sale» (es como un producto). Calentar es echar calor.**
+
+[[IMG img/t9_T_lech_T.svg 100%]]
+
+- **Endotérmica (ΔH° > 0):** calor + A ⇌ B. Calentar → va a la **derecha** → **la K sube**.
+- **Exotérmica (ΔH° < 0):** A ⇌ B + calor. Calentar → va a la **izquierda** → **la K baja**.
+
+**Diferencia con el tipo B:** echar o quitar sustancias mueve el equilibrio **sin cambiar la K**. La temperatura sí **cambia el número de la K**.
+
+#### Paso 2 · La presión de vapor es una K
+
+Evaporar agua también es un equilibrio: H₂O (l) ⇌ H₂O (g). El líquido no entra en la K, así que **Kp = P(vapor)**: la presión de vapor **es** la constante de equilibrio.
+
+[[IMG img/t9_TC_vapor.svg 100%]]
+
+- Evaporar **cuesta calor** (endotérmico): al calentar, la K (la presión de vapor) **sube**.
+- Un líquido **hierve cuando su presión de vapor llega a la de fuera**. El agua llega a 1 atm a 100 °C: por eso hierve a 100 °C al nivel del mar. En la montaña, con menos presión fuera, hierve antes.
+
+**Lo mismo con un sólido que suelta gas** (NH₄Cl, CaCO₃): el sólido no entra en la K, y la K es la presión (o el producto de presiones) de los gases (diap. 8).
+
+[[IMG img/t9_T_solidos.svg 100%]]
+
+#### Paso 3 · Van't Hoff: la fórmula que une dos temperaturas
+
+[[IMG img/t9_TC_receta.svg 100%]]
+
+$$\ln\dfrac{K_1}{K_2} = \dfrac{\Delta H^0}{R}\left(\dfrac{1}{T_2} - \dfrac{1}{T_1}\right)$$
+
+Une **dos momentos** del mismo equilibrio: a T₁ tiene K₁ y a T₂ tiene K₂. El «puente» entre los dos es ΔH°. Hay **5 números** (K₁, T₁, K₂, T₂, ΔH°): te dan 4 y sacas el que falta.
+
+**Ejemplo:** el agua tiene Kp = 1 atm a 100 °C (373 K) y ΔH° = 40 640 J/mol. ¿Y a 25 °C (298 K)?
+
+$$\ln\dfrac{1}{K_2} = \dfrac{40\,640}{8{,}314}\left(\dfrac{1}{298} - \dfrac{1}{373}\right) = 3{,}30 \ \Rightarrow\ K_2 = e^{-3{,}30} = 0{,}037\ \text{atm}$$
+
+Tiene sentido: a menos temperatura, menos presión de vapor.
+
+[[IMG img/t9_T_vanthoff.svg 100%]]
+
+**Tres cuidados que dan muchos puntos:**
+- **T en kelvin** (+273,15).
+- **ΔH° en J/mol** (× 1000), porque R = 8,314 J/(mol·K).
+- **Comprueba el sentido al final:** si ΔH° > 0, la T más alta tiene que tener la K más alta.
+
+**Recuerda:** solo la T cambia la K; endotérmica → calentar sube la K; van't Hoff con dos K y dos T.
+
+### Antes de los problemas: las herramientas de cálculo
 
 **1. Logaritmos y exponenciales** (matemáticas; van't Hoff los necesita)
 - ln es el logaritmo **neperiano** (tecla «ln» de la calculadora, no «log»).
@@ -317,7 +368,45 @@ RESULTADO: **ΔH° ≈ 1,6·10² kJ/mol · α = 2 % a T ≈ 969 K** (el profesor
 
 **Cómo reconocerlo:** un soluto (casi siempre **I₂**) en **agua**, y se **agita con otro disolvente que no se mezcla** (CS₂, CCl₄, «un disolvente orgánico»). Te dan la **constante de reparto** (o «la solubilidad es X veces mayor en…») y preguntan **cuánto pasa** al otro disolvente o **cuánto queda** en el agua.
 
-### Antes de los problemas: lo que necesitas saber
+### La teoría que necesitas para este tipo (explicada desde cero)
+
+⚠️ El reparto **no está en las diapositivas del Tema 9**: viene del Seminario 4 y de los exámenes. Pero es **un equilibrio más**, y se entiende igual.
+
+#### Paso 1 · La idea en una frase
+
+> **Un soluto (el yodo) que está en agua se pasa en buena parte a otro disolvente que no se mezcla con el agua, hasta que la proporción entre las dos capas es fija: esa proporción es K_D.**
+
+**Reacción** I₂ (agua) → I₂ (orgánico) (en equilibrio: K_D = [I₂]org / [I₂]agua)
+
+#### Paso 2 · Por qué el yodo se va al orgánico
+
+- El agua es **polar** y el I₂ es **apolar**: en agua está «incómodo» y se disuelve poco.
+- El CCl₄ o el CS₂ son **apolares**: el I₂ está «a gusto» y se disuelve mucho («semejante disuelve a semejante», Tema 8).
+- El agua y el orgánico **no se mezclan**: forman dos capas, como el agua y el aceite.
+
+#### Paso 3 · La película del embudo, con números
+
+[[IMG img/t9_TD_extraccion.svg 100%]]
+
+Ejemplo: 10 moléculas de I₂ en agua, mismo volumen de orgánico, K_D = 4.
+1. **Al principio:** las 10 están en el agua.
+2. **Agito y dejo reposar:** el I₂ pasa de una capa a otra hasta el equilibrio. Con K_D = 4 y el mismo volumen, por cada 1 que queda en el agua hay 4 en el orgánico: **8 al orgánico, 2 en el agua**. Abro la llave y me llevo el orgánico.
+3. **Segunda extracción con orgánico limpio:** de las 2 que quedaban, otra vez 4 de cada 5 al orgánico: 1,6 al orgánico y quedan 0,4.
+
+**Comprobación de la K:** (8/V) / (2/V) = 4 ✓.
+
+[[IMG img/t9_T_reparto.svg 100%]]
+
+#### Paso 4 · Dos cosas que hay que tener claras
+
+- **K_D va con concentraciones**, no con masas: cada masa, dividida entre **el volumen de su capa**. Si pongo poco orgánico, se lleva menos de lo que parece por la K.
+- **El I₂ se conserva:** si al orgánico pasan x, en el agua quedan (total − x). Con eso, la K da una ecuación con una sola x.
+
+**Truco:** varias extracciones pequeñas sacan más que una grande (P9-11).
+
+**Recuerda:** K_D = [orgánico]/[agua]; x en una capa, total − x en la otra; cada extracción empieza con lo que quedó en el agua.
+
+### Antes de los problemas: las herramientas de cálculo
 
 **1. Inmiscibles y el embudo de decantación** (Tema 8, «semejante disuelve a semejante»)
 - Agua (polar) y CCl₄ o CS₂ (apolares) **no se mezclan**: forman **dos capas**. La de abajo es la más densa (CCl₄ y CS₂ pesan más que el agua).

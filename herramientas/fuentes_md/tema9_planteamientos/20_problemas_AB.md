@@ -4,9 +4,79 @@
 
 **Cómo reconocerlo:** te dicen **qué metes** en un recipiente (moles, presión, composición) y te dan **la K** para que calcules cómo queda (presiones, concentraciones, α); o te dan **un dato del equilibrio** (un %, un α, una presión) para que calcules **la K**.
 
-### Antes de los problemas: lo que necesitas saber
+### La teoría que necesitas para este tipo (explicada desde cero)
 
-En la teoría no sale como pregunta, pero sin esto no se pueden hacer los problemas de este tipo.
+Este es el tipo base del tema: aquí se aprende **qué es un equilibrio, qué es la K y cómo se hace la tabla** (diap. 3-8 y 17-19). Vamos poco a poco.
+
+#### Paso 1 · Qué es un equilibrio (la idea en una frase)
+
+> **Una reacción en un recipiente cerrado va en los dos sentidos a la vez. Cuando los dos sentidos van igual de rápido, las cantidades dejan de cambiar: eso es el equilibrio.**
+
+[[IMG img/t9_T_dinamico.svg 100%]]
+
+**Imagínatelo:** una escalera mecánica de bajada por la que alguien sube andando a la misma velocidad: se mueve todo el rato, pero se queda en el mismo escalón. En el equilibrio **la reacción no se para** (por eso se llama **dinámico**): lo que se forma en un sentido se deshace en el otro al mismo ritmo.
+
+#### Paso 2 · La película: inicio → reacciona → equilibrio
+
+Todo problema de equilibrio es esta película. Mira el ejemplo: meto 10 mol de N₂O₄ en un recipiente de 1 L.
+
+[[IMG img/t9_TA_pelicula.svg 100%]]
+
+1. **Inicio:** solo N₂O₄. Todavía no hay nada de NO₂.
+2. **Reacciona:** cada N₂O₄ que se rompe da **2** NO₂ (lo dice la reacción: N₂O₄ ⇌ 2 NO₂). Si se rompen x, sale el **doble**, 2x.
+3. **Equilibrio:** llega un momento en que ya no cambia. Aquí se han roto 3: quedan 7 N₂O₄ y hay 6 NO₂.
+
+**La tabla es esa película escrita**, fila por fila: **inicio + cambio = equilibrio**. Lo único que hay que «pensar» es la fila del **cambio**: cuánto se gasta y cuánto sale de cada uno por cada x, con los números de la reacción ajustada (−x, +2x…).
+
+#### Paso 3 · La K: una foto del final
+
+> **La K es un número que se calcula con lo que hay EN EL EQUILIBRIO: productos arriba, reactivos abajo, cada uno elevado a su número de la reacción.**
+
+[[IMG img/t9_TA_K.svg 100%]]
+
+Para aA + bB ⇌ gG + hH (diap. 5-6):
+
+$$K_c = \dfrac{[G]^g\,[H]^h}{[A]^a\,[B]^b}$$
+
+**Ejemplo** (el del dibujo): N₂O₄ ⇌ 2 NO₂ con 7 M de N₂O₄ y 6 M de NO₂ → Kc = 6²/7 = 5,1. El **2** de «2 NO₂» hace que el NO₂ vaya **al cuadrado**.
+
+**Tres reglas de la K:**
+- **Sólidos y líquidos puros NO entran** (su «concentración» no cambia). En CaCO₃ (s) ⇌ CaO (s) + CO₂ (g), la K es solo [CO₂].
+- **Solo vale en el equilibrio.** Con lo del inicio no se calcula la K.
+- **Solo cambia con la temperatura.** Echar cosas, quitar cosas o apretar no cambian la K.
+
+**Qué te dice su valor** (diap. 9): K muy grande → casi todo son productos («va casi hasta el final»); K muy pequeña → casi todo son reactivos («casi no reacciona»).
+
+#### Paso 4 · Kc o Kp: concentraciones o presiones
+
+Con gases, en lugar de concentraciones se pueden usar **presiones parciales** (lo que empuja cada gas). Eso es la **Kp** (diap. 7).
+
+[[IMG img/t9_TA_parciales.svg 100%]]
+
+- Cada gas empuja según **cuántas moléculas suyas** hay: **P(i) = x(i) · P total** (x = fracción molar).
+- O con la ecuación de los gases: **P(i) = c(i)·R·T**.
+- Las dos K se relacionan con Δn = moles de gas de productos − moles de gas de reactivos:
+
+$$K_p = K_c\,(R\,T)^{\Delta n}$$
+
+**Ejemplo:** N₂O₄ ⇌ 2 NO₂ tiene Δn = 2 − 1 = 1, así que Kp = Kc·(R·T). Si Δn = 0 (como en N₂ + O₂ ⇌ 2 NO), **Kp = Kc**.
+
+#### Paso 5 · α, el grado de disociación
+
+> **α = qué fracción de lo que puse se ha roto.**
+
+[[IMG img/t9_T_alfa.svg 100%]]
+
+Si pongo 10 y se rompen 3, α = 3/10 = 0,30 (30 %). Con α, la fila del cambio es «se rompe c₀·α» y queda «c₀·(1 − α)».
+
+**Recuerda en tres líneas:**
+1. Película: **inicio + cambio = equilibrio** (el cambio, con los números de la reacción).
+2. **K = productos / reactivos**, con exponentes, **solo con el equilibrio**, sin sólidos ni líquidos.
+3. Kc con mol/L; Kp con atm; **Kp = Kc·(RT)^Δn**.
+
+### Antes de los problemas: las herramientas de cálculo
+
+No es química nueva: son las cuentas y los trucos que vas a necesitar para los problemas de este tipo.
 
 **1. Mezcla de gases: presión total y presiones parciales** (Tema 5, gases; se usa en la diap. 7)
 - Cada gas de la mezcla empuja como si estuviera **él solo** en el recipiente: P_i = n_i·R·T/V = c_i·R·T.
@@ -190,7 +260,57 @@ RESULTADO: **Kp ≈ 2,1·10⁻³** (K pequeña: a 2500 K solo se forma un poco d
 
 **Cómo reconocerlo:** parte de un **sistema ya en equilibrio** y se **añade o quita** algo (un reactivo, un producto). Te piden el **nuevo equilibrio**, o **cuánto añadir** para conseguir algo.
 
-### Antes de los problemas: lo que necesitas saber
+### La teoría que necesitas para este tipo (explicada desde cero)
+
+Aquí aprendes **qué pasa cuando le haces algo a un equilibrio** (diap. 10-12): echar o quitar una sustancia.
+
+#### Paso 1 · Q: la K «de ahora mismo»
+
+> **Q se calcula igual que la K, pero con lo que hay AHORA (aunque no esté en equilibrio). Comparando Q con K sabes hacia dónde va a ir.**
+
+[[IMG img/t9_T_QK.svg 100%]]
+
+- **Q < K:** hay «pocos productos» para lo que pide la K → va hacia la **derecha** (forma productos).
+- **Q = K:** ya está en equilibrio → no se mueve.
+- **Q > K:** hay «demasiados productos» → va hacia la **izquierda**.
+
+**Truco:** al principio, si no hay productos, Q = 0, y siempre va a la derecha.
+
+#### Paso 2 · Le Châtelier: el equilibrio se defiende
+
+> **Si le haces algo a un equilibrio, se mueve para contrarrestarlo (en parte).** (diap. 11)
+
+[[IMG img/t9_T_lech_cant.svg 100%]]
+
+- **Echo un reactivo** → lo gasta → va a la **derecha**.
+- **Echo un producto** → lo gasta → va a la **izquierda**.
+- **Quito algo** → lo repone → va hacia el lado de lo que quité.
+- **Echo o quito un sólido** → no está en la K → **no se mueve**.
+
+#### Paso 3 · La película con números
+
+Esto es lo que pasa en todos los problemas de este tipo. Ejemplo: A ⇌ B con K = 2, en 1 L.
+
+[[IMG img/t9_TB_columpio.svg 100%]]
+
+1. **Equilibrio 1:** 4 mol de A y 8 de B. Q = 8/4 = 2 = K ✓.
+2. **Justo al echar 6 mol de A:** hay 10 de A y 8 de B. **Todavía no ha reaccionado nada**. Q = 8/10 = 0,8, **menor que K** → va a la derecha.
+3. **Equilibrio 2:** pasan x de A a B hasta que Q vuelve a valer 2:
+
+$$\dfrac{8 + x}{10 - x} = 2 \ \Rightarrow\ 8 + x = 20 - 2x \ \Rightarrow\ x = 4$$
+
+Quedan 6 de A y 12 de B. Comprueba: 12/6 = 2 ✓.
+
+**Fíjate en tres cosas:**
+- La **K es la misma** antes y después: no he cambiado la temperatura.
+- La **segunda tabla empieza con lo que hay justo después de echar** (fotograma 2), no con lo del principio.
+- **Lo que echo no se gasta entero:** eché 6 de A y solo se gastaron 4. El equilibrio compensa **en parte**.
+
+**Imagínatelo:** un columpio quieto. Le das un empujón (perturbas), se mueve y vuelve a pararse en el mismo punto de reposo (la misma K), pero las cantidades ya no son las de antes.
+
+**Recuerda:** K del equilibrio 1 → perturbo (Q ≠ K, Le Châtelier dice el sentido) → nueva tabla con x → misma K.
+
+### Antes de los problemas: las herramientas de cálculo
 
 **1. Perturbar = foto del instante justo después** (diap. 12, ampliado)
 - Antes de echar nada, todo cumple la K (equilibrio 1).
