@@ -547,3 +547,253 @@ def p_refrigerante():
 
 SPEC['P8-11'] = p_refrigerante
 D.update(SPEC)
+
+
+# =============================================================== TEORÍA POR TIPO (explicada «para tontos»)
+AG, SO = '#5dade2', '#f4d03f'   # agua (azul claro) · soluto (amarillo)
+
+
+def cubeta(x, y, w, h, n_ag, n_so, seed=1, escapan=0, cols=None, r=6):
+    """Recipiente visto de lado: moléculas de agua (azules) y de soluto (amarillas) en una rejilla;
+    `escapan` moléculas de agua salen hacia arriba con flechas."""
+    import random
+    rnd = random.Random(seed)
+    o = [f"<rect x='{x}' y='{y}' width='{w}' height='{h}' rx='6' fill='#eef6fc' stroke='{GLASS}' stroke-width='1.8'/>"]
+    cols = cols or max(1, int((w - 10) // 16))
+    tipos = ['s'] * n_so + ['a'] * n_ag
+    rnd.shuffle(tipos)
+    # el soluto, repartido; forzamos que la fila de arriba tenga soluto si hay
+    for k, tp in enumerate(tipos):
+        cx = x + 12 + (k % cols) * 16
+        cy = y + 12 + (k // cols) * 16
+        o.append(bola(cx, cy, SO if tp == 's' else AG, r))
+    for e in range(escapan):
+        ex = x + 20 + e * (w - 40) / max(1, escapan - 1) if escapan > 1 else x + w / 2
+        o.append(bola(ex, y - 34, AG, r) + f"<path d='M{ex} {y-4} L{ex} {y-24}' stroke='{AZ}' stroke-width='1.6' marker-end='url(#pta)'/>")
+    return ''.join(o)
+
+
+def TA_idea():
+    o = [numero(16, 24, 1, 'Agua pura: toda la superficie es agua')]
+    o.append(cubeta(40, 110, 260, 110, 64, 0, 1, 6))
+    o.append(rotulo(170, 245, ['se escapan 6 moléculas', 'presión de vapor P⁰ (por ejemplo 23,8 mmHg a 25 °C)'], 11))
+    o.append(numero(380, 24, 2, 'Agua + soluto que no se evapora'))
+    o.append(cubeta(400, 110, 260, 110, 52, 12, 3, 4))
+    o.append(rotulo(530, 245, ['solo se escapan 4', 'los amarillos ocupan sitio y no se van'], 11))
+    o.append(caja(40, 285, 640, 60, ['Menos agua en la superficie → menos vapor → la PRESIÓN DE VAPOR BAJA',
+                                     'De aquí salen las 4 propiedades coligativas'], MO))
+    o.append(bola(60, 370, AG, 6) + t(72, 374, 'agua', 11, 'normal', '#222', 'start') + bola(140, 370, SO, 6) + t(152, 374, 'soluto (azúcar, sal…)', 11, 'normal', '#222', 'start'))
+    return fig(390, ''.join(o))
+
+
+def TA_cuatro():
+    o = [t(FW / 2, 22, 'Ejemplo: 1 mol de glucosa (180 g) disuelto en 1 kg de agua (m = 1)', 13, 'bold', MO)]
+    # 1 presión de vapor
+    o.append(numero(16, 52, 1, 'Baja la presión de vapor'))
+    o.append(manometro_simple(110, 150, '23,76', '#444') + manometro_simple(250, 150, '23,34', RO))
+    o.append(t(110, 205, 'agua pura', 10.5, 'bold', '#444') + t(250, 205, 'con glucosa', 10.5, 'bold', RO))
+    o.append(t(180, 225, 'mmHg a 25 °C (baja 0,42)', 10.5, 'normal', '#444'))
+    # 2 hierve más alto
+    o.append(numero(376, 52, 2, 'Hierve más alto'))
+    o.append(termometro(450, 80, 190, 100, '100,00 °C') + termometro(580, 80, 190, 92, '100,51 °C'))
+    o.append(t(450, 225, 'agua pura', 10.5, 'bold', '#444') + t(580, 225, '+0,512 °C', 10.5, 'bold', RO))
+    # 3 congela más bajo
+    o.append(numero(16, 262, 3, 'Congela más bajo'))
+    o.append(termometro(90, 290, 400, 330, '0,00 °C') + termometro(220, 290, 400, 350, '−1,86 °C'))
+    o.append(t(90, 435, 'agua pura', 10.5, 'bold', '#444') + t(220, 435, '−1,86 °C', 10.5, 'bold', RO))
+    o.append(t(155, 455, '(por eso se echa sal en las carreteras)', 10, 'normal', '#444'))
+    # 4 ósmosis
+    o.append(numero(376, 262, 4, 'El agua quiere entrar (ósmosis)'))
+    o.append(f"<g transform='translate(330,215) scale(.78)'>{tubo_u(80, 230, 'agua', 'disolución')}</g>")
+    o.append(t(560, 455, '0,1 M a 25 °C → Π ≈ 2,4 atm', 10.5, 'bold', RO))
+    return fig(470, ''.join(o))
+
+
+def manometro_simple(x, y, lect, col):
+    return (f"<circle cx='{x}' cy='{y}' r='34' fill='white' stroke='{GLASS}' stroke-width='2'/>"
+            f"<line x1='{x}' y1='{y}' x2='{x+16}' y2='{y-22}' stroke='{col}' stroke-width='2.5'/>"
+            f"<circle cx='{x}' cy='{y}' r='3' fill='#333'/>" + t(x, y + 22, lect, 11, 'bold', col))
+
+
+def TA_conc():
+    o = [t(FW / 2, 22, '¿Qué concentración uso? Depende de lo que «mira» cada propiedad', 13, 'bold', MO)]
+    datos = [('ΔTe y ΔTf', 'MOLALIDAD  m', 'mol de soluto', 'kg de DISOLVENTE',
+              ['al calentar o enfriar el volumen', 'cambia, pero los kilos no'], 'balanza'),
+             ('Π', 'MOLARIDAD  M', 'mol de soluto', 'L de DISOLUCIÓN',
+              ['es una presión en un volumen,', 'como un gas: P = n·R·T/V'], 'aforado'),
+             ('ΔP (presión de vapor)', 'FRACCIÓN MOLAR  x', 'mol de soluto', 'mol TOTALES',
+              ['cuenta cuántas moléculas', 'de cada tipo hay arriba'], 'bolas')]
+    for k, (prop, nom, num, den, why, dib) in enumerate(datos):
+        x = 125 + k * 235
+        o.append(f"<rect x='{x-110}' y='40' width='220' height='300' rx='10' fill='#fbf8fe' stroke='{MO}' stroke-width='1.4'/>")
+        o.append(t(x, 64, prop, 13, 'bold', RO))
+        o.append(t(x, 86, '↓', 14, 'bold', '#444'))
+        o.append(t(x, 108, nom, 12.5, 'bold', MO))
+        if dib == 'balanza':
+            o.append(balanza(x, 205, '1,000 kg', None, False))
+        elif dib == 'aforado':
+            o.append(aforado(x, 225, 100, 'agua', None))
+        else:
+            for i in range(12):
+                o.append(bola(x - 50 + (i % 6) * 20, 160 + (i // 6) * 20, SO if i in (3, 8) else AG, 7))
+            o.append(t(x, 215, 'x = 2 / 12', 12, 'bold', '#444'))
+        o.append(f"<line x1='{x-70}' y1='262' x2='{x+70}' y2='262' stroke='#333' stroke-width='1.5'/>")
+        o.append(t(x, 255, num, 11.5, 'bold', '#222') + t(x, 278, den, 11.5, 'bold', '#222'))
+        o.append(lineas(x, 305, why, 10.5, 'middle', '#444', '#444'))
+    return fig(355, ''.join(o))
+
+
+def TA_i():
+    o = [t(FW / 2, 22, 'La coligativa cuenta PARTÍCULAS sueltas: cada ion cuenta uno (factor i)', 13, 'bold', MO)]
+    filas = [('1 glucosa', [SO], 'no se rompe', 1), ('1 NaCl', ['#f5b7b1', '#aed6f1'], 'Na⁺ + Cl⁻', 2),
+             ('1 CaCl₂', ['#f5b7b1', '#aed6f1', '#aed6f1'], 'Ca²⁺ + 2 Cl⁻', 3)]
+    for k, (nom, bs, rx, i) in enumerate(filas):
+        y = 70 + k * 70
+        o.append(t(90, y + 5, nom, 13, 'bold', '#222'))
+        o.append(f"<path d='M150 {y} L210 {y}' stroke='{MO}' stroke-width='2' marker-end='url(#pta)'/>" + t(180, y - 8, 'en agua', 9.5, 'normal', MO))
+        for j, c in enumerate(bs):
+            o.append(bola(250 + j * 40, y, c, 13))
+        o.append(t(400, y + 5, rx, 12, 'normal', '#444', 'start'))
+        o.append(t(560, y + 5, f'i = {i}', 15, 'bold', MO))
+        o.append(t(640, y + 5, f'×{i}', 13, 'bold', RO))
+    o.append(caja(40, 270, 640, 56, ['1 m de NaCl hace lo mismo que 2 m de glucosa:',
+                                     'ΔTf = i · Kf · m = 2 · 1,86 · 1 = 3,72 °C (en vez de 1,86 °C)'], MO))
+    return fig(340, ''.join(o))
+
+
+def TB_canicas():
+    o = [numero(16, 24, 1, 'La balanza me dice los GRAMOS'), balanza(120, 160, '3,00 g', None, True)]
+    o.append(t(120, 185, 'sustancia X (no sé qué es)', 10.5, 'bold', '#444'))
+    o.append(flecha(200, 120, 260, 120))
+    o.append(numero(262, 24, 2, 'La coligativa me dice los MOLES'))
+    o.append(vaso(330, 170, 110, 110, '#d8eefa', .7, [('X', 'r'), ('X', 'r'), ('H₂O', 'e')], etiqueta=['en 100 g de agua']))
+    o.append(termometro(410, 60, 150, 110, '−0,310 °C'))
+    o.append(lineas(505, 70, ['m = ΔTf / Kf = 0,310 / 1,86', '   = 0,1667 mol/kg', 'mol = 0,1667 · 0,100 kg', '     = 0,01667 mol'], 11.5, 'start', '#222', RO))
+    o.append(numero(16, 225, 3, 'Divido: gramos ÷ moles = lo que pesa UN mol'))
+    o.append(caja(40, 245, 640, 60, ['M = 3,00 g / 0,01667 mol = 180 g/mol',
+                                     '¡es la glucosa! (C₆H₁₂O₆ = 180)'], MO))
+    o.append(t(FW / 2, 330, 'Como un saco de canicas: peso el saco, cuento las canicas → peso de una canica', 11.5, 'bold', '#444'))
+    return fig(345, ''.join(o))
+
+
+def TC_portero():
+    o = [numero(16, 24, 1, 'En el vaso hay dos solutos mezclados')]
+    import random
+    rnd = random.Random(5)
+    o.append(f"<rect x='40' y='50' width='300' height='170' rx='8' fill='#eef6fc' stroke='{GLASS}' stroke-width='1.8'/>")
+    pos = [(70 + (k % 7) * 40, 80 + (k // 7) * 40) for k in range(28)]
+    rnd.shuffle(pos)
+    for k in range(4):   # 4 sacarosa
+        o.append(bola(*pos[k], SO, 10))
+    for k in range(3):   # 3 NaCl -> 6 iones separados
+        x, y = pos[4 + 2 * k]
+        o.append(bola(x, y, '#f5b7b1', 9) + t(x, y + 4, '+', 10, 'bold'))
+        x, y = pos[5 + 2 * k]
+        o.append(bola(x, y, '#aed6f1', 9) + t(x, y + 4, '−', 10, 'bold'))
+    o.append(rotulo(190, 245, ['4 sacarosa + 3 NaCl', '= 4 + 3·2 = 10 partículas'], 11.5))
+    o.append(numero(370, 24, 2, 'La coligativa es un portero que cuenta cabezas'))
+    o.append(lineas(380, 70, ['No sabe quién es quién:', 'solo ve 10 partículas.', '',
+                              'partículas = i₁·n₁ + i₂·n₂', '          = 1·4 + 2·3 = 10'], 12, 'start', '#222', RO))
+    o.append(caja(370, 175, 320, 60, ['Dos incógnitas → dos pistas:', 'balanza (g) + coligativa (partículas)'], MO))
+    o.append(bola(60, 290, SO, 8) + t(74, 294, 'sacarosa (i = 1)', 11, 'normal', '#222', 'start')
+             + bola(210, 290, '#f5b7b1', 8) + bola(228, 290, '#aed6f1', 8) + t(242, 294, 'NaCl → Na⁺ + Cl⁻ (i = 2)', 11, 'normal', '#222', 'start'))
+    return fig(310, ''.join(o))
+
+
+def TD_puerta():
+    o = [t(FW / 2, 22, '10 NaCl en el agua: ¿cuántas partículas «ve» la coligativa?', 13, 'bold', MO)]
+    for k, (tit, pares, col) in enumerate((('En el papel (ideal)', 0, VE), ('Concentrada (real)', 3, RO))):
+        x0 = 40 + k * 350
+        o.append(numero(x0 - 20 + 10, 52, k + 1, tit))
+        o.append(f"<rect x='{x0}' y='70' width='300' height='170' rx='8' fill='#eef6fc' stroke='{GLASS}' stroke-width='1.8'/>")
+        n = 0
+        for p in range(10):
+            cx = x0 + 35 + (p % 5) * 58
+            cy = 110 + (p // 5) * 80
+            if p < pares:
+                o.append(bola(cx - 9, cy, '#f5b7b1', 10) + bola(cx + 9, cy, '#aed6f1', 10))
+                o.append(f"<ellipse cx='{cx}' cy='{cy}' rx='24' ry='16' fill='none' stroke='{MO}' stroke-dasharray='4 3' stroke-width='1.8'/>")
+                n += 1
+            else:
+                o.append(bola(cx - 12, cy - 14, '#f5b7b1', 10) + bola(cx + 12, cy + 14, '#aed6f1', 10))
+                n += 2
+        o.append(t(x0 + 150, 265, f'{n} partículas → i = {n/10:.1f}'.replace('.', ','), 13, 'bold', col))
+    o.append(caja(40, 285, 640, 76, ['Par iónico: un + y un − que van juntos → cuentan como UNO',
+                                     'más concentrado o iones con más carga (Mg²⁺, SO₄²⁻) → más parejas → i más pequeño',
+                                     'por eso el i medido (1,87 para NaCl 0,10 m) es menor que el ideal (2)'], MO))
+    return fig(375, ''.join(o))
+
+
+def TD_acido():
+    o = [t(FW / 2, 22, 'Ácido débil: solo se rompen ALGUNAS moléculas (ejemplo: 10 HA, se rompe 1)', 13, 'bold', MO)]
+    o.append(f"<rect x='40' y='45' width='380' height='150' rx='8' fill='#eef6fc' stroke='{GLASS}' stroke-width='1.8'/>")
+    for p in range(9):
+        cx, cy = 80 + (p % 5) * 70, 85 + (p // 5) * 65
+        o.append(bola(cx - 8, cy, '#d5dbdb', 10) + bola(cx + 8, cy, '#f5b7b1', 7) + t(cx, cy + 24, 'HA', 9.5, 'bold', '#555'))
+    o.append(bola(385, 135, '#f5b7b1', 8) + t(385, 158, 'H⁺', 10, 'bold', RO) + bola(355, 175, '#d5dbdb', 10) + t(330, 180, 'A⁻', 10, 'bold', RO))
+    o.append(lineas(450, 60, ['Partículas:', '9 HA enteras', '+ 1 H⁺ + 1 A⁻', '= 11 (no 10, ni 20)', '', 'α = 1/10 = 0,10', 'i = 1 + α = 1,10'], 12.5, 'start', '#222', RO))
+    o.append(caja(40, 215, 640, 56, ['Con concentraciones: c − x enteras + x + x = c + x partículas',
+                                     'Cuánto se rompe (x) lo dice la Ka del ácido'], MO))
+    return fig(285, ''.join(o))
+
+
+def TE_patio():
+    o = [t(FW / 2, 22, 'Mitad A (volátil, azul) y mitad B (poco volátil, rojo) · P⁰ de A = 100 y P⁰ de B = 40 mmHg', 12.5, 'bold', MO)]
+    o.append(matraz_cerrado(150, 260, 9, 9, 5, 2, ['líquido: 50 % A · 50 % B', 'vapor: 5 A y 2 B → 71 % A'], None))
+    o.append(lineas(300, 70, ['1) Raoult, cada uno en el líquido:', '   P(A) = 0,5 · 100 = 50 mmHg', '   P(B) = 0,5 · 40 = 20 mmHg'], 12, 'start', '#222', RO))
+    o.append(lineas(300, 140, ['2) Dalton, la total:', '   P = 50 + 20 = 70 mmHg'], 12, 'start', '#222', RO))
+    o.append(lineas(300, 195, ['3) El vapor:', '   y(A) = 50 / 70 = 0,71'], 12, 'start', '#222', RO))
+    o.append(caja(40, 310, 640, 56, ['El vapor es MÁS RICO en el volátil que el líquido (71 % frente a 50 %)',
+                                     'como niños inquietos y tranquilos: por la puerta salen más inquietos'], MO))
+    o.append(bola(60, 390, AZ, 6) + t(72, 394, 'A (se escapa fácil)', 11, 'normal', '#222', 'start') + bola(240, 390, RO, 6) + t(252, 394, 'B (le cuesta escapar)', 11, 'normal', '#222', 'start'))
+    return fig(405, ''.join(o))
+
+
+def TF_fiesta():
+    o = [t(FW / 2, 22, 'Misma mezcla, tres posibilidades: ¿cuánto se escapa al vapor?', 13, 'bold', MO)]
+    casos = [('Ideal', 'A–B igual que A–A y B–B', 'P = Raoult (70)', 'ΔHsol ≈ 0', 5, 2, AZ),
+             ('Se atraen MÁS', 'adhesión > cohesión', 'P < Raoult (60)', 'ΔHsol < 0 · se calienta', 3, 1, VE),
+             ('Se atraen MENOS', 'cohesión > adhesión', 'P > Raoult (85)', 'ΔHsol > 0 · se enfría', 7, 3, RO)]
+    for k, (tit, f, p, h, va, vb, col) in enumerate(casos):
+        x = 125 + k * 235
+        o.append(t(x, 52, tit, 13, 'bold', col))
+        o.append(matraz_cerrado(x, 230, 9, 9, va, vb, None, None))
+        if k:
+            for j in range(4):
+                xx = x - 50 + j * 30
+                o.append(f"<line x1='{xx}' y1='194' x2='{xx+14}' y2='194' stroke='{col}' stroke-width='2.5'/>" if k == 1 else
+                         f"<line x1='{xx}' y1='190' x2='{xx+6}' y2='198' stroke='{col}' stroke-width='1.2' stroke-dasharray='2 2'/>")
+        o.append(rotulo(x, 252, [f, p, h], 11, 'middle', '#222', col))
+    o.append(caja(40, 310, 640, 56, ['Como una fiesta: si la gente se cae bien mezclada, se va menos a casa (menos vapor)',
+                                     'si se caen mal, se va más (más vapor)'], MO))
+    return fig(380, ''.join(o))
+
+
+def TG_pelicula():
+    o = [t(FW / 2, 22, 'Vaso 1: 0,1 mol de azúcar en 100 g de agua (1 m) · Vaso 2: 0,1 mol en 200 g (0,5 m)', 12.5, 'bold', MO)]
+    frames = [('Al principio', 100, 200, '1 m', '0,5 m', 'el 2 (diluido) tiene más P vapor'),
+              ('El agua viaja', 130, 170, '0,77 m', '0,59 m', 'sale del 2, entra en el 1'),
+              ('Equilibrio', 150, 150, '0,67 m', '0,67 m', 'misma concentración: para')]
+    for k, (tit, a1, a2, c1, c2, nota) in enumerate(frames):
+        x0 = 20 + k * 235
+        o.append(numero(x0 + 10, 52, k + 1, tit))
+        o.append(f"<path d='M{x0+5} 230 V100 Q{x0+5} 70 {x0+40} 68 H{x0+180} Q{x0+215} 70 {x0+215} 100 V230' fill='#fbfdff' stroke='{GLASS}' stroke-width='1.6'/>")
+        o.append(f"<line x1='{x0}' y1='230' x2='{x0+220}' y2='230' stroke='#555' stroke-width='2.5'/>")
+        for j, (ag, c, col) in enumerate(((a1, c1, '#9cc3e6'), (a2, c2, '#cfe3f7'))):
+            xc = x0 + 60 + j * 100
+            hh = ag * .55
+            o.append(f"<rect x='{xc-32}' y='{228-hh}' width='64' height='{hh}' fill='{col}'/>")
+            o.append(f"<path d='M{xc-34} 120 V228 H{xc+34} V120' fill='none' stroke='{GLASS}' stroke-width='1.5'/>")
+            o.append(t(xc, 248, f'{ag} g', 10.5, 'bold', '#444') + t(xc, 262, c, 10.5, 'bold', RO))
+        if k < 2:
+            o.append(flecha(x0 + 150, 105, x0 + 70, 105, None, 18, AZ))
+        o.append(t(x0 + 110, 285, nota, 10.5, 'bold', MO))
+    o.append(caja(40, 305, 640, 56, ['Igualo concentraciones: 0,1 / (100 + w) = 0,1 / (200 − w) → w = 50 g',
+                                     'Solo se mueve el AGUA (los azúcares se quedan en su vaso)'], MO))
+    return fig(375, ''.join(o))
+
+
+for _k, _f in (('TA_idea', TA_idea), ('TA_cuatro', TA_cuatro), ('TA_conc', TA_conc), ('TA_i', TA_i),
+               ('TB_canicas', TB_canicas), ('TC_portero', TC_portero), ('TD_puerta', TD_puerta), ('TD_acido', TD_acido),
+               ('TE_patio', TE_patio), ('TF_fiesta', TF_fiesta), ('TG_pelicula', TG_pelicula)):
+    D[_k] = _f
