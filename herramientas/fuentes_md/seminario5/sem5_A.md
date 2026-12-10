@@ -292,31 +292,122 @@ $$\text{pH}_2 = \text{p}K_{a1} = 2{,}83 \qquad\qquad \text{pH}_4 = \text{p}K_{a2
 
 Son las zonas planas de la curva: ahí la mezcla es un tampón y el pH cambia poco.
 
+### El punto 4 entero, paso a paso (37,5 mL de NaOH)
+
+**③a · ¿Cuánto OH⁻ he echado?**
+
+$$n(\text{OH}^-) = 37{,}5\ \text{mL} \cdot 1{,}00\ \dfrac{\text{mmol}}{\text{mL}} = 37{,}5\ \text{mmol}$$
+
+**③b · Los primeros 25,0 mmol de OH⁻ le quitan el primer H⁺ a todo el ácido**
+
+**Reacción** H₂A + OH⁻ → HA⁻ + H₂O
+
+| | H₂A | + OH⁻ | → HA⁻ |
+|---|---|---|---|
+| antes | 25,0 | 37,5 | 0 |
+| reacciona | − 25,0 | − 25,0 | + 25,0 |
+| queda | 0 | **12,5** | **25,0** |
+
+Se acaba el H₂A y me sobran 12,5 mmol de OH⁻.
+
+**③c · Los 12,5 mmol de OH⁻ que sobran le quitan el segundo H⁺ a una parte del HA⁻**
+
+**Reacción** HA⁻ + OH⁻ → A²⁻ + H₂O
+
+| | HA⁻ | + OH⁻ | → A²⁻ |
+|---|---|---|---|
+| antes | 25,0 | 12,5 | 0 |
+| reacciona | − 12,5 | − 12,5 | + 12,5 |
+| queda | **12,5** | 0 | **12,5** |
+
+**③d · ¿Qué hay en el vaso?** 12,5 mmol de HA⁻ y 12,5 mmol de A²⁻: un ácido débil y su base conjugada, **mitad y mitad** = un tampón.
+
+**③e · ¿Qué pKa uso? El del par que tengo.** El par es HA⁻ / A²⁻, y la reacción que los une es la del **segundo** H⁺:
+
+**Reacción** HA⁻ + H₂O ⇌ A²⁻ + H₃O⁺ (su constante es Ka₂)
+
+Así que uso **pKa₂ = 5,69** (no el pKa₁, que es del par H₂A / HA⁻, y aquí ya no queda H₂A).
+
+**③f · Henderson** (T10, diap. 25), con la base (A²⁻) arriba y el ácido (HA⁻) abajo:
+
+$$\text{pH}_4 = \text{p}K_{a2} + \log\dfrac{[\text{A}^{2-}]}{[\text{HA}^-]}$$
+
+Las dos están en el mismo vaso de 100,0 + 37,5 = 137,5 mL:
+
+$$[\text{A}^{2-}] = \dfrac{12{,}5}{137{,}5} = 0{,}0909\ \text{M} \qquad [\text{HA}^-] = \dfrac{12{,}5}{137{,}5} = 0{,}0909\ \text{M}$$
+
+$$\text{pH}_4 = 5{,}69 + \log\dfrac{0{,}0909}{0{,}0909} = 5{,}69 + \log 1 = 5{,}69 + 0 = 5{,}69$$
+
+Fíjate en que el 137,5 está arriba y abajo y se va: por eso se pueden poner directamente los mmol (12,5/12,5).
+
+
 **④ Punto 3 (25,0 mL): solo HA⁻, el anfótero.** El HA⁻ puede **soltar** su otro H⁺ (es ácido, Ka₂) o **coger** uno de vuelta (es base). Es la «sal ácida» de la diapositiva 38:
 
 $$\text{pH}_3 = \dfrac{\text{p}K_{a1} + \text{p}K_{a2}}{2} = \dfrac{2{,}83 + 5{,}69}{2} = 4{,}26$$
 
-**⑤ Punto 5 (50,0 mL): solo A²⁻, una base débil.** Ya no queda ningún H⁺ ácido: tengo 25,0 mmol de A²⁻, que coge H⁺ del agua y suelta OH⁻ (T10, diap. 38, «5) hidrólisis»).
+**⑤ Punto 5 (50,0 mL): solo A²⁻, una base débil** (T10, diap. 38, «5) hidrólisis»).
+
+**⑤a · ¿Cuánto OH⁻ he echado?**
+
+$$n(\text{OH}^-) = 50{,}0\ \text{mL} \cdot 1{,}00\ \dfrac{\text{mmol}}{\text{mL}} = 50{,}0\ \text{mmol}$$
+
+**⑤b · Los primeros 25,0 mmol quitan el primer H⁺**
+
+**Reacción** H₂A + OH⁻ → HA⁻ + H₂O
+
+| | H₂A | + OH⁻ | → HA⁻ |
+|---|---|---|---|
+| antes | 25,0 | 50,0 | 0 |
+| reacciona | − 25,0 | − 25,0 | + 25,0 |
+| queda | 0 | **25,0** | **25,0** |
+
+**⑤c · Los otros 25,0 mmol quitan el segundo H⁺ a todo el HA⁻**
+
+**Reacción** HA⁻ + OH⁻ → A²⁻ + H₂O
+
+| | HA⁻ | + OH⁻ | → A²⁻ |
+|---|---|---|---|
+| antes | 25,0 | 25,0 | 0 |
+| reacciona | − 25,0 | − 25,0 | + 25,0 |
+| queda | 0 | 0 | **25,0** |
+
+**⑤d · ¿Qué hay en el vaso?** Solo 25,0 mmol de A²⁻ (y Na⁺, que es espectador). No queda nada de ácido ni sobra OH⁻. Ya **no es un tampón** (no hay pareja): es una **base débil sola**, y para eso Henderson no sirve. El A²⁻ le quita un H⁺ al agua y suelta OH⁻ (hidrólisis):
 
 **Reacción** A²⁻ + H₂O ⇌ HA⁻ + OH⁻
 
-**⑤a · Concentración del A²⁻** (aquí entran los volúmenes aditivos: 100,0 + 50,0 = 150,0 mL)
+**⑤e · Concentración del A²⁻** (aquí sí hace falta el volumen; volúmenes aditivos: 100,0 + 50,0 = 150,0 mL)
 
 $$[\text{A}^{2-}] = \dfrac{25{,}0\ \text{mmol}}{150{,}0\ \text{mL}} = 0{,}1667\ \text{M}$$
 
-**⑤b · Su Kb** (el A²⁻ es la base conjugada del HA⁻, que es el par del Ka₂)
+**⑤f · Su Kb.** El A²⁻ es la base conjugada del HA⁻, y ese par va con **Ka₂** (pKa + pKb = 14, T10, diap. 19):
 
-$$K_b = \dfrac{K_w}{K_{a2}} = \dfrac{10^{-14}}{10^{-5{,}69}} = 10^{-8{,}31} = 4{,}90 \cdot 10^{-9}$$
+$$\text{p}K_b = 14 - \text{p}K_{a2} = 14 - 5{,}69 = 8{,}31 \qquad K_b = \dfrac{K_w}{K_{a2}} = 10^{-8{,}31} = 4{,}90 \cdot 10^{-9}$$
 
-**⑤c · La x es el OH⁻**
+**⑤g · Tabla del equilibrio** (lo que coge el A²⁻ del agua lo llamo x)
 
-$$K_b = \dfrac{x \cdot x}{0{,}1667 - x} \approx \dfrac{x^2}{0{,}1667} \qquad x^2 = 4{,}90\cdot 10^{-9} \cdot 0{,}1667 = 8{,}17 \cdot 10^{-10}$$
+| | A²⁻ | ⇌ HA⁻ | + OH⁻ |
+|---|---|---|---|
+| inicio | 0,1667 | 0 | 0 |
+| cambio | − x | + x | + x |
+| equilibrio | 0,1667 − x | x | **x** |
 
-$$x = [\text{OH}^-] = 2{,}86 \cdot 10^{-5}\ \text{M}$$
+**⑤h · La expresión de Kb**
 
-**⑤d · pOH y pH**
+$$K_b = \dfrac{[\text{HA}^-]\,[\text{OH}^-]}{[\text{A}^{2-}]} = \dfrac{x \cdot x}{0{,}1667 - x}$$
+
+**⑤i · Aproximo** (Kb es muy pequeña, así que x es diminuta: 0,1667 − x ≈ 0,1667)
+
+$$4{,}90\cdot 10^{-9} = \dfrac{x^2}{0{,}1667} \qquad x^2 = 4{,}90\cdot 10^{-9} \cdot 0{,}1667 = 8{,}17 \cdot 10^{-10}$$
+
+$$x = [\text{OH}^-] = \sqrt{8{,}17\cdot 10^{-10}} = 2{,}86 \cdot 10^{-5}\ \text{M}$$
+
+(Comprobación: 2,86·10⁻⁵ / 0,1667 = 0,02 %, mucho menos del 5 % ✓)
+
+**⑤j · pOH y pH** (lo que sale es OH⁻, así que primero el pOH)
 
 $$\text{pOH} = -\log(2{,}86\cdot 10^{-5}) = 4{,}54 \qquad \text{pH}_5 = 14 - 4{,}54 = 9{,}46$$
+
+Sale **básico** aunque haya echado «justo» la base necesaria: en la equivalencia de un ácido débil el pH es mayor que 7, porque lo que queda (A²⁻) es una base.
 
 RESULTADO: **0 mL → pH 1,72 · 12,5 mL → 2,83 · 25,0 mL → 4,26 · 37,5 mL → 5,69 · 50,0 mL → 9,46**
 
