@@ -11,9 +11,66 @@
 
 Y siempre: **¿es electrolito?** Sal → i = número de iones. Azúcar, urea, glicerol… → i = 1.
 
-### Antes de los problemas: lo que necesitas saber
+### La teoría que necesitas para este tipo
 
-En la teoría no sale como pregunta, pero sin esto no se pueden hacer los problemas de este tipo.
+Aquí está toda la teoría de las **propiedades coligativas** (diap. 18-25), contada para usarla en los problemas.
+
+**1. Qué es una propiedad coligativa.** Es una propiedad de la disolución que depende **solo de cuántas partículas de soluto hay**, no de **qué** soluto sea (diap. 18). Un mol de glucosa y un mol de urea en el mismo agua hacen exactamente lo mismo. Por eso en todas las fórmulas aparece una **concentración**, y nunca algo propio del soluto, como su masa molar o su color.
+
+**2. De dónde salen todas: el soluto baja la presión de vapor.** En el agua pura, toda la superficie es agua y las moléculas se escapan a su ritmo (presión de vapor P⁰). Si disuelvo un soluto **que no se evapora** (sal, azúcar), parte de la superficie la ocupa el soluto y se escapan **menos** moléculas de agua. Es la ley de Raoult:
+
+$$P = x_{disolvente}\cdot P^0 \qquad \Delta P = P^0 - P = x_{soluto}\cdot P^0$$
+
+**Imagínatelo:** la salida de un estadio por la que sale el público (el agua). Si mezclas gente que no puede salir (el soluto), por la misma puerta sale menos gente por minuto.
+
+[[IMG img/t8_T_raoult.svg 100%]]
+
+**3. Consecuencia 1: hierve a más temperatura (aumento ebulloscópico).** Un líquido hierve cuando su presión de vapor llega a la de fuera (1 atm). Como la disolución tiene la presión de vapor más baja, hay que **calentarla más** para que llegue a 1 atm (diap. 19):
+
+$$\Delta T_e = T_e(\text{disolución}) - T_e(\text{puro}) = K_e\cdot m$$
+
+**4. Consecuencia 2: congela a menos temperatura (descenso crioscópico).** El hielo que se forma es **agua pura**; el soluto estorba a las moléculas de agua que intentan colocarse en el cristal, y hay que enfriar **más** para conseguirlo:
+
+$$\Delta T_f = T_f(\text{puro}) - T_f(\text{disolución}) = K_f\cdot m$$
+
+(La diapositiva 19 lo escribe con signo menos, ΔTf = Tf disolución − Tf puro = −Kf·m. Es lo mismo; aquí uso ΔTf positivo y lo **resto** a la Tf del puro.)
+
+- **K_e y K_f son del disolvente**, no del soluto. Para el agua, K_e = 0,512 y K_f = 1,86 °C·kg/mol. Te las dan en el enunciado.
+- **m es la molalidad** (mol de soluto por **kg de disolvente**). Se usa la molalidad porque al calentar o enfriar el volumen cambia, pero los kilos no.
+
+[[IMG img/t8_T_fases.svg 100%]]
+
+El diagrama de fases lo resume: la curva de la disolución (presión de vapor) queda **por debajo** de la del agua pura, así que a 1 atm la disolución hierve **más a la derecha** (más T) y congela **más a la izquierda** (menos T). El líquido «gana terreno» por los dos lados.
+
+**5. Consecuencia 3: la ósmosis y la presión osmótica.** Una **membrana semipermeable** deja pasar el agua pero no el soluto. Si a un lado hay agua pura y al otro una disolución, **el agua pasa hacia la disolución** (del lado diluido, **hipotónico**, al concentrado, **hipertónico**) hasta igualar concentraciones (**isotónicos**) (diap. 22). ¿Por qué? Por el lado del agua pura, todos los choques contra los poros son de agua; por el de la disolución, parte son de soluto, que no pasa. Neto: entra agua en la disolución. La **presión osmótica Π** es la presión que hay que hacer sobre la disolución para **frenar** ese paso:
+
+$$\Pi = M\cdot R\cdot T$$
+
+- **M es la molaridad** (mol por **litro de disolución**): es una presión en un volumen, como la de un gas (P = n·R·T/V).
+- **R = 0,08206 atm·L/(mol·K)** y **T en kelvin**.
+- Es una presión **muy grande** incluso con poca concentración: una disolución 0,1 M a 25 °C da unos 2,4 atm.
+
+[[IMG img/t8_T_osmosis.svg 100%]]
+
+**6. Con electrolitos: el factor i.** Una sal se rompe en iones al disolverse, y **cada ion cuenta como una partícula** (diap. 24-25). El factor de van't Hoff i dice cuántas partículas salen por cada unidad que disuelves, y multiplica todas las fórmulas:
+
+$$\Delta T_e = i\,K_e\,m \qquad \Delta T_f = i\,K_f\,m \qquad \Pi = i\,M\,R\,T$$
+
+- Moléculas que no se rompen (glucosa, sacarosa, urea, glicerol, etilenglicol): **i = 1**.
+- Sales: i = número de iones (NaCl → Na⁺ + Cl⁻, i = 2; MgCl₂ → Mg²⁺ + 2 Cl⁻, i = 3). Es el valor **ideal**; el real es algo menor (tipo D).
+
+**Resumen para los problemas: cada propiedad con su concentración.**
+
+| Propiedad | Fórmula | Concentración | Qué mide «por dentro» |
+|---|---|---|---|
+| Descenso de la presión de vapor | ΔP = x_soluto·P⁰ | fracción molar | cuántas moléculas hay en la superficie |
+| Aumento ebulloscópico | ΔTe = i·Ke·m | molalidad | hay que calentar más |
+| Descenso crioscópico | ΔTf = i·Kf·m | molalidad | hay que enfriar más |
+| Presión osmótica | Π = i·M·R·T | molaridad | el agua quiere entrar |
+
+### Antes de los problemas: las herramientas de cálculo
+
+No es química nueva: son las cuentas y los trucos que vas a necesitar para los problemas de este tipo.
 
 **1. Traducir la concentración** (Tema 4 y diap. 4-5). Casi nunca te la dan en la unidad que pide la fórmula:
 - **% en masa** → me invento **100 g de disolución**: los g de soluto son el %, y el resto es disolvente.
@@ -265,9 +322,31 @@ RESULTADO: **la Te sube solo ≈ 0,35 °C** (de 100 a 100,35 °C): el mito es fa
 
 **La idea:** la coligativa cuenta **partículas** → me da los **moles**. La balanza me da los **gramos**. Gramos ÷ moles = **masa molar**.
 
-### Antes de los problemas: lo que necesitas saber
+### La teoría que necesitas para este tipo
 
-En la teoría no sale como pregunta, pero sin esto no se pueden hacer los problemas de este tipo.
+Es **la misma teoría del tipo A** (repásala arriba), pero usada **al revés**. Lo nuevo es entender **por qué** una coligativa sirve para medir masas molares.
+
+**1. La coligativa cuenta partículas, y las partículas son moles.** Como ΔT o Π dependen **solo del número de partículas**, si mido ΔT sé **cuántos moles** de soluto hay, sin saber qué soluto es. Y como también sé **cuántos gramos** he pesado:
+
+$$M_{molar} = \dfrac{\text{gramos (balanza)}}{\text{moles (coligativa)}}$$
+
+**Imagínatelo:** tienes un saco de canicas iguales que no sabes cuánto pesa cada una. Pesas el saco (gramos) y alguien te dice cuántas canicas hay (moles). Peso ÷ número = lo que pesa cada canica (masa molar).
+
+**2. Despejar la concentración de cada fórmula.**
+
+$$m = \dfrac{\Delta T_f}{i\,K_f} = \dfrac{\Delta T_e}{i\,K_e} \qquad M = \dfrac{\Pi}{i\,R\,T}$$
+
+Luego, moles = m × kg de disolvente (o M × L de disolución).
+
+**3. ¿Qué propiedad conviene?** ⚠️ (no viene en las diapositivas, pero ayuda a entender los enunciados): para moléculas **muy grandes** (proteínas, polímeros), con unos pocos gramos hay muy pocos moles y el ΔT sale diminuto, imposible de medir. La **presión osmótica** sí se mide bien aunque haya muy poco soluto (0,001 M da ya 0,024 atm, unos 25 cm de columna de agua). Por eso para masas molares grandes se usa Π.
+
+**4. El disolvente decide la K.** K_e y K_f son propiedades del **disolvente** (agua, benceno, alcanfor, éter…). Si no te la dan, se puede **calibrar** con un soluto de masa molar conocida: mismo disolvente, medida conocida → despejas K.
+
+**5. El i, otra vez.** Si el soluto es una sal, la coligativa cuenta **iones**, no unidades de fórmula. Los moles que salen de la coligativa son moles de **partículas**: para los moles de compuesto hay que dividir entre i. Si te olvidas, la masa molar te sale **i veces más pequeña** (esto sirve para decidir si «puede ser» un compuesto, P8-8).
+
+### Antes de los problemas: las herramientas de cálculo
+
+No es química nueva: son las cuentas y los trucos que vas a necesitar para los problemas de este tipo.
 
 **1. Masa molar = gramos ÷ moles.** Si sé cuántos gramos he pesado y cuántos moles son, la masa molar sale sola. La coligativa me da los moles.
 
@@ -584,9 +663,25 @@ RESULTADO: **C₆H₁₄N₂O₂** (M = 146,2 g/mol)
 - **Pista 1 (la balanza):** g del primero + g del segundo = masa total → si el primero es x, el segundo es total − x.
 - **Pista 2 (la coligativa):** cuenta las partículas **de los dos juntos** → partículas del 1.º + partículas del 2.º = total. **Ojo con la i de cada uno** (la sal cuenta doble).
 
-### Antes de los problemas: lo que necesitas saber
+### La teoría que necesitas para este tipo
 
-En la teoría no sale como pregunta, pero sin esto no se pueden hacer los problemas de este tipo.
+**1. Las partículas se suman, sean de quien sean.** La coligativa no distingue qué partícula es cuál (diap. 18). Si en el agua hay sacarosa y NaCl a la vez, el ΔT o la Π los producen **todas las partículas juntas**. La diapositiva 25 lo escribe así:
+
+$$\Pi = R\,T\sum M_i \qquad \Delta T_e = K_e\sum m_i \qquad \Delta T_f = K_f\sum m_i$$
+
+donde la suma es de las concentraciones de **todas las partículas** de todos los solutos.
+
+**2. Cada soluto aporta según su i.** Un mol de sacarosa pone 1 mol de partículas; un mol de NaCl pone 2 (Na⁺ y Cl⁻). Así que:
+
+$$\text{partículas totales} = i_1\,n_1 + i_2\,n_2$$
+
+**Imagínatelo:** en una fiesta entran parejas (NaCl, cuentan 2) y gente sola (sacarosa, cuenta 1). El portero solo cuenta **cabezas** (la coligativa). Sabiendo cuántas cabezas hay y cuánto pesan todos juntos, puedes deducir cuántos vinieron de cada tipo.
+
+**3. Por qué hacen falta dos datos.** Hay dos incógnitas (cuánto de cada soluto), así que necesito dos pistas: la **balanza** (masa total) y la **coligativa** (partículas totales). Con una sola no se puede.
+
+### Antes de los problemas: las herramientas de cálculo
+
+No es química nueva: son las cuentas y los trucos que vas a necesitar para los problemas de este tipo.
 
 **1. Las partículas se suman:** la coligativa no distingue qué es cada partícula. Si hay dos solutos, el ΔT o la Π lo hacen **todas juntas**:
 

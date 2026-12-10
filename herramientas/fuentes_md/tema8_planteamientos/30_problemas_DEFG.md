@@ -6,9 +6,43 @@
 - **Sal concentrada:** i medido **menor** que el número de iones → **pares iónicos** (Na⁺ y Cl⁻ que van juntos y cuentan como una partícula).
 - **Ácido débil HA:** solo se disocia una parte x → partículas = (c − x) + x + x = **c + x**.
 
-### Antes de los problemas: lo que necesitas saber
+### La teoría que necesitas para este tipo
 
-En la teoría no sale como pregunta, pero sin esto no se pueden hacer los problemas de este tipo.
+**1. El i ideal y el i real** (diap. 24-26). En el papel, un electrolito fuerte se rompe del todo: NaCl da 2 iones (i = 2), Pb(NO₃)₂ da 3. Pero **i es un valor experimental**: se mide con una coligativa. Y la tabla de la diapositiva 26 muestra que el i medido es **menor** que el ideal, y que se acerca a él solo al diluir mucho:
+
+| Soluto | 1,0 m | 0,10 m | 0,010 m | 0,0010 m | dilución infinita |
+|---|---|---|---|---|---|
+| NaCl | 1,81 | 1,87 | 1,94 | 1,97 | 2 |
+| MgSO₄ | 1,09 | 1,21 | 1,53 | 1,82 | 2 |
+| Pb(NO₃)₂ | 1,31 | 2,13 | 2,63 | 2,89 | 3 |
+
+**2. Por qué el i real es menor: pares iónicos y atmósfera iónica** (diap. 27-28).
+- Cuando hay muchos iones, están cerca y se atraen. Algunos cationes y aniones quedan **unidos por atracción eléctrica**: es un **par iónico**, y cuenta como **una** partícula en vez de dos.
+- Además, cada ion va rodeado de una nube de iones de carga contraria (**atmósfera iónica**) que lo frena: no actúa como una partícula del todo libre.
+- **Cuanto mayor es la carga de los iones, más se emparejan**: por eso el MgSO₄ (2+ y 2−) se aleja mucho más de 2 que el NaCl (1+ y 1−).
+- **Cuanto más concentrado, más se emparejan**: por eso i baja al concentrar.
+
+[[IMG img/t8_T_electrolito.svg 100%]]
+
+**Imagínatelo:** cuentas cuánta gente cruza una puerta. Si todos van sueltos, cuentas a todos. Si algunos van de la mano en parejas, la puerta «ve» un grupo por pareja: cuentas menos.
+
+**3. Cómo se mide i.** Con la misma fórmula de siempre, despejando i:
+
+$$i = \dfrac{\Delta T_f}{K_f\cdot m} \qquad i = \dfrac{\Pi}{M\cdot R\cdot T}$$
+
+Lo comparas con el ideal: si sale 2,13 para Pb(NO₃)₂ (ideal 3), hay muchos pares iónicos.
+
+**4. Los electrolitos débiles: otra razón para que i no sea entero** (diap. 25 y ⚠️ adelanto del Tema 10). Un **ácido débil** (como el acético o el bromoacético) **no** se rompe del todo: solo una fracción α de sus moléculas suelta el H⁺. Cada molécula que se rompe da 2 partículas, y cada una que no, 1. Por eso, si se rompe una fracción α:
+
+$$i = 1 + \alpha$$
+
+Es un número entre 1 (no se rompe nada) y 2 (se rompe todo). Cuánto se rompe lo dice su constante de acidez K_a: cuanto mayor K_a, más se rompe. La diapositiva 25 recomienda, para estos casos, **sumar todas las partículas**: c − x moléculas enteras + x H⁺ + x A⁻ = c + x.
+
+**5. La misma i vale para todas las coligativas de la misma disolución,** porque son las mismas partículas. Si mides i con la Tf, puedes usarla para calcular la Π (P8-13).
+
+### Antes de los problemas: las herramientas de cálculo
+
+No es química nueva: son las cuentas y los trucos que vas a necesitar para los problemas de este tipo.
 
 **1. Esperado frente a medido:** la i «de libro» es el número de iones (i ideal). La i **medida** sale de la coligativa: i = ΔT/(K·m) o i = Π/(M·R·T). Si sale **menor**, hay pares iónicos (diap. 26).
 
@@ -271,9 +305,37 @@ $$P_A = x_A\,P_A^0 \qquad P = P_A + P_B \qquad y_A = \dfrac{P_A}{P}$$
 
 (x = fracción molar en el **líquido**; y = fracción molar en el **vapor**.) El vapor siempre es **más rico en el más volátil** (el de P⁰ mayor).
 
-### Antes de los problemas: lo que necesitas saber
+### La teoría que necesitas para este tipo
 
-En la teoría no sale como pregunta, pero sin esto no se pueden hacer los problemas de este tipo.
+**1. La presión de vapor de un líquido** (diap. 13). En un recipiente cerrado, las moléculas de un líquido se escapan al gas y otras vuelven, hasta que **se escapan tantas como vuelven** (equilibrio dinámico). La presión que hace ese vapor es la **presión de vapor P⁰**. Depende **solo del líquido y de la temperatura**: si sus moléculas se atraen poco, escapan fácil y P⁰ es alta (líquido **volátil**, hierve a T baja).
+
+**2. Mezcla de dos líquidos que se evaporan los dos: Raoult para cada uno.** Cada líquido solo «ocupa» una parte de la superficie (su fracción molar x en el **líquido**), así que solo se escapa en esa proporción:
+
+$$P_A = x_A\,P_A^0 \qquad P_B = x_B\,P_B^0$$
+
+**3. La presión total: Dalton.** El vapor es una mezcla de dos gases; la presión total es la suma:
+
+$$P = P_A + P_B = x_A\,P_A^0 + x_B\,P_B^0$$
+
+Como x_B = 1 − x_A, si dibujas P frente a x_A sale una **recta** que va de P_B⁰ (B puro) a P_A⁰ (A puro).
+
+**4. La composición del vapor.** En el vapor, cada gas está en la proporción de su presión parcial:
+
+$$y_A = \dfrac{P_A}{P}$$
+
+**y no es igual que x.** El vapor siempre es **más rico en el más volátil** (el de P⁰ mayor), porque ese aporta más presión de la que le tocaría por lo que hay de él. Ejemplo: x_A = 0,5, P_A⁰ = 100 y P_B⁰ = 40 mmHg → P_A = 50, P_B = 20, P = 70 → y_A = 50/70 = 0,71. En el líquido hay un 50 % de A; en el vapor, un 71 %.
+
+[[IMG img/t8_T_raoult.svg 100%]]
+
+**Imagínatelo:** dos grupos de niños en un patio (el líquido): uno muy inquieto (volátil) y otro tranquilo. Aunque haya los mismos de cada grupo, por la puerta (al vapor) salen muchos más inquietos.
+
+**5. Para qué sirve: destilación.** Si condensas ese vapor (lo enfrías y vuelve a ser líquido), el nuevo líquido tiene la composición del vapor (x nueva = y vieja): más rico en el volátil. Repetirlo muchas veces es la **destilación fraccionada** (diap. 16). Algunos problemas (P8-19) piden justo este paso.
+
+**6. Cuándo se cumple.** Raoult vale para disoluciones **ideales**: dos líquidos tan parecidos que una molécula está igual de cómoda rodeada de las suyas que de las otras (benceno–tolueno). Si no son parecidos, la presión se desvía (tipo F).
+
+### Antes de los problemas: las herramientas de cálculo
+
+No es química nueva: son las cuentas y los trucos que vas a necesitar para los problemas de este tipo.
 
 **1. Fracción molar** (diap. 5): mol de uno ÷ mol totales. Si te dan gramos, primero a moles con cada masa molar. x_A + x_B = 1.
 
@@ -513,9 +575,39 @@ RESULTADO: **67,1 % de tolueno en el líquido · P⁰_tolueno = 28,5 mmHg**
 | P real **=** P ideal | ideal | iguales: A y B parecidos | **≈ 0** |
 | P real **>** P ideal | **positiva** | adhesión **<** cohesión: se escapan más | **> 0** (endotérmica) |
 
-### Antes de los problemas: lo que necesitas saber
+### La teoría que necesitas para este tipo
 
-En la teoría no sale como pregunta, pero sin esto no se pueden hacer los problemas de este tipo.
+**1. Por qué se mezclan (o no) dos líquidos: cohesión y adhesión** (diap. 6-8). Para mezclar A y B hay que:
+1. separar las moléculas de A entre sí (romper **cohesión** A–A): cuesta energía;
+2. separar las de B entre sí (romper **cohesión** B–B): cuesta energía;
+3. juntar A con B (formar **adhesión** A–B): libera energía.
+
+$$\Delta H_{sol} = \Delta H_a + \Delta H_b + \Delta H_c$$
+
+[[IMG img/t8_T_dHsol.svg 100%]]
+
+**2. Los tres casos que importan:**
+- **Adhesión ≈ cohesión → ΔHsol ≈ 0: disolución ideal.** Moléculas muy parecidas (benceno–tolueno). Cumple Raoult.
+- **Adhesión > cohesión → ΔHsol < 0** (la mezcla se calienta). A y B se atraen **más** entre ellos que consigo mismos (acetona–cloroformo, que forman un enlace de hidrógeno entre ellos).
+- **Adhesión < cohesión → ΔHsol > 0** (la mezcla se enfría). Se atraen **menos** (CS₂–acetona; un apolar con un polar).
+
+**3. Cómo se nota en la presión de vapor: las desviaciones de Raoult** (diap. 14). Raoult supone que cada molécula está igual de cómoda en la mezcla que en su líquido puro. Si no es así:
+- Si en la mezcla está **más a gusto** (adhesión > cohesión), le cuesta más escaparse: la presión medida es **menor** que la de Raoult → **desviación negativa**.
+- Si está **más incómoda** (cohesión > adhesión), se escapa más: presión **mayor** que Raoult → **desviación positiva**.
+
+| P medida frente a P de Raoult | Desviación | Fuerzas | ΔHsol |
+|---|---|---|---|
+| menor | negativa | adhesión > cohesión | < 0 |
+| igual | ideal | iguales | ≈ 0 |
+| mayor | positiva | cohesión > adhesión | > 0 |
+
+**Imagínatelo:** gente en una fiesta (el líquido) que puede irse a casa (el vapor). Si la mezcla de invitados se cae muy bien (adhesión fuerte), se va menos gente de la que esperabas. Si se caen mal, se va más.
+
+**4. Cómo justificar las fuerzas con las moléculas** (Tema 6): mira si pueden formar **enlaces de hidrógeno entre ellas** (un H unido a O, N o F, o muy positivo como el del CHCl₃, con un O o N del otro) → adhesión fuerte. Si una es **polar** y la otra **apolar**, la adhesión será débil.
+
+### Antes de los problemas: las herramientas de cálculo
+
+No es química nueva: son las cuentas y los trucos que vas a necesitar para los problemas de este tipo.
 
 **1. Lo mismo que el tipo E** para calcular la P ideal (fracciones molares y Raoult).
 
@@ -728,9 +820,26 @@ RESULTADO: **adhesión > cohesión** (desviación negativa; ΔHsol < 0)
 
 **La idea** (diap. 17, y T8-6.x): el vaso **más diluido** tiene **más presión de vapor** → se evapora más agua de él → esa agua se **condensa en el más concentrado**. El agua pasa **del diluido al concentrado** hasta que las dos tengan **la misma presión de vapor**, es decir, **la misma fracción molar** (igual que la ósmosis, pero a través del aire).
 
-### Antes de los problemas: lo que necesitas saber
+### La teoría que necesitas para este tipo
 
-En la teoría no sale como pregunta, pero sin esto no se pueden hacer los problemas de este tipo.
+**1. Lo que dice la diapositiva 21.** Si pones dos disoluciones acuosas de distinta concentración (de un soluto no volátil) en un **espacio cerrado**, se observa un **trasvase de agua** de la diluida a la concentrada, que **se detiene cuando las presiones de vapor se igualan**, y al mismo tiempo **las concentraciones**.
+
+[[IMG img/t8_T_dosvasos.svg 92%]]
+
+**2. Por qué pasa, paso a paso.**
+- Cada vaso tiene su presión de vapor según Raoult: P = x_agua·P⁰. El **más diluido** tiene más agua en la superficie → **más presión de vapor**.
+- En el aire cerrado de la campana solo puede haber **una** presión de vapor de agua. Para el vaso diluido, esa presión se queda corta (sigue evaporando); para el concentrado, se pasa (el vapor se condensa en él).
+- Resultado: el agua **sale del diluido**, viaja por el aire y **entra en el concentrado**.
+
+**3. Cuándo para.** Cuando los dos tienen **la misma presión de vapor**, es decir, **la misma fracción molar de agua** (y, en disoluciones diluidas, la misma molalidad de partículas). Los **solutos no se mueven**: solo el agua.
+
+**Imagínatelo:** dos vasos comunicantes, pero por el aire. Es lo mismo que la **ósmosis**: el agua va hacia donde hay más soluto. En la ósmosis atraviesa una membrana; aquí se evapora y se condensa.
+
+**4. Con electrolitos,** cuentan las partículas: un vaso con NaCl 0,1 m tiene 0,2 m de partículas. Compara siempre **molalidades de partículas** (i·m).
+
+### Antes de los problemas: las herramientas de cálculo
+
+No es química nueva: son las cuentas y los trucos que vas a necesitar para los problemas de este tipo.
 
 **1. El agua es la única que se mueve:** los solutos (sacarosa, urea, sal) **no se evaporan**. Solo pasa agua de un vaso al otro, a través del aire.
 
