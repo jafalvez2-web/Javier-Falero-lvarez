@@ -814,9 +814,9 @@ $$a = \gamma \cdot c$$
 **Explicado paso a paso.**
 1. **Por qué γ baja al concentrar:** con más concentración, los iones están **más cerca**. Cada ion tiene alrededor más iones de carga contraria (atmósfera iónica más densa) que lo frenan, y se forman **más pares iónicos**. Cada vez es menor la fracción de iones que actúa como libre → γ más pequeño → a = γ·c se queda cada vez más por debajo de c.
 2. **Relación con i:**
-   - Si los iones fueran totalmente libres, γ = 1 **y** i sería el teórico (2 para NaCl).
-   - Las **mismas atracciones** que hacen γ < 1 hacen que **i experimental < i teórico**.
-   - Las coligativas «miden» las partículas que actúan de verdad. Así que cuando usas i·c (con el i medido) estás usando, en la práctica, algo parecido a la **concentración efectiva** de partículas, que es la idea de la actividad.
+    - Si los iones fueran totalmente libres, γ = 1 **y** i sería el teórico (2 para NaCl).
+    - Las **mismas atracciones** que hacen γ < 1 hacen que **i experimental < i teórico**.
+    - Las coligativas «miden» las partículas que actúan de verdad. Así que cuando usas i·c (con el i medido) estás usando, en la práctica, algo parecido a la **concentración efectiva** de partículas, que es la idea de la actividad.
 
 **Para recordarlo:** concentro → más atracciones → γ baja **y** i baja.
 
