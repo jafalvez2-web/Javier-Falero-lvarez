@@ -326,3 +326,18 @@ def main():
 
 if __name__ == '__main__':
     main()
+
+
+def subindices(text):
+    """Convierte P_A, x_disolvente, P⁰_B… (fuera de fórmulas $$, [[...]], `código` y etiquetas HTML) en subíndices <sub>."""
+    trozos = re.split(r'(\$\$.*?\$\$|\[\[(?:IMG|SOL)[^\]]*\]\]|`[^`]*`|<[A-Za-z/!][^<>]*>)', text, flags=re.S)
+    for k in range(0, len(trozos), 2):
+        trozos[k] = re.sub(r'(?<=[A-Za-zΠΔγα⁰])_([A-Za-zÁÉÍÓÚáéíóúñ0-9₀-₉]+)', r'<sub>\1</sub>', trozos[k])
+        t = trozos[k]
+        t = re.sub(r'Δ([HT])(sol|vap|[abcef])\b', r'Δ\1<sub>\2</sub>', t)
+        # «Te» a principio de frase es el pronombre («Te piden…»), no la temperatura de ebullición
+        t = re.sub(r'(^|[.!?:)»]\s+|\n|)\bT(eb|e|f)\b(?=(\s+[a-záéíóúñ])?)',
+                   lambda m: m.group(0) if (m.group(2) == 'e' and m.group(3) and (m.start() == 0 or m.group(1))) else f'{m.group(1)}T<sub>{m.group(2)}</sub>', t)
+        t = re.sub(r'\b(p?)K(ps|sp|[fecpabD])\b', r'\1K<sub>\2</sub>', t)
+        trozos[k] = t
+    return ''.join(trozos)

@@ -46,6 +46,7 @@ def main():
     text = re.sub(r'^\*\*([①-⑳][^*]*)\*\*(.*)$',
                   lambda m: f'<p class="paso">{m.group(1)}<span style="font-weight:400;color:#111">{re.sub(r"[*][*](.+?)[*][*]", r"<b>\1</b>", m.group(2))}</span></p>', text, flags=re.M)
     text = re.sub(r'^RESULTADO: (.*)$', lambda m: f'<div class="res" markdown="1">Resultado: {m.group(1)}</div>', text, flags=re.M)
+    text = B.subindices(text)
     page = os.path.join(H, 'Tema9_Planteamientos.html')
     open(page, 'w', encoding='utf-8').write(build2.md_to_html(text, 'Tema 9 · Equilibrio químico'))
     os.makedirs(os.path.dirname(PDF), exist_ok=True)
