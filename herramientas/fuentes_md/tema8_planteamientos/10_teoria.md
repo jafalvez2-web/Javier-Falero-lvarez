@@ -8,6 +8,8 @@ Una **disolución** es una **mezcla homogénea**: la mires por donde la mires, e
 
 Hay disoluciones **gaseosas** (el aire, el gas natural), **líquidas** (vinagre, agua de mar) y **sólidas** (el latón, Cu + Zn). En este tema casi todo son **líquidas**, y casi siempre el disolvente es agua.
 
+**Cómo distinguirlos cuando los dos son líquidos:** el disolvente es el que hay **más**. Un poco de alcohol en mucha agua: el disolvente es el agua. Si echas un poco de agua en mucho alcohol, el disolvente pasa a ser el alcohol. Y **«homogénea»** quiere decir que no ves partes: el soluto está repartido en moléculas o iones sueltos entre las del disolvente. Si se ven dos capas (aceite y agua), eso **no** es una disolución.
+
 ## 2. Concentración (diap. 4-5)
 
 La **concentración** dice cuánto soluto hay en una cantidad de disolución o de disolvente. Las fórmulas están en la caja de herramientas. Lo que importa entender:
@@ -18,6 +20,17 @@ La **concentración** dice cuánto soluto hay en una cantidad de disolución o d
 - **Molalidad (m):** moles por **kilo de disolvente**. Se usa en **ΔTe y ΔTf**. Como va con masas, **no cambia con la temperatura**.
 
 **Truco:** en disoluciones acuosas **diluidas**, 1 L de disolución tiene casi 1 kg de agua, así que **M ≈ m**. Si no te dan la densidad, puedes usar esa aproximación (dilo en el examen). Si te dan la densidad, hay que hacer la cuenta (problemas P8-1 y P8-13).
+
+**¿Por qué tantas unidades?** Porque cada propiedad «mira» una cosa distinta:
+- La **presión de vapor** depende de **cuántas moléculas de cada tipo** hay en la superficie → cuenta moléculas → **fracción molar**.
+- La **presión osmótica** es una presión en un **volumen** de disolución (como la de un gas, P = n·R·T/V) → **molaridad**.
+- **ΔTe y ΔTf** se miden **calentando o enfriando**: el volumen cambia con la T, pero los kilos no → **molalidad**.
+
+**Un mismo vaso en las cuatro unidades.** Disuelvo 5,85 g de NaCl (0,100 mol) en 100 g de agua (5,549 mol):
+
+$$\%\ \text{masa} = \dfrac{5{,}85}{5{,}85 + 100}\cdot 100 = 5{,}53\ \% \qquad m = \dfrac{0{,}100\ \text{mol}}{0{,}100\ \text{kg}} = 1{,}00\ m \qquad x_{NaCl} = \dfrac{0{,}100}{0{,}100 + 5{,}549} = 0{,}0177$$
+
+Para la **molaridad** me falta el volumen: con la densidad (si fuera 1,04 g/mL, los 105,85 g ocuparían 101,8 mL → M = 0,100/0,1018 = 0,982 M). Fíjate en que el % va sobre **la disolución entera** (105,85 g), y la molalidad, sobre **el agua sola** (100 g).
 
 ## 3. Interacciones en disolución (diap. 6-9)
 
@@ -45,9 +58,17 @@ Dos palabras que salen en **todas** las preguntas de teoría:
 | No ideal | cohesión algo mayor | **> 0** (endotérmica); se disuelve porque **aumenta la entropía** (el desorden) | disulfuro de carbono–acetona |
 | No se mezclan | cohesión **mucho** mayor | **≫ 0**; la entropía no compensa | octano–agua (dos capas) |
 
+**Cómo leer la tabla (el balance de energía):** los pasos 1 y 2 son lo que **pagas**; el paso 3 es lo que **cobras**. Si cobras más de lo que pagas, sobra energía y sale en forma de calor: la mezcla **se calienta** (ΔHsol < 0). Si pagas más, la mezcla **se enfría** (ΔHsol > 0), y aun así puede disolverse porque mezclado hay **mucho más desorden**.
+
+**¿Qué es eso de la entropía?** Piensa en una baraja ordenada por palos: solo hay una forma de tenerla así, pero hay muchísimas formas de tenerla mezclada. La naturaleza tiende a lo que tiene más formas posibles, el **desorden**. Por eso dos líquidos parecidos se mezclan solos aunque no ganen energía (ΔHsol ≈ 0). Lo que no hace el desorden es pagar un ΔHsol **muy** grande: por eso el octano y el agua no se mezclan.
+
+⚠️ **La regla rápida** (no viene así en las diapositivas, pero es lo mismo resumido): **«semejante disuelve a semejante».** Polar con polar (agua y alcohol) y apolar con apolar (benceno y tolueno, I₂ y CCl₄) se mezclan, porque la adhesión se parece a la cohesión. Polar con apolar (agua y octano) no, porque el agua tendría que romper sus puentes de hidrógeno sin recibir nada a cambio.
+
 ### Sales en agua (diap. 9)
 
 El agua es un **dipolo**: el O es un poco negativo (δ−) y los H un poco positivos (δ+). Cuando echas una sal, las moléculas de agua rodean a cada ion: el **O mira a los cationes** y los **H miran a los aniones**. Es la **hidratación** (fuerzas **ion-dipolo**), y libera energía. Si esas fuerzas ganan a las que mantienen unido el cristal, la sal se disuelve. Para casi todas las sales solubles **ΔHsol > 0**: se disuelven por el **aumento de entropía**. Y en la disolución los iones **siguen hidratados**.
+
+**Imagínatelo así:** el cristal de sal es una red de + y − muy agarrados. Las moléculas de agua llegan a la esquina del cristal, se pegan a un ion por el lado que le atrae y lo van «arrancando». Una vez fuera, el ion va siempre **con su escolta de agua** alrededor. Por eso al disolver sal no ves los iones: están rodeados y separados por moléculas de agua.
 
 [[IMG img/t8_T_ionico.svg 92%]]
 
@@ -102,6 +123,8 @@ Así la **adhesión es mayor que la cohesión** → ΔHsol < 0. **Consecuencia:*
 
 - **Sólidos iónicos:** casi siempre se disuelven **más** al calentar (curvas de solubilidad). No hay una regla fija con ΔHsol: las curvas se miden. Separar sustancias aprovechando que tienen solubilidades distintas es la **cristalización fraccionada**.
 - **Gases en agua:** se disuelven **menos** al calentar. Por eso un refresco caliente pierde antes el gas y por eso el agua fría que se calienta suelta burbujas. (En disolventes orgánicos suele ser al revés.)
+
+**¿Por qué el gas se va al calentar?** Una molécula de gas disuelta está «retenida» por el agua de alrededor. Al calentar, todas las moléculas se mueven más rápido y a la de gas le cuesta menos escaparse: se va. Lo del sólido es distinto: para disolverlo hay que **romper su cristal**, y eso es más fácil con más energía (más T).
 - Un gas se disuelve **mucho más si reacciona** con el disolvente (CO₂ en agua, O₂ con la hemoglobina):
 
 **Reacción** 4 O₂ (g) + Hb (ac) → Hb(O₂)₄ (ac)
@@ -113,6 +136,10 @@ La presión **no afecta** a la solubilidad de sólidos y líquidos, pero **sí a
 $$C_{\text{gas}} = k \cdot P_{\text{gas}}$$
 
 **La concentración del gas disuelto es proporcional a la presión de ese gas encima del líquido.** El doble de presión, el doble de gas disuelto.
+
+**¿Por qué?** Lo que pasa en la superficie es un equilibrio: moléculas de gas que entran en el líquido y moléculas disueltas que salen. Si aprieto el gas (más presión), hay **más moléculas chocando** contra la superficie por segundo, entran más, y el líquido acaba con más gas disuelto. La k depende **del gas y de la temperatura** (por eso cada problema te la da). Y Henry solo vale si el gas **no reacciona** con el disolvente (pregunta T8-4.6).
+
+**El ejemplo de siempre:** una botella de refresco cerrada tiene CO₂ a varias atm encima del líquido, así que lleva mucho CO₂ disuelto. Al abrirla, la presión de CO₂ cae a casi cero, el líquido tiene «demasiado» gas para esa presión y lo suelta en forma de burbujas.
 
 [[IMG img/t8_T_henry.svg 100%]]
 
@@ -174,6 +201,8 @@ Cuando alguien se deja un vaso o una botella de agua fría a temperatura ambient
 
 Si pones un líquido en un recipiente cerrado, algunas moléculas se escapan al gas y otras vuelven al líquido. Llega un momento en que **se escapan tantas como vuelven**: es un **equilibrio dinámico**. La presión que hace ese vapor es la **presión de vapor (P⁰)**. Depende **solo del líquido y de la temperatura** (más caliente → más moléculas escapan → más P⁰). Un líquido con P⁰ alta es **volátil** (se evapora fácil, hierve a T baja).
 
+**Ojo, no depende de cuánto líquido haya:** un vaso o una piscina de agua a 25 °C tienen la misma P⁰. Más líquido tiene más superficie para escaparse, pero también más superficie para volver: se compensa. Lo que sí la cambia es **qué** líquido es (cuánto se atraen sus moléculas: las que se atraen poco escapan fácil, como la acetona) y **la temperatura**.
+
 ### Ley de Raoult y ley de Dalton (diap. 13)
 
 En una mezcla, cada componente solo «ocupa» una parte de la superficie del líquido, así que solo puede escaparse en esa proporción:
@@ -182,6 +211,12 @@ $$P_A = x_A \cdot P_A^0 \qquad P_B = x_B \cdot P_B^0 \qquad P_T = P_A + P_B \ (\
 
 - Si el soluto **no es volátil** (sal, azúcar), solo cuenta el disolvente: P = x_disolvente · P⁰. Como x_disolvente < 1, **la presión de vapor baja**. Ese descenso es el origen de todas las propiedades coligativas (apartado 6).
 - La composición del **vapor** no es la del líquido: y_A = P_A / P_T. **El vapor siempre es más rico en el componente más volátil.**
+
+**Un ejemplo con números.** Mezcla con la mitad de moléculas de cada uno (x_A = x_B = 0,5), P_A⁰ = 100 mmHg y P_B⁰ = 40 mmHg:
+
+$$P_A = 0{,}5\cdot 100 = 50 \qquad P_B = 0{,}5\cdot 40 = 20 \qquad P_T = 70\ \text{mmHg} \qquad y_A = \dfrac{50}{70} = 0{,}71$$
+
+En el líquido hay un 50 % de A, pero en el vapor hay un **71 %**: A, que es el más volátil, «se escapa mejor». Esta idea es la base de la destilación.
 
 [[IMG img/t8_T_raoult.svg 100%]]
 
@@ -194,9 +229,13 @@ Raoult se cumple en disoluciones **ideales** (ΔHsol ≈ 0) y en las **muy dilui
 | **P mayor** que Raoult (desviación **positiva**) | se escapan **más** de la mezcla: «están incómodas» | cohesión > adhesión | **> 0** |
 | **P menor** que Raoult (desviación **negativa**) | se escapan **menos**: «están a gusto» mezcladas | adhesión > cohesión | **< 0** |
 
+**Cómo pensarlo:** Raoult supone que una molécula de A está igual de cómoda rodeada de A que de B. Si en la mezcla **está más a gusto** (la atraen más), le cuesta más escapar: hay **menos vapor** del que dice Raoult y además, al mezclarlos, se ha soltado calor. Si **está peor**, escapa más: **más vapor**. Así se unen el apartado 3 (fuerzas y ΔHsol) con este (presión de vapor).
+
 ### Temperatura de ebullición de una mezcla (diap. 15)
 
 Un líquido **hierve cuando su presión de vapor llega a la presión de fuera** (1 atm para la temperatura de ebullición normal). Para una mezcla ideal de A y B: a cada temperatura calculo P = x_A·P_A⁰ + x_B·P_B⁰ con las P⁰ de esa temperatura, y busco **a qué temperatura esa suma vale 1 atm**. Siempre sale **entre las Teb de los dos puros**.
+
+**¿Por qué hierve cuando P vapor = P de fuera?** Hervir es que se formen **burbujas de vapor dentro del líquido**. Una burbuja solo puede existir si el vapor de dentro empuja tanto como la atmósfera que aprieta desde fuera; si empuja menos, la burbuja se aplasta. Por eso en la montaña (menos presión fuera) el agua hierve a menos de 100 °C, y en la olla a presión, a más.
 
 [[IMG img/t8_T_teb.svg 100%]]
 
@@ -312,6 +351,8 @@ Si una disolución presenta una desviación positiva respecto a una disolución 
 
 **Coligativas = dependen solo del número de partículas de soluto, no de qué soluto sea.** Un mol de glucosa y un mol de urea hacen exactamente lo mismo. Todas salen de lo mismo: **el soluto (no volátil) baja la presión de vapor del disolvente** (Raoult, P = x_disolvente·P⁰). Se estudian en disoluciones **diluidas** (< 0,2 M).
 
+**La idea de fondo:** las moléculas de soluto «ocupan sitio» entre las del disolvente y lo distraen. Hay menos moléculas de disolvente en la superficie para escaparse (baja la P de vapor), y por eso cambian a la vez la temperatura a la que hierve, a la que congela y la tendencia del agua a entrar desde fuera (ósmosis). Las cuatro propiedades son **cuatro caras de la misma cosa**, y por eso todas dependen solo de **cuántas partículas** hay.
+
 ### Aumento ebulloscópico y descenso crioscópico (diap. 18-19)
 
 - Con la presión de vapor más baja, hay que **calentar más** para que llegue a 1 atm: **hierve a T más alta**.
@@ -323,6 +364,8 @@ $$\Delta T_e = T_e(\text{disolución}) - T_e(\text{puro}) = K_e \cdot m$$
 $$\Delta T_f = T_f(\text{puro}) - T_f(\text{disolución}) = K_f \cdot m$$
 
 Ke y Kf son **del disolvente** (agua: Ke = 0,512, Kf = 1,86 °C·kg/mol). **m es la molalidad.** Aplicaciones (diap. 20): anticongelantes (propilenglicol–agua), sal en las carreteras para que no se forme hielo, seres vivos con anticongelantes naturales.
+
+**Cómo leer el diagrama de fases de abajo:** la curva de la disolución (presión de vapor) queda **por debajo** de la del agua pura. Si sigues la línea de 1 atm, la disolución corta su curva **más a la derecha** (hierve más tarde, ΔTe) y la línea sólido–líquido se desplaza **a la izquierda** (congela antes, ΔTf). ⚠️ Una forma intuitiva de verlo (no viene en las diapositivas): el hielo que se forma es **agua pura**; las partículas de soluto estorban a las moléculas de agua que intentan colocarse en el cristal, y hay que enfriar más para conseguirlo. Fíjate también en que **Kf (1,86) es mayor que Ke (0,512)**: la misma sal baja la Tf más de lo que sube la Te.
 
 [[IMG img/t8_T_fases.svg 100%]]
 
@@ -339,6 +382,10 @@ Una **membrana semipermeable** deja pasar el disolvente pero no el soluto. Si se
 $$\Pi = M \cdot R \cdot T \qquad (\text{con electrolitos: } \Pi = i \cdot M \cdot R \cdot T)$$
 
 **M es la molaridad**, R = 0,08206 atm·L/(mol·K) y T en K. Es muy grande incluso con poca concentración: una disolución 0,1 M da unos 2,4 atm.
+
+**¿Por qué el agua va hacia lo concentrado?** Mira la membrana: por el lado del agua pura **todas** las moléculas que chocan contra los poros son de agua; por el lado de la disolución, parte de los choques son de soluto, que no pasa. Así que **pasa más agua de la pura a la disolución** que al revés. El nivel de la disolución sube hasta que el peso de esa columna de líquido empuja lo bastante para igualar el paso en los dos sentidos: esa presión es Π.
+
+**La cuenta de los 2,4 atm:** Π = 0,1 · 0,08206 · 298 = 2,45 atm, que es la presión de una columna de agua de unos 25 m. Por eso la ósmosis es tan útil para **medir masas molares** de moléculas grandes (proteínas): con muy poca concentración ya da una presión que se mide bien.
 
 **Glóbulos rojos (diap. 23):** en **agua pura** (hipotónica) les entra agua, se hinchan y revientan (**hemólisis**); en una disolución **muy salada** (hipertónica) pierden agua y se arrugan; en suero **isotónico** (NaCl 0,9 %) no les pasa nada.
 
@@ -433,6 +480,10 @@ y las fórmulas llevan i: ΔTe = i·Ke·m, ΔTf = i·Kf·m, Π = i·M·R·T. **i
 
 **Por qué:** cuando hay muchos iones, se atraen entre sí. Algunos forman **pares iónicos** (un catión y un anión que van juntos y cuentan como **una** partícula). Además, cada ion está rodeado de una **atmósfera iónica** de iones de carga contraria que lo frena. El resultado: **actúan menos partículas de las que hay en el papel**.
 
+**Analogía de la atmósfera iónica:** un famoso andando por la calle va rodeado de fans que no le dejan moverse con libertad; cuantos más fans (más concentración) y más famoso (más carga), más frenado va. Y los **pares iónicos** son como dos personas que van siempre cogidas de la mano: en la cuenta de «cuántas personas pasan por la puerta» cuentan como un grupo.
+
+**Un ejemplo con números:** NaCl 0,10 m en agua. Si se separara del todo (i = 2), ΔTf = 2 · 1,86 · 0,10 = 0,372 °C. Con la i medida de la tabla (1,87), ΔTf = 1,87 · 1,86 · 0,10 = 0,348 °C. La diferencia es pequeña con NaCl; con MgSO₄ 0,10 m (i = 1,21) sale 0,225 °C en lugar de 0,372 °C: **casi la mitad**.
+
 ### Actividad (diap. 28)
 
 Por eso cada ion tiene **dos concentraciones**: la **estequiométrica** c (la del papel, suponiendo disociación completa) y la **efectiva**, que es la **actividad**:
@@ -440,6 +491,8 @@ Por eso cada ion tiene **dos concentraciones**: la **estequiométrica** c (la de
 $$a_i = \gamma \cdot c_i$$
 
 γ es el **coeficiente de actividad**: en disoluciones muy diluidas γ ≈ 1 (a ≈ c) y al concentrar γ < 1 (a < c).
+
+**Para qué sirve:** la actividad es la concentración que «nota» la disolución. Cuando en los Temas 9 a 11 escribamos las K, lo riguroso es ponerlas con actividades; en la práctica usamos concentraciones porque trabajamos con disoluciones diluidas, donde γ ≈ 1. Por eso los resultados con sales concentradas se alejan de lo calculado.
 
 [[IMG img/t8_T_electrolito.svg 100%]]
 
