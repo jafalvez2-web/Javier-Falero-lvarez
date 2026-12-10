@@ -6,6 +6,45 @@
 - **Sal concentrada:** i medido **menor** que el número de iones → **pares iónicos** (Na⁺ y Cl⁻ que van juntos y cuentan como una partícula).
 - **Ácido débil HA:** solo se disocia una parte x → partículas = (c − x) + x + x = **c + x**.
 
+### Antes de los problemas: lo que necesitas saber
+
+En la teoría no sale como pregunta, pero sin esto no se pueden hacer los problemas de este tipo.
+
+**1. Esperado frente a medido:** la i «de libro» es el número de iones (i ideal). La i **medida** sale de la coligativa: i = ΔT/(K·m) o i = Π/(M·R·T). Si sale **menor**, hay pares iónicos (diap. 26).
+
+**2. Ácido débil y su disociación** (adelanto del Tema 10 ⚠️): un ácido débil HA solo se rompe **en parte**:
+
+**Reacción** HA → H⁺ + A⁻ (en equilibrio, ⇌)
+
+| | HA | H⁺ | A⁻ | Partículas |
+|---|---|---|---|---|
+| Inicio | c | 0 | 0 | c |
+| Equilibrio | c − x | x | x | **c + x** |
+
+- **Grado de disociación:** α = x/c. Y **i = 1 + α** (para HA → 2 partículas).
+- **Ka** = x·x/(c − x) (es la K del Tema 9 para un ácido).
+- **pKa** = −log Ka → **Ka = 10 elevado a (−pKa)**.
+
+**3. La ecuación de segundo grado** (si te dan la Ka y buscas x): x² + Ka·x − Ka·c = 0 →
+
+$$x = \dfrac{-K_a + \sqrt{K_a^2 + 4K_a c}}{2}$$
+
+**4. Usar la i de una propiedad en otra:** la i es la **misma** para todas las coligativas de **la misma disolución** (mismas partículas). Pero la Π va con **M** y la Tf con **m**: si son distintas, hay que pasar de una a otra (con la densidad).
+
+### La historia, momento a momento
+
+1. **Echo el electrolito:** una sal (o un ácido débil).
+2. **Se rompe… pero no del todo.** La sal concentrada: algunos iones van **en parejas** (un Na⁺ pegado a un Cl⁻) y cuentan como uno. El ácido débil: solo una parte x de las moléculas suelta su H⁺.
+3. **Mido** la coligativa: me dice **cuántas partículas hay de verdad**.
+4. **Comparo** con las que habría si todo se rompiera: de ahí saco i real, α o Ka.
+
+**Qué pienso en cada momento:**
+- En **2**: ¿cuántas partículas saldrían si se rompiera todo? ¿Y si no se rompe nada? La verdad está entre las dos.
+- En **3**: despejo **partículas totales** (o i) de la medida.
+- En **4**: partículas = c + x (ácido) → x → α, Ka.
+
+**El plan de siempre:**
+
 [[PLAN
 dato medido (ΔTf  ó  Π) --[① ÷ (K·m)  ó  ÷ (M·R·T)]--> i real  ó  partículas totales --[② comparo con lo esperado]--> !i, α, Ka…
 ]]
@@ -232,6 +271,35 @@ $$P_A = x_A\,P_A^0 \qquad P = P_A + P_B \qquad y_A = \dfrac{P_A}{P}$$
 
 (x = fracción molar en el **líquido**; y = fracción molar en el **vapor**.) El vapor siempre es **más rico en el más volátil** (el de P⁰ mayor).
 
+### Antes de los problemas: lo que necesitas saber
+
+En la teoría no sale como pregunta, pero sin esto no se pueden hacer los problemas de este tipo.
+
+**1. Fracción molar** (diap. 5): mol de uno ÷ mol totales. Si te dan gramos, primero a moles con cada masa molar. x_A + x_B = 1.
+
+**2. Presiones parciales en el vapor** (Tema 5, gases; igual que en el Tema 9): en el vapor cada gas empuja según su fracción: P_A = y_A·P. Por eso y_A = P_A/P.
+
+**3. Dos sitios, dos fracciones:** **x** es en el **líquido** (de ahí sale Raoult); **y** es en el **vapor** (de ahí salen las presiones parciales). La misma P_A une los dos:
+
+$$x_A\,P_A^0 = P_A = y_A\,P$$
+
+**4. Dos medidas, dos incógnitas** (P8-17, P8-18): si me dan dos presiones totales con dos composiciones, escribo Raoult para las dos y tengo **un sistema de dos ecuaciones** con P_A⁰ y P_B⁰. Lo resuelvo restando o sustituyendo.
+
+**5. Condensar el vapor** (P8-19): si cojo el vapor y lo enfrío hasta que sea líquido, ese líquido nuevo tiene **x = y del vapor anterior**. Es un paso de destilación.
+
+### La historia, momento a momento
+
+1. **Mezclo** los dos líquidos (los dos se evaporan).
+2. **En el recipiente cerrado** se escapan moléculas de A y de B hasta el equilibrio. Cada uno escapa según **cuánto hay en la superficie** (x) y **lo volátil que es** (P⁰): P_A = x_A·P_A⁰.
+3. **El vapor** tiene las dos presiones sumadas (P total) y es **más rico en el más volátil** que el líquido.
+
+**Qué pienso en cada momento:**
+- En **1**: x de cada uno en el **líquido**.
+- En **2**: Raoult para cada uno.
+- En **3**: suma y y = P_A/P.
+
+**El plan de siempre:**
+
 [[PLAN
 g  ó  mol --[① fracciones molares x]--> x_A, x_B --[② Raoult × P⁰]--> P_A, P_B --[③ suma]--> P --[④ y = P_A / P]--> !composición del vapor
 ]]
@@ -445,6 +513,28 @@ RESULTADO: **67,1 % de tolueno en el líquido · P⁰_tolueno = 28,5 mmHg**
 | P real **=** P ideal | ideal | iguales: A y B parecidos | **≈ 0** |
 | P real **>** P ideal | **positiva** | adhesión **<** cohesión: se escapan más | **> 0** (endotérmica) |
 
+### Antes de los problemas: lo que necesitas saber
+
+En la teoría no sale como pregunta, pero sin esto no se pueden hacer los problemas de este tipo.
+
+**1. Lo mismo que el tipo E** para calcular la P ideal (fracciones molares y Raoult).
+
+**2. Cohesión y adhesión** (diap. 6-8 y apartado 3 de la teoría): **cohesión** = A con A o B con B; **adhesión** = A con B. Si al mezclarlos se atraen **más** que antes (adhesión fuerte), las moléculas se escapan **menos** y además se **desprende calor** (ΔHsol < 0).
+
+**3. Puentes de hidrógeno y polaridad** (Tema 6): para justificar **por qué** la adhesión es fuerte o débil, mira si se pueden formar puentes de hidrógeno **entre A y B** (acetona + cloroformo, sí: el H del CHCl₃ con el O de la acetona) o si uno es polar y el otro no (más débil).
+
+### La historia, momento a momento
+
+1. **Mezclo** A y B.
+2. **Las moléculas cambian de vecinas:** antes cada una estaba rodeada de las suyas; ahora, de las otras. Si se llevan **mejor** con las nuevas, se quedan más «agarradas».
+3. **Mido** la presión de vapor y la comparo con la de Raoult (la que daría si se llevaran igual).
+
+**Qué pienso en cada momento:**
+- En **2**: ¿pueden formar puentes de H o interacciones nuevas entre ellas?
+- En **3**: P medida menor → agarradas → adhesión > cohesión → ΔHsol < 0.
+
+**El plan de siempre:**
+
 [[PLAN
 composición --[① fracciones molares]--> x_A, x_B --[② Raoult: x_A·P_A⁰ + x_B·P_B⁰]--> P ideal --[③ comparo con P medida]--> !fuerzas y signo de ΔHsol
 ]]
@@ -638,6 +728,34 @@ RESULTADO: **adhesión > cohesión** (desviación negativa; ΔHsol < 0)
 
 **La idea** (diap. 17, y T8-6.x): el vaso **más diluido** tiene **más presión de vapor** → se evapora más agua de él → esa agua se **condensa en el más concentrado**. El agua pasa **del diluido al concentrado** hasta que las dos tengan **la misma presión de vapor**, es decir, **la misma fracción molar** (igual que la ósmosis, pero a través del aire).
 
+### Antes de los problemas: lo que necesitas saber
+
+En la teoría no sale como pregunta, pero sin esto no se pueden hacer los problemas de este tipo.
+
+**1. El agua es la única que se mueve:** los solutos (sacarosa, urea, sal) **no se evaporan**. Solo pasa agua de un vaso al otro, a través del aire.
+
+**2. Conservación:** si del vaso 1 salen w gramos de agua, al vaso 2 llegan **los mismos w**. Los moles de soluto de cada vaso **no cambian**.
+
+**3. Cuándo se para:** cuando los dos vasos tienen **la misma presión de vapor**, es decir, **la misma fracción molar de agua** (o, en diluido, la misma molalidad de partículas). Esa igualdad es la ecuación.
+
+$$\dfrac{n_1}{\text{kg agua}_1 - w} = \dfrac{n_2}{\text{kg agua}_2 + w}$$
+
+**4. Comparar concentraciones con molalidad:** para saber cuál es el más diluido, calcula la **molalidad de partículas** de cada vaso (con su i).
+
+### La historia, momento a momento
+
+1. **Pongo los dos vasos** en una campana cerrada, sin tocarse. El aire de dentro se llena de vapor de agua.
+2. **El más diluido evapora más** (tiene más agua en la superficie). Ese vapor sobra para el más concentrado y se **condensa** en él.
+3. **El agua viaja** por el aire: el diluido pierde agua (se concentra), el concentrado la gana (se diluye).
+4. **Se para** cuando los dos tienen la misma concentración.
+
+**Qué pienso en cada momento:**
+- En **1**: moles de soluto y kg de agua de cada vaso.
+- En **2**: ¿cuál tiene menos molalidad? De ese sale el agua.
+- En **4**: igualo molalidades con w y despejo.
+
+**El plan de siempre:**
+
 [[PLAN
 cada vaso --[① mol de soluto y molalidad]--> ¿cuál está más diluido? --[② w = g de agua que pasan]--> igualo concentraciones --[③ despejo w]--> !concentraciones finales
 ]]
@@ -663,7 +781,7 @@ cada vaso --[① mol de soluto y molalidad]--> ¿cuál está más diluido? --[�
 
 [[PLAN
 2,50 ÷ 342,30  ·  0,515 ÷ 60,055 --[① moles y molalidad]--> 0,0859 m  ·  0,0927 m --[② el diluido cede agua]--> sacarosa → urea
-w = g de agua que pasan --[③ agua final]--> 85,0 − w  ·  92,5 + w --[④ mol sac/(85,0 − w) = mol urea/(92,5 + w)]--> --[⑤ despejo]--> w = 3,36 g --[⑥ m y x finales]--> !0,0895 m
+w = g de agua que pasan --[③ agua final]--> 85,0 − w  ·  92,5 + w --[④ mol sac/(85,0 − w) = mol urea/(92,5 + w)]--> ecuación --[⑤ despejo]--> w = 3,36 g --[⑥ m y x finales]--> !0,0895 m
 ]]
 
 **① Moles y molalidad de cada vaso**

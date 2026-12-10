@@ -11,6 +11,38 @@
 
 Y siempre: **¿es electrolito?** Sal → i = número de iones. Azúcar, urea, glicerol… → i = 1.
 
+### Antes de los problemas: lo que necesitas saber
+
+En la teoría no sale como pregunta, pero sin esto no se pueden hacer los problemas de este tipo.
+
+**1. Traducir la concentración** (Tema 4 y diap. 4-5). Casi nunca te la dan en la unidad que pide la fórmula:
+- **% en masa** → me invento **100 g de disolución**: los g de soluto son el %, y el resto es disolvente.
+- **Densidad** (g/mL) → pasa de **gramos de disolución a mililitros** (o al revés). La necesito para ir de % o m a **M**.
+- **Masa de disolución = masa de soluto + masa de disolvente.** Los kg de la molalidad son solo del **disolvente**.
+
+$$m = \dfrac{\text{mol soluto}}{\text{kg disolvente}} \qquad M = \dfrac{\text{mol soluto}}{\text{L disolución}} \qquad x_{soluto} = \dfrac{\text{mol soluto}}{\text{mol totales}}$$
+
+**2. Masas molares:** muchas veces no te las dan (NaCl 58,44; sacarosa C₁₂H₂₂O₁₁ 342,30; urea 60,06; glucosa 180,16; agua 18,02). Súmalas tú con la tabla.
+
+**3. ¿Cuántos iones da cada sal?** (Tema 3, formulación): cuenta los iones que salen al disolverla. NaCl → 2; CaCl₂ → 3 (Ca²⁺ + 2 Cl⁻); Na₂SO₄ → 3; MgSO₄ → 2; Pb(NO₃)₂ → 3; Al₂(SO₄)₃ → 5. Ese número es la **i ideal**.
+
+**4. Constantes del agua** (vienen en el enunciado, pero conviene reconocerlas): Kf = 1,86 °C·kg/mol; Ke = 0,512 °C·kg/mol; R = 0,08206 atm·L/(mol·K) para Π.
+
+**5. ΔT es una diferencia:** Tf de la disolución = Tf del puro − ΔTf; Te de la disolución = Te del puro + ΔTe. En °C o K da lo mismo (una diferencia de 1 °C es 1 K). Para **Π**, la T sí va en **kelvin**.
+
+### La historia, momento a momento
+
+1. **Agua pura** (o el disolvente puro): congela a su Tf, hierve a su Te, tiene su presión de vapor P⁰.
+2. **Echo el soluto** y se disuelve: si es sal, **se rompe en iones** (cada trocito cuenta). Ahora en la superficie hay **menos moléculas de agua** que pueden escaparse, y las de agua están «distraídas» con el soluto.
+3. **Lo que mido:** la presión de vapor **baja**, hay que calentar **más** para que hierva, enfriar **más** para que congele, y si pongo una membrana con agua pura al lado, el agua **entra** (Π).
+
+**Qué pienso en cada momento:**
+- En **1**: ¿qué disolvente? (sus constantes).
+- En **2**: ¿cuántas **partículas** pone cada unidad de soluto? (i). ¿Cuántos moles? ¿En cuánto disolvente o disolución?
+- En **3**: ¿qué propiedad me piden? Elige la concentración que va con ella.
+
+**El plan de siempre:**
+
 [[PLAN
 lo que me dan (g, %) --[① ÷ masa molar]--> mol de soluto --[② ÷ kg de disolvente  ó  ÷ L de disolución]--> m  ó  M --[③ × i × K  ó  × i·R·T]--> !ΔT  ó  Π
 ]]
@@ -232,6 +264,33 @@ RESULTADO: **la Te sube solo ≈ 0,35 °C** (de 100 a 100,35 °C): el mito es fa
 **Cómo reconocerlo:** te dan **los gramos** de una sustancia desconocida, **cuánto disolvente** y **un dato coligativo** (ΔT o Π), y te piden **la masa molar**, o cuántos átomos tiene la molécula, o la fórmula molecular, o si «puede ser» un compuesto.
 
 **La idea:** la coligativa cuenta **partículas** → me da los **moles**. La balanza me da los **gramos**. Gramos ÷ moles = **masa molar**.
+
+### Antes de los problemas: lo que necesitas saber
+
+En la teoría no sale como pregunta, pero sin esto no se pueden hacer los problemas de este tipo.
+
+**1. Masa molar = gramos ÷ moles.** Si sé cuántos gramos he pesado y cuántos moles son, la masa molar sale sola. La coligativa me da los moles.
+
+**2. Calibrar el disolvente** (P8-5): si no te dan la K del disolvente, te dan **un experimento con un soluto conocido**. Con él sacas la K, y con esa K haces el desconocido. Es como pesar primero algo conocido para comprobar la balanza.
+
+**3. «¿Cuántos átomos tiene la molécula?»** (azufre S_n, fósforo P_n): masa molar de la molécula ÷ masa molar de un átomo = n.
+
+**4. Fórmula empírica y molecular** (Tema 2, combustión): la combustión da la **fórmula empírica** (la proporción, CH₂O…). La coligativa da la **masa molar**. Masa molar ÷ masa de la fórmula empírica = cuántas veces se repite.
+
+**5. «¿Puede ser el compuesto X?»:** calcula la masa molar con los datos, súmala para X **y piensa en su i**: si X es una sal, la masa molar «aparente» sale **dividida** entre i. Compara las dos.
+
+### La historia, momento a momento
+
+1. **Peso** una sustancia que no sé qué es (gramos).
+2. **La disuelvo** en una cantidad conocida de disolvente.
+3. **Mido** cuánto baja la Tf (o sube la Te, o la Π).
+4. **Pienso hacia atrás:** ese ΔT lo ha hecho un número de partículas. Partículas = moles. Gramos ÷ moles = masa molar: ya sé **cuánto pesa cada molécula** sin haberla visto.
+
+**Qué pienso en cada momento:**
+- En **3**: ¿qué fórmula? Despejo **la concentración** (m o M), no la masa molar directamente.
+- En **4**: concentración × kg (o × L) = moles. Y ¿es electrolito? Si lo es, esos moles son de **partículas**, no de compuesto.
+
+**El plan de siempre:**
 
 [[PLAN
 ΔT  ó  Π --[① ÷ (i·K)  ó  ÷ (i·R·T)]--> m  ó  M --[② × kg de disolvente  ó  × L]--> mol --[③ g ÷ mol]--> !masa molar
@@ -525,6 +584,32 @@ RESULTADO: **C₆H₁₄N₂O₂** (M = 146,2 g/mol)
 - **Pista 1 (la balanza):** g del primero + g del segundo = masa total → si el primero es x, el segundo es total − x.
 - **Pista 2 (la coligativa):** cuenta las partículas **de los dos juntos** → partículas del 1.º + partículas del 2.º = total. **Ojo con la i de cada uno** (la sal cuenta doble).
 
+### Antes de los problemas: lo que necesitas saber
+
+En la teoría no sale como pregunta, pero sin esto no se pueden hacer los problemas de este tipo.
+
+**1. Las partículas se suman:** la coligativa no distingue qué es cada partícula. Si hay dos solutos, el ΔT o la Π lo hacen **todas juntas**:
+
+$$\text{partículas totales} = i_1\,n_1 + i_2\,n_2$$
+
+**2. Dos incógnitas, dos ecuaciones** (matemáticas, como las mezclas del Tema 7): llamo **x** a los gramos del primero; el segundo es **(total − x)**. Paso cada uno a moles (÷ su masa molar) y los meto en la suma de partículas.
+
+**3. Despejar una x en una ecuación lineal:** quita los denominadores, junta las x a un lado, despeja. Comprueba que sale **entre 0 y la masa total**.
+
+### La historia, momento a momento
+
+1. **Echo los dos solutos** (masa total conocida, pero no sé cuánto hay de cada uno).
+2. **Se disuelven:** la sal se rompe en iones; el azúcar o el alcohol, no. Todas las partículas del agua están ahora «distraídas» por los dos.
+3. **Mido** la coligativa: me dice **cuántas partículas hay en total**.
+4. **Reparto:** busco cuántos gramos de cada uno dan **justo** ese número de partículas y suman la masa total.
+
+**Qué pienso en cada momento:**
+- En **2**: la i de **cada** soluto.
+- En **3**: de la coligativa saco **mol de partículas totales**.
+- En **4**: x y total − x → partículas de cada → suma = total.
+
+**El plan de siempre:**
+
 [[PLAN
 dato coligativo --[① ÷ (R·T)  ó  ÷ K · × kg]--> mol de partículas totales
 x = g del 1.º --[② partículas del 1.º + partículas del 2.º = total]--> !g de cada uno
@@ -555,7 +640,7 @@ x = g del 1.º --[② partículas del 1.º + partículas del 2.º = total]--> !g
 
 [[PLAN
 Π = 7,32 atm --[① n = Π·V/(R·T)]--> 0,07530 mol de partículas
-x = g de NaCl --[② balanza]--> sacarosa = 10,2 − x --[③ 2·x/58,44 + (10,2 − x)/343,30 = 0,07530]--> --[④ despejo]--> x = 1,46 g --[⑤ ÷ 10,2 · 100]--> !% NaCl
+x = g de NaCl --[② balanza]--> sacarosa = 10,2 − x --[③ 2·x/58,44 + (10,2 − x)/343,30 = 0,07530]--> ecuación --[④ despejo]--> x = 1,46 g --[⑤ ÷ 10,2 · 100]--> !% NaCl
 ]]
 
 **① Moles de partículas totales**

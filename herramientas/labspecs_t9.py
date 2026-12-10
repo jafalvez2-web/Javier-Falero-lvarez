@@ -1,0 +1,620 @@
+"""Dibujos del Tema 9 (Equilibrio químico), momento a momento.
+
+Teoría (T_*) y una «película» por problema (P9-*): qué hay en el recipiente en cada momento
+(inicio → reacciona → equilibrio), con las moléculas contadas en proporción a los moles.
+Uso: build_t9_planteamientos.py los escribe en img/t9_*.svg
+"""
+import math, random
+from lab2 import *
+from labspecs_sem4 import termometro
+
+D = {}
+FW = 720
+AZ, RO, VE, MO, NA, GR, AM = '#2f6fb3', '#c0392b', '#0a7a3a', '#7209b9', '#e67e22', '#8a8f94', '#d4a400'
+
+
+def fig(h, c):
+    return svg(FW, h, c)
+
+
+def t(x, y, s, size=11.5, w='normal', c='#222', a='middle'):
+    return texto(x, y, s, size, w, c, a)
+
+
+def lineas(x, y, ls, size=11.5, a='start', c='#222', first=MO):
+    return ''.join(texto(x, y + i * (size + 4), l, size, 'bold' if i == 0 else 'normal', first if i == 0 else c, a) for i, l in enumerate(ls))
+
+
+def bola(x, y, c, r=6):
+    return f"<circle cx='{x:.1f}' cy='{y:.1f}' r='{r}' fill='{c}' stroke='#333' stroke-width='.6'/>"
+
+
+def glifo(x, y, cols, r=4.6):
+    """molécula: bolitas pegadas en fila (una por átomo/grupo)"""
+    n = len(cols)
+    x0 = x - (n - 1) * r * .85
+    return ''.join(bola(x0 + i * r * 1.7, y, c, r) for i, c in enumerate(cols))
+
+
+def flechita(x1, y1, x2, y2, c=MO, w=2.2):
+    return f"<line x1='{x1}' y1='{y1}' x2='{x2}' y2='{y2}' stroke='{c}' stroke-width='{w}' marker-end='url(#pta)'/>"
+
+
+def recipiente(x, y, w, h, mols, seed=1, tapa=True, fondo='#fbfdff', solido=None, celda=21):
+    """Recipiente cerrado (x, y = esquina sup. izq.). mols = [(glifo, n), ...] colocadas sin solaparse."""
+    o = [f"<rect x='{x}' y='{y}' width='{w}' height='{h}' rx='12' fill='{fondo}' stroke='{GLASS}' stroke-width='2.2'/>"]
+    if tapa:
+        o.append(f"<rect x='{x+w/2-18}' y='{y-12}' width='36' height='13' rx='3' fill='#8d6e63'/>")
+    hs = 0
+    if solido:
+        hs = 26
+        o.append(f"<rect x='{x+6}' y='{y+h-hs-4}' width='{w-12}' height='{hs}' rx='5' fill='{solido[1]}' stroke='#777'/>")
+        o.append(t(x + w / 2, y + h - 12, solido[0], 10.5, 'bold', '#333'))
+    lmax = max([len(g) for g, n in mols if n] or [1])
+    cx_ = max(celda, lmax * 8.2 + 7)
+    cols, rows = int((w - 14) // cx_), int((h - 14 - hs) // celda)
+    cells = [(i, j) for j in range(rows) for i in range(cols)]
+    rnd = random.Random(seed)
+    rnd.shuffle(cells)
+    k = 0
+    for g, n in mols:
+        for _ in range(n):
+            if k >= len(cells):
+                break
+            i, j = cells[k]
+            k += 1
+            cx = x + 7 + cx_ / 2 + i * cx_ + rnd.uniform(-2, 2)
+            cy = y + 7 + celda / 2 + j * celda + rnd.uniform(-2.5, 2.5)
+            o.append(glifo(cx, cy, g))
+    return ''.join(o)
+
+
+def leyenda_mol(x, y, items, dx=None, size=11):
+    """items = [(glifo, nombre)] en fila"""
+    o, cx = [], x
+    for g, nom in items:
+        o.append(glifo(cx + 10, y - 4, g))
+        o.append(t(cx + 22 + len(g) * 4, y, nom, size, 'bold', '#222', 'start'))
+        cx += dx or (40 + len(g) * 8 + 7.2 * len(nom))
+    return ''.join(o)
+
+
+def momento_t(x, y, n, txt, size=12):
+    return (f"<circle cx='{x+11}' cy='{y}' r='11' fill='{MO}'/>" + t(x + 11, y + 4.5, str(n), 12, 'bold', 'white')
+            + t(x + 28, y + 4.5, txt, size, 'bold', MO, 'start'))
+
+
+def pelicula(frames, ley, h=150, w=150, top=58, seed=3, etiquetas=None, pie=None, caja_final=None):
+    """frames = [(titulo, mols, [líneas de pie]), ...]; flechas entre ellos con etiquetas opcionales"""
+    n = len(frames)
+    gap = (FW - 20 - n * w) / max(n - 1, 1)
+    o = []
+    for i, (tit, mols, pies) in enumerate(frames):
+        x = 10 + i * (w + gap)
+        o.append(momento_t(x, top - 30, i + 1, tit, 11.5))
+        o.append(recipiente(x, top, w, h, mols, seed + i))
+        for q, l in enumerate(pies):
+            o.append(t(x + w / 2, top + h + 18 + q * 15, l, 10.5, 'bold' if q == 0 else 'normal', MO if q == 0 else '#222'))
+        if i < n - 1:
+            ax = x + w + 6
+            o.append(flechita(ax, top + h / 2, ax + gap - 12, top + h / 2))
+            if etiquetas and etiquetas[i]:
+                for q, l in enumerate(etiquetas[i].split('|')):
+                    o.append(t(ax + (gap - 6) / 2, top + h / 2 - 10 - 13 * (len(etiquetas[i].split('|')) - 1 - q), l, 10, 'bold', MO))
+    yb = top + h + 18 + 15 * max(len(f[2]) for f in frames) + 6
+    o.append(leyenda_mol(20, yb + 8, ley))
+    yb += 22
+    if pie:
+        o.append(t(FW / 2, yb + 6, pie, 10.5, 'normal', '#444'))
+        yb += 18
+    if caja_final:
+        hh = 20 + 17 * len(caja_final)
+        o.append(caja(40, yb, FW - 80, hh, caja_final, VE, '#f2fbf2'))
+        yb += hh + 6
+    return o, yb + 8
+
+
+def manometro(x, y, lect, ang=-40, r=22):
+    a = math.radians(ang - 90)
+    return (f"<circle cx='{x}' cy='{y}' r='{r}' fill='white' stroke='{GLASS}' stroke-width='2'/>"
+            f"<line x1='{x}' y1='{y}' x2='{x + (r-5)*math.cos(a):.1f}' y2='{y + (r-5)*math.sin(a):.1f}' stroke='{RO}' stroke-width='2.2'/>"
+            + ''.join(t(x, y + r + 15 + 14 * q, l, 11, 'bold', '#222') for q, l in enumerate(lect.split('|'))))
+
+
+def ejes(x0, y0, w, h, xl, yl):
+    return (f"<line x1='{x0}' y1='{y0}' x2='{x0+w}' y2='{y0}' stroke='#444' stroke-width='1.5' marker-end='url(#pta)'/>"
+            f"<line x1='{x0}' y1='{y0}' x2='{x0}' y2='{y0-h}' stroke='#444' stroke-width='1.5' marker-end='url(#pta)'/>"
+            + t(x0 + w, y0 + 18, xl, 10.5, 'bold', '#444', 'end') + t(x0 + 6, y0 - h - 6, yl, 10.5, 'bold', '#444', 'start'))
+
+
+def embudo(x, y, n_aq, n_org, etq_aq='agua', etq_org='disolvente orgánico', org_abajo=True, seed=5, h_aq=70, h_org=40, soluto=AM):
+    """Embudo de decantación: dos capas con bolitas de soluto (x = centro, y = parte de arriba del cuerpo)"""
+    hb = h_aq + h_org
+    o = [f"<path d='M{x-60} {y} Q{x-64} {y+hb+30} {x-8} {y+hb+58} L{x-5} {y+hb+80} H{x+5} L{x+8} {y+hb+58} Q{x+64} {y+hb+30} {x+60} {y} Z' fill='#fbfdff' stroke='{GLASS}' stroke-width='2.2'/>",
+         f"<rect x='{x-8}' y='{y-16}' width='16' height='16' fill='#8d6e63'/>",
+         f"<rect x='{x-12}' y='{y+hb+64}' width='24' height='7' rx='2' fill='#555'/>"]
+    capa = [(etq_org, '#fbe5c8', n_org, h_org), (etq_aq, '#dbeefa', n_aq, h_aq)] if org_abajo else [(etq_aq, '#dbeefa', n_aq, h_aq), (etq_org, '#fbe5c8', n_org, h_org)]
+    capa = capa[::-1]   # de arriba abajo
+    yy = y + 6
+    rnd = random.Random(seed)
+    for nom, col, n, hh in capa:
+        o.append(f"<rect x='{x-56}' y='{yy}' width='112' height='{hh}' fill='{col}' opacity='.95'/>")
+        for k in range(n):
+            o.append(bola(x - 46 + rnd.random() * 92, yy + 7 + rnd.random() * (hh - 14), soluto, 4.2))
+        o.append(t(x + 66, yy + hh / 2 + 4, nom, 10.5, 'bold', '#333', 'start'))
+        yy += hh
+    return ''.join(o)
+
+
+# ======================================================================== TEORÍA
+def T_dinamico():
+    o = [numero(16, 24, 1, 'Equilibrio dinámico: dos procesos contrarios a la MISMA velocidad (diap. 3)')]
+    x, y = 40, 70
+    o.append(f"<rect x='{x}' y='{y}' width='170' height='170' rx='14' fill='#fbfdff' stroke='{GLASS}' stroke-width='2.2'/>")
+    o.append(f"<rect x='{x+2}' y='{y+105}' width='166' height='63' rx='12' fill='#dbeefa'/>")
+    o.append(f"<rect x='{x+67}' y='{y-12}' width='36' height='13' rx='3' fill='#8d6e63'/>")
+    rnd = random.Random(2)
+    for k in range(20):
+        o.append(bola(x + 14 + (k % 10) * 15.5, y + 120 + (k // 10) * 22, AZ, 5.5))
+    for k in range(9):
+        o.append(bola(x + 15 + rnd.random() * 140, y + 15 + rnd.random() * 75, AZ, 5))
+    o.append(flechita(x + 30, y + 108, x + 30, y + 70, RO))
+    o.append(flechita(x + 105, y + 70, x + 105, y + 108, VE))
+    o.append(t(x + 36, y + 92, 'se van', 10.5, 'bold', RO, 'start'))
+    o.append(t(x + 111, y + 92, 'vuelven', 10.5, 'bold', VE, 'start'))
+    o.append(rotulo(x + 85, y + 192, ['recipiente cerrado', 'tantas se van como vuelven', '→ el nivel y la presión ya no cambian'], 10.5))
+    # gráfica moles-tiempo diap. 4
+    x0, y0 = 330, 230
+    o.append(ejes(x0, y0, 340, 160, 'tiempo', 'moles'))
+    o.append(f"<path d='M{x0} {y0-150} C{x0+60} {y0-70} {x0+120} {y0-60} {x0+330} {y0-58}' fill='none' stroke='{RO}' stroke-width='2.4'/>")
+    o.append(f"<path d='M{x0} {y0-75} C{x0+60} {y0-40} {x0+120} {y0-32} {x0+330} {y0-30}' fill='none' stroke='{AZ}' stroke-width='2.4'/>")
+    o.append(f"<path d='M{x0} {y0} C{x0+60} {y0-40} {x0+120} {y0-48} {x0+330} {y0-50}' fill='none' stroke='{VE}' stroke-width='2.4'/>")
+    o.append(f"<line x1='{x0+170}' y1='{y0}' x2='{x0+170}' y2='{y0-160}' stroke='#999' stroke-dasharray='4 3'/>")
+    o.append(t(x0 + 175, y0 - 140, 'a partir de aquí: EQUILIBRIO', 10.5, 'bold', MO, 'start'))
+    o.append(t(x0 + 175, y0 - 125, 'las cantidades ya no cambian', 10.5, 'normal', '#333', 'start'))
+    o.append(t(x0 + 334, y0 - 62, 'H₂', 11, 'bold', RO, 'start'))
+    o.append(t(x0 + 334, y0 - 46, 'CH₃OH', 11, 'bold', VE, 'start'))
+    o.append(t(x0 + 334, y0 - 26, 'CO', 11, 'bold', AZ, 'start'))
+    o.append(t(x0 + 170, y0 + 36, 'CO (g) + 2 H₂ (g) ⇌ CH₃OH (g)   (diap. 4)', 11.5, 'bold', '#222'))
+    o.append(caja(40, 300, 640, 50, ['No se para: la reacción sigue en los dos sentidos, pero a la misma velocidad.',
+                                     'Por eso las concentraciones quedan constantes (no iguales: constantes).'], VE, '#f2fbf2'))
+    return fig(362, ''.join(o))
+
+
+D['T_dinamico'] = T_dinamico
+
+
+def T_K():
+    o = [numero(16, 24, 1, 'Cómo se escribe la K: productos arriba, reactivos abajo, coeficientes de exponente')]
+    o.append(t(FW / 2, 70, 'a A + b B  ⇌  g G + h H', 20, 'bold', '#222'))
+    o.append(f"<rect x='170' y='92' width='380' height='92' rx='12' fill='#f6effb' stroke='{MO}' stroke-width='2'/>")
+    o.append(t(250, 146, 'Kc  =', 22, 'bold', MO))
+    o.append(t(420, 128, '[G]ᵍ · [H]ʰ', 21, 'bold', VE))
+    o.append(f"<line x1='320' y1='138' x2='520' y2='138' stroke='#222' stroke-width='2'/>")
+    o.append(t(420, 168, '[A]ᵃ · [B]ᵇ', 21, 'bold', AZ))
+    o.append(t(600, 128, '← productos', 11.5, 'bold', VE, 'start'))
+    o.append(t(600, 168, '← reactivos', 11.5, 'bold', AZ, 'start'))
+    o.append(t(FW / 2, 210, '[ ] = concentración EN EL EQUILIBRIO (mol/L) · sin unidades (diap. 5)', 11.5, 'bold', '#333'))
+    o.append(caja(30, 230, 310, 84, ['NO entran (diap. 9):', 'sólidos (s) y líquidos puros (l):', 'su «concentración» no puede cambiar.', 'Ej.: C (s) + O₂ ⇌ CO₂ → Kp = P(CO₂)/P(O₂)'], RO, '#fdf2f2'))
+    o.append(caja(380, 230, 310, 84, ['Si cambio la ecuación (diap. 6):', 'doblo coeficientes → K²', 'le doy la vuelta → 1/K', 'sumo ecuaciones → multiplico las K'], AZ, '#eef3fb'))
+    return fig(326, ''.join(o))
+
+
+D['T_K'] = T_K
+
+
+def T_Kp():
+    o = [numero(16, 24, 1, 'Kp (con presiones) y Kc (con concentraciones) se pasan una a la otra (diap. 7)')]
+    o.append(t(FW / 2, 72, '2 SO₂ (g) + O₂ (g) ⇌ 2 SO₃ (g)', 18, 'bold', '#222'))
+    o.append(t(FW / 2 - 140, 112, 'Kp = P(SO₃)² / (P(SO₂)² · P(O₂))', 13.5, 'bold', MO))
+    o.append(t(FW / 2 + 160, 112, 'P = (n/V)·R·T = [ ]·R·T', 13.5, 'bold', VE))
+    o.append(f"<rect x='200' y='132' width='320' height='46' rx='10' fill='#f6effb' stroke='{MO}' stroke-width='2'/>")
+    o.append(t(FW / 2 - 10, 164, 'Kp = Kc · (R·T)', 20, 'bold', MO))
+    o.append(t(FW / 2 + 80, 152, 'Δn', 14, 'bold', MO, 'start'))
+    o.append(t(FW / 2, 204, 'Δn = moles de GAS de productos − moles de GAS de reactivos', 12.5, 'bold', '#222'))
+    for i, (a, b, c) in enumerate((('reactivos (gas)', '2 + 1 = 3', AZ), ('productos (gas)', '2', VE), ('Δn', '2 − 3 = −1', MO))):
+        x = 140 + i * 220
+        o.append(f"<rect x='{x-90}' y='220' width='180' height='50' rx='9' fill='white' stroke='{c}' stroke-width='1.8'/>")
+        o.append(t(x, 240, a, 11, 'bold', c))
+        o.append(t(x, 260, b, 14, 'bold', '#222'))
+    o.append(t(FW / 2, 296, 'Aquí Kp = Kc · (RT)⁻¹ · R = 0,08206 atm·L/(mol·K) · T en kelvin · si Δn = 0, Kp = Kc', 11.5, 'normal', '#333'))
+    return fig(310, ''.join(o))
+
+
+D['T_Kp'] = T_Kp
+
+
+def T_alfa():
+    o = [numero(16, 24, 1, 'Grado de disociación α: qué fracción de lo que puse se ha roto (diap. 8)')]
+    G = [AZ, AZ]
+    o.append(momento_t(20, 62, 1, 'Pongo 10 moléculas'))
+    o.append(recipiente(20, 80, 190, 150, [(G, 10)], 4))
+    o.append(flechita(222, 155, 290, 155))
+    o.append(t(256, 145, 'se rompen 3', 10.5, 'bold', MO))
+    o.append(momento_t(300, 62, 2, 'Equilibrio'))
+    o.append(recipiente(300, 80, 190, 150, [(G, 7), ([AZ], 6)], 6))
+    o.append(rotulo(395, 252, ['quedan 7 sin romper', 'y han salido 6 átomos sueltos'], 10.5))
+    o.append(f"<rect x='510' y='90' width='190' height='130' rx='10' fill='#f6effb' stroke='{MO}' stroke-width='2'/>")
+    o.append(lineas(522, 116, ['α = rotas / iniciales', 'α = 3/10 = 0,30', '(30 %)', 'sin romper: 1 − α = 0,70'], 12.5))
+    o.append(caja(40, 280, 640, 46, ['Con α haces la tabla: se rompe c₀·α  ·  queda c₀·(1 − α)  ·  sale lo que diga la reacción'], VE, '#f2fbf2'))
+    return fig(338, ''.join(o))
+
+
+D['T_alfa'] = T_alfa
+
+
+def T_valorK():
+    o = [numero(16, 24, 1, 'Qué dice el valor de K (diap. 9)')]
+    x0, x1, y = 60, 660, 120
+    o.append(f"<defs><linearGradient id='gk' x1='0' x2='1'><stop offset='0' stop-color='{AZ}'/><stop offset='1' stop-color='{VE}'/></linearGradient></defs>")
+    o.append(f"<rect x='{x0}' y='{y-8}' width='{x1-x0}' height='16' rx='8' fill='url(#gk)'/>")
+    for i, e in enumerate(range(-10, 11, 5)):
+        x = x0 + (x1 - x0) * i / 4
+        o.append(f"<line x1='{x}' y1='{y-14}' x2='{x}' y2='{y+14}' stroke='#333' stroke-width='1.5'/>")
+        o.append(t(x, y + 32, {-10: '10⁻¹⁰', -5: '10⁻⁵', 0: '1', 5: '10⁵', 10: '10¹⁰'}[e], 13, 'bold', '#222'))
+    o.append(lineas(x0, 196, ['K muy pequeña (≪ 1)', 'casi no se forman productos', 'en el equilibrio: casi todo reactivos'], 11.5, first=AZ))
+    o.append(lineas(x1, 196, ['K muy grande (≫ 1)', 'la reacción va casi completa', 'en el equilibrio: casi todo productos'], 11.5, 'end', first=VE))
+    o.append(lineas(FW / 2, 196, ['K ≈ 1', 'hay de todo en cantidades', 'parecidas'], 11.5, 'middle', first=MO))
+    return fig(250, ''.join(o))
+
+
+D['T_valorK'] = T_valorK
+
+
+def T_QK():
+    o = [numero(16, 24, 1, 'Q frente a K: ¿hacia dónde va la reacción? (diap. 10)')]
+    o.append(t(FW / 2, 60, 'Q se calcula igual que K, pero con las concentraciones de AHORA (no las del equilibrio)', 11.5, 'bold', '#333'))
+    casos = [('Q < K', 'faltan productos', '→ va hacia la DERECHA', '(se forman productos)', VE),
+             ('Q = K', 'ya está en equilibrio', 'no cambia nada', '', MO),
+             ('Q > K', 'sobran productos', '← va hacia la IZQUIERDA', '(se forman reactivos)', AZ)]
+    for i, (a, b, c, d, col) in enumerate(casos):
+        x = 125 + i * 235
+        o.append(f"<rect x='{x-105}' y='80' width='210' height='170' rx='12' fill='white' stroke='{col}' stroke-width='2'/>")
+        o.append(t(x, 110, a, 20, 'bold', col))
+        # recta con Q y K
+        o.append(f"<line x1='{x-80}' y1='150' x2='{x+80}' y2='150' stroke='#444' stroke-width='2'/>")
+        kx = x + 20
+        qx = {0: x - 50, 1: kx, 2: x + 70}[i]
+        o.append(f"<line x1='{kx}' y1='140' x2='{kx}' y2='160' stroke='{MO}' stroke-width='3'/>")
+        o.append(t(kx, 178, 'K', 12, 'bold', MO))
+        o.append(f"<circle cx='{qx}' cy='150' r='7' fill='{col}'/>")
+        o.append(t(qx, 136, 'Q', 12, 'bold', col))
+        if i != 1:
+            o.append(flechita(qx + (12 if i == 0 else -12), 150, kx + (-6 if i == 0 else 6), 150, col, 2.6))
+        o.append(t(x, 204, b, 11.5, 'bold', '#222'))
+        o.append(t(x, 222, c, 11.5, 'bold', col))
+        o.append(t(x, 238, d, 10.5, 'normal', '#333'))
+    o.append(t(FW / 2, 276, 'Q va «andando» hasta K: si al principio no hay productos, Q = 0 y siempre va a la derecha.', 11.5, 'bold', MO))
+    return fig(292, ''.join(o))
+
+
+D['T_QK'] = T_QK
+
+
+def T_lech_cant():
+    o = [numero(16, 24, 1, 'Le Châtelier 1 · Añado una sustancia: el equilibrio se la «come» en parte (diap. 12)')]
+    S2, O2, S3 = [NA, RO, RO], [RO, RO], [NA, RO, RO, RO]
+    ley = [(S2, 'SO₂'), (O2, 'O₂'), (S3, 'SO₃')]
+    frames = [('Equilibrio (10 L)', [(S3, 7), (S2, 3), (O2, 2)], ['Q = K', '0,68 SO₃ · 0,32 SO₂ · 0,16 O₂']),
+              ('Añado 1,00 mol SO₃', [(S3, 17), (S2, 3), (O2, 2)], ['Q > K', 'sobra producto']),
+              ('Nuevo equilibrio', [(S3, 15), (S2, 5), (O2, 4)], ['Q = K otra vez (misma K)', '1,46 SO₃ · 0,54 SO₂ · 0,37 O₂'])]
+    f, yb = pelicula(frames, ley, h=140, w=170, etiquetas=['+ SO₃', 'gasta parte|del SO₃ ←'], top=100,
+                     caja_final=['Añado producto → va hacia reactivos · Añado reactivo → va hacia productos',
+                                 'Quito algo → el equilibrio lo vuelve a fabricar. La K NO cambia.'])
+    o += f
+    o.append(t(FW / 2, 52, '2 SO₂ (g) + O₂ (g) ⇌ 2 SO₃ (g)  ·  cada molécula dibujada ≈ 0,1 mol', 11, 'bold', '#444'))
+    return fig(yb, ''.join(o))
+
+
+D['T_lech_cant'] = T_lech_cant
+
+
+def T_lech_V():
+    o = [numero(16, 24, 1, 'Le Châtelier 2 · Cambio el volumen: gana el lado con MENOS moles de gas (diap. 13-14)')]
+    S2, O2, S3 = [NA, RO, RO], [RO, RO], [NA, RO, RO, RO]
+    o.append(t(FW / 2, 52, '2 SO₂ + O₂ (3 moles de gas)  ⇌  2 SO₃ (2 moles de gas)', 12, 'bold', '#444'))
+    o.append(momento_t(20, 80, 1, 'Equilibrio en 10 L'))
+    o.append(recipiente(20, 98, 250, 170, [(S3, 7), (S2, 3), (O2, 2)], 11))
+    o.append(rotulo(145, 290, ['0,68 SO₃ · 0,32 SO₂ · 0,16 O₂'], 10.5))
+    o.append(flechita(284, 183, 360, 183))
+    o.append(t(322, 170, 'aprieto', 10.5, 'bold', MO))
+    o.append(t(322, 205, '10 L → 1 L', 10.5, 'bold', MO))
+    o.append(momento_t(380, 80, 2, 'Nuevo equilibrio en 1 L'))
+    o.append(f"<rect x='380' y='98' width='150' height='170' rx='4' fill='none' stroke='#bbb' stroke-dasharray='5 4'/>")
+    o.append(recipiente(385, 160, 140, 108, [(S3, 8), (S2, 2), (O2, 1)], 12, tapa=False))
+    o.append(f"<rect x='381' y='146' width='148' height='12' fill='#666'/><rect x='450' y='100' width='10' height='46' fill='#666'/>")
+    o.append(rotulo(455, 290, ['0,83 SO₃ · 0,17 SO₂ · 0,09 O₂', 'más SO₃: menos moléculas de gas'], 10.5))
+    o.append(caja(550, 110, 160, 130, ['¿Por qué?', 'Al apretar sube la', 'presión. El sistema', 'la baja haciendo', 'MENOS moléculas.', 'La K no cambia.'], MO, '#f6effb'))
+    o.append(caja(30, 330, 660, 70, ['Disminuyo V (aumento P) → hacia el lado con MENOS moles de gas.',
+                                     'Aumento V → hacia el lado con MÁS moles de gas. Si los dos lados tienen igual → no se mueve.',
+                                     'Sólidos y líquidos NO cuentan: solo moles de GAS.'], VE, '#f2fbf2'))
+    return fig(412, ''.join(o))
+
+
+D['T_lech_V'] = T_lech_V
+
+
+def T_lech_inerte():
+    o = [numero(16, 24, 1, 'Le Châtelier 2 bis · Gas inerte (N₂, He): ¿a volumen fijo o en un globo? (diap. 13)')]
+    A, B = [AZ, AZ], [VE]
+    o.append(momento_t(20, 62, 1, 'Recipiente RÍGIDO: meto He'))
+    o.append(recipiente(20, 80, 160, 130, [(A, 4), (B, 6)], 21))
+    o.append(flechita(190, 145, 230, 145))
+    o.append(recipiente(240, 80, 160, 130, [(A, 4), (B, 6), ([GR], 10)], 22))
+    o.append(rotulo(210, 236, ['sube la P total, pero cada gas sigue', 'en el mismo volumen: sus [ ] y sus P', 'parciales NO cambian → NO se mueve'], 10.5))
+    o.append(momento_t(430, 62, 2, 'GLOBO (P fija): meto N₂'))
+    o.append(f"<ellipse cx='500' cy='150' rx='55' ry='60' fill='#fdf6fb' stroke='{RO}' stroke-width='2'/>")
+    o.append(f"<ellipse cx='640' cy='150' rx='72' ry='78' fill='#fdf6fb' stroke='{RO}' stroke-width='2'/>")
+    rnd = random.Random(9)
+    for k in range(10):
+        o.append(glifo(475 + rnd.random() * 50, 115 + rnd.random() * 70, A if k < 4 else B))
+    for k in range(20):
+        o.append(glifo(600 + rnd.random() * 80, 100 + rnd.random() * 100, A if k < 3 else (B if k < 11 else [GR])))
+    o.append(flechita(558, 150, 566, 150))
+    o.append(rotulo(575, 250, ['el globo se hincha: es como', 'AUMENTAR el volumen → va al lado', 'con MÁS moles de gas'], 10.5))
+    o.append(leyenda_mol(20, 300, [(A, 'N₂O₄ (1 mol)'), (B, 'NO₂ (cada una)'), ([GR], 'gas inerte')]))
+    return fig(316, ''.join(o))
+
+
+D['T_lech_inerte'] = T_lech_inerte
+
+
+def T_lech_T():
+    o = [numero(16, 24, 1, 'Le Châtelier 3 · La temperatura: es lo ÚNICO que cambia la K (diap. 15)')]
+    o.append(t(FW / 2, 58, 'Piensa el calor como un reactivo o un producto más', 12.5, 'bold', MO))
+    for i, (tit, ec, sube, baja, col) in enumerate((
+            ('ENDOtérmica (ΔH° > 0)', 'A + calor ⇌ B', 'caliento → gasta calor → hacia B → K AUMENTA', 'enfrío → hacia A → K disminuye', RO),
+            ('EXOtérmica (ΔH° < 0)', 'A ⇌ B + calor', 'caliento → gasta calor → hacia A → K DISMINUYE', 'enfrío → hacia B → K aumenta', AZ))):
+        y = 80 + i * 108
+        o.append(f"<rect x='30' y='{y}' width='660' height='96' rx='12' fill='white' stroke='{col}' stroke-width='2'/>")
+        o.append(t(50, y + 26, tit, 13, 'bold', col, 'start'))
+        o.append(t(500, y + 26, ec, 15, 'bold', '#222'))
+        o.append(t(50, y + 56, '🔥 ' + sube, 12, 'bold', '#222', 'start'))
+        o.append(t(50, y + 80, '❄ ' + baja, 12, 'normal', '#333', 'start'))
+    o.append(caja(30, 304, 660, 64, ['Cuánto cambia la K → ecuación de van\'t Hoff (diap. 15):',
+                                     'ln [K(T₁)/K(T₂)] = (ΔH°/R)·(1/T₂ − 1/T₁)  ·  T en K · ΔH° en J/mol · R = 8,314'], VE, '#f2fbf2'))
+    o.append(caja(30, 380, 660, 46, ['Catalizador (diap. 16): acelera los DOS sentidos igual → llega antes, pero al MISMO equilibrio.'], GR, '#f4f4f4'))
+    return fig(438, ''.join(o))
+
+
+D['T_lech_T'] = T_lech_T
+
+
+def T_vanthoff():
+    o = [numero(16, 24, 1, 'Van\'t Hoff: con la K a una T y ΔH°, saco la K a otra T (o la T para una K)')]
+    x0, y0 = 70, 260
+    o.append(ejes(x0, y0, 300, 210, 'T', 'K'))
+    rojo = lambda u: y0 - 8 - 187 * u ** 2.6
+    azul = lambda u: y0 - 18 - 172 * (1 - u) ** 2.2
+    for fn, col in ((rojo, RO), (azul, AZ)):
+        pts = ' '.join(f'{x0+10+270*k/40:.1f},{fn(k/40):.1f}' for k in range(41))
+        o.append(f"<polyline points='{pts}' fill='none' stroke='{col}' stroke-width='2.6'/>")
+    o.append(t(x0 + 250, y0 - 190, 'ΔH° > 0', 12, 'bold', RO, 'end'))
+    o.append(t(x0 + 280, y0 - 30, 'ΔH° < 0', 12, 'bold', AZ, 'end'))
+    for u, lab in ((.45, '(T₁, K₁)'), (.85, '(T₂, K₂)')):
+        px, py = x0 + 10 + 270 * u, rojo(u)
+        o.append(bola(px, py, MO, 6) + t(px - 10, py - 6, lab, 11, 'bold', MO, 'end'))
+    o.append(lineas(400, 70, ['Cómo se usa (diap. 15):', '1. Dos puntos: (T₁, K₁) y (T₂, K₂).', '   Uno de los 4 números es la incógnita.',
+                               '2. ln (K₁/K₂) = (ΔH°/R)·(1/T₂ − 1/T₁)', '3. T en KELVIN · ΔH° en J/mol', '   R = 8,314 J/(mol·K)',
+                               '4. Las dos K, en las mismas unidades', '   (Kp en atm, o las dos en mmHg).', '',
+                               'Comprueba el sentido: si ΔH° > 0,', 'la T mayor tiene la K mayor.'], 12))
+    o.append(caja(30, 290, 660, 50, ['Presión de vapor = Kp de líquido ⇌ gas. Hierve cuando Kp = P exterior (1 atm = 760 mmHg).',
+                                     '(Lo que los libros llaman «Clausius-Clapeyron» es esta misma ecuación aplicada a la evaporación.)'], VE, '#f2fbf2'))
+    return fig(352, ''.join(o))
+
+
+D['T_vanthoff'] = T_vanthoff
+
+
+def T_solidos():
+    o = [numero(16, 24, 1, 'Equilibrios con sólidos: solo cuenta el gas (diap. 9)')]
+    o.append(t(FW / 2, 54, 'CaCO₃ (s) ⇌ CaO (s) + CO₂ (g)      Kp = P(CO₂)', 15, 'bold', '#222'))
+    for i, (tit, nsol, lect) in enumerate((('poco CaCO₃', 'CaCO₃ (poco)', 'P(CO₂) = Kp'), ('mucho CaCO₃', 'CaCO₃ (mucho)', 'P(CO₂) = Kp|(¡la misma!)'))):
+        x = 60 + i * 330
+        o.append(recipiente(x, 80, 200, 150, [([GR, RO, RO], 8)], 30 + i, solido=(nsol, '#ece6d7' if i == 0 else '#e0d6bd')))
+        o.append(manometro(x + 240, 130, lect))
+    o.append(caja(30, 268, 660, 70, ['La cantidad de sólido NO importa (mientras quede algo): no entra en la K.',
+                                     'Lo que mueve el equilibrio: la presión del CO₂ (volumen, quitar/añadir CO₂) y la temperatura.',
+                                     'Añadir N₂ o He a volumen fijo, o añadir/quitar sólido → no se mueve.'], VE, '#f2fbf2'))
+    return fig(350, ''.join(o))
+
+
+D['T_solidos'] = T_solidos
+
+
+def T_pasos():
+    o = [numero(16, 24, 1, 'El ejemplo de la diapositiva 18-19: N₂O₄ ⇌ 2 NO₂, en 0,372 L')]
+    A, B = [AZ, AZ], [VE]
+    frames = [('Inicio', [(A, 24)], ['0,0240 mol N₂O₄', 'Q = 0 < K → va a la derecha']),
+              ('Reaccionando', [(A, 22), (B, 4)], ['se van rompiendo', 'cada N₂O₄ → 2 NO₂']),
+              ('Equilibrio', [(A, 21), (B, 6)], ['0,0240 − x  y  2x', 'x = 3,00·10⁻³ mol'])]
+    f, yb = pelicula(frames, [(A, 'N₂O₄'), (B, 'NO₂')], h=140, w=170, top=100, etiquetas=['− x | + 2x', 'K = [NO₂]²/[N₂O₄]'],
+                     pie='cada molécula dibujada = 0,001 mol',
+                     caja_final=['Quedan 0,0240 − 0,0030 = 0,0210 mol de N₂O₄'])
+    o += f
+    return fig(yb, ''.join(o))
+
+
+D['T_pasos'] = T_pasos
+
+
+def T_reparto():
+    o = [numero(16, 24, 1, 'Reparto entre dos disolventes que no se mezclan (extracción)')]
+    o.append(momento_t(20, 60, 1, 'Echo el orgánico'))
+    o.append(embudo(110, 90, 20, 0, 'agua + I₂', 'CS₂', h_aq=80, h_org=40))
+    o.append(momento_t(260, 60, 2, 'Agito'))
+    o.append(f"<path d='M300 140 q15 -20 30 0 q15 20 30 0' fill='none' stroke='{MO}' stroke-width='2.2'/>")
+    o.append(t(330, 175, '↕ el I₂ pasa', 11, 'bold', MO))
+    o.append(t(330, 191, 'de una capa a otra', 11, 'bold', MO))
+    o.append(momento_t(440, 60, 3, 'Reposo: equilibrio'))
+    o.append(embudo(520, 90, 2, 18, 'agua', 'CS₂ + I₂', h_aq=80, h_org=40))
+    o.append(caja(30, 310, 660, 64, ['K = [soluto] en el orgánico / [soluto] en el agua  (cada una con SU volumen)',
+                                     'El soluto se conserva: x en una capa y (total − x) en la otra → una ecuación con una x.'], VE, '#f2fbf2'))
+    o.append(t(FW / 2, 296, '⚠️ No está en las diapositivas del Tema 9: es del Seminario 4 y de los exámenes.', 10.5, 'bold', RO))
+    return fig(386, ''.join(o))
+
+
+D['T_reparto'] = T_reparto
+
+
+# ======================================================================== PROBLEMAS
+F_, N_, C_ = [AZ, GR, VE], [VE, '#ffffff'], [GR, RO]
+
+
+def P1():
+    FA, NH, CO = [AZ, AZ, AZ], [VE], [GR, RO]
+    frames = [('Inicio (2,16 L, 400 K)', [(FA, 18)], ['0,186 mol HCONH₂', '[ ]₀ = 0,0861 M']),
+              ('Se rompen x', [(FA, 9), (NH, 9), (CO, 9)], ['cada HCONH₂ → 1 NH₃ + 1 CO', 'Q < K → a la derecha']),
+              ('Equilibrio', [(FA, 1), (NH, 17), (CO, 17)], ['x = 0,0846 M (se rompe el 98 %)', 'partículas totales = 0,0861 + x'])]
+    o, yb = pelicula(frames, [(FA, 'HCONH₂'), (NH, 'NH₃'), (CO, 'CO')], h=170, w=200, top=60,
+                     etiquetas=['', 'Kc = 4,84'], pie='cada molécula dibujada ≈ 0,0048 M',
+                     caja_final=['Casi el doble de moléculas → casi el doble de presión:', 'P total = (0,0861 + x)·R·T = 5,60 atm'])
+    return fig(yb, ''.join(o))
+
+
+def P2():
+    N2, O2, NO = [AZ, AZ], [RO, RO], [AZ, RO]
+    frames = [('Aire: 79 N₂ / 21 O₂', [(N2, 40), (O2, 11)], ['de cada 100 moléculas', '79 N₂ y 21 O₂']),
+              ('Caliento a 2500 K', [(N2, 39), (O2, 10), (NO, 2)], ['N₂ + O₂ → 2 NO', 'se gastan x de cada uno']),
+              ('Equilibrio: 1,8 % NO', [(N2, 39), (O2, 10), (NO, 2)], ['2x = 1,8 → x = 0,9', '78,1 N₂ · 20,1 O₂ · 1,8 NO'])]
+    o, yb = pelicula(frames, [(N2, 'N₂'), (O2, 'O₂'), (NO, 'NO')], h=150, w=170, top=60,
+                     etiquetas=['🔥', ''], pie='dibujado con la mitad de moléculas (de cada 100, pinto 50)',
+                     caja_final=['2 moles de gas a cada lado (Δn = 0): el total no cambia y Kp = Kc = (x_NO)²/(x_N₂·x_O₂)'])
+    return fig(yb, ''.join(o))
+
+
+def P3():
+    C2, H2, CO, W = [GR, RO, RO], [AZ, AZ], [GR, RO], [AZ, RO, AZ]
+    frames = [('Equilibrio 1', [(C2, 13), (H2, 7), (CO, 8), (W, 6)], ['0,400 · 0,220 · 0,240 · 0,190', 'Kc = 0,518']),
+              ('Añado CO₂', [(C2, 17), (H2, 7), (CO, 8), (W, 6)], ['Q < K', 'sobra reactivo']),
+              ('Equilibrio 2', [(C2, 17), (H2, 6), (CO, 9), (W, 7)], ['CO₂ = 0,500 (dato)', 'H₂ = 0,220 − x = ?'])]
+    o, yb = pelicula(frames, [(C2, 'CO₂'), (H2, 'H₂'), (CO, 'CO'), (W, 'H₂O')], h=170, w=200, top=60,
+                     etiquetas=['+ CO₂', 'reaccionan|x →'], pie='cada molécula ≈ 0,03 M',
+                     caja_final=['Misma T → misma Kc. El CO₂ añadido empuja a la derecha: gasta x de H₂ y forma x de CO y de H₂O.'])
+    return fig(yb, ''.join(o))
+
+
+def P4():
+    CB, B2, CO = [GR, NA, NA], [NA, NA], [GR, RO]
+    frames = [('Inicio (1 L)', [(CB, 15)], ['0,750 mol COBr₂']),
+              ('Equilibrio 1', [(CB, 6), (B2, 9), (CO, 9)], ['α = 57,1 %', 'Kc = 0,570']),
+              ('Añado Br₂', [(CB, 6), (B2, 13), (CO, 9)], ['Q > K', '← vuelve COBr₂']),
+              ('Equilibrio 2', [(CB, 8), (B2, 11), (CO, 8)], ['α = 50 %', 'Br₂ = Kc = 0,570'])]
+    o, yb = pelicula(frames, [(CB, 'COBr₂'), (B2, 'Br₂'), (CO, 'CO')], h=170, w=152, top=60,
+                     etiquetas=['', '+ Br₂', ''], pie='cada molécula ≈ 0,05 mol',
+                     caja_final=['La Kc se calcula en el equilibrio 1 y se usa en el 2 (misma T).'])
+    return fig(yb, ''.join(o))
+
+
+def p_vapor(t1, lect1, nvap1, t2, lect2, nvap2, cuenta, clave, t3=None, lect3=None):
+    o = []
+    xs = [10, 245, 480] if t3 else [60, 420]
+    datos = [(t1, lect1, nvap1), (t2, lect2, nvap2)] + ([(t3, lect3, 2)] if t3 else [])
+    for i, (tt, lec, nv) in enumerate(datos):
+        x = xs[i]
+        o.append(momento_t(x, 30, i + 1, tt, 11.5))
+        o.append(f"<rect x='{x}' y='50' width='150' height='170' rx='14' fill='#fbfdff' stroke='{GLASS}' stroke-width='2.2'/>")
+        o.append(f"<rect x='{x+2}' y='150' width='146' height='68' rx='12' fill='#dbeefa'/>")
+        o.append(f"<rect x='{x+57}' y='38' width='36' height='13' rx='3' fill='#8d6e63'/>")
+        for k in range(18):
+            o.append(bola(x + 14 + (k % 9) * 15, 168 + (k // 9) * 22, AZ, 5.5))
+        rnd = random.Random(i + 3)
+        for k in range(nv):
+            o.append(bola(x + 14 + rnd.random() * 122, 64 + rnd.random() * 74, AZ, 4.6))
+        o.append(f"<line x1='{x+150}' y1='90' x2='{x+170}' y2='90' stroke='{GLASS}' stroke-width='3'/>")
+        o.append(manometro(x + 192, 90, lec))
+        if i < len(datos) - 1:
+            o.append(flechita(x + 152, 235, xs[i + 1] - 4, 235))
+    o.append(caja(30, 260, 660, 20 + 17 * len(cuenta), cuenta, VE, '#f2fbf2'))
+    yb = 280 + 17 * len(cuenta) + 14
+    o.append(t(FW / 2, yb + 6, clave, 11, 'bold', MO))
+    return fig(yb + 22, ''.join(o))
+
+
+def P5():
+    return p_vapor('100 °C', 'P = 1 atm', 14, '25 °C', 'P = ?', 3,
+                   ['H₂O (l) ⇌ H₂O (g) · Kp = presión de vapor', 'van\'t Hoff de 100 °C a 25 °C → P = 0,0370 atm',
+                    'y luego: ¿a qué T la Kp vale 0,020 atm? → hierve a ~14 °C'],
+                   'el líquido no entra en la K: la Kp ES la presión del vapor',
+                   '¿T?', 'fuera:|0,020 atm')
+
+
+def P6():
+    return p_vapor('25 °C', '120 mmHg', 5, '¿T?', '760 mmHg', 14,
+                   ['EcoSolv (l) ⇌ EcoSolv (g) · Kp = presión de vapor', 'calentar sube la Kp (evaporar es endotérmico)',
+                    'hierve cuando Kp = 1 atm → van\'t Hoff me da esa T'],
+                   'hervir = la presión de vapor iguala a la de fuera')
+
+
+def P7():
+    NH, HC = [VE], [AZ, '#9fd36b']
+    o = []
+    for i, (tt, n, lec) in enumerate((('427 °C', 6, '4560 mmHg|= 6 atm'), ('459 °C', 11, '8360 mmHg|= 11 atm'))):
+        x = 30 + i * 360
+        o.append(momento_t(x, 30, i + 1, tt))
+        o.append(recipiente(x, 50, 200, 170, [(NH, n), (HC, n)], 40 + i, solido=('NH₄Cl (s)', '#eeeeee')))
+        o.append(f"<line x1='{x+200}' y1='110' x2='{x+226}' y2='110' stroke='{GLASS}' stroke-width='3'/>")
+        o.append(manometro(x + 250, 110, lec))
+    o.append(flechita(270, 200, 380, 200))
+    o.append(t(325, 190, 'caliento', 10.5, 'bold', MO))
+    o.append(leyenda_mol(30, 268, [(NH, 'NH₃'), (HC, 'HCl')]))
+    o.append(caja(30, 284, 660, 70, ['NH₄Cl (s) ⇌ NH₃ (g) + HCl (g) · Kp = P(NH₃)·P(HCl) (el sólido no entra)',
+                                     'Salen a la vez, 1 y 1: P(NH₃) = P(HCl) = P total / 2 → Kp = (P/2)²',
+                                     'Dos K a dos T → van\'t Hoff → ΔH°'], VE, '#f2fbf2'))
+    return fig(366, ''.join(o))
+
+
+def P8():
+    CC, CO, CL = [GR, RO, VE, VE], [GR, RO], [VE, VE]
+    frames = [('Inicio', [(CC, 20)], ['COCl₂ puro']),
+              ('99,8 °C', [(CC, 20)], ['Kp = 6,7·10⁻⁹', 'casi nada se rompe']),
+              ('395 °C, P = 1 atm', [(CC, 16), (CO, 4), (CL, 4)], ['Kp = 4,44·10⁻²', 'α = 20,6 % (4 de cada 20)'])]
+    o, yb = pelicula(frames, [(CC, 'COCl₂'), (CO, 'CO'), (CL, 'Cl₂')], h=170, w=200, top=60,
+                     etiquetas=['', 'caliento'],
+                     caja_final=['La K se multiplica por 6,6 millones al calentar → ΔH° > 0 y grande (van\'t Hoff)',
+                                 'α a P = 1 atm: Kp = α²·P/(1 − α²)'])
+    return fig(yb, ''.join(o))
+
+
+def P9():
+    I2, I = [MO, MO], [MO]
+    frames = [('Inicio: I₂ a 1 atm', [(I2, 25)], ['moléculas de I₂']),
+              ('Equilibrio, α = 2 %', [(I2, 24), (I, 2)], ['de cada 50 I₂ se rompe 1', '→ 2 átomos de I'])]
+    o, yb = pelicula(frames, [(I2, 'I₂'), (I, 'I')], h=140, w=220, top=60, etiquetas=['¿a qué T?'],
+                     caja_final=['1) Dos K a dos T → ΔH° · 2) α = 2 % → la Kp que hace falta · 3) van\'t Hoff → la T'])
+    return fig(yb, ''.join(o))
+
+
+def p_extr(pasos, caja_txt, h=330):
+    o = []
+    n = len(pasos)
+    for i, (tt, naq, norg, eaq, eorg) in enumerate(pasos):
+        x = [[FW / 2], [150, 480], [95, 335, 575]][n - 1][i]
+        o.append(momento_t(x - 75, 30, i + 1, tt, 11))
+        o.append(embudo(x, 64, naq, norg, eaq, eorg, h_aq=78, h_org=34))
+    o.append(caja(30, h - 70, 660, 20 + 17 * len(caja_txt), caja_txt, VE, '#f2fbf2'))
+    return fig(h + 17 * (len(caja_txt) - 2), ''.join(o))
+
+
+def P10():
+    return p_extr([('100 mL agua + 2,54 mg I₂', 20, 0, 'agua (100 mL)', 'CS₂ (10 mL)'), ('Agito y reposo', 1, 19, 'agua', 'CS₂ + I₂')],
+                  ['K = [I₂]CS₂ / [I₂]agua = 420 · x mg al CS₂, 2,54 − x en el agua',
+                   '(x/10) / ((2,54 − x)/100) = 420 → x = 2,48 mg'])
+
+
+def P11():
+    return p_extr([('2,000 mg I₂ en agua', 20, 0, 'agua', 'CCl₄'), ('1.ª extracción', 2, 18, 'agua', 'CCl₄'),
+                   ('2.ª (CCl₄ nuevo)', 0, 2, 'agua', 'CCl₄')],
+                  ['Cada extracción deja en el agua la misma FRACCIÓN: 1/(1 + 85·5/25) = 1/18',
+                   '2,000 → 0,111 mg → 0,0062 mg (se saca la capa orgánica y se pone otra limpia)'])
+
+
+def P12():
+    return p_extr([('100 mL agua + 0,50 g I₂', 20, 0, 'agua (100 mL)', 'orgánico (30 mL)'), ('Agito y reposo', 1, 19, 'agua', 'orgánico + I₂')],
+                  ['KD = [I₂]org / [I₂]aq = 1,0·10² · x g al orgánico',
+                   '(x/30) / ((0,50 − x)/100) = 100 → x = 0,48 g'])
+
+
+for k, f in (('P9-1', P1), ('P9-2', P2), ('P9-3', P3), ('P9-4', P4), ('P9-5', P5), ('P9-6', P6), ('P9-7', P7),
+             ('P9-8', P8), ('P9-9', P9), ('P9-10', P10), ('P9-11', P11), ('P9-12', P12)):
+    D[k] = f

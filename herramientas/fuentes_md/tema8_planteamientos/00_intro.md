@@ -20,7 +20,7 @@ La teoría del tema explicada desde cero con dibujos, todas las preguntas de teo
 ### Cómo usar este documento
 
 1. **Primero la teoría** (apartados 1 a 7, igual que las diapositivas). Al final de cada apartado están las **preguntas de teoría de examen** de ese apartado, con la respuesta. Este tema es **el que más teoría pregunta de todo el parcial** (desviaciones de Raoult, ley de Henry, factor i y actividad, destilación).
-2. **Después los problemas, por tipo.** Cada tipo empieza con **cómo reconocerlo** y **la receta en flechas**. Los problemas van numerados seguidos dentro de cada tipo (P8-1, P8-2…).
+2. **Después los problemas, por tipo.** Cada tipo empieza con **cómo reconocerlo**, **lo que necesitas saber antes** (lo que no sale como pregunta de teoría pero hace falta para los problemas), **la historia momento a momento** (qué pasa en el vaso en cada instante y qué piensas en cada uno) y **la receta en flechas**. Los problemas van numerados seguidos dentro de cada tipo (P8-1, P8-2…).
 3. Cada problema lleva:
    - **Enunciado y solución del profesor** (recorte del PDF de exámenes).
    - **Dibujo** de lo que pasa en el laboratorio.
