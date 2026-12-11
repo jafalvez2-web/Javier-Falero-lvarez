@@ -6,6 +6,13 @@
 - **Sal concentrada:** i medido **menor** que el número de iones → **pares iónicos** (Na⁺ y Cl⁻ que van juntos y cuentan como una partícula).
 - **Ácido débil HA:** solo se disocia una parte x → partículas = (c − x) + x + x = **c + x**.
 
+> **¿Calculo la i o la pongo yo? La pregunta que lo decide todo: ¿me dan una propiedad coligativa MEDIDA de esa misma disolución (una Tf, una Te o una Π de verdad, del laboratorio)?**
+> - **NO me dan nada medido** (me dan la sal y me piden Π, ΔTe, cuántos gramos…) → **pongo la i del papel**, contando iones: NaCl → 2, CaCl₂ → 3, glucosa → 1. Ejemplos: P8-1 (suero, i = 2), P8-3 y P8-4 (sal en el agua, i = 2).
+> - **SÍ me dan una medida** (como en el P8-13: «congela a −0,225 °C») → la medida ya **cuenta las partículas de verdad**, con sus pares iónicos. **Calculo la i real** con esa medida y la uso para lo demás. Ejemplos: P8-12 (te piden la i), P8-13 (la i del hielo, para la Π).
+> - **Es un ácido o una base débil** → la i no es un número entero ni me la dan medida: la saco **de la Ka** (partículas = c + x). Ejemplo: P8-15. Si en cambio me dan la Π medida, hago al revés: de la Π saco x y la Ka (P8-14).
+>
+> ⚠️ Esta regla resumida es mía, no del profesor; sale de cómo están resueltos todos los problemas de examen.
+
 ### La teoría que necesitas para este tipo (explicada desde cero)
 
 Hasta ahora hemos dicho «NaCl → i = 2». Es **mentira a medias**: eso es **en el papel**. En la realidad i sale **menor**, y hay que entender por qué.
