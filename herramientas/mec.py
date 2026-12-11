@@ -101,12 +101,25 @@ class Scene:
         k = min(hw / abs(dx / L) if dx else 1e9, 13 / abs(dy / L) if dy else 1e9)
         return a['x'] + dx / L * k, a['y'] + dy / L * k
 
-    def bond(self, a1, a2, order=1, col='k', dashed=False, side=0):
+    def bond(self, a1, a2, order=1, col='k', dashed=False, side=0, style=None):
+        """style: 'wedge' (cuña: hacia delante) o 'hash' (rayitas: hacia detrás); estrecha en a1, ancha en a2"""
         A, B = self.atoms[a1], self.atoms[a2]
         x1, y1 = self._clip(a1, B['x'], B['y'])
         x2, y2 = self._clip(a2, A['x'], A['y'])
         L = math.hypot(x2 - x1, y2 - y1) or 1
         px, py = -(y2 - y1) / L, (x2 - x1) / L
+        c = COL[col]
+        if style == 'wedge':
+            w = 4.2
+            self.items.append((1, f'<path d="M{x1:.1f},{y1:.1f} L{x2 + w * px:.1f},{y2 + w * py:.1f} L{x2 - w * px:.1f},{y2 - w * py:.1f} Z" fill="{c}"/>'))
+            return self
+        if style == 'hash':
+            n = 7
+            for i in range(1, n + 1):
+                f = i / n; w = 4.4 * f
+                cx, cy = x1 + (x2 - x1) * f, y1 + (y2 - y1) * f
+                self.items.append((1, f'<line x1="{cx + w * px:.1f}" y1="{cy + w * py:.1f}" x2="{cx - w * px:.1f}" y2="{cy - w * py:.1f}" stroke="{c}" stroke-width="1.5"/>'))
+            return self
         offs = {1: [0], 2: [-2.8, 2.8], 3: [-4.5, 0, 4.5]}[order]
         dash = ' stroke-dasharray="2.5,3"' if dashed else ''
         for o in offs:
