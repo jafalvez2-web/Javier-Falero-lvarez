@@ -9,7 +9,7 @@
 > **¿Calculo la i o la pongo yo? La pregunta que lo decide todo: ¿me dan una propiedad coligativa MEDIDA de esa misma disolución (una Tf, una Te o una Π de verdad, del laboratorio)?**
 > - **NO me dan nada medido** (me dan la sal y me piden Π, ΔTe, cuántos gramos…) → **pongo la i del papel**, contando iones: NaCl → 2, CaCl₂ → 3, glucosa → 1. Ejemplos: P8-1 (suero, i = 2), P8-3 y P8-4 (sal en el agua, i = 2).
 > - **SÍ me dan una medida** (como en el P8-13: «congela a −0,225 °C») → la medida ya **cuenta las partículas de verdad**, con sus pares iónicos. **Calculo la i real** con esa medida y la uso para lo demás. Ejemplos: P8-12 (te piden la i), P8-13 (la i del hielo, para la Π).
-> - **Es un ácido o una base débil** → la i no es un número entero ni me la dan medida: la saco **de la Ka** (partículas = c + x). Ejemplo: P8-15. Si en cambio me dan la Π medida, hago al revés: de la Π saco x y la Ka (P8-14).
+> - **Es un ácido o una base débil** → la i no es un número entero ni me la dan medida: la saco **de la Ka** (partículas = c + x). Ejemplo: P8-15 (resuelto en el Tema 10 como P10-1). Si en cambio me dan la Π medida, hago al revés: de la Π saco x y la Ka (P8-14, resuelto en el Tema 10 como P10-3).
 >
 > ⚠️ Esta regla resumida es mía, no del profesor; sale de cómo están resueltos todos los problemas de examen.
 
@@ -204,120 +204,21 @@ RESULTADO: **Π = 3,44 atm** (con i = 2 habrían salido 5,68 atm)
 - **El i medido en una coligativa vale para todas** (misma disolución).
 - **M → m:** cojo 1 L, masa con la densidad, le resto el soluto → kg de agua.
 
-##### P8-14 · Segundo parcial, 17 de enero de 2019 (ej. 2) · α y Ka de un ácido débil por presión osmótica
+##### P8-14 · Segundo parcial, 17 de enero de 2019 (ej. 2) · α y Ka de un ácido débil por presión osmótica → **resuelto en el Tema 10 (P10-3)**
 
 [[SOL 100:246-323]]
 
-[[IMG img/t8_P8-14.svg 100%]]
+> **Aviso: este problema se ha trasladado al Tema 10.** Mezcla una coligativa (Tema 8) con un **ácido débil, su Ka y su grado de disociación** (Tema 10). Como el Tema 10 es el más avanzado de los dos, está resuelto entero allí como **P10-3**, con la parte de presión osmótica explicada paso a paso, para que te sirva también de repaso de este tema.
+>
+> **La idea del Tema 8 que usa:** un ácido débil HA da **c + x** partículas (HA sin romper + H⁺ + A⁻). La Π cuenta esas partículas: c_total = Π/(R·T) = 0,1316 M → x = 0,0316 M. Resultado: **α ≈ 32 %, Ka ≈ 1,5·10⁻²**.
 
-### Los detalles del enunciado
-
-- **«ácido monoprótico HA»**: suelta **un** H⁺: HA ⇌ H⁺ + A⁻.
-- **«0,100 M»**: lo que se echa (concentración inicial de HA).
-- **«presión osmótica de 3,22 atm a 25 °C»**: me da las partículas **totales** de verdad (HA sin romper + H⁺ + A⁻).
-- **«porcentaje de ionización»**: α = parte disociada / inicial · 100.
-- **«y su Ka»**: con las concentraciones en el equilibrio (Tema 10).
-
-**Datos:** c = 0,100 M · Π = 3,22 atm · T = 298,15 K. **Me piden:** α (%) y Ka.
-
-**¿Qué pasa?** Si no se disociara nada, habría 0,100 M de partículas. Si se disociara todo, 0,200 M. Π me dice que hay algo en medio: el exceso sobre 0,100 es justo lo disociado.
-
-**Reacción** HA ⇌ H⁺ + A⁻
-
-| | HA | H⁺ | A⁻ | Total |
-|---|---|---|---|---|
-| Inicio | 0,100 | 0 | 0 | 0,100 |
-| Equilibrio | 0,100 − x | x | x | **0,100 + x** |
-
-**Lo que vamos a hacer:** Con Π saco la concentración total de partículas (①). La igualo a 0,100 + x y saco x (②). Con x, el porcentaje (③) y la Ka (④).
-
-[[PLAN
-Π = 3,22 atm --[① c = Π/(R·T)]--> 0,1316 M de partículas --[② 0,100 + x = 0,1316]--> x = 0,0316
-x / 0,100 --[③ × 100]--> !α %
-x² / (0,100 − x) --[④ Ka]--> !Ka
-]]
-
-**① Partículas totales**
-
-$$c_{tot} = \dfrac{\Pi}{R\,T} = \dfrac{3{,}22}{0{,}08206 \cdot 298{,}15} = 0{,}1316\ \text{M}$$
-
-**② Lo disociado**
-
-$$0{,}100 + x = 0{,}1316 \quad\Rightarrow\quad x = 0{,}0316\ \text{M}$$
-
-**③ Porcentaje de ionización**
-
-$$\alpha = \dfrac{0{,}0316}{0{,}100}\cdot 100 = 31{,}6\ \%$$
-
-**④ Ka**
-
-$$K_a = \dfrac{[\text{H}^+][\text{A}^-]}{[\text{HA}]} = \dfrac{0{,}0316^2}{0{,}100 - 0{,}0316} = \dfrac{9{,}99\cdot 10^{-4}}{0{,}0684} = 1{,}46\cdot 10^{-2}$$
-
-RESULTADO: **α ≈ 32 % · Ka ≈ 1,5·10⁻²**
-
-**Lo que tienes que llevarte:**
-- **Ácido débil: partículas = c + x.** El exceso de partículas sobre lo que echaste es lo disociado.
-- Aquí la coligativa va de **dato** a **Ka**. En P8-15 es al revés.
-
-##### P8-15 · 2ª convocatoria, 11 de septiembre de 2020 (ej. 6) · Tf y Π del ácido bromoacético a partir de su pKa
+##### P8-15 · 2ª convocatoria, 11 de septiembre de 2020 (ej. 6) · Tf y Π del ácido bromoacético a partir de su pKa → **resuelto en el Tema 10 (P10-1)**
 
 [[SOL 123:553-651]]
 
-[[IMG img/t8_P8-15.svg 100%]]
-
-### Los detalles del enunciado
-
-- **«pKa = 2,902»**: Ka = 10⁻²·⁹⁰² = **1,253·10⁻³**. Es un ácido débil, pero **no tan débil**: no puedo despreciar x frente a 0,0500 (lo compruebo).
-- **«BrCH₂COOH … 0,0500 M»**: c inicial.
-- **«valor esperado del punto de congelación»**: Tf = 0 − ΔTf.
-- **«Considera que la densidad de la disolución es la del agua pura»**: me permite tomar **m ≈ M** para el ΔTf.
-- **T = 298,15 K** para Π.
-
-**Datos:** c = 0,0500 M · Ka = 1,253·10⁻³ · Kf = 1,86. **Me piden:** Tf y Π.
-
-**¿Qué pasa?** Es P8-14 al revés: ahora sé Ka y calculo cuánto se disocia (x) con la tabla. Las partículas totales son 0,0500 + x, y con eso Tf y Π.
-
-**Reacción** BrCH₂COOH ⇌ H⁺ + BrCH₂COO⁻
-
-**Lo que vamos a hacer:** Paso pKa a Ka (①). Planteo el equilibrio y resuelvo la ecuación de segundo grado (②). Sumo las partículas (③). Con m ≈ M, el ΔTf y la Tf (④). Y Π (⑤).
-
-[[PLAN
-pKa = 2,902 --[① 10^−pKa]--> Ka = 1,253·10⁻³ --[② x²/(0,0500 − x) = Ka]--> x = 7,31·10⁻³
-0,0500 + x --[③ partículas]--> 0,0573 M --[④ × Kf]--> !Tf
-0,0573 M --[⑤ × R·T]--> !Π
-]]
-
-**① Ka**
-
-$$K_a = 10^{-2{,}902} = 1{,}253\cdot 10^{-3}$$
-
-**② Cuánto se disocia.** En el equilibrio: [H⁺] = [A⁻] = x; [HA] = 0,0500 − x.
-
-$$\dfrac{x^2}{0{,}0500 - x} = 1{,}253\cdot 10^{-3}$$
-
-Paso todo a un lado: x² + 1,253·10⁻³ x − 6,265·10⁻⁵ = 0
-
-$$x = \dfrac{-1{,}253\cdot 10^{-3} + \sqrt{(1{,}253\cdot 10^{-3})^2 + 4\cdot 6{,}265\cdot 10^{-5}}}{2} = 7{,}31\cdot 10^{-3}\ \text{M}$$
-
-(Es un 15 % de 0,0500: **no** se podía despreciar.)
-
-**③ Partículas totales**
-
-$$c_{tot} = 0{,}0500 + 0{,}00731 = 0{,}0573\ \text{M} \ \ (\approx 0{,}0573\ \text{m})$$
-
-**④ Punto de congelación**
-
-$$\Delta T_f = 1{,}86 \cdot 0{,}0573 = 0{,}107\ ^\circ\text{C} \quad\Rightarrow\quad T_f = -0{,}107\ ^\circ\text{C}$$
-
-**⑤ Presión osmótica** (R = 0,08206 atm·L/(mol·K), la constante de los gases)
-
-$$\Pi = M\cdot R\cdot T = 0{,}0573 \cdot 0{,}08206 \cdot 298{,}15 = 1{,}40\ \text{atm}$$
-
-RESULTADO: **Tf = −0,107 °C · Π = 1,40 atm**
-
-**Lo que tienes que llevarte:**
-- **Ka ⟶ x (tabla) ⟶ partículas c + x ⟶ coligativa.** El i efectivo aquí es 0,0573/0,0500 = 1,15.
-- Comprueba siempre si x es despreciable: si es más del 5 %, ecuación de segundo grado.
+> **Aviso: este problema se ha trasladado al Tema 10.** Es el P8-14 al revés: con la **pKa** se calcula cuánto se rompe el ácido (Tema 10) y con esas partículas, la Tf y la Π (Tema 8). Está resuelto entero en el Tema 10 como **P10-1**, con la congelación y la Π paso a paso como repaso de este tema.
+>
+> **La idea del Tema 8 que usa:** partículas = c + x = 0,0500 + 0,00731 = 0,0573 M → ΔTf = Kf·m = 1,86·0,0573 = 0,107 °C y Π = 0,0573·R·T. Resultado: **Tf = −0,107 °C, Π = 1,40 atm**.
 
 ## Tipo E · Raoult con dos líquidos volátiles (disolución ideal)
 

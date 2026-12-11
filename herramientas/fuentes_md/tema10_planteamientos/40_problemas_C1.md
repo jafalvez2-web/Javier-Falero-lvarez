@@ -1,0 +1,748 @@
+## Tipo C · Fabricar o ajustar un tampón con un ácido o una base fuerte
+
+**Cómo reconocerlo:** tienes un ácido débil, una base débil o una de sus sales (a veces un tampón ya hecho) y **añades un ácido fuerte (HCl, H₂SO₄) o una base fuerte (NaOH, KOH)** para **llegar a un pH**. Te preguntan **cuánto** fuerte hace falta (mL, g), a veces **si hay que echar ácido o base**, y muchas veces la **Π** del tampón final o **cuánto hay que diluir**.
+
+### La teoría que necesitas para este tipo (explicada desde cero)
+
+#### Paso 1 · El fuerte reacciona hasta el final
+
+[[IMG img/t10_TC_pelicula.svg 100%]]
+
+Un ácido débil y su base conjugada **no** reaccionan entre sí (tipo B). Pero un **fuerte** sí: el OH⁻ de la NaOH le arranca el H⁺ a un ácido débil, y el H₃O⁺ del HCl se lo da a una base débil. Y lo hacen **del todo** (→, no ⇌), porque el fuerte es mucho más fuerte que cualquier cosa del vaso (diap. 7: el H⁺ pasa del ácido más fuerte a la base más fuerte).
+
+$$\text{HA} + \text{OH}^- \to \text{A}^- + \text{H}_2\text{O} \qquad \text{A}^- + \text{H}_3\text{O}^+ \to \text{HA} + \text{H}_2\text{O}$$
+
+**La idea clave:** si echo **menos** fuerte que débil, el fuerte se gasta entero y **fabrica** la otra forma del par. Ya tengo las dos: **un tampón** (diap. 27, métodos 2, 3, 5 y 6).
+
+**Ejemplo con números:** 10 mmol de acético + 4 mmol de NaOH → reaccionan 4 → quedan 6 mmol de acético y se forman 4 de acetato → pH = 4,74 + log (4/6) = **4,56**.
+
+#### Paso 2 · La tabla de mmol: antes · reacciona · después
+
+[[IMG img/t10_TC_mmol.svg 100%]]
+
+Todos los problemas de este tipo son **esta tabla**. Lo que hay que saber hacer es:
+1. Poner en la fila «antes» los mmol de cada uno (M × mL).
+2. Ver **quién se acaba**: el que hay menos (casi siempre, el fuerte).
+3. La fila «después» va a **Henderson-Hasselbalch**.
+
+#### Paso 3 · Al revés: me dan el pH y la incógnita son los mmol del fuerte
+
+Es lo que más cae. Llamo **y** a los mmol de fuerte que echo:
+
+| | HA | OH⁻ | A⁻ |
+|---|---|---|---|
+| Antes | n | y | 0 |
+| Después | n − y | 0 | y |
+
+$$\text{pH} = pK_a + \log\dfrac{y}{n - y} \quad\Rightarrow\quad \dfrac{y}{n-y} = 10^{\,\text{pH}-pK_a} = r \quad\Rightarrow\quad y = \dfrac{r\,n}{1 + r}$$
+
+**Ejemplo:** 125 mmol de NH₄Cl, quiero pH 9,00 con NaOH (pKa 9,26). r = 10⁻⁰·²⁶ = 0,55 → y = 0,55·125/1,55 = **44,6 mmol** de NaOH (P10-44).
+
+#### Paso 4 · ¿Echo ácido o base? ¿Con qué par me quedo?
+
+- **Calcula primero el pH de lo que tienes.** Si es mayor que el que quieres, echa **ácido** (HCl); si es menor, **base** (NaOH).
+- **Con polipróticos, mira entre qué dos pKa cae el pH que quieres**: ese es el par final. Y cuenta los H que hay que quitar **antes** de llegar a ese par.
+
+**Ejemplo:** Na₂HPO₄ y quiero pH 3,00. El 3,00 está cerca de pKa1 (2,15): el par final es **H₃PO₄/H₂PO₄⁻**. Primero el HCl tiene que pasar **todo** el HPO₄²⁻ a H₂PO₄⁻ (un H por cada uno) y después, **un poco más**, para fabricar H₃PO₄ (P10-30).
+
+#### Paso 5 · Base débil: lo mismo, con el pKa del ácido conjugado
+
+NH₃, aminas (TEA, TMA, Tris): pKa = 14 − pKb. El HCl fabrica BH⁺: B + H₃O⁺ → BH⁺. La sal BH⁺Cl⁻ con NaOH fabrica B: BH⁺ + OH⁻ → B + H₂O.
+
+**Recuerda en tres líneas:**
+1. **El fuerte reacciona del todo** y fabrica la otra forma del par.
+2. **Tabla de mmol** → la fila «después» a Henderson-Hasselbalch.
+3. Si me dan el pH: **y = r·n/(1 + r)**, con r = 10^(pH − pKa).
+
+### Antes de los problemas: las herramientas de cálculo
+
+**1. mmol de fuertes y sus «H» o «OH».** HCl → 1 H⁺. **H₂SO₄ → 2 H⁺** (P10-33). NaOH, KOH → 1 OH⁻. Sólidos: g / M (en mg/mmol). KOH 8,68 g = 8680 mg / 56,11 = 155 mmol.
+
+**2. Disoluciones comerciales** (densidad y riqueza): para pasar a molaridad, 1 L pesa 1000·d gramos, de los que el % es soluto: M = 1000·d·riqueza / M. Ejemplo: HCl 37 %, d = 1,19 → 1000·1,19·0,37/36,5 = **12,06 M**.
+
+**3. Disoluciones isoosmóticas** (Tema 8): «la misma Π que el NaCl al x %» → misma **concentración total de partículas**. NaCl 1 % = 10 g/L / 58,44 = 0,171 M → **0,342 M de partículas** (Na⁺ + Cl⁻). Con eso saco el volumen final: V = mmol de partículas / 0,342.
+
+**4. Diluir no cambia el pH de un tampón**: el cociente base/ácido es el mismo (se diluyen igual los dos). Pero sí cambia la Π.
+
+**5. Partículas del tampón final:** ácido débil + base conjugada + **todos los espectadores** (Na⁺, K⁺, Cl⁻, SO₄²⁻). El fuerte que reacciona deja **su ion espectador** (el Cl⁻ del HCl, el Na⁺ de la NaOH).
+
+### La historia, momento a momento
+
+1. **Lo que tengo.** El débil (o su sal, o un tampón): lo paso a **mmol**. Calculo su pH para saber si tengo que subir o bajar.
+2. **Echo el fuerte (y mmol).** Reacciona **del todo** con la forma del par que le toca: el OH⁻ con el ácido, el H₃O⁺ con la base. Tabla: antes · reacciona · después.
+3. **Lo que queda.** Un tampón con n − y y y (o n + y y m − y). Henderson-Hasselbalch con el pH que me piden → despejo y → mL o g.
+
+**Qué pienso en cada momento:**
+- En **lo que tengo**: ¿qué pH tiene? ¿Subir o bajar? ¿Qué par tendré al final (pKa más cerca del pH)?
+- En **echo el fuerte**: ¿qué especie se come? ¿Hay que pasar antes por otro H (polipróticos)?
+- En **lo que queda**: ¿qué espectadores quedan, para la Π?
+
+[[PLAN
+lo que tengo --[① M × mL]--> n mmol --[② ¿subir o bajar? ¿qué par?]--> NaOH ó HCl --[③ tabla con y]--> n − y · y --[④ H-H con el pH pedido]--> y = r·n/(1 + r) --[⑤ ÷ M  ó  × masa molar]--> !mL ó g
+todas las partículas --[⑥ × R·T]--> !Π
+]]
+
+##### P10-23 · 2ª convocatoria, 1 de julio de 2026 (ej. 6) · KH₂PO₄ + KOH sólido hasta pH 7,00, y su Π a 37 °C
+
+[[SOL 191:636-717]]
+
+[[IMG img/t10_P10-23.svg 100%]]
+
+⚠️ Este examen **no trae la solución del profesor**: el resultado es el mío.
+
+### Los detalles del enunciado
+
+- **«500 mL de KH₂PO₄ 0,800 M»**: 400 mmol de H₂PO₄⁻ (y 400 de K⁺).
+- **«KOH sólido»**: base fuerte. Me piden **gramos** (M = 56,11 g/mol).
+- **«pH 7,00»**: cerca de pKa2 = 7,20 → par **H₂PO₄⁻/HPO₄²⁻**. El KOH le quita el 2.º H al H₂PO₄⁻.
+- **«no modifica el volumen»**: el volumen sigue siendo 500 mL (para la Π).
+- **«presión osmótica… a 37 °C»**: T = 310,15 K.
+
+**Datos:** 400 mmol H₂PO₄⁻ · pKa2 = 7,20 · M(KOH) = 56,11 · V = 500 mL. **Me piden:** g de KOH y Π.
+
+**¿Qué pasa? Momento a momento:**
+- **Momento 1:** KH₂PO₄ solo, anfótero: pH (2,15 + 7,20)/2 = 4,7. Hay que **subir** a 7: base.
+- **Momento 2:** echo y mmol de KOH: H₂PO₄⁻ + OH⁻ → HPO₄²⁻ + H₂O, del todo.
+- **Momento 3:** quedan 400 − y de H₂PO₄⁻ y y de HPO₄²⁻, con pH 7,00.
+
+**Reacción** H₂PO₄⁻ + OH⁻ → HPO₄²⁻ + H₂O
+
+**Lo que vamos a hacer:** Tabla (①). H-H y despejo y (②). A gramos (③). Partículas y Π (④).
+
+[[PLAN
+400 mmol H₂PO₄⁻ + y KOH --[① tabla]--> 400 − y · y --[② y/(400 − y) = 10^−0,20]--> y = 155 mmol --[③ × 56,11]--> !8,68 g
+K⁺ + H₂PO₄⁻ + HPO₄²⁻ --[④ × R·T]--> !Π
+]]
+
+**① Tabla**
+
+| | H₂PO₄⁻ | OH⁻ | HPO₄²⁻ |
+|---|---|---|---|
+| Antes (mmol) | 400 | y | 0 |
+| **Después** | **400 − y** | **0** | **y** |
+
+**② Henderson-Hasselbalch**
+
+$$7{,}00 = 7{,}20 + \log\dfrac{y}{400 - y} \Rightarrow \dfrac{y}{400-y} = 10^{-0{,}20} = 0{,}631 \Rightarrow y = \dfrac{0{,}631\cdot400}{1{,}631} = 154{,}7\ \text{mmol}$$
+
+**③ Gramos:** 154,7 mmol · 56,11 mg/mmol = 8680 mg = **8,68 g de KOH**.
+
+**④ Π** (K⁺ = 400 + 154,7 = 554,7; H₂PO₄⁻ = 245,3; HPO₄²⁻ = 154,7 → 954,7 mmol / 500 mL = 1,909 M; R = 0,08206 atm·L/(mol·K), la constante de los gases)
+
+$$\Pi = 1{,}909\cdot0{,}08206\cdot310{,}15 = 48{,}6\ \text{atm}$$
+
+RESULTADO: **8,68 g de KOH · Π = 48,6 atm**
+
+**Lo que tienes que llevarte:**
+- **KOH sólido = mmol directos** (g/M). Sin volumen que añadir.
+- **El K⁺ del KOH también cuenta en la Π.**
+
+##### P10-24 · Segundo parcial, 18 de diciembre de 2025 (ej. 2) · Tris base + HCl hasta pH 8,00
+
+[[SOL 186:262-371]]
+
+[[IMG img/t10_P10-24.svg 100%]]
+
+⚠️ Este examen **no trae la solución del profesor**: el resultado es el mío.
+
+### Los detalles del enunciado
+
+- **«Tris base… (HOCH₂)₃C-NH₂»**: una amina: **base débil**, como el NH₃.
+- **«100 mL de Tris base 0,80 M»**: 80 mmol.
+- **«HCl 1,5 M»**: fabrica TrisH⁺.
+- **«pKb = 5,94»**: pKa(TrisH⁺) = 14 − 5,94 = **8,06**. (⚠️ En los exámenes de 2012 y 2014 dan pKb = 8,1 para el Tris; usa siempre el del enunciado.)
+- **«a) pH de la disolución de Tris base»**: tipo A (base débil).
+
+**Datos:** 80 mmol Tris · pKb = 5,94 · HCl 1,5 M. **Me piden:** pH inicial y mL de HCl para pH 8,00.
+
+**¿Qué pasa? Momento a momento:**
+- **Momento 1:** Tris solo, base débil → pH ≈ 11. Hay que **bajar** a 8: HCl.
+- **Momento 2:** Tris + H₃O⁺ → TrisH⁺ + H₂O, del todo.
+- **Momento 3:** 80 − y de Tris y y de TrisH⁺ con pH 8,00 (casi mitad y mitad, porque 8,00 ≈ 8,06).
+
+**Reacción** Tris + H₃O⁺ → TrisH⁺ + H₂O
+
+**Lo que vamos a hacer:** pH de la base débil (①). Tabla y H-H (②). mL de HCl (③).
+
+[[PLAN
+Tris 0,80 M --[① x = √(Kb·c)]--> !pH 10,98
+80 mmol Tris + y HCl --[② (80 − y)/y = 10^(8,00 − 8,06)]--> y = 42,8 mmol --[③ ÷ 1,5 M]--> !mL HCl
+]]
+
+**① pH del Tris** (Kb = 10⁻⁵·⁹⁴ = 1,15·10⁻⁶; atajo)
+
+$$x = \sqrt{1{,}15\cdot10^{-6}\cdot0{,}80} = 9{,}58\cdot10^{-4}\ \text{M} \Rightarrow \text{pOH} = 3{,}02 \quad \text{pH} = 10{,}98$$
+
+**② H-H** (base = Tris, ácido = TrisH⁺)
+
+$$8{,}00 = 8{,}06 + \log\dfrac{80 - y}{y} \Rightarrow \dfrac{80-y}{y} = 10^{-0{,}06} = 0{,}871 \Rightarrow y = \dfrac{80}{1{,}871} = 42{,}8\ \text{mmol}$$
+
+**③ mL de HCl:** 42,8 / 1,5 = **28,5 mL**.
+
+RESULTADO: **a) pH = 10,98 · b) 28,5 mL de HCl 1,5 M**
+
+**Lo que tienes que llevarte:**
+- **Base débil + HCl**: la base va arriba del log (n − y) y el ácido conjugado abajo (y).
+
+##### P10-25 · 3ª convocatoria, 16 de octubre de 2025 (ej. 5) · K₂HPO₄ + HCl: pH antes y después, y su Π
+
+[[SOL 183:172-304]]
+
+[[IMG img/t10_P10-25.svg 100%]]
+
+### Los detalles del enunciado
+
+- **«100 mL de K₂HPO₄ 0,500 M»**: 50 mmol de HPO₄²⁻ (anfótero entre pKa2 y pKa3) y 100 mmol de K⁺.
+- **«antes y después de añadir 20,0 mL de HCl 0,90 M»**: 18 mmol de H₃O⁺ → fabrica H₂PO₄⁻. Par final: pKa2.
+- **«presión osmótica… tras la adición»**: 120 mL; cuentan K⁺, Cl⁻, HPO₄²⁻ y H₂PO₄⁻.
+
+**Datos:** 50 mmol HPO₄²⁻ · 18 mmol HCl · V final 120 mL · pKa2 = 7,20 · pKa3 = 12,38. **Me piden:** pH antes y después, y Π.
+
+**¿Qué pasa? Momento a momento:**
+- **Momento 1:** HPO₄²⁻ solo: anfótero entre pKa2 y pKa3.
+- **Momento 2:** 18 mmol de H₃O⁺: HPO₄²⁻ + H₃O⁺ → H₂PO₄⁻ + H₂O, del todo.
+- **Momento 3:** 32 mmol de HPO₄²⁻ y 18 de H₂PO₄⁻: tampón.
+
+**Reacción** HPO₄²⁻ + H₃O⁺ → H₂PO₄⁻ + H₂O
+
+**Lo que vamos a hacer:** Anfótero (①). Tabla (②). H-H (③). Partículas y Π (④).
+
+[[PLAN
+HPO₄²⁻ --[① (pKa2 + pKa3)/2]--> !pH 9,79
+50 HPO₄²⁻ + 18 H₃O⁺ --[② tabla]--> 32 · 18 --[③ H-H pKa2]--> !pH 7,45
+K⁺ 100 + Cl⁻ 18 + 32 + 18 --[④ ÷ 120 mL × R·T]--> !Π
+]]
+
+**① pH inicial** (el HPO₄²⁻ está entre el 2.º y el 3.er H)
+
+$$\text{pH} = \dfrac{7{,}20 + 12{,}38}{2} = 9{,}79$$
+
+**② Tabla:** 50 − 18 = **32 mmol de HPO₄²⁻** y **18 mmol de H₂PO₄⁻**.
+
+**③ pH final**
+
+$$\text{pH} = 7{,}20 + \log\dfrac{32}{18} = 7{,}20 + 0{,}25 = 7{,}45$$
+
+**④ Π** (100 + 18 + 32 + 18 = 168 mmol / 120 mL = 1,40 M; R = 0,08206 atm·L/(mol·K), la constante de los gases)
+
+$$\Pi = 1{,}40\cdot0{,}08206\cdot298{,}15 = 34\ \text{atm}$$
+
+RESULTADO: **pH inicial 9,79 · pH final 7,45 · Π = 34 atm**
+
+**Lo que tienes que llevarte:**
+- **HPO₄²⁻ solo: media de pKa2 y pKa3** (no de pKa1 y pKa2).
+- En la Π: **K⁺, Cl⁻ y las dos formas del fosfato**.
+
+##### P10-26 · 2ª convocatoria, 4 de julio de 2025 (ej. 3) · Trietilamina + HCl: pH 11,0 con 0,050 M de tampón, y su Π
+
+[[SOL 181:393-522]]
+
+[[IMG img/t10_P10-26.svg 100%]]
+
+### Los detalles del enunciado
+
+- **«500 mL… pH 11,0… concentración total de buffer (base y ácido conjugado) 0,050 M»**: en total, Et₃N + Et₃NH⁺ = 0,050·500 = **25 mmol**.
+- **«Et₃N 0,200 M y HCl 2,0 M»**: **todo** el tampón sale de la Et₃N (el HCl solo convierte una parte en Et₃NH⁺). Así que la Et₃N tiene que aportar los 25 mmol.
+- **«pKb(Et₃N) = 3,25»**: pKa = 14 − 3,25 = **10,75**.
+- **«presión osmótica»**: Et₃N + Et₃NH⁺ + Cl⁻.
+
+**Datos:** 25 mmol de tampón en 500 mL · pKa 10,75 · Et₃N 0,200 M · HCl 2,0 M. **Me piden:** mL de cada una y Π.
+
+**¿Qué pasa? Momento a momento:**
+- **Momento 1:** tomo 25 mmol de Et₃N.
+- **Momento 2:** echo y mmol de HCl: Et₃N + H₃O⁺ → Et₃NH⁺ + H₂O.
+- **Momento 3:** 25 − y de Et₃N y y de Et₃NH⁺ (+ y de Cl⁻), con pH 11,0.
+
+**Reacción** Et₃N + H₃O⁺ → Et₃NH⁺ + H₂O
+
+**Lo que vamos a hacer:** Volumen de Et₃N (①). H-H para y (②). Volumen de HCl (③). Π (④).
+
+[[PLAN
+25 mmol --[① ÷ 0,200 M]--> !125 mL Et₃N --[② (25 − y)/y = 10^(11,0 − 10,75)]--> y = 9,0 mmol --[③ ÷ 2,0 M]--> !4,5 mL HCl
+16 + 9 + 9 mmol / 500 mL --[④ × R·T]--> !Π
+]]
+
+**① Et₃N:** 25 mmol / 0,200 M = **125 mL**.
+
+**② H-H**
+
+$$\dfrac{25 - y}{y} = 10^{11{,}0-10{,}75} = 1{,}778 \Rightarrow y = \dfrac{25}{2{,}778} = 9{,}0\ \text{mmol}$$
+
+**③ HCl:** 9,0 / 2,0 = **4,5 mL**.
+
+**④ Π** (Et₃N 16,0 + Et₃NH⁺ 9,0 + Cl⁻ 9,0 = 34 mmol / 500 mL = 0,068 M; R = 0,08206 atm·L/(mol·K), la constante de los gases)
+
+$$\Pi = 0{,}068\cdot0{,}08206\cdot298{,}15 = 1{,}7\ \text{atm}$$
+
+RESULTADO: **125 mL de Et₃N 0,200 M + 4,5 mL de HCl 2,0 M (y agua hasta 500 mL) · Π = 1,7 atm**
+
+**Lo que tienes que llevarte:**
+- **«Concentración total de tampón»** = base + ácido conjugado. Si solo tienes una de las dos sustancias, **toda** sale de ella.
+
+##### P10-27 · Segundo parcial, 19 de diciembre de 2024 (ej. 4) · NaHCO₃ a pH 6,70 y agua hasta la Π del NaCl 1 %
+
+[[SOL 177:513-619]]
+
+[[IMG img/t10_P10-27.svg 100%]]
+
+### Los detalles del enunciado
+
+- **«100 mL de NaHCO₃ 0,450 M»**: 45 mmol de HCO₃⁻ (anfótero: pH ≈ 8,3).
+- **«pH 6,70»**: cerca de **pKa1 = 6,35** → par H₂CO₃/HCO₃⁻. Hay que **bajar**: **HCl**.
+- **«luego agua hasta que tenga la misma presión osmótica que una disolución de NaCl al 1,0 %»**: misma concentración de partículas: 10 g/L / 58,443 = 0,1711 M × 2 = **0,342 M**.
+- **«¿Qué volúmenes se necesitan?»**: de HCl y de agua.
+
+**Datos:** 45 mmol HCO₃⁻ · pKa1 = 6,35 · HCl 0,500 M · 0,342 M de partículas. **Me piden:** mL de HCl y de agua.
+
+**¿Qué pasa? Momento a momento:**
+- **Momento 1:** HCO₃⁻ solo, pH 8,3. Hay que bajar.
+- **Momento 2:** HCO₃⁻ + H₃O⁺ → H₂CO₃ + H₂O, del todo.
+- **Momento 3:** tampón H₂CO₃/HCO₃⁻; después añado agua (el pH no cambia) hasta tener 0,342 M de partículas.
+
+**Reacción** HCO₃⁻ + H₃O⁺ → H₂CO₃ + H₂O
+
+**Lo que vamos a hacer:** H-H para y (①). mL de HCl (②). Partículas (③). Volumen final y agua (④).
+
+[[PLAN
+45 mmol HCO₃⁻ + y HCl --[① (45 − y)/y = 10^0,35]--> y = 13,9 mmol --[② ÷ 0,500]--> !27,8 mL HCl
+Na⁺ + Cl⁻ + HCO₃⁻ + H₂CO₃ --[③ suma]--> 103,9 mmol --[④ ÷ 0,342 M]--> 304 mL --[− 100 − 28]--> !agua
+]]
+
+**① H-H** (base = HCO₃⁻, ácido = H₂CO₃)
+
+$$\dfrac{45 - y}{y} = 10^{6{,}70-6{,}35} = 2{,}239 \Rightarrow y = \dfrac{45}{3{,}239} = 13{,}9\ \text{mmol}$$
+
+**② HCl:** 13,9 / 0,500 = **27,8 mL ≈ 28 mL**.
+
+**③ Partículas:** Na⁺ 45 + Cl⁻ 13,9 + HCO₃⁻ 31,1 + H₂CO₃ 13,9 = **103,9 mmol**.
+
+**④ Volumen final** (para que sean 0,342 M)
+
+$$V = \dfrac{103{,}9\ \text{mmol}}{0{,}342\ \text{M}} = 304\ \text{mL} \qquad \text{agua} = 304 - 100 - 27{,}8 = 176\ \text{mL}$$
+
+RESULTADO: **28 mL de HCl 0,500 M y ≈ 180 mL de agua**
+
+**Lo que tienes que llevarte:**
+- **Isoosmótico = misma concentración de partículas.** Divide los mmol de partículas entre esa concentración y tienes el volumen.
+- **Diluir no cambia el pH de un tampón.**
+
+##### P10-28 · Segundo parcial, 21 de diciembre de 2023 (ej. 4) · Ácido cítrico + NaOH hasta pH 5,00, y su Π
+
+[[SOL 168:490-610]]
+
+[[IMG img/t10_P10-28.svg 100%]]
+
+### Los detalles del enunciado
+
+- **«500,0 mL de ácido cítrico (CitH₃) 0,100 M»**: 50 mmol de un ácido **triprótico**.
+- **«NaOH 2,0 M… pH de 5,00»**: con pKa 3,15 · 4,77 · 6,39, el 5,00 cae **entre pKa2 y pKa3**, cerca de **pKa2** → par final **H₂Cit⁻/HCit²⁻**.
+- **Para llegar ahí**: la NaOH primero quita **todo** el 1.er H (50 mmol: H₃Cit → H₂Cit⁻) y luego **parte** del 2.º.
+- **«calcula solo las concentraciones de las especies más significativas»**: para la Π: Na⁺, H₂Cit⁻ y HCit²⁻.
+
+**Datos:** 50 mmol H₃Cit · pKa2 = 4,77 · NaOH 2,0 M. **Me piden:** mL de NaOH y Π.
+
+**¿Qué pasa? Momento a momento:**
+- **Momento 1:** ácido cítrico solo.
+- **Momento 2:** los primeros 50 mmol de OH⁻ pasan todo a H₂Cit⁻. Los siguientes y mmol pasan parte a HCit²⁻.
+- **Momento 3:** tampón H₂Cit⁻/HCit²⁻ a pH 5,00.
+
+**Reacción** H₃Cit + OH⁻ → H₂Cit⁻ + H₂O · H₂Cit⁻ + OH⁻ → HCit²⁻ + H₂O
+
+**Lo que vamos a hacer:** Primer H entero (①). Segundo H, con H-H (②). NaOH total y volumen (③). Concentraciones y Π (④).
+
+[[PLAN
+50 mmol H₃Cit --[① 50 mmol OH⁻]--> 50 H₂Cit⁻ --[② y/(50 − y) = 10^0,23]--> y = 31,5 --[③ 81,5 mmol ÷ 2,0]--> !40,7 mL
+Na⁺ + H₂Cit⁻ + HCit²⁻ / 540,7 mL --[④ × R·T]--> !Π
+]]
+
+**① Primer H:** 50 mmol de NaOH → 50 mmol de H₂Cit⁻.
+
+**② Segundo H** (base = HCit²⁻, ácido = H₂Cit⁻)
+
+$$\dfrac{y}{50 - y} = 10^{5{,}00-4{,}77} = 1{,}698 \Rightarrow y = \dfrac{1{,}698\cdot50}{2{,}698} = 31{,}5\ \text{mmol}$$
+
+**③ NaOH total:** 50 + 31,5 = 81,5 mmol → /2,0 M = **40,7 mL**. Volumen final: 540,7 mL.
+
+**④ Π:** [Na⁺] = 81,5/540,7 = 0,151 M; [H₂Cit⁻] = 18,5/540,7 = 0,034 M; [HCit²⁻] = 31,5/540,7 = 0,058 M. Total 0,243 M (R = 0,08206 atm·L/(mol·K), la constante de los gases):
+
+$$\Pi = 0{,}243\cdot0{,}08206\cdot298{,}15 = 5{,}9\ \text{atm}$$
+
+RESULTADO: **40,7 mL de NaOH 2,0 M · Π = 5,9 atm**
+
+**Lo que tienes que llevarte:**
+- **Poliprótico:** para llegar a un par, **primero se quitan enteros los H anteriores**. NaOH total = n (por cada H completo) + y.
+
+##### P10-29 · 2ª convocatoria, 7 de julio de 2023 (ej. 3) · NaH₂PO₄ + Na₂HPO₄ llevado a pH 7,0, y su Π
+
+[[SOL 162:486-599]]
+
+[[IMG img/t10_P10-29.svg 100%]]
+
+### Los detalles del enunciado
+
+- **«250 mL de NaH₂PO₄ 0,120 M con 150 mL de Na₂HPO₄ 0,280 M»**: 30 mmol H₂PO₄⁻ + 42 mmol HPO₄²⁻ → ya es un tampón (pKa2 = 7,21).
+- **«¿NaOH 6 M o HCl 6 M… para pH 7,0?»**: primero, el pH que tiene.
+- **«pKa del H₃PO₄: 2,12, 7,21, 12,67»**: ⚠️ valores un poco distintos de otros exámenes; uso estos.
+
+**Datos:** 30 mmol H₂PO₄⁻ · 42 mmol HPO₄²⁻ · 400 mL · pKa2 = 7,21. **Me piden:** qué y cuánto añadir, y Π.
+
+**¿Qué pasa? Momento a momento:**
+- **Momento 1:** tampón con pH 7,36. Quiero 7,0: **bajar** → **HCl**.
+- **Momento 2:** HPO₄²⁻ + H₃O⁺ → H₂PO₄⁻ + H₂O.
+- **Momento 3:** 42 − y de HPO₄²⁻ y 30 + y de H₂PO₄⁻.
+
+**Reacción** HPO₄²⁻ + H₃O⁺ → H₂PO₄⁻ + H₂O
+
+**Lo que vamos a hacer:** pH de partida (①). H-H para y (②). mL de HCl (③). Π (④).
+
+[[PLAN
+30 + 42 mmol --[① H-H]--> 7,36 > 7,0 → HCl --[② (42 − y)/(30 + y) = 10^−0,21]--> y = 14,5 mmol --[③ ÷ 6 M]--> !2,4 mL
+Na⁺ 114 + Cl⁻ 14,5 + 72 fosfato / 402,4 mL --[④ × R·T]--> !Π
+]]
+
+**① pH inicial:** 7,21 + log (42/30) = 7,21 + 0,15 = **7,36** → hay que bajar.
+
+**② H-H**
+
+$$\dfrac{42 - y}{30 + y} = 10^{-0{,}21} = 0{,}617 \Rightarrow 42 - y = 18{,}5 + 0{,}617\,y \Rightarrow y = 14{,}5\ \text{mmol}$$
+
+**③ HCl:** 14,5 / 6 = **2,4 mL**.
+
+**④ Π:** Na⁺ = 30 + 2·42 = 114 mmol; Cl⁻ 14,5; fosfatos 30 + 42 = 72 → 200,5 mmol / 402,4 mL = 0,498 M (R = 0,08206 atm·L/(mol·K), la constante de los gases):
+
+$$\Pi = 0{,}498\cdot0{,}08206\cdot298{,}15 = 12{,}2\ \text{atm}$$
+
+RESULTADO: **2,4 mL de HCl 6 M · Π = 12,2 atm** (el profesor: 12,3)
+
+**Lo que tienes que llevarte:**
+- **Antes de decidir HCl o NaOH, calcula el pH que tienes.**
+- Los fosfatos totales no cambian con el HCl (solo cambia la forma); se suman el Cl⁻ que entra.
+
+##### P10-30 · Segundo parcial, 22 de diciembre de 2022 (ej. 2) · Na₂HPO₄ + HCl hasta pH 3,00
+
+[[SOL 158:290-365]]
+
+[[IMG img/t10_P10-30.svg 100%]]
+
+### Los detalles del enunciado
+
+- **«250 mL de Na₂HPO₄ 0,300 M»**: 75 mmol de HPO₄²⁻ (anfótero: pH (7,20 + 12,38)/2 = 9,79).
+- **«HCl 2,0 M… pH 3,00»**: 3,00 está cerca de **pKa1 = 2,15** → par **H₃PO₄/H₂PO₄⁻**. ¡Hay que pasar **dos** H!
+- **La trampa:** si usas pKa2 te sale un disparate. Primero el HCl pasa **todo** a H₂PO₄⁻ (75 mmol) y luego un poco más a H₃PO₄.
+
+**Datos:** 75 mmol HPO₄²⁻ · pKa1 = 2,15 · HCl 2,0 M. **Me piden:** pH inicial y mL de HCl.
+
+**¿Qué pasa? Momento a momento:**
+- **Momento 1:** HPO₄²⁻ solo, pH 9,79.
+- **Momento 2:** 75 mmol de HCl: todo a H₂PO₄⁻ (pH ≈ 4,7: aún no).
+- **Momento 3:** z mmol más: H₂PO₄⁻ + H₃O⁺ → H₃PO₄. Tampón pKa1 a pH 3,00.
+
+**Reacción** HPO₄²⁻ + H₃O⁺ → H₂PO₄⁻ + H₂O · H₂PO₄⁻ + H₃O⁺ → H₃PO₄ + H₂O
+
+**Lo que vamos a hacer:** pH inicial (①). Primer paso entero (②). H-H con pKa1 (③). Total y mL (④).
+
+[[PLAN
+HPO₄²⁻ --[① (pKa2 + pKa3)/2]--> !pH 9,79
+75 mmol --[② 75 mmol HCl]--> 75 H₂PO₄⁻ --[③ (75 − z)/z = 10^0,85]--> z = 9,3 --[④ 84,3 ÷ 2,0]--> !42,1 mL
+]]
+
+**① pH inicial:** (7,20 + 12,38)/2 = **9,79**.
+
+**② Primer paso:** 75 mmol de HCl → 75 mmol de H₂PO₄⁻.
+
+**③ Segundo paso** (base = H₂PO₄⁻, ácido = H₃PO₄)
+
+$$\dfrac{75 - z}{z} = 10^{3{,}00-2{,}15} = 7{,}08 \Rightarrow z = \dfrac{75}{8{,}08} = 9{,}3\ \text{mmol}$$
+
+**④ HCl total:** 75 + 9,3 = 84,3 mmol → /2,0 M = **42,1 mL**.
+
+RESULTADO: **pH inicial 9,79 · 42,1 mL de HCl 2,0 M**
+
+**Lo que tienes que llevarte:**
+- **Mira dónde cae el pH pedido entre los pKa**: ese es el par final. Los H anteriores se pasan **enteros**.
+
+##### P10-31 · Segunda convocatoria, 13 de septiembre de 2022 (ej. 5) · Ácido cítrico: pH y NaOH para pH 5,0
+
+[[SOL 152:68-168]]
+
+[[IMG img/t10_P10-31.svg 100%]]
+
+### Los detalles del enunciado
+
+- **«250,0 mL de ácido cítrico 0,1250 M»**: 31,25 mmol.
+- **«Ka1 = 7,4·10⁻⁴, Ka2 = 1,7·10⁻⁵, Ka3 = 4,0·10⁻⁷»**: pKa 3,13 · 4,77 · 6,40.
+- **«pH de la disolución inicial»**: ácido débil con Ka1 (100·Ka1 = 0,074 < 0,125, pero α ≈ 7 %: segundo grado).
+- **«NaOH 1,50 M… pH 5,0»**: como el P10-28: el 1.er H entero, el 2.º en parte.
+
+**Datos:** 31,25 mmol · Ka1, Ka2, Ka3 · NaOH 1,50 M. **Me piden:** pH inicial y mL de NaOH.
+
+**¿Qué pasa? Momento a momento:** igual que el P10-28: primero todo a H₂Cit⁻, luego parte a HCit²⁻.
+
+**Reacción** H₃Cit + OH⁻ → H₂Cit⁻ + H₂O · H₂Cit⁻ + OH⁻ → HCit²⁻ + H₂O
+
+**Lo que vamos a hacer:** pH inicial (①). Primer H (②). Segundo H con H-H (③). mL (④).
+
+[[PLAN
+H₃Cit 0,125 M --[① 2.º grado con Ka1]--> !pH 2,03
+31,25 mmol --[② 31,25 OH⁻]--> H₂Cit⁻ --[③ y/(31,25 − y) = 10^0,23]--> y = 19,7 --[④ 50,9 ÷ 1,50]--> !mL NaOH
+]]
+
+**① pH inicial**
+
+$$x = \dfrac{-7{,}4\cdot10^{-4} + \sqrt{(7{,}4\cdot10^{-4})^2 + 4\cdot7{,}4\cdot10^{-4}\cdot0{,}1250}}{2} = 9{,}26\cdot10^{-3}\ \text{M} \Rightarrow \text{pH} = 2{,}03$$
+
+**② Primer H:** 31,25 mmol de NaOH.
+
+**③ Segundo H**
+
+$$\dfrac{y}{31{,}25 - y} = 10^{5{,}0 - 4{,}77} = 1{,}70 \Rightarrow y = 19{,}7\ \text{mmol}$$
+
+**④ NaOH total:** 31,25 + 19,7 = 50,9 mmol → /1,50 M = **33,9 mL**.
+
+⚠️ **El profesor da 36,80 mL y no me sale.** Con los Ka del enunciado, ni con Henderson-Hasselbalch (33,9 mL) ni con la cuenta exacta con las tres Ka (34,5 mL) se llega a 36,8. Para 36,8 mL (55,2 mmol) haría falta un pKa2 de 4,48. Probablemente hay una errata en la solución; en el examen, plantea como aquí.
+
+RESULTADO: **a) pH = 2,03 (prof. 2,02) · b) 33,9 mL de NaOH 1,50 M (el profesor da 36,80 mL ⚠️)**
+
+**Lo que tienes que llevarte:**
+- El mismo esquema que el P10-28. Si tu número no coincide con la solución, **revisa el planteamiento**; si el planteamiento está bien, quédate con él.
+
+##### P10-32 · Primera convocatoria, 20 de enero de 2022 (ej. 2) · TRIS + HCl y dilución hasta la Π del NaCl 0,1 %
+
+[[SOL 148:512-641]]
+
+[[IMG img/t10_P10-32.svg 100%]]
+
+### Los detalles del enunciado
+
+- **«1,00 mL de HCl 2,0 M a 250,0 mL de TRIS 0,100 M»**: 2,0 mmol de H₃O⁺ y 25,0 mmol de TRIS.
+- **«TRIS… pKb = 8,06»**: ⚠️ aquí dan pKb = 8,06 (en otros exámenes, 5,94 o 5,91). Uso el del enunciado: pKa = 5,94.
+- **«qué dilución… misma presión osmótica que NaCl 0,1 %»**: 1 g/L / 58,442 = 0,01711 M → 0,0342 M de partículas.
+- **«qué pH tendría»**: diluir no cambia el pH de un tampón.
+
+**Datos:** 25,0 mmol TRIS · 2,0 mmol HCl · 251 mL · pKa 5,94 · 0,0342 M. **Me piden:** veces que hay que diluir y pH.
+
+**¿Qué pasa? Momento a momento:**
+- **Momento 1:** TRIS solo.
+- **Momento 2:** 2,0 mmol de HCl → 2,0 de TRISH⁺; quedan 23,0 de TRIS.
+- **Momento 3:** tampón en 251 mL, demasiado concentrado en partículas: hay que diluir.
+
+**Reacción** TRIS + H₃O⁺ → TRISH⁺ + H₂O
+
+**Lo que vamos a hacer:** Tabla (①). pH (②). Partículas (③). Comparo con la del NaCl (④).
+
+[[PLAN
+25,0 TRIS + 2,0 HCl --[① tabla]--> 23,0 · 2,0 · Cl⁻ 2,0 --[② H-H]--> !pH 7,00
+27,0 mmol / 251 mL --[③]--> 0,1076 M --[④ ÷ 0,0342]--> !×3,14
+]]
+
+**① Tabla:** 23,0 mmol de TRIS, 2,0 de TRISH⁺ y 2,0 de Cl⁻.
+
+**② pH**
+
+$$\text{pH} = 5{,}94 + \log\dfrac{23{,}0}{2{,}0} = 5{,}94 + 1{,}06 = 7{,}00$$
+
+**③ Partículas:** 27,0 mmol / 251 mL = **0,1076 M**.
+
+**④ Dilución:** 0,1076 / 0,0342 = **3,14 veces**. El pH sigue en 7,00.
+
+RESULTADO: **diluir 3,14 veces · pH = 7,00**
+
+**Lo que tienes que llevarte:**
+- ⚠️ Fíjate en que 23/2 = 11,5 está **fuera** del 0,1-10 de la diap. 25: H-H justo en el límite. El profesor lo usa igual.
+
+##### P10-33 · Segundo parcial, 13 de enero de 2022 (ej. 2) · Carbonato + bicarbonato llevado a pH 9,50 con H₂SO₄
+
+[[SOL 143:335-439]]
+
+[[IMG img/t10_P10-33.svg 100%]]
+
+### Los detalles del enunciado
+
+- **«250,0 mL de carbonato sódico 0,100 M y otra de hidrogenocarbonato 0,150 M»**: 25,0 mmol CO₃²⁻ + 37,5 mmol HCO₃⁻: tampón pKa2.
+- **«H₂SO₄ 1,00 M o Ca(OH)₂ 1,00 M… pH 9,50»**: el pH de la mezcla es 10,15 → **bajar** → **H₂SO₄**.
+- **¡Cada H₂SO₄ da 2 H⁺!** (los dos H del sulfúrico se consideran fuertes aquí).
+
+**Datos:** 25,0 mmol CO₃²⁻ · 37,5 mmol HCO₃⁻ · pKa2 = 10,33 · H₂SO₄ 1,00 M. **Me piden:** pH y mL.
+
+**¿Qué pasa? Momento a momento:**
+- **Momento 1:** tampón, pH 10,15.
+- **Momento 2:** y mmol de H₃O⁺: CO₃²⁻ + H₃O⁺ → HCO₃⁻ + H₂O.
+- **Momento 3:** 25,0 − y de CO₃²⁻ y 37,5 + y de HCO₃⁻.
+
+**Reacción** CO₃²⁻ + H₃O⁺ → HCO₃⁻ + H₂O
+
+**Lo que vamos a hacer:** pH (①). H-H para y (②). H₂SO₄ = y/2 (③).
+
+[[PLAN
+25,0 + 37,5 mmol --[① H-H]--> !pH 10,15 --[② (25 − y)/(37,5 + y) = 10^−0,83]--> y = 16,9 mmol H⁺ --[③ ÷ 2 ÷ 1,00 M]--> !8,5 mL H₂SO₄
+]]
+
+**① pH:** 10,33 + log (25,0/37,5) = 10,33 − 0,18 = **10,15**.
+
+**② H-H**
+
+$$\dfrac{25{,}0 - y}{37{,}5 + y} = 10^{-0{,}83} = 0{,}148 \Rightarrow 25{,}0 - y = 5{,}55 + 0{,}148\,y \Rightarrow y = 16{,}9\ \text{mmol}$$
+
+**③ H₂SO₄:** 16,9 / 2 = 8,47 mmol → **8,5 mL** de H₂SO₄ 1,00 M.
+
+RESULTADO: **pH = 10,15 · 8,5 mL de H₂SO₄ 1,00 M**
+
+**Lo que tienes que llevarte:**
+- **H₂SO₄ → 2 H⁺; Ca(OH)₂ → 2 OH⁻.** Divide entre 2 al final.
+
+##### P10-34 · Segunda convocatoria, 14 de septiembre de 2021 (ej. 3) · Trietilamina + HCl: pH, Π, y HCl hasta pH 10
+
+[[SOL 136:670-762]]
+
+[[IMG img/t10_P10-34.svg 100%]]
+
+### Los detalles del enunciado
+
+- **«100,0 mL de trietilamina 0,200 M (Kb = 5,2·10⁻⁴)»**: 20 mmol de base débil; pKb = 3,28 → pKa = **10,72**.
+- **«100,0 mL de HCl 0,160 M»**: 16 mmol: se come 16 de TEA.
+- **«pH y presión osmótica»**: tampón con 4 de TEA y 16 de TEAH⁺ en 200 mL.
+- **«mL de HCl 1,0 M para pH 10,00»**: un poquito más de HCl.
+
+**Datos:** 20 mmol TEA · 16 mmol HCl · 200 mL · pKa 10,72. **Me piden:** pH, Π, mL de HCl.
+
+**¿Qué pasa? Momento a momento:** el HCl convierte 16 de los 20 TEA en TEAH⁺ → tampón con mucho ácido → pH < pKa. Luego un poco más de HCl.
+
+**Reacción** TEA + H₃O⁺ → TEAH⁺ + H₂O
+
+**Lo que vamos a hacer:** Tabla (①). pH (②). Π (③). H-H para la nueva y (④).
+
+[[PLAN
+20 TEA + 16 HCl --[① tabla]--> 4 · 16 · Cl⁻ 16 --[② H-H]--> !pH 10,11
+36 mmol / 200 mL --[③ × R·T]--> !Π
+(4 − y)/(16 + y) = 10^−0,72 --[④]--> !0,8 mL
+]]
+
+**① Tabla:** 4 mmol de TEA, 16 de TEAH⁺ y 16 de Cl⁻.
+
+**② pH:** 10,72 + log (4/16) = 10,72 − 0,60 = **10,11**. ⚠️ (4/16 = 0,25 está dentro del 0,1-10, pero el TEA está a 0,02 M y 100·Ka es pequeño: H-H vale.)
+
+**③ Π** (36 mmol / 200 mL = 0,180 M; R = 0,08206 atm·L/(mol·K), la constante de los gases)
+
+$$\Pi = 0{,}180\cdot0{,}08206\cdot298{,}15 = 4{,}40\ \text{atm}$$
+
+**④ HCl para pH 10,00**
+
+$$\dfrac{4 - y}{16 + y} = 10^{10{,}00-10{,}72} = 0{,}192 \Rightarrow y = \dfrac{4 - 3{,}07}{1{,}192} = 0{,}77\ \text{mmol} \Rightarrow 0{,}77\ \text{mL de HCl 1,0 M} \approx 800\ \mu\text{L}$$
+
+RESULTADO: **a) pH 10,11; Π = 4,40 atm · b) ≈ 800 μL de HCl 1,0 M**
+
+**Lo que tienes que llevarte:**
+- **Base débil + HCl en menor cantidad = tampón.** Y para afinar el pH, otra tabla con los mmol de «después».
+
+##### P10-35 · Segundo parcial, 27 de enero de 2021 (ej. 3) · Na₂HPO₄ hasta pH 7,00: ¿HCl o NaOH?
+
+[[SOL 129:422-526]]
+
+[[IMG img/t10_P10-35.svg 100%]]
+
+### Los detalles del enunciado
+
+- **«100,0 mL de Na₂HPO₄ 0,200 M»**: 20,0 mmol de HPO₄²⁻, pH (7,20 + 12,38)/2 = 9,79.
+- **«pH 7,00… HCl 1 M o NaOH 1 M»**: hay que **bajar**: HCl. Par final: H₂PO₄⁻/HPO₄²⁻ (pKa2).
+
+**Datos:** 20,0 mmol HPO₄²⁻ · pKa2 = 7,20 · HCl 1 M. **Me piden:** mL de HCl.
+
+**¿Qué pasa? Momento a momento:** HPO₄²⁻ solo (9,79) → el HCl fabrica H₂PO₄⁻ → a pH 7,00 hay algo más de H₂PO₄⁻ que de HPO₄²⁻.
+
+**Reacción** HPO₄²⁻ + H₃O⁺ → H₂PO₄⁻ + H₂O
+
+**Lo que vamos a hacer:** ¿Subir o bajar? (①). H-H para y (②). mL (③).
+
+[[PLAN
+HPO₄²⁻ (pH 9,79) --[① bajar → HCl]--> 20,0 − y · y --[② (20,0 − y)/y = 10^−0,20]--> y = 12,3 mmol --[③ ÷ 1 M]--> !12,3 mL
+]]
+
+**① ¿Qué añado?** pH 9,79 > 7,00 → **HCl**.
+
+**② H-H**
+
+$$\dfrac{20{,}0 - y}{y} = 10^{-0{,}20} = 0{,}631 \Rightarrow y = \dfrac{20{,}0}{1{,}631} = 12{,}3\ \text{mmol}$$
+
+**③ mL:** 12,3 mL de HCl 1 M.
+
+RESULTADO: **12,3 mL de HCl 1 M**
+
+**Lo que tienes que llevarte:**
+- **pH pedido < pKa → más ácido que base** en el tampón final (aquí 12,3 frente a 7,7).
+
+##### P10-36 · 2ª convocatoria, 11 de septiembre de 2020 (ej. 5) y 3ª convocatoria, 1 de diciembre de 2020 (ej. 5) · (NH₄)₂SO₄ + NH₃: pH, y HCl 12 M hasta pH 9
+
+[[SOL 123:451-555]]
+
+[[IMG img/t10_P10-36.svg 100%]]
+
+### Los detalles del enunciado
+
+- **«4,05 g de (NH₄)₂SO₄»**: 4,05/132,139 = 30,65 mmol de sal → **61,3 mmol de NH₄⁺** (¡dos por fórmula!).
+- **«1,68 g de NH₃»**: 1,68/17,031 = **98,6 mmol**.
+- **«pKb(NH₃) = 4,74»**: pKa(NH₄⁺) = 9,26.
+- **«HCl 12 M… pH 9,00»**: el HCl fabrica NH₄⁺ a partir de NH₃.
+
+**Datos:** 98,6 mmol NH₃ · 61,3 mmol NH₄⁺ · pKa 9,26 · HCl 12 M. **Me piden:** pH y mL de HCl.
+
+**¿Qué pasa? Momento a momento:** ya es un tampón (NH₃ + NH₄⁺); el HCl baja el pH de 9,47 a 9,00 convirtiendo NH₃ en NH₄⁺.
+
+**Reacción** NH₃ + H₃O⁺ → NH₄⁺ + H₂O
+
+**Lo que vamos a hacer:** mmol (①). pH (②). H-H con y (③). mL (④).
+
+[[PLAN
+4,05 g y 1,68 g --[① g/M]--> NH₄⁺ 61,3 · NH₃ 98,6 mmol --[② H-H]--> !pH 9,47 --[③ (98,6 − y)/(61,3 + y) = 10^−0,26]--> y = 41,9 --[④ ÷ 12 M]--> !3,49 mL
+]]
+
+**① mmol:** NH₄⁺ = 2·30,65 = 61,3 mmol; NH₃ = 98,6 mmol.
+
+**② pH:** 9,26 + log (98,6/61,3) = 9,26 + 0,21 = **9,47**.
+
+**③ H-H para pH 9,00**
+
+$$\dfrac{98{,}6 - y}{61{,}3 + y} = 10^{-0{,}26} = 0{,}550 \Rightarrow 98{,}6 - y = 33{,}7 + 0{,}550\,y \Rightarrow y = 41{,}9\ \text{mmol}$$
+
+**④ mL:** 41,9 / 12 = **3,49 mL** de HCl 12 M.
+
+RESULTADO: **a) pH = 9,47 · b) 3,49 mL de HCl 12 M** (el profesor: 9,46 y 3,48 mL, por redondeo)
+
+**Lo que tienes que llevarte:**
+- **(NH₄)₂SO₄ da 2 NH₄⁺.** Fíjate siempre en los subíndices de la sal.
+
+##### P10-37 · Primera convocatoria, 23 de enero de 2020 (ej. 4) · NaH₂PO₄ hasta pH 8,0: ¿NaOH o HCl?
+
+[[SOL 120:130-231]]
+
+[[IMG img/t10_P10-37.svg 100%]]
+
+### Los detalles del enunciado
+
+- **«500,0 mL de NaH₂PO₄ 0,250 M»**: 125 mmol de H₂PO₄⁻ (pH ≈ 4,7).
+- **«pH 8,0… NaOH 1,00 M o HCl 1,00 M»**: **subir** → NaOH. Par: H₂PO₄⁻/HPO₄²⁻.
+- **«Ka2 = 6,23·10⁻⁸»**: pKa2 = 7,21.
+
+**Datos:** 125 mmol H₂PO₄⁻ · pKa2 = 7,21 · NaOH 1,00 M. **Me piden:** reactivo y volumen.
+
+**¿Qué pasa? Momento a momento:** H₂PO₄⁻ solo (≈ 4,7) → NaOH lo pasa a HPO₄²⁻ → a pH 8,0 casi todo es HPO₄²⁻ (8,0 > pKa2).
+
+**Reacción** H₂PO₄⁻ + OH⁻ → HPO₄²⁻ + H₂O
+
+**Lo que vamos a hacer:** ¿Subir o bajar? (①). H-H para y (②). mL (③).
+
+[[PLAN
+H₂PO₄⁻ (pH 4,7) --[① subir → NaOH]--> 125 − y · y --[② y/(125 − y) = 10^0,79]--> y = 108 mmol --[③ ÷ 1,00 M]--> !108 mL
+]]
+
+**① ¿Qué añado?** pH ≈ 4,7 < 8,0 → **NaOH**.
+
+**② H-H**
+
+$$\dfrac{y}{125 - y} = 10^{8{,}0-7{,}21} = 6{,}2 \Rightarrow y = \dfrac{6{,}2\cdot125}{7{,}2} = 108\ \text{mmol}$$
+
+**③ mL:** **108 mL** de NaOH 1,00 M.
+
+RESULTADO: **108 mL de NaOH 1,00 M**
+
+**Lo que tienes que llevarte:**
+- ⚠️ 8,0 está a 0,8 del pKa2: dentro del intervalo pKa ± 1, pero con poca capacidad frente a bases.

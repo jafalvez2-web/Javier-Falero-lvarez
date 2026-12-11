@@ -1,0 +1,709 @@
+## Tipo D · Curvas de valoración: el pH en cada punto
+
+**Cómo reconocerlo:** «se van añadiendo distintos volúmenes de…», «curva de valoración», «los puntos más importantes/significativos», «el pH cuando se han añadido x mL», «punto de equivalencia», «indicador». Hay **un valorante** (casi siempre un fuerte) que se echa **poco a poco** sobre lo que hay en el matraz, y te piden el **pH en varios momentos**.
+
+### La teoría que necesitas para este tipo (explicada desde cero)
+
+#### Paso 1 · Qué es valorar (diap. 33)
+
+[[IMG img/t10_TD_pelicula.svg 100%]]
+
+**Valorar** es echar, con una bureta, una disolución **conocida** (el **valorante**) sobre otra **desconocida** hasta que reaccionan justas. Las palabras de la diapositiva 33:
+- **Punto de equivalencia:** se han gastado el ácido y la base **en proporción estequiométrica**: ninguno sobra.
+- **Punto final:** cuando **cambia de color el indicador**. Si el indicador está bien elegido, coincide (casi) con el de equivalencia.
+- **Curva de valoración:** pH frente al volumen añadido.
+
+**El volumen de equivalencia sale por estequiometría** (diap. 36): mmol de lo que valoro = mmol de valorante → **V_eq = n / c_valorante**. Ejemplo: 2,5 mmol de acético con NaOH 0,10 M → V_eq = 25 mL.
+
+#### Paso 2 · Un solo problema, cuatro momentos (diap. 35-36)
+
+Cada vez que echo valorante, **primero reacciona del todo** (como en el tipo C) y **después** miro qué queda en el matraz. Según lo que quede, uso una fórmula u otra:
+
+| Momento | Qué hay en el matraz | Qué fórmula | Ejemplo: 25 mL de acético 0,10 M + NaOH 0,10 M |
+|---|---|---|---|
+| ① **Inicio** (V = 0) | solo el ácido débil | tipo A: x = √(Ka·c) | pH 2,87 |
+| ② **Antes de la equivalencia** | ácido + su base conjugada | **tampón**: H-H (tipo B) | a 12,5 mL (**semiequivalencia**): pH = pKa = 4,74 |
+| ③ **Equivalencia** | **solo la base conjugada** (+ Na⁺) | **hidrólisis** (tipo A con Kb = Kw/Ka) | 2,5 mmol de AcO⁻ en 50 mL → pH 8,72 |
+| ④ **Después** | base conjugada + **fuerte que sobra** | manda el fuerte: [OH⁻] = sobrante/V total | a 35 mL: 1 mmol/60 mL → pH 12,22 |
+
+**La idea clave:** en la **semiequivalencia** (la mitad de V_eq) hay tanto ácido como base: **pH = pKa** (diap. 35). Y en la **equivalencia** de un débil el pH **no es 7**: queda la conjugada, que hidroliza.
+
+#### Paso 3 · ¡El volumen total cambia!
+
+Al echar valorante, el volumen crece: **V total = V inicial + V añadido**. En el tampón (H-H) no importa (el cociente es el mismo), pero **en la equivalencia y en el exceso sí**: divide entre el volumen total.
+
+#### Paso 4 · Valorar una base débil con un ácido fuerte: la curva «al revés»
+
+NH₃, aminas, acetato, propionato… con HCl. Los cuatro momentos son los mismos, pero bajando:
+- ① base débil sola (pOH con Kb) · ② tampón (pH = pKa del conjugado en la mitad) · ③ **equivalencia ácida** (solo queda el BH⁺, que es ácido débil) · ④ manda el HCl que sobra.
+
+#### Paso 5 · Polipróticos: cinco puntos (diap. 37-38)
+
+Con un ácido diprótico H₂A se «encadenan» dos curvas: la NaOH quita primero el H más ácido y **después** el segundo.
+
+| Punto | V | Qué hay | pH |
+|---|---|---|---|
+| ① inicio | 0 | H₂A | tipo A con Ka1 |
+| ② 1.ª semiequivalencia | V_eq/2 | H₂A = HA⁻ | **pKa1** |
+| ③ 1.ª equivalencia | V_eq | solo HA⁻ (anfótero) | **(pKa1 + pKa2)/2** (diap. 38) |
+| ④ 2.ª semiequivalencia | 3·V_eq/2 | HA⁻ = A²⁻ | **pKa2** |
+| ⑤ 2.ª equivalencia | 2·V_eq | solo A²⁻ | hidrólisis con Kb = Kw/Ka2 |
+
+**Ejemplo:** 10 mmol de succínico con NaOH 0,200 M: V_eq = 50 mL → puntos a 0, 25, 50, 75 y 100 mL (P10-56).
+
+#### Paso 6 · El indicador (diap. 31-32)
+
+Un indicador es un ácido débil HIn de **otro color** que su base In⁻. **Cambia de color a pH ≈ pKa(HIn)**. Hay que elegirlo para que vire **en el salto de la curva**, cerca del pH de equivalencia: la fenolftaleína (≈ 8-10) para un ácido débil con NaOH. Si vira en otro sitio, «ves» la equivalencia en otro volumen y te sale **otra concentración** (P10-61).
+
+**Recuerda en tres líneas:**
+1. **Primero reacciona** (tabla de mmol), **luego miro qué queda**: ácido solo, tampón, conjugada sola o fuerte de sobra.
+2. **Semiequivalencia: pH = pKa. Equivalencia de un débil: NO es 7** (hidrólisis).
+3. **V_eq = n / c**; en la equivalencia y el exceso, **divide entre el volumen total**.
+
+### Antes de los problemas: las herramientas de cálculo
+
+**1. Elegir la fórmula según el momento** (es todo el tipo):
+
+| Lo que queda | Fórmula |
+|---|---|
+| ácido débil solo | [H₃O⁺] = √(Ka·c) (o 2.º grado si 100·Ka > c) |
+| base débil sola | [OH⁻] = √(Kb·c), Kb = Kw/Ka |
+| par ácido/base | pH = pKa + log (n base / n ácido) |
+| anfótero solo | pH = (pKa1 + pKa2)/2 |
+| fuerte que sobra | [H₃O⁺] o [OH⁻] = mmol sobrantes / V total |
+
+**2. ¿Cuándo el atajo no vale?** Si el ácido es «casi fuerte» (pKa1 del oxálico 1,25, HNO₂) el inicio hay que hacerlo con **la de 2.º grado**. Y H-H falla cuando la disociación del propio ácido cambia mucho las cantidades (⚠️ P10-57, punto ②).
+
+**3. Volumen de equivalencia** con varios H: el 1.er H a V_eq, el 2.º a 2·V_eq; con una base tribásica (citrato) que recibe H⁺, igual: a V_eq, 2·V_eq y 3·V_eq.
+
+### La historia, momento a momento
+
+1. **Antes de echar nada.** El matraz tiene **una sola especie** (el débil). pH con Ka o Kb.
+2. **Echo un poco.** El valorante **reacciona entero** y **fabrica la conjugada**. Ahora hay dos: **tampón**. El pH apenas se mueve (tramo plano).
+3. **Justo la mitad.** Hay tanto de uno como de otro: **pH = pKa**. Es el punto «gratis».
+4. **Justo la equivalencia.** Se ha acabado el débil: **solo queda la conjugada** (y el ion espectador). Hidroliza → pH básico (si valoraba un ácido) o ácido (si valoraba una base). Aquí está el **salto**.
+5. **Me paso.** Sobra el fuerte, y ese **manda**: el pH lo fija lo que sobra dividido entre el volumen total.
+
+**Qué pienso en cada momento:**
+- **Antes de nada:** ¿cuántos mmol hay? ¿Cuál es V_eq?
+- **En cada punto:** tabla antes/reacciona/después → ¿qué queda? → fórmula de la tabla de herramientas.
+- **En la equivalencia y después:** ¿cuál es el volumen total?
+
+[[PLAN
+lo que valoro --[① n = c·V]--> n mmol --[② V_eq = n / c]--> V_eq
+cada V --[③ tabla de mmol]--> ¿qué queda? --[④ fórmula del momento]--> !pH de cada punto
+]]
+
+##### P10-52 · 2ª convocatoria, 1 de julio de 2026 (ej. 5) · Curva del ácido succínico con NaOH 0,400 M
+
+[[SOL 191:568-637]]
+
+[[IMG img/t10_P10-52.svg 100%]]
+
+⚠️ Este examen **no trae la solución del profesor**: el resultado es el mío.
+
+### Los detalles del enunciado
+
+- **«100,0 mL… 0,125 M de ácido succínico (HOOC-CH₂-CH₂-COOH)»**: **diprótico** (dos COOH): 12,5 mmol.
+- **«NaOH 0,400 M»**: V_eq1 = 12,5/0,400 = **31,25 mL**; V_eq2 = **62,5 mL**.
+- **«los puntos más significativos»**: los **cinco** de la diap. 37-38.
+- **«pKa = 4,2 y 5,6»**.
+
+**Datos:** 12,5 mmol H₂Succ · pKa 4,2 y 5,6 · NaOH 0,400 M. **Me piden:** V y pH de los cinco puntos.
+
+**¿Qué pasa? Momento a momento:**
+- **① V = 0:** solo H₂Succ.
+- **② V = 15,6 mL:** la mitad del 1.er H: H₂Succ = HSucc⁻.
+- **③ V = 31,25 mL:** solo HSucc⁻ (anfótero).
+- **④ V = 46,9 mL:** HSucc⁻ = Succ²⁻.
+- **⑤ V = 62,5 mL:** solo Succ²⁻, en 162,5 mL.
+
+**Reacción** H₂Succ + OH⁻ → HSucc⁻ + H₂O · HSucc⁻ + OH⁻ → Succ²⁻ + H₂O
+
+**Lo que vamos a hacer:** V_eq (①). Inicio (②). Semiequivalencias y anfótero (③). 2.ª equivalencia (④).
+
+[[PLAN
+12,5 mmol --[① ÷ 0,400]--> V_eq 31,25 mL --[② √(Ka1·c)]--> !① 2,56
+15,6 · 31,25 · 46,9 mL --[③ pKa1 · media · pKa2]--> !② 4,2 · ③ 4,9 · ④ 5,6
+Succ²⁻ 12,5 mmol / 162,5 mL --[④ Kb = Kw/Ka2]--> !⑤ 9,24
+]]
+
+**① Volúmenes:** 0 · 15,6 · 31,25 · 46,9 · 62,5 mL.
+
+**② Inicio** (Ka1 = 10⁻⁴·² = 6,3·10⁻⁵)
+
+$$x = \sqrt{6{,}3\cdot10^{-5}\cdot0{,}125} = 2{,}8\cdot10^{-3}\ \text{M} \Rightarrow \text{pH} = 2{,}56$$
+
+**③ Los tres del medio:** ② pH = pKa1 = **4,2** · ③ pH = (4,2 + 5,6)/2 = **4,9** · ④ pH = pKa2 = **5,6**.
+
+**④ 2.ª equivalencia** ([Succ²⁻] = 12,5/162,5 = 0,0769 M; Kb = 10⁻¹⁴/10⁻⁵·⁶ = 4,0·10⁻⁹)
+
+$$[\text{OH}^-] = \sqrt{4{,}0\cdot10^{-9}\cdot0{,}0769} = 1{,}75\cdot10^{-5}\ \text{M} \Rightarrow \text{pOH} = 4{,}76 \quad \text{pH} = 9{,}24$$
+
+RESULTADO: **V = 0 → 2,56 · 15,6 mL → 4,2 · 31,25 mL → 4,9 · 46,9 mL → 5,6 · 62,5 mL → 9,24**
+
+**Lo que tienes que llevarte:**
+- **Diprótico = cinco puntos**, y tres de ellos salen **sin hacer cuentas** (pKa1, media, pKa2).
+
+##### P10-53 · 1ª convocatoria, 22 de enero de 2026 (ej. 4) · Citrato potásico con HCl 1,50 M
+
+[[SOL 190:476-593]]
+
+[[IMG img/t10_P10-53.svg 100%]]
+
+### Los detalles del enunciado
+
+- **«100,0 mL de citrato potásico (K₃Cit) 0,750 M»**: 75 mmol de Cit³⁻, una base que puede aceptar **tres** H.
+- **«HCl 1,50 M»**: cada 50 mL (75 mmol) se pasa un H entero: 1.ª eq. a 50 mL, 2.ª a 100, 3.ª a 150.
+- **«b) 40,0 mL»**: 60 mmol de H⁺: no llega a la 1.ª equivalencia → par **HCit²⁻/Cit³⁻** (pKa3).
+- **«c) pH 5,00»**: entre pKa2 (4,76) y pKa3 (6,40), más cerca de **pKa2** → par **H₂Cit⁻/HCit²⁻**.
+
+**Datos:** 75 mmol Cit³⁻ · pKa 3,13 · 4,76 · 6,40 · HCl 1,50 M. **Me piden:** pH inicial, pH a 40 mL y V para pH 5,00.
+
+**¿Qué pasa? Momento a momento:**
+- **Inicio:** Cit³⁻ solo: base débil con Kb = Kw/Ka3.
+- **40 mL:** 60 de los 75 Cit³⁻ pasan a HCit²⁻: tampón.
+- **pH 5,00:** los 75 Cit³⁻ pasan a HCit²⁻ y **parte** de ellos a H₂Cit⁻.
+
+**Reacción** Cit³⁻ + H₃O⁺ → HCit²⁻ + H₂O · HCit²⁻ + H₃O⁺ → H₂Cit⁻ + H₂O
+
+**Lo que vamos a hacer:** Inicio (①). 40 mL (②). pH 5,00 (③).
+
+[[PLAN
+Cit³⁻ 0,750 M --[① Kb = Kw/Ka3]--> !10,14
+75 Cit³⁻ + 60 H⁺ --[② H-H pKa3]--> !5,80
+75 + z mmol H⁺ --[③ (75 − z)/z = 10^0,24]--> z = 27,4 --[102,4 ÷ 1,50]--> !68,3 mL
+]]
+
+**① Inicio** (Kb = 10⁻¹⁴/10⁻⁶·⁴⁰ = 2,5·10⁻⁸)
+
+$$[\text{OH}^-] = \sqrt{2{,}5\cdot10^{-8}\cdot0{,}750} = 1{,}37\cdot10^{-4}\ \text{M} \Rightarrow \text{pOH} = 3{,}86 \quad \text{pH} = 10{,}14$$
+
+**② 40 mL** (60 mmol H⁺: quedan 15 Cit³⁻ y se forman 60 HCit²⁻)
+
+$$\text{pH} = 6{,}40 + \log\dfrac{15}{60} = 6{,}40 - 0{,}60 = 5{,}80$$
+
+⚠️ La cuenta exacta con las tres Ka (el punto rojo del dibujo) da 5,94: como los pKa del cítrico están muy juntos, H-H es solo aproximado. En el examen, H-H como el profesor.
+
+**③ pH 5,00:** 75 mmol para pasar todo a HCit²⁻ y z más:
+
+$$\dfrac{75 - z}{z} = 10^{5{,}00-4{,}76} = 1{,}74 \Rightarrow z = \dfrac{75}{2{,}74} = 27{,}4\ \text{mmol} \Rightarrow \dfrac{102{,}4}{1{,}50} = 68{,}3\ \text{mL}$$
+
+RESULTADO: **a) 10,14 · b) 5,80 · c) 68,3 mL**
+
+**Lo que tienes que llevarte:**
+- **Una base tribásica con HCl** es un poliprótico al revés: el 1.er H⁺ va con pKa3.
+
+##### P10-54 · 1ª convocatoria, 23 de enero de 2025 (ej. 4) · HCl al que se añade nitrito sódico
+
+[[SOL 180:507-590]]
+
+[[IMG img/t10_P10-54.svg 100%]]
+
+### Los detalles del enunciado
+
+- **«100,0 mL de HCl 0,100 M»**: 10 mmol de H₃O⁺ en el matraz.
+- **«nitrito sódico 0,500 M»**: el valorante es una **base débil** (NO₂⁻). Cada mL trae 0,5 mmol.
+- **Equivalencia** a 10/0,500 = **20 mL**.
+- **«pKa(HNO₂) = 3,14»**: Ka = 7,24·10⁻⁴.
+
+**Datos:** 10 mmol H₃O⁺ · NO₂⁻ 0,500 M · pKa 3,14. **Me piden:** pH a 10, 20 y 30 mL.
+
+**¿Qué pasa? Momento a momento:**
+- **10 mL:** 5 mmol de NO₂⁻ se comen 5 de H₃O⁺: **sobra HCl** (5 mmol) y manda él.
+- **20 mL:** equivalencia: solo HNO₂ (10 mmol) en 120 mL: ácido débil.
+- **30 mL:** sobra NO₂⁻ (5 mmol) con 10 de HNO₂: tampón.
+
+**Reacción** NO₂⁻ + H₃O⁺ → HNO₂ + H₂O
+
+**Lo que vamos a hacer:** Exceso de fuerte (①). Ácido débil (②). Tampón (③).
+
+[[PLAN
+10 mL: 5 mmol H₃O⁺ sobran --[① ÷ 110 mL]--> !1,34
+20 mL: 10 mmol HNO₂ / 120 mL --[② 2.º grado]--> !2,13
+30 mL: 10 HNO₂ + 5 NO₂⁻ --[③ H-H]--> !2,84
+]]
+
+**① 10 mL:** [H₃O⁺] = 5/110 = 0,0455 M → **pH 1,34** (el HNO₂ formado apenas aporta).
+
+**② 20 mL** (c = 10/120 = 0,0833 M; 100·Ka = 0,072 ≈ c → 2.º grado)
+
+$$x = \dfrac{-7{,}24\cdot10^{-4} + \sqrt{(7{,}24\cdot10^{-4})^2 + 4\cdot7{,}24\cdot10^{-4}\cdot0{,}0833}}{2} = 7{,}4\cdot10^{-3}\ \text{M} \Rightarrow \text{pH} = 2{,}13$$
+
+**③ 30 mL**
+
+$$\text{pH} = 3{,}14 + \log\dfrac{5}{10} = 2{,}84$$
+
+RESULTADO: **a) 1,34 (exceso de HCl; el profesor, 1,35) · b) 2,13 (equivalencia) · c) 2,84 (tampón)**
+
+**Lo que tienes que llevarte:**
+- **Da igual quién valore a quién**: tabla de mmol y mirar **qué queda**.
+
+##### P10-55 · 1ª convocatoria, 11 de enero de 2024 (ej. 5) · NaH₂PO₄ con NaOH 1,00 M
+
+[[SOL 171:155-273]]
+
+[[IMG img/t10_P10-55.svg 100%]]
+
+### Los detalles del enunciado
+
+- **«100,0 mL… 0,210 M de NaH₂PO₄»**: 21 mmol de H₂PO₄⁻: **ya ha perdido un H** (anfótero).
+- **«NaOH 1,00 M»**: 21 mL pasan todo a HPO₄²⁻; 42 mL, todo a PO₄³⁻.
+- **«Ka1 = 7,1·10⁻³; Ka2 = 6,3·10⁻⁸; Ka3 = 4,2·10⁻¹³»**: pKa 2,15 · 7,20 · 12,38.
+
+**Datos:** 21 mmol H₂PO₄⁻ · pKa · NaOH 1,00 M. **Me piden:** pH a 0, 10, 30 y 50 mL.
+
+**¿Qué pasa? Momento a momento:**
+- **0 mL:** H₂PO₄⁻ solo: anfótero.
+- **10 mL:** 10 pasan a HPO₄²⁻: tampón pKa2.
+- **30 mL:** 21 a HPO₄²⁻ y 9 de ellos a PO₄³⁻: tampón pKa3.
+- **50 mL:** todo a PO₄³⁻ (42 mmol) y sobran 8 de OH⁻.
+
+**Reacción** H₂PO₄⁻ + OH⁻ → HPO₄²⁻ + H₂O · HPO₄²⁻ + OH⁻ → PO₄³⁻ + H₂O
+
+**Lo que vamos a hacer:** Anfótero (①). Tampón 2 (②). Tampón 3 (③). Exceso (④).
+
+[[PLAN
+0 mL --[① (pKa1 + pKa2)/2]--> !4,67
+10 mL: 11 · 10 --[② H-H pKa2]--> !7,16
+30 mL: 12 · 9 --[③ H-H pKa3]--> !12,25
+50 mL: 8 mmol OH⁻ / 150 mL --[④]--> !12,73
+]]
+
+**① 0 mL:** (2,15 + 7,20)/2 = **4,67**.
+
+**② 10 mL:** 7,20 + log (10/11) = **7,16**.
+
+**③ 30 mL:** 12,38 + log (9/12) = **12,25**. (⚠️ A pH 12 el agua ya aporta mucho OH⁻ y H-H es aproximado; el profesor también lo hace así, 12,26.)
+
+**④ 50 mL:** [OH⁻] = 8/150 = 0,0533 M → pOH 1,27 → **12,73**.
+
+RESULTADO: **4,67 (sal ácida) · 7,16 (tampón H₂PO₄⁻/HPO₄²⁻) · 12,25 (tampón HPO₄²⁻/PO₄³⁻; prof. 12,26) · 12,73 (exceso de NaOH)**
+
+**Lo que tienes que llevarte:**
+- **Empezar con una sal ácida** es empezar la curva «a mitad»: el primer punto es el anfótero.
+
+##### P10-56 · 3ª convocatoria, 20 de octubre de 2023 (ej. 3) · Los 5 puntos del succínico con NaOH 0,200 M
+
+[[SOL 164:548-645]]
+
+[[IMG img/t10_P10-56.svg 100%]]
+
+### Los detalles del enunciado
+
+- **«100 mL… ácido succínico 0,100 M»**: 10 mmol de diprótico.
+- **«NaOH 0,200 M»**: V_eq1 = **50 mL**, V_eq2 = **100 mL**.
+- **«los 5 puntos más importantes»**: los de la diap. 37-38.
+
+**Datos:** 10 mmol · pKa 4,2 y 5,6 · NaOH 0,200 M. **Me piden:** V y pH de los cinco puntos.
+
+**¿Qué pasa? Momento a momento:** como el P10-52, con volúmenes 0 · 25 · 50 · 75 · 100 mL.
+
+**Reacción** H₂Succ + OH⁻ → HSucc⁻ + H₂O · HSucc⁻ + OH⁻ → Succ²⁻ + H₂O
+
+**Lo que vamos a hacer:** Inicio (①). Los tres del medio (②). 2.ª equivalencia (③).
+
+[[PLAN
+0,100 M --[① √(Ka1·c)]--> !2,6
+25 · 50 · 75 mL --[② pKa1 · media · pKa2]--> !4,2 · 4,9 · 5,6
+10 mmol Succ²⁻ / 200 mL --[③ Kb]--> !9,15
+]]
+
+**① Inicio**
+
+$$x = \sqrt{6{,}3\cdot10^{-5}\cdot0{,}100} = 2{,}5\cdot10^{-3}\ \text{M} \Rightarrow \text{pH} = 2{,}6$$
+
+**② Los del medio:** 4,2 · 4,9 · 5,6.
+
+**③ 100 mL** ([Succ²⁻] = 10/200 = 0,050 M)
+
+$$[\text{OH}^-] = \sqrt{4{,}0\cdot10^{-9}\cdot0{,}050} = 1{,}41\cdot10^{-5}\ \text{M} \Rightarrow \text{pOH} = 4{,}85 \quad \text{pH} = 9{,}15$$
+
+RESULTADO: **0 mL → 2,6 · 25 mL → 4,2 · 50 mL → 4,9 · 75 mL → 5,6 · 100 mL → 9,15** (el profesor: 2,5 y 9,1, por redondeo)
+
+**Lo que tienes que llevarte:**
+- El mismo esquema que el P10-52: **apréndete la tabla de los cinco puntos**.
+
+##### P10-57 · Primera convocatoria, 20 de enero de 2022 (ej. 4) · Los 5 puntos del ácido oxálico con NaOH 0,1500 M
+
+[[SOL 149:68-232]]
+
+[[IMG img/t10_P10-57.svg 100%]]
+
+### Los detalles del enunciado
+
+- **«100,0 mL de ácido oxálico 0,1000 M»**: 10 mmol de diprótico.
+- **«NaOH 0,1500 M»**: V_eq1 = 10/0,150 = **66,7 mL**, V_eq2 = **133,3 mL**.
+- **«pKa1 = 1,25»**: ¡muy ácido! El inicio va por **2.º grado** (100·Ka1 = 5,6 ≫ 0,1).
+
+**Datos:** 10 mmol · pKa 1,25 y 4,27 · NaOH 0,1500 M. **Me piden:** V y pH de los cinco puntos.
+
+**¿Qué pasa? Momento a momento:** los cinco puntos de siempre, a 0 · 33,3 · 66,7 · 100 · 133,3 mL.
+
+**Reacción** H₂Ox + OH⁻ → HOx⁻ + H₂O · HOx⁻ + OH⁻ → Ox²⁻ + H₂O
+
+**Lo que vamos a hacer:** Inicio por 2.º grado (①). Los del medio (②). 2.ª equivalencia (③).
+
+[[PLAN
+0,1000 M --[① 2.º grado con Ka1]--> !1,28
+33,3 · 66,7 · 100 mL --[② pKa1 · media · pKa2]--> !1,25 · 2,76 · 4,27
+10 mmol Ox²⁻ / 233,3 mL --[③ Kb]--> !8,45
+]]
+
+**① Inicio** (Ka1 = 10⁻¹·²⁵ = 0,0562)
+
+$$x = \dfrac{-0{,}0562 + \sqrt{0{,}0562^2 + 4\cdot0{,}0562\cdot0{,}100}}{2} = 0{,}052\ \text{M} \Rightarrow \text{pH} = 1{,}28$$
+
+**② Los del medio:** 1,25 · (1,25 + 4,27)/2 = 2,76 · 4,27.
+
+⚠️ En ② el pH «de H-H» (1,25) sale **más bajo que el inicial** (1,28): imposible si se está añadiendo base. Pasa porque con un pKa1 tan bajo el oxálico se disocia mucho por sí solo y H-H no vale; la cuenta exacta da ≈ 1,73 (el dibujo). El profesor pone 1,25: en el examen, da ese valor, pero sabe por qué no es exacto.
+
+**③ 133,3 mL** ([Ox²⁻] = 10/233,3 = 0,0429 M; Kb = 10⁻¹⁴/10⁻⁴·²⁷ = 1,86·10⁻¹⁰)
+
+$$[\text{OH}^-] = \sqrt{1{,}86\cdot10^{-10}\cdot0{,}0429} = 2{,}8\cdot10^{-6}\ \text{M} \Rightarrow \text{pOH} = 5{,}55 \quad \text{pH} = 8{,}45$$
+
+RESULTADO: **0 → 1,28 · 33,3 mL → 1,25 · 66,7 mL → 2,76 · 100 mL → 4,27 · 133,3 mL → 8,45**
+
+**Lo que tienes que llevarte:**
+- **pKa1 muy bajo → 2.º grado en el inicio.**
+
+##### P10-58 · 3ª convocatoria, 1 de diciembre de 2021 (ej. 3) y 3ª convocatoria, 21 de noviembre de 2022 · Trietilamina con HCl 0,200 M
+
+[[SOL 139:336-443]]
+
+[[IMG img/t10_P10-58.svg 100%]]
+
+### Los detalles del enunciado
+
+- **«50,0 mL de trietilamina 0,120 M (pKb = 3,22)»**: 6 mmol de base débil; Kb = 6,0·10⁻⁴; pKa(TEAH⁺) = 10,78.
+- **«HCl 0,200 M»**: V_eq = 6/0,200 = **30 mL**; mitad, 15 mL.
+- **«los tres puntos más importantes»**: inicio, tampón (mitad) y equivalencia.
+
+**Datos:** 6 mmol TEA · pKb 3,22 · HCl 0,200 M. **Me piden:** V y pH de los tres puntos.
+
+**¿Qué pasa? Momento a momento:** TEA sola → mitad TEA/TEAH⁺ → solo TEAH⁺ en 80 mL.
+
+**Reacción** TEA + H₃O⁺ → TEAH⁺ + H₂O
+
+**Lo que vamos a hacer:** Inicio por 2.º grado (①). Mitad (②). Equivalencia (③).
+
+[[PLAN
+TEA 0,120 M --[① 2.º grado con Kb]--> !11,91
+15 mL --[② pH = pKa]--> !10,78
+6 mmol TEAH⁺ / 80 mL --[③ √(Ka·c)]--> !5,95
+]]
+
+**① Inicio** (100·Kb = 0,06 ≈ c → 2.º grado)
+
+$$[\text{OH}^-] = \dfrac{-6{,}0\cdot10^{-4} + \sqrt{(6{,}0\cdot10^{-4})^2 + 4\cdot6{,}0\cdot10^{-4}\cdot0{,}120}}{2} = 8{,}2\cdot10^{-3}\ \text{M} \Rightarrow \text{pOH} = 2{,}09 \quad \text{pH} = 11{,}91$$
+
+**② 15 mL:** pH = pKa = 14 − 3,22 = **10,78**.
+
+**③ 30 mL** ([TEAH⁺] = 6/80 = 0,075 M; Ka = 10⁻¹⁰·⁷⁸ = 1,66·10⁻¹¹)
+
+$$x = \sqrt{1{,}66\cdot10^{-11}\cdot0{,}075} = 1{,}12\cdot10^{-6}\ \text{M} \Rightarrow \text{pH} = 5{,}95$$
+
+RESULTADO: **0 mL → 11,91 · 15,0 mL → 10,78 · 30,0 mL → 5,95**
+
+**Lo que tienes que llevarte:**
+- **Base débil valorada con HCl: la equivalencia es ácida.**
+
+##### P10-59 · Primera convocatoria, 5 de febrero de 2021 (ej. 4) · Ácido acético añadido sobre NaOH
+
+[[SOL 133:425-510]]
+
+[[IMG img/t10_P10-59.svg 100%]]
+
+### Los detalles del enunciado
+
+- **«ácido acético 0,1220 M sobre 25,00 mL de NaOH 0,110 M»**: ¡al revés! En el matraz hay 2,75 mmol de **base fuerte**, y el valorante es el **ácido débil**.
+- **Equivalencia:** 2,75/0,1220 = **22,54 mL**.
+
+**Datos:** 2,75 mmol OH⁻ · acético 0,1220 M · pKa 4,74. **Me piden:** pH en la equivalencia y a 30,0 mL.
+
+**¿Qué pasa? Momento a momento:**
+- **Equivalencia (22,54 mL):** todo el OH⁻ se ha gastado; solo hay **AcO⁻** (2,75 mmol en 47,54 mL): básico.
+- **30 mL:** entran 3,66 mmol de AcOH; 2,75 reaccionan; sobran 0,91 de AcOH junto a 2,75 de AcO⁻: **tampón**.
+
+**Reacción** AcOH + OH⁻ → AcO⁻ + H₂O
+
+**Lo que vamos a hacer:** V_eq (①). Hidrólisis (②). Tampón (③).
+
+[[PLAN
+2,75 mmol --[① ÷ 0,1220]--> 22,54 mL --[② AcO⁻ 0,0578 M, Kb]--> !8,75
+30 mL: 0,91 AcOH · 2,75 AcO⁻ --[③ H-H]--> !5,22
+]]
+
+**② Equivalencia** ([AcO⁻] = 2,75/47,54 = 0,0578 M; Kb = 5,5·10⁻¹⁰)
+
+$$[\text{OH}^-] = \sqrt{5{,}5\cdot10^{-10}\cdot0{,}0578} = 5{,}6\cdot10^{-6}\ \text{M} \Rightarrow \text{pOH} = 5{,}25 \quad \text{pH} = 8{,}75$$
+
+**③ 30 mL**
+
+$$\text{pH} = 4{,}74 + \log\dfrac{2{,}75}{0{,}91} = 4{,}74 + 0{,}48 = 5{,}22$$
+
+RESULTADO: **a) 8,75 · b) 5,22**
+
+**Lo que tienes que llevarte:**
+- Aunque se valore «al revés», **la equivalencia de ácido débil + base fuerte siempre es básica** (solo queda la conjugada).
+
+##### P10-60 · Primera convocatoria, 5 de febrero de 2019 (ej. 4) · Cloruro de trimetilamonio con NaOH 0,450 M
+
+[[SOL 105:68-216]]
+
+[[IMG img/t10_P10-60.svg 100%]]
+
+### Los detalles del enunciado
+
+- **«25,00 mL… 0,500 M de cloruro de trimetilamonio»**: 12,5 mmol de TMAH⁺, un **ácido débil**.
+- **«pKb = 4,13»**: pKa(TMAH⁺) = **9,87**.
+- **«NaOH 0,450 M»**: V_eq = 12,5/0,450 = **27,8 mL**.
+- **«d) pH 13»**: ¿cuánta NaOH tiene que sobrar para [OH⁻] = 0,1 M?
+
+**Datos:** 12,5 mmol TMAH⁺ · pKa 9,87 · NaOH 0,450 M. **Me piden:** V y pH de los cuatro puntos.
+
+**¿Qué pasa? Momento a momento:** TMAH⁺ solo → mitad → solo TMA (base) → sobra NaOH.
+
+**Reacción** TMAH⁺ + OH⁻ → TMA + H₂O
+
+**Lo que vamos a hacer:** Inicio (①). Mitad (②). Equivalencia (③). pH 13 (④).
+
+[[PLAN
+TMAH⁺ 0,500 M --[① √(Ka·c)]--> !5,09
+13,9 mL --[② pH = pKa]--> !9,87
+12,5 mmol TMA / 52,8 mL --[③ Kb]--> !11,62
+(0,450 V − 12,5)/(25 + V) = 0,1 --[④]--> !42,9 mL
+]]
+
+**① Inicio** (Ka = 10⁻⁹·⁸⁷ = 1,35·10⁻¹⁰)
+
+$$x = \sqrt{1{,}35\cdot10^{-10}\cdot0{,}500} = 8{,}2\cdot10^{-6}\ \text{M} \Rightarrow \text{pH} = 5{,}09$$
+
+**② 13,9 mL:** pH = pKa = **9,87**.
+
+**③ 27,8 mL** ([TMA] = 12,5/52,8 = 0,237 M; Kb = 10⁻⁴·¹³ = 7,4·10⁻⁵)
+
+$$[\text{OH}^-] = \sqrt{7{,}4\cdot10^{-5}\cdot0{,}237} = 4{,}2\cdot10^{-3}\ \text{M} \Rightarrow \text{pOH} = 2{,}38 \quad \text{pH} = 11{,}62$$
+
+**④ pH 13** ([OH⁻] = 0,1 M de NaOH sobrante; la TMA apenas aporta)
+
+$$\dfrac{0{,}450\,V - 12{,}5}{25 + V} = 0{,}1 \Rightarrow 0{,}35\,V = 15 \Rightarrow V = 42{,}9\ \text{mL}$$
+
+RESULTADO: **a) 5,09 · b) 9,87 con 13,9 mL · c) 11,62 con 27,8 mL · d) pH 13 con 42,9 mL**
+
+**Lo que tienes que llevarte:**
+- **La sal de una amina (BH⁺Cl⁻) se valora como un ácido débil.**
+
+##### P10-61 · Segundo parcial, 17 de enero de 2019 (ej. 3) · Vinagre: fenolftaleína frente a un indicador de pH 12
+
+[[SOL 100:323-462]]
+
+[[IMG img/t10_P10-61.svg 100%]]
+
+### Los detalles del enunciado
+
+- **«2,00 mL de vinagre disuelto en 15,0 mL de agua»**: el volumen inicial del matraz es 17,0 mL, pero la concentración que buscamos es la del **vinagre** (2,00 mL).
+- **«NaOH 0,139 M… fenolftaleína… 22,10 mL»**: la fenolftaleína vira en el salto: **22,10 mL es la equivalencia de verdad**.
+- **«indicador que cambia de color a pH 12»**: se pasa de la equivalencia: sigue echando NaOH hasta que el **exceso** da pH 12.
+- **«diferencia entre las concentraciones»**.
+
+**Datos:** NaOH 0,139 M · V_eq 22,10 mL · V inicial 17,0 mL. **Me piden:** la diferencia de concentraciones.
+
+**¿Qué pasa? Momento a momento:**
+- **Hasta 22,10 mL:** el acético se neutraliza; equivalencia.
+- **Después:** la NaOH sobra; a pH 12 sobran 0,01 M de OH⁻.
+- **El error:** el del indicador de pH 12 cree que **todo** lo que echó reaccionó con acético.
+
+**Reacción** AcOH + OH⁻ → AcO⁻ + H₂O
+
+**Lo que vamos a hacer:** Concentración bien (①). V a pH 12 (②). Concentración mal (③). Diferencia (④).
+
+[[PLAN
+22,10 mL · 0,139 M --[① ÷ 2,00 mL]--> !1,536 M
+(0,139 V − 3,072)/(17 + V) = 0,01 --[②]--> 25,13 mL --[③ × 0,139 ÷ 2,00]--> !1,747 M --[④ resta]--> !0,21 M
+]]
+
+**① Bien:** 22,10 · 0,139 = 3,072 mmol de acético → 3,072/2,00 = **1,536 M**.
+
+**② Volumen a pH 12** ([OH⁻] = 0,01 M de NaOH sobrante)
+
+$$\dfrac{0{,}139\,V - 3{,}072}{17{,}0 + V} = 0{,}01 \Rightarrow 0{,}129\,V = 3{,}242 \Rightarrow V = 25{,}13\ \text{mL}$$
+
+**③ Mal:** 25,13 · 0,139/2,00 = **1,747 M**.
+
+**④ Diferencia:** 1,747 − 1,536 = **0,21 M ≈ 0,2 M**.
+
+RESULTADO: **la diferencia es ≈ 0,2 M (1,536 M frente a 1,747 M)**
+
+**Lo que tienes que llevarte:**
+- **El indicador tiene que virar en el salto.** Si vira después, te pasas de base y sobrestimas el ácido.
+
+##### P10-62 · Segundo parcial, 10 de enero de 2017 (ej. 3) · NH₃ con HCl 0,475 M
+
+[[SOL 76:388-465]]
+
+[[IMG img/t10_P10-62.svg 100%]]
+
+### Los detalles del enunciado
+
+- **«20,00 mL de NH₃ 0,318 M»**: 6,36 mmol.
+- **«HCl 0,475 M»**: V_eq = 6,36/0,475 = **13,39 mL**.
+- **«(a) 10,00 mL»**: antes de la equivalencia → tampón. **«(b) 15,00 mL»**: después → sobra HCl.
+
+**Datos:** 6,36 mmol NH₃ · pKa 9,255 · HCl 0,475 M. **Me piden:** pH a 10, 15 mL y en la equivalencia.
+
+**¿Qué pasa? Momento a momento:**
+- **10 mL:** 4,75 mmol de H⁺ → 1,61 NH₃ + 4,75 NH₄⁺: tampón.
+- **13,39 mL:** solo NH₄⁺ (6,36 en 33,39 mL).
+- **15 mL:** 7,125 mmol de H⁺ → sobran 0,765.
+
+**Reacción** NH₃ + H₃O⁺ → NH₄⁺ + H₂O
+
+**Lo que vamos a hacer:** Tampón (①). Exceso (②). Equivalencia (③).
+
+[[PLAN
+10 mL: 1,61 · 4,75 --[① H-H]--> !8,79
+15 mL: 0,765 mmol H⁺ / 35 mL --[②]--> !1,66
+13,39 mL: NH₄⁺ 0,190 M --[③ √(Ka·c)]--> !4,99
+]]
+
+**① 10 mL:** 9,255 + log (1,61/4,75) = **8,79**.
+
+**② 15 mL:** [H₃O⁺] = 0,765/35,0 = 0,0219 M → **1,66**.
+
+**③ Equivalencia** ([NH₄⁺] = 6,36/33,39 = 0,190 M; Ka = 5,6·10⁻¹⁰)
+
+$$x = \sqrt{5{,}6\cdot10^{-10}\cdot0{,}190} = 1{,}03\cdot10^{-5}\ \text{M} \Rightarrow \text{pH} = 4{,}99$$
+
+RESULTADO: **a) 8,8 · b) 1,7 · c) 5,0**
+
+**Lo que tienes que llevarte:**
+- **Pasada la equivalencia, el pH cae en picado**: en 1,6 mL pasa de 5 a 1,7.
+
+##### P10-63 · Primera convocatoria, 3 de febrero de 2016 (ej. 4) · HNO₂ con NaOH 0,10 M
+
+[[SOL 67:365-449]]
+
+[[IMG img/t10_P10-63.svg 100%]]
+
+### Los detalles del enunciado
+
+- **«100 mL de ácido nitroso 0,10 M»**: 10 mmol; **Ka = 4,5·10⁻⁴** (pKa 3,35): 100·Ka = 0,045, cerca de c → **2.º grado** en el inicio.
+- **«NaOH 0,10 M»**: V_eq = **100 mL**.
+
+**Datos:** 10 mmol HNO₂ · Ka 4,5·10⁻⁴ · NaOH 0,10 M. **Me piden:** pH a 0, 80, 100 y 105 mL.
+
+**¿Qué pasa? Momento a momento:** ácido solo → tampón (2 HNO₂ + 8 NO₂⁻) → solo NO₂⁻ (10 mmol en 200 mL) → sobran 0,5 mmol de OH⁻ en 205 mL.
+
+**Reacción** HNO₂ + OH⁻ → NO₂⁻ + H₂O
+
+**Lo que vamos a hacer:** Inicio (①). Tampón (②). Equivalencia (③). Exceso (④).
+
+[[PLAN
+HNO₂ 0,10 M --[① 2.º grado]--> !2,19
+80 mL: 2 · 8 --[② H-H]--> !3,95
+100 mL: NO₂⁻ 0,050 M --[③ Kb]--> !8,02
+105 mL: 0,5 mmol OH⁻ / 205 mL --[④]--> !11,39
+]]
+
+**① Inicio**
+
+$$x = \dfrac{-4{,}5\cdot10^{-4} + \sqrt{(4{,}5\cdot10^{-4})^2 + 4\cdot4{,}5\cdot10^{-4}\cdot0{,}10}}{2} = 6{,}5\cdot10^{-3}\ \text{M} \Rightarrow \text{pH} = 2{,}19$$
+
+**② 80 mL:** 3,35 + log (8/2) = **3,95**.
+
+**③ 100 mL** (Kb = 10⁻¹⁴/4,5·10⁻⁴ = 2,2·10⁻¹¹)
+
+$$[\text{OH}^-] = \sqrt{2{,}2\cdot10^{-11}\cdot0{,}050} = 1{,}05\cdot10^{-6}\ \text{M} \Rightarrow \text{pOH} = 5{,}98 \quad \text{pH} = 8{,}02$$
+
+**④ 105 mL:** [OH⁻] = 0,5/205 = 2,44·10⁻³ M → pOH 2,61 → **11,39**.
+
+RESULTADO: **a) 2,2 · b) 3,9 (3,95) · c) 8,0 · d) 11,4**
+
+**Lo que tienes que llevarte:**
+- **Los cuatro momentos de la tabla del Paso 2**, uno detrás de otro.
+
+##### P10-64 · Convocatoria de junio, 10 de junio de 2013 (ej. 4) y 3ª convocatoria, 2 de diciembre de 2019 · Propionato sódico con HCl 0,9310 M
+
+[[SOL 38:68-241]]
+
+[[IMG img/t10_P10-64.svg 100%]]
+
+### Los detalles del enunciado
+
+- **«100 mL de una disolución 0,500 M de propionato sódico»**: 50 mmol de base débil (pKa 4,86 → Kb = 7,2·10⁻¹⁰).
+- **«HCl 0,9310 M»**: V_eq = 50/0,9310 = **53,7 mL**.
+- **«25 mL»**: 23,3 mmol de H⁺ → tampón casi 1:1.
+
+**Datos:** 50 mmol Prop⁻ · pKa 4,86 · HCl 0,9310 M. **Me piden:** pH a 0, 25 mL, equivalencia y 60 mL.
+
+**¿Qué pasa? Momento a momento:** base sola → tampón → solo ácido propiónico (50 mmol en 153,7 mL) → sobra HCl.
+
+**Reacción** Prop⁻ + H₃O⁺ → HProp + H₂O
+
+**Lo que vamos a hacer:** Inicio (①). Tampón (②). Equivalencia (③). Exceso (④).
+
+[[PLAN
+Prop⁻ 0,500 M --[① Kb]--> !9,28
+25 mL: 26,7 · 23,3 --[② H-H]--> !4,92
+53,7 mL: HProp 0,325 M --[③ √(Ka·c)]--> !2,67
+60 mL: 5,86 mmol H⁺ / 160 mL --[④]--> !1,44
+]]
+
+**① Inicio**
+
+$$[\text{OH}^-] = \sqrt{7{,}2\cdot10^{-10}\cdot0{,}500} = 1{,}9\cdot10^{-5}\ \text{M} \Rightarrow \text{pOH} = 4{,}72 \quad \text{pH} = 9{,}28$$
+
+**② 25 mL:** 4,86 + log (26,7/23,3) = **4,92**.
+
+**③ Equivalencia** ([HProp] = 50/153,7 = 0,325 M; Ka = 1,38·10⁻⁵)
+
+$$x = \sqrt{1{,}38\cdot10^{-5}\cdot0{,}325} = 2{,}12\cdot10^{-3}\ \text{M} \Rightarrow \text{pH} = 2{,}67$$
+
+**④ 60 mL:** sobran 55,86 − 50 = 5,86 mmol en 160 mL = 0,0366 M → **1,44**.
+
+RESULTADO: **a) 9,28 (prof. 9,29) · b) 4,92 · c) 2,67 · d) 1,44**
+
+**Lo que tienes que llevarte:**
+- **Sal de ácido débil + HCl** = base débil valorada: equivalencia **ácida**.
+
+##### P10-65 · Convocatoria de diciembre, 10 de diciembre de 2012 (ej. 3) · Tris con HCl 0,250 M
+
+[[SOL 27:69-178]]
+
+[[IMG img/t10_P10-65.svg 100%]]
+
+### Los detalles del enunciado
+
+- **«100 mL de Tris… 0,100 M»**: 10 mmol de base débil.
+- **«pKb = 8,1»**: ⚠️ (en este examen; en otros, 5,94). Kb = 7,9·10⁻⁹; pKa 5,9.
+- **«20,0 mL de HCl 0,250 M»**: 5 mmol: **justo la mitad** → pH = pKa. **«40 mL»**: 10 mmol: **equivalencia**.
+
+**Datos:** 10 mmol Tris · pKb 8,1 · HCl 0,250 M. **Me piden:** pH a 0, 20 y 40 mL.
+
+**¿Qué pasa? Momento a momento:** Tris solo → mitad y mitad → solo TrisH⁺ (10 mmol en 140 mL).
+
+**Reacción** Tris + H₃O⁺ → TrisH⁺ + H₂O
+
+**Lo que vamos a hacer:** Inicio (①). Mitad (②). Equivalencia (③).
+
+[[PLAN
+Tris 0,100 M --[① √(Kb·c)]--> !9,45
+20 mL --[② pH = pKa]--> !5,90
+40 mL: TrisH⁺ 0,0714 M --[③ √(Ka·c)]--> !3,52
+]]
+
+**① Inicio**
+
+$$[\text{OH}^-] = \sqrt{7{,}9\cdot10^{-9}\cdot0{,}100} = 2{,}8\cdot10^{-5}\ \text{M} \Rightarrow \text{pOH} = 4{,}55 \quad \text{pH} = 9{,}45$$
+
+**② 20 mL:** pH = 14 − 8,1 = **5,90**.
+
+**③ 40 mL** (Ka = 10⁻⁵·⁹ = 1,26·10⁻⁶)
+
+$$x = \sqrt{1{,}26\cdot10^{-6}\cdot0{,}0714} = 3{,}0\cdot10^{-4}\ \text{M} \Rightarrow \text{pH} = 3{,}52$$
+
+RESULTADO: **a) 9,45 · b) 5,90 · c) 3,52**
+
+**Lo que tienes que llevarte:**
+- **Si te piden un volumen que es justo la mitad de V_eq, el pH es el pKa: sin cuentas.**

@@ -1,0 +1,964 @@
+"""Dibujos del Tema 10 (Equilibrio ácido-base), momento a momento.
+
+Teoría (T_*), un dibujo grande por tipo (TA_*…TD_*) y una «película» por problema (P10-*):
+qué iones hay en el vaso en cada momento, contados en proporción a los moles.
+Las curvas de valoración se calculan de verdad (balance de cargas resuelto numéricamente).
+Uso: build_t10_planteamientos.py los escribe en img/t10_*.svg
+"""
+import math, random
+from lab2 import *
+
+D = {}
+FW = 720
+AZ, RO, VE, MO, NA, GR, AM = '#2f6fb3', '#c0392b', '#0a7a3a', '#7209b9', '#e67e22', '#8a8f94', '#d4a400'
+KW = 1e-14
+
+
+def fig(h, c):
+    return svg(FW, h, c)
+
+
+def t(x, y, s, size=11.5, w='normal', c='#222', a='middle'):
+    return texto(x, y, s, size, w, c, a)
+
+
+def flechita(x1, y1, x2, y2, c=MO, w=2.2):
+    return f"<line x1='{x1}' y1='{y1}' x2='{x2}' y2='{y2}' stroke='{c}' stroke-width='{w}' marker-end='url(#pta)'/>"
+
+
+def momento_t(x, y, n, txt, size=11.5):
+    return (f"<circle cx='{x+11}' cy='{y}' r='11' fill='{MO}'/>" + t(x + 11, y + 4.5, str(n), 12, 'bold', 'white')
+            + t(x + 28, y + 4.5, txt, size, 'bold', MO, 'start'))
+
+
+def vaso_i(x, y, w, h, items, liq='agua', seed=1):
+    """Vaso (x, y = esquina sup. izq.) con iones colocados sin solaparse. items = [(texto, n, rol)]"""
+    o = [f"<path d='M{x} {y} L{x+4} {y+h-8} Q{x+5} {y+h} {x+14} {y+h} L{x+w-14} {y+h} Q{x+w-5} {y+h} {x+w-4} {y+h-8} L{x+w} {y}' fill='white' stroke='{GLASS}' stroke-width='2.2'/>",
+         f"<path d='M{x+3} {y+16} L{x+5} {y+h-8} Q{x+6} {y+h-2} {x+14} {y+h-2} L{x+w-14} {y+h-2} Q{x+w-6} {y+h-2} {x+w-5} {y+h-8} L{x+w-3} {y+16} Z' fill='{LIQ.get(liq, liq)}' opacity='.85'/>"]
+    lmax = max([len(s) for s, n, r in items if n] or [2])
+    cw = max(30, 6.6 * lmax + 12)
+    ch = 23
+    cols, rows = max(1, int((w - 12) // cw)), max(1, int((h - 26) // ch))
+    cells = [(i, j) for j in range(rows) for i in range(cols)]
+    rnd = random.Random(seed)
+    rnd.shuffle(cells)
+    k = 0
+    for s, n, r in items:
+        for _ in range(n):
+            if k >= len(cells):
+                break
+            i, j = cells[k]
+            k += 1
+            cx = x + 6 + cw / 2 + i * cw + rnd.uniform(-2, 2) + ((w - 12) - cols * cw) / 2
+            cy = y + 20 + ch / 2 + j * ch + rnd.uniform(-1.5, 1.5)
+            o.append(ion(round(cx, 1), round(cy, 1), s, r))
+    return ''.join(o)
+
+
+def peli(frames, titulo=None, w=None, h=150, etiquetas=None, caja_final=None, color_caja=VE, top=None, seed=3):
+    """frames = [(título, items, [pies], liq)]; flechas con etiquetas 'línea1|línea2' entre fotogramas."""
+    n = len(frames)
+    w = w or {1: 300, 2: 230, 3: 180, 4: 150}[n]
+    gap = (FW - 20 - n * w) / max(n - 1, 1)
+    o = []
+    y0 = 10
+    if titulo:
+        for q, l in enumerate(titulo.split('|')):
+            o.append(t(FW / 2, 20 + 16 * q, l, 12, 'bold', MO if q == 0 else '#333'))
+        y0 = 16 * len(titulo.split('|')) + 10
+    top = top or y0 + 40
+    for i, fr in enumerate(frames):
+        tit, items, pies = fr[:3]
+        liq = fr[3] if len(fr) > 3 else 'agua'
+        x = 10 + i * (w + gap)
+        o.append(momento_t(x, top - 24, i + 1, tit, 11 if len(tit) > 22 else 11.5))
+        o.append(vaso_i(x, top, w, h, items, liq, seed + i))
+        for q, l in enumerate(pies):
+            o.append(t(x + w / 2, top + h + 18 + q * 15, l, 10.5, 'bold' if q == 0 else 'normal', MO if q == 0 else '#222'))
+        if i < n - 1:
+            ax = x + w + 5
+            o.append(flechita(ax, top + h / 2, ax + gap - 10, top + h / 2))
+            if etiquetas and etiquetas[i]:
+                ls = etiquetas[i].split('|')
+                for q, l in enumerate(ls):
+                    o.append(t(ax + (gap - 5) / 2, top + h / 2 - 10 - 13 * (len(ls) - 1 - q), l, 10, 'bold', MO))
+    yb = top + h + 14 + 15 * max(len(f[2]) for f in frames)
+    o.append(leyenda(40, yb + 6))
+    yb += 20
+    if caja_final:
+        hh = 20 + 17 * len(caja_final)
+        o.append(caja(30, yb, FW - 60, hh, caja_final, color_caja, '#f2fbf2' if color_caja == VE else '#f6effb'))
+        yb += hh + 4
+    return ''.join(o), yb + 8
+
+
+def P(frames, **kw):
+    c, h = peli(frames, **kw)
+    return lambda: fig(h, c)
+
+
+# ---------------------------------------------------------------- pH exacto (para las curvas)
+def alfas(h, pKas):
+    Ks = [10 ** -p for p in pKas]
+    terms, prod = [], 1.0
+    n = len(Ks)
+    for k in range(n + 1):
+        terms.append(prod * h ** (n - k))
+        if k < n:
+            prod *= Ks[k]
+    s = sum(terms)
+    return [x / s for x in terms]
+
+
+def ph_exacto(cat, an, sistemas):
+    """cat, an = iones fuertes (M de carga). sistemas = [(C, pKas, z0)], z0 = carga de la forma más protonada."""
+    def f(lh):
+        h = 10 ** lh
+        q = cat + h - an - KW / h
+        for C, pKas, z0 in sistemas:
+            a = alfas(h, pKas)
+            q += C * sum(ak * (z0 - k) for k, ak in enumerate(a))
+        return q
+    lo, hi = -15.0, 1.5
+    for _ in range(80):
+        m = (lo + hi) / 2
+        if f(m) > 0:
+            hi = m
+        else:
+            lo = m
+    return -(lo + hi) / 2
+
+
+def curva(x0, y0, wpx, hpx, Vmax, fn, puntos, xl='V añadido (mL)', paso=None, color=AZ, zonas=()):
+    """Dibuja pH (0-14) frente a V. fn(V) -> pH. puntos = [(V, pH, 'etiqueta', dx, dy)]"""
+    sx = wpx / Vmax
+    sy = hpx / 14
+    o = [f"<rect x='{x0}' y='{y0-hpx}' width='{wpx}' height='{hpx}' fill='#fcfcfe' stroke='#ddd'/>"]
+    for z in zonas:          # (V1, V2, color, texto)
+        o.append(f"<rect x='{x0+z[0]*sx:.1f}' y='{y0-hpx}' width='{(z[1]-z[0])*sx:.1f}' height='{hpx}' fill='{z[2]}' opacity='.35'/>")
+        o.append(t(x0 + (z[0] + z[1]) / 2 * sx, y0 - hpx + 13, z[3], 9.5, 'bold', '#555'))
+    for p in range(0, 15, 2):
+        y = y0 - p * sy
+        o.append(f"<line x1='{x0-4}' y1='{y:.1f}' x2='{x0}' y2='{y:.1f}' stroke='#444'/>" + t(x0 - 8, y + 4, str(p), 9.5, 'normal', '#444', 'end'))
+        if p:
+            o.append(f"<line x1='{x0}' y1='{y:.1f}' x2='{x0+wpx}' y2='{y:.1f}' stroke='#eee'/>")
+    paso = paso or Vmax / 10
+    v = 0
+    while v <= Vmax + 1e-9:
+        x = x0 + v * sx
+        o.append(f"<line x1='{x:.1f}' y1='{y0}' x2='{x:.1f}' y2='{y0+4}' stroke='#444'/>" + t(x, y0 + 15, f'{v:g}'.replace('.', ','), 9.5, 'normal', '#444'))
+        v += paso
+    o.append(f"<line x1='{x0}' y1='{y0}' x2='{x0+wpx}' y2='{y0}' stroke='#444' stroke-width='1.4'/>")
+    o.append(f"<line x1='{x0}' y1='{y0}' x2='{x0}' y2='{y0-hpx}' stroke='#444' stroke-width='1.4'/>")
+    o.append(t(x0 + wpx / 2, y0 + 31, xl, 10.5, 'bold', '#444'))
+    o.append(t(x0 - 26, y0 - hpx / 2, 'pH', 11, 'bold', '#444'))
+    pts = []
+    N = 400
+    for i in range(N + 1):
+        V = Vmax * i / N
+        pts.append(f'{x0 + V*sx:.1f},{y0 - min(14, max(0, fn(V)))*sy:.1f}')
+    o.append(f"<polyline points='{' '.join(pts)}' fill='none' stroke='{color}' stroke-width='2.6'/>")
+    for V, pH, lab, dx, dy in puntos:
+        x, y = x0 + V * sx, y0 - pH * sy
+        o.append(f"<circle cx='{x:.1f}' cy='{y:.1f}' r='5' fill='{RO}' stroke='white' stroke-width='1.2'/>")
+        for q, l in enumerate(lab.split('|')):
+            o.append(t(x + dx, y + dy + q * 13, l, 10, 'bold' if q == 0 else 'normal', RO if q == 0 else '#222', 'start' if dx >= 0 else 'end'))
+    return ''.join(o)
+
+
+def escala(x, y, w, marcas, titulo=None):
+    """Barra de pH 0-14 con colores. marcas = [(pH, 'texto', arriba?)]"""
+    o = []
+    for i in range(14):
+        r = int(225 - i * 5) if i < 7 else int(120 - (i - 7) * 10)
+        col = ['#e74c3c', '#e95d3c', '#ec703d', '#ef833f', '#f29a42', '#f4b247', '#f6cb4d', '#a8d26b', '#7fc59a', '#5fb3b8', '#4f9fd0', '#4588d6', '#4a6fd2', '#5458c8'][i]
+        o.append(f"<rect x='{x + i*w/14:.1f}' y='{y}' width='{w/14+.5:.1f}' height='22' fill='{col}'/>")
+    for p in range(15):
+        o.append(t(x + p * w / 14, y + 36, str(p), 10, 'bold', '#333'))
+    for p, s, up in marcas:
+        xx = x + p * w / 14
+        if up:
+            o.append(f"<line x1='{xx:.1f}' y1='{y-4}' x2='{xx:.1f}' y2='{y-14}' stroke='#333'/>")
+            for q, l in enumerate(s.split('|')[::-1]):
+                o.append(t(xx, y - 18 - q * 13, l, 10, 'bold' if q == len(s.split('|')) - 1 else 'normal', '#222'))
+        else:
+            o.append(f"<line x1='{xx:.1f}' y1='{y+42}' x2='{xx:.1f}' y2='{y+50}' stroke='#333'/>")
+            for q, l in enumerate(s.split('|')):
+                o.append(t(xx, y + 62 + q * 13, l, 10, 'bold' if q == 0 else 'normal', '#222'))
+    return ''.join(o)
+
+
+# ================================================================ TEORÍA
+def T_bronsted():
+    o = [numero(16, 22, 1, 'Brønsted: el ácido DA un H⁺ (un protón) y la base lo COGE (diap. 5-6)')]
+    # HA + H2O
+    y = 90
+    o.append(ion(80, y, 'HA', 'r') + t(120, y + 5, '+', 16, 'bold') + ion(160, y, 'H₂O', 'n'))
+    o.append(flechita(205, y, 285, y) + t(245, y - 12, 'pasa un H⁺', 10.5, 'bold', MO))
+    o.append(ion(320, y, 'A⁻', 'p') + t(375, y + 5, '+', 16, 'bold') + ion(435, y, 'H₃O⁺', 'p'))
+    o.append(f"<path d='M86 {y-14} C110 {y-55} 150 {y-55} 160 {y-14}' fill='none' stroke='{RO}' stroke-width='1.8' stroke-dasharray='4 3' marker-end='url(#pta)'/>")
+    o.append(t(123, y - 48, 'H⁺', 11, 'bold', RO))
+    o.append(rotulo(80, y + 30, ['ácido', 'da el H⁺'], 10.5) + rotulo(160, y + 30, ['base', 'lo coge'], 10.5))
+    o.append(rotulo(315, y + 30, ['base conjugada', 'del HA'], 10.5) + rotulo(440, y + 30, ['ácido conjugado', 'del agua'], 10.5))
+    # pares
+    o.append(f"<path d='M80 {y+62} V{y+78} H320 V{y+62}' fill='none' stroke='{VE}' stroke-width='1.6'/>" + t(200, y + 94, 'par conjugado 1: HA / A⁻ (se diferencian en un H⁺)', 10.5, 'bold', VE))
+    o.append(f"<path d='M160 {y+62} V{y+104} H435 V{y+62}' fill='none' stroke='{AZ}' stroke-width='1.6'/>" + t(298, y + 120, 'par conjugado 2: H₃O⁺ / H₂O', 10.5, 'bold', AZ))
+    # base: NH3
+    x0 = 480
+    o.append(t(x0 + 110, 60, 'Con una base, al revés:', 11.5, 'bold', MO))
+    o.append(ion(x0 + 20, 95, 'NH₃', 'r') + t(x0 + 50, 100, '+', 14, 'bold') + ion(x0 + 80, 95, 'H₂O', 'n'))
+    o.append(flechita(x0 + 108, 95, x0 + 140, 95))
+    o.append(ion(x0 + 170, 95, 'NH₄⁺', 'p') + t(x0 + 198, 100, '+', 14, 'bold') + ion(x0 + 222, 95, 'OH⁻', 'p'))
+    o.append(rotulo(x0 + 110, 135, ['el AGUA da el H⁺ al NH₃', 'el agua hace de ácido con una base', 'y de base con un ácido: ANFÓTERA'], 10.5))
+    o.append(caja(30, 238, FW - 60, 58, ['Ácido = da H⁺   ·   Base = coge H⁺   ·   siempre van por parejas',
+                                         'Cuanto más fuerte es un ácido, más débil es su base conjugada (diap. 11)'], MO))
+    return fig(306, ''.join(o))
+
+
+D['T_bronsted'] = T_bronsted
+
+
+def T_escala():
+    o = [numero(16, 22, 2, 'El agua y la escala de pH (diap. 8-10)')]
+    o.append(ion(80, 70, 'H₂O', 'n') + t(110, 75, '+', 14, 'bold') + ion(140, 70, 'H₂O', 'n'))
+    o.append(t(186, 75, '⇌', 18, 'bold', MO))
+    o.append(ion(230, 70, 'H₃O⁺', 'p') + t(262, 75, '+', 14, 'bold') + ion(292, 70, 'OH⁻', 'p'))
+    o.append(t(340, 75, 'Kw = [H₃O⁺]·[OH⁻] = 1,0·10⁻¹⁴ (25 °C)', 11.5, 'bold', '#222', 'start'))
+    o.append(t(340, 93, 'en agua pura: [H₃O⁺] = [OH⁻] = 10⁻⁷ M → pH = 7', 10.5, 'normal', '#333', 'start'))
+    o.append(escala(60, 160, 600, [(1, 'HCl 0,1 M|[H₃O⁺] = 10⁻¹', True), (2.9, 'vinagre|≈ 2,9', True), (7, 'agua pura|10⁻⁷', True),
+                                   (7.4, 'sangre|7,4', False), (11.1, 'NH₃ 0,1 M|≈ 11,1', True), (13, 'NaOH 0,1 M|[OH⁻] = 10⁻¹', True),
+                                   (3.5, '← ÁCIDO|más H₃O⁺', False), (10.5, 'BÁSICO →|más OH⁻', False)]))
+    o.append(caja(30, 262, FW - 60, 76, ['pH = −log [H₃O⁺]    pOH = −log [OH⁻]    pH + pOH = 14',
+                                         'Cada unidad de pH es ×10 de H₃O⁺: pH 3 tiene 10 veces más H₃O⁺ que pH 4',
+                                         'Ejemplo: [H₃O⁺] = 2·10⁻³ M → pH = −log(0,002) = 2,70'], MO))
+    return fig(350, ''.join(o))
+
+
+D['T_escala'] = T_escala
+
+
+def T_fuerza():
+    o = [t(FW / 2, 18, 'Fuerte o débil: ¿cuántas moléculas se rompen? (10 HA en cada vaso)', 12, 'bold', MO)]
+    o.append(t(165, 52, 'ÁCIDO FUERTE (HCl): se rompen TODAS', 11, 'bold', RO))
+    o.append(vaso_i(40, 62, 250, 150, [('H₃O⁺', 10, 'p'), ('Cl⁻', 10, 'e')], 'acido', 2))
+    o.append(rotulo(165, 232, ['[H₃O⁺] = c (lo que puse)', 'reacción → (una sola flecha)', 'HCl, HBr, HI, HNO₃, H₂SO₄ (1.er H), HClO₄'], 10.5))
+    o.append(t(545, 52, 'ÁCIDO DÉBIL (acético): se rompen POCAS', 11, 'bold', VE))
+    o.append(vaso_i(420, 62, 250, 150, [('HA', 9, 'r'), ('A⁻', 1, 'p'), ('H₃O⁺', 1, 'p')], 'acido', 4))
+    o.append(rotulo(545, 232, ['casi todo sigue como HA', 'equilibrio ⇌ con su Ka', 'Ka pequeña → más débil'], 10.5))
+    o.append(caja(30, 290, FW - 60, 76, ['Ka = [A⁻][H₃O⁺] / [HA]      Kb = [HB⁺][OH⁻] / [B]      Ka · Kb = Kw',
+                                         'Ejemplo: acético 0,10 M (Ka = 1,8·10⁻⁵) → x = √(1,8·10⁻⁶) = 1,34·10⁻³ M → pH 2,87',
+                                         'solo se ha roto el 1,3 % (α = x / c)'], MO))
+    return fig(378, ''.join(o))
+
+
+D['T_fuerza'] = T_fuerza
+
+
+def T_hidrolisis():
+    o = [t(FW / 2, 18, '¿Qué pH tiene una sal? Mira de dónde viene cada ion (diap. 19-20)', 12, 'bold', MO)]
+    casos = [('NaCl', 'Na⁺ y Cl⁻: vienen de fuertes', 'no hacen nada', 'NEUTRA (pH 7)', 'agua', [('Na⁺', 4, 'e'), ('Cl⁻', 4, 'e')]),
+             ('CH₃COONa', 'AcO⁻ viene de un ácido débil', 'coge H⁺ del agua → OH⁻', 'BÁSICA', 'base', [('Na⁺', 3, 'e'), ('AcO⁻', 3, 'r'), ('OH⁻', 1, 'p')]),
+             ('NH₄Cl', 'NH₄⁺ viene de una base débil', 'da H⁺ al agua → H₃O⁺', 'ÁCIDA', 'acido', [('Cl⁻', 3, 'e'), ('NH₄⁺', 3, 'r'), ('H₃O⁺', 1, 'p')]),
+             ('NH₄CN', 'los dos vienen de débiles', 'gana el que tenga la K mayor', 'compara Ka y Kb', 'gris', [('NH₄⁺', 3, 'r'), ('CN⁻', 3, 'r')])]
+    for i, (sal, l1, l2, res, liq, its) in enumerate(casos):
+        x = 12 + i * 177
+        o.append(t(x + 80, 50, sal, 12, 'bold', MO))
+        o.append(vaso_i(x + 10, 60, 150, 110, its, liq, 5 + i))
+        o.append(rotulo(x + 85, 192, [res, l1, l2], 10))
+    o.append(caja(30, 250, FW - 60, 76, ['El ion que viene de un débil reacciona con el agua (hidrólisis)',
+                                         'NH₄⁺: Ka = Kw / Kb(NH₃) = 10⁻¹⁴/1,8·10⁻⁵ = 5,6·10⁻¹⁰ (pKa + pKb = 14)',
+                                         'Y se calcula igual que un ácido (o una base) débil'], MO))
+    return fig(338, ''.join(o))
+
+
+D['T_hidrolisis'] = T_hidrolisis
+
+
+def T_lewis():
+    o = [t(FW / 2, 18, 'Lewis: la base DA un par de electrones y el ácido lo ACEPTA (diap. 21-22)', 12, 'bold', MO)]
+    y = 110
+    # BF3
+    o.append(t(120, y + 6, 'BF₃', 20, 'bold', AZ) + t(120, y + 34, 'al B le falta un par', 10.5, 'normal', '#333'))
+    o.append(f"<rect x='150' y='{y-10}' width='18' height='18' rx='3' fill='none' stroke='{RO}' stroke-dasharray='3 2'/>")
+    o.append(t(159, y + 20, 'hueco', 9.5, 'bold', RO))
+    o.append(t(300, y + 6, ':NH₃', 20, 'bold', VE) + t(300, y + 34, 'el N tiene un par libre', 10.5, 'normal', '#333'))
+    o.append(f"<path d='M276 {y-14} C240 {y-50} 190 {y-50} 165 {y-14}' fill='none' stroke='{MO}' stroke-width='2' marker-end='url(#pta)'/>")
+    o.append(t(222, y - 46, 'el par', 10.5, 'bold', MO))
+    o.append(flechita(360, y, 420, y))
+    o.append(t(540, y + 6, 'F₃B ← NH₃', 20, 'bold', '#222') + t(540, y + 34, 'aducto (enlace covalente coordinado)', 10.5, 'normal', '#333'))
+    o.append(rotulo(120, y + 62, ['ÁCIDO de Lewis', 'acepta el par'], 11) + rotulo(300, y + 62, ['BASE de Lewis', 'da el par'], 11))
+    o.append(caja(30, 222, FW - 60, 94, ['Ácidos de Lewis: les faltan electrones o tienen sitio libre',
+                                         'BF₃, AlCl₃, FeCl₃, cationes metálicos (Cu²⁺, Fe³⁺, Al³⁺…), H⁺',
+                                         'Bases de Lewis: tienen pares solitarios: NH₃, H₂O, OH⁻, F⁻, Cl⁻, aminas',
+                                         'No hace falta tener H para ser ácido: el BF₃ no tiene ningún H'], MO))
+    return fig(328, ''.join(o))
+
+
+D['T_lewis'] = T_lewis
+
+
+def T_tampon():
+    o = [t(FW / 2, 18, 'Cómo funciona un tampón: dos «esponjas», una para cada ataque (diap. 24, 28)', 12, 'bold', MO)]
+    o.append(momento_t(240, 44, 1, 'Tampón: HA y A⁻ a la vez'))
+    o.append(vaso_i(260, 58, 200, 120, [('HA', 5, 'r'), ('A⁻', 5, 'r'), ('Na⁺', 5, 'e')], 'verde', 2))
+    o.append(flechita(255, 150, 175, 215) + t(165, 180, 'echo H₃O⁺', 10.5, 'bold', RO))
+    o.append(flechita(465, 150, 545, 215) + t(560, 180, 'echo OH⁻', 10.5, 'bold', AZ))
+    o.append(momento_t(10, 222, 2, 'El A⁻ se come el ácido'))
+    o.append(vaso_i(30, 236, 200, 110, [('HA', 6, 'p'), ('A⁻', 4, 'r'), ('Na⁺', 5, 'e'), ('H₂O', 1, 'n')], 'verde', 3))
+    o.append(t(130, 370, 'A⁻ + H₃O⁺ → HA + H₂O', 11, 'bold', '#222'))
+    o.append(t(130, 386, 'pH casi igual: 5/5 → 6/4', 10.5, 'normal', '#333'))
+    o.append(momento_t(470, 222, 3, 'El HA se come la base'))
+    o.append(vaso_i(490, 236, 200, 110, [('HA', 4, 'r'), ('A⁻', 6, 'p'), ('Na⁺', 5, 'e'), ('H₂O', 1, 'n')], 'verde', 4))
+    o.append(t(590, 370, 'HA + OH⁻ → A⁻ + H₂O', 11, 'bold', '#222'))
+    o.append(t(590, 386, 'pH casi igual: 5/5 → 4/6', 10.5, 'normal', '#333'))
+    o.append(caja(30, 404, FW - 60, 60, ['El H₃O⁺ o el OH⁻ que echo NO se quedan sueltos: los «come» una de las dos formas',
+                                         'Solo cambia un poco el cociente [A⁻]/[HA], y el pH apenas se mueve'], VE, '#f2fbf2'))
+    return fig(476, ''.join(o))
+
+
+D['T_tampon'] = T_tampon
+
+
+def T_intervalo():
+    o = [t(FW / 2, 18, 'Henderson-Hasselbalch: el pH depende del COCIENTE base/ácido (diap. 25, 29)', 12, 'bold', MO)]
+    x0, y0, w, h = 90, 250, 540, 190
+    # pH = pKa + log r, r from 0.01 to 100 (log -2..2) ; pKa = 4.74 ejemplo acético
+    o.append(f"<rect x='{x0 + w*1/4}' y='{y0-h}' width='{w/2}' height='{h}' fill='#d5efd9' opacity='.7'/>")
+    o.append(t(x0 + w / 2, y0 - h + 14, 'zona útil: de 1/10 a 10/1 → pKa ± 1', 10.5, 'bold', VE))
+    o.append(f"<line x1='{x0}' y1='{y0}' x2='{x0+w}' y2='{y0}' stroke='#444' stroke-width='1.4'/><line x1='{x0}' y1='{y0}' x2='{x0}' y2='{y0-h}' stroke='#444' stroke-width='1.4'/>")
+    for k, lab in enumerate(['1/100', '1/10', '1/1', '10/1', '100/1']):
+        x = x0 + k * w / 4
+        o.append(f"<line x1='{x}' y1='{y0}' x2='{x}' y2='{y0+4}' stroke='#444'/>" + t(x, y0 + 16, lab, 10, 'bold', '#444'))
+    o.append(t(x0 + w / 2, y0 + 34, 'cociente [A⁻] / [HA]  (base / ácido)', 10.5, 'bold', '#444'))
+    for p in (2.74, 3.74, 4.74, 5.74, 6.74):
+        y = y0 - (p - 2.74) / 4 * (h - 20)
+        o.append(t(x0 - 8, y + 4, f'{p:.2f}'.replace('.', ','), 10, 'normal', '#444', 'end'))
+    o.append(t(x0 - 50, y0 - h / 2, 'pH', 11, 'bold', '#444'))
+    o.append(f"<line x1='{x0}' y1='{y0}' x2='{x0+w}' y2='{y0-(h-20)}' stroke='{AZ}' stroke-width='2.6'/>")
+    xm, ym = x0 + w / 2, y0 - (h - 20) / 2
+    o.append(f"<circle cx='{xm}' cy='{ym}' r='5' fill='{RO}'/>" + t(xm + 10, ym + 16, 'mitad y mitad → pH = pKa = 4,74', 10.5, 'bold', RO, 'start'))
+    o.append(caja(30, 300, FW - 60, 76, ['pH = pKa + log ([base] / [ácido])      (vale igual con mmol, porque el volumen se va)',
+                                         'Ejemplo acético (pKa 4,74): 10 mmol AcOH + 20 mmol AcO⁻ → pH = 4,74 + log 2 = 5,04',
+                                         'Elige un par con pKa cerca del pH que quieres (como mucho ± 1)'], MO))
+    return fig(388, ''.join(o))
+
+
+D['T_intervalo'] = T_intervalo
+
+
+def T_indicador():
+    o = [t(FW / 2, 18, 'Un indicador es un ácido débil con color: cambia de color alrededor de su pKa (diap. 31-32)', 12, 'bold', MO)]
+    o.append(ion(150, 70, 'HIn', 'n') + t(190, 75, '⇌', 18, 'bold', MO) + ion(240, 70, 'In⁻', 'p') + t(270, 75, '+ H₃O⁺', 12, 'bold', '#222', 'start'))
+    o.append(t(150, 100, 'color 1 (incoloro)', 10.5, 'bold', '#555') + t(240, 100, 'color 2 (rosa)', 10.5, 'bold', '#c2185b'))
+    o.append(t(560, 75, 'fenolftaleína: vira entre 8,2 y 10', 11, 'bold', '#222') + t(560, 93, '(diap. 32: 8,2 – 12, rosa intenso)', 10, 'normal', '#555'))
+    o.append(escala(60, 160, 600, [(8.2, 'empieza|rosa', True), (10, 'rosa|del todo', True), (4.4, 'naranja de metilo|3,1 – 4,4', True), (7, 'pH 7', False)]))
+    x = 60 + 8.2 * 600 / 14
+    o.append(f"<rect x='{x}' y='156' width='{1.8*600/14}' height='30' fill='none' stroke='#c2185b' stroke-width='2.4'/>")
+    o.append(caja(30, 260, FW - 60, 60, ['Se elige un indicador que cambie de color en el pH del punto de equivalencia',
+                                         'Si el indicador cambia en otro pH, el «punto final» no coincide y la cuenta sale mal'], MO))
+    return fig(332, ''.join(o))
+
+
+D['T_indicador'] = T_indicador
+
+
+def T_curvas():
+    o = [t(FW / 2, 18, 'Las tres curvas de valoración (diap. 33-38): 25 mL de ácido 0,1 M con NaOH 0,1 M', 12, 'bold', MO)]
+    def fuerte(V):
+        return ph_exacto(0.1 * V / (25 + V), 0.1 * 25 / (25 + V), [])
+    def debil(V):
+        return ph_exacto(0.1 * V / (25 + V), 0, [(0.1 * 25 / (25 + V), [4.74], 0)])
+    o.append(t(185, 48, 'Fuerte + fuerte (HCl)', 11, 'bold', AZ))
+    o.append(curva(60, 260, 260, 190, 50, fuerte, [(25, 7, 'equivalencia|pH = 7', 8, 20)], paso=10))
+    o.append(t(545, 48, 'Débil + fuerte (acético)', 11, 'bold', VE))
+    o.append(curva(420, 260, 260, 190, 50, debil, [(0, debil(0), '① inicio', 8, 4), (12.5, 4.74, '② mitad: pH = pKa', 8, 18),
+                                                   (25, debil(25), '③ equiv.: pH > 7', 8, 18)], paso=10, color=VE))
+    o.append(caja(30, 310, FW - 60, 76, ['Fuerte-fuerte: el salto está centrado en 7 (en la equivalencia solo hay NaCl)',
+                                         'Débil-fuerte: empieza más arriba, tiene un tramo plano (tampón) y la equivalencia es BÁSICA',
+                                         'porque en la equivalencia solo queda la base conjugada (AcO⁻), que hidroliza'], MO))
+    return fig(398, ''.join(o))
+
+
+D['T_curvas'] = T_curvas
+
+
+# ================================================================ TIPOS
+def TA_receta():
+    o = [t(FW / 2, 18, '¿Qué hay en el vaso? Según eso, una fórmula u otra', 12, 'bold', MO)]
+    filas = [('Ácido fuerte (HCl 0,01 M)', [('H₃O⁺', 3, 'p'), ('Cl⁻', 3, 'e')], '[H₃O⁺] = c', 'pH = 2'),
+             ('Ácido débil (HA, Ka)', [('HA', 4, 'r'), ('A⁻', 1, 'p'), ('H₃O⁺', 1, 'p')], 'x² / (c − x) = Ka', 'x = [H₃O⁺]'),
+             ('Base débil o sal básica (AcO⁻)', [('AcO⁻', 4, 'r'), ('OH⁻', 1, 'p'), ('Na⁺', 4, 'e')], 'x² / (c − x) = Kb = Kw/Ka', 'x = [OH⁻]'),
+             ('Anfótero (HCO₃⁻, H₂PO₄⁻, HSO₃⁻)', [('HCO₃⁻', 4, 'r'), ('Na⁺', 4, 'e')], 'pH = (pKa1 + pKa2) / 2', 'no depende de c'),
+             ('Poliprótico (H₂A)', [('H₂A', 4, 'r'), ('HA⁻', 1, 'p'), ('H₃O⁺', 1, 'p')], 'solo la 1.ª Ka da el pH', '[A²⁻] = Ka2')]
+    for i, (nom, its, f1, f2) in enumerate(filas):
+        y = 42 + i * 88
+        o.append(t(20, y + 14, nom, 11.5, 'bold', MO, 'start'))
+        o.append(vaso_i(260, y, 190, 78, its, 'agua', 9 + i))
+        o.append(flechita(458, y + 40, 490, y + 40))
+        o.append(t(500, y + 36, f1, 11.5, 'bold', '#222', 'start') + t(500, y + 54, f2, 10.5, 'normal', '#444', 'start'))
+    return fig(42 + 5 * 88 + 6, ''.join(o))
+
+
+D['TA_receta'] = TA_receta
+
+D['TA_pelicula'] = P([('Lo que echo', [('HA', 10, 'r')], ['HA 0,10 M', 'aún no se ha roto nada']),
+                      ('Se rompe un poco', [('HA', 9, 'r'), ('A⁻', 1, 'p'), ('H₃O⁺', 1, 'p')], ['cada HA que se rompe', 'da 1 A⁻ y 1 H₃O⁺']),
+                      ('Equilibrio', [('HA', 9, 'r'), ('A⁻', 1, 'p'), ('H₃O⁺', 1, 'p')], ['0,10 − x · x · x', 'Ka = x² / (0,10 − x)'])],
+                     titulo='Un ácido débil en agua, momento a momento (ejemplo: HA 0,10 M, Ka = 1,8·10⁻⁵)',
+                     etiquetas=['HA + H₂O ⇌|A⁻ + H₃O⁺', 'hasta que|se cumple Ka'],
+                     caja_final=['x = √(Ka·c) = √(1,8·10⁻⁶) = 1,34·10⁻³ M → pH = 2,87',
+                                 'x es el 1,3 % de 0,10 → desprecio x frente a c (vale si c > 100·Ka)'])
+
+D['TB_pelicula'] = P([('Ácido débil solo', [('HA', 5, 'r')], ['10 mmol HA']),
+                      ('Su sal sola', [('A⁻', 10, 'r'), ('Na⁺', 10, 'e')], ['20 mmol NaA']),
+                      ('Los junto', [('HA', 5, 'r'), ('A⁻', 10, 'r'), ('Na⁺', 10, 'e')], ['10 mmol HA + 20 mmol A⁻', 'NO reaccionan entre sí'])],
+                     titulo='Mezclar un ácido débil con su base conjugada = un tampón hecho|(cada bolita = 2 mmol)',
+                     etiquetas=['', 'mezclo'],
+                     caja_final=['pH = pKa + log (20 / 10) = pKa + 0,30',
+                                 'cuento mmol (no hace falta dividir: el volumen es el mismo para los dos)'])
+
+D['TC_pelicula'] = P([('Ácido débil', [('HA', 10, 'r')], ['10 mmol HA']),
+                      ('Echo NaOH (4 mmol)', [('HA', 10, 'r'), ('OH⁻', 4, 'x'), ('Na⁺', 4, 'e')], ['el OH⁻ ataca al HA']),
+                      ('Reacciona TODO el OH⁻', [('HA', 6, 'r'), ('A⁻', 4, 'p'), ('Na⁺', 4, 'e')], ['6 mmol HA · 4 mmol A⁻', '¡ya es un tampón!'])],
+                     titulo='Fabricar un tampón: ácido débil + un poco de base fuerte',
+                     etiquetas=['', 'HA + OH⁻ →|A⁻ + H₂O'],
+                     caja_final=['La reacción con el fuerte va hasta el final (→): se gasta el que esté en menor cantidad',
+                                 'pH = pKa + log (4 / 6)   ·   si quiero un pH dado, la incógnita son los mmol de NaOH'])
+
+
+def TC_mmol():
+    o = [t(FW / 2, 18, 'La cuenta de mmol: antes · reacciona · después (la tabla de los problemas de tampón)', 12, 'bold', MO)]
+    filas = [('', ['HA', 'OH⁻', 'A⁻'], '#444'), ('Antes', ['10', '4', '0'], '#222'), ('Reacciona', ['− 4', '− 4', '+ 4'], RO), ('Después', ['6', '0', '4'], VE)]
+    for k, (nom, vals, col) in enumerate(filas):
+        y = 56 + k * 24
+        o.append(f"<rect x='100' y='{y-16}' width='520' height='24' fill='{'#f6effb' if k == 0 else ('#f2fbf2' if k == 3 else 'white')}' stroke='#ddd'/>")
+        o.append(t(170, y, nom, 11.5, 'bold', MO))
+        for j, v in enumerate(vals):
+            o.append(t(320 + j * 110, y, v, 12, 'bold', col))
+    o.append(caja(30, 160, FW - 60, 76, ['mmol = M × mL  (así no arrastro ceros)',
+                                         'El fuerte (OH⁻ o H₃O⁺) se gasta entero si es el que menos hay',
+                                         'Lo que queda en la fila «después» es lo que va a Henderson-Hasselbalch'], MO))
+    return fig(248, ''.join(o))
+
+
+D['TC_mmol'] = TC_mmol
+
+
+def TD_pelicula():
+    o = [t(FW / 2, 18, 'Valoración de 25 mL de acético 0,10 M con NaOH 0,10 M: qué hay en el matraz en cada punto', 12, 'bold', MO)]
+    frames = [('Inicio', [('HA', 6, 'r')], ['V = 0', 'ácido débil solo']),
+              ('Mitad', [('HA', 3, 'r'), ('A⁻', 3, 'p'), ('Na⁺', 3, 'e')], ['V = 12,5 mL', 'tampón 1:1 → pH = pKa']),
+              ('Equivalencia', [('A⁻', 6, 'p'), ('Na⁺', 6, 'e')], ['V = 25 mL', 'solo la base A⁻ → pH > 7']),
+              ('Exceso', [('A⁻', 6, 'p'), ('Na⁺', 8, 'e'), ('OH⁻', 2, 'x')], ['V > 25 mL', 'manda el OH⁻ que sobra'])]
+    c, yb = peli(frames, top=60, h=110)
+    o.append(c)
+    def debil(V):
+        return ph_exacto(0.1 * V / (25 + V), 0, [(0.1 * 25 / (25 + V), [4.74], 0)])
+    o.append(curva(110, yb + 210, 520, 190, 40, debil, [(0, debil(0), '1', 8, 4), (12.5, 4.74, '2', -8, -6), (25, debil(25), '3', 8, 16), (35, debil(35), '4', -8, -8)], paso=5, color=VE))
+    return fig(yb + 260, ''.join(o))
+
+
+D['TD_pelicula'] = TD_pelicula
+
+
+# ================================================================ PROBLEMAS · TIPO A
+D['P10-1'] = P([('Lo que echo', [('BrAcH', 10, 'r')], ['BrCH₂COOH 0,0500 M', 'pKa 2,902: bastante «fuerte»']),
+                ('Se rompe un 15 %', [('BrAcH', 9, 'r'), ('BrAc⁻', 2, 'p'), ('H₃O⁺', 2, 'p')], ['de cada 100 se rompen ~15']),
+                ('Lo que cuenta el hielo', [('BrAcH', 9, 'r'), ('BrAc⁻', 2, 'p'), ('H₃O⁺', 2, 'p')], ['partículas = c + x', '0,0573 M (no 0,0500)'])],
+               titulo='P10-1 · Ácido bromoacético: no se rompe todo, pero tampoco poco',
+               etiquetas=['HA ⇌|A⁻ + H₃O⁺', 'cuento|partículas'],
+               caja_final=['x = 7,31·10⁻³ M (2.º grado: no se puede despreciar, α = 14,6 %)',
+                           'ΔTf = 1,86 · 0,0573 = 0,107 °C → Tf = −0,107 °C   ·   Π = 0,0573 · R · T = 1,40 atm'])
+
+D['P10-2'] = P([('Oxálico', [('H₂Ox', 8, 'r')], ['50 mmol H₂Ox']),
+                ('+ NaOH, 50 mmol', [('H₂Ox', 8, 'r'), ('OH⁻', 8, 'x'), ('Na⁺', 8, 'e')], ['el OH⁻ quita el 1.er H⁺']),
+                ('Solo queda HOx⁻', [('HOx⁻', 8, 'p'), ('Na⁺', 8, 'e')], ['50 mmol en 200 mL', '0,250 M de NaHOx'])],
+               titulo='P10-2 · Oxálico + NaOH en la misma cantidad: queda la sal ácida (anfótera)',
+               etiquetas=['', 'H₂Ox + OH⁻ →|HOx⁻ + H₂O'],
+               caja_final=['HOx⁻ puede dar y coger H⁺ (anfótero) → pH = (1,25 + 4,27) / 2 = 2,76',
+                           'Π: Na⁺ 0,250 + HOx⁻ 0,250 = 0,500 M de partículas → Π = 0,500 · R · T ≈ 12,2-12,3 atm'])
+
+D['P10-3'] = P([('Lo que echo', [('HA', 10, 'r')], ['HA 0,100 M']),
+                ('Se rompe x', [('HA', 7, 'r'), ('A⁻', 3, 'p'), ('H₃O⁺', 3, 'p')], ['quedan 0,100 − x']),
+                ('La Π lo cuenta', [('HA', 7, 'r'), ('A⁻', 3, 'p'), ('H₃O⁺', 3, 'p')], ['c total = 0,100 + x', '= 0,1316 M'])],
+               titulo='P10-3 · De la presión osmótica a la Ka: la Π «cuenta» las partículas',
+               etiquetas=['HA ⇌|A⁻ + H₃O⁺', 'mido Π'],
+               caja_final=['Π = c_total · R · T → c_total = 3,22 / 24,47 = 0,1316 M → x = 0,0316 M',
+                           'α = 0,0316/0,100 = 32 %   ·   Ka = 0,0316² / 0,0684 = 1,5·10⁻²'])
+
+D['P10-4'] = P([('Lo que echo', [('H₃PO₄', 10, 'r')], ['0,2000 M']),
+                ('1.ª ruptura (Ka1)', [('H₃PO₄', 8, 'r'), ('H₂PO₄⁻', 2, 'p'), ('H₃O⁺', 2, 'p')], ['se rompe el 17 %']),
+                ('2.ª y 3.ª: casi nada', [('H₃PO₄', 8, 'r'), ('H₂PO₄⁻', 2, 'p'), ('H₃O⁺', 2, 'p')], ['HPO₄²⁻ = Ka2', 'PO₄³⁻ ≈ 10⁻¹⁹'])],
+               titulo='P10-4 · Ácido fosfórico: solo la primera Ka cuenta para el pH',
+               etiquetas=['Ka1 = 7,1·10⁻³', 'Ka2, Ka3|minúsculas'],
+               caja_final=['x = 0,0343 M (2.º grado) → pH = 1,47 · α = 17 %',
+                           'HPO₄²⁻ = Ka2 = 6,3·10⁻⁸ M · PO₄³⁻ = 7,8·10⁻¹⁹ M · Π (30 °C) = 0,234 · R · T = 5,82 atm'])
+
+D['P10-5'] = P([('NaHSO₃ 0,050 M', [('HSO₃⁻', 6, 'r'), ('Na⁺', 6, 'e')], ['5 mmol HSO₃⁻', 'anfótero: pH 4,54']),
+                ('+ 3 mmol NaOH', [('HSO₃⁻', 6, 'r'), ('Na⁺', 10, 'e'), ('OH⁻', 4, 'x')], ['el OH⁻ quita el 2.º H⁺']),
+                ('Tampón HSO₃⁻/SO₃²⁻', [('HSO₃⁻', 2, 'r'), ('SO₃²⁻', 4, 'p'), ('Na⁺', 10, 'e')], ['2 mmol HSO₃⁻', '3 mmol SO₃²⁻'])],
+               titulo='P10-5 · Bisulfito sódico (anfótero) y después un poco de NaOH',
+               etiquetas=['30 mL de|NaOH 0,10 M', 'HSO₃⁻ + OH⁻ →|SO₃²⁻ + H₂O'],
+               caja_final=['a) pH = (pKa1 + pKa2)/2 = (1,89 + 7,20)/2 = 4,54 · [SO₃²⁻] = Ka2 · 0,050 / [H₃O⁺] = 1,1·10⁻⁴ M',
+                           'b) pH = pKa2 + log (3/2) = 7,20 + 0,18 = 7,38'])
+
+D['P10-6'] = P([('Na₂CO₃ en agua', [('CO₃²⁻', 9, 'r'), ('Na⁺', 6, 'e')], ['0,0943 M de CO₃²⁻']),
+                ('Coge H⁺ del agua', [('CO₃²⁻', 6, 'r'), ('HCO₃⁻', 3, 'p'), ('OH⁻', 3, 'p'), ('Na⁺', 6, 'e')], ['Kb1 = Kw/Ka2 = 10⁻¹·⁷', '¡base bastante fuerte!']),
+                ('Equilibrio', [('CO₃²⁻', 6, 'r'), ('HCO₃⁻', 3, 'p'), ('OH⁻', 3, 'p'), ('Na⁺', 6, 'e')], ['se rompe un 37 %', 'H₂CO₃ = Kb2'])],
+               titulo='P10-6 · El carbonato sódico es una base: el CO₃²⁻ coge H⁺ del agua',
+               etiquetas=['CO₃²⁻ + H₂O ⇌|HCO₃⁻ + OH⁻', ''],
+               caja_final=['x = [OH⁻] = 0,0345 M (2.º grado) → pOH 1,46 → pH = 12,54',
+                           '[CO₃²⁻] = 0,0598 M · [HCO₃⁻] = 0,0345 M · [H₂CO₃] = Kb2 = 3,16·10⁻⁸ M'])
+
+D['P10-7'] = P([('Lo que echo', [('H₂A', 10, 'r')], ['19,5 g en 0,250 L', '0,750 M']),
+                ('1.ª ruptura', [('H₂A', 9, 'r'), ('HA⁻', 1, 'p'), ('H₃O⁺', 1, 'p')], ['Ka1 = 10⁻²·⁸']),
+                ('2.ª: casi nada', [('H₂A', 9, 'r'), ('HA⁻', 1, 'p'), ('H₃O⁺', 1, 'p')], ['[A²⁻] = Ka2'])],
+               titulo='P10-7 · Ácido malónico (diprótico): el pH lo da la 1.ª ruptura',
+               etiquetas=['H₂A ⇌|HA⁻ + H₃O⁺', 'HA⁻ ⇌|A²⁻ + H₃O⁺'],
+               caja_final=['x = 0,0337 M → pH = 1,47 · [H₂A] = 0,716 M · [HA⁻] = 0,0337 M',
+                           '[A²⁻] = Ka2 = 10⁻⁵·⁷³ = 1,86·10⁻⁶ M (porque [HA⁻] = [H₃O⁺] y se van)'])
+
+D['P10-8'] = P([('Lo que echo', [('H₂A', 10, 'r')], ['adípico 0,10 M']),
+                ('1.ª ruptura', [('H₂A', 10, 'r'), ('HA⁻', 1, 'p'), ('H₃O⁺', 1, 'p')], ['solo un 2 %']),
+                ('2.ª: casi nada', [('H₂A', 10, 'r'), ('HA⁻', 1, 'p'), ('H₃O⁺', 1, 'p')], ['[A²⁻] = Ka2'])],
+               titulo='P10-8 · Ácido adípico (diprótico): igual que el malónico',
+               etiquetas=['Ka1', 'Ka2'],
+               caja_final=['x = √(3,9·10⁻⁵ · 0,10) = 2,0·10⁻³ M → pH = 2,7',
+                           '[A²⁻] = Ka2 = 3,9·10⁻⁶ M · [OH⁻] = Kw / [H₃O⁺] = 5,0·10⁻¹² M'])
+
+D['P10-9'] = P([('Formiato K 0,250 M', [('HCOO⁻', 6, 'r'), ('K⁺', 6, 'e')], ['base débil', 'Kb = 10⁻¹⁰·²⁶']),
+                ('Coge un poco de H⁺', [('HCOO⁻', 6, 'r'), ('K⁺', 6, 'e'), ('OH⁻', 1, 'p')], ['pH = 8,57']),
+                ('Bicarbonato K 0,250 M', [('HCO₃⁻', 6, 'r'), ('K⁺', 6, 'e')], ['anfótero', 'pH = (6,36 + 10,33)/2 = 8,35'])],
+               titulo='P10-9 · Dos sales, dos maneras de calcular el pH',
+               etiquetas=['', 'otra|disolución'],
+               caja_final=['Formiato: solo puede coger H⁺ → base débil: x = √(Kb·c) = 3,7·10⁻⁶ M → pH = 8,57',
+                           'Bicarbonato: puede coger Y dar H⁺ → anfótero: media de los dos pKa = 8,35'])
+
+
+# ================================================================ PROBLEMAS · TIPO B
+D['P10-10'] = P([('NaHCO₃ 0,250 M', [('HCO₃⁻', 6, 'r'), ('Na⁺', 6, 'e')], ['37,5 mmol', 'anfótero: pH 8,34']),
+                 ('Na₂CO₃ 0,300 M', [('CO₃²⁻', 5, 'r'), ('Na⁺', 10, 'e')], ['30,0 mmol', 'base: pH 11,90']),
+                 ('Mezcla (250 mL)', [('HCO₃⁻', 6, 'r'), ('CO₃²⁻', 5, 'r'), ('Na⁺', 10, 'e')], ['no reaccionan entre sí', 'tampón HCO₃⁻/CO₃²⁻'])],
+                titulo='P10-10 · Bicarbonato y carbonato: cada uno por separado y juntos',
+                etiquetas=['', 'mezclo'],
+                caja_final=['pH mezcla = pKa2 + log (30,0 / 37,5) = 10,33 − 0,10 = 10,23'])
+
+D['P10-11'] = P([('Grupo 1: A + B + agua', [('H₂PO₄⁻', 4, 'r'), ('HPO₄²⁻', 5, 'r'), ('Na⁺', 10, 'e')], ['55 + 70 mmol en 500 mL', 'pH 7,30 · Π 15,7 atm']),
+                 ('Grupo 2: B + HCl', [('HPO₄²⁻', 9, 'r'), ('H₃O⁺', 4, 'x'), ('Cl⁻', 4, 'e'), ('Na⁺', 9, 'e')], ['125 mmol HPO₄²⁻', '+ 55 mmol HCl']),
+                 ('Mismo tampón… + NaCl', [('H₂PO₄⁻', 4, 'p'), ('HPO₄²⁻', 5, 'r'), ('Na⁺', 9, 'e'), ('Cl⁻', 4, 'e')], ['mismo pH y misma c', 'pero Π = 21,0 atm'])],
+                titulo='P10-11 · El mismo tampón por dos caminos: ¿la misma presión osmótica?',
+                etiquetas=['otro|camino', 'HPO₄²⁻ + H₃O⁺ →|H₂PO₄⁻ + H₂O'],
+                caja_final=['357 mL de B + 27,7 mL de HCl 2,0 M, hasta 500 mL',
+                            'Π distinta: el camino 2 deja además el NaCl que se forma (más partículas)'])
+
+D['P10-12'] = P([('TEA 0,230 M', [('TEA', 8, 'r')], ['base débil', 'pH 12,06']),
+                 ('TEAH⁺Cl⁻ 0,360 M', [('TEAH⁺', 8, 'r'), ('Cl⁻', 8, 'e')], ['ácido débil', 'pH 5,61']),
+                 ('Mezcla 500 mL, pH 10', [('TEA', 2, 'r'), ('TEAH⁺', 10, 'r'), ('Cl⁻', 10, 'e')], ['103 mL TEA', '+ 397 mL TEAH⁺'])],
+                titulo='P10-12 · Trietilamina y su sal: qué volúmenes mezclar para pH 10',
+                etiquetas=['', 'mezclo'],
+                caja_final=['pKa(TEAH⁺) = 14 − 3,22 = 10,78 → a pH 10: TEA/TEAH⁺ = 10^(10 − 10,78) = 0,166',
+                            '0,230·V₁ / (0,360·V₂) = 0,166 con V₁ + V₂ = 500 mL'])
+
+D['P10-13'] = P([('Succínico 0,500 M', [('H₂S', 8, 'r')], ['ácido débil', 'pH 2,3']),
+                 ('NaHSucc 0,300 M', [('HS⁻', 8, 'r'), ('Na⁺', 8, 'e')], ['anfótero', 'pH 4,9']),
+                 ('300 + 500 mL', [('H₂S', 6, 'r'), ('HS⁻', 6, 'r'), ('Na⁺', 6, 'e')], ['150 mmol + 150 mmol', 'mitad y mitad'])],
+                titulo='P10-13 · Ácido succínico y su sal ácida',
+                etiquetas=['', 'mezclo'],
+                caja_final=['pH mezcla = pKa1 + log (150 / 150) = pKa1 = 4,2'])
+
+D['P10-14'] = P([('KH₂PO₄ 0,250 M', [('H₂PO₄⁻', 6, 'r'), ('K⁺', 6, 'e')], ['¿V₁?']),
+                 ('K₂HPO₄ 0,320 M', [('HPO₄²⁻', 4, 'r'), ('K⁺', 8, 'e')], ['¿V₂?']),
+                 ('1,000 L a pH 7', [('H₂PO₄⁻', 6, 'r'), ('HPO₄²⁻', 4, 'r'), ('K⁺', 10, 'e')], ['HPO₄²⁻/H₂PO₄⁻ = 0,63'])],
+                titulo='P10-14 · Fosfato para pH 7: el par H₂PO₄⁻/HPO₄²⁻ (pKa2 = 7,20)',
+                etiquetas=['', 'mezclo'],
+                caja_final=['0,320·V₂ / (0,250·V₁) = 10^(7 − 7,20) = 0,630 y V₁ + V₂ = 1,000 L',
+                            'V₁ = 0,670 L de KH₂PO₄ · V₂ = 0,330 L de K₂HPO₄'])
+
+D['P10-15'] = P([('Mezcla 60 + 40 mL', [('AcOH', 4, 'r'), ('AcO⁻', 10, 'r'), ('Na⁺', 10, 'e')], ['9,0 mmol AcOH', '24,4 mmol AcO⁻ · pH 5,19']),
+                 ('Echo HCl', [('AcOH', 4, 'r'), ('AcO⁻', 10, 'r'), ('Na⁺', 10, 'e'), ('H₃O⁺', 2, 'x'), ('Cl⁻', 2, 'e')], ['y mmol de H₃O⁺']),
+                 ('pH 5,0', [('AcOH', 5, 'p'), ('AcO⁻', 9, 'r'), ('Na⁺', 10, 'e'), ('Cl⁻', 2, 'e')], ['(24,4 − y) / (9,0 + y)', '= 10^0,24'])],
+                titulo='P10-15 · Acético + acetato, y después un poco de HCl para bajar a pH 5',
+                etiquetas=['HCl 1,000 M', 'AcO⁻ + H₃O⁺ →|AcOH + H₂O'],
+                caja_final=['y = 3,19 mmol → 3,20 mL de HCl 1,000 M'])
+
+D['P10-16'] = P([('30 mL fórmico 0,052 M', [('HCOOH', 5, 'r')], ['1,56 mmol']),
+                 ('+ 30 mL formiato', [('HCOOH', 5, 'r'), ('HCOO⁻', 6, 'r'), ('Na⁺', 6, 'e')], ['1,80 mmol', 'pH 3,80 · Π 2,1 atm']),
+                 ('+ NaOH → pH 4,00', [('HCOOH', 3, 'r'), ('HCOO⁻', 8, 'p'), ('Na⁺', 8, 'e')], ['(1,80 + y)/(1,56 − y)', '= 10^0,26'])],
+                titulo='P10-16 · Tampón fórmico/formiato: pH, Π y cuánta NaOH para subir a pH 4',
+                etiquetas=['mezclo', 'HCOOH + OH⁻ →|HCOO⁻ + H₂O'],
+                caja_final=['y = 0,368 mmol → 3,7 mL de NaOH 0,10 M'])
+
+D['P10-17'] = P([('25,0 mL KH₂PO₄', [('H₂PO₄⁻', 6, 'r'), ('K⁺', 6, 'e')], ['8,00 mmol']),
+                 ('35,0 mL K₂HPO₄', [('HPO₄²⁻', 7, 'r'), ('K⁺', 14, 'e')], ['10,19 mmol']),
+                 ('Juntos (60 mL)', [('H₂PO₄⁻', 4, 'r'), ('HPO₄²⁻', 5, 'r'), ('K⁺', 14, 'e')], ['pH 7,31', 'K⁺ 0,473 M'])],
+                titulo='P10-17 · Tampón fosfato: pH, TODAS las especies y Π a 37 °C',
+                etiquetas=['', 'mezclo'],
+                caja_final=['pH = 7,21 + log (10,19 / 8,00) = 7,31 · las especies raras con Ka1 y Ka3',
+                            'Π = (K⁺ + H₂PO₄⁻ + HPO₄²⁻) · R · T = 0,776 · 0,08206 · 310,15 = 19,7 atm'])
+
+D['P10-18'] = P([('Fórmico 0,052 M', [('HCOOH', 8, 'r')], ['pH 2,52']),
+                 ('Formiato 0,060 M', [('HCOO⁻', 8, 'r'), ('Na⁺', 8, 'e')], ['pH 8,26']),
+                 ('30 + 20 mL', [('HCOOH', 8, 'r'), ('HCOO⁻', 6, 'r'), ('Na⁺', 6, 'e')], ['1,56 + 1,20 mmol', 'pH 3,63 → NaOH'])],
+                titulo='P10-18 · Fórmico y formiato: cada uno, la mezcla, y cuánto añadir para pH 4',
+                etiquetas=['', 'mezclo'],
+                caja_final=['pH 3,63 < 4 → hay que SUBIRLO: NaOH (no HCl)',
+                            '(1,20 + y)/(1,56 − y) = 10^0,26 → y = 0,581 mmol → 5,8 mL de NaOH 0,10 M'])
+
+D['P10-19'] = P([('KH₂PO₄ (250 mL)', [('H₂PO₄⁻', 8, 'r'), ('K⁺', 8, 'e')], ['0,441 M · anfótero', 'pH 4,67']),
+                 ('H₃PO₄ (250 mL)', [('H₃PO₄', 6, 'r')], ['0,326 M', 'pH 1,34']),
+                 ('Mezcla (500 mL)', [('H₃PO₄', 6, 'r'), ('H₂PO₄⁻', 8, 'r'), ('K⁺', 8, 'e')], ['0,163 + 0,220 M', 'pH 2,25 · Π 14,8 atm'])],
+                titulo='P10-19 · Fosfórico y dihidrogenofosfato: cada uno y la mezcla',
+                etiquetas=['', 'mezclo'],
+                caja_final=['El par ahora es H₃PO₄/H₂PO₄⁻ → pKa1: pH = 2,12 + log (0,220/0,163) = 2,25'])
+
+D['P10-20'] = P([('Tampón', [('H₂PO₄⁻', 4, 'r'), ('HPO₄²⁻', 6, 'r'), ('Na⁺', 16, 'e')], ['0,10 M + 0,15 M']),
+                 ('pH con Ka2', [('H₂PO₄⁻', 4, 'r'), ('HPO₄²⁻', 6, 'r'), ('Na⁺', 16, 'e')], ['pH 7,4']),
+                 ('Las especies raras', [('H₃PO₄', 1, 'n'), ('PO₄³⁻', 1, 'n')], ['con Ka1 y Ka3', '≈ 10⁻⁷ y 10⁻⁶ M'])],
+                titulo='P10-20 · Tampón NaH₂PO₄/Na₂HPO₄: pH y todas las especies',
+                etiquetas=['H-H', 'meto el H₃O⁺|en Ka1 y Ka3'],
+                caja_final=['pH = 7,21 + log (0,15/0,10) = 7,38 ≈ 7,4 · [Na⁺] = 0,10 + 2·0,15 = 0,40 M'])
+
+D['P10-21'] = P([('Tampón', [('HPO₄²⁻', 6, 'r'), ('PO₄³⁻', 4, 'r'), ('Na⁺', 16, 'e')], ['0,15 M + 0,10 M']),
+                 ('pH con Ka3', [('HPO₄²⁻', 6, 'r'), ('PO₄³⁻', 4, 'r'), ('Na⁺', 16, 'e')], ['pH 12,20']),
+                 ('Hacia atrás', [('H₂PO₄⁻', 1, 'n'), ('H₃PO₄', 1, 'n')], ['con Ka2 y luego Ka1'])],
+                titulo='P10-21 · Tampón Na₂HPO₄/Na₃PO₄: el par del tercer H',
+                etiquetas=['H-H', 'meto el H₃O⁺|en Ka2 y Ka1'],
+                caja_final=['pH = 12,38 + log (0,10/0,15) = 12,20 · [H₂PO₄⁻] = 1,5·10⁻⁶ M · [H₃PO₄] = 1,3·10⁻¹⁶ M'])
+
+D['P10-22'] = P([('Elijo el par', [('AcOH', 4, 'r'), ('AcO⁻', 4, 'r')], ['pKa 4,74: el más cerca de 5']),
+                 ('Mezclo para pH 5', [('AcOH', 4, 'r'), ('AcO⁻', 7, 'r'), ('Na⁺', 7, 'e')], ['177 mL AcOH', '323 mL AcONa']),
+                 ('Echo NaOH hasta 10 : 1', [('AcOH', 1, 'r'), ('AcO⁻', 10, 'p'), ('Na⁺', 10, 'e')], ['deja de regular', 'pH = pKa + 1'])],
+                titulo='P10-22 · Elegir el par para pH 5,00 y cuánto NaOH aguanta',
+                etiquetas=['', 'AcOH + OH⁻ →|AcO⁻ + H₂O'],
+                caja_final=['Deja de ser eficaz cuando base/ácido = 10 → 19,8 mmol de NaOH = 792 mg'])
+
+
+# ================================================================ PROBLEMAS · TIPO C
+def pc(num, titulo, f1, f2, f3, et2, caja_final, et1=''):
+    D[num] = P([f1, f2, f3], titulo=f'{num} · {titulo}', etiquetas=[et1, et2], caja_final=caja_final)
+
+
+pc('P10-23', 'KH₂PO₄ + KOH sólido para pH 7,00, y su Π a 37 °C',
+   ('KH₂PO₄ 0,800 M', [('H₂PO₄⁻', 8, 'r'), ('K⁺', 8, 'e')], ['400 mmol en 500 mL']),
+   ('Echo KOH (y mmol)', [('H₂PO₄⁻', 8, 'r'), ('K⁺', 11, 'e'), ('OH⁻', 3, 'x')], ['el OH⁻ quita el 2.º H']),
+   ('Tampón pH 7,00', [('H₂PO₄⁻', 5, 'r'), ('HPO₄²⁻', 3, 'p'), ('K⁺', 11, 'e')], ['245 + 155 mmol']),
+   'H₂PO₄⁻ + OH⁻ →|HPO₄²⁻ + H₂O',
+   ['y/(400 − y) = 10^(7,00 − 7,20) → y = 155 mmol = 8,68 g de KOH',
+    'Π = (K⁺ 555 + H₂PO₄⁻ 245 + HPO₄²⁻ 155) mmol / 500 mL · R · 310 K = 48,6 atm'], 'KOH sólido')
+
+pc('P10-24', 'Tris base + HCl para pH 8,00',
+   ('Tris 0,80 M', [('Tris', 8, 'r')], ['80 mmol · base débil', 'pH 10,98']),
+   ('Echo HCl 1,5 M', [('Tris', 8, 'r'), ('H₃O⁺', 4, 'x'), ('Cl⁻', 4, 'e')], ['y mmol de H₃O⁺']),
+   ('Tampón pH 8,00', [('Tris', 4, 'r'), ('TrisH⁺', 4, 'p'), ('Cl⁻', 4, 'e')], ['mitad y mitad, casi']),
+   'Tris + H₃O⁺ →|TrisH⁺ + H₂O',
+   ['pKa(TrisH⁺) = 14 − 5,94 = 8,06 → (80 − y)/y = 10^(8,00 − 8,06)',
+    'y = 42,8 mmol → 28,5 mL de HCl 1,5 M'])
+
+pc('P10-25', 'K₂HPO₄ + HCl: pH antes y después, y Π',
+   ('K₂HPO₄ 0,500 M', [('HPO₄²⁻', 8, 'r'), ('K⁺', 10, 'e')], ['50 mmol · anfótero', 'pH 9,79']),
+   ('+ 18 mmol HCl', [('HPO₄²⁻', 8, 'r'), ('K⁺', 10, 'e'), ('H₃O⁺', 3, 'x'), ('Cl⁻', 3, 'e')], ['20,0 mL · 0,90 M']),
+   ('Tampón', [('HPO₄²⁻', 5, 'r'), ('H₂PO₄⁻', 3, 'p'), ('K⁺', 10, 'e'), ('Cl⁻', 3, 'e')], ['32 + 18 mmol', 'pH 7,45']),
+   'HPO₄²⁻ + H₃O⁺ →|H₂PO₄⁻ + H₂O',
+   ['pH = 7,20 + log(32/18) = 7,45',
+    'Π = (K⁺ 100 + Cl⁻ 18 + HPO₄²⁻ 32 + H₂PO₄⁻ 18) mmol / 120 mL · R · T = 34 atm'])
+
+pc('P10-26', 'Trietilamina + HCl: pH 11,0 con 0,050 M de tampón, y su Π',
+   ('Et₃N 0,200 M', [('Et₃N', 8, 'r')], ['¿cuántos mL?', 'todo el tampón sale de aquí']),
+   ('+ HCl 2,0 M', [('Et₃N', 8, 'r'), ('H₃O⁺', 3, 'x'), ('Cl⁻', 3, 'e')], ['¿cuántos mL?']),
+   ('500 mL, pH 11,0', [('Et₃N', 5, 'r'), ('Et₃NH⁺', 3, 'p'), ('Cl⁻', 3, 'e')], ['25 mmol en total', '16 + 9 mmol']),
+   'Et₃N + H₃O⁺ →|Et₃NH⁺ + H₂O',
+   ['25 mmol → 125 mL de Et₃N · Et₃N/Et₃NH⁺ = 10^(11,0 − 10,75) = 1,78 → 9,0 mmol HCl = 4,5 mL',
+    'Π = (16 + 9 + 9) mmol / 500 mL · R · T = 1,7 atm'])
+
+pc('P10-27', 'NaHCO₃ a pH 6,70 y agua hasta la Π del suero (NaCl 1 %)',
+   ('NaHCO₃ 0,450 M', [('HCO₃⁻', 8, 'r'), ('Na⁺', 8, 'e')], ['45 mmol · anfótero', 'pH 8,3: hay que BAJAR']),
+   ('+ HCl 0,500 M', [('HCO₃⁻', 8, 'r'), ('Na⁺', 8, 'e'), ('H₃O⁺', 3, 'x'), ('Cl⁻', 3, 'e')], ['y mmol']),
+   ('Tampón + agua', [('HCO₃⁻', 5, 'r'), ('H₂CO₃', 3, 'p'), ('Na⁺', 8, 'e'), ('Cl⁻', 3, 'e')], ['pH 6,70', 'Π = la del NaCl 1 %']),
+   'HCO₃⁻ + H₃O⁺ →|H₂CO₃ + H₂O',
+   ['(45 − y)/y = 10^(6,70 − 6,35) → y = 13,9 mmol = 27,8 mL de HCl',
+    '104 mmol de partículas / 0,342 M = 304 mL → agua ≈ 304 − 100 − 28 ≈ 176 mL (≈ 180)'])
+
+pc('P10-28', 'Ácido cítrico + NaOH hasta pH 5,00, y su Π',
+   ('Cítrico 0,100 M', [('H₃Cit', 8, 'r')], ['50 mmol', 'pKa 3,15 · 4,77 · 6,39']),
+   ('+ NaOH 2,0 M', [('H₃Cit', 8, 'r'), ('OH⁻', 10, 'x'), ('Na⁺', 10, 'e')], ['1.º: todo a H₂Cit⁻', '2.º: parte a HCit²⁻']),
+   ('pH 5,00', [('H₂Cit⁻', 3, 'r'), ('HCit²⁻', 5, 'p'), ('Na⁺', 10, 'e')], ['par del 2.º H (pKa2)']),
+   'quita H⁺|de uno en uno',
+   ['50 mmol (1.er H) + 31,5 mmol (2.º H, cociente 10^0,23) = 81,5 mmol → 40,7 mL de NaOH',
+    'Π = (Na⁺ 0,151 + H₂Cit⁻ 0,034 + HCit²⁻ 0,058) M · R · T = 5,9 atm'])
+
+pc('P10-29', 'NaH₂PO₄ + Na₂HPO₄ llevado a pH 7,0 con HCl 6 M, y su Π',
+   ('La mezcla', [('H₂PO₄⁻', 4, 'r'), ('HPO₄²⁻', 6, 'r'), ('Na⁺', 12, 'e')], ['30 + 42 mmol', 'pH 7,36: hay que BAJAR']),
+   ('+ HCl 6 M', [('H₂PO₄⁻', 4, 'r'), ('HPO₄²⁻', 6, 'r'), ('Na⁺', 12, 'e'), ('H₃O⁺', 2, 'x'), ('Cl⁻', 2, 'e')], ['y mmol']),
+   ('pH 7,0', [('H₂PO₄⁻', 6, 'p'), ('HPO₄²⁻', 4, 'r'), ('Na⁺', 12, 'e'), ('Cl⁻', 2, 'e')], ['44,5 + 27,5 mmol']),
+   'HPO₄²⁻ + H₃O⁺ →|H₂PO₄⁻ + H₂O',
+   ['(42 − y)/(30 + y) = 10^(7,0 − 7,21) → y = 14,5 mmol = 2,4 mL de HCl 6 M',
+    'Π = (Na⁺ 114 + Cl⁻ 14,5 + fosfatos 72) mmol / 402,4 mL · R · T = 12,2 atm'])
+
+pc('P10-30', 'Na₂HPO₄ + HCl hasta pH 3,00 (¡el par del 1.er H!)',
+   ('Na₂HPO₄ 0,300 M', [('HPO₄²⁻', 8, 'r'), ('Na⁺', 10, 'e')], ['75 mmol · pH 9,79']),
+   ('1.º: 75 mmol HCl', [('H₂PO₄⁻', 8, 'p'), ('Na⁺', 10, 'e'), ('Cl⁻', 8, 'e')], ['todo a H₂PO₄⁻', 'pH ≈ 4,7: aún no basta']),
+   ('2.º: + z mmol', [('H₂PO₄⁻', 7, 'r'), ('H₃PO₄', 1, 'p'), ('Na⁺', 10, 'e'), ('Cl⁻', 9, 'e')], ['tampón pKa1', 'pH 3,00']),
+   'H₂PO₄⁻ + H₃O⁺ →|H₃PO₄ + H₂O',
+   ['H₂PO₄⁻/H₃PO₄ = 10^(3,00 − 2,15) = 7,08 → z = 75/8,08 = 9,3 mmol',
+    'HCl total = 75 + 9,3 = 84,3 mmol → 42,1 mL de HCl 2,0 M'], 'HPO₄²⁻ + H₃O⁺ →|H₂PO₄⁻')
+
+pc('P10-31', 'Ácido cítrico: pH inicial y NaOH para pH 5,0',
+   ('Cítrico 0,1250 M', [('H₃Cit', 8, 'r')], ['31,25 mmol', 'pH 2,03']),
+   ('+ NaOH 1,50 M', [('H₃Cit', 8, 'r'), ('OH⁻', 10, 'x'), ('Na⁺', 10, 'e')], ['quita H⁺ de uno en uno']),
+   ('pH 5,0', [('H₂Cit⁻', 3, 'r'), ('HCit²⁻', 5, 'p'), ('Na⁺', 10, 'e')], ['par del 2.º H']),
+   '',
+   ['31,25 (1.er H) + 19,7 (2.º H) = 50,9 mmol → 33,9 mL de NaOH 1,50 M',
+    '⚠️ el profesor da 36,80 mL: con estos Ka no me sale (ver la resolución)'])
+
+pc('P10-32', 'TRIS + HCl y dilución hasta la Π del NaCl 0,1 %',
+   ('TRIS 0,100 M', [('TRIS', 10, 'r')], ['25,0 mmol en 250 mL']),
+   ('+ 2,0 mmol HCl', [('TRIS', 9, 'r'), ('TRISH⁺', 1, 'p'), ('Cl⁻', 1, 'e')], ['23 + 2 mmol', 'pH 7,00']),
+   ('Diluyo', [('TRIS', 4, 'r'), ('TRISH⁺', 1, 'p'), ('Cl⁻', 1, 'e')], ['×3,14', 'el pH NO cambia']),
+   'agua',
+   ['partículas: 27 mmol / 251 mL = 0,1076 M · NaCl 0,1 %: 2·0,01711 = 0,0342 M',
+    'hay que diluir 0,1076/0,0342 = 3,14 veces · pH = 5,94 + log (23/2) = 7,00'], 'TRIS + H₃O⁺ →|TRISH⁺')
+
+pc('P10-33', 'Carbonato + bicarbonato llevado a pH 9,50 con H₂SO₄',
+   ('Mezcla (500 mL)', [('CO₃²⁻', 4, 'r'), ('HCO₃⁻', 6, 'r'), ('Na⁺', 14, 'e')], ['25 + 37,5 mmol', 'pH 10,15: hay que BAJAR']),
+   ('+ H₂SO₄', [('CO₃²⁻', 4, 'r'), ('HCO₃⁻', 6, 'r'), ('Na⁺', 14, 'e'), ('H₃O⁺', 3, 'x'), ('SO₄²⁻', 1, 'e')], ['¡cada H₂SO₄ da 2 H⁺!']),
+   ('pH 9,50', [('CO₃²⁻', 1, 'r'), ('HCO₃⁻', 9, 'p'), ('Na⁺', 14, 'e'), ('SO₄²⁻', 1, 'e')], ['8,1 + 54,4 mmol']),
+   'CO₃²⁻ + H₃O⁺ →|HCO₃⁻ + H₂O',
+   ['(25 − y)/(37,5 + y) = 10^(9,50 − 10,33) → y = 16,9 mmol de H⁺',
+    '= 8,47 mmol de H₂SO₄ → 8,5 mL de H₂SO₄ 1,00 M'])
+
+pc('P10-34', 'Trietilamina + HCl: pH, Π, y más HCl para pH 10',
+   ('TEA 0,200 M (100 mL)', [('TEA', 10, 'r')], ['20 mmol']),
+   ('+ HCl 0,160 M (100 mL)', [('TEA', 10, 'r'), ('H₃O⁺', 8, 'x'), ('Cl⁻', 8, 'e')], ['16 mmol']),
+   ('Tampón', [('TEA', 2, 'r'), ('TEAH⁺', 8, 'p'), ('Cl⁻', 8, 'e')], ['4 + 16 mmol', 'pH 10,11']),
+   'TEA + H₃O⁺ →|TEAH⁺ + H₂O',
+   ['pKa = 14 − 3,28 = 10,72 → pH = 10,72 + log(4/16) = 10,11 · Π = 36 mmol / 200 mL · R · T = 4,40 atm',
+    'para pH 10,00: (4 − y)/(16 + y) = 10^(−0,72) → y = 0,77 mmol = 0,8 mL de HCl 1,0 M'])
+
+pc('P10-35', 'Na₂HPO₄ hasta pH 7,00: ¿HCl o NaOH?',
+   ('Na₂HPO₄ 0,200 M', [('HPO₄²⁻', 8, 'r'), ('Na⁺', 10, 'e')], ['20,0 mmol', 'pH 9,79: hay que BAJAR']),
+   ('+ HCl 1 M', [('HPO₄²⁻', 8, 'r'), ('Na⁺', 10, 'e'), ('H₃O⁺', 5, 'x'), ('Cl⁻', 5, 'e')], ['y mmol']),
+   ('pH 7,00', [('HPO₄²⁻', 3, 'r'), ('H₂PO₄⁻', 5, 'p'), ('Na⁺', 10, 'e'), ('Cl⁻', 5, 'e')], ['7,7 + 12,3 mmol']),
+   'HPO₄²⁻ + H₃O⁺ →|H₂PO₄⁻ + H₂O',
+   ['(20,0 − y)/y = 10^(7,00 − 7,20) = 0,631 → y = 12,3 mmol → 12,3 mL de HCl 1 M'])
+
+pc('P10-36', '(NH₄)₂SO₄ + NH₃: pH, y HCl 12 M para bajar a pH 9',
+   ('La disolución', [('NH₃', 8, 'r'), ('NH₄⁺', 5, 'r'), ('SO₄²⁻', 3, 'e')], ['98,6 mmol NH₃', '61,3 mmol NH₄⁺ (¡2 por sal!)']),
+   ('+ HCl 12 M', [('NH₃', 8, 'r'), ('NH₄⁺', 5, 'r'), ('SO₄²⁻', 3, 'e'), ('H₃O⁺', 3, 'x')], ['y mmol']),
+   ('pH 9,00', [('NH₃', 5, 'r'), ('NH₄⁺', 8, 'p'), ('SO₄²⁻', 3, 'e'), ('Cl⁻', 3, 'e')], ['56,7 + 103,2 mmol']),
+   'NH₃ + H₃O⁺ →|NH₄⁺ + H₂O',
+   ['a) pH = 9,26 + log (98,6/61,3) = 9,47 · b) (98,6 − y)/(61,3 + y) = 10^(−0,26)',
+    'y = 41,9 mmol → 3,49 mL de HCl 12 M'])
+
+pc('P10-37', 'NaH₂PO₄ hasta pH 8,0: ¿NaOH o HCl?',
+   ('NaH₂PO₄ 0,250 M', [('H₂PO₄⁻', 8, 'r'), ('Na⁺', 8, 'e')], ['125 mmol', 'pH 4,7: hay que SUBIR']),
+   ('+ NaOH 1,00 M', [('H₂PO₄⁻', 8, 'r'), ('Na⁺', 14, 'e'), ('OH⁻', 6, 'x')], ['y mmol']),
+   ('pH 8,0', [('H₂PO₄⁻', 1, 'r'), ('HPO₄²⁻', 7, 'p'), ('Na⁺', 14, 'e')], ['17 + 108 mmol']),
+   'H₂PO₄⁻ + OH⁻ →|HPO₄²⁻ + H₂O',
+   ['y/(125 − y) = 10^(8,0 − 7,21) = 6,2 → y = 108 mmol → 108 mL de NaOH 1,00 M'])
+
+pc('P10-38', 'Trimetilamina + HCl: volúmenes para 1 L de pH 10,5 y su Π',
+   ('TMA 0,50 M (V₁)', [('TMA', 10, 'r')], ['0,50·V₁ mmol']),
+   ('+ HCl 1,0 M (V₂)', [('TMA', 10, 'r'), ('H₃O⁺', 2, 'x'), ('Cl⁻', 2, 'e')], ['V₂ mmol']),
+   ('1 L, pH 10,5', [('TMA', 8, 'r'), ('TMAH⁺', 2, 'p'), ('Cl⁻', 2, 'e')], ['385 + 77 mmol']),
+   'TMA + H₃O⁺ →|TMAH⁺ + H₂O',
+   ['pKa = 14 − 4,2 = 9,8 → (0,50 V₁ − V₂)/V₂ = 10^0,7 = 5,01 y V₁ + V₂ = 1000 mL',
+    'V₁ = 923 mL · V₂ = 77 mL · Π = (385 + 77 + 77) mmol/L · R · T = 13,2 atm'])
+
+pc('P10-39', 'Na₂CO₃ + NaHCO₃ llevado a pH 9,50',
+   ('La mezcla (500 mL)', [('CO₃²⁻', 4, 'r'), ('HCO₃⁻', 6, 'r'), ('Na⁺', 14, 'e')], ['141,5 + 214,3 mmol', 'pH 10,15: BAJAR']),
+   ('+ HCl 10 M', [('CO₃²⁻', 4, 'r'), ('HCO₃⁻', 6, 'r'), ('Na⁺', 14, 'e'), ('H₃O⁺', 3, 'x'), ('Cl⁻', 3, 'e')], ['y mmol']),
+   ('pH 9,50', [('CO₃²⁻', 1, 'r'), ('HCO₃⁻', 9, 'p'), ('Na⁺', 14, 'e'), ('Cl⁻', 3, 'e')], ['45,8 + 310 mmol']),
+   'CO₃²⁻ + H₃O⁺ →|HCO₃⁻ + H₂O',
+   ['(141,5 − y)/(214,3 + y) = 10^(9,50 − 10,33) → y = 95,7 mmol → 9,6 mL de HCl 10 M'])
+
+pc('P10-40', 'TRISH-Cl + NaOH: 1 L de pH 7,79 con 0,500 M de TRIS',
+   ('Peso TRISH-Cl', [('TRISH⁺', 10, 'r'), ('Cl⁻', 10, 'e')], ['500 mmol = 78,8 g']),
+   ('+ NaOH 10 M', [('TRISH⁺', 10, 'r'), ('Cl⁻', 10, 'e'), ('OH⁻', 3, 'x'), ('Na⁺', 3, 'e')], ['y mmol']),
+   ('1 L, pH 7,79', [('TRISH⁺', 7, 'r'), ('TRIS', 3, 'p'), ('Cl⁻', 10, 'e'), ('Na⁺', 3, 'e')], ['333 + 167 mmol']),
+   'TRISH⁺ + OH⁻ →|TRIS + H₂O',
+   ['pKa = 14 − 5,91 = 8,09 → y/(500 − y) = 10^(−0,30) → y = 167 mmol → 16,7 mL de NaOH 10 M'])
+
+pc('P10-41', 'Elegir qué mezclar para pH 10,5 (y su Π)',
+   ('Las opciones', [('HCOOH', 2, 'n'), ('TMA', 2, 'r'), ('NaOH', 1, 'n'), ('HCl', 1, 'r')], ['fórmico pKa 3,75: lejísimos', 'TMAH⁺ pKa 9,8: ¡este!']),
+   ('TMA + HCl', [('TMA', 10, 'r'), ('H₃O⁺', 2, 'x'), ('Cl⁻', 2, 'e')], ['como el P10-38']),
+   ('1 L, pH 10,5', [('TMA', 8, 'r'), ('TMAH⁺', 2, 'p'), ('Cl⁻', 2, 'e')], ['923 + 77 mL']),
+   'TMA + H₃O⁺ →|TMAH⁺ + H₂O',
+   ['0,923 L de TMA 0,50 M + 0,077 L de HCl 1 M · Π = 13,2 atm'], 'elijo')
+
+pc('P10-42', 'NH₄Cl: pH, y NH₃ o NaOH para pH 9,00',
+   ('NH₄Cl 0,500 M', [('NH₄⁺', 8, 'r'), ('Cl⁻', 8, 'e')], ['250 mmol', 'pH 4,78']),
+   ('b) + NH₃ 10 M', [('NH₄⁺', 8, 'r'), ('NH₃', 4, 'r'), ('Cl⁻', 8, 'e')], ['no reaccionan', '137 mmol NH₃ = 13,7 mL']),
+   ('c) + NaOH 10 M', [('NH₄⁺', 5, 'r'), ('NH₃', 3, 'p'), ('Cl⁻', 8, 'e'), ('Na⁺', 3, 'e')], ['fabrica NH₃', '88,7 mmol = 8,9 mL']),
+   'otro|camino',
+   ['b) NH₃/NH₄⁺ = 10^(9,00 − 9,26) = 0,55 → 0,55 · 250 = 137 mmol de NH₃',
+    'c) y/(250 − y) = 0,55 → y = 88,7 mmol de NaOH'])
+
+pc('P10-43', 'NH₃ + NH₄Cl sólido para pH 9,00, y cuánto HCl aguanta',
+   ('NH₃ 0,250 M', [('NH₃', 6, 'r')], ['125 mmol']),
+   ('+ NH₄Cl sólido', [('NH₃', 6, 'r'), ('NH₄⁺', 10, 'r'), ('Cl⁻', 10, 'e')], ['225 mmol = 12 g', 'pH 9,00']),
+   ('+ HCl hasta 1 : 10', [('NH₃', 2, 'r'), ('NH₄⁺', 14, 'p'), ('Cl⁻', 14, 'e')], ['deja de regular', 'pH = pKa − 1']),
+   'NH₃ + H₃O⁺ →|NH₄⁺ + H₂O',
+   ['NH₄⁺ = 125/10^(9,00 − 9,26) = 225 mmol → 12 g · (125 − y)/(225 + y) = 1/10',
+    'y = 93 mmol → 93 mL de HCl 1,000 M'], 'no reaccionan')
+
+pc('P10-44', 'NH₄Cl + NaOH hasta pH 9,00, y su Π',
+   ('NH₄Cl 0,250 M', [('NH₄⁺', 8, 'r'), ('Cl⁻', 8, 'e')], ['125 mmol']),
+   ('+ NaOH 4,000 M', [('NH₄⁺', 8, 'r'), ('Cl⁻', 8, 'e'), ('OH⁻', 3, 'x'), ('Na⁺', 3, 'e')], ['y mmol']),
+   ('pH 9,00', [('NH₄⁺', 5, 'r'), ('NH₃', 3, 'p'), ('Cl⁻', 8, 'e'), ('Na⁺', 3, 'e')], ['80,4 + 44,6 mmol']),
+   'NH₄⁺ + OH⁻ →|NH₃ + H₂O',
+   ['y/(125 − y) = 10^(9,00 − 9,26) → y = 44,6 mmol → 11,2 mL de NaOH (el PDF pone «112»)',
+    'Π = (Na⁺ 44,6 + Cl⁻ 125 + NH₄⁺ 80,4 + NH₃ 44,6) mmol / 511 mL · R · T = 14,1 atm'])
+
+pc('P10-45', 'Benzoato sódico + HCl hasta pH 4,00',
+   ('BzONa 1,00 %', [('BzO⁻', 8, 'r'), ('Na⁺', 8, 'e')], ['5,00 g = 34,7 mmol']),
+   ('+ HCl 0,200 M', [('BzO⁻', 8, 'r'), ('Na⁺', 8, 'e'), ('H₃O⁺', 5, 'x'), ('Cl⁻', 5, 'e')], ['y mmol']),
+   ('pH 4,00', [('BzO⁻', 3, 'r'), ('BzOH', 5, 'p'), ('Na⁺', 8, 'e'), ('Cl⁻', 5, 'e')], ['13,4 + 21,3 mmol']),
+   'BzO⁻ + H₃O⁺ →|BzOH + H₂O',
+   ['(34,7 − y)/y = 10^(4,00 − 4,20) = 0,631 → y = 21,3 mmol → 106 mL de HCl 0,200 M'])
+
+pc('P10-46', 'NH₄Cl: pH, y NaOH para pH 9,00',
+   ('1,035 g NH₄Cl / 0,500 L', [('NH₄⁺', 8, 'r'), ('Cl⁻', 8, 'e')], ['19,35 mmol · 0,0387 M', 'pH 5,34']),
+   ('+ NaOH 0,4951 M', [('NH₄⁺', 8, 'r'), ('Cl⁻', 8, 'e'), ('OH⁻', 3, 'x'), ('Na⁺', 3, 'e')], ['y mmol']),
+   ('pH 9,00', [('NH₄⁺', 5, 'r'), ('NH₃', 3, 'p'), ('Cl⁻', 8, 'e'), ('Na⁺', 3, 'e')], ['12,5 + 6,86 mmol']),
+   'NH₄⁺ + OH⁻ →|NH₃ + H₂O',
+   ['y/(19,35 − y) = 10^(−0,26) → y = 6,86 mmol → 13,9 mL (el profesor da 13,7)'])
+
+pc('P10-47', 'Acético/acetato a pH 5,00: dos métodos, misma Π',
+   ('a) Mezclo AcOH + AcONa', [('AcOH', 4, 'r'), ('AcO⁻', 6, 'r'), ('Na⁺', 6, 'e')], ['35,5 + 64,5 mL']),
+   ('b) AcOH + NaOH sólido', [('AcOH', 10, 'r'), ('OH⁻', 6, 'x'), ('Na⁺', 6, 'e')], ['0,387 g de NaOH']),
+   ('Lo mismo en el vaso', [('AcOH', 4, 'r'), ('AcO⁻', 6, 'p'), ('Na⁺', 6, 'e')], ['5,32 + 9,68 mmol', 'Π 6,04 atm las dos']),
+   'AcOH + OH⁻ →|AcO⁻ + H₂O',
+   ['AcO⁻/AcOH = 10^(5,00 − 4,74) = 1,82 → de 15 mmol: 9,68 de AcO⁻ y 5,32 de AcOH',
+    'Π = (AcOH + AcO⁻ + Na⁺) = 24,7 mmol / 100 mL · R · T = 6,04 atm en los dos'], 'otro|método')
+
+pc('P10-48', 'Tris + HCl concentrado (37 %) hasta pH 6,3',
+   ('Tris 0,600 M (1 L)', [('Tris', 10, 'r')], ['600 mmol', 'pH 9,84']),
+   ('+ HCl 37 %', [('Tris', 10, 'r'), ('H₃O⁺', 4, 'x'), ('Cl⁻', 4, 'e')], ['12,1 M']),
+   ('pH 6,3', [('Tris', 6, 'r'), ('TrisH⁺', 3, 'p'), ('Cl⁻', 3, 'e')], ['429 + 171 mmol']),
+   'Tris + H₃O⁺ →|TrisH⁺ + H₂O',
+   ['pKa = 14 − 8,1 = 5,9 → (600 − y)/y = 10^0,4 → y = 171 mmol',
+    'HCl: 1190·0,37/36,5 = 12,06 M → 14,2 mL'])
+
+pc('P10-49', 'NH₃ comercial + NH₄Cl: pH 9,00 y la Π del suero',
+   ('La condición', [('Na⁺', 4, 'e'), ('Cl⁻', 4, 'e')], ['NaCl 0,86 %: 0,296 M', 'de partículas']),
+   ('Tampón pH 9,00', [('NH₃', 3, 'r'), ('NH₄⁺', 5, 'r'), ('Cl⁻', 5, 'e')], ['NH₃/NH₄⁺ = 0,55']),
+   ('100 mL', [('NH₃', 3, 'r'), ('NH₄⁺', 5, 'r'), ('Cl⁻', 5, 'e')], ['6,4 mmol + 11,6 mmol']),
+   'mismas|partículas',
+   ['NH₃ + 2·NH₄Cl = 0,296 M con NH₃ = 0,55·NH₄⁺ → NH₃ 0,0638 M, NH₄Cl 0,116 M',
+    '0,39 mL de NH₃ comercial · 0,62 g de NH₄Cl'])
+
+pc('P10-50', 'NH₃/NH₄Cl llevado a pH 9,0: volumen, especies y Π',
+   ('1 L NH₃/NH₄Cl', [('NH₃', 5, 'r'), ('NH₄⁺', 5, 'r'), ('Cl⁻', 5, 'e')], ['250 + 250 mmol', 'pH 9,26: BAJAR']),
+   ('+ HCl 6 M', [('NH₃', 5, 'r'), ('NH₄⁺', 5, 'r'), ('Cl⁻', 5, 'e'), ('H₃O⁺', 2, 'x')], ['y mmol']),
+   ('pH 9,0', [('NH₃', 4, 'r'), ('NH₄⁺', 6, 'p'), ('Cl⁻', 6, 'e')], ['177 + 323 mmol']),
+   'NH₃ + H₃O⁺ →|NH₄⁺ + H₂O',
+   ['(250 − y)/(250 + y) = 10^(−0,26) → y = 72,7 mmol → 12 mL de HCl 6 M',
+    'Π = (NH₃ 0,175 + NH₄⁺ 0,319 + Cl⁻ 0,319) M · R · T = 19,9 atm'])
+
+pc('P10-51', 'NH₄Cl: pH, y NH₃ comercial para pH 9,00',
+   ('NH₄Cl 0,250 M', [('NH₄⁺', 8, 'r'), ('Cl⁻', 8, 'e')], ['100 mL = 25 mmol', 'pH 4,93']),
+   ('+ NH₃ comercial', [('NH₄⁺', 8, 'r'), ('Cl⁻', 8, 'e'), ('NH₃', 4, 'r')], ['20 %, 0,92 g/mL']),
+   ('pH 9,00', [('NH₄⁺', 8, 'r'), ('Cl⁻', 8, 'e'), ('NH₃', 4, 'r')], ['25 + 13,7 mmol']),
+   'no|reaccionan',
+   ['NH₃ = 0,55 · 25 = 13,7 mmol = 0,234 g de NH₃ → 1,17 g de comercial → 1,3 mL'])
+
+
+# ================================================================ PROBLEMAS · TIPO D (curvas calculadas de verdad)
+def pd(num, titulo, fn, Vmax, puntos, paso, lineas, xl='V de valorante añadido (mL)', color=AZ, zonas=()):
+    """puntos = [(V, 'etiqueta|segunda línea', dx, dy)]; el pH del punto se calcula con fn."""
+    def f():
+        o = [t(FW / 2, 18, f'{num} · {titulo}', 12, 'bold', MO)]
+        pts = [(V, fn(V), lab, dx, dy) for V, lab, dx, dy in puntos]
+        o.append(curva(90, 260, 560, 220, Vmax, fn, pts, xl=xl, paso=paso, color=color, zonas=zonas))
+        h = 18 + 17 * len(lineas)
+        o.append(caja(30, 305, FW - 60, h, lineas, VE, '#eef8f1'))
+        return fig(305 + h + 10, ''.join(o))
+    D[num] = f
+
+
+def _v(Va):
+    return lambda V: Va + V
+
+
+pd('P10-52', 'Ácido succínico 12,5 mmol valorado con NaOH 0,400 M',
+   lambda V: ph_exacto(0.4 * V / (100 + V), 0, [(12.5 / (100 + V), [4.2, 5.6], 0)]), 80,
+   [(0, '① inicio 2,56', 8, -12), (15.625, '② ½ 1.ª eq. 4,2', 6, 18), (31.25, '③ 1.ª eq. 4,9', 6, 18),
+    (46.875, '④ ½ 2.ª eq. 5,6', -6, -10), (62.5, '⑤ 2.ª eq. 9,24', -6, -8)], 10,
+   ['Cinco puntos: inicio · pKa1 · anfótero (pKa1 + pKa2)/2 · pKa2 · base A²⁻ que hidroliza',
+    'V de 1.ª equivalencia = 12,5 mmol ÷ 0,400 M = 31,25 mL; la 2.ª, el doble: 62,5 mL'])
+
+pd('P10-53', 'Citrato potásico 75 mmol valorado con HCl 1,50 M',
+   lambda V: ph_exacto(225 / (100 + V), 1.5 * V / (100 + V), [(75 / (100 + V), [3.13, 4.76, 6.40], 0)]), 160,
+   [(0, '① inicio 10,14', 6, -8), (40, '② 40 mL: 5,80', 6, -8), (68.3, '③ 68,3 mL: pH 5,00', 6, -8)], 20,
+   ['El HCl va quitando los «Cit³⁻» de uno en uno: 1.ª eq. a 50 mL, 2.ª a 100 mL, 3.ª a 150 mL',
+    '40 mL: H-H con pKa3 da 5,80 (el punto rojo es el pH exacto, 5,94) · pH 5,00: 50 mmol + parte del 2.º'])
+
+pd('P10-54', 'HCl 10 mmol al que se añade nitrito sódico 0,500 M',
+   lambda V: ph_exacto(0.5 * V / (100 + V), 10 / (100 + V), [(0.5 * V / (100 + V), [3.14], 0)]), 40,
+   [(10, '10 mL: 1,34 (sobra HCl)', 6, 16), (20, '20 mL: 2,13 (equiv.: HNO₂)', 6, 16), (30, '30 mL: 2,84 (tampón)', 6, 16)], 5,
+   ['Aquí el valorante es la BASE DÉBIL (NO₂⁻) y lo que hay en el matraz es el ácido fuerte',
+    'Equivalencia a 20 mL: todo es HNO₂, un ácido débil → pH ácido'])
+
+pd('P10-55', 'NaH₂PO₄ 21 mmol valorado con NaOH 1,00 M',
+   lambda V: ph_exacto((21 + V) / (100 + V), 0, [(21 / (100 + V), [2.15, 7.20, 12.38], 0)]), 60,
+   [(0, '0 mL: 4,67 (anfótero)', 6, -8), (10, '10 mL: 7,16 (H₂PO₄⁻/HPO₄²⁻)', 6, 18),
+    (30, '30 mL: 12,25 (HPO₄²⁻/PO₄³⁻)', 6, 20), (50, '50 mL: 12,73', -6, 22)], 10,
+   ['El H₂PO₄⁻ ya ha perdido un H: empieza en el anfótero. Equivalencias a 21 y 42 mL',
+    'Arriba de pH 12 el agua «aplana» la curva: el pKa3 queda casi fuera de la escala'])
+
+pd('P10-56', 'Ácido succínico 10 mmol valorado con NaOH 0,200 M',
+   lambda V: ph_exacto(0.2 * V / (100 + V), 0, [(10 / (100 + V), [4.2, 5.6], 0)]), 120,
+   [(0, '① 2,6', 8, -12), (25, '② 4,2', 6, 18), (50, '③ 4,9', 6, 18), (75, '④ 5,6', -6, -10), (100, '⑤ 9,15', -6, -8)], 20,
+   ['Equivalencias a 50 y 100 mL. Los dos pKa están tan cerca (1,4) que no se ve el primer salto',
+    '⚠️ en ② y ④ H-H no es exacto (pKa muy juntos), pero es lo que se pide'])
+
+pd('P10-57', 'Ácido oxálico 10 mmol valorado con NaOH 0,150 M',
+   lambda V: ph_exacto(0.15 * V / (100 + V), 0, [(10 / (100 + V), [1.25, 4.27], 0)]), 160,
+   [(0, '① 1,28', 6, -8), (33.3, '② 1,25 (H-H)', 6, 18), (66.7, '③ 2,76', 6, 20), (100, '④ 4,27', -6, -10), (133.3, '⑤ 8,45', -6, -8)], 20,
+   ['Equivalencias a 66,7 y 133,3 mL. La curva real (azul) en ② sale más alta que 1,25:',
+    '⚠️ con pKa1 = 1,25 el oxálico está casi del todo disociado y H-H falla (exacto ≈ 1,73)'])
+
+pd('P10-58', 'Trietilamina 6 mmol valorada con HCl 0,200 M',
+   lambda V: ph_exacto(0, 0.2 * V / (50 + V), [(6 / (50 + V), [10.78], 1)]), 40,
+   [(0, '① 11,91', 6, 14), (15, '② 10,78 = pKa', 6, -8), (30, '③ equiv. 5,95', 6, 16)], 5,
+   ['Valoración de una BASE débil: la curva baja. En la mitad pH = pKa(BH⁺) = 14 − pKb',
+    'Equivalencia: solo queda TEAH⁺, un ácido débil → pH ácido'])
+
+pd('P10-59', 'NaOH 2,75 mmol al que se añade ácido acético 0,1220 M',
+   lambda V: ph_exacto(2.75 / (25 + V), 0, [(0.122 * V / (25 + V), [4.74], 0)]), 40,
+   [(22.54, 'equiv. 22,54 mL: 8,75', 6, -8), (30, '30 mL: 5,22 (tampón)', 6, 16)], 5,
+   ['Valoración «al revés»: en el matraz está la base fuerte y se añade el ácido débil',
+    'La equivalencia sigue siendo básica (solo acetato); después, tampón con el acético que sobra'])
+
+pd('P10-60', 'Cloruro de trimetilamonio 12,5 mmol valorado con NaOH 0,450 M',
+   lambda V: ph_exacto(0.45 * V / (25 + V), 12.5 / (25 + V), [(12.5 / (25 + V), [9.87], 1)]), 50,
+   [(0, '① 5,09', 6, 14), (13.9, '② 9,87', 6, 18), (27.8, '③ 11,62', -6, -10), (42.9, '④ pH 13', -6, 18)], 5,
+   ['El TMAH⁺ es un ácido débil: misma curva que el acético, con pKa = 14 − 4,13 = 9,87',
+    'Equivalencia a 27,8 mL: solo TMA, base débil'])
+
+pd('P10-61', 'Vinagre (3,07 mmol de acético) valorado con NaOH 0,139 M',
+   lambda V: ph_exacto(0.139 * V / (17 + V), 0, [(3.072 / (17 + V), [4.74], 0)]), 30,
+   [(22.10, 'fenolftaleína: 22,10 mL', -6, -8), (25.13, 'indicador de pH 12: 25,13 mL', -6, 22)], 5,
+   ['Con un indicador que vira a pH 12 te pasas ≈ 3 mL de NaOH y «ves» más ácido del que hay',
+    'c = 1,536 M (bien) frente a 1,747 M (mal): diferencia ≈ 0,2 M'])
+
+pd('P10-62', 'NH₃ 6,36 mmol valorado con HCl 0,475 M',
+   lambda V: ph_exacto(0, 0.475 * V / (20 + V), [(6.36 / (20 + V), [9.255], 1)]), 20,
+   [(10, '10 mL: 8,79', 6, -8), (13.39, 'equiv. 13,39 mL: 4,99', 6, -8), (15, '15 mL: 1,66', 6, 18)], 2,
+   ['Base débil con ácido fuerte: equivalencia ácida (solo NH₄⁺)',
+    'Pasada la equivalencia manda el HCl que sobra'])
+
+pd('P10-63', 'HNO₂ 10 mmol valorado con NaOH 0,10 M',
+   lambda V: ph_exacto(0.1 * V / (100 + V), 0, [(10 / (100 + V), [3.35], 0)]), 120,
+   [(0, '① 2,19', 6, -8), (80, '② 80 mL: 3,95', -6, -8), (100, '③ equiv. 8,02', -6, -4), (105, '④ 105 mL: 11,39', 6, 18)], 20,
+   ['Inicio (ácido débil) · tampón · equivalencia básica (NO₂⁻) · exceso de NaOH'])
+
+pd('P10-64', 'Propionato sódico 50 mmol valorado con HCl 0,9310 M',
+   lambda V: ph_exacto(50 / (100 + V), 0.931 * V / (100 + V), [(50 / (100 + V), [4.86], 0)]), 70,
+   [(0, '① 9,28', 6, -8), (25, '② 25 mL: 4,92', 6, -8), (53.7, '③ equiv. 53,7 mL: 2,67', 6, -8), (60, '④ 60 mL: 1,44', 6, 14)], 10,
+   ['Base débil (propionato) con ácido fuerte: la curva baja y la equivalencia es ácida'])
+
+pd('P10-65', 'Tris 10 mmol valorado con HCl 0,250 M',
+   lambda V: ph_exacto(0, 0.25 * V / (100 + V), [(10 / (100 + V), [5.9], 1)]), 50,
+   [(0, '① 9,45', 6, -8), (20, '② 20 mL: 5,90 = pKa', 6, -8), (40, '③ equiv. 40 mL: 3,52', 6, -8)], 5,
+   ['⚠️ Aquí el Tris tiene pKb = 8,1 (pKa 5,9): la equivalencia cae en pH 3,5'])

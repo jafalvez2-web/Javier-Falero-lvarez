@@ -1,0 +1,562 @@
+##### P10-38 · Segunda convocatoria, 13 de septiembre de 2019 (ej. 3) · TMA + HCl: 1 L de tampón de pH 10,5 y su Π
+
+[[SOL 107:662-746 108:72-98]]
+
+[[IMG img/t10_P10-38.svg 100%]]
+
+### Los detalles del enunciado
+
+- **«1,000 L… pH 10,5… únicamente… HCl 1,0 M y trimetilamina (TMA) 0,50 M»**: dos incógnitas, los dos volúmenes (V₁ de TMA y V₂ de HCl), y **dos ecuaciones**: V₁ + V₂ = 1000 mL y Henderson-Hasselbalch.
+- **«pKb 4,2»**: pKa(TMAH⁺) = 14 − 4,2 = **9,8**. 10,5 está a 0,7 del pKa: vale.
+- **«volúmenes aditivos»**: el volumen final es la suma.
+
+**Datos:** TMA 0,50 M · HCl 1,0 M · pKa 9,8 · V total 1000 mL. **Me piden:** V₁, V₂ y Π.
+
+**¿Qué pasa? Momento a momento:**
+- **Momento 1:** 0,50·V₁ mmol de TMA.
+- **Momento 2:** el HCl (1,0·V₂ mmol) convierte esa misma cantidad de TMA en TMAH⁺.
+- **Momento 3:** TMA = 0,50 V₁ − V₂ y TMAH⁺ = V₂, con pH 10,5.
+
+**Reacción** TMA + H₃O⁺ → TMAH⁺ + H₂O
+
+**Lo que vamos a hacer:** H-H con los volúmenes (①). Junto con V₁ + V₂ = 1000 (②). Π (③).
+
+[[PLAN
+0,50 V₁ − V₂ · V₂ --[① cociente = 10^0,7 = 5,01]--> 0,50 V₁ = 6,01 V₂ --[② V₁ + V₂ = 1000]--> !V₁ = 923 mL · V₂ = 77 mL
+TMA + TMAH⁺ + Cl⁻ --[③ ÷ 1 L × R·T]--> !Π
+]]
+
+**① H-H**
+
+$$\dfrac{0{,}50\,V_1 - V_2}{V_2} = 10^{10{,}5-9{,}8} = 5{,}01 \Rightarrow 0{,}50\,V_1 = 6{,}01\,V_2 \Rightarrow V_1 = 12{,}02\,V_2$$
+
+**② Volúmenes:** 12,02 V₂ + V₂ = 1000 → **V₂ = 76,8 mL** de HCl y **V₁ = 923 mL** de TMA.
+
+**③ Π:** TMA 461,6 − 76,8 = 384,8 · TMAH⁺ 76,8 · Cl⁻ 76,8 → 538,4 mmol en 1 L = 0,538 M (R = 0,08206 atm·L/(mol·K), la constante de los gases):
+
+$$\Pi = 0{,}538\cdot0{,}08206\cdot298{,}15 = 13{,}2\ \text{atm}$$
+
+RESULTADO: **923 mL de TMA 0,50 M + 77 mL de HCl 1,0 M · Π = 13,2 atm**
+
+**Lo que tienes que llevarte:**
+- **Dos volúmenes desconocidos → dos ecuaciones**: la del volumen total y Henderson-Hasselbalch.
+
+##### P10-39 · Primera convocatoria, 5 de febrero de 2019 (ej. 3) · Na₂CO₃ + NaHCO₃ llevado a pH 9,50
+
+[[SOL 104:653-760]]
+
+[[IMG img/t10_P10-39.svg 100%]]
+
+### Los detalles del enunciado
+
+- **«15,0 g de Na₂CO₃ con 18,0 g de NaHCO₃»**: 141,5 mmol de CO₃²⁻ y 214,3 mmol de HCO₃⁻: ya es tampón (pKa2 = 10,33).
+- **«HCl 10 M o NaOH 10 M… pH 9,50»**: el tampón está a 10,15 → **bajar** → HCl.
+
+**Datos:** 141,5 mmol CO₃²⁻ · 214,3 mmol HCO₃⁻ · pKa2 = 10,33 · HCl 10 M. **Me piden:** qué y cuánto.
+
+**¿Qué pasa? Momento a momento:** tampón a 10,15 → el HCl convierte CO₃²⁻ en HCO₃⁻ → baja a 9,50.
+
+**Reacción** CO₃²⁻ + H₃O⁺ → HCO₃⁻ + H₂O
+
+**Lo que vamos a hacer:** mmol y pH (①). H-H con y (②). mL (③).
+
+[[PLAN
+15,0 g · 18,0 g --[① g/M y H-H]--> 141,5 · 214,3 mmol · pH 10,15 → HCl --[② (141,5 − y)/(214,3 + y) = 10^−0,83]--> y = 95,7 mmol --[③ ÷ 10 M]--> !9,6 mL
+]]
+
+**① mmol y pH:** 15,0/105,99 = 141,5 mmol; 18,0/84,00 = 214,3 mmol. pH = 10,33 + log (141,5/214,3) = **10,15** → bajar → **HCl**.
+
+**② H-H**
+
+$$\dfrac{141{,}5 - y}{214{,}3 + y} = 10^{-0{,}83} = 0{,}148 \Rightarrow 141{,}5 - y = 31{,}7 + 0{,}148\,y \Rightarrow y = 95{,}7\ \text{mmol}$$
+
+**③ mL:** 95,7 / 10 = **9,6 mL** de HCl 10 M.
+
+RESULTADO: **9,6 mL de HCl 10 M**
+
+**Lo que tienes que llevarte:**
+- Te dan **pKa1 y pKa2** del carbónico: con CO₃²⁻/HCO₃⁻ solo sirve **pKa2**. El pKa1 es de despiste.
+
+##### P10-40 · Segundo parcial, 17 de enero de 2019 (ej. 4) · TRISH-Cl + NaOH: 1 L de tampón 0,500 M a pH 7,79
+
+[[SOL 100:463-595]]
+
+[[IMG img/t10_P10-40.svg 100%]]
+
+### Los detalles del enunciado
+
+- **«bote de su hidrocloruro (TRISH-Cl)»**: es la forma **ácida** del par (TRISH⁺). Para tener TRIS hay que echar **NaOH**.
+- **«concentración total en TRIS 0,500 M»** en 1 L: TRIS + TRISH⁺ = **500 mmol**. Todos salen del TRISH-Cl.
+- **«pKb de 5,91»**: pKa(TRISH⁺) = **8,09**.
+
+**Datos:** 500 mmol TRISH-Cl (157,60 g/mol) · pKa 8,09 · NaOH 10 M. **Me piden:** cómo prepararlo.
+
+**¿Qué pasa? Momento a momento:** peso 500 mmol de TRISH-Cl → la NaOH pasa una parte a TRIS → enraso a 1 L.
+
+**Reacción** TRISH⁺ + OH⁻ → TRIS + H₂O
+
+**Lo que vamos a hacer:** Gramos de TRISH-Cl (①). H-H con y (②). mL de NaOH (③).
+
+[[PLAN
+500 mmol --[① × 157,60]--> !78,8 g TRISH-Cl --[② y/(500 − y) = 10^−0,30]--> y = 167 mmol --[③ ÷ 10 M]--> !16,7 mL NaOH
+]]
+
+**① Gramos:** 500 mmol · 157,60 = **78,8 g**.
+
+**② H-H** (base = TRIS = y)
+
+$$\dfrac{y}{500 - y} = 10^{7{,}79-8{,}09} = 0{,}501 \Rightarrow y = \dfrac{0{,}501\cdot500}{1{,}501} = 167\ \text{mmol}$$
+
+**③ NaOH:** 167 / 10 = **16,7 mL**.
+
+RESULTADO: **pesar 78,8 g de TRISH-Cl, añadir 16,7 mL de NaOH 10 M y enrasar a 1 L**
+
+**Lo que tienes que llevarte:**
+- **Sal del ácido conjugado + NaOH**: el mismo truco que ácido débil + NaOH.
+- Te dan también HCl 10 M: **no se usa** (echarlo no fabricaría base).
+
+##### P10-41 · Segunda convocatoria, 4 de septiembre de 2018 (ej. 3) · pH 10,5 eligiendo entre HCOOH, TMA, NaOH y HCl
+
+[[SOL 93:601-722]]
+
+[[IMG img/t10_P10-41.svg 100%]]
+
+### Los detalles del enunciado
+
+- **«NaOH 1 M, HCl 1 M, HCOOH 0,50 M (pKa 3,75) y trimetilamina 0,50 M (pKb 4,2)»**: hay que **elegir**. Un tampón funciona a pH ≈ pKa ± 1.
+- HCOOH: pKa 3,75 → sirve entre 2,75 y 4,75. **No.**
+- TMA: pKa 14 − 4,2 = **9,8** → sirve entre 8,8 y 10,8. **Sí.** Y como solo tengo TMA (la base), el ácido conjugado lo fabrico con **HCl**.
+
+**Datos y cálculo:** idénticos al **P10-38**.
+
+**¿Qué pasa? Momento a momento:** igual que el P10-38.
+
+**Reacción** TMA + H₃O⁺ → TMAH⁺ + H₂O
+
+**Lo que vamos a hacer:** Elegir el par (①). Las cuentas del P10-38 (②).
+
+[[PLAN
+pH 10,5 --[① ¿qué pKa está cerca?]--> TMA (9,8) + HCl --[② como el P10-38]--> !923 mL TMA · 77 mL HCl · 13,2 atm
+]]
+
+**① Elegir:** pKa del fórmico 3,75 (lejísimos); pKa del TMAH⁺ 9,8 (a 0,7) → **TMA + HCl**.
+
+**② Cuentas:** las del P10-38: 0,923 L de TMA 0,50 M + 0,077 L de HCl 1 M; Π = 13,2 atm.
+
+RESULTADO: **0,923 L de TMA 0,50 M + 0,077 L de HCl 1 M · Π = 13,2 atm**
+
+**Lo que tienes que llevarte:**
+- **Para elegir el par: el pKa más cercano al pH que quieres** (diap. 27-28).
+
+##### P10-42 · Segundo parcial, 18 de enero de 2018 (ej. 3) · NH₄Cl: pH, y llevarlo a pH 9,00 con NH₃ o con NaOH
+
+[[SOL 87:423-500]]
+
+[[IMG img/t10_P10-42.svg 100%]]
+
+### Los detalles del enunciado
+
+- **«0,500 L de NH₄Cl 0,500 M»**: 250 mmol de NH₄⁺, ácido débil (pKa 9,26).
+- **«mL de NH₃ 10,0 M»**: método 1 de la diap. 27 (mezclar el par): **no hay reacción**, solo sumo NH₃.
+- **«¿Y cuántos mL de NaOH 10,0 M?»**: método con fuerte: la NaOH **fabrica** el NH₃ a costa del NH₄⁺.
+
+**Datos:** 250 mmol NH₄⁺ · pKa 9,26 · NH₃ 10,0 M · NaOH 10,0 M. **Me piden:** pH, mL de NH₃ y mL de NaOH.
+
+**¿Qué pasa? Momento a momento:**
+- **Momento 1:** NH₄Cl solo, ácido débil.
+- **Momento 2 (b):** añado y mmol de NH₃: 250 de NH₄⁺ y y de NH₃.
+- **Momento 2 (c):** añado y mmol de OH⁻: NH₄⁺ + OH⁻ → NH₃ + H₂O; quedan 250 − y y y.
+
+**Reacción** NH₄⁺ + OH⁻ → NH₃ + H₂O
+
+**Lo que vamos a hacer:** pH del ácido débil (①). Con NH₃ (②). Con NaOH (③).
+
+[[PLAN
+NH₄⁺ 0,500 M --[① √(Ka·c)]--> !pH 4,78
+y/250 = 10^−0,26 --[② NH₃: sin reacción]--> 137 mmol --[÷ 10]--> !13,7 mL NH₃
+y/(250 − y) = 10^−0,26 --[③ NaOH: reacción]--> 88,7 mmol --[÷ 10]--> !8,9 mL NaOH
+]]
+
+**① pH** (Ka = 10⁻⁹·²⁶ = 5,5·10⁻¹⁰)
+
+$$x = \sqrt{5{,}5\cdot10^{-10}\cdot0{,}500} = 1{,}66\cdot10^{-5}\ \text{M} \Rightarrow \text{pH} = 4{,}78$$
+
+**② Con NH₃**
+
+$$\dfrac{y}{250} = 10^{9{,}00-9{,}26} = 0{,}550 \Rightarrow y = 137\ \text{mmol} \Rightarrow 13{,}7\ \text{mL}$$
+
+**③ Con NaOH**
+
+$$\dfrac{y}{250 - y} = 0{,}550 \Rightarrow y = \dfrac{0{,}550\cdot250}{1{,}550} = 88{,}7\ \text{mmol} \Rightarrow 8{,}9\ \text{mL}$$
+
+RESULTADO: **a) pH 4,78 · b) 13,7 mL de NH₃ 10,0 M · c) 8,9 mL de NaOH 10,0 M**
+
+**Lo que tienes que llevarte:**
+- **Añadir la otra forma del par** (NH₃): el denominador no cambia.
+- **Añadir un fuerte** (NaOH): lo que gana uno lo pierde el otro: y y n − y. Por eso hace falta **menos** NaOH que NH₃.
+
+##### P10-43 · Tercera convocatoria, 4 de diciembre de 2017 (ej. 5) · NH₃ + NH₄Cl hasta pH 9,00, y capacidad frente al HCl
+
+[[SOL 84:570-666]]
+
+[[IMG img/t10_P10-43.svg 100%]]
+
+### Los detalles del enunciado
+
+- **«500,0 mL de NH₃ 0,250 M»**: 125 mmol de NH₃.
+- **«g de NH₄Cl… pH 9,00»**: método 1 (mezclar el par), sin reacción.
+- **«Kb = 1,8·10⁻⁵»**: pKb 4,745 → pKa **9,255**.
+- **«mL de HCl… antes de que se perdiese su capacidad reguladora»**: el tampón deja de serlo cuando el cociente base/ácido llega a **0,1** (pH = pKa − 1, diap. 25-26).
+
+**Datos:** 125 mmol NH₃ · pKa 9,255 · M(NH₄Cl) 53,491 · HCl 1,000 M. **Me piden:** g de NH₄Cl y mL de HCl.
+
+**¿Qué pasa? Momento a momento:**
+- **Momento 1:** NH₃ solo.
+- **Momento 2:** añado x mmol de NH₄Cl: tampón a pH 9,00.
+- **Momento 3:** echo HCl: NH₃ + H₃O⁺ → NH₄⁺. El pH baja… hasta que NH₃/NH₄⁺ = 0,1.
+
+**Reacción** NH₃ + H₃O⁺ → NH₄⁺ + H₂O
+
+**Lo que vamos a hacer:** H-H para x (①). Gramos (②). Límite de capacidad (③).
+
+[[PLAN
+125 mmol NH₃ --[① 125/x = 10^−0,255]--> x = 225 mmol --[② × 53,491]--> !12 g NH₄Cl
+125 − y · 225 + y --[③ cociente = 0,1]--> !y = 93 mmol = 93 mL
+]]
+
+**① H-H**
+
+$$\dfrac{125}{x} = 10^{9{,}00-9{,}255} = 0{,}556 \Rightarrow x = 225\ \text{mmol}$$
+
+**② Gramos:** 225 · 53,491 = 12 030 mg ≈ **12 g**.
+
+**③ Capacidad** (pH = pKa − 1)
+
+$$\dfrac{125 - y}{225 + y} = 0{,}1 \Rightarrow 125 - y = 22{,}5 + 0{,}1\,y \Rightarrow y = 93\ \text{mmol} \Rightarrow 93\ \text{mL}$$
+
+RESULTADO: **12 g de NH₄Cl · 93 mL de HCl 1,000 M**
+
+**Lo que tienes que llevarte:**
+- **«Pierde la capacidad reguladora»** = sale del intervalo pKa ± 1: cociente **0,1** (si echas ácido) o **10** (si echas base).
+
+##### P10-44 · Tercera convocatoria, 16 de diciembre de 2016 (ej. 3) · NH₄Cl + NaOH hasta pH 9,00, y su Π
+
+[[SOL 71:451-556]]
+
+[[IMG img/t10_P10-44.svg 100%]]
+
+### Los detalles del enunciado
+
+- **«500,0 mL de NH₄Cl 0,250 M»**: 125 mmol de NH₄⁺.
+- **«NaOH 4,000 M… pH 9,00»**: la NaOH fabrica NH₃. pKa 9,255 (de Kb 1,8·10⁻⁵).
+- **«presión osmótica»**: NH₃ + NH₄⁺ + Cl⁻ + Na⁺, en 500 + V mL.
+
+**Datos:** 125 mmol NH₄⁺ · pKa 9,255 · NaOH 4,000 M. **Me piden:** mL de NaOH y Π.
+
+**¿Qué pasa? Momento a momento:** NH₄⁺ solo → la NaOH pasa una parte a NH₃ → tampón a 9,00.
+
+**Reacción** NH₄⁺ + OH⁻ → NH₃ + H₂O
+
+**Lo que vamos a hacer:** H-H con y (①). mL (②). Π (③).
+
+[[PLAN
+125 mmol NH₄⁺ --[① y/(125 − y) = 0,556]--> y = 44,7 mmol --[② ÷ 4,000]--> !11,2 mL
+44,7 + 80,3 + 125 + 44,7 --[③ ÷ 511,2 mL × R·T]--> !Π
+]]
+
+**① H-H**
+
+$$\dfrac{y}{125 - y} = 10^{-0{,}255} = 0{,}556 \Rightarrow y = \dfrac{0{,}556\cdot125}{1{,}556} = 44{,}7\ \text{mmol}$$
+
+**② mL:** 44,7 / 4,000 = **11,2 mL**.
+
+⚠️ **La solución del profesor pone «112 mL»**: es una errata, son **11,2 mL** (con 112 mL echarías 448 mmol de NaOH, más del triple del NH₄⁺ que hay). De hecho, su Π de 14,1 atm sale con 11,2 mL.
+
+**③ Π:** NH₃ 44,7 · NH₄⁺ 80,3 · Cl⁻ 125 · Na⁺ 44,7 → 294,7 mmol / 511,2 mL = 0,576 M (R = 0,08206 atm·L/(mol·K), la constante de los gases):
+
+$$\Pi = 0{,}576\cdot0{,}08206\cdot298{,}15 = 14{,}1\ \text{atm}$$
+
+RESULTADO: **11,2 mL de NaOH 4,000 M · Π = 14,1 atm**
+
+**Lo que tienes que llevarte:**
+- **Comprueba si el número tiene sentido**: los mmol de fuerte tienen que ser **menos** que los del débil.
+
+##### P10-45 · Segunda convocatoria, 15 de septiembre de 2016 (ej. 3) · Benzoato sódico al 1 % + HCl hasta pH 4,00
+
+[[SOL 69:69-146]]
+
+[[IMG img/t10_P10-45.svg 100%]]
+
+### Los detalles del enunciado
+
+- **«500 mL de benzoato de sodio al 1,00 % (p/v)»**: 1 g por cada 100 mL → 5,00 g → 5,00/144,11 = **34,7 mmol** de BzO⁻ (base).
+- **«HCl 0,200 M… pH 4,00»**, pKa 4,20: hay que fabricar BzOH. pH < pKa → más ácido que base.
+
+**Datos:** 34,7 mmol BzO⁻ · pKa 4,20 · HCl 0,200 M. **Me piden:** mL de HCl.
+
+**¿Qué pasa? Momento a momento:** benzoato solo (básico) → el HCl fabrica ácido benzoico → tampón a 4,00.
+
+**Reacción** BzO⁻ + H₃O⁺ → BzOH + H₂O
+
+**Lo que vamos a hacer:** mmol (①). H-H con y (②). mL (③).
+
+[[PLAN
+1,00 % · 500 mL --[① 5,00 g ÷ 144,11]--> 34,7 mmol --[② (34,7 − y)/y = 10^−0,20]--> y = 21,3 mmol --[③ ÷ 0,200]--> !106 mL
+]]
+
+**① mmol:** 5,00 g / 144,11 = 34,7 mmol.
+
+**② H-H**
+
+$$\dfrac{34{,}7 - y}{y} = 10^{-0{,}20} = 0{,}631 \Rightarrow y = \dfrac{34{,}7}{1{,}631} = 21{,}3\ \text{mmol}$$
+
+**③ mL:** 21,3 / 0,200 = **106 mL**.
+
+RESULTADO: **106 mL de HCl 0,200 M**
+
+**Lo que tienes que llevarte:**
+- **% (p/v) = gramos por 100 mL.**
+
+##### P10-46 · Segunda convocatoria, 10 de septiembre de 2015 (ej. 4) · NH₄Cl: pH, y NaOH hasta pH 9,00
+
+[[SOL 59:287-380]]
+
+[[IMG img/t10_P10-46.svg 100%]]
+
+### Los detalles del enunciado
+
+- **«1,035 g de cloruro de amonio… 0,500 L»**: 1,035/53,49 = **19,35 mmol** → 0,0387 M.
+- **«NaOH 0,4951 M… pH 9,00»**: como el P10-44.
+
+**Datos:** 19,35 mmol NH₄⁺ en 500 mL · pKa 9,26 · NaOH 0,4951 M. **Me piden:** pH y mL de NaOH.
+
+**¿Qué pasa? Momento a momento:** NH₄⁺ solo (ácido débil) → la NaOH fabrica NH₃ → tampón.
+
+**Reacción** NH₄⁺ + OH⁻ → NH₃ + H₂O
+
+**Lo que vamos a hacer:** pH del ácido débil (①). H-H con y (②). mL (③).
+
+[[PLAN
+NH₄⁺ 0,0387 M --[① √(Ka·c)]--> !pH 5,34
+19,35 mmol --[② y/(19,35 − y) = 0,550]--> y = 6,86 mmol --[③ ÷ 0,4951]--> !13,9 mL
+]]
+
+**① pH**
+
+$$x = \sqrt{5{,}5\cdot10^{-10}\cdot0{,}0387} = 4{,}61\cdot10^{-6}\ \text{M} \Rightarrow \text{pH} = 5{,}34$$
+
+**② H-H**
+
+$$\dfrac{y}{19{,}35 - y} = 10^{9{,}00-9{,}26} = 0{,}550 \Rightarrow y = \dfrac{0{,}550\cdot19{,}35}{1{,}550} = 6{,}86\ \text{mmol}$$
+
+**③ mL:** 6,86 / 0,4951 = **13,9 mL**.
+
+⚠️ El profesor da **5,33** y **13,7 mL**. Las diferencias son de redondeo del pKa (con pKa 9,255 sale 13,9 igual); con estos datos no consigo exactamente 13,7. Plantea como aquí.
+
+RESULTADO: **a) pH 5,34 (prof. 5,33) · b) 13,9 mL de NaOH 0,4951 M (prof. 13,7 mL)**
+
+**Lo que tienes que llevarte:**
+- Es el **mismo esquema** que el P10-44, con otros números.
+
+##### P10-47 · Segundo parcial, 13 de enero de 2015 (ej. 4) · Acético/acetato a pH 5,00: dos métodos y su Π
+
+[[SOL 52:673-757 53:71-169]]
+
+[[IMG img/t10_P10-47.svg 100%]]
+
+### Los detalles del enunciado
+
+- **«100 mL… pH 5,00 (pKa 4,74)»**: cociente base/ácido = 10^0,26 = **1,82**.
+- **a) «mezclar dos disoluciones… 0,150 M»**: método 1 (sin reacción). Como las dos son 0,150 M, el cociente de mmol = **cociente de volúmenes**.
+- **b) «partir de AcOH 0,150 M y añadir NaOH sólido… volumen constante»**: 15 mmol de AcOH; la NaOH fabrica acetato.
+- **c) «presiones osmóticas de ambas»**: comparar.
+
+**Datos:** 0,150 M las dos · pKa 4,74 · 100 mL · M(NaOH) 40,00. **Me piden:** volúmenes, g de NaOH y Π.
+
+**¿Qué pasa? Momento a momento:**
+- **Método a:** mezclo V₁ de AcOH y V₂ de AcONa. No reaccionan.
+- **Método b:** 15 mmol de AcOH + y de NaOH → 15 − y de AcOH y y de AcO⁻ (+ y de Na⁺).
+
+**Reacción** AcOH + OH⁻ → AcO⁻ + H₂O
+
+**Lo que vamos a hacer:** Volúmenes (①). NaOH sólido (②). Π de los dos (③).
+
+[[PLAN
+V₂/V₁ = 1,82 · V₁ + V₂ = 100 --[① ]--> !35,5 mL AcOH · 64,5 mL AcONa
+15 mmol AcOH --[② y/(15 − y) = 1,82]--> y = 9,68 mmol --[× 40,00]--> !0,387 g
+AcOH 5,32 + AcO⁻ 9,68 + Na⁺ 9,68 --[③ ÷ 100 mL × R·T]--> !Π igual en los dos
+]]
+
+**① Método a:** V₂ = 1,82 V₁ y V₁ + V₂ = 100 → **V₁ = 35,5 mL** de AcOH y **V₂ = 64,5 mL** de AcONa.
+
+**② Método b**
+
+$$\dfrac{y}{15 - y} = 1{,}82 \Rightarrow y = \dfrac{1{,}82\cdot15}{2{,}82} = 9{,}68\ \text{mmol} \Rightarrow 9{,}68\cdot40{,}00 = 387\ \text{mg} = 0{,}387\ \text{g}$$
+
+**③ Π:** en los dos casos hay 5,32 mmol de AcOH, 9,68 de AcO⁻ y 9,68 de Na⁺ en 100 mL → 0,2468 M (R = 0,08206 atm·L/(mol·K), la constante de los gases):
+
+$$\Pi = 0{,}2468\cdot0{,}08206\cdot298{,}15 = 6{,}04\ \text{atm}$$
+
+RESULTADO: **a) 35,5 mL de AcOH + 64,5 mL de AcONa · b) 0,387 g de NaOH · c) 6,04 atm en los dos**
+
+**Lo que tienes que llevarte:**
+- **Dos métodos, el mismo vaso final** (diap. 27): por eso la Π es igual.
+
+##### P10-48 · Segunda convocatoria, 16 de junio de 2014 (ej. 3) · Tris + HCl concentrado (37 %) hasta pH 6,3
+
+[[SOL 49:200-325]]
+
+[[IMG img/t10_P10-48.svg 100%]]
+
+### Los detalles del enunciado
+
+- **«Tris… pKb = 8,1»**: ⚠️ aquí el profesor da pKb 8,1 (pKa 5,9). Úsalo.
+- **«1,000 L de Tris 0,600 M»**: 600 mmol.
+- **«ácido clorhídrico concentrado (36,5 g/mol, riqueza 37 %, densidad 1,19 kg/L)»**: pásalo a molaridad: **12,06 M**.
+
+**Datos:** 600 mmol Tris · pKa 5,9 · HCl 12,06 M. **Me piden:** pH y mL de HCl.
+
+**¿Qué pasa? Momento a momento:** Tris solo (base débil) → el HCl fabrica TrisH⁺ → tampón a 6,3.
+
+**Reacción** Tris + H₃O⁺ → TrisH⁺ + H₂O
+
+**Lo que vamos a hacer:** pH (①). Molaridad del HCl (②). H-H con y (③). mL (④).
+
+[[PLAN
+Tris 0,600 M --[① √(Kb·c)]--> !pH 9,84
+37 % · 1,19 --[② 1000·d·riqueza/M]--> 12,06 M
+(600 − y)/y = 10^0,4 --[③]--> y = 171 mmol --[④ ÷ 12,06]--> !14,2 mL
+]]
+
+**① pH** (Kb = 10⁻⁸·¹ = 7,9·10⁻⁹)
+
+$$x = \sqrt{7{,}9\cdot10^{-9}\cdot0{,}600} = 6{,}9\cdot10^{-5}\ \text{M} \Rightarrow \text{pOH} = 4{,}16 \quad \text{pH} = 9{,}84$$
+
+**② HCl:** 1000·1,19·0,37/36,5 = **12,06 M**.
+
+**③ H-H**
+
+$$\dfrac{600 - y}{y} = 10^{6{,}3-5{,}9} = 2{,}51 \Rightarrow y = \dfrac{600}{3{,}51} = 171\ \text{mmol}$$
+
+**④ mL:** 171 / 12,06 = **14,2 mL**.
+
+RESULTADO: **a) pH 9,84 · b) 14,2 mL de HCl concentrado**
+
+**Lo que tienes que llevarte:**
+- **Comercial → M = 1000·d·riqueza/M.**
+
+##### P10-49 · Segundo parcial, 15 de enero de 2013 (ej. 4) · NH₃ comercial + NH₄Cl: tampón pH 9,00 isoosmótico con NaCl 0,86 %
+
+[[SOL 30:707-759 31:71-132]]
+
+[[IMG img/t10_P10-49.svg 100%]]
+
+### Los detalles del enunciado
+
+- **«100 mL… pH 9,00»**: NH₃/NH₄⁺ = 10^(9,00 − 9,26) = **0,550**.
+- **«presión osmótica equivalente a… NaCl 0,86 %… densidad 1,005 g/mL»**: aquí el % es en **masa**: 1 L pesa 1005 g → 8,64 g de NaCl → 0,148 M → **0,296 M de partículas**. En 100 mL: **29,6 mmol de partículas**.
+- **Partículas del tampón:** NH₃ (a) + NH₄⁺ (b) + Cl⁻ (b) = a + 2b.
+- **«NH₃ comercial (30 %, 0,92 g/mL)»**: 1000·0,92·0,30/17,03 = **16,2 M**.
+
+**Datos:** a/b = 0,550 · a + 2b = 29,6 mmol · NH₃ 16,2 M · M(NH₄Cl) 53,49. **Me piden:** mL de NH₃ y g de NH₄Cl.
+
+**¿Qué pasa? Momento a momento:** mezclo a mmol de NH₃ y b de NH₄Cl (sin reacción) y enraso a 100 mL. Dos condiciones: el pH y la Π.
+
+**Lo que vamos a hacer:** Partículas (①). Sistema (②). Pasar a mL y g (③).
+
+[[PLAN
+NaCl 0,86 % --[① × d ÷ M × 2]--> 29,6 mmol de partículas en 100 mL
+a = 0,550 b · a + 2b = 29,6 --[②]--> b = 11,6 · a = 6,38 mmol --[③ ÷ 16,2 M · × 53,49]--> !0,39 mL NH₃ · 0,62 g NH₄Cl
+]]
+
+**① Partículas:** 1005·0,0086/58,44 = 0,148 M × 2 = 0,296 M → 29,6 mmol en 100 mL.
+
+**② Sistema:** 0,550 b + 2b = 29,6 → **b = 11,6 mmol** de NH₄Cl y **a = 6,38 mmol** de NH₃.
+
+**③ Pasar a lo que se mide:** 6,38/16,2 = **0,39 mL** de NH₃ comercial; 11,6 · 53,49 = 621 mg = **0,62 g** de NH₄Cl.
+
+RESULTADO: **0,39 mL de NH₃ comercial y 0,62 g de NH₄Cl**
+
+**Lo que tienes que llevarte:**
+- **El NH₄Cl aporta dos partículas** (NH₄⁺ y Cl⁻); el NH₃, una.
+- ⚠️ La temperatura (37 °C) no hace falta: las dos Π se comparan a la misma T.
+
+##### P10-50 · Segundo parcial, 19 de enero de 2012 (ej. 3) · NH₃/NH₄Cl 0,250 M ajustado a pH 9,0: volumen, concentraciones y Π
+
+[[SOL 21:580-740 22:72-206]]
+
+[[IMG img/t10_P10-50.svg 100%]]
+
+### Los detalles del enunciado
+
+- **«1 L… 0,250 M en NH₃ y 0,250 M en NH₄Cl»**: 250 y 250 mmol → pH = pKa = 9,26. Quiero 9,0 → **bajar** → HCl 6 M.
+- **«concentraciones de todas las especies… (incluido el Cl⁻)»**: el Cl⁻ viene del NH₄Cl **y** del HCl.
+- **«R = 0,0821»**: usa la R que da el enunciado.
+
+**Datos:** 250 mmol NH₃ · 250 mmol NH₄⁺ · pKa 9,26 · HCl 6 M. **Me piden:** mL, concentraciones y Π.
+
+**¿Qué pasa? Momento a momento:** tampón a 9,26 → el HCl pasa NH₃ a NH₄⁺ → 9,0.
+
+**Reacción** NH₃ + H₃O⁺ → NH₄⁺ + H₂O
+
+**Lo que vamos a hacer:** H-H con y (①). mL (②). Concentraciones (③). Π (④).
+
+[[PLAN
+250 · 250 --[① (250 − y)/(250 + y) = 0,550]--> y = 72,7 mmol --[② ÷ 6 M]--> !12 mL HCl
+mmol ÷ 1012 mL --[③]--> !NH₃ 0,175 · NH₄⁺ 0,319 · Cl⁻ 0,319 M --[④ × R·T]--> !Π
+]]
+
+**① H-H**
+
+$$\dfrac{250 - y}{250 + y} = 10^{-0{,}26} = 0{,}550 \Rightarrow 250 - y = 137{,}4 + 0{,}550\,y \Rightarrow y = 72{,}7\ \text{mmol}$$
+
+**② mL:** 72,7 / 6 = **12,1 mL ≈ 12 mL**.
+
+**③ Concentraciones** (V = 1012 mL)
+- [NH₃] = 177,3/1012 = **0,175 M**; [NH₄⁺] = 322,7/1012 = **0,319 M**; [Cl⁻] = (250 + 72,7)/1012 = **0,319 M**.
+- [H₃O⁺] = 10⁻⁹ M; [OH⁻] = 10⁻⁵ M.
+
+**④ Π** (0,175 + 0,319 + 0,319 = 0,813 M)
+
+$$\Pi = 0{,}813\cdot0{,}0821\cdot298{,}15 = 19{,}9\ \text{atm}$$
+
+RESULTADO: **a) 12 mL de HCl 6 M · b) NH₃ 0,175 M; NH₄⁺ 0,319 M; Cl⁻ 0,319 M; H₃O⁺ 10⁻⁹ M; OH⁻ 10⁻⁵ M · c) Π = 19,9 atm**
+
+**Lo que tienes que llevarte:**
+- **Cl⁻ = el del NH₄Cl + el del HCl.** Es justo lo mismo que el NH₄⁺ final.
+
+##### P10-51 · Convocatoria de febrero, 3 de febrero de 2011 (ej. 6) · NH₄Cl: pH, y NH₃ comercial hasta pH 9,00
+
+[[SOL 10:322-391]]
+
+[[IMG img/t10_P10-51.svg 100%]]
+
+### Los detalles del enunciado
+
+- **«cloruro amónico 0,250 M»**: ácido débil. En 100 mL: 25 mmol.
+- **«NH₃ comercial (17,03 g/mol, 0,92 g/mL, 20 %)»**: 1000·0,92·0,20/17,03 = **10,8 M**.
+- **Método 1** (mezclar el par): sin reacción.
+
+**Datos:** 25 mmol NH₄⁺ · pKa 9,26 · NH₃ 10,8 M. **Me piden:** pH y mL de NH₃.
+
+**¿Qué pasa? Momento a momento:** NH₄Cl solo → le añado NH₃ → tampón a 9,00.
+
+**Lo que vamos a hacer:** pH (①). H-H (②). mL (③).
+
+[[PLAN
+NH₄⁺ 0,250 M --[① √(Ka·c)]--> !pH 4,93
+y/25 = 0,550 --[②]--> 13,7 mmol --[③ ÷ 10,8 M]--> !1,3 mL
+]]
+
+**① pH**
+
+$$x = \sqrt{5{,}5\cdot10^{-10}\cdot0{,}250} = 1{,}17\cdot10^{-5}\ \text{M} \Rightarrow \text{pH} = 4{,}93$$
+
+**② H-H:** y/25 = 0,550 → y = **13,7 mmol** de NH₃.
+
+**③ mL:** 13,7/10,8 = **1,3 mL**.
+
+RESULTADO: **pH 4,93 · 1,3 mL de NH₃ comercial**
+
+**Lo que tienes que llevarte:**
+- Igual que el P10-42 b), pero con NH₃ **comercial**.

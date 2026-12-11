@@ -46,14 +46,14 @@ La teoría del tema explicada desde cero con dibujos, todas las preguntas de teo
 | **A** · De la concentración a la coligativa (y al revés) | ΔTe, ΔTf, ΔP o Π de una disolución; o cuánto soluto para un ΔT | P8-1 a P8-4 |
 | **B** · Masa molar (o fórmula) con una coligativa | el dato coligativo da los moles; la balanza, los gramos | P8-5 a P8-9 |
 | **C** · Mezcla de dos solutos | una x: la coligativa da las partículas totales; la balanza, la masa total | P8-10 y P8-11 |
-| **D** · Factor i experimental | i medido frente al teórico; ácidos débiles (α y Ka) | P8-12 a P8-15 |
+| **D** · Factor i experimental | i medido frente al teórico; ácidos débiles (α y Ka) | P8-12 y P8-13 (P8-14 y P8-15 se han trasladado al Tema 10) |
 | **E** · Raoult y Dalton (dos líquidos volátiles) | P total, composición del vapor, P⁰ de los puros | P8-16 a P8-19 |
 | **F** · Desviaciones de Raoult y ΔHsol | P medida frente a P de Raoult → fuerzas y signo de ΔHsol | P8-20 a P8-24 |
 | **G** · Dos vasos en una campana cerrada | el agua pasa de la diluida a la concentrada | P8-25 |
 
 **Total: 25 problemas de examen** (uno de ellos, P8-10, ha caído dos veces casi igual) **+ 32 fichas de teoría.**
 
-**Avisos (se resuelven en otro tema):** muchos problemas del Tema 10 (tampones, valoraciones) terminan con «calcula la presión osmótica». Esa parte es Tema 8 (Π = M_total · R · T contando **todos** los iones), pero el problema entero va en el Tema 10. Y la presión de vapor del agua a otra temperatura con ΔH de vaporización (feb. 2018) es **van't Hoff, Tema 9** (diap. 15 del Tema 9).
+**Avisos (se resuelven en otro tema):** muchos problemas del Tema 10 (tampones, valoraciones) terminan con «calcula la presión osmótica». Esa parte es Tema 8 (Π = M_total · R · T contando **todos** los iones), pero el problema entero va en el Tema 10. Por eso **P8-14 y P8-15** (ácido débil, Ka y grado de disociación con Π o Tf) están resueltos en el Tema 10 (P10-3 y P10-1); aquí solo queda el aviso. Y la presión de vapor del agua a otra temperatura con ΔH de vaporización (feb. 2018) es **van't Hoff, Tema 9** (diap. 15 del Tema 9).
 
 <div class="newpage"></div>
 
