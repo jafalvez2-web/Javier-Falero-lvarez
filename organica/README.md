@@ -87,3 +87,4 @@ Hidrólisis ácida de ésteres y de amidas (solo primer paso), mecanismo de form
 | 1.1 SNAc · mecanismo general | Hecho (`apuntes/bloque1_SNAc/B1_1_SNAc_mecanismo_general.pdf`); faltan los ejercicios de clase |
 | Resumen del Bloque 1 (SNAc) | Hecho (`apuntes/bloque1_SNAc/B1_Resumen_SNAc.pdf`) |
 | Bloque 3 · ciclación de la glucosa con R/S | Hecho en **proyección de Fischer**, como en clase (`apuntes/bloque3_carbonilo/Ciclacion_glucosa_R_S.pdf`, figura `herramientas/mecspecs_org3_fischer.py`); R/S comprobadas con `herramientas/estereo.py` (RDKit) |
+| Bloque 4 · SEAr: mecanismo con ejemplo real (bromación del benceno) | Hecho (`apuntes/bloque4_SEAr/B4_SEAr_bromacion.pdf`, figura `herramientas/mecspecs_org4_sear.py`) |
