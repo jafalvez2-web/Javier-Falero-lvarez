@@ -47,6 +47,8 @@ build2.CSS += """
 .reac .nt { font-size: 9.2pt; color: #555; font-weight: 400; margin-left: 10px; }
 .ajt { background: #0a5d0a; color: #fff; font-weight: 700; font-size: 11pt; padding: 3px 8px; border-radius: 3px; margin: 14px 0 6px; page-break-after: avoid; }
 h6 { font-size: 10.5pt; color: #0a5d0a; border-left: 4px solid #09b909; padding-left: 6px; margin: 12px 0 4px; page-break-after: avoid; }
+.tsec { background: #1f6fb3; color: #fff; font-weight: 700; font-size: 11.4pt; padding: 4px 9px; border-radius: 3px; margin: 16px 0 6px; page-break-after: avoid; }
+.tsec.h { background: #b35900; } .tsec.m { background: #0a7a3a; } .tsec.r { background: #555; }
 .rx { background: #fff1c9; border-radius: 3px; padding: 0 4px; font-weight: 700; white-space: nowrap; }
 """
 
@@ -234,6 +236,36 @@ def reorganiza_redox(base):
     return base[:p0] + '\n'.join(out) + '\n' + base[p1:]
 
 
+SECC = {'@T@': '<p class="tsec">La teoría que necesitas para este tipo (explicada desde cero)</p>',
+        '@H@': '<p class="tsec h">Antes de los problemas: las herramientas de cálculo</p>',
+        '@M@': '<p class="tsec m">La historia, momento a momento</p>'}
+TIPO_TIT = {'1A': '#### Problemas · Tipo A · Mezclas que reaccionan a la vez', '1B': '#### Problemas · Tipo B · Rendimiento y reacciones consecutivas',
+            '3A': '#### Problemas · Tipo A · Valoración directa', '3B': '#### Problemas · Tipo B · Retrovaloraciones',
+            '4A': '#### Problemas · Tipo A · Gravimetrías'}
+
+
+def teoria_tipos(base):
+    """«La teoría que necesitas…», «Antes de los problemas…» y «La historia…» de cada tipo (70_teoria_tipos.md)"""
+    import labspecs_t7_tipos
+    for k, f in labspecs_t7_tipos.D.items():
+        open(os.path.join(H, 'img', f't7_{k}.svg'), 'w', encoding='utf-8').write(f())
+    src = open(os.path.join(SRC, '70_teoria_tipos.md'), encoding='utf-8').read()
+    bloques = dict(re.findall(r'^@@ (\w+)\n(.+?)(?=\n@@ |\Z)', src, flags=re.M | re.S))
+    def html_bloque(b):
+        for k, v in SECC.items():
+            b = b.replace(k, v)
+        return b.strip()
+    for k, tit in TIPO_TIT.items():
+        i = base.index(tit)
+        j = base.index('\n', i) + 1
+        base = base[:j] + '\n' + html_bloque(bloques[k]) + '\n\n<p class="tsec r">Resumen para el examen</p>\n\n' + base[j:]
+    for n in range(1, 8):
+        m = re.search(r'^#### Tipo ' + str(n) + r' · .*$', base, flags=re.M)
+        j = m.end() + 1
+        base = base[:j] + '\n' + html_bloque(bloques['R' + str(n)]) + '\n\n<p class="tsec r">Este tipo, en general</p>\n\n' + base[j:]
+    return base
+
+
 def main():
     base = open(BASE, encoding='utf-8').read()
     # dibujos de laboratorio con el estilo nuevo (lab2.py / labspecs7_v2.py)
@@ -243,7 +275,7 @@ def main():
         open(os.path.join(H, 'img', fn), 'w', encoding='utf-8').write(s)
     base = base.replace('img/lab7_', 'img/lab7v2_')
     new_txt = '\n\n'.join(open(f, encoding='utf-8').read()
-                          for f in sorted(glob.glob(os.path.join(SRC, '*.md'))) if not f.endswith(('00_intro.md', '05_explica.md', '62_ajustes.md', '63_redox_cero.md')))
+                          for f in sorted(glob.glob(os.path.join(SRC, '*.md'))) if not f.endswith(('00_intro.md', '05_explica.md', '62_ajustes.md', '63_redox_cero.md', '70_teoria_tipos.md')))
     aj = dict(re.findall(r'^@@ (.+?)\n(.+?)(?=\n@@ |\Z)', open(os.path.join(SRC, '62_ajustes.md'), encoding='utf-8').read(), flags=re.M | re.S))
     exp = dict(re.findall(r'^@@ (.+?)\n(.+?)(?=\n\n@@ |\Z)', open(os.path.join(SRC, '05_explica.md'), encoding='utf-8').read(), flags=re.M | re.S))
     nf = fichas(new_txt)
@@ -294,6 +326,7 @@ def main():
                         '4. **El planteamiento en flechas** (recuadro morado): en qué orden voy de los datos al resultado.')
     base = base.replace('5. **Los cálculos, uno por paso**, cada uno con **por qué** lo hago.',
                         '5. **Los cálculos, uno por flecha** (①, ②…), cada uno con **por qué** lo hago; si hay una x, la ecuación se construye pieza a pieza.')
+    base = teoria_tipos(base)
     cero = open(os.path.join(SRC, '63_redox_cero.md'), encoding='utf-8').read()
     kk = base.index('### Ajuste por el método del ion-electrón')
     kk2 = base.index('### Las semirreacciones que más caen')
