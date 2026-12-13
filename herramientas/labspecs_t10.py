@@ -464,9 +464,9 @@ D['TD_pelicula'] = TD_pelicula
 # ================================================================ PROBLEMAS · TIPO A
 D['P10-1'] = P([('Lo que echo', [('BrAcH', 10, 'r')], ['BrCH₂COOH 0,0500 M', 'pKa 2,902: bastante «fuerte»']),
                 ('Se rompe un 15 %', [('BrAcH', 9, 'r'), ('BrAc⁻', 2, 'p'), ('H₃O⁺', 2, 'p')], ['de cada 100 se rompen ~15']),
-                ('Lo que cuenta el hielo', [('BrAcH', 9, 'r'), ('BrAc⁻', 2, 'p'), ('H₃O⁺', 2, 'p')], ['partículas = c + x', '0,0573 M (no 0,0500)'])],
+                ('Lo que cuenta el hielo', [('BrAcH', 9, 'r'), ('BrAc⁻', 2, 'p'), ('H₃O⁺', 2, 'p')], ['[HA] + [A⁻] + [H₃O⁺] = c + x', '0,0573 M (no 0,0500)'])],
                titulo='P10-1 · Ácido bromoacético: no se rompe todo, pero tampoco poco',
-               etiquetas=['HA ⇌|A⁻ + H₃O⁺', 'cuento|partículas'],
+               etiquetas=['HA ⇌|A⁻ + H₃O⁺', 'sumo las|especies'],
                caja_final=['x = 7,31·10⁻³ M (2.º grado: no se puede despreciar, α = 14,6 %)',
                            'ΔTf = 1,86 · 0,0573 = 0,107 °C → Tf = −0,107 °C   ·   Π = 0,0573 · R · T = 1,40 atm'])
 
@@ -476,12 +476,12 @@ D['P10-2'] = P([('Oxálico', [('H₂Ox', 8, 'r')], ['50 mmol H₂Ox']),
                titulo='P10-2 · Oxálico + NaOH en la misma cantidad: queda la sal ácida (anfótera)',
                etiquetas=['', 'H₂Ox + OH⁻ →|HOx⁻ + H₂O'],
                caja_final=['HOx⁻ puede dar y coger H⁺ (anfótero) → pH = (1,25 + 4,27) / 2 = 2,76',
-                           'Π: Na⁺ 0,250 + HOx⁻ 0,250 = 0,500 M de partículas → Π = 0,500 · R · T ≈ 12,2-12,3 atm'])
+                           'Π: NaHOx → Na⁺ + HOx⁻: [Na⁺] 0,250 + [HOx⁻] 0,250 = 0,500 M → Π = 0,500 · R · T ≈ 12,2-12,3 atm'])
 
 D['P10-3'] = P([('Lo que echo', [('HA', 10, 'r')], ['HA 0,100 M']),
                 ('Se rompe x', [('HA', 7, 'r'), ('A⁻', 3, 'p'), ('H₃O⁺', 3, 'p')], ['quedan 0,100 − x']),
                 ('La Π lo cuenta', [('HA', 7, 'r'), ('A⁻', 3, 'p'), ('H₃O⁺', 3, 'p')], ['c total = 0,100 + x', '= 0,1316 M'])],
-               titulo='P10-3 · De la presión osmótica a la Ka: la Π «cuenta» las partículas',
+               titulo='P10-3 · De la presión osmótica a la Ka: la Π da la suma [HA] + [A⁻] + [H₃O⁺]',
                etiquetas=['HA ⇌|A⁻ + H₃O⁺', 'mido Π'],
                caja_final=['Π = c_total · R · T → c_total = 3,22 / 24,47 = 0,1316 M → x = 0,0316 M',
                            'α = 0,0316/0,100 = 32 %   ·   Ka = 0,0316² / 0,0684 = 1,5·10⁻²'])
@@ -549,7 +549,7 @@ D['P10-11'] = P([('Grupo 1: A + B + agua', [('H₂PO₄⁻', 4, 'r'), ('HPO₄²
                 titulo='P10-11 · El mismo tampón por dos caminos: ¿la misma presión osmótica?',
                 etiquetas=['otro|camino', 'HPO₄²⁻ + H₃O⁺ →|H₂PO₄⁻ + H₂O'],
                 caja_final=['357 mL de B + 27,7 mL de HCl 2,0 M, hasta 500 mL',
-                            'Π distinta: el camino 2 deja además el NaCl que se forma (más partículas)'])
+                            'Π distinta: el camino 2 deja además el NaCl que se forma (más especies disueltas)'])
 
 D['P10-12'] = P([('TEA 0,230 M', [('TEA', 8, 'r')], ['base débil', 'pH 12,06']),
                  ('TEAH⁺Cl⁻ 0,360 M', [('TEAH⁺', 8, 'r'), ('Cl⁻', 8, 'e')], ['ácido débil', 'pH 5,61']),
@@ -676,7 +676,7 @@ pc('P10-27', 'NaHCO₃ a pH 6,70 y agua hasta la Π del suero (NaCl 1 %)',
    ('Tampón + agua', [('HCO₃⁻', 5, 'r'), ('H₂CO₃', 3, 'p'), ('Na⁺', 8, 'e'), ('Cl⁻', 3, 'e')], ['pH 6,70', 'Π = la del NaCl 1 %']),
    'HCO₃⁻ + H₃O⁺ →|H₂CO₃ + H₂O',
    ['(45 − y)/y = 10^(6,70 − 6,35) → y = 13,9 mmol = 27,8 mL de HCl',
-    '104 mmol de partículas / 0,342 M = 304 mL → agua ≈ 304 − 100 − 28 ≈ 176 mL (≈ 180)'])
+    '104 mmol de especies / 0,342 M = 304 mL → agua ≈ 304 − 100 − 28 ≈ 176 mL (≈ 180)'])
 
 pc('P10-28', 'Ácido cítrico + NaOH hasta pH 5,00, y su Π',
    ('Cítrico 0,100 M', [('H₃Cit', 8, 'r')], ['50 mmol', 'pKa 3,15 · 4,77 · 6,39']),
@@ -715,7 +715,7 @@ pc('P10-32', 'TRIS + HCl y dilución hasta la Π del NaCl 0,1 %',
    ('+ 2,0 mmol HCl', [('TRIS', 9, 'r'), ('TRISH⁺', 1, 'p'), ('Cl⁻', 1, 'e')], ['23 + 2 mmol', 'pH 7,00']),
    ('Diluyo', [('TRIS', 4, 'r'), ('TRISH⁺', 1, 'p'), ('Cl⁻', 1, 'e')], ['×3,14', 'el pH NO cambia']),
    'agua',
-   ['partículas: 27 mmol / 251 mL = 0,1076 M · NaCl 0,1 %: 2·0,01711 = 0,0342 M',
+   ['especies: 27 mmol / 251 mL = 0,1076 M · NaCl 0,1 %: [Na⁺] + [Cl⁻] = 0,0342 M',
     'hay que diluir 0,1076/0,0342 = 3,14 veces · pH = 5,94 + log (23/2) = 7,00'], 'TRIS + H₃O⁺ →|TRISH⁺')
 
 pc('P10-33', 'Carbonato + bicarbonato llevado a pH 9,50 con H₂SO₄',
@@ -840,10 +840,10 @@ pc('P10-48', 'Tris + HCl concentrado (37 %) hasta pH 6,3',
     'HCl: 1190·0,37/36,5 = 12,06 M → 14,2 mL'])
 
 pc('P10-49', 'NH₃ comercial + NH₄Cl: pH 9,00 y la Π del suero',
-   ('La condición', [('Na⁺', 4, 'e'), ('Cl⁻', 4, 'e')], ['NaCl 0,86 %: 0,296 M', 'de partículas']),
+   ('La condición', [('Na⁺', 4, 'e'), ('Cl⁻', 4, 'e')], ['NaCl → Na⁺ + Cl⁻', '0,148 + 0,148 = 0,296 M']),
    ('Tampón pH 9,00', [('NH₃', 3, 'r'), ('NH₄⁺', 5, 'r'), ('Cl⁻', 5, 'e')], ['NH₃/NH₄⁺ = 0,55']),
    ('100 mL', [('NH₃', 3, 'r'), ('NH₄⁺', 5, 'r'), ('Cl⁻', 5, 'e')], ['6,4 mmol + 11,6 mmol']),
-   'mismas|partículas',
+   'misma|c total',
    ['NH₃ + 2·NH₄Cl = 0,296 M con NH₃ = 0,55·NH₄⁺ → NH₃ 0,0638 M, NH₄Cl 0,116 M',
     '0,39 mL de NH₃ comercial · 0,62 g de NH₄Cl'])
 
@@ -962,3 +962,92 @@ pd('P10-65', 'Tris 10 mmol valorado con HCl 0,250 M',
    lambda V: ph_exacto(0, 0.25 * V / (100 + V), [(10 / (100 + V), [5.9], 1)]), 50,
    [(0, '① 9,45', 6, -8), (20, '② 20 mL: 5,90 = pKa', 6, -8), (40, '③ equiv. 40 mL: 3,52', 6, -8)], 5,
    ['⚠️ Aquí el Tris tiene pKb = 8,1 (pKa 5,9): la equivalencia cae en pH 3,5'])
+
+
+# ================================================================ PREGUNTAS DE TEORÍA, APLICADAS A LOS PROBLEMAS
+def doble(filas):
+    """filas = [kwargs de peli]; las apila una debajo de otra."""
+    def f():
+        o, y = [], 0
+        for kw in filas:
+            c, h = peli(**kw)
+            o.append(f"<g transform='translate(0,{y})'>{c}</g>")
+            y += h + 6
+        return fig(y, ''.join(o))
+    return f
+
+
+D['Q_fuerte'] = P([('En el papel', [('H₃O⁺', 7, 'x'), ('Cl⁻', 7, 'e')], ['HCl 1,0 M: [H₃O⁺] = 1,0 M', 'pH = −log 1,0 = 0']),
+                   ('Lo que mide el pH-metro', [('H₃O⁺', 7, 'x'), ('Cl⁻', 7, 'e')], ['cada H₃O⁺ frenado por sus Cl⁻', 'actividad 0,8 → pH 0,10'])],
+                  titulo='T10-2.1 · ¿Por qué el pH de un ácido fuerte concentrado no es −log c?',
+                  etiquetas=['meto el|pH-metro'],
+                  caja_final=['Concentrado: los iones se estorban (atmósfera iónica, Tema 8) → actividad < concentración',
+                              'pH medido = −log(actividad): sale MAYOR que el calculado'], color_caja=MO)
+
+D['Q_hso3'] = doble([
+    dict(frames=[('NaHSO₃ solo (P10-5 a)', [('HSO₃⁻', 8, 'r'), ('Na⁺', 8, 'e')], ['5,0 mmol HSO₃⁻', 'pH 4,54']),
+                 ('+ 0,5 mmol de HCl', [('HSO₃⁻', 7, 'r'), ('H₂SO₃', 1, 'p'), ('Na⁺', 8, 'e'), ('Cl⁻', 1, 'e')], ['4,5 HSO₃⁻ + 0,5 H₂SO₃', 'pH ≈ 2,8: ¡baja 1,7!'])],
+         titulo='T10-6.12 · El NaHSO₃ solo: sí neutraliza, pero regula MAL', etiquetas=['HSO₃⁻ + H₃O⁺ →|H₂SO₃']),
+    dict(frames=[('Tras la NaOH (P10-5 b)', [('HSO₃⁻', 4, 'r'), ('SO₃²⁻', 6, 'r'), ('Na⁺', 10, 'e')], ['2,0 HSO₃⁻ + 3,0 SO₃²⁻', 'pH 7,38']),
+                 ('+ 0,5 mmol de HCl', [('HSO₃⁻', 5, 'p'), ('SO₃²⁻', 5, 'r'), ('Na⁺', 10, 'e'), ('Cl⁻', 1, 'e')], ['2,5 + 2,5', 'pH 7,20: baja 0,18'])],
+         titulo='Con las dos formas del par a la vez: ahora SÍ es un buen tampón', etiquetas=['SO₃²⁻ + H₃O⁺ →|HSO₃⁻'],
+         caja_final=['Solo, el HSO₃⁻ no tiene «la otra forma» al lado: la primera gota cambia muchísimo el cociente',
+                     'y además pH 4,54 está a casi 3 unidades de los dos pKa (1,89 y 7,20): fuera de pKa ± 1']),
+])
+
+D['Q_hco3'] = doble([
+    dict(frames=[('NaHCO₃ solo (P10-10)', [('HCO₃⁻', 8, 'r'), ('Na⁺', 8, 'e')], ['37,5 mmol', 'pH 8,34']),
+                 ('+ 1 mmol de HCl', [('HCO₃⁻', 8, 'r'), ('H₂CO₃', 1, 'p'), ('Na⁺', 8, 'e'), ('Cl⁻', 1, 'e')], ['36,5 HCO₃⁻ + 1 H₂CO₃', 'pH 7,91: baja 0,43'])],
+         titulo='T10-6.8 · El NaHCO₃ solo: algo de capacidad, pero poca', etiquetas=['HCO₃⁻ + H₃O⁺ →|H₂CO₃']),
+    dict(frames=[('La mezcla del P10-10', [('HCO₃⁻', 6, 'r'), ('CO₃²⁻', 5, 'r'), ('Na⁺', 11, 'e')], ['37,5 HCO₃⁻ + 30,0 CO₃²⁻', 'pH 10,23']),
+                 ('+ 1 mmol de HCl', [('HCO₃⁻', 7, 'p'), ('CO₃²⁻', 4, 'r'), ('Na⁺', 11, 'e'), ('Cl⁻', 1, 'e')], ['38,5 + 29,0', 'pH 10,21: baja 0,02'])],
+         titulo='Tampón de verdad (las dos formas): veinte veces mejor', etiquetas=['CO₃²⁻ + H₃O⁺ →|HCO₃⁻'],
+         caja_final=['Que su pH no dependa de la concentración solo dice DÓNDE está (8,3), no CUÁNTO aguanta',
+                     '8,3 está a 2 unidades de los dos pKa (6,35 y 10,33): fuera del intervalo de regulación']),
+])
+
+D['Q_amonio'] = P([('Acetato de amonio', [('NH₄⁺', 6, 'r'), ('AcO⁻', 6, 'r')], ['10 mmol de cada', 'pH 7,0']),
+                   ('+ 1 mmol de HCl', [('NH₄⁺', 6, 'n'), ('AcO⁻', 5, 'r'), ('AcOH', 1, 'p'), ('Cl⁻', 1, 'e')], ['lo come el AcO⁻', 'pH ≈ 5,7: baja 1,3']),
+                   ('o + 1 mmol de NaOH', [('NH₄⁺', 5, 'r'), ('NH₃', 1, 'p'), ('AcO⁻', 6, 'n'), ('Na⁺', 1, 'e')], ['lo come el NH₄⁺', 'pH ≈ 8,3: sube 1,3'])],
+                  titulo='T10-4.2 · T10-6.3 · T10-6.11 · Un ácido débil y una base débil de pares distintos',
+                  etiquetas=['AcO⁻ + H₃O⁺ →|AcOH', 'NH₄⁺ + OH⁻ →|NH₃'],
+                  caja_final=['Tiene «esponja» para el ácido (AcO⁻) y para la base (NH₄⁺): SÍ regula',
+                              'pero pH 7 queda lejos de 4,74 y de 9,26: un acético/acetato 10 + 10 mmol solo se movería 0,09'])
+
+D['Q_tampon'] = doble([
+    dict(frames=[('100 mL de agua', [], ['pH 7,00']),
+                 ('+ 1 mmol de HCl', [('H₃O⁺', 3, 'x'), ('Cl⁻', 3, 'e')], ['nadie se lo come', 'pH 2,00: baja 5']),
+                 ('o + 1 mmol de NaOH', [('OH⁻', 3, 'x'), ('Na⁺', 3, 'e')], ['nadie se lo come', 'pH 12,00: sube 5'])],
+         titulo='T10-6.4 · 6.5 · 6.7 · 6.10 · 6.13 · 6.14 · ¿Cómo funciona un tampón?|Primero, SIN tampón:', etiquetas=['echo', 'o echo']),
+    dict(frames=[('El tampón del P10-15', [('AcOH', 4, 'r'), ('AcO⁻', 9, 'r'), ('Na⁺', 9, 'e')], ['9,0 AcOH + 24,4 AcO⁻', 'pH 5,19']),
+                 ('+ 1 mmol de HCl', [('AcOH', 5, 'p'), ('AcO⁻', 8, 'r'), ('Na⁺', 9, 'e'), ('Cl⁻', 1, 'e')], ['10,0 + 23,4', 'pH 5,13: baja 0,06']),
+                 ('o + 1 mmol de NaOH', [('AcOH', 3, 'r'), ('AcO⁻', 10, 'p'), ('Na⁺', 10, 'e')], ['8,0 + 25,4', 'pH 5,26: sube 0,07'])],
+         titulo='Ahora CON el tampón del P10-15 (100 mL):',
+         etiquetas=['AcO⁻ + H₃O⁺ →|AcOH + H₂O', 'AcOH + OH⁻ →|AcO⁻ + H₂O'],
+         caja_final=['El H₃O⁺ o el OH⁻ que echo NO se quedan sueltos: se los come una de las dos formas del par',
+                     'solo cambia un poco el cociente AcO⁻/AcOH → por Henderson-Hasselbalch el pH casi no se mueve']),
+])
+
+D['Q_capacidad'] = P([('Tampón del P10-22', [('AcOH', 5, 'r'), ('AcO⁻', 9, 'r'), ('Na⁺', 9, 'e')], ['26,6 AcOH + 48,4 AcO⁻', 'pH 5,00']),
+                      ('+ 10 mmol de NaOH', [('AcOH', 3, 'r'), ('AcO⁻', 11, 'p'), ('Na⁺', 11, 'e')], ['16,6 + 58,4', 'pH 5,29: aún regula']),
+                      ('+ 19,8 mmol en total', [('AcOH', 1, 'r'), ('AcO⁻', 13, 'p'), ('Na⁺', 13, 'e')], ['6,8 + 68,2 (cociente 10)', 'pH 5,74 = pKa + 1: ¡se acabó!'])],
+                     titulo='T10-6.9 · Intervalo (DÓNDE regula) y capacidad (CUÁNTO aguanta)',
+                     etiquetas=['AcOH + OH⁻ →|AcO⁻', 'sigo|echando'],
+                     caja_final=['Intervalo: pKa ± 1 = 3,74 a 5,74 (cociente base/ácido entre 0,1 y 10)',
+                                 'Capacidad: 19,8 mmol = 792 mg de NaOH · el mismo tampón 10 veces más diluido: mismo intervalo, solo 79 mg'])
+
+D['Q_nh3'] = P([('NH₃ + NH₄Cl', [('NH₃', 4, 'r'), ('NH₄⁺', 7, 'r'), ('Cl⁻', 7, 'e')], ['P10-43: mezclo el par', 'no reacciona nada']),
+                ('NH₄Cl + un poco de NaOH', [('NH₄⁺', 7, 'r'), ('NH₃', 4, 'p'), ('Cl⁻', 11, 'e'), ('Na⁺', 4, 'e')], ['P10-42 c', 'NH₄⁺ + OH⁻ → NH₃']),
+                ('NH₃ + un poco de HCl', [('NH₃', 4, 'r'), ('NH₄⁺', 7, 'p'), ('Cl⁻', 7, 'e')], ['P10-36', 'NH₃ + H₃O⁺ → NH₄⁺'])],
+               titulo='T10-6.6 · Tres maneras de preparar el tampón NH₃/NH₄⁺ (¡ya las has hecho las tres!)',
+               etiquetas=['o bien', 'o bien'],
+               caja_final=['Las tres acaban igual: NH₃ y NH₄⁺ a la vez = tampón (diap. 27)',
+                           'Intervalo con el pKa del NH₄⁺: 14 − 4,74 = 9,26 → de 8,26 a 10,26 (¡no 4,74 ± 1!)'])
+
+D['Q_acnaoh'] = P([('AcOH solo', [('AcOH', 8, 'r')], ['15 mmol (P10-47)', 'pH 2,78']),
+                   ('+ 9,68 mmol de NaOH', [('AcOH', 3, 'r'), ('AcO⁻', 5, 'p'), ('Na⁺', 5, 'e')], ['MENOS NaOH que ácido', '5,32 + 9,68 → tampón, pH 5,00']),
+                   ('+ 15 mmol o más', [('AcO⁻', 8, 'p'), ('Na⁺', 8, 'e')], ['IGUAL o MÁS NaOH', 'solo AcO⁻ → NO es tampón'])],
+                  titulo='T10-6.1 · T10-6.2 · Ácido débil + base fuerte: ¿tampón? Depende de CUÁNTA base',
+                  etiquetas=['AcOH + OH⁻ →|AcO⁻ + H₂O', 'si echo|de más'],
+                  caja_final=['Tampón solo si la base fuerte es MENOS que el ácido (lo ideal, la mitad: pH = pKa, máxima capacidad)',
+                              'Con un ácido de pKa 5: mitad y mitad → pH 5, y regula de 4 a 6'])

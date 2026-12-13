@@ -54,17 +54,29 @@ NH₃, aminas (TEA, TMA, Tris): pKa = 14 − pKb. El HCl fabrica BH⁺: B + H₃
 2. **Tabla de mmol** → la fila «después» a Henderson-Hasselbalch.
 3. Si me dan el pH: **y = r·n/(1 + r)**, con r = 10^(pH − pKa).
 
+#### Paso 6 · Las seis maneras de preparar un tampón (diap. 26-27)
+
+Primero se elige el par (**pKa cerca del pH**), luego el cociente con H-H y luego las cantidades. Y hay seis maneras de tener las dos formas a la vez; **ya las has visto todas en los problemas**:
+
+| Con un ácido débil HA | Problema | Con una base débil B | Problema |
+|---|---|---|---|
+| HA + su sal NaA | P10-15, P10-22 | B + su sal BH⁺Cl⁻ | P10-43 |
+| **HA + un poco de NaOH** (se forma A⁻) | P10-28, P10-47 b | **B + un poco de HCl** (se forma BH⁺) | P10-24, P10-38 |
+| **NaA + un poco de HCl** (se forma HA) | P10-30, P10-45 | **BH⁺Cl⁻ + un poco de NaOH** (se forma B) | P10-40, P10-44 |
+
+**La clave de las de «un poco de fuerte»:** el fuerte se gasta **entero** y fabrica la otra forma. Si echas demasiado (igual o más que el débil), ya no hay tampón.
+
 ### Antes de los problemas: las herramientas de cálculo
 
 **1. mmol de fuertes y sus «H» o «OH».** HCl → 1 H⁺. **H₂SO₄ → 2 H⁺** (P10-33). NaOH, KOH → 1 OH⁻. Sólidos: g / M (en mg/mmol). KOH 8,68 g = 8680 mg / 56,11 = 155 mmol.
 
 **2. Disoluciones comerciales** (densidad y riqueza): para pasar a molaridad, 1 L pesa 1000·d gramos, de los que el % es soluto: M = 1000·d·riqueza / M. Ejemplo: HCl 37 %, d = 1,19 → 1000·1,19·0,37/36,5 = **12,06 M**.
 
-**3. Disoluciones isoosmóticas** (Tema 8): «la misma Π que el NaCl al x %» → misma **concentración total de partículas**. NaCl 1 % = 10 g/L / 58,44 = 0,171 M → **0,342 M de partículas** (Na⁺ + Cl⁻). Con eso saco el volumen final: V = mmol de partículas / 0,342.
+**3. Disoluciones isoosmóticas** (Tema 8): «la misma Π que el NaCl al x %» → misma **concentración total de especies disueltas**. Sin «i»: escribo la disociación del NaCl, NaCl → Na⁺ + Cl⁻. NaCl 1 % = 10 g/L / 58,44 = 0,171 M → [Na⁺] = [Cl⁻] = 0,171 M → **c_total = 0,342 M**. Con eso saco el volumen final: V = mmol totales de especies / 0,342.
 
 **4. Diluir no cambia el pH de un tampón**: el cociente base/ácido es el mismo (se diluyen igual los dos). Pero sí cambia la Π.
 
-**5. Partículas del tampón final:** ácido débil + base conjugada + **todos los espectadores** (Na⁺, K⁺, Cl⁻, SO₄²⁻). El fuerte que reacciona deja **su ion espectador** (el Cl⁻ del HCl, el Na⁺ de la NaOH).
+**5. Las especies del tampón final** (para la Π, sin «i»): escribo la disociación de cada sal y la reacción del fuerte, y sumo: ácido débil + base conjugada + **todos los espectadores** (Na⁺, K⁺, Cl⁻, SO₄²⁻). El fuerte que reacciona deja **su ion espectador** (el Cl⁻ del HCl, el Na⁺ de la NaOH).
 
 ### La historia, momento a momento
 
@@ -79,7 +91,7 @@ NH₃, aminas (TEA, TMA, Tris): pKa = 14 − pKb. El HCl fabrica BH⁺: B + H₃
 
 [[PLAN
 lo que tengo --[① M × mL]--> n mmol --[② ¿subir o bajar? ¿qué par?]--> NaOH ó HCl --[③ tabla con y]--> n − y · y --[④ H-H con el pH pedido]--> y = r·n/(1 + r) --[⑤ ÷ M  ó  × masa molar]--> !mL ó g
-todas las partículas --[⑥ × R·T]--> !Π
+cada especie del vaso --[⑥ suma × R·T]--> !Π
 ]]
 
 ##### P10-23 · 2ª convocatoria, 1 de julio de 2026 (ej. 6) · KH₂PO₄ + KOH sólido hasta pH 7,00, y su Π a 37 °C
@@ -107,7 +119,7 @@ todas las partículas --[⑥ × R·T]--> !Π
 
 **Reacción** H₂PO₄⁻ + OH⁻ → HPO₄²⁻ + H₂O
 
-**Lo que vamos a hacer:** Tabla (①). H-H y despejo y (②). A gramos (③). Partículas y Π (④).
+**Lo que vamos a hacer:** Tabla (①). H-H y despejo y (②). A gramos (③). Cada especie y Π (④).
 
 [[PLAN
 400 mmol H₂PO₄⁻ + y KOH --[① tabla]--> 400 − y · y --[② y/(400 − y) = 10^−0,20]--> y = 155 mmol --[③ × 56,11]--> !8,68 g
@@ -127,7 +139,7 @@ $$7{,}00 = 7{,}20 + \log\dfrac{y}{400 - y} \Rightarrow \dfrac{y}{400-y} = 10^{-0
 
 **③ Gramos:** 154,7 mmol · 56,11 mg/mmol = 8680 mg = **8,68 g de KOH**.
 
-**④ Π** (K⁺ = 400 + 154,7 = 554,7; H₂PO₄⁻ = 245,3; HPO₄²⁻ = 154,7 → 954,7 mmol / 500 mL = 1,909 M; R = 0,08206 atm·L/(mol·K), la constante de los gases)
+**④ Π.** Disociaciones: KH₂PO₄ → K⁺ + H₂PO₄⁻ y KOH → K⁺ + OH⁻ (el OH⁻ ya ha reaccionado). Especies (K⁺ = 400 + 154,7 = 554,7; H₂PO₄⁻ = 245,3; HPO₄²⁻ = 154,7 → 954,7 mmol / 500 mL = 1,909 M; R = 0,08206 atm·L/(mol·K), la constante de los gases)
 
 $$\Pi = 1{,}909\cdot0{,}08206\cdot310{,}15 = 48{,}6\ \text{atm}$$
 
@@ -205,7 +217,7 @@ RESULTADO: **a) pH = 10,98 · b) 28,5 mL de HCl 1,5 M**
 
 **Reacción** HPO₄²⁻ + H₃O⁺ → H₂PO₄⁻ + H₂O
 
-**Lo que vamos a hacer:** Anfótero (①). Tabla (②). H-H (③). Partículas y Π (④).
+**Lo que vamos a hacer:** Anfótero (①). Tabla (②). H-H (③). Cada especie y Π (④).
 
 [[PLAN
 HPO₄²⁻ --[① (pKa2 + pKa3)/2]--> !pH 9,79
@@ -223,7 +235,7 @@ $$\text{pH} = \dfrac{7{,}20 + 12{,}38}{2} = 9{,}79$$
 
 $$\text{pH} = 7{,}20 + \log\dfrac{32}{18} = 7{,}20 + 0{,}25 = 7{,}45$$
 
-**④ Π** (100 + 18 + 32 + 18 = 168 mmol / 120 mL = 1,40 M; R = 0,08206 atm·L/(mol·K), la constante de los gases)
+**④ Π.** Disociaciones: K₂HPO₄ → 2 K⁺ + HPO₄²⁻ y HCl → H₃O⁺ + Cl⁻. Especies: K⁺ 100 + Cl⁻ 18 + HPO₄²⁻ 32 + H₂PO₄⁻ 18 = 168 mmol / 120 mL = 1,40 M; R = 0,08206 atm·L/(mol·K), la constante de los gases)
 
 $$\Pi = 1{,}40\cdot0{,}08206\cdot298{,}15 = 34\ \text{atm}$$
 
@@ -270,7 +282,7 @@ $$\dfrac{25 - y}{y} = 10^{11{,}0-10{,}75} = 1{,}778 \Rightarrow y = \dfrac{25}{2
 
 **③ HCl:** 9,0 / 2,0 = **4,5 mL**.
 
-**④ Π** (Et₃N 16,0 + Et₃NH⁺ 9,0 + Cl⁻ 9,0 = 34 mmol / 500 mL = 0,068 M; R = 0,08206 atm·L/(mol·K), la constante de los gases)
+**④ Π** (cada especie: Et₃N 16,0 + Et₃NH⁺ 9,0 + Cl⁻ 9,0 = 34 mmol / 500 mL = 0,068 M; R = 0,08206 atm·L/(mol·K), la constante de los gases)
 
 $$\Pi = 0{,}068\cdot0{,}08206\cdot298{,}15 = 1{,}7\ \text{atm}$$
 
@@ -289,19 +301,19 @@ RESULTADO: **125 mL de Et₃N 0,200 M + 4,5 mL de HCl 2,0 M (y agua hasta 500 mL
 
 - **«100 mL de NaHCO₃ 0,450 M»**: 45 mmol de HCO₃⁻ (anfótero: pH ≈ 8,3).
 - **«pH 6,70»**: cerca de **pKa1 = 6,35** → par H₂CO₃/HCO₃⁻. Hay que **bajar**: **HCl**.
-- **«luego agua hasta que tenga la misma presión osmótica que una disolución de NaCl al 1,0 %»**: misma concentración de partículas: 10 g/L / 58,443 = 0,1711 M × 2 = **0,342 M**.
+- **«luego agua hasta que tenga la misma presión osmótica que una disolución de NaCl al 1,0 %»**: misma concentración total de especies: NaCl → Na⁺ + Cl⁻, 10 g/L / 58,443 = 0,1711 M de cada ion → 0,1711 + 0,1711 = **0,342 M**.
 - **«¿Qué volúmenes se necesitan?»**: de HCl y de agua.
 
-**Datos:** 45 mmol HCO₃⁻ · pKa1 = 6,35 · HCl 0,500 M · 0,342 M de partículas. **Me piden:** mL de HCl y de agua.
+**Datos:** 45 mmol HCO₃⁻ · pKa1 = 6,35 · HCl 0,500 M · c_total del NaCl 0,342 M. **Me piden:** mL de HCl y de agua.
 
 **¿Qué pasa? Momento a momento:**
 - **Momento 1:** HCO₃⁻ solo, pH 8,3. Hay que bajar.
 - **Momento 2:** HCO₃⁻ + H₃O⁺ → H₂CO₃ + H₂O, del todo.
-- **Momento 3:** tampón H₂CO₃/HCO₃⁻; después añado agua (el pH no cambia) hasta tener 0,342 M de partículas.
+- **Momento 3:** tampón H₂CO₃/HCO₃⁻; después añado agua (el pH no cambia) hasta tener 0,342 M de especies disueltas en total.
 
 **Reacción** HCO₃⁻ + H₃O⁺ → H₂CO₃ + H₂O
 
-**Lo que vamos a hacer:** H-H para y (①). mL de HCl (②). Partículas (③). Volumen final y agua (④).
+**Lo que vamos a hacer:** H-H para y (①). mL de HCl (②). Cada especie (③). Volumen final y agua (④).
 
 [[PLAN
 45 mmol HCO₃⁻ + y HCl --[① (45 − y)/y = 10^0,35]--> y = 13,9 mmol --[② ÷ 0,500]--> !27,8 mL HCl
@@ -314,7 +326,7 @@ $$\dfrac{45 - y}{y} = 10^{6{,}70-6{,}35} = 2{,}239 \Rightarrow y = \dfrac{45}{3{
 
 **② HCl:** 13,9 / 0,500 = **27,8 mL ≈ 28 mL**.
 
-**③ Partículas:** Na⁺ 45 + Cl⁻ 13,9 + HCO₃⁻ 31,1 + H₂CO₃ 13,9 = **103,9 mmol**.
+**③ Especies del vaso** (NaHCO₃ → Na⁺ + HCO₃⁻; el HCl deja su Cl⁻): Na⁺ 45 + Cl⁻ 13,9 + HCO₃⁻ 31,1 + H₂CO₃ 13,9 = **103,9 mmol**.
 
 **④ Volumen final** (para que sean 0,342 M)
 
@@ -323,7 +335,7 @@ $$V = \dfrac{103{,}9\ \text{mmol}}{0{,}342\ \text{M}} = 304\ \text{mL} \qquad \t
 RESULTADO: **28 mL de HCl 0,500 M y ≈ 180 mL de agua**
 
 **Lo que tienes que llevarte:**
-- **Isoosmótico = misma concentración de partículas.** Divide los mmol de partículas entre esa concentración y tienes el volumen.
+- **Isoosmótico = misma concentración total de especies disueltas.** Suma los mmol de todas las especies, divide entre esa concentración y tienes el volumen.
 - **Diluir no cambia el pH de un tampón.**
 
 ##### P10-28 · Segundo parcial, 21 de diciembre de 2023 (ej. 4) · Ácido cítrico + NaOH hasta pH 5,00, y su Π
@@ -408,7 +420,7 @@ $$\dfrac{42 - y}{30 + y} = 10^{-0{,}21} = 0{,}617 \Rightarrow 42 - y = 18{,}5 + 
 
 **③ HCl:** 14,5 / 6 = **2,4 mL**.
 
-**④ Π:** Na⁺ = 30 + 2·42 = 114 mmol; Cl⁻ 14,5; fosfatos 30 + 42 = 72 → 200,5 mmol / 402,4 mL = 0,498 M (R = 0,08206 atm·L/(mol·K), la constante de los gases):
+**④ Π** (NaH₂PO₄ → Na⁺ + H₂PO₄⁻, Na₂HPO₄ → 2 Na⁺ + HPO₄²⁻, y el Cl⁻ del HCl): Na⁺ = 30 + 2·42 = 114 mmol; Cl⁻ 14,5; fosfatos 30 + 42 = 72 → 200,5 mmol / 402,4 mL = 0,498 M (R = 0,08206 atm·L/(mol·K), la constante de los gases):
 
 $$\Pi = 0{,}498\cdot0{,}08206\cdot298{,}15 = 12{,}2\ \text{atm}$$
 
@@ -516,7 +528,7 @@ RESULTADO: **a) pH = 2,03 (prof. 2,02) · b) 33,9 mL de NaOH 1,50 M (el profesor
 
 - **«1,00 mL de HCl 2,0 M a 250,0 mL de TRIS 0,100 M»**: 2,0 mmol de H₃O⁺ y 25,0 mmol de TRIS.
 - **«TRIS… pKb = 8,06»**: ⚠️ aquí dan pKb = 8,06 (en otros exámenes, 5,94 o 5,91). Uso el del enunciado: pKa = 5,94.
-- **«qué dilución… misma presión osmótica que NaCl 0,1 %»**: 1 g/L / 58,442 = 0,01711 M → 0,0342 M de partículas.
+- **«qué dilución… misma presión osmótica que NaCl 0,1 %»**: NaCl → Na⁺ + Cl⁻: 1 g/L / 58,442 = 0,01711 M de cada ion → c_total = 0,0342 M.
 - **«qué pH tendría»**: diluir no cambia el pH de un tampón.
 
 **Datos:** 25,0 mmol TRIS · 2,0 mmol HCl · 251 mL · pKa 5,94 · 0,0342 M. **Me piden:** veces que hay que diluir y pH.
@@ -524,11 +536,11 @@ RESULTADO: **a) pH = 2,03 (prof. 2,02) · b) 33,9 mL de NaOH 1,50 M (el profesor
 **¿Qué pasa? Momento a momento:**
 - **Momento 1:** TRIS solo.
 - **Momento 2:** 2,0 mmol de HCl → 2,0 de TRISH⁺; quedan 23,0 de TRIS.
-- **Momento 3:** tampón en 251 mL, demasiado concentrado en partículas: hay que diluir.
+- **Momento 3:** tampón en 251 mL, con demasiadas especies disueltas por litro: hay que diluir.
 
 **Reacción** TRIS + H₃O⁺ → TRISH⁺ + H₂O
 
-**Lo que vamos a hacer:** Tabla (①). pH (②). Partículas (③). Comparo con la del NaCl (④).
+**Lo que vamos a hacer:** Tabla (①). pH (②). Suma de especies (③). Comparo con la del NaCl (④).
 
 [[PLAN
 25,0 TRIS + 2,0 HCl --[① tabla]--> 23,0 · 2,0 · Cl⁻ 2,0 --[② H-H]--> !pH 7,00
@@ -541,7 +553,7 @@ RESULTADO: **a) pH = 2,03 (prof. 2,02) · b) 33,9 mL de NaOH 1,50 M (el profesor
 
 $$\text{pH} = 5{,}94 + \log\dfrac{23{,}0}{2{,}0} = 5{,}94 + 1{,}06 = 7{,}00$$
 
-**③ Partículas:** 27,0 mmol / 251 mL = **0,1076 M**.
+**③ Suma de especies** (TRIS 23,0 + TRISH⁺ 2,0 + Cl⁻ 2,0 = 27,0 mmol): 27,0 mmol / 251 mL = **0,1076 M**.
 
 **④ Dilución:** 0,1076 / 0,0342 = **3,14 veces**. El pH sigue en 7,00.
 
@@ -621,7 +633,7 @@ RESULTADO: **pH = 10,15 · 8,5 mL de H₂SO₄ 1,00 M**
 
 **② pH:** 10,72 + log (4/16) = 10,72 − 0,60 = **10,11**. ⚠️ (4/16 = 0,25 está dentro del 0,1-10, pero el TEA está a 0,02 M y 100·Ka es pequeño: H-H vale.)
 
-**③ Π** (36 mmol / 200 mL = 0,180 M; R = 0,08206 atm·L/(mol·K), la constante de los gases)
+**③ Π** (TEA 4 + TEAH⁺ 16 + Cl⁻ 16 = 36 mmol / 200 mL = 0,180 M; R = 0,08206 atm·L/(mol·K), la constante de los gases)
 
 $$\Pi = 0{,}180\cdot0{,}08206\cdot298{,}15 = 4{,}40\ \text{atm}$$
 

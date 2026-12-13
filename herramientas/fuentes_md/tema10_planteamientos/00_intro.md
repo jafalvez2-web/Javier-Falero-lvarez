@@ -4,7 +4,7 @@
 
 **Química General · 1.º de Bioquímica · Teoría y problemas, momento a momento**
 
-Qué iones hay en el vaso en cada momento (lo que echo → lo que reacciona → lo que queda), qué fórmula toca y por qué. La teoría de las 39 diapositivas con dibujos, las preguntas de teoría de examen con su respuesta, y los 65 problemas de examen de 2011 a 2026 clasificados en 4 tipos, cada uno con su «película», los detalles del enunciado, el plan en flechas y la resolución paso a paso
+Qué iones hay en el vaso en cada momento (lo que echo → lo que reacciona → lo que queda), qué fórmula toca y por qué. La teoría de las 39 diapositivas aprendida dentro de los problemas, cada pregunta de teoría de examen justo detrás del problema que la explica, y los 65 problemas de examen de 2011 a 2026 clasificados en 4 tipos, cada uno con su «película», los detalles del enunciado, el plan en flechas y la resolución paso a paso
 
 </div>
 
@@ -29,8 +29,14 @@ En ácido-base **todo** se entiende si te imaginas **el vaso con los iones dentr
 
 ### Cómo usar este documento
 
-1. **Primero la teoría** (apartados 1 a 7, igual que las diapositivas). Al final de cada apartado están las **preguntas de teoría de examen**. Las que más caen: **cómo funciona un tampón** y **ácidos y bases de Lewis**.
-2. **Después los problemas, por tipo.** Cada tipo empieza con **cómo reconocerlo**, **la teoría que necesitas para ese tipo** (explicada desde cero, con dibujos y ejemplos), **las herramientas de cálculo**, **la historia momento a momento** y **el plan de siempre** en flechas.
+**Aquí no hay un bloque de teoría que estudiar solo.** La teoría de las 39 diapositivas está **repartida dentro de los problemas**: la aprendes justo cuando la necesitas para resolver algo.
+
+1. **Ve tipo por tipo (A, B, C, D).** Cada tipo empieza con:
+   - **Cómo reconocerlo** en el enunciado.
+   - **La teoría que necesitas para este tipo (explicada desde cero)**: los trozos de las diapositivas que hacen falta, con dibujos y con los números de los problemas que vienen después.
+   - **Antes de los problemas**: las herramientas de cálculo.
+   - **La historia, momento a momento** y **el plan de siempre** en flechas.
+2. **Las preguntas de teoría de examen van justo detrás del problema que las explica.** Las reconoces por la franja amarilla «🎓 Pregunta de teoría de examen · sale de lo que acabas de hacer». Se contestan **con los números del problema que acabas de hacer** y con un dibujo, así no tienes que memorizarlas en frío.
 3. Cada problema lleva:
    - **Enunciado y solución del profesor** (recorte del PDF).
    - **La película**: qué iones hay en el vaso en cada momento.
@@ -42,15 +48,33 @@ En ácido-base **todo** se entiende si te imaginas **el vaso con los iones dentr
 
 ## Índice del tema y recuento
 
-| Apartado (diapositivas) | Teoría | Preguntas de teoría de examen |
+### Dónde está cada trozo de teoría
+
+| Teoría (diapositivas) | Dónde la aprendes |
+|---|---|
+| Arrhenius, Brønsted, Kw y pH (diap. 3-10) | **Tipo A**, Paso 0 (con el NH₃ y el pH de P10-5) |
+| Fuerza: fuertes y débiles, Ka, Kb, α (diap. 11-16) | **Tipo A**, Pasos 1-3 |
+| Polipróticos e hidrólisis de sales (diap. 17-20) | **Tipo A**, Pasos 4-5 |
+| Lewis (diap. 21-22) | **Tipo A**, al final («lo que cae de teoría y no sale en los problemas») |
+| Ion común, tampón, Henderson-Hasselbalch, capacidad e intervalo, tampones fisiológicos (diap. 23-30) | **Tipo B**, Paso 6 |
+| Cómo se prepara un tampón (diap. 26-27) | **Tipo C**, Paso 6 («las seis maneras») |
+| Indicadores y curvas de valoración (diap. 31-38) | **Tipo D** |
+
+### Dónde está cada pregunta de teoría de examen
+
+| Pregunta | De qué va | Va detrás de… |
 |---|---|---|
-| 1. Arrhenius (diap. 3-4) | ácido da H⁺, base da OH⁻ | — |
-| 2. Brønsted, el agua y el pH (diap. 5-10) | pares conjugados, **Kw**, **pH** | 1 ficha |
-| 3. Fuerza de ácidos y bases (diap. 11-16) | fuertes y débiles, **Ka, Kb**, la regla del **100·Ka**, α | — |
-| 4. Polipróticos e hidrólisis de sales (diap. 17-20) | Ka1 ≫ Ka2, **qué pH tiene una sal**, pKa + pKb = 14 | 2 fichas |
-| 5. Lewis (diap. 21-22) | par de electrones, **aducto** | 6 fichas |
-| 6. Disoluciones reguladoras (diap. 23-30) | ion común, **Henderson-Hasselbalch**, cómo se preparan, **capacidad e intervalo** | 14 fichas |
-| 7. Indicadores y curvas de valoración (diap. 31-38) | viraje, **los puntos de una curva** | 1 ficha |
+| T10-2.1 | pH de un ácido fuerte concentrado | **Tipo A**, Paso 1 (teoría) |
+| T10-6.12 | ¿El NaHSO₃ tiene capacidad reguladora? | **P10-5** (Tipo A) |
+| T10-4.2 | Acetato sódico + cloruro de piridinio | **P10-9** (Tipo A) |
+| T10-6.3 y 6.11 | El acetato de amonio, ¿tampón? | **P10-9** (Tipo A) |
+| T10-5.1 a 5.6 | Ácidos y bases de Lewis (seis veces) | final del **Tipo A** |
+| T10-6.8 | ¿El NaHCO₃ tiene capacidad reguladora? | **P10-10** (Tipo B) |
+| T10-6.4, 6.5, 6.7, 6.10, 6.13, 6.14 | **¿Cómo funciona un tampón?** (la que más cae) | **P10-15** (Tipo B) |
+| T10-6.9 | Intervalo y capacidad reguladora | **P10-22** (Tipo B) |
+| T10-4.1 y 6.6 | Sal de ácido fuerte y base débil; tres maneras de hacer NH₄⁺/NH₃ | **P10-42** (Tipo C) |
+| T10-6.1 y 6.2 | Ácido débil + NaOH: ¿tampón?, cómo y su intervalo | **P10-47** (Tipo C) |
+| T10-7.1 | Base débil valorada con ácido fuerte | **P10-62** (Tipo D) |
 
 | Tipo de problema | Qué piden | Problemas |
 |---|---|---|
@@ -63,7 +87,7 @@ En ácido-base **todo** se entiende si te imaginas **el vaso con los iones dentr
 
 **Avisos (van en otros temas):**
 - Los problemas que mezclan **ácido-base con solubilidad (Kps)** (hidróxidos que precipitan según el pH, sales en tampón) se resuelven en el **Tema 11**, que es el más avanzado de los dos. Al final tienes la lista.
-- Muchos problemas de este tema terminan con «calcula la presión osmótica». Esa parte es **Tema 8**: Π = c_total·R·T, **sumando todas las partículas** (también el Na⁺, el K⁺ y el Cl⁻). Aquí se resuelve entera.
+- Muchos problemas de este tema terminan con «calcula la presión osmótica». Esa parte es **Tema 8**: Π = c_total·R·T. Aquí se resuelve entera y **como pide el profesor: sin «i» y sin «contar partículas»**. Escribo las reacciones (→ las sales y los fuertes, ⇌ los débiles), saco de ellas **la concentración de cada especie** que hay en el vaso (también el Na⁺, el K⁺ y el Cl⁻) y c_total es **su suma**.
 
 <div class="newpage"></div>
 
@@ -109,7 +133,9 @@ $$\text{mmol} = M \cdot \text{mL} \qquad \text{el fuerte reacciona del todo: ant
 
 ### Presión osmótica (Tema 8)
 
-$$\Pi = c_{\text{total}}\cdot R \cdot T \qquad R = 0{,}08206\ \tfrac{\text{atm·L}}{\text{mol·K}}\ (\text{la constante de los gases}) \qquad c_{\text{total}} = \text{suma de TODAS las partículas}$$
+$$\Pi = c_{\text{total}}\cdot R \cdot T \qquad R = 0{,}08206\ \tfrac{\text{atm·L}}{\text{mol·K}}\ (\text{la constante de los gases}) \qquad c_{\text{total}} = [\text{especie 1}] + [\text{especie 2}] + \dots$$
+
+**Cómo saco c_total (sin «i»):** escribo la disociación de cada sal (NaA → Na⁺ + A⁻), el equilibrio de cada débil (HA ⇌ A⁻ + H₃O⁺) y, si hay un fuerte, la reacción con la tabla de mmol. De ahí sale la concentración de **cada** especie y las sumo.
 
 ## Cómo reconocer cada tipo de problema
 

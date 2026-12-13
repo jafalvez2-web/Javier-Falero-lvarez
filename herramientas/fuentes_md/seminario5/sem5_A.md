@@ -54,7 +54,7 @@ Se parte de una disolución de formiato de amonio 0,050 M. a) Calcula el pH y la
 - **«0,050 M»**: 0,050 mol de sal por litro. Como cada fórmula da un NH₄⁺ y un HCOO⁻, hay **0,050 M de cada ion**.
 - **«pKa(HCOOH) = 3,75»**: el fórmico es un ácido **débil**, así que su base conjugada, HCOO⁻, es una base débil que coge un poco de H⁺ del agua.
 - **«pKb(NH₃) = 4,75»**: el NH₃ es una base **débil**, así que su ácido conjugado, NH₄⁺, es un ácido débil que suelta un poco de H⁺. **Ojo: te dan el pKb del NH₃, pero el que está en el vaso es el NH₄⁺**: hay que pasar a pKa (pKa = 14 − 4,75 = 9,25).
-- **«Presión osmótica»**: es del Tema 8 (Π = i·M·R·T). Aquí **sí cambia las cuentas** que sea una sal: cada fórmula da **2 partículas**, así que **i = 2**.
+- **«Presión osmótica»**: es del Tema 8 (Π = c·R·T). Aquí **sí cambia las cuentas** que sea una sal: se disocia en dos iones. **El profesor pidió no usar la «i» ni «contar partículas»**: escribo la disociación y el equilibrio, saco la concentración de cada especie y la Π sale de **su suma**.
 - **«a 25 °C»**: T = 298,15 K para Π, y además es la temperatura a la que Kw = 10⁻¹⁴ (pKa + pKb = 14).
 - **«HCl 0,150 o NaOH 0,150 M»**: te dejan elegir. **Uno de los dos no sirve** para llegar a pH 4,0, y parte del ejercicio es saber cuál.
 - **«a 100 mL de dicha disolución»**: la cantidad de sal que hay es fija: 100 mL × 0,050 M = 5,00 mmol de cada ion.
@@ -78,13 +78,13 @@ $$\text{pH} = \dfrac{\text{p}K_a(\text{HCOOH}) + \text{p}K_a(\text{NH}_4^+)}{2}$
 
 ⚠️ Esta fórmula **no está escrita como tal en la diapositiva 20** (solo dice que «depende de Ka y Kb»). Es la misma que la del anfótero de la diapositiva 38 (pH = (pKa1 + pKa2)/2), y fíjate en algo curioso: **no depende de la concentración**. Te da el 6,5 de la solución.
 
-**Lo que vamos a hacer:** Primero paso el pKb del NH₃ al pKa del NH₄⁺, que es el ácido que tengo en el vaso (①). Con los dos pKa hago la media y tengo el pH (②). Para la presión osmótica cuento partículas: cada fórmula de sal da 2 iones, así que i = 2 (③), y aplico Π = i·M·R·T (④).
+**Lo que vamos a hacer:** Primero paso el pKb del NH₃ al pKa del NH₄⁺, que es el ácido que tengo en el vaso (①). Con los dos pKa hago la media y tengo el pH (②). Para la presión osmótica escribo la disociación de la sal y saco la concentración de cada ion (③); su suma es la concentración total, y aplico Π = c_total·R·T (④).
 
 [[PLAN
 pKb(NH₃) = 4,75 --[① 14 − pKb]--> pKa(NH₄⁺) = 9,25
 3,75 y 9,25 --[② media de los dos pKa]--> !pH
-HCOONH₄ → NH₄⁺ + HCOO⁻ --[③ cuento partículas]--> i = 2
-0,050 M --[④ Π = i · M · R · T]--> !Π
+HCOONH₄ → NH₄⁺ + HCOO⁻ --[③ cada especie]--> [NH₄⁺] = [HCOO⁻] = 0,050 M
+0,100 M --[④ Π = c_total · R · T]--> !Π
 ]]
 
 **① El pKa del NH₄⁺** (pKa + pKb = 14, T10, diap. 19)
@@ -97,17 +97,19 @@ $$\text{pH} = \dfrac{3{,}75 + 9{,}25}{2} = \dfrac{13{,}00}{2} = 6{,}50$$
 
 Sale **un poco ácido**: el NH₄⁺ (pKa 9,25 → Ka = 5,6·10⁻¹⁰) tira un poco más que el HCOO⁻ (Kb = 10⁻¹⁰·²⁵ = 5,6·10⁻¹¹). Lo que el NH₄⁺ tira hacia abajo gana a lo que el HCOO⁻ tira hacia arriba.
 
-**③ Partículas** (cada fórmula de sal da dos iones)
+**③ Cada especie** (la sal se disocia entera; luego cada ion hace su pequeño equilibrio con el agua)
 
 **Reacción** HCOONH₄ → NH₄⁺ + HCOO⁻
 
-$$i = 2 \qquad\Rightarrow\qquad \text{partículas} = 2 \cdot 0{,}050 = 0{,}100\ \text{M}$$
+**Reacción** NH₄⁺ + H₂O ⇌ NH₃ + H₃O⁺ · HCOO⁻ + H₂O ⇌ HCOOH + OH⁻
 
-(La hidrólisis del ② es tan pequeña que no cambia el número de partículas.)
+$$[\text{NH}_4^+] = [\text{HCOO}^-] = 0{,}050\ \text{M} \qquad c_{total} = 0{,}050 + 0{,}050 = 0{,}100\ \text{M}$$
+
+(Los dos equilibrios están tan poco desplazados (Ka y Kb ≈ 10⁻¹⁰) que el NH₃, el HCOOH, el H₃O⁺ y el OH⁻ que se forman son despreciables: no cambian la suma.)
 
 **④ Presión osmótica**
 
-$$\Pi = i \cdot M \cdot R \cdot T = 2 \cdot 0{,}050\ \dfrac{\text{mol}}{\text{L}} \cdot 0{,}08206\ \dfrac{\text{atm}\cdot\text{L}}{\text{mol}\cdot\text{K}} \cdot 298{,}15\ \text{K} = 2{,}45\ \text{atm}$$
+$$\Pi = c_{total} \cdot R \cdot T = 0{,}100\ \dfrac{\text{mol}}{\text{L}} \cdot 0{,}08206\ \dfrac{\text{atm}\cdot\text{L}}{\text{mol}\cdot\text{K}} \cdot 298{,}15\ \text{K} = 2{,}45\ \text{atm}$$
 
 RESULTADO: **pH = 6,50 · Π = 2,45 atm**
 
@@ -206,7 +208,7 @@ RESULTADO: **hay que añadir 12,0 mL de HCl 0,150 M** (el NaOH no sirve)
 **Lo que tienes que llevarte:**
 - **Sal de ácido débil + base débil:** los dos iones hidrolizan y se compensan. Con la misma cantidad de los dos, pH = media de los dos pKa.
 - **Te dan pKb pero en el vaso está el ácido conjugado → pKa = 14 − pKb.**
-- **Presión osmótica de una sal → i = número de iones** (aquí 2).
+- **Presión osmótica de una sal → sin «i»:** escribe la disociación, saca la concentración de cada ion y súmalas (aquí 0,050 + 0,050 = 0,100 M).
 - **Preparar un tampón añadiendo ácido o base fuerte:** elige el par con el pKa cerca del pH que quieres; el reactivo fuerte **fabrica** la parte que te falta con una reacción completa. Tabla «antes/reacciona/queda» + Henderson con **moles** (el volumen se va).
 
 <div class="newpage"></div>

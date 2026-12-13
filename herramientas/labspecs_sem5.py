@@ -40,7 +40,7 @@ def a1():
     o = []
     o.append(numero(16, 24, 1, 'La sal en agua: dos iones débiles'))
     o.append(vaso(110, 240, 140, 130, '#eef3fb', .7, [('NH₄⁺', 'r'), ('HCOO⁻', 'r'), ('NH₄⁺', 'r'), ('HCOO⁻', 'r')]))
-    o.append(nota(40, 268, ['HCOONH₄ 0,050 M', '→ NH₄⁺ + HCOO⁻', '(2 partículas por fórmula)']))
+    o.append(nota(40, 268, ['HCOONH₄ 0,050 M', '→ NH₄⁺ + HCOO⁻', '0,050 M de cada ion']))
     # zoom
     o.append(f"<rect x='240' y='50' width='465' height='205' rx='14' fill='#fbfdff' stroke='#9aa3ab' stroke-width='2' stroke-dasharray='7 4'/>")
     o.append(texto(258, 72, 'ZOOM · cada ion hace su pequeña reacción con el agua', 12, 'bold', '#7d868e', 'start'))

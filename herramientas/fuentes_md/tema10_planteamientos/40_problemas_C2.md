@@ -195,6 +195,31 @@ RESULTADO: **a) pH 4,78 · b) 13,7 mL de NH₃ 10,0 M · c) 8,9 mL de NaOH 10,0 
 - **Añadir la otra forma del par** (NH₃): el denominador no cambia.
 - **Añadir un fuerte** (NaOH): lo que gana uno lo pierde el otro: y y n − y. Por eso hace falta **menos** NaOH que NH₃.
 
+<div class="preg-aviso">🎓 <b>Pregunta de teoría de examen</b> · sale de lo que acabas de hacer</div>
+
+##### T10-4.1 · Convocatoria de febrero, 3 de febrero de 2011 (ej. 1c, test) · La sal de un ácido fuerte y una base débil
+
+[[SOL|Pregunta del examen y respuesta marcada| 9:368-437]]
+
+**Lo acabas de calcular en el P10-42 a):** el NH₄Cl 0,500 M tiene **pH 4,78**. El Cl⁻ (del ácido fuerte) no hace nada; el NH₄⁺ (de la base débil) da un H⁺ al agua: NH₄⁺ + H₂O ⇌ NH₃ + H₃O⁺. Sale H₃O⁺, pero **poco** (Ka = 5,6·10⁻¹⁰).
+
+**Respuesta: débilmente ácido.** (Ni neutro, ni básico, ni «fuertemente» ácido.)
+
+##### T10-6.6 · Primera convocatoria, 1 de febrero de 2017 (ej. 1e) · Tres maneras de preparar un tampón NH₄⁺/NH₃
+
+[[SOL|Pregunta del examen| 80:317-361]]
+
+[[IMG img/t10_Q_nh3.svg 100%]]
+
+**Ya las has hecho las tres** (diap. 27):
+1. **Mezclar NH₃ y NH₄Cl** en la proporción adecuada (P10-43: 125 mmol de NH₃ + 225 de NH₄Cl).
+2. **NH₄Cl + un poco de NaOH** (menos moles que de NH₄⁺): NH₄⁺ + OH⁻ → NH₃ + H₂O (P10-42 c: 250 + 88,7 mmol).
+3. **NH₃ + un poco de HCl** (menos moles que de NH₃): NH₃ + H₃O⁺ → NH₄⁺ + H₂O (P10-36).
+
+**Intervalo:** pKa(NH₄⁺) = 14 − 4,74 = **9,26** → regula de **8,26 a 10,26**.
+
+**La trampa:** te dan el **pKb** y el intervalo va con el **pKa** del ácido conjugado. Si pones 4,74 ± 1, está mal.
+
 ##### P10-43 · Tercera convocatoria, 4 de diciembre de 2017 (ej. 5) · NH₃ + NH₄Cl hasta pH 9,00, y capacidad frente al HCl
 
 [[SOL 84:570-666]]
@@ -402,6 +427,24 @@ RESULTADO: **a) 35,5 mL de AcOH + 64,5 mL de AcONa · b) 0,387 g de NaOH · c) 6
 **Lo que tienes que llevarte:**
 - **Dos métodos, el mismo vaso final** (diap. 27): por eso la Π es igual.
 
+<div class="preg-aviso">🎓 <b>Pregunta de teoría de examen</b> · sale de lo que acabas de hacer</div>
+
+##### T10-6.1 · Convocatoria de febrero, 3 de febrero de 2011 (ej. 2c, V/F) · Acético + hidróxido sódico
+
+[[SOL|Pregunta del examen| 9:680-701]]
+
+##### T10-6.2 · Segundo parcial, 16 de enero de 2012 (ej. 1a) · Ácido de pKa 5 + base fuerte: cómo, y su intervalo
+
+[[SOL|Pregunta del examen| 20:127-199]]
+
+[[IMG img/t10_Q_acnaoh.svg 100%]]
+
+**Es el método b) del P10-47 que acabas de hacer:** 15 mmol de AcOH + 9,68 mmol de NaOH → quedan 5,32 de AcOH y se forman 9,68 de AcO⁻ → tampón de pH 5,00. Si hubiera echado 15 mmol o más de NaOH, se habría gastado todo el acético: solo acetato (o acetato + NaOH sobrante) → **no** hay tampón.
+
+**Respuestas:**
+- **T10-6.1 (V/F):** **verdadero**, siempre que el NaOH esté **en menos cantidad** que el acético.
+- **T10-6.2:** se añade al ácido débil **menos moles de base fuerte que de ácido** (lo ideal, **la mitad**): HA + OH⁻ → A⁻ + H₂O, y quedan HA y A⁻ a la vez. Con la mitad: mitad y mitad → pH = pKa = 5 y **máxima capacidad**. **Intervalo: pH 4 a 6** (pKa ± 1, diap. 29).
+
 ##### P10-48 · Segunda convocatoria, 16 de junio de 2014 (ej. 3) · Tris + HCl concentrado (37 %) hasta pH 6,3
 
 [[SOL 49:200-325]]
@@ -454,22 +497,22 @@ RESULTADO: **a) pH 9,84 · b) 14,2 mL de HCl concentrado**
 ### Los detalles del enunciado
 
 - **«100 mL… pH 9,00»**: NH₃/NH₄⁺ = 10^(9,00 − 9,26) = **0,550**.
-- **«presión osmótica equivalente a… NaCl 0,86 %… densidad 1,005 g/mL»**: aquí el % es en **masa**: 1 L pesa 1005 g → 8,64 g de NaCl → 0,148 M → **0,296 M de partículas**. En 100 mL: **29,6 mmol de partículas**.
-- **Partículas del tampón:** NH₃ (a) + NH₄⁺ (b) + Cl⁻ (b) = a + 2b.
+- **«presión osmótica equivalente a… NaCl 0,86 %… densidad 1,005 g/mL»**: aquí el % es en **masa**: 1 L pesa 1005 g → 8,64 g de NaCl → 0,148 M; NaCl → Na⁺ + Cl⁻ → **c_total = 0,296 M**. En 100 mL: **29,6 mmol de especies**.
+- **Especies del tampón:** NH₄Cl → NH₄⁺ + Cl⁻, así que hay NH₃ (a) + NH₄⁺ (b) + Cl⁻ (b) = a + 2b.
 - **«NH₃ comercial (30 %, 0,92 g/mL)»**: 1000·0,92·0,30/17,03 = **16,2 M**.
 
 **Datos:** a/b = 0,550 · a + 2b = 29,6 mmol · NH₃ 16,2 M · M(NH₄Cl) 53,49. **Me piden:** mL de NH₃ y g de NH₄Cl.
 
 **¿Qué pasa? Momento a momento:** mezclo a mmol de NH₃ y b de NH₄Cl (sin reacción) y enraso a 100 mL. Dos condiciones: el pH y la Π.
 
-**Lo que vamos a hacer:** Partículas (①). Sistema (②). Pasar a mL y g (③).
+**Lo que vamos a hacer:** Concentración total de especies del NaCl (①). Sistema (②). Pasar a mL y g (③).
 
 [[PLAN
-NaCl 0,86 % --[① × d ÷ M × 2]--> 29,6 mmol de partículas en 100 mL
+NaCl 0,86 % --[① Na⁺ + Cl⁻]--> 29,6 mmol de especies en 100 mL
 a = 0,550 b · a + 2b = 29,6 --[②]--> b = 11,6 · a = 6,38 mmol --[③ ÷ 16,2 M · × 53,49]--> !0,39 mL NH₃ · 0,62 g NH₄Cl
 ]]
 
-**① Partículas:** 1005·0,0086/58,44 = 0,148 M × 2 = 0,296 M → 29,6 mmol en 100 mL.
+**① Especies del NaCl:** 1005·0,0086/58,44 = 0,148 M → [Na⁺] + [Cl⁻] = 0,148 + 0,148 = 0,296 M → 29,6 mmol en 100 mL.
 
 **② Sistema:** 0,550 b + 2b = 29,6 → **b = 11,6 mmol** de NH₄Cl y **a = 6,38 mmol** de NH₃.
 
@@ -478,7 +521,7 @@ a = 0,550 b · a + 2b = 29,6 --[②]--> b = 11,6 · a = 6,38 mmol --[③ ÷ 16,2
 RESULTADO: **0,39 mL de NH₃ comercial y 0,62 g de NH₄Cl**
 
 **Lo que tienes que llevarte:**
-- **El NH₄Cl aporta dos partículas** (NH₄⁺ y Cl⁻); el NH₃, una.
+- **El NH₄Cl se disocia en dos especies** (NH₄⁺ y Cl⁻); el NH₃ queda como molécula.
 - ⚠️ La temperatura (37 °C) no hace falta: las dos Π se comparan a la misma T.
 
 ##### P10-50 · Segundo parcial, 19 de enero de 2012 (ej. 3) · NH₃/NH₄Cl 0,250 M ajustado a pH 9,0: volumen, concentraciones y Π

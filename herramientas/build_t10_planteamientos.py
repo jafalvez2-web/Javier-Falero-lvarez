@@ -1,7 +1,8 @@
 """Tema 10 · Equilibrio ácido-base, con planteamientos en flechas (como Tema9_Planteamientos.pdf).
 
 Fuentes: herramientas/fuentes_md/tema10_planteamientos/*.md (en orden alfabético):
-  00_intro.md, 10_teoria.md (teoría + preguntas de teoría de examen), 20…50_problemas_*.md
+  00_intro.md, 20…50_problemas_*.md (la teoría de las diapositivas va DENTRO de cada tipo y cada
+  pregunta de teoría de examen va justo detrás del problema que la ilustra)
   (P10-1…P10-65 en 4 tipos A–D, cada tipo con su teoría desde cero, herramientas e historia
   momento a momento) y 60_avisos.md (problemas que van al Tema 11).
 Dibujos: labspecs_t10.py -> img/t10_*.svg (las curvas de valoración se calculan de verdad)

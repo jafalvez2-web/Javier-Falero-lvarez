@@ -10,10 +10,51 @@ Todo el tipo A se resuelve con **una pregunta**: **¿qué hay en el vaso?** Seg�
 
 [[IMG img/t10_TA_receta.svg 100%]]
 
+#### Paso 0 · ¿Qué es un ácido y qué es una base? (diap. 3-10), con el NH₃ de los problemas
+
+[[IMG img/t10_T_bronsted.svg 100%]]
+
+**La primera idea (Arrhenius, diap. 3-4):** ácido = suelta **H⁺** en agua (HCl → H⁺ + Cl⁻); base = suelta **OH⁻** (NaOH → Na⁺ + OH⁻). Pero eso **no explica** por qué el NH₃ de los P10-42 o P10-62, o la trietilamina del P10-12 (pH 12,06), son básicos: **no tienen ningún OH⁻ que soltar**.
+
+**La idea buena (Brønsted, diap. 5-7):** ácido = el que **da** un H⁺; base = la que lo **coge**. El NH₃ **coge un H⁺ del agua** y deja un OH⁻ suelto:
+
+**Reacción** NH₃ + H₂O ⇌ NH₄⁺ + OH⁻
+
+- Al darlo, el ácido se convierte en su **base conjugada** (CH₃COOH → CH₃COO⁻); al cogerlo, la base se convierte en su **ácido conjugado** (NH₃ → NH₄⁺). Los dos de cada pareja son un **par conjugado**: solo se diferencian en un H⁺.
+- El **agua** puede hacer las dos cosas (le da el H⁺ al NH₃, se lo coge al HCl): es **anfótera**. Igual que el HCO₃⁻ o el HSO₃⁻ de los P10-5 y P10-10.
+- **El H⁺ va del ácido más fuerte a la base más fuerte** (diap. 7). Por eso un ácido **fuerte** tiene una base conjugada que no hace nada (el Cl⁻ no coge H⁺ de nadie).
+
+[[IMG img/t10_T_escala.svg 100%]]
+
+**El agua y el pH (diap. 9-10).** Hasta el agua pura tiene un poquito de iones: H₂O + H₂O ⇌ H₃O⁺ + OH⁻, con **Kw = [H₃O⁺][OH⁻] = 10⁻¹⁴** a 25 °C (depende de la T, como toda K). Se cumple **siempre**: si sé uno, sé el otro. Y como esas concentraciones son números feos, se usa **pH = −log[H₃O⁺]** (pH + pOH = 14). Cada unidad de pH es 10 veces más (o menos) H₃O⁺.
+
+**Ejemplo con un problema:** en el P10-5 sale pH 4,54 → [H₃O⁺] = 10⁻⁴·⁵⁴ = 2,9·10⁻⁵ M → [OH⁻] = 10⁻¹⁴/2,9·10⁻⁵ = 3,5·10⁻¹⁰ M.
+
 #### Paso 1 · Fuerte o débil: ¿se rompe todo o un poco?
 
 - **Fuerte** (HCl, HNO₃, NaOH, KOH): se rompe **todo**. No hay equilibrio que resolver: **[H₃O⁺] = c** (o [OH⁻] = c). HCl 0,010 M → pH 2.
 - **Débil** (acético, fórmico, NH₃, aminas): se rompe **un poco**, lo que diga su Ka (o Kb). Hay que hacer **la tabla del Tema 9**.
+
+[[IMG img/t10_T_fuerza.svg 100%]]
+
+**Cuánto se rompe: el grado de disociación α (diap. 16).** α = [H₃O⁺]/c (en %, × 100). **Cuanto más diluido, más se rompe.** En el P10-1 (bromoacético 0,0500 M) se rompe el **14,6 %**; en el P10-3, el **32 %**; el acético 0,10 M, solo el 1,3 %.
+
+<div class="preg-aviso">🎓 <b>Pregunta de teoría de examen</b> · sale de lo que acabas de hacer</div>
+
+##### T10-2.1 · Segundo parcial, 19 de diciembre de 2024 (ej. 1b) · El pH de un ácido fuerte concentrado
+
+[[SOL|Pregunta del examen| 177:255-310]]
+
+[[IMG img/t10_Q_fuerte.svg 100%]]
+
+**Lo que te preguntan:** en el Paso 1 acabas de ver que con un ácido fuerte **[H₃O⁺] = c**. Pero si lo mides con el pH-metro en una disolución **concentrada**, no sale −log c. ¿Por qué? ¿Sale mayor o menor?
+
+**Respuesta:** porque el pH-metro mide la **actividad** de los H₃O⁺, no su concentración (Tema 8). En una disolución concentrada la actividad es **menor** que la concentración, así que el **pH medido sale mayor** que el calculado.
+
+**Míralo en el dibujo:**
+1. **En el papel** (fotograma 1): HCl 1,0 M → se rompe todo → [H₃O⁺] = 1,0 M → pH = 0.
+2. **En el vaso de verdad** (fotograma 2): hay tantos iones que cada H₃O⁺ va rodeado de Cl⁻ que lo frenan (atmósfera iónica). «Actúa» como si hubiera menos: a = γ·c, con γ < 1.
+3. **Con el logaritmo:** −log 0,8 = 0,10 > 0. El pH sale **más grande**: se comporta como algo **menos ácido** de lo que dice el papel. (También está en el Tema 8, ficha T8-7.7.)
 
 #### Paso 2 · Un ácido débil: la película
 
@@ -48,6 +89,19 @@ Separo la sal en sus iones y pregunto a cada uno **de dónde viene** (diap. 19-2
 
 **Ejemplo:** formiato potásico 0,250 M (pKa del fórmico = 3,74). El K⁺ no hace nada; el HCOO⁻ es una base con pKb = 14 − 3,74 = 10,26 → x = √(10⁻¹⁰·²⁶ · 0,250) = 3,7·10⁻⁶ M de OH⁻ → **pH 8,57** (P10-9).
 
+[[IMG img/t10_T_hidrolisis.svg 100%]]
+
+**La regla de las sales (diap. 19-20)**, mirando de qué ácido y de qué base viene cada ion:
+
+| La sal viene de… | Ejemplo | ¿Quién hidroliza? | pH | Problema donde sale |
+|---|---|---|---|---|
+| ácido fuerte + base fuerte | NaCl, KNO₃ | nadie | 7 | (el NaCl del P10-11) |
+| ácido débil + base fuerte | HCOOK, AcONa | el anión coge H⁺ | > 7 | P10-9: 8,57 |
+| ácido fuerte + base débil | NH₄Cl | el catión da H⁺ | < 7 | P10-42: 4,78 |
+| ácido débil + base débil | acetato de amonio | los dos | depende de Ka y Kb | pregunta al final del tipo A |
+
+**La K del ion** se saca de su pareja: **pKa + pKb = 14** (diap. 19).
+
 #### Paso 5 · Varios H: polipróticos y anfóteros
 
 - **H₂A, H₃PO₄** (polipróticos): **solo la 1.ª Ka da el pH** (diap. 18). Y la última especie sale igual a la Ka siguiente: en un H₂A, **[A²⁻] = Ka2**.
@@ -74,8 +128,10 @@ $$x = \dfrac{-K + \sqrt{K^2 + 4\,K\,c}}{2}$$
 
 **4. De gramos a molaridad:** c = (g / M) / V(L). Ejemplo: 1,00 g de Na₂CO₃ (M = 105,99) en 0,100 L → 0,00943 mol / 0,100 L = 0,0943 M.
 
-**5. Presión osmótica y crioscopia (Tema 8)** — muchos problemas de este tipo la piden:
-- Cuento **todas** las partículas disueltas: las moléculas sin romper **y** los iones. Un ácido débil da **c + x** partículas (c − x de HA, x de A⁻ y x de H₃O⁺). Una sal NaA da Na⁺ + A⁻.
+**5. Presión osmótica y crioscopia (Tema 8)** — muchos problemas de este tipo la piden. El profesor quiere que **no uses la «i»**: escribe los equilibrios y suma las especies.
+- **Escribo las reacciones:** la sal se disocia entera (NaA → Na⁺ + A⁻); el débil, en parte (HA ⇌ A⁻ + H₃O⁺, con su tabla).
+- **Saco la concentración de cada especie** en el equilibrio: [HA] = c − x, [A⁻] = x, [H₃O⁺] = x, [Na⁺] = c…
+- **c_total = la suma** de todas (las moléculas sin romper **y** los iones). En un ácido débil: (c − x) + x + x = **c + x**.
 - Π = c_total · R · T, con R = 0,08206 atm·L/(mol·K), la constante de los gases, y T en kelvin.
 - ΔTf = Kf · m_total. Si la disolución es diluida y su densidad es la del agua, **m ≈ M**.
 
@@ -93,7 +149,7 @@ $$x = \dfrac{-K + \sqrt{K^2 + 4\,K\,c}}{2}$$
 [[PLAN
 lo que echo --[① ¿fuerte, débil, sal, anfótero?]--> qué especie hace algo --[② tabla con Ka ó Kb (atajo si c > 100·K)]--> x --[③ −log]--> !pH
 x --[④ en las otras K]--> !las demás especies
-partículas c + x + iones --[⑤ × R·T  ó  × Kf]--> !Π ó Tf
+[cada especie] --[⑤ suma × R·T  ó  × Kf]--> !Π ó Tf
 ]]
 
 ##### P10-1 · 2ª convocatoria, 11 de septiembre de 2020 (ej. 6) y 3ª convocatoria, 1 de diciembre de 2020 (ej. 6) · Ácido bromoacético: punto de congelación y Π
@@ -112,28 +168,28 @@ partículas c + x + iones --[⑤ × R·T  ó  × Kf]--> !Π ó Tf
 - **«valor esperado del punto de congelación»**: Tf = 0 °C − ΔTf, con ΔTf = Kf·m (Tema 8).
 - **«Considera que la densidad de la disolución es la del agua pura»**: 1 L de disolución ≈ 1 kg de agua → **m ≈ M**.
 - **«y de su presión osmótica a 25 °C»**: Π = c_total·R·T con T = 298,15 K.
-- **La clave de coligativas:** el hielo y la membrana **cuentan partículas**. El ácido sin romper cuenta 1; cada uno que se rompe cuenta 2 (A⁻ + H₃O⁺). Total: **c + x**.
+- **La clave de coligativas:** el hielo y la membrana «notan» **todo lo que hay disuelto**: el HA sin romper, el A⁻ y el H₃O⁺. Por eso no uso «i»: escribo el equilibrio, saco las tres concentraciones y las **sumo**: (c − x) + x + x = **c + x**.
 
 **Datos:** c = 0,0500 M · pKa = 2,902 · Kf = 1,86 °C·kg/mol · T = 298,15 K. **Me piden:** Tf y Π.
 
 **¿Qué pasa? Momento a momento** (mira la película):
-- **Momento 1:** echo el ácido, 0,0500 M. Si no se rompiera nada, habría 0,0500 M de partículas.
-- **Momento 2:** se rompe una parte x. Cada uno que se rompe se convierte en **dos** partículas.
-- **Momento 3:** en el equilibrio hay 0,0500 − x de HA, x de A⁻ y x de H₃O⁺: **0,0500 + x** partículas. Eso es lo que «ve» el hielo y lo que «ve» la membrana.
+- **Momento 1:** echo el ácido, 0,0500 M. Si no se rompiera nada, habría solo 0,0500 M de HA disuelto.
+- **Momento 2:** se rompe una parte x: por cada HA que se rompe aparecen un A⁻ y un H₃O⁺.
+- **Momento 3:** en el equilibrio hay 0,0500 − x de HA, x de A⁻ y x de H₃O⁺. Sumadas: **0,0500 + x**. Eso es lo que «ve» el hielo y lo que «ve» la membrana.
 
 **Reacción** BrCH₂COOH + H₂O ⇌ BrCH₂COO⁻ + H₃O⁺
 
-| | HA | A⁻ | H₃O⁺ | Partículas |
+| | HA | A⁻ | H₃O⁺ | Suma de las tres |
 |---|---|---|---|---|
 | Inicio (M) | 0,0500 | 0 | 0 | 0,0500 |
 | Cambio | −x | +x | +x | |
 | **Equilibrio** | **0,0500 − x** | **x** | **x** | **0,0500 + x** |
 
-**Lo que vamos a hacer:** Paso pKa a Ka (①) y compruebo si vale el atajo (②). Resuelvo la ecuación de segundo grado (③). Sumo las partículas (④). Con m ≈ M, el ΔTf y la Tf (⑤). Y la Π (⑥).
+**Lo que vamos a hacer:** Paso pKa a Ka (①) y compruebo si vale el atajo (②). Resuelvo la ecuación de segundo grado (③). Sumo las concentraciones de las tres especies del equilibrio (④). Con m ≈ M, el ΔTf y la Tf (⑤). Y la Π (⑥).
 
 [[PLAN
 pKa = 2,902 --[① 10^−pKa]--> Ka = 1,253·10⁻³ --[② ¿c > 100·Ka? NO]--> segundo grado --[③ x²/(0,0500 − x) = Ka]--> x = 7,31·10⁻³ M
-0,0500 + x --[④ partículas]--> 0,0573 M --[⑤ ΔTf = Kf·m]--> !Tf
+HA + A⁻ + H₃O⁺ --[④ suma]--> 0,0573 M --[⑤ ΔTf = Kf·m]--> !Tf
 0,0573 M --[⑥ × R·T]--> !Π
 ]]
 
@@ -151,11 +207,11 @@ $$x = \dfrac{-1{,}253\cdot 10^{-3} + \sqrt{(1{,}253\cdot 10^{-3})^2 + 4\cdot 6{,
 
 **Comprobación:** α = 7,31·10⁻³/0,0500 = **14,6 %** (más del 5 %: hacía falta el segundo grado). Y de paso, pH = −log(7,31·10⁻³) = 2,14.
 
-**④ Partículas totales** (lo que cuenta el Tema 8)
+**④ Concentración total** (la fila del equilibrio, sumada)
 
-$$c_{total} = (0{,}0500 - x) + x + x = 0{,}0500 + x = 0{,}0573\ \text{M} \approx 0{,}0573\ \text{m}$$
+$$c_{total} = [\text{HA}] + [\text{A}^-] + [\text{H}_3\text{O}^+] = (0{,}0500 - x) + x + x = 0{,}0500 + x = 0{,}0573\ \text{M} \approx 0{,}0573\ \text{m}$$
 
-(El «i» efectivo es 0,0573/0,0500 = **1,15**: ni 1 (no se rompe nada) ni 2 (se rompe todo).)
+(Hay más que los 0,0500 que eché porque una parte del ácido se ha roto en dos iones; pero mucho menos que el doble, porque solo se rompe el 14,6 %.)
 
 **⑤ Punto de congelación** (Tema 8: ΔTf = Kf·m)
 
@@ -168,9 +224,9 @@ $$\Pi = 0{,}0573 \cdot 0{,}08206 \cdot 298{,}15 = 1{,}40\ \text{atm}$$
 RESULTADO: **Tf = −0,107 °C · Π = 1,40 atm** (α = 14,6 %)
 
 **Lo que tienes que llevarte:**
-- **Ka → x (tabla) → partículas c + x → coligativa.** Es el camino de ida; el P10-3 es el de vuelta.
+- **Ka → x (tabla) → suma de la fila del equilibrio (c + x) → coligativa.** Es el camino de ida; el P10-3 es el de vuelta.
 - **Comprueba el atajo** (c > 100·Ka). Con pKa < 3 casi nunca vale.
-- **Repaso del Tema 8:** las coligativas cuentan **partículas**, rotas o sin romper.
+- **Repaso del Tema 8:** las coligativas dependen de **todo lo disuelto**, roto o sin romper. Sin «i»: equilibrio → cada especie → suma.
 
 ##### P10-2 · Segundo parcial, 15 de enero de 2020 (ej. 2) · Oxálico + NaOH en la misma cantidad: pH y Π
 
@@ -201,11 +257,11 @@ RESULTADO: **Tf = −0,107 °C · Π = 1,40 atm** (α = 14,6 %)
 | Reacciona | −50,0 | −50,0 | +50,0 | |
 | **Después** | **0** | **0** | **50,0** | **50,0** |
 
-**Lo que vamos a hacer:** Cuento mmol (①) y hago reaccionar la base fuerte (②). Veo que queda el anfótero HOx⁻ y uso la media de los pKa (③). Para Π, cuento las partículas en 200 mL (④) y multiplico por R·T (⑤).
+**Lo que vamos a hacer:** Cuento mmol (①) y hago reaccionar la base fuerte (②). Veo que queda el anfótero HOx⁻ y uso la media de los pKa (③). Para Π, escribo la disociación del NaHOx y sumo las concentraciones de lo que queda en 200 mL (④), y multiplico por R·T (⑤).
 
 [[PLAN
 50 mmol H₂Ox + 50 mmol OH⁻ --[① ② reacciona todo]--> 50 mmol HOx⁻ + 50 mmol Na⁺ --[③ anfótero]--> !pH = (pKa1 + pKa2)/2
-(50 + 50) mmol / 200 mL --[④ partículas]--> 0,500 M --[⑤ × R·T]--> !Π
+[Na⁺] + [HOx⁻] --[④ suma en 200 mL]--> 0,500 M --[⑤ × R·T]--> !Π
 ]]
 
 **① Los mmol**
@@ -218,9 +274,13 @@ $$n(\text{H}_2\text{Ox}) = 100{,}0 \cdot 0{,}500 = 50{,}0\ \text{mmol} \qquad n(
 
 $$\text{pH} = \dfrac{pK_{a1} + pK_{a2}}{2} = \dfrac{1{,}25 + 4{,}27}{2} = 2{,}76$$
 
-**④ Partículas** (Tema 8): en 200,0 mL hay Na⁺ y HOx⁻ (los H₃O⁺ son muy pocos, 10⁻²·⁷⁶ = 0,0017 M)
+**④ Concentración de cada especie** (Tema 8, sin «i»). Lo que queda en el vaso es la sal NaHOx, que se disocia entera:
 
-$$c_{total} = \dfrac{50{,}0 + 50{,}0\ \text{mmol}}{200{,}0\ \text{mL}} = 0{,}500\ \text{M} \quad (+\,0{,}0017\ \text{de H}_3\text{O}^+)$$
+**Reacción** NaHOx → Na⁺ + HOx⁻
+
+$$[\text{Na}^+] = [\text{HOx}^-] = \dfrac{50{,}0\ \text{mmol}}{200{,}0\ \text{mL}} = 0{,}250\ \text{M} \qquad [\text{H}_3\text{O}^+] = 10^{-2{,}76} = 0{,}0017\ \text{M}$$
+
+$$c_{total} = 0{,}250 + 0{,}250 + 0{,}0017 = 0{,}502\ \text{M}$$
 
 **⑤ Presión osmótica** (R = 0,08206 atm·L/(mol·K), la constante de los gases)
 
@@ -247,39 +307,39 @@ RESULTADO: **pH = 2,76 · Π ≈ 12,3 atm**
 
 - **«ácido monoprótico HA»**: suelta **un** H⁺: HA + H₂O ⇌ A⁻ + H₃O⁺.
 - **«0,100 M»**: lo que **echo** (concentración inicial).
-- **«presión osmótica de 3,22 atm a 25 °C»**: la Π **mide las partículas de verdad** (HA sin romper + A⁻ + H₃O⁺). Es el dato que me dice **cuánto se ha roto**.
+- **«presión osmótica de 3,22 atm a 25 °C»**: la Π depende de **todo lo que hay disuelto de verdad**: [HA] sin romper + [A⁻] + [H₃O⁺]. Es el dato que me dice **cuánto se ha roto**.
 - **«porcentaje de ionización»**: α = lo roto / lo inicial · 100.
 - **«y su Ka»**: la K del equilibrio, con las concentraciones del equilibrio.
 
 **Datos:** c = 0,100 M · Π = 3,22 atm · T = 298,15 K. **Me piden:** α (%) y Ka.
 
 **¿Qué pasa? Momento a momento:**
-- **Momento 1:** echo 0,100 M de HA. Si no se rompiera nada, la Π contaría 0,100 M.
-- **Momento 2:** se rompe x. Cada uno que se rompe pasa de 1 partícula a 2.
-- **Momento 3:** la Π «ve» **0,100 + x**. Si se rompiera todo vería 0,200. Como sale algo en medio, el exceso sobre 0,100 es justo **lo roto**.
+- **Momento 1:** echo 0,100 M de HA. Si no se rompiera nada, la Π correspondería a 0,100 M.
+- **Momento 2:** se rompe x: desaparecen x de HA y aparecen x de A⁻ y x de H₃O⁺.
+- **Momento 3:** sumando la fila del equilibrio: (0,100 − x) + x + x = **0,100 + x**. Si se rompiera todo serían 0,200. Como sale algo en medio, lo que pasa de 0,100 es justo **lo roto**.
 
 **Reacción** HA + H₂O ⇌ A⁻ + H₃O⁺
 
-| | HA | A⁻ | H₃O⁺ | Partículas |
+| | HA | A⁻ | H₃O⁺ | Suma de las tres |
 |---|---|---|---|---|
 | Inicio (M) | 0,100 | 0 | 0 | 0,100 |
 | **Equilibrio** | **0,100 − x** | **x** | **x** | **0,100 + x** |
 
-**Lo que vamos a hacer:** Con la Π saco las partículas totales (①). Las igualo a 0,100 + x y saco x (②). Con x, el porcentaje (③) y la Ka (④).
+**Lo que vamos a hacer:** Con la Π saco la concentración total de lo disuelto (①). La igualo a la suma de la fila del equilibrio, 0,100 + x, y saco x (②). Con x, el porcentaje (③) y la Ka (④).
 
 [[PLAN
-Π = 3,22 atm --[① c = Π/(R·T)]--> 0,1316 M de partículas --[② 0,100 + x = 0,1316]--> x = 0,0316 M
+Π = 3,22 atm --[① c = Π/(R·T)]--> c_total = 0,1316 M --[② (0,100 − x) + x + x = 0,1316]--> x = 0,0316 M
 x / 0,100 --[③ × 100]--> !α %
 x² / (0,100 − x) --[④ Ka]--> !Ka
 ]]
 
-**① Partículas totales** (Tema 8: Π = c·R·T; R = 0,08206 atm·L/(mol·K), la constante de los gases)
+**① Concentración total de lo disuelto** (Tema 8: Π = c·R·T; R = 0,08206 atm·L/(mol·K), la constante de los gases)
 
 $$c_{total} = \dfrac{\Pi}{R\,T} = \dfrac{3{,}22}{0{,}08206 \cdot 298{,}15} = 0{,}1316\ \text{M}$$
 
-**② Lo que se ha roto** (momento 3)
+**② Lo que se ha roto** (momento 3: la suma de [HA] + [A⁻] + [H₃O⁺] tiene que dar eso)
 
-$$0{,}100 + x = 0{,}1316 \quad\Rightarrow\quad x = 0{,}0316\ \text{M}$$
+$$(0{,}100 - x) + x + x = 0{,}100 + x = 0{,}1316 \quad\Rightarrow\quad x = 0{,}0316\ \text{M}$$
 
 **③ Porcentaje de ionización**
 
@@ -292,7 +352,7 @@ $$K_a = \dfrac{[\text{A}^-][\text{H}_3\text{O}^+]}{[\text{HA}]} = \dfrac{0{,}031
 RESULTADO: **α ≈ 32 % · Ka ≈ 1,5·10⁻²**
 
 **Lo que tienes que llevarte:**
-- **Ácido débil: partículas = c + x.** Lo que la Π cuenta de más sobre lo que echaste es lo que se ha roto.
+- **Ácido débil: [HA] + [A⁻] + [H₃O⁺] = c + x.** Lo que la Π marca de más sobre lo que echaste es lo que se ha roto.
 - Con x ya tienes todo: α = x/c y Ka = x²/(c − x). Aquí **no** desprecies x (es un 32 %).
 
 ##### P10-4 · Primera convocatoria, 5 de febrero de 2018 (ej. 3) · H₃PO₄ 0,2000 M: pH, % de ionización, todas las especies y Π
@@ -307,7 +367,7 @@ RESULTADO: **α ≈ 32 % · Ka ≈ 1,5·10⁻²**
 - **«Ka1 = 7,1·10⁻³, Ka2 = 6,3·10⁻⁸, Ka3 = 4,2·10⁻¹³»**: cada una ~100 000 veces más pequeña que la anterior → **Ka1 ≫ Ka2 ≫ Ka3**: solo la primera cuenta para el pH (diap. 18).
 - **«porcentaje de ionización»**: de la 1.ª ruptura, α = x/0,2000.
 - **«las concentraciones de todas las especies»**: H₃PO₄, H₂PO₄⁻, HPO₄²⁻, PO₄³⁻, H₃O⁺ y OH⁻. Las de la 2.ª y 3.ª se sacan **metiendo** las de la 1.ª en Ka2 y Ka3.
-- **«presión osmótica a 30 °C»**: T = 303,15 K; partículas = 0,2000 + x.
+- **«presión osmótica a 30 °C»**: T = 303,15 K; c_total = suma de las especies del equilibrio = 0,2000 + x.
 - **Atajo:** 100·Ka1 = 0,71 > 0,2000 → **no vale**: segundo grado.
 
 **Datos:** c = 0,2000 M · Ka1, Ka2, Ka3 · T = 303,15 K. **Me piden:** pH, α, todas las especies, Π.
@@ -354,7 +414,7 @@ $$[\text{PO}_4^{3-}] = \dfrac{K_{a3}\,[\text{HPO}_4^{2-}]}{[\text{H}_3\text{O}^+
 
 $$[\text{OH}^-] = \dfrac{10^{-14}}{0{,}0343} = 2{,}9\cdot 10^{-13}\ \text{M}$$
 
-**⑦ Presión osmótica** (partículas: H₃PO₄ 0,166 + H₂PO₄⁻ 0,0343 + H₃O⁺ 0,0343 = 0,2000 + x = 0,2343 M; R = 0,08206 atm·L/(mol·K), la constante de los gases; T = 303,15 K)
+**⑦ Presión osmótica** (sumo las especies que acabo de calcular: H₃PO₄ 0,166 + H₂PO₄⁻ 0,0343 + H₃O⁺ 0,0343 = 0,2000 + x = 0,2343 M; R = 0,08206 atm·L/(mol·K), la constante de los gases; T = 303,15 K)
 
 $$\Pi = 0{,}2343 \cdot 0{,}08206 \cdot 303{,}15 = 5{,}83\ \text{atm}$$
 
@@ -423,6 +483,22 @@ RESULTADO: **a) [SO₃²⁻] = 1,1·10⁻⁴ M; pH = 4,54 · b) pH = 7,38**
 **Lo que tienes que llevarte:**
 - **HSO₃⁻, HCO₃⁻, H₂PO₄⁻…: anfóteros → media de los pKa.**
 - Si al anfótero le echas un fuerte, **deja de ser anfótero**: se forma un **tampón** con el pKa del par que toca (aquí HSO₃⁻/SO₃²⁻ → pKa2).
+
+<div class="preg-aviso">🎓 <b>Pregunta de teoría de examen</b> · sale de lo que acabas de hacer</div>
+
+##### T10-6.12 · Primera convocatoria, 23 de enero de 2020 (ej. 1d) · El NaHSO₃: ¿tiene capacidad reguladora?
+
+[[SOL|Pregunta del examen| 119:513-556]]
+
+[[IMG img/t10_Q_hso3.svg 100%]]
+
+**Lo que te preguntan:** el NaHSO₃ reacciona con ácidos fuertes (da H₂SO₃) y con bases fuertes (da SO₃²⁻). ¿Tiene, por tanto, capacidad reguladora?
+
+**Lo acabas de hacer en el P10-5.** Usa sus números:
+1. **El NaHSO₃ solo** (P10-5 a): 5,0 mmol de HSO₃⁻, pH 4,54. Si le echo solo **0,5 mmol de HCl**, se forma H₂SO₃ (HSO₃⁻ + H₃O⁺ → H₂SO₃), pero el cociente pasa de «casi nada» a 4,5/0,5: pH ≈ 1,89 + log 9 ≈ **2,8**. **Baja 1,7 unidades.**
+2. **Después de la NaOH** (P10-5 b): hay 2,0 de HSO₃⁻ y 3,0 de SO₃²⁻ (pH 7,38). Los mismos 0,5 mmol de HCl dejan 2,5 y 2,5: pH **7,20**. **Baja solo 0,18.**
+
+**Respuesta:** **algo sí, pero poca.** Neutraliza las dos cosas, pero un tampón regula bien cuando tiene **las dos formas del par a la vez** y su pH está cerca de un pKa (pKa ± 1, diap. 29). El HSO₃⁻ solo está a casi 3 unidades de los dos pKa (1,89 y 7,20). Se vuelve **buen** tampón cuando ya hay HSO₃⁻ **y** SO₃²⁻ en cantidades parecidas, como en el P10-5 b. ⚠️ (Respuesta razonada por mí; el PDF no la trae.)
 
 ##### P10-6 · Segundo parcial, 15 de enero de 2013 (ej. 2) · Na₂CO₃: pH y todas las especies
 
@@ -623,3 +699,63 @@ RESULTADO: **formiato potásico: pH = 8,57 · bicarbonato potásico: pH = 8,35**
 **Lo que tienes que llevarte:**
 - **Ion que solo puede coger H⁺** (HCOO⁻, AcO⁻, CO₃²⁻) → **base débil con Kb = Kw/Ka**.
 - **Ion que puede dar y coger** (HCO₃⁻) → **anfótero**: media de los pKa, sin importar la concentración.
+
+<div class="preg-aviso">🎓 <b>Pregunta de teoría de examen</b> · sale de lo que acabas de hacer</div>
+
+##### T10-4.2 · Primera convocatoria, 20 de enero de 2022 (ej. 1d) · Acetato sódico + cloruro de piridinio
+
+[[SOL|Pregunta del examen| 148:457-515]]
+
+##### T10-6.3 · Segunda convocatoria, 16 de junio de 2014 (ej. 1e, V/F) y T10-6.11 · Primera convocatoria, 5 de febrero de 2019 (ej. 1d) · El acetato de amonio, ¿tampón?
+
+[[SOL|Pregunta del examen (2014)| 48:326-342]]
+
+[[SOL|Pregunta del examen (2019)| 104:482-542]]
+
+[[IMG img/t10_Q_amonio.svg 100%]]
+
+**Las tres preguntas son la misma situación:** en el vaso hay **un ácido débil y una base débil que NO son pareja** (NH₄⁺ y AcO⁻; o PyH⁺ y AcO⁻). Es lo del P10-9 (dos sales que hidrolizan), pero con un ion ácido y otro básico a la vez.
+
+**Míralo en el dibujo** (acetato de amonio, 10 mmol de cada ion):
+1. **Solo:** el NH₄⁺ tira el pH hacia abajo y el AcO⁻ hacia arriba. Con los mismos moles, el pH queda **a mitad de camino** entre los dos pKa: (4,74 + 9,26)/2 = **7,0** (como un anfótero ⚠️).
+2. **Si echo 1 mmol de HCl:** se lo come el **AcO⁻** (AcO⁻ + H₃O⁺ → AcOH). Pero queda 9 AcO⁻ frente a 1 AcOH: pH ≈ 4,74 + log 9 ≈ **5,7**.
+3. **Si echo 1 mmol de NaOH:** se lo come el **NH₄⁺** (NH₄⁺ + OH⁻ → NH₃): pH ≈ 9,26 + log (1/9) ≈ **8,3**.
+
+**Respuestas:**
+- **T10-6.3 (V/F) y T10-6.11:** **verdadero / sí**: tiene «esponja» para el ácido (AcO⁻) y para la base (NH₄⁺), y su pH no depende de la concentración. **El matiz:** su capacidad es **pequeña**, porque pH 7 está lejos de los pKa de los dos pares: con 1 mmol se mueve 1,3 unidades, cuando un acético/acetato 10 + 10 mmol solo se movería 0,09. ⚠️ (El PDF no trae la respuesta; razonado con las diapositivas.)
+- **T10-4.2 (acetato sódico + cloruro de piridinio, mismos moles):** pH ≈ **5,0**, la media de 4,74 y 14 − 8,75 = 5,25. El PyH⁺ y el AcO⁻ casi no reaccionan entre sí (pKa muy cercanos: K = 10^(4,74 − 5,25) ≈ 0,3). **Sí** regula, y aquí **mejor** que el acetato de amonio, porque 5,0 está cerca de los dos pKa. ⚠️ (Respuesta mía.)
+
+### Lo que cae de teoría y no sale en los problemas: ácidos y bases de Lewis (diap. 21-22)
+
+[[IMG img/t10_T_lewis.svg 100%]]
+
+**Con lo que ya has hecho:** en todos los problemas con NH₃ (P10-42, P10-62…) el NH₃ **coge un H⁺**. ¿Con qué lo coge? Con su **par de electrones libre** del N. Lewis generaliza eso **sin hablar de H⁺**:
+- **Base de Lewis:** **da un par de electrones** (tiene pares solitarios): NH₃, H₂O, OH⁻, F⁻, Cl⁻, aminas, éteres.
+- **Ácido de Lewis:** **acepta ese par** (le falta un par o tiene sitio libre): BF₃, AlCl₃, FeCl₃, los cationes metálicos (Cu²⁺, Fe³⁺, Al³⁺) y el propio H⁺.
+- Al juntarse forman un **enlace covalente coordinado** (los dos electrones los pone la base) y el producto es un **aducto**: BF₃ + :NH₃ → F₃B←NH₃.
+
+**Lo que hay que saber de la diap. 22:** todo ácido de Brønsted es de Lewis (el H⁺ acepta un par), pero **no al revés**: el BF₃ **no tiene ningún H**. El FeCl₃ y el AlCl₃ se usan como **catalizadores** (Friedel-Crafts). El Al₂O₃ es **anfótero de Lewis**. Y los **complejos del Tema 11** son esto mismo: el metal recibe pares de los ligandos.
+
+<div class="preg-aviso">🎓 <b>Pregunta de teoría de examen</b> · sale de lo que acabas de hacer</div>
+
+##### T10-5.1 a T10-5.6 · La pregunta de Lewis (ha caído seis veces)
+
+[[SOL|T10-5.1 · Segundo parcial, 18 de enero de 2011 (ej. 1d, test): BF₃ + NH₃| 4:341-390]]
+
+[[SOL|T10-5.2 · Febrero, 3 de febrero de 2011 (ej. 2d, V/F): «solo los compuestos con H pueden ser ácidos»| 9:700-715]]
+
+[[SOL|T10-5.3 · Segundo parcial, 16 de enero de 2012 (ej. 1b): AlCl₃, SiCl₄ o F⁻| 20:198-237]]
+
+[[SOL|T10-5.4 · Primera convocatoria de 2013 (ej. 1d): qué son, con un ejemplo| 34:637-665]]
+
+[[SOL|T10-5.5 · Primera convocatoria, 7 de febrero de 2014 (ej. 1d): éter + AlCl₃| 46:535-641]]
+
+[[SOL|T10-5.6 · Primera convocatoria, 11 de enero de 2024 (ej. 1c): dos ejemplos de cada| 170:368-391]]
+
+**El truco para todas: pregunta a cada especie «¿te sobra un par o te falta?».** Si le sobra (tiene pares solitarios) → **base**. Si le falta (octeto incompleto, catión) → **ácido**.
+
+- **T10-5.1 (BF₃ + NH₃):** el N del NH₃ tiene un par libre y el B del BF₃ solo 6 electrones. El N **da**, el B **acepta** → el BF₃ actúa como **ácido de Lewis** (y no de Brønsted: no tiene H⁺).
+- **T10-5.2 (V/F):** **falso**. Solo es verdad con Arrhenius y Brønsted. Con Lewis, BF₃, AlCl₃, FeCl₃, Cu²⁺… son ácidos sin tener H.
+- **T10-5.3:** el **AlCl₃** (al Al le falta un par: solo 6 electrones). El SiCl₄ tiene el octeto completo ⚠️ (puede aceptar algo con orbitales d, pero mucho menos). El F⁻ tiene 4 pares libres: es **base**.
+- **T10-5.4 y T10-5.6 (definiciones y ejemplos):** ácido = acepta un par (**BF₃, AlCl₃**); base = da un par (**NH₃, H₂O**). Pon siempre una reacción: BF₃ + :NH₃ → F₃B←NH₃, o Cu²⁺ + 4 NH₃ → [Cu(NH₃)₄]²⁺.
+- **T10-5.5 (éter + AlCl₃):** el O del éter tiene dos pares libres → **base**; el AlCl₃ los acepta → **ácido**. Las cargas del dibujo lo confirman: el O queda **+** (ha prestado electrones) y el Al **−** (los ha recibido).

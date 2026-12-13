@@ -45,6 +45,7 @@ blockquote { margin: 6px 0 10px; padding: 4px 12px; border-left: 3px solid #09b9
 .fig { text-align: center; margin: 8px 0; page-break-inside: avoid; }
 .fig img { max-width: 100%; }
 .enun { background: #f2f2f2; border-radius: 4px; padding: 5px 10px; margin: 6px 0; font-style: italic; }
+.preg-aviso { background: #fff4d6; border-left: 5px solid #e0a000; border-radius: 4px; padding: 6px 12px; margin: 18px 0 6px; font-size: 1.02em; break-after: avoid; page-break-after: avoid; }
 .teoria { }
 hr { border: none; border-top: 1.5px dashed #9bc79b; margin: 16px 0; }
 .portada { text-align: center; padding-top: 65mm; }

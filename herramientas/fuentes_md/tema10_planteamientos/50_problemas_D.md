@@ -15,6 +15,10 @@
 
 **El volumen de equivalencia sale por estequiometría** (diap. 36): mmol de lo que valoro = mmol de valorante → **V_eq = n / c_valorante**. Ejemplo: 2,5 mmol de acético con NaOH 0,10 M → V_eq = 25 mL.
 
+[[IMG img/t10_T_curvas.svg 100%]]
+
+**Fuerte con fuerte (diap. 34):** empieza muy bajo, sube despacio y en la equivalencia **salta de golpe** (en unas décimas de mL). En la equivalencia solo hay NaCl: **pH 7**. **Débil con fuerte:** empieza más arriba, tiene un tramo casi plano (el tampón) y la equivalencia **no es 7**.
+
 #### Paso 2 · Un solo problema, cuatro momentos (diap. 35-36)
 
 Cada vez que echo valorante, **primero reacciona del todo** (como en el tipo C) y **después** miro qué queda en el matraz. Según lo que quede, uso una fórmula u otra:
@@ -52,6 +56,8 @@ Con un ácido diprótico H₂A se «encadenan» dos curvas: la NaOH quita primer
 **Ejemplo:** 10 mmol de succínico con NaOH 0,200 M: V_eq = 50 mL → puntos a 0, 25, 50, 75 y 100 mL (P10-56).
 
 #### Paso 6 · El indicador (diap. 31-32)
+
+[[IMG img/t10_T_indicador.svg 100%]]
 
 Un indicador es un ácido débil HIn de **otro color** que su base In⁻. **Cambia de color a pH ≈ pKa(HIn)**. Hay que elegirlo para que vire **en el salto de la curva**, cerca del pH de equivalencia: la fenolftaleína (≈ 8-10) para un ácido débil con NaOH. Si vira en otro sitio, «ves» la equivalencia en otro volumen y te sale **otra concentración** (P10-61).
 
@@ -579,6 +585,20 @@ RESULTADO: **a) 8,8 · b) 1,7 · c) 5,0**
 
 **Lo que tienes que llevarte:**
 - **Pasada la equivalencia, el pH cae en picado**: en 1,6 mL pasa de 5 a 1,7.
+
+<div class="preg-aviso">🎓 <b>Pregunta de teoría de examen</b> · sale de lo que acabas de hacer</div>
+
+##### T10-7.1 · Segundo parcial, 18 de enero de 2011 (ej. 1e, test) · Base débil valorada con ácido fuerte
+
+[[SOL|Pregunta del examen y respuesta marcada| 4:389-492]]
+
+**Es la curva del P10-62 que acabas de dibujar** (NH₃ con HCl). Mira el dibujo de arriba y comprueba cada frase:
+1. **«Hay más moles de ácido que de base»: falso.** En la equivalencia (13,39 mL) hay **los mismos** (6,36 mmol de cada): es la definición (diap. 33).
+2. **«El pH es 7»: falso.** En la equivalencia solo queda **NH₄⁺**, que da H⁺ al agua: pH **4,99**. Solo es 7 en fuerte-fuerte.
+3. **«Al principio el pH baja rápido y luego más lento»: falso** ⚠️. Enseguida se forma el tampón NH₃/NH₄⁺ y el pH baja **despacio** (a 10 mL aún está en 8,79); el bajón grande es **en la equivalencia** (de 4,99 a 1,66 en 1,6 mL).
+4. **«En el punto de equivalencia no hay exceso ni de ácido ni de base»: verdadero.** Es la definición.
+
+**Respuesta: la 4.**
 
 ##### P10-63 · Primera convocatoria, 3 de febrero de 2016 (ej. 4) · HNO₂ con NaOH 0,10 M
 

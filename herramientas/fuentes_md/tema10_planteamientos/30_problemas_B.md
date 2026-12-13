@@ -54,6 +54,23 @@ Si te piden **todas** las especies, el H₃O⁺ del tampón se mete en **las otr
 - En un tampón H₂PO₄⁻/HPO₄²⁻, el H₃PO₄ sale de la Ka1 y el PO₄³⁻ de la Ka3.
 - [OH⁻] = 10⁻¹⁴/[H₃O⁺], y los cationes (Na⁺, K⁺) se cuentan con la fórmula de las sales.
 
+#### Paso 6 · Por qué el pH casi no se mueve, y hasta cuándo (diap. 23-30)
+
+[[IMG img/t10_T_tampon.svg 100%]]
+
+**El efecto del ion común (diap. 23):** si al acético le echo acetato, por Le Châtelier el acético **se rompe todavía menos**. Acético 0,10 M solo: α = 1,3 %; con acetato 0,10 M: α = 0,018 %. Por eso en el tampón «lo que echo es lo que hay».
+
+**Cómo funciona (diap. 28):** si echo un ácido, se lo come la base conjugada (A⁻ + H₃O⁺ → HA); si echo una base, se la come el ácido (HA + OH⁻ → A⁻). Solo cambia **un poco** el cociente. Lo verás con números en la pregunta que va después del P10-15.
+
+[[IMG img/t10_T_intervalo.svg 100%]]
+
+**Hasta cuándo (diap. 25 y 29):**
+- **Intervalo de regulación:** pKa − 1 < pH < pKa + 1 (cociente base/ácido entre 0,1 y 10). **Para elegir el par, el pKa más cercano al pH que quieres** (P10-22).
+- **Capacidad reguladora:** **cuánto** ácido o base aguanta. Más concentrado y más «mitad y mitad» = más capacidad (P10-22 b).
+- Henderson-Hasselbalch vale con el cociente entre 0,1 y 10 y concentraciones > 100·Ka.
+
+**Los tampones del cuerpo (diap. 30):** el **bicarbonato** en la sangre (CO₂ + H₂O → H₂CO₃ ⇌ HCO₃⁻ + H⁺: el de los P10-10 y P10-27), el **fosfato** dentro de las células (H₂PO₄⁻/HPO₄²⁻, pKa2 = 7,2, perfecto para 7,4: el de los P10-14, P10-17, P10-20), y la **hemoglobina**, los aminoácidos y las proteínas.
+
 **Recuerda en tres líneas:**
 1. **Ácido débil + su base conjugada no reaccionan: lo que echo es lo que hay.**
 2. **pH = pKa + log(mmol base / mmol ácido)**, con el pKa **del par que tengo**.
@@ -140,6 +157,22 @@ RESULTADO: **NaHCO₃: pH 8,34 · Na₂CO₃: pH 11,90 · mezcla: pH 10,23**
 - **HCO₃⁻ solo = anfótero; CO₃²⁻ solo = base con Kw/Ka2; juntos = tampón con pKa2.**
 - Antes de usar un pKa, pregúntate **qué par** tienes en el vaso.
 
+<div class="preg-aviso">🎓 <b>Pregunta de teoría de examen</b> · sale de lo que acabas de hacer</div>
+
+##### T10-6.8 · Primera convocatoria, 5 de febrero de 2018 (ej. 1b) · El NaHCO₃: ¿tiene capacidad reguladora?
+
+[[SOL|Pregunta del examen| 90:541-580]]
+
+[[IMG img/t10_Q_hco3.svg 100%]]
+
+**Lo que te preguntan:** el NaHCO₃ tiene pH = (pKa1 + pKa2)/2 sea cual sea su concentración. ¿Tiene capacidad reguladora?
+
+**Usa los números del P10-10 que acabas de hacer:**
+1. **NaHCO₃ solo** (37,5 mmol, pH 8,34) + **1 mmol de HCl** → 36,5 HCO₃⁻ y 1 H₂CO₃ → pH = 6,35 + log 36,5 = **7,91**. **Baja 0,43.**
+2. **La mezcla del P10-10** (37,5 HCO₃⁻ + 30,0 CO₃²⁻, pH 10,23) + **1 mmol de HCl** → 38,5 y 29,0 → pH **10,21**. **Baja 0,02.**
+
+**Respuesta: sí, algo, pero poca.** El HCO₃⁻ neutraliza ácidos (HCO₃⁻ + H₃O⁺ → H₂CO₃) y bases (HCO₃⁻ + OH⁻ → CO₃²⁻), pero al principio no hay H₂CO₃ ni CO₃²⁻: la primera gota cambia mucho el cociente. Y 8,3 está a 2 unidades de los dos pKa (6,35 y 10,33): fuera del intervalo pKa ± 1. Que el pH no dependa de la concentración **solo dice dónde está**, no cuánto aguanta. ⚠️ (Razonado por mí; el PDF no la trae.)
+
 ##### P10-11 · Segunda convocatoria, 5 de julio de 2024 (ej. 3) · Prácticas: el mismo tampón fosfato por dos caminos
 
 [[SOL 172:520-749 173:71-113]]
@@ -151,7 +184,7 @@ RESULTADO: **NaHCO₃: pH 8,34 · Na₂CO₃: pH 11,90 · mezcla: pH 10,23**
 - **«(A) NaH₂PO₄ 0,550 M, (B) Na₂HPO₄ 0,350 M y HCl 2,0 M»**: dos formas del par del 2.º H (pKa2 = 7,20) y un ácido fuerte.
 - **«100 mL de (A) con 200 mL de (B) y llevándolo hasta 500 mL»**: 55 mmol H₂PO₄⁻ + 70 mmol HPO₄²⁻ en 500 mL. Es el camino 1 (tipo B puro).
 - **«llegar al mismo pH y a la misma concentración de tampón partiendo de (A) o (B) y añadiendo HCl»**: camino 2. Solo puede ser con **(B)**: el HCl convierte HPO₄²⁻ en H₂PO₄⁻ (con (A) el HCl lo llevaría a H₃PO₄, otro par).
-- **«¿Tienen la misma presión osmótica?»**: la trampa. Cuenta **todas** las partículas.
+- **«¿Tienen la misma presión osmótica?»**: la trampa. Escribe las disociaciones de cada camino y suma **todas** las especies (también los Na⁺ y Cl⁻).
 
 **Datos:** 55 mmol H₂PO₄⁻ + 70 mmol HPO₄²⁻ en 500 mL · B 0,350 M · HCl 2,0 M · pKa2 = 7,20. **Me piden:** pH, volúmenes del camino 2, y comparar Π.
 
@@ -163,12 +196,12 @@ RESULTADO: **NaHCO₃: pH 8,34 · Na₂CO₃: pH 11,90 · mezcla: pH 10,23**
 
 **Reacción** HPO₄²⁻ + H₃O⁺ → H₂PO₄⁻ + H₂O
 
-**Lo que vamos a hacer:** pH y concentración del camino 1 (①, ②). Para el camino 2, los mmol totales de fosfato salen de B (③); el HCl tiene que fabricar el H₂PO₄⁻ (④). La Π de cada camino, contando partículas (⑤, ⑥).
+**Lo que vamos a hacer:** pH y concentración del camino 1 (①, ②). Para el camino 2, los mmol totales de fosfato salen de B (③); el HCl tiene que fabricar el H₂PO₄⁻ (④). La Π de cada camino: disocio las sales, saco cada especie y las sumo (⑤, ⑥).
 
 [[PLAN
 55 mmol H₂PO₄⁻ + 70 mmol HPO₄²⁻ --[① H-H pKa2]--> !pH 7,30 --[② ÷ 500 mL]--> 0,250 M de tampón
 125 mmol de fosfato --[③ ÷ 0,350 M]--> !357 mL de B --[④ H₂PO₄⁻ = HCl]--> !27,7 mL de HCl
-partículas --[⑤ ⑥ × R·T]--> !Π₁ = 15,7 · Π₂ = 21,0 atm
+Na⁺ + Cl⁻ + H₂PO₄⁻ + HPO₄²⁻ --[⑤ ⑥ suma × R·T]--> !Π₁ = 15,7 · Π₂ = 21,0 atm
 ]]
 
 **① pH del camino 1**
@@ -187,11 +220,15 @@ $$V_{HCl} = \dfrac{55{,}3\ \text{mmol}}{2{,}0\ \text{M}} = 27{,}7\ \text{mL}$$
 
 (Con 55 mmol exactos salen 27,5 mL; el profesor redondea el pH antes. Y si se usa la botella entera de B, 1 L = 350 mmol: HCl = 350·55,3/125/2,0 = 77,5 mL, y se lleva hasta 1,4 L.)
 
-**⑤ Π del camino 1** (Na⁺ = 55 + 2·70 = 195 mmol; H₂PO₄⁻ 55; HPO₄²⁻ 70 → 320 mmol en 500 mL = 0,640 M; R = 0,08206 atm·L/(mol·K), la constante de los gases)
+**⑤ Π del camino 1.** Las sales se disocian enteras:
+
+**Reacción** NaH₂PO₄ → Na⁺ + H₂PO₄⁻ · Na₂HPO₄ → 2 Na⁺ + HPO₄²⁻
+
+(Na⁺ = 55 + 2·70 = 195 mmol; H₂PO₄⁻ 55; HPO₄²⁻ 70 → 320 mmol en 500 mL = 0,640 M; R = 0,08206 atm·L/(mol·K), la constante de los gases)
 
 $$\Pi_1 = 0{,}640 \cdot 0{,}08206 \cdot 298{,}15 = 15{,}7\ \text{atm}$$
 
-**⑥ Π del camino 2** (Na⁺ = 2·125 = 250 mmol; Cl⁻ 55,3; H₂PO₄⁻ 55,3; HPO₄²⁻ 69,7 → 430 mmol en 500 mL = 0,861 M)
+**⑥ Π del camino 2** (Na₂HPO₄ → 2 Na⁺ + HPO₄²⁻ y el HCl deja su Cl⁻: Na⁺ = 2·125 = 250 mmol; Cl⁻ 55,3; H₂PO₄⁻ 55,3; HPO₄²⁻ 69,7 → 430 mmol en 500 mL = 0,861 M)
 
 $$\Pi_2 = 0{,}861 \cdot 0{,}08206 \cdot 298{,}15 = 21{,}0\ \text{atm}$$
 
@@ -199,7 +236,7 @@ RESULTADO: **pH = 7,30; 0,250 M · camino 2: 357 mL de B + 27,7 mL de HCl 2,0 M 
 
 **Lo que tienes que llevarte:**
 - **Mismo pH y misma concentración de tampón ≠ misma disolución**: el camino con HCl deja **NaCl** de más.
-- **Por cada H₂PO₄⁻ que fabricas con HCl queda un Cl⁻** (y un Na⁺ que ya no tiene pareja): más partículas → más Π.
+- **Por cada H₂PO₄⁻ que fabricas con HCl queda un Cl⁻** (y el Na⁺ sigue ahí): más especies disueltas → más Π.
 
 ##### P10-12 · Primera convocatoria de 2023 (el PDF pone «12 de febrero de 2021») (ej. 4) · Trietilamina y cloruro de trietilamonio: pH y volúmenes para pH 10
 
@@ -389,6 +426,39 @@ RESULTADO: **pH(AcOH) = 2,79 · pH(AcONa) = 9,27 (prof. 9,24) · pH(mezcla) = 5,
 - **El HCl que echas a un tampón fabrica ácido débil** (A⁻ + H₃O⁺ → HA): resta de la base y suma al ácido.
 - **% (p/v) = gramos en 100 mL**: multiplica por 10 para tener g/L.
 
+<div class="preg-aviso">🎓 <b>Pregunta de teoría de examen</b> · sale de lo que acabas de hacer</div>
+
+##### La pregunta que más cae: «¿Cómo funciona un tampón?» (T10-6.4, 6.5, 6.7, 6.10, 6.13 y 6.14)
+
+[[SOL|T10-6.4 · Segundo parcial, 11 de enero de 2016 (ej. 1c)| 63:256-279]]
+
+[[SOL|T10-6.5 · Primera convocatoria, 3 de febrero de 2016 (ej. 1a)| 66:555-595]]
+
+[[SOL|T10-6.7 · Segunda convocatoria, 14 de septiembre de 2017 (ej. 1d)| 81:224-268]]
+
+[[SOL|T10-6.10 · Primera convocatoria, 5 de febrero de 2019 (ej. 1c)| 104:460-483]]
+
+[[SOL|T10-6.13 · Segunda convocatoria, 14 de septiembre de 2021 (ej. 1d)| 135:490-517]]
+
+[[SOL|T10-6.14 · Primera convocatoria, 11 de enero de 2024 (ej. 1b)| 170:346-369]]
+
+[[IMG img/t10_Q_tampon.svg 100%]]
+
+**Con el tampón del P10-15 que acabas de hacer** (9,0 mmol de AcOH + 24,4 de AcO⁻ en 100 mL, pH 5,19):
+
+| Echo… | En 100 mL de agua | En el tampón del P10-15 |
+|---|---|---|
+| 1 mmol de HCl | nadie se lo come → [H₃O⁺] = 0,01 M → **pH 2,00** (baja 5) | AcO⁻ + H₃O⁺ → AcOH: 10,0 + 23,4 → **pH 5,13** (baja 0,06) |
+| 1 mmol de NaOH | **pH 12,00** (sube 5) | AcOH + OH⁻ → AcO⁻: 8,0 + 25,4 → **pH 5,26** (sube 0,07) |
+
+> **Respuesta modelo (apréndetela así):** un tampón contiene a la vez un **ácido débil (HA) y su base conjugada (A⁻)** en cantidades parecidas (diap. 24). Si se añade un ácido, la base conjugada lo neutraliza: **A⁻ + H₃O⁺ → HA + H₂O**. Si se añade una base, el ácido débil la neutraliza: **HA + OH⁻ → A⁻ + H₂O** (diap. 28). Así el H₃O⁺ o el OH⁻ añadidos no quedan libres: solo cambia ligeramente el cociente [A⁻]/[HA] y, por Henderson-Hasselbalch, **pH = pKa + log([A⁻]/[HA])**, el pH varía muy poco. Funciona mientras el cociente esté entre 0,1 y 10 (pKa ± 1) y no se gaste una de las dos formas.
+
+**Lo que tiene de particular cada una:**
+- **T10-6.4, 6.13 y 6.14:** la respuesta modelo tal cual. Pon **las dos reacciones** y **Henderson-Hasselbalch** (es lo que puntúa). Si quieres rematar, la tabla de arriba con números.
+- **T10-6.5:** añade un ejemplo concreto con su reacción (el acético/acetato del P10-15).
+- **T10-6.7 («en qué consiste y cómo actúa»):** primero **en qué consiste** (ácido débil + base conjugada, o base débil + ácido conjugado, en concentraciones parecidas) y luego la respuesta modelo.
+- **T10-6.10 («¿en qué se basa la capacidad?»):** en que hay **a la vez** quien neutraliza ácidos (A⁻) y quien neutraliza bases (HA), y en el **efecto del ion común** (diap. 23): las dos formas están en concentraciones altas, así que lo que echo solo mueve un poco su cociente.
+
 ##### P10-16 · Segundo parcial, 11 de enero de 2016 (ej. 2) · Fórmico + formiato: pH, presión osmótica y NaOH para pH 4
 
 [[SOL 63:335-428]]
@@ -410,7 +480,7 @@ RESULTADO: **pH(AcOH) = 2,79 · pH(AcONa) = 9,27 (prof. 9,24) · pH(mezcla) = 5,
 
 **Reacción** HCOOH + OH⁻ → HCOO⁻ + H₂O
 
-**Lo que vamos a hacer:** H-H (①). Partículas y Π (②). Tabla con la NaOH y H-H para y (③).
+**Lo que vamos a hacer:** H-H (①). Disociación, cada especie y Π (②). Tabla con la NaOH y H-H para y (③).
 
 [[PLAN
 1,56 mmol HCOOH + 1,80 mmol HCOO⁻ --[① H-H]--> !pH 3,80
@@ -422,7 +492,7 @@ RESULTADO: **pH(AcOH) = 2,79 · pH(AcONa) = 9,27 (prof. 9,24) · pH(mezcla) = 5,
 
 $$\text{pH} = 3{,}74 + \log\dfrac{1{,}80}{1{,}56} = 3{,}74 + 0{,}062 = 3{,}80$$
 
-**② Π** (partículas: HCOOH 1,56 + HCOO⁻ 1,80 + Na⁺ 1,80 = 5,16 mmol en 60 mL = 0,0860 M; R = 0,08206 atm·L/(mol·K), la constante de los gases)
+**② Π.** El formiato sódico se disocia entero (HCOONa → Na⁺ + HCOO⁻) y el fórmico casi no se rompe (lo impide el HCOO⁻). Sumo las especies (HCOOH 1,56 + HCOO⁻ 1,80 + Na⁺ 1,80 = 5,16 mmol en 60 mL = 0,0860 M; R = 0,08206 atm·L/(mol·K), la constante de los gases)
 
 $$\Pi = 0{,}0860 \cdot 0{,}08206 \cdot 298{,}15 = 2{,}10\ \text{atm}$$
 
@@ -558,7 +628,7 @@ RESULTADO: **pH(HCOOH) = 2,52 · pH(HCOONa) = 8,26 · pH(mezcla) = 3,63 · 5,8 m
 
 **¿Qué pasa? Momento a momento:** el H₃PO₄ solo es un ácido débil (Ka1, segundo grado); el KH₂PO₄ solo, un anfótero; juntos no reaccionan → tampón H₃PO₄/H₂PO₄⁻.
 
-**Lo que vamos a hacer:** Concentraciones (①). pH del H₃PO₄ (②) y del KH₂PO₄ (③). Mezcla con H-H (④). Partículas y Π (⑤).
+**Lo que vamos a hacer:** Concentraciones (①). pH del H₃PO₄ (②) y del KH₂PO₄ (③). Mezcla con H-H (④). Disociación, cada especie y Π (⑤).
 
 [[PLAN
 g, densidad, riqueza --[① c]--> 0,441 M y 0,326 M
@@ -583,7 +653,7 @@ $$\text{pH} = \dfrac{2{,}12 + 7{,}21}{2} = 4{,}67$$
 
 $$\text{pH} = 2{,}12 + \log\dfrac{0{,}220}{0{,}163} = 2{,}12 + 0{,}13 = 2{,}25$$
 
-**⑤ Π** (K⁺ 0,220 + H₂PO₄⁻ 0,220 + H₃PO₄ 0,163 = 0,604 M; R = 0,08206 atm·L/(mol·K), la constante de los gases)
+**⑤ Π** (KH₂PO₄ → K⁺ + H₂PO₄⁻; el H₃PO₄ apenas se rompe en el tampón. Suma: K⁺ 0,220 + H₂PO₄⁻ 0,220 + H₃PO₄ 0,163 = 0,604 M; R = 0,08206 atm·L/(mol·K), la constante de los gases)
 
 $$\Pi = 0{,}604\cdot0{,}08206\cdot298{,}15 = 14{,}8\ \text{atm}$$
 
@@ -716,3 +786,19 @@ RESULTADO: **a) 177 mL de ácido acético + 323 mL de acetato sódico · b) 792 
 **Lo que tienes que llevarte:**
 - **Elegir tampón = pKa más cerca del pH** (máximo ± 1).
 - **Deja de ser eficaz cuando el cociente llega a 10 (o a 1/10).**
+
+<div class="preg-aviso">🎓 <b>Pregunta de teoría de examen</b> · sale de lo que acabas de hacer</div>
+
+##### T10-6.9 · Primera convocatoria, 5 de febrero de 2018 (ej. 1d) · Intervalo de regulación y capacidad reguladora
+
+[[SOL|Pregunta del examen| 90:601-640]]
+
+[[IMG img/t10_Q_capacidad.svg 100%]]
+
+**Es justo lo que has calculado en el P10-22 b.** El tampón de pH 5,00 (26,6 AcOH + 48,4 AcO⁻) aguanta NaOH hasta que el cociente llega a 10: 19,8 mmol (792 mg). En ese momento pH = 5,74 = pKa + 1.
+
+**Respuesta** (diap. 29):
+- **Intervalo de regulación:** el rango de pH en el que el tampón neutraliza ácidos y bases manteniendo el pH casi constante: **pKa − 1 < pH < pKa + 1** (cociente base/ácido entre 0,1 y 10). En el P10-22: **3,74 a 5,74**.
+- **Capacidad reguladora:** la **cantidad** de ácido o base que puede neutralizar sin que el pH cambie apreciablemente. Es máxima con las dos formas **concentradas y en cantidades parecidas**. En el P10-22: 19,8 mmol de NaOH.
+
+**Para no confundirlos:** el intervalo dice **dónde** (qué pH); la capacidad, **cuánto**. El mismo tampón 10 veces más diluido tiene **el mismo intervalo** pero aguanta 10 veces menos (79 mg).
