@@ -8,6 +8,10 @@
 
 [[IMG img/t10_TD_pelicula.svg 100%]]
 
+**Para qué sirve:** tengo un ácido (o una base) y **no sé su concentración**. Le voy echando, gota a gota, una base (o un ácido) **de concentración conocida**, y miro **cuánta** hace falta para «neutralizarlo» justo. Con ese volumen saco la concentración que no sabía. Es como saber cuántos caramelos hay en un bote sin contarlos: los voy cambiando uno a uno por fichas que sí cuento.
+
+- La **bureta** es un tubo largo con marcas y un grifo abajo: deja caer gotas y te dice cuántos mL has echado.
+
 **Valorar** es echar, con una bureta, una disolución **conocida** (el **valorante**) sobre otra **desconocida** hasta que reaccionan justas. Las palabras de la diapositiva 33:
 - **Punto de equivalencia:** se han gastado el ácido y la base **en proporción estequiométrica**: ninguno sobra.
 - **Punto final:** cuando **cambia de color el indicador**. Si el indicador está bien elegido, coincide (casi) con el de equivalencia.

@@ -10,34 +10,85 @@ Todo el tipo A se resuelve con **una pregunta**: **¿qué hay en el vaso?** Seg�
 
 [[IMG img/t10_TA_receta.svg 100%]]
 
-#### Paso 0 · ¿Qué es un ácido y qué es una base? (diap. 3-10), con el NH₃ de los problemas
+#### Paso 0 · Lo mínimo para entender ácidos y bases, desde cero
+
+**Antes de nada:** este tema es el **Tema 9 aplicado a los ácidos**. Si no tienes claro qué es un equilibrio o qué es una K, lee primero el **Paso 0 y el Paso 1 del Tipo A del Tema 9** (las dos salas con personas). Aquí lo doy por visto, pero lo repito con números cada vez que sale.
+
+**① Iones: átomos con carga.**
+
+[[IMG img/t10_Z10_iones.svg 100%]]
+
+- Un átomo tiene **cargas positivas** (en el centro) y **negativas** (los electrones, alrededor), las mismas: en total, **cero**.
+- Si **pierde** un electrón, le sobra carga positiva: es un **catión** (Na⁺, K⁺). Si **gana** uno, le sobra negativa: es un **anión** (Cl⁻). El **+** o el **−** de arriba dice la carga.
+- Las **sales** (NaCl, KNO₃…) están hechas de iones. Al echarlas en agua, el agua **las separa** en sus iones: **NaCl → Na⁺ + Cl⁻**.
+- El **H⁺** es un hidrógeno que ha perdido su único electrón: un protón suelto. En agua nunca va solo: se pega a una molécula de agua y forma **H₃O⁺** (ion hidronio). Por eso **«H⁺» y «H₃O⁺» se usan como si fueran lo mismo**.
+- El **OH⁻** (ion hidróxido) es un agua a la que le falta un H⁺.
+
+> **H₃O⁺ es lo que hace ÁCIDA una disolución** (el limón, el vinagre). **OH⁻ es lo que la hace BÁSICA** (la lejía, el jabón). Si se juntan, se anulan y forman agua: H₃O⁺ + OH⁻ → 2 H₂O.
+
+**② Qué es un ácido y qué es una base (Brønsted, diap. 5-7).**
+
+[[IMG img/t10_Z10_pasamanos.svg 100%]]
+
+Piensa en el H⁺ como **una pelota** que se pasan las moléculas:
+- **Ácido = el que DA un H⁺.** Al echar un ácido HA en agua, le pasa su H⁺ al agua: **HA + H₂O → A⁻ + H₃O⁺**. Aparece H₃O⁺: la disolución se vuelve **ácida**.
+- **Base = la que COGE un H⁺.** El amoníaco (NH₃) le quita un H⁺ al agua: **NH₃ + H₂O → NH₄⁺ + OH⁻**. Al agua le falta un H⁺ y queda OH⁻: la disolución se vuelve **básica**. ¡El NH₃ no tiene ningún OH⁻ dentro! Lo «fabrica» quitándole un H⁺ al agua.
+- **Lo que queda después de pasar la pelota** también cuenta:
+  - El **A⁻** es el ácido sin su H⁺: **podría volver a cogerlo**, así que es una base. Se llama **base conjugada** del HA («conjugado» = su pareja).
+  - El **NH₄⁺** es la base con el H⁺ que cogió: **podría volver a soltarlo**, así que es un ácido. Es el **ácido conjugado** del NH₃.
+  - Cada pareja (HA/A⁻, NH₄⁺/NH₃) se diferencia **solo en un H⁺**: es un **par conjugado**.
+- **El agua puede hacer las dos cosas:** coge el H⁺ del ácido y le da uno al NH₃. Se dice que es **anfótera** («las dos cosas»). Igual que el HCO₃⁻ o el HSO₃⁻ de los problemas P10-5 y P10-10: tienen un H⁺ que pueden soltar **y** pueden coger otro.
+
+⚠️ **La primera idea de ácido (Arrhenius, diap. 3-4)** decía: ácido = suelta H⁺; base = suelta OH⁻ (como la NaOH → Na⁺ + OH⁻). Funciona para el HCl y la NaOH, pero **no explica el NH₃**, que no tiene OH⁻. Por eso se usa la de Brønsted (dar/coger H⁺), que vale para todo.
 
 [[IMG img/t10_T_bronsted.svg 100%]]
 
-**La primera idea (Arrhenius, diap. 3-4):** ácido = suelta **H⁺** en agua (HCl → H⁺ + Cl⁻); base = suelta **OH⁻** (NaOH → Na⁺ + OH⁻). Pero eso **no explica** por qué el NH₃ de los P10-42 o P10-62, o la trietilamina del P10-12 (pH 12,06), son básicos: **no tienen ningún OH⁻ que soltar**.
+**③ El agua y el pH (diap. 8-10).**
 
-**La idea buena (Brønsted, diap. 5-7):** ácido = el que **da** un H⁺; base = la que lo **coge**. El NH₃ **coge un H⁺ del agua** y deja un OH⁻ suelto:
+Hasta el agua pura se pasa la pelota a sí misma, muy poquito: **H₂O + H₂O ⇌ H₃O⁺ + OH⁻**. Es un equilibrio del Tema 9, con su K, que aquí se llama **Kw** (w de *water*, agua):
 
-**Reacción** NH₃ + H₂O ⇌ NH₄⁺ + OH⁻
+$$K_w = [\text{H}_3\text{O}^+]\,[\text{OH}^-] = 1{,}0\cdot 10^{-14} \quad (25\ ^\circ\text{C})$$
 
-- Al darlo, el ácido se convierte en su **base conjugada** (CH₃COOH → CH₃COO⁻); al cogerlo, la base se convierte en su **ácido conjugado** (NH₃ → NH₄⁺). Los dos de cada pareja son un **par conjugado**: solo se diferencian en un H⁺.
-- El **agua** puede hacer las dos cosas (le da el H⁺ al NH₃, se lo coge al HCl): es **anfótera**. Igual que el HCO₃⁻ o el HSO₃⁻ de los P10-5 y P10-10.
-- **El H⁺ va del ácido más fuerte a la base más fuerte** (diap. 7). Por eso un ácido **fuerte** tiene una base conjugada que no hace nada (el Cl⁻ no coge H⁺ de nadie).
+(El agua es un líquido puro, así que **no entra** en la K, como en el Tema 9.)
+- En agua pura hay lo mismo de los dos: [H₃O⁺] = [OH⁻] = 10⁻⁷ M (porque 10⁻⁷ · 10⁻⁷ = 10⁻¹⁴).
+- **Se cumple siempre, en cualquier disolución acuosa:** si echo un ácido y sube el H₃O⁺, el OH⁻ baja para que el producto siga siendo 10⁻¹⁴. **Si sé uno, sé el otro:** [OH⁻] = 10⁻¹⁴ / [H₃O⁺].
+- **Ejemplo:** [H₃O⁺] = 10⁻³ M → [OH⁻] = 10⁻¹⁴/10⁻³ = 10⁻¹¹ M.
+
+**El pH** es una forma cómoda de decir cuánto H₃O⁺ hay, **contando ceros**:
+
+[[IMG img/t10_Z10_ph.svg 100%]]
+
+$$\text{pH} = -\log[\text{H}_3\text{O}^+]$$
+
+- [H₃O⁺] = 0,001 M = 10⁻³ → **pH = 3**. El «menos» del log es para que salga un número positivo.
+- **pH < 7: ácido** · **pH = 7: neutro** (agua pura) · **pH > 7: básico**.
+- **Ojo, es al revés de lo que parece:** **más pH = menos ácido**. Y **cada unidad de pH es 10 veces más (o menos) H₃O⁺**: pH 3 tiene 10 veces más H₃O⁺ que pH 4.
+- Lo mismo con el OH⁻: **pOH = −log[OH⁻]**, y como [H₃O⁺]·[OH⁻] = 10⁻¹⁴, **pH + pOH = 14**.
+- **Ejemplo con números no redondos** (P10-5): pH 4,54 → [H₃O⁺] = 10^(−4,54) = 2,9·10⁻⁵ M → [OH⁻] = 10⁻¹⁴ / 2,9·10⁻⁵ = 3,5·10⁻¹⁰ M.
 
 [[IMG img/t10_T_escala.svg 100%]]
 
-**El agua y el pH (diap. 9-10).** Hasta el agua pura tiene un poquito de iones: H₂O + H₂O ⇌ H₃O⁺ + OH⁻, con **Kw = [H₃O⁺][OH⁻] = 10⁻¹⁴** a 25 °C (depende de la T, como toda K). Se cumple **siempre**: si sé uno, sé el otro. Y como esas concentraciones son números feos, se usa **pH = −log[H₃O⁺]** (pH + pOH = 14). Cada unidad de pH es 10 veces más (o menos) H₃O⁺.
+#### Paso 1 · Fuerte o débil: ¿se rompe todo o un poco? (diap. 11-16)
 
-**Ejemplo con un problema:** en el P10-5 sale pH 4,54 → [H₃O⁺] = 10⁻⁴·⁵⁴ = 2,9·10⁻⁵ M → [OH⁻] = 10⁻¹⁴/2,9·10⁻⁵ = 3,5·10⁻¹⁰ M.
+Aquí vuelven **las salas del Tema 9**. Echo 100 moléculas de ácido en agua. La «sala A» son las moléculas **sin romper** (HA) y la «sala B», las **rotas** (A⁻ + H₃O⁺):
 
-#### Paso 1 · Fuerte o débil: ¿se rompe todo o un poco?
+[[IMG img/t10_Z10_salas.svg 100%]]
 
-- **Fuerte** (HCl, HNO₃, NaOH, KOH): se rompe **todo**. No hay equilibrio que resolver: **[H₃O⁺] = c** (o [OH⁻] = c). HCl 0,010 M → pH 2.
-- **Débil** (acético, fórmico, NH₃, aminas): se rompe **un poco**, lo que diga su Ka (o Kb). Hay que hacer **la tabla del Tema 9**.
+- **Ácido fuerte** (HCl, HNO₃, H₂SO₄ el primer H) y **base fuerte** (NaOH, KOH): la puerta es **de solo ida**. Se rompen **todas** y ninguna vuelve. No hay equilibrio: se escribe **→**.
+  - **Cuenta:** [H₃O⁺] = la concentración que echo. **HCl 0,010 M → [H₃O⁺] = 0,010 = 10⁻² → pH 2.** Con NaOH 0,010 M: [OH⁻] = 10⁻² → pOH 2 → pH 12.
+- **Ácido débil** (acético, fórmico, el de casi todos los problemas) y **base débil** (NH₃, aminas): la puerta va en los dos sentidos, pero **casi todas vuelven**. Se rompen **muy pocas** (en el acético 0,10 M, solo 1 de cada 75). Es un **equilibrio** (⇌) del Tema 9, con su K.
+
+**La K de un ácido se llama Ka** (de «ácido»). Es la K del Tema 9 escrita para esta reacción: productos arriba, reactivos abajo, y el agua (líquido puro) no entra:
+
+$$\text{HA} + \text{H}_2\text{O} \rightleftharpoons \text{A}^- + \text{H}_3\text{O}^+ \qquad K_a = \dfrac{[\text{A}^-]\,[\text{H}_3\text{O}^+]}{[\text{HA}]}$$
+
+- **Ka pequeña = se rompe poco = ácido débil.** Acético: Ka = 1,8·10⁻⁵ (0,000018: pequeñísima).
+- Para una base es igual, y su K se llama **Kb**: B + H₂O ⇌ BH⁺ + OH⁻, Kb = [BH⁺][OH⁻]/[B].
+- Como las K son números feos, se usa el **pKa = −log Ka** (igual que el pH). Acético: pKa = −log(1,8·10⁻⁵) = **4,74**. **Cuanto más pequeño el pKa, más fuerte el ácido.**
 
 [[IMG img/t10_T_fuerza.svg 100%]]
 
-**Cuánto se rompe: el grado de disociación α (diap. 16).** α = [H₃O⁺]/c (en %, × 100). **Cuanto más diluido, más se rompe.** En el P10-1 (bromoacético 0,0500 M) se rompe el **14,6 %**; en el P10-3, el **32 %**; el acético 0,10 M, solo el 1,3 %.
+**Cuánto se rompe: el grado de disociación α (diap. 16).** Es la «α» del Tema 9: α = [H₃O⁺]/c (en %, × 100). **Cuanto más diluido, más se rompe.** En el P10-1 (bromoacético 0,0500 M) se rompe el **14,6 %**; en el P10-3, el **32 %**; el acético 0,10 M, solo el 1,3 %.
 
 <div class="preg-aviso">🎓 <b>Pregunta de teoría de examen</b> · sale de lo que acabas de hacer</div>
 
@@ -66,11 +117,11 @@ Todo el tipo A se resuelve con **una pregunta**: **¿qué hay en el vaso?** Seg�
 
 $$K_a = \dfrac{x\cdot x}{c - x}$$
 
-**La pregunta del atajo** (diap. 12): ¿es c mayor que 100·Ka? Si sí, x es tan pequeño que c − x ≈ c, y:
+**La pregunta del atajo** (diap. 12). La ecuación tiene una x abajo (c − x) que complica las cuentas. Pero como un ácido débil se rompe **muy poco**, x es pequeñísimo comparado con c: si tengo 0,10 M y se rompen 0,0013, quedan 0,0987, **casi lo mismo** que 0,10. Así que puedo cambiar c − x por c. ¿Cuándo vale? **Si c es más de 100 veces mayor que la Ka.** Entonces:
 
 $$x = \sqrt{K_a\cdot c}$$
 
-Si no, **ecuación de segundo grado** (x² + Ka·x − Ka·c = 0).
+(Sale de x²/c = Ka → x² = Ka·c → raíz cuadrada.) Si no vale el atajo, **ecuación de segundo grado** (x² + Ka·x − Ka·c = 0), con la fórmula de las matemáticas.
 
 **Ejemplo con números:** acético 0,10 M, Ka = 1,8·10⁻⁵. 100·Ka = 0,0018 < 0,10 → atajo: x = √(1,8·10⁻⁶) = 1,34·10⁻³ M → **pH 2,87**. α = 1,34·10⁻³/0,10 = 1,3 % (< 5 %, el atajo era bueno).
 
@@ -82,8 +133,9 @@ B + H₂O ⇌ BH⁺ + OH⁻. Misma tabla y misma fórmula, pero **x es [OH⁻]**
 
 #### Paso 4 · Una sal: ¿qué ion hace algo?
 
-Separo la sal en sus iones y pregunto a cada uno **de dónde viene** (diap. 19-20):
-- Na⁺, K⁺, Cl⁻, NO₃⁻ vienen de fuertes: **espectadores**, no hacen nada.
+Una sal se separa entera en sus iones (NaCl → Na⁺ + Cl⁻). Algunos de esos iones **reaccionan con el agua** pasándose la pelota (H⁺): a eso se le llama **hidrólisis** («romper el agua»). Para saber quién lo hace, pregunto a cada ion **de dónde viene** (diap. 19-20):
+- Na⁺, K⁺, Cl⁻, NO₃⁻ vienen de **fuertes** (NaOH, KOH, HCl, HNO₃). Piensa en el Cl⁻: es lo que queda del HCl, que suelta su H⁺ **siempre** (puerta de solo ida). Así que el Cl⁻ **nunca** vuelve a coger un H⁺. No hacen nada: son **espectadores** (miran).
+- En cambio, el ion que viene de un **débil** sí que hace algo, porque su pareja es un equilibrio (puerta de ida y vuelta):
 - **El anión de un ácido débil** (HCOO⁻, AcO⁻, CO₃²⁻) **es una base débil**. Su Kb = Kw/Ka.
 - **El catión de una base débil** (NH₄⁺) **es un ácido débil**. Su Ka = Kw/Kb.
 
@@ -100,11 +152,12 @@ Separo la sal en sus iones y pregunto a cada uno **de dónde viene** (diap. 19-2
 | ácido fuerte + base débil | NH₄Cl | el catión da H⁺ | < 7 | P10-42: 4,78 |
 | ácido débil + base débil | acetato de amonio | los dos | depende de Ka y Kb | pregunta al final del tipo A |
 
-**La K del ion** se saca de su pareja: **pKa + pKb = 14** (diap. 19).
+**La K del ion** se saca de su pareja: **Ka · Kb = Kw = 10⁻¹⁴**, o con logaritmos, **pKa + pKb = 14** (diap. 19). ⚠️ (Por qué: si sumas la reacción del ácido y la de su base conjugada, sale la del agua; y sumar reacciones es multiplicar sus K, Paso 3 del Tipo A del Tema 9.) **En la práctica:** ¿me dan el pKa del acético (4,74) y tengo acetato? Su pKb = 14 − 4,74 = 9,26.
 
 #### Paso 5 · Varios H: polipróticos y anfóteros
 
-- **H₂A, H₃PO₄** (polipróticos): **solo la 1.ª Ka da el pH** (diap. 18). Y la última especie sale igual a la Ka siguiente: en un H₂A, **[A²⁻] = Ka2**.
+- **Poliprótico** = ácido con **varios H** que puede soltar, uno detrás de otro (H₂A tiene 2; H₃PO₄, 3). Cada H tiene su Ka (Ka1, Ka2, Ka3), y cada una mucho más pequeña que la anterior (cuesta más soltar el segundo).
+- **H₂A, H₃PO₄** (polipróticos): **solo la 1.ª Ka da el pH** (diap. 18), porque el segundo H casi no se suelta. Y la última especie sale igual a la Ka siguiente: en un H₂A, **[A²⁻] = Ka2**.
 - **HA⁻ de un poliprótico** (HCO₃⁻, HSO₃⁻, H₂PO₄⁻, HOx⁻): puede **dar** un H⁺ y puede **cogerlo**. Es **anfótero**: **pH = (pKa1 + pKa2)/2** (diap. 38), sin importar la concentración.
 
 **Recuerda en tres líneas:**

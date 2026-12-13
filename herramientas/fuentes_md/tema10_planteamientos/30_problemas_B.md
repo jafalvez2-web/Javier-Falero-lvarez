@@ -4,11 +4,32 @@
 
 ### La teoría que necesitas para este tipo (explicada desde cero)
 
+#### Paso 0 · Qué es un tampón, con palabras normales
+
+**Tampón** (o disolución **reguladora**) = una disolución que **aguanta su pH**: le echas un poco de ácido o de base y el pH **casi no cambia**. La sangre es un tampón (pH 7,4 siempre), y por eso no te mueres si comes algo ácido.
+
+**¿Cómo se consigue?** Teniendo en el vaso, **a la vez**, las dos formas de una pareja (Paso 0 del Tipo A):
+- un **ácido débil HA** (que puede **dar** H⁺) y
+- su **base conjugada A⁻** (que puede **coger** H⁺).
+
+Por ejemplo, ácido acético (HA) **y** acetato sódico (que en agua da Na⁺ y A⁻). ⚠️ Es como tener **un portero en cada puerta**: si entra ácido (H₃O⁺), el A⁻ se lo come (A⁻ + H₃O⁺ → HA); si entra base (OH⁻), el HA se la come (HA + OH⁻ → A⁻ + H₂O). Lo que echas **desaparece** y el pH casi no se mueve.
+
+**¿De dónde sale la fórmula del pH de un tampón?** De la Ka, despejando. No hay nada nuevo:
+1. La Ka del ácido: Ka = [A⁻]·[H₃O⁺] / [HA].
+2. Despejo el H₃O⁺: [H₃O⁺] = Ka · [HA] / [A⁻].
+3. Le aplico «−log» a los dos lados (para pasar a pH y pKa). Un log de un producto es la suma de los logs, y el cociente se da la vuelta al cambiar de signo:
+
+$$\text{pH} = pK_a + \log\dfrac{[\text{A}^-]}{[\text{HA}]} = pK_a + \log\dfrac{[\text{base}]}{[\text{ácido}]}$$
+
+Esa es la **ecuación de Henderson-Hasselbalch** (los apellidos de dos señores). **Es la Ka, escrita con logaritmos.** Lo que la hace útil: en un tampón, **[HA] y [A⁻] son prácticamente lo que echo** (ahora verás por qué), así que el pH sale directamente del **cociente** de lo que echo.
+
+**Ejemplo, a mano:** acético (pKa 4,74), 0,10 M de ácido y 0,10 M de acetato → cociente 0,10/0,10 = 1 → log 1 = 0 → **pH = 4,74**. Si pongo el doble de acetato: log 2 = 0,30 → pH = 5,04.
+
 #### Paso 1 · Al mezclar un ácido débil con su base conjugada NO pasa nada
 
 [[IMG img/t10_TB_pelicula.svg 100%]]
 
-El acético y el acetato **no reaccionan entre sí**: el acetato es justo lo que queda cuando el acético suelta su H⁺. Si los mezclas, simplemente **conviven**. Y eso es un **tampón** (diap. 24): un ácido débil y su base conjugada **a la vez**.
+El acético y el acetato **no reaccionan entre sí** (los dos son el mismo «equipo», uno con la pelota y otro sin ella): el acetato es justo lo que queda cuando el acético suelta su H⁺. Si los mezclas, simplemente **conviven**. Y eso es un **tampón** (diap. 24): un ácido débil y su base conjugada **a la vez**.
 
 **Imagínatelo:** dos equipos en el mismo vaso, uno que puede **dar** H⁺ (HA) y otro que puede **cogerlos** (A⁻). Cada uno frena al otro (efecto del ion común, diap. 23): el HA casi no se rompe porque ya hay mucho A⁻, y el A⁻ casi no coge H⁺ del agua porque ya hay mucho HA. Por eso **lo que echas es lo que hay**.
 

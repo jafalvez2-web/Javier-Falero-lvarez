@@ -12,6 +12,8 @@ Un ácido débil y su base conjugada **no** reaccionan entre sí (tipo B). Pero 
 
 $$\text{HA} + \text{OH}^- \to \text{A}^- + \text{H}_2\text{O} \qquad \text{A}^- + \text{H}_3\text{O}^+ \to \text{HA} + \text{H}_2\text{O}$$
 
+**Con las salas:** el fuerte es una puerta de **solo ida**. Una vez que el OH⁻ le ha quitado el H⁺ al ácido, **no se lo devuelve nunca**. Por eso se hace como un problema de «reactivo limitante» de toda la vida: **se gasta entero el que hay menos**, y del otro sobra la diferencia.
+
 **La idea clave:** si echo **menos** fuerte que débil, el fuerte se gasta entero y **fabrica** la otra forma del par. Ya tengo las dos: **un tampón** (diap. 27, métodos 2, 3, 5 y 6).
 
 **Ejemplo con números:** 10 mmol de acético + 4 mmol de NaOH → reaccionan 4 → quedan 6 mmol de acético y se forman 4 de acetato → pH = 4,74 + log (4/6) = **4,56**.

@@ -1051,3 +1051,119 @@ D['Q_acnaoh'] = P([('AcOH solo', [('AcOH', 8, 'r')], ['15 mmol (P10-47)', 'pH 2,
                   etiquetas=['AcOH + OH⁻ →|AcO⁻ + H₂O', 'si echo|de más'],
                   caja_final=['Tampón solo si la base fuerte es MENOS que el ácido (lo ideal, la mitad: pH = pKa, máxima capacidad)',
                               'Con un ácido de pKa 5: mitad y mitad → pH 5, y regula de 4 a 6'])
+
+
+# ======================================================================== PASO 0 · DESDE CERO
+def _bolita(x, y, txt, col, r=15):
+    return f"<circle cx='{x}' cy='{y}' r='{r}' fill='white' stroke='{col}' stroke-width='2'/>" + t(x, y + 4, txt, 10.5, 'bold', col)
+
+
+def Z10_iones():
+    o = [numero(16, 22, 1, 'Iones: átomos o moléculas con carga (les sobra o les falta un electrón)')]
+    o.append(caja(30, 44, 660, 46, ['Un átomo tiene cargas + (protones, en el centro) y cargas − (electrones, alrededor), las mismas.',
+                                     'Si pierde un electrón queda con carga + (CATIÓN); si gana uno, con carga − (ANIÓN).'], MO))
+    o.append(t(130, 122, 'La sal en agua', 12.5, 'bold', MO))
+    o.append(t(130, 140, 'NaCl → Na⁺ + Cl⁻', 13, 'bold', '#222'))
+    for k in range(3):
+        o.append(_bolita(70 + k * 42, 175, 'Na⁺', AZ, 16) + _bolita(91 + k * 42, 215, 'Cl⁻', VE, 16))
+    o.append(t(130, 250, 'el agua las separa: iones sueltos', 10.5, 'normal', '#333'))
+    o.append(t(360, 122, 'H⁺ = un protón suelto', 12.5, 'bold', MO))
+    o.append(_bolita(320, 175, 'H', '#777', 15))
+    o.append(flechita(340, 175, 380, 175))
+    o.append(_bolita(405, 175, 'H⁺', RO, 15))
+    o.append(t(360, 215, 'un H que ha perdido', 10.5, 'normal', '#333'))
+    o.append(t(360, 230, 'su único electrón', 10.5, 'normal', '#333'))
+    o.append(t(590, 122, 'En agua, el H⁺ va pegado', 12.5, 'bold', MO))
+    o.append(t(590, 140, 'H⁺ + H₂O → H₃O⁺', 13, 'bold', '#222'))
+    o.append(_bolita(545, 180, 'H₃O⁺', RO, 20) + _bolita(640, 180, 'OH⁻', AZ, 20))
+    o.append(t(545, 218, 'ion hidronio', 10.5, 'bold', RO) + t(640, 218, 'ion hidróxido', 10.5, 'bold', AZ))
+    o.append(t(590, 240, '«H⁺» y «H₃O⁺» se usan', 10.5, 'normal', '#333'))
+    o.append(t(590, 254, 'como si fueran lo mismo', 10.5, 'normal', '#333'))
+    o.append(caja(30, 272, 660, 46, ['H₃O⁺ = lo que hace ÁCIDA una disolución (el limón, el vinagre).',
+                                     'OH⁻ = lo que hace BÁSICA una disolución (la lejía, el jabón). Juntos se anulan: H₃O⁺ + OH⁻ → 2 H₂O.'], VE, '#f2fbf2'))
+    return fig(330, ''.join(o))
+
+
+D['Z10_iones'] = Z10_iones
+
+
+def Z10_pasamanos():
+    o = [numero(16, 22, 1, 'Ácido = el que DA un H⁺ · Base = la que lo COGE (como pasarse una pelota)')]
+    filas = [('ÁCIDO en agua', 'HA', 'H₂O', 'A⁻', 'H₃O⁺', 'el ácido le da su H⁺ al agua → aparece H₃O⁺ → ácida', RO),
+             ('BASE en agua', 'NH₃', 'H₂O', 'NH₄⁺', 'OH⁻', 'la base le quita un H⁺ al agua → queda OH⁻ → básica', AZ)]
+    for k, (tit, a, b, c, d, pie, col) in enumerate(filas):
+        y = 95 + k * 130
+        o.append(t(80, y + 4, tit, 12.5, 'bold', col))
+        o.append(_bolita(200, y, a, '#555', 20) + t(235, y + 5, '+', 16, 'bold', '#222') + _bolita(270, y, b, '#555', 20))
+        o.append(flechita(305, y, 400, y, col, 2.6))
+        o.append(_bolita(440, y, c, '#555', 20) + t(475, y + 5, '+', 16, 'bold', '#222') + _bolita(510, y, d, col, 22))
+        ox, ex = (200, 270) if k == 0 else (270, 200)
+        o.append(f"<path d='M{ox} {y-22} Q{(ox+ex)/2} {y-50} {ex} {y-24}' fill='none' stroke='{col}' stroke-width='2' stroke-dasharray='4 3' marker-end='url(#pta)'/>")
+        o.append(t((ox + ex) / 2, y - 48, 'H⁺', 11, 'bold', col))
+        o.append(t(360, y + 44, pie, 11.5, 'bold', '#333'))
+    o.append(caja(30, 336, 660, 64, ['A⁻ = lo que queda del ácido sin su H⁺ («base conjugada»: podría volver a cogerlo).',
+                                     'NH₄⁺ = la base con el H⁺ que ha cogido («ácido conjugado»: podría volver a soltarlo).',
+                                     'Conjugado = «su pareja»: se diferencian solo en UN H⁺.'], MO))
+    return fig(412, ''.join(o))
+
+
+D['Z10_pasamanos'] = Z10_pasamanos
+
+
+def Z10_ph():
+    o = [numero(16, 22, 1, 'El pH: cuenta los «ceros» de la concentración de H₃O⁺')]
+    filas = [('0,1', '10⁻¹', '1', 'ácido muy fuerte'), ('0,01', '10⁻²', '2', 'limón'), ('0,001', '10⁻³', '3', 'vinagre'),
+             ('0,0000001', '10⁻⁷', '7', 'agua pura (neutra)'), ('0,00000000001', '10⁻¹¹', '11', 'amoníaco de limpiar'), ('0,0000000000001', '10⁻¹³', '13', 'lejía')]
+    for xx, h in zip((150, 330, 440, 580), ('[H₃O⁺] (M)', 'potencia', 'pH', 'ejemplo')):
+        o.append(t(xx, 54, h, 12, 'bold', MO))
+    for i, (a, b, c, d) in enumerate(filas):
+        y = 78 + i * 22
+        col = RO if int(c) < 7 else (VE if c == '7' else AZ)
+        o.append(t(150, y, a, 12, 'normal', '#222') + t(330, y, b, 12.5, 'bold', '#222') + t(440, y, c, 13, 'bold', col) + t(580, y, d, 11.5, 'normal', '#333'))
+    x0, y0, w = 60, 240, 600
+    for i in range(140):
+        p = i / 10
+        r = int(230 - 120 * p / 14); g = int(80 + 100 * (1 - abs(p - 7) / 7)); b = int(60 + 150 * p / 14)
+        o.append(f"<rect x='{x0 + p / 14 * w:.1f}' y='{y0}' width='{w/140+.6:.1f}' height='18' fill='rgb({r},{g},{b})'/>")
+    for p in range(0, 15):
+        o.append(t(x0 + p / 14 * w, y0 + 34, str(p), 10.5, 'bold' if p == 7 else 'normal', '#333'))
+    o.append(t(x0 + 3 / 14 * w, y0 - 8, '← ÁCIDO (pH < 7): mucho H₃O⁺', 11, 'bold', RO))
+    o.append(t(x0 + 11 / 14 * w, y0 - 8, 'BÁSICO (pH > 7): poco H₃O⁺ →', 11, 'bold', AZ))
+    o.append(caja(30, 290, 660, 80, ['pH = −log[H₃O⁺]: el «menos» es para que salga positivo (10⁻³ → pH 3).',
+                                     'OJO: más pH = MENOS ácido. Cada unidad de pH = 10 veces menos H₃O⁺.',
+                                     'Con números no redondos, la calculadora: [H₃O⁺] = 2,0·10⁻⁵ M → pH = −log(2,0·10⁻⁵) = 4,70.',
+                                     'Al revés: pH 4,70 → [H₃O⁺] = 10^(−4,70) = 2,0·10⁻⁵ M.'], MO))
+    return fig(382, ''.join(o))
+
+
+D['Z10_ph'] = Z10_ph
+
+
+def Z10_salas():
+    o = [numero(16, 22, 1, 'Fuerte o débil: las salas del Tema 9 (100 moléculas de ácido en el vaso)')]
+    for k, (tit, sin, rotas, ida, vuelta, pie, col) in enumerate((
+            ('ÁCIDO FUERTE (HCl)', 0, 100, 'pasan TODAS', 'no vuelve ninguna', 'se rompe el 100 %: [H₃O⁺] = c', RO),
+            ('ÁCIDO DÉBIL (acético)', 99, 1, 'pasan pocas', 'casi todas vuelven', 'se rompe ~1 %: hay que usar la Ka', AZ))):
+        y = 60 + k * 175
+        o.append(t(360, y, tit, 13, 'bold', col))
+        for j, (n, nombre, c2) in enumerate(((sin, 'sin romper (HA)', '#888'), (rotas, 'rotas (A⁻ + H₃O⁺)', col))):
+            x = 60 + j * 430
+            o.append(f"<rect x='{x}' y='{y+14}' width='170' height='96' rx='10' fill='#fbfdff' stroke='{GLASS}' stroke-width='2'/>")
+            o.append(t(x + 85, y + 128, f'{nombre}: {n}', 11.5, 'bold', c2))
+            rnd = random.Random(k * 7 + j)
+            cells = [(i, jj) for jj in range(7) for i in range(12)]
+            rnd.shuffle(cells)
+            for (i, jj) in cells[:min(n, 84)]:
+                o.append(f"<circle cx='{x+12+i*13.3:.1f}' cy='{y+26+jj*12.5:.1f}' r='4.3' fill='{c2}'/>")
+        o.append(flechita(245, y + 48, 475, y + 48, col, 3))
+        o.append(t(360, y + 40, ida, 11, 'bold', col))
+        if k == 1:
+            o.append(flechita(475, y + 80, 245, y + 80, '#555', 2.2))
+        o.append(t(360, y + 96 if k else y + 80, vuelta, 11, 'bold', '#555'))
+        o.append(t(360, y + 128 if False else y + 145, pie, 11.5, 'bold', MO))
+    o.append(caja(30, 400, 660, 46, ['Fuerte: flecha de solo ida (→), no hay equilibrio. Débil: ida y vuelta (⇌), un equilibrio del Tema 9',
+                                     'con su K, que aquí se llama Ka (de «ácido»). Ka pequeña = se rompe poco.'], VE, '#f2fbf2'))
+    return fig(458, ''.join(o))
+
+
+D['Z10_salas'] = Z10_salas

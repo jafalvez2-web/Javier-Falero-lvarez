@@ -29,6 +29,8 @@ En ácido-base **todo** se entiende si te imaginas **el vaso con los iones dentr
 
 ### Cómo usar este documento
 
+**Si no tienes base de química, empieza por el Paso 0 del Tipo A** (y, antes, por el Paso 0 y el Paso 1 del Tipo A del Tema 9, el de las dos salas): explica desde cero qué es un ion, qué hacen un ácido y una base, qué es el pH y qué es «débil».
+
 **Aquí no hay un bloque de teoría que estudiar solo.** La teoría de las 39 diapositivas está **repartida dentro de los problemas**: la aprendes justo cuando la necesitas para resolver algo.
 
 1. **Ve tipo por tipo (A, B, C, D).** Cada tipo empieza con:
@@ -52,11 +54,12 @@ En ácido-base **todo** se entiende si te imaginas **el vaso con los iones dentr
 
 | Teoría (diapositivas) | Dónde la aprendes |
 |---|---|
-| Arrhenius, Brønsted, Kw y pH (diap. 3-10) | **Tipo A**, Paso 0 (con el NH₃ y el pH de P10-5) |
-| Fuerza: fuertes y débiles, Ka, Kb, α (diap. 11-16) | **Tipo A**, Pasos 1-3 |
+| ⚠️ Desde cero: iones, H⁺ y H₃O⁺, ácido = da H⁺ y base = lo coge, Kw, pH contando ceros (diap. 3-10) | **Tipo A**, Paso 0 |
+| Fuerza: fuertes y débiles con las salas del Tema 9, Ka, Kb, pKa, α (diap. 11-16) | **Tipo A**, Pasos 1-3 |
 | Polipróticos e hidrólisis de sales (diap. 17-20) | **Tipo A**, Pasos 4-5 |
 | Lewis (diap. 21-22) | **Tipo A**, al final («lo que cae de teoría y no sale en los problemas») |
-| Ion común, tampón, Henderson-Hasselbalch, capacidad e intervalo, tampones fisiológicos (diap. 23-30) | **Tipo B**, Paso 6 |
+| Qué es un tampón y de dónde sale Henderson-Hasselbalch (diap. 24-25) | **Tipo B**, Paso 0 |
+| Ion común, capacidad e intervalo, tampones fisiológicos (diap. 23-30) | **Tipo B**, Paso 6 |
 | Cómo se prepara un tampón (diap. 26-27) | **Tipo C**, Paso 6 («las seis maneras») |
 | Indicadores y curvas de valoración (diap. 31-38) | **Tipo D** |
 
