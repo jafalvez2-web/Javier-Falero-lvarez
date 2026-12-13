@@ -1,7 +1,8 @@
 """Tema 9 · Equilibrio químico, con planteamientos en flechas (como Tema7_Planteamientos.pdf).
 
 Fuentes: herramientas/fuentes_md/tema9_planteamientos/*.md (en orden alfabético):
-  00_intro.md, 10_teoria.md (teoría + preguntas de teoría de examen), 20_problemas_AB.md y
+  00_intro.md (la teoría va DENTRO de cada tipo y cada pregunta de teoría de examen detrás
+  del problema que la ilustra), 20_problemas_AB.md y
   30_problemas_CD.md (P9-1…P9-12 por tipo, cada tipo con «lo que necesitas saber» y su
   historia momento a momento).
 @@SEM4_A2@@, @@SEM4_A3@@ y @@SEM4_A4@@ se sustituyen por los problemas del Seminario 4.

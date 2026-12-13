@@ -738,3 +738,101 @@ def TD_extraccion():
 for _k, _f in (('TA_pelicula', TA_pelicula), ('TA_K', TA_K), ('TA_parciales', TA_parciales), ('TB_columpio', TB_columpio),
                ('TC_vapor', TC_vapor), ('TC_receta', TC_receta), ('TD_extraccion', TD_extraccion)):
     D[_k] = _f
+
+
+# ======================================================================== PREGUNTAS DE TEORÍA (Q9_*)
+def _graf(x0, y0, w, h, titulo, curvas, kp_txt, ok):
+    """curvas = [(nombre, color, p0, pf)] · acercamiento exponencial; eje P de 0 a 2,2 atm"""
+    o = [t(x0 + w / 2, y0 - h - 22, titulo, 11.5, 'bold', VE if ok else RO)]
+    o.append(ejes(x0, y0, w, h, 'tiempo', 'P (atm)'))
+    sy = h / 2.3
+    for v in (1, 2):
+        o.append(f"<line x1='{x0-4}' y1='{y0-v*sy:.1f}' x2='{x0}' y2='{y0-v*sy:.1f}' stroke='#444'/>" + t(x0 - 8, y0 - v * sy + 4, str(v), 10, 'normal', '#444', 'end'))
+    for nom, col, p0, pf in curvas:
+        pts = []
+        for i in range(41):
+            s = i / 40
+            p = pf + (p0 - pf) * math.exp(-6 * s)
+            pts.append(f"{x0 + 4 + s * (w - 30):.1f},{y0 - p * sy:.1f}")
+        o.append(f"<polyline points='{' '.join(pts)}' fill='none' stroke='{col}' stroke-width='2.6'/>")
+        dy = 14 if (nom == 'SO₂' and abs(pf - 1) < .01) else -6
+        o.append(t(x0 + w - 22, y0 - pf * sy + dy, f'{nom} {pf:.2f}'.replace('.', ','), 10, 'bold', col, 'start'))
+    o.append(t(x0 + w / 2, y0 + 36, kp_txt, 11, 'bold', VE if ok else RO))
+    return ''.join(o)
+
+
+def Q9_grafico():
+    o = [t(FW / 2, 20, 'T9-1.1 · 2 SO₂ + O₂ ⇌ 2 SO₃ (Kp = 4,5): la tabla del Tipo A, dibujada', 12.5, 'bold', MO)]
+    o.append(_graf(60, 250, 260, 180, 'Gráfico 1: SÍ ✓', [('SO₂', AZ, 2, .84), ('O₂', RO, 1, .42), ('SO₃', VE, 0, 1.16)],
+                   '1,16² / (0,84²·0,42) = 4,5 ✓', True))
+    o.append(_graf(420, 250, 260, 180, 'Gráfico 3: NO ✗', [('SO₂', AZ, 2, 1), ('O₂', RO, 2, 1.5), ('SO₃', VE, 0, 1)],
+                   '1² / (1²·1,5) = 0,67 ≠ 4,5 ✗', False))
+    o.append(caja(40, 305, 640, 62, ['① ¿Cambian como dice la reacción? SO₂ baja 2y · O₂ baja y · SO₃ sube 2y (fila del CAMBIO)',
+                                     '② ¿Se cumple la K donde se aplanan? (fila del EQUILIBRIO) · inicio 2 y 1 atm → y = 0,58'], MO))
+    return fig(380, ''.join(o))
+
+
+def Q9_volumen():
+    """P9-4 (Kc = 0,570, 454 K): aprieto, meto He a V fijo, aflojo (o globo)"""
+    CB, B2, CO = [GR, NA, NA], [NA, NA], [GR, RO]
+    o = [t(FW / 2, 20, 'El equilibrio del P9-4 (COBr₂ ⇌ Br₂ + CO, Kc = 0,570): ¿qué pasa si toco el VOLUMEN?', 12.5, 'bold', MO)]
+    paneles = [('Equilibrio (1 L)', 1.0, [(CB, 3), (B2, 4), (CO, 4)], ['α = 57 %', 'Br₂ 0,428 · COBr₂ 0,322']),
+               ('Aprieto a 0,5 L', .62, [(CB, 4), (B2, 3), (CO, 3)], ['← α = 45 %', 'Br₂ 0,341 · COBr₂ 0,409']),
+               ('Meto He (1 L, rígido)', 1.0, [(CB, 3), (B2, 4), (CO, 4), ([GR], 7)], ['NO se mueve', 'α = 57 %']),
+               ('Aflojo a 2 L (o globo)', 1.35, [(CB, 2), (B2, 5), (CO, 5)], ['→ α = 69 %', 'Br₂ 0,516 · COBr₂ 0,234'])]
+    x = 12
+    for i, (tit, esc, mols, pies) in enumerate(paneles):
+        w, h = 130 * esc ** .5 + 20, 125 * esc ** .5
+        y = 232 - h
+        o.append(momento_t(x, 48, i + 1, tit, 11))
+        o.append(recipiente(x, y, w, h, mols, 60 + i))
+        for q, l in enumerate(pies):
+            o.append(t(x + w / 2, 252 + q * 15, l, 10.5, 'bold' if q == 0 else 'normal', MO if q == 0 else '#222'))
+        x += w + 34 if i < 3 else 0
+    o.append(leyenda_mol(20, 300, [(CB, 'COBr₂'), (B2, 'Br₂'), (CO, 'CO'), ([GR], 'He (inerte)')]) + t(560, 300, 'cada molécula ≈ 0,1 mol', 10.5, 'normal', '#444'))
+    o.append(caja(30, 316, 660, 80, ['1 mol de gas a la izquierda, 2 a la derecha · Kc = n(Br₂)·n(CO) / (n(COBr₂)·V)',
+                                     'Aprieto (V baja) → Q sube por encima de K → ← hacia MENOS moles de gas',
+                                     'Aflojo o globo (V sube) → Q baja → → hacia MÁS moles de gas · He a V fijo: Q no cambia'], VE, '#f2fbf2'))
+    return fig(408, ''.join(o))
+
+
+def Q9_valvula():
+    C2 = [GR, RO, RO]
+    o = [t(FW / 2, 20, 'CaCO₃ (s) ⇌ CaO (s) + CO₂ (g) · Kp = P(CO₂): quitar un producto (T9-5.11 y T9-5.7 iv)', 12.5, 'bold', MO)]
+    frames = [('Equilibrio', 8, 'CaCO₃ (s)', '#e8e2d0', ['P(CO₂) = Kp']),
+              ('Abro unos segundos', 3, 'CaCO₃ (s)', '#e8e2d0', ['se escapa CO₂: P(CO₂) < Kp', 'Q < K → derecha']),
+              ('Cierro: nuevo equilibrio', 8, 'menos CaCO₃', '#f1eee6', ['P(CO₂) = Kp otra vez', 'más CaO, menos CaCO₃'])]
+    for i, (tit, n, sol, col, pies) in enumerate(frames):
+        x = 20 + i * 240
+        o.append(momento_t(x, 48, i + 1, tit, 11.5))
+        o.append(recipiente(x, 70, 170, 150, [(C2, n)], 70 + i, solido=(sol, col)))
+        for q, l in enumerate(pies):
+            o.append(t(x + 85, 242 + q * 15, l, 10.5, 'bold' if q == 0 else 'normal', MO if q == 0 else '#222'))
+        if i < 2:
+            o.append(flechita(x + 178, 145, x + 232, 145))
+    o.append(caja(30, 285, 660, 62, ['Si la dejo ABIERTA (T9-5.7 iv), el CO₂ se va siempre: nunca llega a Q = K → se descompone TODO.',
+                                     'Añadir o quitar CaO o CaCO₃ (sólidos) → no se mueve: no están en la K.'], VE, '#f2fbf2'))
+    return fig(360, ''.join(o))
+
+
+def Q9_cobalto():
+    o = [t(FW / 2, 20, 'T9-5.10 · [Co(H₂O)₆]²⁺ (rosa) + 4 Cl⁻ ⇌ CoCl₄²⁻ (azul) + 6 H₂O · ΔH° > 0', 12.5, 'bold', MO)]
+    tubos = [('Al principio', '#8e2a4f', 'burdeos', 'mitad y mitad'), ('(i) Caliento', '#2f5fc0', 'AZUL', 'gasta calor →'),
+             ('(ii) + NaCl', '#2f5fc0', 'AZUL', 'más Cl⁻ → lo gasta →'), ('(iii) + AgNO₃', '#e58fb4', 'ROSA', '← le roban el Cl⁻')]
+    for i, (tit, col, nom, nota) in enumerate(tubos):
+        x = 60 + i * 170
+        o.append(t(x + 25, 50, tit, 11.5, 'bold', MO))
+        o.append(f"<path d='M{x} 65 V185 A25 25 0 0 0 {x+50} 185 V65' fill='none' stroke='{GLASS}' stroke-width='2.4'/>")
+        o.append(f"<path d='M{x+2} 100 V185 A23 23 0 0 0 {x+48} 185 V100 Z' fill='{col}' opacity='.9'/>")
+        if i == 3:
+            for k in range(7):
+                o.append(bola(x + 10 + (k * 13) % 32, 198 - (k % 3) * 5, 'white', 3.4))
+            o.append(t(x + 25, 245, 'precipitado blanco: AgCl', 9.5, 'normal', '#444'))
+        o.append(t(x + 25, 228, nom, 12, 'bold', col))
+        o.append(t(x + 25, 262, nota, 10, 'bold', '#444'))
+    o.append(caja(30, 280, 660, 46, ['El COLOR te dice hacia dónde va: azul = derecha · rosa = izquierda'], MO))
+    return fig(338, ''.join(o))
+
+
+for _k, _f in (('Q9_grafico', Q9_grafico), ('Q9_volumen', Q9_volumen), ('Q9_valvula', Q9_valvula), ('Q9_cobalto', Q9_cobalto)):
+    D[_k] = _f

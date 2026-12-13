@@ -16,6 +16,8 @@ Este es el tipo base del tema: aquí se aprende **qué es un equilibrio, qué es
 
 **Imagínatelo:** una escalera mecánica de bajada por la que alguien sube andando a la misma velocidad: se mueve todo el rato, pero se queda en el mismo escalón. En el equilibrio **la reacción no se para** (por eso se llama **dinámico**): lo que se forma en un sentido se deshace en el otro al mismo ritmo.
 
+**Lo que dicen las diapositivas 3-4** (síntesis del metanol): al principio solo va la reacción **directa** (→), y rápida; en cuanto hay algo de producto empieza la **inversa** (←); la directa se frena y la inversa se acelera hasta que **las dos velocidades se igualan**. Se escribe con **doble flecha** ⇌. **Ojo:** en el equilibrio las concentraciones son **constantes**, no **iguales**, y dependen de lo que pusiste al principio.
+
 #### Paso 2 · La película: inicio → reacciona → equilibrio
 
 Todo problema de equilibrio es esta película. Mira el ejemplo: meto 10 mol de N₂O₄ en un recipiente de 1 L.
@@ -47,6 +49,20 @@ $$K_c = \dfrac{[G]^g\,[H]^h}{[A]^a\,[B]^b}$$
 
 **Qué te dice su valor** (diap. 9): K muy grande → casi todo son productos («va casi hasta el final»); K muy pequeña → casi todo son reactivos («casi no reacciona»).
 
+[[IMG img/t9_T_valorK.svg 100%]]
+
+Los valores de K de las reacciones químicas suelen estar entre **10⁻¹⁰ y 10¹⁰** (diap. 9). Y el ejemplo de la diapositiva de por qué el sólido no entra: en C (s) + O₂ (g) ⇌ CO₂ (g), **Kp = P(CO₂)/P(O₂)**. Por mucho carbón que eches, sigue siendo carbón puro: su «concentración» no cambia.
+
+**La K depende de cómo escribas la reacción** (diap. 6):
+
+[[IMG img/t9_T_K.svg 100%]]
+
+- Si **doblas** los coeficientes, la K se eleva **al cuadrado**.
+- Si le **das la vuelta**, la K pasa a ser **1/K**.
+- Si **sumas** dos reacciones, **multiplicas** sus K.
+
+Ejemplo de la diapositiva: 2 N₂O + O₂ → 4 NO sale de sumar (2 N₂O → 2 N₂ + O₂) y **dos veces** (N₂ + O₂ → 2 NO), así que **K = K(a)·K(b)²**. ⚠️ La K de verdad (la **termodinámica**) usa **actividades** (a = γ·[ ], la del Tema 8) y por eso **no tiene unidades**; con γ = 1 (ideal) es la Kc.
+
 #### Paso 4 · Kc o Kp: concentraciones o presiones
 
 Con gases, en lugar de concentraciones se pueden usar **presiones parciales** (lo que empuja cada gas). Eso es la **Kp** (diap. 7).
@@ -61,6 +77,8 @@ $$K_p = K_c\,(R\,T)^{\Delta n}$$
 
 **Ejemplo:** N₂O₄ ⇌ 2 NO₂ tiene Δn = 2 − 1 = 1, así que Kp = Kc·(R·T). Si Δn = 0 (como en N₂ + O₂ ⇌ 2 NO), **Kp = Kc**.
 
+[[IMG img/t9_T_Kp.svg 100%]]
+
 #### Paso 5 · α, el grado de disociación
 
 > **α = qué fracción de lo que puse se ha roto.**
@@ -68,6 +86,18 @@ $$K_p = K_c\,(R\,T)^{\Delta n}$$
 [[IMG img/t9_T_alfa.svg 100%]]
 
 Si pongo 10 y se rompen 3, α = 3/10 = 0,30 (30 %). Con α, la fila del cambio es «se rompe c₀·α» y queda «c₀·(1 − α)».
+
+#### Paso 6 · Los 7 pasos de la diapositiva 17 (son la película escrita)
+
+[[IMG img/t9_T_pasos.svg 100%]]
+
+1. **Ajustar** la reacción. 2. **Condiciones iniciales**. 3. **Sentido del cambio** (Q frente a K). 4. Llamar **x** a lo que cambia. 5. **La tabla** (equilibrio en función de x). 6. **La expresión de K**. 7. **Resolver** x.
+
+**El ejemplo de las diapositivas 18-19:** 0,0240 mol de N₂O₄ en 0,372 L a 25 °C. Inicio 0,0240 y 0; cambio −x y +2x; equilibrio 0,0240 − x y 2x:
+
+$$K_c = \dfrac{\left(\dfrac{2x}{0{,}372}\right)^2}{\dfrac{0{,}0240 - x}{0{,}372}} \quad\Rightarrow\quad x = 3{,}00\cdot 10^{-3}\ \text{mol} \quad\Rightarrow\quad n(\text{N}_2\text{O}_4) = 0{,}0210\ \text{mol}$$
+
+⚠️ **Errata de la diapositiva 18:** pone K = 4,61·10³, pero con su propia solución sale **4,61·10⁻³** (0,01613²/0,05645). **Cuidado:** si la tabla está en moles, divide entre V **dentro** de la K, como hace la diapositiva.
 
 **Recuerda en tres líneas:**
 1. Película: **inicio + cambio = equilibrio** (el cambio, con los números de la reacción).
@@ -256,6 +286,38 @@ RESULTADO: **Kp ≈ 2,1·10⁻³** (K pequeña: a 2500 K solo se forma un poco d
 - **Si Δn = 0, la presión (y el volumen) se van de la K:** Kp = Kc y puedes usar moles o fracciones molares directamente.
 - **Un dato del equilibrio (%, α, una presión) → saco x → K.**
 
+<div class="preg-aviso">🎓 <b>Pregunta de teoría de examen</b> · sale de lo que acabas de hacer</div>
+
+Acabas de hacer dos tablas de equilibrio (P9-1 y P9-2): la fila del **cambio** sigue la reacción ajustada, y la del **equilibrio** cumple la K. Esta pregunta te da la tabla **dibujada** y te pide comprobar justo esas dos cosas.
+
+[[IMG img/t9_Q9_grafico.svg 100%]]
+
+##### T9-1.1 · Segundo parcial, 19 de enero de 2012 (ej. 1d) · ¿Qué gráfico es correcto?
+
+[[SOL|Enunciado (PDF de exámenes; no trae solución)| 21:300-478]]
+
+**Lo que te preguntan:** te dan tres gráficas de cómo cambian con el tiempo las presiones de SO₂, O₂ y SO₃ hasta llegar al equilibrio, y tienes que decir cuál puede ser verdad para 2 SO₂ + O₂ ⇌ 2 SO₃ con Kp = 4,5.
+
+**Respuesta: el gráfico 1 (el de la izquierda).**
+
+**Cómo leer cada gráfica:** cada línea es la presión de un gas. Al principio (izquierda) cambian; cuando se vuelven **planas**, se ha llegado al equilibrio. Para saber si una gráfica es posible hay que mirar **dos cosas**.
+
+**① ¿Cambian en la proporción de la reacción?** (es el momento «reacciona»). La reacción dice: por cada **2** de SO₂ que se gastan, se gasta **1** de O₂ (la **mitad**) y se forman **2** de SO₃. Así que lo que baja el O₂ tiene que ser **la mitad** de lo que baja el SO₂, y lo que sube el SO₃ tiene que ser **igual** a lo que baja el SO₂.
+- **Gráfico 2:** el SO₂ y el O₂ empiezan en 2 y el **O₂ baja más que el SO₂**. Imposible: el O₂ tiene que bajar la mitad. ✗
+- **Gráfico 3:** el SO₂ baja 1 (de 2 a 1), el O₂ baja 0,5 (de 2 a 1,5) y el SO₃ sube 1. La proporción está bien ✓, pero falta la segunda comprobación.
+- **Gráfico 1:** el SO₂ empieza en 2 y el O₂ en 1. El SO₂ baja ≈ 1,2, el O₂ ≈ 0,6 y el SO₃ sube ≈ 1,2 ✓.
+
+**② ¿Se cumple la K al final?** (es el momento «equilibrio»). Con las presiones de la parte plana:
+
+$$K_p = \dfrac{P_{SO_3}^2}{P_{SO_2}^2\cdot P_{O_2}}$$
+
+- **Gráfico 3:** 1² / (1²·1,5) = 0,67. No es 4,5 ✗. Esa gráfica se para antes de tiempo: aún tendría que seguir formando SO₃.
+- **Gráfico 1:** hago la tabla empezando con 2 y 1 atm (se gastan 2y de SO₂ e y de O₂, y se forman 2y de SO₃) y busco la y que da 4,5. Sale y ≈ 0,58: P(SO₃) = 1,16, P(SO₂) = 0,84 y P(O₂) = 0,42 → 1,16²/(0,84²·0,42) = 4,5 ✓. Justo lo que se ve en el gráfico 1.
+
+**Lo que tienes que llevarte:** una gráfica de equilibrio se comprueba con **la estequiometría** (cuánto cambia cada uno) y con **la K** (dónde se para).
+
+<div class="newpage"></div>
+
 ## Tipo B · Perturbar un equilibrio: la K no cambia
 
 **Cómo reconocerlo:** parte de un **sistema ya en equilibrio** y se **añade o quita** algo (un reactivo, un producto). Te piden el **nuevo equilibrio**, o **cuánto añadir** para conseguir algo.
@@ -415,6 +477,62 @@ RESULTADO: **[H₂] = 0,204 M**
 - **Misma T → misma K** en los dos equilibrios.
 - **Lee qué te dan del segundo equilibrio:** aquí, lo que **queda** de CO₂, no lo que se añade. Eso fija la fila del equilibrio.
 
+<div class="preg-aviso">🎓 <b>Preguntas de teoría de examen</b> · salen de lo que acabas de hacer</div>
+
+En el P9-3 has echado un **reactivo** y has visto con la tabla cómo el equilibrio lo gasta en parte, con **la misma K**. Estas dos preguntas son lo mismo, pero **quitando** algo (el CO₂ que se escapa) o echando algo que **no está en la K** (un sólido). Piensa siempre: **¿cambia Q? Si cambia, ¿hacia dónde vuelve a valer K?**
+
+[[IMG img/t9_Q9_valvula.svg 100%]]
+
+##### T9-5.11 · Primera convocatoria, 1 de febrero de 2017 (ej. 1d) · CaCO₃ con válvula
+
+<div class="enun" markdown="1">
+En un recipiente cerrado que dispone de una válvula de salida se establece el equilibrio a 1000 °C: CaCO₃ (s) ⇌ CaO (s) + CO₂ (g) (ΔH > 0). ¿Hacia dónde se desplaza el equilibrio si se añade CaO? ¿Y si se abre la válvula durante unos segundos?
+</div>
+
+**Lo que te preguntan:** en CaCO₃ (s) ⇌ CaO (s) + CO₂ (g), en un recipiente con válvula, ¿qué pasa si añado CaO? ¿Y si abro la válvula unos segundos?
+
+**Antes de nada:** Kp = P(CO₂).
+
+**Respuesta:**
+- **Añadir CaO → no se mueve.** Es sólido, no entra en la K: la P(CO₂) sigue valiendo Kp.
+- **Abrir la válvula unos segundos → derecha.** Momento a momento:
+    1. Abro: se escapa parte del CO₂. Su presión **baja** por debajo de Kp.
+    2. Cierro: el sistema ya no está en equilibrio (Q < K). Se descompone más CaCO₃ y suelta CO₂: va a la **derecha**.
+    3. Para cuando la P(CO₂) vuelve a valer **exactamente Kp** (la temperatura no ha cambiado).
+    4. Al final: **la misma P(CO₂)** que antes, pero **menos CaCO₃ y más CaO** (el CO₂ que se escapó ha salido, en el fondo, del CaCO₃).
+
+**Diferencia con el T9-5.7 iv):** allí el recipiente se queda **abierto** y la reacción no para nunca. Aquí se abre unos segundos y se vuelve a cerrar, así que se llega a un **nuevo equilibrio**.
+
+##### T9-5.13 · Prácticas: Primera convocatoria, 5 de febrero de 2018 (ej. 2) y Primera convocatoria, 12 de febrero de 2021 (ej. 2) · Cromato y dicromato
+
+<div class="enun" markdown="1">
+Escribe las reacciones implicadas en el equilibrio cromato–dicromato tanto en medio ácido como en básico. Indica cuál será el comportamiento de una disolución de cromato potásico al añadir primero NaOH 1 M y luego HCl 1 M. ¿Y si partes de una disolución de dicromato potásico? (2021: si se parte de cromato y se añade ácido, ¿qué colores se esperan?)
+</div>
+
+**Lo que te preguntan:** las reacciones del equilibrio cromato–dicromato en ácido y en básico, y qué color se ve si a cromato (o a dicromato) le añades primero NaOH y luego HCl.
+
+⚠️ Es de las prácticas de laboratorio, no de las diapositivas.
+
+**Respuesta.** Es **un solo equilibrio**, y lo mueve la cantidad de H⁺:
+
+**Reacción** 2 CrO₄²⁻ (amarillo) + 2 H⁺ → Cr₂O₇²⁻ (naranja) + H₂O (en medio ácido) · Cr₂O₇²⁻ (naranja) + 2 OH⁻ → 2 CrO₄²⁻ (amarillo) + H₂O (en medio básico)
+
+**Cómo pensarlo:**
+- El **H⁺** es un **reactivo** para pasar de cromato a dicromato. Si añado ácido (HCl, más H⁺), va hacia el **dicromato: naranja**.
+- El **OH⁻** se come los H⁺ (forma agua). Quitar H⁺ hace que vaya hacia el **cromato: amarillo**.
+
+**Momento a momento:**
+- **Cromato (amarillo):**
+    1. + NaOH: ya está del lado del cromato; quitar H⁺ no cambia nada → **sigue amarillo**.
+    2. + HCl: el ácido neutraliza primero el NaOH, y cuando sobra H⁺ va hacia el dicromato → **naranja**.
+- **Dicromato (naranja):**
+    1. + NaOH: el OH⁻ quita H⁺ → hacia el cromato → **amarillo**.
+    2. + HCl: vuelven a sobrar H⁺ → **naranja** otra vez.
+
+**2021 (cromato + ácido):** se pasa del **amarillo al naranja**.
+
+**Lo que demuestra:** el equilibrio es **reversible**: puedes ir y volver tantas veces como quieras cambiando la cantidad de H⁺.
+
 ##### P9-4 · Seminario 4, grupo A (problema 4) · COBr₂ ⇌ Br₂ + CO: ¿cuánto Br₂ para que α sea del 50 %?
 
 [[IMG img/t9_P9-4.svg 100%]]
@@ -434,5 +552,166 @@ RESULTADO: **[H₂] = 0,204 M**
 - **Momento 4:** equilibrio 2: el COBr₂ roto (respecto al inicial) es solo el 50 %. **Misma Kc.**
 
 @@SEM4_A4@@
+
+#### Le Châtelier con el VOLUMEN, hecho con los números del P9-4 (diap. 13-14)
+
+Hasta aquí has echado sustancias. La otra cosa que preguntan **muchísimo** en teoría es **qué pasa si cambio el volumen o meto un gas que no reacciona**. Lo vemos con el equilibrio que acabas de resolver: COBr₂ ⇌ Br₂ + CO, Kc = 0,570, con 0,322 mol de COBr₂ y 0,428 de Br₂ y de CO en 1 L.
+
+[[IMG img/t9_Q9_volumen.svg 100%]]
+
+**① Escribo la Kc con moles y volumen** (cada concentración es n/V):
+
+$$K_c = \dfrac{\dfrac{n_{Br_2}}{V}\cdot\dfrac{n_{CO}}{V}}{\dfrac{n_{COBr_2}}{V}} = \dfrac{n_{Br_2}\,n_{CO}}{n_{COBr_2}}\cdot\dfrac{1}{V}$$
+
+Sobra un **1/V** porque a la derecha hay **2** moles de gas y a la izquierda **1**.
+
+**② Aprieto de 1 L a 0,5 L.** Justo al apretar, los moles aún no han cambiado: Q = 0,428²/(0,322·0,5) = 1,14, **el doble de K**. Q > K → va a la **izquierda** (el lado con **menos** moles de gas). Con la tabla (se rehacen y mol de COBr₂): (0,428 − y)² / ((0,322 + y)·0,5) = 0,570 → **y = 0,087**. Queda α = 0,341/0,750 = **45 %** (antes 57 %).
+
+**③ Meto He sin cambiar el volumen.** Los moles de COBr₂, Br₂ y CO y el volumen son los mismos: **Q no cambia** → **no se mueve**. Sube la presión total, pero la K no mira el He.
+
+**④ Aflojo a 2 L** (o meto un gas en un **globo**, que se hincha). Q = 0,428²/(0,322·2) = 0,285, **la mitad de K** → va a la **derecha** (más moles de gas). Sale α = **69 %**.
+
+[[IMG img/t9_T_lech_V.svg 100%]]
+
+**La presión se puede cambiar de tres maneras** (diap. 13), y no todas mueven el equilibrio:
+
+| Cómo cambio la presión | ¿Se mueve? |
+|---|---|
+| Añado o quito un **reactivo o producto gaseoso** | Sí: es lo del P9-3 |
+| Añado un **gas inerte** (He, N₂ si no reacciona) **sin cambiar el volumen** | **No**: las presiones parciales no cambian |
+| **Cambio el volumen** del recipiente | **Sí**: hacia el lado con **menos** moles de gas si lo reduzco |
+
+[[IMG img/t9_T_lech_inerte.svg 100%]]
+
+⚠️ El caso del **globo** (presión fija: al meter gas, el volumen crece) no está en las diapositivas, pero ha caído (T9-5.9). La clave: lo que importa no es la presión total, sino **si cambian las presiones parciales (o las concentraciones) de los gases que reaccionan**.
+
+<div class="preg-aviso">🎓 <b>Preguntas de teoría de examen</b> · salen de lo que acabas de hacer</div>
+
+**El método para TODAS** (piensa en el recipiente, como acabas de hacer con el P9-4):
+1. **¿Qué se ha tocado?** Una cantidad, el volumen o un gas inerte.
+2. **¿Afecta a algo que esté en la K?** Un **sólido** o un **líquido puro**, no. Un **gas inerte a volumen fijo**, no.
+3. Si afecta, **¿hacia dónde vuelve Q a valer K?** Con el volumen: **cuento solo los moles de GAS** de cada lado.
+
+##### T9-5.5 · Convocatoria de febrero, 6 de febrero de 2012 (ej. 1a) · SO₃: volumen y nitrógeno
+
+<div class="enun" markdown="1">
+En un recipiente cerrado se establece la reacción 2 SO₂ + O₂ ⇌ 2 SO₃ (K = 4). ¿En qué sentido se desplazará el equilibrio si: i) se aumenta la presión reduciendo el volumen del recipiente, y ii) se aumenta la presión introduciendo nitrógeno gaseoso?
+</div>
+
+**Lo que te preguntan:** en 2 SO₂ + O₂ ⇌ 2 SO₃, ¿hacia dónde va si subo la presión **de dos formas distintas**: i) apretando el recipiente, ii) metiendo N₂?
+
+**Respuesta:** i) hacia la **derecha**; ii) **no se mueve**. Subir la presión no siempre mueve el equilibrio: depende de **cómo** la subas.
+
+**i) Reduzco el volumen** (diap. 14):
+1. Gases: 2 + 1 = **3** a la izquierda, **2** a la derecha.
+2. Al apretar, todas las presiones parciales suben. El sistema intenta aliviarlo teniendo **menos moléculas de gas** → **derecha** → se forma SO₃.
+3. Con números: las concentraciones se multiplican por el mismo factor, y como arriba hay 2 y abajo 3, Q **baja** por debajo de K → avanza a la derecha.
+
+**ii) Meto N₂ con el volumen fijo** (diap. 13):
+1. El N₂ no reacciona con nadie (es **inerte**).
+2. La presión **total** sube, porque ahora hay más moléculas en el recipiente.
+3. Pero cada gas sigue teniendo **los mismos moles en el mismo volumen**: su concentración y su **presión parcial no cambian**. La K solo mira las de SO₂, O₂ y SO₃, así que **Q sigue valiendo K** → **no se mueve**.
+
+**Imagínatelo:** en una habitación con 10 personas entran 10 más que no hablan con nadie. La habitación está más llena, pero las conversaciones de los 10 primeros siguen igual.
+
+##### T9-5.1 · Segundo parcial, 18 de enero de 2011 (ej. 1c, test) · P₄ + H₂: reduzco el volumen
+
+<div class="enun" markdown="1">
+En el equilibrio P₄ (s) + 6 H₂ (g) ⇌ 4 PH₃ (g), ΔH = 21,6 kJ/mol. Si el volumen del sistema se reduce, ¿cuál es **falso**? · La cantidad de H₂ disminuye · La cantidad de PH₃ aumenta · La cantidad de P₄ disminuye · La cantidad de P₄ no cambia
+</div>
+
+**Lo que te preguntan:** en P₄ (s) + 6 H₂ (g) ⇌ 4 PH₃ (g), si reduzco el volumen, ¿cuál de las cuatro frases es **falsa**?
+
+**Respuesta: «la cantidad de P₄ no cambia» es la falsa.**
+
+**Explicado con el método** (¿qué toco?, ¿afecta a la K?, ¿hacia dónde va?):
+1. **Qué toco:** el volumen. Al hacerlo más pequeño, los gases se aprietan y su presión sube.
+2. **Hacia dónde va:** el sistema intenta bajar esa presión, y la forma de hacerlo es tener **menos moléculas de gas** (diap. 14). Cuento solo los **gases**: a la izquierda hay **6** (H₂; el P₄ es sólido y no cuenta) y a la derecha **4** (PH₃). Va hacia la **derecha**.
+3. **Qué pasa con cada uno** al ir a la derecha:
+    - el H₂ se gasta: **disminuye** (verdadera);
+    - el PH₃ se forma: **aumenta** (verdadera);
+    - el P₄ también es un reactivo y **se gasta**: **disminuye** (verdadera).
+4. Por tanto «el P₄ no cambia» es la **falsa**.
+
+**La trampa:** el P₄ es sólido y **no entra en la K**, pero eso no quiere decir que no reaccione. Si la reacción avanza hacia la derecha, se gasta P₄ como cualquier reactivo. «No entra en la K» significa que su **cantidad no afecta** al equilibrio, no que no cambie.
+
+##### T9-5.3 · Convocatoria de junio, 17 de junio de 2011 (ej. 1e, test) · NaHCO₃: reduzco el volumen
+
+<div class="enun" markdown="1">
+En el equilibrio 2 NaHCO₃ (s) ⇌ Na₂CO₃ (s) + CO₂ (g) + H₂O (g), si el volumen del sistema se reduce, ¿cuál es **falso**? · La cantidad de Na₂CO₃ disminuye · La cantidad de CO₂ disminuye · La cantidad de NaHCO₃ no varía · La cantidad de NaHCO₃ aumenta
+</div>
+
+**Lo que te preguntan:** en 2 NaHCO₃ (s) ⇌ Na₂CO₃ (s) + CO₂ (g) + H₂O (g), si reduzco el volumen, ¿cuál es **falsa**?
+
+**Respuesta: «la cantidad de NaHCO₃ no varía» es la falsa.**
+
+**Explicado paso a paso.**
+1. **Cuento los gases:** a la izquierda, **0** (solo hay un sólido); a la derecha, **2** (CO₂ y H₂O).
+2. **Reduzco el volumen:** suben las presiones del CO₂ y del H₂O. El sistema va hacia **menos gas**: la **izquierda**.
+3. **Qué pasa al ir a la izquierda:** el CO₂, el H₂O y el Na₂CO₃ reaccionan entre sí y forman NaHCO₃:
+    - el Na₂CO₃ **disminuye** (verdadera);
+    - el CO₂ **disminuye** (verdadera);
+    - el NaHCO₃ **aumenta** (verdadera).
+4. Por tanto, «el NaHCO₃ no varía» es la **falsa**.
+
+**Fíjate:** como Kp = P(CO₂)·P(H₂O) solo tiene gases, al final las presiones vuelven a sus valores de antes. Lo que cambia es **cuánto hay de cada sólido**.
+
+##### T9-5.4 · Convocatoria de febrero, 5 de diciembre de 2011 (ej. 1f, test) · KHCO₃: aumento el volumen
+
+<div class="enun" markdown="1">
+En el equilibrio 2 KHCO₃ (s) ⇌ K₂CO₃ (s) + CO₂ (g) + H₂O (g), si el volumen del sistema aumenta, ¿cuál es **falso**? · La cantidad de K₂CO₃ aumenta · La cantidad de H₂O disminuye · La cantidad de CO₂ aumenta · La cantidad de KHCO₃ disminuye
+</div>
+
+**Lo que te preguntan:** en 2 KHCO₃ (s) ⇌ K₂CO₃ (s) + CO₂ (g) + H₂O (g), si **aumento** el volumen, ¿cuál es **falsa**?
+
+**Respuesta: «la cantidad de H₂O disminuye» es la falsa.**
+
+**Explicado paso a paso.** Es la pregunta anterior al revés (es la misma reacción, con potasio).
+1. **Gases:** 0 a la izquierda, 2 a la derecha.
+2. **Aumento el volumen:** los gases tienen más sitio y sus presiones bajan. El sistema intenta recuperarlas formando **más gas**: va a la **derecha**.
+3. **Al ir a la derecha:**
+    - se forma K₂CO₃: **aumenta** (verdadera);
+    - se forma H₂O: **aumenta**, no disminuye (**falsa**);
+    - se forma CO₂: **aumenta** (verdadera);
+    - se gasta KHCO₃: **disminuye** (verdadera).
+
+**Para recordarlo:** más volumen ⟶ lado con **más** moles de gas; menos volumen ⟶ lado con **menos**.
+
+##### T9-5.9 · Segunda convocatoria, 10 de septiembre de 2015 (ej. 1d) · N₂O₄ en un globo
+
+<div class="enun" markdown="1">
+Se establece el equilibrio N₂O₄ (g) ⇌ 2 NO₂ (g) en el interior de un globo parcialmente lleno. ¿Hacia dónde se desplaza el equilibrio si se inyecta nitrógeno para terminar de inflar dicho globo? Justifica la respuesta.
+</div>
+
+**Lo que te preguntan:** en N₂O₄ (g) ⇌ 2 NO₂ (g) dentro de un **globo**, ¿hacia dónde va si meto N₂ para terminar de inflarlo?
+
+**Respuesta: hacia la derecha (se forma más NO₂).**
+
+**Explicado momento a momento.**
+1. **La trampa:** un globo **no es un recipiente rígido**. Su goma hace que la presión de dentro sea más o menos la de fuera. Si meto gas, el globo **se hincha**: lo que cambia es el **volumen**.
+2. **Meto N₂:** el N₂ no reacciona, pero ocupa sitio y el globo crece. Ahora el N₂O₄ y el NO₂ tienen **más volumen** para ellos: sus concentraciones y sus **presiones parciales bajan** (la presión total es la misma, pero ahora parte de ella la hace el N₂).
+3. **Es como aumentar el volumen:** el sistema intenta recuperar presión formando **más moléculas de gas**. Gases: 1 a la izquierda, 2 a la derecha → **derecha**, se forma NO₂ (dibujo del P9-4, más arriba).
+
+**Compáralo con el T9-5.5 ii):** en un recipiente **rígido**, meter un gas inerte **no** mueve el equilibrio, porque el volumen no cambia. En un globo **sí**, porque el volumen crece. ⚠️ Esta comparación es mía: las diapositivas solo tratan el recipiente rígido.
+
+##### T9-5.12 · Primera convocatoria, 5 de febrero de 2018 (ej. 1e) · CuO: helio y CO
+
+<div class="enun" markdown="1">
+Se establece el equilibrio 4 CuO (s) ⇌ 2 Cu₂O (s) + O₂ (g) en un recipiente cerrado a 1000 °C. ¿Hacia dónde se desplazará el equilibrio si se añade He para aumentar la presión? ¿Y si se añade CO (g) (2 CO + O₂ → 2 CO₂)?
+</div>
+
+**Lo que te preguntan:** en 4 CuO (s) ⇌ 2 Cu₂O (s) + O₂ (g), ¿hacia dónde va si añado He para subir la presión? ¿Y si añado CO, que reacciona con el O₂?
+
+**Antes de nada:** Kp = P(O₂). Solo importa la presión de oxígeno.
+
+**Respuesta:**
+- **He → no se mueve.** El helio es **inerte** (no reacciona) y el recipiente es cerrado (volumen fijo). Sube la presión total, pero la **P(O₂) no cambia**, así que Q sigue valiendo K. (Es lo mismo que el N₂ del T9-5.5 ii.)
+- **CO → derecha.** El CO no está en el equilibrio, pero **se come el O₂**:
+
+**Reacción** 2 CO (g) + O₂ (g) → 2 CO₂ (g) (el CO se come el O₂ del equilibrio)
+
+Momento a momento: al gastarse O₂, su presión baja por debajo de Kp. El equilibrio repone el O₂ que le quitan yendo a la **derecha**: se descompone más CuO en Cu₂O. Si hay mucho CO, puede acabar descomponiéndose todo el CuO.
+
+**Es el mismo truco que el AgNO₃ del cobalto (T9-5.10):** añadir algo que **reacciona con una especie del equilibrio** es como **quitar** esa especie.
 
 <div class="newpage"></div>

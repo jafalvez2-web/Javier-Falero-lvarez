@@ -17,6 +17,8 @@ Aquí aprendes **lo único que cambia la K: la temperatura** (diap. 15), y cómo
 
 **Diferencia con el tipo B:** echar o quitar sustancias mueve el equilibrio **sin cambiar la K**. La temperatura sí **cambia el número de la K**.
 
+**Y el catalizador (diap. 16):** acelera la reacción **en los dos sentidos por igual**. Se llega **antes** al equilibrio, pero es **el mismo**: ni cambia la composición ni la K.
+
 #### Paso 2 · La presión de vapor es una K
 
 Evaporar agua también es un equilibrio: H₂O (l) ⇌ H₂O (g). El líquido no entra en la K, así que **Kp = P(vapor)**: la presión de vapor **es** la constante de equilibrio.
@@ -231,6 +233,115 @@ RESULTADO: **Kp = 9,00 (427 °C) y 30,25 (459 °C) · ΔH° ≈ 161 kJ/mol**
 **Lo que tienes que llevarte:**
 - **Sólido que suelta gases:** la K es el producto de las presiones de los gases. Si salen a la vez y en la misma proporción, se reparten la presión total.
 - **Dos K a dos T → ΔH°.**
+
+<div class="preg-aviso">🎓 <b>Preguntas de teoría de examen</b> · salen de lo que acabas de hacer</div>
+
+El P9-7 era un **sólido que suelta gases al calentarlo** (NH₄Cl), con ΔH° > 0: al subir la T, la K subió de 9,00 a 30,25. Las preguntas de teoría que más caen son **exactamente ese tipo de equilibrio** (CaCO₃, NaHCO₃, CaO…) y **lo mezclan todo**: temperatura (esto, Tipo C), echar o quitar cosas y volumen (Tipo B). Ya tienes todas las piezas.
+
+**El método completo:**
+1. **¿Qué se ha tocado?** Una cantidad, el volumen, un gas inerte o **la temperatura**.
+2. **Si es la temperatura:** el calor es un reactivo (ΔH > 0) o un producto (ΔH < 0). **Cambia la K.**
+3. **Si es otra cosa:** ¿afecta a algo que esté en la K? (sólidos y gas inerte a V fijo, no). Si afecta, ¿hacia dónde vuelve Q a valer K?
+
+[[IMG img/t9_Q9_cobalto.svg 100%]]
+
+##### T9-5.6 · Segundo parcial, 15 de enero de 2013 (ej. 1a) · CaCO₃ a 1000 °C
+
+<div class="enun" markdown="1">
+En un recipiente se introduce un poco de CaCO₃ y se cierra. Al calentar a 1000 °C se establece el equilibrio CaCO₃ (s) ⇌ CaO (s) + CO₂ (g), ΔH° = 178 kJ/mol. ¿Cómo se modifica el equilibrio si: i) disminuye la temperatura; ii) aumenta la presión introduciendo N₂ (g); iii) se retira un poco de CaO (s); iv) aumenta la presión disminuyendo el volumen del recipiente?
+</div>
+
+**Lo que te preguntan:** en CaCO₃ (s) ⇌ CaO (s) + CO₂ (g), con ΔH° = 178 kJ/mol, ¿qué pasa si i) enfrío, ii) meto N₂, iii) quito CaO, iv) reduzco el volumen?
+
+**Antes de nada:** solo hay un gas, así que **Kp = P(CO₂)**. El equilibrio es «la presión de CO₂ tiene que valer Kp».
+
+**Respuesta, una a una:**
+- **i) Enfrío → izquierda, y la K baja.** La reacción es endotérmica (ΔH° > 0): hacia la derecha **gasta calor**. Si quito calor, el equilibrio va hacia el lado que lo **suelta**, la izquierda. Es el único cambio que **cambia la K**: a menos temperatura, Kp más pequeña → en el nuevo equilibrio hay **menos CO₂**.
+- **ii) Meto N₂ → no se mueve.** Volumen fijo: la P(CO₂) no cambia, así que sigue valiendo Kp.
+- **iii) Quito un poco de CaO → no se mueve.** Es sólido, no está en la K. Mientras quede algo de CaO, da igual cuánto.
+- **iv) Reduzco el volumen → izquierda.** Al apretar, la P(CO₂) sube por encima de Kp. Para bajarla, parte del CO₂ se junta con CaO y forma CaCO₃ (izquierda), hasta que la P(CO₂) **vuelve a valer Kp**. Al final, la **misma presión** de CO₂ que antes, pero **menos moles** de CO₂ (porque el volumen es menor) y más CaCO₃.
+
+##### T9-5.8 · Primera convocatoria, 6 de febrero de 2015 (ej. 1d) · CaO + CO₂ ⇌ CaCO₃
+
+<div class="enun" markdown="1">
+Si se establece en un recipiente cerrado el equilibrio CaO (s) + CO₂ (g) ⇌ CaCO₃ (s), ΔH = −177,6 kJ/mol, ¿hacia dónde se desplaza si: (i) aumenta la temperatura; (ii) disminuye la proporción CaO/CaCO₃; (iii) aumenta el volumen del recipiente?
+</div>
+
+**Lo que te preguntan:** en CaO (s) + CO₂ (g) ⇌ CaCO₃ (s), con ΔH = −177,6 kJ/mol, ¿hacia dónde va si (i) caliento, (ii) cambia la proporción de sólidos, (iii) aumento el volumen?
+
+**Antes de nada:** es la reacción del T9-5.6 **al revés**. Aquí el CO₂ es **reactivo**, así que Kp = 1/P(CO₂), y la reacción hacia la derecha es **exotérmica**.
+
+**Respuesta, una a una:**
+- **(i) Caliento → izquierda** (se suelta CO₂). Hacia la derecha la reacción **suelta** calor; si le doy calor, el equilibrio va hacia el lado que lo **gasta**, la izquierda. La K cambia (baja), y en el nuevo equilibrio hay **más** CO₂.
+- **(ii) Cambio la proporción CaO/CaCO₃ → no se mueve.** Los dos son **sólidos**: no entran en la K. Mientras haya de los dos, su proporción da igual.
+- **(iii) Aumento el volumen → izquierda.** Al tener más sitio, la P(CO₂) baja por debajo de la del equilibrio. Para recuperarla, se descompone CaCO₃ y suelta CO₂ (izquierda, el lado con **más gas**: 1 frente a 0), hasta que la P(CO₂) vuelve a su valor.
+
+**Truco:** cuando solo hay un gas, piensa siempre «¿la presión de ese gas está por encima o por debajo de la del equilibrio?». Si está por debajo, el equilibrio produce más gas; si está por encima, lo gasta.
+
+##### T9-5.7 · Segundo parcial, 14 de enero de 2014 (ej. 1a) · NaHCO₃ en el horno
+
+<div class="enun" markdown="1">
+En un recipiente se introduce un poco de NaHCO₃ y se cierra. Al calentar en un horno se establece el equilibrio 2 NaHCO₃ (s) ⇌ Na₂CO₃ (s) + H₂O (g) + CO₂ (g), ΔH° > 0. ¿Cómo se modifica el equilibrio si: i) aumenta la presión introduciendo N₂ (g); ii) se retira un poco de sólido; iii) aumenta la presión disminuyendo el volumen del recipiente; iv) se abre el recipiente?
+</div>
+
+**Lo que te preguntan:** en 2 NaHCO₃ (s) ⇌ Na₂CO₃ (s) + H₂O (g) + CO₂ (g), con ΔH° > 0, ¿qué pasa si i) meto N₂, ii) quito sólido, iii) reduzco el volumen, iv) abro el recipiente?
+
+**Antes de nada:** **Kp = P(H₂O)·P(CO₂)** (los sólidos no entran).
+
+**Respuesta, una a una:**
+- **i) N₂ a volumen fijo → no se mueve.** No cambia ninguna presión parcial.
+- **ii) Quito sólido → no se mueve**, siempre que quede algo de los dos sólidos.
+- **iii) Reduzco el volumen → izquierda.** Suben las presiones de los gases y el sistema va hacia **menos gas** (0 a la izquierda frente a 2 a la derecha): se forma NaHCO₃.
+- **iv) Abro el recipiente → derecha, y no para nunca.** Momento a momento:
+    1. Al abrir, el CO₂ y el H₂O **se escapan** al aire.
+    2. Sus presiones bajan, Q < K, y la reacción va a la **derecha** para reponerlos.
+    3. Pero lo que se forma **también se escapa**. Nunca consigue llegar a Q = K.
+    4. Resultado: **todo el NaHCO₃ acaba descomponiéndose**.
+
+⚠️ Así funciona la levadura química (bicarbonato) en el horno: el CO₂ que suelta hace subir la masa.
+
+**La idea clave del iv):** un equilibrio solo existe en un **recipiente cerrado**. Si un producto gaseoso se va, la reacción sigue hasta el final.
+
+##### T9-5.2 · Convocatoria de febrero, 3 de febrero de 2011 (ej. 1d, test) · H₂S + I₂
+
+<div class="enun" markdown="1">
+Sobre el equilibrio H₂S (g) + I₂ (s) ⇌ 2 HI (g) + S (s), ΔH° = 73,6 kJ/mol, ¿cuál es **falso**? · Un aumento del volumen produce un aumento de la cantidad de azufre · Un aumento de la temperatura favorece la formación de HI · Una disminución del volumen produce un aumento de la cantidad de yodo (I₂) · Si se añade más azufre, el equilibrio se desplazará hacia la izquierda
+</div>
+
+**Lo que te preguntan:** en H₂S (g) + I₂ (s) ⇌ 2 HI (g) + S (s), con ΔH° > 0, ¿cuál de las cuatro frases es **falsa**?
+
+**Respuesta: «si se añade más azufre, el equilibrio se desplazará hacia la izquierda» es la falsa.**
+
+**Primero, cuento los gases:** a la izquierda, **1** (H₂S; el I₂ es sólido); a la derecha, **2** (HI; el S es sólido). Y ΔH° > 0: hacia la derecha es **endotérmica**.
+
+**Ahora cada frase:**
+- **«Un aumento del volumen produce un aumento de la cantidad de azufre»:** más volumen → los gases tienen más sitio y su presión baja → el sistema va hacia **más gas** → **derecha** → se forma S. **Verdadera.**
+- **«Un aumento de la temperatura favorece la formación de HI»:** al calentar, el equilibrio va hacia el lado que **gasta calor** (el endotérmico), que es la derecha → se forma HI. **Verdadera.**
+- **«Una disminución del volumen produce un aumento de la cantidad de I₂»:** menos volumen → hacia **menos gas** → **izquierda** → se forma I₂. **Verdadera.**
+- **«Si se añade más azufre, se desplaza hacia la izquierda»:** el S es **sólido**. Los sólidos no entran en la K (su «concentración» es siempre la misma), así que añadir más **no cambia Q**: Q sigue valiendo K y **no se mueve**. **Falsa.**
+
+**Para recordarlo:** echar o quitar un sólido (mientras quede algo) **no mueve** el equilibrio.
+
+##### T9-5.10 · Primera convocatoria, 3 de febrero de 2016 (ej. 1b) · El cobalto: rosa o azul
+
+<div class="enun" markdown="1">
+En la reacción [Co(H₂O)₆]²⁺ (rosa) + 4 Cl⁻ ⇌ CoCl₄²⁻ (azul) + 6 H₂O, ΔH° > 0. Si partimos de una disolución de color burdeos (entre rosa y morado) con aproximadamente la misma concentración de [Co(H₂O)₆]²⁺ y CoCl₄²⁻, ¿qué color adoptará si: (i) se calienta; (ii) se añade NaCl; (iii) se añade AgNO₃ (Kps(AgCl) = 1,8·10⁻¹⁰)?
+</div>
+
+**Lo que te preguntan:** en [Co(H₂O)₆]²⁺ (rosa) + 4 Cl⁻ ⇌ CoCl₄²⁻ (azul) + 6 H₂O, con ΔH° > 0, partiendo de una disolución burdeos (mitad y mitad), ¿qué color se ve si (i) caliento, (ii) añado NaCl, (iii) añado AgNO₃?
+
+**La clave:** el color te dice **hacia dónde va**. Si se forma más CoCl₄²⁻, se ve **azul**; si se forma más [Co(H₂O)₆]²⁺, se ve **rosa**. El burdeos es la mezcla de los dos.
+
+**Respuesta, una a una:**
+- **(i) Caliento → azul.** ΔH° > 0: hacia la derecha **gasta calor**. Al darle calor, va a la derecha → más CoCl₄²⁻ → azul. (Al enfriar, vuelve a rosa.)
+- **(ii) Añado NaCl → azul.** El NaCl se disuelve en Na⁺ y Cl⁻. El Cl⁻ es un **reactivo**: si añado reactivo, el equilibrio lo gasta yendo a la derecha → azul.
+- **(iii) Añado AgNO₃ → rosa.** Aquí está el truco: el Ag⁺ **no** está en el equilibrio, pero se lleva por delante el Cl⁻, porque forma AgCl, un sólido muy insoluble (Kps = 1,8·10⁻¹⁰ es muy pequeño: precipita casi todo el Cl⁻).
+
+**Reacción** Ag⁺ (ac) + Cl⁻ (ac) → AgCl (s) (le roba el Cl⁻ al equilibrio del cobalto)
+
+Sin Cl⁻, el equilibrio pierde un reactivo y va a la **izquierda** para reponerlo → más [Co(H₂O)₆]²⁺ → **rosa** (y además se ve un precipitado blanco de AgCl).
+
+(El agua es el disolvente, un líquido puro: no entra en la K.)
 
 ##### P9-8 · 1ª convocatoria, 11 de enero de 2024 (ej. 2) · Fosgeno: ΔH° y % de disociación
 
@@ -514,6 +625,34 @@ RESULTADO: **quedan 0,11 mg tras la 1.ª extracción y ≈ 0,006 mg (≈ 0,01 mg
 - **«X veces más soluble en…» = K_D = X.**
 - **Cada extracción empieza con lo que quedó en el agua** y orgánico limpio.
 - **Varias extracciones pequeñas sacan más que una grande.**
+
+<div class="preg-aviso">🎓 <b>Pregunta de teoría de examen</b> · sale de lo que acabas de hacer</div>
+
+Acabas de hacer dos extracciones seguidas con K_D = 85 (P9-11): esta pregunta es explicar con palabras lo que has calculado (mira otra vez el dibujo del embudo del principio del tipo).
+
+##### T9-7.1 · Prácticas: Primera convocatoria, 6 de febrero de 2015 (ej. 1) · El coeficiente de reparto
+
+<div class="enun" markdown="1">
+¿Qué es el coeficiente de reparto y qué utilidad tiene en una separación por extracción?
+</div>
+
+**Lo que te preguntan:** qué es el coeficiente de reparto y para qué sirve al separar algo por extracción.
+
+**Respuesta:** es la **constante de equilibrio** del paso de un soluto entre dos disolventes **que no se mezclan**:
+
+$$K_D = \dfrac{[\text{soluto}]_{\text{disolvente 1}}}{[\text{soluto}]_{\text{disolvente 2}}} \quad\text{(en el equilibrio, a una T dada)}$$
+
+**Explicado momento a momento** (con el embudo de decantación):
+1. Tengo el soluto en un disolvente (por ejemplo, I₂ en agua). Añado otro disolvente que **no se mezcla** con él (CCl₄): se forman dos capas.
+2. **Agito:** el soluto pasa de una capa a otra en los dos sentidos.
+3. **Equilibrio:** llega un momento en que pasa lo mismo en los dos sentidos. Entonces las dos concentraciones están en una **proporción fija**: esa proporción es K_D. No depende de cuánto soluto haya, solo del soluto, de los disolventes y de la temperatura.
+
+**Utilidad:**
+- Si K_D es **grande** para el compuesto que quiero sacar (el I₂ es apolar y está mucho más a gusto en CCl₄), al agitar **pasa casi todo al segundo disolvente**. Separo las capas abriendo la llave del embudo y ya lo tengo separado del resto.
+- Si los demás compuestos tienen K_D **pequeña**, se quedan en el agua: así separo unos de otros.
+- Conociendo K_D puedo **calcular cuánto se extrae** y decidir cuántas extracciones hacen falta. Es mejor hacer **varias extracciones con poco disolvente** que una con mucho (problema P9-11).
+
+<div class="newpage"></div>
 
 ##### P9-12 · Segundo parcial, 18 de diciembre de 2025 (ej. 5) · Se fabrica I₂ (redox con rendimiento) y se extrae (reparto)
 

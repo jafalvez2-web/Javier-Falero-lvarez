@@ -4,7 +4,7 @@
 
 **Química General · 1.º de Bioquímica · Teoría y problemas, momento a momento**
 
-Qué hay en el recipiente en cada momento (inicio → reacciona → equilibrio), qué se mide y qué se calcula. La teoría de las diapositivas con dibujos, todas las preguntas de teoría de examen con su respuesta, y los 12 problemas de examen y del seminario clasificados por tipo, cada uno con su «película», los detalles del enunciado, el plan en flechas y la resolución paso a paso
+Qué hay en el recipiente en cada momento (inicio → reacciona → equilibrio), qué se mide y qué se calcula. La teoría de las diapositivas aprendida dentro de los problemas, cada pregunta de teoría de examen justo detrás del problema que la explica, y los 12 problemas de examen y del seminario clasificados por tipo, cada uno con su «película», los detalles del enunciado, el plan en flechas y la resolución paso a paso
 
 </div>
 
@@ -28,8 +28,14 @@ Cada problema tiene **su película** (un dibujo con esos momentos, con las molé
 
 ### Cómo usar este documento
 
-1. **Primero la teoría** (apartados 1 a 6, igual que las diapositivas, más el 7 de reparto). Al final de los apartados están las **preguntas de teoría de examen**. La que más cae, con diferencia: **Le Châtelier con sólidos y gases** (¿hacia dónde se desplaza si…?).
-2. **Después los problemas, por tipo.** Cada tipo empieza con **cómo reconocerlo**, **la teoría que necesitas para ese tipo** (explicada desde cero, con dibujos y ejemplos, para aprenderla haciendo los problemas), **las herramientas de cálculo**, **la historia momento a momento** y **la receta en flechas**.
+**Aquí no hay un bloque de teoría que estudiar solo.** La teoría de las 19 diapositivas está **repartida dentro de los problemas**: la aprendes justo cuando la necesitas para resolver algo.
+
+1. **Ve tipo por tipo (A, B, C, D).** Cada tipo empieza con:
+   - **Cómo reconocerlo** en el enunciado.
+   - **La teoría que necesitas para este tipo (explicada desde cero)**, con dibujos y ejemplos con números.
+   - **Antes de los problemas**: las herramientas de cálculo.
+   - **La historia, momento a momento** y **la receta en flechas**.
+2. **Las preguntas de teoría de examen van justo detrás del problema que las explica.** Las reconoces por la franja amarilla «🎓 Pregunta de teoría de examen · sale de lo que acabas de hacer». Se contestan **con lo que acabas de calcular** y con un dibujo. La que más cae, con diferencia: **Le Châtelier con sólidos y gases** (¿hacia dónde se desplaza si…?).
 3. Cada problema lleva:
    - **Enunciado y solución del profesor** (recorte del PDF).
    - **La película**: qué hay en el recipiente en cada momento.
@@ -41,15 +47,28 @@ Cada problema tiene **su película** (un dibujo con esos momentos, con las molé
 
 ## Índice del tema y recuento
 
-| Apartado (diapositivas) | Teoría | Preguntas de teoría de examen |
+### Dónde está cada trozo de teoría
+
+| Teoría (diapositivas) | Dónde la aprendes |
+|---|---|
+| Equilibrio dinámico (diap. 3-4) | **Tipo A**, Paso 1 |
+| La K, cómo depende de la reacción, Kp, α (diap. 5-8) | **Tipo A**, Pasos 2-5 |
+| Valor de K, sólidos y líquidos fuera (diap. 9) | **Tipo A**, Paso 3 |
+| Los 7 pasos y la tabla (diap. 17-19) | **Tipo A**, Paso 6 |
+| Q y Le Châtelier con cantidades (diap. 10-12) | **Tipo B**, Pasos 1-3 |
+| Le Châtelier con el volumen y el gas inerte (diap. 13-14) | **Tipo B**, al final, con los números del **P9-4** |
+| Temperatura, van't Hoff y catalizador (diap. 15-16) | **Tipo C** |
+| ⚠️ Reparto entre dos disolventes | **Tipo D** |
+
+### Dónde está cada pregunta de teoría de examen
+
+| Pregunta | De qué va | Va detrás de… |
 |---|---|---|
-| 1. Equilibrio dinámico (diap. 3-4) | dos procesos a la misma velocidad | 1 ficha |
-| 2. La constante de equilibrio (diap. 5-8) | Kc, Kp, Kp = Kc(RT)^Δn, **α** | — |
-| 3. Significado del valor de K (diap. 9) | K grande/pequeña, **sólidos y líquidos fuera** | — |
-| 4. Sentido del cambio: Q (diap. 10) | Q frente a K | — |
-| 5. Le Châtelier (diap. 11-16) | cantidades, **volumen**, **gas inerte**, **temperatura y van't Hoff**, catalizador | 13 fichas |
-| 6. Cálculos de equilibrio (diap. 17-19) | los 7 pasos y la tabla | — |
-| 7. ⚠️ Reparto entre dos disolventes | coeficiente de reparto (Seminario 4 y exámenes) | 1 ficha |
+| T9-1.1 | ¿Qué gráfico de equilibrio es correcto? | **P9-2** (final del Tipo A) |
+| T9-5.11 y 5.13 | Quitar CO₂ con una válvula; cromato y dicromato | **P9-3** (Tipo B) |
+| T9-5.5, 5.1, 5.3, 5.4, 5.9, 5.12 | Apretar, aflojar, gas inerte, globo | **P9-4** (Tipo B) |
+| T9-5.6, 5.8, 5.7, 5.2, 5.10 | Lo mezclan todo: temperatura, sólidos, volumen | **P9-7** (Tipo C) |
+| T9-7.1 | El coeficiente de reparto | **P9-11** (Tipo D) |
 
 | Tipo de problema | Qué piden | Problemas |
 |---|---|---|
