@@ -42,6 +42,7 @@ build2.CSS += """
 .res { border: 1.5px solid #09b909; background: #f2fbf2; border-radius: 4px; padding: 3px 10px; margin: 8px 0 4px; font-weight: 700; }
 .tipo { font-size: 9pt; color: #555; margin: 6px 0 2px; }
 .reac { margin: 4px 0 10px; page-break-inside: avoid; }
+p:has(+ .reac), p:has(+ div.reac) { page-break-after: avoid; break-after: avoid; }
 .reac .eq { display: block; background: #fff6dc; border-left: 5px solid #e0a100; border-radius: 4px; padding: 5px 12px; margin: 4px 0;
             font-size: 11.8pt; font-weight: 700; color: #1d1d1d; letter-spacing: .2px; }
 .reac .nt { font-size: 9.2pt; color: #555; font-weight: 400; margin-left: 10px; }

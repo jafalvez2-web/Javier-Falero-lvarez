@@ -222,7 +222,7 @@ No es química nueva: son las cuentas y los trucos que vas a necesitar para los 
 
 $$P_A = \dfrac{n_A\,R\,T}{V} = [A]\,R\,T \qquad P_T = P_A + P_B + \dots \qquad y_A = \dfrac{n_A}{n_T} \qquad P_A = y_A\,P_T$$
 
-**2. Si no me dan cantidades, me invento una cómoda** (como los 100 g del Tema 8): 100 mol de aire, n mol de reactivo… Al final se va, porque la K solo depende de **proporciones**.
+**2. Si el enunciado solo da proporciones (%, 79:21…) y no dice cuánto hay, elijo yo una cantidad cómoda** (100 mol, como los 100 g del Tema 8). ¿Por qué puedo? Porque la K solo usa **fracciones** (moles de uno / moles totales), y las fracciones salen **iguales** elija 100, 1000 o lo que sea. En el P9-2 lo compruebo con números (100 mol frente a 1000 mol).
 
 **3. Cuándo el total de moles cambia** (mira la reacción ajustada):
 - A → B + C: **aumenta** (1 → 2): la presión total sube al reaccionar.
@@ -339,22 +339,37 @@ RESULTADO: **P_T ≈ 5,60 atm** (al principio, sin reaccionar, habría 2,83 atm:
 ### Los detalles del enunciado
 
 - **«Una muestra de aire, inicialmente a 1 atm»**: la presión del principio. Al calentar en un recipiente cerrado la presión **subirá** (más T), pero ya verás que **no hace falta**.
-- **«razón molar de N₂ y O₂ de 79:21»**: de cada **100 moléculas**, 79 son de N₂ y 21 de O₂. Trabajo con **100 mol** (un número inventado cómodo, como los 100 g del Tema 8).
+- **«razón molar de N₂ y O₂ de 79:21»**: de cada **100 moléculas**, 79 son de N₂ y 21 de O₂. **Ojo: no me dicen cuánto aire hay**, solo **cómo está repartido**. Ahora te explico qué hago con eso (antes de la tabla).
 - **«se calienta a 2500 K en un recipiente cerrado»**: a esa T el N₂ y el O₂ reaccionan un poco (así se forma el NO de los motores ⚠️).
 - **«el porcentaje en moles de NO resulta ser de 1,8 %»**: dato **del equilibrio**: y_NO = 0,018 (fracción molar en el gas). Con él saco la x.
-- **«Calcula KP para N₂ + O₂ ⇌ 2 NO»**: la K con presiones.
+- **«Calcula KP»** (para la reacción del aire que da NO): la K con presiones.
 
-**Datos:** 79 mol N₂ y 21 mol O₂ (por cada 100) · en el equilibrio 1,8 % NO. **Me piden:** Kp.
+**Datos:** aire con N₂ y O₂ en proporción 79:21 · en el equilibrio, 1,8 % de las moléculas son NO. **Me piden:** Kp.
+
+**¿Por qué me puedo inventar cuánto aire hay? (léelo, que es la clave del problema)**
+
+El enunciado **no dice cuánto aire** hay: solo da **proporciones** (79 de cada 100, el 1,8 % de las moléculas). Y la K **no depende de cuánto aire metas**: el aire de una botella y el de una habitación tienen el mismo 79:21, y al calentarlos los dos acaban con el mismo 1,8 % de NO. Así que puedo **elegir yo la cantidad** que quiera y el resultado sale igual. Elijo **100 mol** porque así los porcentajes son directamente los moles (79 % → 79 mol). ⚠️ Es un truco de cuentas, no sale de las diapositivas; es el mismo de «me invento 100 g» de los porcentajes en masa.
+
+**Compruébalo tú: con 100 mol y con 1000 mol sale lo mismo.**
+
+| | Con 100 mol de aire | Con 1000 mol de aire |
+|---|---|---|
+| Al principio | 79 N₂ · 21 O₂ | 790 N₂ · 210 O₂ |
+| 1,8 % de NO al final | 1,8 mol de NO | 18 mol de NO |
+| Fracción de N₂ al final | 78,1 / 100 = **0,781** | 781 / 1000 = **0,781** |
+| Fracción de NO al final | 1,8 / 100 = **0,018** | 18 / 1000 = **0,018** |
+
+Las **fracciones** (lo que entra en la K) son **iguales**. Los moles cambian, pero las fracciones no. Por eso me da igual cuánto elija, y elijo 100 porque es lo más cómodo.
 
 **¿Qué pasa? Momento a momento:**
 - **Momento 1:** aire: 79 N₂ y 21 O₂ de cada 100 moléculas.
 - **Momento 2:** al calentar, cada N₂ se junta con un O₂ y salen **2 NO**. Si reaccionan x de cada uno, salen 2x de NO.
 - **Momento 3:** en el equilibrio el NO es el 1,8 % de las moléculas. **El total sigue siendo 100**: se gastan 2 (1 N₂ + 1 O₂) y salen 2 NO. Por eso no importa la presión.
 
-**Lo que vamos a hacer:** Hago la tabla en moles con 100 mol de aire (①). Veo que el total no cambia (②). Con el 1,8 % saco x (③) y las fracciones molares (④). Escribo la Kp con presiones parciales, P_A = y_A·P_T (⑤), y veo que la P se va (⑥).
+**Lo que vamos a hacer:** Hago la tabla en moles con los 100 mol de aire que elijo (①). Veo que el total no cambia (②). Con el 1,8 % saco x (③). Divido cada uno entre el total para tener las fracciones molares (④), que es lo que pide la Kp. Escribo la Kp con presiones parciales, P_A = y_A·P_T (⑤), y veo que la P se va (⑥).
 
 [[PLAN
-100 mol de aire: 79 N₂ + 21 O₂ --[① tabla en moles]--> 79 − x · 21 − x · 2x --[② total = 100]--> 1,8 % de NO --[③ 2x/100 = 0,018]--> x = 0,9 --[④ fracciones]--> 0,781 · 0,201 · 0,018 --[⑤ Kp con P_A = y_A·P_T]--> !Kp
+elijo 100 mol de aire: 79 N₂ + 21 O₂ --[① tabla en moles]--> 79 − x · 21 − x · 2x --[② total = 100]--> 1,8 % de NO --[③ 2x = 1,8 mol]--> x = 0,9 --[④ ÷ 100, el total]--> 0,781 · 0,201 · 0,018 --[⑤ Kp con P_A = y_A·P_T]--> !Kp
 ]]
 
 **① La tabla en moles** (cada N₂ + O₂ da 2 NO)
@@ -367,13 +382,23 @@ RESULTADO: **P_T ≈ 5,60 atm** (al principio, sin reaccionar, habría 2,83 atm:
 | Cambio | −x | −x | +2x | |
 | **Equilibrio** | **79 − x** | **21 − x** | **2x** | **100** |
 
-**② El total no cambia:** (79 − x) + (21 − x) + 2x = 100. Dos moles de gas a cada lado: **Δn = 0**.
+**② El total no cambia:** (79 − x) + (21 − x) + 2x = 100. Las x se tachan: se gastan x de N₂ y x de O₂ (2x moléculas) y salen 2x de NO (otras 2x). Dos moles de gas a cada lado: **Δn = 0**. **Esto es importante para el paso siguiente: en el equilibrio sigue habiendo 100 mol en total.**
 
 **③ El 1,8 % de NO** (momento 3)
 
-$$\dfrac{2x}{100} = 0{,}018 \quad\Rightarrow\quad x = 0{,}9\ \text{mol}$$
+«El 1,8 % de las moléculas son NO» quiere decir: **de los 100 mol que hay en total, 1,8 son de NO**. En la tabla, el NO del equilibrio es **2x**. Así que:
 
-**④ Fracciones molares en el equilibrio**
+$$2x = 1{,}8\ \text{mol} \quad\Rightarrow\quad x = 0{,}9\ \text{mol}$$
+
+(Escrito como fracción es lo mismo: 2x / 100 = 0,018.)
+
+**④ Fracciones molares en el equilibrio: ¿por qué divido entre 100?**
+
+La Kp va con **presiones parciales**, y cada presión parcial es **P_A = y_A · P_T** (Dalton, Paso 4). Así que necesito las **fracciones molares y**. Y la fracción molar es, por definición (Paso 0, el dibujo de las 9 bolas azules de 14):
+
+$$y_A = \dfrac{\text{moles de A}}{\text{moles totales}}$$
+
+Los moles totales son **100** (paso ②). **Por eso divido entre 100**: no es un número sacado de la manga, es el total de la tabla. Con la fila del equilibrio (x = 0,9): N₂ = 79 − 0,9 = 78,1 · O₂ = 21 − 0,9 = 20,1 · NO = 2·0,9 = 1,8.
 
 $$y_{N_2} = \dfrac{79 - 0{,}9}{100} = 0{,}781 \qquad y_{O_2} = \dfrac{21 - 0{,}9}{100} = 0{,}201 \qquad y_{NO} = 0{,}018$$
 
@@ -388,7 +413,8 @@ $$K_p = \dfrac{y_{NO}^2}{y_{N_2}\cdot y_{O_2}} = \dfrac{0{,}018^2}{0{,}781 \cdot
 RESULTADO: **Kp ≈ 2,1·10⁻³** (K pequeña: a 2500 K solo se forma un poco de NO)
 
 **Lo que tienes que llevarte:**
-- **Me dan proporciones → me invento 100 mol.**
+- **Si el enunciado solo da proporciones (%, 79:21) y no cuánto hay, elijo yo la cantidad (100 mol, lo más cómodo).** Las fracciones salen iguales elija lo que elija, y la K solo usa fracciones.
+- **Fracción molar = moles de ese gas / moles totales.** Si el total es 100, se divide entre 100.
 - **Si Δn = 0, la presión (y el volumen) se van de la K:** Kp = Kc y puedes usar moles o fracciones molares directamente.
 - **Un dato del equilibrio (%, α, una presión) → saco x → K.**
 
