@@ -77,6 +77,8 @@ La teoría del tema aprendida dentro de los problemas, cada pregunta de teoría 
 
 ## Caja de herramientas: todas las fórmulas del tema
 
+> ⚠️ **Si estás aprendiendo, sáltate esta caja.** Es un resumen para repasar **al final**: aquí salen fórmulas que todavía no te he explicado. Empieza por **el Tipo A**; cada fórmula se explica en su sitio, en orden.
+
 ### Concentraciones (diap. 4-5)
 
 | Nombre | Fórmula | Ojo |

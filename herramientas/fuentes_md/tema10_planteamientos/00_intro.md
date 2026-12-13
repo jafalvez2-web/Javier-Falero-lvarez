@@ -68,7 +68,7 @@ En ácido-base **todo** se entiende si te imaginas **el vaso con los iones dentr
 | Pregunta | De qué va | Va detrás de… |
 |---|---|---|
 | T10-2.1 | pH de un ácido fuerte concentrado | **Tipo A**, Paso 1 (teoría) |
-| T10-6.12 | ¿El NaHSO₃ tiene capacidad reguladora? | **P10-5** (Tipo A) |
+| T10-6.12 | ¿El NaHSO₃ tiene capacidad reguladora? | **P10-5 b)** (al final del Tipo C) |
 | T10-4.2 | Acetato sódico + cloruro de piridinio | **P10-9** (Tipo A) |
 | T10-6.3 y 6.11 | El acetato de amonio, ¿tampón? | **P10-9** (Tipo A) |
 | T10-5.1 a 5.6 | Ácidos y bases de Lewis (seis veces) | final del **Tipo A** |
@@ -95,6 +95,8 @@ En ácido-base **todo** se entiende si te imaginas **el vaso con los iones dentr
 <div class="newpage"></div>
 
 ## Caja de herramientas: todas las fórmulas del tema
+
+> ⚠️ **Si estás aprendiendo, sáltate esta caja.** Es un resumen para repasar **al final**: aquí salen fórmulas que todavía no te he explicado. Empieza por **el Tipo A, Paso 0**; cada fórmula se explica en su sitio, en orden.
 
 ### El agua y el pH (diap. 8-10)
 

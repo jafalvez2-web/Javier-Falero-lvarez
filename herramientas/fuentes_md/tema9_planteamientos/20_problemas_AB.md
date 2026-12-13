@@ -2,7 +2,7 @@
 
 ## Tipo A · El equilibrio con la tabla (de K a las cantidades, o de las cantidades a K)
 
-**Cómo reconocerlo:** te dicen **qué metes** en un recipiente (moles, presión, composición) y te dan **la K** para que calcules cómo queda (presiones, concentraciones, α); o te dan **un dato del equilibrio** (un %, un α, una presión) para que calcules **la K**.
+**Cómo reconocerlo:** te dicen **qué metes** en un recipiente (moles, presión, composición) y te dan **la K** para que calcules cómo queda (presiones, concentraciones, o el «grado de disociación» α, que te explico en el Paso 6); o te dan **un dato del equilibrio** (un %, un α, una presión) para que calcules **la K**.
 
 ### La teoría que necesitas para este tipo (explicada desde cero)
 
@@ -197,7 +197,7 @@ En el ejemplo: puse 10 y se rompieron 3 → **α = 3/10 = 0,30** (el **30 %**). 
 
 [[IMG img/t9_T_pasos.svg 100%]]
 
-1. **Ajustar** la reacción (que haya las mismas piezas a cada lado). 2. **Lo que hay al principio**. 3. **Hacia dónde va** (Q frente a K, en el tipo B). 4. Llamar **x** a lo que cambia. 5. **La tabla**. 6. **Escribir la K**. 7. **Despejar x**.
+1. **Ajustar** la reacción (que haya las mismas piezas a cada lado). 2. **Lo que hay al principio**. 3. **Hacia dónde va** (si al principio solo hay reactivos, solo puede ir hacia la derecha, como en las salas cuando toda la gente empieza en la sala A; si ya hay de todo, lo aprenderás en el tipo B). 4. Llamar **x** a lo que cambia. 5. **La tabla**. 6. **Escribir la K**. 7. **Despejar x**.
 
 **El ejemplo de las diapositivas 18-19:** 0,0240 mol de N₂O₄ en 0,372 L a 25 °C. Inicio: 0,0240 y 0. Cambio: −x y +2x. Equilibrio: 0,0240 − x y 2x. Como la tabla está en **moles**, para meterla en la Kc divido cada uno entre el volumen (0,372 L):
 
@@ -234,11 +234,11 @@ $$x = \dfrac{-b \pm \sqrt{b^2 - 4ac}}{2a}$$
 
 Sale **una sola** solución con sentido: la que da todas las cantidades del equilibrio **positivas** (x no puede ser mayor que lo que había al principio).
 
-**5. R con sus unidades:** con presiones en atm y volúmenes en L, **R = 0,08206 atm·L/(mol·K)**. Con energías (van't Hoff), **R = 8,314 J/(mol·K)**. La T siempre en **kelvin** (+ 273,15).
+**5. R con sus unidades:** con presiones en atm y volúmenes en L, **R = 0,08206 atm·L/(mol·K)**. (Más adelante, en el tipo C, saldrá otra R para energías, **8,314 J/(mol·K)**; aquí no la necesitas.) La T siempre en **kelvin** (+ 273,15).
 
 ### La historia, momento a momento
 
-1. **Inicio.** Meto los reactivos en el recipiente cerrado. Aún no ha reaccionado nada: **Q = 0 < K**, así que va a ir **hacia la derecha**.
+1. **Inicio.** Meto los reactivos en el recipiente cerrado. Aún no ha reaccionado nada y **solo hay reactivos**: como en las salas cuando toda la gente empieza en la sala A, solo puede ir **hacia la derecha** (de reactivos a productos).
 2. **Reacciona.** Se gastan reactivos y se forman productos, **en la proporción de la reacción ajustada**. Lo que cambia lo llamo **x** (con los coeficientes delante: −x, −2x, +2x…). Esto es lo único que hay que «pensar»: **cuánto se gasta y cuánto sale de cada uno por cada x**.
 3. **Equilibrio.** Llega un momento en que ya no cambia nada. **Solo aquí** se cumple la K. Lo que hay en el recipiente es **inicio + cambio**.
 
@@ -268,7 +268,7 @@ lo que meto --[① ÷ V  ó  presiones]--> inicio --[② − x · + x (proporci�
 **Datos:** 0,186 mol de HCONH₂ · V = 2,16 L · T = 400 K · Kc = 4,84. **Me piden:** P_T en el equilibrio.
 
 **¿Qué pasa? Momento a momento** (mira la película):
-- **Momento 1:** solo formamida, 0,186 mol en 2,16 L. Aún no hay productos: Q = 0 < K → va a la derecha.
+- **Momento 1:** solo formamida, 0,186 mol en 2,16 L. Aún no hay productos: solo puede ir **hacia la derecha** (como las salas cuando todos empiezan en la A).
 - **Momento 2:** cada formamida que se rompe da 1 NH₃ y 1 CO. Si se rompen x (mol/L), quedan 0,0861 − x y salen x y x.
 - **Momento 3:** en el equilibrio, con K = 4,84, se rompe **casi toda** (98 %). Había 18 moléculas en el dibujo y ahora hay casi 35: **casi el doble de moléculas → casi el doble de presión**.
 
@@ -470,7 +470,7 @@ En el fotograma 2 de las salas he calculado 75/65 = 1,15. Eso es **Q**, el **coc
 - **Q = K**: ya está en equilibrio → no se mueve.
 - **Q > K**: hay **demasiados productos** → va hacia la **izquierda** hasta que Q baja a K.
 
-**Truco:** al principio de todo, si aún no hay productos, arriba hay un 0: **Q = 0**, y siempre va a la derecha (como las salas: al principio todos van de A a B).
+**Truco:** al principio de todo, si aún no hay productos, arriba hay un 0: **Q = 0**, y siempre va a la derecha (como las salas: al principio todos van de A a B). Es justo lo que hacías en el tipo A sin ponerle nombre: «solo hay reactivos → va a la derecha».
 
 **Le Châtelier y Q dicen lo mismo:** echar un reactivo hace **más grande lo de abajo** de la fracción → Q **baja** por debajo de K → va a la derecha. Le Châtelier te lo dice «de palabra»; Q, con números.
 

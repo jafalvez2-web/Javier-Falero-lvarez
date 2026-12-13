@@ -22,8 +22,8 @@ Qué hay disuelto en el vaso y cuánto sólido hay en el fondo en cada momento, 
 En solubilidad **todo** se entiende si te imaginas **el vaso con los iones dentro y el sólido en el fondo**, y lo miras en tres momentos:
 
 1. **Lo que echo:** las sustancias del enunciado, con sus cantidades (en **mmol** o en mol/L).
-2. **¿Precipita?** Calculo el **producto iónico Q** con lo que hay **ahora** y lo comparo con la **Kps**. Si Q > Kps, precipita; si Q < Kps, no.
-3. **Lo que queda:** si ha precipitado, la disolución queda **saturada**: se cumple **Kps = [ ]·[ ]** y con ella saco lo que queda disuelto.
+2. **¿Precipita?** Miro si hay **más iones disueltos de los que caben**. Si los hay, precipita; si no, no. (Cómo se mira con números, con la **Kps** y el **Q**, te lo explico en el Tipo A, Pasos 1 y 3.)
+3. **Lo que queda:** si ha precipitado, la disolución queda **saturada** (llena: ya no cabe más) y con eso saco lo que queda disuelto.
 
 **El momento 2 es el que decide el problema.** Cada problema tiene su película con el sólido dibujado en el fondo y en cada paso te digo en qué momento estás.
 
@@ -89,6 +89,8 @@ Empieza por el **Paso 0 del Tipo A**: te cuenta desde cero qué pasa en el vaso 
 <div class="newpage"></div>
 
 ## Caja de herramientas: todas las fórmulas del tema
+
+> ⚠️ **Si estás aprendiendo, sáltate esta caja.** Es un resumen para repasar **al final**: aquí salen fórmulas que todavía no te he explicado. Empieza por **el Tipo A, Paso 0**; cada fórmula se explica en su sitio, en orden.
 
 ### Producto de solubilidad (diap. 3)
 

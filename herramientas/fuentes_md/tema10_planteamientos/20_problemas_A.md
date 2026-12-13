@@ -478,7 +478,7 @@ RESULTADO: **pH = 1,47 · α = 17 % · [H₃PO₄] = 0,166 M · [H₂PO₄⁻] =
 - **[HPO₄²⁻] = Ka2** (la «penúltima» especie de un poliprótico solo es igual a la Ka siguiente).
 - **Las especies minúsculas no cuentan en la Π**: solo las que están en cantidades apreciables.
 
-##### P10-5 · Primera convocatoria, 6 de febrero de 2015 (ej. 2) · Bisulfito sódico (NaHSO₃): SO₃²⁻ y pH; y después con NaOH
+##### P10-5 a) · Primera convocatoria, 6 de febrero de 2015 (ej. 2) · Bisulfito sódico (NaHSO₃): SO₃²⁻ y pH (el b, en el Tipo C)
 
 [[SOL 56:606-715]]
 
@@ -488,23 +488,19 @@ RESULTADO: **pH = 1,47 · α = 17 % · [H₃PO₄] = 0,166 M · [H₂PO₄⁻] =
 
 - **«100 mL de NaHSO₃ 0,050 M»**: 5,0 mmol de HSO₃⁻ (y 5,0 de Na⁺, espectador). El HSO₃⁻ es el H₂SO₃ al que le falta **un** H: es **anfótero** (puede dar el 2.º H⁺ o recuperar el 1.º).
 - **«a) [SO₃²⁻] y el pH»**: el pH del anfótero; el SO₃²⁻ sale de la Ka2.
-- **«b) ¿pH si se añaden 30 mL de NaOH 0,10 M?»**: 3,0 mmol de una base **fuerte**: reacciona **del todo** con el HSO₃⁻ y forma SO₃²⁻ (es un problema de tipo C metido aquí).
+- **«b) ¿pH si se añaden 30 mL de NaOH 0,10 M?»**: ⏭️ **este apartado lo hacemos más adelante, en el Tipo C** (al final, «P10-5 b»). Necesita el **tampón**, que todavía no te he explicado. Ahora solo el a).
 - **«Ka1 = 1,3·10⁻², Ka2 = 6,3·10⁻⁸»**: pKa1 = 1,89 y pKa2 = 7,20.
 
-**Datos:** 5,0 mmol HSO₃⁻ en 100 mL · 3,0 mmol NaOH · pKa1 = 1,89 · pKa2 = 7,20. **Me piden:** [SO₃²⁻] y pH; pH tras la NaOH.
+**Datos:** 5,0 mmol HSO₃⁻ en 100 mL · pKa1 = 1,89 · pKa2 = 7,20. **Me piden (a):** [SO₃²⁻] y pH.
 
 **¿Qué pasa? Momento a momento:**
 - **Momento 1:** solo HSO₃⁻ (y Na⁺). Anfótero → pH a mitad de camino entre los dos pKa.
-- **Momento 2:** echo 3,0 mmol de OH⁻. Cada OH⁻ le quita el H⁺ a un HSO₃⁻: HSO₃⁻ + OH⁻ → SO₃²⁻ + H₂O.
-- **Momento 3:** quedan 2,0 mmol de HSO₃⁻ y se han formado 3,0 mmol de SO₃²⁻. **Las dos formas a la vez: un tampón** HSO₃⁻/SO₃²⁻.
+- **Momento 2:** el HSO₃⁻ suelta un poquito de H⁺ (se hace SO₃²⁻) y coge otro poquito (se hace H₂SO₃). Se queda **en medio**: casi todo sigue siendo HSO₃⁻.
 
-**Reacción** HSO₃⁻ + OH⁻ → SO₃²⁻ + H₂O
-
-**Lo que vamos a hacer:** a) Paso las Ka a pKa (①) y uso la media para el pH (②). Saco el [H₃O⁺] (③) y lo meto en la Ka2 para el SO₃²⁻ (④). b) Tabla de mmol con la NaOH (⑤) y Henderson-Hasselbalch (⑥).
+**Lo que vamos a hacer:** a) Paso las Ka a pKa (①) y uso la media para el pH (②). Saco el [H₃O⁺] (③) y lo meto en la Ka2 para el SO₃²⁻ (④).
 
 [[PLAN
 Ka1, Ka2 --[① −log]--> 1,89 y 7,20 --[② media]--> !pH = 4,54 --[③ 10^−pH]--> [H₃O⁺] --[④ Ka2·[HSO₃⁻]/[H₃O⁺]]--> !SO₃²⁻
-5,0 mmol HSO₃⁻ + 3,0 mmol OH⁻ --[⑤ reacciona todo el OH⁻]--> 2,0 HSO₃⁻ · 3,0 SO₃²⁻ --[⑥ H-H con pKa2]--> !pH
 ]]
 
 **① Los pKa:** pKa1 = −log(1,3·10⁻²) = 1,89 · pKa2 = −log(6,3·10⁻⁸) = 7,20.
@@ -519,39 +515,11 @@ $$\text{pH} = \dfrac{1{,}89 + 7{,}20}{2} = 4{,}54$$
 
 $$[\text{SO}_3^{2-}] = \dfrac{K_{a2}\,[\text{HSO}_3^-]}{[\text{H}_3\text{O}^+]} = \dfrac{6{,}3\cdot10^{-8}\cdot 0{,}050}{2{,}9\cdot 10^{-5}} = 1{,}1\cdot 10^{-4}\ \text{M}$$
 
-**⑤ b) La NaOH** (momento 2: 30 mL · 0,10 M = 3,0 mmol)
-
-| | HSO₃⁻ | OH⁻ | SO₃²⁻ |
-|---|---|---|---|
-| Antes (mmol) | 5,0 | 3,0 | 0 |
-| Reacciona | −3,0 | −3,0 | +3,0 |
-| **Después** | **2,0** | **0** | **3,0** |
-
-**⑥ Henderson-Hasselbalch** (momento 3: el par es HSO₃⁻/SO₃²⁻, así que va con **pKa2**)
-
-$$\text{pH} = 7{,}20 + \log\dfrac{3{,}0}{2{,}0} = 7{,}20 + 0{,}18 = 7{,}38$$
-
-RESULTADO: **a) [SO₃²⁻] = 1,1·10⁻⁴ M; pH = 4,54 · b) pH = 7,38**
+RESULTADO: **a) [SO₃²⁻] = 1,1·10⁻⁴ M; pH = 4,54** (el b, en el Tipo C)
 
 **Lo que tienes que llevarte:**
 - **HSO₃⁻, HCO₃⁻, H₂PO₄⁻…: anfóteros → media de los pKa.**
-- Si al anfótero le echas un fuerte, **deja de ser anfótero**: se forma un **tampón** con el pKa del par que toca (aquí HSO₃⁻/SO₃²⁻ → pKa2).
-
-<div class="preg-aviso">🎓 <b>Pregunta de teoría de examen</b> · sale de lo que acabas de hacer</div>
-
-##### T10-6.12 · Primera convocatoria, 23 de enero de 2020 (ej. 1d) · El NaHSO₃: ¿tiene capacidad reguladora?
-
-[[SOL|Pregunta del examen| 119:513-556]]
-
-[[IMG img/t10_Q_hso3.svg 100%]]
-
-**Lo que te preguntan:** el NaHSO₃ reacciona con ácidos fuertes (da H₂SO₃) y con bases fuertes (da SO₃²⁻). ¿Tiene, por tanto, capacidad reguladora?
-
-**Lo acabas de hacer en el P10-5.** Usa sus números:
-1. **El NaHSO₃ solo** (P10-5 a): 5,0 mmol de HSO₃⁻, pH 4,54. Si le echo solo **0,5 mmol de HCl**, se forma H₂SO₃ (HSO₃⁻ + H₃O⁺ → H₂SO₃), pero el cociente pasa de «casi nada» a 4,5/0,5: pH ≈ 1,89 + log 9 ≈ **2,8**. **Baja 1,7 unidades.**
-2. **Después de la NaOH** (P10-5 b): hay 2,0 de HSO₃⁻ y 3,0 de SO₃²⁻ (pH 7,38). Los mismos 0,5 mmol de HCl dejan 2,5 y 2,5: pH **7,20**. **Baja solo 0,18.**
-
-**Respuesta:** **algo sí, pero poca.** Neutraliza las dos cosas, pero un tampón regula bien cuando tiene **las dos formas del par a la vez** y su pH está cerca de un pKa (pKa ± 1, diap. 29). El HSO₃⁻ solo está a casi 3 unidades de los dos pKa (1,89 y 7,20). Se vuelve **buen** tampón cuando ya hay HSO₃⁻ **y** SO₃²⁻ en cantidades parecidas, como en el P10-5 b. ⚠️ (Respuesta razonada por mí; el PDF no la trae.)
+- Para sacar cualquier otra especie (aquí el SO₃²⁻), meto el pH en la Ka que une a las dos vecinas.
 
 ##### P10-6 · Segundo parcial, 15 de enero de 2013 (ej. 2) · Na₂CO₃: pH y todas las especies
 

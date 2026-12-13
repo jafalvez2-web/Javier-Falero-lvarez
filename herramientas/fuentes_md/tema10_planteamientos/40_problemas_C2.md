@@ -603,3 +603,64 @@ RESULTADO: **pH 4,93 · 1,3 mL de NH₃ comercial**
 
 **Lo que tienes que llevarte:**
 - Igual que el P10-42 b), pero con NH₃ **comercial**.
+
+##### P10-5 b) · Vuelve el bisulfito (NaHSO₃) del Tipo A: ahora le echo NaOH
+
+[[SOL 56:606-715]]
+
+[[IMG img/t10_P10-5b.svg 100%]]
+
+**De dónde venimos:** en el Tipo A hiciste el apartado a): 100 mL de NaHSO₃ 0,050 M (5,0 mmol de HSO₃⁻), un **anfótero** con pH = (1,89 + 7,20)/2 = **4,54**. Dejamos el b) para ahora porque necesitaba el tampón. **Ahora ya lo sabes hacer:** es justo lo de este tipo C, un fuerte que fabrica un tampón.
+
+### Los detalles del enunciado
+
+- **«b) ¿pH si se añaden 30 mL de NaOH 0,10 M?»**: 3,0 mmol de una base **fuerte**: reacciona **del todo** con el HSO₃⁻ (le quita su H⁺) y forma SO₃²⁻.
+- **pKa2 = 7,20** es el del par HSO₃⁻/SO₃²⁻, que es el que se forma.
+
+**Datos:** 5,0 mmol HSO₃⁻ · 3,0 mmol NaOH · pKa2 = 7,20. **Me piden:** pH tras la NaOH.
+
+**¿Qué pasa? Momento a momento:**
+- **Momento 1:** solo HSO₃⁻ (y Na⁺), pH 4,54 (del a).
+- **Momento 2:** echo 3,0 mmol de OH⁻. Cada OH⁻ le quita el H⁺ a un HSO₃⁻: HSO₃⁻ + OH⁻ → SO₃²⁻ + H₂O. Va **hasta el final** (el OH⁻ es fuerte).
+- **Momento 3:** quedan 2,0 mmol de HSO₃⁻ y se han formado 3,0 mmol de SO₃²⁻. **Las dos formas del par a la vez: un tampón** HSO₃⁻/SO₃²⁻.
+
+**Reacción** HSO₃⁻ + OH⁻ → SO₃²⁻ + H₂O
+
+**Lo que vamos a hacer:** tabla de mmol con la NaOH (①) y Henderson-Hasselbalch con pKa2 (②).
+
+[[PLAN
+5,0 mmol HSO₃⁻ + 3,0 mmol OH⁻ --[① reacciona todo el OH⁻]--> 2,0 HSO₃⁻ · 3,0 SO₃²⁻ --[② H-H con pKa2]--> !pH
+]]
+
+**① La NaOH** (momento 2: 30 mL · 0,10 M = 3,0 mmol)
+
+| | HSO₃⁻ | OH⁻ | SO₃²⁻ |
+|---|---|---|---|
+| Antes (mmol) | 5,0 | 3,0 | 0 |
+| Reacciona | −3,0 | −3,0 | +3,0 |
+| **Después** | **2,0** | **0** | **3,0** |
+
+**② Henderson-Hasselbalch** (momento 3: el par es HSO₃⁻/SO₃²⁻, así que va con **pKa2**)
+
+$$\text{pH} = 7{,}20 + \log\dfrac{3{,}0}{2{,}0} = 7{,}20 + 0{,}18 = 7{,}38$$
+
+RESULTADO: **b) pH = 7,38**
+
+**Lo que tienes que llevarte:**
+- Si al anfótero le echas un fuerte, **deja de ser anfótero**: se forma un **tampón** con el pKa del par que toca (aquí HSO₃⁻/SO₃²⁻ → pKa2).
+
+<div class="preg-aviso">🎓 <b>Pregunta de teoría de examen</b> · sale de lo que acabas de hacer</div>
+
+##### T10-6.12 · Primera convocatoria, 23 de enero de 2020 (ej. 1d) · El NaHSO₃: ¿tiene capacidad reguladora?
+
+[[SOL|Pregunta del examen| 119:513-556]]
+
+[[IMG img/t10_Q_hso3.svg 100%]]
+
+**Lo que te preguntan:** el NaHSO₃ reacciona con ácidos fuertes (da H₂SO₃) y con bases fuertes (da SO₃²⁻). ¿Tiene, por tanto, capacidad reguladora?
+
+**Lo acabas de hacer en el P10-5.** Usa sus números:
+1. **El NaHSO₃ solo** (P10-5 a): 5,0 mmol de HSO₃⁻, pH 4,54. Si le echo solo **0,5 mmol de HCl**, se forma H₂SO₃ (HSO₃⁻ + H₃O⁺ → H₂SO₃), pero el cociente pasa de «casi nada» a 4,5/0,5: pH ≈ 1,89 + log 9 ≈ **2,8**. **Baja 1,7 unidades.**
+2. **Después de la NaOH** (P10-5 b): hay 2,0 de HSO₃⁻ y 3,0 de SO₃²⁻ (pH 7,38). Los mismos 0,5 mmol de HCl dejan 2,5 y 2,5: pH **7,20**. **Baja solo 0,18.**
+
+**Respuesta:** **algo sí, pero poca.** Neutraliza las dos cosas, pero un tampón regula bien cuando tiene **las dos formas del par a la vez** y su pH está cerca de un pKa (pKa ± 1, diap. 29). El HSO₃⁻ solo está a casi 3 unidades de los dos pKa (1,89 y 7,20). Se vuelve **buen** tampón cuando ya hay HSO₃⁻ **y** SO₃²⁻ en cantidades parecidas, como en el P10-5 b. ⚠️ (Respuesta razonada por mí; el PDF no la trae.)

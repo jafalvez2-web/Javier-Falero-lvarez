@@ -90,6 +90,8 @@ Cada problema tiene **su película** (un dibujo con esos momentos, con las molé
 
 ## Caja de herramientas: todas las fórmulas del tema
 
+> ⚠️ **Si estás aprendiendo, sáltate esta caja.** Es un resumen para repasar **al final**: aquí salen fórmulas que todavía no te he explicado. Empieza por **el Tipo A, Paso 0**; cada fórmula se explica en su sitio, en orden.
+
 ### La constante (diap. 5-7)
 
 $$a\,A + b\,B \rightleftharpoons g\,G + h\,H \qquad K_c = \dfrac{[G]^g\,[H]^h}{[A]^a\,[B]^b} \qquad K_p = \dfrac{P_G^{\,g}\,P_H^{\,h}}{P_A^{\,a}\,P_B^{\,b}}$$
@@ -114,7 +116,7 @@ $$P_A = \dfrac{n_A}{V}\,R\,T = [A]\,R\,T \qquad P_A = y_A \cdot P_T \qquad P_T =
 
 $$\alpha = \dfrac{\text{cantidad disociada}}{\text{cantidad inicial}} \qquad \text{se rompe } c_0\,\alpha \qquad \text{queda } c_0\,(1-\alpha)$$
 
-### Hacia dónde va (diap. 10)
+### Hacia dónde va (diap. 10) · se explica en el Tipo B, Paso 2 (no lo mires antes)
 
 $$Q = \text{misma expresión que K, con las cantidades de AHORA} \qquad Q < K \to \text{derecha} \qquad Q > K \to \text{izquierda}$$
 

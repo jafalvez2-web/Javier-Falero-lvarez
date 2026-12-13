@@ -425,7 +425,7 @@ D['T_solidos'] = T_solidos
 def T_pasos():
     o = [numero(16, 24, 1, 'El ejemplo de la diapositiva 18-19: N₂O₄ ⇌ 2 NO₂, en 0,372 L')]
     A, B = [AZ, AZ], [VE]
-    frames = [('Inicio', [(A, 24)], ['0,0240 mol N₂O₄', 'Q = 0 < K → va a la derecha']),
+    frames = [('Inicio', [(A, 24)], ['0,0240 mol N₂O₄', 'solo reactivo → va a la derecha']),
               ('Reaccionando', [(A, 22), (B, 4)], ['se van rompiendo', 'cada N₂O₄ → 2 NO₂']),
               ('Equilibrio', [(A, 21), (B, 6)], ['0,0240 − x  y  2x', 'x = 3,00·10⁻³ mol'])]
     f, yb = pelicula(frames, [(A, 'N₂O₄'), (B, 'NO₂')], h=140, w=170, top=100, etiquetas=['− x | + 2x', 'K = [NO₂]²/[N₂O₄]'],
@@ -464,7 +464,7 @@ F_, N_, C_ = [AZ, GR, VE], [VE, '#ffffff'], [GR, RO]
 def P1():
     FA, NH, CO = [AZ, AZ, AZ], [VE], [GR, RO]
     frames = [('Inicio (2,16 L, 400 K)', [(FA, 18)], ['0,186 mol HCONH₂', '[ ]₀ = 0,0861 M']),
-              ('Se rompen x', [(FA, 9), (NH, 9), (CO, 9)], ['cada HCONH₂ → 1 NH₃ + 1 CO', 'Q < K → a la derecha']),
+              ('Se rompen x', [(FA, 9), (NH, 9), (CO, 9)], ['cada HCONH₂ → 1 NH₃ + 1 CO', 'aún no ha llegado → sigue a la derecha']),
               ('Equilibrio', [(FA, 1), (NH, 17), (CO, 17)], ['x = 0,0846 M (se rompe el 98 %)', 'partículas totales = 0,0861 + x'])]
     o, yb = pelicula(frames, [(FA, 'HCONH₂'), (NH, 'NH₃'), (CO, 'CO')], h=170, w=200, top=60,
                      etiquetas=['', 'Kc = 4,84'], pie='cada molécula dibujada ≈ 0,0048 M',

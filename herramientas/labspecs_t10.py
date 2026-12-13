@@ -494,13 +494,19 @@ D['P10-4'] = P([('Lo que echo', [('H₃PO₄', 10, 'r')], ['0,2000 M']),
                caja_final=['x = 0,0343 M (2.º grado) → pH = 1,47 · α = 17 %',
                            'HPO₄²⁻ = Ka2 = 6,3·10⁻⁸ M · PO₄³⁻ = 7,8·10⁻¹⁹ M · Π (30 °C) = 0,234 · R · T = 5,82 atm'])
 
-D['P10-5'] = P([('NaHSO₃ 0,050 M', [('HSO₃⁻', 6, 'r'), ('Na⁺', 6, 'e')], ['5 mmol HSO₃⁻', 'anfótero: pH 4,54']),
+D['P10-5'] = P([('NaHSO₃ 0,050 M', [('HSO₃⁻', 6, 'r'), ('Na⁺', 6, 'e')], ['5 mmol HSO₃⁻ en 100 mL', 'el Na⁺ es espectador']),
+                ('Anfótero: se queda en medio', [('HSO₃⁻', 6, 'r'), ('Na⁺', 6, 'e'), ('H₃O⁺', 1, 'p'), ('SO₃²⁻', 1, 'p')], ['da un poco y coge un poco', 'pH 4,54'])],
+               titulo='P10-5 a) · Bisulfito sódico: un anfótero',
+               etiquetas=['HSO₃⁻ ⇌ H⁺ + SO₃²⁻|HSO₃⁻ + H⁺ ⇌ H₂SO₃'],
+               caja_final=['a) pH = (pKa1 + pKa2)/2 = (1,89 + 7,20)/2 = 4,54 · [SO₃²⁻] = Ka2 · 0,050 / [H₃O⁺] = 1,1·10⁻⁴ M',
+                           'El apartado b) (le echo NaOH) va al final del Tipo C: necesita el tampón.'])
+
+D['P10-5b'] = P([('NaHSO₃ 0,050 M', [('HSO₃⁻', 6, 'r'), ('Na⁺', 6, 'e')], ['5 mmol HSO₃⁻', 'anfótero: pH 4,54']),
                 ('+ 3 mmol NaOH', [('HSO₃⁻', 6, 'r'), ('Na⁺', 10, 'e'), ('OH⁻', 4, 'x')], ['el OH⁻ quita el 2.º H⁺']),
                 ('Tampón HSO₃⁻/SO₃²⁻', [('HSO₃⁻', 2, 'r'), ('SO₃²⁻', 4, 'p'), ('Na⁺', 10, 'e')], ['2 mmol HSO₃⁻', '3 mmol SO₃²⁻'])],
-               titulo='P10-5 · Bisulfito sódico (anfótero) y después un poco de NaOH',
+               titulo='P10-5 b) · El bisulfito de antes y después un poco de NaOH',
                etiquetas=['30 mL de|NaOH 0,10 M', 'HSO₃⁻ + OH⁻ →|SO₃²⁻ + H₂O'],
-               caja_final=['a) pH = (pKa1 + pKa2)/2 = (1,89 + 7,20)/2 = 4,54 · [SO₃²⁻] = Ka2 · 0,050 / [H₃O⁺] = 1,1·10⁻⁴ M',
-                           'b) pH = pKa2 + log (3/2) = 7,20 + 0,18 = 7,38'])
+               caja_final=['b) pH = pKa2 + log (3/2) = 7,20 + 0,18 = 7,38'])
 
 D['P10-6'] = P([('Na₂CO₃ en agua', [('CO₃²⁻', 9, 'r'), ('Na⁺', 6, 'e')], ['0,0943 M de CO₃²⁻']),
                 ('Coge H⁺ del agua', [('CO₃²⁻', 6, 'r'), ('HCO₃⁻', 3, 'p'), ('OH⁻', 3, 'p'), ('Na⁺', 6, 'e')], ['Kb1 = Kw/Ka2 = 10⁻¹·⁷', '¡base bastante fuerte!']),
