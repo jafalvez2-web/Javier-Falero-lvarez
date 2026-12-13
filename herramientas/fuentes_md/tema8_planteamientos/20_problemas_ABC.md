@@ -15,6 +15,40 @@ Y siempre: **¿es electrolito?** Sal → i = número de iones. Azúcar, urea, gl
 
 Este es el tipo más importante del tema: aquí se aprenden las **propiedades coligativas** (diap. 18-25). Vamos poco a poco.
 
+#### Paso 0 · Qué es una disolución (diap. 3)
+
+Una **disolución** es una **mezcla homogénea**: la mires por donde la mires, es igual (misma composición y mismas propiedades en todos los puntos). Tiene dos partes:
+- **Disolvente:** lo que hay **en mayor cantidad**. Decide el **estado** de la disolución (si el disolvente es agua líquida, la disolución es líquida).
+- **Soluto(s):** lo demás, lo que está disuelto.
+
+[[IMG img/t8_T_tipos.svg 92%]]
+
+Hay disoluciones **gaseosas** (el aire, el gas natural), **líquidas** (vinagre, agua de mar) y **sólidas** (el latón, Cu + Zn). En este tema casi todo son **líquidas**, y casi siempre el disolvente es agua.
+
+**Cómo distinguirlos cuando los dos son líquidos:** el disolvente es el que hay **más**. Un poco de alcohol en mucha agua: el disolvente es el agua. Si echas un poco de agua en mucho alcohol, el disolvente pasa a ser el alcohol. Y **«homogénea»** quiere decir que no ves partes: el soluto está repartido en moléculas o iones sueltos entre las del disolvente. Si se ven dos capas (aceite y agua), eso **no** es una disolución.
+
+#### Paso 0 bis · Las unidades de concentración, y por qué cada propiedad usa una (diap. 4-5)
+
+La **concentración** dice cuánto soluto hay en una cantidad de disolución o de disolvente. Las fórmulas están en la caja de herramientas. Lo que importa entender:
+
+- **Porcentajes y ppm** son «gramos de soluto por cada tanto de disolución». Un 0,86 % en masa son 0,86 g de soluto en 100 g de disolución (no en 100 g de agua).
+- **Fracción molar (x):** de cada 100 moléculas, cuántas son de una cosa. Es la que manda en **la presión de vapor** (Raoult).
+- **Molaridad (M):** moles por **litro de disolución**. Se usa en **la presión osmótica**.
+- **Molalidad (m):** moles por **kilo de disolvente**. Se usa en **ΔTe y ΔTf**. Como va con masas, **no cambia con la temperatura**.
+
+**Truco:** en disoluciones acuosas **diluidas**, 1 L de disolución tiene casi 1 kg de agua, así que **M ≈ m**. Si no te dan la densidad, puedes usar esa aproximación (dilo en el examen). Si te dan la densidad, hay que hacer la cuenta (problemas P8-1 y P8-13).
+
+**¿Por qué tantas unidades?** Porque cada propiedad «mira» una cosa distinta:
+- La **presión de vapor** depende de **cuántas moléculas de cada tipo** hay en la superficie → cuenta moléculas → **fracción molar**.
+- La **presión osmótica** es una presión en un **volumen** de disolución (como la de un gas, P = n·R·T/V) → **molaridad**.
+- **ΔTe y ΔTf** se miden **calentando o enfriando**: el volumen cambia con la T, pero los kilos no → **molalidad**.
+
+**Un mismo vaso en las cuatro unidades.** Disuelvo 5,85 g de NaCl (0,100 mol) en 100 g de agua (5,549 mol):
+
+$$\%\ \text{masa} = \dfrac{5{,}85}{5{,}85 + 100}\cdot 100 = 5{,}53\ \% \qquad m = \dfrac{0{,}100\ \text{mol}}{0{,}100\ \text{kg}} = 1{,}00\ m \qquad x_{NaCl} = \dfrac{0{,}100}{0{,}100 + 5{,}549} = 0{,}0177$$
+
+Para la **molaridad** me falta el volumen: con la densidad (si fuera 1,04 g/mL, los 105,85 g ocuparían 101,8 mL → M = 0,100/0,1018 = 0,982 M). Fíjate en que el % va sobre **la disolución entera** (105,85 g), y la molalidad, sobre **el agua sola** (100 g).
+
 #### Paso 1 · La idea en una frase
 
 > **Un soluto que no se evapora «estorba» al agua: hay menos moléculas de agua en la superficie, se escapan menos, y por eso cambian cuatro cosas a la vez.**
@@ -93,6 +127,44 @@ $$\Delta T_e = i\,K_e\,m \qquad \Delta T_f = i\,K_f\,m \qquad \Pi = i\,M\,R\,T$$
 1. Soluto → baja la presión de vapor → hierve más alto, congela más bajo, el agua quiere entrar.
 2. Todo depende de **cuántas partículas** (por eso las sales llevan i).
 3. ΔT con **molalidad**, Π con **molaridad**, ΔP con **fracción molar**.
+
+#### Paso 6 · Lo que dicen las diapositivas 18-23, con sus dibujos
+
+**Coligativas = dependen solo del número de partículas de soluto, no de qué soluto sea.** Un mol de glucosa y un mol de urea hacen exactamente lo mismo. Todas salen de lo mismo: **el soluto (no volátil) baja la presión de vapor del disolvente** (Raoult, P = x_disolvente·P⁰). Se estudian en disoluciones **diluidas** (< 0,2 M).
+
+**La idea de fondo:** las moléculas de soluto «ocupan sitio» entre las del disolvente y lo distraen. Hay menos moléculas de disolvente en la superficie para escaparse (baja la P de vapor), y por eso cambian a la vez la temperatura a la que hierve, a la que congela y la tendencia del agua a entrar desde fuera (ósmosis). Las cuatro propiedades son **cuatro caras de la misma cosa**, y por eso todas dependen solo de **cuántas partículas** hay.
+
+#### Aumento ebulloscópico y descenso crioscópico: el diagrama de fases (diap. 18-19)
+
+- Con la presión de vapor más baja, hay que **calentar más** para que llegue a 1 atm: **hierve a T más alta**.
+
+$$\Delta T_e = T_e(\text{disolución}) - T_e(\text{puro}) = K_e \cdot m$$
+
+- Y **congela a T más baja**:
+
+$$\Delta T_f = T_f(\text{puro}) - T_f(\text{disolución}) = K_f \cdot m$$
+
+Ke y Kf son **del disolvente** (agua: Ke = 0,512, Kf = 1,86 °C·kg/mol). **m es la molalidad.** Aplicaciones (diap. 20): anticongelantes (propilenglicol–agua), sal en las carreteras para que no se forme hielo, seres vivos con anticongelantes naturales.
+
+**Cómo leer el diagrama de fases de abajo:** la curva de la disolución (presión de vapor) queda **por debajo** de la del agua pura. Si sigues la línea de 1 atm, la disolución corta su curva **más a la derecha** (hierve más tarde, ΔTe) y la línea sólido–líquido se desplaza **a la izquierda** (congela antes, ΔTf). ⚠️ Una forma intuitiva de verlo (no viene en las diapositivas): el hielo que se forma es **agua pura**; las partículas de soluto estorban a las moléculas de agua que intentan colocarse en el cristal, y hay que enfriar más para conseguirlo. Fíjate también en que **Kf (1,86) es mayor que Ke (0,512)**: la misma sal baja la Tf más de lo que sube la Te.
+
+[[IMG img/t8_T_fases.svg 100%]]
+
+#### Ósmosis y presión osmótica (diap. 22-23)
+
+Una **membrana semipermeable** deja pasar el disolvente pero no el soluto. Si separas agua de una disolución con ella, **el agua pasa hacia la disolución** (de la diluida, **hipotónica**, a la concentrada, **hipertónica**) para igualar concentraciones (**isotónicas**). La **presión osmótica Π** es la presión que hay que hacer sobre la disolución para **frenar** ese paso:
+
+$$\Pi = M \cdot R \cdot T \qquad (\text{con electrolitos: } \Pi = i \cdot M \cdot R \cdot T)$$
+
+**M es la molaridad**, R = 0,08206 atm·L/(mol·K) y T en K. Es muy grande incluso con poca concentración: una disolución 0,1 M da unos 2,4 atm.
+
+**¿Por qué el agua va hacia lo concentrado?** Mira la membrana: por el lado del agua pura **todas** las moléculas que chocan contra los poros son de agua; por el lado de la disolución, parte de los choques son de soluto, que no pasa. Así que **pasa más agua de la pura a la disolución** que al revés. El nivel de la disolución sube hasta que el peso de esa columna de líquido empuja lo bastante para igualar el paso en los dos sentidos: esa presión es Π.
+
+**La cuenta de los 2,4 atm:** Π = 0,1 · 0,08206 · 298 = 2,45 atm, que es la presión de una columna de agua de unos 25 m. Por eso la ósmosis es tan útil para **medir masas molares** de moléculas grandes (proteínas): con muy poca concentración ya da una presión que se mide bien.
+
+**Glóbulos rojos (diap. 23):** en **agua pura** (hipotónica) les entra agua, se hinchan y revientan (**hemólisis**); en una disolución **muy salada** (hipertónica) pierden agua y se arrugan; en suero **isotónico** (NaCl 0,9 %) no les pasa nada.
+
+[[IMG img/t8_T_osmosis.svg 100%]]
 
 ### Antes de los problemas: las herramientas de cálculo
 
@@ -184,6 +256,46 @@ RESULTADO: **Π ≈ 7,5 atm** (es la presión osmótica de la sangre: por eso es
 - **Dato en %** → me invento **100 g** de disolución. **Densidad** → paso de gramos a litros.
 - **Π va con molaridad y T en kelvin.** Con sales, **i = número de iones**.
 
+<div class="preg-aviso">🎓 <b>Preguntas de teoría de examen</b> · salen de lo que acabas de hacer</div>
+
+Acabas de calcular que el suero fisiológico (NaCl 0,86 %) tiene **Π ≈ 7,5 atm**, la misma que la sangre: por eso es **isotónico** y no le hace nada a un glóbulo rojo. Estas dos preguntas son lo que pasa si **no** es isotónico, y qué está pasando con las moléculas (mira el dibujo de los glóbulos rojos del Paso 6).
+
+##### T8-6.1 · Convocatoria de febrero, 3 feb. 2011 (ej. 1e) y Convocatoria de diciembre, 5 dic. 2011 (ej. 1e), test · Glóbulos rojos
+
+<div class="enun" markdown="1">
+En general, si se sumerge un glóbulo rojo en agua destilada (febrero) / en una disolución concentrada de NaCl (diciembre), la ósmosis le producirá: un aumento de volumen · su volumen no cambia · una disminución de volumen · una disminución (o aumento) de la cantidad de soluto/NaCl
+</div>
+
+**Lo que te preguntan:** qué le pasa por ósmosis a un glóbulo rojo si lo metes en agua destilada (febrero) o en una disolución concentrada de NaCl (diciembre).
+
+**Respuestas:**
+- **Agua destilada → aumento de volumen** (se hincha, y puede reventar: hemólisis).
+- **NaCl concentrado → disminución de volumen** (se arruga).
+
+**Explicado paso a paso.**
+1. **El glóbulo rojo es una bolsita** cuya membrana deja pasar el agua pero no las sales ni las proteínas (es **semipermeable**). Dentro tiene una disolución con una concentración parecida a la del suero (NaCl 0,9 %).
+2. **La regla de la ósmosis:** el agua pasa **de donde hay menos soluto a donde hay más**, para igualar concentraciones.
+3. **En agua destilada:** fuera no hay soluto (es **hipotónica**), dentro sí. El agua **entra** en el glóbulo → se hincha.
+4. **En NaCl concentrado:** fuera hay más soluto que dentro (es **hipertónica**). El agua **sale** del glóbulo → se arruga.
+5. **Las opciones de soluto son falsas:** en ósmosis **solo se mueve el agua**. La cantidad de soluto de dentro del glóbulo **no cambia** (lo que cambia es su concentración, porque cambia el agua).
+
+##### T8-6.6 · 1ª convocatoria, 11 de enero de 2024 (ej. 1a) · Presión de vapor y presión osmótica a nivel molecular
+
+<div class="enun" markdown="1">
+A nivel molecular, ¿qué relación hay entre la presión de vapor y la presión osmótica?
+</div>
+
+**Lo que te preguntan:** pensando en moléculas, ¿qué tienen en común la bajada de la presión de vapor y la presión osmótica?
+
+**Respuesta:** las dos salen de lo mismo: **en la disolución hay menos moléculas de disolvente «libres»** que en el disolvente puro, porque parte del sitio lo ocupan las partículas de soluto (que además retienen disolvente a su alrededor).
+
+**Explicado paso a paso.**
+1. **Presión de vapor:** mira la superficie del líquido. En el agua pura, **todas** las moléculas de la superficie son de agua y pueden escaparse. En la disolución, algunas posiciones las ocupa el soluto. **Se escapan menos** moléculas de agua por segundo → menos vapor → **la presión de vapor baja**.
+2. **Presión osmótica:** ahora mira la membrana. Por el lado del agua pura, **todos** los choques contra los poros son de agua, y pasa mucha. Por el lado de la disolución, parte de los choques son de soluto, que no pasa: **pasa menos agua**. El resultado neto es que **el agua entra en la disolución**. Π es la presión que hay que hacer sobre la disolución para que pase la misma agua en los dos sentidos.
+3. **La idea común:** el agua «tiende a ir» hacia donde hay soluto, porque allí está «diluida» y escapa menos. Por el aire lo hace evaporándose (los dos vasos en la campana) y a través de una membrana, por ósmosis.
+
+⚠️ La explicación molecular la añado yo; las diapositivas 18 y 22 dan cada fenómeno por separado.
+
 ##### P8-2 · Segunda convocatoria, 15 de septiembre de 2016 (ej. 4) · Las cuatro propiedades coligativas de una vez
 
 [[SOL 69:144-317]]
@@ -257,6 +369,72 @@ RESULTADO: **ΔP = 2,05·10⁻² mmHg · ΔTf = 8,90·10⁻² °C · ΔTe = 2,49
 **Lo que tienes que llevarte:**
 - **Una sola cuenta de moles y cuatro concentraciones distintas**: x para ΔP, m para ΔT, M para Π.
 - Fíjate en lo **pequeños** que son ΔP y ΔT y lo **grande** que es Π: por eso la presión osmótica es la que se usa para medir masas molares de proteínas.
+
+<div class="preg-aviso">🎓 <b>Preguntas de teoría de examen</b> · salen de lo que acabas de hacer</div>
+
+En el P8-2 has calculado **las cuatro propiedades coligativas a la vez** (ΔP, ΔTf, ΔTe y Π) de la misma disolución. Estas preguntas te piden explicar con palabras eso mismo: **qué le hace un soluto a la presión de vapor** y por qué eso sube la Te y baja la Tf (el diagrama de fases del Paso 6), y **cuál hierve o congela antes** comparando cuántas partículas hay.
+
+##### T8-6.3 · Primera convocatoria, 6 de febrero de 2015 (ej. 1c) · ¿Qué es la presión de vapor y qué le hace un soluto?
+
+<div class="enun" markdown="1">
+¿Qué es la presión de vapor de un líquido? ¿Cómo se modifica por la presencia de un soluto?
+</div>
+
+**Lo que te preguntan:** qué es la presión de vapor y qué le hace un soluto.
+
+**Respuesta:** es la presión que hace el vapor de un líquido cuando está **en equilibrio** con el líquido en un recipiente cerrado. Un soluto no volátil **la baja**.
+
+**Explicado momento a momento.**
+1. **Pongo un líquido en un recipiente cerrado y vacío.** Las moléculas de la superficie que van más rápido se escapan y pasan a gas.
+2. **El vapor se va acumulando.** Cuantas más moléculas hay en el gas, más chocan con la superficie del líquido y **vuelven** a él.
+3. **Equilibrio:** llega un momento en que **se escapan tantas como vuelven**. La cantidad de vapor ya no cambia, y la presión que hace es la **presión de vapor**. Solo depende de **qué líquido** es (si sus moléculas se atraen poco, se escapan fácil: P alta) y de la **temperatura** (en caliente se escapan más).
+
+**Con un soluto no volátil** (sal, azúcar): las partículas de soluto ocupan parte de la superficie y además «distraen» a las de disolvente. Hay **menos moléculas de disolvente que puedan escaparse**, así que en el equilibrio hay menos vapor. Es la ley de Raoult:
+
+$$P = x_{disolvente}\cdot P^0 \qquad (x_{disolvente} < 1 \ \Rightarrow\ P < P^0)$$
+
+Ese descenso de la presión de vapor es el origen del **aumento ebulloscópico** y del **descenso crioscópico**.
+
+##### T8-6.4 · Primera convocatoria, 23 de enero de 2020 (ej. 1b) · Presión de vapor y coligativas con el diagrama de fases
+
+<div class="enun" markdown="1">
+Explica la relación que hay entre presión de vapor y las propiedades coligativas de una disolución usando el diagrama de fases del agua.
+</div>
+
+**Lo que te preguntan:** explicar con el diagrama de fases del agua por qué un soluto sube la Te y baja la Tf.
+
+**Respuesta (diap. 18):** el soluto **baja la curva líquido–vapor**, y eso desplaza a la vez el punto de ebullición (a la derecha) y el de congelación (a la izquierda).
+
+**Explicado paso a paso** (mira el diagrama de fases del Paso 6 del Tipo A):
+1. **El diagrama P–T del agua pura** tiene tres curvas que separan sólido, líquido y gas, y se juntan en el **punto triple**. La curva **líquido–vapor** es la presión de vapor a cada temperatura.
+2. **Con soluto,** la presión de vapor es **menor** a todas las temperaturas (Raoult): la curva líquido–vapor de la disolución queda **por debajo** de la del agua pura.
+3. **Ebullición:** sigo la línea horizontal de **1 atm**. La curva del agua pura la corta a 100 °C. La de la disolución, que está más abajo, tiene que llegar a una T **más alta** para alcanzar 1 atm → **Te sube** (ΔTe).
+4. **Congelación:** al bajar la curva líquido–vapor, el punto donde se cruza con la curva sólido–vapor (el punto triple) se mueve **hacia abajo y a la izquierda**, y con él la línea sólido–líquido. Esa línea corta la de 1 atm a una T **más baja** → **Tf baja** (ΔTf).
+
+**En resumen:** la zona del **líquido se hace más ancha por los dos lados**: la disolución sigue líquida a temperaturas a las que el agua pura ya habría hervido o congelado.
+
+##### T8-6.2 · Convocatoria de junio, 17 jun. 2011 (ej. 2, V/F) y Convocatoria de junio, 10 jun. 2013 (ej. 1d) · ¿Cuál hierve o congela antes?
+
+<div class="enun" markdown="1">
+2011: Las temperaturas de ebullición del agua, una disolución 1 M de NaCl y una disolución 1 M de glucosa cumplen: Te(NaCl) < Te(H₂O) < Te(glucosa). · 2013: Tenemos tres disoluciones acuosas de igual concentración molal: glicerol, cloruro potásico y fosfato cálcico. ¿Cuál de ellas se congelará a menor temperatura?
+</div>
+
+**Lo que te preguntan:** ordenar disoluciones según su temperatura de ebullición (2011) o decir cuál congela a menor temperatura (2013), todas con la misma concentración.
+
+**La idea:** las coligativas **solo cuentan partículas**. Con la misma concentración, gana la que **más partículas** suelta por cada unidad disuelta, es decir, la de **mayor i** (i·m más grande): esa hierve más alto y congela más bajo.
+
+**2011: falso.**
+- **Agua pura:** no tiene soluto, no sube nada: es la que hierve **más bajo** (100 °C).
+- **Glucosa** 1 M: no se rompe en iones, **i = 1**. Sube «1 unidad».
+- **NaCl** 1 M: se rompe en Na⁺ y Cl⁻, **i = 2**. Sube el doble.
+- Orden correcto: **Te(H₂O) < Te(glucosa) < Te(NaCl)**. El enunciado pone el agua en medio y el NaCl el más bajo: está **al revés**.
+
+**2013: el fosfato cálcico.** Cuento las partículas de cada uno:
+- **Glicerol:** molécula, no se rompe: **i = 1**.
+- **KCl** → K⁺ + Cl⁻: **i = 2**.
+- **Ca₃(PO₄)₂** → 3 Ca²⁺ + 2 PO₄³⁻: **i = 5**.
+
+Con la misma molalidad, el que da más partículas baja más la Tf: **congela a menor temperatura el fosfato cálcico**. (Matiz: es en teoría. En la realidad su i será bastante menor que 5, porque sus iones tienen mucha carga y forman pares iónicos (apartado 7), y además es muy poco soluble.)
 
 ##### P8-3 · Segundo parcial, 19 de diciembre de 2024 (ej. 2) · ¿Cuánta sal para que el agua hierva 1 °C más?
 

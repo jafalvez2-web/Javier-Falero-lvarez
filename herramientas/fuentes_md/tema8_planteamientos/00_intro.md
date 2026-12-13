@@ -4,7 +4,7 @@
 
 **Química General · 1.º de Bioquímica · Teoría y problemas con el planteamiento en flechas**
 
-La teoría del tema explicada desde cero con dibujos, todas las preguntas de teoría que han caído en examen con su respuesta, y los 25 problemas de examen clasificados por tipo, cada uno con el dibujo del laboratorio, los detalles del enunciado, el plan en flechas y la resolución paso a paso
+La teoría del tema aprendida dentro de los problemas, cada pregunta de teoría de examen justo detrás del problema que la explica, y los 25 problemas de examen clasificados por tipo, cada uno con el dibujo del laboratorio, los detalles del enunciado, el plan en flechas y la resolución paso a paso
 
 </div>
 
@@ -19,8 +19,10 @@ La teoría del tema explicada desde cero con dibujos, todas las preguntas de teo
 
 ### Cómo usar este documento
 
-1. **Primero la teoría** (apartados 1 a 7, igual que las diapositivas). Al final de cada apartado están las **preguntas de teoría de examen** de ese apartado, con la respuesta. Este tema es **el que más teoría pregunta de todo el parcial** (desviaciones de Raoult, ley de Henry, factor i y actividad, destilación).
-2. **Después los problemas, por tipo.** Cada tipo empieza con **cómo reconocerlo**, **la teoría que necesitas para ese tipo** (explicada ahí mismo, para aprenderla haciendo los problemas), **las herramientas de cálculo**, **la historia momento a momento** (qué pasa en el vaso en cada instante y qué piensas en cada uno) y **la receta en flechas**. Los problemas van numerados seguidos dentro de cada tipo (P8-1, P8-2…).
+**Aquí no hay un bloque de teoría que estudiar solo.** La teoría de las diapositivas está **repartida dentro de los problemas**: la aprendes justo cuando la necesitas. Este tema es **el que más teoría pregunta de todo el parcial** (desviaciones de Raoult, ley de Henry, factor i y actividad, destilación), así que es donde más se nota.
+
+1. **Ve tipo por tipo (A a G).** Cada tipo empieza con **cómo reconocerlo**, **la teoría que necesitas para ese tipo** (explicada desde cero, con los dibujos de las diapositivas y ejemplos con números), **las herramientas de cálculo**, **la historia momento a momento** (qué pasa en el vaso en cada instante) y **la receta en flechas**. Los problemas van numerados seguidos (P8-1, P8-2…).
+2. **Las preguntas de teoría de examen van justo detrás del problema que las explica.** Las reconoces por la franja amarilla «🎓 Pregunta de teoría de examen · sale de lo que acabas de hacer». Se contestan **con lo que acabas de calcular**.
 3. Cada problema lleva:
    - **Enunciado y solución del profesor** (recorte del PDF de exámenes).
    - **Dibujo** de lo que pasa en el laboratorio.
@@ -31,15 +33,31 @@ La teoría del tema explicada desde cero con dibujos, todas las preguntas de teo
 
 ## Índice del tema y recuento
 
-| Apartado (diapositivas) | Teoría | Preguntas de teoría de examen |
+### Dónde está cada trozo de teoría
+
+| Teoría (diapositivas) | Dónde la aprendes |
+|---|---|
+| Tipos de disoluciones y concentración (diap. 3-5) | **Tipo A**, Paso 0 |
+| Coligativas: ΔTe, ΔTf, diagrama de fases, ósmosis (diap. 18-23) | **Tipo A** (Pasos 1-6) |
+| Cómo se disuelve una sal; factor i, pares iónicos y actividad (diap. 9 y 24-28) | **Tipo D**, Idea 4 |
+| Presión de vapor, Raoult y Dalton, Teb de una mezcla, destilación y azeótropos (diap. 13-17) | **Tipo E**, Paso 5 |
+| Solubilidad, temperatura y **ley de Henry** (diap. 10-12) | **Tipo E**, al final (después del P8-19) |
+| Disolver en tres pasos, ΔHsol, cohesión y adhesión, desviaciones (diap. 6-8 y 14) | **Tipo F**, Paso 5 |
+| Dos disoluciones en un recipiente cerrado (diap. 21) | **Tipo G** |
+
+### Dónde está cada pregunta de teoría de examen
+
+| Preguntas | De qué van | Van detrás de… |
 |---|---|---|
-| 1. Tipos de disoluciones (diap. 3) | disolvente y soluto | — |
-| 2. Concentración (diap. 4-5) | %, ppm, x, M, m | — |
-| 3. Interacciones en disolución (diap. 6-9) | ΔHsol, cohesión y adhesión | 4 fichas |
-| 4. Solubilidad (diap. 10-12) | saturada, temperatura, **ley de Henry** | 6 fichas |
-| 5. Disolución ideal y desviaciones (diap. 13-17) | **Raoult, Dalton**, Teb de una mezcla, **destilación, azeótropos** | 9 fichas |
-| 6. Coligativas (diap. 18-23) | ΔTe, ΔTf, **ósmosis**, dos vasos | 6 fichas |
-| 7. Electrolitos (diap. 24-28) | **factor i**, pares iónicos, **actividad** | 7 fichas |
+| T8-6.1 y 6.6 | Glóbulos rojos; Π y presión de vapor a nivel molecular | **P8-1** (Tipo A) |
+| T8-6.3, 6.4 y 6.2 | Qué le hace un soluto a la presión de vapor; cuál hierve o congela antes | **P8-2** (Tipo A) |
+| T8-7.1, 7.2 y 7.3 | Qué es i y por qué no es entero; por qué baja al concentrar | **P8-12** (Tipo D) |
+| T8-7.4 a 7.7 | **Actividad** (ha caído nueve veces) | **P8-13** (Tipo D) |
+| T8-5.1, 5.5, 5.6 y 5.7 | Evaporar una mezcla, sus leyes, su Teb, destilación | **P8-19** (Tipo E) |
+| T8-4.1 a 4.6 | Ley de Henry: refrescos, buceadores, cubitos | **P8-19** (Tipo E, tras la teoría de Henry) |
+| T8-3.1 a 3.4 | ΔHsol, adhesión y cohesión, acetona y cloroformo | **P8-21** (Tipo F) |
+| T8-5.2, 5.3, 5.4, 5.8 y 5.9 | Desviaciones de Raoult y azeótropos | **P8-24** (final del Tipo F) |
+| T8-6.5 | La toalla en el mar o en la piscina | **P8-25** (Tipo G) |
 
 | Tipo de problema | Qué piden | Problemas |
 |---|---|---|

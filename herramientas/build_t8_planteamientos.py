@@ -1,9 +1,10 @@
 """Tema 8 · Disoluciones, con planteamientos en flechas (como Tema7_Planteamientos.pdf).
 
 Fuentes: herramientas/fuentes_md/tema8_planteamientos/*.md (en orden alfabético):
-  00_intro.md (portada, índice, tipos, caja de herramientas), 10_teoria.md (teoría de las
-  diapositivas + preguntas de teoría de examen), 20_problemas_ABC.md y 30_problemas_DEFG.md
-  (los 25 problemas de examen P8-1…P8-25, por tipo).
+  00_intro.md (portada, índice, tipos, caja de herramientas), 20_problemas_ABC.md y
+  30_problemas_DEFG.md (los 25 problemas de examen P8-1…P8-25, por tipo). No hay bloque de
+  teoría aparte: la teoría va DENTRO de cada tipo y cada pregunta de teoría de examen va
+  detrás del problema que la ilustra.
 @@SEM4_A1@@ se sustituye por el problema A1 del Seminario 4 (fuentes_md/seminario4/sem4_A.md).
 Dibujos: labspecs_t8.py -> img/t8_*.svg
 Salida: tema8/apuntes/Tema8_Planteamientos.pdf
