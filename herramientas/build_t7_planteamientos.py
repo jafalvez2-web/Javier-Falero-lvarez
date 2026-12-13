@@ -120,7 +120,7 @@ def _caja_reac(items):
                 out.append(f'<div class="eq">{html.escape(s, quote=False)}</div>')
             if resto and resto not in ('→',):
                 out.append(f'<div class="nt">{_b(resto)}</div>')
-        elif _es_ec(it):
+        elif _es_ec(it) or "→" in it:
             m = re.match(r'^(.*?)\s*(\((?:[^()]|\([^()]*\))*\))?\s*[.]?$', it)
             ec, nota = (m.group(1), m.group(2)) if m else (it, None)
             out.append(f'<div class="eq">{_b(ec).replace("<b>", "").replace("</b>", "")}</div>')

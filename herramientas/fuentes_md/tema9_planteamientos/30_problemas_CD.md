@@ -107,7 +107,7 @@ $$\ln\dfrac{K_1}{K_2} = y \ \Rightarrow\ \dfrac{K_1}{K_2} = e^{\,y}$$
 |---|---|---|---|---|
 | Equilibrio | n(1 − α) | nα | nα | n(1 + α) |
 
-Cada presión parcial es su fracción en el gas por la total (Dalton, como en el Tema 8: P_A = y_A·P_T), y la n se va:
+Cada presión parcial es su fracción en el gas por la total (Dalton, como en el Tema 8: P_A = y_A·P_T), y la n se va. **No te lo aprendas aquí:** en el **P9-8 (pasos ④ a ⑦)** lo hago trozo a trozo y con números; esto es solo el resultado final:
 
 $$K_p = \dfrac{\alpha^2\,P_T}{1-\alpha^2} \qquad \text{(para A ⇌ 2 B: } K_p = \dfrac{4\alpha^2\,P_T}{1-\alpha^2}\text{)}$$
 
@@ -388,7 +388,7 @@ Sin Cl⁻, el equilibrio pierde un reactivo y va a la **izquierda** para reponer
 
 [[PLAN
 K = 6,7·10⁻⁹ a 372,95 K · K = 4,44·10⁻² a 668,15 K --[① ln (K₁/K₂)]--> −15,71 --[② 1/T₂ − 1/T₁]--> −1,185·10⁻³ --[③ ΔH° = R·ln ÷ paréntesis]--> !ΔH°
-n mol COCl₂, α --[④ tabla]--> n(1 − α) · nα · nα --[⑤ fracciones]--> (1 − α)/(1 + α) · α/(1 + α) --[⑥ P_A = y_A·P_T en la Kp]--> α²P_T/(1 − α²) = 0,0444 --[⑦ despejo]--> !α
+n mol COCl₂, α --[④ tabla]--> n(1 − α) · nα · nα --[⑤ ÷ total, la n se tacha]--> (1 − α)/(1 + α) · α/(1 + α) --[⑥ P_A = y_A·P_T en la Kp]--> α²P_T/(1 − α²) = 0,0444 --[⑦ despejo]--> !α
 ]]
 
 **① Logaritmo** (T₁ = 99,8 + 273,15 = 372,95 K; T₂ = 395 + 273,15 = 668,15 K)
@@ -403,7 +403,11 @@ $$\dfrac{1}{T_2} - \dfrac{1}{T_1} = \dfrac{1}{668{,}15} - \dfrac{1}{372{,}95} = 
 
 $$\Delta H^0 = \dfrac{R \cdot \ln(K_1/K_2)}{\frac{1}{T_2} - \frac{1}{T_1}} = \dfrac{8{,}314 \cdot (-15{,}71)}{-1{,}1846\cdot10^{-3}} = 1{,}10\cdot10^{5}\ \text{J/mol} = 1{,}1\cdot10^{2}\ \text{kJ/mol}$$
 
-**④ La tabla con α** (momento 3; empiezo con n mol, da igual cuántos)
+**④ La tabla con α** (momento 3)
+
+**¿Por qué «n»?** El enunciado no dice cuántos moles de fosgeno hay: solo da la **presión total** (1,00 atm). Igual que en el P9-2, la K solo usa **fracciones**, así que la cantidad me da igual. Esta vez, en lugar de elegir 100, la llamo **n** (un número cualquiera) y vas a ver que **se tacha sola** en el paso ⑤.
+
+**¿Por qué «nα»?** α es **la fracción que se rompe** (Tipo A, Paso 6). Si tengo n moles y se rompe la fracción α, se rompen **n·α**. Con números: si tuviera 10 mol y α = 0,2 (el 20 %), se romperían 10 · 0,2 = 2 mol.
 
 **Reacción** COCl₂ (g) → CO (g) + Cl₂ (g) (en equilibrio, ⇌)
 
@@ -411,24 +415,65 @@ $$\Delta H^0 = \dfrac{R \cdot \ln(K_1/K_2)}{\frac{1}{T_2} - \frac{1}{T_1}} = \df
 |---|---|---|---|---|
 | Inicio | n | 0 | 0 | n |
 | Cambio | −nα | +nα | +nα | |
-| **Equilibrio** | **n(1 − α)** | **nα** | **nα** | **n(1 + α)** |
+| **Equilibrio** | **n − nα** | **nα** | **nα** | **n + nα** |
+| Con 10 mol y α = 0,2 | 10 − 2 = 8 | 2 | 2 | 12 |
 
-**⑤ Fracciones molares** (cada uno ÷ total; la n se va)
+- **COCl₂:** tenía n y se han roto nα → quedan **n − nα**.
+- **CO y Cl₂:** cada COCl₂ que se rompe da 1 CO y 1 Cl₂ → **nα** de cada uno.
+- **Total:** (n − nα) + nα + nα. Un −nα y un +nα se anulan → queda **n + nα**.
+
+**Una forma más corta de escribir lo mismo («sacar factor común»):** n − nα = **n·(1 − α)** y n + nα = **n·(1 + α)**. Compruébalo con números: 10 − 10·0,2 = 8, y 10·(1 − 0,2) = 10·0,8 = 8. Es lo mismo; solo «saco la n fuera» porque está en los dos trozos.
+
+**⑤ Fracciones molares** (y = moles de ese gas / moles totales, Paso 0)
+
+$$y_{COCl_2} = \dfrac{n\,(1 - \alpha)}{n\,(1 + \alpha)} \qquad y_{CO} = y_{Cl_2} = \dfrac{n\,\alpha}{n\,(1 + \alpha)}$$
+
+**La n está arriba y abajo multiplicando, así que se tacha** (igual que 3·5 / 3·7 = 5/7: el 3 se va). Por eso me daba igual cuánto valía:
 
 $$y_{COCl_2} = \dfrac{1 - \alpha}{1 + \alpha} \qquad y_{CO} = y_{Cl_2} = \dfrac{\alpha}{1 + \alpha}$$
 
-**⑥ Kp con presiones parciales** (Dalton: P_A = y_A · P_T)
+Con los números de antes (α = 0,2): y_COCl₂ = 0,8/1,2 = 0,667, y con los moles 8/12 = 0,667. **Sale lo mismo.**
 
-$$K_p = \dfrac{P_{CO}\,P_{Cl_2}}{P_{COCl_2}} = \dfrac{\left(\dfrac{\alpha}{1+\alpha}P_T\right)^2}{\dfrac{1-\alpha}{1+\alpha}P_T} = \dfrac{\alpha^2\,P_T}{(1-\alpha)(1+\alpha)} = \dfrac{\alpha^2\,P_T}{1-\alpha^2}$$
+**⑥ La Kp con presiones parciales, trozo a trozo**
 
-**⑦ Despejo α** (P_T = 1,00 atm, Kp = 0,0444)
+La Kp de esta reacción es (productos arriba, reactivo abajo):
 
-$$0{,}0444\,(1 - \alpha^2) = \alpha^2 \quad\Rightarrow\quad \alpha^2 = \dfrac{0{,}0444}{1{,}0444} = 0{,}04251 \quad\Rightarrow\quad \alpha = 0{,}206$$
+$$K_p = \dfrac{P_{CO}\cdot P_{Cl_2}}{P_{COCl_2}}$$
+
+**Trozo 1 · Cada presión parcial** (Dalton, P_A = y_A · P_T):
+
+$$P_{CO} = P_{Cl_2} = \dfrac{\alpha}{1+\alpha}\cdot P_T \qquad P_{COCl_2} = \dfrac{1-\alpha}{1+\alpha}\cdot P_T$$
+
+**Trozo 2 · Lo de arriba.** P_CO · P_Cl₂ es **lo mismo multiplicado por sí mismo** (las dos valen igual), o sea, **al cuadrado**. Al elevar al cuadrado, cada cosa se eleva al cuadrado:
+
+$$P_{CO}\cdot P_{Cl_2} = \dfrac{\alpha^2}{(1+\alpha)^2}\cdot P_T^2$$
+
+**Trozo 3 · Divido arriba entre abajo.** Lo hago por partes:
+- **Las P_T:** arriba P_T² (= P_T·P_T), abajo P_T. Se tacha una → queda **P_T** arriba.
+- **Los (1 + α):** arriba (1 + α)² en el denominador, abajo (1 + α) en el denominador. Dividir entre una fracción es multiplicar por ella dada la vuelta: (1 + α)/(1 − α). Así que un (1 + α) se tacha y queda **(1 + α)·(1 − α)** abajo.
+- **Lo que queda:** α² arriba.
+
+$$K_p = \dfrac{\alpha^2\,P_T}{(1+\alpha)\,(1-\alpha)}$$
+
+**Trozo 4 · (1 + α)·(1 − α) = 1 − α².** Si lo multiplicas todo con todo: 1·1 − 1·α + α·1 − α·α = 1 − α + α − α² = **1 − α²** (el −α y el +α se anulan). Con números: 1,2 · 0,8 = 0,96, y 1 − 0,2² = 1 − 0,04 = 0,96 ✓.
+
+$$K_p = \dfrac{\alpha^2\,P_T}{1-\alpha^2}$$
+
+**⑦ Despejo α** (P_T = 1,00 atm, Kp = 0,0444), paso a paso
+
+1. Meto los números: 0,0444 = α² · 1 / (1 − α²).
+2. Paso el (1 − α²) que divide al otro lado multiplicando: **0,0444·(1 − α²) = α²**.
+3. Reparto el 0,0444: 0,0444 − 0,0444·α² = α².
+4. Junto las α² en un lado: 0,0444 = α² + 0,0444·α² = **1,0444·α²** (tengo 1 α² más 0,0444 α²).
+5. Despejo: α² = 0,0444 / 1,0444 = **0,04251**.
+6. Raíz cuadrada: α = √0,04251 = **0,206** → el **20,6 %**.
+
+**Comprobación con números** (empiezo con 1 mol, α = 0,206): quedan 0,794 de COCl₂ y salen 0,206 de CO y 0,206 de Cl₂. Total 1,206. Fracciones: 0,794/1,206 = 0,658 y 0,206/1,206 = 0,171. Con P_T = 1: Kp = 0,171 · 0,171 / 0,658 = **0,0444** ✓.
 
 RESULTADO: **ΔH° ≈ 1,1·10² kJ/mol · α ≈ 20,6 %**
 
 **Lo que tienes que llevarte:**
-- **Disociación A ⇌ B + C con α y P_T:** Kp = α²P_T/(1 − α²). No hace falta saber moles ni volumen.
+- **Si una molécula se rompe en dos trozos distintos (como el fosgeno) y te dan α y P_T:** Kp = α²P_T/(1 − α²). No hace falta saber moles ni volumen: la n se tacha. Pero mejor que sepas **sacarlo** (pasos ④ a ⑥) que memorizarlo.
 - Si cambias la P_T, cambia α (Le Châtelier), pero no la K.
 
 ##### P9-9 · Segundo parcial, 19 de diciembre de 2024 (ej. 3) · I₂ ⇌ 2 I: ΔH° y la temperatura para α = 2 %
@@ -467,23 +512,50 @@ $$\Delta H^0 = \dfrac{8{,}314 \cdot (-5{,}586)}{-2{,}943\cdot10^{-4}} = 1{,}58\c
 
 **③ La tabla con α** (por cada I₂ que se rompe salen **2** I)
 
+Igual que en el P9-8: no sé cuántos moles hay, así que los llamo **n** (se tachará), y se rompen **nα**. **La diferencia:** cada I₂ que se rompe da **2** átomos de I, así que salen **2nα**.
+
 **Reacción** I₂ (g) → 2 I (g) (en equilibrio, ⇌)
 
 | | I₂ | I | Total |
 |---|---|---|---|
 | Inicio | n | 0 | n |
 | Cambio | −nα | +2nα | |
-| **Equilibrio** | **n(1 − α)** | **2nα** | **n(1 + α)** |
+| **Equilibrio** | **n − nα = n(1 − α)** | **2nα** | **n − nα + 2nα = n(1 + α)** |
+| Con 100 mol y α = 0,02 | 98 | 4 | 102 |
 
-**④ Kp para α = 0,02 y P_T = 1 atm**
+(Total: −nα + 2nα = +nα, así que n + nα = n(1 + α), como en el P9-8.)
 
-$$K_p = \dfrac{P_I^2}{P_{I_2}} = \dfrac{\left(\dfrac{2\alpha}{1+\alpha}P_T\right)^2}{\dfrac{1-\alpha}{1+\alpha}P_T} = \dfrac{4\alpha^2 P_T}{1-\alpha^2} = \dfrac{4\cdot 0{,}02^2 \cdot 1}{1 - 0{,}0004} = 1{,}60\cdot10^{-3}$$
+**④ Kp para α = 0,02 y P_T = 1 atm**, trozo a trozo (es lo mismo que en el P9-8 ⑥; mira allí cada paso si te pierdes)
 
-**⑤ Van't Hoff con la T como incógnita** (punto conocido: 1,8·10⁻⁴ a 872 K)
+1. **Fracciones** (la n se tacha): y_I = 2α/(1 + α) · y_I₂ = (1 − α)/(1 + α).
+2. **Presiones** (Dalton): P_I = 2α/(1 + α) · P_T · P_I₂ = (1 − α)/(1 + α) · P_T.
+3. **La Kp:** Kp = P_I² / P_I₂ (el 2 de «2 I» va de exponente).
+4. **Arriba, al cuadrado:** (2α)² = 2α · 2α = **4α²**. **De ahí sale el 4.** Y queda 4α²/(1 + α)² · P_T².
+5. **Divido** como en el P9-8: se tacha una P_T y un (1 + α), y (1 + α)(1 − α) = 1 − α².
 
-$$\ln\dfrac{1{,}8\cdot10^{-4}}{1{,}60\cdot10^{-3}} = \dfrac{1{,}58\cdot10^{5}}{8{,}314}\left(\dfrac{1}{T} - \dfrac{1}{872}\right) \quad\Rightarrow\quad -2{,}185 = 18\,981\left(\dfrac{1}{T} - 1{,}1468\cdot10^{-3}\right)$$
+$$K_p = \dfrac{P_I^2}{P_{I_2}} = \dfrac{4\alpha^2 P_T}{1-\alpha^2} = \dfrac{4\cdot 0{,}02^2 \cdot 1}{1 - 0{,}02^2} = \dfrac{4\cdot 0{,}0004}{1 - 0{,}0004} = \dfrac{0{,}0016}{0{,}9996} = 1{,}60\cdot10^{-3}$$
 
-$$\dfrac{1}{T} = 1{,}1468\cdot10^{-3} - \dfrac{2{,}185}{18\,981} = 1{,}1468\cdot10^{-3} - 1{,}151\cdot10^{-4} = 1{,}0317\cdot10^{-3}$$
+**Comprobación con los números de la tabla** (100 mol, α = 0,02): fracciones 4/102 = 0,0392 y 98/102 = 0,961. Kp = 0,0392² / 0,961 = 0,00154/0,961 = **1,60·10⁻³** ✓.
+
+**⑤ Van't Hoff con la T como incógnita** (punto conocido: K₁ = 1,8·10⁻⁴ a T₁ = 872 K; quiero la T a la que K = 1,60·10⁻³)
+
+Es la misma ecuación del paso ②, pero ahora lo que no sé es **una temperatura**. Paso a paso:
+
+1. **Escribo van't Hoff** con lo que sé (ΔH° = 1,58·10⁵ J/mol del paso ②):
+
+$$\ln\dfrac{1{,}8\cdot10^{-4}}{1{,}60\cdot10^{-3}} = \dfrac{1{,}58\cdot10^{5}}{8{,}314}\left(\dfrac{1}{T} - \dfrac{1}{872}\right)$$
+
+2. **Calculo lo que son números:** ln(1,8·10⁻⁴ / 1,60·10⁻³) = ln(0,1125) = **−2,185** · 1,58·10⁵ / 8,314 = **18 981** · 1/872 = **1,1468·10⁻³**:
+
+$$-2{,}185 = 18\,981\cdot\left(\dfrac{1}{T} - 1{,}1468\cdot10^{-3}\right)$$
+
+3. **Paso el 18 981 al otro lado dividiendo** (está multiplicando a todo el paréntesis): −2,185 / 18 981 = **−1,151·10⁻⁴**:
+
+$$-1{,}151\cdot10^{-4} = \dfrac{1}{T} - 1{,}1468\cdot10^{-3}$$
+
+4. **Paso el 1,1468·10⁻³ al otro lado sumando** (está restando):
+
+$$\dfrac{1}{T} = 1{,}1468\cdot10^{-3} - 1{,}151\cdot10^{-4} = 1{,}0317\cdot10^{-3}$$
 
 **⑥ Le doy la vuelta**
 
@@ -494,7 +566,7 @@ $$T = \dfrac{1}{1{,}0317\cdot10^{-3}} = 969\ \text{K}$$
 RESULTADO: **ΔH° ≈ 1,6·10² kJ/mol · α = 2 % a T ≈ 969 K** (el profesor: 968 K)
 
 **Lo que tienes que llevarte:**
-- **A ⇌ 2 B:** Kp = 4α²P_T/(1 − α²). El 2 de la reacción hace el 4.
+- **Si una molécula se rompe en dos trozos iguales (como el I₂ en 2 I):** Kp = 4α²P_T/(1 − α²). El 4 sale de (2α)² = 4α².
 - **Van't Hoff dos veces:** primero para ΔH°, luego para la T con la K que pide el problema.
 
 ## Tipo D · Reparto entre dos disolventes (extracción)
