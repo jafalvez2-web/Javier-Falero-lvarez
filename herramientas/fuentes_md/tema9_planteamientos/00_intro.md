@@ -94,7 +94,7 @@ Cada problema tiene **su película** (un dibujo con esos momentos, con las molé
 
 $$a\,A + b\,B \rightleftharpoons g\,G + h\,H \qquad K_c = \dfrac{[G]^g\,[H]^h}{[A]^a\,[B]^b} \qquad K_p = \dfrac{P_G^{\,g}\,P_H^{\,h}}{P_A^{\,a}\,P_B^{\,b}}$$
 
-- **[ ] = concentración en el equilibrio** (mol/L). P = presión parcial en el equilibrio (atm).
+- **[ ] = concentración en el equilibrio** (mol/L). P_A = presión parcial del gas A en el equilibrio (atm), con las mismas letras que en el Tema 8.
 - **Sólidos (s) y líquidos puros (l) NO entran** (diap. 9).
 - Doblo los coeficientes → **K²**. Doy la vuelta a la reacción → **1/K**. Sumo reacciones → **multiplico las K** (diap. 6).
 
@@ -106,7 +106,9 @@ R = 0,08206 atm·L/(mol·K), T en kelvin. **Si Δn = 0, Kp = Kc.**
 
 ### Presiones parciales (gases ideales)
 
-$$P_i = \dfrac{n_i}{V}\,R\,T = [\,i\,]\,R\,T \qquad P_i = x_i \cdot P_{total} \qquad P_{total} = \dfrac{n_{total}\,R\,T}{V}$$
+$$P_A = \dfrac{n_A}{V}\,R\,T = [A]\,R\,T \qquad P_A = y_A \cdot P_T \qquad P_T = P_A + P_B + \dots = \dfrac{n_T\,R\,T}{V}$$
+
+**Las letras, las mismas que en el Tema 8 (Dalton):** P_A = presión parcial de A · P_T = presión total · y_A = fracción molar de A **en el gas** (y = gas, como el vapor del Tema 8) · n_T = moles totales. ⚠️ Aquí no uso «x» para la fracción molar porque en este tema la **x** es lo que reacciona en la tabla.
 
 ### Grado de disociación (diap. 8)
 

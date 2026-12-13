@@ -200,8 +200,8 @@ def T_raoult():
     o.append(matraz_cerrado(110, 230, 9, 0, 6, 0, ['líquido puro', 'P⁰ (solo depende de T)'], None))
     o.append(matraz_cerrado(330, 230, 6, 3, 4, 2, ['mezcla de A y B', 'cada uno aporta xᵢ · Pᵢ⁰'], None))
     o.append(lineas(450, 80, ['Raoult (diap. 13):', 'P_A = x_A · P_A⁰', 'P_B = x_B · P_B⁰'], 12.5))
-    o.append(lineas(450, 150, ['Dalton:', 'P_total = P_A + P_B'], 12.5))
-    o.append(lineas(450, 205, ['En el vapor:', 'y_A = P_A / P_total'], 12.5))
+    o.append(lineas(450, 150, ['Dalton:', 'P_T = P_A + P_B'], 12.5))
+    o.append(lineas(450, 205, ['En el vapor:', 'y_A = P_A / P_T'], 12.5))
     # gráfica ideal
     x0, y0 = 60, 470
     o.append(numero(16, 290, 2, 'Ideal: rectas · con desviaciones: curvas (diap. 14)'))
@@ -255,7 +255,7 @@ def T_teb():
         Tm += .2
     o.append(f"<line x1='{X(Tm)}' y1='{Y(1)}' x2='{X(Tm)}' y2='{y0}' stroke='{MO}' stroke-width='2'/>")
     o.append(t(X(Tm), y0 + 32, f'Teb mezcla ≈ {Tm:.0f}', 10.5, 'bold', MO))
-    o.append(lineas(510, 90, ['Cómo se lee:', '1) a cada T, P_mezcla =', '   x_A·P_A⁰ + x_B·P_B⁰ (morada)', '2) busco dónde la morada', '   corta la línea de 1 atm', '3) esa T es la de ebullición', '   (entre las de los puros)'], 11.5))
+    o.append(lineas(510, 90, ['Cómo se lee:', '1) a cada T, P_T =', '   x_A·P_A⁰ + x_B·P_B⁰ (morada)', '2) busco dónde la morada', '   corta la línea de 1 atm', '3) esa T es la de ebullición', '   (entre las de los puros)'], 11.5))
     return fig(350, ''.join(o))
 
 
@@ -504,7 +504,7 @@ SPEC['P8-25'] = p_campana
 def p_raoult_spec():
     S = {}
     S['P8-16'] = lambda: raoult((5, 4), (6, 2), 'P ?', ['25 g de A (M 100) + 25 g de B (M 110)', 'P_A⁰ = 95 · P_B⁰ = 42 mmHg (55 °C)'],
-                                ['A es más volátil (95 > 42):', 'en el vapor hay MÁS A que en el líquido', 'y_A = x_A·P_A⁰ / P'],
+                                ['A es más volátil (95 > 42):', 'en el vapor hay MÁS A que en el líquido', 'y_A = x_A·P_A⁰ / P_T'],
                                 ['gramos → moles → fracciones molares del líquido', 'Raoult + Dalton → P · luego composición del vapor'])
     S['P8-17'] = lambda: raoult((3, 6), (2, 6), '331 → 347', ['1,2 mol A + 2,3 mol B → 331 mmHg', '+1 mol de B → 347 mmHg'],
                                 ['Al añadir B la presión SUBE:', 'B es el más volátil'],
@@ -740,9 +740,9 @@ def TD_acido():
 def TE_patio():
     o = [t(FW / 2, 22, 'Mitad A (volátil, azul) y mitad B (poco volátil, rojo) · P⁰ de A = 100 y P⁰ de B = 40 mmHg', 12.5, 'bold', MO)]
     o.append(matraz_cerrado(150, 260, 9, 9, 5, 2, ['líquido: 50 % A · 50 % B', 'vapor: 5 A y 2 B → 71 % A'], None))
-    o.append(lineas(300, 70, ['1) Raoult, cada uno en el líquido:', '   P(A) = 0,5 · 100 = 50 mmHg', '   P(B) = 0,5 · 40 = 20 mmHg'], 12, 'start', '#222', RO))
-    o.append(lineas(300, 140, ['2) Dalton, la total:', '   P = 50 + 20 = 70 mmHg'], 12, 'start', '#222', RO))
-    o.append(lineas(300, 195, ['3) El vapor:', '   y(A) = 50 / 70 = 0,71'], 12, 'start', '#222', RO))
+    o.append(lineas(300, 70, ['1) Raoult, cada uno en el líquido:', '   P_A = 0,5 · 100 = 50 mmHg', '   P_B = 0,5 · 40 = 20 mmHg'], 12, 'start', '#222', RO))
+    o.append(lineas(300, 140, ['2) Dalton, la total:', '   P_T = 50 + 20 = 70 mmHg'], 12, 'start', '#222', RO))
+    o.append(lineas(300, 195, ['3) El vapor:', '   y_A = 50 / 70 = 0,71'], 12, 'start', '#222', RO))
     o.append(caja(40, 310, 640, 56, ['El vapor es MÁS RICO en el volátil que el líquido (71 % frente a 50 %)',
                                      'como niños inquietos y tranquilos: por la puerta salen más inquietos'], MO))
     o.append(bola(60, 390, AZ, 6) + t(72, 394, 'A (se escapa fácil)', 11, 'normal', '#222', 'start') + bola(240, 390, RO, 6) + t(252, 394, 'B (le cuesta escapar)', 11, 'normal', '#222', 'start'))

@@ -1,3 +1,4 @@
+import re
 """Dibujos de laboratorio con material de verdad (SVG), estilo «pizarra limpia».
 
 Piezas (cada función devuelve SVG y se coloca con coordenadas):
@@ -27,9 +28,14 @@ def esc(s):
     return html.escape(s, quote=False)
 
 
+def _subs(s):
+    """P_A, y_NO₂, P_T… → subíndice de verdad (como en el texto de los apuntes)."""
+    return re.sub(r'(?<=[A-Za-zα⁰])_([A-Za-z0-9₀-₉]+)', r"<tspan baseline-shift='sub' font-size='75%'>\1</tspan>", s)
+
+
 def texto(x, y, t, size=11, weight='normal', color='#222', anchor='middle', italic=False):
     st = " font-style='italic'" if italic else ''
-    return f"<text x='{x}' y='{y}' text-anchor='{anchor}' font-size='{size}' font-weight='{weight}' fill='{color}'{st} {FONT}>{esc(t)}</text>"
+    return f"<text x='{x}' y='{y}' text-anchor='{anchor}' font-size='{size}' font-weight='{weight}' fill='{color}'{st} {FONT}>{_subs(esc(t))}</text>"
 
 
 def rotulo(x, y, lineas, size=11, anchor='middle', color='#222', first_color='#7209b9'):

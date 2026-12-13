@@ -35,7 +35,7 @@ En las salas del tipo A, la K salía de las puertas: el 30 % que se va y el 10 %
 
 **Reacción** H₂O (l) ⇌ H₂O (g)
 
-El líquido **no entra en la K** (es un líquido puro), así que **Kp = P(vapor)**: la presión que hace el vapor **es** la constante de equilibrio. Se llama **presión de vapor**.
+El líquido **no entra en la K** (es un líquido puro), así que **Kp = P_vapor**: la presión que hace el vapor **es** la constante de equilibrio. Se llama **presión de vapor**.
 
 [[IMG img/t9_TC_vapor.svg 100%]]
 
@@ -107,9 +107,9 @@ $$\ln\dfrac{K_1}{K_2} = y \ \Rightarrow\ \dfrac{K_1}{K_2} = e^{\,y}$$
 |---|---|---|---|---|
 | Equilibrio | n(1 − α) | nα | nα | n(1 + α) |
 
-Cada presión parcial es su fracción × P, y la n se va:
+Cada presión parcial es su fracción en el gas por la total (Dalton, como en el Tema 8: P_A = y_A·P_T), y la n se va:
 
-$$K_p = \dfrac{\alpha^2\,P}{1-\alpha^2} \qquad \text{(para A ⇌ 2 B: } K_p = \dfrac{4\alpha^2\,P}{1-\alpha^2}\text{)}$$
+$$K_p = \dfrac{\alpha^2\,P_T}{1-\alpha^2} \qquad \text{(para A ⇌ 2 B: } K_p = \dfrac{4\alpha^2\,P_T}{1-\alpha^2}\text{)}$$
 
 ⚠️ Estas dos fórmulas no están escritas en las diapositivas; se deducen en cada problema (P9-8 y P9-9). Mejor que sepas deducirlas a memorizarlas.
 
@@ -139,7 +139,7 @@ K₁ a T₁ · K₂ a T₂ (uno es la incógnita) --[① T en K, ΔH° en J/mol]
 
 ### Los detalles del enunciado
 
-- **«En el equilibrio de evaporización del agua: H₂O (l) ⇌ H₂O (g)»**: la evaporación es un equilibrio (diap. 3). El líquido **no entra** en la K: **Kp = P(H₂O gas) = presión de vapor**.
+- **«En el equilibrio de evaporización del agua: H₂O (l) ⇌ H₂O (g)»**: la evaporación es un equilibrio (diap. 3). El líquido **no entra** en la K: **Kp = P_H₂O (gas) = presión de vapor**.
 - **«ΔH° = 40,64 kJ/mol»**: positiva (evaporar cuesta energía): al calentar, la K (la presión de vapor) **sube**. En J/mol: 40 640.
 - **«Sabiendo que KP = 1 atm a 100 °C»**: el punto conocido: a 100 °C (373,15 K) la presión de vapor es 1 atm. Es justo por qué el agua **hierve a 100 °C** a nivel del mar.
 - **«calcula la presión de vapor del agua a 25 °C»**: la K a T₂ = 298,15 K.
@@ -215,7 +215,7 @@ RESULTADO: **P vapor (25 °C) ≈ 0,037 atm (28 mmHg) · a 0,020 atm hierve a �
 ### Los detalles del enunciado
 
 - **«se calienta el cloruro amónico (sólido), se descompone produciendo cloruro de hidrógeno y amoniaco en fase gas»**: NH₄Cl (s) ⇌ NH₃ (g) + HCl (g). El sólido **no entra en la K**.
-- **«La presión total en el equilibrio a 427 °C vale 4560 mmHg y a 459 °C vale 8360 mmHg»**: es la **suma** de P(NH₃) + P(HCl). Como salen **a la vez, uno y uno** (y no había antes), las dos presiones son **iguales**: cada una es **la mitad** de la total.
+- **«La presión total en el equilibrio a 427 °C vale 4560 mmHg y a 459 °C vale 8360 mmHg»**: es la **suma** de P_NH₃ + P_HCl. Como salen **a la vez, uno y uno** (y no había antes), las dos presiones son **iguales**: cada una es **la mitad** de la total.
 - **«a) El valor de la constante de equilibrio KP»**: la calculo en **atm** (4560/760 = 6 atm, 8360/760 = 11 atm).
 - **«b) La entalpía … suponiendo que no varía con la temperatura»**: es la hipótesis de van't Hoff (diap. 15). Con dos K a dos T → ΔH°.
 
@@ -223,11 +223,11 @@ RESULTADO: **P vapor (25 °C) ≈ 0,037 atm (28 mmHg) · a 0,020 atm hierve a �
 - **Momento 1:** a 427 °C, el sólido suelta NH₃ y HCl hasta que la presión total es 6 atm: 3 + 3.
 - **Momento 2:** a 459 °C se descompone más: 11 atm (5,5 + 5,5). La K ha subido → es **endotérmica**.
 
-**Lo que vamos a hacer:** Paso las presiones a atm y las reparto a medias (①). Kp = P(NH₃)·P(HCl) a cada T (②). Con las dos K y las dos T, van't Hoff (③) y despejo ΔH° (④).
+**Lo que vamos a hacer:** Paso las presiones a atm y las reparto a medias (①). Kp = P_NH₃·P_HCl a cada T (②). Con las dos K y las dos T, van't Hoff (③) y despejo ΔH° (④).
 
 [[PLAN
-4560 mmHg = 6 atm --[① ÷ 2]--> 3 atm cada gas --[② Kp = P·P]--> !Kp (427 °C) = 9,00
-8360 mmHg = 11 atm --[① ÷ 2]--> 5,5 atm cada gas --[② Kp = P·P]--> !Kp (459 °C) = 30,25 --[③ van't Hoff con las dos]--> −1,212 = (ΔH°/R)(−6,24·10⁻⁵) --[④ despejo]--> !ΔH°
+P_T = 4560 mmHg = 6 atm --[① ÷ 2]--> P_NH₃ = P_HCl = 3 atm --[② Kp = P_NH₃·P_HCl]--> !Kp (427 °C) = 9,00
+P_T = 8360 mmHg = 11 atm --[① ÷ 2]--> 5,5 atm cada gas --[② Kp = P_NH₃·P_HCl]--> !Kp (459 °C) = 30,25 --[③ van't Hoff con las dos]--> −1,212 = (ΔH°/R)(−6,24·10⁻⁵) --[④ despejo]--> !ΔH°
 ]]
 
 **① Presiones parciales** (momento 1 y 2: NH₃ y HCl salen 1 a 1)
@@ -277,13 +277,13 @@ En un recipiente se introduce un poco de CaCO₃ y se cierra. Al calentar a 1000
 
 **Lo que te preguntan:** en CaCO₃ (s) ⇌ CaO (s) + CO₂ (g), con ΔH° = 178 kJ/mol, ¿qué pasa si i) enfrío, ii) meto N₂, iii) quito CaO, iv) reduzco el volumen?
 
-**Antes de nada:** solo hay un gas, así que **Kp = P(CO₂)**. El equilibrio es «la presión de CO₂ tiene que valer Kp».
+**Antes de nada:** solo hay un gas, así que **Kp = P_CO₂**. El equilibrio es «la presión de CO₂ tiene que valer Kp».
 
 **Respuesta, una a una:**
 - **i) Enfrío → izquierda, y la K baja.** La reacción es endotérmica (ΔH° > 0): hacia la derecha **gasta calor**. Si quito calor, el equilibrio va hacia el lado que lo **suelta**, la izquierda. Es el único cambio que **cambia la K**: a menos temperatura, Kp más pequeña → en el nuevo equilibrio hay **menos CO₂**.
-- **ii) Meto N₂ → no se mueve.** Volumen fijo: la P(CO₂) no cambia, así que sigue valiendo Kp.
+- **ii) Meto N₂ → no se mueve.** Volumen fijo: la P_CO₂ no cambia, así que sigue valiendo Kp.
 - **iii) Quito un poco de CaO → no se mueve.** Es sólido, no está en la K. Mientras quede algo de CaO, da igual cuánto.
-- **iv) Reduzco el volumen → izquierda.** Al apretar, la P(CO₂) sube por encima de Kp. Para bajarla, parte del CO₂ se junta con CaO y forma CaCO₃ (izquierda), hasta que la P(CO₂) **vuelve a valer Kp**. Al final, la **misma presión** de CO₂ que antes, pero **menos moles** de CO₂ (porque el volumen es menor) y más CaCO₃.
+- **iv) Reduzco el volumen → izquierda.** Al apretar, la P_CO₂ sube por encima de Kp. Para bajarla, parte del CO₂ se junta con CaO y forma CaCO₃ (izquierda), hasta que la P_CO₂ **vuelve a valer Kp**. Al final, la **misma presión** de CO₂ que antes, pero **menos moles** de CO₂ (porque el volumen es menor) y más CaCO₃.
 
 ##### T9-5.8 · Primera convocatoria, 6 de febrero de 2015 (ej. 1d) · CaO + CO₂ ⇌ CaCO₃
 
@@ -293,12 +293,12 @@ Si se establece en un recipiente cerrado el equilibrio CaO (s) + CO₂ (g) ⇌ C
 
 **Lo que te preguntan:** en CaO (s) + CO₂ (g) ⇌ CaCO₃ (s), con ΔH = −177,6 kJ/mol, ¿hacia dónde va si (i) caliento, (ii) cambia la proporción de sólidos, (iii) aumento el volumen?
 
-**Antes de nada:** es la reacción del T9-5.6 **al revés**. Aquí el CO₂ es **reactivo**, así que Kp = 1/P(CO₂), y la reacción hacia la derecha es **exotérmica**.
+**Antes de nada:** es la reacción del T9-5.6 **al revés**. Aquí el CO₂ es **reactivo**, así que Kp = 1/P_CO₂, y la reacción hacia la derecha es **exotérmica**.
 
 **Respuesta, una a una:**
 - **(i) Caliento → izquierda** (se suelta CO₂). Hacia la derecha la reacción **suelta** calor; si le doy calor, el equilibrio va hacia el lado que lo **gasta**, la izquierda. La K cambia (baja), y en el nuevo equilibrio hay **más** CO₂.
 - **(ii) Cambio la proporción CaO/CaCO₃ → no se mueve.** Los dos son **sólidos**: no entran en la K. Mientras haya de los dos, su proporción da igual.
-- **(iii) Aumento el volumen → izquierda.** Al tener más sitio, la P(CO₂) baja por debajo de la del equilibrio. Para recuperarla, se descompone CaCO₃ y suelta CO₂ (izquierda, el lado con **más gas**: 1 frente a 0), hasta que la P(CO₂) vuelve a su valor.
+- **(iii) Aumento el volumen → izquierda.** Al tener más sitio, la P_CO₂ baja por debajo de la del equilibrio. Para recuperarla, se descompone CaCO₃ y suelta CO₂ (izquierda, el lado con **más gas**: 1 frente a 0), hasta que la P_CO₂ vuelve a su valor.
 
 **Truco:** cuando solo hay un gas, piensa siempre «¿la presión de ese gas está por encima o por debajo de la del equilibrio?». Si está por debajo, el equilibrio produce más gas; si está por encima, lo gasta.
 
@@ -310,7 +310,7 @@ En un recipiente se introduce un poco de NaHCO₃ y se cierra. Al calentar en un
 
 **Lo que te preguntan:** en 2 NaHCO₃ (s) ⇌ Na₂CO₃ (s) + H₂O (g) + CO₂ (g), con ΔH° > 0, ¿qué pasa si i) meto N₂, ii) quito sólido, iii) reduzco el volumen, iv) abro el recipiente?
 
-**Antes de nada:** **Kp = P(H₂O)·P(CO₂)** (los sólidos no entran).
+**Antes de nada:** **Kp = P_H₂O·P_CO₂** (los sólidos no entran).
 
 **Respuesta, una a una:**
 - **i) N₂ a volumen fijo → no se mueve.** No cambia ninguna presión parcial.
@@ -377,18 +377,18 @@ Sin Cl⁻, el equilibrio pierde un reactivo y va a la **izquierda** para reponer
 
 - **«COCl₂ ⇌ CO (g) + Cl₂ (g)»**: una molécula da **dos**. Todo gas.
 - **«KP 6,7·10⁻⁹ a 99,8 °C y 4,44·10⁻² a 395 °C»**: dos K a dos T → **ΔH°** (van't Hoff). La K sube muchísimo → endotérmica.
-- **«porcentaje de disociación del COCl₂ a 395 °C cuando la presión total es de 1,00 atm»**: α con la Kp de 395 °C. Hay que escribir la Kp **en función de α y de la P total** (no me dan moles ni volumen).
+- **«porcentaje de disociación del COCl₂ a 395 °C cuando la presión total es de 1,00 atm»**: α con la Kp de 395 °C. Hay que escribir la Kp **en función de α y de la P_T** (presión total) (no me dan moles ni volumen).
 
 **¿Qué pasa? Momento a momento:**
 - **Momento 1:** fosgeno puro.
 - **Momento 2:** a 99,8 °C casi no se rompe nada (K = 6,7·10⁻⁹).
 - **Momento 3:** a 395 °C se rompe el 20 %: de cada 20 COCl₂, 4 dan 4 CO y 4 Cl₂.
 
-**Lo que vamos a hacer:** Van't Hoff con las dos K para ΔH° (① a ③). Para α: tabla con n mol y α (④), fracciones molares (⑤), Kp con P_i = x_i·P (⑥) y despejo α (⑦).
+**Lo que vamos a hacer:** Van't Hoff con las dos K para ΔH° (① a ③). Para α: tabla con n mol y α (④), fracciones molares (⑤), Kp con P_A = y_A·P_T (⑥) y despejo α (⑦).
 
 [[PLAN
 K = 6,7·10⁻⁹ a 372,95 K · K = 4,44·10⁻² a 668,15 K --[① ln (K₁/K₂)]--> −15,71 --[② 1/T₂ − 1/T₁]--> −1,185·10⁻³ --[③ ΔH° = R·ln ÷ paréntesis]--> !ΔH°
-n mol COCl₂, α --[④ tabla]--> n(1 − α) · nα · nα --[⑤ fracciones]--> (1 − α)/(1 + α) · α/(1 + α) --[⑥ P_i = x_i·P en la Kp]--> α²P/(1 − α²) = 0,0444 --[⑦ despejo]--> !α
+n mol COCl₂, α --[④ tabla]--> n(1 − α) · nα · nα --[⑤ fracciones]--> (1 − α)/(1 + α) · α/(1 + α) --[⑥ P_A = y_A·P_T en la Kp]--> α²P_T/(1 − α²) = 0,0444 --[⑦ despejo]--> !α
 ]]
 
 **① Logaritmo** (T₁ = 99,8 + 273,15 = 372,95 K; T₂ = 395 + 273,15 = 668,15 K)
@@ -415,21 +415,21 @@ $$\Delta H^0 = \dfrac{R \cdot \ln(K_1/K_2)}{\frac{1}{T_2} - \frac{1}{T_1}} = \df
 
 **⑤ Fracciones molares** (cada uno ÷ total; la n se va)
 
-$$x_{COCl_2} = \dfrac{1 - \alpha}{1 + \alpha} \qquad x_{CO} = x_{Cl_2} = \dfrac{\alpha}{1 + \alpha}$$
+$$y_{COCl_2} = \dfrac{1 - \alpha}{1 + \alpha} \qquad y_{CO} = y_{Cl_2} = \dfrac{\alpha}{1 + \alpha}$$
 
-**⑥ Kp con presiones parciales** (P_i = x_i · P)
+**⑥ Kp con presiones parciales** (Dalton: P_A = y_A · P_T)
 
-$$K_p = \dfrac{P_{CO}\,P_{Cl_2}}{P_{COCl_2}} = \dfrac{\left(\dfrac{\alpha}{1+\alpha}P\right)^2}{\dfrac{1-\alpha}{1+\alpha}P} = \dfrac{\alpha^2\,P}{(1-\alpha)(1+\alpha)} = \dfrac{\alpha^2\,P}{1-\alpha^2}$$
+$$K_p = \dfrac{P_{CO}\,P_{Cl_2}}{P_{COCl_2}} = \dfrac{\left(\dfrac{\alpha}{1+\alpha}P_T\right)^2}{\dfrac{1-\alpha}{1+\alpha}P_T} = \dfrac{\alpha^2\,P_T}{(1-\alpha)(1+\alpha)} = \dfrac{\alpha^2\,P_T}{1-\alpha^2}$$
 
-**⑦ Despejo α** (P = 1,00 atm, Kp = 0,0444)
+**⑦ Despejo α** (P_T = 1,00 atm, Kp = 0,0444)
 
 $$0{,}0444\,(1 - \alpha^2) = \alpha^2 \quad\Rightarrow\quad \alpha^2 = \dfrac{0{,}0444}{1{,}0444} = 0{,}04251 \quad\Rightarrow\quad \alpha = 0{,}206$$
 
 RESULTADO: **ΔH° ≈ 1,1·10² kJ/mol · α ≈ 20,6 %**
 
 **Lo que tienes que llevarte:**
-- **Disociación A ⇌ B + C con α y P total:** Kp = α²P/(1 − α²). No hace falta saber moles ni volumen.
-- Si cambias la P total, cambia α (Le Châtelier), pero no la K.
+- **Disociación A ⇌ B + C con α y P_T:** Kp = α²P_T/(1 − α²). No hace falta saber moles ni volumen.
+- Si cambias la P_T, cambia α (Le Châtelier), pero no la K.
 
 ##### P9-9 · Segundo parcial, 19 de diciembre de 2024 (ej. 3) · I₂ ⇌ 2 I: ΔH° y la temperatura para α = 2 %
 
@@ -442,7 +442,7 @@ RESULTADO: **ΔH° ≈ 1,1·10² kJ/mol · α ≈ 20,6 %**
 - **«I₂ (g) ⇌ 2 I (g)»**: una molécula da **dos átomos**. Ojo con el **2**: en la K va al cuadrado y en la tabla sale 2nα.
 - **«KP 1,8·10⁻⁴ a 872 K y 0,048 a 1173 K»**: dos K a dos T → ΔH°. Ya están en kelvin.
 - **«estima la entalpía»**: «estima» porque van't Hoff supone ΔH° constante.
-- **«a qué temperatura el grado de disociación … a una presión de 1 atm sería del 2 %»**: con α = 0,02 y P = 1 atm saco la **K que hace falta**, y con van't Hoff la **T** a la que la K vale eso.
+- **«a qué temperatura el grado de disociación … a una presión de 1 atm sería del 2 %»**: con α = 0,02 y P_T = 1 atm saco la **K que hace falta**, y con van't Hoff la **T** a la que la K vale eso.
 
 **¿Qué pasa? Momento a momento:**
 - **Momento 1:** I₂ a 1 atm.
@@ -452,7 +452,7 @@ RESULTADO: **ΔH° ≈ 1,1·10² kJ/mol · α ≈ 20,6 %**
 
 [[PLAN
 1,8·10⁻⁴ a 872 K · 0,048 a 1173 K --[① ln (K₁/K₂) y paréntesis]--> −5,586 y −2,943·10⁻⁴ --[② ΔH°]--> !ΔH° ≈ 158 kJ/mol
-α = 0,02, P = 1 atm --[③ tabla]--> n(1 − α) · 2nα --[④ Kp = 4α²P/(1 − α²)]--> Kp = 1,60·10⁻³ --[⑤ van't Hoff con 872 K]--> 1/T --[⑥ doy la vuelta]--> !T
+α = 0,02, P_T = 1 atm --[③ tabla]--> n(1 − α) · 2nα --[④ Kp = 4α²P_T/(1 − α²)]--> Kp = 1,60·10⁻³ --[⑤ van't Hoff con 872 K]--> 1/T --[⑥ doy la vuelta]--> !T
 ]]
 
 **① El logaritmo y el paréntesis**
@@ -475,9 +475,9 @@ $$\Delta H^0 = \dfrac{8{,}314 \cdot (-5{,}586)}{-2{,}943\cdot10^{-4}} = 1{,}58\c
 | Cambio | −nα | +2nα | |
 | **Equilibrio** | **n(1 − α)** | **2nα** | **n(1 + α)** |
 
-**④ Kp para α = 0,02 y P = 1 atm**
+**④ Kp para α = 0,02 y P_T = 1 atm**
 
-$$K_p = \dfrac{P_I^2}{P_{I_2}} = \dfrac{\left(\dfrac{2\alpha}{1+\alpha}P\right)^2}{\dfrac{1-\alpha}{1+\alpha}P} = \dfrac{4\alpha^2 P}{1-\alpha^2} = \dfrac{4\cdot 0{,}02^2 \cdot 1}{1 - 0{,}0004} = 1{,}60\cdot10^{-3}$$
+$$K_p = \dfrac{P_I^2}{P_{I_2}} = \dfrac{\left(\dfrac{2\alpha}{1+\alpha}P_T\right)^2}{\dfrac{1-\alpha}{1+\alpha}P_T} = \dfrac{4\alpha^2 P_T}{1-\alpha^2} = \dfrac{4\cdot 0{,}02^2 \cdot 1}{1 - 0{,}0004} = 1{,}60\cdot10^{-3}$$
 
 **⑤ Van't Hoff con la T como incógnita** (punto conocido: 1,8·10⁻⁴ a 872 K)
 
@@ -494,7 +494,7 @@ $$T = \dfrac{1}{1{,}0317\cdot10^{-3}} = 969\ \text{K}$$
 RESULTADO: **ΔH° ≈ 1,6·10² kJ/mol · α = 2 % a T ≈ 969 K** (el profesor: 968 K)
 
 **Lo que tienes que llevarte:**
-- **A ⇌ 2 B:** Kp = 4α²P/(1 − α²). El 2 de la reacción hace el 4.
+- **A ⇌ 2 B:** Kp = 4α²P_T/(1 − α²). El 2 de la reacción hace el 4.
 - **Van't Hoff dos veces:** primero para ΔH°, luego para la T con la K que pide el problema.
 
 ## Tipo D · Reparto entre dos disolventes (extracción)

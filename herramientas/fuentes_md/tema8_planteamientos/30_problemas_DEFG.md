@@ -430,7 +430,7 @@ Cuando se mide experimentalmente el pH de disoluciones de ácidos fuertes relati
 
 **Las tres fórmulas** (diap. 13–15):
 
-$$P_A = x_A\,P_A^0 \qquad P = P_A + P_B \qquad y_A = \dfrac{P_A}{P}$$
+$$P_A = x_A\,P_A^0 \qquad P_T = P_A + P_B \qquad y_A = \dfrac{P_A}{P_T}$$
 
 (x = fracción molar en el **líquido**; y = fracción molar en el **vapor**.) El vapor siempre es **más rico en el más volátil** (el de P⁰ mayor).
 
@@ -458,19 +458,19 @@ $$P_A = x_A\,P_A^0 = 0{,}5\cdot 100 = 50 \qquad P_B = x_B\,P_B^0 = 0{,}5\cdot 40
 
 Cada gas en el vapor está en la proporción de su presión:
 
-$$y_A = \dfrac{P_A}{P} = \dfrac{50}{70} = 0{,}71$$
+$$y_A = \dfrac{P_A}{P_T} = \dfrac{50}{70} = 0{,}71$$
 
 En el **líquido** hay un 50 % de A; en el **vapor**, un **71 %**. ¿Por qué? Porque A es más volátil: se escapa con más facilidad. Es como un patio con mitad de niños inquietos y mitad tranquilos: por la puerta salen muchos más inquietos.
 
 > **El vapor siempre es más rico en el más volátil (el de P⁰ mayor).**
 
-**Cuidado con las letras:** **x** es la fracción en el **líquido**; **y**, en el **vapor**. La misma P_A los une: x_A·P_A⁰ = P_A = y_A·P.
+**Cuidado con las letras:** **x** es la fracción en el **líquido**; **y**, en el **vapor**. La misma P_A los une: x_A·P_A⁰ = P_A = y_A·P_T. (P_T = presión total. Son las mismas letras que vas a usar en el Tema 9 con los gases.)
 
 #### Paso 4 · Para qué sirve: destilar
 
 Si cojo ese vapor (71 % de A) y lo enfrío, vuelve a ser líquido con 71 % de A. Si lo vuelvo a evaporar, el nuevo vapor tendrá todavía más A… Repitiéndolo muchas veces separo los dos líquidos: es la **destilación fraccionada** (diap. 16). El P8-19 pide justo un paso de estos.
 
-**Recuerda:** P_A = x_A·P_A⁰ (líquido) → P = P_A + P_B → y_A = P_A/P (vapor).
+**Recuerda:** P_A = x_A·P_A⁰ (líquido) → P_T = P_A + P_B → y_A = P_A/P_T (vapor).
 
 #### Paso 5 · Lo que dicen las diapositivas 13-17, con sus dibujos
 
@@ -519,11 +519,11 @@ No es química nueva: son las cuentas y los trucos que vas a necesitar para los 
 
 **1. Fracción molar** (diap. 5): mol de uno ÷ mol totales. Si te dan gramos, primero a moles con cada masa molar. x_A + x_B = 1.
 
-**2. Presiones parciales en el vapor** (Tema 5, gases; igual que en el Tema 9): en el vapor cada gas empuja según su fracción: P_A = y_A·P. Por eso y_A = P_A/P.
+**2. Presiones parciales en el vapor** (Tema 5, gases; igual que en el Tema 9): en el vapor cada gas empuja según su fracción: P_A = y_A·P_T. Por eso y_A = P_A/P_T.
 
 **3. Dos sitios, dos fracciones:** **x** es en el **líquido** (de ahí sale Raoult); **y** es en el **vapor** (de ahí salen las presiones parciales). La misma P_A une los dos:
 
-$$x_A\,P_A^0 = P_A = y_A\,P$$
+$$x_A\,P_A^0 = P_A = y_A\,P_T$$
 
 **4. Dos medidas, dos incógnitas** (P8-17, P8-18): si me dan dos presiones totales con dos composiciones, escribo Raoult para las dos y tengo **un sistema de dos ecuaciones** con P_A⁰ y P_B⁰. Lo resuelvo restando o sustituyendo.
 
@@ -533,7 +533,7 @@ $$x_A\,P_A^0 = P_A = y_A\,P$$
 
 1. **Mezclo** los dos líquidos (los dos se evaporan).
 2. **En el recipiente cerrado** se escapan moléculas de A y de B hasta el equilibrio. Cada uno escapa según **cuánto hay en la superficie** (x) y **lo volátil que es** (P⁰): P_A = x_A·P_A⁰.
-3. **El vapor** tiene las dos presiones sumadas (P total) y es **más rico en el más volátil** que el líquido.
+3. **El vapor** tiene las dos presiones sumadas (P_T) y es **más rico en el más volátil** que el líquido.
 
 **Qué pienso en cada momento:**
 - En **1**: x de cada uno en el **líquido**.
@@ -560,7 +560,7 @@ g  ó  mol --[① fracciones molares x]--> x_A, x_B --[② Raoult × P⁰]--> P_
 - **a) «la presión parcial de la disolución»**: quiere decir la **presión total** de vapor (la suma).
 - **b) «fracción molar de cada componente en el vapor y su porcentaje en masa»**: y_A, y_B, y luego pasar el vapor a % en masa (con las masas molares).
 
-**Datos:** 25 g A (M 100) · 25 g B (M 110) · P_A⁰ = 95 · P_B⁰ = 42 mmHg. **Me piden:** P; y_A, y_B y % en masa del vapor.
+**Datos:** 25 g A (M 100) · 25 g B (M 110) · P_A⁰ = 95 · P_B⁰ = 42 mmHg. **Me piden:** P_T; y_A, y_B y % en masa del vapor.
 
 **¿Qué pasa?** El líquido tiene casi mitad y mitad, pero A, que se evapora más, «manda» en el vapor.
 
@@ -568,7 +568,7 @@ g  ó  mol --[① fracciones molares x]--> x_A, x_B --[② Raoult × P⁰]--> P_
 
 [[PLAN
 25 g ÷ 100  ·  25 g ÷ 110 --[① moles]--> 0,250  ·  0,2273 mol --[② fracción molar]--> x_A = 0,524
-x · P⁰ --[③ Raoult y suma]--> !P = 69,8 mmHg --[④ P_A / P]--> !y_A = 0,713 --[⑤ × M, a %]--> !69 % de A
+x · P⁰ --[③ Raoult y suma]--> !P_T = 69,8 mmHg --[④ P_A / P_T]--> !y_A = 0,713 --[⑤ × M, a %]--> !69 % de A
 ]]
 
 **① Moles**
@@ -583,7 +583,7 @@ $$x_A = \dfrac{0{,}250}{0{,}4773} = 0{,}524 \qquad x_B = 1 - 0{,}524 = 0{,}476$$
 
 $$P_A = 0{,}524 \cdot 95 = 49{,}8\ \text{mmHg} \qquad P_B = 0{,}476 \cdot 42 = 20{,}0\ \text{mmHg}$$
 
-$$P = 49{,}8 + 20{,}0 = 69{,}8 \approx 70\ \text{mmHg}$$
+$$P_T = 49{,}8 + 20{,}0 = 69{,}8 \approx 70\ \text{mmHg}$$
 
 **④ Composición del vapor**
 
@@ -595,7 +595,7 @@ $$0{,}713 \cdot 100 = 71{,}3\ \text{g de A} \qquad 0{,}287 \cdot 110 = 31{,}6\ \
 
 $$\%A = \dfrac{71{,}3}{71{,}3 + 31{,}6}\cdot 100 = 69{,}3\ \% \qquad \%B = 30{,}7\ \%$$
 
-RESULTADO: **P ≈ 70 mmHg · vapor: y_A = 0,71, y_B = 0,29 · 69 % de A y 31 % de B en masa**
+RESULTADO: **P_T ≈ 70 mmHg · vapor: y_A = 0,71, y_B = 0,29 · 69 % de A y 31 % de B en masa**
 
 **Lo que tienes que llevarte:**
 - **Misma masa ≠ mismos moles.** Raoult va con **fracción molar**.
@@ -700,7 +700,7 @@ RESULTADO: **P_A⁰ = 110 mmHg · P_B⁰ = 140 mmHg** (comprobación: 0,3·110 +
 
 ### Los detalles del enunciado
 
-- **«en equilibrio con su fase de vapor a 25 °C … 50,4 mmHg»**: P total.
+- **«en equilibrio con su fase de vapor a 25 °C … 50,4 mmHg»**: P_T (presión total).
 - **«el vapor contiene un 62,0 % (en moles) de C₆H₆»**: dato del **vapor**: y_benceno = 0,620. **No** es la composición del líquido.
 - **«porcentaje de tolueno en el líquido»**: x_tolueno · 100.
 - **«y su presión de vapor»**: P⁰ del tolueno puro (la incógnita).
@@ -708,12 +708,12 @@ RESULTADO: **P_A⁰ = 110 mmHg · P_B⁰ = 140 mmHg** (comprobación: 0,3·110 +
 
 **Datos:** P = 50,4 mmHg · y_benceno = 0,620 · P⁰_benceno = 95,1 mmHg. **Me piden:** x_tolueno (%) y P⁰_tolueno.
 
-**¿Qué pasa?** Ahora voy **al revés**: del vapor al líquido. Con y y P saco cada presión parcial (Dalton: P_i = y_i · P). Con Raoult paso de la presión parcial del benceno a su fracción en el líquido.
+**¿Qué pasa?** Ahora voy **al revés**: del vapor al líquido. Con y y P_T saco cada presión parcial (Dalton: P_A = y_A · P_T). Con Raoult paso de la presión parcial del benceno a su fracción en el líquido.
 
 **Lo que vamos a hacer:** Presión parcial del benceno con Dalton (①); su fracción en el líquido con Raoult (②); la del tolueno es lo que falta (③). Presión parcial del tolueno (④) y su P⁰ con Raoult (⑤).
 
 [[PLAN
-y_benc · P --[① Dalton]--> P_benc = 31,25 --[② ÷ P⁰_benc]--> x_benc = 0,329 --[③ 1 − x]--> !x_tol = 0,671
+y_benc · P_T --[① Dalton]--> P_benc = 31,25 --[② ÷ P⁰_benc]--> x_benc = 0,329 --[③ 1 − x]--> !x_tol = 0,671
 0,380 · 50,4 --[④ Dalton]--> P_tol = 19,15 --[⑤ ÷ x_tol]--> !P⁰_tol = 28,5 mmHg
 ]]
 
@@ -740,7 +740,7 @@ $$P^0_{tol} = \dfrac{19{,}15}{0{,}671} = 28{,}5\ \text{mmHg}$$
 RESULTADO: **67,1 % de tolueno en el líquido · P⁰_tolueno = 28,5 mmHg**
 
 **Lo que tienes que llevarte:**
-- **Dalton (y·P) en el vapor, Raoult (x·P⁰) en el líquido.** La presión parcial es el puente entre los dos.
+- **Dalton (y·P_T) en el vapor, Raoult (x·P⁰) en el líquido.** La presión parcial es el puente entre los dos.
 - El líquido tiene solo 33 % de benceno, pero el vapor 62 %: el benceno es el más volátil.
 
 <div class="preg-aviso">🎓 <b>Preguntas de teoría de examen</b> · salen de lo que acabas de hacer</div>
@@ -781,10 +781,10 @@ Se tiene una disolución formada por dos líquidos volátiles y miscibles (A y B
 
 $$P_A = x_A\,P_A^0 \qquad P_B = x_B\,P_B^0$$
 
-2. **La presión total: Dalton.** El vapor es una mezcla de gases y la presión total es la suma de las parciales: P = P_A + P_B.
+2. **La presión total: Dalton.** El vapor es una mezcla de gases y la presión total es la suma de las parciales: P_T = P_A + P_B.
 3. **Del vapor: Dalton otra vez.** En una mezcla de gases, cada presión parcial es su fracción molar **en el gas** (y) por la total, así que
 
-$$y_A = \dfrac{P_A}{P}$$
+$$y_A = \dfrac{P_A}{P_T}$$
 
 4. **La consecuencia importante:** x_A e y_A **no son iguales**. El componente más volátil (mayor P⁰) aporta más presión de la que le tocaría por su x, así que **el vapor es más rico en el más volátil** que el líquido. Por ejemplo, con x_A = 0,5, P_A⁰ = 100 y P_B⁰ = 40 mmHg sale y_A = 50/70 = 0,71.
 
@@ -1135,7 +1135,7 @@ RESULTADO: **adhesión > cohesión · ΔHsol < 0** (desviación negativa: 147 < 
 
 ### Los detalles del enunciado
 
-- **«0,302 atm»**: P total. Aquí en **atm** (da igual, todo en las mismas unidades).
+- **«0,302 atm»**: P_T (presión total). Aquí en **atm** (da igual, todo en las mismas unidades).
 - **«Calcula la fracción molar de A y B en el líquido y en el vapor … suponiendo un comportamiento ideal»**: primero **suponer ideal** y despejar x_A de P = x_A P_A⁰ + (1 − x_A) P_B⁰.
 - **«Si la composición real … es x_A = 0,6»**: segunda parte: con la composición **de verdad**, calculo qué P daría si fuera ideal y la comparo con 0,302.
 - **P_A⁰ = 0,102 atm, P_B⁰ = 0,485 atm**: B mucho más volátil.
@@ -1149,7 +1149,7 @@ RESULTADO: **adhesión > cohesión · ΔHsol < 0** (desviación negativa: 147 < 
 **Lo que vamos a hacer:** Despejo x_A suponiendo ideal (①), saco y_A (②). Calculo la P ideal para x_A = 0,6 (③) y comparo (④).
 
 [[PLAN
-0,302 = x_A·0,102 + (1 − x_A)·0,485 --[① despejo]--> !x_A = 0,478 --[② y_A = x_A·P_A⁰ / P]--> !y_A = 0,161
+0,302 = x_A·0,102 + (1 − x_A)·0,485 --[① despejo]--> !x_A = 0,478 --[② y_A = x_A·P_A⁰ / P_T]--> !y_A = 0,161
 x_A = 0,6 --[③ Raoult]--> P ideal = 0,255 atm --[④ 0,302 > 0,255]--> !ΔHsol > 0
 ]]
 

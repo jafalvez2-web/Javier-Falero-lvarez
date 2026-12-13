@@ -65,7 +65,7 @@ La teoría del tema aprendida dentro de los problemas, cada pregunta de teoría 
 | **B** · Masa molar (o fórmula) con una coligativa | el dato coligativo da los moles; la balanza, los gramos | P8-5 a P8-9 |
 | **C** · Mezcla de dos solutos | una x: la coligativa da las partículas totales; la balanza, la masa total | P8-10 y P8-11 |
 | **D** · Factor i experimental | i medido frente al teórico; ácidos débiles (α y Ka) | P8-12 y P8-13 (P8-14 y P8-15 se han trasladado al Tema 10) |
-| **E** · Raoult y Dalton (dos líquidos volátiles) | P total, composición del vapor, P⁰ de los puros | P8-16 a P8-19 |
+| **E** · Raoult y Dalton (dos líquidos volátiles) | P_T (presión total), composición del vapor, P⁰ de los puros | P8-16 a P8-19 |
 | **F** · Desviaciones de Raoult y ΔHsol | P medida frente a P de Raoult → fuerzas y signo de ΔHsol | P8-20 a P8-24 |
 | **G** · Dos vasos en una campana cerrada | el agua pasa de la diluida a la concentrada | P8-25 |
 

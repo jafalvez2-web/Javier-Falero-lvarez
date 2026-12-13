@@ -195,7 +195,7 @@ def T_K():
     o.append(t(600, 128, '← productos', 11.5, 'bold', VE, 'start'))
     o.append(t(600, 168, '← reactivos', 11.5, 'bold', AZ, 'start'))
     o.append(t(FW / 2, 210, '[ ] = concentración EN EL EQUILIBRIO (mol/L) · sin unidades (diap. 5)', 11.5, 'bold', '#333'))
-    o.append(caja(30, 230, 310, 84, ['NO entran (diap. 9):', 'sólidos (s) y líquidos puros (l):', 'su «concentración» no puede cambiar.', 'Ej.: C (s) + O₂ ⇌ CO₂ → Kp = P(CO₂)/P(O₂)'], RO, '#fdf2f2'))
+    o.append(caja(30, 230, 310, 84, ['NO entran (diap. 9):', 'sólidos (s) y líquidos puros (l):', 'su «concentración» no puede cambiar.', 'Ej.: C (s) + O₂ ⇌ CO₂ → Kp = P_CO₂/P_O₂'], RO, '#fdf2f2'))
     o.append(caja(380, 230, 310, 84, ['Si cambio la ecuación (diap. 6):', 'doblo coeficientes → K²', 'le doy la vuelta → 1/K', 'sumo ecuaciones → multiplico las K'], AZ, '#eef3fb'))
     return fig(326, ''.join(o))
 
@@ -206,7 +206,7 @@ D['T_K'] = T_K
 def T_Kp():
     o = [numero(16, 24, 1, 'Kp (con presiones) y Kc (con concentraciones) se pasan una a la otra (diap. 7)')]
     o.append(t(FW / 2, 72, '2 SO₂ (g) + O₂ (g) ⇌ 2 SO₃ (g)', 18, 'bold', '#222'))
-    o.append(t(FW / 2 - 140, 112, 'Kp = P(SO₃)² / (P(SO₂)² · P(O₂))', 13.5, 'bold', MO))
+    o.append(t(FW / 2 - 140, 112, 'Kp = P_SO₃² / (P_SO₂² · P_O₂)', 13.5, 'bold', MO))
     o.append(t(FW / 2 + 160, 112, 'P = (n/V)·R·T = [ ]·R·T', 13.5, 'bold', VE))
     o.append(f"<rect x='200' y='132' width='320' height='46' rx='10' fill='#f6effb' stroke='{MO}' stroke-width='2'/>")
     o.append(t(FW / 2 - 10, 164, 'Kp = Kc · (R·T)', 20, 'bold', MO))
@@ -341,7 +341,7 @@ def T_lech_inerte():
     o.append(recipiente(20, 80, 160, 130, [(A, 4), (B, 6)], 21))
     o.append(flechita(190, 145, 230, 145))
     o.append(recipiente(240, 80, 160, 130, [(A, 4), (B, 6), ([GR], 10)], 22))
-    o.append(rotulo(210, 236, ['sube la P total, pero cada gas sigue', 'en el mismo volumen: sus [ ] y sus P', 'parciales NO cambian → NO se mueve'], 10.5))
+    o.append(rotulo(210, 236, ['sube la P_T, pero cada gas sigue', 'en el mismo volumen: sus [ ] y sus P', 'parciales NO cambian → NO se mueve'], 10.5))
     o.append(momento_t(430, 62, 2, 'GLOBO (P fija): meto N₂'))
     o.append(f"<ellipse cx='500' cy='150' rx='55' ry='60' fill='#fdf6fb' stroke='{RO}' stroke-width='2'/>")
     o.append(f"<ellipse cx='640' cy='150' rx='72' ry='78' fill='#fdf6fb' stroke='{RO}' stroke-width='2'/>")
@@ -408,8 +408,8 @@ D['T_vanthoff'] = T_vanthoff
 
 def T_solidos():
     o = [numero(16, 24, 1, 'Equilibrios con sólidos: solo cuenta el gas (diap. 9)')]
-    o.append(t(FW / 2, 54, 'CaCO₃ (s) ⇌ CaO (s) + CO₂ (g)      Kp = P(CO₂)', 15, 'bold', '#222'))
-    for i, (tit, nsol, lect) in enumerate((('poco CaCO₃', 'CaCO₃ (poco)', 'P(CO₂) = Kp'), ('mucho CaCO₃', 'CaCO₃ (mucho)', 'P(CO₂) = Kp|(¡la misma!)'))):
+    o.append(t(FW / 2, 54, 'CaCO₃ (s) ⇌ CaO (s) + CO₂ (g)      Kp = P_CO₂', 15, 'bold', '#222'))
+    for i, (tit, nsol, lect) in enumerate((('poco CaCO₃', 'CaCO₃ (poco)', 'P_CO₂ = Kp'), ('mucho CaCO₃', 'CaCO₃ (mucho)', 'P_CO₂ = Kp|(¡la misma!)'))):
         x = 60 + i * 330
         o.append(recipiente(x, 80, 200, 150, [([GR, RO, RO], 8)], 30 + i, solido=(nsol, '#ece6d7' if i == 0 else '#e0d6bd')))
         o.append(manometro(x + 240, 130, lect))
@@ -468,7 +468,7 @@ def P1():
               ('Equilibrio', [(FA, 1), (NH, 17), (CO, 17)], ['x = 0,0846 M (se rompe el 98 %)', 'partículas totales = 0,0861 + x'])]
     o, yb = pelicula(frames, [(FA, 'HCONH₂'), (NH, 'NH₃'), (CO, 'CO')], h=170, w=200, top=60,
                      etiquetas=['', 'Kc = 4,84'], pie='cada molécula dibujada ≈ 0,0048 M',
-                     caja_final=['Casi el doble de moléculas → casi el doble de presión:', 'P total = (0,0861 + x)·R·T = 5,60 atm'])
+                     caja_final=['Casi el doble de moléculas → casi el doble de presión:', 'P_T = (0,0861 + x)·R·T = 5,60 atm'])
     return fig(yb, ''.join(o))
 
 
@@ -479,7 +479,7 @@ def P2():
               ('Equilibrio: 1,8 % NO', [(N2, 39), (O2, 10), (NO, 2)], ['2x = 1,8 → x = 0,9', '78,1 N₂ · 20,1 O₂ · 1,8 NO'])]
     o, yb = pelicula(frames, [(N2, 'N₂'), (O2, 'O₂'), (NO, 'NO')], h=150, w=170, top=60,
                      etiquetas=['🔥', ''], pie='dibujado con la mitad de moléculas (de cada 100, pinto 50)',
-                     caja_final=['2 moles de gas a cada lado (Δn = 0): el total no cambia y Kp = Kc = (x_NO)²/(x_N₂·x_O₂)'])
+                     caja_final=['2 moles de gas a cada lado (Δn = 0): el total no cambia y Kp = Kc = (y_NO)²/(y_N₂·y_O₂)'])
     return fig(yb, ''.join(o))
 
 
@@ -558,8 +558,8 @@ def P7():
     o.append(flechita(270, 200, 380, 200))
     o.append(t(325, 190, 'caliento', 10.5, 'bold', MO))
     o.append(leyenda_mol(30, 268, [(NH, 'NH₃'), (HC, 'HCl')]))
-    o.append(caja(30, 284, 660, 70, ['NH₄Cl (s) ⇌ NH₃ (g) + HCl (g) · Kp = P(NH₃)·P(HCl) (el sólido no entra)',
-                                     'Salen a la vez, 1 y 1: P(NH₃) = P(HCl) = P total / 2 → Kp = (P/2)²',
+    o.append(caja(30, 284, 660, 70, ['NH₄Cl (s) ⇌ NH₃ (g) + HCl (g) · Kp = P_NH₃·P_HCl (el sólido no entra)',
+                                     'Salen a la vez, 1 y 1: P_NH₃ = P_HCl = P_T / 2 → Kp = (P_T/2)²',
                                      'Dos K a dos T → van\'t Hoff → ΔH°'], VE, '#f2fbf2'))
     return fig(366, ''.join(o))
 
@@ -662,10 +662,10 @@ def TA_K():
 def TA_parciales():
     o = [t(FW / 2, 22, 'Kp usa presiones: cada gas «empuja» según cuántas moléculas suyas hay', 12.5, 'bold', MO)]
     o.append(recipiente(40, 50, 210, 150, [([AZ, AZ], 7), ([RO, RO], 3)], 2))
-    o.append(manometro(285, 90, '1 atm') + t(285, 140, 'P total', 10.5, 'bold', '#444'))
+    o.append(manometro(285, 90, '1 atm') + t(285, 140, 'P_T', 10.5, 'bold', '#444'))
     o.append(leyenda_mol(40, 222, [([AZ, AZ], 'N₂ (7 de 10)'), ([RO, RO], 'O₂ (3 de 10)')]))
-    o.append(lineas(340, 70, ['fracción molar:  x(N₂) = 7/10 = 0,7', 'presión parcial:  P(N₂) = 0,7 · 1 = 0,7 atm',
-                              '                         P(O₂) = 0,3 · 1 = 0,3 atm', '', 'P_i = x_i · P total   (y la suma da la total)'.replace('P_i', 'P(i)').replace('x_i', 'x(i)')], 11.5, 'start', '#222', RO))
+    o.append(lineas(340, 70, ['fracción molar en el gas:  y_N₂ = 7/10 = 0,7', 'presión parcial:  P_N₂ = 0,7 · 1 = 0,7 atm',
+                              '                         P_O₂ = 0,3 · 1 = 0,3 atm', '', 'P_A = y_A · P_T   (Dalton, igual que en el Tema 8)'], 11.5, 'start', '#222', RO))
     o.append(caja(40, 245, 640, 60, ['Kc va con concentraciones (mol/L) · Kp va con presiones (atm)',
                                      'Kp = Kc·(R·T)^Δn   (Δn = moles de gas de productos − de reactivos)'], MO))
     return fig(318, ''.join(o))
@@ -686,7 +686,7 @@ def TB_columpio():
 
 
 def TC_vapor():
-    o = [t(FW / 2, 20, 'La presión de vapor ES una K: H₂O (l) ⇌ H₂O (g) → Kp = P(vapor)', 12.5, 'bold', MO)]
+    o = [t(FW / 2, 20, 'La presión de vapor ES una K: H₂O (l) ⇌ H₂O (g) → Kp = P_vapor', 12.5, 'bold', MO)]
     W = [AZ]
     for k, (tt, n, lect, nota) in enumerate((('25 °C', 3, '0,031 atm', 'pocas se escapan'), ('60 °C', 9, '0,20 atm', 'más se escapan'),
                                                ('100 °C', 22, '1 atm', '¡llega a la de fuera: hierve!'))):
@@ -798,10 +798,10 @@ def Q9_volumen():
 
 def Q9_valvula():
     C2 = [GR, RO, RO]
-    o = [t(FW / 2, 20, 'CaCO₃ (s) ⇌ CaO (s) + CO₂ (g) · Kp = P(CO₂): quitar un producto (T9-5.11 y T9-5.7 iv)', 12.5, 'bold', MO)]
-    frames = [('Equilibrio', 8, 'CaCO₃ (s)', '#e8e2d0', ['P(CO₂) = Kp']),
-              ('Abro unos segundos', 3, 'CaCO₃ (s)', '#e8e2d0', ['se escapa CO₂: P(CO₂) < Kp', 'Q < K → derecha']),
-              ('Cierro: nuevo equilibrio', 8, 'menos CaCO₃', '#f1eee6', ['P(CO₂) = Kp otra vez', 'más CaO, menos CaCO₃'])]
+    o = [t(FW / 2, 20, 'CaCO₃ (s) ⇌ CaO (s) + CO₂ (g) · Kp = P_CO₂: quitar un producto (T9-5.11 y T9-5.7 iv)', 12.5, 'bold', MO)]
+    frames = [('Equilibrio', 8, 'CaCO₃ (s)', '#e8e2d0', ['P_CO₂ = Kp']),
+              ('Abro unos segundos', 3, 'CaCO₃ (s)', '#e8e2d0', ['se escapa CO₂: P_CO₂ < Kp', 'Q < K → derecha']),
+              ('Cierro: nuevo equilibrio', 8, 'menos CaCO₃', '#f1eee6', ['P_CO₂ = Kp otra vez', 'más CaO, menos CaCO₃'])]
     for i, (tit, n, sol, col, pies) in enumerate(frames):
         x = 20 + i * 240
         o.append(momento_t(x, 48, i + 1, tit, 11.5))
@@ -911,8 +911,8 @@ def Z_gas():
         o.append(flechita(px, py, px + rnd.choice((-1, 1)) * 18, py + rnd.choice((-1, 1)) * 14, '#888', 1.2))
     o.append(t(x + 110, y + 184, '9 azules + 5 rojas = 14 moléculas', 11, 'bold', '#333'))
     o.append(caja(300, 60, 390, 160, ['PRESIÓN = la fuerza de los choques contra las paredes', 'Más moléculas (o más calor) → más choques → más presión.',
-                                      'Presión PARCIAL de un gas = lo que empuja ese gas solo.', 'Azul: 9/14 de los choques → P(azul) = 9/14 · P total',
-                                      'Rojo: 5/14 → P(rojo) = 5/14 · P total', 'P total = P(azul) + P(rojo)', 'Se mide en atm (1 atm = la presión del aire)'], MO))
+                                      'Presión PARCIAL de un gas = lo que empuja ese gas solo.', 'Azul: y_azul = 9/14 → P_azul = 9/14 · P_T',
+                                      'Rojo: y_rojo = 5/14 → P_rojo = 5/14 · P_T', 'P_T = P_azul + P_rojo (Dalton, Tema 8)', 'Se mide en atm (1 atm = la presión del aire)'], MO))
     return fig(262, ''.join(o))
 
 

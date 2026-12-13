@@ -38,7 +38,8 @@ Este es el tipo base del tema: aquí se aprende **qué es un equilibrio, qué es
 - En un gas, las moléculas van volando y **chocan contra las paredes**. La fuerza de esos choques es la **presión** (se mide en **atm**: 1 atm es la presión del aire que respiras).
 - Más moléculas o más temperatura → más choques → **más presión**.
 - Si hay una mezcla de gases, cada uno empuja su parte: es su **presión parcial**. La presión total es **la suma** de las parciales.
-- **Fracción molar** x = los moles de ese gas / los moles totales. En el dibujo: 9 azules de 14 → x(azul) = 9/14 → **P(azul) = 9/14 · P total**.
+- **Fracción molar en el gas** y = los moles de ese gas / los moles totales. En el dibujo: 9 azules de 14 → y_azul = 9/14 → **P_azul = 9/14 · P_T**.
+- **Las letras son las del Tema 8** (ley de Dalton): **P_A** = presión parcial del gas A, **P_T** = presión total, **y_A** = fracción molar de A en el gas. Dalton: **P_T = P_A + P_B** y **P_A = y_A · P_T**. Es exactamente lo mismo que hacías con el vapor en el Tema 8. ⚠️ Aquí la fracción la llamo **y** (como el vapor del Tema 8) y no x, porque en este tema la **x** es lo que reacciona en la tabla.
 - Hay una fórmula que une todo, la de los **gases ideales**: **P·V = n·R·T** (P presión en atm, V volumen en L, n moles, T temperatura en **kelvin** = °C + 273,15, y **R = 0,08206**, un número fijo). Despejando: **P = c·R·T**, la presión es proporcional a la concentración.
 
 **④ Potencias de 10 y logaritmos** (los vas a usar sin parar en los Temas 9, 10 y 11).
@@ -155,7 +156,7 @@ Con gases, en vez de concentraciones se pueden usar **presiones parciales** (lo 
 
 $$\text{N}_2\text{O}_4 \rightleftharpoons 2\,\text{NO}_2 \qquad K_p = \dfrac{P_{\text{NO}_2}^2}{P_{\text{N}_2\text{O}_4}}$$
 
-- Cada presión parcial: **P(i) = x(i) · P total** (con la fracción molar) o **P(i) = c(i)·R·T** (con la concentración).
+- Cada presión parcial: **P_A = y_A · P_T** (Dalton, con la fracción molar en el gas, como en el Tema 8) o **P_A = [A]·R·T** (con la concentración, de P·V = n·R·T).
 - **Kc y Kp no son el mismo número** (porque las presiones no son las concentraciones). Se pasan de una a otra con esta fórmula, donde **Δn = moles de gas de la derecha − moles de gas de la izquierda**:
 
 $$K_p = K_c\,(R\,T)^{\Delta n}$$
@@ -214,12 +215,12 @@ $$K_c = \dfrac{\left(\dfrac{2x}{0{,}372}\right)^2}{\dfrac{0{,}0240 - x}{0{,}372}
 No es química nueva: son las cuentas y los trucos que vas a necesitar para los problemas de este tipo.
 
 **1. Mezcla de gases: presión total y presiones parciales** (Tema 5, gases; se usa en la diap. 7)
-- Cada gas de la mezcla empuja como si estuviera **él solo** en el recipiente: P_i = n_i·R·T/V = c_i·R·T.
-- La **presión total** es la **suma**: P = P_A + P_B + … = c_total·R·T.
-- **Fracción molar:** x_i = n_i / n_total (los % en moles son fracciones × 100). Y **P_i = x_i · P**.
+- Cada gas de la mezcla empuja como si estuviera **él solo** en el recipiente: P_A = n_A·R·T/V = [A]·R·T.
+- La **presión total** es la **suma** (Dalton, Tema 8): P_T = P_A + P_B + … = c_T·R·T.
+- **Fracción molar en el gas:** y_A = n_A / n_T (los % en moles son fracciones × 100). Y **P_A = y_A · P_T**.
 - Imagínatelo: en un autobús con 100 personas, si 18 llevan camiseta roja, «el 18 %» de los empujones contra las paredes son rojos.
 
-$$P_i = \dfrac{n_i\,R\,T}{V} = c_i\,R\,T \qquad P = \sum P_i \qquad x_i = \dfrac{n_i}{n_{total}} \qquad P_i = x_i\,P$$
+$$P_A = \dfrac{n_A\,R\,T}{V} = [A]\,R\,T \qquad P_T = P_A + P_B + \dots \qquad y_A = \dfrac{n_A}{n_T} \qquad P_A = y_A\,P_T$$
 
 **2. Si no me dan cantidades, me invento una cómoda** (como los 100 g del Tema 8): 100 mol de aire, n mol de reactivo… Al final se va, porque la K solo depende de **proporciones**.
 
@@ -264,7 +265,7 @@ lo que meto --[① ÷ V  ó  presiones]--> inicio --[② − x · + x (proporci�
 - **«en un matraz de 2,16 L a 400 K»**: el volumen, para pasar a concentración; la T, para pasar a presión (en kelvin ya).
 - **«presión total de la mezcla en equilibrio»**: la suma de las presiones de **los tres** gases.
 
-**Datos:** 0,186 mol de HCONH₂ · V = 2,16 L · T = 400 K · Kc = 4,84. **Me piden:** P total en el equilibrio.
+**Datos:** 0,186 mol de HCONH₂ · V = 2,16 L · T = 400 K · Kc = 4,84. **Me piden:** P_T en el equilibrio.
 
 **¿Qué pasa? Momento a momento** (mira la película):
 - **Momento 1:** solo formamida, 0,186 mol en 2,16 L. Aún no hay productos: Q = 0 < K → va a la derecha.
@@ -273,13 +274,13 @@ lo que meto --[① ÷ V  ó  presiones]--> inicio --[② − x · + x (proporci�
 
 **Las fórmulas:**
 
-$$K_c = \dfrac{[\text{NH}_3][\text{CO}]}{[\text{HCONH}_2]} \qquad P_{total} = c_{total}\cdot R\cdot T$$
+$$K_c = \dfrac{[\text{NH}_3][\text{CO}]}{[\text{HCONH}_2]} \qquad P_T = c_T\cdot R\cdot T$$
 
 **Lo que vamos a hacer:** Paso los moles a concentración (①). Hago la tabla con x (②). Escribo la Kc con la fila del equilibrio (③) y resuelvo la ecuación de segundo grado (④). Sumo las concentraciones de los tres gases (⑤) y lo paso a presión con P = c·R·T (⑥).
 
 [[PLAN
 0,186 mol ÷ 2,16 L --[① c₀]--> 0,0861 M --[② tabla]--> 0,0861 − x · x · x --[③ Kc = x²/(0,0861 − x)]--> ecuación --[④ 2.º grado]--> x = 0,0846 M
-c total = 0,0861 + x --[⑤ suma]--> 0,1707 M --[⑥ × R·T]--> !P total
+c_T = 0,0861 + x --[⑤ suma]--> 0,1707 M --[⑥ × R·T]--> !P_T
 ]]
 
 **① Concentración inicial** (momento 1: lo que meto, por litro)
@@ -318,11 +319,11 @@ $$x = \dfrac{-4{,}84 + \sqrt{4{,}84^2 + 4\cdot 0{,}4168}}{2} = \dfrac{-4{,}84 + 
 
 $$c_{total} = (0{,}0861 - x) + x + x = 0{,}0861 + x = 0{,}0861 + 0{,}0846 = 0{,}1707\ \text{M}$$
 
-**⑥ Presión total** (gases ideales, P = (n/V)·R·T)
+**⑥ Presión total** (gases ideales, P_T = (n_T/V)·R·T)
 
-$$P_{total} = 0{,}1707\ \tfrac{\text{mol}}{\text{L}} \cdot 0{,}08206\ \tfrac{\text{atm·L}}{\text{mol·K}} \cdot 400\ \text{K} = 5{,}60\ \text{atm}$$
+$$P_T = 0{,}1707\ \tfrac{\text{mol}}{\text{L}} \cdot 0{,}08206\ \tfrac{\text{atm·L}}{\text{mol·K}} \cdot 400\ \text{K} = 5{,}60\ \text{atm}$$
 
-RESULTADO: **P total ≈ 5,60 atm** (al principio, sin reaccionar, habría 2,83 atm: casi se dobla)
+RESULTADO: **P_T ≈ 5,60 atm** (al principio, sin reaccionar, habría 2,83 atm: casi se dobla)
 
 **Lo que tienes que llevarte:**
 - **La tabla siempre igual:** inicio, cambio con la proporción de la reacción, equilibrio. La K, solo con la fila del equilibrio.
@@ -340,7 +341,7 @@ RESULTADO: **P total ≈ 5,60 atm** (al principio, sin reaccionar, habría 2,83 
 - **«Una muestra de aire, inicialmente a 1 atm»**: la presión del principio. Al calentar en un recipiente cerrado la presión **subirá** (más T), pero ya verás que **no hace falta**.
 - **«razón molar de N₂ y O₂ de 79:21»**: de cada **100 moléculas**, 79 son de N₂ y 21 de O₂. Trabajo con **100 mol** (un número inventado cómodo, como los 100 g del Tema 8).
 - **«se calienta a 2500 K en un recipiente cerrado»**: a esa T el N₂ y el O₂ reaccionan un poco (así se forma el NO de los motores ⚠️).
-- **«el porcentaje en moles de NO resulta ser de 1,8 %»**: dato **del equilibrio**: x_NO = 0,018. Con él saco la x.
+- **«el porcentaje en moles de NO resulta ser de 1,8 %»**: dato **del equilibrio**: y_NO = 0,018 (fracción molar en el gas). Con él saco la x.
 - **«Calcula KP para N₂ + O₂ ⇌ 2 NO»**: la K con presiones.
 
 **Datos:** 79 mol N₂ y 21 mol O₂ (por cada 100) · en el equilibrio 1,8 % NO. **Me piden:** Kp.
@@ -350,10 +351,10 @@ RESULTADO: **P total ≈ 5,60 atm** (al principio, sin reaccionar, habría 2,83 
 - **Momento 2:** al calentar, cada N₂ se junta con un O₂ y salen **2 NO**. Si reaccionan x de cada uno, salen 2x de NO.
 - **Momento 3:** en el equilibrio el NO es el 1,8 % de las moléculas. **El total sigue siendo 100**: se gastan 2 (1 N₂ + 1 O₂) y salen 2 NO. Por eso no importa la presión.
 
-**Lo que vamos a hacer:** Hago la tabla en moles con 100 mol de aire (①). Veo que el total no cambia (②). Con el 1,8 % saco x (③) y las fracciones molares (④). Escribo la Kp con presiones parciales, P_i = x_i·P (⑤), y veo que la P se va (⑥).
+**Lo que vamos a hacer:** Hago la tabla en moles con 100 mol de aire (①). Veo que el total no cambia (②). Con el 1,8 % saco x (③) y las fracciones molares (④). Escribo la Kp con presiones parciales, P_A = y_A·P_T (⑤), y veo que la P se va (⑥).
 
 [[PLAN
-100 mol de aire: 79 N₂ + 21 O₂ --[① tabla en moles]--> 79 − x · 21 − x · 2x --[② total = 100]--> 1,8 % de NO --[③ 2x/100 = 0,018]--> x = 0,9 --[④ fracciones]--> 0,781 · 0,201 · 0,018 --[⑤ Kp con P_i = x_i·P]--> !Kp
+100 mol de aire: 79 N₂ + 21 O₂ --[① tabla en moles]--> 79 − x · 21 − x · 2x --[② total = 100]--> 1,8 % de NO --[③ 2x/100 = 0,018]--> x = 0,9 --[④ fracciones]--> 0,781 · 0,201 · 0,018 --[⑤ Kp con P_A = y_A·P_T]--> !Kp
 ]]
 
 **① La tabla en moles** (cada N₂ + O₂ da 2 NO)
@@ -374,15 +375,15 @@ $$\dfrac{2x}{100} = 0{,}018 \quad\Rightarrow\quad x = 0{,}9\ \text{mol}$$
 
 **④ Fracciones molares en el equilibrio**
 
-$$x_{N_2} = \dfrac{79 - 0{,}9}{100} = 0{,}781 \qquad x_{O_2} = \dfrac{21 - 0{,}9}{100} = 0{,}201 \qquad x_{NO} = 0{,}018$$
+$$y_{N_2} = \dfrac{79 - 0{,}9}{100} = 0{,}781 \qquad y_{O_2} = \dfrac{21 - 0{,}9}{100} = 0{,}201 \qquad y_{NO} = 0{,}018$$
 
-**⑤ La Kp con presiones parciales** (cada P = x · P total)
+**⑤ La Kp con presiones parciales** (Dalton: cada P_A = y_A · P_T)
 
-$$K_p = \dfrac{P_{NO}^2}{P_{N_2}\cdot P_{O_2}} = \dfrac{(x_{NO}\,P)^2}{(x_{N_2}\,P)(x_{O_2}\,P)}$$
+$$K_p = \dfrac{P_{NO}^2}{P_{N_2}\cdot P_{O_2}} = \dfrac{(y_{NO}\,P_T)^2}{(y_{N_2}\,P_T)(y_{O_2}\,P_T)}$$
 
-**⑥ La P total se va** (P² arriba y P·P abajo)
+**⑥ La P_T se va** (P_T² arriba y P_T·P_T abajo)
 
-$$K_p = \dfrac{x_{NO}^2}{x_{N_2}\cdot x_{O_2}} = \dfrac{0{,}018^2}{0{,}781 \cdot 0{,}201} = \dfrac{3{,}24\cdot10^{-4}}{0{,}1570} = 2{,}1\cdot 10^{-3}$$
+$$K_p = \dfrac{y_{NO}^2}{y_{N_2}\cdot y_{O_2}} = \dfrac{0{,}018^2}{0{,}781 \cdot 0{,}201} = \dfrac{3{,}24\cdot10^{-4}}{0{,}1570} = 2{,}1\cdot 10^{-3}$$
 
 RESULTADO: **Kp ≈ 2,1·10⁻³** (K pequeña: a 2500 K solo se forma un poco de NO)
 
@@ -417,7 +418,7 @@ Acabas de hacer dos tablas de equilibrio (P9-1 y P9-2): la fila del **cambio** s
 $$K_p = \dfrac{P_{SO_3}^2}{P_{SO_2}^2\cdot P_{O_2}}$$
 
 - **Gráfico 3:** 1² / (1²·1,5) = 0,67. No es 4,5 ✗. Esa gráfica se para antes de tiempo: aún tendría que seguir formando SO₃.
-- **Gráfico 1:** hago la tabla empezando con 2 y 1 atm (se gastan 2y de SO₂ e y de O₂, y se forman 2y de SO₃) y busco la y que da 4,5. Sale y ≈ 0,58: P(SO₃) = 1,16, P(SO₂) = 0,84 y P(O₂) = 0,42 → 1,16²/(0,84²·0,42) = 4,5 ✓. Justo lo que se ve en el gráfico 1.
+- **Gráfico 1:** hago la tabla empezando con 2 y 1 atm (se gastan 2y de SO₂ e y de O₂, y se forman 2y de SO₃) y busco la y que da 4,5. Sale y ≈ 0,58: P_SO₃ = 1,16, P_SO₂ = 0,84 y P_O₂ = 0,42 → 1,16²/(0,84²·0,42) = 4,5 ✓. Justo lo que se ve en el gráfico 1.
 
 **Lo que tienes que llevarte:** una gráfica de equilibrio se comprueba con **la estequiometría** (cuánto cambia cada uno) y con **la K** (dónde se para).
 
@@ -618,15 +619,15 @@ En un recipiente cerrado que dispone de una válvula de salida se establece el e
 
 **Lo que te preguntan:** en CaCO₃ (s) ⇌ CaO (s) + CO₂ (g), en un recipiente con válvula, ¿qué pasa si añado CaO? ¿Y si abro la válvula unos segundos?
 
-**Antes de nada:** Kp = P(CO₂).
+**Antes de nada:** Kp = P_CO₂.
 
 **Respuesta:**
-- **Añadir CaO → no se mueve.** Es sólido, no entra en la K: la P(CO₂) sigue valiendo Kp.
+- **Añadir CaO → no se mueve.** Es sólido, no entra en la K: la P_CO₂ sigue valiendo Kp.
 - **Abrir la válvula unos segundos → derecha.** Momento a momento:
     1. Abro: se escapa parte del CO₂. Su presión **baja** por debajo de Kp.
     2. Cierro: el sistema ya no está en equilibrio (Q < K). Se descompone más CaCO₃ y suelta CO₂: va a la **derecha**.
-    3. Para cuando la P(CO₂) vuelve a valer **exactamente Kp** (la temperatura no ha cambiado).
-    4. Al final: **la misma P(CO₂)** que antes, pero **menos CaCO₃ y más CaO** (el CO₂ que se escapó ha salido, en el fondo, del CaCO₃).
+    3. Para cuando la P_CO₂ vuelve a valer **exactamente Kp** (la temperatura no ha cambiado).
+    4. Al final: **la misma P_CO₂** que antes, pero **menos CaCO₃ y más CaO** (el CO₂ que se escapó ha salido, en el fondo, del CaCO₃).
 
 **Diferencia con el T9-5.7 iv):** allí el recipiente se queda **abierto** y la reacción no para nunca. Aquí se abre unos segundos y se vuelve a cerrar, así que se llega a un **nuevo equilibrio**.
 
@@ -781,7 +782,7 @@ En el equilibrio 2 NaHCO₃ (s) ⇌ Na₂CO₃ (s) + CO₂ (g) + H₂O (g), si e
     - el NaHCO₃ **aumenta** (verdadera).
 4. Por tanto, «el NaHCO₃ no varía» es la **falsa**.
 
-**Fíjate:** como Kp = P(CO₂)·P(H₂O) solo tiene gases, al final las presiones vuelven a sus valores de antes. Lo que cambia es **cuánto hay de cada sólido**.
+**Fíjate:** como Kp = P_CO₂·P_H₂O solo tiene gases, al final las presiones vuelven a sus valores de antes. Lo que cambia es **cuánto hay de cada sólido**.
 
 ##### T9-5.4 · Convocatoria de febrero, 5 de diciembre de 2011 (ej. 1f, test) · KHCO₃: aumento el volumen
 
@@ -829,10 +830,10 @@ Se establece el equilibrio 4 CuO (s) ⇌ 2 Cu₂O (s) + O₂ (g) en un recipient
 
 **Lo que te preguntan:** en 4 CuO (s) ⇌ 2 Cu₂O (s) + O₂ (g), ¿hacia dónde va si añado He para subir la presión? ¿Y si añado CO, que reacciona con el O₂?
 
-**Antes de nada:** Kp = P(O₂). Solo importa la presión de oxígeno.
+**Antes de nada:** Kp = P_O₂. Solo importa la presión de oxígeno.
 
 **Respuesta:**
-- **He → no se mueve.** El helio es **inerte** (no reacciona) y el recipiente es cerrado (volumen fijo). Sube la presión total, pero la **P(O₂) no cambia**, así que Q sigue valiendo K. (Es lo mismo que el N₂ del T9-5.5 ii.)
+- **He → no se mueve.** El helio es **inerte** (no reacciona) y el recipiente es cerrado (volumen fijo). Sube la presión total, pero la **P_O₂ no cambia**, así que Q sigue valiendo K. (Es lo mismo que el N₂ del T9-5.5 ii.)
 - **CO → derecha.** El CO no está en el equilibrio, pero **se come el O₂**:
 
 **Reacción** 2 CO (g) + O₂ (g) → 2 CO₂ (g) (el CO se come el O₂ del equilibrio)
