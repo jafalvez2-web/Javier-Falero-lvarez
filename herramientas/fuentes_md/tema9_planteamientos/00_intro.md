@@ -28,6 +28,8 @@ Cada problema tiene **su película** (un dibujo con esos momentos, con las molé
 
 ### Cómo usar este documento
 
+**Si no tienes base de química, empieza por el Paso 0 del Tipo A**: explica desde cero qué es una molécula, un mol, una concentración, la presión y los logaritmos, y después el equilibrio con **dos salas y personas que pasan de una a otra**. Esa comparación es la que se usa en todo el tema (y en el 10 y el 11).
+
 **Aquí no hay un bloque de teoría que estudiar solo.** La teoría de las 19 diapositivas está **repartida dentro de los problemas**: la aprendes justo cuando la necesitas para resolver algo.
 
 1. **Ve tipo por tipo (A, B, C, D).** Cada tipo empieza con:
@@ -51,11 +53,14 @@ Cada problema tiene **su película** (un dibujo con esos momentos, con las molé
 
 | Teoría (diapositivas) | Dónde la aprendes |
 |---|---|
-| Equilibrio dinámico (diap. 3-4) | **Tipo A**, Paso 1 |
-| La K, cómo depende de la reacción, Kp, α (diap. 5-8) | **Tipo A**, Pasos 2-5 |
-| Valor de K, sólidos y líquidos fuera (diap. 9) | **Tipo A**, Paso 3 |
-| Los 7 pasos y la tabla (diap. 17-19) | **Tipo A**, Paso 6 |
-| Q y Le Châtelier con cantidades (diap. 10-12) | **Tipo B**, Pasos 1-3 |
+| ⚠️ Lo mínimo antes de empezar: átomos, moléculas, reacción, mol, concentración, gases y presión, potencias de 10 y logaritmos | **Tipo A**, Paso 0 |
+| Equilibrio dinámico (diap. 3-4), explicado con dos salas y personas | **Tipo A**, Paso 1 |
+| La K (diap. 5-6), con las salas | **Tipo A**, Paso 2 |
+| Darle la vuelta, doblar y sumar reacciones (diap. 6), con números | **Tipo A**, Paso 3 |
+| Kp y α (diap. 7-8) | **Tipo A**, Pasos 4 y 6 |
+| Valor de K, sólidos y líquidos fuera (diap. 9) | **Tipo A**, Paso 2 |
+| La tabla y los 7 pasos (diap. 17-19) | **Tipo A**, Pasos 5 y 7 |
+| Le Châtelier y Q con cantidades (diap. 10-12), con las salas | **Tipo B**, Pasos 1-3 |
 | Le Châtelier con el volumen y el gas inerte (diap. 13-14) | **Tipo B**, al final, con los números del **P9-4** |
 | Temperatura, van't Hoff y catalizador (diap. 15-16) | **Tipo C** |
 | ⚠️ Reparto entre dos disolventes | **Tipo D** |

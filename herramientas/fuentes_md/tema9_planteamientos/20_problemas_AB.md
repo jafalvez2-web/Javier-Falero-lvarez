@@ -6,103 +6,208 @@
 
 ### La teoría que necesitas para este tipo (explicada desde cero)
 
-Este es el tipo base del tema: aquí se aprende **qué es un equilibrio, qué es la K y cómo se hace la tabla** (diap. 3-8 y 17-19). Vamos poco a poco.
+Este es el tipo base del tema: aquí se aprende **qué es un equilibrio, qué es la K y cómo se hace la tabla** (diap. 3-8 y 17-19). **No doy nada por sabido:** empiezo por lo que es una molécula. Si algo de esto ya lo sabes, sáltatelo; si no, léelo despacio, porque **todo el tema (y el 10 y el 11) se apoya aquí**.
 
-#### Paso 1 · Qué es un equilibrio (la idea en una frase)
+#### Paso 0 · Lo mínimo de química para entender nada de esto
 
-> **Una reacción en un recipiente cerrado va en los dos sentidos a la vez. Cuando los dos sentidos van igual de rápido, las cantidades dejan de cambiar: eso es el equilibrio.**
+**① Átomos, moléculas y reacciones.**
+
+[[IMG img/t9_Z_particulas.svg 100%]]
+
+- Todo está hecho de **átomos**: piezas diminutas de unos 100 tipos (H, O, N, C…). Cada tipo tiene su letra.
+- Los átomos se pegan y forman **moléculas**. El **numerito pequeño de abajo** dice cuántos átomos hay de cada: **H₂O** = 2 H + 1 O.
+- Una **reacción** es cuando las moléculas **se despegan y se vuelven a pegar de otra forma**. No se crea ni se pierde ninguna pieza: solo se recolocan.
+- El **número grande de delante** dice **cuántas moléculas** de cada: **2 H₂ + O₂ → 2 H₂O** se lee «2 moléculas de H₂ y 1 de O₂ dan 2 de H₂O». Si no hay número, es un 1.
+- **Reactivos** = lo de la izquierda (lo que tengo al principio). **Productos** = lo de la derecha (lo que se forma).
+- Entre paréntesis va el **estado**: (g) gas, (l) líquido, (s) sólido, (ac) disuelto en agua.
+
+**② Mol y concentración: contar cosas diminutas.**
+
+[[IMG img/t9_Z_mol.svg 100%]]
+
+- Las moléculas son tan pequeñas que se cuentan **a paquetes**, igual que los huevos se cuentan por docenas. El paquete se llama **mol** (1 mol = 6,02·10²³ moléculas, un número enorme). **No tienes que imaginarte el número:** piensa «mol = cantidad de cosas».
+- Como el número de delante de la reacción cuenta moléculas, **también cuenta moles**: 2 H₂ + O₂ → 2 H₂O también se lee «2 **mol** de H₂ con 1 **mol** de O₂ dan 2 **mol** de H₂O».
+- **Concentración** = cuántos moles hay **en cada litro**: **c = mol / litros**. Se escribe **M** (molar) o mol/L. Con corchetes: **[NO₂]** significa «la concentración del NO₂».
+- **Ejemplo:** 3 mol de NO₂ en un recipiente de 2 L → [NO₂] = 3/2 = **1,5 M**. Si el recipiente es de 1 L, los moles y la concentración valen lo mismo (3 mol en 1 L = 3 M).
+- **mmol** = milimol = la milésima parte de un mol (como mm y m). mmol = M × mL.
+
+**③ Un gas y su presión.**
+
+[[IMG img/t9_Z_gas.svg 100%]]
+
+- En un gas, las moléculas van volando y **chocan contra las paredes**. La fuerza de esos choques es la **presión** (se mide en **atm**: 1 atm es la presión del aire que respiras).
+- Más moléculas o más temperatura → más choques → **más presión**.
+- Si hay una mezcla de gases, cada uno empuja su parte: es su **presión parcial**. La presión total es **la suma** de las parciales.
+- **Fracción molar** x = los moles de ese gas / los moles totales. En el dibujo: 9 azules de 14 → x(azul) = 9/14 → **P(azul) = 9/14 · P total**.
+- Hay una fórmula que une todo, la de los **gases ideales**: **P·V = n·R·T** (P presión en atm, V volumen en L, n moles, T temperatura en **kelvin** = °C + 273,15, y **R = 0,08206**, un número fijo). Despejando: **P = c·R·T**, la presión es proporcional a la concentración.
+
+**④ Potencias de 10 y logaritmos** (los vas a usar sin parar en los Temas 9, 10 y 11).
+
+[[IMG img/t9_Z_log.svg 100%]]
+
+- **10⁻³** = 0,001 (el exponente negativo dice cuántos lugares hay que mover la coma). **2·10⁻⁵** = 0,00002.
+- El **logaritmo** (tecla «log») es la operación contraria: **log(1000) = 3**, **log(0,001) = −3**. Básicamente **cuenta ceros**.
+- **ln** (tecla «ln») es lo mismo, pero con el número e = 2,718 en vez de 10. Para deshacer un ln se usa **e^** (tecla «eˣ»); para deshacer un log, **10^**.
+
+#### Paso 1 · Qué es un equilibrio, explicado con personas
+
+Antes de moléculas, piensa en **personas**. ⚠️ (La comparación es mía, no de las diapositivas, pero es exactamente lo que dicen las diapositivas 3-4 con números que se pueden seguir.)
+
+[[IMG img/t9_Z_salas.svg 100%]]
+
+Hay **dos salas** unidas por una puerta. Al principio, **100 personas en la sala A** y nadie en la B. Las reglas:
+- **Cada minuto, el 30 % de los que están en A se pasan a B.**
+- **Cada minuto, el 10 % de los que están en B vuelven a A.**
+
+**Míralo minuto a minuto** (la tabla del dibujo):
+1. **Minuto 0 → 1:** de A se van 30 (el 30 % de 100). De B no vuelve nadie (está vacía). Quedan **70 en A y 30 en B**.
+2. **Minuto 1 → 2:** de A se van 21 (el 30 % de 70); de B vuelven 3 (el 10 % de 30). Quedan **52 en A y 48 en B**.
+3. **Minuto 2 → 3:** se van 15,6 y vuelven 4,8. Quedan 41,2 y 58,8.
+4. **Fíjate en lo que pasa:** cada minuto **se van menos** (porque A se va vaciando) y **vuelven más** (porque B se va llenando).
+5. **Al final** se llega a **25 en A y 75 en B**. Ahí se van 7,5 (el 30 % de 25) y vuelven 7,5 (el 10 % de 75): **los que se van son los mismos que los que vuelven**. Las salas **ya no cambian**, aunque la gente **se sigue moviendo**.
+
+> **ESO es un equilibrio:** las dos cosas contrarias (ir y volver) siguen pasando, pero **al mismo ritmo**, así que **las cantidades se quedan quietas**.
+
+**Ahora en química** (diap. 3-4). Cambia «personas» por «moléculas» y «pasar de sala» por «reaccionar»:
+- **A ⇌ B**: las moléculas de A se convierten en B (reacción **directa**, →) y las de B se vuelven a convertir en A (reacción **inversa**, ←). La **doble flecha ⇌** significa justo eso: «va en los dos sentidos».
+- Al principio solo hay A: solo va la directa. En cuanto hay algo de B, empieza la inversa. La directa se va frenando y la inversa acelerando hasta que **van igual de rápido**: equilibrio.
+- Por eso se llama **equilibrio dinámico** (dinámico = en movimiento): **la reacción no se para nunca**.
+- **Ojo:** en el equilibrio las cantidades son **constantes** (no cambian), **no iguales** (hay 25 y 75, no 50 y 50).
+- Hace falta un **recipiente cerrado**: si las moléculas de B se escaparan, nunca podrían volver.
 
 [[IMG img/t9_T_dinamico.svg 100%]]
 
-**Imagínatelo:** una escalera mecánica de bajada por la que alguien sube andando a la misma velocidad: se mueve todo el rato, pero se queda en el mismo escalón. En el equilibrio **la reacción no se para** (por eso se llama **dinámico**): lo que se forma en un sentido se deshace en el otro al mismo ritmo.
+#### Paso 2 · La K: el número que sale al final
 
-**Lo que dicen las diapositivas 3-4** (síntesis del metanol): al principio solo va la reacción **directa** (→), y rápida; en cuanto hay algo de producto empieza la **inversa** (←); la directa se frena y la inversa se acelera hasta que **las dos velocidades se igualan**. Se escribe con **doble flecha** ⇌. **Ojo:** en el equilibrio las concentraciones son **constantes**, no **iguales**, y dependen de lo que pusiste al principio.
+En las salas, al final hay 75 en B y 25 en A. Divido:
 
-#### Paso 2 · La película: inicio → reacciona → equilibrio
+$$\dfrac{\text{lo que hay en B}}{\text{lo que hay en A}} = \dfrac{75}{25} = 3$$
 
-Todo problema de equilibrio es esta película. Mira el ejemplo: meto 10 mol de N₂O₄ en un recipiente de 1 L.
+**Ese 3 es la K** (la «constante de equilibrio»). Y ahora lo importante:
 
-[[IMG img/t9_TA_pelicula.svg 100%]]
+[[IMG img/t9_Z_grafica.svg 100%]]
 
-1. **Inicio:** solo N₂O₄. Todavía no hay nada de NO₂.
-2. **Reacciona:** cada N₂O₄ que se rompe da **2** NO₂ (lo dice la reacción: N₂O₄ ⇌ 2 NO₂). Si se rompen x, sale el **doble**, 2x.
-3. **Equilibrio:** llega un momento en que ya no cambia. Aquí se han roto 3: quedan 7 N₂O₄ y hay 6 NO₂.
+- **Empiece como empiece, al final el cociente es 3.** Si empiezo con 10 en A y 90 en B, ahora la gente **vuelve** más de lo que se va, y acaba en 25 y 75 otra vez. Y si empiezo con 200 en total, acaba en 50 y 150: **otra vez 3**.
+- ¿De qué depende el 3? **Solo de las puertas** (del 30 % y del 10 %: 30/10 = 3). En química, las «puertas» dependen de la **temperatura**: **la K solo cambia si cambio la temperatura**.
 
-**La tabla es esa película escrita**, fila por fila: **inicio + cambio = equilibrio**. Lo único que hay que «pensar» es la fila del **cambio**: cuánto se gasta y cuánto sale de cada uno por cada x, con los números de la reacción ajustada (−x, +2x…).
+**En química se escribe así** (diap. 5-6): productos **arriba**, reactivos **abajo**, con las concentraciones **del equilibrio**:
 
-#### Paso 3 · La K: una foto del final
+$$\text{A} \rightleftharpoons \text{B} \qquad K_c = \dfrac{[\text{B}]}{[\text{A}]}$$
 
-> **La K es un número que se calcula con lo que hay EN EL EQUILIBRIO: productos arriba, reactivos abajo, cada uno elevado a su número de la reacción.**
+**¿Y si la reacción tiene números delante?** El número de delante pasa a ser **exponente** (se eleva a ese número). Y si hay varias sustancias en un lado, **se multiplican**:
 
-[[IMG img/t9_TA_K.svg 100%]]
-
-Para aA + bB ⇌ gG + hH (diap. 5-6):
-
-$$K_c = \dfrac{[G]^g\,[H]^h}{[A]^a\,[B]^b}$$
-
-**Ejemplo** (el del dibujo): N₂O₄ ⇌ 2 NO₂ con 7 M de N₂O₄ y 6 M de NO₂ → Kc = 6²/7 = 5,1. El **2** de «2 NO₂» hace que el NO₂ vaya **al cuadrado**.
-
-**Tres reglas de la K:**
-- **Sólidos y líquidos puros NO entran** (su «concentración» no cambia). En CaCO₃ (s) ⇌ CaO (s) + CO₂ (g), la K es solo [CO₂].
-- **Solo vale en el equilibrio.** Con lo del inicio no se calcula la K.
-- **Solo cambia con la temperatura.** Echar cosas, quitar cosas o apretar no cambian la K.
-
-**Qué te dice su valor** (diap. 9): K muy grande → casi todo son productos («va casi hasta el final»); K muy pequeña → casi todo son reactivos («casi no reacciona»).
-
-[[IMG img/t9_T_valorK.svg 100%]]
-
-Los valores de K de las reacciones químicas suelen estar entre **10⁻¹⁰ y 10¹⁰** (diap. 9). Y el ejemplo de la diapositiva de por qué el sólido no entra: en C (s) + O₂ (g) ⇌ CO₂ (g), **Kp = P(CO₂)/P(O₂)**. Por mucho carbón que eches, sigue siendo carbón puro: su «concentración» no cambia.
-
-**La K depende de cómo escribas la reacción** (diap. 6):
+$$a\,\text{A} + b\,\text{B} \rightleftharpoons g\,\text{G} + h\,\text{H} \qquad K_c = \dfrac{[\text{G}]^g\,[\text{H}]^h}{[\text{A}]^a\,[\text{B}]^b}$$
 
 [[IMG img/t9_T_K.svg 100%]]
 
-- Si **doblas** los coeficientes, la K se eleva **al cuadrado**.
-- Si le **das la vuelta**, la K pasa a ser **1/K**.
-- Si **sumas** dos reacciones, **multiplicas** sus K.
+**Ejemplo con números, paso a paso:** N₂O₄ ⇌ 2 NO₂. En el equilibrio hay [N₂O₄] = 7 M y [NO₂] = 6 M.
+1. Producto (arriba): NO₂. Tiene un **2** delante → va **al cuadrado**: 6² = 36.
+2. Reactivo (abajo): N₂O₄. Tiene un **1** delante → se queda como está: 7.
+3. K = 36 / 7 = **5,14**.
 
-Ejemplo de la diapositiva: 2 N₂O + O₂ → 4 NO sale de sumar (2 N₂O → 2 N₂ + O₂) y **dos veces** (N₂ + O₂ → 2 NO), así que **K = K(a)·K(b)²**. ⚠️ La K de verdad (la **termodinámica**) usa **actividades** (a = γ·[ ], la del Tema 8) y por eso **no tiene unidades**; con γ = 1 (ideal) es la Kc.
+⚠️ **¿Por qué el número de delante va de exponente?** La razón de verdad es de termodinámica y no la necesitas. Quédate con la regla: **«número de delante → exponente»**. Se aplica siempre igual.
+
+**Tres reglas que caen en todos los exámenes:**
+- **Los sólidos (s) y los líquidos puros (l) NO entran en la K** (diap. 9). En las salas sería como una sala «infinita»: por mucha gente que entre o salga, sigue igual de llena. Un trozo de carbón es siempre carbón puro: su «concentración» no cambia. Ejemplo: en CaCO₃ (s) ⇌ CaO (s) + CO₂ (g), los dos sólidos se van y **K = [CO₂]**.
+- **La K solo se calcula con lo del equilibrio** (con lo del final, no con lo del principio).
+- **La K solo cambia con la temperatura.** Echar más de algo, quitar algo o apretar el recipiente **no cambian el número de la K** (cambian las cantidades, como verás en el tipo B).
+
+**Qué te dice el valor de la K** (diap. 9):
+
+[[IMG img/t9_T_valorK.svg 100%]]
+
+- **K muy grande** (10¹⁰): arriba (productos) hay muchísimo más que abajo → la reacción **va casi hasta el final**.
+- **K muy pequeña** (10⁻¹⁰): abajo (reactivos) hay muchísimo más → **casi no reacciona**.
+- **K cerca de 1**: hay bastante de los dos.
+
+#### Paso 3 · Las reglas «raras» de la K (darle la vuelta, doblar, sumar), con números
+
+Esto es lo que dice la diapositiva 6 y es lo que suena más raro. **Pero no hay nada nuevo:** es la **misma mezcla** escrita de otra forma, y la K cambia porque **cambia la fracción que escribo**. Míralo con el mismo ejemplo (7 M de N₂O₄ y 6 M de NO₂):
+
+[[IMG img/t9_Z_reglas.svg 100%]]
+
+**① Le doy la vuelta a la reacción:** en lugar de N₂O₄ ⇌ 2 NO₂ escribo **2 NO₂ ⇌ N₂O₄**.
+- Ahora el «producto» (arriba) es el N₂O₄ y el «reactivo» (abajo) es el NO₂.
+- K' = 7 / 6² = 7/36 = **0,194**.
+- Y 0,194 es justo **1/5,14**. Normal: **es la misma fracción puesta del revés** (lo de arriba pasa abajo). Por eso: **dar la vuelta → K pasa a ser 1/K**.
+
+**② Doblo todos los números:** **2 N₂O₄ ⇌ 4 NO₂** (la misma reacción «dos veces»).
+- Ahora los exponentes son el doble: K'' = 6⁴ / 7² = 1296/49 = **26,4**.
+- Y 26,4 = 5,14 × 5,14 = **5,14²**. Normal: si cada exponente se multiplica por 2, todo queda **al cuadrado**. Por eso: **doblar → K²**. (Y si multiplicas por ½, raíz cuadrada.)
+
+**③ Sumo dos reacciones** (con las salas: tres salas A, B, C en fila):
+- A ⇌ B con **K₁ = B/A = 3** y B ⇌ C con **K₂ = C/B = 2**.
+- Si me salto la sala B: A ⇌ C, con K = C/A.
+- Pero C/A = (B/A)·(C/B) = 3 · 2 = **6**: la B **se tacha** (está arriba en una y abajo en la otra).
+- Por eso: **sumar reacciones → multiplicar sus K**.
+
+**El ejemplo de la diapositiva 6:** 2 N₂O + O₂ → 4 NO sale de sumar (a) 2 N₂O → 2 N₂ + O₂ y **dos veces** (b) N₂ + O₂ → 2 NO. Sumar → multiplicar; «dos veces» → al cuadrado: **K = K(a) · K(b)²**.
+
+⚠️ **¿Para qué sirve esto?** En los problemas de este tema casi nunca lo necesitas; sale en preguntas de teoría. **En el Tema 11 sí** (para el Mg(OH)₂ en ácido), y allí te lo vuelvo a explicar con números.
+
+⚠️ **Una nota que puedes saltarte:** la K «de verdad» (la termodinámica) usa **actividades** (a = γ·[ ], la del Tema 8: la concentración «efectiva») y por eso **no tiene unidades**. En los problemas, γ = 1 y se usan las concentraciones.
 
 #### Paso 4 · Kc o Kp: concentraciones o presiones
 
-Con gases, en lugar de concentraciones se pueden usar **presiones parciales** (lo que empuja cada gas). Eso es la **Kp** (diap. 7).
+Con gases, en vez de concentraciones se pueden usar **presiones parciales** (lo que empuja cada gas, del Paso 0). Es la misma idea con otros números: **Kp** (diap. 7).
 
 [[IMG img/t9_TA_parciales.svg 100%]]
 
-- Cada gas empuja según **cuántas moléculas suyas** hay: **P(i) = x(i) · P total** (x = fracción molar).
-- O con la ecuación de los gases: **P(i) = c(i)·R·T**.
-- Las dos K se relacionan con Δn = moles de gas de productos − moles de gas de reactivos:
+$$\text{N}_2\text{O}_4 \rightleftharpoons 2\,\text{NO}_2 \qquad K_p = \dfrac{P_{\text{NO}_2}^2}{P_{\text{N}_2\text{O}_4}}$$
+
+- Cada presión parcial: **P(i) = x(i) · P total** (con la fracción molar) o **P(i) = c(i)·R·T** (con la concentración).
+- **Kc y Kp no son el mismo número** (porque las presiones no son las concentraciones). Se pasan de una a otra con esta fórmula, donde **Δn = moles de gas de la derecha − moles de gas de la izquierda**:
 
 $$K_p = K_c\,(R\,T)^{\Delta n}$$
 
-**Ejemplo:** N₂O₄ ⇌ 2 NO₂ tiene Δn = 2 − 1 = 1, así que Kp = Kc·(R·T). Si Δn = 0 (como en N₂ + O₂ ⇌ 2 NO), **Kp = Kc**.
+**Ejemplo:** N₂O₄ ⇌ 2 NO₂: a la derecha 2 mol de gas, a la izquierda 1 → Δn = 2 − 1 = **1** → Kp = Kc·(R·T)¹. Si Δn = 0 (N₂ + O₂ ⇌ 2 NO: 2 a cada lado), **Kp = Kc**.
 
 [[IMG img/t9_T_Kp.svg 100%]]
 
-#### Paso 5 · α, el grado de disociación
+#### Paso 5 · La tabla: la película escrita
 
-> **α = qué fracción de lo que puse se ha roto.**
+Todos los problemas del tipo A son la película de las salas, pero con moléculas. Ejemplo: meto 10 mol de N₂O₄ en un recipiente de 1 L.
+
+[[IMG img/t9_TA_pelicula.svg 100%]]
+
+1. **Inicio:** solo hay N₂O₄ (10). Nada de NO₂ (0).
+2. **Reacciona:** no sé cuántos N₂O₄ se van a romper. Le llamo **x** (la incógnita). Por cada N₂O₄ que se rompe salen **2** NO₂ (lo dice el 2 de la reacción). Así que: el N₂O₄ **pierde x** y el NO₂ **gana 2x**.
+3. **Equilibrio:** quedan **10 − x** de N₂O₄ y hay **2x** de NO₂.
+
+| | N₂O₄ | NO₂ |
+|---|---|---|
+| Inicio | 10 | 0 |
+| Cambio (reacciona) | −x | +2x |
+| **Equilibrio** | **10 − x** | **2x** |
+
+4. **Meto la fila del equilibrio en la K** y la única incógnita es x. Si Kc = 5,14: (2x)²/(10 − x) = 5,14 → x = 3 (compruébalo: 6²/7 = 5,14 ✓). Quedan **7 de N₂O₄ y 6 de NO₂**.
+
+**La tabla es esa película escrita**, fila por fila: **inicio + cambio = equilibrio**. Lo único que hay que «pensar» es la fila del **cambio**: cuánto se gasta y cuánto sale de cada uno por cada x, **copiando los números de delante de la reacción** (−x, −2x, +2x…).
+
+#### Paso 6 · α, el grado de disociación
+
+> **α = qué parte de lo que puse se ha roto.** «Disociarse» = romperse en trozos.
 
 [[IMG img/t9_T_alfa.svg 100%]]
 
-Si pongo 10 y se rompen 3, α = 3/10 = 0,30 (30 %). Con α, la fila del cambio es «se rompe c₀·α» y queda «c₀·(1 − α)».
+En el ejemplo: puse 10 y se rompieron 3 → **α = 3/10 = 0,30** (el **30 %**). Si me dan α en vez de x, la fila del cambio es «se rompe c₀·α» y queda «c₀·(1 − α)».
 
-#### Paso 6 · Los 7 pasos de la diapositiva 17 (son la película escrita)
+#### Paso 7 · Los 7 pasos de la diapositiva 17 (son la película escrita)
 
 [[IMG img/t9_T_pasos.svg 100%]]
 
-1. **Ajustar** la reacción. 2. **Condiciones iniciales**. 3. **Sentido del cambio** (Q frente a K). 4. Llamar **x** a lo que cambia. 5. **La tabla** (equilibrio en función de x). 6. **La expresión de K**. 7. **Resolver** x.
+1. **Ajustar** la reacción (que haya las mismas piezas a cada lado). 2. **Lo que hay al principio**. 3. **Hacia dónde va** (Q frente a K, en el tipo B). 4. Llamar **x** a lo que cambia. 5. **La tabla**. 6. **Escribir la K**. 7. **Despejar x**.
 
-**El ejemplo de las diapositivas 18-19:** 0,0240 mol de N₂O₄ en 0,372 L a 25 °C. Inicio 0,0240 y 0; cambio −x y +2x; equilibrio 0,0240 − x y 2x:
+**El ejemplo de las diapositivas 18-19:** 0,0240 mol de N₂O₄ en 0,372 L a 25 °C. Inicio: 0,0240 y 0. Cambio: −x y +2x. Equilibrio: 0,0240 − x y 2x. Como la tabla está en **moles**, para meterla en la Kc divido cada uno entre el volumen (0,372 L):
 
 $$K_c = \dfrac{\left(\dfrac{2x}{0{,}372}\right)^2}{\dfrac{0{,}0240 - x}{0{,}372}} \quad\Rightarrow\quad x = 3{,}00\cdot 10^{-3}\ \text{mol} \quad\Rightarrow\quad n(\text{N}_2\text{O}_4) = 0{,}0210\ \text{mol}$$
 
-⚠️ **Errata de la diapositiva 18:** pone K = 4,61·10³, pero con su propia solución sale **4,61·10⁻³** (0,01613²/0,05645). **Cuidado:** si la tabla está en moles, divide entre V **dentro** de la K, como hace la diapositiva.
+⚠️ **Errata de la diapositiva 18:** pone K = 4,61·10³, pero con su propia solución sale **4,61·10⁻³** (0,01613²/0,05645).
 
 **Recuerda en tres líneas:**
-1. Película: **inicio + cambio = equilibrio** (el cambio, con los números de la reacción).
-2. **K = productos / reactivos**, con exponentes, **solo con el equilibrio**, sin sólidos ni líquidos.
-3. Kc con mol/L; Kp con atm; **Kp = Kc·(RT)^Δn**.
+1. **Equilibrio** = ir y volver al mismo ritmo: las cantidades se quedan quietas (como las salas).
+2. **K = productos / reactivos** (número de delante → exponente), **solo con lo del final**, sin sólidos ni líquidos. Solo la cambia la temperatura.
+3. **Tabla: inicio + cambio = equilibrio**, y la fila del equilibrio va a la K.
 
 ### Antes de los problemas: las herramientas de cálculo
 
@@ -324,53 +429,75 @@ $$K_p = \dfrac{P_{SO_3}^2}{P_{SO_2}^2\cdot P_{O_2}}$$
 
 ### La teoría que necesitas para este tipo (explicada desde cero)
 
-Aquí aprendes **qué pasa cuando le haces algo a un equilibrio** (diap. 10-12): echar o quitar una sustancia.
+Aquí aprendes **qué pasa cuando le haces algo a un equilibrio** que ya estaba quieto (diap. 10-12): echar o quitar una sustancia. Vuelvo a las **dos salas** del tipo A, porque se ve clarísimo.
 
-#### Paso 1 · Q: la K «de ahora mismo»
+#### Paso 1 · Le Châtelier con personas: meto gente en una sala
 
-> **Q se calcula igual que la K, pero con lo que hay AHORA (aunque no esté en equilibrio). Comparando Q con K sabes hacia dónde va a ir.**
+[[IMG img/t9_Z_perturbo.svg 100%]]
 
-[[IMG img/t9_T_QK.svg 100%]]
+Las salas estaban en equilibrio: **25 en A y 75 en B** (B/A = 3 = K). Ahora **meto 40 personas más en la sala A**.
 
-- **Q < K:** hay «pocos productos» para lo que pide la K → va hacia la **derecha** (forma productos).
-- **Q = K:** ya está en equilibrio → no se mueve.
-- **Q > K:** hay «demasiados productos» → va hacia la **izquierda**.
+1. **Justo en el instante de meterlas** hay 65 en A y 75 en B. Todavía no se ha movido nadie. El cociente ahora es 75/65 = **1,15**, que **no es 3**: ya **no** está en equilibrio.
+2. **¿Qué pasa en el minuto siguiente?** De A se van el 30 % de 65 = **19,5**; de B vuelven el 10 % de 75 = **7,5**. Se van muchos más de los que vuelven: la gente **pasa hacia B**.
+3. **Sigue así** hasta que vuelven a irse tantos como vuelven: **35 en A y 105 en B**. Cociente: 105/35 = **3**. ¡La **misma K**!
 
-**Truco:** al principio, si no hay productos, Q = 0, y siempre va a la derecha.
+**Fíjate en tres cosas:**
+- **La K no cambia** (las puertas son las mismas): el sistema vuelve a 3.
+- **Lo que metí no se queda entero donde lo metí:** de los 40, 30 pasaron a B y solo 10 se quedaron en A. El equilibrio **compensa en parte** lo que le hago.
+- Después de echar algo, **las cantidades cambian** (ahora hay 35 y 105, no 25 y 75), aunque la K sea la misma.
 
-#### Paso 2 · Le Châtelier: el equilibrio se defiende
+> **Principio de Le Châtelier** (diap. 11): **si le haces algo a un equilibrio, se mueve para contrarrestarlo (en parte).** Meto gente en A → la gente se va hacia B.
 
-> **Si le haces algo a un equilibrio, se mueve para contrarrestarlo (en parte).** (diap. 11)
+**En química:**
 
 [[IMG img/t9_T_lech_cant.svg 100%]]
 
-- **Echo un reactivo** → lo gasta → va a la **derecha**.
-- **Echo un producto** → lo gasta → va a la **izquierda**.
-- **Quito algo** → lo repone → va hacia el lado de lo que quité.
-- **Echo o quito un sólido** → no está en la K → **no se mueve**.
+- **Echo un reactivo** (más A) → se gasta parte → la reacción va **hacia la derecha** (→, forma productos).
+- **Echo un producto** (más B) → se gasta parte → va **hacia la izquierda** (←).
+- **Quito algo** → el equilibrio lo **repone** → va hacia el lado de lo que quité.
+- **Echo o quito un sólido** → no está en la K (es una sala «infinita») → **no se mueve**.
 
-#### Paso 3 · La película con números
+#### Paso 2 · Q: el cociente «de ahora mismo»
 
-Esto es lo que pasa en todos los problemas de este tipo. Ejemplo: A ⇌ B con K = 2, en 1 L.
+En el fotograma 2 de las salas he calculado 75/65 = 1,15. Eso es **Q**, el **cociente de reacción**:
+
+> **Q se calcula EXACTAMENTE igual que la K, pero con lo que hay AHORA**, esté o no en equilibrio. Comparando Q con K sé **hacia dónde** va a ir.
+
+[[IMG img/t9_T_QK.svg 100%]]
+
+- **Q < K** (1,15 < 3): hay **pocos productos** para lo que pide la K → va hacia la **derecha** (se forman productos) hasta que Q sube a K.
+- **Q = K**: ya está en equilibrio → no se mueve.
+- **Q > K**: hay **demasiados productos** → va hacia la **izquierda** hasta que Q baja a K.
+
+**Truco:** al principio de todo, si aún no hay productos, arriba hay un 0: **Q = 0**, y siempre va a la derecha (como las salas: al principio todos van de A a B).
+
+**Le Châtelier y Q dicen lo mismo:** echar un reactivo hace **más grande lo de abajo** de la fracción → Q **baja** por debajo de K → va a la derecha. Le Châtelier te lo dice «de palabra»; Q, con números.
+
+#### Paso 3 · La película con números (como en los problemas)
+
+Lo mismo de las salas, pero escrito como en un problema. Reacción A ⇌ B con **K = 2**, en un recipiente de 1 L.
 
 [[IMG img/t9_TB_columpio.svg 100%]]
 
-1. **Equilibrio 1:** 4 mol de A y 8 de B. Q = 8/4 = 2 = K ✓.
-2. **Justo al echar 6 mol de A:** hay 10 de A y 8 de B. **Todavía no ha reaccionado nada**. Q = 8/10 = 0,8, **menor que K** → va a la derecha.
-3. **Equilibrio 2:** pasan x de A a B hasta que Q vuelve a valer 2:
+1. **Equilibrio 1:** 4 mol de A y 8 de B. Compruebo: Q = 8/4 = 2 = K ✓.
+2. **Justo al echar 6 mol de A:** hay 10 de A y 8 de B. **Todavía no ha reaccionado nada.** Q = 8/10 = 0,8, **menor que K** → va a la derecha.
+3. **Equilibrio 2:** pasan x moles de A a B. Hago la tabla **empezando por el fotograma 2** (10 y 8, no 4 y 8):
 
-$$\dfrac{8 + x}{10 - x} = 2 \ \Rightarrow\ 8 + x = 20 - 2x \ \Rightarrow\ x = 4$$
+| | A | B |
+|---|---|---|
+| Inicio (justo después de echar) | 10 | 8 |
+| Cambio | −x | +x |
+| **Equilibrio 2** | **10 − x** | **8 + x** |
 
-Quedan 6 de A y 12 de B. Comprueba: 12/6 = 2 ✓.
+4. Meto la fila del equilibrio 2 en **la misma K**:
 
-**Fíjate en tres cosas:**
-- La **K es la misma** antes y después: no he cambiado la temperatura.
-- La **segunda tabla empieza con lo que hay justo después de echar** (fotograma 2), no con lo del principio.
-- **Lo que echo no se gasta entero:** eché 6 de A y solo se gastaron 4. El equilibrio compensa **en parte**.
+$$\dfrac{8 + x}{10 - x} = 2 \ \Rightarrow\ 8 + x = 2\,(10 - x) = 20 - 2x \ \Rightarrow\ 3x = 12 \ \Rightarrow\ x = 4$$
 
-**Imagínatelo:** un columpio quieto. Le das un empujón (perturbas), se mueve y vuelve a pararse en el mismo punto de reposo (la misma K), pero las cantidades ya no son las de antes.
+Quedan **6 de A y 12 de B**. Compruebo: 12/6 = 2 ✓. De los 6 que eché, se gastaron 4: **compensa en parte**.
 
-**Recuerda:** K del equilibrio 1 → perturbo (Q ≠ K, Le Châtelier dice el sentido) → nueva tabla con x → misma K.
+**Imagínatelo también así:** un columpio quieto. Le das un empujón (perturbas), se mueve y vuelve a pararse **en el mismo punto de reposo** (la misma K), pero ya no está todo como antes.
+
+**Recuerda:** saco la K del equilibrio 1 → perturbo (Q ≠ K; Le Châtelier me dice el sentido) → nueva tabla **empezando por lo de justo después** → la **misma K** → x.
 
 ### Antes de los problemas: las herramientas de cálculo
 

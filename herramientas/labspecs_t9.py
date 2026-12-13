@@ -836,3 +836,198 @@ def Q9_cobalto():
 
 for _k, _f in (('Q9_grafico', Q9_grafico), ('Q9_volumen', Q9_volumen), ('Q9_valvula', Q9_valvula), ('Q9_cobalto', Q9_cobalto)):
     D[_k] = _f
+
+
+# ======================================================================== CAPÍTULO 0 · DESDE CERO
+def _sala(x, y, w, h, n, col, nombre, seed):
+    o = [f"<rect x='{x}' y='{y}' width='{w}' height='{h}' rx='10' fill='#fbfdff' stroke='{GLASS}' stroke-width='2'/>",
+         t(x + w / 2, y - 8, nombre, 12, 'bold', col)]
+    rnd = random.Random(seed)
+    cols, rows = int((w - 12) // 13), int((h - 12) // 13)
+    cells = [(i, j) for j in range(rows) for i in range(cols)]
+    rnd.shuffle(cells)
+    for (i, j) in cells[:n]:
+        o.append(bola(x + 12 + i * 13, y + 12 + j * 13, col, 4.6))
+    return ''.join(o)
+
+
+def Z_particulas():
+    o = [numero(16, 24, 1, 'Lo mínimo: átomos, moléculas y qué es una reacción')]
+    H, Ox, N = '#dddddd', RO, AZ
+    # átomos
+    o.append(t(110, 62, 'ÁTOMOS: las «piezas»', 12, 'bold', MO))
+    for k, (c, s) in enumerate(((H, 'H'), (Ox, 'O'), (N, 'N'))):
+        o.append(bola(60 + k * 50, 92, c, 11) + t(60 + k * 50, 96, s, 10, 'bold', '#222'))
+    o.append(t(110, 126, 'cada tipo, una letra', 10.5, 'normal', '#333'))
+    # moléculas
+    o.append(t(360, 62, 'MOLÉCULAS: piezas pegadas', 12, 'bold', MO))
+    o.append(glifo(290, 92, [H, H], 8) + t(290, 120, 'H₂', 11, 'bold', '#222'))
+    o.append(glifo(360, 92, [Ox, Ox], 8) + t(360, 120, 'O₂', 11, 'bold', '#222'))
+    o.append(glifo(430, 92, [H, Ox, H], 8) + t(430, 120, 'H₂O', 11, 'bold', '#222'))
+    o.append(t(360, 140, 'el numerito pequeño = cuántos átomos de cada', 10.5, 'normal', '#333'))
+    # reacción
+    o.append(t(FW / 2, 178, 'REACCIÓN: las piezas se despegan y se vuelven a pegar de otra forma', 12, 'bold', MO))
+    y = 215
+    o.append(glifo(80, y, [H, H], 8) + glifo(140, y, [H, H], 8) + glifo(220, y, [Ox, Ox], 8))
+    o.append(t(110, y + 4, '', 10) + t(180, y + 5, '+', 16, 'bold', '#222'))
+    o.append(flechita(270, y, 360, y))
+    o.append(glifo(420, y, [H, Ox, H], 8) + glifo(500, y, [H, Ox, H], 8))
+    o.append(t(110, y + 34, '2 H₂', 13, 'bold', '#222') + t(220, y + 34, 'O₂', 13, 'bold', '#222') + t(460, y + 34, '2 H₂O', 13, 'bold', '#222'))
+    o.append(t(FW / 2, y + 62, '2 H₂ + O₂ → 2 H₂O', 15, 'bold', MO))
+    o.append(caja(30, y + 80, 660, 62, ['El número GRANDE de delante (el 2 de «2 H₂») = cuántas moléculas de cada.',
+                                        'Se lee: «2 moléculas de H₂ y 1 de O₂ se convierten en 2 de H₂O». No se pierde ninguna pieza.'], MO))
+    return fig(y + 154, ''.join(o))
+
+
+D['Z_particulas'] = Z_particulas
+
+
+def Z_mol():
+    o = [numero(16, 24, 1, 'Mol y concentración: contar cosas diminutas')]
+    o.append(caja(30, 50, 310, 120, ['MOL = un «paquete» de moléculas', 'como una docena = 12 huevos,', '1 mol = 6,02·10²³ moléculas.', 'Se usa porque son tan pequeñas', 'que hay que contarlas a paquetes.'], AZ, '#eef3fb'))
+    o.append(caja(380, 50, 310, 120, ['CONCENTRACIÓN = cuánto hay en cada litro', 'c = mol / litros  (se escribe M ó mol/L)', '[NO₂] = concentración del NO₂', 'Ej.: 2 mol en 4 L → 0,5 M', '(como cucharadas de azúcar por vaso)'], VE, '#f2fbf2'))
+    for k, (n, V) in enumerate(((4, 1), (4, 2))):
+        x = 130 + k * 330
+        o.append(f"<rect x='{x-60}' y='200' width='{80*V}' height='90' rx='8' fill='#fbfdff' stroke='{GLASS}' stroke-width='2'/>")
+        for i in range(n * 3):
+            o.append(bola(x - 48 + (i % (4 * V)) * 18, 215 + (i // (4 * V)) * 20, AZ, 5))
+        o.append(t(x - 60 + 40 * V, 310, f'{n} mol en {V} L → {n/V:g} M'.replace('.', ','), 12, 'bold', MO))
+    o.append(t(FW / 2, 340, 'Mismas moléculas en el doble de volumen → la mitad de concentración (más separadas).', 11.5, 'bold', '#333'))
+    return fig(352, ''.join(o))
+
+
+D['Z_mol'] = Z_mol
+
+
+def Z_gas():
+    o = [numero(16, 24, 1, 'Un gas y su presión: moléculas que chocan contra las paredes')]
+    x, y = 40, 60
+    o.append(f"<rect x='{x}' y='{y}' width='220' height='160' rx='12' fill='#fbfdff' stroke='{GLASS}' stroke-width='2.2'/>")
+    rnd = random.Random(4)
+    for k in range(14):
+        px, py = x + 20 + rnd.random() * 180, y + 20 + rnd.random() * 120
+        c = AZ if k < 9 else RO
+        o.append(bola(px, py, c, 6))
+        o.append(flechita(px, py, px + rnd.choice((-1, 1)) * 18, py + rnd.choice((-1, 1)) * 14, '#888', 1.2))
+    o.append(t(x + 110, y + 184, '9 azules + 5 rojas = 14 moléculas', 11, 'bold', '#333'))
+    o.append(caja(300, 60, 390, 160, ['PRESIÓN = la fuerza de los choques contra las paredes', 'Más moléculas (o más calor) → más choques → más presión.',
+                                      'Presión PARCIAL de un gas = lo que empuja ese gas solo.', 'Azul: 9/14 de los choques → P(azul) = 9/14 · P total',
+                                      'Rojo: 5/14 → P(rojo) = 5/14 · P total', 'P total = P(azul) + P(rojo)', 'Se mide en atm (1 atm = la presión del aire)'], MO))
+    return fig(262, ''.join(o))
+
+
+D['Z_gas'] = Z_gas
+
+
+def Z_salas():
+    o = [numero(16, 24, 1, 'El equilibrio con personas: dos salas y una puerta')]
+    o.append(_sala(60, 70, 190, 120, 34, AZ, 'Sala A (reactivo)', 1))
+    o.append(_sala(470, 70, 190, 120, 66, RO, 'Sala B (producto)', 2))
+    o.append(flechita(275, 110, 445, 110, AZ, 3))
+    o.append(flechita(445, 150, 275, 150, RO, 3))
+    o.append(t(360, 98, 'cada minuto pasa el 30 % de A', 11, 'bold', AZ))
+    o.append(t(360, 172, 'cada minuto vuelve el 10 % de B', 11, 'bold', RO))
+    o.append(t(360, 132, 'A ⇌ B', 16, 'bold', MO))
+    filas = [(0, 100, 0, 30, 0), (1, 70, 30, 21, 3), (2, 52, 48, 15.6, 4.8), (3, 41.2, 58.8, 12.4, 5.9), (5, 30.8, 69.2, 9.2, 6.9), (10, 25.5, 74.5, 7.6, 7.4), ('∞', 25, 75, 7.5, 7.5)]
+    y0 = 225
+    heads = ['minuto', 'en A', 'en B', 'pasan A→B', 'vuelven B→A', 'B / A']
+    xs = [80, 180, 270, 380, 500, 620]
+    for xx, h in zip(xs, heads):
+        o.append(t(xx, y0, h, 11.5, 'bold', MO))
+    for i, (m, a, b, p, v) in enumerate(filas):
+        yy = y0 + 22 + i * 20
+        fin = m == '∞'
+        col = VE if fin else '#222'
+        for xx, val in zip(xs, [m, a, b, p, v, (b / a if a else '—')]):
+            s = val if isinstance(val, str) else (f'{val:.2f}' if xx == 620 else f'{val:g}')
+            o.append(t(xx, yy, s.replace('.', ','), 11.5, 'bold' if fin else 'normal', col))
+    o.append(caja(30, y0 + 175, 660, 66, ['Al final pasan 7,5 por minuto en cada sentido: la gente se sigue moviendo, pero las salas ya no cambian.',
+                                         'ESO es el equilibrio (dinámico). Y el cociente B/A se queda en 3: ESO es la K.'], VE, '#f2fbf2'))
+    return fig(y0 + 252, ''.join(o))
+
+
+D['Z_salas'] = Z_salas
+
+
+def Z_grafica():
+    o = [numero(16, 24, 1, 'Empiece como empiece, acaba en el mismo cociente B/A = 3 (la K)')]
+    def serie(A, B, n=14):
+        r = [(A, B)]
+        for _ in range(n):
+            a, b = .3 * A, .1 * B
+            A, B = A - a + b, B + a - b
+            r.append((A, B))
+        return r
+    for k, (A0, B0, tit) in enumerate(((100, 0, 'Empiezo con 100 en A y 0 en B'), (10, 90, 'Empiezo con 10 en A y 90 en B'))):
+        x0, y0, w, h = 60 + k * 340, 230, 270, 160
+        o.append(ejes(x0, y0, w, h, 'minutos', 'personas'))
+        o.append(t(x0 + w / 2, 48, tit, 12, 'bold', '#333'))
+        s = serie(A0, B0)
+        for idx, col, nom in ((0, AZ, 'A'), (1, RO, 'B')):
+            pts = ' '.join(f"{x0 + i * w / 14:.1f},{y0 - v[idx] / 100 * h:.1f}" for i, v in enumerate(s))
+            o.append(f"<polyline points='{pts}' fill='none' stroke='{col}' stroke-width='2.6'/>")
+            o.append(t(x0 + w + 4, y0 - s[-1][idx] / 100 * h + 4, f'{nom}: {s[-1][idx]:.0f}', 11, 'bold', col, 'start'))
+    o.append(caja(30, 262, 660, 54, ['K = B/A = 75/25 = 3 en los dos casos: la K NO depende de cómo empiezas.', 'Depende solo de las «puertas» (en química: de la temperatura).'], MO))
+    return fig(328, ''.join(o))
+
+
+D['Z_grafica'] = Z_grafica
+
+
+def Z_perturbo():
+    o = [numero(16, 24, 1, 'Le Châtelier con personas: meto 40 más en la sala A')]
+    fr = [('1 · Equilibrio', 25, 75, 'B/A = 75/25 = 3 = K'), ('2 · Justo al meter 40', 65, 75, 'B/A = 75/65 = 1,15 < 3'), ('3 · Nuevo equilibrio', 35, 105, 'B/A = 105/35 = 3 = K')]
+    for k, (tit, a, b, pie) in enumerate(fr):
+        x = 20 + k * 235
+        o.append(t(x + 105, 46, tit, 12, 'bold', MO))
+        o.append(_sala(x, 80, 100, 100, a, AZ, f'A: {a}', 10 + k))
+        o.append(_sala(x + 110, 80, 100, 100, b, RO, f'B: {b}', 20 + k))
+        o.append(t(x + 105, 202, pie, 11.5, 'bold', VE if k != 1 else RO))
+        if k < 2:
+            o.append(flechita(x + 214, 130, x + 232, 130))
+    o.append(caja(30, 220, 660, 82, ['2: ahora la sala A está «abarrotada»: el 30 % de 65 son 19,5 que se van, y solo vuelven 7,5.',
+                                     '→ la gente pasa hacia B hasta que el cociente vuelve a ser 3 (mismas puertas = misma K).',
+                                     'De los 40 que metí, 30 han pasado a B y 10 se han quedado en A: «compensa EN PARTE».'], VE, '#f2fbf2'))
+    return fig(314, ''.join(o))
+
+
+D['Z_perturbo'] = Z_perturbo
+
+
+def Z_reglas():
+    o = [numero(16, 24, 1, 'Las tres reglas de la K, con números (N₂O₄ ⇌ 2 NO₂: 7 M de N₂O₄ y 6 M de NO₂)')]
+    cajas = [('Normal', 'N₂O₄ ⇌ 2 NO₂', 'K = 6² / 7', '= 36 / 7 = 5,14', AZ),
+             ('Le doy la VUELTA', '2 NO₂ ⇌ N₂O₄', "K' = 7 / 6²", '= 7 / 36 = 0,194 = 1/5,14', RO),
+             ('DOBLO los números', '2 N₂O₄ ⇌ 4 NO₂', "K'' = 6⁴ / 7²", '= 1296 / 49 = 26,4 = 5,14²', VE)]
+    for k, (tit, r, f, v, c) in enumerate(cajas):
+        x = 20 + k * 233
+        o.append(f"<rect x='{x}' y='50' width='220' height='130' rx='10' fill='white' stroke='{c}' stroke-width='2'/>")
+        o.append(t(x + 110, 72, tit, 12.5, 'bold', c))
+        o.append(t(x + 110, 100, r, 13, 'bold', '#222'))
+        o.append(t(x + 110, 132, f, 13, 'bold', '#222'))
+        o.append(t(x + 110, 158, v, 11.5, 'normal', '#222'))
+    o.append(caja(30, 196, 660, 64, ['Es la MISMA mezcla (7 y 6): solo cambia cómo escribo la reacción.',
+                                     'Dar la vuelta = poner la fracción del revés (arriba ↔ abajo). Doblar = cada exponente ×2 = todo al cuadrado.'], MO))
+    o.append(t(FW / 2, 290, 'SUMAR dos reacciones (con las salas: A ⇌ B y luego B ⇌ C)', 12.5, 'bold', MO))
+    o.append(t(130, 318, 'A ⇌ B:  K₁ = B/A', 13, 'bold', AZ) + t(330, 318, 'B ⇌ C:  K₂ = C/B', 13, 'bold', RO) + t(560, 318, 'A ⇌ C:  K = C/A = K₁·K₂', 13, 'bold', VE))
+    o.append(t(FW / 2, 342, 'Ej.: B/A = 3 y C/B = 2 → C/A = 6 = 3·2. Sumar reacciones = MULTIPLICAR sus K (la B se tacha).', 11.5, 'normal', '#333'))
+    return fig(356, ''.join(o))
+
+
+D['Z_reglas'] = Z_reglas
+
+
+def Z_log():
+    o = [numero(16, 24, 1, 'Potencias de 10 y logaritmos: contar ceros')]
+    vals = [('1000', '10³', '3'), ('100', '10²', '2'), ('10', '10¹', '1'), ('1', '10⁰', '0'), ('0,1', '10⁻¹', '−1'), ('0,01', '10⁻²', '−2'), ('0,001', '10⁻³', '−3')]
+    o.append(t(110, 60, 'número', 12, 'bold', MO) + t(300, 60, 'escrito como potencia', 12, 'bold', MO) + t(520, 60, 'log (tecla «log»)', 12, 'bold', MO))
+    for i, (a, b, c) in enumerate(vals):
+        y = 86 + i * 22
+        o.append(t(110, y, a, 12.5, 'normal', '#222') + t(300, y, b, 13, 'bold', AZ) + t(520, y, c, 13, 'bold', RO))
+    o.append(caja(30, 250, 660, 82, ['El log de una potencia de 10 es su exponente: «cuántos ceros» (negativo si es decimal).',
+                                     'Para números no redondos, la calculadora: log(0,0025) = −2,6 (entre −2 y −3).',
+                                     'Al revés: 10^(−2,6) = 0,0025. El «ln» es igual, pero con el número e = 2,718 en vez de 10.'], MO))
+    return fig(344, ''.join(o))
+
+
+D['Z_log'] = Z_log

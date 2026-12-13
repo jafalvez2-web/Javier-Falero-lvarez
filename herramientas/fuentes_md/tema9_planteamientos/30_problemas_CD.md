@@ -6,27 +6,41 @@
 
 Aquí aprendes **lo único que cambia la K: la temperatura** (diap. 15), y cómo se calcula con van't Hoff.
 
-#### Paso 1 · El calor, como si fuera un reactivo más
+#### Paso 1 · La temperatura cambia las «puertas»
 
-> **En una reacción endotérmica el calor «entra» (es como un reactivo); en una exotérmica «sale» (es como un producto). Calentar es echar calor.**
+En las salas del tipo A, la K salía de las puertas: el 30 % que se va y el 10 % que vuelve (30/10 = 3). **Echar gente no cambiaba la K** (tipo B). Pero si **cambio las puertas**, sí:
+- Si ahora se va el **40 %** de A y vuelve el 10 % de B, al final hay 20 en A y 80 en B: **K = 80/20 = 4**. La K ha **subido**.
+
+**En química, la temperatura es lo que cambia las puertas.** Calentar hace que unas reacciones vayan más fácilmente que otras, y **la K cambia de número**. ¿Sube o baja? Depende del **calor de la reacción**.
+
+**¿Qué es ΔH (el «calor de reacción»)?** Hay reacciones que **necesitan** calor para ir (cocinar un huevo) y otras que **sueltan** calor (quemar madera):
+- **Endotérmica** (ΔH positivo, ΔH > 0): **chupa** calor. El calor es como **un reactivo más**: calor + A ⇌ B.
+- **Exotérmica** (ΔH negativo, ΔH < 0): **suelta** calor. El calor es como **un producto más**: A ⇌ B + calor.
+
+> **Calentar es «echar calor».** Y por Le Châtelier (tipo B), el equilibrio intenta gastar lo que echo.
 
 [[IMG img/t9_T_lech_T.svg 100%]]
 
-- **Endotérmica (ΔH° > 0):** calor + A ⇌ B. Calentar → va a la **derecha** → **la K sube**.
-- **Exotérmica (ΔH° < 0):** A ⇌ B + calor. Calentar → va a la **izquierda** → **la K baja**.
+- **Endotérmica:** el calor está a la izquierda (es reactivo). Caliento → gasta calor → va a la **derecha** → más productos → **la K sube**.
+- **Exotérmica:** el calor está a la derecha (es producto). Caliento → va a la **izquierda** → **la K baja**.
+- Al **enfriar**, todo al revés.
 
 **Diferencia con el tipo B:** echar o quitar sustancias mueve el equilibrio **sin cambiar la K**. La temperatura sí **cambia el número de la K**.
 
-**Y el catalizador (diap. 16):** acelera la reacción **en los dos sentidos por igual**. Se llega **antes** al equilibrio, pero es **el mismo**: ni cambia la composición ni la K.
+**Y el catalizador (diap. 16):** es como **engrasar las puertas**: la gente pasa más rápido **en los dos sentidos por igual**. Se llega **antes** al equilibrio, pero es **el mismo**: ni cambia lo que hay al final ni la K.
 
 #### Paso 2 · La presión de vapor es una K
 
-Evaporar agua también es un equilibrio: H₂O (l) ⇌ H₂O (g). El líquido no entra en la K, así que **Kp = P(vapor)**: la presión de vapor **es** la constante de equilibrio.
+**Evaporar agua también es un equilibrio:** en un recipiente cerrado con agua, unas moléculas del líquido escapan al aire (se evaporan) y otras del aire vuelven al líquido (se condensan). Cuando se van tantas como vuelven: equilibrio (son las salas otra vez: «líquido» y «vapor»).
+
+**Reacción** H₂O (l) ⇌ H₂O (g)
+
+El líquido **no entra en la K** (es un líquido puro), así que **Kp = P(vapor)**: la presión que hace el vapor **es** la constante de equilibrio. Se llama **presión de vapor**.
 
 [[IMG img/t9_TC_vapor.svg 100%]]
 
-- Evaporar **cuesta calor** (endotérmico): al calentar, la K (la presión de vapor) **sube**.
-- Un líquido **hierve cuando su presión de vapor llega a la de fuera**. El agua llega a 1 atm a 100 °C: por eso hierve a 100 °C al nivel del mar. En la montaña, con menos presión fuera, hierve antes.
+- Evaporar **cuesta calor** (endotérmico; por eso el sudor te enfría): al calentar, la K (la presión de vapor) **sube**.
+- Un líquido **hierve cuando su presión de vapor llega a la presión de fuera**. El agua llega a 1 atm a 100 °C: por eso hierve a 100 °C al nivel del mar. En la montaña hay menos presión fuera y hierve antes (a menos de 100 °C).
 
 **Lo mismo con un sólido que suelta gas** (NH₄Cl, CaCO₃): el sólido no entra en la K, y la K es la presión (o el producto de presiones) de los gases (diap. 8).
 
@@ -34,26 +48,36 @@ Evaporar agua también es un equilibrio: H₂O (l) ⇌ H₂O (g). El líquido no
 
 #### Paso 3 · Van't Hoff: la fórmula que une dos temperaturas
 
+Si sé la K a una temperatura, ¿cuánto vale a otra? Lo dice la ecuación de **van't Hoff** (diap. 15):
+
 [[IMG img/t9_TC_receta.svg 100%]]
 
 $$\ln\dfrac{K_1}{K_2} = \dfrac{\Delta H^0}{R}\left(\dfrac{1}{T_2} - \dfrac{1}{T_1}\right)$$
 
-Une **dos momentos** del mismo equilibrio: a T₁ tiene K₁ y a T₂ tiene K₂. El «puente» entre los dos es ΔH°. Hay **5 números** (K₁, T₁, K₂, T₂, ΔH°): te dan 4 y sacas el que falta.
+**Cómo leerla, pieza a pieza:**
+- **K₁** es la K a la temperatura **T₁**; **K₂** es la K a la temperatura **T₂**. Es el **mismo** equilibrio a dos temperaturas.
+- **ΔH°** es el calor de la reacción (en **J/mol**). Es el «puente» entre las dos.
+- **R = 8,314** (un número fijo; aquí con esta versión porque ΔH va en julios).
+- **ln** es el logaritmo de la calculadora (Paso 0 del tipo A).
+- Hay **5 números** (K₁, T₁, K₂, T₂, ΔH°): **te dan 4 y sacas el que falta**. Siempre igual.
 
-**Ejemplo:** el agua tiene Kp = 1 atm a 100 °C (373 K) y ΔH° = 40 640 J/mol. ¿Y a 25 °C (298 K)?
+**Ejemplo, paso a paso:** el agua tiene presión de vapor Kp = 1 atm a 100 °C, y ΔH° = 40 640 J/mol. ¿Cuánto vale a 25 °C?
+1. **Temperaturas a kelvin:** T₁ = 100 + 273 = 373 K; T₂ = 25 + 273 = 298 K. K₁ = 1; K₂ = ? (la incógnita).
+2. **Lo de dentro del paréntesis:** 1/298 − 1/373 = 0,003356 − 0,002681 = 0,000675.
+3. **Multiplico por ΔH°/R:** 40 640/8,314 = 4888 → 4888 × 0,000675 = **3,30**.
+4. Así que **ln(1/K₂) = 3,30**. Para quitar el ln, e elevado a los dos lados: 1/K₂ = e^3,30 = 27,1.
+5. **K₂ = 1/27,1 = 0,037 atm.**
 
-$$\ln\dfrac{1}{K_2} = \dfrac{40\,640}{8{,}314}\left(\dfrac{1}{298} - \dfrac{1}{373}\right) = 3{,}30 \ \Rightarrow\ K_2 = e^{-3{,}30} = 0{,}037\ \text{atm}$$
-
-Tiene sentido: a menos temperatura, menos presión de vapor.
+Tiene sentido: a menos temperatura, el agua se evapora menos, así que su presión de vapor es menor.
 
 [[IMG img/t9_T_vanthoff.svg 100%]]
 
 **Tres cuidados que dan muchos puntos:**
 - **T en kelvin** (+273,15).
-- **ΔH° en J/mol** (× 1000), porque R = 8,314 J/(mol·K).
+- **ΔH° en J/mol** (si te lo dan en kJ, × 1000), porque R = 8,314 J/(mol·K).
 - **Comprueba el sentido al final:** si ΔH° > 0, la T más alta tiene que tener la K más alta.
 
-**Recuerda:** solo la T cambia la K; endotérmica → calentar sube la K; van't Hoff con dos K y dos T.
+**Recuerda:** solo la temperatura cambia la K; endotérmica → calentar sube la K; van't Hoff une dos K y dos T con ΔH°.
 
 ### Antes de los problemas: las herramientas de cálculo
 
@@ -491,6 +515,7 @@ RESULTADO: **ΔH° ≈ 1,6·10² kJ/mol · α = 2 % a T ≈ 969 K** (el profesor
 
 #### Paso 2 · Por qué el yodo se va al orgánico
 
+- **Polar** = molécula con un lado un poco positivo y otro un poco negativo (como un imán pequeñito); **apolar** = sin esos lados. Las polares se atraen entre ellas; las apolares, entre ellas.
 - El agua es **polar** y el I₂ es **apolar**: en agua está «incómodo» y se disuelve poco.
 - El CCl₄ o el CS₂ son **apolares**: el I₂ está «a gusto» y se disuelve mucho («semejante disuelve a semejante», Tema 8).
 - El agua y el orgánico **no se mezclan**: forman dos capas, como el agua y el aceite.
