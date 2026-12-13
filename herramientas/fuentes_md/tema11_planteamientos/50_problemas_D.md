@@ -1,12 +1,19 @@
 ## Tipo D · Aniones que son bases: carbonato y fosfato
 
-**Cómo reconocerlo:** el precipitado tiene un anión que es la **base conjugada de un ácido débil** (CO₃²⁻ del carbónico, PO₄³⁻ del fosfórico) y en el vaso hay un **ácido** o un **anfótero** (NaHCO₃, H₃PO₄). Te preguntan si precipita o cuánto metal cabe.
+**Cómo reconocerlo:** el ion negativo del precipitado es uno que **se puede comer un H⁺** (es una base, Tema 10): el carbonato CO₃²⁻ o el fosfato PO₄³⁻ y en el vaso hay un **ácido** o un **anfótero** (NaHCO₃, H₃PO₄). Te preguntan si precipita o cuánto metal cabe.
 
 ### La teoría que necesitas para este tipo (explicada desde cero)
 
 #### La idea: el anión libre depende del pH (diap. 12)
 
-La diapositiva 12 dice que el pH afecta a la solubilidad **«especialmente cuando el anión es la base conjugada de un ácido débil o el ion hidróxido»**. Los hidróxidos ya los has visto en el tipo C. Aquí va el otro caso.
+La diapositiva 12 dice que el pH afecta a la solubilidad **«especialmente cuando el anión es la base conjugada de un ácido débil o el ion hidróxido»**. Traducido: cuando el ion negativo de la sal **es capaz de coger un H⁺** (la «pelota» del Tema 10). El OH⁻ lo hace (tipo C). El **CO₃²⁻** también: si coge un H⁺ se convierte en HCO₃⁻ (bicarbonato), y si coge otro, en H₂CO₃ (ácido carbónico). Por eso se dice que el CO₃²⁻ es la «base conjugada» del HCO₃⁻: son la misma pieza con y sin un H⁺.
+
+**Momento a momento, con el CdCO₃ en el fondo:**
+1. **En agua:** CdCO₃ ⇌ Cd²⁺ + CO₃²⁻, con su Kps. Se disuelve poquísimo.
+2. **Echo ácido:** el H₃O⁺ le pasa su H⁺ al CO₃²⁻ nadando, que se convierte en HCO₃⁻. **El HCO₃⁻ no es CO₃²⁻**: no cuenta en la Kps (es otra pieza distinta).
+3. **Faltan CO₃²⁻ nadando** → vuelven menos al cristal → **se disuelve más** sólido (Le Châtelier, igual que el Mg(OH)₂ del tipo C).
+
+Ahora lo mismo dicho con las palabras de la diapositiva:
 
 **El CO₃²⁻ es una base:** si hay H₃O⁺, lo coge y se convierte en HCO₃⁻ (y luego en H₂CO₃). Lo mismo el PO₄³⁻ (→ HPO₄²⁻ → H₂PO₄⁻ → H₃PO₄). Así que **en medio ácido casi no hay anión libre**, y es ese anión **libre** el que entra en la Kps:
 
@@ -19,7 +26,7 @@ La diapositiva 12 dice que el pH afecta a la solubilidad **«especialmente cuand
 
 #### Cómo se calcula el anión libre (Tema 10)
 
-Con la Ka que une el anión con su forma protonada:
+«Forma protonada» = el mismo ion **con un H⁺ más** (HCO₃⁻ es la forma protonada del CO₃²⁻). La Ka del Tema 10 une a los dos, y despejo el que entra en la Kps:
 
 $$K_{a2} = \dfrac{[\text{CO}_3^{2-}][\text{H}_3\text{O}^+]}{[\text{HCO}_3^-]} \quad\Rightarrow\quad [\text{CO}_3^{2-}] = K_{a2}\cdot\dfrac{[\text{HCO}_3^-]}{[\text{H}_3\text{O}^+]}$$
 

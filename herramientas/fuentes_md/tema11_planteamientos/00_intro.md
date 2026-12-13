@@ -27,6 +27,10 @@ En solubilidad **todo** se entiende si te imaginas **el vaso con los iones dentr
 
 **El momento 2 es el que decide el problema.** Cada problema tiene su película con el sólido dibujado en el fondo y en cada paso te digo en qué momento estás.
 
+### Si no tienes base de química
+
+Empieza por el **Paso 0 del Tipo A**: te cuenta desde cero qué pasa en el vaso cuando echas una sal, con las mismas «salas» del Tema 9. Si algo te suena a chino, los Pasos 0 del **Tema 9** (átomos, mol, K) y del **Tema 10** (iones, ácido, base, pH) son la base de este tema.
+
 ### Cómo usar este documento
 
 **Aquí no hay un bloque de teoría que estudiar solo.** La teoría de las 12 diapositivas está **repartida dentro de los problemas**: la aprendes justo cuando la necesitas.
@@ -52,12 +56,13 @@ En solubilidad **todo** se entiende si te imaginas **el vaso con los iones dentr
 
 | Teoría (diapositivas) | Dónde la aprendes |
 |---|---|
+| **Desde cero:** qué es una sal, disolver, saturada, precipitar, por qué el sólido no entra en la K, cómo partir una sal en iones (⚠️ base, no está en las diapositivas) | **Tipo A**, Paso 0 |
 | Solubilidad y producto de solubilidad Kps (diap. 3-4) | **Tipo A**, Paso 1 |
 | Relación entre s y Kps; comparar solubilidades (diap. 5-6) | **Tipo A**, Paso 2 |
 | Producto iónico Q: ¿precipita? (diap. 10-11) | **Tipo A**, Paso 3 |
 | Efecto del ion común y efecto salino (diap. 7-8) | **Tipo A**, Paso 4 |
 | Precipitación (cristalización) fraccionada; precipitación completa = 99,9 % (diap. 9-10) | **Tipo B** |
-| Solubilidad y pH: hidróxidos (diap. 12) | **Tipo C** |
+| Solubilidad y pH: hidróxidos (diap. 12); por qué K = Kps/Kw² paso a paso | **Tipo C**, Paso 1 |
 | Solubilidad y pH: aniones que son bases (diap. 12) | **Tipo D** |
 
 ### Dónde está cada pregunta de teoría de examen

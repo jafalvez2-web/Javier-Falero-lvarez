@@ -420,3 +420,100 @@ def Q_feoh3():
 
 
 D['Q_feoh3'] = Q_feoh3
+
+
+# ======================================================================== DESDE CERO (Paso 0)
+def _bol(x, y, txt, col, r=14):
+    return f"<circle cx='{x}' cy='{y}' r='{r}' fill='white' stroke='{col}' stroke-width='2'/>" + t(x, y + 4, txt, 9.5, 'bold', col)
+
+
+def Z11_disolver():
+    o = [numero(16, 22, 1, 'Disolver una sal: el agua va soltando los iones del cristal')]
+    # cristal
+    o.append(t(120, 58, 'Un cristal de sal (NaCl)', 12, 'bold', MO))
+    for i in range(5):
+        for j in range(4):
+            na = (i + j) % 2 == 0
+            o.append(_bol(50 + i * 34, 85 + j * 34, 'Na⁺' if na else 'Cl⁻', AZ if na else VE, 13))
+    o.append(t(120, 232, 'iones + y − pegados en filas', 10.5, 'normal', '#333'))
+    o.append(t(120, 247, '(se atraen: + con −)', 10.5, 'normal', '#333'))
+    o.append(flechita(225, 140, 285, 140))
+    o.append(t(255, 128, 'lo echo', 10, 'bold', MO))
+    o.append(t(255, 158, 'en agua', 10, 'bold', MO))
+    # NaCl disuelto
+    o.append(t(380, 58, 'NaCl: se suelta TODO', 12, 'bold', VE))
+    o.append(vaso_p(300, 70, 160, 140, [('Na⁺', 6, 'p'), ('Cl⁻', 6, 'p')], seed=11))
+    o.append(t(380, 232, 'caben 360 g en 1 L', 10.5, 'bold', '#222'))
+    o.append(t(380, 247, 'MUY SOLUBLE', 10.5, 'bold', VE))
+    # AgCl
+    o.append(t(590, 58, 'AgCl: casi NADA', 12, 'bold', RO))
+    o.append(vaso_p(510, 70, 160, 140, [('Ag⁺', 1, 'p'), ('Cl⁻', 1, 'p')], ('AgCl (s)', BLANCO, 30), seed=12))
+    o.append(t(590, 232, 'caben 0,002 g en 1 L', 10.5, 'bold', '#222'))
+    o.append(t(590, 247, 'POCO SOLUBLE («insoluble»)', 10.5, 'bold', RO))
+    o.append(caja(30, 266, 660, 46, ['DISOLVER = los iones se despegan del cristal y se van nadando por el agua (ya no los ves).',
+                                     'En este tema solo hay sales POCO solubles: casi todo se queda en el fondo como sólido.'], MO))
+    return fig(324, ''.join(o))
+
+
+D['Z11_disolver'] = Z11_disolver
+
+D['Z11_saturada'] = P([('1 cucharadita', [('Ag⁺', 2, 'p'), ('Cl⁻', 2, 'p')], ['se disuelve toda', 'NO saturada: cabe más']),
+                       ('2 cucharaditas', [('Ag⁺', 4, 'p'), ('Cl⁻', 4, 'p')], ['se disuelve toda', 'justo lleno: SATURADA']),
+                       ('3 cucharaditas', [('Ag⁺', 4, 'p'), ('Cl⁻', 4, 'p')], ['la 3.ª se queda abajo', 'SATURADA + sólido'], ('AgCl (s)', BLANCO, 24))],
+                      titulo='Echo sal poco a poco en el mismo vaso de agua (⚠️ números de juguete)', etiquetas=['echo más', 'echo más'], ley=False,
+                      caja_final=['SATURADA = ya no cabe más: lo que eche de más se queda en el fondo como sólido.',
+                                  'Fíjate: en 2 y en 3 hay los MISMOS iones disueltos. El sólido del fondo no cambia lo que hay nadando.'])
+
+
+def Z11_salas():
+    o = [numero(16, 22, 1, 'Las salas del Tema 9 con una sal: el fondo y el agua')]
+    o.append(t(150, 58, 'SALA A: el sólido del fondo', 12, 'bold', '#777'))
+    o.append(f"<path d='M50 160 Q150 90 250 160 Z' fill='{BLANCO}' stroke='#777' stroke-width='1.5'/>")
+    o.append(t(150, 148, 'AgCl (s)', 11, 'bold', '#444'))
+    o.append(t(570, 58, 'SALA B: los iones nadando', 12, 'bold', MO))
+    o.append(f"<rect x='470' y='72' width='200' height='100' rx='10' fill='#eef6fd' stroke='{GLASS}' stroke-width='2'/>")
+    rnd = random.Random(5)
+    for k in range(5):
+        o.append(_bol(500 + k * 36, 98 + rnd.uniform(-4, 4), 'Ag⁺', AZ, 13) + _bol(518 + k * 36, 142 + rnd.uniform(-4, 4), 'Cl⁻', VE, 13))
+    o.append(flechita(265, 105, 455, 105, RO, 3))
+    o.append(t(360, 94, 'salen iones del cristal', 11, 'bold', RO))
+    o.append(t(360, 122, 'siempre al mismo ritmo', 10, 'normal', '#333'))
+    o.append(flechita(455, 150, 265, 150, AZ, 3))
+    o.append(t(360, 142, 'vuelven a pegarse', 11, 'bold', AZ))
+    o.append(t(360, 170, 'más cuantos más iones nadan', 10, 'normal', '#333'))
+    o.append(caja(30, 196, 660, 80, ['Al principio no hay iones nadando: salen muchos y no vuelve ninguno. Cada vez hay más nadando',
+                                     'y vuelven más… hasta que SALEN TANTOS COMO VUELVEN: equilibrio = disolución saturada.',
+                                     'Lo que decide el equilibrio es cuántos iones hay nadando, NO cuánto sólido hay en el fondo:',
+                                     'por eso la K solo lleva los iones →  Kps = [Ag⁺]·[Cl⁻]'], VE, '#f2fbf2'))
+    return fig(288, ''.join(o))
+
+
+D['Z11_salas'] = Z11_salas
+
+D['Z11_precipitar'] = P([('AgNO₃ en agua', [('Ag⁺', 4, 'r'), ('NO₃⁻', 4, 'e')], ['transparente', '(muy soluble)']),
+                         ('NaCl en agua', [('Na⁺', 4, 'e'), ('Cl⁻', 4, 'r')], ['transparente', '(muy soluble)']),
+                         ('Las mezclo', [('Na⁺', 4, 'e'), ('NO₃⁻', 4, 'e'), ('Ag⁺', 1, 'p'), ('Cl⁻', 1, 'p')], ['¡sale un polvo blanco!', 'Ag⁺ + Cl⁻ → AgCl (s)'], ('AgCl (s)', BLANCO, 30))],
+                        titulo='PRECIPITAR: lo contrario de disolver', etiquetas=['junto con', 'agito'],
+                        caja_final=['Ag⁺ y Cl⁻ se encuentran, se pegan y forman AgCl sólido, que cae al fondo: es el PRECIPITADO.',
+                                    'Na⁺ y NO₃⁻ no hacen nada (espectadores, como en el Tema 10): siguen nadando.'])
+
+
+def Z11_suma():
+    o = [numero(16, 22, 1, 'Por qué K = Kps / Kw² : dos reacciones seguidas (regla de sumar, Tema 9)')]
+    filas = (('Reacción 1: el sólido se disuelve', 'Mg(OH)₂ (s) ⇌ Mg²⁺ + 2 OH⁻', 'K₁ = Kps = 1,8·10⁻¹¹', 'muy pequeña: casi no se disuelve', '#777'),
+             ('Reacción 2: el ácido se come los OH⁻', '2 OH⁻ + 2 H₃O⁺ ⇌ 4 H₂O', 'K₂ = 1/Kw² = 10²⁸', 'enorme: va hasta el final', RO),
+             ('Suma (los 2 OH⁻ se tachan)', 'Mg(OH)₂ (s) + 2 H₃O⁺ ⇌ Mg²⁺ + 4 H₂O', 'K = K₁·K₂ = 1,8·10¹⁷', '¡enorme: se disuelve todo!', VE))
+    for k, (tit, rea, kk, pie, col) in enumerate(filas):
+        y = 56 + k * 82
+        o.append(f"<rect x='30' y='{y}' width='660' height='68' rx='9' fill='white' stroke='{col}' stroke-width='2'/>")
+        o.append(t(40, y + 20, tit, 11.5, 'bold', col, 'start'))
+        o.append(t(40, y + 46, rea, 13, 'bold', '#222', 'start'))
+        o.append(t(670, y + 30, kk, 12.5, 'bold', col, 'end'))
+        o.append(t(670, y + 52, pie, 10.5, 'normal', '#333', 'end'))
+    o.append(caja(30, 304, 660, 80, ['¿De dónde sale 1/Kw²? El agua hace  2 H₂O ⇌ H₃O⁺ + OH⁻  con K = Kw = 10⁻¹⁴.',
+                                     'La reacción 2 es esa AL REVÉS (→ 1/Kw) y DOS VECES (→ elevar al cuadrado): (1/Kw)² = 1/10⁻²⁸ = 10²⁸.',
+                                     'Sumar reacciones = multiplicar sus K:  1,8·10⁻¹¹ · 10²⁸ = 1,8·10¹⁷.'], MO))
+    return fig(396, ''.join(o))
+
+
+D['Z11_suma'] = Z11_suma

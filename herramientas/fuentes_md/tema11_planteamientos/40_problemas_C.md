@@ -6,19 +6,42 @@
 
 #### Paso 1 · Solubilidad y pH (diap. 12)
 
-**Si el anión de la sal es una base** (OH⁻, o la base conjugada de un ácido débil), **el pH cambia la solubilidad** (diap. 12). Con los hidróxidos se ve clarísimo:
+**Primero, qué es un hidróxido.** Es una sal cuyo ion negativo es el **OH⁻** (el ion hidróxido del Tema 10, el que hace básica una disolución). Mg(OH)₂ = un Mg²⁺ y **dos** OH⁻; Fe(OH)₃ = un Fe³⁺ y **tres** OH⁻. Casi todos son **poco solubles**: precipitan como polvos o «gelatinas».
 
-**Reacción** Mg(OH)₂ (s) ⇌ Mg²⁺ + 2 OH⁻ · 2 OH⁻ + 2 H₃O⁺ → 4 H₂O
+**La idea de la diapositiva 12:** si el ion negativo de la sal es una **base** (y el OH⁻ es LA base), **el pH cambia cuánto se disuelve**. Vamos momento a momento con el Mg(OH)₂.
 
 [[IMG img/t11_T_ph.svg 100%]]
 
-- **En agua**, el Mg(OH)₂ casi no se disuelve (Kps = 1,8·10⁻¹¹).
-- **Si echo ácido**, el H₃O⁺ **se come los OH⁻** (los convierte en agua). Al quitar un producto, el equilibrio se va **a la derecha** (Le Châtelier): se disuelve más. Sumando las dos reacciones:
+**Momento 1 · En agua.** El Mg(OH)₂ casi no se disuelve. Su equilibrio (salas: fondo ⇌ iones nadando) es:
 
-$$\text{Mg(OH)}_2 + 2\,\text{H}_3\text{O}^+ \rightleftharpoons \text{Mg}^{2+} + 4\,\text{H}_2\text{O} \qquad K = \dfrac{K_{ps}}{K_w^2} = \dfrac{1{,}8\cdot 10^{-11}}{(10^{-14})^2} = 1{,}8\cdot 10^{17}$$
+**Reacción** Mg(OH)₂ (s) ⇌ Mg²⁺ + 2 OH⁻
 
-  Una K enorme: **en medio ácido el Mg(OH)₂ es muy soluble** (diap. 12).
-- **Si subo el pH** (más OH⁻), es el **ion común**: la solubilidad **baja**.
+$$K_{ps} = [\text{Mg}^{2+}]\cdot[\text{OH}^-]^2 = 1{,}8\cdot 10^{-11}$$
+
+**Momento 2 · Echo ácido (H₃O⁺).** El H₃O⁺ y el OH⁻ **se anulan** y forman agua (Tema 10: H₃O⁺ + OH⁻ → 2 H₂O). Así que el ácido **se va comiendo los OH⁻** que nadan en la sala B.
+
+**Momento 3 · El sólido se disuelve.** Como faltan OH⁻ nadando, **vuelven menos** al cristal, pero **siguen saliendo** igual: el sólido se va deshaciendo. Es **Le Châtelier** (Tema 9): quito un producto → el equilibrio va hacia la derecha → **se disuelve más**. Si echo ácido suficiente, **se disuelve todo**.
+
+**Momento 4 · Al revés: subo el pH** (echo OH⁻, por ejemplo con NaOH o NH₃). Es el **ion común** del Tipo A: hay más OH⁻ nadando, vuelven más al cristal → **se disuelve menos**.
+
+**¿Cómo de fuerte es el efecto del ácido? La K de la reacción completa, paso a paso.** Aquí necesitas la **regla de sumar reacciones** del Tema 9 (Tipo A, Paso 3, el de las «reglas raras»). Si no te acuerdas, vuelve a mirarla: es la de las salas A → B → C, donde **sumar reacciones = multiplicar sus K**.
+
+[[IMG img/t11_Z11_suma.svg 100%]]
+
+- **Reacción 1, el sólido se disuelve:** Mg(OH)₂ ⇌ Mg²⁺ + 2 OH⁻, con **K₁ = Kps = 1,8·10⁻¹¹** (diminuta).
+- **Reacción 2, el ácido se come los dos OH⁻:** 2 OH⁻ + 2 H₃O⁺ ⇌ 4 H₂O. ¿Cuál es su K? Mira el agua del Tema 10: **2 H₂O ⇌ H₃O⁺ + OH⁻, con K = Kw = 10⁻¹⁴**. La reacción 2 es esa misma pero:
+  - **al revés** (H₃O⁺ + OH⁻ → agua) → la K se da la vuelta: **1/Kw = 1/10⁻¹⁴ = 10¹⁴**;
+  - y **dos veces** (2 OH⁻ y 2 H₃O⁺) → la K se eleva al cuadrado: **(10¹⁴)² = 10²⁸**.
+  - Así que **K₂ = 1/Kw² = 10²⁸**: un número gigantesco, la reacción va **hasta el final**.
+- **Sumo las dos reacciones.** Los 2 OH⁻ salen en la 1 (a la derecha) y se gastan en la 2 (a la izquierda): **se tachan**. Queda:
+
+$$\text{Mg(OH)}_2 + 2\,\text{H}_3\text{O}^+ \rightleftharpoons \text{Mg}^{2+} + 4\,\text{H}_2\text{O} \qquad K = K_1\cdot K_2 = \dfrac{K_{ps}}{K_w^2} = \dfrac{1{,}8\cdot 10^{-11}}{(10^{-14})^2} = 1{,}8\cdot 10^{17}$$
+
+**Cómo se hace esa cuenta:** (10⁻¹⁴)² = 10⁻²⁸ (al elevar una potencia de 10 al cuadrado, el exponente se multiplica por 2). Dividir entre 10⁻²⁸ es lo mismo que multiplicar por 10²⁸. Y 1,8·10⁻¹¹ · 10²⁸ = 1,8·10⁻¹¹⁺²⁸ = **1,8·10¹⁷** (al multiplicar potencias de 10, los exponentes se suman).
+
+**Qué quiere decir:** una K de 10¹⁷ es **enorme** (Tema 9: K grande → casi todo a la derecha). **En medio ácido el Mg(OH)₂ se disuelve casi entero** (diap. 12). ⚠️ Esta K y su cuenta no están escritas en la diapositiva: la diapositiva solo dice que en ácido se disuelve; la cuenta es para que veas **cuánto**.
+
+**En una frase:** hidróxido + **ácido** → se disuelve; hidróxido + **base** → se disuelve menos (ion común).
 
 #### Paso 2 · A qué pH precipita un hidróxido (⚠️ la cuenta no está en las diapositivas, pero es su Kps)
 
@@ -29,7 +52,7 @@ $$c\cdot[\text{OH}^-]^n = K_{ps} \quad\Rightarrow\quad [\text{OH}^-] = \sqrt[n]{
 - **Por debajo** de ese pH: no precipita (todo disuelto).
 - **Por encima**: precipita, y cuanto más alto el pH, menos metal queda disuelto.
 
-**Ejemplo con números:** Mg²⁺ 0,0100 M, Kps(Mg(OH)₂) = 7,1·10⁻¹² → [OH⁻] = √(7,1·10⁻¹²/0,0100) = 2,66·10⁻⁵ M → pOH 4,57 → **pH 9,43**.
+**Ejemplo con números** (con la Kps que da el P11-13, 7,1·10⁻¹²; cada problema trae la suya): Mg²⁺ 0,0100 M, Kps(Mg(OH)₂) = 7,1·10⁻¹² → [OH⁻] = √(7,1·10⁻¹²/0,0100) = 2,66·10⁻⁵ M → pOH 4,57 → **pH 9,43**.
 
 [[IMG img/t11_T_hidrox.svg 100%]]
 

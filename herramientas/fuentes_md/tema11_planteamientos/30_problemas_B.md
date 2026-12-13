@@ -6,6 +6,8 @@
 
 #### La idea (diap. 9-10)
 
+**En palabras normales:** tengo un vaso con **dos** iones mezclados (por ejemplo CrO₄²⁻ y SO₄²⁻) y quiero **separarlos**. Echo **gota a gota** algo que precipita con los dos (Pb²⁺). Como cada uno necesita una cantidad distinta de Pb²⁺ para «llenarse» (llegar a su Kps), **uno empieza a caer al fondo antes que el otro**. Si paro a tiempo, en el fondo tengo solo uno y en el agua sigue el otro. Lo saco filtrando.
+
 **Cristalización (o precipitación) fraccionada:** si mezclo iones que pueden formar compuestos poco solubles, precipitan. Si lo hago **con cuidado**, puedo hacer que precipite **uno solo** y dejar los otros disueltos: así **separo** iones (y, pesando el sólido, sé cuánto había, diap. 9).
 
 **Cómo se hace** (diap. 10): se añade **poco a poco** un reactivo común (por ejemplo Pb²⁺). Se echa **suficiente para que precipite un ion, mientras el otro sigue en disolución**.

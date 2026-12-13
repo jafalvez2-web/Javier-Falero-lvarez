@@ -8,11 +8,76 @@
 
 Todo el tipo A gira alrededor de **una sola idea**: un sólido poco soluble en agua está en **equilibrio** con sus iones, y ese equilibrio tiene su constante, la **Kps**.
 
+#### Paso 0 · Desde cero: qué es disolver, saturar y precipitar
+
+**Si no te acuerdas de nada, empieza aquí.** Este tema usa tres cosas de antes: **iones** (Tema 10, Paso 0), el **equilibrio con las salas** y la **K** (Tema 9, Tipo A, Pasos 1 y 2). Te las vuelvo a contar aplicadas a una sal.
+
+**① Una sal es un montón de iones pegados.** Una sal (NaCl, AgCl, CaSO₄…) está hecha de **iones positivos** (casi siempre el metal: Na⁺, Ag⁺, Ca²⁺) e **iones negativos** (Cl⁻, SO₄²⁻…), pegados en filas porque **el + atrae al −**. Eso es un **cristal**: el sólido que ves.
+
+**② Disolver = el agua va soltando los iones.** Al echar la sal en agua, el agua va **despegando iones del cristal** y estos se van **nadando** por el líquido. Ya no los ves, pero están ahí. Unas sales se sueltan muchísimo y otras casi nada:
+
+[[IMG img/t11_Z11_disolver.svg 100%]]
+
+- **NaCl (sal de cocina):** en 1 L de agua caben unos 360 g. Es **muy soluble**.
+- **AgCl:** en 1 L caben **0,002 g** (2 miligramos). Es **poco soluble**; en la calle se dice «insoluble», aunque **algo** siempre se disuelve. **Todo este tema va de sales como esta.**
+
+**③ Saturada = ya no cabe más.** Si echo sal cucharadita a cucharadita en el mismo vaso, al principio se disuelve todo. Llega un momento en que **ya no cabe más**: la disolución está **saturada**, y todo lo que eche de más **se queda en el fondo** como sólido.
+
+[[IMG img/t11_Z11_saturada.svg 100%]]
+
+**Lo importante del dibujo:** en el vaso 2 y en el vaso 3 hay **los mismos iones nadando**. Me da igual que en el fondo haya una pizca de sólido o un kilo: **lo que hay disuelto es lo mismo**. La cantidad que cabe disuelta se llama **solubilidad**.
+
+**④ Lo que pasa de verdad en el vaso saturado: las salas del Tema 9.** Aunque parezca que no pasa nada, el vaso **no está quieto**. Del cristal **siguen saliendo** iones todo el rato, y a la vez iones que nadan **chocan con el cristal y se vuelven a pegar**. Es el mismo juego de las dos salas del Tema 9:
+
+[[IMG img/t11_Z11_salas.svg 100%]]
+
+- **Sala A = el sólido del fondo. Sala B = los iones nadando.**
+- **Al principio** (agua sola) no hay nadie en la sala B: salen iones y no vuelve ninguno.
+- Cuantos **más** iones nadan, **más** chocan con el cristal y **más** vuelven.
+- Llega un momento en que **salen tantos como vuelven**: eso es el **equilibrio**, y es exactamente lo mismo que «saturada». Desde fuera parece que no pasa nada, pero por dentro hay tráfico en las dos direcciones.
+
+**⑤ Por qué en la K no aparece el sólido.** ⚠️ (Explicación mía, no está en la diapositiva.) Los iones salen del cristal **siempre al mismo ritmo**, haya mucho sólido o poco (solo salen los de la superficie). Lo que **cambia** el equilibrio es **cuántos iones hay nadando**, porque de eso depende cuántos vuelven. Por eso la K de una sal **solo lleva los iones disueltos**. Es la regla del Tema 9: **los sólidos puros no entran en la K**. Esa K se llama **producto de solubilidad, Kps**:
+
+$$\text{AgCl (s)} \rightleftharpoons \text{Ag}^+ + \text{Cl}^- \qquad K_{ps} = [\text{Ag}^+]\cdot[\text{Cl}^-] = 1{,}8\cdot 10^{-10}$$
+
+Se llama «**producto**» porque es eso: **multiplicar** las concentraciones de los iones.
+
+**⑥ Cómo leer un número como 1,8·10⁻¹⁰.** Es 0,00000000018: **un 18 con nueve ceros delante** (Tema 9, Paso 0). **Cuanto más negativo el exponente, más pequeño el número.** Una Kps diminuta quiere decir que, para llegar al equilibrio, **basta con poquísimos iones nadando**: la sal es poco soluble.
+
+**⑦ Precipitar = lo contrario de disolver.** Si junto **dos disoluciones transparentes**, una con Ag⁺ y otra con Cl⁻, de repente hay **muchos más** Ag⁺ y Cl⁻ nadando juntos de los que «caben». Se encuentran, se pegan y forman **AgCl sólido**, que se ve como un **polvo o una nube blanca** y cae al fondo. Ese sólido se llama **precipitado**.
+
+[[IMG img/t11_Z11_precipitar.svg 100%]]
+
+Es el equilibrio de las salas corriendo **hacia atrás**: sobran iones en la sala B, así que vuelven más de los que salen hasta que se cumple otra vez la Kps.
+
+**⑧ Cómo partir una sal en sus iones (lo vas a hacer en TODOS los problemas).**
+- El **metal** (lo de delante) es el ion **positivo**: Na⁺, K⁺, Ag⁺ (una carga); Ca²⁺, Mg²⁺, Ba²⁺, Pb²⁺, Fe²⁺, Cd²⁺ (dos cargas); Al³⁺, Fe³⁺ (tres).
+- Lo de detrás es el ion **negativo**, a veces un «trozo» de varios átomos que va **siempre junto**: Cl⁻ (cloruro), I⁻ (yoduro), OH⁻ (hidróxido), NO₃⁻ (nitrato), SO₄²⁻ (sulfato), CrO₄²⁻ (cromato), CO₃²⁻ (carbonato), PO₄³⁻ (fosfato).
+- **El numerito pequeño detrás** dice **cuántos** hay de cada uno. Si el trozo va entre paréntesis, el número de fuera multiplica todo el paréntesis.
+- **Las cargas tienen que sumar cero.** Así compruebas que lo has partido bien.
+
+| Sal | Se parte en | Cargas: ¿suman 0? | Kps |
+|---|---|---|---|
+| AgCl | Ag⁺ + Cl⁻ | +1 − 1 = 0 | [Ag⁺]·[Cl⁻] |
+| PbI₂ | Pb²⁺ + **2** I⁻ | +2 − 2 = 0 | [Pb²⁺]·[I⁻]**²** |
+| Ag₂CrO₄ | **2** Ag⁺ + CrO₄²⁻ | +2 − 2 = 0 | [Ag⁺]**²**·[CrO₄²⁻] |
+| Mg(OH)₂ | Mg²⁺ + **2** OH⁻ | +2 − 2 = 0 | [Mg²⁺]·[OH⁻]**²** |
+| Fe(OH)₃ | Fe³⁺ + **3** OH⁻ | +3 − 3 = 0 | [Fe³⁺]·[OH⁻]**³** |
+| Ca₃(PO₄)₂ | **3** Ca²⁺ + **2** PO₄³⁻ | +6 − 6 = 0 | [Ca²⁺]**³**·[PO₄³⁻]**²** |
+
+**¿Por qué los números de delante pasan a ser potencias en la Kps?** Por la regla de la K del Tema 9 (Paso 2): **cada concentración va elevada a su número de delante en la reacción**. 2 I⁻ → [I⁻]².
+
+**Resumen del Paso 0 en cuatro líneas:**
+1. **Disolver** = el agua suelta los iones del cristal. **Precipitar** = los iones se pegan y forman sólido.
+2. **Saturada** = equilibrio: salen del cristal tantos iones como vuelven. Lo que sobra se queda en el fondo.
+3. Ese equilibrio tiene su K, la **Kps** = producto de los iones, cada uno elevado a su número. **El sólido no entra.**
+4. Kps diminuta = cabe poquísimo disuelto = sal poco soluble.
+
 #### Paso 1 · Qué es la Kps (diap. 3-4), con el CaSO₄ de la diapositiva
 
 [[IMG img/t11_T_kps.svg 100%]]
 
-**Echo un sólido iónico en agua** (CaSO₄, AgCl, PbI₂…). Al principio se van soltando iones del cristal. Pero los iones que ya están disueltos también **chocan con el cristal y se vuelven a pegar**. Llega un momento en que **salen tantos como vuelven**: es un **equilibrio dinámico** (como los del Tema 9) y la disolución está **saturada**.
+Ahora lo mismo con el CaSO₄ de la diapositiva y con su nombre oficial. **Echo un sólido iónico en agua** (CaSO₄, AgCl, PbI₂…). Al principio se van soltando iones del cristal. Pero los iones que ya están disueltos también **chocan con el cristal y se vuelven a pegar**. Llega un momento en que **salen tantos como vuelven**: es un **equilibrio dinámico** (como los del Tema 9) y la disolución está **saturada**.
 
 **Reacción** CaSO₄ (s) ⇌ Ca²⁺ + SO₄²⁻
 
@@ -29,7 +94,7 @@ $$K_{ps} = [\text{Ca}^{2+}]\,[\text{SO}_4^{2-}] = 9{,}1\cdot 10^{-6}\ \text{a 25
 
 **Solubilidad** = cuánto soluto hay disuelto en la disolución **saturada** (diap. 5). En **g/L** es la solubilidad «a secas»; en **mol/L** es la **solubilidad molar s**.
 
-**El truco:** si se disuelven **s** mol/L del sólido, cada ion sale **tantas veces s como indique su coeficiente**:
+**El truco:** si se disuelven **s** mol/L del sólido, cada ion sale **tantas veces s como indique su coeficiente**. Piénsalo con piezas: cada «unidad» de Ag₂CrO₄ que se despega del cristal suelta **2 Ag⁺ y 1 CrO₄²⁻**. Si se despegan 100 unidades, hay **200 Ag⁺** y **100 CrO₄²⁻** nadando. Con mol/L es igual: si se disuelven s, hay **2s** de Ag⁺ y **s** de CrO₄²⁻. Luego meto eso en la Kps y despejo s:
 
 [[IMG img/t11_T_s.svg 100%]]
 
@@ -42,7 +107,7 @@ $$K_{ps} = [\text{Ca}^{2+}]\,[\text{SO}_4^{2-}] = 9{,}1\cdot 10^{-6}\ \text{a 25
 
 #### Paso 3 · ¿Precipita? El producto iónico Q (diap. 10-11)
 
-Cuando **mezclo** dos disoluciones (AgNO₃ y KI, por ejemplo), no sé si va a aparecer sólido. Para saberlo, calculo el **producto iónico Q**: la misma expresión que la Kps, pero **con lo que hay ahora** (como el Q del Tema 9):
+Cuando **mezclo** dos disoluciones (AgNO₃ y KI, por ejemplo), no sé si va a aparecer sólido. Con las salas: ¿hay **más** iones nadando de los que caben en el equilibrio (precipita), o **menos** (no pasa nada)? Para saberlo, calculo el **producto iónico Q**: la misma expresión que la Kps, pero **con lo que hay ahora** (como el Q del Tema 9):
 
 [[IMG img/t11_T_Q.svg 100%]]
 
@@ -56,7 +121,7 @@ Cuando **mezclo** dos disoluciones (AgNO₃ y KI, por ejemplo), no sé si va a a
 
 #### Paso 4 · Ion común y efecto salino (diap. 7-8)
 
-**Ion común (diap. 7):** si al vaso le echo **un ion que ya está en el equilibrio**, la solubilidad **baja**. Es **Le Châtelier** (Tema 9): añado un producto → el equilibrio va hacia la izquierda → **precipita más sólido**.
+**Ion común (diap. 7):** si al vaso le echo **un ion que ya está en el equilibrio**, la solubilidad **baja**. Es **Le Châtelier** (Tema 9): añado un producto → el equilibrio va hacia la izquierda → **precipita más sólido**. Con las salas: si echo CrO₄²⁻ desde fuera, la sala B se llena de cromato, los Ag⁺ **chocan más** con él y **vuelven más** al cristal. Para que la Kps se siga cumpliendo con tanto CrO₄²⁻, el Ag⁺ tiene que quedarse **muy bajito**: cabe menos sal disuelta.
 
 [[IMG img/t11_T_comun.svg 100%]]
 
