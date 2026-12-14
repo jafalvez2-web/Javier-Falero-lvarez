@@ -1943,6 +1943,54 @@ D['P10-31_L1'] = L31_1
 D['P10-31_L2'] = L31_2
 D['P10-31_L3'] = L31_3
 D['P10-31_L4'] = L31_4
+def L32_1():
+    return _esc_debil(1, 'Momento 1 · 250,0 mL de (HOCH₂)₃CNH₂ («TRIS») 0,100 M solo', AZ, '9,47', '25,0 mmol de base · pH 9,47',
+                      (TRIS, C_TRIS), False, (TRISH, C_TRISH), ('OH⁻', C_OH), [],
+                      ['Base débil:', 'unos pocos cogen', 'un H del agua', '(⇌, con la Kb)'],
+                      ['pH 9,47', '(no lo piden)', 'Quiero tampón:', '→ echo HCl'])
+
+
+def L32_2():
+    return _esc_echo(2, 'Momento 2 · Echo 1,00 mL de HCl 2,0 M (2,0 mmol de H₃O⁺)', RO, False, 'HCl|2,0 M', '1,00 mL', '7,00', 'pH 9,47 → 7,00',
+                     ('H₃O⁺', C_H3O), (TRIS, C_TRIS), ('H₂O', C_H2O), (TRISH, C_TRISH),
+                     ((TRIS, C_TRIS), (TRISH, C_TRISH)), ('Cl⁻', C_CL),
+                     ['Cada H₃O⁺ le da su H', 'a una (HOCH₂)₃CNH₂', '(→, del todo)'],
+                     ['Quedan 23,0 de base y', 'se forman 2,0 de ácido', '→ TAMPÓN, pH 7,00'])
+
+
+def L32_3():
+    o = [_cab(3, 'Momento 3 · Mi tampón (251 mL): ¿cuántas cosas disueltas por litro?', MO)]
+    o.append(vaso(150, 240, 120, 120, 'agua', .7))
+    o.append(_phmetro(18, 52, '7,00', 178, 228, MO))
+    o.append(t(150, 258, '251 mL · pH 7,00', 10.5, 'bold', '#333'))
+    cx, cy = 470, 152
+    o.append(_lupa(cx, cy, 95, (205, 190)))
+    for (s, c), (dx, dy) in zip([(TRIS, C_TRIS)] * 4 + [(TRISH, C_TRISH)], ((-38, -55), (38, -55), (-38, -12), (38, -12), (0, 30))):
+        o.append(_el(cx + dx, cy + dy, s, c, 8))
+    o.append(_m(cx, cy + 68, 'Cl⁻', C_CL, 12))
+    o.append(_txt(585, 62, ['23,0 base', '+ 2,0 ácido', '+ 2,0 Cl⁻', '= 27,0 mmol'], MO, 10.5))
+    o.append(_txt(585, 150, ['÷ 251 mL', '= 0,1076 M', '(demasiado)'], RO, 10.5))
+    return fig(272, ''.join(o))
+
+
+def L32_4():
+    esp = [('Na⁺', C_NA), ('Cl⁻', C_CL), ('Na⁺', C_NA), ('Cl⁻', C_CL)]
+    return _esc_vaso(4, 'La referencia · NaCl al 0,1 %: la Π que tengo que igualar', VE, '7,00', 'NaCl 0,1 % (1 g por litro)', esp,
+                     ['1 g/L ÷ 58,442', '= 0,01711 M NaCl'], ['Na⁺ + Cl⁻:', '2 · 0,01711', '= 0,0342 M'])
+
+
+def L32_5():
+    esp = [(TRIS, C_TRIS), (TRISH, C_TRISH), ('Cl⁻', C_CL), (TRIS, C_TRIS)]
+    return _esc_mido(5, 'Momento 4 · Diluyo 3,14 veces: echo 538 mL de agua (789 mL en total)', AZ, 'agua|destilada', '538 mL',
+                     '789 mL · pH 7,00 (no cambia)', esp,
+                     ['27,0 mmol en 789 mL', '= 0,0342 M'], ['= lo mismo que el', 'NaCl 0,1 %: misma Π'])
+
+
+D['P10-32_L1'] = L32_1
+D['P10-32_L2'] = L32_2
+D['P10-32_L3'] = L32_3
+D['P10-32_L4'] = L32_4
+D['P10-32_L5'] = L32_5
 
 
 

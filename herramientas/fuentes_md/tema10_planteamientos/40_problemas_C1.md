@@ -1219,41 +1219,113 @@ RESULTADO: **a) pH = 2,02 · b) 34,0 mL de NaOH 1,50 M (el profesor da 36,80 mL 
 
 ### Los detalles del enunciado
 
-- **«1,00 mL de HCl 2,0 M a 250,0 mL de (HOCH₂)₃CNH₂ 0,100 M»**: 2,0 mmol de H₃O⁺ y 25,0 mmol de (HOCH₂)₃CNH₂.
-- **«(HOCH₂)₃CNH₂… pKb = 8,06»**: ⚠️ aquí dan pKb = 8,06 (en otros exámenes, 5,94 o 5,91). Uso el del enunciado: pKa = 5,94.
-- **«qué dilución… misma presión osmótica que NaCl 0,1 %»**: NaCl → Na⁺ + Cl⁻: 1 g/L / 58,442 = 0,01711 M de cada ion → c_total = 0,0342 M.
-- **«qué pH tendría»**: diluir no cambia el pH de un tampón.
+- **«Se prepara una disolución reguladora añadiendo 1,00 mL de HCl 2,0 M a 250,0 mL de una disolución 0,100 M de una amina (TRIS: (CH₂OH)₃C-NH₂…)»**: el vaso de partida es una **base débil**, (HOCH₂)₃CNH₂. El profesor la llama **«TRIS»** (es su nombre corto, como en el P10-24). Su ácido conjugado (cuando coge un H) es **(HOCH₂)₃CNH₃⁺**. Le echo un poquito de HCl.
+- **«pKb = 8,06»**: ⚠️ aquí dan pKb = 8,06 (en otros exámenes, el 8,06 es el pKa). Uso el del enunciado, que es lo que hace el profesor para que le salga pH 7,00. Para H-H necesito el **pKa** de la pareja: pKa = 14 − pKb = 14 − 8,06 = **5,94**.
+- **«¿Qué dilución habría que aplicar después para que la disolución tenga la misma presión osmótica que una disolución de NaCl de 0,1 % (p/v) a 25 °C…?»**: después de hacer el tampón, echo agua hasta que su Π sea igual a la de un NaCl al 0,1 %. Misma Π (a la misma T) = **misma concentración total de cosas disueltas**. «Qué dilución» = **cuántas veces** hay que diluir.
+- **«y qué pH tendría la disolución?»**: el pH después de diluir.
+- **«M(NaCl) = 58,442 g/mol»**: lo que pesa un mol de NaCl.
+- **«Supón que las densidades de todas las disoluciones son de 1,00 g/mL»**: para que los volúmenes se sumen sin líos.
 
-**Datos:** 25,0 mmol (HOCH₂)₃CNH₂ · 2,0 mmol HCl · 251 mL · pKa 5,94 · 0,0342 M. **Me piden:** veces que hay que diluir y pH.
+**Datos:** 250,0 mL de (HOCH₂)₃CNH₂ 0,100 M · 1,00 mL de HCl 2,0 M · pKb = 8,06 (pKa = 5,94) · NaCl al 0,1 % · M(NaCl) = 58,442. **Me piden:** cuántas veces diluir y el pH.
 
-**¿Qué pasa? Momento a momento:**
-- **Momento 1:** (HOCH₂)₃CNH₂ solo.
-- **Momento 2:** 2,0 mmol de HCl → 2,0 de (HOCH₂)₃CNH₃⁺; quedan 23,0 de (HOCH₂)₃CNH₂.
-- **Momento 3:** tampón en 251 mL, con demasiadas especies disueltas por litro: hay que diluir.
+**Antes de nada: son CUATRO momentos.**
+
+| Momento | Qué hago | Cómo |
+|---|---|---|
+| **1** | miro la base sola | mmol de partida |
+| **2** | echo el HCl | tabla en mmol + H-H → pH |
+| **3** | cuento lo disuelto en mi tampón | sumo mmol y divido entre el volumen |
+| **4** | diluyo hasta la Π del NaCl 0,1 % | divido mi concentración entre la del NaCl |
+
+**Lo que vamos a hacer:**
+- Momento 1: los mmol (①).
+- Momento 2: qué hace el HCl y la tabla (②), y el pH con H-H (③).
+- Momento 3: la concentración total de mi tampón (④).
+- Momento 4: la del NaCl 0,1 % (⑤), las veces que diluyo (⑥) y el pH final (⑦).
+
+[[PLAN
+Momento 2: 25,0 base + 2,0 H₃O⁺ --[② tabla]--> 23,0 base · 2,0 ácido · 2,0 Cl⁻ --[③ 5,94 + log(23,0/2,0)]--> !pH 7,00
+Momento 3: 27,0 mmol ÷ 251 mL --[④]--> 0,1076 M
+Momento 4: NaCl 1 g/L ÷ 58,442 × 2 iones --[⑤]--> 0,0342 M --[⑥ 0,1076 ÷ 0,0342]--> !diluir 3,14 veces · pH 7,00
+]]
+
+#### 🧪 Momento 1 · La base sola
+
+[[IMG img/t10_P10-32_L1.svg 100%]]
+
+**① Los mmol:**
+- Base: 250,0 mL · 0,100 M = **25,0 mmol de (HOCH₂)₃CNH₂**.
+- HCl que voy a echar: 1,00 mL · 2,0 M = **2,0 mmol**.
+
+La base sola, en agua, hace lo de las bases débiles: unas pocas cogen un H del agua (⇌). Su pH sería 9,47 (no lo piden; sale con la tabla de la base débil como en el 10.3 del profesor). Le voy a echar HCl para hacer el tampón.
+
+#### 🧪 Momento 2 · Echo el HCl: el tampón
+
+[[IMG img/t10_P10-32_L2.svg 100%]]
+
+**② Qué hace el HCl:**
+1. Se rompe **entero**: HCl + H₂O → H₃O⁺ + Cl⁻.
+2. Cada H₃O⁺ le **da su H** a una molécula de base, del todo (→):
 
 **Reacción** (HOCH₂)₃CNH₂ + H₃O⁺ → (HOCH₂)₃CNH₃⁺ + H₂O
 
-**Lo que vamos a hacer:** Tabla (①). pH (②). Suma de especies (③). Comparo con la del NaCl (④).
+3. El Cl⁻ no hace nada (pero cuenta para la Π).
 
-[[PLAN
-25,0 (HOCH₂)₃CNH₂ + 2,0 HCl --[① tabla]--> 23,0 · 2,0 · Cl⁻ 2,0 --[② H-H]--> !pH 7,00
-27,0 mmol / 251 mL --[③]--> 0,1076 M --[④ ÷ 0,0342]--> !×3,14
-]]
+| | (HOCH₂)₃CNH₂ | H₃O⁺ (del HCl) | (HOCH₂)₃CNH₃⁺ |
+|---|---|---|---|
+| Antes (mmol) | 25,0 | 2,0 | 0 |
+| Reacciona | −2,0 | −2,0 | +2,0 |
+| **Después** | **23,0** | **0** | **2,0** |
 
-**① Tabla:** 23,0 mmol de (HOCH₂)₃CNH₂, 2,0 de (HOCH₂)₃CNH₃⁺ y 2,0 de Cl⁻.
+El HCl se acaba (era el que menos había). Quedan **23,0 mmol de base** y se forman **2,0 mmol de su ácido** → las dos juntas: **tampón**.
 
-**② pH**
+**③ El pH, con Henderson-Hasselbalch directo** (como en el 10.7 del profesor). Arriba la base, abajo el ácido, con el pKa = 5,94:
 
-$$\text{pH} = 5{,}94 + \log\dfrac{23{,}0}{2{,}0} = 5{,}94 + 1{,}06 = 7{,}00$$
+$$\text{pH} = 5{,}94 + \log\dfrac{23{,}0}{2{,}0} = 5{,}94 + \log 11{,}5 = 5{,}94 + 1{,}06 = 7{,}00$$
 
-**③ Suma de especies** ((HOCH₂)₃CNH₂ 23,0 + (HOCH₂)₃CNH₃⁺ 2,0 + Cl⁻ 2,0 = 27,0 mmol): 27,0 mmol / 251 mL = **0,1076 M**.
+(Los mmol valen igual que las M: están en el mismo vaso, el volumen se tacha.)
 
-**④ Dilución:** tengo 0,1076 M de especies y quiero 0,0342 M: tengo que bajar la concentración 0,1076 / 0,0342 = **3,14 veces**. Como los mmol no cambian al echar agua, eso es hacer el volumen 3,14 veces más grande: 251 mL · 3,14 = 788 mL en total (echo 788 − 251 = 537 mL de agua). El pH sigue en 7,00, porque el cociente 23,0/2,0 no cambia al diluir (herramienta 4).
+**¿Tiene sentido?** Hay mucha más base que ácido → pH **por encima** del pKa (5,94) ✔. ⚠️ El cociente 11,5 está justo fuera del «entre 0,1 y 10» de la diapositiva 25 (el tampón no es de los buenos), pero el profesor usa H-H igual.
 
-RESULTADO: **diluir 3,14 veces · pH = 7,00**
+#### 🧪 Momento 3 · ¿Cuántas cosas disueltas tiene mi tampón?
+
+[[IMG img/t10_P10-32_L3.svg 100%]]
+
+**④ Sumo todo lo disuelto** (en mmol):
+- **(HOCH₂)₃CNH₂: 23,0**
+- **(HOCH₂)₃CNH₃⁺: 2,0**
+- **Cl⁻: 2,0** (del HCl)
+
+Total: 23,0 + 2,0 + 2,0 = **27,0 mmol**. Volumen: 250,0 + 1,00 = **251 mL**.
+
+$$c_{\text{mía}} = \dfrac{27{,}0\ \text{mmol}}{251\ \text{mL}} = 0{,}1076\ \text{M}$$
+
+#### 🧪 Momento 4 · Diluyo hasta la Π del NaCl al 0,1 %
+
+[[IMG img/t10_P10-32_L4.svg 100%]]
+
+**⑤ La concentración del NaCl al 0,1 %** (lo que tengo que igualar):
+1. 0,1 % (p/v) = 0,1 g en 100 mL = **1 g en 1 L**.
+2. Mol en 1 L: 1 / 58,442 = **0,01711 M de NaCl**.
+3. Se rompe entero: NaCl → Na⁺ + Cl⁻. Hay 0,01711 M de Na⁺ y 0,01711 M de Cl⁻ → en total 2 · 0,01711 = **0,0342 M** de cosas disueltas.
+
+**⑥ ¿Cuántas veces diluyo?** Mi tampón tiene 0,1076 M y quiero 0,0342 M:
+
+$$\text{veces} = \dfrac{0{,}1076}{0{,}0342} = 3{,}14$$
+
+¿Qué quiere decir «diluir 3,14 veces»? Al echar agua, los **27,0 mmol no cambian**: solo crece el volumen. Para que la concentración baje 3,14 veces, el volumen tiene que hacerse **3,14 veces más grande**:
+- Volumen final: 251 mL · 3,14 = **789 mL** (o directamente: 27,0 mmol / 0,0342 M = 789 mL).
+- Agua que echo: 789 − 251 = **538 mL**.
+
+[[IMG img/t10_P10-32_L5.svg 100%]]
+
+**⑦ ¿Y el pH?** **No cambia: 7,00.** En H-H solo importa el **cociente** base/ácido = 23,0/2,0. El agua no quita ni pone mmol de ninguno de los dos: el cociente sigue siendo 11,5 y el pH sigue siendo 5,94 + 1,06 = **7,00**.
+
+RESULTADO: **hay que diluir 3,14 veces (hasta ≈ 789 mL, echando ≈ 538 mL de agua) · pH = 7,00**
 
 **Lo que tienes que llevarte:**
 - ⚠️ Fíjate en que 23/2 = 11,5 está **fuera** del 0,1-10 de la diap. 25: H-H justo en el límite. El profesor lo usa igual.
+- **Diluir N veces** = hacer el volumen N veces más grande. N = c que tengo / c que quiero. El pH de un tampón no cambia al diluir.
 
 ##### P10-33 · Segundo parcial, 13 de enero de 2022 (ej. 2) · Carbonato + bicarbonato llevado a pH 9,50 con H₂SO₄
 
