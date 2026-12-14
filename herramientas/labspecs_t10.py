@@ -2353,6 +2353,50 @@ def L46_2():
 
 D['P10-46_L1'] = L46_1
 D['P10-46_L2'] = L46_2
+def _vaso_acet(o, cx, cy, na):
+    pos = ((-30, -58), (30, -58), (-55, -14), (0, -14), (55, -14), (-55, 30), (0, 30), (55, 30))
+    for k, (dx, dy) in enumerate(pos):
+        acido = k in (0, 3, 7)
+        o.append(_el(cx + dx, cy + dy, 'CH₃COOH' if acido else 'CH₃COO⁻', C_HAC if acido else C_AC, 7.5))
+    o.append(_m(cx - 25, cy + 68, 'Na⁺', C_NA, 11) + _m(cx + 25, cy + 68, 'Na⁺', C_NA, 11))
+
+
+def L47_1():
+    o = [_cab(1, 'Método a · Mezclo 35,5 mL de CH₃COOH 0,150 M con 64,5 mL de CH₃COONa 0,150 M', VE)]
+    o.append(_botella(40, 240, '', 'CH₃COOH|0,150 M', C_HAC) + _botella(110, 240, '', 'CH₃COONa|0,150 M', C_AC))
+    o.append(_vierte(40, 140, 200, 150, '35,5 mL', C_HAC) + _vierte(110, 140, 215, 165, '64,5 mL', C_AC))
+    o.append(vaso(225, 250, 110, 105, 'agua', .8))
+    o.append(_phmetro(250, 30, '5,00', 250, 215, VE))
+    o.append(t(225, 266, '100 mL en total', 10.5, 'bold', '#333'))
+    cx, cy = 590, 150
+    o.append(_lupa(cx, cy, 95, (275, 200)))
+    _vaso_acet(o, cx, cy, True)
+    o.append(_txt(362, 62, ['5,32 mmol CH₃COOH', '9,68 mmol CH₃COO⁻', '9,68 mmol Na⁺'], MO, 10.5))
+    o.append(_txt(345, 226, ['No reaccionan: solo', 'se juntan → TAMPÓN'], VE, 10.5))
+    return fig(290, ''.join(o))
+
+
+def L47_2():
+    o = [_cab(2, 'Método b · A 100 mL de CH₃COOH 0,150 M le echo 0,387 g de NaOH sólido', AZ)]
+    o.append(_bote(45, 235, 'NaOH', AZ) + _espatula(75, 125, 150, 112))
+    o.append(t(100, 98, '0,387 g = 9,68 mmol', 10.5, 'bold', AZ))
+    o.append(vaso(200, 250, 110, 105, 'agua', .75))
+    o.append(_phmetro(250, 30, '5,00', 225, 215, AZ))
+    o.append(t(200, 266, 'pH 2,78 → 5,00', 10.5, 'bold', '#333'))
+    cx, cy = 590, 150
+    o.append(_lupa(cx, cy, 95, (250, 200)))
+    o.append(_el(cx - 40, cy - 40, 'CH₃COOH', C_HAC, 7.5) + _m(cx + 40, cy - 40, 'OH⁻', C_OH, 16))
+    o.append(_pasa_h(cx - 40, cy - 40, cx + 36, cy - 42))
+    o.append(t(cx - 40, cy - 12, '→ CH₃COO⁻', 10, 'bold', C_AC) + t(cx + 42, cy - 12, '→ H₂O', 10, 'bold', C_H2O))
+    o.append(_el(cx - 42, cy + 30, 'CH₃COOH', C_HAC, 7.5) + _el(cx + 42, cy + 30, 'CH₃COO⁻', C_AC, 7.5))
+    o.append(_m(cx, cy + 68, 'Na⁺', C_NA, 11))
+    o.append(_txt(345, 62, ['Cada OH⁻ le quita', 'el H a un CH₃COOH (→)'], AZ, 10.5))
+    o.append(_txt(345, 226, ['Quedan 5,32 CH₃COOH y', 'se forman 9,68 CH₃COO⁻', '→ ¡el MISMO vaso que en a!'], VE, 10.5))
+    return fig(290, ''.join(o))
+
+
+D['P10-47_L1'] = L47_1
+D['P10-47_L2'] = L47_2
 
 
 

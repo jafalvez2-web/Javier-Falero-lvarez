@@ -891,43 +891,108 @@ RESULTADO: **a) pH = 5,34 (el profesor: 5,33) · b) 13,9 mL de NaOH 0,4951 M (el
 
 ### Los detalles del enunciado
 
-- **«100 mL… pH 5,00 (pKa 4,74)»**: cociente base/ácido = 10^0,26 = **1,82**.
-- **a) «mezclar dos disoluciones… 0,150 M»**: método 1 (sin reacción). Como las dos son 0,150 M, el cociente de mmol = **cociente de volúmenes**.
-- **b) «partir de CH₃COOH 0,150 M y añadir NaOH sólido… volumen constante»**: 15 mmol de CH₃COOH; la NaOH fabrica acetato.
-- **c) «presiones osmóticas de ambas»**: comparar.
+- **«Se quiere preparar 100 mL de una disolución reguladora acético/acetato a pH 5,00 (pKa 4,74)»**: el vaso final: 100 mL, pH 5,00, pareja **CH₃COOH (ácido acético) / CH₃COO⁻ (acetato)**.
+- **«a) Un método es mezclar dos disoluciones: una de ácido acético 0,150 M y otra de acetato sódico 0,150 M. Calcula los volúmenes de cada disolución»**: echo las dos formas de la pareja ya hechas. **Sin reacción**: solo se juntan (como el camino b del P10-42). Dos incógnitas: V₁ (mL de ácido) y V₂ (mL de acetato).
+- **«b) Otro método es partir de la disolución de AcOH 0,150 M y añadir NaOH sólido (M 40,00 g/mol) hasta llegar a pH 5 (suponiendo volumen constante)»**: el profesor escribe **AcOH** = CH₃COOH y **AcONa** = CH₃COONa («Ac» = el trozo CH₃CO). Parto de 100 mL de ácido acético y le echo NaOH en polvo, que **fabrica** acetato. «Volumen constante» = el sólido no cambia el volumen: siguen siendo 100 mL.
+- **«c) Calcula las presiones osmóticas de ambas disoluciones a 25 °C»**: la Π del vaso del método a y la del método b.
 
-**Datos:** 0,150 M las dos · pKa 4,74 · 100 mL · M(NaOH) 40,00. **Me piden:** volúmenes, g de NaOH y Π.
+**Datos:** CH₃COOH 0,150 M · CH₃COONa 0,150 M · NaOH sólido (40,00 g/mol) · 100 mL · pH 5,00 · pKa 4,74. **Me piden:** a) V₁ y V₂; b) gramos de NaOH; c) las dos Π.
 
-**¿Qué pasa? Momento a momento:**
-- **Método a:** mezclo V₁ de CH₃COOH y V₂ de CH₃COONa. No reaccionan.
-- **Método b:** 15 mmol de CH₃COOH + y de NaOH → 15 − y de CH₃COOH y y de CH₃COO⁻ (+ y de Na⁺).
+**Antes de nada: el cociente que necesito.** Sea cual sea el método, al final H-H tiene que dar 5,00:
+1. 5,00 = 4,74 + log(base/ácido) → log(base/ácido) = 5,00 − 4,74 = **0,26**.
+2. base/ácido = 10⁰·²⁶ = **1,82**. Es decir: **1,82 acetatos por cada ácido acético**.
+
+**Y son DOS caminos distintos (a y b) y luego la Π de cada uno (c):**
+
+| | Qué hago | Cómo |
+|---|---|---|
+| **Método a** | mezclo las dos botellas | sin reacción: cociente de volúmenes = 1,82 y V₁ + V₂ = 100 |
+| **Método b** | echo NaOH sólido al ácido | tabla + H-H al revés → mmol → gramos |
+| **c** | la Π de cada vaso | sumo lo disuelto |
+
+**Lo que vamos a hacer:**
+- a) el cociente de volúmenes (①) y los dos volúmenes (②).
+- b) los mmol de partida (③), la tabla (④), la y (⑤) y los gramos (⑥).
+- c) lo disuelto en cada vaso (⑦) y la Π (⑧).
+
+[[PLAN
+a) base/ácido = 10^0,26 = 1,82 --[① misma M → V₂/V₁ = 1,82]--> V₂ = 1,82·V₁ --[② V₁ + V₂ = 100]--> !V₁ = 35,5 mL ácido · V₂ = 64,5 mL acetato
+b) 15 mmol CH₃COOH + y OH⁻ --[⑤ y/(15 − y) = 1,82]--> y = 9,68 mmol --[⑥ × 40,00 mg/mmol]--> !0,387 g de NaOH
+c) 5,32 + 9,68 + 9,68 = 24,68 mmol en 100 mL --[⑧ × R·T]--> !Π = 6,04 atm (igual en los dos)
+]]
+
+#### 🧪 Método a · Mezclo las dos botellas
+
+[[IMG img/t10_P10-47_L1.svg 100%]]
+
+**① El cociente con volúmenes.** No hay reacción: los mmol de cada uno son los que echo:
+- ácido: 0,150·V₁ mmol;
+- acetato: 0,150·V₂ mmol.
+
+En H-H: base/ácido = 0,150·V₂ / 0,150·V₁. ¡El 0,150 está arriba y abajo y se tacha! Queda **V₂/V₁ = 1,82**. (Truco: si las dos botellas tienen la misma concentración, el cociente de mmol es el cociente de volúmenes.) → **V₂ = 1,82·V₁**.
+
+**② Los dos volúmenes.** V₁ + V₂ = 100. Cambio V₂ por 1,82·V₁:
+1. V₁ + 1,82·V₁ = 100 → **2,82·V₁ = 100**.
+2. V₁ = 100 / 2,82 = **35,5 mL de CH₃COOH 0,150 M**.
+3. V₂ = 100 − 35,5 = **64,5 mL de CH₃COONa 0,150 M**.
+
+**Compruebo:** ácido = 0,150 · 35,5 = **5,32 mmol**; acetato = 0,150 · 64,5 = **9,68 mmol**. 9,68/5,32 = 1,82 → log 1,82 = 0,26 → pH = 4,74 + 0,26 = **5,00** ✔.
+
+#### 🧪 Método b · Echo NaOH sólido al ácido acético
+
+[[IMG img/t10_P10-47_L2.svg 100%]]
+
+**③ Los mmol de partida:** 100 mL · 0,150 M = **15 mmol de CH₃COOH** (solo, su pH sería 2,78; no lo piden).
+
+**④ Qué hace la NaOH:** se disuelve y se rompe entera (NaOH → Na⁺ + OH⁻); cada OH⁻ le quita el H a un CH₃COOH, del todo:
 
 **Reacción** CH₃COOH + OH⁻ → CH₃COO⁻ + H₂O
 
-**Lo que vamos a hacer:** Volúmenes (①). NaOH sólido (②). Π de los dos (③).
+La NaOH que echo la llamo **y mmol**:
 
-[[PLAN
-V₂/V₁ = 1,82 · V₁ + V₂ = 100 --[① ]--> !35,5 mL CH₃COOH · 64,5 mL CH₃COONa
-15 mmol CH₃COOH --[② y/(15 − y) = 1,82]--> y = 9,68 mmol --[× 40,00]--> !0,387 g
-CH₃COOH 5,32 + CH₃COO⁻ 9,68 + Na⁺ 9,68 --[③ ÷ 100 mL × R·T]--> !Π igual en los dos
-]]
+| | CH₃COOH | OH⁻ (de la NaOH) | CH₃COO⁻ |
+|---|---|---|---|
+| Antes (mmol) | 15 | y | 0 |
+| Reacciona | −y | −y | +y |
+| **Después** | **15 − y** | **0** | **y** |
 
-**① Método a** (herramienta 3 del Tipo B): como las dos son 0,150 M, el cociente de mmol es el de volúmenes → V₂/V₁ = 1,82 → V₂ = 1,82·V₁. Con V₁ + V₂ = 100: V₁ + 1,82·V₁ = 2,82·V₁ = 100 → **V₁ = 100/2,82 = 35,5 mL** de CH₃COOH y **V₂ = 100 − 35,5 = 64,5 mL** de CH₃COONa.
+**⑤ H-H** (base/ácido = 1,82, el cociente de antes):
 
-**② Método b**
+$$\dfrac{y}{15 - y} = 1{,}82$$
 
-$$\dfrac{y}{15 - y} = 1{,}82 \Rightarrow y = \dfrac{1{,}82\cdot15}{2{,}82} = 9{,}68\ \text{mmol} \Rightarrow 9{,}68\cdot40{,}00 = 387\ \text{mg} = 0{,}387\ \text{g}$$
+Despejo la y paso a paso (molde 1 del Paso 3):
+1. Paso el (15 − y) multiplicando: y = 1,82·(15 − y) = 1,82·15 − 1,82·y = **27,3 − 1,82·y**.
+2. Junto las y a la izquierda: y + 1,82·y = 27,3 → **2,82·y = 27,3**.
+3. Paso el 2,82 dividiendo: y = 27,3 / 2,82 = **9,68 mmol de NaOH**.
 
-**Despeje** (molde 1 del Paso 3, y = r·n/(1 + r)): 1,82 · 15 = 27,3 → 27,3/2,82 = **9,68 mmol**; × 40,00 mg/mmol (masa molar de la NaOH) = 387 mg.
+**Compruebo:** acetato = **9,68**; ácido = 15 − 9,68 = **5,32**. 9,68/5,32 = 1,82 → pH **5,00** ✔.
 
-**③ Π:** en los dos casos hay 5,32 mmol de CH₃COOH, 9,68 de CH₃COO⁻ y 9,68 de Na⁺ en 100 mL → 0,2468 M (R = 0,08206 atm·L/(mol·K), la constante de los gases):
+**⑥ Los gramos:** 9,68 mmol × 40,00 mg/mmol = **387 mg = 0,387 g de NaOH**. (La masa molar en g/mol vale lo mismo en mg/mmol.)
 
-$$\Pi = 0{,}2468\cdot0{,}08206\cdot298{,}15 = 6{,}04\ \text{atm}$$
+#### 🧪 c · La Π de los dos vasos
 
-RESULTADO: **a) 35,5 mL de CH₃COOH + 64,5 mL de CH₃COONa · b) 0,387 g de NaOH · c) 6,04 atm en los dos**
+**⑦ Lo disuelto.** ¡Mira los dos vasos! Los dos tienen **exactamente lo mismo**:
+
+| | Método a | Método b |
+|---|---|---|
+| CH₃COOH | 5,32 (de la botella) | 5,32 (lo que queda) |
+| CH₃COO⁻ | 9,68 (de la botella) | 9,68 (fabricado) |
+| Na⁺ | 9,68 (del CH₃COONa) | 9,68 (de la NaOH) |
+| **Total** | **24,68 mmol** | **24,68 mmol** |
+
+Los dos en 100 mL → c = 24,68 / 100 = **0,2468 M**.
+
+**⑧ La Π** (R = 0,08206 atm·L/(mol·K), T = 298,15 K):
+
+$$\Pi = c\cdot R\cdot T = 0{,}2468\cdot0{,}08206\cdot298{,}15 = 6{,}04\ \text{atm}$$
+
+**La misma en los dos**: por caminos distintos he llegado al mismo vaso final.
+
+RESULTADO: **a) 35,5 mL de CH₃COOH 0,150 M + 64,5 mL de CH₃COONa 0,150 M · b) 0,387 g de NaOH · c) Π = 6,04 atm en los dos casos**
 
 **Lo que tienes que llevarte:**
 - **Dos métodos, el mismo vaso final** (diap. 27): por eso la Π es igual.
+- **Si las dos botellas tienen la misma concentración**, el cociente de mmol es el cociente de volúmenes: la M se tacha.
 
 <div class="preg-aviso">🎓 <b>Pregunta de teoría de examen</b> · sale de lo que acabas de hacer</div>
 
