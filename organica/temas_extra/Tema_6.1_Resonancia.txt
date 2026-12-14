@@ -1,0 +1,154 @@
+=== p1
+En muchos casos podemos asumir que los enlaces, representados por una línea, 
+realmente están confinados entre dos átomos en concreto:
+Sin embargo, esto falla para otros casos:
+Carbocatión alilo
+Esta representación no es fiel a la 
+realidad, es simplemente una 
+simplificación de la realidad
+La realidad nos dice que el carbocatión alilo es un 
+híbrido de estas dos estructuras, conocidas como 
+estructuras resonantes
+¡¡no confundir con la 
+doble flecha de equilibrio!!
+Según esta representación, la carga del carbocatión 
+alilo está deslocalizada en dos posiciones distintas, 
+lo que es sinónimo de estabilización.
+El fenómeno de la Resonancia
+
+=== p2
+¿Puedo escribir estructuras resonantes en todas las especies orgánicas cargadas?
+NO, hay ciertas consideraciones a tener en cuenta
+2. Tampoco se puede sobrepasar el octete en átomos del segundo período 
+(C,N,O,F), es lo que se conoce como la regla del octete:
+
+=== p3
+3. El movimiento de electrones sí puede dejar a un átomo con un número inferior 
+de 8 electrones en su entorno, esto no viola la regla del octete:
+“La regla del octete solo se viola cuando se excede el octete”
+4. Las estructuras resonantes también se pueden formular a partir de especies 
+neutras:
+
+=== p4
+En el nitrometano los dos oxígenos distan por igual del N (1.2 Å), Esto puede 
+explicarse diciendo que el nitrometano es un híbrido de resonancia entre 
+dos estructuras de Lewis, I y II
+C
+N
+O
+O
+H
+H
+H
++
+-1/2
+-1/2
+El nitrometano presenta un enlace covalente deslocalizado
+Se sabe que en el nitrometano los oxígenos 
+distan por igual (1.2 Å) del nitrógeno.
+¿Cómo puede explicarse este hecho con fórmulas de 
+Lewis?
+Evidencia experimental de 
+que el nitrometano no 
+puede representarse solo 
+con una estructura de 
+Lewis
+
+=== p5
+Cargas formales y estructuras resonantes
+La segunda estructura de Lewis no 
+está correctamente representada, 
+pues le faltan las cargas formales
+Ahora sí es correcto
+Otro ejemplo:
+
+=== p6
+Patrones donde se pueden predecir las estructuras 
+resonantes
+1. Estructuras con pares de electrones alílicos:
+Todas estas especies tienen este patrón:
+Por ejemplo:
+
+=== p7
+2. Estructuras con cargas positivas alílicas:
+3. Estructuras con par de electrones adyacente a carga positiva:
+Se necesita 
+un 
+movimiento 
+doble
+
+=== p8
+4. Un enlace π entre dos átomos de diferente 
+electronegatividad:
+El átomo más 
+electronegativo promueve el 
+movimiento de electrones 
+hacia sí mismo
+5. Enlaces π conjugados dentro de un ciclo:
+
+=== p9
+Estabilidad relativa entre distintas estructuras resonantes
+No todas las estructuras resonantes de una especie poseen la misma estabilidad. 
+En muchos casos, unas contribuyen más al híbrido final que otras
+Reglas para evaluar la estabilidad
+1. Minimizar el número de cargas formales:
+Muy poco probable, ni siquiera debe proponerse
+
+=== p10
+2. Las cargas positivas sobre átomos electronegativos solo están permitidas 
+si éstos tienen el octete completo, de lo contrario no se deben formular:
+La segunda estructura es incluso más estable que la primera, pues en ella todos 
+los átomos tienen octete completo
+3. Evitar cargas opuestas en átomos de carbono contiguos:
+
+=== p11
+Pares de electrones localizados y deslocalizados
+No todos los pares de electrones solitarios pueden participar en la formación de 
+nuevas estructuras resonantes, solo cuando pueden deslocalizarse.
+El par de electrones del N de amidas es un caso típico de par deslocalizado:
+Forma resonante que 
+contribuye poco, pero que 
+nos ayuda a comprender 
+el cierto carácter de 
+enlace doble que tiene el 
+C-N. Este carácter parcial 
+de doble enlace se puede 
+confirmar 
+experimentalmente.
+Estructura resonante de 
+mayor contribución
+Típico patrón de par 
+deslocalizado
+Típico patrón de par 
+localizado
+
+=== p12
+Efecto mesómero o resonante  
+Es la capacidad de ceder electrones o densidad electrónica que presenta un 
+grupo para estabilizar por resonancia una carga positiva en el átomo de 
+carbono al que se encuentra unido dicho grupo. 
+Un grupo que cede electrones tiene efecto + M 
+Complementariamente, es la capacidad de atraer electrones que presenta un 
+grupo para estabilizar por resonancia una carga negativa en el átomo de 
+carbono al que se encuentra unido.
+Un grupo que atrae electrones tiene efecto - M
+El grupo alcoxilo, –OR, tiene 
+efecto +M ó +R. 
+El grupo nitro, –NO2 , tiene efecto -M o -R. 
+
+=== p13
++M
+-X, halógenos                               
+-OH, -OR
+-NH2, -NHR, -NR2
+-NHCOR
+-M
+-CHO, COR, -COOH, COOR
+-NO2
+Efecto mesómero o resonante  
+Grupos unidos a través de átomos 
+multiplemente enlazados
+Grupos unidos a través átomos con 
+pares de electrones sin compartir 
+Un grupo que cede electrones por efecto mesómero tiene efecto + M
+Un grupo que atrae electrones por efecto mesómero tiene efecto - M

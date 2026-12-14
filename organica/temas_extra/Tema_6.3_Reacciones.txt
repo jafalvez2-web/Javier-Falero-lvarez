@@ -1,0 +1,247 @@
+=== p1
+1
+TEMA 6. REACCIONES Y MECANISMOS
+6.2. Introducción a las reacciones orgánicas.
+ 
+6.2.1. Diagrama de energía: aspectos cinéticos y 
+termodinámicos.
+ 
+6.2.2. Intermedios de reacción
+ 
+6.2.3. Formas de rotura del enlace covalente
+ 
+6.2.4. Nucleófilos y electrófilos 
+6.3. Tipos de reacciones orgánicas. Mecanismos de reacción
+Reacciones y mecanismos (parte B)
+
+=== p2
+El diagrama de energía de una reacción recoge tanto aspectos termodinámicos como aspectos 
+cinéticos de la misma 
+Ea: energía mínima necesaria para que 
+dos reactivos colisionen originando la 
+reacción química 
+Cuanto más pequeña sea la Ea de una 
+reacción, mayor número de moléculas 
+podrá 
+alcanzarla 
+y, 
+por 
+tanto, 
+más 
+rápidamente transcurrirá. 
+(progreso de la reacción)
+(progreso de la reacción)
+6.2. Introducción a las reacciones orgánicas
+6.2.1. Diagrama de energía. Aspectos cinéticos y termodinámicos.
+El valor de ΔG es más negativo cuando:
+ΔH (entalpía) es negativa (los enlaces que se 
+forman son más fuertes que los que se rompen).
+ΔS (entropía) es positiva (hay un aumento del 
+desorden en la reacción)
+ΔG < 0
+
+=== p3
+Reacción exotérmica. Diagrama de energía
+La energía de activación (Ea) representa la diferencia de energía entre los 
+reactivos y el estado de transición.
+El estado de transición (E.T.) es: 
+✓La configuración de mayor energía estructural en el transcurso de la reacción.
+✓No se puede aislar.
+✓Los E.T. tienen altas energías porque los enlaces deben comenzar a romperse 
+antes que comiencen a formarse otros y por tanto, en un E.T. los enlaces no 
+están completamente rotos, pero tampoco completamente formados. 
+✓El E.T. se representa con frecuencia con una doble cruz.
+
+=== p4
+Reacción exotérmica. Diagrama de energía
+Mecanismo de reacción es una descripción tan completa 
+como sea posible de la transformación de los reactivos en 
+productos. Esta descripción incluye conocer qué enlaces se rompen 
+y se forman y el orden en que lo hacen, los estados de transición, 
+intermedios de reacción, número de etapas elementales y velocidad 
+relativa de estas etapas.
+La energía de activación es la 
+barrera que tienen que superar 
+los reactivos para convertirse en 
+los productos de la reacción. El 
+valor de Ea siempre es positivo y 
+su magnitud depende de la 
+energía relativa del estado de 
+transición.
+
+=== p5
+EA sin catalizador
+Coordenada de reacción
+reactivos
+productos
+H
+EA con catalizador
+Aspectos termodinámicos y cinéticos
+Entalpía de reacción (H)
+Energía 
+
+=== p6
+Entalpía de reacción (H)
+Energía de activación
+Energía
+reactivos
+productos
+Complejo activado
+Aspectos termodinámicos y cinéticos
+Reacción endotérmica. Diagrama de energía
+
+=== p7
+En reacciones que transcurren en varios pasos podemos encontrar tanto 
+estados de transición (máximos locales) como intermedios de reacción (mínimos 
+locales).
+En un intermedio no están ni formándose ni rompiéndose enlaces, es una 
+especie química real pero normalmente inestable (usualmente de mayor energía 
+que reactivos y productos).
+6.2.2. Intermedios de reacción
+
+=== p8
+Intermedio de reacción vs Estado de transición
+En reacciones que transcurren en varios pasos podemos encontrar tanto estados de 
+transición (máximos locales) como intermedios de reacción (mínimos locales).
+Mientras que un estado de transición es simplemente “un estado” al que no se 
+puede asociar ningún tiempo de vida media y no se puede aislar, un intermedio de 
+reacción si tiene un tiempo de vida media (aunque corto) y, aunque difícil y solo en 
+algunos casos, podría aislarse.
+
+=== p9
+Tipos de 
+intermedios 
+de reacción
+6.2.3. Formas de rotura del enlace covalente
+
+=== p10
+
+=== p11
+orbital 
+vacío p
+Los carbocationes alquílicos son planos y se estabilizan por la donación de 
+electrones a través de los enlaces sigma (efecto inductivo) y mediante el 
+solapamiento frontal de los orbitales sC-H contiguos con el orbital p vacío 
+(hiperconjugación); por tanto, los carbocationes altamente sustituidos son 
+más estables.
+Otros carbocationes (Ej. Alilo, 
+bencilo) se estabilizan por 
+resonancia
+C sp2
+Carbocationes
+
+=== p12
+6.2.4. Nucleófilos y electrófilos
+Un nucleófilo es una especie (un átomo o molécula) rica en electrones y, por tanto, va a tener 
+pares de electrones para compartir con otras especies. También se les llama “bases de Lewis”.
+Los nucleófilos pueden ser especies 
+neutras o cargadas:
+Es mejor nucleófilo, pues 
+es más rico en electrones
+Otros ejemplos de nucleófilos:
+Un centro electrófílico es un átomo (que forma parte de una especie química) que es pobre en 
+electrones y, por tanto, capaz de aceptar pares de electrones. También se les llama “ácidos de 
+Lewis”. 
+Esta molécula es 
+electrófila gracias 
+a la acción del 
+efecto 
+inductivo 
+que ejerce el Cl
+Esta otra especie es un 
+carbocatión, una especie 
+con un orbital p vacio, 
+capaz de aceptar pares 
+de electrones
+
+=== p13
+Estructura de las aminas
+El par de electrones no compartido del N es el responsable de las 
+propiedades básicas y nucleófilas características de estos compuestos. 
+Entre las propiedades químicas que son responsables de esta 
+actividad biológica, se encuentra la basicidad (y la nucleofilia)
+Clasificación
+Reacción de una amina como base
+Reacción de una amina como nucleófilo
+
+=== p14
+Caracterísitcas comunes presentes en nucleófilos y electrófilos:
+Un doble enlace en una molécula es 
+sinónimo de riqueza electrónica, confiriendo 
+a la molécula carácter nucleofílico
+Al igual que sucedía en las reacciones 
+ácido-base, 
+la 
+flecha 
+curvada 
+del 
+mecanismo siempre debe ir del nucleófilo 
+al electrófilo
+
+=== p15
+En la representación de los mecanismos de reacciones entre nucleófilos y electrófilos, a veces 
+es necesario solo una flecha curvada
+Pero en la mayoría de los casos, hay un movimiento simultáneo de mas de un par de 
+electrones (más de una flecha curvada):
+¿Cómo sabemos que en esta 
+posición hay un centro electrofílico?
+
+=== p16
+Resumen. Electrófilos y Nucleófilos
+Electrófilo es una especie que al reaccionar acepta un par de electrones. 
+Es una especie deficiente de electrones. Representado como: E+
+Nucleófilo es una especie que al reaccionar cede un par de electrones. 
+Es un especie rica en electrones. Representado como: Nu-
+Todo electrófilo es un ácido de Lewis y todo nucleófilo es una base de 
+Lewis. Sin embargo, acidez y basicidad son conceptos termodinámicos, 
+mientras que electrofilia y nucleofilia son cinéticos.
+
+=== p17
+17
+Reacciones de los compuestos orgánicos como 
+ácidos y como bases 
+
+=== p18
+6.3. Tipos de reacciones orgánicas. 
+Mecanismos de reacción
+Tipos de reacciones orgánicas
+Las reacciones orgánicas se pueden clasificar según diferentes criterios:
+-
+Por el tipo de transformación global
+-
+Por la forma en que se rompen y forman los enlaces
+Mecanismos de reacción
+Mecanismo de reacción es una descripción tan completa como sea 
+posible de la transformación de los reactivos en productos.
+-
+Esquema de reacción (estequiometría, reactivos, productos, disolvente, 
+etc.), frente a mecanismo de reacción (etapas e intermedios a través de 
+los cuales los reactivos se transforman en productos).
+-
+Diagrama de Energía.
+-
+Reacciones en un solo paso o en varios pasos (intermedios de reacción 
+y estados de transición). 
+
+=== p19
+19
+Cuando se atiende al tipo de transformación global que sufren las moléculas 
+involucradas, las reacciones orgánicas se clasifican en:
+Tipos de reacciones orgánicas, 1
+REACCIONES DE SUSTITUCIÓN
+Un átomo o grupo de átomos es desplazado o sustituido por otro
+REACCIONES DE ADICIÓN
+Las moléculas con dobles o triples enlaces incorporan átomos o grupos de 
+átomos, dando lugar a nuevos enlaces sencillos
+
+=== p20
+20
+Tipos de reacciones orgánicas, 2
+REACCIONES DE ELIMINACIÓN
+Dos átomos o grupos de átomos unidos a carbonos vecinos son eliminados
+de la molécula generando un enlace doble o triple
+REACCIONES DE CONDENSACIÓN
+Las reacciones de condensación son una combinación de una 
+reacción de adición y una reacción de eliminación. Dos moléculas se 
+combinan para formar un producto y eliminan una molécula que es 
+pequeña.

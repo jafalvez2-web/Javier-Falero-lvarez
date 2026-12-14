@@ -95,3 +95,14 @@ Hidrólisis ácida de ésteres y de amidas (solo primer paso), mecanismo de form
 - **Este año NO entran la Sustitución Nucleófila (SN1/SN2) ni la Eliminación (E1/E2)** como temas propios. Los ejercicios de exámenes o de hojas que sean solo de SN o de eliminación **se saltan** (se dice cuáles y por qué). Ojo: la S_N2 que aparece *dentro* de otro mecanismo (p. ej. la apertura del epóxido) sí se explica.
 - Material que irá llegando: temas extra → `temas_extra/`, exámenes → `examenes/`, hojas de ejercicios → `ejercicios/`.
 - Forma de trabajo: **los ejercicios uno a uno**. Para cada uno: enunciado, resolución con el mecanismo en el estilo de colores y, si es de examen, la «Respuesta de examen» al final.
+
+## Temas completos del Tema 6 (`temas_extra/`, con `.txt` extraído)
+
+| Archivo | Parte | Contenido |
+|---|---|---|
+| `Tema_6.1_Resonancia.pdf` (13 diap.) | anexo | estructuras resonantes, reglas (octete, cargas formales), patrones, estabilidad relativa, pares localizados/deslocalizados, efecto mesómero ±M |
+| `Tema_6.2_Acido-Base.pdf` (30 diap.) | parte A | Brønsted y Lewis, flechas en ácido-base, pKa y posición del equilibrio, estabilidad de la base conjugada (electronegatividad/tamaño > resonancia > inductivo), alcoholes, fenoles, ácidos carboxílicos, aminas/amidas, efecto estérico |
+| `Tema_6.3_Reacciones.pdf` (20 diap.) | parte B | diagramas de energía, ET vs intermedio, rotura homo/heterolítica, carbocationes, nucleófilos y electrófilos, tipos de reacciones |
+| `Tema_6.4.pdf` (48 diap.) | parte C | **es el mismo PDF que `diapositivas/Tema_6_parte_C...`** (solo cambia la codificación del texto) |
+
+Ejercicios que vienen en las diapositivas: 6.2 diap. 3 (errores en mecanismos), diap. 10 (protón más ácido), diap. 16 (posición del equilibrio sin pKa; protón más ácido del antifúngico), diap. 22 (equilibrio con etanol en vez de fenol), diap. 26 (protones en color); 6.3 diap. 15 (¿por qué hay un centro electrófilo?); 6.4 diap. 29 (¿en un carbohidrato?) y 32 (enzima de la sacarosa).

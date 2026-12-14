@@ -1,0 +1,362 @@
+=== p1
+1
+TEMA 6. REACCIONES Y MECANISMOS
+Reacciones y mecanismos (parte A)
+6.1. Acidez y basicidad en los compuestos orgánicos.
+ 
+6.1.1. Acidez y basicidad según Bronsted-Lowry.
+ 
+6.1.2. Representación del flujo de electrones en reacciones 
+ácido- base. Acidez y basicidad de Lewis.
+ 
+6.1.3. Acidez y pKa. Uso del pKa para comparar acidez y 
+basicidad.
+ 
+6.1.4. Factores que afectan a la estabilidad de las cargas 
+negativas: electronegatividad, tamaño, efecto inductivo y efecto 
+resonante.
+ 
+6.1.5. Reacciones de los compuestos orgánicos como ácidos y 
+bases.
+
+=== p2
+Esta definición se basa en la transferencia de protones (H+), siendo el 
+ácido donador y la base aceptora de protones.
+6.1.1. Acidez y basicidad según Bronsted-Lowry
+6.1. Acidez y basicidad en compuestos orgánicos
+base 
+conjugada
+ácido 
+conjugado
+Los productos resultantes también 
+tienen carácter ácido y básico
+En este otro caso, el agua actúa como ácido:
+
+=== p3
+6.1.2. Flujo de electrones en reacciones ácido-base. 
+Acidez y basicidad de Lewis
+Todas las reacciones químicas implican un movimiento de electrones, 
+y las reacciones ácido-base no son una excepción:
+Las flechas curvadas rojas representan el mecanismo de reacción e implican dos 
+electrones. Si la base está desprotonando al ácido (transferencia protónica); 
+siempre hay un doble movimiento (dos flechas curvadas). Ácidos ceden protones o 
+captan electrones. Bases a la inversa
+Ejercicio. Detecte el error en cada uno de los siguientes mecanismos:
+Distinguir:
+a) Flechas de dos 
+cabezas, dos electrones
+b) Flechas de una cabeza, 
+un electrón
+
+=== p4
+6.1.3. Acidez y pKa
+pKa = -log Ka
+Ka
+A menudo, Ka tiene valores muy grandes (ácidos fuertes) o muy pequeños 
+(ácidos débiles). Para no tener que manejar esas cifras “incómodas” se hace 
+uso del pKa
+Sobre el pKa:
+- Ampliamente utilizado para medir la acidez de un compuesto.
+- Sus valores oscilan entre -10 y 50.
+- Cada unidad de diferencia, implica un orden de magnitud.
+- A menor pKa, mayor acidez.
+
+=== p5
+Valores de pKa para compuestos 
+comunes (representación de sus 
+bases conjugadas)
+Cuanto más ácido es un 
+compuesto más débil es su 
+base conjugada
+
+=== p6
+El pKa también puede utilizarse para 
+comparar la fortaleza de las bases:
+Teniendo en cuenta los valores de pKa de la 
+tabla, podemos saber cuál de estas dos bases 
+es más fuerte
+Debemos verificar el pKa de sus ácidos 
+precursores
+Y recordar lo siguiente:
+Valores de pKa 
+
+=== p7
+El pKa también puede utilizarse para predecir la posición de equilibrio de 
+una reacción ácido/base:
+El equilibrio se desplazará hacia donde se forme el ácido más 
+débil (el pKa mayor)
+Valores de pKa 
+Si se observa la flecha del equilibrio, está desplazado hacía el 
+agua que claramente es el ácido más débil
+
+=== p8
+6.1.4. Factores que afectan a la estabilidad de las cargas negativas 
+(a la estabilidad de las bases conjugadas)
+Imaginemos que no disponemos de una tabla de pKa….
+¿Podríamos predecir de manera cualitativa cuál es más ácido entre dos 
+compuestos?
+                                                 HCl vs Butano 
+Cuanto más estable sea una base conjugada, más 
+desplazado estará el siguiente equilibrio, por lo que mayor 
+acidez presentará el ácido precursor
+Para responder esto, hay que preguntarse cuál de estas dos bases conjugadas es 
+más estable: el Cl es más electronegativo que el C, y soporta mejor las cargas
+¿Cuál de estas reacciones está más desplazada?
+
+=== p9
+Aspectos a tener en cuenta a la hora de comparar la estabilidad de átomos 
+que porten una carga negativa:
+A) Electronegatividad y tamaño
+Para átomos del mismo período, la 
+electronegatividad es lo 
+determinante: Oxígeno más 
+electronegativo que Carbono
+Para átomos de distinto periodo 
+pero mismo grupo, el tamaño es lo 
+determinante: S es mayor que O, por 
+tanto, acomoda mejor la misma carga 
+en un mayor volumen (H2S es más 
+ácido que el H2O)
+Además de la electronegatividad y el tamaño, hay otros dos factores que pueden 
+ayudar a estabilizar estas cargas: efectos resonante e inductivo
+
+=== p10
+B) Efecto resonante o mesómero 
+(ver anexo diapositivas: Resonancia)
+Para analizar la acidez de estos dos 
+compuestos debemos analizar la estabilidad 
+de sus bases conjugadas
+A efectos de electronegatividad y tamaño, no hay diferencias, pero el efecto resonante 
+será crucial: 
+La carga en el ión acetato puede deslocalizarse por 
+efecto resonante (sinónimo de estabilidad. A mayor 
+deslocalización de la carga, mayor estabilidad del 
+anión correspondiente), mientras que en el ion etóxido 
+no puede hacerlo. El efecto resonante opera a través 
+de enlaces de tipo “pi”.
+Estructuras resonantes
+Los ácidos carboxílicos, como el acético, presentan más acidez que los alcoholes, 
+como el etanol, por esta razón.
+Ejercicio. ¿Cuál de los protones 
+señalados en color es más ácido?
+
+=== p11
+C) Efecto inductivo
+¿Cómo explicar la mayor acidez del ácido tricloroacético respecto al acético?
+De nuevo, hay que analizar la estabilidad relativa de estas dos bases conjugadas, 
+pero ni la electronegatividad, ni el tamaño, ni el efecto resonante logran explicar 
+esta diferencia
+El Cl es electronegativo y tiende a polarizar a los enlaces de su 
+entorno en el modo que se indica, ayudando a deslocalizar la 
+carga concentrada en el oxígeno. A este efecto se le conoce 
+como efecto inductivo y opera a través de enlaces “sigma”.
+Este efecto inductivo no puede operar sobre el ión acetato.
+ión acetato
+ión tricloroacetato
+
+=== p12
+Efecto inductivo
+Es la polarización de un enlace C-C causada (“inducida”) por la presencia de 
+una carga formal o por un enlace polar contiguos
+H3C
+CH2
+Cl
+
+
+'
+'
+
+<
+siendo
+Ejemplo:
+Este efecto se transmite a través de la cadena de enlaces  atenuándose 
+con la distancia (prácticamente desaparece al final de 4 enlaces). Además, 
+es aditivo
+• Un grupo que cede electrones 
+(Ej: metales) tiene efecto + I
+• Un grupo que atrae electrones 
+(Ej.: cloro) tiene efecto - I
+Los grupos alquilo tienen 
+generalmente efecto + I, cuya 
+intensidad aumenta con la longitud 
+de la cadena y la ramificación
+
+=== p13
+13
+La mayoría de los grupos tienen efecto -I. Con efecto +I 
+encontramos sólo los grupos cargados negativamente como O- y COO-, 
+que presenta el efecto +I máximo seguidos de los grupos alquílicos. En 
+estos últimos se observa que el efecto +I aumenta con la longitud de la 
+cadena y con la ramificación. El efecto +I de los radicales alquílicos se 
+justifica porque aunque ellos no son polares, son polarizables y ceden 
+electrones cuando van unidos a grupos de más electronegatividad.
+Grupos con efecto -I:
+Los grupos con cargas formales (+) presentan el efecto máximo. Los 
+grupos que encierran un enlace polar, como el grupo nitro, con la carga 
+(+) del dipolo orientada hacia el C tienen un gran efecto -I aunque 
+menor que los anteriores, ya que el efecto de la carga (+) esta 
+compensado en parte por el extremo (-) del dipolo.
+Heteroátomos ó grupos neutros con carácter electronegativo, producen 
+efecto -I, siempre menos que los anteriores.
+Efecto Inductivo (I)
+
+=== p14
+14
+Efecto inductivo. Su influencia sobre la acidez
+Contrariamente, 
+grupos con efecto 
++ I hacen 
+disminuir la acidez, 
+pues desestabilizan 
+el anión carboxilato
+
+=== p15
+15
+El efecto inductivo disminuye con la distancia
+
+=== p16
+Ejercicio. Sin buscar los valores de pKa, prediga la posición del equilibrio en los 
+siguientes casos:
+Ejercicio. El compuesto que se 
+muestra es un conocido antifúngico 
+que se administra intravenosamente 
+en caso de algunos tipos de infección. 
+Indique cuál es el protón más ácido.
+
+=== p17
+Los alcoholes son sustancias que tienen cierto carácter ácido, aunque muy débil:
+6.1.5. Reacciones de los compuestos orgánicos como ácidos y 
+como bases
+Acidez de alcoholes y fenoles
+
+=== p18
+Efecto inductivo de los sustituyentes
+Influencia en la acidez de los alcoholes del efecto inductivo
+Influye en la acidez:
+✓La electronegatividad del átomo o grupo (efecto +I o –I)
+✓El número de átomos que atraigan electrones
+✓La distancia al OH
+
+=== p19
+Hay ciertas bases que son capaces de ionizar a los alcoholes, dando 
+lugar al correspondiente ion alcóxido.
+Solo las bases muy fuertes generan 
+los alcóxidos de manera efectiva
+Fragmento de la tabla de pKas
+El más utilizado no está en la tabla:
+H:
+- (hidruro), pKa (H2) = 35-40
+
+=== p20
+Acidez de alcoholes comunes 
+El fenol es claramente 
+más ácido que otros 
+alcoholes
+
+=== p21
+La especial acidez del fenol se puede justificar por la estabilidad relativa de su 
+base conjugada, el ión fenolato. Mientras más formas resonantes existan, mayor 
+será la deslocalización de los electrones y por tanto, mayor la acidez del fenolato 
+correspondiente.
+El fenol es casi 108 veces más ácido que el ciclohexanol
+
+=== p22
+Para formar el ion fenóxido (o fenolato) de una manera efectiva es suficiente 
+tratarlo con NaOH, no es necesario una base tan fuerte como el NaH que se 
+emplea en los alcoholes:
+¿Cómo sería este equilibrio si utilizamos etanol en lugar de fenol? 
+
+=== p23
+Los sustituyentes que atraen 
+electrones, como el grupo nitro, 
+aumentan la acidez de los 
+fenoles 
+mientras 
+que 
+los 
+sustituyentes 
+donadores 
+de 
+electrones 
+como 
+un 
+grupo 
+metilo 
+la 
+disminuyen. 
+Los 
+grupos que atraen electrones 
+tienden a dispersar la carga del 
+ión fenóxido mientras que los 
+donadores la intensifican 
+Acidez de fenoles sustituidos
+Influencia del efecto resonante (o mesómero) en la acidez de fenoles 
+
+=== p24
+El pKa está entre 4 y 5, son 
+ácidos débiles comparados con 
+los ácidos inorgánicos (sulfúrico, 
+clorhídrico…)
+Pero son fuertes comparados con 
+un fenol y un alcohol
+Acidez de ácidos carboxílicos vs acidez de alcoholes
+pKa = 10
+
+=== p25
+Estructura del ión acetato
+El ion acetato puede 
+deslocalizar la carga en dos 
+puntos distintos, algo que 
+no puede hacer un alcóxido
+
+=== p26
+El efecto inductivo es aditivo, lo que explica este orden de acidez:
+El efecto inductivo se atenúa con la distancia:
+Cuando varios factores pueden operar para estabilizar una carga, de manera 
+general (aunque hay excepciones), el orden de prioridad sería el siguiente:
+Electronegatividad y tamaño del átomo > resonancia > inducción
+Ejercicio. ¿Cuál de los protones en color 
+es más ácido?
+(más ácido)
+(menos ácido)
+(más ácido)
+(menos ácido)
+
+=== p27
+Estructura de las aminas
+El par de electrones no compartido del N es el responsable de las 
+propiedades básicas y nucleófilas características de estos compuestos. 
+27
+Las aminas son bases moderadamente fuertes
+
+=== p28
+Efectos estructurales en la basicidad:
+Basicidad de aminas
+28
+Las aminas aromáticas son bases mucho más débiles que las aminas alifáticas. 
+Esta disminución de la basicidad se debe a la deslocalización por resonancia de 
+los electrones de no enlace de la amina. (Ej.: Anilina, pKb = 9,3)
+Las amidas son menos básicas que las aminas debido a que el par de 
+electrones del N se deslocaliza en el átomo de oxígeno del grupo carbonilo.
+Las aminas alifáticas son bases más fuertes que el amoniaco debido al efecto +I 
+de los grupos alquilo. 
+
+=== p29
+Las aminas y otros compuestos nitrogenados suelen presentar actividad 
+biológica relevante, entre ellas se encuentran los alcaloides:
+Basicidad de compuestos nitrogenados
+Muchas aminas juegan un papel vital en neuroquímica (la química que tiene 
+lugar en el cerebro):
+
+=== p30
+30
+Efecto estérico
+➢En general, el efecto relacionado con el volumen de un 
+sustituyente es conocido como efecto estérico.
+➢Cuando un sustituyente produce interacciones espaciales entre 
+sus átomos y otros átomos o grupos de átomos nos encontramos 
+frente a un efecto estérico de dicho sustituyente.
+➢En muchos casos el efecto estérico de un sustituyente está 
+relacionado con el impedimento estérico que este sustituyente 
+ejerce sobre algún tipo de fenómeno en estudio (reacción, 
+interacción inter- o intramolecular, etc.).
