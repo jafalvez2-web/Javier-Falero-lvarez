@@ -422,129 +422,111 @@ Las dos cosas pasan solo un poco (⇌) y se compensan: el pH se queda **a mitad 
 
 $$\text{pH} = \dfrac{pK_{a1} + pK_{a2}}{2}$$
 
-**Lo que vamos a hacer:** mmol (①). La NaOH reacciona entera con el primer H (②). Queda el anfótero → media de los pKa (③). Cuánto hay de cada cosa en el vaso, **contando también el último equilibrio** (④), y Π (⑤).
+**Lo que vamos a hacer:** mmol (①). La NaOH reacciona entera con el primer H (②). Junto las dos reacciones del anfótero en una sola (③). Tabla con la x, como siempre (④). Con la x, el pH (⑤) y la Π (⑥).
 
 [[PLAN
-50 mmol H₂C₂O₄ + 50 mmol OH⁻ --[① ② reaccionan enteros (1 a 1)]--> 50 mmol HC₂O₄⁻ + 50 mmol Na⁺ --[③ anfótero]--> !pH = (pKa1 + pKa2)/2
-50 mmol HC₂O₄⁻ + 50 mmol Na⁺ --[④ ÷ 200 mL; oxalatos 0,250 en total + H₃O⁺]--> 0,5017 M --[⑤ × R·T]--> !Π
+50 mmol H₂C₂O₄ + 50 mmol OH⁻ --[① ② reaccionan enteros (1 a 1)]--> 0,250 M HC₂O₄⁻ + 0,250 M Na⁺ --[③ sumo las dos reacciones]--> 2 HC₂O₄⁻ ⇌ H₂C₂O₄ + C₂O₄²⁻
+2 HC₂O₄⁻ ⇌ H₂C₂O₄ + C₂O₄²⁻ --[④ tabla con x]--> x = 0,00728 M --[⑤ Ka1]--> !pH
+x = 0,00728 M --[⑥ sumo todo × R·T]--> !Π
 ]]
 
 **① Los mmol**
 
 $$n(\text{H}_2\text{C}_2\text{O}_4) = 100{,}0 \cdot 0{,}500 = 50{,}0\ \text{mmol} \qquad n(\text{OH}^-) = n(\text{Na}^+) = 100{,}0 \cdot 0{,}500 = 50{,}0\ \text{mmol}$$
 
-**② La NaOH reacciona** (momento 2): 50,0 de OH⁻ con 50,0 de H₂C₂O₄, uno a uno. Se gastan los dos. Quedan **50,0 mmol de HC₂O₄⁻** (y los 50,0 de Na⁺, que miran).
+**② La NaOH reacciona** (momento 2): 50,0 de OH⁻ con 50,0 de H₂C₂O₄, uno a uno. Se gastan los dos. Quedan **50,0 mmol de HC₂O₄⁻** y los 50,0 de Na⁺, que miran. En concentración, en los 200,0 mL (mmol/mL = mol/L = M):
 
-**③ El pH del anfótero** (momento 3)
+$$[\text{HC}_2\text{O}_4^-]_0 = \dfrac{50{,}0\ \text{mmol}}{200{,}0\ \text{mL}} = 0{,}250\ \text{M} \qquad [\text{Na}^+] = \dfrac{50{,}0}{200{,}0} = 0{,}250\ \text{M}$$
 
-$$\text{pH} = \dfrac{1{,}25 + 4{,}27}{2} = \dfrac{5{,}52}{2} = 2{,}76$$
+El «₀» quiere decir **al principio**: es lo que hay **antes** de que el anfótero se mueva, igual que la «c» de la primera fila de la tabla de un ácido débil (Paso 2). Ahora el HC₂O₄⁻ se va a mover un poco y bajará. El Na⁺ no: se queda en 0,250 M para siempre.
 
-**¿Tiene sentido?** Sí: es ácido (2,76 < 7) porque el HC₂O₄⁻ suelta su segundo H con bastante facilidad (pKa2 = 4,27 es pequeño). Y es menos ácido que el oxálico solo, porque la NaOH ya se ha comido la mitad de los H.
+**③ Junto las dos reacciones del anfótero en una sola**
 
-**④ Cuánto hay de cada cosa en el vaso (para la Π).** Antes de calcular, qué busco y por qué.
+El HC₂O₄⁻ hace dos cosas a la vez: unos sueltan su H y otros lo cogen. ¿Y de dónde sale el H⁺ que cogen? **Del que sueltan los otros.** Es como si un HC₂O₄⁻ le pasara su H a otro HC₂O₄⁻. Lo veo sumando las dos reacciones:
 
-**¿Para qué quiero las concentraciones?** La Π (presión osmótica, P10-1 y Tema 8) depende de **cuántas partículas disueltas hay por litro**, sean del tipo que sean: un Na⁺ empuja igual que un HC₂O₄⁻. Por eso necesito **c_total** = la suma de las concentraciones de **todas** las especies disueltas. El agua no cuenta: es el disolvente, no algo disuelto en ella.
+| | Reacción | K |
+|---|---|---|
+| Uno suelta su H (2.ª pérdida) | HC₂O₄⁻ ⇌ C₂O₄²⁻ + H⁺ | Ka2 = 5,37·10⁻⁵ |
+| Otro lo coge (1.ª pérdida al revés) | HC₂O₄⁻ + H⁺ ⇌ H₂C₂O₄ | 1/Ka1 = 1/0,0562 = 17,8 |
+| **Sumadas** (el H⁺ sale a los dos lados y se tacha) | **2 HC₂O₄⁻ ⇌ H₂C₂O₄ + C₂O₄²⁻** | **Ka2/Ka1** |
 
-**Paso A · Lo que hay JUSTO al acabar la reacción con la NaOH, ANTES de que el anfótero se mueva.** Es el **punto de partida** (como la «c» del principio en la tabla de un ácido débil, Paso 2: luego se le resta lo que se mueve). Son mmol sueltos en 200,0 mL; para pasar a M divido entre el volumen (mmol/mL = mol/L = M):
+Dos cosas de esa tabla, despacio:
+- **La K de la reacción al revés es 1/K** (se le da la vuelta a la fracción, Tema 9): la 1.ª pérdida tiene Ka1 = 0,0562; hecha al revés, 1/0,0562 = 17,8.
+- **Sumar reacciones es multiplicar sus K** (Tema 9, Tipo A, Paso 3; lo usamos en el Paso 4 para Ka·Kb = Kw): K = Ka2 · (1/Ka1) = Ka2/Ka1.
 
-$$[\text{Na}^+] = \dfrac{50{,}0\ \text{mmol}}{200{,}0\ \text{mL}} = 0{,}250\ \text{M} \qquad [\text{HC}_2\text{O}_4^-] = \dfrac{50{,}0\ \text{mmol}}{200{,}0\ \text{mL}} = 0{,}250\ \text{M}$$
+$$K = \dfrac{K_{a2}}{K_{a1}} = \dfrac{5{,}37\cdot 10^{-5}}{0{,}0562} = 9{,}55\cdot 10^{-4}$$
 
-No hay que «disolver» nada otra vez: ya están en el agua; solo los reparto en el volumen.
+Es una K **pequeña**: la reacción pasa **muy poco** (lo esperado: el HC₂O₄⁻ casi no se mueve).
 
-**Ojo: el 0,250 M del HC₂O₄⁻ NO es el final.** Es lo que hay al principio, antes del equilibrio. En el Paso B el HC₂O₄⁻ pierde una parte (unos sueltan su H, otros cogen uno) y baja un poco. El Na⁺ sí se queda en 0,250 M para siempre, porque no hace nada.
+**④ La tabla con la x** (momento 4)
 
-**Paso B · Ahora entra el último equilibrio (el del anfótero), y sí hay que tenerlo en cuenta.** El HC₂O₄⁻ no se queda quieto: un poquito hace de ácido y otro poquito de base (las dos reacciones de arriba):
+**Reacción** 2 HC₂O₄⁻ ⇌ H₂C₂O₄ + C₂O₄²⁻
 
-**Reacción** HC₂O₄⁻ + H₂O ⇌ C₂O₄²⁻ + H₃O⁺
+x = lo que se forma de H₂C₂O₄ (y de C₂O₄²⁻, que sale a la vez, uno de cada). Por cada uno que se forma se gastan **dos** HC₂O₄⁻ (el que da el H y el que lo coge): por eso **−2x**.
 
-Una parte suelta su H (Ka2) y aparecen C₂O₄²⁻ y H₃O⁺.
+| | 2 HC₂O₄⁻ | H₂C₂O₄ | C₂O₄²⁻ |
+|---|---|---|---|
+| Principio (M) | 0,250 | 0 | 0 |
+| Cambio | −2x | +x | +x |
+| **Equilibrio** | **0,250 − 2x** | **x** | **x** |
 
-**Reacción** HC₂O₄⁻ + H₃O⁺ ⇌ H₂C₂O₄ + H₂O
+Escribo la K (lo de la derecha multiplicado entre lo de la izquierda; el 2 de delante del HC₂O₄⁻ pasa a ser un **cuadrado**, igual que en el Tema 9):
 
-Otra parte coge un H⁺ y vuelve a ser H₂C₂O₄ (la 1.ª pérdida al revés, Ka1).
+$$9{,}55\cdot 10^{-4} = \dfrac{[\text{H}_2\text{C}_2\text{O}_4]\cdot[\text{C}_2\text{O}_4^{2-}]}{[\text{HC}_2\text{O}_4^-]^2} = \dfrac{x \cdot x}{(0{,}250 - 2x)^2} = \dfrac{x^2}{(0{,}250 - 2x)^2}$$
 
-Así que en el vaso hay **cinco** cosas disueltas: Na⁺, HC₂O₄⁻, H₂C₂O₄, C₂O₄²⁻ y H₃O⁺. ¿Cuánto hay de cada una?
+**Despeje.** Arriba y abajo hay cuadrados, así que hago la **raíz cuadrada a los dos lados** y desaparecen (igual que 9/4 = 3²/2², y su raíz es 3/2):
 
-⚠️ **Aviso antes de seguir:** el examen **no** pide este reparto (B1, B2 y B3). Lo hago para que veas con números que el equilibrio está ahí y que mueve poco. **Si te lía, sáltalo y ve al Paso C**, que es lo único que hace falta para la Π.
+$$\sqrt{9{,}55\cdot 10^{-4}} = \dfrac{x}{0{,}250 - 2x} \quad\Rightarrow\quad 0{,}0309 = \dfrac{x}{0{,}250 - 2x}$$
 
-Lo voy a hacer **contando**, como si en el vaso hubiera **100 HC₂O₄⁻** y preguntara: ¿cuántos de ellos sueltan su H y cuántos cogen uno?
+Paso el denominador multiplicando al otro lado y reparto:
 
-Para eso necesito dos números que ya tengo:
-- **El H₃O⁺ del vaso**, del pH: pH = 2,76 → [H₃O⁺] = 10⁻²·⁷⁶ = **1,74·10⁻³ M**.
-- **Las dos Ka**, de los pKa (Ka = 10 elevado a menos el pKa): Ka1 = 10⁻¹·²⁵ = **0,0562** y Ka2 = 10⁻⁴·²⁷ = **5,37·10⁻⁵**.
+$$0{,}0309 \cdot (0{,}250 - 2x) = x \quad\Rightarrow\quad 0{,}00773 - 0{,}0618\,x = x$$
 
-**B1 · ¿Cuántos sueltan su H (y se vuelven C₂O₄²⁻)?**
+Junto las x en un lado (sumo 0,0618x a los dos lados) y divido:
 
-En esa reacción (HC₂O₄⁻ ⇌ C₂O₄²⁻ + H₃O⁺) manda la **Ka2**. Su fórmula es la de siempre: lo de la derecha multiplicado, entre lo de la izquierda (el agua no se pone):
+$$0{,}00773 = 1{,}0618\,x \quad\Rightarrow\quad x = \dfrac{0{,}00773}{1{,}0618} = 0{,}00728\ \text{M}$$
 
-$$K_{a2} = \dfrac{[\text{C}_2\text{O}_4^{2-}]\cdot[\text{H}_3\text{O}^+]}{[\text{HC}_2\text{O}_4^-]}$$
+**Compruebo:** 0,250 − 2·0,00728 = 0,2354; y 0,00728 / 0,2354 = 0,0309 ✔.
 
-**Lo que busco** es cuántos C₂O₄²⁻ hay por cada HC₂O₄⁻, o sea, la división **[C₂O₄²⁻] / [HC₂O₄⁻]**. Esa división ya está dentro de la fórmula: el C₂O₄²⁻ arriba y el HC₂O₄⁻ abajo. La saco aparte, que es lo mismo (igual que 6·2/3 = (6/3)·2 = 4):
-
-$$K_{a2} = \dfrac{[\text{C}_2\text{O}_4^{2-}]}{[\text{HC}_2\text{O}_4^-]}\cdot[\text{H}_3\text{O}^+]$$
-
-Meto los números que sé:
-
-$$5{,}37\cdot 10^{-5} = (\text{lo que busco}) \cdot 1{,}74\cdot 10^{-3}$$
-
-Lo que busco está **multiplicado** por 1,74·10⁻³. Para dejarlo solo, divido los dos lados entre 1,74·10⁻³ (igual que en 12 = y·3 → y = 12/3 = 4):
-
-$$\dfrac{[\text{C}_2\text{O}_4^{2-}]}{[\text{HC}_2\text{O}_4^-]} = \dfrac{5{,}37\cdot 10^{-5}}{1{,}74\cdot 10^{-3}} = 0{,}031$$
-
-**Qué quiere decir:** 0,031 es lo mismo que 3,1 entre 100. Por cada **100** HC₂O₄⁻ hay unos **3** C₂O₄²⁻.
-
-**B2 · ¿Cuántos cogen un H⁺ (y vuelven a ser H₂C₂O₄)?**
-
-Esa reacción es la 1.ª pérdida al revés, así que manda la **Ka1**. Su fórmula (la de la 1.ª pérdida, H₂C₂O₄ ⇌ HC₂O₄⁻ + H₃O⁺):
-
-$$K_{a1} = \dfrac{[\text{HC}_2\text{O}_4^-]\cdot[\text{H}_3\text{O}^+]}{[\text{H}_2\text{C}_2\text{O}_4]}$$
-
-Hago exactamente lo mismo que en B1. Aquí la división que está dentro es **[HC₂O₄⁻] / [H₂C₂O₄]**:
-
-$$0{,}0562 = \dfrac{[\text{HC}_2\text{O}_4^-]}{[\text{H}_2\text{C}_2\text{O}_4]} \cdot 1{,}74\cdot 10^{-3} \quad\Rightarrow\quad \dfrac{[\text{HC}_2\text{O}_4^-]}{[\text{H}_2\text{C}_2\text{O}_4]} = \dfrac{0{,}0562}{1{,}74\cdot 10^{-3}} = 32{,}3$$
-
-**Qué quiere decir:** por cada **1** H₂C₂O₄ hay **32** HC₂O₄⁻. Yo lo quiero al revés (por cada 100 HC₂O₄⁻): 100 / 32,3 = 3,1. Por cada **100** HC₂O₄⁻ hay unos **3** H₂C₂O₄.
-
-**B3 · Lo junto.** De cada grupo de oxalatos del vaso, **100** siguen como HC₂O₄⁻, **3** han soltado su H (C₂O₄²⁻) y **3** han cogido uno (H₂C₂O₄). Total: 100 + 3 + 3 = **106**.
+**Lo que hay en el equilibrio:**
+- [HC₂O₄⁻] = 0,250 − 2x = **0,235 M** (ha bajado un poco desde 0,250: lo que preguntabas)
+- [H₂C₂O₄] = x = **0,0073 M**
+- [C₂O₄²⁻] = x = **0,0073 M**
+- [Na⁺] = **0,250 M** (no hace nada)
 
 [[IMG img/t10_P10-2_reparto.svg 100%]]
 
-Esos 106 son los 0,250 M de oxalato. Los reparto como una tarta cortada en 106 trozos iguales: al HC₂O₄⁻ le tocan 100 trozos, y a cada uno de los otros, 3:
+**⑤ El pH** (momento 5)
 
-| Especie | Concentración (M) | De dónde sale |
-|---|---|---|
-| Na⁺ | 0,250 | la NaOH; no hace nada |
-| HC₂O₄⁻ | 0,250 · 100/106 = **0,236** | lo que queda sin moverse |
-| H₂C₂O₄ | 0,250 · 3/106 = **0,007** | el anfótero haciendo de base |
-| C₂O₄²⁻ | 0,250 · 3/106 = **0,007** | el anfótero haciendo de ácido |
-| H₃O⁺ | **0,0017** | sale del pH |
+Ya sé cuánto hay de cada cosa. El H₃O⁺ lo saco de la Ka1, porque en su fórmula ya conozco todo menos el H₃O⁺:
 
-**Y aquí ves lo que perdió el HC₂O₄⁻**, como en una tabla de equilibrio:
+$$K_{a1} = \dfrac{[\text{HC}_2\text{O}_4^-]\cdot[\text{H}_3\text{O}^+]}{[\text{H}_2\text{C}_2\text{O}_4]} \quad\Rightarrow\quad 0{,}0562 = \dfrac{0{,}2354 \cdot [\text{H}_3\text{O}^+]}{0{,}00728}$$
 
-| | HC₂O₄⁻ (M) |
-|---|---|
-| Al principio (Paso A) | 0,250 |
-| Los que sueltan su H (→ C₂O₄²⁻) | −0,007 |
-| Los que cogen un H⁺ (→ H₂C₂O₄) | −0,007 |
-| **En el equilibrio** | **0,236** |
+Despejo: paso el 0,00728 multiplicando a la izquierda y el 0,2354 dividiendo:
 
-O sea: empieza en 0,250 y **acaba en 0,236**. Lo que pierde no desaparece: se convierte en 0,007 de C₂O₄²⁻ y 0,007 de H₂C₂O₄.
+$$[\text{H}_3\text{O}^+] = \dfrac{0{,}0562 \cdot 0{,}00728}{0{,}2354} = 1{,}74\cdot 10^{-3}\ \text{M} \quad\Rightarrow\quad \text{pH} = -\log(1{,}74\cdot 10^{-3}) = 2{,}76$$
 
-Los números son aproximados (el pH 2,76 sale de la fórmula del anfótero, que ya es aproximada), pero sirven para ver lo que importa: el equilibrio mueve **poquito** (6 de cada 106).
+**¡Es lo mismo que da la fórmula de la diapositiva!** pH = (pKa1 + pKa2)/2 = (1,25 + 4,27)/2 = 2,76. La fórmula es un atajo de esta tabla. En el examen puedes usar directamente la fórmula; la tabla es para que veas de dónde sale y qué pasa en el vaso.
 
-**Paso C · El truco: los oxalatos cambian de forma, pero siguen siendo los mismos.** Fíjate en las tres filas del oxalato: 0,236 + 0,007 + 0,007 = **0,250**. Es como 50 personas que se cambian de camiseta (con 2 H, con 1 H, sin H): por mucho que se cambien, **siguen siendo 50 personas**. Cada «oxalato» es **una** partícula, tenga los H que tenga. Así que no me hace falta saber cómo se reparten: **sumen lo que sumen, los tres juntos valen 0,250 M**.
+**¿Tiene sentido?** Sí: es ácido (2,76 < 7) porque el HC₂O₄⁻ suelta su segundo H con bastante facilidad (pKa2 = 4,27 es pequeño). Y es menos ácido que el oxálico solo, porque la NaOH ya se ha comido la mitad de los H.
 
-Lo único **nuevo** que aparece con el equilibrio es el **H₃O⁺ suelto** (el H que soltó el anfótero y que nadie ha vuelto a coger). Por eso:
+**⑥ La presión osmótica** (momento 6)
 
-$$c_{total} = \underbrace{[\text{Na}^+]}_{0{,}250} + \underbrace{[\text{HC}_2\text{O}_4^-] + [\text{H}_2\text{C}_2\text{O}_4] + [\text{C}_2\text{O}_4^{2-}]}_{0{,}250\ \text{(todos los oxalatos)}} + \underbrace{[\text{H}_3\text{O}^+]}_{0{,}0017} = 0{,}5017\ \text{M}$$
+**¿Para qué quiero las concentraciones?** La Π (presión osmótica, P10-1 y Tema 8) depende de **cuántas partículas disueltas hay por litro**, sean del tipo que sean: un Na⁺ empuja igual que un HC₂O₄⁻. Por eso sumo las concentraciones de **todo** lo disuelto (el agua no, que es el disolvente). Con la fila de equilibrio de la tabla:
 
-Comprobación con la tabla: 0,250 + 0,236 + 0,007 + 0,007 + 0,0017 = 0,5017 ✔.
+$$c_{total} = \underbrace{0{,}250}_{\text{Na}^+} + \underbrace{(0{,}250 - 2x)}_{\text{HC}_2\text{O}_4^-} + \underbrace{x}_{\text{H}_2\text{C}_2\text{O}_4} + \underbrace{x}_{\text{C}_2\text{O}_4^{2-}} + \underbrace{0{,}0017}_{\text{H}_3\text{O}^+}$$
 
-**⑤ Presión osmótica** (Π = c_total · R · T; R = 0,08206 atm·L/(mol·K), la constante de los gases; T = 25 + 273,15 = 298,15 K)
+**Mira qué pasa con las x:** −2x + x + x = 0, **se van**. Es lógico: por cada dos HC₂O₄⁻ que se gastan aparecen dos partículas nuevas (un H₂C₂O₄ y un C₂O₄²⁻). El número de oxalatos no cambia, solo cambian de forma. Queda:
+
+$$c_{total} = 0{,}250 + 0{,}250 + 0{,}0017 = 0{,}5017\ \text{M}$$
+
+El 0,0017 es el H₃O⁺ libre del vaso (el del pH, ⑤).
+
+Π = c_total · R · T, con R = 0,08206 atm·L/(mol·K) (la constante de los gases) y T = 25 + 273,15 = 298,15 K:
 
 $$\Pi = 0{,}5017 \cdot 0{,}08206 \cdot 298{,}15 = 12{,}3\ \text{atm}$$
 
-Es justo lo que da el profesor (**12,3 atm**). Si te olvidas del H₃O⁺ y pones 0,500 M, sale 12,2 atm: casi lo mismo, porque el equilibrio mueve muy poco, pero el bueno es 12,3.
+Es justo lo que da el profesor (**12,3 atm**). Si te olvidas del H₃O⁺ y pones 0,500 M, sale 12,2 atm: casi lo mismo, pero el bueno es 12,3.
 
 RESULTADO: **pH = 2,76 · Π = 12,3 atm**
 
@@ -554,7 +536,8 @@ RESULTADO: **pH = 2,76 · Π = 12,3 atm**
 - **pKa1 = la del 1.er H que se pierde (H₂C₂O₄ → HC₂O₄⁻); pKa2 = la del 2.º (HC₂O₄⁻ → C₂O₄²⁻).** El anfótero está entre las dos pérdidas, y por eso su pH es la media.
 - **Diprótico + NaOH en la misma cantidad (1 a 1)**: solo queda el anfótero HA⁻, y el pH es la media de los dos pKa.
 - **El Na⁺ no hace nada, pero cuenta en la Π.** Y los iones que ya están sueltos no se vuelven a «disolver»: se divide entre el volumen y se suman.
-- **Para la Π, el último equilibrio sí cuenta, pero sin hacer cuentas largas:** las formas del oxalato (H₂C₂O₄, HC₂O₄⁻, C₂O₄²⁻) siempre suman lo mismo (0,250 M); lo único nuevo que añade el equilibrio es el H₃O⁺ suelto, que sale del pH.
+- **El anfótero, con tabla:** sumo sus dos reacciones → 2 HC₂O₄⁻ ⇌ H₂C₂O₄ + C₂O₄²⁻ con K = Ka2/Ka1; tabla 0,250 − 2x, x, x; raíz a los dos lados. El pH que sale es el mismo que el de la fórmula (pKa1 + pKa2)/2.
+- **Para la Π, las x se van** (−2x + x + x = 0): los oxalatos cambian de forma pero siguen siendo 0,250 M. Solo se suma el H₃O⁺ libre.
 
 ##### P10-3 · Segundo parcial, 17 de enero de 2019 (ej. 2) · Ácido HA: α y Ka a partir de la presión osmótica
 

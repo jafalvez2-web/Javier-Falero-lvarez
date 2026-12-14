@@ -531,11 +531,11 @@ def P10_2_reparto():
         x, y = x0 + (k % cols) * dx, 48 + (k // cols) * dx
         o.append(f"<circle cx='{x}' cy='{y}' r='{r}' fill='{c}' fill-opacity='0.85'/>")
     yl = 48 + 4 * dx + 14
-    o.append(f"<circle cx='70' cy='{yl}' r='7' fill='{MO}'/>" + t(84, yl + 4, '100 siguen como HC₂O₄⁻ (no se mueven)', 11, 'normal', '#222', 'start'))
-    o.append(f"<circle cx='70' cy='{yl + 22}' r='7' fill='{VE}'/>" + t(84, yl + 26, '3 sueltan su H → C₂O₄²⁻ (+ un H₃O⁺ suelto)   ·   lo dice la Ka2', 11, 'normal', '#222', 'start'))
-    o.append(f"<circle cx='70' cy='{yl + 44}' r='7' fill='{RO}'/>" + t(84, yl + 48, '3 cogen un H⁺ → H₂C₂O₄   ·   lo dice la Ka1 (1.ª pérdida al revés)', 11, 'normal', '#222', 'start'))
-    o.append(caja(40, yl + 64, FW - 80, 44, ['Cambian de forma, pero siguen siendo 106 oxalatos: juntos siguen valiendo 0,250 M',
-                                           'Lo único nuevo que aparece es el H₃O⁺ suelto'], VE, '#f2fbf2'))
+    o.append(f"<circle cx='70' cy='{yl}' r='7' fill='{MO}'/>" + t(84, yl + 4, '100 siguen como HC₂O₄⁻   (0,250 − 2x = 0,235 M)', 11, 'normal', '#222', 'start'))
+    o.append(f"<circle cx='70' cy='{yl + 22}' r='7' fill='{VE}'/>" + t(84, yl + 26, '3 han soltado su H → C₂O₄²⁻   (x = 0,0073 M)', 11, 'normal', '#222', 'start'))
+    o.append(f"<circle cx='70' cy='{yl + 44}' r='7' fill='{RO}'/>" + t(84, yl + 48, '3 han cogido ese H → H₂C₂O₄   (x = 0,0073 M)', 11, 'normal', '#222', 'start'))
+    o.append(caja(40, yl + 64, FW - 80, 44, ['2 HC₂O₄⁻ ⇌ H₂C₂O₄ + C₂O₄²⁻: uno le pasa su H a otro',
+                                           'Cambian de forma, pero siguen siendo 106 oxalatos: juntos siguen valiendo 0,250 M'], VE, '#f2fbf2'))
     return fig(yl + 120, ''.join(o))
 
 
