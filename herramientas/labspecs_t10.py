@@ -2739,6 +2739,39 @@ D['P10-53_L2'] = L53_2
 D['P10-53_L3'] = L53_3
 D['P10-53_L4'] = L53_4
 D['P10-53_L5'] = L53_5
+C_HNO2, C_NO2 = NA, VE
+_f54 = lambda V: ph_exacto(0.5 * V / (100 + V), 10 / (100 + V), [(0.5 * V / (100 + V), [3.14], 0)])
+
+
+def L54_1():
+    return _montaje(1, 'Paso 0 · El montaje AL REVÉS: la base débil en la bureta, el HCl en el matraz', VE,
+                    'NaNO₂ 0,500 M', VE, '100,0 mL de HCl 0,100 M = 10 mmol de H₃O⁺', RO,
+                    ['Cae NO₂⁻ (una base débil):', 'cada NO₂⁻ coge un H de un H₃O⁺', '(→, del todo, hay ácido fuerte).', 'El pH va SUBIENDO.'],
+                    ['10 mmol de H₃O⁺ ÷ 0,500 M = 20 mL:', 'a los 20 mL se acaba el H₃O⁺', '(equivalencia).'])
+
+
+def L54_2():
+    return _esc_punto(2, 'Apartado a · 10,0 mL de NaNO₂ (5 mmol): todavía SOBRA HCl', RO, _f54, 40, 10, 10, 'a) 1,34',
+                      [('H₃O⁺', C_H3O), ('HNO₂', C_HNO2), ('H₃O⁺', C_H3O), ('HNO₂', C_HNO2), ('Cl⁻', C_CL), ('H₃O⁺', C_H3O), ('HNO₂', C_HNO2), ('Na⁺', C_NA), ('Cl⁻', C_CL)],
+                      ['5 NO₂⁻ se comen', '5 de los 10 H₃O⁺'], ['Sobran 5 H₃O⁺', '(ácido fuerte) en 110 mL', '→ pH 1,34'])
+
+
+def L54_3():
+    return _esc_punto(3, 'Apartado b · 20,0 mL (10 mmol): equivalencia, solo HNO₂', NA, _f54, 40, 10, 20, 'b) 2,13',
+                      [('HNO₂', C_HNO2)] * 4 + [('Na⁺', C_NA), ('Cl⁻', C_CL), ('NO₂⁻', C_NO2), ('H₃O⁺', C_H3O), ('HNO₂', C_HNO2)],
+                      ['10 NO₂⁻ se comen', 'los 10 H₃O⁺: no sobra nada'], ['Queda HNO₂ solo:', 'ácido débil en 120 mL', '→ pH 2,13'])
+
+
+def L54_4():
+    return _esc_punto(4, 'Apartado c · 30,0 mL (15 mmol): sobra NO₂⁻ → tampón', VE, _f54, 40, 10, 30, 'c) 2,84',
+                      [('HNO₂', C_HNO2), ('NO₂⁻', C_NO2), ('HNO₂', C_HNO2), ('HNO₂', C_HNO2), ('NO₂⁻', C_NO2), ('Na⁺', C_NA), ('Cl⁻', C_CL), ('HNO₂', C_HNO2), ('Na⁺', C_NA)],
+                      ['10 HNO₂ formados', 'y sobran 5 NO₂⁻'], ['Ácido + su base:', 'TAMPÓN', '→ H-H: pH 2,84'])
+
+
+D['P10-54_L1'] = L54_1
+D['P10-54_L2'] = L54_2
+D['P10-54_L3'] = L54_3
+D['P10-54_L4'] = L54_4
 
 
 

@@ -478,33 +478,76 @@ $$5{,}00 = 4{,}76 + \log\dfrac{75 - z}{z}$$
 
 ### Los detalles del enunciado
 
-- **«100,0 mL de HCl 0,100 M»**: 10 mmol de H₃O⁺ en el matraz.
-- **«nitrito sódico 0,500 M»**: el valorante es una **base débil** (NO₂⁻). Cada mL trae 0,5 mmol.
-- **Equivalencia** a 10/0,500 = **20 mL**.
-- **«pKa(HNO₂) = 3,14»**: Ka = 7,24·10⁻⁴.
+- **«Sobre 100,0 mL de una disolución de HCl 0,100 M»**: lo que hay en el **matraz** es el **ácido fuerte**. El HCl está roto entero (HCl + H₂O → H₃O⁺ + Cl⁻): mmol = 100,0 · 0,100 = **10 mmol de H₃O⁺** (y 10 de Cl⁻, que solo mira).
+- **«se añaden distintos volúmenes de nitrito sódico 0,500 M»**: en la **bureta** va el **NaNO₂**, una sal → se rompe entera: NaNO₂ → Na⁺ + NO₂⁻. El Na⁺ solo mira. El **NO₂⁻** es la base de la pareja **HNO₂/NO₂⁻** → es una **base débil**. Cada mL trae 0,500 mmol de NO₂⁻.
+- **¡Al revés de lo normal!** Hasta ahora, en el matraz había algo débil y en la bureta un fuerte. Aquí en el matraz está el **fuerte** (HCl) y lo que cae es **débil** (NO₂⁻). No pasa nada: hago lo mismo de siempre, tabla de mmol y mirar **qué queda**.
+- **«Calcula el pH cuando se han añadido: a) 10,0 mL, b) 20,0 mL, c) 30,0 mL»**: tres momentos.
+- **«Supón volúmenes aditivos»**: V del matraz = 100,0 + lo echado (aquí sí hace falta: en a y b calculo concentraciones).
+- **«pKa(HNO₂) = 3,14»**: Ka = 10⁻³·¹⁴ = **7,24·10⁻⁴**.
 
-**Datos:** 10 mmol H₃O⁺ · NO₂⁻ 0,500 M · pKa 3,14. **Me piden:** pH a 10, 20 y 30 mL.
+**Datos:** 10 mmol H₃O⁺ en 100,0 mL · NaNO₂ 0,500 M · pKa 3,14. **Me piden:** el pH a 10, 20 y 30 mL.
 
-**¿Qué pasa? Momento a momento:**
-- **10 mL:** 5 mmol de NO₂⁻ se comen 5 de H₃O⁺: **sobra HCl** (5 mmol) y manda él.
-- **20 mL:** equivalencia: solo HNO₂ (10 mmol) en 120 mL: ácido débil.
-- **30 mL:** sobra NO₂⁻ (5 mmol) con 10 de HNO₂: tampón.
+**Antes de nada: ¿qué pasa cuando cae el NO₂⁻?** En el matraz hay H₃O⁺ (un ácido fuerte). El NO₂⁻ le coge el H, **del todo**:
 
 **Reacción** NO₂⁻ + H₃O⁺ → HNO₂ + H₂O
 
-**Lo que vamos a hacer:** Exceso de fuerte (①). Ácido débil (②). Tampón (③).
+¿Cuándo se acaba el H₃O⁺? Cuando he echado 10 mmol de NO₂⁻: 10 / 0,500 = **20 mL** (la equivalencia).
+
+| Apartado | V (mL) | mmol NO₂⁻ echados | Qué queda en el matraz | Cómo saco el pH |
+|---|---|---|---|---|
+| **a** | 10,0 | 5 | sobra H₃O⁺ (fuerte) + HNO₂ | manda el fuerte: [H₃O⁺] directo |
+| **b** | 20,0 | 10 | solo HNO₂ | ácido débil solo (tabla con x) |
+| **c** | 30,0 | 15 | HNO₂ + sobra NO₂⁻ | tampón: H-H |
+
+**Lo que vamos a hacer:**
+- a) tabla (①), el H₃O⁺ que sobra y su concentración (②).
+- b) tabla (③), el HNO₂ y su concentración (④), la tabla con x y la ecuación de 2.º grado (⑤).
+- c) tabla (⑥) y H-H (⑦).
 
 [[PLAN
-10 mL: 5 mmol H₃O⁺ sobran --[① ÷ 110 mL]--> !1,34
-20 mL: 10 mmol HNO₂ / 120 mL --[② 2.º grado]--> !2,13
-30 mL: 10 HNO₂ + 5 NO₂⁻ --[③ H-H]--> !2,84
+a) 10 H₃O⁺ + 5 NO₂⁻ --[① tabla]--> sobran 5 H₃O⁺ --[② ÷ 110 mL]--> 0,0455 M --[−log]--> !1,34
+b) 10 H₃O⁺ + 10 NO₂⁻ --[③ tabla]--> 10 HNO₂ --[④ ÷ 120 mL]--> 0,0833 M --[⑤ Ka, 2.º grado]--> !2,13
+c) 10 H₃O⁺ + 15 NO₂⁻ --[⑥ tabla]--> 10 HNO₂ · 5 NO₂⁻ --[⑦ H-H]--> !2,84
 ]]
 
-**① 10 mL:** entran 10 · 0,500 = 5 mmol de NO₂⁻, que se comen 5 de los 10 H₃O⁺ → sobran 5 mmol de H₃O⁺ en 100 + 10 = 110 mL → [H₃O⁺] = 5/110 = 0,0455 M → **pH 1,34** (el HNO₂ formado apenas aporta).
+#### 🧪 Paso 0 · El montaje al revés
 
-**② 20 mL** (c = 10/120 = 0,0833 M; 100·Ka = 0,072 ≈ c → 2.º grado)
+[[IMG img/t10_P10-54_L1.svg 100%]]
 
-Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
+#### 🧪 Apartado a · 10,0 mL de NaNO₂
+
+[[IMG img/t10_P10-54_L2.svg 100%]]
+
+**① La tabla.** 10,0 mL · 0,500 M = **5 mmol de NO₂⁻**:
+
+| | NO₂⁻ | H₃O⁺ | HNO₂ |
+|---|---|---|---|
+| Antes (mmol) | 5 | 10 | 0 |
+| Reacciona | −5 | −5 | +5 |
+| **Después** | **0** | **5** | **5** |
+
+**② Sobra ácido fuerte.** Quedan 5 mmol de H₃O⁺ (del HCl) y 5 de HNO₂. El que manda es el **fuerte**: el HNO₂ es débil y, con tanto H₃O⁺ ya en el agua, casi no se rompe (no le aporta casi nada). Así que:
+1. Volumen: 100,0 + 10,0 = **110 mL**.
+2. [H₃O⁺] = 5 / 110 = **0,0455 M**.
+3. pH = −log(0,0455) = **1,34**.
+
+**¿Tiene sentido?** He gastado la mitad del ácido fuerte, y además lo he diluido: el pH sube un poco desde el inicial (HCl 0,100 M → pH 1,00) ✔. (El profesor da 1,35; la diferencia es de redondeo.)
+
+#### 🧪 Apartado b · 20,0 mL: la equivalencia
+
+[[IMG img/t10_P10-54_L3.svg 100%]]
+
+**③ La tabla.** 20,0 mL · 0,500 M = **10 mmol de NO₂⁻**:
+
+| | NO₂⁻ | H₃O⁺ | HNO₂ |
+|---|---|---|---|
+| Antes (mmol) | 10 | 10 | 0 |
+| Reacciona | −10 | −10 | +10 |
+| **Después** | **0** | **0** | **10** |
+
+**④ Solo queda HNO₂**, un ácido débil: 10 mmol en 100,0 + 20,0 = 120 mL → c = 10/120 = **0,0833 M**.
+
+**⑤ Ácido débil solo** (como el 10.1 del profesor):
 
 **Reacción** HNO₂ + H₂O ⇌ NO₂⁻ + H₃O⁺
 
@@ -514,22 +557,52 @@ Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
 | Cambio | −x | +x | +x |
 | **Equilibrio** | **0,0833 − x** | **x** | **x** |
 
-$$K_a = \dfrac{[\text{NO}_{2}^{-}]\cdot[\text{H}_{3}\text{O}^{+}]}{[\text{HNO}_{2}]} = \dfrac{x\cdot x}{0{,}0833 - x}$$
+$$K_a = \dfrac{[\text{NO}_{2}^{-}]\cdot[\text{H}_{3}\text{O}^{+}]}{[\text{HNO}_{2}]} = \dfrac{x\cdot x}{0{,}0833 - x} = 7{,}24\cdot10^{-4}$$
 
-**¿Puedo quitar la x de «0,0833 − x»?** No. 100·Ka = 0,0724 no es mucho menor que c = 0,0833: se rompe bastante y la x no se puede despreciar. Me quedo con la ecuación entera: paso el (0,0833 − x) multiplicando, x² = Ka·(0,0833 − x) = Ka·0,0833 − Ka·x, y lo paso todo a un lado: x² + Ka·x − Ka·0,0833 = 0. Es de 2.º grado (a = 1, b = Ka, y el número suelto −Ka·0,0833); con la fórmula x = [−b + √(b² − 4·a·(número suelto))]/2 (me quedo con el +, porque con el − la x saldría negativa):
+**¿Puedo quitar la x?** La regla: c > 100·Ka. 100·Ka = 0,0724, y c = 0,0833: se cumple **por los pelos**. El HNO₂ es un ácido débil «bastante fuerte» (Ka grande) y se rompe un 9 %. El profesor aquí **no la quita**: resuelve la ecuación entera. Lo hago así, paso a paso:
+1. Paso el (0,0833 − x) multiplicando: x² = 7,24·10⁻⁴ · (0,0833 − x).
+2. Reparto: x² = 6,03·10⁻⁵ − 7,24·10⁻⁴·x.
+3. Lo paso todo a la izquierda: **x² + 7,24·10⁻⁴·x − 6,03·10⁻⁵ = 0**. Es de 2.º grado con a = 1, b = 7,24·10⁻⁴ y el número suelto = −6,03·10⁻⁵.
+4. Fórmula: x = [−b + √(b² − 4·a·(número suelto))] / 2a (me quedo con el +: con el − la x saldría negativa).
+5. Dentro de la raíz: b² = 5,24·10⁻⁷; −4·a·(número suelto) = −4 · 1 · (−6,03·10⁻⁵) = 4 · 6,03·10⁻⁵ = 2,41·10⁻⁴; suma = **2,42·10⁻⁴** → raíz = **0,01555**.
+6. x = (−0,000724 + 0,01555) / 2 = 0,01483 / 2 = **7,41·10⁻³ M** = [H₃O⁺].
+7. pH = −log(7,41·10⁻³) = **2,13**.
 
-$$x = \dfrac{-7{,}24\cdot10^{-4} + \sqrt{(7{,}24\cdot10^{-4})^2 + 4\cdot7{,}24\cdot10^{-4}\cdot0{,}0833}}{2} = 7{,}4\cdot10^{-3}\ \text{M} \Rightarrow \text{pH} = 2{,}13$$
+$$x = \dfrac{-7{,}24\cdot10^{-4} + \sqrt{(7{,}24\cdot10^{-4})^2 + 4\cdot6{,}03\cdot10^{-5}}}{2} = 7{,}41\cdot10^{-3}\ \text{M} \Rightarrow \text{pH} = 2{,}13$$
 
-La x es el **[H₃O⁺]**, así que pH = −log x.
+(Si hubiera quitado la x: x = √(7,24·10⁻⁴ · 0,0833) = 7,77·10⁻³ → pH 2,11. Casi lo mismo.)
 
-**③ 30 mL** (entran 30 · 0,500 = 15 mmol de NO₂⁻: 10 se gastan con los 10 H₃O⁺ y forman 10 de HNO₂; sobran 15 − 10 = 5 de NO₂⁻)
+**¿Tiene sentido?** En la equivalencia de esta valoración no queda base: queda un **ácido** (HNO₂) → pH ácido, por debajo de 7 ✔. (Es como valorar una base débil con un ácido fuerte: la equivalencia cae en zona ácida.)
 
-$$\text{pH} = 3{,}14 + \log\dfrac{5}{10} = 2{,}84$$
+#### 🧪 Apartado c · 30,0 mL: me paso
 
-RESULTADO: **a) 1,34 (exceso de HCl; el profesor, 1,35) · b) 2,13 (equivalencia) · c) 2,84 (tampón)**
+[[IMG img/t10_P10-54_L4.svg 100%]]
+
+**⑥ La tabla.** 30,0 mL · 0,500 M = **15 mmol de NO₂⁻**:
+
+| | NO₂⁻ | H₃O⁺ | HNO₂ |
+|---|---|---|---|
+| Antes (mmol) | 15 | 10 | 0 |
+| Reacciona | −10 | −10 | +10 |
+| **Después** | **5** | **0** | **10** |
+
+Ahora se acaba el H₃O⁺ (10) y **sobra NO₂⁻** (5). Quedan HNO₂ (ácido) y NO₂⁻ (su base) → **tampón**.
+
+**⑦ H-H** (base = NO₂⁻ arriba, ácido = HNO₂ abajo):
+
+$$\text{pH} = 3{,}14 + \log\dfrac{5}{10}$$
+
+1. 5/10 = **0,5**.
+2. log 0,5 = **−0,30**.
+3. pH = 3,14 − 0,30 = **2,84**.
+
+**¿Tiene sentido?** Más ácido (10) que base (5) → pH por debajo del pKa (3,14) ✔. Y la curva sube muy poco en todo el recorrido (de 1 a 3): como lo que echo es una base **débil**, nunca llega a pH básico.
+
+**Resultado: a) pH 1,34 (sobra HCl) · b) pH 2,13 (equivalencia: HNO₂ solo) · c) pH 2,84 (tampón)** (el profesor: 1,35 · 2,13 · 2,84 ✔).
 
 **Lo que tienes que llevarte:**
 - **Da igual quién valore a quién**: tabla de mmol y mirar **qué queda**.
+- Si lo que sobra es un **fuerte**, manda él: su concentración directa (el débil no aporta casi nada).
 
 ##### P10-55 · 1ª convocatoria, 11 de enero de 2024 (ej. 5) · NaH₂PO₄ con NaOH 1,00 M
 
