@@ -161,23 +161,23 @@ RESULTADO: **≈ 21 µL de B 0,10 M** (el profesor da 23 µL ⚠️: con estos d
 - **a) «pH mínimo al que precipita… 0,075 M en Al³⁺»**: por debajo no precipita; a ese pH empieza.
 - **b) «[Al³⁺] = 0,075 M y [CH₃COOH] = 1,00 M»**: en el vaso hay ácido acético (pH ≈ 2,4, no precipita).
 - **«cantidad máxima de CH₃COONa que se puede añadir»**: al echar acetato se forma un **tampón** acético/acetato y el pH **sube**. El máximo es el que lleva el pH justo al del apartado a).
-- **«250,0 mL», «volumen constante»**: [AcO⁻] × 0,2500 L = mol de AcONa.
+- **«250,0 mL», «volumen constante»**: [CH₃COO⁻] × 0,2500 L = mol de CH₃COONa.
 - **pKa = 4,74** (2024) o Ka = 1,8·10⁻⁵ (2012): da lo mismo.
 
-**Datos:** [Al³⁺] = 0,075 M · Kps = 1,3·10⁻³³ · [AcOH] = 1,00 M · pKa = 4,74 · V = 250,0 mL · M = 82,03 g/mol. **Me piden:** a) pH; b) g de AcONa.
+**Datos:** [Al³⁺] = 0,075 M · Kps = 1,3·10⁻³³ · [CH₃COOH] = 1,00 M · pKa = 4,74 · V = 250,0 mL · M = 82,03 g/mol. **Me piden:** a) pH; b) g de CH₃COONa.
 
 **¿Qué pasa? Momento a momento:**
 - **Momento 1:** Al³⁺ en ácido acético 1,00 M: pH ≈ 2,4, muy poco OH⁻: no precipita.
-- **Momento 2:** echo AcONa: se forma el tampón AcOH/AcO⁻ y el pH sube.
+- **Momento 2:** echo CH₃COONa: se forma el tampón CH₃COOH/CH₃COO⁻ y el pH sube.
 - **Momento 3:** cuando el pH llega a 3,41, el OH⁻ es justo el que pide la Kps: empieza el Al(OH)₃. Ese es el máximo de acetato.
 
 **Reacción** Al(OH)₃ (s) ⇌ Al³⁺ + 3 OH⁻ · CH₃COOH + H₂O ⇌ CH₃COO⁻ + H₃O⁺
 
-**Lo que vamos a hacer:** [OH⁻] con la Kps (①) → pH (②). Henderson-Hasselbalch al revés: el [AcO⁻] que da ese pH (③). A gramos (④).
+**Lo que vamos a hacer:** [OH⁻] con la Kps (①) → pH (②). Henderson-Hasselbalch al revés: el [CH₃COO⁻] que da ese pH (③). A gramos (④).
 
 [[PLAN
 [Al³⁺] = 0,075 --[① ∛(Kps/[Al³⁺])]--> [OH⁻] = 2,59·10⁻¹¹ --[② pOH, 14 − pOH]--> !pH = 3,41
-pH = 3,41 --[③ Henderson: [AcO⁻] = Ka·[AcOH]/[H₃O⁺]]--> [AcO⁻] = 0,047 M --[④ × 0,2500 L × 82,03]--> !g de AcONa
+pH = 3,41 --[③ Henderson: [CH₃COO⁻] = Ka·[CH₃COOH]/[H₃O⁺]]--> [CH₃COO⁻] = 0,047 M --[④ × 0,2500 L × 82,03]--> !g de CH₃COONa
 ]]
 
 **① El OH⁻ para que empiece**
@@ -188,9 +188,9 @@ $$[\text{OH}^-] = \sqrt[3]{\dfrac{1{,}3\cdot 10^{-33}}{0{,}075}} = 2{,}59\cdot 1
 
 **③ El acetato que da ese pH** ([H₃O⁺] = 10⁻³·⁴¹ = 3,86·10⁻⁴ M; Ka = 1,82·10⁻⁵)
 
-$$K_a = \dfrac{[\text{AcO}^-][\text{H}_3\text{O}^+]}{[\text{AcOH}]} \quad\Rightarrow\quad [\text{AcO}^-] = \dfrac{1{,}82\cdot 10^{-5}\cdot 1{,}00}{3{,}86\cdot 10^{-4}} = 0{,}047\ \text{M}$$
+$$K_a = \dfrac{[\text{CH}_3\text{COO}^-][\text{H}_3\text{O}^+]}{[\text{CH}_3\text{COOH}]} \quad\Rightarrow\quad [\text{CH}_3\text{COO}^-] = \dfrac{1{,}82\cdot 10^{-5}\cdot 1{,}00}{3{,}86\cdot 10^{-4}} = 0{,}047\ \text{M}$$
 
-(Es lo mismo que pH = pKa + log([AcO⁻]/[AcOH]) despejado.)
+(Es lo mismo que pH = pKa + log([CH₃COO⁻]/[CH₃COOH]) despejado.)
 
 **④ Gramos**
 
@@ -271,7 +271,7 @@ RESULTADO: **a) pH 9,43 (precipita el Cd(OH)₂) · b) queda el 0,063 % del Cd²
 - **«disolución reguladora… 0,100 M en ácido acético y 0,500 M en acetato sódico»**: un tampón: **fija el pH**. Aunque se disuelva Mn(OH)₂ (que aporta OH⁻), el tampón se lo come y el pH no cambia ⚠️.
 - **Kps = 1,9·10⁻¹³ · pKa = 4,74**.
 
-**Datos:** [AcOH] = 0,100 M · [AcO⁻] = 0,500 M · pKa = 4,74 · Kps = 1,9·10⁻¹³. **Me piden:** s en g/L.
+**Datos:** [CH₃COOH] = 0,100 M · [CH₃COO⁻] = 0,500 M · pKa = 4,74 · Kps = 1,9·10⁻¹³. **Me piden:** s en g/L.
 
 **¿Qué pasa? Momento a momento:**
 - **Momento 1:** el tampón tiene un pH de 5,44: casi no hay OH⁻.

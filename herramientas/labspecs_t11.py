@@ -12,6 +12,32 @@ D = {}
 BLANCO, AMAR, GRIS, MARRON = '#f4f4f4', '#f3d34a', '#cfd4d8', '#b5652b'
 
 
+def _rx(t):
+    return max(11, 3 + (3.3 if len(t) <= 7 else 2.85) * len(t))
+
+
+def ion_i(x, y, t, rol):
+    f, s, tc = ION.get(rol, ION['n'])
+    fs = 9 if len(t) <= 7 else 8
+    return (f"<ellipse cx='{x}' cy='{y}' rx='{_rx(t):.1f}' ry='10' fill='{f}' stroke='{s}' stroke-width='1'/>"
+            f"<text x='{x}' y='{y+3.5}' text-anchor='middle' font-size='{fs}' font-weight='bold' fill='{tc}' {FONT}>{esc(t)}</text>")
+
+
+def _filas(w, items, seed=1):
+    """Coloca TODAS las bolitas en filas, cada una con su ancho."""
+    bolas = [(s, r) for s, n, r in items for _ in range(n)]
+    random.Random(seed).shuffle(bolas)
+    filas, fila, ancho = [], [], 0
+    for s, r in bolas:
+        bw = 2 * _rx(s) + 5
+        if fila and ancho + bw > w - 14:
+            filas.append(fila); fila, ancho = [], 0
+        fila.append((s, r, bw)); ancho += bw
+    if fila:
+        filas.append(fila)
+    return filas
+
+
 def vaso_p(x, y, w, h, items, pp=None, liq='agua', seed=1):
     """Vaso con iones y, si pp = (texto, color, alto), un sólido en el fondo."""
     hp = pp[2] if pp and len(pp) > 2 else (24 if pp else 0)
@@ -21,22 +47,20 @@ def vaso_p(x, y, w, h, items, pp=None, liq='agua', seed=1):
         yb = y + h - 3
         o.append(f"<path d='M{x+9} {yb} Q{x+w*.25} {yb-hp*1.1} {x+w/2} {yb-hp} Q{x+w*.75} {yb-hp*1.1} {x+w-9} {yb} Z' fill='{pp[1]}' stroke='#777' stroke-width='1'/>")
         o.append(t(x + w / 2, yb - hp / 2 + 3, pp[0], 9.5, 'bold', '#333'))
-    lmax = max([len(s) for s, n, r in items if n] or [2])
-    cw, ch = max(30, 6.6 * lmax + 12), 23
-    cols, rows = max(1, int((w - 12) // cw)), max(1, int((h - 26 - hp) // ch))
-    cells = [(i, j) for j in range(rows) for i in range(cols)]
-    rnd = random.Random(seed)
-    rnd.shuffle(cells)
-    k = 0
-    for s, n, r in items:
-        for _ in range(n):
-            if k >= len(cells):
-                break
-            i, j = cells[k]
-            k += 1
-            cx = x + 6 + cw / 2 + i * cw + rnd.uniform(-2, 2) + ((w - 12) - cols * cw) / 2
-            cy = y + 20 + ch / 2 + j * ch + rnd.uniform(-1.5, 1.5)
-            o.append(ion(round(cx, 1), round(cy, 1), s, r))
+    filas = _filas(w, items, seed)
+    if filas:
+        rnd = random.Random(seed + 7)
+        ch = min(23, (h - 26 - hp) / len(filas))
+        y0 = y + 20 + ((h - 26 - hp) - ch * len(filas)) / 2
+        for j, fila in enumerate(filas):
+            ancho = sum(bw for _, _, bw in fila)
+            sep = ((w - 14) - ancho) / (len(fila) + 1)
+            cx = x + 7 + sep
+            for s_, r, bw in fila:
+                px = cx + bw / 2 + rnd.uniform(-min(2, sep / 3), min(2, sep / 3))
+                py = y0 + ch / 2 + j * ch + rnd.uniform(-1.5, 1.5)
+                o.append(ion_i(round(px, 1), round(py, 1), s_, r))
+                cx += bw + sep
     return ''.join(o)
 
 
@@ -51,6 +75,10 @@ def peli(frames, titulo=None, w=None, h=150, etiquetas=None, caja_final=None, co
             o.append(t(FW / 2, 20 + 16 * q, l, 12, 'bold', MO if q == 0 else '#333'))
         y0 = 16 * len(titulo.split('|')) + 10
     top = y0 + 40
+    def _hp(fr):
+        pp = fr[3] if len(fr) > 3 else None
+        return pp[2] if pp and len(pp) > 2 else (24 if pp else 0)
+    h = max([h] + [len(_filas(w, fr[1], seed + i)) * 23 + 30 + _hp(fr) for i, fr in enumerate(frames)])
     for i, fr in enumerate(frames):
         tit, items, pies = fr[:3]
         pp = fr[3] if len(fr) > 3 else None
@@ -64,8 +92,15 @@ def peli(frames, titulo=None, w=None, h=150, etiquetas=None, caja_final=None, co
             o.append(flechita(ax, top + h / 2, ax + gap - 10, top + h / 2))
             if etiquetas and etiquetas[i]:
                 ls = etiquetas[i].split('|')
+                if any(len(l) * 0.64 * 8 > gap + 2 for l in ls):
+                    ls = [p.strip() for l in ls for p in (l.replace('→', '→|').split('|') if '→' in l else [l]) if p.strip()]
+                if any(len(l) * 0.64 * 8 > gap + 2 for l in ls):
+                    ls = [x for l in ls for x in (l.replace(' + ', ' +|').split('|') if len(l) * 0.64 * 8 > gap + 2 else [l])]
+                fs = 10
+                while fs > 7 and any(len(l) * 0.64 * fs > gap + 2 for l in ls):
+                    fs -= 0.5
                 for q, l in enumerate(ls):
-                    o.append(t(ax + (gap - 5) / 2, top + h / 2 - 10 - 13 * (len(ls) - 1 - q), l, 10, 'bold', MO))
+                    o.append(t(ax + (gap - 5) / 2, top + h / 2 - 10 - (fs + 3) * (len(ls) - 1 - q), l, fs, 'bold', MO))
     yb = top + h + 14 + 15 * max(len(f[2]) for f in frames)
     if ley:
         o.append(leyenda(40, yb + 6))
@@ -306,11 +341,11 @@ D['P11-11'] = P([('FeCl₂ 1,0·10⁻⁴ M', [('Fe²⁺', 2, 'r'), ('Cl⁻', 4, 
                 titulo='P11-11 · ¿Cuánta base débil para que EMPIECE a precipitar Fe(OH)₂?', etiquetas=['+ B', '+ B'],
                 caja_final=['Kps → [OH⁻] que hace falta → con Kb, cuánta B da ese OH⁻ → microlitros.'])
 
-D['P11-12'] = P([('Al³⁺ 0,075 M + AcOH 1,00 M', [('Al³⁺', 3, 'r'), ('AcOH', 5, 'n'), ('H₃O⁺', 1, 'p')], ['pH ≈ 2,4: no precipita']),
-                 ('Echo AcONa', [('Al³⁺', 3, 'r'), ('AcOH', 5, 'n'), ('AcO⁻', 2, 'p'), ('Na⁺', 2, 'e')], ['tampón AcOH/AcO⁻', 'el pH sube']),
-                 ('Justo pH = 3,41', [('Al³⁺', 3, 'r'), ('AcOH', 5, 'n'), ('AcO⁻', 3, 'p'), ('Na⁺', 3, 'e')], ['[AcO⁻] = 0,047 M', 'empieza Al(OH)₃'], ('Al(OH)₃', BLANCO, 8))],
-                titulo='P11-12 · ¿Cuánto acetato puedo echar antes de que precipite Al(OH)₃?', etiquetas=['+ AcO⁻', '+ AcO⁻'],
-                caja_final=['Kps → [OH⁻] máximo → pH máximo (3,41) → Henderson-Hasselbalch → [AcO⁻] máximo → 0,96 g.'])
+D['P11-12'] = P([('Al³⁺ 0,075 M + CH₃COOH 1,00 M', [('Al³⁺', 3, 'r'), ('CH₃COOH', 5, 'n'), ('H₃O⁺', 1, 'p')], ['pH ≈ 2,4: no precipita']),
+                 ('Echo CH₃COONa', [('Al³⁺', 3, 'r'), ('CH₃COOH', 5, 'n'), ('CH₃COO⁻', 2, 'p'), ('Na⁺', 2, 'e')], ['tampón CH₃COOH/CH₃COO⁻', 'el pH sube']),
+                 ('Justo pH = 3,41', [('Al³⁺', 3, 'r'), ('CH₃COOH', 5, 'n'), ('CH₃COO⁻', 3, 'p'), ('Na⁺', 3, 'e')], ['[CH₃COO⁻] = 0,047 M', 'empieza Al(OH)₃'], ('Al(OH)₃', BLANCO, 8))],
+                titulo='P11-12 · ¿Cuánto acetato puedo echar antes de que precipite Al(OH)₃?', etiquetas=['+ CH₃COO⁻', '+ CH₃COO⁻'],
+                caja_final=['Kps → [OH⁻] máximo → pH máximo (3,41) → Henderson-Hasselbalch → [CH₃COO⁻] máximo → 0,96 g.'])
 
 
 def _cdmg(num, caja_txt):
@@ -326,9 +361,9 @@ D['P11-13'] = _cdmg('P11-13', ['Subo el pH justo hasta antes de que empiece el M
                                 'Ese pH lo fijo con un tampón NH₃/NH₄⁺ (pKa 9,26): 597 mL de NH₃ + 403 mL de NH₄Cl.'])
 D['P11-18'] = _cdmg('P11-18', ['Subo el pH justo hasta antes de que empiece el Mg(OH)₂: pH 9,4. Ahí del Cd²⁺ queda solo un 0,06 %.'])
 
-D['P11-14'] = P([('Tampón AcOH 0,100 / AcO⁻ 0,500', [('AcOH', 2, 'n'), ('AcO⁻', 6, 'p'), ('Na⁺', 6, 'e')], ['pH = 5,44', '[OH⁻] = 2,7·10⁻⁹ M']),
-                 ('Echo Mn(OH)₂', [('AcOH', 2, 'n'), ('AcO⁻', 6, 'p'), ('Na⁺', 6, 'e')], ['¿cuánto se disuelve?'], ('Mn(OH)₂', '#e8d9c8', 22)),
-                 ('Se disuelve todo', [('AcOH', 2, 'n'), ('AcO⁻', 6, 'p'), ('Na⁺', 6, 'e'), ('Mn²⁺', 3, 'p')], ['s = Kps/[OH⁻]² = 2,5·10⁴ M', '¡no hay límite real!'])],
+D['P11-14'] = P([('Tampón CH₃COOH 0,100 / CH₃COO⁻ 0,500', [('CH₃COOH', 2, 'n'), ('CH₃COO⁻', 6, 'p'), ('Na⁺', 6, 'e')], ['pH = 5,44', '[OH⁻] = 2,7·10⁻⁹ M']),
+                 ('Echo Mn(OH)₂', [('CH₃COOH', 2, 'n'), ('CH₃COO⁻', 6, 'p'), ('Na⁺', 6, 'e')], ['¿cuánto se disuelve?'], ('Mn(OH)₂', '#e8d9c8', 22)),
+                 ('Se disuelve todo', [('CH₃COOH', 2, 'n'), ('CH₃COO⁻', 6, 'p'), ('Na⁺', 6, 'e'), ('Mn²⁺', 3, 'p')], ['s = Kps/[OH⁻]² = 2,5·10⁴ M', '¡no hay límite real!'])],
                 titulo='P11-14 · Mn(OH)₂ en un tampón ácido', etiquetas=['+ Mn(OH)₂', ''],
                 caja_final=['Con tan poco OH⁻, el Mn(OH)₂ «podría» disolverse 2,5·10⁴ M: en la práctica, se disuelve todo.'])
 

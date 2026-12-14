@@ -50,6 +50,17 @@ Empieza por el **Paso 0 del Tipo A**: te cuenta desde cero qué pasa en el vaso 
    - **Resolución** flecha a flecha (①, ②…), cada paso diciendo **qué estoy haciendo y por qué**.
    - **Resultado** y **lo que tienes que llevarte**.
 
+### Las fórmulas van siempre completas
+
+Como en el Tema 10, cada sustancia va con su **fórmula completa**, sin abreviaturas. En los **recortes del profesor** puede salir alguna abreviada; la única que cambia en este tema es la del acetato:
+
+| Nombre | En el recorte del profesor | Aquí |
+|---|---|---|
+| ácido acético | AcOH, HAc | CH₃COOH |
+| acetato (y acetato sódico) | AcO⁻, Ac⁻ (AcONa) | CH₃COO⁻ (CH₃COONa) |
+
+Las letras **M** (un metal cualquiera), **X** (un anión cualquiera) y **HA, A⁻** solo se usan en la teoría, para un caso cualquiera, nunca para una sustancia concreta.
+
 ## Índice del tema y recuento
 
 ### Dónde está cada trozo de teoría
