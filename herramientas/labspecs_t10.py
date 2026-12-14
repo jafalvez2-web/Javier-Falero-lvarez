@@ -2863,6 +2863,49 @@ def L56_6():
 
 for _k, _f in enumerate((L56_1, L56_2, L56_3, L56_4, L56_5, L56_6), 1):
     D[f'P10-56_L{_k}'] = _f
+OX2, OX1, OX0 = 'H₂C₂O₄', 'HC₂O₄⁻', 'C₂O₄²⁻'
+_f57 = lambda V: ph_exacto(0.15 * V / (100 + V), 0, [(10 / (100 + V), [1.25, 4.27], 0)])
+
+
+def L57_1():
+    return _montaje(1, 'Paso 0 · El montaje: NaOH 0,1500 M en la bureta, el ácido oxálico en el matraz', AZ,
+                    'NaOH 0,1500 M', AZ, '100,0 mL de H₂C₂O₄ 0,1000 M = 10 mmol', RO,
+                    ['Ácido oxálico: HOOC–COOH', '(dos –COOH → dos H: diprótico).', 'pKa1 = 1,25: ¡el 1.er H se va', 'con muchísima facilidad!'],
+                    ['10 mmol ÷ 0,1500 M = 66,7 mL por H:', '1.ª equivalencia a 66,7 mL,', '2.ª a 133,3 mL.'])
+
+
+def L57_2():
+    return _esc_punto(2, 'Punto ① · V = 0: el oxálico solo (¡se rompe la mitad!)', RO, _f57, 160, 40, 0, '① 1,28',
+                      [(OX2, C_H2SU), (OX1, C_HSU), ('H₃O⁺', C_H3O), (OX2, C_H2SU), (OX1, C_HSU), ('H₃O⁺', C_H3O), (OX2, C_H2SU), (OX1, C_HSU), ('H₃O⁺', C_H3O)],
+                      ['Ácido débil, pero', 'casi fuerte: Ka1 = 0,056'], ['Se rompe un 52 %:', 'NO se puede quitar la x', '→ 2.º grado → pH 1,28'])
+
+
+def L57_3():
+    return _esc_punto(3, 'Punto ② · V = 33,3 mL (5 mmol de OH⁻): la mitad del 1.er H', NA, _f57, 160, 40, 33.3, '② 1,25 (H-H)',
+                      [(OX2, C_H2SU), (OX1, C_HSU), (OX2, C_H2SU), (OX1, C_HSU), ('Na⁺', C_NA), (OX1, C_HSU), (OX2, C_H2SU), (OX1, C_HSU), ('H₃O⁺', C_H3O)],
+                      ['5 OH⁻ quitan 5', 'primeros H'], ['H-H: pH = pKa1 = 1,25', '⚠️ el punto rojo (exacto)', 'sale más alto: 1,72'])
+
+
+def L57_4():
+    return _esc_punto(4, 'Punto ③ · V = 66,7 mL (10 mmol de OH⁻): solo HC₂O₄⁻', NA, _f57, 160, 40, 66.7, '③ 2,76',
+                      [(OX1, C_HSU)] * 5 + [('Na⁺', C_NA)] * 2 + [(OX1, C_HSU)] * 2,
+                      ['10 OH⁻ quitan', 'todos los 1.os H'], ['Anfótero solo', '→ (1,25 + 4,27)/2', '= 2,76'])
+
+
+def L57_5():
+    return _esc_punto(5, 'Punto ④ · V = 100 mL (15 mmol de OH⁻): la mitad del 2.º H', VE, _f57, 160, 40, 100, '④ 4,27',
+                      [(OX1, C_HSU), (OX0, C_SU), (OX1, C_HSU), (OX0, C_SU), ('Na⁺', C_NA), (OX1, C_HSU), (OX0, C_SU), ('Na⁺', C_NA)],
+                      ['10 para los 1.os H;', '5 para los 2.os'], ['5 HC₂O₄⁻ y 5 C₂O₄²⁻', '→ pH = pKa2 = 4,27'])
+
+
+def L57_6():
+    return _esc_punto(6, 'Punto ⑤ · V = 133,3 mL (20 mmol de OH⁻): solo C₂O₄²⁻', AZ, _f57, 160, 40, 133.33, '⑤ 8,45',
+                      [(OX0, C_SU)] * 4 + [('Na⁺', C_NA)] * 2 + [(OX0, C_SU), (OX1, C_HSU), ('OH⁻', C_OH)],
+                      ['Se han ido los dos H:', '10 C₂O₄²⁻ en 233,3 mL'], ['Base débil sola', '(Kb = Kw/Ka2)', '→ pH 8,45'])
+
+
+for _k, _f in enumerate((L57_1, L57_2, L57_3, L57_4, L57_5, L57_6), 1):
+    D[f'P10-57_L{_k}'] = _f
 
 
 

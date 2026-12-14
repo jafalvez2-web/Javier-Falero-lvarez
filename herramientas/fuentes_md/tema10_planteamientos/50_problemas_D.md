@@ -943,51 +943,135 @@ $$[\text{OH}^-] = \sqrt{3{,}98\cdot10^{-9}\cdot0{,}0500} = 1{,}41\cdot10^{-5}\ \
 
 ### Los detalles del enunciado
 
-- **«100,0 mL de ácido oxálico 0,1000 M»**: 10 mmol de diprótico.
-- **«NaOH 0,1500 M»**: V_eq1 = 10/0,150 = **66,7 mL**, V_eq2 = **133,3 mL**.
-- **«pKa1 = 1,25»**: ¡muy ácido! El inicio va por **2.º grado** (100·Ka1 = 5,6 ≫ 0,1).
+- **«Se quiere dibujar la curva de valoración de 100,0 mL de una disolución de ácido oxálico 0,1000 M»**: en el **matraz**. El ácido oxálico es **HOOC–COOH**: dos –COOH → **diprótico**, **H₂C₂O₄**. mmol = 100,0 · 0,1000 = **10 mmol**.
+- **«con una disolución de NaOH 0,1500 M»**: en la **bureta**, la base fuerte (cada OH⁻ quita un H, del todo).
+- **«Calcula el pH y el volumen añadido de base en los cinco puntos más importantes»**: los cinco de un diprótico (diap. 37-38). El profesor los llama: disolución de partida, disolución reguladora 1, punto de equivalencia 1, disolución reguladora 2 y punto de equivalencia 2.
+- **«pKa1 = 1,25; pKa2 = 4,27»**: ¡ojo al pKa1! 1,25 es **muy bajo**: Ka1 = 10⁻¹·²⁵ = **0,0562**. Es un ácido débil «casi fuerte»: su 1.er H se va con muchísima facilidad. Esto va a cambiar el punto ①.
 
-**Datos:** 10 mmol · pKa 1,25 y 4,27 · NaOH 0,1500 M. **Me piden:** V y pH de los cinco puntos.
+**Datos:** 10 mmol de H₂C₂O₄ en 100,0 mL · pKa1 1,25 · pKa2 4,27 · NaOH 0,1500 M. **Me piden:** V y pH de los cinco puntos.
 
-**¿Qué pasa? Momento a momento:** los cinco puntos de siempre, a 0 · 33,3 · 66,7 · 100 · 133,3 mL.
+**Antes de nada: ¿cuándo se acaba cada H?**
 
-**Reacción** H₂C₂O₄ + OH⁻ → HC₂O₄⁻ + H₂O · HC₂O₄⁻ + OH⁻ → C₂O₄²⁻ + H₂O
+**Reacción** (1.er H) H₂C₂O₄ + OH⁻ → HC₂O₄⁻ + H₂O
 
-**Lo que vamos a hacer:** Inicio por 2.º grado (①). Los del medio (②). 2.ª equivalencia (③).
+**Reacción** (2.º H) HC₂O₄⁻ + OH⁻ → C₂O₄²⁻ + H₂O
+
+1. 1.er H: 10 mmol / 0,1500 M = **66,7 mL** (1.ª equivalencia).
+2. 2.º H: otros 66,7 → **133,3 mL** (2.ª equivalencia).
+3. Las mitades: 66,7/2 = **33,3 mL** y 66,7 + 33,3 = **100,0 mL**.
+
+| Punto | V (mL) | mmol OH⁻ | Qué hay en el matraz | Cómo saco el pH |
+|---|---|---|---|---|
+| **①** partida | 0 | 0 | solo H₂C₂O₄ | ácido débil (¡2.º grado!) |
+| **②** reguladora 1 | 33,3 | 5 | 5 H₂C₂O₄ + 5 HC₂O₄⁻ | mitad y mitad: pKa1 |
+| **③** equivalencia 1 | 66,7 | 10 | 10 HC₂O₄⁻ | anfótero: media de los pKa |
+| **④** reguladora 2 | 100,0 | 15 | 5 HC₂O₄⁻ + 5 C₂O₄²⁻ | mitad y mitad: pKa2 |
+| **⑤** equivalencia 2 | 133,3 | 20 | 10 C₂O₄²⁻ | base débil (Kb = Kw/Ka2) |
+
+**Lo que vamos a hacer:** ① tabla con x y la ecuación de 2.º grado; ② y ④ tabla de mmol + H-H; ③ la media; ⑤ Kb y tabla con x.
 
 [[PLAN
-0,1000 M --[① 2.º grado con Ka1]--> !1,28
-33,3 · 66,7 · 100 mL --[② pKa1 · media · pKa2]--> !1,25 · 2,76 · 4,27
-10 mmol C₂O₄²⁻ / 233,3 mL --[③ Kb]--> !8,45
+10 mmol --[÷ 0,1500 M]--> V_eq1 = 66,7 mL · V_eq2 = 133,3 mL
+① 0,1000 M, Ka1 = 0,0562 --[no quito la x → 2.º grado]--> !① 1,28
+② 33,3 mL · ④ 100,0 mL --[mitad y mitad]--> !② 1,25 · ④ 4,27
+③ 66,7 mL anfótero --[(1,25 + 4,27)/2]--> !③ 2,76
+⑤ 10 mmol C₂O₄²⁻ en 233,3 mL --[Kb = Kw/Ka2 · √(Kb·c)]--> !⑤ 8,45
 ]]
 
-**① Inicio** (Ka1 = 10⁻¹·²⁵ = 0,0562)
+#### 🧪 Paso 0 · El montaje
 
-Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
+[[IMG img/t10_P10-57_L1.svg 100%]]
+
+#### 🧪 Punto ① · V = 0: la disolución de partida
+
+[[IMG img/t10_P10-57_L2.svg 100%]]
+
+Como el profesor (10.1 y 10.3): reacción, tabla y K.
 
 **Reacción** H₂C₂O₄ + H₂O ⇌ HC₂O₄⁻ + H₃O⁺
 
 | | H₂C₂O₄ | HC₂O₄⁻ | H₃O⁺ |
 |---|---|---|---|
-| Inicio (M) | 0,100 | 0 | 0 |
+| Inicio (M) | 0,1000 | 0 | 0 |
 | Cambio | −x | +x | +x |
-| **Equilibrio** | **0,100 − x** | **x** | **x** |
+| **Equilibrio** | **0,1000 − x** | **x** | **x** |
 
-$$K_{a1} = \dfrac{[\text{HC}_{2}\text{O}_{4}^{-}]\cdot[\text{H}_{3}\text{O}^{+}]}{[\text{H}_{2}\text{C}_{2}\text{O}_{4}]} = \dfrac{x\cdot x}{0{,}100 - x}$$
+$$K_{a1} = \dfrac{[\text{HC}_{2}\text{O}_{4}^{-}]\cdot[\text{H}_{3}\text{O}^{+}]}{[\text{H}_{2}\text{C}_{2}\text{O}_{4}]} = \dfrac{x\cdot x}{0{,}1000 - x} = 0{,}0562$$
 
-**¿Puedo quitar la x de «0,100 − x»?** No. 100·Ka1 = 5,62 no es mucho menor que c = 0,100: se rompe bastante y la x no se puede despreciar. Me quedo con la ecuación entera: paso el (0,100 − x) multiplicando, x² = Ka1·(0,100 − x) = Ka1·0,100 − Ka1·x, y lo paso todo a un lado: x² + Ka1·x − Ka1·0,100 = 0. Es de 2.º grado (a = 1, b = Ka1, y el número suelto −Ka1·0,100); con la fórmula x = [−b + √(b² − 4·a·(número suelto))]/2 (me quedo con el +, porque con el − la x saldría negativa):
+**¿Puedo quitar la x?** La regla: c > 100·Ka1. 100·Ka1 = 5,62, y c = 0,1000 es **muchísimo menor** → **NO**. Se rompe tanto que la x no es pequeña: hay que resolver la ecuación entera. Paso a paso:
+1. Paso el (0,1000 − x) multiplicando: x² = 0,0562 · (0,1000 − x).
+2. Reparto: x² = 0,00562 − 0,0562·x.
+3. Todo a la izquierda: **x² + 0,0562·x − 0,00562 = 0** (a = 1, b = 0,0562, número suelto = −0,00562).
+4. Fórmula: x = [−b + √(b² − 4·a·(número suelto))] / 2a (con el +: con el − saldría negativa).
+5. Dentro de la raíz: b² = 0,00316; −4·1·(−0,00562) = 0,02249; suma = **0,02565** → raíz = **0,1602**.
+6. x = (−0,0562 + 0,1602) / 2 = 0,1040 / 2 = **0,0520 M** = [H₃O⁺].
+7. pH = −log(0,0520) = **1,28**.
 
-$$x = \dfrac{-0{,}0562 + \sqrt{0{,}0562^2 + 4\cdot0{,}0562\cdot0{,}100}}{2} = 0{,}052\ \text{M} \Rightarrow \text{pH} = 1{,}28$$
+$$x = \dfrac{-0{,}0562 + \sqrt{0{,}0562^2 + 4\cdot0{,}00562}}{2} = 0{,}0520\ \text{M} \Rightarrow \text{pH} = 1{,}28$$
 
-La x es el **[H₃O⁺]**, así que pH = −log x.
+**Compruebo:** x = 0,0520 de 0,1000 → se rompe un **52 %**. Por eso no se podía quitar ✔. (Si la hubiera quitado: x = √(0,0562 · 0,1) = 0,075 → pH 1,12. ¡Mal!)
 
-**② Los del medio:** 1,25 · (1,25 + 4,27)/2 = 2,76 · 4,27.
+#### 🧪 Punto ② · V = 33,3 mL: reguladora 1
 
-⚠️ En ② el pH «de H-H» (1,25) sale **más bajo que el inicial** (1,28): imposible si se está añadiendo base. Pasa porque con un pKa1 tan bajo el oxálico se disocia mucho por sí solo y H-H no vale; la cuenta exacta da ≈ 1,73 (el dibujo). El profesor pone 1,25: en el examen, da ese valor, pero sabe por qué no es exacto.
+[[IMG img/t10_P10-57_L3.svg 100%]]
 
-**③ 133,3 mL** ([C₂O₄²⁻] = 10/233,3 = 0,0429 M; Kb = 10⁻¹⁴/10⁻⁴·²⁷ = 1,86·10⁻¹⁰)
+33,3 mL · 0,1500 M = **5 mmol de OH⁻**:
 
-Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
+| | H₂C₂O₄ | OH⁻ | HC₂O₄⁻ |
+|---|---|---|---|
+| Antes (mmol) | 10 | 5 | 0 |
+| Reacciona | −5 | −5 | +5 |
+| **Después** | **5** | **0** | **5** |
+
+Mitad y mitad → H-H:
+
+$$\text{pH} = 1{,}25 + \log\dfrac{5}{5} = 1{,}25 + 0 = 1{,}25$$
+
+⚠️ **¡Fíjate!** Este pH (1,25) sale **más bajo que el del punto ①** (1,28), y eso es imposible: he echado base, el pH tiene que **subir**. ¿Qué pasa? Con un pKa1 tan bajo, el H₂C₂O₄ que queda **sigue rompiéndose mucho por su cuenta** (como en el punto ①), y ya no son «5 y 5»: hay bastante más HC₂O₄⁻ y H₃O⁺. H-H supone que nada se rompe, y aquí falla. La cuenta exacta (el punto rojo de la curva) da **1,72**. El profesor pone 1,25: en el examen da ese valor, pero ya sabes por qué no es exacto.
+
+#### 🧪 Punto ③ · V = 66,7 mL: equivalencia 1
+
+[[IMG img/t10_P10-57_L4.svg 100%]]
+
+66,7 mL · 0,1500 M = **10 mmol de OH⁻**: todos los 1.os H:
+
+| | H₂C₂O₄ | OH⁻ | HC₂O₄⁻ |
+|---|---|---|---|
+| Antes (mmol) | 10 | 10 | 0 |
+| Reacciona | −10 | −10 | +10 |
+| **Después** | **0** | **0** | **10** |
+
+Solo HC₂O₄⁻ → **anfótero** (puede dar su H y puede coger uno). Unos dan, otros cogen, se compensan:
+
+$$\text{pH} = \dfrac{\text{p}K_{a1} + \text{p}K_{a2}}{2} = \dfrac{1{,}25 + 4{,}27}{2} = 2{,}76$$
+
+(🔎 El método completo del profesor del Ejercicio 10.5, de donde sale esta media, lo tienes paso a paso en el punto ③ del P10-52. ⚠️ Aquí, por el mismo motivo que en ②, el valor exacto es algo más alto: 2,9.)
+
+#### 🧪 Punto ④ · V = 100,0 mL: reguladora 2
+
+[[IMG img/t10_P10-57_L5.svg 100%]]
+
+100,0 mL · 0,1500 M = **15 mmol de OH⁻**: 10 ya se gastaron en los 1.os H; quedan **5** para los 2.os:
+
+| | HC₂O₄⁻ | OH⁻ | C₂O₄²⁻ |
+|---|---|---|---|
+| Antes (mmol) | 10 | 5 | 0 |
+| Reacciona | −5 | −5 | +5 |
+| **Después** | **5** | **0** | **5** |
+
+$$\text{pH} = 4{,}27 + \log\dfrac{5}{5} = 4{,}27 + 0 = 4{,}27$$
+
+Aquí H-H sí funciona bien (la curva exacta da 4,27 ✔): el pKa2 no es tan bajo.
+
+#### 🧪 Punto ⑤ · V = 133,3 mL: equivalencia 2
+
+[[IMG img/t10_P10-57_L6.svg 100%]]
+
+20 mmol de OH⁻: los dos H de todos. Queda **solo C₂O₄²⁻**: 10 mmol en 100,0 + 133,3 = **233,3 mL** → c = 10/233,3 = **0,0429 M**.
+
+Base débil de la pareja del 2.º H → Kb = Kw / Ka2:
+1. Ka2 = 10⁻⁴·²⁷ = 5,37·10⁻⁵.
+2. Kb = 10⁻¹⁴ / 5,37·10⁻⁵ = **1,86·10⁻¹⁰**.
 
 **Reacción** C₂O₄²⁻ + H₂O ⇌ HC₂O₄⁻ + OH⁻
 
@@ -999,16 +1083,21 @@ Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
 
 $$K_b = \dfrac{[\text{HC}_{2}\text{O}_{4}^{-}]\cdot[\text{OH}^{-}]}{[\text{C}_{2}\text{O}_{4}^{2-}]} = \dfrac{x\cdot x}{0{,}0429 - x}$$
 
-**¿Puedo quitar la x de «0,0429 − x»?** Sí: c = 0,0429 es mucho mayor que 100·Kb = 1,86·10⁻⁸. Eso quiere decir que se rompe muy poco, así que x es tan pequeña al lado de 0,0429 que restarla no cambia nada: 0,0429 − x ≈ 0,0429. Queda Kb = x²/0,0429 → paso el 0,0429 multiplicando: x² = Kb·0,0429 → raíz: x = √(Kb·0,0429):
+**¿Puedo quitar la x?** 100·Kb = 1,86·10⁻⁸, muchísimo menor que 0,0429 → **sí**.
+1. x² = 1,86·10⁻¹⁰ · 0,0429 = **7,98·10⁻¹²**.
+2. x = √(7,98·10⁻¹²) = **2,82·10⁻⁶ M** = [OH⁻].
+3. pOH = −log(2,82·10⁻⁶) = **5,55**.
+4. pH = 14 − 5,55 = **8,45**.
 
-$$[\text{OH}^-] = \sqrt{1{,}86\cdot10^{-10}\cdot0{,}0429} = 2{,}8\cdot10^{-6}\ \text{M} \Rightarrow \text{pOH} = 5{,}55 \quad \text{pH} = 8{,}45$$
+$$[\text{OH}^-] = \sqrt{1{,}86\cdot10^{-10}\cdot0{,}0429} = 2{,}82\cdot10^{-6}\ \text{M} \Rightarrow \text{pOH} = 5{,}55 \quad \text{pH} = 8{,}45$$
 
-Ojo: aquí la x es el **[OH⁻]** (la reacción suelta OH⁻), así que primero sale el pOH = −log x, y luego pH = 14 − pOH.
+**¿Tiene sentido?** Al final queda una base → pH por encima de 7 ✔.
 
-RESULTADO: **0 → 1,28 · 33,3 mL → 1,25 · 66,7 mL → 2,76 · 100 mL → 4,27 · 133,3 mL → 8,45**
+**Resultado:** ① 0 mL → **1,28** · ② 33,3 mL → **1,25** · ③ 66,7 mL → **2,76** · ④ 100,0 mL → **4,27** · ⑤ 133,3 mL → **8,45** (igual que el profesor ✔; ⚠️ en ② el valor real es 1,72).
 
 **Lo que tienes que llevarte:**
 - **pKa1 muy bajo → 2.º grado en el inicio.**
+- Si un pH «de H-H» sale **al revés** de lo que tiene que pasar (bajar echando base), sospecha: el ácido es casi fuerte y H-H falla.
 
 ##### P10-58 · 3ª convocatoria, 1 de diciembre de 2021 (ej. 3) y 3ª convocatoria, 21 de noviembre de 2022 · Trietilamina con HCl 0,200 M
 
