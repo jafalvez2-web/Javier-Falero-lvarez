@@ -480,40 +480,101 @@ RESULTADO: **pH inicial 9,79 · pH final 7,45 · Π = 34 atm**
 
 ### Los detalles del enunciado
 
-- **«500 mL… pH 11,0… concentración total de buffer (base y ácido conjugado) 0,050 M»**: en total, (CH₃CH₂)₃N + (CH₃CH₂)₃NH⁺ = 0,050·500 = **25 mmol**.
-- **«(CH₃CH₂)₃N 0,200 M y HCl 2,0 M»**: **todo** el tampón sale de la (CH₃CH₂)₃N (el HCl solo convierte una parte en (CH₃CH₂)₃NH⁺). Así que la (CH₃CH₂)₃N tiene que aportar los 25 mmol.
-- **«pKb((CH₃CH₂)₃N) = 3,25»**: pKa = 14 − 3,25 = **10,75**.
-- **«presión osmótica»**: (CH₃CH₂)₃N + (CH₃CH₂)₃NH⁺ + Cl⁻.
+- **«500 mL de una disolución reguladora de pH 11,0»**: el tampón final: 500 mL y pH 11,0.
+- **«en la que la concentración total de buffer (base y ácido conjugado) sea 0,050 M»**: si sumo la base y su ácido conjugado, tiene que dar 0,050 M. En 500 mL eso son 0,050 · 500 = **25 mmol entre los dos**.
+- **«trietilamina (Et₃N) 0,200 M»**: «Et₃N» es como abrevia el profesor la **(CH₃CH₂)₃N**. Es una amina: **base débil**, que puede coger un H y hacerse (CH₃CH₂)₃NH⁺ (su ácido conjugado).
+- **«y otra de HCl 2,0 M»**: el ácido fuerte que fabrica el ácido conjugado.
+- **«qué volumen de cada disolución habría que tomar… (además de añadir agua hasta completar los 500 mL)»**: los mL de (CH₃CH₂)₃N, los mL de HCl, y el resto agua.
+- **«la presión osmótica a 25 °C de la disolución reguladora formada»**: la Π del tampón final.
+- **«pKb(Et₃N) = 3,25»**: el pKb de la (CH₃CH₂)₃N.
 
-**Datos:** 25 mmol de tampón en 500 mL · pKa 10,75 · (CH₃CH₂)₃N 0,200 M · HCl 2,0 M. **Me piden:** mL de cada una y Π.
+**Datos:** 500 mL · pH 11,0 · tampón total 0,050 M · (CH₃CH₂)₃N 0,200 M · HCl 2,0 M · pKb = 3,25 · 25 °C. **Me piden:** los mL de (CH₃CH₂)₃N y de HCl, y la Π.
 
-**¿Qué pasa? Momento a momento:**
-- **Momento 1:** tomo 25 mmol de (CH₃CH₂)₃N.
-- **Momento 2:** echo y mmol de HCl: (CH₃CH₂)₃N + H₃O⁺ → (CH₃CH₂)₃NH⁺ + H₂O.
-- **Momento 3:** 25 − y de (CH₃CH₂)₃N y y de (CH₃CH₂)₃NH⁺ (+ y de Cl⁻), con pH 11,0.
+**La clave del problema:** solo tengo **dos** botellas, la base y el HCl. El ácido conjugado, (CH₃CH₂)₃NH⁺, **no lo tengo en ninguna botella**: lo fabrica el HCl a partir de la base. Así que **todo** el tampón (los 25 mmol) sale de la botella de (CH₃CH₂)₃N. El HCl solo convierte una parte.
+
+**Antes de nada: son DOS momentos.**
+
+| Momento | Qué hago | Cómo |
+|---|---|---|
+| **1** | mido la (CH₃CH₂)₃N | 25 mmol ÷ 0,200 M |
+| **2** | echo HCl y agua hasta 500 mL | tabla en mmol + H-H al revés |
+
+**Lo que vamos a hacer:**
+- Momento 1: los mmol y los mL de (CH₃CH₂)₃N (①).
+- Momento 2: qué hace el HCl (②), el pKa de la pareja (③), la tabla y la y (④), los mL de HCl (⑤) y la Π (⑥).
+
+[[PLAN
+0,050 M · 500 mL = 25 mmol --[① ÷ 0,200 M]--> !125 mL de (CH₃CH₂)₃N
+25 mmol base + y mmol H₃O⁺ --[③ pKa = 14 − 3,25 = 10,75 · ④ (25 − y)/y = 10^0,25]--> y = 9,0 mmol --[⑤ ÷ 2,0 M]--> !4,5 mL de HCl
+16,0 + 9,0 + 9,0 = 34 mmol en 500 mL --[⑥ Π = c·R·T]--> !Π = 1,7 atm
+]]
+
+#### 🧪 Momento 1 · Mido la (CH₃CH₂)₃N
+
+[[IMG img/t10_P10-26_L1.svg 100%]]
+
+**① Cuánta base necesito.** Todo el tampón sale de ella:
+1. mmol de tampón: 0,050 M · 500 mL = **25 mmol**.
+2. mL de botella: 25 mmol / 0,200 M = **125 mL de (CH₃CH₂)₃N**. (mmol ÷ M = mL.)
+
+#### 🧪 Momento 2 · Echo el HCl y completo con agua
+
+[[IMG img/t10_P10-26_L2.svg 100%]]
+
+**② Qué hace el HCl** (Paso 1 de este tipo):
+1. Es un ácido fuerte: se rompe **entero**: HCl + H₂O → H₃O⁺ + Cl⁻.
+2. Cada H₃O⁺ le **da su H** a una (CH₃CH₂)₃N, que se convierte en (CH₃CH₂)₃NH⁺. Va **del todo** (→):
 
 **Reacción** (CH₃CH₂)₃N + H₃O⁺ → (CH₃CH₂)₃NH⁺ + H₂O
 
-**Lo que vamos a hacer:** Volumen de (CH₃CH₂)₃N (①). H-H para y (②). Volumen de HCl (③). Π (④).
+3. El Cl⁻ no hace nada (pero cuenta para la Π).
 
-[[PLAN
-25 mmol --[① ÷ 0,200 M]--> !125 mL (CH₃CH₂)₃N --[② (25 − y)/y = 10^(11,0 − 10,75)]--> y = 9,0 mmol --[③ ÷ 2,0 M]--> !4,5 mL HCl
-16 + 9 + 9 mmol / 500 mL --[④ × R·T]--> !Π
-]]
+Fíjate en que el total no cambia: cada (CH₃CH₂)₃N que desaparece se convierte en una (CH₃CH₂)₃NH⁺. Base + ácido siguen sumando **25 mmol** ✔.
 
-**① (CH₃CH₂)₃N:** 25 mmol / 0,200 M = **125 mL**.
+**③ El pKa de la pareja:** pKa = 14 − pKb = 14 − 3,25 = **10,75**. El pH que quiero (11,0) está por encima: tiene que quedar **más base que ácido**.
 
-**② H-H**
+**④ La tabla en mmol.** El HCl que echo lo llamo **y mmol**:
 
-$$\dfrac{25 - y}{y} = 10^{11{,}0-10{,}75} = 1{,}778 \Rightarrow y = \dfrac{25}{2{,}778} = 9{,}0\ \text{mmol}$$
+| | (CH₃CH₂)₃N | H₃O⁺ (del HCl) | (CH₃CH₂)₃NH⁺ |
+|---|---|---|---|
+| Antes (mmol) | 25 | y | 0 |
+| Reacciona | −y | −y | +y |
+| **Después** | **25 − y** | **0** | **y** |
 
-**Despeje** (molde 2 del Paso 3, y = n/(1 + r)): r = 1,778 → y = 25/2,778 = **9,0 mmol**. Comprobación: 16,0/9,0 = 1,78 ✓
+**Henderson-Hasselbalch con pH 11,0.** Arriba la base, (CH₃CH₂)₃N (25 − y). Abajo el ácido, (CH₃CH₂)₃NH⁺ (y):
 
-**③ HCl:** 9,0 / 2,0 = **4,5 mL**.
+$$11{,}0 = 10{,}75 + \log\dfrac{25 - y}{y}$$
 
-**④ Π** (cada especie: (CH₃CH₂)₃N 16,0 + (CH₃CH₂)₃NH⁺ 9,0 + Cl⁻ 9,0 = 34 mmol / 500 mL = 0,068 M; R = 0,08206 atm·L/(mol·K), la constante de los gases)
+Despejo la y paso a paso (molde 2 del Paso 3, como en el P10-24):
+1. Paso el 10,75 restando: log[(25 − y)/y] = 11,0 − 10,75 = **0,25**.
+2. Quito el log: (25 − y)/y = 10⁰·²⁵ = **1,778**.
+3. La y de abajo la paso multiplicando: 25 − y = 1,778·y.
+4. Junto las y a la derecha: sumo y → 25 = 1,778·y + y = **2,778·y**.
+5. Paso el 2,778 dividiendo: y = 25 / 2,778 = **9,0 mmol de HCl**.
 
-$$\Pi = 0{,}068\cdot0{,}08206\cdot298{,}15 = 1{,}7\ \text{atm}$$
+**Compruebo:** quedan 25 − 9,0 = **16,0 mmol de (CH₃CH₂)₃N** y se forman **9,0 mmol de (CH₃CH₂)₃NH⁺**. 16,0 / 9,0 = 1,78 → log 1,78 = 0,25 → pH = 10,75 + 0,25 = **11,0** ✔. Y 16,0 + 9,0 = 25 mmol de tampón ✔.
+
+**⑤ Los mL de HCl:** 9,0 mmol / 2,0 M = **4,5 mL**.
+
+**El agua:** 500 − 125 − 4,5 = 370,5 mL. En la práctica: echo la base y el HCl en un matraz de 500 mL y lo enraso con agua.
+
+#### ⑥ La presión osmótica
+
+Cuenta **todo lo disuelto** en los 500 mL:
+- **(CH₃CH₂)₃N: 16,0 mmol** (la base que sobra).
+- **(CH₃CH₂)₃NH⁺: 9,0 mmol** (el ácido fabricado).
+- **Cl⁻: 9,0 mmol** (del HCl).
+
+1. Sumo: 16,0 + 9,0 + 9,0 = **34 mmol**.
+2. En 500 mL: 34 / 500 = **0,068 M**.
+3. Π = c · R · T, con R = 0,08206 atm·L/(mol·K) y T = 298,15 K.
+
+$$\Pi = c\cdot R\cdot T = 0{,}068\cdot 0{,}08206\cdot 298{,}15 = 1{,}7\ \text{atm}$$
+
+1. 0,068 · 0,08206 = 0,00558.
+2. 0,00558 · 298,15 = **1,7 atm**.
+
+**¿Tiene sentido?** Es poca presión porque el tampón está muy diluido (0,050 M) ✔.
 
 RESULTADO: **125 mL de (CH₃CH₂)₃N 0,200 M + 4,5 mL de HCl 2,0 M (y agua hasta 500 mL) · Π = 1,7 atm**
 

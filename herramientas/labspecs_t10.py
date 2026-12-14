@@ -1701,6 +1701,44 @@ D['P10-25_L1'] = L25_1
 D['P10-25_L2'] = L25_2
 
 
+def _esc_mido(n, titulo, col, formula, etiqueta, vaso_txt, especies, txt1, txt2):
+    """Mido un volumen de una botella y lo echo a un vaso vacío; lupa con lo que hay."""
+    o = [_cab(n, titulo, col)]
+    o.append(_botella(50, 240, '', formula, col))
+    o.append(_vierte(50, 140, 205, 150, etiqueta, col))
+    o.append(vaso(215, 250, 110, 105, 'agua', .5))
+    o.append(t(215, 266, vaso_txt, 10.5, 'bold', '#333'))
+    cx, cy, r = 590, 150, 95
+    o.append(_lupa(cx, cy, r, (265, 200)))
+    pos = ((-40, -55), (40, -55), (-40, -10), (40, -10), (-40, 35), (40, 35), (0, 72))
+    for (s, c), (dx, dy) in zip(especies, pos):
+        o.append(_esp(cx + dx, cy + dy, s, c, 8) if len(s) > 4 else _m(cx + dx, cy + dy, s, c, 12))
+    o.append(_txt(345, 62, txt1, col, 10.5))
+    o.append(_txt(345, 130, txt2, MO, 10.5))
+    return fig(276, ''.join(o))
+
+
+TEA_, TEAH_ = '(CH₃CH₂)₃N', '(CH₃CH₂)₃NH⁺'
+
+
+def L26_1():
+    return _esc_mido(1, 'Momento 1 · Mido 125 mL de (CH₃CH₂)₃N 0,200 M (25 mmol)', C_TEA, '(CH₃CH₂)₃N|0,200 M', '125 mL',
+                     'matraz de 500 mL', [(TEA_, C_TEA)] * 6,
+                     ['Todo el tampón', 'sale de aquí:', '25 mmol de base'], ['Luego el HCl convierte', 'una parte en su ácido'])
+
+
+def L26_2():
+    return _esc_echo(2, 'Momento 2 · Echo 4,5 mL de HCl 2,0 M (9,0 mmol) y agua hasta 500 mL', RO, False, 'HCl|2,0 M', '4,5 mL', '11,0',
+                     '500 mL · pH 11,0', ('H₃O⁺', C_H3O), (TEA_, C_TEA), ('H₂O', C_H2O), (TEAH_, C_TEAH),
+                     ((TEA_, C_TEA), (TEAH_, C_TEAH)), ('Cl⁻', C_CL),
+                     ['Cada H₃O⁺ le da su H', 'a una (CH₃CH₂)₃N', '(→, del todo)'],
+                     ['Quedan 16,0 de base y', '9,0 de ácido → TAMPÓN', '25 mmol en total, pH 11,0'])
+
+
+D['P10-26_L1'] = L26_1
+D['P10-26_L2'] = L26_2
+
+
 
 D['P10-11'] = P([('Grupo 1: A + B + agua', [('H₂PO₄⁻', 4, 'r'), ('HPO₄²⁻', 5, 'r'), ('Na⁺', 10, 'e')], ['55 + 70 mmol en 500 mL', 'pH 7,30 · Π 15,7 atm']),
                  ('Grupo 2: B + HCl', [('HPO₄²⁻', 9, 'r'), ('H₃O⁺', 4, 'x'), ('Cl⁻', 4, 'e'), ('Na⁺', 9, 'e')], ['125 mmol HPO₄²⁻', '+ 55 mmol HCl']),
