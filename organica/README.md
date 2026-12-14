@@ -89,3 +89,9 @@ Hidrólisis ácida de ésteres y de amidas (solo primer paso), mecanismo de form
 | Bloque 3 · ciclación de la glucosa con R/S | Hecho en **proyección de Fischer**, como en clase (`apuntes/bloque3_carbonilo/Ciclacion_glucosa_R_S.pdf`, figura `herramientas/mecspecs_org3_fischer.py`); R/S comprobadas con `herramientas/estereo.py` (RDKit) |
 | Bloque 4 · SEAr: mecanismo con ejemplo real (bromación del benceno) | Hecho (`apuntes/bloque4_SEAr/B4_SEAr_bromacion.pdf`, figura `herramientas/mecspecs_org4_sear.py`) |
 | Bloque 5 · epoxidación (MCPBA) + apertura ácida → diol trans y enantiómeros | Hecho (`apuntes/bloque5_redox/B5_Epoxidacion_y_apertura.pdf`, figuras `herramientas/mecspecs_org5_epoxido.py`); R/S con RDKit |
+
+## Temario de este curso (aviso de Javier)
+
+- **Este año NO entran la Sustitución Nucleófila (SN1/SN2) ni la Eliminación (E1/E2)** como temas propios. Los ejercicios de exámenes o de hojas que sean solo de SN o de eliminación **se saltan** (se dice cuáles y por qué). Ojo: la S_N2 que aparece *dentro* de otro mecanismo (p. ej. la apertura del epóxido) sí se explica.
+- Material que irá llegando: temas extra → `temas_extra/`, exámenes → `examenes/`, hojas de ejercicios → `ejercicios/`.
+- Forma de trabajo: **los ejercicios uno a uno**. Para cada uno: enunciado, resolución con el mecanismo en el estilo de colores y, si es de examen, la «Respuesta de examen» al final.
