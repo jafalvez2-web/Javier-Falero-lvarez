@@ -123,48 +123,117 @@ cada especie del vaso --[⑥ suma × R·T]--> !Π
 
 ### Los detalles del enunciado
 
-- **«500 mL de KH₂PO₄ 0,800 M»**: 400 mmol de H₂PO₄⁻ (y 400 de K⁺).
-- **«KOH sólido»**: base fuerte. Me piden **gramos** (M = 56,11 g/mol).
-- **«pH 7,00»**: cerca de pKa2 = 7,20 → par **H₂PO₄⁻/HPO₄²⁻**. El KOH le quita el 2.º H al H₂PO₄⁻.
-- **«no modifica el volumen»**: el volumen sigue siendo 500 mL (para la Π).
-- **«presión osmótica… a 37 °C»**: T = 310,15 K.
+- **«500 mL de una disolución de KH₂PO₄ 0,800 M»**: el vaso del que parto. El KH₂PO₄ es una sal: da K⁺ y **H₂PO₄⁻**.
+- **«la cantidad de KOH sólido (en g) que habría que añadir»**: el KOH es una **base fuerte**. Lo echo en polvo (sólido), con la espátula, y me piden los **gramos**.
+- **«para preparar una disolución reguladora de pH 7,00»**: echo KOH hasta que el vaso sea un tampón de pH 7,00.
+- **«la presión osmótica de la disolución resultante a 37 °C»**: la Π del vaso final. T = 37 + 273,15 = 310,15 K.
+- **«pKa1 = 2,15; pKa2 = 7,20; pKa3 = 12,38. M(KOH) = 56,11 g/mol»**: los tres pKa del fosfórico, y lo que pesa un mol de KOH.
+- **«Supón que la adición de KOH no modifica el volumen»**: el polvo no cambia el volumen: sigue habiendo **500 mL** (lo necesito para la Π).
 
-**Datos:** 400 mmol H₂PO₄⁻ · pKa2 = 7,20 · M(KOH) = 56,11 · V = 500 mL. **Me piden:** g de KOH y Π.
+**Datos:** KH₂PO₄ 0,800 M, 500 mL · pKa1 = 2,15, pKa2 = 7,20, pKa3 = 12,38 · M(KOH) = 56,11 g/mol · 37 °C. **Me piden:** los g de KOH y la Π.
 
-**¿Qué pasa? Momento a momento:**
-- **Momento 1:** KH₂PO₄ solo, anfótero: pH (2,15 + 7,20)/2 = 4,7. Hay que **subir** a 7: base.
-- **Momento 2:** echo y mmol de KOH: H₂PO₄⁻ + OH⁻ → HPO₄²⁻ + H₂O, del todo.
-- **Momento 3:** quedan 400 − y de H₂PO₄⁻ y y de HPO₄²⁻, con pH 7,00.
+**Antes de nada: son DOS momentos.**
+
+| Momento | Qué hay | Qué pasa |
+|---|---|---|
+| **1** | solo KH₂PO₄ (H₂PO₄⁻) | anfótero: pH 4,68. Quiero 7,00 → hay que subirlo |
+| **2** | + KOH | cada OH⁻ convierte un H₂PO₄⁻ en HPO₄²⁻ → tampón de pH 7,00 |
+
+**Lo que vamos a hacer:**
+- ① Qué hay en el vaso al principio y si hay que subir o bajar el pH.
+- ② Qué hace el KOH y qué pareja queda.
+- ③ La tabla en mmol, Henderson-Hasselbalch y despejo la y.
+- ④ De mmol a gramos.
+- ⑤ La Π.
+
+[[PLAN
+400 mmol H₂PO₄⁻ + y mmol OH⁻ --[③ tabla: quedan 400 − y y y · H-H con pKa2]--> y/(400 − y) = 10^−0,20 = 0,631 --[despejo]--> y = 154,7 mmol --[④ × 56,11 mg/mmol]--> !8,68 g de KOH
+K⁺ 554,7 + H₂PO₄⁻ 245,3 + HPO₄²⁻ 154,7 mmol --[⑤ ÷ 500 mL · Π = c·R·T]--> !Π = 48,6 atm
+]]
+
+#### 🧪 Momento 1 · El vaso de KH₂PO₄, antes de echar nada
+
+[[IMG img/t10_P10-23_L1.svg 100%]]
+
+**① Qué hay.** La sal se rompe entera (→):
+
+**Reacción** KH₂PO₄ → K⁺ + H₂PO₄⁻
+
+Los mmol: 500 mL · 0,800 M = **400 mmol de H₂PO₄⁻** (y 400 de K⁺).
+
+**¿Qué pH tiene ahora?** El H₂PO₄⁻ es un **anfótero**, como en el P10-19 (vaso 2): pH = (pKa1 + pKa2)/2 = (2,15 + 7,20)/2 = **4,68**.
+
+**¿Subir o bajar?** Estoy en 4,68 y quiero 7,00: hay que **subir** → echo una **base**. Por eso el enunciado dice KOH ✔.
+
+#### 🧪 Momento 2 · Echo el KOH
+
+[[IMG img/t10_P10-23_L2.svg 100%]]
+
+**② Qué hace el KOH, momento a momento** (Paso 1 de este tipo):
+1. Es una base fuerte: se rompe **entera** (→) en K⁺ y OH⁻.
+
+**Reacción** KOH → K⁺ + OH⁻
+
+2. Cada OH⁻ le quita un H a un H₂PO₄⁻. ¿Cuál de sus dos H? El que le queda «suelto», el 2.º. El H₂PO₄⁻ se convierte en **HPO₄²⁻**, y el OH⁻ en agua. Va **del todo** (→):
 
 **Reacción** H₂PO₄⁻ + OH⁻ → HPO₄²⁻ + H₂O
 
-**Lo que vamos a hacer:** Tabla (①). H-H y despejo y (②). A gramos (③). Cada especie y Π (④).
+3. El K⁺ no hace nada (pero cuenta para la Π).
 
-[[PLAN
-400 mmol H₂PO₄⁻ + y KOH --[① tabla]--> 400 − y · y --[② y/(400 − y) = 10^−0,20]--> y = 155 mmol --[③ × 56,11]--> !8,68 g
-K⁺ + H₂PO₄⁻ + HPO₄²⁻ --[④ × R·T]--> !Π
-]]
+**¿Qué pareja queda?** H₂PO₄⁻ (lo que sobra) y HPO₄²⁻ (lo que se fabrica): se diferencian en el **2.º H** → va el **pKa2 = 7,20**. Además, 7,00 está muy cerca de 7,20 ✔. Es un tampón: **H-H**.
 
-**① Tabla**
+**③ La tabla en mmol** (Paso 2). El KOH que echo lo llamo **y mmol**. Echo menos KOH que H₂PO₄⁻, así que el KOH se acaba entero:
 
-| | H₂PO₄⁻ | OH⁻ | HPO₄²⁻ |
+| | H₂PO₄⁻ | OH⁻ (del KOH) | HPO₄²⁻ |
 |---|---|---|---|
 | Antes (mmol) | 400 | y | 0 |
+| Reacciona | −y | −y | +y |
 | **Después** | **400 − y** | **0** | **y** |
 
-**② Henderson-Hasselbalch**
+**Henderson-Hasselbalch con pH 7,00.** Arriba la base (HPO₄²⁻, y), abajo el ácido (H₂PO₄⁻, 400 − y):
 
-$$7{,}00 = 7{,}20 + \log\dfrac{y}{400 - y} \Rightarrow \dfrac{y}{400-y} = 10^{-0{,}20} = 0{,}631 \Rightarrow y = \dfrac{0{,}631\cdot400}{1{,}631} = 154{,}7\ \text{mmol}$$
+$$7{,}00 = 7{,}20 + \log\dfrac{y}{400 - y}$$
 
-**Despeje** (molde 1 del Paso 3, y = r·n/(1 + r)): r = 0,631 y n = 400 → 0,631 · 400 = 252,4 → 252,4/1,631 = **154,7 mmol**. Comprobación: 154,7/(400 − 154,7) = 154,7/245,3 = 0,631 ✓
+Despejo la y paso a paso (es el molde 1 del Paso 3):
+1. Paso el 7,20 restando: log[y/(400 − y)] = 7,00 − 7,20 = **−0,20**.
+2. Quito el log con 10 elevado a: y/(400 − y) = 10⁻⁰·²⁰ = **0,631**.
+3. Paso el (400 − y) multiplicando: y = 0,631 · (400 − y).
+4. Reparto el 0,631: 0,631 · 400 = 252,4 → y = 252,4 − 0,631·y.
+5. Junto las y a la izquierda: sumo 0,631·y a los dos lados → y + 0,631·y = 252,4 → **1,631·y = 252,4**.
+6. Paso el 1,631 dividiendo: y = 252,4 / 1,631 = **154,7 mmol de KOH**.
 
-**③ Gramos:** 154,7 mmol · 56,11 mg/mmol = 8680 mg = **8,68 g de KOH**.
+$$y = \dfrac{0{,}631\cdot 400}{1{,}631} = \dfrac{252{,}4}{1{,}631} = 154{,}7\ \text{mmol}$$
 
-**④ Π.** Disociaciones: KH₂PO₄ → K⁺ + H₂PO₄⁻ y KOH → K⁺ + OH⁻ (el OH⁻ ya ha reaccionado). Especies (K⁺ = 400 + 154,7 = 554,7; H₂PO₄⁻ = 245,3; HPO₄²⁻ = 154,7 → 954,7 mmol / 500 mL = 1,909 M; R = 0,08206 atm·L/(mol·K), la constante de los gases)
+**Compruebo:** quedan 400 − 154,7 = **245,3 mmol de H₂PO₄⁻** y se forman **154,7 mmol de HPO₄²⁻**. 154,7 / 245,3 = 0,631 → log 0,631 = −0,20 → pH = 7,20 − 0,20 = **7,00** ✔.
 
-$$\Pi = 1{,}909\cdot0{,}08206\cdot310{,}15 = 48{,}6\ \text{atm}$$
+**¿Tiene sentido?** pH 7,00 está un poco por debajo del pKa2 (7,20), así que tiene que quedar algo más de ácido que de base: 245,3 > 154,7 ✔.
 
-RESULTADO: **8,68 g de KOH · Π = 48,6 atm**
+**④ De mmol a gramos.** Un mol de KOH pesa 56,11 g, es decir, **un mmol pesa 56,11 mg**:
+1. 154,7 mmol · 56,11 mg/mmol = 8680 mg.
+2. 8680 mg = **8,68 g de KOH** (1 g = 1000 mg).
+
+$$m = 154{,}7\ \text{mmol}\cdot 56{,}11\ \dfrac{\text{mg}}{\text{mmol}} = 8680\ \text{mg} = 8{,}68\ \text{g}$$
+
+#### ⑤ La presión osmótica del vaso final
+
+Para la Π cuenta **todo lo disuelto** (sin «i»: escribo qué hay y lo sumo). Miro la fila «después» de la tabla y los iones que no reaccionan:
+- **K⁺:** 400 (del KH₂PO₄) + 154,7 (del KOH) = **554,7 mmol**. Los dos dan K⁺.
+- **H₂PO₄⁻:** **245,3 mmol** (lo que sobra).
+- **HPO₄²⁻:** **154,7 mmol** (lo que se fabrica).
+- El OH⁻ ya no está: se ha convertido en agua.
+
+1. Sumo: 554,7 + 245,3 + 154,7 = **954,7 mmol**.
+2. En 500 mL (el KOH no cambia el volumen): 954,7 / 500 = **1,909 M**.
+3. Π = c · R · T, con R = 0,08206 atm·L/(mol·K) y T = 310,15 K.
+
+$$\Pi = c\cdot R\cdot T = 1{,}909\cdot 0{,}08206\cdot 310{,}15 = 48{,}6\ \text{atm}$$
+
+1. 1,909 · 0,08206 = 0,1567.
+2. 0,1567 · 310,15 = **48,6 atm**.
+
+**¿Tiene sentido?** Es mucha presión porque el vaso está muy concentrado (casi 2 M de cosas disueltas) ✔.
+
+RESULTADO: **8,68 g de KOH · Π = 48,6 atm** (⚠️ sin solución del profesor)
 
 **Lo que tienes que llevarte:**
 - **KOH sólido = mmol directos** (g/M). Sin volumen que añadir.

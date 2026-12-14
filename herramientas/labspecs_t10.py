@@ -1559,6 +1559,81 @@ D['P10-22_L2'] = L22_2
 D['P10-22_L3'] = L22_3
 
 
+# ------------------------------------------------------------------ Tipo C: escenas genéricas
+def _esp(x, y, s, col, fs=9):
+    """Especie: bolita si la fórmula es corta, elipse si es larga."""
+    return _m(x, y, s, col, 16) if len(s) <= 4 else _el(x, y, s, col, fs)
+
+
+def _esc_echo(n, titulo, col, solido, formula, etiqueta, ph, ph_txt, donor, acceptor, prod_d, prod_a,
+              quedan, ion, txt1, txt2):
+    """Echo un fuerte (sólido o de botella) a un vaso; en la lupa, el H⁺ pasa del dador al aceptor.
+    donor/acceptor/prod_d/prod_a/quedan[i]/ion = (fórmula, color)."""
+    o = [_cab(n, titulo, col)]
+    if solido:
+        o.append(_bote(45, 235, formula, col) + _espatula(75, 125, 150, 112))
+        o.append(t(100, 98, etiqueta, 10.5, 'bold', col))
+        o.append(vaso(200, 250, 110, 105, 'agua', .75))
+        o.append(_phmetro(250, 30, ph, 225, 215, col))
+        o.append(t(200, 266, ph_txt, 10.5, 'bold', '#333'))
+        desde = (250, 200)
+    else:
+        o.append(_botella(50, 240, formula.split('|')[0], formula, col))
+        o.append(_vierte(50, 140, 205, 150, etiqueta, col))
+        o.append(vaso(215, 250, 110, 105, 'agua', .75))
+        o.append(_phmetro(260, 30, ph, 240, 215, col))
+        o.append(t(215, 266, ph_txt, 10.5, 'bold', '#333'))
+        desde = (265, 200)
+    cx, cy, r = 590, 150, 95
+    o.append(_lupa(cx, cy, r, desde))
+    o.append(_esp(cx - 40, cy - 40, *donor) + _esp(cx + 40, cy - 40, *acceptor))
+    o.append(_pasa_h(cx - 40, cy - 40, cx + 36, cy - 42))
+    o.append(t(cx - 40, cy - 12, '→ ' + prod_d[0], 10, 'bold', prod_d[1]) + t(cx + 42, cy - 12, '→ ' + prod_a[0], 10, 'bold', prod_a[1]))
+    o.append(_esp(cx - 42, cy + 30, *quedan[0], 8.5) + _esp(cx + 42, cy + 30, *quedan[1], 8.5))
+    if ion:
+        o.append(_m(cx, cy + 68, ion[0], ion[1], 11))
+    o.append(_txt(362, 62, txt1, col, 10.5))
+    o.append(_txt(345, 226, txt2, VE, 10.5))
+    return fig(290, ''.join(o))
+
+
+def _esc_vaso(n, titulo, col, ph, ph_txt, especies, txt1, txt2):
+    """Vaso de partida con pH-metro y lupa; especies = lista de (fórmula, color) que se colocan en 3 filas."""
+    o = [_cab(n, titulo, col)]
+    o.append(vaso(150, 240, 120, 120, 'agua', .7))
+    o.append(_phmetro(18, 52, ph, 178, 228, col))
+    o.append(t(150, 258, ph_txt, 10.5, 'bold', '#333'))
+    cx, cy, r = 470, 152, 95
+    o.append(_lupa(cx, cy, r, (205, 190)))
+    pos = ((-30, -55), (30, -55), (-55, -12), (0, -12), (55, -12), (-30, 32), (30, 32), (-25, 68), (25, 68))
+    for (s, c), (dx, dy) in zip(especies, pos):
+        o.append(_esp(cx + dx, cy + dy, s, c, 8) if len(s) > 4 else _m(cx + dx, cy + dy, s, c, 12))
+    o.append(_txt(585, 62, txt1, col, 10.5))
+    o.append(_txt(585, 140, txt2, MO, 10.5))
+    return fig(272, ''.join(o))
+
+
+C_K = C_NA
+
+
+def L23_1():
+    esp = [('H₂PO₄⁻', C_H2PO4)] * 7 + [('K⁺', C_K)] * 2
+    return _esc_vaso(1, 'Momento 1 · 500 mL de KH₂PO₄ 0,800 M (antes de echar nada)', MO, '4,68', '400 mmol de H₂PO₄⁻', esp,
+                     ['Solo H₂PO₄⁻:', 'anfótero', '→ pH 4,68'], ['Quiero 7,00:', 'hay que SUBIR', '→ echo una base', '(KOH)'])
+
+
+def L23_2():
+    return _esc_echo(2, 'Momento 2 · Echo 8,68 g de KOH sólido (154,7 mmol)', AZ, True, 'KOH', '8,68 g', '7,00', 'pH 4,68 → 7,00',
+                     ('H₂PO₄⁻', C_H2PO4), ('OH⁻', C_OH), ('HPO₄²⁻', C_HPO4), ('H₂O', C_H2O),
+                     (('H₂PO₄⁻', C_H2PO4), ('HPO₄²⁻', C_HPO4)), ('K⁺', C_K),
+                     ['Cada OH⁻ le quita el', '2.º H a un H₂PO₄⁻', '(→, del todo)'],
+                     ['Quedan 245,3 H₂PO₄⁻', 'y 154,7 HPO₄²⁻ → TAMPÓN', 'del 2.º H, pH 7,00'])
+
+
+D['P10-23_L1'] = L23_1
+D['P10-23_L2'] = L23_2
+
+
 
 D['P10-11'] = P([('Grupo 1: A + B + agua', [('H₂PO₄⁻', 4, 'r'), ('HPO₄²⁻', 5, 'r'), ('Na⁺', 10, 'e')], ['55 + 70 mmol en 500 mL', 'pH 7,30 · Π 15,7 atm']),
                  ('Grupo 2: B + HCl', [('HPO₄²⁻', 9, 'r'), ('H₃O⁺', 4, 'x'), ('Cl⁻', 4, 'e'), ('Na⁺', 9, 'e')], ['125 mmol HPO₄²⁻', '+ 55 mmol HCl']),
