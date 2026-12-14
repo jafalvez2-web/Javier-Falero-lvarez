@@ -2999,6 +2999,30 @@ def L60_5():
 
 for _k, _f in enumerate((L60_1, L60_2, L60_3, L60_4, L60_5), 1):
     D[f'P10-60_L{_k}'] = _f
+_f61 = lambda V: ph_exacto(0.139 * V / (17 + V), 0, [(3.072 / (17 + V), [4.74], 0)])
+
+
+def L61_1():
+    return _montaje(1, 'Paso 0 · El montaje: NaOH en la bureta, el vinagre (diluido) con el indicador en el matraz', AZ,
+                    'NaOH 0,139 M', AZ, '2,00 mL de vinagre + 15,0 mL de agua = 17,0 mL', RO,
+                    ['Voy echando NaOH hasta que', 'el INDICADOR cambia de color', '(«punto final»). Apunto los mL.'],
+                    ['Con los mL de NaOH saco los mmol', 'de CH₃COOH… y su concentración', 'en los 2,00 mL de vinagre.'])
+
+
+def L61_2():
+    return _esc_punto(2, 'Bien · Fenolftaleína: se pone rosa en el salto, a 22,10 mL', VE, _f61, 30, 5, 22.10, 'fenolftaleína: 22,10 mL',
+                      [('CH₃COO⁻', C_AC)] * 4 + [('Na⁺', C_NA)] * 2 + [('CH₃COO⁻', C_AC)],
+                      ['Vira en pH ≈ 8-10:', 'justo en el salto', '= la equivalencia'], ['3,072 mmol de OH⁻', '= 3,072 de CH₃COOH', '→ 1,536 M ✔'], dl=(-8, -10))
+
+
+def L61_3():
+    return _esc_punto(3, 'Mal · Indicador que vira a pH 12: no cambia hasta 25,13 mL', RO, _f61, 30, 5, 25.13, 'pH 12: 25,13 mL',
+                      [('CH₃COO⁻', C_AC), ('OH⁻', C_OH), ('CH₃COO⁻', C_AC), ('CH₃COO⁻', C_AC), ('Na⁺', C_NA), ('OH⁻', C_OH), ('Na⁺', C_NA), ('CH₃COO⁻', C_AC)],
+                      ['Me paso ≈ 3 mL:', 'sobra NaOH hasta', '[OH⁻] = 0,01 M'], ['Creo que TODO eso', 'fue para el acético', '→ 1,747 M ✘'], dl=(-8, 22))
+
+
+for _k, _f in enumerate((L61_1, L61_2, L61_3), 1):
+    D[f'P10-61_L{_k}'] = _f
 
 
 

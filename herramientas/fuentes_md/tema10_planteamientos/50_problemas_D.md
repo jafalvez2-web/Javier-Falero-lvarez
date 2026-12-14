@@ -1482,42 +1482,75 @@ Despejo paso a paso:
 
 ### Los detalles del enunciado
 
-- **«2,00 mL de vinagre disuelto en 15,0 mL de agua»**: el volumen inicial del matraz es 17,0 mL, pero la concentración que buscamos es la del **vinagre** (2,00 mL).
-- **«NaOH 0,139 M… fenolftaleína… 22,10 mL»**: la fenolftaleína vira en el salto: **22,10 mL es la equivalencia de verdad**.
-- **«indicador que cambia de color a pH 12»**: se pasa de la equivalencia: sigue echando NaOH hasta que el **exceso** da pH 12.
-- **«diferencia entre las concentraciones»**.
+- **«Se calcula, mediante una volumetría ácido-base, la concentración molar de ácido acético presente en 2,00 mL de vinagre»**: «volumetría» = valoración. El objetivo aquí **no es el pH**: es averiguar **cuánto ácido acético (CH₃COOH) hay** en el vinagre, midiendo cuánta NaOH hace falta para gastarlo.
+- **«disuelto en 15,0 mL de agua»**: los 2,00 mL de vinagre se echan en 15,0 mL de agua → en el matraz hay **17,0 mL**. El agua no cambia los mmol de acético (solo diluye).
+- **«Se utilizan NaOH 0,139 M como valorante y fenolftaleína como indicador»**: en la **bureta**, NaOH. El **indicador** es un tinte que **cambia de color** a un cierto pH (teoría, Paso 6). La fenolftaleína pasa de incolora a **rosa** a pH ≈ 8-10: justo en el **salto** de un ácido débil con NaOH.
+- **«y se requieren 22,10 mL de base para llegar al punto final»**: «punto final» = cuando el indicador cambia de color y paro. Con la fenolftaleína, el punto final **coincide con la equivalencia**: 22,10 mL es el volumen bueno.
+- **«uno de los miembros del equipo se equivocó y usó un indicador que cambia de color a pH 12»**: ese indicador no cambia en el salto: sigue sin cambiar **hasta pH 12**, así que el compañero **se pasa** echando NaOH… y cree que todo eso era para el acético.
+- **«Calcula la diferencia entre las concentraciones obtenidas en ambos casos»**: la concentración «bien» (con 22,10 mL) menos la «mal» (con el volumen al que se llega a pH 12).
+- **«pKa(CH₃COOH) = 4,74. Supón volúmenes aditivos»**: el volumen del matraz = 17,0 + lo echado.
 
-**Datos:** NaOH 0,139 M · V_eq 22,10 mL · V inicial 17,0 mL. **Me piden:** la diferencia de concentraciones.
+**Datos:** 2,00 mL de vinagre en 17,0 mL · NaOH 0,139 M · 22,10 mL con fenolftaleína · el otro indicador vira a pH 12. **Me piden:** la diferencia de concentraciones.
 
-**¿Qué pasa? Momento a momento:**
-- **Hasta 22,10 mL:** el acético se neutraliza; equivalencia.
-- **Después:** la NaOH sobra; a pH 12 sobran 0,01 M de OH⁻.
-- **El error:** el del indicador de pH 12 cree que **todo** lo que echó reaccionó con acético.
+**Antes de nada: la reacción y la idea.**
 
 **Reacción** CH₃COOH + OH⁻ → CH₃COO⁻ + H₂O
 
-**Lo que vamos a hacer:** Concentración bien (①). V a pH 12 (②). Concentración mal (③). Diferencia (④).
+En la equivalencia, **mmol de OH⁻ echados = mmol de CH₃COOH que había**. Por eso, si conozco los mL de NaOH, sé cuánto ácido había. Si me paso de mL, creo que había **más** ácido del que hay.
+
+| Caso | Indicador | mL de NaOH | Qué pienso |
+|---|---|---|---|
+| **Bien** | fenolftaleína (vira en el salto) | 22,10 | mmol acético = mmol OH⁻ de 22,10 mL |
+| **Mal** | vira a pH 12 (después del salto) | ? (más) | mmol acético = mmol OH⁻ de esos mL ✘ |
+
+**Lo que vamos a hacer:** la concentración buena (①); el volumen al que se llega a pH 12 (②); la concentración mala (③); la resta (④).
 
 [[PLAN
-22,10 mL · 0,139 M --[① ÷ 2,00 mL]--> !1,536 M
-(0,139 V − 3,072)/(17 + V) = 0,01 --[②]--> 25,13 mL --[③ × 0,139 ÷ 2,00]--> !1,747 M --[④ resta]--> !0,21 M
+Bien: 22,10 mL · 0,139 M = 3,072 mmol --[① ÷ 2,00 mL de vinagre]--> !1,536 M
+Mal: pH 12 → [OH⁻] sobrante = 0,01 M --[② (0,139·V − 3,072)/(17,0 + V) = 0,01]--> V = 25,13 mL --[③ × 0,139 ÷ 2,00]--> !1,747 M
+1,747 − 1,536 --[④]--> !0,21 ≈ 0,2 M
 ]]
 
-**① Bien:** 22,10 · 0,139 = 3,072 mmol de acético → 3,072/2,00 = **1,536 M**.
+#### 🧪 Paso 0 · El montaje
 
-**② Volumen a pH 12** ([OH⁻] = 0,01 M de NaOH sobrante)
+[[IMG img/t10_P10-61_L1.svg 100%]]
 
-(pH 12 → pOH = 14 − 12 = 2 → [OH⁻] = 10⁻² = 0,01 M. Si echo V mL, entran 0,139·V mmol de OH⁻, 3,072 se gastan con el acético y sobran 0,139·V − 3,072, en 17,0 + V mL.)
+#### 🧪 Bien · Con fenolftaleína
 
-$$\dfrac{0{,}139\,V - 3{,}072}{17{,}0 + V} = 0{,}01 \Rightarrow 0{,}129\,V = 3{,}242 \Rightarrow V = 25{,}13\ \text{mL}$$
+[[IMG img/t10_P10-61_L2.svg 100%]]
 
-Paso a paso: 0,139·V − 3,072 = 0,01·(17,0 + V) = 0,170 + 0,01·V → 0,139·V − 0,01·V = 0,170 + 3,072 → **0,129·V = 3,242** → V = 3,242/0,129 = **25,13 mL**.
+**①** En el punto final (= equivalencia), lo que eché de OH⁻ es justo lo que había de acético:
+1. mmol de OH⁻ = 22,10 mL · 0,139 M = **3,072 mmol**.
+2. Por la reacción (1 a 1), mmol de CH₃COOH = **3,072 mmol**.
+3. Estaban en los **2,00 mL de vinagre** (el agua de dilución no cuenta: me preguntan por el vinagre): c = 3,072 / 2,00 = **1,536 M**.
 
-**③ Mal:** 25,13 · 0,139/2,00 = **1,747 M**.
+#### 🧪 Mal · Con el indicador de pH 12
 
-**④ Diferencia:** 1,747 − 1,536 = **0,21 M ≈ 0,2 M**.
+[[IMG img/t10_P10-61_L3.svg 100%]]
 
-RESULTADO: **la diferencia es ≈ 0,2 M (1,536 M frente a 1,747 M)**
+**②** ¿A qué volumen llega el matraz a pH 12? Pasada la equivalencia, **sobra NaOH** (base fuerte) y manda ella (el CH₃COO⁻ es una base débil: no aporta casi nada al lado):
+1. pH 12 → pOH = 14 − 12 = 2 → **[OH⁻] = 10⁻² = 0,01 M**.
+2. OH⁻ que sobra (mmol) = lo que echo − lo que se gastó con el acético = **0,139·V − 3,072**.
+3. Volumen total = **17,0 + V** mL.
+
+$$\dfrac{0{,}139\,V - 3{,}072}{17{,}0 + V} = 0{,}01$$
+
+Despejo paso a paso:
+1. Paso el (17,0 + V) multiplicando: 0,139·V − 3,072 = 0,01·(17,0 + V) = **0,170 + 0,01·V**.
+2. Las V a la izquierda y los números a la derecha: 0,139·V − 0,01·V = 0,170 + 3,072 → **0,129·V = 3,242**.
+3. Divido: V = 3,242 / 0,129 = **25,13 mL**.
+
+**Compruebo:** echo 0,139 · 25,13 = 3,493 mmol; sobran 3,493 − 3,072 = 0,421 mmol en 17,0 + 25,13 = 42,13 mL → 0,421/42,13 = 0,0100 M → pOH 2 → pH **12** ✔.
+
+**③** El compañero cree que esos 25,13 mL eran la equivalencia:
+1. mmol «de acético» = 25,13 · 0,139 = **3,493 mmol** (de verdad, 0,421 de ellos sobraron).
+2. c = 3,493 / 2,00 = **1,747 M**.
+
+**④ La diferencia:** 1,747 − 1,536 = **0,21 M ≈ 0,2 M**.
+
+**¿Tiene sentido?** El indicador malo vira **tarde** → se echa NaOH de más → parece que había **más** ácido → concentración **mayor** ✔.
+
+**Resultado: la diferencia es 0,2 M (1,536 M bien frente a 1,747 M mal)** (el profesor: 0,2 M ✔).
 
 **Lo que tienes que llevarte:**
 - **El indicador tiene que virar en el salto.** Si vira después, te pasas de base y sobrestimas el ácido.
