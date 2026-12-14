@@ -515,11 +515,12 @@ D['P10-1'] = P([('Lo que echo', [('BrCH₂COOH', 10, 'r')], ['BrCH₂COOH 0,0500
 
 D['P10-2'] = P([('Oxálico', [('H₂C₂O₄', 8, 'r')], ['50 mmol H₂C₂O₄']),
                 ('+ NaOH, 50 mmol', [('H₂C₂O₄', 8, 'r'), ('OH⁻', 8, 'x'), ('Na⁺', 8, 'e')], ['NaOH → Na⁺ + OH⁻', 'el OH⁻ quita el 1.er H⁺']),
-                ('Solo queda HC₂O₄⁻', [('HC₂O₄⁻', 8, 'p'), ('Na⁺', 8, 'e')], ['50 HC₂O₄⁻ + 50 Na⁺', 'en 200 mL'])],
+                ('Solo queda HC₂O₄⁻', [('HC₂O₄⁻', 8, 'p'), ('Na⁺', 8, 'e')], ['50 HC₂O₄⁻ + 50 Na⁺', 'en 200 mL']),
+                ('Equilibrio del anfótero', [('HC₂O₄⁻', 6, 'p'), ('H₂C₂O₄', 1, 'r'), ('C₂O₄²⁻', 1, 'p'), ('H₃O⁺', 1, 'p'), ('Na⁺', 8, 'e')], ['oxalatos: siempre 0,250 M', '+ Na⁺ 0,250 + H₃O⁺ 0,0017'])],
                titulo='P10-2 · Oxálico + NaOH en la misma cantidad: queda la sal ácida (anfótera)',
-               etiquetas=['', 'H₂C₂O₄ + OH⁻ →|HC₂O₄⁻ + H₂O'],
+               etiquetas=['', 'H₂C₂O₄ + OH⁻ →|HC₂O₄⁻ + H₂O', 'da y coge|un poco H⁺ (⇌)'],
                caja_final=['HC₂O₄⁻ puede dar y coger H⁺ (anfótero) → pH = (1,25 + 4,27) / 2 = 2,76',
-                           'Π: [Na⁺] 0,250 + [HC₂O₄⁻] 0,250 = 0,500 M → Π = 0,500 · R · T ≈ 12,2 atm (prof. 12,3)'])
+                           'Π: Na⁺ 0,250 + oxalatos (las 3 formas) 0,250 + H₃O⁺ 0,0017 = 0,5017 M → Π = 12,3 atm'])
 
 D['P10-3'] = P([('Lo que echo', [('HA', 10, 'r')], ['HA 0,100 M']),
                 ('Se rompe x', [('HA', 7, 'r'), ('A⁻', 3, 'p'), ('H₃O⁺', 3, 'p')], ['quedan 0,100 − x']),
