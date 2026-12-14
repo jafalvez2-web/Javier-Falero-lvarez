@@ -1563,34 +1563,72 @@ Despejo paso a paso:
 
 ### Los detalles del enunciado
 
-- **«20,00 mL de NH₃ 0,318 M»**: 6,36 mmol.
-- **«HCl 0,475 M»**: V_eq = 6,36/0,475 = **13,39 mL**.
-- **«(a) 10,00 mL»**: antes de la equivalencia → tampón. **«(b) 15,00 mL»**: después → sobra HCl.
+- **«En la valoración de 20,00 mL de NH₃ 0,318 M»**: en el **matraz**, amoníaco: **base débil**. mmol = 20,00 · 0,318 = **6,36 mmol de NH₃**.
+- **«con HCl 0,475 M»**: en la **bureta**, ácido fuerte. Cada H₃O⁺ le pone un H a un NH₃, del todo. El pH **baja**.
+- **«calcula el pH cuando se han añadido (a) 10,00 mL, (b) 15,00 mL, (c) en el punto de equivalencia»**: tres momentos. ¡Ojo al orden! El de la equivalencia (c) cae **entre** a y b (lo calculo abajo: 13,39 mL). Los hago en el orden en que pasan en el matraz: a → c → b.
+- **«(Kb = 1,8·10⁻⁵)»**: la del NH₃. pKb = −log(1,8·10⁻⁵) = 4,745 → pKa = 14 − 4,745 = **9,255**; Ka = Kw/Kb = 10⁻¹⁴/1,8·10⁻⁵ = **5,56·10⁻¹⁰**.
 
-**Datos:** 6,36 mmol NH₃ · pKa 9,255 · HCl 0,475 M. **Me piden:** pH a 10, 15 mL y en la equivalencia.
+**Datos:** 6,36 mmol NH₃ en 20,00 mL · Kb 1,8·10⁻⁵ (pKa 9,255) · HCl 0,475 M. **Me piden:** el pH a 10,00 mL, a 15,00 mL y en la equivalencia.
 
-**¿Qué pasa? Momento a momento:**
-- **10 mL:** 4,75 mmol de H⁺ → 1,61 NH₃ + 4,75 NH₄⁺: tampón.
-- **13,39 mL:** solo NH₄⁺ (6,36 en 33,39 mL).
-- **15 mL:** 7,125 mmol de H⁺ → sobran 0,765.
+**Antes de nada: ¿cuándo se acaba el NH₃?**
 
 **Reacción** NH₃ + H₃O⁺ → NH₄⁺ + H₂O
 
-**Lo que vamos a hacer:** Tampón (①). Exceso (②). Equivalencia (③).
+Equivalencia: 6,36 mmol / 0,475 M = **13,39 mL**. Así que:
+
+| Apartado | V (mL) | mmol H₃O⁺ | Dónde estoy | Qué hay | Cómo saco el pH |
+|---|---|---|---|---|---|
+| **a** | 10,00 | 4,75 | antes de 13,39 | NH₃ + NH₄⁺ | tampón: H-H |
+| **c** | 13,39 | 6,36 | justo en 13,39 | solo NH₄⁺ | ácido débil solo (Ka) |
+| **b** | 15,00 | 7,125 | después de 13,39 | NH₄⁺ + sobra H₃O⁺ | manda el fuerte |
+
+**Lo que vamos a hacer:** a) tabla y H-H (①); c) tabla, concentración y tabla con x (②); b) tabla y el H₃O⁺ que sobra (③).
 
 [[PLAN
-10 mL: 1,61 · 4,75 --[① H-H]--> !8,79
-15 mL: 0,765 mmol H⁺ / 35 mL --[②]--> !1,66
-13,39 mL: NH₄⁺ 0,190 M --[③ √(Ka·c)]--> !4,99
+a) 6,36 NH₃ + 4,75 H₃O⁺ --[① tabla → 1,61 / 4,75 · H-H]--> !8,79 ≈ 8,8
+c) 13,39 mL: 6,36 NH₄⁺ en 33,39 mL --[② Ka · √(Ka·c)]--> !4,99 ≈ 5,0
+b) 7,125 H₃O⁺ − 6,36 gastados = 0,765 --[③ ÷ 35,0 mL → −log]--> !1,66 ≈ 1,7
 ]]
 
-**① 10 mL:** entran 10,00 · 0,475 = 4,75 mmol de H₃O⁺ → quedan 6,36 − 4,75 = 1,61 de NH₃ (base) y se forman 4,75 de NH₄⁺ (ácido) → 9,255 + log (1,61/4,75) = 9,255 − 0,47 = **8,79**.
+#### 🧪 Paso 0 · El montaje
 
-**② 15 mL:** entran 15,00 · 0,475 = 7,125 mmol; 6,36 se gastan con el NH₃ → sobran 7,125 − 6,36 = 0,765 mmol de H₃O⁺ en 20 + 15 = 35,0 mL → [H₃O⁺] = 0,765/35,0 = 0,0219 M → **1,66**.
+[[IMG img/t10_P10-62_L1.svg 100%]]
 
-**③ Equivalencia** ([NH₄⁺] = 6,36/33,39 = 0,190 M; Ka = 5,6·10⁻¹⁰)
+#### 🧪 Apartado a · 10,00 mL
 
-Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
+[[IMG img/t10_P10-62_L2.svg 100%]]
+
+**①** 10,00 · 0,475 = **4,75 mmol de H₃O⁺**:
+
+| | NH₃ | H₃O⁺ | NH₄⁺ |
+|---|---|---|---|
+| Antes (mmol) | 6,36 | 4,75 | 0 |
+| Reacciona | −4,75 | −4,75 | +4,75 |
+| **Después** | **1,61** | **0** | **4,75** |
+
+Quedan NH₃ (base) y NH₄⁺ (ácido) → tampón → H-H:
+
+$$\text{pH} = 9{,}255 + \log\dfrac{1{,}61}{4{,}75}$$
+
+1. 1,61 / 4,75 = **0,339**.
+2. log 0,339 = **−0,47**.
+3. pH = 9,255 − 0,47 = **8,79** ≈ 8,8.
+
+**¿Tiene sentido?** Más ácido que base → pH por debajo del pKa ✔.
+
+#### 🧪 Apartado c · La equivalencia (13,39 mL)
+
+[[IMG img/t10_P10-62_L3.svg 100%]]
+
+**②** 6,36 mmol de H₃O⁺: justo para todos los NH₃:
+
+| | NH₃ | H₃O⁺ | NH₄⁺ |
+|---|---|---|---|
+| Antes (mmol) | 6,36 | 6,36 | 0 |
+| Reacciona | −6,36 | −6,36 | +6,36 |
+| **Después** | **0** | **0** | **6,36** |
+
+Solo NH₄⁺ → **ácido débil**. 6,36 mmol en 20,00 + 13,39 = **33,39 mL** → c = 6,36/33,39 = **0,190 M**.
 
 **Reacción** NH₄⁺ + H₂O ⇌ NH₃ + H₃O⁺
 
@@ -1602,16 +1640,39 @@ Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
 
 $$K_a = \dfrac{[\text{NH}_{3}]\cdot[\text{H}_{3}\text{O}^{+}]}{[\text{NH}_{4}^{+}]} = \dfrac{x\cdot x}{0{,}190 - x}$$
 
-**¿Puedo quitar la x de «0,190 − x»?** Sí: c = 0,190 es mucho mayor que 100·Ka = 5,6·10⁻⁸. Eso quiere decir que se rompe muy poco, así que x es tan pequeña al lado de 0,190 que restarla no cambia nada: 0,190 − x ≈ 0,190. Queda Ka = x²/0,190 → paso el 0,190 multiplicando: x² = Ka·0,190 → raíz: x = √(Ka·0,190):
+**¿Puedo quitar la x?** 100·Ka = 5,56·10⁻⁸, muchísimo menor que 0,190 → **sí**.
+1. x² = 5,56·10⁻¹⁰ · 0,190 = **1,06·10⁻¹⁰**.
+2. x = √(1,06·10⁻¹⁰) = **1,03·10⁻⁵ M** = [H₃O⁺].
+3. pH = −log(1,03·10⁻⁵) = **4,99** ≈ 5,0.
 
-$$x = \sqrt{5{,}6\cdot10^{-10}\cdot0{,}190} = 1{,}03\cdot10^{-5}\ \text{M} \Rightarrow \text{pH} = 4{,}99$$
+$$x = \sqrt{5{,}56\cdot10^{-10}\cdot0{,}190} = 1{,}03\cdot10^{-5}\ \text{M} \Rightarrow \text{pH} = 4{,}99$$
 
-La x es el **[H₃O⁺]**, así que pH = −log x.
+**¿Tiene sentido?** Base débil + ácido fuerte → en la equivalencia queda el ácido conjugado → pH ácido ✔.
 
-RESULTADO: **a) 8,8 · b) 1,7 · c) 5,0**
+#### 🧪 Apartado b · 15,00 mL: me paso
+
+[[IMG img/t10_P10-62_L4.svg 100%]]
+
+**③** 15,00 · 0,475 = **7,125 mmol de H₃O⁺**, pero solo hay 6,36 de NH₃:
+
+| | NH₃ | H₃O⁺ | NH₄⁺ |
+|---|---|---|---|
+| Antes (mmol) | 6,36 | 7,125 | 0 |
+| Reacciona | −6,36 | −6,36 | +6,36 |
+| **Después** | **0** | **0,765** | **6,36** |
+
+**Sobra ácido fuerte** (0,765 mmol de H₃O⁺). Manda él (el NH₄⁺, débil, no aporta casi nada):
+1. Volumen: 20,00 + 15,00 = **35,0 mL**.
+2. [H₃O⁺] = 0,765 / 35,0 = **0,0219 M**.
+3. pH = −log(0,0219) = **1,66** ≈ 1,7.
+
+**¿Tiene sentido?** De 13,39 a 15,00 mL (solo 1,6 mL más) el pH cae de 5 a 1,7: es el **salto** de la curva. Pasada la equivalencia, cada gota de ácido fuerte ya no tiene NH₃ que la frene ✔.
+
+**Resultado: a) pH 8,8 · b) pH 1,7 · c) pH 5,0** (el profesor: 8,8 · 1,7 · 5,0 ✔).
 
 **Lo que tienes que llevarte:**
 - **Pasada la equivalencia, el pH cae en picado**: en 1,6 mL pasa de 5 a 1,7.
+- Si los apartados no van en orden de volumen, **ordénalos tú**: mira primero dónde cae la equivalencia.
 
 <div class="preg-aviso">🎓 <b>Pregunta de teoría de examen</b> · sale de lo que acabas de hacer</div>
 

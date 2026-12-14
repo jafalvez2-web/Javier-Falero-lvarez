@@ -3023,6 +3023,36 @@ def L61_3():
 
 for _k, _f in enumerate((L61_1, L61_2, L61_3), 1):
     D[f'P10-61_L{_k}'] = _f
+_f62 = lambda V: ph_exacto(0, 0.475 * V / (20 + V), [(6.36 / (20 + V), [9.255], 1)])
+
+
+def L62_1():
+    return _montaje(1, 'Paso 0 · El montaje: HCl en la bureta, el NH₃ en el matraz', RO,
+                    'HCl 0,475 M', RO, '20,00 mL de NH₃ 0,318 M = 6,36 mmol', AZ,
+                    ['Cae ácido fuerte: cada H₃O⁺', 'le pone un H a un NH₃ (→).', 'El pH BAJA.'],
+                    ['6,36 mmol ÷ 0,475 M = 13,39 mL:', 'ahí se acaba el NH₃', '(equivalencia).'])
+
+
+def L62_2():
+    return _esc_punto(2, 'Apartado a · V = 10,00 mL (4,75 mmol de H₃O⁺): antes de la equivalencia', VE, _f62, 20, 5, 10, 'a) 8,79',
+                      [('NH₃', C_NH3), ('NH₄⁺', C_NH4), ('NH₄⁺', C_NH4), ('NH₄⁺', C_NH4), ('Cl⁻', C_CL), ('NH₃', C_NH3), ('NH₄⁺', C_NH4), ('Cl⁻', C_CL), ('Cl⁻', C_CL)],
+                      ['4,75 H₃O⁺ ponen un H', 'a 4,75 de los 6,36 NH₃'], ['Quedan 1,61 NH₃', 'y 4,75 NH₄⁺ → tampón', '→ pH 8,79'], dl=(8, -10))
+
+
+def L62_3():
+    return _esc_punto(3, 'Apartado c · V = 13,39 mL (6,36 mmol de H₃O⁺): equivalencia', NA, _f62, 20, 5, 13.39, 'c) 4,99',
+                      [('NH₄⁺', C_NH4)] * 4 + [('Cl⁻', C_CL)] * 2 + [('NH₄⁺', C_NH4), ('NH₃', C_NH3), ('H₃O⁺', C_H3O)],
+                      ['6,36 H₃O⁺ ponen un H', 'a TODOS los NH₃'], ['Solo NH₄⁺:', 'ácido débil (Ka)', '→ pH 4,99'])
+
+
+def L62_4():
+    return _esc_punto(4, 'Apartado b · V = 15,00 mL (7,125 mmol de H₃O⁺): me paso', RO, _f62, 20, 5, 15, 'b) 1,66',
+                      [('NH₄⁺', C_NH4), ('H₃O⁺', C_H3O), ('NH₄⁺', C_NH4), ('NH₄⁺', C_NH4), ('Cl⁻', C_CL), ('NH₄⁺', C_NH4), ('Cl⁻', C_CL), ('H₃O⁺', C_H3O), ('Cl⁻', C_CL)],
+                      ['6,36 se gastan con el NH₃;', 'sobran 0,765 H₃O⁺'], ['Manda el fuerte:', '0,765/35,0 = 0,0219 M', '→ pH 1,66'])
+
+
+for _k, _f in enumerate((L62_1, L62_2, L62_3, L62_4), 1):
+    D[f'P10-62_L{_k}'] = _f
 
 
 
