@@ -120,35 +120,53 @@ cada V --[③ tabla de mmol]--> ¿qué queda? --[④ fórmula del momento]--> !p
 
 ### Los detalles del enunciado
 
-- **«100,0 mL… 0,125 M de ácido succínico (HOOC-CH₂-CH₂-COOH)»**: **diprótico** (dos COOH): 12,5 mmol.
-- **«NaOH 0,400 M»**: V_eq1 = 12,5/0,400 = **31,25 mL**; V_eq2 = **62,5 mL**.
-- **«los puntos más significativos»**: los **cinco** de la diap. 37-38.
-- **«pKa = 4,2 y 5,6»**.
+- **«Se dispone de 100,0 mL de una disolución 0,125 M de ácido succínico (HOOC-CH₂-CH₂-COOH)»**: lo que hay en el **matraz**. Fíjate en la fórmula: tiene **dos –COOH**, y cada uno tiene un H que se puede ir → es un ácido **diprótico** (dos H). Lo escribo como **H₂C₄H₄O₄** (los dos H que se van, delante). mmol = 100,0 mL · 0,125 M = **12,5 mmol**.
+- **«y se quiere calcular la curva de valoración con NaOH 0,400 M»**: «valorar» = ir echando la NaOH **poco a poco** desde una bureta e ir midiendo el pH. La curva es el dibujo del pH frente a los mL echados.
+- **«Determina los volúmenes y el pH de los puntos más significativos de dicha curva»**: con un diprótico son **cinco puntos** (diap. 37-38): el inicio, la mitad del 1.er H, cuando se ha ido el 1.er H entero, la mitad del 2.º y cuando se han ido los dos.
+- **«pKa(H₂Succ.) = 4,2 y 5,6»**: pKa1 = **4,2** (el 1.er H: pareja H₂C₄H₄O₄/HC₄H₄O₄⁻) y pKa2 = **5,6** (el 2.º H: pareja HC₄H₄O₄⁻/C₄H₄O₄²⁻). «Succ.» es la abreviatura del profesor para el succinato.
+- **«Supón volúmenes aditivos»**: el volumen del matraz = 100,0 mL + lo que lleve echado de NaOH.
 
-**Datos:** 12,5 mmol H₂C₄H₄O₄ · pKa 4,2 y 5,6 · NaOH 0,400 M. **Me piden:** V y pH de los cinco puntos.
+**Datos:** 12,5 mmol de H₂C₄H₄O₄ en 100,0 mL · pKa1 4,2 · pKa2 5,6 · NaOH 0,400 M. **Me piden:** el volumen y el pH de los cinco puntos.
 
-**¿Qué pasa? Momento a momento:**
-- **① V = 0:** solo H₂C₄H₄O₄.
-- **② V = 15,6 mL:** la mitad del 1.er H: H₂C₄H₄O₄ = HC₄H₄O₄⁻.
-- **③ V = 31,25 mL:** solo HC₄H₄O₄⁻ (anfótero).
-- **④ V = 46,9 mL:** HC₄H₄O₄⁻ = C₄H₄O₄²⁻.
-- **⑤ V = 62,5 mL:** solo C₄H₄O₄²⁻, en 162,5 mL.
+**Antes de nada: ¿cuándo se acaba cada H?** La NaOH se rompe entera (NaOH → Na⁺ + OH⁻) y cada OH⁻ le quita un H al ácido, del todo. Primero se van los **1.os H** de todas las moléculas, y luego los **2.os**:
 
-**Reacción** H₂C₄H₄O₄ + OH⁻ → HC₄H₄O₄⁻ + H₂O · HC₄H₄O₄⁻ + OH⁻ → C₄H₄O₄²⁻ + H₂O
+**Reacción** (1.er H) H₂C₄H₄O₄ + OH⁻ → HC₄H₄O₄⁻ + H₂O
 
-**Lo que vamos a hacer:** V_eq (①). Inicio (②). Semiequivalencias y anfótero (③). 2.ª equivalencia (④).
+**Reacción** (2.º H) HC₄H₄O₄⁻ + OH⁻ → C₄H₄O₄²⁻ + H₂O
+
+1. Para quitar los 12,5 primeros H necesito **12,5 mmol de OH⁻** → V = 12,5 mmol / 0,400 M = **31,25 mL** (1.ª equivalencia).
+2. Para los 12,5 segundos, otros 12,5 mmol → **otros 31,25 mL**: 62,5 mL en total (2.ª equivalencia).
+3. Las mitades: 31,25/2 = **15,6 mL** y 31,25 + 15,6 = **46,9 mL**.
+
+| Punto | V (mL) | Qué hay en el matraz | Cómo saco el pH |
+|---|---|---|---|
+| **①** | 0 | solo H₂C₄H₄O₄ | ácido débil solo (Ka1) |
+| **②** | 15,6 | mitad H₂C₄H₄O₄, mitad HC₄H₄O₄⁻ | tampón: pH = pKa1 |
+| **③** | 31,25 | solo HC₄H₄O₄⁻ | anfótero: (pKa1 + pKa2)/2 |
+| **④** | 46,9 | mitad HC₄H₄O₄⁻, mitad C₄H₄O₄²⁻ | tampón: pH = pKa2 |
+| **⑤** | 62,5 | solo C₄H₄O₄²⁻ | base débil sola (Kb = Kw/Ka2) |
+
+**Lo que vamos a hacer:** un punto cada vez, en orden: ① tabla con x; ② y ④ tabla de mmol + H-H; ③ la media de los pKa; ⑤ tabla con x y la Kb.
 
 [[PLAN
-12,5 mmol --[① ÷ 0,400]--> V_eq 31,25 mL --[② √(Ka1·c)]--> !① 2,56
-15,6 · 31,25 · 46,9 mL --[③ pKa1 · media de los pKa · pKa2]--> !② 4,2 · ③ 4,9 · ④ 5,6
-C₄H₄O₄²⁻ 12,5 mmol / 162,5 mL --[④ Kb = Kw/Ka2]--> !⑤ 9,24
+12,5 mmol --[÷ 0,400 M]--> V_eq1 = 31,25 mL · V_eq2 = 62,5 mL
+① 0,125 M ácido débil --[x = √(Ka1·c)]--> !① 2,55
+② 15,6 mL · ④ 46,9 mL --[mitad y mitad → log 1 = 0]--> !② 4,2 · ④ 5,6
+③ 31,25 mL anfótero --[(pKa1 + pKa2)/2]--> !③ 4,9
+⑤ 12,5 mmol C₄H₄O₄²⁻ en 162,5 mL --[Kb = Kw/Ka2 · x = √(Kb·c)]--> !⑤ 9,24
 ]]
 
-**① Volúmenes:** 0 · 31,25/2 = 15,6 · 31,25 · 31,25 + 15,6 = 46,9 · 2 · 31,25 = 62,5 mL.
+#### 🧪 Paso 0 · El montaje
 
-**② Inicio** (Ka1 = 10⁻⁴·² = 6,3·10⁻⁵)
+[[IMG img/t10_P10-52_L1.svg 100%]]
 
-Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
+En la bureta, la NaOH 0,400 M; en el matraz, los 100,0 mL de ácido succínico con el electrodo del pH-metro. Abro la llave, cae NaOH, apunto el pH… y así hasta 62,5 mL y algo más.
+
+#### 🧪 Punto ① · V = 0: el ácido succínico solo
+
+[[IMG img/t10_P10-52_L2.svg 100%]]
+
+Todavía no he echado nada: es un **ácido débil solo**. Unos poquísimos sueltan su **1.er H** al agua. (El 2.º casi no se va: el HC₄H₄O₄⁻ que se forma es poquísimo y su Ka2 es más pequeña; lo ignoro.) Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
 
 **Reacción** H₂C₄H₄O₄ + H₂O ⇌ HC₄H₄O₄⁻ + H₃O⁺
 
@@ -158,19 +176,53 @@ Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
 | Cambio | −x | +x | +x |
 | **Equilibrio** | **0,125 − x** | **x** | **x** |
 
+Ka1 = 10⁻⁴·² = **6,31·10⁻⁵**.
+
 $$K_{a1} = \dfrac{[\text{HC}_{4}\text{H}_{4}\text{O}_{4}^{-}]\cdot[\text{H}_{3}\text{O}^{+}]}{[\text{H}_{2}\text{C}_{4}\text{H}_{4}\text{O}_{4}]} = \dfrac{x\cdot x}{0{,}125 - x}$$
 
-**¿Puedo quitar la x de «0,125 − x»?** Sí: c = 0,125 es mucho mayor que 100·Ka1 = 6,3·10⁻³. Eso quiere decir que se rompe muy poco, así que x es tan pequeña al lado de 0,125 que restarla no cambia nada: 0,125 − x ≈ 0,125. Queda Ka1 = x²/0,125 → paso el 0,125 multiplicando: x² = Ka1·0,125 → raíz: x = √(Ka1·0,125):
+**¿Puedo quitar la x de «0,125 − x»?** La regla: c > 100·K. 100·Ka1 = 6,31·10⁻³, y 0,125 es mayor (20 veces) → **sí**: 0,125 − x ≈ 0,125. Queda:
+1. Ka1 = x² / 0,125.
+2. Paso el 0,125 multiplicando: x² = 6,31·10⁻⁵ · 0,125 = **7,89·10⁻⁶**.
+3. Raíz: x = √(7,89·10⁻⁶) = **2,81·10⁻³ M**.
+4. La x es el [H₃O⁺] → pH = −log(2,81·10⁻³) = **2,55**.
 
-$$x = \sqrt{6{,}3\cdot10^{-5}\cdot0{,}125} = 2{,}8\cdot10^{-3}\ \text{M} \Rightarrow \text{pH} = 2{,}56$$
+$$x = \sqrt{6{,}31\cdot10^{-5}\cdot0{,}125} = 2{,}81\cdot10^{-3}\ \text{M} \Rightarrow \text{pH} = 2{,}55$$
 
-La x es el **[H₃O⁺]**, así que pH = −log x.
+**Compruebo la x:** 2,81·10⁻³ al lado de 0,125 es un 2 % → quitarla estaba bien ✔. (Sin quitarla, con la ecuación de 2.º grado, sale 2,56: la diferencia es de redondeo.)
 
-**③ Los tres del medio.** Las dos semiequivalencias son tampones mitad y mitad: ② pH = pKa1 = **4,2** · ④ pH = pKa2 = **5,6**.
+#### 🧪 Punto ② · V = 15,6 mL: la mitad del 1.er H
 
-El ③ (1.ª equivalencia, 31,25 mL) es el anfótero solo: 12,5 mmol de HC₄H₄O₄⁻ en 100 + 31,25 = 131,25 mL → c = 12,5/131,25 = **0,0952 M**.
+[[IMG img/t10_P10-52_L3.svg 100%]]
 
-**La forma más corta (la del examen): la media de los dos pKa.** El HC₄H₄O₄⁻ es anfótero: unos HC₄H₄O₄⁻ dan su H (eso baja el pH) y otros cogen uno (eso lo sube). Se compensan, y el pH se queda **justo a mitad de camino** entre los dos pKa. Es la fórmula de la diapositiva, y el profesor llega a ella al final del Ejercicio 10.5:
+He echado 15,6 mL · 0,400 M = **6,25 mmol de OH⁻**. Cada uno quita un 1.er H:
+
+| | H₂C₄H₄O₄ | OH⁻ | HC₄H₄O₄⁻ |
+|---|---|---|---|
+| Antes (mmol) | 12,5 | 6,25 | 0 |
+| Reacciona | −6,25 | −6,25 | +6,25 |
+| **Después** | **6,25** | **0** | **6,25** |
+
+Quedan las dos formas de la pareja del 1.er H, **mitad y mitad** → tampón → H-H con pKa1:
+
+$$\text{pH} = 4{,}2 + \log\dfrac{6{,}25}{6{,}25} = 4{,}2 + \log 1 = 4{,}2 + 0 = 4{,}2$$
+
+Por eso este punto sale **sin cuentas**: en la mitad, base = ácido, el cociente es 1, el log de 1 es 0 y **pH = pKa1**.
+
+#### 🧪 Punto ③ · V = 31,25 mL: 1.ª equivalencia (se ha ido el 1.er H de todos)
+
+[[IMG img/t10_P10-52_L4.svg 100%]]
+
+12,5 mmol de OH⁻ (31,25 mL · 0,400 M):
+
+| | H₂C₄H₄O₄ | OH⁻ | HC₄H₄O₄⁻ |
+|---|---|---|---|
+| Antes (mmol) | 12,5 | 12,5 | 0 |
+| Reacciona | −12,5 | −12,5 | +12,5 |
+| **Después** | **0** | **0** | **12,5** |
+
+Solo queda **HC₄H₄O₄⁻**: todavía tiene un H que puede dar (→ C₄H₄O₄²⁻) y puede coger uno (→ H₂C₄H₄O₄) → es un **anfótero**. Está en 100 + 31,25 = 131,25 mL → c = 12,5/131,25 = **0,0952 M** (para la media no hace falta, pero sí para el recuadro).
+
+**La forma más corta: la media de los dos pKa.** Unos HC₄H₄O₄⁻ dan su H (eso baja el pH) y otros cogen uno (eso lo sube). Se compensan, y el pH se queda **justo a mitad de camino** entre los dos pKa. Es la fórmula de la diapositiva, y el profesor llega a ella al final del Ejercicio 10.5:
 
 $$\text{pH} = \dfrac{\text{p}K_{a1} + \text{p}K_{a2}}{2} = \dfrac{4{,}2 + 5{,}6}{2} = 4{,}9$$
 
@@ -215,9 +267,33 @@ $$[\text{H}_3\text{O}^+] = \dfrac{K_{a1}\cdot[\text{H}_{2}\text{C}_{4}\text{H}_{
 
 Sale lo mismo que con la media: **pH = 4,9** ✔.
 
-**④ 2.ª equivalencia** ([C₄H₄O₄²⁻] = 12,5/162,5 = 0,0769 M; Kb = 10⁻¹⁴/10⁻⁵·⁶ = 4,0·10⁻⁹)
+#### 🧪 Punto ④ · V = 46,9 mL: la mitad del 2.º H
 
-Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
+[[IMG img/t10_P10-52_L5.svg 100%]]
+
+En total llevo 46,9 mL · 0,400 M = **18,75 mmol de OH⁻**. Los primeros 12,5 ya se gastaron en los 1.os H (punto ③). Me quedan **6,25** para los 2.os H:
+
+| | HC₄H₄O₄⁻ | OH⁻ | C₄H₄O₄²⁻ |
+|---|---|---|---|
+| Antes (mmol) | 12,5 | 6,25 | 0 |
+| Reacciona | −6,25 | −6,25 | +6,25 |
+| **Después** | **6,25** | **0** | **6,25** |
+
+Mitad y mitad de la pareja del 2.º H → H-H con **pKa2**:
+
+$$\text{pH} = 5{,}6 + \log\dfrac{6{,}25}{6{,}25} = 5{,}6 + 0 = 5{,}6$$
+
+#### 🧪 Punto ⑤ · V = 62,5 mL: 2.ª equivalencia (se han ido los dos H)
+
+[[IMG img/t10_P10-52_L6.svg 100%]]
+
+25 mmol de OH⁻ en total: 12,5 para los 1.os H y 12,5 para los 2.os. Queda **solo C₄H₄O₄²⁻**: 12,5 mmol en 100 + 62,5 = **162,5 mL** → c = 12,5/162,5 = **0,0769 M**.
+
+El C₄H₄O₄²⁻ es la base de la pareja del 2.º H → es una **base débil**: coge un poco de H del agua y suelta OH⁻.
+
+**Su Kb.** En una pareja, Ka · Kb = Kw (diapositivas). La pareja del C₄H₄O₄²⁻ es la del **2.º H**, así que uso la **Ka2**:
+1. Ka2 = 10⁻⁵·⁶ = **2,51·10⁻⁶**.
+2. Kb = Kw / Ka2 = 10⁻¹⁴ / 2,51·10⁻⁶ = **3,98·10⁻⁹**.
 
 **Reacción** C₄H₄O₄²⁻ + H₂O ⇌ HC₄H₄O₄⁻ + OH⁻
 
@@ -229,16 +305,23 @@ Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
 
 $$K_b = \dfrac{[\text{HC}_{4}\text{H}_{4}\text{O}_{4}^{-}]\cdot[\text{OH}^{-}]}{[\text{C}_{4}\text{H}_{4}\text{O}_{4}^{2-}]} = \dfrac{x\cdot x}{0{,}0769 - x}$$
 
-**¿Puedo quitar la x de «0,0769 − x»?** Sí: c = 0,0769 es mucho mayor que 100·Kb = 4,0·10⁻⁷. Eso quiere decir que se rompe muy poco, así que x es tan pequeña al lado de 0,0769 que restarla no cambia nada: 0,0769 − x ≈ 0,0769. Queda Kb = x²/0,0769 → paso el 0,0769 multiplicando: x² = Kb·0,0769 → raíz: x = √(Kb·0,0769):
+**¿Puedo quitar la x?** 100·Kb = 3,98·10⁻⁷, y 0,0769 es muchísimo mayor → **sí**. Queda:
+1. x² = Kb · 0,0769 = 3,98·10⁻⁹ · 0,0769 = **3,06·10⁻¹⁰**.
+2. x = √(3,06·10⁻¹⁰) = **1,75·10⁻⁵ M** = [OH⁻].
+3. ¡Ojo, es OH⁻! pOH = −log(1,75·10⁻⁵) = **4,76**.
+4. pH = 14 − 4,76 = **9,24**.
 
-$$[\text{OH}^-] = \sqrt{4{,}0\cdot10^{-9}\cdot0{,}0769} = 1{,}75\cdot10^{-5}\ \text{M} \Rightarrow \text{pOH} = 4{,}76 \quad \text{pH} = 9{,}24$$
+$$[\text{OH}^-] = \sqrt{3{,}98\cdot10^{-9}\cdot0{,}0769} = 1{,}75\cdot10^{-5}\ \text{M} \Rightarrow \text{pOH} = 4{,}76 \quad \text{pH} = 9{,}24$$
 
-Ojo: aquí la x es el **[OH⁻]** (la reacción suelta OH⁻), así que primero sale el pOH = −log x, y luego pH = 14 − pOH.
+**¿Tiene sentido?** Cuando se han ido todos los H de un ácido débil, lo que queda es una base → pH **por encima de 7** en la equivalencia ✔.
 
-RESULTADO: **V = 0 → 2,56 · 15,6 mL → 4,2 · 31,25 mL → 4,9 · 46,9 mL → 5,6 · 62,5 mL → 9,24**
+**Fíjate en la curva** (está calculada de verdad): en 31,25 mL **casi no se ve salto**, y en 62,5 mL hay un salto enorme. ⚠️ Es porque los dos pKa (4,2 y 5,6) están muy cerca: el 2.º H empieza a irse antes de que se acabe el 1.º, y la curva sube «de corrido». (Por eso, además, los puntos rojos de ② y ④ no caen clavados en 4,2 y 5,6: el cálculo exacto da 4,16 y 5,65. Lo de «pH = pKa» es la aproximación del profesor, y en el examen es lo que vale.)
+
+**Resultado:** ① 0 mL → **2,55** · ② 15,6 mL → **4,2** · ③ 31,25 mL → **4,9** · ④ 46,9 mL → **5,6** · ⑤ 62,5 mL → **9,24**.
 
 **Lo que tienes que llevarte:**
 - **Diprótico = cinco puntos**, y tres de ellos salen **sin hacer cuentas** (pKa1, media, pKa2).
+- **Los puntos ② y ④ (las mitades) salen sin cuentas**: mitad y mitad → log 1 = 0 → pH = pKa.
 
 ##### P10-53 · 1ª convocatoria, 22 de enero de 2026 (ej. 4) · Citrato potásico con HCl 1,50 M
 

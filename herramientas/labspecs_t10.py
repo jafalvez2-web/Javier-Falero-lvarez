@@ -2591,6 +2591,109 @@ def L5b_3():
 D['P10-5b_L1'] = L5b_1
 D['P10-5b_L2'] = L5b_2
 D['P10-5b_L3'] = L5b_3
+# ------------------------------------------------------------------ Tipo D: escenas genéricas
+def _bureta(x, ytop, ybot, col, etiqueta):
+    """Bureta (x = centro) llena de valorante, con llave y punta."""
+    o = [f"<rect x='{x-9}' y='{ytop}' width='18' height='{ybot-ytop}' rx='3' fill='white' stroke='{GLASS}' stroke-width='1.6'/>",
+         f"<rect x='{x-7}' y='{ytop+18}' width='14' height='{ybot-ytop-20}' fill='{col}' opacity='.35'/>"]
+    for k in range(1, 9):
+        y = ytop + k * (ybot - ytop) / 9
+        o.append(f"<line x1='{x-9}' y1='{y:.1f}' x2='{x-3}' y2='{y:.1f}' stroke='#777'/>")
+    o.append(f"<rect x='{x-14}' y='{ybot+2}' width='28' height='7' rx='2' fill='#555'/>")
+    o.append(f"<line x1='{x}' y1='{ybot}' x2='{x}' y2='{ybot+28}' stroke='{GLASS}' stroke-width='3'/>")
+    o.append(t(x + 16, ytop + 14, etiqueta, 10.5, 'bold', col, 'start'))
+    return ''.join(o)
+
+
+def _matraz(x, ybase, col, liq=.55):
+    """Matraz Erlenmeyer (x = centro, ybase = fondo)."""
+    top = ybase - 95
+    pts = f'{x-12},{top} {x-12},{top+30} {x-58},{ybase} {x+58},{ybase} {x+12},{top+30} {x+12},{top}'
+    yl = ybase - 65 * liq
+    w = 12 + (58 - 12) * (yl - (top + 30)) / (ybase - top - 30)
+    return (f"<polygon points='{x-w:.1f},{yl:.1f} {x+w:.1f},{yl:.1f} {x+58},{ybase} {x-58},{ybase}' fill='{col}' opacity='.18'/>"
+            f"<polygon points='{pts}' fill='none' stroke='{GLASS}' stroke-width='2'/>")
+
+
+def _montaje(n, titulo, col, bur_txt, bur_col, mat_txt, mat_col, txt1, txt2):
+    """Paso 0 de una valoración: bureta encima del matraz, pH-metro dentro."""
+    o = [_cab(n, titulo, col)]
+    o.append(_bureta(210, 48, 160, bur_col, bur_txt))
+    o.append(_matraz(210, 292, mat_col))
+    o.append(_phmetro(30, 60, '…', 232, 282, col))
+    o.append(t(210, 308, mat_txt, 10.5, 'bold', mat_col))
+    o.append(_txt(330, 70, txt1, col, 11))
+    o.append(_txt(330, 190, txt2, MO, 11))
+    return fig(318, ''.join(o))
+
+
+_POS9 = ((-30, -55), (30, -55), (-55, -12), (0, -12), (55, -12), (-30, 32), (30, 32), (-25, 68), (25, 68))
+
+
+def _esc_punto(n, titulo, col, fn, Vmax, paso, V, lab, especies, txt1, txt2, zonas=()):
+    """Un punto de la curva: a la izquierda, la curva con el punto marcado; a la derecha, la lupa del matraz."""
+    o = [_cab(n, titulo, col)]
+    o.append(curva(62, 248, 270, 190, Vmax, fn, [(V, fn(V), lab, 8, -10)], xl='V añadido (mL)', paso=paso, zonas=zonas))
+    cx, cy, r = 600, 160, 92
+    o.append(t(cx, cy - r - 8, '🔍 en el matraz en ese momento', 10.5, 'bold', '#4a5560'))
+    o.append(f"<line x1='{cx+r*0.72}' y1='{cy+r*0.72}' x2='{cx+r*1.0}' y2='{cy+r*1.0}' stroke='#5a4632' stroke-width='11' stroke-linecap='round'/>"
+             f"<circle cx='{cx}' cy='{cy}' r='{r}' fill='#eaf4fc' stroke='#4a5560' stroke-width='6'/>")
+    for (s, c), (dx, dy) in zip(especies, _POS9):
+        o.append(_esp(cx + dx, cy + dy, s, c, 7) if len(s) > 4 else _m(cx + dx, cy + dy, s, c, 15))
+    o.append(_txt(352, 66, txt1, col, 10.5))
+    o.append(_txt(352, 190, txt2, MO, 10.5))
+    return fig(292, ''.join(o))
+
+
+C_H2SU, C_HSU, C_SU = RO, NA, VE
+SU2, SU1, SU0 = 'H₂C₄H₄O₄', 'HC₄H₄O₄⁻', 'C₄H₄O₄²⁻'
+_f52 = lambda V: ph_exacto(0.4 * V / (100 + V), 0, [(12.5 / (100 + V), [4.2, 5.6], 0)])
+
+
+def L52_1():
+    return _montaje(1, 'Paso 0 · El montaje: NaOH en la bureta, el ácido succínico en el matraz', AZ,
+                    'NaOH 0,400 M', AZ, '100,0 mL de H₂C₄H₄O₄ 0,125 M = 12,5 mmol', RO,
+                    ['Abro la llave poco a poco: cae NaOH', 'en el matraz y voy apuntando el pH.', 'Con los puntos dibujo la curva.'],
+                    ['El ácido succínico tiene DOS H que se van:', 'HOOC–CH₂–CH₂–COOH (los dos –COOH)',
+                     'Con 31,25 mL de NaOH se va el 1.º;', 'con otros 31,25 (62,5 en total), el 2.º.'])
+
+
+def L52_2():
+    return _esc_punto(2, 'Punto ① · V = 0: el ácido succínico solo', RO, _f52, 80, 20, 0, '① 2,55',
+                      [(SU2, C_H2SU)] * 4 + [(SU1, C_HSU), ('H₃O⁺', C_H3O)] + [(SU2, C_H2SU)] * 3,
+                      ['Ácido débil solo:', 'unos poquísimos sueltan', 'su 1.er H (⇌, Ka1)'], ['x = [H₃O⁺] = 2,8·10⁻³', '→ pH 2,55'])
+
+
+def L52_3():
+    return _esc_punto(3, 'Punto ② · V = 15,6 mL: la mitad del 1.er H se ha ido', NA, _f52, 80, 20, 15.625, '② 4,2',
+                      [(SU2, C_H2SU), (SU1, C_HSU), (SU2, C_H2SU), (SU1, C_HSU), ('Na⁺', C_NA), (SU2, C_H2SU), (SU1, C_HSU), ('H₂O', C_H2O)],
+                      ['6,25 mmol de OH⁻ han', 'quitado 6,25 primeros H'], ['Quedan 6,25 H₂C₄H₄O₄', 'y 6,25 HC₄H₄O₄⁻', 'mitad y mitad → pH = pKa1'])
+
+
+def L52_4():
+    return _esc_punto(4, 'Punto ③ · V = 31,25 mL: 1.ª equivalencia, solo HC₄H₄O₄⁻', NA, _f52, 80, 20, 31.25, '③ 4,9',
+                      [(SU1, C_HSU)] * 5 + [('Na⁺', C_NA)] * 2 + [(SU1, C_HSU)] * 2,
+                      ['12,5 mmol de OH⁻ han', 'quitado TODOS los 1.os H'], ['Solo queda HC₄H₄O₄⁻:', 'anfótero', '→ (4,2 + 5,6)/2 = 4,9'])
+
+
+def L52_5():
+    return _esc_punto(5, 'Punto ④ · V = 46,9 mL: la mitad del 2.º H se ha ido', VE, _f52, 80, 20, 46.875, '④ 5,6',
+                      [(SU1, C_HSU), (SU0, C_SU), (SU1, C_HSU), (SU0, C_SU), ('Na⁺', C_NA), (SU1, C_HSU), (SU0, C_SU), ('Na⁺', C_NA)],
+                      ['6,25 mmol más de OH⁻', 'quitan 6,25 segundos H'], ['6,25 HC₄H₄O₄⁻ y', '6,25 C₄H₄O₄²⁻', 'mitad y mitad → pH = pKa2'])
+
+
+def L52_6():
+    return _esc_punto(6, 'Punto ⑤ · V = 62,5 mL: 2.ª equivalencia, solo C₄H₄O₄²⁻', AZ, _f52, 80, 20, 62.5, '⑤ 9,24',
+                      [(SU0, C_SU)] * 4 + [('Na⁺', C_NA)] * 2 + [(SU0, C_SU), (SU1, C_HSU), ('OH⁻', C_OH)],
+                      ['Se han ido los DOS H', 'de todos: 12,5 C₄H₄O₄²⁻', 'en 162,5 mL'], ['Base débil sola:', 'coge un H del agua (Kb)', '→ pH 9,24'])
+
+
+D['P10-52_L1'] = L52_1
+D['P10-52_L2'] = L52_2
+D['P10-52_L3'] = L52_3
+D['P10-52_L4'] = L52_4
+D['P10-52_L5'] = L52_5
+D['P10-52_L6'] = L52_6
 
 
 
@@ -2933,7 +3036,7 @@ def _v(Va):
 
 pd('P10-52', 'Ácido succínico 12,5 mmol valorado con NaOH 0,400 M',
    lambda V: ph_exacto(0.4 * V / (100 + V), 0, [(12.5 / (100 + V), [4.2, 5.6], 0)]), 80,
-   [(0, '① inicio 2,56', 8, -12), (15.625, '② ½ 1.ª eq. 4,2', 6, 18), (31.25, '③ 1.ª eq. 4,9', 6, 18),
+   [(0, '① inicio 2,55', 8, -12), (15.625, '② ½ 1.ª eq. 4,2', 6, 18), (31.25, '③ 1.ª eq. 4,9', 6, 18),
     (46.875, '④ ½ 2.ª eq. 5,6', -6, -10), (62.5, '⑤ 2.ª eq. 9,24', -6, -8)], 10,
    ['Cinco puntos: inicio · pKa1 · anfótero (pKa1 + pKa2)/2 · pKa2 · base A²⁻ que hidroliza',
     'V de 1.ª equivalencia = 12,5 mmol ÷ 0,400 M = 31,25 mL; la 2.ª, el doble: 62,5 mL'])
