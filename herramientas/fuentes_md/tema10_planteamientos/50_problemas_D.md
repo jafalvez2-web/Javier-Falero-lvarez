@@ -1234,27 +1234,54 @@ $$x = \sqrt{1{,}66\cdot10^{-11}\cdot0{,}075} = 1{,}12\cdot10^{-6}\ \text{M} \Rig
 
 ### Los detalles del enunciado
 
-- **«ácido acético 0,1220 M sobre 25,00 mL de NaOH 0,110 M»**: ¡al revés! En el matraz hay 2,75 mmol de **base fuerte**, y el valorante es el **ácido débil**.
-- **Equivalencia:** 2,75/0,1220 = **22,54 mL**.
+- **«Se va añadiendo poco a poco una disolución de ácido acético 0,1220 M»**: lo que va en la **bureta** es el **ácido débil**, CH₃COOH (el del vinagre).
+- **«sobre 25,00 mL de NaOH 0,110 M»**: en el **matraz** está la **base fuerte**, rota entera (NaOH → Na⁺ + OH⁻): mmol = 25,00 · 0,110 = **2,75 mmol de OH⁻**. El Na⁺ solo mira.
+- **¡Al revés de lo normal!** (como el P10-54): lo fuerte en el matraz, lo débil en la bureta. Se hace igual: tabla de mmol y mirar qué queda.
+- **«Calcula el pH de la disolución resultante: a) en el punto de equivalencia»**: cuando lo echado de CH₃COOH es justo lo que había de OH⁻.
+- **«b) cuando se han añadido 30,0 mL»**: 30,0 · 0,1220 = **3,66 mmol de CH₃COOH**.
+- **«pKa = 4,74»**: el del acético. Ka = 10⁻⁴·⁷⁴ = 1,82·10⁻⁵.
 
-**Datos:** 2,75 mmol OH⁻ · acético 0,1220 M · pKa 4,74. **Me piden:** pH en la equivalencia y a 30,0 mL.
+**Datos:** 2,75 mmol OH⁻ en 25,00 mL · CH₃COOH 0,1220 M · pKa 4,74. **Me piden:** pH en la equivalencia y a 30,0 mL.
 
-**¿Qué pasa? Momento a momento:**
-- **Equivalencia (22,54 mL):** todo el OH⁻ se ha gastado; solo hay **CH₃COO⁻** (2,75 mmol en 47,54 mL): básico.
-- **30 mL:** entran 3,66 mmol de CH₃COOH; 2,75 reaccionan; sobran 0,91 de CH₃COOH junto a 2,75 de CH₃COO⁻: **tampón**.
+**Antes de nada: ¿qué pasa cuando cae el CH₃COOH?** En el matraz hay OH⁻ (fuerte): le quita el H a cada CH₃COOH que cae, **del todo**:
 
 **Reacción** CH₃COOH + OH⁻ → CH₃COO⁻ + H₂O
 
-**Lo que vamos a hacer:** V_eq (①). Hidrólisis (②). Tampón (③).
+¿Cuándo se acaba el OH⁻? Con 2,75 mmol de CH₃COOH → V = 2,75 / 0,1220 = **22,54 mL** (la equivalencia).
+
+| Apartado | V (mL) | mmol CH₃COOH | Qué queda en el matraz | Cómo saco el pH |
+|---|---|---|---|---|
+| **a** | 22,54 | 2,75 | solo CH₃COO⁻ | base débil sola (Kb = Kw/Ka) |
+| **b** | 30,0 | 3,66 | CH₃COO⁻ + sobra CH₃COOH | tampón: H-H |
+
+**Lo que vamos a hacer:** a) el volumen (①), la tabla (②), la concentración y la base débil (③); b) la tabla (④) y H-H (⑤).
 
 [[PLAN
-2,75 mmol --[① ÷ 0,1220]--> 22,54 mL --[② CH₃COO⁻ 0,0578 M, Kb]--> !8,75
-30 mL: 0,91 CH₃COOH · 2,75 CH₃COO⁻ --[③ H-H]--> !5,22
+a) 2,75 mmol OH⁻ --[① ÷ 0,1220 M]--> 22,54 mL --[② tabla]--> 2,75 CH₃COO⁻ en 47,54 mL --[③ Kb = Kw/Ka · √(Kb·c)]--> !8,75
+b) 3,66 CH₃COOH + 2,75 OH⁻ --[④ tabla]--> 2,75 CH₃COO⁻ · 0,91 CH₃COOH --[⑤ H-H]--> !5,22
 ]]
 
-**② Equivalencia** ([CH₃COO⁻] = 2,75/47,54 = 0,0578 M; Kb = 5,5·10⁻¹⁰)
+#### 🧪 Paso 0 · El montaje al revés
 
-Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
+[[IMG img/t10_P10-59_L1.svg 100%]]
+
+#### 🧪 Apartado a · La equivalencia
+
+[[IMG img/t10_P10-59_L2.svg 100%]]
+
+**① El volumen:** V = 2,75 mmol / 0,1220 M = **22,54 mL**.
+
+**② La tabla:**
+
+| | CH₃COOH | OH⁻ | CH₃COO⁻ |
+|---|---|---|---|
+| Antes (mmol) | 2,75 | 2,75 | 0 |
+| Reacciona | −2,75 | −2,75 | +2,75 |
+| **Después** | **0** | **0** | **2,75** |
+
+**③ Solo queda CH₃COO⁻**, la base de la pareja → **base débil**: coge un poco de H del agua y suelta OH⁻.
+1. Volumen: 25,00 + 22,54 = **47,54 mL** → c = 2,75 / 47,54 = **0,0578 M**.
+2. Kb = Kw / Ka = 10⁻¹⁴ / 1,82·10⁻⁵ = **5,50·10⁻¹⁰**.
 
 **Reacción** CH₃COO⁻ + H₂O ⇌ CH₃COOH + OH⁻
 
@@ -1266,17 +1293,41 @@ Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
 
 $$K_b = \dfrac{[\text{CH}_{3}\text{COOH}]\cdot[\text{OH}^{-}]}{[\text{CH}_{3}\text{COO}^{-}]} = \dfrac{x\cdot x}{0{,}0578 - x}$$
 
-**¿Puedo quitar la x de «0,0578 − x»?** Sí: c = 0,0578 es mucho mayor que 100·Kb = 5,5·10⁻⁸. Eso quiere decir que se rompe muy poco, así que x es tan pequeña al lado de 0,0578 que restarla no cambia nada: 0,0578 − x ≈ 0,0578. Queda Kb = x²/0,0578 → paso el 0,0578 multiplicando: x² = Kb·0,0578 → raíz: x = √(Kb·0,0578):
+**¿Puedo quitar la x?** 100·Kb = 5,50·10⁻⁸, muchísimo menor que 0,0578 → **sí**.
+1. x² = 5,50·10⁻¹⁰ · 0,0578 = **3,18·10⁻¹¹**.
+2. x = √(3,18·10⁻¹¹) = **5,64·10⁻⁶ M** = [OH⁻].
+3. ¡Es OH⁻! pOH = −log(5,64·10⁻⁶) = **5,25**.
+4. pH = 14 − 5,25 = **8,75**.
 
-$$[\text{OH}^-] = \sqrt{5{,}5\cdot10^{-10}\cdot0{,}0578} = 5{,}6\cdot10^{-6}\ \text{M} \Rightarrow \text{pOH} = 5{,}25 \quad \text{pH} = 8{,}75$$
+$$[\text{OH}^-] = \sqrt{5{,}50\cdot10^{-10}\cdot0{,}0578} = 5{,}64\cdot10^{-6}\ \text{M} \Rightarrow \text{pOH} = 5{,}25 \quad \text{pH} = 8{,}75$$
 
-Ojo: aquí la x es el **[OH⁻]** (la reacción suelta OH⁻), así que primero sale el pOH = −log x, y luego pH = 14 − pOH.
+**¿Tiene sentido?** Ácido débil + base fuerte: en la equivalencia queda la base conjugada (CH₃COO⁻) → pH **básico** ✔. Da igual quién esté en la bureta.
 
-**③ 30 mL** (entran 30,0 · 0,1220 = 3,66 mmol de CH₃COOH; 2,75 reaccionan con el OH⁻ y forman 2,75 de CH₃COO⁻; sobran 3,66 − 2,75 = 0,91 de CH₃COOH)
+#### 🧪 Apartado b · 30,0 mL: me paso
 
-$$\text{pH} = 4{,}74 + \log\dfrac{2{,}75}{0{,}91} = 4{,}74 + 0{,}48 = 5{,}22$$
+[[IMG img/t10_P10-59_L3.svg 100%]]
 
-RESULTADO: **a) 8,75 · b) 5,22**
+**④ La tabla.** 3,66 mmol de CH₃COOH, pero solo hay 2,75 de OH⁻:
+
+| | CH₃COOH | OH⁻ | CH₃COO⁻ |
+|---|---|---|---|
+| Antes (mmol) | 3,66 | 2,75 | 0 |
+| Reacciona | −2,75 | −2,75 | +2,75 |
+| **Después** | **0,91** | **0** | **2,75** |
+
+Se acaba el OH⁻ y **sobra CH₃COOH** (0,91). Quedan el ácido y su base → **tampón**.
+
+**⑤ H-H** (base = CH₃COO⁻ arriba, ácido = CH₃COOH abajo):
+
+$$\text{pH} = 4{,}74 + \log\dfrac{2{,}75}{0{,}91}$$
+
+1. 2,75 / 0,91 = **3,02**.
+2. log 3,02 = **0,48**.
+3. pH = 4,74 + 0,48 = **5,22**.
+
+**¿Tiene sentido?** Hay más base (2,75) que ácido (0,91) → pH por encima del pKa (4,74) ✔. Y en la curva: después del salto, el pH ya no baja mucho más (el tampón aguanta).
+
+**Resultado: a) pH 8,75 (equivalencia) · b) pH 5,22 (tampón)** (el profesor: 8,75 y 5,22 ✔).
 
 **Lo que tienes que llevarte:**
 - Aunque se valore «al revés», **la equivalencia de ácido débil + base fuerte siempre es básica** (solo queda la conjugada).

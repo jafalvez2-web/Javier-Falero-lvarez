@@ -2938,6 +2938,30 @@ def L58_4():
 
 for _k, _f in enumerate((L58_1, L58_2, L58_3, L58_4), 1):
     D[f'P10-58_L{_k}'] = _f
+_f59 = lambda V: ph_exacto(2.75 / (25 + V), 0, [(0.122 * V / (25 + V), [4.74], 0)])
+
+
+def L59_1():
+    return _montaje(1, 'Paso 0 · El montaje AL REVÉS: el ácido acético en la bureta, la NaOH en el matraz', RO,
+                    'CH₃COOH 0,1220 M', RO, '25,00 mL de NaOH 0,110 M = 2,75 mmol de OH⁻', AZ,
+                    ['Cae ácido débil: cada CH₃COOH', 'le da su H a un OH⁻', '(→, del todo: el OH⁻ es fuerte).', 'El pH va BAJANDO.'],
+                    ['2,75 mmol ÷ 0,1220 M = 22,54 mL:', 'a los 22,54 mL se acaba el OH⁻', '(equivalencia).'])
+
+
+def L59_2():
+    return _esc_punto(2, 'Apartado a · V = 22,54 mL: equivalencia, solo CH₃COO⁻', VE, _f59, 40, 10, 22.54, 'a) 8,75',
+                      [('CH₃COO⁻', C_AC)] * 4 + [('Na⁺', C_NA)] * 2 + [('CH₃COO⁻', C_AC), ('CH₃COOH', C_HAC), ('OH⁻', C_OH)],
+                      ['2,75 CH₃COOH se comen', 'los 2,75 OH⁻: no sobra nada'], ['Queda CH₃COO⁻ solo:', 'base débil (Kb)', '→ pH 8,75'])
+
+
+def L59_3():
+    return _esc_punto(3, 'Apartado b · V = 30,0 mL: me paso, sobra CH₃COOH → tampón', RO, _f59, 40, 10, 30, 'b) 5,22',
+                      [('CH₃COO⁻', C_AC), ('CH₃COOH', C_HAC), ('CH₃COO⁻', C_AC), ('CH₃COO⁻', C_AC), ('Na⁺', C_NA), ('CH₃COO⁻', C_AC), ('Na⁺', C_NA), ('Na⁺', C_NA)],
+                      ['3,66 CH₃COOH: 2,75 se', 'gastan, sobran 0,91'], ['2,75 CH₃COO⁻ y', '0,91 CH₃COOH → tampón', '→ pH 5,22'])
+
+
+for _k, _f in enumerate((L59_1, L59_2, L59_3), 1):
+    D[f'P10-59_L{_k}'] = _f
 
 
 
