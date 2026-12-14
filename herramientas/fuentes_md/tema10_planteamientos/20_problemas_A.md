@@ -206,7 +206,7 @@ $$K_{a2} = \dfrac{[\text{A}^{2-}]\cdot[\text{H}_3\text{O}^+]}{[\text{HA}^-]} = \
 
    La x está arriba y abajo multiplicando, así que **se tacha** (como 5·3/3 = 5). Queda **[A²⁻] = Ka2** = 1,86·10⁻⁶ M. Solo funciona así cuando [HA⁻] y [H₃O⁺] valen lo mismo, es decir, en el ácido H₂A solo.
 
-**Anfótero** = el HA⁻ de un poliprótico (HCO₃⁻, HSO₃⁻, H₂PO₄⁻, HC₂O₄⁻) **echado solo en agua** (como sal: NaHCO₃, NaHSO₃…). Ojo, que se lía fácil: la **Ka1 es la del 1.er H** (H₂A → HA⁻) y la **Ka2 la del 2.º H** (HA⁻ → A²⁻); ninguna es «del anfótero». El HA⁻ está **en medio de la fila** H₂A —(Ka1)→ HA⁻ —(Ka2)→ A²⁻, así que puede ir hacia los dos lados: **soltar** su H (es la 2.ª pérdida, Ka2; hace de ácido) o **coger** un H⁺ y volver a H₂A (es la 1.ª pérdida al revés, por eso sale la Ka1; hace de base). Hace las dos cosas un poquito y **se queda en medio** de los dos pKa:
+**Anfótero** = el HA⁻ de un poliprótico (HCO₃⁻, HSO₃⁻, H₂PO₄⁻, HC₂O₄⁻) **echado solo en agua** (como sal: NaHCO₃, NaHSO₃…). Ojo, que se lía fácil: la **Ka1 es la del 1.er H** (H₂A → HA⁻) y la **Ka2 la del 2.º H** (HA⁻ → A²⁻); ninguna es «del anfótero». El HA⁻ está **en medio de la fila** H₂A —(Ka1)→ HA⁻ —(Ka2)→ A²⁻, así que puede ir hacia los dos lados: **soltar** su H (es la 2.ª pérdida, Ka2; hace de ácido) o **coger** un H⁺ y volver a H₂A (es la 1.ª pérdida al revés; hace de base, y su Kb = Kw/**Ka1**, porque al coger el H⁺ se forma H₂A, que es el de la 1.ª pérdida; la Kw/Ka2 es la Kb del A²⁻, no la del HA⁻). Hace las dos cosas un poquito y **se queda en medio** de los dos pKa:
 
 $$\text{pH} = \dfrac{pK_{a1} + pK_{a2}}{2} \quad \text{(diap. 38)}$$
 
@@ -412,7 +412,11 @@ O sea, en fila: **H₂C₂O₄ —(Ka1)→ HC₂O₄⁻ —(Ka2)→ C₂O₄²�
 Mira dónde está el HC₂O₄⁻ en esa fila: **justo en medio**. Es lo que **sale** de la 1.ª pérdida y lo que **entra** en la 2.ª. Por eso puede ir hacia los dos lados (es lo que en el Paso 5 llamamos **anfótero**):
 
 - **Hacia la derecha** (hace de **ácido**): suelta su H, que es el **segundo** H del oxálico. Es la 2.ª pérdida tal cual → **Ka2**. Tira el pH **hacia abajo** (suelta H⁺).
-- **Hacia la izquierda** (hace de **base**): coge un H⁺ y vuelve a ser H₂C₂O₄. Es la **1.ª pérdida al revés** (HC₂O₄⁻ + H⁺ ⇌ H₂C₂O₄); por eso ahí aparece la **Ka1**: no porque sea «suya», sino porque está deshaciendo el primer paso. Tira el pH **hacia arriba** (se come H⁺).
+- **Hacia la izquierda** (hace de **base**): coge un H⁺ y vuelve a ser H₂C₂O₄. Tira el pH **hacia arriba** (se come H⁺). Escrita como base en agua: HC₂O₄⁻ + H₂O ⇌ H₂C₂O₄ + OH⁻. Su constante es una **Kb**, y la Kb se saca con la regla del Paso 4, **Ka · Kb = Kw**, usando la Ka **de su propia pareja**. ¿Cuál es su pareja? La que se forma al coger el H⁺: el **H₂C₂O₄**. Y el H₂C₂O₄ → HC₂O₄⁻ es la **1.ª pérdida**. Así que:
+
+$$K_b(\text{HC}_2\text{O}_4^-) = \dfrac{K_w}{K_{a1}} = \dfrac{10^{-14}}{10^{-1{,}25}} = 1{,}8\cdot 10^{-13}$$
+
+**¡Ojo, la trampa!** La Kb que sale de la Ka2 (Kw/Ka2 = 10⁻¹⁴ / 10⁻⁴·²⁷ = 1,9·10⁻¹⁰) **no es la del HC₂O₄⁻**: es la del **C₂O₄²⁻** cuando coge un H⁺ y se convierte en HC₂O₄⁻ (la pareja HC₂O₄⁻/C₂O₄²⁻ es la de la 2.ª pérdida). Regla para no liarte: **la Kb de una especie sale de la Ka de la especie que se forma cuando coge el H⁺**. El HC₂O₄⁻ cogiendo H⁺ da H₂C₂O₄ → Ka1. El C₂O₄²⁻ cogiendo H⁺ da HC₂O₄⁻ → Ka2 (es lo del P10-6 con el carbonato: Kb1 = Kw/Ka2).
 
 Las dos cosas pasan solo un poco (⇌) y se compensan: el pH se queda **a mitad de camino** entre el pKa del primer H y el del segundo. Por eso, como viste en el Paso 5 con el bicarbonato:
 
