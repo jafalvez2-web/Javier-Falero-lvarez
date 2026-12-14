@@ -1371,6 +1371,69 @@ D['P10-18_L3'] = L18_3
 D['P10-18_L4'] = L18_4
 
 
+C_H3PO4 = RO
+
+
+def L19_1():
+    o = [_cab(1, 'Disolución 1 · 5,00 mL de H₃PO₄ concentrado, con agua hasta 250 mL', RO)]
+    o.append(_botella(50, 240, 'H₃PO₄', '85 %|1,88 g/mL', C_H3PO4))
+    o.append(_vierte(50, 140, 205, 150, '5,00 mL', C_H3PO4))
+    o.append(vaso(215, 250, 110, 105, 'agua', .7))
+    o.append(_phmetro(260, 30, '1,34', 240, 215, RO))
+    o.append(t(215, 266, '250 mL · 0,326 M', 10.5, 'bold', '#333'))
+    cx, cy, r = 590, 150, 95
+    o.append(_lupa(cx, cy, r, (265, 200)))
+    for (dx, dy) in ((-35, -58), (35, -58), (-45, 60), (40, 60)):
+        o.append(_el(cx + dx, cy + dy, 'H₃PO₄', C_H3PO4, 9))
+    o.append(_el(cx - 34, cy + 6, 'H₃PO₄', C_H3PO4, 9) + _m(cx + 52, cy + 4, 'H₂O', C_H2O, 16))
+    o.append(_pasa_h(cx - 25, cy, cx + 46, cy - 2))
+    o.append(t(cx - 34, cy + 34, '→ H₂PO₄⁻', 10, 'bold', C_H2PO4) + t(cx + 55, cy + 34, '→ H₃O⁺', 10.5, 'bold', RO))
+    o.append(_txt(362, 62, ['Ácido débil, pero no', 'tanto: suelta el 1.er H', '1 de cada 7 (⇌)'], RO, 10.5))
+    return fig(276, ''.join(o))
+
+
+def L19_2():
+    o = [_cab(2, 'Disolución 2 · 15,00 g de KH₂PO₄ en agua hasta 250 mL (otro vaso)', MO)]
+    o.append(_bote(45, 235, 'KH₂PO₄', MO))
+    o.append(_espatula(75, 125, 150, 112))
+    o.append(vaso(190, 240, 110, 110, 'agua', .6))
+    o.append(_phmetro(250, 30, '4,67', 215, 205, MO))
+    o.append(t(190, 258, '250 mL · 0,441 M', 10.5, 'bold', '#333'))
+    cx, cy, r = 590, 152, 95
+    o.append(_lupa(cx, cy, r, (235, 190)))
+    for (dx, dy) in ((-35, -58), (35, -58), (-45, 60), (40, 60)):
+        o.append(_el(cx + dx, cy + dy, 'H₂PO₄⁻', C_H2PO4, 8.5))
+    o.append(_m(cx - 80, cy - 14, 'K⁺', C_NA, 11) + _m(cx + 82, cy + 22, 'K⁺', C_NA, 11))
+    o.append(_el(cx - 30, cy + 6, 'H₂PO₄⁻', C_H2PO4, 8.5) + _el(cx + 38, cy + 6, 'H₂PO₄⁻', C_H2PO4, 8.5))
+    o.append(_pasa_h(cx - 30, cy, cx + 38, cy))
+    o.append(t(cx - 32, cy + 36, '→ HPO₄²⁻', 10, 'bold', C_HPO4) + t(cx + 42, cy + 36, '→ H₃PO₄', 10, 'bold', C_H3PO4))
+    o.append(_txt(362, 62, ['Está EN MEDIO:', 'uno da su H, otro lo coge', '→ anfótero, pH a mitad', 'de 2,12 y 7,21'], MO, 10.5))
+    return fig(276, ''.join(o))
+
+
+def L19_3():
+    o = [_cab(3, 'Mezcla · Junto las dos disoluciones enteras: 250 mL + 250 mL', VE)]
+    o.append(_botella(40, 240, '1', 'H₃PO₄|0,326 M', C_H3PO4) + _botella(110, 240, '2', 'KH₂PO₄|0,441 M', C_H2PO4))
+    o.append(_vierte(40, 140, 200, 150, '250 mL', C_H3PO4) + _vierte(110, 140, 215, 165, '250 mL', C_H2PO4))
+    o.append(vaso(225, 250, 110, 105, 'agua', .8))
+    o.append(t(225, 266, '500 mL · pH 2,25', 10.5, 'bold', '#333'))
+    cx, cy, r = 590, 150, 95
+    o.append(_lupa(cx, cy, r, (275, 200)))
+    pos = ((-30, -58), (30, -58), (-55, -14), (0, -14), (55, -14), (-30, 30), (30, 30))
+    for k, (dx, dy) in enumerate(pos):
+        acido = k in (0, 3, 6)
+        o.append(_el(cx + dx, cy + dy, 'H₃PO₄' if acido else 'H₂PO₄⁻', C_H3PO4 if acido else C_H2PO4, 8.5))
+    o.append(_m(cx - 45, cy + 68, 'K⁺', C_NA, 11) + _m(cx, cy + 70, 'K⁺', C_NA, 11) + _m(cx + 45, cy + 66, 'K⁺', C_NA, 11))
+    o.append(_txt(300, 62, ['0,163 M H₃PO₄', '0,220 M H₂PO₄⁻', '0,220 M K⁺'], MO, 10.5))
+    o.append(_txt(300, 130, ['No reaccionan:', 'pareja del 1.er H', '→ TAMPÓN, pKa1', '→ pH 2,25'], VE, 10.5))
+    return fig(276, ''.join(o))
+
+
+D['P10-19_L1'] = L19_1
+D['P10-19_L2'] = L19_2
+D['P10-19_L3'] = L19_3
+
+
 
 D['P10-11'] = P([('Grupo 1: A + B + agua', [('H₂PO₄⁻', 4, 'r'), ('HPO₄²⁻', 5, 'r'), ('Na⁺', 10, 'e')], ['55 + 70 mmol en 500 mL', 'pH 7,30 · Π 15,7 atm']),
                  ('Grupo 2: B + HCl', [('HPO₄²⁻', 9, 'r'), ('H₃O⁺', 4, 'x'), ('Cl⁻', 4, 'e'), ('Na⁺', 9, 'e')], ['125 mmol HPO₄²⁻', '+ 55 mmol HCl']),

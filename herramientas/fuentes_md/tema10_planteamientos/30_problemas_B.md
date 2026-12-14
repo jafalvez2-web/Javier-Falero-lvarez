@@ -1758,32 +1758,52 @@ RESULTADO: **pH(HCOOH) = 2,51 · pH(HCOONa) = 8,26 · pH(mezcla) = 3,63 · hay q
 
 ### Los detalles del enunciado
 
-- **«15,00 g de KH₂PO₄ en 250 mL»**: 15,00/136,09 = 0,1102 mol → **0,441 M** de H₂PO₄⁻ (anfótero).
-- **«diluyendo 5,00 mL de H₃PO₄ (densidad 1,88 g/mL, riqueza 85 %)» hasta 250 mL**: 5,00 mL · 1,88 g/mL = 9,40 g de líquido (la densidad dice cuántos g pesa cada mL); de eso, solo el 85 % es ácido: 9,40 · 0,85 = 7,99 g; /97,99 g/mol = 0,0815 mol → en 0,250 L, **0,326 M**.
-- **«mezclando las dos disoluciones»**: 500 mL con 0,0815 mol de H₃PO₄ y 0,1102 mol de H₂PO₄⁻ → par del **1.er H** → **pKa1**.
-- **«Ka1 = 7,5·10⁻³»**: pKa1 = 2,12. ⚠️ Ojo: 100·Ka1 = 0,75, **mayor** que las concentraciones: H-H está en el límite (diap. 25). El profesor lo usa igual; con la cuenta exacta sale 2,28.
-- **La 3ª convocatoria de 2013** es igual sin la Π.
+- **«dos disoluciones independientes de 250 mL cada una»**: dos vasos distintos, cada uno de 250 mL.
+- **«una disolviendo 15,00 g de KH₂PO₄»**: pesas 15,00 g del sólido y lo disuelves en agua hasta 250 mL. El KH₂PO₄ da K⁺ y **H₂PO₄⁻**.
+- **«y otra diluyendo 5,00 mL de H₃PO₄ (densidad 1,88 g/mL, riqueza 85 %)»**: el H₃PO₄ (ácido fosfórico) viene en una botella **concentrada**, que no es ácido puro:
+  - **«densidad 1,88 g/mL»**: cada mL del líquido de la botella pesa 1,88 g.
+  - **«riqueza 85 %»**: de cada 100 g de ese líquido, 85 g son H₃PO₄ y el resto es agua.
+  - Tomas 5,00 mL de esa botella y los llevas con agua hasta 250 mL.
+- **«a) el pH de cada disolución»**: cada vaso por separado.
+- **«b) …mezclando las dos disoluciones iniciales»**: junto los dos vasos enteros: 250 + 250 = 500 mL.
+- **«c) la presión osmótica a 25 °C de esta última»**: la Π de la mezcla. (La 3.ª convocatoria de 2013 es igual, pero sin la Π.)
+- **«M(KH₂PO₄) = 136,09 g/mol; H₃PO₄: Ka1 = 7,5·10⁻³, Ka2 = 6,2·10⁻⁸, Ka3 = 4,2·10⁻¹³»**: lo que pesa un mol de KH₂PO₄, y las Ka del fosfórico. Lo que pesa un mol de H₃PO₄ no lo da: se saca sumando los átomos (97,99 g/mol).
 
-**Datos:** 0,441 M H₂PO₄⁻ · 0,326 M H₃PO₄ · Ka1 = 7,5·10⁻³ · Ka2 = 6,2·10⁻⁸. **Me piden:** pH de cada una, de la mezcla, y Π.
+**Datos:** 15,00 g KH₂PO₄ en 250 mL · 5,00 mL de H₃PO₄ (1,88 g/mL, 85 %) en 250 mL · Ka1 = 7,5·10⁻³ · Ka2 = 6,2·10⁻⁸ · 25 °C. **Me piden:** el pH de cada una, el de la mezcla y la Π de la mezcla.
 
-**¿Qué pasa? Momento a momento:** el H₃PO₄ solo es un ácido débil (Ka1, segundo grado); el KH₂PO₄ solo, un anfótero; juntos no reaccionan → tampón H₃PO₄/H₂PO₄⁻.
+**Antes de nada: son TRES vasos distintos.** Cada uno es un problema pequeño:
 
-**Lo que vamos a hacer:** Concentraciones (①). pH del H₃PO₄ (②) y del KH₂PO₄, anfótero: media de los dos pKa (③). Mezcla con H-H (④). Disociación, cada especie y Π (⑤).
+| Vaso | Qué tiene | Qué es | Cómo se hace |
+|---|---|---|---|
+| **Vaso 1** | solo H₃PO₄ | un ácido débil (no tanto: Ka1 grande) | tabla con la Ka1, de 2.º grado |
+| **Vaso 2** | solo KH₂PO₄ | un anfótero (el H₂PO₄⁻) | media de los dos pKa |
+| **Vaso 3** | los dos enteros juntos | un tampón | Henderson-Hasselbalch con el pKa1 |
+
+**Lo que vamos a hacer:**
+- Vaso 1: la concentración (①), la tabla y el pH (②).
+- Vaso 2: la concentración (③) y el pH con la media de los pKa (④).
+- Vaso 3: las concentraciones en 500 mL (⑤), el pH (⑥) y la Π (⑦).
 
 [[PLAN
-g, densidad, riqueza --[① c]--> 0,441 M y 0,326 M
-H₃PO₄ 0,326 M --[② 2.º grado con Ka1]--> !pH 1,34
-H₂PO₄⁻ 0,441 M --[③ anfótero: (pKa1 + pKa2)/2]--> !pH 4,67
-mezcla 0,163 + 0,220 M --[④ H-H pKa1]--> !pH 2,25 --[⑤ K⁺ + H₂PO₄⁻ + H₃PO₄, × R·T]--> !Π
+Vaso 1: 5,00 mL · 1,88 g/mL · 0,85 --[① ÷ 97,99 g/mol ÷ 0,250 L]--> H₃PO₄ 0,326 M --[② tabla con Ka1, 2.º grado]--> [H₃O⁺] = 0,0459 M --[pH = −log]--> !pH 1,34
+Vaso 2: 15,00 g --[③ ÷ 136,09 g/mol ÷ 0,250 L]--> H₂PO₄⁻ 0,441 M --[④ anfótero: (2,12 + 7,21)/2]--> !pH 4,67
+Vaso 3: 0,163 M H₃PO₄ + 0,220 M H₂PO₄⁻ --[⑥ H-H con pKa1]--> !pH 2,25 --[⑦ suma 0,604 M · Π = c·R·T]--> !Π = 14,8 atm
 ]]
 
-**① Concentraciones**
+#### 🧪 Vaso 1 · El H₃PO₄ solo
 
-$$[\text{KH}_2\text{PO}_4] = \dfrac{15{,}00/136{,}09}{0{,}250} = 0{,}441\ \text{M} \qquad [\text{H}_3\text{PO}_4] = \dfrac{5{,}00\cdot1{,}88\cdot0{,}85/97{,}99}{0{,}250} = 0{,}326\ \text{M}$$
+[[IMG img/t10_P10-19_L1.svg 100%]]
 
-**② H₃PO₄ solo** (segundo grado)
+**① Su concentración, paso a paso** (de mL de la botella a mol/L):
+1. **Cuánto pesa lo que tomo:** 5,00 mL · 1,88 g/mL = **9,40 g** de líquido. (La densidad dice cuántos g pesa cada mL.)
+2. **Cuánto de eso es H₃PO₄:** solo el 85 %, así que 9,40 · 0,85 = **7,99 g de H₃PO₄**. El resto es agua.
+3. **Lo que pesa un mol de H₃PO₄:** 3 H + 1 P + 4 O = 3 · 1,008 + 30,974 + 4 · 15,999 = 3,024 + 30,974 + 63,996 = **97,99 g/mol**.
+4. **Cuántos mol son:** 7,99 / 97,99 = **0,0815 mol**.
+5. **En cuánto volumen:** 250 mL = 0,250 L → 0,0815 / 0,250 = **0,326 M**.
 
-Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
+$$[\text{H}_3\text{PO}_4] = \dfrac{5{,}00\cdot 1{,}88\cdot 0{,}85\,/\,97{,}99}{0{,}250} = \dfrac{0{,}0815}{0{,}250} = 0{,}326\ \text{M}$$
+
+**② La tabla** (como el profesor en el Ejercicio 10.1). Para el pH solo cuenta el **1.er H** (Ka1): el 2.º se suelta muchísimo menos (Ka2 es 100 000 veces más pequeña) y el H₃O⁺ que ya ha soltado el 1.º lo frena.
 
 **Reacción** H₃PO₄ + H₂O ⇌ H₂PO₄⁻ + H₃O⁺
 
@@ -1793,19 +1813,55 @@ Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
 | Cambio | −x | +x | +x |
 | **Equilibrio** | **0,326 − x** | **x** | **x** |
 
-$$K_{a1} = \dfrac{[\text{H}_{2}\text{PO}_{4}^{-}]\cdot[\text{H}_{3}\text{O}^{+}]}{[\text{H}_{3}\text{PO}_{4}]} = \dfrac{x\cdot x}{0{,}326 - x}$$
+$$K_{a1} = \dfrac{[\text{H}_{2}\text{PO}_{4}^{-}]\cdot[\text{H}_{3}\text{O}^{+}]}{[\text{H}_{3}\text{PO}_{4}]} = \dfrac{x\cdot x}{0{,}326 - x} = 7{,}5\cdot 10^{-3}$$
 
-**¿Puedo quitar la x de «0,326 − x»?** No. 100·Ka1 = 0,75 no es mucho menor que c = 0,326: se rompe bastante y la x no se puede despreciar. Me quedo con la ecuación entera: paso el (0,326 − x) multiplicando, x² = Ka1·(0,326 − x) = Ka1·0,326 − Ka1·x, y lo paso todo a un lado: x² + Ka1·x − Ka1·0,326 = 0. Es de 2.º grado (a = 1, b = Ka1, y el número suelto −Ka1·0,326); con la fórmula x = [−b + √(b² − 4·a·(número suelto))]/2 (me quedo con el +, porque con el − la x saldría negativa):
+**¿Quito la x de «0,326 − x»?** La regla del profesor: solo si c es más de 100 veces la K. 100·Ka1 = 100 · 7,5·10⁻³ = **0,75**, y c = 0,326 es **menor**. ✘ **No la quito**: el H₃PO₄ se rompe bastante y la x no es despreciable. Toca la ecuación de 2.º grado.
 
-$$x = \dfrac{-7{,}5\cdot10^{-3} + \sqrt{(7{,}5\cdot10^{-3})^2 + 4\cdot7{,}5\cdot10^{-3}\cdot0{,}326}}{2} = 0{,}0458\ \text{M} \Rightarrow \text{pH} = 1{,}34$$
+**Monto la ecuación de 2.º grado:**
+1. Paso el (0,326 − x) multiplicando: x² = 7,5·10⁻³ · (0,326 − x).
+2. Reparto: x² = 7,5·10⁻³ · 0,326 − 7,5·10⁻³·x = 2,445·10⁻³ − 7,5·10⁻³·x.
+3. Lo paso todo a la izquierda: **x² + 7,5·10⁻³·x − 2,445·10⁻³ = 0**.
 
-La x es el **[H₃O⁺]**, así que pH = −log x.
+Es de la forma a·x² + b·x + c = 0, con **a = 1**, **b = 7,5·10⁻³** y **c = −2,445·10⁻³**. La fórmula es x = [−b + √(b² − 4·a·c)] / (2·a). Me quedo con el **+**, porque con el − la x saldría negativa, y una concentración no puede ser negativa.
 
-**③ KH₂PO₄ solo** (anfótero; KH₂PO₄ → K⁺ + H₂PO₄⁻, y el K⁺ no hace nada. Aquí el «H₂A» es el H₃PO₄ y el «A²⁻» el HPO₄²⁻: el H₂PO₄⁻ está entre la 1.ª y la 2.ª pérdida)
+**Cada trozo de la fórmula:**
+1. b² = (7,5·10⁻³)² = 5,625·10⁻⁵.
+2. 4·a·c = 4 · 1 · (−2,445·10⁻³) = −9,78·10⁻³. Al restarlo, el menos con menos da más: b² − 4·a·c = 5,625·10⁻⁵ + 9,78·10⁻³ = **9,84·10⁻³**.
+3. La raíz: √(9,84·10⁻³) = **0,0992**.
+4. −b + raíz: −0,0075 + 0,0992 = 0,0917.
+5. Divido entre 2·a = 2: x = 0,0917 / 2 = **0,0459 M** = [H₃O⁺].
 
-**La forma más corta (la del examen): la media de los dos pKa.** El H₂PO₄⁻ es anfótero: unos H₂PO₄⁻ dan su H (eso baja el pH) y otros cogen uno (eso lo sube). Se compensan, y el pH se queda **justo a mitad de camino** entre los dos pKa. Es la fórmula de la diapositiva, y el profesor llega a ella al final del Ejercicio 10.5:
+$$x = \dfrac{-7{,}5\cdot 10^{-3} + \sqrt{(7{,}5\cdot 10^{-3})^2 + 4\cdot 7{,}5\cdot 10^{-3}\cdot 0{,}326}}{2} = 0{,}0459\ \text{M}$$
 
-$$\text{pH} = \dfrac{\text{p}K_{a1} + \text{p}K_{a2}}{2} = \dfrac{2{,}12 + 7{,}21}{2} = 4{,}67$$
+$$\text{pH} = -\log(0{,}0459) = 1{,}34$$
+
+**¿Tiene sentido?** Es un ácido y el pH es muy bajo ✔. Se ha roto 0,0459/0,326 = 0,14, el 14 %: **1 de cada 7**. Es mucho, y por eso no se podía quitar la x. (Si la hubiera quitado: x = √(7,5·10⁻³ · 0,326) = 0,0494 → pH 1,31. Daría un poco mal.)
+
+#### 🧪 Vaso 2 · El KH₂PO₄ solo (otro vaso, empiezo de cero)
+
+[[IMG img/t10_P10-19_L2.svg 100%]]
+
+**③ Su concentración:**
+1. **Cuántos mol son 15,00 g:** 15,00 / 136,09 = **0,1102 mol**.
+2. **En 0,250 L:** 0,1102 / 0,250 = **0,441 M**.
+
+**La sal se rompe entera** (→):
+
+**Reacción** KH₂PO₄ → K⁺ + H₂PO₄⁻
+
+Queda **0,441 M de H₂PO₄⁻** y 0,441 M de K⁺. El K⁺ no hace nada.
+
+**④ El H₂PO₄⁻ es un anfótero.** Mira la fila: H₃PO₄ → **H₂PO₄⁻** → HPO₄²⁻ → PO₄³⁻. Está **en medio** de los dos primeros pasos: puede dar un H (y hacerse HPO₄²⁻, con la Ka2) o coger uno (y volver a ser H₃PO₄, con la Ka1). Es el mismo caso que el P10-13 (vaso 2).
+
+Los pKa que rodean al H₂PO₄⁻ son el **pKa1** (el paso de H₃PO₄ a H₂PO₄⁻) y el **pKa2** (de H₂PO₄⁻ a HPO₄²⁻):
+- pKa1 = −log(7,5·10⁻³) = **2,12**.
+- pKa2 = −log(6,2·10⁻⁸) = **7,21**.
+
+(El pKa3 no se usa: es el paso de HPO₄²⁻ a PO₄³⁻, que no toca al H₂PO₄⁻.)
+
+**La forma más corta (la del examen): la media de los dos pKa.** Unos H₂PO₄⁻ dan su H (eso baja el pH) y otros cogen uno (eso lo sube). Se compensan, y el pH se queda **justo a mitad de camino** entre los dos pKa. Es la fórmula de la diapositiva, y el profesor llega a ella al final del Ejercicio 10.5:
+
+$$\text{pH} = \dfrac{\text{p}K_{a1} + \text{p}K_{a2}}{2} = \dfrac{2{,}12 + 7{,}21}{2} = \dfrac{9{,}33}{2} = 4{,}67$$
 
 **🔎 Solo si quieres ver de dónde sale la media** (el método completo del profesor, Ejercicio 10.5). En el examen no hace falta: con la línea de arriba basta.
 
@@ -1848,19 +1904,54 @@ $$[\text{H}_3\text{O}^+] = \dfrac{K_{a1}\cdot[\text{H}_{3}\text{PO}_{4}]}{[\text
 
 Sale lo mismo que con la media: **pH = 4,67** ✔.
 
-**④ Mezcla** (250 + 250 = 500 mL: los mismos moles en el doble de volumen, así que las concentraciones se dividen entre 2: 0,326/2 = 0,163 M de H₃PO₄ y 0,441/2 = 0,220 M de H₂PO₄⁻)
+#### 🧪 Vaso 3 · Junto los dos vasos enteros
 
-$$\text{pH} = 2{,}12 + \log\dfrac{0{,}220}{0{,}163} = 2{,}12 + 0{,}13 = 2{,}25$$
+[[IMG img/t10_P10-19_L3.svg 100%]]
 
-**⑤ Π** (KH₂PO₄ → K⁺ + H₂PO₄⁻; el H₃PO₄ apenas se rompe en el tampón. Suma: K⁺ 0,220 + H₂PO₄⁻ 0,220 + H₃PO₄ 0,163 = 0,604 M; R = 0,08206 atm·L/(mol·K), la constante de los gases)
+**⑤ Las concentraciones en la mezcla.** Junto 250 mL + 250 mL = **500 mL**. Los mol de cada cosa son los mismos que había, pero ahora están en el **doble** de volumen, así que cada concentración se queda en la **mitad**:
+- H₃PO₄: 0,0815 mol / 0,500 L = **0,163 M** (es 0,326 / 2).
+- H₂PO₄⁻: 0,1102 mol / 0,500 L = **0,220 M** (es 0,441 / 2).
+- K⁺: igual que el H₂PO₄⁻, **0,220 M**.
 
-$$\Pi = 0{,}604\cdot0{,}08206\cdot298{,}15 = 14{,}8\ \text{atm}$$
+**¿Reaccionan al mezclarlos?** El H₃PO₄ y el H₂PO₄⁻ se diferencian en **un** H (el 1.º): son la misma pareja, así que **no reaccionan**. Es un **tampón**.
+
+**⑥ El pH, con Henderson-Hasselbalch directo** (como el profesor en el 10.7):
+- **¿Qué pKa?** La pareja se diferencia en el **1.er H**, así que va el **pKa1 = 2,12** (como el H₂C₄H₄O₄ / HC₄H₄O₄⁻ del P10-13).
+- **Arriba** va la que no tiene ese H, el H₂PO₄⁻. **Abajo**, el H₃PO₄.
+
+$$\text{pH} = \text{p}K_{a1} + \log\dfrac{[\text{H}_2\text{PO}_4^-]}{[\text{H}_3\text{PO}_4]} = 2{,}12 + \log\dfrac{0{,}220}{0{,}163}$$
+
+1. Divido: 0,220 / 0,163 = 1,35.
+2. log 1,35 = 0,13.
+3. pH = 2,12 + 0,13 = **2,25**.
+
+**¿Tiene sentido?** Hay algo más de H₂PO₄⁻ que de H₃PO₄, así que el pH queda un poco por encima del pKa1 ✔. Y está entre el del vaso 1 (1,34) y el del vaso 2 (4,67) ✔.
+
+⚠️ **Un matiz (no lo dice el profesor):** aquí la Ka1 es grande, y el H₃PO₄ de la mezcla todavía se rompe un poco (1 de cada 29: [H₃O⁺] = 10⁻²·²⁵ = 5,6·10⁻³ M, frente a 0,163). Eso mueve un pelín el 0,163 y el 0,220. Con la cuenta exacta sale **2,28**. El profesor usa Henderson-Hasselbalch directo y da **2,25**: pon eso en el examen.
+
+#### ⑦ La presión osmótica de la mezcla
+
+Para la Π cuenta **todo lo disuelto** (sin «i»: se escribe qué hay y se suma):
+- **K⁺: 0,220 M** (de la sal, que se rompe entera).
+- **H₂PO₄⁻: 0,220 M** (de la sal).
+- **H₃PO₄: 0,163 M** (el profesor lo toma como que no se rompe).
+
+1. Sumo: 0,220 + 0,220 + 0,163 = **0,604 M**. (Con más decimales, 0,6040.)
+2. Π = c · R · T, con R = 0,08206 atm·L/(mol·K) y T = 25 + 273,15 = 298,15 K.
+
+$$\Pi = c\cdot R\cdot T = 0{,}604\cdot 0{,}08206\cdot 298{,}15 = 14{,}8\ \text{atm}$$
+
+1. 0,604 · 0,08206 = 0,04956.
+2. 0,04956 · 298,15 = **14,8 atm**.
+
+(⚠️ Si contaras también el poquito de H₃PO₄ que se rompe, que suma 0,0056 M de H₃O⁺, saldría 14,9 atm. El profesor da **14,8**.)
 
 RESULTADO: **pH(H₃PO₄) = 1,34 · pH(KH₂PO₄) = 4,67 · pH(mezcla) = 2,25 · Π = 14,8 atm**
 
 **Lo que tienes que llevarte:**
 - **Disolución con densidad y riqueza:** V·d·riqueza = gramos puros → moles.
 - **H₃PO₄ + H₂PO₄⁻ → pKa1.** Y si Ka es grande, H-H es una aproximación.
+- **Ka grande (100·Ka > c) → 2.º grado.** Calcula cada trozo de la fórmula por separado.
 
 ##### P10-20 · Convocatoria de febrero, 6 de febrero de 2012 (ej. 3) · Tampón NaH₂PO₄/Na₂HPO₄: pH y todas las especies
 
