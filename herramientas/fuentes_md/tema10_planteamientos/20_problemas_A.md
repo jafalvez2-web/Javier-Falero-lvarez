@@ -689,7 +689,23 @@ $$[\text{PO}_4^{3-}] = \dfrac{K_{a3}\,[\text{HPO}_4^{2-}]}{[\text{H}_3\text{O}^+
 
 **⑥ OH⁻** (con Kw)
 
-$$[\text{OH}^-] = \dfrac{10^{-14}}{0{,}0343} = 2{,}9\cdot 10^{-13}\ \text{M}$$
+**¿Qué pinta un OH⁻ en un ácido?** Me piden «todas las especies», y aunque el vaso sea muy ácido, **siempre** hay un poquito de OH⁻. No viene del H₃PO₄: viene **del agua**. Lo vimos en el Paso 0: hasta el agua pura se pasa el H a sí misma, muy poquito:
+
+**Reacción** H₂O + H₂O ⇌ H₃O⁺ + OH⁻
+
+Y su K, la **Kw**, vale **siempre** 10⁻¹⁴, en cualquier disolución con agua:
+
+$$K_w = [\text{H}_3\text{O}^+]\cdot[\text{OH}^-] = 10^{-14}$$
+
+**Qué pasa en el vaso:** el H₃PO₄ ha llenado el vaso de H₃O⁺ (0,0343 M, muchísimo más que los 10⁻⁷ M del agua pura). Como el H₃O⁺ es producto de esa reacción del agua, por Le Châtelier (Tema 9) el equilibrio se va **hacia la izquierda**: casi todo el OH⁻ se junta con H₃O⁺ y vuelve a ser agua. Queda muy poquito OH⁻: justo el que hace falta para que la multiplicación siga dando 10⁻¹⁴.
+
+**El despeje:** en Kw = [H₃O⁺]·[OH⁻], el [OH⁻] está multiplicado por el [H₃O⁺]. Para dejarlo solo, divido los dos lados entre el [H₃O⁺] (como en 12 = 3·y → y = 12/3):
+
+$$[\text{OH}^-] = \dfrac{K_w}{[\text{H}_3\text{O}^+]} = \dfrac{10^{-14}}{0{,}0343} = 2{,}9\cdot 10^{-13}\ \text{M}$$
+
+**Compruebo:** 0,0343 · 2,9·10⁻¹³ = 9,9·10⁻¹⁵ ≈ 10⁻¹⁴ ✔.
+
+**¿Tiene sentido?** Sí: en agua pura habría 10⁻⁷ M de OH⁻; aquí hay 2,9·10⁻¹³, **un millón de veces menos**, porque el vaso está lleno de H₃O⁺. Es tan poco que no cuenta para nada (ni para el pH ni para la Π): lo calculo solo porque piden todas las especies.
 
 **¿Y no debería usar el H₃O⁺ final (el de las tres rupturas) y la concentración final para el α?** Es justo lo que hay que preguntarse, y **tienes razón en la idea**: el H₃O⁺ que hay al final en el vaso es la suma de lo que suelta cada ruptura. Lo que pasa es que, cuando lo haces con números, las otras dos no cambian nada:
 
@@ -955,7 +971,7 @@ La x es el **[H₃O⁺]**, así que pH = −log x.
 
 **③ C₆H₈O₄²⁻:** [C₆H₈O₄²⁻] = Ka2 = **3,9·10⁻⁶ M**.
 
-**④ OH⁻:** 10⁻¹⁴/2,0·10⁻³ = **5,0·10⁻¹² M**.
+**④ OH⁻:** viene del agua (H₂O + H₂O ⇌ H₃O⁺ + OH⁻), cuya Kw = [H₃O⁺]·[OH⁻] = 10⁻¹⁴ se cumple siempre. Despejo dividiendo entre el [H₃O⁺], como en el ⑥ del P10-4: [OH⁻] = 10⁻¹⁴/2,0·10⁻³ = **5,0·10⁻¹² M** (comprobación: 2,0·10⁻³ · 5,0·10⁻¹² = 10⁻¹⁴ ✔). Muy poco, porque el vaso está lleno de H₃O⁺.
 
 RESULTADO: **pH = 2,7 · [HC₆H₈O₄⁻] = [H₃O⁺] = 2,0·10⁻³ M · [C₆H₈O₄²⁻] = 3,9·10⁻⁶ M · [OH⁻] = 5,0·10⁻¹² M**
 
