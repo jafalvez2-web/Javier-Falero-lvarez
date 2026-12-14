@@ -2630,10 +2630,10 @@ def _montaje(n, titulo, col, bur_txt, bur_col, mat_txt, mat_col, txt1, txt2):
 _POS9 = ((-30, -55), (30, -55), (-55, -12), (0, -12), (55, -12), (-30, 32), (30, 32), (-25, 68), (25, 68))
 
 
-def _esc_punto(n, titulo, col, fn, Vmax, paso, V, lab, especies, txt1, txt2, zonas=()):
+def _esc_punto(n, titulo, col, fn, Vmax, paso, V, lab, especies, txt1, txt2, zonas=(), dl=(8, -10)):
     """Un punto de la curva: a la izquierda, la curva con el punto marcado; a la derecha, la lupa del matraz."""
     o = [_cab(n, titulo, col)]
-    o.append(curva(62, 248, 270, 190, Vmax, fn, [(V, fn(V), lab, 8, -10)], xl='V añadido (mL)', paso=paso, zonas=zonas))
+    o.append(curva(62, 248, 270, 190, Vmax, fn, [(V, fn(V), lab, dl[0], dl[1])], xl='V añadido (mL)', paso=paso, zonas=zonas))
     cx, cy, r = 600, 160, 92
     o.append(t(cx, cy - r - 8, '🔍 en el matraz en ese momento', 10.5, 'bold', '#4a5560'))
     o.append(f"<line x1='{cx+r*0.72}' y1='{cy+r*0.72}' x2='{cx+r*1.0}' y2='{cy+r*1.0}' stroke='#5a4632' stroke-width='11' stroke-linecap='round'/>"
@@ -2962,6 +2962,43 @@ def L59_3():
 
 for _k, _f in enumerate((L59_1, L59_2, L59_3), 1):
     D[f'P10-59_L{_k}'] = _f
+C_TMA, C_TMAH = AZ, NA
+_f60 = lambda V: ph_exacto(0.45 * V / (25 + V), 12.5 / (25 + V), [(12.5 / (25 + V), [9.87], 1)])
+
+
+def L60_1():
+    return _montaje(1, 'Paso 0 · El montaje: NaOH en la bureta, el cloruro de trimetilamonio en el matraz', AZ,
+                    'NaOH 0,450 M', AZ, '25,00 mL de (CH₃)₃NHCl 0,500 M = 12,5 mmol', NA,
+                    ['(CH₃)₃NHCl → (CH₃)₃NH⁺ + Cl⁻', 'El (CH₃)₃NH⁺ es un ÁCIDO débil:', 'cada OH⁻ le quita su H (→).', 'El pH va SUBIENDO.'],
+                    ['12,5 mmol ÷ 0,450 M = 27,8 mL:', 'equivalencia a 27,8 mL;', 'la mitad, a 13,9 mL.'])
+
+
+def L60_2():
+    return _esc_punto(2, 'Apartado a · V = 0: el (CH₃)₃NH⁺ solo', NA, _f60, 50, 10, 0, 'a) 5,09',
+                      [(TMAH, C_TMAH)] * 4 + [(TMA, C_TMA), ('H₃O⁺', C_H3O), ('Cl⁻', C_CL)],
+                      ['Ácido débil solo:', 'unos poquísimos dan', 'su H al agua (⇌, Ka)'], ['x = [H₃O⁺] = 8,2·10⁻⁶', '→ pH 5,09'])
+
+
+def L60_3():
+    return _esc_punto(3, 'Apartado b · V = 13,9 mL (6,25 mmol de OH⁻): disolución reguladora', VE, _f60, 50, 10, 13.89, 'b) 9,87',
+                      [(TMAH, C_TMAH), (TMA, C_TMA), (TMAH, C_TMAH), (TMA, C_TMA), ('Cl⁻', C_CL), ('Na⁺', C_NA), (TMAH, C_TMAH)],
+                      ['6,25 OH⁻ quitan el H', 'a la mitad'], ['Mitad y mitad', '→ pH = pKa = 9,87'])
+
+
+def L60_4():
+    return _esc_punto(4, 'Apartado c · V = 27,8 mL (12,5 mmol de OH⁻): equivalencia', AZ, _f60, 50, 10, 27.78, 'c) 11,62',
+                      [(TMA, C_TMA)] * 4 + [('Cl⁻', C_CL), ('Na⁺', C_NA), ('OH⁻', C_OH)],
+                      ['12,5 OH⁻ quitan el H', 'a TODOS'], ['Solo (CH₃)₃N:', 'base débil (Kb)', '→ pH 11,62'], dl=(8, 22))
+
+
+def L60_5():
+    return _esc_punto(5, 'Apartado d · V = 42,9 mL: sobra NaOH hasta pH 13', RO, _f60, 50, 10, 42.86, 'd) 13',
+                      [(TMA, C_TMA), ('OH⁻', C_OH), (TMA, C_TMA), ('OH⁻', C_OH), ('Na⁺', C_NA), ('Cl⁻', C_CL), ('Na⁺', C_NA)],
+                      ['Ya no hay nada a lo que', 'quitar H: el OH⁻ SOBRA'], ['pH 13 → [OH⁻] = 0,1 M', 'de NaOH sobrante', '→ 42,9 mL'])
+
+
+for _k, _f in enumerate((L60_1, L60_2, L60_3, L60_4, L60_5), 1):
+    D[f'P10-60_L{_k}'] = _f
 
 
 

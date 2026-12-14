@@ -1340,29 +1340,47 @@ $$\text{pH} = 4{,}74 + \log\dfrac{2{,}75}{0{,}91}$$
 
 ### Los detalles del enunciado
 
-- **«25,00 mL… 0,500 M de cloruro de trimetilamonio»**: 12,5 mmol de (CH₃)₃NH⁺, un **ácido débil**.
-- **«pKb = 4,13»**: pKa((CH₃)₃NH⁺) = **9,87**.
-- **«NaOH 0,450 M»**: V_eq = 12,5/0,450 = **27,8 mL**.
-- **«d) pH 13»**: ¿cuánta NaOH tiene que sobrar para [OH⁻] = 0,1 M?
+- **«Calcula los volúmenes de NaOH añadidos y el pH en los puntos de la curva de valoración»**: para cada punto, dos cosas: los mL de la bureta y el pH.
+- **«de 25,00 mL de una disolución 0,500 M de cloruro de trimetilamonio»**: en el **matraz**. «Trimetilamonio» = **(CH₃)₃NH⁺**: la trimetilamina, (CH₃)₃N (un N con tres CH₃, base débil como el NH₃), que ya ha cogido un H. «Cloruro de…» = con su Cl⁻: **(CH₃)₃NHCl**, una sal → se rompe entera: (CH₃)₃NHCl → (CH₃)₃NH⁺ + Cl⁻. El Cl⁻ solo mira. mmol = 25,00 · 0,500 = **12,5 mmol de (CH₃)₃NH⁺**.
+- **El (CH₃)₃NH⁺ es un ÁCIDO débil**: es el ácido de la pareja (CH₃)₃NH⁺/(CH₃)₃N. Puede soltar su H. Por eso se valora con una **base**.
+- **«(pKb = 4,13)»**: es el de la (CH₃)₃N. Para H-H y para la Ka del ácido: pKa = 14 − 4,13 = **9,87**.
+- **«con NaOH 0,450 M»**: en la **bureta**, base fuerte: cada OH⁻ le quita el H a un (CH₃)₃NH⁺, del todo.
+- **«a) Inicial, b) Disolución reguladora, c) Equivalencia y d) pH 13»**: los tres puntos de siempre (inicio, mitad, equivalencia) y uno más, pasada la equivalencia, donde me dan el pH y me piden el volumen.
 
-**Datos:** 12,5 mmol (CH₃)₃NH⁺ · pKa 9,87 · NaOH 0,450 M. **Me piden:** V y pH de los cuatro puntos.
+**Datos:** 12,5 mmol (CH₃)₃NH⁺ en 25,00 mL · pKa 9,87 (pKb 4,13) · NaOH 0,450 M. **Me piden:** V y pH de a, b, c; y el V para pH 13.
 
-**¿Qué pasa? Momento a momento:** (CH₃)₃NH⁺ solo → mitad → solo (CH₃)₃N (base) → sobra NaOH.
+**Antes de nada: ¿cuándo se acaba el ácido?**
 
 **Reacción** (CH₃)₃NH⁺ + OH⁻ → (CH₃)₃N + H₂O
 
-**Lo que vamos a hacer:** Inicio (①). Mitad (②). Equivalencia (③). pH 13 (④).
+1. Equivalencia: 12,5 mmol / 0,450 M = **27,8 mL**.
+2. La mitad: 6,25 mmol / 0,450 M = **13,9 mL**.
+
+| Apartado | V (mL) | Qué hay en el matraz | Cómo saco el pH |
+|---|---|---|---|
+| **a** | 0 | solo (CH₃)₃NH⁺ | ácido débil solo (Ka) |
+| **b** | 13,9 | mitad (CH₃)₃NH⁺, mitad (CH₃)₃N | pH = pKa |
+| **c** | 27,8 | solo (CH₃)₃N | base débil sola (Kb) |
+| **d** | ? | (CH₃)₃N + sobra OH⁻ | manda el OH⁻ que sobra |
+
+**Lo que vamos a hacer:** a) tabla con x y la Ka (①); b) tabla de mmol + H-H (②); c) concentración y tabla con x con la Kb (③); d) el OH⁻ que tiene que sobrar y despejar V (④).
 
 [[PLAN
-(CH₃)₃NH⁺ 0,500 M --[① √(Ka·c)]--> !5,09
-13,9 mL --[② pH = pKa]--> !9,87
-12,5 mmol (CH₃)₃N / 52,8 mL --[③ Kb]--> !11,62
-(0,450 V − 12,5)/(25 + V) = 0,1 --[④]--> !42,9 mL
+a) (CH₃)₃NH⁺ 0,500 M --[① Ka = 10^−9,87 · √(Ka·c)]--> !5,09
+b) 13,9 mL: 6,25 / 6,25 --[② log 1 = 0]--> !9,87
+c) 27,8 mL: 12,5 mmol (CH₃)₃N en 52,8 mL --[③ Kb · √(Kb·c) · 14 − pOH]--> !11,62
+d) pH 13 → [OH⁻] = 0,1 M --[④ (0,450·V − 12,5)/(25 + V) = 0,1]--> !42,9 mL
 ]]
 
-**① Inicio** (Ka = 10⁻⁹·⁸⁷ = 1,35·10⁻¹⁰)
+#### 🧪 Paso 0 · El montaje
 
-Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
+[[IMG img/t10_P10-60_L1.svg 100%]]
+
+#### 🧪 Apartado a · V = 0: inicial
+
+[[IMG img/t10_P10-60_L2.svg 100%]]
+
+**①** Ácido débil solo: unos poquísimos (CH₃)₃NH⁺ le dan su H al agua. Ka = 10⁻⁹·⁸⁷ = **1,35·10⁻¹⁰**.
 
 **Reacción** (CH₃)₃NH⁺ + H₂O ⇌ (CH₃)₃N + H₃O⁺
 
@@ -1374,17 +1392,40 @@ Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
 
 $$K_a = \dfrac{[\text{(CH}_{3}\text{)}_{3}\text{N}]\cdot[\text{H}_{3}\text{O}^{+}]}{[\text{(CH}_{3}\text{)}_{3}\text{NH}^{+}]} = \dfrac{x\cdot x}{0{,}500 - x}$$
 
-**¿Puedo quitar la x de «0,500 − x»?** Sí: c = 0,500 es mucho mayor que 100·Ka = 1,35·10⁻⁸. Eso quiere decir que se rompe muy poco, así que x es tan pequeña al lado de 0,500 que restarla no cambia nada: 0,500 − x ≈ 0,500. Queda Ka = x²/0,500 → paso el 0,500 multiplicando: x² = Ka·0,500 → raíz: x = √(Ka·0,500):
+**¿Puedo quitar la x?** 100·Ka = 1,35·10⁻⁸, muchísimo menor que 0,500 → **sí**.
+1. x² = 1,35·10⁻¹⁰ · 0,500 = **6,75·10⁻¹¹**.
+2. x = √(6,75·10⁻¹¹) = **8,21·10⁻⁶ M** = [H₃O⁺].
+3. pH = −log(8,21·10⁻⁶) = **5,09**.
 
-$$x = \sqrt{1{,}35\cdot10^{-10}\cdot0{,}500} = 8{,}2\cdot10^{-6}\ \text{M} \Rightarrow \text{pH} = 5{,}09$$
+$$x = \sqrt{1{,}35\cdot10^{-10}\cdot0{,}500} = 8{,}21\cdot10^{-6}\ \text{M} \Rightarrow \text{pH} = 5{,}09$$
 
-La x es el **[H₃O⁺]**, así que pH = −log x.
+#### 🧪 Apartado b · Disolución reguladora (la mitad)
 
-**② 13,9 mL** (la mitad de 27,8)**:** pH = pKa = **9,87**.
+[[IMG img/t10_P10-60_L3.svg 100%]]
 
-**③ 27,8 mL** ([(CH₃)₃N] = 12,5/52,8 = 0,237 M; Kb = 10⁻⁴·¹³ = 7,4·10⁻⁵)
+**②** 13,9 mL · 0,450 M = **6,25 mmol de OH⁻**:
 
-Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
+| | (CH₃)₃NH⁺ | OH⁻ | (CH₃)₃N |
+|---|---|---|---|
+| Antes (mmol) | 12,5 | 6,25 | 0 |
+| Reacciona | −6,25 | −6,25 | +6,25 |
+| **Después** | **6,25** | **0** | **6,25** |
+
+$$\text{pH} = 9{,}87 + \log\dfrac{6{,}25}{6{,}25} = 9{,}87 + 0 = 9{,}87$$
+
+#### 🧪 Apartado c · Equivalencia
+
+[[IMG img/t10_P10-60_L4.svg 100%]]
+
+**③** 27,8 mL · 0,450 M = **12,5 mmol de OH⁻**: quitan el H a **todos**:
+
+| | (CH₃)₃NH⁺ | OH⁻ | (CH₃)₃N |
+|---|---|---|---|
+| Antes (mmol) | 12,5 | 12,5 | 0 |
+| Reacciona | −12,5 | −12,5 | +12,5 |
+| **Después** | **0** | **0** | **12,5** |
+
+Solo queda **(CH₃)₃N**, base débil. 12,5 mmol en 25,00 + 27,8 = **52,8 mL** → c = 12,5/52,8 = **0,237 M**. Kb = 10⁻⁴·¹³ = **7,41·10⁻⁵**.
 
 **Reacción** (CH₃)₃N + H₂O ⇌ (CH₃)₃NH⁺ + OH⁻
 
@@ -1396,24 +1437,42 @@ Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
 
 $$K_b = \dfrac{[\text{(CH}_{3}\text{)}_{3}\text{NH}^{+}]\cdot[\text{OH}^{-}]}{[\text{(CH}_{3}\text{)}_{3}\text{N}]} = \dfrac{x\cdot x}{0{,}237 - x}$$
 
-**¿Puedo quitar la x de «0,237 − x»?** Sí: c = 0,237 es mucho mayor que 100·Kb = 7,4·10⁻³. Eso quiere decir que se rompe muy poco, así que x es tan pequeña al lado de 0,237 que restarla no cambia nada: 0,237 − x ≈ 0,237. Queda Kb = x²/0,237 → paso el 0,237 multiplicando: x² = Kb·0,237 → raíz: x = √(Kb·0,237):
+**¿Puedo quitar la x?** 100·Kb = 7,41·10⁻³, y 0,237 es 32 veces mayor → **sí**.
+1. x² = 7,41·10⁻⁵ · 0,237 = **1,76·10⁻⁵**.
+2. x = √(1,76·10⁻⁵) = **4,19·10⁻³ M** = [OH⁻].
+3. ¡Es OH⁻! pOH = −log(4,19·10⁻³) = **2,38**.
+4. pH = 14 − 2,38 = **11,62**.
 
-$$[\text{OH}^-] = \sqrt{7{,}4\cdot10^{-5}\cdot0{,}237} = 4{,}2\cdot10^{-3}\ \text{M} \Rightarrow \text{pOH} = 2{,}38 \quad \text{pH} = 11{,}62$$
+$$[\text{OH}^-] = \sqrt{7{,}41\cdot10^{-5}\cdot0{,}237} = 4{,}19\cdot10^{-3}\ \text{M} \Rightarrow \text{pOH} = 2{,}38 \quad \text{pH} = 11{,}62$$
 
-Ojo: aquí la x es el **[OH⁻]** (la reacción suelta OH⁻), así que primero sale el pOH = −log x, y luego pH = 14 − pOH.
+**Compruebo la x:** 4,19·10⁻³ de 0,237 es un 1,8 % → bien quitada ✔.
 
-**④ pH 13** ([OH⁻] = 0,1 M de NaOH sobrante; la (CH₃)₃N apenas aporta)
+**¿Tiene sentido?** Valoro un **ácido** débil con base fuerte → en la equivalencia queda su base → pH básico ✔.
 
-Lo planteo con palabras: si echo V mL de NaOH, entran 0,450·V mmol de OH⁻; 12,5 se gastan con el (CH₃)₃NH⁺ y **sobran 0,450·V − 12,5**, en un volumen de 25 + V mL. Quiero que eso dé 0,1 M (pH 13 → pOH 1 → [OH⁻] = 10⁻¹ = 0,1 M):
+#### 🧪 Apartado d · ¿Cuántos mL para pH 13?
 
-$$\dfrac{0{,}450\,V - 12{,}5}{25 + V} = 0{,}1 \Rightarrow 0{,}35\,V = 15 \Rightarrow V = 42{,}9\ \text{mL}$$
+[[IMG img/t10_P10-60_L5.svg 100%]]
 
-Paso a paso: paso el (25 + V) arriba → 0,450·V − 12,5 = 0,1·(25 + V) = 2,5 + 0,1·V → las V a un lado y los números al otro → 0,450·V − 0,1·V = 2,5 + 12,5 → **0,35·V = 15** → V = 15/0,35 = **42,9 mL**. Comprobación: sobran 0,450 · 42,9 − 12,5 = 6,8 mmol en 67,9 mL → 0,100 M ✓
+**④** pH 13 es más alto que la equivalencia (11,62): ya me he pasado, y lo que **sobra** es NaOH, una base **fuerte**. Manda ella (la (CH₃)₃N, al lado de tanto OH⁻, casi no aporta).
+1. pH 13 → pOH = 14 − 13 = 1 → **[OH⁻] = 10⁻¹ = 0,1 M**.
+2. El OH⁻ que sobra (en mmol): lo que echo menos lo que se gastó → **0,450·V − 12,5**.
+3. El volumen total: **25 + V** mL.
+4. Concentración = mmol / mL:
 
-RESULTADO: **a) 5,09 · b) 9,87 con 13,9 mL · c) 11,62 con 27,8 mL · d) pH 13 con 42,9 mL**
+$$\dfrac{0{,}450\,V - 12{,}5}{25 + V} = 0{,}1$$
+
+Despejo paso a paso:
+1. Paso el (25 + V) multiplicando: 0,450·V − 12,5 = 0,1·(25 + V) = **2,5 + 0,1·V**.
+2. Las V a la izquierda (resto 0,1·V) y los números a la derecha (sumo 12,5): 0,450·V − 0,1·V = 2,5 + 12,5 → **0,350·V = 15**.
+3. Divido: V = 15 / 0,350 = **42,9 mL**.
+
+**Compruebo:** OH⁻ echado = 0,450 · 42,9 = 19,3 mmol; sobran 19,3 − 12,5 = 6,8 mmol en 25 + 42,9 = 67,9 mL → 6,8/67,9 = 0,100 M → pOH 1 → pH **13** ✔.
+
+**Resultado: a) pH 5,09 (0 mL) · b) pH 9,87 (13,9 mL) · c) pH 11,62 (27,8 mL) · d) 42,9 mL para pH 13** (igual que el profesor ✔).
 
 **Lo que tienes que llevarte:**
 - **La sal de una amina (BH⁺Cl⁻) se valora como un ácido débil.**
+- Si te dan un pH **pasada la equivalencia**, manda el fuerte que sobra: (lo echado − lo gastado)/(V total) = [OH⁻].
 
 ##### P10-61 · Segundo parcial, 17 de enero de 2019 (ej. 3) · Vinagre: fenolftaleína frente a un indicador de pH 12
 
