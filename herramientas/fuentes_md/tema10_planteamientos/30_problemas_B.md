@@ -1003,32 +1003,46 @@ RESULTADO: **0,670 L de KH₂PO₄ 0,250 M + 0,330 L de K₂HPO₄ 0,320 M**
 
 ### Los detalles del enunciado
 
-- **«ácido acético 0,150 M»**: ácido débil, pKa 4,76.
-- **«acetato de sodio al 5,00 % (p/v)»**: 5,00 g en 100 mL → 50,0 g/L → /82,034 = **0,610 M**.
-- **«pH de cada disolución»**: tipo A (ácido débil; base débil con Kb = Kw/Ka).
-- **«mezclar 60,0 mL de la primera con 40,0 mL de la segunda»**: 9,0 mmol CH₃COOH + 24,4 mmol CH₃COO⁻: tampón.
-- **«¿Cuántos mL de HCl 1,000 M… para llegar a pH 5,0?»**: el HCl (fuerte) reacciona **del todo** con el acetato y fabrica acético: **baja** el pH de 5,19 a 5,0.
+- **«ácido acético 0,150 M»**: es CH₃COOH, un **ácido débil** (pKa 4,76). Su H «suelto» es el del final, el del COOH. Al darlo se queda en CH₃COO⁻ (acetato).
+- **«acetato de sodio al 5,00 % (p/v)»**: es CH₃COONa, una sal. «5,00 % (p/v)» quiere decir **5,00 gramos en cada 100 mL** de disolución (p = peso, v = volumen). No me lo dan en M: lo tendré que pasar.
+- **«pH de cada disolución»**: cada botella **por separado**, como en el Tipo A.
+- **«mezclar 60,0 mL de la primera con 40,0 mL de la segunda»**: un tercer vaso con las dos cosas.
+- **«M(AcONa) = 82,034 g/mol»**: lo que pesa un mol de acetato de sodio (AcONa es como abrevia el profesor el CH₃COONa). Hace falta para pasar los gramos a mol.
+- **«¿Cuántos mL de HCl 1,000 M… para llegar a pH 5,0?»**: a ese tercer vaso le echo HCl hasta que el pH baje a 5,0.
 
-**Datos:** CH₃COOH 0,150 M · CH₃COONa 0,610 M · 60,0 + 40,0 mL · pKa 4,76 · HCl 1,000 M. **Me piden:** 3 pH y los mL de HCl.
+**Datos:** CH₃COOH 0,150 M · CH₃COONa al 5,00 % (p/v), M = 82,034 g/mol · pKa = 4,76 · 60,0 mL + 40,0 mL · HCl 1,000 M · pH final 5,0. **Me piden:** el pH de las dos disoluciones, el de la mezcla y los mL de HCl.
 
-**¿Qué pasa? Momento a momento:**
-- **Momento 1:** la mezcla, tampón con 9,0 mmol de ácido y 24,4 de base → pH 5,19.
-- **Momento 2:** echo y mmol de HCl: CH₃COO⁻ + H₃O⁺ → CH₃COOH + H₂O, **del todo**.
-- **Momento 3:** quedan 24,4 − y de CH₃COO⁻ y 9,0 + y de CH₃COOH, con pH 5,0.
+**Antes de nada: son CUATRO momentos distintos.** Cada uno es un problema pequeño:
 
-**Reacción** CH₃COO⁻ + H₃O⁺ → CH₃COOH + H₂O
+| Momento | Qué tiene | Qué es | Cómo se hace |
+|---|---|---|---|
+| **Vaso 1** | solo CH₃COOH 0,150 M | un ácido débil | tabla con la Ka |
+| **Vaso 2** | solo CH₃COONa 0,610 M | una base débil (el CH₃COO⁻) | tabla con la Kb |
+| **Vaso 3** | 60,0 mL del 1 + 40,0 mL del 2 | un tampón | Henderson-Hasselbalch |
+| **Momento 4** | vaso 3 + HCl | el tampón «comiéndose» el HCl | tabla en mmol + Henderson-Hasselbalch al revés |
 
-**Lo que vamos a hacer:** pH del acético (①) y del acetato (②). mmol y H-H de la mezcla (③). Tabla con el HCl y H-H con pH 5,0 para sacar y (④).
+**Lo que vamos a hacer:**
+- Vaso 1: la Ka (①), la tabla y el pH (②).
+- Vaso 2: los gramos a M (③), la Kb (④), la tabla y el pH (⑤).
+- Vaso 3: los mmol de cada uno (⑥) y el pH (⑦).
+- Momento 4: qué hace el HCl (⑧), la tabla en mmol y cuánto HCl hace falta (⑨).
 
 [[PLAN
-CH₃COOH 0,150 M --[① √(Ka·c)]--> !pH 2,79
-CH₃COO⁻ 0,610 M --[② √(Kb·c), Kb = Kw/Ka]--> !pH 9,27
-9,0 + 24,4 mmol --[③ H-H]--> !pH 5,19 --[④ + y mmol HCl: (24,4 − y)/(9,0 + y) = 10^0,24]--> !mL de HCl
+Vaso 1: CH₃COOH 0,150 M --[① Ka = 10^−4,76 · ② tabla, x = √(Ka·c)]--> [H₃O⁺] = 1,61·10⁻³ M --[pH = −log]--> !pH 2,79
+Vaso 2: 5,00 g en 100 mL --[③ ÷ 82,034 g/mol]--> CH₃COO⁻ 0,610 M --[④ Kb = Kw/Ka · ⑤ tabla, x = √(Kb·c)]--> [OH⁻] = 1,87·10⁻⁵ M --[pH = 14 − pOH]--> !pH 9,27
+Vaso 3: 9,0 mmol CH₃COOH + 24,4 mmol CH₃COO⁻ --[⑦ H-H: 4,76 + log(24,4/9,0)]--> !pH 5,19
+Momento 4: + y mmol HCl --[⑨ quedan 24,4 − y y 9,0 + y · H-H con pH 5,00]--> y = 3,20 mmol --[÷ 1,000 M]--> !3,20 mL de HCl
 ]]
 
-**① Acético** (Ka = 10⁻⁴·⁷⁶ = 1,74·10⁻⁵)
+#### 🧪 Vaso 1 · El ácido acético solo
 
-Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
+[[IMG img/t10_P10-15_L1.svg 100%]]
+
+**① Su Ka.** Ka = 10 elevado a menos el pKa:
+
+$$K_a = 10^{-4{,}76} = 1{,}74\cdot 10^{-5}$$
+
+**② La tabla** (como el profesor en los Ejercicios 10.1 y 10.3). El CH₃COOH le da su H al agua, pero solo unos pocos (⇌):
 
 **Reacción** CH₃COOH + H₂O ⇌ CH₃COO⁻ + H₃O⁺
 
@@ -1038,17 +1052,42 @@ Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
 | Cambio | −x | +x | +x |
 | **Equilibrio** | **0,150 − x** | **x** | **x** |
 
-$$K_a = \dfrac{[\text{CH}_{3}\text{COO}^{-}]\cdot[\text{H}_{3}\text{O}^{+}]}{[\text{CH}_{3}\text{COOH}]} = \dfrac{x\cdot x}{0{,}150 - x}$$
+$$K_a = \dfrac{[\text{CH}_{3}\text{COO}^{-}]\cdot[\text{H}_{3}\text{O}^{+}]}{[\text{CH}_{3}\text{COOH}]} = \dfrac{x\cdot x}{0{,}150 - x} = 1{,}74\cdot 10^{-5}$$
 
-**¿Puedo quitar la x de «0,150 − x»?** Sí: c = 0,150 es mucho mayor que 100·Ka = 1,74·10⁻³. Eso quiere decir que se rompe muy poco, así que x es tan pequeña al lado de 0,150 que restarla no cambia nada: 0,150 − x ≈ 0,150. Queda Ka = x²/0,150 → paso el 0,150 multiplicando: x² = Ka·0,150 → raíz: x = √(Ka·0,150):
+**¿Quito la x de «0,150 − x»?** La regla del profesor: sí, si c es más de 100 veces la K. 100·Ka = 100 · 1,74·10⁻⁵ = 1,74·10⁻³ = 0,00174, y 0,150 es mucho mayor ✔. Se rompe tan poco que 0,150 − x ≈ 0,150. Queda x²/0,150 = 1,74·10⁻⁵:
+1. Paso el 0,150 multiplicando: x² = 1,74·10⁻⁵ · 0,150 = 2,61·10⁻⁶.
+2. Hago la raíz: x = √(2,61·10⁻⁶) = **1,61·10⁻³ M**.
 
-$$x = \sqrt{1{,}74\cdot10^{-5}\cdot0{,}150} = 1{,}61\cdot10^{-3}\ \text{M} \Rightarrow \text{pH} = 2{,}79$$
+La x es el **[H₃O⁺]** (la reacción suelta H₃O⁺), así que el pH sale directo:
 
-La x es el **[H₃O⁺]**, así que pH = −log x.
+$$\text{pH} = -\log(1{,}61\cdot 10^{-3}) = 2{,}79$$
 
-**② Acetato** (pKb = 14 − 4,76 = 9,24 → Kb = 10⁻⁹·²⁴ = 5,75·10⁻¹⁰)
+**¿Tiene sentido?** Es un ácido, así que el pH es menor que 7 ✔. Se ha roto 1,61·10⁻³/0,150 = 0,0107, el 1,1 %: **1 de cada 93**, y quitar la x estaba bien.
 
-Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
+#### 🧪 Vaso 2 · El acetato de sodio solo (otro vaso, empiezo de cero)
+
+[[IMG img/t10_P10-15_L2.svg 100%]]
+
+**③ Paso el 5,00 % a M.** M es mol por litro, así que necesito los **mol** que hay en **un litro**.
+1. **Gramos en un litro:** 5,00 g en 100 mL. Un litro son 1000 mL, 10 veces más, así que hay 10 veces más gramos: 5,00 · 10 = **50,0 g en 1 L**.
+2. **Lo que pesa un mol de CH₃COONa:** el enunciado lo da, **M = 82,034 g/mol**. Cada mol pesa 82,034 g. (Sale de sumar lo que pesa cada átomo: 2 C + 3 H + 2 O + 1 Na = 24,022 + 3,024 + 31,998 + 22,990 = 82,034.)
+3. **Mol en esos 50,0 g:** divido entre lo que pesa uno: 50,0 / 82,034 = **0,610 mol**. Como están en 1 L → **0,610 M**.
+
+$$c = \dfrac{50{,}0\ \text{g/L}}{82{,}034\ \text{g/mol}} = 0{,}610\ \text{M}$$
+
+**La sal se rompe entera** (→):
+
+**Reacción** CH₃COONa → Na⁺ + CH₃COO⁻
+
+Queda **0,610 M de CH₃COO⁻** y 0,610 M de Na⁺. El Na⁺ no hace nada (Paso 4 del Tipo A).
+
+**④ El CH₃COO⁻ es una base débil.** Es el acético que ha perdido su H. Si se encuentra agua, le quita un H y vuelve a ser CH₃COOH, dejando un OH⁻. Por eso sube el pH. Para la tabla necesito su **Kb**, que sale de la Ka de su pareja (Paso 4 del Tipo A):
+
+$$K_b = \dfrac{K_w}{K_a} = \dfrac{1{,}0\cdot 10^{-14}}{1{,}74\cdot 10^{-5}} = 5{,}75\cdot 10^{-10}$$
+
+(También se puede así: pKb = 14 − pKa = 14 − 4,76 = 9,24 → Kb = 10⁻⁹·²⁴ = 5,75·10⁻¹⁰. Sale lo mismo.)
+
+**⑤ La tabla** (como el profesor en el Ejercicio 10.3, que es de una base):
 
 **Reacción** CH₃COO⁻ + H₂O ⇌ CH₃COOH + OH⁻
 
@@ -1058,42 +1097,103 @@ Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
 | Cambio | −x | +x | +x |
 | **Equilibrio** | **0,610 − x** | **x** | **x** |
 
-$$K_b = \dfrac{[\text{CH}_{3}\text{COOH}]\cdot[\text{OH}^{-}]}{[\text{CH}_{3}\text{COO}^{-}]} = \dfrac{x\cdot x}{0{,}610 - x}$$
+$$K_b = \dfrac{[\text{CH}_{3}\text{COOH}]\cdot[\text{OH}^{-}]}{[\text{CH}_{3}\text{COO}^{-}]} = \dfrac{x\cdot x}{0{,}610 - x} = 5{,}75\cdot 10^{-10}$$
 
-**¿Puedo quitar la x de «0,610 − x»?** Sí: c = 0,610 es mucho mayor que 100·Kb = 5,75·10⁻⁸. Eso quiere decir que se rompe muy poco, así que x es tan pequeña al lado de 0,610 que restarla no cambia nada: 0,610 − x ≈ 0,610. Queda Kb = x²/0,610 → paso el 0,610 multiplicando: x² = Kb·0,610 → raíz: x = √(Kb·0,610):
+**¿Quito la x?** Sí: 100·Kb = 5,75·10⁻⁸, y 0,610 es muchísimo mayor. Queda x²/0,610 = 5,75·10⁻¹⁰:
+1. Paso el 0,610 multiplicando: x² = 5,75·10⁻¹⁰ · 0,610 = 3,51·10⁻¹⁰.
+2. Hago la raíz: x = √(3,51·10⁻¹⁰) = **1,87·10⁻⁵ M**.
 
-$$x = \sqrt{5{,}75\cdot10^{-10}\cdot0{,}610} = 1{,}87\cdot10^{-5}\ \text{M de OH}^- \Rightarrow \text{pOH} = 4{,}73 \quad \text{pH} = 14 - 4{,}73 = 9{,}27$$
+**Ojo:** aquí la x es el **[OH⁻]** (la reacción suelta OH⁻, no H₃O⁺). Así que primero saco el pOH y luego el pH con pH + pOH = 14:
+1. pOH = −log(1,87·10⁻⁵) = 4,73.
+2. pH = 14 − 4,73 = **9,27**.
 
-Ojo: aquí la x es el **[OH⁻]** (la reacción suelta OH⁻), así que primero sale el pOH = −log x, y luego pH = 14 − pOH.
+$$\text{pH} = 14 - \text{pOH} = 14 - 4{,}73 = 9{,}27$$
 
-(El profesor da 9,24; la diferencia es de redondeo ⚠️. Con estos datos sale 9,27.)
+**¿Tiene sentido?** Es una base, así que el pH es mayor que 7 ✔. Solo lo hace 1,87·10⁻⁵/0,610, **1 de cada 33 000** CH₃COO⁻ (la Kb es muy pequeña).
 
-**③ La mezcla:** 60,0 · 0,150 = 9,0 mmol de CH₃COOH; 40,0 · 0,610 = 24,4 mmol de CH₃COO⁻
+⚠️ El profesor da **9,24**. Con los datos del enunciado sale 9,27: repetí la cuenta y está bien. Fíjate en que 9,24 coincide justo con el pKb, así que puede ser una errata. Tú pon tu cuenta bien hecha.
 
-$$\text{pH} = 4{,}76 + \log\dfrac{24{,}4}{9{,}0} = 4{,}76 + 0{,}43 = 5{,}19$$
+#### 🧪 Vaso 3 · Mezclo 60,0 mL del vaso 1 con 40,0 mL del vaso 2
 
-**④ El HCl** (momento 2 y 3)
+[[IMG img/t10_P10-15_L3.svg 100%]]
 
-| | CH₃COO⁻ | H₃O⁺ | CH₃COOH |
+**⑥ Cuántos mmol echo de cada uno** (mL × M = mmol):
+- Del vaso 1: 60,0 mL · 0,150 M = **9,0 mmol de CH₃COOH**.
+- Del vaso 2: 40,0 mL · 0,610 M = **24,4 mmol de CH₃COO⁻** (y 24,4 de Na⁺, que no hace nada).
+
+El volumen total es 60,0 + 40,0 = 100 mL.
+
+**¿Reaccionan al mezclarlos?** El CH₃COOH y el CH₃COO⁻ se diferencian en **un** H: son la misma pareja, así que **no reaccionan** (Paso 1 del Tipo B). Hay mucho de los dos a la vez: es un **tampón**.
+
+**⑦ El pH, con Henderson-Hasselbalch directo** (como el profesor en el 10.7):
+- **Arriba** va la que no tiene el H, el CH₃COO⁻ (la base). **Abajo**, el CH₃COOH (el ácido).
+- Como los dos están en los mismos 100 mL, pongo los mmol directamente.
+
+$$\text{pH} = \text{p}K_a + \log\dfrac{n(\text{CH}_3\text{COO}^-)}{n(\text{CH}_3\text{COOH})} = 4{,}76 + \log\dfrac{24{,}4}{9{,}0}$$
+
+1. Divido: 24,4 / 9,0 = 2,71.
+2. log 2,71 = 0,43.
+3. pH = 4,76 + 0,43 = **5,19**.
+
+**¿Tiene sentido?** Hay más base (24,4) que ácido (9,0), así que el pH queda por encima del pKa (5,19 > 4,76) ✔. Y está entre los dos vasos de antes (2,79 y 9,27) ✔.
+
+#### 🧪 Momento 4 · Al vaso 3 le echo HCl hasta que el pH baja a 5,00
+
+[[IMG img/t10_P10-15_L4.svg 100%]]
+
+**⑧ Qué hace el HCl, momento a momento** (lo verás a fondo en el Tipo C; aquí lo justo):
+1. **El HCl es un ácido fuerte:** en el agua suelta su H **entero** (→). Cada HCl da un H₃O⁺ y un Cl⁻.
+
+**Reacción** HCl + H₂O → H₃O⁺ + Cl⁻
+
+2. **Ese H₃O⁺ cae en un vaso lleno de CH₃COO⁻**, que es una base: le encanta coger un H. Así que **cada H₃O⁺ que entra se lo come un CH₃COO⁻**, que se convierte en CH₃COOH:
+
+**Reacción** CH₃COO⁻ + H₃O⁺ → CH₃COOH + H₂O
+
+3. **¿Por qué va del todo (→)?** Esta reacción es la de la Ka **al revés**, así que su K es 1/Ka = 1/(1,74·10⁻⁵) = 57 500. Es enorme: va hasta que se acaba el H₃O⁺.
+4. **El Cl⁻ no hace nada** (viene de un ácido fuerte, como el Na⁺ viene de una base fuerte).
+
+Resultado: el HCl **quita CH₃COO⁻ y fabrica CH₃COOH**. El pH baja, pero poco, porque el H₃O⁺ no se queda suelto.
+
+**⑨ La tabla en mmol y cuánto HCl hace falta.** No sé cuánto HCl hace falta: lo llamo **y mmol**. Cada H₃O⁺ gasta un CH₃COO⁻ y fabrica un CH₃COOH:
+
+| | CH₃COO⁻ | H₃O⁺ (del HCl) | CH₃COOH |
 |---|---|---|---|
 | Antes (mmol) | 24,4 | y | 9,0 |
+| Reacciona | −y | −y | +y |
 | **Después** | **24,4 − y** | **0** | **9,0 + y** |
 
-Henderson-Hasselbalch con lo que queda, y despejo y paso a paso:
-1. 5,0 = 4,76 + log [(24,4 − y)/(9,0 + y)] → paso el 4,76 restando: log [(24,4 − y)/(9,0 + y)] = 5,0 − 4,76 = 0,24.
-2. Quito el log (tecla 10ˣ, Paso 4): (24,4 − y)/(9,0 + y) = 10⁰·²⁴ = **1,738**.
-3. Paso el (9,0 + y) arriba multiplicando: 24,4 − y = 1,738·(9,0 + y) = 15,64 + 1,738·y.
-4. Las y a un lado y los números al otro: 24,4 − 15,64 = 1,738·y + y → 8,76 = **2,738·y**.
-5. y = 8,76/2,738 = **3,20 mmol**.
-6. **Comprobación:** quedan 24,4 − 3,20 = 21,2 de CH₃COO⁻ y 9,0 + 3,20 = 12,2 de CH₃COOH → 4,76 + log (21,2/12,2) = 4,76 + 0,24 = 5,00 ✓
+Sigue habiendo de los dos: sigue siendo un **tampón**, y vale Henderson-Hasselbalch.
 
-Con HCl 1,000 M (1 mmol en cada mL): **3,20 mL**.
+**Ahora Henderson-Hasselbalch con pH 5,00, y despejo y paso a paso:**
+
+$$5{,}00 = 4{,}76 + \log\dfrac{24{,}4 - y}{9{,}0 + y}$$
+
+1. Paso el 4,76 restando: log[(24,4 − y)/(9,0 + y)] = 5,00 − 4,76 = **0,24**.
+2. Quito el log haciendo 10 elevado a los dos lados: (24,4 − y)/(9,0 + y) = 10⁰·²⁴ = **1,738**.
+3. El (9,0 + y) está dividiendo, así que lo paso multiplicando: 24,4 − y = 1,738 · (9,0 + y).
+4. Reparto el 1,738 entre los dos de dentro del paréntesis: 1,738 · 9,0 = 15,64, y 1,738 · y = 1,738·y → 24,4 − y = 15,64 + 1,738·y.
+5. Junto las y a la derecha: sumo y a los dos lados → 24,4 = 15,64 + 1,738·y + y = 15,64 + **2,738·y**.
+6. Junto los números a la izquierda: resto 15,64 a los dos lados → 24,4 − 15,64 = 2,738·y → **8,76 = 2,738·y**.
+7. Paso el 2,738 dividiendo: y = 8,76 / 2,738 = **3,20 mmol de HCl**.
+
+$$y = \dfrac{8{,}76}{2{,}738} = 3{,}20\ \text{mmol}$$
+
+**De mmol a mL:** el HCl es 1,000 M, es decir, 1,000 mmol en cada mL. Para 3,20 mmol hacen falta 3,20 / 1,000 = **3,20 mL**.
+
+**Compruebo:**
+1. Quedan 24,4 − 3,20 = **21,2 mmol de CH₃COO⁻** y 9,0 + 3,20 = **12,2 mmol de CH₃COOH**.
+2. 21,2 / 12,2 = 1,738 → log 1,738 = 0,24.
+3. pH = 4,76 + 0,24 = **5,00** ✔.
+
+**¿Tiene sentido?** El pH solo tenía que bajar un poco (de 5,19 a 5,00) y hace falta poco HCl: 3,20 mmol frente a los 24,4 de CH₃COO⁻ que hay. Si lo echara en 100 mL de agua sola, esos 3,20 mmol darían [H₃O⁺] = 3,20/103,2 = 0,031 M → pH 1,5. El tampón se lo «come» casi todo.
 
 RESULTADO: **pH(CH₃COOH) = 2,79 · pH(CH₃COONa) = 9,27 (prof. 9,24) · pH(mezcla) = 5,19 · 3,20 mL de HCl 1,000 M**
 
 **Lo que tienes que llevarte:**
 - **El HCl que echas a un tampón fabrica ácido débil** (A⁻ + H₃O⁺ → HA): resta de la base y suma al ácido.
 - **% (p/v) = gramos en 100 mL**: multiplica por 10 para tener g/L.
+- **Base débil sola → la x es el OH⁻:** primero pOH = −log x, luego pH = 14 − pOH.
 
 <div class="preg-aviso">🎓 <b>Pregunta de teoría de examen</b> · sale de lo que acabas de hacer</div>
 

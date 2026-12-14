@@ -629,7 +629,7 @@ def _bote(x, y, formula, col):
     return (f"<rect x='{x-24}' y='{y-78}' width='48' height='78' rx='7' fill='#f7f4ec' stroke='{GLASS}' stroke-width='1.8'/>"
             f"<rect x='{x-14}' y='{y-92}' width='28' height='15' rx='3' fill='{col}'/>"
             f"<rect x='{x-20}' y='{y-58}' width='40' height='30' fill='white' stroke='{col}' stroke-width='1.2'/>"
-            + t(x, y - 39, formula, 9.5, 'bold', col) + t(x, y - 31, 'sólido', 7.5, 'normal', '#555')
+            + t(x, y - 39, formula, 9.5 if len(formula) <= 7 else 7, 'bold', col) + t(x, y - 31, 'sólido', 7.5, 'normal', '#555')
             + f"<path d='M{x-18} {y-2} Q{x} {y-16} {x+18} {y-2} Z' fill='#ffffff' stroke='#c9c4b5'/>")
 
 
@@ -1128,6 +1128,88 @@ def L14_2():
 
 D['P10-14_L1'] = L14_1
 D['P10-14_L2'] = L14_2
+
+
+C_HAC, C_AC = RO, NA
+
+
+def L15_1():
+    o = [_cab(1, 'Vaso 1 · Ácido acético CH₃COOH 0,150 M solo', RO)]
+    o.append(vaso(150, 240, 120, 120, 'agua', .6))
+    o.append(_phmetro(18, 52, '2,79', 178, 228, RO))
+    o.append(t(150, 258, 'el pH-metro marca 2,79', 10.5, 'bold', '#333'))
+    cx, cy, r = 470, 152, 95
+    o.append(_lupa(cx, cy, r, (205, 190)))
+    for (dx, dy) in ((-35, -58), (35, -58), (-45, 60), (40, 60)):
+        o.append(_el(cx + dx, cy + dy, 'CH₃COOH', C_HAC, 8.5))
+    o.append(_el(cx - 34, cy + 6, 'CH₃COOH', C_HAC, 8.5) + _m(cx + 52, cy + 4, 'H₂O', C_H2O, 16))
+    o.append(_pasa_h(cx - 25, cy, cx + 46, cy - 2))
+    o.append(t(cx - 34, cy + 34, '→ CH₃COO⁻', 10, 'bold', C_AC) + t(cx + 55, cy + 34, '→ H₃O⁺', 10.5, 'bold', RO))
+    o.append(_txt(585, 62, ['Ácido débil:', 'da su H al agua', '→ sale H₃O⁺'], RO, 10.5))
+    o.append(_txt(585, 128, ['Pero solo', '1 de cada 93', 'lo hace (⇌)'], MO, 10.5))
+    return fig(272, ''.join(o))
+
+
+def L15_2():
+    o = [_cab(2, 'Vaso 2 · Acetato de sodio CH₃COONa al 5,00 % solo (otro vaso)', NA)]
+    o.append(_bote(45, 235, 'CH₃COONa', NA))
+    o.append(_espatula(75, 125, 150, 112))
+    o.append(vaso(190, 240, 110, 110, 'agua', .6))
+    o.append(t(190, 258, '5,00 g en 100 mL · pH 9,27', 10.5, 'bold', '#333'))
+    cx, cy, r = 470, 152, 95
+    o.append(_lupa(cx, cy, r, (235, 190)))
+    for (dx, dy) in ((-35, -58), (35, -58), (-45, 60), (40, 60)):
+        o.append(_el(cx + dx, cy + dy, 'CH₃COO⁻', C_AC, 8.5))
+    o.append(_m(cx - 80, cy - 14, 'Na⁺', C_NA, 11) + _m(cx + 82, cy + 22, 'Na⁺', C_NA, 11))
+    o.append(_m(cx - 34, cy + 4, 'H₂O', C_H2O, 16) + _el(cx + 42, cy + 6, 'CH₃COO⁻', C_AC, 8.5))
+    o.append(_pasa_h(cx - 30, cy, cx + 38, cy))
+    o.append(t(cx - 38, cy + 34, '→ OH⁻', 10.5, 'bold', C_OH) + t(cx + 44, cy + 36, '→ CH₃COOH', 10, 'bold', C_HAC))
+    o.append(_txt(585, 62, ['Base débil:', 'le quita un H', 'al agua → OH⁻'], NA, 10.5))
+    o.append(_txt(585, 128, ['Solo 1 de cada', '33 000 lo hace', '(Kb muy pequeña)', 'El Na⁺ no hace', 'nada'], MO, 10.5))
+    return fig(272, ''.join(o))
+
+
+def L15_3():
+    o = [_cab(3, 'Vaso 3 · Mezclo 60,0 mL del vaso 1 con 40,0 mL del vaso 2', MO)]
+    o.append(_botella(40, 240, '1', 'CH₃COOH|0,150 M', C_HAC) + _botella(110, 240, '2', 'CH₃COONa|0,610 M', C_AC))
+    o.append(_vierte(40, 140, 200, 150, '60,0 mL', C_HAC) + _vierte(110, 140, 215, 165, '40,0 mL', C_AC))
+    o.append(vaso(225, 250, 110, 105, 'agua', .75))
+    o.append(t(225, 266, '100 mL · pH 5,19', 10.5, 'bold', '#333'))
+    cx, cy, r = 585, 150, 95
+    o.append(_lupa(cx, cy, r, (275, 200)))
+    pos = ((-30, -58), (30, -58), (-55, -16), (0, -16), (55, -16), (-55, 28), (0, 28), (55, 28))
+    for k, (dx, dy) in enumerate(pos):
+        acido = k in (1, 6)
+        o.append(_el(cx + dx, cy + dy, 'CH₃COOH' if acido else 'CH₃COO⁻', C_HAC if acido else C_AC, 7.5))
+    o.append(_m(cx - 25, cy + 68, 'Na⁺', C_NA, 11) + _m(cx + 25, cy + 68, 'Na⁺', C_NA, 11))
+    o.append(_txt(300, 62, ['9,0 mmol CH₃COOH', '24,4 mmol CH₃COO⁻', '≈ 1 ácido : 2,7 base'], MO, 10.5))
+    o.append(_txt(300, 130, ['No reaccionan:', 'son pareja', '→ TAMPÓN', '→ más base: pH', '5,19 > pKa 4,76'], VE, 10.5))
+    return fig(276, ''.join(o))
+
+
+def L15_4():
+    o = [_cab(4, 'Momento 4 · Echo 3,20 mL de HCl 1,000 M al vaso 3', RO)]
+    o.append(_botella(50, 240, 'HCl', 'HCl|1,000 M', C_CL))
+    o.append(_vierte(50, 140, 205, 150, '3,20 mL', C_CL))
+    o.append(vaso(215, 250, 110, 105, 'agua', .75))
+    o.append(_phmetro(260, 30, '5,00', 240, 215, RO))
+    o.append(t(215, 266, 'pH 5,19 → 5,00', 10.5, 'bold', '#333'))
+    cx, cy, r = 590, 150, 95
+    o.append(_lupa(cx, cy, r, (265, 200)))
+    o.append(_m(cx - 45, cy - 40, 'H₃O⁺', C_H3O, 16) + _el(cx + 35, cy - 40, 'CH₃COO⁻', C_AC, 8.5))
+    o.append(_pasa_h(cx - 40, cy - 40, cx + 30, cy - 42))
+    o.append(t(cx - 45, cy - 12, '→ H₂O', 10, 'bold', C_H2O) + t(cx + 38, cy - 12, '→ CH₃COOH', 10, 'bold', C_HAC))
+    o.append(_el(cx - 40, cy + 30, 'CH₃COOH', C_HAC, 8) + _el(cx + 42, cy + 30, 'CH₃COO⁻', C_AC, 8))
+    o.append(_m(cx - 5, cy + 68, 'Cl⁻', C_CL, 12) + _m(cx + 40, cy + 66, 'Na⁺', C_NA, 11))
+    o.append(_txt(362, 62, ['Cada H₃O⁺ que entra', 'se lo come un CH₃COO⁻', '(→, del todo)'], RO, 10.5))
+    o.append(_txt(345, 226, ['Quedan 21,2 CH₃COO⁻', 'y 12,2 CH₃COOH → sigue', 'siendo tampón, pH 5,00'], VE, 10.5))
+    return fig(290, ''.join(o))
+
+
+D['P10-15_L1'] = L15_1
+D['P10-15_L2'] = L15_2
+D['P10-15_L3'] = L15_3
+D['P10-15_L4'] = L15_4
 
 
 
