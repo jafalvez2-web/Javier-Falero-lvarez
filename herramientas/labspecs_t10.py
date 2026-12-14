@@ -3210,6 +3210,44 @@ for _k, _f in enumerate((L04_1, L04_2), 1):
     D[f'P10-4_L{_k}'] = _f
 
 
+def L05a_1():
+    esp = [('HSO₃⁻', C_HSO3)] * 3 + [('Na⁺', C_NA), ('HSO₃⁻', C_HSO3), ('Na⁺', C_NA)] + [('HSO₃⁻', C_HSO3)] * 2
+    return _esc_vaso(1, 'Momento 1 · Disuelvo el NaHSO₃: solo HSO₃⁻ (y Na⁺)', MO, '…', '5,0 mmol de HSO₃⁻ en 100 mL', esp,
+                     ['NaHSO₃ → Na⁺ + HSO₃⁻', '(sal: se parte entera)', 'El Na⁺ no hace nada'],
+                     ['El HSO₃⁻ está en medio:', 'puede DAR su H (Ka2)', 'o COGER uno (Kb)', '→ anfótero'])
+
+
+def L05a_2():
+    esp = [('HSO₃⁻', C_HSO3), ('SO₃²⁻', C_SO3), ('HSO₃⁻', C_HSO3), ('HSO₃⁻', C_HSO3), ('H₂SO₃', C_H2SO3),
+           ('HSO₃⁻', C_HSO3), ('Na⁺', C_NA), ('HSO₃⁻', C_HSO3)]
+    return _esc_vaso(2, 'Momento 2 · El equilibrio: un poquito para cada lado', MO, '4,54', 'pH 4,54 · casi todo sigue HSO₃⁻', esp,
+                     ['Unos dan su H → SO₃²⁻', 'otros cogen uno → H₂SO₃', '(lo mismo de cada)'],
+                     ['Se compensan:', 'pH a mitad de camino', '(1,89 + 7,20)/2 = 4,54', '[SO₃²⁻] = 1,1·10⁻⁴ M'])
+
+
+for _k, _f in enumerate((L05a_1, L05a_2), 1):
+    D[f'P10-5a_L{_k}'] = _f
+
+
+def L06_1():
+    return _esc_debil(1, 'Momento 1 · Disuelvo el Na₂CO₃: el CO₃²⁻ le quita un H al agua', AZ, '12,54', '0,0943 M de CO₃²⁻',
+                      ('CO₃²⁻', C_CO3), False, ('HCO₃⁻', C_HCO3), ('OH⁻', C_OH), [('Na⁺', C_NA), ('Na⁺', C_NA)],
+                      ['Na₂CO₃ → 2 Na⁺ + CO₃²⁻', '(sal: se parte entera)', 'El CO₃²⁻ es una base'],
+                      ['Kb1 = Kw/Ka2 = 0,0200:', '¡grande! → se rompe', 'el 37 % → 2.º grado'])
+
+
+def L06_2():
+    esp = [('CO₃²⁻', C_CO3), ('HCO₃⁻', C_HCO3), ('CO₃²⁻', C_CO3), ('OH⁻', C_OH), ('Na⁺', C_NA), ('CO₃²⁻', C_CO3),
+           ('HCO₃⁻', C_HCO3), ('OH⁻', C_OH), ('Na⁺', C_NA)]
+    return _esc_vaso(2, 'Momento 2 · El equilibrio: todas las especies', MO, '12,54', 'pH 12,54', esp,
+                     ['CO₃²⁻ 0,0598 M', 'HCO₃⁻ = OH⁻ = 0,0345 M', 'Na⁺ 0,189 M'],
+                     ['El HCO₃⁻ casi no coge', 'otro H: H₂CO₃ = Kb2', '= 3,16·10⁻⁸ M', 'H₃O⁺ = Kw/OH⁻'])
+
+
+for _k, _f in enumerate((L06_1, L06_2), 1):
+    D[f'P10-6_L{_k}'] = _f
+
+
 
 D['P10-11'] = P([('Grupo 1: A + B + agua', [('H₂PO₄⁻', 4, 'r'), ('HPO₄²⁻', 5, 'r'), ('Na⁺', 10, 'e')], ['55 + 70 mmol en 500 mL', 'pH 7,30 · Π 15,7 atm']),
                  ('Grupo 2: B + HCl', [('HPO₄²⁻', 9, 'r'), ('H₃O⁺', 4, 'x'), ('Cl⁻', 4, 'e'), ('Na⁺', 9, 'e')], ['125 mmol HPO₄²⁻', '+ 55 mmol HCl']),

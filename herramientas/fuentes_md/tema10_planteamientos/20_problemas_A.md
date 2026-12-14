@@ -860,9 +860,25 @@ RESULTADO: **pH = 1,46 (prof. 1,47) · α = 17 % · [H₃PO₄] = 0,166 M · [H�
 HSO₃⁻ 0,050 M --[① anfótero: (pKa1 + pKa2)/2]--> !pH 4,54 --[② Ka2 despejada]--> ![SO₃²⁻]
 ]]
 
+#### 🧪 Momento 1 · Disuelvo la sal
+
+[[IMG img/t10_P10-5a_L1.svg 100%]]
+
+**Reacción** NaHSO₃ → Na⁺ + HSO₃⁻
+
+La sal se parte entera (→): 0,050 M de HSO₃⁻ y 0,050 M de Na⁺. El Na⁺ no hace nada (viene del NaOH, una base fuerte: no le quita ni le da H a nadie).
+
+#### 🧪 Momento 2 · El equilibrio del anfótero
+
+[[IMG img/t10_P10-5a_L2.svg 100%]]
+
 **① El pH: la media de los dos pKa** (la forma más corta, la del examen)
 
-El HSO₃⁻ es anfótero: unos HSO₃⁻ dan su H (eso baja el pH) y otros cogen uno (eso lo sube). Se compensan, y el pH se queda **justo a mitad de camino** entre los dos pKa. Es la fórmula de la diapositiva, y el profesor llega a ella al final del Ejercicio 10.5. Primero paso las Ka a pKa: pKa1 = −log(1,3·10⁻²) = 1,89 · pKa2 = −log(6,3·10⁻⁸) = 7,20.
+El HSO₃⁻ es anfótero: unos HSO₃⁻ dan su H (eso baja el pH) y otros cogen uno (eso lo sube). Se compensan, y el pH se queda **justo a mitad de camino** entre los dos pKa. Es la fórmula de la diapositiva, y el profesor llega a ella al final del Ejercicio 10.5. Paso a paso:
+1. pKa1 = −log(1,3·10⁻²) = **1,89**.
+2. pKa2 = −log(6,3·10⁻⁸) = **7,20**.
+3. Sumo: 1,89 + 7,20 = 9,09. Divido entre 2: **pH = 4,54**.
+4. [H₃O⁺] = 10⁻⁴·⁵⁴ = **2,88·10⁻⁵ M** (lo necesito para el ②).
 
 $$\text{pH} = \dfrac{\text{p}K_{a1} + \text{p}K_{a2}}{2} = \dfrac{1{,}89 + 7{,}20}{2} = 4{,}54 \;\Rightarrow\; [\text{H}_3\text{O}^+] = 10^{-4{,}54} = 2{,}88\cdot 10^{-5}\ \text{M}$$
 
@@ -870,7 +886,11 @@ $$\text{pH} = \dfrac{\text{p}K_{a1} + \text{p}K_{a2}}{2} = \dfrac{1{,}89 + 7{,}2
 - el [H₃O⁺], del pH que acabo de sacar: 2,88·10⁻⁵ M;
 - el [HSO₃⁻]: casi todo sigue como HSO₃⁻ (se mueve muy poco), así que es 0,050 M.
 
-Despejo el [SO₃²⁻]: el [HSO₃⁻] pasa multiplicando y el [H₃O⁺] dividiendo.
+Despejo el [SO₃²⁻], paso a paso:
+1. Ka2 = [SO₃²⁻]·[H₃O⁺] / [HSO₃⁻].
+2. El [HSO₃⁻] está dividiendo: lo paso al otro lado **multiplicando**: Ka2·[HSO₃⁻] = [SO₃²⁻]·[H₃O⁺].
+3. El [H₃O⁺] está multiplicando: lo paso **dividiendo**: [SO₃²⁻] = Ka2·[HSO₃⁻] / [H₃O⁺].
+4. Números: arriba 6,3·10⁻⁸ · 0,050 = 3,15·10⁻⁹; entre 2,88·10⁻⁵ → **1,1·10⁻⁴ M**.
 
 $$[\text{SO}_3^{2-}] = \dfrac{K_{a2}\cdot[\text{HSO}_3^-]}{[\text{H}_3\text{O}^+]} = \dfrac{6{,}3\cdot 10^{-8}\cdot 0{,}050}{2{,}88\cdot 10^{-5}} = 1{,}1\cdot 10^{-4}\ \text{M}$$
 
@@ -929,50 +949,97 @@ RESULTADO: **a) [SO₃²⁻] = 1,1·10⁻⁴ M; pH = 4,54** (el b, en el Tipo C)
 
 ### Los detalles del enunciado
 
-- **«1,00 g de Na₂CO₃ (M = 105,99 g/mol) en 100 mL de agua»**: 9,43·10⁻³ mol en 0,100 L → **0,0943 M** de CO₃²⁻ (y el doble de Na⁺).
-- **El CO₃²⁻ es una base:** viene del HCO₃⁻ (ácido débil) → coge un H⁺ del agua y deja OH⁻.
-- **«pKa1 = 6,5; pKa2 = 12,3»**: ⚠️ ojo, valores **distintos** de los habituales (6,35 y 10,33): son los que pone el examen y con ellos se hace la cuenta.
-- **La Kb del CO₃²⁻** sale de la Ka de su ácido conjugado, que es el **HCO₃⁻ (Ka2)**: pKb1 = 14 − 12,3 = **1,7**. Kb1 = 10⁻¹·⁷ = 0,020: ¡muy grande! → **segundo grado**.
-- **«todas las especies (excepto el agua)»**: Na⁺, CO₃²⁻, HCO₃⁻, H₂CO₃, OH⁻ y H₃O⁺.
+- **«Se disuelve 1,00 g de Na₂CO₃ (M = 105,99 g/mol) en 100 mL de agua»**: el Na₂CO₃ (carbonato sódico) es una **sal**: en el agua se parte entera (→) en **2 Na⁺ + CO₃²⁻**. El Na⁺ no hace nada. El **CO₃²⁻ es una base**: es el ácido carbónico (H₂CO₃) sin sus dos H, así que tiene «hambre» de H y se los quita al agua.
+- **«Calcula el pH de la disolución»**: como el CO₃²⁻ le quita H al agua, deja OH⁻ → pH **básico**.
+- **«y las concentraciones de todas las especies químicas presentes en ella (excepto el agua)»**: Na⁺, CO₃²⁻, HCO₃⁻, H₂CO₃, OH⁻ y H₃O⁺.
+- **«(pKa1 = 6,5 ; pKa2 = 12,3)»**: las dos pKa del H₂CO₃. ⚠️ Son **distintas** de las habituales (6,35 y 10,33, como en el P10-9), pero son las del examen y con ellas se hace la cuenta.
+- **¿Qué Kb uso?** El CO₃²⁻ coge un H y se vuelve HCO₃⁻. Esa pareja (HCO₃⁻ / CO₃²⁻) es la del **2.º H**, así que su Kb sale de la **Ka2**: pKb1 = 14 − 12,3 = **1,7** → Kb1 = 10⁻¹·⁷ = **0,0200**. ¡Es muy grande para una base débil!
 
-**Datos:** c = 0,0943 M · pKa1 = 6,5 · pKa2 = 12,3. **Me piden:** pH y todas las especies.
+**Datos:** 1,00 g · M = 105,99 g/mol · 100 mL · pKa1 = 6,5 · pKa2 = 12,3. **Me piden:** pH y todas las especies.
 
-**¿Qué pasa? Momento a momento:**
-- **Momento 1:** disuelvo la sal: 0,0943 M de CO₃²⁻ y 0,1887 M de Na⁺ (espectador).
-- **Momento 2:** el CO₃²⁻ coge un H⁺ del agua: CO₃²⁻ + H₂O ⇌ HCO₃⁻ + OH⁻ (Kb1). Con esta Kb tan grande se rompe un **37 %**.
-- **Momento 3:** el HCO₃⁻ podría coger otro H⁺ (Kb2 = 10⁻⁷·⁵), pero casi nada: [H₂CO₃] = Kb2.
+**Antes de nada: ¿qué pasa en el vaso, momento a momento?**
 
-**Reacción** CO₃²⁻ + H₂O ⇌ HCO₃⁻ + OH⁻ (Kb1 = Kw/Ka2) · HCO₃⁻ + H₂O ⇌ H₂CO₃ + OH⁻ (Kb2 = Kw/Ka1)
+| Momento | Qué pasa | Qué pienso |
+|---|---|---|
+| **1** | Disuelvo la sal: 0,0943 M de CO₃²⁻ y el doble de Na⁺ | El CO₃²⁻ es una base: coge un H del agua (Kb1) |
+| **2** | Equilibrio: CO₃²⁻ + H₂O ⇌ HCO₃⁻ + OH⁻ | Con Kb1 tan grande se rompe mucho → 2.º grado |
+| **3** | El HCO₃⁻ podría coger otro H (Kb2 = 10⁻⁷·⁵) | Casi nada: [H₂CO₃] = Kb2 |
 
-**Lo que vamos a hacer:** Concentración (①). Kb1 a partir de Ka2 (②). Segundo grado para x = [OH⁻] (③). pH (④). Las demás especies (⑤).
+**Lo que vamos a hacer:**
+- Concentración de CO₃²⁻ (①) y su Kb1 a partir de la Ka2 (②).
+- Tabla y 2.º grado para x = [OH⁻] (③) → pH (④).
+- Las demás especies (⑤).
 
 [[PLAN
-1,00 g / 105,99 / 0,100 L --[① c]--> 0,0943 M --[② pKb1 = 14 − pKa2]--> Kb1 = 10⁻¹·⁷ --[③ x²/(0,0943 − x) = Kb1]--> x = [OH⁻] = 0,0345 M --[④ pOH → pH]--> !pH
-x --[⑤ Kb2, Kw]--> !H₂CO₃ = Kb2 · CO₃²⁻ = c − x · H₃O⁺
+1,00 g / 105,99 / 0,100 L --[① c]--> 0,0943 M
+pKb1 = 14 − pKa2 --[②]--> Kb1 = 0,0200
+x²/(0,0943 − x) = Kb1 --[③ 2.º grado]--> x = [OH⁻] = 0,0345 M --[④ pOH → pH]--> !pH 12,54
+x --[⑤ Kb2 y Kw]--> !CO₃²⁻ · HCO₃⁻ · H₂CO₃ · H₃O⁺ · Na⁺
 ]]
 
+#### 🧪 Momento 1 · Disuelvo la sal y el CO₃²⁻ coge H del agua
+
+[[IMG img/t10_P10-6_L1.svg 100%]]
+
 **① Concentración**
+1. Moles: 1,00 g / 105,99 g/mol = **9,43·10⁻³ mol** de Na₂CO₃.
+2. Cada Na₂CO₃ da **un** CO₃²⁻ y **dos** Na⁺: 9,43·10⁻³ mol de CO₃²⁻ y 1,887·10⁻² mol de Na⁺.
+3. En 0,100 L: [CO₃²⁻] = 9,43·10⁻³ / 0,100 = **0,0943 M**; [Na⁺] = **0,189 M**.
 
-$$c = \dfrac{1{,}00 / 105{,}99}{0{,}100} = 0{,}0943\ \text{M}$$
+**Reacción** Na₂CO₃ → 2 Na⁺ + CO₃²⁻
 
-**② La Kb del carbonato** (su ácido conjugado es el HCO₃⁻, cuya Ka es la **Ka2**)
+**② La Kb del carbonato.** El CO₃²⁻ coge un H y pasa a HCO₃⁻. Su pareja es el HCO₃⁻, cuya Ka es la **Ka2**: Ka·Kb = Kw → en logaritmos, pKa + pKb = 14.
 
 $$pK_{b1} = 14 - pK_{a2} = 14 - 12{,}3 = 1{,}7 \qquad K_{b1} = 10^{-1{,}7} = 0{,}0200$$
 
-**③ Cuánto OH⁻** (100·Kb1 = 2,0 > 0,0943 → segundo grado, como en el P10-1 pero con Kb: x² + 0,0200·x − 0,001886 = 0, porque Kb1·c = 0,0200 · 0,0943 = 0,001886)
+**③ Cuánto OH⁻** (como el 10.3 del profesor: base débil, tabla con x)
 
-$$\dfrac{x^2}{0{,}0943 - x} = 0{,}0200 \quad\Rightarrow\quad x = \dfrac{-0{,}0200 + \sqrt{0{,}0200^2 + 4\cdot0{,}0200\cdot0{,}0943}}{2} = 0{,}0345\ \text{M}$$
+**Reacción** CO₃²⁻ + H₂O ⇌ HCO₃⁻ + OH⁻
 
-**④ pH**
+| | CO₃²⁻ | HCO₃⁻ | OH⁻ |
+|---|---|---|---|
+| Inicio (M) | 0,0943 | 0 | 0 |
+| Cambio | −x | +x | +x |
+| **Equilibrio** | **0,0943 − x** | **x** | **x** |
+
+$$K_{b1} = \dfrac{[\text{HCO}_3^-]\cdot[\text{OH}^-]}{[\text{CO}_3^{2-}]} = \dfrac{x\cdot x}{0{,}0943 - x} = 0{,}0200$$
+
+**¿Puedo quitar la x?** 100·Kb1 = 2,0, muchísimo **mayor** que 0,0943 → **no**: 2.º grado, paso a paso:
+1. Paso el (0,0943 − x) multiplicando: x² = 0,0200 · (0,0943 − x).
+2. Reparto: 0,0200 · 0,0943 = **1,886·10⁻³**. Queda x² = 1,886·10⁻³ − 0,0200·x.
+3. Todo a la izquierda: **x² + 0,0200·x − 1,886·10⁻³ = 0** (a = 1, b = 0,0200, número suelto = −1,886·10⁻³).
+4. Dentro de la raíz: b² = 4,00·10⁻⁴; −4·1·(−1,886·10⁻³) = +7,54·10⁻³. Suma: **7,94·10⁻³**. Raíz: **0,0891**.
+5. x = (−0,0200 + 0,0891) / 2 = 0,0691 / 2 = **0,0345 M** = [OH⁻] (con el «+»; con el «−» sale negativa).
+
+$$x = \dfrac{-0{,}0200 + \sqrt{0{,}0200^2 + 4\cdot0{,}0200\cdot0{,}0943}}{2} = 0{,}0345\ \text{M}$$
+
+**Compruebo:** 0,0345² / (0,0943 − 0,0345) = 1,190·10⁻³ / 0,0598 = 0,0199 ≈ 0,0200 ✔. Se ha roto 0,0345/0,0943 = **37 %**: con el atajo me habría salido mal.
+
+**④ pH** (la x es el [OH⁻], así que primero el pOH)
+1. pOH = −log(0,0345) = **1,46**.
+2. pH = 14 − 1,46 = **12,54**.
 
 $$\text{pOH} = -\log 0{,}0345 = 1{,}46 \qquad \text{pH} = 14 - 1{,}46 = 12{,}54$$
 
-**⑤ Las demás especies**
-- [HCO₃⁻] = [OH⁻] = **0,0345 M**; [CO₃²⁻] = 0,0943 − 0,0345 = **0,0598 M**.
-- [H₂CO₃]: en Kb2 = [H₂CO₃][OH⁻]/[HCO₃⁻], [OH⁻] y [HCO₃⁻] valen lo mismo (0,0345) y se tachan, igual que el [A²⁻] = Ka2 del Paso 5 → **[H₂CO₃] = Kb2**. Kb2 sale de la Ka1 (la del H₂CO₃, que es la pareja del HCO₃⁻): pKb2 = 14 − 6,5 = 7,5 → Kb2 = 10⁻⁷·⁵ = **3,16·10⁻⁸ M**.
-- [H₃O⁺] = 10⁻¹⁴/0,0345 = **2,9·10⁻¹³ M**. [Na⁺] = 2·0,0943 = **0,189 M**.
+#### 🧪 Momento 2 · El equilibrio: todas las especies
 
-RESULTADO: **pH = 12,54 · [OH⁻] = [HCO₃⁻] = 3,45·10⁻² M · [CO₃²⁻] = 5,98·10⁻² M · [H₂CO₃] = 3,16·10⁻⁸ M · [H₃O⁺] = 2,88·10⁻¹³ M**
+[[IMG img/t10_P10-6_L2.svg 100%]]
+
+**⑤ Las demás especies**
+- **[HCO₃⁻] = [OH⁻] = 0,0345 M** (las dos son la x).
+- **[CO₃²⁻]** = 0,0943 − 0,0345 = **0,0598 M**.
+**[H₂CO₃]**: sale cuando el HCO₃⁻ coge **otro** H: HCO₃⁻ + H₂O ⇌ H₂CO₃ + OH⁻. Su pareja es la del 1.er H, así que su Kb sale de la **Ka1**: pKb2 = 14 − 6,5 = 7,5 → Kb2 = 10⁻⁷·⁵ = 3,16·10⁻⁸. Escribo la Kb2:
+
+$$K_{b2} = \dfrac{[\text{H}_2\text{CO}_3]\cdot[\text{OH}^-]}{[\text{HCO}_3^-]}$$
+
+El [OH⁻] (arriba) y el [HCO₃⁻] (abajo) valen **lo mismo**, 0,0345, y se tachan. Queda **[H₂CO₃] = Kb2 = 3,16·10⁻⁸ M** (es lo mismo que [A²⁻] = Ka2 en un ácido diprótico, pero al revés).
+
+- **[H₃O⁺]**, del agua (Kw = [H₃O⁺]·[OH⁻] → despejo dividiendo entre [OH⁻]): 10⁻¹⁴ / 0,0345 = **2,9·10⁻¹³ M**.
+- **[Na⁺] = 0,189 M** (no cambia: no hace nada).
+
+**¿Tiene sentido?** Base → muy poco H₃O⁺ y pH alto ✔. El H₂CO₃ casi no aparece porque el vaso está lleno de OH⁻ ✔.
+
+**Resultado: pH = 12,54 · [OH⁻] = [HCO₃⁻] = 3,45·10⁻² M · [CO₃²⁻] = 5,98·10⁻² M · [H₂CO₃] = 3,16·10⁻⁸ M · [H₃O⁺] = 2,88·10⁻¹³ M · [Na⁺] = 0,189 M** (igual que el profesor ✔)
 
 **Lo que tienes que llevarte:**
 - **La Kb de una base A²⁻ sale con la ÚLTIMA Ka** (la de su ácido conjugado HA⁻): Kb1 = Kw/Ka2. Es el error más típico.
