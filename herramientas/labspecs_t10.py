@@ -2519,6 +2519,78 @@ def L50_3():
 D['P10-50_L1'] = L50_1
 D['P10-50_L2'] = L50_2
 D['P10-50_L3'] = L50_3
+def L51_1():
+    return _esc_debil(1, 'Momento 1 · 100 mL de NH₄Cl 0,250 M solo (apartado a)', RO, '4,93', '25 mmol de NH₄⁺ · pH 4,93',
+                      ('NH₄⁺', C_NH4), True, ('NH₃', C_NH3), ('H₃O⁺', C_H3O), [('Cl⁻', C_CL)],
+                      ['Ácido débil:', 'unos poquísimos NH₄⁺', 'le dan su H al agua', '(⇌, con la Ka)'],
+                      ['x = [H₃O⁺] = 1,17·10⁻⁵', '→ pH 4,93'])
+
+
+def L51_2():
+    return _cajas_conc(2, 'El NH₃ comercial (20 %): me imagino 1 L de la botella y lo paso a molaridad', AZ, 'NH₃|20 %',
+                       (('① lo que pesa', '1000 mL · 0,92 g/mL', '= 920 g'),
+                        ('② cuánto es NH₃', '920 g · 0,20', '= 184 g de NH₃'),
+                        ('③ a moles', '184 g ÷ 17,03 g/mol', '= 10,8 mol')),
+                       '10,8 mol en 1 L → este NH₃ comercial es 10,8 M', x0=175, w=150, paso=170)
+
+
+def L51_3():
+    o = [_cab(3, 'Momento 2 · Echo 1,3 mL de NH₃ comercial (13,7 mmol): NO reacciona, solo se junta', VE)]
+    o.append(_botella(60, 240, '', 'NH₃|10,8 M', C_NH3) + _vierte(60, 140, 205, 150, '1,3 mL', C_NH3))
+    o.append(vaso(235, 250, 110, 105, 'agua', .8))
+    o.append(_phmetro(262, 30, '9,00', 262, 215, VE))
+    o.append(t(235, 266, 'pH 4,93 → 9,00', 10.5, 'bold', '#333'))
+    cx, cy = 600, 150
+    o.append(_lupa(cx, cy, 95, (285, 200)))
+    o.append(_el(cx - 38, cy - 55, 'NH₃', C_NH3, 9) + _el(cx + 38, cy - 55, 'NH₄⁺', C_NH4, 9))
+    o.append(_el(cx - 55, cy - 10, 'NH₄⁺', C_NH4, 9) + _el(cx + 55, cy - 10, 'NH₃', C_NH3, 9) + _el(cx, cy - 10, 'NH₄⁺', C_NH4, 9))
+    o.append(_m(cx - 30, cy + 42, 'Cl⁻', C_CL, 13) + _m(cx + 30, cy + 42, 'Cl⁻', C_CL, 13))
+    o.append(_txt(364, 52, ['25 mmol NH₄⁺ (igual)', '13,7 mmol NH₃ (nuevo)', '25 mmol Cl⁻'], MO, 10.5))
+    o.append(_txt(352, 214, ['Base + su ácido', '→ TAMPÓN', '13,7/25 = 0,55 → pH 9,00'], VE, 10.5))
+    return fig(290, ''.join(o))
+
+
+D['P10-51_L1'] = L51_1
+D['P10-51_L2'] = L51_2
+D['P10-51_L3'] = L51_3
+C_H2SO3, C_HSO3, C_SO3 = RO, NA, VE
+
+
+def L5b_1():
+    it = [('HSO₃⁻', C_HSO3, 19)] * 5 + [('Na⁺', C_NA, 12)] * 5
+    return _esc_tampon(1, 'Momento 1 · 100 mL de NaHSO₃ 0,050 M (el apartado a, del Tipo A)', NA, '4,54', it,
+                       ['5,0 mmol HSO₃⁻', '5,0 mmol Na⁺'], ['Anfótero solo:', 'pH = (1,89 + 7,20)/2', '= 4,54'])
+
+
+def L5b_2():
+    return _esc_echo(2, 'Momento 2 · Echo 30 mL de NaOH 0,10 M (3,0 mmol de OH⁻)', AZ, False, 'NaOH|0,10 M', '30 mL', '7,38', 'pH 4,54 → 7,38',
+                     ('HSO₃⁻', C_HSO3), ('OH⁻', C_OH), ('SO₃²⁻', C_SO3), ('H₂O', C_H2O),
+                     (('HSO₃⁻', C_HSO3), ('SO₃²⁻', C_SO3)), ('Na⁺', C_NA),
+                     ['Cada OH⁻ le quita', 'el H a un HSO₃⁻', '(→, del todo)'],
+                     ['Quedan 2,0 HSO₃⁻ y', 'se forman 3,0 SO₃²⁻', '→ TAMPÓN, pH 7,38'])
+
+
+def L5b_3():
+    o = [_cab(3, '¿Qué pKa uso? Miro la fila del sulfito y dónde está la pareja que queda', MO)]
+    noms = (('H₂SO₃', C_H2SO3, '0', 0), ('HSO₃⁻', C_HSO3, '2,0 mmol', 34), ('SO₃²⁻', C_SO3, '3,0 mmol', 42))
+    xs = (120, 360, 600)
+    y = 120
+    for (s, c, conc, rr), x in zip(noms, xs):
+        if rr:
+            o.append(f"<circle cx='{x}' cy='{y}' r='{rr}' fill='{c}' fill-opacity='.85'/>")
+        o.append(t(x, y + 72, s, 13, 'bold', c) + t(x, y + 90, conc, 11.5, 'bold', '#222'))
+    for lab, x1, x2 in (('−H · pKa1 1,89', 160, 310), ('−H · pKa2 7,20', 410, 545)):
+        o.append(f"<line x1='{x1}' y1='{y}' x2='{x2}' y2='{y}' stroke='#666' stroke-width='1.8' marker-end='url(#pta)'/>")
+        o.append(t((x1 + x2) / 2, y - 10, lab, 10.5, 'bold', '#555'))
+    o.append(f"<rect x='300' y='60' width='360' height='160' rx='10' fill='none' stroke='{MO}' stroke-width='2.5' stroke-dasharray='7 4'/>")
+    o.append(caja(30, 232, FW - 60, 46, ['Quedan HSO₃⁻ y SO₃²⁻: se diferencian en el 2.º H → pareja del recuadro → pKa2 = 7,20',
+                                         'pH = 7,20 + log(3,0/2,0) = 7,20 + 0,18 = 7,38'], MO))
+    return fig(290, ''.join(o))
+
+
+D['P10-5b_L1'] = L5b_1
+D['P10-5b_L2'] = L5b_2
+D['P10-5b_L3'] = L5b_3
 
 
 

@@ -1393,26 +1393,42 @@ $$\Pi = 0{,}813\cdot0{,}0821\cdot298{,}15 = 19{,}9\ \text{atm}$$
 
 ### Los detalles del enunciado
 
-- **«cloruro amónico 0,250 M»**: ácido débil. En 100 mL: 25 mmol.
-- **«NH₃ comercial (17,03 g/mol, 0,92 g/mL, 20 %)»**: 1000·0,92·0,20/17,03 = **10,8 M**.
-- **Método 1** (mezclar el par): sin reacción.
+- **«a) Calcula el pH de una disolución de cloruro amónico 0,250 M»**: cloruro amónico = **NH₄Cl**. Es una sal → en el agua se rompe entera en NH₄⁺ y Cl⁻ (la reacción, justo debajo). El **Cl⁻** solo mira (viene del HCl, un ácido fuerte: no coge H). El **NH₄⁺** es el ácido de la pareja **NH₄⁺/NH₃** → es un **ácido débil**: le da su H al agua, pero muy poco. Así que el apartado a) es un **ácido débil solo**, 0,250 M.
+**Reacción** NH₄Cl → NH₄⁺ + Cl⁻
 
-**Datos:** 25 mmol NH₄⁺ · pKa 9,26 · NH₃ 10,8 M. **Me piden:** pH y mL de NH₃.
+- **«b) ¿Cuántos mililitros de NH₃ comercial (M = 17,03 g·mol⁻¹, densidad = 0,92 g·mL⁻¹, riqueza = 20 % (en masa))»**: el amoníaco de la botella. Ojo, aquí es del **20 %** (en el P10-49 era del 30 %). Primero lo paso a molaridad.
+- **«habría que añadir a 100 mL de esa disolución para obtener un pH de 9,00?»**: parto de 100 mL del NH₄Cl 0,250 M → 100 · 0,250 = **25 mmol de NH₄⁺**. Le echo NH₃ (la base de la pareja) → **las dos formas juntas: tampón**.
+- **«(pKb(NH₃) = 4,74)»**: para H-H necesito el pKa: pKa = 14 − 4,74 = **9,26**; Ka = 10⁻⁹·²⁶ = **5,50·10⁻¹⁰**.
 
-**¿Qué pasa? Momento a momento:** NH₄Cl solo → le añado NH₃ → tampón a 9,00.
+**Datos:** NH₄Cl 0,250 M · 100 mL (25 mmol NH₄⁺) · pKa 9,26 · NH₃ 20 %, 0,92 g/mL, 17,03 g/mol. **Me piden:** a) pH del NH₄Cl solo; b) mL de NH₃ comercial para pH 9,00.
 
-**Lo que vamos a hacer:** pH (①). H-H (②). mL (③).
+**Antes de nada: ¿hay reacción en el b)?** Echo NH₃ a un vaso con NH₄⁺. Son **la misma pareja**: la base y su propio ácido. Si el NH₃ le quitara el H al NH₄⁺… saldría NH₄⁺ y NH₃ otra vez: no cambia nada. → **No hay reacción: solo se juntan** (como el camino b del P10-42 y el P10-49). Lo que echo de NH₃ es lo que hay.
+
+| Momento | Qué hay en el vaso | Cómo saco el pH |
+|---|---|---|
+| **1 (apartado a)** | solo NH₄⁺ (y Cl⁻) | ácido débil solo: tabla con x y Ka (como el 10.1 del profesor) |
+| **El NH₃ comercial** | — | paso la botella de % y densidad a molaridad |
+| **2 (apartado b)** | NH₄⁺ + el NH₃ que echo | tampón → H-H, sin tabla de reacción |
+
+**Lo que vamos a hacer:**
+- a) la tabla (①), quitar la x (②), el pH (③).
+- b) H-H → mmol de NH₃ (④), el NH₃ comercial a molaridad (⑤), los mL (⑥).
 
 [[PLAN
-NH₄⁺ 0,250 M --[① √(Ka·c)]--> !pH 4,93
-y/25 = 0,550 --[②]--> 13,7 mmol --[③ ÷ 10,8 M]--> !1,3 mL
+a) NH₄⁺ 0,250 M ácido débil --[① tabla · ② quito la x → x = √(Ka·c)]--> [H₃O⁺] = 1,17·10⁻⁵ --[③ −log]--> !pH 4,93
+b) 25 mmol NH₄⁺ + a mmol NH₃ (sin reacción) --[④ H-H: a/25 = 0,550]--> a = 13,7 mmol
+NH₃ 20 %, 0,92 g/mL --[⑤ me imagino 1 L: 920 g → 184 g NH₃ → mol]--> 10,8 M --[⑥ 13,7 ÷ 10,8]--> !1,3 mL
 ]]
 
-**① pH**
+#### 🧪 Momento 1 · El NH₄Cl solo (apartado a)
 
-Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
+[[IMG img/t10_P10-51_L1.svg 100%]]
+
+Unos poquísimos NH₄⁺ le dan su H al agua (⇌, con la Ka) y sueltan H₃O⁺. Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
 
 **Reacción** NH₄⁺ + H₂O ⇌ NH₃ + H₃O⁺
+
+**① La tabla** (lo que se rompe lo llamo x):
 
 | | NH₄⁺ | NH₃ | H₃O⁺ |
 |---|---|---|---|
@@ -1422,20 +1438,56 @@ Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
 
 $$K_a = \dfrac{[\text{NH}_{3}]\cdot[\text{H}_{3}\text{O}^{+}]}{[\text{NH}_{4}^{+}]} = \dfrac{x\cdot x}{0{,}250 - x}$$
 
-**¿Puedo quitar la x de «0,250 − x»?** Sí: c = 0,250 es mucho mayor que 100·Ka = 5,5·10⁻⁸. Eso quiere decir que se rompe muy poco, así que x es tan pequeña al lado de 0,250 que restarla no cambia nada: 0,250 − x ≈ 0,250. Queda Ka = x²/0,250 → paso el 0,250 multiplicando: x² = Ka·0,250 → raíz: x = √(Ka·0,250):
+**② ¿Puedo quitar la x de «0,250 − x»?** La regla: c > 100·K. 100·Ka = 100 · 5,50·10⁻¹⁰ = 5,50·10⁻⁸, y 0,250 es muchísimo mayor → **sí**: se rompen tan pocos que 0,250 − x ≈ 0,250. Queda:
+1. Ka = x² / 0,250.
+2. Paso el 0,250 multiplicando: x² = 5,50·10⁻¹⁰ · 0,250 = **1,375·10⁻¹⁰**.
+3. Raíz: x = √(1,375·10⁻¹⁰) = **1,17·10⁻⁵ M**.
 
-$$x = \sqrt{5{,}5\cdot10^{-10}\cdot0{,}250} = 1{,}17\cdot10^{-5}\ \text{M} \Rightarrow \text{pH} = 4{,}93$$
+$$x = \sqrt{5{,}50\cdot10^{-10}\cdot0{,}250} = 1{,}17\cdot10^{-5}\ \text{M}$$
 
-La x es el **[H₃O⁺]**, así que pH = −log x.
+**③ El pH.** Aquí la x **es** el [H₃O⁺] (la reacción suelta H₃O⁺) → pH = −log(1,17·10⁻⁵) = **4,93**.
 
-**② H-H:** sin reacción (como el P10-42 b): el NH₄⁺ sigue siendo 25 y el NH₃ es lo que echo → y/25 = 10^(9,00 − 9,26) = 0,550 → paso el 25 arriba: y = 0,550 · 25 = **13,7 mmol** de NH₃.
+**Compruebo la x:** 1,17·10⁻⁵ al lado de 0,250 es una parte de cada ~21 000 → quitarla estaba bien ✔.
 
-**③ mL:** 13,7/10,8 = **1,3 mL**.
+**¿Tiene sentido?** Una sal que da un ácido débil → pH ácido (por debajo de 7), pero no tanto como un ácido fuerte (un HCl 0,250 M daría 0,60) ✔.
 
-RESULTADO: **pH 4,93 · 1,3 mL de NH₃ comercial**
+**Resultado a): pH = 4,93** (el profesor: 4,93 ✔).
+
+#### 🧪 Momento 2 · Echo NH₃ hasta pH 9,00 (apartado b)
+
+**④ H-H.** En el vaso tengo los **25 mmol de NH₄⁺** (siguen igual: no hay reacción) y los **a mmol de NH₃** que eche. H-H con base = NH₃ arriba y ácido = NH₄⁺ abajo:
+
+$$9{,}00 = 9{,}26 + \log\dfrac{a}{25}$$
+
+Despejo paso a paso:
+1. Paso el 9,26 restando: log(a/25) = 9,00 − 9,26 = **−0,26**.
+2. Quito el log: a/25 = 10⁻⁰·²⁶ = **0,550**.
+3. Paso el 25 multiplicando: a = 0,550 · 25 = **13,7 mmol de NH₃**.
+
+**Compruebo:** 13,7/25 = 0,550 → log 0,550 = −0,26 → pH = 9,26 − 0,26 = **9,00** ✔.
+
+**¿Tiene sentido?** 9,00 está por **debajo** del pKa (9,26) → tiene que haber **menos base que ácido**: 13,7 < 25 ✔.
+
+[[IMG img/t10_P10-51_L2.svg 100%]]
+
+**⑤ El NH₃ comercial a molaridad** (me imagino 1 L de la botella):
+1. **Lo que pesa:** 1000 mL · 0,92 g/mL = **920 g**.
+2. **Cuánto es NH₃:** el 20 % → 920 g · 0,20 = **184 g de NH₃**.
+3. **A moles:** 184 g ÷ 17,03 g/mol = **10,8 mol** → en 1 L → **NH₃ comercial = 10,8 M**.
+
+**⑥ Los mL:** V = mmol / M = 13,7 / 10,8 = **1,27 mL ≈ 1,3 mL**.
+
+(Otro camino que da lo mismo, por gramos: 13,7 mmol × 17,03 mg/mmol = 234 mg = 0,234 g de NH₃ → de comercial: 0,234 / 0,20 = 1,17 g → en mL: 1,17 / 0,92 = **1,27 mL**. El mismo número por otro camino.)
+
+[[IMG img/t10_P10-51_L3.svg 100%]]
+
+**¿Tiene sentido?** El pH sube de 4,93 a 9,00: echo base → sube ✔. Y 1,3 mL al lado de 100 mL apenas cambia el volumen (y en H-H se tacha igualmente) ✔.
+
+**Resultado: a) pH = 4,93; b) 1,3 mL de NH₃ comercial** (el profesor: 4,93 y 1,3 mL ✔).
 
 **Lo que tienes que llevarte:**
 - Igual que el P10-42 b), pero con NH₃ **comercial**.
+- **Base + su propio ácido = no reaccionan**: lo que echas es lo que hay; H-H directo.
 
 ##### P10-5 b) · Vuelve el bisulfito (NaHSO₃) del Tipo A: ahora le echo NaOH
 
@@ -1447,40 +1499,75 @@ RESULTADO: **pH 4,93 · 1,3 mL de NH₃ comercial**
 
 ### Los detalles del enunciado
 
-- **«b) ¿pH si se añaden 30 mL de NaOH 0,10 M?»**: 3,0 mmol de una base **fuerte**: reacciona **del todo** con el HSO₃⁻ (le quita su H⁺) y forma SO₃²⁻.
-- **pKa2 = 7,20** es el del par HSO₃⁻/SO₃²⁻, que es el que se forma.
+- **«Se parte de 100 mL de una disolución de monohidrógenosulfito de sodio (NaHSO₃) 0,050 M»**: el vaso del apartado a). El NaHSO₃ es una sal → se rompe entera: NaHSO₃ → Na⁺ + HSO₃⁻. El Na⁺ solo mira. mmol = 100 mL · 0,050 M = **5,0 mmol de HSO₃⁻**.
+- **El HSO₃⁻ es un anfótero** (lo viste en el Tipo A): está en medio de la fila H₂SO₃ → HSO₃⁻ → SO₃²⁻. Todavía tiene un H que puede dar (se convierte en SO₃²⁻) y puede coger otro (se convierte en H₂SO₃).
+- **«b) ¿Cuál será el pH si se añaden 30 mL de NaOH 0,10 M?»**: mmol = 30 mL · 0,10 M = **3,0 mmol de NaOH**. Es una base **fuerte**: se rompe entera (NaOH → Na⁺ + OH⁻) y cada OH⁻ le quita el H a un HSO₃⁻, **del todo**.
+- **«Ka1(H₂SO₃) = 1,3·10⁻², Ka2(H₂SO₃) = 6,3·10⁻⁸»**: los paso a pKa: pKa1 = −log(1,3·10⁻²) = **1,89** (la pareja H₂SO₃/HSO₃⁻, el 1.er H); pKa2 = −log(6,3·10⁻⁸) = **7,20** (la pareja HSO₃⁻/SO₃²⁻, el 2.º H).
 
-**Datos:** 5,0 mmol HSO₃⁻ · 3,0 mmol NaOH · pKa2 = 7,20. **Me piden:** pH tras la NaOH.
+**Datos:** 5,0 mmol HSO₃⁻ (pH 4,54 del apartado a) · 3,0 mmol NaOH · pKa1 1,89 · pKa2 7,20. **Me piden:** el pH después de la NaOH.
 
-**¿Qué pasa? Momento a momento:**
-- **Momento 1:** solo HSO₃⁻ (y Na⁺), pH 4,54 (del a).
-- **Momento 2:** echo 3,0 mmol de OH⁻. Cada OH⁻ le quita el H⁺ a un HSO₃⁻: HSO₃⁻ + OH⁻ → SO₃²⁻ + H₂O. Va **hasta el final** (el OH⁻ es fuerte).
-- **Momento 3:** quedan 2,0 mmol de HSO₃⁻ y se han formado 3,0 mmol de SO₃²⁻. **Las dos formas del par a la vez: un tampón** HSO₃⁻/SO₃²⁻.
+**Antes de nada: los momentos del vaso.**
+
+| Momento | Qué hay en el vaso | pH |
+|---|---|---|
+| **1** | solo HSO₃⁻ (anfótero) | (1,89 + 7,20)/2 = 4,54 (apartado a) |
+| **2** | echo OH⁻ → le quita el H a unos HSO₃⁻ → SO₃²⁻ | — |
+| **3** | quedan HSO₃⁻ **y** SO₃²⁻ → **tampón** | H-H con el pKa de **esa** pareja |
+
+**Lo que vamos a hacer:**
+- la tabla de la reacción con la NaOH (①);
+- elegir el pKa de la pareja que queda (②);
+- H-H (③).
+
+[[PLAN
+5,0 mmol HSO₃⁻ + 3,0 mmol OH⁻ --[① se gasta todo el OH⁻]--> 2,0 HSO₃⁻ · 3,0 SO₃²⁻ --[② pareja del 2.º H → pKa2 7,20 · ③ H-H]--> !pH 7,38
+]]
+
+#### 🧪 Momento 1 · El NaHSO₃ solo (lo del apartado a)
+
+[[IMG img/t10_P10-5b_L1.svg 100%]]
+
+Esto ya lo hiciste en el Tipo A: el anfótero solo da pH = (pKa1 + pKa2)/2 = (1,89 + 7,20)/2 = **4,54**. Es el punto de partida.
+
+#### 🧪 Momento 2 · Echo 30 mL de NaOH 0,10 M
+
+[[IMG img/t10_P10-5b_L2.svg 100%]]
+
+**① La reacción.** Cada OH⁻ le quita el H que le queda a un HSO₃⁻ (→, del todo, porque el OH⁻ es fuerte):
 
 **Reacción** HSO₃⁻ + OH⁻ → SO₃²⁻ + H₂O
 
-**Lo que vamos a hacer:** tabla de mmol con la NaOH (①) y Henderson-Hasselbalch con pKa2 (②).
-
-[[PLAN
-5,0 mmol HSO₃⁻ + 3,0 mmol OH⁻ --[① reacciona todo el OH⁻]--> 2,0 HSO₃⁻ · 3,0 SO₃²⁻ --[② H-H con pKa2]--> !pH
-]]
-
-**① La NaOH** (momento 2: 30 mL · 0,10 M = 3,0 mmol)
-
-| | HSO₃⁻ | OH⁻ | SO₃²⁻ |
+| | HSO₃⁻ | OH⁻ (de la NaOH) | SO₃²⁻ |
 |---|---|---|---|
 | Antes (mmol) | 5,0 | 3,0 | 0 |
 | Reacciona | −3,0 | −3,0 | +3,0 |
 | **Después** | **2,0** | **0** | **3,0** |
 
-**② Henderson-Hasselbalch** (momento 3: el par es HSO₃⁻/SO₃²⁻, así que va con **pKa2**)
+Hay menos OH⁻ (3,0) que HSO₃⁻ (5,0) → el OH⁻ se gasta entero y sobran 2,0 de HSO₃⁻.
 
-$$\text{pH} = 7{,}20 + \log\dfrac{3{,}0}{2{,}0} = 7{,}20 + 0{,}18 = 7{,}38$$
+#### 🧪 Momento 3 · Lo que queda: un tampón HSO₃⁻/SO₃²⁻
 
-RESULTADO: **b) pH = 7,38**
+[[IMG img/t10_P10-5b_L3.svg 100%]]
+
+**② ¿Qué pKa uso?** Ya no es un anfótero solo: en el vaso hay **HSO₃⁻ y SO₃²⁻** a la vez. Se diferencian en **un H**, el **2.º** (el que pierde el HSO₃⁻ para ser SO₃²⁻). Son la pareja del **pKa2 = 7,20**: el HSO₃⁻ es el ácido y el SO₃²⁻ la base. (El pKa1 es de la pareja H₂SO₃/HSO₃⁻, y aquí no hay H₂SO₃.)
+
+**③ H-H** (base = SO₃²⁻ arriba, ácido = HSO₃⁻ abajo; los mmol valen porque el volumen, 130 mL, se tacha):
+
+$$\text{pH} = 7{,}20 + \log\dfrac{3{,}0}{2{,}0}$$
+
+1. Divido: 3,0 / 2,0 = **1,5**.
+2. log 1,5 = **0,18**.
+3. pH = 7,20 + 0,18 = **7,38**.
+
+**¿Tiene sentido?**
+- El pH sube de 4,54 a 7,38: echo base → sube ✔.
+- Hay más base (3,0) que ácido (2,0) → el pH queda **un poco por encima** del pKa2 (7,20) ✔.
+
+**Resultado: b) pH = 7,38** (el profesor: 7,38 ✔).
 
 **Lo que tienes que llevarte:**
 - Si al anfótero le echas un fuerte, **deja de ser anfótero**: se forma un **tampón** con el pKa del par que toca (aquí HSO₃⁻/SO₃²⁻ → pKa2).
+- **¿Qué pKa?** Mira qué dos formas quedan en el vaso y en qué H se diferencian: ese es el pKa.
 
 <div class="preg-aviso">🎓 <b>Pregunta de teoría de examen</b> · sale de lo que acabas de hacer</div>
 
