@@ -479,6 +479,14 @@ Es una K **pequeña**: la reacción pasa **muy poco** (lo esperado: el HC₂O₄
 
 **Reacción** 2 HC₂O₄⁻ ⇌ H₂C₂O₄ + C₂O₄²⁻
 
+**¿Por qué el H₂C₂O₄ empieza en 0, si el enunciado me da oxálico?** Porque el oxálico del enunciado **ya no existe**: en el paso ② la NaOH le quitó el primer H a los 50 mmol, y **todos** se convirtieron en HC₂O₄⁻ (en la tabla de mmol quedaban 0 de H₂C₂O₄). Así que, justo antes de este equilibrio, en el vaso solo hay HC₂O₄⁻ y Na⁺. El H₂C₂O₄ de esta tabla es **otro, nuevo**: el poquito que **vuelve a formarse** cuando un HC₂O₄⁻ coge un H. Ese poquito es la x.
+
+| Momento | H₂C₂O₄ en el vaso |
+|---|---|
+| ① Lo que te dan | 50 mmol (0,500 M en 100 mL) |
+| ② Después de la NaOH | **0** (se convirtió todo en HC₂O₄⁻) |
+| ④ En el equilibrio del anfótero | **x** = 0,0073 M (vuelve a aparecer un poquito) |
+
 x = lo que se forma de H₂C₂O₄ (y de C₂O₄²⁻, que sale a la vez, uno de cada). Por cada uno que se forma se gastan **dos** HC₂O₄⁻ (el que da el H y el que lo coge): por eso **−2x**.
 
 | | 2 HC₂O₄⁻ | H₂C₂O₄ | C₂O₄²⁻ |
@@ -543,7 +551,7 @@ $$c_{total} = \underbrace{0{,}250}_{\text{Na}^+} + \underbrace{(0{,}250 - 2x)}_{
 
 $$c_{total} = 0{,}250 + 0{,}250 + 0{,}0017 = 0{,}5017\ \text{M}$$
 
-El 0,0017 es el H₃O⁺ libre del vaso (el del pH, ⑤).
+El 0,0017 es el H₃O⁺ libre del vaso (el del pH, ⑤). Y el **x** del H₂C₂O₄ **no** es el oxálico del enunciado (ese se lo comió entero la NaOH en ②): es el poquito que vuelve a formarse en el equilibrio del anfótero (④).
 
 Π = c_total · R · T, con R = 0,08206 atm·L/(mol·K) (la constante de los gases) y T = 25 + 273,15 = 298,15 K:
 
