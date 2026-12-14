@@ -85,7 +85,7 @@ Un indicador es un ácido débil HIn de **otro color** que su base In⁻. **Camb
 | ácido débil solo | [H₃O⁺] = √(Ka·c) (o 2.º grado si 100·Ka > c) |
 | base débil sola | [OH⁻] = √(Kb·c), Kb = Kw/Ka |
 | par ácido/base | pH = pKa + log (n base / n ácido) |
-| anfótero solo | pH = (pKa1 + pKa2)/2 |
+| anfótero solo | tabla de 2 HA⁻ ⇌ H₂A + A²⁻ (K = Ka2/Ka1, como en el P10-2), o su atajo: pH = (pKa1 + pKa2)/2 |
 | fuerte que sobra | [H₃O⁺] o [OH⁻] = mmol sobrantes / V total |
 
 **2. ¿Cuándo el atajo no vale?** Si el ácido es «casi fuerte» (pKa1 del oxálico 1,25, HNO₂) el inicio hay que hacerlo con **la de 2.º grado**. Y H-H falla cuando la disociación del propio ácido cambia mucho las cantidades (⚠️ P10-57, punto ②).
@@ -140,7 +140,7 @@ cada V --[③ tabla de mmol]--> ¿qué queda? --[④ fórmula del momento]--> !p
 
 [[PLAN
 12,5 mmol --[① ÷ 0,400]--> V_eq 31,25 mL --[② √(Ka1·c)]--> !① 2,56
-15,6 · 31,25 · 46,9 mL --[③ pKa1 · media · pKa2]--> !② 4,2 · ③ 4,9 · ④ 5,6
+15,6 · 31,25 · 46,9 mL --[③ pKa1 · tabla del anfótero · pKa2]--> !② 4,2 · ③ 4,9 · ④ 5,6
 C₄H₄O₄²⁻ 12,5 mmol / 162,5 mL --[④ Kb = Kw/Ka2]--> !⑤ 9,24
 ]]
 
@@ -150,7 +150,41 @@ C₄H₄O₄²⁻ 12,5 mmol / 162,5 mL --[④ Kb = Kw/Ka2]--> !⑤ 9,24
 
 $$x = \sqrt{6{,}3\cdot10^{-5}\cdot0{,}125} = 2{,}8\cdot10^{-3}\ \text{M} \Rightarrow \text{pH} = 2{,}56$$
 
-**③ Los tres del medio:** ② pH = pKa1 = **4,2** · ③ pH = (4,2 + 5,6)/2 = **4,9** · ④ pH = pKa2 = **5,6**.
+**③ Los tres del medio.** Las dos semiequivalencias son tampones mitad y mitad: ② pH = pKa1 = **4,2** · ④ pH = pKa2 = **5,6**.
+
+El ③ (1.ª equivalencia, 31,25 mL) es el anfótero solo: 12,5 mmol de HC₄H₄O₄⁻ en 100 + 31,25 = 131,25 mL → c = 12,5/131,25 = **0,0952 M**. Con la tabla y la x, como en el P10-2:
+
+Las Ka (Ka = 10 elevado a menos el pKa): Ka1 = 10⁻⁴·² = 6,31·10⁻⁵ · Ka2 = 10⁻⁵·⁶ = 2,51·10⁻⁶.
+
+Hago lo mismo que en el P10-2: junto las dos reacciones del anfótero en una. Un HC₄H₄O₄⁻ suelta su H (2.ª pérdida, Ka2) y otro HC₄H₄O₄⁻ lo coge (1.ª pérdida al revés, 1/Ka1). Sumadas, el H⁺ sale a los dos lados y se tacha; sus K se multiplican:
+
+**Reacción** 2 HC₄H₄O₄⁻ ⇌ H₂C₄H₄O₄ + C₄H₄O₄²⁻
+
+$$K = \dfrac{K_{a2}}{K_{a1}} = \dfrac{2{,}51\cdot 10^{-6}}{6{,}31\cdot 10^{-5}} = 0{,}0398$$
+
+x = lo que se forma de H₂C₄H₄O₄ (y de C₄H₄O₄²⁻, uno de cada); por cada uno se gastan **dos** HC₄H₄O₄⁻ → −2x.
+
+| | 2 HC₄H₄O₄⁻ | H₂C₄H₄O₄ | C₄H₄O₄²⁻ |
+|---|---|---|---|
+| Principio (M) | 0,0952 | 0 | 0 |
+| Cambio | −2x | +x | +x |
+| **Equilibrio** | **0,0952 − 2x** | **x** | **x** |
+
+Escribo la K y hago la **raíz cuadrada a los dos lados** (arriba y abajo hay cuadrados):
+
+$$0{,}0398 = \dfrac{x^2}{(0{,}0952 - 2x)^2} \;\Rightarrow\; 0{,}200 = \dfrac{x}{0{,}0952 - 2x}$$
+
+Paso el denominador multiplicando, reparto, junto las x y divido:
+
+$$0{,}0190 - 0{,}399\,x = x \;\Rightarrow\; 0{,}0190 = 1{,}399\,x \;\Rightarrow\; x = 0{,}0136\ \text{M}$$
+
+**En el equilibrio:** [HC₄H₄O₄⁻] = 0,0952 − 2x = **0,0681 M** · [H₂C₄H₄O₄] = [C₄H₄O₄²⁻] = x = **0,0136 M**. Aquí el HC₄H₄O₄⁻ sí se mueve bastante (29 %), porque los dos pKa están muy cerca y la K no es tan pequeña.
+
+Saco el H₃O⁺ de la Ka1, que ya tiene todo menos él (Ka1 = [HC₄H₄O₄⁻]·[H₃O⁺] / [H₂C₄H₄O₄]; paso el [H₂C₄H₄O₄] multiplicando y el [HC₄H₄O₄⁻] dividiendo):
+
+$$[\text{H}_3\text{O}^+] = \dfrac{K_{a1}\cdot[\text{H}_{2}\text{C}_{4}\text{H}_{4}\text{O}_{4}]}{[\text{HC}_{4}\text{H}_{4}\text{O}_{4}^{-}]} = \dfrac{6{,}31\cdot 10^{-5}\cdot 0{,}0136}{0{,}0681} = 1{,}26\cdot 10^{-5}\ \text{M} \;\Rightarrow\; \text{pH} = 4{,}90$$
+
+**Compruebo con la fórmula de la diapositiva:** pH = (pKa1 + pKa2)/2 = (4,2 + 5,6)/2 = **4,9** ✔. La fórmula es el atajo de esta tabla: en el examen puedes usarla directamente.
 
 **④ 2.ª equivalencia** ([C₄H₄O₄²⁻] = 12,5/162,5 = 0,0769 M; Kb = 10⁻¹⁴/10⁻⁵·⁶ = 4,0·10⁻⁹)
 
@@ -282,13 +316,43 @@ RESULTADO: **a) 1,34 (exceso de HCl; el profesor, 1,35) · b) 2,13 (equivalencia
 **Lo que vamos a hacer:** Anfótero (①). Tampón 2 (②). Tampón 3 (③). Exceso (④).
 
 [[PLAN
-0 mL --[① (pKa1 + pKa2)/2]--> !4,67
+0 mL --[① tabla del anfótero (2 H₂PO₄⁻ ⇌ H₃PO₄ + HPO₄²⁻)]--> !4,67
 10 mL: 11 · 10 --[② H-H pKa2]--> !7,16
 30 mL: 12 · 9 --[③ H-H pKa3]--> !12,25
 50 mL: 8 mmol OH⁻ / 150 mL --[④]--> !12,73
 ]]
 
-**① 0 mL:** (2,15 + 7,20)/2 = **4,67**.
+**① 0 mL:** H₂PO₄⁻ solo, 0,210 M (anfótero, entre la 1.ª y la 2.ª pérdida del H₃PO₄). Con la tabla y la x, como en el P10-2:
+
+Hago lo mismo que en el P10-2: junto las dos reacciones del anfótero en una. Un H₂PO₄⁻ suelta su H (2.ª pérdida, Ka2) y otro H₂PO₄⁻ lo coge (1.ª pérdida al revés, 1/Ka1). Sumadas, el H⁺ sale a los dos lados y se tacha; sus K se multiplican:
+
+**Reacción** 2 H₂PO₄⁻ ⇌ H₃PO₄ + HPO₄²⁻
+
+$$K = \dfrac{K_{a2}}{K_{a1}} = \dfrac{6{,}30\cdot 10^{-8}}{7{,}10\cdot 10^{-3}} = 8{,}87\cdot 10^{-6}$$
+
+x = lo que se forma de H₃PO₄ (y de HPO₄²⁻, uno de cada); por cada uno se gastan **dos** H₂PO₄⁻ → −2x.
+
+| | 2 H₂PO₄⁻ | H₃PO₄ | HPO₄²⁻ |
+|---|---|---|---|
+| Principio (M) | 0,210 | 0 | 0 |
+| Cambio | −2x | +x | +x |
+| **Equilibrio** | **0,210 − 2x** | **x** | **x** |
+
+Escribo la K y hago la **raíz cuadrada a los dos lados** (arriba y abajo hay cuadrados):
+
+$$8{,}87\cdot 10^{-6} = \dfrac{x^2}{(0{,}210 - 2x)^2} \;\Rightarrow\; 2{,}98\cdot 10^{-3} = \dfrac{x}{0{,}210 - 2x}$$
+
+Paso el denominador multiplicando, reparto, junto las x y divido:
+
+$$6{,}26\cdot 10^{-4} - 5{,}96\cdot 10^{-3}\,x = x \;\Rightarrow\; 6{,}26\cdot 10^{-4} = 1{,}006\,x \;\Rightarrow\; x = 6{,}22\cdot 10^{-4}\ \text{M}$$
+
+**En el equilibrio:** [H₂PO₄⁻] = 0,210 − 2x = **0,209 M** · [H₃PO₄] = [HPO₄²⁻] = x = **6,22·10⁻⁴ M**. El H₂PO₄⁻ casi no se mueve.
+
+Saco el H₃O⁺ de la Ka1, que ya tiene todo menos él (Ka1 = [H₂PO₄⁻]·[H₃O⁺] / [H₃PO₄]; paso el [H₃PO₄] multiplicando y el [H₂PO₄⁻] dividiendo):
+
+$$[\text{H}_3\text{O}^+] = \dfrac{K_{a1}\cdot[\text{H}_{3}\text{PO}_{4}]}{[\text{H}_{2}\text{PO}_{4}^{-}]} = \dfrac{7{,}10\cdot 10^{-3}\cdot 6{,}22\cdot 10^{-4}}{0{,}209} = 2{,}11\cdot 10^{-5}\ \text{M} \;\Rightarrow\; \text{pH} = 4{,}67$$
+
+**Compruebo con la fórmula de la diapositiva:** pH = (pKa1 + pKa2)/2 = (2,15 + 7,20)/2 = **4,67** ✔. La fórmula es el atajo de esta tabla: en el examen puedes usarla directamente.
 
 **② 10 mL:** entran 10 mmol de OH⁻ → 10 de los 21 H₂PO₄⁻ pasan a HPO₄²⁻ → quedan 11 H₂PO₄⁻ (ácido) y 10 HPO₄²⁻ (base) → 7,20 + log (10/11) = **7,16**.
 

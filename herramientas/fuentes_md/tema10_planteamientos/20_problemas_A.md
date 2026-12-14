@@ -62,7 +62,7 @@ $$\text{pH} = -\log[\text{H}_3\text{O}^+]$$
 - **pH < 7: ácido** · **pH = 7: neutro** (agua pura) · **pH > 7: básico**.
 - **Ojo, es al revés de lo que parece:** **más pH = menos ácido**. Y **cada unidad de pH es 10 veces más (o menos) H₃O⁺**: pH 3 tiene 10 veces más H₃O⁺ que pH 4.
 - Lo mismo con el OH⁻: **pOH = −log[OH⁻]**, y como [H₃O⁺]·[OH⁻] = 10⁻¹⁴, **pH + pOH = 14**.
-- **Ejemplo con números no redondos** (P10-5): pH 4,54 → [H₃O⁺] = 10^(−4,54) = 2,9·10⁻⁵ M → [OH⁻] = 10⁻¹⁴ / 2,9·10⁻⁵ = 3,5·10⁻¹⁰ M.
+- **Ejemplo con números no redondos** (P10-5): pH 4,54 → [H₃O⁺] = 10⁻⁴·⁵⁴ = 2,9·10⁻⁵ M → [OH⁻] = 10⁻¹⁴ / 2,9·10⁻⁵ = 3,5·10⁻¹⁰ M.
 
 [[IMG img/t10_T_escala.svg 100%]]
 
@@ -211,6 +211,7 @@ $$K_{a2} = \dfrac{[\text{A}^{2-}]\cdot[\text{H}_3\text{O}^+]}{[\text{HA}^-]} = \
 $$\text{pH} = \dfrac{pK_{a1} + pK_{a2}}{2} \quad \text{(diap. 38)}$$
 
 - **Ejemplo:** NaHCO₃ (pKa1 = 6,36, pKa2 = 10,33) → pH = (6,36 + 10,33)/2 = **8,35**.
+- **De dónde sale (lo verás con números en el P10-2):** las dos cosas que hace el anfótero se juntan en una sola reacción, 2 HA⁻ ⇌ H₂A + A²⁻ (uno le pasa su H a otro), con K = Ka2/Ka1. Se hace la tabla con la x como siempre (c − 2x, x, x) y el pH que sale es justo esta media. La fórmula es el atajo.
 - **No depende de la concentración:** NaHCO₃ 0,1 M o 0,01 M dan el mismo pH.
 - ⚠️ La fórmula es de la diapositiva; la deducción completa es larga y no la piden. La idea: lo que suelta (2.ª pérdida, Ka2) y lo que coge (1.ª pérdida al revés, Ka1) se compensan, y el pH queda **justo a mitad de camino** entre los dos pKa.
 
@@ -688,29 +689,53 @@ RESULTADO: **pH = 1,47 · α = 17 % · [H₃PO₄] = 0,166 M · [H₂PO₄⁻] =
 - **Momento 1:** solo HSO₃⁻ (y Na⁺). Anfótero → pH a mitad de camino entre los dos pKa.
 - **Momento 2:** el HSO₃⁻ suelta un poquito de H⁺ (se hace SO₃²⁻) y coge otro poquito (se hace H₂SO₃). Se queda **en medio**: casi todo sigue siendo HSO₃⁻.
 
-**Lo que vamos a hacer:** a) Paso las Ka a pKa (①) y uso la media para el pH (②). Saco el [H₃O⁺] (③) y lo meto en la Ka2 para el SO₃²⁻ (④).
+**Lo que vamos a hacer:** a) Junto las dos reacciones del anfótero en una y hago la tabla con la x, como en el P10-2 (①): la x **es** el [SO₃²⁻]. Con la Ka1, el pH (②). Compruebo con la fórmula de la media (③).
 
 [[PLAN
-Ka1, Ka2 --[① −log]--> 1,89 y 7,20 --[② media]--> !pH = 4,54 --[③ 10^−pH]--> [H₃O⁺] --[④ Ka2·[HSO₃⁻]/[H₃O⁺]]--> !SO₃²⁻
+HSO₃⁻ 0,050 M --[① 2 HSO₃⁻ ⇌ H₂SO₃ + SO₃²⁻, tabla con x]--> !x = [SO₃²⁻] --[② Ka1]--> !pH --[③ media de los pKa]--> lo mismo
 ]]
 
-**① Los pKa:** pKa1 = −log(1,3·10⁻²) = 1,89 · pKa2 = −log(6,3·10⁻⁸) = 7,20.
+**① La tabla con la x** (momento 2)
 
-**② pH del anfótero** (momento 1)
+Hago lo mismo que en el P10-2: junto las dos reacciones del anfótero en una. Un HSO₃⁻ suelta su H (2.ª pérdida, Ka2) y otro HSO₃⁻ lo coge (1.ª pérdida al revés, 1/Ka1). Sumadas, el H⁺ sale a los dos lados y se tacha; sus K se multiplican:
 
-$$\text{pH} = \dfrac{1{,}89 + 7{,}20}{2} = 4{,}54$$
+**Reacción** 2 HSO₃⁻ ⇌ H₂SO₃ + SO₃²⁻
 
-**③ [H₃O⁺]:** 10⁻⁴·⁵⁴ = 2,9·10⁻⁵ M.
+$$K = \dfrac{K_{a2}}{K_{a1}} = \dfrac{6{,}30\cdot 10^{-8}}{0{,}0130} = 4{,}85\cdot 10^{-6}$$
 
-**④ SO₃²⁻** (meto en la Ka2; el HSO₃⁻ casi no ha cambiado: 0,050 M)
+x = lo que se forma de H₂SO₃ (y de SO₃²⁻, uno de cada); por cada uno se gastan **dos** HSO₃⁻ → −2x.
 
-$$[\text{SO}_3^{2-}] = \dfrac{K_{a2}\,[\text{HSO}_3^-]}{[\text{H}_3\text{O}^+]} = \dfrac{6{,}3\cdot10^{-8}\cdot 0{,}050}{2{,}9\cdot 10^{-5}} = 1{,}1\cdot 10^{-4}\ \text{M}$$
+| | 2 HSO₃⁻ | H₂SO₃ | SO₃²⁻ |
+|---|---|---|---|
+| Principio (M) | 0,050 | 0 | 0 |
+| Cambio | −2x | +x | +x |
+| **Equilibrio** | **0,050 − 2x** | **x** | **x** |
+
+Escribo la K y hago la **raíz cuadrada a los dos lados** (arriba y abajo hay cuadrados):
+
+$$4{,}85\cdot 10^{-6} = \dfrac{x^2}{(0{,}050 - 2x)^2} \;\Rightarrow\; 2{,}20\cdot 10^{-3} = \dfrac{x}{0{,}050 - 2x}$$
+
+Paso el denominador multiplicando, reparto, junto las x y divido:
+
+$$1{,}10\cdot 10^{-4} - 4{,}40\cdot 10^{-3}\,x = x \;\Rightarrow\; 1{,}10\cdot 10^{-4} = 1{,}004\,x \;\Rightarrow\; x = 1{,}10\cdot 10^{-4}\ \text{M}$$
+
+**En el equilibrio:** [HSO₃⁻] = 0,050 − 2x = **0,0498 M** · [H₂SO₃] = [SO₃²⁻] = x = **1,10·10⁻⁴ M**. El HSO₃⁻ casi no se mueve.
+
+Y el [SO₃²⁻] que piden **es la x**: **1,1·10⁻⁴ M**.
+
+**② El pH**
+
+Saco el H₃O⁺ de la Ka1, que ya tiene todo menos él (Ka1 = [HSO₃⁻]·[H₃O⁺] / [H₂SO₃]; paso el [H₂SO₃] multiplicando y el [HSO₃⁻] dividiendo):
+
+$$[\text{H}_3\text{O}^+] = \dfrac{K_{a1}\cdot[\text{H}_{2}\text{SO}_{3}]}{[\text{HSO}_{3}^{-}]} = \dfrac{0{,}0130\cdot 1{,}10\cdot 10^{-4}}{0{,}0498} = 2{,}86\cdot 10^{-5}\ \text{M} \;\Rightarrow\; \text{pH} = 4{,}54$$
+
+**③ Compruebo con la fórmula de la diapositiva:** pKa1 = −log(1,3·10⁻²) = 1,89 · pKa2 = −log(6,3·10⁻⁸) = 7,20 → pH = (1,89 + 7,20)/2 = 4,54 ✔. La fórmula es el atajo de la tabla: en el examen puedes usarla directamente (pero el [SO₃²⁻] sale más claro con la tabla).
 
 RESULTADO: **a) [SO₃²⁻] = 1,1·10⁻⁴ M; pH = 4,54** (el b, en el Tipo C)
 
 **Lo que tienes que llevarte:**
 - **HSO₃⁻, HCO₃⁻, H₂PO₄⁻…: anfóteros → media de los pKa.**
-- Para sacar cualquier otra especie (aquí el SO₃²⁻), meto el pH en la Ka que une a las dos vecinas.
+- **Con la tabla de 2 HSO₃⁻ ⇌ H₂SO₃ + SO₃²⁻, el SO₃²⁻ sale directo: es la x.** El pH, de la Ka1 (o con la media de los pKa, que da lo mismo).
 
 ##### P10-6 · Segundo parcial, 15 de enero de 2013 (ej. 2) · Na₂CO₃: pH y todas las especies
 
@@ -885,11 +910,11 @@ RESULTADO: **pH = 2,7 · [HA⁻] = [H₃O⁺] = 2,0·10⁻³ M · [A²⁻] = 3,9
 
 **Reacción** HCOO⁻ + H₂O ⇌ HCOOH + OH⁻ (Kb = Kw/Ka)
 
-**Lo que vamos a hacer:** Formiato: pKb (①), atajo para el OH⁻ (②), pH (③). Bicarbonato: media de los pKa (④).
+**Lo que vamos a hacer:** Formiato: pKb (①), atajo para el OH⁻ (②), pH (③). Bicarbonato: tabla con la x, como en el P10-2 (④).
 
 [[PLAN
 HCOO⁻ 0,250 M --[① pKb = 14 − 3,74]--> Kb = 5,5·10⁻¹¹ --[② x = √(Kb·c)]--> [OH⁻] = 3,7·10⁻⁶ --[③ pOH → pH]--> !pH formiato
-HCO₃⁻ --[④ (pKa1 + pKa2)/2]--> !pH bicarbonato
+HCO₃⁻ 0,250 M --[④ 2 HCO₃⁻ ⇌ H₂CO₃ + CO₃²⁻, tabla con x, Ka1]--> !pH bicarbonato
 ]]
 
 **① La Kb del formiato:** pKb = 14 − 3,74 = 10,26 → Kb = 10⁻¹⁰·²⁶ = 5,5·10⁻¹¹.
@@ -904,13 +929,43 @@ $$\text{pOH} = -\log(3{,}7\cdot10^{-6}) = 5{,}43 \qquad \text{pH} = 14 - 5{,}43 
 
 **④ pH del bicarbonato** (anfótero)
 
-$$\text{pH} = \dfrac{6{,}36 + 10{,}33}{2} = 8{,}35$$
+Las Ka (Ka = 10 elevado a menos el pKa): Ka1 = 10⁻⁶·³⁶ = 4,37·10⁻⁷ · Ka2 = 10⁻¹⁰·³³ = 4,68·10⁻¹¹.
+
+Hago lo mismo que en el P10-2: junto las dos reacciones del anfótero en una. Un HCO₃⁻ suelta su H (2.ª pérdida, Ka2) y otro HCO₃⁻ lo coge (1.ª pérdida al revés, 1/Ka1). Sumadas, el H⁺ sale a los dos lados y se tacha; sus K se multiplican:
+
+**Reacción** 2 HCO₃⁻ ⇌ H₂CO₃ + CO₃²⁻
+
+$$K = \dfrac{K_{a2}}{K_{a1}} = \dfrac{4{,}68\cdot 10^{-11}}{4{,}37\cdot 10^{-7}} = 1{,}07\cdot 10^{-4}$$
+
+x = lo que se forma de H₂CO₃ (y de CO₃²⁻, uno de cada); por cada uno se gastan **dos** HCO₃⁻ → −2x.
+
+| | 2 HCO₃⁻ | H₂CO₃ | CO₃²⁻ |
+|---|---|---|---|
+| Principio (M) | 0,250 | 0 | 0 |
+| Cambio | −2x | +x | +x |
+| **Equilibrio** | **0,250 − 2x** | **x** | **x** |
+
+Escribo la K y hago la **raíz cuadrada a los dos lados** (arriba y abajo hay cuadrados):
+
+$$1{,}07\cdot 10^{-4} = \dfrac{x^2}{(0{,}250 - 2x)^2} \;\Rightarrow\; 0{,}0104 = \dfrac{x}{0{,}250 - 2x}$$
+
+Paso el denominador multiplicando, reparto, junto las x y divido:
+
+$$2{,}59\cdot 10^{-3} - 0{,}0207\,x = x \;\Rightarrow\; 2{,}59\cdot 10^{-3} = 1{,}021\,x \;\Rightarrow\; x = 2{,}54\cdot 10^{-3}\ \text{M}$$
+
+**En el equilibrio:** [HCO₃⁻] = 0,250 − 2x = **0,245 M** · [H₂CO₃] = [CO₃²⁻] = x = **2,54·10⁻³ M**. El HCO₃⁻ casi no se mueve.
+
+Saco el H₃O⁺ de la Ka1, que ya tiene todo menos él (Ka1 = [HCO₃⁻]·[H₃O⁺] / [H₂CO₃]; paso el [H₂CO₃] multiplicando y el [HCO₃⁻] dividiendo):
+
+$$[\text{H}_3\text{O}^+] = \dfrac{K_{a1}\cdot[\text{H}_{2}\text{CO}_{3}]}{[\text{HCO}_{3}^{-}]} = \dfrac{4{,}37\cdot 10^{-7}\cdot 2{,}54\cdot 10^{-3}}{0{,}245} = 4{,}52\cdot 10^{-9}\ \text{M} \;\Rightarrow\; \text{pH} = 8{,}35$$
+
+**Compruebo con la fórmula de la diapositiva:** pH = (pKa1 + pKa2)/2 = (6,36 + 10,33)/2 = 8,35 ✔. La fórmula es el atajo de esta tabla: en el examen puedes usarla directamente.
 
 RESULTADO: **formiato potásico: pH = 8,57 · bicarbonato potásico: pH = 8,35**
 
 **Lo que tienes que llevarte:**
 - **Ion que solo puede coger H⁺** (HCOO⁻, CH₃COO⁻, CO₃²⁻) → **base débil con Kb = Kw/Ka**.
-- **Ion que puede dar y coger** (HCO₃⁻) → **anfótero**: media de los pKa, sin importar la concentración.
+- **Ion que puede dar y coger** (HCO₃⁻) → **anfótero**: tabla de 2 HCO₃⁻ ⇌ H₂CO₃ + CO₃²⁻ (o su atajo, la media de los pKa). El pH no depende de la concentración: en la tabla, x/(c − 2x) = √K para cualquier c, y el H₃O⁺ = Ka1·x/(c − 2x) sale siempre igual.
 
 ### Lo que cae de teoría y no sale en los problemas: ácidos y bases de Lewis (diap. 21-22)
 

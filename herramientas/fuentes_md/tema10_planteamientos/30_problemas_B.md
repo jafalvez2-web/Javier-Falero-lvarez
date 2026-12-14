@@ -171,17 +171,47 @@ pH deseado --[④ 10^(pH − pKa)]--> cociente --[⑤ con V₁ + V₂ = V]--> !v
 - **Momento 2:** al mezclarlos **no reaccionan**: son vecinos del mismo par.
 - **Momento 3:** tampón HCO₃⁻/CO₃²⁻, con algo más de ácido (37,5) que de base (30,0) → pH un poco por debajo de 10,33.
 
-**Lo que vamos a hacer:** pH del bicarbonato con la media (①). pH del carbonato como base débil (②, ③). mmol de cada uno (④) y H-H con pKa2 (⑤).
+**Lo que vamos a hacer:** pH del bicarbonato con la tabla y la x, como en el P10-2 (①). pH del carbonato como base débil (②, ③). mmol de cada uno (④) y H-H con pKa2 (⑤).
 
 [[PLAN
-HCO₃⁻ --[① (pKa1 + pKa2)/2]--> !pH 1
+HCO₃⁻ 0,250 M --[① 2 HCO₃⁻ ⇌ H₂CO₃ + CO₃²⁻, tabla con x]--> !pH 1
 CO₃²⁻ 0,300 M --[② Kb = Kw/Ka2]--> 2,1·10⁻⁴ --[③ x = [OH⁻]]--> !pH 2
 37,5 mmol HCO₃⁻ + 30,0 mmol CO₃²⁻ --[④ no reaccionan]--> tampón --[⑤ H-H con pKa2]--> !pH mezcla
 ]]
 
-**① Bicarbonato** (anfótero)
+**① Bicarbonato** (anfótero; la concentración es la de la disolución inicial, 0,250 M)
 
-$$\text{pH} = \dfrac{6{,}35 + 10{,}33}{2} = 8{,}34$$
+Las Ka (Ka = 10 elevado a menos el pKa): Ka1 = 10⁻⁶·³⁵ = 4,47·10⁻⁷ · Ka2 = 10⁻¹⁰·³³ = 4,68·10⁻¹¹.
+
+Hago lo mismo que en el P10-2: junto las dos reacciones del anfótero en una. Un HCO₃⁻ suelta su H (2.ª pérdida, Ka2) y otro HCO₃⁻ lo coge (1.ª pérdida al revés, 1/Ka1). Sumadas, el H⁺ sale a los dos lados y se tacha; sus K se multiplican:
+
+**Reacción** 2 HCO₃⁻ ⇌ H₂CO₃ + CO₃²⁻
+
+$$K = \dfrac{K_{a2}}{K_{a1}} = \dfrac{4{,}68\cdot 10^{-11}}{4{,}47\cdot 10^{-7}} = 1{,}05\cdot 10^{-4}$$
+
+x = lo que se forma de H₂CO₃ (y de CO₃²⁻, uno de cada); por cada uno se gastan **dos** HCO₃⁻ → −2x.
+
+| | 2 HCO₃⁻ | H₂CO₃ | CO₃²⁻ |
+|---|---|---|---|
+| Principio (M) | 0,250 | 0 | 0 |
+| Cambio | −2x | +x | +x |
+| **Equilibrio** | **0,250 − 2x** | **x** | **x** |
+
+Escribo la K y hago la **raíz cuadrada a los dos lados** (arriba y abajo hay cuadrados):
+
+$$1{,}05\cdot 10^{-4} = \dfrac{x^2}{(0{,}250 - 2x)^2} \;\Rightarrow\; 0{,}0102 = \dfrac{x}{0{,}250 - 2x}$$
+
+Paso el denominador multiplicando, reparto, junto las x y divido:
+
+$$2{,}56\cdot 10^{-3} - 0{,}0205\,x = x \;\Rightarrow\; 2{,}56\cdot 10^{-3} = 1{,}020\,x \;\Rightarrow\; x = 2{,}51\cdot 10^{-3}\ \text{M}$$
+
+**En el equilibrio:** [HCO₃⁻] = 0,250 − 2x = **0,245 M** · [H₂CO₃] = [CO₃²⁻] = x = **2,51·10⁻³ M**. El HCO₃⁻ casi no se mueve.
+
+Saco el H₃O⁺ de la Ka1, que ya tiene todo menos él (Ka1 = [HCO₃⁻]·[H₃O⁺] / [H₂CO₃]; paso el [H₂CO₃] multiplicando y el [HCO₃⁻] dividiendo):
+
+$$[\text{H}_3\text{O}^+] = \dfrac{K_{a1}\cdot[\text{H}_{2}\text{CO}_{3}]}{[\text{HCO}_{3}^{-}]} = \dfrac{4{,}47\cdot 10^{-7}\cdot 2{,}51\cdot 10^{-3}}{0{,}245} = 4{,}57\cdot 10^{-9}\ \text{M} \;\Rightarrow\; \text{pH} = 8{,}34$$
+
+**Compruebo con la fórmula de la diapositiva:** pH = (pKa1 + pKa2)/2 = (6,35 + 10,33)/2 = 8,34 ✔. La fórmula es el atajo de esta tabla: en el examen puedes usarla directamente.
 
 **② Carbonato: su Kb** (su ácido conjugado es el HCO₃⁻, con Ka2): pKb = 14 − 10,33 = 3,67 → Kb = 2,14·10⁻⁴.
 
@@ -356,11 +386,11 @@ RESULTADO: **pH((CH₃CH₂)₃N) = 12,06 · pH((CH₃CH₂)₃NH⁺) = 5,61 · 
 
 **¿Qué pasa? Momento a momento:** el ácido solo suelta un poco de H⁺ (Ka1); el HC₄H₄O₄⁻ solo, anfótero; juntos, **mitad y mitad** de un par → pH = pKa1.
 
-**Lo que vamos a hacer:** Ácido débil con Ka1 (①). Anfótero (②). mmol y H-H (③).
+**Lo que vamos a hacer:** Ácido débil con Ka1 (①). Anfótero con la tabla y la x, como en el P10-2 (②). mmol y H-H (③).
 
 [[PLAN
 H₂C₄H₄O₄ 0,500 M --[① x = √(Ka1·c)]--> !pH 2,3
-HC₄H₄O₄⁻ --[② (pKa1 + pKa2)/2]--> !pH 4,9
+HC₄H₄O₄⁻ 0,300 M --[② 2 HC₄H₄O₄⁻ ⇌ H₂C₄H₄O₄ + C₄H₄O₄²⁻, tabla con x]--> !pH 4,9
 150 mmol H₂C₄H₄O₄ + 150 mmol HC₄H₄O₄⁻ --[③ H-H con pKa1]--> !pH mezcla
 ]]
 
@@ -370,7 +400,37 @@ $$x = \sqrt{6{,}3\cdot10^{-5}\cdot0{,}500} = 5{,}6\cdot10^{-3}\ \text{M} \quad\R
 
 **② Hidrogenosuccinato** (anfótero)
 
-$$\text{pH} = \dfrac{4{,}2 + 5{,}6}{2} = 4{,}9$$
+Las Ka (Ka = 10 elevado a menos el pKa): Ka1 = 10⁻⁴·² = 6,31·10⁻⁵ · Ka2 = 10⁻⁵·⁶ = 2,51·10⁻⁶.
+
+Hago lo mismo que en el P10-2: junto las dos reacciones del anfótero en una. Un HC₄H₄O₄⁻ suelta su H (2.ª pérdida, Ka2) y otro HC₄H₄O₄⁻ lo coge (1.ª pérdida al revés, 1/Ka1). Sumadas, el H⁺ sale a los dos lados y se tacha; sus K se multiplican:
+
+**Reacción** 2 HC₄H₄O₄⁻ ⇌ H₂C₄H₄O₄ + C₄H₄O₄²⁻
+
+$$K = \dfrac{K_{a2}}{K_{a1}} = \dfrac{2{,}51\cdot 10^{-6}}{6{,}31\cdot 10^{-5}} = 0{,}0398$$
+
+x = lo que se forma de H₂C₄H₄O₄ (y de C₄H₄O₄²⁻, uno de cada); por cada uno se gastan **dos** HC₄H₄O₄⁻ → −2x.
+
+| | 2 HC₄H₄O₄⁻ | H₂C₄H₄O₄ | C₄H₄O₄²⁻ |
+|---|---|---|---|
+| Principio (M) | 0,300 | 0 | 0 |
+| Cambio | −2x | +x | +x |
+| **Equilibrio** | **0,300 − 2x** | **x** | **x** |
+
+Escribo la K y hago la **raíz cuadrada a los dos lados** (arriba y abajo hay cuadrados):
+
+$$0{,}0398 = \dfrac{x^2}{(0{,}300 - 2x)^2} \;\Rightarrow\; 0{,}200 = \dfrac{x}{0{,}300 - 2x}$$
+
+Paso el denominador multiplicando, reparto, junto las x y divido:
+
+$$0{,}0599 - 0{,}399\,x = x \;\Rightarrow\; 0{,}0599 = 1{,}399\,x \;\Rightarrow\; x = 0{,}0428\ \text{M}$$
+
+**En el equilibrio:** [HC₄H₄O₄⁻] = 0,300 − 2x = **0,214 M** · [H₂C₄H₄O₄] = [C₄H₄O₄²⁻] = x = **0,0428 M**. Aquí el HC₄H₄O₄⁻ sí se mueve bastante (29 %), porque los dos pKa están muy cerca y la K no es tan pequeña.
+
+Saco el H₃O⁺ de la Ka1, que ya tiene todo menos él (Ka1 = [HC₄H₄O₄⁻]·[H₃O⁺] / [H₂C₄H₄O₄]; paso el [H₂C₄H₄O₄] multiplicando y el [HC₄H₄O₄⁻] dividiendo):
+
+$$[\text{H}_3\text{O}^+] = \dfrac{K_{a1}\cdot[\text{H}_{2}\text{C}_{4}\text{H}_{4}\text{O}_{4}]}{[\text{HC}_{4}\text{H}_{4}\text{O}_{4}^{-}]} = \dfrac{6{,}31\cdot 10^{-5}\cdot 0{,}0428}{0{,}214} = 1{,}26\cdot 10^{-5}\ \text{M} \;\Rightarrow\; \text{pH} = 4{,}90$$
+
+**Compruebo con la fórmula de la diapositiva:** pH = (pKa1 + pKa2)/2 = (4,2 + 5,6)/2 = 4,9 ✔. La fórmula es el atajo de esta tabla: en el examen puedes usarla directamente.
 
 **③ Mezcla:** 300 · 0,500 = 150 mmol de H₂C₄H₄O₄ (ácido) y 500 · 0,300 = 150 mmol de HC₄H₄O₄⁻ (base)
 
@@ -729,12 +789,12 @@ RESULTADO: **pH(HCOOH) = 2,52 · pH(HCOONa) = 8,26 · pH(mezcla) = 3,63 · 5,8 m
 
 **¿Qué pasa? Momento a momento:** el H₃PO₄ solo es un ácido débil (Ka1, segundo grado); el KH₂PO₄ solo, un anfótero; juntos no reaccionan → tampón H₃PO₄/H₂PO₄⁻.
 
-**Lo que vamos a hacer:** Concentraciones (①). pH del H₃PO₄ (②) y del KH₂PO₄ (③). Mezcla con H-H (④). Disociación, cada especie y Π (⑤).
+**Lo que vamos a hacer:** Concentraciones (①). pH del H₃PO₄ (②) y del KH₂PO₄, con la tabla y la x como en el P10-2 (③). Mezcla con H-H (④). Disociación, cada especie y Π (⑤).
 
 [[PLAN
 g, densidad, riqueza --[① c]--> 0,441 M y 0,326 M
 H₃PO₄ 0,326 M --[② 2.º grado con Ka1]--> !pH 1,34
-H₂PO₄⁻ --[③ (pKa1 + pKa2)/2]--> !pH 4,67
+H₂PO₄⁻ 0,441 M --[③ 2 H₂PO₄⁻ ⇌ H₃PO₄ + HPO₄²⁻, tabla con x]--> !pH 4,67
 mezcla 0,163 + 0,220 M --[④ H-H pKa1]--> !pH 2,25 --[⑤ K⁺ + H₂PO₄⁻ + H₃PO₄, × R·T]--> !Π
 ]]
 
@@ -746,9 +806,39 @@ $$[\text{KH}_2\text{PO}_4] = \dfrac{15{,}00/136{,}09}{0{,}250} = 0{,}441\ \text{
 
 $$x = \dfrac{-7{,}5\cdot10^{-3} + \sqrt{(7{,}5\cdot10^{-3})^2 + 4\cdot7{,}5\cdot10^{-3}\cdot0{,}326}}{2} = 0{,}0458\ \text{M} \Rightarrow \text{pH} = 1{,}34$$
 
-**③ KH₂PO₄ solo** (anfótero; pKa1 = 2,12, pKa2 = 7,21)
+**③ KH₂PO₄ solo** (anfótero; KH₂PO₄ → K⁺ + H₂PO₄⁻, y el K⁺ no hace nada. Aquí el «H₂A» es el H₃PO₄ y el «A²⁻» el HPO₄²⁻: el H₂PO₄⁻ está entre la 1.ª y la 2.ª pérdida)
 
-$$\text{pH} = \dfrac{2{,}12 + 7{,}21}{2} = 4{,}67$$
+Las Ka (Ka = 10 elevado a menos el pKa): Ka1 = 10⁻²·¹² = 7,59·10⁻³ · Ka2 = 10⁻⁷·²¹ = 6,17·10⁻⁸.
+
+Hago lo mismo que en el P10-2: junto las dos reacciones del anfótero en una. Un H₂PO₄⁻ suelta su H (2.ª pérdida, Ka2) y otro H₂PO₄⁻ lo coge (1.ª pérdida al revés, 1/Ka1). Sumadas, el H⁺ sale a los dos lados y se tacha; sus K se multiplican:
+
+**Reacción** 2 H₂PO₄⁻ ⇌ H₃PO₄ + HPO₄²⁻
+
+$$K = \dfrac{K_{a2}}{K_{a1}} = \dfrac{6{,}17\cdot 10^{-8}}{7{,}59\cdot 10^{-3}} = 8{,}13\cdot 10^{-6}$$
+
+x = lo que se forma de H₃PO₄ (y de HPO₄²⁻, uno de cada); por cada uno se gastan **dos** H₂PO₄⁻ → −2x.
+
+| | 2 H₂PO₄⁻ | H₃PO₄ | HPO₄²⁻ |
+|---|---|---|---|
+| Principio (M) | 0,441 | 0 | 0 |
+| Cambio | −2x | +x | +x |
+| **Equilibrio** | **0,441 − 2x** | **x** | **x** |
+
+Escribo la K y hago la **raíz cuadrada a los dos lados** (arriba y abajo hay cuadrados):
+
+$$8{,}13\cdot 10^{-6} = \dfrac{x^2}{(0{,}441 - 2x)^2} \;\Rightarrow\; 2{,}85\cdot 10^{-3} = \dfrac{x}{0{,}441 - 2x}$$
+
+Paso el denominador multiplicando, reparto, junto las x y divido:
+
+$$1{,}26\cdot 10^{-3} - 5{,}70\cdot 10^{-3}\,x = x \;\Rightarrow\; 1{,}26\cdot 10^{-3} = 1{,}006\,x \;\Rightarrow\; x = 1{,}25\cdot 10^{-3}\ \text{M}$$
+
+**En el equilibrio:** [H₂PO₄⁻] = 0,441 − 2x = **0,438 M** · [H₃PO₄] = [HPO₄²⁻] = x = **1,25·10⁻³ M**. El H₂PO₄⁻ casi no se mueve.
+
+Saco el H₃O⁺ de la Ka1, que ya tiene todo menos él (Ka1 = [H₂PO₄⁻]·[H₃O⁺] / [H₃PO₄]; paso el [H₃PO₄] multiplicando y el [H₂PO₄⁻] dividiendo):
+
+$$[\text{H}_3\text{O}^+] = \dfrac{K_{a1}\cdot[\text{H}_{3}\text{PO}_{4}]}{[\text{H}_{2}\text{PO}_{4}^{-}]} = \dfrac{7{,}59\cdot 10^{-3}\cdot 1{,}25\cdot 10^{-3}}{0{,}438} = 2{,}16\cdot 10^{-5}\ \text{M} \;\Rightarrow\; \text{pH} = 4{,}67$$
+
+**Compruebo con la fórmula de la diapositiva:** pH = (pKa1 + pKa2)/2 = (2,12 + 7,21)/2 = 4,67 ✔. La fórmula es el atajo de esta tabla: en el examen puedes usarla directamente.
 
 **④ Mezcla** (250 + 250 = 500 mL: los mismos moles en el doble de volumen, así que las concentraciones se dividen entre 2: 0,326/2 = 0,163 M de H₃PO₄ y 0,441/2 = 0,220 M de H₂PO₄⁻)
 
