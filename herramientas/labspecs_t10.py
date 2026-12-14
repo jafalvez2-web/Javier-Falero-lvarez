@@ -2694,6 +2694,51 @@ D['P10-52_L3'] = L52_3
 D['P10-52_L4'] = L52_4
 D['P10-52_L5'] = L52_5
 D['P10-52_L6'] = L52_6
+CI3, CI2, CI1, CI0 = 'H₃C₆H₅O₇', 'H₂C₆H₅O₇⁻', 'HC₆H₅O₇²⁻', 'C₆H₅O₇³⁻'
+_f53 = lambda V: ph_exacto(225 / (100 + V), 1.5 * V / (100 + V), [(75 / (100 + V), [3.13, 4.76, 6.40], 0)])
+
+
+def L53_1():
+    return _montaje(1, 'Paso 0 · El montaje: HCl en la bureta, el citrato potásico en el matraz', RO,
+                    'HCl 1,50 M', RO, '100,0 mL de K₃C₆H₅O₇ 0,750 M = 75 mmol', AZ,
+                    ['Ahora lo que cae es un ÁCIDO fuerte:', 'cada H₃O⁺ le pone un H al citrato.', 'El pH va BAJANDO.'],
+                    ['El C₆H₅O₇³⁻ tiene TRES sitios para coger H:', 'con 50 mL (75 mmol) se llena el 1.º;',
+                     'con 100 mL, el 2.º; con 150 mL, el 3.º.'])
+
+
+def L53_2():
+    return _fila4(2, 'La fila del cítrico: el HCl me lleva de DERECHA a IZQUIERDA (le va poniendo H)', MO,
+                  ((CI3, C_H3CIT), (CI2, C_H2CIT), (CI1, C_HCIT), (CI0, C_CIT)),
+                  ('pKa1 3,13', 'pKa2 4,76', 'pKa3 6,40'), (('', 0), ('', 0), ('', 0), ('75 mmol', 42)),
+                  ['Empiezo a la derecha (C₆H₅O₇³⁻). El 1.er H que entra forma HC₆H₅O₇²⁻ → esa pareja va con pKa3',
+                   'El 2.º H forma H₂C₆H₅O₇⁻ → pareja con pKa2. ¡Al revés que con un ácido y NaOH!'],
+                  (395, 300)).replace('</svg>', f"<line x1='560' y1='58' x2='130' y2='58' stroke='{RO}' stroke-width='2.5'/><polygon points='118,58 132,51 132,65' fill='{RO}'/>"
+                                    + t(340, 50, '+H, +H, +H: lo que hace el HCl', 11, 'bold', RO) + '</svg>')
+
+
+def L53_3():
+    return _esc_punto(3, 'Apartado a · V = 0: el citrato solo', AZ, _f53, 160, 40, 0, 'a) 10,14',
+                      [(CI0, C_CIT)] * 4 + [('K⁺', C_NA), (CI1, C_HCIT), ('OH⁻', C_OH), ('K⁺', C_NA), (CI0, C_CIT)],
+                      ['Base débil sola:', 'unos poquísimos cogen', 'un H del agua (Kb)'], ['Kb = Kw/Ka3 = 2,51·10⁻⁸', '[OH⁻] = 1,37·10⁻⁴', '→ pH 10,14'])
+
+
+def L53_4():
+    return _esc_punto(4, 'Apartado b · V = 40,0 mL: 60 mmol de H₃O⁺ (aún no llega a 50 mL)', NA, _f53, 160, 40, 40, 'b) 5,80 (H-H)',
+                      [(CI1, C_HCIT)] * 4 + [(CI0, C_CIT), ('K⁺', C_NA), ('Cl⁻', C_CL), (CI1, C_HCIT), ('K⁺', C_NA)],
+                      ['60 H₃O⁺ ponen el 1.er H', 'a 60 de los 75 citratos'], ['Quedan 15 C₆H₅O₇³⁻', 'y 60 HC₆H₅O₇²⁻ → tampón', 'pKa3 → pH 5,80'])
+
+
+def L53_5():
+    return _esc_punto(5, 'Apartado c · V = 68,3 mL: 102,4 mmol de H₃O⁺ → pH 5,00', VE, _f53, 160, 40, 68.3, 'c) 5,00',
+                      [(CI1, C_HCIT), (CI2, C_H2CIT), (CI1, C_HCIT), (CI1, C_HCIT), (CI2, C_H2CIT), ('K⁺', C_NA), ('Cl⁻', C_CL), ('K⁺', C_NA), ('Cl⁻', C_CL)],
+                      ['75 ponen el 1.er H a todos;', 'otros 27,4 ponen el 2.º H'], ['47,6 HC₆H₅O₇²⁻ y', '27,4 H₂C₆H₅O₇⁻ → tampón', 'pKa2 → pH 5,00'])
+
+
+D['P10-53_L1'] = L53_1
+D['P10-53_L2'] = L53_2
+D['P10-53_L3'] = L53_3
+D['P10-53_L4'] = L53_4
+D['P10-53_L5'] = L53_5
 
 
 

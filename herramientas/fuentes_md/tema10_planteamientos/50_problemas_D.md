@@ -331,33 +331,60 @@ $$[\text{OH}^-] = \sqrt{3{,}98\cdot10^{-9}\cdot0{,}0769} = 1{,}75\cdot10^{-5}\ \
 
 ### Los detalles del enunciado
 
-- **«100,0 mL de citrato potásico (K₃C₆H₅O₇) 0,750 M»**: 75 mmol de C₆H₅O₇³⁻, una base que puede aceptar **tres** H.
-- **«HCl 1,50 M»**: cada 50 mL (75 mmol) se pasa un H entero: 1.ª eq. a 50 mL, 2.ª a 100, 3.ª a 150.
-- **«b) 40,0 mL»**: 60 mmol de H⁺: no llega a la 1.ª equivalencia → par **HC₆H₅O₇²⁻/C₆H₅O₇³⁻** (pKa3).
-- **«c) pH 5,00»**: entre pKa2 (4,76) y pKa3 (6,40), más cerca de **pKa2** → par **H₂C₆H₅O₇⁻/HC₆H₅O₇²⁻**.
+- **«Sobre 100,0 mL de una disolución de citrato potásico (K₃Cit) 0,750 M»**: lo que hay en el **matraz**. «Cit» es la abreviatura del profesor para el trozo **C₆H₅O₇**: K₃Cit = **K₃C₆H₅O₇**. Es una sal → se rompe entera: K₃C₆H₅O₇ → 3 K⁺ + C₆H₅O₇³⁻. El K⁺ solo mira. mmol = 100,0 mL · 0,750 M = **75 mmol de C₆H₅O₇³⁻**.
+- **El C₆H₅O₇³⁻ es una base con TRES sitios para coger H**: es el ácido cítrico (H₃C₆H₅O₇) que ha perdido sus tres H. Lo puede ir recuperando de uno en uno.
+- **«se añaden distintos volúmenes de HCl 1,50 M»**: aquí lo que va en la bureta es un **ácido fuerte**: cada H₃O⁺ le pone un H al citrato, del todo. El pH irá **bajando**.
+- **«a) el pH antes de comenzar la adición»**: el citrato solo, V = 0.
+- **«b) el pH cuando se han añadido 40,0 mL»**: 40,0 mL · 1,50 M = **60 mmol de H₃O⁺**.
+- **«c) el volumen necesario para formar una disolución reguladora de pH 5,00»**: «reguladora» = tampón. Aquí me dan el pH y me piden el volumen: H-H al revés.
+- **«Supón volúmenes aditivos en el caso de que sea necesario»**: V del matraz = 100,0 + lo echado. En H-H se tacha, así que aquí casi no hará falta.
+- **«pKa1(CitH₃) = 3,13; pKa2 = 4,76; pKa3 = 6,40»**: CitH₃ = H₃C₆H₅O₇. Los tres pKa del cítrico.
 
-**Datos:** 75 mmol C₆H₅O₇³⁻ · pKa 3,13 · 4,76 · 6,40 · HCl 1,50 M. **Me piden:** pH inicial, pH a 40 mL y V para pH 5,00.
+**Datos:** 75 mmol C₆H₅O₇³⁻ en 100,0 mL · pKa 3,13 / 4,76 / 6,40 · HCl 1,50 M. **Me piden:** a) pH inicial; b) pH a 40,0 mL; c) mL para pH 5,00.
 
-**¿Qué pasa? Momento a momento:**
-- **Inicio:** C₆H₅O₇³⁻ solo: base débil con Kb = Kw/Ka3.
-- **40 mL:** 60 de los 75 C₆H₅O₇³⁻ pasan a HC₆H₅O₇²⁻: tampón.
-- **pH 5,00:** los 75 C₆H₅O₇³⁻ pasan a HC₆H₅O₇²⁻ y **parte** de ellos a H₂C₆H₅O₇⁻.
+**Antes de nada: ¿qué pKa va con cada H que entra?** ¡Esta es la trampa! Mira la fila (dibujo 2): el HCl me lleva de **derecha a izquierda**.
+1. El **1.er H** que entra convierte C₆H₅O₇³⁻ en **HC₆H₅O₇²⁻** → esa pareja es la del **pKa3** (6,40).
+2. El **2.º H** convierte HC₆H₅O₇²⁻ en **H₂C₆H₅O₇⁻** → pareja del **pKa2** (4,76).
+3. El 3.º → H₃C₆H₅O₇ → pKa1.
 
-**Reacción** C₆H₅O₇³⁻ + H₃O⁺ → HC₆H₅O₇²⁻ + H₂O · HC₆H₅O₇²⁻ + H₃O⁺ → H₂C₆H₅O₇⁻ + H₂O
+Y cuánto HCl hace falta para cada H: 75 mmol / 1,50 M = **50 mL** por H (1.ª equivalencia a 50 mL, 2.ª a 100, 3.ª a 150).
 
-**Lo que vamos a hacer:** Inicio (①). 40 mL (②). pH 5,00 (③).
+| Apartado | V (mL) | Qué hay en el matraz | Cómo saco el pH |
+|---|---|---|---|
+| **a** | 0 | solo C₆H₅O₇³⁻ | base débil sola (Kb = Kw/Ka3) |
+| **b** | 40,0 | C₆H₅O₇³⁻ + HC₆H₅O₇²⁻ (no llega a 50) | tampón: H-H con pKa3 |
+| **c** | ? | HC₆H₅O₇²⁻ + H₂C₆H₅O₇⁻ | tampón: H-H con pKa2, al revés |
+
+**Lo que vamos a hacer:**
+- a) la Kb (①), la tabla con x (②), el pH (③).
+- b) la tabla de mmol (④) y H-H con pKa3 (⑤).
+- c) elegir la pareja (⑥), el 1.er H entero + z (⑦), H-H al revés (⑧), los mL (⑨).
 
 [[PLAN
-C₆H₅O₇³⁻ 0,750 M --[① Kb = Kw/Ka3]--> !10,14
-75 C₆H₅O₇³⁻ + 60 H⁺ --[② H-H pKa3]--> !5,80
-75 + z mmol H⁺ --[③ (75 − z)/z = 10^0,24]--> z = 27,4 --[102,4 ÷ 1,50]--> !68,3 mL
+a) C₆H₅O₇³⁻ 0,750 M --[① Kb = Kw/Ka3 · ② quito la x]--> [OH⁻] = 1,37·10⁻⁴ --[③ pOH → 14 − pOH]--> !10,14
+b) 75 C₆H₅O₇³⁻ + 60 H₃O⁺ --[④ tabla]--> 15 / 60 --[⑤ H-H con pKa3]--> !5,80
+c) 75 (1.er H entero) + z (2.º H) --[⑧ (75 − z)/z = 10^0,24 = 1,74]--> z = 27,4 --[⑨ 102,4 mmol ÷ 1,50 M]--> !68,3 mL
 ]]
 
-**① Inicio** (Kb = 10⁻¹⁴/10⁻⁶·⁴⁰ = 2,5·10⁻⁸)
+#### 🧪 Paso 0 · El montaje y la fila
 
-Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
+[[IMG img/t10_P10-53_L1.svg 100%]]
+
+[[IMG img/t10_P10-53_L2.svg 100%]]
+
+#### 🧪 Apartado a · V = 0: el citrato solo
+
+[[IMG img/t10_P10-53_L3.svg 100%]]
+
+El C₆H₅O₇³⁻ solo es una **base débil**: unos poquísimos cogen un H del agua y sueltan OH⁻.
+
+**① Su Kb.** La pareja del C₆H₅O₇³⁻ es la del 1.er H que coge → **pKa3**. En una pareja Ka · Kb = Kw:
+1. Ka3 = 10⁻⁶·⁴⁰ = **3,98·10⁻⁷**.
+2. Kb = Kw / Ka3 = 10⁻¹⁴ / 3,98·10⁻⁷ = **2,51·10⁻⁸**.
 
 **Reacción** C₆H₅O₇³⁻ + H₂O ⇌ HC₆H₅O₇²⁻ + OH⁻
+
+**② La tabla:**
 
 | | C₆H₅O₇³⁻ | HC₆H₅O₇²⁻ | OH⁻ |
 |---|---|---|---|
@@ -367,28 +394,81 @@ Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
 
 $$K_b = \dfrac{[\text{HC}_{6}\text{H}_{5}\text{O}_{7}^{2-}]\cdot[\text{OH}^{-}]}{[\text{C}_{6}\text{H}_{5}\text{O}_{7}^{3-}]} = \dfrac{x\cdot x}{0{,}750 - x}$$
 
-**¿Puedo quitar la x de «0,750 − x»?** Sí: c = 0,750 es mucho mayor que 100·Kb = 2,5·10⁻⁶. Eso quiere decir que se rompe muy poco, así que x es tan pequeña al lado de 0,750 que restarla no cambia nada: 0,750 − x ≈ 0,750. Queda Kb = x²/0,750 → paso el 0,750 multiplicando: x² = Kb·0,750 → raíz: x = √(Kb·0,750):
+**¿Puedo quitar la x?** 100·Kb = 2,51·10⁻⁶, y 0,750 es muchísimo mayor → **sí**: 0,750 − x ≈ 0,750. Queda:
+1. x² = Kb · 0,750 = 2,51·10⁻⁸ · 0,750 = **1,88·10⁻⁸**.
+2. x = √(1,88·10⁻⁸) = **1,37·10⁻⁴ M** = [OH⁻].
 
-$$[\text{OH}^-] = \sqrt{2{,}5\cdot10^{-8}\cdot0{,}750} = 1{,}37\cdot10^{-4}\ \text{M} \Rightarrow \text{pOH} = 3{,}86 \quad \text{pH} = 10{,}14$$
+**③ El pH.** ¡Es OH⁻! pOH = −log(1,37·10⁻⁴) = **3,86** → pH = 14 − 3,86 = **10,14**.
 
-Ojo: aquí la x es el **[OH⁻]** (la reacción suelta OH⁻), así que primero sale el pOH = −log x, y luego pH = 14 − pOH.
+$$[\text{OH}^-] = \sqrt{2{,}51\cdot10^{-8}\cdot0{,}750} = 1{,}37\cdot10^{-4}\ \text{M} \Rightarrow \text{pOH} = 3{,}86 \quad \text{pH} = 10{,}14$$
 
-**② 40 mL** (40 · 1,50 = 60 mmol H⁺: reaccionan con 60 de los 75 C₆H₅O₇³⁻ → quedan 75 − 60 = 15 C₆H₅O₇³⁻ y se forman 60 HC₆H₅O₇²⁻)
+**¿Tiene sentido?** Una base → pH por encima de 7 ✔.
 
-$$\text{pH} = 6{,}40 + \log\dfrac{15}{60} = 6{,}40 - 0{,}60 = 5{,}80$$
+#### 🧪 Apartado b · V = 40,0 mL
 
-⚠️ La cuenta exacta con las tres Ka (el punto rojo del dibujo) da 5,94: como los pKa del cítrico están muy juntos, H-H es solo aproximado. En el examen, H-H como el profesor.
+[[IMG img/t10_P10-53_L4.svg 100%]]
 
-**③ pH 5,00:** 75 mmol para pasar todo a HC₆H₅O₇²⁻ y z más:
+**④ La tabla.** 60 mmol de H₃O⁺. Como no llegan a 75, solo da para poner el **1.er H** a 60 citratos:
 
-$$\dfrac{75 - z}{z} = 10^{5{,}00-4{,}76} = 1{,}74 \Rightarrow z = \dfrac{75}{2{,}74} = 27{,}4\ \text{mmol} \Rightarrow \dfrac{102{,}4}{1{,}50} = 68{,}3\ \text{mL}$$
+**Reacción** C₆H₅O₇³⁻ + H₃O⁺ → HC₆H₅O₇²⁻ + H₂O
 
-**Despeje** (molde 2 del Paso 3 del Tipo C: el HCl se come base, HC₆H₅O₇²⁻ = 75 − z, y fabrica ácido, H₂C₆H₅O₇⁻ = z): r = 10^(5,00 − 4,76) = 10⁰·²⁴ = 1,74 → z = 75/(1 + 1,74) = 75/2,74 = **27,4 mmol**. HCl total = 75 (el 1.er H, entero) + 27,4 = 102,4 mmol → 102,4/1,50 = **68,3 mL**.
+| | C₆H₅O₇³⁻ | H₃O⁺ (del HCl) | HC₆H₅O₇²⁻ |
+|---|---|---|---|
+| Antes (mmol) | 75 | 60 | 0 |
+| Reacciona | −60 | −60 | +60 |
+| **Después** | **15** | **0** | **60** |
 
-RESULTADO: **a) 10,14 · b) 5,80 · c) 68,3 mL**
+**⑤ H-H.** Quedan C₆H₅O₇³⁻ (base) y HC₆H₅O₇²⁻ (ácido): pareja del 1.er H que entra → **pKa3**:
+
+$$\text{pH} = 6{,}40 + \log\dfrac{15}{60}$$
+
+1. 15/60 = **0,25**.
+2. log 0,25 = **−0,60**.
+3. pH = 6,40 − 0,60 = **5,80**.
+
+**¿Tiene sentido?** Hay más ácido (60) que base (15) → pH por debajo del pKa3 ✔.
+
+⚠️ La cuenta exacta con las tres Ka (el punto rojo de la curva) da 5,94: como los pKa del cítrico están muy juntos, el 2.º H también empieza a entrar un poco y H-H es solo aproximado. En el examen, H-H como el profesor (5,80).
+
+#### 🧪 Apartado c · ¿Cuántos mL para pH 5,00?
+
+[[IMG img/t10_P10-53_L5.svg 100%]]
+
+**⑥ ¿Qué pareja?** Un tampón funciona cuando el pH está cerca de su pKa (pKa ± 1). 5,00 está entre 4,76 y 6,40, y **pegado al pKa2** (a 0,24; del pKa3 está a 1,40, fuera de su ± 1) → la pareja es la del **pKa2**: **HC₆H₅O₇²⁻ (base) / H₂C₆H₅O₇⁻ (ácido)**.
+
+**⑦ Para llegar a esa pareja, el HCl tiene que hacer dos cosas:**
+1. Poner el **1.er H a TODOS** los citratos: 75 mmol de H₃O⁺ → 75 HC₆H₅O₇²⁻.
+2. Poner el **2.º H a unos cuantos**: z mmol más.
+
+**Reacción** (2.º H) HC₆H₅O₇²⁻ + H₃O⁺ → H₂C₆H₅O₇⁻ + H₂O
+
+| | HC₆H₅O₇²⁻ | H₃O⁺ (los z de más) | H₂C₆H₅O₇⁻ |
+|---|---|---|---|
+| Antes (mmol) | 75 | z | 0 |
+| Reacciona | −z | −z | +z |
+| **Después** | **75 − z** | **0** | **z** |
+
+**⑧ H-H con pKa2**, al revés:
+
+$$5{,}00 = 4{,}76 + \log\dfrac{75 - z}{z}$$
+
+1. Paso el 4,76 restando: log[(75 − z)/z] = 5,00 − 4,76 = **0,24**.
+2. Quito el log: (75 − z)/z = 10⁰·²⁴ = **1,74**.
+3. Paso la z multiplicando: 75 − z = 1,74·z.
+4. Junto las z (sumo z): 75 = 1,74·z + z = **2,74·z**.
+5. Divido: z = 75 / 2,74 = **27,4 mmol**.
+
+**Compruebo:** HC₆H₅O₇²⁻ = 75 − 27,4 = **47,6**; H₂C₆H₅O₇⁻ = **27,4**. 47,6/27,4 = 1,74 → log 1,74 = 0,24 → pH = 4,76 + 0,24 = **5,00** ✔.
+
+**⑨ Los mL.** HCl total = 75 (el 1.er H, entero) + 27,4 (el 2.º, en parte) = **102,4 mmol** → V = 102,4 / 1,50 = **68,3 mL**.
+
+**¿Tiene sentido?** 68,3 mL está entre 50 (1.ª equivalencia) y 100 (2.ª): estoy en el tramo del 2.º H ✔. Y 5,00 un poco por encima del pKa2 → algo más de base que de ácido: 47,6 > 27,4 ✔.
+
+**Resultado: a) pH = 10,14 · b) pH = 5,80 · c) 68,3 mL de HCl** (el profesor: 10,14 · 5,80 · 68,3 mL ✔).
 
 **Lo que tienes que llevarte:**
 - **Una base tribásica con HCl** es un poliprótico al revés: el 1.er H⁺ va con pKa3.
+- Para un pH entre dos pKa: el fuerte primero **completa** los H anteriores (75 enteros) y luego hace **z** del siguiente.
 
 ##### P10-54 · 1ª convocatoria, 23 de enero de 2025 (ej. 4) · HCl al que se añade nitrito sódico
 
