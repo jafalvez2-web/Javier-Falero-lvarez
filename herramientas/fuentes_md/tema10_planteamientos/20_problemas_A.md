@@ -615,51 +615,87 @@ RESULTADO: **pH = 2,76 · Π = 12,3 atm**
 
 ### Los detalles del enunciado
 
-- **«ácido monoprótico HA»**: suelta **un** H⁺: HA + H₂O ⇌ A⁻ + H₃O⁺.
-- **«0,100 M»**: lo que **echo** (concentración inicial).
-- **«presión osmótica de 3,22 atm a 25 °C»**: la Π depende de **todo lo que hay disuelto de verdad**: [HA] sin romper + [A⁻] + [H₃O⁺]. Es el dato que me dice **cuánto se ha roto**.
-- **«porcentaje de ionización»**: α = lo roto / lo inicial · 100.
-- **«y su Ka»**: la K del equilibrio, con las concentraciones del equilibrio.
+- **«Una disolución acuosa de un ácido monoprótico HA 0,100 M»**: «monoprótico» quiere decir que tiene **un** H para soltar. No dicen cuál es, así que lo llamo **HA** (A = el resto de la molécula). Es débil (⇌): HA + H₂O ⇌ A⁻ + H₃O⁺. 0,100 M es lo que **echo**.
+- **«tiene una presión osmótica de 3,22 atm a 25 °C»**: la Π depende de **todo lo que hay disuelto de verdad**: el HA sin romper + el A⁻ + el H₃O⁺. Es el dato que me va a decir **cuánto se ha roto**. T = 25 + 273,15 = **298,15 K**.
+- **«¿Cuál es el porcentaje de ionización del ácido a esta concentración»**: el % de HA que se ha roto: α = (lo roto / lo que eché) · 100.
+- **«y su Ka?»**: la constante del equilibrio, con las concentraciones del equilibrio.
 
 **Datos:** c = 0,100 M · Π = 3,22 atm · T = 298,15 K. **Me piden:** α (%) y Ka.
 
-**¿Qué pasa? Momento a momento:**
-- **Momento 1:** echo 0,100 M de HA. Si no se rompiera nada, la Π correspondería a 0,100 M.
-- **Momento 2:** se rompe x: desaparecen x de HA y aparecen x de A⁻ y x de H₃O⁺.
-- **Momento 3:** sumando la fila del equilibrio: (0,100 − x) + x + x = **0,100 + x**. Si se rompiera todo serían 0,200. Como sale algo en medio, lo que pasa de 0,100 es justo **lo roto**.
+**Antes de nada: ¿qué pasa en el vaso, momento a momento?**
+
+| Momento | Qué pasa | Qué pienso |
+|---|---|---|
+| **1** | Echo 0,100 M de HA | Se rompe una parte x, pero no sé cuánto vale |
+| **2** | Equilibrio: 0,100 − x de HA, x de A⁻ y x de H₃O⁺ | En total hay 0,100 + x disuelto; eso es lo que nota la membrana |
+| **3** | Mido la Π: 3,22 atm | Con Π = c·R·T saco el total → saco x → α y Ka |
+
+**Lo que vamos a hacer:**
+- Con la Π saco la concentración total de lo disuelto (①).
+- La igualo a la suma de la fila del equilibrio, 0,100 + x, y saco x (②).
+- Con x, el porcentaje (③) y la Ka (④).
+
+[[PLAN
+Π = 3,22 atm --[① c = Π/(R·T)]--> c_total = 0,1316 M
+0,100 + x = 0,1316 --[② despejo x]--> x = 0,0316 M
+x / 0,100 --[③ × 100]--> !α = 32 %
+x² / (0,100 − x) --[④ Ka]--> !Ka = 1,5·10⁻²
+]]
+
+#### 🧪 Momento 1 · Echo el HA al agua
+
+[[IMG img/t10_P10-3_L1.svg 100%]]
+
+**La reacción y la tabla** (como el 10.1 del profesor, pero aquí x no la saco con la Ka, porque **la Ka es lo que me piden**):
 
 **Reacción** HA + H₂O ⇌ A⁻ + H₃O⁺
 
 | | HA | A⁻ | H₃O⁺ | Suma de las tres |
 |---|---|---|---|---|
 | Inicio (M) | 0,100 | 0 | 0 | 0,100 |
+| Cambio | −x | +x | +x | |
 | **Equilibrio** | **0,100 − x** | **x** | **x** | **0,100 + x** |
 
-**Lo que vamos a hacer:** Con la Π saco la concentración total de lo disuelto (①). La igualo a la suma de la fila del equilibrio, 0,100 + x, y saco x (②). Con x, el porcentaje (③) y la Ka (④).
+Fíjate en la última columna: si no se rompiera nada, habría 0,100 M disuelto. Si se rompiera todo, 0,200 M (0,100 de A⁻ + 0,100 de H₃O⁺). Como es débil, saldrá **algo en medio**, y lo que pase de 0,100 es justo **lo roto (x)**.
 
-[[PLAN
-Π = 3,22 atm --[① c = Π/(R·T)]--> c_total = 0,1316 M --[② (0,100 − x) + x + x = 0,1316]--> x = 0,0316 M
-x / 0,100 --[③ × 100]--> !α %
-x² / (0,100 − x) --[④ Ka]--> !Ka
-]]
+#### 🧪 Momento 2 · El equilibrio: lo que nota la membrana
 
-**① Concentración total de lo disuelto** (Tema 8: Π = c·R·T; R = 0,08206 atm·L/(mol·K), la constante de los gases)
+[[IMG img/t10_P10-3_L2.svg 100%]]
+
+**① Concentración total de lo disuelto** (Tema 8: Π = c·R·T; despejo c pasando R·T dividiendo)
+1. Π = c·R·T, así que c = Π / (R·T).
+2. R·T = 0,08206 · 298,15 = **24,47**.
+3. c_total = 3,22 / 24,47 = **0,1316 M**.
 
 $$c_{total} = \dfrac{\Pi}{R\,T} = \dfrac{3{,}22}{0{,}08206 \cdot 298{,}15} = 0{,}1316\ \text{M}$$
 
-**② Lo que se ha roto** (momento 3: la suma de [HA] + [A⁻] + [H₃O⁺] tiene que dar eso)
+**② Lo que se ha roto** (la suma de la fila del equilibrio tiene que dar eso)
+1. (0,100 − x) + x + x = 0,1316.
+2. Junto las x: −x + x + x = +x. Queda 0,100 + x = 0,1316.
+3. Paso el 0,100 restando: x = 0,1316 − 0,100 = **0,0316 M**.
 
 $$(0{,}100 - x) + x + x = 0{,}100 + x = 0{,}1316 \quad\Rightarrow\quad x = 0{,}0316\ \text{M}$$
+
+Así que en el equilibrio hay [HA] = 0,100 − 0,0316 = **0,0684 M**, [A⁻] = [H₃O⁺] = **0,0316 M**. (De paso, pH = −log 0,0316 = 1,50.)
 
 **③ Porcentaje de ionización**
 
 $$\alpha = \dfrac{0{,}0316}{0{,}100}\cdot 100 = 31{,}6\ \% \approx 32\ \%$$
 
-**④ Ka** (con la fila del equilibrio)
+**④ La Ka** (meto las concentraciones del equilibrio)
+1. Arriba: [A⁻]·[H₃O⁺] = 0,0316 · 0,0316 = **9,99·10⁻⁴**.
+2. Abajo: [HA] = **0,0684**.
+3. Ka = 9,99·10⁻⁴ / 0,0684 = **1,46·10⁻²** ≈ 1,5·10⁻².
 
-$$K_a = \dfrac{[\text{A}^-][\text{H}_3\text{O}^+]}{[\text{HA}]} = \dfrac{0{,}0316^2}{0{,}100 - 0{,}0316} = \dfrac{9{,}99\cdot 10^{-4}}{0{,}0684} = 1{,}46\cdot 10^{-2}$$
+$$K_a = \dfrac{[\text{A}^-]\cdot[\text{H}_3\text{O}^+]}{[\text{HA}]} = \dfrac{0{,}0316\cdot 0{,}0316}{0{,}100 - 0{,}0316} = \dfrac{9{,}99\cdot 10^{-4}}{0{,}0684} = 1{,}46\cdot 10^{-2}$$
 
-RESULTADO: **α ≈ 32 % · Ka ≈ 1,5·10⁻²**
+**Ojo:** aquí **no** se puede quitar la x de abajo. Se ha roto un 32 %, y si pusiera 0,100 en vez de 0,0684 me saldría 1,0·10⁻², que está mal.
+
+**Compruebo** al revés: con Ka = 1,46·10⁻² y c = 0,100, la ecuación de 2.º grado da x = 0,0316 → total 0,1316 → Π = 0,1316 · 24,47 = 3,22 atm ✔.
+
+**¿Tiene sentido?** Ka ≈ 10⁻² es un ácido débil «de los fuertes»: por eso se rompe tanto (32 %) ✔.
+
+**Resultado: α ≈ 32 % · Ka ≈ 1,5·10⁻²** (igual que el profesor ✔)
 
 **Lo que tienes que llevarte:**
 - **Ácido débil: [HA] + [A⁻] + [H₃O⁺] = c + x.** Lo que la Π marca de más sobre lo que echaste es lo que se ha roto.
@@ -698,9 +734,32 @@ Ka2 = [HPO₄²⁻]·x / x --[④]--> !HPO₄²⁻ = Ka2 --[⑤ Ka3 = PO₄³⁻
 0,2000 + x --[⑦ × R·T (303 K)]--> !Π
 ]]
 
-**① La 1.ª ruptura** (segundo grado, igual que en el P10-1: paso el paréntesis multiplicando y todo a un lado → x² + 7,1·10⁻³·x − 1,42·10⁻³ = 0, porque Ka1·c = 7,1·10⁻³ · 0,2000 = 1,42·10⁻³)
+#### 🧪 Momento 1 · La 1.ª ruptura
 
-$$\dfrac{x^2}{0{,}2000 - x} = 7{,}1\cdot 10^{-3} \quad\Rightarrow\quad x = \dfrac{-7{,}1\cdot10^{-3} + \sqrt{(7{,}1\cdot10^{-3})^2 + 4\cdot 7{,}1\cdot10^{-3}\cdot 0{,}2000}}{2} = 0{,}0343\ \text{M}$$
+[[IMG img/t10_P10-4_L1.svg 100%]]
+
+**① La 1.ª ruptura** (como el 10.1 del profesor: reacción, tabla y K)
+
+**Reacción** H₃PO₄ + H₂O ⇌ H₂PO₄⁻ + H₃O⁺
+
+| | H₃PO₄ | H₂PO₄⁻ | H₃O⁺ |
+|---|---|---|---|
+| Inicio (M) | 0,2000 | 0 | 0 |
+| Cambio | −x | +x | +x |
+| **Equilibrio** | **0,2000 − x** | **x** | **x** |
+
+$$K_{a1} = \dfrac{[\text{H}_2\text{PO}_4^-]\cdot[\text{H}_3\text{O}^+]}{[\text{H}_3\text{PO}_4]} = \dfrac{x\cdot x}{0{,}2000 - x} = 7{,}1\cdot 10^{-3}$$
+
+**¿Puedo quitar la x?** 100·Ka1 = 0,71, que es **mayor** que 0,2000 → **no**: segundo grado, paso a paso:
+1. Paso el (0,2000 − x) multiplicando: x² = 7,1·10⁻³ · (0,2000 − x).
+2. Reparto: 7,1·10⁻³ · 0,2000 = **1,42·10⁻³**. Queda x² = 1,42·10⁻³ − 7,1·10⁻³·x.
+3. Todo a la izquierda: **x² + 7,1·10⁻³·x − 1,42·10⁻³ = 0** (a = 1, b = 7,1·10⁻³, número suelto = −1,42·10⁻³).
+4. Dentro de la raíz: b² = 5,04·10⁻⁵; −4·1·(−1,42·10⁻³) = +5,68·10⁻³. Suma: **5,73·10⁻³**. Raíz: **0,0757**.
+5. x = (−0,0071 + 0,0757) / 2 = 0,0686 / 2 = **0,0343 M** (me quedo con el «+»: con el «−» la x saldría negativa).
+
+$$x = \dfrac{-7{,}1\cdot10^{-3} + \sqrt{(7{,}1\cdot10^{-3})^2 + 4\cdot 7{,}1\cdot10^{-3}\cdot 0{,}2000}}{2} = 0{,}0343\ \text{M}$$
+
+**Compruebo:** 0,0343² / (0,2000 − 0,0343) = 1,176·10⁻³ / 0,1657 = 7,1·10⁻³ ✔.
 
 Así: [H₂PO₄⁻] = [H₃O⁺] = 0,0343 M y [H₃PO₄] = 0,2000 − 0,0343 = **0,166 M**.
 
@@ -713,6 +772,10 @@ $$\text{pH} = -\log 0{,}0343 = 1{,}465 \approx 1{,}46$$
 **③ Porcentaje de ionización**
 
 $$\alpha = \dfrac{0{,}0343}{0{,}2000}\cdot 100 = 17\ \%$$
+
+#### 🧪 Momento 2 · Las otras rupturas y todo lo que hay
+
+[[IMG img/t10_P10-4_L2.svg 100%]]
 
 **④ HPO₄²⁻** (lo de la teoría, Paso 5: meto en la Ka2 lo que sé de la 1.ª ruptura, [H₂PO₄⁻] = [H₃O⁺] = 0,0343. Están una arriba y otra abajo con el mismo número, así que **se tachan**)
 

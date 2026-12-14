@@ -3176,6 +3176,40 @@ for _k, _f in enumerate((L01_1, L01_2), 1):
     D[f'P10-1_L{_k}'] = _f
 
 
+def L03_1():
+    return _esc_debil(1, 'Momento 1 · Echo el HA al agua (0,100 M)', RO, '1,50', '0,100 M de HA',
+                      ('HA', RO), True, ('A⁻', VE), ('H₃O⁺', C_H3O), [],
+                      ['Ácido débil:', 'le da su H al agua', '(⇌): se rompe x'], ['No sé cuánto es x:', 'me lo va a decir', 'la presión osmótica'])
+
+
+def L03_2():
+    esp = [('HA', RO), ('A⁻', VE), ('HA', RO), ('H₃O⁺', C_H3O), ('A⁻', VE), ('HA', RO), ('H₃O⁺', C_H3O), ('HA', RO)]
+    return _esc_vaso(2, 'Momento 2 · El equilibrio: la membrana nota 0,1316 M', MO, '1,50', 'Π = 3,22 atm → 0,1316 M', esp,
+                     ['Quedan 0,100 − x', 'de HA, x de A⁻', 'y x de H₃O⁺'], ['Sumo las tres:', '0,100 + x = 0,1316', '→ x = 0,0316 M', '(se rompe el 32 %)'])
+
+
+for _k, _f in enumerate((L03_1, L03_2), 1):
+    D[f'P10-3_L{_k}'] = _f
+
+
+def L04_1():
+    return _esc_debil(1, 'Momento 1 · Echo el H₃PO₄ al agua (0,2000 M): la 1.ª ruptura', RO, '1,46', '0,2000 M · pH 1,46',
+                      ('H₃PO₄', C_H3PO4), True, ('H₂PO₄⁻', C_H2PO4), ('H₃O⁺', C_H3O), [],
+                      ['Suelta su 1.er H', '(⇌, Ka1 = 7,1·10⁻³)'], ['Se rompe el 17 %:', 'mucho → 2.º grado', 'x = 0,0343 M'])
+
+
+def L04_2():
+    return _fila4(2, 'Momento 2 · Lo que hay al final: casi todo es H₃PO₄ y H₂PO₄⁻', MO, FOSF4,
+                  ('Ka1 = 7,1·10⁻³', 'Ka2 = 6,3·10⁻⁸', 'Ka3 = 4,2·10⁻¹³'),
+                  (('0,166 M', 40), ('0,0343 M', 20), ('6,3·10⁻⁸ M', 3), ('7,7·10⁻¹⁹ M', 0)),
+                  ['La 2.ª y la 3.ª ruptura casi no pasan (Ka muy pequeñas y el vaso ya está lleno de H₃O⁺):',
+                   'el pH sale SOLO de la 1.ª; [HPO₄²⁻] = Ka2 y el PO₄³⁻ se despeja de la Ka3.'], marca=(30, 300))
+
+
+for _k, _f in enumerate((L04_1, L04_2), 1):
+    D[f'P10-4_L{_k}'] = _f
+
+
 
 D['P10-11'] = P([('Grupo 1: A + B + agua', [('H₂PO₄⁻', 4, 'r'), ('HPO₄²⁻', 5, 'r'), ('Na⁺', 10, 'e')], ['55 + 70 mmol en 500 mL', 'pH 7,30 · Π 15,7 atm']),
                  ('Grupo 2: B + HCl', [('HPO₄²⁻', 9, 'r'), ('H₃O⁺', 4, 'x'), ('Cl⁻', 4, 'e'), ('Na⁺', 9, 'e')], ['125 mmol HPO₄²⁻', '+ 55 mmol HCl']),
