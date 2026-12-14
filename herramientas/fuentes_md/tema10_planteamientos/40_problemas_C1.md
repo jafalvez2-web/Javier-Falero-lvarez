@@ -1720,33 +1720,87 @@ RESULTADO: **a) pH = 9,47 · b) 3,49 mL de HCl 12 M** (el profesor: 9,46 y 3,48 
 
 ### Los detalles del enunciado
 
-- **«500,0 mL de NaH₂PO₄ 0,250 M»**: 125 mmol de H₂PO₄⁻ (pH ≈ 4,7).
-- **«pH 8,0… NaOH 1,00 M o HCl 1,00 M»**: **subir** → NaOH. Par: H₂PO₄⁻/HPO₄²⁻.
-- **«Ka2 = 6,23·10⁻⁸»**: pKa2 = 7,21.
+- **«Se parte de 500,0 mL de una disolución de NaH₂PO₄ 0,250 M»**: el vaso de partida. La sal se rompe entera: NaH₂PO₄ → Na⁺ + **H₂PO₄⁻**. El H₂PO₄⁻ está en medio de la fila del fosfórico (H₃PO₄ → **H₂PO₄⁻** → HPO₄²⁻ → PO₄³⁻): es **anfótero**.
+- **«y se quiere preparar una disolución reguladora de pH 8,0 añadiendo, bien NaOH 1,00 M o HCl 1,00 M»**: una de las dos. Primero miro el pH que tengo.
+- **«¿Qué volumen y qué reactivo hay que añadir?»**: cuál (NaOH o HCl) y cuántos mL.
+- **«Ka1 = 7,52·10⁻³; Ka2 = 6,23·10⁻⁸; Ka3 = 4,5·10⁻¹³»**: me dan Ka; las paso a pKa con pKa = −log Ka:
+  - pKa1 = −log(7,52·10⁻³) = **2,12**
+  - pKa2 = −log(6,23·10⁻⁸) = **7,21**
+  - pKa3 = −log(4,5·10⁻¹³) = **12,35**
 
-**Datos:** 125 mmol H₂PO₄⁻ · pKa2 = 7,21 · NaOH 1,00 M. **Me piden:** reactivo y volumen.
+**Datos:** 500,0 mL de NaH₂PO₄ 0,250 M · NaOH o HCl 1,00 M · pH final 8,0 · pKa 2,12 / 7,21 / 12,35. **Me piden:** qué reactivo y cuántos mL.
 
-**¿Qué pasa? Momento a momento:** H₂PO₄⁻ solo (≈ 4,7) → NaOH lo pasa a HPO₄²⁻ → a pH 8,0 casi todo es HPO₄²⁻ (8,0 > pKa2).
+**Antes de nada: ¿qué pareja va a quedar?**
+
+[[IMG img/t10_P10-37_L1.svg 100%]]
+
+- 2,12 (pKa1) … **7,21 (pKa2)** … **8,0** … 12,35 (pKa3).
+- El 8,0 está **pegado al pKa2**: pareja **H₂PO₄⁻ (ácido) / HPO₄²⁻ (base)**.
+- Empiezo en H₂PO₄⁻ y tengo que pasar una parte a HPO₄²⁻: **quitar un H** (hacia la derecha de la fila) → eso lo hace una **base**: la NaOH.
+
+**Y son DOS momentos:**
+
+| Momento | Qué hago | Cómo |
+|---|---|---|
+| **1** | miro el NaH₂PO₄ solo | anfótero: media de pKa1 y pKa2 → decido NaOH o HCl |
+| **2** | echo NaOH hasta pH 8,0 | tabla en mmol + H-H al revés |
+
+**Lo que vamos a hacer:**
+- Momento 1: los mmol y el pH de partida (①).
+- Momento 2: qué hace la NaOH y la tabla (②), la y con H-H (③), y los mL (④).
+
+[[PLAN
+Momento 1: 125 mmol H₂PO₄⁻ --[① (2,12 + 7,21)/2]--> pH 4,67 < 8,0 --[hay que subir]--> NaOH
+Momento 2: 125 H₂PO₄⁻ + y OH⁻ --[③ y/(125 − y) = 10^0,79]--> y = 108 mmol --[④ ÷ 1,00 M]--> !108 mL de NaOH
+]]
+
+#### 🧪 Momento 1 · El NaH₂PO₄ solo
+
+[[IMG img/t10_P10-37_L2.svg 100%]]
+
+**① Los mmol y el pH.** 500,0 mL · 0,250 M = **125 mmol de H₂PO₄⁻**. Es anfótero: su pH es la media de los dos pKa que lo rodean (el de su izquierda, pKa1, y el de su derecha, pKa2):
+
+$$\text{pH} = \dfrac{2{,}12 + 7{,}21}{2} = \dfrac{9{,}33}{2} = 4{,}67$$
+
+Estoy en 4,67 y quiero 8,0: hay que **subir** → echo **NaOH** (el HCl lo bajaría aún más).
+
+#### 🧪 Momento 2 · Echo la NaOH
+
+[[IMG img/t10_P10-37_L3.svg 100%]]
+
+**② Qué hace la NaOH:** se rompe entera (NaOH → Na⁺ + OH⁻) y cada OH⁻ le **quita un H** a un H₂PO₄⁻, del todo:
 
 **Reacción** H₂PO₄⁻ + OH⁻ → HPO₄²⁻ + H₂O
 
-**Lo que vamos a hacer:** ¿Subir o bajar? (①). H-H para y (②). mL (③).
+La NaOH que echo la llamo **y mmol**:
 
-[[PLAN
-H₂PO₄⁻ (pH 4,7) --[① subir → NaOH]--> 125 − y · y --[② y/(125 − y) = 10^0,79]--> y = 108 mmol --[③ ÷ 1,00 M]--> !108 mL
-]]
+| | H₂PO₄⁻ | OH⁻ (de la NaOH) | HPO₄²⁻ |
+|---|---|---|---|
+| Antes (mmol) | 125 | y | 0 |
+| Reacciona | −y | −y | +y |
+| **Después** | **125 − y** | **0** | **y** |
 
-**① ¿Qué añado?** pH ≈ 4,7 < 8,0 → **NaOH**.
+**③ H-H con pH 8,0 y el pKa2.** Arriba la base (HPO₄²⁻, y), abajo el ácido (H₂PO₄⁻, 125 − y):
 
-**② H-H**
+$$8{,}0 = 7{,}21 + \log\dfrac{y}{125 - y}$$
 
-$$\dfrac{y}{125 - y} = 10^{8{,}0-7{,}21} = 6{,}2 \Rightarrow y = \dfrac{6{,}2\cdot125}{7{,}2} = 108\ \text{mmol}$$
+Despejo la y paso a paso (molde 1 del Paso 3):
+1. Paso el 7,21 restando: log[y/(125 − y)] = 8,0 − 7,21 = **0,79**.
+2. Quito el log: y/(125 − y) = 10⁰·⁷⁹ = **6,17**.
+3. Paso el (125 − y) multiplicando: y = 6,17·(125 − y) = 6,17·125 − 6,17·y = **771 − 6,17·y**.
+4. Junto las y a la izquierda: y + 6,17·y = 771 → **7,17·y = 771**.
+5. Paso el 7,17 dividiendo: y = 771 / 7,17 = **108 mmol de NaOH** (107,6).
 
-**Despeje** (molde 1 del Paso 3, y = r·n/(1 + r)): 6,2 · 125 = 775 → 775/7,2 = **108 mmol**. Comprobación: 108/17 = 6,4 ≈ 6,2 ✓ (redondeo)
+**Compruebo:** se forman **107,6 mmol de HPO₄²⁻** y quedan 125 − 107,6 = **17,4 de H₂PO₄⁻**. 107,6 / 17,4 = 6,18 → log 6,18 = 0,79 → pH = 7,21 + 0,79 = **8,0** ✔.
 
-**③ mL:** **108 mL** de NaOH 1,00 M.
+**¿Tiene sentido?** pH 8,0 está bastante **por encima** del pKa2 → casi todo tiene que ser base (108 de 125) ✔.
 
-RESULTADO: **108 mL de NaOH 1,00 M**
+**④ Los mL:** 108 mmol / 1,00 M = **108 mL de NaOH 1,00 M**.
+
+RESULTADO: **hay que echar NaOH: 108 mL de NaOH 1,00 M**
 
 **Lo que tienes que llevarte:**
 - ⚠️ 8,0 está a 0,8 del pKa2: dentro del intervalo pKa ± 1, pero con poca capacidad frente a bases.
+- **¿NaOH o HCl?** Si el pH pedido es mayor que el que tienes, base (quita H, hacia la derecha de la fila); si es menor, ácido (pone H, hacia la izquierda).
+
+
