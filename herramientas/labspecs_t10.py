@@ -562,7 +562,7 @@ D['P10-5'] = P([('NaHSO₃ 0,050 M', [('HSO₃⁻', 6, 'r'), ('Na⁺', 6, 'e')],
                 ('Anfótero: se queda en medio', [('HSO₃⁻', 6, 'r'), ('Na⁺', 6, 'e'), ('H₃O⁺', 1, 'p'), ('SO₃²⁻', 1, 'p')], ['da un poco y coge un poco', 'pH 4,54'])],
                titulo='P10-5 a) · Bisulfito sódico: un anfótero',
                etiquetas=['2 HSO₃⁻ ⇌|H₂SO₃ + SO₃²⁻'],
-               caja_final=['a) tabla 0,050 − 2x | x | x con K = Ka2/Ka1 → x = [SO₃²⁻] = 1,1·10⁻⁴ M · pH = 4,54',
+               caja_final=['a) pH = (1,89 + 7,20)/2 = 4,54 · [SO₃²⁻] = Ka2 · 0,050 / [H₃O⁺] = 1,1·10⁻⁴ M',
                            'El apartado b) (le echo NaOH) va al final del Tipo C: necesita el tampón.'])
 
 D['P10-5b'] = P([('NaHSO₃ 0,050 M', [('HSO₃⁻', 6, 'r'), ('Na⁺', 6, 'e')], ['5 mmol HSO₃⁻', 'anfótero: pH 4,54']),

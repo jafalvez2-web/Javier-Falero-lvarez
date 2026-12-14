@@ -174,10 +174,10 @@ Así que lo resuelvo como **tres problemas pequeños, uno detrás de otro**. Mí
 
 **Datos:** NaHCO₃ 0,250 M (150,0 mL) · Na₂CO₃ 0,300 M (100,0 mL) · pKa1 = 6,35 · pKa2 = 10,33 (del H₂CO₃). **Me piden:** el pH de los tres vasos.
 
-**Lo que vamos a hacer:** Vaso 1: el NaHCO₃ se rompe (①) y queda un anfótero, que hago como el P10-2 (②). Vaso 2: el Na₂CO₃ se rompe (③) y queda una base débil: tabla con la Kb (④). Vaso 3: miro si reaccionan al mezclarlos (⑤), concentraciones en 250 mL (⑥) y Henderson-Hasselbalch con el pKa2 (⑦).
+**Lo que vamos a hacer:** Vaso 1: el NaHCO₃ se rompe (①) y queda un anfótero: media de los dos pKa (②). Vaso 2: el Na₂CO₃ se rompe (③) y queda una base débil: tabla con la Kb (④). Vaso 3: miro si reaccionan al mezclarlos (⑤), concentraciones en 250 mL (⑥) y Henderson-Hasselbalch con el pKa2 (⑦).
 
 [[PLAN
-Vaso 1: NaHCO₃ 0,250 M --[① se rompe entero]--> HCO₃⁻ 0,250 M --[② anfótero, como el P10-2]--> !pH 8,34
+Vaso 1: NaHCO₃ 0,250 M --[① se rompe entero]--> HCO₃⁻ 0,250 M --[② anfótero: (pKa1 + pKa2)/2]--> !pH 8,34
 Vaso 2: Na₂CO₃ 0,300 M --[③ se rompe entero]--> CO₃²⁻ 0,300 M --[④ base: tabla con Kb = Kw/Ka2]--> !pH 11,90
 Vaso 3: 37,5 mmol HCO₃⁻ + 30,0 mmol CO₃²⁻ --[⑤ no reaccionan · ⑥ ÷ 250 mL]--> 0,150 M y 0,120 M --[⑦ H-H con pKa2]--> !pH 10,23
 ]]
@@ -198,7 +198,15 @@ Ahora lo mismo con números: ① es la escena 1 y ② es la escena 2.
 
 Así que en el vaso hay 0,250 M de Na⁺ (que no hace nada, Paso 4 del Tipo A) y **0,250 M de HCO₃⁻**.
 
-**② El HCO₃⁻ es un anfótero.** Está **en medio** de la fila del carbónico: H₂CO₃ —(Ka1)→ HCO₃⁻ —(Ka2)→ CO₃²⁻. Puede soltar su H (y hacerse CO₃²⁻) o coger uno (y hacerse H₂CO₃). Es exactamente el caso del P10-2, así que lo hago igual (método del profesor, Ejercicio 10.5).
+**② El HCO₃⁻ es un anfótero.** Está **en medio** de la fila del carbónico: H₂CO₃ —(Ka1)→ HCO₃⁻ —(Ka2)→ CO₃²⁻. Puede soltar su H (y hacerse CO₃²⁻) o coger uno (y hacerse H₂CO₃). Es el mismo caso que el P10-2.
+
+**La forma más corta (la del examen): la media de los dos pKa.** Unos HCO₃⁻ dan su H (eso baja el pH) y otros cogen uno (eso lo sube). Se compensan, y el pH se queda **justo a mitad de camino** entre los dos pKa. Es la fórmula de la diapositiva, y el profesor llega a ella al final del Ejercicio 10.5:
+
+$$\text{pH} = \dfrac{\text{p}K_{a1} + \text{p}K_{a2}}{2} = \dfrac{6{,}35 + 10{,}33}{2} = 8{,}34$$
+
+Por el camino se forma un **poquito** de CO₃²⁻ y de H₂CO₃: 0,0025 M de cada uno (es lo que ves en la escena 2). La cuenta está en el recuadro de abajo.
+
+**🔎 Solo si quieres ver de dónde sale la media** (el método completo del profesor, Ejercicio 10.5). En el examen no hace falta: con la línea de arriba basta.
 
 Las Ka (Ka = 10 elevado a menos el pKa): Ka1 = 10⁻⁶·³⁵ = 4,47·10⁻⁷ · Ka2 = 10⁻¹⁰·³³ = 4,68·10⁻¹¹.
 
@@ -227,7 +235,7 @@ Paso el (0,250 − 2x) multiplicando y reparto: 0,0102·0,250 − 0,0102·2x = x
 
 $$[\text{H}_3\text{O}^+] = \dfrac{K_{a1}\cdot[\text{H}_2\text{CO}_3]}{[\text{HCO}_3^-]} = \dfrac{4{,}47\cdot 10^{-7}\cdot 2{,}51\cdot 10^{-3}}{0{,}245} = 4{,}57\cdot 10^{-9}\ \text{M} \;\Rightarrow\; \text{pH} = -\log(4{,}57\cdot 10^{-9}) = 8{,}34$$
 
-**Compruebo con el atajo** (la fórmula de la diapositiva, que sale de esta tabla, P10-2): pH = (6,35 + 10,33)/2 = 8,34 ✔. **En el examen puedes ir directo con esta fórmula.**
+Sale lo mismo que con la media: **pH = 8,34** ✔.
 
 #### 🧪 Vaso 2 · Solo el Na₂CO₃ (otro vaso, empiezo de cero)
 
@@ -543,11 +551,11 @@ RESULTADO: **pH((CH₃CH₂)₃N) = 12,06 · pH((CH₃CH₂)₃NH⁺) = 5,61 · 
 
 **¿Qué pasa? Momento a momento:** el ácido solo suelta un poco de H⁺ (Ka1); el HC₄H₄O₄⁻ solo, anfótero; juntos, **mitad y mitad** de un par → pH = pKa1.
 
-**Lo que vamos a hacer:** Ácido débil con Ka1 (①). Anfótero con la tabla y la x, como en el P10-2 (②). mmol y H-H (③).
+**Lo que vamos a hacer:** Ácido débil con Ka1 (①). Anfótero: media de los dos pKa (②). mmol y H-H (③).
 
 [[PLAN
 H₂C₄H₄O₄ 0,500 M --[① x = √(Ka1·c)]--> !pH 2,3
-HC₄H₄O₄⁻ 0,300 M --[② 2 HC₄H₄O₄⁻ ⇌ H₂C₄H₄O₄ + C₄H₄O₄²⁻, tabla con x]--> !pH 4,9
+HC₄H₄O₄⁻ 0,300 M --[② anfótero: (pKa1 + pKa2)/2]--> !pH 4,9
 150 mmol H₂C₄H₄O₄ + 150 mmol HC₄H₄O₄⁻ --[③ H-H con pKa1]--> !pH mezcla
 ]]
 
@@ -572,6 +580,12 @@ $$x = \sqrt{6{,}3\cdot10^{-5}\cdot0{,}500} = 5{,}6\cdot10^{-3}\ \text{M} \quad\R
 La x es el **[H₃O⁺]**, así que pH = −log x.
 
 **② Hidrogenosuccinato** (anfótero)
+
+**La forma más corta (la del examen): la media de los dos pKa.** El HC₄H₄O₄⁻ es anfótero: unos HC₄H₄O₄⁻ dan su H (eso baja el pH) y otros cogen uno (eso lo sube). Se compensan, y el pH se queda **justo a mitad de camino** entre los dos pKa. Es la fórmula de la diapositiva, y el profesor llega a ella al final del Ejercicio 10.5:
+
+$$\text{pH} = \dfrac{\text{p}K_{a1} + \text{p}K_{a2}}{2} = \dfrac{4{,}2 + 5{,}6}{2} = 4{,}9$$
+
+**🔎 Solo si quieres ver de dónde sale la media** (el método completo del profesor, Ejercicio 10.5). En el examen no hace falta: con la línea de arriba basta.
 
 Las Ka (Ka = 10 elevado a menos el pKa): Ka1 = 10⁻⁴·² = 6,31·10⁻⁵ · Ka2 = 10⁻⁵·⁶ = 2,51·10⁻⁶.
 
@@ -610,7 +624,7 @@ Saco el H₃O⁺ de la Ka1, que ya tiene todo menos él (Ka1 = [HC₄H₄O₄⁻
 
 $$[\text{H}_3\text{O}^+] = \dfrac{K_{a1}\cdot[\text{H}_{2}\text{C}_{4}\text{H}_{4}\text{O}_{4}]}{[\text{HC}_{4}\text{H}_{4}\text{O}_{4}^{-}]} = \dfrac{6{,}31\cdot 10^{-5}\cdot 0{,}0428}{0{,}214} = 1{,}26\cdot 10^{-5}\ \text{M} \;\Rightarrow\; \text{pH} = 4{,}90$$
 
-**Compruebo con la fórmula de la diapositiva:** pH = (pKa1 + pKa2)/2 = (4,2 + 5,6)/2 = 4,9 ✔. La fórmula es el atajo de esta tabla: en el examen puedes usarla directamente.
+Sale lo mismo que con la media: **pH = 4,9** ✔.
 
 **③ Mezcla:** 300 · 0,500 = 150 mmol de H₂C₄H₄O₄ (ácido) y 500 · 0,300 = 150 mmol de HC₄H₄O₄⁻ (base)
 
@@ -1044,12 +1058,12 @@ RESULTADO: **pH(HCOOH) = 2,52 · pH(HCOONa) = 8,26 · pH(mezcla) = 3,63 · 5,8 m
 
 **¿Qué pasa? Momento a momento:** el H₃PO₄ solo es un ácido débil (Ka1, segundo grado); el KH₂PO₄ solo, un anfótero; juntos no reaccionan → tampón H₃PO₄/H₂PO₄⁻.
 
-**Lo que vamos a hacer:** Concentraciones (①). pH del H₃PO₄ (②) y del KH₂PO₄, con la tabla y la x como en el P10-2 (③). Mezcla con H-H (④). Disociación, cada especie y Π (⑤).
+**Lo que vamos a hacer:** Concentraciones (①). pH del H₃PO₄ (②) y del KH₂PO₄, anfótero: media de los dos pKa (③). Mezcla con H-H (④). Disociación, cada especie y Π (⑤).
 
 [[PLAN
 g, densidad, riqueza --[① c]--> 0,441 M y 0,326 M
 H₃PO₄ 0,326 M --[② 2.º grado con Ka1]--> !pH 1,34
-H₂PO₄⁻ 0,441 M --[③ 2 H₂PO₄⁻ ⇌ H₃PO₄ + HPO₄²⁻, tabla con x]--> !pH 4,67
+H₂PO₄⁻ 0,441 M --[③ anfótero: (pKa1 + pKa2)/2]--> !pH 4,67
 mezcla 0,163 + 0,220 M --[④ H-H pKa1]--> !pH 2,25 --[⑤ K⁺ + H₂PO₄⁻ + H₃PO₄, × R·T]--> !Π
 ]]
 
@@ -1078,6 +1092,12 @@ $$x = \dfrac{-7{,}5\cdot10^{-3} + \sqrt{(7{,}5\cdot10^{-3})^2 + 4\cdot7{,}5\cdot
 La x es el **[H₃O⁺]**, así que pH = −log x.
 
 **③ KH₂PO₄ solo** (anfótero; KH₂PO₄ → K⁺ + H₂PO₄⁻, y el K⁺ no hace nada. Aquí el «H₂A» es el H₃PO₄ y el «A²⁻» el HPO₄²⁻: el H₂PO₄⁻ está entre la 1.ª y la 2.ª pérdida)
+
+**La forma más corta (la del examen): la media de los dos pKa.** El H₂PO₄⁻ es anfótero: unos H₂PO₄⁻ dan su H (eso baja el pH) y otros cogen uno (eso lo sube). Se compensan, y el pH se queda **justo a mitad de camino** entre los dos pKa. Es la fórmula de la diapositiva, y el profesor llega a ella al final del Ejercicio 10.5:
+
+$$\text{pH} = \dfrac{\text{p}K_{a1} + \text{p}K_{a2}}{2} = \dfrac{2{,}12 + 7{,}21}{2} = 4{,}67$$
+
+**🔎 Solo si quieres ver de dónde sale la media** (el método completo del profesor, Ejercicio 10.5). En el examen no hace falta: con la línea de arriba basta.
 
 Las Ka (Ka = 10 elevado a menos el pKa): Ka1 = 10⁻²·¹² = 7,59·10⁻³ · Ka2 = 10⁻⁷·²¹ = 6,17·10⁻⁸.
 
@@ -1116,7 +1136,7 @@ Saco el H₃O⁺ de la Ka1, que ya tiene todo menos él (Ka1 = [H₂PO₄⁻]·[
 
 $$[\text{H}_3\text{O}^+] = \dfrac{K_{a1}\cdot[\text{H}_{3}\text{PO}_{4}]}{[\text{H}_{2}\text{PO}_{4}^{-}]} = \dfrac{7{,}59\cdot 10^{-3}\cdot 1{,}25\cdot 10^{-3}}{0{,}438} = 2{,}16\cdot 10^{-5}\ \text{M} \;\Rightarrow\; \text{pH} = 4{,}67$$
 
-**Compruebo con la fórmula de la diapositiva:** pH = (pKa1 + pKa2)/2 = (2,12 + 7,21)/2 = 4,67 ✔. La fórmula es el atajo de esta tabla: en el examen puedes usarla directamente.
+Sale lo mismo que con la media: **pH = 4,67** ✔.
 
 **④ Mezcla** (250 + 250 = 500 mL: los mismos moles en el doble de volumen, así que las concentraciones se dividen entre 2: 0,326/2 = 0,163 M de H₃PO₄ y 0,441/2 = 0,220 M de H₂PO₄⁻)
 

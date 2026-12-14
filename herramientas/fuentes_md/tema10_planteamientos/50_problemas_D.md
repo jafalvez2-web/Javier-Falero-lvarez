@@ -140,7 +140,7 @@ cada V --[③ tabla de mmol]--> ¿qué queda? --[④ fórmula del momento]--> !p
 
 [[PLAN
 12,5 mmol --[① ÷ 0,400]--> V_eq 31,25 mL --[② √(Ka1·c)]--> !① 2,56
-15,6 · 31,25 · 46,9 mL --[③ pKa1 · tabla del anfótero · pKa2]--> !② 4,2 · ③ 4,9 · ④ 5,6
+15,6 · 31,25 · 46,9 mL --[③ pKa1 · media de los pKa · pKa2]--> !② 4,2 · ③ 4,9 · ④ 5,6
 C₄H₄O₄²⁻ 12,5 mmol / 162,5 mL --[④ Kb = Kw/Ka2]--> !⑤ 9,24
 ]]
 
@@ -168,7 +168,13 @@ La x es el **[H₃O⁺]**, así que pH = −log x.
 
 **③ Los tres del medio.** Las dos semiequivalencias son tampones mitad y mitad: ② pH = pKa1 = **4,2** · ④ pH = pKa2 = **5,6**.
 
-El ③ (1.ª equivalencia, 31,25 mL) es el anfótero solo: 12,5 mmol de HC₄H₄O₄⁻ en 100 + 31,25 = 131,25 mL → c = 12,5/131,25 = **0,0952 M**. Con la tabla y la x, como en el P10-2:
+El ③ (1.ª equivalencia, 31,25 mL) es el anfótero solo: 12,5 mmol de HC₄H₄O₄⁻ en 100 + 31,25 = 131,25 mL → c = 12,5/131,25 = **0,0952 M**.
+
+**La forma más corta (la del examen): la media de los dos pKa.** El HC₄H₄O₄⁻ es anfótero: unos HC₄H₄O₄⁻ dan su H (eso baja el pH) y otros cogen uno (eso lo sube). Se compensan, y el pH se queda **justo a mitad de camino** entre los dos pKa. Es la fórmula de la diapositiva, y el profesor llega a ella al final del Ejercicio 10.5:
+
+$$\text{pH} = \dfrac{\text{p}K_{a1} + \text{p}K_{a2}}{2} = \dfrac{4{,}2 + 5{,}6}{2} = 4{,}9$$
+
+**🔎 Solo si quieres ver de dónde sale la media** (el método completo del profesor, Ejercicio 10.5). En el examen no hace falta: con la línea de arriba basta.
 
 Las Ka (Ka = 10 elevado a menos el pKa): Ka1 = 10⁻⁴·² = 6,31·10⁻⁵ · Ka2 = 10⁻⁵·⁶ = 2,51·10⁻⁶.
 
@@ -207,7 +213,7 @@ Saco el H₃O⁺ de la Ka1, que ya tiene todo menos él (Ka1 = [HC₄H₄O₄⁻
 
 $$[\text{H}_3\text{O}^+] = \dfrac{K_{a1}\cdot[\text{H}_{2}\text{C}_{4}\text{H}_{4}\text{O}_{4}]}{[\text{HC}_{4}\text{H}_{4}\text{O}_{4}^{-}]} = \dfrac{6{,}31\cdot 10^{-5}\cdot 0{,}0136}{0{,}0681} = 1{,}26\cdot 10^{-5}\ \text{M} \;\Rightarrow\; \text{pH} = 4{,}90$$
 
-**Compruebo con la fórmula de la diapositiva:** pH = (pKa1 + pKa2)/2 = (4,2 + 5,6)/2 = **4,9** ✔. La fórmula es el atajo de esta tabla: en el examen puedes usarla directamente.
+Sale lo mismo que con la media: **pH = 4,9** ✔.
 
 **④ 2.ª equivalencia** ([C₄H₄O₄²⁻] = 12,5/162,5 = 0,0769 M; Kb = 10⁻¹⁴/10⁻⁵·⁶ = 4,0·10⁻⁹)
 
@@ -387,13 +393,19 @@ RESULTADO: **a) 1,34 (exceso de HCl; el profesor, 1,35) · b) 2,13 (equivalencia
 **Lo que vamos a hacer:** Anfótero (①). Tampón 2 (②). Tampón 3 (③). Exceso (④).
 
 [[PLAN
-0 mL --[① tabla del anfótero (2 H₂PO₄⁻ ⇌ H₃PO₄ + HPO₄²⁻)]--> !4,67
+0 mL --[① anfótero: (pKa1 + pKa2)/2]--> !4,67
 10 mL: 11 · 10 --[② H-H pKa2]--> !7,16
 30 mL: 12 · 9 --[③ H-H pKa3]--> !12,25
 50 mL: 8 mmol OH⁻ / 150 mL --[④]--> !12,73
 ]]
 
-**① 0 mL:** H₂PO₄⁻ solo, 0,210 M (anfótero, entre la 1.ª y la 2.ª pérdida del H₃PO₄). Con la tabla y la x, como en el P10-2:
+**① 0 mL:** H₂PO₄⁻ solo, 0,210 M (anfótero, entre la 1.ª y la 2.ª pérdida del H₃PO₄).
+
+**La forma más corta (la del examen): la media de los dos pKa.** El H₂PO₄⁻ es anfótero: unos H₂PO₄⁻ dan su H (eso baja el pH) y otros cogen uno (eso lo sube). Se compensan, y el pH se queda **justo a mitad de camino** entre los dos pKa. Es la fórmula de la diapositiva, y el profesor llega a ella al final del Ejercicio 10.5:
+
+$$\text{pH} = \dfrac{\text{p}K_{a1} + \text{p}K_{a2}}{2} = \dfrac{2{,}15 + 7{,}20}{2} = 4{,}67$$
+
+**🔎 Solo si quieres ver de dónde sale la media** (el método completo del profesor, Ejercicio 10.5). En el examen no hace falta: con la línea de arriba basta.
 
 Lo hago como el profesor (Ejercicio 10.5) y como en el P10-2: escribo lo que hace el H₂PO₄⁻ con el agua y lo sumo. Lo que sale a los dos lados (H₂O, H₃O⁺ y OH⁻) se tacha, y las K se multiplican:
 
@@ -430,7 +442,7 @@ Saco el H₃O⁺ de la Ka1, que ya tiene todo menos él (Ka1 = [H₂PO₄⁻]·[
 
 $$[\text{H}_3\text{O}^+] = \dfrac{K_{a1}\cdot[\text{H}_{3}\text{PO}_{4}]}{[\text{H}_{2}\text{PO}_{4}^{-}]} = \dfrac{7{,}10\cdot 10^{-3}\cdot 6{,}22\cdot 10^{-4}}{0{,}209} = 2{,}11\cdot 10^{-5}\ \text{M} \;\Rightarrow\; \text{pH} = 4{,}67$$
 
-**Compruebo con la fórmula de la diapositiva:** pH = (pKa1 + pKa2)/2 = (2,15 + 7,20)/2 = **4,67** ✔. La fórmula es el atajo de esta tabla: en el examen puedes usarla directamente.
+Sale lo mismo que con la media: **pH = 4,67** ✔.
 
 **② 10 mL:** entran 10 mmol de OH⁻ → 10 de los 21 H₂PO₄⁻ pasan a HPO₄²⁻ → quedan 11 H₂PO₄⁻ (ácido) y 10 HPO₄²⁻ (base) → 7,20 + log (10/11) = **7,16**.
 
