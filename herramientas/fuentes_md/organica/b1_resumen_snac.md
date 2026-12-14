@@ -48,6 +48,7 @@
 | R′R″NH | **Amida N,N-disustituida** R–CO–NR′R″ | R′R″NH₂⁺Cl⁻ |
 | H₂O | **Ácido** R–COOH | HCl |
 | OH⁻ / H₂O | **Carboxilato** R–COO⁻ | Cl⁻ |
+| Enolato de un éster (C⁻), hecho con NaOH (clase, S4-18 a) | **β-cetoéster** R–CO–CH₂–COOR′ (enlace C–C nuevo) | Cl⁻ (NaCl) |
 
 #### Anhídrido R–CO–O–CO–R: muy reactivo, se usa mucho en farmacia (diap. 5, 7)
 

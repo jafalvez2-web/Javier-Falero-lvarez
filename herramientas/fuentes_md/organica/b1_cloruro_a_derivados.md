@@ -63,12 +63,26 @@
 
 [[IMG img/org1_cl_hidroxido.svg 100%]]
 
+#### Enolato (C⁻) → β-cetoéster (ejemplo de clase: Serie 4, 18 a)
+
+<div class="nota" markdown="1">
+
+- **Hecho así en clase.** El nucleófilo es un **carbono**: el **enolato** de un éster. Se forma cuando una base (**NaOH**) le quita un **H del C α**.
+- Después es una **SNAc normal** sobre el cloruro de ácido: ataque → intermedio tetraédrico → **sale Cl⁻**.
+- Como el nucleófilo es un C, se forma un **enlace C–C nuevo**. Así se alarga la cadena: acetato de etilo + cloruro de acetilo → **acetoacetato de etilo**.
+- No hay Int. prot. al final: el nucleófilo ya entra con carga (−), como el OH⁻ o el carboxilato.
+
+</div>
+
+[[IMG img/org_18a_profe.svg 100%]]
+
 ## 4. Resumen
 
 | Paso | Qué pasa | Flechas |
 |---|---|---|
 | 1) Ataque | El par del Nu ataca al C; los electrones π del C=O suben al O | par del Nu → C · π C=O → O |
 | 2) Sale Cl⁻ | El O⁻ vuelve a formar el C=O y expulsa al Cl⁻ | par del O⁻ → C–O · C–Cl → Cl |
+| (Nu = enolato) Paso previo | La base quita un H del C α y se forma el C⁻ | par de la base → H · enlace C–H → C |
 | 3) Int. prot. (solo Nu neutro) | La base quita el H⁺ del Nu⁺ | par de la base → H · enlace Nu–H → Nu |
 
 <div class="aviso" markdown="1">
