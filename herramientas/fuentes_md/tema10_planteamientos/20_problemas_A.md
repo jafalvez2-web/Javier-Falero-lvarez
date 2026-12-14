@@ -445,11 +445,13 @@ $$\text{pH} = \dfrac{1{,}25 + 4{,}27}{2} = \dfrac{5{,}52}{2} = 2{,}76$$
 
 **¿Para qué quiero las concentraciones?** La Π (presión osmótica, P10-1 y Tema 8) depende de **cuántas partículas disueltas hay por litro**, sean del tipo que sean: un Na⁺ empuja igual que un HC₂O₄⁻. Por eso necesito **c_total** = la suma de las concentraciones de **todas** las especies disueltas. El agua no cuenta: es el disolvente, no algo disuelto en ella.
 
-**Paso A · Lo que hay al acabar la reacción con la NaOH (momento 3).** Son mmol sueltos en 200,0 mL; para pasar a M divido entre el volumen (mmol/mL = mol/L = M):
+**Paso A · Lo que hay JUSTO al acabar la reacción con la NaOH, ANTES de que el anfótero se mueva.** Es el **punto de partida** (como la «c» del principio en la tabla de un ácido débil, Paso 2: luego se le resta lo que se mueve). Son mmol sueltos en 200,0 mL; para pasar a M divido entre el volumen (mmol/mL = mol/L = M):
 
 $$[\text{Na}^+] = \dfrac{50{,}0\ \text{mmol}}{200{,}0\ \text{mL}} = 0{,}250\ \text{M} \qquad [\text{HC}_2\text{O}_4^-] = \dfrac{50{,}0\ \text{mmol}}{200{,}0\ \text{mL}} = 0{,}250\ \text{M}$$
 
 No hay que «disolver» nada otra vez: ya están en el agua; solo los reparto en el volumen.
+
+**Ojo: el 0,250 M del HC₂O₄⁻ NO es el final.** Es lo que hay al principio, antes del equilibrio. En el Paso B el HC₂O₄⁻ pierde una parte (unos sueltan su H, otros cogen uno) y baja un poco. El Na⁺ sí se queda en 0,250 M para siempre, porque no hace nada.
 
 **Paso B · Ahora entra el último equilibrio (el del anfótero), y sí hay que tenerlo en cuenta.** El HC₂O₄⁻ no se queda quieto: un poquito hace de ácido y otro poquito de base (las dos reacciones de arriba):
 
@@ -516,6 +518,17 @@ Esos 106 son los 0,250 M de oxalato. Los reparto como una tarta cortada en 106 t
 | H₂C₂O₄ | 0,250 · 3/106 = **0,007** | el anfótero haciendo de base |
 | C₂O₄²⁻ | 0,250 · 3/106 = **0,007** | el anfótero haciendo de ácido |
 | H₃O⁺ | **0,0017** | sale del pH |
+
+**Y aquí ves lo que perdió el HC₂O₄⁻**, como en una tabla de equilibrio:
+
+| | HC₂O₄⁻ (M) |
+|---|---|
+| Al principio (Paso A) | 0,250 |
+| Los que sueltan su H (→ C₂O₄²⁻) | −0,007 |
+| Los que cogen un H⁺ (→ H₂C₂O₄) | −0,007 |
+| **En el equilibrio** | **0,236** |
+
+O sea: empieza en 0,250 y **acaba en 0,236**. Lo que pierde no desaparece: se convierte en 0,007 de C₂O₄²⁻ y 0,007 de H₂C₂O₄.
 
 Los números son aproximados (el pH 2,76 sale de la fórmula del anfótero, que ya es aproximada), pero sirven para ver lo que importa: el equilibrio mueve **poquito** (6 de cada 106).
 
