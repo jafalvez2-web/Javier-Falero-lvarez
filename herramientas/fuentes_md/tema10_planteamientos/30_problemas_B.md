@@ -170,7 +170,9 @@ El problema pregunta **tres** pH, y cada uno es **un vaso diferente**. Lo que pa
 
 Así que lo resuelvo como **tres problemas pequeños, uno detrás de otro**. Míralos en el dibujo de arriba: los dos primeros vasos son los de la izquierda, y el tercero es la mezcla.
 
-**Ojo con el CO₃²⁻, que es lo que lía:** en el vaso 1 va a salir un **poquito** de CO₃²⁻ (2,5·10⁻³ M), que **fabrica** el bicarbonato él solo. En el vaso 2 el CO₃²⁻ lo **echas tú** con el Na₂CO₃ (0,300 M, cien veces más). Son dos cosas distintas en dos vasos distintos: no es que se calcule «otra vez».
+**Ojo con el CO₃²⁻, que es lo que lía:** en el vaso 1 va a salir un **poquito** de CO₃²⁻ (2,5·10⁻³ M), que **fabrica** el bicarbonato él solo. En el vaso 2 el CO₃²⁻ lo **echas tú** con el Na₂CO₃ (0,300 M, 120 veces más). Míralo:
+
+[[IMG img/t10_P10-10_lio.svg 100%]] Son dos cosas distintas en dos vasos distintos: no es que se calcule «otra vez».
 
 **Datos:** NaHCO₃ 0,250 M (150,0 mL) · Na₂CO₃ 0,300 M (100,0 mL) · pKa1 = 6,35 · pKa2 = 10,33 (del H₂CO₃). **Me piden:** el pH de los tres vasos.
 
@@ -183,6 +185,10 @@ Vaso 3: 37,5 mmol HCO₃⁻ + 30,0 mmol CO₃²⁻ --[⑤ no reaccionan · ⑥ �
 ]]
 
 #### 🧪 Vaso 1 · Solo el NaHCO₃
+
+**Primero, en dibujos** (cuatro viñetas, de izquierda a derecha). Debajo vienen las mismas cuatro cosas con números.
+
+[[IMG img/t10_P10-10_v1.svg 100%]]
 
 **① Qué hay en el vaso.** El NaHCO₃ es una **sal**: en cuanto toca el agua se rompe entera (→) en sus dos iones:
 
@@ -223,6 +229,10 @@ $$[\text{H}_3\text{O}^+] = \dfrac{K_{a1}\cdot[\text{H}_2\text{CO}_3]}{[\text{HCO
 
 #### 🧪 Vaso 2 · Solo el Na₂CO₃ (otro vaso, empiezo de cero)
 
+**Primero, en dibujos.** Fíjate en que es la misma historia que el vaso 1, pero el protagonista está en la punta de la fila y no en medio.
+
+[[IMG img/t10_P10-10_v2.svg 100%]]
+
 **③ Qué hay en el vaso.** El Na₂CO₃ también es una **sal**: se rompe entera, y como lleva **dos** Na, suelta dos Na⁺ por cada CO₃²⁻:
 
 **Reacción** Na₂CO₃ → 2 Na⁺ + CO₃²⁻
@@ -260,6 +270,10 @@ $$x = \dfrac{-2{,}14\cdot10^{-4} + \sqrt{(2{,}14\cdot10^{-4})^2 + 4\cdot 6{,}42\
 $$\text{pOH} = -\log(7{,}90\cdot 10^{-3}) = 2{,}10 \qquad \text{pH} = 14 - 2{,}10 = 11{,}90$$
 
 #### 🧪 Vaso 3 · Echo los dos vasos juntos
+
+**Primero, en dibujos.**
+
+[[IMG img/t10_P10-10_v3.svg 100%]]
 
 **⑤ Momento a momento: ¿reaccionan al juntarlos?** Ahora en el mismo vaso hay HCO₃⁻ (del vaso 1) y CO₃²⁻ (del vaso 2). Lo único que podrían hacer es pasarse un H: el CO₃²⁻ le quita el H a un HCO₃⁻:
 
@@ -303,6 +317,10 @@ $$x = [\text{H}_3\text{O}^+] = \dfrac{4{,}68\cdot 10^{-11}\cdot 0{,}150}{0{,}120
 **Y con Henderson-Hasselbalch** (que es esto mismo con −log, Paso 2 del Tipo B) sale igual y más rápido: pH = pKa2 + log([CO₃²⁻]/[HCO₃⁻]) = 10,33 + log(0,120/0,150) = 10,33 − 0,10 = **10,23** ✔. Como las dos están en los mismos 250 mL, puedes poner directamente los mmol: log(30,0/37,5) da lo mismo. **En el examen, ve directo con Henderson-Hasselbalch.**
 
 **¿Tiene sentido?** Sí: hay algo más de ácido (HCO₃⁻, 37,5) que de base (CO₃²⁻, 30,0), así que el pH queda un poco por debajo del pKa2 (10,33).
+
+**Los tres resultados, juntos en la regla del pH.** Así ves por qué cada uno cae donde cae:
+
+[[IMG img/t10_P10-10_ph.svg 100%]]
 
 RESULTADO: **vaso 1 (NaHCO₃): pH 8,34 · vaso 2 (Na₂CO₃): pH 11,90 · vaso 3 (mezcla): pH 10,23**
 
