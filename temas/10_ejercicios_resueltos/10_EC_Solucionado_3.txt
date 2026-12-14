@@ -1,0 +1,51 @@
+Ejercicio 10.3 
+¿Cuál es el pH de una disolución de cianuro sódico acuoso 0,50 M (Ka(HCN) = 6,2  10-10)? 
+ 
+Se trata de una disolución de una sal de ácido débil y base fuerte, por lo que debe dar hidrólisis y un 
+pH básico: 
+ 
+NaCN → Na+ + CN- 
+ 
+CN- + H2O  HCN + OH- 
+ 
+𝐾𝑏 =
+[𝐻𝐶𝑁][𝑂𝐻−]
+[𝐶𝑁−]
+= 𝐾𝑊
+𝐾𝑎
+= 1,0 × 10−14
+6,2 × 10−10 = 1,6 × 10−5 
+ 
+En el equilibrio: 
+ 
+CN- 
+HCN 
+OH- 
+Inicio 
+0,50 
+0 
+0 
+Cambio 
+-x 
++x 
++x 
+Equilibrio 
+0,5-x 
+x 
+x 
+ 
+Se puede aproximar 0,50 – x ≅ 0,50, ya que 0,50 > 100 · Kb 
+ 
+𝐾𝑏 =
+[𝐻𝐶𝑁][𝑂𝐻−]
+[𝐶𝑁−]
+= 𝑥2
+0,50 = 1,6 × 10−5 
+ 
+x = 2,8  10-3 M = [OH-]  pOH = -log [OH-] = 2,55 
+ 
+pH = 14,00 – pOH = 14 - 2,55 = 11,45 
+ 
+ 
+ 
+ 

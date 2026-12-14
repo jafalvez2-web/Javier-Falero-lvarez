@@ -1,0 +1,106 @@
+Ejercicio 10.4 
+¿Cuál es el pH de una disolución de cianuro amónico acuoso 0,50 M  
+(Ka(HCN) = 6,2  10-10 , Kb(NH3) = 1,8  10-5)? 
+Ahora se trata de una sal de ácido débil y base débil. El pH debe ser básico, ya que Kb > Ka: 
+NH4CN  NH4+ + CN- 
+ 
+NH4+ + H2O  NH3 + H3O+  
+K1 = KW/Kb = [NH3][H3O+]/[NH4+] 
+CN- + H2O  HCN + OH- 
+K2 = KW/Ka = [HCN][OH-]/[CN-] 
+H3O+ + OH-  H2O + H2O 
+K3 = 1/KW = 1/([H3O+][OH-]) 
+--------------------------------------- 
+NH4+ + CN-  NH3 + HCN 
+𝐾 = 𝐾1 · 𝐾2 · 𝐾3 =
+𝐾𝑤
+𝐾𝑎·𝐾𝑏 =
+[𝑁𝐻3][𝐻𝐶𝑁]
+[𝑁𝐻4
++][𝐶𝑁−] =
+1,0×10−14
+6,2×10−10·1,8×10−5 = 
+ 
+K = 9,0  10-1  
+ 
+En el equilibrio: 
+ 
+NH4+ 
+CN- 
+NH3 
+HCN 
+Inicio 
+0,50 
+0,50 
+0 
+0 
+Cambio 
+-x 
+-x 
++x 
++x 
+Equilibrio 
+0,50-x 
+0,50-x 
+x 
+x 
+ 
+Aquí no se puede aproximar 0,5-x ≅ 0,5 porque no se cumple que 100 · K < 0,5. 
+ 
+ 
+𝐾 = 9,0 × 10−1 =
+[𝑁𝐻3][𝐻𝐶𝑁]
+[𝑁𝐻4
++][𝐶𝑁−] =
+𝑥2
+(0,50 −𝑥)2 
+ 
+x = 0,24 M, por lo que [NH3] = [HCN] = 0,24 M y [NH4+] = [CN-] = 0,50 - 0,24 = 0,26 M 
+ 
+Se debe cumplir cualquier equilibrio que se dé en esa disolución. Como sabemos [CN-] y [HCN], 
+podemos determinar [H3O+] a partir de la constante del ácido: 
+ 
+HCN + H2O  CN- + H3O+ 
+ 
+𝐾𝑎= [𝐶𝑁−][𝐻3𝑂+]
+[𝐻𝐶𝑁]
+→[𝐻3𝑂+] = 𝐾𝑎· [𝐻𝐶𝑁]
+[𝐶𝑁−] = 6,2 × 10−10 · 0,24
+0,26 = 5,7 × 10−10𝑀 
+ 
+pH = -log [H3O+] = 9,2 
+ 
+Si se trabaja en condiciones generales, sin poner números: 
+𝐾 =
+𝐾𝑊
+𝐾𝑎· 𝐾𝑏
+=
+[𝑁𝐻3][𝐻𝐶𝑁]
+[𝑁𝐻4
++][𝐶𝑁−] =
+𝑥2
+(𝑀−𝑥)2 ≅𝑥2
+𝑀2 →𝑥= 𝑀√𝐾𝑊
+𝐾𝑎· 𝐾𝑏
+= [𝐶𝑁−] 
+ 
+Sustituyendo en el equilibrio del ácido: 
+ 
+𝐾𝑎=
+[𝐶𝑁−][𝐻3𝑂+]
+[𝐻𝐶𝑁]
+→[𝐻3𝑂+] = 𝐾𝑎·
+[𝐶𝑁−]
+[𝐻𝐶𝑁] = 𝐾𝑎·
+𝑀√𝐾𝑊
+𝐾𝑎· 𝐾𝑏
+𝑀
+= √𝐾𝑊· 𝐾𝑎
+𝐾𝑏
+ 
+ 
+Aplicando –log: 
+-log [H3O+] = pH = -log (KW·Ka/Kb)1/2 = 1/2·(-log Kw - log Ka +log Kb)=(pKW + pKa - pKb)/2 
+ 
+ 
+ 

@@ -1,0 +1,95 @@
+Ejercicio 10.5 
+¿Cuál es el pH de una disolución de bicarbonato sódico 0,60 M?  
+(pKa1 = 6,5 ; pKa2 = 12,3)? 
+ 
+Inicialmente, el NaHCO3 es un electrolito fuerte y va a dar Na+ y HCO3-. 
+Este HCO3- puede dar dos reacciones: 
+ 
+HCO3- + H2O  CO32- + H3O+ (Ka2) 
+HCO3- + H2O  H2CO3 + OH- (hidrólisis Kb = Kw/Ka1) 
+ 
+Podemos hacer como el ejercicio anterior, sumando además la inversa de la autoionización del agua: 
+HCO3- + H2O  CO32- + H3O+ (Ka2) 
+HCO3- + H2O  H2CO3 + OH- (hidrólisis Kb = Kw/Ka1) 
+H3O+ + OH-  H2O + H2O (K = 1/Kw) 
+------------------------------------------------------------------ 
+2 HCO3-  H2CO3 + CO32- (K = Ka2 · Kw/Ka1 · 1/Kw = Ka2/Ka1) 
+ 
+Aplicamos esta constante y esta reacción para resolver el equilibrio: 
+ 
+ 
+HCO3- 
+H2CO3 
+CO32- 
+Inicio 
+0,60 
+0 
+0 
+Cambio 
+-2x 
++x 
++x 
+Equilibrio 
+0,60-2x 
+x 
+x 
+ 
+𝐾= [𝐻2𝐶𝑂3][𝐶𝑂3
+2−]
+[𝐻𝐶𝑂3
+−]2
+=
+𝑥2
+(0,6 −2𝑥)2 = 𝐾𝑎2
+𝐾𝑎1
+= 1,58 × 10−6 
+ 
+Despejando x = 7,56  10-4 M = [CO32-] = [H2CO3] 
+ 
+La concentración de H3O+ la podemos obtener a partir de cualquiera de las constantes de acidez: 
+ 
+𝐾𝑎1 = [𝐻𝐶𝑂3
+−][𝐻3𝑂+]
+[𝐻2𝐶𝑂3]
+→[𝐻3𝑂+] = [𝐻2𝐶𝑂3]𝐾𝑎1
+[𝐻𝐶𝑂3
+−]
+= 7,56 × 10−4 · 10−6,5
+0,6
+= 3,98 × 10−10𝑀 
+ 
+pH = 9,40 
+ 
+Podemos resolver el problema de una manear general suponiendo una concentración M en lugar de 
+0,6. Si suponemos que x ≪ M → M-2x ≅ M 
+ 
+𝐾= [𝐻2𝐶𝑂3][𝐶𝑂3
+2−]
+[𝐻𝐶𝑂3
+−]2
+=
+𝑥2
+(𝑀−2𝑥)2 ≅𝑥2
+𝑀2 = 𝐾𝑎2
+𝐾𝑎1
+→𝑥= 𝑀√𝐾𝑎2
+𝐾𝑎1
+= [𝐶𝑂3
+2−] = [𝐻2𝐶𝑂3] 
+ 
+𝐾𝑎1 =
+[𝐻𝐶𝑂3
+−][𝐻3𝑂+]
+[𝐻2𝐶𝑂3]
+→[𝐻3𝑂+] =
+[𝐻2𝐶𝑂3]𝐾𝑎1
+[𝐻𝐶𝑂3
+−]
+= 𝑀√𝐾𝑎2/𝐾𝑎1 · 𝐾𝑎1
+𝑀
+= √𝐾𝑎1 · 𝐾𝑎2 
+ 
+pH = −log (√𝐾𝑎1 · 𝐾𝑎2) = 1
+2 · (𝑝𝐾𝑎1 + 𝑝𝐾𝑎2) 
+ 
+ 

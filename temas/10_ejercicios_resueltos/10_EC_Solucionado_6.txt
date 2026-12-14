@@ -1,0 +1,31 @@
+Ejercicio 10.6 
+¿Qué masa de acetato sódico debe disolverse en 0,300 L de ácido acético 0,25 M para obtener 
+una disolución de pH = 5,09? (Supón que el volumen de la disolución se mantiene constante). 
+M(CH3COONa) = 82,03 g/mol). 
+ 
+CH3COOH + H2O  CH3COO- + H3O+ (Ka = 1,8  10-5, pKa = 4,74) 
+ 
+Como el pH que se pide es próximo al pKa y las concentraciones son elevadas, podemos considerar 
+que [CH3COOH] = [CH3COOH]0 = 0,25 M y [CH3COO-] = [CH3COO-]0 
+ 
+𝐾𝑎= [𝐶𝐻3𝐶𝑂𝑂−][𝐻3𝑂+]
+[𝐶𝐻3𝐶𝑂𝑂𝐻]
+→[𝐻3𝑂+] = 𝐾𝑎· [𝐶𝐻3𝐶𝑂𝑂𝐻]
+[𝐶𝐻3𝐶𝑂𝑂−] ≅𝐾𝑎· [𝐶𝐻3𝐶𝑂𝑂𝐻]0
+[𝐶𝐻3𝐶𝑂𝑂−]0
+ 
+ 
+[𝐶𝐻3𝐶𝑂𝑂−]0 = 𝐾𝑎· [𝐶𝐻3𝐶𝑂𝑂𝐻]0
+[𝐻3𝑂+]
+= 1,8 × 10−5 · 0,25
+10−5,09
+= 0,55 𝑀 
+ 
+0,55 𝑚𝑜𝑙 𝑎𝑐𝑒𝑡𝑎𝑡𝑜
+𝑙
+· 0,300 𝑙· 82,03 𝑔 𝑎𝑐𝑒𝑡𝑎𝑡𝑜
+1 𝑚𝑜𝑙
+= 14 𝑔 𝑑𝑒 𝑎𝑐𝑒𝑡𝑎𝑡𝑜 𝑠ó𝑑𝑖𝑐𝑜 
+ 
+ 
+ 

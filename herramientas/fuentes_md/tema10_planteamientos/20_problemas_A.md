@@ -211,7 +211,7 @@ $$K_{a2} = \dfrac{[\text{A}^{2-}]\cdot[\text{H}_3\text{O}^+]}{[\text{HA}^-]} = \
 $$\text{pH} = \dfrac{pK_{a1} + pK_{a2}}{2} \quad \text{(diap. 38)}$$
 
 - **Ejemplo:** NaHCO₃ (pKa1 = 6,36, pKa2 = 10,33) → pH = (6,36 + 10,33)/2 = **8,35**.
-- **De dónde sale (lo verás con números en el P10-2):** las dos cosas que hace el anfótero se juntan en una sola reacción, 2 HA⁻ ⇌ H₂A + A²⁻ (uno le pasa su H a otro), con K = Ka2/Ka1. Se hace la tabla con la x como siempre (c − 2x, x, x) y el pH que sale es justo esta media. La fórmula es el atajo.
+- **De dónde sale (lo verás con números en el P10-2):** el profesor (Ejercicio 10.5) escribe lo que hace el anfótero con el agua (suelta H₃O⁺ con Ka2, suelta OH⁻ con Kb = Kw/Ka1) más «H₃O⁺ + OH⁻ → agua» (1/Kw), y las suma: queda 2 HA⁻ ⇌ H₂A + A²⁻ (uno le pasa su H a otro), con K = Ka2/Ka1. Se hace la tabla con la x como siempre (c − 2x, x, x) y el pH que sale es justo esta media. La fórmula es el atajo.
 - **No depende de la concentración:** NaHCO₃ 0,1 M o 0,01 M dan el mismo pH.
 - ⚠️ La fórmula es de la diapositiva; la deducción completa es larga y no la piden. La idea: lo que suelta (2.ª pérdida, Ka2) y lo que coge (1.ª pérdida al revés, Ka1) se compensan, y el pH queda **justo a mitad de camino** entre los dos pKa.
 
@@ -423,10 +423,10 @@ Las dos cosas pasan solo un poco (⇌) y se compensan: el pH se queda **a mitad 
 
 $$\text{pH} = \dfrac{pK_{a1} + pK_{a2}}{2}$$
 
-**Lo que vamos a hacer:** mmol (①). La NaOH reacciona entera con el primer H (②). Junto las dos reacciones del anfótero en una sola (③). Tabla con la x, como siempre (④). Con la x, el pH (⑤) y la Π (⑥).
+**Lo que vamos a hacer:** mmol (①). La NaOH reacciona entera con el primer H (②). Escribo lo que hace el HC₂O₄⁻ con el agua y lo junto en una reacción, como el profesor (③). Tabla con la x, como siempre (④). Con la x, el pH (⑤) y la Π (⑥).
 
 [[PLAN
-50 mmol H₂C₂O₄ + 50 mmol OH⁻ --[① ② reaccionan enteros (1 a 1)]--> 0,250 M HC₂O₄⁻ + 0,250 M Na⁺ --[③ sumo las dos reacciones]--> 2 HC₂O₄⁻ ⇌ H₂C₂O₄ + C₂O₄²⁻
+50 mmol H₂C₂O₄ + 50 mmol OH⁻ --[① ② reaccionan enteros (1 a 1)]--> 0,250 M HC₂O₄⁻ + 0,250 M Na⁺ --[③ sus reacciones con el agua, sumadas]--> 2 HC₂O₄⁻ ⇌ H₂C₂O₄ + C₂O₄²⁻
 2 HC₂O₄⁻ ⇌ H₂C₂O₄ + C₂O₄²⁻ --[④ tabla con x]--> x = 0,00728 M --[⑤ Ka1]--> !pH
 x = 0,00728 M --[⑥ sumo todo × R·T]--> !Π
 ]]
@@ -441,21 +441,37 @@ $$[\text{HC}_2\text{O}_4^-]_0 = \dfrac{50{,}0\ \text{mmol}}{200{,}0\ \text{mL}} 
 
 El «₀» quiere decir **al principio**: es lo que hay **antes** de que el anfótero se mueva, igual que la «c» de la primera fila de la tabla de un ácido débil (Paso 2). Ahora el HC₂O₄⁻ se va a mover un poco y bajará. El Na⁺ no: se queda en 0,250 M para siempre.
 
-**③ Junto las dos reacciones del anfótero en una sola**
+**③ Qué hace el HC₂O₄⁻ con el agua, y cómo lo junta el profesor** (así lo hace él en el Ejercicio 10.5, con el bicarbonato)
 
-El HC₂O₄⁻ hace dos cosas a la vez: unos sueltan su H y otros lo cogen. ¿Y de dónde sale el H⁺ que cogen? **Del que sueltan los otros.** Es como si un HC₂O₄⁻ le pasara su H a otro HC₂O₄⁻. Lo veo sumando las dos reacciones:
+**Momento a momento en el vaso:** el HC₂O₄⁻ hace a la vez las dos cosas que vimos arriba, cada una **con el agua**:
 
-| | Reacción | K |
-|---|---|---|
-| Uno suelta su H (2.ª pérdida) | HC₂O₄⁻ ⇌ C₂O₄²⁻ + H⁺ | Ka2 = 5,37·10⁻⁵ |
-| Otro lo coge (1.ª pérdida al revés) | HC₂O₄⁻ + H⁺ ⇌ H₂C₂O₄ | 1/Ka1 = 1/0,0562 = 17,8 |
-| **Sumadas** (el H⁺ sale a los dos lados y se tacha) | **2 HC₂O₄⁻ ⇌ H₂C₂O₄ + C₂O₄²⁻** | **Ka2/Ka1** |
+**Reacción** HC₂O₄⁻ + H₂O ⇌ C₂O₄²⁻ + H₃O⁺
 
-Dos cosas de esa tabla, despacio:
-- **La K de la reacción al revés es 1/K** (se le da la vuelta a la fracción, Tema 9): la 1.ª pérdida tiene Ka1 = 0,0562; hecha al revés, 1/0,0562 = 17,8.
-- **Sumar reacciones es multiplicar sus K** (Tema 9, Tipo A, Paso 3; lo usamos en el Paso 4 para Ka·Kb = Kw): K = Ka2 · (1/Ka1) = Ka2/Ka1.
+Unos HC₂O₄⁻ le **dan** su H al agua: aparecen C₂O₄²⁻ y **H₃O⁺**. Manda la **Ka2**.
 
-$$K = \dfrac{K_{a2}}{K_{a1}} = \dfrac{5{,}37\cdot 10^{-5}}{0{,}0562} = 9{,}55\cdot 10^{-4}$$
+**Reacción** HC₂O₄⁻ + H₂O ⇌ H₂C₂O₄ + OH⁻
+
+Otros HC₂O₄⁻ le **quitan** un H al agua: aparecen H₂C₂O₄ y **OH⁻**. Hace de base, así que manda su **Kb**, que sale de la Ka1 (lo vimos arriba): Kb = Kw/Ka1.
+
+**Reacción** H₃O⁺ + OH⁻ ⇌ H₂O + H₂O
+
+Y el **H₃O⁺** de la primera y el **OH⁻** de la segunda **se encuentran en el vaso y se hacen agua** (es la del agua, Kw, pero al revés: su K es 1/Kw).
+
+**¿Qué ha pasado al final, mirando el vaso entero?** Un HC₂O₄⁻ ha soltado un H y otro ha cogido uno. El agua no ha ganado ni perdido nada (da un H en una reacción y lo recupera en la otra), y el H₃O⁺ y el OH⁻ han desaparecido juntándose. Lo que queda es:
+
+**Reacción** 2 HC₂O₄⁻ ⇌ H₂C₂O₄ + C₂O₄²⁻
+
+**Por qué se puede hacer así (sumar).** Pongo las tres reacciones una debajo de otra y junto **todo lo de la izquierda** con **todo lo de la derecha**, como si fuera una sola. Lo que sale **a los dos lados** se tacha (en rojo), igual que en matemáticas 5 + a = 3 + a + 2 deja 5 = 3 + 2:
+
+$$\begin{array}{rcl} \text{HC}_2\text{O}_4^- + \textcolor{red}{\cancel{\text{H}_2\text{O}}} & \rightleftharpoons & \text{C}_2\text{O}_4^{2-} + \textcolor{red}{\cancel{\text{H}_3\text{O}^+}} \\ \text{HC}_2\text{O}_4^- + \textcolor{red}{\cancel{\text{H}_2\text{O}}} & \rightleftharpoons & \text{H}_2\text{C}_2\text{O}_4 + \textcolor{red}{\cancel{\text{OH}^-}} \\ \textcolor{red}{\cancel{\text{H}_3\text{O}^+}} + \textcolor{red}{\cancel{\text{OH}^-}} & \rightleftharpoons & \textcolor{red}{\cancel{\text{H}_2\text{O}}} + \textcolor{red}{\cancel{\text{H}_2\text{O}}} \\ \hline 2\,\text{HC}_2\text{O}_4^- & \rightleftharpoons & \text{H}_2\text{C}_2\text{O}_4 + \text{C}_2\text{O}_4^{2-} \end{array}$$
+
+**¿Y la K?** Al sumar reacciones, **sus K se multiplican**. No hace falta creérselo: lo compruebo escribiendo cada K como su fracción y multiplicándolas. Lo que está arriba en una y abajo en otra se tacha (como 3/5 · 5/2 = 3/2):
+
+$$K_{a2}\cdot K_b \cdot \dfrac{1}{K_w} = \dfrac{[\text{C}_2\text{O}_4^{2-}]\,\textcolor{red}{\cancel{[\text{H}_3\text{O}^+]}}}{[\text{HC}_2\text{O}_4^-]} \cdot \dfrac{[\text{H}_2\text{C}_2\text{O}_4]\,\textcolor{red}{\cancel{[\text{OH}^-]}}}{[\text{HC}_2\text{O}_4^-]} \cdot \dfrac{1}{\textcolor{red}{\cancel{[\text{H}_3\text{O}^+]}}\,\textcolor{red}{\cancel{[\text{OH}^-]}}} = \dfrac{[\text{H}_2\text{C}_2\text{O}_4]\,[\text{C}_2\text{O}_4^{2-}]}{[\text{HC}_2\text{O}_4^-]^2}$$
+
+¡Lo que queda es justo la K de la reacción sumada! (El HC₂O₄⁻ sale al cuadrado porque está dos veces abajo.) Y con números, como Kb = Kw/Ka1, la Kw también se tacha:
+
+$$K = K_{a2}\cdot \dfrac{\cancel{K_w}}{K_{a1}} \cdot \dfrac{1}{\cancel{K_w}} = \dfrac{K_{a2}}{K_{a1}} = \dfrac{5{,}37\cdot 10^{-5}}{0{,}0562} = 9{,}55\cdot 10^{-4}$$
 
 Es una K **pequeña**: la reacción pasa **muy poco** (lo esperado: el HC₂O₄⁻ casi no se mueve).
 
@@ -507,7 +523,13 @@ Despejo: paso el 0,00728 multiplicando a la izquierda y el 0,2354 dividiendo:
 
 $$[\text{H}_3\text{O}^+] = \dfrac{0{,}0562 \cdot 0{,}00728}{0{,}2354} = 1{,}74\cdot 10^{-3}\ \text{M} \quad\Rightarrow\quad \text{pH} = -\log(1{,}74\cdot 10^{-3}) = 2{,}76$$
 
-**¡Es lo mismo que da la fórmula de la diapositiva!** pH = (pKa1 + pKa2)/2 = (1,25 + 4,27)/2 = 2,76. La fórmula es un atajo de esta tabla. En el examen puedes usar directamente la fórmula; la tabla es para que veas de dónde sale y qué pasa en el vaso.
+**¡Es lo mismo que da la fórmula de la diapositiva!** pH = (pKa1 + pKa2)/2 = (1,25 + 4,27)/2 = 2,76. En el examen puedes usar directamente la fórmula; la tabla es para que veas de dónde sale y qué pasa en el vaso.
+
+**De dónde sale la fórmula** (el profesor lo hace así al final del Ejercicio 10.5). Lo hago con letras: c en vez de 0,250.
+1. Si la x es pequeña, c − 2x ≈ c. La raíz de la tabla queda x/c = √(Ka2/Ka1), o sea, **x = c·√(Ka2/Ka1)**.
+2. El H₃O⁺ de la Ka1 (paso ⑤): [H₃O⁺] = Ka1·x/c = Ka1·√(Ka2/Ka1). Meto el Ka1 dentro de la raíz (al entrar se eleva al cuadrado): √(Ka1²·Ka2/Ka1) = **√(Ka1·Ka2)**. ¡La c se ha ido! Por eso el pH de un anfótero **no depende de la concentración**.
+3. Con números: √(0,0562 · 5,37·10⁻⁵) = √(3,02·10⁻⁶) = 1,74·10⁻³ M ✔ (lo mismo que arriba).
+4. Con −log: la raíz es «elevar a 1/2», y el log baja el 1/2 delante; el log de una multiplicación es la suma de los log. Así: pH = −log √(Ka1·Ka2) = ½·(−log Ka1 − log Ka2) = **(pKa1 + pKa2)/2**.
 
 **¿Tiene sentido?** Sí: es ácido (2,76 < 7) porque el HC₂O₄⁻ suelta su segundo H con bastante facilidad (pKa2 = 4,27 es pequeño). Y es menos ácido que el oxálico solo, porque la NaOH ya se ha comido la mitad de los H.
 
@@ -537,7 +559,7 @@ RESULTADO: **pH = 2,76 · Π = 12,3 atm**
 - **pKa1 = la del 1.er H que se pierde (H₂C₂O₄ → HC₂O₄⁻); pKa2 = la del 2.º (HC₂O₄⁻ → C₂O₄²⁻).** El anfótero está entre las dos pérdidas, y por eso su pH es la media.
 - **Diprótico + NaOH en la misma cantidad (1 a 1)**: solo queda el anfótero HA⁻, y el pH es la media de los dos pKa.
 - **El Na⁺ no hace nada, pero cuenta en la Π.** Y los iones que ya están sueltos no se vuelven a «disolver»: se divide entre el volumen y se suman.
-- **El anfótero, con tabla:** sumo sus dos reacciones → 2 HC₂O₄⁻ ⇌ H₂C₂O₄ + C₂O₄²⁻ con K = Ka2/Ka1; tabla 0,250 − 2x, x, x; raíz a los dos lados. El pH que sale es el mismo que el de la fórmula (pKa1 + pKa2)/2.
+- **El anfótero, como el profesor:** sus reacciones con el agua (suelta H₃O⁺ con Ka2; suelta OH⁻ con Kb = Kw/Ka1; el H₃O⁺ y el OH⁻ se hacen agua con 1/Kw) sumadas dan 2 HC₂O₄⁻ ⇌ H₂C₂O₄ + C₂O₄²⁻ con K = Ka2/Ka1. Tabla 0,250 − 2x, x, x; raíz a los dos lados; el H₃O⁺ de la Ka1. Sale lo mismo que con la fórmula (pKa1 + pKa2)/2, porque [H₃O⁺] = √(Ka1·Ka2).
 - **Para la Π, las x se van** (−2x + x + x = 0): los oxalatos cambian de forma pero siguen siendo 0,250 M. Solo se suma el H₃O⁺ libre.
 
 ##### P10-3 · Segundo parcial, 17 de enero de 2019 (ej. 2) · Ácido HA: α y Ka a partir de la presión osmótica
@@ -697,7 +719,14 @@ HSO₃⁻ 0,050 M --[① 2 HSO₃⁻ ⇌ H₂SO₃ + SO₃²⁻, tabla con x]-->
 
 **① La tabla con la x** (momento 2)
 
-Hago lo mismo que en el P10-2: junto las dos reacciones del anfótero en una. Un HSO₃⁻ suelta su H (2.ª pérdida, Ka2) y otro HSO₃⁻ lo coge (1.ª pérdida al revés, 1/Ka1). Sumadas, el H⁺ sale a los dos lados y se tacha; sus K se multiplican:
+Lo hago como el profesor (Ejercicio 10.5) y como en el P10-2: escribo lo que hace el HSO₃⁻ con el agua y lo sumo. Lo que sale a los dos lados (H₂O, H₃O⁺ y OH⁻) se tacha, y las K se multiplican:
+
+| Qué pasa en el vaso | Reacción | K |
+|---|---|---|
+| unos HSO₃⁻ dan su H al agua | HSO₃⁻ + H₂O ⇌ SO₃²⁻ + H₃O⁺ | Ka2 |
+| otros HSO₃⁻ le quitan un H al agua | HSO₃⁻ + H₂O ⇌ H₂SO₃ + OH⁻ | Kb = Kw/Ka1 |
+| el H₃O⁺ y el OH⁻ se encuentran y se hacen agua | H₃O⁺ + OH⁻ ⇌ H₂O + H₂O | 1/Kw |
+| **sumadas** | **2 HSO₃⁻ ⇌ H₂SO₃ + SO₃²⁻** | **Ka2 · (Kw/Ka1) · (1/Kw) = Ka2/Ka1** |
 
 **Reacción** 2 HSO₃⁻ ⇌ H₂SO₃ + SO₃²⁻
 
@@ -931,7 +960,14 @@ $$\text{pOH} = -\log(3{,}7\cdot10^{-6}) = 5{,}43 \qquad \text{pH} = 14 - 5{,}43 
 
 Las Ka (Ka = 10 elevado a menos el pKa): Ka1 = 10⁻⁶·³⁶ = 4,37·10⁻⁷ · Ka2 = 10⁻¹⁰·³³ = 4,68·10⁻¹¹.
 
-Hago lo mismo que en el P10-2: junto las dos reacciones del anfótero en una. Un HCO₃⁻ suelta su H (2.ª pérdida, Ka2) y otro HCO₃⁻ lo coge (1.ª pérdida al revés, 1/Ka1). Sumadas, el H⁺ sale a los dos lados y se tacha; sus K se multiplican:
+Lo hago como el profesor (Ejercicio 10.5) y como en el P10-2: escribo lo que hace el HCO₃⁻ con el agua y lo sumo. Lo que sale a los dos lados (H₂O, H₃O⁺ y OH⁻) se tacha, y las K se multiplican:
+
+| Qué pasa en el vaso | Reacción | K |
+|---|---|---|
+| unos HCO₃⁻ dan su H al agua | HCO₃⁻ + H₂O ⇌ CO₃²⁻ + H₃O⁺ | Ka2 |
+| otros HCO₃⁻ le quitan un H al agua | HCO₃⁻ + H₂O ⇌ H₂CO₃ + OH⁻ | Kb = Kw/Ka1 |
+| el H₃O⁺ y el OH⁻ se encuentran y se hacen agua | H₃O⁺ + OH⁻ ⇌ H₂O + H₂O | 1/Kw |
+| **sumadas** | **2 HCO₃⁻ ⇌ H₂CO₃ + CO₃²⁻** | **Ka2 · (Kw/Ka1) · (1/Kw) = Ka2/Ka1** |
 
 **Reacción** 2 HCO₃⁻ ⇌ H₂CO₃ + CO₃²⁻
 

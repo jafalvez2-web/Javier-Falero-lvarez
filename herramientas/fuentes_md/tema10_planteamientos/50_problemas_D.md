@@ -156,7 +156,14 @@ El ③ (1.ª equivalencia, 31,25 mL) es el anfótero solo: 12,5 mmol de HC₄H�
 
 Las Ka (Ka = 10 elevado a menos el pKa): Ka1 = 10⁻⁴·² = 6,31·10⁻⁵ · Ka2 = 10⁻⁵·⁶ = 2,51·10⁻⁶.
 
-Hago lo mismo que en el P10-2: junto las dos reacciones del anfótero en una. Un HC₄H₄O₄⁻ suelta su H (2.ª pérdida, Ka2) y otro HC₄H₄O₄⁻ lo coge (1.ª pérdida al revés, 1/Ka1). Sumadas, el H⁺ sale a los dos lados y se tacha; sus K se multiplican:
+Lo hago como el profesor (Ejercicio 10.5) y como en el P10-2: escribo lo que hace el HC₄H₄O₄⁻ con el agua y lo sumo. Lo que sale a los dos lados (H₂O, H₃O⁺ y OH⁻) se tacha, y las K se multiplican:
+
+| Qué pasa en el vaso | Reacción | K |
+|---|---|---|
+| unos HC₄H₄O₄⁻ dan su H al agua | HC₄H₄O₄⁻ + H₂O ⇌ C₄H₄O₄²⁻ + H₃O⁺ | Ka2 |
+| otros HC₄H₄O₄⁻ le quitan un H al agua | HC₄H₄O₄⁻ + H₂O ⇌ H₂C₄H₄O₄ + OH⁻ | Kb = Kw/Ka1 |
+| el H₃O⁺ y el OH⁻ se encuentran y se hacen agua | H₃O⁺ + OH⁻ ⇌ H₂O + H₂O | 1/Kw |
+| **sumadas** | **2 HC₄H₄O₄⁻ ⇌ H₂C₄H₄O₄ + C₄H₄O₄²⁻** | **Ka2 · (Kw/Ka1) · (1/Kw) = Ka2/Ka1** |
 
 **Reacción** 2 HC₄H₄O₄⁻ ⇌ H₂C₄H₄O₄ + C₄H₄O₄²⁻
 
@@ -324,7 +331,14 @@ RESULTADO: **a) 1,34 (exceso de HCl; el profesor, 1,35) · b) 2,13 (equivalencia
 
 **① 0 mL:** H₂PO₄⁻ solo, 0,210 M (anfótero, entre la 1.ª y la 2.ª pérdida del H₃PO₄). Con la tabla y la x, como en el P10-2:
 
-Hago lo mismo que en el P10-2: junto las dos reacciones del anfótero en una. Un H₂PO₄⁻ suelta su H (2.ª pérdida, Ka2) y otro H₂PO₄⁻ lo coge (1.ª pérdida al revés, 1/Ka1). Sumadas, el H⁺ sale a los dos lados y se tacha; sus K se multiplican:
+Lo hago como el profesor (Ejercicio 10.5) y como en el P10-2: escribo lo que hace el H₂PO₄⁻ con el agua y lo sumo. Lo que sale a los dos lados (H₂O, H₃O⁺ y OH⁻) se tacha, y las K se multiplican:
+
+| Qué pasa en el vaso | Reacción | K |
+|---|---|---|
+| unos H₂PO₄⁻ dan su H al agua | H₂PO₄⁻ + H₂O ⇌ HPO₄²⁻ + H₃O⁺ | Ka2 |
+| otros H₂PO₄⁻ le quitan un H al agua | H₂PO₄⁻ + H₂O ⇌ H₃PO₄ + OH⁻ | Kb = Kw/Ka1 |
+| el H₃O⁺ y el OH⁻ se encuentran y se hacen agua | H₃O⁺ + OH⁻ ⇌ H₂O + H₂O | 1/Kw |
+| **sumadas** | **2 H₂PO₄⁻ ⇌ H₃PO₄ + HPO₄²⁻** | **Ka2 · (Kw/Ka1) · (1/Kw) = Ka2/Ka1** |
 
 **Reacción** 2 H₂PO₄⁻ ⇌ H₃PO₄ + HPO₄²⁻
 

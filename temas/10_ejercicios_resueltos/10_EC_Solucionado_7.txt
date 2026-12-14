@@ -1,0 +1,55 @@
+Ejercicio 10.7 
+¿Cuál es el efecto sobre el pH cuando se añaden (a) 0,0060 mol de HCl y (b) 0,0060 mol de NaOH 
+a 300 ml de una disolución reguladora que es 0,250 M en ácido acético y 0,560 M en acetato 
+sódico? (pKa = 4,74. M(CH3COONa = 82,03 g/mol). 
+Podemos aplicar directamente la ecuación de Henderson-Hasselbalch: 
+ 
+Disolución inicial: 
+ 
+pH = pKa + log ([AcO-]/[AcOH]) = 4,74 + log (0,56 / 0,25 ) = 5,09 
+ 
+a) Si añadimos  0,0060 mol de HCl, éste reaccionará mol a mol con el AcO- y se disminuirá su 
+concentración, aumentando la de AcOH: 
+ 
+AcO- + H+  AcOH 
+ 
+No indica que cambie el volumen, así que las nuevas concentraciones son: 
+ 
+[𝐴𝑐𝑂−] =
+0,3 𝑙 · 0,560 𝑚𝑜𝑙 𝐴𝑐𝑂𝑁𝑎
+𝑙
+ – 0,0060
+0,3 𝑙
+ = 0,54 𝑀 
+[𝐴𝑐𝑂𝐻] =
+0,3 𝑙 · 0,250 𝑚𝑜𝑙 𝐴𝑐𝑂𝐻
+𝑙
++ 0,0060
+0,3 𝑙
+ = 0,27 𝑀 
+ 
+pH = pKa + log ([AcO-]/[AcOH]) = 4,74 + log (0,54 / 0,27 ) = 5,04 (un poco más ácido). 
+ 
+b) Si añadimos  0,0060 mol de NaOH, ésta reaccionará mol a mol con el AcOH y se disminuirá 
+su concentración, aumentando la de AcONa: 
+ 
+AcOH + NaOH  AcONa 
+ 
+De nuevo no indica que cambie el volumen, así que las nuevas concentraciones son: 
+ 
+[𝐴𝑐𝑂𝐻] =
+0,3 𝑙 · 0,250 𝑚𝑜𝑙 𝐴𝑐𝑂𝐻
+𝑙
+− 0,0060
+0,3 𝑙
+ = 0,23 𝑀 
+[𝐴𝑐𝑂−] =
+0,3 𝑙 · 0,560 𝑚𝑜𝑙 𝐴𝑐𝑂𝑁𝑎
+𝑙
++ 0,0060
+0,3 𝑙
+ = 0,58 𝑀 
+ 
+pH = pKa + log ([AcO-]/[AcOH]) = 4,74 + log (0,58 / 0,23 ) = 5,14 (un poco más básico). 
+ 
+ 

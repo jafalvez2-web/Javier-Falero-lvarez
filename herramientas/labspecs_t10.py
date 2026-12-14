@@ -519,7 +519,7 @@ D['P10-2'] = P([('Oxálico', [('H₂C₂O₄', 8, 'r')], ['50 mmol H₂C₂O₄'
                 ('Equilibrio del anfótero', [('HC₂O₄⁻', 6, 'p'), ('H₂C₂O₄', 1, 'r'), ('C₂O₄²⁻', 1, 'p'), ('H₃O⁺', 1, 'p'), ('Na⁺', 8, 'e')], ['oxalatos: siempre 0,250 M', '+ Na⁺ 0,250 + H₃O⁺ 0,0017'])],
                titulo='P10-2 · Oxálico + NaOH en la misma cantidad: queda la sal ácida (anfótera)',
                etiquetas=['', 'H₂C₂O₄ + OH⁻ →|HC₂O₄⁻ + H₂O', 'da y coge|un poco H⁺ (⇌)'],
-               caja_final=['HC₂O₄⁻ puede dar y coger H⁺ (anfótero) → pH = (1,25 + 4,27) / 2 = 2,76',
+               caja_final=['2 HC₂O₄⁻ ⇌ H₂C₂O₄ + C₂O₄²⁻ (K = Ka2/Ka1) → tabla con x → H₃O⁺ con la Ka1 → pH = 2,76',
                            'Π: Na⁺ 0,250 + oxalatos (las 3 formas) 0,250 + H₃O⁺ 0,0017 = 0,5017 M → Π = 12,3 atm'])
 
 def P10_2_reparto():
@@ -561,8 +561,8 @@ D['P10-4'] = P([('Lo que echo', [('H₃PO₄', 10, 'r')], ['0,2000 M']),
 D['P10-5'] = P([('NaHSO₃ 0,050 M', [('HSO₃⁻', 6, 'r'), ('Na⁺', 6, 'e')], ['5 mmol HSO₃⁻ en 100 mL', 'el Na⁺ es espectador']),
                 ('Anfótero: se queda en medio', [('HSO₃⁻', 6, 'r'), ('Na⁺', 6, 'e'), ('H₃O⁺', 1, 'p'), ('SO₃²⁻', 1, 'p')], ['da un poco y coge un poco', 'pH 4,54'])],
                titulo='P10-5 a) · Bisulfito sódico: un anfótero',
-               etiquetas=['HSO₃⁻ ⇌ H⁺ + SO₃²⁻|HSO₃⁻ + H⁺ ⇌ H₂SO₃'],
-               caja_final=['a) pH = (pKa1 + pKa2)/2 = (1,89 + 7,20)/2 = 4,54 · [SO₃²⁻] = Ka2 · 0,050 / [H₃O⁺] = 1,1·10⁻⁴ M',
+               etiquetas=['2 HSO₃⁻ ⇌|H₂SO₃ + SO₃²⁻'],
+               caja_final=['a) tabla 0,050 − 2x | x | x con K = Ka2/Ka1 → x = [SO₃²⁻] = 1,1·10⁻⁴ M · pH = 4,54',
                            'El apartado b) (le echo NaOH) va al final del Tipo C: necesita el tampón.'])
 
 D['P10-5b'] = P([('NaHSO₃ 0,050 M', [('HSO₃⁻', 6, 'r'), ('Na⁺', 6, 'e')], ['5 mmol HSO₃⁻', 'anfótero: pH 4,54']),

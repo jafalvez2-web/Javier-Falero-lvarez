@@ -1,0 +1,95 @@
+Ejercicio 10.1 
+¿Cuál es el porcentaje de ionización del ácido acético en disolución 1,0 M, 0,10 M y 0,01 M? 
+ 
+Se trata de un ácido débil, por lo que se dará el equilibrio: 
+ 
+CH3COOH + H2O  CH3COO- + H3O+ (Ka = 1,8  10-5) 
+ 
+Se puede hacer de dos formas: 
+a) Para hacerlo de un modo general, consideramos una concentración inicial de ácido M 
+ 
+ 
+CH3COOH 
+CH3COO- 
+H3O+ 
+Inicio 
+M 
+0 
+0 
+Cambio 
+-x 
++x 
++x 
+Equilibrio 
+M-x 
+x 
+x 
+ 
+𝐾𝑎=
+[𝐶𝐻3𝐶𝑂𝑂−][𝐻3𝑂+]
+[𝐶𝐻3𝐶𝑂𝑂𝐻]
+= 𝑥· 𝑥
+𝑴−𝑥= 1,8 × 10−5 
+ 
+En todos los casos, M > 100 · Ka, por lo que se puede simplificar: M – x ≅ M 
+ 
+𝑥= √𝑴· 1,8 × 10−5 
+ 
+Si definimos el porcentaje de ionización como la cantidad de ácido que se ha ionizado por 100 unidades 
+de ácido: %α = 100· x / M, podemos calcular %α directamente: 
+ 
+M 
+x 
+%α 
+1,0 M 
+4,2  10-3 M 
+0,42% 
+0,10 M 
+1,3  10-3 M 
+1,3% 
+0,01 M 
+4,2  10-4 M 
+4,2% 
+ 
+b) Consideramos directamente el grado de ionización α. 
+ 
+ 
+CH3COOH 
+CH3COO- 
+H3O+ 
+Inicio 
+M 
+0 
+0 
+Cambio 
+-M·α 
+Mα  
+Mα 
+Equilibrio 
+M(1-α) 
+Mα 
+Mα 
+ 
+𝐾𝑎= [𝐶𝐻3𝐶𝑂𝑂−][𝐻3𝑂+]
+[𝐶𝐻3𝐶𝑂𝑂𝐻]
+= 𝑴𝛼· 𝑴𝛼
+𝑴(1 −𝛼) = 1,8 × 10−5 
+ 
+De nuevo, como M > 100·Ka  es de suponer que α ≪1 y que 1-α ≅ 1. 
+ 
+𝛼 = √1,8×10−5
+𝑴
+  y %α = 100·α  
+ 
+Aplicando los valores: 
+M 
+%α 
+1,0 M 
+0,42% 
+0,10 M 
+1,3% 
+0,01 M 
+4,2% 
+ 
+ 
+ 

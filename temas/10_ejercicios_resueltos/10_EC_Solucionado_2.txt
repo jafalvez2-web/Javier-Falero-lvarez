@@ -1,0 +1,70 @@
+Ejercicio 10.2 
+Para una disolución de H3PO4 3,0 M calcula [H3O+], [H2PO4-], [HPO42-] y [PO43-] (Ka1 = 
+7.1×10-3, Ka2 = 6.3×10-8, Ka3 = 4.2×10-13).  
+H3PO4 + H2O  H3O+ + H2PO4-  Ka1 = 7,1 × 10-3 
+H2PO4- + H2O  H3O+ + HPO42-  Ka2 = 6,3 × 10-8 
+HPO42- + H2O  H3O+ + PO43-  
+Ka3 = 4,2 × 10-13 
+Vemos que las diferencias en Ka entre los equilibrios son grandes, por lo que podemos considerar 
+que el que se va a dar con mayor extensión es el primero y que los siguientes no van a cambiar las 
+concentraciones de H2PO4- y H3O+: 
+ 
+ 
+H3PO4 
+H2PO4- 
+H3O+ 
+Inicio 
+3,0 
+0 
+0 
+Cambio 
+-x 
++x 
++x 
+Equilibrio 
+3,0-x 
+x 
+x 
+𝐾𝑎1 =
+[𝐻2𝑃𝑂4
+−][𝐻3𝑂+]
+[𝐻3𝑃𝑂4]
+=
+𝑥· 𝑥
+(3 −𝑥) ≅𝑥2
+3 = 7,1 × 10−3  
+x = 0,15 M 
+[H3PO4] = 3 - 0,15 = 2,85 M ; [H2PO4-] = 0,15 M ; [H3O+] = 0,15 M 
+ 
+ 
+ 
+En los siguientes equilibrios: 
+ 
+𝐾𝑎2 =
+[𝐻𝑃𝑂4
+2−][𝐻3𝑂+]
+[𝐻2𝑃𝑂4
+−]
+=
+[𝐻𝑃𝑂4
+2−] · 0,15
+0,15
+→ [𝐻𝑃𝑂4
+2−] = 𝐾𝑎2 = 6,3 × 10−8 𝑀 
+ 
+𝐾𝑎3 =
+[𝑃𝑂4
+3−][𝐻3𝑂+]
+[𝐻𝑃𝑂4
+2−]
+=
+[𝑃𝑂4
+3−] · 0,15
+6,3 × 10−8
+→ [𝑃𝑂4
+3−] = 4,2 × 10−13 · 6,3 × 10−8 𝑀
+0,15
+= 1,8 × 10−19𝑀 
+ 
+ 
+ 
