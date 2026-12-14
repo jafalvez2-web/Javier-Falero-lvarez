@@ -3089,6 +3089,74 @@ def L63_5():
 
 for _k, _f in enumerate((L63_1, L63_2, L63_3, L63_4, L63_5), 1):
     D[f'P10-63_L{_k}'] = _f
+PR, PRH = 'CH₃CH₂COO⁻', 'CH₃CH₂COOH'
+C_PR, C_PRH = VE, NA
+_f64 = lambda V: ph_exacto(50 / (100 + V), 0.931 * V / (100 + V), [(50 / (100 + V), [4.86], 0)])
+
+
+def L64_1():
+    return _montaje(1, 'Paso 0 · El montaje: HCl en la bureta, el propionato sódico en el matraz', RO,
+                    'HCl 0,9310 M', RO, '100 mL de CH₃CH₂COONa 0,500 M = 50 mmol', VE,
+                    ['Cada H₃O⁺ del HCl le DA su H', 'a un CH₃CH₂COO⁻ (→, del todo).', 'Ahora el pH BAJA.'],
+                    ['50 mmol ÷ 0,9310 M = 53,7 mL:', 'ahí se acaba el CH₃CH₂COO⁻', '(equivalencia).'])
+
+
+def L64_2():
+    return _esc_punto(2, 'Apartado a · V = 0: el propionato solo', VE, _f64, 70, 10, 0, 'a) 9,28',
+                      [(PR, C_PR), (PR, C_PR), (PR, C_PR), ('Na⁺', C_NA), (PRH, C_PRH), ('OH⁻', C_OH), (PR, C_PR)],
+                      ['Base débil sola:', 'unos poquísimos cogen', 'un H del agua (⇌, Kb)'], ['[OH⁻] = 1,9·10⁻⁵', '→ pOH 4,72', '→ pH 9,28'], dl=(8, 10))
+
+
+def L64_3():
+    return _esc_punto(3, 'Apartado b · V = 25 mL (23,3 mmol de H₃O⁺)', NA, _f64, 70, 10, 25, 'b) 4,92',
+                      [(PR, C_PR), (PRH, C_PRH), (PR, C_PR), (PRH, C_PRH), ('Na⁺', C_NA), ('Cl⁻', C_CL), (PRH, C_PRH)],
+                      ['23,3 H₃O⁺ dan su H', 'a 23,3 de los 50'], ['26,7 base y 23,3 ácido', '→ tampón (casi 1:1)', '→ pH 4,92'], dl=(8, -12))
+
+
+def L64_4():
+    return _esc_punto(4, 'Apartado c · V = 53,7 mL: equivalencia', RO, _f64, 70, 10, 53.71, 'c) 2,67',
+                      [(PRH, C_PRH), (PRH, C_PRH), (PRH, C_PRH), ('Cl⁻', C_CL), (PR, C_PR), ('H₃O⁺', C_H3O), ('Na⁺', C_NA)],
+                      ['50 H₃O⁺ dan su H', 'a TODOS los CH₃CH₂COO⁻'], ['Solo CH₃CH₂COOH:', 'ácido débil (Ka)', '→ pH 2,67'], dl=(-62, -6))
+
+
+def L64_5():
+    return _esc_punto(5, 'Apartado d · V = 60 mL: me paso, sobra HCl', RO, _f64, 70, 10, 60, 'd) 1,44',
+                      [(PRH, C_PRH), ('H₃O⁺', C_H3O), (PRH, C_PRH), ('Cl⁻', C_CL), (PRH, C_PRH), ('Cl⁻', C_CL), ('Na⁺', C_NA)],
+                      ['50 H₃O⁺ se gastan;', 'sobran 5,86 mmol'], ['Manda el fuerte:', '5,86/160 = 0,0366 M', '→ pH 1,44'], dl=(-58, -12))
+
+
+for _k, _f in enumerate((L64_1, L64_2, L64_3, L64_4, L64_5), 1):
+    D[f'P10-64_L{_k}'] = _f
+_f65 = lambda V: ph_exacto(0, 0.25 * V / (100 + V), [(10 / (100 + V), [5.9], 1)])
+
+
+def L65_1():
+    return _montaje(1, 'Paso 0 · El montaje: HCl en la bureta, el Tris en el matraz', RO,
+                    'HCl 0,250 M', RO, '100 mL de (HOCH₂)₃CNH₂ 0,100 M = 10 mmol', AZ,
+                    ['Cada H₃O⁺ del HCl le DA su H', 'al N del Tris (→, del todo).', 'El pH BAJA.'],
+                    ['10 mmol ÷ 0,250 M = 40 mL:', 'ahí se acaba el Tris', '(equivalencia).', '20 mL = justo la mitad.'])
+
+
+def L65_2():
+    return _esc_punto(2, 'Apartado a · V = 0: el Tris solo', AZ, _f65, 50, 10, 0, 'a) 9,45',
+                      [(TRIS, C_TRIS), (TRIS, C_TRIS), (TRIS, C_TRIS), (TRIS, C_TRIS), (TRISH, C_TRISH), ('OH⁻', C_OH), (TRIS, C_TRIS)],
+                      ['Base débil sola:', 'unos poquísimos cogen', 'un H del agua (⇌, Kb)'], ['[OH⁻] = 2,8·10⁻⁵', '→ pOH 4,55', '→ pH 9,45'], dl=(8, 12))
+
+
+def L65_3():
+    return _esc_punto(3, 'Apartado b · V = 20 mL: justo la mitad', NA, _f65, 50, 10, 20, 'b) 5,90',
+                      [(TRIS, C_TRIS), (TRISH, C_TRISH)] * 3 + [('Cl⁻', C_CL)],
+                      ['5 H₃O⁺ dan su H', 'a 5 de los 10 Tris'], ['5 base y 5 ácido:', 'mitad y mitad', '→ pH = pKa = 5,90'], dl=(8, -12))
+
+
+def L65_4():
+    return _esc_punto(4, 'Apartado c · V = 40 mL: equivalencia', RO, _f65, 50, 10, 40, 'c) 3,52',
+                      [(TRISH, C_TRISH), (TRISH, C_TRISH), (TRISH, C_TRISH), ('Cl⁻', C_CL), (TRIS, C_TRIS), ('H₃O⁺', C_H3O), ('Cl⁻', C_CL)],
+                      ['10 H₃O⁺ dan su H', 'a TODOS los Tris'], ['Solo (HOCH₂)₃CNH₃⁺:', 'ácido débil (Ka)', '→ pH 3,52'], dl=(-62, -8))
+
+
+for _k, _f in enumerate((L65_1, L65_2, L65_3, L65_4), 1):
+    D[f'P10-65_L{_k}'] = _f
 
 
 

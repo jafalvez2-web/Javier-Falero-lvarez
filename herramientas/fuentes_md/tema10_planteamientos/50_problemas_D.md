@@ -1848,28 +1848,44 @@ $$[\text{OH}^-] = \sqrt{2{,}22\cdot10^{-11}\cdot0{,}050} = 1{,}05\cdot10^{-6}\ \
 
 ### Los detalles del enunciado
 
-- **«100 mL de una disolución 0,500 M de propionato sódico»**: 50 mmol de base débil (pKa 4,86 → Kb = 7,2·10⁻¹⁰).
-- **«HCl 0,9310 M»**: V_eq = 50/0,9310 = **53,7 mL**.
-- **«25 mL»**: 23,3 mmol de H⁺ → tampón casi 1:1.
+- **«Si partimos de 100 mL de una disolución 0,500 M de propionato sódico»**: el propionato sódico es la sal CH₃CH₂COONa. En el agua se parte del todo (→): CH₃CH₂COONa → **CH₃CH₂COO⁻** + Na⁺. El Na⁺ no hace nada; el CH₃CH₂COO⁻ es la **base débil** (la pareja del ácido propiónico, CH₃CH₂COOH). mmol = 100 · 0,500 = **50 mmol de CH₃CH₂COO⁻** en el **matraz**.
+- **«(M 78,08 g/mol, pKa 4,86)»**: la masa molar **no hace falta** (ya nos dan la concentración). El pKa = 4,86 es el del ácido propiónico: Ka = 10⁻⁴·⁸⁶ = **1,38·10⁻⁵**, y para la base Kb = Kw/Ka = 10⁻¹⁴ / 1,38·10⁻⁵ = **7,2·10⁻¹⁰**.
+- **«y vamos añadiendo una disolución 0,9310 M de ácido clorhídrico»**: en la **bureta**, un ácido **fuerte**. Cada H₃O⁺ le **da su H** a un CH₃CH₂COO⁻, del todo (→). Ahora el pH **baja** (la curva va al revés que las del NaOH).
+- **«calcula: a) El pH de la disolución inicial. b) El pH cuando se han añadido 25 mL. c) El pH en el punto de equivalencia. d) El pH cuando se han añadido 60 mL.»**: los **cuatro momentos típicos**: inicio, antes de la equivalencia (tampón), la equivalencia y pasada la equivalencia.
 
-**Datos:** 50 mmol CH₃CH₂COO⁻ · pKa 4,86 · HCl 0,9310 M. **Me piden:** pH a 0, 25 mL, equivalencia y 60 mL.
+**Datos:** 50 mmol de CH₃CH₂COO⁻ en 100 mL · pKa 4,86 · HCl 0,9310 M. **Me piden:** el pH a 0, 25 mL, equivalencia y 60 mL.
 
-**¿Qué pasa? Momento a momento:** base sola → tampón → solo ácido propiónico (50 mmol en 153,7 mL) → sobra HCl.
+**Antes de nada: ¿cuándo se acaba el CH₃CH₂COO⁻?**
 
 **Reacción** CH₃CH₂COO⁻ + H₃O⁺ → CH₃CH₂COOH + H₂O
 
-**Lo que vamos a hacer:** Inicio (①). Tampón (②). Equivalencia (③). Exceso (④).
+Equivalencia: 50 mmol / 0,9310 M = **53,7 mL**.
+
+| Apartado | V (mL) | mmol H₃O⁺ | Qué hay en el matraz | Cómo saco el pH |
+|---|---|---|---|---|
+| **a** | 0 | 0 | solo CH₃CH₂COO⁻ | base débil (Kb) |
+| **b** | 25 | 23,3 | 26,7 CH₃CH₂COO⁻ + 23,3 CH₃CH₂COOH | tampón: H-H |
+| **c** | 53,7 | 50 | solo CH₃CH₂COOH | ácido débil (Ka) |
+| **d** | 60 | 55,86 | CH₃CH₂COOH + sobran 5,86 H₃O⁺ | manda el fuerte |
+
+**Lo que vamos a hacer:** a) tabla con x con la Kb (①); b) tabla y H-H (②); c) tabla, concentración y tabla con x con la Ka (③); d) tabla y el H₃O⁺ que sobra (④).
 
 [[PLAN
-CH₃CH₂COO⁻ 0,500 M --[① Kb]--> !9,28
-25 mL: 26,7 · 23,3 --[② H-H]--> !4,92
-53,7 mL: CH₃CH₂COOH 0,325 M --[③ √(Ka·c)]--> !2,67
-60 mL: 5,86 mmol H⁺ / 160 mL --[④]--> !1,44
+a) CH₃CH₂COO⁻ 0,500 M --[① Kb · √(Kb·c) → pOH 4,72]--> !9,28
+b) 50 base + 23,3 H₃O⁺ --[② tabla → 26,7 / 23,3 · H-H]--> !4,92
+c) 50 CH₃CH₂COOH en 153,7 mL --[③ Ka · √(Ka·c)]--> !2,67
+d) 55,86 H₃O⁺ − 50 = 5,86 --[④ ÷ 160 mL → pH]--> !1,44
 ]]
 
-**① Inicio**
+#### 🧪 Paso 0 · El montaje
 
-Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
+[[IMG img/t10_P10-64_L1.svg 100%]]
+
+#### 🧪 Apartado a · La disolución inicial
+
+[[IMG img/t10_P10-64_L2.svg 100%]]
+
+**①** Base débil sola (como el 10.3 del profesor). La reacción con el agua:
 
 **Reacción** CH₃CH₂COO⁻ + H₂O ⇌ CH₃CH₂COOH + OH⁻
 
@@ -1879,19 +1895,54 @@ Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
 | Cambio | −x | +x | +x |
 | **Equilibrio** | **0,500 − x** | **x** | **x** |
 
-$$K_b = \dfrac{[\text{CH}_{3}\text{CH}_{2}\text{COOH}]\cdot[\text{OH}^{-}]}{[\text{CH}_{3}\text{CH}_{2}\text{COO}^{-}]} = \dfrac{x\cdot x}{0{,}500 - x}$$
+$$K_b = \dfrac{[\text{CH}_{3}\text{CH}_{2}\text{COOH}]\cdot[\text{OH}^{-}]}{[\text{CH}_{3}\text{CH}_{2}\text{COO}^{-}]} = \dfrac{x\cdot x}{0{,}500 - x} = 7{,}2\cdot10^{-10}$$
 
-**¿Puedo quitar la x de «0,500 − x»?** Sí: c = 0,500 es mucho mayor que 100·Kb = 7,2·10⁻⁸. Eso quiere decir que se rompe muy poco, así que x es tan pequeña al lado de 0,500 que restarla no cambia nada: 0,500 − x ≈ 0,500. Queda Kb = x²/0,500 → paso el 0,500 multiplicando: x² = Kb·0,500 → raíz: x = √(Kb·0,500):
+**¿Puedo quitar la x?** 100·Kb = 7,2·10⁻⁸, muchísimo menor que 0,500 → **sí**: se rompe tan poco que 0,500 − x ≈ 0,500.
+1. Queda x²/0,500 = 7,2·10⁻¹⁰.
+2. Paso el 0,500 multiplicando: x² = 7,2·10⁻¹⁰ · 0,500 = **3,6·10⁻¹⁰**.
+3. Raíz: x = √(3,6·10⁻¹⁰) = **1,9·10⁻⁵ M**. Ojo: esta x es el **[OH⁻]** (la reacción suelta OH⁻).
+4. pOH = −log(1,9·10⁻⁵) = **4,72**.
+5. pH = 14 − 4,72 = **9,28** (el profesor pone 9,29: es redondeo).
 
 $$[\text{OH}^-] = \sqrt{7{,}2\cdot10^{-10}\cdot0{,}500} = 1{,}9\cdot10^{-5}\ \text{M} \Rightarrow \text{pOH} = 4{,}72 \quad \text{pH} = 9{,}28$$
 
-Ojo: aquí la x es el **[OH⁻]** (la reacción suelta OH⁻), así que primero sale el pOH = −log x, y luego pH = 14 − pOH.
+**¿Tiene sentido?** Una base, aunque débil → pH por encima de 7 ✔.
 
-**② 25 mL:** entran 25 · 0,9310 = 23,3 mmol de H₃O⁺ → quedan 50 − 23,3 = 26,7 de CH₃CH₂COO⁻ (base) y se forman 23,3 de CH₃CH₂COOH (ácido) → 4,86 + log (26,7/23,3) = 4,86 + 0,06 = **4,92**.
+#### 🧪 Apartado b · 25 mL
 
-**③ Equivalencia** ([CH₃CH₂COOH] = 50/153,7 = 0,325 M; Ka = 1,38·10⁻⁵)
+[[IMG img/t10_P10-64_L3.svg 100%]]
 
-Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
+**②** 25 mL · 0,9310 M = **23,3 mmol de H₃O⁺**:
+
+| | CH₃CH₂COO⁻ | H₃O⁺ | CH₃CH₂COOH |
+|---|---|---|---|
+| Antes (mmol) | 50 | 23,3 | 0 |
+| Reacciona | −23,3 | −23,3 | +23,3 |
+| **Después** | **26,7** | **0** | **23,3** |
+
+Quedan la base y su ácido juntos → **tampón** → H-H (base arriba, ácido abajo; los mmol valen igual que las M porque el volumen es el mismo para los dos):
+
+$$\text{pH} = 4{,}86 + \log\dfrac{26{,}7}{23{,}3}$$
+
+1. 26,7/23,3 = **1,15**.
+2. log 1,15 = **0,06**.
+3. pH = 4,86 + 0,06 = **4,92**.
+
+**¿Tiene sentido?** Casi mitad y mitad → pH casi igual al pKa (4,86), un pelín por encima porque hay algo más de base ✔.
+
+#### 🧪 Apartado c · La equivalencia (53,7 mL)
+
+[[IMG img/t10_P10-64_L4.svg 100%]]
+
+**③** Han entrado 50 mmol de H₃O⁺: todos los CH₃CH₂COO⁻ pasan a CH₃CH₂COOH:
+
+| | CH₃CH₂COO⁻ | H₃O⁺ | CH₃CH₂COOH |
+|---|---|---|---|
+| Antes (mmol) | 50 | 50 | 0 |
+| Reacciona | −50 | −50 | +50 |
+| **Después** | **0** | **0** | **50** |
+
+Solo queda el **ácido débil**. Volumen: 100 + 53,7 = **153,7 mL** → c = 50 / 153,7 = **0,325 M**.
 
 **Reacción** CH₃CH₂COOH + H₂O ⇌ CH₃CH₂COO⁻ + H₃O⁺
 
@@ -1901,20 +1952,41 @@ Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
 | Cambio | −x | +x | +x |
 | **Equilibrio** | **0,325 − x** | **x** | **x** |
 
-$$K_a = \dfrac{[\text{CH}_{3}\text{CH}_{2}\text{COO}^{-}]\cdot[\text{H}_{3}\text{O}^{+}]}{[\text{CH}_{3}\text{CH}_{2}\text{COOH}]} = \dfrac{x\cdot x}{0{,}325 - x}$$
+$$K_a = \dfrac{[\text{CH}_{3}\text{CH}_{2}\text{COO}^{-}]\cdot[\text{H}_{3}\text{O}^{+}]}{[\text{CH}_{3}\text{CH}_{2}\text{COOH}]} = \dfrac{x\cdot x}{0{,}325 - x} = 1{,}38\cdot10^{-5}$$
 
-**¿Puedo quitar la x de «0,325 − x»?** Sí: c = 0,325 es mucho mayor que 100·Ka = 1,38·10⁻³. Eso quiere decir que se rompe muy poco, así que x es tan pequeña al lado de 0,325 que restarla no cambia nada: 0,325 − x ≈ 0,325. Queda Ka = x²/0,325 → paso el 0,325 multiplicando: x² = Ka·0,325 → raíz: x = √(Ka·0,325):
+**¿Puedo quitar la x?** 100·Ka = 1,38·10⁻³, mucho menor que 0,325 → **sí**.
+1. x² = 1,38·10⁻⁵ · 0,325 = **4,49·10⁻⁶**.
+2. x = √(4,49·10⁻⁶) = **2,12·10⁻³ M** = [H₃O⁺].
+3. pH = −log(2,12·10⁻³) = **2,67**.
 
-$$x = \sqrt{1{,}38\cdot10^{-5}\cdot0{,}325} = 2{,}12\cdot10^{-3}\ \text{M} \Rightarrow \text{pH} = 2{,}67$$
+$$[\text{H}_3\text{O}^+] = \sqrt{1{,}38\cdot10^{-5}\cdot0{,}325} = 2{,}12\cdot10^{-3}\ \text{M} \Rightarrow \text{pH} = 2{,}67$$
 
-La x es el **[H₃O⁺]**, así que pH = −log x.
+**¿Tiene sentido?** Base débil + ácido fuerte → en la equivalencia queda un ácido → equivalencia **ácida** ✔.
 
-**④ 60 mL:** entran 60 · 0,9310 = 55,86 mmol; sobran 55,86 − 50 = 5,86 mmol en 160 mL = 0,0366 M → **1,44**.
+#### 🧪 Apartado d · 60 mL: me paso
 
-RESULTADO: **a) 9,28 (prof. 9,29) · b) 4,92 · c) 2,67 · d) 1,44**
+[[IMG img/t10_P10-64_L5.svg 100%]]
+
+**④** 60 mL · 0,9310 M = **55,86 mmol de H₃O⁺**:
+
+| | CH₃CH₂COO⁻ | H₃O⁺ | CH₃CH₂COOH |
+|---|---|---|---|
+| Antes (mmol) | 50 | 55,86 | 0 |
+| Reacciona | −50 | −50 | +50 |
+| **Después** | **0** | **5,86** | **50** |
+
+**Sobra ácido fuerte** y manda él (el poquito de H₃O⁺ que daría el CH₃CH₂COOH no se nota al lado):
+1. Volumen: 100 + 60 = **160 mL**.
+2. [H₃O⁺] = 5,86 / 160 = **0,0366 M**.
+3. pH = −log(0,0366) = **1,44**.
+
+**¿Tiene sentido?** Pasado el salto, el pH cae por debajo del de la equivalencia (2,67) ✔.
+
+**Resultado: a) 9,28 (prof. 9,29) · b) 4,92 · c) 2,67 · d) 1,44** ✔
 
 **Lo que tienes que llevarte:**
 - **Sal de ácido débil + HCl** = base débil valorada: equivalencia **ácida**.
+- Base débil valorada con ácido fuerte: lo mismo que al revés — inicio con Kb, tampón con H-H, equivalencia con la Ka del ácido que se forma, después manda el H₃O⁺ que sobra.
 
 ##### P10-65 · Convocatoria de diciembre, 10 de diciembre de 2012 (ej. 3) · (HOCH₂)₃CNH₂ con HCl 0,250 M
 
@@ -1924,27 +1996,46 @@ RESULTADO: **a) 9,28 (prof. 9,29) · b) 4,92 · c) 2,67 · d) 1,44**
 
 ### Los detalles del enunciado
 
-- **«100 mL de (HOCH₂)₃CNH₂… 0,100 M»**: 10 mmol de base débil.
-- **«pKb = 8,1»**: ⚠️ (en este examen; en otros, 5,94). Kb = 7,9·10⁻⁹; pKa 5,9.
-- **«20,0 mL de HCl 0,250 M»**: 5 mmol: **justo la mitad** → pH = pKa. **«40 mL»**: 10 mmol: **equivalencia**.
+- **«Calcula de pH de una disolución que contiene 100 mL de Tris (2-amino-2-hidroximetilpropan-1,3-diol) 0,100 M»**: «Tris» es el nombre corto del **(HOCH₂)₃CNH₂**, el mismo del P10-48. El nombre largo entre paréntesis es su nombre oficial y no hace falta para nada. Lo que importa es el final **–NH₂**, como el amoníaco: ese N **coge un H⁺**, así que es una **base débil**. Cuando lo coge pasa a **(HOCH₂)₃CNH₃⁺**, su ácido. mmol = 100 · 0,100 = **10 mmol de (HOCH₂)₃CNH₂** en el **matraz**.
+- **«en las siguientes condiciones: a) Disolución inicial»**: el Tris solo, sin nada de HCl.
+- **«b) Después de añadir 20,0 mL de HCl 0,250 M»**: el HCl es un ácido **fuerte**: cada H₃O⁺ le **da su H** al Tris, del todo (→). 20,0 · 0,250 = **5 mmol**: **justo la mitad** de los 10.
+- **«c) Después de añadir 40 mL de HCl 0,250 M»**: 40 · 0,250 = **10 mmol**: llega para todos los Tris → **equivalencia**.
+- **«pKb = 8,1»**: Kb = 10⁻⁸·¹ = **7,9·10⁻⁹**. Para su ácido: pKa = 14 − 8,1 = **5,9**, así que Ka = 10⁻⁵·⁹ = **1,26·10⁻⁶**. ⚠️ El Tris de verdad tiene un pKb de unos 5,9 (pKa de unos 8,1, como en otros problemas del tema): parece que aquí se han cambiado los números. Aun así, **manda el del enunciado**, y con él salen las soluciones del profesor.
 
-**Datos:** 10 mmol (HOCH₂)₃CNH₂ · pKb 8,1 · HCl 0,250 M. **Me piden:** pH a 0, 20 y 40 mL.
+**Datos:** 10 mmol de (HOCH₂)₃CNH₂ en 100 mL · pKb 8,1 (pKa 5,9) · HCl 0,250 M. **Me piden:** el pH a 0, 20 y 40 mL.
 
-**¿Qué pasa? Momento a momento:** (HOCH₂)₃CNH₂ solo → mitad y mitad → solo (HOCH₂)₃CNH₃⁺ (10 mmol en 140 mL).
+**Antes de nada: ¿cuándo se acaba el Tris?**
 
 **Reacción** (HOCH₂)₃CNH₂ + H₃O⁺ → (HOCH₂)₃CNH₃⁺ + H₂O
 
-**Lo que vamos a hacer:** Inicio (①). Mitad (②). Equivalencia (③).
+Equivalencia: 10 mmol / 0,250 M = **40 mL**.
+
+| Apartado | V (mL) | mmol H₃O⁺ | Qué hay en el matraz | Cómo saco el pH |
+|---|---|---|---|---|
+| **a** | 0 | 0 | solo (HOCH₂)₃CNH₂ | base débil (Kb) |
+| **b** | 20 | 5 | 5 (HOCH₂)₃CNH₂ + 5 (HOCH₂)₃CNH₃⁺ | tampón mitad y mitad: pH = pKa |
+| **c** | 40 | 10 | solo (HOCH₂)₃CNH₃⁺ | ácido débil (Ka) |
+
+**Lo que vamos a hacer:**
+- a) Tabla con x usando la Kb (①).
+- b) Tabla y H-H, que con mitad y mitad da el pKa (②).
+- c) Tabla, concentración y tabla con x usando la Ka (③).
 
 [[PLAN
-(HOCH₂)₃CNH₂ 0,100 M --[① √(Kb·c)]--> !9,45
-20 mL --[② pH = pKa]--> !5,90
-40 mL: (HOCH₂)₃CNH₃⁺ 0,0714 M --[③ √(Ka·c)]--> !3,52
+a) (HOCH₂)₃CNH₂ 0,100 M --[① Kb · √(Kb·c) → pOH 4,55]--> !9,45
+b) 10 base + 5 H₃O⁺ --[② tabla → 5 / 5 · H-H]--> !5,90
+c) 10 (HOCH₂)₃CNH₃⁺ en 140 mL --[③ Ka · √(Ka·c)]--> !3,52
 ]]
 
-**① Inicio**
+#### 🧪 Paso 0 · El montaje
 
-Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
+[[IMG img/t10_P10-65_L1.svg 100%]]
+
+#### 🧪 Apartado a · La disolución inicial
+
+[[IMG img/t10_P10-65_L2.svg 100%]]
+
+**①** Base débil sola (como el 10.3 del profesor):
 
 **Reacción** (HOCH₂)₃CNH₂ + H₂O ⇌ (HOCH₂)₃CNH₃⁺ + OH⁻
 
@@ -1954,19 +2045,54 @@ Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
 | Cambio | −x | +x | +x |
 | **Equilibrio** | **0,100 − x** | **x** | **x** |
 
-$$K_b = \dfrac{[\text{(HOCH}_{2}\text{)}_{3}\text{CNH}_{3}^{+}]\cdot[\text{OH}^{-}]}{[\text{(HOCH}_{2}\text{)}_{3}\text{CNH}_{2}]} = \dfrac{x\cdot x}{0{,}100 - x}$$
+$$K_b = \dfrac{[\text{(HOCH}_{2}\text{)}_{3}\text{CNH}_{3}^{+}]\cdot[\text{OH}^{-}]}{[\text{(HOCH}_{2}\text{)}_{3}\text{CNH}_{2}]} = \dfrac{x\cdot x}{0{,}100 - x} = 7{,}9\cdot10^{-9}$$
 
-**¿Puedo quitar la x de «0,100 − x»?** Sí: c = 0,100 es mucho mayor que 100·Kb = 7,9·10⁻⁷. Eso quiere decir que se rompe muy poco, así que x es tan pequeña al lado de 0,100 que restarla no cambia nada: 0,100 − x ≈ 0,100. Queda Kb = x²/0,100 → paso el 0,100 multiplicando: x² = Kb·0,100 → raíz: x = √(Kb·0,100):
+**¿Puedo quitar la x?** 100·Kb = 7,9·10⁻⁷, muchísimo menor que 0,100. Así que **sí**: 0,100 − x ≈ 0,100.
+1. Queda x²/0,100 = 7,9·10⁻⁹.
+2. Paso el 0,100 multiplicando: x² = 7,9·10⁻⁹ · 0,100 = **7,9·10⁻¹⁰**.
+3. Raíz: x = √(7,9·10⁻¹⁰) = **2,8·10⁻⁵ M**. Esta x es el **[OH⁻]**.
+4. pOH = −log(2,8·10⁻⁵) = **4,55**.
+5. pH = 14 − 4,55 = **9,45**.
 
 $$[\text{OH}^-] = \sqrt{7{,}9\cdot10^{-9}\cdot0{,}100} = 2{,}8\cdot10^{-5}\ \text{M} \Rightarrow \text{pOH} = 4{,}55 \quad \text{pH} = 9{,}45$$
 
-Ojo: aquí la x es el **[OH⁻]** (la reacción suelta OH⁻), así que primero sale el pOH = −log x, y luego pH = 14 − pOH.
+**¿Tiene sentido?** Es una base, así que el pH tiene que quedar por encima de 7 ✔.
 
-**② 20 mL:** pH = 14 − 8,1 = **5,90**.
+#### 🧪 Apartado b · 20 mL: justo la mitad
 
-**③ 40 mL** (Ka = 10⁻⁵·⁹ = 1,26·10⁻⁶)
+[[IMG img/t10_P10-65_L3.svg 100%]]
 
-Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
+**②** 20,0 mL · 0,250 M = **5 mmol de H₃O⁺**:
+
+| | (HOCH₂)₃CNH₂ | H₃O⁺ | (HOCH₂)₃CNH₃⁺ |
+|---|---|---|---|
+| Antes (mmol) | 10 | 5 | 0 |
+| Reacciona | −5 | −5 | +5 |
+| **Después** | **5** | **0** | **5** |
+
+Quedan la base y su ácido juntos, así que es un **tampón** y uso H-H:
+
+$$\text{pH} = 5{,}9 + \log\dfrac{5}{5}$$
+
+1. 5/5 = **1**.
+2. log 1 = **0** (porque 10⁰ = 1).
+3. pH = 5,9 + 0 = **5,90**, que es justo el pKa.
+
+**Truco que sale de aquí:** si has echado **justo la mitad** del volumen de equivalencia (20 de 40 mL), queda mitad base y mitad ácido. Entonces **pH = pKa, sin cuentas**.
+
+#### 🧪 Apartado c · 40 mL: la equivalencia
+
+[[IMG img/t10_P10-65_L4.svg 100%]]
+
+**③** Entran 10 mmol de H₃O⁺, así que todo el Tris pasa a su ácido:
+
+| | (HOCH₂)₃CNH₂ | H₃O⁺ | (HOCH₂)₃CNH₃⁺ |
+|---|---|---|---|
+| Antes (mmol) | 10 | 10 | 0 |
+| Reacciona | −10 | −10 | +10 |
+| **Después** | **0** | **0** | **10** |
+
+Solo queda el **ácido débil** (HOCH₂)₃CNH₃⁺, con su Cl⁻, que no hace nada. Volumen: 100 + 40 = **140 mL**, así que c = 10 / 140 = **0,0714 M**.
 
 **Reacción** (HOCH₂)₃CNH₃⁺ + H₂O ⇌ (HOCH₂)₃CNH₂ + H₃O⁺
 
@@ -1976,15 +2102,20 @@ Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
 | Cambio | −x | +x | +x |
 | **Equilibrio** | **0,0714 − x** | **x** | **x** |
 
-$$K_a = \dfrac{[\text{(HOCH}_{2}\text{)}_{3}\text{CNH}_{2}]\cdot[\text{H}_{3}\text{O}^{+}]}{[\text{(HOCH}_{2}\text{)}_{3}\text{CNH}_{3}^{+}]} = \dfrac{x\cdot x}{0{,}0714 - x}$$
+$$K_a = \dfrac{[\text{(HOCH}_{2}\text{)}_{3}\text{CNH}_{2}]\cdot[\text{H}_{3}\text{O}^{+}]}{[\text{(HOCH}_{2}\text{)}_{3}\text{CNH}_{3}^{+}]} = \dfrac{x\cdot x}{0{,}0714 - x} = 1{,}26\cdot10^{-6}$$
 
-**¿Puedo quitar la x de «0,0714 − x»?** Sí: c = 0,0714 es mucho mayor que 100·Ka = 1,26·10⁻⁴. Eso quiere decir que se rompe muy poco, así que x es tan pequeña al lado de 0,0714 que restarla no cambia nada: 0,0714 − x ≈ 0,0714. Queda Ka = x²/0,0714 → paso el 0,0714 multiplicando: x² = Ka·0,0714 → raíz: x = √(Ka·0,0714):
+**¿Puedo quitar la x?** 100·Ka = 1,26·10⁻⁴, mucho menor que 0,0714. Así que **sí**.
+1. x² = 1,26·10⁻⁶ · 0,0714 = **9,0·10⁻⁸**.
+2. x = √(9,0·10⁻⁸) = **3,0·10⁻⁴ M**, que es el [H₃O⁺].
+3. pH = −log(3,0·10⁻⁴) = **3,52**.
 
-$$x = \sqrt{1{,}26\cdot10^{-6}\cdot0{,}0714} = 3{,}0\cdot10^{-4}\ \text{M} \Rightarrow \text{pH} = 3{,}52$$
+$$[\text{H}_3\text{O}^+] = \sqrt{1{,}26\cdot10^{-6}\cdot0{,}0714} = 3{,}0\cdot10^{-4}\ \text{M} \Rightarrow \text{pH} = 3{,}52$$
 
-La x es el **[H₃O⁺]**, así que pH = −log x.
+**¿Tiene sentido?** Base débil + ácido fuerte: en la equivalencia queda un ácido, así que la equivalencia es **ácida** ✔.
 
-RESULTADO: **a) 9,45 · b) 5,90 · c) 3,52**
+**Resultado: a) 9,45 · b) 5,90 · c) 3,52** (igual que el profesor ✔)
 
 **Lo que tienes que llevarte:**
 - **Si te piden un volumen que es justo la mitad de V_eq, el pH es el pKa: sin cuentas.**
+- Base débil + ácido fuerte: inicio con Kb, a mitad de camino pH = pKa, en la equivalencia queda el ácido débil (Ka) y el pH es ácido.
+
