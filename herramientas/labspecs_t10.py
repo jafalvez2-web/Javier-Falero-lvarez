@@ -471,12 +471,12 @@ D['P10-1'] = P([('Lo que echo', [('BrAcH', 10, 'r')], ['BrCH₂COOH 0,0500 M', '
                            'ΔTf = 1,86 · 0,0573 = 0,107 °C → Tf = −0,107 °C   ·   Π = 0,0573 · R · T = 1,40 atm'])
 
 D['P10-2'] = P([('Oxálico', [('H₂Ox', 8, 'r')], ['50 mmol H₂Ox']),
-                ('+ NaOH, 50 mmol', [('H₂Ox', 8, 'r'), ('OH⁻', 8, 'x'), ('Na⁺', 8, 'e')], ['el OH⁻ quita el 1.er H⁺']),
-                ('Solo queda HOx⁻', [('HOx⁻', 8, 'p'), ('Na⁺', 8, 'e')], ['50 mmol en 200 mL', '0,250 M de NaHOx'])],
+                ('+ NaOH, 50 mmol', [('H₂Ox', 8, 'r'), ('OH⁻', 8, 'x'), ('Na⁺', 8, 'e')], ['NaOH → Na⁺ + OH⁻', 'el OH⁻ quita el 1.er H⁺']),
+                ('Solo queda HOx⁻', [('HOx⁻', 8, 'p'), ('Na⁺', 8, 'e')], ['50 HOx⁻ + 50 Na⁺', 'en 200 mL'])],
                titulo='P10-2 · Oxálico + NaOH en la misma cantidad: queda la sal ácida (anfótera)',
                etiquetas=['', 'H₂Ox + OH⁻ →|HOx⁻ + H₂O'],
                caja_final=['HOx⁻ puede dar y coger H⁺ (anfótero) → pH = (1,25 + 4,27) / 2 = 2,76',
-                           'Π: NaHOx → Na⁺ + HOx⁻: [Na⁺] 0,250 + [HOx⁻] 0,250 = 0,500 M → Π = 0,500 · R · T ≈ 12,2-12,3 atm'])
+                           'Π: [Na⁺] 0,250 + [HOx⁻] 0,250 = 0,500 M → Π = 0,500 · R · T ≈ 12,2 atm (prof. 12,3)'])
 
 D['P10-3'] = P([('Lo que echo', [('HA', 10, 'r')], ['HA 0,100 M']),
                 ('Se rompe x', [('HA', 7, 'r'), ('A⁻', 3, 'p'), ('H₃O⁺', 3, 'p')], ['quedan 0,100 − x']),
