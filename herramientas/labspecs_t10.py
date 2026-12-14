@@ -1991,6 +1991,25 @@ D['P10-32_L2'] = L32_2
 D['P10-32_L3'] = L32_3
 D['P10-32_L4'] = L32_4
 D['P10-32_L5'] = L32_5
+C_SO4 = '#b8860b'
+
+
+def L33_1():
+    esp = [('CO₃²⁻', C_CO3)] * 2 + [('HCO₃⁻', C_HCO3)] * 3 + [('Na⁺', C_NA)] * 4
+    return _esc_vaso(1, 'Momento 1 · Mezclo 250,0 mL de Na₂CO₃ 0,100 M + 250,0 mL de NaHCO₃ 0,150 M', VE, '10,15', 'pH 10,15 · 500 mL', esp,
+                     ['25,0 mmol CO₃²⁻', '37,5 mmol HCO₃⁻', '→ ya es TAMPÓN', '(pareja del 2.º H)'], ['Quiero 9,50:', 'hay que BAJAR', '→ echo H₂SO₄', '(no Ca(OH)₂)'])
+
+
+def L33_2():
+    return _esc_echo(2, 'Momento 2 · Echo 8,5 mL de H₂SO₄ 1,00 M (8,47 mmol → 16,9 mmol de H₃O⁺)', RO, False, 'H₂SO₄|1,00 M', '8,5 mL', '9,50', 'pH 10,15 → 9,50',
+                     ('H₃O⁺', C_H3O), ('CO₃²⁻', C_CO3), ('H₂O', C_H2O), ('HCO₃⁻', C_HCO3),
+                     (('CO₃²⁻', C_CO3), ('HCO₃⁻', C_HCO3)), ('SO₄²⁻', C_SO4),
+                     ['1 H₂SO₄ suelta 2 H₃O⁺:', 'cada uno le da su H', 'a un CO₃²⁻ (→)'],
+                     ['Quedan 8,1 CO₃²⁻ y hay', '54,4 HCO₃⁻ → sigue', 'siendo tampón, pH 9,50'])
+
+
+D['P10-33_L1'] = L33_1
+D['P10-33_L2'] = L33_2
 
 
 

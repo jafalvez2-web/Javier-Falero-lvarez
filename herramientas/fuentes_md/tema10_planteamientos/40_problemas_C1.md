@@ -1335,39 +1335,94 @@ RESULTADO: **hay que diluir 3,14 veces (hasta ≈ 789 mL, echando ≈ 538 mL de 
 
 ### Los detalles del enunciado
 
-- **«250,0 mL de carbonato sódico 0,100 M y otra de hidrogenocarbonato 0,150 M»**: 25,0 mmol CO₃²⁻ + 37,5 mmol HCO₃⁻: tampón pKa2.
-- **«H₂SO₄ 1,00 M o Ca(OH)₂ 1,00 M… pH 9,50»**: el pH de la mezcla es 10,15 → **bajar** → **H₂SO₄**.
-- **¡Cada H₂SO₄ da 2 H⁺!** (los dos H del sulfúrico se consideran fuertes aquí).
+- **«Se mezclan dos disoluciones de 250,0 mL, una de carbonato sódico 0,100 M y otra de hidrogenocarbonato sódico 0,150 M»**: echo dos botellas en el mismo vaso. Las dos son sales y se rompen enteras:
+  - carbonato sódico: Na₂CO₃ → 2 Na⁺ + **CO₃²⁻**
+  - hidrogenocarbonato sódico (bicarbonato): NaHCO₃ → Na⁺ + **HCO₃⁻**
+- CO₃²⁻ y HCO₃⁻ son la misma cosa con **un H de diferencia**: la pareja del **2.º H** del ácido carbónico (H₂CO₃ → HCO₃⁻ → CO₃²⁻). Juntas = **ya es un tampón** (como el P10-29).
+- **«¿Cuál es el pH de la disolución resultante?»**: el pH de la mezcla, antes de echar nada más.
+- **«¿Qué volumen de H₂SO₄ 1,00 M o Ca(OH)₂ 1,00 M hay que añadir para llevarla a un pH de 9,50?»**: no dicen cuál. Primero miro el pH que tengo y decido si bajar (H₂SO₄, ácido) o subir (Ca(OH)₂, base).
+- **¡Ojo con el H₂SO₄!** El ácido sulfúrico tiene **dos H** y aquí los suelta **los dos** (se toma como fuerte): H₂SO₄ + 2 H₂O → **2 H₃O⁺** + SO₄²⁻. Así que **cada mmol de H₂SO₄ da 2 mmol de H₃O⁺**. (Igual con el Ca(OH)₂, que daría 2 OH⁻.)
+- **«pKa1(H₂CO₃) = 6,35; pKa2(H₂CO₃) = 10,33»**: uso el **pKa2**, el de la pareja HCO₃⁻/CO₃²⁻.
 
-**Datos:** 25,0 mmol CO₃²⁻ · 37,5 mmol HCO₃⁻ · pKa2 = 10,33 · H₂SO₄ 1,00 M. **Me piden:** pH y mL.
+**Datos:** 250,0 mL Na₂CO₃ 0,100 M · 250,0 mL NaHCO₃ 0,150 M · H₂SO₄ o Ca(OH)₂ 1,00 M · pH final 9,50 · pKa2 = 10,33. **Me piden:** el pH de la mezcla y los mL que hay que echar.
 
-**¿Qué pasa? Momento a momento:**
-- **Momento 1:** tampón, pH 10,15.
-- **Momento 2:** y mmol de H₃O⁺: CO₃²⁻ + H₃O⁺ → HCO₃⁻ + H₂O.
-- **Momento 3:** 25,0 − y de CO₃²⁻ y 37,5 + y de HCO₃⁻.
+**Antes de nada: son DOS momentos.**
+
+| Momento | Qué hago | Cómo |
+|---|---|---|
+| **1** | mezclo las dos botellas y miro el pH | mmol de cada una + H-H → decido H₂SO₄ o Ca(OH)₂ |
+| **2** | echo H₂SO₄ hasta pH 9,50 | tabla en mmol de H₃O⁺ + H-H al revés; al final, ÷ 2 |
+
+**Lo que vamos a hacer:**
+- Momento 1: los mmol (①) y el pH (②).
+- Momento 2: qué hace el H₂SO₄ y la tabla (③), la y con H-H (④), y de H₃O⁺ a mL de H₂SO₄ (⑤).
+
+[[PLAN
+Momento 1: 25,0 mmol CO₃²⁻ + 37,5 mmol HCO₃⁻ --[② 10,33 + log(25,0/37,5)]--> !pH 10,15 --[quiero 9,50: bajar]--> H₂SO₄
+Momento 2: 25,0 CO₃²⁻ + y H₃O⁺ --[④ (25,0 − y)/(37,5 + y) = 10^−0,83]--> y = 16,9 mmol H₃O⁺ --[⑤ ÷ 2]--> 8,47 mmol H₂SO₄ --[÷ 1,00 M]--> !8,5 mL de H₂SO₄
+]]
+
+#### 🧪 Momento 1 · Mezclo las dos botellas
+
+[[IMG img/t10_P10-33_L1.svg 100%]]
+
+**① Los mmol** (mL · M = mmol):
+- Na₂CO₃: 250,0 · 0,100 = **25,0 mmol de CO₃²⁻**.
+- NaHCO₃: 250,0 · 0,150 = **37,5 mmol de HCO₃⁻**.
+- Volumen: 250,0 + 250,0 = **500 mL**.
+
+**② El pH de la mezcla.** Ya es tampón → **Henderson-Hasselbalch directo**. Arriba la base (CO₃²⁻, la que tiene un H menos), abajo el ácido (HCO₃⁻):
+
+$$\text{pH} = 10{,}33 + \log\dfrac{25{,}0}{37{,}5} = 10{,}33 + \log 0{,}667 = 10{,}33 - 0{,}18 = 10{,}15$$
+
+(El log de un número menor que 1 es negativo: hay menos base que ácido → pH un poco por debajo del pKa2.)
+
+**¿Subir o bajar?** Estoy en 10,15 y quiero 9,50: hay que **bajar** → echo **H₂SO₄** (el Ca(OH)₂ lo subiría).
+
+#### 🧪 Momento 2 · Echo el H₂SO₄
+
+[[IMG img/t10_P10-33_L2.svg 100%]]
+
+**③ Qué hace el H₂SO₄:**
+1. Se rompe **entero** y suelta **sus dos H**: H₂SO₄ + 2 H₂O → 2 H₃O⁺ + SO₄²⁻.
+2. Cada H₃O⁺ le da su H a la base del tampón, el **CO₃²⁻**, del todo (→):
 
 **Reacción** CO₃²⁻ + H₃O⁺ → HCO₃⁻ + H₂O
 
-**Lo que vamos a hacer:** pH (①). H-H para y (②). H₂SO₄ = y/2 (③).
+3. El SO₄²⁻ no hace nada.
 
-[[PLAN
-25,0 + 37,5 mmol --[① H-H]--> !pH 10,15 --[② (25 − y)/(37,5 + y) = 10^−0,83]--> y = 16,9 mmol H⁺ --[③ ÷ 2 ÷ 1,00 M]--> !8,5 mL H₂SO₄
-]]
+**Truco para no liarse:** hago la tabla con los **mmol de H₃O⁺** (los llamo **y**), y solo al final los paso a H₂SO₄ dividiendo entre 2. Ojo: ya había **37,5 de HCO₃⁻** desde el principio, así que al final hay 37,5 **más** los y que se fabrican:
 
-**① pH:** 10,33 + log (25,0/37,5) = 10,33 − 0,18 = **10,15**.
+| | CO₃²⁻ | H₃O⁺ | HCO₃⁻ |
+|---|---|---|---|
+| Antes (mmol) | 25,0 | y | 37,5 |
+| Reacciona | −y | −y | +y |
+| **Después** | **25,0 − y** | **0** | **37,5 + y** |
 
-**② H-H**
+**④ Henderson-Hasselbalch con pH 9,50:**
 
-$$\dfrac{25{,}0 - y}{37{,}5 + y} = 10^{-0{,}83} = 0{,}148 \Rightarrow 25{,}0 - y = 5{,}55 + 0{,}148\,y \Rightarrow y = 16{,}9\ \text{mmol}$$
+$$9{,}50 = 10{,}33 + \log\dfrac{25{,}0 - y}{37{,}5 + y}$$
 
-**Despeje** (molde 3 del Paso 3): 0,148 · 37,5 = 5,55 → 25,0 − y = 5,55 + 0,148·y → 25,0 − 5,55 = 1,148·y → 19,45 = 1,148·y → y = **16,9 mmol**. Comprobación: 8,1/54,4 = 0,149 ✓
+Despejo la y paso a paso (molde 3 del Paso 3, el de «ya había de las dos», como en el P10-29):
+1. Paso el 10,33 restando: log[(25,0 − y)/(37,5 + y)] = 9,50 − 10,33 = **−0,83**.
+2. Quito el log: (25,0 − y)/(37,5 + y) = 10⁻⁰·⁸³ = **0,148**.
+3. El (37,5 + y) de abajo lo paso multiplicando: 25,0 − y = 0,148·(37,5 + y) = 0,148·37,5 + 0,148·y = **5,55 + 0,148·y**.
+4. Las y a la derecha y los números a la izquierda: 25,0 − 5,55 = y + 0,148·y → **19,45 = 1,148·y**.
+5. Paso el 1,148 dividiendo: y = 19,45 / 1,148 = **16,9 mmol de H₃O⁺**.
 
-**③ H₂SO₄:** 16,9 / 2 = 8,47 mmol → **8,5 mL** de H₂SO₄ 1,00 M.
+**Compruebo:** CO₃²⁻ = 25,0 − 16,9 = **8,1 mmol**; HCO₃⁻ = 37,5 + 16,9 = **54,4 mmol**. 8,1 / 54,4 = 0,149 → log 0,149 = −0,83 → pH = 10,33 − 0,83 = **9,50** ✔.
 
-RESULTADO: **pH = 10,15 · 8,5 mL de H₂SO₄ 1,00 M**
+**⑤ De H₃O⁺ a mL de H₂SO₄.** Cada H₂SO₄ da 2 H₃O⁺, así que necesito **la mitad** de H₂SO₄:
+
+$$n_{\text{H}_2\text{SO}_4} = \dfrac{16{,}9}{2} = 8{,}47\ \text{mmol} \quad\Rightarrow\quad V = \dfrac{8{,}47\ \text{mmol}}{1{,}00\ \text{M}} = 8{,}5\ \text{mL}$$
+
+**¿Tiene sentido?** Si te olvidas del ÷ 2 te saldrían 16,9 mL: el doble. El H₂SO₄ «vale por dos» ácidos como el HCl.
+
+RESULTADO: **pH de la mezcla = 10,15 · hay que echar H₂SO₄: 8,5 mL de H₂SO₄ 1,00 M**
 
 **Lo que tienes que llevarte:**
 - **H₂SO₄ → 2 H⁺; Ca(OH)₂ → 2 OH⁻.** Divide entre 2 al final.
+- **Con H₂SO₄ haz la tabla en H₃O⁺** y divide entre 2 solo al final: así la tabla es igual que con HCl.
 
 ##### P10-34 · Segunda convocatoria, 14 de septiembre de 2021 (ej. 3) · Trietilamina + HCl: pH, Π, y HCl hasta pH 10
 
