@@ -1152,36 +1152,129 @@ $$\dfrac{600 - y}{y} = 10^{0{,}4} = 2{,}51 \Rightarrow y = \dfrac{600}{3{,}51} =
 
 ### Los detalles del enunciado
 
-- **«100 mL… pH 9,00»**: NH₃/NH₄⁺ = 10^(9,00 − 9,26) = **0,550**.
-- **«presión osmótica equivalente a… NaCl 0,86 %… densidad 1,005 g/mL»**: aquí el % es en **masa**: 1 L pesa 1005 g → 8,64 g de NaCl → 0,148 M; NaCl → Na⁺ + Cl⁻ → **c_total = 0,296 M**. En 100 mL: **29,6 mmol de especies**.
-- **Especies del tampón:** NH₄Cl → NH₄⁺ + Cl⁻, así que hay NH₃ (a) + NH₄⁺ (b) + Cl⁻ (b) = a + 2b.
-- **«NH₃ comercial (30 %, 0,92 g/mL)»**: 1000·0,92·0,30/17,03 = **16,2 M**.
+- **«Se necesita preparar 100 mL de una disolución reguladora de pH 9,00»**: «reguladora» = **tampón**. El vaso final: 100 mL a pH 9,00. Lo voy a hacer con la pareja **NH₄⁺ (ácido) / NH₃ (base)** (lo dicen los ingredientes de abajo).
+- **«que tenga una presión osmótica equivalente a la de una disolución de NaCl 0,86 % a 37 °C»**: el NaCl 0,86 % es el **suero fisiológico** (lo que tiene la sangre). Quieren que mi tampón tenga **la misma Π** que él (se dice «isoosmótico»). Esto es una **segunda condición**, además del pH.
+- **«(M = 58,44 g/mol, densidad de la disolución 1,005 g/mL)»**: los datos del NaCl, para pasar ese 0,86 % (en masa) a molaridad.
+- **«¿Cuántos mililitros de NH₃ comercial (riqueza del 30 %, densidad 0,92 g/mL, M = 17,03 g/mol)»**: el amoníaco de la botella del laboratorio. Como el HCl concentrado del P10-48: no viene en molaridad → **primero lo paso a M**.
+- **«y cuántos gramos de NH₄Cl (M = 53,49 g/mol) hacen falta?»**: el NH₄Cl es un sólido blanco (una sal). Al disolverlo da el **NH₄⁺**, el ácido de la pareja.
+- **«pKb = 4,74»**: es la del NH₃. Para H-H necesito el pKa de la pareja: pKa = 14 − 4,74 = **9,26**.
 
-**Datos:** a/b = 0,550 · a + 2b = 29,6 mmol · NH₃ 16,2 M · M(NH₄Cl) 53,49. **Me piden:** mL de NH₃ y g de NH₄Cl.
+**Datos:** 100 mL · pH 9,00 · pKa 9,26 · NaCl 0,86 % (1,005 g/mL, 58,44 g/mol) · NH₃ 30 % (0,92 g/mL, 17,03 g/mol) · NH₄Cl 53,49 g/mol. **Me piden:** mL de NH₃ comercial y g de NH₄Cl.
 
-**¿Qué pasa? Momento a momento:** mezclo a mmol de NH₃ y b de NH₄Cl (sin reacción) y enraso a 100 mL. Dos condiciones: el pH y la Π.
+**Antes de nada: aquí NO hay reacción.** Echo NH₃ (la base) y NH₄Cl (que da el ácido NH₄⁺): las **dos formas de la pareja ya hechas**, como en el método a del P10-47. Solo se juntan. Mis incógnitas:
+- **a** = mmol de NH₃ que echo;
+- **b** = mmol de NH₄Cl que echo.
 
-**Lo que vamos a hacer:** Concentración total de especies del NaCl (①). Sistema (②). Pasar a mL y g (③).
+Dos incógnitas → necesito **dos ecuaciones**, y el enunciado me da dos condiciones:
+
+| Condición | Qué me dice | Ecuación |
+|---|---|---|
+| **el pH 9,00** | H-H: cuántos NH₃ por cada NH₄⁺ | ① a/b = 0,550 |
+| **la misma Π que el NaCl 0,86 %** | cuántas especies disueltas en total | ② a + 2b = 29,6 |
+
+**Lo que vamos a hacer:**
+- la ecuación del pH (①);
+- el NaCl → cuántas especies tiene (②a) y la ecuación de la Π (②b);
+- resolver el sistema (③);
+- el NH₃ comercial a molaridad (④) y pasar a mL y a gramos (⑤).
 
 [[PLAN
-NaCl 0,86 % --[① Na⁺ + Cl⁻]--> 29,6 mmol de especies en 100 mL
-a = 0,550 b · a + 2b = 29,6 --[②]--> b = 11,6 · a = 6,38 mmol --[③ ÷ 16,2 M · × 53,49]--> !0,39 mL NH₃ · 0,62 g NH₄Cl
+pH 9,00 --[① H-H: 10^(9,00 − 9,26)]--> a/b = 0,550
+NaCl 0,86 % --[②a me imagino 1 L → 0,148 M → Na⁺ + Cl⁻]--> 29,6 mmol de especies --[②b misma Π → mismas especies]--> a + 2b = 29,6
+las dos ecuaciones --[③ cambio a por 0,550·b]--> b = 11,6 · a = 6,38 mmol --[④ NH₃ 16,2 M · ⑤ ÷ M y × masa molar]--> !0,39 mL NH₃ · 0,62 g NH₄Cl
 ]]
 
-**① Especies del NaCl** (me imagino 1 L de la disolución de NaCl: pesa 1005 g; el 0,86 % es NaCl: 1005 · 0,0086 = 8,64 g; 8,64/58,44 = 0,148 mol en 1 L): 0,148 M → [Na⁺] + [Cl⁻] = 0,148 + 0,148 = 0,296 M → 29,6 mmol en 100 mL.
+#### 🧪 Paso 1 · La condición del pH
 
-**② Sistema** (dos incógnitas, dos ecuaciones, como en la herramienta 3 del Tipo B):
-1. La del pH: a/b = 0,550 → **a = 0,550·b**.
-2. La de la Π: a + 2b = 29,6. Meto la primera: 0,550·b + 2·b = 29,6 → **2,550·b = 29,6** → b = 29,6/2,550 = **11,6 mmol** de NH₄Cl.
-3. a = 0,550 · 11,6 = **6,38 mmol** de NH₃. Comprobación: 6,38 + 2·11,6 = 29,6 ✓
+**① H-H** con pKa = 9,26 (base = NH₃ = a; ácido = NH₄⁺ = b; los mmol valen porque el volumen se tacha):
 
-**③ Pasar a lo que se mide:** 6,38/16,2 = **0,39 mL** de NH₃ comercial; 11,6 · 53,49 = 621 mg = **0,62 g** de NH₄Cl.
+$$9{,}00 = 9{,}26 + \log\dfrac{a}{b}$$
 
-RESULTADO: **0,39 mL de NH₃ comercial y 0,62 g de NH₄Cl**
+1. Paso el 9,26 restando: log(a/b) = 9,00 − 9,26 = **−0,26**.
+2. Quito el log: a/b = 10⁻⁰·²⁶ = **0,550**. Es decir: **0,55 NH₃ por cada NH₄⁺**.
+3. Paso la b multiplicando: **a = 0,550·b** (ecuación ①).
+
+**¿Tiene sentido?** 9,00 está por **debajo** del pKa (9,26) → tiene que haber **más ácido que base** → a/b menor que 1 ✔.
+
+Pero esto solo me da la **proporción**: igual valdría 1 NH₃ y 2 NH₄⁺ que 100 y 200. Para saber **cuántos**, necesito la otra condición.
+
+#### 🧪 Paso 2 · La condición de la Π: ¿cuántas especies tiene el suero?
+
+[[IMG img/t10_P10-49_L1.svg 100%]]
+
+**Qué significa «la misma Π».** La presión osmótica es Π = c_total·R·T, donde c_total es la suma de las concentraciones de **todo lo que hay disuelto** (cada molécula y cada ion cuenta). Los dos vasos están a la misma T (37 °C) y R es la misma → si quiero la misma Π, necesito **la misma c_total**. (Por eso la T no hace falta para nada: está en los dos lados y se tacha.)
+
+**②a Las especies del NaCl.** El 0,86 % es en masa → me imagino **1 L** de esa disolución, como con el HCl del P10-48:
+1. **Lo que pesa:** 1000 mL · 1,005 g/mL = **1005 g**.
+2. **Cuánto es NaCl:** 1005 g · 0,0086 = **8,64 g**.
+3. **A moles:** 8,64 g ÷ 58,44 g/mol = **0,148 mol** → en 1 L → **0,148 M** de NaCl.
+4. **Se rompe** (es una sal: → del todo):
+
+**Reacción** NaCl → Na⁺ + Cl⁻
+
+Cada NaCl da un Na⁺ y un Cl⁻: [Na⁺] = 0,148 M y [Cl⁻] = 0,148 M → c_total = 0,148 + 0,148 = **0,296 M**.
+
+5. En mis **100 mL**: 0,296 M · 100 mL = **29,6 mmol de especies**. Eso es lo que tiene que tener mi tampón.
+
+**②b Las especies de mi tampón.** Escribo qué hace cada ingrediente en el agua:
+- **NH₃** (a mmol): es una base **débil** → casi no reacciona (⇌, muy poco). Se queda como **a mmol de NH₃**.
+- **NH₄Cl** (b mmol): es una **sal** → se rompe entera:
+
+**Reacción** NH₄Cl → NH₄⁺ + Cl⁻
+
+Da **b mmol de NH₄⁺** y **b mmol de Cl⁻**.
+
+Sumo todo lo que hay disuelto: a (NH₃) + b (NH₄⁺) + b (Cl⁻) = **a + 2b**. Y tiene que ser igual que el suero:
+
+$$a + 2b = 29{,}6\ \text{mmol} \quad \text{(ecuación ②)}$$
+
+(⚠️ Que el NH₃ y el NH₄⁺ casi no reaccionen con el agua lo damos por bueno: lo poquísimo que se rompe no cambia la suma.)
+
+#### 🧪 Paso 3 · Resuelvo el sistema
+
+**③** Tengo dos ecuaciones:
+- ① a = 0,550·b
+- ② a + 2b = 29,6
+
+Paso a paso:
+1. En la ② cambio la **a** por lo que vale según la ①: 0,550·b + 2·b = 29,6.
+2. Junto las b: 0,550 + 2 = 2,550 → **2,550·b = 29,6**.
+3. Paso el 2,550 dividiendo: b = 29,6 / 2,550 = **11,6 mmol de NH₄Cl**.
+4. Vuelvo a la ①: a = 0,550 · 11,6 = **6,38 mmol de NH₃**.
+
+$$0{,}550\,b + 2b = 29{,}6 \Rightarrow b = \dfrac{29{,}6}{2{,}550} = 11{,}6\ \text{mmol} \qquad a = 0{,}550\cdot11{,}6 = 6{,}38\ \text{mmol}$$
+
+**Compruebo las dos condiciones:**
+- pH: 6,38/11,6 = 0,550 → log 0,550 = −0,26 → pH = 9,26 − 0,26 = **9,00** ✔.
+- Π: 6,38 + 11,6 + 11,6 = **29,6 mmol** ✔ (igual que el suero).
+
+#### 🧪 Paso 4 · De mmol a lo que mido en el laboratorio
+
+[[IMG img/t10_P10-49_L2.svg 100%]]
+
+**④ El NH₃ comercial a molaridad** (me imagino 1 L de la botella):
+1. **Lo que pesa:** 1000 mL · 0,92 g/mL = **920 g**.
+2. **Cuánto es NH₃:** 920 g · 0,30 = **276 g de NH₃**.
+3. **A moles:** 276 g ÷ 17,03 g/mol = **16,2 mol** → en 1 L → **NH₃ comercial = 16,2 M**.
+
+**⑤ Lo que echo:**
+- **NH₃:** V = mmol / M = 6,38 mmol / 16,2 M = **0,39 mL** (unas gotas: con pipeta).
+- **NH₄Cl:** masa = mmol × masa molar = 11,6 mmol × 53,49 mg/mmol = 621 mg = **0,62 g** (la masa molar en g/mol vale lo mismo en mg/mmol).
+
+[[IMG img/t10_P10-49_L3.svg 100%]]
+
+Y después **enraso a 100 mL** con agua: así las concentraciones son las que he calculado.
+
+**¿Tiene sentido?**
+- El NH₃ comercial está muy concentrado (16,2 M) → hace falta muy poco volumen ✔.
+- Hay más NH₄Cl (11,6) que NH₃ (6,38): pH por debajo del pKa ✔.
+
+**Resultado: 0,39 mL de NH₃ comercial y 0,62 g de NH₄Cl, enrasando a 100 mL** (el profesor: 0,39 mL y 0,62 g ✔).
 
 **Lo que tienes que llevarte:**
 - **El NH₄Cl se disocia en dos especies** (NH₄⁺ y Cl⁻); el NH₃ queda como molécula.
 - ⚠️ La temperatura (37 °C) no hace falta: las dos Π se comparan a la misma T.
+- **Dos condiciones = dos ecuaciones**: el pH da la proporción (a/b) y la Π da cuántos en total (a + 2b).
 
 ##### P10-50 · Segundo parcial, 19 de enero de 2012 (ej. 3) · NH₃/NH₄Cl 0,250 M ajustado a pH 9,0: volumen, concentraciones y Π
 

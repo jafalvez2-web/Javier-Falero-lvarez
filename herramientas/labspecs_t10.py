@@ -2431,6 +2431,61 @@ def L48_3():
 D['P10-48_L1'] = L48_1
 D['P10-48_L2'] = L48_2
 D['P10-48_L3'] = L48_3
+def _cajas_conc(n, titulo, col, bot_txt, pasos, final, x0=165, w=128, paso=140):
+    o = [_cab(n, titulo, col)]
+    o.append(_botella(70, 240, '', bot_txt, col))
+    o.append(t(70, 262, '1 L = 1000 mL', 10.5, 'bold', col))
+    xs = []
+    for k, (tit, l1, l2) in enumerate(pasos):
+        x = x0 + k * paso
+        xs.append(x)
+        o.append(f"<rect x='{x}' y='95' width='{w}' height='90' rx='10' fill='#f4f4f4' stroke='{col}' stroke-width='1.6'/>")
+        o.append(t(x + w / 2, 120, tit, 10.5, 'bold', col) + t(x + w / 2, 145, l1, 9.5, 'normal', '#222') + t(x + w / 2, 168, l2, 10.5, 'bold', '#222'))
+    o.append(f"<line x1='105' y1='140' x2='{x0 - 4}' y2='140' stroke='#666' stroke-width='2' marker-end='url(#pta)'/>")
+    for x in xs[:-1]:
+        o.append(f"<line x1='{x + w + 1}' y1='140' x2='{x + paso - 3}' y2='140' stroke='#666' stroke-width='2' marker-end='url(#pta)'/>")
+    o.append(t(430, 230, final, 12, 'bold', MO))
+    return fig(275, ''.join(o))
+
+
+def L49_1():
+    return _cajas_conc(1, 'La referencia: el NaCl 0,86 % (me imagino 1 L) → cuántas especies hay', VE, 'NaCl|0,86 %',
+                       (('① lo que pesa', '1000 mL · 1,005 g/mL', '= 1005 g'),
+                        ('② cuánto es NaCl', '1005 g · 0,0086', '= 8,64 g'),
+                        ('③ a moles', '8,64 g ÷ 58,44', '= 0,148 mol → 0,148 M'),
+                        ('④ se rompe', 'NaCl → Na⁺ + Cl⁻', '0,148 + 0,148 = 0,296 M')),
+                       '0,296 M de especies → en 100 mL: 29,6 mmol. ¡Eso es lo que tiene que tener mi tampón!', x0=135, w=135, paso=148)
+
+
+def L49_2():
+    return _cajas_conc(2, 'El NH₃ comercial: me imagino 1 L de la botella y lo paso a molaridad', AZ, 'NH₃|30 %',
+                       (('① lo que pesa', '1000 mL · 0,92 g/mL', '= 920 g'),
+                        ('② cuánto es NH₃', '920 g · 0,30', '= 276 g de NH₃'),
+                        ('③ a moles', '276 g ÷ 17,03 g/mol', '= 16,2 mol')),
+                       '16,2 mol en 1 L → el NH₃ comercial es 16,2 M', x0=175, w=150, paso=170)
+
+
+def L49_3():
+    o = [_cab(3, 'Preparo el tampón: 0,39 mL de NH₃ comercial + 0,62 g de NH₄Cl, y enraso a 100 mL', MO)]
+    o.append(_botella(40, 240, '', 'NH₃|16,2 M', C_NH3) + _vierte(40, 140, 205, 150, '0,39 mL', C_NH3))
+    o.append(_bote(120, 235, 'NH₄Cl', C_NH4) + _espatula(140, 125, 215, 115))
+    o.append(t(150, 100, '0,62 g', 10.5, 'bold', C_NH4))
+    o.append(vaso(235, 250, 110, 105, 'agua', .8))
+    o.append(_phmetro(262, 30, '9,00', 262, 215, MO))
+    o.append(t(235, 266, 'enraso a 100 mL', 10.5, 'bold', '#333'))
+    cx, cy = 600, 150
+    o.append(_lupa(cx, cy, 95, (285, 200)))
+    o.append(_el(cx - 38, cy - 55, 'NH₃', C_NH3, 9) + _el(cx + 38, cy - 55, 'NH₄⁺', C_NH4, 9))
+    o.append(_el(cx - 55, cy - 10, 'NH₄⁺', C_NH4, 9) + _el(cx + 55, cy - 10, 'NH₄⁺', C_NH4, 9) + _el(cx, cy - 10, 'NH₃', C_NH3, 9))
+    o.append(_m(cx - 40, cy + 40, 'Cl⁻', C_CL, 13) + _m(cx + 5, cy + 45, 'Cl⁻', C_CL, 13) + _m(cx + 48, cy + 38, 'Cl⁻', C_CL, 13))
+    o.append(_txt(364, 52, ['6,38 mmol NH₃', '11,6 mmol NH₄⁺', '11,6 mmol Cl⁻'], MO, 10.5))
+    o.append(_txt(352, 214, ['Total 29,6 mmol', '= lo del NaCl → misma Π', 'NH₃/NH₄⁺ = 0,55 → pH 9,00'], VE, 10.5))
+    return fig(290, ''.join(o))
+
+
+D['P10-49_L1'] = L49_1
+D['P10-49_L2'] = L49_2
+D['P10-49_L3'] = L49_3
 
 
 
