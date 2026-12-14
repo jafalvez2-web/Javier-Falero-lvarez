@@ -1107,27 +1107,44 @@ $$[\text{OH}^-] = \sqrt{1{,}86\cdot10^{-10}\cdot0{,}0429} = 2{,}82\cdot10^{-6}\ 
 
 ### Los detalles del enunciado
 
-- **«50,0 mL de trietilamina 0,120 M (pKb = 3,22)»**: 6 mmol de base débil; Kb = 6,0·10⁻⁴; pKa((CH₃CH₂)₃NH⁺) = 10,78.
-- **«HCl 0,200 M»**: V_eq = 6/0,200 = **30 mL**; mitad, 15 mL.
-- **«los tres puntos más importantes»**: inicio, tampón (mitad) y equivalencia.
+- **«Calcula los tres puntos más importantes de la curva de valoración»**: con algo que solo tiene **un** H que coger o dar, los puntos importantes son **tres**: el inicio, la mitad (disolución reguladora) y la equivalencia.
+- **«de 50,0 mL de una disolución de trietilamina 0,120 M»**: en el **matraz**. La trietilamina es **(CH₃CH₂)₃N**: un N con tres trozos CH₃CH₂– pegados. Como el NH₃, ese N **coge un H⁺** → es una **base débil**. Al cogerlo se convierte en **(CH₃CH₂)₃NH⁺** (su ácido conjugado). mmol = 50,0 · 0,120 = **6 mmol**.
+- **«(pKb = 3,22)»**: Kb = 10⁻³·²² = **6,03·10⁻⁴**. Para H-H necesito el pKa de la pareja: pKa = 14 − 3,22 = **10,78**.
+- **«con HCl 0,200 M»**: en la **bureta**, ácido fuerte. Cada H₃O⁺ le pone un H a una (CH₃CH₂)₃N, del todo. El pH **baja**: es la curva «al revés» (Paso 4 de la teoría de este tipo).
 
-**Datos:** 6 mmol (CH₃CH₂)₃N · pKb 3,22 · HCl 0,200 M. **Me piden:** V y pH de los tres puntos.
+**Datos:** 6 mmol de (CH₃CH₂)₃N en 50,0 mL · pKb 3,22 (pKa 10,78) · HCl 0,200 M. **Me piden:** V y pH de los tres puntos.
 
-**¿Qué pasa? Momento a momento:** (CH₃CH₂)₃N sola → mitad (CH₃CH₂)₃N/(CH₃CH₂)₃NH⁺ → solo (CH₃CH₂)₃NH⁺ en 80 mL.
+**Antes de nada: ¿cuándo se acaba la base?**
 
 **Reacción** (CH₃CH₂)₃N + H₃O⁺ → (CH₃CH₂)₃NH⁺ + H₂O
 
-**Lo que vamos a hacer:** Inicio por 2.º grado (①). Mitad (②). Equivalencia (③).
+1. Equivalencia: 6 mmol / 0,200 M = **30,0 mL**.
+2. La mitad: **15,0 mL**.
+
+| Punto | V (mL) | mmol H₃O⁺ | Qué hay en el matraz | Cómo saco el pH |
+|---|---|---|---|---|
+| **① inicio** | 0 | 0 | solo (CH₃CH₂)₃N | base débil sola (Kb) |
+| **② reguladora** | 15,0 | 3 | 3 base + 3 ácido | mitad y mitad: pH = pKa |
+| **③ equivalencia** | 30,0 | 6 | solo (CH₃CH₂)₃NH⁺ | ácido débil solo (Ka) |
+
+**Lo que vamos a hacer:** ① tabla con x y Kb (2.º grado); ② tabla de mmol + H-H; ③ tabla de mmol, concentración y tabla con x con la Ka.
 
 [[PLAN
-(CH₃CH₂)₃N 0,120 M --[① 2.º grado con Kb]--> !11,91
-15 mL --[② pH = pKa]--> !10,78
-6 mmol (CH₃CH₂)₃NH⁺ / 80 mL --[③ √(Ka·c)]--> !5,95
+6 mmol --[÷ 0,200 M]--> V_eq = 30,0 mL · mitad 15,0 mL
+① (CH₃CH₂)₃N 0,120 M --[Kb · 2.º grado]--> [OH⁻] = 8,21·10⁻³ --[pOH → 14 − pOH]--> !① 11,91
+② 3 base + 3 ácido --[log 1 = 0]--> !② 10,78
+③ 6 mmol (CH₃CH₂)₃NH⁺ en 80 mL --[Ka = 10^−10,78 · √(Ka·c)]--> !③ 5,95
 ]]
 
-**① Inicio** (100·Kb = 0,06 ≈ c → 2.º grado)
+#### 🧪 Paso 0 · El montaje
 
-Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
+[[IMG img/t10_P10-58_L1.svg 100%]]
+
+#### 🧪 Punto ① · V = 0: la trietilamina sola
+
+[[IMG img/t10_P10-58_L2.svg 100%]]
+
+Base débil sola: unas pocas moléculas le quitan un H al agua y sueltan OH⁻. Como el profesor (10.3):
 
 **Reacción** (CH₃CH₂)₃N + H₂O ⇌ (CH₃CH₂)₃NH⁺ + OH⁻
 
@@ -1137,19 +1154,52 @@ Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
 | Cambio | −x | +x | +x |
 | **Equilibrio** | **0,120 − x** | **x** | **x** |
 
-$$K_b = \dfrac{[\text{(CH}_{3}\text{CH}_{2}\text{)}_{3}\text{NH}^{+}]\cdot[\text{OH}^{-}]}{[\text{(CH}_{3}\text{CH}_{2}\text{)}_{3}\text{N}]} = \dfrac{x\cdot x}{0{,}120 - x}$$
+$$K_b = \dfrac{[\text{(CH}_{3}\text{CH}_{2}\text{)}_{3}\text{NH}^{+}]\cdot[\text{OH}^{-}]}{[\text{(CH}_{3}\text{CH}_{2}\text{)}_{3}\text{N}]} = \dfrac{x\cdot x}{0{,}120 - x} = 6{,}03\cdot10^{-4}$$
 
-**¿Puedo quitar la x de «0,120 − x»?** No. 100·Kb = 0,060 no es mucho menor que c = 0,120: se rompe bastante y la x no se puede despreciar. Me quedo con la ecuación entera: paso el (0,120 − x) multiplicando, x² = Kb·(0,120 − x) = Kb·0,120 − Kb·x, y lo paso todo a un lado: x² + Kb·x − Kb·0,120 = 0. Es de 2.º grado (a = 1, b = Kb, y el número suelto −Kb·0,120); con la fórmula x = [−b + √(b² − 4·a·(número suelto))]/2 (me quedo con el +, porque con el − la x saldría negativa):
+**¿Puedo quitar la x?** 100·Kb = 0,0603 y c = 0,120: solo es el doble, la regla se cumple **por muy poco**. Es una base débil «bastante fuerte» y el profesor resuelve la ecuación entera. Paso a paso:
+1. Paso el (0,120 − x) multiplicando: x² = 6,03·10⁻⁴ · (0,120 − x).
+2. Reparto: x² = 7,24·10⁻⁵ − 6,03·10⁻⁴·x.
+3. Todo a la izquierda: **x² + 6,03·10⁻⁴·x − 7,24·10⁻⁵ = 0** (a = 1, b = 6,03·10⁻⁴, número suelto = −7,24·10⁻⁵).
+4. Fórmula: x = [−b + √(b² − 4·a·(número suelto))] / 2a.
+5. Dentro de la raíz: b² = 3,6·10⁻⁷; −4·1·(−7,24·10⁻⁵) = 2,894·10⁻⁴; suma = **2,898·10⁻⁴** → raíz = **0,01702**.
+6. x = (−0,000603 + 0,01702) / 2 = 0,01642 / 2 = **8,21·10⁻³ M** = [OH⁻].
+7. ¡Es OH⁻! pOH = −log(8,21·10⁻³) = **2,09** → pH = 14 − 2,09 = **11,91**.
 
-$$[\text{OH}^-] = \dfrac{-6{,}0\cdot10^{-4} + \sqrt{(6{,}0\cdot10^{-4})^2 + 4\cdot6{,}0\cdot10^{-4}\cdot0{,}120}}{2} = 8{,}2\cdot10^{-3}\ \text{M} \Rightarrow \text{pOH} = 2{,}09 \quad \text{pH} = 11{,}91$$
+$$[\text{OH}^-] = \dfrac{-6{,}03\cdot10^{-4} + \sqrt{(6{,}03\cdot10^{-4})^2 + 4\cdot7{,}24\cdot10^{-5}}}{2} = 8{,}21\cdot10^{-3}\ \text{M} \Rightarrow \text{pOH} = 2{,}09 \quad \text{pH} = 11{,}91$$
 
-Ojo: aquí la x es el **[OH⁻]** (la reacción suelta OH⁻), así que primero sale el pOH = −log x, y luego pH = 14 − pOH.
+(Quitando la x saldría 11,93: casi igual.)
 
-**② 15 mL:** pH = pKa = 14 − 3,22 = **10,78**.
+#### 🧪 Punto ② · V = 15,0 mL: la disolución reguladora
 
-**③ 30 mL** ([(CH₃CH₂)₃NH⁺] = 6/80 = 0,075 M; Ka = 10⁻¹⁰·⁷⁸ = 1,66·10⁻¹¹)
+[[IMG img/t10_P10-58_L3.svg 100%]]
 
-Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
+15,0 mL · 0,200 M = **3 mmol de H₃O⁺**:
+
+| | (CH₃CH₂)₃N | H₃O⁺ | (CH₃CH₂)₃NH⁺ |
+|---|---|---|---|
+| Antes (mmol) | 6 | 3 | 0 |
+| Reacciona | −3 | −3 | +3 |
+| **Después** | **3** | **0** | **3** |
+
+Base (3) y su ácido (3), mitad y mitad → H-H:
+
+$$\text{pH} = 10{,}78 + \log\dfrac{3}{3} = 10{,}78 + 0 = 10{,}78$$
+
+Ojo: aquí va el **pKa** (10,78), no el pKb. H-H siempre con el pKa de la pareja.
+
+#### 🧪 Punto ③ · V = 30,0 mL: la equivalencia
+
+[[IMG img/t10_P10-58_L4.svg 100%]]
+
+30,0 mL · 0,200 M = **6 mmol de H₃O⁺**:
+
+| | (CH₃CH₂)₃N | H₃O⁺ | (CH₃CH₂)₃NH⁺ |
+|---|---|---|---|
+| Antes (mmol) | 6 | 6 | 0 |
+| Reacciona | −6 | −6 | +6 |
+| **Después** | **0** | **0** | **6** |
+
+Solo queda **(CH₃CH₂)₃NH⁺**, el ácido de la pareja → **ácido débil**: da un poco su H al agua. 6 mmol en 50,0 + 30,0 = **80 mL** → c = 6/80 = **0,075 M**. Ka = 10⁻¹⁰·⁷⁸ = **1,66·10⁻¹¹**.
 
 **Reacción** (CH₃CH₂)₃NH⁺ + H₂O ⇌ (CH₃CH₂)₃N + H₃O⁺
 
@@ -1161,16 +1211,20 @@ Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
 
 $$K_a = \dfrac{[\text{(CH}_{3}\text{CH}_{2}\text{)}_{3}\text{N}]\cdot[\text{H}_{3}\text{O}^{+}]}{[\text{(CH}_{3}\text{CH}_{2}\text{)}_{3}\text{NH}^{+}]} = \dfrac{x\cdot x}{0{,}075 - x}$$
 
-**¿Puedo quitar la x de «0,075 − x»?** Sí: c = 0,075 es mucho mayor que 100·Ka = 1,66·10⁻⁹. Eso quiere decir que se rompe muy poco, así que x es tan pequeña al lado de 0,075 que restarla no cambia nada: 0,075 − x ≈ 0,075. Queda Ka = x²/0,075 → paso el 0,075 multiplicando: x² = Ka·0,075 → raíz: x = √(Ka·0,075):
+**¿Puedo quitar la x?** 100·Ka = 1,66·10⁻⁹, muchísimo menor que 0,075 → **sí**.
+1. x² = 1,66·10⁻¹¹ · 0,075 = **1,25·10⁻¹²**.
+2. x = √(1,25·10⁻¹²) = **1,12·10⁻⁶ M** = [H₃O⁺].
+3. pH = −log(1,12·10⁻⁶) = **5,95**.
 
 $$x = \sqrt{1{,}66\cdot10^{-11}\cdot0{,}075} = 1{,}12\cdot10^{-6}\ \text{M} \Rightarrow \text{pH} = 5{,}95$$
 
-La x es el **[H₃O⁺]**, así que pH = −log x.
+**¿Tiene sentido?** Al valorar una **base** débil con un ácido fuerte, en la equivalencia queda su **ácido** → pH **por debajo de 7** ✔.
 
-RESULTADO: **0 mL → 11,91 · 15,0 mL → 10,78 · 30,0 mL → 5,95**
+**Resultado:** ① 0 mL → **11,91** · ② 15,0 mL → **10,78** · ③ 30,0 mL → **5,95** (igual que el profesor ✔).
 
 **Lo que tienes que llevarte:**
 - **Base débil valorada con HCl: la equivalencia es ácida.**
+- Valorar una **base**: en la mitad pH = **pKa** (no pKb); en la equivalencia queda su **ácido** → Ka y pH < 7.
 
 ##### P10-59 · Primera convocatoria, 5 de febrero de 2021 (ej. 4) · Ácido acético añadido sobre NaOH
 

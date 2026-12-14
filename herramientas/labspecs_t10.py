@@ -2638,7 +2638,9 @@ def _esc_punto(n, titulo, col, fn, Vmax, paso, V, lab, especies, txt1, txt2, zon
     o.append(t(cx, cy - r - 8, '🔍 en el matraz en ese momento', 10.5, 'bold', '#4a5560'))
     o.append(f"<line x1='{cx+r*0.72}' y1='{cy+r*0.72}' x2='{cx+r*1.0}' y2='{cy+r*1.0}' stroke='#5a4632' stroke-width='11' stroke-linecap='round'/>"
              f"<circle cx='{cx}' cy='{cy}' r='{r}' fill='#eaf4fc' stroke='#4a5560' stroke-width='6'/>")
-    for (s, c), (dx, dy) in zip(especies, _POS9):
+    largo = max(len(s) for s, c in especies) > 9
+    pos = ((-36, -58), (36, -58), (-36, -20), (36, -20), (-36, 18), (36, 18), (0, 56)) if largo else _POS9
+    for (s, c), (dx, dy) in zip(especies, pos):
         o.append(_esp(cx + dx, cy + dy, s, c, 7) if len(s) > 4 else _m(cx + dx, cy + dy, s, c, 15))
     o.append(_txt(352, 66, txt1, col, 10.5))
     o.append(_txt(352, 190, txt2, MO, 10.5))
@@ -2906,6 +2908,36 @@ def L57_6():
 
 for _k, _f in enumerate((L57_1, L57_2, L57_3, L57_4, L57_5, L57_6), 1):
     D[f'P10-57_L{_k}'] = _f
+_f58 = lambda V: ph_exacto(0, 0.2 * V / (50 + V), [(6 / (50 + V), [10.78], 1)])
+
+
+def L58_1():
+    return _montaje(1, 'Paso 0 · El montaje: HCl en la bureta, la trietilamina (base débil) en el matraz', RO,
+                    'HCl 0,200 M', RO, '50,0 mL de (CH₃CH₂)₃N 0,120 M = 6 mmol', AZ,
+                    ['Cae ácido fuerte: cada H₃O⁺', 'le pone un H a una (CH₃CH₂)₃N', '(→, del todo). El pH BAJA.'],
+                    ['6 mmol ÷ 0,200 M = 30 mL:', 'equivalencia a 30 mL;', 'la mitad, a 15 mL.'])
+
+
+def L58_2():
+    return _esc_punto(2, 'Punto ① · V = 0: la trietilamina sola', AZ, _f58, 40, 10, 0, '① 11,91',
+                      [(TEA_, C_TEA)] * 4 + [(TEAH_, C_TEAH), ('OH⁻', C_OH)] + [(TEA_, C_TEA)] * 2,
+                      ['Base débil sola:', 'unas pocas cogen un H', 'del agua (⇌, Kb)'], ['[OH⁻] = 8,2·10⁻³', '(2.º grado) → pOH 2,09', '→ pH 11,91'])
+
+
+def L58_3():
+    return _esc_punto(3, 'Punto ② · V = 15,0 mL (3 mmol de H₃O⁺): la mitad → disolución reguladora', VE, _f58, 40, 10, 15, '② 10,78',
+                      [(TEA_, C_TEA), (TEAH_, C_TEAH), (TEA_, C_TEA), (TEAH_, C_TEAH), ('Cl⁻', C_CL), (TEA_, C_TEA), (TEAH_, C_TEAH), ('Cl⁻', C_CL)],
+                      ['3 H₃O⁺ ponen un H', 'a 3 de las 6 bases'], ['3 base y 3 ácido:', 'mitad y mitad', '→ pH = pKa = 10,78'])
+
+
+def L58_4():
+    return _esc_punto(4, 'Punto ③ · V = 30,0 mL (6 mmol de H₃O⁺): equivalencia', RO, _f58, 40, 10, 30, '③ 5,95',
+                      [(TEAH_, C_TEAH)] * 4 + [('Cl⁻', C_CL), ('H₃O⁺', C_H3O), (TEAH_, C_TEAH)],
+                      ['6 H₃O⁺ ponen un H', 'a TODAS las bases'], ['Solo queda el ácido', '(CH₃CH₂)₃NH⁺: ácido débil', '→ pH 5,95'])
+
+
+for _k, _f in enumerate((L58_1, L58_2, L58_3, L58_4), 1):
+    D[f'P10-58_L{_k}'] = _f
 
 
 
