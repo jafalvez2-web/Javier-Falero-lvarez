@@ -1434,6 +1434,68 @@ D['P10-19_L2'] = L19_2
 D['P10-19_L3'] = L19_3
 
 
+def _esc_tampon(n, titulo, col, ph, items, txt1, txt2, seed=3):
+    """Vaso con el tampón ya hecho, pH-metro y lupa."""
+    o = [_cab(n, titulo, col)]
+    o.append(vaso(150, 240, 120, 120, 'agua', .7))
+    o.append(_phmetro(18, 52, ph, 178, 228, col))
+    o.append(t(150, 258, f'el pH-metro marca {ph}', 10.5, 'bold', '#333'))
+    cx, cy, r = 470, 152, 95
+    o.append(_lupa(cx, cy, r, (205, 190)))
+    o.append(_llenar(cx, cy, r, items, seed))
+    o.append(_txt(585, 62, txt1, MO, 10.5))
+    o.append(_txt(585, 140, txt2, VE, 10.5))
+    return fig(272, ''.join(o))
+
+
+def _fila_fosfato(n, titulo, col, datos, lineas):
+    """La fila H₃PO₄ → H₂PO₄⁻ → HPO₄²⁻ → PO₄³⁻ con círculos del tamaño de lo que hay. datos = [(conc_txt, radio)] x4."""
+    o = [_cab(n, titulo, col)]
+    nombres = (('H₃PO₄', C_H2S), ('H₂PO₄⁻', C_H2PO4), ('HPO₄²⁻', C_HPO4), ('PO₄³⁻', AZ))
+    xs = (90, 270, 450, 630)
+    y = 120
+    for ((s, c), (conc, rr), x) in zip(nombres, datos, xs):
+        o.append(f"<circle cx='{x}' cy='{y}' r='{rr}' fill='{c}' fill-opacity='.85'/>")
+        o.append(t(x, y + 78, s, 13, 'bold', c) + t(x, y + 96, conc, 11.5, 'bold', '#222'))
+    for lab, x1, x2 in (('Ka1', 110, 215), ('Ka2', 330, 390), ('Ka3', 510, 610)):
+        o.append(f"<line x1='{x1}' y1='{y}' x2='{x2}' y2='{y}' stroke='#666' stroke-width='1.8' marker-end='url(#pta)'/>")
+        o.append(t((x1 + x2) / 2, y - 10, f'−H ({lab})', 10.5, 'bold', '#555'))
+    o.append(caja(30, 232, FW - 60, 46, lineas, MO))
+    return fig(290, ''.join(o))
+
+
+def L20_1():
+    it = [('H₂PO₄⁻', C_H2PO4, 19)] * 2 + [('HPO₄²⁻', C_HPO4, 19)] * 3 + [('Na⁺', C_NA, 12)] * 6
+    return _esc_tampon(1, 'El tampón NaH₂PO₄ 0,10 M / Na₂HPO₄ 0,15 M (ya hecho)', VE, '7,4', it,
+                       ['0,10 M H₂PO₄⁻', '0,15 M HPO₄²⁻', '0,40 M Na⁺'], ['Pareja del 2.º H', '→ pKa2', 'más base →', 'pH > 7,21'])
+
+
+def L20_2():
+    return _fila_fosfato(2, 'La fila del fosfato en este vaso (pH 7,4)', VE,
+                         (('5,3·10⁻⁷ M', 3), ('0,10 M', 40), ('0,15 M', 49), ('1,6·10⁻⁶ M', 3.5)),
+                         ['Los del medio los echo yo; los de los extremos salen con su Ka y el H₃O⁺',
+                          'H₃PO₄: despejo de la Ka1 · PO₄³⁻: despejo de la Ka3 (como en el P10-17)'])
+
+
+def L21_1():
+    it = [('HPO₄²⁻', C_HPO4, 19)] * 3 + [('PO₄³⁻', AZ, 19)] * 2 + [('Na⁺', C_NA, 12)] * 7
+    return _esc_tampon(1, 'El tampón Na₂HPO₄ 0,15 M / Na₃PO₄ 0,10 M (ya hecho)', AZ, '12,20', it,
+                       ['0,15 M HPO₄²⁻', '0,10 M PO₄³⁻', '0,60 M Na⁺'], ['Pareja del 3.er H', '→ pKa3 = 12,38', 'más ácido →', 'pH < 12,38'], 5)
+
+
+def L21_2():
+    return _fila_fosfato(2, 'La fila del fosfato en este vaso (pH 12,20): todo está a la derecha', AZ,
+                         (('1,29·10⁻¹⁶ M', 2), ('1,53·10⁻⁶ M', 3.5), ('0,15 M', 49), ('0,10 M', 40)),
+                         ['Hacia atrás, de una en una: H₂PO₄⁻ con la Ka2, y con ese valor el H₃PO₄ con la Ka1',
+                          'Cada paso hacia la izquierda, muchísimo menos: a pH 12 casi nadie quiere coger un H'])
+
+
+D['P10-20_L1'] = L20_1
+D['P10-20_L2'] = L20_2
+D['P10-21_L1'] = L21_1
+D['P10-21_L2'] = L21_2
+
+
 
 D['P10-11'] = P([('Grupo 1: A + B + agua', [('H₂PO₄⁻', 4, 'r'), ('HPO₄²⁻', 5, 'r'), ('Na⁺', 10, 'e')], ['55 + 70 mmol en 500 mL', 'pH 7,30 · Π 15,7 atm']),
                  ('Grupo 2: B + HCl', [('HPO₄²⁻', 9, 'r'), ('H₃O⁺', 4, 'x'), ('Cl⁻', 4, 'e'), ('Na⁺', 9, 'e')], ['125 mmol HPO₄²⁻', '+ 55 mmol HCl']),

@@ -1961,35 +1961,111 @@ RESULTADO: **pH(H₃PO₄) = 1,34 · pH(KH₂PO₄) = 4,67 · pH(mezcla) = 2,25 
 
 ### Los detalles del enunciado
 
-- **«NaH₂PO₄ 0,10 M / Na₂HPO₄ 0,15 M»**: el tampón ya está hecho; par del 2.º H.
-- **«todas las especies»**: H₃PO₄ (Ka1), PO₄³⁻ (Ka3), Na⁺, H₃O⁺, OH⁻.
+- **«una disolución reguladora de NaH₂PO₄ 0,10 M / Na₂HPO₄ 0,15 M»**: el tampón **ya está hecho**. No hay que mezclar nada: en el vaso hay 0,10 M de NaH₂PO₄ y 0,15 M de Na₂HPO₄.
+- **«el pH»**: con Henderson-Hasselbalch.
+- **«las concentraciones de todas las especies químicas»**: lo mismo que en el P10-17. Las que echo (H₂PO₄⁻ y HPO₄²⁻), las de los extremos de la fila (H₃PO₄ y PO₄³⁻), el Na⁺, el H₃O⁺ y el OH⁻.
+- **«H₃PO₄: Ka1 = 7,5·10⁻³, Ka2 = 6,2·10⁻⁸, Ka3 = 4,2·10⁻¹³»**: la Ka2 para el pH, y la Ka1 y la Ka3 para los extremos.
 
-**Datos:** 0,10 M H₂PO₄⁻ · 0,15 M HPO₄²⁻ · Ka1 = 7,5·10⁻³ · Ka2 = 6,2·10⁻⁸ · Ka3 = 4,2·10⁻¹³. **Me piden:** pH y especies.
+**Datos:** NaH₂PO₄ 0,10 M · Na₂HPO₄ 0,15 M · Ka1, Ka2, Ka3. **Me piden:** el pH y todas las especies.
 
-**¿Qué pasa?** Lo mismo que el P10-17 pero con las concentraciones dadas.
+**Antes de nada: es el P10-17 otra vez**, pero más fácil, porque ya me dan las concentraciones (no hay que mezclar ni dividir entre volúmenes) y no piden la Π.
 
-**Lo que vamos a hacer:** H-H (①). [H₃O⁺] (②). Ka1 y Ka3 (③). Na⁺ y OH⁻ (④).
+**Lo que vamos a hacer:**
+- ① Cómo se rompen las sales: qué hay en el vaso.
+- ② El pH, con Henderson-Hasselbalch, y ③ el [H₃O⁺].
+- ④ El H₃PO₄ con la Ka1, y el PO₄³⁻ con la Ka3.
+- ⑤ El OH⁻ y el Na⁺.
 
 [[PLAN
-0,10 / 0,15 M --[① H-H pKa2]--> !pH 7,4 --[② 10^−pH]--> [H₃O⁺] --[③ Ka1, Ka3]--> !H₃PO₄, PO₄³⁻ --[④]--> !Na⁺, OH⁻
+0,10 M H₂PO₄⁻ + 0,15 M HPO₄²⁻ --[② H-H con pKa2]--> !pH 7,4 --[③ 10^−pH]--> [H₃O⁺] = 4,0·10⁻⁸ M
+[H₃O⁺] --[④ despejo de la Ka1 y de la Ka3]--> !H₃PO₄ 5,3·10⁻⁷ M · PO₄³⁻ 1,6·10⁻⁶ M --[⑤ Kw y las sales]--> !OH⁻ 2,5·10⁻⁷ M · Na⁺ 0,40 M
 ]]
 
-**① pH**
+#### 🧪 ① ② ③ Qué hay en el vaso y su pH
 
-$$\text{pH} = 7{,}21 + \log\dfrac{0{,}15}{0{,}10} = 7{,}21 + 0{,}18 = 7{,}38 \approx 7{,}4$$
+[[IMG img/t10_P10-20_L1.svg 100%]]
 
-**② [H₃O⁺]** = 10⁻⁷·⁴ = **4,0·10⁻⁸ M** (con pH 7,4 redondeado, como el profesor).
+**① Cómo se rompen las sales** (→, enteras):
 
-**③ Especies de los extremos** (despejando de Ka1 y de Ka3, como en el P10-17)
+**Reacción** NaH₂PO₄ → Na⁺ + H₂PO₄⁻
 
-$$[\text{H}_3\text{PO}_4] = \dfrac{0{,}10\cdot4{,}0\cdot10^{-8}}{7{,}5\cdot10^{-3}} = 5{,}3\cdot10^{-7}\ \text{M} \qquad [\text{PO}_4^{3-}] = \dfrac{4{,}2\cdot10^{-13}\cdot0{,}15}{4{,}0\cdot10^{-8}} = 1{,}6\cdot10^{-6}\ \text{M}$$
+**Reacción** Na₂HPO₄ → 2 Na⁺ + HPO₄²⁻
 
-**④ Na⁺ y OH⁻:** [Na⁺] = 0,10 + 2·0,15 = **0,40 M**; [OH⁻] = 10⁻¹⁴/4,0·10⁻⁸ = **2,5·10⁻⁷ M**.
+- **H₂PO₄⁻: 0,10 M** (uno por cada NaH₂PO₄).
+- **HPO₄²⁻: 0,15 M** (uno por cada Na₂HPO₄).
+- **Na⁺:** 0,10 (del NaH₂PO₄) + 2 · 0,15 (el Na₂HPO₄ da **dos**) = 0,10 + 0,30 = **0,40 M**.
+
+**¿Reaccionan?** No: H₂PO₄⁻ y HPO₄²⁻ son la pareja del **2.º H**. Es un tampón.
+
+**② El pH, con Henderson-Hasselbalch directo** (como el profesor en el 10.7). Va el pKa2 = −log(6,2·10⁻⁸) = 7,21. Arriba la base (HPO₄²⁻), abajo el ácido (H₂PO₄⁻):
+
+$$\text{pH} = 7{,}21 + \log\dfrac{0{,}15}{0{,}10} = 7{,}21 + 0{,}18 = 7{,}39 \approx 7{,}4$$
+
+1. Divido: 0,15 / 0,10 = 1,5.
+2. log 1,5 = 0,18.
+3. pH = 7,21 + 0,18 = 7,39. El profesor lo redondea a **7,4** (los datos vienen con dos cifras).
+
+**¿Tiene sentido?** Más base que ácido → pH algo por encima del pKa2 ✔.
+
+**③ El [H₃O⁺]** = 10 elevado a menos el pH. Uso 7,4, como el profesor:
+
+$$[\text{H}_3\text{O}^+] = 10^{-7{,}4} = 4{,}0\cdot 10^{-8}\ \text{M}$$
+
+#### 🧪 ④ ⑤ Las especies «raras»
+
+[[IMG img/t10_P10-20_L2.svg 100%]]
+
+Igual que en el P10-17: **cada Ka se cumple siempre** en el vaso. De cada una conozco dos especies, así que despejo la tercera. El 0,10 y el 0,15 no cambian (es el «[ ] = [ ]₀» del profesor en el 10.6).
+
+**④ El H₃PO₄, con la Ka1** (H₃PO₄ + H₂O ⇌ H₂PO₄⁻ + H₃O⁺):
+
+$$K_{a1} = \dfrac{[\text{H}_2\text{PO}_4^-]\cdot[\text{H}_3\text{O}^+]}{[\text{H}_3\text{PO}_4]}$$
+
+El que busco está **abajo**:
+1. Paso el [H₃PO₄] multiplicando: Ka1 · [H₃PO₄] = [H₂PO₄⁻] · [H₃O⁺].
+2. Paso la Ka1 dividiendo: [H₃PO₄] = [H₂PO₄⁻] · [H₃O⁺] / Ka1.
+
+$$[\text{H}_3\text{PO}_4] = \dfrac{0{,}10\cdot 4{,}0\cdot 10^{-8}}{7{,}5\cdot 10^{-3}} = 5{,}3\cdot 10^{-7}\ \text{M}$$
+
+1. Arriba: 0,10 · 4,0·10⁻⁸ = 4,0·10⁻⁹.
+2. Divido: 4,0·10⁻⁹ / 7,5·10⁻³ = **5,3·10⁻⁷ M**.
+
+**El PO₄³⁻, con la Ka3** (HPO₄²⁻ + H₂O ⇌ PO₄³⁻ + H₃O⁺):
+
+$$K_{a3} = \dfrac{[\text{PO}_4^{3-}]\cdot[\text{H}_3\text{O}^+]}{[\text{HPO}_4^{2-}]}$$
+
+El que busco está **arriba**:
+1. Paso el [HPO₄²⁻] multiplicando: Ka3 · [HPO₄²⁻] = [PO₄³⁻] · [H₃O⁺].
+2. Paso el [H₃O⁺] dividiendo: [PO₄³⁻] = Ka3 · [HPO₄²⁻] / [H₃O⁺].
+
+$$[\text{PO}_4^{3-}] = \dfrac{4{,}2\cdot 10^{-13}\cdot 0{,}15}{4{,}0\cdot 10^{-8}} = 1{,}6\cdot 10^{-6}\ \text{M}$$
+
+1. Arriba: 4,2·10⁻¹³ · 0,15 = 6,3·10⁻¹⁴.
+2. Divido: 6,3·10⁻¹⁴ / 4,0·10⁻⁸ = **1,6·10⁻⁶ M**.
+
+**⑤ El OH⁻**, con la Kw ([H₃O⁺] · [OH⁻] = 1,0·10⁻¹⁴; paso el [H₃O⁺] dividiendo):
+
+$$[\text{OH}^-] = \dfrac{1{,}0\cdot 10^{-14}}{4{,}0\cdot 10^{-8}} = 2{,}5\cdot 10^{-7}\ \text{M}$$
+
+**El Na⁺** ya lo tengo del paso ①: **0,40 M**.
+
+**Todas juntas** (de más a menos):
+
+| Especie | Concentración (M) | De dónde sale |
+|---|---|---|
+| Na⁺ | 0,40 | de las dos sales (el Na₂HPO₄ da dos) |
+| HPO₄²⁻ | 0,15 | del Na₂HPO₄ |
+| H₂PO₄⁻ | 0,10 | del NaH₂PO₄ |
+| PO₄³⁻ | 1,6·10⁻⁶ | Ka3 |
+| H₃PO₄ | 5,3·10⁻⁷ | Ka1 |
+| OH⁻ | 2,5·10⁻⁷ | Kw |
+| H₃O⁺ | 4,0·10⁻⁸ | del pH |
 
 RESULTADO: **pH = 7,4 · [H₃PO₄] = 5,3·10⁻⁷ · [H₂PO₄⁻] = 0,10 · [HPO₄²⁻] = 0,15 · [PO₄³⁻] = 1,6·10⁻⁶ · [Na⁺] = 0,40 · [H₃O⁺] = 4,0·10⁻⁸ · [OH⁻] = 2,5·10⁻⁷ M**
 
 **Lo que tienes que llevarte:**
 - **Siempre el mismo esquema:** el par da el pH; el H₃O⁺ en las otras Ka da las especies raras.
+- **Tampón ya hecho:** las concentraciones van directas a Henderson-Hasselbalch; las especies raras, con su Ka.
 
 ##### P10-21 · Convocatoria de junio, 17 de junio de 2011 (ej. 5) · Tampón Na₂HPO₄/Na₃PO₄: pH, H₂PO₄⁻ y H₃PO₄
 
@@ -1999,37 +2075,112 @@ RESULTADO: **pH = 7,4 · [H₃PO₄] = 5,3·10⁻⁷ · [H₂PO₄⁻] = 0,10 ·
 
 ### Los detalles del enunciado
 
-- **«Na₂HPO₄ 0,15 M / Na₃PO₄ 0,10 M»**: HPO₄²⁻ (ácido) y PO₄³⁻ (base): **par del 3.er H** → **pKa3** = −log 4,2·10⁻¹³ = 12,38.
-- **«H₂PO₄⁻ y H₃PO₄»**: hacia atrás, de una en una: primero H₂PO₄⁻ con Ka2, luego H₃PO₄ con Ka1.
+- **«una disolución reguladora de Na₂HPO₄ 0,15 M / Na₃PO₄ 0,10 M»**: otro tampón ya hecho, pero ahora con los dos **últimos** de la fila: **HPO₄²⁻** (el ácido de la pareja, porque aún tiene un H) y **PO₄³⁻** (la base, que ya no tiene ninguno).
+- **«el pH»**: con Henderson-Hasselbalch, pero con **otro pKa** (ahora lo vemos).
+- **«las concentraciones de H₂PO₄⁻ y de H₃PO₄»**: las que están **hacia atrás** en la fila. Se sacan de una en una.
 
-**Datos:** 0,15 M HPO₄²⁻ · 0,10 M PO₄³⁻ · Ka1, Ka2, Ka3. **Me piden:** pH, [H₂PO₄⁻], [H₃PO₄].
+**Datos:** Na₂HPO₄ 0,15 M · Na₃PO₄ 0,10 M · Ka1 = 7,5·10⁻³ · Ka2 = 6,2·10⁻⁸ · Ka3 = 4,2·10⁻¹³. **Me piden:** pH, [H₂PO₄⁻] y [H₃PO₄].
 
-**¿Qué pasa?** Tampón del 3.er H: pH muy básico. Las formas más protonadas son cada vez más raras.
+**Antes de nada: es el P10-20 pero corrido un sitio a la derecha** en la fila del fosfato:
 
-**Lo que vamos a hacer:** H-H con pKa3 (①) y [H₃O⁺] (②). H₂PO₄⁻ con Ka2 (③). H₃PO₄ con Ka1 (④).
+| | Pareja | pKa | Especies raras |
+|---|---|---|---|
+| P10-20 | H₂PO₄⁻ / HPO₄²⁻ | pKa2 = 7,21 | una a cada lado |
+| **P10-21** | **HPO₄²⁻ / PO₄³⁻** | **pKa3 = 12,38** | las dos a la izquierda |
+
+**Lo que vamos a hacer:**
+- ① Cómo se rompen las sales, qué pKa toca y el pH con Henderson-Hasselbalch. ② El [H₃O⁺].
+- ③ El H₂PO₄⁻, con la Ka2.
+- ④ El H₃PO₄, con la Ka1 y el valor del paso ③.
 
 [[PLAN
-0,15 / 0,10 M --[① H-H pKa3]--> !pH 12,20 --[② 10^−pH]--> 6,3·10⁻¹³ --[③ Ka2]--> !H₂PO₄⁻ --[④ Ka1]--> !H₃PO₄
+0,15 M HPO₄²⁻ + 0,10 M PO₄³⁻ --[① H-H con pKa3]--> !pH 12,20 --[② 10^−pH]--> [H₃O⁺] = 6,31·10⁻¹³ M
+[H₃O⁺] --[③ despejo de la Ka2]--> !H₂PO₄⁻ 1,53·10⁻⁶ M --[④ despejo de la Ka1]--> !H₃PO₄ 1,29·10⁻¹⁶ M
 ]]
 
-**① pH**
+#### 🧪 ① ② Qué hay en el vaso y su pH
+
+[[IMG img/t10_P10-21_L1.svg 100%]]
+
+**① Cómo se rompen las sales** (→, enteras):
+
+**Reacción** Na₂HPO₄ → 2 Na⁺ + HPO₄²⁻
+
+**Reacción** Na₃PO₄ → 3 Na⁺ + PO₄³⁻
+
+- **HPO₄²⁻: 0,15 M.**
+- **PO₄³⁻: 0,10 M.**
+- (Na⁺: 2 · 0,15 + 3 · 0,10 = 0,60 M. No hace nada y no lo piden.)
+
+**¿Qué pKa toca?** Pongo la fila y miro qué H separa a mis dos especies:
+
+H₃PO₄ →(1.er H, Ka1)→ H₂PO₄⁻ →(2.º H, Ka2)→ **HPO₄²⁻** →(3.er H, **Ka3**)→ **PO₄³⁻**
+
+Se diferencian en el **3.er H**, así que va la **Ka3**:
+
+$$\text{p}K_{a3} = -\log(4{,}2\cdot 10^{-13}) = 12{,}38$$
+
+**¿Reaccionan?** No: son pareja. Es un tampón, y su pH estará cerca de 12,38: **muy básico**.
+
+**El pH, con Henderson-Hasselbalch directo.** Arriba la que no tiene el H (PO₄³⁻), abajo la que lo tiene (HPO₄²⁻):
 
 $$\text{pH} = 12{,}38 + \log\dfrac{0{,}10}{0{,}15} = 12{,}38 - 0{,}18 = 12{,}20$$
 
-**② [H₃O⁺]** = 10⁻¹²·²⁰ = **6,3·10⁻¹³ M**.
+1. Divido: 0,10 / 0,15 = 0,667.
+2. log 0,667 = **−0,18**. Es negativo porque hay menos base que ácido.
+3. pH = 12,38 − 0,18 = **12,20**.
 
-**③ H₂PO₄⁻** (Ka2 = [HPO₄²⁻][H₃O⁺]/[H₂PO₄⁻]; el que busco está abajo: lo paso arriba y la Ka2 baja)
+**¿Tiene sentido?** Más ácido (0,15) que base (0,10) → pH un poco por debajo del pKa3 ✔.
 
-$$[\text{H}_2\text{PO}_4^-] = \dfrac{0{,}15\cdot6{,}3\cdot10^{-13}}{6{,}2\cdot10^{-8}} = 1{,}5\cdot10^{-6}\ \text{M}$$
+⚠️ **Un matiz (no lo dice el profesor):** el PO₄³⁻ es una base bastante fuerte (Kb = Kw/Ka3 = 1,0·10⁻¹⁴ / 4,2·10⁻¹³ = 0,024). Le quita H al agua lo bastante como para mover un poco el 0,15 y el 0,10, y con la cuenta exacta saldría 12,11. El profesor usa Henderson-Hasselbalch directo y da **12,20**: pon eso.
 
-**④ H₃PO₄** (Ka1)
+**② El [H₃O⁺]:**
 
-$$[\text{H}_3\text{PO}_4] = \dfrac{1{,}5\cdot10^{-6}\cdot6{,}3\cdot10^{-13}}{7{,}5\cdot10^{-3}} = 1{,}3\cdot10^{-16}\ \text{M}$$
+$$[\text{H}_3\text{O}^+] = 10^{-12{,}20} = 6{,}31\cdot 10^{-13}\ \text{M}$$
+
+Poquísimo H₃O⁺, porque el vaso es muy básico.
+
+#### 🧪 ③ ④ Hacia atrás en la fila, de una en una
+
+[[IMG img/t10_P10-21_L2.svg 100%]]
+
+**La idea:** el H₂PO₄⁻ está **al lado** del HPO₄²⁻, así que lo saco con la Ka2 (la que une a esos dos). El H₃PO₄ está al lado del H₂PO₄⁻, así que lo saco con la Ka1, usando el H₂PO₄⁻ que acabo de calcular. **No se puede saltar** del HPO₄²⁻ al H₃PO₄ de golpe: cada Ka une solo a dos vecinos.
+
+**③ El H₂PO₄⁻, con la Ka2** (H₂PO₄⁻ + H₂O ⇌ HPO₄²⁻ + H₃O⁺):
+
+$$K_{a2} = \dfrac{[\text{HPO}_4^{2-}]\cdot[\text{H}_3\text{O}^+]}{[\text{H}_2\text{PO}_4^-]}$$
+
+El que busco está **abajo**:
+1. Paso el [H₂PO₄⁻] multiplicando: Ka2 · [H₂PO₄⁻] = [HPO₄²⁻] · [H₃O⁺].
+2. Paso la Ka2 dividiendo: [H₂PO₄⁻] = [HPO₄²⁻] · [H₃O⁺] / Ka2.
+
+$$[\text{H}_2\text{PO}_4^-] = \dfrac{0{,}15\cdot 6{,}31\cdot 10^{-13}}{6{,}2\cdot 10^{-8}} = 1{,}53\cdot 10^{-6}\ \text{M}$$
+
+1. Arriba: 0,15 · 6,31·10⁻¹³ = 9,47·10⁻¹⁴.
+2. Divido: 9,47·10⁻¹⁴ / 6,2·10⁻⁸ = **1,53·10⁻⁶ M**.
+
+**¿Tiene sentido?** 0,15 / 1,53·10⁻⁶ ≈ 100 000: hay **1 H₂PO₄⁻ por cada 100 000 HPO₄²⁻** ✔. A pH 12 casi nadie quiere coger un H.
+
+**④ El H₃PO₄, con la Ka1** (H₃PO₄ + H₂O ⇌ H₂PO₄⁻ + H₃O⁺), usando el H₂PO₄⁻ del paso ③:
+
+$$K_{a1} = \dfrac{[\text{H}_2\text{PO}_4^-]\cdot[\text{H}_3\text{O}^+]}{[\text{H}_3\text{PO}_4]}$$
+
+El que busco está **abajo** (igual que en el ③):
+1. Paso el [H₃PO₄] multiplicando: Ka1 · [H₃PO₄] = [H₂PO₄⁻] · [H₃O⁺].
+2. Paso la Ka1 dividiendo: [H₃PO₄] = [H₂PO₄⁻] · [H₃O⁺] / Ka1.
+
+$$[\text{H}_3\text{PO}_4] = \dfrac{1{,}53\cdot 10^{-6}\cdot 6{,}31\cdot 10^{-13}}{7{,}5\cdot 10^{-3}} = 1{,}29\cdot 10^{-16}\ \text{M}$$
+
+1. Arriba: 1,53·10⁻⁶ · 6,31·10⁻¹³ = 9,65·10⁻¹⁹. (Multiplico los números, 1,53 · 6,31 = 9,65, y sumo los exponentes, −6 + (−13) = −19.)
+2. Divido: 9,65·10⁻¹⁹ / 7,5·10⁻³ = **1,29·10⁻¹⁶ M**. (Divido los números, 9,65 / 7,5 = 1,29, y resto los exponentes, −19 − (−3) = −16.)
+
+**¿Tiene sentido?** Es un número ridículo: en un litro no llega a haber ni una millonésima de millonésima de mol. Es lógico, porque el H₃PO₄ está **tres pasos** a la izquierda, en un vaso muy básico ✔.
 
 RESULTADO: **pH = 12,20 · [H₂PO₄⁻] = 1,53·10⁻⁶ M · [H₃PO₄] = 1,29·10⁻¹⁶ M**
 
 **Lo que tienes que llevarte:**
 - **HPO₄²⁻ + PO₄³⁻ → pKa3.** Para ir «hacia atrás», una Ka cada vez.
+- **Cada Ka une solo a dos vecinos:** para ir dos pasos hacia atrás, dos despejes seguidos.
 
 ##### P10-22 · Segundo parcial, 18 de enero de 2011 (ej. 6) · Elegir el par para pH 5 y cuánta NaOH aguanta
 
