@@ -158,75 +158,88 @@ pH deseado --[④ 10^(pH − pKa)]--> cociente --[⑤ con V₁ + V₂ = V]--> !v
 
 ### Los detalles del enunciado
 
-- **«150,0 mL de NaHCO₃ 0,250 M»**: 37,5 mmol de HCO₃⁻, que es **anfótero** (puede dar o coger un H⁺).
-- **«100,0 mL de Na₂CO₃ 0,300 M»**: 30,0 mmol de CO₃²⁻, una **base** (coge H⁺ del agua).
-- **«pH de cada disolución inicial»**: dos problemas de tipo A.
-- **«y de la mezcla»**: HCO₃⁻ y CO₃²⁻ son **el par del 2.º H** del carbónico → tampón con **pKa2 = 10,33**.
-- **«volúmenes aditivos»**: el total es 250,0 mL (aunque para H-H no me hace falta).
+**Antes de nada: aquí hay TRES vasos distintos.**
 
-**Datos:** 37,5 mmol HCO₃⁻ · 30,0 mmol CO₃²⁻ · pKa1 = 6,35 · pKa2 = 10,33. **Me piden:** pH de cada una y de la mezcla.
+El problema pregunta **tres** pH, y cada uno es **un vaso diferente**. Lo que pasa en un vaso **no** pasa en los otros:
 
-**¿Qué pasa? Momento a momento:**
-- **Momento 1:** el bicarbonato solo es un anfótero; el carbonato solo, una base bastante fuerte (Kb = Kw/Ka2 = 2,1·10⁻⁴).
-- **Momento 2:** al mezclarlos **no reaccionan**: son vecinos del mismo par.
-- **Momento 3:** tampón HCO₃⁻/CO₃²⁻, con algo más de ácido (37,5) que de base (30,0) → pH un poco por debajo de 10,33.
+| Vaso | Qué tiene | Qué me piden |
+|---|---|---|
+| **Vaso 1** | solo los 150,0 mL de NaHCO₃ 0,250 M | su pH |
+| **Vaso 2** | solo los 100,0 mL de Na₂CO₃ 0,300 M | su pH |
+| **Vaso 3** | el vaso 1 y el vaso 2 echados juntos (250,0 mL) | su pH |
 
-**Lo que vamos a hacer:** pH del bicarbonato con la tabla y la x, como en el P10-2 (①). pH del carbonato como base débil (②, ③). mmol de cada uno (④) y H-H con pKa2 (⑤).
+Así que lo resuelvo como **tres problemas pequeños, uno detrás de otro**. Míralos en el dibujo de arriba: los dos primeros vasos son los de la izquierda, y el tercero es la mezcla.
+
+**Ojo con el CO₃²⁻, que es lo que lía:** en el vaso 1 va a salir un **poquito** de CO₃²⁻ (2,5·10⁻³ M), que **fabrica** el bicarbonato él solo. En el vaso 2 el CO₃²⁻ lo **echas tú** con el Na₂CO₃ (0,300 M, cien veces más). Son dos cosas distintas en dos vasos distintos: no es que se calcule «otra vez».
+
+**Datos:** NaHCO₃ 0,250 M (150,0 mL) · Na₂CO₃ 0,300 M (100,0 mL) · pKa1 = 6,35 · pKa2 = 10,33 (del H₂CO₃). **Me piden:** el pH de los tres vasos.
+
+**Lo que vamos a hacer:** Vaso 1: el NaHCO₃ se rompe (①) y queda un anfótero, que hago como el P10-2 (②). Vaso 2: el Na₂CO₃ se rompe (③) y queda una base débil: tabla con la Kb (④). Vaso 3: miro si reaccionan al mezclarlos (⑤), concentraciones en 250 mL (⑥) y tabla con la Ka2 (⑦).
 
 [[PLAN
-HCO₃⁻ 0,250 M --[① 2 HCO₃⁻ ⇌ H₂CO₃ + CO₃²⁻, tabla con x]--> !pH 1
-CO₃²⁻ 0,300 M --[② Kb = Kw/Ka2]--> 2,1·10⁻⁴ --[③ x = [OH⁻]]--> !pH 2
-37,5 mmol HCO₃⁻ + 30,0 mmol CO₃²⁻ --[④ no reaccionan]--> tampón --[⑤ H-H con pKa2]--> !pH mezcla
+Vaso 1: NaHCO₃ 0,250 M --[① se rompe entero]--> HCO₃⁻ 0,250 M --[② anfótero, como el P10-2]--> !pH 8,34
+Vaso 2: Na₂CO₃ 0,300 M --[③ se rompe entero]--> CO₃²⁻ 0,300 M --[④ base: tabla con Kb = Kw/Ka2]--> !pH 11,90
+Vaso 3: 37,5 mmol HCO₃⁻ + 30,0 mmol CO₃²⁻ --[⑤ no reaccionan · ⑥ ÷ 250 mL]--> 0,150 M y 0,120 M --[⑦ tabla con Ka2]--> !pH 10,23
 ]]
 
-**① Bicarbonato** (anfótero; la concentración es la de la disolución inicial, 0,250 M)
+#### 🧪 Vaso 1 · Solo el NaHCO₃
+
+**① Qué hay en el vaso.** El NaHCO₃ es una **sal**: en cuanto toca el agua se rompe entera (→) en sus dos iones:
+
+**Reacción** NaHCO₃ → Na⁺ + HCO₃⁻
+
+Así que en el vaso hay 0,250 M de Na⁺ (que no hace nada, Paso 4 del Tipo A) y **0,250 M de HCO₃⁻**.
+
+**② El HCO₃⁻ es un anfótero.** Está **en medio** de la fila del carbónico: H₂CO₃ —(Ka1)→ HCO₃⁻ —(Ka2)→ CO₃²⁻. Puede soltar su H (y hacerse CO₃²⁻) o coger uno (y hacerse H₂CO₃). Es exactamente el caso del P10-2, así que lo hago igual (método del profesor, Ejercicio 10.5).
 
 Las Ka (Ka = 10 elevado a menos el pKa): Ka1 = 10⁻⁶·³⁵ = 4,47·10⁻⁷ · Ka2 = 10⁻¹⁰·³³ = 4,68·10⁻¹¹.
-
-Lo hago como el profesor (Ejercicio 10.5) y como en el P10-2: escribo lo que hace el HCO₃⁻ con el agua y lo sumo. Lo que sale a los dos lados (H₂O, H₃O⁺ y OH⁻) se tacha, y las K se multiplican:
 
 | Qué pasa en el vaso | Reacción | K |
 |---|---|---|
 | unos HCO₃⁻ dan su H al agua | HCO₃⁻ + H₂O ⇌ CO₃²⁻ + H₃O⁺ | Ka2 |
 | otros HCO₃⁻ le quitan un H al agua | HCO₃⁻ + H₂O ⇌ H₂CO₃ + OH⁻ | Kb = Kw/Ka1 |
 | el H₃O⁺ y el OH⁻ se encuentran y se hacen agua | H₃O⁺ + OH⁻ ⇌ H₂O + H₂O | 1/Kw |
-| **sumadas** | **2 HCO₃⁻ ⇌ H₂CO₃ + CO₃²⁻** | **Ka2 · (Kw/Ka1) · (1/Kw) = Ka2/Ka1** |
-
-**Reacción** 2 HCO₃⁻ ⇌ H₂CO₃ + CO₃²⁻
+| **sumadas** (se tachan H₂O, H₃O⁺ y OH⁻; en el P10-2 está explicado por qué) | **2 HCO₃⁻ ⇌ H₂CO₃ + CO₃²⁻** | **Ka2/Ka1** |
 
 $$K = \dfrac{K_{a2}}{K_{a1}} = \dfrac{4{,}68\cdot 10^{-11}}{4{,}47\cdot 10^{-7}} = 1{,}05\cdot 10^{-4}$$
 
-x = lo que se forma de H₂CO₃ (y de CO₃²⁻, uno de cada); por cada uno se gastan **dos** HCO₃⁻ → −2x.
-
 | | 2 HCO₃⁻ | H₂CO₃ | CO₃²⁻ |
 |---|---|---|---|
-| Principio (M) | 0,250 | 0 | 0 |
+| Inicio (M) | 0,250 | 0 | 0 |
 | Cambio | −2x | +x | +x |
 | **Equilibrio** | **0,250 − 2x** | **x** | **x** |
 
-Escribo la K y hago la **raíz cuadrada a los dos lados** (arriba y abajo hay cuadrados):
+$$1{,}05\cdot 10^{-4} = \dfrac{x^2}{(0{,}250 - 2x)^2} \;\Rightarrow\; \text{raíz a los dos lados:}\; 0{,}0102 = \dfrac{x}{0{,}250 - 2x}$$
 
-$$1{,}05\cdot 10^{-4} = \dfrac{x^2}{(0{,}250 - 2x)^2} \;\Rightarrow\; 0{,}0102 = \dfrac{x}{0{,}250 - 2x}$$
+Paso el (0,250 − 2x) multiplicando y reparto: 0,0102·0,250 − 0,0102·2x = x → 2,56·10⁻³ − 0,0205x = x. Junto las x (sumo 0,0205x a los dos lados): 2,56·10⁻³ = 1,0205x → **x = 2,51·10⁻³ M**.
 
-Paso el denominador multiplicando, reparto, junto las x y divido:
+**Lo que hay en el vaso 1 al final:** [HCO₃⁻] = 0,250 − 2x = 0,245 M · [H₂CO₃] = x = 2,51·10⁻³ M · **[CO₃²⁻] = x = 2,51·10⁻³ M** (el poquito que fabrica el bicarbonato él solo; casi todo sigue siendo HCO₃⁻).
 
-$$2{,}56\cdot 10^{-3} - 0{,}0205\,x = x \;\Rightarrow\; 2{,}56\cdot 10^{-3} = 1{,}020\,x \;\Rightarrow\; x = 2{,}51\cdot 10^{-3}\ \text{M}$$
+**El pH:** el H₃O⁺ lo saco de la Ka1, que ya tiene todo menos él. Ka1 = [HCO₃⁻]·[H₃O⁺]/[H₂CO₃] → paso el [H₂CO₃] multiplicando y el [HCO₃⁻] dividiendo:
 
-**En el equilibrio:** [HCO₃⁻] = 0,250 − 2x = **0,245 M** · [H₂CO₃] = [CO₃²⁻] = x = **2,51·10⁻³ M**. El HCO₃⁻ casi no se mueve.
+$$[\text{H}_3\text{O}^+] = \dfrac{K_{a1}\cdot[\text{H}_2\text{CO}_3]}{[\text{HCO}_3^-]} = \dfrac{4{,}47\cdot 10^{-7}\cdot 2{,}51\cdot 10^{-3}}{0{,}245} = 4{,}57\cdot 10^{-9}\ \text{M} \;\Rightarrow\; \text{pH} = -\log(4{,}57\cdot 10^{-9}) = 8{,}34$$
 
-Saco el H₃O⁺ de la Ka1, que ya tiene todo menos él (Ka1 = [HCO₃⁻]·[H₃O⁺] / [H₂CO₃]; paso el [H₂CO₃] multiplicando y el [HCO₃⁻] dividiendo):
+**Compruebo con el atajo** (la fórmula de la diapositiva, que sale de esta tabla, P10-2): pH = (6,35 + 10,33)/2 = 8,34 ✔. **En el examen puedes ir directo con esta fórmula.**
 
-$$[\text{H}_3\text{O}^+] = \dfrac{K_{a1}\cdot[\text{H}_{2}\text{CO}_{3}]}{[\text{HCO}_{3}^{-}]} = \dfrac{4{,}47\cdot 10^{-7}\cdot 2{,}51\cdot 10^{-3}}{0{,}245} = 4{,}57\cdot 10^{-9}\ \text{M} \;\Rightarrow\; \text{pH} = 8{,}34$$
+#### 🧪 Vaso 2 · Solo el Na₂CO₃ (otro vaso, empiezo de cero)
 
-**Compruebo con la fórmula de la diapositiva:** pH = (pKa1 + pKa2)/2 = (6,35 + 10,33)/2 = 8,34 ✔. La fórmula es el atajo de esta tabla: en el examen puedes usarla directamente.
+**③ Qué hay en el vaso.** El Na₂CO₃ también es una **sal**: se rompe entera, y como lleva **dos** Na, suelta dos Na⁺ por cada CO₃²⁻:
 
-**② Carbonato: su Kb** (su ácido conjugado es el HCO₃⁻, con Ka2): pKb = 14 − 10,33 = 3,67 → Kb = 2,14·10⁻⁴.
+**Reacción** Na₂CO₃ → 2 Na⁺ + CO₃²⁻
 
-**③ El OH⁻** (100·Kb = 0,021 < 0,300: el atajo casi vale; con segundo grado:)
+En el vaso: 0,600 M de Na⁺ (no hace nada) y **0,300 M de CO₃²⁻**. Este CO₃²⁻ **lo he echado yo**: no tiene nada que ver con el poquito del vaso 1.
 
-Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
+**④ El CO₃²⁻ es una base.** Ya ha perdido sus dos H: está **en la punta** de la fila (H₂CO₃ → HCO₃⁻ → CO₃²⁻). Solo puede hacer una cosa: **coger** un H del agua, y al hacerlo suelta OH⁻ (por eso el vaso será básico):
 
 **Reacción** CO₃²⁻ + H₂O ⇌ HCO₃⁻ + OH⁻
+
+**Su Kb** (la regla del P10-2: la Kb sale de la Ka de lo que se forma al coger el H). Al coger el H se forma HCO₃⁻, y la Ka del HCO₃⁻ (soltar su H) es la **Ka2**:
+
+$$K_b = \dfrac{K_w}{K_{a2}} = \dfrac{10^{-14}}{4{,}68\cdot 10^{-11}} = 2{,}14\cdot 10^{-4}$$
+
+(El HCO₃⁻ que se forma podría coger otro H más, con Kb = Kw/Ka1 = 2,2·10⁻⁸, diez mil veces más pequeña: es el «céntimo» del P10-4, no cuenta.)
+
+La tabla, como el profesor (Ejercicio 10.3, que es este mismo caso con el CN⁻):
 
 | | CO₃²⁻ | HCO₃⁻ | OH⁻ |
 |---|---|---|---|
@@ -234,24 +247,68 @@ Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
 | Cambio | −x | +x | +x |
 | **Equilibrio** | **0,300 − x** | **x** | **x** |
 
-$$K_b = \dfrac{[\text{HCO}_{3}^{-}]\cdot[\text{OH}^{-}]}{[\text{CO}_{3}^{2-}]} = \dfrac{x\cdot x}{0{,}300 - x}$$
+$$K_b = \dfrac{[\text{HCO}_3^-]\cdot[\text{OH}^-]}{[\text{CO}_3^{2-}]} = \dfrac{x\cdot x}{0{,}300 - x} = 2{,}14\cdot 10^{-4}$$
 
-**¿Puedo quitar la x de «0,300 − x»?** No. 100·Kb = 0,0214 es menor que c = 0,300, pero solo unas 14 veces (no «mucho» menor): para no equivocarme, no quito la x. Me quedo con la ecuación entera: paso el (0,300 − x) multiplicando, x² = Kb·(0,300 − x) = Kb·0,300 − Kb·x, y lo paso todo a un lado: x² + Kb·x − Kb·0,300 = 0. Es de 2.º grado (a = 1, b = Kb, y el número suelto −Kb·0,300); con la fórmula x = [−b + √(b² − 4·a·(número suelto))]/2 (me quedo con el +, porque con el − la x saldría negativa):
+**¿Puedo quitar la x de «0,300 − x»?** Casi: 100·Kb = 0,0214 es menor que 0,300, pero solo unas 14 veces. Para no equivocarme, no la quito. Paso el (0,300 − x) multiplicando: x² = 2,14·10⁻⁴·0,300 − 2,14·10⁻⁴·x, y lo paso todo a un lado: x² + 2,14·10⁻⁴·x − 6,42·10⁻⁵ = 0. Es de 2.º grado; con la fórmula (me quedo con el +, porque con el − la x saldría negativa):
 
-$$x = \dfrac{-2{,}14\cdot10^{-4} + \sqrt{(2{,}14\cdot10^{-4})^2 + 4\cdot2{,}14\cdot10^{-4}\cdot0{,}300}}{2} = 7{,}90\cdot 10^{-3}\ \text{M} \quad\Rightarrow\quad \text{pOH} = 2{,}10 \quad \text{pH} = 11{,}90$$
+$$x = \dfrac{-2{,}14\cdot10^{-4} + \sqrt{(2{,}14\cdot10^{-4})^2 + 4\cdot 6{,}42\cdot10^{-5}}}{2} = 7{,}90\cdot 10^{-3}\ \text{M} = [\text{OH}^-]$$
 
-Ojo: aquí la x es el **[OH⁻]** (la reacción suelta OH⁻), así que primero sale el pOH = −log x, y luego pH = 14 − pOH.
+(Si hubiera quitado la x: x = √(2,14·10⁻⁴·0,300) = 8,01·10⁻³, casi lo mismo: por eso decía «casi».)
 
-**④ Los mmol de la mezcla:** 150,0 · 0,250 = 37,5 mmol de HCO₃⁻ (ácido) y 100,0 · 0,300 = 30,0 mmol de CO₃²⁻ (base).
+**El pH:** aquí la x es el **OH⁻**, así que primero el pOH y luego pH = 14 − pOH:
 
-**⑤ Henderson-Hasselbalch** (par HCO₃⁻/CO₃²⁻ → pKa2)
+$$\text{pOH} = -\log(7{,}90\cdot 10^{-3}) = 2{,}10 \qquad \text{pH} = 14 - 2{,}10 = 11{,}90$$
 
-$$\text{pH} = 10{,}33 + \log\dfrac{30{,}0}{37{,}5} = 10{,}33 - 0{,}10 = 10{,}23$$
+#### 🧪 Vaso 3 · Echo los dos vasos juntos
 
-RESULTADO: **NaHCO₃: pH 8,34 · Na₂CO₃: pH 11,90 · mezcla: pH 10,23**
+**⑤ Momento a momento: ¿reaccionan al juntarlos?** Ahora en el mismo vaso hay HCO₃⁻ (del vaso 1) y CO₃²⁻ (del vaso 2). Lo único que podrían hacer es pasarse un H: el CO₃²⁻ le quita el H a un HCO₃⁻:
+
+**Reacción** HCO₃⁻ + CO₃²⁻ ⇌ CO₃²⁻ + HCO₃⁻
+
+¡Fíjate: **sale lo mismo que entra**! El que tenía el H lo pierde y el que no lo tenía lo gana, pero al final sigue habiendo un HCO₃⁻ y un CO₃²⁻. **No cambia nada.** Así que los moles se quedan como estaban:
+
+- HCO₃⁻: los del vaso 1 → 150,0 mL · 0,250 M = **37,5 mmol**
+- CO₃²⁻: los del vaso 2 → 100,0 mL · 0,300 M = **30,0 mmol**
+
+(Los poquitos del vaso 1 (2,5·10⁻³ M de CO₃²⁻ y de H₂CO₃) son un «céntimo» al lado de esto: no cuentan.)
+
+**⑥ Concentraciones en el vaso 3.** Ahora todo está en 150,0 + 100,0 = 250,0 mL:
+
+$$[\text{HCO}_3^-]_0 = \dfrac{37{,}5\ \text{mmol}}{250{,}0\ \text{mL}} = 0{,}150\ \text{M} \qquad [\text{CO}_3^{2-}]_0 = \dfrac{30{,}0\ \text{mmol}}{250{,}0\ \text{mL}} = 0{,}120\ \text{M}$$
+
+**⑦ El pH.** Tengo **mucho** de un ácido débil (HCO₃⁻) y **mucho** de su base conjugada (CO₃²⁻) a la vez: es un **tampón** (Paso 0 del Tipo B). El equilibrio que los une es la 2.ª pérdida del carbónico, con la **Ka2**. Lo hago con tabla, como el profesor (Ejercicios 10.6 y 10.8):
+
+**Reacción** HCO₃⁻ + H₂O ⇌ CO₃²⁻ + H₃O⁺
+
+| | HCO₃⁻ | CO₃²⁻ | H₃O⁺ |
+|---|---|---|---|
+| Inicio (M) | 0,150 | 0,120 | 0 |
+| Cambio | −x | +x | +x |
+| **Equilibrio** | **0,150 − x** | **0,120 + x** | **x** |
+
+Fíjate en la diferencia con el vaso 1: aquí el CO₃²⁻ **no empieza en 0**, porque ya lo he echado yo (0,120 M).
+
+$$K_{a2} = \dfrac{[\text{CO}_3^{2-}]\cdot[\text{H}_3\text{O}^+]}{[\text{HCO}_3^-]} = \dfrac{(0{,}120 + x)\cdot x}{0{,}150 - x} = 4{,}68\cdot 10^{-11}$$
+
+**¿Puedo quitar la x de «0,150 − x» y de «0,120 + x»?** Sí, y aquí con más razón que nunca: la Ka2 es pequeñísima y además el CO₃²⁻ que ya hay empuja la reacción hacia atrás (Le Châtelier, el efecto del ion común del Tipo B). La x va a ser del orden de 10⁻¹¹: al lado de 0,150 y 0,120 no es nada. Así que 0,150 − x ≈ 0,150 y 0,120 + x ≈ 0,120:
+
+$$4{,}68\cdot 10^{-11} = \dfrac{0{,}120\cdot x}{0{,}150}$$
+
+**Despejo la x:** está multiplicada por 0,120 y dividida entre 0,150. Paso el 0,150 multiplicando y el 0,120 dividiendo:
+
+$$x = [\text{H}_3\text{O}^+] = \dfrac{4{,}68\cdot 10^{-11}\cdot 0{,}150}{0{,}120} = 5{,}85\cdot 10^{-11}\ \text{M} \;\Rightarrow\; \text{pH} = -\log(5{,}85\cdot 10^{-11}) = 10{,}23$$
+
+**Compruebo:** x = 5,85·10⁻¹¹ es de verdad pequeñísima al lado de 0,120 y 0,150 ✔ (la aproximación valía).
+
+**Y con Henderson-Hasselbalch** (que es esto mismo con −log, Paso 2 del Tipo B) sale igual y más rápido: pH = pKa2 + log([CO₃²⁻]/[HCO₃⁻]) = 10,33 + log(0,120/0,150) = 10,33 − 0,10 = **10,23** ✔. Como las dos están en los mismos 250 mL, puedes poner directamente los mmol: log(30,0/37,5) da lo mismo. **En el examen, ve directo con Henderson-Hasselbalch.**
+
+**¿Tiene sentido?** Sí: hay algo más de ácido (HCO₃⁻, 37,5) que de base (CO₃²⁻, 30,0), así que el pH queda un poco por debajo del pKa2 (10,33).
+
+RESULTADO: **vaso 1 (NaHCO₃): pH 8,34 · vaso 2 (Na₂CO₃): pH 11,90 · vaso 3 (mezcla): pH 10,23**
 
 **Lo que tienes que llevarte:**
-- **HCO₃⁻ solo = anfótero; CO₃²⁻ solo = base con Kw/Ka2; juntos = tampón con pKa2.**
+- **Tres vasos, tres problemas:** HCO₃⁻ solo = anfótero (pH 8,34); CO₃²⁻ solo = base con Kb = Kw/Ka2 (pH 11,90); juntos = tampón con Ka2 (pH 10,23).
+- El CO₃²⁻ del vaso 1 es el **poquito que fabrica** el bicarbonato; el del vaso 2 es el que **echas tú**. No se mezclan las cuentas de un vaso con las de otro.
 - Antes de usar un pKa, pregúntate **qué par** tienes en el vaso.
 
 <div class="preg-aviso">🎓 <b>Pregunta de teoría de examen</b> · sale de lo que acabas de hacer</div>

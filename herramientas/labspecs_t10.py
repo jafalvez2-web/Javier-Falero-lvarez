@@ -606,12 +606,12 @@ D['P10-9'] = P([('Formiato K 0,250 M', [('HCOO⁻', 6, 'r'), ('K⁺', 6, 'e')], 
 
 
 # ================================================================ PROBLEMAS · TIPO B
-D['P10-10'] = P([('NaHCO₃ 0,250 M', [('HCO₃⁻', 6, 'r'), ('Na⁺', 6, 'e')], ['37,5 mmol', 'anfótero: pH 8,34']),
-                 ('Na₂CO₃ 0,300 M', [('CO₃²⁻', 5, 'r'), ('Na⁺', 10, 'e')], ['30,0 mmol', 'base: pH 11,90']),
-                 ('Mezcla (250 mL)', [('HCO₃⁻', 6, 'r'), ('CO₃²⁻', 5, 'r'), ('Na⁺', 10, 'e')], ['no reaccionan entre sí', 'tampón HCO₃⁻/CO₃²⁻'])],
+D['P10-10'] = P([('Vaso 1: solo NaHCO₃ 0,250 M', [('HCO₃⁻', 6, 'r'), ('Na⁺', 6, 'e')], ['anfótero: fabrica un poquito', 'de CO₃²⁻ (0,0025 M) → pH 8,34']),
+                 ('Vaso 2: solo Na₂CO₃ 0,300 M', [('CO₃²⁻', 5, 'r'), ('Na⁺', 10, 'e')], ['CO₃²⁻ echado por mí (0,300 M)', 'base: pH 11,90']),
+                 ('Vaso 3: los dos juntos (250 mL)', [('HCO₃⁻', 6, 'r'), ('CO₃²⁻', 5, 'r'), ('Na⁺', 10, 'e')], ['37,5 mmol HCO₃⁻ + 30,0 mmol CO₃²⁻', 'no reaccionan: tampón'])],
                 titulo='P10-10 · Bicarbonato y carbonato: cada uno por separado y juntos',
-                etiquetas=['', 'mezclo'],
-                caja_final=['pH mezcla = pKa2 + log (30,0 / 37,5) = 10,33 − 0,10 = 10,23'])
+                etiquetas=['otro vaso', 'junto|1 y 2'],
+                caja_final=['Vaso 3: [H₃O⁺] = Ka2 · 0,150/0,120 → pH = pKa2 + log (30,0 / 37,5) = 10,33 − 0,10 = 10,23'])
 
 D['P10-11'] = P([('Grupo 1: A + B + agua', [('H₂PO₄⁻', 4, 'r'), ('HPO₄²⁻', 5, 'r'), ('Na⁺', 10, 'e')], ['55 + 70 mmol en 500 mL', 'pH 7,30 · Π 15,7 atm']),
                  ('Grupo 2: B + HCl', [('HPO₄²⁻', 9, 'r'), ('H₃O⁺', 4, 'x'), ('Cl⁻', 4, 'e'), ('Na⁺', 9, 'e')], ['125 mmol HPO₄²⁻', '+ 55 mmol HCl']),
