@@ -2190,49 +2190,128 @@ RESULTADO: **pH = 12,20 · [H₂PO₄⁻] = 1,53·10⁻⁶ M · [H₃PO₄] = 1,
 
 ### Los detalles del enunciado
 
-- **«500 mL de una disolución reguladora con pH = 5,00»**: elijo el par con **pKa más cerca de 5** (diap. 26): fórmico 3,74 (lejos), **acético 4,74** (✓), fosfórico 2,15 (lejos).
-- **«todas de concentración 0,150 M»**: si mezclo acético y acetato, el total en 500 mL es siempre 0,150·500 = **75 mmol** (lo que tome de uno no lo tomo del otro).
-- **«¿Cuánto NaOH (en mg) para que dejase de ser eficaz?»**: deja de regular cuando base/ácido = **10** (pH = pKa + 1, diap. 29).
+- **«Se quiere preparar 500 mL de una disolución reguladora con pH = 5,00»**: un tampón de 500 mL en total que esté en pH 5,00.
+- **«dispones de… ácido fórmico, ácido acético, ácido fosfórico, formiato sódico, acetato sódico y dihidrogenofosfato sódico»**: tres parejas para elegir:
+  - HCOOH / HCOO⁻ (fórmico / formiato), pKa 3,74.
+  - CH₃COOH / CH₃COO⁻ (acético / acetato), pKa 4,74.
+  - H₃PO₄ / H₂PO₄⁻ (fosfórico / dihidrogenofosfato), pKa 2,15.
+- **«todas de concentración 0,150 M»**: las seis botellas tienen la misma concentración. Eso simplifica mucho (ahora lo vemos).
+- **«a) ¿Qué volúmenes y disoluciones deberías utilizar?»**: qué pareja, y cuántos mL de cada botella.
+- **«b) ¿Cuánto NaOH (en mg)… para que la disolución reguladora dejase de ser eficaz?»**: cuánta NaOH se «come» el tampón antes de dejar de funcionar.
 
-**Datos:** 0,150 M · 500 mL · pKa acético 4,74 · M(NaOH) = 40,00. **Me piden:** volúmenes y mg de NaOH.
+**Datos:** 500 mL · pH 5,00 · todas 0,150 M · pKa 3,74 (fórmico), 4,74 (acético), 2,15 (fosfórico). **Me piden:** la pareja y sus volúmenes, y los mg de NaOH que aguanta.
 
-**¿Qué pasa? Momento a momento:**
-- **Momento 1:** elijo acético/acetato.
-- **Momento 2:** mezclo en la proporción de pH 5.
-- **Momento 3:** echo NaOH: CH₃COOH + OH⁻ → CH₃COO⁻ + H₂O. Cuando el acetato es 10 veces el acético, se acabó el tampón.
+**Antes de nada: son TRES momentos.**
 
-**Lo que vamos a hacer:** Elijo el par (①). Cociente y volúmenes (②). Tabla con la NaOH hasta cociente 10 (③) y a mg (④).
+| Momento | Qué hago | Cómo |
+|---|---|---|
+| **1** | elijo la pareja | la del pKa más cerca de 5,00 |
+| **2** | mezclo las dos botellas | Henderson-Hasselbalch al revés (como el P10-14) |
+| **3** | echo NaOH hasta que el tampón deja de funcionar | tabla en mmol hasta que base/ácido = 10 |
+
+**Lo que vamos a hacer:**
+- ① Elijo la pareja.
+- ② El cociente base/ácido para pH 5,00 y los dos volúmenes.
+- ③ Cuándo deja de ser eficaz, y la tabla con la NaOH.
+- ④ De mmol a mg.
 
 [[PLAN
-pH 5 --[① pKa más cerca]--> acético 4,74 --[② 10^0,26 = 1,82 ; V₁ + V₂ = 500]--> !177 mL CH₃COOH + 323 mL CH₃COONa
-26,6 mmol CH₃COOH + 48,4 mmol CH₃COO⁻ --[③ (48,4 + y)/(26,6 − y) = 10]--> y = 19,8 mmol --[④ × 40,00]--> !mg de NaOH
+pH 5,00 --[① pKa más cerca]--> acético/acetato, pKa 4,74 --[② V₂/V₁ = 10^0,26 = 1,82 · V₁ + V₂ = 500]--> !177 mL de CH₃COOH + 323 mL de CH₃COONa
+26,6 mmol CH₃COOH + 48,4 mmol CH₃COO⁻ --[③ + y mmol OH⁻ hasta (48,4 + y)/(26,6 − y) = 10]--> y = 19,8 mmol --[④ × 40,00 mg/mmol]--> !792 mg de NaOH
 ]]
 
-**① El par:** acético/acetato (pKa 4,74, a 0,26 de 5).
+#### 🧪 Momento 1 · ¿Qué pareja elijo?
 
-**② Los volúmenes** (base = acetato, ácido = acético; misma concentración, así que el cociente de mmol es el de volúmenes)
+[[IMG img/t10_P10-22_L1.svg 100%]]
 
-(Llamo V₁ al volumen de CH₃COOH y V₂ al de CH₃COONa.)
-1. V₂ / V₁ = 10^(5,00 − 4,74) = 10⁰·²⁶ = 1,82 → **V₂ = 1,82·V₁**.
-2. V₁ + V₂ = 500 → V₁ + 1,82·V₁ = **2,82·V₁** = 500 → V₁ = 500/2,82 = **177 mL** de CH₃COOH.
-3. V₂ = 500 − 177 = **323 mL** de CH₃COONa.
+**① La regla (diap. 26):** un tampón funciona bien cuando el pH que quiero está **cerca de su pKa**, como mucho a 1 de distancia (pKa − 1 hasta pKa + 1). Así que elijo la pareja con el pKa **más cerca de 5,00**:
+- Fosfórico: 5,00 − 2,15 = 2,85 de distancia. **Demasiado lejos** ✘ (su franja llega solo hasta 3,15).
+- Fórmico: 5,00 − 3,74 = 1,26 de distancia. **Se pasa de 1** ✘ (su franja llega hasta 4,74).
+- Acético: 5,00 − 4,74 = **0,26** de distancia. **Muy cerca** ✔.
 
-Eso es 177 · 0,150 = 26,6 mmol de CH₃COOH y 323 · 0,150 = 48,4 mmol de CH₃COO⁻ (comprobación: 4,74 + log (48,4/26,6) = 4,74 + 0,26 = 5,00 ✓).
+**Elijo acético (CH₃COOH) + acetato sódico (CH₃COONa).**
 
-**③ Hasta dónde aguanta** (y mmol de NaOH)
+#### 🧪 Momento 2 · ¿Cuánto de cada botella?
 
-La NaOH se come acético y fabrica acetato (CH₃COOH + OH⁻ → CH₃COO⁻): el ácido baja a 26,6 − y y la base sube a 48,4 + y. Se acaba el tampón cuando base/ácido = 10:
-1. (48,4 + y)/(26,6 − y) = 10 → paso el (26,6 − y) arriba: 48,4 + y = 10·(26,6 − y) = 266 − 10·y.
-2. Las y a un lado: y + 10·y = 266 − 48,4 → **11·y = 217,6**.
-3. y = 217,6/11 = **19,8 mmol**. Comprobación: 68,2/6,8 = 10,0 ✓
+[[IMG img/t10_P10-22_L2.svg 100%]]
 
-**④ A miligramos:** 19,8 mmol · 40,00 mg/mmol = **792 mg**.
+**② Henderson-Hasselbalch al revés** (como en el P10-14). Arriba la base (CH₃COO⁻), abajo el ácido (CH₃COOH):
 
-RESULTADO: **a) 177 mL de ácido acético + 323 mL de acetato sódico · b) 792 mg de NaOH**
+$$5{,}00 = 4{,}74 + \log\dfrac{n(\text{CH}_3\text{COO}^-)}{n(\text{CH}_3\text{COOH})}$$
+
+1. Paso el 4,74 restando: log(cociente) = 5,00 − 4,74 = **0,26**.
+2. Quito el log con 10 elevado a: cociente = 10⁰·²⁶ = **1,82**.
+
+Tiene que haber 1,82 veces más acetato que acético. Es mayor que 1, como tiene que ser, porque el pH que quiero (5,00) está por encima del pKa (4,74).
+
+**Ahora, lo bueno de que todas sean 0,150 M.** Los mmol son mL × 0,150 en las dos botellas. Al dividir uno entre otro, el 0,150 se va:
+
+$$\dfrac{n(\text{CH}_3\text{COO}^-)}{n(\text{CH}_3\text{COOH})} = \dfrac{0{,}150\cdot V_2}{0{,}150\cdot V_1} = \dfrac{V_2}{V_1}$$
+
+Así que **el cociente de mmol es el cociente de volúmenes**. Llamo V₁ a los mL de CH₃COOH y V₂ a los de CH₃COONa.
+
+**Las dos ecuaciones:**
+- La del pH: V₂ / V₁ = 1,82 → paso V₁ multiplicando: **V₂ = 1,82·V₁**.
+- La del volumen: **V₁ + V₂ = 500 mL**.
+
+**Las resuelvo por sustitución** (como en el P10-14):
+1. Donde pone V₂ escribo 1,82·V₁: V₁ + 1,82·V₁ = 500.
+2. Junto las V₁: 1 + 1,82 = 2,82 → **2,82·V₁ = 500**.
+3. Paso el 2,82 dividiendo: V₁ = 500 / 2,82 = **177 mL de CH₃COOH**.
+4. V₂ = 500 − 177 = **323 mL de CH₃COONa**.
+
+**Los mmol de cada uno** (los necesito para el apartado b):
+- CH₃COOH: 177 mL · 0,150 M = **26,6 mmol**.
+- CH₃COO⁻: 323 mL · 0,150 M = **48,4 mmol** (el CH₃COONa se rompe entero: CH₃COONa → Na⁺ + CH₃COO⁻).
+
+**Compruebo:** 48,4 / 26,6 = 1,82 → log 1,82 = 0,26 → pH = 4,74 + 0,26 = **5,00** ✔.
+
+#### 🧪 Momento 3 · Echo NaOH hasta que el tampón ya no puede más
+
+[[IMG img/t10_P10-22_L3.svg 100%]]
+
+**③ ¿Cuándo deja de ser eficaz?** Un tampón funciona mientras el cociente base/ácido esté entre **0,1 y 10** (diap. 29). Eso es lo mismo que decir que el pH esté entre pKa − 1 y pKa + 1. Si echo NaOH, el cociente **sube**: el tampón deja de servir cuando llega a **10**. En ese momento pH = 4,74 + log 10 = 4,74 + 1 = **5,74**.
+
+**Qué hace la NaOH** (como en el P10-16):
+1. Se rompe entera: NaOH → Na⁺ + OH⁻.
+2. Cada OH⁻ le quita el H a un CH₃COOH, del todo (→):
+
+**Reacción** CH₃COOH + OH⁻ → CH₃COO⁻ + H₂O
+
+3. El Na⁺ no hace nada.
+
+**La tabla en mmol.** La NaOH que aguanta la llamo **y mmol**:
+
+| | CH₃COOH | OH⁻ (de la NaOH) | CH₃COO⁻ |
+|---|---|---|---|
+| Antes (mmol) | 26,6 | y | 48,4 |
+| Reacciona | −y | −y | +y |
+| **Después** | **26,6 − y** | **0** | **48,4 + y** |
+
+**Pongo el cociente igual a 10** y despejo la y paso a paso:
+
+$$\dfrac{48{,}4 + y}{26{,}6 - y} = 10$$
+
+1. El (26,6 − y) está dividiendo, así que lo paso multiplicando: 48,4 + y = 10 · (26,6 − y).
+2. Reparto el 10: 10 · 26,6 = 266, y 10 · y = 10·y → 48,4 + y = 266 − 10·y.
+3. Junto las y a la izquierda: sumo 10·y a los dos lados → 48,4 + **11·y** = 266.
+4. Junto los números a la derecha: resto 48,4 → 11·y = 266 − 48,4 = **217,6**.
+5. Paso el 11 dividiendo: y = 217,6 / 11 = 19,78 ≈ **19,8 mmol de NaOH**.
+
+**Compruebo:** quedan 26,6 − 19,8 = **6,8 mmol de CH₃COOH** y 48,4 + 19,8 = **68,2 mmol de CH₃COO⁻**. 68,2 / 6,8 = 10,0 ✔. Ya casi no queda CH₃COOH para comerse más OH⁻.
+
+**④ De mmol a mg.** Lo que pesa un mol de NaOH: Na + O + H = 22,99 + 16,00 + 1,008 = **40,00 g/mol**, que es lo mismo que 40,00 mg/mmol (los dos «mili» se van):
+
+$$19{,}8\ \text{mmol}\cdot 40{,}00\ \dfrac{\text{mg}}{\text{mmol}} = 792\ \text{mg de NaOH}$$
+
+**¿Tiene sentido?** Es menos de 1 g de NaOH para medio litro de tampón. Parece poco, pero son casi 20 mmol de OH⁻. En 500 mL de agua sola, eso daría [OH⁻] = 19,8/500 = 0,040 M → pH 12,6. El tampón lo deja en 5,74.
+
+RESULTADO: **a) acético + acetato: 177 mL de CH₃COOH 0,150 M + 323 mL de CH₃COONa 0,150 M · b) 792 mg de NaOH**
 
 **Lo que tienes que llevarte:**
 - **Elegir tampón = pKa más cerca del pH** (máximo ± 1).
 - **Deja de ser eficaz cuando el cociente llega a 10 (o a 1/10).**
+- **Misma concentración en las dos botellas → el cociente de mmol es el cociente de volúmenes.**
 
 <div class="preg-aviso">🎓 <b>Pregunta de teoría de examen</b> · sale de lo que acabas de hacer</div>
 

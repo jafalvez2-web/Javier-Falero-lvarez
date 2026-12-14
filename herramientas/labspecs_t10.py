@@ -1496,6 +1496,69 @@ D['P10-21_L1'] = L21_1
 D['P10-21_L2'] = L21_2
 
 
+def L22_1():
+    o = [_cab(1, '¿Qué pareja elijo? La que tiene el pKa más cerca de 5,00', MO)]
+    X = lambda ph: 70 + ph * 78
+    ya = 240
+    o.append(f"<line x1='{X(0)}' y1='{ya}' x2='{X(8)}' y2='{ya}' stroke='#333' stroke-width='1.8'/>")
+    for k in range(9):
+        o.append(f"<line x1='{X(k)}' y1='{ya-5}' x2='{X(k)}' y2='{ya+5}' stroke='#333' stroke-width='1.5'/>" + t(X(k), ya + 20, str(k), 11, 'bold', '#333'))
+    o.append(t(X(8) + 6, ya + 20, 'pH', 11, 'bold', '#333', 'start'))
+    filas = (('H₃PO₄ / H₂PO₄⁻', 2.15, '2,15', C_H2S, 80), ('HCOOH / HCOO⁻', 3.74, '3,74', NA, 130), ('CH₃COOH / CH₃COO⁻', 4.74, '4,74', VE, 180))
+    for nom, pk, pks, c, y in filas:
+        o.append(f"<rect x='{X(pk-1)}' y='{y-9}' width='{X(pk+1)-X(pk-1)}' height='18' rx='9' fill='{c}' fill-opacity='.25' stroke='{c}' stroke-width='1.5'/>")
+        o.append(f"<circle cx='{X(pk)}' cy='{y}' r='6' fill='{c}'/>")
+        o.append(t(X(pk), y - 14, f'pKa {pks}', 10.5, 'bold', c))
+        o.append(t(X(pk - 1) - 10, y + 4, nom, 11, 'bold', c, 'end'))
+    o.append(f"<line x1='{X(5)}' y1='52' x2='{X(5)}' y2='{ya}' stroke='{RO}' stroke-width='2.5' stroke-dasharray='6 4'/>")
+    o.append(t(X(5), 48, 'quiero pH 5,00', 11, 'bold', RO))
+    o.append(t(X(4), 272, 'Cada franja = pKa ± 1: donde esa pareja regula. Solo la del acético llega a 5,00 (y con su pKa a solo 0,26).', 10.5, 'bold', '#333'))
+    return fig(284, ''.join(o))
+
+
+def L22_2():
+    o = [_cab(2, 'Mezclo 177 mL de CH₃COOH 0,150 M con 323 mL de CH₃COONa 0,150 M', VE)]
+    o.append(_botella(40, 240, '1', 'CH₃COOH|0,150 M', C_HAC) + _botella(110, 240, '2', 'CH₃COONa|0,150 M', C_AC))
+    o.append(_vierte(40, 140, 200, 150, '177 mL', C_HAC) + _vierte(110, 140, 215, 165, '323 mL', C_AC))
+    o.append(vaso(225, 250, 110, 105, 'agua', .8))
+    o.append(_phmetro(250, 30, '5,00', 250, 215, VE))
+    o.append(t(225, 266, '500 mL en total', 10.5, 'bold', '#333'))
+    cx, cy, r = 590, 150, 95
+    o.append(_lupa(cx, cy, r, (275, 200)))
+    pos = ((-30, -58), (30, -58), (-55, -14), (0, -14), (55, -14), (-55, 30), (0, 30), (55, 30))
+    for k, (dx, dy) in enumerate(pos):
+        acido = k in (0, 3, 7)
+        o.append(_el(cx + dx, cy + dy, 'CH₃COOH' if acido else 'CH₃COO⁻', C_HAC if acido else C_AC, 7.5))
+    o.append(_m(cx - 25, cy + 68, 'Na⁺', C_NA, 11) + _m(cx + 25, cy + 68, 'Na⁺', C_NA, 11))
+    o.append(_txt(362, 62, ['26,6 mmol CH₃COOH', '48,4 mmol CH₃COO⁻', '≈ 1 ácido : 1,8 base'], MO, 10.5))
+    o.append(_txt(345, 226, ['No reaccionan → TAMPÓN', 'más base que ácido', '→ pH 5,00 (un poco más que 4,74)'], VE, 10.5))
+    return fig(290, ''.join(o))
+
+
+def L22_3():
+    o = [_cab(3, 'Echo NaOH hasta que el tampón ya no puede más (19,8 mmol = 792 mg)', AZ)]
+    o.append(_bote(45, 235, 'NaOH', AZ))
+    o.append(_espatula(75, 125, 150, 112))
+    o.append(vaso(190, 240, 110, 110, 'agua', .8))
+    o.append(_phmetro(250, 30, '5,74', 215, 205, AZ))
+    o.append(t(190, 258, 'pH 5,00 → 5,74 = pKa + 1', 10.5, 'bold', '#333'))
+    cx, cy, r = 590, 150, 95
+    o.append(_lupa(cx, cy, r, (235, 190)))
+    pos = ((-30, -58), (30, -58), (-55, -14), (0, -14), (55, -14), (-55, 30), (0, 30), (55, 30))
+    for k, (dx, dy) in enumerate(pos):
+        acido = k == 3
+        o.append(_el(cx + dx, cy + dy, 'CH₃COOH' if acido else 'CH₃COO⁻', C_HAC if acido else C_AC, 7.5))
+    o.append(_m(cx - 25, cy + 68, 'Na⁺', C_NA, 11) + _m(cx + 25, cy + 68, 'Na⁺', C_NA, 11))
+    o.append(_txt(362, 62, ['Quedan 6,8 CH₃COOH', 'y 68,2 CH₃COO⁻', '→ 1 ácido : 10 base'], AZ, 10.5))
+    o.append(_txt(345, 226, ['Casi no queda CH₃COOH para', 'comerse más OH⁻: deja de', 'ser eficaz'], RO, 10.5))
+    return fig(290, ''.join(o))
+
+
+D['P10-22_L1'] = L22_1
+D['P10-22_L2'] = L22_2
+D['P10-22_L3'] = L22_3
+
+
 
 D['P10-11'] = P([('Grupo 1: A + B + agua', [('H₂PO₄⁻', 4, 'r'), ('HPO₄²⁻', 5, 'r'), ('Na⁺', 10, 'e')], ['55 + 70 mmol en 500 mL', 'pH 7,30 · Π 15,7 atm']),
                  ('Grupo 2: B + HCl', [('HPO₄²⁻', 9, 'r'), ('H₃O⁺', 4, 'x'), ('Cl⁻', 4, 'e'), ('Na⁺', 9, 'e')], ['125 mmol HPO₄²⁻', '+ 55 mmol HCl']),
