@@ -612,30 +612,52 @@ $$\text{pH} = 3{,}14 + \log\dfrac{5}{10}$$
 
 ### Los detalles del enunciado
 
-- **«100,0 mL… 0,210 M de NaH₂PO₄»**: 21 mmol de H₂PO₄⁻: **ya ha perdido un H** (anfótero).
-- **«NaOH 1,00 M»**: 21 mL pasan todo a HPO₄²⁻; 42 mL, todo a PO₄³⁻.
-- **«Ka1 = 7,1·10⁻³; Ka2 = 6,3·10⁻⁸; Ka3 = 4,2·10⁻¹³»**: pKa 2,15 · 7,20 · 12,38.
+- **«se parte de 100,0 mL de una disolución 0,210 M de NaH₂PO₄»**: lo que hay en el **matraz**. Es una sal → se rompe entera: NaH₂PO₄ → Na⁺ + H₂PO₄⁻. El Na⁺ solo mira. mmol = 100,0 · 0,210 = **21 mmol de H₂PO₄⁻**.
+- **El H₂PO₄⁻ es el ácido fosfórico (H₃PO₄) que ya ha perdido su 1.er H**: le quedan **dos** H por quitar, y además podría coger uno → es un **anfótero** (como el HSO₃⁻ del P10-5).
+- **«y se van añadiendo distintos volúmenes de NaOH 1,00 M»**: en la **bureta**, la base fuerte: cada OH⁻ le quita un H al fosfato, del todo. El pH va **subiendo**.
+- **«a) el pH inicial y cuando se han añadido b) 10,0 mL, c) 30,0 mL y d) 50,0 mL»**: cuatro momentos.
+- **«Ka1 = 7,1·10⁻³; Ka2 = 6,3·10⁻⁸; Ka3 = 4,2·10⁻¹³»**: las paso a pKa (−log): pKa1 = **2,15** · pKa2 = **7,20** · pKa3 = **12,38**.
 
-**Datos:** 21 mmol H₂PO₄⁻ · pKa · NaOH 1,00 M. **Me piden:** pH a 0, 10, 30 y 50 mL.
+**Datos:** 21 mmol H₂PO₄⁻ en 100,0 mL · pKa 2,15 / 7,20 / 12,38 · NaOH 1,00 M. **Me piden:** el pH a 0, 10, 30 y 50 mL.
 
-**¿Qué pasa? Momento a momento:**
-- **0 mL:** H₂PO₄⁻ solo: anfótero.
-- **10 mL:** 10 pasan a HPO₄²⁻: tampón pKa2.
-- **30 mL:** 21 a HPO₄²⁻ y 9 de ellos a PO₄³⁻: tampón pKa3.
-- **50 mL:** todo a PO₄³⁻ (42 mmol) y sobran 8 de OH⁻.
+**Antes de nada: ¿qué H quita cada OH⁻?** Mira la fila (dibujo 2). Empiezo en el **H₂PO₄⁻** (2.º puesto) y la NaOH me lleva a la **derecha**:
+1. Los primeros OH⁻ quitan el H que pasa H₂PO₄⁻ → **HPO₄²⁻** (pareja del **pKa2**):
 
-**Reacción** H₂PO₄⁻ + OH⁻ → HPO₄²⁻ + H₂O · HPO₄²⁻ + OH⁻ → PO₄³⁻ + H₂O
+**Reacción** H₂PO₄⁻ + OH⁻ → HPO₄²⁻ + H₂O
 
-**Lo que vamos a hacer:** Anfótero (①). Tampón 2 (②). Tampón 3 (③). Exceso (④).
+2. Cuando todos son HPO₄²⁻, los siguientes OH⁻ pasan HPO₄²⁻ → **PO₄³⁻** (pareja del **pKa3**):
+
+**Reacción** HPO₄²⁻ + OH⁻ → PO₄³⁻ + H₂O
+
+¿Cuánta NaOH por H? 21 mmol / 1,00 M = **21 mL**. Equivalencias a **21 mL** y **42 mL**.
+
+| Apartado | V (mL) | mmol OH⁻ | Qué hay en el matraz | Cómo saco el pH |
+|---|---|---|---|---|
+| **a** | 0 | 0 | solo H₂PO₄⁻ | anfótero: (pKa1 + pKa2)/2 |
+| **b** | 10 | 10 | H₂PO₄⁻ + HPO₄²⁻ (antes de 21) | tampón: H-H con pKa2 |
+| **c** | 30 | 30 = 21 + 9 | HPO₄²⁻ + PO₄³⁻ (entre 21 y 42) | tampón: H-H con pKa3 |
+| **d** | 50 | 50 = 42 + 8 | PO₄³⁻ + sobra OH⁻ (más de 42) | manda el fuerte: [OH⁻] directo |
+
+**Lo que vamos a hacer:** a) la media de los pKa (①); b) tabla y H-H con pKa2 (②); c) dos tablas (los 21 primeros y los 9 siguientes) y H-H con pKa3 (③); d) el OH⁻ que sobra y su concentración (④).
 
 [[PLAN
-0 mL --[① anfótero: (pKa1 + pKa2)/2]--> !4,67
-10 mL: 11 · 10 --[② H-H pKa2]--> !7,16
-30 mL: 12 · 9 --[③ H-H pKa3]--> !12,25
-50 mL: 8 mmol OH⁻ / 150 mL --[④]--> !12,73
+a) H₂PO₄⁻ solo (anfótero) --[① (pKa1 + pKa2)/2]--> !4,67
+b) 21 H₂PO₄⁻ + 10 OH⁻ --[② tabla → 11 / 10 · H-H pKa2]--> !7,16
+c) 21 H₂PO₄⁻ + 30 OH⁻ --[③ 21 → todo HPO₄²⁻; 9 más → 12 / 9 · H-H pKa3]--> !12,25
+d) 50 OH⁻ − 42 gastados = 8 --[④ ÷ 150 mL → pOH]--> !12,73
 ]]
 
-**① 0 mL:** H₂PO₄⁻ solo, 0,210 M (anfótero, entre la 1.ª y la 2.ª pérdida del H₃PO₄).
+#### 🧪 Paso 0 · El montaje y la fila
+
+[[IMG img/t10_P10-55_L1.svg 100%]]
+
+[[IMG img/t10_P10-55_L2.svg 100%]]
+
+#### 🧪 Apartado a · V = 0: el H₂PO₄⁻ solo
+
+[[IMG img/t10_P10-55_L3.svg 100%]]
+
+**① El anfótero.** El H₂PO₄⁻ está en medio de la fila, entre el pKa1 y el pKa2.
 
 **La forma más corta (la del examen): la media de los dos pKa.** El H₂PO₄⁻ es anfótero: unos H₂PO₄⁻ dan su H (eso baja el pH) y otros cogen uno (eso lo sube). Se compensan, y el pH se queda **justo a mitad de camino** entre los dos pKa. Es la fórmula de la diapositiva, y el profesor llega a ella al final del Ejercicio 10.5:
 
@@ -680,16 +702,79 @@ $$[\text{H}_3\text{O}^+] = \dfrac{K_{a1}\cdot[\text{H}_{3}\text{PO}_{4}]}{[\text
 
 Sale lo mismo que con la media: **pH = 4,67** ✔.
 
-**② 10 mL:** entran 10 mmol de OH⁻ → 10 de los 21 H₂PO₄⁻ pasan a HPO₄²⁻ → quedan 11 H₂PO₄⁻ (ácido) y 10 HPO₄²⁻ (base) → 7,20 + log (10/11) = **7,16**.
+**¿Tiene sentido?** El H₂PO₄⁻ da su H más fácil (Ka2 = 6,3·10⁻⁸) que lo coge (Kb = Kw/Ka1 = 1,4·10⁻¹²) → gana lo ácido → pH ácido ✔. El profesor lo llama «sal ácida».
 
-**③ 30 mL:** entran 30 mmol de OH⁻. Los **primeros 21** pasan todo el H₂PO₄⁻ a HPO₄²⁻ (21). Los **9 que quedan** le quitan el siguiente H a 9 HPO₄²⁻ → quedan 21 − 9 = 12 HPO₄²⁻ (ácido) y 9 PO₄³⁻ (base): par del 3.er H → 12,38 + log (9/12) = **12,25**. (⚠️ A pH 12 el agua ya aporta mucho OH⁻ y H-H es aproximado; el profesor también lo hace así, 12,26.)
+#### 🧪 Apartado b · V = 10,0 mL
 
-**④ 50 mL:** entran 50 mmol de OH⁻; 21 + 21 = 42 se gastan en quitar los dos H → sobran 50 − 42 = 8 mmol en 100 + 50 = 150 mL → [OH⁻] = 8/150 = 0,0533 M → pOH 1,27 → **12,73**.
+[[IMG img/t10_P10-55_L4.svg 100%]]
 
-RESULTADO: **4,67 (sal ácida) · 7,16 (tampón H₂PO₄⁻/HPO₄²⁻) · 12,25 (tampón HPO₄²⁻/PO₄³⁻; prof. 12,26) · 12,73 (exceso de NaOH)**
+**② La tabla.** 10,0 mL · 1,00 M = **10 mmol de OH⁻**. No llegan a 21: solo quitan el H a 10 H₂PO₄⁻:
+
+| | H₂PO₄⁻ | OH⁻ | HPO₄²⁻ |
+|---|---|---|---|
+| Antes (mmol) | 21 | 10 | 0 |
+| Reacciona | −10 | −10 | +10 |
+| **Después** | **11** | **0** | **10** |
+
+Quedan H₂PO₄⁻ (ácido) y HPO₄²⁻ (base) → tampón de la pareja del **pKa2**:
+
+$$\text{pH} = 7{,}20 + \log\dfrac{10}{11}$$
+
+1. 10/11 = **0,909**.
+2. log 0,909 = **−0,04**.
+3. pH = 7,20 − 0,04 = **7,16**.
+
+**¿Tiene sentido?** Casi mitad y mitad (10 y 11) → pH casi igual al pKa2 ✔.
+
+#### 🧪 Apartado c · V = 30,0 mL
+
+[[IMG img/t10_P10-55_L5.svg 100%]]
+
+**③ Dos pasos.** 30,0 mL · 1,00 M = **30 mmol de OH⁻**. Los OH⁻ van **primero** al 1.er H que queda:
+
+Paso 1: los **21 primeros** OH⁻ pasan **todos** los H₂PO₄⁻ a HPO₄²⁻:
+
+| | H₂PO₄⁻ | OH⁻ | HPO₄²⁻ |
+|---|---|---|---|
+| Antes (mmol) | 21 | 30 | 0 |
+| Reacciona | −21 | −21 | +21 |
+| **Después** | **0** | **9** | **21** |
+
+Paso 2: los **9 que sobran** le quitan el siguiente H a 9 HPO₄²⁻:
+
+| | HPO₄²⁻ | OH⁻ | PO₄³⁻ |
+|---|---|---|---|
+| Antes (mmol) | 21 | 9 | 0 |
+| Reacciona | −9 | −9 | +9 |
+| **Después** | **12** | **0** | **9** |
+
+Quedan HPO₄²⁻ (ácido) y PO₄³⁻ (base) → tampón de la pareja del **pKa3**:
+
+$$\text{pH} = 12{,}38 + \log\dfrac{9}{12}$$
+
+1. 9/12 = **0,75**.
+2. log 0,75 = **−0,125**.
+3. pH = 12,38 − 0,125 = **12,25** (el profesor redondea a 12,26).
+
+⚠️ A pH 12 el agua ya tiene mucho OH⁻ y el PO₄³⁻ es una base bastante fuerte, así que H-H es solo aproximado (el cálculo exacto de la curva da 12,1). En el examen, H-H como el profesor.
+
+#### 🧪 Apartado d · V = 50,0 mL: me paso
+
+[[IMG img/t10_P10-55_L6.svg 100%]]
+
+**④ El OH⁻ que sobra.** 50 mmol de OH⁻:
+1. 21 para quitar el 1.er H (→ HPO₄²⁻) + 21 para el 2.º (→ PO₄³⁻) = **42 gastados**.
+2. Sobran 50 − 42 = **8 mmol de OH⁻** (base fuerte: manda ella).
+3. Volumen: 100,0 + 50,0 = **150 mL** → [OH⁻] = 8/150 = **0,0533 M**.
+4. pOH = −log(0,0533) = **1,27** → pH = 14 − 1,27 = **12,73**.
+
+⚠️ El PO₄³⁻ también coge H del agua y suelta algo más de OH⁻ (su Kb = Kw/Ka3 = 0,024, nada pequeña), así que el pH real es algo mayor (la curva exacta da 12,9). El profesor solo cuenta el OH⁻ que sobra: 12,73.
+
+**Resultado: a) 4,67 (anfótero) · b) 7,16 (tampón H₂PO₄⁻/HPO₄²⁻) · c) 12,25 (tampón HPO₄²⁻/PO₄³⁻) · d) 12,73 (sobra NaOH)** (el profesor: 4,67 · 7,16 · 12,26 · 12,73 ✔).
 
 **Lo que tienes que llevarte:**
 - **Empezar con una sal ácida** es empezar la curva «a mitad»: el primer punto es el anfótero.
+- Con un poliprótico, los OH⁻ **terminan un H antes de empezar el siguiente**: si sobran, haz una segunda tabla.
 
 ##### P10-56 · 3ª convocatoria, 20 de octubre de 2023 (ej. 3) · Los 5 puntos del succínico con NaOH 0,200 M
 

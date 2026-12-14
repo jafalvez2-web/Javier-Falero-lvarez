@@ -2772,6 +2772,55 @@ D['P10-54_L1'] = L54_1
 D['P10-54_L2'] = L54_2
 D['P10-54_L3'] = L54_3
 D['P10-54_L4'] = L54_4
+_f55 = lambda V: ph_exacto((21 + V) / (100 + V), 0, [(21 / (100 + V), [2.15, 7.20, 12.38], 0)])
+
+
+def L55_1():
+    return _montaje(1, 'Paso 0 · El montaje: NaOH en la bureta, el NaH₂PO₄ en el matraz', AZ,
+                    'NaOH 1,00 M', AZ, '100,0 mL de NaH₂PO₄ 0,210 M = 21 mmol', MO,
+                    ['Cada OH⁻ le quita un H', 'al fosfato (→, del todo).', 'El pH va SUBIENDO.'],
+                    ['El H₂PO₄⁻ ya perdió su 1.er H:', 'le quedan DOS por quitar.',
+                     '21 mmol ÷ 1,00 M = 21 mL por H', '(equivalencias a 21 y 42 mL).'])
+
+
+def L55_2():
+    return _fila4(2, 'La fila del fosfato: empiezo en el H₂PO₄⁻ y la NaOH me lleva a la DERECHA', MO, FOSF4,
+                  ('pKa1 2,15', 'pKa2 7,20', 'pKa3 12,38'), (('', 0), ('21 mmol', 42), ('', 0), ('', 0)),
+                  ['Empiezo en el 2.º: H₂PO₄⁻ (anfótero, entre pKa1 y pKa2). El 1.er OH⁻ forma HPO₄²⁻ → pareja del pKa2',
+                   'Cuando ya son todos HPO₄²⁻ (21 mL), los OH⁻ siguientes forman PO₄³⁻ → pareja del pKa3'],
+                  (212, 116))
+
+
+def L55_3():
+    return _esc_punto(3, 'Apartado a · V = 0: el H₂PO₄⁻ solo (anfótero)', MO, _f55, 60, 10, 0, 'a) 4,67',
+                      [('H₂PO₄⁻', C_H2PO4)] * 5 + [('Na⁺', C_NA)] * 2 + [('H₂PO₄⁻', C_H2PO4)] * 2,
+                      ['Puede dar un H y', 'puede coger uno:', 'ANFÓTERO'], ['pH = (2,15 + 7,20)/2', '= 4,67'])
+
+
+def L55_4():
+    return _esc_punto(4, 'Apartado b · V = 10,0 mL: 10 mmol de OH⁻', VE, _f55, 60, 10, 10, 'b) 7,16',
+                      [('H₂PO₄⁻', C_H2PO4), ('HPO₄²⁻', C_HPO4), ('H₂PO₄⁻', C_H2PO4), ('HPO₄²⁻', C_HPO4), ('H₂PO₄⁻', C_H2PO4), ('Na⁺', C_NA), ('HPO₄²⁻', C_HPO4), ('Na⁺', C_NA), ('Na⁺', C_NA)],
+                      ['10 OH⁻ quitan un H', 'a 10 de los 21 H₂PO₄⁻'], ['11 H₂PO₄⁻ y 10 HPO₄²⁻', '→ tampón, pKa2', '→ pH 7,16'])
+
+
+def L55_5():
+    return _esc_punto(5, 'Apartado c · V = 30,0 mL: 30 mmol de OH⁻ (21 + 9)', AZ, _f55, 60, 10, 30, 'c) 12,25',
+                      [('HPO₄²⁻', C_HPO4), ('PO₄³⁻', AZ), ('HPO₄²⁻', C_HPO4), ('HPO₄²⁻', C_HPO4), ('PO₄³⁻', AZ), ('Na⁺', C_NA), ('Na⁺', C_NA), ('PO₄³⁻', AZ), ('Na⁺', C_NA)],
+                      ['21 OH⁻: todos a HPO₄²⁻;', 'los 9 que quedan → PO₄³⁻'], ['12 HPO₄²⁻ y 9 PO₄³⁻', '→ tampón, pKa3', '→ pH 12,25'])
+
+
+def L55_6():
+    return _esc_punto(6, 'Apartado d · V = 50,0 mL: me paso, sobra NaOH', RO, _f55, 60, 10, 50, 'd) 12,73',
+                      [('PO₄³⁻', AZ), ('OH⁻', C_OH), ('PO₄³⁻', AZ), ('PO₄³⁻', AZ), ('OH⁻', C_OH), ('Na⁺', C_NA), ('Na⁺', C_NA), ('PO₄³⁻', AZ), ('Na⁺', C_NA)],
+                      ['42 OH⁻ quitan los dos H;', 'sobran 8 OH⁻'], ['Manda el fuerte:', '[OH⁻] = 8/150', '→ pH 12,73'])
+
+
+D['P10-55_L1'] = L55_1
+D['P10-55_L2'] = L55_2
+D['P10-55_L3'] = L55_3
+D['P10-55_L4'] = L55_4
+D['P10-55_L5'] = L55_5
+D['P10-55_L6'] = L55_6
 
 
 
