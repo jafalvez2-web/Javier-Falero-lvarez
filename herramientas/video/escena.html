@@ -92,6 +92,15 @@ b, strong { font-weight: 800; }
 .diagrama .etq { position: absolute; font-family: "Caveat"; font-size: 27px; font-weight: 700; color: var(--suave); white-space: nowrap; transform: translate(-50%, -50%); background: var(--papel); padding: 0 4px; }
 .diagrama .nota { position: absolute; left: 0; right: 0; bottom: 0; font-size: 25px; text-align: center; }
 
+/* PIZARRA de cuentas */
+.pizarra .cuerpo { left: 70px; right: 70px; }
+.pz { position: absolute; inset: 0; display: flex; flex-direction: column; gap: 10px; }
+.pz-l { font-family: "Nunito"; font-weight: 700; font-size: 32px; line-height: 1.15; color: var(--tinta); }
+.pz-l.peq { font-size: 25px; color: var(--suave); }
+.pz-l.res { align-self: flex-start; font-size: 36px; font-weight: 800; color: var(--verde); border: 4px solid var(--verde); border-radius: 14px; padding: 2px 18px; background: #fff; }
+.pz-l.paso { font-family: "Nunito"; font-weight: 800; font-size: 24px; color: var(--naranja); margin-top: 6px; }
+.pz-n { font-family: "Nunito"; font-weight: 600; font-size: 20px; color: var(--suave); margin-left: 18px; }
+
 /* MECANISMO molecular */
 .mecanismo .cuerpo { left: 20px; right: 20px; top: 96px; bottom: 10px; overflow: hidden; border-radius: 14px; }
 .mecanismo .titulo { font-size: 44px; top: 22px; }
@@ -101,7 +110,7 @@ b, strong { font-weight: 800; }
 .mecanismo-rotulo { position: absolute; left: 50%; transform: translateX(-50%); bottom: 6px; font-family: "Caveat"; font-weight: 700; font-size: 38px; color: var(--naranja); background: var(--papel); padding: 0 10px; }
 
 /* APARTADOS: miga fija y cartel al cambiar de punto */
-#miga { position: absolute; right: 18px; top: 16px; max-width: 560px; font-size: 16px; font-weight: 800; color: #fff; background: var(--morado); border-radius: 18px; padding: 5px 14px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; box-shadow: 3px 3px 0 rgba(0,0,0,.12); }
+#miga { position: absolute; right: 18px; top: 16px; max-width: 470px; font-size: 16px; font-weight: 800; color: #fff; background: var(--morado); border-radius: 18px; padding: 5px 14px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; box-shadow: 3px 3px 0 rgba(0,0,0,.12); }
 #miga:empty { display: none; }
 #cartel { position: absolute; left: 40px; top: 82px; z-index: 5; opacity: 0; pointer-events: none; }
 #cartel .caja { display: flex; align-items: center; gap: 16px; background: #fff; border-left: 10px solid var(--naranja); border-radius: 10px 18px 18px 10px; padding: 8px 22px 8px 16px; box-shadow: 4px 5px 0 rgba(0,0,0,.12); max-width: 900px; transform-origin: left center; }
@@ -134,6 +143,7 @@ function esc(s) { return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").
 function md(s) {
   return esc(s)
     .replace(/([A-Za-zα-ωγ]+-[A-Za-z0-9αβγκλ]+[A-Za-z0-9]*)/g, '<span style="white-space:nowrap">$1</span>')
+    .replace(/\^\{(.+?)\}/g, '<sup style="font-size:.62em">$1</sup>')
     .replace(/\*\*(.+?)\*\*/g, '<mark class="hl">$1</mark>')
     .replace(/\[(verde|morado|naranja|rojo|azul)\](.+?)\[\/\]/g, '<span class="c-$1">$2</span>');
 }
@@ -261,6 +271,15 @@ function construye(esc_, i, cues, beatsIni) {
     d.innerHTML = `<div class="bocadillo"><span class="comillas">“</span>${md(esc_.texto)}</div>`;
     registra(anim, d.querySelector(".bocadillo"), 0.2, "sube");
   }
+  else if (esc_.tipo === "pizarra") { // cuentas escritas a mano, línea a línea
+    const pz = document.createElement("div"); pz.className = "pz"; cuerpo.appendChild(pz);
+    (esc_.lineas || []).forEach((l0, k) => {
+      const l = typeof l0 === "string" ? { t: l0 } : l0;
+      const dv = document.createElement("div"); dv.className = "pz-l " + (l.tipo || ""); dv.innerHTML = md(l.t);
+      if (l.nota) { const sm = document.createElement("span"); sm.className = "pz-n"; sm.innerHTML = md(l.nota); dv.appendChild(sm); }
+      pz.appendChild(dv); anim.push({ nodo: dv, cue: cueDe(k, 0), tipo: "escribe", dur: 1.1 }); dv.classList.add("el");
+    });
+  }
   else if (esc_.tipo === "mecanismo") {
     window.construyeMecanismo(esc_, cuerpo, anim, s0, beatsIni, rough);
   }
@@ -369,7 +388,7 @@ window.inicia = function (guion, linea) {
     });
     const { div, anim } = construye(e, i, cues, L.beats.map(b => b.ini - L.ini));
     esc_.appendChild(div);
-    ESTADO.escenas.push({ div, anim, ini: L.ini, fin: L.fin, beats: L.beats, textos: e.beats.map(b => b.texto), migas: e.beats.map(b => b._miga || ""), carteles: e.beats.map(b => b._banner || null), camara: e.tipo === "mecanismo" ? [] : camara, cuerpo: div.querySelector(".lienzo") || div.querySelector(".cuerpo") });
+    ESTADO.escenas.push({ tipo: e.tipo, div, anim, ini: L.ini, fin: L.fin, beats: L.beats, textos: e.beats.map(b => b.texto), migas: e.beats.map(b => b._miga || ""), carteles: e.beats.map(b => b._banner || null), camara: e.tipo === "mecanismo" ? [] : camara, cuerpo: div.querySelector(".lienzo") || div.querySelector(".cuerpo") });
     decorado(div, i);
   });
   document.querySelectorAll(".trazo path").forEach(p => { const L = p.getTotalLength(); p.dataset.len = L; p.style.strokeDasharray = L; p.style.strokeDashoffset = L; });
@@ -436,15 +455,16 @@ window.situa = function (t) {
     });
   });
   // miga y cartel de apartado
-  let miga = "", cartel = null, qc = 0;
+  let miga = "", cartel = null, qc = 0, abajo = false;
   ESTADO.escenas.forEach(E => E.beats.forEach((b, j) => {
     if (t >= b.ini - 0.6) miga = E.migas[j] || miga;
     const c = E.carteles[j];
-    if (c && t >= b.ini - 0.2 && t < b.ini + 4.2) { cartel = c; qc = t - (b.ini - 0.2); }
+    if (c && t >= b.ini - 0.2 && t < b.ini + 4.2) { cartel = c; qc = t - (b.ini - 0.2); abajo = E.tipo === "pizarra"; }
   }));
   const mg = document.getElementById("miga"); if (mg.textContent !== miga) mg.textContent = miga;
   const ct = document.getElementById("cartel");
   if (cartel) {
+    ct.style.top = abajo ? "auto" : ""; ct.style.bottom = abajo ? "60px" : "";
     ct.querySelector(".n").textContent = cartel.num; ct.querySelector(".t").textContent = cartel.titulo;
     const op = Math.min(1, qc / 0.4, (4.4 - qc) / 0.5); ct.style.opacity = Math.max(0, op);
     ct.querySelector(".caja").style.transform = `translateX(${-40 * (1 - Math.min(1, qc / 0.4))}px)`;

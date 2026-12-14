@@ -117,6 +117,50 @@
       g.appendChild(rc.circle(0, 0, a.d || 200, { stroke: o, strokeWidth: a.grosor || 3, fill: a.relleno ? f : undefined, fillStyle: "solid", roughness: 1.1, seed: s }));
       if (a.texto) texto(g, a.texto, 0, -(a.d || 200) / 2 - 16, 16, o);
     },
+    // ---------- LABORATORIO ----------
+    vaso(g, rc, a, s) { // vaso de precipitados: nivel (0-1) y tinte (0 → color 1, 1 → color 2)
+      const W = a.w || 180, H = a.h || 220;
+      const clip = el("clipPath", { id: "vc" + s }, g); el("path", { d: `M ${-W / 2 + 6} ${-H / 2} L ${-W / 2 + 12} ${H / 2 - 8} Q ${-W / 2 + 14} ${H / 2} 0 ${H / 2} Q ${W / 2 - 14} ${H / 2} ${W / 2 - 12} ${H / 2 - 8} L ${W / 2 - 6} ${-H / 2} Z` }, clip);
+      const liq = el("rect", { x: -W / 2, y: H / 2, width: W, height: 0, fill: a.liquido || "#cfe8ff", opacity: .85, "clip-path": `url(#vc${s})` }, g);
+      const sup = el("line", { x1: -W / 2, x2: W / 2, stroke: "#ffffff", "stroke-width": 3, opacity: .7, "clip-path": `url(#vc${s})` }, g);
+      g.appendChild(rc.path(`M ${-W / 2 - 8} ${-H / 2 - 6} L ${-W / 2 + 6} ${-H / 2} L ${-W / 2 + 12} ${H / 2 - 8} Q ${-W / 2 + 14} ${H / 2} 0 ${H / 2} Q ${W / 2 - 14} ${H / 2} ${W / 2 - 12} ${H / 2 - 8} L ${W / 2 - 6} ${-H / 2}`, { stroke: "#5b6170", strokeWidth: 3, roughness: .8, seed: s }));
+      for (let k = 1; k <= 4; k++) el("line", { x1: W / 2 - 34, x2: W / 2 - 18, y1: H / 2 - k * H / 5, y2: H / 2 - k * H / 5, stroke: "#9aa0ab", "stroke-width": 1.5 }, g);
+      const c1 = a.liquido || "#cfe8ff", c2 = a.liquido2 || c1;
+      const mix = (x, y, p) => { const h = q => [1, 3, 5].map(i => parseInt(q.slice(i, i + 2), 16)); const A = h(x), B = h(y); return "rgb(" + A.map((v, i) => Math.round(v + (B[i] - v) * p)).join(",") + ")"; };
+      g._din = c => { const hh = (H - 10) * Math.max(0, Math.min(1, c.nivel ?? 0.6)); liq.setAttribute("y", H / 2 - hh); liq.setAttribute("height", hh);
+        sup.setAttribute("y1", H / 2 - hh); sup.setAttribute("y2", H / 2 - hh); liq.setAttribute("fill", mix(c1, c2, Math.max(0, Math.min(1, c.tinte || 0)))); };
+    },
+    bureta(g, rc, a, s) { // bureta vertical: nivel (0-1); gota (0/1) hace caer gotas hasta a.caida (px por debajo de la punta)
+      const H = a.h || 300, top = -H / 2, bot = H / 2;
+      const liq = el("rect", { x: -9, y: top, width: 18, height: 0, fill: a.liquido || "#ffd6e0", opacity: .9 }, g);
+      g.appendChild(rc.rectangle(-10, top, 20, H - 40, { stroke: "#5b6170", strokeWidth: 2.4, roughness: .6, seed: s }));
+      g.appendChild(rc.linearPath([[-10, bot - 40], [-3, bot - 10], [-3, bot], [3, bot], [3, bot - 10], [10, bot - 40]], { stroke: "#5b6170", strokeWidth: 2.2, roughness: .5, seed: s + 1 }));
+      g.appendChild(rc.rectangle(-18, bot - 30, 36, 8, { stroke: "#2f6fb0", strokeWidth: 2, fill: "#c4dbf3", fillStyle: "solid", roughness: .6, seed: s + 2 }));
+      for (let k = 1; k < 10; k++) el("line", { x1: 10, x2: 18, y1: top + k * (H - 40) / 10, y2: top + k * (H - 40) / 10, stroke: "#9aa0ab", "stroke-width": 1.2 }, g);
+      const gotas = [0, 1, 2].map(() => el("ellipse", { rx: 4, ry: 6, fill: a.liquido || "#ff8fab", opacity: 0 }, g));
+      const caida = a.caida || 120;
+      g._din = (c, lt) => { const hh = (H - 40) * Math.max(0, Math.min(1, c.nivel ?? 0.9)); liq.setAttribute("y", top + (H - 40) - hh); liq.setAttribute("height", hh);
+        gotas.forEach((d, k) => { if (!(c.gota > 0.5)) { d.setAttribute("opacity", 0); return; } const u = ((lt * 1.4 + k / 3) % 1); d.setAttribute("cx", 0); d.setAttribute("cy", bot + 6 + u * caida); d.setAttribute("opacity", u < .92 ? .9 : 0); }); };
+    },
+    phmetro(g, rc, a, s) { // pH-metro: muestra la propiedad ph (número) en pantalla
+      g.appendChild(rc.rectangle(-75, -55, 150, 110, { stroke: "#1f2430", strokeWidth: 2.6, fill: "#e9edf2", fillStyle: "solid", roughness: .7, seed: s }));
+      el("rect", { x: -60, y: -42, width: 120, height: 54, rx: 6, fill: "#1d3b2a" }, g);
+      const tx = texto(g, "7,00", 0, -14, 34, "#9cff9c", 800); tx.setAttribute("font-family", "monospace");
+      texto(g, "pH", 0, 32, 18, "#1f2430", 800);
+      const L = a.cable || 160; g.appendChild(rc.curve([[50, 55], [90, 55 + L * .4], [a.sondaX || 120, 55 + L]], { stroke: "#1f2430", strokeWidth: 2.2, roughness: .6, seed: s + 1 }));
+      g.appendChild(rc.rectangle((a.sondaX || 120) - 6, 55 + L, 12, 70, { stroke: "#1f2430", strokeWidth: 2, fill: "#d8dde3", fillStyle: "solid", roughness: .5, seed: s + 2 }));
+      g._din = c => { const v = (c.ph ?? 7); tx.textContent = v.toFixed(2).replace(".", ","); tx.setAttribute("fill", v < 6.5 ? "#ff9c9c" : v > 7.5 ? "#9cc9ff" : "#9cff9c"); };
+    },
+    proton(g, rc, a, s) { // el H⁺ como una pelota
+      el("circle", { r: a.r || 15, fill: "#ffd23f", stroke: "#b88a00", "stroke-width": 2.4 }, g);
+      texto(g, "H⁺", 0, 1, 14, "#7a5a00");
+    },
+    ion(g, rc, a, s) { // ion o molécula pequeña dentro del vaso (círculo con su fórmula)
+      const t = a.texto || "", cols = { "H₃O⁺": ["#c8443a", "#f9d2cd"], "OH⁻": ["#2f6fb0", "#cfe2f7"] };
+      const [o, f] = cols[t] || col(a.color || "gris"); const R = a.r || Math.max(18, 5 * t.length + 6);
+      el("circle", { r: R, fill: f, stroke: o, "stroke-width": 2.2 }, g);
+      texto(g, t, 0, 1, a.tam || 13, o);
+    },
     nota(g, rc, a, s) { // rótulo de texto flotante
       const t = texto(g, a.texto || "", 0, 0, a.tam || 20, col(a.color || "gris")[0], 800);
       t.setAttribute("paint-order", "stroke"); t.setAttribute("stroke", "#fbfaf6"); t.setAttribute("stroke-width", 6);
@@ -197,7 +241,7 @@
         : null;
       let callout = null;
       if (nombre) {
-        const R = { citocina: 30, cadena: 30, virus: 36, adn: 60, gpcr: 70 }[a.tipo] || 30;
+        const R = { citocina: 30, cadena: 30, virus: 36, adn: 60, gpcr: 70, vaso: 95, bureta: 22, phmetro: 80, ion: 20, proton: 16 }[a.tipo] || 30;
         const lado = a.lado_etq || (a.tipo === "cadena" ? ((a.x || 600) < 600 ? "izq" : "der") : "der");
         const off = a.tipo === "cadena" ? { der: [70, -150], izq: [-70, -150], arriba: [0, -175], abajo: [0, 190] }[lado]
           : { der: [R + 18, -R - 6], izq: [-R - 18, -R - 6], arriba: [0, -175], abajo: [0, R + 30] }[lado];
@@ -235,7 +279,7 @@
       for (const kf of a.kfs) {
         if (lt < kf.t) break;
         const p = ease((lt - kf.t) / kf.dur), dest = Object.assign({}, cur, kf.props);
-        for (const k of ["x", "y", "rot", "s", "o", "agita", "crece", "dx", "dy"]) if (dest[k] !== undefined) cur[k] = (cur[k] ?? dest[k]) + (dest[k] - (cur[k] ?? dest[k])) * p;
+        for (const k of ["x", "y", "rot", "s", "o", "agita", "crece", "dx", "dy", "nivel", "tinte", "ph", "gota"]) if (dest[k] !== undefined) cur[k] = (cur[k] ?? dest[k]) + (dest[k] - (cur[k] ?? dest[k])) * p;
         if (kf.props.en !== undefined && p > 0) cur.en = kf.props.en;
         if (kf.props.en === null && p > 0) { delete cur.en; }
       }
@@ -258,6 +302,7 @@
         a.g.setAttribute("opacity", Math.max(0, Math.min(1, c.o)));
         if (a.arn) { const L = a.arn.getTotalLength(); a.arn.style.strokeDasharray = L; a.arn.style.strokeDashoffset = L * (1 - c.crece); }
         if (a.arnTxt) a.arnTxt.setAttribute("opacity", Math.min(1, c.crece * 3));
+        if (a.forma._din) a.forma._din(c, lt);
         if (a.callout) {
           const C = a.callout, lx = c.vx + C.off[0] * c.s, ly = c.vy + C.off[1] * (C.lado === "arriba" ? 1 : c.s);
           C.tx.setAttribute("x", lx + (C.lado === "der" ? 4 : C.lado === "izq" ? -4 : 0)); C.tx.setAttribute("y", ly);
