@@ -1,0 +1,85 @@
+# Fuente de "INMUNO Repaso rápido T11-12.pdf"
+T: REPASO RÁPIDO · TEMAS 11 Y 12 · EL COMPLEMENTO
+N: Lo mismo que tus apuntes, en frases cortas, para leerlo rápido antes del test. Las líneas "Ojo" son las confusiones típicas.
+
+H1: 1. QUÉ ES EL COMPLEMENTO
+B: Lo descubrió **Bordet**: un componente **termolábil** del plasma (se destruye con el calor) que **complementa a los anticuerpos**: el anticuerpo se pega al microbio y el complemento lo rompe.
+B: Pertenece a la **inmunidad innata** (se activa solo sobre microbios) y es **efector de la adaptativa** (lo activan los anticuerpos).
+B: Son **más de 30 proteínas plasmáticas inactivas**. Se activan en **cascada**: cada una corta y activa a la siguiente, y la señal se **amplifica**.
+B: Los fragmentos activos se pegan **covalentemente** a la superficie. Nuestras células tienen **proteínas reguladoras** que lo frenan.
+B: Al cortarse, cada componente da un trozo **pequeño "a"** (se libera e inflama) y uno **grande "b"** (se queda pegado). **Ojo:** en C2 el que se queda es **C2a**.
+B: **Tres vías**: **clásica** (complejos antígeno–anticuerpo), **de las lectinas** (MBL y ficolinas sobre azúcares del microbio) y **alternativa** (directamente sobre el microbio, sin anticuerpos).
+B: Las tres **convergen en una C3-convertasa**. Consecuencias: **opsonización** (C3b), **inflamación** (C3a, C5a) y **lisis** por el **CAM**.
+
+H1: 2. RECEPTORES DEL COMPLEMENTO
+B: **CR1 (CD35)**: une **C3b y C4b**. En fagocitos, linfocitos y **eritrocitos**. Sirve para fagocitar, **transportar inmunocomplejos** (eritrocitos) y como **cofactor** del factor I.
+B: **CR2 (CD21)**: une **C3d**. En **linfocitos B** y FDC. Es **correceptor del B** (se activa mejor) y receptor del **virus de Epstein-Barr**.
+B: **CR3 y CR4**: **integrinas** que unen **iC3b**. Fagocitosis y adhesión.
+B: En la sangre hay **lectinas solubles** (PRR solubles): **MBL, ficolinas, surfactantes, proteína C reactiva**.
+
+H1: 3. VÍA CLÁSICA
+B: Empieza cuando **C1q** se une a **anticuerpos pegados al antígeno** (también a la **proteína C reactiva** o a algunas bacterias).
+B: **C1 = C1q + 2 C1r + 2 C1s**. C1r y C1s son **zimógenos** (enzimas inactivas). C1q es un **hexámero** (460 kDa, 18 cadenas): cabezas globulares y colas de colágeno.
+B: C1q necesita unirse a **varias Fc a la vez**: basta **una IgM** (pentámero, forma de "grapa"), pero hacen falta **al menos dos IgG** juntas. Los anticuerpos **libres no lo activan**.
+B: Pasos: C1q se une → **C1r se activa** → activa a **C1s** → C1s corta **C4** (C4b se pega) y **C2** → **C4b2a = convertasa de C3**.
+B: C4b2a corta **C3 en C3a y C3b** (hasta 1.000 por convertasa) → el microbio queda **opsonizado**.
+B: Un C3b se une a la convertasa → **C4b2a3b = convertasa de C5**.
+B: **Tioéster**: C3 y C4 lo tienen escondido; al cortarlos queda expuesto un instante. Si hay superficie, se pega (enlace **éster** o **amida**); si solo hay **agua**, se **inactiva**. Por eso el complemento solo actúa donde se activa.
+B: **Ojo:** C4a y C3a inflaman (débil e intermedia); C3b es la principal **opsonina**.
+
+H1: 4. VÍA DE LAS LECTINAS
+B: **C1q, MBL y ficolinas** tienen la misma forma (cabezas + colas de colágeno) y llevan proteasas: C1q lleva **C1r/C1s**; MBL y ficolinas llevan **MASP-1 y MASP-2**.
+B: **MBL** reconoce **manosa y fucosa**; las **ficolinas**, **N-acetilglucosamina**.
+B: La MBL la fabrica el **hígado**; tiene **18 dominios** de reconocimiento. Cada uno une muy débil; solo se pega fuerte cuando varios encuentran azúcares con el **espaciamiento bacteriano** (**avidez**). Por eso no se pega a nuestras células.
+B: Al unirse al microbio se activa **MASP-2**, que corta **C4 y C2** → **C4b2a**, la **misma convertasa que la clásica**. A partir de ahí, todo igual.
+B: Es **innata** (sin anticuerpos). La MBL es una **proteína de fase aguda**.
+
+H1: 5. VÍA ALTERNATIVA
+B: No necesita anticuerpos ni lectinas: solo **C3b pegado al microbio**. Ese C3b viene de las otras vías (**amplificación**) o de la **hidrólisis espontánea de C3** ("**tick-over**", forma C3(H2O)).
+B: El C3b recién formado: **en el plasma se inactiva**; **sobre un microbio se pega**.
+B: Pasos: C3b pegado + **factor B** → el **factor D** corta B en **Ba** (se va) y **Bb** (se queda) → **C3bBb = convertasa de C3 alternativa**.
+B: C3bBb fabrica más C3b, que forma más convertasas: **bucle de amplificación**.
+B: C3bBb es **muy inestable**; la **properdina (factor P)**, de los **neutrófilos**, la **estabiliza**.
+B: Otro C3b más → **C3b2Bb = convertasa de C5 alternativa**.
+B: Solo avanza sobre microbios porque **nuestras células tienen reguladores** y los microbios no.
+B: C4b2a y C3bBb se parecen: C4b ≈ C3b y C2 ≈ factor B.
+B: **Ojo:** el **factor D corta** el factor B; la **properdina estabiliza**; el **factor I** (regulador) degrada C3b.
+
+H1: 6. CONVERTASAS Y COMPLEJO DE ATAQUE A LA MEMBRANA (CAM)
+B: **Convertasas de C3**: C4b2a (clásica y lectinas), C3bBb (alternativa), C3(H2O)Bb (en sangre).
+B: **Convertasas de C5**: C4b2a3b (clásica y lectinas), C3b2Bb (alternativa). C5 se une al **C3b añadido**.
+B: C5 se corta en **C5a** (inflamación potente) y **C5b** (empieza el CAM).
+B: La fase terminal **no es proteolítica**: las proteínas se unen y cambian de forma.
+B: **C5b + C6 + C7** → C7 cambia de forma, expone zonas **hidrófobas** y el **C5b67 se inserta** en la membrana.
+B: Se une **C8** (C8αγ entra en la membrana) → **C5b-8** hace un poro pequeño (daño moderado).
+B: **10 a 16 C9 polimerizan** → poro de **100 Å (10 nm)** = **CAM**.
+B: Entra agua e iones → **lisis osmótica**. Al microscopio: **anillos** de frente, **tubos** de lado.
+B: La **perforina** de CTL y NK es **homóloga a C9** (poros de unos 160 Å).
+
+H1: 7. REGULACIÓN
+B: Hace falta porque el C3b se forma siempre y puede pegarse a nuestras células.
+B: **C1-INH**: bloquea **C1r, C1s y MASP** → frena el **inicio** de las vías clásica y de las lectinas. Su falta: **angioedema hereditario**.
+B: **C4bp, CR1, MCP, DAF y factor H**: se unen a C4b o C3b e **impiden o deshacen las convertasas**.
+B: **Factor I**: **degrada C3b y C4b**, con **cofactores** (CR1, MCP, C4bp, factor H).
+B: **CD59**: **impide la polimerización de C9** (el CAM) sobre nuestras células.
+B: **Properdina**: está en la lista pero es **positiva** (estabiliza C3bBb).
+B: **Ojo:** estos reguladores están en **nuestras células y no en los microbios**.
+
+H1: 8. FUNCIONES DEL COMPLEMENTO
+B: **Opsonización**: el **C3b** recubre al microbio; el fagocito lo reconoce por **CR1** (y CR3/CR4 por iC3b) y lo mata en el fagolisosoma.
+B: **Inflamación**: **C5a > C3a > C4a** (anafilatoxinas). Aumentan la **permeabilidad vascular** y las moléculas de adhesión; **C5a** además atrae células (quimiotáctica).
+B: **Lisis** por el CAM: clave frente a **Neisseria**.
+B: **Eliminación de inmunocomplejos**: el C3b impide que crezcan y precipiten; los **eritrocitos (CR1)** los llevan al hígado y bazo; el C3dg activa al **B (CR2)**.
+B: **Fase aguda**: la **IL-6** hace que el hígado fabrique MBL, ficolinas, SP-A, SP-D y **proteína C reactiva**; la PCR y la MBL **opsonizan y activan el complemento**.
+B: Con el complemento, los anticuerpos pueden **lisar** bacterias.
+B: Es la **interfase entre la inmunidad innata y la adaptativa**: opsoniza, lisa e inflama; limpia inmunocomplejos y apoptóticas; y ayuda a los B (CR2) y a la memoria.
+B: Vigilancia: sobre **célula sana** lo frenan los reguladores; sobre **microbio**, activación fuerte; sobre **célula apoptótica**, opsoniza sin inflamar; si la regulación **falla**, daña.
+
+H1: 9. PATOLOGÍA
+B: Activación errónea o mala regulación → enfermedades **autoinmunes, inflamatorias y de isquemia-reperfusión** (lupus, HPN, sepsis, artritis reumatoide…).
+B: **Falta C1, C2 o C4** → **enfermedad por inmunocomplejos** (lupus).
+B: **Falta MBL/MASP** → infecciones bacterianas en la **infancia**.
+B: **Falta factor D o properdina** → bacterias piógenas y Neisseria.
+B: **Falta C3** → lo más grave: piógenas, Neisseria y a veces inmunocomplejos.
+B: **Falta C5 a C9** → infecciones **solo por Neisseria**.
+B: Fármacos: **C1-INH** (angioedema hereditario), **eculizumab = anti-C5** (**HPN**), compstatina (anti-C3), MBL recombinante.

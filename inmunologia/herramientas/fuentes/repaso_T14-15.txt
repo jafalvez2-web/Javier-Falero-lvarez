@@ -1,0 +1,117 @@
+# Fuente de "INMUNO Repaso rápido T14-15.pdf"
+T: REPASO RÁPIDO · TEMAS 14 Y 15 · ADHESIÓN Y LINFOCITOS T EFECTORES
+N: Lo mismo que tus apuntes (criterio de la Prof. Gema), en frases cortas. Las líneas "Ojo" son las confusiones típicas; "Gema" = lo dijo en su correo.
+
+H1: TEMA 14 · MOLÉCULAS DE ADHESIÓN
+H2: 1. Moverse es parte de la función inmunitaria
+B: Tres fases: **vigilancia** (el virgen recircula por los órganos secundarios) → **encuentro** (antígeno, dendríticas y linfocitos se concentran) → **función efectora** (el activado cambia su **homing** y va al tejido).
+B: **Órganos primarios** (médula, timo): se forman. **Secundarios** (ganglios, bazo, **MALT**): buscan el antígeno y se activan.
+B: Los vírgenes **recirculan**: sangre → ganglio → linfa → sangre. Necesario porque cada clon es **muy escaso**. El antígeno de los tejidos llega por la linfa; el bazo recoge el de la sangre.
+
+H2: 2. El ganglio: entrar, colocarse y salir
+B: Los **linfocitos vírgenes** entran **por la sangre**, por las **HEV** (vénulas de endotelio alto). El **antígeno y las dendríticas** llegan **por los linfáticos aferentes**. Salen por el **linfático eferente**.
+B: **CCR7 + CCL19/CCL21 (Gema)**: el T virgen y la **dendrítica madura** tienen **CCR7** → van a la **paracorteza (zona T)** → ahí se encuentran.
+B: El **B** tiene **CXCR5** → sigue **CXCL13** → **folículos**.
+B: **Salida**: la **S1P** está **baja en el ganglio y alta en linfa/sangre**; la detecta **S1PR1**. Si **no** encuentra antígeno → recupera S1PR1 → **sale**. Si **sí** lo encuentra → **CD69** quita el S1PR1 → **se queda** mientras se activa; luego lo recupera y sale como efector.
+
+H2: 3. La extravasación (Gema: cómo llega el virgen al ganglio y qué falla si rueda sin adherirse)
+B: Orden: **selectinas → quimiocinas → integrinas → diapédesis**. Ninguna sustituye a las demás.
+B: **Rodamiento** (selectinas: uniones débiles y rápidas) → **activación** (la quimiocina del endotelio se une a su receptor) → **adhesión firme** (integrinas en **alta afinidad**) → **diapédesis**.
+B: **Rueda pero no se adhiere** → falla la **activación de las integrinas** (falta la quimiocina o fallan las integrinas) → se suelta y sigue por la sangre.
+B: **Selectinas**: reconocen **azúcares** (**sialil-Lewis X**), uniones rápidas y reversibles → hacen **rodar**, no paran.
+B2: **L-selectina (CD62L)**: en **leucocitos** (vírgenes) → se une a **PNAd** de las HEV → entrada al ganglio.
+B2: **P-selectina**: guardada en endotelio y **plaquetas**, sale muy rápido.
+B2: **E-selectina**: en el **endotelio activado por TNF e IL-1** → tejido inflamado.
+B: **LAD II**: falla el **sialil-Lewis X** → **no ruedan**.
+B: **Integrinas (Gema: las parejas, no todas)**: **dos cadenas α y β**, unidas por dentro al esqueleto; en reposo **baja afinidad**, activadas **alta afinidad**.
+B2: **LFA-1 – ICAM-1**: todos los leucocitos; adhesión firme en HEV y endotelio activado; estabiliza T–APC.
+B2: **VLA-4 – VCAM-1** (endotelio activado): T **activados/efectores** → tejidos inflamados.
+B2: **α4β7 – MAdCAM-1**: entrada al **intestino**.
+B: **LAD I**: falla la **cadena β** de LFA-1 → **ruedan pero no se adhieren**; los neutrófilos no llegan.
+B: **Ojo:** LAD I = no adhesión firme; LAD II = no rodamiento.
+B: **ICAM-1 y VCAM-1** son de la **superfamilia de las inmunoglobulinas** y aumentan en el endotelio inflamado. También **CD2–CD58 (LFA-3)**: contacto T–APC.
+B: **"De dentro afuera" (Gema: cómo las quimiocinas aumentan la adhesión)**: la quimiocina pegada al endotelio se une a su **receptor acoplado a proteína G** → señal **dentro** de la célula → llega a la cola de la integrina → **cambia de forma, se abre** (**alta afinidad**) y se **agrupan** (**avidez**). **La quimiocina activa, la integrina ejecuta.** El TCR activa LFA-1 igual.
+B: **Diapédesis**: se desliza buscando salida (LFA-1/ICAM-1) → pasa **entre dos células endoteliales** (**paracelular**, la más frecuente) o a través de una (transcelular) → membrana basal → sigue el gradiente de quimiocinas.
+
+H2: 4. Homing (Gema: por qué el virgen y el efector migran distinto)
+B: **Código de homing** = combinación de **selectina + receptor de quimiocina + integrina**.
+B: **T virgen → ganglio**: **CD62L–PNAd** (rueda en HEV) → **CCR7** detecta **CCL19/CCL21** (activa integrinas y lo lleva a la zona T) → **LFA-1–ICAM-1** (adhesión firme, entra).
+B: **Al activarse cambia el código**: **pierde CD62L y CCR7** (ya no entra al ganglio) → rueda en **E- y P-selectina** del endotelio activado → quimiocinas del tejido → **VLA-4–VCAM-1** y **LFA-1–ICAM-1**.
+B: Homing **según dónde se activó**: ganglios del intestino → **α4β7** (→ MAdCAM-1); ganglios de la piel → **CLA** (→ E-selectina). **Tejido diferente, código diferente.**
+B: **Neutrófilo**: **P/E-selectina** → **CXCL8** → **LFA-1–ICAM-1** → diapédesis → foco.
+B: **B**: entra con **CCR7**, folículo con **CXCR5/CXCL13**, sale con **S1PR1** → plasmáticas de **IgG a la médula**, de **IgA a mucosas**.
+
+H2: 5. Sinapsis inmunológica
+B: Tres cosas: **reconocimiento** (**TCR + péptido–MHC**) · **adhesión** (**LFA-1–ICAM-1**, **CD2–CD58**) · **coestimulación** (**CD28–B7** = CD80/CD86). Además **CD40L** (T) activa a la APC por **CD40**.
+B: **Anillos (SMAC)**: **cSMAC** (centro) = **TCR–MHC y CD28–B7** (señales 1 y 2) · **pSMAC** = anillo de **LFA-1–ICAM-1** (sujeta) · **dSMAC** (exterior) = esqueleto que se remodela.
+B: Funciones: **activar** (señal sostenida con pocos péptido–MHC) · **polarizar** (citocinas o gránulos **dirigidos**) · **regular y terminar**.
+B: Cierre: **llegar** (homing, CCR7, CXCR5) → **cruzar** (selectinas, quimiocinas, integrinas) → **contactar** (LFA-1–ICAM-1, CD2–CD58: sinapsis).
+
+PB:
+H1: TEMA 15 · GENERACIÓN DE LINFOCITOS T EFECTORES
+H2: 1. El T virgen y el primer contacto
+B: Sale del timo **CD4 o CD8 maduro y virgen**: TCR funcional, aún sin ver su antígeno. Ser Th1, Th2 o CTL se decide **después**, al reconocer el antígeno.
+B: Hecho **para sobrevivir y buscar, no para actuar**: en reposo, cromatina condensada, poco citoplasma. Sobrevive con **IL-7**. Al activarse, **aumenta de tamaño**.
+B: Primer contacto por adhesión de baja afinidad (**LFA-1–ICAM-1**, **CD2–CD58**); si el **TCR** reconoce → activa LFA-1 **de dentro afuera** → alta afinidad → **contacto más largo**.
+B: **Priming** = primera activación, en el **ganglio**, sobre una **célula dendrítica**.
+B: **Señal 1** = **TCR + péptido–MHC** (especificidad) · **Señal 2** = **CD28 + B7** (CD80/CD86) · **Señal 3** = **citocinas** (deciden el tipo de efector).
+
+H2: 2. Coestimulación (Gema: qué pasa sin ella)
+B: B7 solo lo expresan las APC que **han detectado microbios**. CD28–B7 potencia el TCR → el T **sobrevive**, fabrica más **IL-2** y su receptor y **prolifera**.
+B: **Señal 2 sola** → nada. **Señal 1 sola** → **anergia** (vivo pero no responde): **tolerancia periférica** (lo propio se presenta sin B7). **1 + 2** → activación.
+B: Vírgenes: muy dependientes de CD28. **Efectores y memoria**: menos. **El CTL mata sin coestimulación.**
+
+H2: 3. IL-2 y CD25 (Gema: cómo se induce la IL-2 y por qué más CD25 = responde a menos IL-2)
+B: El TCR activa **NFAT, AP-1 y NF-κB**; los **tres a la vez** encienden el **gen de la IL-2**. **CD28** refuerza y hace que el **ARNm de IL-2 dure más**. **La señal 2 amplifica la 1.**
+B: Receptor de IL-2: **α (CD25) sola** = capta pero **no da señal** · **βγc** = **afinidad intermedia** (T en reposo, NK; mucha IL-2) · **αβγc** = **alta afinidad** (**unas 100 veces más**).
+B: El T activado **fabrica IL-2 y aumenta CD25** a la vez → completa el receptor de alta afinidad → **autocrina y paracrina** → **JAK–STAT** → supervivencia, proliferación y diferenciación = **expansión clonal**, **específica** del clon activado.
+B: **CD40L–CD40**: el T **licencia** a la APC (más B7 y citocinas). **ICOS** → **Tfh**.
+B: **Frenos**: **CTLA-4** compite con CD28 por **B7** (más afín) y quita la coestimulación, al principio, en el ganglio (los Treg lo tienen siempre). **PD-1** reduce las señales del TCR y CD28 en la **fase efectora** e **infecciones persistentes**.
+B: **Oleadas**: minutos (NFAT, NF-κB) → horas (**IL-2, CD25, CD69**, que lo retiene en el ganglio) → 1-2 días (CD40L, CTLA-4, PD-1) → tras proliferar **pierde CD62L y CCR7** y gana **VLA-4** (va al tejido).
+
+H2: 4. Diferenciación de los CD4 (Gema: con precisión)
+B: CD4 = **coordinan y activan** a otras células; CD8 = **matan**. El tipo de CD4 lo decide la **señal 3** (citocinas según el microbio) → **factor de transcripción maestro**.
+TABH: Población | Qué la induce → factor de transcripción → qué fabrica → para qué sirve
+TAB: **Th1** | **IL-12** (dendrítica, macrófago) e **IFN-γ** (NK) → **T-bet** → **IFN-γ** (+ CD40L, TNF) → **activación clásica del macrófago**; microbios **intracelulares** (micobacterias, Listeria, Leishmania)
+TAB: **Th2** | **IL-4** → **GATA-3** → **IL-4** (IgE, mastocitos), **IL-5** (eosinófilos), **IL-13** (moco, peristaltismo, macrófago alternativo) → **helmintos**; contra inofensivos, **alergia**
+TAB: **Th17** | **IL-6** (con IL-1) + **TGF-β** (IL-23 lo mantiene) → **RORγt** → **IL-17** (neutrófilos) e **IL-22** (barrera, péptidos antimicrobianos) → **bacterias y hongos extracelulares**; exceso: psoriasis
+TAB: **Th9 / Th22** | Th9: TGF-β + IL-4 → **IL-9** (tipo 2, alergia) · Th22: **IL-22** sin IL-17 (barrera)
+TAB: **Tfh** | TCR + **ICOS**, **IL-6 e IL-21** → **Bcl-6** → ↑**CXCR5**, ↓CCR7 (va al folículo siguiendo CXCL13) → **CD40L e IL-21** → B: expansión, **cambio de isotipo**, **afinidad**, plasmáticas y memoria
+TAB: **Treg** | **TGF-β + IL-2** (periféricos) o timo (tímicos) → **FoxP3** (CD25 alto) → **CTLA-4**, **IL-10, TGF-β**, **consumen IL-2** → **frenan**, tolerancia. Fallo de FoxP3: **IPEX**
+B: **Th1 (Gema: IL-12, T-bet, IFN-γ y macrófago)**: el IFN-γ hace que el macrófago produzca más **ROS y NO**, fusione mejor fagosoma y lisosoma y presente mejor → **por fin mata los intracelulares**. Secuencia: **patógeno intracelular → IL-12 → T-bet → IFN-γ y CD40L → activación clásica**.
+B: **Ojo:** **TGF-β + IL-2 → Treg**; **TGF-β + IL-6 → Th17**. El contexto decide.
+B: Cada programa **se refuerza** (IFN-γ → T-bet; IL-4 → GATA-3) e **inhibe al otro** (Th1 ⟷ Th2). En exceso: Th1 y Th17 → **autoinmunidad**; Th2 → **alergia**.
+
+H2: 5. Los CD8 y la citotoxicidad
+B: **1.er reconocimiento** en el ganglio sobre una dendrítica (**MHC-I** + coestimulación) → IL-2 → expansión → **CTL**. **2.º** en el tejido sobre la diana → mata **sin coestimulación**.
+B: **Ayuda del CD4**: su **CD40L** licencia a la dendrítica (más B7) → mejor señal 2 para el CD8 (también IL-2). Importante en virus, tumores, antígenos poco inflamatorios.
+B: **Presentación cruzada**: la dendrítica presenta en **MHC-I** proteínas **captadas de fuera** (virus que no la infectan, tumores) → **priming cruzado**.
+B: **Cómo mata (Gema: perforina/granzimas vs Fas/FasL)**: TCR + CD8 reconocen péptido–MHC-I → **sinapsis** → **polariza** (centro de microtúbulos hacia el contacto, los gránulos viajan allí) → **degranulación dirigida** → **apoptosis** → se separa y mata a otra.
+B: **Perforina** = **poros** que dejan **entrar a las granzimas**. **Granzimas** = **activan la apoptosis**.
+B: **Granzima B**: **ruta directa** (activa la **caspasa-3** → fragmenta el ADN) o **ruta mitocondrial** (daña la mitocondria → **citocromo c** → caspasas). Ambas → **caspasas efectoras**.
+B: **Fas–FasL**: **FasL** (CTL) + **Fas/CD95** (diana) → **FADD** → **caspasa-8** → caspasas efectoras → apoptosis. **No necesita gránulos.**
+B: **Diferencia**: perforina/granzimas **introducen** enzimas que activan la apoptosis **desde dentro**; Fas–FasL **no introduce nada**: empieza en un **receptor de superficie** (vía **extrínseca**). Fas–FasL también elimina **linfocitos activados** sobrantes.
+B: El CTL también fabrica **IFN-γ** (macrófagos, presentación) y **TNF**/linfotoxina (inflamación). Protege frente a **virus, intracelulares y tumores**; puede rechazar **trasplantes**.
+B: **Agotamiento (ha caído 4 veces)**: si el antígeno **se elimina** → contracción y **memoria**. Si **persiste** (infección crónica, tumor) → **estimulación repetida** → **PD-1** y otros inhibidores → pierde **proliferación, citocinas (IFN-γ) y citotoxicidad** → no elimina la infección, que se **cronifica**. Podría servir para **limitar el daño** al tejido.
+
+H2: 6. Otros T y memoria
+B: **T γδ**: TCR γδ, estrés e infección **sin MHC clásico**, en **epitelios**; matan y fabrican citocinas.
+B: **iNKT**: TCR casi invariable, **lípidos en CD1d**, rasgos de NK; IFN-γ o tipo 2 muy rápido; **puente innata–adaptativa**.
+B: **MAIT**: **metabolitos de microbios en MR1** (o citocinas); **hígado y mucosas**.
+B: Los tres: respuestas **tempranas**, vigilancia de tejidos y regulación.
+B: **Memoria**: tras la contracción queda una fracción. Depende de la **intensidad y duración del TCR**, la **coestimulación** y las **citocinas**.
+B: Sobrevive con **IL-7** (e **IL-15** en CD8); se divide lentamente; responde **más rápido**, con genes efectores accesibles y **menos coestimulación** → **respuesta secundaria**.
+B: **TCM**: **CCR7+ CD62L+**, recircula por ganglios, **prolifera mucho**. **TEM**: los ha perdido, **tejidos y mucosas**, respuesta rápida. **TRM**: fijo en un tejido, **CD69**.
+B: Cierre: **reconoce** (TCR + CD28–B7) → **se expande** (IL-2 + CD25) → **se especializa** (señal 3: CD4 programas; CD8 CTL) → frenos → **memoria**.
+
+H2: 7. Trampas típicas del test
+B: Anergia = señal 1 **sin** señal 2 (no al revés).
+B: CD25 **sola** no da señal.
+B: CTLA-4 **quita** coestimulación (bloquearlo = **más** activación).
+B: El CTL **no** necesita B7 para matar; el T **virgen** sí.
+B: La perforina **no** mata sola: deja **entrar** a las granzimas.
+B: Fas–FasL usa **caspasa-8** y FADD; la granzima B, **caspasa-3** o la mitocondria.
+B: TCM conserva **CCR7 y CD62L**; TEM los ha perdido.
+B: Tfh va al folículo por **CXCR5**, no por CCR7.
+B: LAD I (integrinas) = rueda sin adherirse; LAD II (sialil-Lewis X) = no rueda.
+B: **CD69** retiene en el ganglio (quita S1PR1); en memoria, marca a los **TRM**.
