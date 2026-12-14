@@ -82,5 +82,5 @@ S4-5, S4-11, S4-12, S4-13, S4-14, S4-15, S4-16 a/c/d, S4-18 c · 1.er parcial 20
 - Formulación/nomenclatura: 1.er parcial 2021 1.ª; final 2021 2.ª.
 - Estereoquímica (Fischer, Newman, nº de estereoisómeros): 1.er parcial 2021 3.ª c y 5.ª a; final 2021 3.ª; julio 2024 2.ª y 3.ª (3S,4s,5R).
 - Espectroscopía (IR, RMN, masas): final 2021 C6–C8 y 6.ª; 2.º parcial 2022 (ene) casi entero; 2.º parcial 2022 (dic) 3.ª a–c y 4.ª; 2.º parcial 2023 3.ª a y 4.ª; julio 2024 5.ª.
-- Reacción aldólica / Claisen (no está en las diapositivas): 1.er parcial 2021 5.ª c; final 2021 C5; S4-18 a.
+- Reacción aldólica / Claisen (no está en las diapositivas): 1.er parcial 2021 5.ª c; final 2021 C5; S4-18 a. (✅ hecho: apuntes/ejercicios/S4_18a_Claisen.pdf)
 - Grupos funcionales: 1.er parcial 2021 5.ª b.
