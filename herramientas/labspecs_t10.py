@@ -614,221 +614,199 @@ D['P10-10'] = P([('Vaso 1: solo NaHCO₃ 0,250 M', [('HCO₃⁻', 6, 'r'), ('Na�
                 caja_final=['Vaso 3: [H₃O⁺] = Ka2 · 0,150/0,120 → pH = pKa2 + log (30,0 / 37,5) = 10,33 − 0,10 = 10,23'])
 
 
-# ------------------------------------------------------------------ P10-10 en cómic (muy gráfico)
-C_HCO3, C_CO3, C_H2CO3, C_OH, C_NA = NA, VE, RO, AZ, GR
+# ------------------------------------------------------------------ P10-10 en escenas de laboratorio
+C_HCO3, C_CO3, C_H2CO3, C_OH, C_NA, C_H2O = NA, VE, RO, AZ, '#8a8f94', '#2f8fd0'
 
 
-def _panel(x, y, w, h, n, tit):
-    o = [f"<rect x='{x}' y='{y}' width='{w}' height='{h}' rx='10' fill='#fcfbff' stroke='#cdbfe0' stroke-width='1.3'/>",
-         f"<circle cx='{x+16}' cy='{y+17}' r='11' fill='{MO}'/>", t(x + 16, y + 21.5, str(n), 12, 'bold', 'white')]
-    for i, l in enumerate(tit):
-        o.append(t(x + 32, y + 21 + i * 15, l, 11.5, 'bold', MO, 'start'))
+def _cab(n, txt, col):
+    return (f"<rect x='8' y='6' width='{FW-16}' height='30' rx='8' fill='{col}'/>"
+            + f"<circle cx='30' cy='21' r='11' fill='white'/>" + t(30, 25.5, str(n), 12.5, 'bold', col)
+            + t(50, 26, txt, 13, 'bold', 'white', 'start'))
+
+
+def _bote(x, y, formula, col):
+    """Bote de reactivo sólido (x = centro, y = base)."""
+    return (f"<rect x='{x-24}' y='{y-78}' width='48' height='78' rx='7' fill='#f7f4ec' stroke='{GLASS}' stroke-width='1.8'/>"
+            f"<rect x='{x-14}' y='{y-92}' width='28' height='15' rx='3' fill='{col}'/>"
+            f"<rect x='{x-20}' y='{y-58}' width='40' height='30' fill='white' stroke='{col}' stroke-width='1.2'/>"
+            + t(x, y - 39, formula, 9.5, 'bold', col) + t(x, y - 31, 'sólido', 7.5, 'normal', '#555')
+            + f"<path d='M{x-18} {y-2} Q{x} {y-16} {x+18} {y-2} Z' fill='#ffffff' stroke='#c9c4b5'/>")
+
+
+def _espatula(x1, y1, x2, y2):
+    o = [f"<line x1='{x1}' y1='{y1}' x2='{x2}' y2='{y2}' stroke='#7d868e' stroke-width='3.5' stroke-linecap='round'/>",
+         f"<ellipse cx='{x2}' cy='{y2}' rx='9' ry='4' fill='#f3f1ea' stroke='#8d8a80'/>"]
+    for i, (dx, dy) in enumerate(((-2, 10), (3, 18), (-1, 27), (2, 36), (-3, 44))):
+        o.append(f"<circle cx='{x2+dx}' cy='{y2+dy}' r='1.8' fill='#b9b3a2'/>")
     return ''.join(o)
 
 
-def _pie(x, y, lineas, col='#333', size=10.5):
-    return ''.join(t(x, y + i * 14, l, size, 'bold' if i == 0 else 'normal', col if i == 0 else '#333') for i, l in enumerate(lineas))
+def _phmetro(x, y, valor, ex, ey, col):
+    """Caja del pH-metro en (x, y) esquina sup. izq.; electrodo con punta en (ex, ey)."""
+    return (f"<path d='M{x+45} {y+58} C{x+45} {y+95} {ex} {ey-120} {ex} {ey-78}' fill='none' stroke='#333' stroke-width='2'/>"
+            f"<rect x='{x}' y='{y}' width='92' height='58' rx='7' fill='#e9ecef' stroke='{GLASS}' stroke-width='1.8'/>"
+            f"<rect x='{x+8}' y='{y+8}' width='76' height='28' rx='3' fill='#14202a'/>"
+            + t(x + 46, y + 28, f'pH {valor}', 15, 'bold', '#5dff8f')
+            + t(x + 46, y + 50, 'pH-metro', 9.5, 'bold', '#444')
+            + f"<rect x='{ex-4}' y='{ey-78}' width='8' height='66' rx='3' fill='#dfe6ec' stroke='{GLASS}' stroke-width='1.3'/>"
+            + f"<circle cx='{ex}' cy='{ey-10}' r='7' fill='#dfe6ec' stroke='{GLASS}' stroke-width='1.3'/>")
 
 
-def _ph_chapa(x, y, ph, txt, col):
-    return (f"<rect x='{x-52}' y='{y}' width='104' height='30' rx='15' fill='{col}'/>" + t(x, y + 20, f'pH {ph}', 14, 'bold', 'white')
-            + t(x, y + 46, txt, 10.5, 'bold', col))
+def _lupa(cx, cy, r, desde):
+    """Lupa: círculo grande con lo que pasa dentro del agua; línea punteada hasta el vaso (desde = (x, y))."""
+    fx, fy = desde
+    return (f"<line x1='{fx}' y1='{fy}' x2='{cx-r}' y2='{cy-r*0.35}' stroke='#999' stroke-width='1.3' stroke-dasharray='5 4'/>"
+            f"<line x1='{fx}' y1='{fy}' x2='{cx-r*0.7}' y2='{cy+r*0.72}' stroke='#999' stroke-width='1.3' stroke-dasharray='5 4'/>"
+            f"<line x1='{cx+r*0.72}' y1='{cy+r*0.72}' x2='{cx+r*1.05}' y2='{cy+r*1.05}' stroke='#5a4632' stroke-width='11' stroke-linecap='round'/>"
+            f"<circle cx='{cx}' cy='{cy}' r='{r}' fill='#eaf4fc' stroke='#4a5560' stroke-width='6'/>"
+            f"<circle cx='{cx}' cy='{cy}' r='{r-3}' fill='none' stroke='white' stroke-width='1.5'/>"
+            + t(cx, cy - r - 8, '🔍 con lupa: lo que pasa dentro del agua', 10.5, 'bold', '#4a5560'))
 
 
-def _puntos(x, y, grupos, cols=10, d=12.5, r=4.6):
-    o, k = [], 0
-    for n, c in grupos:
-        for _ in range(n):
-            o.append(f"<circle cx='{x + (k % cols) * d:.1f}' cy='{y + (k // cols) * d:.1f}' r='{r}' fill='{c}'/>")
-            k += 1
-    return ''.join(o)
+def _m(x, y, s, col, r=15):
+    return _bolita(x, y, s, col, r)
 
 
-def _ley(x, y, items):
+def _pasa_h(x1, y1, x2, y2, col=MO):
+    mx, my = (x1 + x2) / 2, min(y1, y2) - 26
+    return (f"<path d='M{x1} {y1-12} Q{mx} {my} {x2} {y2-12}' fill='none' stroke='{col}' stroke-width='2.2' stroke-dasharray='4 3' marker-end='url(#pta)'/>"
+            + f"<circle cx='{mx}' cy='{my+8}' r='8' fill='{col}'/>" + t(mx, my + 11.5, 'H⁺', 8.5, 'bold', 'white'))
+
+
+def _txt(x, y, lineas, col=MO, size=11):
     o = []
-    for i, (c, s) in enumerate(items):
-        o.append(f"<circle cx='{x}' cy='{y + i*15}' r='5' fill='{c}'/>" + t(x + 10, y + 4 + i * 15, s, 10, 'normal', '#222', 'start'))
+    for i, l in enumerate(lineas):
+        o.append(t(x, y + i * 15.5, l, size, 'bold' if i == 0 else 'normal', col if i == 0 else '#222', 'start'))
     return ''.join(o)
 
 
-def _escalera(x, y, activo, notas):
-    """La fila del carbónico en vertical: H₂CO₃ (2 H) / HCO₃⁻ (1 H) / CO₃²⁻ (0 H)."""
-    o = []
-    for i, (s, nh, c) in enumerate((('H₂CO₃', '2 H', C_H2CO3), ('HCO₃⁻', '1 H', C_HCO3), ('CO₃²⁻', '0 H', C_CO3))):
-        yy = y + i * 50
-        act = (i == activo)
-        o.append(f"<rect x='{x}' y='{yy}' width='82' height='30' rx='8' fill='{c if act else 'white'}' stroke='{c}' stroke-width='{2.6 if act else 1.4}'/>")
-        o.append(t(x + 41, yy + 20, s, 12, 'bold', 'white' if act else c))
-        o.append(t(x + 104, yy + 19, nh, 10.5, 'bold', '#555'))
-    for i in range(2):
-        o.append(flechita(x + 30, y + 32 + i * 50, x + 30, y + 48 + i * 50, '#888', 1.6))
-    for (dy, s, c) in notas:
-        o.append(t(x + 41, y + dy, s, 10.5, 'bold', c))
-    return ''.join(o)
+def _vertido(x, y, w, h, ang, liquido='agua'):
+    """Vaso inclinado vertiendo (x, y = base del vaso antes de girar, gira sobre el borde de vertido)."""
+    piv = (x + w / 2, y - h)
+    return (f"<g transform='rotate({ang} {piv[0]} {piv[1]})'>" + vaso(x, y, w, h, liquido, .55) + "</g>")
 
 
-def _curva_h(x1, x2, y, c, txt='H⁺'):
-    return (f"<path d='M{x1} {y} Q{(x1+x2)/2} {y-34} {x2} {y}' fill='none' stroke='{c}' stroke-width='2' stroke-dasharray='4 3' marker-end='url(#pta)'/>"
-            + t((x1 + x2) / 2, y - 22, txt, 11, 'bold', c))
+def L10_1():
+    o = [_cab(1, 'Vaso 1 · Echo el NaHCO₃ sólido en agua (150,0 mL)', NA)]
+    o.append(_bote(60, 235, 'NaHCO₃', NA))
+    o.append(_espatula(95, 120, 190, 108))
+    o.append(vaso(210, 240, 110, 110, 'agua', .6))
+    o.append(t(210, 258, '150,0 mL · 0,250 M', 10.5, 'bold', '#333'))
+    cx, cy, r = 560, 150, 92
+    o.append(_lupa(cx, cy, r, (250, 190)))
+    for (dx, dy) in ((-55, -45), (10, -55), (55, -10), (-40, 30), (20, 45)):
+        o.append(_m(cx + dx, cy + dy, 'HCO₃⁻', C_HCO3, 19))
+    for (dx, dy) in ((-62, -5), (-15, -10), (60, 38), (-8, 75), (25, 10)):
+        o.append(_m(cx + dx, cy + dy, 'Na⁺', C_NA, 12))
+    o.append(_txt(330, 70, ['Se separa en sus iones', 'NaHCO₃ → Na⁺ + HCO₃⁻', 'entera (→): es una sal']))
+    o.append(_txt(330, 135, ['Na⁺ (gris)', 'no hace nada:', 'solo mira']))
+    o.append(_txt(330, 200, ['HCO₃⁻ (naranja)', '0,250 M: es el', 'protagonista']))
+    return fig(272, ''.join(o))
 
 
-def _comic(titulo, color, paneles, abajo, h=300):
-    W, G, x0, y0 = 168, 8, 14, 44
-    o = [f"<rect x='8' y='6' width='{FW-16}' height='30' rx='8' fill='{color}'/>", t(FW / 2, 26, titulo, 13.5, 'bold', 'white')]
-    for k, (tit, dib) in enumerate(paneles):
-        x = x0 + k * (W + G)
-        o.append(_panel(x, y0, W, h - y0 - 8 - (60 if abajo else 0), k + 1, tit))
-        o.append(dib(x, y0, W))
-    for k in range(3):
-        x = x0 + k * (W + G)
-        o.append(f"<circle cx='{x + W + G/2}' cy='{y0 + 110}' r='9' fill='{MO}'/>" + t(x + W + G / 2, y0 + 115, '›', 15, 'bold', 'white'))
-    if abajo:
-        o.append(caja(14, h - 62, FW - 28, 54, abajo, color, '#fbfbfb'))
-    return fig(h, ''.join(o))
+def L10_2():
+    o = [_cab(2, 'Vaso 1 · Un instante después: los HCO₃⁻ se pasan el H entre ellos', NA)]
+    o.append(vaso(150, 240, 120, 120, 'agua', .6))
+    o.append(_phmetro(18, 52, '8,34', 175, 228, NA))
+    o.append(t(150, 258, 'el pH-metro marca 8,34', 10.5, 'bold', '#333'))
+    cx, cy, r = 470, 152, 95
+    o.append(_lupa(cx, cy, r, (200, 190)))
+    # fondo: muchos HCO₃⁻ que siguen igual
+    for (dx, dy) in ((-60, -50), (0, -62), (58, -40), (-70, 20), (68, 30), (0, 70)):
+        o.append(_m(cx + dx, cy + dy, 'HCO₃⁻', C_HCO3, 16))
+    # la pareja que se pasa el H
+    o.append(_m(cx - 38, cy + 8, 'HCO₃⁻', C_HCO3, 19) + _m(cx + 32, cy + 8, 'HCO₃⁻', C_HCO3, 19))
+    o.append(_pasa_h(cx - 38, cy + 2, cx + 32, cy + 2))
+    o.append(flechita(cx - 38, cy + 30, cx - 38, cy + 42, '#555', 1.5) + flechita(cx + 32, cy + 30, cx + 32, cy + 42, '#555', 1.5))
+    o.append(t(cx - 38, cy + 55, 'CO₃²⁻', 11, 'bold', C_CO3) + t(cx + 32, cy + 55, 'H₂CO₃', 11, 'bold', C_H2CO3))
+    o.append(_txt(585, 62, ['Uno DA su H', '→ se queda CO₃²⁻', '(verde)'], C_CO3, 10.5))
+    o.append(_txt(585, 125, ['Otro lo COGE', '→ se hace H₂CO₃', '(rojo)'], C_H2CO3, 10.5))
+    o.append(_txt(585, 188, ['¿Cuántos?', 'solo 1 de cada 100', '→ 0,0025 M de cada', 'uno: un POQUITO'], MO, 10.5))
+    return fig(272, ''.join(o))
 
 
-def P10_10_v1():
-    def p1(x, y, w):
-        return (vaso_i(x + 24, y + 48, 120, 92, [('HCO₃⁻', 4, 'r'), ('Na⁺', 4, 'n')], seed=4)
-                + _pie(x + w / 2, y + 160, ['NaHCO₃ → Na⁺ + HCO₃⁻', 'se rompe entera (→)', 'el Na⁺ no hace nada', 'queda HCO₃⁻ 0,250 M']))
-
-    def p2(x, y, w):
-        return (_escalera(x + 30, y + 50, 1, [])
-                + _pie(x + w / 2, y + 210, ['está EN MEDIO:', 'le queda 1 H: puede darlo', 'o puede coger otro']))
-
-    def p3(x, y, w):
-        a, b = x + 42, x + 126
-        return (_bolita(a, y + 90, 'HCO₃⁻', C_HCO3, 21) + _bolita(b, y + 90, 'HCO₃⁻', C_HCO3, 21) + t((a + b) / 2, y + 95, '+', 15, 'bold')
-                + _curva_h(a + 8, b - 8, y + 68, MO)
-                + flechita(a, y + 115, a, y + 138, '#888', 1.8) + flechita(b, y + 115, b, y + 138, '#888', 1.8)
-                + _bolita(a, y + 162, 'CO₃²⁻', C_CO3, 21) + _bolita(b, y + 162, 'H₂CO₃', C_H2CO3, 21)
-                + _pie(x + w / 2, y + 200, ['uno le pasa su H al otro', 'el que lo da → CO₃²⁻', 'el que lo coge → H₂CO₃']))
-
-    def p4(x, y, w):
-        return (_puntos(x + 28, y + 50, [(98, C_HCO3), (1, C_CO3), (1, C_H2CO3)])
-                + _pie(x + w / 2, y + 185, ['de cada 100 HCO₃⁻:', '98 siguen igual'])
-                + _ley(x + 34, y + 214, [(C_CO3, '1 → CO₃²⁻ (0,0025 M)'), (C_H2CO3, '1 → H₂CO₃ (0,0025 M)')]))
-    return _comic('VASO 1 · solo echo NaHCO₃ en agua', NA,
-                  [(['Echo la sal'], p1), (['¿Quién es el', 'HCO₃⁻?'], p2), (['¿Qué hace?'], p3), (['¿Cómo queda?'], p4)],
-                  ['Se compensan (uno da H, otro coge H) → el pH queda A MITAD entre pKa1 y pKa2',
-                   'pH = (6,35 + 10,33) / 2 = 8,34   (ligeramente básico)'], h=372)
+def L10_3():
+    o = [_cab(3, 'Vaso 2 · OTRO vaso distinto: echo el Na₂CO₃ sólido en agua (100,0 mL)', VE)]
+    o.append(_bote(60, 235, 'Na₂CO₃', VE))
+    o.append(_espatula(95, 120, 190, 112))
+    o.append(vaso(210, 240, 100, 100, 'agua', .6))
+    o.append(t(210, 258, '100,0 mL · 0,300 M', 10.5, 'bold', '#333'))
+    cx, cy, r = 560, 150, 92
+    o.append(_lupa(cx, cy, r, (250, 195)))
+    for (dx, dy) in ((-50, -45), (40, -40), (-30, 40), (45, 40)):
+        o.append(_m(cx + dx, cy + dy, 'CO₃²⁻', C_CO3, 19))
+    for (dx, dy) in ((-5, -70), (-72, 0), (0, 0), (72, 0), (-5, 72), (-5, -30), (8, 50), (-75, 38)):
+        o.append(_m(cx + dx, cy + dy, 'Na⁺', C_NA, 12))
+    o.append(_txt(330, 70, ['Se separa en sus iones', 'Na₂CO₃ → 2 Na⁺ + CO₃²⁻', 'entera (→): es una sal'], VE))
+    o.append(_txt(330, 135, ['Na⁺ (gris)', 'no hace nada'], VE))
+    o.append(_txt(330, 185, ['CO₃²⁻: 0,300 M', 'este lo ECHO yo:', '120 veces más que el', 'poquito del vaso 1'], VE))
+    return fig(272, ''.join(o))
 
 
-def P10_10_v2():
-    def p1(x, y, w):
-        return (vaso_i(x + 24, y + 48, 120, 92, [('CO₃²⁻', 3, 'e'), ('Na⁺', 6, 'n')], seed=5)
-                + _pie(x + w / 2, y + 160, ['Na₂CO₃ → 2 Na⁺ + CO₃²⁻', 'se rompe entera (→)', 'el Na⁺ no hace nada', 'queda CO₃²⁻ 0,300 M']))
-
-    def p2(x, y, w):
-        return (_escalera(x + 30, y + 50, 2, [])
-                + _pie(x + w / 2, y + 210, ['está en la PUNTA:', 'no le queda ningún H', 'solo puede COGER uno']))
-
-    def p3(x, y, w):
-        a, b = x + 42, x + 126
-        return (_bolita(a, y + 90, 'H₂O', AZ, 21) + _bolita(b, y + 90, 'CO₃²⁻', C_CO3, 21) + t((a + b) / 2, y + 95, '+', 15, 'bold')
-                + _curva_h(a + 8, b - 8, y + 68, MO)
-                + flechita(a, y + 115, a, y + 138, '#888', 1.8) + flechita(b, y + 115, b, y + 138, '#888', 1.8)
-                + _bolita(a, y + 162, 'OH⁻', C_OH, 21) + _bolita(b, y + 162, 'HCO₃⁻', C_HCO3, 21)
-                + _pie(x + w / 2, y + 200, ['le quita un H al agua', 'el agua queda como OH⁻', '→ el vaso se vuelve BÁSICO']))
-
-    def p4(x, y, w):
-        return (_puntos(x + 28, y + 50, [(97, C_CO3), (3, C_HCO3)])
-                + _pie(x + w / 2, y + 185, ['de cada 100 CO₃²⁻:', '97 siguen igual'])
-                + _ley(x + 34, y + 214, [(C_HCO3, 'unos 3 cogen H → HCO₃⁻'), (C_OH, 'y sueltan 3 OH⁻ (0,0079 M)')]))
-    return _comic('VASO 2 · OTRO vaso distinto: solo echo Na₂CO₃ en agua', VE,
-                  [(['Echo la sal'], p1), (['¿Quién es el', 'CO₃²⁻?'], p2), (['¿Qué hace?'], p3), (['¿Cómo queda?'], p4)],
-                  ['Solo coge H → solo hay OH⁻ de sobra → es el vaso MÁS básico',
-                   '[OH⁻] = 0,0079 M → pOH = 2,10 → pH = 14 − 2,10 = 11,90'], h=372)
+def L10_4():
+    o = [_cab(4, 'Vaso 2 · Un instante después: el CO₃²⁻ le quita un H al agua', VE)]
+    o.append(vaso(150, 240, 110, 110, 'agua', .6))
+    o.append(_phmetro(18, 52, '11,90', 172, 228, VE))
+    o.append(t(150, 258, 'el pH-metro marca 11,90', 10.5, 'bold', '#333'))
+    cx, cy, r = 470, 152, 95
+    o.append(_lupa(cx, cy, r, (195, 190)))
+    for (dx, dy) in ((-58, -52), (5, -64), (60, -40), (-70, 25), (66, 34), (0, 72)):
+        o.append(_m(cx + dx, cy + dy, 'CO₃²⁻', C_CO3, 16))
+    o.append(_m(cx - 38, cy + 8, 'H₂O', C_H2O, 17) + _m(cx + 32, cy + 8, 'CO₃²⁻', C_CO3, 19))
+    o.append(_pasa_h(cx - 38, cy + 2, cx + 32, cy + 2))
+    o.append(flechita(cx - 38, cy + 28, cx - 38, cy + 42, '#555', 1.5) + flechita(cx + 32, cy + 30, cx + 32, cy + 42, '#555', 1.5))
+    o.append(t(cx - 38, cy + 55, 'OH⁻', 11.5, 'bold', C_OH) + t(cx + 32, cy + 55, 'HCO₃⁻', 11, 'bold', C_HCO3))
+    o.append(_txt(585, 62, ['No le queda', 'ningún H: solo', 'puede COGER'], VE, 10.5))
+    o.append(_txt(585, 125, ['Se lo quita al', 'agua → el agua', 'queda como OH⁻'], C_OH, 10.5))
+    o.append(_txt(585, 188, ['¿Cuántos?', 'unos 3 de cada 100', '→ OH⁻ 0,0079 M', '→ muy BÁSICO'], MO, 10.5))
+    return fig(272, ''.join(o))
 
 
-def P10_10_v3():
-    def p1(x, y, w):
-        return (vaso_i(x + 10, y + 50, 64, 56, [('HCO₃⁻', 2, 'r')], seed=6) + vaso_i(x + 94, y + 50, 64, 56, [('CO₃²⁻', 2, 'e')], seed=7)
-                + t(x + 42, y + 122, 'vaso 1', 10, 'bold', C_HCO3) + t(x + 126, y + 122, 'vaso 2', 10, 'bold', C_CO3)
-                + flechita(x + 42, y + 130, x + 72, y + 150, '#888', 1.8) + flechita(x + 126, y + 130, x + 96, y + 150, '#888', 1.8)
-                + t(x + w / 2, y + 170, 'los echo juntos', 11, 'bold', MO)
-                + _pie(x + w / 2, y + 192, ['150 + 100 = 250 mL', '37,5 mmol HCO₃⁻', '30,0 mmol CO₃²⁻']))
-
-    def p2(x, y, w):
-        a, b = x + 42, x + 126
-        return (_bolita(a, y + 90, 'HCO₃⁻', C_HCO3, 21) + _bolita(b, y + 90, 'CO₃²⁻', C_CO3, 21) + t((a + b) / 2, y + 95, '+', 15, 'bold')
-                + _curva_h(a + 8, b - 8, y + 68, MO)
-                + flechita(a, y + 115, a, y + 138, '#888', 1.8) + flechita(b, y + 115, b, y + 138, '#888', 1.8)
-                + _bolita(a, y + 162, 'CO₃²⁻', C_CO3, 21) + _bolita(b, y + 162, 'HCO₃⁻', C_HCO3, 21)
-                + _pie(x + w / 2, y + 200, ['sale LO MISMO que entra', '(se cambian los papeles)', '→ NO CAMBIA NADA']))
-
-    def p3(x, y, w):
-        return (_puntos(x + 28, y + 50, [(56, C_HCO3), (44, C_CO3)])
-                + _pie(x + w / 2, y + 185, ['lo que echo es lo que hay'])
-                + _ley(x + 34, y + 205, [(C_HCO3, '56 HCO₃⁻ (37,5 mmol)'), (C_CO3, '44 CO₃²⁻ (30,0 mmol)')]))
-
-    def p4(x, y, w):
-        cx, by = x + w / 2, y + 120
-        ang = math.radians(-6)
-        dx, dy = 62 * math.cos(ang), 62 * math.sin(ang)
-        return (f"<polygon points='{cx-12},{by+40} {cx+12},{by+40} {cx},{by+4}' fill='#999'/>"
-                + f"<line x1='{cx-dx:.1f}' y1='{by-dy:.1f}' x2='{cx+dx:.1f}' y2='{by+dy:.1f}' stroke='#555' stroke-width='4'/>"
-                + _bolita(cx - dx, by - dy - 22, 'HCO₃⁻', C_HCO3, 20) + _bolita(cx + dx, by + dy - 20, 'CO₃²⁻', C_CO3, 17)
-                + t(cx - dx, by - dy - 50, '37,5', 11, 'bold', C_HCO3) + t(cx + dx, by + dy - 44, '30,0', 11, 'bold', C_CO3)
-                + _pie(cx, y + 182, ['par HCO₃⁻ / CO₃²⁻ → Ka2', 'mitad y mitad sería 10,33', 'pesa más el ácido (37,5)', '→ un poco menos: 10,23']))
-    return _comic('VASO 3 · echo el vaso 1 y el vaso 2 juntos', MO,
-                  [(['Junto los dos'], p1), (['¿Reaccionan?'], p2), (['¿Qué hay?'], p3), (['¿Hacia dónde', 'tira?'], p4)],
-                  ['Mucho ácido (HCO₃⁻) y mucho de su pareja (CO₃²⁻) a la vez = TAMPÓN con la Ka2',
-                   'pH = pKa2 + log (30,0 / 37,5) = 10,33 − 0,10 = 10,23'], h=372)
+def L10_5():
+    o = [_cab(5, 'Vaso 3 · Echo el vaso 1 y el vaso 2 en un vaso grande', MO)]
+    o.append(f"<g transform='rotate(50 127 104)'>" + vaso(95, 160, 64, 56, 'agua', .55) + "</g>")
+    o.append(f"<g transform='rotate(-50 273 104)'>" + vaso(305, 160, 64, 56, 'agua', .55) + "</g>")
+    o.append(t(62, 178, 'vaso 1', 11, 'bold', NA) + t(338, 178, 'vaso 2', 11, 'bold', VE))
+    o.append(f"<path d='M129 106 Q160 125 168 175' fill='none' stroke='#9cc9ee' stroke-width='5'/>")
+    o.append(f"<path d='M271 106 Q240 125 232 175' fill='none' stroke='#9cc9ee' stroke-width='5'/>")
+    o.append(vaso(200, 268, 150, 95, 'agua', .62))
+    o.append(t(200, 284, '150 + 100 = 250,0 mL', 10.5, 'bold', '#333'))
+    cx, cy, r = 560, 152, 95
+    o.append(_lupa(cx, cy, r, (270, 225)))
+    o.append(_m(cx - 40, cy - 30, 'HCO₃⁻', C_HCO3, 19) + _m(cx + 34, cy - 30, 'CO₃²⁻', C_CO3, 19))
+    o.append(_pasa_h(cx + 34, cy - 36, cx - 40, cy - 36))
+    o.append(flechita(cx - 40, cy - 8, cx - 40, cy + 8, '#555', 1.5) + flechita(cx + 34, cy - 8, cx + 34, cy + 8, '#555', 1.5))
+    o.append(_m(cx - 40, cy + 30, 'CO₃²⁻', C_CO3, 19) + _m(cx + 34, cy + 30, 'HCO₃⁻', C_HCO3, 19))
+    o.append(t(cx, cy + 68, '¡sale lo mismo que entra!', 10.5, 'bold', MO))
+    o.append(caja(20, 298, FW - 40, 46, ['¿Reaccionan? Si un CO₃²⁻ le quita el H a un HCO₃⁻, solo se cambian el papel: NO CAMBIA NADA',
+                                          'Siguen 37,5 mmol de HCO₃⁻ (del vaso 1) y 30,0 mmol de CO₃²⁻ (del vaso 2), ahora en 250,0 mL'], MO))
+    return fig(352, ''.join(o))
 
 
-def P10_10_lio():
-    o = [t(FW / 2, 20, '¿Por qué sale CO₃²⁻ en el vaso 1 y otra vez en el vaso 2? ¡Son CO₃²⁻ distintos!', 13, 'bold', MO)]
-    for k, (tit, items, s1, s2, col, seed) in enumerate((
-            ('VASO 1: echo NaHCO₃', [('HCO₃⁻', 6, 'r'), ('Na⁺', 6, 'n')], 'el CO₃²⁻ NO lo echo yo:', 'lo FABRICA el HCO₃⁻ (un poquito)', C_HCO3, 8),
-            ('VASO 2: echo Na₂CO₃', [('CO₃²⁻', 6, 'e'), ('Na⁺', 12, 'n')], 'el CO₃²⁻ lo ECHO yo', 'con la sal (muchísimo)', C_CO3, 9))):
-        x = 40 + k * 360
-        o.append(t(x + 140, 50, tit, 12.5, 'bold', col))
-        o.append(vaso_i(x + 40, 60, 200, 116, items, seed=seed))
-        o.append(t(x + 140, 190, s1, 11, 'bold', '#333') + t(x + 140, 205, s2, 11, 'normal', '#333'))
-    o.append(t(FW / 2, 238, 'Cuánto CO₃²⁻ hay en cada vaso (barras a escala):', 12, 'bold', MO))
-    L = 520
-    for k, (lab, c, txt) in enumerate((('vaso 1', 0.0025, '0,0025 M  ← ¡casi no se ve!'), ('vaso 2', 0.300, '0,300 M'))):
-        y = 255 + k * 36
-        o.append(t(70, y + 17, lab, 11.5, 'bold', C_HCO3 if k == 0 else C_CO3))
-        wbar = max(2.5, L * c / 0.300)
-        o.append(f"<rect x='110' y='{y}' width='{wbar:.1f}' height='24' rx='3' fill='{C_CO3}'/>")
-        o.append(t(110 + wbar + 8, y + 17, txt, 11.5, 'bold', '#333', 'start') if k == 0 else t(110 + wbar - 8, y + 17, txt, 11.5, 'bold', 'white', 'end'))
-    o.append(caja(30, 336, FW - 60, 46, ['En el vaso 2 hay 120 veces más CO₃²⁻ que en el vaso 1',
-                                          'Cada vaso es un problema distinto: no se mezclan sus cuentas'], MO))
-    return fig(394, ''.join(o))
+def L10_6():
+    o = [_cab(6, 'Vaso 3 · Lo que queda: mucho HCO₃⁻ y mucho CO₃²⁻ a la vez (tampón)', MO)]
+    o.append(vaso(150, 240, 130, 110, 'agua', .62))
+    o.append(_phmetro(18, 52, '10,23', 180, 228, MO))
+    o.append(t(150, 258, 'el pH-metro marca 10,23', 10.5, 'bold', '#333'))
+    cx, cy, r = 450, 152, 95
+    o.append(_lupa(cx, cy, r, (215, 190)))
+    for (dx, dy) in ((-55, -50), (25, -62), (-72, 15), (0, 10), (40, 60)):
+        o.append(_m(cx + dx, cy + dy, 'HCO₃⁻', C_HCO3, 17))
+    for (dx, dy) in ((60, -25), (-35, 55), (70, 25), (-30, -15)):
+        o.append(_m(cx + dx, cy + dy, 'CO₃²⁻', C_CO3, 17))
+    o.append(_txt(565, 62, ['HCO₃⁻: 37,5 mmol', '(el ácido: tiene H)'], C_HCO3, 10.5))
+    o.append(_txt(565, 108, ['CO₃²⁻: 30,0 mmol', '(su pareja: sin H)'], C_CO3, 10.5))
+    o.append(_txt(565, 154, ['Pareja de la Ka2', 'mitad y mitad → 10,33', 'algo más HCO₃⁻', '→ un poco menos:', '10,23'], MO, 10.5))
+    return fig(272, ''.join(o))
 
 
-def P10_10_ph():
-    o = [t(FW / 2, 20, 'Los tres vasos en la regla del pH', 13.5, 'bold', MO)]
-    x0, w, y0, lo, hi = 50, 620, 200, 6.0, 13.0
-    X = lambda p: x0 + (p - lo) / (hi - lo) * w
-    for i in range(140):
-        p = lo + (hi - lo) * i / 140
-        r = int(200 - 90 * (p - lo) / 7); g = int(150 + 40 * (1 - abs(p - 7) / 6)); b = int(90 + 140 * (p - lo) / 7)
-        o.append(f"<rect x='{X(p):.1f}' y='{y0}' width='{w/140+.7:.1f}' height='16' fill='rgb({r},{g},{b})'/>")
-    for p in range(6, 14):
-        o.append(t(X(p), y0 + 32, str(p), 10.5, 'normal', '#333'))
-    for p, s in ((6.35, 'pKa1 = 6,35'), (10.33, 'pKa2 = 10,33')):
-        o.append(f"<line x1='{X(p):.1f}' y1='{y0-4}' x2='{X(p):.1f}' y2='{y0+48}' stroke='#555' stroke-width='1.5' stroke-dasharray='4 3'/>")
-        o.append(t(X(p), y0 + 62, s, 11, 'bold', '#555'))
-    o.append(f"<line x1='{X(6.35):.1f}' y1='{y0+76}' x2='{X(10.33):.1f}' y2='{y0+76}' stroke='{C_HCO3}' stroke-width='1.5' marker-start='url(#pta)' marker-end='url(#pta)'/>")
-    o.append(t(X(8.34), y0 + 92, 'justo a mitad de camino', 10.5, 'bold', C_HCO3))
-    for ph, phs, s1, s2, col, hy in ((8.34, '8,34', 'Vaso 1 · NaHCO₃', 'anfótero: en medio', C_HCO3, 60),
-                                (10.23, '10,23', 'Vaso 3 · mezcla', 'tampón: pegado al pKa2', MO, 60),
-                                (11.90, '11,90', 'Vaso 2 · Na₂CO₃', 'base sola: el más básico', C_CO3, 110)):
-        xx = X(ph)
-        o.append(f"<line x1='{xx:.1f}' y1='{hy+30}' x2='{xx:.1f}' y2='{y0-2}' stroke='{col}' stroke-width='2.4' marker-end='url(#pta)'/>")
-        o.append(f"<rect x='{xx-62:.1f}' y='{hy-24}' width='124' height='54' rx='9' fill='white' stroke='{col}' stroke-width='2'/>")
-        o.append(t(xx, hy - 7, s1, 10.5, 'bold', col) + t(xx, hy + 9, f'pH {phs}', 13, 'bold', col) + t(xx, hy + 24, s2, 9.5, 'normal', '#333'))
-    return fig(310, ''.join(o))
+D['P10-10_L1'] = L10_1
+D['P10-10_L2'] = L10_2
+D['P10-10_L3'] = L10_3
+D['P10-10_L4'] = L10_4
+D['P10-10_L5'] = L10_5
+D['P10-10_L6'] = L10_6
 
-
-D['P10-10_lio'] = P10_10_lio
-D['P10-10_v1'] = P10_10_v1
-D['P10-10_v2'] = P10_10_v2
-D['P10-10_v3'] = P10_10_v3
-D['P10-10_ph'] = P10_10_ph
 
 
 D['P10-11'] = P([('Grupo 1: A + B + agua', [('H₂PO₄⁻', 4, 'r'), ('HPO₄²⁻', 5, 'r'), ('Na⁺', 10, 'e')], ['55 + 70 mmol en 500 mL', 'pH 7,30 · Π 15,7 atm']),
