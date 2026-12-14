@@ -376,30 +376,40 @@ RESULTADO: **trimetilamina + HCl: 0,923 L de (CH₃)₃N 0,50 M + 0,077 L de HCl
 
 ### Los detalles del enunciado
 
-- **«0,500 L de NH₄Cl 0,500 M»**: 250 mmol de NH₄⁺, ácido débil (pKa 9,26).
-- **«mL de NH₃ 10,0 M»**: método 1 de la diap. 27 (mezclar el par): **no hay reacción**, solo sumo NH₃.
-- **«¿Y cuántos mL de NaOH 10,0 M?»**: método con fuerte: la NaOH **fabrica** el NH₃ a costa del NH₄⁺.
+- **«Partiendo de 0,500 L de una disolución de NH₄Cl 0,500 M»**: el vaso de partida (500 mL). La sal se rompe entera: NH₄Cl → **NH₄⁺** + Cl⁻. El NH₄⁺ es el **ácido** de la pareja NH₄⁺/NH₃ (es el NH₃ con un H de más). El Cl⁻ no hace nada.
+- **«a) Determina el pH de dicha disolución»**: el NH₄⁺ solo es un **ácido débil** → tabla con x, como el 10.1 del profesor.
+- **«b) Calcula cuántos mL de NH₃ 10,0 M habría que añadir para obtener un pH de 9,00»**: **camino b**: echo directamente la **base** de la pareja (NH₃). No hay ningún fuerte: **no hay reacción**, solo junto las dos formas.
+- **«c) ¿Y cuántos mL de NaOH 10,0 M?»**: **camino c**, partiendo otra vez del vaso de NH₄Cl solo: ahora echo un fuerte, la NaOH, que **fabrica** NH₃ quitándole el H a una parte del NH₄⁺.
+- **«(pKb = 4,74)»**: el del NH₃. Para H-H necesito el pKa del NH₄⁺: pKa = 14 − 4,74 = **9,26** → Ka = 10⁻⁹·²⁶ = **5,5·10⁻¹⁰**.
 
-**Datos:** 250 mmol NH₄⁺ · pKa 9,26 · NH₃ 10,0 M · NaOH 10,0 M. **Me piden:** pH, mL de NH₃ y mL de NaOH.
+**Datos:** 500 mL de NH₄Cl 0,500 M · NH₃ 10,0 M · NaOH 10,0 M · pH final 9,00 · pKa = 9,26. **Me piden:** a) el pH; b) mL de NH₃; c) mL de NaOH.
 
-**¿Qué pasa? Momento a momento:**
-- **Momento 1:** NH₄Cl solo, ácido débil.
-- **Momento 2 (b):** añado y mmol de NH₃: 250 de NH₄⁺ y y de NH₃.
-- **Momento 2 (c):** añado y mmol de OH⁻: NH₄⁺ + OH⁻ → NH₃ + H₂O; quedan 250 − y y y.
+**Antes de nada: un vaso de partida y DOS caminos distintos (b y c), cada uno por su lado.**
 
-**Reacción** NH₄⁺ + OH⁻ → NH₃ + H₂O
+| | Qué hago | Cómo |
+|---|---|---|
+| **Momento 1 (a)** | el NH₄Cl solo | ácido débil: tabla con x y Ka |
+| **Camino b** | le echo NH₃ | sin reacción: los 250 de NH₄⁺ no cambian; H-H |
+| **Camino c** | le echo NaOH | con reacción: tabla + H-H al revés |
 
-**Lo que vamos a hacer:** pH del ácido débil (①). Con NH₃ (②). Con NaOH (③).
+**Lo que vamos a hacer:**
+- a) los mmol (①), la tabla del ácido débil (②), quito la x y el pH (③).
+- b) H-H sin reacción (④) y los mL (⑤).
+- c) la tabla con la NaOH (⑥), H-H (⑦) y los mL (⑧).
 
 [[PLAN
-NH₄⁺ 0,500 M --[① √(Ka·c)]--> !pH 4,78
-y/250 = 10^−0,26 --[② NH₃: sin reacción]--> 137 mmol --[÷ 10]--> !13,7 mL NH₃
-y/(250 − y) = 10^−0,26 --[③ NaOH: reacción]--> 88,7 mmol --[÷ 10]--> !8,9 mL NaOH
+a) NH₄⁺ 0,500 M --[② tabla con x]--> x²/0,500 = 5,5·10⁻¹⁰ --[③ x = [H₃O⁺]]--> !pH 4,78
+b) 250 NH₄⁺ + y NH₃ (sin reacción) --[④ y/250 = 10^−0,26]--> y = 137 mmol --[⑤ ÷ 10,0 M]--> !13,7 mL de NH₃
+c) 250 NH₄⁺ + y OH⁻ --[⑥ tabla]--> 250 − y · y --[⑦ y/(250 − y) = 10^−0,26]--> y = 88,7 mmol --[⑧ ÷ 10,0 M]--> !8,9 mL de NaOH
 ]]
 
-**① pH** (Ka = 10⁻⁹·²⁶ = 5,5·10⁻¹⁰)
+#### 🧪 Momento 1 · El NH₄Cl solo (a)
 
-Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
+[[IMG img/t10_P10-42_L1.svg 100%]]
+
+**① Los mmol:** 500 mL · 0,500 M = **250 mmol de NH₄⁺**. (Para el pH uso la concentración, 0,500 M.)
+
+**② La tabla.** El NH₄⁺ es un ácido débil: unos poquísimos le dan su H al agua y se queda en equilibrio (⇌):
 
 **Reacción** NH₄⁺ + H₂O ⇌ NH₃ + H₃O⁺
 
@@ -409,27 +419,72 @@ Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
 | Cambio | −x | +x | +x |
 | **Equilibrio** | **0,500 − x** | **x** | **x** |
 
-$$K_a = \dfrac{[\text{NH}_{3}]\cdot[\text{H}_{3}\text{O}^{+}]}{[\text{NH}_{4}^{+}]} = \dfrac{x\cdot x}{0{,}500 - x}$$
+$$K_a = \dfrac{[\text{NH}_3]\cdot[\text{H}_3\text{O}^+]}{[\text{NH}_4^+]} = \dfrac{x\cdot x}{0{,}500 - x} = 5{,}5\cdot10^{-10}$$
 
-**¿Puedo quitar la x de «0,500 − x»?** Sí: c = 0,500 es mucho mayor que 100·Ka = 5,5·10⁻⁸. Eso quiere decir que se rompe muy poco, así que x es tan pequeña al lado de 0,500 que restarla no cambia nada: 0,500 − x ≈ 0,500. Queda Ka = x²/0,500 → paso el 0,500 multiplicando: x² = Ka·0,500 → raíz: x = √(Ka·0,500):
+**③ ¿Quito la x de «0,500 − x»?** La regla: si c > 100·Ka, sí. 100 · 5,5·10⁻¹⁰ = 5,5·10⁻⁸, y c = 0,500: muchísimo más grande → **sí, la quito**:
+1. Queda x²/0,500 = 5,5·10⁻¹⁰.
+2. Paso el 0,500 multiplicando: x² = 5,5·10⁻¹⁰ · 0,500 = **2,75·10⁻¹⁰**.
+3. Raíz: x = √(2,75·10⁻¹⁰) = **1,66·10⁻⁵ M**.
+4. La x es el [H₃O⁺]: pH = −log(1,66·10⁻⁵) = **4,78**.
 
-$$x = \sqrt{5{,}5\cdot10^{-10}\cdot0{,}500} = 1{,}66\cdot10^{-5}\ \text{M} \Rightarrow \text{pH} = 4{,}78$$
+**¿Tiene sentido?** Es ácido (pH < 7) pero poco, porque la Ka es pequeñísima ✔.
 
-La x es el **[H₃O⁺]**, así que pH = −log x.
+#### 🧪 Camino b · Le echo NH₃ (sin reacción)
 
-**② Con NH₃**
+[[IMG img/t10_P10-42_L2.svg 100%]]
 
-$$\dfrac{y}{250} = 10^{9{,}00-9{,}26} = 0{,}550 \Rightarrow y = 137\ \text{mmol} \Rightarrow 13{,}7\ \text{mL}$$
+**¿Qué pasa en el vaso?** El NH₃ es la **base de la pareja**. NH₄⁺ y NH₃ no reaccionan entre sí de forma completa (los dos son débiles): simplemente **se juntan** y ya tengo un tampón. Así que:
+- **NH₄⁺: sigue siendo 250 mmol** (nadie se lo ha comido).
+- **NH₃: lo que eche, y mmol.**
 
-(Aquí **no hay reacción**: echo NH₃, que es la otra forma del par. El NH₄⁺ sigue siendo 250 mmol y el NH₃ es lo que echo, y. Paso el 250 arriba multiplicando: y = 0,550 · 250 = 137 mmol; con NH₃ 10,0 M, 137/10,0 = 13,7 mL.)
+**④ H-H con pH 9,00.** Arriba la base (NH₃, y), abajo el ácido (NH₄⁺, 250):
 
-**③ Con NaOH**
+$$9{,}00 = 9{,}26 + \log\dfrac{y}{250}$$
 
-$$\dfrac{y}{250 - y} = 0{,}550 \Rightarrow y = \dfrac{0{,}550\cdot250}{1{,}550} = 88{,}7\ \text{mmol} \Rightarrow 8{,}9\ \text{mL}$$
+1. Paso el 9,26 restando: log(y/250) = 9,00 − 9,26 = **−0,26**.
+2. Quito el log: y/250 = 10⁻⁰·²⁶ = **0,550**.
+3. Paso el 250 multiplicando: y = 0,550 · 250 = **137 mmol de NH₃**.
 
-**Despeje** (molde 1 del Paso 3, y = r·n/(1 + r)): 0,550 · 250 = 137,5 → 137,5/1,550 = **88,7 mmol** (con NaOH 10,0 M, 88,7/10,0 = 8,9 mL).
+**Compruebo:** 137/250 = 0,550 → log 0,550 = −0,26 → pH = 9,26 − 0,26 = **9,00** ✔.
 
-RESULTADO: **a) pH 4,78 · b) 13,7 mL de NH₃ 10,0 M · c) 8,9 mL de NaOH 10,0 M**
+**⑤ Los mL:** 137 mmol / 10,0 M = **13,7 mL de NH₃ 10,0 M**.
+
+#### 🧪 Camino c · Le echo NaOH (con reacción)
+
+[[IMG img/t10_P10-42_L3.svg 100%]]
+
+**⑥ Qué hace la NaOH.** Empiezo otra vez del vaso de NH₄Cl solo. La NaOH se rompe entera (NaOH → Na⁺ + OH⁻) y cada OH⁻ le **quita el H** a un NH₄⁺, del todo:
+
+**Reacción** NH₄⁺ + OH⁻ → NH₃ + H₂O
+
+La NaOH que echo la llamo **y mmol**:
+
+| | NH₄⁺ | OH⁻ (de la NaOH) | NH₃ |
+|---|---|---|---|
+| Antes (mmol) | 250 | y | 0 |
+| Reacciona | −y | −y | +y |
+| **Después** | **250 − y** | **0** | **y** |
+
+**La diferencia con el camino b:** aquí el NH₃ se fabrica **a costa** del NH₄⁺, así que abajo ya no hay 250, sino **250 − y**.
+
+**⑦ H-H con pH 9,00.** Arriba la base (NH₃, y), abajo el ácido (NH₄⁺, 250 − y):
+
+$$9{,}00 = 9{,}26 + \log\dfrac{y}{250 - y}$$
+
+Despejo la y paso a paso (molde 1 del Paso 3):
+1. Paso el 9,26 restando: log[y/(250 − y)] = **−0,26**.
+2. Quito el log: y/(250 − y) = **0,550**.
+3. Paso el (250 − y) multiplicando: y = 0,550·(250 − y) = 0,550·250 − 0,550·y = **137,5 − 0,550·y**.
+4. Junto las y a la izquierda: y + 0,550·y = 137,5 → **1,550·y = 137,5**.
+5. Paso el 1,550 dividiendo: y = 137,5 / 1,550 = **88,7 mmol de NaOH**.
+
+**Compruebo:** NH₃ = **88,7**; NH₄⁺ = 250 − 88,7 = **161,3**. 88,7/161,3 = 0,550 → pH = 9,26 − 0,26 = **9,00** ✔.
+
+**⑧ Los mL:** 88,7 mmol / 10,0 M = **8,9 mL de NaOH 10,0 M**.
+
+**¿Por qué hace falta menos NaOH (88,7) que NH₃ (137)?** Porque con la NaOH cada mmol hace **dos** cosas a la vez: **pone** un NH₃ arriba y **quita** un NH₄⁺ de abajo. El cociente sube el doble de rápido.
+
+RESULTADO: **a) pH = 4,78 · b) 13,7 mL de NH₃ 10,0 M · c) 8,9 mL de NaOH 10,0 M**
 
 **Lo que tienes que llevarte:**
 - **Añadir la otra forma del par** (NH₃): el denominador no cambia.

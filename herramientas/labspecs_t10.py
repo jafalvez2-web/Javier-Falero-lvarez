@@ -1713,8 +1713,8 @@ def _esc_mido(n, titulo, col, formula, etiqueta, vaso_txt, especies, txt1, txt2)
     pos = ((-40, -55), (40, -55), (-40, -10), (40, -10), (-40, 35), (40, 35), (0, 72))
     for (s, c), (dx, dy) in zip(especies, pos):
         o.append(_esp(cx + dx, cy + dy, s, c, 8) if len(s) > 4 else _m(cx + dx, cy + dy, s, c, 12))
-    o.append(_txt(345, 62, txt1, col, 10.5))
-    o.append(_txt(345, 130, txt2, MO, 10.5))
+    o.append(_txt(345, 46, txt1, col, 10.5))
+    o.append(_txt(345, 106, txt2, MO, 10.5))
     return fig(276, ''.join(o))
 
 
@@ -2230,6 +2230,31 @@ def L41_1():
 
 
 D['P10-41_L1'] = L41_1
+def L42_1():
+    return _esc_debil(1, 'Momento 1 · 0,500 L de NH₄Cl 0,500 M solo (apartado a)', NA, '4,78', '250 mmol de NH₄⁺ · pH 4,78',
+                      ('NH₄⁺', C_NH4), True, ('NH₃', C_NH3), ('H₃O⁺', C_H3O), [('Cl⁻', C_CL)],
+                      ['Ácido débil:', 'unos poquísimos NH₄⁺', 'dan su H al agua', '(⇌, con la Ka)'],
+                      ['x = 1,66·10⁻⁵ M', 'de H₃O⁺', '→ pH 4,78'])
+
+
+def L42_2():
+    esp = [('NH₄⁺', C_NH4), ('NH₃', C_NH3), ('NH₄⁺', C_NH4), ('Cl⁻', C_CL)]
+    return _esc_mido(2, 'Camino b · Echo 13,7 mL de NH₃ 10,0 M (137 mmol): NO hay reacción', AZ, 'NH₃|10,0 M', '13,7 mL',
+                     'pH 4,78 → 9,00', esp,
+                     ['Echo directamente la', 'base de la pareja:', '250 NH₄⁺ + 137 NH₃'], ['Nadie le quita nada', 'a nadie: solo se', 'juntan → TAMPÓN'])
+
+
+def L42_3():
+    return _esc_echo(3, 'Camino c · Echo 8,9 mL de NaOH 10,0 M (88,7 mmol de OH⁻)', AZ, False, 'NaOH|10,0 M', '8,9 mL', '9,00', 'pH 4,78 → 9,00',
+                     ('NH₄⁺', C_NH4), ('OH⁻', C_OH), ('NH₃', C_NH3), ('H₂O', C_H2O),
+                     (('NH₄⁺', C_NH4), ('NH₃', C_NH3)), ('Na⁺', C_NA),
+                     ['Cada OH⁻ le quita', 'el H a un NH₄⁺', '(→, del todo)'],
+                     ['Se forman 88,7 NH₃ y', 'quedan 161,3 NH₄⁺', '→ TAMPÓN, pH 9,00'])
+
+
+D['P10-42_L1'] = L42_1
+D['P10-42_L2'] = L42_2
+D['P10-42_L3'] = L42_3
 
 
 
