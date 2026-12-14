@@ -2315,6 +2315,27 @@ def L44_3():
 D['P10-44_L1'] = L44_1
 D['P10-44_L2'] = L44_2
 D['P10-44_L3'] = L44_3
+C_BZ, C_BZH = NA, RO
+BZ, BZH = 'C₆H₅COO⁻', 'C₆H₅COOH'
+
+
+def L45_1():
+    return _esc_debil(1, 'Momento 1 · 500 mL de benzoato de sodio al 1,00 % (5,00 g disueltos)', NA, '8,52', '34,7 mmol de C₆H₅COO⁻ · pH 8,52',
+                      (BZ, C_BZ), False, (BZH, C_BZH), ('OH⁻', C_OH), [('Na⁺', C_NA)],
+                      ['Base débil:', 'unos pocos C₆H₅COO⁻', 'cogen un H del agua'],
+                      ['pH 8,52', '(no lo piden)', 'Quiero 4,00:', '→ echo HCl'])
+
+
+def L45_2():
+    return _esc_echo(2, 'Momento 2 · Echo 106 mL de HCl 0,200 M (21,3 mmol de H₃O⁺)', RO, False, 'HCl|0,200 M', '106 mL', '4,00', 'pH 8,52 → 4,00',
+                     ('H₃O⁺', C_H3O), (BZ, C_BZ), ('H₂O', C_H2O), (BZH, C_BZH),
+                     ((BZ, C_BZ), (BZH, C_BZH)), ('Cl⁻', C_CL),
+                     ['Cada H₃O⁺ le da su H', 'a un C₆H₅COO⁻', '(→, del todo)'],
+                     ['Quedan 13,4 de base y', 'se forman 21,3 de ácido', '→ TAMPÓN, pH 4,00'])
+
+
+D['P10-45_L1'] = L45_1
+D['P10-45_L2'] = L45_2
 
 
 

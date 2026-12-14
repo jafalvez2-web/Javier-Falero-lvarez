@@ -711,30 +711,74 @@ RESULTADO: **11,2 mL de NaOH 4,000 M (el profesor pone «112 mL»: errata) · Π
 
 ### Los detalles del enunciado
 
-- **«500 mL de benzoato de sodio al 1,00 % (p/v)»**: 1 g por cada 100 mL → 5,00 g → 5,00/144,11 = **34,7 mmol** de C₆H₅COO⁻ (base).
-- **«HCl 0,200 M… pH 4,00»**, pKa 4,20: hay que fabricar C₆H₅COOH. pH < pKa → más ácido que base.
+- **«500 mL de una disolución de benzoato de sodio al 1,00 % (p/v)»**: el vaso de partida.
+  - El **benzoato de sodio** es C₆H₅COONa (el profesor lo abrevia **BzONa**: «Bz» es el trozo C₆H₅CO). Es una sal y se rompe entera: C₆H₅COONa → Na⁺ + **C₆H₅COO⁻**.
+  - El C₆H₅COO⁻ (benzoato) es la **base** de la pareja; su ácido es el **ácido benzoico, C₆H₅COOH** (como el acetato y el acético, pero con C₆H₅ en vez de CH₃).
+  - **«al 1,00 % (p/v)»** = 1,00 g de sal por cada 100 mL de disolución.
+- **«¿Cuántos mL de una disolución de HCl 0,200 M hay que añadir… para obtener una disolución reguladora de pH 4,00?»**: echo HCl, que **fabrica** el ácido benzoico poniendo un H a una parte del benzoato.
+- **«M(BzONa) = 144,11 g/mol»**: lo que pesa un mol de C₆H₅COONa.
+- **«pKa = 4,20»**: el del ácido benzoico (la pareja C₆H₅COOH / C₆H₅COO⁻).
 
-**Datos:** 34,7 mmol C₆H₅COO⁻ · pKa 4,20 · HCl 0,200 M. **Me piden:** mL de HCl.
+**Datos:** 500 mL de C₆H₅COONa al 1,00 % · M = 144,11 g/mol · HCl 0,200 M · pH 4,00 · pKa = 4,20. **Me piden:** los mL de HCl.
 
-**¿Qué pasa? Momento a momento:** benzoato solo (básico) → el HCl fabrica ácido benzoico → tampón a 4,00.
+**Antes de nada: son DOS momentos.**
+
+| Momento | Qué hago | Cómo |
+|---|---|---|
+| **1** | miro el benzoato solo | % → gramos → mmol |
+| **2** | echo HCl hasta pH 4,00 | tabla en mmol + H-H al revés |
+
+**Lo que vamos a hacer:**
+- Momento 1: del % a los gramos (①) y a los mmol (②).
+- Momento 2: qué hace el HCl y la tabla (③), la y con H-H (④), y los mL (⑤).
+
+[[PLAN
+Momento 1: 1,00 % · 500 mL --[① 1,00 g por 100 mL]--> 5,00 g --[② ÷ 144,11]--> 34,7 mmol C₆H₅COO⁻
+Momento 2: 34,7 C₆H₅COO⁻ + y H₃O⁺ --[④ (34,7 − y)/y = 10^−0,20]--> y = 21,3 mmol --[⑤ ÷ 0,200 M]--> !106 mL de HCl
+]]
+
+#### 🧪 Momento 1 · El benzoato solo
+
+[[IMG img/t10_P10-45_L1.svg 100%]]
+
+**① Del % a los gramos:** 1,00 g por cada 100 mL → en 500 mL hay 5 veces más: 1,00 · 5 = **5,00 g de C₆H₅COONa**.
+
+**② De gramos a mmol:** 5,00 / 144,11 = 0,0347 mol = **34,7 mmol de C₆H₅COO⁻** (cada C₆H₅COONa da un C₆H₅COO⁻).
+
+Solo, el benzoato es una base débil (pH 8,52, no lo piden). Quiero 4,00: hay que **bajar mucho** → HCl.
+
+#### 🧪 Momento 2 · Echo el HCl
+
+[[IMG img/t10_P10-45_L2.svg 100%]]
+
+**③ Qué hace el HCl:** se rompe entero (HCl + H₂O → H₃O⁺ + Cl⁻) y cada H₃O⁺ le da su H a un C₆H₅COO⁻, del todo:
 
 **Reacción** C₆H₅COO⁻ + H₃O⁺ → C₆H₅COOH + H₂O
 
-**Lo que vamos a hacer:** mmol (①). H-H con y (②). mL (③).
+El HCl que echo lo llamo **y mmol**:
 
-[[PLAN
-1,00 % · 500 mL --[① 5,00 g ÷ 144,11]--> 34,7 mmol --[② (34,7 − y)/y = 10^−0,20]--> y = 21,3 mmol --[③ ÷ 0,200]--> !106 mL
-]]
+| | C₆H₅COO⁻ | H₃O⁺ (del HCl) | C₆H₅COOH |
+|---|---|---|---|
+| Antes (mmol) | 34,7 | y | 0 |
+| Reacciona | −y | −y | +y |
+| **Después** | **34,7 − y** | **0** | **y** |
 
-**① mmol:** 5,00 g / 144,11 = 34,7 mmol.
+**④ H-H con pH 4,00.** Arriba la base (C₆H₅COO⁻, 34,7 − y), abajo el ácido (C₆H₅COOH, y):
 
-**② H-H**
+$$4{,}00 = 4{,}20 + \log\dfrac{34{,}7 - y}{y}$$
 
-$$\dfrac{34{,}7 - y}{y} = 10^{-0{,}20} = 0{,}631 \Rightarrow y = \dfrac{34{,}7}{1{,}631} = 21{,}3\ \text{mmol}$$
+Despejo la y paso a paso (molde 2 del Paso 3):
+1. Paso el 4,20 restando: log[(34,7 − y)/y] = 4,00 − 4,20 = **−0,20**.
+2. Quito el log: (34,7 − y)/y = 10⁻⁰·²⁰ = **0,631**.
+3. La y de abajo la paso multiplicando: 34,7 − y = 0,631·y.
+4. Junto las y a la derecha: sumo y → 34,7 = 0,631·y + y = **1,631·y**.
+5. Paso el 1,631 dividiendo: y = 34,7 / 1,631 = **21,3 mmol de HCl**.
 
-**Despeje** (molde 2 del Paso 3, y = n/(1 + r)): y = 34,7/1,631 = **21,3 mmol**. Comprobación: 13,4/21,3 = 0,63 ✓
+**Compruebo:** quedan 34,7 − 21,3 = **13,4 de C₆H₅COO⁻** y se forman **21,3 de C₆H₅COOH**. 13,4/21,3 = 0,63 → log 0,63 = −0,20 → pH = 4,20 − 0,20 = **4,00** ✔.
 
-**③ mL:** 21,3 / 0,200 = **106 mL**.
+**¿Tiene sentido?** pH 4,00 por debajo del pKa (4,20) → más ácido (21,3) que base (13,4) ✔.
+
+**⑤ Los mL:** 21,3 mmol / 0,200 M = **106 mL de HCl 0,200 M**.
 
 RESULTADO: **106 mL de HCl 0,200 M**
 
