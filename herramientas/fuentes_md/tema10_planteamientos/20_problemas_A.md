@@ -274,71 +274,106 @@ x --[④ en las otras K]--> !las demás especies
 
 ### Los detalles del enunciado
 
-- **«El ácido bromoacético, BrCH₂COOH»**: un ácido acético con un Br. Suelta **un** H⁺: BrCH₂COOH ⇌ BrCH₂COO⁻ + H⁺. Lo escribo HA.
-- **«pKa = 2,902»**: Ka = 10⁻²·⁹⁰² = **1,253·10⁻³**. Es débil, pero **bastante menos débil** que el acético (pKa 4,74): el Br «tira» de los electrones y suelta el H⁺ con más facilidad ⚠️.
-- **«0,0500 M»**: la concentración que **echo**. Ojo: 100·Ka = 0,125 **> 0,0500** → **el atajo no vale**: segundo grado.
-- **«valor esperado del punto de congelación»**: Tf = 0 °C − ΔTf, con ΔTf = Kf·m (Tema 8).
-- **«Considera que la densidad de la disolución es la del agua pura»**: 1 L de disolución ≈ 1 kg de agua → **m ≈ M**.
-- **«y de su presión osmótica a 25 °C»**: Π = c_total·R·T con T = 298,15 K.
-- **La clave de coligativas:** el hielo y la membrana «notan» **todo lo que hay disuelto**: el HA sin romper, el A⁻ y el H₃O⁺. Por eso no uso «i»: escribo el equilibrio, saco las tres concentraciones y las **sumo**: (c − x) + x + x = **c + x**.
+- **«El ácido bromoacético, BrCH₂COOH, tiene un pKa = 2,902»**: es el ácido acético (CH₃COOH) con un Br en lugar de un H. Tiene **un** H que puede soltar: el del –COOH. Es un **ácido débil** (⇌). Ka = 10⁻²·⁹⁰² = **1,253·10⁻³**. Es bastante menos débil que el acético (pKa 4,74), porque el Br «tira» de los electrones y el H se suelta con más facilidad ⚠️ (esto no viene en las diapositivas).
+- **«Calcula el valor esperado del punto de congelación de una disolución de BrCH₂COOH (aq) 0,0500 M»**: 0,0500 M es lo que **echo**. Para el punto de congelación uso el Tema 8: ΔTf = Kf·m y Tf = 0 °C − ΔTf.
+- **«y de su presión osmótica a 25 °C»**: Π = c_total·R·T, con T = 25 + 273,15 = **298,15 K**.
+- **«(Kf(H₂O) = 1,86 °C·m⁻¹)»**: la constante crioscópica del agua: 1,86 °C por cada mol/kg de cosas disueltas.
+- **«Considera que la densidad de la disolución es la del agua pura»**: 1 L de disolución pesa 1 kg, que es prácticamente todo agua. Así que **molalidad ≈ molaridad** (m ≈ M).
+- **La clave:** el hielo y la membrana «notan» **todo lo que hay disuelto**: el BrCH₂COOH sin romper, el BrCH₂COO⁻ y el H₃O⁺. Sin «i»: escribo el equilibrio, saco la concentración de cada especie y las **sumo**.
 
 **Datos:** c = 0,0500 M · pKa = 2,902 · Kf = 1,86 °C·kg/mol · T = 298,15 K. **Me piden:** Tf y Π.
 
-**¿Qué pasa? Momento a momento** (mira la película):
-- **Momento 1:** echo el ácido, 0,0500 M. Si no se rompiera nada, habría solo 0,0500 M de HA disuelto.
-- **Momento 2:** se rompe una parte x: por cada HA que se rompe aparecen un A⁻ y un H₃O⁺.
-- **Momento 3:** en el equilibrio hay 0,0500 − x de HA, x de A⁻ y x de H₃O⁺. Sumadas: **0,0500 + x**. Eso es lo que «ve» el hielo y lo que «ve» la membrana.
+**Antes de nada: ¿qué pasa en el vaso, momento a momento?**
 
-**Reacción** BrCH₂COOH + H₂O ⇌ BrCH₂COO⁻ + H₃O⁺
+| Momento | Qué pasa | Qué pienso |
+|---|---|---|
+| **1** | Echo el ácido: 0,0500 M de BrCH₂COOH | Es un ácido débil: se rompe una parte x (⇌) |
+| **2** | Se ha roto x: hay 0,0500 − x de BrCH₂COOH, x de BrCH₂COO⁻ y x de H₃O⁺ | Lo disuelto en total es la suma: 0,0500 + x |
+| **3** | El hielo y la membrana notan ese total | ΔTf = Kf·m y Π = c·R·T con 0,0500 + x |
 
-| | HA | A⁻ | H₃O⁺ | Suma de las tres |
-|---|---|---|---|---|
-| Inicio (M) | 0,0500 | 0 | 0 | 0,0500 |
-| Cambio | −x | +x | +x | |
-| **Equilibrio** | **0,0500 − x** | **x** | **x** | **0,0500 + x** |
-
-**Lo que vamos a hacer:** Paso pKa a Ka (①) y compruebo si vale el atajo (②). Resuelvo la ecuación de segundo grado (③). Sumo las concentraciones de las tres especies del equilibrio (④). Con m ≈ M, el ΔTf y la Tf (⑤). Y la Π (⑥).
+**Lo que vamos a hacer:**
+- Paso el pKa a Ka (①) y miro si puedo quitar la x (②).
+- Saco x con la ecuación de 2.º grado (③).
+- Sumo las tres especies (④).
+- Calculo ΔTf y Tf (⑤) y la Π (⑥).
 
 [[PLAN
-pKa = 2,902 --[① 10^−pKa]--> Ka = 1,253·10⁻³ --[② ¿c > 100·Ka? NO]--> segundo grado --[③ x²/(0,0500 − x) = Ka]--> x = 7,31·10⁻³ M
-HA + A⁻ + H₃O⁺ --[④ suma]--> 0,0573 M --[⑤ ΔTf = Kf·m]--> !Tf
-0,0573 M --[⑥ × R·T]--> !Π
+pKa 2,902 --[① 10^−pKa]--> Ka = 1,253·10⁻³ --[② ¿c > 100·Ka? NO]--> 2.º grado
+x²/(0,0500 − x) = Ka --[③ fórmula]--> x = 7,31·10⁻³ M
+(0,0500 − x) + x + x --[④ suma]--> 0,0573 M --[⑤ ΔTf = Kf·m]--> !Tf = −0,107 °C
+0,0573 M --[⑥ × R·T]--> !Π = 1,40 atm
 ]]
+
+#### 🧪 Momento 1 · Echo el ácido al agua
+
+[[IMG img/t10_P10-1_L1.svg 100%]]
 
 **① De pKa a Ka**
 
 $$K_a = 10^{-2{,}902} = 1{,}253\cdot 10^{-3}$$
 
-**② ¿Vale el atajo?** 100·Ka = 0,1253, y c = 0,0500 es **más pequeño**. El ácido se va a romper bastante: x no se puede despreciar (si lo hiciera, x = √(Ka·c) = 7,9·10⁻³ en vez del 7,31·10⁻³ de verdad: me pasaría un 8 %).
+**La reacción y la tabla** (como el 10.1 del profesor):
 
-**③ Cuánto se rompe** (momento 3: la Ka con la fila del equilibrio). Es **exactamente** el ejemplo que hice paso a paso en el Paso 2 de la teoría; aquí lo resumo:
-1. 1,253·10⁻³ = x² / (0,0500 − x).
-2. Paso el paréntesis multiplicando: 1,253·10⁻³ · (0,0500 − x) = x² → reparto: 6,265·10⁻⁵ − 1,253·10⁻³·x = x².
-3. Todo a un lado:
+**Reacción** BrCH₂COOH + H₂O ⇌ BrCH₂COO⁻ + H₃O⁺
 
-$$x^2 + 1{,}253\cdot 10^{-3}\,x - 6{,}265\cdot 10^{-5} = 0$$
+| | BrCH₂COOH | BrCH₂COO⁻ | H₃O⁺ |
+|---|---|---|---|
+| Inicio (M) | 0,0500 | 0 | 0 |
+| Cambio | −x | +x | +x |
+| **Equilibrio** | **0,0500 − x** | **x** | **x** |
 
-4. Fórmula de segundo grado con a = 1, b = 1,253·10⁻³, c = −6,265·10⁻⁵ (me quedo con el «+»):
+$$K_a = \dfrac{[\text{BrCH}_{2}\text{COO}^{-}]\cdot[\text{H}_{3}\text{O}^{+}]}{[\text{BrCH}_{2}\text{COOH}]} = \dfrac{x\cdot x}{0{,}0500 - x} = 1{,}253\cdot10^{-3}$$
+
+**② ¿Puedo quitar la x?** Para eso c tendría que ser más de 100 veces la Ka. Pero 100·Ka = 0,1253, y c = 0,0500 es **más pequeña**. **No**: el ácido se rompe bastante y la x no se puede tirar. (Si la tirara, me saldría x = √(Ka·c) = 7,9·10⁻³ en vez de 7,31·10⁻³: un 8 % de error.)
+
+**③ La ecuación de 2.º grado, paso a paso**
+1. Escribo la Ka: x² / (0,0500 − x) = 1,253·10⁻³.
+2. Paso el (0,0500 − x) multiplicando al otro lado: x² = 1,253·10⁻³ · (0,0500 − x).
+3. Reparto: 1,253·10⁻³ · 0,0500 = **6,265·10⁻⁵**. Queda x² = 6,265·10⁻⁵ − 1,253·10⁻³·x.
+4. Paso todo a la izquierda: **x² + 1,253·10⁻³·x − 6,265·10⁻⁵ = 0**.
+5. Leo los tres números: a = 1 (lo que va con x²), b = 1,253·10⁻³ (lo que va con x) y número suelto = −6,265·10⁻⁵.
+6. Fórmula: x = [−b + √(b² − 4·a·(número suelto))] / (2·a). Me quedo con el «+», porque con el «−» sale una x negativa, y no hay concentraciones negativas.
+7. Dentro de la raíz: b² = (1,253·10⁻³)² = 1,570·10⁻⁶; −4·1·(−6,265·10⁻⁵) = +2,506·10⁻⁴. Suma: **2,522·10⁻⁴**.
+8. Raíz: √(2,522·10⁻⁴) = **0,01588**.
+9. x = (−0,001253 + 0,01588) / 2 = 0,01463 / 2 = **7,31·10⁻³ M**.
 
 $$x = \dfrac{-1{,}253\cdot 10^{-3} + \sqrt{(1{,}253\cdot 10^{-3})^2 + 4\cdot 6{,}265\cdot 10^{-5}}}{2} = 7{,}31\cdot 10^{-3}\ \text{M}$$
 
-**Comprobación:** α = 7,31·10⁻³/0,0500 = **14,6 %** (más del 5 %: hacía falta el segundo grado). Y de paso, pH = −log(7,31·10⁻³) = 2,14.
+**Compruebo** metiendo la x en la Ka: (7,31·10⁻³)² / (0,0500 − 0,00731) = 5,34·10⁻⁵ / 0,04269 = 1,25·10⁻³ ✔.
 
-**④ Concentración total** (la fila del equilibrio, sumada)
+**¿Cuánto se ha roto?** 7,31·10⁻³ / 0,0500 = **14,6 %**. Es mucho para un débil, y por eso hacía falta el 2.º grado. De paso, pH = −log(7,31·10⁻³) = 2,14.
 
-$$c_{total} = [\text{HA}] + [\text{A}^-] + [\text{H}_3\text{O}^+] = (0{,}0500 - x) + x + x = 0{,}0500 + x = 0{,}0573\ \text{M} \approx 0{,}0573\ \text{m}$$
+#### 🧪 Momento 2 · El equilibrio: todo lo que hay disuelto
 
-(Hay más que los 0,0500 que eché porque una parte del ácido se ha roto en dos iones; pero mucho menos que el doble, porque solo se rompe el 14,6 %.)
+[[IMG img/t10_P10-1_L2.svg 100%]]
+
+**④ Concentración total** (sumo la fila del equilibrio)
+1. [BrCH₂COOH] = 0,0500 − 0,00731 = **0,0427 M**.
+2. [BrCH₂COO⁻] = **0,00731 M**.
+3. [H₃O⁺] = **0,00731 M**.
+4. Suma: 0,0427 + 0,00731 + 0,00731 = **0,0573 M**. Las x se juntan: (0,0500 − x) + x + x = 0,0500 + x.
+
+$$c_{total} = (0{,}0500 - x) + x + x = 0{,}0500 + x = 0{,}0573\ \text{M} \approx 0{,}0573\ \text{m}$$
+
+**¿Tiene sentido?** Hay más de los 0,0500 que eché, porque lo que se rompe da dos cosas. Pero mucho menos del doble, porque solo se rompe el 14,6 % ✔.
+
+#### 🧪 Momento 3 · Lo que notan el hielo y la membrana
 
 **⑤ Punto de congelación** (Tema 8: ΔTf = Kf·m)
+1. ΔTf = 1,86 · 0,0573 = **0,107 °C**: es lo que **baja** el punto de congelación.
+2. El agua pura congela a 0 °C, así que Tf = 0 − 0,107 = **−0,107 °C**.
 
-$$\Delta T_f = 1{,}86\ \tfrac{^\circ\text{C·kg}}{\text{mol}} \cdot 0{,}0573\ \tfrac{\text{mol}}{\text{kg}} = 0{,}107\ ^\circ\text{C} \quad\Rightarrow\quad T_f = 0 - 0{,}107 = -0{,}107\ ^\circ\text{C}$$
+$$\Delta T_f = 1{,}86\ \tfrac{^\circ\text{C·kg}}{\text{mol}} \cdot 0{,}0573\ \tfrac{\text{mol}}{\text{kg}} = 0{,}107\ ^\circ\text{C} \quad\Rightarrow\quad T_f = -0{,}107\ ^\circ\text{C}$$
 
-**⑥ Presión osmótica** (Tema 8: Π = c_total·R·T; R = 0,08206 atm·L/(mol·K), la constante de los gases)
+**⑥ Presión osmótica** (Tema 8: Π = c_total·R·T, con R = 0,08206 atm·L/(mol·K))
+1. Multiplico: 0,0573 · 0,08206 = 4,70·10⁻³.
+2. Por 298,15: 4,70·10⁻³ · 298,15 = **1,40 atm**.
 
 $$\Pi = 0{,}0573 \cdot 0{,}08206 \cdot 298{,}15 = 1{,}40\ \text{atm}$$
 
-RESULTADO: **Tf = −0,107 °C · Π = 1,40 atm** (α = 14,6 %)
+**¿Tiene sentido?** Si no se rompiera nada (solo 0,0500 M), saldría ΔTf = 0,093 °C y Π = 1,22 atm. Como algo se rompe, ambas salen un poco mayores ✔.
+
+**Resultado: Tf = −0,107 °C · Π = 1,40 atm** (α = 14,6 %; igual que el profesor ✔)
 
 **Lo que tienes que llevarte:**
 - **Ka → x (tabla) → suma de la fila del equilibrio (c + x) → coligativa.** Es el camino de ida; el P10-3 es el de vuelta.

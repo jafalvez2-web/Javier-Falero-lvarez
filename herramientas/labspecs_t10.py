@@ -3157,6 +3157,23 @@ def L65_4():
 
 for _k, _f in enumerate((L65_1, L65_2, L65_3, L65_4), 1):
     D[f'P10-65_L{_k}'] = _f
+BRA, BRB = 'BrCH₂COOH', 'BrCH₂COO⁻'
+
+
+def L01_1():
+    return _esc_debil(1, 'Momento 1 · Echo el BrCH₂COOH al agua (0,0500 M)', RO, '2,14', '0,0500 M · pH 2,14',
+                      (BRA, RO), True, (BRB, VE), ('H₃O⁺', C_H3O), [],
+                      ['Ácido débil:', 'le da su H al agua', '(⇌, con la Ka)'], ['Se rompe el 14,6 %:', 'mucho para un débil', '→ 2.º grado'])
+
+
+def L01_2():
+    esp = [(BRA, RO)] * 3 + [('H₃O⁺', C_H3O), (BRB, VE)] + [(BRA, RO)] * 2
+    return _esc_vaso(2, 'Momento 2 · El equilibrio: todo lo que hay disuelto', MO, '2,14', '0,0573 M disuelto en total', esp,
+                     ['Quedan 0,0500 − x', 'de BrCH₂COOH,', 'x de BrCH₂COO⁻', 'y x de H₃O⁺'], ['Sumo las tres:', '0,0500 + x', '= 0,0573 M', '→ el hielo y la', 'membrana lo notan'])
+
+
+for _k, _f in enumerate((L01_1, L01_2), 1):
+    D[f'P10-1_L{_k}'] = _f
 
 
 
