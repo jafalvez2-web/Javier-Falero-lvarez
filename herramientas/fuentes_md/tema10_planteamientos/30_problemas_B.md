@@ -388,65 +388,179 @@ RESULTADO: **vaso 1 (NaHCO₃): pH 8,34 · vaso 2 (Na₂CO₃): pH 11,90 · vaso
 
 ### Los detalles del enunciado
 
-- **«(A) NaH₂PO₄ 0,550 M, (B) Na₂HPO₄ 0,350 M y HCl 2,0 M»**: dos formas del par del 2.º H (pKa2 = 7,20) y un ácido fuerte.
-- **«100 mL de (A) con 200 mL de (B) y llevándolo hasta 500 mL»**: 55 mmol H₂PO₄⁻ + 70 mmol HPO₄²⁻ en 500 mL. Es el camino 1 (tipo B puro).
-- **«llegar al mismo pH y a la misma concentración de tampón partiendo de (A) o (B) y añadiendo HCl»**: camino 2. Solo puede ser con **(B)**: el HCl convierte HPO₄²⁻ en H₂PO₄⁻ (con (A) el HCl lo llevaría a H₃PO₄, otro par).
-- **«¿Tienen la misma presión osmótica?»**: la trampa. Escribe las disociaciones de cada camino y suma **todas** las especies (también los Na⁺ y Cl⁻).
+- **«tres botellas de 1 L: (A) NaH₂PO₄ 0,550 M, (B) Na₂HPO₄ 0,350 M y HCl 2,0 M»**: dos sales del fosfórico y un ácido fuerte.
+- **«formen 500 mL… mezclando 100 mL de (A) con 200 mL de (B) y llevándolo hasta 500 mL con agua»**: es lo que hace el **grupo 1**.
+- **«al resto de la clase… el mismo pH y la misma concentración de tampón partiendo de (A) o (B) y añadiendo HCl 2,0 M y agua»**: es el **grupo 2**. Tengo que decidir si usar A o B y calcular cuántos mL de cada cosa.
+- **«¿Tienen la misma presión osmótica… a 25 °C?»**: hay que contar **todo** lo que hay disuelto en cada vaso, también los Na⁺ y los Cl⁻.
+- **«pKa1 = 2,15; pKa2 = 7,20; pKa3 = 12,38»**: los tres H del H₃PO₄. La fila es H₃PO₄ →(1.º H) H₂PO₄⁻ →(2.º H) HPO₄²⁻ →(3.er H) PO₄³⁻.
 
-**Datos:** 55 mmol H₂PO₄⁻ + 70 mmol HPO₄²⁻ en 500 mL · B 0,350 M · HCl 2,0 M · pKa2 = 7,20. **Me piden:** pH, volúmenes del camino 2, y comparar Π.
+**Datos:** A 0,550 M · B 0,350 M · HCl 2,0 M · pKa1 = 2,15 · pKa2 = 7,20 · pKa3 = 12,38 · T = 25 °C · V = 500 mL. **Me piden:** el pH y la concentración de tampón del grupo 1, los volúmenes del grupo 2 y comparar las dos Π.
 
-**¿Qué pasa? Momento a momento:**
-- **Camino 1:** mezclo A y B: no reaccionan. Tampón con 55 + 70 = 125 mmol en total.
-- **Camino 2, momento 1:** tomo B: solo HPO₄²⁻ (y 2 Na⁺ por cada uno).
-- **Camino 2, momento 2:** echo HCl: HPO₄²⁻ + H₃O⁺ → H₂PO₄⁻ + H₂O, **del todo**. Por cada H₂PO₄⁻ que fabrico queda un **Cl⁻** suelto, y su Na⁺ también se queda.
-- **Camino 2, momento 3:** el mismo tampón, pero **con NaCl de más**.
+**Antes de nada: son DOS vasos distintos.** Los dos grupos acaban con el mismo pH, pero cada uno llega por un camino diferente:
 
-**Reacción** HPO₄²⁻ + H₃O⁺ → H₂PO₄⁻ + H₂O
+| | Grupo 1 | Grupo 2 |
+|---|---|---|
+| ¿Qué echa? | A + B + agua | B + HCl + agua |
+| ¿Qué tengo que calcular? | el pH, la concentración y la Π | cuántos mL de B y de HCl, y la Π |
 
-**Lo que vamos a hacer:** pH y concentración del camino 1 (①, ②). Para el camino 2, los mmol totales de fosfato salen de B (③); el HCl tiene que fabricar el H₂PO₄⁻ (④). La Π de cada camino: disocio las sales, saco cada especie y las sumo (⑤, ⑥).
+**Lo que vamos a hacer:** Grupo 1: los mmol de cada botella (①), si reaccionan (②), el pH (③), la concentración de tampón (④) y la Π (⑤). Grupo 2: si uso A o B (⑥), cuánto B (⑦), qué hace el HCl (⑧), cuánto HCl (⑨), cuánta agua (⑩), la Π (⑪) y por qué sale distinta (⑫).
 
 [[PLAN
-55 mmol H₂PO₄⁻ + 70 mmol HPO₄²⁻ --[① H-H pKa2]--> !pH 7,30 --[② ÷ 500 mL]--> 0,250 M de tampón
-125 mmol de fosfato --[③ ÷ 0,350 M]--> !357 mL de B --[④ H₂PO₄⁻ = HCl]--> !27,7 mL de HCl
-Na⁺ + Cl⁻ + H₂PO₄⁻ + HPO₄²⁻ --[⑤ ⑥ suma × R·T]--> !Π₁ = 15,7 · Π₂ = 21,0 atm
+Grupo 1: 100 mL A + 200 mL B --[① mL × M]--> 55 mmol H₂PO₄⁻ + 70 mmol HPO₄²⁻ --[③ H-H con pKa2]--> !pH 7,30 --[④ ÷ 500 mL]--> !0,250 M
+Grupo 1: todo lo disuelto (320 mmol) --[⑤ ÷ 500 mL × R·T]--> !Π₁ = 15,7 atm
+Grupo 2: 0,250 M × 500 mL --[⑦ 125 mmol ÷ 0,350 M]--> !357 mL de B --[⑨ H-H: n = 55,3 mmol ÷ 2,0 M]--> !27,7 mL de HCl
+Grupo 2: todo lo disuelto (430 mmol) --[⑪ ÷ 500 mL × R·T]--> !Π₂ = 21,1 atm (prof. 21,0)
 ]]
 
-**① pH del camino 1**
+#### 🧪 Grupo 1 · A + B + agua
 
-$$\text{pH} = 7{,}20 + \log\dfrac{70}{55} = 7{,}20 + 0{,}105 = 7{,}30$$
+**Primero, míralo en el laboratorio.**
 
-**② Concentración de tampón:** (55 + 70)/500 = **0,250 M** (0,110 M de H₂PO₄⁻ y 0,140 M de HPO₄²⁻).
+[[IMG img/t10_P10-11_L1.svg 100%]]
 
-**③ Camino 2: todo el fosfato sale de B.** Necesito 125 mmol (los mismos 0,250 M en 500 mL):
+**① Cuánto echo de cada botella (en mmol).** mL × M = mmol (Paso 1 de «Antes de los problemas»). Las dos son sales, así que se rompen enteras (→):
+
+**Reacción** NaH₂PO₄ → Na⁺ + H₂PO₄⁻
+
+A: 100 mL · 0,550 M = **55,0 mmol** de NaH₂PO₄. Da 55,0 mmol de Na⁺ y **55,0 mmol de H₂PO₄⁻**.
+
+**Reacción** Na₂HPO₄ → 2 Na⁺ + HPO₄²⁻
+
+B: 200 mL · 0,350 M = **70,0 mmol** de Na₂HPO₄. Como lleva **dos** Na, da 2 · 70,0 = 140 mmol de Na⁺ y **70,0 mmol de HPO₄²⁻**.
+
+Na⁺ en total: 55,0 + 140 = **195 mmol**. El Na⁺ no hace nada (Paso 4 del Tipo A), pero lo apunto porque luego cuenta en la Π.
+
+**② ¿Reaccionan entre ellos?** Mira la fila del fosfórico: H₃PO₄ → **H₂PO₄⁻ → HPO₄²⁻** → PO₄³⁻. El H₂PO₄⁻ y el HPO₄²⁻ están uno al lado del otro: se diferencian en **un** H, el 2.º. Son la misma pareja, así que **no reaccionan** (Paso 1 del Tipo B). Tengo mucho de los dos a la vez, y eso es un **tampón**.
+
+**③ El pH, con Henderson-Hasselbalch directo** (como el profesor en el 10.7). La pareja es la del **2.º H**, así que va el **pKa2 = 7,20** (Paso 3 del Tipo B). Arriba va la que no tiene ese H (HPO₄²⁻) y abajo la que lo tiene (H₂PO₄⁻). Como los dos están en el mismo vaso, puedo poner los mmol directamente:
+
+$$\text{pH} = \text{p}K_{a2} + \log\dfrac{n(\text{HPO}_4^{2-})}{n(\text{H}_2\text{PO}_4^-)} = 7{,}20 + \log\dfrac{70{,}0}{55{,}0} = 7{,}20 + \log 1{,}273 = 7{,}20 + 0{,}105 = 7{,}30$$
+
+Con la calculadora: 70,0 ÷ 55,0 = 1,273, y log 1,273 = 0,105. **¿Tiene sentido?** Hay algo más de HPO₄²⁻ que de H₂PO₄⁻, así que el pH queda un poco por encima de 7,20 ✔.
+
+**④ La concentración de tampón.** Es todo el fosfato junto (H₂PO₄⁻ + HPO₄²⁻) dividido entre el volumen final, 500 mL:
+
+$$c_{\text{tampón}} = \dfrac{55{,}0 + 70{,}0}{500\ \text{mL}} = \dfrac{125\ \text{mmol}}{500\ \text{mL}} = 0{,}250\ \text{M}$$
+
+Por separado: [H₂PO₄⁻] = 55,0/500 = 0,110 M y [HPO₄²⁻] = 70,0/500 = 0,140 M.
+
+**⑤ La presión osmótica del grupo 1.** La fórmula es Π = c_total · R · T, con R = 0,08206 atm·L/(mol·K) (la constante de los gases) y T en kelvin: 25 + 273,15 = 298,15 K. La c_total es **la suma de todo lo que hay disuelto**, cada especie por separado (lo vimos en el Tema 8):
+
+| Especie | De dónde viene | mmol |
+|---|---|---|
+| Na⁺ | 55,0 de A + 140 de B | 195 |
+| H₂PO₄⁻ | de A | 55,0 |
+| HPO₄²⁻ | de B | 70,0 |
+| **Total** | | **320** |
+
+(El H₃O⁺ del pH 7,30 es 5·10⁻⁸ M, que no es nada al lado de esto. ⚠️ Tampoco cuento lo poquito que se mueve el equilibrio: el profesor tampoco lo hace.)
+
+$$c_{\text{total}} = \dfrac{320\ \text{mmol}}{500\ \text{mL}} = 0{,}640\ \text{M}$$
+
+$$\Pi_1 = 0{,}640 \cdot 0{,}08206 \cdot 298{,}15 = 0{,}640 \cdot 24{,}47 = 15{,}7\ \text{atm}$$
+
+#### 🧪 Grupo 2 · B + HCl + agua (otro vaso, empiezo de cero)
+
+Me piden llegar **al mismo pH (7,30)** y **a la misma concentración de tampón (0,250 M)**, en 500 mL, usando A o B, más HCl y agua.
+
+**⑥ ¿Uso A o B?** El HCl es un ácido: lo que hace es **bajar** el pH. Así que tengo que empezar con algo cuyo pH esté **por encima** de 7,30:
+- **A solo** (H₂PO₄⁻, anfótero entre el 1.º y el 2.º H): pH = (2,15 + 7,20)/2 = **4,67**. Ya está por debajo de 7,30, y si le echo ácido baja todavía más. **No sirve.**
+- **B solo** (HPO₄²⁻, anfótero entre el 2.º y el 3.er H): pH = (7,20 + 12,38)/2 = **9,79**. Está por encima, y con HCl puedo bajarlo hasta 7,30. **Sirve.**
+
+Hay otra forma de verlo: al HPO₄²⁻ le falta el H para ser H₂PO₄⁻. El HCl le da ese H y **fabrica la pareja** que falta para tener el tampón.
+
+[[IMG img/t10_P10-11_L2.svg 100%]]
+
+**⑦ ¿Cuánto B?** La misma concentración de tampón quiere decir el mismo fosfato total: 0,250 M en 500 mL.
+
+$$n_{\text{fosfato}} = 0{,}250\ \text{M} \cdot 500\ \text{mL} = 125\ \text{mmol}$$
+
+El HCl **no crea ni destruye fosfato**: solo le pone un H (un HPO₄²⁻ se convierte en un H₂PO₄⁻, y sigue siendo un fosfato). Así que **todo** el fosfato tiene que venir de B: 125 mmol de Na₂HPO₄.
 
 $$V_B = \dfrac{125\ \text{mmol}}{0{,}350\ \text{M}} = 357\ \text{mL}$$
 
-**④ El HCl** (momento 2: cada H₃O⁺ fabrica un H₂PO₄⁻, así que necesito tantos mmol de HCl como H₂PO₄⁻ quiera tener). ¿Cuánto H₂PO₄⁻? Sé dos cosas: el pH (7,30) y el total de fosfato (125 mmol).
-1. El cociente (Paso 4): HPO₄²⁻/H₂PO₄⁻ = 10^(7,30 − 7,20) = 10⁰·¹⁰ = 1,259. Es decir: **por cada 1 mmol de H₂PO₄⁻ hay 1,259 de HPO₄²⁻**.
-2. Entre los dos son 1 + 1,259 = 2,259 «partes», y las 2,259 partes suman 125 mmol.
-3. Una parte (el H₂PO₄⁻) = 125/2,259 = **55,3 mmol**; el HPO₄²⁻ = 125 − 55,3 = 69,7 mmol. Comprobación: 69,7/55,3 = 1,26 ✓.
+[[IMG img/t10_P10-11_L3.svg 100%]]
 
-$$V_{HCl} = \dfrac{55{,}3\ \text{mmol}}{2{,}0\ \text{M}} = 27{,}7\ \text{mL}$$
+**⑧ Qué hace el HCl.** El HCl es fuerte, así que se rompe entero:
 
-(Con 55 mmol exactos salen 27,5 mL; el profesor redondea el pH antes. Y si se usa la botella entera de B, 1 L = 350 mmol: HCl = 350·55,3/125/2,0 = 77,5 mL, y se lleva hasta 1,4 L.)
+**Reacción** HCl + H₂O → H₃O⁺ + Cl⁻
 
-**⑤ Π del camino 1.** Las sales se disocian enteras:
+El H₃O⁺ le da su H a un HPO₄²⁻. Como el H₃O⁺ viene de un ácido **fuerte**, el HPO₄²⁻ se lo come **entero**: la reacción va del todo (→), no se queda a medias. Esto lo verás a fondo en el Tipo C:
 
-**Reacción** NaH₂PO₄ → Na⁺ + H₂PO₄⁻ · Na₂HPO₄ → 2 Na⁺ + HPO₄²⁻
+**Reacción** HPO₄²⁻ + H₃O⁺ → H₂PO₄⁻ + H₂O
 
-(Na⁺ = 55 + 2·70 = 195 mmol; H₂PO₄⁻ 55; HPO₄²⁻ 70 → 320 mmol en 500 mL = 0,640 M; R = 0,08206 atm·L/(mol·K), la constante de los gases)
+Llamo **n** a los mmol de HCl que echo. Hago una tabla en mmol con lo que hay antes, lo que reacciona y lo que queda después:
 
-$$\Pi_1 = 0{,}640 \cdot 0{,}08206 \cdot 298{,}15 = 15{,}7\ \text{atm}$$
+| | HPO₄²⁻ | H₃O⁺ | H₂PO₄⁻ |
+|---|---|---|---|
+| Antes (mmol) | 125 | n | 0 |
+| Reacciona | −n | −n | +n |
+| **Después** | **125 − n** | **0** | **n** |
 
-**⑥ Π del camino 2** (Na₂HPO₄ → 2 Na⁺ + HPO₄²⁻ y el HCl deja su Cl⁻: Na⁺ = 2·125 = 250 mmol; Cl⁻ 55,3; H₂PO₄⁻ 55,3; HPO₄²⁻ 69,7 → 430 mmol en 500 mL = 0,861 M)
+O sea: **cada mmol de HCl fabrica un mmol de H₂PO₄⁻**, y el HPO₄²⁻ que queda es 125 − n. El Cl⁻ no hace nada y se queda en el vaso (n mmol).
 
-$$\Pi_2 = 0{,}861 \cdot 0{,}08206 \cdot 298{,}15 = 21{,}0\ \text{atm}$$
+**⑨ ¿Cuánto HCl para que el pH sea 7,30?** Pongo lo que queda después en Henderson-Hasselbalch (la pareja sigue siendo la del 2.º H: pKa2):
 
-RESULTADO: **pH = 7,30; 0,250 M · camino 2: 357 mL de B + 27,7 mL de HCl 2,0 M hasta 500 mL · Π₁ = 15,7 atm, Π₂ = 21,0 atm: NO tienen la misma**
+$$7{,}30 = 7{,}20 + \log\dfrac{125 - n}{n}$$
+
+La despejo paso a paso:
+1. Resto 7,20 a los dos lados: 7,30 − 7,20 = **0,10** = log((125 − n)/n).
+2. Quito el log: pongo «10 elevado a» a los dos lados. (125 − n)/n = 10⁰·¹⁰ = **1,259**. Es decir, por cada 1 mmol de H₂PO₄⁻ tiene que haber 1,259 de HPO₄²⁻.
+3. Paso la n que divide al otro lado multiplicando: 125 − n = 1,259 · n.
+4. Sumo n a los dos lados para juntar las n: 125 = 1,259·n + 1·n = **2,259 · n**.
+5. Divido entre 2,259: n = 125 ÷ 2,259 = **55,3 mmol**.
+
+**Compruebo:** HPO₄²⁻ = 125 − 55,3 = 69,7 mmol. 69,7 ÷ 55,3 = 1,260, y 7,20 + log 1,260 = 7,20 + 0,10 = 7,30 ✔.
+
+$$V_{\text{HCl}} = \dfrac{55{,}3\ \text{mmol}}{2{,}0\ \text{M}} = 27{,}7\ \text{mL}$$
+
+**¿Por qué 55,3 y no 55,0 como en el grupo 1?** Si copias la proporción exacta del grupo 1 (55,0 de H₂PO₄⁻ y 70,0 de HPO₄²⁻) sale n = 55,0 mmol y 27,5 mL. El profesor parte del pH ya redondeado a 7,30, y por eso le sale 55,3. La diferencia es solo de redondeo; en el examen pon la del profesor: **27,7 mL**.
+
+**⑩ El agua.** Hay que llegar a 500 mL. ⚠️ Suponiendo que los volúmenes se suman:
+
+$$V_{\text{agua}} = 500 - 357 - 27{,}7 = 115\ \text{mL}$$
+
+En la práctica se hace así: echas los 357 mL de B y los 27,7 mL de HCl en un matraz de 500 mL, y completas con agua hasta la marca.
+
+[[IMG img/t10_P10-11_L4.svg 100%]]
+
+**⑪ La presión osmótica del grupo 2.** Hago lo mismo que en ⑤: cuento todo lo disuelto. Cada especie sale de su reacción:
+
+| Especie | De dónde viene | mmol |
+|---|---|---|
+| Na⁺ | Na₂HPO₄ → 2 Na⁺ + HPO₄²⁻: 2 · 125 | 250 |
+| Cl⁻ | HCl → H₃O⁺ + Cl⁻ (el H₃O⁺ se gastó en ⑧) | 55,3 |
+| H₂PO₄⁻ | lo que fabricó el HCl | 55,3 |
+| HPO₄²⁻ | 125 − 55,3 | 69,7 |
+| **Total** | | **430,3** |
+
+$$c_{\text{total}} = \dfrac{430{,}3\ \text{mmol}}{500\ \text{mL}} = 0{,}861\ \text{M}$$
+
+$$\Pi_2 = 0{,}861 \cdot 0{,}08206 \cdot 298{,}15 = 0{,}861 \cdot 24{,}47 = 21{,}1\ \text{atm}$$
+
+(El profesor pone 21,0 atm. Con 55,0 mmol exactos, el total es 430 mmol → 0,860 M → 21,0 atm. Es otra vez el redondeo.)
+
+[[IMG img/t10_P10-11_pi.svg 100%]]
+
+**⑫ ¿Por qué sale más en el grupo 2?** Resto los dos totales: 430 − 320 = **110 mmol de más**. Ahora míralos:
+- **Na⁺:** en el grupo 2 hay 250 − 195 = **55 de más**. B trae 2 Na⁺ por cada fosfato, y A solo 1.
+- **Cl⁻:** hay **55 de más**, que en el grupo 1 no había.
+
+55 Na⁺ + 55 Cl⁻ es justo **el NaCl que se forma**: por cada H₂PO₄⁻ que fabrica el HCl, queda un Na⁺ y un Cl⁻ sueltos en el agua. Es lo que dice el profesor: «es mayor porque por cada molécula de H₂PO₄⁻ que se forma, también se forma una de NaCl».
+
+**Lo que añade el profesor:** ¿y si se usa la botella entera de B (1 L)? Son 1000 mL · 0,350 M = 350 mmol de fosfato, que es 350 ÷ 125 = **2,8 veces** lo de antes. Todo se multiplica por 2,8:
+- HCl: 2,8 · 55,3 = 154,9 mmol, que con 2,0 M son 154,9 ÷ 2,0 = **77,5 mL**.
+- Volumen final: 2,8 · 500 = 1400 mL = **1,4 L**.
+
+Las concentraciones salen las mismas: 0,11 M de H₂PO₄⁻ y 0,14 M de HPO₄²⁻.
+
+RESULTADO: **Grupo 1: pH = 7,30 y 0,250 M de tampón · Grupo 2: 357 mL de B + 27,7 mL de HCl 2,0 M + agua hasta 500 mL · Π₁ = 15,7 atm, Π₂ = 21,1 atm (prof. 21,0): NO tienen la misma Π**
 
 **Lo que tienes que llevarte:**
 - **Mismo pH y misma concentración de tampón ≠ misma disolución**: el camino con HCl deja **NaCl** de más.
 - **Por cada H₂PO₄⁻ que fabricas con HCl queda un Cl⁻** (y el Na⁺ sigue ahí): más especies disueltas → más Π.
+- **Para la Π, cuenta TODO lo disuelto**: escribe la reacción de cada cosa que echas (→ sales y fuertes) y suma cada especie, también los Na⁺ y los Cl⁻.
+- **Si el HCl tiene que fabricar la pareja**, empieza por la forma SIN el H (la de pH más alto) y llama n a los mmol de HCl.
 
 ##### P10-12 · Primera convocatoria de 2023 (el PDF pone «12 de febrero de 2021») (ej. 4) · Trietilamina y cloruro de trietilamonio: pH y volúmenes para pH 10
 

@@ -832,10 +832,141 @@ def L10_comp():
 D['P10-10_comp'] = L10_comp
 
 
+# ------------------------------------------------------------------ P10-11 en escenas de laboratorio
+C_H2PO4, C_HPO4, C_CL, C_H3O = MO, VE, '#1D9E75', RO
+
+
+def _botella(x, y, letra, formula, col, liq='#e3f0fb'):
+    """Botella de disolución de 1 L (x = centro, y = base)."""
+    return (f"<rect x='{x-26}' y='{y-90}' width='52' height='90' rx='8' fill='{liq}' stroke='{GLASS}' stroke-width='1.8'/>"
+            f"<rect x='{x-12}' y='{y-104}' width='24' height='15' rx='3' fill='{col}'/>"
+            f"<rect x='{x-22}' y='{y-70}' width='44' height='40' fill='white' stroke='{col}' stroke-width='1.2'/>"
+            + t(x, y - 54, letra, 13, 'bold', col)
+            + ''.join(t(x, y - 42 + i * 9, l, 7.5, 'bold', '#333') for i, l in enumerate(formula.split('|'))))
+
+
+def _llenar(cx, cy, r, items, seed=1):
+    """Reparte bolitas (txt, col, radio) dentro de la lupa sin solaparse."""
+    pts = []
+    yy = cy - r + 24
+    fila = 0
+    while yy < cy + r - 20:
+        xx = cx - r + 24 + (20 if fila % 2 else 0)
+        while xx < cx + r - 20:
+            if math.hypot(xx - cx, yy - cy) < r - 22:
+                pts.append((xx, yy))
+            xx += 41
+        yy += 35
+        fila += 1
+    rnd = random.Random(seed)
+    rnd.shuffle(pts)
+    o = []
+    for (s, c, rr), (px, py) in zip(items, pts):
+        o.append(_m(px, py, s, c, rr))
+    return ''.join(o)
+
+
+def _vierte(x1, y1, x2, y2, txt, col):
+    return (f"<path d='M{x1} {y1} Q{(x1+x2)/2} {min(y1, y2)-30} {x2} {y2}' fill='none' stroke='{col}' stroke-width='2.4' stroke-dasharray='6 4' marker-end='url(#pta)'/>"
+            + t((x1 + x2) / 2, min(y1, y2) - 22, txt, 10.5, 'bold', col))
+
+
+def L11_1():
+    o = [_cab(1, 'Grupo 1 · Mezclo 100 mL de A con 200 mL de B y añado agua hasta 500 mL', MO)]
+    o.append(_botella(40, 240, 'A', 'NaH₂PO₄|0,550 M', C_H2PO4) + _botella(110, 240, 'B', 'Na₂HPO₄|0,350 M', C_HPO4))
+    o.append(_vierte(40, 140, 200, 150, '100 mL', C_H2PO4) + _vierte(110, 140, 215, 165, '200 mL', C_HPO4))
+    o.append(vaso(225, 250, 110, 105, 'agua', .7))
+    o.append(t(225, 266, 'agua hasta 500 mL', 10.5, 'bold', '#333'))
+    cx, cy, r = 570, 150, 95
+    o.append(_lupa(cx, cy, r, (275, 200)))
+    it = [('H₂PO₄⁻', C_H2PO4, 19)] * 2 + [('HPO₄²⁻', C_HPO4, 19)] * 3 + [('Na⁺', C_NA, 12)] * 4
+    o.append(_llenar(cx, cy, r, it, 2))
+    o.append(_txt(295, 62, ['55 mmol H₂PO₄⁻ (de A)', '70 mmol HPO₄²⁻ (de B)', '195 mmol Na⁺ (no hace nada)'], MO, 10.5))
+    o.append(_txt(295, 120, ['No reaccionan entre sí:', 'son la pareja del 2.º H', '→ TAMPÓN, pH 7,30'], VE, 10.5))
+    return fig(276, ''.join(o))
+
+
+def L11_2():
+    o = [_cab(2, 'Grupo 2 · Tomo 357 mL de la botella B (solo B, nada de A)', VE)]
+    o.append(_botella(60, 240, 'B', 'Na₂HPO₄|0,350 M', C_HPO4))
+    o.append(_vierte(60, 140, 200, 160, '357 mL', C_HPO4))
+    o.append(vaso(220, 250, 110, 105, 'agua', .6))
+    o.append(t(220, 266, '125 mmol de HPO₄²⁻', 10.5, 'bold', '#333'))
+    cx, cy, r = 570, 150, 95
+    o.append(_lupa(cx, cy, r, (270, 205)))
+    it = [('HPO₄²⁻', C_HPO4, 19)] * 5 + [('Na⁺', C_NA, 12)] * 8
+    o.append(_llenar(cx, cy, r, it, 3))
+    o.append(_txt(295, 62, ['Na₂HPO₄ → 2 Na⁺ + HPO₄²⁻', '125 mmol HPO₄²⁻', '250 mmol Na⁺'], VE, 10.5))
+    o.append(_txt(295, 125, ['Solo hay UNA forma:', 'falta la pareja con H', '(H₂PO₄⁻) → aún no', 'es tampón (pH 9,79)'], MO, 10.5))
+    return fig(276, ''.join(o))
+
+
+def L11_3():
+    o = [_cab(3, 'Grupo 2 · Le echo 27,7 mL de HCl 2,0 M: fabrica el H₂PO₄⁻ que falta', RO)]
+    o.append(_botella(60, 240, 'HCl', '2,0 M', RO, '#fbe3e3'))
+    o.append(_vierte(60, 140, 200, 160, '27,7 mL', RO))
+    o.append(vaso(220, 250, 110, 105, 'agua', .65))
+    o.append(t(220, 266, '55,3 mmol de HCl', 10.5, 'bold', '#333'))
+    cx, cy, r = 520, 150, 95
+    o.append(_lupa(cx, cy, r, (270, 205)))
+    o.append(_m(cx - 40, cy - 30, 'H₃O⁺', C_H3O, 18) + _m(cx + 34, cy - 30, 'HPO₄²⁻', C_HPO4, 19))
+    o.append(_pasa_h(cx - 40, cy - 36, cx + 34, cy - 36))
+    o.append(flechita(cx - 40, cy - 8, cx - 40, cy + 10, '#555', 1.5) + flechita(cx + 34, cy - 8, cx + 34, cy + 10, '#555', 1.5))
+    o.append(_m(cx - 40, cy + 32, 'H₂O', C_H2O, 17) + _m(cx + 34, cy + 32, 'H₂PO₄⁻', C_H2PO4, 19))
+    o.append(_m(cx - 75, cy + 20, 'Cl⁻', C_CL, 13) + _m(cx, cy + 72, 'Na⁺', C_NA, 12) + _m(cx + 75, cy + 20, 'Cl⁻', C_CL, 13))
+    o.append(_txt(630, 62, ['HCl → H₃O⁺ + Cl⁻', '(fuerte: entero)'], RO, 10))
+    o.append(_txt(630, 110, ['cada H₃O⁺ le da', 'su H a un HPO₄²⁻', '→ H₂PO₄⁻ (→)'], C_H2PO4, 10))
+    o.append(_txt(630, 172, ['el Cl⁻ no hace', 'nada: SE QUEDA', 'en el vaso'], C_CL, 10))
+    return fig(276, ''.join(o))
+
+
+def L11_4():
+    o = [_cab(4, 'Grupo 2 · Agua hasta 500 mL: el mismo tampón que el grupo 1… pero con NaCl de más', VE)]
+    o.append(vaso(150, 245, 130, 115, 'agua', .7))
+    o.append(_phmetro(18, 52, '7,30', 180, 233, VE))
+    o.append(t(150, 264, 'el pH-metro marca 7,30 (igual)', 10.5, 'bold', '#333'))
+    cx, cy, r = 450, 150, 95
+    o.append(_lupa(cx, cy, r, (215, 195)))
+    it = [('H₂PO₄⁻', C_H2PO4, 19)] * 2 + [('HPO₄²⁻', C_HPO4, 19)] * 3 + [('Cl⁻', C_CL, 13)] * 2 + [('Na⁺', C_NA, 12)] * 7
+    o.append(_llenar(cx, cy, r, it, 5))
+    o.append(_txt(565, 62, ['55,3 mmol H₂PO₄⁻', '69,7 mmol HPO₄²⁻', '→ mismo tampón'], MO, 10.5))
+    o.append(_txt(565, 130, ['PERO además:', '250 mmol Na⁺', '(antes 195)', '55,3 mmol Cl⁻', '(antes 0)'], RO, 10.5))
+    return fig(276, ''.join(o))
+
+
+def L11_pi():
+    o = [t(FW / 2, 20, '¿Misma presión osmótica? Cuento TODO lo que hay disuelto (mmol en 500 mL)', 13, 'bold', MO)]
+    esc_ = 0.6
+    base = 330
+    for k, (tit, partes, tot, pi) in enumerate((
+            ('Grupo 1 (A + B)', [('Na⁺', 195, C_NA), ('H₂PO₄⁻', 55, C_H2PO4), ('HPO₄²⁻', 70, C_HPO4)], '320 mmol → 0,640 M', 'Π₁ = 15,7 atm'),
+            ('Grupo 2 (B + HCl)', [('Na⁺', 250, C_NA), ('Cl⁻', 55.3, C_CL), ('H₂PO₄⁻', 55.3, C_H2PO4), ('HPO₄²⁻', 69.7, C_HPO4)], '430 mmol → 0,861 M', 'Π₂ = 21,1 atm'))):
+        x = 150 + k * 260
+        y = base
+        for s, n, c in partes:
+            h = n * esc_
+            y -= h
+            o.append(f"<rect x='{x}' y='{y:.1f}' width='120' height='{h:.1f}' fill='{c}' fill-opacity='.85' stroke='white' stroke-width='1.5'/>")
+            o.append(t(x + 60, y + h / 2 + 4, f"{s}: {str(n).replace('.', ',')}", 10.5, 'bold', 'white'))
+        o.append(t(x + 60, base + 18, tit, 11.5, 'bold', MO))
+        o.append(t(x + 60, y - 22, tot, 11, 'bold', '#222') + t(x + 60, y - 7, pi, 12, 'bold', RO if k else VE))
+    o.append(f"<line x1='120' y1='{base}' x2='560' y2='{base}' stroke='#555' stroke-width='1.5'/>")
+    o.append(caja(40, base + 32, FW - 80, 46, ['La diferencia: 430 − 320 = 110 mmol = 55 Na⁺ + 55 Cl⁻ = el NaCl que se forma',
+                                               'Mismo pH y mismo tampón, pero más cosas disueltas → más presión osmótica'], MO))
+    return fig(base + 90, ''.join(o))
+
+
+D['P10-11_L1'] = L11_1
+D['P10-11_L2'] = L11_2
+D['P10-11_L3'] = L11_3
+D['P10-11_L4'] = L11_4
+D['P10-11_pi'] = L11_pi
+
+
 
 D['P10-11'] = P([('Grupo 1: A + B + agua', [('H₂PO₄⁻', 4, 'r'), ('HPO₄²⁻', 5, 'r'), ('Na⁺', 10, 'e')], ['55 + 70 mmol en 500 mL', 'pH 7,30 · Π 15,7 atm']),
                  ('Grupo 2: B + HCl', [('HPO₄²⁻', 9, 'r'), ('H₃O⁺', 4, 'x'), ('Cl⁻', 4, 'e'), ('Na⁺', 9, 'e')], ['125 mmol HPO₄²⁻', '+ 55 mmol HCl']),
-                 ('Mismo tampón… + NaCl', [('H₂PO₄⁻', 4, 'p'), ('HPO₄²⁻', 5, 'r'), ('Na⁺', 9, 'e'), ('Cl⁻', 4, 'e')], ['mismo pH y misma c', 'pero Π = 21,0 atm'])],
+                 ('Mismo tampón… + NaCl', [('H₂PO₄⁻', 4, 'p'), ('HPO₄²⁻', 5, 'r'), ('Na⁺', 9, 'e'), ('Cl⁻', 4, 'e')], ['mismo pH y misma c', 'pero Π = 21,1 atm (prof. 21,0)'])],
                 titulo='P10-11 · El mismo tampón por dos caminos: ¿la misma presión osmótica?',
                 etiquetas=['otro|camino', 'HPO₄²⁻ + H₃O⁺ →|H₂PO₄⁻ + H₂O'],
                 caja_final=['357 mL de B + 27,7 mL de HCl 2,0 M, hasta 500 mL',
