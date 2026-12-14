@@ -99,6 +99,16 @@ b, strong { font-weight: 800; }
 .pz-l.peq { font-size: 25px; color: var(--suave); }
 .pz-l.res { align-self: flex-start; font-size: 36px; font-weight: 800; color: var(--verde); border: 4px solid var(--verde); border-radius: 14px; padding: 2px 18px; background: #fff; }
 .pz-l.paso { font-family: "Nunito"; font-weight: 800; font-size: 24px; color: var(--naranja); margin-top: 6px; }
+.pz-l.reac { color: var(--morado); font-weight: 800; }
+.pz-l.reac::before { content: "Reacción  "; font-size: 20px; color: var(--suave); font-weight: 700; letter-spacing: .5px; }
+.fr { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; font-size: .82em; line-height: 1.12; margin: 0 5px; }
+.fr > span:first-child { border-bottom: 2.5px solid currentColor; padding: 0 5px 1px; }
+.fr > span:last-child { padding: 1px 5px 0; }
+table.pz-t { border-collapse: collapse; font-family: "Nunito"; font-size: 24px; font-weight: 700; background: #fff; border-radius: 10px; align-self: flex-start; box-shadow: 3px 4px 0 rgba(0,0,0,.06); }
+table.pz-t td { padding: 4px 18px; border-bottom: 1.5px solid #e4e0d6; text-align: center; }
+table.pz-t td:first-child { text-align: left; color: var(--suave); }
+table.pz-t tr:first-child td { color: var(--morado); font-weight: 800; }
+table.pz-t tr:last-child td { font-weight: 800; color: var(--tinta); border-bottom: none; }
 .pz-n { font-family: "Nunito"; font-weight: 600; font-size: 20px; color: var(--suave); margin-left: 18px; }
 
 /* MECANISMO molecular */
@@ -110,7 +120,7 @@ b, strong { font-weight: 800; }
 .mecanismo-rotulo { position: absolute; left: 50%; transform: translateX(-50%); bottom: 6px; font-family: "Caveat"; font-weight: 700; font-size: 38px; color: var(--naranja); background: var(--papel); padding: 0 10px; }
 
 /* APARTADOS: miga fija y cartel al cambiar de punto */
-#miga { position: absolute; right: 18px; top: 16px; max-width: 470px; font-size: 16px; font-weight: 800; color: #fff; background: var(--morado); border-radius: 18px; padding: 5px 14px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; box-shadow: 3px 3px 0 rgba(0,0,0,.12); }
+#miga { position: absolute; right: 18px; top: 16px; max-width: 390px; font-size: 16px; font-weight: 800; color: #fff; background: var(--morado); border-radius: 18px; padding: 5px 14px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; box-shadow: 3px 3px 0 rgba(0,0,0,.12); }
 #miga:empty { display: none; }
 #cartel { position: absolute; left: 40px; top: 82px; z-index: 5; opacity: 0; pointer-events: none; }
 #cartel .caja { display: flex; align-items: center; gap: 16px; background: #fff; border-left: 10px solid var(--naranja); border-radius: 10px 18px 18px 10px; padding: 8px 22px 8px 16px; box-shadow: 4px 5px 0 rgba(0,0,0,.12); max-width: 900px; transform-origin: left center; }
@@ -143,6 +153,7 @@ function esc(s) { return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").
 function md(s) {
   return esc(s)
     .replace(/([A-Za-zα-ωγ]+-[A-Za-z0-9αβγκλ]+[A-Za-z0-9]*)/g, '<span style="white-space:nowrap">$1</span>')
+    .replace(/\{\{(.+?)\|\|(.+?)\}\}/g, '<span class="fr"><span>$1</span><span>$2</span></span>')
     .replace(/\^\{(.+?)\}/g, '<sup style="font-size:.62em">$1</sup>')
     .replace(/\*\*(.+?)\*\*/g, '<mark class="hl">$1</mark>')
     .replace(/\[(verde|morado|naranja|rojo|azul)\](.+?)\[\/\]/g, '<span class="c-$1">$2</span>');
@@ -275,10 +286,14 @@ function construye(esc_, i, cues, beatsIni) {
     const pz = document.createElement("div"); pz.className = "pz"; cuerpo.appendChild(pz);
     (esc_.lineas || []).forEach((l0, k) => {
       const l = typeof l0 === "string" ? { t: l0 } : l0;
-      const dv = document.createElement("div"); dv.className = "pz-l " + (l.tipo || ""); dv.innerHTML = md(l.t);
+      let dv;
+      if (l.tabla) { dv = document.createElement("table"); dv.className = "pz-t"; dv.innerHTML = l.tabla.map(f => "<tr>" + f.map(c => `<td>${md(String(c))}</td>`).join("") + "</tr>").join(""); }
+      else { dv = document.createElement("div"); dv.className = "pz-l " + (l.tipo || ""); dv.innerHTML = md(l.t); }
       if (l.nota) { const sm = document.createElement("span"); sm.className = "pz-n"; sm.innerHTML = md(l.nota); dv.appendChild(sm); }
       pz.appendChild(dv); anim.push({ nodo: dv, cue: cueDe(k, 0), tipo: "escribe", dur: 1.1 }); dv.classList.add("el");
     });
+    pz._ajusta = () => { pz.style.zoom = 1; const h = pz.clientHeight, sh = pz.scrollHeight; if (sh > h + 2) pz.style.zoom = (h / sh * 0.98).toFixed(3); };
+    AJUSTES.push(pz._ajusta);
   }
   else if (esc_.tipo === "mecanismo") {
     window.construyeMecanismo(esc_, cuerpo, anim, s0, beatsIni, rough);
@@ -371,6 +386,7 @@ function decorado(div, i) {
 }
 
 /* ---------- API para el renderizador ---------- */
+const AJUSTES = [];
 window.inicia = function (guion, linea) {
   const esc_ = document.getElementById("escenario");
   ESTADO = { escenas: [], linea, subs: !!guion.subtitulos };
@@ -392,7 +408,7 @@ window.inicia = function (guion, linea) {
     decorado(div, i);
   });
   document.querySelectorAll(".trazo path").forEach(p => { const L = p.getTotalLength(); p.dataset.len = L; p.style.strokeDasharray = L; p.style.strokeDashoffset = L; });
-  return document.fonts.ready.then(() => true);
+  return document.fonts.ready.then(() => { ESTADO.escenas.forEach(E => (E.div.style.display = "block")); AJUSTES.forEach(f => f()); return true; });
 };
 const suave = x => x <= 0 ? 0 : x >= 1 ? 1 : x * x * (3 - 2 * x);
 window.situa = function (t) {
