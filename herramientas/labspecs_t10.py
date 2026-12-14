@@ -1763,6 +1763,70 @@ def L27_3():
 D['P10-27_L1'] = L27_1
 D['P10-27_L2'] = L27_2
 D['P10-27_L3'] = L27_3
+C_H3CIT, C_H2CIT, C_HCIT, C_CIT = RO, NA, VE, AZ
+
+
+def _fila_cit(n, titulo, col, datos, lineas, marca=None):
+    """La fila H₃Cit → H₂Cit⁻ → HCit²⁻ → Cit³⁻ con círculos del tamaño de lo que hay."""
+    o = [_cab(n, titulo, col)]
+    nombres = (('H₃Cit', C_H3CIT), ('H₂Cit⁻', C_H2CIT), ('HCit²⁻', C_HCIT), ('Cit³⁻', C_CIT))
+    xs = (90, 270, 450, 630)
+    y = 120
+    for ((s, c), (conc, rr), x) in zip(nombres, datos, xs):
+        o.append(f"<circle cx='{x}' cy='{y}' r='{rr}' fill='{c}' fill-opacity='.85'/>")
+        o.append(t(x, y + 78, s, 13, 'bold', c) + t(x, y + 96, conc, 11.5, 'bold', '#222'))
+    for lab, x1, x2 in (('pKa1 3,15', 120, 225), ('pKa2 4,77', 310, 405), ('pKa3 6,39', 485, 595)):
+        o.append(f"<line x1='{x1}' y1='{y}' x2='{x2}' y2='{y}' stroke='#666' stroke-width='1.8' marker-end='url(#pta)'/>")
+        o.append(t((x1 + x2) / 2, y - 10, lab, 10.5, 'bold', '#555'))
+    if marca:
+        o.append(f"<rect x='{marca[0]}' y='58' width='{marca[1]}' height='120' rx='10' fill='none' stroke='{MO}' stroke-width='2.5' stroke-dasharray='7 4'/>")
+    o.append(caja(30, 232, FW - 60, 46, lineas, MO))
+    return fig(290, ''.join(o))
+
+
+def L28_1():
+    return _fila_cit(1, 'El ácido cítrico tiene TRES H que puede soltar: ¿qué pareja queda a pH 5,00?', RO,
+                     (('50 mmol', 40), ('', 0), ('', 0), ('', 0)),
+                     ['Al principio todo es H₃Cit. pH 5,00 cae entre pKa2 (4,77) y pKa3 (6,39), pegado al pKa2',
+                      '→ la pareja final es H₂Cit⁻ / HCit²⁻ (la del recuadro): hay que quitar el 1.er H entero y parte del 2.º'],
+                     (215, 290))
+
+
+def L28_2():
+    esp = [('H₃Cit', C_H3CIT)] * 7
+    return _esc_vaso(2, 'Momento 1 · 500,0 mL de ácido cítrico 0,100 M (antes de nada)', RO, '2,08', 'pH 2,08 (no lo piden)', esp,
+                     ['50 mmol', 'de H₃Cit', '(3 H cada uno)'], ['Quiero pH 5,00:', 'hay que SUBIR', '→ echo NaOH'])
+
+
+def L28_3():
+    return _esc_echo(3, 'Momento 2 · Los primeros 25 mL de NaOH 2,0 M (50 mmol de OH⁻)', AZ, False, 'NaOH|2,0 M', '25 mL', '3,96', 'pH → 3,96 (aún < 5)',
+                     ('H₃Cit', C_H3CIT), ('OH⁻', C_OH), ('H₂Cit⁻', C_H2CIT), ('H₂O', C_H2O),
+                     (('H₂Cit⁻', C_H2CIT), ('H₂Cit⁻', C_H2CIT)), ('Na⁺', C_NA),
+                     ['Cada OH⁻ le quita', 'el 1.er H a un H₃Cit', '(→, del todo)'],
+                     ['Los 50 H₃Cit → 50 H₂Cit⁻', 'anfótero: (3,15 + 4,77)/2', '= 3,96 → falta subir'])
+
+
+def L28_4():
+    return _esc_echo(4, 'Momento 3 · 15,7 mL más de NaOH (31,5 mmol de OH⁻): total 40,7 mL', AZ, False, 'NaOH|2,0 M', '+15,7 mL', '5,00', 'pH 3,96 → 5,00',
+                     ('H₂Cit⁻', C_H2CIT), ('OH⁻', C_OH), ('HCit²⁻', C_HCIT), ('H₂O', C_H2O),
+                     (('H₂Cit⁻', C_H2CIT), ('HCit²⁻', C_HCIT)), ('Na⁺', C_NA),
+                     ['Ahora el OH⁻ le quita', 'el 2.º H a un H₂Cit⁻', '(→, del todo)'],
+                     ['Quedan 18,5 H₂Cit⁻ y hay', '31,5 HCit²⁻ → TAMPÓN', 'del 2.º H, pH 5,00'])
+
+
+def L28_5():
+    return _fila_cit(5, 'Momento 4 · Lo que hay en los 540,7 mL finales (para la Π)', MO,
+                     (('≈ 0', 3), ('18,5 mmol', 28), ('31,5 mmol', 36), ('≈ 0', 3)),
+                     ['+ 81,5 mmol de Na⁺ (de la NaOH, no hace nada). Los extremos son muy poquitos: no cuentan',
+                      'Total: 81,5 + 18,5 + 31,5 = 131,5 mmol en 540,7 mL = 0,243 M → Π = c·R·T = 5,9 atm'],
+                     (215, 290))
+
+
+D['P10-28_L1'] = L28_1
+D['P10-28_L2'] = L28_2
+D['P10-28_L3'] = L28_3
+D['P10-28_L4'] = L28_4
+D['P10-28_L5'] = L28_5
 
 
 

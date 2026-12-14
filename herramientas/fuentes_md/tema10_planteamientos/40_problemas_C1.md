@@ -708,45 +708,135 @@ RESULTADO: **HCl (no NaOH): 28 mL de HCl 0,500 M · y ≈ 180 mL de agua (176 mL
 
 ### Los detalles del enunciado
 
-- **«500,0 mL de ácido cítrico (H₃C₆H₅O₇) 0,100 M»**: 50 mmol de un ácido **triprótico**.
-- **«NaOH 2,0 M… pH de 5,00»**: con pKa 3,15 · 4,77 · 6,39, el 5,00 cae **entre pKa2 y pKa3**, cerca de **pKa2** → par final **H₂C₆H₅O₇⁻/HC₆H₅O₇²⁻**.
-- **Para llegar ahí**: la NaOH primero quita **todo** el 1.er H (50 mmol: H₃C₆H₅O₇ → H₂C₆H₅O₇⁻) y luego **parte** del 2.º.
-- **«calcula solo las concentraciones de las especies más significativas»**: para la Π: Na⁺, H₂C₆H₅O₇⁻ y HC₆H₅O₇²⁻.
+- **«Partiendo de 500,0 mL de una disolución de ácido cítrico (CitH₃) 0,100 M»**: el vaso de partida. El ácido cítrico (el del limón) es H₃C₆H₅O₇. El profesor lo abrevia **CitH₃**: «Cit» es todo el trozo C₆H₅O₇ y los **3 H** son los que puede soltar. Aquí lo escribo **H₃Cit** (los H delante, como en H₃PO₄). Tiene **TRES H**: es **triprótico**, como el fosfórico del P10-17.
+- **Sus cuatro formas**, quitando un H cada vez: **H₃Cit → H₂Cit⁻ → HCit²⁻ → Cit³⁻**. Cada paso tiene su pKa.
+- **«¿qué volumen de NaOH 2,0 M se debe añadir para obtener un pH de 5,00?»**: echo NaOH (base fuerte) hasta que el pH-metro marque 5,00. Me piden los mL.
+- **«¿Cuál es la presión osmótica de la disolución resultante a 25 °C?»**: la Π del vaso final, con T = 298,15 K.
+- **«Supón volúmenes aditivos»**: los volúmenes se suman (500,0 + lo que eche de NaOH).
+- **«calcula solo las concentraciones de las especies químicas más significativas»**: para la Π solo cuento lo que hay en cantidad grande; lo que es muy poquito lo desprecio.
+- **«pKa1 = 3,15; pKa2 = 4,77; pKa3 = 6,39»**: uno por cada H.
 
-**Datos:** 50 mmol H₃C₆H₅O₇ · pKa2 = 4,77 · NaOH 2,0 M. **Me piden:** mL de NaOH y Π.
+**Datos:** 500,0 mL de H₃Cit 0,100 M · NaOH 2,0 M · pH final 5,00 · pKa1 = 3,15 · pKa2 = 4,77 · pKa3 = 6,39 · 25 °C. **Me piden:** los mL de NaOH y la Π.
 
-**¿Qué pasa? Momento a momento:**
-- **Momento 1:** ácido cítrico solo.
-- **Momento 2:** los primeros 50 mmol de OH⁻ pasan todo a H₂C₆H₅O₇⁻. Los siguientes y mmol pasan parte a HC₆H₅O₇²⁻.
-- **Momento 3:** tampón H₂C₆H₅O₇⁻/HC₆H₅O₇²⁻ a pH 5,00.
+**Antes de nada: ¿qué pareja va a quedar?** Miro dónde cae el 5,00 entre los pKa:
 
-**Reacción** H₃C₆H₅O₇ + OH⁻ → H₂C₆H₅O₇⁻ + H₂O · H₂C₆H₅O₇⁻ + OH⁻ → HC₆H₅O₇²⁻ + H₂O
+[[IMG img/t10_P10-28_L1.svg 100%]]
 
-**Lo que vamos a hacer:** Primer H entero (①). Segundo H, con H-H (②). NaOH total y volumen (③). Concentraciones y Π (④).
+- 3,15 (pKa1) … **4,77 (pKa2)** … **5,00** … 6,39 (pKa3).
+- El 5,00 está **pegado al pKa2**. El pKa2 es el del **2.º H**: la pareja **H₂Cit⁻ (ácido) / HCit²⁻ (base)**.
+- Para tener esa pareja, la NaOH tiene que quitar **el 1.er H a todos** (H₃Cit → H₂Cit⁻) y luego **el 2.º H a una parte** (H₂Cit⁻ → HCit²⁻).
+
+**Y son CUATRO momentos:**
+
+| Momento | Qué hago | Cómo |
+|---|---|---|
+| **1** | miro el vaso de partida | 50 mmol de H₃Cit |
+| **2** | echo los primeros 50 mmol de NaOH | quitan el 1.er H a todos → 50 mmol de H₂Cit⁻ |
+| **3** | echo y mmol más de NaOH | quitan el 2.º H a unos pocos → tampón; la y con H-H |
+| **4** | calculo la Π | sumo lo disuelto y divido entre el volumen |
+
+**Lo que vamos a hacer:**
+- Momento 1: los mmol de partida (①).
+- Momento 2: qué hace la NaOH con el 1.er H (②).
+- Momento 3: la tabla del 2.º H y la y con H-H (③), y los mL de NaOH (④).
+- Momento 4: las concentraciones (⑤) y la Π (⑥).
 
 [[PLAN
-50 mmol H₃C₆H₅O₇ --[① 50 mmol OH⁻]--> 50 H₂C₆H₅O₇⁻ --[② y/(50 − y) = 10^0,23]--> y = 31,5 --[③ 81,5 mmol ÷ 2,0]--> !40,7 mL
-Na⁺ + H₂C₆H₅O₇⁻ + HC₆H₅O₇²⁻ / 540,7 mL --[④ × R·T]--> !Π
+Momento 1: 500,0 mL · 0,100 M --[①]--> 50 mmol H₃Cit
+Momento 2: 50 mmol H₃Cit + 50 mmol OH⁻ --[② 1.er H fuera]--> 50 mmol H₂Cit⁻
+Momento 3: 50 H₂Cit⁻ + y OH⁻ --[③ y/(50 − y) = 10^0,23]--> y = 31,5 mmol --[④ (50 + 31,5) ÷ 2,0 M]--> !40,7 mL de NaOH
+Momento 4: Na⁺ 81,5 + H₂Cit⁻ 18,5 + HCit²⁻ 31,5 --[⑤ ÷ 540,7 mL]--> 0,243 M --[⑥ × R·T]--> !Π = 5,9 atm
 ]]
 
-**① Primer H:** 50 mmol de NaOH → 50 mmol de H₂C₆H₅O₇⁻.
+#### 🧪 Momento 1 · El ácido cítrico solo
 
-**② Segundo H** (base = HC₆H₅O₇²⁻, ácido = H₂C₆H₅O₇⁻)
+[[IMG img/t10_P10-28_L2.svg 100%]]
 
-$$\dfrac{y}{50 - y} = 10^{5{,}00-4{,}77} = 1{,}698 \Rightarrow y = \dfrac{1{,}698\cdot50}{2{,}698} = 31{,}5\ \text{mmol}$$
+**① Los mmol de partida:** 500,0 mL · 0,100 M = **50 mmol de H₃Cit**.
 
-**Despeje** (molde 1 del Paso 3, y = r·n/(1 + r)): r = 1,698 → 1,698 · 50 = 84,9 → 84,9/2,698 = **31,5 mmol**. Comprobación: 31,5/18,5 = 1,70 ✓
+Así, con todos sus H puestos, el vaso es muy ácido (pH ≈ 2,08: no lo piden, sale con la tabla del ácido débil del P10-1, porque 0,100 > 100·Ka1). Quiero 5,00: hay que **SUBIR** el pH → por eso echo **NaOH**.
 
-**③ NaOH total:** 50 + 31,5 = 81,5 mmol → /2,0 M = **40,7 mL**. Volumen final: 540,7 mL.
+#### 🧪 Momento 2 · Los primeros 50 mmol de NaOH: fuera el 1.er H
 
-**④ Π:** [Na⁺] = 81,5/540,7 = 0,151 M; [H₂C₆H₅O₇⁻] = 18,5/540,7 = 0,034 M; [HC₆H₅O₇²⁻] = 31,5/540,7 = 0,058 M. Total 0,243 M (R = 0,08206 atm·L/(mol·K), la constante de los gases):
+[[IMG img/t10_P10-28_L3.svg 100%]]
 
-$$\Pi = 0{,}243\cdot0{,}08206\cdot298{,}15 = 5{,}9\ \text{atm}$$
+**② Qué hace la NaOH:**
+1. Se rompe **entera**: NaOH → Na⁺ + OH⁻.
+2. El OH⁻ es una base fuerte: le **arranca un H** a quien se lo dé más fácil. ¿Quién lo da más fácil? El que tiene el pKa **más pequeño** (el ácido más fuerte): el **H₃Cit** (pKa1 = 3,15). Por eso los OH⁻ van primero a por el **1.er H de todos los H₃Cit**:
 
-RESULTADO: **40,7 mL de NaOH 2,0 M · Π = 5,9 atm**
+**Reacción** H₃Cit + OH⁻ → H₂Cit⁻ + H₂O
+
+3. El Na⁺ no hace nada (pero cuenta para la Π).
+
+| | H₃Cit | OH⁻ (de la NaOH) | H₂Cit⁻ |
+|---|---|---|---|
+| Antes (mmol) | 50 | 50 | 0 |
+| Reacciona | −50 | −50 | +50 |
+| **Después** | **0** | **0** | **50** |
+
+Para esto hacen falta **50 mmol de OH⁻** = 50 / 2,0 M = **25 mL** de NaOH.
+
+**¿Ya estoy en 5,00?** No. Ahora todo es H₂Cit⁻, que está **en medio** de la fila (puede dar un H y coger un H): es un **anfótero**, como el HCO₃⁻ del P10-27. Su pH es la media de los pKa que lo rodean: (3,15 + 4,77)/2 = **3,96**. Todavía falta subir hasta 5,00 → sigo echando NaOH.
+
+#### 🧪 Momento 3 · y mmol más de NaOH: fuera el 2.º H (a unos pocos)
+
+[[IMG img/t10_P10-28_L4.svg 100%]]
+
+**③ Ahora el OH⁻ va a por el 2.º H.** Ya no queda H₃Cit, así que le quita el H al H₂Cit⁻:
+
+**Reacción** H₂Cit⁻ + OH⁻ → HCit²⁻ + H₂O
+
+Lo que echo de más lo llamo **y mmol**:
+
+| | H₂Cit⁻ | OH⁻ (de la NaOH) | HCit²⁻ |
+|---|---|---|---|
+| Antes (mmol) | 50 | y | 0 |
+| Reacciona | −y | −y | +y |
+| **Después** | **50 − y** | **0** | **y** |
+
+Me quedan H₂Cit⁻ (ácido) y HCit²⁻ (base) juntos: **un tampón** de la pareja del 2.º H → **Henderson-Hasselbalch con el pKa2**. Arriba la base (HCit²⁻, y), abajo el ácido (H₂Cit⁻, 50 − y):
+
+$$5{,}00 = 4{,}77 + \log\dfrac{y}{50 - y}$$
+
+Despejo la y paso a paso (molde 1 del Paso 3):
+1. Paso el 4,77 restando: log[y/(50 − y)] = 5,00 − 4,77 = **0,23**.
+2. Quito el log: y/(50 − y) = 10⁰·²³ = **1,698**.
+3. El (50 − y) de abajo lo paso multiplicando: y = 1,698·(50 − y) = 1,698·50 − 1,698·y = **84,9 − 1,698·y**.
+4. Junto las y a la izquierda: sumo 1,698·y → y + 1,698·y = 84,9 → **2,698·y = 84,9**.
+5. Paso el 2,698 dividiendo: y = 84,9 / 2,698 = **31,5 mmol**.
+
+**Compruebo:** HCit²⁻ = **31,5 mmol**; quedan 50 − 31,5 = **18,5 mmol de H₂Cit⁻**. 31,5 / 18,5 = 1,70 → log 1,70 = 0,23 → pH = 4,77 + 0,23 = **5,00** ✔.
+
+**¿Tiene sentido?** pH 5,00 es un poco **más** que el pKa2 (4,77) → tiene que haber un poco **más de base** (31,5) que de ácido (18,5) ✔.
+
+**④ Los mL de NaOH.** Ojo, la NaOH ha trabajado **dos veces**: 50 mmol para el 1.er H (Momento 2) + 31,5 mmol para el 2.º (Momento 3):
+
+$$n_{\text{NaOH}} = 50 + 31{,}5 = 81{,}5\ \text{mmol} \quad\Rightarrow\quad V = \dfrac{81{,}5\ \text{mmol}}{2{,}0\ \text{M}} = 40{,}7\ \text{mL}$$
+
+(25 mL del Momento 2 + 15,7 mL del Momento 3.)
+
+#### 🧪 Momento 4 · La Π del vaso final
+
+[[IMG img/t10_P10-28_L5.svg 100%]]
+
+**⑤ El volumen final:** 500,0 + 40,7 = **540,7 mL**. Lo que hay disuelto (como pide el profesor, solo lo importante):
+- **Na⁺: 81,5 mmol** (uno por cada NaOH) → 81,5 / 540,7 = **0,151 M**.
+- **H₂Cit⁻: 18,5 mmol** → 18,5 / 540,7 = **0,034 M**.
+- **HCit²⁻: 31,5 mmol** → 31,5 / 540,7 = **0,058 M**.
+
+Sumo: 0,151 + 0,034 + 0,058 = **0,243 M**.
+
+¿Y el H₃Cit y el Cit³⁻? Salen muy poquito (⚠️ cálculo mío, con la Ka1 y la Ka3 como en el P10-17: ≈ 0,26 y ≈ 1,3 mmol; con ellos la Π subiría a ≈ 6,0 atm). El profesor los desprecia («resto despreciable»).
+
+**⑥ La Π** (R = 0,08206 atm·L/(mol·K), T = 25 + 273,15 = 298,15 K):
+
+$$\Pi = c\cdot R\cdot T = 0{,}243\cdot0{,}08206\cdot298{,}15 = 5{,}95 \approx 5{,}9\ \text{atm}$$
+
+RESULTADO: **40,7 mL de NaOH 2,0 M · [Na⁺] = 0,151 M, [H₂Cit⁻] = 0,034 M, [HCit²⁻] = 0,058 M · Π ≈ 5,9 atm**
 
 **Lo que tienes que llevarte:**
 - **Poliprótico:** para llegar a un par, **primero se quitan enteros los H anteriores**. NaOH total = n (por cada H completo) + y.
+- **El 2.º H no empieza hasta que se acaba el 1.º:** la base fuerte quita primero, entero, el H más fácil (pKa más pequeño); solo después va a por el siguiente. Por eso la NaOH total suma los dos trabajos.
 
 ##### P10-29 · 2ª convocatoria, 7 de julio de 2023 (ej. 3) · NaH₂PO₄ + Na₂HPO₄ llevado a pH 7,0, y su Π
 
