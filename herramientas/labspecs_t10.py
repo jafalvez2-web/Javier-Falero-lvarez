@@ -963,6 +963,75 @@ D['P10-11_L4'] = L11_4
 D['P10-11_pi'] = L11_pi
 
 
+# ------------------------------------------------------------------ P10-12 en escenas de laboratorio
+C_TEA, C_TEAH = AZ, NA
+TEA, TEAH = '(CH₃CH₂)₃N', '(CH₃CH₂)₃NH⁺'
+
+
+def _el(x, y, s, col, fs=10):
+    """Bolita alargada para fórmulas largas."""
+    rx = 6 + 3.1 * len(s) * fs / 10
+    return (f"<ellipse cx='{x}' cy='{y}' rx='{rx:.1f}' ry='13' fill='white' stroke='{col}' stroke-width='2'/>"
+            + t(x, y + 4, s, fs, 'bold', col))
+
+
+def L12_1():
+    o = [_cab(1, 'Botella 1 · Trietilamina (CH₃CH₂)₃N 0,230 M sola', AZ)]
+    o.append(vaso(150, 240, 120, 120, 'agua', .6))
+    o.append(_phmetro(18, 52, '12,06', 178, 228, AZ))
+    o.append(t(150, 258, 'el pH-metro marca 12,06', 10.5, 'bold', '#333'))
+    cx, cy, r = 470, 152, 95
+    o.append(_lupa(cx, cy, r, (205, 190)))
+    for (dx, dy) in ((-30, -62), (36, -46), (-52, 62), (42, 62)):
+        o.append(_el(cx + dx, cy + dy, TEA, C_TEA, 8.5))
+    o.append(_m(cx - 52, cy + 6, 'H₂O', C_H2O, 17) + _el(cx + 30, cy + 6, TEA, C_TEA, 8.5))
+    o.append(_pasa_h(cx - 52, cy, cx + 22, cy))
+    o.append(t(cx - 52, cy + 38, '→ OH⁻', 11, 'bold', C_OH) + t(cx + 30, cy + 38, f'→ {TEA[:-1]}NH⁺', 10, 'bold', C_TEAH))
+    o.append(_txt(585, 62, ['Es una BASE débil', '(como el NH₃):', 'le quita un H', 'al agua'], AZ, 10.5))
+    o.append(_txt(585, 140, ['El agua queda', 'como OH⁻', '→ BÁSICO', '(solo 1 de cada 20)'], C_OH, 10.5))
+    return fig(272, ''.join(o))
+
+
+def L12_2():
+    o = [_cab(2, 'Botella 2 · Cloruro de trietilamonio (CH₃CH₂)₃NH⁺Cl⁻ 0,360 M solo', NA)]
+    o.append(vaso(150, 240, 120, 120, 'agua', .6))
+    o.append(_phmetro(18, 52, '5,61', 178, 228, NA))
+    o.append(t(150, 258, 'el pH-metro marca 5,61', 10.5, 'bold', '#333'))
+    cx, cy, r = 470, 152, 95
+    o.append(_lupa(cx, cy, r, (205, 190)))
+    for (dx, dy) in ((-30, -62), (40, -46), (-45, 64)):
+        o.append(_el(cx + dx, cy + dy, TEAH, C_TEAH, 8))
+    for (dx, dy) in ((-78, -20), (25, 72)):
+        o.append(_m(cx + dx, cy + dy, 'Cl⁻', C_CL, 12))
+    o.append(_el(cx - 20, cy + 6, TEAH, C_TEAH, 8) + _m(cx + 55, cy + 2, 'H₂O', C_H2O, 16))
+    o.append(_pasa_h(cx - 10, cy, cx + 50, cy - 2))
+    o.append(t(cx - 20, cy + 36, f'→ {TEA}', 10, 'bold', C_TEA) + t(cx + 58, cy + 30, '→ H₃O⁺', 10.5, 'bold', RO))
+    o.append(_txt(585, 62, ['La sal se rompe:', '→ (CH₃CH₂)₃NH⁺', '+ Cl⁻ (no hace nada)'], NA, 10.5))
+    o.append(_txt(585, 128, ['El (CH₃CH₂)₃NH⁺ es', 'un ÁCIDO débil: da', 'su H al agua →', 'H₃O⁺ → ÁCIDO', '(poquísimo)'], RO, 10.5))
+    return fig(272, ''.join(o))
+
+
+def L12_3():
+    o = [_cab(3, 'Vaso 3 · Mezclo 103 mL de la botella 1 con 397 mL de la botella 2 (500 mL)', MO)]
+    o.append(_botella(40, 240, '1', '(CH₃CH₂)₃N|0,230 M', C_TEA) + _botella(110, 240, '2', '(CH₃CH₂)₃NH⁺|0,360 M', C_TEAH))
+    o.append(_vierte(40, 140, 200, 150, '103 mL', C_TEA) + _vierte(110, 140, 215, 165, '397 mL', C_TEAH))
+    o.append(vaso(225, 250, 110, 105, 'agua', .75))
+    o.append(t(225, 266, '500 mL · pH 10,00', 10.5, 'bold', '#333'))
+    cx, cy, r = 580, 150, 95
+    o.append(_lupa(cx, cy, r, (275, 200)))
+    for (dx, dy) in ((-35, -60), (35, -60), (-50, -15), (30, -15), (-45, 30), (35, 30)):
+        o.append(_el(cx + dx, cy + dy, TEAH, C_TEAH, 7.5))
+    o.append(_el(cx, cy + 70, TEA, C_TEA, 7.5))
+    o.append(_txt(300, 62, ['23,7 mmol (CH₃CH₂)₃N', '142,9 mmol (CH₃CH₂)₃NH⁺', '→ 1 de base por cada 6', 'de ácido'], MO, 10.5))
+    o.append(_txt(300, 140, ['No reaccionan:', 'son pareja → TAMPÓN', 'más ácido que base', '→ pH < pKa (10,78)'], VE, 10.5))
+    return fig(276, ''.join(o))
+
+
+D['P10-12_L1'] = L12_1
+D['P10-12_L2'] = L12_2
+D['P10-12_L3'] = L12_3
+
+
 
 D['P10-11'] = P([('Grupo 1: A + B + agua', [('H₂PO₄⁻', 4, 'r'), ('HPO₄²⁻', 5, 'r'), ('Na⁺', 10, 'e')], ['55 + 70 mmol en 500 mL', 'pH 7,30 · Π 15,7 atm']),
                  ('Grupo 2: B + HCl', [('HPO₄²⁻', 9, 'r'), ('H₃O⁺', 4, 'x'), ('Cl⁻', 4, 'e'), ('Na⁺', 9, 'e')], ['125 mmol HPO₄²⁻', '+ 55 mmol HCl']),

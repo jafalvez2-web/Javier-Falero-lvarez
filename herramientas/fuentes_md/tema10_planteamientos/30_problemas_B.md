@@ -570,29 +570,39 @@ RESULTADO: **Grupo 1: pH = 7,30 y 0,250 M de tampón · Grupo 2: 357 mL de B + 2
 
 ### Los detalles del enunciado
 
-- **«trietilamina 0,230 M»**: (CH₃CH₂)₃N, una **base débil** como el NH₃ ((CH₃CH₂)₃N).
-- **«cloruro de trietilamonio 0,360 M»**: su sal: (CH₃CH₂)₃NH⁺Cl⁻ → (CH₃CH₂)₃NH⁺ es su **ácido conjugado** (ácido débil).
-- **«pKb = 3,22»**: de la (CH₃CH₂)₃N. Para el (CH₃CH₂)₃NH⁺: pKa = 14 − 3,22 = **10,78**.
-- **«qué volúmenes hay que mezclar para obtener 0,500 L de pH 10,00»**: dos incógnitas (el volumen de (CH₃CH₂)₃N y el de (CH₃CH₂)₃NH⁺) y dos ecuaciones (el pH y V₁ + V₂ = 500 mL).
+- **«dos botellas de 2,00 L: una con trietilamina 0,230 M»**: la trietilamina es (CH₃CH₂)₃N. Es una **base débil**, de la misma familia que el NH₃: tres grupos CH₃CH₂ pegados a un N. Igual que el NH₃, puede coger un H con el N.
+- **«otra con cloruro de trietilamonio 0,360 M»**: es (CH₃CH₂)₃NH⁺Cl⁻, una **sal**. Es la trietilamina que ya ha cogido su H, (CH₃CH₂)₃NH⁺, acompañada de un Cl⁻. El (CH₃CH₂)₃NH⁺ es su **pareja** (el ácido conjugado): puede volver a soltar ese H.
+- **«Calcula el pH de cada una»**: dos problemas del Tipo A, uno con una base débil sola y otro con un ácido débil solo.
+- **«qué volúmenes hay que mezclar para obtener 0,500 L de pH 10,00»**: mezclo las dos y tengo un **tampón**. Hay dos cosas que no sé: cuántos mL tomo de cada botella.
+- **«pKb = 3,22»**: es de la trietilamina, la base.
 
-**Datos:** (CH₃CH₂)₃N 0,230 M · (CH₃CH₂)₃NH⁺ 0,360 M · pKb = 3,22 · V = 500 mL · pH = 10,00. **Me piden:** pH de cada una y los volúmenes.
+**Datos:** (CH₃CH₂)₃N 0,230 M · (CH₃CH₂)₃NH⁺Cl⁻ 0,360 M · pKb = 3,22 · V = 500 mL · pH = 10,00. **Me piden:** el pH de cada botella y los volúmenes de la mezcla.
 
-**¿Qué pasa? Momento a momento:**
-- **(CH₃CH₂)₃N sola:** base débil (Kb = 6,0·10⁻⁴, bastante grande: segundo grado).
-- **(CH₃CH₂)₃NH⁺ solo:** ácido débil muy débil (Ka = 1,66·10⁻¹¹).
-- **Mezcla:** no reaccionan → tampón (CH₃CH₂)₃N/(CH₃CH₂)₃NH⁺ con pKa 10,78. Como quiero pH 10 (< pKa), necesito **más ácido** ((CH₃CH₂)₃NH⁺) que base.
+**Antes de nada: son TRES vasos distintos.** Cada uno es un problema pequeño:
 
-**Lo que vamos a hacer:** pH de la (CH₃CH₂)₃N (①) y del (CH₃CH₂)₃NH⁺ (②). Cociente para pH 10 (③). Planteo y resuelvo los volúmenes (④).
+| Vaso | Qué tiene | Qué me piden |
+|---|---|---|
+| **Botella 1** | solo (CH₃CH₂)₃N 0,230 M | su pH |
+| **Botella 2** | solo (CH₃CH₂)₃NH⁺Cl⁻ 0,360 M | su pH |
+| **Vaso 3** | un poco de cada botella, 500 mL en total | cuántos mL de cada una para pH 10,00 |
+
+**Lo que vamos a hacer:** Botella 1: la Kb (①), la tabla y el OH⁻ (②), el pH (③). Botella 2: la sal se rompe (④), la Ka del (CH₃CH₂)₃NH⁺ (⑤), la tabla y el pH (⑥). Vaso 3: el cociente que da pH 10 (⑦), las dos ecuaciones (⑧) y los volúmenes (⑨).
 
 [[PLAN
-(CH₃CH₂)₃N 0,230 M --[① x²/(0,230 − x) = Kb]--> !pH 12,06
-(CH₃CH₂)₃NH⁺ 0,360 M --[② x = √(Ka·c), Ka = Kw/Kb]--> !pH 5,61
-pH 10 --[③ 10^(10 − 10,78)]--> (CH₃CH₂)₃N/(CH₃CH₂)₃NH⁺ = 0,166 --[④ 0,230·V₁ = 0,166·0,360·V₂ ; V₁ + V₂ = 500]--> !volúmenes
+Botella 1: (CH₃CH₂)₃N 0,230 M --[① Kb = 10^−3,22 · ② tabla con x]--> [OH⁻] = 0,0115 M --[③ pOH → pH]--> !pH 12,06
+Botella 2: (CH₃CH₂)₃NH⁺ 0,360 M --[⑤ pKa = 14 − 3,22 · ⑥ tabla con x]--> [H₃O⁺] = 2,44·10⁻⁶ M --[pH = −log]--> !pH 5,61
+Vaso 3: pH 10,00 --[⑦ 10^(10,00 − 10,78)]--> base/ácido = 0,166 --[⑧ ⑨ dos ecuaciones]--> !103 mL + 397 mL
 ]]
 
-**① (CH₃CH₂)₃N** (Kb = 10⁻³·²² = 6,03·10⁻⁴; 100·Kb = 0,060, no es mucho menor que 0,230: segundo grado, como en el Paso 2 del Tipo A)
+#### 🧪 Botella 1 · La trietilamina sola
 
-Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
+[[IMG img/t10_P10-12_L1.svg 100%]]
+
+**① Su Kb.** Me dan el pKb, y la Kb es 10 elevado a menos el pKb:
+
+$$K_b = 10^{-3{,}22} = 6{,}03\cdot 10^{-4}$$
+
+**② Qué hace en el agua, con la tabla** (como el profesor en el Ejercicio 10.3, que es una base). La (CH₃CH₂)₃N le quita un H al agua, y el agua se queda como OH⁻:
 
 **Reacción** (CH₃CH₂)₃N + H₂O ⇌ (CH₃CH₂)₃NH⁺ + OH⁻
 
@@ -602,17 +612,41 @@ Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
 | Cambio | −x | +x | +x |
 | **Equilibrio** | **0,230 − x** | **x** | **x** |
 
-$$K_b = \dfrac{[\text{(CH}_{3}\text{CH}_{2}\text{)}_{3}\text{NH}^{+}]\cdot[\text{OH}^{-}]}{[\text{(CH}_{3}\text{CH}_{2}\text{)}_{3}\text{N}]} = \dfrac{x\cdot x}{0{,}230 - x}$$
+$$K_b = \dfrac{[(\text{CH}_3\text{CH}_2)_3\text{NH}^+]\cdot[\text{OH}^-]}{[(\text{CH}_3\text{CH}_2)_3\text{N}]} = \dfrac{x\cdot x}{0{,}230 - x} = 6{,}03\cdot 10^{-4}$$
 
-**¿Puedo quitar la x de «0,230 − x»?** No. 100·Kb = 0,0603 no es mucho menor que c = 0,230: se rompe bastante y la x no se puede despreciar. Me quedo con la ecuación entera: paso el (0,230 − x) multiplicando, x² = Kb·(0,230 − x) = Kb·0,230 − Kb·x, y lo paso todo a un lado: x² + Kb·x − Kb·0,230 = 0. Es de 2.º grado (a = 1, b = Kb, y el número suelto −Kb·0,230); con la fórmula x = [−b + √(b² − 4·a·(número suelto))]/2 (me quedo con el +, porque con el − la x saldría negativa):
+**¿Quito la x de «0,230 − x»?** La regla del profesor dice que se puede si c > 100·Kb: 100 · 6,03·10⁻⁴ = 0,0603, y 0,230 es mayor. Pero el profesor da **pH 12,06**, que es lo que sale **sin quitarla**. Si la quitas sale 12,07. Así que la dejo, para que te salga su número. Resuelvo la ecuación entera:
 
-$$x = \dfrac{-6{,}03\cdot10^{-4} + \sqrt{(6{,}03\cdot10^{-4})^2 + 4\cdot6{,}03\cdot10^{-4}\cdot0{,}230}}{2} = 0{,}0115\ \text{M de OH}^- \Rightarrow \text{pOH} = 1{,}94 \quad \text{pH} = 12{,}06$$
+1. Paso el (0,230 − x) multiplicando: x² = 6,03·10⁻⁴ · (0,230 − x).
+2. Reparto: x² = 6,03·10⁻⁴ · 0,230 − 6,03·10⁻⁴ · x = 1,387·10⁻⁴ − 6,03·10⁻⁴·x.
+3. Lo paso todo a la izquierda: x² + 6,03·10⁻⁴·x − 1,387·10⁻⁴ = 0. Es de 2.º grado, con a = 1, b = 6,03·10⁻⁴ y c = −1,387·10⁻⁴.
+4. Fórmula: x = [−b + √(b² − 4·a·c)] / (2·a). Me quedo con el +, porque con el − la x saldría negativa:
+   - b² = (6,03·10⁻⁴)² = 3,64·10⁻⁷
+   - −4·a·c = −4 · 1 · (−1,387·10⁻⁴) = +5,548·10⁻⁴
+   - b² − 4·a·c = 3,64·10⁻⁷ + 5,548·10⁻⁴ = 5,552·10⁻⁴, y su raíz es 0,02356
 
-Ojo: aquí la x es el **[OH⁻]** (la reacción suelta OH⁻), así que primero sale el pOH = −log x, y luego pH = 14 − pOH.
+$$x = \dfrac{-6{,}03\cdot 10^{-4} + 0{,}02356}{2} = \dfrac{0{,}02296}{2} = 0{,}0115\ \text{M} = [\text{OH}^-]$$
 
-**② (CH₃CH₂)₃NH⁺** (Ka = 10⁻¹⁰·⁷⁸ = 1,66·10⁻¹¹; atajo)
+**③ El pH.** La x es el **OH⁻**, así que primero saco el pOH y luego le resto a 14:
 
-Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
+$$\text{pOH} = -\log(0{,}0115) = 1{,}94 \qquad \text{pH} = 14 - 1{,}94 = 12{,}06$$
+
+**¿Tiene sentido?** Es una base, así que el pH tiene que ser mayor que 7 ✔. Se ha roto 0,0115/0,230 = 0,05, el 5 %: **1 de cada 20** moléculas, como en el dibujo.
+
+#### 🧪 Botella 2 · El cloruro de trietilamonio solo (otro vaso, empiezo de cero)
+
+[[IMG img/t10_P10-12_L2.svg 100%]]
+
+**④ La sal se rompe entera** (→):
+
+**Reacción** (CH₃CH₂)₃NH⁺Cl⁻ → (CH₃CH₂)₃NH⁺ + Cl⁻
+
+Queda **0,360 M de (CH₃CH₂)₃NH⁺** y 0,360 M de Cl⁻. El Cl⁻ viene del HCl, que es fuerte, así que no hace nada (Paso 4 del Tipo A).
+
+**⑤ La Ka del (CH₃CH₂)₃NH⁺.** El (CH₃CH₂)₃NH⁺ es un ácido: suelta su H. Pero el enunciado solo me da el pKb de su pareja. Las dos están unidas por pKa + pKb = 14 (Paso 4 del Tipo A):
+
+$$\text{p}K_a = 14 - \text{p}K_b = 14 - 3{,}22 = 10{,}78 \qquad K_a = 10^{-10{,}78} = 1{,}66\cdot 10^{-11}$$
+
+**⑥ Qué hace en el agua, con la tabla** (como el profesor en el Ejercicio 10.1, que es un ácido):
 
 **Reacción** (CH₃CH₂)₃NH⁺ + H₂O ⇌ (CH₃CH₂)₃N + H₃O⁺
 
@@ -622,32 +656,60 @@ Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
 | Cambio | −x | +x | +x |
 | **Equilibrio** | **0,360 − x** | **x** | **x** |
 
-$$K_a = \dfrac{[\text{(CH}_{3}\text{CH}_{2}\text{)}_{3}\text{N}]\cdot[\text{H}_{3}\text{O}^{+}]}{[\text{(CH}_{3}\text{CH}_{2}\text{)}_{3}\text{NH}^{+}]} = \dfrac{x\cdot x}{0{,}360 - x}$$
+$$K_a = \dfrac{x\cdot x}{0{,}360 - x} = 1{,}66\cdot 10^{-11}$$
 
-**¿Puedo quitar la x de «0,360 − x»?** Sí: c = 0,360 es mucho mayor que 100·Ka = 1,66·10⁻⁹. Eso quiere decir que se rompe muy poco, así que x es tan pequeña al lado de 0,360 que restarla no cambia nada: 0,360 − x ≈ 0,360. Queda Ka = x²/0,360 → paso el 0,360 multiplicando: x² = Ka·0,360 → raíz: x = √(Ka·0,360):
+**¿Quito la x?** Sí, y sin dudas: 100·Ka = 1,66·10⁻⁹, muchísimo menor que 0,360. Se rompe tan poco que 0,360 − x ≈ 0,360. Queda x²/0,360 = 1,66·10⁻¹¹. Paso el 0,360 multiplicando y hago la raíz:
 
-$$x = \sqrt{1{,}66\cdot10^{-11}\cdot0{,}360} = 2{,}44\cdot 10^{-6}\ \text{M} \quad\Rightarrow\quad \text{pH} = 5{,}61$$
+$$x^2 = 1{,}66\cdot 10^{-11}\cdot 0{,}360 = 5{,}98\cdot 10^{-12} \;\Rightarrow\; x = \sqrt{5{,}98\cdot 10^{-12}} = 2{,}44\cdot 10^{-6}\ \text{M} = [\text{H}_3\text{O}^+]$$
 
-La x es el **[H₃O⁺]**, así que pH = −log x.
+$$\text{pH} = -\log(2{,}44\cdot 10^{-6}) = 5{,}61$$
 
-**③ El cociente para pH 10** (base = (CH₃CH₂)₃N, ácido = (CH₃CH₂)₃NH⁺)
+**¿Tiene sentido?** Es un ácido, así que el pH tiene que ser menor que 7 ✔. Pero es muy débil (Ka de 10⁻¹¹), por eso el pH solo baja hasta 5,6.
 
-$$\dfrac{n_{(\text{CH}_3\text{CH}_2)_3\text{N}}}{n_{(\text{CH}_3\text{CH}_2)_3\text{NH}^+}} = 10^{\,10{,}00 - 10{,}78} = 0{,}166$$
+#### 🧪 Vaso 3 · La mezcla de pH 10,00
 
-**④ Los volúmenes** (V₁ = (CH₃CH₂)₃N, V₂ = (CH₃CH₂)₃NH⁺, en mL)
+[[IMG img/t10_P10-12_L3.svg 100%]]
 
-Herramienta 3, paso a paso:
-1. La del pH: 0,230·V₁ / (0,360·V₂) = 0,166. Paso el 0,360·V₂ arriba multiplicando: 0,230·V₁ = 0,166 · 0,360·V₂ = 0,0598·V₂.
-2. Divido entre 0,230: V₁ = (0,0598/0,230)·V₂ = **0,260·V₂**.
-3. La del volumen: V₁ + V₂ = 500 → 0,260·V₂ + 1·V₂ = **1,260·V₂** = 500 → V₂ = 500/1,260 = **397 mL**.
-4. V₁ = 500 − 397 = **103 mL**.
-5. **Comprobación:** 0,230 · 103 = 23,7 mmol de (CH₃CH₂)₃N; 0,360 · 397 = 142,9 mmol de (CH₃CH₂)₃NH⁺ → pH = 10,78 + log (23,7/142,9) = 10,78 − 0,78 = 10,00 ✓
+**¿Qué pasa al mezclar las dos botellas?** La (CH₃CH₂)₃N y el (CH₃CH₂)₃NH⁺ son la **misma pareja**: se diferencian en un H. Así que **no reaccionan** (Paso 1 del Tipo B). Si tengo mucho de las dos a la vez, es un **tampón**, y su pH lo da Henderson-Hasselbalch, directo, como el profesor en el 10.7.
 
-RESULTADO: **pH((CH₃CH₂)₃N) = 12,06 · pH((CH₃CH₂)₃NH⁺) = 5,61 · 103 mL de (CH₃CH₂)₃N + 397 mL de (CH₃CH₂)₃NH⁺**
+**⑦ El cociente que necesito para pH 10,00** (Paso 4 del Tipo B).
+- **¿Qué pKa?** El de la pareja: pKa = 10,78, el del (CH₃CH₂)₃NH⁺ (lo saqué en ⑤). ¡Ojo!, no el pKb: en Henderson-Hasselbalch siempre va un pKa.
+- **¿Quién va arriba?** La que **no tiene** el H, que es la base (CH₃CH₂)₃N. Abajo va la que sí lo tiene, el ácido (CH₃CH₂)₃NH⁺.
+
+$$10{,}00 = 10{,}78 + \log\dfrac{n_{(\text{CH}_3\text{CH}_2)_3\text{N}}}{n_{(\text{CH}_3\text{CH}_2)_3\text{NH}^+}}$$
+
+Despejo el cociente:
+1. Resto 10,78 a los dos lados: 10,00 − 10,78 = **−0,78** = log(cociente).
+2. Quito el log, poniendo «10 elevado a» a los dos lados: cociente = 10⁻⁰·⁷⁸ = **0,166**.
+
+Es decir: por cada **1** mmol de (CH₃CH₂)₃NH⁺ tiene que haber **0,166** mmol de (CH₃CH₂)₃N. Que es lo mismo que **1 de base por cada 6 de ácido** (1/0,166 = 6,0). **¿Tiene sentido?** Quiero pH 10,00, que está **por debajo** del pKa (10,78), así que necesito **más ácido que base** ✔.
+
+**⑧ Las dos ecuaciones.** Llamo **V₁** a los mL de la botella 1 (la base) y **V₂** a los mL de la botella 2 (el ácido). mL × M = mmol:
+- mmol de (CH₃CH₂)₃N = 0,230 · V₁
+- mmol de (CH₃CH₂)₃NH⁺ = 0,360 · V₂
+
+Tengo dos cosas que no sé, así que necesito dos ecuaciones:
+- **Ecuación del pH** (la de ⑦): 0,230·V₁ / (0,360·V₂) = 0,166
+- **Ecuación del volumen:** V₁ + V₂ = 500
+
+**⑨ Las resuelvo paso a paso** (Herramienta 3 de «Antes de los problemas»):
+1. En la del pH, paso el (0,360·V₂) al otro lado multiplicando: 0,230·V₁ = 0,166 · 0,360 · V₂ = **0,0598·V₂**.
+2. Divido entre 0,230 para dejar V₁ sola: V₁ = (0,0598 / 0,230)·V₂ = **0,260·V₂**. O sea, V₁ es algo más de la cuarta parte de V₂.
+3. Meto eso en la del volumen. Donde pone V₁, escribo 0,260·V₂: 0,260·V₂ + V₂ = 500.
+4. Saco V₂ factor común: (0,260 + 1)·V₂ = **1,260·V₂ = 500**.
+5. Divido entre 1,260: V₂ = 500 / 1,260 = **397 mL** de cloruro de trietilamonio.
+6. Y V₁ = 500 − 397 = **103 mL** de trietilamina.
+
+**Compruebo:**
+- mmol de base: 0,230 · 103 = 23,7. mmol de ácido: 0,360 · 397 = 142,9.
+- pH = 10,78 + log(23,7 / 142,9) = 10,78 + log(0,166) = 10,78 − 0,78 = **10,00** ✔.
+
+RESULTADO: **pH de la trietilamina = 12,06 · pH del cloruro de trietilamonio = 5,61 · se mezclan 103 mL de trietilamina con 397 mL de cloruro de trietilamonio**
 
 **Lo que tienes que llevarte:**
 - **Base débil: el pKa del tampón es 14 − pKb.** Con él, la base ((CH₃CH₂)₃N) va **arriba** del log.
 - **Volúmenes:** ecuación del pH + ecuación del volumen total.
+- **Tres vasos, tres problemas:** base sola (tabla con Kb → OH⁻), ácido solo (tabla con Ka = 10^−(14 − pKb) → H₃O⁺), mezcla (Henderson-Hasselbalch).
 
 ##### P10-13 · 3ª convocatoria, 3 de diciembre de 2018 (ej. 5) · Ácido succínico, hidrogenosuccinato y su mezcla
 
