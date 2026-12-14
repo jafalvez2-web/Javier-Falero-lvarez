@@ -2336,6 +2336,23 @@ def L45_2():
 
 D['P10-45_L1'] = L45_1
 D['P10-45_L2'] = L45_2
+def L46_1():
+    return _esc_debil(1, 'Momento 1 · 1,035 g de NH₄Cl disueltos en 0,500 L de agua (apartado a)', NA, '5,34', '19,35 mmol de NH₄⁺ · pH 5,34',
+                      ('NH₄⁺', C_NH4), True, ('NH₃', C_NH3), ('H₃O⁺', C_H3O), [('Cl⁻', C_CL)],
+                      ['Ácido débil:', 'unos poquísimos NH₄⁺', 'dan su H al agua', '(⇌, con la Ka)'],
+                      ['x = 4,61·10⁻⁶ M', 'de H₃O⁺', '→ pH 5,34'])
+
+
+def L46_2():
+    return _esc_echo(2, 'Momento 2 · Echo 13,9 mL de NaOH 0,4951 M (6,86 mmol de OH⁻)', AZ, False, 'NaOH|0,4951 M', '13,9 mL', '9,00', 'pH 5,34 → 9,00',
+                     ('NH₄⁺', C_NH4), ('OH⁻', C_OH), ('NH₃', C_NH3), ('H₂O', C_H2O),
+                     (('NH₄⁺', C_NH4), ('NH₃', C_NH3)), ('Na⁺', C_NA),
+                     ['Cada OH⁻ le quita', 'el H a un NH₄⁺', '(→, del todo)'],
+                     ['Se forman 6,86 NH₃ y', 'quedan 12,49 NH₄⁺', '→ TAMPÓN, pH 9,00'])
+
+
+D['P10-46_L1'] = L46_1
+D['P10-46_L2'] = L46_2
 
 
 

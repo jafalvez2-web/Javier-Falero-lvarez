@@ -793,25 +793,39 @@ RESULTADO: **106 mL de HCl 0,200 M**
 
 ### Los detalles del enunciado
 
-- **«1,035 g de cloruro de amonio… 0,500 L»**: 1,035/53,49 = **19,35 mmol** → 0,0387 M.
-- **«NaOH 0,4951 M… pH 9,00»**: como el P10-44.
+- **«Se toman 1,035 g de cloruro de amonio y se disuelven en 0,500 L de agua»**: el cloruro de amonio es NH₄Cl; se rompe entero: NH₄Cl → **NH₄⁺** + Cl⁻. El NH₄⁺ es un **ácido débil** (el ácido de la pareja NH₄⁺/NH₃).
+- **«a) Calcula el pH de la disolución resultante»**: el NH₄⁺ solo → tabla con x (como el P10-42 a).
+- **«b) Calcula cuántos mL de NaOH 0,4951 M hay que añadir a la disolución para tener una disolución tampón de pH 9,00»**: la NaOH fabrica NH₃ (como el P10-44).
+- **«pKb(NH₃) = 4,74»**: pKa(NH₄⁺) = 14 − 4,74 = **9,26** → Ka = 10⁻⁹·²⁶ = **5,5·10⁻¹⁰**.
+- **«M(NH₄Cl) = 53,49 g/mol»**: para pasar gramos a mmol.
 
-**Datos:** 19,35 mmol NH₄⁺ en 500 mL · pKa 9,26 · NaOH 0,4951 M. **Me piden:** pH y mL de NaOH.
+**Datos:** 1,035 g NH₄Cl · 500 mL · NaOH 0,4951 M · pH 9,00 · pKa 9,26. **Me piden:** a) el pH; b) los mL de NaOH.
 
-**¿Qué pasa? Momento a momento:** NH₄⁺ solo (ácido débil) → la NaOH fabrica NH₃ → tampón.
+**Antes de nada: son DOS momentos.**
 
-**Reacción** NH₄⁺ + OH⁻ → NH₃ + H₂O
+| Momento | Qué hago | Cómo |
+|---|---|---|
+| **1 (a)** | disuelvo el NH₄Cl y miro el pH | g → mmol → M; ácido débil con tabla y x |
+| **2 (b)** | echo NaOH hasta pH 9,00 | tabla en mmol + H-H al revés |
 
-**Lo que vamos a hacer:** pH del ácido débil (①). H-H con y (②). mL (③).
+**Lo que vamos a hacer:**
+- Momento 1: g → mmol → M (①), la tabla (②), quito la x y el pH (③).
+- Momento 2: la tabla con la NaOH (④), la y con H-H (⑤), y los mL (⑥).
 
 [[PLAN
-NH₄⁺ 0,0387 M --[① √(Ka·c)]--> !pH 5,34
-19,35 mmol --[② y/(19,35 − y) = 0,550]--> y = 6,86 mmol --[③ ÷ 0,4951]--> !13,9 mL
+Momento 1: 1,035 g --[① ÷ 53,49]--> 19,35 mmol en 500 mL = 0,0387 M --[② ③ x = √(Ka·c)]--> !pH 5,34
+Momento 2: 19,35 NH₄⁺ + y OH⁻ --[⑤ y/(19,35 − y) = 10^−0,26]--> y = 6,86 mmol --[⑥ ÷ 0,4951 M]--> !13,9 mL de NaOH
 ]]
 
-**① pH**
+#### 🧪 Momento 1 · El NH₄Cl solo (a)
 
-Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
+[[IMG img/t10_P10-46_L1.svg 100%]]
+
+**① De gramos a concentración:**
+1. mmol: 1,035 / 53,49 = 0,01935 mol = **19,35 mmol de NH₄⁺**.
+2. M: 19,35 mmol / 500 mL = **0,0387 M**.
+
+**② La tabla** (el NH₄⁺ le da su H al agua, ⇌):
 
 **Reacción** NH₄⁺ + H₂O ⇌ NH₃ + H₃O⁺
 
@@ -821,25 +835,50 @@ Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
 | Cambio | −x | +x | +x |
 | **Equilibrio** | **0,0387 − x** | **x** | **x** |
 
-$$K_a = \dfrac{[\text{NH}_{3}]\cdot[\text{H}_{3}\text{O}^{+}]}{[\text{NH}_{4}^{+}]} = \dfrac{x\cdot x}{0{,}0387 - x}$$
+$$K_a = \dfrac{[\text{NH}_3]\cdot[\text{H}_3\text{O}^+]}{[\text{NH}_4^+]} = \dfrac{x\cdot x}{0{,}0387 - x} = 5{,}5\cdot10^{-10}$$
 
-**¿Puedo quitar la x de «0,0387 − x»?** Sí: c = 0,0387 es mucho mayor que 100·Ka = 5,5·10⁻⁸. Eso quiere decir que se rompe muy poco, así que x es tan pequeña al lado de 0,0387 que restarla no cambia nada: 0,0387 − x ≈ 0,0387. Queda Ka = x²/0,0387 → paso el 0,0387 multiplicando: x² = Ka·0,0387 → raíz: x = √(Ka·0,0387):
+**③ ¿Quito la x?** c = 0,0387 y 100·Ka = 5,5·10⁻⁸: c es muchísimo mayor → **sí**:
+1. x²/0,0387 = 5,5·10⁻¹⁰.
+2. Paso el 0,0387 multiplicando: x² = 5,5·10⁻¹⁰ · 0,0387 = **2,13·10⁻¹¹**.
+3. Raíz: x = √(2,13·10⁻¹¹) = **4,61·10⁻⁶ M**.
+4. La x es el [H₃O⁺]: pH = −log(4,61·10⁻⁶) = **5,34**.
 
-$$x = \sqrt{5{,}5\cdot10^{-10}\cdot0{,}0387} = 4{,}61\cdot10^{-6}\ \text{M} \Rightarrow \text{pH} = 5{,}34$$
+(El profesor da 5,33: sin redondear sale 5,336; él lo deja en 5,33.)
 
-La x es el **[H₃O⁺]**, así que pH = −log x.
+#### 🧪 Momento 2 · Echo la NaOH (b)
 
-**② H-H**
+[[IMG img/t10_P10-46_L2.svg 100%]]
 
-$$\dfrac{y}{19{,}35 - y} = 10^{9{,}00-9{,}26} = 0{,}550 \Rightarrow y = \dfrac{0{,}550\cdot19{,}35}{1{,}550} = 6{,}86\ \text{mmol}$$
+**④ Qué hace la NaOH:** se rompe entera (NaOH → Na⁺ + OH⁻) y cada OH⁻ le quita el H a un NH₄⁺, del todo:
 
-**Despeje** (molde 1 del Paso 3, y = r·n/(1 + r)): 0,550 · 19,35 = 10,64 → 10,64/1,550 = **6,86 mmol**.
+**Reacción** NH₄⁺ + OH⁻ → NH₃ + H₂O
 
-**③ mL:** 6,86 / 0,4951 = **13,9 mL**.
+La NaOH que echo la llamo **y mmol** (ahora trabajo en mmol, no en M):
 
-⚠️ El profesor da **5,33** y **13,7 mL**. Las diferencias son de redondeo del pKa (con pKa 9,255 sale 13,9 igual); con estos datos no consigo exactamente 13,7. Plantea como aquí.
+| | NH₄⁺ | OH⁻ (de la NaOH) | NH₃ |
+|---|---|---|---|
+| Antes (mmol) | 19,35 | y | 0 |
+| Reacciona | −y | −y | +y |
+| **Después** | **19,35 − y** | **0** | **y** |
 
-RESULTADO: **a) pH 5,34 (prof. 5,33) · b) 13,9 mL de NaOH 0,4951 M (prof. 13,7 mL)**
+**⑤ H-H con pH 9,00.** Arriba la base (NH₃, y), abajo el ácido (NH₄⁺, 19,35 − y):
+
+$$9{,}00 = 9{,}26 + \log\dfrac{y}{19{,}35 - y}$$
+
+Despejo la y paso a paso (molde 1 del Paso 3):
+1. Paso el 9,26 restando: log[y/(19,35 − y)] = 9,00 − 9,26 = **−0,26**.
+2. Quito el log: y/(19,35 − y) = 10⁻⁰·²⁶ = **0,550**.
+3. Paso el (19,35 − y) multiplicando: y = 0,550·(19,35 − y) = 0,550·19,35 − 0,550·y = **10,64 − 0,550·y**.
+4. Junto las y a la izquierda: y + 0,550·y = 10,64 → **1,550·y = 10,64**.
+5. Paso el 1,550 dividiendo: y = 10,64 / 1,550 = **6,86 mmol de NaOH**.
+
+**Compruebo:** NH₃ = **6,86**; NH₄⁺ = 19,35 − 6,86 = **12,49**. 6,86/12,49 = 0,549 → log 0,549 = −0,26 → pH = 9,26 − 0,26 = **9,00** ✔.
+
+**⑥ Los mL:** 6,86 mmol / 0,4951 M = **13,9 mL de NaOH 0,4951 M**.
+
+⚠️ **El profesor da 13,7 mL.** Con los datos del enunciado me sale 13,9 mL (y si uso pKa = 9,255, aún algo más: 14,0). No sé de dónde sale exactamente su 13,7; la diferencia es pequeña. En el examen, plantea como aquí.
+
+RESULTADO: **a) pH = 5,34 (el profesor: 5,33) · b) 13,9 mL de NaOH 0,4951 M (el profesor: 13,7 mL ⚠️)**
 
 **Lo que tienes que llevarte:**
 - Es el **mismo esquema** que el P10-44, con otros números.
