@@ -13,8 +13,8 @@
 - La **bureta** es un tubo largo con marcas y un grifo abajo: deja caer gotas y te dice cuántos mL has echado.
 
 **Valorar** es echar, con una bureta, una disolución **conocida** (el **valorante**) sobre otra **desconocida** hasta que reaccionan justas. Las palabras de la diapositiva 33:
-- **Punto de equivalencia:** se han gastado el ácido y la base **en proporción estequiométrica**: ninguno sobra.
-- **Punto final:** cuando **cambia de color el indicador**. Si el indicador está bien elegido, coincide (casi) con el de equivalencia.
+- **Punto de equivalencia:** se han gastado el ácido y la base **en proporción estequiométrica** (en la proporción que marca la reacción: con HA + OH⁻ → A⁻ + H₂O, uno a uno): ninguno sobra.
+- **Punto final:** cuando **cambia de color el indicador** (un colorante que tiene un color en ácido y otro en básico; lo verás en el Paso 6). Si el indicador está bien elegido, coincide (casi) con el de equivalencia.
 - **Curva de valoración:** pH frente al volumen añadido.
 
 **El volumen de equivalencia sale por estequiometría** (diap. 36): mmol de lo que valoro = mmol de valorante → **V_eq = n / c_valorante**. Ejemplo: 2,5 mmol de acético con NaOH 0,10 M → V_eq = 25 mL.
@@ -33,6 +33,12 @@ Cada vez que echo valorante, **primero reacciona del todo** (como en el tipo C) 
 | ② **Antes de la equivalencia** | ácido + su base conjugada | **tampón**: H-H (tipo B) | a 12,5 mL (**semiequivalencia**): pH = pKa = 4,74 |
 | ③ **Equivalencia** | **solo la base conjugada** (+ Na⁺) | **hidrólisis** (tipo A con Kb = Kw/Ka) | 2,5 mmol de AcO⁻ en 50 mL → pH 8,72 |
 | ④ **Después** | base conjugada + **fuerte que sobra** | manda el fuerte: [OH⁻] = sobrante/V total | a 35 mL: 1 mmol/60 mL → pH 12,22 |
+
+**Las cuentas del ejemplo, una a una** (2,5 mmol de acético en 25 mL; V_eq = 2,5/0,10 = 25 mL; cada mL de NaOH trae 0,10 mmol de OH⁻):
+- **① 0 mL:** solo acético 0,10 M → x = √(1,8·10⁻⁵ · 0,10) = 1,34·10⁻³ M → pH = **2,87**.
+- **② 12,5 mL:** entran 12,5 · 0,10 = 1,25 mmol de OH⁻ → reaccionan con 1,25 de acético → quedan 2,5 − 1,25 = 1,25 de acético y se forman 1,25 de acetato → pH = 4,74 + log (1,25/1,25) = 4,74 + log 1 = 4,74 + 0 = **4,74**.
+- **③ 25 mL:** entran 2,5 mmol de OH⁻ → se gasta **todo** el acético → solo quedan 2,5 mmol de acetato, ahora en 25 + 25 = 50 mL → 0,050 M. Es una base débil: Kb = 10⁻¹⁴/1,8·10⁻⁵ = 5,6·10⁻¹⁰ → [OH⁻] = √(5,6·10⁻¹⁰ · 0,050) = 5,3·10⁻⁶ M → pOH = 5,28 → pH = 14 − 5,28 = **8,72**.
+- **④ 35 mL:** entran 3,5 mmol de OH⁻ → 2,5 se gastan con el acético y **sobra 1 mmol**, en 25 + 35 = 60 mL → [OH⁻] = 1/60 = 0,0167 M → pOH = 1,78 → pH = **12,22**. (El acetato también da algo de OH⁻, pero al lado del sobrante es nada.)
 
 **La idea clave:** en la **semiequivalencia** (la mitad de V_eq) hay tanto ácido como base: **pH = pKa** (diap. 35). Y en la **equivalencia** de un débil el pH **no es 7**: queda la conjugada, que hidroliza.
 
@@ -138,7 +144,7 @@ cada V --[③ tabla de mmol]--> ¿qué queda? --[④ fórmula del momento]--> !p
 Succ²⁻ 12,5 mmol / 162,5 mL --[④ Kb = Kw/Ka2]--> !⑤ 9,24
 ]]
 
-**① Volúmenes:** 0 · 15,6 · 31,25 · 46,9 · 62,5 mL.
+**① Volúmenes:** 0 · 31,25/2 = 15,6 · 31,25 · 31,25 + 15,6 = 46,9 · 2 · 31,25 = 62,5 mL.
 
 **② Inicio** (Ka1 = 10⁻⁴·² = 6,3·10⁻⁵)
 
@@ -189,7 +195,7 @@ Cit³⁻ 0,750 M --[① Kb = Kw/Ka3]--> !10,14
 
 $$[\text{OH}^-] = \sqrt{2{,}5\cdot10^{-8}\cdot0{,}750} = 1{,}37\cdot10^{-4}\ \text{M} \Rightarrow \text{pOH} = 3{,}86 \quad \text{pH} = 10{,}14$$
 
-**② 40 mL** (60 mmol H⁺: quedan 15 Cit³⁻ y se forman 60 HCit²⁻)
+**② 40 mL** (40 · 1,50 = 60 mmol H⁺: reaccionan con 60 de los 75 Cit³⁻ → quedan 75 − 60 = 15 Cit³⁻ y se forman 60 HCit²⁻)
 
 $$\text{pH} = 6{,}40 + \log\dfrac{15}{60} = 6{,}40 - 0{,}60 = 5{,}80$$
 
@@ -198,6 +204,8 @@ $$\text{pH} = 6{,}40 + \log\dfrac{15}{60} = 6{,}40 - 0{,}60 = 5{,}80$$
 **③ pH 5,00:** 75 mmol para pasar todo a HCit²⁻ y z más:
 
 $$\dfrac{75 - z}{z} = 10^{5{,}00-4{,}76} = 1{,}74 \Rightarrow z = \dfrac{75}{2{,}74} = 27{,}4\ \text{mmol} \Rightarrow \dfrac{102{,}4}{1{,}50} = 68{,}3\ \text{mL}$$
+
+**Despeje** (molde 2 del Paso 3 del Tipo C: el HCl se come base, HCit²⁻ = 75 − z, y fabrica ácido, H₂Cit⁻ = z): r = 10^(5,00 − 4,76) = 10⁰·²⁴ = 1,74 → z = 75/(1 + 1,74) = 75/2,74 = **27,4 mmol**. HCl total = 75 (el 1.er H, entero) + 27,4 = 102,4 mmol → 102,4/1,50 = **68,3 mL**.
 
 RESULTADO: **a) 10,14 · b) 5,80 · c) 68,3 mL**
 
@@ -234,13 +242,13 @@ RESULTADO: **a) 10,14 · b) 5,80 · c) 68,3 mL**
 30 mL: 10 HNO₂ + 5 NO₂⁻ --[③ H-H]--> !2,84
 ]]
 
-**① 10 mL:** [H₃O⁺] = 5/110 = 0,0455 M → **pH 1,34** (el HNO₂ formado apenas aporta).
+**① 10 mL:** entran 10 · 0,500 = 5 mmol de NO₂⁻, que se comen 5 de los 10 H₃O⁺ → sobran 5 mmol de H₃O⁺ en 100 + 10 = 110 mL → [H₃O⁺] = 5/110 = 0,0455 M → **pH 1,34** (el HNO₂ formado apenas aporta).
 
 **② 20 mL** (c = 10/120 = 0,0833 M; 100·Ka = 0,072 ≈ c → 2.º grado)
 
 $$x = \dfrac{-7{,}24\cdot10^{-4} + \sqrt{(7{,}24\cdot10^{-4})^2 + 4\cdot7{,}24\cdot10^{-4}\cdot0{,}0833}}{2} = 7{,}4\cdot10^{-3}\ \text{M} \Rightarrow \text{pH} = 2{,}13$$
 
-**③ 30 mL**
+**③ 30 mL** (entran 30 · 0,500 = 15 mmol de NO₂⁻: 10 se gastan con los 10 H₃O⁺ y forman 10 de HNO₂; sobran 15 − 10 = 5 de NO₂⁻)
 
 $$\text{pH} = 3{,}14 + \log\dfrac{5}{10} = 2{,}84$$
 
@@ -282,11 +290,11 @@ RESULTADO: **a) 1,34 (exceso de HCl; el profesor, 1,35) · b) 2,13 (equivalencia
 
 **① 0 mL:** (2,15 + 7,20)/2 = **4,67**.
 
-**② 10 mL:** 7,20 + log (10/11) = **7,16**.
+**② 10 mL:** entran 10 mmol de OH⁻ → 10 de los 21 H₂PO₄⁻ pasan a HPO₄²⁻ → quedan 11 H₂PO₄⁻ (ácido) y 10 HPO₄²⁻ (base) → 7,20 + log (10/11) = **7,16**.
 
-**③ 30 mL:** 12,38 + log (9/12) = **12,25**. (⚠️ A pH 12 el agua ya aporta mucho OH⁻ y H-H es aproximado; el profesor también lo hace así, 12,26.)
+**③ 30 mL:** entran 30 mmol de OH⁻. Los **primeros 21** pasan todo el H₂PO₄⁻ a HPO₄²⁻ (21). Los **9 que quedan** le quitan el siguiente H a 9 HPO₄²⁻ → quedan 21 − 9 = 12 HPO₄²⁻ (ácido) y 9 PO₄³⁻ (base): par del 3.er H → 12,38 + log (9/12) = **12,25**. (⚠️ A pH 12 el agua ya aporta mucho OH⁻ y H-H es aproximado; el profesor también lo hace así, 12,26.)
 
-**④ 50 mL:** [OH⁻] = 8/150 = 0,0533 M → pOH 1,27 → **12,73**.
+**④ 50 mL:** entran 50 mmol de OH⁻; 21 + 21 = 42 se gastan en quitar los dos H → sobran 50 − 42 = 8 mmol en 100 + 50 = 150 mL → [OH⁻] = 8/150 = 0,0533 M → pOH 1,27 → **12,73**.
 
 RESULTADO: **4,67 (sal ácida) · 7,16 (tampón H₂PO₄⁻/HPO₄²⁻) · 12,25 (tampón HPO₄²⁻/PO₄³⁻; prof. 12,26) · 12,73 (exceso de NaOH)**
 
@@ -448,7 +456,7 @@ RESULTADO: **0 mL → 11,91 · 15,0 mL → 10,78 · 30,0 mL → 5,95**
 
 $$[\text{OH}^-] = \sqrt{5{,}5\cdot10^{-10}\cdot0{,}0578} = 5{,}6\cdot10^{-6}\ \text{M} \Rightarrow \text{pOH} = 5{,}25 \quad \text{pH} = 8{,}75$$
 
-**③ 30 mL**
+**③ 30 mL** (entran 30,0 · 0,1220 = 3,66 mmol de AcOH; 2,75 reaccionan con el OH⁻ y forman 2,75 de AcO⁻; sobran 3,66 − 2,75 = 0,91 de AcOH)
 
 $$\text{pH} = 4{,}74 + \log\dfrac{2{,}75}{0{,}91} = 4{,}74 + 0{,}48 = 5{,}22$$
 
@@ -489,7 +497,7 @@ TMAH⁺ 0,500 M --[① √(Ka·c)]--> !5,09
 
 $$x = \sqrt{1{,}35\cdot10^{-10}\cdot0{,}500} = 8{,}2\cdot10^{-6}\ \text{M} \Rightarrow \text{pH} = 5{,}09$$
 
-**② 13,9 mL:** pH = pKa = **9,87**.
+**② 13,9 mL** (la mitad de 27,8)**:** pH = pKa = **9,87**.
 
 **③ 27,8 mL** ([TMA] = 12,5/52,8 = 0,237 M; Kb = 10⁻⁴·¹³ = 7,4·10⁻⁵)
 
@@ -497,7 +505,11 @@ $$[\text{OH}^-] = \sqrt{7{,}4\cdot10^{-5}\cdot0{,}237} = 4{,}2\cdot10^{-3}\ \tex
 
 **④ pH 13** ([OH⁻] = 0,1 M de NaOH sobrante; la TMA apenas aporta)
 
+Lo planteo con palabras: si echo V mL de NaOH, entran 0,450·V mmol de OH⁻; 12,5 se gastan con el TMAH⁺ y **sobran 0,450·V − 12,5**, en un volumen de 25 + V mL. Quiero que eso dé 0,1 M (pH 13 → pOH 1 → [OH⁻] = 10⁻¹ = 0,1 M):
+
 $$\dfrac{0{,}450\,V - 12{,}5}{25 + V} = 0{,}1 \Rightarrow 0{,}35\,V = 15 \Rightarrow V = 42{,}9\ \text{mL}$$
+
+Paso a paso: paso el (25 + V) arriba → 0,450·V − 12,5 = 0,1·(25 + V) = 2,5 + 0,1·V → las V a un lado y los números al otro → 0,450·V − 0,1·V = 2,5 + 12,5 → **0,35·V = 15** → V = 15/0,35 = **42,9 mL**. Comprobación: sobran 0,450 · 42,9 − 12,5 = 6,8 mmol en 67,9 mL → 0,100 M ✓
 
 RESULTADO: **a) 5,09 · b) 9,87 con 13,9 mL · c) 11,62 con 27,8 mL · d) pH 13 con 42,9 mL**
 
@@ -537,7 +549,11 @@ RESULTADO: **a) 5,09 · b) 9,87 con 13,9 mL · c) 11,62 con 27,8 mL · d) pH 13 
 
 **② Volumen a pH 12** ([OH⁻] = 0,01 M de NaOH sobrante)
 
+(pH 12 → pOH = 14 − 12 = 2 → [OH⁻] = 10⁻² = 0,01 M. Si echo V mL, entran 0,139·V mmol de OH⁻, 3,072 se gastan con el acético y sobran 0,139·V − 3,072, en 17,0 + V mL.)
+
 $$\dfrac{0{,}139\,V - 3{,}072}{17{,}0 + V} = 0{,}01 \Rightarrow 0{,}129\,V = 3{,}242 \Rightarrow V = 25{,}13\ \text{mL}$$
+
+Paso a paso: 0,139·V − 3,072 = 0,01·(17,0 + V) = 0,170 + 0,01·V → 0,139·V − 0,01·V = 0,170 + 3,072 → **0,129·V = 3,242** → V = 3,242/0,129 = **25,13 mL**.
 
 **③ Mal:** 25,13 · 0,139/2,00 = **1,747 M**.
 
@@ -577,9 +593,9 @@ RESULTADO: **la diferencia es ≈ 0,2 M (1,536 M frente a 1,747 M)**
 13,39 mL: NH₄⁺ 0,190 M --[③ √(Ka·c)]--> !4,99
 ]]
 
-**① 10 mL:** 9,255 + log (1,61/4,75) = **8,79**.
+**① 10 mL:** entran 10,00 · 0,475 = 4,75 mmol de H₃O⁺ → quedan 6,36 − 4,75 = 1,61 de NH₃ (base) y se forman 4,75 de NH₄⁺ (ácido) → 9,255 + log (1,61/4,75) = 9,255 − 0,47 = **8,79**.
 
-**② 15 mL:** [H₃O⁺] = 0,765/35,0 = 0,0219 M → **1,66**.
+**② 15 mL:** entran 15,00 · 0,475 = 7,125 mmol; 6,36 se gastan con el NH₃ → sobran 7,125 − 6,36 = 0,765 mmol de H₃O⁺ en 20 + 15 = 35,0 mL → [H₃O⁺] = 0,765/35,0 = 0,0219 M → **1,66**.
 
 **③ Equivalencia** ([NH₄⁺] = 6,36/33,39 = 0,190 M; Ka = 5,6·10⁻¹⁰)
 
@@ -634,7 +650,7 @@ HNO₂ 0,10 M --[① 2.º grado]--> !2,19
 
 $$x = \dfrac{-4{,}5\cdot10^{-4} + \sqrt{(4{,}5\cdot10^{-4})^2 + 4\cdot4{,}5\cdot10^{-4}\cdot0{,}10}}{2} = 6{,}5\cdot10^{-3}\ \text{M} \Rightarrow \text{pH} = 2{,}19$$
 
-**② 80 mL:** 3,35 + log (8/2) = **3,95**.
+**② 80 mL:** entran 80 · 0,10 = 8 mmol de OH⁻ → quedan 10 − 8 = 2 de HNO₂ y se forman 8 de NO₂⁻ → 3,35 + log (8/2) = 3,35 + 0,60 = **3,95**.
 
 **③ 100 mL** (Kb = 10⁻¹⁴/4,5·10⁻⁴ = 2,2·10⁻¹¹)
 
@@ -678,13 +694,13 @@ Prop⁻ 0,500 M --[① Kb]--> !9,28
 
 $$[\text{OH}^-] = \sqrt{7{,}2\cdot10^{-10}\cdot0{,}500} = 1{,}9\cdot10^{-5}\ \text{M} \Rightarrow \text{pOH} = 4{,}72 \quad \text{pH} = 9{,}28$$
 
-**② 25 mL:** 4,86 + log (26,7/23,3) = **4,92**.
+**② 25 mL:** entran 25 · 0,9310 = 23,3 mmol de H₃O⁺ → quedan 50 − 23,3 = 26,7 de Prop⁻ (base) y se forman 23,3 de HProp (ácido) → 4,86 + log (26,7/23,3) = 4,86 + 0,06 = **4,92**.
 
 **③ Equivalencia** ([HProp] = 50/153,7 = 0,325 M; Ka = 1,38·10⁻⁵)
 
 $$x = \sqrt{1{,}38\cdot10^{-5}\cdot0{,}325} = 2{,}12\cdot10^{-3}\ \text{M} \Rightarrow \text{pH} = 2{,}67$$
 
-**④ 60 mL:** sobran 55,86 − 50 = 5,86 mmol en 160 mL = 0,0366 M → **1,44**.
+**④ 60 mL:** entran 60 · 0,9310 = 55,86 mmol; sobran 55,86 − 50 = 5,86 mmol en 160 mL = 0,0366 M → **1,44**.
 
 RESULTADO: **a) 9,28 (prof. 9,29) · b) 4,92 · c) 2,67 · d) 1,44**
 

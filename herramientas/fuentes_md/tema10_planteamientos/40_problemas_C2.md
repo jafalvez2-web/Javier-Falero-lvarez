@@ -30,7 +30,9 @@ TMA + TMAH⁺ + Cl⁻ --[③ ÷ 1 L × R·T]--> !Π
 
 $$\dfrac{0{,}50\,V_1 - V_2}{V_2} = 10^{10{,}5-9{,}8} = 5{,}01 \Rightarrow 0{,}50\,V_1 = 6{,}01\,V_2 \Rightarrow V_1 = 12{,}02\,V_2$$
 
-**② Volúmenes:** 12,02 V₂ + V₂ = 1000 → **V₂ = 76,8 mL** de HCl y **V₁ = 923 mL** de TMA.
+Paso a paso (lo mismo que el molde 2, pero con volúmenes): paso el V₂ de abajo arriba multiplicando → 0,50·V₁ − V₂ = 5,01·V₂ → paso el −V₂ al otro lado sumando → 0,50·V₁ = 5,01·V₂ + V₂ = 6,01·V₂ → divido entre 0,50 → V₁ = 12,02·V₂.
+
+**② Volúmenes:** V₁ + V₂ = 1000 → 12,02·V₂ + V₂ = 13,02·V₂ = 1000 → **V₂ = 1000/13,02 = 76,8 mL** de HCl y **V₁ = 1000 − 76,8 = 923 mL** de TMA. Comprobación: TMA = 0,50 · 923 − 76,8 = 384,7 mmol; TMAH⁺ = 76,8 → 9,8 + log (384,7/76,8) = 9,8 + 0,70 = 10,5 ✓
 
 **③ Π:** TMA 461,6 − 76,8 = 384,8 · TMAH⁺ 76,8 · Cl⁻ 76,8 → 538,4 mmol en 1 L = 0,538 M (R = 0,08206 atm·L/(mol·K), la constante de los gases):
 
@@ -70,6 +72,8 @@ RESULTADO: **923 mL de TMA 0,50 M + 77 mL de HCl 1,0 M · Π = 13,2 atm**
 
 $$\dfrac{141{,}5 - y}{214{,}3 + y} = 10^{-0{,}83} = 0{,}148 \Rightarrow 141{,}5 - y = 31{,}7 + 0{,}148\,y \Rightarrow y = 95{,}7\ \text{mmol}$$
 
+**Despeje** (molde 3 del Paso 3): 0,148 · 214,3 = 31,7 → 141,5 − y = 31,7 + 0,148·y → 141,5 − 31,7 = 1,148·y → 109,8 = 1,148·y → y = **95,7 mmol**.
+
 **③ mL:** 95,7 / 10 = **9,6 mL** de HCl 10 M.
 
 RESULTADO: **9,6 mL de HCl 10 M**
@@ -106,6 +110,8 @@ RESULTADO: **9,6 mL de HCl 10 M**
 **② H-H** (base = TRIS = y)
 
 $$\dfrac{y}{500 - y} = 10^{7{,}79-8{,}09} = 0{,}501 \Rightarrow y = \dfrac{0{,}501\cdot500}{1{,}501} = 167\ \text{mmol}$$
+
+**Despeje** (molde 1 del Paso 3, y = r·n/(1 + r)): 0,501 · 500 = 250,5 → 250,5/1,501 = **167 mmol**. Comprobación: 167/333 = 0,50 ✓
 
 **③ NaOH:** 167 / 10 = **16,7 mL**.
 
@@ -185,9 +191,13 @@ $$x = \sqrt{5{,}5\cdot10^{-10}\cdot0{,}500} = 1{,}66\cdot10^{-5}\ \text{M} \Righ
 
 $$\dfrac{y}{250} = 10^{9{,}00-9{,}26} = 0{,}550 \Rightarrow y = 137\ \text{mmol} \Rightarrow 13{,}7\ \text{mL}$$
 
+(Aquí **no hay reacción**: echo NH₃, que es la otra forma del par. El NH₄⁺ sigue siendo 250 mmol y el NH₃ es lo que echo, y. Paso el 250 arriba multiplicando: y = 0,550 · 250 = 137 mmol; con NH₃ 10,0 M, 137/10,0 = 13,7 mL.)
+
 **③ Con NaOH**
 
 $$\dfrac{y}{250 - y} = 0{,}550 \Rightarrow y = \dfrac{0{,}550\cdot250}{1{,}550} = 88{,}7\ \text{mmol} \Rightarrow 8{,}9\ \text{mL}$$
+
+**Despeje** (molde 1 del Paso 3, y = r·n/(1 + r)): 0,550 · 250 = 137,5 → 137,5/1,550 = **88,7 mmol** (con NaOH 10,0 M, 88,7/10,0 = 8,9 mL).
 
 RESULTADO: **a) pH 4,78 · b) 13,7 mL de NH₃ 10,0 M · c) 8,9 mL de NaOH 10,0 M**
 
@@ -253,11 +263,15 @@ RESULTADO: **a) pH 4,78 · b) 13,7 mL de NH₃ 10,0 M · c) 8,9 mL de NaOH 10,0 
 
 $$\dfrac{125}{x} = 10^{9{,}00-9{,}255} = 0{,}556 \Rightarrow x = 225\ \text{mmol}$$
 
+(Aquí no hay reacción: x son los mmol de NH₄Cl que echo. El x está abajo: lo paso arriba multiplicando y el 0,556 baja dividiendo → x = 125/0,556 = **225 mmol**. Comprobación: 9,255 + log (125/225) = 9,255 − 0,255 = 9,00 ✓)
+
 **② Gramos:** 225 · 53,491 = 12 030 mg ≈ **12 g**.
 
 **③ Capacidad** (pH = pKa − 1)
 
 $$\dfrac{125 - y}{225 + y} = 0{,}1 \Rightarrow 125 - y = 22{,}5 + 0{,}1\,y \Rightarrow y = 93\ \text{mmol} \Rightarrow 93\ \text{mL}$$
+
+**Despeje** (molde 3 del Paso 3): 0,1 · 225 = 22,5 → 125 − y = 22,5 + 0,1·y → 125 − 22,5 = 1,1·y → 102,5 = 1,1·y → y = **93 mmol** (con HCl 1,000 M, 93 mL).
 
 RESULTADO: **12 g de NH₄Cl · 93 mL de HCl 1,000 M**
 
@@ -292,6 +306,8 @@ RESULTADO: **12 g de NH₄Cl · 93 mL de HCl 1,000 M**
 **① H-H**
 
 $$\dfrac{y}{125 - y} = 10^{-0{,}255} = 0{,}556 \Rightarrow y = \dfrac{0{,}556\cdot125}{1{,}556} = 44{,}7\ \text{mmol}$$
+
+**Despeje** (molde 1 del Paso 3, y = r·n/(1 + r)): 0,556 · 125 = 69,5 → 69,5/1,556 = **44,7 mmol**. Comprobación: 44,7/80,3 = 0,557 ✓
 
 **② mL:** 44,7 / 4,000 = **11,2 mL**.
 
@@ -335,6 +351,8 @@ RESULTADO: **11,2 mL de NaOH 4,000 M · Π = 14,1 atm**
 
 $$\dfrac{34{,}7 - y}{y} = 10^{-0{,}20} = 0{,}631 \Rightarrow y = \dfrac{34{,}7}{1{,}631} = 21{,}3\ \text{mmol}$$
 
+**Despeje** (molde 2 del Paso 3, y = n/(1 + r)): y = 34,7/1,631 = **21,3 mmol**. Comprobación: 13,4/21,3 = 0,63 ✓
+
 **③ mL:** 21,3 / 0,200 = **106 mL**.
 
 RESULTADO: **106 mL de HCl 0,200 M**
@@ -374,6 +392,8 @@ $$x = \sqrt{5{,}5\cdot10^{-10}\cdot0{,}0387} = 4{,}61\cdot10^{-6}\ \text{M} \Rig
 
 $$\dfrac{y}{19{,}35 - y} = 10^{9{,}00-9{,}26} = 0{,}550 \Rightarrow y = \dfrac{0{,}550\cdot19{,}35}{1{,}550} = 6{,}86\ \text{mmol}$$
 
+**Despeje** (molde 1 del Paso 3, y = r·n/(1 + r)): 0,550 · 19,35 = 10,64 → 10,64/1,550 = **6,86 mmol**.
+
 **③ mL:** 6,86 / 0,4951 = **13,9 mL**.
 
 ⚠️ El profesor da **5,33** y **13,7 mL**. Las diferencias son de redondeo del pKa (con pKa 9,255 sale 13,9 igual); con estos datos no consigo exactamente 13,7. Plantea como aquí.
@@ -412,11 +432,13 @@ V₂/V₁ = 1,82 · V₁ + V₂ = 100 --[① ]--> !35,5 mL AcOH · 64,5 mL AcONa
 AcOH 5,32 + AcO⁻ 9,68 + Na⁺ 9,68 --[③ ÷ 100 mL × R·T]--> !Π igual en los dos
 ]]
 
-**① Método a:** V₂ = 1,82 V₁ y V₁ + V₂ = 100 → **V₁ = 35,5 mL** de AcOH y **V₂ = 64,5 mL** de AcONa.
+**① Método a** (herramienta 3 del Tipo B): como las dos son 0,150 M, el cociente de mmol es el de volúmenes → V₂/V₁ = 1,82 → V₂ = 1,82·V₁. Con V₁ + V₂ = 100: V₁ + 1,82·V₁ = 2,82·V₁ = 100 → **V₁ = 100/2,82 = 35,5 mL** de AcOH y **V₂ = 100 − 35,5 = 64,5 mL** de AcONa.
 
 **② Método b**
 
 $$\dfrac{y}{15 - y} = 1{,}82 \Rightarrow y = \dfrac{1{,}82\cdot15}{2{,}82} = 9{,}68\ \text{mmol} \Rightarrow 9{,}68\cdot40{,}00 = 387\ \text{mg} = 0{,}387\ \text{g}$$
+
+**Despeje** (molde 1 del Paso 3, y = r·n/(1 + r)): 1,82 · 15 = 27,3 → 27,3/2,82 = **9,68 mmol**; × 40,00 mg/mmol (masa molar de la NaOH) = 387 mg.
 
 **③ Π:** en los dos casos hay 5,32 mmol de AcOH, 9,68 de AcO⁻ y 9,68 de Na⁺ en 100 mL → 0,2468 M (R = 0,08206 atm·L/(mol·K), la constante de los gases):
 
@@ -467,7 +489,7 @@ RESULTADO: **a) 35,5 mL de AcOH + 64,5 mL de AcONa · b) 0,387 g de NaOH · c) 6
 
 [[PLAN
 Tris 0,600 M --[① √(Kb·c)]--> !pH 9,84
-37 % · 1,19 --[② 1000·d·riqueza/M]--> 12,06 M
+37 % · 1,19 --[② 1 L pesa 1000·d g; el 37 % es HCl; a mol]--> 12,06 M
 (600 − y)/y = 10^0,4 --[③]--> y = 171 mmol --[④ ÷ 12,06]--> !14,2 mL
 ]]
 
@@ -475,18 +497,20 @@ Tris 0,600 M --[① √(Kb·c)]--> !pH 9,84
 
 $$x = \sqrt{7{,}9\cdot10^{-9}\cdot0{,}600} = 6{,}9\cdot10^{-5}\ \text{M} \Rightarrow \text{pOH} = 4{,}16 \quad \text{pH} = 9{,}84$$
 
-**② HCl:** 1000·1,19·0,37/36,5 = **12,06 M**.
+**② HCl** (herramienta 2: me imagino 1 L de botella): 1000 mL · 1,19 g/mL = 1190 g → el 37 % es HCl: 1190 · 0,37 = 440 g → 440/36,5 = 12,06 mol en 1 L = **12,06 M**.
 
 **③ H-H**
 
 $$\dfrac{600 - y}{y} = 10^{6{,}3-5{,}9} = 2{,}51 \Rightarrow y = \dfrac{600}{3{,}51} = 171\ \text{mmol}$$
+
+**Despeje** (molde 2 del Paso 3, y = n/(1 + r)): y = 600/3,51 = **171 mmol**. Comprobación: 429/171 = 2,51 ✓
 
 **④ mL:** 171 / 12,06 = **14,2 mL**.
 
 RESULTADO: **a) pH 9,84 · b) 14,2 mL de HCl concentrado**
 
 **Lo que tienes que llevarte:**
-- **Comercial → M = 1000·d·riqueza/M.**
+- **Comercial → me imagino 1 L:** pesa 1000·d gramos, el % de eso es soluto, lo paso a moles. Eso es la molaridad.
 
 ##### P10-49 · Segundo parcial, 15 de enero de 2013 (ej. 4) · NH₃ comercial + NH₄Cl: tampón pH 9,00 isoosmótico con NaCl 0,86 %
 
@@ -512,9 +536,12 @@ NaCl 0,86 % --[① Na⁺ + Cl⁻]--> 29,6 mmol de especies en 100 mL
 a = 0,550 b · a + 2b = 29,6 --[②]--> b = 11,6 · a = 6,38 mmol --[③ ÷ 16,2 M · × 53,49]--> !0,39 mL NH₃ · 0,62 g NH₄Cl
 ]]
 
-**① Especies del NaCl:** 1005·0,0086/58,44 = 0,148 M → [Na⁺] + [Cl⁻] = 0,148 + 0,148 = 0,296 M → 29,6 mmol en 100 mL.
+**① Especies del NaCl** (me imagino 1 L de la disolución de NaCl: pesa 1005 g; el 0,86 % es NaCl: 1005 · 0,0086 = 8,64 g; 8,64/58,44 = 0,148 mol en 1 L): 0,148 M → [Na⁺] + [Cl⁻] = 0,148 + 0,148 = 0,296 M → 29,6 mmol en 100 mL.
 
-**② Sistema:** 0,550 b + 2b = 29,6 → **b = 11,6 mmol** de NH₄Cl y **a = 6,38 mmol** de NH₃.
+**② Sistema** (dos incógnitas, dos ecuaciones, como en la herramienta 3 del Tipo B):
+1. La del pH: a/b = 0,550 → **a = 0,550·b**.
+2. La de la Π: a + 2b = 29,6. Meto la primera: 0,550·b + 2·b = 29,6 → **2,550·b = 29,6** → b = 29,6/2,550 = **11,6 mmol** de NH₄Cl.
+3. a = 0,550 · 11,6 = **6,38 mmol** de NH₃. Comprobación: 6,38 + 2·11,6 = 29,6 ✓
 
 **③ Pasar a lo que se mide:** 6,38/16,2 = **0,39 mL** de NH₃ comercial; 11,6 · 53,49 = 621 mg = **0,62 g** de NH₄Cl.
 
@@ -553,9 +580,11 @@ mmol ÷ 1012 mL --[③]--> !NH₃ 0,175 · NH₄⁺ 0,319 · Cl⁻ 0,319 M --[�
 
 $$\dfrac{250 - y}{250 + y} = 10^{-0{,}26} = 0{,}550 \Rightarrow 250 - y = 137{,}4 + 0{,}550\,y \Rightarrow y = 72{,}7\ \text{mmol}$$
 
+**Despeje** (molde 3 del Paso 3): 0,550 · 250 = 137,4 → 250 − y = 137,4 + 0,550·y → 250 − 137,4 = 1,550·y → 112,6 = 1,550·y → y = **72,7 mmol**.
+
 **② mL:** 72,7 / 6 = **12,1 mL ≈ 12 mL**.
 
-**③ Concentraciones** (V = 1012 mL)
+**③ Concentraciones** (V = 1000 + 12 = 1012 mL; el HCl pasa 72,7 de NH₃ a NH₄⁺: NH₃ = 250 − 72,7 = 177,3 y NH₄⁺ = 250 + 72,7 = 322,7 mmol)
 - [NH₃] = 177,3/1012 = **0,175 M**; [NH₄⁺] = 322,7/1012 = **0,319 M**; [Cl⁻] = (250 + 72,7)/1012 = **0,319 M**.
 - [H₃O⁺] = 10⁻⁹ M; [OH⁻] = 10⁻⁵ M.
 
@@ -595,7 +624,7 @@ y/25 = 0,550 --[②]--> 13,7 mmol --[③ ÷ 10,8 M]--> !1,3 mL
 
 $$x = \sqrt{5{,}5\cdot10^{-10}\cdot0{,}250} = 1{,}17\cdot10^{-5}\ \text{M} \Rightarrow \text{pH} = 4{,}93$$
 
-**② H-H:** y/25 = 0,550 → y = **13,7 mmol** de NH₃.
+**② H-H:** sin reacción (como el P10-42 b): el NH₄⁺ sigue siendo 25 y el NH₃ es lo que echo → y/25 = 10^(9,00 − 9,26) = 0,550 → paso el 25 arriba: y = 0,550 · 25 = **13,7 mmol** de NH₃.
 
 **③ mL:** 13,7/10,8 = **1,3 mL**.
 
@@ -660,7 +689,7 @@ RESULTADO: **b) pH = 7,38**
 **Lo que te preguntan:** el NaHSO₃ reacciona con ácidos fuertes (da H₂SO₃) y con bases fuertes (da SO₃²⁻). ¿Tiene, por tanto, capacidad reguladora?
 
 **Lo acabas de hacer en el P10-5.** Usa sus números:
-1. **El NaHSO₃ solo** (P10-5 a): 5,0 mmol de HSO₃⁻, pH 4,54. Si le echo solo **0,5 mmol de HCl**, se forma H₂SO₃ (HSO₃⁻ + H₃O⁺ → H₂SO₃), pero el cociente pasa de «casi nada» a 4,5/0,5: pH ≈ 1,89 + log 9 ≈ **2,8**. **Baja 1,7 unidades.**
+1. **El NaHSO₃ solo** (P10-5 a): 5,0 mmol de HSO₃⁻, pH 4,54. Si le echo solo **0,5 mmol de HCl**, se forma H₂SO₃ (HSO₃⁻ + H₃O⁺ → H₂SO₃), quedan 5,0 − 0,5 = 4,5 de HSO₃⁻ (base) y 0,5 de H₂SO₃ (ácido): ese par es el del 1.er H → pKa1. pH ≈ 1,89 + log (4,5/0,5) = 1,89 + log 9 = 1,89 + 0,95 ≈ **2,8**. **Baja 1,7 unidades.**
 2. **Después de la NaOH** (P10-5 b): hay 2,0 de HSO₃⁻ y 3,0 de SO₃²⁻ (pH 7,38). Los mismos 0,5 mmol de HCl dejan 2,5 y 2,5: pH **7,20**. **Baja solo 0,18.**
 
 **Respuesta:** **algo sí, pero poca.** Neutraliza las dos cosas, pero un tampón regula bien cuando tiene **las dos formas del par a la vez** y su pH está cerca de un pKa (pKa ± 1, diap. 29). El HSO₃⁻ solo está a casi 3 unidades de los dos pKa (1,89 y 7,20). Se vuelve **buen** tampón cuando ya hay HSO₃⁻ **y** SO₃²⁻ en cantidades parecidas, como en el P10-5 b. ⚠️ (Respuesta razonada por mí; el PDF no la trae.)

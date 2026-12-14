@@ -738,7 +738,7 @@ pc('P10-34', 'Trietilamina + HCl: pH, Π, y más HCl para pH 10',
    ('Tampón', [('TEA', 2, 'r'), ('TEAH⁺', 8, 'p'), ('Cl⁻', 8, 'e')], ['4 + 16 mmol', 'pH 10,11']),
    'TEA + H₃O⁺ →|TEAH⁺ + H₂O',
    ['pKa = 14 − 3,28 = 10,72 → pH = 10,72 + log(4/16) = 10,11 · Π = 36 mmol / 200 mL · R · T = 4,40 atm',
-    'para pH 10,00: (4 − y)/(16 + y) = 10^(−0,72) → y = 0,77 mmol = 0,8 mL de HCl 1,0 M'])
+    'para pH 10,00: (4 − y)/(16 + y) = 10^(−0,72) → y = 0,80 mmol = 0,80 mL de HCl 1,0 M'])
 
 pc('P10-35', 'Na₂HPO₄ hasta pH 7,00: ¿HCl o NaOH?',
    ('Na₂HPO₄ 0,200 M', [('HPO₄²⁻', 8, 'r'), ('Na⁺', 10, 'e')], ['20,0 mmol', 'pH 9,79: hay que BAJAR']),

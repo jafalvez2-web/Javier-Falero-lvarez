@@ -12,11 +12,11 @@ Un ácido débil y su base conjugada **no** reaccionan entre sí (tipo B). Pero 
 
 $$\text{HA} + \text{OH}^- \to \text{A}^- + \text{H}_2\text{O} \qquad \text{A}^- + \text{H}_3\text{O}^+ \to \text{HA} + \text{H}_2\text{O}$$
 
-**Con las salas:** el fuerte es una puerta de **solo ida**. Una vez que el OH⁻ le ha quitado el H⁺ al ácido, **no se lo devuelve nunca**. Por eso se hace como un problema de «reactivo limitante» de toda la vida: **se gasta entero el que hay menos**, y del otro sobra la diferencia.
+**Con las salas:** el fuerte es una puerta de **solo ida**. Una vez que el OH⁻ le ha quitado el H⁺ al ácido, **no se lo devuelve nunca**. Por eso se hace como un problema de **«reactivo limitante»**: es como hacer bocadillos con 10 panes y 4 lonchas. Solo puedes hacer 4 bocadillos: las lonchas (lo que hay menos) **se acaban enteras** y **sobran** 10 − 4 = 6 panes. Aquí igual: se gasta entero el que hay menos, y del otro sobra la diferencia.
 
 **La idea clave:** si echo **menos** fuerte que débil, el fuerte se gasta entero y **fabrica** la otra forma del par. Ya tengo las dos: **un tampón** (diap. 27, métodos 2, 3, 5 y 6).
 
-**Ejemplo con números:** 10 mmol de acético + 4 mmol de NaOH → reaccionan 4 → quedan 6 mmol de acético y se forman 4 de acetato → pH = 4,74 + log (4/6) = **4,56**.
+**Ejemplo con números:** 10 mmol de acético + 4 mmol de NaOH → reaccionan 4 (la NaOH es lo que hay menos) → quedan 10 − 4 = 6 mmol de acético y se forman 4 de acetato (cada OH⁻ que reacciona fabrica un acetato) → pH = 4,74 + log (4/6) = 4,74 − 0,18 = **4,56**.
 
 #### Paso 2 · La tabla de mmol: antes · reacciona · después
 
@@ -36,9 +36,23 @@ Es lo que más cae. Llamo **y** a los mmol de fuerte que echo:
 | Antes | n | y | 0 |
 | Después | n − y | 0 | y |
 
-$$\text{pH} = pK_a + \log\dfrac{y}{n - y} \quad\Rightarrow\quad \dfrac{y}{n-y} = 10^{\,\text{pH}-pK_a} = r \quad\Rightarrow\quad y = \dfrac{r\,n}{1 + r}$$
+$$\text{pH} = pK_a + \log\dfrac{y}{n - y}$$
 
-**Ejemplo:** 125 mmol de NH₄Cl, quiero pH 9,00 con NaOH (pKa 9,26). r = 10⁻⁰·²⁶ = 0,55 → y = 0,55·125/1,55 = **44,6 mmol** de NaOH (P10-44).
+**Cómo se despeja la y, paso a paso** (es siempre igual; lo vas a hacer en casi todos los problemas, así que míralo despacio):
+1. Paso el pKa restando y quito el log con la tecla 10ˣ (Paso 4 del Tipo B): y/(n − y) = 10^(pH − pKa). Ese número lo calculo ya y lo llamo **r**.
+2. Paso el (n − y) de abajo arriba multiplicando: y = r·(n − y) = r·n − r·y.
+3. Junto las y a la izquierda (el −r·y pasa sumando): y + r·y = r·n. «Saco factor común»: y + r·y es (1 + r)·y (igual que V₁ + 0,5·V₁ = 1,5·V₁ en el Tipo B).
+4. Divido entre (1 + r):
+
+$$y = \dfrac{r\,n}{1 + r} \qquad \text{(molde 1)}$$
+
+**Ejemplo:** 125 mmol de NH₄Cl (NH₄⁺ es el ácido), quiero pH 9,00 con NaOH (pKa 9,255). r = 10^(9,00 − 9,255) = 10⁻⁰·²⁵⁵ = 0,556 → y = 0,556 · 125 / 1,556 = 69,5/1,556 = **44,7 mmol** de NaOH (P10-44). **Comprobación:** quedan 125 − 44,7 = 80,3 de NH₄⁺ y se forman 44,7 de NH₃ → 9,255 + log (44,7/80,3) = 9,255 − 0,254 = 9,00 ✓
+
+**Los otros dos moldes** (salen con los mismos pasos 1-4):
+- **Molde 2 · echo HCl a una base** (B + H₃O⁺ → BH⁺, o A⁻ + H₃O⁺ → HA): ahora la base es la que **baja**, n − y, y va **arriba**; el ácido que fabrico, y, va abajo. (n − y)/y = r → n − y = r·y → n = y + r·y = (1 + r)·y → **y = n/(1 + r)**. Ejemplo: 80 mmol de Tris, r = 0,871 → y = 80/1,871 = 42,8 mmol (P10-24).
+- **Molde 3 · al principio ya había de las dos formas** (un tampón hecho al que echo un poco de fuerte): por ejemplo (a − y)/(b + y) = r. No te aprendas fórmula: paso (b + y) arriba → a − y = r·b + r·y → números a un lado y las y al otro → a − r·b = (1 + r)·y → y = (a − r·b)/(1 + r). Es lo que hiciste en el P10-15 y el P10-16 del Tipo B.
+
+**Siempre, al final, comprueba**: mete la y en el cociente y mira que sale r.
 
 #### Paso 4 · ¿Echo ácido o base? ¿Con qué par me quedo?
 
@@ -54,7 +68,7 @@ NH₃, aminas (TEA, TMA, Tris): pKa = 14 − pKb. El HCl fabrica BH⁺: B + H₃
 **Recuerda en tres líneas:**
 1. **El fuerte reacciona del todo** y fabrica la otra forma del par.
 2. **Tabla de mmol** → la fila «después» a Henderson-Hasselbalch.
-3. Si me dan el pH: **y = r·n/(1 + r)**, con r = 10^(pH − pKa).
+3. Si me dan el pH: r = 10^(pH − pKa) y despejo la y con el molde que toque (Paso 3).
 
 #### Paso 6 · Las seis maneras de preparar un tampón (diap. 26-27)
 
@@ -72,7 +86,10 @@ Primero se elige el par (**pKa cerca del pH**), luego el cociente con H-H y lueg
 
 **1. mmol de fuertes y sus «H» o «OH».** HCl → 1 H⁺. **H₂SO₄ → 2 H⁺** (P10-33). NaOH, KOH → 1 OH⁻. Sólidos: g / M (en mg/mmol). KOH 8,68 g = 8680 mg / 56,11 = 155 mmol.
 
-**2. Disoluciones comerciales** (densidad y riqueza): para pasar a molaridad, 1 L pesa 1000·d gramos, de los que el % es soluto: M = 1000·d·riqueza / M. Ejemplo: HCl 37 %, d = 1,19 → 1000·1,19·0,37/36,5 = **12,06 M**.
+**2. Disoluciones comerciales** (densidad y riqueza): para pasar a molaridad, me imagino **1 L** de la botella (puedo elegir cualquier volumen: la molaridad no depende de cuánto coja). Ejemplo: HCl 37 %, d = 1,19 g/mL:
+1. 1 L = 1000 mL pesa 1000 · 1,19 = 1190 g (la densidad dice cuántos g pesa cada mL).
+2. Solo el 37 % es HCl: 1190 · 0,37 = 440 g de HCl.
+3. A moles: 440 g / 36,5 g/mol = 12,06 mol. Están en 1 L → **12,06 M**.
 
 **3. Disoluciones isoosmóticas** (Tema 8): «la misma Π que el NaCl al x %» → misma **concentración total de especies disueltas**. Sin «i»: escribo la disociación del NaCl, NaCl → Na⁺ + Cl⁻. NaCl 1 % = 10 g/L / 58,44 = 0,171 M → [Na⁺] = [Cl⁻] = 0,171 M → **c_total = 0,342 M**. Con eso saco el volumen final: V = mmol totales de especies / 0,342.
 
@@ -139,6 +156,8 @@ K⁺ + H₂PO₄⁻ + HPO₄²⁻ --[④ × R·T]--> !Π
 
 $$7{,}00 = 7{,}20 + \log\dfrac{y}{400 - y} \Rightarrow \dfrac{y}{400-y} = 10^{-0{,}20} = 0{,}631 \Rightarrow y = \dfrac{0{,}631\cdot400}{1{,}631} = 154{,}7\ \text{mmol}$$
 
+**Despeje** (molde 1 del Paso 3, y = r·n/(1 + r)): r = 0,631 y n = 400 → 0,631 · 400 = 252,4 → 252,4/1,631 = **154,7 mmol**. Comprobación: 154,7/(400 − 154,7) = 154,7/245,3 = 0,631 ✓
+
 **③ Gramos:** 154,7 mmol · 56,11 mg/mmol = 8680 mg = **8,68 g de KOH**.
 
 **④ Π.** Disociaciones: KH₂PO₄ → K⁺ + H₂PO₄⁻ y KOH → K⁺ + OH⁻ (el OH⁻ ya ha reaccionado). Especies (K⁺ = 400 + 154,7 = 554,7; H₂PO₄⁻ = 245,3; HPO₄²⁻ = 154,7 → 954,7 mmol / 500 mL = 1,909 M; R = 0,08206 atm·L/(mol·K), la constante de los gases)
@@ -190,6 +209,8 @@ $$x = \sqrt{1{,}15\cdot10^{-6}\cdot0{,}80} = 9{,}58\cdot10^{-4}\ \text{M} \Right
 **② H-H** (base = Tris, ácido = TrisH⁺)
 
 $$8{,}00 = 8{,}06 + \log\dfrac{80 - y}{y} \Rightarrow \dfrac{80-y}{y} = 10^{-0{,}06} = 0{,}871 \Rightarrow y = \dfrac{80}{1{,}871} = 42{,}8\ \text{mmol}$$
+
+**Despeje** (molde 2 del Paso 3, y = n/(1 + r)): aquí lo que echo es HCl a una base, así que la base (80 − y) va arriba. r = 0,871 → 1 + r = 1,871 → y = 80/1,871 = **42,8 mmol**. Comprobación: (80 − 42,8)/42,8 = 37,2/42,8 = 0,87 ✓
 
 **③ mL de HCl:** 42,8 / 1,5 = **28,5 mL**.
 
@@ -282,6 +303,8 @@ RESULTADO: **pH inicial 9,79 · pH final 7,45 · Π = 34 atm**
 
 $$\dfrac{25 - y}{y} = 10^{11{,}0-10{,}75} = 1{,}778 \Rightarrow y = \dfrac{25}{2{,}778} = 9{,}0\ \text{mmol}$$
 
+**Despeje** (molde 2 del Paso 3, y = n/(1 + r)): r = 1,778 → y = 25/2,778 = **9,0 mmol**. Comprobación: 16,0/9,0 = 1,78 ✓
+
 **③ HCl:** 9,0 / 2,0 = **4,5 mL**.
 
 **④ Π** (cada especie: Et₃N 16,0 + Et₃NH⁺ 9,0 + Cl⁻ 9,0 = 34 mmol / 500 mL = 0,068 M; R = 0,08206 atm·L/(mol·K), la constante de los gases)
@@ -325,6 +348,8 @@ Na⁺ + Cl⁻ + HCO₃⁻ + H₂CO₃ --[③ suma]--> 103,9 mmol --[④ ÷ 0,342
 **① H-H** (base = HCO₃⁻, ácido = H₂CO₃)
 
 $$\dfrac{45 - y}{y} = 10^{6{,}70-6{,}35} = 2{,}239 \Rightarrow y = \dfrac{45}{3{,}239} = 13{,}9\ \text{mmol}$$
+
+**Despeje** (molde 2 del Paso 3, y = n/(1 + r)): r = 2,239 → y = 45/3,239 = **13,9 mmol**. Comprobación: 31,1/13,9 = 2,24 ✓
 
 **② HCl:** 13,9 / 0,500 = **27,8 mL ≈ 28 mL**.
 
@@ -375,6 +400,8 @@ Na⁺ + H₂Cit⁻ + HCit²⁻ / 540,7 mL --[④ × R·T]--> !Π
 
 $$\dfrac{y}{50 - y} = 10^{5{,}00-4{,}77} = 1{,}698 \Rightarrow y = \dfrac{1{,}698\cdot50}{2{,}698} = 31{,}5\ \text{mmol}$$
 
+**Despeje** (molde 1 del Paso 3, y = r·n/(1 + r)): r = 1,698 → 1,698 · 50 = 84,9 → 84,9/2,698 = **31,5 mmol**. Comprobación: 31,5/18,5 = 1,70 ✓
+
 **③ NaOH total:** 50 + 31,5 = 81,5 mmol → /2,0 M = **40,7 mL**. Volumen final: 540,7 mL.
 
 **④ Π:** [Na⁺] = 81,5/540,7 = 0,151 M; [H₂Cit⁻] = 18,5/540,7 = 0,034 M; [HCit²⁻] = 31,5/540,7 = 0,058 M. Total 0,243 M (R = 0,08206 atm·L/(mol·K), la constante de los gases):
@@ -419,6 +446,8 @@ Na⁺ 114 + Cl⁻ 14,5 + 72 fosfato / 402,4 mL --[④ × R·T]--> !Π
 **② H-H**
 
 $$\dfrac{42 - y}{30 + y} = 10^{-0{,}21} = 0{,}617 \Rightarrow 42 - y = 18{,}5 + 0{,}617\,y \Rightarrow y = 14{,}5\ \text{mmol}$$
+
+**Despeje** (molde 3 del Paso 3): ya había de las dos formas. 0,617 · 30 = 18,5 → 42 − y = 18,5 + 0,617·y → las y a un lado: 42 − 18,5 = y + 0,617·y → 23,5 = 1,617·y → y = 23,5/1,617 = **14,5 mmol**. Comprobación: 27,5/44,5 = 0,618 ✓
 
 **③ HCl:** 14,5 / 6 = **2,4 mL**.
 
@@ -468,6 +497,8 @@ HPO₄²⁻ --[① (pKa2 + pKa3)/2]--> !pH 9,79
 
 $$\dfrac{75 - z}{z} = 10^{3{,}00-2{,}15} = 7{,}08 \Rightarrow z = \dfrac{75}{8{,}08} = 9{,}3\ \text{mmol}$$
 
+**Despeje** (molde 2 del Paso 3, con z en vez de y): el HCl se come base (H₂PO₄⁻, que baja a 75 − z) y fabrica ácido (H₃PO₄, z). r = 10^(3,00 − 2,15) = 10⁰·⁸⁵ = 7,08 → z = 75/(1 + 7,08) = 75/8,08 = **9,3 mmol**. Comprobación: 65,7/9,3 = 7,06 ✓
+
 **④ HCl total:** 75 + 9,3 = 84,3 mmol → /2,0 M = **42,1 mL**.
 
 RESULTADO: **pH inicial 9,79 · 42,1 mL de HCl 2,0 M**
@@ -510,6 +541,8 @@ $$x = \dfrac{-7{,}4\cdot10^{-4} + \sqrt{(7{,}4\cdot10^{-4})^2 + 4\cdot7{,}4\cdot
 **③ Segundo H**
 
 $$\dfrac{y}{31{,}25 - y} = 10^{5{,}0 - 4{,}77} = 1{,}70 \Rightarrow y = 19{,}7\ \text{mmol}$$
+
+**Despeje** (molde 1 del Paso 3, y = r·n/(1 + r)): 1,70 · 31,25 = 53,1 → 53,1/2,70 = **19,7 mmol**. Comprobación: 19,7/11,55 = 1,71 ✓
 
 **④ NaOH total:** 31,25 + 19,7 = 50,9 mmol → /1,50 M = **33,9 mL**.
 
@@ -557,7 +590,7 @@ $$\text{pH} = 5{,}94 + \log\dfrac{23{,}0}{2{,}0} = 5{,}94 + 1{,}06 = 7{,}00$$
 
 **③ Suma de especies** (TRIS 23,0 + TRISH⁺ 2,0 + Cl⁻ 2,0 = 27,0 mmol): 27,0 mmol / 251 mL = **0,1076 M**.
 
-**④ Dilución:** 0,1076 / 0,0342 = **3,14 veces**. El pH sigue en 7,00.
+**④ Dilución:** tengo 0,1076 M de especies y quiero 0,0342 M: tengo que bajar la concentración 0,1076 / 0,0342 = **3,14 veces**. Como los mmol no cambian al echar agua, eso es hacer el volumen 3,14 veces más grande: 251 mL · 3,14 = 788 mL en total (echo 788 − 251 = 537 mL de agua). El pH sigue en 7,00, porque el cociente 23,0/2,0 no cambia al diluir (herramienta 4).
 
 RESULTADO: **diluir 3,14 veces · pH = 7,00**
 
@@ -596,6 +629,8 @@ RESULTADO: **diluir 3,14 veces · pH = 7,00**
 **② H-H**
 
 $$\dfrac{25{,}0 - y}{37{,}5 + y} = 10^{-0{,}83} = 0{,}148 \Rightarrow 25{,}0 - y = 5{,}55 + 0{,}148\,y \Rightarrow y = 16{,}9\ \text{mmol}$$
+
+**Despeje** (molde 3 del Paso 3): 0,148 · 37,5 = 5,55 → 25,0 − y = 5,55 + 0,148·y → 25,0 − 5,55 = 1,148·y → 19,45 = 1,148·y → y = **16,9 mmol**. Comprobación: 8,1/54,4 = 0,149 ✓
 
 **③ H₂SO₄:** 16,9 / 2 = 8,47 mmol → **8,5 mL** de H₂SO₄ 1,00 M.
 
@@ -641,7 +676,9 @@ $$\Pi = 0{,}180\cdot0{,}08206\cdot298{,}15 = 4{,}40\ \text{atm}$$
 
 **④ HCl para pH 10,00**
 
-$$\dfrac{4 - y}{16 + y} = 10^{10{,}00-10{,}72} = 0{,}192 \Rightarrow y = \dfrac{4 - 3{,}07}{1{,}192} = 0{,}77\ \text{mmol} \Rightarrow 0{,}77\ \text{mL de HCl 1,0 M} \approx 800\ \mu\text{L}$$
+$$\dfrac{4 - y}{16 + y} = 10^{10{,}00-10{,}72} = 0{,}191 \Rightarrow y = \dfrac{4 - 3{,}05}{1{,}191} = 0{,}80\ \text{mmol} \Rightarrow 0{,}80\ \text{mL de HCl 1,0 M} = 800\ \mu\text{L}$$
+
+**Despeje** (molde 3 del Paso 3): 0,191 · 16 = 3,05 → 4 − y = 3,05 + 0,191·y → 4 − 3,05 = 1,191·y → 0,95 = 1,191·y → y = **0,80 mmol**. Con HCl 1,0 M (1 mmol por mL) son 0,80 mL = 800 μL (1 mL = 1000 μL).
 
 RESULTADO: **a) pH 10,11; Π = 4,40 atm · b) ≈ 800 μL de HCl 1,0 M**
 
@@ -677,6 +714,8 @@ HPO₄²⁻ (pH 9,79) --[① bajar → HCl]--> 20,0 − y · y --[② (20,0 − 
 
 $$\dfrac{20{,}0 - y}{y} = 10^{-0{,}20} = 0{,}631 \Rightarrow y = \dfrac{20{,}0}{1{,}631} = 12{,}3\ \text{mmol}$$
 
+**Despeje** (molde 2 del Paso 3, y = n/(1 + r)): y = 20,0/1,631 = **12,3 mmol**. Comprobación: 7,7/12,3 = 0,63 ✓
+
 **③ mL:** 12,3 mL de HCl 1 M.
 
 RESULTADO: **12,3 mL de HCl 1 M**
@@ -692,7 +731,7 @@ RESULTADO: **12,3 mL de HCl 1 M**
 
 ### Los detalles del enunciado
 
-- **«4,05 g de (NH₄)₂SO₄»**: 4,05/132,139 = 30,65 mmol de sal → **61,3 mmol de NH₄⁺** (¡dos por fórmula!).
+- **«4,05 g de (NH₄)₂SO₄»**: 4,05/132,139 = 30,65 mmol de sal. Se rompe así: (NH₄)₂SO₄ → 2 NH₄⁺ + SO₄²⁻ → **2 · 30,65 = 61,3 mmol de NH₄⁺** (¡dos por fórmula!).
 - **«1,68 g de NH₃»**: 1,68/17,031 = **98,6 mmol**.
 - **«pKb(NH₃) = 4,74»**: pKa(NH₄⁺) = 9,26.
 - **«HCl 12 M… pH 9,00»**: el HCl fabrica NH₄⁺ a partir de NH₃.
@@ -716,6 +755,8 @@ RESULTADO: **12,3 mL de HCl 1 M**
 **③ H-H para pH 9,00**
 
 $$\dfrac{98{,}6 - y}{61{,}3 + y} = 10^{-0{,}26} = 0{,}550 \Rightarrow 98{,}6 - y = 33{,}7 + 0{,}550\,y \Rightarrow y = 41{,}9\ \text{mmol}$$
+
+**Despeje** (molde 3 del Paso 3): 0,550 · 61,3 = 33,7 → 98,6 − y = 33,7 + 0,550·y → 98,6 − 33,7 = 1,550·y → 64,9 = 1,550·y → y = **41,9 mmol**. Comprobación: 56,7/103,2 = 0,549 ✓
 
 **④ mL:** 41,9 / 12 = **3,49 mL** de HCl 12 M.
 
@@ -753,6 +794,8 @@ H₂PO₄⁻ (pH 4,7) --[① subir → NaOH]--> 125 − y · y --[② y/(125 −
 **② H-H**
 
 $$\dfrac{y}{125 - y} = 10^{8{,}0-7{,}21} = 6{,}2 \Rightarrow y = \dfrac{6{,}2\cdot125}{7{,}2} = 108\ \text{mmol}$$
+
+**Despeje** (molde 1 del Paso 3, y = r·n/(1 + r)): 6,2 · 125 = 775 → 775/7,2 = **108 mmol**. Comprobación: 108/17 = 6,4 ≈ 6,2 ✓ (redondeo)
 
 **③ mL:** **108 mL** de NaOH 1,00 M.
 
