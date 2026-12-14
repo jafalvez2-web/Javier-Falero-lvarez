@@ -1053,46 +1053,90 @@ El [OH⁻] (arriba) y el [HCO₃⁻] (abajo) valen **lo mismo**, 0,0345, y se ta
 
 ### Los detalles del enunciado
 
-- **«19,5 g de ácido malónico (propanodioico) en 0,250 L»**: diprótico (dos COOH), H₂C₃H₂O₄. Con M = 104,06 → 0,1874 mol → **0,750 M**.
-- **«pKa1 = 2,80; pKa2 = 5,73»**: Ka1 = 1,58·10⁻³ ≫ Ka2 = 1,86·10⁻⁶ → el pH sale **solo de Ka1**.
-- **«todas las especies en las que se puede encontrar»**: H₂C₃H₂O₄, HC₃H₂O₄⁻ y C₃H₂O₄²⁻ (y H₃O⁺).
-- **Atajo:** 100·Ka1 = 0,158 < 0,750 → **vale**, pero hago el segundo grado para comprobar.
+- **«Calcula el pH de una disolución formada por 19,5 g de ácido malónico (propanodioico) en 0,250 L de agua»**: el ácido malónico (su nombre oficial es propanodioico) tiene **dos** grupos –COOH, así que tiene **dos H** que puede soltar, uno detrás de otro: es **diprótico**. Su fórmula, escrita con los H que se van delante, es **H₂C₃H₂O₄**.
+- **«y las concentraciones de todas las especies químicas en las que se puede encontrar en disolución»**: el ácido puede estar entero (H₂C₃H₂O₄), sin el 1.er H (HC₃H₂O₄⁻) o sin los dos (C₃H₂O₄²⁻). El profesor las llama AH₂, AH⁻ y A²⁻. Y también el H₃O⁺.
+- **«(M(C₃H₄O₄) = 104,06 g/mol»**: para pasar los gramos a moles.
+- **«pKa1 = 2,80; pKa2 = 5,73)»**: Ka1 = 10⁻²·⁸⁰ = **1,585·10⁻³** (el 1.er H) y Ka2 = 10⁻⁵·⁷³ = **1,86·10⁻⁶** (el 2.º). La Ka2 es unas **850 veces** más pequeña: el 2.º H cuesta mucho más soltarlo.
 
-**Datos:** 19,5 g · 0,250 L · M = 104,06 · pKa1 = 2,80 · pKa2 = 5,73. **Me piden:** pH y [H₂C₃H₂O₄], [HC₃H₂O₄⁻], [C₃H₂O₄²⁻].
+**Datos:** 19,5 g · 0,250 L · M = 104,06 g/mol · pKa1 = 2,80 · pKa2 = 5,73. **Me piden:** pH, [H₂C₃H₂O₄], [HC₃H₂O₄⁻], [C₃H₂O₄²⁻].
 
-**¿Qué pasa? Momento a momento:**
-- **Momento 1:** 0,750 M de H₂C₃H₂O₄.
-- **Momento 2:** la 1.ª ruptura da x de HC₃H₂O₄⁻ y x de H₃O⁺ (un 4,5 %).
-- **Momento 3:** la 2.ª ruptura casi no ocurre: [C₃H₂O₄²⁻] = Ka2.
+**Antes de nada: ¿qué pasa en el vaso, momento a momento?**
 
-**Reacción** H₂C₃H₂O₄ + H₂O ⇌ HC₃H₂O₄⁻ + H₃O⁺ (Ka1) · HC₃H₂O₄⁻ + H₂O ⇌ C₃H₂O₄²⁻ + H₃O⁺ (Ka2)
+| Momento | Qué pasa | Qué pienso |
+|---|---|---|
+| **1** | Echo 0,750 M de H₂C₃H₂O₄ | Suelta su 1.er H (Ka1): una parte x |
+| **2** | Hay x de HC₃H₂O₄⁻ y x de H₃O⁺ | El pH sale de aquí |
+| **3** | El HC₃H₂O₄⁻ podría soltar el 2.º H (Ka2) | Casi no lo hace (Ka2 pequeña y el vaso ya está lleno de H₃O⁺): [C₃H₂O₄²⁻] = Ka2 |
 
-**Lo que vamos a hacer:** Concentración (①). 1.ª ruptura con Ka1 (②) → pH (③). [C₃H₂O₄²⁻] con Ka2 (④).
+**Reacción** H₂C₃H₂O₄ + H₂O ⇌ HC₃H₂O₄⁻ + H₃O⁺ (Ka1)
+
+**Reacción** HC₃H₂O₄⁻ + H₂O ⇌ C₃H₂O₄²⁻ + H₃O⁺ (Ka2)
+
+**Lo que vamos a hacer:**
+- Concentración (①).
+- 1.ª ruptura con la Ka1: tabla con x (②) → pH (③).
+- [C₃H₂O₄²⁻] con la Ka2 (④).
 
 [[PLAN
-19,5 g / 104,06 / 0,250 L --[① c]--> 0,750 M --[② x²/(0,750 − x) = Ka1]--> x = 0,0337 M --[③ −log]--> !pH
-x --[④ Ka2]--> !C₃H₂O₄²⁻ = Ka2
+19,5 g / 104,06 / 0,250 L --[① c]--> 0,750 M
+x²/(0,750 − x) = Ka1 --[② tabla y 2.º grado]--> x = 0,0337 M --[③ −log]--> !pH 1,47
+Ka2 con HC₃H₂O₄⁻ = H₃O⁺ --[④ se tachan]--> !C₃H₂O₄²⁻ = Ka2
 ]]
 
+#### 🧪 Momento 1 · La 1.ª ruptura
+
+[[IMG img/t10_P10-7_L1.svg 100%]]
+
 **① Concentración**
+1. Moles: 19,5 g / 104,06 g/mol = **0,1874 mol**.
+2. En 0,250 L: 0,1874 / 0,250 = **0,750 M**.
 
 $$c = \dfrac{19{,}5/104{,}06}{0{,}250} = 0{,}750\ \text{M}$$
 
-**② 1.ª ruptura** (Ka1 = 10⁻²·⁸⁰ = 1,585·10⁻³; con el atajo, x = √(1,585·10⁻³·0,750) = 0,0345; con segundo grado, como en el P10-1: x² + 1,585·10⁻³·x − 1,189·10⁻³ = 0, porque Ka1·c = 1,585·10⁻³ · 0,750 = 1,189·10⁻³)
+**② La 1.ª ruptura** (como el 10.1 del profesor)
+
+| | H₂C₃H₂O₄ | HC₃H₂O₄⁻ | H₃O⁺ |
+|---|---|---|---|
+| Inicio (M) | 0,750 | 0 | 0 |
+| Cambio | −x | +x | +x |
+| **Equilibrio** | **0,750 − x** | **x** | **x** |
+
+$$K_{a1} = \dfrac{[\text{HC}_3\text{H}_2\text{O}_4^-]\cdot[\text{H}_3\text{O}^+]}{[\text{H}_2\text{C}_3\text{H}_2\text{O}_4]} = \dfrac{x\cdot x}{0{,}750 - x} = 1{,}585\cdot10^{-3}$$
+
+**¿Puedo quitar la x?** 100·Ka1 = 0,158, y c = 0,750 es mayor, pero solo 4,7 veces: **va justo**. Quitándola: x = √(1,585·10⁻³ · 0,750) = 0,0345 → pH 1,46. El profesor da 0,0337 → pH 1,47, que es lo que sale **sin quitarla** (2.º grado). Lo hago así, paso a paso:
+1. x² = 1,585·10⁻³ · (0,750 − x).
+2. Reparto: 1,585·10⁻³ · 0,750 = **1,189·10⁻³**. Queda x² = 1,189·10⁻³ − 1,585·10⁻³·x.
+3. Todo a la izquierda: **x² + 1,585·10⁻³·x − 1,189·10⁻³ = 0** (a = 1, b = 1,585·10⁻³, número suelto = −1,189·10⁻³).
+4. Dentro de la raíz: b² = 2,5·10⁻⁶; −4·1·(−1,189·10⁻³) = 4,752·10⁻³. Suma: **4,754·10⁻³**. Raíz: **0,0690**.
+5. x = (−0,00159 + 0,0690) / 2 = 0,0674 / 2 = **0,0337 M**.
 
 $$x = \dfrac{-1{,}585\cdot10^{-3} + \sqrt{(1{,}585\cdot10^{-3})^2 + 4\cdot1{,}585\cdot10^{-3}\cdot0{,}750}}{2} = 0{,}0337\ \text{M}$$
 
-**③ pH**
+**Compruebo:** 0,0337² / (0,750 − 0,0337) = 1,136·10⁻³ / 0,716 = 1,59·10⁻³ ✔. Se rompe 0,0337/0,750 = **4,5 %**.
+
+**③ pH** (la x es el [H₃O⁺])
 
 $$\text{pH} = -\log 0{,}0337 = 1{,}47$$
 
-[H₂C₃H₂O₄] = 0,750 − 0,0337 = **0,716 M**; [HC₃H₂O₄⁻] = [H₃O⁺] = **0,0337 M**.
+Y: [H₂C₃H₂O₄] = 0,750 − 0,0337 = **0,716 M**; [HC₃H₂O₄⁻] = [H₃O⁺] = **0,0337 M**.
 
-**④ C₃H₂O₄²⁻** (teoría, Paso 5: en la Ka2, [HC₃H₂O₄⁻] y [H₃O⁺] valen lo mismo y se tachan)
+#### 🧪 Momento 2 · La 2.ª ruptura casi no pasa
+
+[[IMG img/t10_P10-7_L2.svg 100%]]
+
+**④ El C₃H₂O₄²⁻ con la Ka2.** Escribo la Ka2 de la 2.ª ruptura:
+
+$$K_{a2} = \dfrac{[\text{C}_3\text{H}_2\text{O}_4^{2-}]\cdot[\text{H}_3\text{O}^+]}{[\text{HC}_3\text{H}_2\text{O}_4^-]}$$
+
+1. Meto lo que ya sé de la 1.ª ruptura: [H₃O⁺] = 0,0337 (arriba) y [HC₃H₂O₄⁻] = 0,0337 (abajo).
+2. Son **el mismo número** arriba y abajo → **se tachan** (0,0337/0,0337 = 1).
+3. Queda: **[C₃H₂O₄²⁻] = Ka2 = 1,86·10⁻⁶ M**.
 
 $$[\text{C}_3\text{H}_2\text{O}_4^{2-}] = K_{a2} = 10^{-5{,}73} = 1{,}86\cdot 10^{-6}\ \text{M}$$
 
-RESULTADO: **pH = 1,47 · [H₂C₃H₂O₄] = 0,716 M · [HC₃H₂O₄⁻] = 3,37·10⁻² M · [C₃H₂O₄²⁻] = 1,86·10⁻⁶ M**
+**¿Tiene sentido?** Es unas 18 000 veces menos que el HC₃H₂O₄⁻: el 2.º H casi no se suelta. Y lo que añade de H₃O⁺ (1,86·10⁻⁶) no cambia el pH ✔.
+
+**Resultado: pH = 1,47 · [H₂C₃H₂O₄] = 0,716 M · [HC₃H₂O₄⁻] = [H₃O⁺] = 3,37·10⁻² M · [C₃H₂O₄²⁻] = 1,86·10⁻⁶ M** (igual que el profesor ✔)
 
 **Lo que tienes que llevarte:**
 - **Diprótico = un ácido débil normal con Ka1** + **[C₃H₂O₄²⁻] = Ka2**. Siempre igual.
@@ -1105,30 +1149,41 @@ RESULTADO: **pH = 1,47 · [H₂C₃H₂O₄] = 0,716 M · [HC₃H₂O₄⁻] = 3
 
 ### Los detalles del enunciado
 
-- **«ácido adípico (hexanodioico)… diprótico»**: H₂C₆H₈O₄, con dos COOH.
-- **«Ka1 = 3,9·10⁻⁵ y Ka2 = 3,9·10⁻⁶»**: ¡solo 10 veces distintas! ⚠️ Aun así el profesor aplica la regla de la diap. 18 (solo Ka1 para el pH), y sale bien porque la 2.ª ruptura está frenada por el H₃O⁺ de la 1.ª.
-- **«una disolución saturada… aproximadamente 0,10 M en la especie diprotonada»**: c = 0,10 M de H₂C₆H₈O₄.
-- **«cada una de las especies iónicas (incluyendo OH⁻)»**: HC₆H₈O₄⁻, C₆H₈O₄²⁻, H₃O⁺ y OH⁻.
-- **Atajo:** 100·Ka1 = 0,0039 < 0,10 → vale.
+- **«El ácido adípico (hexanodioico) es un ácido diprótico»**: dos grupos –COOH, así que tiene **dos H** que suelta uno detrás de otro. Lo escribo **H₂C₆H₈O₄** (los dos H que se van, delante).
+- **«que tiene Ka1 = 3,9·10⁻⁵ y Ka2 = 3,9·10⁻⁶»**: ¡solo **10 veces** distintas! ⚠️ Aun así el profesor aplica la regla de la diapositiva 18 (el pH, solo con la Ka1), y sale bien porque la 2.ª ruptura está frenada por el H₃O⁺ que ya ha soltado la 1.ª.
+- **«Una disolución saturada de ácido adípico es aproximadamente 0,10 M en la especie diprotonada»**: «saturada» quiere decir que no cabe más; «diprotonada» = con sus 2 H = H₂C₆H₈O₄. O sea: c = **0,10 M** de H₂C₆H₈O₄.
+- **«Calcula el pH de la disolución y la concentración de cada una de las especies iónicas en esta disolución (incluyendo OH⁻)»**: las que tienen carga: HC₆H₈O₄⁻, C₆H₈O₄²⁻, H₃O⁺ y OH⁻.
 
-**Datos:** c = 0,10 M · Ka1 = 3,9·10⁻⁵ · Ka2 = 3,9·10⁻⁶. **Me piden:** pH, [HC₆H₈O₄⁻], [C₆H₈O₄²⁻], [OH⁻].
+**Datos:** c = 0,10 M · Ka1 = 3,9·10⁻⁵ · Ka2 = 3,9·10⁻⁶. **Me piden:** pH, [HC₆H₈O₄⁻], [C₆H₈O₄²⁻], [H₃O⁺], [OH⁻].
 
-**¿Qué pasa? Momento a momento:** igual que el malónico (P10-7). La 1.ª ruptura se lleva un 2 %; la 2.ª queda en [C₆H₈O₄²⁻] = Ka2.
+**Antes de nada: ¿qué pasa en el vaso, momento a momento?** Lo mismo que el malónico (P10-7):
 
-**Reacción** H₂C₆H₈O₄ + H₂O ⇌ HC₆H₈O₄⁻ + H₃O⁺ (Ka1) · HC₆H₈O₄⁻ + H₂O ⇌ C₆H₈O₄²⁻ + H₃O⁺ (Ka2)
+| Momento | Qué pasa | Qué pienso |
+|---|---|---|
+| **1** | 0,10 M de H₂C₆H₈O₄ suelta su 1.er H (Ka1) | Tabla con x → pH |
+| **2** | El HC₆H₈O₄⁻ casi no suelta el 2.º | [C₆H₈O₄²⁻] = Ka2 |
+| **3** | El agua sigue haciendo su poquito de OH⁻ | [OH⁻] = Kw/[H₃O⁺] |
 
-**Lo que vamos a hacer:** Atajo con Ka1 (①) → pH (②). C₆H₈O₄²⁻ = Ka2 (③). OH⁻ con Kw (④).
+**Reacción** H₂C₆H₈O₄ + H₂O ⇌ HC₆H₈O₄⁻ + H₃O⁺ (Ka1)
+
+**Reacción** HC₆H₈O₄⁻ + H₂O ⇌ C₆H₈O₄²⁻ + H₃O⁺ (Ka2)
+
+**Lo que vamos a hacer:**
+- Tabla con x y la Ka1 (①) → pH (②).
+- [C₆H₈O₄²⁻] con la Ka2 (③).
+- [OH⁻] con la Kw (④).
 
 [[PLAN
-H₂C₆H₈O₄ 0,10 M --[① x = √(Ka1·c)]--> x = 2,0·10⁻³ M --[② −log]--> !pH
-x --[③ Ka2]--> !C₆H₈O₄²⁻ --[④ Kw / x]--> !OH⁻
+H₂C₆H₈O₄ 0,10 M --[① x = √(Ka1·c)]--> x = 2,0·10⁻³ M --[② −log]--> !pH 2,7
+Ka2 con HC₆H₈O₄⁻ = H₃O⁺ --[③ se tachan]--> !C₆H₈O₄²⁻ = Ka2
+Kw / H₃O⁺ --[④]--> !OH⁻ = 5,0·10⁻¹² M
 ]]
 
-**① 1.ª ruptura** (atajo)
+#### 🧪 Momento 1 · La 1.ª ruptura
 
-Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
+[[IMG img/t10_P10-8_L1.svg 100%]]
 
-**Reacción** H₂C₆H₈O₄ + H₂O ⇌ HC₆H₈O₄⁻ + H₃O⁺
+**① La 1.ª ruptura** (como el 10.1 del profesor)
 
 | | H₂C₆H₈O₄ | HC₆H₈O₄⁻ | H₃O⁺ |
 |---|---|---|---|
@@ -1136,21 +1191,40 @@ Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
 | Cambio | −x | +x | +x |
 | **Equilibrio** | **0,10 − x** | **x** | **x** |
 
-$$K_{a1} = \dfrac{[\text{HC}_{6}\text{H}_{8}\text{O}_{4}^{-}]\cdot[\text{H}_{3}\text{O}^{+}]}{[\text{H}_{2}\text{C}_{6}\text{H}_{8}\text{O}_{4}]} = \dfrac{x\cdot x}{0{,}10 - x}$$
+$$K_{a1} = \dfrac{[\text{HC}_{6}\text{H}_{8}\text{O}_{4}^{-}]\cdot[\text{H}_{3}\text{O}^{+}]}{[\text{H}_{2}\text{C}_{6}\text{H}_{8}\text{O}_{4}]} = \dfrac{x\cdot x}{0{,}10 - x} = 3{,}9\cdot10^{-5}$$
 
-**¿Puedo quitar la x de «0,10 − x»?** Sí: c = 0,10 es mucho mayor que 100·Ka1 = 3,9·10⁻³. Eso quiere decir que se rompe muy poco, así que x es tan pequeña al lado de 0,10 que restarla no cambia nada: 0,10 − x ≈ 0,10. Queda Ka1 = x²/0,10 → paso el 0,10 multiplicando: x² = Ka1·0,10 → raíz: x = √(Ka1·0,10):
+**¿Puedo quitar la x?** 100·Ka1 = 3,9·10⁻³, mucho menor que 0,10 → **sí**: se rompe tan poco que 0,10 − x ≈ 0,10.
+1. Queda x²/0,10 = 3,9·10⁻⁵.
+2. Paso el 0,10 multiplicando: x² = 3,9·10⁻⁵ · 0,10 = **3,9·10⁻⁶**.
+3. Raíz: x = √(3,9·10⁻⁶) = **1,97·10⁻³ ≈ 2,0·10⁻³ M**.
 
 $$x = \sqrt{3{,}9\cdot 10^{-5}\cdot 0{,}10} = 1{,}97\cdot 10^{-3} \approx 2{,}0\cdot 10^{-3}\ \text{M}$$
 
-La x es el **[H₃O⁺]**, así que pH = −log x.
+**Compruebo:** se rompe 0,002/0,10 = **2 %**, menos del 5 %: quitar la x estaba bien ✔.
 
-**② pH:** −log(2,0·10⁻³) = **2,7**. [HC₆H₈O₄⁻] = [H₃O⁺] = 2,0·10⁻³ M; [H₂C₆H₈O₄] ≈ 0,10 M.
+**② pH** (la x es el [H₃O⁺]): −log(2,0·10⁻³) = **2,7**. Y [HC₆H₈O₄⁻] = [H₃O⁺] = **2,0·10⁻³ M**; [H₂C₆H₈O₄] ≈ **0,10 M**.
 
-**③ C₆H₈O₄²⁻:** [C₆H₈O₄²⁻] = Ka2 = **3,9·10⁻⁶ M**.
+#### 🧪 Momento 2 · Las demás especies
 
-**④ OH⁻:** viene del agua (H₂O + H₂O ⇌ H₃O⁺ + OH⁻), cuya Kw = [H₃O⁺]·[OH⁻] = 10⁻¹⁴ se cumple siempre. Despejo dividiendo entre el [H₃O⁺], como en el ⑥ del P10-4: [OH⁻] = 10⁻¹⁴/2,0·10⁻³ = **5,0·10⁻¹² M** (comprobación: 2,0·10⁻³ · 5,0·10⁻¹² = 10⁻¹⁴ ✔). Muy poco, porque el vaso está lleno de H₃O⁺.
+[[IMG img/t10_P10-8_L2.svg 100%]]
 
-RESULTADO: **pH = 2,7 · [HC₆H₈O₄⁻] = [H₃O⁺] = 2,0·10⁻³ M · [C₆H₈O₄²⁻] = 3,9·10⁻⁶ M · [OH⁻] = 5,0·10⁻¹² M**
+**③ El C₆H₈O₄²⁻ con la Ka2**
+
+$$K_{a2} = \dfrac{[\text{C}_6\text{H}_8\text{O}_4^{2-}]\cdot[\text{H}_3\text{O}^+]}{[\text{HC}_6\text{H}_8\text{O}_4^-]}$$
+
+1. Meto lo de la 1.ª ruptura: [H₃O⁺] = 2,0·10⁻³ (arriba) y [HC₆H₈O₄⁻] = 2,0·10⁻³ (abajo).
+2. Mismo número arriba y abajo → **se tachan**.
+3. Queda **[C₆H₈O₄²⁻] = Ka2 = 3,9·10⁻⁶ M**.
+
+**¿Tiene sentido?** Aunque la Ka2 sea solo 10 veces menor que la Ka1, el C₆H₈O₄²⁻ (3,9·10⁻⁶) sale unas **500 veces** menos que el HC₆H₈O₄⁻ (2,0·10⁻³): el H₃O⁺ de la 1.ª ruptura frena la 2.ª (Le Châtelier, Tema 9). Por eso el pH puede salir solo de la Ka1 ✔.
+
+**④ El OH⁻** viene del agua (H₂O + H₂O ⇌ H₃O⁺ + OH⁻), y su Kw = [H₃O⁺]·[OH⁻] = 10⁻¹⁴ se cumple siempre. Despejo dividiendo entre el [H₃O⁺], como en el ⑥ del P10-4:
+1. [OH⁻] = 10⁻¹⁴ / 2,0·10⁻³ = **5,0·10⁻¹² M**.
+2. Compruebo: 2,0·10⁻³ · 5,0·10⁻¹² = 10⁻¹⁴ ✔.
+
+Muy poco, porque el vaso está lleno de H₃O⁺.
+
+**Resultado: pH = 2,7 · [H₂C₆H₈O₄] ≈ 0,10 M · [HC₆H₈O₄⁻] = [H₃O⁺] = 2,0·10⁻³ M · [C₆H₈O₄²⁻] = 3,9·10⁻⁶ M · [OH⁻] = 5,0·10⁻¹² M** (igual que el profesor ✔)
 
 **Lo que tienes que llevarte:**
 - Mismo esquema que el malónico: **Ka1 para el pH, Ka2 para el C₆H₈O₄²⁻, Kw para el OH⁻**.
@@ -1163,8 +1237,8 @@ RESULTADO: **pH = 2,7 · [HC₆H₈O₄⁻] = [H₃O⁺] = 2,0·10⁻³ M · [C�
 
 ### Los detalles del enunciado
 
-- **«formiato potásico 0,250 M»**: HCOOK → K⁺ (espectador) + **HCOO⁻**, que viene del fórmico (débil) → **base débil**.
-- **«bicarbonato potásico 0,250 M»**: KHCO₃ → K⁺ + **HCO₃⁻**, que puede dar un H⁺ (a CO₃²⁻) **o** cogerlo (a H₂CO₃) → **anfótero**.
+- **«Calcula el pH de una disolución 0,250 M de formiato potásico»**: el formiato potásico (HCOOK) es una **sal**: se parte entera en K⁺ (no hace nada) + **HCOO⁻**. El HCOO⁻ es el ácido fórmico (HCOOH, débil) sin su H: solo puede **coger** un H del agua → **base débil**.
+- **«y de una disolución de bicarbonato potásico 0,250 M»**: KHCO₃ → K⁺ + **HCO₃⁻**. El HCO₃⁻ está **en medio** del ácido carbónico: puede dar su H (y pasar a CO₃²⁻) **o** coger uno (y pasar a H₂CO₃) → **anfótero**.
 - **«pKa(HCOOH) = 3,74»**: para el formiato necesito pKb = 14 − 3,74 = **10,26**.
 - **«pKa1(H₂CO₃) = 6,36; pKa2 = 10,33»**: los dos pKa entre los que está el HCO₃⁻.
 - **Son dos disoluciones distintas**, no una mezcla.
@@ -1175,7 +1249,10 @@ RESULTADO: **pH = 2,7 · [HC₆H₈O₄⁻] = [H₃O⁺] = 2,0·10⁻³ M · [C�
 - **Formiato:** el HCOO⁻ coge un poquito de H⁺ del agua (HCOO⁻ + H₂O ⇌ HCOOH + OH⁻) → algo básica.
 - **Bicarbonato:** el HCO₃⁻ hace a la vez de ácido y de base → su pH queda entre los dos pKa.
 
-**Reacción** HCOO⁻ + H₂O ⇌ HCOOH + OH⁻ (Kb = Kw/Ka)
+| Vaso | Qué hay | Qué pasa | Cómo saco el pH |
+|---|---|---|---|
+| **1** | HCOO⁻ 0,250 M (y K⁺) | coge un poquito de H del agua → OH⁻ | base débil: tabla con x y Kb |
+| **2** | HCO₃⁻ 0,250 M (y K⁺) | da un poquito y coge otro poquito | anfótero: media de los pKa |
 
 **Lo que vamos a hacer:** Formiato: pKb (①), atajo para el OH⁻ (②), pH (③). Bicarbonato: anfótero, media de los dos pKa (④).
 
@@ -1184,7 +1261,13 @@ HCOO⁻ 0,250 M --[① pKb = 14 − 3,74]--> Kb = 5,5·10⁻¹¹ --[② x = √(
 HCO₃⁻ 0,250 M --[④ anfótero: (pKa1 + pKa2)/2]--> !pH bicarbonato
 ]]
 
-**① La Kb del formiato:** pKb = 14 − 3,74 = 10,26 → Kb = 10⁻¹⁰·²⁶ = 5,5·10⁻¹¹.
+#### 🧪 Vaso 1 · El formiato potásico
+
+[[IMG img/t10_P10-9_L1.svg 100%]]
+
+**① La Kb del formiato.** Su pareja es el HCOOH, con pKa 3,74. Como pKa + pKb = 14:
+1. pKb = 14 − 3,74 = **10,26**.
+2. Kb = 10⁻¹⁰·²⁶ = **5,5·10⁻¹¹**.
 
 **② El OH⁻** (atajo: c ≫ 100·Kb)
 
@@ -1206,13 +1289,24 @@ $$x = \sqrt{5{,}5\cdot 10^{-11}\cdot 0{,}250} = 3{,}7\cdot 10^{-6}\ \text{M}$$
 
 Ojo: aquí la x es el **[OH⁻]** (la reacción suelta OH⁻), así que primero sale el pOH = −log x, y luego pH = 14 − pOH.
 
-**③ pH del formiato**
+**③ pH del formiato** (la x es el [OH⁻]: primero el pOH)
+1. pOH = −log(3,7·10⁻⁶) = **5,43**.
+2. pH = 14 − 5,43 = **8,57**.
 
 $$\text{pOH} = -\log(3{,}7\cdot10^{-6}) = 5{,}43 \qquad \text{pH} = 14 - 5{,}43 = 8{,}57$$
+
+**¿Tiene sentido?** Una base muy débil → pH algo por encima de 7 ✔.
+
+#### 🧪 Vaso 2 · El bicarbonato potásico
+
+[[IMG img/t10_P10-9_L2.svg 100%]]
 
 **④ pH del bicarbonato** (anfótero)
 
 **La forma más corta (la del examen): la media de los dos pKa.** El HCO₃⁻ es anfótero: unos HCO₃⁻ dan su H (eso baja el pH) y otros cogen uno (eso lo sube). Se compensan, y el pH se queda **justo a mitad de camino** entre los dos pKa. Es la fórmula de la diapositiva, y el profesor llega a ella al final del Ejercicio 10.5:
+
+1. Sumo los dos pKa: 6,36 + 10,33 = **16,69**.
+2. Divido entre 2: **8,35**.
 
 $$\text{pH} = \dfrac{\text{p}K_{a1} + \text{p}K_{a2}}{2} = \dfrac{6{,}36 + 10{,}33}{2} = 8{,}35$$
 

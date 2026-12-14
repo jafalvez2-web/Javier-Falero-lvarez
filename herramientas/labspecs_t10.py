@@ -3246,6 +3246,57 @@ def L06_2():
 
 for _k, _f in enumerate((L06_1, L06_2), 1):
     D[f'P10-6_L{_k}'] = _f
+MA2, MA1, MA0 = 'H₂C₃H₂O₄', 'HC₃H₂O₄⁻', 'C₃H₂O₄²⁻'
+AD2, AD1, AD0 = 'H₂C₆H₈O₄', 'HC₆H₈O₄⁻', 'C₆H₈O₄²⁻'
+
+
+def L07_1():
+    return _esc_debil(1, 'Momento 1 · Echo el ácido malónico al agua (0,750 M): la 1.ª ruptura', RO, '1,47', '0,750 M · pH 1,47',
+                      (MA2, RO), True, (MA1, NA), ('H₃O⁺', C_H3O), [],
+                      ['Suelta su 1.er H', '(⇌, Ka1 = 1,58·10⁻³)'], ['Se rompe el 4,5 %', 'x = 0,0337 M', '→ pH 1,47'])
+
+
+def L07_2():
+    esp = [(MA2, RO), (MA2, RO), (MA2, RO), ('H₃O⁺', C_H3O), (MA1, NA), (MA2, RO), (MA0, VE)]
+    return _esc_vaso(2, 'Momento 2 · La 2.ª ruptura casi no pasa: todas las especies', MO, '1,47', 'pH 1,47', esp,
+                     ['H₂C₃H₂O₄ 0,716 M', 'HC₃H₂O₄⁻ = H₃O⁺', '= 0,0337 M'], ['C₃H₂O₄²⁻ = Ka2', '= 1,86·10⁻⁶ M', '(poquísimo)'])
+
+
+def L08_1():
+    return _esc_debil(1, 'Momento 1 · El ácido adípico en el agua (0,10 M): la 1.ª ruptura', RO, '2,7', '0,10 M · pH 2,7',
+                      (AD2, RO), True, (AD1, NA), ('H₃O⁺', C_H3O), [],
+                      ['Suelta su 1.er H', '(⇌, Ka1 = 3,9·10⁻⁵)'], ['Se rompe el 2 %:', 'quito la x', 'x = 2,0·10⁻³ M'])
+
+
+def L08_2():
+    esp = [(AD2, RO), (AD2, RO), (AD2, RO), ('H₃O⁺', C_H3O), (AD1, NA), (AD2, RO), ('OH⁻', C_OH), (AD0, VE)]
+    return _esc_vaso(2, 'Momento 2 · Todas las especies (también el OH⁻ del agua)', MO, '2,7', 'pH 2,7', esp,
+                     ['H₂C₆H₈O₄ 0,10 M', 'HC₆H₈O₄⁻ = H₃O⁺', '= 2,0·10⁻³ M'], ['C₆H₈O₄²⁻ = Ka2', '= 3,9·10⁻⁶ M', 'OH⁻ = Kw/H₃O⁺', '= 5,0·10⁻¹² M'])
+
+
+for _k, _f in enumerate((L07_1, L07_2), 1):
+    D[f'P10-7_L{_k}'] = _f
+for _k, _f in enumerate((L08_1, L08_2), 1):
+    D[f'P10-8_L{_k}'] = _f
+
+
+def L09_1():
+    return _esc_debil(1, 'Vaso 1 · Formiato potásico 0,250 M: el HCOO⁻ coge un H del agua', AZ, '8,57', '0,250 M de HCOO⁻ · pH 8,57',
+                      ('HCOO⁻', VE), False, ('HCOOH', RO), ('OH⁻', C_OH), [('K⁺', C_NA), ('K⁺', C_NA)],
+                      ['HCOOK → K⁺ + HCOO⁻', 'El HCOO⁻ solo puede', 'COGER un H → base'],
+                      ['Kb = Kw/Ka = 5,5·10⁻¹¹', 'muy poquito OH⁻:', '3,7·10⁻⁶ M → pH 8,57'])
+
+
+def L09_2():
+    esp = [('HCO₃⁻', C_HCO3), ('CO₃²⁻', C_CO3), ('HCO₃⁻', C_HCO3), ('HCO₃⁻', C_HCO3), ('H₂CO₃', C_H2CO3),
+           ('HCO₃⁻', C_HCO3), ('K⁺', C_NA), ('HCO₃⁻', C_HCO3)]
+    return _esc_vaso(2, 'Vaso 2 · Bicarbonato potásico 0,250 M: el HCO₃⁻ es anfótero', NA, '8,35', '0,250 M de HCO₃⁻ · pH 8,35', esp,
+                     ['KHCO₃ → K⁺ + HCO₃⁻', 'El HCO₃⁻ puede DAR', 'su H o COGER uno'],
+                     ['Un poquito para', 'cada lado: se compensan', '(6,36 + 10,33)/2', '= 8,35'])
+
+
+for _k, _f in enumerate((L09_1, L09_2), 1):
+    D[f'P10-9_L{_k}'] = _f
 
 
 
