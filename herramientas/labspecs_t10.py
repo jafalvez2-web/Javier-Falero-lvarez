@@ -2209,6 +2209,27 @@ def L40_3():
 D['P10-40_L1'] = L40_1
 D['P10-40_L2'] = L40_2
 D['P10-40_L3'] = L40_3
+def L41_1():
+    o = [_cab(1, '¿Qué pareja elijo? La que tiene el pKa más cerca de 10,5', MO)]
+    X = lambda ph: 40 + ph * 46
+    ya = 230
+    o.append(f"<line x1='{X(0)}' y1='{ya}' x2='{X(14)}' y2='{ya}' stroke='#333' stroke-width='1.8'/>")
+    for k in range(15):
+        o.append(f"<line x1='{X(k)}' y1='{ya-5}' x2='{X(k)}' y2='{ya+5}' stroke='#333' stroke-width='1.5'/>" + t(X(k), ya + 20, str(k), 11, 'bold', '#333'))
+    o.append(t(X(14) + 6, ya + 4, 'pH', 11, 'bold', '#333', 'start'))
+    filas = (('HCOOH / HCOO⁻', 3.75, '3,75', C_HCOOH, 95), ('(CH₃)₃NH⁺ / (CH₃)₃N', 9.8, '9,8', C_TEA, 160))
+    for nom, pk, pks, c, y in filas:
+        o.append(f"<rect x='{X(pk-1)}' y='{y-9}' width='{X(pk+1)-X(pk-1)}' height='18' rx='9' fill='{c}' fill-opacity='.25' stroke='{c}' stroke-width='1.5'/>")
+        o.append(f"<circle cx='{X(pk)}' cy='{y}' r='6' fill='{c}'/>")
+        o.append(t(X(pk), y - 14, f'pKa {pks}', 10.5, 'bold', c))
+        o.append(t(X(pk - 1) - 10, y + 4, nom, 11, 'bold', c, 'end'))
+    o.append(f"<line x1='{X(10.5)}' y1='56' x2='{X(10.5)}' y2='{ya}' stroke='{RO}' stroke-width='2.5' stroke-dasharray='6 4'/>")
+    o.append(t(X(10.5), 52, 'quiero pH 10,5', 11, 'bold', RO))
+    o.append(t(FW / 2, 268, 'Cada franja = pKa ± 1: donde esa pareja regula. El fórmico no llega ni de lejos; la trimetilamina, sí (a 0,7).', 10.5, 'bold', '#333'))
+    return fig(282, ''.join(o))
+
+
+D['P10-41_L1'] = L41_1
 
 
 

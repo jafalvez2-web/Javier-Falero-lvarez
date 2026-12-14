@@ -291,30 +291,82 @@ RESULTADO: **pesar 78,8 g de (HOCH₂)₃CNH₃Cl, disolverlos, añadir 16,7 mL 
 
 ### Los detalles del enunciado
 
-- **«NaOH 1 M, HCl 1 M, HCOOH 0,50 M (pKa 3,75) y trimetilamina 0,50 M (pKb 4,2)»**: hay que **elegir**. Un tampón funciona a pH ≈ pKa ± 1.
-- HCOOH: pKa 3,75 → sirve entre 2,75 y 4,75. **No.**
-- (CH₃)₃N: pKa 14 − 4,2 = **9,8** → sirve entre 8,8 y 10,8. **Sí.** Y como solo tengo (CH₃)₃N (la base), el ácido conjugado lo fabrico con **HCl**.
+- **«Se quiere preparar 1000 mL de una disolución reguladora de pH 10,5»**: el vaso final: 1 L, pH 10,5.
+- **«y se dispone únicamente de las siguientes disoluciones: NaOH 1 M, HCl 1 M, HCOOH 0,50 M (pKa 3,75) y trimetilamina 0,50 M (pKb 4,2)»**: cuatro botellas. Hay que **elegir** cuáles uso:
+  - **NaOH** y **HCl**: fuertes. Solos no hacen tampón; sirven para fabricar la pareja que falte.
+  - **HCOOH** (ácido fórmico): ácido débil; su pareja es HCOOH / HCOO⁻, con **pKa 3,75**.
+  - **Trimetilamina, (CH₃)₃N**: base débil (la del P10-38); su pareja es (CH₃)₃NH⁺ / (CH₃)₃N. Me dan el pKb: pKa = 14 − 4,2 = **9,8**.
+- **«¿Qué combinación de sustancias y qué volúmenes se necesitan (suponiendo volúmenes aditivos)?»**: qué botellas y cuántos mL de cada una.
+- **«Calcula la presión osmótica de la disolución resultante a 25 °C»**.
 
-**Datos y cálculo:** idénticos al **P10-38**.
+**Datos:** NaOH 1 M · HCl 1 M · HCOOH 0,50 M (pKa 3,75) · (CH₃)₃N 0,50 M (pKa 9,8) · 1000 mL · pH 10,5. **Me piden:** qué mezclo, cuántos mL y la Π.
 
-**¿Qué pasa? Momento a momento:** igual que el P10-38.
+**Antes de nada: ¿qué pareja elijo?**
+
+[[IMG img/t10_P10-41_L1.svg 100%]]
+
+Un tampón solo regula bien cerca de su pKa: **entre pKa − 1 y pKa + 1** (diapositivas 27-28).
+- HCOOH / HCOO⁻: pKa 3,75 → regula entre 2,75 y 4,75. ¿10,5? **Ni de lejos.**
+- (CH₃)₃NH⁺ / (CH₃)₃N: pKa 9,8 → regula entre 8,8 y 10,8. ¿10,5? **Sí** (a solo 0,7 del pKa).
+
+**Elijo la trimetilamina.** Pero en la botella solo tengo la **base**, (CH₃)₃N. El ácido, (CH₃)₃NH⁺, lo tengo que **fabricar**: poniendo un H a una parte de la base → eso lo hace el **HCl**. (La NaOH no: quitaría H, y la base ya no tiene ninguno que soltar.)
+
+**Combinación: (CH₃)₃N 0,50 M + HCl 1 M.** A partir de aquí, las cuentas son **exactamente las del P10-38** (mismo enunciado con otras palabras). Te las pongo enteras otra vez.
+
+**Lo que vamos a hacer:**
+- Elegir la pareja (ya hecho arriba).
+- Los mmol con letras y la tabla (①), H-H (②), el volumen total (③), comprobar (④).
+- La Π (⑤).
+
+[[PLAN
+pH 10,5 --[¿qué pKa está cerca?]--> (CH₃)₃N (pKa 9,8) + HCl
+base 0,50·V₁ − V₂ · ácido V₂ --[② cociente = 10^0,7 = 5,01]--> V₁ = 12,02·V₂ --[③ V₁ + V₂ = 1000]--> !V₁ = 923 mL · V₂ = 77 mL
+384,8 + 76,8 + 76,8 = 538,4 mmol en 1 L --[⑤ × R·T]--> !Π = 13,2 atm
+]]
+
+#### 🧪 Mezclo la trimetilamina con el HCl
+
+[[IMG img/t10_P10-38_L2.svg 100%]]
+
+**① Los mmol con letras.** Llamo **V₁** a los mL de (CH₃)₃N y **V₂** a los mL de HCl:
+- (CH₃)₃N: 0,50·V₁ mmol.
+- HCl: 1·V₂ = V₂ mmol de H₃O⁺.
 
 **Reacción** (CH₃)₃N + H₃O⁺ → (CH₃)₃NH⁺ + H₂O
 
-**Lo que vamos a hacer:** Elegir el par (①). Las cuentas del P10-38 (②).
+| | (CH₃)₃N | H₃O⁺ (del HCl) | (CH₃)₃NH⁺ |
+|---|---|---|---|
+| Antes (mmol) | 0,50·V₁ | V₂ | 0 |
+| Reacciona | −V₂ | −V₂ | +V₂ |
+| **Después** | **0,50·V₁ − V₂** | **0** | **V₂** |
 
-[[PLAN
-pH 10,5 --[① ¿qué pKa está cerca?]--> (CH₃)₃N (9,8) + HCl --[② como el P10-38]--> !923 mL (CH₃)₃N · 77 mL HCl · 13,2 atm
-]]
+**② H-H con pH 10,5:**
 
-**① Elegir:** pKa del fórmico 3,75 (lejísimos); pKa del (CH₃)₃NH⁺ 9,8 (a 0,7) → **(CH₃)₃N + HCl**.
+$$10{,}5 = 9{,}8 + \log\dfrac{0{,}50\,V_1 - V_2}{V_2}$$
 
-**② Cuentas:** las del P10-38: 0,923 L de (CH₃)₃N 0,50 M + 0,077 L de HCl 1 M; Π = 13,2 atm.
+1. Paso el 9,8 restando: log[…] = 10,5 − 9,8 = **0,7**.
+2. Quito el log: (0,50·V₁ − V₂)/V₂ = 10⁰·⁷ = **5,01**.
+3. El V₂ de abajo, multiplicando: 0,50·V₁ − V₂ = 5,01·V₂.
+4. El −V₂ al otro lado, sumando: 0,50·V₁ = 6,01·V₂.
+5. El 0,50, dividiendo: **V₁ = 12,02·V₂**.
 
-RESULTADO: **0,923 L de (CH₃)₃N 0,50 M + 0,077 L de HCl 1 M · Π = 13,2 atm**
+**③ El volumen total:** V₁ + V₂ = 1000 → 12,02·V₂ + V₂ = 13,02·V₂ = 1000 → **V₂ = 76,8 mL** de HCl → **V₁ = 1000 − 76,8 = 923 mL** de (CH₃)₃N.
+
+**④ Compruebo:** base = 0,50 · 923,2 − 76,8 = **384,8 mmol**; ácido = **76,8 mmol**. 384,8/76,8 = 5,01 → pH = 9,8 + 0,70 = **10,5** ✔.
+
+#### 🧪 La Π del litro final
+
+[[IMG img/t10_P10-38_L3.svg 100%]]
+
+**⑤** Disuelto: 384,8 ((CH₃)₃N) + 76,8 ((CH₃)₃NH⁺) + 76,8 (Cl⁻) = **538,4 mmol** en 1 L = **0,538 M**:
+
+$$\Pi = c\cdot R\cdot T = 0{,}538\cdot0{,}08206\cdot298{,}15 = 13{,}2\ \text{atm}$$
+
+RESULTADO: **trimetilamina + HCl: 0,923 L de (CH₃)₃N 0,50 M + 0,077 L de HCl 1 M · Π = 13,2 atm**
 
 **Lo que tienes que llevarte:**
 - **Para elegir el par: el pKa más cercano al pH que quieres** (diap. 27-28).
+- **Si tienes solo la base de la pareja, el otro miembro se fabrica con HCl; si tienes solo el ácido, con NaOH.**
 
 ##### P10-42 · Segundo parcial, 18 de enero de 2018 (ej. 3) · NH₄Cl: pH, y llevarlo a pH 9,00 con NH₃ o con NaOH
 
