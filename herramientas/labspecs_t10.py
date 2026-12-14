@@ -2397,6 +2397,40 @@ def L47_2():
 
 D['P10-47_L1'] = L47_1
 D['P10-47_L2'] = L47_2
+def L48_1():
+    return _esc_debil(1, 'Momento 1 · 1,000 L de (HOCH₂)₃CNH₂ («Tris») 0,600 M solo (apartado a)', AZ, '9,84', '600 mmol de base · pH 9,84',
+                      (TRIS, C_TRIS), False, (TRISH, C_TRISH), ('OH⁻', C_OH), [],
+                      ['Base débil:', 'unos poquísimos', 'cogen un H del agua', '(⇌, con la Kb)'],
+                      ['x = [OH⁻] = 6,9·10⁻⁵', 'pOH 4,16', '→ pH 9,84'])
+
+
+def L48_2():
+    o = [_cab(2, 'El HCl concentrado: me imagino 1 L de la botella y lo paso a molaridad', RO)]
+    o.append(_botella(70, 240, '', 'HCl|37 %', RO))
+    o.append(t(70, 262, '1 L = 1000 mL', 10.5, 'bold', RO))
+    pasos = (('① lo que pesa', '1000 mL · 1,19 g/mL', '= 1190 g', 175),
+             ('② cuánto es HCl', '1190 g · 0,37', '= 440 g de HCl', 345),
+             ('③ a moles', '440 g ÷ 36,5 g/mol', '= 12,06 mol', 515))
+    for tit, l1, l2, x in pasos:
+        o.append(f"<rect x='{x}' y='95' width='150' height='90' rx='10' fill='#fdecea' stroke='{RO}' stroke-width='1.6'/>")
+        o.append(t(x + 75, 120, tit, 11, 'bold', RO) + t(x + 75, 145, l1, 10.5, 'normal', '#222') + t(x + 75, 168, l2, 11, 'bold', '#222'))
+    for x1 in (110, 325, 495):
+        o.append(f"<line x1='{x1}' y1='140' x2='{x1+48}' y2='140' stroke='#666' stroke-width='2' marker-end='url(#pta)'/>")
+    o.append(t(430, 230, '12,06 mol en 1 L → el HCl concentrado es 12,06 M', 12.5, 'bold', MO))
+    return fig(275, ''.join(o))
+
+
+def L48_3():
+    return _esc_echo(3, 'Momento 2 · Echo 14,2 mL de HCl concentrado 12,06 M (171 mmol de H₃O⁺)', RO, False, 'HCl|12,06 M', '14,2 mL', '6,30', 'pH 9,84 → 6,30',
+                     ('H₃O⁺', C_H3O), (TRIS, C_TRIS), ('H₂O', C_H2O), (TRISH, C_TRISH),
+                     ((TRIS, C_TRIS), (TRISH, C_TRISH)), ('Cl⁻', C_CL),
+                     ['Cada H₃O⁺ le da su H', 'a una (HOCH₂)₃CNH₂', '(→, del todo)'],
+                     ['Quedan 429 de base y', 'se forman 171 de ácido', '→ TAMPÓN, pH 6,3'])
+
+
+D['P10-48_L1'] = L48_1
+D['P10-48_L2'] = L48_2
+D['P10-48_L3'] = L48_3
 
 
 

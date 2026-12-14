@@ -1020,29 +1020,42 @@ RESULTADO: **a) 35,5 mL de CH₃COOH 0,150 M + 64,5 mL de CH₃COONa 0,150 M · 
 
 ### Los detalles del enunciado
 
-- **«(HOCH₂)₃CNH₂… pKb = 8,1»**: ⚠️ aquí el profesor da pKb 8,1 (pKa 5,9). Úsalo.
-- **«1,000 L de (HOCH₂)₃CNH₂ 0,600 M»**: 600 mmol.
-- **«ácido clorhídrico concentrado (36,5 g/mol, riqueza 37 %, densidad 1,19 kg/L)»**: pásalo a molaridad: **12,06 M**.
+- **«La sustancia Tris es una base débil (pKb = 8,1) análoga al amoniaco que se utiliza para preparar tampones»**: «Tris» es el nombre corto que usa el profesor para el **(HOCH₂)₃CNH₂** (tris(hidroximetil)aminometano). Fíjate en el final: **–NH₂**, como el amoníaco NH₃. Ese N puede **coger un H⁺** → es una **base débil**, «análoga al amoniaco» (hace lo mismo que el NH₃). Cuando lo coge se convierte en **(HOCH₂)₃CNH₃⁺**, su ácido conjugado. Pareja: **(HOCH₂)₃CNH₃⁺ (ácido) / (HOCH₂)₃CNH₂ (base)**.
+- **El pKb 8,1**: ⚠️ en otros problemas del Tema 10 el Tris lleva otro número; aquí manda el del enunciado: pKb 8,1. Para H-H me hace falta el **pKa de la pareja**: pKa = 14 − pKb = 14 − 8,1 = **5,9**.
+- **«1,000 L de Tris 0,600 M»**: el vaso de partida. mmol = 1000 mL · 0,600 M = **600 mmol de base**.
+- **«a) Calcula el pH de una disolución que contiene 1,000 L de Tris 0,600 M»**: el Tris solo, antes de echar nada → base débil sola.
+- **«b) ¿Cuántos mL de ácido clorhídrico concentrado (36,5 g/mol, riqueza 37%, densidad 1,19 kg/L) hay que añadir a esa disolución para tener un tampón de pH 6,3»**: el HCl de la botella del laboratorio, que no viene en molaridad: **primero lo paso a M**. Después, cuánto echo para que el vaso quede a pH 6,3.
+- **«(supón que no se modifica el volumen)»**: echaré unos pocos mL a 1000 mL; los ignoro (y en H-H el volumen se tacha igualmente).
 
-**Datos:** 600 mmol (HOCH₂)₃CNH₂ · pKa 5,9 · HCl 12,06 M. **Me piden:** pH y mL de HCl.
+**Datos:** 600 mmol de (HOCH₂)₃CNH₂ en 1 L · pKb 8,1 (pKa 5,9) · HCl 37 %, 1,19 kg/L, 36,5 g/mol. **Me piden:** a) el pH del Tris solo; b) los mL de HCl concentrado para pH 6,3.
 
-**¿Qué pasa? Momento a momento:** (HOCH₂)₃CNH₂ solo (base débil) → el HCl fabrica (HOCH₂)₃CNH₃⁺ → tampón a 6,3.
+**Antes de nada: los momentos del vaso.**
 
-**Reacción** (HOCH₂)₃CNH₂ + H₃O⁺ → (HOCH₂)₃CNH₃⁺ + H₂O
+| Momento | Qué hay en el vaso | Cómo saco el pH |
+|---|---|---|
+| **1 (apartado a)** | solo (HOCH₂)₃CNH₂ | base débil sola: tabla con x y Kb (como el 10.3 del profesor) |
+| **El HCl** | — | paso la botella de % y densidad a molaridad |
+| **2 (apartado b)** | echo HCl → fabrica (HOCH₂)₃CNH₃⁺ | quedan la base y su ácido → **tampón** → H-H |
 
-**Lo que vamos a hacer:** pH (①). Molaridad del HCl (②). H-H con y (③). mL (④).
+**Lo que vamos a hacer:**
+- a) la tabla (①), quitar la x (②), pOH y pH (③).
+- b) la molaridad del HCl (④), la tabla de la reacción con y (⑤), H-H y despejo la y (⑥), los mL (⑦).
 
 [[PLAN
-(HOCH₂)₃CNH₂ 0,600 M --[① √(Kb·c)]--> !pH 9,84
-37 % · 1,19 --[② 1 L pesa 1000·d g; el 37 % es HCl; a mol]--> 12,06 M
-(600 − y)/y = 10^0,4 --[③]--> y = 171 mmol --[④ ÷ 12,06]--> !14,2 mL
+a) 0,600 M base débil --[① tabla · ② quito la x → x = √(Kb·c)]--> [OH⁻] = 6,9·10⁻⁵ --[③ pOH 4,16 → 14 − pOH]--> !pH 9,84
+HCl 37 %, 1,19 kg/L --[④ me imagino 1 L: 1190 g → 440 g HCl → mol]--> 12,06 M
+b) 600 mmol base + y H₃O⁺ --[⑤ tabla · ⑥ H-H: (600 − y)/y = 2,51]--> y = 171 mmol --[⑦ ÷ 12,06 M]--> !14,2 mL
 ]]
 
-**① pH** (Kb = 10⁻⁸·¹ = 7,9·10⁻⁹)
+#### 🧪 Momento 1 · El Tris solo (apartado a)
 
-Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
+[[IMG img/t10_P10-48_L1.svg 100%]]
+
+Una base débil sola en agua: unas poquísimas moléculas le quitan un H al agua (⇌, con la Kb) y sueltan OH⁻. Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
 
 **Reacción** (HOCH₂)₃CNH₂ + H₂O ⇌ (HOCH₂)₃CNH₃⁺ + OH⁻
+
+**① La tabla** (lo que se rompe lo llamo x):
 
 | | (HOCH₂)₃CNH₂ | (HOCH₂)₃CNH₃⁺ | OH⁻ |
 |---|---|---|---|
@@ -1050,28 +1063,86 @@ Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
 | Cambio | −x | +x | +x |
 | **Equilibrio** | **0,600 − x** | **x** | **x** |
 
+La Kb: Kb = 10⁻⁸·¹ = **7,94·10⁻⁹** (en la calculadora: 10 ^ −8,1).
+
 $$K_b = \dfrac{[\text{(HOCH}_{2}\text{)}_{3}\text{CNH}_{3}^{+}]\cdot[\text{OH}^{-}]}{[\text{(HOCH}_{2}\text{)}_{3}\text{CNH}_{2}]} = \dfrac{x\cdot x}{0{,}600 - x}$$
 
-**¿Puedo quitar la x de «0,600 − x»?** Sí: c = 0,600 es mucho mayor que 100·Kb = 7,9·10⁻⁷. Eso quiere decir que se rompe muy poco, así que x es tan pequeña al lado de 0,600 que restarla no cambia nada: 0,600 − x ≈ 0,600. Queda Kb = x²/0,600 → paso el 0,600 multiplicando: x² = Kb·0,600 → raíz: x = √(Kb·0,600):
+**② ¿Puedo quitar la x de «0,600 − x»?** La regla: c > 100·K. Aquí 100·Kb = 100 · 7,94·10⁻⁹ = 7,94·10⁻⁷, y 0,600 es muchísimo mayor → **sí**. Quiere decir que se rompen tan pocas moléculas que restar x a 0,600 no cambia nada: 0,600 − x ≈ 0,600. Queda:
+1. Kb = x² / 0,600.
+2. Paso el 0,600 multiplicando: x² = Kb · 0,600 = 7,94·10⁻⁹ · 0,600 = **4,76·10⁻⁹**.
+3. Hago la raíz: x = √(4,76·10⁻⁹) = **6,90·10⁻⁵ M**.
 
-$$x = \sqrt{7{,}9\cdot10^{-9}\cdot0{,}600} = 6{,}9\cdot10^{-5}\ \text{M} \Rightarrow \text{pOH} = 4{,}16 \quad \text{pH} = 9{,}84$$
+$$x = \sqrt{7{,}94\cdot10^{-9}\cdot0{,}600} = 6{,}90\cdot10^{-5}\ \text{M}$$
 
-Ojo: aquí la x es el **[OH⁻]** (la reacción suelta OH⁻), así que primero sale el pOH = −log x, y luego pH = 14 − pOH.
+**③ Del OH⁻ al pH.** ¡Ojo! Aquí la x es el **[OH⁻]** (la reacción suelta OH⁻, no H₃O⁺). Así que primero sale el pOH:
+1. pOH = −log(6,90·10⁻⁵) = **4,16**.
+2. pH = 14 − pOH = 14 − 4,16 = **9,84**.
 
-**② HCl** (herramienta 2: me imagino 1 L de botella): 1000 mL · 1,19 g/mL = 1190 g → el 37 % es HCl: 1190 · 0,37 = 440 g → 440/36,5 = 12,06 mol en 1 L = **12,06 M**.
+**Compruebo la x:** 6,90·10⁻⁵ al lado de 0,600 es una parte de cada ~9000 → quitarla estaba bien ✔.
 
-**③ H-H**
+**¿Tiene sentido?** Es una base → pH por encima de 7 ✔. Y es débil: una base fuerte 0,600 M daría pH 13,8; esta se queda en 9,84 porque casi no coge H ✔.
 
-$$\dfrac{600 - y}{y} = 10^{6{,}3-5{,}9} = 2{,}51 \Rightarrow y = \dfrac{600}{3{,}51} = 171\ \text{mmol}$$
+**Resultado a): pH = 9,84** (el profesor: 9,84 ✔).
 
-**Despeje** (molde 2 del Paso 3, y = n/(1 + r)): y = 600/3,51 = **171 mmol**. Comprobación: 429/171 = 2,51 ✓
+#### 🧪 El HCl concentrado: de % y densidad a molaridad
 
-**④ mL:** 171 / 12,06 = **14,2 mL**.
+[[IMG img/t10_P10-48_L2.svg 100%]]
 
-RESULTADO: **a) pH 9,84 · b) 14,2 mL de HCl concentrado**
+La botella dice «37 %» y «1,19 kg/L», pero yo necesito **mol por litro**. Truco: **me imagino 1 L de la botella** (1000 mL) y voy por pasos:
+
+**④ La molaridad, paso a paso:**
+1. **Lo que pesa ese litro:** densidad 1,19 kg/L = 1,19 g/mL → 1000 mL · 1,19 g/mL = **1190 g** de líquido.
+2. **Cuánto de eso es HCl:** el 37 % en masa → 1190 g · 0,37 = **440 g de HCl** (el resto, 750 g, es agua).
+3. **A moles:** 440 g ÷ 36,5 g/mol = **12,06 mol de HCl**.
+4. Como me imaginé **1 L**, esos 12,06 mol están en 1 L → **HCl concentrado = 12,06 M**.
+
+**¿Tiene sentido?** El HCl comercial siempre ronda los 12 M ✔.
+
+#### 🧪 Momento 2 · Echo HCl hasta pH 6,3 (apartado b)
+
+[[IMG img/t10_P10-48_L3.svg 100%]]
+
+**⑤ Qué hace el HCl:** es un ácido fuerte → se rompe entero (HCl + H₂O → H₃O⁺ + Cl⁻). Cada H₃O⁺ le da su H a una molécula de Tris, del todo (→):
+
+**Reacción** (HOCH₂)₃CNH₂ + H₃O⁺ → (HOCH₂)₃CNH₃⁺ + H₂O
+
+Los mmol de HCl que echo los llamo **y** (no lo sé todavía):
+
+| | (HOCH₂)₃CNH₂ | H₃O⁺ (del HCl) | (HOCH₂)₃CNH₃⁺ |
+|---|---|---|---|
+| Antes (mmol) | 600 | y | 0 |
+| Reacciona | −y | −y | +y |
+| **Después** | **600 − y** | **0** | **y** |
+
+Después de la reacción quedan **las dos formas de la pareja** → es un **tampón** → H-H.
+
+**⑥ H-H** con pKa = 5,9 (base arriba, ácido abajo; los mmol valen porque el volumen se tacha):
+
+$$6{,}3 = 5{,}9 + \log\dfrac{600 - y}{y}$$
+
+Despejo paso a paso:
+1. Paso el 5,9 restando: log[(600 − y)/y] = 6,3 − 5,9 = **0,4**.
+2. Quito el log (10 elevado a cada lado): (600 − y)/y = 10⁰·⁴ = **2,51**. Es decir: 2,51 moléculas de base por cada una de ácido.
+3. Paso la y multiplicando: 600 − y = 2,51·y.
+4. Junto las y a la derecha (sumo y a los dos lados): 600 = 2,51·y + y = **3,51·y**.
+5. Paso el 3,51 dividiendo: y = 600 / 3,51 = **171 mmol de H₃O⁺** (= mmol de HCl).
+
+$$\dfrac{600 - y}{y} = 10^{0{,}4} = 2{,}51 \Rightarrow y = \dfrac{600}{3{,}51} = 171\ \text{mmol}$$
+
+**Compruebo:** base = 600 − 171 = **429 mmol**; ácido = **171 mmol**. 429/171 = 2,51 → log 2,51 = 0,40 → pH = 5,9 + 0,4 = **6,3** ✔.
+
+**⑦ Los mL de HCl:** V = mmol / M = 171 mmol / 12,06 M = **14,2 mL**.
+
+**¿Tiene sentido?** 
+- El pH baja de 9,84 a 6,3: echo ácido → baja ✔.
+- 6,3 está por encima del pKa (5,9) → tiene que quedar **más base que ácido**: 429 > 171 ✔.
+- 14,2 mL al lado de 1000 mL es poquísimo → «no se modifica el volumen» tiene sentido ✔.
+
+**Resultado: a) pH = 9,84; b) 14,2 mL de HCl concentrado** (el profesor: 9,84 y 14,2 mL ✔).
 
 **Lo que tienes que llevarte:**
 - **Comercial → me imagino 1 L:** pesa 1000·d gramos, el % de eso es soluto, lo paso a moles. Eso es la molaridad.
+- Si el ácido viene «concentrado» con % y densidad: **me imagino 1 L** (pesa 1000·d g; el % es el soluto; a mol) y ya tengo la M.
 
 ##### P10-49 · Segundo parcial, 15 de enero de 2013 (ej. 4) · NH₃ comercial + NH₄Cl: tampón pH 9,00 isoosmótico con NaCl 0,86 %
 
