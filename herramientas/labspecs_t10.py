@@ -1850,6 +1850,61 @@ def L29_3():
 D['P10-29_L1'] = L29_1
 D['P10-29_L2'] = L29_2
 D['P10-29_L3'] = L29_3
+def _fila4(n, titulo, col, nombres, pkas, datos, lineas, marca=None):
+    """Fila de 4 formas (poliprótico) con sus pKa, círculos del tamaño de lo que hay y recuadro en la pareja."""
+    o = [_cab(n, titulo, col)]
+    xs = (90, 270, 450, 630)
+    y = 120
+    for ((s, c), (conc, rr), x) in zip(nombres, datos, xs):
+        if rr:
+            o.append(f"<circle cx='{x}' cy='{y}' r='{rr}' fill='{c}' fill-opacity='.85'/>")
+        o.append(t(x, y + 78, s, 13, 'bold', c) + t(x, y + 96, conc, 11.5, 'bold', '#222'))
+    for lab, x1, x2 in zip(pkas, (120, 310, 485), (225, 405, 595)):
+        o.append(f"<line x1='{x1}' y1='{y}' x2='{x2}' y2='{y}' stroke='#666' stroke-width='1.8' marker-end='url(#pta)'/>")
+        o.append(t((x1 + x2) / 2, y - 10, lab, 10.5, 'bold', '#555'))
+    if marca:
+        o.append(f"<rect x='{marca[0]}' y='58' width='{marca[1]}' height='120' rx='10' fill='none' stroke='{MO}' stroke-width='2.5' stroke-dasharray='7 4'/>")
+    o.append(caja(30, 232, FW - 60, 46, lineas, MO))
+    return fig(290, ''.join(o))
+
+
+FOSF4 = (('H₃PO₄', C_H3PO4), ('H₂PO₄⁻', C_H2PO4), ('HPO₄²⁻', C_HPO4), ('PO₄³⁻', AZ))
+
+
+def L30_1():
+    return _fila4(1, 'Empiezo en HPO₄²⁻ y quiero pH 3,00: ¿qué pareja va a quedar?', RO, FOSF4,
+                  ('pKa1 2,15', 'pKa2 7,20', 'pKa3 12,38'), (('', 0), ('', 0), ('75 mmol', 42), ('', 0)),
+                  ['pH 3,00 cae entre pKa1 (2,15) y pKa2 (7,20), pegado al pKa1 → pareja H₃PO₄ / H₂PO₄⁻ (recuadro)',
+                   'El HCl tiene que poner un H a TODOS los HPO₄²⁻ y luego un 2.º H a unos pocos: ¡DOS H, hacia la izquierda!'],
+                  (35, 290))
+
+
+def L30_2():
+    esp = [('HPO₄²⁻', C_HPO4)] * 4 + [('Na⁺', C_NA)] * 5
+    return _esc_vaso(2, 'Momento 1 · 250 mL de Na₂HPO₄ 0,300 M (antes de nada)', VE, '9,79', 'pH 9,79 (anfótero)', esp,
+                     ['75 mmol HPO₄²⁻', '150 mmol Na⁺', '(pKa2 + pKa3)/2', '= 9,79'], ['Quiero 3,00:', 'hay que BAJAR', '→ echo HCl'])
+
+
+def L30_3():
+    return _esc_echo(3, 'Momento 2 · Los primeros 37,5 mL de HCl 2,0 M (75 mmol de H₃O⁺)', RO, False, 'HCl|2,0 M', '37,5 mL', '4,68', 'pH → 4,68 (aún > 3)',
+                     ('H₃O⁺', C_H3O), ('HPO₄²⁻', C_HPO4), ('H₂O', C_H2O), ('H₂PO₄⁻', C_H2PO4),
+                     (('H₂PO₄⁻', C_H2PO4), ('H₂PO₄⁻', C_H2PO4)), ('Cl⁻', C_CL),
+                     ['Cada H₃O⁺ le da un H', 'a un HPO₄²⁻', '(→, del todo)'],
+                     ['Los 75 HPO₄²⁻ → 75 H₂PO₄⁻', 'anfótero: (2,15 + 7,20)/2', '= 4,68 → falta bajar'])
+
+
+def L30_4():
+    return _esc_echo(4, 'Momento 3 · 4,6 mL más de HCl (9,3 mmol de H₃O⁺): total 42,1 mL', RO, False, 'HCl|2,0 M', '+4,6 mL', '3,00', 'pH 4,68 → 3,00',
+                     ('H₃O⁺', C_H3O), ('H₂PO₄⁻', C_H2PO4), ('H₂O', C_H2O), ('H₃PO₄', C_H3PO4),
+                     (('H₂PO₄⁻', C_H2PO4), ('H₃PO₄', C_H3PO4)), ('Cl⁻', C_CL),
+                     ['Ahora el H₃O⁺ le da', 'el 2.º H a un H₂PO₄⁻', '(→, del todo)'],
+                     ['Quedan 65,7 H₂PO₄⁻ y hay', '9,3 H₃PO₄ → TAMPÓN', 'del 1.er H, pH 3,00'])
+
+
+D['P10-30_L1'] = L30_1
+D['P10-30_L2'] = L30_2
+D['P10-30_L3'] = L30_3
+D['P10-30_L4'] = L30_4
 
 
 

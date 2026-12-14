@@ -964,42 +964,119 @@ RESULTADO: **pH inicial 7,36 → hay que echar HCl: 2,4 mL de HCl 6 M · Π = 12
 
 ### Los detalles del enunciado
 
-- **«250 mL de Na₂HPO₄ 0,300 M»**: 75 mmol de HPO₄²⁻ (anfótero: pH (7,20 + 12,38)/2 = 9,79).
-- **«HCl 2,0 M… pH 3,00»**: 3,00 está cerca de **pKa1 = 2,15** → par **H₃PO₄/H₂PO₄⁻**. ¡Hay que pasar **dos** H!
-- **La trampa:** si usas pKa2 te sale un disparate. Primero el HCl pasa **todo** a H₂PO₄⁻ (75 mmol) y luego un poco más a H₃PO₄.
+- **«Se tienen 250 mL de una disolución de Na₂HPO₄ 0,300 M»**: el vaso de partida. La sal se rompe entera: Na₂HPO₄ → 2 Na⁺ + **HPO₄²⁻**.
+- **El HPO₄²⁻ en la fila del fosfórico**: H₃PO₄ → H₂PO₄⁻ → **HPO₄²⁻** → PO₄³⁻. Está **en medio** (puede dar un H y puede coger un H): es un **anfótero**, como el HCO₃⁻ del P10-27.
+- **«Calcula el pH inicial»**: el pH del Na₂HPO₄ solo, antes de echar nada.
+- **«y qué volumen de HCl 2,0 M hay que añadir para obtener una disolución reguladora de pH 3,00»**: echo HCl (ácido fuerte) hasta que el pH-metro marque 3,00. Me piden los mL.
+- **«pKa1 = 2,15; pKa2 = 7,20; pKa3 = 12,38»**: uno por cada H del fosfórico.
 
-**Datos:** 75 mmol HPO₄²⁻ · pKa1 = 2,15 · HCl 2,0 M. **Me piden:** pH inicial y mL de HCl.
+**Datos:** 250 mL de Na₂HPO₄ 0,300 M · HCl 2,0 M · pH final 3,00 · pKa1 = 2,15 · pKa2 = 7,20 · pKa3 = 12,38. **Me piden:** el pH inicial y los mL de HCl.
 
-**¿Qué pasa? Momento a momento:**
-- **Momento 1:** HPO₄²⁻ solo, pH 9,79.
-- **Momento 2:** 75 mmol de HCl: todo a H₂PO₄⁻ (pH ≈ 4,7: aún no).
-- **Momento 3:** z mmol más: H₂PO₄⁻ + H₃O⁺ → H₃PO₄. Tampón pKa1 a pH 3,00.
+**Antes de nada: ¿qué pareja va a quedar?** Es lo mismo que en el P10-28, pero **al revés** (echo ácido, voy hacia la izquierda de la fila):
 
-**Reacción** HPO₄²⁻ + H₃O⁺ → H₂PO₄⁻ + H₂O · H₂PO₄⁻ + H₃O⁺ → H₃PO₄ + H₂O
+[[IMG img/t10_P10-30_L1.svg 100%]]
 
-**Lo que vamos a hacer:** pH inicial (①). Primer paso entero (②). H-H con pKa1 (③). Total y mL (④).
+- 2,15 (pKa1) … **3,00** … 7,20 (pKa2) … 12,38 (pKa3).
+- El 3,00 está **pegado al pKa1**: la pareja del **1.er H**, **H₃PO₄ (ácido) / H₂PO₄⁻ (base)**.
+- **La trampa:** yo empiezo en HPO₄²⁻, que está **dos casillas** a la derecha del H₃PO₄. Si usas el pKa2 (el de la pareja de al lado) te sale un disparate. El HCl tiene que poner **un H a todos** (HPO₄²⁻ → H₂PO₄⁻) y luego **otro H a unos pocos** (H₂PO₄⁻ → H₃PO₄).
+
+**Y son TRES momentos:**
+
+| Momento | Qué hago | Cómo |
+|---|---|---|
+| **1** | miro el Na₂HPO₄ solo | anfótero: media de pKa2 y pKa3 |
+| **2** | echo los primeros 75 mmol de HCl | ponen un H a todos → 75 mmol de H₂PO₄⁻ |
+| **3** | echo z mmol más de HCl | ponen el 2.º H a unos pocos → tampón; la z con H-H |
+
+**Lo que vamos a hacer:**
+- Momento 1: los mmol y el pH inicial (①).
+- Momento 2: el 1.er H, a todos (②).
+- Momento 3: la tabla del 2.º H y la z con H-H (③), y los mL de HCl (④).
 
 [[PLAN
-HPO₄²⁻ --[① (pKa2 + pKa3)/2]--> !pH 9,79
-75 mmol --[② 75 mmol HCl]--> 75 H₂PO₄⁻ --[③ (75 − z)/z = 10^0,85]--> z = 9,3 --[④ 84,3 ÷ 2,0]--> !42,1 mL
+Momento 1: 75 mmol HPO₄²⁻ --[① (7,20 + 12,38)/2]--> !pH inicial 9,79
+Momento 2: 75 HPO₄²⁻ + 75 H₃O⁺ --[② todos cogen un H]--> 75 mmol H₂PO₄⁻
+Momento 3: 75 H₂PO₄⁻ + z H₃O⁺ --[③ (75 − z)/z = 10^0,85]--> z = 9,3 mmol --[④ (75 + 9,3) ÷ 2,0 M]--> !42,1 mL de HCl
 ]]
 
-**① pH inicial:** (7,20 + 12,38)/2 = **9,79**.
+#### 🧪 Momento 1 · El Na₂HPO₄ solo: el pH inicial
 
-**② Primer paso:** 75 mmol de HCl → 75 mmol de H₂PO₄⁻.
+[[IMG img/t10_P10-30_L2.svg 100%]]
 
-**③ Segundo paso** (base = H₂PO₄⁻, ácido = H₃PO₄)
+**① Los mmol:** 250 mL · 0,300 M = **75 mmol de HPO₄²⁻** (y 2 · 75 = 150 de Na⁺, que no hacen nada).
 
-$$\dfrac{75 - z}{z} = 10^{3{,}00-2{,}15} = 7{,}08 \Rightarrow z = \dfrac{75}{8{,}08} = 9{,}3\ \text{mmol}$$
+**El pH inicial.** El HPO₄²⁻ es anfótero: su pH es la media de los **dos pKa que lo rodean** en la fila. A su izquierda está el pKa2 (H₂PO₄⁻ ⇌ HPO₄²⁻) y a su derecha el pKa3 (HPO₄²⁻ ⇌ PO₄³⁻):
 
-**Despeje** (molde 2 del Paso 3, con z en vez de y): el HCl se come base (H₂PO₄⁻, que baja a 75 − z) y fabrica ácido (H₃PO₄, z). r = 10^(3,00 − 2,15) = 10⁰·⁸⁵ = 7,08 → z = 75/(1 + 7,08) = 75/8,08 = **9,3 mmol**. Comprobación: 65,7/9,3 = 7,06 ✓
+$$\text{pH} = \dfrac{\text{p}K_{a2} + \text{p}K_{a3}}{2} = \dfrac{7{,}20 + 12{,}38}{2} = \dfrac{19{,}58}{2} = 9{,}79$$
 
-**④ HCl total:** 75 + 9,3 = 84,3 mmol → /2,0 M = **42,1 mL**.
+Estoy en 9,79 y quiero 3,00: hay que **bajar muchísimo** → echo **HCl**.
+
+#### 🧪 Momento 2 · Los primeros 75 mmol de HCl: un H a todos
+
+[[IMG img/t10_P10-30_L3.svg 100%]]
+
+**② Qué hace el HCl:**
+1. Se rompe **entero**: HCl + H₂O → H₃O⁺ + Cl⁻.
+2. El H₃O⁺ le da su H a quien lo coja más fácil: la base más fuerte que hay, el **HPO₄²⁻**. Hasta que no se acaban todos los HPO₄²⁻, no va a por el siguiente:
+
+**Reacción** HPO₄²⁻ + H₃O⁺ → H₂PO₄⁻ + H₂O
+
+3. El Cl⁻ no hace nada.
+
+| | HPO₄²⁻ | H₃O⁺ (del HCl) | H₂PO₄⁻ |
+|---|---|---|---|
+| Antes (mmol) | 75 | 75 | 0 |
+| Reacciona | −75 | −75 | +75 |
+| **Después** | **0** | **0** | **75** |
+
+Esto son 75 mmol / 2,0 M = **37,5 mL** de HCl.
+
+**¿Ya estoy en 3,00?** No. Ahora todo es H₂PO₄⁻, que también es anfótero (está entre el pKa1 y el pKa2): pH = (2,15 + 7,20)/2 = **4,68**. Todavía falta bajar → sigo echando HCl.
+
+#### 🧪 Momento 3 · z mmol más de HCl: el 2.º H, a unos pocos
+
+[[IMG img/t10_P10-30_L4.svg 100%]]
+
+**③ Ahora el H₃O⁺ le da el H al H₂PO₄⁻** (ya no queda HPO₄²⁻):
+
+**Reacción** H₂PO₄⁻ + H₃O⁺ → H₃PO₄ + H₂O
+
+Lo que echo de más lo llamo **z mmol** (uso z para no confundirlo con los 75 de antes):
+
+| | H₂PO₄⁻ | H₃O⁺ (del HCl) | H₃PO₄ |
+|---|---|---|---|
+| Antes (mmol) | 75 | z | 0 |
+| Reacciona | −z | −z | +z |
+| **Después** | **75 − z** | **0** | **z** |
+
+Quedan H₂PO₄⁻ (base) y H₃PO₄ (ácido) juntos: **tampón** del 1.er H → **Henderson-Hasselbalch con el pKa1**. Arriba la base (75 − z), abajo el ácido (z):
+
+$$3{,}00 = 2{,}15 + \log\dfrac{75 - z}{z}$$
+
+Despejo la z paso a paso (molde 2 del Paso 3):
+1. Paso el 2,15 restando: log[(75 − z)/z] = 3,00 − 2,15 = **0,85**.
+2. Quito el log: (75 − z)/z = 10⁰·⁸⁵ = **7,08**.
+3. La z de abajo la paso multiplicando: 75 − z = 7,08·z.
+4. Junto las z a la derecha: sumo z → 75 = 7,08·z + z = **8,08·z**.
+5. Paso el 8,08 dividiendo: z = 75 / 8,08 = **9,3 mmol**.
+
+**Compruebo:** H₃PO₄ = **9,3 mmol**; quedan 75 − 9,3 = **65,7 mmol de H₂PO₄⁻**. 65,7 / 9,3 = 7,06 → log 7,06 = 0,85 → pH = 2,15 + 0,85 = **3,00** ✔.
+
+**¿Tiene sentido?** pH 3,00 está **por encima** del pKa1 (2,15) → tiene que haber **más base** (65,7) que ácido (9,3) ✔. Por eso z es pequeñito.
+
+**④ Los mL de HCl.** El HCl ha trabajado **dos veces**: 75 mmol (Momento 2) + 9,3 mmol (Momento 3):
+
+$$n_{\text{HCl}} = 75 + 9{,}3 = 84{,}3\ \text{mmol} \quad\Rightarrow\quad V = \dfrac{84{,}3\ \text{mmol}}{2{,}0\ \text{M}} = 42{,}1\ \text{mL}$$
+
+(37,5 mL del Momento 2 + 4,6 mL del Momento 3.)
+
+**¿Y si hubiera usado el pKa2 (la trampa)?** 3,00 = 7,20 + log[(75 − y)/y] → log = −4,20 → el cociente sería 0,00006 → y ≈ 75 mmol → 37,5 mL. ¡Pero eso es justo el Momento 2, donde el pH es 4,68, no 3,00! Esa pareja no puede dar pH 3,00: está a más de 4 unidades de su pKa. Te faltarían los 4,6 mL del 2.º H.
 
 RESULTADO: **pH inicial 9,79 · 42,1 mL de HCl 2,0 M**
 
 **Lo que tienes que llevarte:**
 - **Mira dónde cae el pH pedido entre los pKa**: ese es el par final. Los H anteriores se pasan **enteros**.
+- **Echando ácido, se va hacia la izquierda de la fila:** primero se pone un H a todos los de la casilla de partida y solo después el siguiente H. El ácido fuerte total suma los dos trabajos (75 + 9,3).
 
 ##### P10-31 · Segunda convocatoria, 13 de septiembre de 2022 (ej. 5) · Ácido cítrico: pH y NaOH para pH 5,0
 
