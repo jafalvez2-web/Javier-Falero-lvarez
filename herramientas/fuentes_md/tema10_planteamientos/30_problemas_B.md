@@ -480,6 +480,31 @@ RESULTADO: **pH(AcOH) = 2,79 · pH(AcONa) = 9,27 (prof. 9,24) · pH(mezcla) = 5,
 - **T10-6.7 («en qué consiste y cómo actúa»):** primero **en qué consiste** (ácido débil + base conjugada, o base débil + ácido conjugado, en concentraciones parecidas) y luego la respuesta modelo.
 - **T10-6.10 («¿en qué se basa la capacidad?»):** en que hay **a la vez** quien neutraliza ácidos (A⁻) y quien neutraliza bases (HA), y en el **efecto del ion común** (diap. 23): las dos formas están en concentraciones altas, así que lo que echo solo mueve un poco su cociente.
 
+<div class="preg-aviso">🎓 <b>Pregunta de teoría de examen</b> · sale de lo que acabas de hacer</div>
+
+##### T10-4.2 · Primera convocatoria, 20 de enero de 2022 (ej. 1d) · Acetato sódico + cloruro de piridinio
+
+[[SOL|Pregunta del examen| 148:457-515]]
+
+##### T10-6.3 · Segunda convocatoria, 16 de junio de 2014 (ej. 1e, V/F) y T10-6.11 · Primera convocatoria, 5 de febrero de 2019 (ej. 1d) · El acetato de amonio, ¿tampón?
+
+[[SOL|Pregunta del examen (2014)| 48:326-342]]
+
+[[SOL|Pregunta del examen (2019)| 104:482-542]]
+
+[[IMG img/t10_Q_amonio.svg 100%]]
+
+**Las tres preguntas son la misma situación:** en el vaso hay **un ácido débil y una base débil que NO son pareja** (NH₄⁺ y AcO⁻; o PyH⁺ y AcO⁻). Es lo del P10-9 del Tipo A (sales que hidrolizan), pero con un ion ácido y otro básico a la vez. La pongo aquí, y no en el Tipo A, porque para contestarla hace falta saber **qué es un tampón y cómo funciona**, que acabas de ver.
+
+**Míralo en el dibujo** (acetato de amonio, 10 mmol de cada ion):
+1. **Solo:** el NH₄⁺ tira el pH hacia abajo y el AcO⁻ hacia arriba. Con los mismos moles, el pH queda **a mitad de camino** entre los dos pKa: (4,74 + 9,26)/2 = **7,0** (como un anfótero ⚠️).
+2. **Si echo 1 mmol de HCl:** se lo come el **AcO⁻** (AcO⁻ + H₃O⁺ → AcOH). Pero queda 9 AcO⁻ frente a 1 AcOH: pH ≈ 4,74 + log 9 ≈ **5,7**.
+3. **Si echo 1 mmol de NaOH:** se lo come el **NH₄⁺** (NH₄⁺ + OH⁻ → NH₃): pH ≈ 9,26 + log (1/9) ≈ **8,3**.
+
+**Respuestas:**
+- **T10-6.3 (V/F) y T10-6.11:** **verdadero / sí**: tiene «esponja» para el ácido (AcO⁻) y para la base (NH₄⁺), y su pH no depende de la concentración. **El matiz:** su capacidad es **pequeña**, porque pH 7 está lejos de los pKa de los dos pares: con 1 mmol se mueve 1,3 unidades, cuando un acético/acetato 10 + 10 mmol solo se movería 0,09. ⚠️ (El PDF no trae la respuesta; razonado con las diapositivas.)
+- **T10-4.2 (acetato sódico + cloruro de piridinio, mismos moles):** pH ≈ **5,0**, la media de 4,74 y 14 − 8,75 = 5,25. El PyH⁺ y el AcO⁻ casi no reaccionan entre sí, porque sus pKa están muy cerca (4,74 y 5,25): ninguno «gana» claramente al pasarse el H⁺. ⚠️ (Con números: la K de PyH⁺ + AcO⁻ ⇌ Py + AcOH es Ka(PyH⁺)/Ka(AcOH) = 10⁻⁵·²⁵ / 10⁻⁴·⁷⁴ = 10^(4,74 − 5,25) ≈ 0,3, y sale de sumar las dos reacciones, como en el Paso 4 del Tipo A.) **Sí** regula, y aquí **mejor** que el acetato de amonio, porque 5,0 está cerca de los dos pKa. ⚠️ (Respuesta mía.)
+
 ##### P10-16 · Segundo parcial, 11 de enero de 2016 (ej. 2) · Fórmico + formiato: pH, presión osmótica y NaOH para pH 4
 
 [[SOL 63:335-428]]

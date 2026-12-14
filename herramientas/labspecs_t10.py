@@ -406,7 +406,7 @@ D['TA_pelicula'] = P([('Lo que echo', [('HA', 10, 'r')], ['HA 0,10 M', 'aún no 
                       ('Equilibrio', [('HA', 9, 'r'), ('A⁻', 1, 'p'), ('H₃O⁺', 1, 'p')], ['0,10 − x · x · x', 'Ka = x² / (0,10 − x)'])],
                      titulo='Un ácido débil en agua, momento a momento (ejemplo: HA 0,10 M, Ka = 1,8·10⁻⁵)',
                      etiquetas=['HA + H₂O ⇌|A⁻ + H₃O⁺', 'hasta que|se cumple Ka'],
-                     caja_final=['x = √(Ka·c) = √(1,8·10⁻⁶) = 1,34·10⁻³ M → pH = 2,87',
+                     caja_final=['x = √(Ka·c) = √(1,8·10⁻⁵ · 0,10) = 1,34·10⁻³ M → pH = −log x = 2,87',
                                  'x es el 1,3 % de 0,10 → desprecio x frente a c (vale si c > 100·Ka)'])
 
 D['TB_pelicula'] = P([('Ácido débil solo', [('HA', 5, 'r')], ['10 mmol HA']),

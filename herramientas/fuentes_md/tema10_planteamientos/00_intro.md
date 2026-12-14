@@ -23,7 +23,7 @@ En ácido-base **todo** se entiende si te imaginas **el vaso con los iones dentr
 
 1. **Lo que echo:** las sustancias que dice el enunciado, con sus cantidades (en **mmol**, mejor).
 2. **Lo que reacciona:** si hay un **ácido o una base fuerte**, reacciona **del todo** con lo que pueda (→). Si solo hay débiles, se rompen **un poco** (⇌).
-3. **Lo que queda:** miro qué queda en el vaso y **según lo que quede** elijo la fórmula: ácido débil, base débil, anfótero, tampón o exceso de fuerte.
+3. **Lo que queda:** miro qué queda en el vaso y **según lo que quede** elijo la fórmula: ácido débil, base débil, anfótero, tampón o exceso de fuerte. (No hace falta que sepas ahora qué es cada cosa: te las explico **en orden**, cada una justo antes del primer problema que la usa.)
 
 **El paso 3 es el que decide todo el problema.** Cada problema tiene su película con los iones contados y en cada paso te digo en qué momento estás.
 
@@ -69,8 +69,8 @@ En ácido-base **todo** se entiende si te imaginas **el vaso con los iones dentr
 |---|---|---|
 | T10-2.1 | pH de un ácido fuerte concentrado | **Tipo A**, Paso 1 (teoría) |
 | T10-6.12 | ¿El NaHSO₃ tiene capacidad reguladora? | **P10-5 b)** (al final del Tipo C) |
-| T10-4.2 | Acetato sódico + cloruro de piridinio | **P10-9** (Tipo A) |
-| T10-6.3 y 6.11 | El acetato de amonio, ¿tampón? | **P10-9** (Tipo A) |
+| T10-4.2 | Acetato sódico + cloruro de piridinio | «¿Cómo funciona un tampón?» (Tipo B) |
+| T10-6.3 y 6.11 | El acetato de amonio, ¿tampón? | «¿Cómo funciona un tampón?» (Tipo B) |
 | T10-5.1 a 5.6 | Ácidos y bases de Lewis (seis veces) | final del **Tipo A** |
 | T10-6.8 | ¿El NaHCO₃ tiene capacidad reguladora? | **P10-10** (Tipo B) |
 | T10-6.4, 6.5, 6.7, 6.10, 6.13, 6.14 | **¿Cómo funciona un tampón?** (la que más cae) | **P10-15** (Tipo B) |

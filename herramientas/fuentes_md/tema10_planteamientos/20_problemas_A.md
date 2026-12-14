@@ -6,9 +6,7 @@
 
 ### La teoría que necesitas para este tipo (explicada desde cero)
 
-Todo el tipo A se resuelve con **una pregunta**: **¿qué hay en el vaso?** Según la respuesta, la fórmula es una u otra.
-
-[[IMG img/t10_TA_receta.svg 100%]]
+Todo el tipo A se resuelve con **una pregunta**: **¿qué hay en el vaso?** Según la respuesta, la cuenta es una u otra. Vamos a ir viendo cada caso, desde cero; al final de la teoría (Paso 5) tienes un dibujo resumen con todos.
 
 #### Paso 0 · Lo mínimo para entender ácidos y bases, desde cero
 
@@ -117,29 +115,56 @@ $$\text{HA} + \text{H}_2\text{O} \rightleftharpoons \text{A}^- + \text{H}_3\text
 
 $$K_a = \dfrac{x\cdot x}{c - x}$$
 
-**La pregunta del atajo** (diap. 12). La ecuación tiene una x abajo (c − x) que complica las cuentas. Pero como un ácido débil se rompe **muy poco**, x es pequeñísimo comparado con c: si tengo 0,10 M y se rompen 0,0013, quedan 0,0987, **casi lo mismo** que 0,10. Así que puedo cambiar c − x por c. ¿Cuándo vale? **Si c es más de 100 veces mayor que la Ka.** Entonces:
+**La pregunta del atajo** (diap. 12). La ecuación tiene una x abajo (c − x) que complica las cuentas. Pero como un ácido débil se rompe **muy poco**, x es pequeñísimo comparado con c: si tengo 0,10 M y se rompen 0,0013, quedan 0,0987, **casi lo mismo** que 0,10. Así que puedo cambiar c − x por c. ¿Cuándo vale? **Si c es más de 100 veces mayor que la Ka** (la regla de la diapositiva 12). Por qué esa regla: cuanto más grande es c comparado con la Ka, **menor parte** del ácido se rompe; con c > 100·Ka se rompe como mucho un 10 % y el error de cambiar c − x por c es pequeño. Al final siempre lo compruebo: si α (lo roto entre lo que eché) sale **menor del 5 %**, el atajo era bueno. Entonces:
 
 $$x = \sqrt{K_a\cdot c}$$
 
-(Sale de x²/c = Ka → x² = Ka·c → raíz cuadrada.) Si no vale el atajo, **ecuación de segundo grado** (x² + Ka·x − Ka·c = 0), con la fórmula de las matemáticas.
+(Sale así: con el atajo, Ka = x²/c. Paso la c que divide al otro lado multiplicando: x² = Ka·c. Y hago la raíz cuadrada: x = √(Ka·c).)
 
-**Ejemplo con números:** acético 0,10 M, Ka = 1,8·10⁻⁵. 100·Ka = 0,0018 < 0,10 → atajo: x = √(1,8·10⁻⁶) = 1,34·10⁻³ M → **pH 2,87**. α = 1,34·10⁻³/0,10 = 1,3 % (< 5 %, el atajo era bueno).
+**Ejemplo con números:** acético 0,10 M, Ka = 1,8·10⁻⁵.
+1. ¿Vale el atajo? 100·Ka = 100 · 1,8·10⁻⁵ = 0,0018, y c = 0,10 es mayor → **sí**.
+2. x = √(Ka·c) = √(1,8·10⁻⁵ · 0,10) = √(1,8·10⁻⁶) = **1,34·10⁻³ M** = [H₃O⁺].
+3. pH = −log(1,34·10⁻³) = **2,87**.
+4. Compruebo: α = 1,34·10⁻³ / 0,10 = 0,013 = **1,3 %** (< 5 %, el atajo era bueno).
+
+**Si NO vale el atajo: la ecuación de segundo grado, paso a paso.** Lo hago con los números del P10-1 (c = 0,0500 M, Ka = 1,253·10⁻³), que es donde la vas a usar la primera vez:
+1. **Escribo la Ka con la fila del equilibrio:** 1,253·10⁻³ = x² / (0,0500 − x).
+2. **Paso el (0,0500 − x), que divide, al otro lado multiplicando:** 1,253·10⁻³ · (0,0500 − x) = x².
+3. **Reparto la multiplicación** (el 1,253·10⁻³ multiplica a los dos trozos del paréntesis): 6,265·10⁻⁵ − 1,253·10⁻³·x = x².
+4. **Lo paso todo al lado de la x²** (lo que resta pasa sumando y al revés), para que quede «= 0»: **x² + 1,253·10⁻³·x − 6,265·10⁻⁵ = 0**.
+5. **Es una ecuación de segundo grado** de las de matemáticas, a·x² + b·x + c = 0, con **a = 1** (lo que va con x²), **b = 1,253·10⁻³** (lo que va con x) y **c = −6,265·10⁻⁵** (el número solo, **con su signo menos**). (Ojo: esta «c» de la fórmula de matemáticas no es la concentración; es el número suelto.)
+6. **La fórmula de siempre:** x = [−b ± √(b² − 4·a·c)] / (2·a). Como c es negativo, «− 4·a·c» se convierte en «+ 4 · 6,265·10⁻⁵». Me quedo con el **+** de la raíz, porque con el − saldría una x negativa, y una concentración no puede ser negativa:
+
+$$x = \dfrac{-1{,}253\cdot 10^{-3} + \sqrt{(1{,}253\cdot 10^{-3})^2 + 4\cdot 6{,}265\cdot 10^{-5}}}{2} = 7{,}31\cdot 10^{-3}\ \text{M}$$
+
+**Siempre es igual**, cambiando los números: **x² + Ka·x − Ka·c = 0** (con Kb si es una base). Por eso, en los problemas, a partir de ahora escribo directamente esa ecuación y la fórmula.
 
 #### Paso 3 · Una base débil: lo mismo, pero con OH⁻
 
-B + H₂O ⇌ BH⁺ + OH⁻. Misma tabla y misma fórmula, pero **x es [OH⁻]**: saco el pOH y luego **pH = 14 − pOH**.
+B + H₂O ⇌ BH⁺ + OH⁻. Misma película que el ácido: echo c de base, se convierten x en BH⁺ y salen x de OH⁻.
 
-**Ejemplo:** NH₃ 0,10 M, Kb = 1,8·10⁻⁵ → x = 1,34·10⁻³ M de OH⁻ → pOH 2,87 → **pH 11,13**.
+| | B | BH⁺ | OH⁻ |
+|---|---|---|---|
+| Lo que echo | c | 0 | 0 |
+| Equilibrio | c − x | x | x |
+
+Misma fórmula (Kb = x²/(c − x), atajo x = √(Kb·c)), pero **ahora x es [OH⁻]**, no [H₃O⁺]. Así que con x saco el **pOH** y luego **pH = 14 − pOH**.
+
+**Ejemplo:** NH₃ 0,10 M, Kb = 1,8·10⁻⁵ → x = √(1,8·10⁻⁵ · 0,10) = 1,34·10⁻³ M de OH⁻ → pOH = −log(1,34·10⁻³) = 2,87 → pH = 14 − 2,87 = **11,13** (básico, como tiene que ser).
 
 #### Paso 4 · Una sal: ¿qué ion hace algo?
 
 Una sal se separa entera en sus iones (NaCl → Na⁺ + Cl⁻). Algunos de esos iones **reaccionan con el agua** pasándose la pelota (H⁺): a eso se le llama **hidrólisis** («romper el agua»). Para saber quién lo hace, pregunto a cada ion **de dónde viene** (diap. 19-20):
 - Na⁺, K⁺, Cl⁻, NO₃⁻ vienen de **fuertes** (NaOH, KOH, HCl, HNO₃). Piensa en el Cl⁻: es lo que queda del HCl, que suelta su H⁺ **siempre** (puerta de solo ida). Así que el Cl⁻ **nunca** vuelve a coger un H⁺. No hacen nada: son **espectadores** (miran).
 - En cambio, el ion que viene de un **débil** sí que hace algo, porque su pareja es un equilibrio (puerta de ida y vuelta):
-- **El anión de un ácido débil** (HCOO⁻, AcO⁻, CO₃²⁻) **es una base débil**. Su Kb = Kw/Ka.
-- **El catión de una base débil** (NH₄⁺) **es un ácido débil**. Su Ka = Kw/Kb.
+- **El anión de un ácido débil** (HCOO⁻, AcO⁻, CO₃²⁻) **es una base débil**: puede volver a coger el H⁺ que soltó su ácido. Su Kb = Kw/Ka (de dónde sale, justo debajo de la tabla).
+- **El catión de una base débil** (NH₄⁺) **es un ácido débil**: puede soltar el H⁺ que cogió el NH₃. Su Ka = Kw/Kb.
 
-**Ejemplo:** formiato potásico 0,250 M (pKa del fórmico = 3,74). El K⁺ no hace nada; el HCOO⁻ es una base con pKb = 14 − 3,74 = 10,26 → x = √(10⁻¹⁰·²⁶ · 0,250) = 3,7·10⁻⁶ M de OH⁻ → **pH 8,57** (P10-9).
+**Ejemplo:** formiato potásico 0,250 M (pKa del fórmico = 3,74), el del P10-9.
+1. HCOOK → K⁺ + HCOO⁻. El K⁺ viene de la KOH (fuerte): no hace nada. El HCOO⁻ viene del fórmico (débil): es una base.
+2. Su pKb = 14 − 3,74 = 10,26 (de dónde sale el 14, justo debajo) → Kb = 10⁻¹⁰·²⁶ = 5,5·10⁻¹¹.
+3. Es una base débil (Paso 3): x = √(Kb·c) = √(5,5·10⁻¹¹ · 0,250) = 3,7·10⁻⁶ M de OH⁻.
+4. pOH = −log(3,7·10⁻⁶) = 5,43 → pH = 14 − 5,43 = **8,57** (algo básico).
 
 [[IMG img/t10_T_hidrolisis.svg 100%]]
 
@@ -150,15 +175,48 @@ Una sal se separa entera en sus iones (NaCl → Na⁺ + Cl⁻). Algunos de esos 
 | ácido fuerte + base fuerte | NaCl, KNO₃ | nadie | 7 | (el NaCl del P10-11) |
 | ácido débil + base fuerte | HCOOK, AcONa | el anión coge H⁺ | > 7 | P10-9: 8,57 |
 | ácido fuerte + base débil | NH₄Cl | el catión da H⁺ | < 7 | P10-42: 4,78 |
-| ácido débil + base débil | acetato de amonio | los dos | depende de Ka y Kb | pregunta al final del tipo A |
+| ácido débil + base débil | acetato de amonio | los dos | depende de Ka y Kb | pregunta del Tipo B (después del tampón) |
 
-**La K del ion** se saca de su pareja: **Ka · Kb = Kw = 10⁻¹⁴**, o con logaritmos, **pKa + pKb = 14** (diap. 19). ⚠️ (Por qué: si sumas la reacción del ácido y la de su base conjugada, sale la del agua; y sumar reacciones es multiplicar sus K, Paso 3 del Tipo A del Tema 9.) **En la práctica:** ¿me dan el pKa del acético (4,74) y tengo acetato? Su pKb = 14 − 4,74 = 9,26.
+**La K del ion** se saca de su pareja: **Ka · Kb = Kw = 10⁻¹⁴**, o con logaritmos, **pKa + pKb = 14** (diap. 19).
+
+⚠️ **De dónde sale** (no está así en la diapositiva). Escribo las dos reacciones de la pareja acético/acetato y las sumo:
+
+| | Reacción | Su K |
+|---|---|---|
+| El ácido suelta su H⁺ | AcOH + H₂O ⇌ AcO⁻ + H₃O⁺ | Ka |
+| La base coge un H⁺ | AcO⁻ + H₂O ⇌ AcOH + OH⁻ | Kb |
+| **Sumadas** (el AcOH y el AcO⁻ salen a los dos lados y se tachan) | **H₂O + H₂O ⇌ H₃O⁺ + OH⁻** | **Ka · Kb** |
+
+La suma es **la reacción del agua**, cuya K es Kw. Y sumar reacciones es **multiplicar** sus K (Tema 9, Tipo A, Paso 3, las salas A → B → C). Así que **Ka · Kb = Kw = 10⁻¹⁴**.
+
+**Con logaritmos:** hago −log a los dos lados. El log de una multiplicación es la **suma** de los logs, así que −log Ka + (−log Kb) = −log 10⁻¹⁴, o sea, **pKa + pKb = 14**.
+
+**En la práctica:** ¿me dan el pKa del acético (4,74) y tengo acetato? Su pKb = 14 − 4,74 = 9,26. Con números: Ka = 1,8·10⁻⁵, Kb = 10⁻¹⁴ / 1,8·10⁻⁵ = 5,6·10⁻¹⁰.
 
 #### Paso 5 · Varios H: polipróticos y anfóteros
 
-- **Poliprótico** = ácido con **varios H** que puede soltar, uno detrás de otro (H₂A tiene 2; H₃PO₄, 3). Cada H tiene su Ka (Ka1, Ka2, Ka3), y cada una mucho más pequeña que la anterior (cuesta más soltar el segundo).
-- **H₂A, H₃PO₄** (polipróticos): **solo la 1.ª Ka da el pH** (diap. 18), porque el segundo H casi no se suelta. Y la última especie sale igual a la Ka siguiente: en un H₂A, **[A²⁻] = Ka2**.
-- **HA⁻ de un poliprótico** (HCO₃⁻, HSO₃⁻, H₂PO₄⁻, HOx⁻): puede **dar** un H⁺ y puede **cogerlo**. Es **anfótero**: **pH = (pKa1 + pKa2)/2** (diap. 38), sin importar la concentración.
+**Poliprótico** = ácido con **varios H** que puede soltar, uno detrás de otro (H₂A tiene 2; H₃PO₄, 3). Cada H tiene su Ka (Ka1, Ka2, Ka3), y cada una **mucho más pequeña** que la anterior: cuesta más soltar el segundo H⁺, porque el HA⁻ ya tiene carga negativa y «sujeta» más al H⁺ que le queda.
+
+**La película de un H₂A** (con el malónico del P10-7: 0,750 M, Ka1 = 1,58·10⁻³, Ka2 = 1,86·10⁻⁶):
+1. **Primera ruptura:** H₂A + H₂O ⇌ HA⁻ + H₃O⁺ (Ka1). Es un ácido débil normal (Paso 2): salen x de HA⁻ y x de H₃O⁺ (x = 0,0337 M).
+2. **Segunda ruptura:** HA⁻ + H₂O ⇌ A²⁻ + H₃O⁺ (Ka2). Ka2 es unas 1000 veces más pequeña y además ya hay mucho H₃O⁺ en el vaso que la frena (Le Châtelier: hay mucho producto). **Casi no pasa nada**: el H₃O⁺ que añade es despreciable. Por eso **el pH sale solo de la Ka1** (diap. 18).
+3. **¿Cuánto A²⁻ hay?** Escribo la Ka2 y meto lo que ya sé de la 1.ª ruptura, [HA⁻] = [H₃O⁺] = x:
+
+$$K_{a2} = \dfrac{[\text{A}^{2-}]\cdot[\text{H}_3\text{O}^+]}{[\text{HA}^-]} = \dfrac{[\text{A}^{2-}]\cdot x}{x}$$
+
+   La x está arriba y abajo multiplicando, así que **se tacha** (como 5·3/3 = 5). Queda **[A²⁻] = Ka2** = 1,86·10⁻⁶ M. Solo funciona así cuando [HA⁻] y [H₃O⁺] valen lo mismo, es decir, en el ácido H₂A solo.
+
+**Anfótero** = el HA⁻ de un poliprótico (HCO₃⁻, HSO₃⁻, H₂PO₄⁻, HOx⁻) **echado solo en agua** (como sal: NaHCO₃, NaHSO₃…). Tiene un H⁺ que puede **soltar** (hace de ácido, con Ka2) y puede **coger** otro (hace de base, volviendo a H₂A). Hace las dos cosas un poquito y **se queda en medio**:
+
+$$\text{pH} = \dfrac{pK_{a1} + pK_{a2}}{2} \quad \text{(diap. 38)}$$
+
+- **Ejemplo:** NaHCO₃ (pKa1 = 6,36, pKa2 = 10,33) → pH = (6,36 + 10,33)/2 = **8,35**.
+- **No depende de la concentración:** NaHCO₃ 0,1 M o 0,01 M dan el mismo pH.
+- ⚠️ La fórmula es de la diapositiva; la deducción completa es larga y no la piden. La idea: lo que suelta (según Ka2) y lo que coge (según Ka1) se compensan, y el pH queda **justo a mitad de camino** entre los dos pKa.
+
+**Todo el tipo A en un dibujo** (ahora que ya has visto cada caso; vuelve a él cuando no sepas por dónde empezar un problema):
+
+[[IMG img/t10_TA_receta.svg 100%]]
 
 **Recuerda en tres líneas:**
 1. **¿Qué hay en el vaso?** Fuerte → c. Débil → tabla con Ka o Kb. Sal → mira qué ion hace algo.
@@ -175,7 +233,7 @@ No es química nueva: son las cuentas que vas a hacer en todos los problemas del
 
 $$K_a \cdot K_b = 10^{-14} \qquad pK_a + pK_b = 14 \qquad [\text{OH}^-] = \dfrac{10^{-14}}{[\text{H}_3\text{O}^+]}$$
 
-**3. La ecuación de segundo grado** (cuando no vale el atajo):
+**3. La ecuación de segundo grado** (cuando no vale el atajo; de dónde sale, paso a paso, en el Paso 2). Con la ecuación x² + K·x − K·c = 0 (K es la Ka o la Kb, y c la concentración), la fórmula queda:
 
 $$x = \dfrac{-K + \sqrt{K^2 + 4\,K\,c}}{2}$$
 
@@ -186,7 +244,7 @@ $$x = \dfrac{-K + \sqrt{K^2 + 4\,K\,c}}{2}$$
 - **Saco la concentración de cada especie** en el equilibrio: [HA] = c − x, [A⁻] = x, [H₃O⁺] = x, [Na⁺] = c…
 - **c_total = la suma** de todas (las moléculas sin romper **y** los iones). En un ácido débil: (c − x) + x + x = **c + x**.
 - Π = c_total · R · T, con R = 0,08206 atm·L/(mol·K), la constante de los gases, y T en kelvin.
-- ΔTf = Kf · m_total. Si la disolución es diluida y su densidad es la del agua, **m ≈ M**.
+- ΔTf = Kf · m_total (Kf es la constante crioscópica del Tema 8, la del agua 1,86 °C·kg/mol). La m es la **molalidad** (moles por kg de **agua**), no la molaridad (moles por litro de **disolución**). Si la disolución es diluida y su densidad es la del agua, 1 L de disolución ≈ 1 kg de agua, así que **m ≈ M**.
 
 ### La historia, momento a momento
 
@@ -250,11 +308,16 @@ HA + A⁻ + H₃O⁺ --[④ suma]--> 0,0573 M --[⑤ ΔTf = Kf·m]--> !Tf
 
 $$K_a = 10^{-2{,}902} = 1{,}253\cdot 10^{-3}$$
 
-**② ¿Vale el atajo?** 100·Ka = 0,1253, y c = 0,0500 es **más pequeño**. El ácido se va a romper bastante: x no se puede despreciar (si lo hiciera, x = √(Ka·c) = 7,9·10⁻³, un 8 % de error).
+**② ¿Vale el atajo?** 100·Ka = 0,1253, y c = 0,0500 es **más pequeño**. El ácido se va a romper bastante: x no se puede despreciar (si lo hiciera, x = √(Ka·c) = 7,9·10⁻³ en vez del 7,31·10⁻³ de verdad: me pasaría un 8 %).
 
-**③ Cuánto se rompe** (momento 3: la Ka con la fila del equilibrio)
+**③ Cuánto se rompe** (momento 3: la Ka con la fila del equilibrio). Es **exactamente** el ejemplo que hice paso a paso en el Paso 2 de la teoría; aquí lo resumo:
+1. 1,253·10⁻³ = x² / (0,0500 − x).
+2. Paso el paréntesis multiplicando: 1,253·10⁻³ · (0,0500 − x) = x² → reparto: 6,265·10⁻⁵ − 1,253·10⁻³·x = x².
+3. Todo a un lado:
 
-$$\dfrac{x^2}{0{,}0500 - x} = 1{,}253\cdot 10^{-3} \quad\Rightarrow\quad x^2 + 1{,}253\cdot 10^{-3}\,x - 6{,}265\cdot 10^{-5} = 0$$
+$$x^2 + 1{,}253\cdot 10^{-3}\,x - 6{,}265\cdot 10^{-5} = 0$$
+
+4. Fórmula de segundo grado con a = 1, b = 1,253·10⁻³, c = −6,265·10⁻⁵ (me quedo con el «+»):
 
 $$x = \dfrac{-1{,}253\cdot 10^{-3} + \sqrt{(1{,}253\cdot 10^{-3})^2 + 4\cdot 6{,}265\cdot 10^{-5}}}{2} = 7{,}31\cdot 10^{-3}\ \text{M}$$
 
@@ -428,7 +491,7 @@ RESULTADO: **α ≈ 32 % · Ka ≈ 1,5·10⁻²**
 **¿Qué pasa? Momento a momento:**
 - **Momento 1:** echo H₃PO₄ 0,2000 M.
 - **Momento 2:** la primera ruptura (Ka1) suelta x de H₂PO₄⁻ y x de H₃O⁺. Es la única que importa: se rompe un 17 %.
-- **Momento 3:** el H₂PO₄⁻ podría soltar otro H⁺ (Ka2), pero con Ka2 = 6,3·10⁻⁸ y con tanto H₃O⁺ ya en el vaso (ion común), casi no lo hace. Y el HPO₄²⁻, todavía menos.
+- **Momento 3:** el H₂PO₄⁻ podría soltar otro H⁺ (Ka2), pero con Ka2 = 6,3·10⁻⁸ y con tanto H₃O⁺ ya en el vaso (que lo empuja hacia atrás, Le Châtelier del Tema 9), casi no lo hace. Y el HPO₄²⁻, todavía menos.
 
 **Reacción** H₃PO₄ + H₂O ⇌ H₂PO₄⁻ + H₃O⁺ (Ka1) · H₂PO₄⁻ + H₂O ⇌ HPO₄²⁻ + H₃O⁺ (Ka2) · HPO₄²⁻ + H₂O ⇌ PO₄³⁻ + H₃O⁺ (Ka3)
 
@@ -441,7 +504,7 @@ Ka2 = [HPO₄²⁻]·x / x --[④]--> !HPO₄²⁻ = Ka2 --[⑤ Ka3 = PO₄³⁻
 0,2000 + x --[⑦ × R·T (303 K)]--> !Π
 ]]
 
-**① La 1.ª ruptura** (segundo grado; c = 0,2000, Ka1 = 7,1·10⁻³)
+**① La 1.ª ruptura** (segundo grado, igual que en el P10-1: paso el paréntesis multiplicando y todo a un lado → x² + 7,1·10⁻³·x − 1,42·10⁻³ = 0, porque Ka1·c = 7,1·10⁻³ · 0,2000 = 1,42·10⁻³)
 
 $$\dfrac{x^2}{0{,}2000 - x} = 7{,}1\cdot 10^{-3} \quad\Rightarrow\quad x = \dfrac{-7{,}1\cdot10^{-3} + \sqrt{(7{,}1\cdot10^{-3})^2 + 4\cdot 7{,}1\cdot10^{-3}\cdot 0{,}2000}}{2} = 0{,}0343\ \text{M}$$
 
@@ -455,11 +518,11 @@ $$\text{pH} = -\log 0{,}0343 = 1{,}47$$
 
 $$\alpha = \dfrac{0{,}0343}{0{,}2000}\cdot 100 = 17\ \%$$
 
-**④ HPO₄²⁻** (meto en la Ka2 las concentraciones de la 1.ª: [H₂PO₄⁻] = [H₃O⁺] y se van)
+**④ HPO₄²⁻** (lo de la teoría, Paso 5: meto en la Ka2 lo que sé de la 1.ª ruptura, [H₂PO₄⁻] = [H₃O⁺] = 0,0343. Están una arriba y otra abajo con el mismo número, así que **se tachan**)
 
 $$K_{a2} = \dfrac{[\text{HPO}_4^{2-}]\,[\text{H}_3\text{O}^+]}{[\text{H}_2\text{PO}_4^-]} \quad\Rightarrow\quad [\text{HPO}_4^{2-}] = K_{a2} = 6{,}3\cdot 10^{-8}\ \text{M}$$
 
-**⑤ PO₄³⁻** (meto en la Ka3)
+**⑤ PO₄³⁻** (escribo la Ka3 = [PO₄³⁻]·[H₃O⁺] / [HPO₄²⁻] y **despejo** el PO₄³⁻: paso el [HPO₄²⁻] que divide multiplicando y el [H₃O⁺] que multiplica dividiendo)
 
 $$[\text{PO}_4^{3-}] = \dfrac{K_{a3}\,[\text{HPO}_4^{2-}]}{[\text{H}_3\text{O}^+]} = \dfrac{4{,}2\cdot10^{-13}\cdot 6{,}3\cdot 10^{-8}}{0{,}0343} = 7{,}7\cdot 10^{-19}\ \text{M}$$
 
@@ -471,11 +534,11 @@ $$[\text{OH}^-] = \dfrac{10^{-14}}{0{,}0343} = 2{,}9\cdot 10^{-13}\ \text{M}$$
 
 $$\Pi = 0{,}2343 \cdot 0{,}08206 \cdot 303{,}15 = 5{,}83\ \text{atm}$$
 
-RESULTADO: **pH = 1,47 · α = 17 % · [H₃PO₄] = 0,166 M · [H₂PO₄⁻] = [H₃O⁺] = 0,034 M · [HPO₄²⁻] = 6,3·10⁻⁸ M · [PO₄³⁻] = 7,8·10⁻¹⁹ M · [OH⁻] = 2,9·10⁻¹³ M · Π ≈ 5,82 atm**
+RESULTADO: **pH = 1,47 · α = 17 % · [H₃PO₄] = 0,166 M · [H₂PO₄⁻] = [H₃O⁺] = 0,034 M · [HPO₄²⁻] = 6,3·10⁻⁸ M · [PO₄³⁻] = 7,7·10⁻¹⁹ M · [OH⁻] = 2,9·10⁻¹³ M · Π ≈ 5,83 atm** (el profesor: 7,8·10⁻¹⁹ y 5,82, por redondeos)
 
 **Lo que tienes que llevarte:**
 - **Poliprótico: el pH sale solo de Ka1.** Las demás especies se sacan metiendo lo que ya sabes en Ka2 y Ka3, **de una en una**.
-- **[HPO₄²⁻] = Ka2** (la «penúltima» especie de un poliprótico solo es igual a la Ka siguiente).
+- **[HPO₄²⁻] = Ka2**, por lo mismo que [A²⁻] = Ka2 en un H₂A (teoría, Paso 5): en la Ka2, [H₂PO₄⁻] y [H₃O⁺] valen lo mismo y se tachan.
 - **Las especies minúsculas no cuentan en la Π**: solo las que están en cantidades apreciables.
 
 ##### P10-5 a) · Primera convocatoria, 6 de febrero de 2015 (ej. 2) · Bisulfito sódico (NaHSO₃): SO₃²⁻ y pH (el b, en el Tipo C)
@@ -559,7 +622,7 @@ $$c = \dfrac{1{,}00 / 105{,}99}{0{,}100} = 0{,}0943\ \text{M}$$
 
 $$pK_{b1} = 14 - pK_{a2} = 14 - 12{,}3 = 1{,}7 \qquad K_{b1} = 10^{-1{,}7} = 0{,}0200$$
 
-**③ Cuánto OH⁻** (100·Kb1 = 2,0 > 0,0943 → segundo grado)
+**③ Cuánto OH⁻** (100·Kb1 = 2,0 > 0,0943 → segundo grado, como en el P10-1 pero con Kb: x² + 0,0200·x − 0,001886 = 0, porque Kb1·c = 0,0200 · 0,0943 = 0,001886)
 
 $$\dfrac{x^2}{0{,}0943 - x} = 0{,}0200 \quad\Rightarrow\quad x = \dfrac{-0{,}0200 + \sqrt{0{,}0200^2 + 4\cdot0{,}0200\cdot0{,}0943}}{2} = 0{,}0345\ \text{M}$$
 
@@ -569,7 +632,7 @@ $$\text{pOH} = -\log 0{,}0345 = 1{,}46 \qquad \text{pH} = 14 - 1{,}46 = 12{,}54$
 
 **⑤ Las demás especies**
 - [HCO₃⁻] = [OH⁻] = **0,0345 M**; [CO₃²⁻] = 0,0943 − 0,0345 = **0,0598 M**.
-- [H₂CO₃]: en Kb2 = [H₂CO₃][OH⁻]/[HCO₃⁻], [OH⁻] y [HCO₃⁻] son iguales y se van → **[H₂CO₃] = Kb2 = 10⁻⁽¹⁴ ⁻ ⁶·⁵⁾ = 3,16·10⁻⁸ M**.
+- [H₂CO₃]: en Kb2 = [H₂CO₃][OH⁻]/[HCO₃⁻], [OH⁻] y [HCO₃⁻] valen lo mismo (0,0345) y se tachan, igual que el [A²⁻] = Ka2 del Paso 5 → **[H₂CO₃] = Kb2**. Kb2 sale de la Ka1 (la del H₂CO₃, que es la pareja del HCO₃⁻): pKb2 = 14 − 6,5 = 7,5 → Kb2 = 10⁻⁷·⁵ = **3,16·10⁻⁸ M**.
 - [H₃O⁺] = 10⁻¹⁴/0,0345 = **2,9·10⁻¹³ M**. [Na⁺] = 2·0,0943 = **0,189 M**.
 
 RESULTADO: **pH = 12,54 · [OH⁻] = [HCO₃⁻] = 3,45·10⁻² M · [CO₃²⁻] = 5,98·10⁻² M · [H₂CO₃] = 3,16·10⁻⁸ M · [H₃O⁺] = 2,88·10⁻¹³ M**
@@ -611,7 +674,7 @@ x --[④ Ka2]--> !A²⁻ = Ka2
 
 $$c = \dfrac{19{,}5/104{,}06}{0{,}250} = 0{,}750\ \text{M}$$
 
-**② 1.ª ruptura** (Ka1 = 10⁻²·⁸⁰ = 1,585·10⁻³; con el atajo, x = √(1,585·10⁻³·0,750) = 0,0345; con segundo grado:)
+**② 1.ª ruptura** (Ka1 = 10⁻²·⁸⁰ = 1,585·10⁻³; con el atajo, x = √(1,585·10⁻³·0,750) = 0,0345; con segundo grado, como en el P10-1: x² + 1,585·10⁻³·x − 1,189·10⁻³ = 0, porque Ka1·c = 1,585·10⁻³ · 0,750 = 1,189·10⁻³)
 
 $$x = \dfrac{-1{,}585\cdot10^{-3} + \sqrt{(1{,}585\cdot10^{-3})^2 + 4\cdot1{,}585\cdot10^{-3}\cdot0{,}750}}{2} = 0{,}0337\ \text{M}$$
 
@@ -621,7 +684,7 @@ $$\text{pH} = -\log 0{,}0337 = 1{,}47$$
 
 [H₂A] = 0,750 − 0,0337 = **0,716 M**; [HA⁻] = [H₃O⁺] = **0,0337 M**.
 
-**④ A²⁻** (en la Ka2, [HA⁻] y [H₃O⁺] se van)
+**④ A²⁻** (teoría, Paso 5: en la Ka2, [HA⁻] y [H₃O⁺] valen lo mismo y se tachan)
 
 $$[\text{A}^{2-}] = K_{a2} = 10^{-5{,}73} = 1{,}86\cdot 10^{-6}\ \text{M}$$
 
@@ -721,41 +784,18 @@ RESULTADO: **formiato potásico: pH = 8,57 · bicarbonato potásico: pH = 8,35**
 - **Ion que solo puede coger H⁺** (HCOO⁻, AcO⁻, CO₃²⁻) → **base débil con Kb = Kw/Ka**.
 - **Ion que puede dar y coger** (HCO₃⁻) → **anfótero**: media de los pKa, sin importar la concentración.
 
-<div class="preg-aviso">🎓 <b>Pregunta de teoría de examen</b> · sale de lo que acabas de hacer</div>
-
-##### T10-4.2 · Primera convocatoria, 20 de enero de 2022 (ej. 1d) · Acetato sódico + cloruro de piridinio
-
-[[SOL|Pregunta del examen| 148:457-515]]
-
-##### T10-6.3 · Segunda convocatoria, 16 de junio de 2014 (ej. 1e, V/F) y T10-6.11 · Primera convocatoria, 5 de febrero de 2019 (ej. 1d) · El acetato de amonio, ¿tampón?
-
-[[SOL|Pregunta del examen (2014)| 48:326-342]]
-
-[[SOL|Pregunta del examen (2019)| 104:482-542]]
-
-[[IMG img/t10_Q_amonio.svg 100%]]
-
-**Las tres preguntas son la misma situación:** en el vaso hay **un ácido débil y una base débil que NO son pareja** (NH₄⁺ y AcO⁻; o PyH⁺ y AcO⁻). Es lo del P10-9 (dos sales que hidrolizan), pero con un ion ácido y otro básico a la vez.
-
-**Míralo en el dibujo** (acetato de amonio, 10 mmol de cada ion):
-1. **Solo:** el NH₄⁺ tira el pH hacia abajo y el AcO⁻ hacia arriba. Con los mismos moles, el pH queda **a mitad de camino** entre los dos pKa: (4,74 + 9,26)/2 = **7,0** (como un anfótero ⚠️).
-2. **Si echo 1 mmol de HCl:** se lo come el **AcO⁻** (AcO⁻ + H₃O⁺ → AcOH). Pero queda 9 AcO⁻ frente a 1 AcOH: pH ≈ 4,74 + log 9 ≈ **5,7**.
-3. **Si echo 1 mmol de NaOH:** se lo come el **NH₄⁺** (NH₄⁺ + OH⁻ → NH₃): pH ≈ 9,26 + log (1/9) ≈ **8,3**.
-
-**Respuestas:**
-- **T10-6.3 (V/F) y T10-6.11:** **verdadero / sí**: tiene «esponja» para el ácido (AcO⁻) y para la base (NH₄⁺), y su pH no depende de la concentración. **El matiz:** su capacidad es **pequeña**, porque pH 7 está lejos de los pKa de los dos pares: con 1 mmol se mueve 1,3 unidades, cuando un acético/acetato 10 + 10 mmol solo se movería 0,09. ⚠️ (El PDF no trae la respuesta; razonado con las diapositivas.)
-- **T10-4.2 (acetato sódico + cloruro de piridinio, mismos moles):** pH ≈ **5,0**, la media de 4,74 y 14 − 8,75 = 5,25. El PyH⁺ y el AcO⁻ casi no reaccionan entre sí (pKa muy cercanos: K = 10^(4,74 − 5,25) ≈ 0,3). **Sí** regula, y aquí **mejor** que el acetato de amonio, porque 5,0 está cerca de los dos pKa. ⚠️ (Respuesta mía.)
-
 ### Lo que cae de teoría y no sale en los problemas: ácidos y bases de Lewis (diap. 21-22)
 
 [[IMG img/t10_T_lewis.svg 100%]]
 
-**Con lo que ya has hecho:** en todos los problemas con NH₃ (P10-42, P10-62…) el NH₃ **coge un H⁺**. ¿Con qué lo coge? Con su **par de electrones libre** del N. Lewis generaliza eso **sin hablar de H⁺**:
+**Con lo que ya has visto:** en el Paso 0, el NH₃ **coge un H⁺** del agua. ¿Con qué lo coge? El N del NH₃ tiene **dos electrones que no usa en ningún enlace** (un **par libre** o «par solitario»), y con ellos «agarra» el H⁺, que no tiene ningún electrón. Lewis generaliza eso **sin hablar de H⁺**:
 - **Base de Lewis:** **da un par de electrones** (tiene pares solitarios): NH₃, H₂O, OH⁻, F⁻, Cl⁻, aminas, éteres.
 - **Ácido de Lewis:** **acepta ese par** (le falta un par o tiene sitio libre): BF₃, AlCl₃, FeCl₃, los cationes metálicos (Cu²⁺, Fe³⁺, Al³⁺) y el propio H⁺.
 - Al juntarse forman un **enlace covalente coordinado** (los dos electrones los pone la base) y el producto es un **aducto**: BF₃ + :NH₃ → F₃B←NH₃.
 
-**Lo que hay que saber de la diap. 22:** todo ácido de Brønsted es de Lewis (el H⁺ acepta un par), pero **no al revés**: el BF₃ **no tiene ningún H**. El FeCl₃ y el AlCl₃ se usan como **catalizadores** (Friedel-Crafts). El Al₂O₃ es **anfótero de Lewis**. Y los **complejos del Tema 11** son esto mismo: el metal recibe pares de los ligandos.
+**Lo que hay que saber de la diap. 22:** todo ácido de Brønsted es de Lewis (el H⁺ acepta un par), pero **no al revés**: el BF₃ **no tiene ningún H**. El FeCl₃ y el AlCl₃ se usan como **catalizadores** (en una reacción de química orgánica llamada Friedel-Crafts; solo hace falta el nombre). El Al₂O₃ es **anfótero de Lewis**. Y los **complejos del Tema 12** son esto mismo: el metal recibe pares de los ligandos.
+
+**Dos palabras que salen en las respuestas:** el **octeto** es la regla de que un átomo «quiere» tener **8 electrones** a su alrededor (del tema de enlace). El B del BF₃ solo tiene **6**: le **faltan 2**, justo un par → por eso acepta uno.
 
 <div class="preg-aviso">🎓 <b>Pregunta de teoría de examen</b> · sale de lo que acabas de hacer</div>
 
