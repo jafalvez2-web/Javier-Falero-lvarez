@@ -846,45 +846,115 @@ RESULTADO: **40,7 mL de NaOH 2,0 M · [Na⁺] = 0,151 M, [H₂Cit⁻] = 0,034 M,
 
 ### Los detalles del enunciado
 
-- **«250 mL de NaH₂PO₄ 0,120 M con 150 mL de Na₂HPO₄ 0,280 M»**: 30 mmol H₂PO₄⁻ + 42 mmol HPO₄²⁻ → ya es un tampón (pKa2 = 7,21).
-- **«¿NaOH 6 M o HCl 6 M… para pH 7,0?»**: primero, el pH que tiene.
-- **«pKa del H₃PO₄: 2,12, 7,21, 12,67»**: ⚠️ valores un poco distintos de otros exámenes; uso estos.
+- **«Se prepara una disolución mezclando 250 mL de NaH₂PO₄ 0,120 M con 150 mL de Na₂HPO₄ 0,280 M»**: echo dos botellas en el mismo vaso. Las dos son sales y se rompen enteras:
+  - NaH₂PO₄ → Na⁺ + **H₂PO₄⁻**
+  - Na₂HPO₄ → **2** Na⁺ + **HPO₄²⁻** (lleva dos Na, suelta dos Na⁺)
+- H₂PO₄⁻ y HPO₄²⁻ son **la misma cosa con un H de diferencia** (la pareja del 2.º H del fosfórico, como en el P10-20). Tener las dos juntas = **ya es un tampón** antes de echar nada.
+- **«A) Calcula qué volumen de NaOH 6 M o de HCl 6 M hay que añadir para tener una disolución reguladora de pH 7,0»**: no dicen cuál de los dos. **Primero miro el pH que tengo** y decido si subir (NaOH) o bajar (HCl).
+- **«B) Calcula la presión osmótica de la disolución resultante a 25 °C»**: la Π del vaso final, T = 298,15 K.
+- **«Supón que los volúmenes son aditivos»**: se suman: 250 + 150 + lo que eche.
+- **«Valores del pKa del H₃PO₄: 2,12, 7,21, 12,67»**: los tres del fosfórico. Uso el **pKa2 = 7,21**, el de la pareja H₂PO₄⁻/HPO₄²⁻. (⚠️ En otros exámenes el pKa3 viene como 12,38; aquí uso los de este.)
 
-**Datos:** 30 mmol H₂PO₄⁻ · 42 mmol HPO₄²⁻ · 400 mL · pKa2 = 7,21. **Me piden:** qué y cuánto añadir, y Π.
+**Datos:** 250 mL NaH₂PO₄ 0,120 M · 150 mL Na₂HPO₄ 0,280 M · NaOH o HCl 6 M · pH final 7,0 · pKa2 = 7,21 · 25 °C. **Me piden:** qué echo y cuántos mL; y la Π.
 
-**¿Qué pasa? Momento a momento:**
-- **Momento 1:** tampón con pH 7,36. Quiero 7,0: **bajar** → **HCl**.
-- **Momento 2:** HPO₄²⁻ + H₃O⁺ → H₂PO₄⁻ + H₂O.
-- **Momento 3:** 42 − y de HPO₄²⁻ y 30 + y de H₂PO₄⁻.
+**Antes de nada: son TRES momentos.**
+
+| Momento | Qué hago | Cómo |
+|---|---|---|
+| **1** | mezclo las dos botellas y miro el pH | mmol de cada una + H-H → decido HCl o NaOH |
+| **2** | echo HCl hasta pH 7,00 | tabla en mmol + H-H al revés |
+| **3** | calculo la Π | sumo todo lo disuelto y divido entre el volumen |
+
+**Lo que vamos a hacer:**
+- Momento 1: los mmol (①) y el pH de partida (②).
+- Momento 2: qué hace el HCl, la tabla y la y (③), y los mL de HCl (④).
+- Momento 3: lo disuelto (⑤) y la Π (⑥).
+
+[[PLAN
+Momento 1: 30 mmol H₂PO₄⁻ + 42 mmol HPO₄²⁻ --[② 7,21 + log(42/30)]--> pH 7,36 > 7,0 --[hay que bajar]--> HCl
+Momento 2: 42 HPO₄²⁻ + y H₃O⁺ --[③ (42 − y)/(30 + y) = 10^−0,21]--> y = 14,5 mmol --[④ ÷ 6 M]--> !2,4 mL de HCl
+Momento 3: Na⁺ 114 + Cl⁻ 14,5 + 72 de fosfato = 200,5 mmol --[⑤ ÷ 402,4 mL]--> 0,498 M --[⑥ × R·T]--> !Π = 12,2 atm
+]]
+
+#### 🧪 Momento 1 · Mezclo las dos botellas
+
+[[IMG img/t10_P10-29_L1.svg 100%]]
+
+**① Los mmol** (mL · M = mmol):
+- NaH₂PO₄: 250 · 0,120 = **30 mmol** → 30 mmol de H₂PO₄⁻ y 30 de Na⁺.
+- Na₂HPO₄: 150 · 0,280 = **42 mmol** → 42 mmol de HPO₄²⁻ y 2 · 42 = **84** de Na⁺.
+- Na⁺ en total: 30 + 84 = **114 mmol**. Volumen: 250 + 150 = **400 mL**.
+
+**② El pH de partida.** Ya es tampón → **Henderson-Hasselbalch directo** (como en el 10.7 del profesor). Arriba la base (HPO₄²⁻, la que tiene un H menos), abajo el ácido (H₂PO₄⁻):
+
+$$\text{pH} = 7{,}21 + \log\dfrac{42}{30} = 7{,}21 + \log 1{,}4 = 7{,}21 + 0{,}15 = 7{,}36$$
+
+(No hace falta pasar a M: los dos están en el mismo vaso, el volumen se tacha arriba y abajo.)
+
+**¿Subir o bajar?** Estoy en 7,36 y quiero 7,0: hay que **bajar** → echo **HCl**. ¿Tiene sentido? Hay más base (42) que ácido (30) → pH por encima del pKa2; para bajarlo tengo que pasar base a ácido.
+
+#### 🧪 Momento 2 · Echo el HCl
+
+[[IMG img/t10_P10-29_L2.svg 100%]]
+
+**③ Qué hace el HCl:**
+1. Se rompe **entero**: HCl + H₂O → H₃O⁺ + Cl⁻.
+2. Cada H₃O⁺ le **da su H** a la base del tampón, el HPO₄²⁻, del todo (→):
 
 **Reacción** HPO₄²⁻ + H₃O⁺ → H₂PO₄⁻ + H₂O
 
-**Lo que vamos a hacer:** pH de partida (①). H-H para y (②). mL de HCl (③). Π (④).
+3. El Cl⁻ no hace nada (pero cuenta para la Π).
 
-[[PLAN
-30 + 42 mmol --[① H-H]--> 7,36 > 7,0 → HCl --[② (42 − y)/(30 + y) = 10^−0,21]--> y = 14,5 mmol --[③ ÷ 6 M]--> !2,4 mL
-Na⁺ 114 + Cl⁻ 14,5 + 72 fosfato / 402,4 mL --[④ × R·T]--> !Π
-]]
+El HCl que echo lo llamo **y mmol**. Ojo: aquí **ya había H₂PO₄⁻ desde el principio** (30), así que al final tengo 30 **más** los y que se fabrican:
 
-**① pH inicial:** 7,21 + log (42/30) = 7,21 + 0,15 = **7,36** → hay que bajar.
+| | HPO₄²⁻ | H₃O⁺ (del HCl) | H₂PO₄⁻ |
+|---|---|---|---|
+| Antes (mmol) | 42 | y | 30 |
+| Reacciona | −y | −y | +y |
+| **Después** | **42 − y** | **0** | **30 + y** |
 
-**② H-H**
+**Henderson-Hasselbalch con pH 7,00:**
 
-$$\dfrac{42 - y}{30 + y} = 10^{-0{,}21} = 0{,}617 \Rightarrow 42 - y = 18{,}5 + 0{,}617\,y \Rightarrow y = 14{,}5\ \text{mmol}$$
+$$7{,}00 = 7{,}21 + \log\dfrac{42 - y}{30 + y}$$
 
-**Despeje** (molde 3 del Paso 3): ya había de las dos formas. 0,617 · 30 = 18,5 → 42 − y = 18,5 + 0,617·y → las y a un lado: 42 − 18,5 = y + 0,617·y → 23,5 = 1,617·y → y = 23,5/1,617 = **14,5 mmol**. Comprobación: 27,5/44,5 = 0,618 ✓
+Despejo la y paso a paso (molde 3 del Paso 3, el de «ya había de las dos»):
+1. Paso el 7,21 restando: log[(42 − y)/(30 + y)] = 7,00 − 7,21 = **−0,21** (negativo: hay menos base que ácido, normal porque el pH queda por debajo del pKa).
+2. Quito el log: (42 − y)/(30 + y) = 10⁻⁰·²¹ = **0,617**.
+3. El (30 + y) de abajo lo paso multiplicando: 42 − y = 0,617·(30 + y) = 0,617·30 + 0,617·y = **18,5 + 0,617·y**.
+4. Las y a la derecha y los números a la izquierda: 42 − 18,5 = y + 0,617·y → **23,5 = 1,617·y**.
+5. Paso el 1,617 dividiendo: y = 23,5 / 1,617 = **14,5 mmol de HCl**.
 
-**③ HCl:** 14,5 / 6 = **2,4 mL**.
+**Compruebo:** HPO₄²⁻ = 42 − 14,5 = **27,5 mmol**; H₂PO₄⁻ = 30 + 14,5 = **44,5 mmol**. 27,5 / 44,5 = 0,618 → log 0,618 = −0,21 → pH = 7,21 − 0,21 = **7,00** ✔.
 
-**④ Π** (NaH₂PO₄ → Na⁺ + H₂PO₄⁻, Na₂HPO₄ → 2 Na⁺ + HPO₄²⁻, y el Cl⁻ del HCl): Na⁺ = 30 + 2·42 = 114 mmol; Cl⁻ 14,5; fosfatos 30 + 42 = 72 → 200,5 mmol / 402,4 mL = 0,498 M (R = 0,08206 atm·L/(mol·K), la constante de los gases):
+**④ Los mL de HCl:** 14,5 mmol / 6 M = **2,4 mL**. (Muy poquito, porque el HCl está muy concentrado.)
 
-$$\Pi = 0{,}498\cdot0{,}08206\cdot298{,}15 = 12{,}2\ \text{atm}$$
+#### 🧪 Momento 3 · La Π del vaso final
 
-RESULTADO: **2,4 mL de HCl 6 M · Π = 12,2 atm** (el profesor: 12,3)
+[[IMG img/t10_P10-29_L3.svg 100%]]
+
+**⑤ Lo que hay disuelto** (en mmol):
+- **Na⁺: 114** (no cambia: viene de las dos sales).
+- **Cl⁻: 14,5** (entra con el HCl).
+- **H₂PO₄⁻: 44,5** y **HPO₄²⁻: 27,5**. Fíjate: 44,5 + 27,5 = **72** = 30 + 42. El HCl **no crea ni destruye fosfato**, solo lo cambia de forma.
+
+Sumo: 114 + 14,5 + 44,5 + 27,5 = **200,5 mmol**. Volumen final: 400 + 2,4 = **402,4 mL**.
+
+$$c = \dfrac{200{,}5\ \text{mmol}}{402{,}4\ \text{mL}} = 0{,}498\ \text{M}$$
+
+(El H₃PO₄ y el PO₄³⁻ salen muchísimo más pequeños, ≈ 0,0006 y 0,00006 mmol: no cuentan.)
+
+**⑥ La Π** (R = 0,08206 atm·L/(mol·K), T = 298,15 K):
+
+$$\Pi = c\cdot R\cdot T = 0{,}498\cdot0{,}08206\cdot298{,}15 = 12{,}2\ \text{atm}$$
+
+**¿Por qué el profesor pone 12,3?** Si te olvidas de los 2,4 mL de HCl y divides entre 400 mL: 200,5/400 = 0,501 M → Π = 12,3 atm. ⚠️ Parece que él no sumó esos 2,4 mL (el enunciado dice volúmenes aditivos, así que lo correcto es 402,4 mL). La diferencia es mínima: las dos valen.
+
+RESULTADO: **pH inicial 7,36 → hay que echar HCl: 2,4 mL de HCl 6 M · Π = 12,2 atm** (el profesor: 12,3)
 
 **Lo que tienes que llevarte:**
 - **Antes de decidir HCl o NaOH, calcula el pH que tienes.**
 - Los fosfatos totales no cambian con el HCl (solo cambia la forma); se suman el Cl⁻ que entra.
+- **Si el vaso ya era tampón**, en la tabla lo fabricado se **suma** a lo que ya había (30 + y), y lo gastado se resta (42 − y).
 
 ##### P10-30 · Segundo parcial, 22 de diciembre de 2022 (ej. 2) · Na₂HPO₄ + HCl hasta pH 3,00
 

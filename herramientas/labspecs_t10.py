@@ -1827,6 +1827,29 @@ D['P10-28_L2'] = L28_2
 D['P10-28_L3'] = L28_3
 D['P10-28_L4'] = L28_4
 D['P10-28_L5'] = L28_5
+def L29_1():
+    esp = [('H₂PO₄⁻', C_H2PO4)] * 2 + [('HPO₄²⁻', C_HPO4)] * 3 + [('Na⁺', C_NA)] * 4
+    return _esc_vaso(1, 'Momento 1 · Mezclo 250 mL de NaH₂PO₄ 0,120 M + 150 mL de Na₂HPO₄ 0,280 M', VE, '7,36', 'pH 7,36 · 400 mL', esp,
+                     ['30 mmol H₂PO₄⁻', '42 mmol HPO₄²⁻', '114 mmol Na⁺', '→ ya es TAMPÓN'], ['Quiero 7,0:', 'hay que BAJAR', '→ echo HCl', '(no NaOH)'])
+
+
+def L29_2():
+    return _esc_echo(2, 'Momento 2 · Echo 2,4 mL de HCl 6 M (14,5 mmol)', RO, False, 'HCl|6 M', '2,4 mL', '7,00', 'pH 7,36 → 7,00',
+                     ('H₃O⁺', C_H3O), ('HPO₄²⁻', C_HPO4), ('H₂O', C_H2O), ('H₂PO₄⁻', C_H2PO4),
+                     (('H₂PO₄⁻', C_H2PO4), ('HPO₄²⁻', C_HPO4)), ('Cl⁻', C_CL),
+                     ['Cada H₃O⁺ le da su H', 'a un HPO₄²⁻', '(→, del todo)'],
+                     ['Quedan 27,5 HPO₄²⁻ y', 'hay 44,5 H₂PO₄⁻ → sigue', 'siendo tampón, pH 7,00'])
+
+
+def L29_3():
+    esp = [('H₂PO₄⁻', C_H2PO4)] * 2 + [('HPO₄²⁻', C_HPO4)] * 1 + [('Na⁺', C_NA)] * 4 + [('Cl⁻', C_CL)]
+    return _esc_vaso(3, 'Momento 3 · El vaso final (402,4 mL): lo que cuenta para la Π', MO, '7,00', '402,4 mL · pH 7,00', esp,
+                     ['Na⁺ 114 + Cl⁻ 14,5', '+ H₂PO₄⁻ 44,5', '+ HPO₄²⁻ 27,5', '= 200,5 mmol'], ['÷ 402,4 mL', '= 0,498 M', '→ Π = 12,2 atm'])
+
+
+D['P10-29_L1'] = L29_1
+D['P10-29_L2'] = L29_2
+D['P10-29_L3'] = L29_3
 
 
 
