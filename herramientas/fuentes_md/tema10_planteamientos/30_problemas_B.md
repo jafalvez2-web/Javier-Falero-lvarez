@@ -1576,27 +1576,45 @@ RESULTADO: **pH = 7,31 · [H₃PO₄] = 8,7·10⁻⁷ · [H₂PO₄⁻] = 0,133 
 
 ### Los detalles del enunciado
 
-- **«ácido fórmico 0,052 M (pKa = 3,74) y formiato sódico 0,060 M»**: ácido débil y su base conjugada.
-- **«mezclan 30 mL de la primera y 20 mL de la segunda»**: 1,56 mmol HCOOH y 1,20 mmol HCOO⁻.
-- **«¿HCl 0,10 M o NaOH 0,10 M para pH 4,00?»**: primero hay que ver **hacia dónde** mover el pH. La mezcla sale 3,63: hay que **subirlo** → **NaOH**.
+- **«ácido fórmico 0,052 M (pKa = 3,74)»**: HCOOH, un **ácido débil** (el mismo del P10-16).
+- **«y otra de formiato sódico 0,060 M»**: HCOONa, una sal que da Na⁺ y HCOO⁻, la **base** de la pareja.
+- **«a) el pH de cada una de las disoluciones por separado»**: cada botella sola, como en el Tipo A.
+- **«b) …cuando se mezclan 30 mL de la primera y 20 mL de la segunda»**: un tercer vaso con las dos cosas.
+- **«c) ¿HCl 0,10 M o NaOH 0,10 M… para tener un pH de 4,00?»**: no me dicen cuál de los dos. **Primero tengo que decidir** si hay que subir o bajar el pH, y luego calcular cuánto.
 
-**Datos:** 0,052 M · 0,060 M · 30 + 20 mL · pKa 3,74 · NaOH 0,10 M. **Me piden:** 3 pH y los mL.
+**Datos:** HCOOH 0,052 M · HCOONa 0,060 M · pKa = 3,74 · 30 mL + 20 mL · HCl o NaOH 0,10 M · pH final 4,00. **Me piden:** el pH de cada disolución y de la mezcla, y qué echar y cuánto.
 
-**¿Qué pasa? Momento a momento:** cada una sola (tipo A); la mezcla, tampón con más ácido → pH < pKa; luego la NaOH convierte ácido en base hasta pH 4,00.
+**Antes de nada: son CUATRO momentos distintos.** Es casi igual que el P10-15, pero con fórmico:
 
-**Reacción** HCOOH + OH⁻ → HCOO⁻ + H₂O
+| Momento | Qué tiene | Qué es | Cómo se hace |
+|---|---|---|---|
+| **Vaso 1** | solo HCOOH 0,052 M | un ácido débil | tabla con la Ka |
+| **Vaso 2** | solo HCOONa 0,060 M | una base débil (el HCOO⁻) | tabla con la Kb |
+| **Vaso 3** | 30 mL del 1 + 20 mL del 2 | un tampón | Henderson-Hasselbalch |
+| **Momento 4** | vaso 3 + HCl o NaOH | el tampón «comiéndoselo» | decidir cuál + tabla en mmol + Henderson-Hasselbalch al revés |
 
-**Lo que vamos a hacer:** Fórmico (①). Formiato (②). Mezcla (③). Decido HCl o NaOH (④) y saco y (⑤).
+**Lo que vamos a hacer:**
+- Vaso 1: la Ka y la tabla (①).
+- Vaso 2: la Kb y la tabla (②).
+- Vaso 3: los mmol y el pH (③).
+- Momento 4: ¿HCl o NaOH? (④), y la tabla en mmol y cuánto hace falta (⑤).
 
 [[PLAN
-HCOOH 0,052 M --[① √(Ka·c)]--> !pH 2,52
-HCOO⁻ 0,060 M --[② √(Kb·c)]--> !pH 8,26
-1,56 + 1,20 mmol --[③ H-H]--> !pH 3,63 --[④ < 4 → NaOH]--> + y mmol --[⑤ (1,20 + y)/(1,56 − y) = 10^0,26]--> !mL NaOH
+Vaso 1: HCOOH 0,052 M --[① Ka = 10^−3,74 · tabla, x = √(Ka·c)]--> [H₃O⁺] = 3,08·10⁻³ M --[pH = −log]--> !pH 2,51
+Vaso 2: HCOO⁻ 0,060 M --[② Kb = Kw/Ka · tabla, x = √(Kb·c)]--> [OH⁻] = 1,82·10⁻⁶ M --[pH = 14 − pOH]--> !pH 8,26
+Vaso 3: 1,56 mmol HCOOH + 1,20 mmol HCOO⁻ --[③ H-H: 3,74 + log(1,20/1,56)]--> !pH 3,63
+Momento 4: 3,63 < 4,00 --[④ hay que subir → NaOH · ⑤ H-H con pH 4,00]--> y = 0,581 mmol --[÷ 0,10 M]--> !5,8 mL de NaOH
 ]]
 
-**① Fórmico** (Ka = 10⁻³·⁷⁴ = 1,82·10⁻⁴; 100·Ka = 0,018 < 0,052, pero con el atajo α = √(1,82·10⁻⁴·0,052)/0,052 ≈ 6 % > 5 %: segundo grado)
+#### 🧪 Vaso 1 · El ácido fórmico solo
 
-Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
+[[IMG img/t10_P10-18_L1.svg 100%]]
+
+**① Su Ka.** Ka = 10 elevado a menos el pKa:
+
+$$K_a = 10^{-3{,}74} = 1{,}82\cdot 10^{-4}$$
+
+**La tabla** (como el profesor en los Ejercicios 10.1 y 10.3):
 
 **Reacción** HCOOH + H₂O ⇌ HCOO⁻ + H₃O⁺
 
@@ -1606,17 +1624,35 @@ Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
 | Cambio | −x | +x | +x |
 | **Equilibrio** | **0,052 − x** | **x** | **x** |
 
-$$K_a = \dfrac{[\text{HCOO}^{-}]\cdot[\text{H}_{3}\text{O}^{+}]}{[\text{HCOOH}]} = \dfrac{x\cdot x}{0{,}052 - x}$$
+$$K_a = \dfrac{[\text{HCOO}^{-}]\cdot[\text{H}_{3}\text{O}^{+}]}{[\text{HCOOH}]} = \dfrac{x\cdot x}{0{,}052 - x} = 1{,}82\cdot 10^{-4}$$
 
-**¿Puedo quitar la x de «0,052 − x»?** No. 100·Ka = 0,0182 es menor que c = 0,052, pero por poco: con el atajo se rompería un 6 %, más del 5 % que se admite al aproximar. Así que no quito la x. Me quedo con la ecuación entera: paso el (0,052 − x) multiplicando, x² = Ka·(0,052 − x) = Ka·0,052 − Ka·x, y lo paso todo a un lado: x² + Ka·x − Ka·0,052 = 0. Es de 2.º grado (a = 1, b = Ka, y el número suelto −Ka·0,052); con la fórmula x = [−b + √(b² − 4·a·(número suelto))]/2 (me quedo con el +, porque con el − la x saldría negativa):
+**¿Quito la x de «0,052 − x»?** La regla del profesor: sí, si c es más de 100 veces la K. 100·Ka = 100 · 1,82·10⁻⁴ = 0,0182, y 0,052 es mayor ✔ (aunque por poco: solo unas 3 veces). La quito: 0,052 − x ≈ 0,052. Queda x²/0,052 = 1,82·10⁻⁴:
+1. Paso el 0,052 multiplicando: x² = 1,82·10⁻⁴ · 0,052 = 9,46·10⁻⁶.
+2. Hago la raíz: x = √(9,46·10⁻⁶) = **3,08·10⁻³ M** = [H₃O⁺].
 
-$$x = \dfrac{-1{,}82\cdot10^{-4} + \sqrt{(1{,}82\cdot10^{-4})^2 + 4\cdot1{,}82\cdot10^{-4}\cdot0{,}052}}{2} = 2{,}99\cdot10^{-3}\ \text{M} \Rightarrow \text{pH} = 2{,}52$$
+$$\text{pH} = -\log(3{,}08\cdot 10^{-3}) = 2{,}51$$
 
-La x es el **[H₃O⁺]**, así que pH = −log x.
+**¿Tiene sentido?** Es un ácido, así que el pH es menor que 7 ✔. Se ha roto 3,08·10⁻³/0,052 = 0,059, el 6 %: **1 de cada 17**. Es más que en otros problemas porque el fórmico es más fuerte que el acético (Ka más grande) y está más diluido.
 
-**② Formiato** (pKb = 14 − 3,74 = 10,26 → Kb = 10⁻¹⁰·²⁶ = 5,5·10⁻¹¹)
+(Si no quitaras la x y lo hicieras de 2.º grado, saldría pH 2,52. El profesor da **2,51**, que es lo que sale quitándola: por eso lo hago así.)
 
-Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
+#### 🧪 Vaso 2 · El formiato sódico solo (otro vaso, empiezo de cero)
+
+[[IMG img/t10_P10-18_L2.svg 100%]]
+
+**La sal se rompe entera** (→):
+
+**Reacción** HCOONa → Na⁺ + HCOO⁻
+
+Queda **0,060 M de HCOO⁻** y 0,060 M de Na⁺. El Na⁺ no hace nada (Paso 4 del Tipo A).
+
+**② El HCOO⁻ es una base débil:** le quita un H al agua y deja un OH⁻. Su Kb sale de la Ka de su pareja:
+
+$$K_b = \dfrac{K_w}{K_a} = \dfrac{1{,}0\cdot 10^{-14}}{1{,}82\cdot 10^{-4}} = 5{,}5\cdot 10^{-11}$$
+
+(O así: pKb = 14 − 3,74 = 10,26 → Kb = 10⁻¹⁰·²⁶ = 5,5·10⁻¹¹. Sale lo mismo.)
+
+**La tabla** (como el profesor en el Ejercicio 10.3):
 
 **Reacción** HCOO⁻ + H₂O ⇌ HCOOH + OH⁻
 
@@ -1626,32 +1662,93 @@ Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
 | Cambio | −x | +x | +x |
 | **Equilibrio** | **0,060 − x** | **x** | **x** |
 
-$$K_b = \dfrac{[\text{HCOOH}]\cdot[\text{OH}^{-}]}{[\text{HCOO}^{-}]} = \dfrac{x\cdot x}{0{,}060 - x}$$
+$$K_b = \dfrac{[\text{HCOOH}]\cdot[\text{OH}^{-}]}{[\text{HCOO}^{-}]} = \dfrac{x\cdot x}{0{,}060 - x} = 5{,}5\cdot 10^{-11}$$
 
-**¿Puedo quitar la x de «0,060 − x»?** Sí: c = 0,060 es mucho mayor que 100·Kb = 5,5·10⁻⁹. Eso quiere decir que se rompe muy poco, así que x es tan pequeña al lado de 0,060 que restarla no cambia nada: 0,060 − x ≈ 0,060. Queda Kb = x²/0,060 → paso el 0,060 multiplicando: x² = Kb·0,060 → raíz: x = √(Kb·0,060):
+**¿Quito la x?** Sí: 100·Kb = 5,5·10⁻⁹, y 0,060 es muchísimo mayor. Queda x²/0,060 = 5,5·10⁻¹¹:
+1. Paso el 0,060 multiplicando: x² = 5,5·10⁻¹¹ · 0,060 = 3,30·10⁻¹².
+2. Hago la raíz: x = √(3,30·10⁻¹²) = **1,82·10⁻⁶ M**.
 
-$$x = \sqrt{5{,}5\cdot10^{-11}\cdot0{,}060} = 1{,}82\cdot10^{-6} \Rightarrow \text{pOH} = 5{,}74 \quad \text{pH} = 8{,}26$$
+**Ojo:** la x es el **[OH⁻]**. Primero el pOH y luego el pH:
+1. pOH = −log(1,82·10⁻⁶) = 5,74.
+2. pH = 14 − 5,74 = **8,26**.
 
-Ojo: aquí la x es el **[OH⁻]** (la reacción suelta OH⁻), así que primero sale el pOH = −log x, y luego pH = 14 − pOH.
+**¿Tiene sentido?** Es una base, así que el pH es mayor que 7 ✔. Solo lo hace 1 de cada 33 000 HCOO⁻.
 
-**③ Mezcla**
+#### 🧪 Vaso 3 · Mezclo 30 mL del vaso 1 con 20 mL del vaso 2
 
-$$\text{pH} = 3{,}74 + \log\dfrac{1{,}20}{1{,}56} = 3{,}74 - 0{,}11 = 3{,}63$$
+[[IMG img/t10_P10-18_L3.svg 100%]]
 
-**④ ¿HCl o NaOH?** Estoy en 3,63 y quiero 4,00: **subir** → base → **NaOH**.
+**③ Cuántos mmol echo de cada uno** (mL × M = mmol):
+- Del vaso 1: 30 mL · 0,052 M = **1,56 mmol de HCOOH**.
+- Del vaso 2: 20 mL · 0,060 M = **1,20 mmol de HCOO⁻** (y 1,20 de Na⁺, que no hace nada).
 
-**⑤ La NaOH**
+El volumen total es 30 + 20 = 50 mL.
 
-Como en el P10-16 (HCOOH + OH⁻ → HCOO⁻: el ácido baja a 1,56 − y y la base sube a 1,20 + y):
-1. (1,20 + y)/(1,56 − y) = 10^(4,00 − 3,74) = 10⁰·²⁶ = 1,820.
-2. 1,20 + y = 1,820·(1,56 − y) = 2,839 − 1,820·y.
-3. y + 1,820·y = 2,839 − 1,20 → 2,820·y = 1,639 → y = **0,581 mmol**.
-4. Con NaOH 0,10 M: 0,581/0,10 = **5,8 mL**.
+**¿Reaccionan?** No: HCOOH y HCOO⁻ son la misma pareja (se diferencian en un H). Es un **tampón**.
 
-RESULTADO: **pH(HCOOH) = 2,52 · pH(HCOONa) = 8,26 · pH(mezcla) = 3,63 · 5,8 mL de NaOH 0,10 M**
+**El pH, con Henderson-Hasselbalch directo** (como el profesor en el 10.7). Arriba la base (HCOO⁻), abajo el ácido (HCOOH), en mmol:
+
+$$\text{pH} = 3{,}74 + \log\dfrac{1{,}20}{1{,}56}$$
+
+1. Divido: 1,20 / 1,56 = 0,769.
+2. log 0,769 = **−0,11**. Sale negativo porque el número es menor que 1: hay menos base que ácido.
+3. pH = 3,74 + (−0,11) = 3,74 − 0,11 = **3,63**.
+
+**¿Tiene sentido?** Hay más ácido (1,56) que base (1,20), así que el pH queda por **debajo** del pKa (3,63 < 3,74) ✔.
+
+#### 🧪 Momento 4 · ¿HCl o NaOH? Y cuánto
+
+[[IMG img/t10_P10-18_L4.svg 100%]]
+
+**④ Primero decido: ¿subir o bajar?**
+- Ahora estoy en pH **3,63** y quiero **4,00**: hay que **subir** el pH.
+- Para subir el pH hay que echar una **base** → **NaOH**.
+- Si echara HCl, el pH bajaría todavía más (como en el P10-15), y me alejaría.
+
+Otra forma de verlo: quiero pH 4,00, que está **por encima** del pKa (3,74). Para eso tiene que haber **más base que ácido**. Ahora hay más ácido (1,56 frente a 1,20), así que tengo que convertir ácido en base, y eso lo hace la NaOH.
+
+**Qué hace la NaOH** (lo mismo que en el P10-16; lo verás a fondo en el Tipo C):
+1. Se rompe entera: NaOH → Na⁺ + OH⁻.
+2. Cada OH⁻ le quita el H a un HCOOH, del todo (→):
+
+**Reacción** HCOOH + OH⁻ → HCOO⁻ + H₂O
+
+3. El Na⁺ no hace nada.
+
+**⑤ La tabla en mmol y cuánta NaOH hace falta.** La NaOH que echo la llamo **y mmol**:
+
+| | HCOOH | OH⁻ (de la NaOH) | HCOO⁻ |
+|---|---|---|---|
+| Antes (mmol) | 1,56 | y | 1,20 |
+| Reacciona | −y | −y | +y |
+| **Después** | **1,56 − y** | **0** | **1,20 + y** |
+
+**Henderson-Hasselbalch con pH 4,00, y despejo y paso a paso:**
+
+$$4{,}00 = 3{,}74 + \log\dfrac{1{,}20 + y}{1{,}56 - y}$$
+
+1. Paso el 3,74 restando: log[(1,20 + y)/(1,56 − y)] = 4,00 − 3,74 = **0,26**.
+2. Quito el log con 10 elevado a: (1,20 + y)/(1,56 − y) = 10⁰·²⁶ = **1,820**.
+3. Paso el (1,56 − y) multiplicando: 1,20 + y = 1,820 · (1,56 − y).
+4. Reparto el 1,820: 1,820 · 1,56 = 2,839 → 1,20 + y = 2,839 − 1,820·y.
+5. Junto las y a la izquierda: sumo 1,820·y a los dos lados → 1,20 + **2,820·y** = 2,839.
+6. Junto los números a la derecha: resto 1,20 → 2,820·y = 2,839 − 1,20 = **1,639**.
+7. Paso el 2,820 dividiendo: y = 1,639 / 2,820 = **0,581 mmol de NaOH**.
+
+**De mmol a mL:** NaOH 0,10 M son 0,10 mmol en cada mL → 0,581 / 0,10 = **5,8 mL**.
+
+**Compruebo:**
+1. Quedan 1,56 − 0,581 = **0,979 mmol de HCOOH** y 1,20 + 0,581 = **1,781 mmol de HCOO⁻**.
+2. 1,781 / 0,979 = 1,82 → log 1,82 = 0,26.
+3. pH = 3,74 + 0,26 = **4,00** ✔.
+
+**¿Tiene sentido?** Ahora hay más base que ácido, y el pH queda por encima del pKa (4,00 > 3,74) ✔. Comparado con el P10-16 (mismo fórmico, mismo objetivo), hace falta más NaOH (0,581 frente a 0,368 mmol) porque aquí se empieza más abajo (3,63 frente a 3,80).
+
+RESULTADO: **pH(HCOOH) = 2,51 · pH(HCOONa) = 8,26 · pH(mezcla) = 3,63 · hay que echar NaOH: 5,8 mL de NaOH 0,10 M**
 
 **Lo que tienes que llevarte:**
 - **¿Subir o bajar?** Compara el pH que tienes con el que quieres antes de elegir HCl o NaOH.
+- **Para subir el pH de un tampón → NaOH; para bajarlo → HCl.** Lo mismo con el pKa: pH > pKa pide más base que ácido.
 
 ##### P10-19 · Primera convocatoria de 2013 (el PDF pone «4 de febrero de 2012») (ej. 3) y 3ª convocatoria, 11 de diciembre de 2013 (ej. 3) · H₃PO₄ y KH₂PO₄: cada uno, la mezcla y su Π
 
