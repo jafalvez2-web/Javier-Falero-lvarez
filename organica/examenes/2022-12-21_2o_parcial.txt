@@ -1,0 +1,85 @@
+=== p1
+ 
+Química Orgánica-Bioquímica                 2º Examen Parcial                                   21/12/2022 
+Nombre y Apellidos:  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+       
+ 
+ 
+ 
+ 
+Primera (3,5 puntos) Conteste a las siguientes cuestiones: 
+ 
+a) (1 punto) ¿Qué grupo o grupos funcionales (1, 2, 3) de la siguiente molécula son susceptibles  
+al ataque de un nucleófilo? Justifique la respuesta. 
+ 
+                  
+ 
+b) (1 punto) Escriba las estructuras de resonancia del catión 4-aminobencilo.  
+c) (1,5 puntos) ¿Cuál es el orden de acidez de los siguientes compuestos? Justifique la respuesta. 
+ 
+ 
+ 
+ 
+Segunda (2 puntos)  
+ 
+Cuando el 3,3-dimetil-butan-2-ol se trata con ácido sulfúrico y calor resultan tres alquenos distintos. 
+Indique sus estructuras, cómo se forman y en qué proporción aproximada. Nombre los alquenos.  
+Tercera (2 puntos) Conteste brevemente a las siguientes cuestiones: 
+a) ¿Qué señales desaparecen del espectro de 1H-RMN al añadir agua deuterada? ¿A qué es debido este 
+fenómeno? 
+b) ¿Para qué se utiliza la espectrometría de masas de alta resolución? 
+c) ¿Qué vibraciones son inactivas en la espectroscopía de IR? Justifique la respuesta utilizando un 
+ejemplo. 
+d) Dado el siguiente disacárido, describa el tipo de unión entre ellos e indique si cada uno de ellos es un 
+acetal o un hemiacetal. 
+ 
+ 
+
+=== p2
+Cuarta (2,5 puntos) 
+ 
+Determine la estructura de una molécula de fórmula C10H12OBrCl cuyo espectro de 1H-RMN registrado a 
+300 MHz se muestra en la figura. Indique dos bandas significativas que deberían aparecer en su espectro 
+de IR y dos roturas características en la espectrometría de masas. 
+ 
+0
+1
+2
+3
+4
+5
+6
+7
+8
+PPM
+ 
+ 
+2
+3
+4
+5
+PPM
+ 
+ 
+ 
+2H 
+2H 
+3H 
+1H 
+2H 
+2H 
+ 
+ 
+3H 
+ 
+2H 
+2H 

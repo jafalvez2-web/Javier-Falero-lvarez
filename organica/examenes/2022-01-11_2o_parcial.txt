@@ -1,0 +1,88 @@
+=== p1
+Química Orgánica (Grado en Bioquímica) 
+ 
+ 
+ 
+   T 4-9 
+Segundo Parcial 
+ 
+Facultad de Biología - Universidad de Sevilla                                    Fecha: 11.01.2022
+ 
+ 
+Nombre:                                                                  
+ 
+El examen consta de 5 preguntas.  La primera de todas recoge 5 cuestiones tipo test, en 
+ellas hay que señalar la respuesta correcta con un círculo (dos respuestas incorrectas 
+anulan una correcta). La puntuación de cada pregunta se indica entre paréntesis. 
+Primera (1,5 puntos) 
+Cuestión 1. ¿Qué afirmación es VERDADERA? 
+a. La celulosa y la quitina son polisacáridos formados por unidades de glucosa y fructosa, 
+respectivamente.  
+b. En un nucleótido, la base nitrogenada se encuentra unida a la pentosa mediante un enlace O-
+glicosídico de configuración α. 
+c. El incremento del número de enlaces dobles conjugados conlleva un desplazamiento batocrómico. 
+ 
+Cuestión 2. ¿Qué afirmación ES FALSA en la espectroscopía de IR?  
+ 
+a. La frecuencia de vibración de tensión depende de la fuerza de los enlaces y de las masas relativas 
+de los átomos 
+b. Si las transiciones no suponen cambios en el momento dipolar, no se observan en el espectro 
+c. El espectro IR del oct-4-ino muestra una banda de absorción a 2219 cm-1 de intensidad media a 
+fuerte. 
+ 
+Cuestión 3. Indique a cuál de las siguientes estructuras corresponde el espectro de IR de la 
+figura. 
+ 
+ 
+Cuestión 4. La celulosa es un polisacárido con uniones glicosídicas de tipo:  
+ 
+a. α (1-4)  
+ 
+    b. β (1-6)   
+ 
+c. β (1-4)                           d. β (1-4) y β (1-6) 
+ 
+Cuestion 5. ¿Qué relación guardan entre sí las formas de cadena abierta de la D-glucosa y la L-
+glucosa 
+ 
+ 
+
+=== p2
+1) enantiómeros  
+2) isómeros constitucionales   
+3) diastereoisómeros 
+ 
+Segunda (2.0 puntos) 
+ 
+Justifique si las siguientes afirmaciones son ciertas o no. Escriba la respuesta correcta en caso de ser 
+falsa: 
+a) En la espectroscopía de IR se detectan los saltos electrónicos.  
+b) En la 1H-RMN los protones acetilénicos salen más desapantallados que los protones olefínicos.  
+c) Los aminoácidos naturales pertenecen a la Serie L y tienen configuración R.  
+d) El desplazamiento químico en hercios varía con la intensidad del campo externo. 
+ 
+Tercera (2.0 puntos) 
+ 
+Explica los conceptos o procesos siguientes y pon ejemplos representativos cuando sea necesario: 
+a) (1.0 punto) ¿A qué tipo de reacción pertenecería la ciclación de un azúcar para formar un 
+hemiacetal? Explicar cómo ocurre. ¿Resulta más de un producto? ¿Qué diferencia hay entre un 
+hemiacetal y un glicósido?¿Qué es el aglicón? 
+ 
+b) (1.0 punto) Explica la técnica de espectrometría de masas y comenta su utilidad. 
+ 
+Cuarta (2.0 puntos)  
+Los espectros que se muestran en la página siguiente corresponden al (Z) pent-2-enonitrilo. Asigne de 
+manera razonada las señales de cada uno de ellos. 
+
+=== p3
+ 
+
+=== p4
+ 
+ 
+Quinta (2.5 puntos)  
+Deduzca la estructura del compuesto de fórmula molecular C9H11NO2 cuyos espectros se muestran a 
+continuación. Asigne las bandas y señales de ellos, justificando la respuesta. Téngase en cuenta que 
+en el 1H RMN, la señal a δ 7.71 ppm para 2 hidrógenos desaparece muy lentamente al deuterar. 
+ 
+ 

@@ -1,0 +1,70 @@
+=== p1
+Química Orgánica (Grado en Bioquímica) 
+ 
+Primer Examen Parcial 
+ 
+Facultad de Biología - Universidad de Sevilla                                  
+Fecha: 11/11/2021                                                  
+Apellidos, Nombre……………………………………………………………… 
+El examen consta de 5 preguntas. La puntuación de cada pregunta se indica entre 
+paréntesis. 
+ 
+Primera. (1,5 puntos) Formule los siguientes compuestos: 
+ 
+2-terc-Butil-1-metil-4-(prop-1-inil) 
+benceno 
+ 
+1-Ciclohexil-7-etiloct-7-eno-2,5-diona 
+ 
+3-Metilbut-2-enoato de isopropilo 
+Cloruro de 2-hidroxi-3-metilpentanoílo 
+ 
+ 
+Nombre los siguientes compuestos: 
+ 
+ 
+ 
+
+=== p2
+Segunda.- (3.5 puntos)  
+a) Indicar la estructura y la estereoquímica del bromuro de alquilo A que produciría 
+únicamente trans-4,4-dimetil-2-fenilpent-2-eno por tratamiento con terc-butóxido de 
+potasio en terc-butanol. Justifica la respuesta. 
+b) Escribir todos los posibles estereoisómeros de A empleando representaciones de 
+Newman, Fischer y cuña e indicar las notaciones de los distintos centros 
+estereogénicos. Indicar las relaciones de estereoisomería existentes entre ellos. 
+ 
+Tercera.- (2,4 puntos, todos los apartados valen 0,6 puntos)  
+Indique si las siguientes afirmaciones son verdaderas o falsas razonando la respuesta. 
+Escriba la respuesta correcta en caso de ser falsa, detallando los mecanismos de 
+reacción implicados y empleando ejemplos representativos cuando sea necesario. 
+a) Se puede usar las bases NaNH2 y NaOH para desprotonar tanto al acetileno como al 
+fenol. 
+Datos de pKa:  10 (Fenol);   15,7 (H2O);    25 (Acetileno);    35 (NH3) 
+b) Las reacciones de adición electrófila a alquenos son regioselectivas. 
+c) Un compuesto con 2 centros estereogénicos siempre tiene 4 estereoisómeros. 
+d) En las reacciones que siguen un mecanismo E1, el paso que determina la velocidad es 
+la formación de un carbocatión.  
+Cuarta.- (0,6 puntos)  
+Represente las formas resonantes más representativas del 4-aminobenzaldehido. 
+ 
+Quinta.- (2 puntos)  
+a) (0,5 puntos) ¿Cuántos estereoisómeros tiene el siguiente compuesto? 
+ 
+ 
+O
+C(CH3)3
+CN
+CH2
+ 
+ 
+ 
+b) (0,5 puntos) ¿Qué grupos funcionales tiene el siguiente compuesto? 
+ 
+ 
+ 
+c) (1 punto) Si se hace reaccionar la pent-2,4-diona con el benzaldehído en medio 
+básico (NaOEt/EtOH), ¿Qué producto de reacción se obtendría mayoritariamente? 
+Justifica la respuesta. 
+NOTA.- Nombrar todos los productos orgánicos que se escriban.  
+Este examen contribuye con un 40% a la calificación global. 

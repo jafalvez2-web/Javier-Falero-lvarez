@@ -1,0 +1,225 @@
+=== p1
+Química Orgánica (Grado en Bioquímica)  
+ 
+ 
+    
+Examen Final (Toda la asignatura) 
+ 
+Facultad de Biología - Universidad de Sevilla                                                           Fecha: 25.01.2021 
+ 
+ 
+Nombre:                                                                  
+ 
+El examen consta de 6 preguntas.  La primera de todas recoge 10 cuestiones tipo test, en ellas hay que 
+señalar la respuesta correcta con un círculo (dos respuestas incorrectas anulan una correcta). La 
+puntuación de cada pregunta se indica entre paréntesis. 
+ 
+Primera (3.0 puntos) 
+Cuestión 1. ¿Cuál es el orden correcto según su velocidad relativa creciente en reacciones 
+SN1?  
+ 
+  1.  a < b < c                     
+2.  c < b < a                        3.  a < c < b                   
+ 
+Cuestión 2.  ¿Cuál de los siguientes compuestos es la base más fuerte?  
+ 
+NH2
+MeO
+NH2
+O2N
+NH2
+Cl
+ 
+          A 
+ 
+ 
+          B 
+ 
+ 
+         C 
+ 
+Cuestión 3. Indique cuál de las siguientes afirmaciones ES VERDADERA: 
+a) El radical terc-butilo es menos estable que el radical isopropilo. 
+b) La reacción SN1 del (R)-2-bromobutano con metanol origina el 2-metoxibutano racémico.  
+c) El catión alilo y el bencilo se estabilizan por hiperconjugación. 
+ 
+Cuestión 4. ¿Cuál es el compuesto que se hidroliza para dar los productos indicados?   
+ 
+ 
+ 
+Cuestión 5.  ¿Cuál de los siguientes compuestos es el producto de una reacción aldólica?  
+OH
+O
+A
+O
+B
+HO
+O
+C
+OH
+ 
+
+=== p2
+Cuestión 6. ¿Cuál es la estructura de un compuesto de fórmula molecular C5H12O cuyo 
+espectro de IR muestra las siguientes absorciones? Justifique la respuesta. 
+ 
+ 
+ 
+     Frecuencia (cm-1) 
+ 
+ 
+Cuestión 7.  Indique cuál de los siguientes compuestos muestra mayor número de señales en 
+su espectro de 1H-RMN.  
+ 
+O
+O
+ 
+ 
+          A 
+ 
+ 
+         B 
+ 
+ 
+ 
+C 
+ 
+ 
+Cuestión 8. En los espectros de IR, la posición de las señales se expresa en:   
+ 
+a)  ppm              b) número de ondas c)  desplazamiento químico          d)  frecuencia de emisión 
+ 
+ 
+Cuestión 9. ¿Qué diferencia hay entre cómo reacciona un cloruro de ácido con un nucleófilo y 
+un aldehído con un nucleófilo? 
+ 
+ 
+ 
+A) Los aldehídos se oxidan con nucleófilos a ácidos carboxílicos. 
+B) Los cloruros de ácido presentan el grupo saliente, Cl-, mientras que los aldehídos no. 
+C) Los aldehídos no forman intermedios tetraédricos con los nucleófilos. 
+ 
+Cuestión 10. ¿Cuál es el producto de la siguiente reacción?  
+ 
+  
+O
+CH3NH2
+ 
+ 
+N H
+H3C
+N CH3
+NH
+H
+N
+CH3
+H3C
+ 
+  
+     A 
+ 
+ 
+ B 
+  
+ 
+  C 
+ 
+Segunda (1.0 puntos)  
+A) Nombrar los siguientes compuestos  
+ 
+ 
+O
+HO
+O
+A.
+B.
+C.
+
+=== p3
+B) Formular los siguientes compuestos  
+a) Acido 2-(2-ciclohexenil)butanoico 
+b) N-bencil-N-etil-2-metil-2-propanamina 
+c) Alilpropilcetona 
+d) 2-Isopropoxibutanal 
+e) p-Nitrobenzoato de 2-metilbutilo. 
+ 
+Tercera (1.5 puntos) 
+ 
+Efectuar las siguientes conversiones entre las proyecciones de Fischer y de Newman y la 
+representación de cuña, asignando las configuraciones de todos los centros estereogénicos. En el 
+caso del apartado a) dibuja también la representación en cuña que corresponde con la proyección de 
+Fischer. 
+OH
+H
+Et
+Cl
+CH3
+H
+Et
+?
+?
+CH3
+?
+?
+CHO
+H
+Br
+HO
+H
+CH2OH
+H
+Cl
+HO
+CHO
+?
+?
+?
+?
+?
+?
+a)
+b)
+ 
+ 
+ 
+Cuarta (1.5 puntos) 
+ 
+a) ¿Qué diferencia existe entre las reacciones de Sustitución Nucleófila Acílica y las de Adición 
+Nucleófila? Mostrar el mecanismo para cada tipo de reacción con un ejemplo. 
+ 
+b) ¿Por qué el fenol es especialmente ácido respecto a los alcoholes alifáticos? ¿Cuál será el orden 
+de acidez entre fenol, p-nitrofenol y o-metilfenol? Justificar la respuesta. 
+ 
+Quinta (1.0 puntos)  
+ 
+El compuesto que se representa a continuación, reacciona con bases tales como NaEtO/EtOH o con 
+KtBuO/tBuOH para dar una mezcla de dos productos en un proceso de eliminación.  
+ 
+ 
+ 
+a) Indica los productos resultantes  
+b) Cuando la reacción se hace con KtBuO/tBuOH en lugar de NaEtO/EtOH uno de los productos de 
+eliminación aumenta su proporción. Indica cual es y justifica la respuesta.  
+ 
+ 
+ 
+ 
+ 
+
+=== p4
+Sexta (2 puntos) 
+Una ampliación del espectro de 1H-RMN a 400 MHz (realizado en CDCl3 después de tratamiento 
+con D2O) de uno de los seis posibles isómeros del ácido hidroxicinámico indicados, se muestra más 
+abajo. 
+a) ¿Qué efecto provoca en el espectro original el D2O? Razónalo. 
+ 
+ 
+b) Determine de manera razonada cuál es la estructura correcta para este compuesto y asigne 
+las señales del mismo (tabla).  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
