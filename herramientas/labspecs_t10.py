@@ -2158,6 +2158,22 @@ def L38_3():
 D['P10-38_L1'] = L38_1
 D['P10-38_L2'] = L38_2
 D['P10-38_L3'] = L38_3
+def L39_1():
+    esp = [('CO₃²⁻', C_CO3)] * 2 + [('HCO₃⁻', C_HCO3)] * 3 + [('Na⁺', C_NA)] * 4
+    return _esc_vaso(1, 'Momento 1 · 15,0 g de Na₂CO₃ + 18,0 g de NaHCO₃, con agua hasta 500,0 mL', VE, '10,15', 'pH 10,15 · 500 mL', esp,
+                     ['141,5 mmol CO₃²⁻', '214,3 mmol HCO₃⁻', '→ ya es TAMPÓN', '(pareja del 2.º H)'], ['Quiero 9,50:', 'hay que BAJAR', '→ echo HCl', '(no NaOH)'])
+
+
+def L39_2():
+    return _esc_echo(2, 'Momento 2 · Echo 9,6 mL de HCl 10 M (95,7 mmol de H₃O⁺)', RO, False, 'HCl|10 M', '9,6 mL', '9,50', 'pH 10,15 → 9,50',
+                     ('H₃O⁺', C_H3O), ('CO₃²⁻', C_CO3), ('H₂O', C_H2O), ('HCO₃⁻', C_HCO3),
+                     (('CO₃²⁻', C_CO3), ('HCO₃⁻', C_HCO3)), ('Cl⁻', C_CL),
+                     ['Cada H₃O⁺ le da su H', 'a un CO₃²⁻', '(→, del todo)'],
+                     ['Quedan 45,8 CO₃²⁻ y', 'hay 310 HCO₃⁻ → sigue', 'siendo tampón, pH 9,50'])
+
+
+D['P10-39_L1'] = L39_1
+D['P10-39_L2'] = L39_2
 
 
 

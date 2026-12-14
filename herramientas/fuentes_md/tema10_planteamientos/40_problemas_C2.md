@@ -108,35 +108,82 @@ RESULTADO: **923 mL de (CH₃)₃N 0,50 M + 77 mL de HCl 1,0 M · Π = 13,2 atm*
 
 ### Los detalles del enunciado
 
-- **«15,0 g de Na₂CO₃ con 18,0 g de NaHCO₃»**: 141,5 mmol de CO₃²⁻ y 214,3 mmol de HCO₃⁻: ya es tampón (pKa2 = 10,33).
-- **«HCl 10 M o NaOH 10 M… pH 9,50»**: el tampón está a 10,15 → **bajar** → HCl.
+- **«Se mezclan 15,0 g de Na₂CO₃ con 18,0 g de NaHCO₃ y se lleva la mezcla hasta 500,0 mL de agua»**: dos sólidos que peso y disuelvo en agua hasta 500 mL. Las dos son sales y se rompen enteras:
+  - Na₂CO₃ → 2 Na⁺ + **CO₃²⁻** (carbonato)
+  - NaHCO₃ → Na⁺ + **HCO₃⁻** (bicarbonato)
+- CO₃²⁻ y HCO₃⁻: pareja del **2.º H** del ácido carbónico → **ya es un tampón** (como el P10-33, pero aquí me dan gramos).
+- **«Calcula el volumen de HCl 10 M o NaOH 10 M que hay que añadir para preparar una disolución reguladora de pH 9,50»**: primero miro el pH que tengo y decido.
+- **«M(Na₂CO₃) = 105,99 g/mol, M(NaHCO₃) = 84,00 g/mol»**: para pasar gramos a mmol.
+- **«pKa1(H₂CO₃) = 6,37; pKa2(H₂CO₃) = 10,33»**: la pareja CO₃²⁻/HCO₃⁻ es la del **pKa2**. El pKa1 (el de H₂CO₃/HCO₃⁻) aquí **no se usa**: es de despiste.
 
-**Datos:** 141,5 mmol CO₃²⁻ · 214,3 mmol HCO₃⁻ · pKa2 = 10,33 · HCl 10 M. **Me piden:** qué y cuánto.
+**Datos:** 15,0 g Na₂CO₃ · 18,0 g NaHCO₃ · 500,0 mL · HCl o NaOH 10 M · pH final 9,50 · pKa2 = 10,33. **Me piden:** qué reactivo y cuántos mL.
 
-**¿Qué pasa? Momento a momento:** tampón a 10,15 → el HCl convierte CO₃²⁻ en HCO₃⁻ → baja a 9,50.
+**Antes de nada: son DOS momentos.**
+
+| Momento | Qué hago | Cómo |
+|---|---|---|
+| **1** | disuelvo los dos sólidos y miro el pH | g → mmol + H-H → decido HCl o NaOH |
+| **2** | echo HCl hasta pH 9,50 | tabla en mmol + H-H al revés |
+
+**Lo que vamos a hacer:**
+- Momento 1: de gramos a mmol (①) y el pH (②).
+- Momento 2: qué hace el HCl y la tabla (③), la y con H-H (④), y los mL (⑤).
+
+[[PLAN
+Momento 1: 15,0 g y 18,0 g --[① ÷ M]--> 141,5 mmol CO₃²⁻ · 214,3 mmol HCO₃⁻ --[② H-H]--> pH 10,15 > 9,50 --[hay que bajar]--> HCl
+Momento 2: 141,5 CO₃²⁻ + y H₃O⁺ --[④ (141,5 − y)/(214,3 + y) = 10^−0,83]--> y = 95,7 mmol --[⑤ ÷ 10 M]--> !9,6 mL de HCl
+]]
+
+#### 🧪 Momento 1 · Disuelvo los dos sólidos
+
+[[IMG img/t10_P10-39_L1.svg 100%]]
+
+**① De gramos a mmol** (mol = g / M; × 1000 para mmol):
+- Na₂CO₃: 15,0 / 105,99 = 0,1415 mol = **141,5 mmol de CO₃²⁻** (cada Na₂CO₃ da un CO₃²⁻).
+- NaHCO₃: 18,0 / 84,00 = 0,2143 mol = **214,3 mmol de HCO₃⁻**.
+
+**② El pH, con H-H directo.** Arriba la base (CO₃²⁻), abajo el ácido (HCO₃⁻):
+
+$$\text{pH} = 10{,}33 + \log\dfrac{141{,}5}{214{,}3} = 10{,}33 + \log 0{,}660 = 10{,}33 - 0{,}18 = 10{,}15$$
+
+**¿Subir o bajar?** Estoy en 10,15 y quiero 9,50: hay que **bajar** → echo **HCl**.
+
+#### 🧪 Momento 2 · Echo el HCl 10 M
+
+[[IMG img/t10_P10-39_L2.svg 100%]]
+
+**③ Qué hace el HCl:** se rompe entero (HCl + H₂O → H₃O⁺ + Cl⁻) y cada H₃O⁺ le da su H a un CO₃²⁻, del todo:
 
 **Reacción** CO₃²⁻ + H₃O⁺ → HCO₃⁻ + H₂O
 
-**Lo que vamos a hacer:** mmol y pH (①). H-H con y (②). mL (③).
+El HCl que echo lo llamo **y mmol**. Ya había 214,3 de HCO₃⁻, así que al final hay 214,3 **más** y:
 
-[[PLAN
-15,0 g · 18,0 g --[① g/M y H-H]--> 141,5 · 214,3 mmol · pH 10,15 → HCl --[② (141,5 − y)/(214,3 + y) = 10^−0,83]--> y = 95,7 mmol --[③ ÷ 10 M]--> !9,6 mL
-]]
+| | CO₃²⁻ | H₃O⁺ (del HCl) | HCO₃⁻ |
+|---|---|---|---|
+| Antes (mmol) | 141,5 | y | 214,3 |
+| Reacciona | −y | −y | +y |
+| **Después** | **141,5 − y** | **0** | **214,3 + y** |
 
-**① mmol y pH:** 15,0/105,99 = 141,5 mmol; 18,0/84,00 = 214,3 mmol. pH = 10,33 + log (141,5/214,3) = **10,15** → bajar → **HCl**.
+**④ H-H con pH 9,50:**
 
-**② H-H**
+$$9{,}50 = 10{,}33 + \log\dfrac{141{,}5 - y}{214{,}3 + y}$$
 
-$$\dfrac{141{,}5 - y}{214{,}3 + y} = 10^{-0{,}83} = 0{,}148 \Rightarrow 141{,}5 - y = 31{,}7 + 0{,}148\,y \Rightarrow y = 95{,}7\ \text{mmol}$$
+Despejo la y paso a paso (molde 3 del Paso 3, «ya había de las dos»):
+1. Paso el 10,33 restando: log[(141,5 − y)/(214,3 + y)] = 9,50 − 10,33 = **−0,83**.
+2. Quito el log: (141,5 − y)/(214,3 + y) = 10⁻⁰·⁸³ = **0,148**.
+3. El (214,3 + y) de abajo lo paso multiplicando: 141,5 − y = 0,148·(214,3 + y) = 0,148·214,3 + 0,148·y = **31,7 + 0,148·y**.
+4. Las y a la derecha y los números a la izquierda: 141,5 − 31,7 = y + 0,148·y → **109,8 = 1,148·y**.
+5. Paso el 1,148 dividiendo: y = 109,8 / 1,148 = **95,7 mmol de HCl**.
 
-**Despeje** (molde 3 del Paso 3): 0,148 · 214,3 = 31,7 → 141,5 − y = 31,7 + 0,148·y → 141,5 − 31,7 = 1,148·y → 109,8 = 1,148·y → y = **95,7 mmol**.
+**Compruebo:** CO₃²⁻ = 141,5 − 95,7 = **45,8**; HCO₃⁻ = 214,3 + 95,7 = **310,0**. 45,8 / 310,0 = 0,148 → log 0,148 = −0,83 → pH = 10,33 − 0,83 = **9,50** ✔.
 
-**③ mL:** 95,7 / 10 = **9,6 mL** de HCl 10 M.
+**⑤ Los mL:** 95,7 mmol / 10 M = **9,6 mL de HCl 10 M**. (Poquito volumen porque el HCl está muy concentrado.)
 
-RESULTADO: **9,6 mL de HCl 10 M**
+RESULTADO: **hay que echar HCl: 9,6 mL de HCl 10 M**
 
 **Lo que tienes que llevarte:**
 - Te dan **pKa1 y pKa2** del carbónico: con CO₃²⁻/HCO₃⁻ solo sirve **pKa2**. El pKa1 es de despiste.
+- Es el mismo problema que el P10-33 con otros números: si los has entendido, sabes hacer todos los de «tampón ya hecho → llevarlo a otro pH».
 
 ##### P10-40 · Segundo parcial, 17 de enero de 2019 (ej. 4) · (HOCH₂)₃CNH₃Cl + NaOH: 1 L de tampón 0,500 M a pH 7,79
 
