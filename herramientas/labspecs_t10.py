@@ -2486,6 +2486,39 @@ def L49_3():
 D['P10-49_L1'] = L49_1
 D['P10-49_L2'] = L49_2
 D['P10-49_L3'] = L49_3
+def L50_1():
+    it = [('NH₃', C_NH3, 17)] * 3 + [('NH₄⁺', C_NH4, 17)] * 3 + [('Cl⁻', C_CL, 12)] * 3
+    return _esc_tampon(1, 'Momento 1 · El tampón de partida: 1 L con NH₃ 0,250 M y NH₄Cl 0,250 M', VE, '9,26', it,
+                       ['250 mmol NH₃', '250 mmol NH₄⁺', '250 mmol Cl⁻'], ['Mitad y mitad', '→ pH = pKa = 9,26', 'Quiero 9,0:', '¡BAJAR! → ácido'])
+
+
+def L50_2():
+    return _esc_echo(2, 'Momento 2 · Echo 12,1 mL de HCl 6 M (72,7 mmol de H₃O⁺)', RO, False, 'HCl|6 M', '12,1 mL', '9,00', 'pH 9,26 → 9,00',
+                     ('H₃O⁺', C_H3O), ('NH₃', C_NH3), ('H₂O', C_H2O), ('NH₄⁺', C_NH4),
+                     (('NH₃', C_NH3), ('NH₄⁺', C_NH4)), ('Cl⁻', C_CL),
+                     ['Cada H₃O⁺ le da su H', 'a un NH₃', '(→, del todo)'],
+                     ['Quedan 177 NH₃ y', '323 NH₄⁺ → pH 9,00'])
+
+
+def L50_3():
+    o = [_cab(3, 'Momento 3 · Lo que hay en el vaso final (1012 mL) y su Π', MO)]
+    esp = (('NH₃', C_NH3, '0,175 M', 30), ('NH₄⁺', C_NH4, '0,319 M', 40), ('Cl⁻', C_CL, '0,319 M', 40),
+           ('H₃O⁺', C_H3O, '10⁻⁹ M', 4), ('OH⁻', C_OH, '10⁻⁵ M', 5))
+    xs = (90, 220, 350, 480, 590)
+    for (s, c, conc, rr), x in zip(esp, xs):
+        o.append(f"<circle cx='{x}' cy='120' r='{rr}' fill='{c}' fill-opacity='.85'/>")
+        o.append(t(x, 185, s, 13, 'bold', c) + t(x, 204, conc, 11.5, 'bold', '#222'))
+    for x in (155, 285):
+        o.append(t(x, 126, '+', 22, 'bold', '#555'))
+    o.append(t(535, 90, 'poquísimos:', 10, 'bold', '#777') + t(535, 104, 'no cuentan', 10, 'bold', '#777'))
+    o.append(caja(30, 222, FW - 60, 46, ['Π: sumo lo disuelto: 0,175 + 0,319 + 0,319 = 0,813 M',
+                                         'Π = 0,813 · 0,0821 · 298,15 = 19,9 atm'], MO))
+    return fig(285, ''.join(o))
+
+
+D['P10-50_L1'] = L50_1
+D['P10-50_L2'] = L50_2
+D['P10-50_L3'] = L50_3
 
 
 

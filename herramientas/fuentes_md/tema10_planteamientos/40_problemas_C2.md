@@ -1284,43 +1284,106 @@ Y después **enraso a 100 mL** con agua: así las concentraciones son las que he
 
 ### Los detalles del enunciado
 
-- **«1 L… 0,250 M en NH₃ y 0,250 M en NH₄Cl»**: 250 y 250 mmol → pH = pKa = 9,26. Quiero 9,0 → **bajar** → HCl 6 M.
-- **«concentraciones de todas las especies… (incluido el Cl⁻)»**: el Cl⁻ viene del NH₄Cl **y** del HCl.
-- **«R = 0,0821»**: usa la R que da el enunciado.
+- **«Se quiere obtener 1 L de una disolución reguladora de pH = 9,0»**: «reguladora» = **tampón**. Lo que quiero al final: pH 9,0.
+- **«partiendo de una disolución que es 0,250 M en NH₃ (pKb = 4,74) y 0,250 M en NH₄Cl»**: el vaso de partida (1 L) **ya es un tampón**: tiene las dos formas de la pareja **NH₄⁺ (ácido) / NH₃ (base)**. El NH₄Cl es una sal → se rompe entera: NH₄Cl → NH₄⁺ + Cl⁻. En 1 L: **250 mmol de NH₃**, **250 mmol de NH₄⁺** y **250 mmol de Cl⁻**. pKa de la pareja = 14 − 4,74 = **9,26**.
+- **«y después añadiendo un cierto volumen de ácido (HCl 6 M) o base (NaOH 6 M) hasta ajustar el pH»**: me dan a elegir. **Lo primero es decidir cuál** (lo hago abajo, en «Antes de nada»).
+- **«b) Calcula las concentraciones de todas las especies en disolución después de añadir el ácido o la base (incluido el Cl⁻)»**: todo lo que hay en el vaso final, una por una, en M. Ojo: el Cl⁻ me llega por **dos sitios** (el NH₄Cl y el HCl).
+- **«c) ¿Cuál es la presión osmótica de esa disolución a 25 °C (R = 0,0821 atm·l/mol·K)?»**: Π = c_total·R·T, con la R que da el enunciado y T = 25 + 273,15 = **298,15 K**.
 
-**Datos:** 250 mmol NH₃ · 250 mmol NH₄⁺ · pKa 9,26 · HCl 6 M. **Me piden:** mL, concentraciones y Π.
+**Datos:** 250 mmol NH₃ · 250 mmol NH₄⁺ · 250 mmol Cl⁻ (en 1 L) · pKa 9,26 · HCl 6 M o NaOH 6 M · 25 °C. **Me piden:** a) mL de ácido o de base; b) todas las concentraciones; c) Π.
 
-**¿Qué pasa? Momento a momento:** tampón a 9,26 → el HCl pasa NH₃ a NH₄⁺ → 9,0.
+**Antes de nada: ¿ácido o base?** Miro el pH de partida con H-H:
+1. pH = 9,26 + log(250/250) = 9,26 + log 1 = 9,26 + 0 = **9,26** (mitad y mitad → pH = pKa).
+2. Quiero **9,0**, que es **menos** que 9,26 → tengo que **bajar** el pH → echo **ácido: HCl 6 M**.
+
+**Los momentos del vaso:**
+
+| Momento | Qué hay en el vaso | pH |
+|---|---|---|
+| **1** | el tampón de partida: 250 NH₃ / 250 NH₄⁺ | 9,26 |
+| **2** | echo HCl → pasa NH₃ a NH₄⁺ | 9,00 |
+| **3** | el vaso final: concentraciones y Π | — |
+
+**Lo que vamos a hacer:**
+- a) la tabla de la reacción con y (①), H-H y despejo la y (②), los mL (③).
+- b) el volumen final (④) y cada concentración (⑤).
+- c) sumo lo disuelto y saco la Π (⑥).
+
+[[PLAN
+a) 250 NH₃ · 250 NH₄⁺ + y H₃O⁺ --[① tabla · ② H-H: (250 − y)/(250 + y) = 0,550]--> y = 72,7 mmol --[③ ÷ 6 M]--> !12,1 ≈ 12 mL de HCl 6 M
+b) 177,3 NH₃ · 322,7 NH₄⁺ · 322,7 Cl⁻ --[④ V = 1000 + 12 = 1012 mL · ⑤ mmol ÷ mL]--> !0,175 · 0,319 · 0,319 M
+c) 0,175 + 0,319 + 0,319 = 0,813 M --[⑥ × R·T]--> !Π = 19,9 atm
+]]
+
+#### 🧪 Momento 1 · El tampón de partida
+
+[[IMG img/t10_P10-50_L1.svg 100%]]
+
+En el litro hay 250 mmol de NH₃ y 250 de NH₄⁺ (más 250 de Cl⁻, que solo mira). Mitad y mitad → **pH = pKa = 9,26**. Quiero 9,0 → hay que **bajar** → echo HCl.
+
+#### 🧪 Momento 2 · Echo HCl 6 M hasta pH 9,00 (apartado a)
+
+[[IMG img/t10_P10-50_L2.svg 100%]]
+
+**① Qué hace el HCl:** ácido fuerte → se rompe entero (HCl + H₂O → H₃O⁺ + Cl⁻). Cada H₃O⁺ le da su H a un NH₃, del todo:
 
 **Reacción** NH₃ + H₃O⁺ → NH₄⁺ + H₂O
 
-**Lo que vamos a hacer:** H-H con y (①). mL (②). Concentraciones (③). Π (④).
+Los mmol de HCl que echo los llamo **y**. Fíjate en la diferencia con el P10-48: aquí el NH₄⁺ **no empieza en 0**, ya había 250:
 
-[[PLAN
-250 · 250 --[① (250 − y)/(250 + y) = 0,550]--> y = 72,7 mmol --[② ÷ 6 M]--> !12 mL HCl
-mmol ÷ 1012 mL --[③]--> !NH₃ 0,175 · NH₄⁺ 0,319 · Cl⁻ 0,319 M --[④ × R·T]--> !Π
-]]
+| | NH₃ | H₃O⁺ (del HCl) | NH₄⁺ |
+|---|---|---|---|
+| Antes (mmol) | 250 | y | 250 |
+| Reacciona | −y | −y | +y |
+| **Después** | **250 − y** | **0** | **250 + y** |
 
-**① H-H**
+**② H-H** (base = NH₃ arriba, ácido = NH₄⁺ abajo):
 
-$$\dfrac{250 - y}{250 + y} = 10^{-0{,}26} = 0{,}550 \Rightarrow 250 - y = 137{,}4 + 0{,}550\,y \Rightarrow y = 72{,}7\ \text{mmol}$$
+$$9{,}00 = 9{,}26 + \log\dfrac{250 - y}{250 + y}$$
 
-**Despeje** (molde 3 del Paso 3): 0,550 · 250 = 137,4 → 250 − y = 137,4 + 0,550·y → 250 − 137,4 = 1,550·y → 112,6 = 1,550·y → y = **72,7 mmol**.
+Despejo paso a paso:
+1. Paso el 9,26 restando: log[(250 − y)/(250 + y)] = 9,00 − 9,26 = **−0,26**.
+2. Quito el log: (250 − y)/(250 + y) = 10⁻⁰·²⁶ = **0,550**.
+3. Paso el (250 + y) multiplicando: 250 − y = 0,550·(250 + y).
+4. Reparto el 0,550 a los dos de dentro del paréntesis: 0,550·250 = 137,4 y 0,550·y → 250 − y = **137,4 + 0,550·y**.
+5. Las y a la derecha (sumo y) y los números a la izquierda (resto 137,4): 250 − 137,4 = 0,550·y + y → **112,6 = 1,550·y**.
+6. Paso el 1,550 dividiendo: y = 112,6 / 1,550 = **72,7 mmol de H₃O⁺** (= de HCl).
 
-**② mL:** 72,7 / 6 = **12,1 mL ≈ 12 mL**.
+$$\dfrac{250 - y}{250 + y} = 0{,}550 \Rightarrow 250 - y = 137{,}4 + 0{,}550\,y \Rightarrow y = \dfrac{112{,}6}{1{,}550} = 72{,}7\ \text{mmol}$$
 
-**③ Concentraciones** (V = 1000 + 12 = 1012 mL; el HCl pasa 72,7 de NH₃ a NH₄⁺: NH₃ = 250 − 72,7 = 177,3 y NH₄⁺ = 250 + 72,7 = 322,7 mmol)
-- [NH₃] = 177,3/1012 = **0,175 M**; [NH₄⁺] = 322,7/1012 = **0,319 M**; [Cl⁻] = (250 + 72,7)/1012 = **0,319 M**.
-- [H₃O⁺] = 10⁻⁹ M; [OH⁻] = 10⁻⁵ M.
+**Compruebo:** NH₃ = 250 − 72,7 = **177,3**; NH₄⁺ = 250 + 72,7 = **322,7**. 177,3/322,7 = 0,550 → log 0,550 = −0,26 → pH = 9,26 − 0,26 = **9,00** ✔.
 
-**④ Π** (0,175 + 0,319 + 0,319 = 0,813 M)
+**③ Los mL:** V = mmol / M = 72,7 / 6 = **12,1 mL ≈ 12 mL de HCl 6 M**.
+
+**¿Tiene sentido?** Bajar solo 0,26 unidades un tampón tan concentrado (500 mmol de pareja) cuesta 72,7 mmol de ácido: los tampones aguantan ✔.
+
+#### 🧪 Momento 3 · Lo que hay en el vaso final (apartados b y c)
+
+[[IMG img/t10_P10-50_L3.svg 100%]]
+
+**④ El volumen final.** Aquí no dicen «supón que no cambia el volumen», y para concentraciones sí importa: V = 1000 mL + 12 mL = **1012 mL**. (En H-H daba igual porque se tacha; en una concentración, no.)
+
+**⑤ Cada especie** (mmol ÷ mL = M):
+- **NH₃:** 177,3 / 1012 = **0,175 M**.
+- **NH₄⁺:** 322,7 / 1012 = **0,319 M**.
+- **Cl⁻:** me llega por dos sitios: 250 (del NH₄Cl) + 72,7 (del HCl) = 322,7 mmol → 322,7 / 1012 = **0,319 M**. (Sale igual que el NH₄⁺, ¡y no es casualidad! Cada NH₄⁺ de más vino de un HCl, que trajo su Cl⁻.)
+- **H₃O⁺:** del pH: [H₃O⁺] = 10⁻⁹·⁰⁰ = **1·10⁻⁹ M**.
+- **OH⁻:** pOH = 14 − 9,00 = 5,00 → [OH⁻] = **1·10⁻⁵ M**.
+- (Na⁺ no hay: no he echado NaOH.)
+
+**⑥ La Π.** Sumo todo lo disuelto. H₃O⁺ (10⁻⁹) y OH⁻ (10⁻⁵) son poquísimos al lado de 0,3 M: no cambian la suma.
+1. c_total = 0,175 + 0,319 + 0,319 = **0,813 M**.
+2. Π = c_total·R·T = 0,813 · 0,0821 · 298,15 = **19,9 atm**.
 
 $$\Pi = 0{,}813\cdot0{,}0821\cdot298{,}15 = 19{,}9\ \text{atm}$$
 
-RESULTADO: **a) 12 mL de HCl 6 M · b) NH₃ 0,175 M; NH₄⁺ 0,319 M; Cl⁻ 0,319 M; H₃O⁺ 10⁻⁹ M; OH⁻ 10⁻⁵ M · c) Π = 19,9 atm**
+**¿Tiene sentido?** Una disolución 0,8 M de cosas disueltas da unas 20 atm (cada 0,1 M ≈ 2,4 atm a 25 °C) ✔.
+
+**Resultado: a) 12 mL de HCl 6 M · b) [NH₃] = 0,175 M; [NH₄⁺] = 0,319 M; [Cl⁻] = 0,319 M; [H₃O⁺] = 10⁻⁹ M; [OH⁻] = 10⁻⁵ M · c) Π = 19,9 atm** (el profesor: lo mismo ✔).
 
 **Lo que tienes que llevarte:**
 - **Cl⁻ = el del NH₄Cl + el del HCl.** Es justo lo mismo que el NH₄⁺ final.
+- **Antes de nada, ¿subir o bajar?** Calculo el pH de partida y lo comparo con el que quiero: así sé si echo ácido o base.
 
 ##### P10-51 · Convocatoria de febrero, 3 de febrero de 2011 (ej. 6) · NH₄Cl: pH, y NH₃ comercial hasta pH 9,00
 
