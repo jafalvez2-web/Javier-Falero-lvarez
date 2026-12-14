@@ -1093,6 +1093,43 @@ D['P10-13_L2'] = L13_2
 D['P10-13_L3'] = L13_3
 
 
+def L14_1():
+    o = [_cab(1, 'Las dos botellas por dentro: cada sal se rompe en sus iones', MO)]
+    o.append(_botella(55, 240, '1', 'KH₂PO₄|0,250 M', C_H2PO4))
+    cx, cy, r = 205, 150, 82
+    o.append(_lupa(cx, cy, r, (80, 190)))
+    it = [('H₂PO₄⁻', C_H2PO4, 19)] * 2 + [('K⁺', C_NA, 12)] * 2
+    o.append(_llenar(cx, cy, r, it, 3))
+    o.append(t(cx, 262, '1 K⁺ por cada H₂PO₄⁻ (el ÁCIDO)', 10.5, 'bold', C_H2PO4))
+    o.append(_botella(395, 240, '2', 'K₂HPO₄|0,320 M', C_HPO4))
+    cx, cy = 560, 150
+    o.append(_lupa(cx, cy, r, (420, 190)))
+    it = [('HPO₄²⁻', C_HPO4, 19)] * 2 + [('K⁺', C_NA, 12)] * 4
+    o.append(_llenar(cx, cy, r, it, 5))
+    o.append(t(cx, 262, '2 K⁺ por cada HPO₄²⁻ (la BASE)', 10.5, 'bold', C_HPO4))
+    return fig(276, ''.join(o))
+
+
+def L14_2():
+    o = [_cab(2, 'La mezcla: 0,670 L de la botella 1 + 0,330 L de la botella 2', VE)]
+    o.append(_botella(40, 240, '1', 'KH₂PO₄|0,250 M', C_H2PO4) + _botella(110, 240, '2', 'K₂HPO₄|0,320 M', C_HPO4))
+    o.append(_vierte(40, 140, 200, 150, '0,670 L', C_H2PO4) + _vierte(110, 140, 215, 165, '0,330 L', C_HPO4))
+    o.append(vaso(225, 250, 110, 105, 'agua', .75))
+    o.append(_phmetro(250, 30, '7,00', 250, 215, VE))
+    o.append(t(225, 266, '1,000 L en total', 10.5, 'bold', '#333'))
+    cx, cy, r = 575, 150, 95
+    o.append(_lupa(cx, cy, r, (275, 200)))
+    it = [('H₂PO₄⁻', C_H2PO4, 19)] * 5 + [('HPO₄²⁻', C_HPO4, 19)] * 3 + [('K⁺', C_NA, 12)] * 4
+    o.append(_llenar(cx, cy, r, it, 7))
+    o.append(_txt(365, 62, ['0,1675 mol H₂PO₄⁻', '0,1056 mol HPO₄²⁻', '≈ 5 de ácido : 3 de base'], MO, 10.5))
+    o.append(_txt(345, 238, ['No reaccionan → TAMPÓN', 'pareja del 2.º H, más ácido que base', '→ pH 7,00 (un poco menos que 7,20)'], VE, 10.5))
+    return fig(290, ''.join(o))
+
+
+D['P10-14_L1'] = L14_1
+D['P10-14_L2'] = L14_2
+
+
 
 D['P10-11'] = P([('Grupo 1: A + B + agua', [('H₂PO₄⁻', 4, 'r'), ('HPO₄²⁻', 5, 'r'), ('Na⁺', 10, 'e')], ['55 + 70 mmol en 500 mL', 'pH 7,30 · Π 15,7 atm']),
                  ('Grupo 2: B + HCl', [('HPO₄²⁻', 9, 'r'), ('H₃O⁺', 4, 'x'), ('Cl⁻', 4, 'e'), ('Na⁺', 9, 'e')], ['125 mmol HPO₄²⁻', '+ 55 mmol HCl']),

@@ -863,37 +863,137 @@ RESULTADO: **vaso 1 (H₂C₄H₄O₄): pH 2,3 · vaso 2 (NaHC₄H₄O₄): pH 4
 
 ### Los detalles del enunciado
 
-- **«una 0,250 M de KH₂PO₄ y otra 0,320 M de K₂HPO₄»**: H₂PO₄⁻ (ácido) y HPO₄²⁻ (base), el par del 2.º H.
-- **«1,000 L de una disolución de pH = 7»**: dos incógnitas, V₁ y V₂, con V₁ + V₂ = 1,000 L.
-- **«Ka1, Ka2, Ka3»**: solo me hace falta la **Ka2** = 6,3·10⁻⁸ → pKa2 = 7,20.
+- **«una 0,250 M de KH₂PO₄»**: es la **botella 1**. El KH₂PO₄ es una sal: en el agua se rompe en K⁺ y H₂PO₄⁻. Cada litro lleva 0,250 mol de H₂PO₄⁻.
+- **«y otra 0,320 M de K₂HPO₄»**: es la **botella 2**. Se rompe en 2 K⁺ y HPO₄²⁻. Cada litro lleva 0,320 mol de HPO₄²⁻.
+- **«preparar 1,000 L de una disolución de pH = 7»**: tengo que echar un poco de cada botella en un recipiente vacío, y el total tiene que ser 1,000 L con pH 7,00. No sé cuánto echar de cada una: **son dos incógnitas**. Las llamo **V₁** (litros de la botella 1) y **V₂** (litros de la botella 2).
+- **«Ka1 = 7,1·10⁻³, Ka2 = 6,3·10⁻⁸, Ka3 = 4,2·10⁻¹³»**: el fosfórico tiene tres H y por eso da tres Ka. Ahora vemos que **solo hace falta la Ka2**.
 
-**Datos:** 0,250 M H₂PO₄⁻ · 0,320 M HPO₄²⁻ · pKa2 = 7,20 · V = 1,000 L · pH = 7,00. **Me piden:** V₁ y V₂.
+**Datos:** botella 1: KH₂PO₄ 0,250 M · botella 2: K₂HPO₄ 0,320 M · Ka2 = 6,3·10⁻⁸ · total 1,000 L · pH 7,00. **Me piden:** V₁ y V₂.
 
-**¿Qué pasa?** Mezclo dos formas del mismo par: no reaccionan. Como quiero pH 7,00, un poco **por debajo** del pKa (7,20), necesito **más ácido (H₂PO₄⁻) que base**.
+**Antes de nada: aquí solo hay UN vaso** (la mezcla), pero lo que pregunta es **al revés** que en el P10-13. Allí me daban los volúmenes y me pedían el pH. Aquí me dan el pH y me piden los volúmenes.
 
-**Lo que vamos a hacer:** Cociente para pH 7 (①). Ecuaciones y volúmenes (②).
+| Qué hay | Qué es | Qué hago |
+|---|---|---|
+| Botella 1 (KH₂PO₄) | el ácido de la pareja, H₂PO₄⁻ | la mido: V₁ |
+| Botella 2 (K₂HPO₄) | la base de la pareja, HPO₄²⁻ | la mido: V₂ |
+| La mezcla (1,000 L, pH 7,00) | un tampón | Henderson-Hasselbalch **al revés** |
+
+**Lo que vamos a hacer:**
+- ① Qué tiene cada botella por dentro y qué Ka uso.
+- ② Si reaccionan al mezclarlas.
+- ③ Henderson-Hasselbalch al revés: el cociente base/ácido que da pH 7,00.
+- ④ Dos ecuaciones con V₁ y V₂, y las resuelvo.
+- ⑤ La comprobación.
 
 [[PLAN
-pH 7,00 --[① 10^(7,00 − 7,20)]--> HPO₄²⁻/H₂PO₄⁻ = 0,630 --[② 0,320·V₂ = 0,630·0,250·V₁ ; V₁ + V₂ = 1]--> !V₁ y V₂
+pH 7,00 --[① pKa2 = 7,20 · ③ H-H: log(cociente) = 7,00 − 7,20]--> HPO₄²⁻/H₂PO₄⁻ = 0,630 --[④ 0,320·V₂ = 0,630·0,250·V₁]--> V₂ = 0,492·V₁ --[④ V₁ + V₂ = 1,000]--> !V₁ = 0,670 L · V₂ = 0,330 L
 ]]
 
-**① El cociente**
+#### 🧪 ① Qué hay dentro de cada botella
 
-$$\dfrac{n(\text{HPO}_4^{2-})}{n(\text{H}_2\text{PO}_4^-)} = 10^{\,7{,}00 - 7{,}20} = 0{,}630$$
+[[IMG img/t10_P10-14_L1.svg 100%]]
 
-**② Los volúmenes**
+Las dos son sales, y las sales se rompen **enteras** (→):
 
-(V₁ = KH₂PO₄, el ácido; V₂ = K₂HPO₄, la base; en litros)
-1. La del pH: 0,320·V₂ / (0,250·V₁) = 0,630 → 0,320·V₂ = 0,630 · 0,250·V₁ = 0,1575·V₁.
-2. Divido entre 0,320: V₂ = (0,1575/0,320)·V₁ = **0,492·V₁**.
-3. La del volumen: V₁ + 0,492·V₁ = **1,492·V₁** = 1,000 → V₁ = 1,000/1,492 = **0,670 L**.
-4. V₂ = 1,000 − 0,670 = **0,330 L**.
-5. **Comprobación:** 0,250 · 0,670 = 0,1675 mol de H₂PO₄⁻; 0,320 · 0,330 = 0,1056 mol de HPO₄²⁻ → pH = 7,20 + log (0,1056/0,1675) = 7,20 − 0,20 = 7,00 ✓
+**Reacción** KH₂PO₄ → K⁺ + H₂PO₄⁻
+
+**Reacción** K₂HPO₄ → 2 K⁺ + HPO₄²⁻
+
+El K⁺ no hace nada (Paso 4 del Tipo A), como el Na⁺. Lo que importa es:
+- **Botella 1:** 1 H₂PO₄⁻ por cada KH₂PO₄ → **0,250 mol de H₂PO₄⁻ por litro**.
+- **Botella 2:** 1 HPO₄²⁻ por cada K₂HPO₄ → **0,320 mol de HPO₄²⁻ por litro**. Los 2 K⁺ no cambian esto: lo que cuenta es que sale **un** HPO₄²⁻.
+
+**¿Qué Ka uso?** Pongo la fila del fosfórico y miro qué H separa a mis dos especies:
+
+H₃PO₄ →(1.er H, Ka1)→ **H₂PO₄⁻** →(2.º H, **Ka2**)→ **HPO₄²⁻** →(3.er H, Ka3)→ PO₄³⁻
+
+El H₂PO₄⁻ y el HPO₄²⁻ están **uno al lado del otro**: se diferencian en el **2.º H**. Por eso va la **Ka2**. La Ka1 sería para H₃PO₄/H₂PO₄⁻ y la Ka3 para HPO₄²⁻/PO₄³⁻. En este vaso no hay ni H₃PO₄ ni PO₄³⁻, así que esas dos sobran (el enunciado las da para despistar).
+
+$$\text{p}K_{a2} = -\log(6{,}3\cdot 10^{-8}) = 7{,}20$$
+
+(En la calculadora: −log(6,3E−8) = 7,2007 → 7,20.)
+
+#### ② ¿Reaccionan al mezclarlas?
+
+No. El H₂PO₄⁻ y el HPO₄²⁻ son **la misma pareja** (se diferencian en un H), y una pareja no reacciona consigo misma (Paso 1 del Tipo B). Lo que echo es lo que hay: tendré H₂PO₄⁻ y HPO₄²⁻ a la vez, y eso es un **tampón**. Para el pH de un tampón, el profesor usa Henderson-Hasselbalch directo (Ejercicios 10.7 y 10.8).
+
+#### 🧪 ③ Henderson-Hasselbalch al revés: ¿cuánta base por cada ácido?
+
+[[IMG img/t10_P10-14_L2.svg 100%]]
+
+**Primero lo pienso sin números.** El pKa2 es 7,20 y yo quiero pH 7,00, un poco **por debajo**:
+- Si echara mitad y mitad, el pH sería justo 7,20 (lo vimos en el P10-13: mitad y mitad → pH = pKa).
+- Para bajarlo un poco tiene que haber **algo más de ácido (H₂PO₄⁻) que de base (HPO₄²⁻)**.
+- Así que el cociente base/ácido tiene que salir **menor que 1**.
+
+**Ahora con números.** Escribo Henderson-Hasselbalch. Arriba va la que **no tiene** ese 2.º H (la base, HPO₄²⁻) y abajo la que lo tiene (el ácido, H₂PO₄⁻):
+
+$$\text{pH} = \text{p}K_{a2} + \log\dfrac{n(\text{HPO}_4^{2-})}{n(\text{H}_2\text{PO}_4^-)}$$
+
+Pongo mols en vez de concentraciones porque los dos están en el **mismo** 1,000 L: al dividir una concentración entre la otra, los litros se van.
+
+Meto lo que sé (pH = 7,00 y pKa2 = 7,20). Lo que no sé es el cociente:
+
+$$7{,}00 = 7{,}20 + \log(\text{cociente})$$
+
+Despejo paso a paso:
+1. Paso el 7,20 restando al otro lado: log(cociente) = 7,00 − 7,20 = **−0,20**.
+2. Para quitar el log, hago **10 elevado a** los dos lados (es lo contrario del log, como dividir es lo contrario de multiplicar): cociente = 10⁻⁰·²⁰.
+3. En la calculadora: 10^(−0,20) = 0,631. El profesor lo deja en **0,630**.
+
+$$\dfrac{n(\text{HPO}_4^{2-})}{n(\text{H}_2\text{PO}_4^-)} = 10^{\,7{,}00 - 7{,}20} = 10^{-0{,}20} = 0{,}630$$
+
+**¿Qué quiere decir 0,630?** Que por cada mol de H₂PO₄⁻ tiene que haber 0,630 mol de HPO₄²⁻. Es más o menos **5 de ácido por cada 3 de base** (3/5 = 0,6). Es menor que 1, como había pensado ✔.
+
+#### ④ Las dos ecuaciones y los volúmenes
+
+**Cuántos mol echo de cada uno** (mol = M × L):
+- De la botella 1: n(H₂PO₄⁻) = 0,250 · V₁.
+- De la botella 2: n(HPO₄²⁻) = 0,320 · V₂.
+
+**Ecuación 1, la del pH.** Meto esos mols en el cociente:
+
+$$\dfrac{0{,}320\cdot V_2}{0{,}250\cdot V_1} = 0{,}630$$
+
+**Ecuación 2, la del volumen.** Entre las dos tienen que llenar el litro:
+
+$$V_1 + V_2 = 1{,}000\ \text{L}$$
+
+Dos ecuaciones y dos incógnitas. Las resuelvo **por sustitución**: de la 1 saco V₂ en función de V₁ y lo meto en la 2.
+
+**Despejo V₂ de la ecuación 1:**
+1. El 0,250·V₁ está dividiendo, así que lo paso multiplicando: 0,320·V₂ = 0,630 · 0,250·V₁.
+2. Multiplico los números: 0,630 · 0,250 = 0,1575 → **0,320·V₂ = 0,1575·V₁**.
+3. El 0,320 está multiplicando a V₂, así que lo paso dividiendo: V₂ = (0,1575 / 0,320)·V₁.
+4. Divido: 0,1575 / 0,320 = 0,492 → **V₂ = 0,492·V₁**.
+
+Quiere decir que por cada litro de la botella 1 echo 0,492 L de la botella 2.
+
+**Lo meto en la ecuación 2:**
+1. Donde pone V₂ escribo 0,492·V₁: V₁ + 0,492·V₁ = 1,000.
+2. Junto las V₁. V₁ es «1·V₁», y 1 + 0,492 = 1,492 → **1,492·V₁ = 1,000**. (Es como 1 manzana + 0,492 manzanas = 1,492 manzanas.)
+3. Paso el 1,492 dividiendo: V₁ = 1,000 / 1,492 = **0,670 L**.
+4. Ya tengo V₁, así que saco V₂ de la ecuación 2: V₂ = 1,000 − 0,670 = **0,330 L**.
+
+$$V_1 = \dfrac{1{,}000}{1{,}492} = 0{,}670\ \text{L} \qquad V_2 = 1{,}000 - 0{,}670 = 0{,}330\ \text{L}$$
+
+**¿Tiene sentido?** Saco V₂ también con la otra ecuación: 0,492 · 0,670 = 0,330 L. Da lo mismo ✔.
+
+#### ⑤ Compruebo que da pH 7,00
+
+1. Mol de H₂PO₄⁻: 0,250 · 0,670 = **0,1675 mol**.
+2. Mol de HPO₄²⁻: 0,320 · 0,330 = **0,1056 mol**.
+3. Cociente: 0,1056 / 0,1675 = 0,630.
+4. log 0,630 = −0,20.
+5. pH = 7,20 + (−0,20) = **7,00** ✔.
+
+**¿Tiene sentido?** Hay más ácido (0,1675 mol) que base (0,1056 mol), y por eso el pH queda un poco por debajo del pKa ✔. Ojo: echo **mucho** más volumen de la botella 1 (0,670 L frente a 0,330 L) por dos razones. Necesito más ácido que base, y además la botella 1 está menos concentrada (0,250 M frente a 0,320 M), así que hace falta más volumen para tener los mismos mols.
 
 RESULTADO: **0,670 L de KH₂PO₄ 0,250 M + 0,330 L de K₂HPO₄ 0,320 M**
 
 **Lo que tienes que llevarte:**
 - **pH < pKa → más ácido que base.** Comprueba siempre que el resultado tiene sentido así.
+- **H-H al revés:** pH → log(cociente) = pH − pKa → cociente = 10^(pH − pKa) → dos ecuaciones (cociente y volumen total).
 
 ##### P10-15 · Segunda convocatoria, 14 de septiembre de 2017 (ej. 3) · Acético, acetato al 5 %, su mezcla, y HCl para pH 5
 
