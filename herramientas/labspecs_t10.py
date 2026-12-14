@@ -2010,6 +2010,41 @@ def L33_2():
 
 D['P10-33_L1'] = L33_1
 D['P10-33_L2'] = L33_2
+def L34_1():
+    return _esc_echo(1, 'Momento 1 · Mezclo 100,0 mL de (CH₃CH₂)₃N 0,200 M con 100,0 mL de HCl 0,160 M', RO, False, 'HCl|0,160 M', '100,0 mL', '10,11', 'pH → 10,11 · 200 mL',
+                     ('H₃O⁺', C_H3O), (TEA_, C_TEA), ('H₂O', C_H2O), (TEAH_, C_TEAH),
+                     ((TEA_, C_TEA), (TEAH_, C_TEAH)), ('Cl⁻', C_CL),
+                     ['16 H₃O⁺ le dan su H', 'a 16 (CH₃CH₂)₃N', '(→, del todo)'],
+                     ['Quedan 4 de base y', 'hay 16 de ácido', '→ TAMPÓN, pH 10,11'])
+
+
+def L34_2():
+    o = [_cab(2, 'Momento 2 · Lo que hay en los 200 mL: para la Π', MO)]
+    o.append(vaso(150, 240, 120, 120, 'agua', .7))
+    o.append(_phmetro(18, 52, '10,11', 178, 228, MO))
+    o.append(t(150, 258, '200 mL · pH 10,11', 10.5, 'bold', '#333'))
+    cx, cy = 470, 152
+    o.append(_lupa(cx, cy, 95, (205, 190)))
+    for (s, c), (dx, dy) in zip([(TEA_, C_TEA)] + [(TEAH_, C_TEAH)] * 4, ((0, -62), (-38, -22), (38, -22), (-38, 18), (38, 18))):
+        o.append(_el(cx + dx, cy + dy, s, c, 8))
+    for k in range(4):
+        o.append(_m(cx - 54 + k * 36, cy + 60, 'Cl⁻', C_CL, 11))
+    o.append(_txt(585, 62, ['4 base', '+ 16 ácido', '+ 16 Cl⁻', '= 36 mmol'], MO, 10.5))
+    o.append(_txt(585, 150, ['÷ 200 mL', '= 0,180 M', '→ Π = 4,40 atm'], VE, 10.5))
+    return fig(272, ''.join(o))
+
+
+def L34_3():
+    return _esc_echo(3, 'Momento 3 · Echo 0,80 mL (800 μL) de HCl 1,0 M: 0,80 mmol de H₃O⁺', RO, False, 'HCl|1,0 M', '0,80 mL', '10,00', 'pH 10,11 → 10,00',
+                     ('H₃O⁺', C_H3O), (TEA_, C_TEA), ('H₂O', C_H2O), (TEAH_, C_TEAH),
+                     ((TEA_, C_TEA), (TEAH_, C_TEAH)), ('Cl⁻', C_CL),
+                     ['Otro poquito de H₃O⁺', 'se come otro poquito', 'de base (→)'],
+                     ['Quedan 3,20 de base y', 'hay 16,80 de ácido', '→ pH 10,00'])
+
+
+D['P10-34_L1'] = L34_1
+D['P10-34_L2'] = L34_2
+D['P10-34_L3'] = L34_3
 
 
 

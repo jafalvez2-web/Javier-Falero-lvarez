@@ -1432,43 +1432,110 @@ RESULTADO: **pH de la mezcla = 10,15 · hay que echar H₂SO₄: 8,5 mL de H₂S
 
 ### Los detalles del enunciado
 
-- **«100,0 mL de trietilamina 0,200 M (Kb = 5,2·10⁻⁴)»**: 20 mmol de base débil; pKb = 3,28 → pKa = **10,72**.
-- **«100,0 mL de HCl 0,160 M»**: 16 mmol: se come 16 de (CH₃CH₂)₃N.
-- **«pH y presión osmótica»**: tampón con 4 de (CH₃CH₂)₃N y 16 de (CH₃CH₂)₃NH⁺ en 200 mL.
-- **«mL de HCl 1,0 M para pH 10,00»**: un poquito más de HCl.
+- **«Se preparan dos disoluciones de 100,0 mL: una de trietilamina 0,200 M (Kb = 5,2·10⁻⁴)»**: la trietilamina es **(CH₃CH₂)₃N**, una **base débil** (como el amoníaco: el N coge un H). Cuando coge un H se convierte en su ácido, **(CH₃CH₂)₃NH⁺**. (Es la misma del P10-26.)
+- **«y otra de ácido clorhídrico 0,160 M»**: HCl, ácido fuerte.
+- **«a) Calcula el pH y la presión osmótica a 25 °C que se obtienen al mezclarlas (suponiendo volúmenes aditivos)»**: echo una botella en la otra (100,0 + 100,0 = 200 mL) y calculo el pH y la Π de la mezcla.
+- **«b) ¿Cuántos mL de HCl 1,0 M hay que añadir para llevarla a pH 10,00?»**: a esa mezcla, le echo un HCl más concentrado hasta pH 10,00.
+- **De Kb a pKa** (para H-H necesito el pKa del ácido de la pareja):
+  1. pKb = −log Kb = −log(5,2·10⁻⁴) = **3,28**.
+  2. pKa = 14 − pKb = 14 − 3,28 = **10,72**.
 
-**Datos:** 20 mmol (CH₃CH₂)₃N · 16 mmol HCl · 200 mL · pKa 10,72. **Me piden:** pH, Π, mL de HCl.
+**Datos:** 100,0 mL (CH₃CH₂)₃N 0,200 M · 100,0 mL HCl 0,160 M · Kb = 5,2·10⁻⁴ (pKa = 10,72) · HCl 1,0 M · pH final 10,00 · 25 °C. **Me piden:** a) pH y Π de la mezcla; b) mL de HCl 1,0 M.
 
-**¿Qué pasa? Momento a momento:** el HCl convierte 16 de los 20 (CH₃CH₂)₃N en (CH₃CH₂)₃NH⁺ → tampón con mucho ácido → pH < pKa. Luego un poco más de HCl.
+**Antes de nada: son TRES momentos.**
+
+| Momento | Qué hago | Cómo |
+|---|---|---|
+| **1** | mezclo la base con el HCl | tabla en mmol + H-H → pH (a) |
+| **2** | cuento lo disuelto | sumo mmol y divido entre 200 mL → Π (a) |
+| **3** | echo HCl 1,0 M hasta pH 10,00 | otra tabla, con los mmol de «después» + H-H al revés (b) |
+
+**Lo que vamos a hacer:**
+- Momento 1: los mmol (①), qué hace el HCl y la tabla (②), el pH (③).
+- Momento 2: la Π (④).
+- Momento 3: la tabla nueva y la y (⑤), y los mL (⑥).
+
+[[PLAN
+Momento 1: 20 mmol (CH₃CH₂)₃N + 16 mmol H₃O⁺ --[② tabla]--> 4 base · 16 ácido · 16 Cl⁻ --[③ 10,72 + log(4/16)]--> !pH 10,11
+Momento 2: 4 + 16 + 16 = 36 mmol ÷ 200 mL --[④ × R·T]--> !Π = 4,40 atm
+Momento 3: 4 base + y H₃O⁺ --[⑤ (4 − y)/(16 + y) = 10^−0,72]--> y = 0,80 mmol --[⑥ ÷ 1,0 M]--> !0,80 mL = 800 μL de HCl
+]]
+
+#### 🧪 Momento 1 · Mezclo la base con el HCl
+
+[[IMG img/t10_P10-34_L1.svg 100%]]
+
+**① Los mmol:**
+- (CH₃CH₂)₃N: 100,0 mL · 0,200 M = **20 mmol**.
+- HCl: 100,0 mL · 0,160 M = **16 mmol** de H₃O⁺ (el HCl se rompe entero: HCl + H₂O → H₃O⁺ + Cl⁻).
+
+**② Qué hace el HCl.** Cada H₃O⁺ le da su H a una (CH₃CH₂)₃N, del todo (→):
 
 **Reacción** (CH₃CH₂)₃N + H₃O⁺ → (CH₃CH₂)₃NH⁺ + H₂O
 
-**Lo que vamos a hacer:** Tabla (①). pH (②). Π (③). H-H para la nueva y (④).
+| | (CH₃CH₂)₃N | H₃O⁺ (del HCl) | (CH₃CH₂)₃NH⁺ |
+|---|---|---|---|
+| Antes (mmol) | 20 | 16 | 0 |
+| Reacciona | −16 | −16 | +16 |
+| **Después** | **4** | **0** | **16** |
 
-[[PLAN
-20 (CH₃CH₂)₃N + 16 HCl --[① tabla]--> 4 · 16 · Cl⁻ 16 --[② H-H]--> !pH 10,11
-36 mmol / 200 mL --[③ × R·T]--> !Π
-(4 − y)/(16 + y) = 10^−0,72 --[④]--> !0,8 mL
-]]
+El HCl se acaba (hay menos). Quedan **4 de base** y hay **16 de su ácido** → **tampón**. El Cl⁻ (16 mmol) no hace nada, pero cuenta para la Π.
 
-**① Tabla:** 4 mmol de (CH₃CH₂)₃N, 16 de (CH₃CH₂)₃NH⁺ y 16 de Cl⁻.
+**③ El pH con Henderson-Hasselbalch directo.** Arriba la base (4), abajo el ácido (16):
 
-**② pH:** 10,72 + log (4/16) = 10,72 − 0,60 = **10,11**. ⚠️ (4/16 = 0,25 está dentro del 0,1-10, pero el (CH₃CH₂)₃N está a 0,02 M y 100·Ka es pequeño: H-H vale.)
+$$\text{pH} = 10{,}72 + \log\dfrac{4}{16} = 10{,}72 + \log 0{,}25 = 10{,}72 - 0{,}60 = 10{,}11$$
 
-**③ Π** ((CH₃CH₂)₃N 4 + (CH₃CH₂)₃NH⁺ 16 + Cl⁻ 16 = 36 mmol / 200 mL = 0,180 M; R = 0,08206 atm·L/(mol·K), la constante de los gases)
+**¿Tiene sentido?** Hay más ácido (16) que base (4) → pH **por debajo** del pKa (10,72) ✔. (Y sigue siendo básico, porque el pKa de esta pareja es muy alto.)
 
-$$\Pi = 0{,}180\cdot0{,}08206\cdot298{,}15 = 4{,}40\ \text{atm}$$
+#### 🧪 Momento 2 · La Π de la mezcla
 
-**④ HCl para pH 10,00**
+[[IMG img/t10_P10-34_L2.svg 100%]]
 
-$$\dfrac{4 - y}{16 + y} = 10^{10{,}00-10{,}72} = 0{,}191 \Rightarrow y = \dfrac{4 - 3{,}05}{1{,}191} = 0{,}80\ \text{mmol} \Rightarrow 0{,}80\ \text{mL de HCl 1,0 M} = 800\ \mu\text{L}$$
+**④ Sumo lo disuelto:**
+- **(CH₃CH₂)₃N: 4 mmol**
+- **(CH₃CH₂)₃NH⁺: 16 mmol**
+- **Cl⁻: 16 mmol**
 
-**Despeje** (molde 3 del Paso 3): 0,191 · 16 = 3,05 → 4 − y = 3,05 + 0,191·y → 4 − 3,05 = 1,191·y → 0,95 = 1,191·y → y = **0,80 mmol**. Con HCl 1,0 M (1 mmol por mL) son 0,80 mL = 800 μL (1 mL = 1000 μL).
+Total: 4 + 16 + 16 = **36 mmol** en 200 mL → c = 36 / 200 = **0,180 M**.
 
-RESULTADO: **a) pH 10,11; Π = 4,40 atm · b) ≈ 800 μL de HCl 1,0 M**
+$$\Pi = c\cdot R\cdot T = 0{,}180\cdot0{,}08206\cdot298{,}15 = 4{,}40\ \text{atm}$$
+
+(R = 0,08206 atm·L/(mol·K), la constante de los gases; T = 25 + 273,15 = 298,15 K.)
+
+#### 🧪 Momento 3 · Un poquito más de HCl, hasta pH 10,00
+
+[[IMG img/t10_P10-34_L3.svg 100%]]
+
+**⑤ La tabla nueva.** Ahora parto de **lo que había al final del Momento 1** (4 de base y 16 de ácido), no de los 20 del principio. El HCl 1,0 M que echo lo llamo **y mmol**; hace lo mismo: se come base y fabrica ácido.
+
+| | (CH₃CH₂)₃N | H₃O⁺ (del HCl) | (CH₃CH₂)₃NH⁺ |
+|---|---|---|---|
+| Antes (mmol) | 4 | y | 16 |
+| Reacciona | −y | −y | +y |
+| **Después** | **4 − y** | **0** | **16 + y** |
+
+**H-H con pH 10,00:**
+
+$$10{,}00 = 10{,}72 + \log\dfrac{4 - y}{16 + y}$$
+
+Despejo la y paso a paso (molde 3 del Paso 3, «ya había de las dos»):
+1. Paso el 10,72 restando: log[(4 − y)/(16 + y)] = 10,00 − 10,72 = **−0,72**.
+2. Quito el log: (4 − y)/(16 + y) = 10⁻⁰·⁷² = **0,191**.
+3. El (16 + y) de abajo lo paso multiplicando: 4 − y = 0,191·(16 + y) = 0,191·16 + 0,191·y = **3,05 + 0,191·y**.
+4. Las y a la derecha y los números a la izquierda: 4 − 3,05 = y + 0,191·y → **0,95 = 1,191·y**.
+5. Paso el 1,191 dividiendo: y = 0,95 / 1,191 = **0,80 mmol de HCl**.
+
+**Compruebo:** base = 4 − 0,80 = **3,20**; ácido = 16 + 0,80 = **16,80**. 3,20 / 16,80 = 0,190 → log 0,190 = −0,72 → pH = 10,72 − 0,72 = **10,00** ✔.
+
+**⑥ Los mL:** 0,80 mmol / 1,0 M = **0,80 mL**. Como 1 mL = 1000 μL (microlitros): 0,80 mL = **800 μL**. (Es poquísimo: solo hay que bajar el pH una décima.)
+
+⚠️ El resultado es muy sensible al redondeo del pKa: con el pKa sin redondear (10,716) sale 0,77 mL. El profesor da 800 μL, que es lo que sale con pKa = 10,72.
+
+RESULTADO: **a) pH = 10,11 · Π = 4,40 atm · b) 0,80 mL = 800 μL de HCl 1,0 M**
 
 **Lo que tienes que llevarte:**
 - **Base débil + HCl en menor cantidad = tampón.** Y para afinar el pH, otra tabla con los mmol de «después».
+- **Si añades algo a un vaso que ya has calculado**, la nueva tabla empieza con los mmol de «Después» de la anterior.
 
 ##### P10-35 · Segundo parcial, 27 de enero de 2021 (ej. 3) · Na₂HPO₄ hasta pH 7,00: ¿HCl o NaOH?
 
