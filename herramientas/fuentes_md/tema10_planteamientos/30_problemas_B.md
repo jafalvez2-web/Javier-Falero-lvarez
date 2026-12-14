@@ -253,7 +253,7 @@ En el vaso: 0,600 M de Na⁺ (no hace nada) y **0,300 M de CO₃²⁻**. Este CO
 
 $$K_b = \dfrac{K_w}{K_{a2}} = \dfrac{10^{-14}}{4{,}68\cdot 10^{-11}} = 2{,}14\cdot 10^{-4}$$
 
-(El HCO₃⁻ que se forma podría coger otro H más, con Kb = Kw/Ka1 = 2,2·10⁻⁸, diez mil veces más pequeña: es el «céntimo» del P10-4, no cuenta.)
+(¿Y el HCO₃⁻ que se forma? ¿No hace de anfótero como en el vaso 1? Lo compruebo con números justo después de sacar el pH.)
 
 La tabla, como el profesor (Ejercicio 10.3, que es este mismo caso con el CN⁻):
 
@@ -274,6 +274,39 @@ $$x = \dfrac{-2{,}14\cdot10^{-4} + \sqrt{(2{,}14\cdot10^{-4})^2 + 4\cdot 6{,}42\
 **El pH:** aquí la x es el **OH⁻**, así que primero el pOH y luego pH = 14 − pOH:
 
 $$\text{pOH} = -\log(7{,}90\cdot 10^{-3}) = 2{,}10 \qquad \text{pH} = 14 - 2{,}10 = 11{,}90$$
+
+**¿Y el HCO₃⁻ que se forma aquí? ¿Por qué no hace de anfótero como en el vaso 1?**
+
+**Sí que lo hace.** Un HCO₃⁻ es igual en cualquier vaso: siempre puede dar su H o coger otro. Lo que cambia es **cuánto hay** y **quién manda**:
+
+| | Vaso 1 | Vaso 2 |
+|---|---|---|
+| ¿Qué echo yo? | HCO₃⁻ 0,250 M | CO₃²⁻ 0,300 M |
+| ¿Quién manda? | el HCO₃⁻ (es lo único que hay) | el CO₃²⁻ |
+| ¿Cuánto HCO₃⁻ hay? | 0,245 M (casi todo lo que eché) | 0,0079 M (el poco que fabrica el CO₃²⁻) |
+| ¿Qué tiene alrededor? | otros HCO₃⁻ | mucho CO₃²⁻ (0,292 M) y OH⁻ (0,0079 M) |
+
+[[IMG img/t10_P10-10_comp.svg 100%]]
+
+En el vaso 1, el HCO₃⁻ es lo único que hay, así que su «dar y coger» es **lo que decide** el pH. En el vaso 2 es un producto pequeño, y el pH lo decide el CO₃²⁻ (la tabla de arriba). Lo compruebo con números, usando lo que ha salido de la tabla: [HCO₃⁻] = [OH⁻] = x = 7,90·10⁻³ M y [CO₃²⁻] = 0,300 − 0,0079 = 0,292 M.
+
+1. **¿Coge otro H?** La reacción es HCO₃⁻ + H₂O ⇌ H₂CO₃ + OH⁻, con Kb = Kw/Ka1 = 10⁻¹⁴ / 4,47·10⁻⁷ = 2,24·10⁻⁸. Escribo Kb = [H₂CO₃]·[OH⁻] / [HCO₃⁻] y despejo el [H₂CO₃]: paso el [HCO₃⁻] multiplicando y el [OH⁻] dividiendo.
+
+$$[\text{H}_2\text{CO}_3] = \dfrac{K_b\cdot[\text{HCO}_3^-]}{[\text{OH}^-]} = \dfrac{2{,}24\cdot 10^{-8}\cdot 7{,}90\cdot 10^{-3}}{7{,}90\cdot 10^{-3}} = 2{,}24\cdot 10^{-8}\ \text{M}$$
+
+Sale **350.000 veces menos** que el OH⁻ que ya hay (7,90·10⁻³ / 2,24·10⁻⁸ ≈ 350.000): no cambia el pH. ¿Por qué tan poco? Por dos cosas: su Kb es pequeñísima, y en el vaso ya hay mucho OH⁻, que empuja esta reacción hacia atrás (Le Châtelier).
+
+2. **¿Da su H?** La reacción es HCO₃⁻ + H₂O ⇌ CO₃²⁻ + H₃O⁺, con Ka2. Despejo igual: [H₃O⁺] = Ka2·[HCO₃⁻] / [CO₃²⁻] = 4,68·10⁻¹¹ · 7,90·10⁻³ / 0,292 = **1,27·10⁻¹² M**. Es justo el H₃O⁺ de pH 11,90 (10⁻¹¹·⁹⁰ = 1,26·10⁻¹²) ✔: no añade nada nuevo. Además, dar su H es volver a ser CO₃²⁻, que es la reacción de la tabla hacia atrás, y eso el ⇌ de la tabla ya lo cuenta.
+
+3. **El equilibrio del anfótero también se cumple aquí:**
+
+$$\dfrac{[\text{H}_2\text{CO}_3]\cdot[\text{CO}_3^{2-}]}{[\text{HCO}_3^-]^2} = \dfrac{2{,}24\cdot 10^{-8}\cdot 0{,}292}{(7{,}90\cdot 10^{-3})^2} = 1{,}05\cdot 10^{-4} = \dfrac{K_{a2}}{K_{a1}}\ ✔$$
+
+La K es la misma que en el vaso 1. Lo que cambia es lo que sale: aquí el H₂CO₃ es 2,24·10⁻⁸ M, y en el vaso 1 era 0,0025 M, porque aquí hay muy poco HCO₃⁻ y mucho CO₃²⁻ empujando hacia atrás.
+
+**La regla** (la misma que en el P10-4): mira **qué echas tú**.
+- Si echas **el del medio** (HCO₃⁻), es un anfótero: vaso 1.
+- Si echas **el de la punta** (CO₃²⁻), es una base. El HCO₃⁻ que se forma es un «céntimo» para el pH: vaso 2.
 
 #### 🧪 Vaso 3 · Echo los dos vasos juntos
 

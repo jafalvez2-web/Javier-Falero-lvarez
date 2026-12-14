@@ -808,6 +808,30 @@ D['P10-10_L5'] = L10_5
 D['P10-10_L6'] = L10_6
 
 
+def L10_comp():
+    o = [t(FW / 2, 20, 'El mismo HCO₃⁻, dos vasos distintos: ¿con quién se encuentra?', 13, 'bold', MO)]
+    for k, (cx, tit, col) in enumerate(((180, 'Vaso 1 (echo NaHCO₃)', NA), (540, 'Vaso 2 (echo Na₂CO₃)', VE))):
+        cy, r = 150, 92
+        o.append(f"<circle cx='{cx}' cy='{cy}' r='{r}' fill='#eaf4fc' stroke='#4a5560' stroke-width='6'/>")
+        o.append(t(cx, 46, tit, 12, 'bold', col))
+    cx, cy = 180, 150
+    for (dx, dy) in ((-52, -48), (0, -62), (52, -48), (-66, 8), (66, 8), (-40, 58), (40, 58)):
+        o.append(_m(cx + dx, cy + dy, 'HCO₃⁻', C_HCO3, 17))
+    o.append(_m(cx, cy + 4, 'HCO₃⁻', C_HCO3, 19))
+    o.append(_pasa_h(cx - 66, cy + 8, cx - 20, cy + 6))
+    cx = 540
+    for (dx, dy) in ((-52, -48), (0, -62), (52, -48), (-66, 8), (66, 8), (-40, 58), (40, 58)):
+        o.append(_m(cx + dx, cy + dy, 'CO₃²⁻', C_CO3, 17))
+    o.append(_m(cx - 6, cy + 2, 'HCO₃⁻', C_HCO3, 19) + _m(cx + 32, cy + 22, 'OH⁻', C_OH, 13))
+    o.append(_txt(40, 270, ['Todo es HCO₃⁻ (0,250 M)', 'se encuentran entre ellos y se pasan el H', '→ ESO decide el pH: 8,34'], NA, 11))
+    o.append(_txt(400, 270, ['Casi todo es CO₃²⁻ (0,292 M)', 'el HCO₃⁻ (0,0079 M) está casi solo, entre CO₃²⁻ y OH⁻', '→ el pH lo decide el CO₃²⁻: 11,90'], VE, 11))
+    o.append(t(FW / 2, 330, '(dibujo no a escala: en el vaso 2 hay 1 HCO₃⁻ por cada 37 CO₃²⁻)', 10, 'normal', '#555'))
+    return fig(342, ''.join(o))
+
+
+D['P10-10_comp'] = L10_comp
+
+
 
 D['P10-11'] = P([('Grupo 1: A + B + agua', [('H₂PO₄⁻', 4, 'r'), ('HPO₄²⁻', 5, 'r'), ('Na⁺', 10, 'e')], ['55 + 70 mmol en 500 mL', 'pH 7,30 · Π 15,7 atm']),
                  ('Grupo 2: B + HCl', [('HPO₄²⁻', 9, 'r'), ('H₃O⁺', 4, 'x'), ('Cl⁻', 4, 'e'), ('Na⁺', 9, 'e')], ['125 mmol HPO₄²⁻', '+ 55 mmol HCl']),
