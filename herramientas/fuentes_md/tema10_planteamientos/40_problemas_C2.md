@@ -523,40 +523,87 @@ RESULTADO: **a) pH = 4,78 · b) 13,7 mL de NH₃ 10,0 M · c) 8,9 mL de NaOH 10,
 
 ### Los detalles del enunciado
 
-- **«500,0 mL de NH₃ 0,250 M»**: 125 mmol de NH₃.
-- **«g de NH₄Cl… pH 9,00»**: método 1 (mezclar el par), sin reacción.
-- **«Kb = 1,8·10⁻⁵»**: pKb 4,745 → pKa **9,255**.
-- **«mL de HCl… antes de que se perdiese su capacidad reguladora»**: el tampón deja de serlo cuando el cociente base/ácido llega a **0,1** (pH = pKa − 1, diap. 25-26).
+- **«¿Cuántos g de NH₄Cl hay que añadir a 500,0 mL de una disolución de NH₃ 0,250 M para formar una disolución reguladora de pH 9,00?»**: el vaso de partida tiene **NH₃** (la base de la pareja). Le añado **NH₄Cl** sólido: se rompe en **NH₄⁺** (el ácido de la pareja) + Cl⁻. Es el «camino b» del P10-42: echo directamente la otra forma de la pareja, **sin reacción**.
+- **«¿Cuántos mL de HCl 1,000 M podrían añadirse a dicha disolución antes de que se perdiese su capacidad reguladora?»**: al tampón ya hecho le voy echando HCl. El HCl se come NH₃ y el pH baja. ¿Hasta cuándo sigue siendo «tampón»? Mientras el pH esté en la franja **pKa ± 1** (diapositivas 25-26). Echando ácido, el pH baja: el límite es **pH = pKa − 1**.
+- **¿Qué quiere decir pH = pKa − 1 en el cociente?** En H-H: pH = pKa + log(base/ácido). Si pH = pKa − 1, entonces log(base/ácido) = −1 → base/ácido = 10⁻¹ = **0,1**. O sea: **se acaba la capacidad cuando la base es la décima parte del ácido.**
+- **«M(NH₄Cl) = 53,491 g/mol, Kb(NH₃) = 1,8·10⁻⁵»**: paso la Kb a pKa:
+  - pKb = −log(1,8·10⁻⁵) = **4,745**
+  - pKa = 14 − 4,745 = **9,255**
 
-**Datos:** 125 mmol NH₃ · pKa 9,255 · M(NH₄Cl) 53,491 · HCl 1,000 M. **Me piden:** g de NH₄Cl y mL de HCl.
+**Datos:** 500,0 mL NH₃ 0,250 M · NH₄Cl (53,491 g/mol) · pH 9,00 · HCl 1,000 M · pKa = 9,255. **Me piden:** los g de NH₄Cl y los mL de HCl hasta perder la capacidad.
 
-**¿Qué pasa? Momento a momento:**
-- **Momento 1:** NH₃ solo.
-- **Momento 2:** añado x mmol de NH₄Cl: tampón a pH 9,00.
-- **Momento 3:** echo HCl: NH₃ + H₃O⁺ → NH₄⁺. El pH baja… hasta que NH₃/NH₄⁺ = 0,1.
+**Antes de nada: son TRES momentos.**
+
+| Momento | Qué hago | Cómo |
+|---|---|---|
+| **1** | miro el NH₃ solo | mmol de partida |
+| **2** | le echo NH₄Cl hasta pH 9,00 | sin reacción: H-H → mmol → gramos |
+| **3** | echo HCl hasta el límite | tabla + «base/ácido = 0,1» |
+
+**Lo que vamos a hacer:**
+- Momento 1: los mmol de NH₃ (①).
+- Momento 2: H-H sin reacción (②) y los gramos (③).
+- Momento 3: la tabla con el HCl (④), el límite (⑤) y los mL (⑥).
+
+[[PLAN
+Momento 1: 500,0 mL · 0,250 M --[①]--> 125 mmol NH₃
+Momento 2: 125 NH₃ + x NH₄⁺ (sin reacción) --[② 125/x = 10^−0,255]--> x = 225 mmol --[③ × 53,491]--> !12 g de NH₄Cl
+Momento 3: 125 NH₃ · 225 NH₄⁺ + y H₃O⁺ --[⑤ (125 − y)/(225 + y) = 0,1]--> y = 93 mmol --[⑥ ÷ 1,000 M]--> !93 mL de HCl
+]]
+
+#### 🧪 Momento 1 · El NH₃ solo
+
+[[IMG img/t10_P10-43_L1.svg 100%]]
+
+**① Los mmol:** 500,0 mL · 0,250 M = **125 mmol de NH₃**. Es una base débil; su pH sería 11,33 (no lo piden). Quiero 9,00: le añado su ácido, el NH₄⁺.
+
+#### 🧪 Momento 2 · Le echo el NH₄Cl
+
+[[IMG img/t10_P10-43_L2.svg 100%]]
+
+**¿Qué pasa en el vaso?** El NH₄Cl se rompe (NH₄Cl → NH₄⁺ + Cl⁻) y el NH₄⁺ simplemente **se junta** con el NH₃. No hay ningún fuerte: **no hay reacción**. El NH₃ sigue siendo 125 y el NH₄⁺ es lo que echo: lo llamo **x mmol**.
+
+**② H-H con pH 9,00.** Arriba la base (NH₃, 125), abajo el ácido (NH₄⁺, x):
+
+$$9{,}00 = 9{,}255 + \log\dfrac{125}{x}$$
+
+1. Paso el 9,255 restando: log(125/x) = 9,00 − 9,255 = **−0,255**.
+2. Quito el log: 125/x = 10⁻⁰·²⁵⁵ = **0,556**.
+3. La x está abajo: la paso arriba multiplicando → 125 = 0,556·x.
+4. Paso el 0,556 dividiendo: x = 125 / 0,556 = **225 mmol de NH₄Cl**.
+
+**Compruebo:** 125/225 = 0,556 → log 0,556 = −0,255 → pH = 9,255 − 0,255 = **9,00** ✔. (pH por debajo del pKa → más ácido (225) que base (125) ✔.)
+
+**③ Los gramos:** 225 mmol = 0,225 mol → 0,225 · 53,491 = **12,0 g de NH₄Cl** (≈ 12 g).
+
+#### 🧪 Momento 3 · Echo HCl hasta que deja de ser tampón
+
+[[IMG img/t10_P10-43_L3.svg 100%]]
+
+**④ Qué hace el HCl:** se rompe entero (HCl + H₂O → H₃O⁺ + Cl⁻) y cada H₃O⁺ le da su H a un NH₃, del todo:
 
 **Reacción** NH₃ + H₃O⁺ → NH₄⁺ + H₂O
 
-**Lo que vamos a hacer:** H-H para x (①). Gramos (②). Límite de capacidad (③).
+El HCl que echo lo llamo **y mmol**:
 
-[[PLAN
-125 mmol NH₃ --[① 125/x = 10^−0,255]--> x = 225 mmol --[② × 53,491]--> !12 g NH₄Cl
-125 − y · 225 + y --[③ cociente = 0,1]--> !y = 93 mmol = 93 mL
-]]
+| | NH₃ | H₃O⁺ (del HCl) | NH₄⁺ |
+|---|---|---|---|
+| Antes (mmol) | 125 | y | 225 |
+| Reacciona | −y | −y | +y |
+| **Después** | **125 − y** | **0** | **225 + y** |
 
-**① H-H**
+**⑤ El límite: base/ácido = 0,1** (es decir, pH = pKa − 1 = 9,255 − 1 = 8,26):
 
-$$\dfrac{125}{x} = 10^{9{,}00-9{,}255} = 0{,}556 \Rightarrow x = 225\ \text{mmol}$$
+$$\dfrac{125 - y}{225 + y} = 0{,}1$$
 
-(Aquí no hay reacción: x son los mmol de NH₄Cl que echo. El x está abajo: lo paso arriba multiplicando y el 0,556 baja dividiendo → x = 125/0,556 = **225 mmol**. Comprobación: 9,255 + log (125/225) = 9,255 − 0,255 = 9,00 ✓)
+Despejo la y paso a paso (molde 3 del Paso 3):
+1. El (225 + y) de abajo lo paso multiplicando: 125 − y = 0,1·(225 + y) = 0,1·225 + 0,1·y = **22,5 + 0,1·y**.
+2. Las y a la derecha y los números a la izquierda: 125 − 22,5 = y + 0,1·y → **102,5 = 1,1·y**.
+3. Paso el 1,1 dividiendo: y = 102,5 / 1,1 = **93 mmol de HCl** (93,2).
 
-**② Gramos:** 225 · 53,491 = 12 030 mg ≈ **12 g**.
+**Compruebo:** NH₃ = 125 − 93,2 = **31,8**; NH₄⁺ = 225 + 93,2 = **318,2**. 31,8 / 318,2 = 0,100 → log 0,1 = −1 → pH = 9,255 − 1 = **8,26** ✔: justo en el borde de la franja.
 
-**③ Capacidad** (pH = pKa − 1)
-
-$$\dfrac{125 - y}{225 + y} = 0{,}1 \Rightarrow 125 - y = 22{,}5 + 0{,}1\,y \Rightarrow y = 93\ \text{mmol} \Rightarrow 93\ \text{mL}$$
-
-**Despeje** (molde 3 del Paso 3): 0,1 · 225 = 22,5 → 125 − y = 22,5 + 0,1·y → 125 − 22,5 = 1,1·y → 102,5 = 1,1·y → y = **93 mmol** (con HCl 1,000 M, 93 mL).
+**⑥ Los mL:** 93 mmol / 1,000 M = **93 mL de HCl 1,000 M**. Si echas más, el pH sigue bajando y la mezcla ya no aguanta bien los ácidos: ha perdido su capacidad reguladora.
 
 RESULTADO: **12 g de NH₄Cl · 93 mL de HCl 1,000 M**
 

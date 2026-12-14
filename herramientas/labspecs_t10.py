@@ -2255,6 +2255,42 @@ def L42_3():
 D['P10-42_L1'] = L42_1
 D['P10-42_L2'] = L42_2
 D['P10-42_L3'] = L42_3
+def L43_1():
+    return _esc_debil(1, 'Momento 1 · 500,0 mL de NH₃ 0,250 M solo', AZ, '11,33', '125 mmol de NH₃ · pH 11,33',
+                      ('NH₃', C_NH3), False, ('NH₄⁺', C_NH4), ('OH⁻', C_OH), [],
+                      ['Base débil:', 'unos pocos NH₃', 'cogen un H del agua', '(⇌, con la Kb)'],
+                      ['pH 11,33', '(no lo piden)', 'Quiero 9,00:', '→ echo NH₄Cl'])
+
+
+def L43_2():
+    o = [_cab(2, 'Momento 2 · Peso 12 g de NH₄Cl (225 mmol) y los echo al NH₃: NO hay reacción', NA)]
+    o.append(_bote(45, 235, 'NH₄Cl', NA))
+    o.append(_espatula(75, 125, 150, 112))
+    o.append(t(110, 98, '12 g = 225 mmol', 10.5, 'bold', NA))
+    o.append(vaso(190, 240, 110, 110, 'agua', .65))
+    o.append(_phmetro(250, 30, '9,00', 205, 205, VE))
+    o.append(t(190, 258, 'pH 11,33 → 9,00', 10.5, 'bold', '#333'))
+    cx, cy = 560, 152
+    o.append(_lupa(cx, cy, 95, (235, 190)))
+    for (s, c), (dx, dy) in zip([('NH₃', C_NH3)] * 3 + [('NH₄⁺', C_NH4)] * 4 + [('Cl⁻', C_CL)] * 2,
+                                ((-30, -58), (30, -58), (-55, -15), (0, -15), (55, -15), (-30, 28), (30, 28), (-25, 66), (25, 66))):
+        o.append(_m(cx + dx, cy + dy, s, c, 12))
+    o.append(_txt(352, 58, ['125 NH₃', '+ 225 NH₄⁺', '(+ 225 Cl⁻)'], NA, 10.5))
+    o.append(_txt(352, 112, ['Se juntan las dos', 'formas → TAMPÓN'], VE, 10.5))
+    return fig(272, ''.join(o))
+
+
+def L43_3():
+    return _esc_echo(3, 'Momento 3 · Echo HCl 1,000 M hasta el límite: 93 mL (93 mmol de H₃O⁺)', RO, False, 'HCl|1,000 M', '93 mL', '8,26', 'pH 9,00 → 8,26 (límite)',
+                     ('H₃O⁺', C_H3O), ('NH₃', C_NH3), ('H₂O', C_H2O), ('NH₄⁺', C_NH4),
+                     (('NH₄⁺', C_NH4), ('NH₄⁺', C_NH4)), ('Cl⁻', C_CL),
+                     ['Cada H₃O⁺ le da su H', 'a un NH₃ (→)', 'El NH₃ se va gastando'],
+                     ['Quedan 31,8 NH₃ y hay', '318 NH₄⁺: base/ácido = 0,1', '→ pH = pKa − 1: ¡se acabó!'])
+
+
+D['P10-43_L1'] = L43_1
+D['P10-43_L2'] = L43_2
+D['P10-43_L3'] = L43_3
 
 
 
