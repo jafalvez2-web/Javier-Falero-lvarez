@@ -461,12 +461,53 @@ Una parte suelta su H (Ka2) y aparecen C₂O₄²⁻ y H₃O⁺.
 
 Otra parte coge un H⁺ y vuelve a ser H₂C₂O₄ (la 1.ª pérdida al revés, Ka1).
 
-Así que en el vaso hay **cinco** cosas disueltas: Na⁺, HC₂O₄⁻, H₂C₂O₄, C₂O₄²⁻ y H₃O⁺. ¿Cuánto de cada una? Con las K y el pH que ya tengo (pH = 2,76 → [H₃O⁺] = 10⁻²·⁷⁶ = 1,74·10⁻³ M):
+Así que en el vaso hay **cinco** cosas disueltas: Na⁺, HC₂O₄⁻, H₂C₂O₄, C₂O₄²⁻ y H₃O⁺. ¿Cuánto hay de cada una?
 
-- De la Ka2 = [C₂O₄²⁻]·[H₃O⁺] / [HC₂O₄⁻], paso [H₃O⁺] al otro lado: [C₂O₄²⁻] / [HC₂O₄⁻] = Ka2 / [H₃O⁺] = 5,37·10⁻⁵ / 1,74·10⁻³ = **0,031**. Por cada 100 HC₂O₄⁻ hay unos **3** C₂O₄²⁻.
-- De la Ka1 = [HC₂O₄⁻]·[H₃O⁺] / [H₂C₂O₄], igual: [H₂C₂O₄] / [HC₂O₄⁻] = [H₃O⁺] / Ka1 = 1,74·10⁻³ / 0,0562 = **0,031**. Por cada 100 HC₂O₄⁻ hay unos **3** H₂C₂O₄.
+⚠️ **Aviso antes de seguir:** el examen **no** pide este reparto (B1, B2 y B3). Lo hago para que veas con números que el equilibrio está ahí y que mueve poco. **Si te lía, sáltalo y ve al Paso C**, que es lo único que hace falta para la Π.
 
-Es decir, de cada 106 «oxalatos», 100 siguen como HC₂O₄⁻, 3 están como H₂C₂O₄ y 3 como C₂O₄²⁻. Repartiendo los 0,250 M así:
+Lo voy a hacer **contando**, como si en el vaso hubiera **100 HC₂O₄⁻** y preguntara: ¿cuántos de ellos sueltan su H y cuántos cogen uno?
+
+Para eso necesito dos números que ya tengo:
+- **El H₃O⁺ del vaso**, del pH: pH = 2,76 → [H₃O⁺] = 10⁻²·⁷⁶ = **1,74·10⁻³ M**.
+- **Las dos Ka**, de los pKa (Ka = 10 elevado a menos el pKa): Ka1 = 10⁻¹·²⁵ = **0,0562** y Ka2 = 10⁻⁴·²⁷ = **5,37·10⁻⁵**.
+
+**B1 · ¿Cuántos sueltan su H (y se vuelven C₂O₄²⁻)?**
+
+En esa reacción (HC₂O₄⁻ ⇌ C₂O₄²⁻ + H₃O⁺) manda la **Ka2**. Su fórmula es la de siempre: lo de la derecha multiplicado, entre lo de la izquierda (el agua no se pone):
+
+$$K_{a2} = \dfrac{[\text{C}_2\text{O}_4^{2-}]\cdot[\text{H}_3\text{O}^+]}{[\text{HC}_2\text{O}_4^-]}$$
+
+**Lo que busco** es cuántos C₂O₄²⁻ hay por cada HC₂O₄⁻, o sea, la división **[C₂O₄²⁻] / [HC₂O₄⁻]**. Esa división ya está dentro de la fórmula: el C₂O₄²⁻ arriba y el HC₂O₄⁻ abajo. La saco aparte, que es lo mismo (igual que 6·2/3 = (6/3)·2 = 4):
+
+$$K_{a2} = \dfrac{[\text{C}_2\text{O}_4^{2-}]}{[\text{HC}_2\text{O}_4^-]}\cdot[\text{H}_3\text{O}^+]$$
+
+Meto los números que sé:
+
+$$5{,}37\cdot 10^{-5} = (\text{lo que busco}) \cdot 1{,}74\cdot 10^{-3}$$
+
+Lo que busco está **multiplicado** por 1,74·10⁻³. Para dejarlo solo, divido los dos lados entre 1,74·10⁻³ (igual que en 12 = y·3 → y = 12/3 = 4):
+
+$$\dfrac{[\text{C}_2\text{O}_4^{2-}]}{[\text{HC}_2\text{O}_4^-]} = \dfrac{5{,}37\cdot 10^{-5}}{1{,}74\cdot 10^{-3}} = 0{,}031$$
+
+**Qué quiere decir:** 0,031 es lo mismo que 3,1 entre 100. Por cada **100** HC₂O₄⁻ hay unos **3** C₂O₄²⁻.
+
+**B2 · ¿Cuántos cogen un H⁺ (y vuelven a ser H₂C₂O₄)?**
+
+Esa reacción es la 1.ª pérdida al revés, así que manda la **Ka1**. Su fórmula (la de la 1.ª pérdida, H₂C₂O₄ ⇌ HC₂O₄⁻ + H₃O⁺):
+
+$$K_{a1} = \dfrac{[\text{HC}_2\text{O}_4^-]\cdot[\text{H}_3\text{O}^+]}{[\text{H}_2\text{C}_2\text{O}_4]}$$
+
+Hago exactamente lo mismo que en B1. Aquí la división que está dentro es **[HC₂O₄⁻] / [H₂C₂O₄]**:
+
+$$0{,}0562 = \dfrac{[\text{HC}_2\text{O}_4^-]}{[\text{H}_2\text{C}_2\text{O}_4]} \cdot 1{,}74\cdot 10^{-3} \quad\Rightarrow\quad \dfrac{[\text{HC}_2\text{O}_4^-]}{[\text{H}_2\text{C}_2\text{O}_4]} = \dfrac{0{,}0562}{1{,}74\cdot 10^{-3}} = 32{,}3$$
+
+**Qué quiere decir:** por cada **1** H₂C₂O₄ hay **32** HC₂O₄⁻. Yo lo quiero al revés (por cada 100 HC₂O₄⁻): 100 / 32,3 = 3,1. Por cada **100** HC₂O₄⁻ hay unos **3** H₂C₂O₄.
+
+**B3 · Lo junto.** De cada grupo de oxalatos del vaso, **100** siguen como HC₂O₄⁻, **3** han soltado su H (C₂O₄²⁻) y **3** han cogido uno (H₂C₂O₄). Total: 100 + 3 + 3 = **106**.
+
+[[IMG img/t10_P10-2_reparto.svg 100%]]
+
+Esos 106 son los 0,250 M de oxalato. Los reparto como una tarta cortada en 106 trozos iguales: al HC₂O₄⁻ le tocan 100 trozos, y a cada uno de los otros, 3:
 
 | Especie | Concentración (M) | De dónde sale |
 |---|---|---|
@@ -476,7 +517,7 @@ Es decir, de cada 106 «oxalatos», 100 siguen como HC₂O₄⁻, 3 están como 
 | C₂O₄²⁻ | 0,250 · 3/106 = **0,007** | el anfótero haciendo de ácido |
 | H₃O⁺ | **0,0017** | sale del pH |
 
-⚠️ Esta tabla no la pide el problema (la he hecho yo para que veas que el equilibrio sí está); con la fórmula del anfótero los números son aproximados.
+Los números son aproximados (el pH 2,76 sale de la fórmula del anfótero, que ya es aproximada), pero sirven para ver lo que importa: el equilibrio mueve **poquito** (6 de cada 106).
 
 **Paso C · El truco: los oxalatos cambian de forma, pero siguen siendo los mismos.** Fíjate en las tres filas del oxalato: 0,236 + 0,007 + 0,007 = **0,250**. Es como 50 personas que se cambian de camiseta (con 2 H, con 1 H, sin H): por mucho que se cambien, **siguen siendo 50 personas**. Cada «oxalato» es **una** partícula, tenga los H que tenga. Así que no me hace falta saber cómo se reparten: **sumen lo que sumen, los tres juntos valen 0,250 M**.
 

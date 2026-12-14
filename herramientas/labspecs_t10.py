@@ -522,6 +522,26 @@ D['P10-2'] = P([('Oxálico', [('H₂C₂O₄', 8, 'r')], ['50 mmol H₂C₂O₄'
                caja_final=['HC₂O₄⁻ puede dar y coger H⁺ (anfótero) → pH = (1,25 + 4,27) / 2 = 2,76',
                            'Π: Na⁺ 0,250 + oxalatos (las 3 formas) 0,250 + H₃O⁺ 0,0017 = 0,5017 M → Π = 12,3 atm'])
 
+def P10_2_reparto():
+    o = [t(FW / 2, 18, 'P10-2 · El equilibrio del anfótero, contando: de cada 106 oxalatos del vaso…', 12, 'bold', MO)]
+    cols, r, dx = 27, 7, 20
+    x0 = (FW - cols * dx) / 2 + dx / 2
+    tipos = [MO] * 100 + [VE] * 3 + [RO] * 3
+    for k, c in enumerate(tipos):
+        x, y = x0 + (k % cols) * dx, 48 + (k // cols) * dx
+        o.append(f"<circle cx='{x}' cy='{y}' r='{r}' fill='{c}' fill-opacity='0.85'/>")
+    yl = 48 + 4 * dx + 14
+    o.append(f"<circle cx='70' cy='{yl}' r='7' fill='{MO}'/>" + t(84, yl + 4, '100 siguen como HC₂O₄⁻ (no se mueven)', 11, 'normal', '#222', 'start'))
+    o.append(f"<circle cx='70' cy='{yl + 22}' r='7' fill='{VE}'/>" + t(84, yl + 26, '3 sueltan su H → C₂O₄²⁻ (+ un H₃O⁺ suelto)   ·   lo dice la Ka2', 11, 'normal', '#222', 'start'))
+    o.append(f"<circle cx='70' cy='{yl + 44}' r='7' fill='{RO}'/>" + t(84, yl + 48, '3 cogen un H⁺ → H₂C₂O₄   ·   lo dice la Ka1 (1.ª pérdida al revés)', 11, 'normal', '#222', 'start'))
+    o.append(caja(40, yl + 64, FW - 80, 44, ['Cambian de forma, pero siguen siendo 106 oxalatos: juntos siguen valiendo 0,250 M',
+                                           'Lo único nuevo que aparece es el H₃O⁺ suelto'], VE, '#f2fbf2'))
+    return fig(yl + 120, ''.join(o))
+
+
+D['P10-2_reparto'] = P10_2_reparto
+
+
 D['P10-3'] = P([('Lo que echo', [('HA', 10, 'r')], ['HA 0,100 M']),
                 ('Se rompe x', [('HA', 7, 'r'), ('A⁻', 3, 'p'), ('H₃O⁺', 3, 'p')], ['quedan 0,100 − x']),
                 ('La Π lo cuenta', [('HA', 7, 'r'), ('A⁻', 3, 'p'), ('H₃O⁺', 3, 'p')], ['c total = 0,100 + x', '= 0,1316 M'])],
