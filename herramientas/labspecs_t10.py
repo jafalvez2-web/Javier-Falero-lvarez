@@ -1212,6 +1212,51 @@ D['P10-15_L3'] = L15_3
 D['P10-15_L4'] = L15_4
 
 
+C_HCOOH, C_HCOO = RO, NA
+
+
+def L16_1():
+    o = [_cab(1, 'Momento 1 · Mezclo 30 mL de fórmico con 30 mL de formiato sódico', MO)]
+    o.append(_botella(40, 240, '1', 'HCOOH|0,052 M', C_HCOOH) + _botella(110, 240, '2', 'HCOONa|0,060 M', C_HCOO))
+    o.append(_vierte(40, 140, 200, 150, '30 mL', C_HCOOH) + _vierte(110, 140, 215, 165, '30 mL', C_HCOO))
+    o.append(vaso(225, 250, 110, 105, 'agua', .75))
+    o.append(t(225, 266, '60 mL · pH 3,80', 10.5, 'bold', '#333'))
+    cx, cy, r = 590, 150, 95
+    o.append(_lupa(cx, cy, r, (275, 200)))
+    pos = ((-30, -58), (30, -58), (-55, -14), (0, -14), (55, -14), (-30, 30), (30, 30))
+    for k, (dx, dy) in enumerate(pos):
+        acido = k in (0, 3, 5)
+        o.append(_el(cx + dx, cy + dy, 'HCOOH' if acido else 'HCOO⁻', C_HCOOH if acido else C_HCOO, 8.5))
+    o.append(_m(cx - 45, cy + 68, 'Na⁺', C_NA, 11) + _m(cx, cy + 70, 'Na⁺', C_NA, 11) + _m(cx + 45, cy + 66, 'Na⁺', C_NA, 11))
+    o.append(_txt(300, 58, ['1,56 mmol HCOOH', '1,80 mmol HCOO⁻', '1,80 mmol Na⁺'], MO, 10.5))
+    o.append(_txt(300, 118, ['No reaccionan:', 'son pareja → TAMPÓN'], VE, 10.5))
+    o.append(_txt(300, 165, ['Para Π cuento TODO:', '5,16 mmol en 60 mL'], AZ, 10.5))
+    return fig(276, ''.join(o))
+
+
+def L16_2():
+    o = [_cab(2, 'Momento 2 · Echo 3,7 mL de NaOH 0,10 M al vaso', AZ)]
+    o.append(_botella(50, 240, 'NaOH', 'NaOH|0,10 M', C_OH))
+    o.append(_vierte(50, 140, 205, 150, '3,7 mL', C_OH))
+    o.append(vaso(215, 250, 110, 105, 'agua', .75))
+    o.append(_phmetro(260, 30, '4,00', 240, 215, AZ))
+    o.append(t(215, 266, 'pH 3,80 → 4,00', 10.5, 'bold', '#333'))
+    cx, cy, r = 590, 150, 95
+    o.append(_lupa(cx, cy, r, (265, 200)))
+    o.append(_el(cx - 40, cy - 40, 'HCOOH', C_HCOOH, 9) + _m(cx + 40, cy - 40, 'OH⁻', C_OH, 15))
+    o.append(_pasa_h(cx - 40, cy - 40, cx + 36, cy - 42))
+    o.append(t(cx - 40, cy - 12, '→ HCOO⁻', 10, 'bold', C_HCOO) + t(cx + 42, cy - 12, '→ H₂O', 10, 'bold', C_H2O))
+    o.append(_el(cx - 40, cy + 30, 'HCOOH', C_HCOOH, 8.5) + _el(cx + 42, cy + 30, 'HCOO⁻', C_HCOO, 8.5))
+    o.append(_m(cx, cy + 68, 'Na⁺', C_NA, 11))
+    o.append(_txt(362, 62, ['Cada OH⁻ que entra', 'le quita el H a un HCOOH', '(→, del todo)'], AZ, 10.5))
+    o.append(_txt(345, 226, ['Quedan 1,192 HCOOH', 'y 2,168 HCOO⁻ → sigue', 'siendo tampón, pH 4,00'], VE, 10.5))
+    return fig(290, ''.join(o))
+
+
+D['P10-16_L1'] = L16_1
+D['P10-16_L2'] = L16_2
+
+
 
 D['P10-11'] = P([('Grupo 1: A + B + agua', [('H₂PO₄⁻', 4, 'r'), ('HPO₄²⁻', 5, 'r'), ('Na⁺', 10, 'e')], ['55 + 70 mmol en 500 mL', 'pH 7,30 · Π 15,7 atm']),
                  ('Grupo 2: B + HCl', [('HPO₄²⁻', 9, 'r'), ('H₃O⁺', 4, 'x'), ('Cl⁻', 4, 'e'), ('Na⁺', 9, 'e')], ['125 mmol HPO₄²⁻', '+ 55 mmol HCl']),

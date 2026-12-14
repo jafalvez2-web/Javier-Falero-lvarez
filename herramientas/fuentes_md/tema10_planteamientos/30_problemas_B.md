@@ -1272,55 +1272,134 @@ $$K = \dfrac{K_w}{K_a\cdot K_b} = \dfrac{10^{-14}}{1{,}8\cdot 10^{-5}\cdot 1{,}8
 
 ### Los detalles del enunciado
 
-- **«30 mL de ácido fórmico 0,052 M (pKa = 3,74) y 30 mL de formiato sódico 0,060 M»**: 1,56 mmol de HCOOH y 1,80 mmol de HCOO⁻: tampón.
-- **«la presión osmótica de dicha disolución a 25 °C»**: en 60 mL: HCOOH + HCOO⁻ + Na⁺.
-- **«cuántos mL de NaOH 0,10 M… para tener un pH de 4,00»**: la NaOH (fuerte) se come HCOOH y fabrica HCOO⁻: **sube** el pH de 3,80 a 4,00.
+- **«30 mL de ácido fórmico 0,052 M (pKa = 3,74)»**: el ácido fórmico es HCOOH, un **ácido débil**. Su H «suelto» es el del final, el del COOH. Al darlo se queda en HCOO⁻ (formiato).
+- **«y 30 mL de formiato sódico 0,060 M»**: es HCOONa, una sal. En el agua da Na⁺ y HCOO⁻, la base de la pareja.
+- **«el pH de la disolución»**: el de la mezcla de las dos.
+- **«la presión osmótica de dicha disolución a 25 °C»**: la Π de esa misma mezcla. Para la Π cuenta **todo** lo que hay disuelto (Tema 8).
+- **«¿cuántos mL de NaOH 0,10 M… para tener un pH de 4,00?»**: a la mezcla le echo NaOH hasta que el pH suba a 4,00.
 
-**Datos:** 1,56 mmol HCOOH · 1,80 mmol HCOO⁻ · 60 mL · pKa 3,74 · NaOH 0,10 M. **Me piden:** pH, Π, mL de NaOH.
+**Datos:** HCOOH 0,052 M, 30 mL · HCOONa 0,060 M, 30 mL · pKa = 3,74 · 25 °C · NaOH 0,10 M · pH final 4,00. **Me piden:** el pH, la Π y los mL de NaOH.
 
-**¿Qué pasa? Momento a momento:**
-- **Momento 1:** mezclo: tampón 1,56/1,80.
-- **Momento 2:** echo y mmol de OH⁻: HCOOH + OH⁻ → HCOO⁻ + H₂O, del todo.
-- **Momento 3:** 1,56 − y de ácido y 1,80 + y de base, con pH 4,00.
+**Antes de nada: son DOS momentos.**
+
+| Momento | Qué tiene | Qué es | Qué me piden |
+|---|---|---|---|
+| **Momento 1** | 30 mL de HCOOH + 30 mL de HCOONa | un tampón | el pH y la Π |
+| **Momento 2** | lo de antes + NaOH | el tampón «comiéndose» la NaOH | los mL de NaOH para pH 4,00 |
+
+**Lo que vamos a hacer:**
+- Momento 1: los mmol de cada uno (①), el pH con Henderson-Hasselbalch (②) y la Π, contando todo lo disuelto (③).
+- Momento 2: qué hace la NaOH (④), y la tabla en mmol y cuánta NaOH hace falta (⑤).
+
+[[PLAN
+Momento 1: 1,56 mmol HCOOH + 1,80 mmol HCOO⁻ --[② H-H: 3,74 + log(1,80/1,56)]--> !pH 3,80
+Π: 1,56 + 1,80 + 1,80 = 5,16 mmol en 60 mL --[③ c = 0,0860 M · Π = c·R·T]--> !Π = 2,10 atm
+Momento 2: + y mmol OH⁻ --[⑤ quedan 1,56 − y y 1,80 + y · H-H con pH 4,00]--> y = 0,368 mmol --[÷ 0,10 M]--> !3,7 mL de NaOH
+]]
+
+#### 🧪 Momento 1 · Mezclo las dos disoluciones
+
+[[IMG img/t10_P10-16_L1.svg 100%]]
+
+**① Cuántos mmol echo de cada uno** (mL × M = mmol):
+- Del fórmico: 30 mL · 0,052 M = **1,56 mmol de HCOOH**.
+- Del formiato: 30 mL · 0,060 M = 1,80 mmol de HCOONa.
+
+La sal se rompe entera (→):
+
+**Reacción** HCOONa → Na⁺ + HCOO⁻
+
+Así que esos 1,80 mmol de HCOONa dan **1,80 mmol de HCOO⁻** y **1,80 mmol de Na⁺**. El Na⁺ no hace nada en el pH (Paso 4 del Tipo A), pero **sí cuenta para la Π**.
+
+El volumen total es 30 + 30 = 60 mL.
+
+**¿Reaccionan al mezclarlos?** El HCOOH y el HCOO⁻ se diferencian en **un** H: son la misma pareja, así que **no reaccionan** (Paso 1 del Tipo B). Hay de los dos a la vez: es un **tampón**.
+
+**② El pH, con Henderson-Hasselbalch directo** (como el profesor en el 10.7):
+- **Arriba** va la que no tiene el H, el HCOO⁻ (la base). **Abajo**, el HCOOH (el ácido).
+- Los dos están en los mismos 60 mL, así que pongo los mmol directamente.
+
+$$\text{pH} = \text{p}K_a + \log\dfrac{n(\text{HCOO}^-)}{n(\text{HCOOH})} = 3{,}74 + \log\dfrac{1{,}80}{1{,}56}$$
+
+1. Divido: 1,80 / 1,56 = 1,154.
+2. log 1,154 = 0,062.
+3. pH = 3,74 + 0,062 = **3,80**.
+
+**¿Tiene sentido?** Hay un poco más de base (1,80) que de ácido (1,56), así que el pH queda un poco por encima del pKa (3,80 > 3,74) ✔.
+
+**③ La presión osmótica.** La Π depende de **cuántas cosas hay disueltas**, sean lo que sean (Tema 8). El profesor pidió que no se use «i»: se escriben las reacciones, se saca cuánto hay de cada especie y se suman.
+
+**¿Qué hay en el vaso?**
+- **HCOO⁻: 1,80 mmol** y **Na⁺: 1,80 mmol**, de la sal, que se rompe entera.
+- **HCOOH: 1,56 mmol.** ¿Se rompe el fórmico (HCOOH + H₂O ⇌ HCOO⁻ + H₃O⁺)? Casi nada. Lo compruebo con el pH: [H₃O⁺] = 10⁻³·⁸⁰ = 1,58·10⁻⁴ M, y en 60 mL eso son 1,58·10⁻⁴ · 60 = **0,0095 mmol**. Al lado de 1,56 no se nota, así que el HCOOH se queda en 1,56 mmol. (Se rompe tan poco porque en el vaso ya hay mucho HCOO⁻, y eso le frena: es el efecto del ion común.)
+
+**Sumo todo:**
+1. 1,56 + 1,80 + 1,80 = **5,16 mmol** en 60 mL.
+2. Lo paso a concentración: 5,16 mmol / 60 mL = **0,0860 M**. (mmol/mL es lo mismo que mol/L: los dos «mili» se van.)
+
+**La fórmula:** Π = c · R · T, con c = 0,0860 M, R = 0,08206 atm·L/(mol·K) (la constante de los gases) y T en kelvin: 25 + 273,15 = 298,15 K.
+
+$$\Pi = c\cdot R\cdot T = 0{,}0860 \cdot 0{,}08206 \cdot 298{,}15 = 2{,}10\ \text{atm}$$
+
+1. 0,0860 · 0,08206 = 0,007057.
+2. 0,007057 · 298,15 = **2,10 atm**.
+
+#### 🧪 Momento 2 · Le echo NaOH hasta que el pH sube a 4,00
+
+[[IMG img/t10_P10-16_L2.svg 100%]]
+
+**④ Qué hace la NaOH, momento a momento** (lo verás a fondo en el Tipo C; aquí lo justo). Es lo contrario de lo que hacía el HCl en el P10-15:
+1. **La NaOH es una base fuerte:** en el agua se rompe **entera** (→) en Na⁺ y OH⁻.
+
+**Reacción** NaOH → Na⁺ + OH⁻
+
+2. **Ese OH⁻ cae en un vaso con HCOOH**, que es un ácido: tiene un H que dar. Así que **cada OH⁻ que entra le quita el H a un HCOOH**, que se convierte en HCOO⁻, y el OH⁻ se hace agua:
 
 **Reacción** HCOOH + OH⁻ → HCOO⁻ + H₂O
 
-**Lo que vamos a hacer:** H-H (①). Disociación, cada especie y Π (②). Tabla con la NaOH y H-H para y (③).
+3. **¿Por qué va del todo (→)?** Su K es Ka/Kw = 10⁻³·⁷⁴ / 10⁻¹⁴ = 10¹⁰·²⁶ = 1,8·10¹⁰. Es enorme: va hasta que se acaba el OH⁻.
+4. **El Na⁺ no hace nada.**
 
-[[PLAN
-1,56 mmol HCOOH + 1,80 mmol HCOO⁻ --[① H-H]--> !pH 3,80
-(1,56 + 1,80 + 1,80) mmol / 60 mL --[② × R·T]--> !Π
-+ y mmol OH⁻ --[③ (1,80 + y)/(1,56 − y) = 10^0,26]--> !mL de NaOH
-]]
+Resultado: la NaOH **quita HCOOH y fabrica HCOO⁻**. Hay más base y menos ácido, así que el pH **sube**, pero poco, porque el OH⁻ no se queda suelto.
 
-**① pH**
+**⑤ La tabla en mmol y cuánta NaOH hace falta.** No sé cuánta NaOH echar: la llamo **y mmol**. Cada OH⁻ gasta un HCOOH y fabrica un HCOO⁻:
 
-$$\text{pH} = 3{,}74 + \log\dfrac{1{,}80}{1{,}56} = 3{,}74 + 0{,}062 = 3{,}80$$
-
-**② Π.** El formiato sódico se disocia entero (HCOONa → Na⁺ + HCOO⁻: 1,80 mmol de cada) y el fórmico casi no se rompe (lo impide el HCOO⁻, Paso 1). Sumo las especies (HCOOH 1,56 + HCOO⁻ 1,80 + Na⁺ 1,80 = 5,16 mmol en 60 mL = 0,0860 M; R = 0,08206 atm·L/(mol·K), la constante de los gases)
-
-$$\Pi = 0{,}0860 \cdot 0{,}08206 \cdot 298{,}15 = 2{,}10\ \text{atm}$$
-
-**③ La NaOH**
-
-| | HCOOH | OH⁻ | HCOO⁻ |
+| | HCOOH | OH⁻ (de la NaOH) | HCOO⁻ |
 |---|---|---|---|
 | Antes (mmol) | 1,56 | y | 1,80 |
+| Reacciona | −y | −y | +y |
 | **Después** | **1,56 − y** | **0** | **1,80 + y** |
 
-Igual que en el P10-15:
-1. log [(1,80 + y)/(1,56 − y)] = 4,00 − 3,74 = 0,26 → (1,80 + y)/(1,56 − y) = 10⁰·²⁶ = **1,820**.
-2. Paso el (1,56 − y) arriba: 1,80 + y = 1,820·(1,56 − y) = 2,839 − 1,820·y.
-3. Las y a un lado: y + 1,820·y = 2,839 − 1,80 → **2,820·y = 1,039**.
-4. y = 1,039/2,820 = **0,368 mmol**. Comprobación: 2,168/1,192 = 1,82 → 3,74 + 0,26 = 4,00 ✓
+Sigue habiendo de los dos: sigue siendo un **tampón**, y vale Henderson-Hasselbalch.
 
-Con NaOH 0,10 M: 0,368/0,10 = **3,7 mL**.
+**Ahora Henderson-Hasselbalch con pH 4,00, y despejo y paso a paso** (igual que en el P10-15):
 
-RESULTADO: **a) pH = 3,80 · b) Π = 2,1 atm · c) 3,7 mL de NaOH 0,10 M**
+$$4{,}00 = 3{,}74 + \log\dfrac{1{,}80 + y}{1{,}56 - y}$$
+
+1. Paso el 3,74 restando: log[(1,80 + y)/(1,56 − y)] = 4,00 − 3,74 = **0,26**.
+2. Quito el log haciendo 10 elevado a los dos lados: (1,80 + y)/(1,56 − y) = 10⁰·²⁶ = **1,820**.
+3. El (1,56 − y) está dividiendo, así que lo paso multiplicando: 1,80 + y = 1,820 · (1,56 − y).
+4. Reparto el 1,820: 1,820 · 1,56 = 2,839, y 1,820 · y = 1,820·y → 1,80 + y = 2,839 − 1,820·y.
+5. Junto las y a la izquierda: sumo 1,820·y a los dos lados → 1,80 + y + 1,820·y = 2,839 → 1,80 + **2,820·y** = 2,839.
+6. Junto los números a la derecha: resto 1,80 a los dos lados → 2,820·y = 2,839 − 1,80 = **1,039**.
+7. Paso el 2,820 dividiendo: y = 1,039 / 2,820 = **0,368 mmol de NaOH**.
+
+$$y = \dfrac{1{,}039}{2{,}820} = 0{,}368\ \text{mmol}$$
+
+**De mmol a mL:** la NaOH es 0,10 M, es decir, 0,10 mmol en cada mL. Para 0,368 mmol hacen falta 0,368 / 0,10 = **3,7 mL**.
+
+**Compruebo:**
+1. Quedan 1,56 − 0,368 = **1,192 mmol de HCOOH** y 1,80 + 0,368 = **2,168 mmol de HCOO⁻**.
+2. 2,168 / 1,192 = 1,82 → log 1,82 = 0,26.
+3. pH = 3,74 + 0,26 = **4,00** ✔.
+
+**¿Tiene sentido?** Para subir el pH hay que echar base ✔, y como solo sube 0,20, hace falta poca: 0,368 mmol frente a los 1,56 de HCOOH que hay.
+
+RESULTADO: **a) pH = 3,80 · b) Π = 2,10 atm · c) 3,7 mL de NaOH 0,10 M**
 
 **Lo que tienes que llevarte:**
 - **NaOH a un tampón: resta del ácido y suma a la base.**
-- **Π de un tampón:** ácido + base conjugada + catión de la sal.
+- **Para la Π de un tampón:** ácido + base + el catión de la sal (el ácido débil casi no se rompe: compruébalo con el pH).
 
 ##### P10-17 · Primera convocatoria, 7 de febrero de 2014 (ej. 4) · KH₂PO₄ + K₂HPO₄: pH, todas las especies y Π
 
