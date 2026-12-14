@@ -1739,6 +1739,32 @@ D['P10-26_L1'] = L26_1
 D['P10-26_L2'] = L26_2
 
 
+def L27_1():
+    esp = [('HCO₃⁻', C_HCO3)] * 7 + [('Na⁺', C_NA)] * 2
+    return _esc_vaso(1, 'Momento 1 · 100 mL de NaHCO₃ 0,450 M (antes de nada)', NA, '8,34', '45 mmol de HCO₃⁻', esp,
+                     ['Solo HCO₃⁻:', 'anfótero', '→ pH 8,34'], ['Quiero 6,70:', 'hay que BAJAR', '→ echo HCl', '(no NaOH)'])
+
+
+def L27_2():
+    return _esc_echo(2, 'Momento 2 · Echo 27,8 mL de HCl 0,500 M (13,9 mmol)', RO, False, 'HCl|0,500 M', '27,8 mL', '6,70', 'pH 8,34 → 6,70',
+                     ('H₃O⁺', C_H3O), ('HCO₃⁻', C_HCO3), ('H₂O', C_H2O), ('H₂CO₃', C_H2CO3),
+                     (('HCO₃⁻', C_HCO3), ('H₂CO₃', C_H2CO3)), ('Cl⁻', C_CL),
+                     ['Cada H₃O⁺ le da su H', 'a un HCO₃⁻', '(→, del todo)'],
+                     ['Quedan 31,1 HCO₃⁻ y se', 'forman 13,9 H₂CO₃ → TAMPÓN', 'del 1.er H, pH 6,70'])
+
+
+def L27_3():
+    esp = [('HCO₃⁻', C_HCO3), ('Na⁺', C_NA), ('H₂CO₃', C_H2CO3), ('Cl⁻', C_CL), ('Na⁺', C_NA), ('HCO₃⁻', C_HCO3)]
+    return _esc_mido(3, 'Momento 3 · Añado 176 mL de agua: el vaso llega a 304 mL', AZ, 'agua|destilada', '176 mL',
+                     '304 mL · pH 6,70 (no cambia)', esp,
+                     ['103,9 mmol de cosas', 'disueltas en 304 mL', '= 0,342 M'], ['= lo mismo que el', 'NaCl al 1 %: misma Π'])
+
+
+D['P10-27_L1'] = L27_1
+D['P10-27_L2'] = L27_2
+D['P10-27_L3'] = L27_3
+
+
 
 D['P10-11'] = P([('Grupo 1: A + B + agua', [('H₂PO₄⁻', 4, 'r'), ('HPO₄²⁻', 5, 'r'), ('Na⁺', 10, 'e')], ['55 + 70 mmol en 500 mL', 'pH 7,30 · Π 15,7 atm']),
                  ('Grupo 2: B + HCl', [('HPO₄²⁻', 9, 'r'), ('H₃O⁺', 4, 'x'), ('Cl⁻', 4, 'e'), ('Na⁺', 9, 'e')], ['125 mmol HPO₄²⁻', '+ 55 mmol HCl']),

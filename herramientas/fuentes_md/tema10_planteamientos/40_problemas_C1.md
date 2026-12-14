@@ -589,42 +589,112 @@ RESULTADO: **125 mL de (CH₃CH₂)₃N 0,200 M + 4,5 mL de HCl 2,0 M (y agua ha
 
 ### Los detalles del enunciado
 
-- **«100 mL de NaHCO₃ 0,450 M»**: 45 mmol de HCO₃⁻ (anfótero: pH ≈ 8,3).
-- **«pH 6,70»**: cerca de **pKa1 = 6,35** → par H₂CO₃/HCO₃⁻. Hay que **bajar**: **HCl**.
-- **«luego agua hasta que tenga la misma presión osmótica que una disolución de NaCl al 1,0 %»**: misma concentración total de especies: NaCl → Na⁺ + Cl⁻, 10 g/L / 58,443 = 0,1711 M de cada ion → 0,1711 + 0,1711 = **0,342 M**.
-- **«¿Qué volúmenes se necesitan?»**: de HCl y de agua.
+- **«una disolución reguladora de pH 6,70»**: el tampón final, de pH 6,70.
+- **«partiendo de 100 mL de una disolución de NaHCO₃ 0,450 M»**: el vaso de partida. El NaHCO₃ (bicarbonato de sodio) da Na⁺ y **HCO₃⁻**.
+- **«añadiendo HCl 0,500 M o NaOH 0,500 M»**: no dicen cuál. **Primero hay que decidir** si subir o bajar el pH.
+- **«y luego agua hasta que tenga la misma presión osmótica que una disolución de NaCl al 1,0 % (p/v)»**: después, diluyo con agua. ¿Hasta cuándo? Hasta que su Π sea igual a la de un NaCl al 1 %. Misma Π a la misma temperatura quiere decir **misma concentración total de cosas disueltas** (Π = c·R·T).
+- **«¿Qué volúmenes se necesitan, suponiendo que sean aditivos?»**: los mL de HCl (o NaOH) y los mL de agua. Los volúmenes se suman.
+- **«pKa1 = 6,35; pKa2 = 10,32»**: los dos pKa del ácido carbónico (H₂CO₃ → HCO₃⁻ → CO₃²⁻).
 
-**Datos:** 45 mmol HCO₃⁻ · pKa1 = 6,35 · HCl 0,500 M · c_total del NaCl 0,342 M. **Me piden:** mL de HCl y de agua.
+**Datos:** NaHCO₃ 0,450 M, 100 mL · HCl o NaOH 0,500 M · pH final 6,70 · NaCl al 1,0 % · pKa1 = 6,35 · pKa2 = 10,32. **Me piden:** los mL de ácido (o base) y de agua.
 
-**¿Qué pasa? Momento a momento:**
-- **Momento 1:** HCO₃⁻ solo, pH 8,3. Hay que bajar.
-- **Momento 2:** HCO₃⁻ + H₃O⁺ → H₂CO₃ + H₂O, del todo.
-- **Momento 3:** tampón H₂CO₃/HCO₃⁻; después añado agua (el pH no cambia) hasta tener 0,342 M de especies disueltas en total.
+**Antes de nada: son TRES momentos.**
+
+| Momento | Qué hago | Cómo |
+|---|---|---|
+| **1** | miro el pH del NaHCO₃ solo | anfótero: media de pKa1 y pKa2 → decido HCl o NaOH |
+| **2** | echo HCl hasta pH 6,70 | tabla en mmol + H-H al revés |
+| **3** | echo agua hasta la Π del NaCl 1 % | sumo todo lo disuelto y divido entre 0,342 M |
+
+**Lo que vamos a hacer:**
+- Momento 1: el pH de partida y la decisión (①).
+- Momento 2: qué hace el HCl (②), la tabla y la y (③), y los mL de HCl (④).
+- Momento 3: la concentración que tiene el NaCl 1 % (⑤), lo que hay disuelto en mi vaso (⑥), y el volumen final y el agua (⑦).
+
+[[PLAN
+Momento 1: HCO₃⁻ solo --[① (6,35 + 10,32)/2]--> pH 8,34 > 6,70 --[hay que bajar]--> HCl
+Momento 2: 45 mmol HCO₃⁻ + y mmol H₃O⁺ --[③ (45 − y)/y = 10^0,35]--> y = 13,9 mmol --[④ ÷ 0,500 M]--> !27,8 mL de HCl
+Momento 3: Na⁺ 45 + Cl⁻ 13,9 + HCO₃⁻ 31,1 + H₂CO₃ 13,9 = 103,9 mmol --[⑦ ÷ 0,342 M]--> 304 mL --[− 100 − 27,8]--> !176 mL de agua
+]]
+
+#### 🧪 Momento 1 · El NaHCO₃ solo: ¿HCl o NaOH?
+
+[[IMG img/t10_P10-27_L1.svg 100%]]
+
+**① Qué hay y qué pH tiene.** La sal se rompe entera: NaHCO₃ → Na⁺ + HCO₃⁻. Los mmol: 100 mL · 0,450 M = **45 mmol de HCO₃⁻** (y 45 de Na⁺).
+
+El HCO₃⁻ está **en medio** de la fila H₂CO₃ → HCO₃⁻ → CO₃²⁻: es un **anfótero** (como el vaso 1 del P10-10). Su pH es la media de los dos pKa que lo rodean:
+
+$$\text{pH} = \dfrac{\text{p}K_{a1} + \text{p}K_{a2}}{2} = \dfrac{6{,}35 + 10{,}32}{2} = 8{,}34$$
+
+**¿Subir o bajar?** Estoy en 8,34 y quiero 6,70: hay que **bajar** → echo **HCl** (la NaOH lo subiría todavía más).
+
+**¿Qué pareja va a quedar?** 6,70 está cerca del **pKa1 = 6,35**, la pareja del 1.er H: **H₂CO₃ / HCO₃⁻**. El HCl le pone un H al HCO₃⁻ y lo convierte en H₂CO₃.
+
+#### 🧪 Momento 2 · Echo el HCl
+
+[[IMG img/t10_P10-27_L2.svg 100%]]
+
+**② Qué hace el HCl:**
+1. Se rompe **entero**: HCl + H₂O → H₃O⁺ + Cl⁻.
+2. Cada H₃O⁺ le **da su H** a un HCO₃⁻, del todo (→):
 
 **Reacción** HCO₃⁻ + H₃O⁺ → H₂CO₃ + H₂O
 
-**Lo que vamos a hacer:** H-H para y (①). mL de HCl (②). Cada especie (③). Volumen final y agua (④).
+3. El Cl⁻ no hace nada (pero cuenta para la Π).
 
-[[PLAN
-45 mmol HCO₃⁻ + y HCl --[① (45 − y)/y = 10^0,35]--> y = 13,9 mmol --[② ÷ 0,500]--> !27,8 mL HCl
-Na⁺ + Cl⁻ + HCO₃⁻ + H₂CO₃ --[③ suma]--> 103,9 mmol --[④ ÷ 0,342 M]--> 304 mL --[− 100 − 28]--> !agua
-]]
+**③ La tabla en mmol.** El HCl que echo lo llamo **y mmol**:
 
-**① H-H** (base = HCO₃⁻, ácido = H₂CO₃)
+| | HCO₃⁻ | H₃O⁺ (del HCl) | H₂CO₃ |
+|---|---|---|---|
+| Antes (mmol) | 45 | y | 0 |
+| Reacciona | −y | −y | +y |
+| **Después** | **45 − y** | **0** | **y** |
 
-$$\dfrac{45 - y}{y} = 10^{6{,}70-6{,}35} = 2{,}239 \Rightarrow y = \dfrac{45}{3{,}239} = 13{,}9\ \text{mmol}$$
+**Henderson-Hasselbalch con pH 6,70 y el pKa1.** Arriba la base (HCO₃⁻, 45 − y), abajo el ácido (H₂CO₃, y):
 
-**Despeje** (molde 2 del Paso 3, y = n/(1 + r)): r = 2,239 → y = 45/3,239 = **13,9 mmol**. Comprobación: 31,1/13,9 = 2,24 ✓
+$$6{,}70 = 6{,}35 + \log\dfrac{45 - y}{y}$$
 
-**② HCl:** 13,9 / 0,500 = **27,8 mL ≈ 28 mL**.
+Despejo la y paso a paso (molde 2 del Paso 3):
+1. Paso el 6,35 restando: log[(45 − y)/y] = 6,70 − 6,35 = **0,35**.
+2. Quito el log: (45 − y)/y = 10⁰·³⁵ = **2,239**.
+3. La y de abajo la paso multiplicando: 45 − y = 2,239·y.
+4. Junto las y a la derecha: sumo y → 45 = 2,239·y + y = **3,239·y**.
+5. Paso el 3,239 dividiendo: y = 45 / 3,239 = **13,9 mmol de HCl**.
 
-**③ Especies del vaso** (NaHCO₃ → Na⁺ + HCO₃⁻; el HCl deja su Cl⁻): Na⁺ 45 + Cl⁻ 13,9 + HCO₃⁻ 31,1 + H₂CO₃ 13,9 = **103,9 mmol**.
+**Compruebo:** quedan 45 − 13,9 = **31,1 mmol de HCO₃⁻** y se forman **13,9 mmol de H₂CO₃**. 31,1 / 13,9 = 2,24 → log 2,24 = 0,35 → pH = 6,35 + 0,35 = **6,70** ✔.
 
-**④ Volumen final** (para que sean 0,342 M)
+**④ Los mL de HCl:** 13,9 mmol / 0,500 M = **27,8 mL ≈ 28 mL**.
 
-$$V = \dfrac{103{,}9\ \text{mmol}}{0{,}342\ \text{M}} = 304\ \text{mL} \qquad \text{agua} = 304 - 100 - 27{,}8 = 176\ \text{mL}$$
+#### 🧪 Momento 3 · Echo agua hasta la Π del NaCl al 1 %
 
-RESULTADO: **28 mL de HCl 0,500 M y ≈ 180 mL de agua**
+[[IMG img/t10_P10-27_L3.svg 100%]]
+
+**Primero: ¿el agua cambia el pH?** No. Al diluir, la base y el ácido se diluyen **igual**, y su cociente (31,1/13,9) no cambia. El pH sigue en 6,70. Lo que sí cambia es la Π, porque baja la concentración.
+
+**⑤ La concentración del NaCl al 1 %** (lo que tengo que igualar):
+1. 1,0 % (p/v) = 1,0 g en 100 mL = **10 g en 1 L**.
+2. Lo que pesa un mol de NaCl: 22,99 + 35,45 = **58,44 g/mol**.
+3. Mol en 1 L: 10 / 58,44 = **0,171 M de NaCl**.
+4. Se rompe entero: NaCl → Na⁺ + Cl⁻. Hay 0,171 M de Na⁺ y 0,171 M de Cl⁻ → en total, 0,171 + 0,171 = **0,342 M** de cosas disueltas.
+
+**⑥ Lo que hay disuelto en mi vaso** (tras el HCl), en mmol:
+- **Na⁺: 45** (del NaHCO₃).
+- **Cl⁻: 13,9** (del HCl).
+- **HCO₃⁻: 31,1** (lo que sobra).
+- **H₂CO₃: 13,9** (lo fabricado).
+
+Sumo: 45 + 13,9 + 31,1 + 13,9 = **103,9 mmol**.
+
+**⑦ El volumen final.** Quiero que esos 103,9 mmol estén a **0,342 M**, igual que el NaCl. Despejo el volumen de c = n / V → V = n / c:
+
+$$V = \dfrac{103{,}9\ \text{mmol}}{0{,}342\ \text{M}} = 304\ \text{mL}$$
+
+**El agua que echo:** el vaso ya tenía 100 mL (NaHCO₃) + 27,8 mL (HCl) = 127,8 mL. Para llegar a 304 mL:
+
+$$\text{agua} = 304 - 100 - 27{,}8 = 176\ \text{mL} \approx 180\ \text{mL}$$
+
+RESULTADO: **HCl (no NaOH): 28 mL de HCl 0,500 M · y ≈ 180 mL de agua (176 mL)**
 
 **Lo que tienes que llevarte:**
 - **Isoosmótico = misma concentración total de especies disueltas.** Suma los mmol de todas las especies, divide entre esa concentración y tienes el volumen.
