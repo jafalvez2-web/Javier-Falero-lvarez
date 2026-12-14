@@ -157,7 +157,7 @@ Misma fórmula (Kb = x²/(c − x), atajo x = √(Kb·c)), pero **ahora x es [OH
 Una sal se separa entera en sus iones (NaCl → Na⁺ + Cl⁻). Algunos de esos iones **reaccionan con el agua** pasándose la pelota (H⁺): a eso se le llama **hidrólisis** («romper el agua»). Para saber quién lo hace, pregunto a cada ion **de dónde viene** (diap. 19-20):
 - Na⁺, K⁺, Cl⁻, NO₃⁻ vienen de **fuertes** (NaOH, KOH, HCl, HNO₃). Piensa en el Cl⁻: es lo que queda del HCl, que suelta su H⁺ **siempre** (puerta de solo ida). Así que el Cl⁻ **nunca** vuelve a coger un H⁺. No hacen nada: son **espectadores** (miran).
 - En cambio, el ion que viene de un **débil** sí que hace algo, porque su pareja es un equilibrio (puerta de ida y vuelta):
-- **El anión de un ácido débil** (HCOO⁻, AcO⁻, CO₃²⁻) **es una base débil**: puede volver a coger el H⁺ que soltó su ácido. Su Kb = Kw/Ka (de dónde sale, justo debajo de la tabla).
+- **El anión de un ácido débil** (HCOO⁻, CH₃COO⁻, CO₃²⁻) **es una base débil**: puede volver a coger el H⁺ que soltó su ácido. Su Kb = Kw/Ka (de dónde sale, justo debajo de la tabla).
 - **El catión de una base débil** (NH₄⁺) **es un ácido débil**: puede soltar el H⁺ que cogió el NH₃. Su Ka = Kw/Kb.
 
 **Ejemplo:** formiato potásico 0,250 M (pKa del fórmico = 3,74), el del P10-9.
@@ -173,7 +173,7 @@ Una sal se separa entera en sus iones (NaCl → Na⁺ + Cl⁻). Algunos de esos 
 | La sal viene de… | Ejemplo | ¿Quién hidroliza? | pH | Problema donde sale |
 |---|---|---|---|---|
 | ácido fuerte + base fuerte | NaCl, KNO₃ | nadie | 7 | (el NaCl del P10-11) |
-| ácido débil + base fuerte | HCOOK, AcONa | el anión coge H⁺ | > 7 | P10-9: 8,57 |
+| ácido débil + base fuerte | HCOOK, CH₃COONa | el anión coge H⁺ | > 7 | P10-9: 8,57 |
 | ácido fuerte + base débil | NH₄Cl | el catión da H⁺ | < 7 | P10-42: 4,78 |
 | ácido débil + base débil | acetato de amonio | los dos | depende de Ka y Kb | pregunta del Tipo B (después del tampón) |
 
@@ -183,9 +183,9 @@ Una sal se separa entera en sus iones (NaCl → Na⁺ + Cl⁻). Algunos de esos 
 
 | | Reacción | Su K |
 |---|---|---|
-| El ácido suelta su H⁺ | AcOH + H₂O ⇌ AcO⁻ + H₃O⁺ | Ka |
-| La base coge un H⁺ | AcO⁻ + H₂O ⇌ AcOH + OH⁻ | Kb |
-| **Sumadas** (el AcOH y el AcO⁻ salen a los dos lados y se tachan) | **H₂O + H₂O ⇌ H₃O⁺ + OH⁻** | **Ka · Kb** |
+| El ácido suelta su H⁺ | CH₃COOH + H₂O ⇌ CH₃COO⁻ + H₃O⁺ | Ka |
+| La base coge un H⁺ | CH₃COO⁻ + H₂O ⇌ CH₃COOH + OH⁻ | Kb |
+| **Sumadas** (el CH₃COOH y el CH₃COO⁻ salen a los dos lados y se tachan) | **H₂O + H₂O ⇌ H₃O⁺ + OH⁻** | **Ka · Kb** |
 
 La suma es **la reacción del agua**, cuya K es Kw. Y sumar reacciones es **multiplicar** sus K (Tema 9, Tipo A, Paso 3, las salas A → B → C). Así que **Ka · Kb = Kw = 10⁻¹⁴**.
 
@@ -206,7 +206,7 @@ $$K_{a2} = \dfrac{[\text{A}^{2-}]\cdot[\text{H}_3\text{O}^+]}{[\text{HA}^-]} = \
 
    La x está arriba y abajo multiplicando, así que **se tacha** (como 5·3/3 = 5). Queda **[A²⁻] = Ka2** = 1,86·10⁻⁶ M. Solo funciona así cuando [HA⁻] y [H₃O⁺] valen lo mismo, es decir, en el ácido H₂A solo.
 
-**Anfótero** = el HA⁻ de un poliprótico (HCO₃⁻, HSO₃⁻, H₂PO₄⁻, HOx⁻) **echado solo en agua** (como sal: NaHCO₃, NaHSO₃…). Tiene un H⁺ que puede **soltar** (hace de ácido, con Ka2) y puede **coger** otro (hace de base, volviendo a H₂A). Hace las dos cosas un poquito y **se queda en medio**:
+**Anfótero** = el HA⁻ de un poliprótico (HCO₃⁻, HSO₃⁻, H₂PO₄⁻, HC₂O₄⁻) **echado solo en agua** (como sal: NaHCO₃, NaHSO₃…). Tiene un H⁺ que puede **soltar** (hace de ácido, con Ka2) y puede **coger** otro (hace de base, volviendo a H₂A). Hace las dos cosas un poquito y **se queda en medio**:
 
 $$\text{pH} = \dfrac{pK_{a1} + pK_{a2}}{2} \quad \text{(diap. 38)}$$
 
@@ -352,12 +352,12 @@ RESULTADO: **Tf = −0,107 °C · Π = 1,40 atm** (α = 14,6 %)
 
 ### Los detalles del enunciado
 
-- **«100,0 mL de ácido oxálico (HOOC-COOH) 0,500 M»**: el oxálico tiene **dos** grupos COOH, así que tiene **dos H que puede soltar**: es **diprótico** (Paso 5). Lo escribo **H₂Ox** (Ox = el resto de la molécula). Cuánto hay: 100,0 mL · 0,500 M = **50,0 mmol**.
+- **«100,0 mL de ácido oxálico (HOOC-COOH) 0,500 M»**: el oxálico tiene **dos** grupos COOH, así que tiene **dos H que puede soltar**: es **diprótico** (Paso 5). Lo escribo **H₂C₂O₄** (Ox = el resto de la molécula). Cuánto hay: 100,0 mL · 0,500 M = **50,0 mmol**.
 - **«después de añadir 100,0 mL de NaOH 0,500 M»**: 100,0 · 0,500 = **50,0 mmol** de NaOH, una **base fuerte** (Paso 0).
 - **«pKa1 = 1,25, pKa2 = 4,27»**: los dos H **no** salen igual de fácil. Cuanto más pequeño el pKa, más fácil sale el H: el **primero** sale muy fácil (1,25) y el **segundo** cuesta más (4,27).
 - **«Calcula el pH y la presión osmótica… de dicha disolución»**: de la mezcla, que tiene 100,0 + 100,0 = **200,0 mL**.
 
-**Datos:** 50,0 mmol H₂Ox · 50,0 mmol NaOH · V = 200,0 mL · pKa1 = 1,25 · pKa2 = 4,27. **Me piden:** pH y Π.
+**Datos:** 50,0 mmol H₂C₂O₄ · 50,0 mmol NaOH · V = 200,0 mL · pKa1 = 1,25 · pKa2 = 4,27. **Me piden:** pH y Π.
 
 ### Lo nuevo de este problema: echo un fuerte sobre un débil
 
@@ -373,19 +373,19 @@ Así que echar 50,0 mmol de NaOH es echar **50,0 mmol de OH⁻** y **50,0 mmol d
 
 **3. ¿Cuál de los dos H le quita?** El **primero**, el que sale más fácil (pKa1 = 1,25). Mientras quede algún oxálico con sus dos H, el OH⁻ va a por el H fácil de ese. Solo cuando **todos** han perdido el primero, el OH⁻ que sobrara empezaría con el segundo. (Aquí no sobra, ahora lo ves.)
 
-**Reacción** H₂Ox + OH⁻ → HOx⁻ + H₂O
+**Reacción** H₂C₂O₄ + OH⁻ → HC₂O₄⁻ + H₂O
 
-**Cómo se lee:** un oxálico con dos H (H₂Ox) + un OH⁻ → un oxálico que ya solo tiene **un** H (HOx⁻, con carga − porque ha perdido un H⁺) + una molécula de agua.
+**Cómo se lee:** un oxálico con dos H (H₂C₂O₄) + un OH⁻ → un oxálico que ya solo tiene **un** H (HC₂O₄⁻, con carga − porque ha perdido un H⁺) + una molécula de agua.
 
 ### Qué pasa en el vaso, momento a momento (mira el dibujo)
 
-- **Momento 1 (antes de echar nada):** 50,0 mmol de H₂Ox en 100 mL. Se rompe muy poco por su cuenta; no me importa, porque lo siguiente lo cambia todo.
-- **Momento 2 (echo la NaOH):** entran 50,0 mmol de OH⁻ y 50,0 de Na⁺. Cada OH⁻ le quita su primer H a un H₂Ox. Hay **50 OH⁻ y 50 H₂Ox**: como hacer bocadillos con 50 panes y 50 lonchas, **se acaban los dos a la vez**. No sobra nada.
-- **Momento 3 (lo que queda):** 50,0 mmol de **HOx⁻** y 50,0 mmol de **Na⁺**, en 200,0 mL. Ni H₂Ox ni OH⁻.
+- **Momento 1 (antes de echar nada):** 50,0 mmol de H₂C₂O₄ en 100 mL. Se rompe muy poco por su cuenta; no me importa, porque lo siguiente lo cambia todo.
+- **Momento 2 (echo la NaOH):** entran 50,0 mmol de OH⁻ y 50,0 de Na⁺. Cada OH⁻ le quita su primer H a un H₂C₂O₄. Hay **50 OH⁻ y 50 H₂C₂O₄**: como hacer bocadillos con 50 panes y 50 lonchas, **se acaban los dos a la vez**. No sobra nada.
+- **Momento 3 (lo que queda):** 50,0 mmol de **HC₂O₄⁻** y 50,0 mmol de **Na⁺**, en 200,0 mL. Ni H₂C₂O₄ ni OH⁻.
 
 La tabla de mmol (el Na⁺ va aparte porque no reacciona):
 
-| | H₂Ox | OH⁻ | HOx⁻ |
+| | H₂C₂O₄ | OH⁻ | HC₂O₄⁻ |
 |---|---|---|---|
 | Antes (mmol) | 50,0 | 50,0 | 0 |
 | Reacciona | −50,0 | −50,0 | +50,0 |
@@ -393,15 +393,15 @@ La tabla de mmol (el Na⁺ va aparte porque no reacciona):
 
 Y además, sin tocarlo: **Na⁺ = 50,0 mmol** (los que trajo la NaOH).
 
-### ¿Y qué hace el HOx⁻ que ha quedado? Es un anfótero
+### ¿Y qué hace el HC₂O₄⁻ que ha quedado? Es un anfótero
 
-El HOx⁻ todavía tiene **un** H, y además tiene carga −. Así que puede hacer **dos** cosas (es lo que en el Paso 5 llamamos **anfótero**):
+El HC₂O₄⁻ todavía tiene **un** H, y además tiene carga −. Así que puede hacer **dos** cosas (es lo que en el Paso 5 llamamos **anfótero**):
 
-**Reacción** HOx⁻ ⇌ Ox²⁻ + H⁺
+**Reacción** HC₂O₄⁻ ⇌ C₂O₄²⁻ + H⁺
 
 Esa es cuando hace de **ácido**: suelta su segundo H (manda la Ka2).
 
-**Reacción** HOx⁻ + H⁺ ⇌ H₂Ox
+**Reacción** HC₂O₄⁻ + H⁺ ⇌ H₂C₂O₄
 
 Y esa, cuando hace de **base**: recupera el H que perdió (manda la Ka1).
 
@@ -412,29 +412,29 @@ $$\text{pH} = \dfrac{pK_{a1} + pK_{a2}}{2}$$
 **Lo que vamos a hacer:** mmol (①). La NaOH reacciona entera con el primer H (②). Queda el anfótero → media de los pKa (③). Concentración de cada especie en 200 mL (④) y Π (⑤).
 
 [[PLAN
-50 mmol H₂Ox + 50 mmol OH⁻ --[① ② reaccionan enteros (1 a 1)]--> 50 mmol HOx⁻ + 50 mmol Na⁺ --[③ anfótero]--> !pH = (pKa1 + pKa2)/2
-50 mmol HOx⁻ + 50 mmol Na⁺ --[④ ÷ 200 mL y sumo]--> 0,500 M --[⑤ × R·T]--> !Π
+50 mmol H₂C₂O₄ + 50 mmol OH⁻ --[① ② reaccionan enteros (1 a 1)]--> 50 mmol HC₂O₄⁻ + 50 mmol Na⁺ --[③ anfótero]--> !pH = (pKa1 + pKa2)/2
+50 mmol HC₂O₄⁻ + 50 mmol Na⁺ --[④ ÷ 200 mL y sumo]--> 0,500 M --[⑤ × R·T]--> !Π
 ]]
 
 **① Los mmol**
 
-$$n(\text{H}_2\text{Ox}) = 100{,}0 \cdot 0{,}500 = 50{,}0\ \text{mmol} \qquad n(\text{OH}^-) = n(\text{Na}^+) = 100{,}0 \cdot 0{,}500 = 50{,}0\ \text{mmol}$$
+$$n(\text{H}_2\text{C}_2\text{O}_4) = 100{,}0 \cdot 0{,}500 = 50{,}0\ \text{mmol} \qquad n(\text{OH}^-) = n(\text{Na}^+) = 100{,}0 \cdot 0{,}500 = 50{,}0\ \text{mmol}$$
 
-**② La NaOH reacciona** (momento 2): 50,0 de OH⁻ con 50,0 de H₂Ox, uno a uno. Se gastan los dos. Quedan **50,0 mmol de HOx⁻** (y los 50,0 de Na⁺, que miran).
+**② La NaOH reacciona** (momento 2): 50,0 de OH⁻ con 50,0 de H₂C₂O₄, uno a uno. Se gastan los dos. Quedan **50,0 mmol de HC₂O₄⁻** (y los 50,0 de Na⁺, que miran).
 
 **③ El pH del anfótero** (momento 3)
 
 $$\text{pH} = \dfrac{1{,}25 + 4{,}27}{2} = \dfrac{5{,}52}{2} = 2{,}76$$
 
-**¿Tiene sentido?** Sí: es ácido (2,76 < 7) porque el HOx⁻ suelta su segundo H con bastante facilidad (pKa2 = 4,27 es pequeño). Y es menos ácido que el oxálico solo, porque la NaOH ya se ha comido la mitad de los H.
+**¿Tiene sentido?** Sí: es ácido (2,76 < 7) porque el HC₂O₄⁻ suelta su segundo H con bastante facilidad (pKa2 = 4,27 es pequeño). Y es menos ácido que el oxálico solo, porque la NaOH ya se ha comido la mitad de los H.
 
 **④ Concentración de cada especie.** Ya están sueltos en el agua (no hay que «disolver» nada otra vez): solo divido los mmol entre el volumen total, 200,0 mL.
 
-$$[\text{Na}^+] = \dfrac{50{,}0\ \text{mmol}}{200{,}0\ \text{mL}} = 0{,}250\ \text{M} \qquad [\text{HOx}^-] = \dfrac{50{,}0\ \text{mmol}}{200{,}0\ \text{mL}} = 0{,}250\ \text{M}$$
+$$[\text{Na}^+] = \dfrac{50{,}0\ \text{mmol}}{200{,}0\ \text{mL}} = 0{,}250\ \text{M} \qquad [\text{HC}_2\text{O}_4^-] = \dfrac{50{,}0\ \text{mmol}}{200{,}0\ \text{mL}} = 0{,}250\ \text{M}$$
 
-Lo demás (H₂Ox, Ox²⁻ y H₃O⁺ que salen de las dos reacciones del anfótero) es muy poco, porque esas reacciones pasan solo un poco. Sumo lo que hay de verdad:
+Lo demás (H₂C₂O₄, C₂O₄²⁻ y H₃O⁺ que salen de las dos reacciones del anfótero) es muy poco, porque esas reacciones pasan solo un poco. Sumo lo que hay de verdad:
 
-$$c_{total} = [\text{Na}^+] + [\text{HOx}^-] = 0{,}250 + 0{,}250 = 0{,}500\ \text{M}$$
+$$c_{total} = [\text{Na}^+] + [\text{HC}_2\text{O}_4^-] = 0{,}250 + 0{,}250 = 0{,}500\ \text{M}$$
 
 **⑤ Presión osmótica** (Π = c_total · R · T; R = 0,08206 atm·L/(mol·K), la constante de los gases; T = 25 + 273,15 = 298,15 K)
 
@@ -820,7 +820,7 @@ $$\text{pH} = \dfrac{6{,}36 + 10{,}33}{2} = 8{,}35$$
 RESULTADO: **formiato potásico: pH = 8,57 · bicarbonato potásico: pH = 8,35**
 
 **Lo que tienes que llevarte:**
-- **Ion que solo puede coger H⁺** (HCOO⁻, AcO⁻, CO₃²⁻) → **base débil con Kb = Kw/Ka**.
+- **Ion que solo puede coger H⁺** (HCOO⁻, CH₃COO⁻, CO₃²⁻) → **base débil con Kb = Kw/Ka**.
 - **Ion que puede dar y coger** (HCO₃⁻) → **anfótero**: media de los pKa, sin importar la concentración.
 
 ### Lo que cae de teoría y no sale en los problemas: ácidos y bases de Lewis (diap. 21-22)

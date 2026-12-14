@@ -31,7 +31,7 @@ Cada vez que echo valorante, **primero reacciona del todo** (como en el tipo C) 
 |---|---|---|---|
 | ① **Inicio** (V = 0) | solo el ácido débil | tipo A: x = √(Ka·c) | pH 2,87 |
 | ② **Antes de la equivalencia** | ácido + su base conjugada | **tampón**: H-H (tipo B) | a 12,5 mL (**semiequivalencia**): pH = pKa = 4,74 |
-| ③ **Equivalencia** | **solo la base conjugada** (+ Na⁺) | **hidrólisis** (tipo A con Kb = Kw/Ka) | 2,5 mmol de AcO⁻ en 50 mL → pH 8,72 |
+| ③ **Equivalencia** | **solo la base conjugada** (+ Na⁺) | **hidrólisis** (tipo A con Kb = Kw/Ka) | 2,5 mmol de CH₃COO⁻ en 50 mL → pH 8,72 |
 | ④ **Después** | base conjugada + **fuerte que sobra** | manda el fuerte: [OH⁻] = sobrante/V total | a 35 mL: 1 mmol/60 mL → pH 12,22 |
 
 **Las cuentas del ejemplo, una a una** (2,5 mmol de acético en 25 mL; V_eq = 2,5/0,10 = 25 mL; cada mL de NaOH trae 0,10 mmol de OH⁻):
@@ -125,23 +125,23 @@ cada V --[③ tabla de mmol]--> ¿qué queda? --[④ fórmula del momento]--> !p
 - **«los puntos más significativos»**: los **cinco** de la diap. 37-38.
 - **«pKa = 4,2 y 5,6»**.
 
-**Datos:** 12,5 mmol H₂Succ · pKa 4,2 y 5,6 · NaOH 0,400 M. **Me piden:** V y pH de los cinco puntos.
+**Datos:** 12,5 mmol H₂C₄H₄O₄ · pKa 4,2 y 5,6 · NaOH 0,400 M. **Me piden:** V y pH de los cinco puntos.
 
 **¿Qué pasa? Momento a momento:**
-- **① V = 0:** solo H₂Succ.
-- **② V = 15,6 mL:** la mitad del 1.er H: H₂Succ = HSucc⁻.
-- **③ V = 31,25 mL:** solo HSucc⁻ (anfótero).
-- **④ V = 46,9 mL:** HSucc⁻ = Succ²⁻.
-- **⑤ V = 62,5 mL:** solo Succ²⁻, en 162,5 mL.
+- **① V = 0:** solo H₂C₄H₄O₄.
+- **② V = 15,6 mL:** la mitad del 1.er H: H₂C₄H₄O₄ = HC₄H₄O₄⁻.
+- **③ V = 31,25 mL:** solo HC₄H₄O₄⁻ (anfótero).
+- **④ V = 46,9 mL:** HC₄H₄O₄⁻ = C₄H₄O₄²⁻.
+- **⑤ V = 62,5 mL:** solo C₄H₄O₄²⁻, en 162,5 mL.
 
-**Reacción** H₂Succ + OH⁻ → HSucc⁻ + H₂O · HSucc⁻ + OH⁻ → Succ²⁻ + H₂O
+**Reacción** H₂C₄H₄O₄ + OH⁻ → HC₄H₄O₄⁻ + H₂O · HC₄H₄O₄⁻ + OH⁻ → C₄H₄O₄²⁻ + H₂O
 
 **Lo que vamos a hacer:** V_eq (①). Inicio (②). Semiequivalencias y anfótero (③). 2.ª equivalencia (④).
 
 [[PLAN
 12,5 mmol --[① ÷ 0,400]--> V_eq 31,25 mL --[② √(Ka1·c)]--> !① 2,56
 15,6 · 31,25 · 46,9 mL --[③ pKa1 · media · pKa2]--> !② 4,2 · ③ 4,9 · ④ 5,6
-Succ²⁻ 12,5 mmol / 162,5 mL --[④ Kb = Kw/Ka2]--> !⑤ 9,24
+C₄H₄O₄²⁻ 12,5 mmol / 162,5 mL --[④ Kb = Kw/Ka2]--> !⑤ 9,24
 ]]
 
 **① Volúmenes:** 0 · 31,25/2 = 15,6 · 31,25 · 31,25 + 15,6 = 46,9 · 2 · 31,25 = 62,5 mL.
@@ -152,7 +152,7 @@ $$x = \sqrt{6{,}3\cdot10^{-5}\cdot0{,}125} = 2{,}8\cdot10^{-3}\ \text{M} \Righta
 
 **③ Los tres del medio:** ② pH = pKa1 = **4,2** · ③ pH = (4,2 + 5,6)/2 = **4,9** · ④ pH = pKa2 = **5,6**.
 
-**④ 2.ª equivalencia** ([Succ²⁻] = 12,5/162,5 = 0,0769 M; Kb = 10⁻¹⁴/10⁻⁵·⁶ = 4,0·10⁻⁹)
+**④ 2.ª equivalencia** ([C₄H₄O₄²⁻] = 12,5/162,5 = 0,0769 M; Kb = 10⁻¹⁴/10⁻⁵·⁶ = 4,0·10⁻⁹)
 
 $$[\text{OH}^-] = \sqrt{4{,}0\cdot10^{-9}\cdot0{,}0769} = 1{,}75\cdot10^{-5}\ \text{M} \Rightarrow \text{pOH} = 4{,}76 \quad \text{pH} = 9{,}24$$
 
@@ -169,25 +169,25 @@ RESULTADO: **V = 0 → 2,56 · 15,6 mL → 4,2 · 31,25 mL → 4,9 · 46,9 mL �
 
 ### Los detalles del enunciado
 
-- **«100,0 mL de citrato potásico (K₃Cit) 0,750 M»**: 75 mmol de Cit³⁻, una base que puede aceptar **tres** H.
+- **«100,0 mL de citrato potásico (K₃C₆H₅O₇) 0,750 M»**: 75 mmol de C₆H₅O₇³⁻, una base que puede aceptar **tres** H.
 - **«HCl 1,50 M»**: cada 50 mL (75 mmol) se pasa un H entero: 1.ª eq. a 50 mL, 2.ª a 100, 3.ª a 150.
-- **«b) 40,0 mL»**: 60 mmol de H⁺: no llega a la 1.ª equivalencia → par **HCit²⁻/Cit³⁻** (pKa3).
-- **«c) pH 5,00»**: entre pKa2 (4,76) y pKa3 (6,40), más cerca de **pKa2** → par **H₂Cit⁻/HCit²⁻**.
+- **«b) 40,0 mL»**: 60 mmol de H⁺: no llega a la 1.ª equivalencia → par **HC₆H₅O₇²⁻/C₆H₅O₇³⁻** (pKa3).
+- **«c) pH 5,00»**: entre pKa2 (4,76) y pKa3 (6,40), más cerca de **pKa2** → par **H₂C₆H₅O₇⁻/HC₆H₅O₇²⁻**.
 
-**Datos:** 75 mmol Cit³⁻ · pKa 3,13 · 4,76 · 6,40 · HCl 1,50 M. **Me piden:** pH inicial, pH a 40 mL y V para pH 5,00.
+**Datos:** 75 mmol C₆H₅O₇³⁻ · pKa 3,13 · 4,76 · 6,40 · HCl 1,50 M. **Me piden:** pH inicial, pH a 40 mL y V para pH 5,00.
 
 **¿Qué pasa? Momento a momento:**
-- **Inicio:** Cit³⁻ solo: base débil con Kb = Kw/Ka3.
-- **40 mL:** 60 de los 75 Cit³⁻ pasan a HCit²⁻: tampón.
-- **pH 5,00:** los 75 Cit³⁻ pasan a HCit²⁻ y **parte** de ellos a H₂Cit⁻.
+- **Inicio:** C₆H₅O₇³⁻ solo: base débil con Kb = Kw/Ka3.
+- **40 mL:** 60 de los 75 C₆H₅O₇³⁻ pasan a HC₆H₅O₇²⁻: tampón.
+- **pH 5,00:** los 75 C₆H₅O₇³⁻ pasan a HC₆H₅O₇²⁻ y **parte** de ellos a H₂C₆H₅O₇⁻.
 
-**Reacción** Cit³⁻ + H₃O⁺ → HCit²⁻ + H₂O · HCit²⁻ + H₃O⁺ → H₂Cit⁻ + H₂O
+**Reacción** C₆H₅O₇³⁻ + H₃O⁺ → HC₆H₅O₇²⁻ + H₂O · HC₆H₅O₇²⁻ + H₃O⁺ → H₂C₆H₅O₇⁻ + H₂O
 
 **Lo que vamos a hacer:** Inicio (①). 40 mL (②). pH 5,00 (③).
 
 [[PLAN
-Cit³⁻ 0,750 M --[① Kb = Kw/Ka3]--> !10,14
-75 Cit³⁻ + 60 H⁺ --[② H-H pKa3]--> !5,80
+C₆H₅O₇³⁻ 0,750 M --[① Kb = Kw/Ka3]--> !10,14
+75 C₆H₅O₇³⁻ + 60 H⁺ --[② H-H pKa3]--> !5,80
 75 + z mmol H⁺ --[③ (75 − z)/z = 10^0,24]--> z = 27,4 --[102,4 ÷ 1,50]--> !68,3 mL
 ]]
 
@@ -195,17 +195,17 @@ Cit³⁻ 0,750 M --[① Kb = Kw/Ka3]--> !10,14
 
 $$[\text{OH}^-] = \sqrt{2{,}5\cdot10^{-8}\cdot0{,}750} = 1{,}37\cdot10^{-4}\ \text{M} \Rightarrow \text{pOH} = 3{,}86 \quad \text{pH} = 10{,}14$$
 
-**② 40 mL** (40 · 1,50 = 60 mmol H⁺: reaccionan con 60 de los 75 Cit³⁻ → quedan 75 − 60 = 15 Cit³⁻ y se forman 60 HCit²⁻)
+**② 40 mL** (40 · 1,50 = 60 mmol H⁺: reaccionan con 60 de los 75 C₆H₅O₇³⁻ → quedan 75 − 60 = 15 C₆H₅O₇³⁻ y se forman 60 HC₆H₅O₇²⁻)
 
 $$\text{pH} = 6{,}40 + \log\dfrac{15}{60} = 6{,}40 - 0{,}60 = 5{,}80$$
 
 ⚠️ La cuenta exacta con las tres Ka (el punto rojo del dibujo) da 5,94: como los pKa del cítrico están muy juntos, H-H es solo aproximado. En el examen, H-H como el profesor.
 
-**③ pH 5,00:** 75 mmol para pasar todo a HCit²⁻ y z más:
+**③ pH 5,00:** 75 mmol para pasar todo a HC₆H₅O₇²⁻ y z más:
 
 $$\dfrac{75 - z}{z} = 10^{5{,}00-4{,}76} = 1{,}74 \Rightarrow z = \dfrac{75}{2{,}74} = 27{,}4\ \text{mmol} \Rightarrow \dfrac{102{,}4}{1{,}50} = 68{,}3\ \text{mL}$$
 
-**Despeje** (molde 2 del Paso 3 del Tipo C: el HCl se come base, HCit²⁻ = 75 − z, y fabrica ácido, H₂Cit⁻ = z): r = 10^(5,00 − 4,76) = 10⁰·²⁴ = 1,74 → z = 75/(1 + 1,74) = 75/2,74 = **27,4 mmol**. HCl total = 75 (el 1.er H, entero) + 27,4 = 102,4 mmol → 102,4/1,50 = **68,3 mL**.
+**Despeje** (molde 2 del Paso 3 del Tipo C: el HCl se come base, HC₆H₅O₇²⁻ = 75 − z, y fabrica ácido, H₂C₆H₅O₇⁻ = z): r = 10^(5,00 − 4,76) = 10⁰·²⁴ = 1,74 → z = 75/(1 + 1,74) = 75/2,74 = **27,4 mmol**. HCl total = 75 (el 1.er H, entero) + 27,4 = 102,4 mmol → 102,4/1,50 = **68,3 mL**.
 
 RESULTADO: **a) 10,14 · b) 5,80 · c) 68,3 mL**
 
@@ -317,14 +317,14 @@ RESULTADO: **4,67 (sal ácida) · 7,16 (tampón H₂PO₄⁻/HPO₄²⁻) · 12,
 
 **¿Qué pasa? Momento a momento:** como el P10-52, con volúmenes 0 · 25 · 50 · 75 · 100 mL.
 
-**Reacción** H₂Succ + OH⁻ → HSucc⁻ + H₂O · HSucc⁻ + OH⁻ → Succ²⁻ + H₂O
+**Reacción** H₂C₄H₄O₄ + OH⁻ → HC₄H₄O₄⁻ + H₂O · HC₄H₄O₄⁻ + OH⁻ → C₄H₄O₄²⁻ + H₂O
 
 **Lo que vamos a hacer:** Inicio (①). Los tres del medio (②). 2.ª equivalencia (③).
 
 [[PLAN
 0,100 M --[① √(Ka1·c)]--> !2,6
 25 · 50 · 75 mL --[② pKa1 · media · pKa2]--> !4,2 · 4,9 · 5,6
-10 mmol Succ²⁻ / 200 mL --[③ Kb]--> !9,15
+10 mmol C₄H₄O₄²⁻ / 200 mL --[③ Kb]--> !9,15
 ]]
 
 **① Inicio**
@@ -333,7 +333,7 @@ $$x = \sqrt{6{,}3\cdot10^{-5}\cdot0{,}100} = 2{,}5\cdot10^{-3}\ \text{M} \Righta
 
 **② Los del medio:** 4,2 · 4,9 · 5,6.
 
-**③ 100 mL** ([Succ²⁻] = 10/200 = 0,050 M)
+**③ 100 mL** ([C₄H₄O₄²⁻] = 10/200 = 0,050 M)
 
 $$[\text{OH}^-] = \sqrt{4{,}0\cdot10^{-9}\cdot0{,}050} = 1{,}41\cdot10^{-5}\ \text{M} \Rightarrow \text{pOH} = 4{,}85 \quad \text{pH} = 9{,}15$$
 
@@ -358,14 +358,14 @@ RESULTADO: **0 mL → 2,6 · 25 mL → 4,2 · 50 mL → 4,9 · 75 mL → 5,6 · 
 
 **¿Qué pasa? Momento a momento:** los cinco puntos de siempre, a 0 · 33,3 · 66,7 · 100 · 133,3 mL.
 
-**Reacción** H₂Ox + OH⁻ → HOx⁻ + H₂O · HOx⁻ + OH⁻ → Ox²⁻ + H₂O
+**Reacción** H₂C₂O₄ + OH⁻ → HC₂O₄⁻ + H₂O · HC₂O₄⁻ + OH⁻ → C₂O₄²⁻ + H₂O
 
 **Lo que vamos a hacer:** Inicio por 2.º grado (①). Los del medio (②). 2.ª equivalencia (③).
 
 [[PLAN
 0,1000 M --[① 2.º grado con Ka1]--> !1,28
 33,3 · 66,7 · 100 mL --[② pKa1 · media · pKa2]--> !1,25 · 2,76 · 4,27
-10 mmol Ox²⁻ / 233,3 mL --[③ Kb]--> !8,45
+10 mmol C₂O₄²⁻ / 233,3 mL --[③ Kb]--> !8,45
 ]]
 
 **① Inicio** (Ka1 = 10⁻¹·²⁵ = 0,0562)
@@ -376,7 +376,7 @@ $$x = \dfrac{-0{,}0562 + \sqrt{0{,}0562^2 + 4\cdot0{,}0562\cdot0{,}100}}{2} = 0{
 
 ⚠️ En ② el pH «de H-H» (1,25) sale **más bajo que el inicial** (1,28): imposible si se está añadiendo base. Pasa porque con un pKa1 tan bajo el oxálico se disocia mucho por sí solo y H-H no vale; la cuenta exacta da ≈ 1,73 (el dibujo). El profesor pone 1,25: en el examen, da ese valor, pero sabe por qué no es exacto.
 
-**③ 133,3 mL** ([Ox²⁻] = 10/233,3 = 0,0429 M; Kb = 10⁻¹⁴/10⁻⁴·²⁷ = 1,86·10⁻¹⁰)
+**③ 133,3 mL** ([C₂O₄²⁻] = 10/233,3 = 0,0429 M; Kb = 10⁻¹⁴/10⁻⁴·²⁷ = 1,86·10⁻¹⁰)
 
 $$[\text{OH}^-] = \sqrt{1{,}86\cdot10^{-10}\cdot0{,}0429} = 2{,}8\cdot10^{-6}\ \text{M} \Rightarrow \text{pOH} = 5{,}55 \quad \text{pH} = 8{,}45$$
 
@@ -393,22 +393,22 @@ RESULTADO: **0 → 1,28 · 33,3 mL → 1,25 · 66,7 mL → 2,76 · 100 mL → 4,
 
 ### Los detalles del enunciado
 
-- **«50,0 mL de trietilamina 0,120 M (pKb = 3,22)»**: 6 mmol de base débil; Kb = 6,0·10⁻⁴; pKa(TEAH⁺) = 10,78.
+- **«50,0 mL de trietilamina 0,120 M (pKb = 3,22)»**: 6 mmol de base débil; Kb = 6,0·10⁻⁴; pKa((CH₃CH₂)₃NH⁺) = 10,78.
 - **«HCl 0,200 M»**: V_eq = 6/0,200 = **30 mL**; mitad, 15 mL.
 - **«los tres puntos más importantes»**: inicio, tampón (mitad) y equivalencia.
 
-**Datos:** 6 mmol TEA · pKb 3,22 · HCl 0,200 M. **Me piden:** V y pH de los tres puntos.
+**Datos:** 6 mmol (CH₃CH₂)₃N · pKb 3,22 · HCl 0,200 M. **Me piden:** V y pH de los tres puntos.
 
-**¿Qué pasa? Momento a momento:** TEA sola → mitad TEA/TEAH⁺ → solo TEAH⁺ en 80 mL.
+**¿Qué pasa? Momento a momento:** (CH₃CH₂)₃N sola → mitad (CH₃CH₂)₃N/(CH₃CH₂)₃NH⁺ → solo (CH₃CH₂)₃NH⁺ en 80 mL.
 
-**Reacción** TEA + H₃O⁺ → TEAH⁺ + H₂O
+**Reacción** (CH₃CH₂)₃N + H₃O⁺ → (CH₃CH₂)₃NH⁺ + H₂O
 
 **Lo que vamos a hacer:** Inicio por 2.º grado (①). Mitad (②). Equivalencia (③).
 
 [[PLAN
-TEA 0,120 M --[① 2.º grado con Kb]--> !11,91
+(CH₃CH₂)₃N 0,120 M --[① 2.º grado con Kb]--> !11,91
 15 mL --[② pH = pKa]--> !10,78
-6 mmol TEAH⁺ / 80 mL --[③ √(Ka·c)]--> !5,95
+6 mmol (CH₃CH₂)₃NH⁺ / 80 mL --[③ √(Ka·c)]--> !5,95
 ]]
 
 **① Inicio** (100·Kb = 0,06 ≈ c → 2.º grado)
@@ -417,7 +417,7 @@ $$[\text{OH}^-] = \dfrac{-6{,}0\cdot10^{-4} + \sqrt{(6{,}0\cdot10^{-4})^2 + 4\cd
 
 **② 15 mL:** pH = pKa = 14 − 3,22 = **10,78**.
 
-**③ 30 mL** ([TEAH⁺] = 6/80 = 0,075 M; Ka = 10⁻¹⁰·⁷⁸ = 1,66·10⁻¹¹)
+**③ 30 mL** ([(CH₃CH₂)₃NH⁺] = 6/80 = 0,075 M; Ka = 10⁻¹⁰·⁷⁸ = 1,66·10⁻¹¹)
 
 $$x = \sqrt{1{,}66\cdot10^{-11}\cdot0{,}075} = 1{,}12\cdot10^{-6}\ \text{M} \Rightarrow \text{pH} = 5{,}95$$
 
@@ -440,23 +440,23 @@ RESULTADO: **0 mL → 11,91 · 15,0 mL → 10,78 · 30,0 mL → 5,95**
 **Datos:** 2,75 mmol OH⁻ · acético 0,1220 M · pKa 4,74. **Me piden:** pH en la equivalencia y a 30,0 mL.
 
 **¿Qué pasa? Momento a momento:**
-- **Equivalencia (22,54 mL):** todo el OH⁻ se ha gastado; solo hay **AcO⁻** (2,75 mmol en 47,54 mL): básico.
-- **30 mL:** entran 3,66 mmol de AcOH; 2,75 reaccionan; sobran 0,91 de AcOH junto a 2,75 de AcO⁻: **tampón**.
+- **Equivalencia (22,54 mL):** todo el OH⁻ se ha gastado; solo hay **CH₃COO⁻** (2,75 mmol en 47,54 mL): básico.
+- **30 mL:** entran 3,66 mmol de CH₃COOH; 2,75 reaccionan; sobran 0,91 de CH₃COOH junto a 2,75 de CH₃COO⁻: **tampón**.
 
-**Reacción** AcOH + OH⁻ → AcO⁻ + H₂O
+**Reacción** CH₃COOH + OH⁻ → CH₃COO⁻ + H₂O
 
 **Lo que vamos a hacer:** V_eq (①). Hidrólisis (②). Tampón (③).
 
 [[PLAN
-2,75 mmol --[① ÷ 0,1220]--> 22,54 mL --[② AcO⁻ 0,0578 M, Kb]--> !8,75
-30 mL: 0,91 AcOH · 2,75 AcO⁻ --[③ H-H]--> !5,22
+2,75 mmol --[① ÷ 0,1220]--> 22,54 mL --[② CH₃COO⁻ 0,0578 M, Kb]--> !8,75
+30 mL: 0,91 CH₃COOH · 2,75 CH₃COO⁻ --[③ H-H]--> !5,22
 ]]
 
-**② Equivalencia** ([AcO⁻] = 2,75/47,54 = 0,0578 M; Kb = 5,5·10⁻¹⁰)
+**② Equivalencia** ([CH₃COO⁻] = 2,75/47,54 = 0,0578 M; Kb = 5,5·10⁻¹⁰)
 
 $$[\text{OH}^-] = \sqrt{5{,}5\cdot10^{-10}\cdot0{,}0578} = 5{,}6\cdot10^{-6}\ \text{M} \Rightarrow \text{pOH} = 5{,}25 \quad \text{pH} = 8{,}75$$
 
-**③ 30 mL** (entran 30,0 · 0,1220 = 3,66 mmol de AcOH; 2,75 reaccionan con el OH⁻ y forman 2,75 de AcO⁻; sobran 3,66 − 2,75 = 0,91 de AcOH)
+**③ 30 mL** (entran 30,0 · 0,1220 = 3,66 mmol de CH₃COOH; 2,75 reaccionan con el OH⁻ y forman 2,75 de CH₃COO⁻; sobran 3,66 − 2,75 = 0,91 de CH₃COOH)
 
 $$\text{pH} = 4{,}74 + \log\dfrac{2{,}75}{0{,}91} = 4{,}74 + 0{,}48 = 5{,}22$$
 
@@ -473,23 +473,23 @@ RESULTADO: **a) 8,75 · b) 5,22**
 
 ### Los detalles del enunciado
 
-- **«25,00 mL… 0,500 M de cloruro de trimetilamonio»**: 12,5 mmol de TMAH⁺, un **ácido débil**.
-- **«pKb = 4,13»**: pKa(TMAH⁺) = **9,87**.
+- **«25,00 mL… 0,500 M de cloruro de trimetilamonio»**: 12,5 mmol de (CH₃)₃NH⁺, un **ácido débil**.
+- **«pKb = 4,13»**: pKa((CH₃)₃NH⁺) = **9,87**.
 - **«NaOH 0,450 M»**: V_eq = 12,5/0,450 = **27,8 mL**.
 - **«d) pH 13»**: ¿cuánta NaOH tiene que sobrar para [OH⁻] = 0,1 M?
 
-**Datos:** 12,5 mmol TMAH⁺ · pKa 9,87 · NaOH 0,450 M. **Me piden:** V y pH de los cuatro puntos.
+**Datos:** 12,5 mmol (CH₃)₃NH⁺ · pKa 9,87 · NaOH 0,450 M. **Me piden:** V y pH de los cuatro puntos.
 
-**¿Qué pasa? Momento a momento:** TMAH⁺ solo → mitad → solo TMA (base) → sobra NaOH.
+**¿Qué pasa? Momento a momento:** (CH₃)₃NH⁺ solo → mitad → solo (CH₃)₃N (base) → sobra NaOH.
 
-**Reacción** TMAH⁺ + OH⁻ → TMA + H₂O
+**Reacción** (CH₃)₃NH⁺ + OH⁻ → (CH₃)₃N + H₂O
 
 **Lo que vamos a hacer:** Inicio (①). Mitad (②). Equivalencia (③). pH 13 (④).
 
 [[PLAN
-TMAH⁺ 0,500 M --[① √(Ka·c)]--> !5,09
+(CH₃)₃NH⁺ 0,500 M --[① √(Ka·c)]--> !5,09
 13,9 mL --[② pH = pKa]--> !9,87
-12,5 mmol TMA / 52,8 mL --[③ Kb]--> !11,62
+12,5 mmol (CH₃)₃N / 52,8 mL --[③ Kb]--> !11,62
 (0,450 V − 12,5)/(25 + V) = 0,1 --[④]--> !42,9 mL
 ]]
 
@@ -499,13 +499,13 @@ $$x = \sqrt{1{,}35\cdot10^{-10}\cdot0{,}500} = 8{,}2\cdot10^{-6}\ \text{M} \Righ
 
 **② 13,9 mL** (la mitad de 27,8)**:** pH = pKa = **9,87**.
 
-**③ 27,8 mL** ([TMA] = 12,5/52,8 = 0,237 M; Kb = 10⁻⁴·¹³ = 7,4·10⁻⁵)
+**③ 27,8 mL** ([(CH₃)₃N] = 12,5/52,8 = 0,237 M; Kb = 10⁻⁴·¹³ = 7,4·10⁻⁵)
 
 $$[\text{OH}^-] = \sqrt{7{,}4\cdot10^{-5}\cdot0{,}237} = 4{,}2\cdot10^{-3}\ \text{M} \Rightarrow \text{pOH} = 2{,}38 \quad \text{pH} = 11{,}62$$
 
-**④ pH 13** ([OH⁻] = 0,1 M de NaOH sobrante; la TMA apenas aporta)
+**④ pH 13** ([OH⁻] = 0,1 M de NaOH sobrante; la (CH₃)₃N apenas aporta)
 
-Lo planteo con palabras: si echo V mL de NaOH, entran 0,450·V mmol de OH⁻; 12,5 se gastan con el TMAH⁺ y **sobran 0,450·V − 12,5**, en un volumen de 25 + V mL. Quiero que eso dé 0,1 M (pH 13 → pOH 1 → [OH⁻] = 10⁻¹ = 0,1 M):
+Lo planteo con palabras: si echo V mL de NaOH, entran 0,450·V mmol de OH⁻; 12,5 se gastan con el (CH₃)₃NH⁺ y **sobran 0,450·V − 12,5**, en un volumen de 25 + V mL. Quiero que eso dé 0,1 M (pH 13 → pOH 1 → [OH⁻] = 10⁻¹ = 0,1 M):
 
 $$\dfrac{0{,}450\,V - 12{,}5}{25 + V} = 0{,}1 \Rightarrow 0{,}35\,V = 15 \Rightarrow V = 42{,}9\ \text{mL}$$
 
@@ -536,7 +536,7 @@ RESULTADO: **a) 5,09 · b) 9,87 con 13,9 mL · c) 11,62 con 27,8 mL · d) pH 13 
 - **Después:** la NaOH sobra; a pH 12 sobran 0,01 M de OH⁻.
 - **El error:** el del indicador de pH 12 cree que **todo** lo que echó reaccionó con acético.
 
-**Reacción** AcOH + OH⁻ → AcO⁻ + H₂O
+**Reacción** CH₃COOH + OH⁻ → CH₃COO⁻ + H₂O
 
 **Lo que vamos a hacer:** Concentración bien (①). V a pH 12 (②). Concentración mal (③). Diferencia (④).
 
@@ -675,18 +675,18 @@ RESULTADO: **a) 2,2 · b) 3,9 (3,95) · c) 8,0 · d) 11,4**
 - **«HCl 0,9310 M»**: V_eq = 50/0,9310 = **53,7 mL**.
 - **«25 mL»**: 23,3 mmol de H⁺ → tampón casi 1:1.
 
-**Datos:** 50 mmol Prop⁻ · pKa 4,86 · HCl 0,9310 M. **Me piden:** pH a 0, 25 mL, equivalencia y 60 mL.
+**Datos:** 50 mmol CH₃CH₂COO⁻ · pKa 4,86 · HCl 0,9310 M. **Me piden:** pH a 0, 25 mL, equivalencia y 60 mL.
 
 **¿Qué pasa? Momento a momento:** base sola → tampón → solo ácido propiónico (50 mmol en 153,7 mL) → sobra HCl.
 
-**Reacción** Prop⁻ + H₃O⁺ → HProp + H₂O
+**Reacción** CH₃CH₂COO⁻ + H₃O⁺ → CH₃CH₂COOH + H₂O
 
 **Lo que vamos a hacer:** Inicio (①). Tampón (②). Equivalencia (③). Exceso (④).
 
 [[PLAN
-Prop⁻ 0,500 M --[① Kb]--> !9,28
+CH₃CH₂COO⁻ 0,500 M --[① Kb]--> !9,28
 25 mL: 26,7 · 23,3 --[② H-H]--> !4,92
-53,7 mL: HProp 0,325 M --[③ √(Ka·c)]--> !2,67
+53,7 mL: CH₃CH₂COOH 0,325 M --[③ √(Ka·c)]--> !2,67
 60 mL: 5,86 mmol H⁺ / 160 mL --[④]--> !1,44
 ]]
 
@@ -694,9 +694,9 @@ Prop⁻ 0,500 M --[① Kb]--> !9,28
 
 $$[\text{OH}^-] = \sqrt{7{,}2\cdot10^{-10}\cdot0{,}500} = 1{,}9\cdot10^{-5}\ \text{M} \Rightarrow \text{pOH} = 4{,}72 \quad \text{pH} = 9{,}28$$
 
-**② 25 mL:** entran 25 · 0,9310 = 23,3 mmol de H₃O⁺ → quedan 50 − 23,3 = 26,7 de Prop⁻ (base) y se forman 23,3 de HProp (ácido) → 4,86 + log (26,7/23,3) = 4,86 + 0,06 = **4,92**.
+**② 25 mL:** entran 25 · 0,9310 = 23,3 mmol de H₃O⁺ → quedan 50 − 23,3 = 26,7 de CH₃CH₂COO⁻ (base) y se forman 23,3 de CH₃CH₂COOH (ácido) → 4,86 + log (26,7/23,3) = 4,86 + 0,06 = **4,92**.
 
-**③ Equivalencia** ([HProp] = 50/153,7 = 0,325 M; Ka = 1,38·10⁻⁵)
+**③ Equivalencia** ([CH₃CH₂COOH] = 50/153,7 = 0,325 M; Ka = 1,38·10⁻⁵)
 
 $$x = \sqrt{1{,}38\cdot10^{-5}\cdot0{,}325} = 2{,}12\cdot10^{-3}\ \text{M} \Rightarrow \text{pH} = 2{,}67$$
 
@@ -707,7 +707,7 @@ RESULTADO: **a) 9,28 (prof. 9,29) · b) 4,92 · c) 2,67 · d) 1,44**
 **Lo que tienes que llevarte:**
 - **Sal de ácido débil + HCl** = base débil valorada: equivalencia **ácida**.
 
-##### P10-65 · Convocatoria de diciembre, 10 de diciembre de 2012 (ej. 3) · Tris con HCl 0,250 M
+##### P10-65 · Convocatoria de diciembre, 10 de diciembre de 2012 (ej. 3) · (HOCH₂)₃CNH₂ con HCl 0,250 M
 
 [[SOL 27:69-178]]
 
@@ -715,22 +715,22 @@ RESULTADO: **a) 9,28 (prof. 9,29) · b) 4,92 · c) 2,67 · d) 1,44**
 
 ### Los detalles del enunciado
 
-- **«100 mL de Tris… 0,100 M»**: 10 mmol de base débil.
+- **«100 mL de (HOCH₂)₃CNH₂… 0,100 M»**: 10 mmol de base débil.
 - **«pKb = 8,1»**: ⚠️ (en este examen; en otros, 5,94). Kb = 7,9·10⁻⁹; pKa 5,9.
 - **«20,0 mL de HCl 0,250 M»**: 5 mmol: **justo la mitad** → pH = pKa. **«40 mL»**: 10 mmol: **equivalencia**.
 
-**Datos:** 10 mmol Tris · pKb 8,1 · HCl 0,250 M. **Me piden:** pH a 0, 20 y 40 mL.
+**Datos:** 10 mmol (HOCH₂)₃CNH₂ · pKb 8,1 · HCl 0,250 M. **Me piden:** pH a 0, 20 y 40 mL.
 
-**¿Qué pasa? Momento a momento:** Tris solo → mitad y mitad → solo TrisH⁺ (10 mmol en 140 mL).
+**¿Qué pasa? Momento a momento:** (HOCH₂)₃CNH₂ solo → mitad y mitad → solo (HOCH₂)₃CNH₃⁺ (10 mmol en 140 mL).
 
-**Reacción** Tris + H₃O⁺ → TrisH⁺ + H₂O
+**Reacción** (HOCH₂)₃CNH₂ + H₃O⁺ → (HOCH₂)₃CNH₃⁺ + H₂O
 
 **Lo que vamos a hacer:** Inicio (①). Mitad (②). Equivalencia (③).
 
 [[PLAN
-Tris 0,100 M --[① √(Kb·c)]--> !9,45
+(HOCH₂)₃CNH₂ 0,100 M --[① √(Kb·c)]--> !9,45
 20 mL --[② pH = pKa]--> !5,90
-40 mL: TrisH⁺ 0,0714 M --[③ √(Ka·c)]--> !3,52
+40 mL: (HOCH₂)₃CNH₃⁺ 0,0714 M --[③ √(Ka·c)]--> !3,52
 ]]
 
 **① Inicio**

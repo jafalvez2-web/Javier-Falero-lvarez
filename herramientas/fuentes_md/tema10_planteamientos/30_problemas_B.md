@@ -1,6 +1,6 @@
 ## Tipo B · Tampones hechos: mezclar un ácido débil y su base conjugada
 
-**Cómo reconocerlo:** te dan **dos disoluciones** que son **las dos formas de un mismo par** (acético y acetato, NH₃ y NH₄Cl, H₂PO₄⁻ y HPO₄²⁻, TEA y TEAH⁺…). Te piden el pH de cada una por separado (eso es tipo A), el de la **mezcla**, **qué volúmenes mezclar** para un pH, o las especies y la Π del tampón. A veces, al final, añaden **un poco** de HCl o NaOH (eso ya es la idea del tipo C).
+**Cómo reconocerlo:** te dan **dos disoluciones** que son **las dos formas de un mismo par** (acético y acetato, NH₃ y NH₄Cl, H₂PO₄⁻ y HPO₄²⁻, (CH₃CH₂)₃N y (CH₃CH₂)₃NH⁺…). Te piden el pH de cada una por separado (eso es tipo A), el de la **mezcla**, **qué volúmenes mezclar** para un pH, o las especies y la Π del tampón. A veces, al final, añaden **un poco** de HCl o NaOH (eso ya es la idea del tipo C).
 
 ### La teoría que necesitas para este tipo (explicada desde cero)
 
@@ -293,51 +293,51 @@ RESULTADO: **pH = 7,30; 0,250 M · camino 2: 357 mL de B + 27,7 mL de HCl 2,0 M 
 
 ### Los detalles del enunciado
 
-- **«trietilamina 0,230 M»**: (CH₃CH₂)₃N, una **base débil** como el NH₃ (TEA).
-- **«cloruro de trietilamonio 0,360 M»**: su sal: TEAH⁺Cl⁻ → TEAH⁺ es su **ácido conjugado** (ácido débil).
-- **«pKb = 3,22»**: de la TEA. Para el TEAH⁺: pKa = 14 − 3,22 = **10,78**.
-- **«qué volúmenes hay que mezclar para obtener 0,500 L de pH 10,00»**: dos incógnitas (V_TEA y V_TEAH⁺) y dos ecuaciones (el pH y V₁ + V₂ = 500 mL).
+- **«trietilamina 0,230 M»**: (CH₃CH₂)₃N, una **base débil** como el NH₃ ((CH₃CH₂)₃N).
+- **«cloruro de trietilamonio 0,360 M»**: su sal: (CH₃CH₂)₃NH⁺Cl⁻ → (CH₃CH₂)₃NH⁺ es su **ácido conjugado** (ácido débil).
+- **«pKb = 3,22»**: de la (CH₃CH₂)₃N. Para el (CH₃CH₂)₃NH⁺: pKa = 14 − 3,22 = **10,78**.
+- **«qué volúmenes hay que mezclar para obtener 0,500 L de pH 10,00»**: dos incógnitas (el volumen de (CH₃CH₂)₃N y el de (CH₃CH₂)₃NH⁺) y dos ecuaciones (el pH y V₁ + V₂ = 500 mL).
 
-**Datos:** TEA 0,230 M · TEAH⁺ 0,360 M · pKb = 3,22 · V = 500 mL · pH = 10,00. **Me piden:** pH de cada una y los volúmenes.
+**Datos:** (CH₃CH₂)₃N 0,230 M · (CH₃CH₂)₃NH⁺ 0,360 M · pKb = 3,22 · V = 500 mL · pH = 10,00. **Me piden:** pH de cada una y los volúmenes.
 
 **¿Qué pasa? Momento a momento:**
-- **TEA sola:** base débil (Kb = 6,0·10⁻⁴, bastante grande: segundo grado).
-- **TEAH⁺ solo:** ácido débil muy débil (Ka = 1,66·10⁻¹¹).
-- **Mezcla:** no reaccionan → tampón TEA/TEAH⁺ con pKa 10,78. Como quiero pH 10 (< pKa), necesito **más ácido** (TEAH⁺) que base.
+- **(CH₃CH₂)₃N sola:** base débil (Kb = 6,0·10⁻⁴, bastante grande: segundo grado).
+- **(CH₃CH₂)₃NH⁺ solo:** ácido débil muy débil (Ka = 1,66·10⁻¹¹).
+- **Mezcla:** no reaccionan → tampón (CH₃CH₂)₃N/(CH₃CH₂)₃NH⁺ con pKa 10,78. Como quiero pH 10 (< pKa), necesito **más ácido** ((CH₃CH₂)₃NH⁺) que base.
 
-**Lo que vamos a hacer:** pH de la TEA (①) y del TEAH⁺ (②). Cociente para pH 10 (③). Planteo y resuelvo los volúmenes (④).
+**Lo que vamos a hacer:** pH de la (CH₃CH₂)₃N (①) y del (CH₃CH₂)₃NH⁺ (②). Cociente para pH 10 (③). Planteo y resuelvo los volúmenes (④).
 
 [[PLAN
-TEA 0,230 M --[① x²/(0,230 − x) = Kb]--> !pH 12,06
-TEAH⁺ 0,360 M --[② x = √(Ka·c), Ka = Kw/Kb]--> !pH 5,61
-pH 10 --[③ 10^(10 − 10,78)]--> TEA/TEAH⁺ = 0,166 --[④ 0,230·V₁ = 0,166·0,360·V₂ ; V₁ + V₂ = 500]--> !volúmenes
+(CH₃CH₂)₃N 0,230 M --[① x²/(0,230 − x) = Kb]--> !pH 12,06
+(CH₃CH₂)₃NH⁺ 0,360 M --[② x = √(Ka·c), Ka = Kw/Kb]--> !pH 5,61
+pH 10 --[③ 10^(10 − 10,78)]--> (CH₃CH₂)₃N/(CH₃CH₂)₃NH⁺ = 0,166 --[④ 0,230·V₁ = 0,166·0,360·V₂ ; V₁ + V₂ = 500]--> !volúmenes
 ]]
 
-**① TEA** (Kb = 10⁻³·²² = 6,03·10⁻⁴; 100·Kb = 0,060, no es mucho menor que 0,230: segundo grado, como en el Paso 2 del Tipo A)
+**① (CH₃CH₂)₃N** (Kb = 10⁻³·²² = 6,03·10⁻⁴; 100·Kb = 0,060, no es mucho menor que 0,230: segundo grado, como en el Paso 2 del Tipo A)
 
 $$x = \dfrac{-6{,}03\cdot10^{-4} + \sqrt{(6{,}03\cdot10^{-4})^2 + 4\cdot6{,}03\cdot10^{-4}\cdot0{,}230}}{2} = 0{,}0115\ \text{M de OH}^- \Rightarrow \text{pOH} = 1{,}94 \quad \text{pH} = 12{,}06$$
 
-**② TEAH⁺** (Ka = 10⁻¹⁰·⁷⁸ = 1,66·10⁻¹¹; atajo)
+**② (CH₃CH₂)₃NH⁺** (Ka = 10⁻¹⁰·⁷⁸ = 1,66·10⁻¹¹; atajo)
 
 $$x = \sqrt{1{,}66\cdot10^{-11}\cdot0{,}360} = 2{,}44\cdot 10^{-6}\ \text{M} \quad\Rightarrow\quad \text{pH} = 5{,}61$$
 
-**③ El cociente para pH 10** (base = TEA, ácido = TEAH⁺)
+**③ El cociente para pH 10** (base = (CH₃CH₂)₃N, ácido = (CH₃CH₂)₃NH⁺)
 
-$$\dfrac{n_{\text{TEA}}}{n_{\text{TEAH}^+}} = 10^{\,10{,}00 - 10{,}78} = 0{,}166$$
+$$\dfrac{n_{(\text{CH}_3\text{CH}_2)_3\text{N}}}{n_{(\text{CH}_3\text{CH}_2)_3\text{NH}^+}} = 10^{\,10{,}00 - 10{,}78} = 0{,}166$$
 
-**④ Los volúmenes** (V₁ = TEA, V₂ = TEAH⁺, en mL)
+**④ Los volúmenes** (V₁ = (CH₃CH₂)₃N, V₂ = (CH₃CH₂)₃NH⁺, en mL)
 
 Herramienta 3, paso a paso:
 1. La del pH: 0,230·V₁ / (0,360·V₂) = 0,166. Paso el 0,360·V₂ arriba multiplicando: 0,230·V₁ = 0,166 · 0,360·V₂ = 0,0598·V₂.
 2. Divido entre 0,230: V₁ = (0,0598/0,230)·V₂ = **0,260·V₂**.
 3. La del volumen: V₁ + V₂ = 500 → 0,260·V₂ + 1·V₂ = **1,260·V₂** = 500 → V₂ = 500/1,260 = **397 mL**.
 4. V₁ = 500 − 397 = **103 mL**.
-5. **Comprobación:** 0,230 · 103 = 23,7 mmol de TEA; 0,360 · 397 = 142,9 mmol de TEAH⁺ → pH = 10,78 + log (23,7/142,9) = 10,78 − 0,78 = 10,00 ✓
+5. **Comprobación:** 0,230 · 103 = 23,7 mmol de (CH₃CH₂)₃N; 0,360 · 397 = 142,9 mmol de (CH₃CH₂)₃NH⁺ → pH = 10,78 + log (23,7/142,9) = 10,78 − 0,78 = 10,00 ✓
 
-RESULTADO: **pH(TEA) = 12,06 · pH(TEAH⁺) = 5,61 · 103 mL de TEA + 397 mL de TEAH⁺**
+RESULTADO: **pH((CH₃CH₂)₃N) = 12,06 · pH((CH₃CH₂)₃NH⁺) = 5,61 · 103 mL de (CH₃CH₂)₃N + 397 mL de (CH₃CH₂)₃NH⁺**
 
 **Lo que tienes que llevarte:**
-- **Base débil: el pKa del tampón es 14 − pKb.** Con él, la base (TEA) va **arriba** del log.
+- **Base débil: el pKa del tampón es 14 − pKb.** Con él, la base ((CH₃CH₂)₃N) va **arriba** del log.
 - **Volúmenes:** ecuación del pH + ecuación del volumen total.
 
 ##### P10-13 · 3ª convocatoria, 3 de diciembre de 2018 (ej. 5) · Ácido succínico, hidrogenosuccinato y su mezcla
@@ -348,20 +348,20 @@ RESULTADO: **pH(TEA) = 12,06 · pH(TEAH⁺) = 5,61 · 103 mL de TEA + 397 mL de 
 
 ### Los detalles del enunciado
 
-- **«ácido succínico (butanodioico), pKa1 = 4,2, pKa2 = 5,6, 0,500 M»**: diprótico H₂S. Solo con Ka1 para el pH (tipo A).
-- **«hidrogenosuccinato sódico 0,300 M»**: NaHS → HS⁻, **anfótero**.
-- **«se mezclan 300 mL de la primera y 500 mL de la segunda»**: 150 mmol de H₂S + 150 mmol de HS⁻: **par del 1.er H** → pKa1.
+- **«ácido succínico (butanodioico), pKa1 = 4,2, pKa2 = 5,6, 0,500 M»**: diprótico H₂C₄H₄O₄. Solo con Ka1 para el pH (tipo A).
+- **«hidrogenosuccinato sódico 0,300 M»**: NaHC₄H₄O₄ → HC₄H₄O₄⁻, **anfótero**.
+- **«se mezclan 300 mL de la primera y 500 mL de la segunda»**: 150 mmol de H₂C₄H₄O₄ + 150 mmol de HC₄H₄O₄⁻: **par del 1.er H** → pKa1.
 
-**Datos:** 0,500 M H₂S · 0,300 M HS⁻ · 300 + 500 mL · pKa1 = 4,2 · pKa2 = 5,6. **Me piden:** los tres pH.
+**Datos:** 0,500 M H₂C₄H₄O₄ · 0,300 M HC₄H₄O₄⁻ · 300 + 500 mL · pKa1 = 4,2 · pKa2 = 5,6. **Me piden:** los tres pH.
 
-**¿Qué pasa? Momento a momento:** el ácido solo suelta un poco de H⁺ (Ka1); el HS⁻ solo, anfótero; juntos, **mitad y mitad** de un par → pH = pKa1.
+**¿Qué pasa? Momento a momento:** el ácido solo suelta un poco de H⁺ (Ka1); el HC₄H₄O₄⁻ solo, anfótero; juntos, **mitad y mitad** de un par → pH = pKa1.
 
 **Lo que vamos a hacer:** Ácido débil con Ka1 (①). Anfótero (②). mmol y H-H (③).
 
 [[PLAN
-H₂S 0,500 M --[① x = √(Ka1·c)]--> !pH 2,3
-HS⁻ --[② (pKa1 + pKa2)/2]--> !pH 4,9
-150 mmol H₂S + 150 mmol HS⁻ --[③ H-H con pKa1]--> !pH mezcla
+H₂C₄H₄O₄ 0,500 M --[① x = √(Ka1·c)]--> !pH 2,3
+HC₄H₄O₄⁻ --[② (pKa1 + pKa2)/2]--> !pH 4,9
+150 mmol H₂C₄H₄O₄ + 150 mmol HC₄H₄O₄⁻ --[③ H-H con pKa1]--> !pH mezcla
 ]]
 
 **① Ácido succínico** (Ka1 = 10⁻⁴·² = 6,3·10⁻⁵; atajo)
@@ -372,11 +372,11 @@ $$x = \sqrt{6{,}3\cdot10^{-5}\cdot0{,}500} = 5{,}6\cdot10^{-3}\ \text{M} \quad\R
 
 $$\text{pH} = \dfrac{4{,}2 + 5{,}6}{2} = 4{,}9$$
 
-**③ Mezcla:** 300 · 0,500 = 150 mmol de H₂S (ácido) y 500 · 0,300 = 150 mmol de HS⁻ (base)
+**③ Mezcla:** 300 · 0,500 = 150 mmol de H₂C₄H₄O₄ (ácido) y 500 · 0,300 = 150 mmol de HC₄H₄O₄⁻ (base)
 
 $$\text{pH} = 4{,}2 + \log\dfrac{150}{150} = 4{,}2$$
 
-RESULTADO: **pH(H₂Succ) = 2,3 · pH(HSucc⁻) = 4,9 · pH(mezcla) = 4,2**
+RESULTADO: **pH(H₂C₄H₄O₄) = 2,3 · pH(HC₄H₄O₄⁻) = 4,9 · pH(mezcla) = 4,2**
 
 **Lo que tienes que llevarte:**
 - **H₂A + HA⁻ → pKa1; HA⁻ + A²⁻ → pKa2.** Mitad y mitad → pH = pKa.
@@ -432,23 +432,23 @@ RESULTADO: **0,670 L de KH₂PO₄ 0,250 M + 0,330 L de K₂HPO₄ 0,320 M**
 - **«ácido acético 0,150 M»**: ácido débil, pKa 4,76.
 - **«acetato de sodio al 5,00 % (p/v)»**: 5,00 g en 100 mL → 50,0 g/L → /82,034 = **0,610 M**.
 - **«pH de cada disolución»**: tipo A (ácido débil; base débil con Kb = Kw/Ka).
-- **«mezclar 60,0 mL de la primera con 40,0 mL de la segunda»**: 9,0 mmol AcOH + 24,4 mmol AcO⁻: tampón.
+- **«mezclar 60,0 mL de la primera con 40,0 mL de la segunda»**: 9,0 mmol CH₃COOH + 24,4 mmol CH₃COO⁻: tampón.
 - **«¿Cuántos mL de HCl 1,000 M… para llegar a pH 5,0?»**: el HCl (fuerte) reacciona **del todo** con el acetato y fabrica acético: **baja** el pH de 5,19 a 5,0.
 
-**Datos:** AcOH 0,150 M · AcONa 0,610 M · 60,0 + 40,0 mL · pKa 4,76 · HCl 1,000 M. **Me piden:** 3 pH y los mL de HCl.
+**Datos:** CH₃COOH 0,150 M · CH₃COONa 0,610 M · 60,0 + 40,0 mL · pKa 4,76 · HCl 1,000 M. **Me piden:** 3 pH y los mL de HCl.
 
 **¿Qué pasa? Momento a momento:**
 - **Momento 1:** la mezcla, tampón con 9,0 mmol de ácido y 24,4 de base → pH 5,19.
-- **Momento 2:** echo y mmol de HCl: AcO⁻ + H₃O⁺ → AcOH + H₂O, **del todo**.
-- **Momento 3:** quedan 24,4 − y de AcO⁻ y 9,0 + y de AcOH, con pH 5,0.
+- **Momento 2:** echo y mmol de HCl: CH₃COO⁻ + H₃O⁺ → CH₃COOH + H₂O, **del todo**.
+- **Momento 3:** quedan 24,4 − y de CH₃COO⁻ y 9,0 + y de CH₃COOH, con pH 5,0.
 
 **Reacción** CH₃COO⁻ + H₃O⁺ → CH₃COOH + H₂O
 
 **Lo que vamos a hacer:** pH del acético (①) y del acetato (②). mmol y H-H de la mezcla (③). Tabla con el HCl y H-H con pH 5,0 para sacar y (④).
 
 [[PLAN
-AcOH 0,150 M --[① √(Ka·c)]--> !pH 2,79
-AcO⁻ 0,610 M --[② √(Kb·c), Kb = Kw/Ka]--> !pH 9,27
+CH₃COOH 0,150 M --[① √(Ka·c)]--> !pH 2,79
+CH₃COO⁻ 0,610 M --[② √(Kb·c), Kb = Kw/Ka]--> !pH 9,27
 9,0 + 24,4 mmol --[③ H-H]--> !pH 5,19 --[④ + y mmol HCl: (24,4 − y)/(9,0 + y) = 10^0,24]--> !mL de HCl
 ]]
 
@@ -462,13 +462,13 @@ $$x = \sqrt{5{,}75\cdot10^{-10}\cdot0{,}610} = 1{,}87\cdot10^{-5}\ \text{M de OH
 
 (El profesor da 9,24; la diferencia es de redondeo ⚠️. Con estos datos sale 9,27.)
 
-**③ La mezcla:** 60,0 · 0,150 = 9,0 mmol de AcOH; 40,0 · 0,610 = 24,4 mmol de AcO⁻
+**③ La mezcla:** 60,0 · 0,150 = 9,0 mmol de CH₃COOH; 40,0 · 0,610 = 24,4 mmol de CH₃COO⁻
 
 $$\text{pH} = 4{,}76 + \log\dfrac{24{,}4}{9{,}0} = 4{,}76 + 0{,}43 = 5{,}19$$
 
 **④ El HCl** (momento 2 y 3)
 
-| | AcO⁻ | H₃O⁺ | AcOH |
+| | CH₃COO⁻ | H₃O⁺ | CH₃COOH |
 |---|---|---|---|
 | Antes (mmol) | 24,4 | y | 9,0 |
 | **Después** | **24,4 − y** | **0** | **9,0 + y** |
@@ -479,11 +479,11 @@ Henderson-Hasselbalch con lo que queda, y despejo y paso a paso:
 3. Paso el (9,0 + y) arriba multiplicando: 24,4 − y = 1,738·(9,0 + y) = 15,64 + 1,738·y.
 4. Las y a un lado y los números al otro: 24,4 − 15,64 = 1,738·y + y → 8,76 = **2,738·y**.
 5. y = 8,76/2,738 = **3,20 mmol**.
-6. **Comprobación:** quedan 24,4 − 3,20 = 21,2 de AcO⁻ y 9,0 + 3,20 = 12,2 de AcOH → 4,76 + log (21,2/12,2) = 4,76 + 0,24 = 5,00 ✓
+6. **Comprobación:** quedan 24,4 − 3,20 = 21,2 de CH₃COO⁻ y 9,0 + 3,20 = 12,2 de CH₃COOH → 4,76 + log (21,2/12,2) = 4,76 + 0,24 = 5,00 ✓
 
 Con HCl 1,000 M (1 mmol en cada mL): **3,20 mL**.
 
-RESULTADO: **pH(AcOH) = 2,79 · pH(AcONa) = 9,27 (prof. 9,24) · pH(mezcla) = 5,19 · 3,20 mL de HCl 1,000 M**
+RESULTADO: **pH(CH₃COOH) = 2,79 · pH(CH₃COONa) = 9,27 (prof. 9,24) · pH(mezcla) = 5,19 · 3,20 mL de HCl 1,000 M**
 
 **Lo que tienes que llevarte:**
 - **El HCl que echas a un tampón fabrica ácido débil** (A⁻ + H₃O⁺ → HA): resta de la base y suma al ácido.
@@ -507,12 +507,12 @@ RESULTADO: **pH(AcOH) = 2,79 · pH(AcONa) = 9,27 (prof. 9,24) · pH(mezcla) = 5,
 
 [[IMG img/t10_Q_tampon.svg 100%]]
 
-**Con el tampón del P10-15 que acabas de hacer** (9,0 mmol de AcOH + 24,4 de AcO⁻ en 100 mL, pH 5,19):
+**Con el tampón del P10-15 que acabas de hacer** (9,0 mmol de CH₃COOH + 24,4 de CH₃COO⁻ en 100 mL, pH 5,19):
 
 | Echo… | En 100 mL de agua | En el tampón del P10-15 |
 |---|---|---|
-| 1 mmol de HCl | nadie se lo come → [H₃O⁺] = 1/100 = 0,01 M → **pH 2,00** (baja 5) | AcO⁻ + H₃O⁺ → AcOH: 10,0 AcOH y 23,4 AcO⁻ → 4,76 + log (23,4/10,0) = **pH 5,13** (baja 0,06) |
-| 1 mmol de NaOH | [OH⁻] = 0,01 M → pOH 2 → **pH 12,00** (sube 5) | AcOH + OH⁻ → AcO⁻: 8,0 AcOH y 25,4 AcO⁻ → 4,76 + log (25,4/8,0) = **pH 5,26** (sube 0,07) |
+| 1 mmol de HCl | nadie se lo come → [H₃O⁺] = 1/100 = 0,01 M → **pH 2,00** (baja 5) | CH₃COO⁻ + H₃O⁺ → CH₃COOH: 10,0 CH₃COOH y 23,4 CH₃COO⁻ → 4,76 + log (23,4/10,0) = **pH 5,13** (baja 0,06) |
+| 1 mmol de NaOH | [OH⁻] = 0,01 M → pOH 2 → **pH 12,00** (sube 5) | CH₃COOH + OH⁻ → CH₃COO⁻: 8,0 CH₃COOH y 25,4 CH₃COO⁻ → 4,76 + log (25,4/8,0) = **pH 5,26** (sube 0,07) |
 
 > **Respuesta modelo (apréndetela así):** un tampón contiene a la vez un **ácido débil (HA) y su base conjugada (A⁻)** en cantidades parecidas (diap. 24). Si se añade un ácido, la base conjugada lo neutraliza: **A⁻ + H₃O⁺ → HA + H₂O**. Si se añade una base, el ácido débil la neutraliza: **HA + OH⁻ → A⁻ + H₂O** (diap. 28). Así el H₃O⁺ o el OH⁻ añadidos no quedan libres: solo cambia ligeramente el cociente [A⁻]/[HA] y, por Henderson-Hasselbalch, **pH = pKa + log([A⁻]/[HA])**, el pH varía muy poco. Funciona mientras el cociente esté entre 0,1 y 10 (pKa ± 1) y no se gaste una de las dos formas.
 
@@ -536,16 +536,16 @@ RESULTADO: **pH(AcOH) = 2,79 · pH(AcONa) = 9,27 (prof. 9,24) · pH(mezcla) = 5,
 
 [[IMG img/t10_Q_amonio.svg 100%]]
 
-**Las tres preguntas son la misma situación:** en el vaso hay **un ácido débil y una base débil que NO son pareja** (NH₄⁺ y AcO⁻; o PyH⁺ y AcO⁻). Es lo del P10-9 del Tipo A (sales que hidrolizan), pero con un ion ácido y otro básico a la vez. La pongo aquí, y no en el Tipo A, porque para contestarla hace falta saber **qué es un tampón y cómo funciona**, que acabas de ver.
+**Las tres preguntas son la misma situación:** en el vaso hay **un ácido débil y una base débil que NO son pareja** (NH₄⁺ y CH₃COO⁻; o C₅H₅NH⁺ y CH₃COO⁻). Es lo del P10-9 del Tipo A (sales que hidrolizan), pero con un ion ácido y otro básico a la vez. La pongo aquí, y no en el Tipo A, porque para contestarla hace falta saber **qué es un tampón y cómo funciona**, que acabas de ver.
 
 **Míralo en el dibujo** (acetato de amonio, 10 mmol de cada ion):
-1. **Solo:** el NH₄⁺ tira el pH hacia abajo y el AcO⁻ hacia arriba. Con los mismos moles, el pH queda **a mitad de camino** entre los dos pKa: (4,74 + 9,26)/2 = **7,0** (como un anfótero ⚠️).
-2. **Si echo 1 mmol de HCl:** se lo come el **AcO⁻** (AcO⁻ + H₃O⁺ → AcOH). Pero queda 9 AcO⁻ frente a 1 AcOH: pH ≈ 4,74 + log 9 ≈ **5,7**.
+1. **Solo:** el NH₄⁺ tira el pH hacia abajo y el CH₃COO⁻ hacia arriba. Con los mismos moles, el pH queda **a mitad de camino** entre los dos pKa: (4,74 + 9,26)/2 = **7,0** (como un anfótero ⚠️).
+2. **Si echo 1 mmol de HCl:** se lo come el **CH₃COO⁻** (CH₃COO⁻ + H₃O⁺ → CH₃COOH). Pero queda 9 CH₃COO⁻ frente a 1 CH₃COOH: pH ≈ 4,74 + log 9 ≈ **5,7**.
 3. **Si echo 1 mmol de NaOH:** se lo come el **NH₄⁺** (NH₄⁺ + OH⁻ → NH₃): pH ≈ 9,26 + log (1/9) ≈ **8,3**.
 
 **Respuestas:**
-- **T10-6.3 (V/F) y T10-6.11:** **verdadero / sí**: tiene «esponja» para el ácido (AcO⁻) y para la base (NH₄⁺), y su pH no depende de la concentración. **El matiz:** su capacidad es **pequeña**, porque pH 7 está lejos de los pKa de los dos pares: con 1 mmol se mueve 1,3 unidades, cuando un acético/acetato 10 + 10 mmol solo se movería 0,09. ⚠️ (El PDF no trae la respuesta; razonado con las diapositivas.)
-- **T10-4.2 (acetato sódico + cloruro de piridinio, mismos moles):** pH ≈ **5,0**, la media de 4,74 y 14 − 8,75 = 5,25. El PyH⁺ y el AcO⁻ casi no reaccionan entre sí, porque sus pKa están muy cerca (4,74 y 5,25): ninguno «gana» claramente al pasarse el H⁺. ⚠️ (Con números: la K de PyH⁺ + AcO⁻ ⇌ Py + AcOH es Ka(PyH⁺)/Ka(AcOH) = 10⁻⁵·²⁵ / 10⁻⁴·⁷⁴ = 10^(4,74 − 5,25) ≈ 0,3, y sale de sumar las dos reacciones, como en el Paso 4 del Tipo A.) **Sí** regula, y aquí **mejor** que el acetato de amonio, porque 5,0 está cerca de los dos pKa. ⚠️ (Respuesta mía.)
+- **T10-6.3 (V/F) y T10-6.11:** **verdadero / sí**: tiene «esponja» para el ácido (CH₃COO⁻) y para la base (NH₄⁺), y su pH no depende de la concentración. **El matiz:** su capacidad es **pequeña**, porque pH 7 está lejos de los pKa de los dos pares: con 1 mmol se mueve 1,3 unidades, cuando un acético/acetato 10 + 10 mmol solo se movería 0,09. ⚠️ (El PDF no trae la respuesta; razonado con las diapositivas.)
+- **T10-4.2 (acetato sódico + cloruro de piridinio, mismos moles):** pH ≈ **5,0**, la media de 4,74 y 14 − 8,75 = 5,25. El C₅H₅NH⁺ y el CH₃COO⁻ casi no reaccionan entre sí, porque sus pKa están muy cerca (4,74 y 5,25): ninguno «gana» claramente al pasarse el H⁺. ⚠️ (Con números: la K de C₅H₅NH⁺ + CH₃COO⁻ ⇌ C₅H₅N + CH₃COOH es Ka(C₅H₅NH⁺)/Ka(CH₃COOH) = 10⁻⁵·²⁵ / 10⁻⁴·⁷⁴ = 10^(4,74 − 5,25) ≈ 0,3, y sale de sumar las dos reacciones, como en el Paso 4 del Tipo A.) **Sí** regula, y aquí **mejor** que el acetato de amonio, porque 5,0 está cerca de los dos pKa. ⚠️ (Respuesta mía.)
 
 ##### P10-16 · Segundo parcial, 11 de enero de 2016 (ej. 2) · Fórmico + formiato: pH, presión osmótica y NaOH para pH 4
 
@@ -859,28 +859,29 @@ RESULTADO: **pH = 12,20 · [H₂PO₄⁻] = 1,53·10⁻⁶ M · [H₃PO₄] = 1,
 **¿Qué pasa? Momento a momento:**
 - **Momento 1:** elijo acético/acetato.
 - **Momento 2:** mezclo en la proporción de pH 5.
-- **Momento 3:** echo NaOH: AcOH + OH⁻ → AcO⁻ + H₂O. Cuando el acetato es 10 veces el acético, se acabó el tampón.
+- **Momento 3:** echo NaOH: CH₃COOH + OH⁻ → CH₃COO⁻ + H₂O. Cuando el acetato es 10 veces el acético, se acabó el tampón.
 
 **Lo que vamos a hacer:** Elijo el par (①). Cociente y volúmenes (②). Tabla con la NaOH hasta cociente 10 (③) y a mg (④).
 
 [[PLAN
-pH 5 --[① pKa más cerca]--> acético 4,74 --[② 10^0,26 = 1,82 ; V₁ + V₂ = 500]--> !177 mL AcOH + 323 mL AcONa
-26,6 mmol AcOH + 48,4 mmol AcO⁻ --[③ (48,4 + y)/(26,6 − y) = 10]--> y = 19,8 mmol --[④ × 40,00]--> !mg de NaOH
+pH 5 --[① pKa más cerca]--> acético 4,74 --[② 10^0,26 = 1,82 ; V₁ + V₂ = 500]--> !177 mL CH₃COOH + 323 mL CH₃COONa
+26,6 mmol CH₃COOH + 48,4 mmol CH₃COO⁻ --[③ (48,4 + y)/(26,6 − y) = 10]--> y = 19,8 mmol --[④ × 40,00]--> !mg de NaOH
 ]]
 
 **① El par:** acético/acetato (pKa 4,74, a 0,26 de 5).
 
 **② Los volúmenes** (base = acetato, ácido = acético; misma concentración, así que el cociente de mmol es el de volúmenes)
 
-1. V_AcONa / V_AcOH = 10^(5,00 − 4,74) = 10⁰·²⁶ = 1,82 → **V_AcONa = 1,82·V_AcOH**.
-2. V_AcOH + V_AcONa = 500 → V_AcOH + 1,82·V_AcOH = **2,82·V_AcOH** = 500 → V_AcOH = 500/2,82 = **177 mL**.
-3. V_AcONa = 500 − 177 = **323 mL**.
+(Llamo V₁ al volumen de CH₃COOH y V₂ al de CH₃COONa.)
+1. V₂ / V₁ = 10^(5,00 − 4,74) = 10⁰·²⁶ = 1,82 → **V₂ = 1,82·V₁**.
+2. V₁ + V₂ = 500 → V₁ + 1,82·V₁ = **2,82·V₁** = 500 → V₁ = 500/2,82 = **177 mL** de CH₃COOH.
+3. V₂ = 500 − 177 = **323 mL** de CH₃COONa.
 
-Eso es 177 · 0,150 = 26,6 mmol de AcOH y 323 · 0,150 = 48,4 mmol de AcO⁻ (comprobación: 4,74 + log (48,4/26,6) = 4,74 + 0,26 = 5,00 ✓).
+Eso es 177 · 0,150 = 26,6 mmol de CH₃COOH y 323 · 0,150 = 48,4 mmol de CH₃COO⁻ (comprobación: 4,74 + log (48,4/26,6) = 4,74 + 0,26 = 5,00 ✓).
 
 **③ Hasta dónde aguanta** (y mmol de NaOH)
 
-La NaOH se come acético y fabrica acetato (AcOH + OH⁻ → AcO⁻): el ácido baja a 26,6 − y y la base sube a 48,4 + y. Se acaba el tampón cuando base/ácido = 10:
+La NaOH se come acético y fabrica acetato (CH₃COOH + OH⁻ → CH₃COO⁻): el ácido baja a 26,6 − y y la base sube a 48,4 + y. Se acaba el tampón cuando base/ácido = 10:
 1. (48,4 + y)/(26,6 − y) = 10 → paso el (26,6 − y) arriba: 48,4 + y = 10·(26,6 − y) = 266 − 10·y.
 2. Las y a un lado: y + 10·y = 266 − 48,4 → **11·y = 217,6**.
 3. y = 217,6/11 = **19,8 mmol**. Comprobación: 68,2/6,8 = 10,0 ✓
@@ -901,7 +902,7 @@ RESULTADO: **a) 177 mL de ácido acético + 323 mL de acetato sódico · b) 792 
 
 [[IMG img/t10_Q_capacidad.svg 100%]]
 
-**Es justo lo que has calculado en el P10-22 b.** El tampón de pH 5,00 (26,6 AcOH + 48,4 AcO⁻) aguanta NaOH hasta que el cociente llega a 10: 19,8 mmol (792 mg). En ese momento pH = 5,74 = pKa + 1.
+**Es justo lo que has calculado en el P10-22 b.** El tampón de pH 5,00 (26,6 CH₃COOH + 48,4 CH₃COO⁻) aguanta NaOH hasta que el cociente llega a 10: 19,8 mmol (792 mg). En ese momento pH = 5,74 = pKa + 1.
 
 **Respuesta** (diap. 29):
 - **Intervalo de regulación:** el rango de pH en el que el tampón neutraliza ácidos y bases manteniendo el pH casi constante: **pKa − 1 < pH < pKa + 1** (cociente base/ácido entre 0,1 y 10). En el P10-22: **3,74 a 5,74**.

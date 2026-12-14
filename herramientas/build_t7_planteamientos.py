@@ -134,7 +134,7 @@ def _caja_reac(items):
 def reacciones(text):
     """Saca las reacciones de los párrafos y las pone en recuadros, una por línea."""
     out = []
-    lab = re.compile(r'^(\*\*(?:Reacci[oó]n(?:es)?(?: redox)?|Neutra|Reacción neutra)\*\*(?:\s*\([^)]*(?:\([^)]*\)[^)]*)*\))?:?|\*\*(?:Reacci[oó]n(?:es)?(?: redox)?|Neutra)[^*]*:\*\*)\s*(.*)$')
+    lab = re.compile(r'^(\*\*(?:Reacci[oó]n(?:es)?(?: redox)?|Neutra|Reacción neutra)\*\*(?:\s*\([^)]*(?:\([^)]*\)[^)]*)*\)(?![₀-₉]))?:?|\*\*(?:Reacci[oó]n(?:es)?(?: redox)?|Neutra)[^*]*:\*\*)\s*(.*)$')
     for line in text.split('\n'):
         s = line.rstrip()
         m = lab.match(s)
@@ -370,7 +370,7 @@ def subindices(text):
         t = trozos[k]
         t = re.sub(r'Δ([HT])(sol|vap|[abcef])\b', r'Δ\1<sub>\2</sub>', t)
         # «Te» a principio de frase es el pronombre («Te piden…»), no la temperatura de ebullición
-        t = re.sub(r'(^|[.!?:)»]\s+|\n|)\bT(eb|e|f)\b(?=(\s+[a-záéíóúñ])?)',
+        t = re.sub(r'(^|[.!?:)»]\s+|\n|[-*]\s+|)\bT(eb|e|f)\b(?=(\s+[a-záéíóúñ])?)',
                    lambda m: m.group(0) if (m.group(2) == 'e' and m.group(3) and (m.start() == 0 or m.group(1))) else f'{m.group(1)}T<sub>{m.group(2)}</sub>', t)
         t = re.sub(r'\b(p?)K(ps|sp|[fecpabD])\b', r'\1K<sub>\2</sub>', t)
         trozos[k] = t

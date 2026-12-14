@@ -48,6 +48,29 @@ En ácido-base **todo** se entiende si te imaginas **el vaso con los iones dentr
    - **Resolución** flecha a flecha (①, ②…), cada paso diciendo **qué estoy haciendo y por qué**.
    - **Resultado** y **lo que tienes que llevarte**.
 
+### Las fórmulas van siempre completas (y qué abreviaturas usa el profesor)
+
+En este documento cada sustancia va con su **fórmula completa**: nada de «HOx» o «TEA». Pero en los **recortes del profesor** (los enunciados y las soluciones) verás abreviaturas. Esta es la traducción:
+
+| Nombre | En el recorte del profesor | Aquí (fórmula completa) | Su pareja (la que tiene un H más o uno menos) |
+|---|---|---|---|
+| ácido acético / acetato | AcOH / AcO⁻, HAc | CH₃COOH | CH₃COO⁻ |
+| ácido fórmico / formiato | HCOOH | HCOOH | HCOO⁻ |
+| ácido benzoico / benzoato | BzOH / BzO⁻ | C₆H₅COOH | C₆H₅COO⁻ |
+| ácido propiónico / propionato | HProp / Prop⁻ | CH₃CH₂COOH | CH₃CH₂COO⁻ |
+| ácido bromoacético | — | BrCH₂COOH | BrCH₂COO⁻ |
+| ácido oxálico (HOOC-COOH) | H₂Ox | H₂C₂O₄ | HC₂O₄⁻ → C₂O₄²⁻ |
+| ácido succínico (HOOC-CH₂-CH₂-COOH) | H₂Succ | H₂C₄H₄O₄ | HC₄H₄O₄⁻ → C₄H₄O₄²⁻ |
+| ácido cítrico | CitH₃, H₃Cit | H₃C₆H₅O₇ | H₂C₆H₅O₇⁻ → HC₆H₅O₇²⁻ → C₆H₅O₇³⁻ |
+| trietilamina | TEA, Et₃N | (CH₃CH₂)₃N | (CH₃CH₂)₃NH⁺ (trietilamonio) |
+| trimetilamina | TMA | (CH₃)₃N | (CH₃)₃NH⁺ (trimetilamonio) |
+| Tris | TRIS, Tris base | (HOCH₂)₃CNH₂ | (HOCH₂)₃CNH₃⁺ (su sal: (HOCH₂)₃CNH₃Cl, «TRISH-Cl») |
+| piridina | Py | C₅H₅N | C₅H₅NH⁺ (piridinio) |
+
+**Truco para leerlas:** en los ácidos orgánicos, el H que se suelta es el del **COOH** (el último H de la fórmula): CH₃COOH → CH₃COO⁻. En las aminas (las que tienen N), el H⁺ que se coge se pega al **N**: (CH₃)₃N → (CH₃)₃NH⁺.
+
+Las letras **HA, A⁻, H₂A, HA⁻, A²⁻** sí se quedan, pero solo cuando hablo de un ácido **cualquiera** (en la teoría, como en las diapositivas), nunca para un ácido concreto.
+
 ## Índice del tema y recuento
 
 ### Dónde está cada trozo de teoría
@@ -114,7 +137,7 @@ $$x = \dfrac{-K_a + \sqrt{K_a^2 + 4\,K_a\,c}}{2}$$
 ### Polipróticos y anfóteros (diap. 17-18)
 
 - **Ka1 ≫ Ka2:** el pH lo da **solo la 1.ª Ka**. La especie A²⁻ del H₂A sale **[A²⁻] = Ka2**.
-- **Anfótero** (HCO₃⁻, H₂PO₄⁻, HPO₄²⁻, HSO₃⁻, HOx⁻): **pH = (pKa1 + pKa2) / 2** (los dos pKa entre los que está). Sale en la diap. 38 («sal ácida»).
+- **Anfótero** (HCO₃⁻, H₂PO₄⁻, HPO₄²⁻, HSO₃⁻, HC₂O₄⁻): **pH = (pKa1 + pKa2) / 2** (los dos pKa entre los que está). Sale en la diap. 38 («sal ácida»).
 
 ### Sales (diap. 19-20)
 

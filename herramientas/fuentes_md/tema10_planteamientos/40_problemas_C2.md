@@ -1,4 +1,4 @@
-##### P10-38 · Segunda convocatoria, 13 de septiembre de 2019 (ej. 3) · TMA + HCl: 1 L de tampón de pH 10,5 y su Π
+##### P10-38 · Segunda convocatoria, 13 de septiembre de 2019 (ej. 3) · (CH₃)₃N + HCl: 1 L de tampón de pH 10,5 y su Π
 
 [[SOL 107:662-746 108:72-98]]
 
@@ -6,24 +6,24 @@
 
 ### Los detalles del enunciado
 
-- **«1,000 L… pH 10,5… únicamente… HCl 1,0 M y trimetilamina (TMA) 0,50 M»**: dos incógnitas, los dos volúmenes (V₁ de TMA y V₂ de HCl), y **dos ecuaciones**: V₁ + V₂ = 1000 mL y Henderson-Hasselbalch.
-- **«pKb 4,2»**: pKa(TMAH⁺) = 14 − 4,2 = **9,8**. 10,5 está a 0,7 del pKa: vale.
+- **«1,000 L… pH 10,5… únicamente… HCl 1,0 M y trimetilamina ((CH₃)₃N) 0,50 M»**: dos incógnitas, los dos volúmenes (V₁ de (CH₃)₃N y V₂ de HCl), y **dos ecuaciones**: V₁ + V₂ = 1000 mL y Henderson-Hasselbalch.
+- **«pKb 4,2»**: pKa((CH₃)₃NH⁺) = 14 − 4,2 = **9,8**. 10,5 está a 0,7 del pKa: vale.
 - **«volúmenes aditivos»**: el volumen final es la suma.
 
-**Datos:** TMA 0,50 M · HCl 1,0 M · pKa 9,8 · V total 1000 mL. **Me piden:** V₁, V₂ y Π.
+**Datos:** (CH₃)₃N 0,50 M · HCl 1,0 M · pKa 9,8 · V total 1000 mL. **Me piden:** V₁, V₂ y Π.
 
 **¿Qué pasa? Momento a momento:**
-- **Momento 1:** 0,50·V₁ mmol de TMA.
-- **Momento 2:** el HCl (1,0·V₂ mmol) convierte esa misma cantidad de TMA en TMAH⁺.
-- **Momento 3:** TMA = 0,50 V₁ − V₂ y TMAH⁺ = V₂, con pH 10,5.
+- **Momento 1:** 0,50·V₁ mmol de (CH₃)₃N.
+- **Momento 2:** el HCl (1,0·V₂ mmol) convierte esa misma cantidad de (CH₃)₃N en (CH₃)₃NH⁺.
+- **Momento 3:** (CH₃)₃N = 0,50 V₁ − V₂ y (CH₃)₃NH⁺ = V₂, con pH 10,5.
 
-**Reacción** TMA + H₃O⁺ → TMAH⁺ + H₂O
+**Reacción** (CH₃)₃N + H₃O⁺ → (CH₃)₃NH⁺ + H₂O
 
 **Lo que vamos a hacer:** H-H con los volúmenes (①). Junto con V₁ + V₂ = 1000 (②). Π (③).
 
 [[PLAN
 0,50 V₁ − V₂ · V₂ --[① cociente = 10^0,7 = 5,01]--> 0,50 V₁ = 6,01 V₂ --[② V₁ + V₂ = 1000]--> !V₁ = 923 mL · V₂ = 77 mL
-TMA + TMAH⁺ + Cl⁻ --[③ ÷ 1 L × R·T]--> !Π
+(CH₃)₃N + (CH₃)₃NH⁺ + Cl⁻ --[③ ÷ 1 L × R·T]--> !Π
 ]]
 
 **① H-H**
@@ -32,13 +32,13 @@ $$\dfrac{0{,}50\,V_1 - V_2}{V_2} = 10^{10{,}5-9{,}8} = 5{,}01 \Rightarrow 0{,}50
 
 Paso a paso (lo mismo que el molde 2, pero con volúmenes): paso el V₂ de abajo arriba multiplicando → 0,50·V₁ − V₂ = 5,01·V₂ → paso el −V₂ al otro lado sumando → 0,50·V₁ = 5,01·V₂ + V₂ = 6,01·V₂ → divido entre 0,50 → V₁ = 12,02·V₂.
 
-**② Volúmenes:** V₁ + V₂ = 1000 → 12,02·V₂ + V₂ = 13,02·V₂ = 1000 → **V₂ = 1000/13,02 = 76,8 mL** de HCl y **V₁ = 1000 − 76,8 = 923 mL** de TMA. Comprobación: TMA = 0,50 · 923 − 76,8 = 384,7 mmol; TMAH⁺ = 76,8 → 9,8 + log (384,7/76,8) = 9,8 + 0,70 = 10,5 ✓
+**② Volúmenes:** V₁ + V₂ = 1000 → 12,02·V₂ + V₂ = 13,02·V₂ = 1000 → **V₂ = 1000/13,02 = 76,8 mL** de HCl y **V₁ = 1000 − 76,8 = 923 mL** de (CH₃)₃N. Comprobación: (CH₃)₃N = 0,50 · 923 − 76,8 = 384,7 mmol; (CH₃)₃NH⁺ = 76,8 → 9,8 + log (384,7/76,8) = 9,8 + 0,70 = 10,5 ✓
 
-**③ Π:** TMA 461,6 − 76,8 = 384,8 · TMAH⁺ 76,8 · Cl⁻ 76,8 → 538,4 mmol en 1 L = 0,538 M (R = 0,08206 atm·L/(mol·K), la constante de los gases):
+**③ Π:** (CH₃)₃N 461,6 − 76,8 = 384,8 · (CH₃)₃NH⁺ 76,8 · Cl⁻ 76,8 → 538,4 mmol en 1 L = 0,538 M (R = 0,08206 atm·L/(mol·K), la constante de los gases):
 
 $$\Pi = 0{,}538\cdot0{,}08206\cdot298{,}15 = 13{,}2\ \text{atm}$$
 
-RESULTADO: **923 mL de TMA 0,50 M + 77 mL de HCl 1,0 M · Π = 13,2 atm**
+RESULTADO: **923 mL de (CH₃)₃N 0,50 M + 77 mL de HCl 1,0 M · Π = 13,2 atm**
 
 **Lo que tienes que llevarte:**
 - **Dos volúmenes desconocidos → dos ecuaciones**: la del volumen total y Henderson-Hasselbalch.
@@ -81,7 +81,7 @@ RESULTADO: **9,6 mL de HCl 10 M**
 **Lo que tienes que llevarte:**
 - Te dan **pKa1 y pKa2** del carbónico: con CO₃²⁻/HCO₃⁻ solo sirve **pKa2**. El pKa1 es de despiste.
 
-##### P10-40 · Segundo parcial, 17 de enero de 2019 (ej. 4) · TRISH-Cl + NaOH: 1 L de tampón 0,500 M a pH 7,79
+##### P10-40 · Segundo parcial, 17 de enero de 2019 (ej. 4) · (HOCH₂)₃CNH₃Cl + NaOH: 1 L de tampón 0,500 M a pH 7,79
 
 [[SOL 100:463-595]]
 
@@ -89,25 +89,25 @@ RESULTADO: **9,6 mL de HCl 10 M**
 
 ### Los detalles del enunciado
 
-- **«bote de su hidrocloruro (TRISH-Cl)»**: es la forma **ácida** del par (TRISH⁺). Para tener TRIS hay que echar **NaOH**.
-- **«concentración total en TRIS 0,500 M»** en 1 L: TRIS + TRISH⁺ = **500 mmol**. Todos salen del TRISH-Cl.
-- **«pKb de 5,91»**: pKa(TRISH⁺) = **8,09**.
+- **«bote de su hidrocloruro ((HOCH₂)₃CNH₃Cl)»**: es la forma **ácida** del par ((HOCH₂)₃CNH₃⁺). Para tener (HOCH₂)₃CNH₂ hay que echar **NaOH**.
+- **«concentración total en (HOCH₂)₃CNH₂ 0,500 M»** en 1 L: (HOCH₂)₃CNH₂ + (HOCH₂)₃CNH₃⁺ = **500 mmol**. Todos salen del (HOCH₂)₃CNH₃Cl.
+- **«pKb de 5,91»**: pKa((HOCH₂)₃CNH₃⁺) = **8,09**.
 
-**Datos:** 500 mmol TRISH-Cl (157,60 g/mol) · pKa 8,09 · NaOH 10 M. **Me piden:** cómo prepararlo.
+**Datos:** 500 mmol (HOCH₂)₃CNH₃Cl (157,60 g/mol) · pKa 8,09 · NaOH 10 M. **Me piden:** cómo prepararlo.
 
-**¿Qué pasa? Momento a momento:** peso 500 mmol de TRISH-Cl → la NaOH pasa una parte a TRIS → enraso a 1 L.
+**¿Qué pasa? Momento a momento:** peso 500 mmol de (HOCH₂)₃CNH₃Cl → la NaOH pasa una parte a (HOCH₂)₃CNH₂ → enraso a 1 L.
 
-**Reacción** TRISH⁺ + OH⁻ → TRIS + H₂O
+**Reacción** (HOCH₂)₃CNH₃⁺ + OH⁻ → (HOCH₂)₃CNH₂ + H₂O
 
-**Lo que vamos a hacer:** Gramos de TRISH-Cl (①). H-H con y (②). mL de NaOH (③).
+**Lo que vamos a hacer:** Gramos de (HOCH₂)₃CNH₃Cl (①). H-H con y (②). mL de NaOH (③).
 
 [[PLAN
-500 mmol --[① × 157,60]--> !78,8 g TRISH-Cl --[② y/(500 − y) = 10^−0,30]--> y = 167 mmol --[③ ÷ 10 M]--> !16,7 mL NaOH
+500 mmol --[① × 157,60]--> !78,8 g (HOCH₂)₃CNH₃Cl --[② y/(500 − y) = 10^−0,30]--> y = 167 mmol --[③ ÷ 10 M]--> !16,7 mL NaOH
 ]]
 
 **① Gramos:** 500 mmol · 157,60 = **78,8 g**.
 
-**② H-H** (base = TRIS = y)
+**② H-H** (base = (HOCH₂)₃CNH₂ = y)
 
 $$\dfrac{y}{500 - y} = 10^{7{,}79-8{,}09} = 0{,}501 \Rightarrow y = \dfrac{0{,}501\cdot500}{1{,}501} = 167\ \text{mmol}$$
 
@@ -115,13 +115,13 @@ $$\dfrac{y}{500 - y} = 10^{7{,}79-8{,}09} = 0{,}501 \Rightarrow y = \dfrac{0{,}5
 
 **③ NaOH:** 167 / 10 = **16,7 mL**.
 
-RESULTADO: **pesar 78,8 g de TRISH-Cl, añadir 16,7 mL de NaOH 10 M y enrasar a 1 L**
+RESULTADO: **pesar 78,8 g de (HOCH₂)₃CNH₃Cl, añadir 16,7 mL de NaOH 10 M y enrasar a 1 L**
 
 **Lo que tienes que llevarte:**
 - **Sal del ácido conjugado + NaOH**: el mismo truco que ácido débil + NaOH.
 - Te dan también HCl 10 M: **no se usa** (echarlo no fabricaría base).
 
-##### P10-41 · Segunda convocatoria, 4 de septiembre de 2018 (ej. 3) · pH 10,5 eligiendo entre HCOOH, TMA, NaOH y HCl
+##### P10-41 · Segunda convocatoria, 4 de septiembre de 2018 (ej. 3) · pH 10,5 eligiendo entre HCOOH, (CH₃)₃N, NaOH y HCl
 
 [[SOL 93:601-722]]
 
@@ -131,25 +131,25 @@ RESULTADO: **pesar 78,8 g de TRISH-Cl, añadir 16,7 mL de NaOH 10 M y enrasar a 
 
 - **«NaOH 1 M, HCl 1 M, HCOOH 0,50 M (pKa 3,75) y trimetilamina 0,50 M (pKb 4,2)»**: hay que **elegir**. Un tampón funciona a pH ≈ pKa ± 1.
 - HCOOH: pKa 3,75 → sirve entre 2,75 y 4,75. **No.**
-- TMA: pKa 14 − 4,2 = **9,8** → sirve entre 8,8 y 10,8. **Sí.** Y como solo tengo TMA (la base), el ácido conjugado lo fabrico con **HCl**.
+- (CH₃)₃N: pKa 14 − 4,2 = **9,8** → sirve entre 8,8 y 10,8. **Sí.** Y como solo tengo (CH₃)₃N (la base), el ácido conjugado lo fabrico con **HCl**.
 
 **Datos y cálculo:** idénticos al **P10-38**.
 
 **¿Qué pasa? Momento a momento:** igual que el P10-38.
 
-**Reacción** TMA + H₃O⁺ → TMAH⁺ + H₂O
+**Reacción** (CH₃)₃N + H₃O⁺ → (CH₃)₃NH⁺ + H₂O
 
 **Lo que vamos a hacer:** Elegir el par (①). Las cuentas del P10-38 (②).
 
 [[PLAN
-pH 10,5 --[① ¿qué pKa está cerca?]--> TMA (9,8) + HCl --[② como el P10-38]--> !923 mL TMA · 77 mL HCl · 13,2 atm
+pH 10,5 --[① ¿qué pKa está cerca?]--> (CH₃)₃N (9,8) + HCl --[② como el P10-38]--> !923 mL (CH₃)₃N · 77 mL HCl · 13,2 atm
 ]]
 
-**① Elegir:** pKa del fórmico 3,75 (lejísimos); pKa del TMAH⁺ 9,8 (a 0,7) → **TMA + HCl**.
+**① Elegir:** pKa del fórmico 3,75 (lejísimos); pKa del (CH₃)₃NH⁺ 9,8 (a 0,7) → **(CH₃)₃N + HCl**.
 
-**② Cuentas:** las del P10-38: 0,923 L de TMA 0,50 M + 0,077 L de HCl 1 M; Π = 13,2 atm.
+**② Cuentas:** las del P10-38: 0,923 L de (CH₃)₃N 0,50 M + 0,077 L de HCl 1 M; Π = 13,2 atm.
 
-RESULTADO: **0,923 L de TMA 0,50 M + 0,077 L de HCl 1 M · Π = 13,2 atm**
+RESULTADO: **0,923 L de (CH₃)₃N 0,50 M + 0,077 L de HCl 1 M · Π = 13,2 atm**
 
 **Lo que tienes que llevarte:**
 - **Para elegir el par: el pKa más cercano al pH que quieres** (diap. 27-28).
@@ -330,14 +330,14 @@ RESULTADO: **11,2 mL de NaOH 4,000 M · Π = 14,1 atm**
 
 ### Los detalles del enunciado
 
-- **«500 mL de benzoato de sodio al 1,00 % (p/v)»**: 1 g por cada 100 mL → 5,00 g → 5,00/144,11 = **34,7 mmol** de BzO⁻ (base).
-- **«HCl 0,200 M… pH 4,00»**, pKa 4,20: hay que fabricar BzOH. pH < pKa → más ácido que base.
+- **«500 mL de benzoato de sodio al 1,00 % (p/v)»**: 1 g por cada 100 mL → 5,00 g → 5,00/144,11 = **34,7 mmol** de C₆H₅COO⁻ (base).
+- **«HCl 0,200 M… pH 4,00»**, pKa 4,20: hay que fabricar C₆H₅COOH. pH < pKa → más ácido que base.
 
-**Datos:** 34,7 mmol BzO⁻ · pKa 4,20 · HCl 0,200 M. **Me piden:** mL de HCl.
+**Datos:** 34,7 mmol C₆H₅COO⁻ · pKa 4,20 · HCl 0,200 M. **Me piden:** mL de HCl.
 
 **¿Qué pasa? Momento a momento:** benzoato solo (básico) → el HCl fabrica ácido benzoico → tampón a 4,00.
 
-**Reacción** BzO⁻ + H₃O⁺ → BzOH + H₂O
+**Reacción** C₆H₅COO⁻ + H₃O⁺ → C₆H₅COOH + H₂O
 
 **Lo que vamos a hacer:** mmol (①). H-H con y (②). mL (③).
 
@@ -413,26 +413,26 @@ RESULTADO: **a) pH 5,34 (prof. 5,33) · b) 13,9 mL de NaOH 0,4951 M (prof. 13,7 
 
 - **«100 mL… pH 5,00 (pKa 4,74)»**: cociente base/ácido = 10^0,26 = **1,82**.
 - **a) «mezclar dos disoluciones… 0,150 M»**: método 1 (sin reacción). Como las dos son 0,150 M, el cociente de mmol = **cociente de volúmenes**.
-- **b) «partir de AcOH 0,150 M y añadir NaOH sólido… volumen constante»**: 15 mmol de AcOH; la NaOH fabrica acetato.
+- **b) «partir de CH₃COOH 0,150 M y añadir NaOH sólido… volumen constante»**: 15 mmol de CH₃COOH; la NaOH fabrica acetato.
 - **c) «presiones osmóticas de ambas»**: comparar.
 
 **Datos:** 0,150 M las dos · pKa 4,74 · 100 mL · M(NaOH) 40,00. **Me piden:** volúmenes, g de NaOH y Π.
 
 **¿Qué pasa? Momento a momento:**
-- **Método a:** mezclo V₁ de AcOH y V₂ de AcONa. No reaccionan.
-- **Método b:** 15 mmol de AcOH + y de NaOH → 15 − y de AcOH y y de AcO⁻ (+ y de Na⁺).
+- **Método a:** mezclo V₁ de CH₃COOH y V₂ de CH₃COONa. No reaccionan.
+- **Método b:** 15 mmol de CH₃COOH + y de NaOH → 15 − y de CH₃COOH y y de CH₃COO⁻ (+ y de Na⁺).
 
-**Reacción** AcOH + OH⁻ → AcO⁻ + H₂O
+**Reacción** CH₃COOH + OH⁻ → CH₃COO⁻ + H₂O
 
 **Lo que vamos a hacer:** Volúmenes (①). NaOH sólido (②). Π de los dos (③).
 
 [[PLAN
-V₂/V₁ = 1,82 · V₁ + V₂ = 100 --[① ]--> !35,5 mL AcOH · 64,5 mL AcONa
-15 mmol AcOH --[② y/(15 − y) = 1,82]--> y = 9,68 mmol --[× 40,00]--> !0,387 g
-AcOH 5,32 + AcO⁻ 9,68 + Na⁺ 9,68 --[③ ÷ 100 mL × R·T]--> !Π igual en los dos
+V₂/V₁ = 1,82 · V₁ + V₂ = 100 --[① ]--> !35,5 mL CH₃COOH · 64,5 mL CH₃COONa
+15 mmol CH₃COOH --[② y/(15 − y) = 1,82]--> y = 9,68 mmol --[× 40,00]--> !0,387 g
+CH₃COOH 5,32 + CH₃COO⁻ 9,68 + Na⁺ 9,68 --[③ ÷ 100 mL × R·T]--> !Π igual en los dos
 ]]
 
-**① Método a** (herramienta 3 del Tipo B): como las dos son 0,150 M, el cociente de mmol es el de volúmenes → V₂/V₁ = 1,82 → V₂ = 1,82·V₁. Con V₁ + V₂ = 100: V₁ + 1,82·V₁ = 2,82·V₁ = 100 → **V₁ = 100/2,82 = 35,5 mL** de AcOH y **V₂ = 100 − 35,5 = 64,5 mL** de AcONa.
+**① Método a** (herramienta 3 del Tipo B): como las dos son 0,150 M, el cociente de mmol es el de volúmenes → V₂/V₁ = 1,82 → V₂ = 1,82·V₁. Con V₁ + V₂ = 100: V₁ + 1,82·V₁ = 2,82·V₁ = 100 → **V₁ = 100/2,82 = 35,5 mL** de CH₃COOH y **V₂ = 100 − 35,5 = 64,5 mL** de CH₃COONa.
 
 **② Método b**
 
@@ -440,11 +440,11 @@ $$\dfrac{y}{15 - y} = 1{,}82 \Rightarrow y = \dfrac{1{,}82\cdot15}{2{,}82} = 9{,
 
 **Despeje** (molde 1 del Paso 3, y = r·n/(1 + r)): 1,82 · 15 = 27,3 → 27,3/2,82 = **9,68 mmol**; × 40,00 mg/mmol (masa molar de la NaOH) = 387 mg.
 
-**③ Π:** en los dos casos hay 5,32 mmol de AcOH, 9,68 de AcO⁻ y 9,68 de Na⁺ en 100 mL → 0,2468 M (R = 0,08206 atm·L/(mol·K), la constante de los gases):
+**③ Π:** en los dos casos hay 5,32 mmol de CH₃COOH, 9,68 de CH₃COO⁻ y 9,68 de Na⁺ en 100 mL → 0,2468 M (R = 0,08206 atm·L/(mol·K), la constante de los gases):
 
 $$\Pi = 0{,}2468\cdot0{,}08206\cdot298{,}15 = 6{,}04\ \text{atm}$$
 
-RESULTADO: **a) 35,5 mL de AcOH + 64,5 mL de AcONa · b) 0,387 g de NaOH · c) 6,04 atm en los dos**
+RESULTADO: **a) 35,5 mL de CH₃COOH + 64,5 mL de CH₃COONa · b) 0,387 g de NaOH · c) 6,04 atm en los dos**
 
 **Lo que tienes que llevarte:**
 - **Dos métodos, el mismo vaso final** (diap. 27): por eso la Π es igual.
@@ -461,13 +461,13 @@ RESULTADO: **a) 35,5 mL de AcOH + 64,5 mL de AcONa · b) 0,387 g de NaOH · c) 6
 
 [[IMG img/t10_Q_acnaoh.svg 100%]]
 
-**Es el método b) del P10-47 que acabas de hacer:** 15 mmol de AcOH + 9,68 mmol de NaOH → quedan 5,32 de AcOH y se forman 9,68 de AcO⁻ → tampón de pH 5,00. Si hubiera echado 15 mmol o más de NaOH, se habría gastado todo el acético: solo acetato (o acetato + NaOH sobrante) → **no** hay tampón.
+**Es el método b) del P10-47 que acabas de hacer:** 15 mmol de CH₃COOH + 9,68 mmol de NaOH → quedan 5,32 de CH₃COOH y se forman 9,68 de CH₃COO⁻ → tampón de pH 5,00. Si hubiera echado 15 mmol o más de NaOH, se habría gastado todo el acético: solo acetato (o acetato + NaOH sobrante) → **no** hay tampón.
 
 **Respuestas:**
 - **T10-6.1 (V/F):** **verdadero**, siempre que el NaOH esté **en menos cantidad** que el acético.
 - **T10-6.2:** se añade al ácido débil **menos moles de base fuerte que de ácido** (lo ideal, **la mitad**): HA + OH⁻ → A⁻ + H₂O, y quedan HA y A⁻ a la vez. Con la mitad: mitad y mitad → pH = pKa = 5 y **máxima capacidad**. **Intervalo: pH 4 a 6** (pKa ± 1, diap. 29).
 
-##### P10-48 · Segunda convocatoria, 16 de junio de 2014 (ej. 3) · Tris + HCl concentrado (37 %) hasta pH 6,3
+##### P10-48 · Segunda convocatoria, 16 de junio de 2014 (ej. 3) · (HOCH₂)₃CNH₂ + HCl concentrado (37 %) hasta pH 6,3
 
 [[SOL 49:200-325]]
 
@@ -475,20 +475,20 @@ RESULTADO: **a) 35,5 mL de AcOH + 64,5 mL de AcONa · b) 0,387 g de NaOH · c) 6
 
 ### Los detalles del enunciado
 
-- **«Tris… pKb = 8,1»**: ⚠️ aquí el profesor da pKb 8,1 (pKa 5,9). Úsalo.
-- **«1,000 L de Tris 0,600 M»**: 600 mmol.
+- **«(HOCH₂)₃CNH₂… pKb = 8,1»**: ⚠️ aquí el profesor da pKb 8,1 (pKa 5,9). Úsalo.
+- **«1,000 L de (HOCH₂)₃CNH₂ 0,600 M»**: 600 mmol.
 - **«ácido clorhídrico concentrado (36,5 g/mol, riqueza 37 %, densidad 1,19 kg/L)»**: pásalo a molaridad: **12,06 M**.
 
-**Datos:** 600 mmol Tris · pKa 5,9 · HCl 12,06 M. **Me piden:** pH y mL de HCl.
+**Datos:** 600 mmol (HOCH₂)₃CNH₂ · pKa 5,9 · HCl 12,06 M. **Me piden:** pH y mL de HCl.
 
-**¿Qué pasa? Momento a momento:** Tris solo (base débil) → el HCl fabrica TrisH⁺ → tampón a 6,3.
+**¿Qué pasa? Momento a momento:** (HOCH₂)₃CNH₂ solo (base débil) → el HCl fabrica (HOCH₂)₃CNH₃⁺ → tampón a 6,3.
 
-**Reacción** Tris + H₃O⁺ → TrisH⁺ + H₂O
+**Reacción** (HOCH₂)₃CNH₂ + H₃O⁺ → (HOCH₂)₃CNH₃⁺ + H₂O
 
 **Lo que vamos a hacer:** pH (①). Molaridad del HCl (②). H-H con y (③). mL (④).
 
 [[PLAN
-Tris 0,600 M --[① √(Kb·c)]--> !pH 9,84
+(HOCH₂)₃CNH₂ 0,600 M --[① √(Kb·c)]--> !pH 9,84
 37 % · 1,19 --[② 1 L pesa 1000·d g; el 37 % es HCl; a mol]--> 12,06 M
 (600 − y)/y = 10^0,4 --[③]--> y = 171 mmol --[④ ÷ 12,06]--> !14,2 mL
 ]]
