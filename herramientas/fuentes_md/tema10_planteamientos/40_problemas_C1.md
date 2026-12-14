@@ -204,7 +204,23 @@ RESULTADO: **8,68 g de KOH · Π = 48,6 atm**
 
 **① pH del (HOCH₂)₃CNH₂** (Kb = 10⁻⁵·⁹⁴ = 1,15·10⁻⁶; atajo)
 
+Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
+
+**Reacción** (HOCH₂)₃CNH₂ + H₂O ⇌ (HOCH₂)₃CNH₃⁺ + OH⁻
+
+| | (HOCH₂)₃CNH₂ | (HOCH₂)₃CNH₃⁺ | OH⁻ |
+|---|---|---|---|
+| Inicio (M) | 0,80 | 0 | 0 |
+| Cambio | −x | +x | +x |
+| **Equilibrio** | **0,80 − x** | **x** | **x** |
+
+$$K_b = \dfrac{[\text{(HOCH}_{2}\text{)}_{3}\text{CNH}_{3}^{+}]\cdot[\text{OH}^{-}]}{[\text{(HOCH}_{2}\text{)}_{3}\text{CNH}_{2}]} = \dfrac{x\cdot x}{0{,}80 - x}$$
+
+**¿Puedo quitar la x de «0,80 − x»?** Sí: c = 0,80 es mucho mayor que 100·Kb = 1,15·10⁻⁴. Eso quiere decir que se rompe muy poco, así que x es tan pequeña al lado de 0,80 que restarla no cambia nada: 0,80 − x ≈ 0,80. Queda Kb = x²/0,80 → paso el 0,80 multiplicando: x² = Kb·0,80 → raíz: x = √(Kb·0,80):
+
 $$x = \sqrt{1{,}15\cdot10^{-6}\cdot0{,}80} = 9{,}58\cdot10^{-4}\ \text{M} \Rightarrow \text{pOH} = 3{,}02 \quad \text{pH} = 10{,}98$$
+
+Ojo: aquí la x es el **[OH⁻]** (la reacción suelta OH⁻), así que primero sale el pOH = −log x, y luego pH = 14 − pOH.
 
 **② H-H** (base = (HOCH₂)₃CNH₂, ácido = (HOCH₂)₃CNH₃⁺)
 
@@ -534,7 +550,23 @@ H₃C₆H₅O₇ 0,125 M --[① 2.º grado con Ka1]--> !pH 2,03
 
 **① pH inicial**
 
+Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
+
+**Reacción** H₃C₆H₅O₇ + H₂O ⇌ H₂C₆H₅O₇⁻ + H₃O⁺
+
+| | H₃C₆H₅O₇ | H₂C₆H₅O₇⁻ | H₃O⁺ |
+|---|---|---|---|
+| Inicio (M) | 0,1250 | 0 | 0 |
+| Cambio | −x | +x | +x |
+| **Equilibrio** | **0,1250 − x** | **x** | **x** |
+
+$$K_{a1} = \dfrac{[\text{H}_{2}\text{C}_{6}\text{H}_{5}\text{O}_{7}^{-}]\cdot[\text{H}_{3}\text{O}^{+}]}{[\text{H}_{3}\text{C}_{6}\text{H}_{5}\text{O}_{7}]} = \dfrac{x\cdot x}{0{,}1250 - x}$$
+
+**¿Puedo quitar la x de «0,1250 − x»?** No. 100·Ka1 = 0,074 no es mucho menor que c = 0,1250: se rompe bastante y la x no se puede despreciar. Me quedo con la ecuación entera: paso el (0,1250 − x) multiplicando, x² = Ka1·(0,1250 − x) = Ka1·0,1250 − Ka1·x, y lo paso todo a un lado: x² + Ka1·x − Ka1·0,1250 = 0. Es de 2.º grado (a = 1, b = Ka1, y el número suelto −Ka1·0,1250); con la fórmula x = [−b + √(b² − 4·a·(número suelto))]/2 (me quedo con el +, porque con el − la x saldría negativa):
+
 $$x = \dfrac{-7{,}4\cdot10^{-4} + \sqrt{(7{,}4\cdot10^{-4})^2 + 4\cdot7{,}4\cdot10^{-4}\cdot0{,}1250}}{2} = 9{,}26\cdot10^{-3}\ \text{M} \Rightarrow \text{pH} = 2{,}03$$
+
+La x es el **[H₃O⁺]**, así que pH = −log x.
 
 **② Primer H:** 31,25 mmol de NaOH.
 

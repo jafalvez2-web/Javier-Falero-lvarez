@@ -148,7 +148,23 @@ C₄H₄O₄²⁻ 12,5 mmol / 162,5 mL --[④ Kb = Kw/Ka2]--> !⑤ 9,24
 
 **② Inicio** (Ka1 = 10⁻⁴·² = 6,3·10⁻⁵)
 
+Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
+
+**Reacción** H₂C₄H₄O₄ + H₂O ⇌ HC₄H₄O₄⁻ + H₃O⁺
+
+| | H₂C₄H₄O₄ | HC₄H₄O₄⁻ | H₃O⁺ |
+|---|---|---|---|
+| Inicio (M) | 0,125 | 0 | 0 |
+| Cambio | −x | +x | +x |
+| **Equilibrio** | **0,125 − x** | **x** | **x** |
+
+$$K_{a1} = \dfrac{[\text{HC}_{4}\text{H}_{4}\text{O}_{4}^{-}]\cdot[\text{H}_{3}\text{O}^{+}]}{[\text{H}_{2}\text{C}_{4}\text{H}_{4}\text{O}_{4}]} = \dfrac{x\cdot x}{0{,}125 - x}$$
+
+**¿Puedo quitar la x de «0,125 − x»?** Sí: c = 0,125 es mucho mayor que 100·Ka1 = 6,3·10⁻³. Eso quiere decir que se rompe muy poco, así que x es tan pequeña al lado de 0,125 que restarla no cambia nada: 0,125 − x ≈ 0,125. Queda Ka1 = x²/0,125 → paso el 0,125 multiplicando: x² = Ka1·0,125 → raíz: x = √(Ka1·0,125):
+
 $$x = \sqrt{6{,}3\cdot10^{-5}\cdot0{,}125} = 2{,}8\cdot10^{-3}\ \text{M} \Rightarrow \text{pH} = 2{,}56$$
+
+La x es el **[H₃O⁺]**, así que pH = −log x.
 
 **③ Los tres del medio.** Las dos semiequivalencias son tampones mitad y mitad: ② pH = pKa1 = **4,2** · ④ pH = pKa2 = **5,6**.
 
@@ -195,7 +211,23 @@ $$[\text{H}_3\text{O}^+] = \dfrac{K_{a1}\cdot[\text{H}_{2}\text{C}_{4}\text{H}_{
 
 **④ 2.ª equivalencia** ([C₄H₄O₄²⁻] = 12,5/162,5 = 0,0769 M; Kb = 10⁻¹⁴/10⁻⁵·⁶ = 4,0·10⁻⁹)
 
+Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
+
+**Reacción** C₄H₄O₄²⁻ + H₂O ⇌ HC₄H₄O₄⁻ + OH⁻
+
+| | C₄H₄O₄²⁻ | HC₄H₄O₄⁻ | OH⁻ |
+|---|---|---|---|
+| Inicio (M) | 0,0769 | 0 | 0 |
+| Cambio | −x | +x | +x |
+| **Equilibrio** | **0,0769 − x** | **x** | **x** |
+
+$$K_b = \dfrac{[\text{HC}_{4}\text{H}_{4}\text{O}_{4}^{-}]\cdot[\text{OH}^{-}]}{[\text{C}_{4}\text{H}_{4}\text{O}_{4}^{2-}]} = \dfrac{x\cdot x}{0{,}0769 - x}$$
+
+**¿Puedo quitar la x de «0,0769 − x»?** Sí: c = 0,0769 es mucho mayor que 100·Kb = 4,0·10⁻⁷. Eso quiere decir que se rompe muy poco, así que x es tan pequeña al lado de 0,0769 que restarla no cambia nada: 0,0769 − x ≈ 0,0769. Queda Kb = x²/0,0769 → paso el 0,0769 multiplicando: x² = Kb·0,0769 → raíz: x = √(Kb·0,0769):
+
 $$[\text{OH}^-] = \sqrt{4{,}0\cdot10^{-9}\cdot0{,}0769} = 1{,}75\cdot10^{-5}\ \text{M} \Rightarrow \text{pOH} = 4{,}76 \quad \text{pH} = 9{,}24$$
+
+Ojo: aquí la x es el **[OH⁻]** (la reacción suelta OH⁻), así que primero sale el pOH = −log x, y luego pH = 14 − pOH.
 
 RESULTADO: **V = 0 → 2,56 · 15,6 mL → 4,2 · 31,25 mL → 4,9 · 46,9 mL → 5,6 · 62,5 mL → 9,24**
 
@@ -234,7 +266,23 @@ C₆H₅O₇³⁻ 0,750 M --[① Kb = Kw/Ka3]--> !10,14
 
 **① Inicio** (Kb = 10⁻¹⁴/10⁻⁶·⁴⁰ = 2,5·10⁻⁸)
 
+Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
+
+**Reacción** C₆H₅O₇³⁻ + H₂O ⇌ HC₆H₅O₇²⁻ + OH⁻
+
+| | C₆H₅O₇³⁻ | HC₆H₅O₇²⁻ | OH⁻ |
+|---|---|---|---|
+| Inicio (M) | 0,750 | 0 | 0 |
+| Cambio | −x | +x | +x |
+| **Equilibrio** | **0,750 − x** | **x** | **x** |
+
+$$K_b = \dfrac{[\text{HC}_{6}\text{H}_{5}\text{O}_{7}^{2-}]\cdot[\text{OH}^{-}]}{[\text{C}_{6}\text{H}_{5}\text{O}_{7}^{3-}]} = \dfrac{x\cdot x}{0{,}750 - x}$$
+
+**¿Puedo quitar la x de «0,750 − x»?** Sí: c = 0,750 es mucho mayor que 100·Kb = 2,5·10⁻⁶. Eso quiere decir que se rompe muy poco, así que x es tan pequeña al lado de 0,750 que restarla no cambia nada: 0,750 − x ≈ 0,750. Queda Kb = x²/0,750 → paso el 0,750 multiplicando: x² = Kb·0,750 → raíz: x = √(Kb·0,750):
+
 $$[\text{OH}^-] = \sqrt{2{,}5\cdot10^{-8}\cdot0{,}750} = 1{,}37\cdot10^{-4}\ \text{M} \Rightarrow \text{pOH} = 3{,}86 \quad \text{pH} = 10{,}14$$
+
+Ojo: aquí la x es el **[OH⁻]** (la reacción suelta OH⁻), así que primero sale el pOH = −log x, y luego pH = 14 − pOH.
 
 **② 40 mL** (40 · 1,50 = 60 mmol H⁺: reaccionan con 60 de los 75 C₆H₅O₇³⁻ → quedan 75 − 60 = 15 C₆H₅O₇³⁻ y se forman 60 HC₆H₅O₇²⁻)
 
@@ -287,7 +335,23 @@ RESULTADO: **a) 10,14 · b) 5,80 · c) 68,3 mL**
 
 **② 20 mL** (c = 10/120 = 0,0833 M; 100·Ka = 0,072 ≈ c → 2.º grado)
 
+Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
+
+**Reacción** HNO₂ + H₂O ⇌ NO₂⁻ + H₃O⁺
+
+| | HNO₂ | NO₂⁻ | H₃O⁺ |
+|---|---|---|---|
+| Inicio (M) | 0,0833 | 0 | 0 |
+| Cambio | −x | +x | +x |
+| **Equilibrio** | **0,0833 − x** | **x** | **x** |
+
+$$K_a = \dfrac{[\text{NO}_{2}^{-}]\cdot[\text{H}_{3}\text{O}^{+}]}{[\text{HNO}_{2}]} = \dfrac{x\cdot x}{0{,}0833 - x}$$
+
+**¿Puedo quitar la x de «0,0833 − x»?** No. 100·Ka = 0,0724 no es mucho menor que c = 0,0833: se rompe bastante y la x no se puede despreciar. Me quedo con la ecuación entera: paso el (0,0833 − x) multiplicando, x² = Ka·(0,0833 − x) = Ka·0,0833 − Ka·x, y lo paso todo a un lado: x² + Ka·x − Ka·0,0833 = 0. Es de 2.º grado (a = 1, b = Ka, y el número suelto −Ka·0,0833); con la fórmula x = [−b + √(b² − 4·a·(número suelto))]/2 (me quedo con el +, porque con el − la x saldría negativa):
+
 $$x = \dfrac{-7{,}24\cdot10^{-4} + \sqrt{(7{,}24\cdot10^{-4})^2 + 4\cdot7{,}24\cdot10^{-4}\cdot0{,}0833}}{2} = 7{,}4\cdot10^{-3}\ \text{M} \Rightarrow \text{pH} = 2{,}13$$
+
+La x es el **[H₃O⁺]**, así que pH = −log x.
 
 **③ 30 mL** (entran 30 · 0,500 = 15 mmol de NO₂⁻: 10 se gastan con los 10 H₃O⁺ y forman 10 de HNO₂; sobran 15 − 10 = 5 de NO₂⁻)
 
@@ -407,13 +471,45 @@ RESULTADO: **4,67 (sal ácida) · 7,16 (tampón H₂PO₄⁻/HPO₄²⁻) · 12,
 
 **① Inicio**
 
+Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
+
+**Reacción** H₂C₄H₄O₄ + H₂O ⇌ HC₄H₄O₄⁻ + H₃O⁺
+
+| | H₂C₄H₄O₄ | HC₄H₄O₄⁻ | H₃O⁺ |
+|---|---|---|---|
+| Inicio (M) | 0,100 | 0 | 0 |
+| Cambio | −x | +x | +x |
+| **Equilibrio** | **0,100 − x** | **x** | **x** |
+
+$$K_{a1} = \dfrac{[\text{HC}_{4}\text{H}_{4}\text{O}_{4}^{-}]\cdot[\text{H}_{3}\text{O}^{+}]}{[\text{H}_{2}\text{C}_{4}\text{H}_{4}\text{O}_{4}]} = \dfrac{x\cdot x}{0{,}100 - x}$$
+
+**¿Puedo quitar la x de «0,100 − x»?** Sí: c = 0,100 es mucho mayor que 100·Ka1 = 6,3·10⁻³. Eso quiere decir que se rompe muy poco, así que x es tan pequeña al lado de 0,100 que restarla no cambia nada: 0,100 − x ≈ 0,100. Queda Ka1 = x²/0,100 → paso el 0,100 multiplicando: x² = Ka1·0,100 → raíz: x = √(Ka1·0,100):
+
 $$x = \sqrt{6{,}3\cdot10^{-5}\cdot0{,}100} = 2{,}5\cdot10^{-3}\ \text{M} \Rightarrow \text{pH} = 2{,}6$$
+
+La x es el **[H₃O⁺]**, así que pH = −log x.
 
 **② Los del medio:** 4,2 · 4,9 · 5,6.
 
 **③ 100 mL** ([C₄H₄O₄²⁻] = 10/200 = 0,050 M)
 
+Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
+
+**Reacción** C₄H₄O₄²⁻ + H₂O ⇌ HC₄H₄O₄⁻ + OH⁻
+
+| | C₄H₄O₄²⁻ | HC₄H₄O₄⁻ | OH⁻ |
+|---|---|---|---|
+| Inicio (M) | 0,050 | 0 | 0 |
+| Cambio | −x | +x | +x |
+| **Equilibrio** | **0,050 − x** | **x** | **x** |
+
+$$K_b = \dfrac{[\text{HC}_{4}\text{H}_{4}\text{O}_{4}^{-}]\cdot[\text{OH}^{-}]}{[\text{C}_{4}\text{H}_{4}\text{O}_{4}^{2-}]} = \dfrac{x\cdot x}{0{,}050 - x}$$
+
+**¿Puedo quitar la x de «0,050 − x»?** Sí: c = 0,050 es mucho mayor que 100·Kb = 4,0·10⁻⁷. Eso quiere decir que se rompe muy poco, así que x es tan pequeña al lado de 0,050 que restarla no cambia nada: 0,050 − x ≈ 0,050. Queda Kb = x²/0,050 → paso el 0,050 multiplicando: x² = Kb·0,050 → raíz: x = √(Kb·0,050):
+
 $$[\text{OH}^-] = \sqrt{4{,}0\cdot10^{-9}\cdot0{,}050} = 1{,}41\cdot10^{-5}\ \text{M} \Rightarrow \text{pOH} = 4{,}85 \quad \text{pH} = 9{,}15$$
+
+Ojo: aquí la x es el **[OH⁻]** (la reacción suelta OH⁻), así que primero sale el pOH = −log x, y luego pH = 14 − pOH.
 
 RESULTADO: **0 mL → 2,6 · 25 mL → 4,2 · 50 mL → 4,9 · 75 mL → 5,6 · 100 mL → 9,15** (el profesor: 2,5 y 9,1, por redondeo)
 
@@ -448,7 +544,23 @@ RESULTADO: **0 mL → 2,6 · 25 mL → 4,2 · 50 mL → 4,9 · 75 mL → 5,6 · 
 
 **① Inicio** (Ka1 = 10⁻¹·²⁵ = 0,0562)
 
+Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
+
+**Reacción** H₂C₂O₄ + H₂O ⇌ HC₂O₄⁻ + H₃O⁺
+
+| | H₂C₂O₄ | HC₂O₄⁻ | H₃O⁺ |
+|---|---|---|---|
+| Inicio (M) | 0,100 | 0 | 0 |
+| Cambio | −x | +x | +x |
+| **Equilibrio** | **0,100 − x** | **x** | **x** |
+
+$$K_{a1} = \dfrac{[\text{HC}_{2}\text{O}_{4}^{-}]\cdot[\text{H}_{3}\text{O}^{+}]}{[\text{H}_{2}\text{C}_{2}\text{O}_{4}]} = \dfrac{x\cdot x}{0{,}100 - x}$$
+
+**¿Puedo quitar la x de «0,100 − x»?** No. 100·Ka1 = 5,62 no es mucho menor que c = 0,100: se rompe bastante y la x no se puede despreciar. Me quedo con la ecuación entera: paso el (0,100 − x) multiplicando, x² = Ka1·(0,100 − x) = Ka1·0,100 − Ka1·x, y lo paso todo a un lado: x² + Ka1·x − Ka1·0,100 = 0. Es de 2.º grado (a = 1, b = Ka1, y el número suelto −Ka1·0,100); con la fórmula x = [−b + √(b² − 4·a·(número suelto))]/2 (me quedo con el +, porque con el − la x saldría negativa):
+
 $$x = \dfrac{-0{,}0562 + \sqrt{0{,}0562^2 + 4\cdot0{,}0562\cdot0{,}100}}{2} = 0{,}052\ \text{M} \Rightarrow \text{pH} = 1{,}28$$
+
+La x es el **[H₃O⁺]**, así que pH = −log x.
 
 **② Los del medio:** 1,25 · (1,25 + 4,27)/2 = 2,76 · 4,27.
 
@@ -456,7 +568,23 @@ $$x = \dfrac{-0{,}0562 + \sqrt{0{,}0562^2 + 4\cdot0{,}0562\cdot0{,}100}}{2} = 0{
 
 **③ 133,3 mL** ([C₂O₄²⁻] = 10/233,3 = 0,0429 M; Kb = 10⁻¹⁴/10⁻⁴·²⁷ = 1,86·10⁻¹⁰)
 
+Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
+
+**Reacción** C₂O₄²⁻ + H₂O ⇌ HC₂O₄⁻ + OH⁻
+
+| | C₂O₄²⁻ | HC₂O₄⁻ | OH⁻ |
+|---|---|---|---|
+| Inicio (M) | 0,0429 | 0 | 0 |
+| Cambio | −x | +x | +x |
+| **Equilibrio** | **0,0429 − x** | **x** | **x** |
+
+$$K_b = \dfrac{[\text{HC}_{2}\text{O}_{4}^{-}]\cdot[\text{OH}^{-}]}{[\text{C}_{2}\text{O}_{4}^{2-}]} = \dfrac{x\cdot x}{0{,}0429 - x}$$
+
+**¿Puedo quitar la x de «0,0429 − x»?** Sí: c = 0,0429 es mucho mayor que 100·Kb = 1,86·10⁻⁸. Eso quiere decir que se rompe muy poco, así que x es tan pequeña al lado de 0,0429 que restarla no cambia nada: 0,0429 − x ≈ 0,0429. Queda Kb = x²/0,0429 → paso el 0,0429 multiplicando: x² = Kb·0,0429 → raíz: x = √(Kb·0,0429):
+
 $$[\text{OH}^-] = \sqrt{1{,}86\cdot10^{-10}\cdot0{,}0429} = 2{,}8\cdot10^{-6}\ \text{M} \Rightarrow \text{pOH} = 5{,}55 \quad \text{pH} = 8{,}45$$
+
+Ojo: aquí la x es el **[OH⁻]** (la reacción suelta OH⁻), así que primero sale el pOH = −log x, y luego pH = 14 − pOH.
 
 RESULTADO: **0 → 1,28 · 33,3 mL → 1,25 · 66,7 mL → 2,76 · 100 mL → 4,27 · 133,3 mL → 8,45**
 
@@ -491,13 +619,45 @@ RESULTADO: **0 → 1,28 · 33,3 mL → 1,25 · 66,7 mL → 2,76 · 100 mL → 4,
 
 **① Inicio** (100·Kb = 0,06 ≈ c → 2.º grado)
 
+Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
+
+**Reacción** (CH₃CH₂)₃N + H₂O ⇌ (CH₃CH₂)₃NH⁺ + OH⁻
+
+| | (CH₃CH₂)₃N | (CH₃CH₂)₃NH⁺ | OH⁻ |
+|---|---|---|---|
+| Inicio (M) | 0,120 | 0 | 0 |
+| Cambio | −x | +x | +x |
+| **Equilibrio** | **0,120 − x** | **x** | **x** |
+
+$$K_b = \dfrac{[\text{(CH}_{3}\text{CH}_{2}\text{)}_{3}\text{NH}^{+}]\cdot[\text{OH}^{-}]}{[\text{(CH}_{3}\text{CH}_{2}\text{)}_{3}\text{N}]} = \dfrac{x\cdot x}{0{,}120 - x}$$
+
+**¿Puedo quitar la x de «0,120 − x»?** No. 100·Kb = 0,060 no es mucho menor que c = 0,120: se rompe bastante y la x no se puede despreciar. Me quedo con la ecuación entera: paso el (0,120 − x) multiplicando, x² = Kb·(0,120 − x) = Kb·0,120 − Kb·x, y lo paso todo a un lado: x² + Kb·x − Kb·0,120 = 0. Es de 2.º grado (a = 1, b = Kb, y el número suelto −Kb·0,120); con la fórmula x = [−b + √(b² − 4·a·(número suelto))]/2 (me quedo con el +, porque con el − la x saldría negativa):
+
 $$[\text{OH}^-] = \dfrac{-6{,}0\cdot10^{-4} + \sqrt{(6{,}0\cdot10^{-4})^2 + 4\cdot6{,}0\cdot10^{-4}\cdot0{,}120}}{2} = 8{,}2\cdot10^{-3}\ \text{M} \Rightarrow \text{pOH} = 2{,}09 \quad \text{pH} = 11{,}91$$
+
+Ojo: aquí la x es el **[OH⁻]** (la reacción suelta OH⁻), así que primero sale el pOH = −log x, y luego pH = 14 − pOH.
 
 **② 15 mL:** pH = pKa = 14 − 3,22 = **10,78**.
 
 **③ 30 mL** ([(CH₃CH₂)₃NH⁺] = 6/80 = 0,075 M; Ka = 10⁻¹⁰·⁷⁸ = 1,66·10⁻¹¹)
 
+Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
+
+**Reacción** (CH₃CH₂)₃NH⁺ + H₂O ⇌ (CH₃CH₂)₃N + H₃O⁺
+
+| | (CH₃CH₂)₃NH⁺ | (CH₃CH₂)₃N | H₃O⁺ |
+|---|---|---|---|
+| Inicio (M) | 0,075 | 0 | 0 |
+| Cambio | −x | +x | +x |
+| **Equilibrio** | **0,075 − x** | **x** | **x** |
+
+$$K_a = \dfrac{[\text{(CH}_{3}\text{CH}_{2}\text{)}_{3}\text{N}]\cdot[\text{H}_{3}\text{O}^{+}]}{[\text{(CH}_{3}\text{CH}_{2}\text{)}_{3}\text{NH}^{+}]} = \dfrac{x\cdot x}{0{,}075 - x}$$
+
+**¿Puedo quitar la x de «0,075 − x»?** Sí: c = 0,075 es mucho mayor que 100·Ka = 1,66·10⁻⁹. Eso quiere decir que se rompe muy poco, así que x es tan pequeña al lado de 0,075 que restarla no cambia nada: 0,075 − x ≈ 0,075. Queda Ka = x²/0,075 → paso el 0,075 multiplicando: x² = Ka·0,075 → raíz: x = √(Ka·0,075):
+
 $$x = \sqrt{1{,}66\cdot10^{-11}\cdot0{,}075} = 1{,}12\cdot10^{-6}\ \text{M} \Rightarrow \text{pH} = 5{,}95$$
+
+La x es el **[H₃O⁺]**, así que pH = −log x.
 
 RESULTADO: **0 mL → 11,91 · 15,0 mL → 10,78 · 30,0 mL → 5,95**
 
@@ -532,7 +692,23 @@ RESULTADO: **0 mL → 11,91 · 15,0 mL → 10,78 · 30,0 mL → 5,95**
 
 **② Equivalencia** ([CH₃COO⁻] = 2,75/47,54 = 0,0578 M; Kb = 5,5·10⁻¹⁰)
 
+Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
+
+**Reacción** CH₃COO⁻ + H₂O ⇌ CH₃COOH + OH⁻
+
+| | CH₃COO⁻ | CH₃COOH | OH⁻ |
+|---|---|---|---|
+| Inicio (M) | 0,0578 | 0 | 0 |
+| Cambio | −x | +x | +x |
+| **Equilibrio** | **0,0578 − x** | **x** | **x** |
+
+$$K_b = \dfrac{[\text{CH}_{3}\text{COOH}]\cdot[\text{OH}^{-}]}{[\text{CH}_{3}\text{COO}^{-}]} = \dfrac{x\cdot x}{0{,}0578 - x}$$
+
+**¿Puedo quitar la x de «0,0578 − x»?** Sí: c = 0,0578 es mucho mayor que 100·Kb = 5,5·10⁻⁸. Eso quiere decir que se rompe muy poco, así que x es tan pequeña al lado de 0,0578 que restarla no cambia nada: 0,0578 − x ≈ 0,0578. Queda Kb = x²/0,0578 → paso el 0,0578 multiplicando: x² = Kb·0,0578 → raíz: x = √(Kb·0,0578):
+
 $$[\text{OH}^-] = \sqrt{5{,}5\cdot10^{-10}\cdot0{,}0578} = 5{,}6\cdot10^{-6}\ \text{M} \Rightarrow \text{pOH} = 5{,}25 \quad \text{pH} = 8{,}75$$
+
+Ojo: aquí la x es el **[OH⁻]** (la reacción suelta OH⁻), así que primero sale el pOH = −log x, y luego pH = 14 − pOH.
 
 **③ 30 mL** (entran 30,0 · 0,1220 = 3,66 mmol de CH₃COOH; 2,75 reaccionan con el OH⁻ y forman 2,75 de CH₃COO⁻; sobran 3,66 − 2,75 = 0,91 de CH₃COOH)
 
@@ -573,13 +749,45 @@ RESULTADO: **a) 8,75 · b) 5,22**
 
 **① Inicio** (Ka = 10⁻⁹·⁸⁷ = 1,35·10⁻¹⁰)
 
+Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
+
+**Reacción** (CH₃)₃NH⁺ + H₂O ⇌ (CH₃)₃N + H₃O⁺
+
+| | (CH₃)₃NH⁺ | (CH₃)₃N | H₃O⁺ |
+|---|---|---|---|
+| Inicio (M) | 0,500 | 0 | 0 |
+| Cambio | −x | +x | +x |
+| **Equilibrio** | **0,500 − x** | **x** | **x** |
+
+$$K_a = \dfrac{[\text{(CH}_{3}\text{)}_{3}\text{N}]\cdot[\text{H}_{3}\text{O}^{+}]}{[\text{(CH}_{3}\text{)}_{3}\text{NH}^{+}]} = \dfrac{x\cdot x}{0{,}500 - x}$$
+
+**¿Puedo quitar la x de «0,500 − x»?** Sí: c = 0,500 es mucho mayor que 100·Ka = 1,35·10⁻⁸. Eso quiere decir que se rompe muy poco, así que x es tan pequeña al lado de 0,500 que restarla no cambia nada: 0,500 − x ≈ 0,500. Queda Ka = x²/0,500 → paso el 0,500 multiplicando: x² = Ka·0,500 → raíz: x = √(Ka·0,500):
+
 $$x = \sqrt{1{,}35\cdot10^{-10}\cdot0{,}500} = 8{,}2\cdot10^{-6}\ \text{M} \Rightarrow \text{pH} = 5{,}09$$
+
+La x es el **[H₃O⁺]**, así que pH = −log x.
 
 **② 13,9 mL** (la mitad de 27,8)**:** pH = pKa = **9,87**.
 
 **③ 27,8 mL** ([(CH₃)₃N] = 12,5/52,8 = 0,237 M; Kb = 10⁻⁴·¹³ = 7,4·10⁻⁵)
 
+Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
+
+**Reacción** (CH₃)₃N + H₂O ⇌ (CH₃)₃NH⁺ + OH⁻
+
+| | (CH₃)₃N | (CH₃)₃NH⁺ | OH⁻ |
+|---|---|---|---|
+| Inicio (M) | 0,237 | 0 | 0 |
+| Cambio | −x | +x | +x |
+| **Equilibrio** | **0,237 − x** | **x** | **x** |
+
+$$K_b = \dfrac{[\text{(CH}_{3}\text{)}_{3}\text{NH}^{+}]\cdot[\text{OH}^{-}]}{[\text{(CH}_{3}\text{)}_{3}\text{N}]} = \dfrac{x\cdot x}{0{,}237 - x}$$
+
+**¿Puedo quitar la x de «0,237 − x»?** Sí: c = 0,237 es mucho mayor que 100·Kb = 7,4·10⁻³. Eso quiere decir que se rompe muy poco, así que x es tan pequeña al lado de 0,237 que restarla no cambia nada: 0,237 − x ≈ 0,237. Queda Kb = x²/0,237 → paso el 0,237 multiplicando: x² = Kb·0,237 → raíz: x = √(Kb·0,237):
+
 $$[\text{OH}^-] = \sqrt{7{,}4\cdot10^{-5}\cdot0{,}237} = 4{,}2\cdot10^{-3}\ \text{M} \Rightarrow \text{pOH} = 2{,}38 \quad \text{pH} = 11{,}62$$
+
+Ojo: aquí la x es el **[OH⁻]** (la reacción suelta OH⁻), así que primero sale el pOH = −log x, y luego pH = 14 − pOH.
 
 **④ pH 13** ([OH⁻] = 0,1 M de NaOH sobrante; la (CH₃)₃N apenas aporta)
 
@@ -677,7 +885,23 @@ RESULTADO: **la diferencia es ≈ 0,2 M (1,536 M frente a 1,747 M)**
 
 **③ Equivalencia** ([NH₄⁺] = 6,36/33,39 = 0,190 M; Ka = 5,6·10⁻¹⁰)
 
+Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
+
+**Reacción** NH₄⁺ + H₂O ⇌ NH₃ + H₃O⁺
+
+| | NH₄⁺ | NH₃ | H₃O⁺ |
+|---|---|---|---|
+| Inicio (M) | 0,190 | 0 | 0 |
+| Cambio | −x | +x | +x |
+| **Equilibrio** | **0,190 − x** | **x** | **x** |
+
+$$K_a = \dfrac{[\text{NH}_{3}]\cdot[\text{H}_{3}\text{O}^{+}]}{[\text{NH}_{4}^{+}]} = \dfrac{x\cdot x}{0{,}190 - x}$$
+
+**¿Puedo quitar la x de «0,190 − x»?** Sí: c = 0,190 es mucho mayor que 100·Ka = 5,6·10⁻⁸. Eso quiere decir que se rompe muy poco, así que x es tan pequeña al lado de 0,190 que restarla no cambia nada: 0,190 − x ≈ 0,190. Queda Ka = x²/0,190 → paso el 0,190 multiplicando: x² = Ka·0,190 → raíz: x = √(Ka·0,190):
+
 $$x = \sqrt{5{,}6\cdot10^{-10}\cdot0{,}190} = 1{,}03\cdot10^{-5}\ \text{M} \Rightarrow \text{pH} = 4{,}99$$
+
+La x es el **[H₃O⁺]**, así que pH = −log x.
 
 RESULTADO: **a) 8,8 · b) 1,7 · c) 5,0**
 
@@ -726,13 +950,45 @@ HNO₂ 0,10 M --[① 2.º grado]--> !2,19
 
 **① Inicio**
 
+Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
+
+**Reacción** HNO₂ + H₂O ⇌ NO₂⁻ + H₃O⁺
+
+| | HNO₂ | NO₂⁻ | H₃O⁺ |
+|---|---|---|---|
+| Inicio (M) | 0,10 | 0 | 0 |
+| Cambio | −x | +x | +x |
+| **Equilibrio** | **0,10 − x** | **x** | **x** |
+
+$$K_a = \dfrac{[\text{NO}_{2}^{-}]\cdot[\text{H}_{3}\text{O}^{+}]}{[\text{HNO}_{2}]} = \dfrac{x\cdot x}{0{,}10 - x}$$
+
+**¿Puedo quitar la x de «0,10 − x»?** No. 100·Ka = 0,045 no es mucho menor que c = 0,10: se rompe bastante y la x no se puede despreciar. Me quedo con la ecuación entera: paso el (0,10 − x) multiplicando, x² = Ka·(0,10 − x) = Ka·0,10 − Ka·x, y lo paso todo a un lado: x² + Ka·x − Ka·0,10 = 0. Es de 2.º grado (a = 1, b = Ka, y el número suelto −Ka·0,10); con la fórmula x = [−b + √(b² − 4·a·(número suelto))]/2 (me quedo con el +, porque con el − la x saldría negativa):
+
 $$x = \dfrac{-4{,}5\cdot10^{-4} + \sqrt{(4{,}5\cdot10^{-4})^2 + 4\cdot4{,}5\cdot10^{-4}\cdot0{,}10}}{2} = 6{,}5\cdot10^{-3}\ \text{M} \Rightarrow \text{pH} = 2{,}19$$
+
+La x es el **[H₃O⁺]**, así que pH = −log x.
 
 **② 80 mL:** entran 80 · 0,10 = 8 mmol de OH⁻ → quedan 10 − 8 = 2 de HNO₂ y se forman 8 de NO₂⁻ → 3,35 + log (8/2) = 3,35 + 0,60 = **3,95**.
 
 **③ 100 mL** (Kb = 10⁻¹⁴/4,5·10⁻⁴ = 2,2·10⁻¹¹)
 
+Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
+
+**Reacción** NO₂⁻ + H₂O ⇌ HNO₂ + OH⁻
+
+| | NO₂⁻ | HNO₂ | OH⁻ |
+|---|---|---|---|
+| Inicio (M) | 0,050 | 0 | 0 |
+| Cambio | −x | +x | +x |
+| **Equilibrio** | **0,050 − x** | **x** | **x** |
+
+$$K_b = \dfrac{[\text{HNO}_{2}]\cdot[\text{OH}^{-}]}{[\text{NO}_{2}^{-}]} = \dfrac{x\cdot x}{0{,}050 - x}$$
+
+**¿Puedo quitar la x de «0,050 − x»?** Sí: c = 0,050 es mucho mayor que 100·Kb = 2,2·10⁻⁹. Eso quiere decir que se rompe muy poco, así que x es tan pequeña al lado de 0,050 que restarla no cambia nada: 0,050 − x ≈ 0,050. Queda Kb = x²/0,050 → paso el 0,050 multiplicando: x² = Kb·0,050 → raíz: x = √(Kb·0,050):
+
 $$[\text{OH}^-] = \sqrt{2{,}2\cdot10^{-11}\cdot0{,}050} = 1{,}05\cdot10^{-6}\ \text{M} \Rightarrow \text{pOH} = 5{,}98 \quad \text{pH} = 8{,}02$$
+
+Ojo: aquí la x es el **[OH⁻]** (la reacción suelta OH⁻), así que primero sale el pOH = −log x, y luego pH = 14 − pOH.
 
 **④ 105 mL:** [OH⁻] = 0,5/205 = 2,44·10⁻³ M → pOH 2,61 → **11,39**.
 
@@ -770,13 +1026,45 @@ CH₃CH₂COO⁻ 0,500 M --[① Kb]--> !9,28
 
 **① Inicio**
 
+Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
+
+**Reacción** CH₃CH₂COO⁻ + H₂O ⇌ CH₃CH₂COOH + OH⁻
+
+| | CH₃CH₂COO⁻ | CH₃CH₂COOH | OH⁻ |
+|---|---|---|---|
+| Inicio (M) | 0,500 | 0 | 0 |
+| Cambio | −x | +x | +x |
+| **Equilibrio** | **0,500 − x** | **x** | **x** |
+
+$$K_b = \dfrac{[\text{CH}_{3}\text{CH}_{2}\text{COOH}]\cdot[\text{OH}^{-}]}{[\text{CH}_{3}\text{CH}_{2}\text{COO}^{-}]} = \dfrac{x\cdot x}{0{,}500 - x}$$
+
+**¿Puedo quitar la x de «0,500 − x»?** Sí: c = 0,500 es mucho mayor que 100·Kb = 7,2·10⁻⁸. Eso quiere decir que se rompe muy poco, así que x es tan pequeña al lado de 0,500 que restarla no cambia nada: 0,500 − x ≈ 0,500. Queda Kb = x²/0,500 → paso el 0,500 multiplicando: x² = Kb·0,500 → raíz: x = √(Kb·0,500):
+
 $$[\text{OH}^-] = \sqrt{7{,}2\cdot10^{-10}\cdot0{,}500} = 1{,}9\cdot10^{-5}\ \text{M} \Rightarrow \text{pOH} = 4{,}72 \quad \text{pH} = 9{,}28$$
+
+Ojo: aquí la x es el **[OH⁻]** (la reacción suelta OH⁻), así que primero sale el pOH = −log x, y luego pH = 14 − pOH.
 
 **② 25 mL:** entran 25 · 0,9310 = 23,3 mmol de H₃O⁺ → quedan 50 − 23,3 = 26,7 de CH₃CH₂COO⁻ (base) y se forman 23,3 de CH₃CH₂COOH (ácido) → 4,86 + log (26,7/23,3) = 4,86 + 0,06 = **4,92**.
 
 **③ Equivalencia** ([CH₃CH₂COOH] = 50/153,7 = 0,325 M; Ka = 1,38·10⁻⁵)
 
+Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
+
+**Reacción** CH₃CH₂COOH + H₂O ⇌ CH₃CH₂COO⁻ + H₃O⁺
+
+| | CH₃CH₂COOH | CH₃CH₂COO⁻ | H₃O⁺ |
+|---|---|---|---|
+| Inicio (M) | 0,325 | 0 | 0 |
+| Cambio | −x | +x | +x |
+| **Equilibrio** | **0,325 − x** | **x** | **x** |
+
+$$K_a = \dfrac{[\text{CH}_{3}\text{CH}_{2}\text{COO}^{-}]\cdot[\text{H}_{3}\text{O}^{+}]}{[\text{CH}_{3}\text{CH}_{2}\text{COOH}]} = \dfrac{x\cdot x}{0{,}325 - x}$$
+
+**¿Puedo quitar la x de «0,325 − x»?** Sí: c = 0,325 es mucho mayor que 100·Ka = 1,38·10⁻³. Eso quiere decir que se rompe muy poco, así que x es tan pequeña al lado de 0,325 que restarla no cambia nada: 0,325 − x ≈ 0,325. Queda Ka = x²/0,325 → paso el 0,325 multiplicando: x² = Ka·0,325 → raíz: x = √(Ka·0,325):
+
 $$x = \sqrt{1{,}38\cdot10^{-5}\cdot0{,}325} = 2{,}12\cdot10^{-3}\ \text{M} \Rightarrow \text{pH} = 2{,}67$$
+
+La x es el **[H₃O⁺]**, así que pH = −log x.
 
 **④ 60 mL:** entran 60 · 0,9310 = 55,86 mmol; sobran 55,86 − 50 = 5,86 mmol en 160 mL = 0,0366 M → **1,44**.
 
@@ -813,13 +1101,45 @@ RESULTADO: **a) 9,28 (prof. 9,29) · b) 4,92 · c) 2,67 · d) 1,44**
 
 **① Inicio**
 
+Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
+
+**Reacción** (HOCH₂)₃CNH₂ + H₂O ⇌ (HOCH₂)₃CNH₃⁺ + OH⁻
+
+| | (HOCH₂)₃CNH₂ | (HOCH₂)₃CNH₃⁺ | OH⁻ |
+|---|---|---|---|
+| Inicio (M) | 0,100 | 0 | 0 |
+| Cambio | −x | +x | +x |
+| **Equilibrio** | **0,100 − x** | **x** | **x** |
+
+$$K_b = \dfrac{[\text{(HOCH}_{2}\text{)}_{3}\text{CNH}_{3}^{+}]\cdot[\text{OH}^{-}]}{[\text{(HOCH}_{2}\text{)}_{3}\text{CNH}_{2}]} = \dfrac{x\cdot x}{0{,}100 - x}$$
+
+**¿Puedo quitar la x de «0,100 − x»?** Sí: c = 0,100 es mucho mayor que 100·Kb = 7,9·10⁻⁷. Eso quiere decir que se rompe muy poco, así que x es tan pequeña al lado de 0,100 que restarla no cambia nada: 0,100 − x ≈ 0,100. Queda Kb = x²/0,100 → paso el 0,100 multiplicando: x² = Kb·0,100 → raíz: x = √(Kb·0,100):
+
 $$[\text{OH}^-] = \sqrt{7{,}9\cdot10^{-9}\cdot0{,}100} = 2{,}8\cdot10^{-5}\ \text{M} \Rightarrow \text{pOH} = 4{,}55 \quad \text{pH} = 9{,}45$$
+
+Ojo: aquí la x es el **[OH⁻]** (la reacción suelta OH⁻), así que primero sale el pOH = −log x, y luego pH = 14 − pOH.
 
 **② 20 mL:** pH = 14 − 8,1 = **5,90**.
 
 **③ 40 mL** (Ka = 10⁻⁵·⁹ = 1,26·10⁻⁶)
 
+Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
+
+**Reacción** (HOCH₂)₃CNH₃⁺ + H₂O ⇌ (HOCH₂)₃CNH₂ + H₃O⁺
+
+| | (HOCH₂)₃CNH₃⁺ | (HOCH₂)₃CNH₂ | H₃O⁺ |
+|---|---|---|---|
+| Inicio (M) | 0,0714 | 0 | 0 |
+| Cambio | −x | +x | +x |
+| **Equilibrio** | **0,0714 − x** | **x** | **x** |
+
+$$K_a = \dfrac{[\text{(HOCH}_{2}\text{)}_{3}\text{CNH}_{2}]\cdot[\text{H}_{3}\text{O}^{+}]}{[\text{(HOCH}_{2}\text{)}_{3}\text{CNH}_{3}^{+}]} = \dfrac{x\cdot x}{0{,}0714 - x}$$
+
+**¿Puedo quitar la x de «0,0714 − x»?** Sí: c = 0,0714 es mucho mayor que 100·Ka = 1,26·10⁻⁴. Eso quiere decir que se rompe muy poco, así que x es tan pequeña al lado de 0,0714 que restarla no cambia nada: 0,0714 − x ≈ 0,0714. Queda Ka = x²/0,0714 → paso el 0,0714 multiplicando: x² = Ka·0,0714 → raíz: x = √(Ka·0,0714):
+
 $$x = \sqrt{1{,}26\cdot10^{-6}\cdot0{,}0714} = 3{,}0\cdot10^{-4}\ \text{M} \Rightarrow \text{pH} = 3{,}52$$
+
+La x es el **[H₃O⁺]**, así que pH = −log x.
 
 RESULTADO: **a) 9,45 · b) 5,90 · c) 3,52**
 

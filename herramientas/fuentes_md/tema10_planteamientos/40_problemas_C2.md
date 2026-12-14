@@ -185,7 +185,23 @@ y/(250 − y) = 10^−0,26 --[③ NaOH: reacción]--> 88,7 mmol --[÷ 10]--> !8,
 
 **① pH** (Ka = 10⁻⁹·²⁶ = 5,5·10⁻¹⁰)
 
+Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
+
+**Reacción** NH₄⁺ + H₂O ⇌ NH₃ + H₃O⁺
+
+| | NH₄⁺ | NH₃ | H₃O⁺ |
+|---|---|---|---|
+| Inicio (M) | 0,500 | 0 | 0 |
+| Cambio | −x | +x | +x |
+| **Equilibrio** | **0,500 − x** | **x** | **x** |
+
+$$K_a = \dfrac{[\text{NH}_{3}]\cdot[\text{H}_{3}\text{O}^{+}]}{[\text{NH}_{4}^{+}]} = \dfrac{x\cdot x}{0{,}500 - x}$$
+
+**¿Puedo quitar la x de «0,500 − x»?** Sí: c = 0,500 es mucho mayor que 100·Ka = 5,5·10⁻⁸. Eso quiere decir que se rompe muy poco, así que x es tan pequeña al lado de 0,500 que restarla no cambia nada: 0,500 − x ≈ 0,500. Queda Ka = x²/0,500 → paso el 0,500 multiplicando: x² = Ka·0,500 → raíz: x = √(Ka·0,500):
+
 $$x = \sqrt{5{,}5\cdot10^{-10}\cdot0{,}500} = 1{,}66\cdot10^{-5}\ \text{M} \Rightarrow \text{pH} = 4{,}78$$
+
+La x es el **[H₃O⁺]**, así que pH = −log x.
 
 **② Con NH₃**
 
@@ -386,7 +402,23 @@ NH₄⁺ 0,0387 M --[① √(Ka·c)]--> !pH 5,34
 
 **① pH**
 
+Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
+
+**Reacción** NH₄⁺ + H₂O ⇌ NH₃ + H₃O⁺
+
+| | NH₄⁺ | NH₃ | H₃O⁺ |
+|---|---|---|---|
+| Inicio (M) | 0,0387 | 0 | 0 |
+| Cambio | −x | +x | +x |
+| **Equilibrio** | **0,0387 − x** | **x** | **x** |
+
+$$K_a = \dfrac{[\text{NH}_{3}]\cdot[\text{H}_{3}\text{O}^{+}]}{[\text{NH}_{4}^{+}]} = \dfrac{x\cdot x}{0{,}0387 - x}$$
+
+**¿Puedo quitar la x de «0,0387 − x»?** Sí: c = 0,0387 es mucho mayor que 100·Ka = 5,5·10⁻⁸. Eso quiere decir que se rompe muy poco, así que x es tan pequeña al lado de 0,0387 que restarla no cambia nada: 0,0387 − x ≈ 0,0387. Queda Ka = x²/0,0387 → paso el 0,0387 multiplicando: x² = Ka·0,0387 → raíz: x = √(Ka·0,0387):
+
 $$x = \sqrt{5{,}5\cdot10^{-10}\cdot0{,}0387} = 4{,}61\cdot10^{-6}\ \text{M} \Rightarrow \text{pH} = 5{,}34$$
+
+La x es el **[H₃O⁺]**, así que pH = −log x.
 
 **② H-H**
 
@@ -495,7 +527,23 @@ RESULTADO: **a) 35,5 mL de CH₃COOH + 64,5 mL de CH₃COONa · b) 0,387 g de Na
 
 **① pH** (Kb = 10⁻⁸·¹ = 7,9·10⁻⁹)
 
+Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
+
+**Reacción** (HOCH₂)₃CNH₂ + H₂O ⇌ (HOCH₂)₃CNH₃⁺ + OH⁻
+
+| | (HOCH₂)₃CNH₂ | (HOCH₂)₃CNH₃⁺ | OH⁻ |
+|---|---|---|---|
+| Inicio (M) | 0,600 | 0 | 0 |
+| Cambio | −x | +x | +x |
+| **Equilibrio** | **0,600 − x** | **x** | **x** |
+
+$$K_b = \dfrac{[\text{(HOCH}_{2}\text{)}_{3}\text{CNH}_{3}^{+}]\cdot[\text{OH}^{-}]}{[\text{(HOCH}_{2}\text{)}_{3}\text{CNH}_{2}]} = \dfrac{x\cdot x}{0{,}600 - x}$$
+
+**¿Puedo quitar la x de «0,600 − x»?** Sí: c = 0,600 es mucho mayor que 100·Kb = 7,9·10⁻⁷. Eso quiere decir que se rompe muy poco, así que x es tan pequeña al lado de 0,600 que restarla no cambia nada: 0,600 − x ≈ 0,600. Queda Kb = x²/0,600 → paso el 0,600 multiplicando: x² = Kb·0,600 → raíz: x = √(Kb·0,600):
+
 $$x = \sqrt{7{,}9\cdot10^{-9}\cdot0{,}600} = 6{,}9\cdot10^{-5}\ \text{M} \Rightarrow \text{pOH} = 4{,}16 \quad \text{pH} = 9{,}84$$
+
+Ojo: aquí la x es el **[OH⁻]** (la reacción suelta OH⁻), así que primero sale el pOH = −log x, y luego pH = 14 − pOH.
 
 **② HCl** (herramienta 2: me imagino 1 L de botella): 1000 mL · 1,19 g/mL = 1190 g → el 37 % es HCl: 1190 · 0,37 = 440 g → 440/36,5 = 12,06 mol en 1 L = **12,06 M**.
 
@@ -622,7 +670,23 @@ y/25 = 0,550 --[②]--> 13,7 mmol --[③ ÷ 10,8 M]--> !1,3 mL
 
 **① pH**
 
+Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
+
+**Reacción** NH₄⁺ + H₂O ⇌ NH₃ + H₃O⁺
+
+| | NH₄⁺ | NH₃ | H₃O⁺ |
+|---|---|---|---|
+| Inicio (M) | 0,250 | 0 | 0 |
+| Cambio | −x | +x | +x |
+| **Equilibrio** | **0,250 − x** | **x** | **x** |
+
+$$K_a = \dfrac{[\text{NH}_{3}]\cdot[\text{H}_{3}\text{O}^{+}]}{[\text{NH}_{4}^{+}]} = \dfrac{x\cdot x}{0{,}250 - x}$$
+
+**¿Puedo quitar la x de «0,250 − x»?** Sí: c = 0,250 es mucho mayor que 100·Ka = 5,5·10⁻⁸. Eso quiere decir que se rompe muy poco, así que x es tan pequeña al lado de 0,250 que restarla no cambia nada: 0,250 − x ≈ 0,250. Queda Ka = x²/0,250 → paso el 0,250 multiplicando: x² = Ka·0,250 → raíz: x = √(Ka·0,250):
+
 $$x = \sqrt{5{,}5\cdot10^{-10}\cdot0{,}250} = 1{,}17\cdot10^{-5}\ \text{M} \Rightarrow \text{pH} = 4{,}93$$
+
+La x es el **[H₃O⁺]**, así que pH = −log x.
 
 **② H-H:** sin reacción (como el P10-42 b): el NH₄⁺ sigue siendo 25 y el NH₃ es lo que echo → y/25 = 10^(9,00 − 9,26) = 0,550 → paso el 25 arriba: y = 0,550 · 25 = **13,7 mmol** de NH₃.
 

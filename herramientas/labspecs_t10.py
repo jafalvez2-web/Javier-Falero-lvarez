@@ -580,21 +580,21 @@ D['P10-6'] = P([('Na₂CO₃ en agua', [('CO₃²⁻', 9, 'r'), ('Na⁺', 6, 'e'
                caja_final=['x = [OH⁻] = 0,0345 M (2.º grado) → pOH 1,46 → pH = 12,54',
                            '[CO₃²⁻] = 0,0598 M · [HCO₃⁻] = 0,0345 M · [H₂CO₃] = Kb2 = 3,16·10⁻⁸ M'])
 
-D['P10-7'] = P([('Lo que echo', [('H₂A', 10, 'r')], ['19,5 g en 0,250 L', '0,750 M']),
-                ('1.ª ruptura', [('H₂A', 9, 'r'), ('HA⁻', 1, 'p'), ('H₃O⁺', 1, 'p')], ['Ka1 = 10⁻²·⁸']),
-                ('2.ª: casi nada', [('H₂A', 9, 'r'), ('HA⁻', 1, 'p'), ('H₃O⁺', 1, 'p')], ['[A²⁻] = Ka2'])],
+D['P10-7'] = P([('Lo que echo', [('H₂C₃H₂O₄', 10, 'r')], ['19,5 g en 0,250 L', '0,750 M']),
+                ('1.ª ruptura', [('H₂C₃H₂O₄', 9, 'r'), ('HC₃H₂O₄⁻', 1, 'p'), ('H₃O⁺', 1, 'p')], ['Ka1 = 10⁻²·⁸']),
+                ('2.ª: casi nada', [('H₂C₃H₂O₄', 9, 'r'), ('HC₃H₂O₄⁻', 1, 'p'), ('H₃O⁺', 1, 'p')], ['[C₃H₂O₄²⁻] = Ka2'])],
                titulo='P10-7 · Ácido malónico (diprótico): el pH lo da la 1.ª ruptura',
-               etiquetas=['H₂A ⇌|HA⁻ + H₃O⁺', 'HA⁻ ⇌|A²⁻ + H₃O⁺'],
-               caja_final=['x = 0,0337 M → pH = 1,47 · [H₂A] = 0,716 M · [HA⁻] = 0,0337 M',
-                           '[A²⁻] = Ka2 = 10⁻⁵·⁷³ = 1,86·10⁻⁶ M (porque [HA⁻] = [H₃O⁺] y se van)'])
+               etiquetas=['H₂C₃H₂O₄ ⇌|HC₃H₂O₄⁻ + H₃O⁺', 'HC₃H₂O₄⁻ ⇌|C₃H₂O₄²⁻ + H₃O⁺'],
+               caja_final=['x = 0,0337 M → pH = 1,47 · [H₂C₃H₂O₄] = 0,716 M · [HC₃H₂O₄⁻] = 0,0337 M',
+                           '[C₃H₂O₄²⁻] = Ka2 = 10⁻⁵·⁷³ = 1,86·10⁻⁶ M (porque [HC₃H₂O₄⁻] = [H₃O⁺] y se van)'])
 
-D['P10-8'] = P([('Lo que echo', [('H₂A', 10, 'r')], ['adípico 0,10 M']),
-                ('1.ª ruptura', [('H₂A', 10, 'r'), ('HA⁻', 1, 'p'), ('H₃O⁺', 1, 'p')], ['solo un 2 %']),
-                ('2.ª: casi nada', [('H₂A', 10, 'r'), ('HA⁻', 1, 'p'), ('H₃O⁺', 1, 'p')], ['[A²⁻] = Ka2'])],
+D['P10-8'] = P([('Lo que echo', [('H₂C₆H₈O₄', 10, 'r')], ['adípico 0,10 M']),
+                ('1.ª ruptura', [('H₂C₆H₈O₄', 10, 'r'), ('HC₆H₈O₄⁻', 1, 'p'), ('H₃O⁺', 1, 'p')], ['solo un 2 %']),
+                ('2.ª: casi nada', [('H₂C₆H₈O₄', 10, 'r'), ('HC₆H₈O₄⁻', 1, 'p'), ('H₃O⁺', 1, 'p')], ['[C₆H₈O₄²⁻] = Ka2'])],
                titulo='P10-8 · Ácido adípico (diprótico): igual que el malónico',
                etiquetas=['Ka1', 'Ka2'],
                caja_final=['x = √(3,9·10⁻⁵ · 0,10) = 2,0·10⁻³ M → pH = 2,7',
-                           '[A²⁻] = Ka2 = 3,9·10⁻⁶ M · [OH⁻] = Kw / [H₃O⁺] = 5,0·10⁻¹² M'])
+                           '[C₆H₈O₄²⁻] = Ka2 = 3,9·10⁻⁶ M · [OH⁻] = Kw / [H₃O⁺] = 5,0·10⁻¹² M'])
 
 D['P10-9'] = P([('Formiato K 0,250 M', [('HCOO⁻', 6, 'r'), ('K⁺', 6, 'e')], ['base débil', 'Kb = 10⁻¹⁰·²⁶']),
                 ('Coge un poco de H⁺', [('HCOO⁻', 6, 'r'), ('K⁺', 6, 'e'), ('OH⁻', 1, 'p')], ['pH = 8,57']),
