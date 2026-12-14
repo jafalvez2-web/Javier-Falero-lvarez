@@ -2070,6 +2070,25 @@ def L35_3():
 D['P10-35_L1'] = L35_1
 D['P10-35_L2'] = L35_2
 D['P10-35_L3'] = L35_3
+C_NH3, C_NH4 = AZ, NA
+
+
+def L36_1():
+    esp = [('NH₃', C_NH3)] * 3 + [('NH₄⁺', C_NH4)] * 2 + [('SO₄²⁻', C_SO4)] + [('NH₃', C_NH3)] + [('NH₄⁺', C_NH4)]
+    return _esc_vaso(1, 'Momento 1 · 4,05 g de (NH₄)₂SO₄ + 1,68 g de NH₃ en 0,500 L de agua', AZ, '9,47', 'pH 9,47 · 500 mL', esp,
+                     ['98,6 mmol NH₃', '61,3 mmol NH₄⁺', '(2 por cada sal)', '→ ya es TAMPÓN'], ['Quiero 9,00:', 'hay que BAJAR', '→ echo HCl'])
+
+
+def L36_2():
+    return _esc_echo(2, 'Momento 2 · Echo 3,49 mL de HCl 12 M (41,9 mmol de H₃O⁺)', RO, False, 'HCl|12 M', '3,49 mL', '9,00', 'pH 9,47 → 9,00',
+                     ('H₃O⁺', C_H3O), ('NH₃', C_NH3), ('H₂O', C_H2O), ('NH₄⁺', C_NH4),
+                     (('NH₃', C_NH3), ('NH₄⁺', C_NH4)), ('Cl⁻', C_CL),
+                     ['Cada H₃O⁺ le da su H', 'a un NH₃', '(→, del todo)'],
+                     ['Quedan 56,7 NH₃ y hay', '103,2 NH₄⁺ → sigue', 'siendo tampón, pH 9,00'])
+
+
+D['P10-36_L1'] = L36_1
+D['P10-36_L2'] = L36_2
 
 
 

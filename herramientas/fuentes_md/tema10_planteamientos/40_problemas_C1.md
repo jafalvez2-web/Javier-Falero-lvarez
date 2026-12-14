@@ -1632,39 +1632,85 @@ RESULTADO: **hay que echar HCl: 12,3 mL de HCl 1 M**
 
 ### Los detalles del enunciado
 
-- **«4,05 g de (NH₄)₂SO₄»**: 4,05/132,139 = 30,65 mmol de sal. Se rompe así: (NH₄)₂SO₄ → 2 NH₄⁺ + SO₄²⁻ → **2 · 30,65 = 61,3 mmol de NH₄⁺** (¡dos por fórmula!).
-- **«1,68 g de NH₃»**: 1,68/17,031 = **98,6 mmol**.
-- **«pKb(NH₃) = 4,74»**: pKa(NH₄⁺) = 9,26.
-- **«HCl 12 M… pH 9,00»**: el HCl fabrica NH₄⁺ a partir de NH₃.
+- **«Se prepara un volumen de 0,500 L de una disolución que contiene 4,05 g de (NH₄)₂SO₄ y 1,68 g de NH₃»**: dos cosas disueltas en el mismo vaso (500 mL). Me dan **gramos**, así que tendré que pasarlos a mmol con la masa molar.
+  - (NH₄)₂SO₄ (sulfato de amonio) es una sal y se rompe entera: (NH₄)₂SO₄ → **2** NH₄⁺ + SO₄²⁻. ¡El subíndice 2 del paréntesis dice que suelta **dos** NH₄⁺!
+  - NH₃ (amoníaco) es una **base débil**. Su ácido (cuando coge un H) es el **NH₄⁺**.
+- NH₃ y NH₄⁺ juntos = **ya es un tampón** (la pareja NH₄⁺/NH₃).
+- **«(a) ¿Cuál es el pH de esta disolución?»**: el pH de la mezcla tal cual.
+- **«(b) ¿Cuántos mililitros de HCl 12 M se deben añadir a 0,500 L de la disolución original para cambiar su pH a 9,00?»**: echo HCl muy concentrado hasta pH 9,00.
+- **«M(NH₃) = 17,031 g/mol, M((NH₄)₂SO₄) = 132,139 g/mol»**: lo que pesa un mol de cada uno.
+- **«pKb(NH₃) = 4,74»**: para H-H necesito el pKa del NH₄⁺: pKa = 14 − 4,74 = **9,26**.
 
-**Datos:** 98,6 mmol NH₃ · 61,3 mmol NH₄⁺ · pKa 9,26 · HCl 12 M. **Me piden:** pH y mL de HCl.
+**Datos:** 4,05 g (NH₄)₂SO₄ · 1,68 g NH₃ · 0,500 L · HCl 12 M · pH final 9,00 · pKb = 4,74 (pKa = 9,26). **Me piden:** a) el pH; b) los mL de HCl.
 
-**¿Qué pasa? Momento a momento:** ya es un tampón (NH₃ + NH₄⁺); el HCl baja el pH de 9,47 a 9,00 convirtiendo NH₃ en NH₄⁺.
+**Antes de nada: son DOS momentos.**
+
+| Momento | Qué hago | Cómo |
+|---|---|---|
+| **1** | disuelvo las dos cosas y miro el pH | g → mmol + H-H (a) |
+| **2** | echo HCl hasta pH 9,00 | tabla en mmol + H-H al revés (b) |
+
+**Lo que vamos a hacer:**
+- Momento 1: de gramos a mmol (①) y el pH (②).
+- Momento 2: qué hace el HCl y la tabla (③), la y con H-H (④), y los mL (⑤).
+
+[[PLAN
+Momento 1: 4,05 g (NH₄)₂SO₄ y 1,68 g NH₃ --[① ÷ M, y × 2 NH₄⁺]--> 61,3 mmol NH₄⁺ · 98,6 mmol NH₃ --[② 9,26 + log(98,6/61,3)]--> !pH 9,47
+Momento 2: 98,6 NH₃ + y H₃O⁺ --[④ (98,6 − y)/(61,3 + y) = 10^−0,26]--> y = 41,9 mmol --[⑤ ÷ 12 M]--> !3,49 mL de HCl
+]]
+
+#### 🧪 Momento 1 · Disuelvo las dos cosas: el pH (a)
+
+[[IMG img/t10_P10-36_L1.svg 100%]]
+
+**① De gramos a mmol** (mol = g / M; y × 1000 para mmol):
+- (NH₄)₂SO₄: 4,05 / 132,139 = 0,03065 mol = **30,65 mmol de sal**. Cada una suelta **2 NH₄⁺** → 2 · 30,65 = **61,3 mmol de NH₄⁺** (y 30,65 de SO₄²⁻, que no hace nada).
+- NH₃: 1,68 / 17,031 = 0,0986 mol = **98,6 mmol de NH₃**.
+
+**② El pH con Henderson-Hasselbalch directo.** Arriba la base (NH₃), abajo el ácido (NH₄⁺):
+
+$$\text{pH} = 9{,}26 + \log\dfrac{98{,}6}{61{,}3} = 9{,}26 + \log 1{,}609 = 9{,}26 + 0{,}21 = 9{,}47$$
+
+**¿Tiene sentido?** Hay más base (98,6) que ácido (61,3) → pH por encima del pKa (9,26) ✔. (El profesor da 9,46: es redondeo; sin redondear sale 9,467.)
+
+**¿Subir o bajar?** Estoy en 9,47 y quiero 9,00: **bajar** → el HCl, como dice el enunciado.
+
+#### 🧪 Momento 2 · Echo el HCl 12 M
+
+[[IMG img/t10_P10-36_L2.svg 100%]]
+
+**③ Qué hace el HCl:** se rompe entero (HCl + H₂O → H₃O⁺ + Cl⁻) y cada H₃O⁺ le da su H a un NH₃, del todo:
 
 **Reacción** NH₃ + H₃O⁺ → NH₄⁺ + H₂O
 
-**Lo que vamos a hacer:** mmol (①). pH (②). H-H con y (③). mL (④).
+El HCl que echo lo llamo **y mmol**. Ya había 61,3 de NH₄⁺, así que al final hay 61,3 **más** y:
 
-[[PLAN
-4,05 g y 1,68 g --[① g/M]--> NH₄⁺ 61,3 · NH₃ 98,6 mmol --[② H-H]--> !pH 9,47 --[③ (98,6 − y)/(61,3 + y) = 10^−0,26]--> y = 41,9 --[④ ÷ 12 M]--> !3,49 mL
-]]
+| | NH₃ | H₃O⁺ (del HCl) | NH₄⁺ |
+|---|---|---|---|
+| Antes (mmol) | 98,6 | y | 61,3 |
+| Reacciona | −y | −y | +y |
+| **Después** | **98,6 − y** | **0** | **61,3 + y** |
 
-**① mmol:** NH₄⁺ = 2·30,65 = 61,3 mmol; NH₃ = 98,6 mmol.
+**④ H-H con pH 9,00:**
 
-**② pH:** 9,26 + log (98,6/61,3) = 9,26 + 0,21 = **9,47**.
+$$9{,}00 = 9{,}26 + \log\dfrac{98{,}6 - y}{61{,}3 + y}$$
 
-**③ H-H para pH 9,00**
+Despejo la y paso a paso (molde 3 del Paso 3, «ya había de las dos»):
+1. Paso el 9,26 restando: log[(98,6 − y)/(61,3 + y)] = 9,00 − 9,26 = **−0,26**.
+2. Quito el log: (98,6 − y)/(61,3 + y) = 10⁻⁰·²⁶ = **0,550**.
+3. El (61,3 + y) de abajo lo paso multiplicando: 98,6 − y = 0,550·(61,3 + y) = 0,550·61,3 + 0,550·y = **33,7 + 0,550·y**.
+4. Las y a la derecha y los números a la izquierda: 98,6 − 33,7 = y + 0,550·y → **64,9 = 1,550·y**.
+5. Paso el 1,550 dividiendo: y = 64,9 / 1,550 = **41,9 mmol de HCl**.
 
-$$\dfrac{98{,}6 - y}{61{,}3 + y} = 10^{-0{,}26} = 0{,}550 \Rightarrow 98{,}6 - y = 33{,}7 + 0{,}550\,y \Rightarrow y = 41{,}9\ \text{mmol}$$
+**Compruebo:** NH₃ = 98,6 − 41,9 = **56,7**; NH₄⁺ = 61,3 + 41,9 = **103,2**. 56,7 / 103,2 = 0,549 → log 0,549 = −0,26 → pH = 9,26 − 0,26 = **9,00** ✔.
 
-**Despeje** (molde 3 del Paso 3): 0,550 · 61,3 = 33,7 → 98,6 − y = 33,7 + 0,550·y → 98,6 − 33,7 = 1,550·y → 64,9 = 1,550·y → y = **41,9 mmol**. Comprobación: 56,7/103,2 = 0,549 ✓
-
-**④ mL:** 41,9 / 12 = **3,49 mL** de HCl 12 M.
+**⑤ Los mL:** 41,9 mmol / 12 M = **3,49 mL de HCl 12 M** (el profesor: 3,48 mL, por redondeo).
 
 RESULTADO: **a) pH = 9,47 · b) 3,49 mL de HCl 12 M** (el profesor: 9,46 y 3,48 mL, por redondeo)
 
 **Lo que tienes que llevarte:**
 - **(NH₄)₂SO₄ da 2 NH₄⁺.** Fíjate siempre en los subíndices de la sal.
+- **Si te dan gramos**, el primer paso es siempre g ÷ M = mol (× 1000 = mmol), y luego multiplicar por los iones que suelta cada fórmula.
 
 ##### P10-37 · Primera convocatoria, 23 de enero de 2020 (ej. 4) · NaH₂PO₄ hasta pH 8,0: ¿NaOH o HCl?
 
