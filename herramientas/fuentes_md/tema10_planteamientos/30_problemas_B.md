@@ -719,25 +719,38 @@ RESULTADO: **pH de la trietilamina = 12,06 · pH del cloruro de trietilamonio = 
 
 ### Los detalles del enunciado
 
-- **«ácido succínico (butanodioico), pKa1 = 4,2, pKa2 = 5,6, 0,500 M»**: diprótico H₂C₄H₄O₄. Solo con Ka1 para el pH (tipo A).
-- **«hidrogenosuccinato sódico 0,300 M»**: NaHC₄H₄O₄ → HC₄H₄O₄⁻, **anfótero**.
-- **«se mezclan 300 mL de la primera y 500 mL de la segunda»**: 150 mmol de H₂C₄H₄O₄ + 150 mmol de HC₄H₄O₄⁻: **par del 1.er H** → pKa1.
+- **«ácido succínico (ácido butanodioico)… 0,500 M»**: es H₂C₄H₄O₄. Tiene **dos** grupos COOH, así que tiene **dos H** que puede soltar: es diprótico (Paso 5 del Tipo A). La fila es H₂C₄H₄O₄ →(1.er H) HC₄H₄O₄⁻ →(2.º H) C₄H₄O₄²⁻.
+- **«pKa1 = 4,2, pKa2 = 5,6»**: el pKa1 es el del 1.er H y el pKa2 el del 2.º.
+- **«hidrogenosuccinato sódico 0,300 M»**: es NaHC₄H₄O₄, una sal. Al disolverse da Na⁺ y HC₄H₄O₄⁻, el que ya ha perdido el 1.er H pero conserva el 2.º.
+- **«Si se mezclan 300 mL de la primera y 500 mL de la segunda»**: un tercer vaso con las dos cosas juntas.
 
-**Datos:** 0,500 M H₂C₄H₄O₄ · 0,300 M HC₄H₄O₄⁻ · 300 + 500 mL · pKa1 = 4,2 · pKa2 = 5,6. **Me piden:** los tres pH.
+**Datos:** H₂C₄H₄O₄ 0,500 M · NaHC₄H₄O₄ 0,300 M · pKa1 = 4,2 · pKa2 = 5,6 · 300 mL + 500 mL. **Me piden:** el pH de cada disolución y el de la mezcla.
 
-**¿Qué pasa? Momento a momento:** el ácido solo suelta un poco de H⁺ (Ka1); el HC₄H₄O₄⁻ solo, anfótero; juntos, **mitad y mitad** de un par → pH = pKa1.
+**Antes de nada: son TRES vasos distintos.** Cada uno es un problema pequeño:
 
-**Lo que vamos a hacer:** Ácido débil con Ka1 (①). Anfótero: media de los dos pKa (②). mmol y H-H (③).
+| Vaso | Qué tiene | Qué es | Cómo se hace |
+|---|---|---|---|
+| **Vaso 1** | solo H₂C₄H₄O₄ 0,500 M | un ácido débil | tabla con la Ka1 |
+| **Vaso 2** | solo NaHC₄H₄O₄ 0,300 M | un anfótero | media de los dos pKa |
+| **Vaso 3** | 300 mL del 1 + 500 mL del 2 | un tampón | Henderson-Hasselbalch |
+
+**Lo que vamos a hacer:** Vaso 1: la Ka1 (①), la tabla y el pH (②). Vaso 2: la sal se rompe (③) y el pH con la media de los pKa (④). Vaso 3: los mmol de cada uno (⑤), si reaccionan (⑥) y el pH (⑦).
 
 [[PLAN
-H₂C₄H₄O₄ 0,500 M --[① x = √(Ka1·c)]--> !pH 2,3
-HC₄H₄O₄⁻ 0,300 M --[② anfótero: (pKa1 + pKa2)/2]--> !pH 4,9
-150 mmol H₂C₄H₄O₄ + 150 mmol HC₄H₄O₄⁻ --[③ H-H con pKa1]--> !pH mezcla
+Vaso 1: H₂C₄H₄O₄ 0,500 M --[① Ka1 = 10^−4,2 · ② tabla, x = √(Ka1·c)]--> [H₃O⁺] = 5,6·10⁻³ M --[pH = −log]--> !pH 2,3
+Vaso 2: HC₄H₄O₄⁻ 0,300 M --[④ anfótero: (4,2 + 5,6)/2]--> !pH 4,9
+Vaso 3: 150 mmol H₂C₄H₄O₄ + 150 mmol HC₄H₄O₄⁻ --[⑦ H-H con pKa1: log(150/150) = 0]--> !pH 4,2
 ]]
 
-**① Ácido succínico** (Ka1 = 10⁻⁴·² = 6,3·10⁻⁵; atajo)
+#### 🧪 Vaso 1 · El ácido succínico solo
 
-Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
+[[IMG img/t10_P10-13_L1.svg 100%]]
+
+**① Su Ka1.** El ácido succínico tiene dos H, pero para el pH solo cuenta el **primero**: el 2.º se suelta mucho menos, y además el H₃O⁺ que ya ha soltado el 1.º lo frena. Es lo mismo que en el P10-4. Ka1 = 10 elevado a menos el pKa1:
+
+$$K_{a1} = 10^{-4{,}2} = 6{,}3\cdot 10^{-5}$$
+
+**② La tabla** (como el profesor en el Ejercicio 10.1):
 
 **Reacción** H₂C₄H₄O₄ + H₂O ⇌ HC₄H₄O₄⁻ + H₃O⁺
 
@@ -747,15 +760,27 @@ Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
 | Cambio | −x | +x | +x |
 | **Equilibrio** | **0,500 − x** | **x** | **x** |
 
-$$K_{a1} = \dfrac{[\text{HC}_{4}\text{H}_{4}\text{O}_{4}^{-}]\cdot[\text{H}_{3}\text{O}^{+}]}{[\text{H}_{2}\text{C}_{4}\text{H}_{4}\text{O}_{4}]} = \dfrac{x\cdot x}{0{,}500 - x}$$
+$$K_{a1} = \dfrac{[\text{HC}_4\text{H}_4\text{O}_4^-]\cdot[\text{H}_3\text{O}^+]}{[\text{H}_2\text{C}_4\text{H}_4\text{O}_4]} = \dfrac{x\cdot x}{0{,}500 - x} = 6{,}3\cdot 10^{-5}$$
 
-**¿Puedo quitar la x de «0,500 − x»?** Sí: c = 0,500 es mucho mayor que 100·Ka1 = 6,3·10⁻³. Eso quiere decir que se rompe muy poco, así que x es tan pequeña al lado de 0,500 que restarla no cambia nada: 0,500 − x ≈ 0,500. Queda Ka1 = x²/0,500 → paso el 0,500 multiplicando: x² = Ka1·0,500 → raíz: x = √(Ka1·0,500):
+**¿Quito la x de «0,500 − x»?** Sí: 100·Ka1 = 6,3·10⁻³, y 0,500 es mucho mayor. Se rompe tan poco que 0,500 − x ≈ 0,500. Queda x²/0,500 = 6,3·10⁻⁵:
+1. Paso el 0,500 multiplicando: x² = 6,3·10⁻⁵ · 0,500 = 3,15·10⁻⁵.
+2. Hago la raíz: x = √(3,15·10⁻⁵) = **5,6·10⁻³ M** = [H₃O⁺].
 
-$$x = \sqrt{6{,}3\cdot10^{-5}\cdot0{,}500} = 5{,}6\cdot10^{-3}\ \text{M} \quad\Rightarrow\quad \text{pH} = 2{,}25 \approx 2{,}3$$
+$$\text{pH} = -\log(5{,}6\cdot 10^{-3}) = 2{,}25 \approx 2{,}3$$
 
-La x es el **[H₃O⁺]**, así que pH = −log x.
+**¿Tiene sentido?** Es un ácido, así que el pH es menor que 7 ✔. Se ha roto 5,6·10⁻³/0,500 = 0,011, el 1,1 %: **1 de cada 90**, y quitar la x estaba bien.
 
-**② Hidrogenosuccinato** (anfótero)
+#### 🧪 Vaso 2 · El hidrogenosuccinato sódico solo (otro vaso, empiezo de cero)
+
+[[IMG img/t10_P10-13_L2.svg 100%]]
+
+**③ La sal se rompe entera** (→):
+
+**Reacción** NaHC₄H₄O₄ → Na⁺ + HC₄H₄O₄⁻
+
+Queda **0,300 M de HC₄H₄O₄⁻** y 0,300 M de Na⁺. El Na⁺ no hace nada (Paso 4 del Tipo A).
+
+**④ El HC₄H₄O₄⁻ es un anfótero.** Mira la fila: H₂C₄H₄O₄ → **HC₄H₄O₄⁻** → C₄H₄O₄²⁻. Está **en medio**: le queda un H, así que puede darlo (y hacerse C₄H₄O₄²⁻) o coger otro (y volver a ser H₂C₄H₄O₄). Es el mismo caso que el P10-2 y el vaso 1 del P10-10.
 
 **La forma más corta (la del examen): la media de los dos pKa.** El HC₄H₄O₄⁻ es anfótero: unos HC₄H₄O₄⁻ dan su H (eso baja el pH) y otros cogen uno (eso lo sube). Se compensan, y el pH se queda **justo a mitad de camino** entre los dos pKa. Es la fórmula de la diapositiva, y el profesor llega a ella al final del Ejercicio 10.5:
 
@@ -802,11 +827,30 @@ $$[\text{H}_3\text{O}^+] = \dfrac{K_{a1}\cdot[\text{H}_{2}\text{C}_{4}\text{H}_{
 
 Sale lo mismo que con la media: **pH = 4,9** ✔.
 
-**③ Mezcla:** 300 · 0,500 = 150 mmol de H₂C₄H₄O₄ (ácido) y 500 · 0,300 = 150 mmol de HC₄H₄O₄⁻ (base)
+#### 🧪 Vaso 3 · Mezclo 300 mL del vaso 1 con 500 mL del vaso 2
 
-$$\text{pH} = 4{,}2 + \log\dfrac{150}{150} = 4{,}2$$
+[[IMG img/t10_P10-13_L3.svg 100%]]
 
-RESULTADO: **pH(H₂C₄H₄O₄) = 2,3 · pH(HC₄H₄O₄⁻) = 4,9 · pH(mezcla) = 4,2**
+**⑤ Cuántos mmol echo de cada uno** (mL × M = mmol):
+- Del vaso 1: 300 mL · 0,500 M = **150 mmol de H₂C₄H₄O₄**.
+- Del vaso 2: 500 mL · 0,300 M = **150 mmol de HC₄H₄O₄⁻** (y 150 de Na⁺, que no hace nada).
+
+El volumen total es 300 + 500 = 800 mL.
+
+**⑥ ¿Reaccionan al mezclarlos?** El H₂C₄H₄O₄ y el HC₄H₄O₄⁻ están uno al lado del otro en la fila: se diferencian en **un** H, el 1.º. Son la misma pareja, así que **no reaccionan** (Paso 1 del Tipo B). Hay mucho de los dos a la vez: es un **tampón**.
+
+**⑦ El pH, con Henderson-Hasselbalch directo** (como el profesor en el 10.7):
+- **¿Qué pKa?** La pareja se diferencia en el **1.er H**, así que va el **pKa1 = 4,2**. Ojo: no es el pKa2. El pKa2 sería para la pareja HC₄H₄O₄⁻ / C₄H₄O₄²⁻, y en este vaso no hay C₄H₄O₄²⁻.
+- **¿Quién va arriba?** La que no tiene ese H, el HC₄H₄O₄⁻. Abajo va el H₂C₄H₄O₄.
+- Como están los dos en los mismos 800 mL, pongo los mmol directamente:
+
+$$\text{pH} = \text{p}K_{a1} + \log\dfrac{n(\text{HC}_4\text{H}_4\text{O}_4^-)}{n(\text{H}_2\text{C}_4\text{H}_4\text{O}_4)} = 4{,}2 + \log\dfrac{150}{150} = 4{,}2 + \log 1 = 4{,}2 + 0 = 4{,}2$$
+
+log 1 = 0, porque 10⁰ = 1. **Regla:** cuando hay **mitad y mitad** de la pareja, el pH es justo el pKa.
+
+**¿Tiene sentido?** El vaso 1 tenía pH 2,3 y el vaso 2 tenía 4,9. La mezcla queda entre los dos, en 4,2 ✔.
+
+RESULTADO: **vaso 1 (H₂C₄H₄O₄): pH 2,3 · vaso 2 (NaHC₄H₄O₄): pH 4,9 · vaso 3 (mezcla): pH 4,2**
 
 **Lo que tienes que llevarte:**
 - **H₂A + HA⁻ → pKa1; HA⁻ + A²⁻ → pKa2.** Mitad y mitad → pH = pKa.

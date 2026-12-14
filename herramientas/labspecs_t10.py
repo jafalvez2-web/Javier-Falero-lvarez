@@ -1032,6 +1032,67 @@ D['P10-12_L2'] = L12_2
 D['P10-12_L3'] = L12_3
 
 
+# ------------------------------------------------------------------ P10-13 en escenas de laboratorio
+C_H2S, C_HS, C_S = RO, NA, VE
+H2S_, HS_, S_ = 'H₂C₄H₄O₄', 'HC₄H₄O₄⁻', 'C₄H₄O₄²⁻'
+
+
+def L13_1():
+    o = [_cab(1, 'Vaso 1 · Ácido succínico H₂C₄H₄O₄ 0,500 M solo', RO)]
+    o.append(vaso(150, 240, 120, 120, 'agua', .6))
+    o.append(_phmetro(18, 52, '2,3', 178, 228, RO))
+    o.append(t(150, 258, 'el pH-metro marca 2,3', 10.5, 'bold', '#333'))
+    cx, cy, r = 470, 152, 95
+    o.append(_lupa(cx, cy, r, (205, 190)))
+    for (dx, dy) in ((-35, -60), (35, -60), (-45, 62), (40, 62)):
+        o.append(_el(cx + dx, cy + dy, H2S_, C_H2S, 8.5))
+    o.append(_el(cx - 32, cy + 6, H2S_, C_H2S, 8.5) + _m(cx + 52, cy + 4, 'H₂O', C_H2O, 16))
+    o.append(_pasa_h(cx - 25, cy, cx + 46, cy - 2))
+    o.append(t(cx - 32, cy + 36, f'→ {HS_}', 10, 'bold', C_HS) + t(cx + 55, cy + 34, '→ H₃O⁺', 10.5, 'bold', RO))
+    o.append(_txt(585, 62, ['Ácido débil con', 'DOS H: suelta', 'el 1.º (Ka1)'], RO, 10.5))
+    o.append(_txt(585, 128, ['Solo 1 de cada 90', 'lo suelta', '(el 2.º H, aún menos:', 'no cuenta)'], MO, 10.5))
+    return fig(272, ''.join(o))
+
+
+def L13_2():
+    o = [_cab(2, 'Vaso 2 · Hidrogenosuccinato sódico NaHC₄H₄O₄ 0,300 M solo (otro vaso)', NA)]
+    o.append(vaso(150, 240, 120, 120, 'agua', .6))
+    o.append(_phmetro(18, 52, '4,9', 178, 228, NA))
+    o.append(t(150, 258, 'el pH-metro marca 4,9', 10.5, 'bold', '#333'))
+    cx, cy, r = 470, 152, 95
+    o.append(_lupa(cx, cy, r, (205, 190)))
+    for (dx, dy) in ((-35, -60), (35, -60), (-45, 62), (40, 62)):
+        o.append(_el(cx + dx, cy + dy, HS_, C_HS, 8.5))
+    o.append(_m(cx - 80, cy - 10, 'Na⁺', C_NA, 11) + _m(cx + 82, cy + 20, 'Na⁺', C_NA, 11))
+    o.append(_el(cx - 30, cy + 6, HS_, C_HS, 8.5) + _el(cx + 38, cy + 6, HS_, C_HS, 8.5))
+    o.append(_pasa_h(cx - 30, cy, cx + 38, cy))
+    o.append(t(cx - 30, cy + 36, f'→ {S_}', 10, 'bold', C_S) + t(cx + 40, cy + 36, f'→ {H2S_}', 10, 'bold', C_H2S))
+    o.append(_txt(585, 62, ['Está EN MEDIO:', 'le queda 1 H', '→ anfótero'], NA, 10.5))
+    o.append(_txt(585, 125, ['Uno da su H,', 'otro lo coge:', 'se compensan →', 'pH a mitad de', '4,2 y 5,6'], MO, 10.5))
+    return fig(272, ''.join(o))
+
+
+def L13_3():
+    o = [_cab(3, 'Vaso 3 · Mezclo 300 mL del vaso 1 con 500 mL del vaso 2', MO)]
+    o.append(_botella(40, 240, '1', 'H₂C₄H₄O₄|0,500 M', C_H2S) + _botella(110, 240, '2', 'NaHC₄H₄O₄|0,300 M', C_HS))
+    o.append(_vierte(40, 140, 200, 150, '300 mL', C_H2S) + _vierte(110, 140, 215, 165, '500 mL', C_HS))
+    o.append(vaso(225, 250, 110, 105, 'agua', .75))
+    o.append(t(225, 266, '800 mL · pH 4,2', 10.5, 'bold', '#333'))
+    cx, cy, r = 580, 150, 95
+    o.append(_lupa(cx, cy, r, (275, 200)))
+    for k, (dx, dy) in enumerate(((-35, -60), (35, -60), (-50, -15), (30, -15), (-45, 30), (35, 30))):
+        o.append(_el(cx + dx, cy + dy, H2S_ if k % 2 == 0 else HS_, C_H2S if k % 2 == 0 else C_HS, 8))
+    o.append(_m(cx - 10, cy + 72, 'Na⁺', C_NA, 11))
+    o.append(_txt(300, 62, ['150 mmol H₂C₄H₄O₄', '150 mmol HC₄H₄O₄⁻', '→ MITAD Y MITAD'], MO, 10.5))
+    o.append(_txt(300, 130, ['No reaccionan:', 'pareja del 1.er H', '→ TAMPÓN', '→ pH = pKa1 = 4,2'], VE, 10.5))
+    return fig(276, ''.join(o))
+
+
+D['P10-13_L1'] = L13_1
+D['P10-13_L2'] = L13_2
+D['P10-13_L3'] = L13_3
+
+
 
 D['P10-11'] = P([('Grupo 1: A + B + agua', [('H₂PO₄⁻', 4, 'r'), ('HPO₄²⁻', 5, 'r'), ('Na⁺', 10, 'e')], ['55 + 70 mmol en 500 mL', 'pH 7,30 · Π 15,7 atm']),
                  ('Grupo 2: B + HCl', [('HPO₄²⁻', 9, 'r'), ('H₃O⁺', 4, 'x'), ('Cl⁻', 4, 'e'), ('Na⁺', 9, 'e')], ['125 mmol HPO₄²⁻', '+ 55 mmol HCl']),
