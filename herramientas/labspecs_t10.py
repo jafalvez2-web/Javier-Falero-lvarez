@@ -3053,6 +3053,42 @@ def L62_4():
 
 for _k, _f in enumerate((L62_1, L62_2, L62_3, L62_4), 1):
     D[f'P10-62_L{_k}'] = _f
+_f63 = lambda V: ph_exacto(0.1 * V / (100 + V), 0, [(10 / (100 + V), [3.347], 0)])
+
+
+def L63_1():
+    return _montaje(1, 'Paso 0 · El montaje: NaOH en la bureta, el ácido nitroso en el matraz', AZ,
+                    'NaOH 0,10 M', AZ, '100 mL de HNO₂ 0,10 M = 10 mmol', NA,
+                    ['Cada OH⁻ le quita el H', 'a un HNO₂ (→, del todo).', 'El pH SUBE.'],
+                    ['10 mmol ÷ 0,10 M = 100 mL:', 'ahí se acaba el HNO₂', '(equivalencia).'])
+
+
+def L63_2():
+    return _esc_punto(2, 'Apartado a · V = 0: el HNO₂ solo', NA, _f63, 120, 20, 0, 'a) 2,19',
+                      [('HNO₂', C_HNO2)] * 3 + [('NO₂⁻', C_NO2), ('H₃O⁺', C_H3O)] + [('HNO₂', C_HNO2)] * 3,
+                      ['Ácido débil solo', '(⇌, con la Ka)'], ['Se rompe un 6,5 %:', '2.º grado → [H₃O⁺]', '= 6,5·10⁻³ → pH 2,19'])
+
+
+def L63_3():
+    return _esc_punto(3, 'Apartado b · V = 80 mL (8 mmol de OH⁻)', VE, _f63, 120, 20, 80, 'b) 3,95',
+                      [('NO₂⁻', C_NO2), ('NO₂⁻', C_NO2), ('HNO₂', C_HNO2), ('NO₂⁻', C_NO2), ('NO₂⁻', C_NO2), ('Na⁺', C_NA), ('NO₂⁻', C_NO2), ('Na⁺', C_NA), ('Na⁺', C_NA)],
+                      ['8 OH⁻ quitan el H', 'a 8 de los 10 HNO₂'], ['2 HNO₂ y 8 NO₂⁻', '→ tampón', '→ pH 3,95'], dl=(8, 20))
+
+
+def L63_4():
+    return _esc_punto(4, 'Apartado c · V = 100 mL (10 mmol de OH⁻): equivalencia', AZ, _f63, 120, 20, 100, 'c) 8,02',
+                      [('NO₂⁻', C_NO2)] * 4 + [('Na⁺', C_NA)] * 2 + [('NO₂⁻', C_NO2), ('HNO₂', C_HNO2), ('OH⁻', C_OH)],
+                      ['10 OH⁻ quitan el H', 'a TODOS los HNO₂'], ['Solo NO₂⁻:', 'base débil (Kb)', '→ pH 8,02'], dl=(8, 20))
+
+
+def L63_5():
+    return _esc_punto(5, 'Apartado d · V = 105 mL: me paso, sobra NaOH', RO, _f63, 120, 20, 105, 'd) 11,39',
+                      [('NO₂⁻', C_NO2), ('OH⁻', C_OH), ('NO₂⁻', C_NO2), ('NO₂⁻', C_NO2), ('Na⁺', C_NA), ('NO₂⁻', C_NO2), ('Na⁺', C_NA), ('Na⁺', C_NA)],
+                      ['10 OH⁻ se gastan;', 'sobran 0,5 mmol'], ['Manda el fuerte:', '0,5/205 = 2,44·10⁻³ M', '→ pH 11,39'], dl=(-60, -12))
+
+
+for _k, _f in enumerate((L63_1, L63_2, L63_3, L63_4, L63_5), 1):
+    D[f'P10-63_L{_k}'] = _f
 
 
 

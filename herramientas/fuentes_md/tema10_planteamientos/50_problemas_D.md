@@ -1696,27 +1696,44 @@ $$x = \sqrt{5{,}56\cdot10^{-10}\cdot0{,}190} = 1{,}03\cdot10^{-5}\ \text{M} \Rig
 
 ### Los detalles del enunciado
 
-- **«100 mL de ácido nitroso 0,10 M»**: 10 mmol; **Ka = 4,5·10⁻⁴** (pKa 3,35): 100·Ka = 0,045, cerca de c → **2.º grado** en el inicio.
-- **«NaOH 0,10 M»**: V_eq = **100 mL**.
+- **«100 mL de ácido nitroso (HNO₂) 0,10 M»**: en el **matraz**, un **ácido débil**. mmol = 100 · 0,10 = **10 mmol de HNO₂**.
+- **«se valoran con una disolución de NaOH 0,10 M»**: en la **bureta**, base fuerte. Cada OH⁻ le quita el H a un HNO₂, del todo. El pH **sube**.
+- **«Calcula el pH para: a) la disolución inicial, b) el punto en el que se han agregado 80 mL de base, c) el punto de equivalencia, d) el punto al cual se han agregado 105 mL de base»**: los **cuatro momentos típicos** de una valoración (teoría, Paso 2): inicio, antes de la equivalencia (tampón), la equivalencia, y pasada la equivalencia.
+- **«Ka = 4,5·10⁻⁴»**: pKa = −log(4,5·10⁻⁴) = **3,35**. Es una Ka bastante grande para un ácido débil: ojo en el inicio.
 
-**Datos:** 10 mmol HNO₂ · Ka 4,5·10⁻⁴ · NaOH 0,10 M. **Me piden:** pH a 0, 80, 100 y 105 mL.
+**Datos:** 10 mmol HNO₂ en 100 mL · Ka 4,5·10⁻⁴ (pKa 3,35) · NaOH 0,10 M. **Me piden:** el pH a 0, 80, 100 (equivalencia) y 105 mL.
 
-**¿Qué pasa? Momento a momento:** ácido solo → tampón (2 HNO₂ + 8 NO₂⁻) → solo NO₂⁻ (10 mmol en 200 mL) → sobran 0,5 mmol de OH⁻ en 205 mL.
+**Antes de nada: ¿cuándo se acaba el HNO₂?**
 
 **Reacción** HNO₂ + OH⁻ → NO₂⁻ + H₂O
 
-**Lo que vamos a hacer:** Inicio (①). Tampón (②). Equivalencia (③). Exceso (④).
+Equivalencia: 10 mmol / 0,10 M = **100 mL**.
+
+| Apartado | V (mL) | mmol OH⁻ | Qué hay en el matraz | Cómo saco el pH |
+|---|---|---|---|---|
+| **a** | 0 | 0 | solo HNO₂ | ácido débil (Ka) |
+| **b** | 80 | 8 | 2 HNO₂ + 8 NO₂⁻ | tampón: H-H |
+| **c** | 100 | 10 | solo NO₂⁻ | base débil (Kb = Kw/Ka) |
+| **d** | 105 | 10,5 | NO₂⁻ + sobra 0,5 OH⁻ | manda el fuerte |
+
+**Lo que vamos a hacer:** a) tabla con x y 2.º grado (①); b) tabla y H-H (②); c) tabla, concentración y tabla con x con la Kb (③); d) tabla y el OH⁻ que sobra (④).
 
 [[PLAN
-HNO₂ 0,10 M --[① 2.º grado]--> !2,19
-80 mL: 2 · 8 --[② H-H]--> !3,95
-100 mL: NO₂⁻ 0,050 M --[③ Kb]--> !8,02
-105 mL: 0,5 mmol OH⁻ / 205 mL --[④]--> !11,39
+a) HNO₂ 0,10 M --[① Ka · 2.º grado → 6,49·10⁻³ M]--> !2,19 ≈ 2,2
+b) 10 HNO₂ + 8 OH⁻ --[② tabla → 2 / 8 · H-H]--> !3,95
+c) 10 NO₂⁻ en 200 mL --[③ Kb = Kw/Ka · √(Kb·c)]--> !8,02 ≈ 8,0
+d) 10,5 OH⁻ − 10 = 0,5 --[④ ÷ 205 mL → pOH]--> !11,39 ≈ 11,4
 ]]
 
-**① Inicio**
+#### 🧪 Paso 0 · El montaje
 
-Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
+[[IMG img/t10_P10-63_L1.svg 100%]]
+
+#### 🧪 Apartado a · La disolución inicial
+
+[[IMG img/t10_P10-63_L2.svg 100%]]
+
+**①** Ácido débil solo (como el 10.1 del profesor):
 
 **Reacción** HNO₂ + H₂O ⇌ NO₂⁻ + H₃O⁺
 
@@ -1726,19 +1743,56 @@ Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
 | Cambio | −x | +x | +x |
 | **Equilibrio** | **0,10 − x** | **x** | **x** |
 
-$$K_a = \dfrac{[\text{NO}_{2}^{-}]\cdot[\text{H}_{3}\text{O}^{+}]}{[\text{HNO}_{2}]} = \dfrac{x\cdot x}{0{,}10 - x}$$
+$$K_a = \dfrac{[\text{NO}_{2}^{-}]\cdot[\text{H}_{3}\text{O}^{+}]}{[\text{HNO}_{2}]} = \dfrac{x\cdot x}{0{,}10 - x} = 4{,}5\cdot10^{-4}$$
 
-**¿Puedo quitar la x de «0,10 − x»?** No. 100·Ka = 0,045 no es mucho menor que c = 0,10: se rompe bastante y la x no se puede despreciar. Me quedo con la ecuación entera: paso el (0,10 − x) multiplicando, x² = Ka·(0,10 − x) = Ka·0,10 − Ka·x, y lo paso todo a un lado: x² + Ka·x − Ka·0,10 = 0. Es de 2.º grado (a = 1, b = Ka, y el número suelto −Ka·0,10); con la fórmula x = [−b + √(b² − 4·a·(número suelto))]/2 (me quedo con el +, porque con el − la x saldría negativa):
+**¿Puedo quitar la x?** 100·Ka = 0,045 y c = 0,10: solo es algo más del doble, **por los pelos**. Resuelvo la ecuación entera, paso a paso:
+1. Paso el (0,10 − x) multiplicando: x² = 4,5·10⁻⁴ · (0,10 − x).
+2. Reparto: x² = 4,5·10⁻⁵ − 4,5·10⁻⁴·x.
+3. Todo a la izquierda: **x² + 4,5·10⁻⁴·x − 4,5·10⁻⁵ = 0** (a = 1, b = 4,5·10⁻⁴, número suelto = −4,5·10⁻⁵).
+4. Fórmula: x = [−b + √(b² − 4·a·(número suelto))] / 2a.
+5. Dentro de la raíz: b² = 2,0·10⁻⁷; −4·1·(−4,5·10⁻⁵) = 1,8·10⁻⁴; suma = **1,802·10⁻⁴** → raíz = **0,01342**.
+6. x = (−0,00045 + 0,01342) / 2 = 0,01297 / 2 = **6,49·10⁻³ M** = [H₃O⁺].
+7. pH = −log(6,49·10⁻³) = **2,19** ≈ 2,2.
 
-$$x = \dfrac{-4{,}5\cdot10^{-4} + \sqrt{(4{,}5\cdot10^{-4})^2 + 4\cdot4{,}5\cdot10^{-4}\cdot0{,}10}}{2} = 6{,}5\cdot10^{-3}\ \text{M} \Rightarrow \text{pH} = 2{,}19$$
+$$x = \dfrac{-4{,}5\cdot10^{-4} + \sqrt{(4{,}5\cdot10^{-4})^2 + 4\cdot4{,}5\cdot10^{-5}}}{2} = 6{,}49\cdot10^{-3}\ \text{M} \Rightarrow \text{pH} = 2{,}19$$
 
-La x es el **[H₃O⁺]**, así que pH = −log x.
+(Quitando la x: x = √(4,5·10⁻⁵) = 6,71·10⁻³ → pH 2,17. Al redondear, 2,2 igual.)
 
-**② 80 mL:** entran 80 · 0,10 = 8 mmol de OH⁻ → quedan 10 − 8 = 2 de HNO₂ y se forman 8 de NO₂⁻ → 3,35 + log (8/2) = 3,35 + 0,60 = **3,95**.
+#### 🧪 Apartado b · 80 mL
 
-**③ 100 mL** (Kb = 10⁻¹⁴/4,5·10⁻⁴ = 2,2·10⁻¹¹)
+[[IMG img/t10_P10-63_L3.svg 100%]]
 
-Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
+**②** 80 mL · 0,10 M = **8 mmol de OH⁻**:
+
+| | HNO₂ | OH⁻ | NO₂⁻ |
+|---|---|---|---|
+| Antes (mmol) | 10 | 8 | 0 |
+| Reacciona | −8 | −8 | +8 |
+| **Después** | **2** | **0** | **8** |
+
+Tampón → H-H:
+
+$$\text{pH} = 3{,}35 + \log\dfrac{8}{2}$$
+
+1. 8/2 = **4**.
+2. log 4 = **0,60**.
+3. pH = 3,35 + 0,60 = **3,95** (el profesor pone 3,9).
+
+**¿Tiene sentido?** Más base que ácido → por encima del pKa ✔.
+
+#### 🧪 Apartado c · La equivalencia (100 mL)
+
+[[IMG img/t10_P10-63_L4.svg 100%]]
+
+**③** 10 mmol de OH⁻: todos los HNO₂ pasan a NO₂⁻:
+
+| | HNO₂ | OH⁻ | NO₂⁻ |
+|---|---|---|---|
+| Antes (mmol) | 10 | 10 | 0 |
+| Reacciona | −10 | −10 | +10 |
+| **Después** | **0** | **0** | **10** |
+
+Solo NO₂⁻ → **base débil**. 10 mmol en 100 + 100 = **200 mL** → c = **0,050 M**. Kb = Kw / Ka = 10⁻¹⁴ / 4,5·10⁻⁴ = **2,22·10⁻¹¹**.
 
 **Reacción** NO₂⁻ + H₂O ⇌ HNO₂ + OH⁻
 
@@ -1750,18 +1804,41 @@ Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
 
 $$K_b = \dfrac{[\text{HNO}_{2}]\cdot[\text{OH}^{-}]}{[\text{NO}_{2}^{-}]} = \dfrac{x\cdot x}{0{,}050 - x}$$
 
-**¿Puedo quitar la x de «0,050 − x»?** Sí: c = 0,050 es mucho mayor que 100·Kb = 2,2·10⁻⁹. Eso quiere decir que se rompe muy poco, así que x es tan pequeña al lado de 0,050 que restarla no cambia nada: 0,050 − x ≈ 0,050. Queda Kb = x²/0,050 → paso el 0,050 multiplicando: x² = Kb·0,050 → raíz: x = √(Kb·0,050):
+**¿Puedo quitar la x?** 100·Kb = 2,22·10⁻⁹, muchísimo menor que 0,050 → **sí**.
+1. x² = 2,22·10⁻¹¹ · 0,050 = **1,11·10⁻¹²**.
+2. x = √(1,11·10⁻¹²) = **1,05·10⁻⁶ M** = [OH⁻].
+3. pOH = −log(1,05·10⁻⁶) = **5,98**.
+4. pH = 14 − 5,98 = **8,02** ≈ 8,0.
 
-$$[\text{OH}^-] = \sqrt{2{,}2\cdot10^{-11}\cdot0{,}050} = 1{,}05\cdot10^{-6}\ \text{M} \Rightarrow \text{pOH} = 5{,}98 \quad \text{pH} = 8{,}02$$
+$$[\text{OH}^-] = \sqrt{2{,}22\cdot10^{-11}\cdot0{,}050} = 1{,}05\cdot10^{-6}\ \text{M} \Rightarrow \text{pOH} = 5{,}98 \quad \text{pH} = 8{,}02$$
 
-Ojo: aquí la x es el **[OH⁻]** (la reacción suelta OH⁻), así que primero sale el pOH = −log x, y luego pH = 14 − pOH.
+**¿Tiene sentido?** Ácido débil + base fuerte → equivalencia básica ✔ (poco, porque el NO₂⁻ es una base muy débil).
 
-**④ 105 mL:** [OH⁻] = 0,5/205 = 2,44·10⁻³ M → pOH 2,61 → **11,39**.
+#### 🧪 Apartado d · 105 mL: me paso
 
-RESULTADO: **a) 2,2 · b) 3,9 (3,95) · c) 8,0 · d) 11,4**
+[[IMG img/t10_P10-63_L5.svg 100%]]
+
+**④** 105 mL · 0,10 M = **10,5 mmol de OH⁻**:
+
+| | HNO₂ | OH⁻ | NO₂⁻ |
+|---|---|---|---|
+| Antes (mmol) | 10 | 10,5 | 0 |
+| Reacciona | −10 | −10 | +10 |
+| **Después** | **0** | **0,5** | **10** |
+
+**Sobra base fuerte** (0,5 mmol de OH⁻). Manda ella:
+1. Volumen: 100 + 105 = **205 mL**.
+2. [OH⁻] = 0,5 / 205 = **2,44·10⁻³ M**.
+3. pOH = −log(2,44·10⁻³) = **2,61**.
+4. pH = 14 − 2,61 = **11,39** ≈ 11,4.
+
+**¿Tiene sentido?** Con solo 5 mL de más el pH salta de 8 a 11,4: es el salto ✔.
+
+**Resultado: a) 2,2 · b) 3,95 (prof. 3,9) · c) 8,0 · d) 11,4** (el profesor: 2,2 · 3,9 · 8,0 · 11,4 ✔).
 
 **Lo que tienes que llevarte:**
 - **Los cuatro momentos de la tabla del Paso 2**, uno detrás de otro.
+- Ácido débil + base fuerte: inicio con Ka (si va justo, 2.º grado), antes de la equivalencia H-H, en la equivalencia base débil con Kb = Kw/Ka, después manda el OH⁻ que sobra.
 
 ##### P10-64 · Convocatoria de junio, 10 de junio de 2013 (ej. 4) y 3ª convocatoria, 2 de diciembre de 2019 · Propionato sódico con HCl 0,9310 M
 
