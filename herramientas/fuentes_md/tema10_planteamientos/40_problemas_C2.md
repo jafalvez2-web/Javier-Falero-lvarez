@@ -193,37 +193,95 @@ RESULTADO: **hay que echar HCl: 9,6 mL de HCl 10 M**
 
 ### Los detalles del enunciado
 
-- **«bote de su hidrocloruro ((HOCH₂)₃CNH₃Cl)»**: es la forma **ácida** del par ((HOCH₂)₃CNH₃⁺). Para tener (HOCH₂)₃CNH₂ hay que echar **NaOH**.
-- **«concentración total en (HOCH₂)₃CNH₂ 0,500 M»** en 1 L: (HOCH₂)₃CNH₂ + (HOCH₂)₃CNH₃⁺ = **500 mmol**. Todos salen del (HOCH₂)₃CNH₃Cl.
-- **«pKb de 5,91»**: pKa((HOCH₂)₃CNH₃⁺) = **8,09**.
+- **«Una disolución reguladora muy frecuente en el estudio de procesos bioquímicos es la base débil TRIS, (HOCH₂)₃C-NH₂, que tiene un pKb de 5,91 a 25 °C»**: la misma base del P10-24 y P10-32. El profesor la llama **«TRIS»**. Su ácido (con un H más) es **(HOCH₂)₃CNH₃⁺**.
+- **De pKb a pKa:** pKa = 14 − 5,91 = **8,09** (el de la pareja (HOCH₂)₃CNH₃⁺ / (HOCH₂)₃CNH₂).
+- **«Se dispone de un bote de su hidrocloruro (TRIS-Cl: (HOCH₂)₃C-NH₃⁺Cl⁻)»**: un sólido. «Hidrocloruro» = la base que ya ha cogido un H del HCl: es una sal, que al disolverse se rompe en **(HOCH₂)₃CNH₃⁺** (el **ácido** de la pareja) + Cl⁻. O sea: **del bote solo sale el ácido**.
+- **«y de disoluciones de NaOH 10 M y HCl 10 M»**: dos botellas. ¿Cuál uso? Me falta la **base** de la pareja: tengo que **quitarle un H** a una parte del ácido → eso lo hace la **NaOH**. El HCl no sirve (pondría H, y el ácido ya lo tiene).
+- **«a) ¿Cómo prepararías un litro de una disolución reguladora de pH = 7,79 de concentración total en TRIS 0,500 M?»**:
+  - un litro = el vaso final tiene 1000 mL;
+  - «concentración total en TRIS 0,500 M» = la base **más** su ácido suman 0,500 M → en 1 L, **500 mmol entre los dos**.
+- **«M((HOCH₂)₃C-NH₃⁺Cl⁻) = 157,60 g/mol»**: para pasar mmol a gramos.
 
-**Datos:** 500 mmol (HOCH₂)₃CNH₃Cl (157,60 g/mol) · pKa 8,09 · NaOH 10 M. **Me piden:** cómo prepararlo.
+**Datos:** pKa = 8,09 · bote de (HOCH₂)₃CNH₃Cl (157,60 g/mol) · NaOH 10 M · 1 L · pH 7,79 · base + ácido = 500 mmol. **Me piden:** cuántos gramos peso y cuántos mL de NaOH echo.
 
-**¿Qué pasa? Momento a momento:** peso 500 mmol de (HOCH₂)₃CNH₃Cl → la NaOH pasa una parte a (HOCH₂)₃CNH₂ → enraso a 1 L.
+**Antes de nada: ¿cuánto peso?** Todo el TRIS (base + ácido) sale del bote, porque la NaOH no crea TRIS nuevo, solo le quita el H a una parte. Así que **del bote saco 500 mmol**.
+
+**Y son TRES momentos:**
+
+| Momento | Qué hago | Cómo |
+|---|---|---|
+| **1** | peso la sal y la disuelvo | 500 mmol × 157,60 → gramos |
+| **2** | echo NaOH hasta pH 7,79 | tabla en mmol + H-H al revés |
+| **3** | añado agua hasta 1 L (enrasar) | el pH no cambia |
+
+**Lo que vamos a hacer:**
+- Momento 1: los gramos (①).
+- Momento 2: qué hace la NaOH y la tabla (②), la y con H-H (③), y los mL (④).
+- Momento 3: enrasar y comprobar la concentración total (⑤).
+
+[[PLAN
+Momento 1: 500 mmol (HOCH₂)₃CNH₃Cl --[① × 157,60 mg/mmol]--> !78,8 g
+Momento 2: 500 ácido + y OH⁻ --[③ y/(500 − y) = 10^−0,30]--> y = 167 mmol --[④ ÷ 10 M]--> !16,7 mL de NaOH 10 M
+Momento 3: 167 base + 333 ácido --[⑤ agua hasta 1 L]--> !0,500 M · pH 7,79
+]]
+
+#### 🧪 Momento 1 · Peso la sal
+
+[[IMG img/t10_P10-40_L1.svg 100%]]
+
+**① Los gramos.** 500 mmol = 0,500 mol. Gramos = mol × M:
+
+$$m = 0{,}500\ \text{mol}\cdot157{,}60\ \tfrac{\text{g}}{\text{mol}} = 78{,}8\ \text{g}$$
+
+Al disolverla se rompe entera: (HOCH₂)₃CNH₃Cl → (HOCH₂)₃CNH₃⁺ + Cl⁻. Tengo **500 mmol del ácido** y nada de base. (Lo disuelvo en un poco de agua, no en el litro entero, para dejar sitio a la NaOH y luego enrasar.)
+
+#### 🧪 Momento 2 · Echo la NaOH
+
+[[IMG img/t10_P10-40_L2.svg 100%]]
+
+**② Qué hace la NaOH:** se rompe entera (NaOH → Na⁺ + OH⁻) y cada OH⁻ le **quita el H** a un (HOCH₂)₃CNH₃⁺, del todo:
 
 **Reacción** (HOCH₂)₃CNH₃⁺ + OH⁻ → (HOCH₂)₃CNH₂ + H₂O
 
-**Lo que vamos a hacer:** Gramos de (HOCH₂)₃CNH₃Cl (①). H-H con y (②). mL de NaOH (③).
+La NaOH que echo la llamo **y mmol**:
 
-[[PLAN
-500 mmol --[① × 157,60]--> !78,8 g (HOCH₂)₃CNH₃Cl --[② y/(500 − y) = 10^−0,30]--> y = 167 mmol --[③ ÷ 10 M]--> !16,7 mL NaOH
-]]
+| | (HOCH₂)₃CNH₃⁺ | OH⁻ (de la NaOH) | (HOCH₂)₃CNH₂ |
+|---|---|---|---|
+| Antes (mmol) | 500 | y | 0 |
+| Reacciona | −y | −y | +y |
+| **Después** | **500 − y** | **0** | **y** |
 
-**① Gramos:** 500 mmol · 157,60 = **78,8 g**.
+Fíjate: base + ácido = y + (500 − y) = **500** siempre. La NaOH no cambia el total, solo el reparto.
 
-**② H-H** (base = (HOCH₂)₃CNH₂ = y)
+**③ H-H con pH 7,79.** Arriba la base ((HOCH₂)₃CNH₂, y), abajo el ácido ((HOCH₂)₃CNH₃⁺, 500 − y):
 
-$$\dfrac{y}{500 - y} = 10^{7{,}79-8{,}09} = 0{,}501 \Rightarrow y = \dfrac{0{,}501\cdot500}{1{,}501} = 167\ \text{mmol}$$
+$$7{,}79 = 8{,}09 + \log\dfrac{y}{500 - y}$$
 
-**Despeje** (molde 1 del Paso 3, y = r·n/(1 + r)): 0,501 · 500 = 250,5 → 250,5/1,501 = **167 mmol**. Comprobación: 167/333 = 0,50 ✓
+Despejo la y paso a paso (molde 1 del Paso 3):
+1. Paso el 8,09 restando: log[y/(500 − y)] = 7,79 − 8,09 = **−0,30**.
+2. Quito el log: y/(500 − y) = 10⁻⁰·³⁰ = **0,501** (o sea, casi exactamente ½).
+3. Paso el (500 − y) multiplicando: y = 0,501·(500 − y) = 0,501·500 − 0,501·y = **250,5 − 0,501·y**.
+4. Junto las y a la izquierda: y + 0,501·y = 250,5 → **1,501·y = 250,5**.
+5. Paso el 1,501 dividiendo: y = 250,5 / 1,501 = **167 mmol de NaOH**.
 
-**③ NaOH:** 167 / 10 = **16,7 mL**.
+**Compruebo:** base = **167**, ácido = 500 − 167 = **333**. 167 / 333 = 0,501 → log 0,501 = −0,30 → pH = 8,09 − 0,30 = **7,79** ✔.
 
-RESULTADO: **pesar 78,8 g de (HOCH₂)₃CNH₃Cl, añadir 16,7 mL de NaOH 10 M y enrasar a 1 L**
+**¿Tiene sentido?** pH 7,79 está **por debajo** del pKa (8,09) → más ácido que base: el doble (333 frente a 167) ✔.
+
+**④ Los mL:** 167 mmol / 10 M = **16,7 mL de NaOH 10 M**.
+
+#### 🧪 Momento 3 · Enraso a 1 L
+
+[[IMG img/t10_P10-40_L3.svg 100%]]
+
+**⑤ Añado agua hasta la marca de 1 L** (eso es «enrasar»). Compruebo la concentración total: (167 + 333) mmol / 1000 mL = **0,500 M** ✔. Y el pH no cambia al echar agua: el cociente 167/333 sigue igual → **7,79**.
+
+RESULTADO: **pesar 78,8 g de (HOCH₂)₃CNH₃Cl, disolverlos, añadir 16,7 mL de NaOH 10 M y llevar con agua hasta 1 L**
 
 **Lo que tienes que llevarte:**
 - **Sal del ácido conjugado + NaOH**: el mismo truco que ácido débil + NaOH.
 - Te dan también HCl 10 M: **no se usa** (echarlo no fabricaría base).
+- **«Concentración total» = base + ácido.** Si todo sale de un mismo bote, eso es lo que pesas; el fuerte solo cambia el reparto.
 
 ##### P10-41 · Segunda convocatoria, 4 de septiembre de 2018 (ej. 3) · pH 10,5 eligiendo entre HCOOH, (CH₃)₃N, NaOH y HCl
 

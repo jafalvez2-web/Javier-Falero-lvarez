@@ -2174,6 +2174,41 @@ def L39_2():
 
 D['P10-39_L1'] = L39_1
 D['P10-39_L2'] = L39_2
+def L40_1():
+    o = [_cab(1, 'Momento 1 · Peso 78,8 g de (HOCH₂)₃CNH₃Cl y lo disuelvo en un poco de agua', NA)]
+    o.append(_bote(45, 235, 'TRIS-HCl', NA))
+    o.append(_espatula(75, 125, 150, 112))
+    o.append(t(110, 98, '78,8 g = 500 mmol', 10.5, 'bold', NA))
+    o.append(vaso(190, 240, 110, 110, 'agua', .5))
+    o.append(t(190, 258, 'un poco de agua', 10.5, 'bold', '#333'))
+    cx, cy = 470, 152
+    o.append(_lupa(cx, cy, 95, (235, 190)))
+    for (dx, dy) in ((-38, -55), (38, -55), (-38, -10), (38, -10), (0, 34)):
+        o.append(_el(cx + dx, cy + dy, TRISH, C_TRISH, 8))
+    o.append(_m(cx - 30, cy + 70, 'Cl⁻', C_CL, 11) + _m(cx + 30, cy + 70, 'Cl⁻', C_CL, 11))
+    o.append(_txt(585, 62, ['La sal se rompe:', '(HOCH₂)₃CNH₃Cl →', '(HOCH₂)₃CNH₃⁺ + Cl⁻'], NA, 10.5))
+    o.append(_txt(585, 140, ['Solo tengo el ÁCIDO', 'de la pareja: 500 mmol', 'Falta la base →', 'echo NaOH'], MO, 10.5))
+    return fig(272, ''.join(o))
+
+
+def L40_2():
+    return _esc_echo(2, 'Momento 2 · Echo 16,7 mL de NaOH 10 M (167 mmol de OH⁻)', AZ, False, 'NaOH|10 M', '16,7 mL', '7,79', 'pH → 7,79',
+                     (TRISH, C_TRISH), ('OH⁻', C_OH), (TRIS, C_TRIS), ('H₂O', C_H2O),
+                     ((TRISH, C_TRISH), (TRIS, C_TRIS)), ('Na⁺', C_NA),
+                     ['Cada OH⁻ le quita', 'el H a un', '(HOCH₂)₃CNH₃⁺ (→)'],
+                     ['Se forman 167 de base', 'y quedan 333 de ácido', '→ TAMPÓN, pH 7,79'])
+
+
+def L40_3():
+    esp = [(TRISH, C_TRISH), (TRIS, C_TRIS), ('Cl⁻', C_CL), (TRISH, C_TRISH)]
+    return _esc_mido(3, 'Momento 3 · Añado agua hasta la marca de 1 L (enrasar)', AZ, 'agua|destilada', 'hasta 1 L',
+                     '1000 mL · pH 7,79 (no cambia)', esp,
+                     ['167 base + 333 ácido', '= 500 mmol en 1 L', '= 0,500 M ✔'], ['El agua no cambia', 'el cociente → el pH', 'sigue en 7,79'])
+
+
+D['P10-40_L1'] = L40_1
+D['P10-40_L2'] = L40_2
+D['P10-40_L3'] = L40_3
 
 
 
