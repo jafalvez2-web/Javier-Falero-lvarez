@@ -372,46 +372,105 @@ RESULTADO: **a) pH = 10,98 · b) 28,5 mL de HCl 1,5 M** (⚠️ sin solución de
 
 ### Los detalles del enunciado
 
-- **«100 mL de K₂HPO₄ 0,500 M»**: 50 mmol de HPO₄²⁻ (anfótero entre pKa2 y pKa3) y 100 mmol de K⁺.
-- **«antes y después de añadir 20,0 mL de HCl 0,90 M»**: 18 mmol de H₃O⁺ → fabrica H₂PO₄⁻. Par final: pKa2.
-- **«presión osmótica… tras la adición»**: 120 mL; cuentan K⁺, Cl⁻, HPO₄²⁻ y H₂PO₄⁻.
+- **«100 mL de una disolución de K₂HPO₄ 0,500 M»**: el vaso de partida. El K₂HPO₄ es una sal: da 2 K⁺ y **HPO₄²⁻**.
+- **«el pH antes y después de añadir 20,0 mL de HCl 0,90 M»**: dos pH: el del vaso solo, y el del vaso después de echarle HCl (un ácido fuerte).
+- **«y la presión osmótica a 25 °C tras la adición del HCl»**: la Π del vaso final.
+- **«suponiendo volúmenes aditivos»**: el volumen final es la suma: 100 + 20,0 = **120 mL**.
+- **«pKa1 = 2,15; pKa2 = 7,20; pKa3 = 12,38»**: los del fosfórico.
 
-**Datos:** 50 mmol HPO₄²⁻ · 18 mmol HCl · V final 120 mL · pKa2 = 7,20 · pKa3 = 12,38. **Me piden:** pH antes y después, y Π.
+**Datos:** K₂HPO₄ 0,500 M, 100 mL · HCl 0,90 M, 20,0 mL · pKa2 = 7,20 · pKa3 = 12,38 · 25 °C. **Me piden:** el pH antes, el pH después y la Π.
 
-**¿Qué pasa? Momento a momento:**
-- **Momento 1:** HPO₄²⁻ solo: anfótero entre pKa2 y pKa3.
-- **Momento 2:** 18 mmol de H₃O⁺: HPO₄²⁻ + H₃O⁺ → H₂PO₄⁻ + H₂O, del todo.
-- **Momento 3:** 32 mmol de HPO₄²⁻ y 18 de H₂PO₄⁻: tampón.
+**Antes de nada: son DOS momentos.** Aquí no hay que despejar ninguna y: me dan cuánto HCl echo. Es el Paso 1 de este tipo **hacia delante**: echo el fuerte, miro qué queda y calculo el pH.
+
+| Momento | Qué hay | Qué es | Cómo se hace |
+|---|---|---|---|
+| **1** | solo K₂HPO₄ (HPO₄²⁻) | un anfótero | media de dos pKa |
+| **2** | + 18 mmol de HCl | tampón H₂PO₄⁻ / HPO₄²⁻ | tabla en mmol + H-H |
+
+**Lo que vamos a hacer:**
+- Momento 1: qué hay (①) y el pH del anfótero (②).
+- Momento 2: los mmol de HCl y qué hace (③), la tabla (④), el pH (⑤) y la Π (⑥).
+
+[[PLAN
+Momento 1: HPO₄²⁻ 0,500 M --[② anfótero: (pKa2 + pKa3)/2]--> !pH 9,79
+Momento 2: 50 mmol HPO₄²⁻ + 18 mmol H₃O⁺ --[④ tabla: quedan 32 y se forman 18]--> 32 HPO₄²⁻ + 18 H₂PO₄⁻ --[⑤ H-H con pKa2]--> !pH 7,45
+Π: K⁺ 100 + Cl⁻ 18 + HPO₄²⁻ 32 + H₂PO₄⁻ 18 = 168 mmol --[⑥ ÷ 120 mL · Π = c·R·T]--> !Π = 34 atm
+]]
+
+#### 🧪 Momento 1 · El K₂HPO₄ solo
+
+[[IMG img/t10_P10-25_L1.svg 100%]]
+
+**① Qué hay.** La sal se rompe entera (→):
+
+**Reacción** K₂HPO₄ → 2 K⁺ + HPO₄²⁻
+
+Los mmol: 100 mL · 0,500 M = **50 mmol de HPO₄²⁻**, y el doble de K⁺: 2 · 50 = **100 mmol de K⁺**.
+
+**② El HPO₄²⁻ es un anfótero.** Mira la fila: H₃PO₄ → H₂PO₄⁻ → **HPO₄²⁻** → PO₄³⁻. Le queda un H, así que puede darlo (y hacerse PO₄³⁻: el **3.er** H, pKa3) o coger uno (y volver a ser H₂PO₄⁻: el **2.º** H, pKa2).
+
+**¿Qué pKa promedio?** Los dos que lo **rodean**: el pKa2 y el pKa3. **Ojo:** no es la media de pKa1 y pKa2; esa es la del H₂PO₄⁻ (P10-19 y P10-23).
+
+$$\text{pH} = \dfrac{\text{p}K_{a2} + \text{p}K_{a3}}{2} = \dfrac{7{,}20 + 12{,}38}{2} = \dfrac{19{,}58}{2} = 9{,}79$$
+
+**¿Tiene sentido?** El HPO₄²⁻ está más a la derecha de la fila (le quedan pocos H), así que es más básico que el H₂PO₄⁻ (que daba 4,68) ✔.
+
+#### 🧪 Momento 2 · Echo el HCl
+
+[[IMG img/t10_P10-25_L2.svg 100%]]
+
+**③ Cuánto HCl echo y qué hace.** 20,0 mL · 0,90 M = **18 mmol de HCl**.
+1. El HCl es un ácido fuerte: se rompe **entero**: HCl + H₂O → H₃O⁺ + Cl⁻. Son 18 mmol de H₃O⁺ y 18 de Cl⁻.
+2. Cada H₃O⁺ le **da su H** a un HPO₄²⁻, que se convierte en H₂PO₄⁻. Va **del todo** (→):
 
 **Reacción** HPO₄²⁻ + H₃O⁺ → H₂PO₄⁻ + H₂O
 
-**Lo que vamos a hacer:** Anfótero (①). Tabla (②). H-H (③). Cada especie y Π (④).
+3. El Cl⁻ y el K⁺ no hacen nada (pero cuentan para la Π).
 
-[[PLAN
-HPO₄²⁻ --[① (pKa2 + pKa3)/2]--> !pH 9,79
-50 HPO₄²⁻ + 18 H₃O⁺ --[② tabla]--> 32 · 18 --[③ H-H pKa2]--> !pH 7,45
-K⁺ 100 + Cl⁻ 18 + 32 + 18 --[④ ÷ 120 mL × R·T]--> !Π
-]]
+**④ La tabla en mmol.** Hay menos H₃O⁺ (18) que HPO₄²⁻ (50), así que **el H₃O⁺ se acaba entero** y sobra HPO₄²⁻:
 
-**① pH inicial** (el HPO₄²⁻ está entre el 2.º y el 3.er H)
+| | HPO₄²⁻ | H₃O⁺ (del HCl) | H₂PO₄⁻ |
+|---|---|---|---|
+| Antes (mmol) | 50 | 18 | 0 |
+| Reacciona | −18 | −18 | +18 |
+| **Después** | **32** | **0** | **18** |
 
-$$\text{pH} = \dfrac{7{,}20 + 12{,}38}{2} = 9{,}79$$
+Quedan HPO₄²⁻ y H₂PO₄⁻ a la vez: un **tampón**. Se diferencian en el **2.º H** → va el **pKa2 = 7,20**.
 
-**② Tabla:** 50 − 18 = **32 mmol de HPO₄²⁻** y **18 mmol de H₂PO₄⁻**.
-
-**③ pH final**
+**⑤ El pH, con Henderson-Hasselbalch directo** (los dos están en los mismos 120 mL, así que pongo mmol). Arriba la base (HPO₄²⁻), abajo el ácido (H₂PO₄⁻):
 
 $$\text{pH} = 7{,}20 + \log\dfrac{32}{18} = 7{,}20 + 0{,}25 = 7{,}45$$
 
-**④ Π.** Disociaciones: K₂HPO₄ → 2 K⁺ + HPO₄²⁻ y HCl → H₃O⁺ + Cl⁻. Especies: K⁺ 100 + Cl⁻ 18 + HPO₄²⁻ 32 + H₂PO₄⁻ 18 = 168 mmol / 120 mL = 1,40 M; R = 0,08206 atm·L/(mol·K), la constante de los gases)
+1. Divido: 32 / 18 = 1,78.
+2. log 1,78 = 0,25.
+3. pH = 7,20 + 0,25 = **7,45**.
 
-$$\Pi = 1{,}40\cdot0{,}08206\cdot298{,}15 = 34\ \text{atm}$$
+**¿Tiene sentido?** El HCl ha bajado el pH de 9,79 a 7,45 ✔. Queda más base que ácido, así que el pH está un poco por encima del pKa2 ✔.
+
+#### ⑥ La presión osmótica del vaso final
+
+Cuenta **todo lo disuelto** en los 120 mL (sin «i»: escribo qué hay y lo sumo):
+- **K⁺: 100 mmol** (del K₂HPO₄, dos por cada uno).
+- **Cl⁻: 18 mmol** (del HCl).
+- **HPO₄²⁻: 32 mmol** (lo que sobra).
+- **H₂PO₄⁻: 18 mmol** (lo que se fabrica).
+- El H₃O⁺ ya no está: se ha convertido en agua.
+
+1. Sumo: 100 + 18 + 32 + 18 = **168 mmol**.
+2. En 120 mL: 168 / 120 = **1,40 M**.
+3. Π = c · R · T, con R = 0,08206 atm·L/(mol·K) y T = 25 + 273,15 = 298,15 K.
+
+$$\Pi = c\cdot R\cdot T = 1{,}40\cdot 0{,}08206\cdot 298{,}15 = 34\ \text{atm}$$
+
+1. 1,40 · 0,08206 = 0,1149.
+2. 0,1149 · 298,15 = 34,3 → **34 atm** (como el profesor).
 
 RESULTADO: **pH inicial 9,79 · pH final 7,45 · Π = 34 atm**
 
 **Lo que tienes que llevarte:**
 - **HPO₄²⁻ solo: media de pKa2 y pKa3** (no de pKa1 y pKa2).
 - En la Π: **K⁺, Cl⁻ y las dos formas del fosfato**.
+- **Me dan cuánto fuerte echo → tabla hacia delante** (quien hay menos se acaba) y H-H con lo que queda.
 
 ##### P10-26 · 2ª convocatoria, 4 de julio de 2025 (ej. 3) · Trietilamina + HCl: pH 11,0 con 0,050 M de tampón, y su Π
 

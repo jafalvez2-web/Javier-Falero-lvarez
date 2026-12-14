@@ -1683,6 +1683,24 @@ D['P10-24_L1'] = L24_1
 D['P10-24_L2'] = L24_2
 
 
+def L25_1():
+    esp = [('HPO₄²⁻', C_HPO4)] * 7 + [('K⁺', C_K)] * 2
+    return _esc_vaso(1, 'Momento 1 · 100 mL de K₂HPO₄ 0,500 M (antes del HCl)', VE, '9,79', '50 mmol de HPO₄²⁻', esp,
+                     ['Solo HPO₄²⁻:', 'está en medio', '(2.º y 3.er H)', '→ anfótero'], ['pH = media de', 'pKa2 y pKa3', '= 9,79'])
+
+
+def L25_2():
+    return _esc_echo(2, 'Momento 2 · Echo 20,0 mL de HCl 0,90 M (18 mmol)', RO, False, 'HCl|0,90 M', '20,0 mL', '7,45', 'pH 9,79 → 7,45 · 120 mL',
+                     ('H₃O⁺', C_H3O), ('HPO₄²⁻', C_HPO4), ('H₂O', C_H2O), ('H₂PO₄⁻', C_H2PO4),
+                     (('HPO₄²⁻', C_HPO4), ('H₂PO₄⁻', C_H2PO4)), ('Cl⁻', C_CL),
+                     ['Cada H₃O⁺ le da su H', 'a un HPO₄²⁻', '(→, del todo)'],
+                     ['Quedan 32 HPO₄²⁻ y se', 'forman 18 H₂PO₄⁻ → TAMPÓN', 'del 2.º H, pH 7,45'])
+
+
+D['P10-25_L1'] = L25_1
+D['P10-25_L2'] = L25_2
+
+
 
 D['P10-11'] = P([('Grupo 1: A + B + agua', [('H₂PO₄⁻', 4, 'r'), ('HPO₄²⁻', 5, 'r'), ('Na⁺', 10, 'e')], ['55 + 70 mmol en 500 mL', 'pH 7,30 · Π 15,7 atm']),
                  ('Grupo 2: B + HCl', [('HPO₄²⁻', 9, 'r'), ('H₃O⁺', 4, 'x'), ('Cl⁻', 4, 'e'), ('Na⁺', 9, 'e')], ['125 mmol HPO₄²⁻', '+ 55 mmol HCl']),
