@@ -1409,50 +1409,164 @@ RESULTADO: **a) pH = 3,80 · b) Π = 2,10 atm · c) 3,7 mL de NaOH 0,10 M**
 
 ### Los detalles del enunciado
 
-- **«25,0 mL de KH₂PO₄ 0,320 M y 35,0 mL de K₂HPO₄ 0,291 M»**: 8,00 mmol H₂PO₄⁻ y 10,19 mmol HPO₄²⁻ en 60,0 mL.
-- **«todas las especies»**: H₃PO₄, H₂PO₄⁻, HPO₄²⁻, PO₄³⁻, K⁺, H₃O⁺, OH⁻.
-- **«Ka1 = 7,5·10⁻³, Ka2 = 6,2·10⁻⁸, Ka3 = 4,2·10⁻¹³»**: pKa2 = 7,21 para el pH; las otras, para las especies raras.
-- **«presión osmótica a 37 °C»**: T = 310,15 K.
+- **«25,0 mL de KH₂PO₄ 0,320 M»**: una sal que en el agua da K⁺ y **H₂PO₄⁻** (el ácido de la pareja).
+- **«y 35,0 mL de K₂HPO₄ 0,291 M»**: otra sal, que da 2 K⁺ y **HPO₄²⁻** (la base de la pareja).
+- **«el pH»**: el de la mezcla.
+- **«las concentraciones de todas las especies»**: **todo** lo que hay en el vaso. Eso incluye las dos que he echado (H₂PO₄⁻ y HPO₄²⁻), los de los extremos de la fila (H₃PO₄ y PO₄³⁻, que salen en cantidades muy pequeñas), el K⁺, y el H₃O⁺ y el OH⁻ del agua.
+- **«Ka1 = 7,5·10⁻³, Ka2 = 6,2·10⁻⁸, Ka3 = 4,2·10⁻¹³»**: la Ka2 es para el pH. La Ka1 y la Ka3 sirven para sacar los de los extremos.
+- **«la presión osmótica a 37 °C»**: la Π de la mezcla. T = 37 + 273,15 = 310,15 K.
 
-**Datos:** 8,00 mmol H₂PO₄⁻ · 10,19 mmol HPO₄²⁻ · 60,0 mL · Ka1, Ka2, Ka3. **Me piden:** pH, especies, Π.
+**Datos:** KH₂PO₄ 0,320 M, 25,0 mL · K₂HPO₄ 0,291 M, 35,0 mL · Ka1, Ka2, Ka3 · 37 °C. **Me piden:** pH, la concentración de cada especie y la Π.
 
-**¿Qué pasa? Momento a momento:** mezclo las dos formas del par del 2.º H → tampón. El H₃O⁺ que sale lo meto en Ka1 y Ka3 para ver cuánto hay de las formas de los extremos (muy poco).
+**Antes de nada: aquí solo hay UN vaso** (la mezcla), pero me piden **tres cosas** de él:
 
-**Lo que vamos a hacer:** Concentraciones (①). H-H (②) y [H₃O⁺] (③). H₃PO₄ con Ka1 (④), PO₄³⁻ con Ka3 (⑤), OH⁻ y K⁺ (⑥). Π (⑦).
+| Qué me piden | Qué uso |
+|---|---|
+| el pH | Henderson-Hasselbalch con el pKa2 |
+| las especies | el [H₃O⁺] dentro de cada Ka |
+| la Π | la suma de todas las especies |
+
+**Lo que vamos a hacer:**
+- ① Los mmol de cada sal, cómo se rompen y las concentraciones en los 60,0 mL.
+- ② El pH, con Henderson-Hasselbalch, y ③ el [H₃O⁺].
+- ④ El H₃PO₄, con la Ka1. ⑤ El PO₄³⁻, con la Ka3. ⑥ El OH⁻, con la Kw.
+- ⑦ La Π.
 
 [[PLAN
-8,00 y 10,19 mmol / 60,0 mL --[① c]--> 0,133 M y 0,170 M --[② H-H pKa2]--> !pH 7,31 --[③ 10^−pH]--> [H₃O⁺]
-[H₃O⁺] --[④ Ka1]--> !H₃PO₄ --[⑤ Ka3]--> !PO₄³⁻
-K⁺ + H₂PO₄⁻ + HPO₄²⁻ --[⑦ × R·T]--> !Π
+8,00 mmol H₂PO₄⁻ + 10,19 mmol HPO₄²⁻ en 60,0 mL --[① ÷ 60,0 mL]--> 0,133 M y 0,170 M --[② H-H con pKa2]--> !pH 7,31 --[③ 10^−pH]--> [H₃O⁺] = 4,9·10⁻⁸ M
+[H₃O⁺] --[④ despejo de la Ka1]--> !H₃PO₄ 8,7·10⁻⁷ M --[⑤ despejo de la Ka3]--> !PO₄³⁻ 1,46·10⁻⁶ M
+todas las especies --[⑦ suma = 0,776 M · Π = c·R·T]--> !Π = 19,7 atm
 ]]
 
-**① Concentraciones:** [H₂PO₄⁻] = 8,00/60,0 = **0,133 M**; [HPO₄²⁻] = 10,19/60,0 = **0,170 M**.
+#### 🧪 ① Mezclo las dos sales
 
-**② pH** (pKa2 = −log 6,2·10⁻⁸ = 7,21)
+[[IMG img/t10_P10-17_L1.svg 100%]]
+
+**Cuántos mmol echo de cada sal** (mL × M = mmol):
+- KH₂PO₄: 25,0 mL · 0,320 M = **8,00 mmol**.
+- K₂HPO₄: 35,0 mL · 0,291 M = **10,19 mmol**.
+
+**Cómo se rompen** (→, enteras, porque son sales):
+
+**Reacción** KH₂PO₄ → K⁺ + H₂PO₄⁻
+
+**Reacción** K₂HPO₄ → 2 K⁺ + HPO₄²⁻
+
+Por tanto:
+- **H₂PO₄⁻:** 8,00 mmol (uno por cada KH₂PO₄).
+- **HPO₄²⁻:** 10,19 mmol (uno por cada K₂HPO₄).
+- **K⁺:** 8,00 (del KH₂PO₄) + 2 · 10,19 (el K₂HPO₄ da **dos** cada uno) = 8,00 + 20,38 = **28,38 mmol**.
+
+**Las concentraciones** (mmol ÷ mL = M). El volumen total es 25,0 + 35,0 = 60,0 mL:
+- [H₂PO₄⁻] = 8,00 / 60,0 = **0,133 M**.
+- [HPO₄²⁻] = 10,19 / 60,0 = **0,170 M**.
+- [K⁺] = 28,38 / 60,0 = **0,473 M**.
+
+**¿Reaccionan al mezclarlos?** El H₂PO₄⁻ y el HPO₄²⁻ se diferencian en **un** H (el 2.º): son la misma pareja, así que **no reaccionan**. Es un **tampón**.
+
+#### ② y ③ El pH y el H₃O⁺
+
+**El pKa que toca:** la pareja H₂PO₄⁻ / HPO₄²⁻ es la del **2.º H** (como en el P10-14), así que va la Ka2:
+
+$$\text{p}K_{a2} = -\log(6{,}2\cdot 10^{-8}) = 7{,}21$$
+
+**Henderson-Hasselbalch directo** (como el profesor en el 10.7). Arriba la base (HPO₄²⁻), abajo el ácido (H₂PO₄⁻):
 
 $$\text{pH} = 7{,}21 + \log\dfrac{0{,}170}{0{,}133} = 7{,}21 + 0{,}11 = 7{,}31$$
 
-**③ [H₃O⁺]** = 10⁻⁷·³¹ = **4,9·10⁻⁸ M**.
+1. Divido: 0,170 / 0,133 = 1,27.
+2. log 1,27 = 0,11.
+3. pH = 7,21 + 0,11 = **7,31**.
 
-**④ H₃PO₄** (de Ka1 = [H₂PO₄⁻][H₃O⁺]/[H₃PO₄]; el [H₃PO₄] está abajo: lo paso arriba y la Ka1 baja, como en el Paso 5)
+**¿Tiene sentido?** Hay algo más de base que de ácido, así que el pH queda un poco por encima del pKa2 ✔.
 
-$$[\text{H}_3\text{PO}_4] = \dfrac{0{,}133\cdot4{,}9\cdot10^{-8}}{7{,}5\cdot10^{-3}} = 8{,}7\cdot10^{-7}\ \text{M}$$
+**③ El [H₃O⁺]:** es al revés que el pH. Si pH = −log[H₃O⁺], entonces [H₃O⁺] = 10 elevado a menos el pH:
 
-**⑤ PO₄³⁻** (de Ka3 = [PO₄³⁻][H₃O⁺]/[HPO₄²⁻]; ahora el que busco está arriba: paso el [H₃O⁺] abajo y el [HPO₄²⁻] arriba)
+$$[\text{H}_3\text{O}^+] = 10^{-7{,}31} = 4{,}9\cdot 10^{-8}\ \text{M}$$
 
-$$[\text{PO}_4^{3-}] = \dfrac{4{,}2\cdot10^{-13}\cdot0{,}170}{4{,}9\cdot10^{-8}} = 1{,}46\cdot10^{-6}\ \text{M}$$
+#### 🧪 ④ ⑤ ⑥ Las especies «raras»
 
-**⑥ Los demás:** [OH⁻] = 10⁻¹⁴/4,9·10⁻⁸ = **2,0·10⁻⁷ M**. Para el K⁺ escribo cómo se rompen las sales: KH₂PO₄ → K⁺ + H₂PO₄⁻ (8,00 mmol de K⁺) y K₂HPO₄ → 2 K⁺ + HPO₄²⁻ (2 · 10,19 = 20,38 mmol) → [K⁺] = (8,00 + 20,38)/60,0 = **0,473 M**.
+[[IMG img/t10_P10-17_L2.svg 100%]]
 
-**⑦ Π** (sumo las especies: 0,473 + 0,133 + 0,170 = 0,776 M; las otras, H₃PO₄, PO₄³⁻, H₃O⁺ y OH⁻, son tan pequeñas que no cambian la suma; R = 0,08206 atm·L/(mol·K), la constante de los gases; T = 310,15 K)
+**¿Por qué hay H₃PO₄ y PO₄³⁻ si no los he echado?** Porque en el vaso **todo se mueve un poquito**:
+- Algún H₂PO₄⁻ **coge** un H y se hace H₃PO₄.
+- Algún HPO₄²⁻ **suelta** su H y se hace PO₄³⁻.
 
-$$\Pi = 0{,}776\cdot0{,}08206\cdot310{,}15 = 19{,}7\ \text{atm}$$
+Son poquísimos, pero el examen pide cuánto hay. **La idea clave** (la del profesor en el Ejercicio 10.6): **cada Ka se cumple siempre** en el vaso, porque sus tres especies están ahí. Conozco dos de las tres (la del medio y el H₃O⁺), así que **despejo la que falta**.
+
+**¿Y no cambian el 0,133 y el 0,170?** No. Lo que pasa a H₃PO₄ o a PO₄³⁻ es tan poco (ahora lo verás: millonésimas) que el [H₂PO₄⁻] y el [HPO₄²⁻] se quedan como estaban. Es el «[ ] = [ ]₀» del profesor en el 10.6.
+
+**④ El H₃PO₄, con la Ka1.** La Ka1 es la del 1.er H, la que une al H₃PO₄ con el H₂PO₄⁻:
+
+**Reacción** H₃PO₄ + H₂O ⇌ H₂PO₄⁻ + H₃O⁺
+
+$$K_{a1} = \dfrac{[\text{H}_2\text{PO}_4^-]\cdot[\text{H}_3\text{O}^+]}{[\text{H}_3\text{PO}_4]}$$
+
+Lo que busco ([H₃PO₄]) está **abajo**. Lo despejo:
+1. Paso el [H₃PO₄] multiplicando al otro lado: Ka1 · [H₃PO₄] = [H₂PO₄⁻] · [H₃O⁺].
+2. Paso la Ka1 dividiendo: [H₃PO₄] = [H₂PO₄⁻] · [H₃O⁺] / Ka1.
+
+$$[\text{H}_3\text{PO}_4] = \dfrac{[\text{H}_2\text{PO}_4^-]\cdot[\text{H}_3\text{O}^+]}{K_{a1}} = \dfrac{0{,}133\cdot 4{,}9\cdot 10^{-8}}{7{,}5\cdot 10^{-3}} = 8{,}7\cdot 10^{-7}\ \text{M}$$
+
+1. Arriba: 0,133 · 4,9·10⁻⁸ = 6,52·10⁻⁹.
+2. Divido: 6,52·10⁻⁹ / 7,5·10⁻³ = **8,7·10⁻⁷ M**.
+
+**¿Tiene sentido?** 0,133 / 8,7·10⁻⁷ ≈ 150 000: hay **1 H₃PO₄ por cada 150 000 H₂PO₄⁻**. Casi nada ✔. Es lógico: el pH (7,31) está muy lejos del pKa1 (2,12), y a ese pH el H₂PO₄⁻ casi no quiere coger un H.
+
+**⑤ El PO₄³⁻, con la Ka3.** La Ka3 es la del 3.er H, la que une al HPO₄²⁻ con el PO₄³⁻:
+
+**Reacción** HPO₄²⁻ + H₂O ⇌ PO₄³⁻ + H₃O⁺
+
+$$K_{a3} = \dfrac{[\text{PO}_4^{3-}]\cdot[\text{H}_3\text{O}^+]}{[\text{HPO}_4^{2-}]}$$
+
+Ahora lo que busco ([PO₄³⁻]) está **arriba**. Lo despejo:
+1. Paso el [HPO₄²⁻] multiplicando al otro lado: Ka3 · [HPO₄²⁻] = [PO₄³⁻] · [H₃O⁺].
+2. Paso el [H₃O⁺] dividiendo: [PO₄³⁻] = Ka3 · [HPO₄²⁻] / [H₃O⁺].
+
+$$[\text{PO}_4^{3-}] = \dfrac{K_{a3}\cdot[\text{HPO}_4^{2-}]}{[\text{H}_3\text{O}^+]} = \dfrac{4{,}2\cdot 10^{-13}\cdot 0{,}170}{4{,}9\cdot 10^{-8}} = 1{,}46\cdot 10^{-6}\ \text{M}$$
+
+1. Arriba: 4,2·10⁻¹³ · 0,170 = 7,14·10⁻¹⁴.
+2. Divido: 7,14·10⁻¹⁴ / 4,9·10⁻⁸ = **1,46·10⁻⁶ M**.
+
+**¿Tiene sentido?** 0,170 / 1,46·10⁻⁶ ≈ 116 000: hay **1 PO₄³⁻ por cada 116 000 HPO₄²⁻** ✔.
+
+**⑥ El OH⁻, con la Kw.** En cualquier agua se cumple [H₃O⁺] · [OH⁻] = Kw = 1,0·10⁻¹⁴. Paso el [H₃O⁺] dividiendo:
+
+$$[\text{OH}^-] = \dfrac{K_w}{[\text{H}_3\text{O}^+]} = \dfrac{1{,}0\cdot 10^{-14}}{4{,}9\cdot 10^{-8}} = 2{,}0\cdot 10^{-7}\ \text{M}$$
+
+(El profesor da 2,04·10⁻⁷: es lo mismo con un decimal más.)
+
+**Todas juntas** (de más a menos):
+
+| Especie | Concentración (M) | De dónde sale |
+|---|---|---|
+| K⁺ | 0,473 | de las dos sales |
+| HPO₄²⁻ | 0,170 | del K₂HPO₄ |
+| H₂PO₄⁻ | 0,133 | del KH₂PO₄ |
+| PO₄³⁻ | 1,46·10⁻⁶ | Ka3 |
+| H₃PO₄ | 8,7·10⁻⁷ | Ka1 |
+| OH⁻ | 2,0·10⁻⁷ | Kw |
+| H₃O⁺ | 4,9·10⁻⁸ | del pH |
+
+#### ⑦ La presión osmótica
+
+Para la Π cuenta **todo lo disuelto**, así que sumo la columna de la tabla. Los cuatro de abajo son millonésimas: no cambian la suma.
+1. 0,473 + 0,170 + 0,133 = **0,776 M**.
+2. Π = c · R · T, con R = 0,08206 atm·L/(mol·K) (la constante de los gases) y T = 310,15 K.
+
+$$\Pi = c\cdot R\cdot T = 0{,}776\cdot 0{,}08206\cdot 310{,}15 = 19{,}7\ \text{atm}$$
+
+1. 0,776 · 0,08206 = 0,06368.
+2. 0,06368 · 310,15 = **19,7 atm**.
+
+**Ojo con el K⁺:** es lo que más pesa en la Π (0,473 de 0,776). Si te olvidas de que el K₂HPO₄ da **dos** K⁺, te sale mal.
 
 RESULTADO: **pH = 7,31 · [H₃PO₄] = 8,7·10⁻⁷ · [H₂PO₄⁻] = 0,133 · [HPO₄²⁻] = 0,170 · [PO₄³⁻] = 1,46·10⁻⁶ · [K⁺] = 0,473 · [H₃O⁺] = 4,9·10⁻⁸ · [OH⁻] = 2,0·10⁻⁷ M · Π = 19,7 atm**
 
 **Lo que tienes que llevarte:**
 - **Especies raras de un tampón:** el H₃O⁺ en la Ka de «al lado».
 - **El K₂HPO₄ aporta dos K⁺.** En la Π cuentan.
+- **Cada Ka se cumple siempre:** conozco dos de sus tres especies → despejo la tercera.
 
 ##### P10-18 · Segundo parcial, 14 de enero de 2014 (ej. 2) · Fórmico y formiato: cada uno, la mezcla, y HCl o NaOH para pH 4
 

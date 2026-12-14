@@ -1257,6 +1257,42 @@ D['P10-16_L1'] = L16_1
 D['P10-16_L2'] = L16_2
 
 
+def L17_1():
+    o = [_cab(1, 'Mezclo 25,0 mL de KH₂PO₄ 0,320 M con 35,0 mL de K₂HPO₄ 0,291 M', MO)]
+    o.append(_botella(40, 240, '1', 'KH₂PO₄|0,320 M', C_H2PO4) + _botella(110, 240, '2', 'K₂HPO₄|0,291 M', C_HPO4))
+    o.append(_vierte(40, 140, 200, 150, '25,0 mL', C_H2PO4) + _vierte(110, 140, 215, 165, '35,0 mL', C_HPO4))
+    o.append(vaso(225, 250, 110, 105, 'agua', .75))
+    o.append(_phmetro(250, 30, '7,31', 250, 215, VE))
+    o.append(t(225, 266, '60,0 mL a 37 °C', 10.5, 'bold', '#333'))
+    cx, cy, r = 585, 150, 95
+    o.append(_lupa(cx, cy, r, (275, 200)))
+    it = [('H₂PO₄⁻', C_H2PO4, 19)] * 2 + [('HPO₄²⁻', C_HPO4, 19)] * 3 + [('K⁺', C_NA, 12)] * 6
+    o.append(_llenar(cx, cy, r, it, 4))
+    o.append(_txt(365, 62, ['8,00 mmol H₂PO₄⁻', '10,19 mmol HPO₄²⁻', '28,38 mmol K⁺'], MO, 10.5))
+    o.append(_txt(345, 226, ['No reaccionan → TAMPÓN', 'pareja del 2.º H, algo más base', '→ pH 7,31 (un poco más que 7,21)'], VE, 10.5))
+    return fig(290, ''.join(o))
+
+
+def L17_2():
+    o = [_cab(2, 'La fila del fosfato en el vaso: mucho de los del medio, casi nada de los extremos', VE)]
+    datos = (('H₃PO₄', C_H2S, '8,7·10⁻⁷ M', 3), ('H₂PO₄⁻', C_H2PO4, '0,133 M', 46), ('HPO₄²⁻', C_HPO4, '0,170 M', 52), ('PO₄³⁻', AZ, '1,46·10⁻⁶ M', 3.5))
+    xs = (90, 270, 450, 630)
+    y = 120
+    for (s, c, conc, rr), x in zip(datos, xs):
+        o.append(f"<circle cx='{x}' cy='{y}' r='{rr}' fill='{c}' fill-opacity='.85'/>")
+        o.append(t(x, y + 78, s, 13, 'bold', c) + t(x, y + 96, conc, 11.5, 'bold', '#222'))
+    for k, (lab, x1, x2) in enumerate((('Ka1', 110, 215), ('Ka2', 330, 390), ('Ka3', 510, 610))):
+        o.append(f"<line x1='{x1}' y1='{y}' x2='{x2}' y2='{y}' stroke='#666' stroke-width='1.8' marker-end='url(#pta)'/>")
+        o.append(t((x1 + x2) / 2, y - 10, f'−H ({lab})', 10.5, 'bold', '#555'))
+    o.append(caja(30, 232, FW - 60, 46, ['Por cada 150 000 H₂PO₄⁻ hay 1 H₃PO₄ · por cada 116 000 HPO₄²⁻ hay 1 PO₄³⁻',
+                                         'Los de los extremos casi no existen, pero el examen pide cuánto hay: se sacan con su Ka'], MO))
+    return fig(290, ''.join(o))
+
+
+D['P10-17_L1'] = L17_1
+D['P10-17_L2'] = L17_2
+
+
 
 D['P10-11'] = P([('Grupo 1: A + B + agua', [('H₂PO₄⁻', 4, 'r'), ('HPO₄²⁻', 5, 'r'), ('Na⁺', 10, 'e')], ['55 + 70 mmol en 500 mL', 'pH 7,30 · Π 15,7 atm']),
                  ('Grupo 2: B + HCl', [('HPO₄²⁻', 9, 'r'), ('H₃O⁺', 4, 'x'), ('Cl⁻', 4, 'e'), ('Na⁺', 9, 'e')], ['125 mmol HPO₄²⁻', '+ 55 mmol HCl']),
