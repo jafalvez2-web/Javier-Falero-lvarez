@@ -555,7 +555,7 @@ D['P10-4'] = P([('Lo que echo', [('H₃PO₄', 10, 'r')], ['0,2000 M']),
                 ('2.ª y 3.ª: casi nada', [('H₃PO₄', 8, 'r'), ('H₂PO₄⁻', 2, 'p'), ('H₃O⁺', 2, 'p')], ['HPO₄²⁻ = Ka2', 'PO₄³⁻ ≈ 10⁻¹⁹'])],
                titulo='P10-4 · Ácido fosfórico: solo la primera Ka cuenta para el pH',
                etiquetas=['Ka1 = 7,1·10⁻³', 'Ka2, Ka3|minúsculas'],
-               caja_final=['x = 0,0343 M (2.º grado) → pH = 1,47 · α = 17 %',
+               caja_final=['x = 0,0343 M (2.º grado) → pH = 1,46 (prof. 1,47) · α = 17 %',
                            'HPO₄²⁻ = Ka2 = 6,3·10⁻⁸ M · PO₄³⁻ = 7,8·10⁻¹⁹ M · Π (30 °C) = 0,234 · R · T = 5,82 atm'])
 
 D['P10-5'] = P([('NaHSO₃ 0,050 M', [('HSO₃⁻', 6, 'r'), ('Na⁺', 6, 'e')], ['5 mmol HSO₃⁻ en 100 mL', 'el Na⁺ es espectador']),

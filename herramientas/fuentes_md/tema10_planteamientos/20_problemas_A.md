@@ -671,7 +671,9 @@ Así: [H₂PO₄⁻] = [H₃O⁺] = 0,0343 M y [H₃PO₄] = 0,2000 − 0,0343 =
 
 **② pH**
 
-$$\text{pH} = -\log 0{,}0343 = 1{,}47$$
+$$\text{pH} = -\log 0{,}0343 = 1{,}465 \approx 1{,}46$$
+
+(El profesor da 1,47 porque redondea antes la x a 0,034: −log 0,034 = 1,47. Las dos valen.)
 
 **③ Porcentaje de ionización**
 
@@ -689,11 +691,30 @@ $$[\text{PO}_4^{3-}] = \dfrac{K_{a3}\,[\text{HPO}_4^{2-}]}{[\text{H}_3\text{O}^+
 
 $$[\text{OH}^-] = \dfrac{10^{-14}}{0{,}0343} = 2{,}9\cdot 10^{-13}\ \text{M}$$
 
+**¿Y no debería usar el H₃O⁺ final (el de las tres rupturas) y la concentración final para el α?** Es justo lo que hay que preguntarse, y **tienes razón en la idea**: el H₃O⁺ que hay al final en el vaso es la suma de lo que suelta cada ruptura. Lo que pasa es que, cuando lo haces con números, las otras dos no cambian nada:
+
+| H₃O⁺ que suelta… | Cuánto (M) |
+|---|---|
+| la 1.ª ruptura (Ka1) | 0,0343 |
+| la 2.ª ruptura (Ka2): tanto como HPO₄²⁻ se forma (lo acabas de sacar en ④) | + 0,000 000 063 |
+| la 3.ª ruptura (Ka3): tanto como PO₄³⁻ se forma (⑤) | + 0,000 000 000 000 000 000 77 |
+| **H₃O⁺ final** | **0,034 300 063…** → pH = 1,465, **el mismo** |
+
+La 2.ª ruptura añade unas **medio millón de veces menos** H₃O⁺ que la 1.ª: es como sumarle un céntimo a 5000 €. Por eso el profesor (Ejercicio 10.2, que es este mismo caso con H₃PO₄ 3,0 M) dice que «los siguientes equilibrios no van a cambiar las concentraciones de H₂PO₄⁻ y H₃O⁺», y el pH sale solo de la 1.ª.
+
+**Y el α sí es el «real»:** el porcentaje de ionización mide **cuánto H₃PO₄ ha desaparecido** de los 0,2000 M que eché. El H₃PO₄ solo desaparece en la **1.ª** ruptura (la 2.ª y la 3.ª gastan H₂PO₄⁻ y HPO₄²⁻, no H₃PO₄). Así que el H₃PO₄ final es exactamente 0,2000 − x = 0,166 M, y α = (0,2000 − 0,166)/0,2000 = x/0,2000 = 17 % es el porcentaje final de verdad.
+
+**¿Por qué el P10-2 se hace distinto?** Por **lo que hay en el vaso al empezar**. Mira la fila del ácido: H₃PO₄ —(Ka1)→ H₂PO₄⁻ —(Ka2)→ HPO₄²⁻ —(Ka3)→ PO₄³⁻.
+- **Aquí (P10-4) empiezo en la punta de la fila (H₃PO₄):** solo puede **soltar** H, uno detrás de otro, y cada vez muchísimo menos. Manda la 1.ª ruptura y las demás son «céntimos» → una tabla con Ka1 y ya.
+- **En el P10-2 empiezo en medio de la fila (HC₂O₄⁻, el anfótero):** puede **soltar** un H (Ka2) **y coger** uno (Kb = Kw/Ka1), y las dos cosas pasan **en cantidades parecidas** (0,0073 M cada una). Ninguna es un «céntimo» al lado de la otra, así que no puedo quedarme con una sola: por eso el profesor las junta en una (Ejercicio 10.5).
+
+**Regla:** ¿empiezo con el ácido entero (H₂A, H₃A)? → **solo la 1.ª ruptura**. ¿Empiezo con uno de en medio (HA⁻, H₂PO₄⁻, HCO₃⁻)? → **anfótero**, como el P10-2.
+
 **⑦ Presión osmótica** (sumo las especies que acabo de calcular: H₃PO₄ 0,166 + H₂PO₄⁻ 0,0343 + H₃O⁺ 0,0343 = 0,2000 + x = 0,2343 M; R = 0,08206 atm·L/(mol·K), la constante de los gases; T = 303,15 K)
 
 $$\Pi = 0{,}2343 \cdot 0{,}08206 \cdot 303{,}15 = 5{,}83\ \text{atm}$$
 
-RESULTADO: **pH = 1,47 · α = 17 % · [H₃PO₄] = 0,166 M · [H₂PO₄⁻] = [H₃O⁺] = 0,034 M · [HPO₄²⁻] = 6,3·10⁻⁸ M · [PO₄³⁻] = 7,7·10⁻¹⁹ M · [OH⁻] = 2,9·10⁻¹³ M · Π ≈ 5,83 atm** (el profesor: 7,8·10⁻¹⁹ y 5,82, por redondeos)
+RESULTADO: **pH = 1,46 (prof. 1,47) · α = 17 % · [H₃PO₄] = 0,166 M · [H₂PO₄⁻] = [H₃O⁺] = 0,034 M · [HPO₄²⁻] = 6,3·10⁻⁸ M · [PO₄³⁻] = 7,7·10⁻¹⁹ M · [OH⁻] = 2,9·10⁻¹³ M · Π ≈ 5,83 atm** (el profesor: 7,8·10⁻¹⁹ y 5,82, por redondeos)
 
 **Lo que tienes que llevarte:**
 - **Poliprótico: el pH sale solo de Ka1.** Las demás especies se sacan metiendo lo que ya sabes en Ka2 y Ka3, **de una en una**.
