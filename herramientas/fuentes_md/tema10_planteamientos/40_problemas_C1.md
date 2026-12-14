@@ -249,31 +249,43 @@ RESULTADO: **8,68 g de KOH · Π = 48,6 atm** (⚠️ sin solución del profesor
 
 ### Los detalles del enunciado
 
-- **«Tris base… (HOCH₂)₃C-NH₂»**: el «Tris» es la molécula (HOCH₂)₃CNH₂, una amina: **base débil**, como el NH₃.
-- **«100 mL de Tris base 0,80 M»**: 80 mmol.
-- **«HCl 1,5 M»**: fabrica (HOCH₂)₃CNH₃⁺.
-- **«pKb = 5,94»**: pKa((HOCH₂)₃CNH₃⁺) = 14 − 5,94 = **8,06**. (⚠️ En los exámenes de 2012 y 2014 dan pKb = 8,1 para el (HOCH₂)₃CNH₂; usa siempre el del enunciado.)
-- **«a) pH de la disolución de Tris base»**: tipo A (base débil).
+- **«El compuesto "Tris base" (tris(hidroximetil)aminometano, (HOCH₂)₃C-NH₂)»**: «Tris» es solo el nombre corto de la molécula **(HOCH₂)₃CNH₂**. Lo importante es el final, **–NH₂**: es una amina, como el NH₃. Puede **coger un H** y convertirse en (HOCH₂)₃CNH₃⁺. Es una **base débil**.
+- **«es una base que se utiliza para la formación de tampones»**: con su ácido conjugado, (HOCH₂)₃CNH₃⁺, forma un tampón.
+- **«100 mL de una disolución de Tris base 0,80 M»**: el vaso de partida.
+- **«y HCl 1,5 M»**: un ácido fuerte que voy a echar.
+- **«a) El pH de la disolución de Tris base de partida»**: el pH del vaso antes de echar nada, como en el Tipo A.
+- **«b) ¿Qué volumen de HCl 1,5 M hay que añadir para obtener dicha disolución reguladora?»**: cuántos mL de HCl para llegar a pH 8,00.
+- **«pKb = 5,94»**: la de la base. Para Henderson-Hasselbalch necesitaré el pKa de su pareja.
 
-**Datos:** 80 mmol (HOCH₂)₃CNH₂ · pKb = 5,94 · HCl 1,5 M. **Me piden:** pH inicial y mL de HCl para pH 8,00.
+**Datos:** (HOCH₂)₃CNH₂ 0,80 M, 100 mL · pKb = 5,94 · HCl 1,5 M · pH final 8,00. **Me piden:** el pH de partida y los mL de HCl.
 
-**¿Qué pasa? Momento a momento:**
-- **Momento 1:** (HOCH₂)₃CNH₂ solo, base débil → pH ≈ 11. Hay que **bajar** a 8: HCl.
-- **Momento 2:** (HOCH₂)₃CNH₂ + H₃O⁺ → (HOCH₂)₃CNH₃⁺ + H₂O, del todo.
-- **Momento 3:** 80 − y de (HOCH₂)₃CNH₂ y y de (HOCH₂)₃CNH₃⁺ con pH 8,00 (casi mitad y mitad, porque 8,00 ≈ 8,06).
+**Antes de nada: son DOS momentos.**
 
-**Reacción** (HOCH₂)₃CNH₂ + H₃O⁺ → (HOCH₂)₃CNH₃⁺ + H₂O
+| Momento | Qué hay | Qué es | Cómo se hace |
+|---|---|---|---|
+| **1** | solo (HOCH₂)₃CNH₂ | una base débil | tabla con la Kb |
+| **2** | + HCl | cada H₃O⁺ convierte una base en su ácido → tampón | tabla en mmol + H-H al revés |
 
-**Lo que vamos a hacer:** pH de la base débil (①). Tabla y H-H (②). mL de HCl (③).
+⚠️ (En los exámenes de 2012 y 2014 dan pKb = 8,1 para esta misma molécula. Usa siempre el del enunciado.)
+
+**Lo que vamos a hacer:**
+- Momento 1: la Kb, la tabla y el pH (①).
+- Momento 2: qué hace el HCl (②), el pKa de la pareja (③), la tabla en mmol y la y (④), y los mL (⑤).
 
 [[PLAN
-(HOCH₂)₃CNH₂ 0,80 M --[① x = √(Kb·c)]--> !pH 10,98
-80 mmol (HOCH₂)₃CNH₂ + y HCl --[② (80 − y)/y = 10^(8,00 − 8,06)]--> y = 42,8 mmol --[③ ÷ 1,5 M]--> !mL HCl
+Momento 1: (HOCH₂)₃CNH₂ 0,80 M --[① Kb = 10^−5,94 · tabla, x = √(Kb·c)]--> [OH⁻] = 9,58·10⁻⁴ M --[pH = 14 − pOH]--> !pH 10,98
+Momento 2: 80 mmol base + y mmol H₃O⁺ --[③ pKa = 14 − 5,94 = 8,06 · ④ (80 − y)/y = 10^−0,06]--> y = 42,8 mmol --[⑤ ÷ 1,5 M]--> !28,5 mL de HCl
 ]]
 
-**① pH del (HOCH₂)₃CNH₂** (Kb = 10⁻⁵·⁹⁴ = 1,15·10⁻⁶; atajo)
+#### 🧪 Momento 1 · El (HOCH₂)₃CNH₂ solo
 
-Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
+[[IMG img/t10_P10-24_L1.svg 100%]]
+
+**① Su Kb.** Kb = 10 elevado a menos el pKb:
+
+$$K_b = 10^{-5{,}94} = 1{,}15\cdot 10^{-6}$$
+
+**La tabla** (como el profesor en el Ejercicio 10.3, que es de una base). La base le quita un H al agua y deja un OH⁻, pero solo unas pocas (⇌):
 
 **Reacción** (HOCH₂)₃CNH₂ + H₂O ⇌ (HOCH₂)₃CNH₃⁺ + OH⁻
 
@@ -283,26 +295,74 @@ Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
 | Cambio | −x | +x | +x |
 | **Equilibrio** | **0,80 − x** | **x** | **x** |
 
-$$K_b = \dfrac{[\text{(HOCH}_{2}\text{)}_{3}\text{CNH}_{3}^{+}]\cdot[\text{OH}^{-}]}{[\text{(HOCH}_{2}\text{)}_{3}\text{CNH}_{2}]} = \dfrac{x\cdot x}{0{,}80 - x}$$
+$$K_b = \dfrac{[\text{(HOCH}_{2}\text{)}_{3}\text{CNH}_{3}^{+}]\cdot[\text{OH}^{-}]}{[\text{(HOCH}_{2}\text{)}_{3}\text{CNH}_{2}]} = \dfrac{x\cdot x}{0{,}80 - x} = 1{,}15\cdot 10^{-6}$$
 
-**¿Puedo quitar la x de «0,80 − x»?** Sí: c = 0,80 es mucho mayor que 100·Kb = 1,15·10⁻⁴. Eso quiere decir que se rompe muy poco, así que x es tan pequeña al lado de 0,80 que restarla no cambia nada: 0,80 − x ≈ 0,80. Queda Kb = x²/0,80 → paso el 0,80 multiplicando: x² = Kb·0,80 → raíz: x = √(Kb·0,80):
+**¿Quito la x de «0,80 − x»?** Sí: 100·Kb = 1,15·10⁻⁴, y 0,80 es muchísimo mayor. Queda x²/0,80 = 1,15·10⁻⁶:
+1. Paso el 0,80 multiplicando: x² = 1,15·10⁻⁶ · 0,80 = 9,19·10⁻⁷.
+2. Hago la raíz: x = √(9,19·10⁻⁷) = **9,58·10⁻⁴ M**.
 
-$$x = \sqrt{1{,}15\cdot10^{-6}\cdot0{,}80} = 9{,}58\cdot10^{-4}\ \text{M} \Rightarrow \text{pOH} = 3{,}02 \quad \text{pH} = 10{,}98$$
+**Ojo:** la x es el **[OH⁻]** (la reacción suelta OH⁻). Primero el pOH y luego el pH:
+1. pOH = −log(9,58·10⁻⁴) = 3,02.
+2. pH = 14 − 3,02 = **10,98**.
 
-Ojo: aquí la x es el **[OH⁻]** (la reacción suelta OH⁻), así que primero sale el pOH = −log x, y luego pH = 14 − pOH.
+**¿Tiene sentido?** Es una base, así que el pH es mayor que 7 ✔. Solo reacciona 9,58·10⁻⁴/0,80 = 0,0012: **1 de cada 830**.
 
-**② H-H** (base = (HOCH₂)₃CNH₂, ácido = (HOCH₂)₃CNH₃⁺)
+**¿Subir o bajar?** Estoy en 10,98 y quiero 8,00: hay que **bajar** → echo un **ácido** (el HCl del enunciado) ✔.
 
-$$8{,}00 = 8{,}06 + \log\dfrac{80 - y}{y} \Rightarrow \dfrac{80-y}{y} = 10^{-0{,}06} = 0{,}871 \Rightarrow y = \dfrac{80}{1{,}871} = 42{,}8\ \text{mmol}$$
+#### 🧪 Momento 2 · Echo el HCl
 
-**Despeje** (molde 2 del Paso 3, y = n/(1 + r)): aquí lo que echo es HCl a una base, así que la base (80 − y) va arriba. r = 0,871 → 1 + r = 1,871 → y = 80/1,871 = **42,8 mmol**. Comprobación: (80 − 42,8)/42,8 = 37,2/42,8 = 0,87 ✓
+[[IMG img/t10_P10-24_L2.svg 100%]]
 
-**③ mL de HCl:** 42,8 / 1,5 = **28,5 mL**.
+**② Qué hace el HCl, momento a momento** (Paso 1 de este tipo):
+1. Es un ácido fuerte: se rompe **entero** (→): HCl + H₂O → H₃O⁺ + Cl⁻.
+2. Cada H₃O⁺ le **da su H** a una molécula de (HOCH₂)₃CNH₂, que se convierte en (HOCH₂)₃CNH₃⁺. Va **del todo** (→):
 
-RESULTADO: **a) pH = 10,98 · b) 28,5 mL de HCl 1,5 M**
+**Reacción** (HOCH₂)₃CNH₂ + H₃O⁺ → (HOCH₂)₃CNH₃⁺ + H₂O
+
+3. El Cl⁻ no hace nada.
+
+Lo que queda es base que sobra + su ácido fabricado: un **tampón**.
+
+**③ El pKa de la pareja.** Henderson-Hasselbalch usa el **pKa** del ácido, (HOCH₂)₃CNH₃⁺, y me han dado el pKb de la base. Como son pareja, pKa + pKb = 14:
+
+$$\text{p}K_a = 14 - \text{p}K_b = 14 - 5{,}94 = 8{,}06$$
+
+El pH que quiero (8,00) está pegado a 8,06: me va a salir **casi mitad y mitad**.
+
+**④ La tabla en mmol** (Paso 2). Los mmol de base: 100 mL · 0,80 M = **80 mmol**. El HCl que echo lo llamo **y mmol**:
+
+| | (HOCH₂)₃CNH₂ | H₃O⁺ (del HCl) | (HOCH₂)₃CNH₃⁺ |
+|---|---|---|---|
+| Antes (mmol) | 80 | y | 0 |
+| Reacciona | −y | −y | +y |
+| **Después** | **80 − y** | **0** | **y** |
+
+**Henderson-Hasselbalch con pH 8,00.** Arriba la base (la que no tiene el H): (HOCH₂)₃CNH₂, que es 80 − y. Abajo el ácido: (HOCH₂)₃CNH₃⁺, que es y.
+
+$$8{,}00 = 8{,}06 + \log\dfrac{80 - y}{y}$$
+
+Despejo la y paso a paso (es el molde 2 del Paso 3):
+1. Paso el 8,06 restando: log[(80 − y)/y] = 8,00 − 8,06 = **−0,06**.
+2. Quito el log con 10 elevado a: (80 − y)/y = 10⁻⁰·⁰⁶ = **0,871**.
+3. La y de abajo la paso multiplicando: 80 − y = 0,871·y.
+4. Junto las y a la derecha: sumo y a los dos lados → 80 = 0,871·y + y = **1,871·y**.
+5. Paso el 1,871 dividiendo: y = 80 / 1,871 = **42,8 mmol de HCl**.
+
+$$y = \dfrac{80}{1{,}871} = 42{,}8\ \text{mmol}$$
+
+**Compruebo:** quedan 80 − 42,8 = **37,2 mmol de (HOCH₂)₃CNH₂** y se forman **42,8 mmol de (HOCH₂)₃CNH₃⁺**. 37,2 / 42,8 = 0,87 → log 0,87 = −0,06 → pH = 8,06 − 0,06 = **8,00** ✔.
+
+**¿Tiene sentido?** pH 8,00 un pelín por debajo del pKa (8,06) → un poco más de ácido que de base: 42,8 > 37,2 ✔. Casi mitad y mitad, como había pensado.
+
+**⑤ De mmol a mL.** El HCl es 1,5 M: 1,5 mmol en cada mL:
+
+$$V = \dfrac{42{,}8\ \text{mmol}}{1{,}5\ \text{mmol/mL}} = 28{,}5\ \text{mL}$$
+
+RESULTADO: **a) pH = 10,98 · b) 28,5 mL de HCl 1,5 M** (⚠️ sin solución del profesor)
 
 **Lo que tienes que llevarte:**
 - **Base débil + HCl**: la base va arriba del log (n − y) y el ácido conjugado abajo (y).
+- **Me dan pKb → pKa = 14 − pKb** para Henderson-Hasselbalch.
 
 ##### P10-25 · 3ª convocatoria, 16 de octubre de 2025 (ej. 5) · K₂HPO₄ + HCl: pH antes y después, y su Π
 

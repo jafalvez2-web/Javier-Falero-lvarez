@@ -1634,6 +1634,55 @@ D['P10-23_L1'] = L23_1
 D['P10-23_L2'] = L23_2
 
 
+def _esc_debil(n, titulo, col, ph, ph_txt, esp, es_acido, prod_esp, prod_agua, iones, txt1, txt2):
+    """Un ácido o base débil solo en agua: en la lupa, uno de ellos cambia un H con el agua.
+    esp/prod_esp/prod_agua = (fórmula, color); iones = lista de (fórmula, color) espectadores."""
+    o = [_cab(n, titulo, col)]
+    o.append(vaso(150, 240, 120, 120, 'agua', .6))
+    o.append(_phmetro(18, 52, ph, 178, 228, col))
+    o.append(t(150, 258, ph_txt, 10.5, 'bold', '#333'))
+    cx, cy, r = 470, 152, 95
+    o.append(_lupa(cx, cy, r, (205, 190)))
+    fs = 8 if len(esp[0]) > 9 else 9
+    for (dx, dy) in ((-35, -58), (35, -58), (-45, 60), (40, 60)):
+        o.append(_esp(cx + dx, cy + dy, esp[0], esp[1], fs))
+    if es_acido:
+        o.append(_esp(cx - 36, cy + 6, esp[0], esp[1], fs) + _m(cx + 52, cy + 4, 'H₂O', C_H2O, 16))
+        o.append(_pasa_h(cx - 25, cy, cx + 46, cy - 2))
+        o.append(t(cx - 36, cy + 34, '→ ' + prod_esp[0], 9.5, 'bold', prod_esp[1]) + t(cx + 55, cy + 34, '→ ' + prod_agua[0], 10.5, 'bold', prod_agua[1]))
+    else:
+        o.append(_m(cx - 44, cy + 4, 'H₂O', C_H2O, 16) + _esp(cx + 36, cy + 6, esp[0], esp[1], fs))
+        o.append(_pasa_h(cx - 40, cy, cx + 30, cy))
+        o.append(t(cx - 46, cy + 34, '→ ' + prod_agua[0], 10.5, 'bold', prod_agua[1]) + t(cx + 38, cy + 34, '→ ' + prod_esp[0], 9.5, 'bold', prod_esp[1]))
+    for k, (s, c) in enumerate(iones[:2]):
+        o.append(_m(cx - 80 + k * 162, cy - 14 + k * 36, s, c, 11))
+    o.append(_txt(585, 62, txt1, col, 10.5))
+    o.append(_txt(585, 140, txt2, MO, 10.5))
+    return fig(272, ''.join(o))
+
+
+TRIS, TRISH = '(HOCH₂)₃CNH₂', '(HOCH₂)₃CNH₃⁺'
+C_TRIS, C_TRISH = AZ, NA
+
+
+def L24_1():
+    return _esc_debil(1, 'Momento 1 · 100 mL de (HOCH₂)₃CNH₂ 0,80 M solo', AZ, '10,98', '80 mmol de base · pH 10,98',
+                      (TRIS, C_TRIS), False, (TRISH, C_TRISH), ('OH⁻', C_OH), [],
+                      ['Base débil:', 'le quita un H', 'al agua → OH⁻'], ['Solo 1 de cada 830', 'Quiero pH 8,00:', 'hay que BAJAR', '→ echo HCl'])
+
+
+def L24_2():
+    return _esc_echo(2, 'Momento 2 · Echo 28,5 mL de HCl 1,5 M (42,8 mmol)', RO, False, 'HCl|1,5 M', '28,5 mL', '8,00', 'pH 10,98 → 8,00',
+                     ('H₃O⁺', C_H3O), (TRIS, C_TRIS), ('H₂O', C_H2O), (TRISH, C_TRISH),
+                     ((TRIS, C_TRIS), (TRISH, C_TRISH)), ('Cl⁻', C_CL),
+                     ['Cada H₃O⁺ le da su H', 'a un (HOCH₂)₃CNH₂', '(→, del todo)'],
+                     ['Quedan 37,2 de base', 'y 42,8 de ácido → TAMPÓN', 'casi mitad y mitad, pH 8,00'])
+
+
+D['P10-24_L1'] = L24_1
+D['P10-24_L2'] = L24_2
+
+
 
 D['P10-11'] = P([('Grupo 1: A + B + agua', [('H₂PO₄⁻', 4, 'r'), ('HPO₄²⁻', 5, 'r'), ('Na⁺', 10, 'e')], ['55 + 70 mmol en 500 mL', 'pH 7,30 · Π 15,7 atm']),
                  ('Grupo 2: B + HCl', [('HPO₄²⁻', 9, 'r'), ('H₃O⁺', 4, 'x'), ('Cl⁻', 4, 'e'), ('Na⁺', 9, 'e')], ['125 mmol HPO₄²⁻', '+ 55 mmol HCl']),
