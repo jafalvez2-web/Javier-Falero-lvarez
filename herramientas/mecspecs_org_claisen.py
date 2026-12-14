@@ -21,11 +21,13 @@ def ethoxide(s, p, x, y, lp='w n s', cpos='ne'):
     s.atom(p + 'Et', x + 46, y, 'CH₂CH₃', align='l'); s.bond(p, p + 'Et')
 
 
-def org_claisen():
+def org_claisen(snac=False):
     s = Scene()
     # ---------- paso 1: enolato
     y = 120
-    s.text(0, 25, '1) El EtO⁻ (base) quita un H del C α → enolato (nucleófilo)', 'r', 15, anchor='start', bold=True)
+    t1 = ('PASO PREVIO · formar el nucleófilo: el EtO⁻ quita un H del C α → enolato' if snac else
+          '1) El EtO⁻ (base) quita un H del C α → enolato (nucleófilo)')
+    s.text(0, 25, t1, 'r', 15, anchor='start', bold=True)
     x = 80
     s.atom('a', x, y, 'C', col='b')
     s.atom('aH1', x - 44, y, 'H', col='b'); s.bond('aH1', 'a', col='b')
@@ -50,7 +52,10 @@ def org_claisen():
 
     # ---------- paso 2: ataque al C=O de otra molécula de éster
     y2 = 400
-    s.text(0, y2 - 120, '2) El C⁻ del enolato ataca al C=O de otro acetato de etilo (como en la SNAc)', 'r', 15, anchor='start', bold=True)
+    if snac:
+        s.text(0, y2 - 120, 'SNAc 1) Adición: el C⁻ (nucleófilo) ataca al C=O del otro éster → intermedio tetraédrico', 'r', 15, anchor='start', bold=True)
+    else:
+        s.text(0, y2 - 120, '2) El C⁻ del enolato ataca al C=O de otro acetato de etilo (como en la SNAc)', 'r', 15, anchor='start', bold=True)
     x = 80
     s.atom('n', x, y2, 'C', col='b', lp='s', charge='-', cpos='sw')
     s.atom('nH1', x - 44, y2, 'H', col='b'); s.bond('nH1', 'n', col='b')
@@ -79,7 +84,10 @@ def org_claisen():
 
     # ---------- paso 3: sale EtO⁻
     y3 = 700
-    s.text(0, y3 - 105, '3) Se vuelve a formar el C=O y sale EtO⁻ (grupo saliente) → acetoacetato de etilo', 'r', 15, anchor='start', bold=True)
+    if snac:
+        s.text(0, y3 - 105, 'SNAc 2) Eliminación: se vuelve a formar el C=O y sale EtO⁻ (grupo saliente)', 'r', 15, anchor='start', bold=True)
+    else:
+        s.text(0, y3 - 105, '3) Se vuelve a formar el C=O y sale EtO⁻ (grupo saliente) → acetoacetato de etilo', 'r', 15, anchor='start', bold=True)
     s.eq(20, 90, y3)
     xp = 200
     s.atom('pM', xp - 52, y3, 'H₃C', align='r')
@@ -91,6 +99,12 @@ def org_claisen():
     tail(s, 'pt', xp + 112, y3, col='b'); s.bond('pA', 'ptC', col='b')
     s.plus(xp + 380, y3)
     s.text(xp + 440, y3, 'EtO⁻', 'k', 18)
+    if snac:
+        s.text(xp + 400, y3 + 70, 'acetoacetato de etilo (3-oxobutanoato de etilo)', 'k', 13, italic=True)
+        s.text(0, y3 + 160, 'Global:  2 CH₃COOCH₂CH₃  —(NaOEt / EtOH)→  CH₃COCH₂COOCH₂CH₃  +  CH₃CH₂OH', 'r', 15, anchor='start', bold=True)
+        s.text(0, y3 + 200, '• Es una SNAc (adición–eliminación) en la que el nucleófilo es un C (enolato): por eso se forma un enlace C–C nuevo.', 'b', 13, anchor='start')
+        s.text(0, y3 + 228, '• El EtO⁻ que sale es la misma base del principio: se recupera.', 'b', 13, anchor='start')
+        return s
     s.plus(xp + 120, y3 + 105)
     ethoxide(s, 'L', xp + 160, y3 + 105, lp='w n s', cpos='ne')
     s.text(xp + 400, y3 + 70, 'acetoacetato de etilo (3-oxobutanoato de etilo)', 'k', 13, italic=True)
@@ -120,4 +134,7 @@ if __name__ == '__main__':
     os.makedirs(IMG, exist_ok=True); os.makedirs(PNG, exist_ok=True)
     sv = os.path.join(IMG, 'org_claisen.svg')
     open(sv, 'w', encoding='utf-8').write(org_claisen().svg())
-    png(sv, os.path.join(PNG, 'org_claisen.png')); print('ok')
+    png(sv, os.path.join(PNG, 'org_claisen.png'))
+    sv = os.path.join(IMG, 'org_claisen_snac.svg')
+    open(sv, 'w', encoding='utf-8').write(org_claisen(snac=True).svg())
+    png(sv, os.path.join(PNG, 'org_claisen_snac.png')); print('ok')
