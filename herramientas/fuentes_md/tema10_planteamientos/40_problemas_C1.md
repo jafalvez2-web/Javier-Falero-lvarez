@@ -1545,35 +1545,84 @@ RESULTADO: **a) pH = 10,11 · Π = 4,40 atm · b) 0,80 mL = 800 μL de HCl 1,0 M
 
 ### Los detalles del enunciado
 
-- **«100,0 mL de Na₂HPO₄ 0,200 M»**: 20,0 mmol de HPO₄²⁻, pH (7,20 + 12,38)/2 = 9,79.
-- **«pH 7,00… HCl 1 M o NaOH 1 M»**: hay que **bajar**: HCl. Par final: H₂PO₄⁻/HPO₄²⁻ (pKa2).
+- **«Se quiere preparar una disolución reguladora de pH 7,00 a partir de 100,0 mL de una disolución de Na₂HPO₄ 0,200 M»**: el vaso de partida. La sal se rompe entera: Na₂HPO₄ → 2 Na⁺ + **HPO₄²⁻**. El HPO₄²⁻ está en medio de la fila del fosfórico: es **anfótero** (como en el P10-30).
+- **«¿Qué volumen (en mL) de ácido HCl 1 M o NaOH 1 M habría que añadir a la disolución inicial?»**: no dicen cuál: primero miro el pH que tengo y decido.
+- **«Los pKa del H₃PO₄ son: pKa1 = 2,15, pKa2 = 7,20, pKa3 = 12,38»**.
 
-**Datos:** 20,0 mmol HPO₄²⁻ · pKa2 = 7,20 · HCl 1 M. **Me piden:** mL de HCl.
+**Datos:** 100,0 mL de Na₂HPO₄ 0,200 M · HCl o NaOH 1 M · pH final 7,00 · pKa 2,15 / 7,20 / 12,38. **Me piden:** los mL de HCl (o NaOH).
 
-**¿Qué pasa? Momento a momento:** HPO₄²⁻ solo (9,79) → el HCl fabrica H₂PO₄⁻ → a pH 7,00 hay algo más de H₂PO₄⁻ que de HPO₄²⁻.
+**Antes de nada: ¿qué pareja va a quedar?** (Compáralo con el P10-30: mismo vaso de partida, pero otro pH.)
+
+[[IMG img/t10_P10-35_L1.svg 100%]]
+
+- 2,15 (pKa1) … **7,00** … **7,20 (pKa2)** … 12,38 (pKa3).
+- El 7,00 está **pegado al pKa2**: la pareja **H₂PO₄⁻ (ácido) / HPO₄²⁻ (base)**.
+- El HPO₄²⁻ ya es un miembro de esa pareja: solo hay que **poner un H a una parte** de ellos. Un único paso (en el P10-30 eran dos).
+
+**Y son DOS momentos:**
+
+| Momento | Qué hago | Cómo |
+|---|---|---|
+| **1** | miro el Na₂HPO₄ solo | anfótero: media de pKa2 y pKa3 → decido HCl o NaOH |
+| **2** | echo HCl hasta pH 7,00 | tabla en mmol + H-H al revés |
+
+**Lo que vamos a hacer:**
+- Momento 1: los mmol y el pH de partida (①).
+- Momento 2: qué hace el HCl y la tabla (②), la y con H-H (③), y los mL (④).
+
+[[PLAN
+Momento 1: 20,0 mmol HPO₄²⁻ --[① (7,20 + 12,38)/2]--> pH 9,79 > 7,00 --[hay que bajar]--> HCl
+Momento 2: 20,0 HPO₄²⁻ + y H₃O⁺ --[③ (20,0 − y)/y = 10^−0,20]--> y = 12,3 mmol --[④ ÷ 1 M]--> !12,3 mL de HCl
+]]
+
+#### 🧪 Momento 1 · El Na₂HPO₄ solo
+
+[[IMG img/t10_P10-35_L2.svg 100%]]
+
+**① Los mmol y el pH.** 100,0 mL · 0,200 M = **20,0 mmol de HPO₄²⁻**. Es anfótero: su pH es la media de los dos pKa que lo rodean:
+
+$$\text{pH} = \dfrac{7{,}20 + 12{,}38}{2} = 9{,}79$$
+
+Estoy en 9,79 y quiero 7,00: hay que **bajar** → echo **HCl** (la NaOH lo subiría).
+
+#### 🧪 Momento 2 · Echo el HCl
+
+[[IMG img/t10_P10-35_L3.svg 100%]]
+
+**② Qué hace el HCl:** se rompe entero (HCl + H₂O → H₃O⁺ + Cl⁻) y cada H₃O⁺ le da su H a un HPO₄²⁻, del todo:
 
 **Reacción** HPO₄²⁻ + H₃O⁺ → H₂PO₄⁻ + H₂O
 
-**Lo que vamos a hacer:** ¿Subir o bajar? (①). H-H para y (②). mL (③).
+El HCl que echo lo llamo **y mmol**:
 
-[[PLAN
-HPO₄²⁻ (pH 9,79) --[① bajar → HCl]--> 20,0 − y · y --[② (20,0 − y)/y = 10^−0,20]--> y = 12,3 mmol --[③ ÷ 1 M]--> !12,3 mL
-]]
+| | HPO₄²⁻ | H₃O⁺ (del HCl) | H₂PO₄⁻ |
+|---|---|---|---|
+| Antes (mmol) | 20,0 | y | 0 |
+| Reacciona | −y | −y | +y |
+| **Después** | **20,0 − y** | **0** | **y** |
 
-**① ¿Qué añado?** pH 9,79 > 7,00 → **HCl**.
+**③ Henderson-Hasselbalch con pH 7,00 y el pKa2.** Arriba la base (HPO₄²⁻, 20,0 − y), abajo el ácido (H₂PO₄⁻, y):
 
-**② H-H**
+$$7{,}00 = 7{,}20 + \log\dfrac{20{,}0 - y}{y}$$
 
-$$\dfrac{20{,}0 - y}{y} = 10^{-0{,}20} = 0{,}631 \Rightarrow y = \dfrac{20{,}0}{1{,}631} = 12{,}3\ \text{mmol}$$
+Despejo la y paso a paso (molde 2 del Paso 3):
+1. Paso el 7,20 restando: log[(20,0 − y)/y] = 7,00 − 7,20 = **−0,20**.
+2. Quito el log: (20,0 − y)/y = 10⁻⁰·²⁰ = **0,631**.
+3. La y de abajo la paso multiplicando: 20,0 − y = 0,631·y.
+4. Junto las y a la derecha: sumo y → 20,0 = 0,631·y + y = **1,631·y**.
+5. Paso el 1,631 dividiendo: y = 20,0 / 1,631 = **12,3 mmol de HCl**.
 
-**Despeje** (molde 2 del Paso 3, y = n/(1 + r)): y = 20,0/1,631 = **12,3 mmol**. Comprobación: 7,7/12,3 = 0,63 ✓
+**Compruebo:** quedan 20,0 − 12,3 = **7,7 mmol de HPO₄²⁻** y se forman **12,3 de H₂PO₄⁻**. 7,7 / 12,3 = 0,63 → log 0,63 = −0,20 → pH = 7,20 − 0,20 = **7,00** ✔.
 
-**③ mL:** 12,3 mL de HCl 1 M.
+**¿Tiene sentido?** pH 7,00 está un poco **por debajo** del pKa2 (7,20) → tiene que haber un poco **más de ácido** (12,3) que de base (7,7) ✔. Es decir, he pasado algo más de la mitad.
 
-RESULTADO: **12,3 mL de HCl 1 M**
+**④ Los mL:** 12,3 mmol / 1 M = **12,3 mL de HCl 1 M**.
+
+RESULTADO: **hay que echar HCl: 12,3 mL de HCl 1 M**
 
 **Lo que tienes que llevarte:**
 - **pH pedido < pKa → más ácido que base** en el tampón final (aquí 12,3 frente a 7,7).
+- **Mismo vaso, distinto pH pedido, distinta pareja:** con HPO₄²⁻ a pH 7 basta un H (P10-35); a pH 3 hacen falta dos (P10-30).
 
 ##### P10-36 · 2ª convocatoria, 11 de septiembre de 2020 (ej. 5) y 3ª convocatoria, 1 de diciembre de 2020 (ej. 5) · (NH₄)₂SO₄ + NH₃: pH, y HCl 12 M hasta pH 9
 

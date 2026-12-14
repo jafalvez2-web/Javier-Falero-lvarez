@@ -2045,6 +2045,31 @@ def L34_3():
 D['P10-34_L1'] = L34_1
 D['P10-34_L2'] = L34_2
 D['P10-34_L3'] = L34_3
+def L35_1():
+    return _fila4(1, 'Empiezo en HPO₄²⁻ y quiero pH 7,00: ¿qué pareja va a quedar?', VE, FOSF4,
+                  ('pKa1 2,15', 'pKa2 7,20', 'pKa3 12,38'), (('', 0), ('', 0), ('20,0 mmol', 38), ('', 0)),
+                  ['pH 7,00 cae pegado al pKa2 (7,20) → pareja H₂PO₄⁻ / HPO₄²⁻ (recuadro): la casilla de al lado',
+                   'Basta con poner UN H a una parte de los HPO₄²⁻ (no como el P10-30, donde había que pasar dos)'],
+                  (215, 290))
+
+
+def L35_2():
+    esp = [('HPO₄²⁻', C_HPO4)] * 4 + [('Na⁺', C_NA)] * 5
+    return _esc_vaso(2, 'Momento 1 · 100,0 mL de Na₂HPO₄ 0,200 M (antes de nada)', VE, '9,79', 'pH 9,79 (anfótero)', esp,
+                     ['20,0 mmol HPO₄²⁻', '(pKa2 + pKa3)/2', '= 9,79'], ['Quiero 7,00:', 'hay que BAJAR', '→ echo HCl', '(no NaOH)'])
+
+
+def L35_3():
+    return _esc_echo(3, 'Momento 2 · Echo 12,3 mL de HCl 1 M (12,3 mmol de H₃O⁺)', RO, False, 'HCl|1 M', '12,3 mL', '7,00', 'pH 9,79 → 7,00',
+                     ('H₃O⁺', C_H3O), ('HPO₄²⁻', C_HPO4), ('H₂O', C_H2O), ('H₂PO₄⁻', C_H2PO4),
+                     (('HPO₄²⁻', C_HPO4), ('H₂PO₄⁻', C_H2PO4)), ('Cl⁻', C_CL),
+                     ['Cada H₃O⁺ le da su H', 'a un HPO₄²⁻', '(→, del todo)'],
+                     ['Quedan 7,7 HPO₄²⁻ y se', 'forman 12,3 H₂PO₄⁻', '→ TAMPÓN, pH 7,00'])
+
+
+D['P10-35_L1'] = L35_1
+D['P10-35_L2'] = L35_2
+D['P10-35_L3'] = L35_3
 
 
 
