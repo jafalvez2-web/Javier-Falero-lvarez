@@ -2291,6 +2291,30 @@ def L43_3():
 D['P10-43_L1'] = L43_1
 D['P10-43_L2'] = L43_2
 D['P10-43_L3'] = L43_3
+def L44_1():
+    return _esc_debil(1, 'Momento 1 · 500,0 mL de NH₄Cl 0,250 M solo', NA, '4,93', '125 mmol de NH₄⁺ · pH 4,93',
+                      ('NH₄⁺', C_NH4), True, ('NH₃', C_NH3), ('H₃O⁺', C_H3O), [('Cl⁻', C_CL)],
+                      ['Ácido débil:', 'unos poquísimos NH₄⁺', 'dan su H al agua'],
+                      ['pH 4,93', '(no lo piden)', 'Quiero 9,00:', '→ echo NaOH'])
+
+
+def L44_2():
+    return _esc_echo(2, 'Momento 2 · Echo 11,2 mL de NaOH 4,000 M (44,6 mmol de OH⁻)', AZ, False, 'NaOH|4,000 M', '11,2 mL', '9,00', 'pH 4,93 → 9,00',
+                     ('NH₄⁺', C_NH4), ('OH⁻', C_OH), ('NH₃', C_NH3), ('H₂O', C_H2O),
+                     (('NH₄⁺', C_NH4), ('NH₃', C_NH3)), ('Na⁺', C_NA),
+                     ['Cada OH⁻ le quita', 'el H a un NH₄⁺', '(→, del todo)'],
+                     ['Se forman 44,6 NH₃ y', 'quedan 80,4 NH₄⁺', '→ TAMPÓN, pH 9,00'])
+
+
+def L44_3():
+    esp = [('NH₃', C_NH3)] * 2 + [('NH₄⁺', C_NH4)] * 3 + [('Cl⁻', C_CL)] * 3 + [('Na⁺', C_NA)]
+    return _esc_vaso(3, 'Momento 3 · El vaso final (511,2 mL): lo que cuenta para la Π', MO, '9,00', '511,2 mL · pH 9,00', esp,
+                     ['NH₃ 44,6 + NH₄⁺ 80,4', '+ Cl⁻ 125 + Na⁺ 44,6', '= 294,6 mmol'], ['÷ 511,2 mL', '= 0,576 M', '→ Π = 14,1 atm'])
+
+
+D['P10-44_L1'] = L44_1
+D['P10-44_L2'] = L44_2
+D['P10-44_L3'] = L44_3
 
 
 

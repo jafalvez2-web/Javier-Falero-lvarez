@@ -618,38 +618,87 @@ RESULTADO: **12 g de NH₄Cl · 93 mL de HCl 1,000 M**
 
 ### Los detalles del enunciado
 
-- **«500,0 mL de NH₄Cl 0,250 M»**: 125 mmol de NH₄⁺.
-- **«NaOH 4,000 M… pH 9,00»**: la NaOH fabrica NH₃. pKa 9,255 (de Kb 1,8·10⁻⁵).
-- **«presión osmótica»**: NH₃ + NH₄⁺ + Cl⁻ + Na⁺, en 500 + V mL.
+- **«¿Cuántos mL de NaOH 4,000 M hay que añadir a 500,0 mL de una disolución de NH₄Cl 0,250 M para formar una disolución reguladora de pH 9,00?»**: el vaso de partida tiene NH₄Cl, que se rompe en **NH₄⁺** (el ácido de la pareja NH₄⁺/NH₃) + Cl⁻. Le echo NaOH, que **fabrica** el NH₃ quitándole el H a una parte del NH₄⁺. Es el «camino c» del P10-42.
+- **«¿Cuál será la presión osmótica de la disolución obtenida a 25 °C?»**: la Π del vaso final (500 mL + lo que eche de NaOH).
+- **«(Kb(NH₃) = 1,8·10⁻⁵)»**: igual que en el P10-43: pKb = 4,745 → **pKa = 14 − 4,745 = 9,255**.
 
-**Datos:** 125 mmol NH₄⁺ · pKa 9,255 · NaOH 4,000 M. **Me piden:** mL de NaOH y Π.
+**Datos:** 500,0 mL NH₄Cl 0,250 M · NaOH 4,000 M · pH 9,00 · pKa = 9,255 · 25 °C. **Me piden:** los mL de NaOH y la Π.
 
-**¿Qué pasa? Momento a momento:** NH₄⁺ solo → la NaOH pasa una parte a NH₃ → tampón a 9,00.
+**Antes de nada: son TRES momentos.**
+
+| Momento | Qué hago | Cómo |
+|---|---|---|
+| **1** | miro el NH₄Cl solo | mmol de partida |
+| **2** | echo NaOH hasta pH 9,00 | tabla en mmol + H-H al revés |
+| **3** | calculo la Π | sumo lo disuelto y divido entre el volumen |
+
+**Lo que vamos a hacer:**
+- Momento 1: los mmol (①).
+- Momento 2: qué hace la NaOH y la tabla (②), la y con H-H (③), y los mL (④).
+- Momento 3: lo disuelto (⑤) y la Π (⑥).
+
+[[PLAN
+Momento 1: 500,0 mL · 0,250 M --[①]--> 125 mmol NH₄⁺
+Momento 2: 125 NH₄⁺ + y OH⁻ --[③ y/(125 − y) = 10^−0,255]--> y = 44,6 mmol --[④ ÷ 4,000 M]--> !11,2 mL de NaOH
+Momento 3: NH₃ 44,6 + NH₄⁺ 80,4 + Cl⁻ 125 + Na⁺ 44,6 --[⑤ ÷ 511,2 mL]--> 0,576 M --[⑥ × R·T]--> !Π = 14,1 atm
+]]
+
+#### 🧪 Momento 1 · El NH₄Cl solo
+
+[[IMG img/t10_P10-44_L1.svg 100%]]
+
+**① Los mmol:** 500,0 mL · 0,250 M = **125 mmol de NH₄⁺** (y 125 de Cl⁻). Solo, es un ácido débil (pH 4,93, no lo piden). Quiero 9,00: hay que subir → NaOH.
+
+#### 🧪 Momento 2 · Echo la NaOH
+
+[[IMG img/t10_P10-44_L2.svg 100%]]
+
+**② Qué hace la NaOH:** se rompe entera (NaOH → Na⁺ + OH⁻) y cada OH⁻ le **quita el H** a un NH₄⁺, del todo:
 
 **Reacción** NH₄⁺ + OH⁻ → NH₃ + H₂O
 
-**Lo que vamos a hacer:** H-H con y (①). mL (②). Π (③).
+La NaOH que echo la llamo **y mmol**:
 
-[[PLAN
-125 mmol NH₄⁺ --[① y/(125 − y) = 0,556]--> y = 44,7 mmol --[② ÷ 4,000]--> !11,2 mL
-44,7 + 80,3 + 125 + 44,7 --[③ ÷ 511,2 mL × R·T]--> !Π
-]]
+| | NH₄⁺ | OH⁻ (de la NaOH) | NH₃ |
+|---|---|---|---|
+| Antes (mmol) | 125 | y | 0 |
+| Reacciona | −y | −y | +y |
+| **Después** | **125 − y** | **0** | **y** |
 
-**① H-H**
+**③ H-H con pH 9,00.** Arriba la base (NH₃, y), abajo el ácido (NH₄⁺, 125 − y):
 
-$$\dfrac{y}{125 - y} = 10^{-0{,}255} = 0{,}556 \Rightarrow y = \dfrac{0{,}556\cdot125}{1{,}556} = 44{,}7\ \text{mmol}$$
+$$9{,}00 = 9{,}255 + \log\dfrac{y}{125 - y}$$
 
-**Despeje** (molde 1 del Paso 3, y = r·n/(1 + r)): 0,556 · 125 = 69,5 → 69,5/1,556 = **44,7 mmol**. Comprobación: 44,7/80,3 = 0,557 ✓
+Despejo la y paso a paso (molde 1 del Paso 3):
+1. Paso el 9,255 restando: log[y/(125 − y)] = 9,00 − 9,255 = **−0,255**.
+2. Quito el log: y/(125 − y) = 10⁻⁰·²⁵⁵ = **0,556**.
+3. Paso el (125 − y) multiplicando: y = 0,556·(125 − y) = 0,556·125 − 0,556·y = **69,4 − 0,556·y**.
+4. Junto las y a la izquierda: y + 0,556·y = 69,4 → **1,556·y = 69,4**.
+5. Paso el 1,556 dividiendo: y = 69,4 / 1,556 = **44,6 mmol de NaOH**.
 
-**② mL:** 44,7 / 4,000 = **11,2 mL**.
+**Compruebo:** NH₃ = **44,6**; NH₄⁺ = 125 − 44,6 = **80,4**. 44,6 / 80,4 = 0,555 → log 0,555 = −0,255 → pH = 9,255 − 0,255 = **9,00** ✔.
 
-⚠️ **La solución del profesor pone «112 mL»**: es una errata, son **11,2 mL** (con 112 mL echarías 448 mmol de NaOH, más del triple del NH₄⁺ que hay). De hecho, su Π de 14,1 atm sale con 11,2 mL.
+**④ Los mL:** 44,6 mmol / 4,000 M = **11,2 mL de NaOH 4,000 M**.
 
-**③ Π:** NH₃ 44,7 · NH₄⁺ 80,3 · Cl⁻ 125 · Na⁺ 44,7 → 294,7 mmol / 511,2 mL = 0,576 M (R = 0,08206 atm·L/(mol·K), la constante de los gases):
+⚠️ **La solución del profesor pone «112 mL»: es una errata, son 11,2 mL.** ¿Cómo lo sé? 112 mL de NaOH 4,000 M serían 448 mmol de OH⁻, ¡más del triple de los 125 mmol de NH₄⁺ que hay! Se comería todo el NH₄⁺ y sobraría NaOH: no habría tampón. Además, su Π de 14,1 atm solo sale con 11,2 mL (con 112 mL saldrían unas 28 atm).
 
-$$\Pi = 0{,}576\cdot0{,}08206\cdot298{,}15 = 14{,}1\ \text{atm}$$
+#### 🧪 Momento 3 · La Π
 
-RESULTADO: **11,2 mL de NaOH 4,000 M · Π = 14,1 atm**
+[[IMG img/t10_P10-44_L3.svg 100%]]
+
+**⑤ Lo disuelto** (en mmol):
+- **NH₃: 44,6** (fabricado)
+- **NH₄⁺: 80,4** (lo que queda)
+- **Cl⁻: 125** (del NH₄Cl; no cambia)
+- **Na⁺: 44,6** (de la NaOH)
+
+Total: 44,6 + 80,4 + 125 + 44,6 = **294,6 mmol**. Volumen: 500,0 + 11,2 = **511,2 mL**. c = 294,6 / 511,2 = **0,576 M**.
+
+**⑥ La Π** (R = 0,08206 atm·L/(mol·K), T = 298,15 K):
+
+$$\Pi = c\cdot R\cdot T = 0{,}576\cdot0{,}08206\cdot298{,}15 = 14{,}1\ \text{atm}$$
+
+RESULTADO: **11,2 mL de NaOH 4,000 M (el profesor pone «112 mL»: errata) · Π = 14,1 atm**
 
 **Lo que tienes que llevarte:**
 - **Comprueba si el número tiene sentido**: los mmol de fuerte tienen que ser **menos** que los del débil.
