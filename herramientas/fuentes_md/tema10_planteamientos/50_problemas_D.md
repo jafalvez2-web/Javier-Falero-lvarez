@@ -784,27 +784,50 @@ $$\text{pH} = 12{,}38 + \log\dfrac{9}{12}$$
 
 ### Los detalles del enunciado
 
-- **«100 mL… ácido succínico 0,100 M»**: 10 mmol de diprótico.
-- **«NaOH 0,200 M»**: V_eq1 = **50 mL**, V_eq2 = **100 mL**.
-- **«los 5 puntos más importantes»**: los de la diap. 37-38.
+- **«Calcula los 5 puntos más importantes en la curva de valoración»**: los cinco de un diprótico (diap. 37-38): el inicio, la mitad del 1.er H, el 1.er H entero, la mitad del 2.º y los dos H enteros.
+- **«de 100 mL de una disolución de ácido succínico (HOOC-CH₂-CH₂-COOH) 0,100 M»**: en el **matraz**. El mismo ácido del P10-52: **dos –COOH** → diprótico, **H₂C₄H₄O₄**. mmol = 100 · 0,100 = **10 mmol**.
+- **«con NaOH 0,200 M»**: en la **bureta**, la base fuerte: cada OH⁻ le quita un H, del todo.
+- **«(pKa1 = 4,2; pKa2 = 5,6)»**: pKa1 para el 1.er H (pareja H₂C₄H₄O₄/HC₄H₄O₄⁻) y pKa2 para el 2.º (pareja HC₄H₄O₄⁻/C₄H₄O₄²⁻).
 
-**Datos:** 10 mmol · pKa 4,2 y 5,6 · NaOH 0,200 M. **Me piden:** V y pH de los cinco puntos.
+**Datos:** 10 mmol de H₂C₄H₄O₄ en 100 mL · pKa1 4,2 · pKa2 5,6 · NaOH 0,200 M. **Me piden:** volumen y pH de los cinco puntos.
 
-**¿Qué pasa? Momento a momento:** como el P10-52, con volúmenes 0 · 25 · 50 · 75 · 100 mL.
+**Antes de nada: ¿cuándo se acaba cada H?**
 
-**Reacción** H₂C₄H₄O₄ + OH⁻ → HC₄H₄O₄⁻ + H₂O · HC₄H₄O₄⁻ + OH⁻ → C₄H₄O₄²⁻ + H₂O
+**Reacción** (1.er H) H₂C₄H₄O₄ + OH⁻ → HC₄H₄O₄⁻ + H₂O
 
-**Lo que vamos a hacer:** Inicio (①). Los tres del medio (②). 2.ª equivalencia (③).
+**Reacción** (2.º H) HC₄H₄O₄⁻ + OH⁻ → C₄H₄O₄²⁻ + H₂O
+
+1. 1.er H: 10 mmol de OH⁻ → V = 10 / 0,200 = **50 mL** (1.ª equivalencia).
+2. 2.º H: otros 10 mmol → otros 50 mL → **100 mL** (2.ª equivalencia).
+3. Las mitades: **25 mL** y **75 mL**.
+
+| Punto | V (mL) | mmol OH⁻ | Qué hay en el matraz | Cómo saco el pH |
+|---|---|---|---|---|
+| **①** | 0 | 0 | solo H₂C₄H₄O₄ | ácido débil solo (Ka1) |
+| **②** | 25 | 5 | 5 H₂C₄H₄O₄ + 5 HC₄H₄O₄⁻ | mitad y mitad: pH = pKa1 |
+| **③** | 50 | 10 | 10 HC₄H₄O₄⁻ | anfótero: (pKa1 + pKa2)/2 |
+| **④** | 75 | 15 | 5 HC₄H₄O₄⁻ + 5 C₄H₄O₄²⁻ | mitad y mitad: pH = pKa2 |
+| **⑤** | 100 | 20 | 10 C₄H₄O₄²⁻ | base débil sola (Kb = Kw/Ka2) |
+
+**Lo que vamos a hacer:** un punto cada vez: ① tabla con x; ② y ④ tabla de mmol + H-H; ③ la media; ⑤ la Kb y la tabla con x.
 
 [[PLAN
-0,100 M --[① √(Ka1·c)]--> !2,6
-25 · 50 · 75 mL --[② pKa1 · media · pKa2]--> !4,2 · 4,9 · 5,6
-10 mmol C₄H₄O₄²⁻ / 200 mL --[③ Kb]--> !9,15
+10 mmol --[÷ 0,200 M]--> V_eq1 = 50 mL · V_eq2 = 100 mL
+① 0,100 M ácido débil --[x = √(Ka1·c)]--> !① 2,6
+② 25 mL · ④ 75 mL --[mitad y mitad → log 1 = 0]--> !② 4,2 · ④ 5,6
+③ 50 mL anfótero --[(pKa1 + pKa2)/2]--> !③ 4,9
+⑤ 10 mmol C₄H₄O₄²⁻ en 200 mL --[Kb = Kw/Ka2 · x = √(Kb·c)]--> !⑤ 9,15
 ]]
 
-**① Inicio**
+#### 🧪 Paso 0 · El montaje
 
-Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
+[[IMG img/t10_P10-56_L1.svg 100%]]
+
+#### 🧪 Punto ① · V = 0
+
+[[IMG img/t10_P10-56_L2.svg 100%]]
+
+Ácido débil solo: unos poquísimos sueltan su 1.er H (el 2.º lo ignoro: casi nada). Como el profesor (10.1 y 10.3):
 
 **Reacción** H₂C₄H₄O₄ + H₂O ⇌ HC₄H₄O₄⁻ + H₃O⁺
 
@@ -814,37 +837,100 @@ Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
 | Cambio | −x | +x | +x |
 | **Equilibrio** | **0,100 − x** | **x** | **x** |
 
+Ka1 = 10⁻⁴·² = **6,31·10⁻⁵**.
+
 $$K_{a1} = \dfrac{[\text{HC}_{4}\text{H}_{4}\text{O}_{4}^{-}]\cdot[\text{H}_{3}\text{O}^{+}]}{[\text{H}_{2}\text{C}_{4}\text{H}_{4}\text{O}_{4}]} = \dfrac{x\cdot x}{0{,}100 - x}$$
 
-**¿Puedo quitar la x de «0,100 − x»?** Sí: c = 0,100 es mucho mayor que 100·Ka1 = 6,3·10⁻³. Eso quiere decir que se rompe muy poco, así que x es tan pequeña al lado de 0,100 que restarla no cambia nada: 0,100 − x ≈ 0,100. Queda Ka1 = x²/0,100 → paso el 0,100 multiplicando: x² = Ka1·0,100 → raíz: x = √(Ka1·0,100):
+**¿Puedo quitar la x?** 100·Ka1 = 6,31·10⁻³, y 0,100 es mayor (16 veces) → **sí**: 0,100 − x ≈ 0,100.
+1. x² = 6,31·10⁻⁵ · 0,100 = **6,31·10⁻⁶**.
+2. x = √(6,31·10⁻⁶) = **2,51·10⁻³ M** = [H₃O⁺].
+3. pH = −log(2,51·10⁻³) = **2,60**.
 
-$$x = \sqrt{6{,}3\cdot10^{-5}\cdot0{,}100} = 2{,}5\cdot10^{-3}\ \text{M} \Rightarrow \text{pH} = 2{,}6$$
+$$x = \sqrt{6{,}31\cdot10^{-5}\cdot0{,}100} = 2{,}51\cdot10^{-3}\ \text{M} \Rightarrow \text{pH} = 2{,}6$$
 
-La x es el **[H₃O⁺]**, así que pH = −log x.
+(El profesor pone 2,5: es redondeo; la cuenta da 2,60.)
 
-**② Los del medio:** 4,2 · 4,9 · 5,6.
+#### 🧪 Punto ② · V = 25 mL
 
-**③ 100 mL** ([C₄H₄O₄²⁻] = 10/200 = 0,050 M)
+[[IMG img/t10_P10-56_L3.svg 100%]]
 
-Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
+25 mL · 0,200 M = **5 mmol de OH⁻**:
+
+| | H₂C₄H₄O₄ | OH⁻ | HC₄H₄O₄⁻ |
+|---|---|---|---|
+| Antes (mmol) | 10 | 5 | 0 |
+| Reacciona | −5 | −5 | +5 |
+| **Después** | **5** | **0** | **5** |
+
+Mitad y mitad de la pareja del 1.er H:
+
+$$\text{pH} = 4{,}2 + \log\dfrac{5}{5} = 4{,}2 + \log 1 = 4{,}2 + 0 = 4{,}2$$
+
+#### 🧪 Punto ③ · V = 50 mL
+
+[[IMG img/t10_P10-56_L4.svg 100%]]
+
+50 mL · 0,200 M = **10 mmol de OH⁻**: justo para quitar todos los 1.os H:
+
+| | H₂C₄H₄O₄ | OH⁻ | HC₄H₄O₄⁻ |
+|---|---|---|---|
+| Antes (mmol) | 10 | 10 | 0 |
+| Reacciona | −10 | −10 | +10 |
+| **Después** | **0** | **0** | **10** |
+
+Solo HC₄H₄O₄⁻: puede dar su H y puede coger uno → **anfótero**. Unos dan (baja el pH), otros cogen (lo sube), se compensan y el pH queda a mitad de camino entre los dos pKa:
+
+$$\text{pH} = \dfrac{\text{p}K_{a1} + \text{p}K_{a2}}{2} = \dfrac{4{,}2 + 5{,}6}{2} = 4{,}9$$
+
+(🔎 De dónde sale esta media, con el método completo del profesor del Ejercicio 10.5, lo tienes paso a paso en el punto ③ del P10-52: es el mismo ácido.)
+
+#### 🧪 Punto ④ · V = 75 mL
+
+[[IMG img/t10_P10-56_L5.svg 100%]]
+
+75 mL · 0,200 M = **15 mmol de OH⁻**. Los primeros 10 ya se gastaron en los 1.os H (punto ③); quedan **5** para los 2.os:
+
+| | HC₄H₄O₄⁻ | OH⁻ | C₄H₄O₄²⁻ |
+|---|---|---|---|
+| Antes (mmol) | 10 | 5 | 0 |
+| Reacciona | −5 | −5 | +5 |
+| **Después** | **5** | **0** | **5** |
+
+Mitad y mitad de la pareja del 2.º H:
+
+$$\text{pH} = 5{,}6 + \log\dfrac{5}{5} = 5{,}6 + 0 = 5{,}6$$
+
+#### 🧪 Punto ⑤ · V = 100 mL
+
+[[IMG img/t10_P10-56_L6.svg 100%]]
+
+100 mL · 0,200 M = **20 mmol de OH⁻**: 10 para los 1.os H y 10 para los 2.os. Queda **solo C₄H₄O₄²⁻**: 10 mmol en 100 + 100 = **200 mL** → c = 10/200 = **0,0500 M**.
+
+Es la base de la pareja del 2.º H → **base débil**, con Kb = Kw / Ka2:
+1. Ka2 = 10⁻⁵·⁶ = 2,51·10⁻⁶.
+2. Kb = 10⁻¹⁴ / 2,51·10⁻⁶ = **3,98·10⁻⁹**.
 
 **Reacción** C₄H₄O₄²⁻ + H₂O ⇌ HC₄H₄O₄⁻ + OH⁻
 
 | | C₄H₄O₄²⁻ | HC₄H₄O₄⁻ | OH⁻ |
 |---|---|---|---|
-| Inicio (M) | 0,050 | 0 | 0 |
+| Inicio (M) | 0,0500 | 0 | 0 |
 | Cambio | −x | +x | +x |
-| **Equilibrio** | **0,050 − x** | **x** | **x** |
+| **Equilibrio** | **0,0500 − x** | **x** | **x** |
 
-$$K_b = \dfrac{[\text{HC}_{4}\text{H}_{4}\text{O}_{4}^{-}]\cdot[\text{OH}^{-}]}{[\text{C}_{4}\text{H}_{4}\text{O}_{4}^{2-}]} = \dfrac{x\cdot x}{0{,}050 - x}$$
+$$K_b = \dfrac{[\text{HC}_{4}\text{H}_{4}\text{O}_{4}^{-}]\cdot[\text{OH}^{-}]}{[\text{C}_{4}\text{H}_{4}\text{O}_{4}^{2-}]} = \dfrac{x\cdot x}{0{,}0500 - x}$$
 
-**¿Puedo quitar la x de «0,050 − x»?** Sí: c = 0,050 es mucho mayor que 100·Kb = 4,0·10⁻⁷. Eso quiere decir que se rompe muy poco, así que x es tan pequeña al lado de 0,050 que restarla no cambia nada: 0,050 − x ≈ 0,050. Queda Kb = x²/0,050 → paso el 0,050 multiplicando: x² = Kb·0,050 → raíz: x = √(Kb·0,050):
+**¿Puedo quitar la x?** 100·Kb = 3,98·10⁻⁷, muchísimo menor que 0,0500 → **sí**.
+1. x² = 3,98·10⁻⁹ · 0,0500 = **1,99·10⁻¹⁰**.
+2. x = √(1,99·10⁻¹⁰) = **1,41·10⁻⁵ M** = [OH⁻].
+3. ¡Es OH⁻! pOH = −log(1,41·10⁻⁵) = **4,85**.
+4. pH = 14 − 4,85 = **9,15**.
 
-$$[\text{OH}^-] = \sqrt{4{,}0\cdot10^{-9}\cdot0{,}050} = 1{,}41\cdot10^{-5}\ \text{M} \Rightarrow \text{pOH} = 4{,}85 \quad \text{pH} = 9{,}15$$
+$$[\text{OH}^-] = \sqrt{3{,}98\cdot10^{-9}\cdot0{,}0500} = 1{,}41\cdot10^{-5}\ \text{M} \Rightarrow \text{pOH} = 4{,}85 \quad \text{pH} = 9{,}15$$
 
-Ojo: aquí la x es el **[OH⁻]** (la reacción suelta OH⁻), así que primero sale el pOH = −log x, y luego pH = 14 − pOH.
+**¿Tiene sentido?** Comparado con el P10-52 (9,24), aquí sale algo menos porque la base está más diluida (0,0500 M frente a 0,0769 M) ✔.
 
-RESULTADO: **0 mL → 2,6 · 25 mL → 4,2 · 50 mL → 4,9 · 75 mL → 5,6 · 100 mL → 9,15** (el profesor: 2,5 y 9,1, por redondeo)
+**Resultado:** ① 0 mL → **2,6** · ② 25 mL → **4,2** · ③ 50 mL → **4,9** · ④ 75 mL → **5,6** · ⑤ 100 mL → **9,15** (el profesor: 2,5 · 4,2 · 4,9 · 5,6 · 9,1; las diferencias son de redondeo).
 
 **Lo que tienes que llevarte:**
 - El mismo esquema que el P10-52: **apréndete la tabla de los cinco puntos**.

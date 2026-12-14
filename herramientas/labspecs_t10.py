@@ -2821,6 +2821,48 @@ D['P10-55_L3'] = L55_3
 D['P10-55_L4'] = L55_4
 D['P10-55_L5'] = L55_5
 D['P10-55_L6'] = L55_6
+_f56 = lambda V: ph_exacto(0.2 * V / (100 + V), 0, [(10 / (100 + V), [4.2, 5.6], 0)])
+
+
+def L56_1():
+    return _montaje(1, 'Paso 0 · El montaje: NaOH 0,200 M en la bureta, el succínico en el matraz', AZ,
+                    'NaOH 0,200 M', AZ, '100 mL de H₂C₄H₄O₄ 0,100 M = 10 mmol', RO,
+                    ['El mismo ácido que el P10-52', '(dos H: dos –COOH),', 'pero con otras cantidades.'],
+                    ['10 mmol ÷ 0,200 M = 50 mL por H:', '1.ª equivalencia a 50 mL,', '2.ª a 100 mL.'])
+
+
+def L56_2():
+    return _esc_punto(2, 'Punto ① · V = 0: el ácido succínico solo', RO, _f56, 120, 20, 0, '① 2,6',
+                      [(SU2, C_H2SU)] * 4 + [(SU1, C_HSU), ('H₃O⁺', C_H3O)] + [(SU2, C_H2SU)] * 3,
+                      ['Ácido débil solo', '(⇌, con la Ka1)'], ['x = [H₃O⁺] = 2,5·10⁻³', '→ pH 2,6'])
+
+
+def L56_3():
+    return _esc_punto(3, 'Punto ② · V = 25 mL (5 mmol de OH⁻): la mitad del 1.er H', NA, _f56, 120, 20, 25, '② 4,2',
+                      [(SU2, C_H2SU), (SU1, C_HSU), (SU2, C_H2SU), (SU1, C_HSU), ('Na⁺', C_NA), (SU2, C_H2SU), (SU1, C_HSU), ('H₂O', C_H2O)],
+                      ['5 OH⁻ quitan', '5 primeros H'], ['5 H₂C₄H₄O₄ y', '5 HC₄H₄O₄⁻', '→ pH = pKa1 = 4,2'])
+
+
+def L56_4():
+    return _esc_punto(4, 'Punto ③ · V = 50 mL (10 mmol de OH⁻): solo HC₄H₄O₄⁻', NA, _f56, 120, 20, 50, '③ 4,9',
+                      [(SU1, C_HSU)] * 5 + [('Na⁺', C_NA)] * 2 + [(SU1, C_HSU)] * 2,
+                      ['10 OH⁻ quitan', 'todos los 1.os H'], ['Anfótero solo', '→ (4,2 + 5,6)/2 = 4,9'])
+
+
+def L56_5():
+    return _esc_punto(5, 'Punto ④ · V = 75 mL (15 mmol de OH⁻): la mitad del 2.º H', VE, _f56, 120, 20, 75, '④ 5,6',
+                      [(SU1, C_HSU), (SU0, C_SU), (SU1, C_HSU), (SU0, C_SU), ('Na⁺', C_NA), (SU1, C_HSU), (SU0, C_SU), ('Na⁺', C_NA)],
+                      ['10 para los 1.os H;', '5 para los 2.os'], ['5 HC₄H₄O₄⁻ y', '5 C₄H₄O₄²⁻', '→ pH = pKa2 = 5,6'])
+
+
+def L56_6():
+    return _esc_punto(6, 'Punto ⑤ · V = 100 mL (20 mmol de OH⁻): solo C₄H₄O₄²⁻', AZ, _f56, 120, 20, 100, '⑤ 9,15',
+                      [(SU0, C_SU)] * 4 + [('Na⁺', C_NA)] * 2 + [(SU0, C_SU), (SU1, C_HSU), ('OH⁻', C_OH)],
+                      ['Se han ido los dos H:', '10 C₄H₄O₄²⁻ en 200 mL'], ['Base débil sola', '(Kb = Kw/Ka2)', '→ pH 9,15'])
+
+
+for _k, _f in enumerate((L56_1, L56_2, L56_3, L56_4, L56_5, L56_6), 1):
+    D[f'P10-56_L{_k}'] = _f
 
 
 
