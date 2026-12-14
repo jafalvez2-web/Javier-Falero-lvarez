@@ -1086,60 +1086,130 @@ RESULTADO: **pH inicial 9,79 · 42,1 mL de HCl 2,0 M**
 
 ### Los detalles del enunciado
 
-- **«250,0 mL de ácido cítrico 0,1250 M»**: 31,25 mmol.
-- **«Ka1 = 7,4·10⁻⁴, Ka2 = 1,7·10⁻⁵, Ka3 = 4,0·10⁻⁷»**: pKa 3,13 · 4,77 · 6,40.
-- **«pH de la disolución inicial»**: ácido débil con Ka1 (100·Ka1 = 0,074 < 0,125, pero α ≈ 7 %: segundo grado).
-- **«NaOH 1,50 M… pH 5,0»**: como el P10-28: el 1.er H entero, el 2.º en parte.
+- **«Se dispone de 250,0 mL de una disolución 0,1250 M de ácido cítrico»**: el mismo ácido de **tres H** del P10-28 (H₃C₆H₅O₇, que abrevio **H₃Cit**). Fila: **H₃Cit → H₂Cit⁻ → HCit²⁻ → Cit³⁻**.
+- **«Ka1 = 7,4·10⁻⁴, Ka2 = 1,7·10⁻⁵, Ka3 = 4,0·10⁻⁷»**: esta vez me dan las **Ka**, no los pKa. Para usar H-H y ver dónde cae el pH, las paso a pKa con **pKa = −log Ka** (en la calculadora: log, el número, y le cambias el signo):
+  - pKa1 = −log(7,4·10⁻⁴) = **3,13**
+  - pKa2 = −log(1,7·10⁻⁵) = **4,77**
+  - pKa3 = −log(4,0·10⁻⁷) = **6,40**
+- **«a) Calcula el pH de la disolución inicial»**: el pH del ácido cítrico solo (antes de echar NaOH).
+- **«b) ¿Qué volumen de NaOH 1,50 M hay que añadir para tener una disolución reguladora de pH 5,0?»**: los mL de NaOH para llegar a pH 5,0. Igual que el P10-28.
 
-**Datos:** 31,25 mmol · Ka1, Ka2, Ka3 · NaOH 1,50 M. **Me piden:** pH inicial y mL de NaOH.
+**Datos:** 250,0 mL de H₃Cit 0,1250 M · Ka1, Ka2, Ka3 (pKa 3,13 · 4,77 · 6,40) · NaOH 1,50 M · pH final 5,0. **Me piden:** a) el pH inicial; b) los mL de NaOH.
 
-**¿Qué pasa? Momento a momento:** igual que el P10-28: primero todo a H₂C₆H₅O₇⁻, luego parte a HC₆H₅O₇²⁻.
+**Antes de nada: ¿qué pareja va a quedar?**
 
-**Reacción** H₃C₆H₅O₇ + OH⁻ → H₂C₆H₅O₇⁻ + H₂O · H₂C₆H₅O₇⁻ + OH⁻ → HC₆H₅O₇²⁻ + H₂O
+[[IMG img/t10_P10-31_L1.svg 100%]]
 
-**Lo que vamos a hacer:** pH inicial (①). Primer H (②). Segundo H con H-H (③). mL (④).
+- 3,13 (pKa1) … **4,77 (pKa2)** … **5,0** … 6,40 (pKa3).
+- El 5,0 está **pegado al pKa2**: pareja **H₂Cit⁻ (ácido) / HCit²⁻ (base)**.
+- La NaOH quita **el 1.er H a todos** y **el 2.º H a una parte** (como en el P10-28).
+
+**Y son TRES momentos:**
+
+| Momento | Qué hago | Cómo |
+|---|---|---|
+| **1** | el ácido cítrico solo → apartado a) | ácido débil: tabla con x y la Ka1 (como el 10.1 del profesor) |
+| **2** | echo los primeros 31,25 mmol de NaOH | quitan el 1.er H a todos → 31,25 mmol de H₂Cit⁻ |
+| **3** | echo y mmol más de NaOH | quitan el 2.º H a unos pocos → tampón; la y con H-H |
+
+**Lo que vamos a hacer:**
+- Momento 1: la reacción con el agua y la tabla (①), quito la x (②), el pH (③).
+- Momento 2: los mmol y el 1.er H (④).
+- Momento 3: la tabla del 2.º H y la y con H-H (⑤), y los mL de NaOH (⑥).
 
 [[PLAN
-H₃C₆H₅O₇ 0,125 M --[① 2.º grado con Ka1]--> !pH 2,03
-31,25 mmol --[② 31,25 OH⁻]--> H₂C₆H₅O₇⁻ --[③ y/(31,25 − y) = 10^0,23]--> y = 19,7 --[④ 50,9 ÷ 1,50]--> !mL NaOH
+Momento 1: H₃Cit 0,1250 M --[① tabla con x y Ka1]--> x²/0,1250 = 7,4·10⁻⁴ --[③ x = [H₃O⁺]]--> !pH 2,02
+Momento 2: 31,25 mmol H₃Cit + 31,25 OH⁻ --[④ 1.er H fuera]--> 31,25 mmol H₂Cit⁻
+Momento 3: 31,25 H₂Cit⁻ + y OH⁻ --[⑤ y/(31,25 − y) = 10^0,23]--> y = 19,7 mmol --[⑥ (31,25 + 19,7) ÷ 1,50 M]--> !34,0 mL de NaOH
 ]]
 
-**① pH inicial**
+#### 🧪 Momento 1 · El ácido cítrico solo: el pH inicial (a)
 
-Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
+[[IMG img/t10_P10-31_L2.svg 100%]]
 
-**Reacción** H₃C₆H₅O₇ + H₂O ⇌ H₂C₆H₅O₇⁻ + H₃O⁺
+**① Qué pasa en el vaso.** El ácido cítrico es **débil**: solo unos pocos le dan su **1.er H** al agua, y se queda en equilibrio (⇌). Los otros dos H casi no se sueltan (sus Ka son mucho más pequeñas), así que **para el pH solo cuenta la Ka1** (como el fosfórico del P10-17).
 
-| | H₃C₆H₅O₇ | H₂C₆H₅O₇⁻ | H₃O⁺ |
+**Reacción** H₃Cit + H₂O ⇌ H₂Cit⁻ + H₃O⁺
+
+La tabla, como hace el profesor (Ejercicio 10.1), en M:
+
+| | H₃Cit | H₂Cit⁻ | H₃O⁺ |
 |---|---|---|---|
 | Inicio (M) | 0,1250 | 0 | 0 |
 | Cambio | −x | +x | +x |
 | **Equilibrio** | **0,1250 − x** | **x** | **x** |
 
-$$K_{a1} = \dfrac{[\text{H}_{2}\text{C}_{6}\text{H}_{5}\text{O}_{7}^{-}]\cdot[\text{H}_{3}\text{O}^{+}]}{[\text{H}_{3}\text{C}_{6}\text{H}_{5}\text{O}_{7}]} = \dfrac{x\cdot x}{0{,}1250 - x}$$
+$$K_{a1} = \dfrac{[\text{H}_2\text{Cit}^-]\cdot[\text{H}_3\text{O}^+]}{[\text{H}_3\text{Cit}]} = \dfrac{x\cdot x}{0{,}1250 - x} = 7{,}4\cdot10^{-4}$$
 
-**¿Puedo quitar la x de «0,1250 − x»?** No. 100·Ka1 = 0,074 no es mucho menor que c = 0,1250: se rompe bastante y la x no se puede despreciar. Me quedo con la ecuación entera: paso el (0,1250 − x) multiplicando, x² = Ka1·(0,1250 − x) = Ka1·0,1250 − Ka1·x, y lo paso todo a un lado: x² + Ka1·x − Ka1·0,1250 = 0. Es de 2.º grado (a = 1, b = Ka1, y el número suelto −Ka1·0,1250); con la fórmula x = [−b + √(b² − 4·a·(número suelto))]/2 (me quedo con el +, porque con el − la x saldría negativa):
+**② ¿Quito la x de «0,1250 − x»?** La regla: si c > 100·K, sí. 100 · 7,4·10⁻⁴ = **0,074**, y c = **0,1250**: 0,1250 > 0,074 → **sí, la quito**. Me queda:
 
-$$x = \dfrac{-7{,}4\cdot10^{-4} + \sqrt{(7{,}4\cdot10^{-4})^2 + 4\cdot7{,}4\cdot10^{-4}\cdot0{,}1250}}{2} = 9{,}26\cdot10^{-3}\ \text{M} \Rightarrow \text{pH} = 2{,}03$$
+$$\dfrac{x^2}{0{,}1250} = 7{,}4\cdot10^{-4}$$
 
-La x es el **[H₃O⁺]**, así que pH = −log x.
+**③ Despejo la x:**
+1. Paso el 0,1250 multiplicando: x² = 7,4·10⁻⁴ · 0,1250 = **9,25·10⁻⁵**.
+2. Raíz: x = √(9,25·10⁻⁵) = **9,6·10⁻³ M**.
+3. La x es el [H₃O⁺]: pH = −log(9,6·10⁻³) = **2,02**.
 
-**② Primer H:** 31,25 mmol de NaOH.
+**Compruebo que quitar la x estaba bien:** x/c = 0,0096/0,1250 = 0,077 → solo se ha roto un **7,7 %**: casi todo sigue entero ✔. (Si la haces sin quitar la x, con la ecuación de 2.º grado, sale x = 9,25·10⁻³ → pH 2,03. La diferencia es de una centésima; el profesor da **2,02**, que es la de quitar la x.)
 
-**③ Segundo H**
+#### 🧪 Momento 2 · Los primeros 31,25 mmol de NaOH: fuera el 1.er H
 
-$$\dfrac{y}{31{,}25 - y} = 10^{5{,}0 - 4{,}77} = 1{,}70 \Rightarrow y = 19{,}7\ \text{mmol}$$
+[[IMG img/t10_P10-31_L3.svg 100%]]
 
-**Despeje** (molde 1 del Paso 3, y = r·n/(1 + r)): 1,70 · 31,25 = 53,1 → 53,1/2,70 = **19,7 mmol**. Comprobación: 19,7/11,55 = 1,71 ✓
+**④ Los mmol de partida:** 250,0 mL · 0,1250 M = **31,25 mmol de H₃Cit**.
 
-**④ NaOH total:** 31,25 + 19,7 = 50,9 mmol → /1,50 M = **33,9 mL**.
+La NaOH se rompe entera (NaOH → Na⁺ + OH⁻) y el OH⁻ quita primero el H **más fácil** de soltar, el del pKa más pequeño: el **1.er H del H₃Cit**.
 
-⚠️ **El profesor da 36,80 mL y no me sale.** Con los Ka del enunciado, ni con Henderson-Hasselbalch (33,9 mL) ni con la cuenta exacta con las tres Ka (34,5 mL) se llega a 36,8. Para 36,8 mL (55,2 mmol) haría falta un pKa2 de 4,48. Probablemente hay una errata en la solución; en el examen, plantea como aquí.
+**Reacción** H₃Cit + OH⁻ → H₂Cit⁻ + H₂O
 
-RESULTADO: **a) pH = 2,03 (prof. 2,02) · b) 33,9 mL de NaOH 1,50 M (el profesor da 36,80 mL ⚠️)**
+| | H₃Cit | OH⁻ (de la NaOH) | H₂Cit⁻ |
+|---|---|---|---|
+| Antes (mmol) | 31,25 | 31,25 | 0 |
+| Reacciona | −31,25 | −31,25 | +31,25 |
+| **Después** | **0** | **0** | **31,25** |
+
+Son 31,25 / 1,50 = **20,8 mL** de NaOH. Ahora todo es H₂Cit⁻ (anfótero): pH = (3,13 + 4,77)/2 = **3,95**. Aún falta para 5,0 → sigo.
+
+#### 🧪 Momento 3 · y mmol más de NaOH: el 2.º H, a unos pocos
+
+[[IMG img/t10_P10-31_L4.svg 100%]]
+
+**⑤ Ahora el OH⁻ le quita el 2.º H al H₂Cit⁻:**
+
+**Reacción** H₂Cit⁻ + OH⁻ → HCit²⁻ + H₂O
+
+| | H₂Cit⁻ | OH⁻ (de la NaOH) | HCit²⁻ |
+|---|---|---|---|
+| Antes (mmol) | 31,25 | y | 0 |
+| Reacciona | −y | −y | +y |
+| **Después** | **31,25 − y** | **0** | **y** |
+
+Tampón del 2.º H → **H-H con el pKa2**. Arriba la base (HCit²⁻, y), abajo el ácido (H₂Cit⁻, 31,25 − y):
+
+$$5{,}0 = 4{,}77 + \log\dfrac{y}{31{,}25 - y}$$
+
+Despejo la y paso a paso (molde 1 del Paso 3):
+1. Paso el 4,77 restando: log[y/(31,25 − y)] = 5,0 − 4,77 = **0,23**.
+2. Quito el log: y/(31,25 − y) = 10⁰·²³ = **1,70**.
+3. Paso el (31,25 − y) multiplicando: y = 1,70·(31,25 − y) = 1,70·31,25 − 1,70·y = **53,1 − 1,70·y**.
+4. Junto las y a la izquierda: y + 1,70·y = 53,1 → **2,70·y = 53,1**.
+5. Paso el 2,70 dividiendo: y = 53,1 / 2,70 = **19,7 mmol**.
+
+**Compruebo:** HCit²⁻ = **19,7 mmol**; quedan 31,25 − 19,7 = **11,6 mmol de H₂Cit⁻**. 19,7 / 11,6 = 1,70 → log 1,70 = 0,23 → pH = 4,77 + 0,23 = **5,0** ✔.
+
+**⑥ Los mL de NaOH.** Dos trabajos: 31,25 (1.er H) + 19,7 (2.º H):
+
+$$n_{\text{NaOH}} = 31{,}25 + 19{,}7 = 50{,}9\ \text{mmol} \quad\Rightarrow\quad V = \dfrac{50{,}9\ \text{mmol}}{1{,}50\ \text{M}} = 34{,}0\ \text{mL}$$
+
+(20,8 mL del Momento 2 + 13,1 mL del Momento 3; sin redondear, 33,95 ≈ 34,0 mL.)
+
+⚠️ **El profesor da 36,80 mL y no me sale.** Con estas Ka, por el camino del profesor (H-H) salen 34,0 mL. Ni siquiera la cuenta exacta con las tres Ka (contando el poquito de Cit³⁻ que se forma a pH 5) llega: da 34,5 mL. Para que salieran 36,8 mL (55,2 mmol) el pKa2 tendría que ser 4,48, que no es el del enunciado. Lo más probable es una errata en la solución. En el examen, plantea como aquí: el planteamiento es lo que puntúa.
+
+RESULTADO: **a) pH = 2,02 · b) 34,0 mL de NaOH 1,50 M (el profesor da 36,80 mL ⚠️)**
 
 **Lo que tienes que llevarte:**
 - El mismo esquema que el P10-28. Si tu número no coincide con la solución, **revisa el planteamiento**; si el planteamiento está bien, quédate con él.
+- **Si te dan Ka en vez de pKa**, pásalas con pKa = −log Ka antes de nada: así ves dónde cae el pH pedido y usas H-H.
 
 ##### P10-32 · Primera convocatoria, 20 de enero de 2022 (ej. 2) · (HOCH₂)₃CNH₂ + HCl y dilución hasta la Π del NaCl 0,1 %
 

@@ -1905,6 +1905,44 @@ D['P10-30_L1'] = L30_1
 D['P10-30_L2'] = L30_2
 D['P10-30_L3'] = L30_3
 D['P10-30_L4'] = L30_4
+CIT4 = (('H₃Cit', C_H3CIT), ('H₂Cit⁻', C_H2CIT), ('HCit²⁻', C_HCIT), ('Cit³⁻', C_CIT))
+
+
+def L31_1():
+    return _fila4(1, 'Ácido cítrico otra vez (como el P10-28): ¿qué pareja queda a pH 5,0?', RO, CIT4,
+                  ('pKa1 3,13', 'pKa2 4,77', 'pKa3 6,40'), (('31,25 mmol', 36), ('', 0), ('', 0), ('', 0)),
+                  ['Las Ka las paso a pKa (pKa = −log Ka). pH 5,0 cae pegado al pKa2 (4,77)',
+                   '→ pareja H₂Cit⁻ / HCit²⁻: la NaOH quita el 1.er H a todos y el 2.º H a una parte'],
+                  (215, 290))
+
+
+def L31_2():
+    return _esc_debil(2, 'Momento 1 · 250,0 mL de ácido cítrico 0,1250 M solo', RO, '2,02', '31,25 mmol · pH 2,02',
+                      ('H₃Cit', C_H3CIT), True, ('H₂Cit⁻', C_H2CIT), ('H₃O⁺', C_H3O), [],
+                      ['Ácido débil:', 'unos pocos le dan', 'su 1.er H al agua', '(⇌, con la Ka1)'],
+                      ['x = 9,6·10⁻³ M', 'de H₃O⁺', '→ pH 2,02'])
+
+
+def L31_3():
+    return _esc_echo(3, 'Momento 2 · Los primeros 20,8 mL de NaOH 1,50 M (31,25 mmol de OH⁻)', AZ, False, 'NaOH|1,50 M', '20,8 mL', '3,95', 'pH → 3,95 (aún < 5)',
+                     ('H₃Cit', C_H3CIT), ('OH⁻', C_OH), ('H₂Cit⁻', C_H2CIT), ('H₂O', C_H2O),
+                     (('H₂Cit⁻', C_H2CIT), ('H₂Cit⁻', C_H2CIT)), ('Na⁺', C_NA),
+                     ['Cada OH⁻ le quita', 'el 1.er H a un H₃Cit', '(→, del todo)'],
+                     ['31,25 H₃Cit → 31,25 H₂Cit⁻', 'anfótero: (3,13 + 4,77)/2', '= 3,95 → falta subir'])
+
+
+def L31_4():
+    return _esc_echo(4, 'Momento 3 · 13,1 mL más de NaOH (19,7 mmol de OH⁻): total 34,0 mL', AZ, False, 'NaOH|1,50 M', '+13,1 mL', '5,00', 'pH 3,95 → 5,00',
+                     ('H₂Cit⁻', C_H2CIT), ('OH⁻', C_OH), ('HCit²⁻', C_HCIT), ('H₂O', C_H2O),
+                     (('H₂Cit⁻', C_H2CIT), ('HCit²⁻', C_HCIT)), ('Na⁺', C_NA),
+                     ['Ahora el OH⁻ le quita', 'el 2.º H a un H₂Cit⁻', '(→, del todo)'],
+                     ['Quedan 11,6 H₂Cit⁻ y hay', '19,7 HCit²⁻ → TAMPÓN', 'del 2.º H, pH 5,0'])
+
+
+D['P10-31_L1'] = L31_1
+D['P10-31_L2'] = L31_2
+D['P10-31_L3'] = L31_3
+D['P10-31_L4'] = L31_4
 
 
 
@@ -2068,11 +2106,11 @@ pc('P10-30', 'Na₂HPO₄ + HCl hasta pH 3,00 (¡el par del 1.er H!)',
     'HCl total = 75 + 9,3 = 84,3 mmol → 42,1 mL de HCl 2,0 M'], 'HPO₄²⁻ + H₃O⁺ →|H₂PO₄⁻')
 
 pc('P10-31', 'Ácido cítrico: pH inicial y NaOH para pH 5,0',
-   ('Cítrico 0,1250 M', [('H₃C₆H₅O₇', 8, 'r')], ['31,25 mmol', 'pH 2,03']),
+   ('Cítrico 0,1250 M', [('H₃C₆H₅O₇', 8, 'r')], ['31,25 mmol', 'pH 2,02']),
    ('+ NaOH 1,50 M', [('H₃C₆H₅O₇', 8, 'r'), ('OH⁻', 10, 'x'), ('Na⁺', 10, 'e')], ['quita H⁺ de uno en uno']),
    ('pH 5,0', [('H₂C₆H₅O₇⁻', 3, 'r'), ('HC₆H₅O₇²⁻', 5, 'p'), ('Na⁺', 10, 'e')], ['par del 2.º H']),
    '',
-   ['31,25 (1.er H) + 19,7 (2.º H) = 50,9 mmol → 33,9 mL de NaOH 1,50 M',
+   ['31,25 (1.er H) + 19,7 (2.º H) = 50,9 mmol → 34,0 mL de NaOH 1,50 M',
     '⚠️ el profesor da 36,80 mL: con estos Ka no me sale (ver la resolución)'])
 
 pc('P10-32', '(HOCH₂)₃CNH₂ + HCl y dilución hasta la Π del NaCl 0,1 %',
