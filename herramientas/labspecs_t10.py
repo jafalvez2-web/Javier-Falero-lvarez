@@ -2114,6 +2114,50 @@ def L37_3():
 D['P10-37_L1'] = L37_1
 D['P10-37_L2'] = L37_2
 D['P10-37_L3'] = L37_3
+TMA, TMAH = '(CH₃)₃N', '(CH₃)₃NH⁺'
+
+
+def L38_1():
+    o = [_cab(1, 'El problema: dos botellas, DOS volúmenes que no sé, y tienen que sumar 1 L', MO)]
+    o.append(_botella(70, 240, '', 'TMA|0,50 M', C_TEA))
+    o.append(t(70, 262, '(CH₃)₃N 0,50 M', 10.5, 'bold', C_TEA))
+    o.append(_botella(190, 240, '', 'HCl|1,0 M', RO))
+    o.append(t(190, 262, 'HCl 1,0 M', 10.5, 'bold', RO))
+    o.append(_vierte(80, 140, 380, 150, 'V₁ mL = ?', C_TEA))
+    o.append(_vierte(195, 140, 405, 165, 'V₂ mL = ?', RO))
+    o.append(vaso(410, 250, 130, 120, 'agua', .75))
+    o.append(t(410, 268, 'V₁ + V₂ = 1000 mL · pH 10,5', 10.5, 'bold', '#333'))
+    o.append(_txt(520, 70, ['Ecuación ①: H-H', '10,5 = 9,8 + log(base/ácido)', 'con base y ácido', 'escritos con V₁ y V₂'], MO, 10.5))
+    o.append(_txt(520, 170, ['Ecuación ②:', 'V₁ + V₂ = 1000 mL', '2 ecuaciones,', '2 incógnitas ✔'], VE, 10.5))
+    return fig(280, ''.join(o))
+
+
+def L38_2():
+    return _esc_echo(2, 'Lo que pasa al mezclarlas: el HCl (V₂ mmol) se come V₂ mmol de (CH₃)₃N', RO, False, 'HCl|1,0 M', '76,8 mL', '10,5', 'pH 10,5 · 1000 mL',
+                     ('H₃O⁺', C_H3O), (TMA, C_TEA), ('H₂O', C_H2O), (TMAH, C_TEAH),
+                     ((TMA, C_TEA), (TMAH, C_TEAH)), ('Cl⁻', C_CL),
+                     ['Cada H₃O⁺ le da su H', 'a una (CH₃)₃N', '(→, del todo)'],
+                     ['Quedan 384,8 de base y', 'hay 76,8 de ácido', '→ TAMPÓN, pH 10,5'])
+
+
+def L38_3():
+    o = [_cab(3, 'El litro final: lo que cuenta para la Π', MO)]
+    o.append(vaso(150, 240, 120, 120, 'agua', .7))
+    o.append(_phmetro(18, 52, '10,5', 178, 228, MO))
+    o.append(t(150, 258, '1000 mL · pH 10,5', 10.5, 'bold', '#333'))
+    cx, cy = 470, 152
+    o.append(_lupa(cx, cy, 95, (205, 190)))
+    for (s, c), (dx, dy) in zip([(TMA, C_TEA)] * 4 + [(TMAH, C_TEAH)], ((-38, -55), (38, -55), (-38, -12), (38, -12), (0, 30))):
+        o.append(_el(cx + dx, cy + dy, s, c, 8.5))
+    o.append(_m(cx, cy + 68, 'Cl⁻', C_CL, 12))
+    o.append(_txt(585, 62, ['384,8 base', '+ 76,8 ácido', '+ 76,8 Cl⁻', '= 538,4 mmol'], MO, 10.5))
+    o.append(_txt(585, 150, ['÷ 1000 mL', '= 0,538 M', '→ Π = 13,2 atm'], VE, 10.5))
+    return fig(272, ''.join(o))
+
+
+D['P10-38_L1'] = L38_1
+D['P10-38_L2'] = L38_2
+D['P10-38_L3'] = L38_3
 
 
 

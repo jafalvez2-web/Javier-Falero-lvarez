@@ -6,42 +6,99 @@
 
 ### Los detalles del enunciado
 
-- **«1,000 L… pH 10,5… únicamente… HCl 1,0 M y trimetilamina ((CH₃)₃N) 0,50 M»**: dos incógnitas, los dos volúmenes (V₁ de (CH₃)₃N y V₂ de HCl), y **dos ecuaciones**: V₁ + V₂ = 1000 mL y Henderson-Hasselbalch.
-- **«pKb 4,2»**: pKa((CH₃)₃NH⁺) = 14 − 4,2 = **9,8**. 10,5 está a 0,7 del pKa: vale.
-- **«volúmenes aditivos»**: el volumen final es la suma.
+- **«Se quiere preparar 1,000 L de una disolución reguladora de pH 10,5»**: el vaso final tiene **1000 mL** y pH 10,5.
+- **«a partir de únicamente las siguientes disoluciones: HCl 1,0 M y trimetilamina (TMA) 0,50 M»**: solo tengo dos botellas. La trimetilamina es **(CH₃)₃N** (el profesor la abrevia **TMA**): una **base débil**, como la trietilamina del P10-34 pero con CH₃ en vez de CH₃CH₂. Su ácido (cuando coge un H) es **(CH₃)₃NH⁺**.
+- **¿Cómo sale un tampón de una base y un ácido fuerte?** El HCl convierte parte de la base en su ácido. Si echo **menos** HCl que base, queda base sin tocar + el ácido fabricado → tampón (como en el P10-34).
+- **«(pKb 4,2)»**: para H-H necesito el pKa del (CH₃)₃NH⁺: pKa = 14 − 4,2 = **9,8**.
+- **«¿Qué volúmenes se necesitan (suponiendo volúmenes aditivos) de cada una?»**: los mL de cada botella. Son **dos números que no sé**: V₁ (mL de (CH₃)₃N) y V₂ (mL de HCl). Para dos incógnitas hacen falta **dos ecuaciones**.
+- **«Calcula la presión osmótica a 25 °C de la disolución resultante»**: la Π del litro final.
 
-**Datos:** (CH₃)₃N 0,50 M · HCl 1,0 M · pKa 9,8 · V total 1000 mL. **Me piden:** V₁, V₂ y Π.
+**Datos:** (CH₃)₃N 0,50 M · HCl 1,0 M · pKa = 9,8 · pH 10,5 · 1000 mL en total · 25 °C. **Me piden:** V₁, V₂ y Π.
 
-**¿Qué pasa? Momento a momento:**
-- **Momento 1:** 0,50·V₁ mmol de (CH₃)₃N.
-- **Momento 2:** el HCl (1,0·V₂ mmol) convierte esa misma cantidad de (CH₃)₃N en (CH₃)₃NH⁺.
-- **Momento 3:** (CH₃)₃N = 0,50 V₁ − V₂ y (CH₃)₃NH⁺ = V₂, con pH 10,5.
+**Antes de nada: el problema en un dibujo.**
+
+[[IMG img/t10_P10-38_L1.svg 100%]]
+
+Las dos ecuaciones:
+- **Ecuación ①, el pH:** H-H, con la base y el ácido escritos con V₁ y V₂.
+- **Ecuación ②, el volumen:** V₁ + V₂ = 1000 mL.
+
+**Lo que vamos a hacer:**
+- Los mmol con letras (①) y la tabla (②).
+- H-H y despejar V₁ en función de V₂ (③).
+- Meterlo en V₁ + V₂ = 1000 (④) y comprobar (⑤).
+- La Π (⑥).
+
+[[PLAN
+0,50·V₁ mmol (CH₃)₃N + 1,0·V₂ mmol H₃O⁺ --[② tabla]--> base 0,50·V₁ − V₂ · ácido V₂ --[③ cociente = 10^0,7 = 5,01]--> V₁ = 12,02·V₂ --[④ V₁ + V₂ = 1000]--> !V₂ = 77 mL · V₁ = 923 mL
+384,8 + 76,8 + 76,8 = 538,4 mmol en 1 L --[⑥ × R·T]--> !Π = 13,2 atm
+]]
+
+#### 🧪 Lo que pasa al mezclar las dos botellas
+
+[[IMG img/t10_P10-38_L2.svg 100%]]
+
+**① Los mmol, con letras** (mL · M = mmol):
+- (CH₃)₃N: V₁ mL · 0,50 M = **0,50·V₁ mmol**.
+- HCl: V₂ mL · 1,0 M = **1,0·V₂ = V₂ mmol** de H₃O⁺.
+
+**② Qué hace el HCl.** Se rompe entero (HCl + H₂O → H₃O⁺ + Cl⁻) y cada H₃O⁺ le da su H a una (CH₃)₃N, del todo:
 
 **Reacción** (CH₃)₃N + H₃O⁺ → (CH₃)₃NH⁺ + H₂O
 
-**Lo que vamos a hacer:** H-H con los volúmenes (①). Junto con V₁ + V₂ = 1000 (②). Π (③).
+La tabla es igual que siempre, pero con letras en vez de números:
 
-[[PLAN
-0,50 V₁ − V₂ · V₂ --[① cociente = 10^0,7 = 5,01]--> 0,50 V₁ = 6,01 V₂ --[② V₁ + V₂ = 1000]--> !V₁ = 923 mL · V₂ = 77 mL
-(CH₃)₃N + (CH₃)₃NH⁺ + Cl⁻ --[③ ÷ 1 L × R·T]--> !Π
-]]
+| | (CH₃)₃N | H₃O⁺ (del HCl) | (CH₃)₃NH⁺ |
+|---|---|---|---|
+| Antes (mmol) | 0,50·V₁ | V₂ | 0 |
+| Reacciona | −V₂ | −V₂ | +V₂ |
+| **Después** | **0,50·V₁ − V₂** | **0** | **V₂** |
 
-**① H-H**
+**③ H-H con pH 10,5 (ecuación ①).** Arriba la base (0,50·V₁ − V₂), abajo el ácido (V₂):
 
-$$\dfrac{0{,}50\,V_1 - V_2}{V_2} = 10^{10{,}5-9{,}8} = 5{,}01 \Rightarrow 0{,}50\,V_1 = 6{,}01\,V_2 \Rightarrow V_1 = 12{,}02\,V_2$$
+$$10{,}5 = 9{,}8 + \log\dfrac{0{,}50\,V_1 - V_2}{V_2}$$
 
-Paso a paso (lo mismo que el molde 2, pero con volúmenes): paso el V₂ de abajo arriba multiplicando → 0,50·V₁ − V₂ = 5,01·V₂ → paso el −V₂ al otro lado sumando → 0,50·V₁ = 5,01·V₂ + V₂ = 6,01·V₂ → divido entre 0,50 → V₁ = 12,02·V₂.
+Despejo paso a paso (como el molde 2, pero con volúmenes):
+1. Paso el 9,8 restando: log[(0,50·V₁ − V₂)/V₂] = 10,5 − 9,8 = **0,7**.
+2. Quito el log: (0,50·V₁ − V₂)/V₂ = 10⁰·⁷ = **5,01**.
+3. El V₂ de abajo lo paso multiplicando: 0,50·V₁ − V₂ = 5,01·V₂.
+4. Paso el −V₂ al otro lado sumando: 0,50·V₁ = 5,01·V₂ + V₂ = **6,01·V₂**.
+5. Paso el 0,50 dividiendo: V₁ = 6,01·V₂ / 0,50 = **12,02·V₂**.
 
-**② Volúmenes:** V₁ + V₂ = 1000 → 12,02·V₂ + V₂ = 13,02·V₂ = 1000 → **V₂ = 1000/13,02 = 76,8 mL** de HCl y **V₁ = 1000 − 76,8 = 923 mL** de (CH₃)₃N. Comprobación: (CH₃)₃N = 0,50 · 923 − 76,8 = 384,7 mmol; (CH₃)₃NH⁺ = 76,8 → 9,8 + log (384,7/76,8) = 9,8 + 0,70 = 10,5 ✓
+Esto dice: «de base tengo que echar 12 veces más volumen que de HCl».
 
-**③ Π:** (CH₃)₃N 461,6 − 76,8 = 384,8 · (CH₃)₃NH⁺ 76,8 · Cl⁻ 76,8 → 538,4 mmol en 1 L = 0,538 M (R = 0,08206 atm·L/(mol·K), la constante de los gases):
+**④ Ahora la ecuación del volumen (ecuación ②).** V₁ + V₂ = 1000. Cambio V₁ por 12,02·V₂:
+1. 12,02·V₂ + V₂ = 1000 → **13,02·V₂ = 1000**.
+2. V₂ = 1000 / 13,02 = **76,8 mL de HCl** (≈ 77 mL).
+3. V₁ = 1000 − 76,8 = **923 mL de (CH₃)₃N**.
 
-$$\Pi = 0{,}538\cdot0{,}08206\cdot298{,}15 = 13{,}2\ \text{atm}$$
+**⑤ Compruebo con números:**
+- (CH₃)₃N de partida: 0,50 · 923,2 = 461,6 mmol. El HCl se come 76,8 → quedan **384,8 mmol de base**.
+- Ácido fabricado: **76,8 mmol de (CH₃)₃NH⁺**.
+- 384,8 / 76,8 = 5,01 → log 5,01 = 0,70 → pH = 9,8 + 0,70 = **10,5** ✔.
+
+**¿Tiene sentido?** pH 10,5 está **por encima** del pKa (9,8) → mucha más base que ácido (5 veces más) ✔. Por eso el HCl es tan poquito.
+
+#### 🧪 La Π del litro final
+
+[[IMG img/t10_P10-38_L3.svg 100%]]
+
+**⑥ Sumo lo disuelto:**
+- **(CH₃)₃N: 384,8 mmol**
+- **(CH₃)₃NH⁺: 76,8 mmol**
+- **Cl⁻: 76,8 mmol** (del HCl)
+
+Total: 384,8 + 76,8 + 76,8 = **538,4 mmol** en 1000 mL → c = **0,538 M**.
+
+$$\Pi = c\cdot R\cdot T = 0{,}538\cdot0{,}08206\cdot298{,}15 = 13{,}2\ \text{atm}$$
+
+(R = 0,08206 atm·L/(mol·K); T = 25 + 273,15 = 298,15 K.)
 
 RESULTADO: **923 mL de (CH₃)₃N 0,50 M + 77 mL de HCl 1,0 M · Π = 13,2 atm**
 
 **Lo que tienes que llevarte:**
 - **Dos volúmenes desconocidos → dos ecuaciones**: la del volumen total y Henderson-Hasselbalch.
+- **La tabla funciona igual con letras:** escribe los mmol como M·V, haz la tabla, mete «Después» en H-H y despeja una letra en función de la otra.
 
 ##### P10-39 · Primera convocatoria, 5 de febrero de 2019 (ej. 3) · Na₂CO₃ + NaHCO₃ llevado a pH 9,50
 
