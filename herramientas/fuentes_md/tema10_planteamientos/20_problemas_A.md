@@ -206,13 +206,13 @@ $$K_{a2} = \dfrac{[\text{A}^{2-}]\cdot[\text{H}_3\text{O}^+]}{[\text{HA}^-]} = \
 
    La x está arriba y abajo multiplicando, así que **se tacha** (como 5·3/3 = 5). Queda **[A²⁻] = Ka2** = 1,86·10⁻⁶ M. Solo funciona así cuando [HA⁻] y [H₃O⁺] valen lo mismo, es decir, en el ácido H₂A solo.
 
-**Anfótero** = el HA⁻ de un poliprótico (HCO₃⁻, HSO₃⁻, H₂PO₄⁻, HC₂O₄⁻) **echado solo en agua** (como sal: NaHCO₃, NaHSO₃…). Tiene un H⁺ que puede **soltar** (hace de ácido, con Ka2) y puede **coger** otro (hace de base, volviendo a H₂A). Hace las dos cosas un poquito y **se queda en medio**:
+**Anfótero** = el HA⁻ de un poliprótico (HCO₃⁻, HSO₃⁻, H₂PO₄⁻, HC₂O₄⁻) **echado solo en agua** (como sal: NaHCO₃, NaHSO₃…). Ojo, que se lía fácil: la **Ka1 es la del 1.er H** (H₂A → HA⁻) y la **Ka2 la del 2.º H** (HA⁻ → A²⁻); ninguna es «del anfótero». El HA⁻ está **en medio de la fila** H₂A —(Ka1)→ HA⁻ —(Ka2)→ A²⁻, así que puede ir hacia los dos lados: **soltar** su H (es la 2.ª pérdida, Ka2; hace de ácido) o **coger** un H⁺ y volver a H₂A (es la 1.ª pérdida al revés, por eso sale la Ka1; hace de base). Hace las dos cosas un poquito y **se queda en medio** de los dos pKa:
 
 $$\text{pH} = \dfrac{pK_{a1} + pK_{a2}}{2} \quad \text{(diap. 38)}$$
 
 - **Ejemplo:** NaHCO₃ (pKa1 = 6,36, pKa2 = 10,33) → pH = (6,36 + 10,33)/2 = **8,35**.
 - **No depende de la concentración:** NaHCO₃ 0,1 M o 0,01 M dan el mismo pH.
-- ⚠️ La fórmula es de la diapositiva; la deducción completa es larga y no la piden. La idea: lo que suelta (según Ka2) y lo que coge (según Ka1) se compensan, y el pH queda **justo a mitad de camino** entre los dos pKa.
+- ⚠️ La fórmula es de la diapositiva; la deducción completa es larga y no la piden. La idea: lo que suelta (2.ª pérdida, Ka2) y lo que coge (1.ª pérdida al revés, Ka1) se compensan, y el pH queda **justo a mitad de camino** entre los dos pKa.
 
 **Todo el tipo A en un dibujo** (ahora que ya has visto cada caso; vuelve a él cuando no sepas por dónde empezar un problema):
 
@@ -393,19 +393,28 @@ La tabla de mmol (el Na⁺ va aparte porque no reacciona):
 
 Y además, sin tocarlo: **Na⁺ = 50,0 mmol** (los que trajo la NaOH).
 
-### ¿Y qué hace el HC₂O₄⁻ que ha quedado? Es un anfótero
+### Antes de seguir: de quién es cada pKa (que no se te mezclen)
 
-El HC₂O₄⁻ todavía tiene **un** H, y además tiene carga −. Así que puede hacer **dos** cosas (es lo que en el Paso 5 llamamos **anfótero**):
+El oxálico tiene **dos** H y los suelta **uno detrás de otro**. Cada vez que suelta uno hay una reacción distinta, y **cada reacción tiene su Ka**:
+
+**Reacción** H₂C₂O₄ ⇌ HC₂O₄⁻ + H⁺
+
+Esa es la **1.ª pérdida**: el oxálico entero suelta su **primer** H. Su constante es la **Ka1** (pKa1 = 1,25).
 
 **Reacción** HC₂O₄⁻ ⇌ C₂O₄²⁻ + H⁺
 
-Esa es cuando hace de **ácido**: suelta su segundo H (manda la Ka2).
+Esa es la **2.ª pérdida**: el que ya ha perdido uno suelta el **segundo** H. Su constante es la **Ka2** (pKa2 = 4,27).
 
-**Reacción** HC₂O₄⁻ + H⁺ ⇌ H₂C₂O₄
+O sea, en fila: **H₂C₂O₄ —(Ka1)→ HC₂O₄⁻ —(Ka2)→ C₂O₄²⁻**. La Ka1 es del primer H y la Ka2 del segundo. **Ninguna de las dos «es del anfótero»**.
 
-Y esa, cuando hace de **base**: recupera el H que perdió (manda la Ka1).
+### ¿Y qué hace el HC₂O₄⁻ que ha quedado? Es un anfótero
 
-Las dos son ⇌ (débiles): pasan solo un poco. Una tira el pH **hacia abajo** (suelta H⁺) y la otra **hacia arriba** (se come H⁺). Se quedan en tablas **a mitad de camino** entre los dos pKa. Por eso, como viste en el Paso 5 con el bicarbonato:
+Mira dónde está el HC₂O₄⁻ en esa fila: **justo en medio**. Es lo que **sale** de la 1.ª pérdida y lo que **entra** en la 2.ª. Por eso puede ir hacia los dos lados (es lo que en el Paso 5 llamamos **anfótero**):
+
+- **Hacia la derecha** (hace de **ácido**): suelta su H, que es el **segundo** H del oxálico. Es la 2.ª pérdida tal cual → **Ka2**. Tira el pH **hacia abajo** (suelta H⁺).
+- **Hacia la izquierda** (hace de **base**): coge un H⁺ y vuelve a ser H₂C₂O₄. Es la **1.ª pérdida al revés** (HC₂O₄⁻ + H⁺ ⇌ H₂C₂O₄); por eso ahí aparece la **Ka1**: no porque sea «suya», sino porque está deshaciendo el primer paso. Tira el pH **hacia arriba** (se come H⁺).
+
+Las dos cosas pasan solo un poco (⇌) y se compensan: el pH se queda **a mitad de camino** entre el pKa del primer H y el del segundo. Por eso, como viste en el Paso 5 con el bicarbonato:
 
 $$\text{pH} = \dfrac{pK_{a1} + pK_{a2}}{2}$$
 
@@ -447,6 +456,7 @@ RESULTADO: **pH = 2,76 · Π ≈ 12,2-12,3 atm**
 **Lo que tienes que llevarte:**
 - **Si echas un fuerte sobre un débil, primero lo haces reaccionar entero** (→, tabla de mmol) y **después** miras qué ha quedado en el vaso.
 - **El OH⁻ va siempre a por el H más fácil** (el del pKa más pequeño).
+- **pKa1 = la del 1.er H que se pierde (H₂C₂O₄ → HC₂O₄⁻); pKa2 = la del 2.º (HC₂O₄⁻ → C₂O₄²⁻).** El anfótero está entre las dos pérdidas, y por eso su pH es la media.
 - **Diprótico + NaOH en la misma cantidad (1 a 1)**: solo queda el anfótero HA⁻, y el pH es la media de los dos pKa.
 - **El Na⁺ no hace nada, pero cuenta en la Π.** Y los iones que ya están sueltos no se vuelven a «disolver»: se divide entre el volumen y se suman.
 
