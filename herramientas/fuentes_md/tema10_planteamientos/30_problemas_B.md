@@ -174,12 +174,12 @@ Así que lo resuelvo como **tres problemas pequeños, uno detrás de otro**. Mí
 
 **Datos:** NaHCO₃ 0,250 M (150,0 mL) · Na₂CO₃ 0,300 M (100,0 mL) · pKa1 = 6,35 · pKa2 = 10,33 (del H₂CO₃). **Me piden:** el pH de los tres vasos.
 
-**Lo que vamos a hacer:** Vaso 1: el NaHCO₃ se rompe (①) y queda un anfótero, que hago como el P10-2 (②). Vaso 2: el Na₂CO₃ se rompe (③) y queda una base débil: tabla con la Kb (④). Vaso 3: miro si reaccionan al mezclarlos (⑤), concentraciones en 250 mL (⑥) y tabla con la Ka2 (⑦).
+**Lo que vamos a hacer:** Vaso 1: el NaHCO₃ se rompe (①) y queda un anfótero, que hago como el P10-2 (②). Vaso 2: el Na₂CO₃ se rompe (③) y queda una base débil: tabla con la Kb (④). Vaso 3: miro si reaccionan al mezclarlos (⑤), concentraciones en 250 mL (⑥) y Henderson-Hasselbalch con el pKa2 (⑦).
 
 [[PLAN
 Vaso 1: NaHCO₃ 0,250 M --[① se rompe entero]--> HCO₃⁻ 0,250 M --[② anfótero, como el P10-2]--> !pH 8,34
 Vaso 2: Na₂CO₃ 0,300 M --[③ se rompe entero]--> CO₃²⁻ 0,300 M --[④ base: tabla con Kb = Kw/Ka2]--> !pH 11,90
-Vaso 3: 37,5 mmol HCO₃⁻ + 30,0 mmol CO₃²⁻ --[⑤ no reaccionan · ⑥ ÷ 250 mL]--> 0,150 M y 0,120 M --[⑦ tabla con Ka2]--> !pH 10,23
+Vaso 3: 37,5 mmol HCO₃⁻ + 30,0 mmol CO₃²⁻ --[⑤ no reaccionan · ⑥ ÷ 250 mL]--> 0,150 M y 0,120 M --[⑦ H-H con pKa2]--> !pH 10,23
 ]]
 
 #### 🧪 Vaso 1 · Solo el NaHCO₃
@@ -333,31 +333,19 @@ Ahora con números: ⑤ y ⑥ son la escena 5, y ⑦ es la escena 6.
 
 $$[\text{HCO}_3^-]_0 = \dfrac{37{,}5\ \text{mmol}}{250{,}0\ \text{mL}} = 0{,}150\ \text{M} \qquad [\text{CO}_3^{2-}]_0 = \dfrac{30{,}0\ \text{mmol}}{250{,}0\ \text{mL}} = 0{,}120\ \text{M}$$
 
-**⑦ El pH.** Tengo **mucho** de un ácido débil (HCO₃⁻) y **mucho** de su base conjugada (CO₃²⁻) a la vez: es un **tampón** (Paso 0 del Tipo B). El equilibrio que los une es la 2.ª pérdida del carbónico, con la **Ka2**. Lo hago con tabla, como el profesor (Ejercicios 10.6 y 10.8):
+**⑦ El pH, directo con Henderson-Hasselbalch**, como hace el profesor con los tampones (Ejercicios 10.7 y 10.8).
 
-**Reacción** HCO₃⁻ + H₂O ⇌ CO₃²⁻ + H₃O⁺
+**¿Por qué aquí sí puedo usarla?** Tengo **mucho** de un ácido débil (HCO₃⁻, 0,150 M) y **mucho** de su pareja sin H (CO₃²⁻, 0,120 M) a la vez: es un **tampón** (Paso 0 del Tipo B). Cada uno frena al otro (Paso 1 del Tipo B), así que casi no se mueven: **lo que echo es lo que hay**. El profesor lo dice así en el 10.6: «las concentraciones son elevadas, podemos considerar [ ] = [ ]₀».
 
-| | HCO₃⁻ | CO₃²⁻ | H₃O⁺ |
-|---|---|---|---|
-| Inicio (M) | 0,150 | 0,120 | 0 |
-| Cambio | −x | +x | +x |
-| **Equilibrio** | **0,150 − x** | **0,120 + x** | **x** |
+**¿Qué pKa?** El de la pareja que tengo en el vaso (Paso 3 del Tipo B). El HCO₃⁻ y el CO₃²⁻ se diferencian en el **2.º H** del carbónico (HCO₃⁻ → CO₃²⁻), así que es el **pKa2 = 10,33**. Arriba va la base (CO₃²⁻, la que no tiene el H) y abajo el ácido (HCO₃⁻):
 
-Fíjate en la diferencia con el vaso 1: aquí el CO₃²⁻ **no empieza en 0**, porque ya lo he echado yo (0,120 M).
+$$\text{pH} = \text{p}K_{a2} + \log\dfrac{[\text{CO}_3^{2-}]}{[\text{HCO}_3^-]} = 10{,}33 + \log\dfrac{0{,}120}{0{,}150} = 10{,}33 + \log 0{,}8 = 10{,}33 - 0{,}10 = 10{,}23$$
 
-$$K_{a2} = \dfrac{[\text{CO}_3^{2-}]\cdot[\text{H}_3\text{O}^+]}{[\text{HCO}_3^-]} = \dfrac{(0{,}120 + x)\cdot x}{0{,}150 - x} = 4{,}68\cdot 10^{-11}$$
+**Atajo:** como las dos están en los mismos 250 mL, el volumen se va y puedes poner directamente los mmol: log(30,0/37,5) = log 0,8, lo mismo. Así te ahorras el paso ⑥.
 
-**¿Puedo quitar la x de «0,150 − x» y de «0,120 + x»?** Sí, y aquí con más razón que nunca: la Ka2 es pequeñísima y además el CO₃²⁻ que ya hay empuja la reacción hacia atrás (Le Châtelier, el efecto del ion común del Tipo B). La x va a ser del orden de 10⁻¹¹: al lado de 0,150 y 0,120 no es nada. Así que 0,150 − x ≈ 0,150 y 0,120 + x ≈ 0,120:
+**¿Por qué NO la he usado en los vasos 1 y 2?** Henderson-Hasselbalch necesita las **dos** formas de la pareja en cantidad. En el vaso 1 solo eché HCO₃⁻ (no hay CO₃²⁻ al principio) y en el vaso 2 solo eché CO₃²⁻ (no hay HCO₃⁻). Si la pones, uno de los dos sería 0 y log(0/…) o log(…/0) no existe. Por eso allí van el anfótero y la tabla de la base. Henderson-Hasselbalch es **solo para el vaso 3**, donde hay de las dos.
 
-$$4{,}68\cdot 10^{-11} = \dfrac{0{,}120\cdot x}{0{,}150}$$
-
-**Despejo la x:** está multiplicada por 0,120 y dividida entre 0,150. Paso el 0,150 multiplicando y el 0,120 dividiendo:
-
-$$x = [\text{H}_3\text{O}^+] = \dfrac{4{,}68\cdot 10^{-11}\cdot 0{,}150}{0{,}120} = 5{,}85\cdot 10^{-11}\ \text{M} \;\Rightarrow\; \text{pH} = -\log(5{,}85\cdot 10^{-11}) = 10{,}23$$
-
-**Compruebo:** x = 5,85·10⁻¹¹ es de verdad pequeñísima al lado de 0,120 y 0,150 ✔ (la aproximación valía).
-
-**Y con Henderson-Hasselbalch** (que es esto mismo con −log, Paso 2 del Tipo B) sale igual y más rápido: pH = pKa2 + log([CO₃²⁻]/[HCO₃⁻]) = 10,33 + log(0,120/0,150) = 10,33 − 0,10 = **10,23** ✔. Como las dos están en los mismos 250 mL, puedes poner directamente los mmol: log(30,0/37,5) da lo mismo. **En el examen, ve directo con Henderson-Hasselbalch.**
+**¿De dónde sale la fórmula?** (solo para que veas que no es magia, Paso 2 del Tipo B). Es la Ka2 despejada, como la escribe el profesor en el 10.6: [H₃O⁺] = Ka2·[HCO₃⁻]/[CO₃²⁻] = 4,68·10⁻¹¹ · 0,150 / 0,120 = 5,85·10⁻¹¹ M → pH = −log(5,85·10⁻¹¹) = 10,23 ✔. Sale lo mismo: Henderson-Hasselbalch es esta misma cuenta con el −log ya hecho.
 
 **¿Tiene sentido?** Sí: hay algo más de ácido (HCO₃⁻, 37,5) que de base (CO₃²⁻, 30,0), así que el pH queda un poco por debajo del pKa2 (10,33).
 
