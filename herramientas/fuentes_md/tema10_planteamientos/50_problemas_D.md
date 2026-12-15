@@ -166,6 +166,18 @@ En la bureta, la NaOH 0,400 M; en el matraz, los 100,0 mL de ácido succínico c
 
 [[IMG img/t10_P10-52_L2.svg 100%]]
 
+<div class="punto" markdown="1">
+
+**🔍 Qué está pasando en este punto, despacio**
+
+- **Qué he echado con la bureta:** nada todavía.
+- **Qué hay en el vaso:** 12,5 mmol de H₂C₄H₄O₄ (ácido succínico) en 100 mL. Nada más. Tiene **dos H** para soltar: el 1.º se suelta más fácil (pKa1 4,2) que el 2.º (pKa2 5,6).
+- **La reacción:** H₂C₄H₄O₄ + H₂O ⇌ HC₄H₄O₄⁻ + H₃O⁺.
+- **Por qué esta y no otra:** En el vaso no hay ninguna base que le quite el H al H₂C₄H₄O₄: lo único que tiene cerca es el agua. Como es un ácido **débil**, solo unos pocos sueltan el H y casi todos se quedan como estaban: por eso **⇌** (va y vuelve), no →. El 2.º H ni se mueve: tan poquito que no cuenta.
+- **Qué decide el pH:** el poquito de H₃O⁺ que fabrica esa reacción (tabla con x y la Ka) → **pH 2,55** (ácido, claro: solo hay ácido).
+
+</div>
+
 Todavía no he echado nada: es un **ácido débil solo**. Unos poquísimos sueltan su **1.er H** al agua. (El 2.º casi no se va: el HC₄H₄O₄⁻ que se forma es poquísimo y su Ka2 es más pequeña; lo ignoro.) Como hace el profesor (Ejercicios 10.1 y 10.3): reacción, tabla y K.
 
 **Reacción** H₂C₄H₄O₄ + H₂O ⇌ HC₄H₄O₄⁻ + H₃O⁺
@@ -194,6 +206,18 @@ $$x = \sqrt{6{,}31\cdot10^{-5}\cdot0{,}125} = 2{,}81\cdot10^{-3}\ \text{M} \Righ
 
 [[IMG img/t10_P10-52_L3.svg 100%]]
 
+<div class="punto" markdown="1">
+
+**🔍 Qué está pasando en este punto, despacio**
+
+- **Qué he echado con la bureta:** 15,6 mL · 0,4 M = **6,25 mmol de OH⁻** (y 6,25 de Na⁺), la mitad de los 12,5 mmol de ácido.
+- **La reacción:** H₂C₄H₄O₄ + OH⁻ → HC₄H₄O₄⁻ + H₂O.
+- **Por qué pasa:** El OH⁻ es una base **fuerte**: en cuanto cae al vaso le arranca el H al H₂C₄H₄O₄ que tiene delante y ya no se lo devuelve. Por eso la flecha es **→** (va hasta el final): cada OH⁻ que cae se come un H₂C₄H₄O₄, hasta que se acaba uno de los dos. Va a por el **1.er H** (el más fácil). Como hay 12,5 de ácido y solo 6,25 de OH⁻, se acaba el OH⁻: solo la mitad del ácido pierde su H.
+- **Qué hay exactamente en el vaso ahora:** 6,25 mmol de H₂C₄H₄O₄ (los que no tocó nadie) + 6,25 mmol de HC₄H₄O₄⁻ (los recién fabricados) + 6,25 de Na⁺ (espectador: no reacciona con nada y no cuenta para el pH), en 115,6 mL. OH⁻: 0.
+- **Qué decide el pH:** Tengo a la vez el ácido y su pareja (la base): eso es un **tampón**. El pH sale con Henderson-Hasselbalch, pH = pKa + log(base/ácido): pH = 4,2 + log(6,25/6,25) = 4,2 + log 1 = 4,2 + 0 = **4,2** (justo el pKa1: por eso se llama «mitad del 1.er H»).
+
+</div>
+
 He echado 15,6 mL · 0,400 M = **6,25 mmol de OH⁻**. Cada uno quita un 1.er H:
 
 | | H₂C₄H₄O₄ | OH⁻ | HC₄H₄O₄⁻ |
@@ -211,6 +235,18 @@ Por eso este punto sale **sin cuentas**: en la mitad, base = ácido, el cociente
 #### 🧪 Punto ③ · V = 31,25 mL: 1.ª equivalencia (se ha ido el 1.er H de todos)
 
 [[IMG img/t10_P10-52_L4.svg 100%]]
+
+<div class="punto" markdown="1">
+
+**🔍 Qué está pasando en este punto, despacio**
+
+- **Qué he echado con la bureta:** 31,25 mL · 0,4 M = **12,5 mmol de OH⁻**: uno por cada H₂C₄H₄O₄. Es la **1.ª equivalencia**.
+- **Qué hay exactamente en el vaso ahora:** **solo HC₄H₄O₄⁻**: 12,5 mmol, con 12,5 de Na⁺ (espectador: no reacciona con nada y no cuenta para el pH), en 131,25 mL. H₂C₄H₄O₄: 0 (todos han perdido el 1.er H). OH⁻: 0 (se lo han comido todo). C₄H₄O₄²⁻: 0 (aún nadie ha perdido el 2.º H).
+- **La reacción que queda:** 2 HC₄H₄O₄⁻ ⇌ H₂C₄H₄O₄ + C₄H₄O₄²⁻.
+- **Por qué esta:** El HC₄H₄O₄⁻ es **anfótero**: le queda un H para dar y además puede coger otro. Como en el vaso solo hay HC₄H₄O₄⁻, se pasan el H entre ellos: uno lo da (y se queda en C₄H₄O₄²⁻) y otro lo coge (y vuelve a H₂C₄H₄O₄). Pasa muy poquito → **⇌**.
+- **Qué decide el pH:** esa pareja de reacciones. El atajo: pH = (pKa1 + pKa2)/2 = (4,2 + 5,6)/2 = **4,9**. No depende de la concentración.
+
+</div>
 
 12,5 mmol de OH⁻ (31,25 mL · 0,400 M):
 
@@ -271,6 +307,18 @@ Sale lo mismo que con la media: **pH = 4,9** ✔.
 
 [[IMG img/t10_P10-52_L5.svg 100%]]
 
+<div class="punto" markdown="1">
+
+**🔍 Qué está pasando en este punto, despacio**
+
+- **Qué he echado con la bureta:** 46,9 mL · 0,4 M = **18,75 mmol de OH⁻**: 12,5 ya se gastaron en quitar el 1.er H a todos, y los otros **6,25** van a por el 2.º H.
+- **La reacción:** HC₄H₄O₄⁻ + OH⁻ → C₄H₄O₄²⁻ + H₂O.
+- **Por qué pasa:** Ya no queda H₂C₄H₄O₄: el único que todavía tiene un H que dar es el HC₄H₄O₄⁻, así que el OH⁻ (fuerte, →) se lo quita a él. Solo hay 6,25 OH⁻ para 12,5 de HC₄H₄O₄⁻: la mitad.
+- **Qué hay exactamente en el vaso ahora:** 6,25 mmol de HC₄H₄O₄⁻ + 6,25 mmol de C₄H₄O₄²⁻ + 18,75 de Na⁺ (espectador: no reacciona con nada y no cuenta para el pH), en 146,9 mL. H₂C₄H₄O₄: 0. OH⁻: 0.
+- **Qué decide el pH:** Tengo a la vez el ácido y su pareja (la base): eso es un **tampón**. El pH sale con Henderson-Hasselbalch, pH = pKa + log(base/ácido): ahora con la 2.ª pareja: pH = pKa2 + log(6,25/6,25) = 5,6 + 0 = **5,6**.
+
+</div>
+
 En total llevo 46,9 mL · 0,400 M = **18,75 mmol de OH⁻**. Los primeros 12,5 ya se gastaron en los 1.os H (punto ③). Me quedan **6,25** para los 2.os H:
 
 | | HC₄H₄O₄⁻ | OH⁻ | C₄H₄O₄²⁻ |
@@ -286,6 +334,18 @@ $$\text{pH} = 5{,}6 + \log\dfrac{6{,}25}{6{,}25} = 5{,}6 + 0 = 5{,}6$$
 #### 🧪 Punto ⑤ · V = 62,5 mL: 2.ª equivalencia (se han ido los dos H)
 
 [[IMG img/t10_P10-52_L6.svg 100%]]
+
+<div class="punto" markdown="1">
+
+**🔍 Qué está pasando en este punto, despacio**
+
+- **Qué he echado con la bureta:** 62,5 mL · 0,4 M = **25 mmol de OH⁻**: dos por cada ácido (tiene dos H). Es la **2.ª equivalencia**.
+- **Qué hay exactamente en el vaso ahora:** **solo C₄H₄O₄²⁻**: 12,5 mmol, con 25 de Na⁺ (espectador: no reacciona con nada y no cuenta para el pH), en 162,5 mL. Ni H₂C₄H₄O₄, ni HC₄H₄O₄⁻, ni OH⁻ sobrante.
+- **La reacción que queda:** C₄H₄O₄²⁻ + H₂O ⇌ HC₄H₄O₄⁻ + OH⁻.
+- **Por qué esta:** El C₄H₄O₄²⁻ es el ácido que ha perdido sus dos H y quiere recuperar uno. Ya no queda ningún ácido en el vaso, así que se lo quita al agua. Es una base **débil**: solo un poquito (**⇌**).
+- **Qué decide el pH:** el OH⁻ que fabrica esa reacción, con Kb = Kw/Ka2 → **pH 9,24** (básico: solo queda base).
+
+</div>
 
 25 mmol de OH⁻ en total: 12,5 para los 1.os H y 12,5 para los 2.os. Queda **solo C₄H₄O₄²⁻**: 12,5 mmol en 100 + 62,5 = **162,5 mL** → c = 12,5/162,5 = **0,0769 M**.
 
@@ -376,6 +436,18 @@ c) 75 (1.er H entero) + z (2.º H) --[⑧ (75 − z)/z = 10^0,24 = 1,74]--> z = 
 
 [[IMG img/t10_P10-53_L3.svg 100%]]
 
+<div class="punto" markdown="1">
+
+**🔍 Qué está pasando en este punto, despacio**
+
+- **Qué he echado con la bureta:** nada todavía.
+- **Qué hay en el vaso:** 75 mmol de C₆H₅O₇³⁻ (citrato) en 100,0 mL (0,750 M), y 225 mmol de K⁺ (espectador: no reacciona con nada y no cuenta para el pH). El citrato es el ácido cítrico **sin sus tres H**: es una base.
+- **La reacción:** C₆H₅O₇³⁻ + H₂O ⇌ HC₆H₅O₇²⁻ + OH⁻.
+- **Por qué esta y no otra:** En el vaso no hay ningún ácido que le dé un H al C₆H₅O₇³⁻: lo único que tiene cerca es el agua, y se lo quita a ella. Como es una base **débil**, solo unos pocos lo consiguen y casi todos se quedan como estaban: por eso **⇌** (va y vuelve), no →. Solo coge **un** H (el 2.º y el 3.º ni se notan).
+- **Qué decide el pH:** el poquito de OH⁻ que fabrica esa reacción (tabla con x y la Kb) → **pH 10,14** (básico: solo hay base).
+
+</div>
+
 El C₆H₅O₇³⁻ solo es una **base débil**: unos poquísimos cogen un H del agua y sueltan OH⁻.
 
 **① Su Kb.** La pareja del C₆H₅O₇³⁻ es la del 1.er H que coge → **pKa3**. En una pareja Ka · Kb = Kw:
@@ -408,6 +480,18 @@ $$[\text{OH}^-] = \sqrt{2{,}51\cdot10^{-8}\cdot0{,}750} = 1{,}37\cdot10^{-4}\ \t
 
 [[IMG img/t10_P10-53_L4.svg 100%]]
 
+<div class="punto" markdown="1">
+
+**🔍 Qué está pasando en este punto, despacio**
+
+- **Qué he echado con la bureta:** 40,0 mL · 1,50 M = **60 mmol de H₃O⁺** (y 60 de Cl⁻).
+- **La reacción:** C₆H₅O₇³⁻ + H₃O⁺ → HC₆H₅O₇²⁻ + H₂O.
+- **Por qué pasa:** El HCl es un ácido **fuerte**: en el agua está todo roto en H₃O⁺ y Cl⁻. Cada H₃O⁺ que cae le pasa su H a un C₆H₅O₇³⁻ y lo convierte en HC₆H₅O₇²⁻, hasta el final (**→**), hasta que se acaba uno de los dos. Hay 75 de C₆H₅O₇³⁻ y 60 de H₃O⁺: se acaba el H₃O⁺, y quedan C₆H₅O₇³⁻ sin tocar.
+- **Qué hay exactamente en el vaso ahora:** 15 mmol de C₆H₅O₇³⁻ (75 − 60) + 60 mmol de HC₆H₅O₇²⁻ + K⁺ y Cl⁻ (espectador: no reacciona con nada y no cuenta para el pH), en 140,0 mL. H₃O⁺ del HCl: 0.
+- **Qué decide el pH:** Tengo a la vez el ácido y su pareja (la base): eso es un **tampón**. El pH sale con Henderson-Hasselbalch, pH = pKa + log(base/ácido): con la pareja HC₆H₅O₇²⁻/C₆H₅O₇³⁻, la del pKa3: pH = 6,40 + log(15/60) = 6,40 − 0,60 = **5,80**.
+
+</div>
+
 **④ La tabla.** 60 mmol de H₃O⁺. Como no llegan a 75, solo da para poner el **1.er H** a 60 citratos:
 
 **Reacción** C₆H₅O₇³⁻ + H₃O⁺ → HC₆H₅O₇²⁻ + H₂O
@@ -433,6 +517,18 @@ $$\text{pH} = 6{,}40 + \log\dfrac{15}{60}$$
 #### 🧪 Apartado c · ¿Cuántos mL para pH 5,00?
 
 [[IMG img/t10_P10-53_L5.svg 100%]]
+
+<div class="punto" markdown="1">
+
+**🔍 Qué está pasando en este punto, despacio**
+
+- **Qué he echado con la bureta:** 68,3 mL · 1,50 M = **102,4 mmol de H₃O⁺**: los primeros **75** convierten todo el citrato en HC₆H₅O₇²⁻, y los otros **27,4** van a por el siguiente paso.
+- **La reacción:** primero C₆H₅O₇³⁻ + H₃O⁺ → HC₆H₅O₇²⁻ + H₂O (hasta acabar el C₆H₅O₇³⁻); después HC₆H₅O₇²⁻ + H₃O⁺ → H₂C₆H₅O₇⁻ + H₂O.
+- **Por qué pasa:** El H₃O⁺ (fuerte, →) le da su H primero a la base más fuerte, el C₆H₅O₇³⁻. Cuando ya no queda, se lo da al siguiente que puede cogerlo: el HC₆H₅O₇²⁻.
+- **Qué hay exactamente en el vaso ahora:** 47,6 mmol de HC₆H₅O₇²⁻ (75 − 27,4) + 27,4 mmol de H₂C₆H₅O₇⁻ + K⁺ y Cl⁻ (espectador: no reacciona con nada y no cuenta para el pH), en 168,3 mL. C₆H₅O₇³⁻: 0.
+- **Qué decide el pH:** Tengo a la vez el ácido y su pareja (la base): eso es un **tampón**. El pH sale con Henderson-Hasselbalch, pH = pKa + log(base/ácido): con la pareja H₂C₆H₅O₇⁻/HC₆H₅O₇²⁻, la del pKa2: pH = 4,76 + log(47,6/27,4) = 4,76 + 0,24 = **5,00** ✔ (eso es lo que pedían).
+
+</div>
 
 **⑥ ¿Qué pareja?** Un tampón funciona cuando el pH está cerca de su pKa (pKa ± 1). 5,00 está entre 4,76 y 6,40, y **pegado al pKa2** (a 0,24; del pKa3 está a 1,40, fuera de su ± 1) → la pareja es la del **pKa2**: **HC₆H₅O₇²⁻ (base) / H₂C₆H₅O₇⁻ (ácido)**.
 
@@ -518,6 +614,18 @@ c) 10 H₃O⁺ + 15 NO₂⁻ --[⑥ tabla]--> 10 HNO₂ · 5 NO₂⁻ --[⑦ H-H
 
 [[IMG img/t10_P10-54_L2.svg 100%]]
 
+<div class="punto" markdown="1">
+
+**🔍 Qué está pasando en este punto, despacio**
+
+- **Qué he echado con la bureta:** 10,0 mL · 0,500 M = **5 mmol de NO₂⁻** (y 5 de Na⁺). Ojo: aquí en el vaso está el **HCl** (10 mmol de H₃O⁺) y lo que echo es la base débil.
+- **La reacción:** NO₂⁻ + H₃O⁺ → HNO₂ + H₂O.
+- **Por qué pasa:** El H₃O⁺ del HCl es **fuerte**: a cada NO₂⁻ que cae le pasa su H enseguida y hasta el final (**→**). Hay 10 de H₃O⁺ y solo 5 de NO₂⁻: se acaba el NO₂⁻ y **sobra H₃O⁺**.
+- **Qué hay exactamente en el vaso ahora:** 5 mmol de H₃O⁺ (10 − 5) + 5 mmol de HNO₂ + Na⁺ y Cl⁻ (espectador: no reacciona con nada y no cuenta para el pH), en 110,0 mL. NO₂⁻: 0.
+- **Qué decide el pH:** el H₃O⁺ que sobra del HCl. El HNO₂ también suelta un poquito, pero es una miseria al lado: **manda el fuerte**. [H₃O⁺] = 5/110 = 0,0455 M → **pH 1,34**.
+
+</div>
+
 **① La tabla.** 10,0 mL · 0,500 M = **5 mmol de NO₂⁻**:
 
 | | NO₂⁻ | H₃O⁺ | HNO₂ |
@@ -536,6 +644,18 @@ c) 10 H₃O⁺ + 15 NO₂⁻ --[⑥ tabla]--> 10 HNO₂ · 5 NO₂⁻ --[⑦ H-H
 #### 🧪 Apartado b · 20,0 mL: la equivalencia
 
 [[IMG img/t10_P10-54_L3.svg 100%]]
+
+<div class="punto" markdown="1">
+
+**🔍 Qué está pasando en este punto, despacio**
+
+- **Qué he echado con la bureta:** 20,0 mL · 0,500 M = **10 mmol de NO₂⁻**: uno por cada H₃O⁺. **Equivalencia**.
+- **Qué hay exactamente en el vaso ahora:** **solo HNO₂**: 10 mmol, con Na⁺ y Cl⁻ (espectador: no reacciona con nada y no cuenta para el pH), en 120,0 mL (0,0833 M). H₃O⁺ del HCl: 0. NO₂⁻: 0.
+- **La reacción que queda:** HNO₂ + H₂O ⇌ NO₂⁻ + H₃O⁺.
+- **Por qué esta:** Ya no queda base en el vaso: el HNO₂ solo puede darle el H al agua. Es un ácido **débil** → poquito (**⇌**).
+- **Qué decide el pH:** el H₃O⁺ que fabrica, con la Ka → **pH 2,13** (ácido: solo queda un ácido).
+
+</div>
 
 **③ La tabla.** 20,0 mL · 0,500 M = **10 mmol de NO₂⁻**:
 
@@ -577,6 +697,18 @@ $$x = \dfrac{-7{,}24\cdot10^{-4} + \sqrt{(7{,}24\cdot10^{-4})^2 + 4\cdot6{,}03\c
 #### 🧪 Apartado c · 30,0 mL: me paso
 
 [[IMG img/t10_P10-54_L4.svg 100%]]
+
+<div class="punto" markdown="1">
+
+**🔍 Qué está pasando en este punto, despacio**
+
+- **Qué he echado con la bureta:** 30,0 mL · 0,500 M = **15 mmol de NO₂⁻**: 10 se gastaron con el H₃O⁺ y **5 sobran**.
+- **Qué hay exactamente en el vaso ahora:** 10 mmol de HNO₂ + 5 mmol de NO₂⁻ (el que ya no tiene con quién reaccionar) + Na⁺ y Cl⁻ (espectador: no reacciona con nada y no cuenta para el pH), en 130,0 mL. H₃O⁺ del HCl: 0.
+- **La reacción que queda:** HNO₂ + H₂O ⇌ NO₂⁻ + H₃O⁺.
+- **Por qué esta:** Ya no queda H₃O⁺ fuerte: el NO₂⁻ que cae ya no reacciona con nadie. En el vaso conviven el ácido (HNO₂) y su pareja (NO₂⁻).
+- **Qué decide el pH:** Tengo a la vez el ácido y su pareja (la base): eso es un **tampón**. El pH sale con Henderson-Hasselbalch, pH = pKa + log(base/ácido): pH = 3,14 + log(5/10) = 3,14 − 0,30 = **2,84**.
+
+</div>
 
 **⑥ La tabla.** 30,0 mL · 0,500 M = **15 mmol de NO₂⁻**:
 
@@ -657,6 +789,18 @@ d) 50 OH⁻ − 42 gastados = 8 --[④ ÷ 150 mL → pOH]--> !12,73
 
 [[IMG img/t10_P10-55_L3.svg 100%]]
 
+<div class="punto" markdown="1">
+
+**🔍 Qué está pasando en este punto, despacio**
+
+- **Qué he echado con la bureta:** nada todavía.
+- **Qué hay en el vaso:** 21 mmol de H₂PO₄⁻ en 100,0 mL (0,210 M) y 21 de Na⁺ (espectador: no reacciona con nada y no cuenta para el pH).
+- **La reacción:** 2 H₂PO₄⁻ ⇌ H₃PO₄ + HPO₄²⁻.
+- **Por qué esta y no otra:** El H₂PO₄⁻ está en medio de la fila del fosfórico: es **anfótero** (puede dar un H y puede coger otro). Solo hay H₂PO₄⁻, así que se pasan el H entre ellos: uno lo da y otro lo coge. Muy poquito → **⇌**.
+- **Qué decide el pH:** el atajo del anfótero, con los dos pKa que lo rodean: pH = (2,15 + 7,20)/2 = **4,67**.
+
+</div>
+
 **① El anfótero.** El H₂PO₄⁻ está en medio de la fila, entre el pKa1 y el pKa2.
 
 **La forma más corta (la del examen): la media de los dos pKa.** El H₂PO₄⁻ es anfótero: unos H₂PO₄⁻ dan su H (eso baja el pH) y otros cogen uno (eso lo sube). Se compensan, y el pH se queda **justo a mitad de camino** entre los dos pKa. Es la fórmula de la diapositiva, y el profesor llega a ella al final del Ejercicio 10.5:
@@ -708,6 +852,18 @@ Sale lo mismo que con la media: **pH = 4,67** ✔.
 
 [[IMG img/t10_P10-55_L4.svg 100%]]
 
+<div class="punto" markdown="1">
+
+**🔍 Qué está pasando en este punto, despacio**
+
+- **Qué he echado con la bureta:** 10,0 mL · 1,00 M = **10 mmol de OH⁻** (y 10 de Na⁺).
+- **La reacción:** H₂PO₄⁻ + OH⁻ → HPO₄²⁻ + H₂O.
+- **Por qué pasa:** El OH⁻ es una base **fuerte**: en cuanto cae al vaso le arranca el H al H₂PO₄⁻ que tiene delante y ya no se lo devuelve. Por eso la flecha es **→** (va hasta el final): cada OH⁻ que cae se come un H₂PO₄⁻, hasta que se acaba uno de los dos. Hay 21 de H₂PO₄⁻ y 10 de OH⁻: se acaba el OH⁻.
+- **Qué hay exactamente en el vaso ahora:** 11 mmol de H₂PO₄⁻ (21 − 10) + 10 mmol de HPO₄²⁻ + Na⁺ (espectador: no reacciona con nada y no cuenta para el pH), en 110,0 mL. OH⁻: 0.
+- **Qué decide el pH:** Tengo a la vez el ácido y su pareja (la base): eso es un **tampón**. El pH sale con Henderson-Hasselbalch, pH = pKa + log(base/ácido): pH = 7,20 + log(10/11) = 7,20 − 0,04 = **7,16**.
+
+</div>
+
 **② La tabla.** 10,0 mL · 1,00 M = **10 mmol de OH⁻**. No llegan a 21: solo quitan el H a 10 H₂PO₄⁻:
 
 | | H₂PO₄⁻ | OH⁻ | HPO₄²⁻ |
@@ -729,6 +885,18 @@ $$\text{pH} = 7{,}20 + \log\dfrac{10}{11}$$
 #### 🧪 Apartado c · V = 30,0 mL
 
 [[IMG img/t10_P10-55_L5.svg 100%]]
+
+<div class="punto" markdown="1">
+
+**🔍 Qué está pasando en este punto, despacio**
+
+- **Qué he echado con la bureta:** 30,0 mL · 1,00 M = **30 mmol de OH⁻**: los primeros **21** quitan un H a todos los H₂PO₄⁻ y los otros **9** van a por el siguiente H.
+- **La reacción:** primero H₂PO₄⁻ + OH⁻ → HPO₄²⁻ + H₂O (hasta acabar el H₂PO₄⁻); después HPO₄²⁻ + OH⁻ → PO₄³⁻ + H₂O.
+- **Por qué pasa:** El OH⁻ (fuerte, →) le quita el H primero al que lo suelta más fácil, el H₂PO₄⁻. Cuando ya no queda, va a por el siguiente que tiene H: el HPO₄²⁻.
+- **Qué hay exactamente en el vaso ahora:** 12 mmol de HPO₄²⁻ (21 − 9) + 9 mmol de PO₄³⁻ + Na⁺ (espectador: no reacciona con nada y no cuenta para el pH), en 130,0 mL. H₂PO₄⁻: 0. OH⁻: 0.
+- **Qué decide el pH:** Tengo a la vez el ácido y su pareja (la base): eso es un **tampón**. El pH sale con Henderson-Hasselbalch, pH = pKa + log(base/ácido): con la pareja HPO₄²⁻/PO₄³⁻, la del pKa3: pH = 12,38 + log(9/12) = 12,38 − 0,13 = **12,25**.
+
+</div>
 
 **③ Dos pasos.** 30,0 mL · 1,00 M = **30 mmol de OH⁻**. Los OH⁻ van **primero** al 1.er H que queda:
 
@@ -761,6 +929,17 @@ $$\text{pH} = 12{,}38 + \log\dfrac{9}{12}$$
 #### 🧪 Apartado d · V = 50,0 mL: me paso
 
 [[IMG img/t10_P10-55_L6.svg 100%]]
+
+<div class="punto" markdown="1">
+
+**🔍 Qué está pasando en este punto, despacio**
+
+- **Qué he echado con la bureta:** 50,0 mL · 1,00 M = **50 mmol de OH⁻**: 21 para el 1.er paso + 21 para el 2.º = 42 gastados; **sobran 8**.
+- **Qué hay exactamente en el vaso ahora:** 21 mmol de PO₄³⁻ + **8 mmol de OH⁻ libre** + Na⁺ (espectador: no reacciona con nada y no cuenta para el pH), en 150,0 mL.
+- **Por qué el pH ya no lo decide ningún débil:** Ya no queda HPO₄²⁻ para comerse el OH⁻: el que cae se queda **libre**. También está el PO₄³⁻, que fabrica un poquito de OH⁻ con el agua, pero es una miseria al lado del OH⁻ que sobra del NaOH: **manda el fuerte**.
+- **Qué decide el pH:** [OH⁻] = 8/150 = 0,0533 M → pOH = 1,27 → **pH 12,73**.
+
+</div>
 
 **④ El OH⁻ que sobra.** 50 mmol de OH⁻:
 1. 21 para quitar el 1.er H (→ HPO₄²⁻) + 21 para el 2.º (→ PO₄³⁻) = **42 gastados**.
@@ -827,6 +1006,18 @@ $$\text{pH} = 12{,}38 + \log\dfrac{9}{12}$$
 
 [[IMG img/t10_P10-56_L2.svg 100%]]
 
+<div class="punto" markdown="1">
+
+**🔍 Qué está pasando en este punto, despacio**
+
+- **Qué he echado con la bureta:** nada todavía.
+- **Qué hay en el vaso:** 10 mmol de H₂C₄H₄O₄ (ácido succínico) en 100 mL. Nada más. Tiene **dos H** para soltar: el 1.º se suelta más fácil (pKa1 4,2) que el 2.º (pKa2 5,6).
+- **La reacción:** H₂C₄H₄O₄ + H₂O ⇌ HC₄H₄O₄⁻ + H₃O⁺.
+- **Por qué esta y no otra:** En el vaso no hay ninguna base que le quite el H al H₂C₄H₄O₄: lo único que tiene cerca es el agua. Como es un ácido **débil**, solo unos pocos sueltan el H y casi todos se quedan como estaban: por eso **⇌** (va y vuelve), no →. El 2.º H ni se mueve: tan poquito que no cuenta.
+- **Qué decide el pH:** el poquito de H₃O⁺ que fabrica esa reacción (tabla con x y la Ka) → **pH 2,6** (ácido, claro: solo hay ácido).
+
+</div>
+
 Ácido débil solo: unos poquísimos sueltan su 1.er H (el 2.º lo ignoro: casi nada). Como el profesor (10.1 y 10.3):
 
 **Reacción** H₂C₄H₄O₄ + H₂O ⇌ HC₄H₄O₄⁻ + H₃O⁺
@@ -854,6 +1045,18 @@ $$x = \sqrt{6{,}31\cdot10^{-5}\cdot0{,}100} = 2{,}51\cdot10^{-3}\ \text{M} \Righ
 
 [[IMG img/t10_P10-56_L3.svg 100%]]
 
+<div class="punto" markdown="1">
+
+**🔍 Qué está pasando en este punto, despacio**
+
+- **Qué he echado con la bureta:** 25 mL · 0,2 M = **5 mmol de OH⁻** (y 5 de Na⁺), la mitad de los 10 mmol de ácido.
+- **La reacción:** H₂C₄H₄O₄ + OH⁻ → HC₄H₄O₄⁻ + H₂O.
+- **Por qué pasa:** El OH⁻ es una base **fuerte**: en cuanto cae al vaso le arranca el H al H₂C₄H₄O₄ que tiene delante y ya no se lo devuelve. Por eso la flecha es **→** (va hasta el final): cada OH⁻ que cae se come un H₂C₄H₄O₄, hasta que se acaba uno de los dos. Va a por el **1.er H** (el más fácil). Como hay 10 de ácido y solo 5 de OH⁻, se acaba el OH⁻: solo la mitad del ácido pierde su H.
+- **Qué hay exactamente en el vaso ahora:** 5 mmol de H₂C₄H₄O₄ (los que no tocó nadie) + 5 mmol de HC₄H₄O₄⁻ (los recién fabricados) + 5 de Na⁺ (espectador: no reacciona con nada y no cuenta para el pH), en 125 mL. OH⁻: 0.
+- **Qué decide el pH:** Tengo a la vez el ácido y su pareja (la base): eso es un **tampón**. El pH sale con Henderson-Hasselbalch, pH = pKa + log(base/ácido): pH = 4,2 + log(5/5) = 4,2 + log 1 = 4,2 + 0 = **4,2** (justo el pKa1: por eso se llama «mitad del 1.er H»).
+
+</div>
+
 25 mL · 0,200 M = **5 mmol de OH⁻**:
 
 | | H₂C₄H₄O₄ | OH⁻ | HC₄H₄O₄⁻ |
@@ -869,6 +1072,18 @@ $$\text{pH} = 4{,}2 + \log\dfrac{5}{5} = 4{,}2 + \log 1 = 4{,}2 + 0 = 4{,}2$$
 #### 🧪 Punto ③ · V = 50 mL
 
 [[IMG img/t10_P10-56_L4.svg 100%]]
+
+<div class="punto" markdown="1">
+
+**🔍 Qué está pasando en este punto, despacio**
+
+- **Qué he echado con la bureta:** 50 mL · 0,2 M = **10 mmol de OH⁻**: uno por cada H₂C₄H₄O₄. Es la **1.ª equivalencia**.
+- **Qué hay exactamente en el vaso ahora:** **solo HC₄H₄O₄⁻**: 10 mmol, con 10 de Na⁺ (espectador: no reacciona con nada y no cuenta para el pH), en 150 mL. H₂C₄H₄O₄: 0 (todos han perdido el 1.er H). OH⁻: 0 (se lo han comido todo). C₄H₄O₄²⁻: 0 (aún nadie ha perdido el 2.º H).
+- **La reacción que queda:** 2 HC₄H₄O₄⁻ ⇌ H₂C₄H₄O₄ + C₄H₄O₄²⁻.
+- **Por qué esta:** El HC₄H₄O₄⁻ es **anfótero**: le queda un H para dar y además puede coger otro. Como en el vaso solo hay HC₄H₄O₄⁻, se pasan el H entre ellos: uno lo da (y se queda en C₄H₄O₄²⁻) y otro lo coge (y vuelve a H₂C₄H₄O₄). Pasa muy poquito → **⇌**.
+- **Qué decide el pH:** esa pareja de reacciones. El atajo: pH = (pKa1 + pKa2)/2 = (4,2 + 5,6)/2 = **4,9**. No depende de la concentración.
+
+</div>
 
 50 mL · 0,200 M = **10 mmol de OH⁻**: justo para quitar todos los 1.os H:
 
@@ -888,6 +1103,18 @@ $$\text{pH} = \dfrac{\text{p}K_{a1} + \text{p}K_{a2}}{2} = \dfrac{4{,}2 + 5{,}6}
 
 [[IMG img/t10_P10-56_L5.svg 100%]]
 
+<div class="punto" markdown="1">
+
+**🔍 Qué está pasando en este punto, despacio**
+
+- **Qué he echado con la bureta:** 75 mL · 0,2 M = **15 mmol de OH⁻**: 10 ya se gastaron en quitar el 1.er H a todos, y los otros **5** van a por el 2.º H.
+- **La reacción:** HC₄H₄O₄⁻ + OH⁻ → C₄H₄O₄²⁻ + H₂O.
+- **Por qué pasa:** Ya no queda H₂C₄H₄O₄: el único que todavía tiene un H que dar es el HC₄H₄O₄⁻, así que el OH⁻ (fuerte, →) se lo quita a él. Solo hay 5 OH⁻ para 10 de HC₄H₄O₄⁻: la mitad.
+- **Qué hay exactamente en el vaso ahora:** 5 mmol de HC₄H₄O₄⁻ + 5 mmol de C₄H₄O₄²⁻ + 15 de Na⁺ (espectador: no reacciona con nada y no cuenta para el pH), en 175 mL. H₂C₄H₄O₄: 0. OH⁻: 0.
+- **Qué decide el pH:** Tengo a la vez el ácido y su pareja (la base): eso es un **tampón**. El pH sale con Henderson-Hasselbalch, pH = pKa + log(base/ácido): ahora con la 2.ª pareja: pH = pKa2 + log(5/5) = 5,6 + 0 = **5,6**.
+
+</div>
+
 75 mL · 0,200 M = **15 mmol de OH⁻**. Los primeros 10 ya se gastaron en los 1.os H (punto ③); quedan **5** para los 2.os:
 
 | | HC₄H₄O₄⁻ | OH⁻ | C₄H₄O₄²⁻ |
@@ -903,6 +1130,18 @@ $$\text{pH} = 5{,}6 + \log\dfrac{5}{5} = 5{,}6 + 0 = 5{,}6$$
 #### 🧪 Punto ⑤ · V = 100 mL
 
 [[IMG img/t10_P10-56_L6.svg 100%]]
+
+<div class="punto" markdown="1">
+
+**🔍 Qué está pasando en este punto, despacio**
+
+- **Qué he echado con la bureta:** 100 mL · 0,2 M = **20 mmol de OH⁻**: dos por cada ácido (tiene dos H). Es la **2.ª equivalencia**.
+- **Qué hay exactamente en el vaso ahora:** **solo C₄H₄O₄²⁻**: 10 mmol, con 20 de Na⁺ (espectador: no reacciona con nada y no cuenta para el pH), en 200 mL. Ni H₂C₄H₄O₄, ni HC₄H₄O₄⁻, ni OH⁻ sobrante.
+- **La reacción que queda:** C₄H₄O₄²⁻ + H₂O ⇌ HC₄H₄O₄⁻ + OH⁻.
+- **Por qué esta:** El C₄H₄O₄²⁻ es el ácido que ha perdido sus dos H y quiere recuperar uno. Ya no queda ningún ácido en el vaso, así que se lo quita al agua. Es una base **débil**: solo un poquito (**⇌**).
+- **Qué decide el pH:** el OH⁻ que fabrica esa reacción, con Kb = Kw/Ka2 → **pH 9,15** (básico: solo queda base).
+
+</div>
 
 100 mL · 0,200 M = **20 mmol de OH⁻**: 10 para los 1.os H y 10 para los 2.os. Queda **solo C₄H₄O₄²⁻**: 10 mmol en 100 + 100 = **200 mL** → c = 10/200 = **0,0500 M**.
 
@@ -986,6 +1225,18 @@ $$[\text{OH}^-] = \sqrt{3{,}98\cdot10^{-9}\cdot0{,}0500} = 1{,}41\cdot10^{-5}\ \
 
 [[IMG img/t10_P10-57_L2.svg 100%]]
 
+<div class="punto" markdown="1">
+
+**🔍 Qué está pasando en este punto, despacio**
+
+- **Qué he echado con la bureta:** nada todavía.
+- **Qué hay en el vaso:** 10 mmol de H₂C₂O₄ (ácido oxálico) en 100,0 mL. Nada más. Tiene dos H; el 1.º se suelta **muy** fácil (pKa1 1,25).
+- **La reacción:** H₂C₂O₄ + H₂O ⇌ HC₂O₄⁻ + H₃O⁺.
+- **Por qué esta y no otra:** En el vaso no hay ninguna base que le quite el H al H₂C₂O₄: lo único que tiene cerca es el agua. Como es un ácido **débil**, solo unos pocos sueltan el H y casi todos se quedan como estaban: por eso **⇌** (va y vuelve), no →. ¡Ojo! Este es casi fuerte: aquí se rompe **casi la mitad**, y por eso la tabla con x se resuelve con la ecuación de 2.º grado (no se puede quitar la x).
+- **Qué decide el pH:** el poquito de H₃O⁺ que fabrica esa reacción (tabla con x y la Ka) → **pH 1,28** (ácido, claro: solo hay ácido).
+
+</div>
+
 Como el profesor (10.1 y 10.3): reacción, tabla y K.
 
 **Reacción** H₂C₂O₄ + H₂O ⇌ HC₂O₄⁻ + H₃O⁺
@@ -1015,6 +1266,18 @@ $$x = \dfrac{-0{,}0562 + \sqrt{0{,}0562^2 + 4\cdot0{,}00562}}{2} = 0{,}0520\ \te
 
 [[IMG img/t10_P10-57_L3.svg 100%]]
 
+<div class="punto" markdown="1">
+
+**🔍 Qué está pasando en este punto, despacio**
+
+- **Qué he echado con la bureta:** 33,3 mL · 0,1500 M = **5 mmol de OH⁻** (y 5 de Na⁺), la mitad de los 10 mmol de ácido.
+- **La reacción:** H₂C₂O₄ + OH⁻ → HC₂O₄⁻ + H₂O.
+- **Por qué pasa:** El OH⁻ es una base **fuerte**: en cuanto cae al vaso le arranca el H al H₂C₂O₄ que tiene delante y ya no se lo devuelve. Por eso la flecha es **→** (va hasta el final): cada OH⁻ que cae se come un H₂C₂O₄, hasta que se acaba uno de los dos. Va a por el 1.er H. Hay 10 de ácido y 5 de OH⁻: se acaba el OH⁻ y solo la mitad pierde su H.
+- **Qué hay exactamente en el vaso ahora:** 5 mmol de H₂C₂O₄ + 5 mmol de HC₂O₄⁻ + 5 de Na⁺ (espectador: no reacciona con nada y no cuenta para el pH), en 133,3 mL. OH⁻: 0.
+- **Qué decide el pH:** Tengo a la vez el ácido y su pareja (la base): eso es un **tampón**. El pH sale con Henderson-Hasselbalch, pH = pKa + log(base/ácido): pH = 1,25 + log(5/5) = **1,25**, como lo hace el profesor. ⚠️ Con un ácido tan fuerte H-H se queda corto (el de verdad es 1,72), pero en el examen se hace así.
+
+</div>
+
 33,3 mL · 0,1500 M = **5 mmol de OH⁻**:
 
 | | H₂C₂O₄ | OH⁻ | HC₂O₄⁻ |
@@ -1032,6 +1295,18 @@ $$\text{pH} = 1{,}25 + \log\dfrac{5}{5} = 1{,}25 + 0 = 1{,}25$$
 #### 🧪 Punto ③ · V = 66,7 mL: equivalencia 1
 
 [[IMG img/t10_P10-57_L4.svg 100%]]
+
+<div class="punto" markdown="1">
+
+**🔍 Qué está pasando en este punto, despacio**
+
+- **Qué he echado con la bureta:** 66,7 mL · 0,1500 M = **10 mmol de OH⁻**: uno por cada ácido. **1.ª equivalencia**.
+- **Qué hay exactamente en el vaso ahora:** **solo HC₂O₄⁻**: 10 mmol, con 10 de Na⁺ (espectador: no reacciona con nada y no cuenta para el pH), en 166,7 mL. H₂C₂O₄: 0. OH⁻: 0. C₂O₄²⁻: 0.
+- **La reacción que queda:** 2 HC₂O₄⁻ ⇌ H₂C₂O₄ + C₂O₄²⁻.
+- **Por qué esta:** El HC₂O₄⁻ es **anfótero** (puede dar su H y puede coger otro). Solo hay HC₂O₄⁻, así que se lo pasan entre ellos: uno lo da y otro lo coge. Muy poquito → **⇌**.
+- **Qué decide el pH:** el atajo del anfótero: pH = (pKa1 + pKa2)/2 = (1,25 + 4,27)/2 = **2,76**.
+
+</div>
 
 66,7 mL · 0,1500 M = **10 mmol de OH⁻**: todos los 1.os H:
 
@@ -1051,6 +1326,18 @@ $$\text{pH} = \dfrac{\text{p}K_{a1} + \text{p}K_{a2}}{2} = \dfrac{1{,}25 + 4{,}2
 
 [[IMG img/t10_P10-57_L5.svg 100%]]
 
+<div class="punto" markdown="1">
+
+**🔍 Qué está pasando en este punto, despacio**
+
+- **Qué he echado con la bureta:** 100,0 mL · 0,1500 M = **15 mmol de OH⁻**: 10 se gastaron en el 1.er H de todos y los otros **5** van a por el 2.º H.
+- **La reacción:** HC₂O₄⁻ + OH⁻ → C₂O₄²⁻ + H₂O.
+- **Por qué pasa:** Ya no queda H₂C₂O₄: el único con un H que dar es el HC₂O₄⁻, y el OH⁻ (fuerte, →) se lo quita. 5 de OH⁻ para 10 de HC₂O₄⁻: la mitad.
+- **Qué hay exactamente en el vaso ahora:** 5 mmol de HC₂O₄⁻ + 5 mmol de C₂O₄²⁻ + 15 de Na⁺ (espectador: no reacciona con nada y no cuenta para el pH), en 200,0 mL.
+- **Qué decide el pH:** Tengo a la vez el ácido y su pareja (la base): eso es un **tampón**. El pH sale con Henderson-Hasselbalch, pH = pKa + log(base/ácido): pH = 4,27 + log(5/5) = **4,27** (el pKa2).
+
+</div>
+
 100,0 mL · 0,1500 M = **15 mmol de OH⁻**: 10 ya se gastaron en los 1.os H; quedan **5** para los 2.os:
 
 | | HC₂O₄⁻ | OH⁻ | C₂O₄²⁻ |
@@ -1066,6 +1353,18 @@ Aquí H-H sí funciona bien (la curva exacta da 4,27 ✔): el pKa2 no es tan baj
 #### 🧪 Punto ⑤ · V = 133,3 mL: equivalencia 2
 
 [[IMG img/t10_P10-57_L6.svg 100%]]
+
+<div class="punto" markdown="1">
+
+**🔍 Qué está pasando en este punto, despacio**
+
+- **Qué he echado con la bureta:** 133,3 mL · 0,1500 M = **20 mmol de OH⁻**: dos por cada ácido. **2.ª equivalencia**.
+- **Qué hay exactamente en el vaso ahora:** **solo C₂O₄²⁻**: 10 mmol, con 20 de Na⁺ (espectador: no reacciona con nada y no cuenta para el pH), en 233,3 mL (0,0429 M).
+- **La reacción que queda:** C₂O₄²⁻ + H₂O ⇌ HC₂O₄⁻ + OH⁻.
+- **Por qué esta:** El C₂O₄²⁻ ha perdido sus dos H y quiere recuperar uno. No queda ningún ácido, así que se lo quita al agua. Base **débil** → poquito (**⇌**).
+- **Qué decide el pH:** el OH⁻ que fabrica, con Kb = Kw/Ka2 → **pH 8,45** (básico).
+
+</div>
 
 20 mmol de OH⁻: los dos H de todos. Queda **solo C₂O₄²⁻**: 10 mmol en 100,0 + 133,3 = **233,3 mL** → c = 10/233,3 = **0,0429 M**.
 
@@ -1144,6 +1443,18 @@ $$[\text{OH}^-] = \sqrt{1{,}86\cdot10^{-10}\cdot0{,}0429} = 2{,}82\cdot10^{-6}\ 
 
 [[IMG img/t10_P10-58_L2.svg 100%]]
 
+<div class="punto" markdown="1">
+
+**🔍 Qué está pasando en este punto, despacio**
+
+- **Qué he echado con la bureta:** nada todavía.
+- **Qué hay en el vaso:** 6 mmol de (CH₃CH₂)₃N (trietilamina) en 50,0 mL (0,120 M). Nada más.
+- **La reacción:** (CH₃CH₂)₃N + H₂O ⇌ (CH₃CH₂)₃NH⁺ + OH⁻.
+- **Por qué esta y no otra:** En el vaso no hay ningún ácido que le dé un H al (CH₃CH₂)₃N: lo único que tiene cerca es el agua, y se lo quita a ella. Como es una base **débil**, solo unos pocos lo consiguen y casi todos se quedan como estaban: por eso **⇌** (va y vuelve), no →.
+- **Qué decide el pH:** el poquito de OH⁻ que fabrica esa reacción (tabla con x y la Kb) → **pH 11,91** (básico: solo hay base).
+
+</div>
+
 Base débil sola: unas pocas moléculas le quitan un H al agua y sueltan OH⁻. Como el profesor (10.3):
 
 **Reacción** (CH₃CH₂)₃N + H₂O ⇌ (CH₃CH₂)₃NH⁺ + OH⁻
@@ -1173,6 +1484,18 @@ $$[\text{OH}^-] = \dfrac{-6{,}03\cdot10^{-4} + \sqrt{(6{,}03\cdot10^{-4})^2 + 4\
 
 [[IMG img/t10_P10-58_L3.svg 100%]]
 
+<div class="punto" markdown="1">
+
+**🔍 Qué está pasando en este punto, despacio**
+
+- **Qué he echado con la bureta:** 15,0 mL · 0,200 M = **3 mmol de H₃O⁺** (y 3 de Cl⁻), la mitad de la base.
+- **La reacción:** (CH₃CH₂)₃N + H₃O⁺ → (CH₃CH₂)₃NH⁺ + H₂O.
+- **Por qué pasa:** El HCl es un ácido **fuerte**: en el agua está todo roto en H₃O⁺ y Cl⁻. Cada H₃O⁺ que cae le pasa su H a un (CH₃CH₂)₃N y lo convierte en (CH₃CH₂)₃NH⁺, hasta el final (**→**), hasta que se acaba uno de los dos. Hay 6 de base y 3 de H₃O⁺: se acaba el H₃O⁺.
+- **Qué hay exactamente en el vaso ahora:** 3 mmol de (CH₃CH₂)₃N + 3 mmol de (CH₃CH₂)₃NH⁺ + 3 de Cl⁻ (espectador: no reacciona con nada y no cuenta para el pH), en 65,0 mL. H₃O⁺: 0.
+- **Qué decide el pH:** Tengo a la vez el ácido y su pareja (la base): eso es un **tampón**. El pH sale con Henderson-Hasselbalch, pH = pKa + log(base/ácido): pH = 10,78 + log(3/3) = **10,78** (justo el pKa).
+
+</div>
+
 15,0 mL · 0,200 M = **3 mmol de H₃O⁺**:
 
 | | (CH₃CH₂)₃N | H₃O⁺ | (CH₃CH₂)₃NH⁺ |
@@ -1190,6 +1513,18 @@ Ojo: aquí va el **pKa** (10,78), no el pKb. H-H siempre con el pKa de la pareja
 #### 🧪 Punto ③ · V = 30,0 mL: la equivalencia
 
 [[IMG img/t10_P10-58_L4.svg 100%]]
+
+<div class="punto" markdown="1">
+
+**🔍 Qué está pasando en este punto, despacio**
+
+- **Qué he echado con la bureta:** 30,0 mL · 0,200 M = **6 mmol de H₃O⁺**: uno por cada base. **Equivalencia**.
+- **Qué hay exactamente en el vaso ahora:** **solo (CH₃CH₂)₃NH⁺**: 6 mmol, con 6 de Cl⁻ (espectador: no reacciona con nada y no cuenta para el pH), en 80,0 mL (0,075 M). (CH₃CH₂)₃N: 0. H₃O⁺ del HCl: 0.
+- **La reacción que queda:** (CH₃CH₂)₃NH⁺ + H₂O ⇌ (CH₃CH₂)₃N + H₃O⁺.
+- **Por qué esta:** El (CH₃CH₂)₃NH⁺ es la base con un H de más: puede soltarlo. No queda ninguna base en el vaso, así que se lo da al agua. Ácido **débil** → poquito (**⇌**).
+- **Qué decide el pH:** el H₃O⁺ que fabrica, con Ka = Kw/Kb → **pH 5,95** (ácido: base débil + ácido fuerte da equivalencia ácida).
+
+</div>
 
 30,0 mL · 0,200 M = **6 mmol de H₃O⁺**:
 
@@ -1269,6 +1604,18 @@ b) 3,66 CH₃COOH + 2,75 OH⁻ --[④ tabla]--> 2,75 CH₃COO⁻ · 0,91 CH₃CO
 
 [[IMG img/t10_P10-59_L2.svg 100%]]
 
+<div class="punto" markdown="1">
+
+**🔍 Qué está pasando en este punto, despacio**
+
+- **Qué he echado con la bureta:** 22,54 mL · 0,1220 M = **2,75 mmol de CH₃COOH**. Ojo: aquí en el vaso está el **NaOH** (2,75 mmol de OH⁻) y lo que echo es el ácido débil. Uno por cada OH⁻: **equivalencia**.
+- **Qué hay exactamente en el vaso ahora:** **solo CH₃COO⁻**: 2,75 mmol, con 2,75 de Na⁺ (espectador: no reacciona con nada y no cuenta para el pH), en 47,54 mL (0,0578 M). OH⁻: 0. CH₃COOH: 0.
+- **La reacción que queda:** CH₃COO⁻ + H₂O ⇌ CH₃COOH + OH⁻.
+- **Por qué esta:** Cada CH₃COOH que cayó perdió su H con el OH⁻ (fuerte, →: CH₃COOH + OH⁻ → CH₃COO⁻ + H₂O). Ahora solo queda CH₃COO⁻, que quiere recuperar el H; no hay ácido, así que se lo quita al agua. Base **débil** → poquito (**⇌**).
+- **Qué decide el pH:** el OH⁻ que fabrica, con Kb = Kw/Ka → **pH 8,75** (básico).
+
+</div>
+
 **① El volumen:** V = 2,75 mmol / 0,1220 M = **22,54 mL**.
 
 **② La tabla:**
@@ -1306,6 +1653,18 @@ $$[\text{OH}^-] = \sqrt{5{,}50\cdot10^{-10}\cdot0{,}0578} = 5{,}64\cdot10^{-6}\ 
 #### 🧪 Apartado b · 30,0 mL: me paso
 
 [[IMG img/t10_P10-59_L3.svg 100%]]
+
+<div class="punto" markdown="1">
+
+**🔍 Qué está pasando en este punto, despacio**
+
+- **Qué he echado con la bureta:** 30,0 mL · 0,1220 M = **3,66 mmol de CH₃COOH**: 2,75 se los comió el OH⁻ y **0,91 sobran**.
+- **Qué hay exactamente en el vaso ahora:** 0,91 mmol de CH₃COOH (el que ya no encontró OH⁻) + 2,75 mmol de CH₃COO⁻ + Na⁺ (espectador: no reacciona con nada y no cuenta para el pH), en 55,0 mL. OH⁻: 0.
+- **La reacción que queda:** CH₃COOH + H₂O ⇌ CH₃COO⁻ + H₃O⁺.
+- **Por qué esta:** Ya no queda OH⁻ fuerte: el CH₃COOH que cae ya no reacciona con nadie. Conviven el ácido (CH₃COOH) y su pareja (CH₃COO⁻).
+- **Qué decide el pH:** Tengo a la vez el ácido y su pareja (la base): eso es un **tampón**. El pH sale con Henderson-Hasselbalch, pH = pKa + log(base/ácido): pH = 4,74 + log(2,75/0,91) = 4,74 + 0,48 = **5,22**.
+
+</div>
 
 **④ La tabla.** 3,66 mmol de CH₃COOH, pero solo hay 2,75 de OH⁻:
 
@@ -1380,6 +1739,18 @@ d) pH 13 → [OH⁻] = 0,1 M --[④ (0,450·V − 12,5)/(25 + V) = 0,1]--> !42,9
 
 [[IMG img/t10_P10-60_L2.svg 100%]]
 
+<div class="punto" markdown="1">
+
+**🔍 Qué está pasando en este punto, despacio**
+
+- **Qué he echado con la bureta:** nada todavía.
+- **Qué hay en el vaso:** 12,5 mmol de (CH₃)₃NH⁺ en 25,00 mL (0,500 M) y 12,5 de Cl⁻ (espectador: no reacciona con nada y no cuenta para el pH). El (CH₃)₃NH⁺ es la amina con un H de más: es un ácido.
+- **La reacción:** (CH₃)₃NH⁺ + H₂O ⇌ (CH₃)₃N + H₃O⁺.
+- **Por qué esta y no otra:** En el vaso no hay ninguna base que le quite el H al (CH₃)₃NH⁺: lo único que tiene cerca es el agua. Como es un ácido **débil**, solo unos pocos sueltan el H y casi todos se quedan como estaban: por eso **⇌** (va y vuelve), no →.
+- **Qué decide el pH:** el poquito de H₃O⁺ que fabrica esa reacción (tabla con x y la Ka) → **pH 5,09** (ácido, claro: solo hay ácido).
+
+</div>
+
 **①** Ácido débil solo: unos poquísimos (CH₃)₃NH⁺ le dan su H al agua. Ka = 10⁻⁹·⁸⁷ = **1,35·10⁻¹⁰**.
 
 **Reacción** (CH₃)₃NH⁺ + H₂O ⇌ (CH₃)₃N + H₃O⁺
@@ -1403,6 +1774,18 @@ $$x = \sqrt{1{,}35\cdot10^{-10}\cdot0{,}500} = 8{,}21\cdot10^{-6}\ \text{M} \Rig
 
 [[IMG img/t10_P10-60_L3.svg 100%]]
 
+<div class="punto" markdown="1">
+
+**🔍 Qué está pasando en este punto, despacio**
+
+- **Qué he echado con la bureta:** 13,9 mL · 0,450 M = **6,25 mmol de OH⁻** (y 6,25 de Na⁺), la mitad del ácido.
+- **La reacción:** (CH₃)₃NH⁺ + OH⁻ → (CH₃)₃N + H₂O.
+- **Por qué pasa:** El OH⁻ es una base **fuerte**: en cuanto cae al vaso le arranca el H al (CH₃)₃NH⁺ que tiene delante y ya no se lo devuelve. Por eso la flecha es **→** (va hasta el final): cada OH⁻ que cae se come un (CH₃)₃NH⁺, hasta que se acaba uno de los dos. Hay 12,5 de ácido y 6,25 de OH⁻: se acaba el OH⁻.
+- **Qué hay exactamente en el vaso ahora:** 6,25 mmol de (CH₃)₃NH⁺ + 6,25 mmol de (CH₃)₃N + Na⁺ y Cl⁻ (espectador: no reacciona con nada y no cuenta para el pH), en 38,9 mL. OH⁻: 0.
+- **Qué decide el pH:** Tengo a la vez el ácido y su pareja (la base): eso es un **tampón**. El pH sale con Henderson-Hasselbalch, pH = pKa + log(base/ácido): pH = 9,87 + log(6,25/6,25) = **9,87** (el pKa).
+
+</div>
+
 **②** 13,9 mL · 0,450 M = **6,25 mmol de OH⁻**:
 
 | | (CH₃)₃NH⁺ | OH⁻ | (CH₃)₃N |
@@ -1416,6 +1799,18 @@ $$\text{pH} = 9{,}87 + \log\dfrac{6{,}25}{6{,}25} = 9{,}87 + 0 = 9{,}87$$
 #### 🧪 Apartado c · Equivalencia
 
 [[IMG img/t10_P10-60_L4.svg 100%]]
+
+<div class="punto" markdown="1">
+
+**🔍 Qué está pasando en este punto, despacio**
+
+- **Qué he echado con la bureta:** 27,8 mL · 0,450 M = **12,5 mmol de OH⁻**: uno por cada ácido. **Equivalencia**.
+- **Qué hay exactamente en el vaso ahora:** **solo (CH₃)₃N**: 12,5 mmol, con Na⁺ y Cl⁻ (espectador: no reacciona con nada y no cuenta para el pH), en 52,8 mL (0,237 M). (CH₃)₃NH⁺: 0. OH⁻: 0.
+- **La reacción que queda:** (CH₃)₃N + H₂O ⇌ (CH₃)₃NH⁺ + OH⁻.
+- **Por qué esta:** La (CH₃)₃N (trimetilamina) es el ácido que ha perdido su H: es una base. No queda ácido en el vaso, así que el H se lo quita al agua. Base **débil** → poquito (**⇌**).
+- **Qué decide el pH:** el OH⁻ que fabrica, con la Kb (pKb 4,13) → **pH 11,62** (básico).
+
+</div>
 
 **③** 27,8 mL · 0,450 M = **12,5 mmol de OH⁻**: quitan el H a **todos**:
 
@@ -1452,6 +1847,17 @@ $$[\text{OH}^-] = \sqrt{7{,}41\cdot10^{-5}\cdot0{,}237} = 4{,}19\cdot10^{-3}\ \t
 #### 🧪 Apartado d · ¿Cuántos mL para pH 13?
 
 [[IMG img/t10_P10-60_L5.svg 100%]]
+
+<div class="punto" markdown="1">
+
+**🔍 Qué está pasando en este punto, despacio**
+
+- **Qué he echado con la bureta:** 42,9 mL · 0,450 M = **19,3 mmol de OH⁻**: 12,5 se gastaron con el ácido y **sobran 6,8**.
+- **Qué hay exactamente en el vaso ahora:** 12,5 mmol de (CH₃)₃N + **6,8 mmol de OH⁻ libre** + Na⁺ y Cl⁻ (espectador: no reacciona con nada y no cuenta para el pH), en 67,9 mL.
+- **Por qué el pH ya no lo decide ningún débil:** Ya no queda (CH₃)₃NH⁺ para comerse el OH⁻: el que cae se queda **libre**. También está el (CH₃)₃N, que fabrica un poquito de OH⁻ con el agua, pero es una miseria al lado del OH⁻ que sobra del NaOH: **manda el fuerte**.
+- **Qué decide el pH:** [OH⁻] = 6,8/67,9 = 0,10 M → pOH = 1 → **pH 13** ✔ (lo que pedían).
+
+</div>
 
 **④** pH 13 es más alto que la equivalencia (11,62): ya me he pasado, y lo que **sobra** es NaOH, una base **fuerte**. Manda ella (la (CH₃)₃N, al lado de tanto OH⁻, casi no aporta).
 1. pH 13 → pOH = 14 − 13 = 1 → **[OH⁻] = 10⁻¹ = 0,1 M**.
@@ -1519,6 +1925,18 @@ Mal: pH 12 → [OH⁻] sobrante = 0,01 M --[② (0,139·V − 3,072)/(17,0 + V) 
 
 [[IMG img/t10_P10-61_L2.svg 100%]]
 
+<div class="punto" markdown="1">
+
+**🔍 Qué está pasando en este punto, despacio**
+
+- **Qué he echado con la bureta:** 22,10 mL · 0,139 M = **3,072 mmol de OH⁻**: uno por cada CH₃COOH del vinagre. **Equivalencia**.
+- **Qué hay exactamente en el vaso ahora:** **solo CH₃COO⁻**: 3,072 mmol, con 3,072 de Na⁺ (espectador: no reacciona con nada y no cuenta para el pH), en 39,1 mL. CH₃COOH: 0. OH⁻: 0.
+- **La reacción que queda:** CH₃COO⁻ + H₂O ⇌ CH₃COOH + OH⁻.
+- **Por qué esta:** Cada OH⁻ (fuerte, →) le quitó el H a un CH₃COOH. Ahora solo queda CH₃COO⁻, que coge un poquito de H del agua (base **débil**, **⇌**).
+- **Qué decide el pH:** ese poquito de OH⁻ hace el pH **algo básico**: justo la zona donde la fenolftaleína se pone rosa (pH ≈ 8-10). Por eso este indicador avisa en el momento bueno.
+
+</div>
+
 **①** En el punto final (= equivalencia), lo que eché de OH⁻ es justo lo que había de acético:
 1. mmol de OH⁻ = 22,10 mL · 0,139 M = **3,072 mmol**.
 2. Por la reacción (1 a 1), mmol de CH₃COOH = **3,072 mmol**.
@@ -1527,6 +1945,17 @@ Mal: pH 12 → [OH⁻] sobrante = 0,01 M --[② (0,139·V − 3,072)/(17,0 + V) 
 #### 🧪 Mal · Con el indicador de pH 12
 
 [[IMG img/t10_P10-61_L3.svg 100%]]
+
+<div class="punto" markdown="1">
+
+**🔍 Qué está pasando en este punto, despacio**
+
+- **Qué he echado con la bureta:** 25,13 mL · 0,139 M = **3,493 mmol de OH⁻**: 3,072 se los comió el ácido y **sobran 0,421**.
+- **Qué hay exactamente en el vaso ahora:** 3,072 mmol de CH₃COO⁻ + **0,421 mmol de OH⁻ libre** + Na⁺ (espectador: no reacciona con nada y no cuenta para el pH), en 42,13 mL.
+- **Por qué el pH ya no lo decide ningún débil:** Ya no queda CH₃COOH para comerse el OH⁻: el que cae se queda **libre**. También está el CH₃COO⁻, que fabrica un poquito de OH⁻ con el agua, pero es una miseria al lado del OH⁻ que sobra del NaOH: **manda el fuerte**.
+- **Qué decide el pH:** [OH⁻] = 0,421/42,13 = 0,0100 M → pOH 2 → **pH 12**: aquí cambia el indicador malo, cuando ya te has pasado 3 mL.
+
+</div>
 
 **②** ¿A qué volumen llega el matraz a pH 12? Pasada la equivalencia, **sobra NaOH** (base fuerte) y manda ella (el CH₃COO⁻ es una base débil: no aporta casi nada al lado):
 1. pH 12 → pOH = 14 − 12 = 2 → **[OH⁻] = 10⁻² = 0,01 M**.
@@ -1598,6 +2027,18 @@ b) 7,125 H₃O⁺ − 6,36 gastados = 0,765 --[③ ÷ 35,0 mL → −log]--> !1,
 
 [[IMG img/t10_P10-62_L2.svg 100%]]
 
+<div class="punto" markdown="1">
+
+**🔍 Qué está pasando en este punto, despacio**
+
+- **Qué he echado con la bureta:** 10,00 mL · 0,475 M = **4,75 mmol de H₃O⁺** (y 4,75 de Cl⁻).
+- **La reacción:** NH₃ + H₃O⁺ → NH₄⁺ + H₂O.
+- **Por qué pasa:** El HCl es un ácido **fuerte**: en el agua está todo roto en H₃O⁺ y Cl⁻. Cada H₃O⁺ que cae le pasa su H a un NH₃ y lo convierte en NH₄⁺, hasta el final (**→**), hasta que se acaba uno de los dos. Hay 6,36 de NH₃ y 4,75 de H₃O⁺: se acaba el H₃O⁺.
+- **Qué hay exactamente en el vaso ahora:** 1,61 mmol de NH₃ (6,36 − 4,75) + 4,75 mmol de NH₄⁺ + Cl⁻ (espectador: no reacciona con nada y no cuenta para el pH), en 30,00 mL. H₃O⁺: 0.
+- **Qué decide el pH:** Tengo a la vez el ácido y su pareja (la base): eso es un **tampón**. El pH sale con Henderson-Hasselbalch, pH = pKa + log(base/ácido): pH = 9,255 + log(1,61/4,75) = 9,255 − 0,47 = **8,8**.
+
+</div>
+
 **①** 10,00 · 0,475 = **4,75 mmol de H₃O⁺**:
 
 | | NH₃ | H₃O⁺ | NH₄⁺ |
@@ -1619,6 +2060,18 @@ $$\text{pH} = 9{,}255 + \log\dfrac{1{,}61}{4{,}75}$$
 #### 🧪 Apartado c · La equivalencia (13,39 mL)
 
 [[IMG img/t10_P10-62_L3.svg 100%]]
+
+<div class="punto" markdown="1">
+
+**🔍 Qué está pasando en este punto, despacio**
+
+- **Qué he echado con la bureta:** 13,39 mL · 0,475 M = **6,36 mmol de H₃O⁺**: uno por cada NH₃. **Equivalencia**.
+- **Qué hay exactamente en el vaso ahora:** **solo NH₄⁺**: 6,36 mmol, con Cl⁻ (espectador: no reacciona con nada y no cuenta para el pH), en 33,39 mL (0,190 M). NH₃: 0. H₃O⁺ del HCl: 0.
+- **La reacción que queda:** NH₄⁺ + H₂O ⇌ NH₃ + H₃O⁺.
+- **Por qué esta:** El NH₄⁺ es el NH₃ con un H de más: puede soltarlo. No queda base, así que se lo da al agua. Ácido **débil** → poquito (**⇌**).
+- **Qué decide el pH:** el H₃O⁺ que fabrica, con Ka = Kw/Kb → **pH 5,0** (ácido).
+
+</div>
 
 **②** 6,36 mmol de H₃O⁺: justo para todos los NH₃:
 
@@ -1652,6 +2105,17 @@ $$x = \sqrt{5{,}56\cdot10^{-10}\cdot0{,}190} = 1{,}03\cdot10^{-5}\ \text{M} \Rig
 #### 🧪 Apartado b · 15,00 mL: me paso
 
 [[IMG img/t10_P10-62_L4.svg 100%]]
+
+<div class="punto" markdown="1">
+
+**🔍 Qué está pasando en este punto, despacio**
+
+- **Qué he echado con la bureta:** 15,00 mL · 0,475 M = **7,125 mmol de H₃O⁺**: 6,36 se gastaron con el NH₃ y **sobran 0,765**.
+- **Qué hay exactamente en el vaso ahora:** 6,36 mmol de NH₄⁺ + **0,765 mmol de H₃O⁺ libre** + Cl⁻ (espectador: no reacciona con nada y no cuenta para el pH), en 35,00 mL. NH₃: 0.
+- **Por qué el pH ya no lo decide ningún débil:** Ya no queda NH₃ para comerse el H₃O⁺: el que cae se queda **libre**. También está el NH₄⁺, que suelta un poquito de H₃O⁺, pero es una miseria al lado del H₃O⁺ que sobra del HCl: **manda el fuerte**.
+- **Qué decide el pH:** [H₃O⁺] = 0,765/35,00 = 0,0219 M → **pH 1,7**.
+
+</div>
 
 **③** 15,00 · 0,475 = **7,125 mmol de H₃O⁺**, pero solo hay 6,36 de NH₃:
 
@@ -1733,6 +2197,18 @@ d) 10,5 OH⁻ − 10 = 0,5 --[④ ÷ 205 mL → pOH]--> !11,39 ≈ 11,4
 
 [[IMG img/t10_P10-63_L2.svg 100%]]
 
+<div class="punto" markdown="1">
+
+**🔍 Qué está pasando en este punto, despacio**
+
+- **Qué he echado con la bureta:** nada todavía.
+- **Qué hay en el vaso:** 10 mmol de HNO₂ en 100 mL (0,10 M). Nada más.
+- **La reacción:** HNO₂ + H₂O ⇌ NO₂⁻ + H₃O⁺.
+- **Por qué esta y no otra:** En el vaso no hay ninguna base que le quite el H al HNO₂: lo único que tiene cerca es el agua. Como es un ácido **débil**, solo unos pocos sueltan el H y casi todos se quedan como estaban: por eso **⇌** (va y vuelve), no →.
+- **Qué decide el pH:** el poquito de H₃O⁺ que fabrica esa reacción (tabla con x y la Ka) → **pH 2,2** (ácido, claro: solo hay ácido).
+
+</div>
+
 **①** Ácido débil solo (como el 10.1 del profesor):
 
 **Reacción** HNO₂ + H₂O ⇌ NO₂⁻ + H₃O⁺
@@ -1762,6 +2238,18 @@ $$x = \dfrac{-4{,}5\cdot10^{-4} + \sqrt{(4{,}5\cdot10^{-4})^2 + 4\cdot4{,}5\cdot
 
 [[IMG img/t10_P10-63_L3.svg 100%]]
 
+<div class="punto" markdown="1">
+
+**🔍 Qué está pasando en este punto, despacio**
+
+- **Qué he echado con la bureta:** 80 mL · 0,10 M = **8 mmol de OH⁻** (y 8 de Na⁺).
+- **La reacción:** HNO₂ + OH⁻ → NO₂⁻ + H₂O.
+- **Por qué pasa:** El OH⁻ es una base **fuerte**: en cuanto cae al vaso le arranca el H al HNO₂ que tiene delante y ya no se lo devuelve. Por eso la flecha es **→** (va hasta el final): cada OH⁻ que cae se come un HNO₂, hasta que se acaba uno de los dos. Hay 10 de HNO₂ y 8 de OH⁻: se acaba el OH⁻.
+- **Qué hay exactamente en el vaso ahora:** 2 mmol de HNO₂ (10 − 8) + 8 mmol de NO₂⁻ + 8 de Na⁺ (espectador: no reacciona con nada y no cuenta para el pH), en 180 mL. OH⁻: 0.
+- **Qué decide el pH:** Tengo a la vez el ácido y su pareja (la base): eso es un **tampón**. El pH sale con Henderson-Hasselbalch, pH = pKa + log(base/ácido): pH = 3,35 + log(8/2) = 3,35 + 0,60 = **3,95**.
+
+</div>
+
 **②** 80 mL · 0,10 M = **8 mmol de OH⁻**:
 
 | | HNO₂ | OH⁻ | NO₂⁻ |
@@ -1783,6 +2271,18 @@ $$\text{pH} = 3{,}35 + \log\dfrac{8}{2}$$
 #### 🧪 Apartado c · La equivalencia (100 mL)
 
 [[IMG img/t10_P10-63_L4.svg 100%]]
+
+<div class="punto" markdown="1">
+
+**🔍 Qué está pasando en este punto, despacio**
+
+- **Qué he echado con la bureta:** 100 mL · 0,10 M = **10 mmol de OH⁻**: uno por cada HNO₂. **Equivalencia**.
+- **Qué hay exactamente en el vaso ahora:** **solo NO₂⁻**: 10 mmol, con 10 de Na⁺ (espectador: no reacciona con nada y no cuenta para el pH), en 200 mL (0,050 M). HNO₂: 0. OH⁻: 0.
+- **La reacción que queda:** NO₂⁻ + H₂O ⇌ HNO₂ + OH⁻.
+- **Por qué esta:** El NO₂⁻ es el HNO₂ que ha perdido su H y quiere recuperarlo. Ya no queda ningún ácido en el vaso, así que se lo quita al agua. Base **débil** → solo un poquito (**⇌**).
+- **Qué decide el pH:** ese poquito de OH⁻, con Kb = Kw/Ka → **pH 8,0**. Básico, y no 7, porque lo que queda es una base.
+
+</div>
 
 **③** 10 mmol de OH⁻: todos los HNO₂ pasan a NO₂⁻:
 
@@ -1817,6 +2317,17 @@ $$[\text{OH}^-] = \sqrt{2{,}22\cdot10^{-11}\cdot0{,}050} = 1{,}05\cdot10^{-6}\ \
 #### 🧪 Apartado d · 105 mL: me paso
 
 [[IMG img/t10_P10-63_L5.svg 100%]]
+
+<div class="punto" markdown="1">
+
+**🔍 Qué está pasando en este punto, despacio**
+
+- **Qué he echado con la bureta:** 105 mL · 0,10 M = **10,5 mmol de OH⁻**: 10 se gastaron con el HNO₂ y **sobran 0,5**.
+- **Qué hay exactamente en el vaso ahora:** 10 mmol de NO₂⁻ + **0,5 mmol de OH⁻ libre** + Na⁺ (espectador: no reacciona con nada y no cuenta para el pH), en 205 mL. HNO₂: 0.
+- **Por qué el pH ya no lo decide ningún débil:** Ya no queda HNO₂ para comerse el OH⁻: el que cae se queda **libre**. También está el NO₂⁻, que fabrica un poquito de OH⁻ con el agua, pero es una miseria al lado del OH⁻ que sobra del NaOH: **manda el fuerte**.
+- **Qué decide el pH:** [OH⁻] = 0,5/205 = 2,44·10⁻³ M → pOH 2,61 → **pH 11,4**.
+
+</div>
 
 **④** 105 mL · 0,10 M = **10,5 mmol de OH⁻**:
 
@@ -1885,6 +2396,18 @@ d) 55,86 H₃O⁺ − 50 = 5,86 --[④ ÷ 160 mL → pH]--> !1,44
 
 [[IMG img/t10_P10-64_L2.svg 100%]]
 
+<div class="punto" markdown="1">
+
+**🔍 Qué está pasando en este punto, despacio**
+
+- **Qué he echado con la bureta:** nada todavía.
+- **Qué hay en el vaso:** 50 mmol de CH₃CH₂COO⁻ (propionato) en 100 mL (0,500 M) y 50 de Na⁺ (espectador: no reacciona con nada y no cuenta para el pH). El propionato es el ácido propiónico sin su H: una base.
+- **La reacción:** CH₃CH₂COO⁻ + H₂O ⇌ CH₃CH₂COOH + OH⁻.
+- **Por qué esta y no otra:** En el vaso no hay ningún ácido que le dé un H al CH₃CH₂COO⁻: lo único que tiene cerca es el agua, y se lo quita a ella. Como es una base **débil**, solo unos pocos lo consiguen y casi todos se quedan como estaban: por eso **⇌** (va y vuelve), no →.
+- **Qué decide el pH:** el poquito de OH⁻ que fabrica esa reacción (tabla con x y la Kb) → **pH 9,28** (básico: solo hay base).
+
+</div>
+
 **①** Base débil sola (como el 10.3 del profesor). La reacción con el agua:
 
 **Reacción** CH₃CH₂COO⁻ + H₂O ⇌ CH₃CH₂COOH + OH⁻
@@ -1912,6 +2435,18 @@ $$[\text{OH}^-] = \sqrt{7{,}2\cdot10^{-10}\cdot0{,}500} = 1{,}9\cdot10^{-5}\ \te
 
 [[IMG img/t10_P10-64_L3.svg 100%]]
 
+<div class="punto" markdown="1">
+
+**🔍 Qué está pasando en este punto, despacio**
+
+- **Qué he echado con la bureta:** 25 mL · 0,9310 M = **23,3 mmol de H₃O⁺** (y 23,3 de Cl⁻).
+- **La reacción:** CH₃CH₂COO⁻ + H₃O⁺ → CH₃CH₂COOH + H₂O.
+- **Por qué pasa:** El HCl es un ácido **fuerte**: en el agua está todo roto en H₃O⁺ y Cl⁻. Cada H₃O⁺ que cae le pasa su H a un CH₃CH₂COO⁻ y lo convierte en CH₃CH₂COOH, hasta el final (**→**), hasta que se acaba uno de los dos. Hay 50 de base y 23,3 de H₃O⁺: se acaba el H₃O⁺.
+- **Qué hay exactamente en el vaso ahora:** 26,7 mmol de CH₃CH₂COO⁻ (50 − 23,3) + 23,3 mmol de CH₃CH₂COOH + Na⁺ y Cl⁻ (espectador: no reacciona con nada y no cuenta para el pH), en 125 mL. H₃O⁺: 0.
+- **Qué decide el pH:** Tengo a la vez el ácido y su pareja (la base): eso es un **tampón**. El pH sale con Henderson-Hasselbalch, pH = pKa + log(base/ácido): pH = 4,86 + log(26,7/23,3) = 4,86 + 0,06 = **4,92**.
+
+</div>
+
 **②** 25 mL · 0,9310 M = **23,3 mmol de H₃O⁺**:
 
 | | CH₃CH₂COO⁻ | H₃O⁺ | CH₃CH₂COOH |
@@ -1933,6 +2468,18 @@ $$\text{pH} = 4{,}86 + \log\dfrac{26{,}7}{23{,}3}$$
 #### 🧪 Apartado c · La equivalencia (53,7 mL)
 
 [[IMG img/t10_P10-64_L4.svg 100%]]
+
+<div class="punto" markdown="1">
+
+**🔍 Qué está pasando en este punto, despacio**
+
+- **Qué he echado con la bureta:** 53,7 mL · 0,9310 M = **50 mmol de H₃O⁺**: uno por cada propionato. **Equivalencia**.
+- **Qué hay exactamente en el vaso ahora:** **solo CH₃CH₂COOH**: 50 mmol, con Na⁺ y Cl⁻ (espectador: no reacciona con nada y no cuenta para el pH), en 153,7 mL (0,325 M). CH₃CH₂COO⁻: 0. H₃O⁺ del HCl: 0.
+- **La reacción que queda:** CH₃CH₂COOH + H₂O ⇌ CH₃CH₂COO⁻ + H₃O⁺.
+- **Por qué esta:** Todo el propionato se ha convertido en ácido propiónico. No queda base, así que el ácido solo puede darle el H al agua. Ácido **débil** → poquito (**⇌**).
+- **Qué decide el pH:** el H₃O⁺ que fabrica, con la Ka → **pH 2,67** (ácido).
+
+</div>
 
 **③** Han entrado 50 mmol de H₃O⁺: todos los CH₃CH₂COO⁻ pasan a CH₃CH₂COOH:
 
@@ -1966,6 +2513,17 @@ $$[\text{H}_3\text{O}^+] = \sqrt{1{,}38\cdot10^{-5}\cdot0{,}325} = 2{,}12\cdot10
 #### 🧪 Apartado d · 60 mL: me paso
 
 [[IMG img/t10_P10-64_L5.svg 100%]]
+
+<div class="punto" markdown="1">
+
+**🔍 Qué está pasando en este punto, despacio**
+
+- **Qué he echado con la bureta:** 60 mL · 0,9310 M = **55,86 mmol de H₃O⁺**: 50 se gastaron con el propionato y **sobran 5,86**.
+- **Qué hay exactamente en el vaso ahora:** 50 mmol de CH₃CH₂COOH + **5,86 mmol de H₃O⁺ libre** + Na⁺ y Cl⁻ (espectador: no reacciona con nada y no cuenta para el pH), en 160 mL. CH₃CH₂COO⁻: 0.
+- **Por qué el pH ya no lo decide ningún débil:** Ya no queda CH₃CH₂COO⁻ para comerse el H₃O⁺: el que cae se queda **libre**. También está el CH₃CH₂COOH, que suelta un poquito de H₃O⁺, pero es una miseria al lado del H₃O⁺ que sobra del HCl: **manda el fuerte**.
+- **Qué decide el pH:** [H₃O⁺] = 5,86/160 = 0,0366 M → **pH 1,44**.
+
+</div>
 
 **④** 60 mL · 0,9310 M = **55,86 mmol de H₃O⁺**:
 
@@ -2035,6 +2593,18 @@ c) 10 (HOCH₂)₃CNH₃⁺ en 140 mL --[③ Ka · √(Ka·c)]--> !3,52
 
 [[IMG img/t10_P10-65_L2.svg 100%]]
 
+<div class="punto" markdown="1">
+
+**🔍 Qué está pasando en este punto, despacio**
+
+- **Qué he echado con la bureta:** nada todavía.
+- **Qué hay en el vaso:** 10 mmol de (HOCH₂)₃CNH₂ (Tris) en 100 mL (0,100 M). Nada más.
+- **La reacción:** (HOCH₂)₃CNH₂ + H₂O ⇌ (HOCH₂)₃CNH₃⁺ + OH⁻.
+- **Por qué esta y no otra:** En el vaso no hay ningún ácido que le dé un H al (HOCH₂)₃CNH₂: lo único que tiene cerca es el agua, y se lo quita a ella. Como es una base **débil**, solo unos pocos lo consiguen y casi todos se quedan como estaban: por eso **⇌** (va y vuelve), no →.
+- **Qué decide el pH:** el poquito de OH⁻ que fabrica esa reacción (tabla con x y la Kb) → **pH 9,45** (básico: solo hay base).
+
+</div>
+
 **①** Base débil sola (como el 10.3 del profesor):
 
 **Reacción** (HOCH₂)₃CNH₂ + H₂O ⇌ (HOCH₂)₃CNH₃⁺ + OH⁻
@@ -2062,6 +2632,18 @@ $$[\text{OH}^-] = \sqrt{7{,}9\cdot10^{-9}\cdot0{,}100} = 2{,}8\cdot10^{-5}\ \tex
 
 [[IMG img/t10_P10-65_L3.svg 100%]]
 
+<div class="punto" markdown="1">
+
+**🔍 Qué está pasando en este punto, despacio**
+
+- **Qué he echado con la bureta:** 20 mL · 0,250 M = **5 mmol de H₃O⁺** (y 5 de Cl⁻), la mitad del Tris.
+- **La reacción:** (HOCH₂)₃CNH₂ + H₃O⁺ → (HOCH₂)₃CNH₃⁺ + H₂O.
+- **Por qué pasa:** El HCl es un ácido **fuerte**: en el agua está todo roto en H₃O⁺ y Cl⁻. Cada H₃O⁺ que cae le pasa su H a un (HOCH₂)₃CNH₂ y lo convierte en (HOCH₂)₃CNH₃⁺, hasta el final (**→**), hasta que se acaba uno de los dos. Hay 10 de Tris y 5 de H₃O⁺: se acaba el H₃O⁺.
+- **Qué hay exactamente en el vaso ahora:** 5 mmol de (HOCH₂)₃CNH₂ + 5 mmol de (HOCH₂)₃CNH₃⁺ + Cl⁻ (espectador: no reacciona con nada y no cuenta para el pH), en 120 mL. H₃O⁺: 0.
+- **Qué decide el pH:** Tengo a la vez el ácido y su pareja (la base): eso es un **tampón**. El pH sale con Henderson-Hasselbalch, pH = pKa + log(base/ácido): pH = 5,9 + log(5/5) = **5,90** (el pKa).
+
+</div>
+
 **②** 20,0 mL · 0,250 M = **5 mmol de H₃O⁺**:
 
 | | (HOCH₂)₃CNH₂ | H₃O⁺ | (HOCH₂)₃CNH₃⁺ |
@@ -2083,6 +2665,18 @@ $$\text{pH} = 5{,}9 + \log\dfrac{5}{5}$$
 #### 🧪 Apartado c · 40 mL: la equivalencia
 
 [[IMG img/t10_P10-65_L4.svg 100%]]
+
+<div class="punto" markdown="1">
+
+**🔍 Qué está pasando en este punto, despacio**
+
+- **Qué he echado con la bureta:** 40 mL · 0,250 M = **10 mmol de H₃O⁺**: uno por cada Tris. **Equivalencia**.
+- **Qué hay exactamente en el vaso ahora:** **solo (HOCH₂)₃CNH₃⁺**: 10 mmol, con Cl⁻ (espectador: no reacciona con nada y no cuenta para el pH), en 140 mL (0,0714 M). (HOCH₂)₃CNH₂: 0. H₃O⁺ del HCl: 0.
+- **La reacción que queda:** (HOCH₂)₃CNH₃⁺ + H₂O ⇌ (HOCH₂)₃CNH₂ + H₃O⁺.
+- **Por qué esta:** El (HOCH₂)₃CNH₃⁺ es el Tris con un H de más: puede soltarlo. No queda base, así que se lo da al agua. Ácido **débil** → poquito (**⇌**).
+- **Qué decide el pH:** el H₃O⁺ que fabrica, con Ka = Kw/Kb → **pH 3,52** (ácido).
+
+</div>
 
 **③** Entran 10 mmol de H₃O⁺, así que todo el Tris pasa a su ácido:
 
