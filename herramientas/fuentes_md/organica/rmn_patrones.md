@@ -24,6 +24,8 @@ Si se cumple **todo lo que pone la fila**, puedes darlo por seguro en el examen.
 | **Desaparece al añadir D₂O** | **H sobre O o N** (OH, NH, COOH) | Ninguna: el D₂O solo cambia esos H |
 | **1H singulete ancho a 10–13** | **–COOH** | Que haya 2 O en la fórmula |
 | **1H a 9,5–10,5** que **no** desaparece con D₂O | **–CHO** (aldehído) | Que **no** haya N (un NH de amida también sale a 9–10, esp. 26) |
+| **6H triplete + 4H cuadruplete** | **Dos etilos iguales** → la molécula es **simétrica** | Que sea **4H** el cuadruplete (si ves 6H t + **2H** c, **no** son dos etilos: revisa integrales) |
+| **Integral doble o triple** de lo esperado para un fragmento | **2 o 3 grupos iguales** en el mismo entorno (simetría) | Ejemplos: 6H d = 2 CH₃ (isopropilo); 9H s = 3 CH₃ (terc-butilo) |
 | **Insaturaciones = 0** | **No hay** C=O, C=C, C≡C ni anillos | Ninguna |
 | **Regla n + 1** | N.º de líneas = H vecinos + 1 | Que los vecinos sean todos **equivalentes** entre sí |
 
@@ -75,6 +77,18 @@ Regla **n + 1**: una señal se abre en (n.º de H vecinos + 1) líneas.
 <div class="aviso" markdown="1">
 
 ⚠️ **Ojo con tu ejemplo:** el **etilo** es **triplete + cuadruplete**, no doblete + triplete. El **doblete** lo da el CH₃ que ve **un solo H**, como en el isopropilo o en CH₃–CH<.
+
+</div>
+
+#### Dos etilos iguales = molécula simétrica
+
+<div class="nota" markdown="1">
+
+- **6H triplete + 4H cuadruplete** → **dos etilos equivalentes**: CH₃ + CH₃ = 6H y CH₂ + CH₂ = 4H.
+- Salen en la **misma señal** porque están en el **mismo entorno**. Eso solo pasa si la molécula es **simétrica** (tiene un plano o un eje de simetría).
+- **Compruébalo:** el resto de señales también suelen salir «a pares». Por ejemplo, el 4H s del succinato (esp. 21) o los 2H s vinílicos del fumarato y el maleato (esp. 23, 24).
+- Ejemplos: (EtO)₂CH–Cl (esp. 19) · succinato de dietilo (esp. 21) · fumarato y maleato de dietilo (esp. 23, 24).
+- **Trampa:** 6H t + **2H** c **no** cuadra con dos etilos. Revisa la integración.
 
 </div>
 
