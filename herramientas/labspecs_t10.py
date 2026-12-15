@@ -5,7 +5,7 @@ qué iones hay en el vaso en cada momento, contados en proporción a los moles.
 Las curvas de valoración se calculan de verdad (balance de cargas resuelto numéricamente).
 Uso: build_t10_planteamientos.py los escribe en img/t10_*.svg
 """
-import math, random
+import math, random, re
 from lab2 import *
 
 D = {}
@@ -656,7 +656,7 @@ def _lupa(cx, cy, r, desde, etiqueta=None):
     """Vaso grande con las especies dentro (sustituye a la antigua lupa).
     desde = (x, y) del vaso pequeño de la acción (flecha «queda así») o None."""
     bot = cy + r + 4
-    o = [vaso(cx, bot, 2 * r + 36, 2 * r + 16, 'agua', .93)]
+    o = ['<!--vasogrande-->', vaso(cx, bot, 2 * r + 36, 2 * r + 16, 'agua', .93)]
     if desde:
         fx, fy = desde
         x2 = cx - r - 26
@@ -3875,3 +3875,75 @@ def Z10_salas():
 
 
 D['Z10_salas'] = Z10_salas
+
+
+# ---- Reacción de cada vaso (franja amarilla debajo del dibujo) ----
+import rx_t10 as _RX
+
+_VALORANTE = {'P10-52': 'OH', 'P10-55': 'OH', 'P10-56': 'OH', 'P10-57': 'OH', 'P10-59': 'OH', 'P10-60': 'OH',
+              'P10-61': 'OH', 'P10-63': 'OH', 'P10-53': 'H3O', 'P10-54': 'H3O', 'P10-58': 'H3O', 'P10-62': 'H3O',
+              'P10-64': 'H3O', 'P10-65': 'H3O'}
+RX_MANO = {
+    'P10-10_L5': ['NaHCO₃ → Na⁺ + HCO₃⁻  y  Na₂CO₃ → 2 Na⁺ + CO₃²⁻  (al juntarlos NO reaccionan entre sí)',
+                  'HCO₃⁻ + H₂O ⇌ CO₃²⁻ + H₃O⁺   (la pareja HCO₃⁻ / CO₃²⁻ = tampón)'],
+    'P10-10_comp': ['Vaso 1:  2 HCO₃⁻ ⇌ H₂CO₃ + CO₃²⁻',
+                    'Vaso 2:  CO₃²⁻ + H₂O ⇌ HCO₃⁻ + OH⁻',
+                    'Vaso 3:  HCO₃⁻ + H₂O ⇌ CO₃²⁻ + H₃O⁺   (tampón)'],
+    'P10-18_L2': ['HCOONa → Na⁺ + HCOO⁻', 'HCOO⁻ + H₂O ⇌ HCOOH + OH⁻'],
+    'P10-22_L3': ['NaOH → Na⁺ + OH⁻', 'CH₃COOH + OH⁻ → CH₃COO⁻ + H₂O   (hasta que se acaba el CH₃COOH)'],
+    'P10-32_L4': ['NaCl → Na⁺ + Cl⁻   (ni el Na⁺ ni el Cl⁻ reaccionan con el agua)'],
+    'P10-42_L2': ['NH₃ + NH₄⁺: no reaccionan entre sí (se pasarían el H y quedaría igual)',
+                  'NH₄⁺ + H₂O ⇌ NH₃ + H₃O⁺   (la pareja NH₄⁺ / NH₃ = tampón)'],
+    'P10-52_L6': ['HC₄H₄O₄⁻ + OH⁻ → C₄H₄O₄²⁻ + H₂O', 'C₄H₄O₄²⁻ + H₂O ⇌ HC₄H₄O₄⁻ + OH⁻'],
+    'P10-56_L6': ['HC₄H₄O₄⁻ + OH⁻ → C₄H₄O₄²⁻ + H₂O', 'C₄H₄O₄²⁻ + H₂O ⇌ HC₄H₄O₄⁻ + OH⁻'],
+    'P10-57_L6': ['HC₂O₄⁻ + OH⁻ → C₂O₄²⁻ + H₂O', 'C₂O₄²⁻ + H₂O ⇌ HC₂O₄⁻ + OH⁻'],
+    'P10-58_L2': ['(CH₃CH₂)₃N + H₂O ⇌ (CH₃CH₂)₃NH⁺ + OH⁻'],
+    'P10-59_L2': ['CH₃COOH + OH⁻ → CH₃COO⁻ + H₂O', 'CH₃COO⁻ + H₂O ⇌ CH₃COOH + OH⁻'],
+    'P10-62_L4': ['NH₃ + H₃O⁺ → NH₄⁺ + H₂O   (el NH₃ se acaba y SOBRA H₃O⁺ del HCl)'],
+    'P10-63_L4': ['HNO₂ + OH⁻ → NO₂⁻ + H₂O', 'NO₂⁻ + H₂O ⇌ HNO₂ + OH⁻'],
+    'P10-64_L2': ['CH₃CH₂COO⁻ + H₂O ⇌ CH₃CH₂COOH + OH⁻'],
+    'P10-65_L2': ['(HOCH₂)₃CNH₂ + H₂O ⇌ (HOCH₂)₃CNH₃⁺ + OH⁻'],
+    'P10-5a_L2': ['2 HSO₃⁻ ⇌ H₂SO₃ + SO₃²⁻'],
+    'P10-6_L2': ['CO₃²⁻ + H₂O ⇌ HCO₃⁻ + OH⁻', 'HCO₃⁻ + H₂O ⇌ H₂CO₃ + OH⁻   (esta casi no pasa)'],
+    'P10-9_L2': ['2 HCO₃⁻ ⇌ H₂CO₃ + CO₃²⁻'],
+}
+
+
+def _con_reaccion(svg, lineas):
+    if not lineas:
+        return svg
+    m = re.search(r"viewBox='0 0 (\d+) (\d+)'", svg)
+    w, h = int(m.group(1)), int(m.group(2))
+    alto = 8 + 26 * len(lineas)
+    o = []
+    for i, l in enumerate(lineas):
+        y = h + 4 + i * 26
+        o.append(f"<rect x='16' y='{y}' width='{w-32}' height='22' rx='4' fill='#fff3d6'/>"
+                 f"<rect x='16' y='{y}' width='5' height='22' fill='#e8a33a'/>"
+                 + t(30, y + 15.5, 'Reacción', 11, 'bold', '#9a5b00', 'start')
+                 + t(98, y + 15.5, l, 12.5, 'bold', '#222', 'start'))
+    H = h + alto
+    svg = svg.replace(f"viewBox='0 0 {w} {h}' width='{w}' height='{h}'", f"viewBox='0 0 {w} {H}' width='{w}' height='{H}'", 1)
+    svg = svg.replace(f"<rect width='{w}' height='{h}' fill='white'/>", f"<rect width='{w}' height='{H}' fill='white'/>", 1)
+    return svg.replace('</svg>', ''.join(o) + '</svg>')
+
+
+def _envolver(k, f):
+    def g():
+        s = f()
+        if '<!--vasogrande-->' not in s:
+            return s
+        if k in RX_MANO:
+            lin = RX_MANO[k]
+        else:
+            val = _VALORANTE.get(k.split('_')[0]) if 'lo que hay en el matraz' in s else None
+            if val and re.search(r'V = 0[ :·]', s):
+                val = None
+            lin = _RX.reacciones(s, val)
+        return _con_reaccion(s, lin)
+    return g
+
+
+for _k in list(D):
+    if callable(D[_k]):
+        D[_k] = _envolver(_k, D[_k])
