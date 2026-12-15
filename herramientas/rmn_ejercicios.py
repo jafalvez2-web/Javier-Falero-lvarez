@@ -12,7 +12,7 @@ img = lambda f, w=100: f'<img src="file://{os.path.join(IMG, f)}" style="width:{
 # (titulo, fuente, formula, datos, imagenes, pide, practica, solucion)
 E = [
  dict(t='Un alcohol pequeño', src='Serie 4 · espectro 3', f='C₃H₈O', d='100 MHz.',
-      im=[('s3.png', 80)], pide='Deduce la estructura y asigna las señales.',
+      im=[('s3_h.png', 80)], pide='Deduce la estructura y asigna las señales.',
       pr='isopropilo (d 6H + hept 1H) · OH que no acopla',
       ins='(6 + 2 − 8)/2 = <b>0</b>',
       sig=[('1,25', '6H', 'd', '(CH₃)₂CH–'), ('2,25', '1H', 's', '–OH'), ('3,85', '1H', 'hept', '–CH(OH)–')],
@@ -21,7 +21,7 @@ E = [
               'El 1H singulete es el OH: no se acopla con nada.',
               'El CH a 3,85 está muy desapantallado → lleva el O.']),
  dict(t='Un halogenuro con triple enlace', src='Serie 4 · espectro 6', f='C₃H₃Cl', d='100 MHz. IR: banda a 2120 cm⁻¹.',
-      im=[('s6.png', 80)], pide='Deduce la estructura y asigna las señales.',
+      im=[('s6_h.png', 80)], pide='Deduce la estructura y asigna las señales.',
       pr='insaturaciones = 2 · alquino terminal · IR · acoplamiento a larga distancia',
       ins='(6 + 2 − 3 − 1)/2 = <b>2</b>',
       sig=[('2,3', '1H', 't', '≡C–H'), ('4,05', '2H', 'd', '–CH₂–Cl')],
@@ -32,7 +32,7 @@ E = [
               'Se descarta el aleno H₂C=C=CHCl: daría otras señales y absorbe hacia 1950 cm⁻¹.']),
  dict(t='Alcohol aromático', src='Serie 4 · espectro 13', f='C₉H₁₂O',
       d='60 MHz. IR: 3400–3300 (ancha), 2950, 1600, 1490, 1100, 900, 750, 700 cm⁻¹. La señal indicada desaparece al añadir D₂O.',
-      im=[('s13.png', 80)], pide='Deduce la estructura y asigna las señales.',
+      im=[('s13_h.png', 80)], pide='Deduce la estructura y asigna las señales.',
       pr='benceno monosustituido · OH con D₂O · fragmento CH(OH)–CH₂–CH₃',
       ins='(18 + 2 − 12)/2 = <b>4</b> → benceno',
       sig=[('≈ 1,4', '3H', 't', 'CH₃–'), ('≈ 1,9', '2H', 'm', '–CH₂–'), ('2,8', '1H', 's (se borra con D₂O)', '–OH'),
@@ -43,7 +43,7 @@ E = [
               '1H triplete a 4,95: un CH que ve a un CH₂ y lleva el OH y el fenilo.']),
  dict(t='Aromático con dos O', src='Serie 4 · espectro 11', f='C₈H₈O₂',
       d='100 MHz. IR: 3030, 2820, 2700, 1715, 1610, 1580 cm⁻¹.',
-      im=[('s11.png', 80)], pide='Deduce la estructura. Justifica dónde va el CH₃.',
+      im=[('s11_h.png', 80)], pide='Deduce la estructura. Justifica dónde va el CH₃.',
       pr='para-disustituido · aldehído (RMN + IR) · usar el δ del CH₃ para decidir',
       ins='(16 + 2 − 8)/2 = <b>5</b> → benceno + C=O',
       sig=[('3,6', '3H', 's', '–O–CH₃'), ('7,05', '2H', 'd', 'H orto al OCH₃'), ('7,75', '2H', 'd', 'H orto al CHO'),
@@ -54,7 +54,7 @@ E = [
               'Clave: un CH₃ sobre el anillo saldría a ≈ 2,3; a 3,6 tiene que estar unido a O. Se descarta CH₃–C₆H₄–COOH.']),
  dict(t='Ácido aromático', src='Serie 4 · espectro 22', f='C₈H₈O₂',
       d='IR: 3400–3200 (muy ancha), 3030, 1720, 1610, 1580 cm⁻¹.',
-      im=[('s22.png', 80)], pide='Deduce la estructura y compárala con la del ejercicio 4 (misma fórmula).',
+      im=[('s22_h.png', 80)], pide='Deduce la estructura y compárala con la del ejercicio 4 (misma fórmula).',
       pr='ácido carboxílico (δ 11) · CH₃ sobre el anillo · isómeros con la misma fórmula',
       ins='(16 + 2 − 8)/2 = <b>5</b>',
       sig=[('2,25', '3H', 's', 'CH₃ sobre el anillo'), ('7,25', '2H', 'd', 'H orto al CH₃'), ('8,0', '2H', 'd', 'H orto al COOH'),
@@ -77,7 +77,7 @@ E = [
               'Los δ son lecturas aproximadas del espectro.']),
  dict(t='Dos isómeros con la misma fórmula', src='Serie 4 · espectros 23 y 24', f='C₈H₁₂O₄ (los dos)',
       d='IR (los dos): 1720, 1610, 1580 cm⁻¹. Arriba, el espectro A (23); abajo, el B (24).',
-      im=[('s23.png', 62), ('s24.png', 62)], pide='Deduce las dos estructuras. ¿Qué los diferencia?',
+      im=[('s23_h.png', 62), ('s24_h.png', 62)], pide='Deduce las dos estructuras. ¿Qué los diferencia?',
       pr='simetría (6H t + 4H c) · H vinílicos equivalentes → singulete · cis vs trans',
       ins='(16 + 2 − 12)/2 = <b>3</b> → 2 C=O + 1 C=C',
       sig=[('1,25–1,3', '6H', 't', '2 × CH₃'), ('4,1–4,2', '4H', 'c', '2 × O–CH₂'),
@@ -102,7 +102,7 @@ E = [
               'Se descarta el 2-aminobenzoato de etilo: el NH₂ de anilina se borra rápido y saldría hacia 5,7.']),
  dict(t='Examen final, enero 2021 · Sexta', src='examen 25/01/2021', f='C₉H₈O₃',
       d='Ampliación del ¹H-RMN a 400 MHz (CDCl₃) <b>después de tratar con D₂O</b> de uno de los seis isómeros dibujados.',
-      im=[('e21_iso_c.png', 85), ('e21_rmn.png', 80)],
+      im=[('e21_iso_c.png', 85), ('e21_rmn_h.png', 80)],
       pide='a) ¿Qué efecto tiene el D₂O? b) ¿Qué isómero es? Asigna las señales.',
       pr='meta (triplete + señal estrecha) · J trans · efecto del D₂O',
       ins='(18 + 2 − 8)/2 = <b>6</b>',
@@ -116,7 +116,7 @@ E = [
               'Un solo triplete + una señal estrecha → meta (isómero 3, no el 1).']),
  dict(t='Examen 2.º parcial, diciembre 2023 · Cuarta', src='examen 20/12/2023', f='C₁₃H₁₇O₂Cl',
       d='500 MHz. La <b>hidrólisis</b> del compuesto da C₁₃H₁₈O₃. Abajo, la ampliación de 3,00–1,95 ppm y la señal de 1H a 3,96 ppm.',
-      im=[('e23_full.png', 70), ('e23_amp_c.png', 70), ('e23_sept.png', 55)],
+      im=[('e23_full_h.png', 70), ('e23_amp_c.png', 70), ('e23_sept.png', 55)],
       pide='Determina la estructura.',
       pr='para · isopropilo sobre O (δ del CH) · cadena t + quint + t · cloruro de ácido (dato de la hidrólisis)',
       ins='(26 + 2 − 17 − 1)/2 = <b>5</b> → benceno + C=O',
@@ -182,7 +182,7 @@ html = f'''<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><style>{CS
 <div class="sub">Química Orgánica · seleccionados de la Serie 4 y de los exámenes · ordenados de fácil a difícil · soluciones al final</div>
 <div class="box"><b>Cómo usarlo:</b> haz cada ejercicio sin mirar la solución. Sigue siempre el método: insaturaciones →
 valor de 1 H → fragmentos fáciles → zona aromática → singuletes sueltos → δ para saber a qué va unido cada grupo →
-montar y contar. Los ejercicios 8, 9 y 10 son de examen.</div>
+montar y contar. Los ejercicios 8, 9 y 10 son de examen. Encima de cada señal tienes el n.º de H, como en el examen.</div>
 <h2>Qué cubre cada ejercicio</h2>
 {coverage()}
 <div class="pb"></div><h2>Enunciados</h2>
