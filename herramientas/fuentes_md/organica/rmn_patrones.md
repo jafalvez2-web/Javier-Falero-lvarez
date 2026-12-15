@@ -6,6 +6,39 @@ Todos los patrones están sacados de los **26 espectros resueltos de la Serie 4*
 
 </div>
 
+## ★ Las que NO fallan (con su condición)
+
+<div class="nota" markdown="1">
+
+Si se cumple **todo lo que pone la fila**, puedes darlo por seguro en el examen. Si falta una condición, ya no es segura.
+
+</div>
+
+| Si ves… | Siempre es… | Condición para que sea segura |
+|---|---|---|
+| **3H triplete + 2H cuadruplete** con la misma J | **Etilo CH₃–CH₂–** | Que el CH₂ esté unido a algo **sin H** (O, Cl, C=O, anillo) |
+| **6H doblete + 1H heptuplete** | **Isopropilo (CH₃)₂CH–** | Que el CH esté unido a algo **sin H** |
+| **9H singulete** a ≈ 1–1,3 | **terc-Butilo (CH₃)₃C–** | Ninguna |
+| **5H** a ≈ 7,0–7,4 | **Benceno monosustituido C₆H₅–** | Que la fórmula tenga ≥ 4 insaturaciones |
+| **Dos dobletes de 2H** entre 6,5 y 8 | **Benceno para-disustituido** con dos sustituyentes **distintos** | ≥ 4 insaturaciones |
+| **Desaparece al añadir D₂O** | **H sobre O o N** (OH, NH, COOH) | Ninguna: el D₂O solo cambia esos H |
+| **1H singulete ancho a 10–13** | **–COOH** | Que haya 2 O en la fórmula |
+| **1H a 9,5–10,5** que **no** desaparece con D₂O | **–CHO** (aldehído) | Que **no** haya N (un NH de amida también sale a 9–10, esp. 26) |
+| **Insaturaciones = 0** | **No hay** C=O, C=C, C≡C ni anillos | Ninguna |
+| **Regla n + 1** | N.º de líneas = H vecinos + 1 | Que los vecinos sean todos **equivalentes** entre sí |
+
+<div class="aviso" markdown="1">
+
+⚠️ **Lo que NO es seguro y no debes usar solo:**
+
+- **Los δ de los CH₂ y CH₃ (tabla 2).** Son zonas que **se solapan**: un CH₂–Cl (3,4) y un O–CH₃ (3,3) caen casi en el mismo sitio. Sirven para **decidir entre opciones**, no para identificar a ciegas.
+- **La posición del OH.** Va de 0,5 a 5,5, según el disolvente y la concentración. Confírmalo con D₂O o con el IR.
+- **«Singulete = no tiene vecinos».** Casi siempre es así, pero un singulete también puede ser **vecinos equivalentes** que no se acoplan entre sí (4H s del succinato, 2H s del fumarato).
+- **Zona 6–7.** Ahí pueden salir **H vinílicos o aromáticos**. Las insaturaciones te dicen cuál.
+- **Excepción a los dos dobletes para:** si los dos sustituyentes son **iguales**, los 4H son equivalentes y salen como **un singulete de 4H**. No sale en tu serie (⚠️).
+
+</div>
+
 ## 0. Antes de mirar el espectro: las insaturaciones
 
 <div class="nota" markdown="1">
