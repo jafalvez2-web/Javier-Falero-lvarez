@@ -184,7 +184,7 @@ Vaso 3: 37,5 mmol HCO₃⁻ + 30,0 mmol CO₃²⁻ --[⑤ no reaccionan · ⑥ �
 
 #### 🧪 Vaso 1 · Solo el NaHCO₃
 
-**Primero, míralo en el laboratorio.** A la izquierda, lo que haces con las manos; a la derecha, con una lupa, lo que pasa dentro del agua (que a simple vista no se ve).
+**Primero, míralo en el laboratorio.** A la izquierda, lo que haces con las manos (el bote, la botella, el pH-metro); en el centro, el vaso dibujado en grande con todo lo que hay dentro, y debajo sus datos.
 
 [[IMG img/t10_P10-10_L1.svg 100%]]
 
