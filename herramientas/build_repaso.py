@@ -17,7 +17,9 @@ TITULOS = {7: 'Repaso del Tema 7 · Reacciones químicas', 8: 'Repaso del Tema 8
 def texto_tema(n):
     if n == 7:
         import build_t7_planteamientos as M
-        return M.texto()
+        sys.path.insert(0, os.path.join(H, 'repaso_t7'))
+        import ajustes_extra          # ajustes paso a paso dentro de los ejercicios que los daban hechos
+        return ajustes_extra.aplica(M.texto())
     src = os.path.join(H, 'fuentes_md', f'tema{n}_planteamientos')
     text = '\n\n'.join(open(p, encoding='utf-8').read().strip() for p in sorted(glob.glob(os.path.join(src, '*.md'))))
     if n == 9:
