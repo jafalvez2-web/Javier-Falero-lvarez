@@ -65,6 +65,50 @@ Dos esquemas para saber qué hacer en cada tipo de problema (estequiometría, va
 
 <div class="newpage"></div>
 
+### ¿Cuándo tengo que escribir y ajustar la reacción entera?
+
+<div class="punto" markdown="1">
+
+**Lo que dijo el profesor (clase 1):** «plantéate si lo que está pasando es una reacción: **tienes que escribirla y ajustarla**. Cuando tengas la reacción ajustada, partes de un dato y con factores de conversión…». O sea: **la reacción de la que sacas la proporción, siempre escrita y ajustada.** Lo que cambia de un ejercicio a otro no es *si* se ajusta, sino **cómo** (a ojo o con el ion-electrón) y **cuántas** reacciones hace falta ajustar.
+
+</div>
+
+**Pregúntate esto, en este orden:**
+
+**1. ¿Me piden el camino de un elemento a través de varias reacciones** (precipitas, calcinas, pesas, valoras lo que queda)?
+→ **No ajustas las intermedias.** Solo sigues al elemento («cuántos Mg hay en el Mg₂P₂O₇»). El profesor: *«ni siquiera me hace falta ajustar cada reacción intermedia: me hace falta el camino de conservación»*.
+Ejemplo: R8 (Ca → CaC₂O₄ → oxalato). Ojo: la valoración final con MnO₄⁻ sí va entera (punto 3).
+
+**2. ¿Cambia algún número de oxidación?** Si **NO** → no es redox (neutralización o precipitación).
+→ **Se ajusta a ojo**, contando H⁺ con OH⁻ o los iones del precipitado.
+Ejemplos: R3, R4, R5.
+
+**3. Es redox: ¿la especie que cambia lleva oxígeno** (MnO₄⁻, Cr₂O₇²⁻, IO₃⁻, NO₃⁻, H₂O₂…) **o el enunciado dice «ajusta»?**
+→ **Ion-electrón entero, siempre** (con H₂O y H⁺). El profesor: *«el ajuste de una reacción redox siempre lo vamos a intentar hacer por el método del ion-electrón, salvo reacciones muy, muy, muy simples»*. A ojo te equivocas en la proporción, y la proporción es todo el problema.
+Ejemplos: R2 (pide «ajusta»), R6, R7, R9, R10, R11, R12.
+
+**4. Es redox pero «muy simple»:** un metal que pasa a ion (Fe → Fe²⁺, Al → Al³⁺) con H⁺ → H₂, sin oxígenos por medio.
+→ **Se puede ajustar a ojo**, como hizo el profesor en clase: Al + 3 HCl → AlCl₃ + 3/2 H₂. La carga del ion te da los electrones: el Al³⁺ suelta 3 e⁻, hacen falta 3 H⁺ y salen 3/2 H₂. El ion-electrón que tienes en R1 es para **comprobar**; en el examen no hace falta escribirlo.
+Ejemplo: R1.
+
+**Y lo de pasar a especies neutras** (Na⁺, Cl⁻, K⁺… para que quede «Cl₂ + 2 NaClO₂ → …»):
+
+- **Solo cuando lo piden** (R2: «ajusta usando las especies neutras») ⚠️ o cuando necesitas saber cuánto **ácido** (H₂SO₄, HCl) hay que poner. Para la proporción entre el valorante y lo que valoras **basta la reacción iónica**: los Na⁺, K⁺, SO₄²⁻… no cambian el número de moles.
+
+<div class="punto" markdown="1">
+
+**Regla de bolsillo** ⚠️ (es mía, resume lo de arriba):
+
+- ¿Hay oxígenos que se mueven o te dicen «ajusta»? → **ion-electrón entero**.
+- ¿Es un metal con un ácido, o no es redox? → **a ojo**.
+- ¿Varias reacciones seguidas hasta lo que pesas o valoras? → **solo el camino del elemento**.
+
+Si dudas, haz el ion-electrón: nunca está mal, solo tardas más.
+
+</div>
+
+<div class="newpage"></div>
+
 ## 2 · Los ejercicios (uno de cada tipo)
 
 ### R1 · Tipo 1A: mezcla que reacciona a la vez (P7-1.1)
