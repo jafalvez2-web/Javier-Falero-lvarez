@@ -74,7 +74,22 @@ Las dos son **redox**: el metal da electrones (se oxida) y el H⁺ del HCl los c
 _PASOS_CLO2 = '''
 <p class="ajt">Ajuste de la reacción, paso a paso (desde cero, por el ion-electrón)</p>
 
-Es una **redox**. El Na⁺ es espectador: trabajo con el ion clorito ClO₂⁻ y lo añado al final.
+<div class="punto" markdown="1">
+
+**¿Por qué es una redox?** Porque el **Cl cambia de estado de oxidación**. Hay Cl en tres sitios y cada uno vale distinto:
+
+- Cl₂ (elemento) → **0**
+- ClO₂⁻ (clorito): 2 O = −4 y la carga es −1 → Cl = **+3**
+- ClO₂ (producto, neutro): 2 O = −4 → Cl = **+4**
+- Cl⁻ del NaCl → **−1**
+
+Unos Cl **bajan** (0 → −1: el Cl₂ se **reduce**) y otros **suben** (+3 → +4: el clorito se **oxida**). Si algo sube y algo baja, es redox → se ajusta por el ion-electrón, igual que siempre.
+
+**La trampa:** hay que emparejar bien cada Cl con su producto. El Cl₂ se va al **NaCl** (0 → −1) y el clorito se va al **ClO₂** (+3 → +4): el ClO₂ y el ClO₂⁻ se parecen (mismos átomos, solo cambia la carga), por eso van juntos. Como en el ClO₂⁻ → ClO₂ ya hay 2 O a cada lado, **no hace falta poner H₂O ni H⁺**: los pasos 3 y 4 de la receta se saltan.
+
+</div>
+
+El Na⁺ es espectador: trabajo con el ion clorito ClO₂⁻ y lo añado al final.
 
 *Semirreacción de **reducción**: Cl₂ → Cl⁻*
 
