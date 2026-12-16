@@ -15,6 +15,9 @@ TITULOS = {7: 'Repaso del Tema 7 · Reacciones químicas', 8: 'Repaso del Tema 8
 
 
 def texto_tema(n):
+    if n == 7:
+        import build_t7_planteamientos as M
+        return M.texto()
     src = os.path.join(H, 'fuentes_md', f'tema{n}_planteamientos')
     text = '\n\n'.join(open(p, encoding='utf-8').read().strip() for p in sorted(glob.glob(os.path.join(src, '*.md'))))
     if n == 9:
@@ -33,12 +36,15 @@ def main():
     spec = importlib.util.spec_from_file_location(f'figs_t{n}', os.path.join(d, 'figs.py'))
     figs = importlib.util.module_from_spec(spec); spec.loader.exec_module(figs)
     # dibujos de los planteamientos (las películas de cada problema)
-    lab = importlib.import_module(f'labspecs_t{n}')
+    lab = importlib.import_module(f'labspecs_t{n}') if n != 7 else None
     for k, f in getattr(lab, 'D', {}).items():
         p = os.path.join(H, 'img', f't{n}_{k}.svg')
         if not os.path.exists(p):
             open(p, 'w', encoding='utf-8').write(f())
     es_ec = (lambda x: '→' in x and ('+' in x or 'agua)' in x)) if n == 9 else None
+    if n == 7:
+        import build_t7_planteamientos as M
+        es_ec = M._es_ec
     pdf = os.path.join(os.path.dirname(H), f'tema{n}', 'apuntes', f'Repaso_Tema{n}.pdf')
     RC.construir(os.path.join(d, 'repaso.md'), texto_tema(n), figs.FIGS, f'rep{n}', pdf, TITULOS[n], es_ec)
 

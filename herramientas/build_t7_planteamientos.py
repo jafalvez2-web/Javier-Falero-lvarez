@@ -267,7 +267,8 @@ def teoria_tipos(base):
     return base
 
 
-def main():
+def texto():
+    """El texto completo del Tema 7 ya montado (antes de las cajas de reacción), para el PDF y para el repaso."""
     base = open(BASE, encoding='utf-8').read()
     # dibujos de laboratorio con el estilo nuevo (lab2.py / labspecs7_v2.py)
     import labspecs7_v2
@@ -335,7 +336,11 @@ def main():
     intro = open(os.path.join(SRC, '00_intro.md'), encoding='utf-8').read()
     k = base.index('<div class="newpage"></div>\n\n## 1.')
     base = base[:k] + intro + '\n\n' + base[k:]
+    return base
 
+
+def main():
+    base = texto()
     base = reacciones(base)
     text = re.sub(r'\[\[PLAN\n(.*?)\n\]\]', lambda m: plan_html(m.group(1)), base, flags=re.S)
     text = re.sub(r'^\*\*([①-⑳][^*]*)\*\*(.*)$',
