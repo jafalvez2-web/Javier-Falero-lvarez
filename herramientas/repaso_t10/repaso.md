@@ -30,6 +30,50 @@ Un esquema para saber QUÉ fórmula usar en cada caso (ácido débil, base débi
 
 **Lo más importante de toda la hoja:** casi todos los líos vienen de no mirar **qué queda en el vaso**. El pH no depende de lo que has echado, sino de **lo que hay al final**. Por eso, si hay un fuerte que reacciona, **primero** la tabla de mmol y **después** eliges la caja.
 
+### Cómo se usa el esquema con un enunciado (la lista del vaso)
+
+«Qué queda en el vaso» quiere decir: **haz una lista de las sustancias que hay dentro, con sus mmol, cuando ya ha pasado todo lo que tenía que pasar.** Se hace siempre en 4 pasos:
+
+1. **Apunta lo que echas**, cada cosa con sus mmol (mL · M).
+2. **Rompe las sales y los fuertes** (→) y **tacha los espectadores** (Na⁺, K⁺, Cl⁻): no hacen nada.
+3. **Si hay un fuerte (H₃O⁺ u OH⁻) y un débil, hazlos reaccionar** con la tabla de mmol. Lo que importa es la fila «queda».
+4. **Mira la lista final** (lo que no es 0 ni espectador) y busca la caja que tenga **exactamente eso**.
+
+<div class="punto" markdown="1">
+
+**Ejemplo 1 · «Disolución de NH₄Cl 0,500 M»**
+
+1. Echo: NH₄Cl.
+2. Se rompe: NH₄Cl → NH₄⁺ + Cl⁻. Tacho el Cl⁻.
+3. ¿Hay un fuerte? No.
+4. **Lista del vaso: NH₄⁺** y nada más. El NH₄⁺ es el NH₃ con un H de más: solo puede **dar** H → **ácido débil solo → caja ③** (x = √(Ka·c), con pKa = 14 − 4,74 = 9,26) → pH 4,78.
+
+</div>
+
+<div class="punto" markdown="1">
+
+**Ejemplo 2 · «Mezclo 25,0 mL de KH₂PO₄ 0,320 M con 35,0 mL de K₂HPO₄ 0,291 M»**
+
+1. Echo: 25,0 · 0,320 = 8,00 mmol de KH₂PO₄ y 35,0 · 0,291 = 10,19 mmol de K₂HPO₄.
+2. Se rompen: KH₂PO₄ → K⁺ + H₂PO₄⁻ · K₂HPO₄ → 2 K⁺ + HPO₄²⁻. Tacho el K⁺.
+3. ¿Hay un fuerte? No (son dos sales de la misma pareja: no reaccionan).
+4. **Lista del vaso: 8,00 H₂PO₄⁻ + 10,19 HPO₄²⁻.** Son dos **vecinos** de la fila, los dos en cantidad → **tampón → caja ⑥** con el pKa2: pH = 7,21 + log(10,19/8,00) = 7,31.
+
+</div>
+
+<div class="punto" markdown="1">
+
+**Ejemplo 3 · «100 mL de HNO₂ 0,10 M; se añaden 80 mL de NaOH 0,10 M»**
+
+1. Echo: 100 · 0,10 = 10 mmol de HNO₂ y 80 · 0,10 = 8 mmol de NaOH.
+2. Se rompe: NaOH → Na⁺ + OH⁻. Tacho el Na⁺.
+3. ¿Hay un fuerte? **Sí** (el OH⁻) → tabla: HNO₂ + OH⁻ → NO₂⁻ + H₂O. Antes 10 / 8 / 0 → reacciona −8 / −8 / +8 → **queda 2 / 0 / 8**.
+4. **Lista del vaso: 2 HNO₂ + 8 NO₂⁻** (el OH⁻ ya es 0: se gastó). Ácido + su base, los dos en cantidad → **tampón → caja ⑥**: pH = 3,35 + log(8/2) = 3,95.
+
+**Mismo ejercicio, cambiando solo los mL de NaOH:** con 100 mL la lista sería **10 NO₂⁻** (solo la base → caja ④) y con 105 mL sería **10 NO₂⁻ + 0,5 OH⁻** (sobra el fuerte → caja ⑦). **Los datos cambian la lista, y la lista te dice la caja.**
+
+</div>
+
 [[IMG img/rep_fila.svg 100%]]
 
 <div class="punto" markdown="1">
