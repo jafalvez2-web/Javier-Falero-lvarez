@@ -241,6 +241,22 @@ RESULTADO: **0,33 mg de BaCl₂** (el profesor: 0,3 mg)
 | Reacciona | −0,200 | −0,100 | +0,100 |
 | **Después** | **≈ 0** | **0,100** | **0,100** |
 
+<div class="punto" markdown="1">
+
+**🔍 ¿Por qué al CrO₄²⁻ le resto 0,100 y no 0,200?** Porque en la reacción **no van 1 a 1**: mira los números de delante, **2** Ag⁺ + **1** CrO₄²⁻ → 1 Ag₂CrO₄. Cada «trocito» de sólido Ag₂CrO₄ lleva **dentro 2 Ag y 1 CrO₄** (míralo en la fórmula: Ag**₂**CrO₄).
+
+1. **¿Quién se acaba primero?** Para gastar los 0,200 mmol de CrO₄²⁻ harían falta 2 · 0,200 = 0,400 mmol de Ag⁺, y solo hay 0,200. → **Se acaba el Ag⁺** (es el limitante).
+2. **Gasto todo el Ag⁺:** −0,200 mmol.
+3. **CrO₄²⁻ que se gasta con él:** 2 Ag⁺ por cada CrO₄²⁻ → 0,200 / 2 = **0,100 mmol** (la mitad). Por eso −0,100.
+4. **Sólido que se forma:** 1 Ag₂CrO₄ por cada CrO₄²⁻ → **+0,100 mmol**.
+5. **Queda:** Ag⁺ 0,200 − 0,200 ≈ 0 · CrO₄²⁻ 0,200 − 0,100 = **0,100**.
+
+**Compruebo:** 0,100 mmol de Ag₂CrO₄ llevan dentro 2 · 0,100 = 0,200 mmol de Ag ✔ (todo el que había) y 0,100 de CrO₄ ✔.
+
+**La regla:** en la fila «reacciona», cada número es **x por el número que tiene delante en la reacción** (aquí x = 0,100: Ag⁺ −2x, CrO₄²⁻ −x, sólido +x). Es lo mismo que en la estequiometría del Tema 7.
+
+</div>
+
 **Lo que vamos a hacer:** Cuento mmol y compruebo que precipita (①). Hago la precipitación como un limitante (②). Saco el [CrO₄²⁻] que sobra y, con la Kps, el [Ag⁺] (③). Los espectadores, solo diluidos (④).
 
 [[PLAN
@@ -300,6 +316,18 @@ RESULTADO: **[CrO₄²⁻] = 0,00100 M · [Ag⁺] = 3,3·10⁻⁵ M · [K⁺] = 
 | Reacciona | −0,200 | −0,100 | +0,100 |
 | **Después** | **0,200** | **≈ 0** | **0,100** |
 
+<div class="punto" markdown="1">
+
+**🔍 ¿Por qué al Ag⁺ le resto 0,200 si solo reacciona 0,100 de CrO₄²⁻?** Porque van **2 Ag⁺ por cada CrO₄²⁻** (2 Ag⁺ + 1 CrO₄²⁻ → Ag₂CrO₄: el sólido lleva 2 Ag dentro).
+
+1. **¿Quién se acaba primero?** Para gastar los 0,100 mmol de CrO₄²⁻ hacen falta 2 · 0,100 = 0,200 mmol de Ag⁺, y hay 0,400. → **Se acaba el CrO₄²⁻** (limitante) y sobra Ag⁺.
+2. **CrO₄²⁻:** −0,100 (todo). **Ag⁺:** −2 · 0,100 = **−0,200**. **Sólido:** +0,100.
+3. **Queda:** Ag⁺ 0,400 − 0,200 = **0,200** · CrO₄²⁻ ≈ 0.
+
+**La regla:** en «reacciona», cada uno es **x por su número de delante** (x = 0,100: Ag⁺ −2x, CrO₄²⁻ −x, sólido +x).
+
+</div>
+
 **Lo que vamos a hacer:** Limitante (①): se acaba el CrO₄²⁻. Concentración del Ag⁺ que sobra (②). Kps → CrO₄²⁻ (③).
 
 [[PLAN
@@ -347,6 +375,18 @@ RESULTADO: **[Ag⁺] = 0,0040 M · [CrO₄²⁻] = 6,9·10⁻⁸ M**
 | Antes (mmol) | 2,50 | 2,50 | 0 |
 | Reacciona | −2,50 | −1,25 | +1,25 |
 | **Después** | **≈ 0** | **1,25** | **1,25** |
+
+<div class="punto" markdown="1">
+
+**🔍 ¿Por qué al CrO₄²⁻ le resto 1,25 y no 2,50?** Van **2 Ag⁺ por cada CrO₄²⁻** (2 Ag⁺ + 1 CrO₄²⁻ → Ag₂CrO₄).
+
+1. **¿Quién se acaba primero?** Para gastar 2,50 mmol de CrO₄²⁻ harían falta 2 · 2,50 = 5,00 mmol de Ag⁺, y solo hay 2,50. → **Se acaba el Ag⁺**.
+2. **Ag⁺:** −2,50 (todo). **CrO₄²⁻:** 2,50 / 2 = **−1,25** (la mitad). **Sólido:** +1,25.
+3. **Queda:** CrO₄²⁻ 2,50 − 1,25 = **1,25**.
+
+**La regla:** en «reacciona», cada uno es **x por su número de delante** (x = 1,25: Ag⁺ −2x, CrO₄²⁻ −x, sólido +x).
+
+</div>
 
 **Lo que vamos a hacer:** Limitante (①). Gramos de precipitado (②). CrO₄²⁻ que sobra (③) y Ag⁺ con la Kps (④).
 
