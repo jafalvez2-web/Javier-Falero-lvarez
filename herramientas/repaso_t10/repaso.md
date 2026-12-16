@@ -130,7 +130,13 @@ Un esquema para saber QUÉ fórmula usar en cada caso (ácido débil, base débi
 
 ### R1 · Las sales solas: ácido débil, base débil y anfótero (P10-9 y P10-42 a)
 
-**Enunciado:** calcula el pH de tres disoluciones **distintas** (no se mezclan):
+[[SOL 5:198-279]]
+
+*Vaso 2 sale del apartado a) de este otro examen (P10-42):*
+
+[[SOL 87:423-500]]
+
+**Lo que piden, en limpio:** calcula el pH de tres disoluciones **distintas** (no se mezclan):
 - **Vaso 1:** formiato potásico (HCOOK) 0,250 M. pKa(HCOOH) = 3,74.
 - **Vaso 2:** cloruro de amonio (NH₄Cl) 0,500 M. pKb(NH₃) = 4,74.
 - **Vaso 3:** bicarbonato potásico (KHCO₃) 0,250 M. pKa1(H₂CO₃) = 6,36; pKa2 = 10,33.
@@ -187,7 +193,9 @@ El HCO₃⁻ está en medio de la fila H₂CO₃ —(6,36)— HCO₃⁻ —(10,3
 
 ### R2 · Mezclo dos de la misma pareja: tampón directo (P10-17)
 
-**Enunciado:** se mezclan 25,0 mL de KH₂PO₄ 0,320 M con 35,0 mL de K₂HPO₄ 0,291 M. Calcula el pH y la presión osmótica a 37 °C. Ka2(H₃PO₄) = 6,2·10⁻⁸.
+[[SOL 47:129-357]]
+
+**Lo que piden, en limpio:** se mezclan 25,0 mL de KH₂PO₄ 0,320 M con 35,0 mL de K₂HPO₄ 0,291 M. Calcula el pH y la presión osmótica a 37 °C. Ka2(H₃PO₄) = 6,2·10⁻⁸.
 
 [[IMG img/t10_P10-17_L1.svg 100%]]
 
@@ -215,7 +223,9 @@ $$\text{pH} = \text{p}K_{a2} + \log\dfrac{\text{base}}{\text{ácido}} = 7{,}21 +
 
 ### R3 · Fabrico un tampón echando HCl a una base débil (P10-24)
 
-**Enunciado:** 100 mL de Tris base, (HOCH₂)₃CNH₂, 0,80 M (una base débil, pKb = 5,94). a) pH de partida. b) ¿Cuántos mL de HCl 1,5 M hay que añadir para tener un tampón de pH 8,00?
+[[SOL 186:262-371]]
+
+**Lo que piden, en limpio:** 100 mL de Tris base, (HOCH₂)₃CNH₂, 0,80 M (una base débil, pKb = 5,94). a) pH de partida. b) ¿Cuántos mL de HCl 1,5 M hay que añadir para tener un tampón de pH 8,00?
 
 #### a) La base sola (caja ④)
 
@@ -258,7 +268,9 @@ No sé cuánto HCl echar: lo llamo **y mmol**. Base al principio: 100 · 0,80 = 
 
 ### R4 · Valoración de un ácido débil con NaOH (P10-63)
 
-**Enunciado:** 100 mL de HNO₂ 0,10 M (Ka = 4,5·10⁻⁴, pKa = 3,35) se valoran con NaOH 0,10 M. pH a: a) 0 mL; b) 80 mL; c) la equivalencia; d) 105 mL.
+[[SOL 67:365-449]]
+
+**Lo que piden, en limpio:** 100 mL de HNO₂ 0,10 M (Ka = 4,5·10⁻⁴, pKa = 3,35) se valoran con NaOH 0,10 M. pH a: a) 0 mL; b) 80 mL; c) la equivalencia; d) 105 mL.
 
 [[IMG img/t10_P10-63.svg 100%]]
 
@@ -293,7 +305,9 @@ No sé cuánto HCl echar: lo llamo **y mmol**. Base al principio: 100 · 0,80 = 
 
 ### R5 · Valoración de una especie con varios H (P10-55)
 
-**Enunciado:** 100,0 mL de NaH₂PO₄ 0,210 M se valoran con NaOH 1,00 M. pKa del H₃PO₄: 2,15 / 7,20 / 12,38. pH a: a) 0 mL; b) 10,0 mL; c) 30,0 mL; d) 50,0 mL.
+[[SOL 171:155-273]]
+
+**Lo que piden, en limpio:** 100,0 mL de NaH₂PO₄ 0,210 M se valoran con NaOH 1,00 M. pKa del H₃PO₄: 2,15 / 7,20 / 12,38. pH a: a) 0 mL; b) 10,0 mL; c) 30,0 mL; d) 50,0 mL.
 
 [[IMG img/t10_P10-55.svg 100%]]
 
