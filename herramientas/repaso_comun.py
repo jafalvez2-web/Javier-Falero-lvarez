@@ -82,6 +82,16 @@ def extrae(texto, codigo):
     return '#### ' + m.group(0)[6:] + '\n' + cuerpo.rstrip() + '\n'
 
 
+def ajuste(texto, codigo):
+    """Solo el «Ajuste de la reacción, paso a paso» de un problema de redox del Tema 7."""
+    b = extrae(texto, codigo)
+    i = b.find('<p class="ajt">Ajuste')
+    if i < 0:
+        raise SystemExit(f'{codigo} no tiene ajuste')
+    j = b.find('<p class="tipo">', i)
+    return b[i:j if j > 0 else len(b)].rstrip() + '\n'
+
+
 def construir(md, texto_planteamientos, figs, prefijo, pdf, titulo, es_ec=None):
     import build2, pymupdf
     import build_t7_planteamientos as B
@@ -89,6 +99,7 @@ def construir(md, texto_planteamientos, figs, prefijo, pdf, titulo, es_ec=None):
         open(os.path.join(H, 'img', f'{prefijo}_{k}.svg'), 'w', encoding='utf-8').write(f())
     text = open(md, encoding='utf-8').read()
     text = re.sub(r'^\[\[INCLUIR (\S+)\]\]$', lambda m: extrae(texto_planteamientos, m.group(1)), text, flags=re.M)
+    text = re.sub(r'^\[\[AJUSTE (\S+)\]\]$', lambda m: ajuste(texto_planteamientos, m.group(1)), text, flags=re.M)
     B._es_ec = es_ec or (lambda x: '→' in x and '+' in x and not re.search(r'[a-záéíóúñ]{4,}|=|pK|pH', x))
     text = B.reacciones(text.replace('⇌', '→﻿')).replace('→﻿', '⇌')
     text = re.sub(r'\[\[PLAN\n(.*?)\n\]\]', lambda m: B.plan_html(m.group(1)), text, flags=re.S)
