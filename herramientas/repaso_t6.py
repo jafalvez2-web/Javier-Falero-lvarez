@@ -451,6 +451,373 @@ E(49, 1, 'Apertura de un epóxido', 'Serie 5, n.º 16 (2.ª reacción); diap. 6.
 {img(MEC('bloque5_redox', 'org5_apertura.png'), 430)}
 <p>1) Se protona el O del epóxido. 2) El H₂O ataca por la cara <b>opuesta</b> al C–O. 3) Int. prot. → diol <b>trans</b> (anti). El H₂O puede atacar a cualquiera de los dos C → mezcla racémica del diol trans.</p>''')
 
+# ===================================================================================== TEORÍA (va debajo de cada solución)
+TEO = {}
+TEO[1] = f'''
+<p><b>Resonancia</b> (diap. 6.1-1): cuando una sola estructura de Lewis no basta, la molécula real es un <b>híbrido</b> de varias estructuras resonantes.
+Se dibujan con <b>⟷</b> (no es un equilibrio: la molécula no «salta» de una a otra). Si la carga está deslocalizada, la especie es más estable.</p>
+<p><b>Patrones para encontrarlas</b> (diap. 6–8):</p>
+<ol><li><b>Par libre en posición alílica</b> (par junto a un C=C o C=O): el par baja a formar un π y el π sube a un par.</li>
+<li><b>Carga + alílica</b> (C⁺ junto a un C=C): el π se mueve hacia la carga y la carga salta dos átomos.</li>
+<li><b>Par libre junto a una carga +</b>: el par forma un doble enlace y la carga pasa al átomo que dio el par.</li>
+<li><b>π entre átomos de distinta electronegatividad</b> (C=O, C≡N): el π se va al más electronegativo (C⁺–O⁻).</li>
+<li><b>π conjugados en un ciclo</b> (benceno): los π «giran» por el anillo.</li></ol>
+<p><b>¿Cuál contribuye más?</b> (diap. 9–10): 1) el <b>menor número de cargas</b>; 2) carga + en un átomo electronegativo solo si tiene <b>octeto completo</b>
+(y entonces esa forma es incluso mejor, porque todos tienen octeto); 3) carga − sobre el átomo <b>más electronegativo</b>; 4) evitar cargas opuestas en C contiguos.</p>'''
+TEO[2] = '''
+<p><b>Reglas de la resonancia</b> (diap. 6.1-2 y 3):</p>
+<ol><li><b>Solo se mueven electrones</b> (pares libres y enlaces π). <b>Los átomos no se mueven</b> y los enlaces σ no se rompen.
+Si cambia de sitio un H, son <b>isómeros</b> (tautómeros), no formas resonantes.</li>
+<li><b>No se puede sobrepasar el octeto</b> en C, N, O y F (2.º periodo).</li>
+<li>Sí se puede dejar un átomo con <b>menos</b> de 8 (como un C⁺): «la regla del octeto solo se viola cuando se excede».</li>
+<li>Las formas resonantes también se escriben para especies neutras, y siempre con sus <b>cargas formales</b>.</li></ol>
+<p>Truco: dibuja las dos estructuras una al lado de la otra. Si todos los átomos están en el mismo sitio y solo cambian dobles enlaces y cargas → son resonantes.</p>'''
+TEO[3] = '''
+<p><b>Estabilidad relativa de las formas resonantes</b> (diap. 6.1-9 y 10). Todas son «la misma molécula», pero no pesan igual en el híbrido:</p>
+<ol><li><b>Menos cargas formales</b> = más contribución. La forma neutra casi siempre gana.</li>
+<li>Una <b>carga + en un átomo electronegativo</b> (N⁺, O⁺) solo vale si ese átomo tiene octeto completo.</li>
+<li>La <b>carga − sobre el átomo más electronegativo</b> (O⁻ mejor que N⁻, mejor que C⁻).</li>
+<li><b>Más enlaces covalentes</b> y todos los octetos completos = más estable.</li>
+<li>Evitar cargas opuestas en carbonos contiguos.</li></ol>
+<p>Un buen ejemplo es el <b>enolato</b>: la forma con O⁻ pesa más que la de C⁻, aunque la reactividad a veces la explique el C⁻ (ejercicio 35).</p>'''
+TEO[4] = '''
+<p><b>Efecto mesómero (M)</b> (diap. 6.1-12 y 13): capacidad de un grupo para dar o quitar densidad electrónica <b>a través de los π</b> (por resonancia).</p>
+<ul class="plain"><li><b>+M (ceden un par):</b> grupos unidos por un átomo con <b>pares libres</b>: –X (halógenos), –OH, –OR, –NH₂, –NHR, –NR₂, –NHCOR.</li>
+<li><b>−M (atraen):</b> grupos unidos por un átomo con <b>enlaces múltiples</b>: –CHO, –COR, –COOH, –COOR, –NO₂ (y –C≡N).</li></ul>
+<p>Si en la misma molécula hay un +M y un −M <b>conjugados</b> (a través de C=C o de un anillo en orto/para), la carga va del dador al aceptor
+(«push-pull»). Esa forma pesa mucho en el híbrido (ejercicio 4c y ejercicio 5).</p>'''
+TEO[5] = '''
+<p><b>Anillo con un dador y un aceptor</b>: el +M (NH₂, OH, OR) mete su par en el anillo y pone carga − en <b>orto y para</b>.
+El −M (CHO, NO₂, COR) saca carga del anillo y deja carga + en <b>orto y para</b> respecto a él.</p>
+<p>Si los dos están en <b>para</b> (o en orto), sus efectos se suman: hay una forma en la que el par del N llega hasta el O y queda N⁺=…=C–O⁻.
+En <b>meta</b> no están conjugados y esa forma no existe.</p>
+<p><b>Pasos para dibujarlas en el examen:</b> (1) las dos de Kekulé; (2) el NH₂ empuja su par hacia el anillo (C⁻ en orto, orto y para);
+(3) desde el C⁻ en para, el par va hacia el C=O → O⁻. Pon siempre las <b>cargas formales</b>.</p>'''
+TEO[6] = '''
+<p><b>Patrones 2 y 3</b> (diap. 6.1-7):</p>
+<ul class="plain"><li><b>Carga + alílica / bencílica:</b> el π contiguo se mueve hacia el C⁺ y la carga salta dos átomos. En el <b>bencilo</b> la carga va al CH₂, a orto, orto y para.</li>
+<li><b>Par libre junto a una carga +</b>: el par forma un π y la carga se queda en el átomo que lo dio. Es un <b>movimiento doble</b> (una flecha).</li></ul>
+<p><b>Regla clave:</b> una forma en la que <b>todos</b> los átomos tienen octeto (aunque el N lleve la carga +) es más estable que una en la que un C tiene solo 6 electrones
+(diap. 6.1-10, regla 2). Por eso con el NH₂ en para el catión bencilo se estabiliza muchísimo.
+Es lo mismo que en el ejercicio 21 (el p-metoxibencilo es más estable que el bencilo).</p>'''
+TEO[7] = '''
+<p><b>Patrón 5: π conjugados en un ciclo</b> (diap. 6.1-8). En un anillo con dobles enlaces alternos y una carga, los π se van desplazando por el anillo y la carga
+<b>recorre todos los átomos</b> a los que puede llegar.</p>
+<p>Para un catión: el π adyacente se mueve hacia el C⁺ (flecha del π al enlace C–C⁺) y la carga salta 2 posiciones. Se repite hasta volver al principio.</p>
+<p>Cuando todas las formas son <b>iguales</b>, contribuyen igual y la carga queda repartida por igual: máxima deslocalización = máxima estabilidad.
+⚠️ Extra: el tropilio es aromático (plano, cíclico, 6 e⁻ π = 4n + 2), igual que el benceno.</p>'''
+TEO[8] = '''
+<p><b>Ácidos y bases de Brønsted-Lowry</b> (diap. 6.2-2): el ácido <b>da H⁺</b> y la base lo <b>acepta</b>. Los productos son el ácido conjugado y la base conjugada.
+<b>Lewis</b>: un ácido acepta un par de electrones y una base lo cede.</p>
+<p><b>Flechas curvas</b> (diap. 6.2-3), rojas en tus apuntes:</p>
+<ul class="plain"><li>La flecha de dos cabezas mueve <b>2 electrones</b>; la de una cabeza, 1 electrón (radicales).</li>
+<li>La flecha <b>sale siempre de los electrones</b> (un par libre o un enlace) y <b>llega al átomo</b> que los recibe. Nunca sale de un H ni de una carga +.</li>
+<li>En una <b>transferencia de protón</b> siempre hay <b>dos flechas</b>: (1) el par de la base va al H; (2) el enlace H–A se queda en A.</li></ul>'''
+TEO[9] = '''
+<p><b>pKa</b> (diap. 6.2-4 a 7): pKa = −log Ka. <b>Cuanto menor el pKa, más ácido.</b> Cada unidad de pKa son 10 veces de acidez. Va de −10 a 50.</p>
+<ul class="plain"><li><b>Fuerza de una base:</b> se mira el pKa de su ácido conjugado. Cuanto <b>mayor</b> el pKa del conjugado, más fuerte la base (NH₂⁻ &gt; OH⁻ porque 35 &gt; 15,7).</li>
+<li><b>Posición del equilibrio:</b> va hacia donde se forma <b>el ácido más débil</b> (el de pKa mayor).</li>
+<li>Regla rápida: <b>una base desprotona a todo ácido con pKa menor que el de su propio ácido conjugado.</b></li></ul>
+<p>pKa que conviene saber (aproximados): HCl −7 · RCOOH 4–5 · fenol 10 · H₂O 15,7 · ROH 16–18 · alquino terminal 25 · NH₃ 35 · H₂ 35–40 (NaH) · alcano 50.</p>'''
+TEO[10] = '''
+<p><b>Para comparar acidez, mira la base conjugada</b> (diap. 6.2-8): cuanto <b>más estable</b> es la base conjugada (el anión), más ácido es el compuesto.</p>
+<p>Factores que estabilizan una carga −, por orden de importancia:</p>
+<ol><li><b>Electronegatividad y tamaño</b> del átomo que lleva la carga. En el mismo periodo gana el más electronegativo (O⁻ &gt; N⁻ &gt; C⁻).
+En el mismo grupo gana el más grande (S⁻ &gt; O⁻, por eso H₂S es más ácido que H₂O).</li>
+<li><b>Resonancia</b> (efecto mesómero): si la carga se puede deslocalizar por los π, el anión es más estable (acetato frente a etóxido).
+Opera a través de enlaces <b>π</b>.</li>
+<li><b>Efecto inductivo</b>: grupos electronegativos cercanos tiran de la carga a través de enlaces <b>σ</b> (ejercicio 14).</li></ol>'''
+TEO[11] = '''
+<p><b>Cómo predecir un equilibrio sin tabla de pKa:</b></p>
+<ol><li>Identifica el ácido y la base de cada lado.</li>
+<li>Compara las dos <b>bases</b> (los dos aniones): la más estable (carga en el átomo más electronegativo, con resonancia o con grupos −I) es la base más débil.</li>
+<li>El equilibrio va <b>hacia la base más estable</b>, que es lo mismo que hacia el ácido más débil.</li></ol>
+<p><b>Protón más ácido de una molécula grande:</b> busca el grupo cuyo anión esté mejor estabilizado. Orden habitual:
+<b>COOH</b> &gt; fenol &gt; OH de alcohol ≈ H₂O &gt; NH &gt; C–H.</p>'''
+TEO[12] = '''
+<p><b>Acidez de alcoholes y fenoles</b> (diap. 6.2-17 a 23):</p>
+<ul class="plain"><li>Los alcoholes son ácidos muy débiles (pKa 16–18). Solo las <b>bases muy fuertes</b> forman el alcóxido de forma efectiva: <b>NaH</b> (H⁻, pKa H₂ 35–40), Na, NaNH₂.</li>
+<li>Los −I aumentan la acidez de un alcohol (el CF₃CH₂OH es más ácido que el etanol) y los alquilos (+I) la disminuyen. Influyen la electronegatividad del grupo, cuántos hay y lo cerca que están.</li>
+<li>El <b>fenol</b> (pKa 10) es casi 10⁸ veces más ácido que el ciclohexanol: el fenóxido reparte la carga por el anillo. Con <b>NaOH</b> basta para desprotonarlo.</li></ul>'''
+TEO[13] = '''
+<p><b>Fenoles sustituidos</b> (diap. 6.2-23):</p>
+<ul class="plain"><li>Los grupos que <b>atraen</b> electrones (−M, −I: NO₂, CHO, CN, halógenos) <b>dispersan</b> la carga del fenóxido → <b>más ácido</b>.
+El efecto es máximo en <b>orto y para</b>, porque ahí la carga llega por resonancia hasta el grupo.</li>
+<li>Los <b>dadores</b> (+I: CH₃; +M: OCH₃, NH₂) <b>concentran</b> la carga → <b>menos ácido</b>.</li></ul>
+<p>Ejemplo: 2,4-dinitrofenol, muy ácido (es el desacoplante de la diap. 6.4-47). El p-nitrofenol es más ácido que el m-nitrofenol, porque en meta la carga no llega al NO₂ por resonancia.</p>'''
+TEO[14] = '''
+<p><b>Efecto inductivo (I)</b> (diap. 6.2-11 a 15, 24 y 26): polarización de los enlaces <b>σ</b> por un átomo o grupo electronegativo.</p>
+<ul class="plain"><li><b>−I</b> (atraen): la mayoría. Los grupos con carga + son los más fuertes, luego los polares (NO₂, CN), luego los halógenos (F &gt; Cl &gt; Br &gt; I) y el OH/OR.</li>
+<li><b>+I</b> (ceden): los grupos con carga − (O⁻, COO⁻) y los <b>alquilos</b>. El +I aumenta con la longitud de la cadena y con la ramificación.</li>
+<li>Es <b>aditivo</b>: Cl₃C–COOH (pKa 0,70) &gt; Cl₂CH– (1,25) &gt; ClCH₂– (2,87) &gt; CH₃–COOH (4,75).</li>
+<li><b>Disminuye con la distancia</b>: casi desaparece a 4 enlaces (el 2-bromobutanoico tiene pKa 2,97; el 4-bromobutanoico, 4,71).</li></ul>
+<p>Los ácidos carboxílicos (pKa 4–5) son más ácidos que los alcoholes porque el carboxilato reparte la carga entre <b>dos O equivalentes</b>.</p>'''
+TEO[15] = '''
+<p><b>Cuando actúan varios factores a la vez</b> (diap. 6.2-26), el orden general es:</p>
+<p style="text-align:center"><b>electronegatividad y tamaño del átomo &gt; resonancia &gt; inducción</b></p>
+<p>Así que un COOH (resonancia) gana a un alcohol aunque el alcohol tenga cerca un CCl₃ (solo inductivo).
+En el ejercicio 16 lo verás otra vez: el fenol (resonancia sobre C) gana al cloroalcohol (inducción).</p>'''
+TEO[16] = '''
+<p><b>Esquema para ordenar la acidez de una lista:</b></p>
+<ol><li><b>¿Qué átomo pierde el H?</b> Si es distinto en cada caso (O, N, C), manda la electronegatividad.</li>
+<li><b>¿El anión tiene resonancia?</b> Carboxilato (2 O) &gt; fenóxido (carga en C del anillo) &gt; nada (alcóxido).</li>
+<li><b>Desempata con el inductivo:</b> −I cerca → más ácido; +I (alquilos) → menos.</li></ol>
+<p>Escala para ubicarte: RCOOH ≈ 4–5 · fenol 10 · alcohol 16–18 (con un Cl cerca, ≈ 14–15).</p>'''
+TEO[17] = '''
+<p><b>Basicidad de las aminas</b> (diap. 6.2-27 y 28): el <b>par libre del N</b> es el responsable de que sean básicas y nucleófilas.
+Cuanto más disponible está ese par, más básica es la amina.</p>
+<ul class="plain"><li><b>Aminas alifáticas &gt; NH₃:</b> los alquilos son +I y meten densidad en el N.</li>
+<li><b>Aminas aromáticas (anilina, pKb 9,3) ≪ alifáticas:</b> el par del N se <b>deslocaliza</b> por resonancia en el anillo.</li>
+<li><b>Amidas:</b> casi no son básicas. El par del N se deslocaliza hacia el O del C=O (esto lo usamos en el enlace peptídico).</li>
+<li>Efecto <b>estérico</b> (diap. 6.2-30): los grupos voluminosos estorban y pueden cambiar el orden esperado.</li></ul>'''
+TEO[18] = '''
+<p><b>Anilinas sustituidas</b>: es lo mismo que en los fenoles, pero al revés (aquí queremos el par <b>disponible</b>):</p>
+<ul class="plain"><li><b>Dador (+M/+I) en para u orto</b> (OCH₃, CH₃, NH₂): el anillo ya es rico en electrones y «tira» menos del par del N → <b>más básica</b>.</li>
+<li><b>Aceptor (−M/−I)</b> (NO₂, CN, CHO, halógenos): el par del N se va hacia el aceptor → <b>menos básica</b>. El NO₂ en para es el peor.</li></ul>
+<p>Recuerda: <b>lo que hace más ácido a un fenol hace menos básica a una anilina</b>, y al revés.</p>'''
+TEO[19] = '''
+<p>Este tipo de pregunta junta todo el 6.2. <b>Tabla de memoria</b> (pKa aproximados):</p>
+<table><tr><th>Grupo</th><th>pKa</th><th>Por qué</th></tr>
+<tr><td>R–COOH</td><td>4–5</td><td>carga − en 2 O equivalentes (resonancia)</td></tr>
+<tr><td>Ar–OH (fenol)</td><td>10</td><td>carga − en O, deslocalizada en el anillo</td></tr>
+<tr><td>H₂O</td><td>15,7</td><td>referencia</td></tr>
+<tr><td>R–OH</td><td>16–18</td><td>carga − en O, localizada</td></tr>
+<tr><td>R–C≡C–H</td><td>25</td><td>C sp (más carácter s)</td></tr>
+<tr><td>R–NH₂ / NH₃</td><td>35</td><td>N menos electronegativo que O</td></tr>
+<tr><td>R–H (alcano)</td><td>50</td><td>carga − en C</td></tr></table>
+<p>Ojo: la amina es una <b>base</b> buena, pero un <b>ácido</b> malísimo (ese NH no se suelta).</p>'''
+TEO[20] = '''
+<p><b>Diagrama de energía</b> (diap. 6.3-2 a 8):</p>
+<ul class="plain"><li><b>ΔG = ΔH − TΔS</b>: es más negativo (más favorable) si ΔH &lt; 0 (los enlaces formados son más fuertes que los rotos) y si ΔS &gt; 0. Eso es la <b>termodinámica</b>.</li>
+<li><b>Ea</b> = energía del estado de transición − energía de los reactivos. Siempre es positiva. Cuanto menor es, más rápida la reacción: eso es la <b>cinética</b>.</li>
+<li><b>Estado de transición</b> (‡): máximo de energía, con enlaces a medio romper y a medio formar. No tiene vida media.</li>
+<li><b>Intermedio</b>: mínimo local, especie real pero inestable (carbocatión, carbanión, radical, intermedio tetraédrico…).</li>
+<li><b>Mecanismo</b> = qué enlaces se rompen y se forman, en qué orden, con qué intermedios y estados de transición.</li>
+<li>Un <b>catalizador</b> abre un camino con menor Ea; no cambia ΔG.</li></ul>'''
+TEO[21] = '''
+<p><b>Intermedios</b> (diap. 6.3-9 a 11). Ruptura <b>heterolítica</b> → iones (carbocatión, carbanión); <b>homolítica</b> → radicales.</p>
+<ul class="plain"><li><b>Carbocatión:</b> C sp², <b>plano</b>, con un orbital p <b>vacío</b>. Le faltan electrones.</li>
+<li>Se estabiliza con alquilos por <b>efecto inductivo (+I)</b> y por <b>hiperconjugación</b> (los C–H vecinos «prestan» densidad al orbital p vacío).
+Orden: <b>3.º &gt; 2.º &gt; 1.º &gt; metilo</b>.</li>
+<li><b>Alilo y bencilo</b> se estabilizan además por <b>resonancia</b> (la carga se reparte), que pesa más que la hiperconjugación.</li>
+<li>Dadores por resonancia (OCH₃, NH₂) en orto/para estabilizan el bencilo; los aceptores (NO₂) lo desestabilizan.</li>
+<li><b>Vinilo</b> (C⁺ sobre un C del C=C): muy inestable.</li>
+<li>Los <b>radicales</b> siguen el mismo orden (3.º &gt; 2.º &gt; 1.º; alilo y bencilo por resonancia).</li></ul>'''
+TEO[22] = '''
+<p><b>Por qué la velocidad depende del carbocatión:</b> en una reacción en varios pasos, la velocidad la marca el <b>paso lento</b> (el estado de transición más alto).
+Si el paso lento es <b>formar el carbocatión</b>, todo lo que lo estabilice baja la Ea y acelera la reacción.</p>
+<p>Esto vale para la SN1, la E1 y la adición de HX o H₂O a alquenos (ejercicios 38–40): siempre gana el camino del carbocatión más estable.</p>'''
+TEO[23] = '''
+<p><b>Repaso rápido de lo que pregunta:</b></p>
+<ul class="plain"><li><b>Radicales:</b> mismo orden de estabilidad que los carbocationes (3.º &gt; 2.º &gt; 1.º).</li>
+<li><b>Carbocatión plano</b> → el nucleófilo entra por <b>las dos caras</b> → si el C era un estereocentro, sale <b>racémico</b>.
+Lo mismo pasa en la adición nucleófila al C=O (también plano, diap. 6.4-25).</li>
+<li><b>Hiperconjugación</b> estabiliza los carbocationes alquílicos (3.º, 2.º). <b>Resonancia</b> estabiliza el alilo y el bencilo. No los confundas.</li></ul>'''
+TEO[24] = '''
+<p><b>Nucleófilos y electrófilos</b> (diap. 6.3-12 a 16):</p>
+<ul class="plain"><li><b>Nucleófilo (Nu⁻)</b>: especie <b>rica en electrones</b> que <b>cede un par</b>. Son bases de Lewis. Puede ser aniónico (OH⁻, CN⁻, RO⁻, X⁻) o neutro con par libre (H₂O, NH₃, ROH).
+<b>Un anión es mejor nucleófilo que la molécula neutra</b> (OH⁻ &gt; H₂O). Un C=C o un anillo aromático también son nucleófilos (nube π).</li>
+<li><b>Electrófilo (E⁺)</b>: especie <b>pobre en electrones</b> que <b>acepta un par</b>. Son ácidos de Lewis: cationes (H⁺, carbocationes, Br⁺, NO₂⁺), átomos con octeto incompleto (AlCl₃, BF₃) o C con δ+ (C=O, C–X).</li>
+<li><b>Acidez/basicidad</b> son conceptos <b>termodinámicos</b> (equilibrio); <b>electrofilia/nucleofilia</b>, <b>cinéticos</b> (velocidad).</li></ul>'''
+TEO[25] = '''
+<p><b>Cómo localizar un centro electrófilo:</b></p>
+<ul class="plain"><li>Un C unido a un <b>átomo más electronegativo</b> (O, N, halógeno) queda con <b>δ+</b>.</li>
+<li>En el <b>C=O</b> se ve con la forma resonante C⁺–O⁻ (patrón 4 de la resonancia): el C carbonílico es electrófilo.</li>
+<li>Si además el C lleva otro grupo −I (Cl en un cloruro de ácido), aún es más electrófilo.</li></ul>
+<p><b>Flechas:</b> siempre <b>del nucleófilo al electrófilo</b>. A veces basta una flecha (Br⁻ + carbocatión). Lo normal es que haya dos a la vez:
+el Nu ataca al C y el π del C=O sube al O.</p>'''
+TEO[26] = '''
+<p><b>Qué ataca un nucleófilo y qué no:</b></p>
+<table><tr><th>Grupo</th><th>¿Lo ataca un Nu?</th><th>Tipo de reacción</th></tr>
+<tr><td>C=O de aldehído o cetona</td><td>Sí (C δ+)</td><td>adición nucleófila</td></tr>
+<tr><td>C=O de derivado de ácido (COCl, COOR…)</td><td>Sí</td><td>SNAc</td></tr>
+<tr><td>C–X (halogenuro de alquilo)</td><td>Sí (C δ+, X⁻ sale bien)</td><td>sustitución nucleófila (este año no entra)</td></tr>
+<tr><td>C=C, anillo aromático</td><td><b>No</b>: son nucleófilos</td><td>los atacan los <b>electrófilos</b> (adición electrófila, SEAr)</td></tr></table>'''
+TEO[27] = '''
+<p><b>Tipos de reacciones según la transformación global</b> (diap. 6.3-18 a 20):</p>
+<ul class="plain"><li><b>Sustitución:</b> un átomo o grupo es desplazado por otro (SNAc, SEAr, SN).</li>
+<li><b>Adición:</b> una molécula con enlaces dobles o triples incorpora átomos y forma enlaces sencillos (HBr o H₂O a alquenos, nucleófilos al C=O).</li>
+<li><b>Eliminación:</b> se pierden dos grupos de carbonos vecinos y se forma un doble o triple enlace (lo contrario de la adición).</li>
+<li><b>Condensación:</b> adición + eliminación. Dos moléculas se unen y sale una pequeña, normalmente H₂O (iminas, ésteres, amidas, nucleótidos).</li></ul>
+<p>Según cómo se rompen los enlaces: <b>heterolítica</b> (iones; la mayoría de las del tema) u <b>homolítica</b> (radicales).</p>'''
+TEO[28] = '''
+<p><b>SNAc</b> (diap. 6.4-2 y 3): la dan los <b>ácidos carboxílicos y sus derivados</b>. Se reemplaza Z (OH, Cl, OCOR, OR′, NH₂) por otro nucleófilo.
+El mecanismo es <b>adición nucleófila + eliminación</b>:</p>
+<ol><li>El Nu ataca al C del C=O; el C pasa de sp² a sp³ y el π sube al O → <b>intermedio tetraédrico</b> (O⁻).</li>
+<li>El par del O⁻ baja, se rehace el C=O y <b>sale Z⁻</b>.</li></ol>
+<p><b>Reactividad</b> (diap. 6.4-5): <b>cloruro &gt; anhídrido &gt; éster &gt; amida</b> (&gt; carboxilato). Depende de lo buen grupo saliente que sea Z:
+cuanto más débil es Z⁻ como base, mejor sale (Cl⁻ el mejor; NH₂⁻ el peor).</p>
+<p><b>Interconversión:</b> un derivado más reactivo se convierte fácilmente en uno <b>menos</b> reactivo (solo «hacia abajo»).
+<b>Para subir</b> (ácido → cloruro) hace falta <b>SOCl₂</b> (o PCl₃). Lo remarcó el profesor en el repaso.</p>'''
+TEO[29] = '''
+<p><b>¿Por qué los aldehídos y las cetonas no dan SNAc?</b> (diap. 6.4-3) Forman el mismo intermedio tetraédrico, pero el grupo que tendría que salir es
+<b>H⁻</b> (aldehído) o <b>R⁻</b> (cetona). Son bases fortísimas y <b>no son grupos salientes</b>. Así que el intermedio se protona y se queda como <b>producto de adición</b>.</p>
+<p><b>Regla para el examen:</b> mira qué hay unido al C=O.</p>
+<ul class="plain"><li>Cl, OCOR, OR, NH₂, OH → <b>SNAc</b> (sustitución).</li>
+<li>H o C → <b>adición nucleófila</b>. Con aminas primarias, luego se elimina agua → imina.</li></ul>'''
+TEO[30] = '''
+<p><b>Adición nucleófila al C=O</b> (diap. 6.4-24 a 26):</p>
+<ul class="plain"><li>El C carbonílico es electrófilo por la polarización del C=O. Al atacarlo, pasa de sp² (plano) a sp³ (tetraédrico).</li>
+<li>Como el C=O es plano, el Nu puede atacar por <b>arriba o por abajo</b>: si se forma un estereocentro, sale <b>racémico</b>.</li>
+<li><b>Nucleófilos fuertes</b> (H⁻ del NaBH₄, CN⁻, RO⁻) atacan directamente; después se protona el alcóxido.</li>
+<li><b>Nucleófilos débiles</b> (H₂O, ROH) necesitan <b>catálisis ácida</b>: el H⁺ protona el O del C=O, el C queda con carga + y es mucho más electrófilo.</li></ul>
+<p><b>Lo que hay que escribir en la comparación:</b> los dos tienen intermedio tetraédrico. En la SNAc <b>sale el grupo saliente</b> y se rehace el C=O (sustitución).
+En la adición <b>no sale nada</b> y el O⁻ se protona (adición).</p>'''
+TEO[31] = '''
+<p><b>SNAc con catálisis ácida</b> (diap. 6.4-4): con nucleófilos <b>débiles</b> (agua, alcoholes, fenoles) se añade H⁺.</p>
+<ol><li><b>Protonación del O del C=O</b> → C con carga + (más electrófilo).</li>
+<li>El Nu débil ataca → intermedio tetraédrico.</li>
+<li><b>Int. prot.</b>: el H⁺ pasa del Nu al grupo que va a salir, para que salga como molécula neutra (H₂O, ROH, RCOOH), que es mucho mejor grupo saliente.</li>
+<li>Sale el grupo saliente y se rehace el C=O.</li>
+<li>Se pierde el H⁺: <b>el catalizador se recupera</b>.</li></ol>
+<p>La aspirina (diap. 6.4-7 y 8) acetila la ciclooxigenasa e inhibe la síntesis de prostaglandinas (inflamación y fiebre).</p>'''
+TEO[32] = '''
+<p><b>Mapa de la interconversión</b> (diap. 6.4-5 y 6). El cloruro está arriba del todo y se convierte en todos los demás por SNAc:</p>
+<table><tr><th>Cloruro + …</th><th>da</th><th>sale</th></tr>
+<tr><td>H₂O</td><td>ácido</td><td>HCl</td></tr>
+<tr><td>R′OH</td><td>éster</td><td>HCl</td></tr>
+<tr><td>R′COO⁻</td><td>anhídrido</td><td>Cl⁻</td></tr>
+<tr><td>NH₃ / R′NH₂ (<b>2 eq</b>)</td><td>amida</td><td>NH₄⁺Cl⁻ (la 2.ª amina recoge el HCl)</td></tr>
+<tr><td>enolato (C⁻)</td><td>β-cetoéster</td><td>Cl⁻ (ejercicio 35)</td></tr></table>
+<p>Los anhídridos dan ésteres (con ROH) y amidas (con aminas); los ésteres dan amidas; todo puede acabar en ácido/carboxilato (hidrólisis).
+Para volver arriba: <b>ácido + SOCl₂ (o PCl₃) → cloruro</b>.</p>
+<p>Con cloruros de ácido se construyen moléculas grandes a partir de un ácido y una amina o un alcohol. Es una <b>condensación</b>.</p>'''
+TEO[33] = '''
+<p><b>Lo que se puede hacer partiendo de un ácido carboxílico:</b></p>
+<ul class="plain"><li><b>+ base (NaOH)</b> → carboxilato (ácido-base, inmediato). El carboxilato es el derivado menos reactivo.</li>
+<li><b>+ R′OH / H⁺</b> → éster + H₂O: <b>esterificación de Fischer</b> (SNAc con catálisis ácida, reversible). Es la condensación de la diap. 6.4-10.</li>
+<li><b>+ SOCl₂</b> → cloruro de ácido (para «subir» de reactividad). Desde el cloruro ya puedes llegar a todo.</li>
+<li><b>Reducción</b> → alcohol primario (6.7). ⚠️ El NaBH₄ reduce aldehídos y cetonas pero <b>no</b> ácidos (en la diap. 6.4-40, el pirúvico conserva su COOH).
+Para el ácido hace falta LiAlH₄.</li></ul>
+<p><b>Hidrólisis de ésteres</b> (diap. 6.4-12): en medio ácido es reversible. En medio básico es la <b>saponificación</b>, <b>irreversible</b>,
+porque se forma el carboxilato, que ya no reacciona (así se hacen los jabones con los triglicéridos).</p>'''
+TEO[34] = '''
+<p><b>Amida o imina: depende del sustrato, no del nucleófilo.</b> El profesor lo remarcó en el repaso.</p>
+<table><tr><th></th><th>Cloruro de ácido (o anhídrido, éster)</th><th>Aldehído / cetona</th></tr>
+<tr><td>¿Tiene grupo saliente?</td><td>Sí (Cl⁻)</td><td>No (H⁻ / R⁻)</td></tr>
+<tr><td>Mecanismo con R–NH₂</td><td>SNAc: ataque → tetraédrico → sale Cl⁻ → Int. prot.</td><td>Adición → carbinolamina → se pierde H₂O</td></tr>
+<tr><td>Producto</td><td><b>amida</b> R–CO–NHR′ (el C=O se conserva)</td><td><b>imina</b> R₂C=NR′ (el O se va como H₂O)</td></tr>
+<tr><td>Subproducto</td><td>HCl (recogido por la 2.ª amina)</td><td>H₂O</td></tr></table>
+<p>Por eso hacen falta <b>2 equivalentes</b> de amina con el cloruro: el HCl protonaría la amina, que dejaría de ser nucleófila.</p>'''
+TEO[35] = '''
+<p><b>Enolatos</b> (repaso del profesor, ⚠️ no está en las diapositivas):</p>
+<ul class="plain"><li>Los <b>H en α</b> (en el C pegado al C=O) son algo ácidos (pKa ≈ 20–25): el anión se estabiliza por resonancia con el C=O (C⁻ ↔ O⁻). Es el <b>enolato</b>.</li>
+<li>Una base lo forma. El <b>C⁻ del enolato es un nucleófilo de carbono</b>: puede atacar a otro C=O y formar un enlace <b>C–C</b>.</li>
+<li><b>Enolato + cloruro de ácido</b> → SNAc (sale Cl⁻) → β-cetoéster o β-dicetona. Es lo que hizo el profesor en el 18 a.</li>
+<li><b>Autocondensación (Claisen):</b> en medio básico (EtO⁻/EtOH) y sin cloruro, el enolato ataca a <b>otra molécula del mismo éster</b> y sale EtO⁻. También es una SNAc.</li>
+<li><b>Aldólica:</b> si el enolato ataca a un <b>aldehído o cetona</b>, no hay grupo saliente → adición → β-hidroxicarbonilo (final 2021, C5: B).</li></ul>
+<p><b>Cómo identificarlo:</b> el producto tiene <b>dos C=O separados por un CH₂</b> (1,3-dicarbonilo) o un C=O y un OH en β → enolato.</p>'''
+TEO[36] = '''
+<p><b>Selectividad: cuando el nucleófilo tiene dos grupos que pueden atacar</b> (repaso del profesor, con la aspirina y el paracetamol de la diap. 6.4-7):</p>
+<ul class="plain"><li><b>NH₂ frente a OH → ataca el N.</b> El N es <b>menos electronegativo</b> que el O, retiene peor su par y lo cede antes: es mejor nucleófilo.
+Por eso el p-aminofenol da la amida (paracetamol) y no el éster.</li>
+<li><b>OH de fenol frente a OH de COOH → ataca el fenol.</b> Los pares del O del COOH están <b>deslocalizados por resonancia</b> con su propio C=O
+y no están disponibles. Por eso el ácido salicílico da la aspirina (acetila el OH fenólico).</li></ul>
+<p><b>Anhídrido + Nu:</b> SNAc normal en la que el grupo saliente es un <b>carboxilato</b> (acetato). Sale ácido acético como subproducto.</p>'''
+TEO[37] = '''
+<p><b>Hidrólisis = SNAc con agua</b> (diap. 6.4-12 a 15). Todo derivado de ácido, con H₂O (y H⁺ o OH⁻), vuelve a su ácido (o carboxilato):</p>
+<ul class="plain"><li><b>Cloruro y anhídrido:</b> se hidrolizan con facilidad, incluso solo con agua. Un anhídrido mixto da <b>dos ácidos distintos</b>.</li>
+<li><b>Éster:</b> en ácido, reversible; en base (<b>saponificación</b>), irreversible → carboxilato + alcohol.</li>
+<li><b>Amida:</b> la más difícil. Hacen falta ácido o base fuertes y calor; da ácido + amina (o NH₄⁺).
+Las <b>β-lactamas</b> (penicilina) son amidas cíclicas tensas, más reactivas de lo normal (acilan a la transpeptidasa).</li></ul>
+<p><b>Para «deshacer» una hidrólisis</b> mentalmente: junta los dos productos por el C=O y quita H₂O.</p>'''
+TEO[38] = '''
+<p><b>Adición electrófila de HX a alquenos</b> (diap. 6.4-16 a 20):</p>
+<ol><li>El <b>C=C</b> (nucleófilo, nube π) ataca al <b>H</b> del H–Br y el par del enlace H–Br se va al Br → <b>carbocatión</b> + Br⁻.</li>
+<li>El <b>Br⁻</b> ataca al carbocatión.</li></ol>
+<p><b>Markovnikov:</b> el H⁺ se une al C del doble enlace <b>con más H</b>, porque así se forma el carbocatión <b>más sustituido (más estable)</b>. Igual con HCl y HI.</p>
+<p><b>Transposiciones</b> (⚠️ no en diapositivas, pero salió en el examen): si un H (o un CH₃) del C vecino puede saltar con su par al C⁺
+y así pasar de un carbocatión 2.º a uno 3.º, lo hace (desplazamiento 1,2 de hidruro). El producto mayoritario sale del carbocatión transpuesto.</p>'''
+TEO[39] = '''
+<p><b>Vocabulario que suelen preguntar:</b></p>
+<ul class="plain"><li><b>Regioselectiva:</b> de varios sitios posibles, reacciona preferentemente en uno, y sale un isómero constitucional mayoritario. La adición de HX y de H₂O a alquenos lo es (Markovnikov).</li>
+<li><b>Estereoselectiva:</b> sale preferentemente un estereoisómero.</li>
+<li><b>Estereoespecífica:</b> cada estereoisómero del reactivo da un estereoisómero concreto del producto (la apertura anti del epóxido, ejercicio 49).</li></ul>
+<p>En la adición a un alqueno <b>simétrico</b> (but-2-eno) no hay regioselectividad posible: los dos C son iguales.</p>'''
+TEO[40] = '''
+<p><b>Hidratación de alquenos</b> (diap. 6.4-21 a 23): alqueno + H₂O con catálisis ácida (H₂SO₄ diluido / H₃O⁺) → alcohol.
+El profesor dijo que en el examen puede pedir <b>el mecanismo, los dos productos y cuál es el mayoritario</b>.</p>
+<ol><li><b>Protonación:</b> el π ataca al H del H₃O⁺ → carbocatión (el más estable, Markovnikov) + H₂O.</li>
+<li><b>Ataque del H₂O</b> (nucleófilo) al C⁺ → alcohol protonado (oxonio, R–OH₂⁺).</li>
+<li><b>Int. prot.:</b> otra molécula de H₂O quita el H⁺ → alcohol + H₃O⁺ (se recupera el catalizador).</li></ol>
+<p><b>Productos:</b> mayoritario = alcohol del carbocatión más sustituido; minoritario = el del menos sustituido.</p>
+<p><b>Es reversible:</b> la reacción inversa es la <b>deshidratación</b> de alcoholes (H₂SO₄ concentrado y calor). Por Le Châtelier: con mucha agua se forma el alcohol;
+si se retira el agua (o se destila el alqueno), se forma el alqueno.</p>'''
+TEO[41] = '''
+<p><b>Adición de nucleófilos oxigenados al C=O</b> (diap. 6.4-27 y 28):</p>
+<ul class="plain"><li><b>Hidratación</b> (aldehído o cetona + H₂O) → <b>hidrato</b> (gem-diol). Es reversible y casi siempre está desplazada hacia el carbonilo.</li>
+<li><b>+ 1 ROH</b> → <b>hemiacetal</b> (un OH y un OR en el mismo C).</li>
+<li><b>+ 2 ROH (exceso) / H⁺</b> → <b>acetal</b> (dos OR en el mismo C) + H₂O. Con un <b>diol</b>, el acetal es <b>cíclico</b>.</li></ul>
+<p><b>Mecanismo del acetal en 2 partes:</b> (1) protonar el C=O → ataca el ROH → Int. prot. → hemiacetal; (2) protonar el OH → sale H₂O →
+<b>catión estabilizado por resonancia</b> con el O vecino → ataca el 2.º ROH → −H⁺.</p>
+<p>Los acetales son estables en medio básico y se hidrolizan con H₃O⁺. En la naturaleza los rompen las <b>glicosidasas</b>.</p>'''
+TEO[42] = '''
+<p><b>Hemiacetales cíclicos: monosacáridos</b> (diap. 6.4-29 a 31):</p>
+<ul class="plain"><li>Si una molécula tiene un C=O y un OH a la distancia adecuada, forma un <b>hemiacetal cíclico</b> estable. Los anillos de <b>6</b> (piranosa) y de <b>5</b> (furanosa) no tienen tensión.</li>
+<li>En la <b>glucosa</b> el OH del <b>C5</b> ataca al <b>C1</b>. En agua ni siquiera hace falta catálisis ácida (el agua hace de ácido y de base).</li>
+<li>Se forman <b>dos hemiacetales diastereoisómeros</b>: los <b>anómeros α y β</b> (C1 = carbono anomérico). Se interconvierten por la forma abierta (<b>mutarrotación</b>).
+En la glucosa el β es más abundante (OH ecuatorial).</li>
+<li>Algunos azúcares (fructosa, ribosa) forman anillos de 5 (furanosas).</li></ul>
+<p><b>Glicósido = acetal</b> del azúcar: hemiacetal + ROH / H⁺ (diap. 7-13 y 14; mecanismo como el acetal del ejercicio 41).
+<b>Aglicón</b> = el R (la parte que no es azúcar). Si el ROH es otro azúcar, sale un disacárido.</p>'''
+TEO[43] = '''
+<p><b>Disacáridos: acetales estables en la naturaleza</b> (diap. 6.4-32):</p>
+<ul class="plain"><li>Dos monosacáridos unidos por una <b>función acetal</b>: el C1 (anomérico) de uno se une por un O a un OH del otro (normalmente el C4): <b>enlace glicosídico 1→4</b>.</li>
+<li><b>α o β</b>: lo decide la orientación del enlace en el C1 del primer azúcar. En silla: <b>axial (abajo) = α</b>; <b>ecuatorial = β</b>. En Haworth: <b>abajo = α</b>; <b>arriba = β</b>.</li>
+<li>El azúcar que pone su C1 en el enlace es un <b>acetal</b>. El otro conserva su C1 con OH libre: es un <b>hemiacetal</b> → mutarrota y es <b>reductor</b>.</li></ul>
+<p>Los rompen las <b>glicosidasas</b> (por ejemplo, la β-galactosidasa hidroliza la lactosa). A la diapositiva (¿qué enzima hidroliza la sacarosa?) se responde: la sacarasa (invertasa).
+⚠️ El nombre de esa enzima no está en la diapositiva.</p>'''
+TEO[44] = '''
+<p><b>Los cuatro disacáridos que hay que conocer</b> (diap. 6.4-32 y 7-16/17):</p>
+<table><tr><th>Disacárido</th><th>Unidades</th><th>Enlace</th><th>¿Reductor?</th></tr>
+<tr><td>Maltosa</td><td>Glc + Glc</td><td>α(1→4)</td><td>sí</td></tr>
+<tr><td>Celobiosa</td><td>Glc + Glc</td><td>β(1→4)</td><td>sí</td></tr>
+<tr><td>Lactosa</td><td>Gal + Glc</td><td>β(1→4)</td><td>sí</td></tr>
+<tr><td>Sacarosa</td><td>Glc + Fru</td><td>α1–β2 (los dos C anoméricos)</td><td><b>no</b>: no queda ningún hemiacetal</td></tr></table>
+<p><b>Cómo se reconoce la galactosa:</b> es igual que la glucosa salvo el OH del <b>C4</b>. En Haworth, el de la glucosa va abajo y el de la galactosa arriba;
+en silla, el de la galactosa es axial.</p>'''
+TEO[45] = '''
+<p><b>Formación de iminas</b> (diap. 6.4-33 a 36): aldehído o cetona + <b>amina primaria</b> (R–NH₂) → <b>imina</b> (C=N–R) + H₂O, en medio ligeramente ácido.</p>
+<ol><li>El N (nucleófilo) ataca al C=O → intermedio tetraédrico (O⁻ y N⁺H₂).</li>
+<li><b>Int. prot.</b> → <b>carbinolamina</b> (C con OH y NHR).</li>
+<li>Se <b>protona el OH</b> y sale H₂O (buen grupo saliente) → ion <b>iminio</b> (C=N⁺HR).</li>
+<li>Se pierde el H⁺ del N → <b>imina</b>.</li></ol>
+<p>Es una <b>condensación</b> (adición + eliminación de H₂O). Biología: el retinal forma una imina con la opsina (rodopsina), clave en la visión.
+Las opciones A (amina) y C (aminal) del test son trampas.</p>'''
+TEO[46] = '''
+<p><b>pH de la formación de iminas</b> (diap. 6.4-33): «el pH solo debe ser <b>ligeramente ácido</b> para evitar la protonación de la amina».</p>
+<ul class="plain"><li><b>Hace falta algo de H⁺</b> para protonar el OH de la carbinolamina: el OH⁻ sale muy mal y el H₂O sale bien.</li>
+<li><b>Demasiado H⁺</b>: la amina (base) se protona → R–NH₃⁺ ya <b>no tiene par libre</b> → no es nucleófila → no ataca al C=O → la reacción se para.</li>
+<li>Óptimo: pH ≈ 4–5 (⚠️ el número no está en la diapositiva).</li></ul>
+<p>Con <b>aminas secundarias</b> no se puede perder el H del N final y se forma otro producto (enamina). Con aminas primarias, siempre imina.</p>'''
+TEO[47] = '''
+<p><b>Sustitución electrófila aromática (SEAr)</b> (diap. 6.4-37 y 38): el benceno es un <b>nucleófilo</b> (nube π) que ataca a un <b>electrófilo fuerte</b> (E⁺).
+Hace falta un ácido de Lewis (AlCl₃, FeBr₃) o H₂SO₄ para generar ese E⁺.</p>
+<table><tr><th>Reactivos</th><th>E⁺</th><th>Producto</th></tr>
+<tr><td>Br₂ / AlBr₃ (FeBr₃)</td><td>Br⁺</td><td>bromobenceno</td></tr>
+<tr><td>Cl₂ / AlCl₃</td><td>Cl⁺</td><td>clorobenceno</td></tr>
+<tr><td>HNO₃ / H₂SO₄</td><td>NO₂⁺</td><td>nitrobenceno</td></tr>
+<tr><td>H₂SO₄ fumante</td><td>SO₃</td><td>ácido bencenosulfónico</td></tr>
+<tr><td>CH₃Cl / AlCl₃ (alquilación de Friedel-Crafts)</td><td>CH₃⁺</td><td>tolueno</td></tr>
+<tr><td>RCOCl / AlCl₃ (acilación de Friedel-Crafts)</td><td>R–C≡O⁺ (acilio)</td><td>cetona aromática</td></tr></table>
+<p><b>Mecanismo, siempre igual:</b> (0) se genera el E⁺: el AlCl₃ arranca el Cl⁻ → AlCl₄⁻ + E⁺ (lo que en clase el profesor escribió como «R⁺»);
+(1) el anillo ataca al E⁺ → <b>complejo σ (ion arenio)</b>, carga + en orto, orto y para (3 formas); (2) una base (AlCl₄⁻) quita el H⁺ del C que lleva E
+→ <b>se recupera la aromaticidad</b>. Por eso es <b>sustitución</b> y no adición.</p>'''
+TEO[48] = '''
+<p><b>Oxidación y reducción en orgánica</b> (diap. 6.4-39 a 43): alcoholes, aldehídos/cetonas y ácidos se interconvierten por redox.</p>
+<ul class="plain"><li><b>Oxidar</b> un C = más enlaces C–O (o C–X), menos enlaces C–H. <b>Reducir</b> = al revés.</li>
+<li>Alcohol 1.º → aldehído → ácido (oxidaciones). Alcohol 2.º → cetona. El alcohol 3.º no se oxida.</li>
+<li>Número de oxidación del C: H = +1, O = −2, y los enlaces C–C no cuentan.</li>
+<li><b>En el laboratorio</b> se reduce con <b>NaBH₄</b> (cede H⁻ al C=O; luego se protona el alcóxido) → alcohol <b>racémico</b>.</li>
+<li><b>En el organismo</b> lo hace el <b>NADH</b> (y oxida el NAD⁺) con enzimas → reacción <b>enantioselectiva</b> (piruvato → S-lactato).</li>
+<li>Para la espontaneidad: ΔG°′ = −nFΔE°′ (ej.: acetaldehído + NADH → etanol, ΔE°′ = +0,123 V, ΔG°′ = −23,7 kJ/mol).</li></ul>'''
+TEO[49] = '''
+<p><b>Oxidación de alquenos: epoxidación y apertura</b> (diap. 6.4-44):</p>
+<ul class="plain"><li>Alqueno + <b>peroxiácido (MCPBA)</b> → <b>epóxido</b> (éter cíclico de 3 átomos, muy tenso). Es una oxidación.</li>
+<li>Apertura en <b>medio ácido</b>: (1) se protona el O; (2) el H₂O ataca al C <b>por la cara opuesta</b> al O (anti); (3) Int. prot. → <b>diol trans</b>.</li>
+<li>Es <b>estereoespecífica</b>. Como el agua puede atacar a cualquiera de los dos C, sale la <b>mezcla racémica</b> del diol trans.</li>
+<li>Biología: la epoxidación del escualeno es clave en la biosíntesis del colesterol (oxidación enzimática).</li></ul>'''
+
 # ===================================================================================== HTML
 TOP3 = [n for n, st, *_ in EJ if st == 3]
 
@@ -467,6 +834,9 @@ img.mec {{ display: block; margin: 1mm 0 2mm; width: 100%; height: auto; }}
 .sol {{ border-left: 3px solid {ACC}; background: #f7f9f9; padding: 2mm 4mm 1mm; }}
 .sol > .lab {{ font-weight: 700; color: {ACC}; font-size: 8.6pt; letter-spacing: .5px; margin-bottom: 1mm; }}
 .sol p {{ margin: 1mm 0 2mm; }}
+.teo {{ border-left: 3px solid #b5852a; background: #fbf8f1; padding: 2mm 4mm 1mm; margin-top: 2mm; }}
+.teo > .lab {{ font-weight: 700; color: #8a6420; font-size: 8.6pt; letter-spacing: .5px; margin-bottom: 1mm; }}
+.teo p {{ margin: 1mm 0 2mm; }} .teo table {{ font-size: 8.6pt; }}
 .row {{ display: flex; align-items: center; gap: 1.5mm; flex-wrap: wrap; margin: 1mm 0 0; break-inside: avoid; }}
 .row svg {{ display: block; }} .op {{ font-size: 10.5pt; }}
 .cap {{ color: #444; font-size: 8.4pt; margin: 0 0 2.5mm; }}
@@ -480,16 +850,17 @@ for n, st, title, src, enun, sol in EJ:
     parts.append(f'''<div class="ej"><div class="ejh"><span class="num">{n}</span><span class="st{st}">{STAR[st]}</span>
 <span class="tit">{title}</span><span class="src">{src}</span></div>
 <div class="enun">{enun}</div>
-<div class="sol"><div class="lab">SOLUCIÓN</div>{sol}</div></div>''')
+<div class="sol"><div class="lab">SOLUCIÓN</div>{sol}</div>
+<div class="teo"><div class="lab">TEORÍA PARA REPASAR</div>{TEO.get(n, '')}</div></div>''')
 
 html = f'''<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><style>{CSS2}</style></head><body>
-<h1>Tema 6 · Todos los ejercicios resueltos</h1>
+<h1>Tema 6 · Todos los ejercicios resueltos, con su teoría</h1>
 <div class="sub">Química Orgánica · repaso del 2.º parcial · en el orden de las diapositivas (6.1 → 6.4) · Serie 5, diapositivas y exámenes 2021–2023</div>
 <div class="box"><b>Cómo usarlo si solo tienes un día:</b><br>
 <span class="st3">★★★</span> <b>Hazlos tú</b> (tapa la solución): son tipo examen o ya han caído. Son {len(TOP3)}: {', '.join(map(str, TOP3))}.<br>
 <span class="st2">★★</span> Intenta pensar la respuesta en 1 minuto y lee la solución.<br>
 <span class="st1">★</span> Solo léelos.<br>
-⚠️ = no está en las diapositivas, o es interpretación mía.</div>
+⚠️ = no está en las diapositivas, o es interpretación mía.<br>Cada ejercicio tiene 3 partes: <b>enunciado</b> → <b>solución</b> (verde) → <b>teoría para repasar</b> (marrón), con lo de las diapositivas y lo que dijo el profesor en el repaso.</div>
 {table(['Bloque', 'Ejercicios', '★★★'], [
     ['6.1 Resonancia', '1–7', '5, 6, 7'],
     ['6.2 Ácido-base', '8–19', '9, 13, 16, 19'],
