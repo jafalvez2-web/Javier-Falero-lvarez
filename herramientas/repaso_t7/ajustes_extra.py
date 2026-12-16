@@ -218,7 +218,7 @@ _PASOS_ZN = '''
 
 EXTRA = {
     'P7-1.1': ('- **Al + 3 HCl → AlCl₃ + 3/2 H₂** → 1 mol de Al da **3/2 mol de H₂**', _PASOS_FE_AL),
-    'P7-1.3': ('**Cl₂ + 2 NaClO₂ → 2 ClO₂ + 2 NaCl**', _PASOS_CLO2),
+    # P7-1.3: su ajuste ya va en los Planteamientos (fuentes_md/tema7_planteamientos/64_ajustes_ap1.md)
     'P7-3.1': ('- **H₂SO₄ + 2 NaOH → Na₂SO₄ + 2 H₂O**', _PASOS_31),
     'P7-3.4': ('**Reacciones:** **CaCO₃ + 2 HCl → CaCl₂ + H₂O + CO₂** · **Ba(OH)₂ + 2 HCl → BaCl₂ + 2 H₂O** (2 OH⁻ → gasta 2 HCl)', _PASOS_34),
     'P7-4.6': ('**Datos:** 0,8870 g de mezcla NaCl + CaCl₂ → 2,210 g de AgCl. **Me piden:** % de cada uno.', _PASOS_46),

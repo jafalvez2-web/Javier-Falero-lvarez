@@ -277,8 +277,9 @@ def texto():
         open(os.path.join(H, 'img', fn), 'w', encoding='utf-8').write(s)
     base = base.replace('img/lab7_', 'img/lab7v2_')
     new_txt = '\n\n'.join(open(f, encoding='utf-8').read()
-                          for f in sorted(glob.glob(os.path.join(SRC, '*.md'))) if not f.endswith(('00_intro.md', '05_explica.md', '62_ajustes.md', '63_redox_cero.md', '70_teoria_tipos.md')))
+                          for f in sorted(glob.glob(os.path.join(SRC, '*.md'))) if not f.endswith(('00_intro.md', '05_explica.md', '62_ajustes.md', '63_redox_cero.md', '64_ajustes_ap1.md', '70_teoria_tipos.md')))
     aj = dict(re.findall(r'^@@ (.+?)\n(.+?)(?=\n@@ |\Z)', open(os.path.join(SRC, '62_ajustes.md'), encoding='utf-8').read(), flags=re.M | re.S))
+    aj.update(re.findall(r'^@@ (.+?)\n(.+?)(?=\n@@ |\Z)', open(os.path.join(SRC, '64_ajustes_ap1.md'), encoding='utf-8').read(), flags=re.M | re.S))
     exp = dict(re.findall(r'^@@ (.+?)\n(.+?)(?=\n\n@@ |\Z)', open(os.path.join(SRC, '05_explica.md'), encoding='utf-8').read(), flags=re.M | re.S))
     nf = fichas(new_txt)
     hechas = []
@@ -298,6 +299,7 @@ def texto():
         plan, res = parts
         if code in aj:   # redox: fuera la reacción «dada»; dentro el ajuste desde cero
             pre = limpia_reaccion(pre)
+            pre = '\n'.join(l for l in pre.split('\n') if not (re.fullmatch(r'\*\*[^*]+→[^*]+\*\*', l.strip()) and l.strip() in aj[code]))
             tail = '\n'.join(l for l in tail.split('\n') if not l.startswith('**Neutra'))
             bloque = aj[code].strip().replace('\n#### ', '\n###### ')
             if bloque.startswith('#### '):
