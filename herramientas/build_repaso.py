@@ -1,6 +1,6 @@
 """Repaso de un tema (esquema de tipos + ejercicios que cubren todos los tipos + resumen).
 
-Uso: python herramientas/build_repaso.py 9      (también 8, 11, 7)
+Uso: python herramientas/build_repaso.py 9      (también 7, 8, 10, 11; el 10 sale como Repaso_acido_base.pdf)
 Fuente: herramientas/repaso_tN/repaso.md + figs.py · los ejercicios se copian de los
 Planteamientos del tema con [[INCLUIR P9-1]] (ver repaso_comun.py).
 Salida: temaN/apuntes/Repaso_TemaN.pdf
@@ -11,7 +11,7 @@ sys.path.insert(0, H)
 import repaso_comun as RC
 
 TITULOS = {7: 'Repaso del Tema 7 · Reacciones químicas', 8: 'Repaso del Tema 8 · Disoluciones',
-           9: 'Repaso del Tema 9 · Equilibrio químico', 11: 'Repaso del Tema 11 · Solubilidad'}
+           9: 'Repaso del Tema 9 · Equilibrio químico', 10: 'Repaso de ácido-base', 11: 'Repaso del Tema 11 · Solubilidad'}
 
 
 def texto_tema(n):
@@ -47,8 +47,8 @@ def main():
     if n == 7:
         import build_t7_planteamientos as M
         es_ec = M._es_ec
-    pdf = os.path.join(os.path.dirname(H), f'tema{n}', 'apuntes', f'Repaso_Tema{n}.pdf')
-    RC.construir(os.path.join(d, 'repaso.md'), texto_tema(n), figs.FIGS, f'rep{n}', pdf, TITULOS[n], es_ec)
+    pdf = os.path.join(os.path.dirname(H), f'tema{n}', 'apuntes', 'Repaso_acido_base.pdf' if n == 10 else f'Repaso_Tema{n}.pdf')
+    RC.construir(os.path.join(d, 'repaso.md'), texto_tema(n), figs.FIGS, 'rep' if n == 10 else f'rep{n}', pdf, TITULOS[n], es_ec)
 
 
 if __name__ == '__main__':

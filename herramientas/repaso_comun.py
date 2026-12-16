@@ -76,9 +76,10 @@ def extrae(texto, codigo):
     if not m:
         raise SystemExit(f'No encuentro {codigo}')
     resto = texto[m.end():]
-    f = re.search(r'^(##### |#### |## |<div class="preg-aviso|<div class="newpage)', resto, flags=re.M)
+    f = re.search(r'^(##### |#### (?!🧪)|## |### (?:Lo que cae|La teoría que necesitas|La historia|Antes de los problemas|Problemas de examen)|<div class="preg-aviso|<div class="newpage)', resto, flags=re.M)
     cuerpo = resto[:f.start() if f else len(resto)]
     cuerpo = re.sub(r'^### ', '##### ', cuerpo, flags=re.M)
+    cuerpo = re.sub(r'^#### 🧪', '##### 🧪', cuerpo, flags=re.M)   # momentos del Tema 10 (dentro del problema)
     return '#### ' + m.group(0)[6:] + '\n' + cuerpo.rstrip() + '\n'
 
 
