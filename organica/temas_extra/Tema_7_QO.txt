@@ -1,0 +1,588 @@
+
+=== p1
+1
+1. Definición de polímero
+2. Clasificaciones y tipos de polímeros
+3. Niveles estructurales en polímeros de interés biológico:
+3.1. Polisacáridos
+3.2. Ácidos nucleicos
+3.3. Proteínas
+TEMA 7. INTRODUCCIÓN GENERAL A 
+POLÍMEROS
+
+=== p2
+2
+1. Definición de polímero o macromolécula
+Un polímero es una molécula de masa molecular elevada que está formada por 
+muchas unidades más pequeñas (monómeros) que se van repitiendo, enlazándose 
+unas a otras.
+Al contrario que las moléculas orgánicas pequeñas, que son interesantes por 
+sus propiedades químicas, los polímeros son interesantes por sus 
+propiedades físicas.
+Envases y embalajes (bolsas, botellas), 
+Textiles (ropa, alfombras), 
+Automoción (piezas, tapicería) 
+Construcción (tuberías, aislamiento), 
+Medicina (prótesis, envases estériles), 
+Electrónica (carcasas, aislamiento eléctrico)
+Aplicaciones de los polímeros en muchas áreas de la industria:
+
+=== p3
+3
+2. Clasificación de los polímeros
+De manera general los polímeros se clasifican en dos grandes grupos:
+ 
+1. Polímeros sintéticos
+ 
+2. Biopolímeros
+1. Polímeros sintéticos: se pueden clasificar en función de su síntesis como 
+polímeros de adición y polímeros de condensación 
+Polímeros de adición: se obtienen por adición rápida de una molécula (monómero) 
+a una cadena de polímero en crecimiento.
+
+=== p4
+4
+Polímeros de adición comunes y sus aplicaciones
+
+=== p5
+5
+Polímeros de condensación: se obtienen mediante condensación (formación de 
+enlaces con pérdida de una molécula pequeña) entre los monómeros. Las 
+condensaciones más frecuentes implican formación de amidas y ésteres.
+Típica reacción de condensación:
+Para que se pueda formar un polímero, el alcohol debe ser un diol y el ácido un diácido:
+Ácido tereftálico
+etilenglicol
+Polietilentereftalato 
+(PET)
+Preparación de un poliester
+
+=== p6
+6
+Las poliamidas son también polímeros de condensación con extraordinarias 
+aplicaciones en la industria, por ejemplo, en la textil: 
+¿Qué monómeros utilizaríamos para preparar estos dos polímeros? 
+
+=== p7
+OH
+HO
+O
+Ácido glicólico
+(ácido 2-hidroxiacético)
+OH
+O
+O
+O
+HO
+Dímero
+O
+O
+O
+O
+HO
+OH
+O
+Trímero
+O
+O
+O
+n
+Polímero
+Ácido poliglicólico
+Suturas biodegradables
+7
+Otro tipo de polímero de condensación: ácido poliglicólico 
+
+=== p8
+C
+O
+H
+N
+R
+n
+O
+O
+O
+HO
+NHAc
+OH
+n
+H3C
+H
+n
+Proteínas                                      Quitina                                 Caucho natural
+ 
+ 
+ 
+ 
+ 
+ 
+(Caparazón de crustáceos, 
+ej. cangrejo rojo)
+Purificación de aguas
+Aditivo alimentario
+Suturas quirúrgicas
+biodegradables
+Producción de quitosano
+Productos dietéticos
+Fertilizantes 
+inmunoestabilizantes
+Elastómero (exudado
+de la Hevea brasiliensis)
+2. Biopolímeros
+•Polímeros naturales: almidón, celulosa, glucógeno, proteínas, ácidos nucleícos,
+ quitina, caucho
+8
+(Cutícula de insectos)
+
+=== p9
+3. Niveles estructurales en polímeros de interés 
+biológico (biopolímeros)
+     3.1. Polisacáridos
+- Los polisacáridos pertenecen a la familia de los carbohidratos
+- Los carbohidratos son los compuestos orgánicos más abundantes en la 
+naturaleza.
+- Las plantas sintetizan carbohidratos mediante la fotosíntesis.
+- El ser humano, al igual que el resto de los animales, utiliza el contenido 
+energético de los carbohidratos que forman parte de los alimentos para producir 
+y almacenar energía en las células.
+- La celulosa, un carbohidrato, es el componente principal del algodón y el lino, 
+con los que hacemos tejidos en la industria textil. 
+9
+
+=== p10
+10
+Estructura cíclica de monosacáridos. Hemiacetales
+Recordatorio Tema 6C
+Los monosacáridos en disolución se encuentran en forma cíclica, tras reacción 
+intramolecular que origina un nuevo grupo funcional (hemiacetal):
+D-glucosa
+D-glucopiranosa
+pirano
+La terminación “piranosa” proviene del ciclo de 6 eslabones con un oxígeno 
+endocíclico “pirano”:
+
+=== p11
+11
+El fenómeno de la mutarrotación 
+Las dos formas cíclicas de un monosacárido son diasteroisómeras entre sí, a este tipo de 
+diasteroisómeros se les conoce como anómeros (al C hemiacetálico se le conoce como 
+carbono anomérico)
+63%
+37%
+Las dos formas cíclicas de un monosacárido están en equilibrio a través de la forma abierta 
+(aunque ésta es muy minoritaria)
+Si disuelvo en agua un anómero puro, su rotación óptica específica cambiará gradualmente 
+hasta un valor constante, es lo que se conoce como mutarrotación
++52.6°
+Rotación óptica de la mezcla 
+(α + β) en equilibrio:
+
+=== p12
+12
+furano
+Los carbohidratos suelen ciclar en forma de 5 ó 6 eslabones, furanosas o 
+piranosas, respectivamente:
+La fructosa en disolución acuosa es una mezcla compleja de las siguientes especies:
+-D-fructofuranosa
+
+=== p13
+13
+Los hemiacetales se transformaban en acetales por reacción con un exceso de 
+alcohol:
+Del mismo modo, la función hemiacetálica de un azúcar se transforma en una función 
+acetálica, conocida como O-glicósido:
+Glicósidos
+
+=== p14
+14
+Mecanismo de formación de un O-glicósido
+Si el ataque del MeOH sucede por la parte inferior, origina el otro diasteroisómero
+
+=== p15
+Cuando el alcohol empleado para la formación de un glicósido forma 
+parte de otro monosacárido, se forma un disacárido. De este modo, un 
+disacárido es una unión de dos monosacáridos a través de una función 
+acetálica. 
+15
+
+=== p16
+16
+Disacáridos reductores vs no reductores
+Los disacáridos que contengan la 
+función hemiacetálica pueden 
+mutarrotar, vía forma abierta, y también 
+se consideran azúcares reductores
+sacarosa
+La sacarosa, en cambio, no posee función 
+hemiacetálica en ninguna de sus dos 
+unidades monosacarídicas, con lo que ni 
+es reductor ni mutarrota.
+Azúcar reductor
+Azúcar no reductor
+
+=== p17
+enlace α-1,4’-glucosídico
+enlace β-1,4’-galactosídico
+Disacáridos naturales
+Celobiosa
+Maltosa
+Lactosa
+Sacarosa
+17
+(proviene de la hidrólisis parcial del almidón)
+(proviene de la hidrólisis parcial de la celulosa)
+
+=== p18
+Polisacáridos
+Celulosa
+Hidrólisis parcial
+Hidrólisis total
+D-glucosa
+Celobiosa
+18
+-Es el compuesto orgánico más abundante de la tierra
+-Es el componente principal de las paredes celulares de las plantas
+
+=== p19
+19
+La estructura primaria de un polisacárido se define por la secuencia 
+lineal de monosacáridos
+unidos por enlaces O-glicosídicos y 
+su grado de ramificación. Esta secuencia determina si el polisacárido 
+es 
+un
+homopolisacárido
+(un 
+solo 
+tipo 
+de 
+monómero) 
+o 
+un heteropolisacárido (varios tipos de monómeros).
+Niveles estructurales en Polisacáridos
+La estructura secundaria de un polisacárido se refiere a la forma en que 
+la cadena de monosacáridos se dispone en el espacio, y puede ser de 
+tipo helicoidal (como en el almidón y el glucógeno) o lineal (como en la 
+celulosa).
+La estructura terciaria de un polisacárido se refiere a cómo se organizan 
+las cadenas lineales (u helicoidales) en estructuras más grandes y 
+resistentes, como las fibras. Un polisacárido modelo para estudiar la 
+estructura terciaria es la celulosa.
+
+=== p20
+…en esta conformación se observa la facílidad para formar puentes de hidrógeno 
+intramoleculares, estabilizando aún más la molécula y haciéndola muy rigida, 
+justificando su baja solubilidad en agua, la dificultad para su hidrólisis y su papel 
+estructural en las plantas. Los humanos no tenemos las enzimas necesarias para 
+hidrolizarla y digerirla.
+El enlace -glicosídico 
+induce la forma lineal 
+de 
+las 
+cadenas 
+de 
+celulosa, por ello es un 
+polímero fibroso.
+Estructura secundaria de la celulosa
+Puente de hidrógeno intramolecular
+cada resto de glucosa presenta un giro de 
+180º con relación al anterior
+
+=== p21
+La parte posterior del 
+escarabajo y la cáscara del 
+cangrejo deben su dureza a la 
+quitina.
+Archivo:Liocarcinus holsatus.jpg
+Los dos aminoazúcares más 
+importantes de la naturaleza, ambos 
+de la serie D.
+La Quitina es un poliscárido que forma el exoesqueleto de los insectos, al igual que la celulosa 
+es polisacárido muy rígido y estable. También está presente en el esqueleto de los crustáceos.
+Estructura secundaria de la Quitina
+
+=== p22
+Estructura terciaria de la celulosa
+Estructura terciaria de la celulosa
+Fibras de celulosa del
+papel al microscopio
+De acuerdo al modelo estructural propuesto, las fibras de 
+celulosa están formadas por  aproximadamente 40 
+cadenas paralelas que se alinean lateralmente y forman 
+hojas, que a su vez se apilan verticalmente, el conjunto 
+está estabilizado por enlaces por puente de hidrógeno 
+intercatenario entre glucosas de cadenas vecinas.
+22
+
+=== p23
+enlace α-1,4’-glucosídico
+Hidrólisis total
+D-glucosa
+Hidrólisis parcial
+Maltosa
+AMILOSA
+Polisacáridos
+Almidón = dos polímeros = amilosa + amilopectina
+23
+Estructura secundaria helicoidal
+(condicionada por los enlaces de tipo alfa)
+20%
+80%
+
+=== p24
+enlace α-1,4’-glucosídico
+Hidrólisis total
+D-glucosa
+Hidrólisis parcial
+Maltosa
+AMILOSA
+Almidón = amilosa + amilopectina
+24
+La forma helicoidal de la amilosa (en almidón) tiene 
+tamaño y polaridad adecuados para aceptar al ion 
+triyoduro (I- + I2 → I3
+-). El complejo formado adopta un 
+color azul intenso.
+Aplicación en detección de almidón y agentes oxidantes
+¿Cómo detectaríamos al oxidante?
+
+=== p25
+En cada ramificación se 
+encuentra un 
+polisacárido de 
+estructura similar a la 
+amilosa (ramificación 
+cada 25 residuos de 
+glucosa)
+25
+AMILOPECTINA
+El almidón es la forma que tienen las plantas de almacenar glucosa. En los animales, este 
+almacenamiento se realiza en forma de otro polisacárido de glucosa, el glucógeno
+
+=== p26
+El Glucógeno es la forma que tienen los animales de almacenar la glucosa 
+que no necesitan en un momento dado. Tiene una estructura similar a la 
+amilopectina, pero más ramificada. Cada 10 resíduos de glucosa, se 
+presenta una ramificación.
+Amilopectina
+Glucógeno
+Cada 25 
+resíduos
+Cada 10 
+resíduos
+Polisacáridos
+GLUCÓGENO
+
+=== p27
+27
+3.2. Ácidos nucleicos
+Los carbohidratos son también claves en la composición de los ácidos nucleicos 
+(ADN y ARN). En particular dos de ellos, D-ribosa y 2-desoxi-D-ribosa.
+Estos dos carbohidratos se acoplan con ciertas bases nitrogenadas heterocíclicas, para 
+originar los bloques de síntesis (nucleósidos, un tipo de N-glicósidos) para la 
+preparación del ADN y ARN.
+Ejemplos de 
+nucleósidos:
+Las bases nitrogenadas se acoplan originando 
+exclusivamente los anómeros β
+
+=== p28
+28
+En el ADN hay 4 tipos de bases nitrogenadas, que se denotan con una letra mayúscula:
+C
+T
+A
+G
+Desoxi-ribonucleósidos
+Nucleósidos y nucelótidos
+A su vez, los nucleósidos pueden acoplarse con un grupo 
+fosfato (formando un éster de ácido fosfórico), originando los 
+nucleótidos
+Ejemplo de 
+nucleótido
+
+=== p29
+29
+Los nucleótidos son realmente los monómeros para la 
+preparación del biopolímero ADN, a través de una unión de 
+tipo éster fosfato (éster del ácido fosfórico).
+El ADN, un biopolímero de nucleótidos
+Segmento de ADN (polinucleótido)
+La estructura primaria en el ADN se 
+correspondería con la secuencia de nucleótidos.
+
+=== p30
+30
+Puentes de H entre bases complementarias, 
+que mantienen unidas a las dos hebras que 
+componen el segmento de ADN en forma de 
+doble hélice entorno a un mismo eje. Ésta 
+sería la estructura secundaria del ADN
+Apareamiento entre bases en el ADN: estructura de doble hélice
+Su estructura terciaria se refiere a la forma 
+tridimensional final de una macromolécula 
+de ADN completa
+
+=== p31
+31
+Diferencias entre ADN y ARN
+Aunque el ADN y el ARN son muy parecidos, hay dos diferencias importantes  a 
+destacar:
+1)
+En ARN no está presente la base Timina (T), en su lugar hay Uracilo (U)
+2)
+En ARN, la parte del carbohidrato corresponde a ribosa en lugar de desoxiribosa
+
+=== p32
+32
+El ADN almacena nuestra información genética. ¿Cómo esta información genética se transmite? 
+El ADN sirve como molde para el ensamblaje del ARN que, a su vez, es el que realmente da las 
+instrucciones detalladas para la biosíntesis de las proteínas:
+Segmento de ARN
+(polinucleótido lineal que no forma una doble hélice)
+Relación entre ADN y ARN
+
+=== p33
+➢ Las proteínas son las moléculas orgánicas más abundantes en los 
+animales, jugando un importante papel en la estructura y las funciones 
+celulares.
+➢ Son biopolímeros de -aminoácidos.
+➢ Los aminoácidos se unen mediante enlaces amida (enlaces 
+peptídicos).
+Aminoácidos. Clasificación y estructura
+33
+3.3. Proteínas
+
+=== p34
+El enlace peptídico
+Estos 6 átomos se encuentran 
+en un mismo plano
+Rotación 
+restringuida
+Este nitrógeno ya 
+no es tan básico
+34
+
+=== p35
+Péptidos: estructura general y nomenclatura
+35
+- Oligopéptidos (entre 4 y 10 aminoácidos)
+- Péptidos (hasta 50 aminoácidos)
+- Proteínas (más de 50 aminoácidos)
+
+=== p36
+Péptidos: estructura general y nomenclatura
+Bradiquinina, un oligopéptido (nonapéptido)
+Nombre abreviado: Arg-Pro-Pro-Gly-Phe-Ser-Pro-Phe-Arg
+Nombre usando los símbolos: RPPGFSPFR
+36
+
+=== p37
+Estructura primaria de una proteína/péptido
+Cadena A
+Cadena B
+La estructura primaria de una proteína se ocupa de la conectividad 
+covalente entre sus átomos, ¿qué aminoácidos contiene y en qué 
+orden?, ¿dónde están los puentes disulfuros?
+37
+
+=== p38
+38
+Un puente disulfuro se forma tras una reacción de oxidación, en la que dos grupos 
+tioles deben encontrarse cerca espacialmente
+La presencia de cisteína en los péptidos y proteínas, hace que el puente disulfuro 
+tenga relevancia tanto en la estructura primaria, como en el propio plegamiento de una 
+proteína (estructuras secundaria y terciaria):
+El puente disulfuro
+
+=== p39
+Proteínas: a) estructura secundaria de hélice 
+La hélice  se estabiliza 
+mediante puentes de hidrógeno
+Las cadenas 
+laterales se 
+disponen hacia 
+fuera de la hélice
+Cada grupo carbonilo peptídico se une mediante un 
+enlace de hidrógeno a un hidrógeno del grupo N-H 
+de la siguiente vuelta de la hélice.
+39
+La estructura secundaria se refiere a cómo un segmento de la proteína se dispone 
+espacialmente
+
+=== p40
+Cada grupo carbonilo peptídico está unido mediante enlace de hidrógeno al 
+hidrógeno del grupo N-H de una cadena peptídica adyacente.
+Este ordenamiento puede hacer que se alineen muchas moléculas de péptidos 
+unas al lado de las otras, dando lugar a una lámina bidimensional.
+Proteínas: b) estructura secundaria de lámina plegada 
+La línea de plegamiento coincide con 
+la línea que une distintos carbonos 
+40
+
+=== p41
+Proteínas: estructura terciaria
+41
+Es la disposición 
+tridimensional de 
+todos los átomos 
+que componen la 
+proteína, concepto 
+equiparable al de 
+conformación 
+absoluta en otras 
+moléculas. La 
+estructura terciaria 
+de una proteína es la 
+responsable 
+directa de sus 
+propiedades 
+biológicas, ya que 
+la disposición 
+espacial de los 
+distintos grupos 
+funcionales 
+determina su 
+interacción con los 
+diversos ligandos
+Se distinguen dos tipos de estructura terciaria: 
+• Proteínas con estructura terciaria de tipo fibroso (Ej. 
+colágeno, queratina) 
+• Proteínas con estructura terciaria de tipo globular, más 
+frecuentes (Ej.: mioglobina)
+Se refiere a la disposición espacial del conjunto de la proteína 
+(no solo un segmento): describe la forma espacial de la 
+proteína completa
+
+=== p42
+La hemoglobina se compone de 4 cadenas polipeptídicas, cada una de 
+ellas unida a un grupo hemo (grupo prostético)
+Cadenas 
+polipeptídicas
+Proteínas: Estructura cuaternaria
+42
+Sólo está presente si hay más de una cadena polipeptídica. Con varias cadenas 
+polipeptídicas, la estructura cuaternaria representa su interconexión y organización
+Ej. la hemoglobina
+
+=== p43
+Estructuras de una proteína. Resumen
+La estructura primaria es la 
+estructura enlazada 
+covalentemente, incluyendo 
+la secuencia de aminoácidos 
+y los puentes disulfuro. 
+La estructura secundaria 
+incluye las áreas de hélices 
+α, láminas plegadas o 
+enrollamientos al azar. 
+En la estructura terciaria se 
+incluye la conformación total 
+de la molécula. 
+En la estructura cuaternaria 
+se incluye la asociación de 
+dos o más cadenas 
+peptídicas de la proteína 
+activa.
+43

@@ -1,0 +1,184 @@
+
+=== p1
+1
+TEMA 8. PAPEL DE LOS METALES EN 
+LA ESTRUCTURA Y FUNCIÓN DE 
+BIOMOLÉCULAS
+1. Coordinación de iones metálicos a biomoléculas: 
+aspectos estructurales y funciones biológicas.
+2. Ejemplos representativos de metales: biomoléculas.
+ 
+2.1. Dedos de Zinc
+ 
+2.2. Sistemas porfirínicos
+ 
+ 
+2.2.1. Hemoglobina
+ 
+ 
+2.2.2. Clorofila
+ 
+ 
+2.2.3. Vitamina B12
+Anexo: Tetrasacárido Sialil Lewis X/Selectinas
+
+=== p2
+2
+Las funciones biológicas que desempeñan los iones metálicos en su 
+coordinación con biomoléculas son muy variadas: estructural, activación y 
+transporte de O2, transferencia de electrones o funciones catalíticas en 
+procesos redox o ácido-base. Por ejemplo:
+El potasio, magnesio, hierro, cobalto, cobre, molibdeno y zinc, desde el 
+punto de vista bioquímico, no sólo son importantes catalizadores de reacciones 
+enzimáticas, sino que el control de su concentración, almacenamiento y 
+transporte requieren sistemas enzimáticos complejos. 
+Los iones sodio, potasio, calcio y magnesio están fuertemente implicados 
+en el control y activación de diversos procesos biológicos fundamentales (por 
+ejemplo el control del balance osmótico mediante la bomba Na+/K+, el papel del 
+Ca2+ como segundo mensajero coordinando procesos como la contracción 
+muscular, la transmisión sináptica o el Mg2+ presente en la clorofila fundamental 
+en el proceso fotosintético) así como en el mantenimiento de la estructura y 
+función de las membranas y paredes celulares.
+Otros, como platino, oro, tecnecio y rutenio han permitido enormes avances 
+en la Medicina gracias a su inclusión en la estructura de nuevos fármacos que 
+presentan interesantes utilidades terapéuticas. Por ejemplo, fármacos 
+anticancerígenos de Pt (II).
+1. Coordinación de iones metálicos a biomoléculas: 
+aspectos estructurales y funciones biológicas. 
+
+=== p3
+2.1. Dedos de Zinc
+3
+http://genomebiology.com/content/figures/gb-2001-2-5-research0016-1.jpg
+2. Ejemplos representativos de metales: biomoléculas 
+El Zinc (2+) puede coordinarse con determinados motivos estructurales presentes en 
+las proteínas, provocando el pliegue de éstas en una determinada región. A estos 
+pliegues que quedan así estabilizados se les llama “dedos” y son necesarios para que 
+estas proteínas sean capaces de interaccionar con el ADN y el ARN. En la interacción 
+con el Zn (2+) son claves dos residuos de Cisteína y otros dos de Histidina de la 
+proteína.
+His
+His
+Cys
+Cys
+
+=== p4
+4
+2.2. Sistemas porfirínicos
+Estructura de la porfirina (el sistema porfirínico más sencillo)
+Otro derivado de porfirina:
+El hueco interior de las porfirinas es adecuado para albergar iones metálicos 
+divalentes (por ej. Zn2+ y Fe2+), formando un complejo con el metal (coordinación)
+
+=== p5
+5
+2.2.1. Hemoglobina
+La hemoglobina es una proteína globular presente en los glóbulos rojos, 
+compuesta por 4 cadenas polipeptídicas que también albergan cada una de 
+ellas a un grupo no proteico (grupo prostético), conocido como grupo Hemo (un 
+sistema porfirínico) 
+Grupo Hemo: un sistema porfirínico 
+que lleva un ion Fe2+ coordinado
+La función de la hemoglobina es transportar el oxígeno molecular (O2) desde los 
+pulmones hasta los tejidos, y para ello, el grupo hemo juega un papel 
+fundamental.
+
+=== p6
+6
+Importancia del grupo Hemo en el transporte de oxígeno
+El Fe2+ prefiere coordinarse formando un octaedro, y es lo que hace cuando 
+captura una molécula de oxígeno originando la oxihemoglobina (que circula 
+por las alterias)
+Oxihemoglobina
+(color rojo intenso)
+Cuando la oxihemoglobina pierde la molécula de oxígeno, pasa a llamarse 
+desoxihemoglobina, y es de un “color rojo más apagado” (la sangre de las 
+venas)
+
+=== p7
+7
+2.2.2. Clorofila
+Clorofila a
+Pigmento de color verde que poseen las plantas: Absorbe luz principalmente en 
+las longitudes de onda de aproximadamente 420-430 nm (azul-violeta) y 662-
+665 nm (rojo), reflejando la luz verde
+Si en lugar de un Me, hubiera un –CHO 
+(formilo) tendríamos la clorofila b
+La clorofila se encuentra en unos 
+orgánulos llamados cloroplastos 
+y 
+actúa 
+como 
+fotoreceptor, 
+capturando la energía de la luz 
+solar que luego es transformada 
+en energía química en el proceso 
+de fotosíntesis. 
+
+=== p8
+8
+2.2.3. Vitamina B12
+Deriva de un sistema porfirínico 
+como los ejemplos anteriores, 
+pero no es exactamente igual, se 
+trata de anillo de Corrina. Es un 
+anillo menos plano, más flexible 
+y con más centros quirales que 
+el porfirínico. En este caso, el ión 
+metálico coordinado en el interior 
+del anillo de corrina es Co2+
+Corrina vs Porfirina
+La vitamina B12 (o Cobalamina) no puede ser biosintetizada por las plantas y animales 
+(sí determinadas bacterias) y debe formar parte de la dieta (está presente en los 
+alimentos gracias a la simbiosis bacteriana). Es esencia para el cerebro y el SNC.
+
+=== p9
+9
+
+=== p10
+Zona de trauma
+Selectinas
+Proteína
+Leucocito
+HO
+HO
+O
+OH
+NHAc
+O
+O
+OH
+O
+O
+O
+HO
+O
+OH
+OH
+O
+OH
+AcHN
+HO
+HO
+O2C
+OH
+SLex
+Leucocitos
+Sobre-acumulación de leucocitos
+Inflamación
+Ligando natural de Selectinas (proteínas): clave en los procesos inflamatorios.
+Se encuentra en forma de glicoproteína en la parte exterior de la membrana de 
+los leucocitos.
+Tetrasacárido Sialil Lewis X
+N-acetilglucosamina
+L-fucosa
+galactosa
+Ácido siálico
+
+=== p11
+PROCESO INFLAMATORIOIntroducción y antecedentes
+
+=== p12
+Interacción SLeX / E-SELECTINA
+El ion Ca2+ es clave en el proceso de interacción entre el Slex y las selectinas
+Interacción proteína-oligosacárido mediada por Ca2+
