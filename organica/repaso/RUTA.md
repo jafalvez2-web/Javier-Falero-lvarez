@@ -13,7 +13,7 @@ Estado: ⬜ pendiente · 🔁 con fallos, repetir al final · ✅ bien
 | 3 | Estabilidad relativa de las estructuras (9–10) | S5-3 | ⬜ |
 | 4 | Patrones: alilo, par libre junto a π, C=O conjugado | S5-4 | ⬜ |
 | 5 | Pares localizados y deslocalizados (11); efecto mesómero +M/−M (12–13) | 1.er parcial 2021, 4.ª (4-aminobenzaldehído) | ✅ |
-| 6 | Par libre junto a carga + | 2.º parcial 2022, 1.ª b (catión 4-aminobencilo) | ⬜ |
+| 6 | Par libre junto a carga + | 2.º parcial 2022, 1.ª b (catión 4-aminobencilo) | ✅ |
 | 7 | Carga + deslocalizada en un anillo | 2.º parcial 2023, 1.ª b (catión tropilio) | ⬜ |
 
 ## 6.2 · Ácido-base
