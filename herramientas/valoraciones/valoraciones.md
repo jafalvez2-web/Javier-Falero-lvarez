@@ -148,6 +148,21 @@ $$\text{pH} = \text{p}K_{a1} + \log\dfrac{\text{base}}{\text{ácido}} = 2{,}83 +
 
 ¿Por qué puedo poner mmol en vez de concentraciones? Porque los dos están en el **mismo vaso** (112,5 mL): el volumen está arriba y abajo y se va.
 
+<div class="punto" markdown="1">
+
+**⚠️ La duda clave: ¿cuándo es un TAMPÓN y cuándo no?**
+
+- **Un tampón = el ácido débil y su base, los DOS en cantidad** (parecida: la proporción base/ácido entre 1/10 y 10/1, que es el «pKa ± 1» de la diapositiva 29).
+- **No hace falta echar la base de un bote: la puede FABRICAR un fuerte.** Si a un ácido débil le echas **menos** NaOH de la necesaria, el OH⁻ convierte una parte en su base (HNO₂ + OH⁻ → NO₂⁻ + H₂O) y el resto se queda como ácido. Mira siempre la fila **«queda»** de la tabla, nunca la de «antes»: si ahí están los dos, es tampón (diapositiva 36: «se está formando una disolución reguladora»).
+- **El ácido débil SOLO en agua NO es un tampón**, aunque se rompa un poco en su base. Se rompe tan poco (en el P10-63, 1 NO₂⁻ por cada 15 HNO₂, y ese NO₂⁻ viene con su H₃O⁺) que su base es una miseria → caja ③, tabla con x y la Ka.
+- **Ejemplo (P10-63, 10 mmol de HNO₂; con el malónico es igual: a 0 mL solo H₂A, a 12,5 mL 12,5 H₂A + 12,5 HA⁻):**
+    - 0 mL: queda 10 HNO₂ y 0 NO₂⁻ (el poquito que suelta con el agua no cuenta) → **ácido solo** (③).
+    - 80 mL: queda 2 HNO₂ + 8 NO₂⁻, los dos en cantidad → **TAMPÓN** (⑥): pH = 3,35 + log(8/2) = 3,95.
+    - 100 mL: queda 0 HNO₂ y 10 NO₂⁻ → **base sola** (④).
+    - Muy cerca de la equivalencia (99 mL: 0,1 HNO₂ y 9,9 NO₂⁻, es decir, 1 de ácido por 99 de base) ya casi no queda ácido: el tampón deja de frenar y empieza el salto.
+
+</div>
+
 **Truco:** en una semiequivalencia **siempre** pH = pKa, sin cuentas (diapositiva 35: «semiequivalencia: pH = pKa»).
 
 ### Punto ③ · 25 mL: 1.ª equivalencia

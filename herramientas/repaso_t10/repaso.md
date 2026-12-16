@@ -32,6 +32,21 @@ Un esquema para saber QUÉ fórmula usar en cada caso (ácido débil, base débi
 
 [[IMG img/rep_fila.svg 100%]]
 
+<div class="punto" markdown="1">
+
+**⚠️ La duda clave: ¿cuándo es un TAMPÓN y cuándo no?**
+
+- **Un tampón = el ácido débil y su base, los DOS en cantidad** (parecida: la proporción base/ácido entre 1/10 y 10/1, que es el «pKa ± 1» de la diapositiva 29).
+- **No hace falta echar la base de un bote: la puede FABRICAR un fuerte.** Si a un ácido débil le echas **menos** NaOH de la necesaria, el OH⁻ convierte una parte en su base (HNO₂ + OH⁻ → NO₂⁻ + H₂O) y el resto se queda como ácido. Mira siempre la fila **«queda»** de la tabla, nunca la de «antes»: si ahí están los dos, es tampón (diapositiva 36: «se está formando una disolución reguladora»).
+- **El ácido débil SOLO en agua NO es un tampón**, aunque se rompa un poco en su base. Se rompe tan poco (en el P10-63, 1 NO₂⁻ por cada 15 HNO₂, y ese NO₂⁻ viene con su H₃O⁺) que su base es una miseria → caja ③, tabla con x y la Ka.
+- **Ejemplo (P10-63, 10 mmol de HNO₂):**
+    - 0 mL: queda 10 HNO₂ y 0 NO₂⁻ (el poquito que suelta con el agua no cuenta) → **ácido solo** (③).
+    - 80 mL: queda 2 HNO₂ + 8 NO₂⁻, los dos en cantidad → **TAMPÓN** (⑥): pH = 3,35 + log(8/2) = 3,95.
+    - 100 mL: queda 0 HNO₂ y 10 NO₂⁻ → **base sola** (④).
+    - Muy cerca de la equivalencia (99 mL: 0,1 HNO₂ y 9,9 NO₂⁻, es decir, 1 de ácido por 99 de base) ya casi no queda ácido: el tampón deja de frenar y empieza el salto.
+
+</div>
+
 **Por qué cada uno se hace distinto (lo que te lía):**
 - **③ Ácido débil solo:** solo hay quien **da** H y nadie que lo coja, salvo el agua. Se suelta muy poco → tabla con x y la Ka.
 - **④ Base débil sola:** solo hay quien **coge** H, y se lo quita al agua. Sale OH⁻ → tabla con x y la **Kb** (= Kw/Ka de **su** pareja). Lo que sale es [OH⁻]: primero pOH y luego pH = 14 − pOH.
@@ -202,7 +217,7 @@ No sé cuánto HCl echar: lo llamo **y mmol**. Base al principio: 100 · 0,80 = 
 2. x = [−4,5·10⁻⁴ + √((4,5·10⁻⁴)² + 4·4,5·10⁻⁵)] / 2 = **6,49·10⁻³ M** = [H₃O⁺].
 3. pH = −log(6,49·10⁻³) = **2,19 ≈ 2,2**.
 
-**b) Tampón (⑥):** pH = 3,35 + log(8/2) = 3,35 + 0,60 = **3,95**.
+**b) Tampón (⑥):** pH = 3,35 + log(8/2) = 3,35 + 0,60 = **3,95**. ¿Por qué es tampón si al principio no había NO₂⁻? Porque los 8 OH⁻ **fabrican** 8 NO₂⁻ y quedan 2 HNO₂ sin tocar: **los dos en cantidad** (mira el recuadro «La duda clave» del esquema).
 
 **c) Base débil (④):** solo queda NO₂⁻, que coge H del agua (**NO₂⁻ + H₂O ⇌ HNO₂ + OH⁻**).
 1. c = 10 mmol / (100 + 100) mL = **0,050 M** (aquí **sí** el volumen total).
