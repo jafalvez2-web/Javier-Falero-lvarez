@@ -47,6 +47,23 @@ Un esquema para saber QUÉ fórmula usar en cada caso (ácido débil, base débi
 
 </div>
 
+<div class="punto" markdown="1">
+
+**⚠️ La otra duda clave: ¿cuándo uso la fórmula del ANFÓTERO y cuándo no?**
+
+- **Cómo reconocer un anfótero:** está **en medio** de la fila de un ácido con varios H. Tiene todavía algún H para dar **y** puede coger otro: HCO₃⁻, HSO₃⁻, H₂PO₄⁻, HPO₄²⁻, HC₂O₄⁻, HA⁻ (de un H₂A). **NO son anfóteros** los de los extremos (H₃PO₄, H₂CO₃: solo dan · PO₄³⁻, CO₃²⁻: solo cogen) ni los de ácidos con un solo H (CH₃COO⁻, NH₄⁺, NO₂⁻).
+- **La regla de oro:** la fórmula pH = (pKa izq. + pKa der.)/2 vale **solo cuando el anfótero está SOLO** en el vaso (lo único importante en la fila «queda»).
+- **Si el anfótero está con un VECINO suyo en cantidad → es un TAMPÓN, no un anfótero.** Usas Henderson-Hasselbalch con el pKa que hay **entre los dos**, y el anfótero hace de lo que le toque:
+    - Su vecino tiene **más** H → el anfótero hace de **base**. Ejemplo: H₃PO₄ + H₂PO₄⁻ → pH = pKa1 + log(H₂PO₄⁻ / H₃PO₄).
+    - Su vecino tiene **menos** H → el anfótero hace de **ácido**. Ejemplo: HCO₃⁻ + CO₃²⁻ → pH = pKa2 + log(CO₃²⁻ / HCO₃⁻).
+    - **Trampa:** H₂PO₄⁻ + HPO₄²⁻ son **dos** anfóteros juntos, pero son vecinos → **tampón** con el pKa2 (así se hace el R2: 7,31), **no** la media.
+- **Si al anfótero le echas un fuerte → primero la tabla de mmol** y miras qué queda:
+    - Queda **solo** el anfótero (justo la 1.ª equivalencia de un ácido con 2 H) → **media**.
+    - Queda el anfótero **+ un vecino** → **tampón** (R5 b: 11 H₂PO₄⁻ + 10 HPO₄²⁻ → pKa2 → 7,16).
+- **Resumen:** solo en el vaso → **media** de sus dos pKa · con un vecino → **tampón** con el pKa de entre los dos · con un fuerte → **tabla** primero.
+
+</div>
+
 **Por qué cada uno se hace distinto (lo que te lía):**
 - **③ Ácido débil solo:** solo hay quien **da** H y nadie que lo coja, salvo el agua. Se suelta muy poco → tabla con x y la Ka.
 - **④ Base débil sola:** solo hay quien **coge** H, y se lo quita al agua. Sale OH⁻ → tabla con x y la **Kb** (= Kw/Ka de **su** pareja). Lo que sale es [OH⁻]: primero pOH y luego pH = 14 − pOH.
