@@ -26,22 +26,46 @@ def esquema():
     o.append(flechita(360, 126, 360, 146, MO, 3))
     o.append(t(360, 162, 'PASO 2 · Mira QUÉ queda en el vaso y elige la caja:', 12.5, 'bold', MO))
     cajas = [
-        (RO, '① Ácido FUERTE solo (o sobra)', ['HCl, HNO₃, H₂SO₄…', 'pH = −log[H₃O⁺]', '[H₃O⁺] = c (o mmol que sobran / V)']),
-        (AZ, '② Base FUERTE sola (o sobra)', ['NaOH, KOH…', 'pOH = −log[OH⁻] → pH = 14 − pOH', '[OH⁻] = c (o mmol que sobran / V)']),
-        (NA, '③ Ácido DÉBIL solo', ['HA, CH₃COOH, NH₄⁺, H₃PO₄ (solo Ka1)…', 'tabla con x: x = √(Ka·c) = [H₃O⁺]', 'pH = −log x']),
-        (VE, '④ Base DÉBIL sola', ['NH₃, A⁻, CH₃COO⁻, CO₃²⁻, aminas…', 'Kb = Kw/Ka de su pareja; x = √(Kb·c) = [OH⁻]', 'pOH = −log x → pH = 14 − pOH']),
-        (MO, '⑤ ANFÓTERO solo (el del medio)', ['HCO₃⁻, H₂PO₄⁻, HPO₄²⁻, HA⁻…', 'pH = (pKa de su izquierda + pKa de su derecha)/2', 'no hace falta la concentración']),
-        ('#b07800', '⑥ Ácido + SU base a la vez = TAMPÓN', ['HA y A⁻ · NH₄⁺ y NH₃ · H₂PO₄⁻ y HPO₄²⁻…', 'pH = pKa + log(base / ácido)', 'vale con mmol (no hace falta el volumen)']),
+        (RO, '① Ácido FUERTE solo (o sobra)', ['HCl, HNO₃, H₂SO₄…', 'pH = −log[H₃O⁺]', '[H₃O⁺] = c (o mmol que sobran / V)'],
+         ['Enunciado: «HCl 0,010 M»', 'HCl → H₃O⁺ + Cl⁻ (Cl⁻ espectador, lo tacho)', 'Lista: H₃O⁺ 0,010 M', 'pH = −log 0,010 = 2,00']),
+        (AZ, '② Base FUERTE sola (o sobra)', ['NaOH, KOH…', 'pOH = −log[OH⁻] → pH = 14 − pOH', '[OH⁻] = c (o mmol que sobran / V)'],
+         ['Enunciado: «NaOH 0,050 M»', 'NaOH → Na⁺ + OH⁻ (Na⁺ espectador)', 'Lista: OH⁻ 0,050 M', 'pOH = −log 0,050 = 1,30 → pH = 12,70']),
+        (NA, '③ Ácido DÉBIL solo', ['HA, CH₃COOH, NH₄⁺, H₃PO₄ (solo Ka1)…', 'tabla con x: x = √(Ka·c) = [H₃O⁺]', 'pH = −log x'],
+         ['Enunciado: «NH₄Cl 0,500 M» (pKb NH₃ = 4,74)', 'NH₄Cl → NH₄⁺ + Cl⁻ (Cl⁻ espectador)', 'Lista: solo NH₄⁺ (ácido débil). Ka = 10⁻⁹·²⁶ = 5,5·10⁻¹⁰',
+          'x = √(5,5·10⁻¹⁰ · 0,500) = 1,66·10⁻⁵ → pH = 4,78']),
+        (VE, '④ Base DÉBIL sola', ['NH₃, A⁻, CH₃COO⁻, CO₃²⁻, aminas…', 'Kb = Kw/Ka de su pareja; x = √(Kb·c) = [OH⁻]', 'pOH = −log x → pH = 14 − pOH'],
+         ['Enunciado: «NaNO₂ 0,050 M» (pKa HNO₂ = 3,35)', 'NaNO₂ → Na⁺ + NO₂⁻ (Na⁺ espectador)', 'Lista: solo NO₂⁻. Kb = 10⁻¹⁴/4,5·10⁻⁴ = 2,22·10⁻¹¹',
+          'x = √(2,22·10⁻¹¹ · 0,050) = 1,05·10⁻⁶ → pOH 5,98 → pH 8,02']),
+        (MO, '⑤ ANFÓTERO solo (el del medio)', ['HCO₃⁻, H₂PO₄⁻, HPO₄²⁻, HA⁻…', 'pH = (pKa de su izquierda + pKa de su derecha)/2', 'no hace falta la concentración'],
+         ['Enunciado: «KHCO₃ 0,250 M» (pKa1 6,36; pKa2 10,33)', 'KHCO₃ → K⁺ + HCO₃⁻ (K⁺ espectador)', 'Lista: solo HCO₃⁻ (H₂CO₃ — HCO₃⁻ — CO₃²⁻)',
+          'pH = (6,36 + 10,33)/2 = 8,35']),
+        ('#b07800', '⑥ Ácido + SU base a la vez = TAMPÓN', ['HA y A⁻ · NH₄⁺ y NH₃ · H₂PO₄⁻ y HPO₄²⁻…', 'pH = pKa + log(base / ácido)', 'vale con mmol (no hace falta el volumen)'],
+         ['«25,0 mL KH₂PO₄ 0,320 M + 35,0 mL K₂HPO₄ 0,291 M»', 'mmol: 25,0·0,320 = 8,00 · 35,0·0,291 = 10,19', 'Lista: 8,00 H₂PO₄⁻ + 10,19 HPO₄²⁻ (vecinos, pKa2 7,21)',
+          'pH = 7,21 + log(10,19/8,00) = 7,31']),
     ]
-    for i, (col, tit, ls) in enumerate(cajas):
+    HB = 172
+    for i, (col, tit, ls, ej) in enumerate(cajas):
         x = 20 + (i % 2) * 345
-        y = 176 + (i // 2) * 92
-        o.append(_caja(x, y, 335, 82, col, tit, ls))
-    y = 176 + 3 * 92
-    o.append(_caja(20, y, 680, 60, GR, '⑦ Un fuerte que SOBRA + un débil → manda el FUERTE (cajas ① o ②)',
+        y = 176 + (i // 2) * (HB + 10)
+        o.append(_caja(x, y, 335, HB, col, tit, ls))
+        o.append(f"<rect x='{x+6}' y='{y+80}' width='323' height='{HB-86}' rx='6' fill='#fffbe6' stroke='{col}' stroke-dasharray='4 3'/>")
+        o.append(t(x + 12, y + 96, 'EJEMPLO', 10.5, 'bold', col, 'start'))
+        for j, l in enumerate(ej):
+            o.append(t(x + 12, y + 112 + j * 14.5, l, 9.6, 'bold' if j == len(ej) - 1 else 'normal', '#222', 'start'))
+    y = 176 + 3 * (HB + 10)
+    H7 = 158
+    o.append(_caja(20, y, 680, H7, GR, '⑦ Un fuerte que SOBRA + un débil → manda el FUERTE (cajas ① o ②)',
                    ['El débil también aporta algo, pero es una miseria al lado del fuerte: ni lo cuentes.',
                     'Ojo: aquí SÍ necesitas el volumen TOTAL (lo del vaso + lo que has echado).'], '#f7f7f7'))
-    return fig(y + 70, ''.join(o))
+    o.append(f"<rect x='26' y='{y+66}' width='668' height='{H7-72}' rx='6' fill='#fffbe6' stroke='{GR}' stroke-dasharray='4 3'/>")
+    o.append(t(32, y + 82, 'EJEMPLO', 10.5, 'bold', GR, 'start'))
+    ej7 = ['Enunciado: «100 mL de HNO₂ 0,10 M + 105 mL de NaOH 0,10 M»  →  echo 10 mmol HNO₂ y 10,5 mmol OH⁻',
+           'Hay fuerte + débil → tabla: HNO₂ + OH⁻ → NO₂⁻ + H₂O · antes 10 / 10,5 / 0 · queda 0 / 0,5 / 10',
+           'Lista: 10 NO₂⁻ + 0,5 OH⁻ (sobra el fuerte) → manda el OH⁻, con el volumen TOTAL 100 + 105 = 205 mL',
+           '[OH⁻] = 0,5/205 = 2,44·10⁻³ M → pOH = 2,61 → pH = 11,39']
+    for j, l in enumerate(ej7):
+        o.append(t(32, y + 98 + j * 15, l, 10, 'bold' if j == 3 else 'normal', '#222', 'start'))
+    return fig(y + H7 + 10, ''.join(o))
 
 
 def _mol(cx, cy, txt, col, r=30):
