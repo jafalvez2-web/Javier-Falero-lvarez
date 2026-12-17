@@ -1,25 +1,26 @@
-<div style="display:flex;justify-content:space-between;border-bottom:2px solid #333;padding-bottom:4px;margin-bottom:8px"><b>Química General · Primer curso del Grado en Bioquímica</b><span>SIMULACRO · Segundo parcial</span></div>
+<div style="display:flex;justify-content:space-between;border-bottom:2px solid #333;padding-bottom:4px;margin-bottom:8px"><b>Química General · Primer curso del Grado en Bioquímica</b><span>SIMULACRO</span></div>
 
-**Constantes:** R = 0,08206 atm·L·mol⁻¹·K⁻¹ = 8,3145 J·mol⁻¹·K⁻¹ · K_w = 1,0·10⁻¹⁴ (25 °C) · K_f(H₂O) = 1,86 °C·kg/mol
+<div style="display:flex;justify-content:space-between;margin-bottom:6px"><b>SEGUNDO PARCIAL</b><span>Simulacro</span></div>
 
-**Masas molares (g/mol):** KCl 74,55 · BaCl₂ 208,23 · AgCl 143,32 · CaCO₃ 100,09 · CaCl₂ 110,98
+**Constantes fundamentales**
+
+Constante de los gases ideales (R): 0,08206 atm·L·mol⁻¹·K⁻¹<br>
+Constante de los gases ideales (R): 8,3145 J·mol⁻¹·K⁻¹
 
 *Explica brevemente el razonamiento seguido a la hora de resolver cada problema.*
 
-**1. (1,5 puntos)** Una muestra de 0,6500 g que contiene únicamente KCl y BaCl₂ se disuelve en agua y se trata con un exceso de AgNO₃. El precipitado de AgCl, filtrado, lavado y seco, pesa 1,1000 g. Calcula el porcentaje en masa de cada sal en la muestra.
+**1. (1,5 puntos)** ¿Cuántos gramos de CaCl₂ hay que disolver en 500 g de agua para que la disolución congele a −1,50 °C? Supón que el CaCl₂ está totalmente disociado. M(CaCl₂) = 110,98 g/mol, K_f(H₂O) = 1,86 °C·kg/mol.
 
-**2. (2,5 puntos)** Para determinar el contenido de carbonato de una caliza, se disuelven 0,2500 g de muestra en ácido y todo el calcio se precipita como oxalato de calcio, CaC₂O₄. El precipitado se filtra, se lava y se disuelve en ácido sulfúrico diluido, y el ácido oxálico liberado se valora con 28,60 mL de KMnO₄ 0,0200 M, que se reduce a Mn²⁺ (el ácido oxálico se oxida a CO₂). a) Ajusta la reacción de valoración por el método del ion-electrón, usando las especies neutras. b) Calcula el porcentaje de CaCO₃ en la caliza.
+**2. (2,5 puntos)** Se tienen 200 mL de una disolución de NH₃ 0,500 M. Calcula el pH inicial y qué volumen de HCl 1,0 M hay que añadir para obtener una disolución reguladora de pH 9,00. (pK_b(NH₃) = 4,74).
 
-**3. (1 punto)** ¿Cuántos gramos de CaCl₂ hay que disolver en 500 g de agua para que la disolución congele a −1,50 °C? Supón que el CaCl₂ está totalmente disociado.
+**3. (2,5 puntos)** Para el equilibrio N₂O₄ (g) ⇌ 2 NO₂ (g), una mezcla en equilibrio a 25 °C y a una presión total de 1,00 atm contiene un 31,2 % en moles de NO₂. Calcula K_P a 25 °C. Sabiendo que a 45 °C K_P = 0,60, estima la entalpía de la reacción (ΔH°) y el grado de disociación del N₂O₄ a 45 °C cuando la presión total es de 1,00 atm.
 
-**4. (2 puntos)** Para el equilibrio N₂O₄ (g) ⇌ 2 NO₂ (g), una mezcla en equilibrio a 25 °C y a una presión total de 1,00 atm contiene un 31,2 % en moles de NO₂. a) Calcula K_P a 25 °C. b) A 45 °C, K_P = 0,60. Estima ΔH° de la reacción. c) Calcula el grado de disociación del N₂O₄ a 45 °C cuando la presión total es 1,00 atm.
+**4. (1 punto)** ¿A partir de qué pH empieza a precipitar el Mg(OH)₂ en una disolución 0,050 M de MgCl₂? ¿Precipitará si la disolución es, además, 0,10 M en NH₃ y 0,20 M en NH₄Cl? (K_PS(Mg(OH)₂) = 1,8·10⁻¹¹; pK_b(NH₃) = 4,74).
 
-**5. (2 puntos)** Se valoran 25,0 mL de ácido acético 0,100 M con NaOH 0,100 M. Calcula el pH: a) antes de añadir NaOH; b) tras añadir 12,5 mL; c) en el punto de equivalencia; d) tras añadir 30,0 mL. (pK_a(CH₃COOH) = 4,74).
-
-**6. (1 punto)** Una disolución es 0,050 M en MgCl₂. a) ¿A qué pH empieza a precipitar el Mg(OH)₂? b) Si esa disolución es, además, 0,10 M en NH₃ y 0,20 M en NH₄Cl, ¿precipitará el Mg(OH)₂? (K_ps(Mg(OH)₂) = 1,8·10⁻¹¹; pK_b(NH₃) = 4,74).
+**5. (2,5 puntos)** Una muestra de 0,5000 g de una dolomita que contiene únicamente CaCO₃ y MgCO₃ se calcina hasta que se transforma por completo en CaO y MgO (se desprende CO₂). El residuo pesa 0,2700 g. a) Calcula el porcentaje de CaCO₃ y de MgCO₃ en la dolomita. b) En otra muestra de 0,2500 g de la misma dolomita, todo el calcio se precipita como oxalato de calcio (CaC₂O₄); el precipitado se filtra, se lava y se disuelve en H₂SO₄ diluido, y el ácido oxálico liberado se valora con KMnO₄ 0,0200 M (que se reduce a Mn²⁺, mientras que el ácido oxálico se oxida a CO₂). Ajusta la reacción de valoración utilizando las especies químicas en forma neutra y calcula el volumen de KMnO₄ que se gastará. M(CaCO₃) = 100,09 g/mol; M(MgCO₃) = 84,31 g/mol; M(CaO) = 56,08 g/mol; M(MgO) = 40,30 g/mol.
 
 <div class="punto" markdown="1">
 
-**Cómo hacerlo:** pon un reloj de **2 horas**, sin apuntes, con calculadora. Cuando acabes, corrige con el PDF de soluciones (cada problema viene resuelto entero y te dice en qué apartado de tus apuntes está el tipo). Los problemas 1, 2 y 4 son del mismo tipo que los que no te salieron (R5 y R8 del Tema 7; R2 y R5 del Tema 9), con otros números.
+**Cómo hacerlo:** reloj de **2 horas**, sin apuntes, con calculadora. Es como los segundos parciales de 2022 a 2025: 5 problemas, 10 puntos y sin preguntas de teoría. Siempre cae un tampón de «qué volumen añado para tener pH X», uno del Tema 7, uno del Tema 8, uno del Tema 9 y uno del Tema 11. El 3 y el 5 son de los tipos que no te salieron (R2 y R5 del Tema 9; R5 y R8 del Tema 7), con otros números. Los datos son inventados (no son de un examen real), pero las cuentas están comprobadas.
 
 </div>

@@ -4,7 +4,7 @@
 
 **Química General · Temas 7 a 11**
 
-Cada problema resuelto **entero**, paso a paso: de qué tipo es y cómo se reconoce, qué pasa en el vaso momento a momento, el plan en flechas, las cuentas y la trampa. Los problemas 1, 2 y 4 son del mismo tipo que los que no te salieron, con otros números.
+Cada problema resuelto **entero**, paso a paso: de qué tipo es y cómo se reconoce, qué pasa en el vaso momento a momento, el plan en flechas, las cuentas y la trampa. El examen sigue la estructura de los segundos parciales de 2022 a 2025 (5 problemas, sin teoría).
 
 </div>
 
@@ -14,181 +14,19 @@ Cada problema resuelto **entero**, paso a paso: de qué tipo es y cómo se recon
 
 | Problema | Resultado | Tipo (dónde está en tus apuntes) |
 |---|---|---|
-| **1** | 57,8 % de KCl y 42,2 % de BaCl₂ | Tema 7 · 4A gravimetría con x (como el R5 = P7-4.6) |
-| **2** | a) 2 KMnO₄ + 5 H₂C₂O₄ + 3 H₂SO₄ → 2 MnSO₄ + K₂SO₄ + 10 CO₂ + 8 H₂O · b) 57,25 % de CaCO₃ | Tema 7 · redox tipo 3, camino del elemento (como el R8 = P7-6.14) |
-| **3** | 14,9 g de CaCl₂ | Tema 8 · descenso crioscópico |
-| **4** | a) K_P = 0,141 · b) ΔH° ≈ +57 kJ/mol · c) α = 0,36 (36 %) | Tema 9 · K a partir de un % (como el R2) + van't Hoff y α (como el R5) |
-| **5** | a) 2,87 · b) 4,74 · c) 8,72 · d) 11,96 | Tema 10 · tipo D, curva de valoración (como el R4 = P10-63) |
-| **6** | a) pH 9,28 · b) no precipita (el tampón fija pH 8,96) | Tema 11 · tipo C, hidróxidos y pH |
+| **1** (1,5) | 14,9 g de CaCl₂ | Tema 8 · descenso crioscópico |
+| **2** (2,5) | pH inicial 11,48 · 64,5 mL de HCl 1,0 M | Tema 10 · tipo C, fabricar un tampón con un fuerte (como el R3 del repaso, P10-24) |
+| **3** (2,5) | K_P = 0,141 · ΔH° ≈ +57 kJ/mol · α = 0,36 (36 %) | Tema 9 · K a partir de un % (como tu R2) + van't Hoff y α (como tu R5) |
+| **4** (1) | pH 9,28 · no precipita (el tampón deja el pH en 8,96) | Tema 11 · tipo C, hidróxidos y pH |
+| **5** (2,5) | a) 75,3 % CaCO₃ y 24,7 % MgCO₃ · b) 2 KMnO₄ + 5 H₂C₂O₄ + 3 H₂SO₄ → 2 MnSO₄ + K₂SO₄ + 10 CO₂ + 8 H₂O; 37,6 mL | Tema 7 · a) gravimetría con x (como tu R5) · b) redox, camino del elemento (como tu R8) |
 
 **Cómo puntuarte:** si el planteamiento está bien y fallas una cuenta, el profesor suele quitar poco. Si te falta el planteamiento (la reacción, la tabla, el «por qué»), quita casi todo. Por eso en cada problema te marco **qué tiene que salir escrito sí o sí**.
 
 <div class="newpage"></div>
 
-## Problema 1 · Gravimetría con x (1,5 puntos)
+## Problema 1 · Descenso crioscópico (1,5 puntos)
 
-**Una muestra de 0,6500 g que contiene únicamente KCl y BaCl₂ se disuelve en agua y se trata con un exceso de AgNO₃. El precipitado de AgCl, filtrado, lavado y seco, pesa 1,1000 g. Calcula el porcentaje en masa de cada sal en la muestra.**
-
-<p class="tipo">Tipo: Tema 7 · 4A, gravimetría de una mezcla con x. Es el mismo tipo que tu R5 (P7-4.6, NaCl + CaCl₂).</p>
-
-**Cómo lo reconozco:** «muestra que contiene **únicamente** A y B» + **un solo** precipitado que pesas. Dos incógnitas (cuánto hay de cada sal) y dos datos (la masa de la muestra y la del AgCl) → **x para una sal, (total − x) para la otra**.
-
-**Qué pasa en el vaso, momento a momento:**
-
-- **Momento 1:** disuelvo los 0,6500 g. En el agua hay K⁺, Ba²⁺ y Cl⁻. **El Cl⁻ viene de las dos sales**, y no sé cuánto de cada una.
-- **Momento 2:** echo AgNO₃ en exceso. **Todo** el Cl⁻ (venga de donde venga) se va al AgCl: el precipitado blanco.
-- **Momento 3:** filtro, seco y peso: 1,1000 g de AgCl. **Eso me dice cuántos Cl había en total.**
-
-**La clave (la trampa del R5):** el KCl lleva **1** Cl, pero el BaCl₂ lleva **2** Cl. Cada mol de BaCl₂ da **2 mol de AgCl**.
-
-**Reacción** KCl + AgNO₃ → AgCl + KNO₃
-
-**Reacción** BaCl₂ + 2 AgNO₃ → 2 AgCl + Ba(NO₃)₂
-
-**Lo que vamos a hacer:** llamo x a los gramos de KCl, así que el BaCl₂ son (0,6500 − x) g. Paso cada uno a moles de AgCl que fabrica (①). La suma tiene que ser los moles de AgCl que he pesado (②). Despejo x (③) y lo paso a % (④).
-
-[[PLAN
-x g de KCl --[① ÷ 74,55 · 1 AgCl]--> mol AgCl del KCl --[② suma = lo pesado]--> ecuación con x --[③ despejo]--> g de KCl --[④ ÷ 0,6500 · 100]--> !% de cada sal
-(0,6500 − x) g de BaCl₂ --[① ÷ 208,23 · 2 AgCl]--> mol AgCl del BaCl₂ --[② suma = lo pesado]--> ecuación con x
-]]
-
-**① Los moles de AgCl que fabrica cada sal**
-
-- Del KCl: x / 74,55 mol de KCl → **x / 74,55 mol de AgCl** (1 : 1).
-- Del BaCl₂: (0,6500 − x) / 208,23 mol de BaCl₂ → **2·(0,6500 − x) / 208,23 mol de AgCl** (1 : 2).
-
-**② Lo que he pesado, en moles**
-
-$$n_{\text{AgCl}} = \dfrac{1{,}1000\ \text{g}}{143{,}32\ \text{g/mol}} = 7{,}675\cdot 10^{-3}\ \text{mol}$$
-
-La ecuación: lo que da el KCl + lo que da el BaCl₂ = lo que he pesado:
-
-$$\dfrac{x}{74{,}55} + \dfrac{2\,(0{,}6500 - x)}{208{,}23} = 7{,}675\cdot 10^{-3}$$
-
-**③ Despejo x (despacio)**
-
-1. Hago las divisiones: 1/74,55 = 0,013414 y 2/208,23 = 0,0096048.
-2. La ecuación queda: 0,013414·x + 0,0096048·(0,6500 − x) = 7,675·10⁻³
-3. Quito el paréntesis: 0,013414·x + 0,0062431 − 0,0096048·x = 7,675·10⁻³
-4. Junto las x: (0,013414 − 0,0096048)·x = 7,675·10⁻³ − 0,0062431 → 0,0038092·x = 0,0014320
-5. x = 0,0014320 / 0,0038092 = **0,3759 g de KCl**.
-6. BaCl₂: 0,6500 − 0,3759 = **0,2741 g**.
-
-**④ Porcentajes**
-
-$$\%\,\text{KCl} = \dfrac{0{,}3759}{0{,}6500}\cdot 100 = 57{,}8\ \% \qquad \%\,\text{BaCl}_2 = 100 - 57{,}8 = 42{,}2\ \%$$
-
-RESULTADO: **57,8 % de KCl y 42,2 % de BaCl₂**
-
-**¿Tiene sentido?** Si fuera todo KCl saldrían 0,6500 / 74,55 × 143,32 = 1,250 g de AgCl; si fuera todo BaCl₂, 0,6500 / 208,23 × 2 × 143,32 = 0,895 g. Mis 1,1000 g están **entre los dos** ✓.
-
-<div class="punto" markdown="1">
-
-**Lo que tiene que salir escrito sí o sí:** las dos reacciones (con el **2** del BaCl₂), «x g de KCl y (0,6500 − x) g de BaCl₂» y la ecuación «moles de AgCl de uno + del otro = moles pesados».
-
-**Si te has liado:** es justo tu R5. Vuelve a mirar el R5 del Repaso del Tema 7 (P7-4.6) y fíjate en el paso donde el CaCl₂ da **2** AgCl.
-
-</div>
-
-<div class="newpage"></div>
-
-## Problema 2 · Redox, camino del elemento (2,5 puntos)
-
-**Para determinar el contenido de carbonato de una caliza, se disuelven 0,2500 g de muestra en ácido y todo el calcio se precipita como oxalato de calcio, CaC₂O₄. El precipitado se filtra, se lava y se disuelve en ácido sulfúrico diluido, y el ácido oxálico liberado se valora con 28,60 mL de KMnO₄ 0,0200 M, que se reduce a Mn²⁺ (el ácido oxálico se oxida a CO₂). a) Ajusta la reacción de valoración por el método del ion-electrón, usando las especies neutras. b) Calcula el porcentaje de CaCO₃ en la caliza.**
-
-<p class="tipo">Tipo: Tema 7 · redox tipo 3, camino del elemento. Es el mismo tipo que tu R8 (P7-6.14, calcio en sangre).</p>
-
-**Cómo lo reconozco:** el elemento que me interesa (Ca) **no se valora directamente**: pasa por varios sitios (caliza → Ca²⁺ → CaC₂O₄ → H₂C₂O₄) y lo que valoro al final es **el oxalato**. Lo que tengo que seguir es el **camino del Ca**. Las reacciones intermedias no hace falta ajustarlas (lo dijo el profesor): solo la de la valoración, que es redox.
-
-**Qué pasa, momento a momento:**
-
-- **Momento 1:** disuelvo la caliza en ácido: CaCO₃ → Ca²⁺ (y sale CO₂). **1 CaCO₃ → 1 Ca²⁺.**
-- **Momento 2:** echo oxalato: Ca²⁺ + C₂O₄²⁻ → CaC₂O₄ (s). **1 Ca²⁺ → 1 CaC₂O₄.**
-- **Momento 3:** filtro el sólido (ya solo tengo el Ca de la caliza, atrapado como oxalato) y lo disuelvo en H₂SO₄: CaC₂O₄ + H₂SO₄ → CaSO₄ + H₂C₂O₄. **1 CaC₂O₄ → 1 H₂C₂O₄.**
-- **Momento 4:** valoro ese oxálico con KMnO₄: el violeta se va gastando hasta que sobra una gota. **Aquí está la única proporción que no es 1 : 1.**
-
-**El camino:** 1 CaCO₃ → 1 Ca²⁺ → 1 CaC₂O₄ → 1 H₂C₂O₄. **Los moles de CaCO₃ son los moles de oxálico.**
-
-### a) Ajuste de la reacción por el ion-electrón
-
-*Semirreacción de **reducción**: MnO₄⁻ → Mn²⁺*
-
-- Estados de oxidación: en el MnO₄⁻ los 4 O valen −8 y la carga es −1, así que Mn − 8 = −1 → **Mn = +7**. En el Mn²⁺, **+2**. **Gana 5 e⁻, se reduce** (es el oxidante).
-- Mn: 1 y 1 ✓. O con H₂O: 4 O a la izquierda → **4 H₂O a la derecha**: MnO₄⁻ → Mn²⁺ + 4 H₂O
-- H con H⁺: 8 H a la derecha → **8 H⁺ a la izquierda**: MnO₄⁻ + 8 H⁺ → Mn²⁺ + 4 H₂O
-- Carga: izquierda −1 + 8 = +7; derecha +2 → **5 e⁻ a la izquierda**.
-
-**MnO₄⁻ + 8 H⁺ + 5 e⁻ → Mn²⁺ + 4 H₂O**
-
-*Semirreacción de **oxidación**: H₂C₂O₄ → CO₂*
-
-- Estados de oxidación: en el H₂C₂O₄ (neutro): 2 H = +2 y 4 O = −8, así que 2 C = +6 → **C = +3**. En el CO₂, **C = +4**. Cada C pierde 1 e⁻ y hay 2: **pierde 2 e⁻, se oxida**.
-- C: 2 a la izquierda → **2 CO₂**: H₂C₂O₄ → 2 CO₂. O: 4 y 4 ✓.
-- H con H⁺: 2 H a la izquierda → **2 H⁺ a la derecha**: H₂C₂O₄ → 2 CO₂ + 2 H⁺
-- Carga: izquierda 0; derecha +2 → **2 e⁻ a la derecha**.
-
-**H₂C₂O₄ → 2 CO₂ + 2 H⁺ + 2 e⁻**
-
-*Igualo los electrones:* una gana 5 y la otra pierde 2 → el mínimo común es 10: la reducción × 2 y la oxidación × 5:
-
-- 2 MnO₄⁻ + 16 H⁺ + 10 e⁻ → 2 Mn²⁺ + 8 H₂O
-- 5 H₂C₂O₄ → 10 CO₂ + 10 H⁺ + 10 e⁻
-
-*Sumo y tacho:* los 10 e⁻ se van. H⁺: 16 a la izquierda y 10 a la derecha → quedan **6 H⁺ a la izquierda**.
-
-**2 MnO₄⁻ + 5 H₂C₂O₄ + 6 H⁺ → 2 Mn²⁺ + 10 CO₂ + 8 H₂O**
-
-*Paso a especies neutras (lo piden):* el MnO₄⁻ viene del **KMnO₄** (añado 2 K⁺) y el ácido es el **H₂SO₄**: los 6 H⁺ son **3 H₂SO₄** (añado 3 SO₄²⁻). A la derecha, con 2 K⁺ y 3 SO₄²⁻ formo **2 MnSO₄ + K₂SO₄**:
-
-**2 KMnO₄ + 5 H₂C₂O₄ + 3 H₂SO₄ → 2 MnSO₄ + K₂SO₄ + 10 CO₂ + 8 H₂O**
-
-*Compruebo:* K 2 | 2 ✓ · Mn 2 | 2 ✓ · S 3 | 2 + 1 ✓ · C 10 | 10 ✓ · H 10 + 6 = 16 | 16 ✓ · O 8 + 20 + 12 = 40 | 8 + 4 + 20 + 8 = 40 ✓.
-
-> **Relación que voy a usar:** 2 KMnO₄ por cada 5 H₂C₂O₄
-
-### b) % de CaCO₃
-
-**Lo que vamos a hacer:** con el volumen y la concentración saco los mmol de MnO₄⁻ (①). Con la reacción, los mmol de oxálico (②). Por el camino del Ca, son los mismos mmol de CaCO₃ (③). Lo paso a mg (④) y a % (⑤).
-
-[[PLAN
-28,60 mL de KMnO₄ 0,0200 M --[① n = M·V]--> mmol MnO₄⁻ --[② × 5/2]--> mmol H₂C₂O₄ --[③ camino 1 : 1 : 1 : 1]--> mmol CaCO₃ --[④ × 100,09]--> mg CaCO₃ --[⑤ ÷ 250 mg · 100]--> !% CaCO₃
-]]
-
-**① mmol de permanganato**
-
-$$n = 0{,}0200\ \text{M} \cdot 28{,}60\ \text{mL} = 0{,}5720\ \text{mmol de MnO}_4^-$$
-
-**② mmol de oxálico** (5 H₂C₂O₄ por cada 2 MnO₄⁻)
-
-$$n = 0{,}5720\ \text{mmol de MnO}_4^- \cdot \dfrac{5\ \text{mmol de H}_2\text{C}_2\text{O}_4}{2\ \text{mmol de MnO}_4^-} = 1{,}430\ \text{mmol}$$
-
-**③ mmol de CaCO₃:** por el camino, **1,430 mmol** (cada CaCO₃ acaba como un oxálico).
-
-**④ mg de CaCO₃**
-
-$$m = 1{,}430\ \text{mmol} \cdot 100{,}09\ \text{mg/mmol} = 143{,}1\ \text{mg}$$
-
-**⑤ Porcentaje**
-
-$$\%\,\text{CaCO}_3 = \dfrac{143{,}1\ \text{mg}}{250{,}0\ \text{mg}}\cdot 100 = 57{,}25\ \%$$
-
-RESULTADO: **a) 2 KMnO₄ + 5 H₂C₂O₄ + 3 H₂SO₄ → 2 MnSO₄ + K₂SO₄ + 10 CO₂ + 8 H₂O · b) 57,25 % de CaCO₃**
-
-<div class="punto" markdown="1">
-
-**Lo que tiene que salir escrito sí o sí:** el camino 1 CaCO₃ → 1 CaC₂O₄ → 1 H₂C₂O₄, el ajuste por ion-electrón (las dos semirreacciones, ×2 y ×5) y el factor **5/2** en el paso ②.
-
-**La trampa:** usar 1 : 1 entre el permanganato y el oxálico. El permanganato coge **5** e⁻ y el oxálico da **2**: por eso van 2 a 5.
-
-**Si te has liado:** es tu R8 (P7-6.14). Allí el resultado es µg de Ca por mL de sangre; aquí es % de CaCO₃, pero el camino es el mismo.
-
-</div>
-
-<div class="newpage"></div>
-
-## Problema 3 · Descenso crioscópico (1 punto)
-
-**¿Cuántos gramos de CaCl₂ hay que disolver en 500 g de agua para que la disolución congele a −1,50 °C? Supón que el CaCl₂ está totalmente disociado.**
+**¿Cuántos gramos de CaCl₂ hay que disolver en 500 g de agua para que la disolución congele a −1,50 °C? Supón que el CaCl₂ está totalmente disociado. M(CaCl₂) = 110,98 g/mol, K_f(H₂O) = 1,86 °C·kg/mol.**
 
 <p class="tipo">Tipo: Tema 8 · propiedades coligativas, descenso crioscópico con un electrolito.</p>
 
@@ -224,9 +62,83 @@ RESULTADO: **14,9 g de CaCl₂**
 
 <div class="newpage"></div>
 
-## Problema 4 · K a partir de un %, van't Hoff y α (2 puntos)
+## Problema 2 · Fabricar un tampón con HCl (2,5 puntos)
 
-**Para el equilibrio N₂O₄ (g) ⇌ 2 NO₂ (g), una mezcla en equilibrio a 25 °C y a una presión total de 1,00 atm contiene un 31,2 % en moles de NO₂. a) Calcula K_P a 25 °C. b) A 45 °C, K_P = 0,60. Estima ΔH° de la reacción. c) Calcula el grado de disociación del N₂O₄ a 45 °C cuando la presión total es 1,00 atm.**
+**Se tienen 200 mL de una disolución de NH₃ 0,500 M. Calcula el pH inicial y qué volumen de HCl 1,0 M hay que añadir para obtener una disolución reguladora de pH 9,00. (pK_b(NH₃) = 4,74).**
+
+<p class="tipo">Tipo: Tema 10 · C, fabricar un tampón echando un fuerte a una débil (como el R3 del Repaso de ácido-base, P10-24, el del Tris). Este tipo cae en TODOS los segundos parciales recientes.</p>
+
+**Cómo lo reconozco:** «qué volumen de HCl (o NaOH) hay que añadir para obtener una disolución reguladora de pH X». Tengo **una** especie débil (NH₃) y le echo un fuerte que **se come una parte** y fabrica su pareja (NH₄⁺). Lo que queda, NH₃ + NH₄⁺, es un tampón.
+
+**Qué pasa en el vaso, momento a momento:**
+
+- **Momento 1:** solo NH₃ en agua: base débil. Coge un poquito de H del agua → algo básico (pH inicial).
+- **Momento 2:** echo HCl, ácido fuerte. Cada H₃O⁺ que entra **se lo come un NH₃** y lo convierte en NH₄⁺ (reacción completa, →).
+- **Momento 3:** paro cuando NH₃ y NH₄⁺ están en la proporción que da pH 9,00 (Henderson-Hasselbalch).
+
+### a) pH inicial: base débil sola
+
+**Reacción** NH₃ + H₂O ⇌ NH₄⁺ + OH⁻
+
+1. K_b = 10⁻⁴·⁷⁴ = **1,82·10⁻⁵**.
+2. Tabla: inicio 0,500 / cambio −x, +x, +x / equilibrio 0,500 − x, x, x → K_b = x² / (0,500 − x).
+3. ¿Quito la x? 100·K_b = 1,8·10⁻³, muchísimo menor que 0,500 → **sí**: x² = 1,82·10⁻⁵ × 0,500 = 9,10·10⁻⁶.
+4. x = √(9,10·10⁻⁶) = **3,02·10⁻³ M**. **Ojo: es el [OH⁻]**, no el H₃O⁺.
+5. pOH = −log(3,02·10⁻³) = **2,52** → pH = 14 − 2,52 = **11,48**.
+
+### b) Volumen de HCl para pH 9,00
+
+**Reacción** NH₃ + H₃O⁺ → NH₄⁺ + H₂O
+
+**El pK_a que necesito:** el tampón es NH₄⁺/NH₃, y en Henderson-Hasselbalch va el pK_a **del ácido de la pareja (NH₄⁺)**: pK_a = 14 − 4,74 = **9,26**.
+
+**Lo que vamos a hacer:** cuento los mmol de NH₃ (①). Llamo y a los mmol de HCl que echo y hago la tabla (②). Meto lo que queda en Henderson-Hasselbalch y despejo y (③). Lo paso a mL (④).
+
+[[PLAN
+200 mL de NH₃ 0,500 M --[① n = M·V]--> 100 mmol de NH₃ --[② y mmol de HCl: tabla]--> NH₃ = 100 − y · NH₄⁺ = y --[③ Henderson, pKa 9,26]--> y mmol --[④ ÷ 1,0 M]--> !mL de HCl
+]]
+
+**① mmol de NH₃:** 200 mL × 0,500 M = **100 mmol**.
+
+**② Tabla en mmol** (y = mmol de HCl que echo):
+
+| | NH₃ | H₃O⁺ | NH₄⁺ |
+|---|---|---|---|
+| Antes | 100 | y | 0 |
+| Reacciona | −y | −y | +y |
+| Después | 100 − y | 0 | y |
+
+**③ Henderson-Hasselbalch.** Base y ácido están en el **mismo volumen**, así que puedo poner los mmol directamente (el volumen se tacha arriba y abajo):
+
+$$9{,}00 = 9{,}26 + \log\dfrac{100 - y}{y} \;\Rightarrow\; \log\dfrac{100 - y}{y} = -0{,}26 \;\Rightarrow\; \dfrac{100 - y}{y} = 10^{-0{,}26} = 0{,}550$$
+
+Despejo y (despacio):
+
+1. Paso la y multiplicando: 100 − y = 0,550·y
+2. Junto las y a un lado: 100 = 0,550·y + 1·y = 1,550·y
+3. y = 100 / 1,550 = **64,5 mmol de HCl**
+
+**④ Volumen:** V = 64,5 mmol / 1,0 M = **64,5 mL**.
+
+RESULTADO: **pH inicial 11,48 · hay que añadir 64,5 mL de HCl 1,0 M**
+
+**¿Tiene sentido?** pH 9,00 es un poco **menor** que el pK_a (9,26): tiene que haber **más ácido (NH₄⁺) que base (NH₃)**. Quedan 64,5 de NH₄⁺ y 35,5 de NH₃ ✓.
+
+<div class="punto" markdown="1">
+
+**Lo que tiene que salir escrito sí o sí:** la reacción NH₃ + H₃O⁺ → NH₄⁺, la tabla con y, el pK_a = 14 − pK_b y Henderson-Hasselbalch.
+
+**Las trampas:** usar el pK_b (4,74) en Henderson-Hasselbalch, cuando va el pK_a del NH₄⁺ (9,26). Y en el pH inicial, olvidar que la x es el OH⁻ (pH = 14 − pOH).
+
+</div>
+
+<div class="newpage"></div>
+
+## Problema 3 · K a partir de un %, van't Hoff y α (2,5 puntos)
+
+**Para el equilibrio N₂O₄ (g) ⇌ 2 NO₂ (g), una mezcla en equilibrio a 25 °C y a una presión total de 1,00 atm contiene un 31,2 % en moles de NO₂. Calcula K_P a 25 °C. Sabiendo que a 45 °C K_P = 0,60, estima la entalpía de la reacción (ΔH°) y el grado de disociación del N₂O₄ a 45 °C cuando la presión total es de 1,00 atm.**
+
+(Lo parto en tres trozos, a), b) y c), para ir por orden.)
 
 <p class="tipo">Tipo: Tema 9 · a) como tu R2 (la K a partir de un %) · b) y c) como tu R5 (van't Hoff y grado de disociación).</p>
 
@@ -292,62 +204,9 @@ RESULTADO: **a) K_P = 0,141 · b) ΔH° ≈ +57 kJ/mol (endotérmica) · c) α =
 
 <div class="newpage"></div>
 
-## Problema 5 · Curva de valoración de un ácido débil (2 puntos)
+## Problema 4 · Hidróxido y pH (1 punto)
 
-**Se valoran 25,0 mL de ácido acético 0,100 M con NaOH 0,100 M. Calcula el pH: a) antes de añadir NaOH; b) tras añadir 12,5 mL; c) en el punto de equivalencia; d) tras añadir 30,0 mL. (pK_a = 4,74).**
-
-<p class="tipo">Tipo: Tema 10 · D, curva de valoración de un ácido débil con una base fuerte (como tu R4 = P10-63).</p>
-
-**El mapa:** en el matraz hay 25,0 × 0,100 = **2,50 mmol de CH₃COOH**. La NaOH es 0,100 M, así que la equivalencia (cuando he echado tantos OH⁻ como ácido) está en 2,50 / 0,100 = **25,0 mL**. En cada punto: mmol de OH⁻ echados = mL × 0,100, tabla, y **¿qué queda en el vaso?**
-
-**Reacción** CH₃COOH + OH⁻ → CH₃COO⁻ + H₂O
-
-(Es completa, →, porque el OH⁻ es una base fuerte.)
-
-| Punto | OH⁻ echado (mmol) | Qué queda en el vaso | Caso del esquema |
-|---|---|---|---|
-| a) 0 mL | 0 | solo CH₃COOH | ③ ácido débil |
-| b) 12,5 mL | 1,25 | 1,25 de ácido + 1,25 de acetato | ⑥ tampón (justo la mitad) |
-| c) 25,0 mL | 2,50 | solo acetato, 2,50 mmol | ④ base débil |
-| d) 30,0 mL | 3,00 | acetato + 0,50 mmol de OH⁻ que sobran | ⑦ manda el fuerte |
-
-**a) 0 mL · ácido débil solo.** K_a = 10⁻⁴·⁷⁴ = 1,82·10⁻⁵.
-
-**Reacción** CH₃COOH + H₂O ⇌ CH₃COO⁻ + H₃O⁺
-
-Tabla: 0,100 − x, x, x → K_a = x² / (0,100 − x). ¿Quito la x? 100·K_a = 1,8·10⁻³ ≪ 0,100 → sí: x = √(1,82·10⁻⁵ × 0,100) = 1,35·10⁻³ M = [H₃O⁺] → **pH = 2,87**.
-
-**b) 12,5 mL · semiequivalencia.** Tabla en mmol:
-
-| | CH₃COOH | OH⁻ | CH₃COO⁻ |
-|---|---|---|---|
-| Antes | 2,50 | 1,25 | 0 |
-| Reacciona | −1,25 | −1,25 | +1,25 |
-| Después | 1,25 | 0 | 1,25 |
-
-Queda el ácido y su base **en la misma cantidad** → tampón → Henderson-Hasselbalch: pH = 4,74 + log(1,25 / 1,25) = 4,74 + log 1 = **4,74** (pH = pK_a).
-
-**c) 25,0 mL · equivalencia.** Se gasta todo el ácido: quedan **2,50 mmol de acetato** en 25,0 + 25,0 = 50,0 mL → [CH₃COO⁻] = 0,0500 M. El acetato es una **base débil** (el ácido sin su H):
-
-**Reacción** CH₃COO⁻ + H₂O ⇌ CH₃COOH + OH⁻
-
-K_b = K_w / K_a = 10⁻¹⁴ / 1,82·10⁻⁵ = 5,5·10⁻¹⁰ → x = √(5,5·10⁻¹⁰ × 0,0500) = 5,24·10⁻⁶ M = [OH⁻] → pOH = 5,28 → **pH = 14 − 5,28 = 8,72**.
-
-**d) 30,0 mL · sobra base fuerte.** Echo 3,00 mmol de OH⁻: 2,50 se gastan con el ácido y **sobran 0,50 mmol** en 25,0 + 30,0 = 55,0 mL → [OH⁻] = 0,50 / 55,0 = 9,09·10⁻³ M → pOH = 2,04 → **pH = 11,96**. (El acetato también da algún OH⁻, pero al lado del NaOH que sobra no se nota.)
-
-RESULTADO: **a) 2,87 · b) 4,74 · c) 8,72 · d) 11,96**
-
-<div class="punto" markdown="1">
-
-**Las trampas:** en c) el pH **no es 7**: queda una base débil → básico. En c) y d), dividir entre el **volumen total** (50,0 y 55,0 mL), no entre 25,0.
-
-</div>
-
-<div class="newpage"></div>
-
-## Problema 6 · Hidróxido y pH (1 punto)
-
-**Una disolución es 0,050 M en MgCl₂. a) ¿A qué pH empieza a precipitar el Mg(OH)₂? b) Si esa disolución es, además, 0,10 M en NH₃ y 0,20 M en NH₄Cl, ¿precipitará el Mg(OH)₂? (K_ps = 1,8·10⁻¹¹; pK_b(NH₃) = 4,74).**
+**¿A partir de qué pH empieza a precipitar el Mg(OH)₂ en una disolución 0,050 M de MgCl₂? ¿Precipitará si la disolución es, además, 0,10 M en NH₃ y 0,20 M en NH₄Cl? (K_PS(Mg(OH)₂) = 1,8·10⁻¹¹; pK_b(NH₃) = 4,74).**
 
 <p class="tipo">Tipo: Tema 11 · C, hidróxidos y pH (como el E4 de «Solubilidad en 5 ejercicios»).</p>
 
@@ -374,5 +233,132 @@ RESULTADO: **a) pH 9,28 · b) no precipita (el tampón deja el pH en 8,96)**
 <div class="punto" markdown="1">
 
 **Las trampas:** de la K_ps sacas el **OH⁻**, no el pH: luego pOH y pH = 14 − pOH. Y el OH⁻ va **al cuadrado** (raíz cuadrada para despejarlo).
+
+</div>
+
+<div class="newpage"></div>
+
+## Problema 5 · Gravimetría con x y redox, camino del elemento (2,5 puntos)
+
+**Una muestra de 0,5000 g de una dolomita que contiene únicamente CaCO₃ y MgCO₃ se calcina hasta que se transforma por completo en CaO y MgO (se desprende CO₂). El residuo pesa 0,2700 g. a) Calcula el porcentaje de CaCO₃ y de MgCO₃ en la dolomita. b) En otra muestra de 0,2500 g de la misma dolomita, todo el calcio se precipita como oxalato de calcio (CaC₂O₄); el precipitado se filtra, se lava y se disuelve en H₂SO₄ diluido, y el ácido oxálico liberado se valora con KMnO₄ 0,0200 M (que se reduce a Mn²⁺, mientras que el ácido oxálico se oxida a CO₂). Ajusta la reacción de valoración utilizando las especies químicas en forma neutra y calcula el volumen de KMnO₄ que se gastará. M(CaCO₃) = 100,09; M(MgCO₃) = 84,31; M(CaO) = 56,08; M(MgO) = 40,30 g/mol.**
+
+<p class="tipo">Tipo: Tema 7 · a) gravimetría de una mezcla con x (tu R5) · b) redox con camino del elemento (tu R8). El profesor junta dos cosas en el mismo problema, como en el último del parcial de 2025.</p>
+
+### a) Gravimetría con x
+
+**Cómo lo reconozco:** «contiene **únicamente** A y B» y **un solo** peso al final (el residuo). Dos incógnitas → **x para una, (total − x) para la otra**.
+
+**Qué pasa en el crisol, momento a momento:**
+
+- **Momento 1:** meto 0,5000 g de dolomita (CaCO₃ + MgCO₃, no sé cuánto de cada uno).
+- **Momento 2:** calcino (calor fuerte): cada carbonato **pierde su CO₂**, que se va como gas.
+- **Momento 3:** peso lo que queda: CaO + MgO = 0,2700 g. **Pesa menos porque se ha ido el CO₂.**
+
+**Reacción** CaCO₃ → CaO + CO₂
+
+**Reacción** MgCO₃ → MgO + CO₂
+
+**La idea:** cada gramo de carbonato se convierte en una cantidad fija de óxido. Como 1 CaCO₃ da 1 CaO, **1 g de CaCO₃ deja 56,08 / 100,09 = 0,5603 g de CaO**. Y **1 g de MgCO₃ deja 40,30 / 84,31 = 0,4780 g de MgO**.
+
+[[PLAN
+x g de CaCO₃ --[① × 56,08/100,09]--> g de CaO --[② CaO + MgO = 0,2700]--> ecuación con x --[③ despejo]--> g de CaCO₃ --[④ ÷ 0,5000 · 100]--> !% de cada uno
+(0,5000 − x) g de MgCO₃ --[① × 40,30/84,31]--> g de MgO --[② CaO + MgO = 0,2700]--> ecuación con x
+]]
+
+**① Lo que deja cada carbonato:** CaO = 0,5603·x · MgO = 0,4780·(0,5000 − x).
+
+**② La ecuación** (lo que deja uno + lo que deja el otro = el residuo):
+
+$$0{,}5603\,x + 0{,}4780\,(0{,}5000 - x) = 0{,}2700$$
+
+**③ Despejo x (despacio)**
+
+1. Quito el paréntesis: 0,4780 × 0,5000 = 0,2390 → 0,5603·x + 0,2390 − 0,4780·x = 0,2700
+2. Junto las x: (0,5603 − 0,4780)·x = 0,2700 − 0,2390 → 0,0823·x = 0,0310
+3. x = 0,0310 / 0,0823 = **0,3767 g de CaCO₃**
+4. MgCO₃: 0,5000 − 0,3767 = **0,1233 g**
+
+**④ Porcentajes:** CaCO₃ = 0,3767 / 0,5000 × 100 = **75,3 %** · MgCO₃ = 100 − 75,3 = **24,7 %**.
+
+**¿Tiene sentido?** Si fuera todo CaCO₃ el residuo pesaría 0,5000 × 0,5603 = 0,2801 g; si fuera todo MgCO₃, 0,5000 × 0,4780 = 0,2390 g. Mis 0,2700 g están entre los dos, más cerca del CaCO₃ → hay más CaCO₃ ✓.
+
+### b) La valoración del calcio con permanganato
+
+**Qué pasa, momento a momento (el camino del Ca, como en tu R8):**
+
+- **Momento 1:** disuelvo la dolomita y echo oxalato: **solo el Ca²⁺** precipita como CaC₂O₄. **1 CaCO₃ → 1 Ca²⁺ → 1 CaC₂O₄.**
+- **Momento 2:** filtro (el Mg se queda en el líquido y se tira) y disuelvo el sólido en H₂SO₄: CaC₂O₄ + H₂SO₄ → CaSO₄ + H₂C₂O₄. **1 CaC₂O₄ → 1 H₂C₂O₄.**
+- **Momento 3:** valoro el oxálico con KMnO₄. **Es la única proporción que no es 1 : 1**, y sale del ajuste redox.
+
+**El camino:** 1 CaCO₃ → 1 Ca²⁺ → 1 CaC₂O₄ → 1 H₂C₂O₄. Las reacciones de en medio no hace falta ajustarlas; la de la valoración sí, y entera (es redox y piden especies neutras).
+
+### b-1) Ajuste de la reacción por el ion-electrón
+
+*Semirreacción de **reducción**: MnO₄⁻ → Mn²⁺*
+
+- Estados de oxidación: en el MnO₄⁻ los 4 O valen −8 y la carga es −1, así que Mn − 8 = −1 → **Mn = +7**. En el Mn²⁺, **+2**. **Gana 5 e⁻, se reduce** (es el oxidante).
+- Mn: 1 y 1 ✓. O con H₂O: 4 O a la izquierda → **4 H₂O a la derecha**: MnO₄⁻ → Mn²⁺ + 4 H₂O
+- H con H⁺: 8 H a la derecha → **8 H⁺ a la izquierda**: MnO₄⁻ + 8 H⁺ → Mn²⁺ + 4 H₂O
+- Carga: izquierda −1 + 8 = +7; derecha +2 → **5 e⁻ a la izquierda**.
+
+**MnO₄⁻ + 8 H⁺ + 5 e⁻ → Mn²⁺ + 4 H₂O**
+
+*Semirreacción de **oxidación**: H₂C₂O₄ → CO₂*
+
+- Estados de oxidación: en el H₂C₂O₄ (neutro): 2 H = +2 y 4 O = −8, así que 2 C = +6 → **C = +3**. En el CO₂, **C = +4**. Cada C pierde 1 e⁻ y hay 2: **pierde 2 e⁻, se oxida**.
+- C: 2 a la izquierda → **2 CO₂**: H₂C₂O₄ → 2 CO₂. O: 4 y 4 ✓.
+- H con H⁺: 2 H a la izquierda → **2 H⁺ a la derecha**: H₂C₂O₄ → 2 CO₂ + 2 H⁺
+- Carga: izquierda 0; derecha +2 → **2 e⁻ a la derecha**.
+
+**H₂C₂O₄ → 2 CO₂ + 2 H⁺ + 2 e⁻**
+
+*Igualo los electrones:* una gana 5 y la otra pierde 2 → el mínimo común es 10: la reducción × 2 y la oxidación × 5:
+
+- 2 MnO₄⁻ + 16 H⁺ + 10 e⁻ → 2 Mn²⁺ + 8 H₂O
+- 5 H₂C₂O₄ → 10 CO₂ + 10 H⁺ + 10 e⁻
+
+*Sumo y tacho:* los 10 e⁻ se van. H⁺: 16 a la izquierda y 10 a la derecha → quedan **6 H⁺ a la izquierda**.
+
+**2 MnO₄⁻ + 5 H₂C₂O₄ + 6 H⁺ → 2 Mn²⁺ + 10 CO₂ + 8 H₂O**
+
+*Paso a especies neutras (lo piden):* el MnO₄⁻ viene del **KMnO₄** (añado 2 K⁺) y el ácido es el **H₂SO₄**: los 6 H⁺ son **3 H₂SO₄** (añado 3 SO₄²⁻). A la derecha, con 2 K⁺ y 3 SO₄²⁻ formo **2 MnSO₄ + K₂SO₄**:
+
+**2 KMnO₄ + 5 H₂C₂O₄ + 3 H₂SO₄ → 2 MnSO₄ + K₂SO₄ + 10 CO₂ + 8 H₂O**
+
+*Compruebo:* K 2 | 2 ✓ · Mn 2 | 2 ✓ · S 3 | 2 + 1 ✓ · C 10 | 10 ✓ · H 10 + 6 = 16 | 16 ✓ · O 8 + 20 + 12 = 40 | 8 + 4 + 20 + 8 = 40 ✓.
+
+> **Relación que voy a usar:** 2 KMnO₄ por cada 5 H₂C₂O₄
+
+### b-2) Volumen de KMnO₄
+
+**Lo que vamos a hacer:** con el % del apartado a) saco los gramos de CaCO₃ que hay en 0,2500 g (①) y los paso a mmol (②). Por el camino, son los mismos mmol de oxálico (③). Con la reacción, los mmol de MnO₄⁻ (④) y el volumen (⑤).
+
+[[PLAN
+0,2500 g de dolomita --[① × 75,34 %]--> g de CaCO₃ --[② ÷ 100,09]--> mmol de CaCO₃ --[③ camino 1 : 1 : 1 : 1]--> mmol de H₂C₂O₄ --[④ × 2/5]--> mmol de MnO₄⁻ --[⑤ ÷ 0,0200 M]--> !mL de KMnO₄
+]]
+
+**① g de CaCO₃:** 0,2500 g × 0,7534 = **0,1884 g** (uso el % sin redondear: 75,34 %).
+
+**② mmol de CaCO₃:** 188,4 mg / 100,09 mg/mmol = **1,882 mmol**.
+
+**③ mmol de oxálico:** por el camino, los mismos: **1,882 mmol**.
+
+**④ mmol de permanganato** (2 MnO₄⁻ por cada 5 H₂C₂O₄):
+
+$$n = 1{,}882\ \text{mmol de H}_2\text{C}_2\text{O}_4 \cdot \dfrac{2\ \text{mmol de MnO}_4^-}{5\ \text{mmol de H}_2\text{C}_2\text{O}_4} = 0{,}7527\ \text{mmol}$$
+
+**⑤ Volumen:**
+
+$$V = \dfrac{0{,}7527\ \text{mmol}}{0{,}0200\ \text{mmol/mL}} = 37{,}6\ \text{mL}$$
+
+RESULTADO: **a) 75,3 % de CaCO₃ y 24,7 % de MgCO₃ · b) 2 KMnO₄ + 5 H₂C₂O₄ + 3 H₂SO₄ → 2 MnSO₄ + K₂SO₄ + 10 CO₂ + 8 H₂O; se gastan 37,6 mL de KMnO₄**
+
+<div class="punto" markdown="1">
+
+**Lo que tiene que salir escrito sí o sí:** a) las dos reacciones de calcinación, «x g de CaCO₃ y (0,5000 − x) g de MgCO₃» y la ecuación «óxido de uno + óxido del otro = residuo» · b) el camino del Ca, las dos semirreacciones (×2 y ×5), la reacción en especies neutras y el factor **2/5**.
+
+**Las trampas:** a) poner que el residuo es lo que pesaba la muestra (se va el CO₂) · b) pensar que el Mg también gasta permanganato (no: se ha quedado en el líquido al filtrar) y usar 1 : 1 entre permanganato y oxálico.
+
+**Si te has liado:** el a) es tu R5 (P7-4.6) y el b) es tu R8 (P7-6.14).
 
 </div>
