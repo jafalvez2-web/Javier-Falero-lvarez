@@ -249,9 +249,31 @@ Menos del 0,1 %: el Cd está completo (de hecho, ya era completo a pH 9,33).
 
 $$9{,}43 = 9{,}26 + \log\dfrac{n_{\text{NH}_3}}{n_{\text{NH}_4^+}} \quad\Rightarrow\quad \dfrac{n_{\text{NH}_3}}{n_{\text{NH}_4^+}} = 10^{0{,}17} = 1{,}48$$
 
-**⑤ Volúmenes:** como las dos son 0,025 M, la relación de volúmenes es la misma: V(NH₃) = 1,48·V(NH₄Cl) y V(NH₃) + V(NH₄Cl) = 1000 mL:
+**⑤ Volúmenes** (despacio, que aquí se salta pasos):
 
-$$V_{\text{NH}_4\text{Cl}} = \dfrac{1000}{2{,}48} = 403\ \text{mL} \qquad V_{\text{NH}_3} = 597\ \text{mL}$$
+**1. De moles a volúmenes.** El 1,48 de ④ es una relación de **moles**: por cada mol de NH₄⁺ tiene que haber 1,48 mol de NH₃. Los moles de cada uno son n = M·V, y **las dos disoluciones son 0,025 M**:
+
+$$\frac{n_{\text{NH}_3}}{n_{\text{NH}_4^+}} = \frac{0{,}025\cdot V_{\text{NH}_3}}{0{,}025\cdot V_{\text{NH}_4\text{Cl}}} = \frac{V_{\text{NH}_3}}{V_{\text{NH}_4\text{Cl}}} = 1{,}48$$
+
+El 0,025 está arriba y abajo y **se tacha**: la relación de volúmenes es la misma que la de moles. O sea, **por cada 1 mL de NH₄Cl echo 1,48 mL de NH₃**:
+
+$$V_{\text{NH}_3} = 1{,}48\cdot V_{\text{NH}_4\text{Cl}} \qquad \text{(ecuación 1)}$$
+
+**2. Lo que pide el enunciado: 1 L de tampón.** Los dos volúmenes juntos tienen que sumar 1 L = 1000 mL:
+
+$$V_{\text{NH}_3} + V_{\text{NH}_4\text{Cl}} = 1000\ \text{mL} \qquad \text{(ecuación 2)}$$
+
+**3. Meto la 1 en la 2.** Donde pone V(NH₃) escribo 1,48·V(NH₄Cl):
+
+$$1{,}48\cdot V_{\text{NH}_4\text{Cl}} + 1\cdot V_{\text{NH}_4\text{Cl}} = 1000 \;\Rightarrow\; 2{,}48\cdot V_{\text{NH}_4\text{Cl}} = 1000$$
+
+(1,48 trozos de NH₃ + 1 trozo de NH₄Cl = **2,48 trozos** que llenan los 1000 mL.)
+
+**4. Despejo** (el 2,48 está multiplicando, pasa dividiendo):
+
+$$V_{\text{NH}_4\text{Cl}} = \frac{1000}{2{,}48} = 403\ \text{mL}$$
+
+**5. El NH₃ es lo que falta hasta 1000:** V(NH₃) = 1000 − 403 = **597 mL**. Compruebo con la ecuación 1: 1,48 × 403 = 597 ✓.
 
 RESULTADO: **a) pH 9,43 (precipita el Cd(OH)₂) · b) queda el 0,063 % del Cd²⁺ · c) 597 mL de NH₃ + 403 mL de NH₄Cl** (el profesor da 0,064 %: redondeo)
 
