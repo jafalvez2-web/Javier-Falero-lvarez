@@ -109,7 +109,11 @@ def construir(md, texto_planteamientos, figs, prefijo, pdf, titulo, es_ec=None):
     text = re.sub(r'^RESULTADO: (.*)$', lambda m: f'<div class="res" markdown="1">Resultado: {m.group(1)}</div>', text, flags=re.M)
     text = B.subindices(text)
     page = os.path.join(H, os.path.basename(pdf).replace('.pdf', '.html'))
-    open(page, 'w', encoding='utf-8').write(build2.md_to_html(text, titulo))
+    html = build2.md_to_html(text, titulo)
+    # las ecuaciones demasiado anchas se encogen ellas solas (si no, Chrome encoge la página entera al imprimir)
+    html = html.replace('</body>', """<script>(function(){const b=document.body,old=b.style.width;b.style.width='176mm';document.querySelectorAll('.tex').forEach(d=>{const k=d.querySelector('.katex-html')||d;const disp=d.parentElement.clientWidth-24,need=k.scrollWidth;if(need>disp){d.style.fontSize=(100*disp/need*0.97).toFixed(1)+'%';}});b.style.width=old;})();</script>
+</body>""")
+    open(page, 'w', encoding='utf-8').write(html)
     os.makedirs(os.path.dirname(pdf), exist_ok=True)
     subprocess.run([build2.CHROME, *build2.CHROME_EXTRA, '--headless=new', '--disable-gpu', '--no-pdf-header-footer',
                     '--virtual-time-budget=60000', '--allow-file-access-from-files',
