@@ -2,7 +2,7 @@
 
 Repaso despacio, **un bloque cada vez**. Solo lo que entra.
 
-📄 **Apuntes completos en PDF:** `macromoleculas/apuntes/Tema01_Proteinas_estructura.pdf` (69 páginas: teoría con dibujos, chuleta para identificar estructuras, ejercicios de examen resueltos y propuestos con solución). Fuente: `herramientas/fuentes_md/emm/T01_proteinas.md`.
+📄 **Apuntes completos en PDF:** `macromoleculas/apuntes/Tema01_Proteinas_estructura.pdf` (77 páginas: teoría con dibujos, chuleta para identificar estructuras, ejercicios de examen copiados tal cual y resueltos enteros —incluida la pregunta 1 completa de Enero 2026 y la del colágeno—, y propuestos con solución). Fuente: `herramientas/fuentes_md/emm/T01_proteinas.md`.
 
 ## 🗺️ Bloques del tema
 

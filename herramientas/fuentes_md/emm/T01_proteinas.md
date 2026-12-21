@@ -740,9 +740,33 @@ Además de nombrar el plegamiento, el profesor quiere que **describas lo que ves
 
 #### Tipo A · Describir una estructura del PDB
 
-##### EX-1 · Enero 2026, pregunta 1.1 (0,5 puntos) · Apotransferrina humana (PDB 2HAU)
+##### EX-1 · Enero 2026, pregunta 1 completa (3 puntos) · Apotransferrina humana y surfactantes
+
+Es la pregunta 1 del examen de Enero 2026 **tal cual**, con sus tres apartados. El 1.1 es puro Tema 1. El 1.2 y el 1.3 usan el **dicroísmo circular (CD)** y la **fluorescencia de Trp**, que veremos a fondo en el Tema 3; aquí te explico lo justo para resolverlos.
+
+<div class="enun" markdown="1">
+**1.** El equipo del Prof. Saptarshi Mukherjee (Pradesh, IN) ha estudiado la actividad tipo «*esterasa*» de la forma *apo* (sin hierro) de la transferrina sérica humana, cuya estructura se muestra a la derecha.
+
+**1.1.** Describa la estructura de la proteína: si es o no un oligómero, número de dominios por monómero, en qué clase de la clasificación estructural caerían sus dominios estructurales, etc.; y comente la figura en relación con los experimentos que luego se muestran (ver 1.2). **(0,5 puntos)**
+</div>
 
 [[IMG img/emm01/ex_ene26_11.jpg 100%]]
+
+<div class="enun" markdown="1">
+**1.2.** En su estudio, comienzan analizando el efecto de **4 agentes surfactantes** diferentes —bromuros de Hexadecil-trimetilamonio (CTAB), dodecil-trimetilamonio (DTAB), tetradecil-trimetilamonio (TTAB) y, también, SDS— sobre la proteína, haciendo valoraciones, como lo que se muestra parcialmente (Flu = fluorescencia) debajo de este texto.
+
+Explique brevemente el fundamento de las dos técnicas empleadas **(0,5 puntos)**. Luego, interprete y razone los resultados, teniendo en cuenta que CMC es la concentración a partir de la cual un detergente comienza a formar micelas. **(1 punto)**
+</div>
+
+[[IMG img/emm01/ex_ene26_12.jpg 85%]]
+
+<div class="enun" markdown="1">
+**1.3.** Dibuje un esquema que explique en detalle la interpretación que usted ha hecho de los resultados, explicando lo que sucede durante las valoraciones de los detergentes **(0,5 puntos)**, y haga un pie de figura al mismo que sea realmente informativo y ayude a interpretarlo **(0,5 puntos)**.
+
+*(Puntuación máxima: 3,0 puntos)*
+</div>
+
+###### Apartado 1.1: describir la estructura
 
 **Cómo se hace:** sigue el paso 3 de la chuleta: oligómero, dominios, clase, cofactores, residuos señalados y relación con la técnica.
 
@@ -752,34 +776,80 @@ Además de nombrar el plegamiento, el profesor quiere que **describas lo que ves
 
 <p class="cap">2HAU coloreada por subdominios (rangos aproximados): N1 en amarillo, N2 en rosa, C1 en lila, C2 en turquesa, conector en gris y Trp en naranja.</p>
 
-> **Respuesta de 10:**
+> **Respuesta de 10 (1.1):**
 >
 > - **Oligomerización:** la apotransferrina es un **monómero**: una sola cadena de unos 680 residuos.
-> - **Dominios:** tiene **dos lóbulos** homólogos (N y C) unidos por un conector, y **cada lóbulo tiene dos subdominios** (N1/N2 y C1/C2). En total, **4 dominios estructurales**.
+> - **Dominios:** tiene **dos lóbulos** homólogos (N y C) unidos por un **conector** (*linker*), y **cada lóbulo tiene dos subdominios** (N1/N2 y C1/C2). En total, **4 dominios estructurales**.
 > - **Clase:** cada subdominio es de clase **α/β**: una **lámina β central rodeada de hélices α**, del tipo lámina abierta.
 > - **Hierro:** el hierro se une en la **hendidura entre los dos subdominios** de cada lóbulo. En la forma **apo** (sin hierro) la hendidura está **abierta**.
-> - **Relación con los experimentos:** la figura señala los **8 Trp** (W8, W128 y W264 en el lóbulo N; W344, W358, W441, W460 y W550 en el C) porque son los **fluoróforos intrínsecos** que se siguen en la **fluorescencia** de la pregunta 1.2. Algunos están cerca de las hendiduras, así que su fluorescencia cambia si los surfactantes alteran el plegamiento o se unen ahí. Como tiene muchas hélices y láminas, el **CD en el UV lejano** también sirve para seguir los cambios de estructura secundaria.
+> - **Relación con los experimentos:** la figura señala los **8 Trp** (W8, W128 y W264 en el lóbulo N; W344, W358, W441, W460 y W550 en el C) porque son los **fluoróforos intrínsecos** que se siguen en la **fluorescencia** del apartado 1.2. Están repartidos por los cuatro subdominios y algunos cerca de las hendiduras, así que su fluorescencia cambia si los surfactantes alteran el plegamiento o se unen cerca. Como tiene muchas hélices y láminas, el **CD en el UV lejano** sirve para seguir los cambios de estructura secundaria.
 
 ⚠️ Los límites exactos de los subdominios del dibujo son aproximados. En el examen basta con decir que hay 2 lóbulos × 2 subdominios.
 
+###### Apartado 1.2: fundamento de las dos técnicas e interpretación
+
+**Lo justo de cada técnica** (a fondo en el Tema 3):
+
+- **Dicroísmo circular (CD) en el UV lejano** (figura a). La luz polarizada circularmente puede girar a la derecha o a la izquierda. Una molécula **quiral** absorbe distinto una que otra, y esa diferencia es el **CD** (se da como **elipticidad, θ**). En el UV lejano (190–250 nm) quien absorbe es el **enlace peptídico**, y como en una hélice o en una lámina los enlaces peptídicos están ordenados de forma quiral, cada estructura secundaria da una **forma de espectro característica**: la **hélice α** da **dos mínimos a 208 y 222 nm**; la **lámina β**, un mínimo hacia **217 nm**; el **ovillo desordenado**, un mínimo hacia **200 nm**. Sirve para ver **qué estructura secundaria** hay y **si cambia**.
+- **Fluorescencia del Trp** (figuras b y e). El **Trp** es fluorescente: se excita hacia **280–295 nm** y **emite** hacia **330–350 nm**. Su emisión es **muy sensible a su entorno**: en un entorno **apolar** (enterrado) emite más hacia el azul (λmax ≈ 330 nm) y, si se expone al **agua**, el máximo se va al **rojo** (≈ 350 nm). Además, los grupos cercanos pueden **apagar** (*quench*) su fluorescencia. Así que la **intensidad** y el **λmax** informan de lo que pasa **alrededor de cada Trp**, es decir, de cambios de **estructura terciaria** o de **unión** de algo cerca.
+
+**Cómo se lee cada figura:**
+
+1. **Figura a (CD con CTAB de 0 a 3 mM).** La proteína sola (verde oscuro) tiene **dos mínimos, ≈ 209 y ≈ 220 nm**: tiene **hélices α** (mezcladas con láminas β, como corresponde a una proteína α/β). Al añadir CTAB, el mínimo de 208 nm se hace **algo más negativo** (de ≈ −10 500 a ≈ −12 300) y el de 222 nm **casi no cambia**. La forma del espectro **se mantiene**: **no se despliega**, porque un despliegue daría un mínimo a 200 nm y la pérdida de la banda de 222 nm. Es un **cambio pequeño** de estructura secundaria. La línea rosa (**solo CTAB**) es el **control**: el surfactante solo no da señal, así que todo lo que se ve es de la proteína.
+2. **Figura b (fluorescencia con TTAB de 0 a 15 mM).** Al añadir TTAB, la **intensidad sube mucho** (unas 3 veces) y el máximo sigue hacia **340–350 nm**. Los Trp «notan» el surfactante: su **entorno cambia**, lo más probable porque el surfactante se une cerca, deja a los Trp en un entorno **más apolar** y quita grupos que los apagaban.
+3. **Figura e (intensidad frente a [surfactante], escala log).** Las curvas de los tres surfactantes **catiónicos** tienen la **misma forma**, en tres tramos:
+    - por debajo de la **CAC** (*concentración de agregación crítica*: cuando el surfactante empieza a **unirse en grupo** sobre la proteína), la fluorescencia **no cambia**;
+    - entre la **CAC** y la **CMC** (**región premicelar**) **sube mucho**: los monómeros de surfactante se van uniendo a la proteína;
+    - por encima de la **CMC** (**región posmicelar**) **baja algo**: el surfactante sobrante forma **micelas libres**.
+4. **Compara los surfactantes.** CTAB, TTAB y DTAB tienen la **misma cabeza** (trimetilamonio, **positiva**) y solo cambia la **longitud de la cola**: C16, C14 y C12. La CAC y la CMC van **CTAB < TTAB < DTAB** (≈ 0,03, 0,25 y 2 mM de CAC): **cuanto más larga y más hidrofóbica es la cola, antes se une** (a menor concentración). Eso demuestra que el **efecto hidrofóbico** participa en la unión.
+5. **El SDS es distinto.** Tiene la misma cola que el DTAB (C12), pero su cabeza es **negativa** (sulfato), y el efecto que produce es **mucho menor**. La transferrina tiene un **pI ≈ 5,5–6** (⚠️ dato que no da el enunciado), así que a pH fisiológico tiene **carga neta negativa**: **atrae** a los surfactantes **catiónicos** y **repele** al SDS. Así que la unión también tiene una parte **electrostática**.
+
+> **Respuesta de 10 (1.2):**
+>
+> - **Fundamento del CD:** el CD mide la **diferencia de absorción** de la luz polarizada circularmente a la izquierda y a la derecha por una molécula quiral. En el UV lejano absorben los **enlaces peptídicos**, y su disposición en hélices α (mínimos a 208 y 222 nm), láminas β (mínimo a ≈ 217 nm) u ovillo (mínimo a ≈ 200 nm) da espectros característicos, así que informa de la **estructura secundaria**.
+> - **Fundamento de la fluorescencia:** el Trp se excita a 280–295 nm y emite a 330–350 nm. Su **intensidad y λmax** dependen de la **polaridad de su entorno** y de la presencia de grupos que lo **apagan**, así que informa de la **estructura terciaria** alrededor de los 8 Trp y de la **unión** de ligandos cerca de ellos.
+> - **CD:** la apo-hTF tiene mínimos a ≈ 209 y 220 nm, propios de una proteína α/β. El CTAB solo **intensifica ligeramente el mínimo de 208 nm** sin cambiar la forma del espectro: se **conserva la estructura secundaria** (no hay desnaturalización), con un pequeño reajuste. El control con solo CTAB no da señal.
+> - **Fluorescencia:** el TTAB **aumenta la intensidad** de emisión sin un gran desplazamiento del máximo: el surfactante se une cerca de los Trp y los deja en un entorno más **apolar** o menos apagado.
+> - **Valoraciones:** con los tres surfactantes catiónicos, la fluorescencia no cambia hasta la **CAC**; entre la CAC y la **CMC** aumenta de forma **cooperativa**, porque los monómeros se unen a la proteína; por encima de la CMC disminuye algo, porque el surfactante forma **micelas libres** y la proteína se expande un poco, exponiendo algún Trp al agua. CAC y CMC siguen el orden **CTAB (C16) < TTAB (C14) < DTAB (C12)**: cuanto más larga la cadena, menor concentración hace falta, así que la unión tiene un fuerte componente **hidrofóbico**. El **SDS** (aniónico) apenas tiene efecto: la proteína tiene **carga neta negativa** a pH fisiológico y repele su cabeza sulfato, así que la unión también es **electrostática** (cabeza catiónica con Asp/Glu).
+
+###### Apartado 1.3: esquema con pie de figura
+
+**Cómo se hace:** dibuja las tres etapas de la valoración (debajo de la CAC, entre la CAC y la CMC, por encima de la CMC) y, debajo, la curva de fluorescencia con las tres zonas marcadas. El pie tiene que poder entenderse **sin leer la respuesta**: qué es cada símbolo, qué pasa en cada zona y por qué.
+
+[[IMG img/emm01/f_ene26_esquema.jpg 100%]]
+
+> **Pie de figura de 10:** **Modelo de la interacción de la apotransferrina humana (apo-hTF) con surfactantes catiónicos de tipo alquiltrimetilamonio.** La proteína (lila) tiene carga neta negativa a pH fisiológico (−) y 8 Trp (★) repartidos por sus cuatro subdominios. **①** Por debajo de la concentración de agregación crítica (CAC), los monómeros de surfactante (cabeza catiónica, círculo rojo; cola hidrocarbonada, línea) apenas interaccionan y la fluorescencia de Trp es basal. **②** Entre la CAC y la CMC (región premicelar), los monómeros se unen de forma cooperativa a la superficie: la cabeza con los Asp/Glu y la cola con zonas hidrofóbicas próximas a los Trp, que quedan en un entorno más apolar y aumentan su emisión. La estructura secundaria se conserva (CD). **③** Por encima de la CMC, el surfactante sobrante forma micelas libres y la proteína se expande ligeramente, exponiendo algún Trp al disolvente, y la emisión disminuye. Abajo: intensidad de fluorescencia frente a [surfactante] (escala log). La CAC y la CMC disminuyen al alargarse la cola (CTAB C16 < TTAB C14 < DTAB C12), lo que indica una contribución hidrofóbica. El SDS (aniónico), repelido por la carga negativa de la proteína, produce un efecto mucho menor, lo que indica una contribución electrostática.
+
+⚠️ Lo que pasa exactamente por encima de la CMC (si la proteína se expande o si las micelas «roban» surfactante a la proteína) no se puede saber solo con estas figuras. En el examen basta con proponerlo de forma razonada, como aquí. **Errores en las respuestas de compañeros** (Comp. p. 10–15): en el 1.1 ponen «2 dominios» (son 2 lóbulos con 2 subdominios cada uno, 4 en total); en el 1.2 dicen que el Trp «absorbe fluorescencia» o «absorbe luz UV cuando se despliega» (el Trp **emite** fluorescencia), y sus reglas para leer el CD no son las de la diapositiva.
+
 #### Tipo B · Dibujar
 
-##### EX-2 · 1.ª convocatoria 2024 · «Dibuje tres aminoácidos»
+##### EX-2 · 1.ª convocatoria 2024 · Dibujar tres aminoácidos
 
-(Pregunta recordada por una compañera; no tenemos el enunciado exacto.)
+<div class="enun" markdown="1">
+**2. DIBUJAR 3 AMINOÁCIDOS:** con carga; sin carga: polares; no polares: hidrófobo.
 
-**Cómo se hace:** dibuja el **esqueleto común** igual en los tres y cambia solo la cadena lateral. Elige tres de grupos distintos para demostrar que conoces la clasificación.
+*(Es la pregunta tal como la recuerda una compañera en VIOQUE_2.pdf, p. 3; no tenemos el enunciado original del examen.)*
+</div>
+
+**Cómo se hace:** te piden **uno de cada grupo**: uno **con carga**, uno **polar sin carga** y uno **apolar (hidrófobo)**. Dibuja el **esqueleto común** igual en los tres y cambia solo la cadena lateral, y di en cada uno **por qué** es de ese grupo.
 
 > **Respuesta de 10** (dibujo y explicación):
 >
 > - **Esqueleto común:** H₂N–Cα(H)(R)–COOH. Indica que es un **L-aminoácido** y que a pH 7 está como **zwitterión** (NH₃⁺ y COO⁻).
-> - **Ser (polar neutro):** R = –CH₂–**OH**.
-> - **Asp (ácido):** R = –CH₂–**COO⁻**, con carga negativa a pH 7.
-> - **Lys (básico):** R = –(CH₂)₄–**NH₃⁺**, con carga positiva a pH 7.
+> - **Con carga: Asp**, R = –CH₂–**COO⁻**. Su carboxilo (pKa ≈ 3,9) está **desprotonado a pH 7**, con carga negativa. (También vale **Lys**, R = –(CH₂)₄–**NH₃⁺**, con carga positiva.)
+> - **Polar sin carga: Ser**, R = –CH₂–**OH**. El O es más electronegativo que el H, así que el enlace O–H es un **dipolo** y puede hacer **puentes de H** (dador y aceptor), pero no se ioniza a pH 7.
+> - **Apolar (hidrófobo): Val**, R = –CH(**CH₃**)₂. Solo tiene enlaces **C–H**, que no son polares: no hace puentes de H con el agua y tiende a quedar **enterrado** en el núcleo hidrofóbico.
 >
 > Los dibujos están en el apartado 2.5.
 
-##### EX-3 · 1.ª convocatoria 2024 · «Dibuje un motivo β-α-β, indicando sus restricciones e interacciones»
+##### EX-3 · 1.ª convocatoria 2024 · Dibujar un motivo β-α-β
+
+<div class="enun" markdown="1">
+**3.** Dibuja patrón beta-hélice-beta e indica las restricciones conformacionales y las interacciones que se dan entre ellas.
+
+*(Tal como la recuerda una compañera en VIOQUE_2.pdf, p. 4.)*
+</div>
 
 > **Respuesta de 10:** el dibujo del apartado 5.2 y estas ideas:
 >
@@ -831,6 +901,43 @@ Es el centro activo de una proteína **α** (todo hélices). Hay **dos iones met
 > - Las ramificadas sin O ni N (abajo a la izquierda y abajo a la derecha) son **Val, Leu o Ile**, que forman el bolsillo hidrofóbico del ácido graso.
 >
 > **Idea del ejercicio:** los metales se unen a **His, Asp y Glu** (N y O con pares de electrones libres) y los ligandos apolares se meten en bolsillos de **Val, Leu, Ile y Phe**.
+
+#### Tipo D · Proteínas fibrosas
+
+##### EX-6 · Péptidos de colágeno (ejercicio 14 de VIOQUE_3, pregunta completa)
+
+Es una pregunta de examen fotografiada (VIOQUE_3.pdf, p. 14). El apartado b es del Tema 1 (colágeno, apartado 10.3). El a es de **CD** (Tema 3), el c de **factores B** de rayos X (Tema 6) y el d de **DSC** (Tema 9); te los resuelvo aquí también, con lo justo de cada técnica.
+
+[[IMG img/emm01/ex_colageno.jpg 100%]]
+
+<div class="enun" markdown="1">
+El colágeno es el componente estructural más importante de la matriz extracelular. Dicha proteína presenta una triple hélice formada por tres cadenas polipeptídicas superenrolladas de largas repeticiones (G-X-Y). El equipo de Li y colaboradores han caracterizado distintos péptidos colágenomiméticos (CMPs) con permutaciones de la secuencia desde el punto de vista estructural.
+
+**a)** El primer análisis se muestra a la derecha. Indique qué técnica se ha utilizado, describa muy brevemente su fundamento, y explique qué información se obtiene, interpretando el resultado de la figura. **(1 punto)**
+
+**b)** ¿Qué aminoácidos aparecen en las repeticiones de la figura? **(0,5 puntos)**
+
+**c)** Posteriormente analizan estructuras de distintos colágenos procedentes de la base de datos PDB, obteniendo los resultados de la figura a la izquierda. Explique brevemente cómo se obtuvieron las estructuras y qué indican los gráficos. **(1 punto)**
+
+**d)** En una última comparación entre las distintas construcciones, hicieron el experimento que se muestra —con línea base sustraída— a la derecha. Indique qué técnica se ha utilizado, y qué información se obtiene de ella. **(1 punto)**
+
+*(Transcrito de la foto; algunas palabras están borrosas.)*
+</div>
+
+> **Respuesta de 10 (b):** las repeticiones son **Gly-X-Y**, y en la figura aparecen como **GPO** y **POG**: **G = glicina**, **P = prolina** y **O = 4-hidroxiprolina (Hyp)**.
+>
+> - **Gly** está **cada tres residuos** porque en la triple hélice esa posición queda **en el eje, en el centro**, donde las tres cadenas se tocan: solo cabe un residuo **sin cadena lateral** (cualquier otro chocaría: **impedimento estérico**).
+> - **Pro** y **Hyp** tienen el **anillo** que fija el ángulo φ y obligan a cada cadena a adoptar una hélice **levógira extendida de tipo poliprolina II**, que es la que se enrolla en la triple hélice.
+> - La **Hyp** se forma por **hidroxilación postraduccional** de la Pro (necesita **vitamina C**) y su OH **estabiliza** la triple hélice (sobre todo en la posición Y).
+> - GPO y POG son la **misma repetición** con el marco de lectura desplazado (permutaciones de la secuencia, como dice el enunciado).
+
+> **Respuesta (a), CD (Tema 3):** es **dicroísmo circular** seguido a **225 nm** frente a la **temperatura**. La triple hélice de colágeno (hélices de tipo poliprolina II) da una **banda positiva hacia 225 nm**, que desaparece al separarse las cadenas. La curva es una **sigmoide**: arriba, **triple hélice** (círculo superior de la foto); abajo, **cadenas sueltas** (círculo inferior). El **punto medio** es la **Tm** (temperatura a la que la mitad de las triples hélices se han deshecho). Comparando las Tm de los distintos CMP se ve **cuál forma la triple hélice más estable**: la de mayor Tm.
+
+> **Respuesta (c), factores B (Tema 6):** las estructuras del PDB se obtuvieron por **difracción de rayos X** de cristales de los péptidos: el **patrón de difracción** da un **mapa de densidad electrónica** sobre el que se construye el modelo atómico. Las barras son los **factores B** (factores de temperatura) de cada residuo, que miden **cuánto se mueve o qué desordenado está** cada átomo en el cristal: B bajo = rígido y bien definido; B alto = móvil. Lo esperable es que la **Gly** (en el centro de la triple hélice) tenga B **bajo** y que los residuos expuestos y los **extremos** de los péptidos tengan B **más alto**.
+
+> **Respuesta (d), DSC (Tema 9):** es **calorimetría diferencial de barrido (DSC)**: se calienta la muestra y se mide la **capacidad calorífica (Cp)** frente a la temperatura, restando la línea base. Cada **pico** es la transición de **triple hélice a cadenas sueltas**, que **absorbe calor**. El **máximo** del pico da la **Tm** y el **área** da la **entalpía (ΔH)** de la transición. Comparando los picos de las distintas construcciones (numeradas en la figura) se ve cuáles son más estables (**mayor Tm**).
+
+⚠️ **Error en la respuesta de los compañeros** (VIOQUE_3 p. 15): dicen «mayor entalpía = mayor estabilidad». La estabilidad se mide con **ΔG** (o, de forma práctica, con la **Tm**): una ΔH mayor puede compensarse con una ΔS mayor. ⚠️ Las figuras de la foto están muy borrosas: no se pueden leer los valores de Tm ni a qué péptido corresponde cada curva, así que la interpretación es la general.
 
 <div class="newpage"></div>
 

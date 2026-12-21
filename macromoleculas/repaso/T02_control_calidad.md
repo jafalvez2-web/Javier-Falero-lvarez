@@ -1,6 +1,6 @@
 # Tema 2. Control de calidad de las muestras
 
-📄 **Apuntes completos en PDF:** `macromoleculas/apuntes/Tema02_Control_calidad.pdf` (40 páginas: teoría con 20 dibujos propios, chuleta de qué técnica usar, 5 ejercicios de examen resueltos y 11 propuestos con solución). Fuente: `herramientas/fuentes_md/emm/T02_control_calidad.md`; dibujos en `herramientas/emm3d/figs_T02.py`.
+📄 **Apuntes completos en PDF:** `macromoleculas/apuntes/Tema02_Control_calidad.pdf` (47 páginas: teoría con 20 dibujos propios, chuleta de qué técnica usar, 5 preguntas de examen copiadas tal cual y resueltas enteras, y 11 propuestos con solución). Fuente: `herramientas/fuentes_md/emm/T02_control_calidad.md`; dibujos en `herramientas/emm3d/figs_T02.py`.
 
 **Importancia: ⭐⭐.** Nunca ha salido como pregunta entera; aparece como apartado o dato dentro de otras preguntas (PFTMK, Dic19-2, SLR1, Ene25-2.2).
 

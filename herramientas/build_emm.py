@@ -26,6 +26,7 @@ h2 {{ font-size: 12pt; font-weight: 700; margin: 20pt 0 8pt; page-break-after: a
 h3 {{ font-size: 10pt; font-weight: 700; color: {BR}; margin: 16pt 0 6pt; page-break-after: avoid; }}
 h4 {{ font-family: 'Economica', sans-serif; font-size: 17pt; font-weight: 700; color: {BR}; margin: 22pt 0 6pt; border-bottom: 1.5pt solid {LINE}; page-break-after: avoid; }}
 h5 {{ font-size: 9.8pt; font-weight: 700; text-decoration: underline; margin: 16pt 0 6pt; page-break-after: avoid; }}
+h6 {{ font-size: 9.6pt; font-weight: 700; color: {BR}; margin: 14pt 0 5pt; page-break-after: avoid; }}
 p {{ margin: 6pt 0 8pt; }}
 strong {{ font-weight: 700; }}
 table {{ border-collapse: collapse; width: 100%; margin: 8pt 0; font-size: 8.8pt; line-height: 1.45; }}
