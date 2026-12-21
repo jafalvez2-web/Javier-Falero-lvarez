@@ -102,6 +102,10 @@ El grupo amida del enlace peptídico tiene dos transiciones:
 
 Como hay un enlace peptídico **por residuo**, todas las proteínas absorben muchísimo por debajo de 230 nm. Y lo más importante: como los enlaces peptídicos están **ordenados** de forma distinta en una hélice, en una lámina o en un ovillo, estas mismas transiciones son las que «ven» el **dicroísmo circular** (apartado 5). (Para la Pro, la π→π* está hacia 200 nm, T3 diap. 24.)
 
+[[IMG img/emm03/r3_pept.jpg 75%]]
+
+<p class="cap">El cromóforo del UV lejano en 3D: un tramo de esqueleto real (proteína G, PDB 1PGA). Cada enlace peptídico (el C=O y el N–H del centro, por ejemplo) absorbe a 190–220 nm, y hay uno por residuo.</p>
+
 ## 3.2 Los aminoácidos aromáticos (UV cercano, 250–300 nm)
 
 Los anillos aromáticos de **Trp, Tyr y Phe** tienen electrones π deslocalizados que absorben en el **UV cercano** (T3 diap. 11):
@@ -114,6 +118,10 @@ Los anillos aromáticos de **Trp, Tyr y Phe** tienen electrones π deslocalizado
 
 [[IMG img/emm03/f_cromoforos.jpg 100%]]
 <p class="cap">Izquierda: el espectro de una proteína (escala logarítmica) está dominado por el enlace peptídico por debajo de 240 nm y por los aromáticos hacia 280 nm. Derecha: ε del Trp, la Tyr y la Phe. Por eso medir a 280 nm es, en la práctica, contar Trp y Tyr.</p>
+
+[[IMG img/emm03/r3_aromat.jpg 48%]]
+
+<p class="cap">Lisozima de clara de huevo (PDB 2LZT) con sus aromáticos en barras: 6 Trp (morado), 3 Tyr (verde) y 3 Phe (naranja). Con la tabla: ε₂₈₀ ≈ 6 × 5500 + 3 × 1490 ≈ 37 500 M⁻¹ cm⁻¹ (más algo de sus 4 disulfuros); los Trp mandan.</p>
 
 Esto explica por qué **una proteína sin Trp ni Tyr casi no absorbe a 280 nm** y hay que medirla de otra forma (a 205–214 nm, donde absorbe el enlace peptídico, o por un método colorimétrico). Además, los **puentes disulfuro** absorben débilmente hacia **250–270 nm** (transición n → σ*, T3 diap. 24).
 
@@ -221,6 +229,10 @@ La diapositiva lo resume en tres frases (T3 diap. 16): **el rendimiento cuántic
 - seguir el **plegamiento** y los cambios conformacionales,
 - analizar **interacciones cuaternarias**.
 
+[[IMG img/emm03/f_maleimida.jpg 92%]]
+
+<p class="cap">Dibujo propio: la maleimida reacciona con el –SH de la única Cys y la sonda queda pegada justo ahí.</p>
+
 ⚠️ Otras sondas que conviene conocer aunque no estén en la diapositiva: el **ANS**, que casi no fluoresce en agua y brilla al unirse a **parches hidrofóbicos expuestos** (sirve para detectar **glóbulos fundidos** e intermediarios), y la **tioflavina T (ThT)**, que brilla al unirse a **fibras amiloides** (la usa el paper de Coombs de tu carpeta).
 
 [[IMG img/emm03/d17.jpg 55%]]
@@ -257,6 +269,10 @@ La diapositiva lo resume en tres frases (T3 diap. 16): **el rendimiento cuántic
 - seguir **cambios conformacionales** en el tiempo,
 - y, con proteínas fluorescentes (CFP-YFP, CFP-Venus, como en la diapositiva), hacerlo **en células**.
 
+[[IMG img/emm03/r3_fret.jpg 55%]]
+
+<p class="cap">Cómo se monta un FRET intramolecular en una proteína real (lisozima del fago T4, PDB 2LZM): se mutan dos residuos de la superficie a Cys (aquí S44C e I150C, elegidos como ejemplo) y se marcan con el donador (verde) y el aceptor (rojo). Sus Cα están a ≈ 3,6 nm, dentro del rango del FRET. Si la proteína se abre o se cierra, cambia r y con ella E.</p>
+
 [[IMG img/emm03/d19.jpg 60%]]
 <p class="cap">Diapositiva del profesor (T3 diap. 19): (a) solapamiento espectral, (b) distancia menor de 10 nm y (c) orientación correcta, con el par CFP–Venus.</p>
 
@@ -288,6 +304,10 @@ Una molécula es **quiral** si no se puede superponer con su imagen en el espejo
 
 - por sus **centros quirales**: el **Cα** de todos los aminoácidos menos la Gly (y los carbonos C1'–C5' de los azúcares en los ácidos nucleicos);
 - por sus **conformaciones quirales**: la **hélice α** es dextrógira, la **lámina β** está retorcida y la doble hélice del DNA también gira hacia un lado.
+
+[[IMG img/emm03/f3_quiral.jpg 70%]]
+
+<p class="cap">Dibujo propio: la L-alanina y su imagen en el espejo (D). Por mucho que la gires, no la puedes superponer con la otra: eso es ser quiral.</p>
 
 Una molécula quiral trata distinto a la luz polarizada que gira hacia un lado que a la que gira hacia el otro. Hay dos fenómenos (T3 diap. 21):
 
@@ -334,6 +354,10 @@ En el **UV lejano** los que absorben son los **enlaces peptídicos** (n→π* a 
 
 [[IMG img/emm03/d25.jpg 60%]]
 <p class="cap">Diapositiva del profesor (T3 diap. 25): espectros de CD de la hélice α, la lámina β y el ovillo aleatorio.</p>
+
+[[IMG img/emm03/f_cd_estructuras.jpg 100%]]
+
+<p class="cap">Cada estructura con su espectro: una proteína toda α (mioglobina, PDB 1A6M) da la «W» con mínimos a 208 y 222 nm; una toda β (GFP, PDB 1EMA), un mínimo a 217 nm; una desordenada (dibujo de un conjunto de conformaciones), un pozo a 200 nm. Espectros esquemáticos.</p>
 
 **Una proteína real es una mezcla.** Su espectro es la **suma ponderada** de los espectros de referencia (más o menos). Por eso, con programas de **deconvolución** (como los de la tabla oculta de la diapositiva 33), se estima el **porcentaje** de hélice, lámina y ovillo. Esa estimación es **aproximada** (± 5–10 %), sobre todo para la lámina β. Lo que el CD hace muy bien es **comparar**: si la forma del espectro **cambia** o **no cambia** al añadir algo, al mutar o al calentar.
 
@@ -383,6 +407,10 @@ El enlace peptídico tiene varias bandas, y la importante es la **banda amida I 
 - los **puentes de hidrógeno**: si el O del C=O está formando un puente de H, el muelle se **«ablanda»** (k menor) y vibra a **menos cm⁻¹**;
 - el **acoplamiento entre los dipolos** de enlaces peptídicos vecinos, que depende de cómo estén ordenados.
 
+[[IMG img/emm03/r_anti.jpg 60%]]
+
+<p class="cap">Los C=O que vibran en la banda amida I, en una lámina β real (proteína G, PDB 1PGA). Cada C=O (rojo) está unido por un puente de H (naranja) a un N–H de la otra hebra: ese puente de H «ablanda» el muelle y baja la frecuencia.</p>
+
 Como en una hélice, en una lámina y en un ovillo los C=O forman puentes de H distintos y están ordenados de forma distinta, **la amida I da la estructura secundaria**, igual que el CD:
 
 | Estructura | Amida I (T3 diap. 28) | Tabla de la diap. 29 |
@@ -417,6 +445,10 @@ La diapositiva 29 añade la tensión **N–H** (≈ 3290–3300 cm⁻¹ en héli
 
 - **XANES** (hasta ≈ 40 eV por encima del umbral; predomina la **dispersión múltiple**): la **posición del umbral** da el **estado de oxidación** del metal y, con el **pre-pico**, su **geometría** de coordinación y su estado de espín.
 - **EXAFS** (de ≈ 40 eV hasta 1 keV; predomina la **dispersión simple**): con su **transformada de Fourier** se obtiene una función de distribución radial y, ajustándola a un modelo, el **número de ligandos (N)**, sus **distancias (R)** con mucha precisión y el **desorden** (factor de Debye-Waller, Δσ²).
+
+[[IMG img/emm03/r3_cu.jpg 50%]]
+
+<p class="cap">Lo que «ve» el XAS: el entorno del metal. Plastocianina (PDB 1PLC), con el Cu (esfera) unido a His37, Cys84, His87 y Met92. El EXAFS daría cuántos ligandos tiene (N = 4) y a qué distancia está cada uno; el XANES, si el cobre es Cu⁺ o Cu²⁺.</p>
 
 **Pros:** información **local de alta resolución** del entorno del metal, en **cualquier estado** (disolución, polvo, cristales) y permite análisis cinéticos. **Contras:** difícil de interpretar, solo ve el entorno del metal y necesita un **sincrotrón**.
 
@@ -507,6 +539,10 @@ Los apartados 2.1–2.4 de esta pregunta son de **RMN e ITC** (Temas 7 y 10). El
 
 **2.5** ¿Se podrían estudiar estas interacciones mediante fluorimetría? Justifique su respuesta y explique si espera ver diferencias entre los dos nanodiscos. **(0,5 puntos)**
 </div>
+
+[[IMG img/emm03/f3_nanodisco.jpg 100%]]
+
+<p class="cap">Dibujo propio del sistema (no es la figura del examen). Un nanodisco es un trocito de bicapa (lípidos en azul) rodeado por un cinturón de proteína (MSP, morado). El dominio PH lleva un Trp (★). Sin PI4P se acerca poco y de forma inespecífica; con PI4P (amarillo) se une de forma específica y el Trp puede quedar cerca de los lípidos. Ojo: la MSP también tiene Trp.</p>
 
 **Cómo se razona:**
 
@@ -654,6 +690,10 @@ El colágeno es el componente estructural más importante de la matriz extracelu
 </div>
 
 Es una pregunta **recordada** (no tenemos el enunciado ni la figura) sobre el mismo sistema que la pregunta 1 de **Enero 2025** (la lectina RSL dimetilada con el cucurbiturilo Q7, del grupo de P. Crowley). Lo que pregunta es el **CD**; la DSC, el SPR y la ITC van en sus temas (9 y 10).
+
+[[IMG img/emm03/f3_cucurbit.jpg 55%]]
+
+<p class="cap">Dibujo propio: los cucurbiturilos (anillos amarillos) se enhebran en las cadenas laterales de Lys dimetiladas que asoman en la superficie. No tocan el esqueleto, así que la estructura secundaria no tiene por qué cambiar.</p>
 
 **Respuesta de 10 (CD):** El CD en el UV lejano informa de la estructura secundaria. Si el cucurbiturilo solo se une a las **lisinas dimetiladas de la superficie**, la estructura secundaria **no cambia**: al añadir cantidades crecientes de macrociclo, el espectro de CD debe quedar **igual** (mismas bandas y misma intensidad). Si el espectro cambia o pierde intensidad, es que la unión **altera el plegamiento** o que se forman **ensamblajes o agregados** que dispersan la luz y deforman el espectro: por eso hay que medir a la vez la **dispersión de luz** (A a λ > 320 nm o DLS) como control. ⚠️ El macrociclo no es quiral y no da CD propio, pero hay que medirlo solo como blanco (como el «Only CTAB» de Enero 2026) y restarlo. En el **UV cercano**, en cambio, sí podría verse un cambio pequeño si el macrociclo se une cerca de un aromático (Phe, Tyr, Trp) y cambia su entorno.
 

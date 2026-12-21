@@ -1,0 +1,358 @@
+[
+ {
+  "name": "r3_pept",
+  "pdb": "pdb/1PGA.pdb",
+  "chains": [
+   "A"
+  ],
+  "res": [
+   2,
+   6
+  ],
+  "orient": "pca",
+  "mode": "bbsticks",
+  "cb": true,
+  "extra": [
+   {
+    "sel": {
+     "resi": 4,
+     "atom": [
+      "C",
+      "O",
+      "N",
+      "CA"
+     ]
+    },
+    "style": {
+     "stick": {
+      "radius": 0.32,
+      "colorscheme": "grayCarbon"
+     }
+    }
+   },
+   {
+    "sel": {
+     "resi": 5,
+     "atom": [
+      "N",
+      "CA"
+     ]
+    },
+    "style": {
+     "stick": {
+      "radius": 0.32,
+      "colorscheme": "grayCarbon"
+     }
+    }
+   }
+  ],
+  "labels": [
+   {
+    "sel": {
+     "resi": 4,
+     "atom": "O"
+    },
+    "text": "C=O",
+    "bg": "#ffd6d6",
+    "off": {
+     "x": 0,
+     "y": -28
+    }
+   },
+   {
+    "sel": {
+     "resi": 5,
+     "atom": "N"
+    },
+    "text": "N–H",
+    "bg": "#cfe8ff",
+    "off": {
+     "x": 0,
+     "y": 28
+    }
+   }
+  ]
+ },
+ {
+  "name": "r3_aromat",
+  "pdb": "pdb/2LZT.pdb",
+  "chains": [
+   "A"
+  ],
+  "orient": "pca",
+  "mode": "domains",
+  "domains": [
+   [
+    1,
+    129,
+    "#d4d4d4"
+   ]
+  ],
+  "extra": [
+   {
+    "sel": {
+     "resn": "TRP"
+    },
+    "style": {
+     "stick": {
+      "radius": 0.3,
+      "color": "#7a3fc0"
+     }
+    }
+   },
+   {
+    "sel": {
+     "resn": "TYR"
+    },
+    "style": {
+     "stick": {
+      "radius": 0.3,
+      "color": "#2bb04a"
+     }
+    }
+   },
+   {
+    "sel": {
+     "resn": "PHE"
+    },
+    "style": {
+     "stick": {
+      "radius": 0.3,
+      "color": "#f07c1a"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "name": "r3_fret",
+  "pdb": "pdb/2LZM.pdb",
+  "chains": [
+   "A"
+  ],
+  "orient": "pca",
+  "mode": "domains",
+  "domains": [
+   [
+    1,
+    164,
+    "#d4d4d4"
+   ]
+  ],
+  "extra": [
+   {
+    "sel": {
+     "resi": 44,
+     "atom": "CA"
+    },
+    "style": {
+     "sphere": {
+      "scale": 2.6,
+      "color": "#2bb04a"
+     }
+    }
+   },
+   {
+    "sel": {
+     "resi": 150,
+     "atom": "CA"
+    },
+    "style": {
+     "sphere": {
+      "scale": 2.6,
+      "color": "#e8202a"
+     }
+    }
+   }
+  ],
+  "lines": [
+   {
+    "a": {
+     "resi": 44,
+     "atom": "CA"
+    },
+    "b": {
+     "resi": 150,
+     "atom": "CA"
+    },
+    "text": "r ≈ 3,6 nm"
+   }
+  ],
+  "labels": [
+   {
+    "sel": {
+     "resi": 44,
+     "atom": "CA"
+    },
+    "text": "donador (S44C)",
+    "bg": "#d8f3dc",
+    "off": {
+     "x": 0,
+     "y": -38
+    }
+   },
+   {
+    "sel": {
+     "resi": 150,
+     "atom": "CA"
+    },
+    "text": "aceptor (I150C)",
+    "bg": "#ffd6d6",
+    "off": {
+     "x": 40,
+     "y": 55
+    }
+   }
+  ]
+ },
+ {
+  "name": "r3_alfa",
+  "pdb": "pdb/1A6M.pdb",
+  "chains": [
+   "A"
+  ],
+  "orient": "pca"
+ },
+ {
+  "name": "r3_cu",
+  "pdb": "pdb/1PLC.pdb",
+  "chains": [
+   "A"
+  ],
+  "orient": "pca",
+  "sticks": {
+   "resi": [
+    37,
+    84,
+    87,
+    92
+   ]
+  },
+  "ions": [
+   "CU"
+  ],
+  "setx": [
+   {
+    "sel": {
+     "resn": "CU"
+    },
+    "style": {
+     "sphere": {
+      "scale": 1.1,
+      "color": "#1f9e89"
+     }
+    }
+   }
+  ],
+  "labels": [
+   {
+    "sel": {
+     "resn": "CU"
+    },
+    "text": "Cu",
+    "bg": "#bdeee5",
+    "off": {
+     "x": 0,
+     "y": -40
+    }
+   },
+   {
+    "sel": {
+     "resi": 37,
+     "atom": "CA"
+    },
+    "text": "His37",
+    "off": {
+     "x": -70,
+     "y": -20
+    }
+   },
+   {
+    "sel": {
+     "resi": 84,
+     "atom": "CA"
+    },
+    "text": "Cys84",
+    "off": {
+     "x": -70,
+     "y": 25
+    }
+   },
+   {
+    "sel": {
+     "resi": 87,
+     "atom": "CA"
+    },
+    "text": "His87",
+    "off": {
+     "x": 60,
+     "y": -30
+    }
+   },
+   {
+    "sel": {
+     "resi": 92,
+     "atom": "CA"
+    },
+    "text": "Met92",
+    "off": {
+     "x": 60,
+     "y": 30
+    }
+   }
+  ],
+  "rot": [
+   [
+    "y",
+    180
+   ]
+  ]
+ },
+ {
+  "name": "r2_hb",
+  "pdb": "pdb/4HHB.pdb",
+  "chains": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "orient": "pca",
+  "mode": "chain",
+  "hetero": true
+ },
+ {
+  "name": "r2_y48",
+  "pdb": "pdb/1HRC.pdb",
+  "chains": [
+   "A"
+  ],
+  "orient": "pca",
+  "hetero": true,
+  "sticks": {
+   "resi": 48
+  },
+  "labels": [
+   {
+    "sel": {
+     "resi": 48,
+     "atom": "OH"
+    },
+    "text": "Tyr48 → pCMF",
+    "bg": "#ffe08a",
+    "off": {
+     "x": 0,
+     "y": -30
+    }
+   }
+  ]
+ },
+ {
+  "name": "r2_cytc",
+  "pdb": "pdb/1HRC.pdb",
+  "chains": [
+   "A"
+  ],
+  "orient": "pca"
+ }
+]

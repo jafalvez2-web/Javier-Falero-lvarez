@@ -46,6 +46,10 @@ La imagen del profesor de la «chatarra» convertida en una bola compacta resume
 
 Para responder a cada pregunta hay técnicas de **baja resolución** (rápidas y baratas, dan la masa aproximada: SEC y SDS-PAGE) y de **alta resolución** (dan la masa exacta: espectrometría de masas).
 
+[[IMG img/emm02/f_tres_preguntas.jpg 100%]]
+
+<p class="cap">Las tres preguntas del tema con proteínas reales en 3D. ① Identidad: citocromo c (PDB 1HRC) con la Tyr48 que se cambia en el mutante del ejemplo de la diapositiva. ② Oligomerización: la hemoglobina (PDB 4HHB) es un tetrámero, cuatro cadenas (cada color, una) con contactos fijos. ③ Agregación: grumos de distintos tamaños, con las copias de la proteína pegadas sin orden.</p>
+
 # 2.Masa molecular a baja resolución
 
 ## 2.1 Cromatografía de exclusión molecular (SEC)
@@ -104,6 +108,10 @@ La SDS-PAGE tiene un error de **varios kDa**. Eso no basta para responder a preg
 - **¿Tiene alguna modificación postraduccional** (fosforilación, oxidación, acetilación…)?
 
 La **espectrometría de masas (MS)** mide la masa con un error de **≈ 1 Da o menos**. El ejemplo de la diapositiva (Guerra-Castellano *et al.* 2015, T2 p. 5) es el citocromo c silvestre (WT) frente al mutante **Y48pCMF**, en el que la Tyr48 se cambia por p-carboximetil-fenilalanina, que imita una fosfotirosina. En la **SDS-PAGE** los dos dan **la misma banda**; en la **MS**, el WT sale a **12 235,3** y el mutante a **12 277,9**: **Δ ≈ 43 Da**. Cuadra con el cambio químico, porque el −OH de la Tyr (17 Da) se sustituye por un −CH₂−COOH (59 Da), que suma **42 Da**.
+
+[[IMG img/emm02/r2_y48.jpg 45%]]
+
+<p class="cap">Citocromo c (PDB 1HRC): la Tyr48 (barras naranjas) que se cambia por pCMF. Es un cambio de un solo residuo, de 42 Da en una proteína de 12 235 Da: en el gel no se nota, en MS sí.</p>
 
 [[IMG img/emm02/f_sds_vs_ms.jpg 100%]]
 
@@ -205,6 +213,10 @@ Para **identificar** una proteína (por ejemplo, una banda de un gel que no sabe
 
 ⚠️ En tus apuntes pones que la tripsina corta «K R en el C-terminal» pero no pones la excepción de la **Pro**, que sí está en la tabla de la diapositiva (columna «No corta»).
 
+[[IMG img/emm02/f_huella.jpg 100%]]
+
+<p class="cap">Dibujo propio de la huella peptídica con una secuencia inventada: la tripsina corta después de K y R (tijeras rojas) pero no antes de Pro (✗); cada trozo da un pico en el espectro de masas, y el conjunto de masas identifica la proteína.</p>
+
 # 4.Oligomerización y agregación
 
 ## 4.1 No es lo mismo
@@ -214,6 +226,10 @@ Las dos cosas significan «varias cadenas juntas», pero son muy distintas (T2 p
 [[IMG img/emm02/f_olig_agreg.jpg 100%]]
 
 - Un **oligómero** es parte del **estado nativo**: un **número fijo** de subunidades unidas por **contactos específicos**, como la hemoglobina (tetrámero). Todas las partículas son iguales (**monodisperso**) y es funcional.
+[[IMG img/emm02/r2_hb.jpg 42%]]
+
+<p class="cap">Un oligómero de verdad: la hemoglobina (PDB 4HHB), dos cadenas α y dos β (cada una de un color), siempre 4 y siempre unidas por los mismos contactos. Cada cadena lleva su hemo (barras).</p>
+
 - Un **agregado** suele deberse a la **desnaturalización**: las cadenas desplegadas exponen sus zonas **hidrofóbicas**, que se pegan unas con otras sin orden, igual que en el efecto hidrofóbico del Tema 1. Salen grumos de **todos los tamaños** (**polidisperso**), sin función y, muchas veces, **irreversibles**.
 
 ¿Por qué importa en el examen? Porque **un agregado estropea casi cualquier medida**. Dispersa la luz (falsea la absorbancia, la fluorescencia y el CD) y la agregación es un proceso **irreversible**, así que en un experimento de **desnaturalización** ya no hay equilibrio entre plegada y desplegada, y **la Tm que calcules no vale**. Es exactamente lo que pasa en Diciembre 2019 (EX-2).
@@ -305,6 +321,10 @@ Si tienes **el mismo número** de partículas de **5 nm** y de **50 nm** (diáme
 
 - **Radio cumulante** (*cumulant*): ajusta **un solo tamaño medio**, con una distribución **gaussiana** alrededor. Es para muestras **monodispersas** y da el **tamaño promedio** de las partículas y el **PDI**.
 - **Distribución de tamaños:** no supone ninguna forma y puede dar **varias poblaciones** (por ejemplo, monómero + agregados) con su **proporción**. Es para muestras **polidispersas**.
+
+[[IMG img/emm02/f_cumulantes.jpg 92%]]
+
+<p class="cap">Dibujo propio. Izquierda: el ajuste por cumulantes da un solo pico (un tamaño medio y el PDI). Derecha: el análisis de distribución puede separar el monómero de los agregados.</p>
 
 ### Índice de polidispersión (PDI)
 

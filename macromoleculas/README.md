@@ -40,8 +40,8 @@ No existe Tema 11: la numeración salta del 10 al 12 (confirmado por Javier).
 Sistema que pidió Javier: **un PDF por tema** con la teoría explicada desde cero, con ejemplos y gráficos (diapositivas del profesor e imágenes 3D de proteínas reales del PDB), después **los ejercicios de examen resueltos** y al final **ejercicios propuestos con sus soluciones**.
 
 - `apuntes/Tema01_Proteinas_estructura.pdf`: Tema 1 (72 páginas).
-- `apuntes/Tema02_Control_calidad.pdf`: Tema 2.
-- `apuntes/Tema03_Espectroscopia.pdf`: Tema 3, técnicas espectroscópicas (47 páginas).
+- `apuntes/Tema02_Control_calidad.pdf`: Tema 2 (34 páginas).
+- `apuntes/Tema03_Espectroscopia.pdf`: Tema 3, técnicas espectroscópicas (50 páginas).
 - Se monta con `python herramientas/build_emm.py herramientas/fuentes_md/emm/TNN_….md macromoleculas/apuntes/TemaNN_….pdf` (con el estilo de los apuntes de Javier: `apuntes/estilo_javier/TEMA_2_Javier.pdf`). Imágenes en `herramientas/img/emmNN/` (JPEG); las 3D se generan con `herramientas/emm3d/`.
 
 ## Exámenes y material de compañeros

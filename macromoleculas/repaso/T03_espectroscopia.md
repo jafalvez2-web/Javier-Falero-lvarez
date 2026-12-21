@@ -1,6 +1,6 @@
 # Tema 3. Técnicas espectroscópicas
 
-📄 **Apuntes completos en PDF:** `macromoleculas/apuntes/Tema03_Espectroscopia.pdf` (47 páginas: teoría con dibujos propios, diapositivas y renders 3D del citocromo c y la GFP; chuleta de qué técnica usar; 6 preguntas de examen copiadas tal cual y resueltas, y 11 propuestos con solución). Fuente: `herramientas/fuentes_md/emm/T03_espectroscopia.md`; dibujos en `herramientas/emm3d/figs_T03.py`; gráficas de examen redibujadas en `herramientas/emm3d/figs_examenes.py`.
+📄 **Apuntes completos en PDF:** `macromoleculas/apuntes/Tema03_Espectroscopia.pdf` (50 páginas: teoría con dibujos propios, diapositivas y renders 3D (enlace peptídico, aromáticos de la lisozima, FRET en la lisozima T4, quiralidad, CD de α/β/desordenada, láminas en IR, sitio de Cu para XAS, nanodiscos, cucurbiturilos); chuleta de qué técnica usar; 6 preguntas de examen copiadas tal cual y resueltas, y 11 propuestos con solución). Fuente: `herramientas/fuentes_md/emm/T03_espectroscopia.md`; dibujos en `herramientas/emm3d/figs_T03.py`; gráficas de examen redibujadas en `herramientas/emm3d/figs_examenes.py`.
 
 **Importancia: ⭐⭐⭐.** Fluorescencia y CD salen en casi todas las preguntas de estabilidad o interacción (Enero 2026 1.2–1.3 y 2.5, protimosina α, VIOQUE_3 ej. 7, 9 y 14).
 

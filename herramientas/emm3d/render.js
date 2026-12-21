@@ -54,6 +54,7 @@ const lib = fs.readFileSync(path.join(__dirname,'node_modules/3dmol/build/3Dmol-
             v.addCylinder({start:{x:o.x,y:o.y,z:o.z}, end:{x:n.x,y:n.y,z:n.z}, radius:0.09, color:j.hbcolor||'#f2a900', dashed:true, dashLength:0.25, gapLength:0.2, fromCap:1, toCap:1});
         }
       }
+      if (j.lines) for (const L of j.lines) { const A = v.selectedAtoms(L.a)[0], B = v.selectedAtoms(L.b)[0]; if (A && B) { v.addCylinder({start:{x:A.x,y:A.y,z:A.z}, end:{x:B.x,y:B.y,z:B.z}, radius:0.25, color:L.color||'black', dashed:true, dashLength:0.8, gapLength:0.5, fromCap:1, toCap:1}); if (L.text) v.addLabel(L.text,{position:{x:(A.x+B.x)/2,y:(A.y+B.y)/2,z:(A.z+B.z)/2}, inFront:true, fontSize:L.size||20, fontColor:'black', backgroundColor:'white', backgroundOpacity:0.9}); } }
       if (j.labels) for (const L of j.labels) { const at = v.selectedAtoms(L.sel); if (at.length) v.addLabel(L.text,{position:at[0], inFront:true, fontSize:L.size||20, fontColor:L.color||'black', backgroundColor:L.bg||'white', backgroundOpacity:L.bgo===undefined?0.85:L.bgo, borderThickness:0, screenOffset:L.off||{x:0,y:0}}); }
       v.zoomTo(sel);
       if (j.rot) for (const [ax,deg] of j.rot) v.rotate(deg,ax);
