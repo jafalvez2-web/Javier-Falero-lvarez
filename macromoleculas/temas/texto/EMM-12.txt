@@ -1,0 +1,234 @@
+=== Página 1 ===
+12. Estructura del DNA
+=== Página 2 ===
+Los tres componentes de un nucleótido
+=== Página 3 ===
+=== Página 4 ===
+ Tautómeros
+ Tautomería ceto-enólica
+ Ceto Enol
+Mayoritaria
+=== Página 5 ===
+=== Página 6 ===
+Ribosa
+=== Página 7 ===
+=== Página 8 ===
+=== Página 9 ===
+ Fruncido de la (deoxi‐)ribofuranosa
+El C3’ queda fuera del plano El C2’ queda fuera del plano
+y en el mismo lado que el C5’ y en el mismo lado que el C5’
+ 5’ 5’
+ 3’
+ 4’ 4’
+ 2’
+ 3’
+ 2’ 1’ 1’
+ Hélice A Hélices B y Z
+=== Página 10 ===
+Fruncido de la (deoxi‐)ribofuranosa
+=== Página 11 ===
+ Nucleósido
+E
+ Enlace N-glucosídico
+=== Página 12 ===
+Nucleósido
+=== Página 13 ===
+Enlace éster
+ Nucleósido + Fosfato = Nucleótido
+=== Página 14 ===
+=== Página 15 ===
+Terminología de los nucleótidos
+=== Página 16 ===
+=== Página 17 ===
+=== Página 18 ===
+=== Página 19 ===
+=== Página 20 ===
+ Polaridad
+5’ 3’
+ Enlace fosfodiéster
+=== Página 21 ===
+ Polaridad
+5’ 3’
+=== Página 22 ===
+=== Página 23 ===
+ REGLAS DE CHARGAFF
+ Erwin Chargaff
+1.- A=T: la cantidad de Adenina es igual a la cantidad de Timina.
+2.- C=G: la cantidad de Citosina es igual a la cantidad de Guanina.
+3.- (A+G)=(C+T): la cantidad de bases púricas (Adenina + Guanina)
+ es igual a la de bases pirimidínicas (Timina + Citosina).
+4.- (A+T)/(C+G): la proporción entre la cantidad de Adeninas y
+ Timinas y la cantidad de Citosinas y Guaninas es variable y
+ depende de la especie considerada.
+Existe diferencia en la composición de bases nitrogenadas de las
+distintas moléculas de ADN
+=== Página 24 ===
+Complementariedad de bases
+=== Página 25 ===
+=== Página 26 ===
+Surco mayor
+Surco menor
+=== Página 27 ===
+=== Página 28 ===
+=== Página 29 ===
+Las dos hebras son antiparalelas
+=== Página 30 ===
+Forma B Forma A Forma Z
+=== Página 31 ===
+=== Página 32 ===
+=== Página 33 ===
+ Comparación de las formas A, B y Z del DNA
+Parámetros de las hélices polinucleotidicas
+ Conformaciones de la ribosa
+=== Página 34 ===
+Interacciones que estabilizan la estructura de la doble hélice
+-Puentes de hidrógeno entre las bases nitrogenadas complementarias
+-Interacciones de apilamiento de las bases (pi-pi)
+-Interacciones de Van der Waals entre las bases
+-Efecto hidrofóbico
+=== Página 35 ===
+=== Página 36 ===
+Desnaturalización reversible del DNA
+=== Página 37 ===
+Hipercromicidad
+=== Página 38 ===
+La temperatura de desnaturalización depende
+ de la composición de bases del ADN
+=== Página 39 ===
+=== Página 40 ===
+helicase binds
+ 3’ 5’
+ single strand double strand
+ helicase translocates
+ helicase moves junction
+ displaces strand
+=== Página 41 ===
+=== Página 42 ===
+The Eagle Pub
+=== Página 43 ===
+=== Página 44 ===
+=== Página 45 ===
+=== Página 46 ===
+La estructura real del B-DNA presenta numerosas alteraciones
+locales en relación al modelo ideal de Watson y Crick”
+ Estructura del B-DNA según los
+ estudios de cristales moleculares
+=== Página 47 ===
+=== Página 48 ===
+(Alabeo)
+=== Página 49 ===
+(Deslizamiento) (Balanceo) (Torsión)
+=== Página 50 ===
+=== Página 51 ===
+=== Página 52 ===
+=== Página 53 ===
+3. Triples hélices y H-DNA
+ H-DNA. Una región del H-DNA tiene una hebra
+ con sólo purinas (azul) y una hebra con sólo
+ pirimidinas (marrón), lo que permite formar una
+ hélice de triple hebra al doblarse hacia atrás.
+=== Página 54 ===
+=== Página 55 ===
+=== Página 56 ===
+=== Página 57 ===
+Cuartetos de guanina
+=== Página 58 ===
+Cuartetos de guanina
+=== Página 59 ===
+Wen, Q., Guo, L., Bordbar, F. & Nie, Q. G‐Quadruplexes in Gene Regulation and Cellular Function. Wiley Interdiscip. Rev.: RNA 16,
+e70019 (2025).
+=== Página 60 ===
+Cuartetos de guanina
+=== Página 61 ===
+Cuartetos de guanina
+=== Página 62 ===
+=== Página 63 ===
+Curvatura del DNA (bending)
+Intrínseca (AAAAA)
+Inducida por proteínas
+=== Página 64 ===
+=== Página 65 ===
+Cuña
+Empalme
+=== Página 66 ===
+Inclinación Balanceo
+=== Página 67 ===
+=== Página 68 ===
+=== Página 69 ===
+=== Página 70 ===
+Superenrollamiento
+=== Página 71 ===
+=== Página 72 ===
+84 pb/8=10,5 pb/vuelta
+84 pb/7=12 pb/vuelta
+=== Página 73 ===
+ Parámetros del superenrollamiento
+L (Lk): Nº de enlace o ligamiento (Linking number)
+T: Torsión (Twist), Medida del enrollamiento helicoidal
+W: Retorcimiento (Writhe), W: Medida del enrollamiento del eje de la hélice
+ L=T+W
+=== Página 74 ===
+Ligamiento o número de enlace (Linking number): número de veces que una hebra
+de DNA se enrolla en sentido dextrógiro alrededor de la otra cuando el eje está
+confinado en un plano
+ Lk=8
+=== Página 75 ===
+=== Página 76 ===
+L=T+W
+=== Página 77 ===
+=== Página 78 ===
+L=T+W
+=== Página 79 ===
+L=T+W
+=== Página 80 ===
+ L0: Nº ligamiento molécula relajada
+L>L0: Superenrollamiento positivo L0=N/10,5
+L<L0: Superenrollamiento negativo
+ 200=2100/10,5
+ 198=2100/10,6 202=2100/10,4
+=== Página 81 ===
+=== Página 82 ===
+=== Página 83 ===
+=== Página 84 ===
+ Parámetros del superenrollamiento
+L (Lk): Nº de Enlace o Ligamiento (Linking Number)
+T: Torsión (Twist), Medida del enrollamiento helicoidal
+W: Retorcimiento (Writhe), Medida del enrollamiento del eje de la hélice
+L=T+W
+Densidad de superenrollamiento: s = (L-Lo)/Lo=DL/L0 Lo=N/10,5
+Ejemplo:
+Un círculo de 10.500 pares L=940; Lo=
+s = (940-1000)/1000 = -0,06
+100% W
+940=1.000-60: El eje de la hélice se cruza 60 veces sobre sí mismo
+100% T
+940=940+0: Desnaturalizado un segmento de 630 (60x10,5) pares de bases
+70% W, 30% T (más estable)
+940=982-42: El eje de la hélice se cruza 42 veces sobre sí mismo.
+Desnaturalizado un segmento de 189 (18x10,5) pares de bases
+=== Página 85 ===
+ Parámetros del superenrollamiento
+L (Lk): L (Lk): Nº de Enlace o Ligamiento (Linking Number)
+T: Torsión (Twist), Medida del enrollamiento helicoidal
+W: Retorcimiento (Writhe), Medida del enrollamiento del eje de la hélice
+L=T+W
+Densidad de superenrollamiento: s = (L-Lo)/Lo=DL/L0 Lo=N/10,5
+Ejemplo:
+Un círculo de 10.500 pares L=940; Lo=1000
+s = (940-1000)/1000 = -0,06
+100% W
+940=1.000-60: El eje de la hélice se cruza 60 veces sobre sí mismo
+100% T
+940=940+0: Desnaturalizado un segmento de 630 (60x10,5) pares de bases
+70% W, 30% T (más estable)
+940=982-42: El eje de la hélice se cruza 42 veces sobre sí mismo.
+Desnaturalizado un segmento de 189 (18x10,5) pares de bases
+=== Página 86 ===
+=== Página 87 ===
+=== Página 88 ===
+=== Página 89 ===
+=== Página 90 ===
+=== Página 91 ===
+=== Página 92 ===
+=== Página 93 ===
+=== Página 94 ===

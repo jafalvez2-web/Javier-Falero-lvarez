@@ -1,0 +1,302 @@
+=== Página 1 ===
+Tema 14. Proteínas de unión a DNA
+=== Página 2 ===
+Interacciones proteína-DNA
+-No específicas
+-Específicas de secuencia
+=== Página 3 ===
+=== Página 4 ===
+=== Página 5 ===
+=== Página 6 ===
+=== Página 7 ===
+=== Página 8 ===
+=== Página 9 ===
+Voet
+=== Página 10 ===
+ Figure 10.F23: The major core histones contain a conserved histone-fold domain.
+Adapted from K. Sarma and D. Reinberg, Nat. Rev. Mol. Cell Biol. 6 (2005): 139-
+149.
+=== Página 11 ===
+Histone fold
+=== Página 12 ===
+=== Página 13 ===
+=== Página 14 ===
+=== Página 15 ===
+La union de proteínas al DNA implica
+con frecuencia puentes de hidrógeno
+• Gln y Asn pueden formar puentes de
+ hidrógeno específicos con los H de N6 y C7
+ de la adenina
+• Arg pueden formar puentes de hidrógeno
+ específicos con pares de base C-G
+• El surco mayor tiene el tamaño apropiado
+ para -hélice y tiene grupos dispuestos para
+ formar puentes de hidrógeno
+=== Página 16 ===
+=== Página 17 ===
+Código de colores para las secuencias de reconocimiento en
+el surco mayor (a) y menor (b) del DNA
+=== Página 18 ===
+Código de colores para las secuencias de reconocimiento en el surco
+mayor (a) y menor (b) del DNA
+=== Página 19 ===
+1.Travers, A. & Muskhelishvili, G. DNA structure and function. The FEBS journal 282, 2279–2295 (2015).
+=== Página 20 ===
+Código de colores para las secuencias de reconocimiento en
+el surco mayor (a) y menor (b) del DNA
+=== Página 21 ===
+ Motivos de union a DNA
+• Miles de proteínas reguladoras diferentes utilizan
+ unas pocas organizaciones estructurales que se
+ denominan motivos
+ – Hélice-giro-hélice
+ • Utilizado por el repressor lac
+ – Homeodominio y dominios POU
+ – Hélice-lazo-hélice
+ – Dedo de zinc
+ – Cremallera de leucina
+ – Etc.
+=== Página 22 ===
+ Hélice-giro-hélice
+ Activadores y represores en Procariotas
+“Las hélices de reconocimiento interaccionan con el DNA a través de los surcos mayores, donde
+contactan con las bases”
+ (secuencia palindrómica)
+ RNA polimerasa
+ gen
+ regulador promotor genes estructurales
+ Transcripción
+ RNA mensajero
+ proteína complejo
+ represora represor-
+ inductor inductor
+ Traducción
+ Fig. 1. El motivo hélice-
+ giro-hélice en proteínas Proteínas
+ que se unen al DNA. La
+ hélice roja es llamada Fig. 2. Esquema de funcionamiento de represores y
+ de reconocimiento activadores en procariotas
+=== Página 23 ===
+Lambda Cro Hélice-giro-hélice
+Cuando el fago  infecta una célula pueden producirse:
+(1) crecimiento lítico
+(2) estado de lisogenia
+La proteína represora y la proteína Cro están implicadas en el proceso de regulación que determina
+la activación/inactivación de estos dos procesos.
+ Modelo del dímero Cro Diagrama esquemático Modelo relleno del dímero Cro unido al DNA
+ unido al DNA del dímero Cro
+ 34 A
+ Fig. 3. El motivo hélice-giro-hélice en lambda Cro unido al DNA (naranja) con dos
+ hélices de reconocimiento (rojo) del dímero Cro colocadas en el surco mayor del DNA
+=== Página 24 ===
+ Hélice-giro-hélice
+Proteína represora 434
+ Reconocimiento:
+ Gln 28
+ 2 enlaces de hidrógeno
+ Adenina del par 1(N6,N7)
+ (T14’-A1)
+ Gln 29
+ 1 enlace de hidrógeno
+ Guanina del par 2(O6)
+ (G13’-C2)
+ Vista general del complejo entre el represor 434 y una secuencia palindrómica de un
+ DNA sintético. Los dos sitios de unión del dímero del represor son idénticos. Las hélices
+ de reconocimiento están en rojas y la primera hélice del motivo hélice-giro-hélice en azul
+=== Página 25 ===
+ Hélice-giro-hélice
+(a) Complejo entre el represor (b) Puentes de hidrógeno entre Gln 28 y
+ 434 y un DNA sintético con la base adenina del par T14’-A1 en el
+ dos Gln (28 y 29) surco mayor del DNA
+Secuencia específica de las interacciones proteína-DNA entre el represor 434 y un DNA
+sintético
+=== Página 26 ===
+Represor de la lactosa
+=== Página 27 ===
+Represor de la lactosa
+=== Página 28 ===
+Interacciones no específicas DNA-proteínas
+=== Página 29 ===
+“ En el reconocimiento de las regiones operadoras del DNA
+intervienen diferentes interacciones entre la proteína y el DNA”
+ Puentes de hidrógeno entre el eje
+ azúcar-fosfato y la proteína ayudan
+ a anclar la proteína al DNA
+ Interacciones específicas de
+ secuencia entre el DNA y la
+ hélice de reconocimiento
+ La distorsión del DNA permite
+ interacciones estrechas con
+ otras regiones de la proteína
+ Diagrama esquemático de las principales interacciones entre el DNA y el motivo hélice-
+ giro-hélice en proteínas que interacionan con el DNA
+=== Página 30 ===
+=== Página 31 ===
+Represor del triptófano
+=== Página 32 ===
+La unión de Trp altera la posición relativa de las hélices de reconocimiento
+=== Página 33 ===
+Secuencia del operador lac
+=== Página 34 ===
+Distorsión en la hélice de DNA inducida por la unión del represor
+=== Página 35 ===
+La unión de CAP provoca curvatura en el DNA
+=== Página 36 ===
+La proteína Cro unida al DNA
+=== Página 37 ===
+ Homeodominios
+ “ La mayor parte de los factores de transcripción en
+ eucariotas poseen dominios con el motivo hélice-giro-hélice”
+ (homeodominios)
+ homeodominio represor lambda
+Fig. 10. Comparación de un motivo hélice-giro-hélice en homeodominios (a) y en el represor
+lambda (b).
+La hélice de reconocimiento (rojo) es más larga que en el motivo represor de procariotas.
+La primera hélice (verde en (a)) se orienta de forma diferente.
+=== Página 38 ===
+ Homeodominios
+Interacción DNA-Homeodominio
+=== Página 39 ===
+Las proteínas con homeodominios forman heterodímeros
+=== Página 40 ===
+dominios POU
+=== Página 41 ===
+dominios POU
+=== Página 42 ===
+Hélice-lazo-hélice (HLH)
+=== Página 43 ===
+Hélice-lazo-hélice (HLH)
+=== Página 44 ===
+Hélice-lazo-hélice (HLH)
+=== Página 45 ===
+Hélice-lazo-hélice (HLH)
+=== Página 46 ===
+Detalle de la interacción de un monómero de una proteína HLH
+con su secuencia de reconocimiento
+=== Página 47 ===
+Cremallera de leucina
+=== Página 48 ===
+Cremallera de leucina
+=== Página 49 ===
+Cremallera de leucina
+=== Página 50 ===
+ Dedos de zinc
+C2H2
+ C4
+ Zn2C6
+=== Página 51 ===
+“Los dedos de zinc son otro motivo estructural de
+interacción con el DNA”
+Motivo clásico de un dedo de zinc.
+(a) esquema del motivo.- alrededor de 30 residuos, con dos cisteínas y dos histidinas que
+ unen al átomo de zinc.
+b) estructura tridimensional con una alfa hélice a la izquierda y una horquilla beta
+ antiparalela a la derecha
+ Introduction to Protein Structure
+ Carl Branden & John Tooze
+ Garlan Publishing 1999
+=== Página 52 ===
+Dedos de zinc
+ Estructura de tres dedos de
+ zinc unidos a un DNA. Los tres dedos
+ coloreados de azul, rojo y verde se unen al
+ surco principal del DNA
+ Introduction to Protein Structure
+ Carl Branden & John Tooze
+ Garlan Publishing 1999
+=== Página 53 ===
+Introduction to Protein Structure
+Carl Branden & John Tooze
+Garlan Publishing 1999
+=== Página 54 ===
+Introduction to Protein Structure
+Carl Branden & John Tooze
+Garlan Publishing 1999
+=== Página 55 ===
+Receptor de glucocorticoide
+ Introduction to Protein Structure
+ Carl Branden & John Tooze
+ Garlan Publishing 1999
+=== Página 56 ===
+Receptor de glucocorticoide
+ Introduction to Protein Structure
+ Carl Branden & John Tooze
+ Garlan Publishing 1999
+=== Página 57 ===
+Receptor de glucocorticoide
+ Introduction to Protein Structure
+ Carl Branden & John Tooze
+ Garlan Publishing 1999
+=== Página 58 ===
+Interacciones específicas del receptor de glucocorticoide
+=== Página 59 ===
+GAL4: ejemplo de dedo de zinc Zn2Cys6
+ Introduction to Protein Structure
+ Carl Branden & John Tooze
+ Garlan Publishing 1999
+=== Página 60 ===
+GAL4: ejemplo de dedo de zinc Zn2Cys6
+=== Página 61 ===
+GAL4: ejemplo de dedo de zinc Zn2Cys6
+=== Página 62 ===
+La proteína TBP (TATA Binding Protein)
+=== Página 63 ===
+=== Página 64 ===
+Curvatura de la doble hélice cuando TBP se une a la caja TATA
+ El fragmento de DNA se curva en la región de la caja
+ TATA (naranja) de forma que las hélices del DNA a ambos
+ lados forma un ángulo de 110º.
+=== Página 65 ===
+=== Página 66 ===
+Interacciones específicas de secuencia entre TBP y la caja TATA
+=== Página 67 ===
+deslizamiento
+salto
+transferencia
+=== Página 68 ===
+ RNA polimerasa
+ gen
+regulador promotor genes estructurales
+ Transcripción
+ RNA mensajero
+proteína complejo
+represora represor-
+ inductor inductor
+ Traducción
+ Proteínas
+=== Página 69 ===
+DNA Represor Represor+Inductor
+ Ka (M-1) Ka (M-1)
+Operador (O1) 1013 1010
+Otro DNA 106 106
+Especificidad 107 104
+Operadores unidos 96% 3%
+Concentración de represor (10 copias/célula) es 10-8 M aprox.
+[DNA]/[Operador]=4,6x106/17≈2,7x105
+Operador+Represor Complejo específico
+ L L
+DNA+Represor Complejo inespecífico
+ L L
+=== Página 70 ===
+Lewin
+=== Página 71 ===
+10.2 Gel-shift assays identify protein-
+ DNA interactions
+ Figure 10-7
+=== Página 72 ===
+10.2 DNase I footprinting assays
+identify protein-DNA interactions
+ Figure 10-6
+=== Página 73 ===
+ 10.2 The footprint of RNA
+polymerase and lac repressor on the
+ lac control region
+ Figure 10-8
+=== Página 74 ===
+10.2 The lac control region contains
+ three critical cis-acting sites
+ Figure 10-9
+=== Página 75 ===
+Inmunoprecipitación de cromatina (CHIP)
+ Mediomix
+=== Página 76 ===

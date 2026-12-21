@@ -1,0 +1,308 @@
+=== Página 1 ===
+=== Página 2 ===
+ EM 14.6
+Estructura secundaria de la hélice del RNA de doble hebra
+ Diámetro 26 Å
+ Pb por vuelta 11
+ Desplazamiento 2.6 Å
+ Inclinación 20º
+ Conformación del azúcar C-3’ endo
+ Conformación del enlace glucosídico anti
+=== Página 3 ===
+ Hélice tipo A (RNA) Hélice tipo B (DNA)
+Surco mayor: Profundo Surco mayor: Ancho
+Surco menor: Superficial Surco menor: Estrecho
+=== Página 4 ===
+The Catalyst
+Tom Cech
+=== Página 5 ===
+ Plegamiento jerárquico de un tRNA
+ H2O Mg2+
+Assmann, S. M., Chou, H.-L., and Bevilacqua, P. C. (2023). Rock, scissors, paper: How RNA structure informs
+function. The Plant cell 35, 1671–1707. doi:10.1093/plcell/koad026.
+=== Página 6 ===
+ Complejidad estructural del RNA
+Bevilacqua, P. C., Ritchey, L. E., Su, Z., and Assmann, S. M. (2016). Genome-Wide Analysis of RNA Secondary Structure. Annu
+Rev Genet 50, 235–266. doi:10.1146/annurev-genet-120215-035034.
+=== Página 7 ===
+Estructuras secundarias del RNA
+ Horquilla
+ Hélice
+ Lazo interno
+ Lazo asimétrico Protuberancia
+ Cruce de 4 vías
+ Cadena sencilla
+=== Página 8 ===
+ EM 14.7
+ Tipos de estructuras secundarias del RNA
+ Horquilla
+Hebra Lazo
+simple interno
+ Protuberancia
+ RNA de
+ cadena
+ sencilla
+ Horquilla
+=== Página 9 ===
+Par de bases G-U en RNA
+=== Página 10 ===
+=== Página 11 ===
+Determinación de la estructura secundaria del RNA
+-Cálculo termodinámico
+-Análisis comparativo de secuencia (covariación)
+-Sondas de estructura (RNasas, reactivos químicos, etc)
+=== Página 12 ===
+=== Página 13 ===
+=== Página 14 ===
+=== Página 15 ===
+=== Página 16 ===
+=== Página 17 ===
+=== Página 18 ===
+=== Página 19 ===
+Mfold
+https://www.unafold.org/
+ViennaRNA Web Services
+http://rna.tbi.univie.ac.at/
+Freiburg RNA Tools
+http://rna.informatik.uni-freiburg.de:8080/
+=== Página 20 ===
+La estructura del RNA in vivo puede
+ser diferente de la basada en la
+predicción teórica de minimización
+de energía
+ Bevilacqua, P. C., Ritchey, L. E., Su, Z., and Assmann, S. M. (2016). Genome-Wide Analysis of RNA Secondary
+ Structure. Annu Rev Genet 50, 235–266. doi:10.1146/annurev-genet-120215-035034.
+=== Página 21 ===
+El problema: por cada segmento corto de bases ¿cuál
+de las secuencias complementarias es la correcta?
+ Por cada secuencia de 4 bases se espera una secuencia
+ complementaria perfecta cada 50 bases
+=== Página 22 ===
+ Análisis de covariación
+Se compara más de una secuencia homóloga y se observa si las variaciones
+son consistentes o no con cada uno de los posibles apareamientos
+SECUENCIA 1 --------CUCUC---------GAGAG--------CUUUC----------CUCUC-------
+SECUENCIA 2 --------CAUUC---------GAAAG--------CUUUC----------CUCUC-------
+SECUENCIA 3 --------CUGUC---------GACAG--------CUGUC----------CUCUC-------
+SECUENCIA 4 --------CUCUC---------GAUAC--------GUAUC----------CUCUC-------
+=== Página 23 ===
+=== Página 24 ===
+Análisis de covariación
+ El análisis de covariación permite identificar
+ interacciones a distancia si se dispone de un
+ número suficiente de secuencias homólogas
+ El análisis de covariación se basa en que la estructura
+ secundaria se conserva a pesar de la variación de
+ secuencia
+=== Página 25 ===
+ El análisis de covariación se basa en que la estructura
+secundaria se conserva a pesar de la variación de secuencia
+=== Página 26 ===
+Weeks KM. Advances in RNA structure analysis by chemical probing. Curr Opin Struct Biol. 2010, 20:295 -304
+=== Página 27 ===
+Sondas químicas para investigar la estructura del RNA
+ -DMS: Dimethyl sulfate
+ -EDC: 1-ethyl-3-(3-dimethylaminopropyl)carbodiimide
+ -OH●: Hydroxyl radicals
+ -Naz: nicotinoyl azide
+ -SHAPE: selective 2’-hydroxyl acylation and primer extension
+ Spitale, R. C., and Incarnato, D. (2023). Probing the
+ dynamic RNA structurome and its functions. Nat Rev
+ Genet 24, 178–196. doi:10.1038/s41576-022-00546-w.
+=== Página 28 ===
+Assmann, S. M., Chou, H.-L., and Bevilacqua, P. C. (2023). Rock, scissors, paper: How RNA structure informs
+function. The Plant cell 35, 1671–1707. doi:10.1093/plcell/koad026.
+=== Página 29 ===
+=== Página 30 ===
+Liebeg A, Waldsich C. Probing RNA structure within living cells. Methods Enzymol. 2009;468:219 -38.
+=== Página 31 ===
+ SHAPE
+Selective 2’-Hydroxyl Acylation Analyzed by Primer Extension
+=== Página 32 ===
+Weeks KM, Mauger DM. Exploring RNA structural codes with SHAPE chemistry. Acc Chem Res. 2011, 44:1280-91
+=== Página 33 ===
+Weeks KM, Mauger DM. Exploring RNA structural codes with SHAPE chemistry. Acc Chem Res. 2011, 44:1280-91
+=== Página 34 ===
+=== Página 35 ===
+Weeks KM, Mauger DM. Exploring RNA structural codes with SHAPE chemistry. Acc Chem Res. 2011, 44:1280-91
+=== Página 36 ===
+=== Página 37 ===
+Siegfried, N. A., Busan, S., Rice, G. M., Nelson, J. A. E., & Weeks, K. M. (2014). RNA motif discovery
+by SHAPE and mutational profiling (SHAPE-MaP). Nature Methods, 11(9), 959–965.
+=== Página 38 ===
+RNasa Peso molecular Especificidad
+=== Página 39 ===
+OH C T1s C T1 C Pb OH
+ 60
+ 50
+ 40
+ 30
+ 20
+ Sensible a RNasa T1
+ 10 Sensible a Pb2+
+=== Página 40 ===
+El 2’-O debe estar “en línea” con el P y el 5’-O para un ataque nucleofílico efectivo
+Regulski, E. E., and Breaker, R. R. (2008). In-line probing analysis of riboswitches. Methods Mol Biol 419, 53–67.
+=== Página 41 ===
+ In-line probing
+ G46
+ G55
+ G27
+Regulski, E. E., and Breaker, R. R. (2008). In-line probing analysis of riboswitches. Methods Mol Biol 419,
+53–67. doi:10.1007/978-1-59745-033-1_4.
+=== Página 42 ===
+Watson-Crick
+Hoogsteen
+Surco menor
+“C-H”
+=== Página 43 ===
+=== Página 44 ===
+=== Página 45 ===
+=== Página 46 ===
+=== Página 47 ===
+=== Página 48 ===
+ Los cinco pares de bases no canónicos más frecuentes
+(A) A-G trans Hoogsteen/sugar-edge (GA Sheared)
+(B) G-A cis W.C./W.C. (GA imino)
+(C) U-A trans W.C./Hoogsteen (AU reverse Hoogsteen)
+(D) G-U trans W.C./W.C. (GU wobble)
+(E) A-C trans W.C./W.C. (AC wobble)
+=== Página 49 ===
+=== Página 50 ===
+=== Página 51 ===
+=== Página 52 ===
+=== Página 53 ===
+=== Página 54 ===
+=== Página 55 ===
+=== Página 56 ===
+Tetralazo GNRA
+ GNRA
+=== Página 57 ===
+Giro U (UNRN)
+UNCG
+CUYG
+=== Página 58 ===
+ Kink-turn (k-turn)
+K-turn.mov
+=== Página 59 ===
+ Cuartetos de G
+1.Wu, T.-Y., Lau, H. L., Santoso, R. J. & Kwok, C. K. RNA G-quadruplex structure targeting and imaging: recent advances and
+future directions. RNA (2025) doi:10.1261/rna.080587.125.
+=== Página 60 ===
+ Cuartetos de G
+1.Wu, T.-Y., Lau, H. L., Santoso, R. J. & Kwok, C. K. RNA G-quadruplex structure targeting and imaging: recent advances and
+future directions. RNA (2025) doi:10.1261/rna.080587.125.
+=== Página 61 ===
+Interacciones terciarias en el RNA
+Hélices coaxiales
+Seudonudos
+Horquillas besándose
+Receptor-tetralazo
+Motivo A-menor
+Cremallera de ribosa
+=== Página 62 ===
+=== Página 63 ===
+=== Página 64 ===
+ EM 14.11
+Seudonudo
+Estructura de NMR de un seudonudo clásico
+=== Página 65 ===
+=== Página 66 ===
+=== Página 67 ===
+5'
+ Cremallera de ribosa
+5'
+=== Página 68 ===
+=== Página 69 ===
+Receptor-tetralazo GNRA
+=== Página 70 ===
+=== Página 71 ===
+Motivo A menor
+=== Página 72 ===
+=== Página 73 ===
+ EM 14.12
+ Estructura secundaria en hoja de trébol de los tRNA
+ Púrpura: bases invariables
+ Brazo aceptor Azul: regiones del brazo D y el
+ brazo variable
+ Naranja: anticodón
+Brazo D Brazo TC Código de las bases:
+ Y: pirimidina
+ R: purina
+ Brazo variable  pseudouridina
+ T: ribotimidina
+ D: dihidrouridina
+ Brazo anticodón
+=== Página 74 ===
+ EM 14.13
+Apareamientos de bases poco habituales en el tRNA
+Todos corresponden al tRNAPhe de levadura. (a,b) algunos apareamientos poco
+habituales. (c,d) algunos ejemplos de interacciones triples. R: residuo ribosilo
+de la cadena de RNA. Las bases con los prefijos m están metiladas en el C que
+corresponde al subíndice
+=== Página 75 ===
+ EM 14.14
+Estructura tridimensional del tRNAPhe de levadura
+=== Página 76 ===
+Estructura del intrón de Tetrahymena
+=== Página 77 ===
+Iones metálicos en el intrón de Azoarcus
+=== Página 78 ===
+=== Página 79 ===
+=== Página 80 ===
+=== Página 81 ===
+=== Página 82 ===
+ ¿Una secuencia-una estructura?
+Lee, Y.-T. (2024). Nexus between RNA conformational dynamics and functional versatility. Curr Opin Struct Biol 89,
+102942. doi:10.1016/j.sbi.2024.102942.
+=== Página 83 ===
+Trampas cinéticas
+=== Página 84 ===
+Bonilla, S. L., Jones, A. N., and Incarnato, D. (2024). Structural and biophysical dissection of RNA conformational
+ensembles. Curr Opin Struct Biol 88, 102908. doi:10.1016/j.sbi.2024.102908.
+=== Página 85 ===
+Bonilla, S. L., Jones, A. N., and Incarnato, D. (2024). Structural and biophysical dissection of RNA conformational
+ensembles. Curr Opin Struct Biol 88, 102908. doi:10.1016/j.sbi.2024.102908.
+=== Página 86 ===
+Plegamiento co-transcripcional
+=== Página 87 ===
+Plegamiento co-transcripcional
+=== Página 88 ===
+=== Página 89 ===
+Mecanismo de atenuación es un mecanismo común en otros
+operones para la síntesis de aa
+=== Página 90 ===
+ Ribointerruptores
+Regulación de la expresión génica independiente de proteínas.
+Regulación directa por metabolitos. El RNA cambia su
+conformación en función de la presencia/ausencia de metabolito
+en el medio, regulando así la expresión del gen.
+ Plataforma
+ de Metabolito
+ Aptámero expresión ligando
+ mRNA 5’ 5’
+ Expresión génica activada Expresión génica inhibida
+ (ON) (OFF)
+ Ribointerruptor
+=== Página 91 ===
+=== Página 92 ===
+ Inhibición de la transcripción (OFF switches)
+Ribointerruptor en 5’ de gen implicado en la síntesis o utilización de FMN
+=== Página 93 ===
+ Inhibición de la traducción (OFF switches)
+Ribointerruptor en 5´de gen implicado en la síntesis de TPP
+=== Página 94 ===
+=== Página 95 ===
+A
+B
+C
+=== Página 96 ===
+Bose, R., Saleem, I., and Mustoe, A. M. (2024). Causes, functions, and therapeutic possibilities of RNA secondary
+structure ensembles and alternative states. Cell Chemical Biology 31, 17–35. doi:10.1016/j.chembiol.2023.12.010.
+=== Página 97 ===
+Bose, R., Saleem, I., and Mustoe, A. M. (2024). Causes, functions, and therapeutic possibilities of RNA secondary
+structure ensembles and alternative states. Cell Chemical Biology 31, 17–35. doi:10.1016/j.chembiol.2023.12.010.
+=== Página 98 ===
+Bose, R., Saleem, I., and Mustoe, A. M. (2024). Causes, functions, and therapeutic possibilities of RNA secondary
+structure ensembles and alternative states. Cell Chemical Biology 31, 17–35. doi:10.1016/j.chembiol.2023.12.010.
+=== Página 99 ===

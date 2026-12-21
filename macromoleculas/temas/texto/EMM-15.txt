@@ -1,0 +1,202 @@
+=== Página 1 ===
+Tema 15. Proteínas de unión a RNA
+ 1URN
+ COMPLEJO U1A-RNA
+=== Página 2 ===
+ Las proteínas de unión a RNA están implicadas en
+ multitud de procesos celulares
+RNA-protein interactions in vivo: global gets specific. (2012). RNA-protein interactions in vivo: global gets specific.
+Trends Biochem Sci. doi:10.1016/j.tibs.2012.02.005.
+=== Página 3 ===
+CBC: Cap Binding Complex
+PABP: Poly(A) Binding Protein
+=== Página 4 ===
+ Dominios comunes de unión a RNA
+ Dominio Topología Estructuras representativas (PDB ID)
+ RRM αβ Motivo RRM N-terminal de U1A (1URN)
+ KH (tipo I y
+ αβ Nova-1 KH3 (tipo I) (1EC6), NusA (tipo II) (2ASB)
+ tipo II)
+ dsRBD αβ dsRBD3 de Staufen (1EKZ)
+ ZnF-CCHH αβ Dedos 4-6 de TFIIIA (1UN6)
+ Poca estructura
+ ZnF-CCCH Dedos 1 y 2 de TIS11d (1RGO)
+ secundaria regular
+ S1 β Ribonucleasa II (2IX1), exosoma (2NN6)
+ PAZ αβ PAZ (1SI3), Argonauta (1U04), Dicer (2FFL)
+ PIWI αβ PIWI (1YTU), Argonauta (1U04)
+ TRAP β TRAP (1C9S)
+ Pumilio α Pumilio (1M8Y)
+ SAM α Vts1 (2ESE)
+Recopilado de Lunde, B., Moore, C. & Varani, G. RNA-binding proteins: modular design for efficient function. Nat Rev Mol Cell
+Biol 8, 479–490 (2007). https://doi.org/10.1038/nrm2178
+=== Página 5 ===
+Muchas proteínas de unión a RNA tienen una estructura modular
+Lunde, B., Moore, C. & Varani, G. RNA-binding proteins: modular design for efficient function. Nat Rev Mol Cell Biol 8, 479–490 (2007).
+https://doi.org/10.1038/nrm2178
+=== Página 6 ===
+ Los módulos de unión al RNA se combinan
+ para mayor especificidad y afinidad
+ Organización topológica
+Secuencias largas Moléculas diferentes
+ Secuencias distantes
+ Lunde, B., Moore, C. & Varani, G. RNA-binding proteins: modular design for efficient function. Nat Rev Mol Cell Biol 8, 479–490 (2007).
+ https://doi.org/10.1038/nrm2178
+=== Página 7 ===
+Los módulos de unión a RNA pueden combinarse con dominios
+enzimáticos para definir la especificidad del sustrato para la catálisis o
+para regular la actividad enzimática.
+ Lunde, B., Moore, C. & Varani, G. RNA-binding proteins: modular design for efficient function. Nat Rev Mol Cell Biol 8, 479–490 (2007).
+ https://doi.org/10.1038/nrm2178
+=== Página 8 ===
+A B
+=== Página 9 ===
+ Motivos ricos en Arg y Lys
+ No estructurados
+ Se pliegan al unirse al RNA
+ Phage λ N peptide–boxB RNA HIV Rev-RRE RNA
+ BIV Tat-Tar RNA
+Horquilla ß -hélice distorsionada -hélice
+ Chen, Y., and Varani, G. (2005). Protein families and RNA recognition.
+ FEBS J 272, 2088–2097. doi:10.1111/j.1742-4658.2005.04650.x.
+=== Página 10 ===
+ La proteína Tat se une a un surco mayor
+distorsionado por interacciones no canónicas
+RNA Tat-TAR DNA
+ U-A-U
+=== Página 11 ===
+ La proteína Tat activa la transcripción de HIV
+Rice AP. The HIV-1 Tat Protein: Mechanism of Action and Target for HIV-1 Cure Strategies. Curr Pharm Des. 2017;23(28):4098-
+4102. doi: 10.2174/1381612823666170704130635.
+=== Página 12 ===
+ La proteína Rev se une a un surco mayor
+distorsionado por interacciones no canónicas
+ HIV Rev-RRE RNA
+ G-G
+ A-G
+=== Página 13 ===
+La proteína Rev permite la salida del RNA genómico de
+ HIV al citoplasma
+=== Página 14 ===
+ Motivo RRM (RNA Recognition Motif)
+El más común de los motivos de unión a RNA (0,5-1% de los genes humanos)
+80-90 aminoácidos Topología 
+=== Página 15 ===
+Motivo RRM (RNA Recognition Motif)
+ 
+=== Página 16 ===
+Motivo RRM (RNA Recognition Motif)
+=== Página 17 ===
+Motivo RRM (RNA Recognition Motif)
+=== Página 18 ===
+ Motivo RRM (RNA Recognition Motif)
+Sex-lethal CBP20
+U1A
+ Nucleolina
+=== Página 19 ===
+Motivos RRM en tándem
+=== Página 20 ===
+Motivos RRM en interacciones proteína-proteína
+=== Página 21 ===
+ Motivos KH (hnRNP K Homology)
+~70 aminoácidos
+Secuencia conservada (I/L/V)-I-G-X-X-G-X-X-(I/L/V)
+3 y 3 con dos tipos de topología:
+-Tipo I 
+-Tipo II 
+ NusA
+ Tipo II
+=== Página 22 ===
+Motivos de unión a RNA de doble cadena (dsRBD)
+Topología 
+ ADAR1 RNasa III
+=== Página 23 ===
+Motivos de unión a RNA de doble cadena (dsRBD)
+ 
+=== Página 24 ===
+Interacciones no específicas con
+fosfatos y ribosas sobre dos
+surcos menores y un surco mayor
+=== Página 25 ===
+Interacciones no específicas con fosfatos y ribosas sobre
+dos surcos menores y un surco mayor
+ fosfato
+ 2’-OH
+=== Página 26 ===
+Dedo de zinc CCHH (C2H2)
+ X2-Cys-X2,4-Cys-X12-His-X3,4,5-His
+ TFIIIA-RNA 5S
+=== Página 27 ===
+Dedo de zinc CCCH
+ CX8CX5CX3H
+ TIS11d-RNA
+=== Página 28 ===
+ Dominio S1
+ ~70 aminoácidos organizados en un barril beta antiparalelo
+ formado por 5 hebras beta
+ Dominio S1 de la ribonucleasa E
+By Jawahar Swaminathan
+=== Página 29 ===
+ Dominio S1
+El dominio S1 se encuentra en muchas proteínas que interaccionan con RNA
+=== Página 30 ===
+ Dominios PAZ y PIWI
+ Dominio pAZ
+ unido a miRNA
+ Dominio PAZ
+Dominio PIWI
+ Argonauta
+=== Página 31 ===
+ Dominios PAZ y PIWI en proteínas
+ relacionadas con los miRNAs
+Medley, J. C., Panzade, G., and Zinovyeva, A. Y. (2021). microRNA strand selection: Unwinding the rules. WIREs RNA 12,
+e1627. doi:10.1002/wrna.1627.
+=== Página 32 ===
+ Argonauta
+Hutvagner, G., Simard, M. Argonaute proteins: key players in RNA silencing. Nat Rev Mol Cell Biol 9, 22–32 (2008).
+https://doi.org/10.1038/nrm2321
+=== Página 33 ===
+Dicer
+=== Página 34 ===
+Proteínas multiméricas
+=== Página 35 ===
+Mecanismo de acción de TRAP
+=== Página 36 ===
+=== Página 37 ===
+Proteínas PUF (Pumilio and FBP homology)
+=== Página 38 ===
+Pentatricopeptide proteins (PPR)
+ PDB 5I9F
+=== Página 39 ===
+ Proteínas Sm
+Heptámero de proteínas Sm eucariotas
+ U1 snRNP
+ Hexámero de Hfq en bacterias
+=== Página 40 ===
+Hfq (Host Factor for Q RNA replication)
+ Bob Plaag PDB ID:1KQ2
+ Proteína de la familia Sm
+=== Página 41 ===
+Hfq
+Vogel, J., and Luisi, B. F. (2011). Hfq and its constellation of RNA. Nat Rev Microbiol 9, 578–589. doi:10.1038/nrmicro2615.
+=== Página 42 ===
+ Hfq
+Santiago-Frangos, A., and Woodson, S. A. (2018). Hfq chaperone brings speed dating to bacterial sRNA. WIREs RNA,
+e1475. doi:10.1002/wrna.1475.
+=== Página 43 ===
+A: Hfq
+D: KOW motif
+E: Sm motif
+=== Página 44 ===
+=== Página 45 ===
+=== Página 46 ===
+PAR-CLIP (Photoactivatable Ribonucleoside-enhanced
+Crosslinking and Immunoprecipitation)
+ Jungkamp, A.-C., Stoeckius, M., Mecenas, D., Grün, D., Mastrobuoni, G., Kempa, S., et al. (2011). In vivo and transcriptome-
+ wide identification of RNA binding protein target sites. Mol Cell 44, 828–840. doi:10.1016/j.molcel.2011.11.009.
+=== Página 47 ===
+ Uso de aprendizaje automático (“machine learning”)
+ para identificar proteínas que unen RNA
+Annkatrin Bressin, Roman Schulte-Sasse, Davide Figini, Erika C Urdaneta, Benedikt M Beckmann, Annalisa Marsico, TriPepSVM: de novo prediction of RNA-binding
+proteins based on short amino acid motifs, Nucleic Acids Research, Volume 47, Issue 9, 21 May 2019, Pages 4406–4417, https://doi.org/10.1093/nar/gkz203
+=== Página 48 ===
