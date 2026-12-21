@@ -18,7 +18,13 @@ const lib = fs.readFileSync(path.join(__dirname,'node_modules/3dmol/build/3Dmol-
       v.setStyle({},{});
       const ssc = a => a.ss==='h' ? '#e8202a' : a.ss==='s' ? '#18b4c8' : '#9a9a9a';
       const chainCols = ['#e8202a','#18b4c8','#f2a900','#7a3fc0','#2bb04a','#ff7fbf'];
-      if (j.mode==='sticks') {
+      if (j.mode==='bbsticks') {
+        v.setStyle(sel,{});
+        if (j.cartoonAlpha) v.setStyle(sel,{cartoon:{colorfunc: ssc, opacity:j.cartoonAlpha, thickness:0.3}});
+        const bb = Object.assign({}, sel, {atom:['N','CA','C','O']});
+        v.addStyle(bb,{stick:{radius:0.22, colorscheme:'grayCarbon'}});
+        if (j.cb) v.addStyle(Object.assign({}, sel, {atom:'CB'}),{stick:{radius:0.22, colorscheme:'grayCarbon'}});
+      } else if (j.mode==='sticks') {
         v.setStyle(sel,{stick:{radius:0.25, colorscheme:'grayCarbon'}});
         if (j.ntlabel) { const at = v.selectedAtoms({atom:'N'}); if (at.length) v.addLabel('N-terminal',{position:at[0], screenOffset:{x:0,y:-55}, inFront:true, fontSize:22, fontColor:'black', backgroundColor:'#ffe08a', backgroundOpacity:0.9}); }
       } else if (j.mode==='rainbow') {
@@ -36,6 +42,19 @@ const lib = fs.readFileSync(path.join(__dirname,'node_modules/3dmol/build/3Dmol-
       if (j.hetero) v.addStyle({hetflag:true, not:{resn:['HOH','SO4','GOL','EDO','PO4','CL','NA','CA','MN','ZN','CU','FE']}},{stick:{radius:0.25}});
       if (j.ions) v.addStyle({resn:j.ions},{sphere:{scale:0.9}});
       if (j.spheres) v.addStyle(j.spheres,{sphere:{scale:0.8}});
+      if (j.extra) for (const e of j.extra) v.addStyle(e.sel, e.style);
+      if (j.setx) for (const e of j.setx) v.setStyle(e.sel, e.style);
+      if (j.hbonds) {
+        const at = v.selectedAtoms(sel);
+        const O = at.filter(a=>a.atom==='O'), N = at.filter(a=>a.atom==='N' && a.resn!=='PRO');
+        for (const o of O) for (const n of N) {
+          const d = Math.hypot(o.x-n.x,o.y-n.y,o.z-n.z);
+          const ok = j.hblist ? j.hblist.some(([x,y])=>x===o.resi && y===n.resi) : (o.chain!==n.chain || Math.abs(o.resi-n.resi)>=(j.hbmin||2));
+          if (d>2.5 && d<3.6 && ok)
+            v.addCylinder({start:{x:o.x,y:o.y,z:o.z}, end:{x:n.x,y:n.y,z:n.z}, radius:0.09, color:j.hbcolor||'#f2a900', dashed:true, dashLength:0.25, gapLength:0.2, fromCap:1, toCap:1});
+        }
+      }
+      if (j.labels) for (const L of j.labels) { const at = v.selectedAtoms(L.sel); if (at.length) v.addLabel(L.text,{position:at[0], inFront:true, fontSize:L.size||20, fontColor:L.color||'black', backgroundColor:L.bg||'white', backgroundOpacity:L.bgo===undefined?0.85:L.bgo, borderThickness:0, screenOffset:L.off||{x:0,y:0}}); }
       v.zoomTo(sel);
       if (j.rot) for (const [ax,deg] of j.rot) v.rotate(deg,ax);
       if (j.zoom) v.zoom(j.zoom);

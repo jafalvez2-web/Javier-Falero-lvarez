@@ -1,0 +1,633 @@
+[
+ {
+  "name": "r_helix_hb",
+  "pdb": "pdb/1A6M.pdb",
+  "chains": [
+   "A"
+  ],
+  "res": [
+   126,
+   145
+  ],
+  "orient": "pca",
+  "mode": "bbsticks",
+  "cb": true,
+  "cartoonAlpha": 0.25,
+  "hbonds": true,
+  "hblist": [
+   [
+    126,
+    130
+   ],
+   [
+    127,
+    131
+   ],
+   [
+    128,
+    132
+   ],
+   [
+    129,
+    133
+   ],
+   [
+    130,
+    134
+   ],
+   [
+    131,
+    135
+   ],
+   [
+    132,
+    136
+   ],
+   [
+    133,
+    137
+   ],
+   [
+    134,
+    138
+   ],
+   [
+    135,
+    139
+   ],
+   [
+    136,
+    140
+   ],
+   [
+    137,
+    141
+   ],
+   [
+    138,
+    142
+   ],
+   [
+    139,
+    143
+   ],
+   [
+    140,
+    144
+   ],
+   [
+    141,
+    145
+   ]
+  ],
+  "labels": [
+   {
+    "sel": {
+     "resi": 126,
+     "atom": "N"
+    },
+    "text": "N-terminal (\u03b4+)",
+    "bg": "#cfe8ff",
+    "off": {
+     "x": 0,
+     "y": -25
+    }
+   },
+   {
+    "sel": {
+     "resi": 145,
+     "atom": "C"
+    },
+    "text": "C-terminal (\u03b4\u2212)",
+    "bg": "#ffd6d6",
+    "off": {
+     "x": 0,
+     "y": 25
+    }
+   }
+  ],
+  "zoom": 1.6
+ },
+ {
+  "name": "r_turn",
+  "pdb": "pdb/1UBQ.pdb",
+  "chains": [
+   "A"
+  ],
+  "res": [
+   4,
+   13
+  ],
+  "orient": "pca",
+  "mode": "sticks",
+  "hbonds": true,
+  "hblist": [
+   [
+    7,
+    10
+   ],
+   [
+    5,
+    13
+   ],
+   [
+    13,
+    5
+   ]
+  ],
+  "labels": [
+   {
+    "sel": {
+     "resi": 7,
+     "atom": "CA"
+    },
+    "text": "i (Thr7)",
+    "bg": "#fff3c4"
+   },
+   {
+    "sel": {
+     "resi": 8,
+     "atom": "CA"
+    },
+    "text": "i+1 (Leu8)",
+    "bg": "#fff3c4"
+   },
+   {
+    "sel": {
+     "resi": 9,
+     "atom": "CA"
+    },
+    "text": "i+2 (Thr9)",
+    "bg": "#fff3c4"
+   },
+   {
+    "sel": {
+     "resi": 10,
+     "atom": "CA"
+    },
+    "text": "i+3 (Gly10)",
+    "bg": "#fff3c4"
+   }
+  ]
+ },
+ {
+  "name": "r_anti",
+  "pdb": "pdb/1PGA.pdb",
+  "chains": [
+   "A"
+  ],
+  "res": [
+   1,
+   20
+  ],
+  "orient": "pca",
+  "mode": "bbsticks",
+  "cb": true,
+  "cartoonAlpha": 0.3,
+  "hbonds": true,
+  "hbmin": 5,
+  "labels": [
+   {
+    "sel": {
+     "resi": 1,
+     "atom": "N"
+    },
+    "text": "N-terminal \u2192",
+    "bg": "#d9f3f6",
+    "off": {
+     "x": -30,
+     "y": -25
+    }
+   },
+   {
+    "sel": {
+     "resi": 20,
+     "atom": "C"
+    },
+    "text": "\u2190 C-terminal",
+    "bg": "#d9f3f6",
+    "off": {
+     "x": -30,
+     "y": 25
+    }
+   }
+  ]
+ },
+ {
+  "name": "r_par",
+  "pdb": "pdb/1PGA.pdb",
+  "chains": [
+   "A"
+  ],
+  "res": [
+   [
+    1,
+    9
+   ],
+   [
+    50,
+    57
+   ]
+  ],
+  "orient": "pca",
+  "mode": "bbsticks",
+  "cb": true,
+  "cartoonAlpha": 0.3,
+  "hbonds": true,
+  "hbmin": 5,
+  "labels": [
+   {
+    "sel": {
+     "resi": 1,
+     "atom": "N"
+    },
+    "text": "N (hebra 1)",
+    "bg": "#d9f3f6"
+   },
+   {
+    "sel": {
+     "resi": 50,
+     "atom": "N"
+    },
+    "text": "N (hebra 4)",
+    "bg": "#d9f3f6"
+   }
+  ]
+ },
+ {
+  "name": "r_ppii",
+  "pdb": "pdb/1BKV_a.pdb",
+  "chains": [
+   "A"
+  ],
+  "orient": "pca",
+  "mode": "bbsticks",
+  "setx": [
+   {
+    "sel": {},
+    "style": {
+     "stick": {
+      "radius": 0.22,
+      "colorscheme": "grayCarbon"
+     }
+    }
+   }
+  ],
+  "res": [
+   1,
+   13
+  ]
+ },
+ {
+  "name": "r_loop",
+  "pdb": "pdb/1HRC.pdb",
+  "chains": [
+   "A"
+  ],
+  "orient": "pca",
+  "mode": "domains",
+  "domains": [
+   [
+    1,
+    104,
+    "#bbbbbb"
+   ],
+   [
+    2,
+    14,
+    "#e8202a"
+   ],
+   [
+    49,
+    55,
+    "#e8202a"
+   ],
+   [
+    60,
+    70,
+    "#e8202a"
+   ],
+   [
+    87,
+    102,
+    "#e8202a"
+   ],
+   [
+    70,
+    85,
+    "#d21fd2"
+   ],
+   [
+    40,
+    57,
+    "#7a3fc0"
+   ]
+  ],
+  "hetero": true
+ },
+ {
+  "name": "r_hth",
+  "pdb": "pdb/1LMB.pdb",
+  "chains": [
+   "1",
+   "2",
+   "3"
+  ],
+  "orient": "pca",
+  "mode": "domains",
+  "domains": [
+   [
+    1,
+    92,
+    "#cccccc"
+   ],
+   [
+    33,
+    39,
+    "#f2a900"
+   ],
+   [
+    44,
+    52,
+    "#e8202a"
+   ]
+  ],
+  "setx": [
+   {
+    "sel": {
+     "chain": [
+      "1",
+      "2"
+     ]
+    },
+    "style": {
+     "cartoon": {
+      "color": "#9cc3ea"
+     },
+     "stick": {
+      "radius": 0.12,
+      "color": "#9cc3ea"
+     }
+    }
+   }
+  ],
+  "rot": [
+   [
+    "y",
+    180
+   ],
+   [
+    "x",
+    -60
+   ]
+  ]
+ },
+ {
+  "name": "r_ef",
+  "pdb": "pdb/1CLL.pdb",
+  "chains": [
+   "A"
+  ],
+  "orient": "pca",
+  "ions": [
+   "CA"
+  ],
+  "setx": [
+   {
+    "sel": {
+     "resn": "CA"
+    },
+    "style": {
+     "sphere": {
+      "scale": 1.0,
+      "color": "#2bb04a"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "name": "r_greek",
+  "pdb": "pdb/4GCR.pdb",
+  "chains": [
+   "A"
+  ],
+  "res": [
+   1,
+   87
+  ],
+  "orient": "pca",
+  "mode": "domains",
+  "domains": [
+   [
+    1,
+    87,
+    "#d9d9d9"
+   ],
+   [
+    2,
+    7,
+    "#2b6fd6"
+   ],
+   [
+    14,
+    18,
+    "#2bb04a"
+   ],
+   [
+    21,
+    23,
+    "#f2a900"
+   ],
+   [
+    34,
+    39,
+    "#e8202a"
+   ]
+  ],
+  "labels": [
+   {
+    "sel": {
+     "resi": 5,
+     "atom": "CA"
+    },
+    "text": "1",
+    "bg": "#2b6fd6",
+    "color": "white",
+    "size": 24
+   },
+   {
+    "sel": {
+     "resi": 16,
+     "atom": "CA"
+    },
+    "text": "2",
+    "bg": "#2bb04a",
+    "color": "white",
+    "size": 24
+   },
+   {
+    "sel": {
+     "resi": 22,
+     "atom": "CA"
+    },
+    "text": "3",
+    "bg": "#f2a900",
+    "color": "white",
+    "size": 24
+   },
+   {
+    "sel": {
+     "resi": 37,
+     "atom": "CA"
+    },
+    "text": "4",
+    "bg": "#e8202a",
+    "color": "white",
+    "size": 24
+   }
+  ]
+ },
+ {
+  "name": "r_jelly",
+  "pdb": "pdb/2BUK.pdb",
+  "chains": [
+   "A"
+  ],
+  "res": [
+   20,
+   195
+  ],
+  "orient": "sheet",
+  "mode": "domains",
+  "domains": [
+   [
+    20,
+    195,
+    "#d9d9d9"
+   ],
+   [
+    26,
+    37,
+    "#e8202a"
+   ],
+   [
+    43,
+    46,
+    "#f07c1a"
+   ],
+   [
+    64,
+    77,
+    "#f2c200"
+   ],
+   [
+    83,
+    92,
+    "#2bb04a"
+   ],
+   [
+    125,
+    135,
+    "#18b4c8"
+   ],
+   [
+    142,
+    155,
+    "#2b6fd6"
+   ],
+   [
+    170,
+    177,
+    "#7a3fc0"
+   ],
+   [
+    183,
+    193,
+    "#d21fd2"
+   ]
+  ],
+  "labels": [
+   {
+    "sel": {
+     "resi": 31,
+     "atom": "CA"
+    },
+    "text": "1",
+    "bg": "#e8202a",
+    "color": "white",
+    "size": 24
+   },
+   {
+    "sel": {
+     "resi": 44,
+     "atom": "CA"
+    },
+    "text": "2",
+    "bg": "#f07c1a",
+    "color": "white",
+    "size": 24
+   },
+   {
+    "sel": {
+     "resi": 70,
+     "atom": "CA"
+    },
+    "text": "3",
+    "bg": "#f2c200",
+    "color": "white",
+    "size": 24
+   },
+   {
+    "sel": {
+     "resi": 87,
+     "atom": "CA"
+    },
+    "text": "4",
+    "bg": "#2bb04a",
+    "color": "white",
+    "size": 24
+   },
+   {
+    "sel": {
+     "resi": 130,
+     "atom": "CA"
+    },
+    "text": "5",
+    "bg": "#18b4c8",
+    "color": "white",
+    "size": 24
+   },
+   {
+    "sel": {
+     "resi": 146,
+     "atom": "CA"
+    },
+    "text": "6",
+    "bg": "#2b6fd6",
+    "color": "white",
+    "size": 24
+   },
+   {
+    "sel": {
+     "resi": 173,
+     "atom": "CA"
+    },
+    "text": "7",
+    "bg": "#7a3fc0",
+    "color": "white",
+    "size": 24
+   },
+   {
+    "sel": {
+     "resi": 188,
+     "atom": "CA"
+    },
+    "text": "8",
+    "bg": "#d21fd2",
+    "color": "white",
+    "size": 24
+   }
+  ]
+ }
+]

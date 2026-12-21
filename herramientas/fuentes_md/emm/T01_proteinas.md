@@ -274,6 +274,10 @@ La cadena se enrolla como un muelle, con el paso justo para que **el C=O de cada
 
 [[IMG img/emm01/f_helice_hb.jpg 100%]]
 
+[[IMG img/emm01/r_helix_hb.jpg 92%]]
+
+<p class="cap">La misma idea en una hélice real (hélice H de la mioglobina, PDB 1A6M, residuos 126–145), con solo el esqueleto y el Cβ. Las líneas naranjas discontinuas son los puentes de H C=O(i)···H–N(i+4): todos van casi paralelos al eje y todos los grupos del esqueleto quedan emparejados. Los Cβ (las cadenas laterales) apuntan hacia fuera.</p>
+
 Sus parámetros (T1 p. 17) salen de esa geometría:
 
 - **3,6 residuos por vuelta**: es el giro necesario para que i quede frente a i+4.
@@ -300,6 +304,10 @@ De aquí sale la **héptada** de las superhélices (*coiled coils*, apartado 7.2
 
 Es una hélice **levógira**, muy **extendida**, de **3 residuos por vuelta** y **sin puentes de H internos** (T1 p. 19). Como no forma puentes de H consigo misma, aparece donde la cadena está **expuesta al disolvente** y puede formarlos con el agua: en lazos y en las **proteínas intrínsecamente desordenadas**. Tres hélices PPII enrolladas forman el **colágeno** (apartado 10.3).
 
+[[IMG img/emm01/r_ppii.jpg 85%]]
+
+<p class="cap">Una cadena de colágeno (PDB 1BKV, residuos 1–13, Pro e hidroxiprolina): fíjate en lo estirada que está comparada con la hélice α de arriba y en que no hay ningún puente de H dentro de la propia cadena.</p>
+
 ## 4.4 Las láminas β
 
 Una **hebra β** es un tramo de cadena **casi totalmente extendido**, en zigzag. Una hebra sola no puede formar puentes de H consigo misma, porque sus C=O y N–H apuntan hacia los lados. **Necesita otra hebra al lado**: los puentes de H se forman **entre hebras vecinas**, perpendiculares a ellas. Varias hebras unidas así forman una **lámina β** (T1 p. 22).
@@ -309,6 +317,10 @@ Una **hebra β** es un tramo de cadena **casi totalmente extendido**, en zigzag.
 [[IMG img/emm01/d43.jpg 49%]] [[IMG img/emm01/d44.jpg 49%]]
 
 <p class="cap">T1 p. 22: láminas paralelas y antiparalelas, y la torsión de la lámina.</p>
+
+[[IMG img/emm01/r_anti.jpg 49%]] [[IMG img/emm01/r_par.jpg 49%]]
+
+<p class="cap">En 3D, con una proteína real (proteína G, PDB 1PGA; esqueleto y Cβ). Izquierda: hebras 1 y 2, <b>antiparalelas</b> (una horquilla): los puentes de H (naranja) van rectos de una hebra a otra. Derecha: hebras 1 y 4, <b>paralelas</b> (las dos empiezan por el mismo lado): los puentes de H van inclinados. Los Cβ salen alternando arriba y abajo de la lámina.</p>
 
 - **Lámina antiparalela:** las hebras vecinas van en **sentidos opuestos** (↑↓↑↓). Los puentes de H quedan **lineales**, más estables. Para pasar de una hebra a la siguiente basta un **giro corto** (una horquilla β), así que es la disposición más común.
 - **Lámina paralela:** las hebras van en el **mismo sentido** (↑↑↑) y los puentes de H quedan algo **inclinados**. Además hay un problema de conexión: la hebra 1 acaba en un extremo de la lámina y la 2 empieza en el contrario, así que hace falta un **conector largo que cruce de vuelta**, que suele ser una hélice α. Es el motivo **β-α-β** (apartado 5.2), y por eso las láminas paralelas casi siempre van acompañadas de hélices.
@@ -324,7 +336,15 @@ Los **giros** son tramos cortos que **invierten la dirección de la cadena** (T1
 - **giro γ:** 3 residuos (puente i→i+2).
 - **giro α:** 5 residuos (puente i→i+4).
 
+[[IMG img/emm01/r_turn.jpg 62%]]
+
+<p class="cap">Giro β real en la ubiquitina (PDB 1UBQ, residuos 4–13, todos los átomos). La cadena viene por la izquierda, gira en Thr7-Leu8-Thr9-Gly10 y vuelve en sentido contrario. El puente de H que cierra el giro va del C=O de i (Thr7) al N–H de i+3 (Gly10). Los otros dos puentes de H (a la izquierda) ya son los de la horquilla que se forma después del giro. Fíjate en la Gly en i+3: sin cadena lateral, permite el doblez.</p>
+
 Los **lazos** son regiones sin un patrón regular y suelen estar en la **superficie**, expuestos al disolvente.
+
+[[IMG img/emm01/r_loop.jpg 48%]]
+
+<p class="cap">Citocromo c (PDB 1HRC): las hélices en rojo y dos lazos largos (morado, residuos 40–57, y magenta, 70–85) que rodean el hemo (barras grises). Son tramos sin hélice ni lámina, en la superficie de la proteína. Los lazos de este tipo, cuyos extremos quedan muy juntos, se llaman <b>lazos Ω</b> (⚠️ el nombre no viene en las diapositivas).</p>
 
 <div class="newpage"></div>
 
@@ -350,6 +370,10 @@ Dos hélices unidas por un giro corto (T1 p. 26). Aparece en proteínas que **un
 
 [[IMG img/emm01/d52.jpg 55%]]
 
+[[IMG img/emm01/r_ef.jpg 49%]] [[IMG img/emm01/r_hth.jpg 49%]]
+
+<p class="cap">Izquierda: calmodulina (PDB 1CLL), con 4 manos EF; cada Ca²⁺ (esfera verde) está sujeto por el lazo que une dos hélices. Derecha: represor del fago λ unido a DNA (PDB 1LMB): la hélice de reconocimiento (rojo) se mete en el surco mayor del DNA (azul) y la otra hélice del motivo (amarillo) la sostiene.</p>
+
 ### Horquilla β (*hairpin*)
 
 **Dos hebras antiparalelas consecutivas unidas por un giro corto** (T1 p. 29). La cadena llega al final de una hebra, da un giro cerrado y vuelve pegada a sí misma. Es la forma más sencilla de construir una lámina antiparalela.
@@ -374,9 +398,21 @@ Dos hélices unidas por un giro corto (T1 p. 26). Aparece en proteínas que **un
 
 **Cuatro hebras antiparalelas.** Las tres primeras van seguidas, cada una al lado de la anterior (unidas por horquillas). La **cuarta vuelve por un lazo largo y se coloca junto a la primera** (T1 p. 30). El nombre viene del dibujo de las cenefas de las cerámicas griegas, que tiene esa misma forma.
 
+[[IMG img/emm01/f3_greca.jpg 100%]]
+
+<p class="cap">Dibujo propio. Izquierda: la greca en 3D. Las hebras 1-2-3 van seguidas con horquillas, y la 4 vuelve por un lazo largo por encima para colocarse junto a la 1 (orden en la lámina: 4-1-2-3). Derecha: la cenefa griega que le da nombre.</p>
+
+[[IMG img/emm01/r_greek.jpg 55%]]
+
+<p class="cap">Una greca real: primer dominio de la γB-cristalina (PDB 4GCR, residuos 1–87). Las cuatro hebras de la primera greca, numeradas en el orden de la secuencia: la 4 (roja) acaba junto a la 1 (azul). El resto del dominio, en gris, es la segunda greca.</p>
+
 ### *Jelly roll* (brazo de gitano)
 
 **Ocho hebras antiparalelas organizadas en dos láminas** (T1 p. 31). Su nombre explica cómo se forma. Imagina una horquilla muy larga, con las hebras 1-2-3-4 emparejadas con las 8-7-6-5, y **enróllala sobre sí misma** como el bizcocho de un brazo de gitano. Al aplastar el rollo quedan **dos láminas enfrentadas**, un **sándwich β**, en el que las hebras vecinas **no son consecutivas** en la secuencia.
+
+[[IMG img/emm01/f3_jelly.jpg 100%]]
+
+<p class="cap">Dibujo propio: cómo se forma un <i>jelly roll</i>, paso a paso. ① Una horquilla muy larga en la que cada hebra se empareja con su «compañera» del otro brazo (1-8, 2-7, 3-6, 4-5). ② Se enrolla como el bizcocho de un brazo de gitano, y las parejas quedan una al lado de otra alrededor del rollo. ③ Al aplastar el rollo quedan dos láminas enfrentadas: 1-8-3-6 y 2-7-4-5. Por eso las hebras vecinas de una lámina no son consecutivas en la secuencia.</p>
 
 [[IMG img/emm01/d60.jpg 49%]] [[IMG img/emm01/d61.jpg 49%]]
 
@@ -438,6 +474,10 @@ Son **bases de datos** que clasifican jerárquicamente todos los dominios del PD
 | **H**omología | El parentesco evolutivo | Superfamilia de la triosa fosfato isomerasa |
 
 **SCOP** hace lo mismo con otros nombres (clase, *fold*, superfamilia, familia).
+
+[[IMG img/emm01/f_cath.jpg 100%]]
+
+<p class="cap">Dibujo propio: los cuatro niveles de CATH con el ejemplo del barril TIM.</p>
 
 <div class="newpage"></div>
 
@@ -590,6 +630,10 @@ También es un **sándwich β** de dos láminas, pero sus 8 hebras siguen la con
 
 <p class="cap">Monómero de TNF-α (PDB 1TNF). En el arcoíris se ve que las hebras vecinas no son consecutivas en la secuencia.</p>
 
+[[IMG img/emm01/r_jelly.jpg 40%]]
+
+<p class="cap">Un <i>jelly roll</i> de una cápside de virus (proteína de la cubierta del virus satélite de la necrosis del tabaco, PDB 2BUK), con sus 8 hebras numeradas y coloreadas en el orden de la secuencia (en los papers de virus se llaman B, C, D, E, F, G, H, I). Las hebras grises son tramos extra de esta proteína. Compara con el paso ③ del dibujo del apartado 5.2: las hebras vecinas son 1-8, 3-6…, no 1-2.</p>
+
 **¿Greca o *jelly roll*?** Las dos son sándwiches β y tienen **la misma arquitectura**: lo que cambia es la **topología** (el orden de conexión). Con una imagen 3D coloreada por estructura secundaria **no se pueden distinguir**, así que en el examen basta con decir **«sándwich β (tipo greca / *jelly roll*)»** y justificarlo. Si te dan el arcoíris o el diagrama topológico:
 
 - en el *jelly roll* hay **8 hebras** y los lazos **cruzan de una lámina a la otra** por los dos extremos;
@@ -639,6 +683,10 @@ Son **alargadas**, tienen **función estructural** y una **secuencia muy repetit
 | **Fibroína** (seda) | **(Gly-Ser-Gly-Ala-Gly-Ala)ₙ** | **Láminas β** apiladas. Como en la hebra las cadenas laterales se alternan, **una cara de la lámina es toda de Gly** y la otra de Ala/Ser. Las caras de Gly, sin cadena lateral, se apilan muy juntas. Es flexible pero no se estira. |
 | **Colágeno** (tendones, hueso) | **(Gly-X-Y)ₙ**, con X e Y = Pro o **hidroxiprolina** | **Triple hélice** de 3 hélices **PPII**. La Pro y la Hyp fijan la conformación PPII. Cada tercer residuo queda **en el eje de la triple hélice**, donde **solo cabe un H**, así que tiene que ser Gly. |
 
+[[IMG img/emm01/f3_fibroina.jpg 92%]]
+
+<p class="cap">Dibujo propio de la fibroína de la seda. Cada lámina tiene una cara con solo Gly (gris, un H) y otra con Ala/Ser (amarillo). Las láminas se apilan cara de Gly con cara de Gly (muy juntas) y cara de Ala con cara de Ala (más separadas). ⚠️ Las distancias (≈ 3,5 y 5,7 Å) son las de la bibliografía, no vienen en las diapositivas.</p>
+
 Las tres cadenas del colágeno se mantienen unidas por puentes de H **(Gly)N–H···O=C(X)** (T1 p. 20).
 
 [[IMG img/emm01/t_col.jpg 18%]] [[IMG img/emm01/d39.jpg 49%]]
@@ -667,6 +715,10 @@ Las hélices transmembrana suelen empaquetarse mediante **motivos GxxxG** (T1 p.
 **No tienen una estructura tridimensional fija**: existen como un **conjunto de conformaciones** que se interconvierten continuamente (T1 p. 45).
 
 ¿Por qué no se pliegan? Tienen **secuencias de baja complejidad**: muy ricas en **Gln, Ser, Pro, Gly y Ala**, o en residuos cargados, y **pobres en residuos hidrofóbicos**. Sin residuos hidrofóbicos **no puede formarse un núcleo hidrofóbico**, y por tanto falta la principal fuerza que impulsa el plegamiento (apartado 1.1). Tienden a adoptar conformación **PPII**, y muchas **se pliegan al unirse a su diana** (**plegamiento acoplado a la unión**).
+
+[[IMG img/emm01/f3_idp.jpg 100%]]
+
+<p class="cap">Dibujo propio. Izquierda: una IDP no tiene una estructura, sino muchas: cada línea es una «foto» distinta de la misma cadena. Derecha: al unirse a su diana, el tramo que la toca se pliega (aquí en hélice) y el resto sigue desordenado.</p>
 
 [[IMG img/emm01/d89.jpg 49%]] [[IMG img/emm01/d90.jpg 49%]]
 
