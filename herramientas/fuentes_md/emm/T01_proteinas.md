@@ -372,7 +372,7 @@ Dos hélices unidas por un giro corto (T1 p. 26). Aparece en proteínas que **un
 
 [[IMG img/emm01/r_ef.jpg 49%]] [[IMG img/emm01/r_hth.jpg 49%]]
 
-<p class="cap">Izquierda: calmodulina (PDB 1CLL), con 4 manos EF; cada Ca²⁺ (esfera verde) está sujeto por el lazo que une dos hélices. Derecha: represor del fago λ unido a DNA (PDB 1LMB): la hélice de reconocimiento (rojo) se mete en el surco mayor del DNA (azul) y la otra hélice del motivo (amarillo) la sostiene.</p>
+<p class="cap">Izquierda: calmodulina (PDB 1CLL), con 4 manos EF (2 en cada lóbulo); cada Ca²⁺ (esfera verde) está sujeto por el lazo que une dos hélices. La hélice larga del centro no es otro motivo: es la última hélice de la mano EF 2 que sigue sin cortarse y hace de primera hélice de la mano EF 3, uniendo los dos lóbulos (⚠️ en disolución su parte central es flexible). Derecha: represor del fago λ unido a DNA (PDB 1LMB): la hélice de reconocimiento (rojo) se mete en el surco mayor del DNA (azul) y la otra hélice del motivo (amarillo) la sostiene.</p>
 
 ### Horquilla β (*hairpin*)
 
