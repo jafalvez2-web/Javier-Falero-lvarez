@@ -13,13 +13,13 @@ Fuentes: `examenes/Examen_EMM_Enero2026.pdf`, `examenes/Examen_EMM_Diciembre2019
 | Pregunta | Apartado | Técnica | Tema | Estado |
 |---|---|---|---|---|
 | 1. Apotransferrina + surfactantes (3 p.) | 1.1 Describir 2HAU: monómero, 2 lóbulos unidos por un *linker*, 4 subdominios α/β, Trp (0,5) | Estructura de proteínas | **T1** | ✅ T1 (EX-1, solo el 1.1) |
-| | 1.2 Fundamento de CD UV lejano y fluorescencia de Trp, e interpretar con CMC (1,5) | Espectroscopía | **T3** | 🗂 banco → T3 |
-| | 1.3 Esquema de la valoración con pie de figura (1) | Espectroscopía | **T3** | 🗂 banco → T3 |
+| | 1.2 Fundamento de CD UV lejano y fluorescencia de Trp, e interpretar con CMC (1,5) | Espectroscopía | **T3** | ✅ T3 (EX-1) |
+| | 1.3 Esquema de la valoración con pie de figura (1) | Espectroscopía | **T3** | ✅ T3 (EX-1) |
 | 2. Dominio PH de CERT + nanodiscos (3,5 p.) | 2.1 Parámetros del ¹⁵N-¹H HSQC y su origen físico (0,75) | RMN | **T7** | pendiente |
 | | 2.2 Unión específica frente a inespecífica (0,75) | RMN | **T7** | pendiente |
 | | 2.3 ITC con y sin PI4P (0,75) | Interacciones | **T10** | pendiente |
 | | 2.4 Consistencia RMN-ITC (0,75) | RMN + ITC | **T10** | pendiente |
-| | 2.5 ¿Se podría por fluorimetría? (0,5) | Espectroscopía | **T3** (fluorescencia) | pendiente |
+| | 2.5 ¿Se podría por fluorimetría? (0,5) | Espectroscopía | **T3** (fluorescencia) | ✅ T3 (EX-2) |
 
 ### Enero 2025 (Comp. p. 1–5)
 
@@ -57,10 +57,11 @@ Fuentes: `examenes/Examen_EMM_Enero2026.pdf`, `examenes/Examen_EMM_Diciembre2019
 | | ¹H-¹³C HMQC de I11 e I198 con dTMP y dGMP | RMN | **T7** | 🗂 banco → T7 |
 | | 3) Dinámica molecular: RMSD de proteína, cadena principal y ligando | Dinámica | **T8** | 🗂 banco → T8 |
 | | 4) Parámetro adicional de la trayectoria | Dinámica | **T8** | 🗂 banco → T8 |
-| Protimosina α + histona H1 | smFRET: histogramas y fracción unida frente a [H1] | Espectroscopía | **T3** | pendiente |
-| | Kd frente a fuerza iónica | Interacciones | **T10** | pendiente |
-| | Fracción plegada con CD a 222 nm frente a fuerza iónica (o frente a pH, VIOQUE_4) | Espectroscopía | **T3** | pendiente |
-| | Requisitos de la muestra, controles y validación con otro método | Varios | **T10** | pendiente |
+| Protimosina α + histona H1 | smFRET: histogramas y fracción unida frente a [H1] | Espectroscopía | **T3** | ✅ T3 (EX-3) |
+| | Kd frente a fuerza iónica | Interacciones (se lee con el smFRET) | **T3** | ✅ T3 (EX-3, panel c) |
+| | Fracción plegada con CD a 222 nm frente a fuerza iónica (o frente a pH, VIOQUE_4) | Espectroscopía | **T3** | ✅ T3 (EX-3) |
+| | Requisitos de la muestra y controles | FRET | **T3** | ✅ T3 (EX-3) |
+| | Comprobar los resultados con otros métodos | Interacciones | **T10** | pendiente |
 | PriB + DnaT(63–87) (3,5 p.) | ¹⁵N-HSQC valorado y CSP por residuo | RMN | **T7** | pendiente |
 | | RMSF del péptido en la dinámica | Dinámica | **T8** | pendiente |
 | | Experimento que valide la dinámica | Dinámica | **T8** | pendiente |
@@ -87,10 +88,10 @@ Los ejercicios 1–6 repiten preguntas ya listadas: 1 = ARID, 2 = PFTMK, 3 = met
 
 | Ejercicio | Apartados / técnica | Tema | Estado |
 |---|---|---|---|
-| 7. Fluorescencia y CD dan Tm distintas → intermediarios | Espectroscopía + plegamiento | **T3** y **T9** | pendiente |
+| 7. Fluorescencia y CD dan Tm distintas → intermediarios | Espectroscopía + plegamiento | **T3** y **T9** | ✅ T3 (EX-4) |
 | 8. Mutantes, K<sub>M</sub> y pH (recordado) | Interacciones / cinética | **T10** | pendiente |
-| 9. Cucurbiturilos: CD, DSC, dispersión de luz, SPR e ITC (recordado) | CD (lo que pregunta) | **T3** | 🗂 banco → T3 |
-| | CD según cuánto macrociclo se añade | **T3** | 🗂 banco → T3 |
+| 9. Cucurbiturilos: CD, DSC, dispersión de luz, SPR e ITC (recordado) | CD (lo que pregunta) | **T3** | ✅ T3 (EX-6) |
+| | CD según cuánto macrociclo se añade | **T3** | ✅ T3 (EX-6) |
 | | DSC | **T9** | 🗂 banco → T9 |
 | | SPR e ITC | **T10** | 🗂 banco → T10 |
 | 10. Factores B, Zn²⁺, R = 0,202 y Ramachandran (recordado) | Rayos X | **T6** | pendiente |
@@ -98,7 +99,7 @@ Los ejercicios 1–6 repiten preguntas ya listadas: 1 = ARID, 2 = PFTMK, 3 = met
 | 12. PTR1: a) dinámica (RMSD, RMSF, Rg); b) SPR; c) cribado por STD | Dinámica + interacciones | **T8** (a) y **T10** (b, c) | pendiente |
 | 13. SLR1 + GID1/GA: i) SEC (1 p.); ii) control (0,5) | Control de calidad | **T2** | ✅ T2 (EX-2, i y ii) |
 | | iii) ITC (1 p.); iv) dato que no se ve en la representación (0,5) | Interacciones | **T10** | 🗂 banco → T10 |
-| 14. Colágeno: a) CD a 225 nm frente a T; b) aminoácidos de las repeticiones; c) factores B de GPO/POG; d) DSC | Espectroscopía, proteínas, rayos X, plegamiento | **T1** (b), **T3** (a), **T6** (c), **T9** (d) | ✅ T1 (EX-6, solo b); a, c, d 🗂 banco |
+| 14. Colágeno: a) CD a 225 nm frente a T; b) aminoácidos de las repeticiones; c) factores B de GPO/POG; d) DSC | Espectroscopía, proteínas, rayos X, plegamiento | **T1** (b), **T3** (a), **T6** (c), **T9** (d) | ✅ T1 (EX-6, solo b); ✅ T3 (EX-5, a); c, d 🗂 banco |
 
 ### Diapositivas (tests del profesor)
 
@@ -131,5 +132,5 @@ Todas en `examenes/acidos_nucleicos/PREGUNTAS_ACIDOS_NUCLEICOS.md`:
 
 - **Técnicas:** 10 preguntas largas de examen + 8 ejercicios de práctica nuevos de VIOQUE_3 (7–14) + 9 preguntas recordadas de 2024 + 2 tests de diapositivas.
 - **Ácidos nucleicos:** 13 preguntas cortas.
-- **En los PDF:** T1 → Enero 2026 1.1, 2024-2, 2024-3, colágeno b, Test 1 y Test 2. T2 → Diciembre 2019-2 y SLR1 i–ii.
-- **Resueltos y guardados en el banco** (`herramientas/fuentes_md/emm/banco_otros_temas.md`): Enero 2026 1.2–1.3 (T3); colágeno a (T3), c (T6), d (T9); PFTMK (T10, T7, T8); SLR1 iii–iv (T10); Enero 2025-2 CDK2 (T10, T6); cucurbiturilos (T3, T9, T10).
+- **En los PDF:** T1 → Enero 2026 1.1, 2024-2, 2024-3, colágeno b, Test 1 y Test 2. T2 → Diciembre 2019-2 y SLR1 i–ii. T3 → Enero 2026 1.2–1.3 y 2.5, protimosina α (CD, smFRET, requisitos), VIOQUE_3 ej. 7, colágeno a y cucurbiturilos (CD).
+- **Resueltos y guardados en el banco** (`herramientas/fuentes_md/emm/banco_otros_temas.md`): colágeno c (T6), d (T9); PFTMK (T10, T7, T8); SLR1 iii–iv (T10); Enero 2025-2 CDK2 (T10, T6); cucurbiturilos (T9, T10). (Lo del T3 ya está en su PDF.)

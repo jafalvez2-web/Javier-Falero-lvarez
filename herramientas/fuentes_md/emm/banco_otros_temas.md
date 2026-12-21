@@ -3,7 +3,7 @@
 Apartados resueltos que se quitaron de los PDF de los Temas 1 y 2 porque **no se pueden contestar solo con ese tema**. Se integran en el PDF del tema que se indica cuando toque. Las rutas de imagen son las de `herramientas/`.
 
 
-## Para el Tema 3 · Enero 2026, pregunta 1, apartados 1.2 y 1.3 (apotransferrina y surfactantes)
+## ✅ YA USADO EN EL PDF DEL TEMA 3 · Para el Tema 3 · Enero 2026, pregunta 1, apartados 1.2 y 1.3 (apotransferrina y surfactantes)
 
 (El enunciado general y el 1.1 están en el PDF del Tema 1.)
 
@@ -63,7 +63,7 @@ Explique brevemente el fundamento de las dos técnicas empleadas **(0,5 puntos)*
 
 
 
-## Para los Temas 3 (a, CD), 6 (c, factores B) y 9 (d, DSC) · Péptidos de colágeno (VIOQUE_3, ej. 14)
+## Para los Temas 3 (a, CD), 6 (c, factores B) y 9 (d, DSC) · Péptidos de colágeno (VIOQUE_3, ej. 14) (✅ el apartado a ya está en el PDF del Tema 3)
 
 (El enunciado general y el apartado b están en el PDF del Tema 1.)
 
@@ -335,7 +335,7 @@ Los dos paneles son **casi idénticos**: es una **vista estereoscópica** (dos i
 
 
 
-## Para el Tema 3 (CD), con DSC (9) y SPR/ITC (10) · Cucurbiturilos (VIOQUE_3 ej. 9)
+## Para el Tema 3 (CD), con DSC (9) y SPR/ITC (10) · Cucurbiturilos (VIOQUE_3 ej. 9) (✅ la parte de CD ya está en el PDF del Tema 3)
 
 ##### EX-5 · Cucurbiturilos y lisinas dimetiladas · ejercicio 9 de VIOQUE_3 (pregunta recordada)
 
