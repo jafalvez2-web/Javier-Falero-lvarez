@@ -1,0 +1,110 @@
+=== Página 1 ===
+DEPARTAMENTO DE BIOQUÍMICA VEGETAL
+ Y BIOLOGÍA MOLECULAR
+GRADO EN BIOQUÍMICA ESTRUCTURA DE MACROMOLÉCULAS
+PRUEBA TEÓRICA
+APELLIDOS: NOMBRE:
+Instrucciones:
+Responda de forma breve en el espacio destinado a cada pregunta. Contestar sólo en el anverso de las hojas.
+NO se corregirán las respuestas que se contesten en otros espacios distintos a los destinados.
+1. Un equipo de investigación trabaja con el dominio ARID
+ de una oncoproteína, que supuestamente une ácidos
+ nucleicos. Tras expresar el gen en E. coli y producir la
+ proteína en medio enriquecido en 15N, registraron los
+ espectros 15N-HSQC que se muestran en el panel A, en
+ presencia (azul) y ausencia de DNA (negro).
+ Otros investigadores habían observado la ausencia de
+ NOEs heteronucleares para las amidas de los extremos
+ N- y C- terminal del dominio ARID libre. Por ello prueban
+ otra construcción, en la que se han eliminado residuos
+ de dichos extremos. Se comparan en el panel B los
+ espectros 15N-HSQC de las dos construcciones en
+ ausencia de DNA.
+ Compare e interprete los resultados de los dos
+ paneles y proponga algún tipo de experimento
+ adicional para confirmar su explicación.
+ Deciden entonces hacer valoraciones de la proteína con
+ DNA para determinar la afinidad del complejo
+ ARID:DNA midiendo cambios en desplazamientos
+ químicos. Los resultados no coinciden con los previos
+ de otros autores,obtenidos mediante EMSA. Sugiera
+ un experimento alternativo e indique el tipo de
+ información que podría obtener del mismo.
+(Puntuación máxima: 4,0 puntos)
+ 1
+ Facultad de Biología; Avenida Reina Mercedes, 6. Apartado de Correos 1095. 41080 SEVILLA
+ Teléfono: 95 4557075 Fax: 95 4620154
+=== Página 2 ===
+DEPARTAMENTO DE BIOQUÍMICA VEGETAL
+ Y BIOLOGÍA MOLECULAR
+ FIN DEL ESPACIO ASIGNADO A LA PREGUNTA 1
+2. Un grupo de científicos holandeses quiere estudiar la oligomerización
+ de proteína de 40 kDa que contiene un dominio N-terminal  seguido
+ de dos hélices de transmembrana separadas por 17 residuos y,
+ finalmente, un segmento C-terminal intrínsecamente desordenado que,
+ según algunos autores, interacciona con el dominio C-terminal. Tm=347.1
+ Atendiendo a análisis previos de mutagénesis dirigida, en los que las
+ mutaciones que afectan a la oligomerización se encuentran en el
+ dominio N-terminal, deciden hacer una construcción del mismo
+ eliminando por deleción génica el resto del gen.
+ Hacen entonces un análisis de estabilidad mediante midiendo la
+ fluorescencia de la proteína a 345 nm, con el resultado que se muestra
+ a la derecha e incluyendo el valor de Tm que obtienen con la siguiente
+ f’órmula para la constant del equilibrio del plegamiento:
+ 𝐾
+ Donde YF es la fluorescencia de la forma plegada cuyo valor
+ asumen el extrapolado a 280 K e YUF sería la correspondiente a la
+ forma desplegada, asignándosele un valor extrapolado a 380 K.
+ Hacen entonces un análisis mediante calorimetría diferencial de
+ barrido (DSC), con el resultado de la derecha.
+ Cuando miden la disolución de la proteína por dispersión dinámica
+ de luz (DLS) tras los experimentos anteriores, el diámetro
+ promedio de las partículas es superior a 1 m.
+ Explique, de forma breve y razonada, a qué se debe la aparente discrepancia de los resultados obtenidos
+ mediante las dos técnicas, indicando si alguno(s) de los distintos valores de Tm sería correcto.
+(Puntuación máxima: 3,0 puntos)
+ 2
+ Facultad de Biología; Avenida Reina Mercedes, 6. Apartado de Correos 1095. 41080 SEVILLA
+ Teléfono: 95 4557075 Fax: 95 4620154
+=== Página 3 ===
+DEPARTAMENTO DE BIOQUÍMICA VEGETAL
+ Y BIOLOGÍA MOLECULAR
+ FIN DEL ESPACIO ASIGNADO A LA PREGUNTA 2
+ Un doctorando pretende hacer cálculos de dinámica molecular de diversos mutantes de una metaloproteína
+ de 16 kDa de masa molecular, en los que la función del cofactor está afectada por la unión remota de un ión
+ divalente, a unos 30 Å del centro catalítico. En la base de datos de Brookhaven, se encuentra con dos
+ ficheros de coordenadas obtenidas mediante difracción de rayos X. La primera corresponde a la proteína
+ silvestre, determinada con datos a 2,5 Å de resolución, y un factor R de 0.27. La segunda, a un mutante
+ (C45S) con datos a 1.5 Å de resolución, con un R de 0.22.
+ 1. Antes de comenzar a modelar los mutantes que quiere estudiar, decide hacer un modelo de la estructura
+ del silvestre a partir del C45S. Tras obtener dicho modelo, lanza dos cálculos de dinámica. El primero
+ utilizando la estructura cristalográfica del silvestre y, el segundo, utilizando el modelo del silvestre
+ basado en la estructura del mutante C45S. En el análisis de las trayectorias se encuentra que la primera
+ se estabiliza a los 24 ns, alcanzando un valor de RMSD de 8 Å con respecto a la estructura inicial. Durante
+ las trayectorias, el radio de giro de la proteína aumenta en 3 Å. En el segundo cálculo, la trayectoria se
+ estabiliza tras 3 ns, con un RMSD de 2,1 Å. El radio de giro no cambia. Explique los resultados, y decida
+ qué estructura utilizaría en el apartado 2. (1 punto)
+ 2. Tras seleccionar la estructura de partida, se modela el mutante E31A, en uno de los sitios de unión del
+ ión divalente, a 33 Å del centro activo. Dicha mutación induce la pérdida de función de la proteína. Las
+ distintas trayectorias presentan RMSDs para los átomos de la cadena principal entre 2,1 Å para el
+ silvestre y 2,35 Å para el mutante E31A. Al analizar las fluctuaciones (RMSF) de los átomos de la cadena
+ principal, se observa que son similares al silvestre para todos los residuos excepto en el lazo de la
+ proteína donde se encuentra la mutación, donde aumentan. Haga una hipótesis sobre el fenómeno y
+ explique qué análisis haría de las coordenadas de la trayectoria para comprobar dicha hipótesis. (1,5
+ puntos).
+ 3. Buscando bibliografía con datos experimentales que sirvan para validar los cálculos, encuentra tres
+ artículos. El primero es un análisis de afinidad de un inhibidor mediante STD; el segundo, un antiguo
+ estudio sobre relajación espín-espín y espín-red más NOEs heteronucleares; el tercero es un viejo análisis
+ de relajación paramagnética usando un lantánido. ¿Cuál de los tres usaría para la validación? (0,5 puntos)
+ .
+(Puntuación máxima: 3,0 puntos) 3
+ Facultad de Biología; Avenida Reina Mercedes, 6. Apartado de Correos 1095. 41080 SEVILLA
+ Teléfono: 95 4557075 Fax: 95 4620154
+=== Página 4 ===
+DEPARTAMENTO DE BIOQUÍMICA VEGETAL
+ Y BIOLOGÍA MOLECULAR
+ FIN DEL ESPACIO ASIGNADO A LA PREGUNTA 3
+ 4
+ Facultad de Biología; Avenida Reina Mercedes, 6. Apartado de Correos 1095. 41080 SEVILLA
+ Teléfono: 95 4557075 Fax: 95 4620154
+=== Página 5 ===

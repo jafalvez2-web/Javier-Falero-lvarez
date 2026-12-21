@@ -1,0 +1,475 @@
+=== Página 1 ===
+TÉCNICAS PRINCIPALES
+ 1.​ Estabilidad: CD, fluorescencia, DSC, DSF.
+ 2.​ Interacciones: RMN, ITC, SPR, y STD.
+ 3.​ Estructura y tamaño: SAXS, DLS, rayos X, dinámica molecular.
+ 4.​ Otras: ESI-MS, SEC, crio-EM, FRET.
+1.1. CD (Dicroismo circular)
+Para qué sirve: ver la estructura secundaria y si cambia con temperatura, pH,
+desnaturalizantes o ligandos.
+Fundamento: mide la diferencia de absorción entre luz polarizada circularmente a la
+izquierda y a la derecha.
+Gráfica: elipticidad molar [θ] (eje Y) frente a longitud de onda en nm (eje X).
+Dos zonas:
+ ●​ UV lejano (190-250 nm): enlace peptídico → estructura secundaria.
+ ●​ UV cercano (250-320 nm): aromáticos (y puentes disulfuro) → huella de la
+ estructura terciaria. Solo hay señal clara si están fijos por el plegamiento.
+Glóbulo fundido: estado intermedio, compacto, que conserva estructura secundaria
+pero ha perdido el empaquetamiento terciario fijo.
+ ●​ UV lejano: señal parecida a la nativa.
+ ●​ UV cercano: casi plano.
+Tm: se mide [θ] a 222 nm mientras se calienta. La Tm es el punto medio entre la señal
+plegada y la desplegada.
+Cambios a 222 nm: hacia cero, pierde hélice; más negativa, gana hélice.
+Parámetros: [θ], % de estructura secundaria y Tm.
+Limitación: da
+información global, no
+dice qué residuos
+cambian.
+ 1
+=== Página 2 ===
+1.2. FLUORESCENCIA DE TRP
+Para qué sirve: detectar cambios en el entorno de los triptófanos (plegamiento,
+desnaturalización, unión de ligandos). Informa sobre la estructura terciaria.
+Fundamento: se excita a 280 nm (o a 295 nm para excitar casi solo el Trp) y el Trp emite
+luz de mayor longitud de onda. Su emisión depende de lo polar que sea su entorno.
+Gráfica: intensidad de fluorescencia (eje Y) frente a longitud de onda de emisión (eje X,
+300-450 nm).
+Cómo leerla:
+Ojo con la intensidad: puede subir o bajar según qué tenga el Trp cerca. Que cambie
+indica que cambia su entorno, pero por sí sola no demuestra despliegue.
+Limitaciones: necesita Trp en la proteína y, si hay varios, ves la suma de todos.
+Dónde aparece
+ ●​ Enero 2026, ej. 1.2 (resueltos, págs. 11-12): apotransferrina con detergentes. La
+ intensidad sube y el máximo se va hacia el rojo. La más importante.
+ ●​ Enero 2026, ej. 2.5 (pág. 15): si se podría usar fluorimetría con los nanodiscos.
+ ●​ Diciembre 2019, ej. 2 (pág. 7): fluorescencia a 345 nm frente a temperatura.
+ ●​ Gráficas analizadas, pág. 32: panel d, fluorescencia frente a fuerza iónica.
+1.3. DSC (Calorimetría diferencial de barrido)
+Para qué sirve: medir la estabilidad térmica de una proteína.
+Fundamento: se calientan a la vez una celda con la proteína y otra de referencia con solo
+tampón, y se mide el calor extra que necesita la muestra para estar a la misma
+temperatura.
+Gráfica: capacidad calorífica Cp (eje Y) frente a temperatura (eje X).
+Parámetros:
+ ●​ Tm: máximo del pico.
+ 2
+=== Página 3 ===
+ ●​ ΔH: área bajo el pico.
+ ●​ ΔCp: salto entre la línea base de antes y la de después, por los residuos apolares
+ que quedan expuestos.
+Varios picos: varias transiciones, por ejemplo dominios que se despliegan por separado.
+Ojo: para sacar datos termodinámicos fiables, el despliegue debe ser reversible. Si la
+proteína se agrega, no lo son.
+Ventaja: no necesita colorante ni Trp. Limitación: gasta bastante proteína.
+Dónde aparece
+ ●​ Diciembre 2019, ej. 2 (resueltos, págs. 7-8): DSC, fluorescencia y DLS. Hazlo, junta
+ tres técnicas. El DLS da partículas de más de 1 µm, así que hay agregados y las Tm
+ probablemente no son fiables.
+1.4. DSF (Fluorimetría diferencial de barrido)
+Para qué sirve: medir la estabilidad térmica de una proteína y ver si un ligando o un
+tampón la estabiliza.
+Fundamento: se calienta la proteína poco a poco con un colorante (SYPRO Orange) que
+apenas brilla en agua y sí al pegarse a zonas hidrofóbicas, que quedan expuestas al
+desplegarse.
+Gráfica: fluorescencia (eje Y) frente a temperatura (eje X).
+ ●​ Línea base baja: proteína plegada.
+ ●​ Subida sigmoidal: despliegue cooperativo.
+ ●​ Punto medio de la subida: Tm (50 % desplegada).
+ ●​ Tras el máximo suele bajar, normalmente porque la proteína se agrega y el colorante
+ pierde sitios de unión.
+ ●​ La Tm también se saca como el máximo de la primera derivada (Si dibujas la
+ pendiente de la subida frente a la temperatura, te sale un pico, y la temperatura
+ donde está lo más alto es la Tm).
+Interpretación: ΔTm = Tm con ligando − Tm sin ligando.
+ ●​ ΔTm > 0 (curva a la derecha): estabiliza.
+ ●​ ΔTm < 0 (a la izquierda): desestabiliza.
+ 3
+=== Página 4 ===
+Limitaciones: no da directamente la Kd(Kd = [P] [L] / [PL] = koff / kon) ni el ΔH. Si la
+proteína ya tiene zonas hidrofóbicas expuestas, la línea base sale alta y se lee mal.
+No confundir: en DSF brilla un colorante añadido, en la fluorescencia intrínseca brilla el Trp
+y en DSC se mide calor.
+2.1. RMN (¹H-¹⁵N HSQC)
+Fundamento: proteína marcada con ¹⁵N, en un campo magnético; pulsos de
+radiofrecuencia excitan los núcleos de cada enlace N-H.
+Gráfica: δ ¹⁵N (eje Y) frente a δ ¹H (eje X), en ppm. Un punto por residuo (la prolina no sale;
+algunas cadenas laterales sí).
+ ●​ Puntos dispersos: plegada.
+ ●​ Agrupados hacia 7,8-8,5 ppm de ¹H: desordenada.
+Al añadir ligando (CSP): los residuos cuyos puntos cambian han cambiado de entorno, por
+unión directa o cambio conformacional. Ejes en este caso:
+ ●​ Eje X: número de residuo (la posición en la secuencia).
+ ●​ Eje Y: Δδ o CSP (ppm), es decir, cuánto se ha movido el punto de ese residuo al
+ añadir el ligando.
+ ●​ Lento: el ligando tarda en soltarse, así que ves
+ dos picos. Al añadir ligando, baja el libre y crece el
+ unido.
+ ●​ Rápido: entra y sale tan deprisa que ves un
+ solo pico promedio. Está en medio si hay mitad y
+ mitad; al añadir ligando se va moviendo desde la
+ posición libre hacia la unida.
+ ●​ Intermedio: un pico ancho y bajo, que a veces desaparece.
+Lo de la afinidad típica es solo una regla orientativa sobre cuánto aguanta unido el
+ligando:
+ ●​ Mucha afinidad (Kd pequeña): normalmente se suelta despacio (koff baja), así que
+ suele verse intercambio lento.
+ ●​ Poca afinidad (Kd grande): se suelta enseguida, así que suele verse intercambio
+ rápido.
+ 4
+=== Página 5 ===
+Estrictamente, el régimen depende de la velocidad de intercambio comparada con la
+separación entre los dos picos, no de la Kd directamente.
+Dónde aparece
+2.2. ITC (Calorimetría de titulación isotérmica)
+Para qué sirve: medir la afinidad (Kd), la estequiometría y la termodinámica (ΔH, ΔS, ΔG)
+de una unión, sin marcar nada.
+Fundamento: a temperatura constante se inyecta el ligando, poco a poco, sobre la
+proteína. Cada unión libera o absorbe calor, y el aparato mide la potencia que necesita para
+mantener la temperatura frente a una celda de referencia.
+Una gráfica de ITC siempre sale en dos dibujos, uno encima del otro, como en el examen
+de enero 2026 (ej. 2.3, pág. 14 de los resueltos). "Arriba" y "abajo" se refieren a esos dos
+dibujos.
+1. El de arriba (el termograma): son unos picos que van hacia abajo, como una especie de
+peine.
+ ●​ El eje X es el tiempo.
+ ●​ El eje Y es el calor que se libera o se absorbe.
+ ●​ Cada pico es una inyección de ligando.
+ ●​ Los picos se van haciendo más pequeños porque la proteína se va llenando de
+ ligando y ya no queda sitio para que se una más.
+2. El de abajo (la isoterma): son puntos que forman una curva en forma de "S" (sigmoide).
+ ●​ Sale de convertir cada pico del de arriba en un solo punto.
+ ●​ El eje X es la relación molar ligando/proteína, es decir, cuánto ligando llevas
+ añadido.
+ ●​ El eje Y es el calor por mol (ΔH).
+ ●​ De esta curva sacas los datos: n, ΔH y Kd.
+Cómo leerlas:
+ ●​ Picos hacia abajo (flecha EXO): exotérmica. Hacia arriba: endotérmica. El signo lo
+ da la dirección de los picos, no que crezcan o decrezcan.
+ ●​ Picos pequeños e iguales entre sí e isoterma plana: no hay unión (o es inespecífica
+ y muy débil).
+Parámetros:
+ ●​ n: relación molar en el punto medio (estequiometría).
+ 5
+=== Página 6 ===
+ ●​ ΔH: altura del escalón de la sigmoide.
+ ●​ Kd: pendiente en el punto medio (más empinada, más afinidad, Kd menor).
+ ●​ Después: ΔG = RT ln Kd y ΔG = ΔH − TΔS, de donde sale ΔS.
+ ●​ ΔH muy negativa: puentes de hidrógeno e interacciones electrostáticas. −TΔS
+ favorable: efecto hidrofóbico y liberación de agua.
+Limitaciones: gasta mucha proteína; no da cinética (kon, koff) ni qué residuos participan;
+exige tampones idénticos en proteína y ligando; con Kd muy alta o muy baja la sigmoide no
+se define bien.
+Dónde aparece
+ ●​ Enero 2026, ej. 2.3-2.4 (resueltos, págs. 14-15): nanodiscos con DMPC + PI4P
+ (isoterma sigmoide, unión específica) frente a solo DMPC (isoterma plana). La más
+ importante.
+ ●​ PFTMK, otros exámenes (págs. 15-16): termograma e isoterma con dTMP y dGMP.
+ ●​ Diciembre 2019, ej. 1 (pág. 7): ITC propuesta como alternativa a la RMN y al EMSA
+ para medir la Kd.
+ ●​ Enero 2025, ej. 2.5 (pág. 5): "otra técnica para estudiar la interacción". La respuesta
+ resuelta está cortada; complétala con Kd, n, ΔH y ΔS.
+ ●​ Gráficas analizadas: no aparece.
+2.3. SPR (Resonancia de plasmón de superficie)
+Para qué sirve: medir en tiempo real la cinética (kon, koff) y la afinidad de una unión, sin
+marcar.
+Fundamento: una molécula se inmoviliza en un chip de oro y la otra fluye por encima. Al
+unirse aumenta la masa en la superficie, cambia el índice de refracción y se detecta con un
+láser.
+Gráfica: sensograma, respuesta (RU) frente a tiempo.
+ ●​ Asociación: subida exponencial (kon).
+ ●​ Meseta superior: equilibrio o saturación (Rmax).
+ ●​ Disociación: al lavar con tampón, bajada exponencial (koff).
+ ●​ Si se hace con varias concentraciones: a más concentración, la subida es más
+ rápida y la respuesta mayor.
+Parámetros: kon, koff, Kd = koff/kon y Rmax (estequiometría o actividad de la superficie).
+Interpretación:
+ ●​ Subida rápida y que llega pronto a la meseta: kon alto.
+ ●​ Si no baja al disociar: koff ≈ 0, unión irreversible (por ejemplo covalente).
+ ●​ Si baja enseguida: complejo débil o muy dinámico.
+ ●​ Ojo: la meseta indica equilibrio o saturación, no afinidad por sí misma. La afinidad
+ sale de Kd (sobre todo de koff).
+ 6
+=== Página 7 ===
+Cómo leerla:
+ ●​ Línea base: al principio no hay nada unido, la señal es plana.
+ ●​ Asociación: empiezas a pasar la molécula, la señal sube, y la rapidez con la que
+ sube te da kon.
+ ●​ Meseta: la señal deja de subir porque se llena el chip. Esa altura es Rmax.
+ ●​ Disociación: lavas con tampón, la molécula se va soltando y la señal baja. La
+ rapidez con la que baja te da koff.
+Limitaciones: inmovilizar puede alterar la molécula; unión inespecífica al chip; los ligandos
+muy pequeños dan poca señal.
+Dónde aparece
+ ●​ Enero 2025, ej. 2.1-2.2 (resueltos, págs. 3-4): NU6300 y NU6310 con CDK2.
+ NU6300 se une covalentemente, y es coherente con la espectrometría de masas y
+ con la estructura de rayos X (2.3).
+ ●​ Gráficas analizadas: no aparece.
+2.4. STD (Diferencia de Transferencia de Saturación, RMN del ligando)
+Para qué sirve: saber si un ligando pequeño se une a una proteína y qué parte del ligando
+toca la proteína.
+Fundamento: se satura con radiofrecuencia solo la proteína; la saturación se transmite por
+contacto (NOE) a los protones del ligando que está unido, y este la lleva consigo al soltarse.
+Gráfica:
+ ●​ Eje X: desplazamiento químico (δ, en ppm) de ¹H. Cada posición corresponde a
+ un tipo de protón del ligando (cada grupo químico resuena en un sitio distinto).
+ ●​ Eje Y: intensidad de la señal. Cuanto más alto el pico, más señal.
+Espectro diferencia = espectro sin saturar − espectro saturando la proteína.
+ ●​ Solo salen señales de ligandos que se unen.
+ 7
+=== Página 8 ===
+ ●​ Las señales más intensas son de los átomos más cercanos a la proteína (epítopo de
+ unión).
+Condiciones: intercambio rápido (afinidad µM-mM), gran exceso de ligando, proteína
+grande. No necesita marcaje isotópico.
+Limitaciones: un ligando covalente o de afinidad muy alta no da señal. Da unión y epítopo,
+no estructura ni cinética.
+Dónde aparece
+ ●​ Enero 2025, ej. 2.4 (resueltos, págs. 4-5): distinguir el inhibidor covalente del
+ reversible. La solución resuelta tiene una errata (NU6200 en vez de NU6300).
+ ●​ Diciembre 2019, ej. 3.3 (págs. 8-9): se descarta porque da afinidad, no dinámica
+ estructural.
+ ●​ Gráficas analizadas: no aparece.
+3.1. SAXS (Dispersión de rayos X a bajo ángulo)
+Para qué sirve: ver la forma global, el tamaño, la flexibilidad y si hay agregados en una
+proteína en disolución, sin cristalizar.
+Fundamento: un haz de rayos X atraviesa la muestra y se mide la intensidad dispersada a
+ángulos muy pequeños. La dispersión es elástica (cambia la dirección, no la energía). Se
+resta la señal del tampón. q (Å⁻¹) es el vector de dispersión: q bajo = distancias grandes
+(tamaño global), q alto = distancias pequeñas (detalle).
+Gráficas:
+ ●​ I(q) frente a q. Eje X: q (Å⁻¹). Eje Y: intensidad I(q), en escala log. Es una curva
+ decreciente.
+ ○​ q bajo (zona de Guinier): tamaño global.
+ 8
+=== Página 9 ===
+ ○​ Zona media: oscilaciones, propias de una proteína plegada y con forma
+ definida.
+ ○​ q alto (zona de Porod): caída ∝ q⁻⁴ indica superficie bien definida.
+ ○​ Si sube a q muy bajo: agregados.
+ ●​ Guinier. Eje X: q². Eje Y: ln I. Solo se usa la parte de q bajo, que sale como una
+ recta.
+ ○​ Pendiente = −Rg²/3, de donde se calcula el Rg.
+ ○​ Corte con el eje Y = I(0).
+ ○​ Recta: muestra monodispersa. Curva hacia arriba al principio: agregación.
+ ●​ P(r). Eje X: r (Å), distancia entre pares de puntos de la partícula. Eje Y: P(r),
+ probabilidad de esa distancia. Se obtiene por transformada inversa de Fourier de
+ I(q).
+ ○​ Dmax: donde la curva llega a 0.
+ ○​ Campana simétrica: globular. Cola larga: alargada. Plana y con Dmax
+ grande: desordenada.
+ ●​ Kratky. Eje X: q. Eje Y: q²·I.
+ ○​ Proteína globular plegada y compacta: sube y baja formando una campana
+ que vuelve a tocar el eje X.
+ ○​ Desplegada o desordenada (ID): sube y se queda arriba en una meseta (o
+ sube sin parar).
+Parámetros:
+ ●​ Rg (radio de giro): distancia media de los átomos al centro de la molécula, es decir,
+ el tamaño. Pequeño: compacta; grande: extendida, desplegada o con agregados.
+ ●​ I(0): intensidad a ángulo cero, proporcional a la masa molecular (y a la
+ concentración).
+ ●​ Dmax: dimensión máxima de la partícula.
+ ●​ Envolvente molecular 3D de baja resolución.
+ 9
+=== Página 10 ===
+Cómo interpretarlo al añadir un ligando o una mutación:
+ ●​ I(0) sube: aumenta la masa o el tamaño (complejo, oligómero o agregación).
+ ●​ Rg sube: se expande o se desnaturaliza. Rg baja: se compacta.
+ ●​ La forma se interpreta con P(r) y Kratky. Que suba I(q) no demuestra por sí solo que
+ sea "más compacta".
+Limitaciones: da baja resolución (forma, no átomos); es un promedio de todo lo que hay en
+la muestra, así que unos pocos agregados la estropean; pide muestra limpia y
+monodispersa. En Kratky no se calienta la muestra(foto fija del plegamiento).
+Dónde aparece
+ ●​ Enero 2025, ej. 1.1-1.2 (resueltos, págs. 1-2): RSL* y RSLex* con Q7. La más
+ importante. Ojo: la solución resuelta dice que la molécula "se vuelve más compacta"
+ porque sube la intensidad; el razonamiento más seguro es que aumenta la masa o el
+ tamaño por la unión, y en RSLex* el cambio es menor.
+ ●​ Gráficas, págs. 19-22: curva I(q), Guinier, P(r) y Kratky. Pág. 23: SAXS calculado a
+ partir de una dinámica molecular de una proteína desordenada (Rg 50-100 Å, Dmax
+ 150-450 Å). Pág. 24: calidad de la muestra y el examen de enero.
+3.2. DLS (Dispersión dinámica de luz)
+Para qué sirve: medir el tamaño de las partículas en disolución, ver si la muestra es
+homogénea (monodispersa) y detectar agregados.
+Fundamento: un láser incide sobre la muestra y se mide cómo fluctúa la luz dispersada.
+Estas fluctuaciones se deben al movimiento browniano: las partículas pequeñas se mueven
+rápido y las grandes, despacio. A partir de ellas el aparato calcula el coeficiente de difusión
+D y, con la ecuación de Stokes-Einstein, el radio hidrodinámico Rh.
+Gráficas:
+ ●​ Correlograma. Eje X: τ (tiempo de retardo entre dos medidas de la luz). Eje Y: g²(τ),
+ cuánto se parece la luz de ahora a la de τ después (arriba, muy parecida; abajo,
+ nada parecida). Es una sigmoide decreciente.
+ ○​ Decae rápido: partículas pequeñas.
+ ○​ Decae lento: partículas grandes o agregados.
+ ●​ Distribución de tamaños. Eje X: Rh (nm). Eje Y: intensidad de dispersión (%).
+ ○​ Un solo pico estrecho: muestra monodispersa.
+ ○​ Varios picos: muestra polidispersa o con agregados.
+ 10
+=== Página 11 ===
+Parámetros:
+ ●​ D (coeficiente de difusión translacional): se saca de la rapidez de caída del
+ correlograma. D grande = partícula pequeña.
+ ●​ Rh (radio hidrodinámico, en nm): se calcula a partir de D (Rh = kT / 6πηD).
+ ●​ PDI (índice de polidispersidad): menor de 0,1, monodispersa; mayor de 0,3,
+ polidispersa o agregada.
+Limitaciones:
+ ●​ No usa luz polarizada (eso es el CD) y no mide cinética de unión (eso es SPR).
+ ●​ No da la forma ni la masa real, solo el tamaño aparente.
+ ●​ Las partículas grandes dispersan muchísima más luz, así que unos pocos
+ agregados pueden dominar la señal.
+Dónde aparece:
+ ●​ Diciembre 2019, ej. 2 (resueltos, págs. 7-8): el DLS da partículas de más de 1 µm,
+ luego hay agregados y las Tm medidas por fluorescencia y DSC no son fiables. Va
+ junto a esas dos técnicas.
+ ●​ Gráficas analizadas: no aparece.
+3.3. RAYOS X (Cristalografía, XRD/MX)
+Para qué sirve: obtener la estructura tridimensional atómica de una proteína o de un
+complejo con ligando.
+Fundamento: se cristaliza la proteína (red ordenada en 3D), se irradia con rayos X y los
+electrones difractan el haz según la ley de Bragg n·λ = 2·d·sen θ (λ = longitud de onda, d =
+distancia entre planos de átomos del cristal, θ = ángulo de incidencia, n = número entero)
+Solo se ve un punto en el detector cuando los rayos rebotados en planos distintos
+coinciden en fase, y eso solo pasa cuando se cumple esa ecuación. El patrón de difracción
+se transforma en un mapa de densidad electrónica sobre el que se construye el modelo
+atómico.
+ 11
+=== Página 12 ===
+Gráficas:
+ ●​ Patrón de difracción. Es una imagen, sin ejes: un círculo con puntos dispuestos en
+ una cuadrícula (cada punto es una reflexión) y un hueco en el centro. Cuanto más
+ cerca del borde llegan los puntos, mayor resolución (ángulos grandes = d pequeña =
+ detalles finos).
+ ●​ Curva de calidad por capas. Eje X: resolución (Å), de 30 a 1,5. Eje Y: relación
+ señal/ruido I/σ(I). Donde la curva cae hasta ≈ 2 está el límite de resolución del
+ cristal.
+ ●​ Mapa de densidad electrónica. También es una imagen, sin ejes: una malla 3D que
+ envuelve el esqueleto de los aminoácidos y los ligandos y muestra dónde hay
+ electrones. Si la densidad es continua entre el ligando y la proteína, indica un
+ enlace.
+Parámetros:
+ ●​ Resolución (Å): el detalle más pequeño que se distingue. Cuanto menor el número,
+ mejor (1,5 Å mejor que 2,5 Å).
+ ●​ R-work y R-free: miden cuánto se parece el modelo a los datos. Cuanto menores,
+ mejor, y un R-free < 0,25 es bueno.
+ ●​ B-factor: movilidad térmica de los átomos. Alto = zona flexible o poco definida.
+Clave: problema de las fases. Se miden intensidades, pero se pierden las fases; se
+resuelve por reemplazo molecular o con átomos pesados.
+Limitaciones: necesita cristal; da una imagen estática y promediada; las regiones flexibles
+no se ven.
+Dónde aparece
+ ●​ Enero 2025, ej. 2.3 (resueltos, pág. 4): densidad electrónica de NU6300 en CDK2.
+ Densidad continua entre el ligando y la proteína: enlace covalente en el bolsillo.
+ ●​ Diciembre 2019, ej. 3.1 (págs. 8-9): elegir entre estructura del silvestre (2,5 Å, R
+ 0,27) y del mutante C45S (1,5 Å, R 0,22). Mejor resolución y mejor R apoyan C45S
+ como punto de partida.
+ ●​ Enero 2026, ej. 1.1 (pág. 10): estructura de la transferrina (PDB 2HAU), clase α/β.
+ ●​ Gráficas analizadas: no aparece.
+ 12
+=== Página 13 ===
+3.4. DINÁMICA MOLECULAR (MD)
+Para qué sirve: ver cómo se mueve y cambia una proteína con el tiempo (flexibilidad,
+estabilidad, unión de ligandos) a partir de una estructura de partida.
+Fundamento: se simula la proteína en agua con un campo de fuerzas y se resuelven las
+ecuaciones de movimiento de los átomos paso a paso, de ns a µs. Parte de una estructura
+de rayos X o de RMN.
+Gráficas y análisis:
+ ●​ RMSD (cuánto se aleja de la estructura inicial). X: tiempo (ns). Y: RMSD (Å). Meseta
+ baja (≈ 2 Å): estable. Alto (8 Å): cambio grande.
+ ●​ Rg (tamaño). X: tiempo. Y: Rg (Å). Plano: compacta. Sube: se expande o se
+ despliega.
+ ●​ RMSF (flexibilidad de cada residuo). X: nº de residuo. Y: RMSF (Å). Picos: lazos
+ flexibles. Valles: zonas rígidas.
+ ●​ Unión de ligandos: distancias y puentes de H frente a tiempo; PCA (los
+ movimientos principales: nube compacta es estable, varias nubes son varios
+ estados); energía de unión MM-PBSA (más negativa, más favorable).
+Limitaciones: es un modelo que hay que validar con datos experimentales; depende de la
+estructura de partida y del tiempo simulado.
+Dónde aparece
+ ●​ Diciembre 2019, ej. 3 (resueltos, págs. 8-9): el silvestre llega a un RMSD de 8 Å y
+ su Rg aumenta 3 Å. El mutante C45S se estabiliza a los 3 ns con 2,1 Å y su Rg no
+ cambia, así que se usa C45S de partida. En E31A, el RMSF aumenta solo en el lazo
+ del ion: es un fallo local de flexibilidad y coordinación, que se comprueba con
+ distancias, puentes de hidrógeno, PCA y clustering. Para validar la flexibilidad se
+ usan R1, R2 y NOE heteronuclear (Gráficas, pág. 26). La solución resuelta elige la
+ relajación paramagnética con lantánido; revísalo con tus apuntes.
+ 13
+=== Página 14 ===
+ ●​ PFTMK, otros exámenes (págs. 16-17): comparar dTMP y dGMP. El parámetro
+ adicional es la energía libre de unión (MM-PBSA/GBSA).
+ ●​ PriB/DnaT, otros exámenes (págs. 19-20): RMSF del péptido DnaT. Los extremos
+ son flexibles (hasta unos 6,5 Å) y la zona central 66-77 es muy rígida (≈ 1 Å), que es
+ la que se une. Se valida con ITC o con mutantes de esa zona.
+ ●​ Gráficas, págs. 11-14: MD de oligoglicina y oligo-β-alanina, curva fuerza-
+ deformación y simulación. Pág. 23: SAXS calculado a partir de una MD.
+4.1. ESI-MS( Espectrometría de masas)
+Fundamento: ionización suave desde la disolución con alto voltaje. Las gotas, al
+evaporarse, dejan la proteína en fase gaseosa con múltiples cargas [M + nH]ⁿ⁺, que se
+separan por m/z.
+Gráfica: m/z frente a intensidad relativa (%). Cada pico es la misma molécula con distinto
+número de protones; al deconvolucionar se obtiene la masa.
+Parámetros: m/z, estado de carga, masa exacta (Da), estequiometría de complejos.
+Clave: un aumento de masa igual al del ligando indica unión covalente. En condiciones
+nativas se conservan los complejos no covalentes. Detecta mejor que MALDI las
+modificaciones, como la oxidación.
+Dónde aparece: Enero 2025, ej. 2.2 (resueltos, pág. 3), mencionada como dato previo de
+unión covalente de NU6300. Gráficas, págs. 15-17: comparación ESI frente a MALDI.
+4.2. SEC (Cromatografía de exclusión molecular)
+Para qué sirve: separar proteínas por tamaño y saber su estado oligomérico (monómero,
+dímero...) o si hay agregados.
+ 14
+=== Página 15 ===
+Fundamento: columna rellena de esferas porosas. Las moléculas grandes no caben en los
+poros y salen antes; las pequeñas entran en ellos, recorren más camino y salen después.
+Gráfica: cromatograma. Eje X: volumen de elución Ve (mL). Eje Y: absorbancia a 280 nm.
+ ●​ Pico en V₀: agregados gigantes que no entran en ningún poro.
+ ●​ Zona intermedia: primero los oligómeros y, hacia la derecha, los monómeros.
+ ●​ Pico en V : sales y moléculas pequeñas.
+Parámetros:
+ ●​ Ve (volumen de elución): volumen al que sale el pico de la proteína. Cuanto menor,
+ más grande es.
+ ●​ V₀ (volumen muerto): el volumen de líquido que hay fuera de las esferas. Lo que
+ sale aquí es demasiado grande para entrar en los poros.
+ ●​ V (volumen total): volumen de toda la columna, dentro y fuera de los poros. Lo
+ que sale aquí ha entrado en todos los poros.
+ ●​ Masa aparente: se calcula con una recta de calibrado. Se pasan proteínas patrón
+ de masa conocida, se representa log(masa) frente a Ve (sale una recta decreciente)
+ y se interpola el Ve de la muestra.
+ ●​ Estado oligomérico: masa aparente ÷ masa del monómero (por SDS-PAGE o por
+ la secuencia). Si sale ≈ 2, es un dímero.
+ ●​ Rh (radio hidrodinámico): el tamaño real que "ve" la columna, que es lo que de
+ verdad determina el Ve.
+Clave: separa por tamaño (Rh), no por masa. Una proteína alargada o desordenada sale
+antes de lo que le corresponde por su masa, y parece más pesada de lo que es.
+Limitaciones: la masa es aparente (depende de la forma); se diluye la muestra; puede
+haber interacciones con la columna.
+Dónde aparece
+ ●​ PfTMK, otros exámenes (págs. 15-16): 24,7 kDa por SEC frente a 12,4 kDa por
+ SDS-PAGE. 24,7 / 12,4 ≈ 2, luego es un dímero. El SDS-PAGE desnaturaliza y
+ separa las subunidades; la SEC las mantiene juntas.
+ 15
+=== Página 16 ===
+4.3. CRIO-EM (Criomicroscopia electrónica por partícula única)
+Fundamento: vitrificación ultrarrápida de la muestra (hielo amorfo, para no romper la
+proteína), haz de electrones para sacar miles de fotos 2D de partículas sueltas, y
+reconstrucción computacional de un mapa 3D.
+Gráfica: curva FSC (Fourier Shell Correlation) frente a frecuencia espacial (1/d). El punto
+donde cruza el umbral 0,143 da la resolución en Å.
+Parámetros: resolución nominal (Å) y mapa de potencial electrostático 3D. Clave: no
+necesita cristal, sirve para complejos grandes y varios estados conformacionales. Las
+proteínas muy pequeñas son difíciles.
+Dónde aparece: no ha salido en los resueltos ni en las gráficas; es una buena opción para
+comparar con rayos X y RMN.
+4.4. FRET (Transferencia de energía de fluorescencia)
+Fundamento: un fluoróforo donante transfiere energía a otro aceptor, sin emitir luz, si están
+a menos de unos 10 nm, si el espectro de emisión del donante solapa con la excitación del
+aceptor y si la orientación es adecuada.
+Gráfica: espectros de emisión (baja la señal del donante y sube la del aceptor al acercarse),
+histogramas de eficiencia FRET (0-1) y curvas de unión.
+Interpretación: eficiencia alta, las moléculas están cerca. En la protimosina α con H1, la Kd
+aumenta con la fuerza iónica, luego la interacción es sobre todo electrostática.
+Controles y comprobación con otros métodos: muestras monodispersas, sin agregados
+(SEC, DLS); controles con solo donante y solo aceptor; comprobar que el marcaje no altera
+la unión; confirmar la Kd con ITC, RMN o SPR.
+Dónde aparece: protimosina α + H1, otros exámenes (resueltos, pág. 18).
+ 16
+=== Página 17 ===

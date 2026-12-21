@@ -1,0 +1,488 @@
+=== Página 1 ===
+ EXAMENES ESTRUCTURA
+ENERO 2025
+Se trata de dispersión de rayos X a bajo ángulo o SAXS. Esta técnica se basa en la dispersión
+de rayos X a bajo ángulo cuando éstos pasan por una solución de una molécula sin cristalizar.
+Al pasar los rayos X por estas moléculas, se produce una dispersión elástica de los rayos, pues
+éstos cambian de dirección , pero no cambia la energía de los rayos incididos sobre la muestra.
+Mediante esta técnica , obtendremos información sobre la forma, flexibilidad y estructura de las
+moléculas.
+Como vemos en los gráficos , en el eje de abscisas se representa la transferencia de momento
+de las partículas cuando los rayos X inciden sobre ellas, en Amstrongs, y en el eje de
+ordenadas se ve representado la intensidad de los rayos dispersados con respecto a la
+transferencia de momento de las partículas .
+En las gráficas, observamos las líneas negras que se tratan de la proteína en ausencia de
+cucurbiturilos Q7. En primer lugar, en la gráfica que muestra RSL*, es decir, cuando RSL
+dimetilada se une al cucurbiturilo Q7, observamos que a distintas concentraciones de Q7, la
+intensidad de los rayos dispersados aumenta, por lo que podemos decir que la molécula, al
+unirse Q7 , se vuelve más compacta , al tener mayor densidad interna, es decir, mayor cantidad
+de moléculas en su interior y dispersará más los rayos X , por lo que se verá mayor intensidad.
+=== Página 2 ===
+En segundo lugar, en RSLex* , se observa también un cambio conformacional de la proteína, sin
+embargo, los cambios en las curvas son menores, por lo que esto sugiere que la mutación
+N79K/T82Y disminuye la afinidad por Q7 o altera la forma en que el cucurbiturilo se une a la
+proteína.
+Conclusión: RSL* presenta una respuesta estructural más marcada frente a Q7, mientras que
+RSLex* muestra una interacción más débil o menos efectiva debido a la mutación introducida.
+Se trata de un espectro de RMN heterogéneo nuclear, llamado HSQC. En esta técnica , se
+identifican los enlaces aminos , es decir, N-H debido al acoplamiento escalar de las señales de
+estos átomos unidos por un enlace.
+Se representa en el eje de ordenadas el desplazamiento químico de la señal que produce el 15N,
+mientras que en el eje de abscisas se representa el desplazamiento químico, en ppm, que
+produce el 1H. Por lo tanto, las señales representadas se tratan de los enlaces amino de cada
+uno de los aminoácidos encontrados en la proteína, excepto prolinas.
+chat:
+Las cuatro señales corresponden a las cuatro metioninas marcadas isotópicamente de la
+proteína RSLex* observadas mediante espectroscopía de RMN (^1H-^13C HMQC/TROSY). Al
+añadir q7, las señales cambian de posición porque cambia el entorno químico de esos residuos
+debido a la unión del ligando. Cuando posteriormente se añade β-CAPS, aparecen nuevas
+posiciones de equilibrio, indicando que el detergente modifica o desplaza parcialmente la
+interacción entre RSLex* y q7.
+Las señales no se comportan igual porque cada metionina se encuentra en una región distinta
+de la proteína y, por tanto, experimenta cambios estructurales diferentes al unirse el ligando.
+Solo dos de las señales están etiquetadas (M1 y M4) porque son las únicas cuya asignación se
+ha podido realizar de forma inequívoca mediante mutagénesis o experimentos adicionales; las
+otras dos señales se observan en el espectro, pero no se conoce con certeza a qué metioninas
+corresponden.
+=== Página 3 ===
+chat:
+En la figura de RMN, al añadir q7 se producen desplazamientos de las señales de las
+metioninas, demostrando que la unión de q7 altera el entorno local de esos residuos. La
+aparición de nuevas posiciones tras añadir β-CAPS indica además que existen distintos estados
+conformacionales en equilibrio.
+Por tanto, los datos de RMN proporcionan una explicación molecular del comportamiento
+observado en la primera figura: las moléculas de q7 interaccionan con RSLex* y modifican su
+estructura/estabilidad, lo que se refleja en las curvas de desnaturalización. Ambas figuras
+indican que RSLex* experimenta cambios conformacionales específicos inducidos por q7 que
+no se observan en RSL−.
+La técnica mostrada se trata de una resonancia de plasmón de superficie, donde se estudia la
+interacción de una molécula con su ligando. Mide cambios en el índice de refracción de una
+superficie al unirse molecularmente en tiempo real. En este caso, se está utilizando para ver
+como NU6300 se une a CDK2. El gráfico nos da información sobre la cinética (kon y koff ) y la
+afinidad de las moléculas (KD) . Por otra parte, se representa como RU o respuesta diferencial ,
+es decir, la unidad con la que el equipo mide el cambio en el índice de refracción cerca de la
+superficie del sensor cuando una molécula se une a otra , frente al tiempo.
+Observamos en ambas gráficas una pendiente elevada al principio y ,después , una meseta.
+Esto supone una Kon alta , es decir , que el compuesto se une rápidamente a su ligando .
+Además, la meseta indica una alta afinidad de NU630 y NU6310 con la proteína.
+Por otra parte, observamos que a mayores concentraciones de NU6300 y NU6310, se unirá , en
+ambos casos, más rápidamente el ligando con la CDK2. Esto se debe porque a mayor
+concentración del ligando, más complejos bimoleculares se forman, hasta llegar a saturación de
+la proteína, donde no admite más ligando y , por tanto , se satura.
+=== Página 4 ===
+Con respecto a los datos de espectrometría de masas medido, podemos afirmar que sí se une
+covalentemente el ligando a la proteína, pues la meseta que encontramos afirma que se queda
+mucho tiempo ligado a ella.
+En esta imagen de difracción de rayos X , podemos observar la densidad electrónica que se
+encuentra alrededor de cada una de las moléculas estudiadas. Las moléculas amarillas se tratan
+del ligando inhibidor NU6300, y las moléculas verde se tratan de la proteína estudiada, así como
+sus aminoácidos.
+Chat:
+Se observa que el inhibidor encaja en un bolsillo de CDK2 y que la densidad electrónica rodea
+completamente a la molécula, lo que confirma su localización y orientación en el sitio de unión.
+Además, la densidad es continua entre el extremo sulfonilo del inhibidor y la proteína, indicando
+la formación de un enlace covalente con un residuo del sitio activo.
+Por tanto, de esta estructura se deduce que:
+ 1.​ NU6300 se une específicamente al bolsillo de unión de CDK2.
+ 2.​ La unión implica la formación de un enlace covalente con la proteína, confirmando
+ lo sugerido por la espectrometría de masas.
+ 3.​ La interacción covalente explica la elevada estabilidad del complejo y las peculiaridades
+ observadas en los experimentos cinéticos de SPR.
+Un experimento de STD se basa en la aplicación de radiofrecuencia a núcleos de un compuesto
+para anular su señal de RMN al saturarlos. Si los núcleos están en intercambio químico o
+contacto físico con otros núcleos que no han sido saturados, el estado de saturación se puede
+transferir a través del proceso de intercambio o contacto. Además, la transferencia de saturación
+va a resultar en una reducción de la señal de RMN de los núcleos que no fueron saturados
+directamente.
+gemini:
+Sí, es posible diferenciar ambos inhibidores mediante un experimento de STD-RMN.
+=== Página 5 ===
+Esta técnica se basa en la transferencia de magnetización por efecto Overhauser intermolecular
+(NOE) desde la proteína saturada hacia el ligando, un proceso que requiere obligatoriamente un
+equilibrio dinámico de asociación y disociación rápidas ($k_{on} / k_{off}$) entre ambos.
+El comportamiento de cada compuesto se diferencia drásticamente según su mecanismo de
+unión:
+ ●​ NU6310 (Inhibidor Reversible): Al carecer del grupo reactivo vinil-sulfona, se une a la
+ CDK2 exclusivamente mediante interacciones débiles no covalentes (puentes de
+ hidrógeno, fuerzas hidrofóbicas y de Van der Waals). Esto le permite entrar y salir
+ continuamente del bolsillo catalítico, acumulando magnetización en el medio libre y
+ generando señales claras y positivas en el espectro de STD.
+ ●​ NU6200 (Inhibidor Covalente): Posee el grupo vinil-sulfona, el cual actúa como un
+ aceptor de Michael (electrófilo) que reacciona químicamente con un residuo nucleófilo de
+ la CDK2. Al formar un enlace covalente irreversible, el compuesto se queda atrapado
+ permanentemente en la proteína ($k_{off} \approx 0$), lo que provoca un
+ ensanchamiento extremo de sus líneas de resonancia debido al alto peso molecular del
+ complejo. Al no haber intercambio con el medio, su señal en el espectro de STD será
+ completamente nula.
+ En conclusión: El espectro de STD mostrará únicamente las señales del inhibidor
+ reversible NU6310, mientras que el inhibidor covalente NU6200 no mostrará
+ ninguna señal, permitiendo distinguirlos de forma inequívoca.
+Se podría usar la calorimetría de valoración isotérmica, la cual estudia el calor absorbido o
+transferido por una molécula cuando a ésta se le une el ligando, manteniendo la temperatura
+constante. Esta técnica permite estudiar la afinidad, la estequiometría y variables te
+=== Página 6 ===
+DICIEMBRE 2019
+1. Un equipo de investigación trabaja con el dominio ARID
+de una oncoproteína, que supuestamente une ácidos
+nucleicos. Tras expresar el gen en E. coli y producir la
+proteína en medio enriquecido en 15N, registraron los
+espectros 15N-HSQC que se muestran en el panel A, en
+presencia (azul) y ausencia de DNA (negro). Otros
+investigadores habían observado la ausencia de NOEs
+heteronucleares para las amidas de los extremos N- y C-
+terminal del dominio ARID libre. Por ello prueban otra
+construcción, en la que se han eliminado residuos de
+dichos extremos. Se comparan en el panel B los espectros
+15N-HSQC de las dos construcciones en ausencia de
+DNA.
+Compare e interprete los resultados de los dos
+paneles y proponga algún tipo de experimento
+adicional para confirmar su explicación.
+En el espectro de HSQC, podemos observar que cada
+punto corresponde con un enlace amino, N-H,.
+Observamos en el primer panel que añadiendo ADN, los picos se ven en sitios similares a los de
+la proteína sin DNA, lo cual indica que la estructura global de ARID apenas cambia al añadir el
+ADN. Sin embargo, algunos picos sí se desplazan, lo que indica que ciertos residuos participan
+directamente en la interacción con el DNA o experimentan cambios en su entorno químico.
+Por otra parte, en el panel B observamos un patrón un poco distinto respecto a la proteína con
+los extremos carboxi y amino terminales. Esto indica que estos extremos , sí que tienen
+interacciones con el ADN porque , de no tenerlas, el cambio en el desplazamiento químico sería
+mucho menor, al ser regiones flexibles y desordenadas que , en un principio, significarían que no
+tienen interacción con la proteína.
+Para confirmar su explicación podríamos realizar un experimento con deuterio, donde se
+intercambie este por los protones. Si este intercambio se llevase a cabo, significaría que el H no
+participa en ninguna interacción y está libre , sin embargo, si el H no se intercambiase,
+significaría que se encuentra en una región atrapado o formando puentes de hidrógeno.
+Deciden entonces hacer valoraciones de la proteína con DNA para determinar la afinidad del
+complejo ARID:DNA midiendo cambios en desplazamientos químicos. Los resultados no
+coinciden con los previos de otros autores,obtenidos mediante EMSA. Sugiera un experimento
+alternativo e indique el tipo de información que podría obtener del mismo.
+Gemini:
+Los experimentos de valoración por RMN (químicos) miden cambios en el entorno electrónico
+local y dependen fuertemente del régimen de intercambio en la escala de tiempo de la RMN
+(rápido, intermedio o lento). Si la afinidad es muy alta (intercambio lento) o si el tamaño del
+complejo ensancha las señales (como ocurre en el Panel A), determinar una Kd precisa por
+RMN se vuelve extremadamente difícil. Por otro lado, EMSA mide la migración del complejo en
+condiciones nativas en un gel, lo que puede verse alterado por efectos de "caja" (retención en el
+gel) o no reflejar con precisión el equilibrio termodinámico real en disolución.
+=== Página 7 ===
+Para determinar de forma exacta y ortogonal la afinidad Kd y los parámetros termodinámicos del
+complejo ARID:DNA en disolución, se sugiere realizar Calorimetría de Titulación Isotérmica
+(ITC).
+ ●​ Información que se obtiene de la ITC:
+ ○​ Afinidad termodinámica directa: Permite calcular la constante de disociación
+ ($K_d$) directamente sin necesidad de marcar la proteína ni alterar el equilibrio.
+ ○​ Estequiometría de la unión ($n$): Determina exactamente cuántas moléculas
+ de proteína se unen por cada fragmento de DNA.
+ ○​ Perfil Entálpico y Entrópico: Proporciona los valores de cambio de entalpía
+ ($\Delta H$) y entropía ($\Delta S$), lo que revela la naturaleza de las fuerzas
+ impulsoras de la interacción (por ejemplo, interacciones electrostáticas por los
+ fosfatos vs. efectos hidrofóbicos por el acoplamiento de las bases).
+La calorimetría diferencial de barrido es una técnica basada en la diferencia de energía potencial
+necesaria para mantener la temperatura de una celda que contiene una proteína constante
+respecto a una celda de referencia. Aporta información sobre la estabilidad térmica de las
+proteínas, aportando parámetros estructurales tales como la temperatura de fusión o de
+desnaturalización de la proteína y la entalpía. Se representa como el calor molar frente a la
+temperatura.
+En cuanto al análisis de la fluorescencia , podemos decir que cuando una proteína se
+desnaturaliza, los aminoácidos como triptófano los cuales poseen un anillo aromático, absorben
+fluorescencia que en la forma plegada, al estar “escondidos” en el interior , no absorben la luz.
+Observamos en ambos gráficos una diferencia en cuanto a la temperatura de desnaturalización
+de la proteína, medida en ambos experimentos. Además, la técnica de dispersión dinámica de
+=== Página 8 ===
+luz nos indicaba que se obtenían partículas muy grandes, lo que se puede deducir como
+grandes agregados.
+Por lo tanto, concluimos que la proteína no se pliega/despliega de forma limpia, sino que al
+calentarse se despliega y se pega con otras , formando oligómeros o agregados grandes. Es por
+ello que en el gráfico de fluorescencia se observa una Tm mayor, pues el triptófano se va a ver
+además de en el estado desplegado , en el oligómero, mostrándose un Tm aparente desplazado
+(más alto y engañoso).
+Por otra parte, en DSC se verá primero el primer cambio de la proteína, donde se despliega, y
+luego el segundo cambio de la proteína, donde se despliega de nuevo y se asocia formando
+oligómeros.
+Los Tm correctos podríamos decir que se corresponden con los de el DSC, pues muestra cada
+cambio en la proteína sin que el oligómero interfiera con su Tm real.
+3.
+ 1.​ En primer lugar podríamos definir el RMSD como una medida de la desviación media
+ cuadrática de los átomos de una macromolécula respecto a una estructura de referencia.
+ En el RMSD estudiado, el modelo basado en el mutante C45S no cambia su radio de
+ giro, lo que puede significar una mayor estabilidad de la proteína , siendo mucho más
+ fiable en el análisis de la estructura del apartado 2.
+ 2.​ CHATI: La mutación E31A rompe interacciones locales en ese lazo, lo que:
+ ●​ aumenta flexibilidad local
+ ●​ altera la coordinación del ion divalente
+ ●​ aunque el resto de la proteína esté “igual”, ese punto crítico falla
+=== Página 9 ===
+O sea: no es un cambio global, es un fallo local funcional. Análisis para comprobarlo: Aquí es
+donde puntúa fuerte:
+ ●​ Distancias durante la trayectoria
+ ○​ entre el residuo mutado y el ion divalente
+ ○​ ver si se pierde coordinación
+ ●​ H-bonds / interacciones iónicas
+ ○​ ver si desaparecen puentes salinos
+ ●​ PCA (análisis de modos principales)
+ ○​ ver si el lazo cambia de modo dominante
+ ●​ Clustering de conformaciones
+ ○​ comparar estados del lazo WT vs mutante
+Con eso demostramos que la mutación desestabiliza justo la región funcional
+ 3.​ CHATI: Lo que necesitas validar en MD:
+Dinámica estructural / movimientos / flexibilidad
+ ❌ STD
+ ●​ es afinidad de ligando
+ 👉
+ ●​ NO valida dinámica estructural​
+ descartado
+ ❌ NOEs y relajación espín-espín (viejo)
+ ●​ algo estructural, pero limitado y antiguo
+ ●​ menos sensibilidad global
+ ✅ Relajación paramagnética con lantánido
+ ●​ mide dinámica y movimientos a larga distancia
+ 👉
+ ●​ súper sensible a cambios conformacionales​
+ ES EL BUENO
+=== Página 10 ===
+ENERO 2026
+¿CÓMO SE HACE ESTE EJERCICIO?
+Primero tenemos que ver si es un monómero o es un oligómero. Para ello vamos a fijarnos a ver
+cuantos dominios tiene la estructura, que en este caso están marcados como “N lobe” y “C
+lobe”, por tanto tiene dos dominios. Si ambos dominios, N y C en este caso, están unidos
+mediante un linker → MONÓMERO, mientras que si los dominios están libres, sin unión entre
+ellos → OLIGÓMEROS.
+Para ver en qué clase estructural caerían nos vamos a fijar en sus dominios estructurales, que
+en este caso podemos encontrar tanto hélices α como láminas β intercaladas, por tanto esta
+estructura es de clase α/β.
+Si tuviéramos hélices α por un lado y láminas β por otro, sin estar mezcladas entre sí,
+estaríamos hablando de la clase α + β.
+Estas estructuras (hélices y láminas) se van a poder identificar en los estudios posteriores, como
+por ejemplo en el dicroismo circular.
+=== Página 11 ===
+En el gráfico A se observa un análisis de dicroísmo circular (DC) . Esta técnica se basa en
+estudiar la diferencia de absorción de luz polarizada hacia la derecha y hacia la izquierda
+cuando ésta pasa por una solución con la proteína. Se mide la elipticidad molar frente a la
+longitud de onda y nos aporta información sobre la estructura secundaria de proteínas / helices
+alfa, láminas beta,etc.). Detecta los cambios presentes en la estructura cuando hay variaciones
+de pH, temperatura…
+ Si hay un pico a - 200 nm y luego sube hasta alcanzar una elipticidad positiva→ Desordenada
+ Si hay un pico entre 205-215 nm y luego sube sin alcanzar la elipticidad 0 → hélices α
+ Si empieza con una elipticidad positiva, baja hasta una negativa pero sin un pico bien definido
+ estaremos hablando de láminas β
+En este análisis, observamos un pico bien definido entorno a 210 nm indicando la presencia de
+hélices α, tal y como se demuestra en el apartado anterior. Al añadir concentraciones crecientes
+de CTAB, se observa una ligera variación en la intensidad (indicada por la flecha), lo que demuestra
+que el surfactante induce un cambio conformacional sutil.
+Luego se realizan estudios de fluorescencia , los cuales se basan en la absorción de la luz por
+los aminoácidos con anillos aromáticos, tales como el triptófano. Estos absorberán luz cuando la
+proteína se despliegue , pues será cuando se muestren tras estar “escondidos” en la proteína.
+Observamos que al añadir el surfactante TTAB , la fluorescencia de la muestra aumenta, lo que
+=== Página 12 ===
+demuestra cómo la proteína se desnaturaliza , mostrándo los aminoácidos aromáticos y , por
+tanto , absorbiendo luz UV.
+chati:
+ ●​ Gráfica (e):
+ ○​ A bajas concentraciones de detergente (antes de la CAC, concentración crítica
+ de agregación) apenas hay cambios.
+ ○​ Al alcanzar la CAC, los monómeros del detergente comienzan a unirse
+ cooperativamente a la proteína y la fluorescencia aumenta notablemente debido
+ a cambios conformacionales y a la exposición de regiones hidrofóbicas.
+ ○​ Cerca de la CMC (concentración micelar crítica) se alcanza la máxima
+ fluorescencia.
+ ○​ Por encima de la CMC, el detergente forma micelas libres y la señal disminuye o
+ se estabiliza porque el exceso de detergente deja de interaccionar
+ principalmente con la proteína.
+ ●​ Comparación entre detergentes:
+ ○​ CTAB produce el mayor incremento de fluorescencia y comienza a actuar a
+ menor concentración, indicando la interacción más fuerte con la proteína.
+ ○​ TTAB también presenta una interacción intensa, aunque necesita
+ concentraciones algo mayores.
+ ○​ DTAB requiere concentraciones más elevadas para producir el mismo efecto.
+ ○​ SDS provoca cambios mucho menores, lo que sugiere una interacción menos
+ favorable con la apotransferrina en estas condiciones.
+Conclusión
+La afinidad de la apotransferrina por los surfactantes depende de la longitud de la cadena
+hidrofóbica y del tipo de detergente. Los detergentes catiónicos (CTAB, TTAB y DTAB)
+interactúan progresivamente con la proteína antes de formar micelas, provocando cambios
+detectables por fluorescencia pero manteniendo prácticamente intacta la estructura secundaria
+según el CD. Una vez alcanzada la CMC predominan las micelas en solución y la interacción
+proteína-detergente deja de aumentar.
+1.3. Dibuje un esquema que
+explique en detalle la interpretación
+que usted ha hecho de los
+resultados, explicando lo que
+sucede durante las valoraciones de
+los detergentes (0,5 puntos), y
+haga un pie de figura al mismo que
+sea realmente informativo y ayude
+a interpretarlo (0,5 puntos).
+=== Página 13 ===
+Se observa la AS que es la perturbación del desplazamiento químico. Evalúa cuánto cambia la
+posición del pico de un residuo específico al pasar del estado libre al estado en presencia de
+nanodiscos.
+ -​ Si la barra es gris y alta (Δδ): El aminoácido está cerca de la zona de acción y siente el
+ cambio de ambiente.
+ -​ Si la barra es magenta (desaparece): Ese aminoácido es el que está pegándose
+ directamente al nanodisco y perdiendo su movilidad.
+2.2 Comente los resultados de la gráfica, y explique si la interacción de la proteína con los
+distintos nanodiscos es similar o no. En caso negativo, explicar los datos en base a los dos
+modos de interacción.
+No , la interaccion no es la misma. Hay que tener en cuenta que los paneles A y B son de los
+Nanodiscos con DMPC + DMPI4P y que los paneles C y D son de los nanodiscos con solo DMPC.
+El gráfico A muestra un número muy reducido y selectivo de perturbaciones en el desplazamiento
+químico (Δδ) y de señales desaparecidas (barras magenta). En la estructura tridimensional (B), todos
+los residuos afectados se agrupan de forma compacta en una única zona.
+El gráfico C revela un incremento masivo y generalizado de barras magenta, lo que indica que una
+gran cantidad de aminoácidos a lo largo de toda la secuencia pierden por completo su señal. En el
+modelo estructural (D), la pérdida de señal (magenta) y las perturbaciones (naranja) se distribuyen de
+manera caótica por prácticamente toda la superficie de la proteína.
+=== Página 14 ===
+Esta técnica es una calorimetría de titulación isotérmica (ITC) que mide el calor absorbido o liberado
+cuando dos moléculas se unen entre sí. Mide la afinidad y la termodinámica de unión, por tanto, nos
+permite obtener parámetros termodinámicos (entropia,entalpia..).
+Las gráficas superiores corresponden a un termograma donde se representa el calor frente al tiempo
+y cada pico corresponde a una inyección. A medida que se satura, produce menos calor, por eso los
+picos van disminuyendo, hasta que queda totalmente saturado y no libera calor.
+Las gráficas inferiores corresponden a una isoterma y nos permite conocer la afinidad de unión,
+cuanto más pendiente existe, más afinidad (menor KD) , por tanto en esta gráfica, hay más afinidad
+cuando esta DMPIP4 ya que cuando está solo DMPC no se producen interacciones → la isoterma no
+varía.
+Si las inyecciones decrecen → Exotérmica
+Si las inyecciones crecen → Endotérmica
+2.4 Poniendo todos los datos en común, indique si concuerdan con los primeros, y si se puede
+explicar con mayor profundidad las interacciones con los dos tipos de nanodiscos. (0,75 puntos)
+Sí, todos los resultados son coherentes entre sí. Los experimentos de RMN (^1H–^15N HSQC)
+mostraban que el dominio PH de CERT interacciona con ambos tipos de nanodiscos, pero la
+interacción con DMPC + PI4P afecta a un mayor número de residuos y produce perturbaciones
+mucho más intensas, mientras que con DMPC los cambios son pequeños y afectan principalmente a
+residuos superficiales.
+Los experimentos de calorimetría de titulación isotérmica (ITC) confirman esta interpretación:
+ ●​ Nanodiscos con DMPC + PI4P: se observa una señal exotérmica intensa y una isoterma de
+ saturación, indicando una unión específica, con afinidad definida y estequiometría de unión.
+ ●​ Nanodiscos con solo DMPC: la señal calorimétrica es muy débil y prácticamente no
+ aparece saturación, lo que indica una interacción inespecífica, de baja afinidad y dominada
+ por contactos electrostáticos o hidrofóbicos con la superficie de la membrana.
+En conjunto, puede concluirse que el dominio PH presenta dos modos de interacción:
+=== Página 15 ===
+ 1.​ Interacción inespecífica con la bicapa lipídica (DMPC), que acerca la proteína a la
+ membrana.
+ 2.​ Interacción específica con el fosfoinosítido PI4P, responsable del reconocimiento selectivo
+ y de la unión estable del dominio PH.
+2.5 ¿Se podrían estudiar estas interacciones mediante fluorimetría? Justifique su respuesta y
+explique si espera ver diferencias entre los dos nanodiscos. (0,5 puntos)
+Sí, estas interacciones podrían estudiarse mediante fluorimetría, siempre que la proteína posea
+residuos fluorescentes (como triptófanos) o se marque con una sonda fluorescente. La unión a los
+nanodiscos puede modificar el entorno de estos fluoróforos y producir cambios en la intensidad o en
+el máximo de emisión.
+Se esperan diferencias entre ambos nanodiscos:
+ ●​ DMPC + PI4P: al existir una unión específica y cambios conformacionales más importantes,
+ se esperaría una variación de fluorescencia mayor.
+ ●​ DMPC: al tratarse de una interacción inespecífica y más débil, los cambios en fluorescencia
+ serían pequeños o incluso despreciables.
+Por tanto, la fluorimetría permitiría detectar la interacción, aunque no ofrece información
+estructural tan detallada como la RMN ni parámetros termodinámicos como la ITC.
+EJERCICIOS DE OTROS EXÁMENES
+=== Página 16 ===
+ 1.​ En el experimento podemos observar dos técnicas a simple vista. En primer lugar,
+ observamos una calorimetría de valoración isotérmica (ITC) . Esta técnica se basa en la
+ valoración del calor absorbido o liberado cuando un ligando L se une a su diana
+ biomolecular , M, para formar un complejo bimolecular C. Se basa en inyecciones del ligando
+ hasta saturar a la diana, mientras mediamos el calor absorbido o liberando manteniendo la T
+ constante. Nos aporta información sobre parámetros termodinámicos, tales como H, G, y S,
+ así como de la constante de afinidad KD. Podemos observar en este experimento dos tipos
+ de gráficas: un termograma(arriba) y una isoterma (abajo).
+ Por otra parte, encontramos en la segunda figura un HSQC, es decir, un RMN heternuclear
+ bidimensional. Este gráfico muestra el acoplamiento escalar a través de los electrones de los
+ enlaces de los núcleos 1H y 13C. El espectro obtenido es bidimensional, donde cada pico
+ pertenece a un enlace 1H-13C. Se observa en el eje de las x el desplazamiento químico , en
+ ppm del 1H y en el eje y el desplazamiento químico del 13C.
+ 2.​ Teniendo en cuenta los datos proporcionados, observamos que el dTMP es el mejor sustrato,
+ pues al poseer una Kcat mayor, la enzima lo convertirá más rápidamente en producto.
+ Además, el dTMP posee mayor Km , por lo que posee mayor afinidad por la enzima.
+ En cuanto a la ITC, observamos que los datos sí son consistentes con los proporcionados,
+ pues en este experimento , en el termograma , se observa un mayor calor liberado durante
+ las distintas inyecciones, mostrando un amayor afinidad de este sustrato con respecto al
+ dGMP.
+ Por otra parte, en el HSQC observamos una mayor expresión de los enlaces C-H del sustrato
+ dGMP. Esto puede significar que este sustrato no está unido con la proteína, al competir con
+ dTMP y ser este el preferente para la unión con la proteína. Además, las señales de dTMP
+ apenas se muestran , lo que puede significar su rápida unión y posterior conversión a TDP
+ en la muestra.
+ CHATI:
+Los desplazamientos químicos dependen del entorno local de las isoleucinas.
+Si cada ligando produjera exactamente el mismo modo de unión, los picos coincidirían.
+Sin embargo:
+ ●​ los desplazamientos son distintos,
+ ●​ luego los dos ligandos generan conformaciones diferentes.
+Además, la coexistencia de señales indica que:
+ ●​ dTMP y dGMP pueden ocupar simultáneamente sitios distintos o estabilizar estados
+ conformacionales diferentes.
+Por tanto:
+ Conclusión
+La enzima posee modos de reconocimiento diferentes para dTMP y dGMP, compatibles con un
+mecanismo alostérico.
+ -​ Curvas sigmoidales → cooperatividad positiva.
+ -​ Consistente con una enzima homodimérica (24,7 kDa en solución frente a 12,4 kDa por
+ SDS-PAGE).
+=== Página 17 ===
+ -​ dTMP muestra mayor afinidad que dGMP.
+ -​ HMQC demuestra que ambos ligandos inducen conformaciones distintas y probablemente
+ modos de unión diferentes.
+ 3.​ CHATI: Las simulaciones indican que:
+ ●​ dTMP estabiliza mejor el complejo enzima-ligando.
+ ●​ dGMP forma un complejo más dinámico y menos estable.
+Esto es consistente con:
+ ●​ el menor Km de dTMP,
+ ●​ los desplazamientos químicos diferentes observados por HMQC,
+ ●​ la existencia de diferentes modos de unión.
+ 4.​ Sí. El más informativo sería la energía libre de unión (ΔGbind\Delta G_{bind}ΔGbind​)
+ mediante métodos como:
+ ●​ MM-PBSA
+ ●​ MM-GBSA
+ Información obtenida
+Permitiría cuantificar:
+ ΔGbind(dTMP)\Delta G_{bind}(dTMP)ΔGbind​(dTMP)
+y
+ ΔGbind(dGMP)\Delta G_{bind}(dGMP)ΔGbind​(dGMP)
+para comparar objetivamente las afinidades.
+Se esperaría:
+ ΔGbind(dTMP)<ΔGbind(dGMP)\Delta G_{bind}(dTMP) < \Delta
+ G_{bind}(dGMP)ΔGbind​(dTMP)<ΔGbind​(dGMP)
+(más negativa = unión más favorable).
+=== Página 18 ===
+En la técnica estudiada en la derecha , se muestra un espectro de dicroísmo circular. En él
+observamos que la protimosina posee una estructura de hélice alfa, pues posee un mínimo a —(no
+se ve) , lo que es característico de este tipo de estructuras en dicroísmo circular. Además, en el
+gráfico también se muestra cómo aumenta la elipticidad molar, lo que indica mayor contenido en alfa
+hélice.
+Por otra parte, los gráficos de la izquierda muestran una técnica de FRET. Esta se basa en la
+transferencia de energía entre dos fluoróforos en distintas condiciones. Al emitir fluorescencia el
+primer fluoróforo, el segundo se excita, habiendo un acoplamiento de las señales. Los requisitos que
+deben cumplir ambos para que se de esta técnica es que ambos estén a menos de 10 nm de
+distancia, que sus espectros coincidan y que posean una orientación adecuada.
+En los resultados de esta técnica encontramos ambos espectros de las dos macromoléculas
+estudiadas: H1 y protimosina alfa. Observamos que cuanta mayor concentración de histona H1,
+mayor transferencia de E hay entre ambas, por lo que el solapamiento va aumentando, además del
+espectro de emisión del segundo fluoróforo. Sin embargo, podemos observar cambio conformacional
+de la protimosina , pues llega un momento en el que sólo se puede observar el fluoróforo de la
+histona H1.
+Por otra parte, en el gráfico de abajo vemos representado que ,a mayor fuerza iónica, la afinidad de
+la proteína con su ligando disminuye , lo que prueba que la interacción entre la protimosina alfa y la
+histona H1 es de naturaleza predominantemente electrostática (se debilita al aumentar la sal).
+=== Página 19 ===
+=== Página 20 ===
+i)Se trata de un experimento HSQC, es decir, una resonancia magnética nuclear heteronuclear
+bidimensional. Esta se basa en el acoplamiento escalar a través de los electrones de un enlace de
+dos núcleos, tales como 1H y 15N. Se trata de un espectro bidimensional donde cada pico
+corresponde, normalmente , a un aminoácido, debido al residuo NH que posee cada aminoácido
+(excepto el NH de las cadenas laterales y la prolina, al cual no tiene NH) .
+En el gráfico de la derecha observamos un HSQC especializado, es decir , un gráfico de CSP o de
+perturbación del desplazamiento químico, donde se observa el cambio en el desplazamiento químico
+de los núcleos al interactuar una proteína con su ligando.
+En cuanto a los resultados de la gráfica, podemos deducir en la primera gráfica el cambio en el
+desplazamiento químico al añadir DNAT al PriB, lo que deducimos como que la región terminal C
+contiene el sitio de reconocimiento crítico necesario para unirse al PriB.
+En el segundo gráfico, podemos observar claramente la diferencia de desplazamiento químico o la
+perturbación de desplazamiento al unirse PriB con dnaT. Además, en los residuos entorno a 50 y 60
+encontramos altos picos, lo que muestra las regiones donde se une la proteína con DNAT.
+iii)(explico la técnica) Observamos que entorno al residuo 57 hay regiones flexibles, probablemente
+procedentes de la unión de esta región con la proteína.
+iv)ITC: explicar
+=== Página 21 ===

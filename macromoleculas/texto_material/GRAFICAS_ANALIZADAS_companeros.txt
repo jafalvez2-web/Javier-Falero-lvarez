@@ -1,0 +1,523 @@
+=== Página 1 ===
+Elena Barroso Infante
+2 Bioquímica US
+APLICACIONES Y GRÁFICOS DE CADA
+TEMA
+TEMA 1. INTRODUCCIÓN A LA ESTRUCTURA DE LAS PROTEÍNAS
+FIGURA 1
+El gráfico A muestra el grado de enterramiento (%) o cuánto de oculto está el
+residuo dentro de la estructura tridimensional de la proteína  ¿qué tan
+accesible está al solvente?
+Se muestra que la Cisteína (Cys) y la Metionina (Met) tienen el porcentaje de
+enterramiento más alto en comparación con otros aminoácidos. Esto quiere
+decir que la cisteína es uno de los residuos menos expuestos al solvente
+dentro de la proteína, teniendo a sus átomos protegidos en el interior
+hidrofóbico, lo que es típico de aminoácidos no polares.
+¿CUÁL ES LA PARADOJA?
+El gráfico B compara la carga parcial de los aminoácidos de cisteína con el
+resto; los valores positivos indican una carga parcial positiva y al revés. Se
+muestra que el patrón de carga parcial de la cisteína es casi igual al de la
+serina, que es un residuo polar.
+=== Página 2 ===
+Elena Barroso Infante
+2 Bioquímica US
+Esto quiere decir que, a pesar de estar enterrada, la cisteína tiene propiedades
+similares a un residuo polar; esto le da una reactividad química por su grupo tiol
+para formar por ejemplo puentes disulfuro, incluso estando oculta.
+FIGURA 2
+La forma RS- del tiol absorbe a 240nm, y la reactividad química de la cisteína
+viene determinada por la cantidad de RS- que haya; por tanto, cuanta más de
+esta forma haya, más absorbancia habrá. Esto se utiliza para determinar el pKa
+del grupo tiol. La forma desprotonada es la reactiva, y se vuelve dominante
+cuando el pH es igual o mayor a su pKa.
+Cuando un aminoácido como la cisteína se incorpora a una proteína, su grupo
+tiol se introduce en un entorno químico que ya no es solo agua. Esto puede
+modificar el pKa aparente. En las tres curvas se representan tres grupos tiol
+con pKa distintos; la línea negra tiene un pKa de 6, representando un tiol que
+se desprotona mucho más fácilmente, es decir, un ácido más fuerte.
+Cuando una proteína diseña su sitio activo para disminuir el pKa del grupo tiol
+de la cisteína, logra una desprotonación temprana, a valores de pH más bajos,
+y por tanto más reactividad. De normal, como podemos ver en la gráfica, a pH
+fisiológico normal =7 hay muy poco de la forma activa del tiol.
+FIGURA 3
+=== Página 3 ===
+Elena Barroso Infante
+2 Bioquímica US
+Se muestra la energía libre asociada a la transferencia de péptidos desde la
+membrana al agua, según la longitud del péptido. Un valor de AG positivo
+significa que la transferencia es desfavorable o endergónica (el péptido prefiere
+quedarse en la membrana antes que irse al agua).
+Hay una relación lineal positiva entre la longitud del péptido y la AG: a medida
+que aumenta la longitud del péptido (añadimos Leucinas, que son residuos
+hidrofóbicos), AG de transferencia también aumenta. La pendiente (+0,56
+kcal/mol por Leu) indica cuánto contribuye la leucina a AG de la hidrofobicidad
+del péptido.
+FIGURA 4
+=== Página 4 ===
+Elena Barroso Infante
+2 Bioquímica US
+Se representa un índice de hidrofobicidad basado en la contribución de cada
+aminoácido a la energía libre AG de transferencia de un péptido desde la
+membrana al agua.
+Aquellos aminoácidos cargados presentan un valor AG <0, debido a que su
+transferencia de membrana a agua está muy favorecida al ser muy hidrofílicos
+y tienen preferencia por la fase acuosa (no están en el interior hidrofóbico de
+las proteínas); al revés ocurre con los residuos hidrofóbicos y aromáticos, con
+valores de AG >0, hidrofóbicos (el que más el Trp) y tienen preferencia por la
+membrana.
+Los residuos neutros y polares están en el centro del gráfico, con valores de
+AG cercanos a 0. Tienen ligera preferencia por el agua o son neutros en la
+interfaz y pueden estar en contacto con la membrana y el agua por igual.
+FIGURA 5
+=== Página 5 ===
+Elena Barroso Infante
+2 Bioquímica US
+Se comparan dos maneras de medir la hidrofobicidad: la bicapa lipídica y un
+solvente orgánico apolar (octanol).
+En la gráfica A, que son péptidos completos hidrofóbicos, vemos que se
+comportan en ambos medios más o menos igual, con una buena correlación.
+Sin embargo, cuando analizamos residuos hidrofóbicos por separado, v emos
+que el octanol no revela los resultados correctos, sino que se desvían un poco
+de lo que debería ser un entorno hidrofóbico como la membrana. Eso concluye
+que la membrana es un entorno químico mucho más complejo.
+FIGURA 6
+=== Página 6 ===
+Elena Barroso Infante
+2 Bioquímica US
+Las secuencias de aminoácidos GXXXG (Glicina) y AXXXA (Alanina) están
+muy favorecidas en hélices alfa y no sólo tienen frecuencia por el azar.
+Cuando representamos la frecuencia o enriquecimiento frente al número de
+residuos entre el aminoácido de interés (G o A) vemos que para los dos se ve
+mas favorecida la forma en la que hay 3 residuos cualquiera entre ellos.
+En las hélices alfa, el puente de hidrógeno se forma entre los residuos i  i+4,
+de manera que indica que la proteína favorece las secuencias donde las
+glicinas o alaninas están alineadas en la misma cara plana y específica de la
+hélice, permitiendo que esta hélice interactúe con otra o con otra parte de la
+proteína.
+FIGURA 7
+=== Página 7 ===
+Elena Barroso Infante
+2 Bioquímica US
+Las barras negras (GXXXG) tienen mayor frecuencia de interacciones en un
+rango menor de distancia interaxial. Esto hace que el motivo permita que las
+hélices se acerquen más y se empaqueten de forma más estrecha que el resto
+de las interacciones, porque el pequeño tamaño de la Glicina reduce el estorbo.
+En cambio, vemos que el motivo AXXXA no produce mucha diferencia con el
+resto de interacciones normales, por lo que no es lo suficientemente pequeña
+como para hacer un gran cambio en la geometría del empaquetamiento.
+FIGURA 8
+=== Página 8 ===
+Elena Barroso Infante
+2 Bioquímica US
+Estas gráficas revelan una correlación entre la estabilidad de la proteína y el
+uso de un motivo u otro GXXXG o AXXXA para empaquetar sus hélices:
+ - AXXXA en termófilos: la alanina es un aminoácido pequeño, pero tiene
+ una cadena lateral de metilo que permite interacciones entre hélices muy
+ rígidas, lo que ayuda a evitar la desnaturalización en caso de altas
+ temperaturas.
+ - GXXXG se evita en altas temperaturas (más común en mesófilos):
+ introduce mucha flexibilidad, lo que sería peligroso en caso de altas
+ temperaturas porque la proteína se desnaturalizaría.
+FIGURA 9
+=== Página 9 ===
+Elena Barroso Infante
+2 Bioquímica US
+La bola plateada es el ion Zinc, las partes en verde claro y azul representan
+fragmentos de la cadena de aminoácidos de la enzima (“sostienen” el zinc), y
+finalmente el resto de partes que aparecen unidas por una parte en amarillo
+son ligandos o partes de la misma enzima que se unen al sitio activo para
+inhibir o controlar su actividad.
+ A) La parte amarilla es un átomo de azufre (S) de un residuo de cisteína
+ que actúa uniéndose directamente al zinc y mantiene a la enzima
+ inactiva.
+ B) Una molécula completa inhibidora (TIMP) hace que su posición física,
+ sin unirse directamente al zinc, bloquee el acceso del sustrato a la zona
+ activa de la enzima (bloqueo espacial).
+FIGURAS 10, 11 Y 12
+=== Página 10 ===
+Elena Barroso Infante
+2 Bioquímica US
+Representación de 20 aminoácidos como vectores. Es una forma de mapear la
+información de la secuencia de una proteína en un espacio vectorial. La
+posición y longitud de cada vector corresponde a sus propiedades
+físicoquímicas.
+ 1. Posición del aminoácido en la cadena, mientras que el eje y representa
+ una característica del aminoácido. Dice cómo se comporta la propiedad
+ a lo largo de toda la secuencia.
+ 2. Se grafica la relación entre dos características sin mirar la posición del
+ aminoácido.
+ 3. Forma avanzada de medir la dinámica y estructura de la proteína
+ usando una tercera característica.
+=== Página 11 ===
+Elena Barroso Infante
+2 Bioquímica US
+Se comparan a través del método vectorial las propiedades a lo largo de una
+secuencia proteica en diferentes especies. Como podemos ver, son muy
+parecidas, lo que significa que la proteína estudiada tiene una estructura de
+propiedades de secuencia muy conservada a lo largo de la evolución. Las
+diferencias reflejan variaciones específicas de la secuencia (mutaciones) que
+han ocurrido en las ramas evolutivas.
+FIGURA 13
+HÉLICE DE POLIGLY
+Tipo de estructura secundaria que puede formar una cadena de polipéptidos
+compuesta por Gly.
+Se muestran 3 ángulos de torsión diferentes de los enlaces de una proteína
+frente a su energía conformacional. Cuanta más baja sea esta energía, más
+estable es este ángulo de enlace y por tanto, lo podemos usar como predicción
+de proteínas, al ser la forma más probable la de menor energía.
+FIGURA 14. DINÁMICA MOLECULAR
+=== Página 12 ===
+Elena Barroso Infante
+2 Bioquímica US
+Estamos ante resultados de simulaciones de Dinámica Molecular a largo plazo.
+Indica cómo cambia el tipo de estructura que adopta la cadena de aminoácidos
+con el tiempo:
+ - Oligogly: comienza en hélice alfa, y a medida que avanza el tiempo,
+ disminuye. En cambio, aumenta el porcentaje de hélice 3 1.
+ - Oligo-B-Alanina: a medida que passa el tiempo, la estructura se
+ desorganiza en muchas formas, sin tener ninguna estructura helicoidal
+ dominante (stacking y hélice 2 8).
+FIGURA 14
+=== Página 13 ===
+Elena Barroso Infante
+2 Bioquímica US
+Se muestra una curva Fuerza-Deformación. Sirve para entender la resistencia
+de los filamentos intermedios a la tensión.
+ - Panel A. Para deformaciones pequeñas, cuando empiezas a tirar, la
+ fuerza sube linealmente. La proteína actúa como una banda elástica. La
+ fuerza después se detiene en una meseta donde se van rompiendo los
+ enlaces internos y desenrollando las hélices. Finalmente, cuando ya se
+ han desplegado las hélices, la fuerza vuelve a subir, ahora tirando del
+ esqueleto.
+ - Panel B. Muestra un tetrámero en vez de un dímero, que es mucho más
+ fuerte, soportando picos de fuerza grandes antes de romperse.
+ - Panel C. Se confirman los resultados obtenidos con un software de MD,
+ y vemos que coinciden muy bien.
+FIGURAS 15 Y 16
+=== Página 14 ===
+Elena Barroso Infante
+2 Bioquímica US
+Vemos cómo la estructura de dímeros o tetrámeros de una proteína fibrosa va
+cambiando según el nivel de tensión de deformación que sufran.
+En ambos paneles vemos que la tendencia de esta proteína es que, a medida
+que se deforma por torsión, se deshacen las hélices alfa y los aminoácidos
+adoptan una formación de lámina B. La diferencia con el segundo panel es que
+la caída de la hélice alfa es más gradual y tarda más en caer hasta
+deformaciones mayores; esto confirma que la forma de tetrámero es mucho
+más resistente que el dímero.
+ *****
+=== Página 15 ===
+Elena Barroso Infante
+2 Bioquímica US
+TEMA 2. CONTROL DE CALIDAD DE LAS MUESTRAS
+FIGURA 1
+ a. Histograma de la masa de proteínas (log, distribución normal).
+ b. Después de fraccionar la proteína en 13 partes, hay más o menos el
+ mismo número en cada fracción.
+ c. Distribución de masas por cada fracción: es un diagrama de dispersión
+ que muestra que las proteínas pequeñas están en todas las fracciones,
+ mientras que las grandes tienden a estar sólo en las últimas. Esto indica
+ que estamos separando por peso molecular.
+ d. MALDI y ESI necesitan que las muestras sean lo menos complejas
+ posibles para aumentar la resolución del espectro y que no se
+ superpongan las señales. Vemos que los péptidos solamente están en 1
+ o 2 fracciones, lo que indica una buena separación (SDS-PAGE).
+FIGURA 2
+Compara los resultados de identificar péptidos que vienen de ESI-MS o MALDI-
+MS.
+=== Página 16 ===
+Elena Barroso Infante
+2 Bioquímica US
+ a. Se muestra el nivel de identificación de los 20 aminoácidos según la
+ estructura. Cada una de las técnicas tiene predilección por detectar con
+ más facilidad algunos aminoácidos, por lo que hay que mezclar las dos
+ para obtener un recuento que se acerque a lo más real. Por ejemplo,
+ MALDI es más eficiente en identificar péptidos con aminoácidos
+ aromáticos (Trp) o cargados positivamente (Arg).
+ b. Logotipos de secuencia: vemos qué aminoácidos son más comunes en
+ ciertas posiciones del péptido. Cuanta más alta la letra, más frecuente
+ es en esa posición.
+ - ESI only: hacen que se ionice mejor.
+ - MALDI only: es bueno para detectar péptidos que terminan con arginina
+ o con aminoácidos cargados, ya que facilitan el proceso de ionización.+
+FIGURA 3
+A groso modo, vemos en los paneles a y b que, como las curvas son similares,
+la hidrofobicidad no es un factor importante que diferencie la identificación de
+un aminoácido en ESI o MALDI; en los paneles c y d vemos que MALDI
+identifica mejor; los paneles e, f y h indican que MALDI detecta mejor
+aminoácidos con pI bajos y a pH más ácido. Finalmente el panel H dice que la
+His es más difícil de detectar en ESI que en MALDI.
+FIGURA 4
+=== Página 17 ===
+Elena Barroso Infante
+2 Bioquímica US
+Estos paneles explican que la técnica ESI es mucho mejor para medir péptidos
+con modificaciones, como puede ser una oxidación. En los paneles a y b
+vemos que la abundancia del aminoácido oxidado es mucho mayor para ESI.
+Por otra parte, en el panel c (espectros reales de ESI y MALDI para péptidos no
+oxidados y oxidados), vemos una gran diferencia en MALDI donde el espectro
+del péptido oxidado es mucho más débil, mientras que en ESI los dos
+espectros están muy equilibrados.
+FIGURA 5. CENTRIFUGACIÓN
+ a. Velocidad de sedimentación, que depende de la forma y el tamaño de la
+ partícula: mide la concentración de proteína en cualquier punto del tubo.
+ Vemos como siempre tenderá a alcanzar toda la concentración de
+ proteína en el fondo del tubo (radio máximo) con el tiempo.
+ b. Equilibrio de sedimentación (sin movimiento neto porque la fuerza
+ centrífuga se iguala a la de difusión): la forma del gradiente solo
+ depende de la masa molecular. Hay más concentración hacia el fondo
+ con más radio; es un gradiente suave.
+FIGURA 6
+=== Página 18 ===
+Elena Barroso Infante
+2 Bioquímica US
+Diferenciamos entre un sistema irreversible (2 especies independientes) o
+reversible (distribución conjunta) entre un monómero y un dímero. Por eso en el
+panel b vemos dos picos bien definidos o una curva de distribución por la
+interacción
+FIGURA 7
+Es un análisis de sedimentación por equilibrio de sistemas de interacción.
+Se muestra en todos los paneles que al aumentar la concentración de ligando
+B, hay más interacción con A*, formando más complejo A*B de mayor peso
+=== Página 19 ===
+Elena Barroso Infante
+2 Bioquímica US
+molecular. Podemos con el panel B calcular la constante de asociación entre A
+y B.
+TEMA 3. SAXS
+ 1- Curva de dispersión Log-Log
+Intensidad (Iq) en escala logarítmica frente al vector de dispersión q en escala
+logarítmica.
+A bajo q (ángulos pequeños, grandes distancias), la intensidad en esa región
+es proporcional al peso molecular o al cuadrado del volumen de la partícula y
+proporciona la información sobre la forma general y agregación del sistema.
+Una subida en el extremo de bajo q indica presencia de agregados o
+estructuras muy grandes.
+ 2- Gráfico de Guinier
+Se usa para determinar el radio de giro Rg, medida del tamaño general de una
+partícula. Es válido sólo para valores pequeños de q. Se representa ln (Iq)
+frente a q^2. Una curvatura positiva en q bajo indica agregación, y una
+curvatura negativa indica un sistema polidisperso. Permite calcular la
+intensidad a ángulo 0.
+=== Página 20 ===
+Elena Barroso Infante
+2 Bioquímica US
+ 3- Función de distribución de distancias P(r)
+Se obtiene por una transformada de Fourier inversa de la curva de dispersión
+I(q). describe la probabilidad de encontrar un par de puntos dentro de la
+partícula a una distancia determinada. Se representa P(r) frente a r.
+ - Dmáx
+ - Forma del pico  esfera o globular = P(r) simétrica o campana
+ gaussiana / cilindro = pico desplazado hacia Vmax / disco o plano = pico
+ desplazado hacia r=0.
+ 4- Gráfico de Kratky
+Se usa para analizar la conformación de biomacromoléculas y la flexibilidad de
+los polímeros. Se representa q^2 Iq frente a q;
+ - Proteínas globulares plegadas: pico bien definido y rápida caída al eje x.
+ - Cadenas desplegadas o aleatorias (ID): son muy flexibles y presentan
+ una meseta a altos valores de q  bovina aleatoria.
+ - Partículas rígidas: se eleva continuamente a medida que q aumenta.
+=== Página 21 ===
+Elena Barroso Infante
+2 Bioquímica US
+FIGURA 1
+ - Panel a)
+Un haz de rayos X monocromático incide sobre la muestra, que los dispersa. El
+patrón de dispersión aparece en el detector y la intensidad se mide en función
+del vector de dispersión.
+ - Panel b): curvas de dispersion I(q) vs. Q para 3 biomoléculas.
+La region de Guinier es de ángulos muy pequeños, mayor distancia y tamaño
+global de la partícula.
+La región de Porod (alto q) va a ángulos mayores y se relaciona con distancias
+pequeñas y es la forma de la superficie de la célula. Una caída de intensidad
+proporcional a q -4 indica una superficie bien definida.
+Los máximos y mínimos son propios de macromoléculas plegadas y compactas
+que tienen una forma bien definida.
+ - Panel c)
+=== Página 22 ===
+Elena Barroso Infante
+2 Bioquímica US
+Distribución de distancias P(r), se obtiene aplicando la transformada de Fourier
+inversa a la curva I(q). Muestra Dmáx (tamaño máximo de la partícula), y la
+forma del pico (simétrico=globular / asimétrica o cola larga = alargada /plana y
+baja con gran Dmax = estructura desordenada).
+El gráfico de Kratky distingue estructuras plegadas o rígidas de desplegadas o
+flexibles.
+FIGURA 2
+En la figura B, vemos el patrón de dispersión obtenido experimentalmente. A q
+bajo, la intensidad es alta (característico de partículas definidas). Hay una
+caída suave de intensidad, y a q alto, el ruido aumenta, lo que es normal.
+En la figura C (gráfico de Guinier), se usa para saber el Rg. La línea es
+perfectamente lineal, lo que indica que no hay agregación a q=0 y la muestra
+es monodispersa.
+En el panel D vemos una función de distribución de distancias que tiene forma
+campaniforme y simétrica, que es típica de proteínas globulares. Donde llega a
+0 indica su tamaño máximo. No tiene colas alargadas, lo que indica ausencia
+de dominios flexibles o colas desordendas.
+FIGURA 3**
+=== Página 23 ===
+Elena Barroso Infante
+2 Bioquímica US
+ - C
+El radio de giro fluctúa entre 50 y 100 A, y las oscilaciones son amplias y
+continuas, lo que indica que la proteína no es rígida, y pasa por estados más
+compactos y extendidos. Esto quiere decir conformación flexible o
+desordenada.
+ - D
+Dmax varía entre 150 y 450 A, un rango enorme. Esto puede decir que la
+proteína es intrínsecamente desordenada, muy dinámica y no globular.
+ - E y F: histograma de Rg y Dmax
+Ambos indican que no hay un estado predominante, sino una distribución de
+tamaños y que es una proteína muy flexible y dinámica.
+ - G y H:
+La ausencia de oscilaciones y la pendiente suave indican que la estructura
+interna es muy variable o desordenada, lo que conduce a pensar que se trata
+de una proteína intrínsecamente desordenada.
+Finalmente, en el gráfico H, el hecho de que no sea una curva simétrica nos
+dice que no se trata de una proteína globular, sino alargada o desordenada, al
+presentar dos picos desplazados hacia valores mayores de r.
+=== Página 24 ===
+Elena Barroso Infante
+2 Bioquímica US
+FIGURA 4**
+Es una interpretación de la calidad de la muestra: se representa la región de
+Guinier, donde la curva tiene que ser lineal, y la presencia de agregados hace
+que la curva de vaya hacia arriba a la izquierda. Una curva plana/recta indica
+que es monodispersa.
+Por otra parte, la forma de la molécula se interpreta en la región de ángulo
+intermedio, prestando atención a las oscilaciones.
+FIGURA 5. EXAMEN CONVOCATORIA ENERO
+Vemos en ambos casos (gráfico bruto I(q) vs. Q) que el valor de I=0
+aumenta con la unión del ligando a bajo q, lo que indica que el volumen o
+tamaño de la partícula aumenta con la llegada del ligando, confirmando así que
+=== Página 25 ===
+Elena Barroso Infante
+2 Bioquímica US
+la unión ocurre en ambos casos, tanto con la proteína metilada como sin
+metilar; la mutación no ha quitado la capacidad de unión.
+TEMA 4. RMN
+FIGURA 1. COSY
+COSY
+La información importante son los picos que aparecen fuera de la diagonal.
+Estos se llaman cross-peaks, coordenadas (Fx, Fy) que indican que el protón
+resonando en Fx está acoplado escalarmente por un enlace covalente al protón
+que resuena en Fy.
+Normalmente se usa para conectar el protón de la amida NH con el protón alfa
+H del mismo residuo.
+INTERCAMBIO CON DEUTERIO
+Cuando disolvemos la proteína en D2O pesado, los protones del NH de la
+cadena principal de la proteína se intercambian por deuterones. Como el RMN
+sólo detecta protones, veremos que a medida que se van intercambiando los
+protones, desaparecen picos de la señal en el COSY.
+Según el pie de foto, nos encontramos ante una forma de glóbulo fundido, que
+no es una conformación completamente desordenada, sino que tiene un núcleo
+estructural que da una protección variable contra el cambio de deuterio, por eso
+al final siguen apareciendo pocos puntos (H fuertemente protegidos en
+segmentos más estables y definidos del globo.
+FIGURA 2
+=== Página 26 ===
+Elena Barroso Infante
+2 Bioquímica US
+ - R2 (relajación transversal): valores más altos indican partes de la
+ proteína que son más rígidas o participan en movimientos lentos.
+ Valores más bajos indican partes más flexibles.
+ - R1 (relajación longitudinal): son relativamente constantes, lo que sugiere
+ que los movimientos moleculares rápidos son uniformes a lo largo de la
+ cadena.
+ - NOE (N-H): los valores altos indican una rigidez y movimiento restringido
+ (estructura definida); valores más bajos de NOE indican mayor
+ flexibilidad o movimiento desordenado.
+FIGURA 3. HSQC
+=== Página 27 ===
+Elena Barroso Infante
+2 Bioquímica US
+En el eje x se representa el desplazamiento químico del protón NH y en el eje y
+el del N al que se une. Cada pico de correlación representa este par de núcleos
+en la cadena proteica.
+En una proteína plegada, cada residuo tiene un entorno químico único, lo que
+resulta en un patrón de picos disperso; cuando se despliega, muchos residuos
+pasan a tener entornos químicos similares, por lo que sus picos se agrupan en
+una región de desplazamiento químico pequeña (random coil).
+En este caso, titulamos la enzima con urea desnaturalizante a diferentes
+concentraciones. En estos HSQC vemos claramente la curva de
+desnaturalización por RMN: cuando tenemos el glóbulo fundido y estructurado,
+los picos están dispersos, y paso a picos más concentrados corresponde a la
+desnaturalización progresiva por concentraciones crecientes de urea.
+FIGURA 4
+=== Página 28 ===
+Elena Barroso Infante
+2 Bioquímica US
+ - Panel a: ultracentrifugación analítica
+Se observa un pico bien definido, en el que interpretamos que la proteína existe
+como monómero y es homogénea en la disolución (96% de la proteína está en
+esta forma).
+Hay un pico muy pequeño también indicado que dice que una fracción pequeña
+de la proteína puede formar un oligómero.
+ - Panel b: dicroísmo circular
+Compara las formas de la proteína reducida y oxidada. Vemos que son muy
+parecidas, con un mínimo de elipticidad propio de las hélices alfa. Decimos que
+la proteína, tanto en su estado oxidado como reducido, tiene mucha estructura
+secundaria de hélice alfa.
+ - Panel c: RMN
+Se comparan los espectros de las formas oxidada y reducida, viendo las partes
+principales. Son muy similares (si la proteína estuviera desplegada, los picos se
+agruparían en la región central, pero están dispersos como una proteína
+globular bien plegada).
+FIGURA 5
+=== Página 29 ===
+Elena Barroso Infante
+2 Bioquímica US
+Todos estos gráficos se centran en la interacción y complejo de unión entre la
+subunidad reducida del Citocromo c1 y el Citocromo c. nos centramos en cómo
+el citocromo c cambia al añadirle c1.
+ - A
+Podemos monitorear la formación del complejo. Al aumentar [c1], los picos de
+metilo se ensanchan y pierden intensidad.
+ - B
+ - CyD
+Vemos cómo el desplazamiento químico del protón de los residuos aumenta a
+medida que añadimos c1 y luego alcanza una meseta, donde ya se formó el
+complejo estable (se usa para calcular Kd).
+=== Página 30 ===
+Elena Barroso Infante
+2 Bioquímica US
+Se sugieren en el panel d dos sitios de unión con afinidades distintas, y se
+comprueba cuál de los dos casos de ajusta más con los experimentales (2:1).
+ - E
+Vemos qué residuos se ven más afectados por la unión, al cambiar más su
+desplazamiento químico. Esto quiere decir que están involucrados en la
+interfase de unión c-c1.
+FIGURAS 6 Y 7
+HSQC H del NH vs. N (desplazamientos químicos). Cada punto corresponde a
+un residuo del aminoácido de la cadena principal proteica.
+En el panel A, vemos un patrón de picos muy dispersos, indicando que la
+proteína tiene una estructura terciaria definida y bien plegada, donde cada
+núcleo tiene un entorno químico diferente.
+=== Página 31 ===
+Elena Barroso Infante
+2 Bioquímica US
+El panel B corresponde a la proteína anterior con ADP-ribosa unida. Vemos que
+esta unión no afecta al plegamiento global de la proteína ni la desnaturaliza,
+pues vemos más o menos la misma dispersión que antes. Sin embargo, sí que
+vemos un cambio de posición de algunos picos en la región central, lo que
+indica que, al unirse la ADP-ribosa, ha cambiado el entorno químico de algunos
+de los núcleos, y por ello cambia su desplazamiento.
+Aquí estudiamos los cambios en el desplazamiento químico más en detalle de
+cada uno de los residuos de la proteína ante la unión de ADP-ribosa. Vemos
+que la mayoría tienen CSP cercano a 0, pero otros presentan mucho cambio,
+indicando que son las partes de la proteína cercas o en el sitio de unión y que
+se ven afectadas por la unión del ligando.
+Cuando el parámetro de S2 cae a 0, significa que esa región de la molécula es
+flexible.
+TEMA 9. ESTABILIDAD Y PLEGAMIENTO
+FIGURA 2
+=== Página 32 ===
+Elena Barroso Infante
+2 Bioquímica US
+Vemos una correlación entre Tm (50% proteína plegada y 50% proteína
+desplegada) y el AG o energía necesaria para desnaturalizar la proteína (a
+mayor energía necesaria, más estable es su estructura nativa).
+Esto quiere decir que, a nivel molecular, cuanto más necesite la proteína
+sobrevivir a mayores temperaturas, más estable debe ser su estructura.
+FIGURA 3
+=== Página 33 ===

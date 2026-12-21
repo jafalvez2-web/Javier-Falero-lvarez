@@ -1,0 +1,520 @@
+=== Página 1 ===
+Protein Disulfide-Isomerase Interacts with a Substrate
+Protein at All Stages along Its Folding Pathway
+Alistair G. Irvine1,2¤a, A. Katrine Wallis1¤b, Narinder Sanghera1, Michelle L. Rowe3, Lloyd W. Ruddock4,
+Mark J. Howard3, Richard A. Williamson3, Claudia A. Blindauer2, Robert B. Freedman1*
+1 School of Life Sciences, University of Warwick, Coventry, United Kingdom, 2 Department of Chemistry, University of Warwick, Coventry, United Kingdom, 3 School of
+Biosciences, University of Kent, Canterbury, United Kingdom, 4 Department of Biochemistry, University of Oulu, Oulu, Finland
+ Abstract
+ In contrast to molecular chaperones that couple protein folding to ATP hydrolysis, protein disulfide-isomerase (PDI)
+ catalyzes protein folding coupled to formation of disulfide bonds (oxidative folding). However, we do not know how PDI
+ distinguishes folded, partly-folded and unfolded protein substrates. As a model intermediate in an oxidative folding
+ pathway, we prepared a two-disulfide mutant of basic pancreatic trypsin inhibitor (BPTI) and showed by NMR that it is
+ partly-folded and highly dynamic. NMR studies show that it binds to PDI at the same site that binds peptide ligands, with
+ rapid binding and dissociation kinetics; surface plasmon resonance shows its interaction with PDI has a Kd of ca. 1025 M. For
+ comparison, we characterized the interactions of PDI with native BPTI and fully-unfolded BPTI. Interestingly, PDI does bind
+ native BPTI, but binding is quantitatively weaker than with partly-folded and unfolded BPTI. Hence PDI recognizes and binds
+ substrates via permanently or transiently unfolded regions. This is the first study of PDI’s interaction with a partly-folded
+ protein, and the first to analyze this folding catalyst’s changing interactions with substrates along an oxidative folding
+ pathway. We have identified key features that make PDI an effective catalyst of oxidative protein folding – differential
+ affinity, rapid ligand exchange and conformational flexibility.
+ Citation: Irvine AG, Wallis AK, Sanghera N, Rowe ML, Ruddock LW, et al. (2014) Protein Disulfide-Isomerase Interacts with a Substrate Protein at All Stages along
+ Its Folding Pathway. PLoS ONE 9(1): e82511. doi:10.1371/journal.pone.0082511
+ Editor: Salvador Ventura, Universitat Autònoma de Barcelona, Spain
+ Received March 26, 2013; Accepted October 25, 2013; Published January 20, 2014
+ Copyright: ß 2014 Irvine et al. This is an open-access article distributed under the terms of the Creative Commons Attribution License, which permits
+ unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.
+ Funding: AGI was supported by a studentship from the MOAC Doctoral Training Programme, funded by the Engineering and Physical Sciences Research Council.
+ The research was also supported by grants from the Biotechnology and Biological Sciences Research Council (BB/D017807) and the Wellcome Trust (093125/Z/
+ 10Z and 047795/Z/96), and by the Royal Society (Olga Kennard Fellowship to CAB). The funders had no role in study design, data collection and analysis, decision
+ to publish, or preparation of the manuscript.
+ Competing Interests: The authors have declared that no competing interests exist.
+ * E-mail: r.b.freedman@warwick.ac.uk
+ ¤a Current address: School of Biological Sciences, Nanyang Technological University, Singapore, Singapore,
+ ¤b Current address: Faculty of Health and Life Sciences, Coventry University, Coventry, United Kingdom
+Introduction several small proteins, oxidative protein folding pathways have
+ now been defined, in terms of the identity of disulfide-bonded
+ To understand how protein folding occurs in living cells we intermediates and their conformations [5–9]. In every case,
+need to be able to describe protein folding pathways in the generation of native disulfides involves both disulfide formation
+presence of cellular folding factors, and to characterize interactions and disulfide isomerization steps; rate-determining steps frequently
+between these factors and their unfolded and partly-folded protein involve the concomitant formation of ‘correct’ buried disulfide
+substrates in thermodynamic, kinetic and structural terms. Such bonds and of the native conformation [3,10].
+studies are not yet well-developed. In this paper we have selected Enzymatic catalysis of oxidative folding was first described in
+unfolded, partly-folded and folded species corresponding to stages 1963 [11,12] and since then the key catalyst, protein disulfide-
+on a well-defined oxidative protein folding pathway and charac- isomerase (PDI), has been extensively characterized [13]. PDI
+terized in physico-chemical terms their interaction with PDI, the catalyzes oxidative folding of many substrates including proteins
+major catalyst of oxidative protein folding in the endoplasmic with well-defined oxidative folding pathways such as ribonuclease
+reticulum of eukaryotic cells. [14,15], lysozyme [16] and basic pancreatic trypsin inhibitor
+ Oxidative protein folding is a special case of protein folding in (BPTI) [17–19]. In each case, PDI catalyzes formation and
+which the process of ‘conformational folding’ is accompanied by isomerization of disulfides, both in early unstructured intermedi-
+the formation of disulfide bonds (disulfide generation). The process ates, and in later rate-determining steps in which relatively
+occurs in several cellular compartments [1], but has been most structured intermediates undergo disulfide isomerization to form
+extensively studied in relation to proteins secreted by eukaryotic stable conformation and stable native disulfides. These rate-
+cells, whose oxidative folding occurs primarily in the endoplasmic determining steps require partial unfolding of structured interme-
+reticulum [2]. diates, so their catalysis by PDI implies that it interacts with
+ For over 50 years, studies in vitro on the refolding of purified substrate transition states which are less folded than either
+proteins from the reduced, unfolded state have played a significant ‘structured intermediate’ reactants or fully folded products
+role in defining ideas about protein folding in general [3,4]. For
+PLOS ONE | www.plosone.org 1 January 2014 | Volume 9 | Issue 1 | e82511
+=== Página 2 ===
+ PDI Binds Folded and Partly-Folded Protein Ligands
+(consistent with PDI having ‘chaperone’ activity independent of its extended this earlier work and selected this protein as a model of a
+ability to catalyze thiol:disulfide interchanges [13]). partly-folded intermediate on the BPTI oxidative folding pathway.
+ Studies on PDI catalysis of oxidative protein folding have We have studied its interaction with PDI and compared this
+focused on defining the enzyme-catalyzed disulfide-generation interaction with those of native, folded BPTI and of reduced/
+pathway of the substrate protein but have not analyzed alkylated BPTI (selected as a model of the fully unfolded protein).
+interactions between the substrate and catalyst to provide Hence we have compared the interactions of PDI with a series of
+understanding of how this interaction changes through the folding proteins representing stages along an oxidative protein folding
+pathway. In this paper, we describe studies on the interaction pathway.
+between PDI and the small disulfide-bonded protein BPTI, using
+derivatives of BPTI selected to model stages on its oxidative Methods
+folding pathway.
+ Native BPTI contains two buried disulfides (linking residues 30– Recombinant Constructs, Mutagenesis and Expression
+51 and 5–55) and one exposed disulfide (linking residues 14–38); Recombinant proteins were expressed in E. coli BL21 (DE3)
+its disulfide regeneration pathway has been the subject of pLysS strains from a vector derived from pET23b (Novagen).
+considerable work and some contention (Figure 1). Pioneering BPTI constructs were expressed with a leading methionine, used
+work in the 1970s [20,21] established that it was a restricted as a start codon, but the wild-type was otherwise identical to
+pathway with few defined intermediates; the 30–51 disulfide was mature BPTI. The wild-type BPTI construct, and details of
+predominant in species containing a single disulfide and the rate- expression, isolation and solubilisation of inclusion bodies were
+determining step on the oxidative folding pathway was the described previously [25]. To generate Cys-to-Ser mutations, PCR
+formation of the two-disulfide intermediate containing both buried was performed using PfuUltra High-Fidelity DNA Polymerase
+native disulfides (30–51+5–55) but lacking the exposed disulfide. (Agilent) to amplify the entire vector, following manufacturers’
+Intriguingly, this species could not be formed directly from either guidelines. PDI constructs included a His-tag sequence
+of the one-disulfide intermediates containing a single native (MHHHHHHM) to facilitate purification and were expressed
+disulfide, but only via disulfide rearrangement of alternative two- and purified as described previously [26]. To produce 15N-labeled
+disulfide intermediates. Later work [22] re-quantified the levels of proteins, cells were grown in minimal medium containing 1 g/l of
+ 15
+the intermediates, leading to a revised pathway focusing on the N ammonium sulfate.
+quantitatively predominant two-disulfide intermediates, those
+containing two ‘native’ disulfide bonds ((30–51+14–38) and (5– Preparation of BPTI and derivatives
+55+14–38). However, the rate-determining steps remained disul- Solubilized BPTI inclusion bodies were centrifuged, supernatant
+fide isomerizations at the two-disulfide stage leading to formation was collected and reduced BPTI was isolated by desalting through
+of the (30–51+5–55) species. Species containing a non-native 465 ml HiTrap columns (GE Healthcare), attached to an
+disulfide are crucial transient intermediates on the disulfide ÄKTApurifier 100 FPLC, eluting with 10 mM HCl.
+regeneration pathway, as originally proposed [23,24]. Both wild-type and mutant (C38S/C55S) BPTI were subjected
+ The two-disulfide BPTI species containing the ‘native’ 30–51 to oxidative refolding, by dilution with 10 mM HCl and gradual
+disulfide and the ‘non-native’ 5–14 disulfide is one of these addition (with stirring) of refolding buffer to a final protein
+transient intermediates in the disulfide isomerization pathway; it concentration of 50 mM (0.3 mg/ml). The refolding buffer was 0.1
+can be formed by isomerization from the predominant two- M Tris-HCl, 1 mM EDTA, pH 8.7 with 0.5 mM glutathione
+disulfide intermediates and can isomerize in a single step to yield disulfide (GSSG) and 2 mM glutathione (GSH). The mix was
+the final intermediate. A stable analogue of this species can be incubated with gentle stirring overnight at 4uC before centri-
+generated by mutation or modification of Cys38 and Cys55. fugation at 75,0006 g. To generate reduced/alkylated BPTI,
+Previous work on such a double mutant (C38S/C55S) indicated reduced wild-type protein (50 mM) was incubated with 50 mM
+that it had a partly-folded conformation [6]. In this study, we have
+Figure 1. Disulfide generation pathway for oxidative folding of reduced BPTI. The figure represents species and steps on the pathway
+from reduced BPTI (R, circled) to generate native BPTI (N, square box). Intermediates are identified in terms of the disulfide bonds that are present
+with colour intensity reflecting the extent of native conformation. The intermediates in hexagonal boxes contain a non-native disulfide and occur
+transiently in the pathway between the predominant 2-disulfide intermediates and the final 2-disulfide intermediate. Other intermediates (in rounded
+boxes) contain only native disulfide bonds (either one or two). Solid arrows represent steps that can occur via a single thiol:disulfide interchange
+reaction (isomerization or oxidoreduction with an exogenous thiol/disulfide reagent). Dashed arrows represent hypothetical steps in which one
+protein disulfide is lost and a different one is formed, requiring a minimum of two thiol:disulfide interchanges.
+doi:10.1371/journal.pone.0082511.g001
+PLOS ONE | www.plosone.org 2 January 2014 | Volume 9 | Issue 1 | e82511
+=== Página 3 ===
+ PDI Binds Folded and Partly-Folded Protein Ligands
+iodoacetamide in 100 mM sodium phosphate pH 7.0 at room 0.4 mM samples. Due to its limited solubility, HSQC spectra of
+temperature for 20 min. reduced/alkylated BPTI were acquired using 0.1 mM samples. To
+ All BPTI proteins were concentrated and reagents removed by compensate for its lesser solubility, the number of scans was
+solid phase extraction (SPE) using pre-packed 3 ml Grace Vydac increased 5-fold for reduced/alkylated BPTI. BPTI titrations into
+SPE columns, containing reverse phase C-18 bonded to 13 mm PDI bb’x were obtained using 0.25 mM bb’x. HSQC spectra
+silica beads with a 300 Å pore diameter. Protein samples were using wild-type BPTI and mutant BPTI used bb’x:BPTI ratios of
+prepared following the manufacturer’s instructions and applied to 25:1, 5:1 and 1:1. Due to the limited solubility of reduced/
+equilibrated columns by gravity flow overnight at 4uC. Acetonitrile alkylated BPTI, HSQC spectra were obtained using 0.25 mM
+was evaporated from the eluted protein in a vacuum desiccator bb’x at bb’x:BPTI ratios of 25:1 and 8.3:1.
+overnight. The protein sample was then lyophilized for 4–6 hours For hydrogen/deuterium exchange, the NMR buffer used
+and stored at 220uC. 100% D2O as the solvent (25 mM sodium phosphate, 100 mM
+ Authentic BPTI (from bovine pancreas) was sourced from NaCl, 100% D2O, pH 6.5). All experiments were performed at
+Sigma-Aldrich. 278 K. To allow a greater frequency of collection of HSQC
+ spectra within the first hour of the time-course, the acquisition
+Mass spectrometry time was decreased by halving the number of data points per scan
+ Masses of various forms of wild-type and mutant BPTI were in the F1 dimension.
+determined by electrospray ionization mass spectrometry on either Data analyses were carried out using CcpNMR Analysis version
+a Bruker microTOF or a Synapt G2 Q-Tof instrument. 2 [27]. NMR assignments from Biological Magnetic Resonance
+Oxidatively-refolded and reduced/alkylated species were generat- Data Bank (BMRB) entry 5359 [28] were used to help assign the
+ed as described above. Refolded/alkylated material was generated wild-type BPTI spectrum. Likewise, a previous study of PDI bb’x
+by reaction of the refolded protein (50 mM) with 5 mM [26] provided assignments for bb’x control spectrum (BMRB
+iodoacetamide in 20 mM phosphate buffer, pH 7.3 containing 8 entry 15974). To assign the backbone resonances for the mutant
+M urea, for 20 mins in the dark at room temperature before BPTI, 3D 15N NOESY-HSQC and 3D 15N TOCSY-HSQC
+quenching with 20% acetonitrile/2% trifluoroacetic acid.. experiments were performed.
+Surface Plasmon Resonance Results
+ Surface plasmon resonance (SPR) was performed using a
+Biacore 2000 instrument (GE Healthcare). Proteins for immobi- A mutant BPTI mimics a partly-folded intermediate in the
+lization were prepared at 50 mg/ml in HEPES-buffered saline oxidative folding pathway
+containing EDTA and surfactant P20 (HBS-EP). A CM5 sensor We expressed mutant (C38S/C55S) BPTI in E.coli, recovered it
+chip was used, onto which proteins were immobilized by amine from inclusion bodies and refolded it ([25], see Methods). The
+coupling, with pH scouting determining an optimal pH of 5.0. The product was homogeneous and the mass was 6613 Da (Table 1,
+standard protocols were followed using the manufacturer’s Figure S1), consistent with the presence of two CysRSer
+instructions for both amine coupling and binding analysis. mutations and the formation of two disulfide bonds between the
+Analytes for binding analysis were prepared in HBS-EP running remaining Cys residues. This was confirmed by the fact that there
+buffer to a volume of 370 ml for 2 replications. Analyte was was no change in mass when the refolded mutant was subjected to
+injected at a flow rate of 50 ml/min. BIAevaluation version 3.1 was
+ alkylation in denaturing conditions, whereas alkylation of the
+used to process and analyze the raw sensorgram data. Sensor-
+ reduced mutant led to incorporation of 4 carboxamidomethyl
+grams were baseline corrected using the Y-transform function. All
+curve fitting used simultaneous ka/kd calculations and the 1:1
+(Langmuir) binding model was deemed the most appropriate
+ Table 1. Deconvoluted Average Masses (Da) of various BPTI
+model after parameter optimization. Analyses assuming a hetero-
+ species.
+geneous ligand provided two dissociation constants per ligand, but
+the KD values generated were so close as to suggest that the
+simpler binding model with a single dissociation constant was Wild-type C38S/C55S double mutant
+more appropriate.
+ Reduced 6649.3 6616.4
+NMR Spectroscopy Reduced/alkylated 6991.5* 6844.9
+ Unless otherwise stated, the NMR buffer used was 25 mM Refolded 6643.0* 6613.1*
+sodium phosphate, 100 mM NaCl, 10% D2O, pH 6.5. All BPTI Refolded/alkylated 6641.9 6611.8
+experiments were performed on a Bruker AV II 700 MHz
+spectrometer, using a TCI cryoprobe with Z gradients (Bruker). Masses were determined by electrospray ionization mass spectrometry. Data
+ marked * are means of 3 independent determinations all falling within +/2
+For PDI bb’x samples, HSQC spectra were acquired at 298 K
+ 1 Da; the remaining data are single determinations. Example deconvoluted
+using a four channel Varian Unitylnova 600 MHz NMR spectra for the refolded species are shown in Figure S1.
+spectrometer, equipped with a 5 mm HCN z-pulse field gradient The observed mass of the refolded wild-type corresponds to the theoretical
+probe. Both 2D TOCSY and 2D NOESY experiments were mass of fully-oxidised wild-type BPTI containing 3 disulfide bonds (6643 Da),
+performed using 4096 data points in the F2 dimension and 512 while that of the refolded double mutant corresponds to the mass expected for
+ the species containing 2 disulfide bonds (6613 Da). The mass differences
+data points in the F1 dimension, with mixing times of 60 ms between the refolded and reduced species confirm the formation of 3 and 2
+(TOCSY) and 100 ms (NOESY). Unless otherwise stated, HSQC disulfide bonds respectively. The mass of a carboxamidomethyl group (-CH2-
+experiments were performed using 2048 data points in the F2 CO-NH2) is 58 Da, hence the masses observed for reduced/alkylated wild-type
+dimension (1H) and 128 data points in the F1 dimension (15N). For and mutant are as expected for alkylation of 6 and 4 Cys residues respectively.
+ Alkylations of the refolded species were carried out in presence of 8M urea. No
+PDI titrations into BPTI, 15N-labelled BPTI was used with molar alkylated species were detected and hence any protein molecules containing
+ratios ranging from 200:1 BPTI:PDI to 1:1 BPTI:PDI. For wild- free –SH groups must represent ,1–2% of the total refolded material.
+type and mutant BPTI, HSQC spectra were obtained using doi:10.1371/journal.pone.0082511.t001
+PLOS ONE | www.plosone.org 3 January 2014 | Volume 9 | Issue 1 | e82511
+=== Página 4 ===
+ PDI Binds Folded and Partly-Folded Protein Ligands
+groups (Table 1). Hence the refolded mutant protein contained no oxidized BPTI at 36uC (Figure 3A) shows sharp well-dispersed
+buried –SH groups. peaks characteristic of a native protein, confirming that the protein
+ For NMR studies, the protein was expressed in minimal is folded under these conditions. The 15N-1H HSQC spectrum of
+medium and biosynthetically-labeled prior to oxidative refolding. reduced/alkylated BPTI at 5uC (Figure 3B), shows few, poorly-
+1
+ H-15N HSQC spectra were collected at several temperatures. dispersed resonances with chemical shifts characteristic of random
+The HSQC spectrum at 36uC (Figure 2A) shows very poor coil conformation; this material is essentially unfolded. Neither the
+dispersion and only a few well-resolved resonances, indicating little oxidized/refolded nor the reduced/alkylated BPTI showed a
+stable structure; at 20uC (Figure 2B) greater signal dispersion is significant temperature-dependence in their 1H-15N HSQC
+evident and the spectrum at 5uC (Figure 2C) is well-dispersed with spectra over the range 5–36uC (data not shown), the former being
+many well-resolved peaks, indicating the presence of a well-defined folded and the latter unfolded throughout this range. These
+conformation. However, comparison between this HSQC spec- products will be referred to henceforward as ‘folded’ and
+trum and that of wild-type BPTI at the same temperature (Figure ‘unfolded’ BPTI respectively. Figure S2 directly compares the
+ 15
+S2) shows extensive differences, so it was impossible to assign the N-1H HSQC spectra of folded, partly-folded and unfolded BPTI
+mutant spectrum directly. To perform de novo assignment on the species at 5uC.
+mutant, 2D 1H-1H TOCSY and 1H-1H NOESY spectra were The dynamics of the proteins were compared using H/D
+collected at 5uC, and 3D 15N-edited NOESY/TOCSY experi- exchange at 5uC. For mutant partly-folded BPTI, almost complete
+ments were performed to resolve ambiguities. This allowed exchange of backbone amide protons was observed after
+assignment of all the well-resolved backbone amide resonances 5 minutes, in contrast to the wild-type folded protein where
+in the 1H-15N HSQC spectrum of mutant BPTI collected at 5uC approximately 50% of backbone amide protons did not exchange
+(Figure 2C). rapidly (Figure 4). This indicates that the partly-folded conforma-
+ Interestingly, the amide resonances of residues 1–14 are not tion of the mutant is highly dynamic and lacks a stably-folded core.
+well-defined in this spectrum and could not be assigned (apart By contrast, the amides of 24 residues of the refolded wild-type
+from Gly12), indicating that the N-terminal region is in BPTI are well-protected in these conditions and indicate the
+intermediate exchange and not in a defined conformation even presence of a stable, folded core. The protected amides are found
+at 5uC, whereas the remainder of the molecule is well-folded. in regions that form secondary structure elements in the native
+Hence the mutant has a partly-folded structure and will be protein (see cartoon of secondary structure beneath each panel in
+referred to henceforward as ‘partly-folded BPTI’. The result is Figure 4) and the slowly-exchanging amides observed in this
+consistent with earlier work (at non-physiological pH 4.6), which experiment at pH 6.5 correspond very closely to those that showed
+showed that the NMR spectrum of this mutant was highly slow exchange in classic work conducted at pH 4.5 [29].
+temperature-dependent and that it had a partly-folded conforma-
+tion at 22uC which was lost at higher temperatures [6]. The Interaction of BPTI proteins with PDI
+NMR properties of the mutant are also very similar to that of a BPTI is small (,7 kD) compared to full-length PDI (.50 kD),
+quadruple mutant (C5S/C14S/C38S/C55S) which contains only so when unlabeled PDI is added to 15N-labeled BPTI species, their
+the native 30–51 disulfide bond [5], confirming that our mutant binding will result in a broadening and loss of intensity of the
+contains the native 30–51 plus the non-native 5–14 disulfide. ligand resonances in heteronuclear NMR spectra. The interaction
+Hence our ‘partly-folded BPTI’ corresponds to a transient of 15N-labeled partly-folded BPTI (0.4 mM) with unlabeled PDI
+intermediate on the oxidative folding pathway of the wild-type was studied at 5uC. In 1H-15N HSQC spectra, loss of ligand signal
+protein (cf. Figure 1). could be detected even at very low PDI concentrations
+ (4 mM = 100-fold excess of BPTI, data not shown) and this effect
+Comparison with native and unfolded BPTI became more pronounced as the PDI concentration was
+ Recombinant wild-type BPTI was prepared similarly and the increased, so that no signal at all was detectable in presence of
+reduced protein was either re-oxidized or alkylated to block all six one molar equivalent of PDI (data not shown). Spectra of partly-
+Cys residues (see Methods). Mass spectrometry (Table 1, Figure folded BPTI in 50-fold excess (Figure S4A) and 10-fold excess
+S1) and CD spectroscopy (not shown), and comparison with (Figure 5A) confirm that loss of signal due to line broadening
+authentic BPTI from a commercial source, indicated the increases with PDI concentration. Furthermore, the significant
+formation of fully-oxidized, folded BPTI and of alkylated, effects observed even when the ligand is in considerable molar
+unfolded BPTI respectively. excess over PDI indicate that there is very rapid exchange between
+ No fully-oxidized form of BPTI containing non-native disulfides bound and free ligand. This result is unexpected in view of the size
+has ever been identified. However, to confirm beyond doubt that of the ligand.
+our oxidized refolded wild-type material was identical to native To test if PDI is able to bind a fully-folded protein, labeled
+authentic BPTI, the 2D 1H-1H NMR spectra of reoxidized folded BPTI was used in a comparable experiment. There is very
+recombinant wild-type BPTI were recorded and compared with obvious loss of signal at the 1:1 ligand:PDI ratio (Figure S4B), but
+those of authentic non-recombinant BPTI. 1H-1H TOCSY and there is also some effect at the 10:1 ratio (Figure 5B), which
+1
+ H-1H NOESY spectra were also used to derive resonance becomes clearer when signal intensities are quantified. Figure 5C
+assignments. The assignments for the authentic and reoxidized shows quantitatively the signal intensities from partly-folded and
+recombinant proteins are shown overlaid in Figure S3. The close folded BPTI when present in a 10-fold excess over unlabeled PDI
+correspondence between the resonances recorded for authentic compared to in absence of PDI. In both cases there is loss of signal
+and reoxidized recombinant proteins (including for all Cys on interaction with PDI but this is considerably more marked for
+residues and their neighbours) provides confirmation – at the the partly-folded BPTI.
+level of atomic resolution – that the recombinant material is fully Comparable experiments were performed by titrating PDI into
+oxidized and refolded. the less soluble unfolded BPTI at 0.1 mM. Spectra at 50:1 and 5:1
+ Recombinant wild-type BPTI was then biosynthetically 15N- excess of ligand over PDI (Figure S4C, S4D) may be compared
+labeled and prepared in both the oxidized and reduced/alkylated with the spectrum in absence of PDI (Figure 3B); there is
+states for 15N-1H NMR analysis The 15N-1H HSQC spectrum of considerable loss of signal even at a 50-fold excess of ligand,
+PLOS ONE | www.plosone.org 4 January 2014 | Volume 9 | Issue 1 | e82511
+=== Página 5 ===
+ PDI Binds Folded and Partly-Folded Protein Ligands
+PLOS ONE | www.plosone.org 5 January 2014 | Volume 9 | Issue 1 | e82511
+=== Página 6 ===
+ PDI Binds Folded and Partly-Folded Protein Ligands
+Figure 2. Temperature dependence of the 1H-15N HSQC spectrum of re-oxidized mutant BPTI. Spectra of re-oxidized C38S/C55S BPTI
+were collected at A) 36uC, B) 20uC and C) 5uC. Assignments are shown for resonances in the spectrum at 5uC.
+doi:10.1371/journal.pone.0082511.g002
+consistent with a large fraction of unfolded BPTI binding to and of a sensor chip for analysis of ligand-binding by surface plasmon
+dissociating from PDI on the timescale of the NMR experiment. resonance. The various forms of BPTI were applied at several
+The very significant loss of signal from all forms of BPTI when in temperatures; binding and dissociation curves were fitted simul-
+presence of much lower concentrations of PDI implies rapid taneously and analysed assuming the interactions can be described
+association and dissociation rates on a sub-millisecond timescale. by 1:1 binding stoichiometry with a single dissociation constant
+ Clearly all forms of BPTI, even native BPTI, are recognized as (see Methods). Table 2 presents the dissociation constants from
+ligands by PDI and the effects on signal intensity at different these analyses which indicate clearly that affinity increases with
+ligand:PDI ratios show qualitatively that the affinity of PDI increased ligand unfolding (i.e. KD values increase from unfolded
+increases with increased protein ligand unfolding. To provide to partly-folded to native, folded BPTI) and that affinity of PDI for
+more quantitative data, PDI and a ligand-binding fragment of PDI these ligands is greater at 36uC than at 5uC. Furthermore, affinities
+(the bb’x domains [26]) were immobilized onto separate channels for these ligands are very similar for full-length PDI and for the
+Figure 3. Comparison of the 1H- 15N HSQC spectra of folded and unfolded BPTI. Spectra of A) re-oxidized wild-type BPTI at 36uC, and B)
+reduced-alkylated wild-type BPTI at 5uC.
+doi:10.1371/journal.pone.0082511.g003
+PLOS ONE | www.plosone.org 6 January 2014 | Volume 9 | Issue 1 | e82511
+=== Página 7 ===
+ PDI Binds Folded and Partly-Folded Protein Ligands
+Figure 4. Comparison of H/D exchange properties of partly-folded and folded BPTI. Normalized peak heights (arbitrary units) for the
+assigned amide resonances of partly-folded BPTI (left panels) and folded BPTI (right panels) in 90% H2O buffer (upper panels) and after 5 mins in
+100% D2O buffer (lower panels). Experiments were performed at 5uC. The peak heights are plotted against sequence number and a cartoon of the
+secondary structure of folded BPTI is shown below each panel.
+doi:10.1371/journal.pone.0082511.g004
+bb’x fragment, reinforcing the conclusion that this fragment Discussion
+comprises the principal ligand binding site for peptides and
+unfolded proteins [30–32]. Reproducibility of the data is good, PDI discriminates between substrates based on their
+except for binding of folded BPTI at 5uC where the affinities are so degree of folding
+low as to be difficult to determine with precision. Unfolded BPTI The three proteins studied here showed contrasting conforma-
+shows some non-specific affinity for an immobilized control tional and dynamic properties. Reoxidized wild-type BPTI was
+protein (ovalbumin) but the affinities of partly-folded and folded folded at all temperatures and showed backbone amide H/D
+BPTI for this control protein at 36uC are barely measurable, (KD exchanges occurring over a range of timescales, with a core of
+values 200–300 fold greater than for PDI) (data not shown). well-protected amides. Reduced/alkylated BPTI behaved as an
+ unfolded protein with an NMR spectrum showing poor dispersion
+The protein ligand interaction site on PDI at all temperatures. Oxidized mutant C38S/C55S BPTI,
+ Previous work identified residues within the b’ domain of PDI containing one native and one non-native disulfide, showed
+that form the binding site for peptides and unfolded proteins considerable temperature-dependence in its conformational prop-
+[26,33–35], but no study has been done with a partly-folded erties, giving a well-defined assignable NMR spectrum only at 5uC
+intermediate on an oxidative protein folding pathway. 15N-labelled or below. The N-terminal region of this species was not folded,
+PDI bb’x was expressed and purified [26] and its interaction with even at low temperatures, and all backbone amides exchanged on
+unlabeled partly-folded BPTI was analyzed by collecting 1H-15N a time-scale of 102 seconds at pH 6.5; so this protein is only partly-
+HSQC spectra of bb’x in absence and presence of mutant C38S/ folded and lacks a stably-folded core. Hence, the three proteins
+C55S BPTI (Figures 6A, 6B). Although many resonances are provide good models for species at different stages along an
+identical in the two spectra, others are either shifted or broadened. oxidative protein folding pathway.
+For example, the indole side-chain N-H proton resonance of NMR and SPR studies showed that all three proteins interact
+W347 (boxed) shows a change in 1H shift from 10.4 ppm to with PDI but with different affinities; the folded protein bound
+ least tightly and the unfolded protein most tightly. Hence PDI’s
+10.1 ppm. This change was seen previously on addition of a
+ ability to discriminate between ‘substrates’ and ‘products’ arises
+peptide ligand and results from displacement of the W347 side-
+ from quantitative differences in its affinity for unfolded, partly-
+chain from a hydrophobic site due to ligand binding [26,33].
+ folded and fully-folded proteins. We infer that PDI selects and
+These spectra were analyzed by the ‘minimum-shift’ method
+ binds to unfolded regions in all substrates in a manner analogous
+[26,36] (Figures 6C, 6D), showing that the effect of ligand-binding
+ to its binding of peptide ligands [26,32,33]. Each protein’s
+is focused on specific regions within the b’ domain, with little
+ conformation is dynamic and regions of folded protein transiently
+effect on the b domain. Figure 6E represents the data structurally,
+ unfold and refold on timescales that reflect the stability of the
+showing that the binding site for partly-folded BPTI comprises
+ folded state. Our data suggest that regions of unfolded polypeptide
+mainly core b-sheet residues of the b’ domain, corresponding to are selected preferentially as ligands by PDI and that the observed
+residues previously identified as the binding site for peptides and quantitative differences in affinity of PDI for the three substrates
+unfolded proteins [26,34]. reflect their tendencies to local unfolding. It is possible that PDI
+ recognizes the partly-folded ligand exclusively through its ‘unfold-
+ ed’ region (residues 1–14), but the fact that native BPTI is also
+PLOS ONE | www.plosone.org 7 January 2014 | Volume 9 | Issue 1 | e82511
+=== Página 8 ===
+ PDI Binds Folded and Partly-Folded Protein Ligands
+Figure 5. 1H- 15N HSQC spectra of partly-folded and folded BPTI in presence of sub-stoichiometric PDI. The HSQC spectra, at 5uC in
+presence of 40 mM PDI, of A) 0.4 mM partly-folded BPTI and B) 0.4 mM native BPTI. C) The normalized peak heights (arbitrary units) for the assigned
+amide resonances of 0.4 mM partly-folded BPTI (left) and 0.4 mM native BPTI (right), plotted against the amino acid sequence number, in the absence
+of PDI (top panels) and in presence of 40 mM PDI (bottom panels). Below each panel is a cartoon representation of the secondary structure of native
+BPTI.
+doi:10.1371/journal.pone.0082511.g005
+bound (albeit more weakly) suggests that transiently unfolded PDI binds unfolded and dynamic regions of its protein ligands,
+regions are recognized. This interpretation is supported by the fact which become increasingly available as the temperature increases.
+that the affinities determined by SPR for all three proteins increase The SPR experiments also allowed a direct comparison of
+with temperature from 5uC to 36uC, consistent with the view that binding by full-length PDI and the bb’x fragment; there was no
+ difference in the affinities observed, implying that any interactions
+ made by these protein ligands with other regions of PDI – the a, a’
+ and c domains – do not contribute significantly to the binding. In
+ Table 2. Dissociation constants (mM) for interaction of various
+ summary, we have shown that PDI makes similar reversible non-
+ BPTI species with PDI.
+ covalent interactions with a set of proteins that model an oxidative
+ folding pathway; dissociation constants lie in the range between
+ Temperature 5uC 5uC 36uC 36uC
+ 1023–1026 M and dissociation rate constants are .103 s21.
+ Immobilized PDI Full-length bb’x Full-length bb’x
+ Interactions between PDI and ligands in the cell
+ BPTI Ligand
+ How well does the system studied here represent PDI/substrate
+ Unfolded 3.24, 3.29 3.17, 3.22 1.52, 1.87 1.88, 2.21 interactions which occur in cellulo? Complex disulfide isomeriza-
+ Partly-folded 13.6, 14.4 13.0, 16.0 4.07, 5.72 5.02, 6.37 tions occur in the oxidative folding pathways of several proteins in
+ Native 394, 1470 101, 420 11.6, 18.8 10.5, 11.1 cellulo [37,38] but detailed studies of interactions with folding
+ catalysts have not been attempted. We have studied these
+ The results shown are duplicate individual determinations obtained by surface
+ interactions in a model system and mimicked some of the
+ plasmon resonance.
+ doi:10.1371/journal.pone.0082511.t002 conditions that hold in vivo. All NMR and SPR experiments were
+PLOS ONE | www.plosone.org 8 January 2014 | Volume 9 | Issue 1 | e82511
+=== Página 9 ===
+ PDI Binds Folded and Partly-Folded Protein Ligands
+PLOS ONE | www.plosone.org 9 January 2014 | Volume 9 | Issue 1 | e82511
+=== Página 10 ===
+ PDI Binds Folded and Partly-Folded Protein Ligands
+Figure 6. Identification of the site on PDI that interacts with partly-folded BPTI. 1H-15N HSQC spectra of 0.25 mM 15N-labeled bb’x
+fragment of PDI recorded at 25uC, A) in absence of any ligand, and B) in presence of 50 mM partly-folded BPTI. Peaks for the indole NH resonance of
+Trp 347 are highlighted within a dashed box. Chemical shift perturbations were measured from peaks in the spectrum in absence of ligand to the
+nearest peak found in the spectrum recorded in presence of ligand, and the net chemical shift perturbation was calculated as D15N/6+D1H. Net
+chemical shift perturbations were plotted versus sequence position in PDI, C) for data in presence of 50 mM ligand (panel B above) and D) for data in
+presence of 0.25 mM ligand (spectrum not shown). Blue bars represent shifts of peaks identified in the target spectrum, maroon bars represent shifts
+from peaks that could not be identified in the target spectrum, presumed to be due to line broadening. The cartoon below each graph indicates the
+position of each domain in the bb’x construct. The chemical shift perturbations seen in the presence of 0.25 mM ligand (panel D) are shown mapped
+onto the structure (PDB 2K18) in E), where red indicates perturbations .0.1 ppm and yellow indicates perturbations .0.06 ppm.
+doi:10.1371/journal.pone.0082511.g006
+performed at approximately physiological pH and at temperatures proteins, through its promiscuous ligand binding site on the b’
+from 36uC down to 5uC. Protein concentrations were in the 0.1– domain, ii) its capacity to distinguish folded, partly-folded and
+1 mM range (comparable to the concentration of PDI within the unfolded proteins through quantitative differences in binding
+ER lumen) but pure proteins were used and no agents were added affinity, iii) its extensive inter-domain flexibility allowing it to
+to mimic the overall crowding that occurs within the ER [39]. accommodate substrate and partner proteins of different shapes
+Crowding would lead to further folding of partly-folded species, so and sizes at the same promiscuous binding site, and iv) its ability to
+perhaps the partly-folded model protein used here would retain bind and release ligands on a sub-millisecond timescale, enabling it
+some folding at physiological temperature. Crowding would also to change partners rapidly.
+increase the affinity of PDI for ligands in general [40], though it
+would not be expected to change the relative order of affinities. Supporting Information
+ A further issue relates to oxidants for protein disulfide formation
+in the ER. The non-catalyzed disulfide generation pathway of Figure S1 ESI mass spectra of fully oxidised BPTI. A)
+BPTI described above (Figure 1) was determined from experi- Wild type BPTI; B) BPTI containing C38S and C55S mutations.
+ments using small molecule disulfides as oxidants. The complexity (TIF)
+of the disulfide isomerizations on the oxidative folding pathway of
+ Figure S2 Comparison of the 1H-15N HSQC NMR
+BPTI has been ascribed to the difficulty such disulfide oxidants
+ spectra of folded, partly-folded and unfolded BPTI.
+have in accessing and oxidizing buried thiol groups. Recently, the
+ HSQC spectra for the various BPTI species at 5uC are overlaid.
+oxidative folding pathway of BPTI was studied using H2O2 as
+ Blue, reduced-alkylated BPTI (unfolded); red, oxidized mutant
+oxidant and evidence was presented suggesting that this small
+ (C38S/C55S) BPTI (partly-folded); green, oxidized wild-type
+highly reactive oxidant can effectively oxidize buried thiols,
+ BPTI (folded). Assignments are shown for resonances in the
+simplifying the disulfide generation pathway [41]. Furthermore,
+there is now a much clearer picture of the various routes by which spectrum of folded BPTI.
+oxidizing equivalents can flow via PDI to reduced proteins within (TIF)
+the ER [42]. Enzymatic machinery exists within the ER to use Figure S3 Comparison of assigned 1H resonances for
+both O2 and H2O2 as ultimate oxidants and to transfer oxidizing authentic BPTI and oxidatively refolded wild-type
+equivalents from them to PDI. Although various parts of this recombinant BPTI. 1H NMR assignments for authentic (solid
+machinery have been reconstituted in vitro [43,44], there has been lines, diamond symbols) and recombinant (dotted lines, square
+no reinvestigation of disulfide regeneration pathways of protein symbols) wild-type BPTI. Backbone HN assignments (red) fall at
+substrates under these circumstances. the top of the chart (average chemical shift = 8.1 ppm), backbone
+ These issues bear on our observation that the same site on PDI Ha (purple) in the middle (average chemical shift = 4.4 ppm) and
+is involved in binding peptides, unfolded proteins and partly- side-chain Hb (yellow) at the bottom (average chemical
+folded proteins. Can a substrate protein stay bound to PDI shift = 2.4 ppm). Where more than one chemical shift is available
+through the complete oxidative folding process, undergoing a (e.g. Gly Ha) the most downfield chemical shift was plotted in all
+series of disulfide formation and isomerization steps? Apparently cases. Connecting lines are only shown between residues that are
+this may depend on the oxidant. In the situation where the immediately sequential in the sequence.
+oxidizing equivalents are derived from O2 via the oxidase Ero1, (TIF)
+substrate dissociation must occur between each oxidative step,
+ 1
+since Ero1 binds to PDI via the ligand-binding b’ domain [43] Figure S4 H-15N HSQC spectra of various forms of
+and may compete directly with other ligands for the same site [45]. BPTI in presence of PDI. HSQC spectra of A) 0.4 mM partly-
+Hence cycles of substrate and partner protein binding and release folded BPTI in presence of 8 mM PDI, B) 0.4 mM folded BPTI in
+must occur in PDI turnover and these will be facilitated by the presence of 0.4 mM PDI, C), 0.1 mM unfolded BPTI in presence
+rapid dissociation rates that can be inferred from our observations. of 2 mM PDI, and D) 0.1 mM unfolded BPTI in presence of
+In other work [46], we are characterizing the flexibility and 20 mM PDI. All spectra were acquired at 5uC.
+mobility of PDI and we observe extensive relative motion of its (TIF)
+domains which may facilitate its ability to interact with a wide
+range of different substrate and partner proteins. Author Contributions
+ In conclusion, PDI is distinctive compared to thioredoxin or
+ Conceived and designed the experiments: RBF CAB RAW MJH LWR.
+DsbA, with which it shares capabilities in thiol/disulfide redox Performed the experiments: AGI AKW NS MLR CAB. Analyzed the data:
+chemistry [31,47]. The key features enabling PDI to act as an AGI AKW NS CAB RAW MJH RBF. Contributed reagents/materials/
+effective catalyst of oxidative protein folding are i) its ability to bind analysis tools: LWR. Wrote the paper: AGI AKW RBF CAB RAW LWR.
+to transiently- and permanently-unfolded regions of substrate
+PLOS ONE | www.plosone.org 10 January 2014 | Volume 9 | Issue 1 | e82511
+=== Página 11 ===
+ PDI Binds Folded and Partly-Folded Protein Ligands
+References
+ 1. Riemer J, Bulleid N, Herrmann JM (2009) Disulfide formation in the ER and 25. Karala AR, Ruddock LW (2007) Does S-methyl methanethiosulfonate trap the
+ mitochondria: two solutions to a common process. Science 324: 1284–1287. thiol-disulfide state of proteins? Antioxid Redox Signal 9: 527–531.
+ 2. van Anken E, Braakman I (2005) Versatility of the endoplasmic reticulum 26. Byrne LJ, Sidhu A, Wallis AK, Ruddock LW, Freedman RB, et al. (2009)
+ protein folding factory. Crit Rev Biochem Mol Biol 40: 191–228. Mapping of the ligand binding site on the b’ domain of human PDI; interaction
+ 3. Arolas JL, Aviles FX, Chang J-Y, Ventura S (2006) Folding of small disulfide- with peptide ligands and the x-linker region. Biochem J 423: 209–217.
+ rich proteins: clarifying the puzzle. Trends Biochem Sci 31: 292–301. 27. Vranken WF, Boucher W, Stevens TJ, Fogh RH, Pajon A, et al. (2005) The
+ 4. Anfinsen CB, Haber E, Sela M, White Jr FH (1961) The kinetics of formation of CCPN data model for NMR spectroscopy: development of a software pipeline.
+ native ribonuclease during oxidation of the reduced chain. Proc Natl Acad Proteins-Structure Function and Bioinformatics 59: 687–696.
+ Sci U S A 47: 1309–1314. 28. Biamonti C (1996) Structural and dynamic investigations of macromolecular
+ 5. van Mierlo CPM, Darby NJ, Keeler J, Neuhaus D, Creighton TE (1993) recognition processes by nuclear magnetic resonance spectroscopy. Thesis,
+ Partially folded conformation of the (30–51) intermediate in the disulphide Rutgers University.
+ folding pathway of bovine pancreatic trypsin inhibitor: 1H and 15N resonance 29. Wagner G, Stassinopoulou CI, Wüthrich K (1984) Amide-proton exchange
+ assignments and determination of backbone dynamics from 15N relaxation studies by two-dimensional correlated 1H NMR in two chemically modified
+ measurements. J Mol Biol 229: 1125–1149. analogs of the basic pancreatic trypsin inhibitor. Eur J Biochem 145: 431–436.
+ 6. van Mierlo CPM, Kemmink J, Neuhaus D, Darby NJ, Creighton TE (1994) 1H 30. Klappa P, Ruddock LW, Darby NJ, Freedman RB (1998) The b’ domain
+ NMR analysis of the partly-folded non-native two-disulphide intermediates (30– provides the principal peptide-binding site of protein disulfide isomerase but all
+ 51, 5–14) and (30–51, 5–38) in the folding pathway of bovine pancreatic trypsin domains contribute to binding of misfolded proteins. EMBO J 17: 927–35.
+ inhibitor. J Mol Biol 235: 1044–1061. 31. Freedman RB, Klappa P, Ruddock LW (2002) Protein disulfide isomerases
+ 7. Talluri S, Rothwarf DA, Scheraga HA (1994) Structural characterization of a exploit synergy between catalytic and specific binding domains. EMBO Rep 3:
+ three-disulfide intermediate of ribonuclease A involved in both the folding and 136–40.
+ unfolding pathways. Biochemistry 33: 10437–10449. 32. Pirneskoski A, Klappa P, Lobell M, Williamson RA, Byrne L, et al. (2004)
+ 8. Laity JH, Lester CC, Shimotakahara S, Zimmerman DE, Montelione E, et al. Molecular characterization of the principal substrate binding site of the
+ (1997) Structural characterization of an analog of the major rate-determining ubiquitous folding catalyst protein disulfide isomerase. J Biol Chem 279:
+ disulfide folding intermediate of bovine pancreatic ribonuclease A. Biochemistry 10374–81.
+ 36: 12683–12699. 33. Nguyen VD, Wallis AK, Howard MJ, Haapalainen AM, Salo KEH, et al. (2008)
+ 9. van den Berg B, Chung EW, Robinson CV, Dobson CM (1999) Characterisa- Alternative conformations of the x region of human protein disulphide-isomerase
+ tion of the dominant oxidative folding intermediate of hen lysozyme. J Mol Biol modulate exposure of the substrate binding b’ domain. J Mol Biol 383: 1144–55.
+ 290: 781–796. 34. Denisov AY, Maattanen P, Dabrowski C, Kozlov G, Thomas DY, et al. (2009)
+10. Narayan M, Welker E, Wedemeyer WJ, Scheraga HA (2000) Oxidative folding Solution structure of the bb’ domains of human protein disulfide isomerase.
+ of proteins. Acc Chem Res 33: 805–812. FEBS J 276: 1440–9.
+ 35. Kozlov G, Maattanen P, Thomas DY, Gehring K (2010) A structural overview
+11. Goldberger RF, Epstein CJ, Anfinsen CB (1963) Acceleration of reactivation of
+ of the PDI family of proteins FEBS J 277: 3924–3936.
+ reduced bovine pancreatic ribonuclease by a microsomal system from rat liver.
+ 36. Williamson RA, Carr MD, Frenkiel TA, Feeney J, Freedman RB (1997)
+ J Biol Chem 238: 628–635.
+ Mapping the binding site for matrix metalloproteinase on the N-terminal
+12. Venetianer P, Straub FB (1963) The enzymic reactivation of reduced
+ domain of the tissue inhibitor of metalloproteinases-2 by NMR chemical shift
+ ribonuclease. Biochim Biophys Acta 67: 166–168.
+ perturbation. Biochemistry 36: 13882–13889.
+13. Hatahet F, Ruddock LW (2009) Protein disulfide isomerase: a critical evaluation
+ 37. Jansens A, van Duijn E, Braakman I (2002) Coordinated nonvectorial folding in
+ of its function in disulfide bond formation. Antioxid Redox Signal 11: 2807–50.
+ a newly synthesized multidomain protein. Science 298: 2401–3.
+14. Shin HC, Song MC, Scheraga HA (2002) Effect of protein disulfide isomerase 38. Land A, Zonneveld D, Braakman I (2003) Folding of HIV-1 envelope
+ on the rate-determining steps of the folding of bovine pancreatic ribonuclease A. glycoprotein involves extensive isomerization of disulfide bonds and conforma-
+ FEBS Lett 521: 77–80. tion-dependent leader peptide cleavage. FASEB J 17: 1058–67.
+15. Shin HC, Scheraga HA (2000) Catalysis of the oxidative folding of bovine 39. Ellis RJ (2001) Macromolecular crowding: an important but neglected aspect of
+ pancreatic ribonuclease A by protein disulfide isomerase. J Mol Biol 300: 995– the intracellular environment. Curr Opin Struc Biol 11: 114–119.
+ 1003. 40. van den Berg B, Ellis RJ, Dobson CM (2001) Effects of macromolecular
+16. van den Berg B, Chung EW, Robinson CV, Mateo PL, Dobson CM (1999) The crowding on protein folding and aggregation. EMBO J 18: 6927–6933.
+ oxidative refolding of hen lysozyme and its catalysis by protein disulfide 41. Karala AR, Lappi AK, Saaranen MJ, Ruddock LW (2009) Efficient peroxide-
+ isomerase. EMBO J 18: 4794–4803. mediated oxidative folding of a protein at physiological pH and implications for
+17. Creighton TE, Hillson DA, Freedman RB (1980) Catalysis by protein-disulphide oxidative folding in the endoplasmic reticulum. Antioxid Redox Signal 11: 963–
+ isomerase of the unfolding and refolding of proteins with disulphide bonds. J Mol 970.
+ Biol 142: 43–62. 42. Bulleid NJ, Ellgaard L, (2011) Multiple ways to make disulfides. Trends Biochem
+18. Creighton TE, Bagley CJ, Cooper L, Darby NJ, Freedman RB, et al. (1993) On Sci 36: 485–492.
+ the biosynthesis of bovine pancreatic trypsin inhibitor (BPTI): structure, 43. Wang L, Li SJ, Sidhu A, Zhu L, Liang Y, et al. (2009) Reconstitution of human
+ processing, folding and disulphide bond formation of the precursor in vitro and Ero1-Lalpha/protein-disulfide isomerase oxidative folding pathway in vitro.
+ in microsomes. J Mol Biol 232: 1176–1196. Position-dependent differences in role between the a and a’ domains of protein-
+19. Weissman JS, Kim PS (1993) Efficient catalysis of disulphide bond rearrange- disulfide isomerase. J Biol Chem 284: 199–206.
+ ments by protein disulphide isomerase. Nature 365: 185–188. 44. Nguyen VD, Saaranen MJ, Karala A-R, Lappi A-K, Wang L, et al. (2011) Two
+20. Creighton TE (1974) The single-disulphide intermediates in the refolding of endoplasmic reticulum PDI peroxidases increase the efficiency of the use of
+ reduced pancreatic trypsin inhibitor. J Mol Biol 87: 603–624. peroxide during disulphide bond formation. J Mol Biol 406: 503–515.
+21. Creighton TE (1975) The two-disulphide intermediates and the folding pathway 45. Masui S, Vavassori S, Fagioli C, Sitia R, Inaba K (2011) Molecular bases of
+ of reduced pancreatic trypsin inhibitor. J Mol Biol 95: 167–199. cyclic and specific disulfide exchange between Ero1a and PDI. J Biol Chem 286:
+22. Weissman JS, Kim PS (1991) Reexamination of the folding of BPTI: 16261–16271.
+ predominance of native intermediates. Science 253: 1386–1393. 46. Jimenez-Roldan JE, Bhattacharya M, Wells SA, Römer RA, Vishveshwara S,
+23. Goldenberg DP (1992) Native and non-native intermediates in the BPTI folding et al. (2013) The dynamics and flexibility of protein disulphide-isomerase (PDI):
+ pathway. Trends Biochem Sci 17: 257–261. simulations predict experimentally-observed domain motions. in preparation
+24. Darby NJ, Morin PE, Talbo G, Creighton TE (1995) Refolding of bovine 47. Gruber CW, Cemazar M, Heras B, Martin JL, Craik DJ (2006) Protein
+ pancreatic trypsin inhibitor via non-native disulphide intermediates J Mol Biol disulphide isomerase: the structure of oxidative folding. Trends Biochem Sci 31:
+ 249: 463–477. 455–464.
+PLOS ONE | www.plosone.org 11 January 2014 | Volume 9 | Issue 1 | e82511
+=== Página 12 ===

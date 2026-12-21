@@ -1,0 +1,114 @@
+=== Página 1 ===
+DEPARTAMENTO DE BIOQUÍMICA VEGETAL
+ Y BIOLOGÍA MOLECULAR
+GRADO EN BIOQUÍMICA ESTRUCTURA DE MACROMOLÉCULAS
+PRUEBA TEÓRICA
+APELLIDOS: NOMBRE:
+Instrucciones:
+Responda de forma breve en el espacio destinado a cada pregunta en el anverso de las
+hojas. NO se evaluará lo escrito en el reverso de las hojas, reservado para borrador y
+esquemas de planteamiento de las respuestas.
+1. El equipo del Prof. Saptarshi
+ Mukherjee (Pradesh, IN) ha estudiado
+ la actividad tipo “esterasa” de la forma
+ apo (sin hierro) de la transferrina sérica
+ humana, cuya estructura se muestra a
+ la derecha.
+ 1.1. Describa la estructura de la
+ proteína: si es o no un oligómero,
+ número de dominios por
+ monómero, en qué clase de la
+ clasificación estructural caerían
+ sus dominios estructurales, etc.; y
+ comente la figura en relación con
+ los experimentos que luego se
+ muestran (ver 1.2). (0,5 puntos)
+ 1
+ Facultad de Biología; Avenida Reina Mercedes, 6. Apartado de Correos 1095. 41080 SEVILLA
+ Teléfono: 95 4557075 Fax: 95 4620154
+=== Página 2 ===
+DEPARTAMENTO DE BIOQUÍMICA VEGETAL
+ Y BIOLOGÍA MOLECULAR
+ 1.2. En su estudio, comienzan analizando el efecto de 4 agentes surfactantes diferentes —
+ bromuros de Hexadecil-trimetilamonio (CTAB) dodecil-trimetilamonio (DTAB) tetradecil-
+ trimetilamonio (TTAB) y, también, SDS— sobre la proteína, haciendo valoraciones, como lo
+ que se muestra parcialmente Flu=fuorescencia) debajo de este texto.
+ Explique brevemente el fundamento de las dos
+ técnicas empleadas (0,5 puntos). Luego,
+ interprete y razone los resultados, teniendo en
+ cuenta que CMC, es la concentración a partir de
+ la cual un detergente comienza a formar micelas.
+ (1 punto).
+ 2
+ Facultad de Biología; Avenida Reina Mercedes, 6. Apartado de Correos 1095. 41080 SEVILLA
+ Teléfono: 95 4557075 Fax: 95 4620154
+=== Página 3 ===
+DEPARTAMENTO DE BIOQUÍMICA VEGETAL
+ Y BIOLOGÍA MOLECULAR
+ 1.3. Dibuje un esquema que explique en detalle la interpretación que usted ha hecho de los
+ resultados, explicando lo que sucede durante las valoraciones de los detergentes (0,5 puntos),
+ y haga un pie de figura al mismo que sea realmente informativo y ayude a interpretarlo (0,5
+ puntos).
+ (Puntuación máxima: 3.0 puntos)
+ FIN DEL ESPACIO ASIGNADO A LA 3 PREGUNTA 1
+ Facultad de Biología; Avenida Reina Mercedes, 6. Apartado de Correos 1095. 41080 SEVILLA
+ Teléfono: 95 4557075 Fax: 95 4620154
+=== Página 4 ===
+DEPARTAMENTO DE BIOQUÍMICA VEGETAL
+ Y BIOLOGÍA MOLECULAR
+2 El equipo de C. Kojima (Osaka, JP) ha
+ estudiado cómo distinguir interacciones
+ específicas e inespecíficas de la proteína de
+ transporte de ceramida (CERT), utilizando
+ para ello su dominio de homología de
+ Plekstrina (PH) y nanodiscos de dimiristoil-
+ fosfatidil-colina (DMPC) conteniendo o no
+ dimiristoil-fosfatidil-inositol-4-P (DMPI4P).
+ Tras hacer espectros 15N-1H HSQC de las
+ proteínas en ausencia y en presencia de
+ nanodiscos con DMPC y DMPIP4P (A y B) o
+ sólo con DMPC (C y D) obtienen los
+ siguientes resultados. Las barras magenta
+ corresponden a señales que desaparecen en
+ el HSQC al añadir los nanodiscos. En las
+ superficies, el color magenta indica señales
+ que desaparecen, en naranja y rojo, datos de
+ los paneles A y C que son significativos.
+ 2.1 Explique brevemente qué parámetros
+ están observando, y a qué fenómenos
+ físicos o químicos se deben. (0,75
+ puntos)
+ 4
+ Facultad de Biología; Avenida Reina Mercedes, 6. Apartado de Correos 1095. 41080 SEVILLA
+ Teléfono: 95 4557075 Fax: 95 4620154
+=== Página 5 ===
+DEPARTAMENTO DE BIOQUÍMICA VEGETAL
+ Y BIOLOGÍA MOLECULAR
+ 2.2 Comente los resultados de la gráfica, y explique si la interacción de la proteína con los distintos
+ nanodiscos es similar o no. En caso negativo, explicar los datos en base a los dos modos de
+ interacción. (0,75 puntos)
+ 2.3 Para obtener más información,
+ hicieron los experimentos que se
+ muestran, utilizando los
+ nanodiscos con (izquierda) y sin
+ DMPIP4 (derecha). Explique el
+ fundamento de la técnica,
+ indicando la información que se
+ puede obtener en ambos casos.
+ (0,75 puntos)
+ 5
+ Facultad de Biología; Avenida Reina Mercedes, 6. Apartado de Correos 1095. 41080 SEVILLA
+ Teléfono: 95 4557075 Fax: 95 4620154
+=== Página 6 ===
+DEPARTAMENTO DE BIOQUÍMICA VEGETAL
+ Y BIOLOGÍA MOLECULAR
+ 2.4 Poniendo todos los datos en común, indique si concuerdan con los primeros, y si se puede
+ explicar con mayor profundidad las interacciones con los dos tipos de nanodiscos. (0,75
+ puntos)
+ 2.5 ¿Se podrían estudiar estas interacciones mediante fluorimetría? Justifique su respuesta y
+ explique si espera ver diferencias entre los dos nanodiscos. (0,5 puntos)
+ FIN DEL ESPACIO ASIGNADO A LA PREGUNTA 2
+ 6
+ Facultad de Biología; Avenida Reina Mercedes, 6. Apartado de Correos 1095. 41080 SEVILLA
+ Teléfono: 95 4557075 Fax: 95 4620154
+=== Página 7 ===

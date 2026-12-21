@@ -1,0 +1,302 @@
+=== Página 1 ===
+ pubs.acs.org/biochemistry Communication
+ In Vitro Eﬀects of (+)MK-801 (dizocilpine) and Memantine on
+ β‑Amyloid Peptides Linked to Alzheimer’s Disease
+ Susan E. Coombs, Sudeep Banjade, Ksenia Kriksunov, Nicolina Clemente, Jing Zhao, Chunyu Wang,
+ Richard E. Gillilan, and Robert E. Oswald*
+ Cite This: Biochemistry 2020, 59, 4517−4522 Read Online
+ ACCESS Metrics & More Article Recommendations *
+ sı Supporting Information
+See https://pubs.acs.org/sharingguidelines for options on how to legitimately share published articles.
+ ABSTRACT: An in vitro eﬀect of (+)MK-801 (dizocilpine), an inhibitor of the glutamate/NMDA and nicotinic acetylcholine
+ receptors, on the Aβ[1−42] and Aβ[1−40] peptides is described and compared to that of memantine. Memantine has been
+ Downloaded via UNIV DE SEVILLA on December 8, 2020 at 10:53:17 (UTC).
+ approved by the U.S. Food and Drug Administration for the treatment of mild-moderate Alzheimer’s disease. Both compounds
+ accelerated the formation of a β-sheet structure by Aβ[1−42], (+)MK-801 more rapidly than memantine, as observed in a thioﬂavin
+ T ﬂuorescence assay. The acceleration was followed by a decrease in the ﬂuorescence signal that was not observed when the ligand
+ was absent. Nuclear magnetic resonance spectra of the soluble peptides in the presence and absence of (+)MK-801 demonstrated
+ that the monomeric form did not bind (+)MK-801 and that in the presence of (+)MK-801 the concentration of the monomeric
+ form progressively decreased. Small angle X-ray scattering conﬁrmed that the presence of (+)MK-801 resulted in a more rapid and
+ characteristic transition to an insoluble form. These results suggest that (+)MK-801 and memantine accelerate the transition of
+ Aβ[1−42] and Aβ[1−40] to ThT-negative insoluble forms.
+ P ost-mortem examination or live imaging of the brain of an
+ individual with Alzheimer’s disease reveals the presence of
+ extracellular plaques of aggregated β-amyloid (Aβ) peptides
+ measured by ThT. After several hours, the ThT signal of the
+ peptide in the presence of (+)MK-801 or memantine drops
+ dramatically below the level of the peptide alone. Although this
+ and intracellular neuroﬁbrillary tangles of hyperphosphorylated might be consistent with a return to monomers, nuclear
+ tau protein. β-Amyloid peptides and tau protein precede magnetic resonance (NMR) spectroscopy and small angle X-
+ Alzheimer’s disease symptoms.1 ray scattering (BioSAXS) suggested that the decrease in the
+ In the amyloidogenic pathway, aggregated Aβ peptides (Aβ intensity of the ThT signal is associated with a progressively
+ peptides in soluble and insoluble nonmonomeric states) are increased particle size and insoluble aggregate production.
+ formed following β- and γ-secretase degradation of the amyloid While memantine may have a modest beneﬁcial eﬀect on the
+ precursor protein (APP), generating the N- and C-termini of progression of Alzheimer’s disease, our results suggest that its
+ Aβ, respectively. Aβ peptides occur in two main isoforms of 40 clinical eﬀect may not be associated with inhibition of
+ and 42 amino acids. Soluble Aβ monomers are intrinsically insoluble aggregate formation.
+ disordered, but they can form soluble oligomers with β-sheet We tested four dilutions of Aβ[1−42], ranging from 3.25 to
+ structure2 and insoluble ﬁbrils. Plaques are subsequently 30 μM, for β-sheet formation using the ThT assay (Figure 1A).
+ formed from insoluble highly ordered, unbranched amyloid The intensity of the ThT signal increased to a plateau within 2
+ ﬁbrils.3,4 h. The plateau level and rate of increase of the signal both
+ Harkany et al.5 reported that application of Aβ[1−42] increased with peptide concentration. In the presence of
+ triggered excitotoxicity via the NMDA receptor, which could (+)MK-801, the rate of increase was greater than that in the
+ be prevented by (+)MK-801 (dizocilpine, developed by drug’s absence. After an interval, the length of which was
+ Merck6 as a noncompetitive antagonist of the NMDA dependent upon the peptide concentration, the ﬂuorescence
+ receptor), but (+)MK-801 causes cytoplasmic vacuoles in underwent a dramatic decline. Increasing the peptide
+ select neurons7 and is no longer used clinically in the United concentration further (Figure 1B) resulted in an earlier
+ States. Memantine, at therapeutic concentrations, protects decline. Depending upon the Aβ[1−42] concentration, the
+ against Aβ-induced neuronal degeneration.8 Although the rate of the increase in the intensity of the signal is greater in the
+ direct eﬀect on NMDA receptors is undoubtedly important, presence of (+)MK-801 but not highly dependent upon the
+ memantine can also reduce the level of production of Aβ,9,10
+ possibly through APP traﬃcking.11 However, Takahashi-Ito et
+ al.12 suggested that memantine decreases the level of formation Received: October 8, 2020
+ of β-amyloid aggregates and disassembles preformed aggre- Revised: November 24, 2020
+ gates as detected by thioﬂavin T (ThT) assays and electron Published: November 29, 2020
+ microscopy.
+ We show here that initially (+)MK-801 and memantine
+ accelerate the formation of β-sheet structure by Aβ[1−42] as
+ © 2020 American Chemical Society https://dx.doi.org/10.1021/acs.biochem.0c00813
+ 4517 Biochemistry 2020, 59, 4517−4522
+=== Página 2 ===
+Biochemistry pubs.acs.org/biochemistry Communication
+ triggered by a given β-sheet content, but more likely by some
+ higher-order structure (Figure S1).
+ The results for Aβ[1−40] (Figure S2) were qualitatively
+ similar to those obtained with Aβ[1−42]. The eﬀects of
+ memantine on β-sheet formation by Aβ[1−42] were also
+ similar to but less potent than those observed with (+)MK-801
+ (Figure 1D). The loss of signal due to 2 mM (+)MK-801
+ occurs in the range of 80−120 min with 30−35 μM Aβ[1−
+ 42]; at 2 mM memantine, the loss of signal at the same peptide
+ concentration occurs at approximately 450 min.
+ It was unclear from these experiments whether the
+ accelerated formation of β-sheet structure by Aβ[1−42] in
+ the presence of (+)MK-801 is followed by disintegration into
+ monomers or by changes in the peptide structure associated
+ with further aggregation. Electron microscopy (Figure S3)
+ suggested it was the latter. The question was investigated
+ further using two techniques, neither of which requires a
+ reporter molecule, such as ThT, with the potential of aﬀecting
+ the results.
+ NMR spectroscopy was applied to address two questions:
+ (1) Does (+)MK-801 interact with the Aβ monomer? (2)
+ After initial acceleration of β-sheet formation, does (+)MK-
+ 801 cause disintegration of the oligomeric state back to
+ monomers?
+ [15N]Aβ[1−42] samples were prepared with and without
+ (+)MK-801 (50:1 molar ratio), and 1H−15N HSQC spectra
+ (Figure 2) were recorded. In the presence of (+)MK-801, only
+ minimal chemical shift perturbation was observed at the three
+ histidines (due to minute diﬀerences in the sample pH) and no
+ line broadening was observed. Clearly, (+)MK-801 does not
+ bind to the Aβ[1−42] in the soluble monomeric state. Similar
+ results were observed with Aβ[1−40] (Figure S4).
+ One-dimensional (1D) spectra of the peptide in the absence
+ and presence of 2 mM (+)MK-801 were recorded, and the
+ methyl peaks integrated. The goal was to mimic conditions of
+ the ThT experiment as closely as possible, necessitating a low
+ peptide concentration (in terms of NMR). The experiment
+ could not be performed with memantine because of peak
+ overlap between the drug and the peptide. In contrast to the
+ biphasic behavior in the ThT assay, a monotonic decrease in
+Figure 1. (A) β-Sheet structure formation by Aβ[1−42] at four the integrated methyl peaks over time was observed (Figure
+concentrations in the presence and absence of 2 mM (+)MK-801 2A), presumably due to Aβ aggregation and line broadening.
+measured using ThT ﬂuorescence. In the absence of the peptide, the (+)MK-801 accelerated the line broadening, with a rapid signal
+ThT signals with buﬀer only and with 2 mM (+)MK-801 added were loss before the ﬁrst time point followed by a slower loss on the
+not above background (only the ThT-alone result is shown). In this scale of hours. To eliminate the possibility that the initial drop
+and other panels, error bars are the standard error of the mean (SEM) was due to diﬀerent concentrations of the peptide between the
+and ﬂuorescence is shown in arbitrary units. (B) As the peptide
+concentration is increased, the peak in the presence of 2 mM (+)MK-
+ (+)MK-801 and control conditions, in a subsequent experi-
+801 does not reach the level attained in its absence, and the intensity ment (+)MK-801 was added 60 min following the start. The
+of the signal decreases at an earlier time. (C) At a constant addition of (+)MK-801 resulted in the rapid loss of signal and
+concentration of Aβ[1−42], varying concentrations of (+)MK-801 a time course that mirrored that observed when (+)MK-801
+show a decline that occurs earlier as the concentration increases from was present initially. The time course of the loss of integrated
+0.25 to 2 mM. (D) Memantine shows an eﬀect similar to that of methyl peaks in the presence and absence of (+)MK-801 was
+(+)MK-801; however the decline in ﬂuorescence occurs at a later compared (Figure 2B) to the time course of the ThT signal in
+time. (E) Structures of memantine and (+)MK-801. the presence of (+)MK-801 (inverted to compare to the NMR
+ data). Clearly, the initial loss of monomers in NMR follows the
+ ThT time course up to the point at which the intensity of the
+(+)MK-801 concentration in the range of 0.25−2 mM (Figure ThT signal dramatically declines. Combined, these results
+1C). However, the subsequent decrease in the intensity of the suggest that the declining ﬂuorescence in the presence of
+signal is highly dependent upon drug concentration, with (+)MK-801 reﬂects the loss, and lack of reappearance, of
+initiation of the decline occurring at increasingly shorter times monomers.
+with increased drug concentrations. The plateau of the signal is BioSAXS is a powerful method for analyzing the size and
+the same in the presence and absence of the lower (+)MK-801 shape of protein and DNA particles and was used to examine
+concentrations. That is, the decline does not seem to be Aβ peptides.13 The Guinier plot (Figure 3) of 35 μM Aβ[1−
+ 4518 https://dx.doi.org/10.1021/acs.biochem.0c00813
+ Biochemistry 2020, 59, 4517−4522
+=== Página 3 ===
+Biochemistry pubs.acs.org/biochemistry Communication
+Figure 2. (A) Two-dimensional 1H−15N HSQC NMR spectra of 50 μM [15N]Aβ[1−42] in HFIP/phosphate buﬀer (pH 7.2) in the absence (red)
+and presence (blue) of 2 mM (+)MK-801. For the sake of clarity, spectra at intervening concentrations, which were recorded, are not shown.
+Aβ[1−42] is folded in the nitrogen dimension (135 ppm). (B) Integration of the methyl peaks in a 1D NMR spectrum of 25 μM Aβ[1−42] in the
+absence (black) and presence (red) of 2 mM (+)MK-801. The blue curve shows the eﬀect of adding 2 mM (+)MK-801 1 h after starting the
+experiment. (C) Normalized and integrated methyl peaks of 25 μM Aβ[1−42] in the presence of 2 mM (+)MK-801 compared to normalized and
+inverted results of a ThT ﬂuorescence assay.
+Figure 3. Selected Guinier plots for 35 μM Aβ[1−42] in the presence and absence of 2 mM (+)MK-801. The q values used for the Guinier analysis
+were 0.00774−0.02012. The lines for the zero-minute ﬁts are shown for samples in the presence and absence of (+)MK-801.
+42] alone has a clearly observable linear region, and at later aggregation, the Guinier plot initial slope was used to calculate
+times, I(0) increases and the plot takes on a slight curvature, Rg (radius of gyration) and I(0) (forward scattering), and a
+indicating an increased level of aggregation and, possibly, constant range of q values across incubation times was used to
+polydispersity. In the presence of (+)MK-801, the ﬁrst capture the initial slope. Although these reciprocal space
+measurement indicates nonlinearity, consistent with an parameters rely on the lowest-resolution data, the change as a
+increased level of aggregation and polydispersity. This becomes function of time (Figure 4A) for 35 and 83 μM Aβ[1−42]
+more pronounced at later time points. To capture the suggests that aggregation is initially accelerated in the presence
+ 4519 https://dx.doi.org/10.1021/acs.biochem.0c00813
+ Biochemistry 2020, 59, 4517−4522
+=== Página 4 ===
+Biochemistry pubs.acs.org/biochemistry Communication
+Figure 4. (A) Rg and I(0) as a function of time at two Aβ[1−42] concentrations in the presence and absence of 2 mM (+)MK-801. These two
+parameters were extracted from the Guinier plots (reciprocal space) and from calculation of the P(r) (real space). The particle size is larger in the
+presence of (+)MK-801 in all cases. (B) P(r) for two Aβ[1−42] concentrations (83 and 35 μM) in the presence and absence of 2 mM (+)MK-801
+at various times after dissolving the sample.
+of (+)MK-801 and occurs more rapidly at the higher Aβ[1− (+)MK-801 that was stored outside the instrument throughout
+42] concentration, in agreement with the ThT data. the time course and tested at the end of the experiment.
+Furthermore, the Rg value measured at the ﬁrst time point The pair distance distribution function [P(r)] was
+(15 min after the peptide solution was prepared from the determined for each scattering proﬁle (Figure 4B). Although
+lyophilized sample) is signiﬁcantly higher than expected from a in the absence of (+)MK-801 the distribution indicates a
+ modest increase in particle size with time, the addition of
+42-amino acid peptide, suggesting that some oligomerization
+ (+)MK-801 changes the distribution dramatically toward
+was present prior to the ﬁrst data point. The collection of data
+ larger particles, with Dmax values more than twice those in
+was terminated earlier in the presence of (+)MK-801 than in the absence of (+)MK-801. The P(r)-derived values of Rg and
+its absence because precipitates were observed in the capillary I(0) (real space), based on the entire scattering curve (Figure
+tube with a video camera. This was not due to radiation 4A), were similar to (although somewhat larger than) the
+damage in that it was not observed in the absence of (+)MK- values derived from the Guinier plot and followed the same
+801 but was observed in a portion of the sample containing time course.
+ 4520 https://dx.doi.org/10.1021/acs.biochem.0c00813
+ Biochemistry 2020, 59, 4517−4522
+=== Página 5 ===
+Biochemistry pubs.acs.org/biochemistry Communication
+ The results of the BioSAXS data are consistent with, and Authors
+provide additional information relative to, the results obtained Susan E. Coombs − Molecular Medicine and Molecular
+with the ThT assay. The intensity of the ﬂuorescence signal Biology and Genetics, Cornell University, Ithaca, New York
+increases more rapidly in the presence than in the absence of 14853, United States
+(+)MK-801. The intensity of the signal in the (+)MK-801 Sudeep Banjade − Weill Institute for Cell and Molecular
+sample declines dramatically after a given and very Biology, Cornell University, Ithaca, New York 14853, United
+reproducible time (approximately 2 h at 35 μM Aβ[1−42]). States
+The SAXS proﬁle shows a dramatic increase in I(0) at this Ksenia Kriksunov − Molecular Biology and Genetics, Cornell
+time, and subsequently, the observed precipitation precluded University, Ithaca, New York 14853, United States
+further scattering measurements. This suggests that the decline Nicolina Clemente − Biological Sciences and Center of
+observed in the ThT assay is a loss of signal not due to Biotechnology and Interdisciplinary Studies, Rensselaer
+disaggregation, an interpretation also supported by the NMR Polytechnic Institute, Troy, New York 12180, United States
+spectroscopy data. Jing Zhao − Biological Sciences and Center of Biotechnology
+ (+)MK-801 and memantine bind to and inhibit NMDA and Interdisciplinary Studies, Rensselaer Polytechnic Institute,
+receptors, and memantine has a beneﬁcial eﬀect in early stages Troy, New York 12180, United States; orcid.org/0000-
+of Alzheimer’s disease through this mechanism.8 Nevertheless, 0002-7031-3024
+there is some evidence, particularly in the case of memantine, Chunyu Wang − Biological Sciences and Center of
+that these drugs aﬀect the levels of Aβ peptides in the brain.9,10 Biotechnology and Interdisciplinary Studies, Rensselaer
+The following questions then arise: whether these drugs can Polytechnic Institute, Troy, New York 12180, United States;
+bind to Aβ peptides and, if so, what eﬀect they have on the orcid.org/0000-0001-5165-7959
+peptide. 1H−15N HSQC NMR experiments with Aβ[1−40] Richard E. Gillilan − MacCHESS (Macromolecular
+and Aβ[1−42] showed no indication of (+)MK-801 binding to Diﬀraction Facility at CHESS), Cornell University, Ithaca,
+monomers. Therefore, (+)MK-801 must interact with another New York 14853, United States
+state of the peptide. Monitoring β-sheet formation using ThT Complete contact information is available at:
+over the ﬁrst few hours provided evidence for what seemed to https://pubs.acs.org/10.1021/acs.biochem.0c00813
+be complex, biphasic eﬀects of (+)MK-801 and memantine.
+The intensity of the ThT signal increased faster in the presence Author Contributions
+of (+)MK-801 than in its absence and then decreased The manuscript was written and edited through contributions
+dramatically. The subsequent decrease in the intensity of the of all authors. All authors approved the ﬁnal manuscript. S.E.C.
+signal could arise from several factors: unbinding of ThT, loss and R.E.O. designed and participated in collecting all of the
+of β-sheet content, and re-formation of monomers, insoluble data and wrote the manuscript. S.B. collected and interpreted
+precipitates, etc. The 1D NMR spectra suggest that the the EM images. K.K. collected preliminary data. N.C., J.Z., and
+transition away from the monomer follows the time course of C.W. collected the HSQC-NMR data. R.E.G. was instrumental
+the increase in the intensity of the ThT signal, but a reversion in designing, collecting, and interpreting the BioSAXS data.
+to the monomeric state is not observed. The BioSAXS
+ Funding
+experiments show an increase in polydispersity and particle
+size followed by precipitation of the sample. Thus, the loss of The study was funded by awards from The Camille & Henry
+ThT signal is not due to the re-formation of monomers and is Dreyfus Foundation and a Podell Emeriti Award for Research
+accompanied by insoluble precipitates. to George Hess, a grant from the Cornell Center for Advanced
+ Although the major eﬀect of memantine is thought to be an Technology awarded to George Hess (transferred to R.E.O.),
+interaction with the NMDA receptor,8 the levels of Aβ and an award from the President’s Council of Cornell Women
+peptides are also aﬀected.9,10 The results reported here do to S.E.C. S.B. is an Howard Hughes Medical Institute fellow of
+suggest that insoluble structures may be more readily formed the Damon Runyon Cancer Research Foundation (DRG-2273-
+in the presence of (+)MK-801 or memantine. 16). Research was conducted at the Center for High Energy X-
+■
+ ray Sciences (CHEXS), supported by the National Science
+ Foundation under Grant DMR-1829070, and the Macro-
+ ASSOCIATED CONTENT
+ molecular Diﬀraction (MacCHESS) facility, supported by
+*
+sı Supporting Information National Institute of General Medical Sciences Grant GM-
+The Supporting Information is available free of charge at 124166 and by NYS Empire State Development Corp.
+https://pubs.acs.org/doi/10.1021/acs.biochem.0c00813. (NYSTAR).
+ Materials and Methods, modeling the ThT data, ThT Notes
+ The authors declare no competing ﬁnancial interest.
+ ■
+ assay with Aβ[1−40], EM images, and NMR spectrum
+ of Aβ[1−40] (PDF)
+ ACKNOWLEDGMENTS
+Accession Codes The authors are grateful to Gerald Feigenson, Linda
+Aβ[1−42], UniProt P05067 (positions 672−713). Aβ[1−40], Nicholson, Warren Zipfel, Rebecca Williams, Carol Bayles,
+UniProt P05067 (positions 672−711). William Brown, David Holowka, Barbara Baird, and Andrew
+■ AUTHOR INFORMATION
+ Clark and his group (Cornell University) and Jayant
+ Udgaonkar (IISER, Pune).
+Corresponding Author
+ Robert E. Oswald − Molecular Medicine, Cornell University,
+ Ithaca, New York 14853, United States; orcid.org/0000-
+ ■ DEDICATION
+ This paper is dedicated to the memory of the late George Hess
+ 0003-3028-7922; Email: reo1@cornell.edu and the late Moataz Gadalla, who initiated the project.
+ 4521 https://dx.doi.org/10.1021/acs.biochem.0c00813
+ Biochemistry 2020, 59, 4517−4522
+=== Página 6 ===
+Biochemistry
+■
+ pubs.acs.org/biochemistry Communication
+ REFERENCES
+ (1) Ising, C., Stanley, M., and Holtzman, D. M. (2015) Current
+thinking on the mechanistic basis of Alzheimer’s and implications for
+drug development. Clin. Pharmacol. Ther. 98, 469−471.
+ (2) Iadanza, M. G., Jackson, M. P., Hewitt, E. W., Ranson, N. A., and
+Radford, S. E. (2018) A new era for understanding amyloid structures
+and disease. Nat. Rev. Mol. Cell Biol. 19, 755−773.
+ (3) Morgado, I., and Fandrich, M. (2011) Assembly of Alzheimer’s
+A beta peptide into nanostructured amyloid fibrils. Curr. Opin. Colloid
+Interface Sci. 16, 508−514.
+ (4) Selkoe, D. J. (2003) Folding proteins in fatal ways. Nature 426,
+900−904.
+ (5) Harkany, T., Abraham, I., Timmerman, W., Laskay, G., Toth, B.,
+Sasvari, M., Konya, C., Sebens, J. B., Korf, J., Nyakas, C., Zarandi, M.,
+Soos, K., Penke, B., and Luiten, P. G. (2000) beta-Amyloid
+neurotoxicity is mediated by a glutamate-triggered excitotoxic cascade
+in rat nucleus basalis. Eur. J. Neurosci 12, 2735−2745.
+ (6) Evans, B. E., Christy, M. E., and Anderson, P. (Merck & Co.,
+Inc.) (1983) 5-Alkyl or hydroxyalkyl substituted-10,11-dihydro-5H-
+dibenzo[a,d]cyclohepten-5,10-imines and anticonvulsant use thereof.
+U.S. Patent US-4399141-A.
+ (7) Olney, J. W., Labruyere, J., and Price, M. T. (1989) Pathological
+changes induced in cerebrocortical neurons by phencyclidine and
+related drugs. Science 244, 1360−1362.
+ (8) Miguel-Hidalgo, J. J., Alvarez, X. A., Cacabelos, R., and Quack,
+G. (2002) Neuroprotection by memantine against neurodegeneration
+induced by beta-amyloid(1−40). Brain Res. 958, 210−221.
+ (9) Alley, G. M., Bailey, J. A., Chen, D., Ray, B., Puli, L. K., Tanila,
+H., Banerjee, P. K., and Lahiri, D. K. (2010) Memantine lowers
+amyloid-beta peptide levels in neuronal cultures and in APP/PS1
+transgenic mice. J. Neurosci. Res. 88, 143−154.
+ (10) Scholtzova, H., Wadghiri, Y. Z., Douadi, M., Sigurdsson, E. M.,
+Li, Y. S., Quartermain, D., Banerjee, P., and Wisniewski, T. (2008)
+Memantine leads to behavioral improvement and amyloid reduction
+in Alzheimer’s-disease-model transgenic mice shown as by micro-
+magnetic resonance imaging. J. Neurosci. Res. 86, 2784−2791.
+ (11) Ito, K., Tatebe, T., Suzuki, K., Hirayama, T., Hayakawa, M.,
+Kubo, H., Tomita, T., and Makino, M. (2017) Memantine reduces
+the production of amyloid-beta peptides through modulation of
+amyloid precursor protein trafficking. Eur. J. Pharmacol. 798, 16−25.
+ (12) Takahashi-Ito, K., Makino, M., Okado, K., and Tomita, T.
+(2017) Memantine inhibits beta-amyloid aggregation and disassem-
+bles preformed beta-amyloid aggregates. Biochem. Biophys. Res.
+Commun. 493, 158−163.
+ (13) Ryan, T. M., Caine, J., Mertens, H. D., Kirby, N., Nigro, J.,
+Breheney, K., Waddington, L. J., Streltsov, V. A., Curtain, C., Masters,
+C. L., and Roberts, B. R. (2013) Ammonium hydroxide treatment of
+Abeta produces an aggregate free solution suitable for biophysical and
+cell culture characterization. PeerJ 1, No. e73.
+ 4522 https://dx.doi.org/10.1021/acs.biochem.0c00813
+ Biochemistry 2020, 59, 4517−4522
+=== Página 7 ===

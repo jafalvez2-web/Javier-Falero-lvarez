@@ -1,0 +1,233 @@
+=== Página 1 ===
+TEMA 7 : RMN
+Figura 1 - Intercambio químico
+Se tiene en el tubo Citocromo C y se le va añadiendo citocromo c1 en concentraciones
+crecientes (marcado en la leyenda con colores). El experimento usa el espectro 1H - 15N
+HSQC.
+Vemos que aa como Gln24, Lys70, Gly85, los picos no desaparecen en un punto y
+aparecen de golpe en otro, lo que significaría intercambio lento (se ven dos señales nítidas,
+una en A y otra en B). Tampoco se vuelven planos e invisibles, es decir, si fuera
+coalescencia se vería el círculo azul muy nítido al principio, al añadir un poco de ligando
+(colores cian o verde), los círculos se volverían gigantescos, deformes y borrosos y en los
+puntos intermedios (amarillo o rosa), los círculos desaparecerían por completo del
+gráfico. La pantalla se quedaría vacía en esa zona porque el pico se habría aplanado
+contra el suelo (coalescencia). Al final de la titulación, el pico volvería a "resucitar" de la
+nada como un círculo rojo nítido.
+Sin embargo, lo que hacen es moverse de forma continua y progresiva, trazando una
+línea perfecta que cambia de color del azul al verde, amarillo, rosa y finalmente rojo. Esto es
+la demostración experimental inequívoca de un Régimen de Intercambio Rápido. Como el
+Citocromo c y el Citocromo c1 se pegan y se despegan a una velocidad frenética, la
+máquina de RMN es incapaz de fotografiar los dos estados por separado. Solo puede
+registrar una posición promedio ponderada que se va desplazando conforme añades más
+ligando.
+En cuanto a la imagen 3d de la proteína, las zonas que no cambiaron se pintan de azul, y
+los residuos que se perturbaron fuertemente se colorean de amarillo y rojo. Al agruparse
+todos los residuos calientes (amarillos/rojos) en una misma cara de la proteína, se delimita
+=== Página 2 ===
+físicamente el "parche" de contacto o abrazo electrostático y polar por donde se pegan el
+Citocromo c y el Citocromo c1.
+En cambio, si fuera intercambio intermedio o coalescencia se vería así, con un
+ensanchamiento brutal y con pérdida de intensidad en los puntos intermedios, con extremos
+nítidos.
+=== Página 3 ===
+Figura 2 - NOE heteronuclear y los dos tipos de relajaciones
+El NOE heteronuclear se usa única y exclusivamente para medir la velocidad de movimiento
+y la dinámica (flexibilidad) del enlace químico N-H en una escala de tiempo nanométrica o
+picométrica. Nos dice cómo vibra o se bambolea cada aminoácido individual.
+-Valores BAJOS de NOE heteronuclear (o incluso negativos): Indican que ese enlace
+químico concreto de la proteína es muy flexible y tiene un movimiento extremadamente
+rápido. Esto es típico de las zonas desordenadas de la proteína, como los bucles (loops)
+sueltos que flotan en el agua, o las "colas" de los extremos N-terminal y C-terminal, que se
+agitan como locas porque no están agarradas a nada rígido.
+-Valores ALTOS de NOE heteronuclear (cercanos a 0.8 o 1): Indican que ese aminoácido
+está completamente rígido, bien empaquetado y que su movimiento es lento y solidario con
+el resto del "bloque" de la proteína. Esto delata que ese residuo forma parte de una
+estructura secundaria muy estable y bien plegada, como una hélice alfa o una lámina beta
+del núcleo interno de la macromolécula.
+ R2 - Mide la pérdida de coherencia de los espines en el plano horizontal. Valores ALTOS
+indican que esa zona de la proteína es rígida (compacta) o que sufre movimientos lentos de
+reordenamiento estructural. Valores BAJOS Indican que esa zona es altamente flexible y
+se mueve de forma ultra rápida y desordenada.
+R1 - Mide cómo recuperan los núcleos la magnetización en el eje Z (el del imán grande).En
+las zonas bien estructuradas de una proteína globular, suele mantenerse relativamente
+plano y constante . Esto significa que el volteo global de la proteína (su giro como un
+bloque en el agua) domina sobre los movimientos rápidos locales.
+=== Página 4 ===
+Figura 3 - COSY
+En proteínas, el COSY se usa estratégicamente para emparejar el hidrógeno del grupo
+amida (NH) del esqueleto con el hidrógeno del carbono alfa de un mismo aminoácido.
+Cada puntito es, literalmente, el carné de identidad de un aminoácido de la cadena.
+La diagonal (no dibujada pero implícita): Es una línea imaginaria que cruza el espectro
+de esquina a esquina. Los picos que caen ahí no aportan información nueva.
+Los "Cross-peaks" (Picos de correlación): Son todos esos puntitos negros dispersos
+fuera de la diagonal. Cada punto tiene coordenadas (Fx, Fy). Si ves un punto, significa que
+el protón que resuena en la frecuencia Fx está unido por enlaces covalentes directos al
+protón que resuena en Fy.
+Los hidrógenos unidos a Nitrógeno (los NH del esqueleto de la proteína) son protones que
+están continuamente saltando al agua y volviendo.
+Si coges la proteína y, en vez de disolverla en agua normal, la metes en agua pesada
+(D2O), ocurrirá lo siguiente:
+ 1.​ El hidrógeno (1H) del NH se va al disolvente y en su lugar entra un Deuterio (2H o D).
+ El grupo pasa de ser NH a ser ND.
+ 2.​ El equipo de RMN está calibrado exclusivamente para detectar protones (1H). El
+ deuterio resuena a una frecuencia totalmente distinta, por lo que para nuestro
+ experimento se vuelve invisible.
+ 3.​ Consecuencia visual: A medida que el deuterio sustituye a los hidrógenos, los
+ cross-peaks del COSY desaparecen.
+Si la proteína estuviera completamente desnaturalizada (como un hilo suelto), a los 10
+minutos habrían desaparecido absolutamente todos los picos porque todo el esqueleto
+estaría expuesto al solvente. Si la proteína estuviera perfectamente rígida y plegada
+(estado nativo), a las 3.5 horas seguirían apareciendo muchísimos picos porque todo el
+interior seguiría sellado. Como el resultado es un término medio (muchos picos se van
+rápido, pero unos pocos resisten horas), el pie de foto concluye que nos encontramos ante
+un glóbulo fundido (molten globule).
+=== Página 5 ===
+Figura 4 - HSQC
+El HSQC (Heteronuclear Single Quantum Coherence) es la técnica reina para evaluar el
+estado de una proteína. En lugar de mirar solo hidrógenos, es heteronuclear: correlaciona
+el Protón 1H con el Nitrógeno 15N del enlace amida N-H del esqueleto de la proteína.
+Como cada aminoácido tiene exactamente un enlace amida en el esqueleto peptídico, cada
+aminoácido genera un único pico (punto) en el espectro.
+ ●​ Excepción de examen: La Prolina no da pico en el esqueleto porque su nitrógeno
+ forma parte de un anillo y carece de hidrógeno amida.
+ ●​ Picos extra: Las cadenas laterales de Asparragina (Asn) y Glutamina (Gln) tienen
+ grupos amida, por lo que generarán picos adicionales.
+Proteína Plegada = Alta Dispersión: Al estar bien plegada en 3D, cada aminoácido se
+encuentra en un microentorno químico único (uno cerca de un anillo aromático, otro en una
+hélice alfa, otro expuesto al agua). Esto altera su "desplazamiento químico", haciendo que
+los picos se distribuyan y dispersen de forma amplia por todo el espectro.
+=== Página 6 ===
+Proteína Desplegada / IDP = Pérdida de Dispersión: Al perder la estructura 3D, la
+proteína se comporta como una cadena aleatoria flotando en el agua. Todos los
+aminoácidos experimentan el mismo entorno químico (el disolvente). Sus desplazamientos
+químicos se vuelven casi idénticos, colapsando todos los picos en el centro del espectro
+(picos amontonados).
+Si comparas el espectro de la proteína plegada con la desplegada, notarás que algunos
+picos no cambian de posición. Esto revela que el microentorno local de esos residuos es
+idéntico en ambos estados. ¿Qué significa esto en el examen? Que corresponden a
+regiones altamente flexibles (extremos N y C-terminal o bucles externos) que nunca
+llegan a formar una estructura rígida en el núcleo de la proteína y siempre están
+interactuando con el solvente.
+Las IDPs carecen de una estructura terciaria fija; fluctúan rápidamente entre múltiples
+conformaciones. Esto provoca un fenómeno llamado intercambio químico, que ensancha
+las señales y superpone los picos en el HSQC (haciéndolo ilegible). Para resolver este
+solapamiento en proteínas desordenadas, la solución experimental es añadir más
+dimensiones de frecuencia 3D, 4D, 5D para lograr separar los picos.
+Esto cuando el espectro es completo, de 6 a 10 ppm, pero en este ejemplo concreto va de
+8.5 a 8.0 ppm, es decir, hay un ZOOM de la región random coil (cadena aleatoria).
+Al principio (poca urea) → la proteína está plegada/estructurada (o en glóbulo fundido)
+→ picos dispersos por todo el espectro.
+Según subes la urea → los picos se van agrupando progresivamente en una zona
+pequeña → la proteína se va desnaturalizando paso a paso.
+Al final (mucha urea) → picos amontonados = random coil (ovillo desordenado, sin
+estructura).
+La conclusión potente: el HSQC te deja ver la curva de desnaturalización en directo.
+Cada panel es una "foto" de un punto de esa curva. No es plegado o desplegado a secas:
+ves la transición progresiva.
+=== Página 7 ===
+Este es otro ejemplo de HSQC, en el que tenemos una proteína y después la proteína unida
+a ADP-ribosa.
+-Panel A: La Proteína "Apo" (Libre)
+Los picos están ampliamente distribuidos por todo el espectro (desde 6 hasta más de 10
+ppm). La proteína está perfectamente plegada en su estructura terciaria nativa. Cada
+aminoácido experimenta un entorno tridimensional único y ordenado.
+- Panel B : Proteína con ligando ADP-ribosa
+El espectro sigue mostrando mucha dispersión de picos. No ha colapsado todo al centro.
+La unión del ligando NO desnaturaliza la proteína. El plegamiento global se mantiene
+intacto. El ADP-ribosa se une a una proteína que sigue estando compacta y plegada.
+Vemos un cambio de posición de algunos picos, esto se llama Perturbación del
+Desplazamiento Químico (Chemical Shift Perturbation - CSP).
+Cuando el ADP-ribosa se une, se coloca en un sitio específico de la proteína. Los residuos
+de aminoácidos que forman ese "bolsillo de unión" o que están muy cerca de él
+experimentan un cambio drástico en su entorno electrónico local. Al cambiar su entorno,
+sus picos "se mueven" a una nueva posición ppm.
+Si comparas con cuidado la ampliación del Panel B con la del Panel A, verás que hay
+grupos enteros de picos que están en el mismo lugar, pero otros, especialmente en la
+región central inferior, se han movido sutilmente. Ese movimiento es la señal directa de la
+unión.
+=== Página 8 ===
+Figura 5 - Perturbación del desplazamiento químico
+Eje Horizontal (X): Residue Number (Número de Residuo). Representa la secuencia
+primaria de la proteína en orden, desde el aminoácido 1 hasta aproximadamente el 170.
+Cada barrita negra es un aminoácido concreto.
+Eje Vertical (Y): (ppm). Es el CSP (Chemical Shift Perturbation) o Perturbación del
+Desplazamiento Químico. Es una fórmula matemática que calcula la distancia de
+movimiento de cada punto entre el estado libre (Panel A anterior) y el estado con
+ADP-ribosa (Panel B anterior).
+Barras muy bajas o cercanas a 0 (La gran mayoría): Significa que el microentorno
+químico de estos aminoácidos no cambió en absoluto cuando se añadió la ADP-ribosa.
+Conclusión: estos aminoácidos están lejos del ligando y no participan en la unión.
+Barras con picos muy altos ( > 0.4 ppm): Son los residuos cuyos puntos "pegaron un
+salto" gigante en el espectro HSQC. Estos picos se localizan en regiones muy específicas
+de la secuencia:
+ ●​ Alrededor del residuo 20 (el pico más alto, llega a 1.5 ppm).
+ ●​ Alrededor de los residuos 90-100.
+ ●​ Alrededor de los residuos 125-135.
+ ●​ Alrededor del residuo 155 (otro pico enorme de casi 1.4 ppm).
+ ●​ Conclusión de examen: Estas cuatro zonas de la secuencia primaria son las que
+ forman físicamente el bolsillo de unión de la ADP-ribosa o sufren un cambio
+ conformacional directo debido a su unión.
+La región sombreada en gris (Residuos 35-55 aprox): Verás que tiene unas barras
+uniformes y grises. Esto significa que el parámetro S2 (mide la rigidez/flexibilidad de la
+cadena, si =1 región rígida) cae a 0, es decir, esta zona corresponde a un bucle o región
+muy flexible, estas regiones pierden la señal en HSQC o se comportan de forma tan
+dinámica que no se pueden medir sus picos de la misma manera.
+=== Página 9 ===
+Otros gráficos - Contexto de Citocromo c y citocromo C1
+RMN 1D
+A la derecha tienes la relación de concentraciones: (Citocromo c1 / Citocromo c, ambos en
+estado reducido).
+Espectro inferior (Azul oscuro, 0.000:1): Es el Citocromo c solo (libre). Vemos un pico
+clarísimo a -3.4 ppm que corresponde a su Met88, el CH3. En el superior, el gris, que es
+citocromo c1 solo vemos un pico a -2.9 pp que corresponde a su Met163, el CH3. Los
+espectros intermedios muestran la valoración real, al citocromo c se le va añadiendo
+citocromo c1.
+El pico de la Met88 A medida que añadimos citocromo c1, el pico no cambia de posición
+(no se mueve de ppm), sino que va perdiendo altura (intensidad) y se va ensanchando
+hasta casi desaparecer en el espectro rojo (ratio 1.000:1).
+El pico de la Met163 : No aparece en absoluto al principio (lógico, no hay c1), y a medida
+que nos acercamos al ratio 1:1 (espectro rojo), empieza a aparecer un pico en esa zona,
+pero mucho más bajo y ancho que el del citocromo c1 libre (gris).
+=== Página 10 ===
+TEMA 9 : PLEGAMIENTO
+Figura 1 - Desnaturalización
+Estudiamos la estabilidad de la proteína en condiciones de equilibrio. Modificamos el
+entorno poco a poco mediante desnaturalizantes o aumentando la temperatura y esperamos
+a que el sistema se estabilice antes de medir. Para medir el estado de la proteína se usa
+Fluorimetría (mide entorno Trp) o Dicroísmo circular (estructura secundaria).
+En el eje X tenemos la subida de temperatura y en el eje Y la fracción de la proteína
+plegada. Vemos que a mayor Tº más desnaturalizada está. Vemos una curva sigmoide
+debido a la cooperatividad de la desnaturalización/plegamiento (efecto dominó), si no sería
+una recta.
+Se puede calcular la Tm el punto donde la fracción es 0.5. Es la temperatura a la que se
+alcanza el 50% de proteína desnaturalizada, entonces a mayor Tm más estable será la
+proteína.
+En el examen nos pondrán una mutagénesis dirigida como por ejemplo "Hemos hecho una
+mutación en la proteína nativa (puntos negros) cambiando una Alanina por una Glicina,
+dando lugar al mutante (círculos blancos). Explica el resultado" , entonces diríamos que
+presenta una curva sigmoide desplazada a la izquierda disminuyendo su Tm por lo que la
+mutación ha desestabilizado la estructura terciaria de la proteína, aunque se mantiene la
+cooperatividad.
+También nos podrían poner con la unión de un ligando, que sería lo mismo, te dirán: "La
+curva de círculos blancos es la proteína libre y la de puntos negros es la proteína en
+presencia de un fármaco X". Diríamos que este fármaco es un estabilizador alostérico o de
+unión, que al unirse a la proteína plegada la estabiliza en ese estado aumenta su Tm , por lo
+que haría falta aportar más energía térmica para romper el complejo proteína-ligando y
+desnaturalizarla
+=== Página 11 ===
+Figura 2 - Desnaturalización por codisolventes
+Antes vimos desnaturalización por temperatura, ahor por disolventes, que son químicos que
+les gusta unirse a las regiones hidrofóbicas de las proteínas. En la proteína plegada estas
+están dentro, entonces al añadir urea esta se une fuerteventura a la forma desplegada
+desplazando el equilibrio hacia el desplegamiento.
+Esto se puede monitorizar mediante fluorimetría. Trp hidrofobico y está dentro de la
+proteína, donde emite fluorescencia. Al desplegarse este se expone al agua y esta lo
+apantalla (fenómeno quenching) por lo que disminuye la señal de fluorescencia
+También se puede monitorizar mediante dicroísmo circular, que mide la asimetría de los
+enlaces peptídicos organizados en hélices alfa y láminas beta. Al desnaturalizarse la
+proteína pierde esta organización y pasa a sesr un ovillo aleatorio por lo que la señal
+(elipticidad molar) tiende a cero.
+Aquí podemos calcular Cm que es la concentración media de desnaturalización. Es el mismo
+concepto de antes pero con la concentración.
+=== Página 12 ===
+=== Página 13 ===

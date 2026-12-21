@@ -1,0 +1,246 @@
+=== Página 1 ===
+Vol 437|13 October 2005|doi:10.1038/nature04054
+ LETTERS
+Solution structure of a protein denatured state and
+folding intermediate
+T. L. Religa1, J. S. Markson1, U. Mayor1†, S. M. V. Freund1 & A. R. Fersht1
+The most controversial area in protein folding concerns its earliest against 1H/2H-exchange, is U. The denatured state, D, is the lowest
+stages. Questions such as whether there are genuine folding energy non-native state under a defined set of conditions6. Under
+intermediates, and whether the events at the earliest stages are physiological conditions that favour folding, the lowest energy
+just rearrangements of the denatured state1 or progress from denatured state, Dphys, can be a folding intermediate7. Native state
+ 1
+populated transition states2, remain unresolved. The problem is H/2H-exchange kinetics has shown, for example, that the denatured
+that there is a lack of experimental high-resolution structural state of En-HD has protected helices H1, H2 and H3, and the U state
+information about early folding intermediates and denatured is at 1 kcal mol21 higher energy4.
+states under conditions that favour folding because competent Chemical shifts8, nuclear Overhauser effects (NOEs)9,10, para-
+states spontaneously fold rapidly. Here we have solved directly the magnetic relaxation11,12 and residual dipolar couplings (RDCs)13
+solution structure of a true denatured state by nuclear magnetic are used to infer the structural properties of the denatured state
+resonance under conditions that would normally favour folding, ensemble and calculate its three-dimensional structure14. We solved
+and directly studied its equilibrium and kinetic behaviour. We the structure of the denatured En-HD mutant L16A at physiological
+engineered a mutant of Drosophila melanogaster Engrailed home- ionic strength (,150 mM) using NOEs and classical nuclear mag-
+odomain that folds and unfolds reversibly just by changing ionic netic resonance (NMR) procedures15 (Protein Data Bank code 1ZTR;
+strength. At high ionic strength, the mutant L16A is an ultra-fast Fig. 1a). Over 800 intra-residue NOEs were identified. Over 90 of
+folding native protein, just like the wild-type protein; however, at them were long-range NOEs, with most of them occurring between
+physiological ionic strength it is denatured. The denatured state is H2 and H3 (Supplementary Table 1). Experiments on deuterated
+a well-ordered folding intermediate, poised to fold by docking samples identified only one significant long-range contact—between
+helices and breaking some non-native interactions. It unfolds I45 HN and S35 HN. We found no NOEs between H1 and H2 or H3.
+relatively progressively with increasingly denaturing conditions, The detected sequential NOEs together with Ha, Ca and Cb
+and so superficially resembles a denatured state with properties chemical shifts (see Fig. 1b, c) implied that the protein displays
+that vary with conditions. Such ill-defined unfolding is a common helical properties at least between residues 10–25, 28–38 and 42–53.
+feature of early folding intermediate states and accounts for These regions differ from the wild type, which is not helical around
+why there are so many controversies about intermediates versus residues 22–28 and has a longer H3. The structure of the region
+compact denatured states in protein folding. spanning H2 and H3 and the connecting loop is as well defined as
+ Drosophila melanogaster Engrailed homeodomain (En-HD) is a many NMR structures of native proteins (backbone root mean
+61-residue, three-helix bundle protein with helices spanning residues square deviation (r.m.s.d.) of 0.87 Å) and similar to that of the
+10–22 (H1), 28–37 (H2) and 42–56 (H3)3. It folds on the micro- wild-type protein. But, although H1 was found to be helical, the
+second timescale via a folding intermediate, and its pathway is well angle between it and the rest of the protein is only approximate
+studied by experiment and simulation4. We have engineered En-HD because of the lack of long-range NOEs between them. It may well be
+to be denatured under conditions that favour folding by introducing that the angle between H1 and the rest of the protein does indeed
+the mutation L16A (ref. 5). L16 is a highly conserved, fully buried fluctuate.
+residue located in the middle of H1. The L16A mutation removes a H1 is longer in the L16A mutant than in the wild-type protein by at
+number of local interactions and numerous long-range interactions least one turn. Numerous hydrophobic residues become solvent
+with residues in H2, the turn between H2 and H3, but mainly with exposed and form contacts not observed in the wild type. Residues
+H3. F-analysis and simulation show that the core becomes disrupted F8 and L13 of the L16A mutant, which interact with H3, turn
+in this region in the transition state for unfolding, but the helical residues and L16 in the wild-type protein, have NOEs between
+secondary structure of H1 remains intact, as does that of H2 and H3 each other which are unambiguously different from those in the
+and the turn connecting them4. The L16A mutation is likely to wild-type protein. F20, which interacts mainly with the carboxy
+destabilize the native structure substantially but not folding inter- terminus of H3 in the wild type, bends back towards H1 in the L16A
+mediates. All evidence so far shows that L16A is not only a genuine mutant, showing numerous non-wild-type NOEs with residues close
+model for the denatured state of En-HD under folding conditions in sequence. Y25, which is solvent-exposed in the wild type, where it
+but is also a denatured state in its own right. The mutation acts to tip forms long-range interactions with R53, has numerous non-wild-
+the energetic balance between native and denatured states so that L16A type NOEs to residues in the wild-type loop region. T27 Hg2, fully
+is denatured at physiological ionic strength5. Addition of salt stabilizes exposed in the wild type, has an unambiguous NOE with the F49
+the protein and screens charge–charge repulsions so that it refolds5. aromatic ring in the L16A mutant. Significant portions of W48 and
+ It is important first to define the term ‘denatured state’ explicitly. F49 are buried by interactions with H1 in the wild type. In the L16A
+We adopt the convention that the maximally unfolded state of a mutant, both residues bend back to the face of H3 and become
+protein, in which the backbone NH groups have little protection partially buried in the H2-loop-H3 hydrophobic core.
+1
+ MRC Centre for Protein Engineering and Cambridge University Chemical Laboratories, MRC Centre, Hills Road, Cambridge CB2 2QH, UK. †Present address: Wellcome Trust
+Cancer Research UK Gurdon Institute, Tennis Court Road, Cambridge CB2 1QN, UK.
+ 1053
+ © 2005 Nature Publishing Group
+=== Página 2 ===
+LETTERS NATURE|Vol 437|13 October 2005
+Figure 1 | Structure of En-HD L16A at low ionic strength and summary of of a significant number of long-range NOEs between them and residues
+sequential NOEs and secondary chemical shift values (Protein Data Bank 28–53. b, Lowest energy structure with location of hydrophobic side chains.
+code 1ZTR). a, Bundle of the 25 lowest-energy conformers with backbone c, Sequential NOEs and Ha, Ca and Cb chemical shift deviations. Negative,
+atoms N, Ca and C 0 of residues 28–53 superimposed for a minimal r.m.s.d. positive and negative deviations from random-coil values for Ha, Ca and Cb
+The different conformations of residues 1–28 are a consequence of the lack chemical shifts, respectively, indicate helical structure.
+ We examined the structure of the backbone by HN-N RDC mutant in 4 M NaCl had a chemical shift dispersion almost as high as
+measurements using acrylamide and Pf1 phage as alignment media that of wild type (data not shown). A plot of the circular dichroism
+(Supplementary Information). The RDCs were fully consistent with signal at 222 nm or of tryptophan fluorescence against the logarithm
+the NOEs. The structures encompassing helices 2 and 3 superposed of the ionic strength showed a sharp cooperative transition for
+well on those derived from NOEs, and the orientation of H1 in the formation of native structure, with a mid-point of about 1 M
+RDC structures was well within the envelope of the NOE structures. (Fig. 3d). Comparison of the stability of L16A and wild type at
+We analysed 15N relaxation data for the L16A mutant with the high ionic strength implies that the denatured state of L16A is
+reduced spectral density approach at 25 8C (refs 16–18) to measure favoured by about 2 kcal mol21 at the ionic strength of 145 mM
+the degree of mobility along its chain. The results show that it is a used in NMR studies. Wild-type En-HD folds according to apparent
+well-ordered protein (Fig. 2; see also Supplementary Information). two-step kinetics, with an unassigned ultra-fast phase at the 1-ms
+ The structure of L16A is fully consistent with previous experimen- region and a very fast phase at the 10-ms region that has been assigned
+tal data, including its circular dichroism, fluorescence spectra and by NMR line broadening to correspond to the formation of native
+dimensions and shape from small angle X-ray scattering, and also structure4. At low ionic strength, L16A exhibits the 1-ms phase only4.
+with the native-state hydrogen/deuterium (H/D)-exchange pattern4,5 We saw (Fig. 4) both slow and fast phases for L16A on addition of
+and multiple molecular dynamics simulations of the unfolding of 500 mM NaCl, and mainly the slower phase at 2 M NaCl. The data
+wild-type En-HD4. The structure of L16A is also perfectly consistent agree well with those of wild-type En-HD at low salt, with the
+with the F-analysis of the structure of the transition state for unfolding limb of the plot being observable at a lower temperature.
+unfolding of En-HD4, with the helix-turn-helix motif around H2
+and H3 being fully formed in the transition state (F < 1), as is the
+secondary structure in H1, with the core between H1 and the rest of
+the protein coming apart.
+ Having found that the L16A mutant is a good model for the
+denatured state of En-HD and is a well-structured intermediate that
+is poised for folding, we investigated the L16A mutant as a genuine
+denatured state and folding intermediate in its own right in equi-
+librium with its native state. L16A went from having little detectable
+native tertiary structure at low ionic strength (145 mM) (ref. 5) to
+being ,98% folded at 3.5 M NaCl, with a free energy of denaturation
+of 2.3 kcal mol21 (Fig. 3a, c). Denaturation of L16A in 0.1 M NaCl
+had an apparently non-cooperative transition for melting of the
+helical structure5, monitored by circular dichroism. However, in 4 M
+NaCl, L16A melted with increasing temperature according to a Figure 2 | Backbone dynamics of wild-type and En-HD L16A protein.
+classical cooperative two-state transition that paralleled the thermal Reduced spectral densities for En-HD L16A (red) and wild type (black) at
+denaturation of the wild-type protein (Fig. 3c). The heteronuclear 25 8C. J(0) relaxation rates compensated for chemical exchange using h/R 2
+single quantum correlation (HSQC) NMR spectrum of the L16A (ref. 23) are shown with filled circles.
+1054
+ © 2005 Nature Publishing Group
+=== Página 3 ===
+NATURE|Vol 437|13 October 2005 LETTERS
+ Figure 4 | Relaxation kinetics of wild-type En-HD and the L16A mutant at
+ various concentrations of NaCl as a function of temperature at 50 mM
+ NaAc, pH 5.7. The left panel shows time courses for the relaxation kinetics
+ of L16A. The red curve is for 100 mM NaCl; the green at the beginning is the
+ response time of the T-jump machine, which is long at this ionic strength.
+ The theoretical curves are for a single exponential through the folding
+ relaxation and a double to include the response time. Blue and purple are
+ fast and slow phases at 500 mM NaCl. Dark green is the trace with 1 M NaCl.
+ The fits in the latter two are double exponentials for the actual two phases.
+ The right panel shows relaxation rate constants versus temperature.
+ Diamonds, fast phase; circles, slow phase; red, En-HD L16A in 100 mM
+ NaCl; blue, En-HD L16A in 500 mM NaCl; dark green, En-HD L16A in 1 M
+ NaCl; orange, En-HD L16A in 2 M NaCl; black, En-HD wild type in 50 mM
+ NaAc pH 5.7. The thin black lines are the deconvoluted folding and
+Figure 3 | Effects of salt on the properties of wild-type En-HD and L16A, and unfolding rate constants for the slow folding phase of the wild-type protein.
+the difficulties of distinguishing between cooperative and non-cooperative
+transitions. a, Free energies of denaturation, DG D-N, for wild-type and
+L16A at 25 8C, as a function of NaCl concentration. Open circles, wild-type denaturant concentration range of 9–11 M to go from 98–99% native
+DG D-N calculated from urea denaturation experiments; filled circles, L16A to 98–99% denatured. In practice, a weakly stable small protein can
+DG D-N calculated from urea denaturation. b, Urea denaturation of L16A be studied over only such a limited range of temperatures and
+monitored by circular dichroism in the presence of 0.1, 2, 3, or 3.5 M NaCl, at denaturant such that it is not possible to determine with confidence
+25 8C. Data were fitted to the standard two-state denaturation equation. At whether a transition is cooperative and to determine Tm values with
+0.1 M NaCl, we would need experimental data at negative concentrations of precision because the baselines of curves are inaccessible. The folding
+urea to fit the curve with any confidence—we used the limiting value of the transition of the L16A mutant under physiological conditions is a
+circular dichroism signal from c and assumed a zero baseline slope in the
+ typical ill-defined example, and we have equivocated on whether it is
+absence of the necessary data to give a value of m of 0.5 with [urea]50% of 0 M
+(compare with m ¼ 0.71 for wild type or the L16A mutant at high salt). c, a discrete state because it was difficult to argue whether the transition
+Thermal denaturation of wild-type En-HD and L16A, monitored by circular was cooperative or whether we were just fitting the middle regions of
+dichroism at various salt concentrations. We can fit the data at 0.1 M to a a non-cooperative transition with a mixture of states5. Now that we
+cooperative transition by assuming that the baseline at low temperature has have characterized L16A as being folded, we have fitted its denatura-
+zero slope, to give a T m of 21 8C and DH D-N of 12 kcal mol21. We would need tion at physiological ionic strength to cooperative denaturation
+to measure down to 220 to 240 8C for a confident fit. d, Titration of En-HD transitions to give a T m of ,33–36 8C and DH D-N of ,13 kcal mol21
+L16A with NaCl, at 25 8C, with fluorescence amplitude plotted against log[I] (Fig. 3). In particular, the thermal titration of more than 30 residues
+(ref. 24), where I is the ionic strength. monitored by NMR fits the middle of sigmoidal transition curves
+ (data not shown; T m ¼ 36.3 ^ 4.3 8C and DH D-N of 13.4 ^ 3.4
+ (^s.d.)), the caveat being that there is a small spread in T m that
+At 25 8C and 500 mM salt, where it is ,10% folded, the L16A mutant may be accounted for by the uncertainties in not knowing the
+unfolded at 60,000 s21 and folded at 6,000 s21. In 2 M salt, refolding endpoints or slopes of baselines of the transitions. It is very rare to
+increased to ,20,000 s21 and unfolding decreased to ,3,000 s21. find a folding intermediate as well ordered and stable as that of the
+L16A is thus a fast folding protein with rate constants comparable to L16A mutant. Most other examples of intermediates cannot be
+those of wild type. The L16A mutant at low ionic strength is not just a isolated for direct study and will have even lower energy transitions
+model for the denatured state of En-HD but is a true denatured state that will require impossibly large temperature ranges to distinguish
+in equilibrium with its native state in a conventional folding reaction between cooperative and non-cooperative transitions. It is, accord-
+for which the equilibrium position changes with ionic strength. ingly, nearly impossible in most cases to distinguish experimentally
+ We can now use the properties of L16A to shed light on contro- between discrete intermediates and denatured states of varying
+versies about intermediates and denatured states in general because compaction.
+the denatured state of L16A is a well-defined and chemically
+reasonable high-resolution structure. One conventional test for a METHODS
+folded structure when it cannot be directly characterized is the NMR methods. NMR experiments were performed in 50 mM sodium acetate-d3
+observation of a cooperative folding transition. Larger proteins buffer, pH 5.7, 100 mM NaCl and at temperatures of 25 and 5 8C on Bruker
+that have been traditionally studied usually display sharp folding DRX500 and Avance 800 spectrometers equipped with 5-mm triple-resonance
+transitions. But, with very small proteins the transitions become very probes and single-axis gradients. Protein concentrations were 600 mM for
+broad. For example, a protein that has an enthalpy of denaturation nuclear Overhauser effect spectroscopy (NOESY) experiments and 100 mM for
+ the RDC measurements using protein prepared as described in the Supplementary
+(DH D-N) of only 12 kcal mol21 would require a temperature range of
+ Information. There were no changes in chemical shifts and NOESY spectra within
+about the melting temperature (T m) ^60–70 8C to go from 98–99% this range. Resonance assignments and NOESY spectra were obtained at 5 8C. At
+native to 98–99% denatured; such a low and spread-out value of this temperature, the amide chemical shift dispersion for En-HD L16A was
+DH D-N would be difficult to detect by calorimetry. Similarly, an m 1.4 p.p.m. with most of the residues located within a 0.8-p.p.m. window. Backbone
+(that is, the rate of change of free energy of denaturation with assignments were obtained with standard triple-resonance experiments15, and
+concentration of urea, ›DG D-N/›[urea]) of 0.5 would require a two-dimensional constant-time-[13C,1H]-HSQC and three-dimensional
+ 1055
+ © 2005 Nature Publishing Group
+=== Página 4 ===
+LETTERS NATURE|Vol 437|13 October 2005
+[13C,15N,1H]-(H)CC(CO)NH-TOCSY (TOCSY, total correlated spectroscopy) 8. Korzhnev, D. M. et al. Low-populated folding intermediates of Fyn SH3
+spectra enabled a 95% complete side-chain assignment, including stereo-specific characterized by relaxation dispersion NMR. Nature 430, 586–-590 (2004).
+assignments of the methyl groups. Structural NOEs were obtained from two- 9. Neri, D., Billeter, M., Wider, G. & Wuthrich, K. NMR determination of residual
+dimensional [1H,1H]-NOESY as well as three-dimensional [15N,1H,1H]-NOESY structure in a urea-denatured protein, the 434-repressor. Science 257,
+ 1559–-1563 (1992).
+and [13C,1H,1H]-NOESY spectra. The mixing time in all experiments was 150 ms
+ 10. Mok, Y. K., Kay, C. M., Kay, L. E. & Forman-Kay, J. NOE data demonstrating a
+to minimize spin diffusion. A 100% deuterated 15N-labelled sample was used compact unfolded state for an SH3 domain under non-denaturing conditions.
+to record three-dimensional [15N,15N,1H]-HSQC-NOESY-HSQC and two- J. Mol. Biol. 289, 619–-638 (1999).
+dimensional [1H,1H]-NOESY experiments with a mixing time of 600 ms10,19. 11. Gillespie, J. R. & Shortle, D. Characterization of long-range structure in the
+These experiments, optimized for long-range (.5 Å) contacts, confirmed weak denatured state of staphylococcal nuclease. I. Paramagnetic relaxation
+NOEs obtained with 150 ms mixing time but detected no additional long-range enhancement by nitroxide spin labels. J. Mol. Biol. 268, 158–-159 (1997).
+interactions between H1 and H2/H3. A 600-ms three-dimensional [15N,1H,1H]- 12. Gillespie, J. R. & Shortle, D. Characterization of long-range structure in the
+NOESY and two-dimensional [1H,1H]-NOESY were used to confirm amide to denatured state of staphylococcal nuclease. II. Distance restraints from
+aromatic side-chain interactions in a 100% deuterated, Phe, Tyr back-protonated paramagnetic relaxation and calculation of an ensemble of structures. J. Mol.
+sample. Cross-peaks from the 150-ms NOESY spectra were divided into three Biol. 268, 170–-184 (1997).
+bins with cutoffs at 2.7, 3.6 and 5.5 Å based on their volumes. Amide–amide 13. Mohana-Borges, R., Goto, N. K., Kroon, G. J., Dyson, H. J. & Wright, P. E.
+ Structural characterization of unfolded states of apomyoglobin using residual
+NOEs from the 600-ms three-dimensional [15N,15N,1H]-HSQC-NOESY-HSQC
+ dipolar couplings. J. Mol. Biol. 340, 1131–-1142 (2004).
+and amide–aromatic NOEs from the NOESY spectra were divided into four 14. Dyson, H. J. & Wright, P. E. Nuclear magnetic resonance methods for
+bins with cutoffs at 2.7, 3.6, 4.7 and 7.2 Å. On the basis of these restraints, 50 elucidation of structure and dynamics in disordered states. Methods Enzymol.
+structures were calculated using the CNS20 package and the 25 lowest energy 339, 258–-270 (2001).
+structures are presented here. 15. Wuthrich, K. NMR of Proteins and Nucleic Acids (John Wiley & Sons, New York,
+ We checked whether assuming a single entity for the L16A mutant affected the 1986).
+structure determination. We applied ensemble averaging as implemented in 16. Farrow, N. A., Zhang, O., Szabo, A., Torchia, D. A. & Kay, L. E. Spectral density
+CNS21,22 to account for possible ensemble solution to our NOEs. We obtained the function mapping using 15N relaxation data exclusively. J. Biomol. NMR 6,
+same structure but with lower precision, decreasing to 2.1 Å for the H2/H3 153–-162 (1995).
+fragment. The NMR data are consistent with a single entity, but, as is true for all 17. Farrow, N. A., Zhang, O., Forman-Kay, J. D. & Kay, L. E. Comparison of the
+ backbone dynamics of a folded and an unfolded SH3 domain existing in
+structures, cannot exclude an ensemble of rapidly interconverting structures.
+ 15 equilibrium in aqueous buffer. Biochemistry 34, 868–-878 (1995).
+ N backbone amide relaxation data for En-HD L16A and wild type were 18. Ishima, R. & Nagayama, K. Protein backbone dynamics revealed by quasi
+acquired and analysed as described previously5. spectral density function analysis of amide N-15 nuclei. Biochemistry 34,
+Thermodynamic and kinetic characterization. The standard buffer was 3162–-3171 (1995).
+100 mM NaCl, 50 mM NaAc pH 5.7 (I ¼ 145 mM), with I increased by addition 19. Koharudin, L. M. I., Bonvin, A., Kaptein, R. & Boelens, R. Use of very
+of NaCl. Folding equilibria and kinetics of L16A and wild-type protein were long-distance NOEs in a fully deuterated protein: an approach for rapid protein
+studied as described4,5. Urea denaturations and salt titrations were performed at fold determination. J. Mag. Res. 163, 228–-235 (2003).
+25 8C using an Aviv 202-SF instrument, with fluorescence recorded through a 20. Brunger, A. T. et al. Crystallography & NMR system: A new software suite for
+320-nm long-pass filter and a protein concentration of ,8 mM. Thermal molecular structure determination. Acta Crystallogr. D 54, 905–-921 (1998).
+denaturations were performed on a Jasco J-720 spectrometer with a heating 21. Bonvin, A. M. J. J. & Brunger, A. T. Conformational variability of solution
+ nucelar magnetic resonance structures. J. Mol. Biol. 250, 80–-93 (1995).
+rate of 60–80 8C per hour and a protein concentration generally ,10–20 mM.
+ 22. Bonvin, A. M. J. J. & Brunger, A. T. Do NOE distances contain enough
+Kinetic experiments were performed on a DIA-RT T-jump (DiaLog) or a TJ-64 information to assess the relative populations of multi-conformer structures?
+T-jump (Hi-Tech) electrical-discharge temperature-jump instrument. Protein J. Biomol. NMR 7, 72–-76 (1996).
+concentrations were 15–300 mM in acetate or HEPES4. 23. Fushman, D., Tjandra, N. & Cowburn, D. Direct measurement of N-15 chemical
+ shift anisotropy in solution. J. Am. Chem. Soc. 120, 10947–-10952 (1998).
+Received 11 March; accepted 19 July 2005. 24. Rios, M. A. D. & Plaxco, K. W. Apparent Debye-Huckel electrostatic effects in
+ the folding of a simple, single domain protein. Biochemistry 44, 1243–-1250
+1. Krantz, B. A., Mayne, L., Rumbley, J., Englander, S. W. & Sosnick, T. R. Fast and (2005).
+ slow intermediate accumulation and the initial barrier mechanism in protein
+ folding. J. Mol. Biol. 324, 359–-371 (2002).
+ Supplementary Information is linked to the online version of the paper at
+2. Yang, W. Y. & Gruebele, M. Folding at the speed limit. Nature 423, 193–-197
+ www.nature.com/nature.
+ (2003).
+3. Clarke, N. D., Kissinger, C. R., Desjarlais, J., Gilliland, G. L. & Pabo, C. O. Acknowledgements T.L.R. was supported by a Trinity College Internal Graduate
+ Structural studies of the engrailed homeodomain. Protein Sci. 3, 1779–-1787 Studentship, and J.S.M. by a Gates Cambridge Scholarship. We would like to
+ (1994). thank T. J. Rutherford and L. Kowalik for help with NMR, and J. M. Perez
+4. Mayor, U. et al. The complete folding pathway of a protein from nanoseconds Canadillas for help with protein expression.
+ to microseconds. Nature 421, 863–-867 (2003).
+5. Mayor, U., Grossmann, J. G., Foster, N. W., Freund, S. M. & Fersht, A. R. The Author Contributions T.L.R. was responsible for the major experimental work
+ denatured state of Engrailed Homeodomain under denaturing and native and planning of this study, with further contributions from J.S.M., U.M. and
+ conditions. J. Mol. Biol. 333, 977–-991 (2003). S.M.V.F. A.R.F. wrote the paper with T.L.R. and performed data analysis.
+6. Dill, K. A. & Shortle, D. Denatured states of proteins. Annu. Rev. Biochem. 60,
+ 795–-825 (1991). Author Information Reprints and permissions information is available at
+7. Oliveberg, M. & Fersht, A. R. Thermodynamics of transient conformations in npg.nature.com/reprintsandpermissions. The authors declare no competing
+ the folding pathway of barnase: Reorganization of the folding intermediate at financial interests. Correspondence and requests for materials should be
+ low pH. Biochemistry 35, 2738–-2749 (1996). addressed to A.R.F. (arf25@cam.ac.uk).
+1056
+ © 2005 Nature Publishing Group
+=== Página 5 ===
