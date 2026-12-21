@@ -33,7 +33,7 @@ Profesor: **Antonio J. Díaz Quintana**. Diapositivas del curso (cada PDF lleva 
 
 Los temas **12–15 son el bloque de ácidos nucleicos (3 puntos)**. Tienen poco texto y casi todo son figuras: para explicar algo hay que abrir la página del PDF.
 
-⚠️ Falta el **Tema 11** (o la numeración salta del 10 al 12): pregúntaselo a Javier.
+No existe Tema 11: la numeración salta del 10 al 12 (confirmado por Javier).
 
 Pendiente de recibir: **ejercicios resueltos de examen**, **apuntes de técnicas** y **preguntas de ácidos nucleicos**.
 
