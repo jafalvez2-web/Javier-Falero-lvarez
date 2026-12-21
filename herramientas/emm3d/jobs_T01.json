@@ -1,0 +1,745 @@
+[
+ {
+  "name": "t_mb",
+  "pdb": "../pdb/1A6M.pdb",
+  "chains": [
+   "A"
+  ],
+  "orient": "pca",
+  "hetero": true
+ },
+ {
+  "name": "t_b562",
+  "pdb": "../pdb/256B.pdb",
+  "chains": [
+   "A"
+  ],
+  "orient": "helix_side",
+  "hetero": true
+ },
+ {
+  "name": "t_cc",
+  "pdb": "../pdb/2ZTA.pdb",
+  "chains": [
+   "A",
+   "B"
+  ],
+  "orient": "helix_side",
+  "mode": "chain"
+ },
+ {
+  "name": "t_br",
+  "pdb": "../pdb/1C3W.pdb",
+  "chains": [
+   "A"
+  ],
+  "orient": "helix_side"
+ },
+ {
+  "name": "t_tim_top",
+  "pdb": "../pdb/7TIM.pdb",
+  "chains": [
+   "A"
+  ],
+  "orient": "barrel"
+ },
+ {
+  "name": "t_tim_side",
+  "pdb": "../pdb/7TIM.pdb",
+  "chains": [
+   "A"
+  ],
+  "orient": "barrel_side"
+ },
+ {
+  "name": "t_tim_rb",
+  "pdb": "../pdb/7TIM.pdb",
+  "chains": [
+   "A"
+  ],
+  "orient": "barrel",
+  "mode": "rainbow"
+ },
+ {
+  "name": "t_ldh",
+  "pdb": "../pdb/1PZG.pdb",
+  "chains": [
+   "A"
+  ],
+  "res": [
+   20,
+   165
+  ],
+  "orient": "sheet"
+ },
+ {
+  "name": "t_flav",
+  "pdb": "../pdb/1FLV.pdb",
+  "chains": [
+   "A"
+  ],
+  "orient": "sheet",
+  "hetero": true
+ },
+ {
+  "name": "t_lrr",
+  "pdb": "../pdb/1A4Y.pdb",
+  "chains": [
+   "A"
+  ],
+  "orient": "pca"
+ },
+ {
+  "name": "t_gfp",
+  "pdb": "../pdb/1EMA.pdb",
+  "chains": [
+   "A"
+  ],
+  "orient": "barrel_side"
+ },
+ {
+  "name": "t_gfp_top",
+  "pdb": "../pdb/1EMA.pdb",
+  "chains": [
+   "A"
+  ],
+  "orient": "barrel"
+ },
+ {
+  "name": "t_stp",
+  "pdb": "../pdb/1STP.pdb",
+  "chains": [
+   "A"
+  ],
+  "orient": "barrel",
+  "hetero": true
+ },
+ {
+  "name": "t_rbp",
+  "pdb": "../pdb/1RBP.pdb",
+  "chains": [
+   "A"
+  ],
+  "orient": "barrel_side",
+  "hetero": true
+ },
+ {
+  "name": "t_neu",
+  "pdb": "../pdb/1EUR.pdb",
+  "chains": [
+   "A"
+  ],
+  "orient": "propeller"
+ },
+ {
+  "name": "t_cry",
+  "pdb": "../pdb/1ELP.pdb",
+  "chains": [
+   "A"
+  ],
+  "orient": "pca"
+ },
+ {
+  "name": "t_ig",
+  "pdb": "../pdb/1REI.pdb",
+  "chains": [
+   "A"
+  ],
+  "orient": "sheet"
+ },
+ {
+  "name": "t_cona",
+  "pdb": "../pdb/3CNA.pdb",
+  "chains": [
+   "A"
+  ],
+  "orient": "sheet"
+ },
+ {
+  "name": "t_tnf",
+  "pdb": "../pdb/1TNF.pdb",
+  "chains": [
+   "A"
+  ],
+  "orient": "sheet"
+ },
+ {
+  "name": "t_tnf_rb",
+  "pdb": "../pdb/1TNF.pdb",
+  "chains": [
+   "A"
+  ],
+  "orient": "sheet",
+  "mode": "rainbow"
+ },
+ {
+  "name": "t_tnf3",
+  "pdb": "../pdb/1TNF.pdb",
+  "chains": [
+   "A",
+   "B",
+   "C"
+  ],
+  "orient": "pca",
+  "mode": "chain"
+ },
+ {
+  "name": "t_pel",
+  "pdb": "../pdb/1AIR.pdb",
+  "chains": [
+   "A"
+  ],
+  "orient": "pca_v"
+ },
+ {
+  "name": "t_porin",
+  "pdb": "../pdb/2OMF.pdb",
+  "chains": [
+   "A"
+  ],
+  "orient": "barrel_side"
+ },
+ {
+  "name": "t_lyz",
+  "pdb": "../pdb/1LYZ.pdb",
+  "chains": [
+   "A"
+  ],
+  "orient": "pca"
+ },
+ {
+  "name": "t_ubq",
+  "pdb": "../pdb/1UBQ.pdb",
+  "chains": [
+   "A"
+  ],
+  "orient": "pca"
+ },
+ {
+  "name": "t_il8",
+  "pdb": "../pdb/3IL8.pdb",
+  "chains": [
+   "A"
+  ],
+  "orient": "pca"
+ },
+ {
+  "name": "t_crn",
+  "pdb": "../pdb/1CRN.pdb",
+  "chains": [
+   "A"
+  ],
+  "orient": "pca",
+  "sticks": {
+   "resn": "CYS"
+  }
+ },
+ {
+  "name": "t_bpti",
+  "pdb": "../pdb/5PTI.pdb",
+  "chains": [
+   "A"
+  ],
+  "orient": "pca",
+  "sticks": {
+   "resn": "CYS"
+  }
+ },
+ {
+  "name": "t_bgt",
+  "pdb": "../pdb/1HC9.pdb",
+  "chains": [
+   "A"
+  ],
+  "orient": "pca",
+  "sticks": {
+   "resn": "CYS"
+  }
+ },
+ {
+  "name": "t_col",
+  "pdb": "../pdb/1BKV.pdb",
+  "chains": [
+   "A",
+   "B",
+   "C"
+  ],
+  "orient": "pca_v",
+  "mode": "chain"
+ },
+ {
+  "name": "t_plc",
+  "pdb": "../pdb/1PLC.pdb",
+  "chains": [
+   "A"
+  ],
+  "orient": "sheet",
+  "ions": [
+   "CU"
+  ]
+ },
+ {
+  "name": "t_plc_rb",
+  "pdb": "../pdb/1PLC.pdb",
+  "chains": [
+   "A"
+  ],
+  "orient": "sheet",
+  "mode": "rainbow",
+  "ions": [
+   "CU"
+  ]
+ },
+ {
+  "name": "t_cert",
+  "pdb": "../pdb/2RSG.pdb",
+  "chains": [
+   "A"
+  ],
+  "orient": "sheet"
+ },
+ {
+  "name": "t_2hau",
+  "pdb": "../pdb/2HAU.pdb",
+  "chains": [
+   "A"
+  ],
+  "orient": "pca"
+ },
+ {
+  "name": "t_2hau_dom",
+  "pdb": "../pdb/2HAU.pdb",
+  "chains": [
+   "A"
+  ],
+  "orient": "pca",
+  "mode": "domains",
+  "domains": [
+   [
+    1,
+    93,
+    "#f2c27a"
+   ],
+   [
+    94,
+    246,
+    "#e07a7a"
+   ],
+   [
+    247,
+    315,
+    "#f2c27a"
+   ],
+   [
+    316,
+    338,
+    "#888888"
+   ],
+   [
+    339,
+    425,
+    "#a98be0"
+   ],
+   [
+    426,
+    572,
+    "#2bb0a8"
+   ],
+   [
+    573,
+    679,
+    "#a98be0"
+   ]
+  ],
+  "sticks": {
+   "resn": "TRP"
+  }
+ },
+ {
+  "name": "m_bab",
+  "pdb": "../pdb/1FLV.pdb",
+  "chains": [
+   "A"
+  ],
+  "res": [
+   1,
+   40
+  ],
+  "orient": "sheet"
+ },
+ {
+  "name": "m_hairpin",
+  "pdb": "../pdb/1UBQ.pdb",
+  "chains": [
+   "A"
+  ],
+  "res": [
+   1,
+   17
+  ],
+  "orient": "sheet"
+ },
+ {
+  "name": "p_ubq",
+  "pdb": "../pdb/1UBQ.pdb",
+  "chains": [
+   "A"
+  ],
+  "res": [
+   1,
+   8
+  ],
+  "orient": "pca",
+  "mode": "sticks",
+  "ntlabel": true
+ },
+ {
+  "name": "p_crn",
+  "pdb": "../pdb/1CRN.pdb",
+  "chains": [
+   "A"
+  ],
+  "res": [
+   12,
+   19
+  ],
+  "orient": "pca",
+  "mode": "sticks",
+  "ntlabel": true
+ },
+ {
+  "name": "p_bpti",
+  "pdb": "../pdb/5PTI.pdb",
+  "chains": [
+   "A"
+  ],
+  "res": [
+   1,
+   8
+  ],
+  "orient": "pca",
+  "mode": "sticks",
+  "ntlabel": true
+ },
+ {
+  "name": "p_mb",
+  "pdb": "../pdb/1A6M.pdb",
+  "chains": [
+   "A"
+  ],
+  "res": [
+   7,
+   14
+  ],
+  "orient": "pca",
+  "mode": "sticks",
+  "ntlabel": true
+ },
+ {
+  "name": "t_neu_rb",
+  "pdb": "../pdb/1EUR.pdb",
+  "chains": [
+   "A"
+  ],
+  "orient": "propeller",
+  "mode": "rainbow"
+ },
+ {
+  "name": "t_lrr_rb",
+  "pdb": "../pdb/1A4Y.pdb",
+  "chains": [
+   "A"
+  ],
+  "orient": "pca",
+  "mode": "rainbow"
+ },
+ {
+  "name": "t_pel_top",
+  "pdb": "../pdb/1AIR.pdb",
+  "chains": [
+   "A"
+  ],
+  "orient": "pca_v",
+  "rot": [
+   [
+    "x",
+    90
+   ]
+  ]
+ },
+ {
+  "name": "e01",
+  "pdb": "../pdb/7TIM.pdb",
+  "chains": [
+   "B"
+  ],
+  "orient": "barrel",
+  "rot": [
+   [
+    "z",
+    100
+   ],
+   [
+    "x",
+    15
+   ]
+  ]
+ },
+ {
+  "name": "e02",
+  "pdb": "../pdb/1RBP.pdb",
+  "chains": [
+   "A"
+  ],
+  "orient": "barrel_side"
+ },
+ {
+  "name": "e03",
+  "pdb": "../pdb/4HHB.pdb",
+  "chains": [
+   "A"
+  ],
+  "orient": "pca"
+ },
+ {
+  "name": "e04",
+  "pdb": "../pdb/3CNA.pdb",
+  "chains": [
+   "A"
+  ],
+  "orient": "sheet",
+  "rot": [
+   [
+    "y",
+    90
+   ]
+  ]
+ },
+ {
+  "name": "e05",
+  "pdb": "../pdb/1GP2.pdb",
+  "chains": [
+   "B"
+  ],
+  "orient": "propeller"
+ },
+ {
+  "name": "e06",
+  "pdb": "../pdb/1AIR.pdb",
+  "chains": [
+   "A"
+  ],
+  "orient": "pca_v"
+ },
+ {
+  "name": "e07",
+  "pdb": "../pdb/1FLV.pdb",
+  "chains": [
+   "A"
+  ],
+  "orient": "sheet"
+ },
+ {
+  "name": "e08",
+  "pdb": "../pdb/1REI.pdb",
+  "chains": [
+   "A"
+  ],
+  "orient": "sheet"
+ },
+ {
+  "name": "e09",
+  "pdb": "../pdb/1UBQ.pdb",
+  "chains": [
+   "A"
+  ],
+  "orient": "pca"
+ },
+ {
+  "name": "e10",
+  "pdb": "../pdb/5PTI.pdb",
+  "chains": [
+   "A"
+  ],
+  "orient": "pca",
+  "sticks": {
+   "resn": "CYS"
+  }
+ },
+ {
+  "name": "e11",
+  "pdb": "../pdb/2OMF.pdb",
+  "chains": [
+   "A"
+  ],
+  "orient": "barrel_side"
+ },
+ {
+  "name": "e12",
+  "pdb": "../pdb/256B.pdb",
+  "chains": [
+   "A"
+  ],
+  "orient": "helix_side"
+ },
+ {
+  "name": "e13",
+  "pdb": "../pdb/1EMA.pdb",
+  "chains": [
+   "A"
+  ],
+  "orient": "barrel_side"
+ },
+ {
+  "name": "e14",
+  "pdb": "../pdb/1PLC.pdb",
+  "chains": [
+   "A"
+  ],
+  "orient": "sheet",
+  "ions": [
+   "CU"
+  ]
+ },
+ {
+  "name": "e15",
+  "pdb": "../pdb/1C3W.pdb",
+  "chains": [
+   "A"
+  ],
+  "orient": "helix_side"
+ },
+ {
+  "name": "e16",
+  "pdb": "../pdb/3IL8.pdb",
+  "chains": [
+   "A"
+  ],
+  "orient": "pca"
+ },
+ {
+  "name": "c_cert",
+  "pdb": "../pdb/2RSG.pdb",
+  "chains": [
+   "A"
+  ],
+  "orient": "sheet"
+ },
+ {
+  "name": "c_cert_rb",
+  "pdb": "../pdb/2RSG.pdb",
+  "chains": [
+   "A"
+  ],
+  "orient": "sheet",
+  "mode": "rainbow"
+ },
+ {
+  "name": "c_tnf3",
+  "pdb": "../pdb/1TNF.pdb",
+  "chains": [
+   "A",
+   "B",
+   "C"
+  ],
+  "orient": "pca",
+  "mode": "chain"
+ },
+ {
+  "name": "c_hb",
+  "pdb": "../pdb/4HHB.pdb",
+  "chains": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "orient": "pca",
+  "mode": "chain",
+  "hetero": true
+ },
+ {
+  "name": "a1",
+  "pdb": "../pdb/1UBQ.pdb",
+  "chains": [
+   "A"
+  ],
+  "res": [
+   1,
+   8
+  ],
+  "orient": "pca",
+  "mode": "sticks",
+  "ntlabel": true
+ },
+ {
+  "name": "a2",
+  "pdb": "../pdb/1EMA.pdb",
+  "chains": [
+   "A"
+  ],
+  "res": [
+   92,
+   99
+  ],
+  "orient": "pca",
+  "mode": "sticks",
+  "ntlabel": true
+ },
+ {
+  "name": "a3",
+  "pdb": "../pdb/1TNF.pdb",
+  "chains": [
+   "A"
+  ],
+  "res": [
+   112,
+   119
+  ],
+  "orient": "pca",
+  "mode": "sticks",
+  "ntlabel": true
+ },
+ {
+  "name": "a4",
+  "pdb": "../pdb/3CNA.pdb",
+  "chains": [
+   "A"
+  ],
+  "res": [
+   49,
+   56
+  ],
+  "orient": "pca",
+  "mode": "sticks",
+  "ntlabel": true
+ },
+ {
+  "name": "a5",
+  "pdb": "../pdb/1EMA.pdb",
+  "chains": [
+   "A"
+  ],
+  "res": [
+   41,
+   48
+  ],
+  "orient": "pca",
+  "mode": "sticks",
+  "ntlabel": true
+ },
+ {
+  "name": "a6",
+  "pdb": "../pdb/1EMA.pdb",
+  "chains": [
+   "A"
+  ],
+  "res": [
+   176,
+   183
+  ],
+  "orient": "pca",
+  "mode": "sticks",
+  "ntlabel": true
+ }
+]

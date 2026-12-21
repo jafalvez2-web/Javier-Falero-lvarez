@@ -35,6 +35,13 @@ Los temas **12–15 son el bloque de ácidos nucleicos (3 puntos)**. Tienen poco
 
 No existe Tema 11: la numeración salta del 10 al 12 (confirmado por Javier).
 
+## Apuntes en PDF (un documento por tema)
+
+Sistema que pidió Javier: **un PDF por tema** con la teoría explicada desde cero, con ejemplos y gráficos (diapositivas del profesor e imágenes 3D de proteínas reales del PDB), después **los ejercicios de examen resueltos** y al final **ejercicios propuestos con sus soluciones**.
+
+- `apuntes/Tema01_Proteinas_estructura.pdf`: Tema 1 (49 páginas).
+- Se monta con `python herramientas/build_emm.py herramientas/fuentes_md/emm/TNN_….md macromoleculas/apuntes/TemaNN_….pdf` (mismo estilo verde/morado que los de Química). Imágenes en `herramientas/img/emmNN/` (JPEG); las 3D se generan con `herramientas/emm3d/`.
+
 ## Exámenes y material de compañeros
 
 - `examenes/INDICE_EXAMENES.md`: **todas las preguntas de examen** (Ene 2026, Ene 2025, Dic 2019 y 3 sin fecha), el formato real del examen y el **recuento por técnica**. Prioridades: RMN > dinámica molecular > ITC > fluorescencia y CD.
