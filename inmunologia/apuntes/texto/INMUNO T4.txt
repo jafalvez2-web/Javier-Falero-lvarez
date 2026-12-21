@@ -1,0 +1,667 @@
+TEMA 4 : INM. INNATA : FAGOCITOS
+
+1.FUNCIONES FAGOCITOS E INFECCIÓN
+
+El macrófago fagocita los patógenos y los destruye en el fagosoma y el fagolisosoma.
+Además de su función microbicida, presenta antígenos.
+
+El neutrófilo también es fagocítico y tiene mecanismos bactericidas.
+
+La célula dendrítica inmadura capta el patógeno, madura y migra. Con el receptor
+CCR7, cuyos ligandos son CCL19 y CCL21, va al ganglio linfático; con el CCR9 va a la
+mucosa intestinal. La célula dendrítica procesa el antígeno y lo presenta a los linfocitos
+T CD4 mediante el HLA de clase II y a los linfocitos T CD8 mediante el HLA de clase I.
+
+
+
+
+Infección
+
+Pensad en un microbio que entra por una herida. Primero tiene que adherirse al epitelio,
+y ahí ya le frenan la flora normal (la microbiota), los factores químicos de la piel y los
+fagocitos. Si consigue atravesar el epitelio (infección local),este produce péptidos
+antimicrobianos como "primera línea de defensa", y además actúan los fagocitos y el
+complemento. También pueden activarse los linfocitos T γδ intraepiteliales
+
+Si la infección avanza por el tejido, entran el complemento, las citoquinas y
+quimioquinas, los fagocitos, las NK y la activación de los macrófagos.      🎙️ Aumenta la
+permeabilidad de los vasos, y las células dendríticas emigran por la linfa al ganglio,
+donde inician la inmunidad adaptativa. La coagulación de la sangre también ayuda,
+porque limita la diseminación de la infección. Por último, ya en la fase adaptativa, la
+infección se elimina con anticuerpos específicos, macrófagos activados por los
+linfocitos T y linfocitos T citotóxicos, que vuelven del ganglio al foco.
+
+
+
+
+1
+2.MONOCITOS Y CÉLULAS DENDRÍTICAS
+
+En humanos hay tres tipos de monocitos, que se distinguen por el CD14 y el CD16. Los
+clásicos tienen mucho CD14 y nada de CD16, y expresan el receptor de quimioquinas
+CCR2, los intermedios son CD14 alto y CD16 positivo; los no clásicos son CD14 bajo y
+CD16 alto.
+
+Midiendo el CD14 y el CD16 se puede saber el estado de los monocitos de una persona y
+compararlo entre sanos y enfermos
+
+
+
+
+Célula dendrítica
+
+La célula dendrítica es el puente entre la inmunidad innata y la adaptativa: se activa
+en la fase innata, migra al ganglio y presenta el antígeno a los linfocitos T. También puede
+dejar el antígeno disponible para los linfocitos B en los órganos linfoides.
+
+Las células dendríticas, los neutrófilos y los monocitos expresan PRR (como los TLR) que
+reconocen PAMP y DAMP (señales de daño propio). Las dendríticas tienen los TLR3, 7, 8 y
+9, que reconocen ácidos nucleicos víricos. Capturan el antígeno por fagocitosis y
+endocitosis (micropinocitosis y macropinocitosis).
+
+
+
+
+2
+3.RECONOCIMIENTO EN LA INM.INNATA : PRR
+
+A diferencia de la respuesta adaptativa, que reconoce una molécula concreta, los PRR
+reconocen estructuras compartidas por clases de microbios (grampositivas,
+gramnegativas, hongos…). O sea, reconoce grupos de patógenos, no uno concreto
+
+
+
+
+Características PRR
+
+La especificidad de los PRR es frente a estructuras compartidas por clases de
+microbios (PAMP).
+
+Los PRR están codificados en la línea germinal y por eso tienen una diversidad limitada,
+a diferencia del TCR y el BCR, que tienen una diversidad muy alta.
+
+Los PRR tienen distribución no clonal: son idénticos en todas las células de la misma
+línea (por ejemplo, el TLR4 es igual en células dendríticas, linfocitos B y macrófagos). En
+cambio, el TCR es diferente en cada linfocito T (distribución clonal).
+
+
+
+
+3
+4.PAMP, DAMP Y TIPOS DE PRR
+
+Los PRR asociados a células son los TLR (en la membrana plasmática y en los
+endosomas), los NLR y los RLR (citosólicos), los CLR (receptores de lectina de tipo C, de
+membrana, que reconocen azúcares como la manosa), los receptores de péptidos
+formilados y los receptores scavenger o "basurero" (como el CD36).
+
+Los PRR solubles circulan por el plasma: el complemento, las ficolinas, las colectinas
+(como la lectina de unión a manosa) y la proteína C reactiva (PCR).
+
+Cada familia de PRR reconoce un tipo de molécula microbiana distinto
+
+
+
+
+Principales PAMP y DAMP
+
+PAMP de ácidos nucleicos: ARN monocatenario y bicatenario de virus, y secuencias CpG
+(ADN) de virus y bacterias.
+
+PAMP proteicos: la pilina y la flagelina de las bacterias (la flagelina la reconoce el TLR5).
+
+PAMP lipídicos de la pared: el LPS de las bacterias gramnegativas y el ácido lipoteicoico
+de las grampositivas.
+
+PAMP glucídicos: el manano de hongos y bacterias, y los glucanos de los hongos.
+
+Los DAMP (patrones moleculares asociados a lesión) son las proteínas inducidas por
+estrés (HSP), los cristales de urato monosódico y las proteínas nucleares como la
+HMGB1.
+
+
+
+
+4
+Tipos de PRR
+
+Funcionalmente, los PRR se dividen en cuatro clases: los asociados a células, los
+endocíticos (los que, además de reconocer, ayudan a meter el microbio dentro de la
+célula), los citosólicos y los secretados (solubles).
+
+En la superficie celular están los TLR (reconocen lípidos de la pared bacteriana), los CLR
+(reconocen polisacáridos de hongos) y los receptores scavenger. En los endosomas hay
+TLR que reconocen el ADN y ARN víricos.
+
+Y en el citosol están los NLR, que detectan componentes de la pared bacteriana, los RLR,
+que detectan ARN vírico, y los CDS, que detectan ADN microbiano.
+
+
+
+
+5
+5.RECEPTORES TLR
+
+Los TLR (receptores tipo Toll) se identificaron por su homología con Toll, una molécula de
+Drosophila relacionada con la activación de respuestas antimicrobianas (inflamación e
+IL-1β). Son glucoproteínas integrales de membrana de tipo 1 que reconocen patrones
+moleculares conservados.
+
+Se expresan en muchísimos tipos de células: linfocitos B, células epiteliales de las
+mucosas, células endoteliales, neutrófilos, monocitos y macrófagos y células
+dendríticas
+
+
+
+
+Estructura
+
+Un TLR tiene dos partes. Por fuera de la célula está el dominio exterior, con forma de
+herradura, formado por repeticiones ricas en leucina con zonas ricas en cisteína en los
+extremos. Es la parte variable que determina qué ligando reconoce cada TLR.
+
+El dominio intracelular TIR (Toll/IL-1 receptor) es esencial para la señalización: tiene tres
+regiones conservadas (cajas) que interaccionan con proteínas adaptadoras y activan
+las vías de señalización.
+
+
+
+
+6
+Localización y dímeros de los TLR
+
+Los TLR de superficie son el TLR1, 2, 4, 5 y 6, y los TLR intracelulares (en las membranas
+de endosomas y retículo endoplásmico) son el TLR3, 7, 8 y 9. El TLR3 reconoce ARN
+bicatenario vírico, el TLR7 y el TLR8, ARN monocatenario vírico, y el TLR9, ADN
+bacteriano.
+
+El TLR1/TLR2 reconoce componentes de bacterias y parásitos; el TLR2/TLR6, de bacterias
+grampositivas y hongos; el TLR4, el LPS de las gramnegativas; y el TLR5, la flagelina de
+las bacterias con flagelo.
+
+El emparejamiento de los TLR es fundamental para reconocer el ligando y señalizar:
+homodímeros (TLR4), heterodímeros (TLR1, 2 y 6) y monómeros (TLR3, 7, 8 y 9).
+
+
+
+
+Ligandos de los TLR
+
+El TLR2 (con el TLR1 o el TLR6) reconoce peptidoglucano, lipoproteínas y zimosán; el
+TLR4, el LPS, el ácido lipoteicoico y la proteína F del virus respiratorio sincitial; el TLR3,
+el ARN bicatenario; el TLR5, la flagelina; y el TLR9, el ADN CpG no metilado. Para
+reconocer el LPS, el TLR4 necesita las proteínas accesorias CD14 y MD-2. Al unirse el
+ligando, el TLR recluta el adaptador MyD88, que activa el factor de transcripción NF-κB. El
+NF-κB se trasloca al núcleo e induce la producción de citoquinas proinflamatorias. Algo
+parecido pasa dentro de la célula con el NOD2, reconoce el muramil dipéptido y también
+activa el NF-κB
+
+
+
+
+7
+Lo nuevo es que los TLR también reconocen moléculas propias cuando hay daño. Por
+ejemplo, el TLR2 y el TLR4 reconocen proteínas de estrés (HSP60, HSP70), ácido
+hialurónico (un componente del tejido conectivo que se rompe al dañarse) y la HMGB1.
+Los TLR7 y TLR8 reconocen ARN propio en inmunocomplejos (pegado a anticuerpos), y el
+TLR9, complejos de cromatina con anticuerpos IgG.
+
+
+
+
+6.OTROS PRR
+
+Receptores de lectina de tipo C (CLR)
+
+Los CLR (receptores de lectina de tipo C) reconocen carbohidratos: manosa, glucosa,
+N-acetilglucosamina y β-glucanos. Facilitan la captura y fagocitosis de los microbios, el
+procesamiento de antígenos y la producción de citoquinas que estimulan la respuesta
+adaptativa.
+
+Los CLR de membrana son el receptor de manosa (CD206), las dectinas (la dectina-1
+reconoce β-glucanos y la dectina-2, manosa), el DC-SIGN de las células dendríticas
+(manosa y fucosa) y la langerina (CD207) de las células de Langerhans.
+
+También existen formas solubles en la sangre y los líquidos extracelulares.
+
+
+
+
+8
+Receptores scavenger o basurero
+
+Son receptores de superficie.Los receptores scavenger (SR, receptores "basurero") los
+tienen los monocitos, los macrófagos y las células dendríticas. Hay muchas clases (de la
+A a la J). Reconocen lipoproteínas bacterianas, lípidos modificados (dañados),
+polirribonucleótidos (cadenas de ARN) y ADN microbiano.
+
+Reconocen y eliminan células envejecidas o apoptóticas, restos celulares, lípidos
+modificados y componentes microbianos, y contribuyen a la fagocitosis, la respuesta
+inflamatoria y la homeostasis tisular (mantener el tejido en orden).
+
+
+
+
+Receptores tipo NOD (NLR)
+
+Los NLR (receptores tipo NOD) son citosólicos y reconocen el peptidoglucano de la pared
+celular bacteriana. Se expresan sobre todo en las células epiteliales. En el intestino, en
+las células de Paneth, inducen la producción de defensinas (péptidos antimicrobianos).
+
+Se clasifican en subfamilias según el dominio de su extremo amino; los principales son el
+NOD1 y el NOD2.
+
+
+
+
+9
+Receptores tipo RIG (RLR)
+
+Los RLR (receptores tipo RIG) son citosólicos y reconocen el ARN vírico monocatenario o
+bicatenario. Su señalización activa los factores de transcripción IRF-3 e IRF-7 e induce
+interferones de tipo I (las sustancias antivíricas que frenan la multiplicación de los virus).
+
+Son helicasas: el RIG-1 y el MDA5 activan señales antivíricas, y el LGP2 actúa como
+inhibidor (represor).
+
+
+
+
+Sensores citosólicos de ADN (CDS)
+
+Los CDS (sensores citosólicos de ADN) detectan ADN bicatenario exógeno en el citosol. Su
+activación, a través de la proteína STING (estimulador de genes de interferón), induce
+interferones y citoquinas proinflamatorias.
+
+
+
+
+Receptores del macrófago
+
+El macrófago tiene muchos receptores para capturar a los microbios. Están el receptor
+de manosa, la dectina-1 (reconoce β-glucanos), los receptores scavenger (como el SR-A
+y el MARCO), los receptores de complemento (reconocen los microbios marcados con
+complemento) y los receptores de lípidos (como el CD36). Todos sirven para unirse a los
+microbios o a sus componentes y fagocitarlos. El macrófago activado expresa MHC de
+clase I y II, las moléculas B7 y CD40 y receptores de TNF. Además, fabrica sustancias para
+matar: óxido nítrico (NO) y superóxido (O₂⁻), una forma de oxígeno muy reactiva. Y libera
+TNF-α, una citoquina inflamatoria que, además, lo activa a sí mismo a través de su propio
+receptor.
+
+
+
+
+10
+PRR solubles
+
+Los mediadores solubles son PRR que circulan por la sangre y los líquidos. Son los
+anticuerpos naturales (que existen sin vacuna ni infección previa), componentes del
+complemento como el C1q, lectinas solubles como las ficolinas y la lectina de unión a
+manosa (MBL), las pentraxinas, como la proteína C reactiva (PCR) y el componente P
+del amiloide sérico (SAP), y la lisozima
+
+
+
+
+Complemento y anticuerpos en el reconocimiento
+
+Los anticuerpos unidos a un microbio o célula infectada permiten la ADCC, en la que las
+NK matan al virus, la activación del complemento y la opsonización, en la que se marca
+el virus para que el fagocito lo reconozca con sus receptores Fcy y C3b y lo fagocite.
+
+El sistema del complemento puede activarse mediante C1q, que se une a IgM pegada al
+antígeno del microbio, o bien mediante la lectina de unión a manosa (MBL) que se une a
+la manosa del microbio junto a MASP1 y MASP2.
+
+Como el complemento puede activarse directamente sobre el microbio o mediante
+anticuerpos, ocupa una posición intermedia entre la innata y adaptativa.
+
+
+
+
+11
+8.ENDOCITOSIS
+
+Los macrófagos y células dendríticas son las primeras células en llegar, reconocer y
+fagocitar al microbio. Son capaces de distinguir si es una parte del microbio (una toxina o
+algún componente) o si es el propio agente infeccioso, de esta manera modulan la
+intensidad y la respuesta inflamatoria.
+
+Hay tres tipos de endocitosis: pinocitosis (dinamina o actina), macropinocitosis y
+fagocitosis.
+
+
+
+
+Clasificación endocitosis
+
+La pinocitosis (bebida celular) es la captación de líquidos y sus solutos, mientras que la
+fagocitosis es la ingesta celular de gran tamaño.
+
+La pinocitosis puede ser dependiente de dinamina (GTPasa dinamina, que escinde la
+vesícula), que a su vez puede ser mediada por clatrina (proteína que recubre la vesícula) y
+la claveolar. También puede ser independiente de dinamina, dividiéndose en la no
+clatrina/alveolar, la mediada por balsas lipídicas y la macropinocitosis. Esta última es
+una pinocitosis con ondulaciones de la membrana (ruffing) que forma vesículas grandes,
+permitiendo la captación no selectiva de líquido, esta la usan algunos virus y bacterias
+para entrar en la célula. Participa en la inmunidad y en la captación de agentes
+terapéuticos.
+
+
+
+
+12
+Macropinocitosis vs fagocitosis
+
+La macropinocitosis y fagocitosis comparten la formación de vesículas, dependencia de
+actina, activación transitoria y la participación de numerosos factores reguladores.
+
+Pero la macropinocitosis se produce por ondulaciones de la membrana, es inespecífica
+e incorpora grandes cantidades de líquido extracelular y solutos.
+
+En cambio, la fagocitosis está inducida por partículas y depende de interacciones
+receptor-ligando a lo largo de toda la superficie de la partícula, por lo que es específica.
+Forma una copa fagocítica la membrana gracias a a cambios en el citoesqueleto de
+actina.
+
+
+
+
+Infección virus CD
+
+Normalmente, la CD inmadura capta al Ag, madura,migra al ganglio gracias a CCR7,
+presenta el Ag a los linf T y B y secreta citoquinas.
+
+Hay virus que limitan la respuesta de las CD mediante estos mecanismos:
+
+En la infiltración el virus disminuye la maduración, presentación de Ag y secreción de
+citoquinas, pero aumenta la migración para así infectar más células.
+
+En el ocultamiento, el virus reside en la CD latente (dormido) sin que se note
+
+En la eliminación el virus mata a la CD infectada, así no hay nadie que “avise” a los
+linfocitos
+
+
+
+
+13
+Pasos de la fagocitosis
+
+     ●​ el microbio se adhiere al fagocito;
+     ●​ el fagocito forma pseudópodos que engloban la partícula;
+     ●​ se forma el fagosoma, que se fusiona con un lisosoma y da lugar al fagolisosoma;
+     ●​ el microbio se mata y se digiere por las enzimas lisosomales (hidrolasas ácidas),
+        y queda un cuerpo residual;
+     ●​ el material indigerible se elimina por exocitosis.
+
+
+
+
+Linfocitos B endocitosis mediada por receptor
+
+Los linfocitos B también meten el antígeno dentro, pero de una forma muy específica:
+con la endocitosis mediada por receptor. Su receptor (el BCR) se pega solo a su antígeno
+concreto. Ahí, la membrana se hunde formando una fosita recubierta de una proteína de
+cubierta (la clatrina), y se cierra en una vesícula recubierta que mete dentro el antígeno
+unido a su receptor. Esto lo hacen para presentarlo.. Al meter el antígeno, lo procesa y lo
+enseña a los linfocitos T CD4, que le devuelven la "ayuda" para fabricar buenos
+anticuerpos.
+
+
+
+
+14
+9.SEÑALIZACIÓN Y ACTIVACIÓN MACRÓFAGOS IMP
+
+La mayoría de los TLR señalizan a través del adaptador MyD88, que activa una cascada de
+señalización y los factores de transcripción NF-kB, CREB y AP-1 que inducen citoquinas
+proinflamatorias.
+
+El TLR3 y TLR4 endocitosis señalizan a través del adaptador TRIF, que activa el factor de
+transcripción IRF3. Los TLR endosomales (TLR7, TLR8 y TLR9) activan IRF7.
+
+IRF3 e IRF7 inducen interferones tipo I con acción antivírica.
+
+
+
+
+Activación de los macrófagos
+
+Un macrófago que ha fagocitado a un microbio , se puede activar más gracias a los
+linfocitos T CD4 TH1 . Este activa al macrófago mediante contacto directo mediante la unión
+CD40L-CD40, y mediante la secreción del interferón gamma (IFN-γ) que se une a su
+receptor en el macrófago. Este IFN-γ también los producen las NK.
+
+El macrófago activado mata mejor, ya que produce más ROS y NO y enzimas lisosomales,
+secreta citoquinas (IL-12 produce diferenciación TH1 y producen más IFN-γ) y
+quimioquinas atrayendo más leucocitos y producen inflamación, además expresa más B7
+y MHC amplificando la activación de los linfocitos T.
+
+
+
+
+15
+Macrófagos M1 y M2
+
+El tipo de activación del macrófago depende de las citoquinas del ambiente del tejido. La
+vía clásica (M1) se activa con ligandos TLR y con IFN-γ (Th1). Todo lo que hace M1 activado
+se acaba de comentar. Favorece la supresión tumoral
+
+En cambio, la vía alternativa (M2) se actica con IL-4 e IL-13 (TH2). El M2 produce IL-10 y
+TGF-β con efectos antiinflamatorios, reparación de tejidos y fibrosis. Favorece la
+progresión tumoral.
+
+Ambas vías se inhiben mutuamente.
+
+
+
+
+16
+cceptores basurero, receptores de C3b e integrina Mac-1 (microbios opsonizados con
+complemento) y receptores Fc de IgG (microbios opsonizados con anticuerpos).
+
+La membrana del fagocito se cierra alrededor del microbio, que queda en un
+fagosoma. El fagosoma se fusiona con un lisosoma y el fagocito se activa.
+
+En el fagolisosoma, el microbio muere por:
+
+          ○​ las ROS, producidas por la oxidasa del fagocito a partir del O₂;
+          ○​ el NO, producido por la iNOS a partir de la arginina (que pasa a citrulina);
+          ○​ las enzimas lisosómicas, como la elastasa y la catepsina G.
+
+
+
+
+Moléculas microbicidas
+
+Hay tres clases de moléculas microbicidas: las especies reactivas del oxígeno (ROS), el
+óxido nítrico (NO) y las enzimas proteolíticas.
+
+Las ROS las producen los macrófagos y neutrófilos activados a partir del oxígeno
+molecular. Son sustancias oxidantes muy reactivas que destruyen los microbios (y otras
+células). Su principal sistema generador es la oxidasa del fagocito, que se activa por el
+IFN-γ y las señales de los TLR.
+
+El NO lo producen los macrófagos activados mediante la óxido nítrico sintasa inducible
+(iNOS), que convierte la arginina en citrulina y libera NO. El NO se combina con el
+peróxido o el superóxido de la oxidasa del fagocito y forma peroxinitrito, muy reactivo y
+microbicida.
+
+Las enzimas proteolíticas las producen los neutrófilos y macrófagos activados en los
+fagolisosomas. En los neutrófilos, la principal es la elastasa (proteasa de serina de
+amplio espectro); también está la catepsina G.
+
+
+
+
+17
+11.FUNCIONES CÉLULAS FAGOCÍTICAS
+
+Reconoce al microbio con sus PRR, lo fagocita , aunque también lo puede introducir
+mediante macro o micropinocitosis. Lo destruye presenta sus antígenos a los linfocitos
+T mediante HLA.
+
+Además, cuando se activa expresa moléculas coestimuladoras como B7 que son muy
+importantes para la sinapsis inmunológica con los linfocitos T. También produce
+citoquinas y receptores de quimioquinas que le permiten migrar a los tejidos.
+
+
+
+
+Fagocitos en la inflamación y a lo largo del tiempo
+
+En la inflamación, los neutrófilos son los primeros en llegar (primer día) y combaten las
+bacterias.
+
+Después llegan los monocitos que se transforman en macrófagos. Los que se activan por
+la vía clásica M1 producen NO mediante la enzima NOS2 (iNOS) y matan microbios
+aunque dañan el tejido. Los activados por la vía alternativa M2 usan la arginasa para
+producir poliaminas y así reparar el tejido, por lo que predominan en la fase de
+reparación tisular (días 2-3). A su vez, las CD migran a los ganglios linfáticos para activar
+la respuesta adaptativa.
+
+
+
+
+18
+Receptores de los fagocitos y sus funciones
+
+Los TLR activan la producción de citoquinas que causan inflamación y potencian la
+respuesta adaptativa.
+
+Los receptores IFN-γ (IFN-γ producido por NK y TH1) activa la oxidasa del fagocito
+produciendo ROS y la iNOS que produce NO para matar microbios.
+
+Los receptores del complemento y Fc de IgG permiten la fagocitosis de microbios
+opsonizados.
+
+Los receptores de citoquinas Th2 (IL-4, IL-13) inducen la producción de colágeno y
+factores angiogénicos, para la reparación tisular y la fibrosis.
+
+Los receptores CD300b, TIM4 y Mer reconocen la fosfatidilserina de las células
+apoptóticas y permiten su fagocitosis, lo que contribuye a la homeostasis tisular y la
+resolución de la inflamación.
+
+
+
+
+19
+Funciones de los macrófagos IMP
+
+El macrófago tiene siete funciones. Hace fagocitosis: se come y destruye los gérmenes.
+Secreta citoquinas y quimioquinas que inician la inflamación aguda. "Aguda" significa
+la fase inicial de una infección. Hace de basurero: se come las células muertas y los
+restos de tejido (los detritus). Y es una célula presentadora de antígeno (APC) para los
+linfocitos T.
+
+Las otras tres funciones tienen que ver con reparar. Hace reparación de tejidos,
+estimula la formación de vasos sanguíneos y estimula la síntesis de matriz
+extracelular, el "relleno" que hay entre las células. Estas tres son sobre todo cosa de los
+macrófagos M2 (bloque 3).
+
+
+
+
+Citoquinas secretadas por macrófagos IMP
+
+El TNF-α lo producen macrófagos, células dendríticas y otras células. Activa el endotelio
+vascular y aumenta la permeabilidad vascular (entrada de IgG, complemento y células a
+los tejidos) y el drenaje de líquido hacia los ganglios. Sistémicamente produce fiebre,
+movilización de metabolitos y shock.
+
+La IL-1 (formas IL-1α e IL-1β) la producen los fagocitos mononucleares activados, los
+neutrófilos y las células epiteliales y endoteliales. Activa el endotelio y los linfocitos,
+causa destrucción local del tejido y aumenta el acceso de células efectoras.
+Sistémicamente produce fiebre y producción de IL-6.
+
+La IL-6 la producen los fagocitos mononucleares, las células endoteliales y los
+fibroblastos en respuesta a PAMP. Activa los linfocitos y aumenta la producción de
+anticuerpos. Sistémicamente produce fiebre e induce las proteínas de fase aguda (como
+la PCR).
+
+La CXCL8 (antes llamada IL-8) es una quimioquina que recluta neutrófilos, basófilos y
+linfocitos T al sitio de la infección. La IL-12 activa las NK e induce la diferenciación de los
+T CD4 hacia Th1.
+
+
+
+20
+13. LA REACCIÓN INFLAMATORIA
+
+El reconocimiento de PAMP estimula la liberación de citoquinas y quimioquinas por los
+macrófagos, lo que inicia la respuesta inflamatoria local.
+
+Las citoquinas (TNF-α) inducen la activación endotelial: dilatación de los vasos de
+pequeño calibre y aumento de la expresión de moléculas de adhesión. Las quimioquinas
+atraen más células al foco.
+
+Los leucocitos se desplazan hacia la periferia del vaso y salen al tejido por extravasación.
+
+En los microvasos se produce coagulación de la sangre.
+
+
+
+
+Fases de la inflamación y sus signos
+
+La primera respuesta de la inmunidad innata frente a la infección y el daño tisular es la
+secreción de citocinas por las células del tejido, sobre todo macrófagos tisulares y
+células dendríticas, y también células endoteliales y epiteliales. Es fundamental para la
+respuesta inflamatoria aguda.
+
+Fases: las bacterias desencadenan la liberación de citocinas y quimiocinas por los
+macrófagos; la vasodilatación y el aumento de la permeabilidad vascular causan
+enrojecimiento, calor e hinchazón; y las células inflamatorias migran al tejido y
+liberan mediadores que causan dolor.
+
+Los signos locales de la inflamación son rubor, calor, dolor y pérdida de función. La
+respuesta sistémica es la respuesta de fase aguda (fiebre, por IL-1β e IL-6), que se da en
+los primeros días de la infección.
+
+
+
+
+21
+14. PÉPTIDOS ANTIMICROBIANOS
+
+Los péptidos antimicrobianos son péptidos catiónicos, no glicosilados y ricos en
+arginina, de estructura corta (15–45 aminoácidos). Ejemplos: defensinas y
+catelicidinas (LL-37).
+
+Los producen sobre todo las células epiteliales (como las células de Paneth) y los
+neutrófilos.
+
+Causan la lisis directa de los microorganismos, porque forman poros en su membrana y
+alteran su permeabilidad. Son activos frente a bacterias, hongos y virus. Tienen
+propiedades quimiotácticas y aplicaciones terapéuticas. Son un sistema primitivo de
+defensa, conservado en la evolución (plantas, insectos, anfibios y mamíferos).
+
+
+
+
+Mecanismos de acción y funciones
+
+Mecanismo de acción de los péptidos antimicrobianos:
+
+          1.​ Atracción electrostática entre el péptido catiónico y la membrana
+               aniónica del microorganismo.
+          2.​ Inserción del péptido en la membrana.
+          3.​ Permeabilización por formación de poros y lisis celular por choque
+               osmótico.
+
+Tipos de poro: poro en barril, poro en alfombra y poros por desprendimiento.
+
+Además de matar, las defensinas regulan la respuesta inflamatoria innata. Pueden
+inducir (o frenar) la liberación de citoquinas, activar el complemento, atraer células
+(quimiotaxis), hacer que los mastocitos liberen sus gránulos (degranulación), activar la
+respuesta humoral y celular, estimular a las células dendríticas y, en el laboratorio,
+regular canales de calcio y cloro. Algunas (HNP1 y HNP3) tienen además propiedades
+antivíricas y neutralizan toxinas, y se ha visto que amplían la respuesta de
+anticuerpos frente a tumores en modelos animales.
+
+
+
+
+22
+

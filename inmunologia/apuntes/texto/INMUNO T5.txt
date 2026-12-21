@@ -1,0 +1,508 @@
+TEMA 5 : INM. INNATA - NK Y RECEPTORES
+
+1.CÉLULAS NK
+
+Células NK son linfocitos de la inmunidad innata y se denominan células citolíticas para
+diferenciarlos de los linfocitos T CD8 citotóxicos Su diana son las células infectadas,
+estresadas o tumorales, no los patógenos sueltos (de estos se encargan los fagocitos y
+anticuerpos).
+
+Se usan en inmunoterapia contra el cáncer. CAR-T y CAR-NK son células modiﬁcadas
+genéticamente para expresar receptores contra los tumores. La ventaja de las CAR-NK es
+que pueden obtenerse de otros donantes, ya que no presentan el rechazo por HLA como
+los linfocitos T.
+
+
+
+
+Características
+
+Las NK parecen linfocitos grandes pero con numerosos gránulos. Liberan perforinas y
+granzimas por exocitosis, además de secretar TNF y IFN-y. Su fenotipo es CD56+, CD3- y
+CD16+ , ya que es una NK, no es un linfocito T/B y expresa receptor Fc. Se activa mediante
+citoquinas como IL-12, IL-15,IL-18 y IL-7 Reconoce células rodeadas de Ac.
+
+
+
+
+1
+2.LINFOCITOS DE RESPUESTA INNATA (ILC) IMP
+
+Las ILC son linfocitos de la inmunidad innata que no reordenan genes TCR ni BCR , por lo
+que no tienen un receptor especíﬁco, además tampoco son citotóxicas. Procede del
+precursor linfoide común (CLP), que comienza en el hígado fetal y pasa a la M.O en el
+adulto, su desarrollo lo dirigen factores de transcripción.
+
+El CLP origina el precursor de las NK (NKP) y también el precursor de las ILC (ILCP), que
+da tres tipos según las citoquinas que producen durante su activación
+
+ILC1 : activada por IL-12 e IL-18 y produce IFN-y
+
+ILC2 : activada por IL-25, IL-33, factores y produce IL-4,IL-5,IL-9 e IL-13
+
+ILC3: activada por IL-23 y produce IL-22 y IL-17
+
+
+
+
+Características
+
+Las señales que activan a las ILC1, ILC2 e ILC3 y sus funciones efectoras reﬂejan las de los
+linfocitos T.
+
+Tipo 1 (microbios intracelulares, virus y tumores; activación por IL-12, IL-15, IL-18): las NK
+equivalen a los T CD8 (CTL): producen granzimas, perforina e IFN-γ, son citotóxicas y
+activan macrófagos; las ILC1 equivalen a los Th1: producen IFN-γ y TNF-α y activan
+macrófagos (radicales de oxígeno).
+
+Tipo 2 (parásitos grandes, alérgenos, daño tisular, tejido adiposo; activación por IL-25,
+IL-33, TSLP): las ILC2 equivalen a los Th2. Producen IL-4, IL-5, IL-13 y anﬁrregulina, que
+inducen producción de moco, activación alternativa de macrófagos, reparación
+tisular, vasodilatación y termorregulación.
+
+Tipo 3 (bacterias y hongos extracelulares; activación por IL-1β e IL-23): las ILC3 equivalen a
+los Th17. Producen IL-17, IL-22, linfotoxina y GM-CSF, que favorecen la fagocitosis, los
+péptidos antimicrobianos y la supervivencia del epitelio.
+
+
+
+2
+3.NK EN DEFENSA CONTRA LOS VIRUS
+
+En la infección vírica, la inmunidad innata actúa primero, produce los interferones de
+tipo I (pico hacia el día 2) inducen un estado antivírico y las células NK (pico hacia el día
+3–4) matan las células infectadas. A partir del día 6 aparece la adaptativa. Los linfocitos
+T citotóxicos especíﬁcos del virus eliminan las células infectadas que quedan, y hacia el
+día 10 suben los anticuerpos, que neutralizan el virus y protegen frente a nuevas
+infecciones.
+
+Las células NK bloquean la infección y eliminan las células infectadas, y en general las
+células estresadas o dañadas.
+
+
+
+
+3
+4.RECEPTORES INMUNIDAD INNATA
+
+Los PRR reconocen PAMP de microorganismos y DAMP derivados de daño celular.
+
+Los TLR pueden ser de superﬁcie (TLR1, 2, 4, 5, 6) o endosomales (TLR3, 7, 8, 9).
+
+Otros PRR son los CLR (receptor de manosa CD206, dectina-1, dectina-2, DC-SIGN), los
+receptores scavenger, los NLR, los RLR y los sensores citosólicos de ADN.
+
+
+
+
+Receptores para microorganismos opsonizados
+
+Las opsoninas son moléculas (como la IgG y fragmentos del complemento) que recubren
+al microorganismo y facilitan su fagocitosis.
+
+Para reconocerlo, las células tienen dos tipos de receptores. Los receptores Fc, sobre todo
+los FcγR, se pegan a la región Fc (el "tronco") de la IgG. Los receptores del complemento
+(CR) se pegan a los fragmentos del complemento; son el CR1, el CR3 (que es la pareja
+CD11b/CD18) y el CR4 (CD11c/CD18). Los dos tipos de receptores favorecen la fagocitosis
+de los microbios recubiertos de anticuerpos o de complemento.
+
+
+
+
+Receptores células NK
+
+La actividad de las NK depende del balance entre señales activadoras e inhibidoras.
+
+Receptores activadores: NCR (NKp30, NKp44, NKp46), NKG2D, DNAM-1 (CD226),
+CD94/NKG2C y algunos KIR activadores.
+
+Receptores inhibidores: KIR inhibidores y CD94/NKG2A, que reconoce HLA-E.
+
+demás, la NK hace ADCC (citotoxicidad celular dependiente de anticuerpos): mata
+células recubiertas de IgG gracias a su CD16, también llamado FcγRIIIa.
+
+
+
+
+4
+5.FENOTIPO Y SUBPOBLACIONES NK
+
+Los PRR reconocen PAMP de microorganismos y DAMP derivados de daño celular.
+
+Los TLR pueden ser de superﬁcie (TLR1, 2, 4, 5, 6) o endosomales (TLR3, 7, 8, 9).
+
+Otros PRR son los CLR (receptor de manosa CD206, dectina-1, dectina-2, DC-SIGN), los
+receptores scavenger, los NLR, los RLR y los sensores citosólicos de ADN.
+
+
+
+
+Receptores para microorganismos opsonizados
+
+Las NK expresan sobre todo CD16 y CD56 y no expresan CD3 (ni CD19). Comparten
+muchos otros CD con los linfocitos T y B, y al activarse expresan CD69 y CD25. Marcadores
+diferenciales: los linfocitos B son CD19+, los linfocitos T son CD3+ y las NK son CD16+ y
+CD56+. Las tres tienen HLA de clase I. Y la proporción de subtipos cambia según el sitio: en
+los ganglios predominan las NK CD56 bright (mucho CD56), y en la sangre, las CD56 dim
+(poco CD56). Las vemos ahora.
+
+
+
+
+Maduración de las NK
+
+Las NK maduran desde CD56bright hasta CD56dim. Las CD56bright no expresan KIR ni
+CD16 y tienen poca perforina. Al madurar aumentan los KIR, el CD16 y la perforina, y las
+más maduras expresan CD57. Con la maduración disminuye el potencial proliferativo y
+aumenta la actividad citolítica.
+
+
+
+
+5
+Dos subpoblaciones de las NK
+
+Las NK son fenotípica y funcionalmente diversas. Hay dos subpoblaciones principales
+según la expresión de CD56 y CD16: CD56bright y CD56dim, con receptores de
+superﬁcie, funciones y localización diferentes.
+
+Las CD56bright predominan en los tejidos linfoides secundarios. Expresan poco o nada
+de CD16 y mucho CD94/NKG2A. Producen muchas citocinas inmunomoduladoras (como
+el IFN-γ) y tienen poca actividad citotóxica.
+
+Las CD56dim predominan en la sangre periférica. Expresan mucho CD16 y KIR, tienen
+una gran actividad citotóxica (ADCC y citotoxicidad natural) y producen pocas
+citocinas.
+
+
+
+
+Otras NK residentes en tejidos
+
+Hay células NK residentes en tejidos (hígado, útero, riñón, intestino) con fenotipo
+CD65bright y marcadores de residencia tisular como el CD49a y CD103.
+
+Las dNK (NK de la decidua, el revestimiento del útero durante el embarazo) tienen función
+reguladora y proangiogénica (forman vasos sanguíneos). Ayudan a remodelas los vasos
+del útero, permiten que la placenta se implante y favorecen la tolerancia materno-fetal.
+
+En infecciones aparecen otros tipos de NK: las NK adaptativas (NKG2C+) en la infección
+por citomegalovirus (CMV), y las NK CD56 negativas en la infección por VIH-1.
+
+
+
+
+6
+6.FUNCIONES BIOLÓGICAS DE LAS NK
+
+Las células sanas se convierten en células diana estresadas por daño en ADN,
+transformación tumoral o por una infección de un microbio dentro de la célula. La NK
+reconoce estas células estresadas directamente o a través de los anticuerpos unidos a
+ellas (con el CD16, la ADCC).
+
+La NK lisa la célula diana , eliminando las células estresadas, entonces los restos pueden
+ser captados por las células dendríticas para la presentación antigénica.
+
+Por otro lado, secreta citoquinas (IFN-y o IL-10) dependiendo del estímulo. Así mantiene
+una comunicación bidireccional , activando (IFN-y) o inhibiendo (IL-10) a las células
+dendríticas, linfocitos T y macrófagos.
+
+
+
+
+7.TIPOS DE RECEPTORES
+
+Entonces, los receptores de las NK se dividen en dos grandes grupos: los que no
+reconocen el MHC y los que sí lo reconocen.
+
+Los receptores de NK que no reconocen MHC son los NCR (NKp30, NKp44 y NKp46) y el
+CD16 (FcγRIIIA). Todos son activadores. Los NCR reconocen moléculas de células
+tumorales (como el B7-H6) y proteínas víricas. El otro receptor de este grupo es el CD16
+reconoce la IgG unida a una célula.
+
+Estos receptores pertenecen a la superfamilia de las inmunoglobulinas: su parte de
+fuera está hecha de uno o más dominios de tipo inmunoglobulina, como "bolitas"
+parecidas a las de los anticuerpos. Un detalle importante: atraviesan la membrana, pero
+casi no saben enviar señales por sí solos. Por eso se juntan con unas proteínas
+adaptadoras que sí señalizan (como la DAP12 o la cadena ζ del CD3).
+
+
+
+
+7
+Receptores que reconocen el MHC de clase I
+
+Los receptores de NK que reconocen MHC tienen como ligando las moléculas HLA de
+clase I. Hay dos familias. La superfamilia de las inmunoglobulinas incluye los KIR y los
+ILT. Los KIR-S (de short, cola corta) son activadores, y los KIR-L (de long, cola larga) son
+inhibidores.
+
+La otra familia son los receptores tipo lectina, los NKG2, que pueden ser activadores o
+inhibidores. Funcionan como una pareja de dos cadenas unidas: el CD94 con un NKG2, y
+por eso se escribe CD94/NKG2.
+
+El CD94/NKG2A es inhibidor y el CD94/NKG2C es activador. Los dos reconocen el HLA-E.
+
+Los receptores inhibidores reconocen moléculas MHC de clase I, que se expresan en la
+superﬁcie de las células sanas.
+
+El NKG2D es un receptor activador (familia de las lectinas de tipo C) que reconoce
+proteínas similares al MHC de clase I, como MIC-A y MIC-B, que aparecen en células
+infectadas, estresadas o tumorales. Se asocia a la subunidad señalizadora DAP10.
+
+Los NCR, los KIR activadores y el CD94/NKG2C se asocian a la DAP12.
+
+
+
+
+8
+ITAM e ITIM
+
+Cómo "sabe" la NK si un receptor le dice "mata" o "no mates"? Por lo que tiene dentro de
+la célula, en su cola citoplasmática o en la proteína adaptadora que lleva pegada. Allí hay
+unas secuencias pequeñas con el aminoácido tirosina, llamadas inmunotirosinas, y son
+de dos tipos. Los ITAM son motivos activadores (de "activación del inmunorreceptor
+basado en tirosina"): están en las adaptadoras DAP12, la cadena ζ y la cadena FcεRIγ, y
+encienden a la NK.
+
+Los ITIM son motivos inhibidores y están en la cola de los KIR inhibidores y del NKG2A.
+
+
+
+
+Estructura de los KIR
+
+En el nombre de los KIR, 2D o 3D indica el número de dominios de tipo inmunoglobulina
+(dos o tres). . La letra del ﬁnal dice cómo es su cola de dentro. La L cola larga) indica que
+tienen un ITIM y son inhibidores (como el KIR2DL y el KIR3DL). La S (cola corta) indica que
+son activadores (como el KIR2DS y el KIR3DS): tienen una carga positiva en la región
+transmembrana que les permite asociarse a la DAP12, que contiene ITAM.
+
+
+
+
+9
+8. RECEPTORES FC
+
+Los receptores Fc no son exclusivos de las NK: los tienen muchas células. Reconocen los
+inmunocomplejos, que son anticuerpos unidos a su antígeno. Y, como los receptores de
+las NK, hay receptores Fc activadores e inhibidores. Según la célula, al reconocer el
+inmunocomplejo hacen cosas distintas.Los mastocitos y basóﬁlos liberan sustancias
+vasoactivas (que abren los vasos) y quimioatrayentes. Los neutróﬁlos liberan
+quimioatrayentes y sustancias citotóxicas y hacen fagocitosis. Los monocitos y
+macrófagos producen el estallido oxidativo (fabrican de golpe especies reactivas de
+oxígeno,    Tema 4), citotoxicidad y mediadores proinﬂamatorios.
+
+En las células dendríticas, los receptores Fc modulan su activación, mejoran la
+presentación de antígenos a los linfocitos T y B y ayudan a regular la tolerancia
+periférica. En los linfocitos B, modulan su activación y ayudan a dar forma a su repertorio.
+Y en las células plasmáticas pueden inducir su apoptosis (muerte programada), lo que
+sirve como freno de la producción de anticuerpos.
+
+
+
+
+Familia de receptores Fc para la IgG
+
+Los FcγR son los receptores Fc de la IgG y se diferencian por su aﬁnidad y por la señal que
+inducen (activadora o inhibidora). El FcγRI (CD64) es activador, de alta aﬁnidad, y está en
+monocitos y macrófagos. El FcγRIIIA (CD16) es activador, de aﬁnidad media, y está en las
+NK (media la ADCC) y en los macrófagos. El FcγRIIB (CD32) es el único inhibidor (tiene
+ITIM) y está en monocitos, macrófagos y linfocitos B. Otros receptores Fc: el FcεRI une la
+IgE con muy alta aﬁnidad y está en mastocitos y basóﬁlos; el FcαRI une la IgA.
+
+
+
+
+10
+9. BALANCE DE ACTIVACIÓN E INHIBICIÓN
+
+Las proteína tirosina quinasas (PTK) fosforilan las tirosinas y transmiten la activación;
+las fosfatasas (PTP), reclutadas por los receptores inhibidores, eliminan los fosfatos e
+inhiben la señal. En la célula normal: el receptor inhibidor reconoce el MHC de clase I
+propio y la NK no se activa. En una célula infectada por virus: el virus inhibe la
+expresión de MHC de clase I, el receptor inhibidor no se une y la NK mata la célula
+infectada. Una célula estresada: expresa muchos ligandos activadores, la inhibición
+resulta ineﬁcaz y la NK mata la célula estresada.
+
+La respuesta de la NK depende del balance entre señales activadoras e inhibidoras.
+
+
+
+
+Receptores y funciones efectoras de las NK humanas
+
+Las funciones principales de las NK son reconocer y eliminar espontáneamente (sin
+contacto previo) las células infectadas por virus y las células tumorales.
+
+Su actividad está altamente regulada: receptores inhibidores principales: KIR, NKG2A y
+PD-1, receptores activadores principales: NCR, NKG2D, CD16 y NKG2C.
+
+El equilibrio entre las señales inhibidoras y activadoras determina la respuesta de la NK
+frente a la célula diana.
+
+
+
+
+11
+Tolerancia, propio inducido y propio ausente
+
+Hay cuatro situaciones posibles, según lo que tenga la célula diana. Primera, la
+tolerancia: la célula sana expresa su HLA de clase I propio y no tiene moléculas de
+estrés. El receptor inhibidor manda y la NK no se activa. Segunda, la muerte por "propio
+inducido" (induced-self killing): la célula sigue teniendo HLA de clase I, pero ha fabricado
+moléculas inducidas por estrés (ligandos activadores). Como hay muchas señales de
+alarma, el lado activador gana y la NK se activa y la mata, a pesar del HLA.
+
+Tercera, la muerte por "propio ausente" (missing-self killing): la célula ha perdido el HLA
+de clase I. Esto es justo lo que hacen muchas células tumorales como mecanismo de
+escape: al quitarse el HLA I, los linfocitos T CD8 ya no las ven. Pero entonces la NK pierde
+el freno, y si hay algún ligando activador, la mata. O sea, la NK está ahí precisamente para
+cazar a quien se esconde de los T. Cuarta, el "propio ausente sin muerte" (missing-self no
+killing): la célula ha perdido el HLA I pero no tiene ningún ligando activador, así que la
+NK, aunque no tiene freno, tampoco tiene motivo para activarse y no la mata. Por eso
+decimos que la NK necesita las dos cosas: que falte el freno y que haya una señal
+activadora.
+
+
+
+
+12
+10. FUNCIÓN EFECTORA DE LAS NK
+
+La principal función efectora de las NK es la citotoxicidad: matan células dañadas (como
+las tumorales) y células infectadas por virus. Las NK colaboran con los macrófagos: el
+macrófago con microbios fagocitados produce IL-12, que activa a la NK; la NK produce
+IFN-γ, que activa al macrófago para que mate los microbios fagocitados.
+
+
+
+
+Sistema del doble receptor y la defensa antitumoral
+
+La NK funciona con un sistema de doble receptor (activador e inhibidor): los de tipo
+inmunoglobulina (KIR) y los de tipo lectina (NKG2). La señal inhibidora es dominante
+sobre la activadora, por lo que la NK solo mata a la célula diana cuando falta la inhibición
+o predominan las señales activadoras.
+
+La lisis es inducida sobre todo por el NKG2D, cuyo ligando es la proteína MIC (MHC class I
+chain-related), expresada en células infectadas o transformadas. Las NK tienen un papel
+fundamental en la defensa antitumoral: lisan las células que no expresan MHC de
+clase I (característica de muchas neoplasias causadas por virus oncogénicos) y las que
+expresan ligandos activadores.
+
+
+
+
+13
+Citotoxicidad celular dependiente de anticuerpos (ADCC)
+
+La ADCC (citotoxicidad celular dependiente de anticuerpos) es la muerte de una célula
+recubierta de anticuerpos IgG por una NK. La NK reconoce la región constante (Fc) de la
+IgG unida al antígeno de superﬁcie mediante el CD16 (FcγRIII), se activa y mata la célula.
+
+En la ADCC cooperan la inmunidad adaptativa (el anticuerpo señala la diana) y la innata
+(la NK la elimina).
+
+
+
+
+11. MECANISMOS APOPTÓTICOS
+
+La NK mata por dos vías, muy similares a las de los linfocitos T CD8 citotóxicos, y ambas
+acaban en apoptosis de la célula diana. La primera es la vía de los gránulos (perforina y
+granzimas).L a NK suelta el contenido de sus vesículas: perforina y granzimas. La
+perforina se mete en la membrana de la célula diana y forma un poro, igual que el
+componente C9 del complemento se polimeriza y hace un agujero) Por ese poro entran
+las granzimas, que son enzimas que cortan proteínas. Una vez dentro, activan una
+proteína llamada BID y una cascada de caspasas (enzimas que desmontan la célula desde
+dentro). Eso daña la mitocondria, , y la célula muere por apoptosis (muerte celular
+programada, una muerte "ordenada" que no causa inﬂamación). Algunas granzimas
+también matan por una vía independiente de caspasas. La otra es la vía de los
+receptores de muerte (FasL y TRAIL). El FasL de la NK se une al Fas de la célula diana (y
+el TRAIL a su receptor) se recluta la proteína adaptadora FADD, que activa las caspasas 8 y
+10, y la célula muere por apoptosis.
+
+
+
+
+14
+12. LAS NK DE MEMORIA
+
+Aunque las NK son innatas, algunas muestran respuestas parecidas a la memoria y se
+llaman NK memory-like, para no confundirlas con la memoria de los linfocitos T y B. Se
+han descrito respuestas especíﬁcas frente a antígenos en la hipersensibilidad de
+contacto (reacciones de la piel a sustancias químicas como el níquel), las infecciones
+víricas (como el citomegalovirus, la hepatitis B o el VIH) y la vacunación.
+
+Las NK memory-like pueden ser inducidas por citocinas (IL-12, IL-15 e IL-18), por LPS o a
+través del CD16. A diferencia de la memoria de los T y B, que es especíﬁca de un péptido
+concreto (por receptores generados al azar), la de las NK es inespecíﬁca.
+
+
+
+
+Diferencias entre NK y linfocitos T
+
+Las NK son citolíticas y los linfocitos T CD8, citotóxicos.
+
+Acción en el tiempo: la NK actúa de forma inmediata; el linfocito T, de forma retardada,
+porque necesita el reordenamiento del TCR (unos 4–5 días).
+
+Especiﬁcidad: la NK es inespecíﬁca y el T es especíﬁco. Clonalidad: la NK es no clonal y
+el T es clonal.
+
+Memoria: la NK no posee memoria clásica (solo memory-like) y el T sí posee memoria.
+
+Frente a lo propio: la NK se inhibe (el MHC I propio la frena) y el T se activa con antígenos
+presentados en el MHC propio; solo ataca a lo propio sano si se pierde la tolerancia
+(autoinmunidad).
+
+Capacidad de lisar: la NK lisa lo no propio (células sin MHC I) y el T, células propias que
+presentan antígeno.
+
+
+
+
+15
+13. LAS iNKT
+
+Las células NKT combinan rasgos de linfocito T y de NK: expresan TCR y CD3 (como los T) y
+CD56 (como las NK). Son CD3+ CD56+. Hay dos tipos. Las de tipo I son las iNKT (NKT
+invariantes). Tienen un TCR αβ muy poco variable: siempre usan casi el mismo receptor
+(en humanos, el llamado Vα24-Jα18). En humanos pueden ser CD4+, CD8+ o dobles
+negativas (ni CD4 ni CD8). Las de tipo II tienen un TCR más diverso.
+
+La diferencia clave con los linfocitos T normales es qué reconocen y quién se lo presenta.
+No reconocen péptidos (trozos de proteína), sino lípidos: glicolípidos y lipoproteínas. El
+más conocido es la α-galactosilceramida (α-GalCer), que        "se obtiene de origen
+marino". Y no se los presenta el MHC de clase I ni II, sino otra molécula de presentación
+distinta, el CD1d
+
+
+
+
+Funciones de la iNKT
+
+Las iNKT se activan cuando la célula dendrítica les presenta en CD1d lípidos microbianos
+o lípidos propios (estos últimos junto con IL-12, IL-18 e interferón de tipo I, tras activarse
+sus TLR).
+
+Las iNKT regulan la activación de NK, linfocitos T y linfocitos B. Sobre las NK: mediante
+IFN-γ (efecto bidireccional), aumentan su función lítica. Sobre las células dendríticas:
+mediante IFN-γ, IL-4 y CD40L-CD40, inducen su maduración y la presentación cruzada,
+lo que activa indirectamente a los linfocitos T CD4 y CD8. Sobre los linfocitos B:
+reconocen lípidos presentados en CD1d y, con IFN-γ e IL-4, favorecen la producción de
+anticuerpos y la memoria, con la IL-2 inducen la proliferación de los T reguladores, que a
+su vez inhiben a las iNKT.
+
+Las iNKT CD4+ producen citocinas Th1 y Th2; las iNKT CD4− son de tipo Th1 y tienen
+perforina. Las NKT tienen dos caras: son protectoras en infecciones y tumores, y
+patogénicas en enfermedades autoinﬂamatorias y cardiovasculares. Protegen frente a
+la enfermedad de Lyme (Borrelia burgdorferi, cuyas lipoproteínas se presentan en CD1d).
+
+
+
+
+16
+

@@ -1,0 +1,598 @@
+TEMA 3 : TEJIDOS SISTEMA INMUNITARIO
+
+1.ÓRGANOS DEL SISTEMA INMUNITARIO
+
+Los órganos linfoides primarios (centrales o generadores) son donde se producen y
+maduran los linfocitos.
+
+Los órganos linfoides secundarios (periféricos) son donde los linfocitos maduros
+encuentran el antígeno y se activan.
+
+
+
+
+Órganos linfoides primarios
+
+Los órganos linfoides primarios son la médula ósea (hematopoyesis y maduración de los
+linfocitos B) y el timo (maduración y selección de los linfocitos T).
+
+Generan unos repertorios de linfocitos que son funcionales y tolerantes. Funcional
+quiere decir que sus receptores sirven para reconocer antígenos. Tolerante quiere decir
+que no atacan lo propio.
+
+
+
+
+Órganos linfoides secundarios
+
+Los órganos secundarios están repartidos por todo el cuerpo, y cada uno vigila una "zona".
+Los ganglios linfáticos recogen los antígenos que vienen de los tejidos. El bazo recoge los
+que viajan por la sangre. El tejido linfoide de la piel se llama SALT. Y el tejido linfoide de
+las mucosas se llama MALT, y vigila las superficies húmedas del cuerpo. Según la mucosa,
+el MALT recibe un nombre: GALT en el intestino, NALT en la nariz y la faringe, BALT en los
+bronquios, y también existe en el aparato urogenital.
+
+
+
+
+1
+Los ganglios linfáticos están conectados entre sí por los vasos linfáticos, una red de
+"tuberías" paralela a la de la sangre. Estos vasos recogen el líquido extracelular (el líquido
+que baña las células en los tejidos, que al entrar en los vasos se llama linfa), lo hacen pasar
+por los ganglios y lo devuelven a la sangre. Así, si hay una infección en un dedo, la linfa
+lleva los microbios al ganglio de drenaje más cercano, y allí se pone en marcha la
+respuesta.
+
+
+
+
+2. LA MÉDULA ÓSEA
+
+Linfopoyesis
+
+La linfopoyesis es la producción de linfocitos en los órganos linfoides primarios.
+
+Del progenitor linfoide común salen las NK (que son linfocitos grandes granulares) y
+los linfocitos pequeños, que se convierten en linfocitos T o linfocitos B. Los B, cuando se
+activan, dan lugar a las células plasmáticas. Y las células dendríticas pueden salir tanto
+de la rama linfoide como de la mieloide, a partir de los monocitos.
+
+
+
+
+2
+Definición
+
+La médula ósea es el tejido blando que hay dentro de los huesos, y es uno de los
+órganos más grandes del cuerpo, casi como la piel. Hay dos tipos. La médula ósea
+amarilla es básicamente un almacén de grasa. La médula ósea roja tiene una estructura
+como de esponja (espongiforme) y es la que fabrica activamente todas las células de la
+sangre. Por eso decimos que es el nicho de las células madre hematopoyéticas
+
+En el adulto, la fabricación de sangre se concentra en los huesos axiales (los del eje del
+cuerpo: vértebras, costillas, esternón, pelvis, cráneo) y en los extremos de los huesos
+largos (las epífisis proximales, la parte de arriba del fémur, por ejemplo). Además de
+fabricar sangre, la médula tiene tres funciones inmunitarias importantes. Es donde
+maduran los linfocitos B. Es donde se hace su selección central frente a la
+autorreactividad, es decir, donde se eliminan los B que atacarían lo propio. Y alberga
+células plasmáticas de larga vida y linfocitos de memoria.
+
+
+
+
+Estructura
+
+Por dentro, la médula ósea es como una red de varias piezas. Hay trabéculas, que son
+finas láminas de hueso que forman el "esqueleto" de la esponja. Hay fibras reticulares,
+una especie de malla fina. Y hay sinusoides, que son vasos sanguíneos muy anchos y
+con paredes con huecos. Entre todo esto quedan espacios, y ahí están las células de la
+sangre en diferentes fases de maduración, junto con las células grasas (adipocitos).
+
+
+
+
+3
+Los sinusoides sirven de "salida": cuando una célula ya está madura, atraviesa la pared
+del sinusoide y pasa a la sangre. Además, en la médula hay un estroma (las células de
+sostén), macrófagos y células endoteliales (las que forman la pared de los vasos) que
+fabrican factores tróficos, sustancias que ayudan a las células a sobrevivir y crecer. Los
+principales son el SCF, la CXCL12 y la IL-7
+
+
+
+
+Maduración linfocitos T
+
+Las células madre hematopoyéticas se reconocen por sus marcadores de superficie : son
+CD34 positivas y tienen poco o nada de CD38, y además llevan CD90, CD49f y CD117
+(también llamado c-Kit, que es el receptor del SCF) .
+
+A diferencia de los B, los precursores de los linfocitos T no terminan de madurar en la
+médula: salen a la sangre y migran al timo. Cuando llegan no tienen ni CD4 ni CD8 ni TCR;
+por eso se les llama dobles negativos.
+
+En el timo, estas células (que ahí se llaman timocitos) proliferan y reordenan los genes
+del TCR; es decir, montan su receptor combinando piezas de genes ( Tonegawa, Tema 1) .
+
+Aquí hay dos caminos. Una minoría forma un receptor de tipo γδ (gamma-delta) y se
+convierte en linfocito Tγδ. La mayoría forma un receptor αβ (alfa-beta) y pasa por una fase
+en la que tiene CD4 y CD8 a la vez (dobles positivos). Al final se quedan solo con uno de
+los dos: los CD4+ CD8− serán linfocitos Th (cooperadores) y los CD4− CD8+, linfocitos Tc
+(citotóxicos). Ya maduros, salen del timo a la sangre y a los tejidos.
+
+
+
+
+4
+3.TIMO
+
+El timo es un órgano blando formado por dos lóbulos (bilobulado). Está en la parte de
+arriba y delante del mediastino (el espacio en medio del pecho, entre los dos pulmones),
+detrás del esternón y encima del corazón y de los grandes vasos sanguíneos. Su función
+es la maduración y selección de los linfocitos T .
+
+
+
+
+Su parte epitelial (las células que forman su "armazón") deriva del ectodermo, que es la
+capa externa del embrión, en la zona del cuello y el tórax. Esa zona forma unas
+estructuras llamadas bolsas branquiales (o faríngeas), que en los peces dan lugar a las
+branquias, y en nosotros, entre otras cosas, al timo.
+
+El timo alcanza su tamaño máximo en la infancia (hacia los 10 años) y después
+involuciona con la edad. Al envejecer, el timo fabrica menos linfocitos T vírgenes. Por
+eso, con la edad, en la sangre bajan los T vírgenes y suben los T de memoria. Aun así, el
+timo nunca deja de funcionar del todo: mantiene una actividad residual y sigue
+soltando algunos T naive.
+
+
+
+
+5
+Morfología y estructura
+
+El timo está rodeado por una cápsula de colágeno de la que salen septos (trabéculas)
+que lo dividen en lobulillos.
+
+La corteza externa es basófila (oscura), con una elevada densidad de timocitos. La
+médula es la parte central. Tiene pocos linfocitos, así que se ve más pálida y eosinófila,
+porque toma más colorante ácido, de color rosa y contiene los corpúsculos de Hassall.
+
+
+
+
+Corpúsculos de Hassall
+
+Los corpúsculos de Hassall están formados por células epiteliales de la médula del timo
+que se han queratinizado (se han llenado de queratina, como las de la piel) y se colocan
+en capas concéntricas, una alrededor de otra. Su tamaño es muy variable, desde 20 hasta
+más de 100 µm. Son característicos del timo humano y aumentan con la edad.
+
+Participan en señales inmunorreguladoras, es decir, que ayudan a frenar al sistema
+inmunitario. En concreto, producen una citoquina llamada TSLP, que actúa sobre las
+células dendríticas del timo, y estas favorecen que se formen los linfocitos T
+reguladores (Treg).
+
+
+
+
+6
+Células de la corteza y médula
+
+En la corteza están los timocitos en diferentes etapas de maduración, rodeados por las
+células epiteliales corticales (cTEC), que tienen mucho citoplasma y se reparten por todo
+el timo. Estas células hacen dos cosas. Fabrican IL-7, que es clave para el desarrollo
+temprano de los linfocitos T y se encargan de la selección positiva: "examinan" a cada
+timocito para ver si su TCR es capaz de reconocer el MHC propio. Si no lo reconoce, ese
+linfocito no serviría para nada, porque el TCR solo ve antígenos presentados en el MHC , así
+que muere. Solo sobreviven los que sí lo reconocen; por eso se llama selección "positiva".
+
+En la médula hay menos linfocitos T, además de macrófagos y células dendríticas, y las
+células epiteliales medulares (mTEC). Las mTEC presentan antígenos propios de todo
+el cuerpo (proteínas del páncreas, del tiroides…). Si un timocito reacciona con fuerza
+contra alguno de esos antígenos propios, es autorreactivo, es decir, peligroso, y se
+elimina. Esto es la selección negativa, y la base de la tolerancia central.
+
+
+
+
+7
+Síndrome de DiGeorge
+
+El síndrome de DiGeorge es una enfermedad genética. Su causa es una deleción (a la
+persona le falta un trocito de un cromosoma) en el cromosoma 22, en la zona llamada
+22q11.2. Ese trocito contiene varios genes, entre ellos el TBX1, que es necesario para el
+desarrollo del embrión. Sin él, las estructuras faríngeas del embrión (las bolsas
+branquiales,   🔗 apartado 3.1) no se forman bien.
+Y como el timo sale de esas estructuras, puede aparecer hipoplasia tímica (el timo es más
+pequeño de lo normal) o incluso aplasia tímica (no hay timo). Se asocia a una
+disminución variable del número y la función de los linfocitos T.
+
+
+
+
+Red de células epiteliales del timo
+
+Las células epiteliales del timo (las cTEC y las mTEC que acabamos de ver) no están
+sueltas: forman una red en tres dimensiones, como una esponja o un andamio. Los
+timocitos están metidos en los huecos de esa red.
+
+Esta red hace dos funciones. Sostiene físicamente a los timocitos y, sobre todo, les da
+contacto directo con las células epiteliales durante todo su desarrollo. Ese contacto es
+necesario, porque es así como las células epiteliales les dan la IL-7 y les "examinan" en la
+selección positiva y negativa.
+
+
+
+
+8
+4.EL SISTEMA LINFÁTICO
+
+Está formado por los vasos linfáticos, los ganglios linfáticos y los órganos linfoides. Tiene
+tres funciones. La primera es el drenaje de los tejidos: recoge el líquido que sobra entre
+las células. La segunda, el transporte del antígeno: lleva los microbios de los tejidos hasta
+los ganglios. La tercera, la recirculación de los linfocitos, que usan esta red para patrullar.
+
+Un linfocito nace en un órgano generador (la médula ósea o el timo), sale a la sangre y
+viaja hasta los órganos linfoides periféricos (ganglios, bazo, mucosas). Si no encuentra su
+antígeno, sale por la linfa y vuelve a la sangre, y así una y otra vez.
+
+
+
+
+Drenaje del sistema linfático a la sangre
+
+La linfa no se queda en el sistema linfático: al final vuelve a la sangre. Los vasos linfáticos
+de casi todo el cuerpo (las piernas, el abdomen, el lado izquierdo del tórax, el brazo
+izquierdo y el lado izquierdo de la cabeza) se van juntando en uno muy grande, el
+conducto torácico, que sube por delante de la columna. Empieza en el abdomen con una
+zona ensanchada llamada cisterna del quilo y termina desembocando en la vena
+subclavia izquierda, una vena grande que pasa por debajo de la clavícula.
+
+Solo una parte más pequeña del cuerpo, el brazo derecho y el lado derecho de la cabeza
+y el tórax, drena por otro camino, el conducto linfático derecho, que desemboca en la
+vena subclavia derecha.
+
+Así, todo el líquido que salió de la sangre a los tejidos vuelve a ella después de haber
+pasado por los ganglios, que lo han "revisado".
+
+
+
+
+Capilares y vasos linfáticos
+
+
+
+9
+El líquido entra al sistema linfático por los capilares linfáticos, que son unos tubitos muy
+finos que son ciegos (de extremo cerrado) . Su pared está hecha de células endoteliales
+que se solapan unas con otras de forma floja, como tejas sueltas. El líquido intersticial
+(el que baña las células de los tejidos) empuja esos colgajos, entra y ya no puede salir.
+Dentro del capilar, ese líquido pasa a llamarse linfa.
+
+Los capilares se van uniendo en vasos linfáticos cada vez más grandes, que llevan la linfa
+hasta un ganglio linfático. Los vasos que llegan al ganglio se llaman aferentes y el que
+sale se llama eferente Por el camino también puede haber pequeños folículos linfoides
+sueltos. Después de pasar por varios ganglios, la linfa acaba en el conducto torácico o en el
+conducto linfático derecho.
+
+
+
+
+5.GANGLIO LINFÁTICO
+
+El ganglio linfático es un órgano pequeño con forma de judía, envuelto por una cápsula
+fibrosa. Su función es filtrar la linfa y organizar a sus células en zonas: una para los
+linfocitos B, otra para los T y otra medular. La linfa entra por varios vasos aferentes, por
+la parte de arriba, y sale por un único vaso eferente, por una zona hundida llamada hilio,
+por donde también entran y salen los vasos sanguíneos.
+
+Dentro, la linfa no va "a lo loco", sino por unos canales llamados senos, y sigue siempre la
+misma ruta. Entra por la linfa aferente, pasa al seno subcapsular (o marginal, justo
+debajo de la cápsula), baja por los senos corticales o trabeculares (que van junto a los
+tabiques), llega a los senos medulares, en el centro, y sale por el vaso linfático eferente.
+Por el camino, los macrófagos y las células dendríticas que tapizan los senos van
+"atrapando" los antígenos. El ganglio tiene tres zonas: la corteza (fuera), la paracorteza
+(en medio) y la médula (dentro).
+
+
+
+
+Corteza
+
+
+10
+La corteza es la parte externa del ganglio y es la zona de los linfocitos B. Los B se agrupan
+en bolitas llamadas folículos, y hay dos tipos. Los folículos primarios son los que están
+"en reposo": tienen linfocitos B vírgenes maduros y células dendríticas foliculares
+(FDC). Todavía no han encontrado el antígeno.
+
+Cuando un linfocito B encuentra su antígeno, el folículo se transforma en folículo
+secundario. En el centro aparece el centro germinal, que es el lugar donde los B
+proliferan, se seleccionan (sobreviven los que se pegan mejor al antígeno) y maduran
+hasta convertirse en productores de anticuerpos. Alrededor queda un manto de linfocitos
+B pequeños. Del centro germinal salen las células plasmáticas y los linfocitos B de
+memoria, y ahí trabajan también las FDC.
+
+
+
+
+Paracorteza y médula
+
+La paracorteza (también llamada corteza parafolicular, porque está junto a los folículos)
+es la zona de los linfocitos T. Aquí están los linfocitos T, las células dendríticas que les
+traen el antígeno y unos vasos sanguíneos especiales, las vénulas de endotelio alto (HEV).
+Además, hay una red de células reticulares fibroblásticas (FRC) que forman unos
+conductos, como una red de tuberías microscópicas. Los vemos en el apartado siguiente.
+
+La médula, la parte central, tiene cordones de células plasmáticas y macrófagos. Las
+plasmáticas que se han formado en los folículos se colocan aquí para soltar sus
+anticuerpos a la linfa que sale del ganglio. Y los macrófagos hacen la última "limpieza" de
+la linfa antes de que salga por el vaso eferente.
+
+
+
+
+Zonas funcionales del ganglio
+
+
+
+
+11
+En la paracorteza hay sobre todo linfocitos T vírgenes, y la mayoría (un 70 %) son T CD4
+cooperadores; hay pocos CD8. Las vénulas de endotelio alto (HEV) son vénulas con
+células endoteliales altas (no planas) que permiten que los linfocitos salgan de la sangre
+y entren en el ganglio.
+
+Además, los conductos de las células reticulares fibroblásticas (FRC) llevan moléculas
+pequeñas disueltas en la linfa (como fragmentos de antígeno o quimioquinas)
+directamente hasta las zonas T y las HEV. En la paracorteza también hay células
+dendríticas, macrófagos y células del estroma.
+
+Cada célula llega a su zona gracias a las quimioquinas: la célula tiene un receptor y se
+desplaza hacia donde se produce su ligando.
+
+Los linfocitos T y las células dendríticas expresan CCR7 y van a la zona T, donde las
+células del estroma producen sus ligandos, CCL19 y CCL21.
+
+Los linfocitos B expresan CXCR5 y van a los folículos, donde las células dendríticas
+foliculares (FDC) producen su ligando, la CXCL13.
+
+Los ejes CCR7 con CCL19/CCL21 y CXCR5 con CXCL13 organizan la migración de los
+linfocitos T, los B y las células dendríticas dentro del ganglio.
+
+
+
+
+Folículos y centros germinales
+
+
+12
+Durante una infección, el ganglio se llena de folículos secundarios con centros
+germinales grandes, por lo que aumenta de tamaño.
+
+El centro germinal es donde se especializa la respuesta humoral (la de los anticuerpos):
+allí los linfocitos B proliferan, se seleccionan y maduran.
+
+Las células dendríticas foliculares (FDC) retienen el antígeno en su superficie, sin
+procesarlo, para que los linfocitos B lo reconozcan, y así favorecen que se formen células
+plasmáticas y linfocitos B de memoria.
+
+
+
+
+6.ELBAZO
+
+El bazo es el órgano linfoide secundario más grande: mide 12–13 cm, pesa unos 150 g,
+tiene forma ovoide y está en el cuadrante superior izquierdo del abdomen. Está muy
+vascularizado porque su función es filtrar la sangre. No tiene vasos linfáticos
+aferentes, así que el antígeno le llega por la sangre, no por la linfa.
+
+El bazo tiene dos funciones, cada una en una zona distinta. La pulpa roja es la
+"depuradora" de la sangre: recicla los hematíes (glóbulos rojos) dañados y elimina las
+células viejas o dañadas y las partículas. Eso incluye los inmunocomplejos (anticuerpos
+pegados a su antígeno) y los microbios opsonizados, es decir, marcados con anticuerpos
+o complemento para que se los coman los fagocitos. Este trabajo lo hacen sobre todo los
+macrófagos . La pulpa blanca es la parte inmunitaria: ahí se inicia la respuesta
+adaptativa frente a los antígenos que llegan por la sangre.
+
+
+
+
+13
+Pulpa roja y pulpa blanca
+
+La sangre entra por la arteria esplénica, que se divide en arterias trabeculares. De ellas
+salen las arterias centrales, que penetran en la pulpa blanca. En la pulpa roja, las
+arterias se ramifican y la sangre pasa a los sinusoides rodeados de macrófagos que la
+filtran. La sangre sale por las venas trabeculares, llega a la vena esplénica y desemboca
+en la circulación portal, que la lleva al hígado.
+
+La pulpa blanca es la que participa en la respuesta inmunitaria adaptativa, y tiene tres
+partes. La vaina linfoide periarteriolar (PALS, por sus siglas en inglés) es un "manguito"
+de linfocitos que rodea la arteria central, rico en linfocitos T. Los folículos linfoides, con
+predominio de linfocitos B. Y la zona marginal rodea todo lo anterior y contiene
+linfocitos B de la zona marginal, macrófagos y células dendríticas.
+
+
+
+
+Organización pulpa blanca
+
+La pulpa blanca se organiza como una diana alrededor de la arteriola central, que está
+rodeada por la PALS (linfocitos T). Junto a la PALS están los folículos (linfocitos B). Si
+están activos, tienen un centro germinal rodeado por una corona o manto de linfocitos
+B. Todo ello está envuelto por la zona marginal, después por la zona perifolicular y, por
+fuera, por la pulpa roja. La sangre con linfocitos y antígenos llega por la arteriola central y
+se abre en la zona marginal. Allí, los linfocitos B marginales, los macrófagos y las
+células dendríticas capturan los antígenos de la sangre y los llevan a los linfocitos T de
+la PALS y a los B de los folículos. La organización es como la del ganglio (zona T y zona B
+separadas), pero adaptada a filtrar sangre en lugar de linfa.
+
+
+7.TEJIDO LINFOIDE ASOCIADO A MUCOSAS (MALT)
+
+
+14
+El MALT (tejido linfoide asociado a mucosas) es el tejido linfoide que vigila las superficies
+mucosas, la principal puerta de entrada de los microbios. Es tejido no encapsulado sino
+que son agrupaciones de linfocitos metidas directamente en la pared de la mucosa,Está en
+la lámina propia, que es la capa de tejido que hay justo debajo del epitelio, y en la
+submucosa, que es la capa siguiente, más profunda.
+
+Según la mucosa, tiene un nombre. El GALT (intestino) incluye las placas de Peyer, el
+apéndice, folículos linfoides aislados y tejido linfoide repartido por toda la pared
+intestinal. El NALT (nariz y faringe) incluye las amígdalas y las adenoides, que forman un
+anillo alrededor de la garganta llamado anillo de Waldeyer. Es como un "control de
+entrada" de todo lo que respiramos y tragamos. El BALT (bronquios) es curioso porque
+normalmente hay poco, pero puede formarse tras una inflamación. Y también hay tejido
+linfoide en el aparato urogenital.
+
+
+
+
+El MALT está asociado a casi todas las mucosas.Cada superficie en contacto con el
+exterior tiene su propio tejido linfoide de vigilancia. La superficie de las mucosas es
+enorme (el intestino tiene cientos de metros cuadrados) y por ella entran la mayoría de los
+microbios, por lo que el tejido linfoide de las mucosas es una gran parte del sistema
+inmunitario.
+
+
+
+
+Barreras epiteliales de la mucosa intestinal
+
+
+
+15
+El epitelio de la mucosa no es una barrera pasiva: produce moco, péptidos
+antimicrobianos, citoquinas y quimioquinas (Tema 1: los epitelios fabrican sus propios
+antibióticos). Además, la microbiota educa las respuestas inmunitarias locales para que
+toleren lo inofensivo (comida, bacterias comensales), lo que favorece la tolerancia y la
+inmunorregulación.
+
+Tipos de células del epitelio:
+
+     ●​ las células epiteliales, que forman la pared;
+     ●​   las células M (de micropliegue), que se sitúan en el epitelio asociado a los
+          folículos y permiten la entrada del antígeno;
+     ●​   los linfocitos intraepiteliales, que son linfocitos T situados entre las células del
+          epitelio;
+     ●​ las células caliciformes (goblet cells), que secretan mucinas que son las que
+          forman la capa de moco;
+     ●​   las células de Paneth, en el fondo de las criptas, que secretan péptidos
+          antimicrobianos (defensinas, lisozima y fosfolipasa A2) y contribuyen a la
+          defensa innata de la mucosa.
+
+
+
+
+Lámina propia, placas de Peyer e IgA
+
+
+
+16
+Debajo del epitelio está la lámina propia, donde hay células inmunitarias repartidas de
+forma difusa (sueltas, sin formar una estructura): linfocitos B, células plasmáticas,
+linfocitos T CD4 activados, macrófagos y células dendríticas. Y en algunos puntos del
+intestino delgado, esas células se organizan en placas de Peyer, que son agrupaciones de
+folículos linfoides. Igual que en el ganglio, pueden tener folículos primarios (en reposo) y
+folículos secundarios con centros germinales (activos).
+
+El resultado principal de todo esto es la IgA secretora. La IgA es la clase de anticuerpo de
+las mucosas, las plasmáticas de la lámina propia la fabrican y el epitelio la suelta hacia la
+luz del intestino (el interior del tubo). Allí neutraliza a los patógenos y a las toxinas, es
+decir, los bloquea para que no puedan pegarse al epitelio. Y lo hace sin provocar una
+inflamación excesiva, lo cual es muy importante en un sitio donde convivimos a diario
+con millones de bacterias. En resumen: el epitelio, las células M y las dendríticas captan el
+antígeno de la luz, los linfocitos T y B lo "procesan" en las placas de Peyer y la lámina
+propia, y se producen respuestas locales, IgA y memoria de la mucosa.
+
+
+
+
+Organización GALT
+
+En el GALT, los folículos linfoides están intercalados a lo largo de los vasos linfáticos
+del intestino. Una placa de Peyer tiene en el centro un folículo B, a menudo con su centro
+germinal, y a los lados zonas T.   🔗 Es la misma organización que en el ganglio: una zona
+para los B y otra para los T. Encima del folículo está la cúpula o domo subepitelial, lleno
+de células dendríticas, y encima de todo, un epitelio especial, el epitelio asociado al
+folículo, que tiene las células M. A diferencia del ganglio, el antígeno aquí no llega por la
+linfa, sino atravesando el epitelio. Las células M cogen partículas y microorganismos
+de la luz del intestino y los transportan hasta el domo subepitelial, justo debajo. Son
+como una "ventanilla" que deja pasar muestras del exterior. Allí, las células dendríticas y
+los macrófagos procesan el antígeno y los linfocitos T y B se activan, bien en la propia
+placa de Peyer o bien en los ganglios mesentéricos
+
+Los folículos del GALT funcionan como los del ganglio. El folículo primario es el que no ha
+tenido contacto con el antígeno: contiene células dendríticas foliculares y linfocitos B
+
+
+
+17
+en reposo. Cuando llega el antígeno, se convierte en folículo secundario, con un anillo de
+linfocitos B alrededor (el manto) y un centro germinal en el medio.
+
+En el centro germinal hay varias células trabajando juntas. Los centroblastos son los
+linfocitos B que están proliferando (multiplicándose). Los centrocitos son los linfocitos
+B que se están seleccionando: se quedan los que se pegan mejor al antígeno (  🔗 la
+maduración de la afinidad, Tema 1). Además hay linfocitos T colaboradores, que ayudan
+a los B, macrófagos, que se comen a los B que no han sido seleccionados, y células
+dendríticas foliculares, que retienen el antígeno.
+
+
+
+
+8.SALT
+
+
+18
+La piel tiene su propio tejido linfoide, el SALT.
+
+En la epidermis están: los queratinocitos, que forman la barrera y además producen
+citoquinas y péptidos antimicrobianos, las células de Langerhans, que son células
+dendríticas epidérmicas especializadas;los linfocitos intraepiteliales, que son
+linfocitos T CD8.
+
+En la dermis hay células dendríticas dérmicas, macrófagos, mastocitos, células
+plasmáticas y linfocitos T CD4.
+
+Las células dendríticas y los macrófagos capturan el antígeno, y las dendríticas migran
+por los vasos linfáticos hasta el ganglio regional, donde activan a los linfocitos. Por eso
+se llaman células centinela.
+
+En la piel viven linfocitos T de memoria residentes, que producen una respuesta rápida
+y local si vuelve a entrar un microbio ya conocido, sin tener que ir al ganglio.
+
+
+
+
+9.ÓRGANOS LINFOIDES SECUNDARIOS COMO CRUCES
+
+
+
+19
+El antígeno llega a cada órgano linfoide secundario por una vía distinta: al ganglio
+linfático, por la linfa, desde los tejidos, al bazo, por la sangre, porque no tiene vasos
+linfáticos aferentes, al MALT/GALT, atravesando el epitelio, gracias a las células M y las
+células dendríticas.
+
+En los tres, el antígeno se encuentra con los linfocitos T y B vírgenes que recirculan. Estos
+se activan, y los efectores y los anticuerpos vuelven por la sangre al lugar de la
+infección.
+
+En todos ellos, la activación adaptativa necesita tres elementos: las células presentadoras
+de antígeno (APC), que traen el antígeno; los linfocitos naive, que lo reconocen; y el
+estroma (como las FRC y las FDC), que organiza el órgano y guía a cada célula a su sitio con
+quimioquinas.
+
+Los ganglios, el bazo y el MALT actúan como cruces anatómicos entre antígenos, células
+presentadoras y linfocitos, lo que permite el inicio coordinado de la respuesta
+inmunitaria adaptativa.
+
+
+
+
+20
+
