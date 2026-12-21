@@ -24,7 +24,7 @@ const lib = fs.readFileSync(path.join(__dirname,'node_modules/3dmol/build/3Dmol-
         const bb = Object.assign({}, sel, {atom:['N','CA','C','O']});
         v.addStyle(bb,{stick:{radius:0.22, colorscheme:'grayCarbon'}});
         if (j.cb) v.addStyle(Object.assign({}, sel, {atom:'CB'}),{stick:{radius:0.22, colorscheme:'grayCarbon'}});
-      } else if (j.mode==='sticks') {
+      } else if (j.mode==='sticks' || j.mode==='sticksh') {
         v.setStyle(sel,{stick:{radius:0.25, colorscheme:'grayCarbon'}});
         if (j.ntlabel) { const at = v.selectedAtoms({atom:'N'}); if (at.length) v.addLabel('N-terminal',{position:at[0], screenOffset:{x:0,y:-55}, inFront:true, fontSize:22, fontColor:'black', backgroundColor:'#ffe08a', backgroundOpacity:0.9}); }
       } else if (j.mode==='rainbow') {
