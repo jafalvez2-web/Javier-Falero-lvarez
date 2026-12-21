@@ -2,7 +2,7 @@
 
 Javier quiere tener **todos** los ejercicios de los documentos que mandó y no dejarse **ninguno**. Aquí está cada pregunta, **apartado por apartado**, con el tema en cuyo PDF se resuelve. Cuando se acabe un tema, se marca ✅.
 
-**Cómo se reparten (lo pidió Javier):** cada ejercicio de examen va **tal cual** (enunciado copiado literal y figura original) en el apartado de ejercicios resueltos del PDF del tema al que pertenece, y se resuelve **entero**, todos sus apartados. Si mezcla técnicas de temas que todavía no hemos visto, se explica lo justo de cada una para resolverla, y en su tema se vuelve a poner y se repasa con más fondo. La columna «Tema» dice de qué tema es cada apartado; la columna «Estado» dice en qué PDF está ya resuelto.
+**Cómo se reparten (lo pidió Javier):** cada ejercicio de examen va **tal cual** (enunciado literal y gráficas redibujadas en digital, sin fotos) en el PDF del tema, pero **solo los apartados que se pueden contestar con ese tema**. Los apartados de otras técnicas van en el PDF de su tema, con el enunciado general repetido. Los que ya estaban resueltos y se quitaron de T1/T2 están guardados en `herramientas/fuentes_md/emm/banco_otros_temas.md` para meterlos en su tema. «🗂 banco» = resuelto y guardado, pendiente de ponerlo en el PDF de su tema.
 
 Fuentes: `examenes/Examen_EMM_Enero2026.pdf`, `examenes/Examen_EMM_Diciembre2019.pdf`, `examenes/EXAMENES_ESTRUCTURA_companeros.pdf` (Comp.), `examenes/acidos_nucleicos/VIOQUE_1…5.pdf`, y los dos «Test» de las diapositivas del Tema 1.
 
@@ -12,14 +12,14 @@ Fuentes: `examenes/Examen_EMM_Enero2026.pdf`, `examenes/Examen_EMM_Diciembre2019
 
 | Pregunta | Apartado | Técnica | Tema | Estado |
 |---|---|---|---|---|
-| 1. Apotransferrina + surfactantes (3 p.) | 1.1 Describir 2HAU: monómero, 2 lóbulos unidos por un *linker*, 4 subdominios α/β, Trp (0,5) | Estructura de proteínas | **T1** | ✅ pregunta entera en el T1 (EX-1) |
-| | 1.2 Fundamento de CD UV lejano y fluorescencia de Trp, e interpretar con CMC (1,5) | Espectroscopía | **T3** | ✅ T1 (EX-1); repaso en T3 |
-| | 1.3 Esquema de la valoración con pie de figura (1) | Espectroscopía | **T3** | ✅ T1 (EX-1); repaso en T3 |
+| 1. Apotransferrina + surfactantes (3 p.) | 1.1 Describir 2HAU: monómero, 2 lóbulos unidos por un *linker*, 4 subdominios α/β, Trp (0,5) | Estructura de proteínas | **T1** | ✅ T1 (EX-1, solo el 1.1) |
+| | 1.2 Fundamento de CD UV lejano y fluorescencia de Trp, e interpretar con CMC (1,5) | Espectroscopía | **T3** | 🗂 banco → T3 |
+| | 1.3 Esquema de la valoración con pie de figura (1) | Espectroscopía | **T3** | 🗂 banco → T3 |
 | 2. Dominio PH de CERT + nanodiscos (3,5 p.) | 2.1 Parámetros del ¹⁵N-¹H HSQC y su origen físico (0,75) | RMN | **T7** | pendiente |
 | | 2.2 Unión específica frente a inespecífica (0,75) | RMN | **T7** | pendiente |
 | | 2.3 ITC con y sin PI4P (0,75) | Interacciones | **T10** | pendiente |
 | | 2.4 Consistencia RMN-ITC (0,75) | RMN + ITC | **T10** | pendiente |
-| | 2.5 ¿Se podría por fluorimetría? (0,5) | Espectroscopía | **T10** (pregunta entera; fluorescencia vista en T3) | pendiente |
+| | 2.5 ¿Se podría por fluorimetría? (0,5) | Espectroscopía | **T3** (fluorescencia) | pendiente |
 
 ### Enero 2025 (Comp. p. 1–5)
 
@@ -28,12 +28,12 @@ Fuentes: `examenes/Examen_EMM_Enero2026.pdf`, `examenes/Examen_EMM_Diciembre2019
 | 1. RSL* / RSLex* + cucurbiturilo Q7 | 1.1 SAXS: técnica, ejes e información (1) | SAXS | **T4** | pendiente |
 | | 1.2 Diferencia entre RSL* y RSLex* (0,5) | SAXS | **T4** | pendiente |
 | | 1.3–1.4 ¹H-¹⁵N HSQC con Q7 y CAPS; por qué solo dos señales (0,5 + 0,75) | RMN | **T7** | pendiente |
-| | 1.5 Consistencia con el SAXS (0,25) | SAXS + RMN | **T7** (pregunta entera) | pendiente |
-| 2. CDK2 + NU6300 / NU6310 | 2.1 SPR: técnica y parámetros (0,75) | Interacciones | **T10** | ✅ en el T2; repaso en su tema |
-| | 2.2 Consistencia SPR – espectrometría de masas (0,75) | MS + SPR | **T2** + **T10** | ✅ pregunta entera en el T2 (EX-4) |
-| | 2.3 Mapa de densidad electrónica (1) | Rayos X | **T6** | ✅ en el T2; repaso en su tema |
-| | 2.4 ¿Se distinguen por STD? (0,5) | Interacciones | **T10** | ✅ en el T2; repaso en su tema |
-| | 2.5 Otra técnica para la interacción (0,5) | Interacciones | **T10** | ✅ en el T2; repaso en su tema |
+| | 1.5 Consistencia con el SAXS (0,25) | SAXS + RMN | **T7** | pendiente |
+| 2. CDK2 + NU6300 / NU6310 | 2.1 SPR: técnica y parámetros (0,75) | Interacciones | **T10** | 🗂 banco → T10 |
+| | 2.2 Consistencia SPR – espectrometría de masas (0,75) | MS + SPR | **T10** (necesita el SPR) | 🗂 banco → T10 |
+| | 2.3 Mapa de densidad electrónica (1) | Rayos X | **T6** | 🗂 banco → T6 |
+| | 2.4 ¿Se distinguen por STD? (0,5) | Interacciones | **T10** | 🗂 banco → T10 |
+| | 2.5 Otra técnica para la interacción (0,5) | Interacciones | **T10** | 🗂 banco → T10 |
 
 ### Diciembre 2019 (`Examen_EMM_Diciembre2019.pdf`; Comp. p. 6–9)
 
@@ -41,29 +41,29 @@ Fuentes: `examenes/Examen_EMM_Enero2026.pdf`, `examenes/Examen_EMM_Diciembre2019
 |---|---|---|---|---|
 | 1. Dominio ARID + DNA (4 p.) | Panel A: ¹⁵N-HSQC con y sin DNA | RMN | **T7** | pendiente |
 | | Panel B: construcción corta sin los extremos sin NOE heteronuclear | Dinámica (relajación) | **T8** | pendiente |
-| | CSP no coincide con EMSA: experimento alternativo | Interacciones | **T10** (pregunta entera) | pendiente |
-| 2. Dominio N-terminal α/β, 40 kDa (3 p.) | Fluorescencia frente a T, DSC, DLS > 1 µm: discrepancia y Tm | Control de calidad + espectroscopía + plegamiento | **T2** y **T9** | ✅ entera en el T2 (EX-2) |
+| | CSP no coincide con EMSA: experimento alternativo | Interacciones | **T10** | pendiente |
+| 2. Dominio N-terminal α/β, 40 kDa (3 p.) | Fluorescencia frente a T, DSC, DLS > 1 µm: discrepancia y Tm | Control de calidad + espectroscopía + plegamiento | **T2** y **T9** | ✅ T2 (EX-1); se contesta con DLS/agregación |
 | 3. Dinámica de una metaloproteína de 16 kDa (3 p.) | 3.1 Estructura de partida (resolución, R) con RMSD y Rg (1) | Rayos X + dinámica | **T6** (R y resolución) + **T8** | pendiente |
 | | 3.2 RMSF de E31A: hipótesis y análisis (1,5) | Dinámica | **T8** | pendiente |
-| | 3.3 Qué valida la dinámica: STD, relajación + NOE het. o PRE/SAXS (0,5) | Dinámica | **T8** (pregunta entera) | pendiente |
+| | 3.3 Qué valida la dinámica: STD, relajación + NOE het. o PRE/SAXS (0,5) | Dinámica | **T8** | pendiente |
 
 ### Otros exámenes sin fecha (Comp. p. 15–20, VIOQUE_4, VIOQUE_5)
 
 | Pregunta | Apartado | Técnica | Tema | Estado |
 |---|---|---|---|---|
-| PFTMK (3,5 p.) | Dato SEC 24,7 kDa / SDS 12,4 kDa → homodímero | Control de calidad | **T2** | ✅ pregunta entera en el T2 (EX-1) |
-| | 1) ITC de unión: técnica y fundamento | Interacciones | **T10** | ✅ en el T2; repaso en su tema |
-| | 2) Interpretar y consistencia con K<sub>M</sub> y k<sub>cat</sub> | Interacciones | **T10** | ✅ en el T2; repaso en su tema |
-| | ¹H-¹³C HMQC de I11 e I198 con dTMP y dGMP | RMN | **T7** | ✅ en el T2; repaso en su tema |
-| | 3) Dinámica molecular: RMSD de proteína, cadena principal y ligando | Dinámica | **T8** | ✅ en el T2; repaso en su tema |
-| | 4) Parámetro adicional de la trayectoria | Dinámica | **T10** | ✅ en el T2; repaso en su tema |
+| PFTMK (3,5 p.) | Dato SEC 24,7 kDa / SDS 12,4 kDa → homodímero | Control de calidad | dato, no apartado | 🗂 banco → T10 (va con la pregunta) |
+| | 1) ITC de unión: técnica y fundamento | Interacciones | **T10** | 🗂 banco → T10 |
+| | 2) Interpretar y consistencia con K<sub>M</sub> y k<sub>cat</sub> | Interacciones | **T10** | 🗂 banco → T10 |
+| | ¹H-¹³C HMQC de I11 e I198 con dTMP y dGMP | RMN | **T7** | 🗂 banco → T7 |
+| | 3) Dinámica molecular: RMSD de proteína, cadena principal y ligando | Dinámica | **T8** | 🗂 banco → T8 |
+| | 4) Parámetro adicional de la trayectoria | Dinámica | **T8** | 🗂 banco → T8 |
 | Protimosina α + histona H1 | smFRET: histogramas y fracción unida frente a [H1] | Espectroscopía | **T3** | pendiente |
 | | Kd frente a fuerza iónica | Interacciones | **T10** | pendiente |
 | | Fracción plegada con CD a 222 nm frente a fuerza iónica (o frente a pH, VIOQUE_4) | Espectroscopía | **T3** | pendiente |
-| | Requisitos de la muestra, controles y validación con otro método | Varios | **T10** (pregunta entera) | pendiente |
+| | Requisitos de la muestra, controles y validación con otro método | Varios | **T10** | pendiente |
 | PriB + DnaT(63–87) (3,5 p.) | ¹⁵N-HSQC valorado y CSP por residuo | RMN | **T7** | pendiente |
 | | RMSF del péptido en la dinámica | Dinámica | **T8** | pendiente |
-| | Experimento que valide la dinámica | Dinámica | **T8** (pregunta entera) | pendiente |
+| | Experimento que valide la dinámica | Dinámica | **T8** | pendiente |
 
 ### 1.ª convocatoria 2024 (recordada, `VIOQUE_2.pdf`)
 
@@ -87,18 +87,18 @@ Los ejercicios 1–6 repiten preguntas ya listadas: 1 = ARID, 2 = PFTMK, 3 = met
 
 | Ejercicio | Apartados / técnica | Tema | Estado |
 |---|---|---|---|
-| 7. Fluorescencia y CD dan Tm distintas → intermediarios | Espectroscopía + plegamiento | **T3** y **T9** (entero) | pendiente |
+| 7. Fluorescencia y CD dan Tm distintas → intermediarios | Espectroscopía + plegamiento | **T3** y **T9** | pendiente |
 | 8. Mutantes, K<sub>M</sub> y pH (recordado) | Interacciones / cinética | **T10** | pendiente |
-| 9. Cucurbiturilos: CD, DSC, dispersión de luz, SPR e ITC (recordado) | Dispersión de luz | **T2** | ✅ entera en el T2 (EX-5) |
-| | CD según cuánto macrociclo se añade | **T3** | ✅ en el T2; repaso en su tema |
-| | DSC | **T9** | ✅ en el T2; repaso en su tema |
-| | SPR e ITC | **T10** | ✅ en el T2; repaso en su tema |
+| 9. Cucurbiturilos: CD, DSC, dispersión de luz, SPR e ITC (recordado) | CD (lo que pregunta) | **T3** | 🗂 banco → T3 |
+| | CD según cuánto macrociclo se añade | **T3** | 🗂 banco → T3 |
+| | DSC | **T9** | 🗂 banco → T9 |
+| | SPR e ITC | **T10** | 🗂 banco → T10 |
 | 10. Factores B, Zn²⁺, R = 0,202 y Ramachandran (recordado) | Rayos X | **T6** | pendiente |
 | 11. EMSA para medir la afinidad proteína–ADN | Interacciones / ácidos nucleicos | **T10** y **T14** | pendiente |
-| 12. PTR1: a) dinámica (RMSD, RMSF, Rg); b) SPR; c) cribado por STD | Dinámica + interacciones | **T8** (a) y **T10** (b, c, entero) | pendiente |
-| 13. SLR1 + GID1/GA: i) SEC (1 p.); ii) control (0,5) | Control de calidad | **T2** | ✅ pregunta entera en el T2 (EX-3) |
-| | iii) ITC (1 p.); iv) dato que no se ve en la representación (0,5) | Interacciones | **T10** | ✅ en el T2; repaso en su tema |
-| 14. Colágeno: a) CD a 225 nm frente a T; b) aminoácidos de las repeticiones; c) factores B de GPO/POG; d) DSC | Espectroscopía, proteínas, rayos X, plegamiento | **T1** (b), **T3** (a), **T6** (c), **T9** (d) | ✅ entera en el T1 (EX-6) |
+| 12. PTR1: a) dinámica (RMSD, RMSF, Rg); b) SPR; c) cribado por STD | Dinámica + interacciones | **T8** (a) y **T10** (b, c) | pendiente |
+| 13. SLR1 + GID1/GA: i) SEC (1 p.); ii) control (0,5) | Control de calidad | **T2** | ✅ T2 (EX-2, i y ii) |
+| | iii) ITC (1 p.); iv) dato que no se ve en la representación (0,5) | Interacciones | **T10** | 🗂 banco → T10 |
+| 14. Colágeno: a) CD a 225 nm frente a T; b) aminoácidos de las repeticiones; c) factores B de GPO/POG; d) DSC | Espectroscopía, proteínas, rayos X, plegamiento | **T1** (b), **T3** (a), **T6** (c), **T9** (d) | ✅ T1 (EX-6, solo b); a, c, d 🗂 banco |
 
 ### Diapositivas (tests del profesor)
 
@@ -131,4 +131,5 @@ Todas en `examenes/acidos_nucleicos/PREGUNTAS_ACIDOS_NUCLEICOS.md`:
 
 - **Técnicas:** 10 preguntas largas de examen + 8 ejercicios de práctica nuevos de VIOQUE_3 (7–14) + 9 preguntas recordadas de 2024 + 2 tests de diapositivas.
 - **Ácidos nucleicos:** 13 preguntas cortas.
-- **Hechos (enteros):** T1 → Enero 2026 pregunta 1, 2024-2, 2024-3, colágeno (VIOQUE_3-14), Test 1 y Test 2. T2 → PFTMK, Diciembre 2019-2, SLR1 (VIOQUE_3-13), Enero 2025 pregunta 2 y cucurbiturilos (VIOQUE_3-9).
+- **En los PDF:** T1 → Enero 2026 1.1, 2024-2, 2024-3, colágeno b, Test 1 y Test 2. T2 → Diciembre 2019-2 y SLR1 i–ii.
+- **Resueltos y guardados en el banco** (`herramientas/fuentes_md/emm/banco_otros_temas.md`): Enero 2026 1.2–1.3 (T3); colágeno a (T3), c (T6), d (T9); PFTMK (T10, T7, T8); SLR1 iii–iv (T10); Enero 2025-2 CDK2 (T10, T6); cucurbiturilos (T3, T9, T10).
