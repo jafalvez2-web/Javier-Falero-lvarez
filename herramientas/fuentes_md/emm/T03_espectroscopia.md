@@ -119,7 +119,7 @@ Los anillos aromáticos de **Trp, Tyr y Phe** tienen electrones π deslocalizado
 [[IMG img/emm03/f_cromoforos.jpg 100%]]
 <p class="cap">Izquierda: el espectro de una proteína (escala logarítmica) está dominado por el enlace peptídico por debajo de 240 nm y por los aromáticos hacia 280 nm. Derecha: ε del Trp, la Tyr y la Phe. Por eso medir a 280 nm es, en la práctica, contar Trp y Tyr.</p>
 
-[[IMG img/emm03/r3_aromat.jpg 48%]]
+[[IMG img/emm03/r3_aromat.jpg 70%]]
 
 <p class="cap">Lisozima de clara de huevo (PDB 2LZT) con sus aromáticos en barras: 6 Trp (morado), 3 Tyr (verde) y 3 Phe (naranja). Con la tabla: ε₂₈₀ ≈ 6 × 5500 + 3 × 1490 ≈ 37 500 M⁻¹ cm⁻¹ (más algo de sus 4 disulfuros); los Trp mandan.</p>
 
@@ -137,7 +137,7 @@ Los **grupos prostéticos** absorben «según su naturaleza» (T3 diap. 10). ⚠
 
 La **histidina** no es un cromóforo en las proteínas, salvo cuando forma **radicales** por transferencia de electrones en algunos péptidos (T3 diap. 12); y el cromóforo de la **GFP** contiene un anillo de **imidazolio** parecido al de la His⁺. No hace falta que te lo aprendas.
 
-[[IMG img/emm03/t3_gfp.jpg 32%]]
+[[IMG img/emm03/t3_gfp.jpg 60%]]
 <p class="cap">GFP (PDB 1EMA): un barril β de 11 hebras con el cromóforo (esferas) protegido en el centro. El cromóforo se forma solo, por ciclación de tres residuos de la propia cadena (Ser-Tyr-Gly).</p>
 
 # 4.Fluorescencia
@@ -193,7 +193,7 @@ La diapositiva lo resume en tres frases (T3 diap. 16): **el rendimiento cuántic
 
 **El ejemplo clásico de que la intensidad puede subir: el citocromo c.** Su único Trp (W59) está pegado al **hemo**, que absorbe justo donde emite el Trp y le roba la energía por FRET: en la proteína plegada la fluorescencia está **casi apagada**. Al desplegarse, el Trp se aleja del hemo y la fluorescencia **aumenta muchísimo**. (Es el ejemplo que sale en las respuestas de tus compañeros del ejercicio 7 de VIOQUE_3.)
 
-[[IMG img/emm03/t3_cytc.jpg 42%]]
+[[IMG img/emm03/t3_cytc.jpg 60%]]
 <p class="cap">Citocromo c de caballo (PDB 1HRC): el Trp59 (naranja) está pegado al hemo (gris), que le apaga la fluorescencia. Al desplegarse se separan y la fluorescencia sube.</p>
 
 **El pH también cambia la fluorescencia** del Trp libre (T3 diap. 15): a pH 2, 7 y 12 cambian la intensidad de absorción y de emisión, porque se protonan o desprotonan los grupos cercanos al anillo. Es otro ejemplo de que **las propiedades de un fluoróforo dependen del ambiente**.

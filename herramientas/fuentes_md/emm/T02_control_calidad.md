@@ -226,7 +226,7 @@ Las dos cosas significan «varias cadenas juntas», pero son muy distintas (T2 p
 [[IMG img/emm02/f_olig_agreg.jpg 100%]]
 
 - Un **oligómero** es parte del **estado nativo**: un **número fijo** de subunidades unidas por **contactos específicos**, como la hemoglobina (tetrámero). Todas las partículas son iguales (**monodisperso**) y es funcional.
-[[IMG img/emm02/r2_hb.jpg 42%]]
+[[IMG img/emm02/r2_hb.jpg 60%]]
 
 <p class="cap">Un oligómero de verdad: la hemoglobina (PDB 4HHB), dos cadenas α y dos β (cada una de un color), siempre 4 y siempre unidas por los mismos contactos. Cada cadena lleva su hemo (barras).</p>
 

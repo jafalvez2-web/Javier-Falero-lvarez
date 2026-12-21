@@ -55,12 +55,16 @@ const lib = fs.readFileSync(path.join(__dirname,'node_modules/3dmol/build/3Dmol-
         }
       }
       if (j.lines) for (const L of j.lines) { const A = v.selectedAtoms(L.a)[0], B = v.selectedAtoms(L.b)[0]; if (A && B) { v.addCylinder({start:{x:A.x,y:A.y,z:A.z}, end:{x:B.x,y:B.y,z:B.z}, radius:0.25, color:L.color||'black', dashed:true, dashLength:0.8, gapLength:0.5, fromCap:1, toCap:1}); if (L.text) v.addLabel(L.text,{position:{x:(A.x+B.x)/2,y:(A.y+B.y)/2,z:(A.z+B.z)/2}, inFront:true, fontSize:L.size||20, fontColor:'black', backgroundColor:'white', backgroundOpacity:0.9}); } }
-      if (j.labels) for (const L of j.labels) { const at = v.selectedAtoms(L.sel); if (at.length) v.addLabel(L.text,{position:at[0], inFront:true, fontSize:L.size||20, fontColor:L.color||'black', backgroundColor:L.bg||'white', backgroundOpacity:L.bgo===undefined?0.85:L.bgo, borderThickness:0, screenOffset:L.off||{x:0,y:0}}); }
+      window.__co = [];
+      if (j.labels && j.callout) for (const L of j.labels) { const at = v.selectedAtoms(L.sel); if (at.length) { const c = at.reduce((s,a)=>({x:s.x+a.x/at.length,y:s.y+a.y/at.length,z:s.z+a.z/at.length}),{x:0,y:0,z:0}); window.__co.push({L, c}); } }
+      if (j.labels && !j.callout) for (const L of j.labels) { const at = v.selectedAtoms(L.sel); if (at.length) v.addLabel(L.text,{position:at[0], inFront:true, fontSize:L.size||20, fontColor:L.color||'black', backgroundColor:L.bg||'white', backgroundOpacity:L.bgo===undefined?0.85:L.bgo, borderThickness:0, screenOffset:L.off||{x:0,y:0}}); }
       v.zoomTo(sel);
       if (j.rot) for (const [ax,deg] of j.rot) v.rotate(deg,ax);
       if (j.zoom) v.zoom(j.zoom);
       v.render();
+      window.__co = window.__co.map(o => Object.assign({}, o.L, {pos: v.modelToScreen(o.c)}));
     }, [pdb,j]);
+    if (j.callout) { const co = await p.evaluate(() => window.__co); fs.writeFileSync(path.join(out, j.name + '.json'), JSON.stringify(co)); }
     await p.waitForTimeout(700);
     await p.screenshot({path: path.join(out, j.name + '.png')});
     console.log('ok', j.name);

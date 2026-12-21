@@ -342,7 +342,7 @@ Los **giros** son tramos cortos que **invierten la dirección de la cadena** (T1
 
 Los **lazos** son regiones sin un patrón regular y suelen estar en la **superficie**, expuestos al disolvente.
 
-[[IMG img/emm01/r_loop.jpg 48%]]
+[[IMG img/emm01/r_loop.jpg 60%]]
 
 <p class="cap">Citocromo c (PDB 1HRC): las hélices en rojo y dos lazos largos (morado, residuos 40–57, y magenta, 70–85) que rodean el hemo (barras grises). Son tramos sin hélice ni lámina, en la superficie de la proteína. Los lazos de este tipo, cuyos extremos quedan muy juntos, se llaman <b>lazos Ω</b> (⚠️ el nombre no viene en las diapositivas).</p>
 
@@ -370,7 +370,9 @@ Dos hélices unidas por un giro corto (T1 p. 26). Aparece en proteínas que **un
 
 [[IMG img/emm01/d52.jpg 55%]]
 
-[[IMG img/emm01/r_ef.jpg 49%]] [[IMG img/emm01/r_hth.jpg 49%]]
+[[IMG img/emm01/r_ef.jpg 95%]]
+
+[[IMG img/emm01/r_hth.jpg 80%]]
 
 <p class="cap">Izquierda: calmodulina (PDB 1CLL), con 4 manos EF (2 en cada lóbulo); cada Ca²⁺ (esfera verde) está sujeto por el lazo que une dos hélices. La hélice larga del centro no es otro motivo: es la última hélice de la mano EF 2 que sigue sin cortarse y hace de primera hélice de la mano EF 3, uniendo los dos lóbulos (⚠️ en disolución su parte central es flexible). Derecha: represor del fago λ unido a DNA (PDB 1LMB): la hélice de reconocimiento (rojo) se mete en el surco mayor del DNA (azul) y la otra hélice del motivo (amarillo) la sostiene.</p>
 
@@ -378,7 +380,9 @@ Dos hélices unidas por un giro corto (T1 p. 26). Aparece en proteínas que **un
 
 **Dos hebras antiparalelas consecutivas unidas por un giro corto** (T1 p. 29). La cadena llega al final de una hebra, da un giro cerrado y vuelve pegada a sí misma. Es la forma más sencilla de construir una lámina antiparalela.
 
-[[IMG img/emm01/m_hairpin.jpg 30%]] [[IMG img/emm01/d58.jpg 49%]]
+[[IMG img/emm01/m_hairpin.jpg 40%]]
+
+[[IMG img/emm01/d58.jpg 49%]]
 
 <p class="cap">Izquierda: horquilla β real (residuos 1–17 de la ubiquitina). Derecha: T1 p. 29.</p>
 
@@ -386,7 +390,9 @@ Dos hélices unidas por un giro corto (T1 p. 26). Aparece en proteínas que **un
 
 **Dos hebras paralelas de la misma lámina, conectadas por una hélice α** que pasa por encima (T1 p. 30). Dos hebras paralelas no se pueden unir con un giro corto, porque la primera acaba en un extremo de la lámina y la segunda empieza en el otro. Hace falta un conector que vuelva atrás, y la hélice lo hace. Además, la hélice no está colocada al azar: **empaqueta su cara apolar contra la cara apolar de la lámina** (efecto hidrofóbico, T1 p. 30). ⚠️ El cruce es casi siempre **dextrógiro** (no viene escrito en la diapositiva).
 
-[[IMG img/emm01/m_bab.jpg 33%]] [[IMG img/emm01/d59.jpg 49%]]
+[[IMG img/emm01/m_bab.jpg 60%]]
+
+[[IMG img/emm01/d59.jpg 49%]]
 
 <p class="cap">Izquierda: β-α-β real (residuos 1–40 de la flavodoxina). Derecha: T1 p. 30.</p>
 
@@ -489,7 +495,9 @@ Solo tienen hélices (T1 p. 33–34). Lo que decide la forma es **cómo se empaq
 
 Varias hélices **antiparalelas**, con los ejes **casi paralelos**, empaquetadas como los cilindros de un manojo y con sus caras hidrofóbicas hacia el centro. El ejemplo del profesor es el **citocromo b562**, un **haz de 4 hélices** que une un grupo hemo.
 
-[[IMG img/emm01/t_b562.jpg 30%]] [[IMG img/emm01/d67.jpg 49%]]
+[[IMG img/emm01/t_b562.jpg 50%]]
+
+[[IMG img/emm01/d67.jpg 49%]]
 
 <p class="cap">Izquierda: citocromo b562 (PDB 256B). Derecha: T1 p. 34.</p>
 
@@ -504,7 +512,9 @@ Dos o más hélices α **enrolladas una sobre otra**, como los cabos de una cuer
 
 Ejemplos: la **cremallera de leucinas** (GCN4) y la **α-queratina** (T1 p. 41).
 
-[[IMG img/emm01/t_cc.jpg 26%]] [[IMG img/emm01/d55.jpg 49%]]
+[[IMG img/emm01/t_cc.jpg 60%]]
+
+[[IMG img/emm01/d55.jpg 49%]]
 
 <p class="cap">Izquierda: cremallera de leucinas de GCN4 (PDB 2ZTA), dos hélices en colores distintos. Derecha: T1 p. 28.</p>
 
@@ -514,7 +524,9 @@ Ejemplos: la **cremallera de leucinas** (GCN4) y la **α-queratina** (T1 p. 41).
 
 Son proteínas de **forma globular** (T1 p. 34) con **8 hélices (A–H)** unidas por lazos de longitud variable y un **grupo hemo** alojado en un bolsillo. El hemo es una molécula plana y muy apolar, así que queda **en un bolsillo hidrofóbico** entre las hélices, protegido del agua. Las hélices que van seguidas en la secuencia no tienen por qué quedar juntas en el espacio.
 
-[[IMG img/emm01/t_mb.jpg 45%]] [[IMG img/emm01/d68.jpg 49%]]
+[[IMG img/emm01/t_mb.jpg 60%]]
+
+[[IMG img/emm01/d68.jpg 49%]]
 
 <p class="cap">Izquierda: mioglobina (PDB 1A6M) con el hemo en barras. Derecha: T1 p. 34.</p>
 
@@ -528,7 +540,9 @@ Tienen hélices y hebras alternadas y **láminas paralelas** (T1 p. 35–36). So
 
 ## 8.1 Barril α/β o barril TIM
 
-[[IMG img/emm01/t_tim_top.jpg 40%]] [[IMG img/emm01/t_tim_rb.jpg 40%]]
+[[IMG img/emm01/t_tim_top.jpg 70%]]
+
+[[IMG img/emm01/t_tim_rb.jpg 60%]]
 
 <p class="cap">Triosa fosfato isomerasa (PDB 7TIM) vista desde arriba del barril: izquierda por estructura secundaria y derecha en arcoíris (N azul → C rojo).</p>
 
@@ -542,7 +556,9 @@ Su nombre viene de la **triosa fosfato isomerasa (TIM)**. Se construye repitiend
 
 [[IMG img/emm01/f_tim_esq.jpg 55%]]
 
-[[IMG img/emm01/t_tim_side.jpg 38%]] [[IMG img/emm01/d70.jpg 49%]]
+[[IMG img/emm01/t_tim_side.jpg 60%]]
+
+[[IMG img/emm01/d70.jpg 49%]]
 
 <p class="cap">Izquierda: el mismo barril visto de lado. Derecha: T1 p. 35.</p>
 
@@ -552,7 +568,9 @@ Su nombre viene de la **triosa fosfato isomerasa (TIM)**. Se construye repitiend
 
 Es la misma idea, pero **la lámina no se cierra**: queda una **lámina central, mayoritariamente paralela, con hélices empaquetadas a los dos lados** (T1 p. 36). Es una familia muy variable: cambia el número de hebras, su orden en la lámina no tiene por qué coincidir con el de la secuencia y puede haber alguna antiparalela. El **centro activo** está en una **hendidura** que se forma donde se invierte el orden de las hebras. El ejemplo del profesor es la **lactato deshidrogenasa**, cuyo dominio de unión al NAD⁺ es un **plegamiento de Rossmann**. Otro ejemplo es la **flavodoxina**.
 
-[[IMG img/emm01/t_ldh.jpg 36%]] [[IMG img/emm01/d71.jpg 49%]]
+[[IMG img/emm01/t_ldh.jpg 60%]]
+
+[[IMG img/emm01/d71.jpg 49%]]
 
 <p class="cap">Izquierda: dominio de unión a NAD de la lactato deshidrogenasa (PDB 1PZG, residuos 20–165). Derecha: T1 p. 36.</p>
 
@@ -568,7 +586,9 @@ Está formada por **unidades β-lazo-α repetidas** muchas veces (T1 p. 36):
 
 **¿Por qué se curva?** Las hélices ocupan más volumen que las hebras. Al estar todas en la cara externa, la estructura se curva, igual que se curva un libro si pones algo más grueso en un lado. Ejemplo: el **inhibidor de ribonucleasa**.
 
-[[IMG img/emm01/t_lrr.jpg 45%]] [[IMG img/emm01/d72.jpg 49%]]
+[[IMG img/emm01/t_lrr.jpg 75%]]
+
+[[IMG img/emm01/d72.jpg 49%]]
 
 <p class="cap">Izquierda: inhibidor de ribonucleasa (PDB 1A4Y). Derecha: T1 p. 36.</p>
 
@@ -592,7 +612,9 @@ Una lámina **antiparalela** que **se cierra sobre sí misma** formando un cilin
 
 Ejemplo: la **GFP** (proteína verde fluorescente), un barril de **11 hebras** con una hélice que lo atraviesa **por dentro** y que lleva el **cromóforo**.
 
-[[IMG img/emm01/t_gfp.jpg 36%]] [[IMG img/emm01/t_gfp_top.jpg 36%]]
+[[IMG img/emm01/t_gfp.jpg 60%]]
+
+[[IMG img/emm01/t_gfp_top.jpg 65%]]
 
 <p class="cap">GFP (PDB 1EMA) de lado y desde arriba.</p>
 
@@ -602,7 +624,9 @@ Ejemplo: la **GFP** (proteína verde fluorescente), un barril de **11 hebras** c
 
 Varias **láminas de 4 hebras antiparalelas** (las **palas**) dispuestas **radialmente alrededor de un eje central**, como las aspas de una hélice de barco (T1 p. 38). Cada pala empaqueta su cara hidrofóbica contra la siguiente. Suelen tener **de 4 a 8 palas**. El ejemplo del profesor es la **neuraminidasa (sialidasa)**, con 6.
 
-[[IMG img/emm01/t_neu.jpg 40%]] [[IMG img/emm01/t_neu_rb.jpg 40%]]
+[[IMG img/emm01/t_neu.jpg 55%]]
+
+[[IMG img/emm01/t_neu_rb.jpg 55%]]
 
 <p class="cap">Sialidasa (PDB 1EUR) vista desde el eje del propulsor. En el arcoíris se ve que cada pala es un tramo seguido de la secuencia.</p>
 
@@ -618,7 +642,9 @@ Son **dos láminas antiparalelas enfrentadas por sus caras hidrofóbicas**, con 
 - la **plastocianina** (T1 p. 25);
 - los **dominios de inmunoglobulina**.
 
-[[IMG img/emm01/t_cry.jpg 44%]] [[IMG img/emm01/d76.jpg 49%]]
+[[IMG img/emm01/t_cry.jpg 85%]]
+
+[[IMG img/emm01/d76.jpg 49%]]
 
 <p class="cap">Izquierda: γ-cristalina (PDB 1ELP), dos dominios. Derecha: T1 p. 38.</p>
 
@@ -626,7 +652,9 @@ Son **dos láminas antiparalelas enfrentadas por sus caras hidrofóbicas**, con 
 
 También es un **sándwich β** de dos láminas, pero sus 8 hebras siguen la conectividad del brazo de gitano (apartado 5.2). Ejemplos: el **TNF-α**, las proteínas de la **cápside de muchos virus**, la concanavalina A y la proteína YPM de la diapositiva (T1 p. 31).
 
-[[IMG img/emm01/t_tnf.jpg 30%]] [[IMG img/emm01/t_tnf_rb.jpg 30%]]
+[[IMG img/emm01/t_tnf.jpg 45%]]
+
+[[IMG img/emm01/t_tnf_rb.jpg 45%]]
 
 <p class="cap">Monómero de TNF-α (PDB 1TNF). En el arcoíris se ve que las hebras vecinas no son consecutivas en la secuencia.</p>
 
@@ -643,7 +671,9 @@ También es un **sándwich β** de dos láminas, pero sus 8 hebras siguen la con
 
 En lugar de una lámina plana, la cadena **se enrolla como un solenoide** y en cada vuelta coloca 2 o 3 hebras cortas. Las vueltas se apilan, de modo que cada hebra queda encima de la de la vuelta anterior y forma puentes de H con ella. Así se forman **láminas paralelas** a lo largo del eje (T1 p. 39). Ejemplo: la **pectato liasa**.
 
-[[IMG img/emm01/t_pel.jpg 32%]] [[IMG img/emm01/d77.jpg 49%]]
+[[IMG img/emm01/t_pel.jpg 60%]]
+
+[[IMG img/emm01/d77.jpg 49%]]
 
 <p class="cap">Izquierda: pectato liasa C (PDB 1AIR). Derecha: T1 p. 39.</p>
 
@@ -657,7 +687,9 @@ En lugar de una lámina plana, la cadena **se enrolla como un solenoide** y en c
 
 Las hélices y las hebras están en **regiones separadas de la secuencia**, sin alternarse, y las láminas suelen ser **antiparalelas** (T1 p. 39). Ejemplos: la **interleucina 8** (una lámina de 3 hebras con una hélice C-terminal encima), la **lisozima** y la **ubiquitina**.
 
-[[IMG img/emm01/t_lyz.jpg 38%]] [[IMG img/emm01/d78.jpg 49%]]
+[[IMG img/emm01/t_lyz.jpg 60%]]
+
+[[IMG img/emm01/d78.jpg 49%]]
 
 <p class="cap">Izquierda: lisozima de huevo (PDB 1LYZ): una región de hélices (roja) y otra de lámina antiparalela (azul). Derecha: T1 p. 39, IL-8.</p>
 
@@ -665,7 +697,9 @@ Las hélices y las hebras están en **regiones separadas de la secuencia**, sin 
 
 Tienen **menos de 60 aminoácidos**, **poca estructura secundaria**, y se estabilizan con **puentes disulfuro** o **cationes metálicos unidos** (T1 p. 40). El motivo es que con tan pocos residuos **no se puede formar un núcleo hidrofóbico** suficiente para mantener el plegamiento. Lo que la estructura no consigue con interacciones débiles lo consigue con **enlaces covalentes S–S** entre Cys, que actúan como grapas, o con la coordinación de un metal.
 
-[[IMG img/emm01/t_crn.jpg 38%]] [[IMG img/emm01/d79.jpg 49%]]
+[[IMG img/emm01/t_crn.jpg 60%]]
+
+[[IMG img/emm01/d79.jpg 49%]]
 
 <p class="cap">Izquierda: crambina (PDB 1CRN, 46 aa) con sus 6 Cys (3 puentes disulfuro) en naranja. Derecha: T1 p. 40, α-bungarotoxina.</p>
 
@@ -689,7 +723,9 @@ Son **alargadas**, tienen **función estructural** y una **secuencia muy repetit
 
 Las tres cadenas del colágeno se mantienen unidas por puentes de H **(Gly)N–H···O=C(X)** (T1 p. 20).
 
-[[IMG img/emm01/t_col.jpg 18%]] [[IMG img/emm01/d39.jpg 49%]]
+[[IMG img/emm01/t_col.jpg 40%]]
+
+[[IMG img/emm01/d39.jpg 49%]]
 
 <p class="cap">Izquierda: péptido de colágeno (PDB 1BKV), tres cadenas. Derecha: T1 p. 20.</p>
 
@@ -704,7 +740,9 @@ En el interior de la bicapa lipídica hay dos condiciones que la proteína tiene
 
 [[IMG img/emm01/f_membrana.jpg 100%]]
 
-[[IMG img/emm01/t_br.jpg 26%]] [[IMG img/emm01/t_porin.jpg 32%]]
+[[IMG img/emm01/t_br.jpg 50%]]
+
+[[IMG img/emm01/t_porin.jpg 70%]]
 
 <p class="cap">Bacteriorrodopsina (PDB 1C3W) y porina OmpF (PDB 2OMF).</p>
 
@@ -813,7 +851,7 @@ Es la pregunta 1 del examen de Enero 2026 **tal cual**, con el apartado que es d
 
 **Qué hay en la figura:** una sola cadena con **dos mitades**, el **lóbulo N** y el **lóbulo C**, unidas por un **conector** (*linker*). Cada lóbulo tiene **dos subdominios** (N1 y N2, C1 y C2), y entre ellos queda una **hendidura** donde se uniría el hierro (*Iron Binding Cleft*). Están marcados **8 triptófanos** en naranja.
 
-[[IMG img/emm01/t_2hau_dom.jpg 55%]]
+[[IMG img/emm01/t_2hau_dom.jpg 80%]]
 
 <p class="cap">2HAU coloreada por subdominios (rangos aproximados): N1 en amarillo, N2 en rosa, C1 en lila, C2 en turquesa, conector en gris y Trp en naranja.</p>
 
