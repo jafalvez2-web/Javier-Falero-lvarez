@@ -35,16 +35,16 @@ def aaimg(smi, w=240, h=200):
 
 # ---------- 1. Familias ----------
 rows = [
- ('1. Solo carbonos e hidrógenos  →  «aceite» (apolares)', [
+ ('1. Alifáticos: solo C e H  →  apolares (hidrofóbicos)', [
    ('Gly', 'NCC(=O)O', 'nada'), ('Ala', 'NC(C)C(=O)O', '+1 C'), ('Val', 'NC(C(C)C)C(=O)O', 'se abre en «Y»\nnada más salir'),
    ('Leu', 'NC(CC(C)C)C(=O)O', 'un C más y\nluego la «Y»'), ('Ile', 'NC(C(C)CC)C(=O)O', 'se abre pronto,\nun brazo largo')]),
- ('2. Cambia una pieza y cambia el carácter', [
+ ('2. Añadir un grupo polar (–OH, –SH) cambia el carácter', [
    ('Ala', 'NC(C)C(=O)O', ''), ('Ser', 'NC(CO)C(=O)O', 'Ala + OH\n→ polar'), ('Cys', 'NC(CS)C(=O)O', 'Ser con S\nen vez de O'),
    ('Val', 'NC(C(C)C)C(=O)O', ''), ('Thr', 'NC(C(O)C)C(=O)O', 'Val con OH\nen una punta')]),
- ('3. Ácidos (−) y sus «primos» amida (sin carga)', [
+ ('3. Ácidos (carboxilato, −) y sus amidas (polares sin carga)', [
    ('Asp', 'NC(CC(=O)[O-])C(=O)O', 'punta: 2 O\ncarga −'), ('Asn', 'NC(CC(N)=O)C(=O)O', 'un O → NH₂\nsin carga'),
    ('Glu', 'NC(CCC(=O)[O-])C(=O)O', 'Asp + 1 C'), ('Gln', 'NC(CCC(N)=O)C(=O)O', 'Asn + 1 C'), ('Met', 'NC(CCSC)C(=O)O', 'S en medio\n(apolar)')]),
- ('4. Anillos y cadenas largas con N (básicos, +)', [
+ ('4. Aromáticos, imidazol y amina', [
    ('Phe', 'NC(Cc1ccccc1)C(=O)O', 'hexágono'), ('Tyr', 'NC(Cc1ccc(O)cc1)C(=O)O', 'Phe + OH'), ('Trp', 'NC(Cc1c[nH]c2ccccc12)C(=O)O', 'dos anillos\ncon un N'),
    ('His', 'NC(Cc1c[nH]cn1)C(=O)O', 'anillo de 5\ncon 2 N'), ('Lys', 'NC(CCCC[NH3+])C(=O)O', 'cadena larga\n+ 1 N (+)'), ]),
 ]
@@ -87,22 +87,22 @@ fig.savefig(OUT + 'f_arbol.png', dpi=130, bbox_inches='tight'); plt.close(fig)
 # ---------- 3. Por qué polar / apolar ----------
 fig, axs = plt.subplots(1, 3, figsize=(11, 3.4))
 for a in axs: a.axis('off'); a.set_xlim(0, 10); a.set_ylim(0, 6)
-a = axs[0]; a.set_title('C–H: reparto justo', fontsize=11, color=BR, fontweight='bold')
+a = axs[0]; a.set_title('Enlace C–H: apolar', fontsize=11, color=BR, fontweight='bold')
 a.add_patch(Circle((3.5, 3.2), 1.0, fc='#bbbbbb', ec='k')); a.text(3.5, 3.2, 'C', ha='center', va='center', fontsize=14)
 a.add_patch(Circle((6.5, 3.2), 0.7, fc='white', ec='k')); a.text(6.5, 3.2, 'H', ha='center', va='center', fontsize=13)
-a.plot([4.5, 5.8], [3.2, 3.2], 'k', lw=3); a.text(5, 1.2, 'Los electrones están en medio:\nno hay polos → no «agarra» agua\n= ACEITE (apolar)', ha='center', fontsize=9.5)
-a = axs[1]; a.set_title('O–H (o N–H): el O se queda los e⁻', fontsize=11, color=BR, fontweight='bold')
+a.plot([4.5, 5.8], [3.2, 3.2], 'k', lw=3); a.text(5, 1.2, 'Electronegatividad parecida:\nlos e⁻ quedan en medio, sin dipolo\n→ hidrofóbico', ha='center', fontsize=9.5)
+a = axs[1]; a.set_title('Enlace O–H (o N–H): polar', fontsize=11, color=BR, fontweight='bold')
 a.add_patch(Circle((3.5, 3.2), 1.0, fc='#e8202a', ec='k')); a.text(3.5, 3.2, 'O', ha='center', va='center', fontsize=14, color='w')
 a.add_patch(Circle((6.5, 3.2), 0.7, fc='white', ec='k')); a.text(6.5, 3.2, 'H', ha='center', va='center', fontsize=13)
 a.plot([4.5, 5.8], [3.2, 3.2], 'k', lw=3); a.text(3.5, 4.6, 'δ−', ha='center', fontsize=14, color='#e8202a'); a.text(6.5, 4.3, 'δ+', ha='center', fontsize=14, color='#1f3fd1')
-a.text(5, 1.2, 'Un extremo algo negativo y otro\nalgo positivo → se pega al agua\n= POLAR', ha='center', fontsize=9.5)
+a.text(5, 1.2, 'El O, más electronegativo, atrae\nlos e⁻: dipolo δ−/δ+\n→ hidrofílico', ha='center', fontsize=9.5)
 a = axs[2]; a.set_title('Puente de hidrógeno', fontsize=11, color=BR, fontweight='bold')
 for x, lab, c in [(1.3, 'N', '#1f3fd1'), (8.4, 'O', '#e8202a')]:
     a.add_patch(Circle((x, 3.2), 0.9, fc=c, ec='k')); a.text(x, 3.2, lab, ha='center', va='center', fontsize=13, color='w')
 a.add_patch(Circle((3.6, 3.2), 0.6, fc='white', ec='k')); a.text(3.6, 3.2, 'H', ha='center', va='center', fontsize=12)
 a.plot([2.2, 3.0], [3.2, 3.2], 'k', lw=3); a.plot([4.3, 7.4], [3.2, 3.2], 'k:', lw=2.5)
 a.text(3.6, 4.3, 'δ+', ha='center', fontsize=13, color='#1f3fd1'); a.text(8.4, 4.5, 'δ−', ha='center', fontsize=13, color='#e8202a')
-a.text(5, 1.0, 'El H «pelado» (δ+) se pega a un O\no N de otro sitio (δ−). Débil solo,\nfuerte cuando hay muchos (velcro)', ha='center', fontsize=9.5)
+a.text(5, 1.0, 'Dador (N–H, O–H) · · · aceptor\n(par de e⁻ libre de un O o N).\nDébil solo, fuerte en conjunto', ha='center', fontsize=9.5)
 fig.tight_layout(); fig.savefig(OUT + 'f_polar.png', dpi=130, bbox_inches='tight'); plt.close(fig)
 
 # ---------- 4. pKa y carga ----------
@@ -133,7 +133,7 @@ a.text(0, 1.62, 'Hélice vista desde su eje: cada residuo gira 100°', ha='cente
 a.text(0, -1.62, 'a (1) y d (4) caen en la MISMA cara', ha='center', fontsize=9.5)
 a = axs[1]; a.axis('off'); a.set_xlim(0, 10); a.set_ylim(0, 6)
 a.text(0, 5.3, '¿Por qué una Leu cada 7?', fontsize=12, fontweight='bold', color=BR)
-a.text(0, 4.9, '• Una vuelta de hélice α = 3,6 residuos.\n• 2 vueltas ≈ 7 residuos: el residuo 8 vuelve\n  a caer justo encima del 1.\n• Si pones hidrofóbicos en a y d (1 y 4, 8 y 11…),\n  todos quedan en una franja de la misma cara.\n• Esa franja de «aceite» no quiere agua: dos hélices\n  se pegan por ella y se enrollan (coiled coil).\n• Mismo truco en la hélice anfipática: un patrón\n  apolar cada 3–4 residuos = una cara apolar.', fontsize=10.5, va='top', linespacing=1.6)
+a.text(0, 4.9, '• Una vuelta de hélice α = 3,6 residuos.\n• 2 vueltas = 7,2 ≈ 7 residuos: el residuo 8\n  cae casi encima del 1.\n• Si pones hidrofóbicos en a y d (1 y 4, 8 y 11…),\n  todos quedan en una franja de la misma cara.\n• Esa franja hidrofóbica se entierra al asociarse\n  dos hélices, que se enrollan (coiled coil).\n• Lo mismo en la hélice anfipática: un patrón\n  apolar cada 3–4 residuos = una cara apolar.', fontsize=10.5, va='top', linespacing=1.6)
 fig.tight_layout(); fig.savefig(OUT + 'f_rueda.png', dpi=130, bbox_inches='tight'); plt.close(fig)
 
 # ---------- 6. Cómo leer un Ramachandran: una estructura = un punto repetido ----------
