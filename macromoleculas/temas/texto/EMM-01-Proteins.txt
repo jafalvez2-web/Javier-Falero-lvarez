@@ -1,0 +1,1049 @@
+=== Página 1 ===
+ 14/09/2026
+ Tema 1
+ Proteínas: estructura
+ Curso 2026/27
+ Antonio J. Díaz Quintana
+1
+ Resumen
+ 1. Los aminoácidos como unidades estructurales
+ 2. Péptidos
+ • Definición y nomenclatura
+ • Enlace peptídico
+ • Secuenciación
+ 3. Restricciones conformacionales de los polipéptidos
+ 4. Elementos regulares y estructura secundaria
+ 5. Elementos de estructura secundaria:
+ • hélices
+ • láminas 
+ • giros y bucles
+ 6. Estructura supersecundaria y dominios estructurales: diagramas
+ topológicos
+ 7. Clasificación de las estructuras tridimensionales: , , /,  & ,
+ pequeñas proteínas
+ 8. Proteínas Fibrosas
+2
+ 1
+=== Página 2 ===
+ 14/09/2026
+ Bibliografía
+ • Gómez-Moreno C., & Sancho, J.
+ Estructura de Proteínas;
+ Ariel Ciencia, 2003.
+ • Whitford D.
+ Proteins: Structure and Function;
+ Wiley, 2005.
+ • Branden C. & Tooze J.
+ Introduction to protein structure.
+ Garland Publishing, 1998
+ • C.K. Mathews, K.E. Van Holde y K.G. Ahern.
+ Bioquímica.
+ Addison Wesley, 2002.
+3
+ 4
+ El protón  es
+ ligeramente
+ electrofílico
+ 
+ -AMINO
+ pKa 6.8-8.0 Cadena
+ -CARBOXILO
+ pKb 6.0-7.2 lateral
+ pKa 3.5-4.3
+ Puedes explicar lo siguiente? El valor de pKb para aminas
+ alifáticas suele ser de 4.0
+4
+ 2
+=== Página 3 ===
+ 14/09/2026
+ Isomería de los -aminoácidos
+ Fisher (1891)
+ Cahn, Ingold y Prelog (1956)
+ Configuración R Configuración S
+ D-aminoácido L-aminoácido
+5
+ 6
+ Aminoácidos de cadena lateral “no-polar”
+ C C
+ N C C
+ O
+ C
+ OXT
+ G, Gly A, Ala V, Val
+ 57.05 Da; 48 Å3; 7.2% 79.1 Da; 67 Å3; 8.3% 99.14 Da; 105 Å3; 6.6%
+ C
+ C
+ C
+ C
+ C
+ C C
+ S
+ C
+ C(S)
+ C C
+ Momento dipolar:
+ 1.56 D
+ Hayashi et al. (1981) J.
+ Mol. Spectrosc. 86, 129-
+ L, Leu M, Met 135. I, Ile
+ 113.16 Da; 124 Å3; 9.0% 131.19 Da; 124 Å3; 2.4% 113.16 Da; 124 Å3; 5.2%
+6
+ 3
+=== Página 4 ===
+ 14/09/2026
+ 7
+ Aminoácidos de cadena lateral aromática
+ La distribución de cargas en los anillos
+ aromáticos es anisotrópica: Cuadrupolo.
+ Fenilo p-hidroxi-fenilo Indol
+ F, Phe Y, Tyr W, Trp
+7
+ 8
+ Propiedades espectroscópicas de los residuos
+ aromáticos
+ Fluorescencia
+ Energía
+ Estado excitado
+ Relajación estado
+ vibracional
+ Nivel Vibrational
+ Absorción
+ Fluorescencia
+ Estado fundamental
+ Vibrational levels
+Jablonski r (Å)
+8
+ 4
+=== Página 5 ===
+ 14/09/2026
+ 9
+ Aminoácidos de cadena lateral polar neutra
+ Hidroxilos Sulfhidrilo o tiol
+ O1
+ O
+ S, Ser C2 T, Thr S C, Cys
+ C CR) C
+ Cahn tipo R
+ 87.08 Da; 73 Å3; 6.9% 101.11 Da; 93 Å3; 5.8% 103.15 Da; 86 Å3;1.7%
+ WHY?
+ Amidas
+ Pirrolidina
+ P, Pro N, Asn Q, Gln
+ 97.12 Da; 90 Å3; 5.1% 114.11 Da; 96 Å3; 4.4%
+ 128.14 Da; 114 Å3; 4.0%
+9
+ 10
+ Residuos ácidos
+ -
+ OH
+ R1 C +
+ O -
+ D, Asp E, Glu
+ pKa pKa
+ 3.9-4.0 4.3-4.5
+ 115.09 Da; 91 Å3; 5.3% 129.12 Da; 109 Å3; 6.2%
+10
+ 5
+=== Página 6 ===
+ 14/09/2026
+ 11
+ Residuos básicos
+ Imidazol (Iz) Amina Guanidinio
+ H, His K, Lys R, Arg
+ 155 Da; 2.3% 146 Da; 5.9% 174 Da; 5.1%
+11
+ TEST 1: Identifique secuencia de aminoácidos
+ H G S T G I L V
+ 45°
+12
+ 6
+=== Página 7 ===
+ 14/09/2026
+ Test 2: Identifique aminoácidos
+13
+ 14
+ Ionización de la histidina
+ Compound pKa
+ Histidine 14.4
+ Imidazole 14.2
+ +
+ - [Cu(His)2]0 11.7
+ [Co(NHpKa>143+
+ pKa=6.5 3)5Im] 10.0
+ Cytochrome c >10.5
+ Leghemoglobin a ~7.0
+ histidinio histidina histidinato
+14
+ 7
+=== Página 8 ===
+ 14/09/2026
+ Aminoácidos: índice de hidropatía
+ Asp− Asp−
+ Glu− Glu−
+ Lys+ Lys+
+ Arg+ Arg+
+ His+ His+
+ Asn Asn
+ Gln Gln
+ Ala Ala
+ Aminoácido
+ Aminoácido
+ Ser Ser
+ Asp0 Asp0
+ Thr Thr
+ His0 His0
+ Pro Pro
+ Glu0 Glu0
+ Gly Gly
+ Cys Cys
+ Met Met
+ Val Val
+ Tyr Tyr
+ Ile Ile
+ Leu Leu
+ Phe Phe
+ Trp Trp
+ −8 −6 −4 −2 0 2 4 6 −8 −6 −4 −2 0 2 4 6 8 10 12 14 16
+ GBL-wat (kJ/mol) Goctanol-wat (kJ/mol)
+ Korg-H20 = [aa]org/ [aa]H2O
+ Gorg-H20 = -R·T·ln K = -R·T·ln ([aa]org/[aa]H2O)
+ Gorg-H20= R · T · ln([aa]H2O/[aa]Org)
+ Kyte and Doolite (1982) J. Mol. Biol. 157, 132-152.
+ Wimley and White (1996) Nat. Struct. Biol. 3 (10), 842-848
+15
+ Resumen
+ 1. Los aminoácidos como unidades estructurales
+ 2. Péptidos
+ • Definición y nomenclatura
+ • Enlace peptídico
+ 3. Restricciones conformacionales de los polipéptidos
+ 4. Elementos regulares y estructura secundaria
+ 5. Elementos de estructura secundaria:
+ • hélices
+ • Hebras y láminas 
+ • giros y bucles
+ 6. Dominios estructurales:: diagramas topológicos
+ 7. Clasificación de las estructuras tridimensionales: , , /
+ ,  & , pequeñas proteínas
+ 8. Proteínas Fibrosas
+16
+ 8
+=== Página 9 ===
+ 14/09/2026
+ Introducción
+ Diversidad en
+ estructura (forma y topología)
+ y tamaño
+ Relación
+ Estructura-Función
+ (de primera clase)
+ Jöns J. Berzelius, 1838
+17
+ Niveles de estructura
+ Topología de Patrones regulares Plegamiento Oligomerización
+ los enlaces Puentes de hidrógeno Puentes de hidrógeno Puentes de hidrógeno
+ • Corta distancia • Corta distancia • Corta distancia
+ • Larga distancia • Larga distancia • Larga distancia
+ Efecto hidrófobo Efecto hidrófobo
+ Electrostática Electrostática
+18
+ 9
+=== Página 10 ===
+ 14/09/2026
+ Péptidos
+Los péptidos resultan de la
+unión covalente de amino-
+ácidos.
+Desfavorecida en medio Glicina Alanina
+acuoso.
+Pueden o no ser proteicos.
+ C-terminal
+ N-terminal
+ Plano del grupo
+ amida
+ Agua
+ Glicil-alanina
+19
+ El enlace peptídico es una amida
+ 1.124
+ 120.5
+ 1.02
+ 20
+20
+ 10
+=== Página 11 ===
+ 14/09/2026
+ Enlace peptídico
+ HÍBRIDO DE RESONANCIA
+ CONJUGACIÓN ORBITALES (DESLOCALIZACIÓN e-)
+ sp2
+  p
+ 
+  
+ sp2
+ sp2 sp2
+  p p
+ 
+ sp2 p p
+  
+ sp2 p
+ 21
+21
+ Isomería cis-trans del enlace peptídico
+Configuración trans
+ Configuración cis
+ P36 Configuración trans
+ P86
+ S35
+Configuración cis
+ E85
+ Cu1+
+ Plastocianina de Synechocystis
+ PDB: 1pcs
+ Sólo ocurre (p=1/4000) si el
+ segundo residuo es prolina.
+22
+ 11
+=== Página 12 ===
+ 14/09/2026
+ Restricciones conformacionales
+ Rotación alrededor de los
+ enlaces en una cadena
+ polipeptídica.
+ Hay dos enlaces en +0.2
+ torno a los cuales
+ puede girar un plano
+ amida respecto al -0.2
+ contiguo: el enlace del
+ C con el C carbonilo
+ (y el del C con el
+ N (.
+ +0.42
+ -0.42
+23
+ Restricciones conformacionales
+ Impedimento estérico:
+ Las combinaciones de ángulos  y  que causan colisiones entre
+ átomos son muy desfavorecidas.
+  = 0 y  = 0 es una de las conformaciones no
+ permitidas.
+24
+ 12
+=== Página 13 ===
+ 14/09/2026
+ Restricciones conformacionales
+ Kumar, M. and Rathore, R.S. (2025) Ramplot […] J.Appl.Cryst.,58:630-636.
+Impedimento estérico
+ Además del propio esqueleto, los valores de  y estarán más o menos restringidos
+ según el volumen y otras propiedades de las cadenas laterales del péptido.
+25
+ Restricciones conformacionales
+ Rotación de enlaces de las cadenas laterales.
+ TENSIÓN TORSIONAL (Pitzer)
+ Alternada Eclipsada
+ Cada una de las conformaciones
+ Gauche- Anti- que puede adoptar una cadena
+ lateral se denomina ROTÁMERO.
+26
+ 13
+=== Página 14 ===
+ 14/09/2026
+ Restriciones conformacionales: estructura
+ secundaria
+ Cuando hay un
+ número mínimo de
+ aminoácidos
+ consecutivos con
+ valores de  y 
+ similares los planos
+ peptídicos se
+ disponen en patrones
+ repetitivos: La
+ estructura secundaria.
+27
+ Puentes de hidrógeno
+ En las hélices, los enlaces de hidrógeno se forman
+ localmente en la cadena polipeptídica, entre el
+ carbonilo de un enlace peptídico y el hidrógeno amida
+ de otro posterior.
+ Residuo i i+1 i+2 i+3 i+4 i+5
+ Cinta 21 Hélice 310 Hélice  Hélice 
+ Plano j j+1 j+2 j+3 j+4
+ Mathews, Bioquímica
+28
+ 14
+=== Página 15 ===
+ 14/09/2026
+ Algoritmo de Kabsh y Sander (DSSP)
+ Se basa en evaluar jerárquicamente
+ •Puentes de hidrógeno.
+ •Geometría de la cadena polipeptídica.
+ Elementos cooperativos de estructura Notaciones
+ •Hélices (helix)
+ • Al menos dos giros consecutivos G, H e I
+ •Escaleras (ladders) x, X
+ • Puentes consecutivos del mismo tipo
+ Paralelos x
+ Antiparalelos X
+ •Láminas (sheets)
+ • Escaleras conectadas por residuos comunes. E
+ •Cambio de dirección () en más de 70 º S
+ •Quiralidad: ángulo diedro 
+29
+ Estructura secundaria: predicción
+ Aminoácido Hélice  (P) Lámina ß (Pß) Giro (Pg)
+ Ala 1,29 0,90 0,78
+ Cys 1,11 0,74 0,80
+ Leu 1,30 1,02 0,59 Favorecen
+ Un ejemplo de Met 1,47 0,97 0,39 hélices 
+ Glu 1,44 0,75 1,00
+ regla de predicción: Gln 1,27 0,80 0,97
+ Seis o más residuos His 1,22 1,08 0,69
+ con P ≥ 1,03, P > Lys 1,23 0,77 0,96
+ Favorecen
+ Pß, y que no incluya Val 0,91 1,49 0,47
+ láminas ß
+ Ile 0,97 1,45 0,51
+ Pro, se predice que Phe 1,07 1,32 0,58
+ será una hélice . Tyr 0,72 1,25 1,05
+ Trp 0,99 1,14 0,75
+ Favorecen
+ Thr 0,82 1,21 1,03 giros
+ Gly 0,56 0,92 1,64
+ Ser 0,82 0,95 1,33
+ Asp 1,04 0,72 1,41
+ Asn 0,90 0,76 1,23
+ Pro 0,52 0,64 1,91
+ Arg 0,96 0,99 0,88
+30
+ 15
+=== Página 16 ===
+ 14/09/2026
+ Resumen
+ 1. Los aminoácidos como unidades estructurales
+ 2. Péptidos
+ • Definición y nomenclatura
+ • Enlace peptídico
+ 3. Restricciones conformacionales de los polipéptidos
+ 4. Elementos regulares y estructura secundaria
+ 5. Elementos de estructura secundaria:
+ • hélices
+ • Hebras y láminas 
+ • giros y bucles
+ 6. Dominios estructurales:: diagramas topológicos
+ 7. Clasificación de las estructuras tridimensionales: , , /
+ ,  & , pequeñas proteínas
+ 8. Proteínas Fibrosas
+31
+ Hélices
+ n= 5 n= 4 n= 3 n= 2 n= -3
+ Anillo Hélices (dextrógiras) Cinta plana Hélice
+ (levógira)
+ n: número de residuos por vuelta de hélice.
+ p: paso de la hélice, distancia entre dos puntos que
+ coinciden en posición.
+ d ó h: elevación, distancia vertical entre un residuo y el
+ siguiente.
+ Periodo de identidad (p): n x h Mathews, Bioquímica
+32
+ 16
+=== Página 17 ===
+ 14/09/2026
+ Hélices
+ Hélice  310 
+ 1nm
+ 0,5 nm
+ Hélice 
+ Las tres estructuras representadas
+ contienen el mismo número de
+ residuos.
+33
+ Residuos/ Elevación Nº átomos  (⁰)  (⁰) (⁰) (⁰)
+ Estructura vuelta (nm) entre enlaces de H
+ Hélice 310 3,0 0,2 10 -49 -26 +55 110
+ Hélice (3,613) 3,6 0,15 13 -57 -47 +50 90
+ Hélice  (4,416) 4,4 0,12 16 -57 -70 +35 80
+  Hélice N-terminal
+ Dextrógira
+ Longitud variable
+ Momento dipolar
+ Puentes de Hidrógeno
+ Oi-HNi+4
+ Interacciones Van der Waals favorables C- terminal
+ La hélice
+ es un dipolo.
+34
+ 17
+=== Página 18 ===
+ 14/09/2026
+ Diedro 
+ 𝐶 ,
+ 𝐶 ,
+ 𝐶 , 𝐶 ,
+ 
+ 𝐶 ,
+ 𝐶 , 𝐶 ,
+ 𝐶 , 𝛼 49,236 
+ Torsión impropio C, i , C,i+1 traza C
+ 𝛼 0 Giro o hélice dextrógira
+ 𝛼 0 Giro o hélice levógira
+35
+ Hélices anfipáticas
+ 1AL1.pdb
+ E L L K K L L E E L KG
+36
+ 18
+=== Página 19 ===
+ 14/09/2026
+ Hélices de poli-prolina
+ Rígida si aislada
+ Expone esqueleto y cadenas laterales
+ Presente en lazos de proteinas globulares
+ e IDPs
+ PPII (31)
+  (C2-7)
+  PDB: 1vzj Levógira
+      n r p H-bond
+ PPII -75 145 180 -100 125 -3.0 3.1 9.3 -
+ PPI -75 160 0 110 150 +3.3 1.7 5.6 -
+  -57.8 -47 180 50 90 +3.6 1.5 5.5 i, i+4
+37
+ Hélice poliprolina II vs hélice 
+ A3VP1 of AgI/II
+ Streptococcus annexin
+ PDB: 3IOX
+ PPII H
+38
+ 19
+=== Página 20 ===
+ 14/09/2026
+ Colágeno 3 PPII hélices superenrrolladas
+ Gly cada 3 residuos (X-Y-Gly)n
+ X, Y Pro o hidroxi-Pro (Hyp)
+ Puente hidrógeno intercatenario:
+ (Gly)NH•••O = C (X)
+ T3-785 T3-785 Idealized Idealized
+ all central zone 75 helix 107 helix
+ Helical height (Å) 8.5 (0.2) 8.7 (0.2) 8.6 8.9
+ Superhelical height (Å) 2.9 (0.2) 2.9 (0.1) 2.9 3.0
+ Helical twist (°) 46.7 (11.2) 41.2 (8.9) 51.4 36.0
+ Superhelical twist (°) -103.8 (10.4) -105.9 (9.9) -102.9 -108.0
+ PDB code: 1bkv
+ Kramer, R.,. et al. Nat Struct Mol Biol 6, 454–457 (1999).
+39
+ Colágeno
+40
+ 20
+=== Página 21 ===
+ 14/09/2026
+ Proteína anticongelante Collembola Hypogastruridae
+ Dos capas de hélices PPII ricas en Gly
+ PDB code: 3bog
+41
+ Poliglicina
+ 
+ 
+ ϕ = −150°, ψ =147°
+ ϕ = −77°, ψ = 145°
+ PGI PGII (31) 310 -helix -helix
+ (C2-5) (C2-7) (3,613) (4,416)
+42
+ 21
+=== Página 22 ===
+ 14/09/2026
+ Láminas 
+ Tipo de Residuos Elevación  (o)  (o)  (o)  (o)
+ estructura /vuelta (nm)
+ Lámina  paral. 2,0 0,32 -119 +113 -175 25
+ Lámina  antip. 2,0 0,34 -139 +135 -165 13
+43
+ ¿Es planar la lámina ?
+ 𝛼≅ 170 ° Las láminas  se suelen combar.
+44
+ 22
+=== Página 23 ===
+ 14/09/2026
+ Cambios de dirección: Ángulo 
+ 𝐶 , 𝐶 ,
+ º
+ 
+ 𝐶 ,
+45
+ Giros reversos: Giro 
+ Permiten cambios bruscos de
+ dirección de la cadena
+ polipeptídica.  > 70 º
+ Posiciones frecuentes
+ Residuo Tipo I Tipo II
+ Pro i, i+1 i, i+1 TIPO I TIPO II
+ Gly i+3 i+2
+ Puente de Hidrógeno entre Oi y Ni+3
+ Los residuos implicados son de pequeño tamaño.
+ En el caso del tipo II, i+2 siempre glicina.
+ 25% de los residuos proteicos
+46
+ 23
+=== Página 24 ===
+ 14/09/2026
+ Giros 
+  > 70 º
+ Puente de Hidrógeno entre Oi y Ni+2
+ i+1 es glicina o prolina.
+ Branden C. & Tooze J.
+47
+ Giros 
+  > 70 º
+ Puente de Hidrógeno: Oi - Ni+4
+ Secuencias
+ DIGSN
+ NDSLD
+ Chou (1997) Biopolymers, Vol. 42, 837–853 (1997)
+48
+ 24
+=== Página 25 ===
+ 14/09/2026
+ Resumen
+ 1. Los aminoácidos como unidades estructurales
+ 2. Péptidos
+ • Definición y nomenclatura
+ • Enlace peptídico
+ 3. Restricciones conformacionales de los polipéptidos
+ 4. Elementos regulares y estructura secundaria
+ 5. Elementos de estructura secundaria:
+ • hélices
+ • láminas 
+ • giros y bucles
+ 6. Estructura supersecundaria y dominios estructurales: diagramas
+ topológicos
+ 7. Clasificación de las estructuras tridimensionales: , , /,  & ,
+ pequeñas proteínas
+ 8. Proteínas Fibrosas
+49
+ Clasificación estructural de las proteínas
+ Diagramas de Richardson y topológicos
+ N C
+ Cadena principal D. topológico D. de Richardson
+ Plastocianina
+ PDB 1pcs
+50
+ 25
+=== Página 26 ===
+ 14/09/2026
+ Patrones o Motivos (Motifs)
+ Los elementos de estructura secundaria
+ tienden a formar combinaciones sencillas
+ (patrones) que se combinan entre sí para
+ formar estructuras más complejas.
+ • hélice-giro-hélice
+ • Horquilla 
+ • Hebra- hélice- hebra-
+ • Greca
+51
+ Hélice-giro-hélice
+ Se da en muchas proteínas
+ Unión de Ca2+
+ El giro presenta ligandos del Ca2+
+ Asp, Glu
+ El residuo 6 es Gly para permitir el giro
+ Otros forman núcleo hidrofóbico
+ Unión de DNA
+52
+ 26
+=== Página 27 ===
+ 14/09/2026
+ Interacción Cresta-ranura entre  hélices
+ (ridges in grooves)
+ Branden C. & Tooze J.
+53
+ Clasificación estructural de las proteínas
+ Interacción entre -hélices:
+ Crestas-ranuras (ridges in grooves)
+ Ángulo de ~20°
+ Citocromo b562
+ PDB 2ccy
+54
+ 27
+=== Página 28 ===
+ 14/09/2026
+ Interacción botón-ojal entre hélices 
+ SUPERHÉLICE DE QUERATINA
+ PDB: 6UUI
+ HPPHPPPHPPHPPP
+ abcdefgabcdefg
+55
+ Interacción botón-hojal entre hélices 
+ Val/Ile @ a
+ Leu @ d
+ Val/Ile @ a Leu @ d
+56
+ 28
+=== Página 29 ===
+ 14/09/2026
+ Patrones GXXXG y AXXXA en hélices 
+ Interfaces de dimerización
+ Puentes de hidrogeno entre hélices
+Kleiger et al. (2002) Biochemistry 41, 5990-5997
+57
+ Horquilla (hairpin)
+ Dos hebras  antiparalelas unidas por un
+ lazo corto o un giro 
+58
+ 29
+=== Página 30 ===
+ 14/09/2026
+ Patrón --
+ Forma común de unir dos hebras  paralelas.
+ Empaquetamiento por efecto hidrofóbico
+59
+ Greca (greek key)
+ Cuatro hebras  antiparalelas
+ Aunque en teoría la hebra n conecta con n+3 ó con n-3
+ Sólo se ha encontrado el primer caso
+ n n+1 n+2 n+3
+ n-3 n-2 n-1 n
+ Branden C. & Tooze J.
+60
+ 30
+=== Página 31 ===
+ 14/09/2026
+ Jelly roll
+ 8 hebras  antiparalelas dispuestas en dos láminas
+ Aunque en teoría la hebra n conecta con n+3 ó con n-3
+ n +1 +2 +3 n +1 +2 +3
+ C N
+ C N
+ 1pm4
+ TOPS cartoon Yersinia pseudotuberculosis-derived mitogen (YPM)
+61
+ Resumen
+ 1. Los aminoácidos como unidades estructurales
+ 2. Péptidos
+ • Definición y nomenclatura
+ • Enlace peptídico
+ 3. Restricciones conformacionales de los polipéptidos
+ 4. Elementos regulares y estructura secundaria
+ 5. Elementos de estructura secundaria:
+ • hélices
+ • láminas 
+ • giros y bucles
+ 6. Estructura supersecundaria y dominios estructurales: diagramas
+ topológicos
+ 7. Clasificación de las estructuras tridimensionales: , , /,  & ,
+ pequeñas proteínas
+ 8. Proteínas Fibrosas
+62
+ 31
+=== Página 32 ===
+ 14/09/2026
+ Clasificación de Chotia y Levitt
+ Proteínas 
+ Proteínas 
+ Proteínas 
+ Proteínas 
+63
+ Clasificación estructural de las proteínas
+ CATH
+ Clase
+ Alfa
+ Alfa y beta
+ beta
+ Arquitectura
+ Forma del dominio
+ No considera conectividades
+ Topología
+ Forma y conectividades
+ Algoritmo Alineamiento (SSAP)  60
+ Homología
+ • Identidad  35% + 60% estructura
+ mayor similar a la menor
+ • SSAP  80 + identidad  20%
+ • SSAP  80 + 60% estructura mayor
+ similar a la menor
+ http://www.cathdb.info/
+64
+ 32
+=== Página 33 ===
+ 14/09/2026
+ Clasificación estructural de las proteínas
+ http://scop.mrc-lmb.cam.ac.uk/
+ IDRs
+ Groups of (loosely) related superfamilies
+ Groups of related families
+ Groups of proteins related by evolutionary origin
+65
+ Proteínas 
+ Fardos o haces 
+ Agrupación de -hélices antiparalelas
+ Ejes casi paralelos
+ Superhélices
+ Requieren periodicidad en la secuencia
+ Globinas
+ Aspecto esférico
+ Haces de -hélices unidos por lazos
+ Hélices adyacentes en la secuencia
+ quedan separados en la estructura
+ Lazos variables
+ Largos
+ Giros cerrados y cortos
+66
+ 33
+=== Página 34 ===
+ 14/09/2026
+ Fardos (haces) 
+ Agrupación de -hélices
+ antiparalelas
+ Ejes casi paralelos
+ Interacción entre -hélices:
+ Botón-ojal (knobs in holes)
+ Ángulo de 18°
+ Crestas-ranuras (ridges in grooves)
+ Ángulo de ~50° o de 20°
+ Citocromo b562
+ PDB 2ccy
+67
+ Clasificación estructural de las proteínas
+ Globinas
+ Aspecto esférico
+ Haces de -hélices unidos por lazos
+ Hélices adyacentes en la secuencia
+ quedan separados en la estructura
+ Lazos variables
+ Largos
+ Giros cerrados y cortos
+ Mioglobina
+ PDB 1a6m
+68
+ 34
+=== Página 35 ===
+ 14/09/2026
+ Clasificación estructural de las proteínas
+ Proteínas 
+ Barriles 
+ Barriles  rodeados de -hélices
+ Más de 200 residuos
+ Lámina  abierta
+ -hélices a ambos lados
+ Muy variables
+ Plegamiento en herradura
+ Patrones ricos en Leu -lazo-
+ Hoja  paralela
+ Las hélices están en una de las caras
+69
+ Clasificación estructural de las proteínas
+ Barriles 
+ Barriles  rodeados de -hélices
+ Más de 200 residuos
+ Estructuras regulares y simétricas
+ Núcleo hidrofóbico
+ Interfase hoja-hélice hidrofóbico
+ Val, Leu, Ile
+ Centro activo formado por lazos en
+ los extremos C de las hebras 
+ Triosa-fosfato isomerasa
+ PDB 1r2r
+70
+ 35
+=== Página 36 ===
+ 14/09/2026
+ Clasificación estructural de las proteínas
+ Hoja  abierta
+ -hélices a ambos lados
+ Muy variables
+ Numero de hebras
+ No necesariamente adyacentes
+ Mezcla de hoja b paralela y antiparalela
+ Localización del centro activo en ranura
+ Lactato deshidrogenasa
+ PDB 1pzg
+71
+ Clasificación estructural de las proteínas
+ Plegamiento en herradura
+ Patrones ricos en Leu -lazo-
+ Hoja  paralela
+ Las hélices están en una de las caras
+ Las leucinas forman un núcleo
+ hidrófobo entre la hoja  y las
+ hélices 
+ Leu 2,5 y 7 hoja 
+ Leu 12 lazo
+ Leu 17, 20 y 27 hélice 
+ Inhibidor ribonucleasa
+ PDB 1a4y
+72
+ 36
+=== Página 37 ===
+ 14/09/2026
+ Proteínas 
+ Hojas antiparalela (horquillas)
+ Forma de barril
+ No requieren grandes lazos
+ Barriles 
+ Horquillas  adyacentes.
+ Residuos hidrófilos e hidrófobos
+ alternantes
+ Up-down 
+ Hojas  de 4 hebras unidas por lazos largos
+ Grecas
+ Son estructuras quirales
+ Hélices paralelas
+73
+ Barriles 
+ Hojas antiparalelas (horquillas)
+ Forma de barril
+ No requieren grandes lazos
+ Residuos hidrófilos e hidrófobos alternantes
+ PDB 1ru7
+74
+ 37
+=== Página 38 ===
+ 14/09/2026
+ Up-down  (propellors)
+ Láminas  de 4 hebras
+ unidas por lazos largos
+ Neuraminidasa
+ PDB 1eur
+75
+ Grecas
+  cristalina
+ PDB 1elp
+ Branden C. & Tooze J.
+76
+ 38
+=== Página 39 ===
+ 14/09/2026
+ Hélices  paralelas
+77
+ Proteínas  + 
+ Las hélices y las hebras de las láminas segregadas (no
+ alternas) en la secuencia.
+ Las láminas suelen estar formadas por hebras antiparalelas.
+ C
+ IL-8
+ N N PDB code: 1ROD
+ Hebras 
+ C
+ Hélices 
+78
+ 39
+=== Página 40 ===
+ 14/09/2026
+ Pequeñas proteínas
+ Menos de 60 aminoácidos.
+ Son pobres en elementos de estructura secundaria.
+ Estructura tridimensional estabilizada por puentes disulfuros o
+ cationes unidos.
+ Alpha-bungarotoxin isoform A31
+ PDB code: 1hc9
+79
+ Resumen
+ 1. Los aminoácidos como unidades estructurales
+ 2. Péptidos
+ • Definición y nomenclatura
+ • Enlace peptídico
+ 3. Restricciones conformacionales de los polipéptidos
+ 4. Elementos regulares y estructura secundaria
+ 5. Elementos de estructura secundaria:
+ • hélices
+ • láminas 
+ • giros y bucles
+ 6. Estructura supersecundaria y dominios estructurales: diagramas
+ topológicos
+ 7. Clasificación de las estructuras tridimensionales: , , /,  & ,
+ pequeñas proteínas
+ 8. Proteínas Fibrosas, de membrana y sin estructura
+80
+ 40
+=== Página 41 ===
+ 14/09/2026
+ Proteínas fibrosas y fibras proteicas
+ Proteínas Fibrosas
+ 1.- Alargadas.
+ 2.- Función Estructural.
+ 3.- Composición Peculiar
+ de Aminoácidos.
+ 4.- Cristalizan Mal.
+81
+ -QUERATINAS
+ Insolubles
+ Puentes disulfuros intercatenarios.
+ Agrupaciones de super-hélices 
+ enrolladas.
+ GSEAWFNEKS KELTTEIDNN IEQISSYKSE
+ ITELRRNVQA LEIELQSQLA LKQSLEASLA
+ ETEGRYAVQ LSQIQAQISA LEEQLQQIRA
+ ETECQNTEYQ QLLDIKIRLE NEIQTYRSLL EGE
+82
+ 41
+=== Página 42 ===
+ 14/09/2026
+ Fibroína
+ Secuencia: Gly-Ser-Gly-Ala-Gly-Ala
+ láminas 
+ una cara de Gly
+ otra de Ala y Ser
+83
+ Proteínas de membrana
+ Tensión de la bicapa Ajuste hidrofóbico
+ Bowie, J.U. (2005) Nature 438, 581-588
+ Landau et al (1996) PNAS USA 93, 14532–14535
+84
+ 42
+=== Página 43 ===
+ 14/09/2026
+ Proteínas de membrana
+ Haces (fardos)  Barriles 
+ Bacteriorrodopsina Porina
+ (hélices ) (Cadenas )
+ OMPK36 (K. pneumoniae)
+ PDB: 1DZE
+ PDB: 6RCP
+85
+ Proteínas  de membrana
+ Empaquetamiento de hélices
+ • Ángulo entre 0-40° (óptimo a 20°)
+ • Preferencia por residuos pequeños
+ en la interfase
+ • Interacción botón hojal
+ Distorsiones abundantes
+ • Segmentos 310 y 
+ • Codos
+ Importancia de prolinas y glicinas
+ Bowie, J.U. (2005) Nature 438, 581-588
+86
+ 43
+=== Página 44 ===
+ 14/09/2026
+ Estequiometría lípido-proteína tipo 
+ Depende del número de hélices
+ Páli et al. Protein Science (2006), 15:1153-1161.
+87
+ Barriles  de membrana
+ PagP
+ PDB: 1THQ
+ OMPLA (E.coli) PagP (E. coli)
+ HIDROPATÍA
+ Min MAX
+ OmpT (E.coli) Deacilasa lípido A (Shigella)
+88
+ 44
+=== Página 45 ===
+ 14/09/2026
+ Proteínas intrínsecamente desordenadas
+Proteína Tau
+Predicción AlphaFold P10636
+ Secuencias de baja complejidad
+ Composición aminoacídica sesgada
+ Alta proporción de Gln, Ser, Pro, Gly, Lys
+ también Gly y Ala
+ Tendencia a formar PPII
+ Gao et al. Sci. Reports (2021) 2985.
+89
+ Proteínas intrínsecamente desordenadas
+ Dyson, H. J.; Wright, P. E., Nat. Rev. Mol. Cell Biol (2005) 6 197-208.
+90
+ 45
+=== Página 46 ===
+ 14/09/2026
+91
+ 46
+=== Página 47 ===

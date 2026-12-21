@@ -1,0 +1,830 @@
+=== Página 1 ===
+ 09/10/2025
+ Tema 6
+ Difracción de rayos X
+ Curso 2023/24
+ Antonio J. Díaz Quintana
+1
+ Resumen
+ • Ondas y resolución óptica
+ • Introducción a la difracción
+ • Cristales y difracción: el concepto
+ • La ley de Bragg y el diagrama de difracción
+ • Transformada de Fourier: el problema de la fase
+ • Resolución y evaluación de estructuras
+ Referencias:
+ Rhodes, G. Crystallography made crystal clear, Academic Press, 2000.
+ Gómez-Moreno, C y Sancho, J Estructura de Proteínas, Ariel Ciencia, 2003.
+ Whitford, D. Proteins: Structure and Function, Wiley, 2005.
+ Recurso web: http://www.xtal.iqfr.csic.es/Cristalografia/index.html
+2
+ 1
+=== Página 2 ===
+ 09/10/2025
+ Bibliografía
+ Textos
+ • Silvia, D. S.
+ Elementary Scattering Theory for X-ray and Neutron Users;
+ Oxford U Press, 2011.
+ • Gómez-Moreno, C y Sancho, J.
+ Estructura de Proteínas;
+ Ariel Ciencia, 2003.
+ • Whitford, D.
+ Proteins: Structure and Function;
+ Wiley, 2005.
+3
+ Comparación técnicas estructurales
+ Tejidos Células Orgánulos Macromoléculas
+ Microscopía Óptica
+ Dispersión de Rayos x de Ángulo Pequeño
+ (SAXS)
+ Microscopía de Fuerza
+ Atómica (AFM)
+ Microscopía Electrónica
+ Cristalografía de Rayos X
+ Resonancia Magnética Nuclear
+4
+ 2
+=== Página 3 ===
+ 09/10/2025
+ Imágenes a resolución atómica
+ Podemos obtener una imagen óptica de una molécula?
+ Límite resolución (Abbe) 𝜆
+ d=
+ 2 · N.A.
+ O
+ No podemos usar luz visible
+ Solución: Utilizar rayos X F F’
+ I
+ No podemos enfocar los rayos X O
+ Solución: Medir direcciones e intensidad de
+ los haces dispersados y reconstruir
+ mediante cálculo la imagen de la molécula.
+ Una molécula sola no dispersa los rayos
+ X eficientemente
+ Solución: Analizar la difracción de cristales
+5
+ Rayos X
+ La longitud de onda de los rayos X es del
+ orden de la distancia entre átomos: ~1,5 Å
+ Wilhelm C. Röntgen
+6
+ 3
+=== Página 4 ===
+ 09/10/2025
+ Cristalografía… ¿Dónde está la lente?
+ La cristalografía de rayos X requiere
+ Medir la dirección, intensidad y fase de
+ los haces
+ Reconstruir el mapa de densidad
+ electrónica mediante cálculo
+ Generar mediante cálculo un modelo de
+ la molécula que se ajuste al mapa de
+ densidad
+ ¡Ojo al ruido!
+7
+ Interferencias y espacio recíproco
+8
+ 4
+=== Página 5 ===
+ 09/10/2025
+ Cristales… ¿para qué?
+ En un cristal, los fotones
+ dispersados interfieren entre sí
+ 1.Constructiva en unas
+ direcciones
+ 2.Destructiva en el resto
+ En resumen:
+ Los cristales amplifican la
+ señal.
+9
+ Factores que afectan a la solubilidad proteica.
+ • Eliminación de agua (evaporación)
+ • Cambios en el pH: Las proteínas son menos solubles
+ a pH cercano al pI
+ • Temperatura (potenciar efecto salino bajas
+ temperaturas)
+ • Concentración de sal (salting in-out)
+ • Disolventes orgánicos
+ • Precipitantes polimericos (polietilenglicol)
+ • Ligandos de proteinas
+10
+ 5
+=== Página 6 ===
+ 09/10/2025
+ Cristalización de macromolésulas
+ Sobresaturación
+ Saturación
+ Soluble
+ Metaestable Inestable
+ Concentración creciente de proteína
+ No hay Nucleación si se aporta Nucleación
+ nucleación energía o se disminuye espontánea
+ la energía de activación
+11
+ Crecimiento de cristales
+MOLÉCULAS EN MOVIMIENTO BROWNIANO NUCLEACIÓN CRECIMIENTO
+ (TRAYECTORIAS ALEATORIAS)
+12
+ 6
+=== Página 7 ===
+ 09/10/2025
+ Métodos de cristalización
+ Cristalización mediante difusión de vapor
+ Gota colgante
+ Cubreobjetos
+ siliconado
+ Grasa de vacío
+ H2O
+ ↑ %HR
+ Solución de
+ cristalización
+ Gota sentada
+ Sellado
+ ↑ %HR H2O
+ Solución de
+ cristalización
+13
+ Diagrama de fases
+14
+ 7
+=== Página 8 ===
+ 09/10/2025
+ Solubilización proteínas de membrana
+ Ishchenko, A., et al. Crystallization of Membrane Proteins: An Overview. In: Wlodawer, A., Dauter, Z., Jaskolski, M. (eds) Protein
+ Crystallography. Methods in Molecular Biology, vol 1607. Humana Press, New York, NY. https://doi.org/10.1007/978-1-4939-7000-1_5
+15
+ Cristalización proteínas de membrana
+ In surfo: en micelas de detergente
+ In meso: en mesofases lipídicas
+ LCP: Lipid cubic phase
+ HiLiDe: High Lipid-Detergent
+ Ishchenko, A., et al. (2017) Crystallization of Membrane
+ Proteins: An Overview. In: Wlodawer, A., Dauter, Z.,
+ Jaskolski, M. (eds) Protein Crystallography. Methods in
+ Molecular Biology, vol 1607. Humana Press, New York, NY.
+ https://doi.org/10.1007/978-1-4939-7000-1_5
+16
+ 8
+=== Página 9 ===
+ 09/10/2025
+ Cristalizacion proteínas de membrana
+ Cristales en fase lìpídica cúbica
+ Preparación de
+ Monoacilglicerol
+ Fosfato (polvo, hasta 3,3 M pH5,6)
+ Proteina solubilizada en detergente
+ de diseño (OG) y purificada (SEC)
+ Mezclar vigorosamente
+ Tampón con detergente
+ (Octilglucósido) y precipitante
+ (metilpentanodiol)
+ Cristales
+ (Monopalmitoilglicerol)
+ Landau et al (1996) PNAS USA 93, 14532–14535
+17
+ Ensayos
+ Requisitos muestra
+ Cantidad:
+ 5-20 mg/mL y un total de 20 mg
+ Pureza (95%)
+ homogeneidad electroforética
+ Estado/estabilidad
+ Dicroismo circular
+ Espectro RMN 1D
+ La calidad del cristal se ve
+ Observando al microscopio
+ Claridad (transparencia)
+ Caras lisas
+ Bordes nítidos
+ Utilizando luz polarizada
+ Cada compuesto requiere hacer un barrido de condiciones
+ para optimizar su cristalización
+18
+ 9
+=== Página 10 ===
+ 09/10/2025
+ Optimizando condiciones
+ ESTRATEGIAS DE MUESTREO
+ MATRICES DE JANCARIK:
+ rastreo de condiciones que han dado resultados favorables
+ CRYSTOOL:
+ Se exploran aleatoriamente el espacio de cristalización,
+ basándose en incompatibilidades de reactivos.
+ ¿Cómo comprobar que los cristales son de proteína?
+ • Sólo deben observarse en las gotas con proteína, no en las
+ del control.
+ • FRÁGILES.
+ • ALTO CONTENIDO EN AGUA, y los colorantes difunden
+ bien.
+ • PATRÓN DE DIFRACCIÓN característico.
+19
+ Ejemplo: Cristales de plastocianina
+20
+ 10
+=== Página 11 ===
+ 09/10/2025
+ Ejemplo: Cristales de plastocianina
+ Hanging Drop Sitting Drop
+21
+ Ley de Bragg
+ Para que las ondas reflejadas estén en
+ fase la diferencia de sus caminos ópticos
+ n es un número entero
+ debe ser un múltiplo entero n de la d es la distancia entre planos
+ q es el ángulo incidente
+ longitud de onda.
+ 2 · 𝑑 · 𝑠𝑒𝑛𝜃 𝑛·𝜆
+ Interferencia constructiva Interferencia destructiva
+ Bragg, W.L. Proc. Cambridge Philos. Soc. (1913) 17: 43-57.
+22
+ 11
+=== Página 12 ===
+ 09/10/2025
+ Ley de Bragg
+ Interferencia constructiva
+ 𝑛·𝜆 2 · 𝑑 · 𝑠𝑒𝑛𝜃
+ n es un número entero
+ d es la distancia entre planos
+  es el ángulo incidente
+ Detectamos la difracción sólo si hay interferencia constructiva
+ entre los rayos.
+ La intensidad del rayo difractado depende de cuantos átomos hay
+ en el conjunto de planos.
+ Bragg, W.L. Proc. Cambridge Philos. Soc. (1913) 17: 43-57.
+23
+ Difracción y densidad electrónica
+ Todos los átomos de la celda
+ unidad contribuyen a todas y
+ cada una de las reflexiones.
+ La contribución de un átomo j a
+ una determinada reflexión se
+ denomina factor atómico de
+ estructura.
+ Aún cumpliendo la Ley de Bragg las reflexiones de un conjunto de
+ planos con índices h k l presentan un patron de interferencia.
+24
+ 12
+=== Página 13 ===
+ 09/10/2025
+ Planos de reflexión
+25
+ El dispositivo
+26
+ 13
+=== Página 14 ===
+ 09/10/2025
+ Radiación sincrotón
+ Características:
+ Haz altamente colimado
+ Alto brillo (intensidad)
+ Depende del dispositivo
+ Imán de curvatura
+ Ondulador
+ Wiggler
+ Sintonizable
+ Espectro continuo
+ Permite seleccionar distintas energías
+ Espectros de absorción (XAFS)
+ Pulsado
+ Coherencia (4ª generación)
+27
+ Uso dela radiación sincrotón
+ photo-emission electronic structure
+ (electrons) & imaging
+ crystallography
+ diffraction
+ & imaging
+ scattering SAXS
+ & imaging
+ absorption
+ from the synchrotron to the detector Spectroscopy
+ EXAFS
+ XANES
+ & imaging
+ fluorescence EXAFS
+ XRF imaging
+28
+ 14
+=== Página 15 ===
+ 09/10/2025
+ Interferencias y espacio recíproco
+29
+ Orientación de los planos de reflexión
+ 𝑛·𝜆 2 · 𝑑 · 𝑠𝑒𝑛𝜃 n es un número entero
+ d es la distancia entre planos
+  es el ángulo incidente
+ Principios geométricos
+ Un grupo de planos paralelos con índices hkl y espacio
+ interplanar dhkl produce un rayo difractado sólo si cumple la
+ ley de Bragg
+ Para otros ángulos, las ondas resultantes de las reflexiones
+ desde distintos planos sucesivos estarán fuera de fase
+ En cada cristal hay muchos juegos de planos con diferentes
+ orientaciones y distancias interplanares
+30
+ 15
+=== Página 16 ===
+ 09/10/2025
+ Espacio recíproco
+ 𝑛 𝑠𝑒𝑛𝜃
+ 𝑛·𝜆 2 · 𝑑 · 𝑠𝑒𝑛𝜃 ⇒
+ 2·𝑑 𝜆
+ n es un número entero
+ d es la distancia entre planos
+  es el ángulo incidente
+  es la longitud de onda
+31
+ La red recíproca
+ Las familias de planos
+ definen una red de puntos Puntos recíprocos Phkl
+ llamada red recíproca
+ 𝝈𝒉𝒌𝒍
+ Familias de planos (hkl)
+ Las familias de planos se caracterizan también por un vector
+ perpendicular a él (𝝈𝒉𝒌𝒍 ) y se coloca un punto Ph,k,l a una distancia
+ inversamente proporcional al espaciado interplanar (dhkl).
+32
+ 16
+=== Página 17 ===
+ 09/10/2025
+ Orientación de los planos de reflexión
+ Si agrupamos familias de planos de reflexión por el
+ número de veces que éstos planos cortan los ejes a, b
+ y c de la celdilla: Índices de Miller (hkl)
+ (0 2 2)
+ Para que se produzca la mayor cantidad de reflexiones, el cristal
+ debe ser girado de forma que sus planos se coloquen en la
+ posición adecuada para cumplir la ley de Bragg.
+33
+ Red recíproca
+ c
+ a b
+ 2𝜋 · 𝒂 𝒃
+ 𝐶
+ 𝒂· 𝒃 𝒄
+ Volumen celda unidad:
+ 2𝜋 · 𝒃 𝒄
+ 𝑉 𝒂· 𝒃 𝒄 𝐴
+ 𝒂· 𝒃 𝒄
+ 2𝜋 · 𝒄 𝒂
+ Sistema referencia en el cristal: 𝐵
+ 𝒂· 𝒃 𝒄
+ r u·𝒂 𝑣·𝒃 𝑤. 𝒄
+ En lugar de x y z, que serían las coordenadas cartesianas.
+34
+ 17
+=== Página 18 ===
+ 09/10/2025
+ La esfera de Ewald
+ Ley de Bragg en el espacio recíproco Phk’l’
+ Phk’l’
+ 𝑛 2 · 𝑠𝑒𝑛𝜃
+ 𝑑 𝜆
+ Phkl
+ n es un número entero
+ d es la distancia entre planos
+ Phkl
+  es el ángulo incidente
+ 2 · 𝑠𝑒𝑛𝜃 𝑛
+ 
+   𝜆 𝑑
+ 00
+ 00
+ 1 Origen del 1 OO
+ cristal
+ 𝜆 𝜆
+ P.P. Ewald
+ 1
+ Radio esfera Ewald:
+ 𝜆
+ Radio esfera resolución:
+35
+ Esfera de Ewald
+36
+ 18
+=== Página 19 ===
+ 09/10/2025
+ Red recíproca y esfera de Ewald
+37
+ Difracción y densidad electrónica
+ Todos los átomos de la celda
+ unidad contribuyen a todas y
+ cada una de las reflexiones
+ La contribución de un átomo j
+ a una determinada reflexión
+ se denomina factor atómico
+ de estructura.
+ Aún cumpliendo la Ley de Bragg las reflexiones de un conjunto de planos con
+ índices h k l presentan un patron de interferencia.
+38
+ 19
+=== Página 20 ===
+ 09/10/2025
+ Factores de estructura
+ r << (Rayleigh) Factor de forma atómico:
+ r (Mie) 𝑓 𝜆, 𝜃 𝑍·𝑔 𝑄 ·𝑟
+ 𝑒
+ 𝑟 Longitud de dispersión
+ 4𝜋𝜖 𝑚 𝑐
+Dispersión por un electrón por un átomo
+ Factor de dispersión
+ atómica (f) es la dispersión
+ de los rayos X debida a los
+ electrones de un átomo.
+ 𝐹 ℎ, 𝑘, 𝑙 𝑓 𝑓 𝑓 ⋯ 𝑓 𝑓 +𝑓 ⋯ 𝑓
+ La suma de todas las contribuciones para una reflexión
+ hkl es el Factor de estructura F(hkl)
+39
+ El problema de la fase
+ Para obtener la densidad electronica solo
+ tendriamos que hacer la transformada de Fourier
+ 1
+𝛽 𝑢, 𝑣, 𝑤 · 𝐹 , , ·𝑒 · 𝑑ℎ · 𝑑𝑘 · 𝑑𝑙
+ 𝑉
+ I
+ 𝐹, ,
+ Fh,k,l es un nº complejo
+ 𝝋𝒉𝒌𝒍
+ 𝐹, , 𝐹 , , ·𝑒 R
+ Sin embargo en el diagrama de
+ difracción solo tenemos intensidades:
+ 𝐼 , , ∝ 𝐹, ,
+40
+ 20
+=== Página 21 ===
+ 09/10/2025
+ Transformada de Fourier
+ Problema: f(x) Función armónica (h) f ( x)  e 2i ( h x )
+ × =
+ 
+  0  i  h   i
+ F (h)   f ( x)  e 2i ( hx ) dx
+  0  i  h   i
+ 
+ × =
+41
+ Transformada de Fourier
+ Onda de frecuencia 
+ Problema
+ X
+42
+ 21
+=== Página 22 ===
+ 09/10/2025
+ El problema de la fase
+ La fase contiene información de la
+ diferencia de recorrido entre los haces
+ difractados por dos puntos separados,
+ uno de los cuales se puede utilizar como
+ referencia
+ Por tanto, la fase contiene la mayor parte
+ de la información estructural
+43
+ Resolviendo la fase
+ - MIR: Reemplazo Isomorfo múltiple
+ - MAD: Dispersión Anómala Múltiple
+ - MR: Reemplazo Molecular
+44
+ 22
+=== Página 23 ===
+ 09/10/2025
+ Reemplazo isomorfo múltiple
+ Hemoglobina Mioglobina
+ Equus caballus (PDB 2DHB) Physeter catodon (PDB 1MBN)
+ Perutz. (1965) J. Mol. Biol. 13, 646-668. Watson (1969) Prog. Stereochem. 4, 299.
+ M.F. Perutz J.C. Kendrew
+ 2
+ 1
+ 2 1
+45
+ Reemplazo isomórfico múltiple
+ Proteína nativa (P) Proteína + metal pesado
+ (PH)
+ PH - P Metal pesado (H)
+ (con fases)
+46
+ 23
+=== Página 24 ===
+ 09/10/2025
+ Dispersión anómala múltiple
+ El factor atómico de dispersión Estas diferencias en intensidades,
+ atómico (f) está modificado para los ΔI (difracción anómala), pueden
+ metales pesados ser usadas para calcular las fases.
+ f = f 0 + f ’ + f ´´ Proteínas modificadas con
+ f 0 factor de dispersión atómica normal Selenio-metionina
+ f ’ + f ´´ factores de corrección
+ ΔI
+ Difracción
+ anómala
+47
+ Reemplazo Molecular
+ Se puede obtener la fase de un diagrama de difracción usando las fases obtenidas de
+ los datos de una proteína homóloga cuya estructura haya sido previamente resuelta
+ Muestra Intensidades
+ Procesado con intensidades de Muestra + fases de
+ La proteína homóloga x2
+ I muestra Resultado
+  Prot. homóloga
+ Proteína homóloga I, 
+48
+ 24
+=== Página 25 ===
+ 09/10/2025
+ Reemplazo molecular
+ - Proteínas homólogas muestran un plegamiento similar.
+ - La homología debe ser al menos 30-40%
+ - Se posiciona y orienta la estructura conocida dentro de la celda de la
+ estructura desconocida: Operaciones de rotación y traslación.
+49
+ Modelo structural: refinamiento
+50
+ 25
+=== Página 26 ===
+ 09/10/2025
+ Mapa de densidad electrónica
+ Representación gráfica de la
+ función de densidad
+ electrónica
+ Phenix, COOT, CCP4, etc.
+51
+ Mapas de densidad electrónica
+ F0 = mapa de densidad electrónica observado
+ FC = mapa de densidad electrónica calculado
+ Mapas diferenciales:
+ 2F0-FC
+ F0 - FC = se usa para buscar errores
+ 2F0 - FC = se usa para mejorar modelo
+ 2F0-FC & F0-FC
+Zucharello et al. J. Phys. Chem. Lett. 2020, 11, 4198-4205 Diaz-Moreno, I., et al. BBA-Bioenergetics 2014, 1837, 1305-1315.
+52
+ 26
+=== Página 27 ===
+ 09/10/2025
+ Resolución y calidad del modelo
+ 0,40Å 2,5 Å
+ 2,0 Å
+ Resolución 0,50Å
+ “óptica”
+ r 1,5 Å
+ Luzzati plots mostrando el factor R
+ en función de la resolución para 1TGI
+ (negro) y 1TGF (blanco). Daopin et al. 0,67Å
+ (1994).
+ 1 2 · 𝑠𝑒𝑛𝜃
+Struct..Biol. 55,Part 3: 583–601 | 10.1107/S0907444998012645
+ 𝑑 𝜆
+53
+ Temperatura
+ SFX: Serial Femtosecond-crystallography
+ SACLA: SPring-8 Angstrom Compact free electron LAser
+ 77 K
+ 293 K
+ 293 K
+ Edlund, P. et al. Scientific Reports 6, 35279 (2016).
+54
+ 27
+=== Página 28 ===
+ 09/10/2025
+ Modelo estructural
+55
+ Estadísticas
+ LOWT PAS-GAF, ESRF SFX PAS-GAF, LCLS SACLA PAS-GAF, SACLA
+PDB Code 5K5B 5L8M 5LBR
+Data Collection
+ Collection Temperature 100 K 293 K 293 K
+ Space group C121 C121 C121
+Cell dimensions
+ a, b, c (Å) 93.76, 54.28, 70.15 94.10, 54.80, 69.90 96.22 55.49 71.63
+ α, β, γ (°) 90.00, 92.20, 90.00 90.00, 92.60, 90.00 90.00 92.84 90.00
+ Resolution (Å) 46.97–1.35 (1.38–1.35)† 38.20–2.10 (2.15–2.10) 71.55–2.20 (2.28–2.20)
+ Rmerge (%) 3.60 (56.0) — —
+ Rsplit (%) N/A 9.19 (85.43) 11.9 (67.7)
+ I/σI 18.37 (2.31) 7.77 (1.80) 5.62 (0.68)
+ CC(1/2) 99.9 (76.5) 98.0 (49) 97.6 (60.4)
+ Completeness (%) 98.07 (95.69) 99.97 (99.8) 100 (100)
+ Redundancy 4.36 (4.23) 819 (526) 81.2 (24.1)
+ Number of hits N/A 114409 30146
+ Number of indexed hits N/A 90428 20014
+Refinement
+ Resolution (Å) 39.37–1.35 (1.39–1.35) 38.20–2.10 (2.15–2.10) 71.55–2.20 (2.26–2.20)
+ Number of reflections 72086 (5211) 18732 (1202) 18389 (1326)
+ Rwork/Rfree 0.141/0.171 (0.260/0.288) 0.176/0.218 (0.299/0.297) 0.182/0.203 (0.496/0.483)
+ Number of atoms 2720 2505 2492
+ Average B factor (Å2) 25.47 42.92 50.26
+R.m.s. deviations
+ Bond lengths (Å) 0.010 0.007 0.008
+ Bond angles (°) 1.506 1.313 1.287
+56
+ 28
+=== Página 29 ===
+ 09/10/2025
+ Calidad de los datos: Rmerge
+ Corresponde al análisis estadístico de reflexiones redundantes
+ ∑ ∑ 𝐼 ℎ𝑘𝑙 𝐼 ℎ𝑘𝑙
+ 𝑹 𝑹
+ ∑ ∑ 𝐼 ℎ𝑘𝑙
+ Los valores correctos de Rmerge dependen de la resolución a la que
+ corresponde la reflexión:
+ • < 0.05 en el intervalo de baja resolución
+ • < 0.55 en el interval de alta resolución
+ • < 0.1 en promedio
+57
+ Calidad del modelo: Factor residual R
+ La estructura calculada debe explicar los datos experimentales.
+ 𝐼 ∝ 𝐹
+ La corrección del refinamiento se refleja en el índice residual R.
+ ∑𝐹 𝐹
+ 𝑹
+ ∑𝐹
+ Si para calcular R usamos un subconjunto (10%) de reflexiones
+ excluidas del refinado de la estructura, hablamos de Rfree
+ Se empieza a refinar si R < 0,4 (40%)
+ R > 0,55 implica error grave! (e.g. dimensiones celda unidad)
+ Al terminar el refinamiento, R < 0,2 (20%)
+58
+ 29
+=== Página 30 ===
+ 09/10/2025
+ Factor térmico
+ El desorden puede ser
+ • Estático: cambios de una celda a otra
+ • Dinámico: movilidad de los átomos
+ en la molécula
+ El factor térmico Bj refleja las
+ incertidumbres:
+ • La ocupación nj del átomo j se ajusta
+ a 1.0
+ • Valores de Bj diferentes de la media.
+ • Comprobar cartografiando FO-FC
+ Si Bj se debiera sólo al movimiento térmico:
+ 8
+ 𝐵 ·𝜋 · 𝑢 26,3 · 𝑢
+ 3
+ laterales: 5-60 Å2 Varianza
+ principal: 5-35 Å2 de la
+ Bj puede ser anisotrópico posición
+59
+ Validación estructura
+ 1. Convergencia de R.
+ 2. Geometría:
+ • Longitudes de enlace (s < 0.02Å)
+ • Ángulos entre enlaces (s < 4°)
+ • Ángulos diedros
+ Ángulo 
+ Ángulos  y 
+ Ángulos n
+ • Configuración centros quirales:
+ C, C (Thr e Ile)
+ • Planaridad anillos
+ 3. Resolución y precisión de la
+ estructura
+ 4. Vibraciones y desorden
+60
+ 30
+=== Página 31 ===
+ 09/10/2025
+ Validación de la estructura
+ Dispersión máxima aceptable para distancias interatómicas y
+ ángulos de enlace en un modelo estructural de una
+ macromolécula
+61
+ Ficheros de coordenadas: Formato PDB
+ Fichero PDB (Protein Data Bank)
+ Factor de población (FP)
+ Refleja la ocupación de un átomo en la celdilla.
+ Factor Térmico
+ Refleja el desorden, sea de origen estático o dinámico.
+ Coordenadas
+62
+ 31
+=== Página 32 ===
+ 09/10/2025
+ Reemplazo isomórfico múltiple
+ 𝐹 ·𝑒 FH
+ FHP
+ |F|
+ FP
+ |F| 
+ |FP| -FH
+ Los cristales deben ser isomorfos, la
+ estructura no debe cambiar
+63
+ Dispersión anómala multiple (MAD)
+ En presencia de metales
+ Ley de Friedel pesados la Ley de Friedel no se
+ cumple a determinadas :
+ ΔI
+ Difracción
+ anómala
+ Par de Friedel
+64
+ 32
+=== Página 33 ===
+ 09/10/2025
+ Mapas de Patterson
+ Las intensidades de las reflexiones carecen de fase para hacer FT. 𝐼 , , ∝ 𝐹, ,
+ Sin embargo, las intensidades se relacionan con la función de
+ autocorrelación de la densidad electrónica
+ 𝐼 𝐴𝐶𝐹 𝛽 𝑢, 𝑣, 𝑤 𝑒 𝑑𝑢 · 𝑑𝑣 · 𝑑𝑤
+ 𝐴𝐶𝐹 𝛽 𝑢, 𝑣, 𝑤 𝛽 𝑥, 𝑦, 𝑧 ∗ · 𝛽 𝑥 𝑢, 𝑦 𝑣, 𝑧 𝑤 · 𝑑𝑥 · 𝑑𝑦 · 𝑑𝑧
+ Para un cristal, la ACF tiene simetría de traslación
+ 𝐴𝐶𝐹 𝑢, 𝑣, 𝑤 𝐴𝐶𝐹 𝑢 𝑛 ,𝑣 𝑛 ,𝑤 𝑛
+65
+ Función de Autocorrelación
+ ¿Cuál de las dos funciones tiene más información, la original o su
+ función de autocorrelación?
+ 56
+ 43
+ 10 0
+ 33
+ 36
+ 13
+ 23 34
+ 24
+ 70
+66
+ 33
+=== Página 34 ===
+ 09/10/2025
+ Nuevos detectores
+ Beamline I23
+ Team
+67
+ R independiente de redundancia: Rmeas (Rp.i.m.)
+ N es la redundancia
+ Rmeas describe la precisión de las medidas individuales,
+ independientemente de cuántas veces haya sido medida cada
+ reflexión.
+ ∑ 𝑁 ∑ 𝐼 ℎ𝑘𝑙 𝐼 ℎ𝑘𝑙
+ 𝑁 1
+ 𝑹 𝑹 ..
+ ∑ ∑ 𝐼 ℎ𝑘𝑙
+ Indicador de precisión de medida promediada
+ ∑ 1 ∑ 𝐼 ℎ𝑘𝑙 𝐼 ℎ𝑘𝑙
+ 𝑁 1
+ 𝑹 ..
+ ∑ ∑ 𝐼 ℎ𝑘𝑙
+68
+ 34
+=== Página 35 ===
+ 09/10/2025
+ Cristales y simetría
+ - traslación
+ - rotación
+ 180º 120º 90º 60º
+ Binario Ternario Cuaternario Senario
+ - reflexión - inversión
+69
+ Cristales y simetría
+ Celdilla
+ elemental
+ Sistemas
+ cristalinos
+ Se establecen en
+ función de los
+ ejes y ángulos de
+ la celdilla unidad
+70
+ 35
+=== Página 36 ===
+ 09/10/2025
+ De la tercera a la 4ª generación: FELs
+ Meents A, Wiedorn MO. Annu Rev Virol. 6,161-176 (2019)
+71
+ Interferencias y espacio recíproco
+72
+ 36
+=== Página 37 ===
+ 09/10/2025
+ Difracción y densidad electrónica
+ Espacio real o directo Espacio recíproco
+73
+ Densidad electronica del cristal
+ Un cristal es una repetición de celdas unidad
+ en las tres dimensiones del espacio, con
+ dimensiones a, b y c
+ La densidad de electrones se mide como
+ “densidad de longitud de dispersión” cell
+ Si definimos la rejilla como repetición de un
+ punto en el espacio:
+ 𝐿 𝑟 𝛿 𝑟 𝑛 𝑎 𝑛 𝑏 𝑛 𝑐
+ Entonces la densidad electrónica del cristal es
+ 𝛽 𝑟 L 𝑟 ⊗𝛽
+74
+ 37
+=== Página 38 ===
+ 09/10/2025
+ Factores de estructura y densidad electrónica
+ 𝐹 ℎ, 𝑘, 𝑙 𝑓 𝑓 𝑓 ⋯ 𝑓 𝑓 +𝑓 ⋯ 𝑓
+ Densidad de longitudes de dispersión (SLD)  en un punto con coordenada R
+ 𝑓 𝜆, 𝜃 𝛽 𝑅 𝑑𝑉
+ Integrando sobre un volumen V
+ 𝐹, , 𝑉· 𝛽 𝑢, 𝑣, 𝑤 · 𝑒 · 𝑑𝑢 · 𝑑𝑣 · 𝑑𝑤
+ La transformada inversa nos da una idea sobre la densidad electrónica 
+ 1
+ 𝛽 𝑢, 𝑣, 𝑤 · 𝐹 , , ·𝑒 · 𝑑ℎ · 𝑑𝑘 · 𝑑𝑙
+ 𝑉
+75
+ 38
+=== Página 39 ===

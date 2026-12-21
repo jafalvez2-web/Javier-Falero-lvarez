@@ -1,0 +1,762 @@
+=== Página 1 ===
+ 18/11/2025
+ Tema 10
+ Interacciones Biomoleculares
+ Curso 2024/25
+ Antonio J. Díaz Quintana
+1
+ Bullicio celular e interacciones
+ PROTEÍNA-LÍPIDO
+ Entre proteínas (PPIs)
+ • Proteínas estructurales
+ • Máquinas moleculares
+ • Canales, receptores, lugares
+ de reconocimiento molecular
+ • Complejos enzimáticos
+ macromoleculares
+ • Proteínas de transducción de
+ señales
+ PROTEÍNA ÁCIDOS NUCLEICOS
+ Ellis, J.R. (2006) Trends Biochem. Sci. 26, 597–604 ENTRE ÁCIDOS NUCLEICOS
+2
+ 1
+=== Página 2 ===
+ 18/11/2025
+ Cinética de unión : Difusión y encuentro
+3
+ El encuentro: difusión y colisión
+ 𝑘 𝑇
+ 𝐷
+ 𝑓
+ 𝑓 6𝜋𝜂𝑃 𝑟
+ rAB
+ F
+ 𝑘 4 · 10 𝜋𝑁 𝑟 𝐷 𝐷 𝑀 𝑠
+4
+ 2
+=== Página 3 ===
+ 18/11/2025
+ Difusión restringida: channelling
+ 𝑅 𝑅 𝑅 𝑅
+ 𝜏 · 𝜏 · 𝑙𝑛
+ 3·𝐷 𝜌 2·𝐷 𝜌
+  R
+ R
+ 
+ 𝑅
+ 𝜏
+ 3·𝐷
+  R
+ Berg, O., Von Hippel, P. (1995) Ann. Rev. Biophys. Biophys. Chern. 14,131-160
+5
+ Paisaje energético de la interacción
+ Díaz-Quintana et al. In: Redox proteins in supercomplexes and signalosomes. CRC Press; 2015.
+6
+ 3
+=== Página 4 ===
+ 18/11/2025
+ BD: Paisaje energético
+ Paisaje poblacional Difusión
+ (proyectado en un plano)
+ Reorientación y
+ desolvatación
+Distance between centres of mass
+ Paisaje energético
+ Estado de unión funcional Colectivo de colisión (Contorno 3D)
+ Spaar, A. & Helms (2005) J. Chem. Theory Comput.1, 723-736
+ Scheiba, R.M. et al. (2014) RNA Biol.11, 1250-1261
+ Díaz-Quintana, A. et al. (2015) FEBS Lett 589, 1059-1066
+7
+ Afinidad y tiempo de vida en IPPs
+ kon
+ M+L koff
+ C
+ dd
+ Ct
+ ko
+ M
+ L
+ ko
+ C
+         
+ n
+ f
+ f
+ 𝑀 𝐿
+ 𝐾
+ 𝐶
+ 1
+ LIFETIME (s): 𝝀
+ 𝑘 𝑘
+ 𝐾
+ ln 2 𝑘
+ HALF-TIME (s) 𝒕𝟏/𝟐 𝜆 · ln 2
+ 𝑘
+ Díaz-Quintana et al. In: Redox proteins in supercomplexes and signalosomes. CRC Press; 2015.
+8
+ 4
+=== Página 5 ===
+ 18/11/2025
+ Calorimetría de valoración isotérmica (ITC)
+ Consiste en medir el calor liberado o absorbido durante
+ la unión de dos moléculas
+9
+ Calorimetría de valoración isotérmica (ITC)
+ • Inyecciones discretas del
+ ligando activo, L, en una
+ disolución de proteína M
+ activa. Injection of water into water
+ • Las concentraciones son
+ tales que M se satura de L
+ tras n inyecciones
+ • El calor medido a presión
+ constante equivale al
+ cambio de entalpía
+𝑞 , 𝑞 ó , 𝑞 ó , 𝑞 , 𝑞 ó
+ ∆𝐻 ó , 𝑞 , 𝑞 ó , 𝑞 , 𝑞 ó
+ 𝑞 ≡ 𝑤𝑜𝑟𝑘 𝑜𝑓 𝑖𝑛𝑗𝑒𝑐𝑡𝑖𝑜𝑛
+10
+ 5
+=== Página 6 ===
+ 18/11/2025
+ ITC: Estequiometría
+ Complejo péptidoL-Lys-D-Ala-D-Ala : Vancomicina
+ TERMOGRAMA
+ ISOTERMA DE UNIÓN
+ Knox & Prat (1990) Antimicrob. Agents Chemother.
+11
+ Distintivos y parámetros termodinámicos
+ Entropía: Efectos Hidrofóbicos, cambios estado solvatación,
+ grados de libertad conformacional
+ Entalpía: Asociada al cambio en las fuerzas de interacción–
+ enlaces de hidrógeno, pares iónicos, van der Waals, etc.
+12
+ 6
+=== Página 7 ===
+ 18/11/2025
+ ITC: Desplazamiento de ligandos
+ Proteasa de VIH valorada con
+ Amprenavir (a) | 𝐵
+ 𝐾 𝐾 · 1
+ Acetil-pepstatina (b) 𝐾
+ Proteasa de VIH y Acetil-pepstatina
+ valoradas con Amprenavir (c)
+ Arvieux C. & Tribut, O. Drugs 65, 633–659 (2005)
+13
+ Resonancia de Plasmón de Superficie (SPR)
+15
+ 7
+=== Página 8 ===
+ 18/11/2025
+ Resonancia de Plasmón de Superficie (SPR)
+ Se requiere la inmovilización de la
+ proteína o ligando en la superficie
+ previamente modificada
+ La inmovilización puede ser por
+ adsorción física, unión covalente o por
+ afinidad (estreptavidina-biotina,
+ antígeno-anticuerpos, Ni-His, etc)
+ Nimse et al. (2014) Sensors 14, 22208-22229.
+16
+ Resonancia de Plasmón de Superficie (SPR)
+ Debido a que podemos seguir el proceso de asociación y de disociación,
+ la SPR nos permite determinar las constantes cinéticas de las
+ interacciones (koff y kon).
+ Tiempo de vida media
+ 𝑙𝑛2
+ 𝜏
+ 𝑘
+ KD Constante de
+ disociación en el equilibrio
+ 𝑘
+ 𝐾
+ 𝑘
+17
+ 8
+=== Página 9 ===
+ 18/11/2025
+ Resonancia de Plasmón de Superficie (SPR)
+ Complejo interleucina 7-heparina
+ Afinidad baja
+ kon : 177 M-1ꞏ s-1
+ koff : 0,011 s-1
+ KD: 62 M
+ Afinidad alta
+ kon : 61.000 M-1ꞏ s-1
+ koff : 0,012 s-1
+ KD: 440 nM
+ Zhang et al. (2012) Biochimie. 94(1), 242-249.
+18
+ Afinidades y vida media en IPPs
+ Strong
+ Non obligate,
+ triggered,
+ Obligate Non obligate
+ Transient
+ permanent Permanent
+ Oligomers
+ Gdissociation
+ Non obligate
+ Co-localized
+ Non obligate
+ Weak
+ Transient
+ Weak
+ Co-expressed Different sites
+ Localization
+ Adapted from: Nooren & Thornton (2003) EMBO J. 22, 3486-92
+19
+ 9
+=== Página 10 ===
+ 18/11/2025
+ Eventual… permanente?
+ García-Guerrero et al. (2016) PloSOne 11, e0154219.
+20
+ Complejos eventuales: Proteínas redox
+ Strong
+ Non obligate,
+ triggered,
+ Obligate Transient Non obligate
+ permanent Permanent
+Gdissociation
+ Oligomers
+ Non obligate
+ Co-localized
+ Non
+ obligate
+ Weak
+ Weak
+ Transient
+ Co-expressed Different sites
+ Localization
+ Hackenbrock et al. (1986) J. Bioenerg. Biomembr. 18, 331-68
+ Lenaz, Genova (2010) Antioxid. Redox Signal. 12, 961-1008
+21
+ 10
+=== Página 11 ===
+ 18/11/2025
+ Carrier channelling on mitochondrial
+ membranes
+ Las modificaciones
+ post-traducción
+ pueden altear las
+ rutas de difusión!
+ Moreno-Beltrán, B. et al. (2017). Proc Natl Acad Sci U S A 114, E3041-E3050
+22
+ Electrostática
+ Watkins’ (1994)
+ 𝑘 𝑘 𝑒
+ WT D47R D44K D44A/D47A D44K/D47K
+ ∆𝑉
+ 𝐿𝑛𝑘
+ De la Cerda et al (1999) J. Biol. Chem. 274, 13292
+ Watkins, J.A. et al (1994) Protein Sci 3, 2104-2014
+23
+ 11
+=== Página 12 ===
+ 18/11/2025
+ Superficies de interacción: interfaces
+ Interface
+ Total buried Surface: 1138 Å2
+ Cf Surface: 525 Å2
+ Pc Surface: 613 (572 + 41) Å2
+ Hydrophobic Residues
+ Pc Polar Residues
+ Positive Residues
+ Cf Negative Residues
+ Díaz-Moreno et al. (2005) J. Biol. Chem. 280, 35784-35784
+24
+ IDPs y alovalencia
+ Short Lineal Motifs (SLiMs)
+ Eukaryotic Lineal Elements (ELMs)
+ Molecular Recognition Features (MoRFs)
+ Adapted from: Klein et al. (2003) Curr. Biol. 13, 1669-1678
+25
+ 12
+=== Página 13 ===
+ 18/11/2025
+ Caracterización de interfases proteicas
+ Métodos
+ NOE: Interacción fuerte
+ Transferencia de saturación
+ Cartografía de la dinámica molecular:
+ Diversos parámetros
+ Cartografía de desplazamientos químicos
+ Cartografía de intercambio de protones
+ Cartografía paramagnética
+ Acoplamientos dipolares residuales
+26
+ Transferencia de saturación
+ Se observa HSQC proteína B tras saturar las
+ señales de la proteína A
+ A B
+ H alifático H aromático 15NH
+ 0-3 ppm HN amida
+ 2HC
+ 6-10 ppm
+ RF
+28
+ 13
+=== Página 14 ===
+ 18/11/2025
+ Transferencia de saturación
+ XRD RMN
+ Nakanishi et al (2002) J. Mol. Biol. 318, 245–249
+ Free 10:1 2:1
+29
+ Intercambio químico
+30
+ 14
+=== Página 15 ===
+ 18/11/2025
+ Cartografía de Desplazamiento Químico
+ Sensible
+ Posibles cambios de conformación  2N
+  2HN 
+ Permite calcular KD  Ave  25
+ 2
+ Datos crudos: k12+k21
+ Requiere titulaciones
+ Depende de la velocidad de intercambio químico
+ Baja: Desaparición/aparición resonancias
+ Alta: Desplazamiento de la señal promedio
+ Intermedia: Ensanchamiento de banda,
+ pérdida de señal
+31
+ Interaction between Cytochrome c1 &
+ Cytochrome c
+ Brownian dynamics computations NMR titration experiments
+ Cc:Cc1= 2:1
+ Proximal site
+ Distal site
+ Rieske
+ subunit
+ KD1 = 0.30 M
+ KD2 = 40.0 M
+ XRD
+ (pdb:1kyo)
+Lange & Hunte (2002) Proc Natl. Acad. Sci. USA 99, 2800-05
+Moreno-Beltrán et al. (2015) FEBS Lett. 589, 476-83
+Moreno-Beltrán et al. (2015) Biochim. Biophys. Acta 1837, 1717-29.
+32
+ 15
+=== Página 16 ===
+ 18/11/2025
+ Efectos paramagnéticos
+ ligandos metálicos región pseudo - diamagnética
+ 250 200 150 100 50 0 -50
+33
+ Desplazamiento por pseudo contacto
+ axial term rhombic term
+  pc 
+ 1  1
+  
+  1
+    
+    xx   yy  3 cos2   1   xx   yy sen 2  cos2 2 
+ 3  zz
+ 24r  2  2 
+34
+ 16
+=== Página 17 ===
+ 18/11/2025
+ Docking Proteína-Proteína
+ Búsqueda sistemática
+ • BiGGER (digitalización y filtrado)
+ • Hex (utiliza Transformada de Fourier multidimensional)
+ • HDOCK (http://hdock.phys.hust.edu.cn/)
+ Dinámica
+ • Dinámica Browniana (SDA)
+ Dinámica con restricciones
+ • Dinámica de cuerpo rígido (HADDOCK)
+35
+ CAPRI: la competición
+36
+ 17
+=== Página 18 ===
+ 18/11/2025
+ Problemática
+ Rastrear completamente los espacios de conformación y configuración
+ Configuración + Conformación
+ 6 grados de libertad N grados de libertad
+ Evaluar las componentes de la interacción
+ Seleccionar las estructuras más probables
+ Aproximación: tratar las proteínas como cuerpos rígidos
+37
+ Sólo 2 pasos en Docking de proteínas
+ Rastreo y filtrado
+ Generar un juego de estructuras usando criterios de
+ selección groseros
+ Ajuste geométrico que depende de la descripción de
+ la topología de las superficies
+ •Cubos de superficie (BiGGER, FTDock, Others)
+ •Esferas de superficie (Dock)
+ •Volúmenes de empaquetamiento atómico
+ •Patrones de superficie
+ •Normales a la superficie
+ •Secciones cilíndricas de la superficie
+ Evaluación
+ Requiere el empleo de funciones de puntuación simples
+ •Complementariedad de superficies (CS)
+ •CS + puentes de Hidrógeno
+ •Complementariedad + ajustes a nivel local
+38
+ 18
+=== Página 19 ===
+ 18/11/2025
+ BiGGER
+ Bimolecular complex Generation with
+ Global Evaluation and Ranking
+ 1. Generar geometrías de unión
+ target probe
+ Rotación : 15°/paso
+ Translación : 1Å/paso
+ Se generan aprox. 107-108 geometrías
+ Palma et al. (1999) Prot. Sci.
+39
+ BiGGER
+ 2. Filtrar soluciones
+ •Complementariedad de superficie
+ •Afinidades empíricas entre cadenas laterales de
+ aminoácidos
+ surface
+ CORE
+ Evaluar
+ Digitalización
+ complementariedad de
+ superficie molecular
+ superficie
+40
+ 19
+=== Página 20 ===
+ 18/11/2025
+ BiGGER
+41
+ BiGGER
+ 2. Filtrar soluciones
+ • Complementariedad de superficie
+ • Afinidades empíricas entre cadenas laterales de
+ aminoácidos
+ Permitir la flexibilidad de las cadena laterales de la superficie
+ Representación rígida Representación suave
+ Contacto prohibido Contacto permitido
+42
+ 20
+=== Página 21 ===
+ 18/11/2025
+ BiGGER
+ 3. Evaluar
+ Función de interacción sintonizada mediante algoritmos
+ de redes neuronales y un juego de aprendizaje con varios
+ complejos de estructura conocida
+ f P(1),P(2),P(3),P(4)
+ P1 : Complementariedad superficies
+ P2 : contactos cadenas laterales
+ P3 : electrostática
+ P4 : solvatación
+43
+ BiGGER
+ Complejo Cytocromo c553 - Ferredoxina
+ ?
+44
+ 21
+=== Página 22 ===
+ 18/11/2025
+ BiGGER-NMR
+ Complejo Cytocromo c553 - Ferredoxina
+ « ab initio » NMR Filter ET Filter
+ +
+ Morelli et al., (2000) Biochemistry. 39,2530-7
+45
+ BiGGER-NMR
+ Complejo Cytocromo c553 - Ferredoxina
+ Morelli et al., (2000) Biochemistry. 39,2530-7
+46
+ 22
+=== Página 23 ===
+ 18/11/2025
+ High Ambiguity Driving DOCKing
+ Conjunto de comandos en los lenguajes awk y CNS solve
+ 1. Generación de Restriciones
+ • AIRs
+ • UARs
+ 2. Minimización y Dinámica de las
+ proteínas por separado
+ 3. Dinámica de cuerpo rígido
+ 4. Evaluación
+ 5. Dinámica regiones flexibles
+ 6. Refinamiento:
+ • Dinámica en solvente
+ 7. Análisis
+Dominguez et al (2003) J. Am. Chem. Soc. 125, 1731-1737.
+47
+ High Ambiguity Driving DOCKing
+ Table 1. List of Active and Passive Residues Used in the Definition of the Ambiguous
+ Interaction Restraints for Docking of Cc6 and Cf, and Flexible Segments.
+ Residuos de la interfase con más
+ Cc6 de 50% ASA
+ Active residuesa S16, A19, L24, A57, K62, G63, R64, K66, E68
+ Passive residuesb K22, K55, N56, P59, P67, E71
+ Flexible segments 9-9, 16-17, 24-25, 57-65
+ Cf
+ Active residues -
+ Passive residuesb Q7, P10, E11, R14, P16, T17, R19, L27, A29, P31, D55, S57, Q59, A63,
+ D64, S66, K67, V68, Y102, Q104, E108, D109, P120, E122, Q123, T163,
+ G164, E165, K166, D190
+ Flexible segments 1-7, 63-64, 96-97, 102-108, 114-118, 160-163, 188-191
+ aThe active residues correspond to the residues having a significant NMR chemical shift
+ perturbation during the NMR titration experiments and that are highly solvent accessible.
+ bThe passive residues correspond to all surface neighbours of the active residues (less than 4
+ Å) for the Cc6 and those placed up to15 Å from the haem group for the Cf. All of them are
+ solvent accessible.
+ Díaz Moreno et al (2005) FEBS Lett. 579 2891–2896
+48
+ 23
+=== Página 24 ===
+ 18/11/2025
+ High Ambiguity Driving DOCKing
+ Análisis
+ •Evaluación de cada estructura
+ •Selección de las 100 de
+ menor energía
+ •Agrupamiento según
+ desviación típica
+ •Análisis de la accesibilidad al
+ solvente (NACCESS)
+Table 2. Statistical Analysis of HADDOCK Results after Clustering of Solutions for the Cc6-Cf Complex
+ Rmsd (Å)a Rmsd min Number of Einter Evdw Eelec EAIR Number of AIR Buried Surface
+ (Å)b Structures (kcalꞏmol-1) (kcalꞏmol-1) (kcalꞏmol-1) (kcalꞏmol-1) Violations (0.1 Å) Area (Å2)
+Cluster 1 0.68 ± 0.13 0.68 ± 0.13 92 -253 ± 44 -53 ± 7 -201 ± 46 0.6 ± 1.0 0.3 ± 0.5 1683 ± 77
+Cluster 2 0.63 ± 0.32 1.09 ± 0.08 5 -242 ± 24 -39 ± 3 -203 ± 26 0.7 ± 0.7 0.4 ± 0.5 1536 ± 26
+Clusters are sorted according to average intermolecular energy.
+a
+ Average rmsd and standard deviation from the lowest energy structure of the cluster.
+b
+ Average rmsd and standard deviation from the lowest energy structure of all calculated structures.
+Non-bonded energies were calculated with the OPLS parameters (43) using an 8.5 Å cut-off.
+ Díaz Moreno et al (2005) FEBS Lett. 579 2891–2896
+49
+ Unión Proteína ligando
+50
+ 24
+=== Página 25 ===
+ 18/11/2025
+ Equilibrio de unión
+ Diana Ligando Complejo
+ kon 𝐷 𝐷 𝐶
+ + 𝐿 𝐿 𝐶
+ koff
+ Si la diana es limitante
+ 𝐷 𝐶 ⋅ 𝐿
+ 𝐾
+ 𝐶
+ El grado de saturación  es
+ 𝐶 𝐿
+ 𝛼
+ 𝐷 𝐾 𝐿
+52
+ Rastreo y cribas de ligandos
+ Objetivos:
+ •Diseño de fármacos, agentes de
+ afinidad para cromatografía,
+ catalizadores, etc..
+ •Estudios sobre centros activos
+53
+ 25
+=== Página 26 ===
+ 18/11/2025
+ Rastreo y criba de ligandos
+54
+ Técnicas
+ Masa molecular
+ Estequiometría
+ Interacciones no covalentes
+ Mapas de epítopos
+ Identificación
+ Espectrometría de masas
+ Cinética de unión
+ Resonancia de Plasmón en superficie Razón molar
+ Concentración de proteína activa
+ Centrifugación analítica Masa molecular en solución Diseño de ensayos
+ Estequiometría Ensamblaje y cartografía de
+ Microcalorimetría Termodinámica epítopos
+ Cambios groseros de
+ Espectroscopia conformación
+ Stopped-flow
+ Termodinámica
+ Razón molar
+ Plegamiento y estabilidad
+ Cambios de conformación
+ Análisis cinético
+ Mecanismos de reacción
+ Cambios de conformación
+55
+ 26
+=== Página 27 ===
+ 18/11/2025
+ Polarización de fluorescencia
+ POLARIZADOR
+ Baja
+ polarización
+ POLARIZADOR
+ Alta
+ polarización
+56
+ Barrido de alaninas
+ Energía libre
+ WT A B C
+ Complejo Angiogenina-Inhibidor de Ribonucleasa
+ De Lano Curr. Op. Struct Biol. 2002, 12:14–20
+57
+ 27
+=== Página 28 ===
+ 18/11/2025
+ RMN
+ Ventajas
+ Detecta interacciones débiles
+ No requiere conocimiento de la función
+ Permite determinar KD
+ Separa componentes individuales
+ Aporta información estructural
+58
+ RMN
+ Desplazamiento químico
+ Acoplamiento escalar Factores
+ Acoplamiento dipolar
+ Difusión
+ NOE
+ Dinámica
+ RDC
+ Estabilidad complejo
+ Tiempos de relajación
+ Pesos moleculares
+ T1 y T2
+ Difusión
+59
+ 28
+=== Página 29 ===
+ 18/11/2025
+ RMN
+ Diana Ligando Complejo
+ KA
+ +
+ •Relajación rápida •Relajación lenta Propiedades
+ •Difusión lenta •Difusión rápida similares a la
+ •NOE negativo •NOE positivo diana
+60
+ Saturation Transfer Difference
+ Lepre et al. (2004) Chem. Rev. 104, 3641-3675
+ Off-resonance
+ 
+ 
+ t
+ d1  Filtro T1 2
+ n
+ On-resonance
+ RF
+ koff
+ Kon[E]
+ Difusión
+ espín
+61
+ 29
+=== Página 30 ===
+ 18/11/2025
+ Saturation Transfer Difference
+ Binder Non-Binder
+63
+ Saturation Transfer Difference
+ 1D NOESY
+ Np=16 k; n=128
+ Mezcla de d1=3s
+ A. nicotínico
+ A. p-fenoxi-benzoico
+ En presencia del dominio STD
+ kinasa de p38 Np=2k; n=256
+ 3s (50ms) pulsos gausianos
+ (42 kDa)
+Lepre et al. (2004) Chem. Rev. 104, 3641-3675
+64
+ 30
+=== Página 31 ===
+ 18/11/2025
+ RMN
+ Diana
+ Protección superficie
+ Ligando
+ Perturbaciones
+ Desplazamiento
+ químico
+ Dinámica
+ Transferencias de
+ magnetización
+ NOE, saturación
+65
+ Structure Activity Relationships by NMR
+1.Registrar HSQC
+2.Añadir ligandos y seleccionar los que inducen
+ perturbación en el espectro.
+3.Determinar los fragmentos que se unen a sitios S-S
+ adyacentes.
+4.Optimizar fragmentos para la unión.
+5.Combinar los fragmentos óptimos en un único ligando.
+ Shuker et al (1996) Science 274, 1531 - 1534.
+66
+ 31
+=== Página 32 ===
+ 18/11/2025
+ SAR by NMR
+ Shuker et al (1996) Science 274, 1531 - 1534.
+67
+ Docking
+ Qué es Docking?
+ • La mejor forma de unir moléculas
+ • Problemas:
+ (1) Búsqueda completa de los espacios de
+ conformación y configuración.
+ (2) Evaluación de los componentes de la energía de
+ interacción.
+ (3) Seleccionar las estructuras más probables
+68
+ 32
+=== Página 33 ===
+ 18/11/2025
+ Métodos Docking Proteína ligando
+ Construcción progresiva FLEXX
+ DOCK
+ GROW
+ Búsqueda conformacional MIMUMBA GroupBUILD
+ COBRA LUDI
+ WIZRAD LEGEND
+ Descripción de sitios GRID SPROUT
+ BUILDER
+ GENSTAR
+ Algoritmos genéticos GOLD
+ Others
+ Templado virtual AutoDOCK
+ MCSS
+ CONCEPTS
+ Dinámica molecular
+ CAVEAT
+ FOUNDATION
+ Bases de datos CLIX
+ NEWLEAD
+ LEAPFROG
+71
+ Para reflexionar
+ La formación de complejos entre moléculas depende
+ • De los fenómenos de difusión
+ • Medio: viscosidad, densidad de moléculas
+ • Radios hidrodinámicos efectivos
+ • Número de dimensiones para la búsqueda de la diana
+ • De las interacciones íntimas en la interface
+ • Puentes de hidrógeno, puentes salinos
+ • Efecto hidrófobo
+ • Complementariedad de superficies
+ Hay métodos biofísicos para caracterizar complejos
+ • RMN
+ • Calorimetría
+ • Biosensores
+85
+ 33
+=== Página 34 ===

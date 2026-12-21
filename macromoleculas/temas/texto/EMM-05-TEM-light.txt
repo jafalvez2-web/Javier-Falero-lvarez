@@ -1,0 +1,511 @@
+=== Página 1 ===
+ 10/8/2024
+ Microscopia electrónica
+ Principios y aplicación en Biología Estuctural
+1
+ Bibliografía
+ Textos
+ • Gómez-Moreno, C y Sancho, J. Estructura de Proteínas, Ariel Ciencia, 2003.
+ • Whitford, D. Proteins: Structure and Function, Wiley, 2005.
+2
+ 1
+=== Página 2 ===
+ 10/8/2024
+ Sumario
+ Introducción
+ • Ondas y resolución óptica
+ La imagen en microscopia electrónica: TEM y SEM
+ • Tinción negativa
+ • Criomicroscopía y contraste de fase
+ • Tomografía
+ Selección de partículas aisladas y reconstrucción 3D
+3
+ Comparación técnicas estructurales
+ Tejidos Células Orgánulos Macromoléculas
+ Microscopía Óptica
+ Dispersión de Rayos X de Ángulo
+ Pequeño (SAXS)
+ Microscopía de Fuerza
+ Atómica (AFM)
+ Microscopía Electrónica
+ Difracción de Rayos X
+ Resonancia Magnética Nuclear
+4
+ 2
+=== Página 3 ===
+ 10/8/2024
+ Resolución en un microscopio óptico
+ L2 A2
+ =
+ L1 A1
+ L1 L2
+ A1
+ F F
+ A2
+ Límite resolución (Abbe) S XVII:
+ 𝜆 𝜆 270×
+ d=
+ 2 · 𝑛 · 𝑠𝑒𝑛 𝛼 2 · N.A.
+9
+ Dualidad onda‐partícula
+ Hipótesis de De Broglie Toda la materia presenta características tanto
+ ondulatorias como corpusculares comportándose de
+ uno u otro modo dependiendo del experimento
+ específico.
+ ℎ ℎ
+ 𝜆 Patrón de difracción de un
+ 𝑝 𝑚·𝓋 haz de electrones
+ por una aleación Ni-Mn.
+ Experimento de Davisson y Germer CortesíaPhysics,
+ del Prof. Y. Soejima, Dept. of
+ Kyushu Univ.)
+ 2𝑑 · 𝑠𝑒𝑛𝜃 𝑛 · 𝜆
+ Ley de Bragg
+10
+ 3
+=== Página 4 ===
+ 10/8/2024
+ Resolución
+ Ocular
+ Microscopio óptico SRM
+ Microscopio electrónico
+ Imagen
+ L1 L2
+ A1
+ F F
+ A2
+ Objeto
+ Lente Lente
+ condensadora objetivo
+11
+ Microscopia óptica vs electrónica
+ Microscopía Microscopía
+ óptica electrónica
+ = 350‐800 nm
+ Electrones acelerados a
+ 100 kV: l = 0,037Å
+ Ideal para
+ ensamblados
+ macromoleculares de
+ gran tamaño
+12
+ 4
+=== Página 5 ===
+ 10/8/2024
+ Cámara de emisión de electrones
+ ‐ Wolframio/ Hexaboruro de
+ lantano
+ ‐ El dispositivo Wehnelt
+ estrecha el haz de eléctrones
+ ‐ El ánodo circular permite la
+ aceleración del haz
+13
+ Lentes en microscopia electrónica
+ 𝑭 = −e (𝑬 + 𝒗 𝑩)
+ |F| e · v · B · sin v,B
+ g
+ i
+ L
+ h
+ rc
+ u
+ o
+ s te
+ e
+ d
+ o
+ lC
+ s
+ n e
+ jr
+ b
+ tO
+ c je
+ b
+ O
+ lc
+ s
+ n tiv
+ e
+ a
+ Im
+14
+ 5
+=== Página 6 ===
+ 10/8/2024
+ Óptica de la TEM
+ Lente
+ Condensadora
+ Apertura
+ Lente
+ Objetivo
+ https://myscope.training/
+15
+ La imagen en microscopia electrónica
+17
+ 6
+=== Página 7 ===
+ 10/8/2024
+ TEM vs. SEM
+ Transmisión Barrido Detector
+ Haz de electrones
+ Muestra
+ Detector Detección de electrones
+ retrodispersados
+Detección de electrones tras
+ (primarios) y eyectados
+ la muestra (dispersión e-)
+ de la muestra
+ (secundarios)
+18
+ Dispersión del haz de electrones
+ Microscopía Electrón
+ electrónica retrodispersado Emisión de rayos X
+ de barrido (SEM)
+ Electrones Electrón
+ de la fuente secundario
+ N
+ Microscopía
+ N Núcleo electrónica
+ de transmisión
+ (TEM)
+ Electrón Electrón dispersado
+ no dispersado Electrón dispersado
+ inelásticamente
+ elásticamente
+19
+ 7
+=== Página 8 ===
+ 10/8/2024
+ Dispersión del haz e imagen Elástica
+ Inelástica
+ MICROSCOPIO DE TRANSMISIÓN (TEM)
+ Formación de la imagen
+ • La muestra dispersa electrones
+ • Las interferencias entre los electrones
+ dispersos y los intactos rinde imagen de
+ contraste de fase.
+ • La imagen es la proyeccción bidimensional
+ de un objeto tridimensional.
+ • La estructura tridimensional se obtiene a
+ partir de proyecciones desde orientaciones
+ diferentes
+ • El límite inferior absoluto de resolución lo
+ marca el daño a la muestra por radiación.
+20
+ Objetos opacos
+ Onda planar incidente
+ La amplitud de la
+ onda disminuye
+ donde la muestra
+ absorbe la
+ radiación
+ Sección Imagen
+21
+ 8
+=== Página 9 ===
+ 10/8/2024
+ Preparación de muestras
+22
+ Tinción negativa
+ Solución
+ salina de
+ metal
+ pesado
+ Disolución acuosa tamponada
+ Disolución sal metal pesado
+ http://bifi.unizar.es/jsancho/estructuramacromoleculas/19microscelect/19microsco.htm
+23
+ 9
+=== Página 10 ===
+ 10/8/2024
+ Tinción negativa
+ Además de la baja resolución (10‐15 Å) el agente de tinción puede
+ tener un efecto sobre la muestra
+ Fiel al original
+Capa de U, Mo o W
+ Parte de la muestra no se
+ visualiza (la tinción es
+ heterogénea)
+ La tinción no ha
+ penetrado en las
+ cavidades de la muestra
+ La muestra está
+ distorsionada por el
+ tratamiento
+24
+ Criomicroscopia electronica (Cryo‐EM)
+ Inclusión de la muestra
+ En Disolución de azúcares
+ • glucosa, trehalosa, etc.
+ • El contraste se debe a la mayor opacidad de la
+ muestra
+ • Bacteriorrodopsina, tubulina, etc.
+ • No muy utilizado actualmente
+ En hielo vítreo
+25
+ 10
+=== Página 11 ===
+ 10/8/2024
+ Muestras para crio‐ME
+ Pinza
+ Muestra bajo
+ volumen
+ Rejilla para EM
+ Borde de la capa acueosa en
+ celda del soporte
+ Etano líguido
+ (-160°C)
+ imagen
+26
+ Crio‐transferencia
+ Criosoporte Grid
+ N2(l)
+ Estación
+27
+ 11
+=== Página 12 ===
+ 10/8/2024
+ Especímenes ordenados: cristales en 2D
+ Lactosa permeasa
+ Na+‐ATP sintasa
+ (Ilyobacter tartaricus)
+ Complejo IV‐Cc bovino Bacteriorrodopsina
+ (Halobacterium salinarum)
+ Denkov et al. (1998) Biophys. J. 74, 1409‐1420.
+ Hakulinen et al. (2012) PNAS 109, 11908‐11909
+ Stahlberg et al. (2001) FEBS Lett. 504, 166‐172
+ Osuda et al. (2016) Microscopy 65(3), 263‐267.
+28
+ Objetos tranlúcidos: Cambio de fase
+ Objeto
+ La sección de la
+ muestra varía,
+ Onda planar incidente La onda se curva
+ sin cambiar la
+ intensidad.
+ Sección Imagen
+29
+ 12
+=== Página 13 ===
+ 10/8/2024
+ Contraste: Tornando diferencias de fase en
+ intensidades
+ Disco de fase
+ Fritz Zernike (1934)
+ Añade un cambio de fase de 90º
+30
+ Contraste en microscopia electrónica
+ La desviación angular genera
+ diferencias en la longitud de
+ la trayectoria de los rayos
+ dispersados por las lentes.
+ El contraste se genera si:
+ • Algunos electrones dispersados
+ por la muestra se eliminan
+ cerrando la apertura
+ • Aberraciones esféricas
+ • La imagen no está enfocada, es
+ decir, el plano de la imagen no
+ es el conjugado del plano del
+ objeto.
+31
+ 13
+=== Página 14 ===
+ 10/8/2024
+ Aberraciones
+32
+ Contraste y desenfoque
+ Z = -4.8 m 4.0 m -3.2 m -2.4 m
+ -1.6 m 0.8 m ~0. m 0.8 m
+ Series de de desenfoque de
+ la ferritina sobre película
+ carbono de 5 nm, V=100
+ keV
+ 1.6 m 2.4 m 3.2 m 4.0 m
+33
+ 14
+=== Página 15 ===
+ 10/8/2024
+ Función de dispersión puntual y enfoque
+ Convolución
+ =
+ Objeto Función de
+ dispersón de ¡¡IMAGEN!!
+ punto (PSF)
+34
+ La función de transferencia de contraste
+35
+ 15
+=== Página 16 ===
+ 10/8/2024
+ La imagen en microscopia electrónica
+37
+ Tomografía de macromoléculas mediante crio‐EM
+ Haz de electrones
+ primario
+ Inclinación de la muestra
+ Espécimen
+ Electrones dispersados
+ Las estructuras 3D se reconstruyen a partir
+ de una colección de proyecciones.
+38
+ 16
+=== Página 17 ===
+ 10/8/2024
+ Criomicroscopía electrónica: El modelo
+ Haz de electrones
+Muestra
+vitrificada
+ Proyección 2D
+39
+ Criomicroscopía electrónica: Reconstrucción 3D
+ Cuanto mayor sea el número de imágenes 2D o proyecciones y más amplio sea el
+ rango de ángulos, más fidedigna será la reconstrucción 3D
+ Canal iónico TRPV1
+ Liao et al. (2013) Nature 504, 107–112
+40
+ 17
+=== Página 18 ===
+ 10/8/2024
+ Reconstrucción
+ http://bifi.unizar.es/jsancho/estructuramacromoleculas/19microscelect/19microsco.htm
+41
+ Tomografía y análisis in situ
+Shar et al. 2023
+42
+ 18
+=== Página 19 ===
+ 10/8/2024
+ Criba de partículas: Reconstrucción 3D
+ Modelo 3D inicial
+ proyecciones
+ Modes 2D
+ Alinear y Promedios
+ Clases 2D
+ clasificar
+ Imágenes
+ sin
+ procesar
+ reconstrución
+ modelo
+ 3D
+43
+ Criomicroscopía electrónica: Reconstrucción 3D
+ Cuanto mayor sea el número de imágenes 2D o proyecciones y más
+ amplio sea el rango de ángulos, más fidedigna será la reconstrucción 3D
+ La estructura 3D
+ se reconstruye a
+ partir de una
+ colección de
+ imágenes 2D
+ Canal iónico TRPV1 (3,4 Å)
+ Liao et al. (2013) Nature 504, 107–112
+46
+ 19
+=== Página 20 ===
+ 10/8/2024
+ Selección de imágenes
+ Efecto del número y calidad de las
+ imágenes sobre de los mapas 3D del
+ núcleo icosaédrico de la piruvato des‐
+ hidrogenasa.
+ (a) Las mejores 139 partículas,
+ (b) Las mejores 44,
+ (c) Las 9 mejores and
+ (d) Las peores 138 del conjunto
+ (total 963).
+47
+ Partículas individuales (“single-particle EM”)
+ Ribosoma 80S hum
+ Ribosoma 70S E. coli (2,9 Å) Khatter et al. (2015)
+ tRNA-Tu-GTP Nature 520, 1-6.
+ Ribosoma 70S E. coli 5.7 Å Allen et al. (2005)
+ Cell 121, 703-712.
+ 7.5 Å Gabashvili et al. (2000) Cell 100, 537-549.
+ Wimberly et al. (2000) Nature 407, 327-339.
+ Ribosoma 70S E. coli
+ Met-tRNA-70S
+ 14.9 Å Malhotra et al. (1998) J. Mol. Biol. 280,103-116.
+ Ribosoma 70S E. coli
+ 25 Å Frank et al. (1995) Nature 376, 441-444.
+ Frank et al. (1991) J. Cell Biol. 115, 1597-1605.
+ Subunidad 50S E. coli
+ 25 Å Radermacher et al. (1987) J . Microsc. 146, 113-136.
+48
+ 20
+=== Página 21 ===
+ 10/8/2024
+ Criomicroscopía electrónica: Cristales 2D
+ Especímenes ordenados
+ Lactosa permeasa
+ Na+‐ATP sintasa
+ (Ilyobacter tartaricus)
+ Complejo IV‐Cc bovino Bacteriorrodopsina
+ (Halobacterium salinarum)
+ Denkov et al. (1998) Biophys. J. 74, 1409‐1420.
+ Hakulinen et al. (2012) PNAS 109, 11908‐11909
+ Stahlberg et al. (2001) FEBS Lett. 504, 166‐172
+ Osuda et al. (2016) Microscopy 65(3), 263‐267.
+49
+ Especímenes ordenados: cristales en 2D
+ Dodecilmaltosido Transportadores Canales Receptores
+ Decilmaltosido
+ Octilglucosido
+ Triton X‐100
+ Octiltioglucosido
+ Heptiltioglucosido
+ Las proteínas de membrana tienden a colocarse en
+ un mismo plano, el de la membrana.
+ Solubilización con Mezcla con lípidos Cristales 2D
+ detergentes
+50
+ 21
+=== Página 22 ===
+ 10/8/2024
+ Cristales bidimensionales
+51
+ Criomicroscopía electrónica
+ Especímenes ordenados: Cristales bidimensionales
+ Componente F0 Na+-
+ ATP sintasa
+ (Ilyobacter tartaricus)
+ Vonck et al. (2002) J. Mol. Biol. 321, 307-316.
+ Hakulinen et al. (2012) Proc. Natl. Acad. Sci. USA 109, 11908-11909.
+52
+ 22
+=== Página 23 ===
+ 10/8/2024
+ Filtrado
+ Consiste en eliminar el ruido
+ de la micrografía.
+ Para ello se le hace la
+ transformada de Fourier, se
+ ajusta la línea base a una
+ función de filtrado para
+ eliminar el ruido de fondo
+ (disperso) y, luego, hacer la
+ transformada inversa.
+ http://bifi.unizar.es/jsancho/estructuramacromoleculas/19microscelect/19microsco.htm
+53
+ Proteínas de membrana y tomografía 3D
+Earl et al., COSB 2017
+54
+ 23
+=== Página 24 ===
+ 10/8/2024
+ Conclusiones
+ La microscopia electrónica se basa en los mismos
+ principios que los microscopios ópticos, salvo que la
+ imagen se genera por la dispersión de electrones.
+ Los mayores problemas en microscopia electrónica son el
+ contraste de la imagen y la relación señal-ruido.
+ La resolución está limitada por el daño por radiación y la
+ metodología empleada.
+ La nueva generacion de detectores, la mejora de la óptica
+ de los equipos, y el desarrollo de software han contribuido
+ a consolidar la microscopia electronica como técnica
+ excelente en biología structural.
+55
+ 24
+=== Página 25 ===

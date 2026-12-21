@@ -1,0 +1,356 @@
+=== Página 1 ===
+ 17/09/2025
+ Tema 2
+ Control de calidad de
+ las muestras
+ Curso 20254/26
+ Antonio J. Díaz Quintana
+1
+ ¿Por qué controlar la calidad de las muestras?
+ ¿Tengo exactamente la muestra que quiero?
+ ¿Oligomeriza mi muestra?¿Agrega?
+2
+ 1
+=== Página 2 ===
+ 17/09/2025
+ • Gómez-Moreno C., & Sancho, J.
+ Estructura de Proteínas;
+ Ariel Ciencia, 2003.
+ • Whitford D.
+ Proteins: Structure and Function;
+ Wiley, 2005.
+ • De Hoffmann E. & Stroobant V.
+ Mass Spectrometry: Principles and applications (3rd Ed.);
+ Wiley, 2007.
+3
+ El análisis de macromoléculas por técnicas
+ biofísicas tiene un elevado coste:
+ Se precisa conocer exactamente las concentraciones
+ Es imprescindible saber si tenemos la especie
+ química que esperamos
+4
+ 2
+=== Página 3 ===
+ 17/09/2025
+ Determinación de la Masa Molecular
+ ¿Está pura la muestra?
+ ¿Tiene el polímero el tamaño esperado?
+ ¿Hay oligómeros?
+ ¿Tengo mezcla?
+ M. Hall, in Biopharmaceutical Processing, 2018
+5
+ Determinación de la Masa Molecular
+ Baja resolución:
+ Cromatografía Exclusión Molecular
+ Técnica preparativa
+ Técnica analítica
+ M. Hall, in Biopharmaceutical Processing, 2018
+6
+ 3
+=== Página 4 ===
+ 17/09/2025
+ Determinación de la Masa Molecular
+ Baja resolución: SDS-PAGE
+7
+ Determinación de la Masa Molecular
+ Alta resolución: Espectrometría de Masas
+ ¿Es ésta realmente mi proteína?
+ ¿Es el mutante que quiero?
+ ¿Tiene alguna modificación post-traducción?
+ C. Henry-Arnoud C&EN 2019
+8
+ 4
+=== Página 5 ===
+ 17/09/2025
+ Alta resolución: ¿Para qué?
+ Díaz-Quintana et al. Oxid Med Cell Longev , 6813405 (2020).
+9
+ Determinación de la Masa Molecular
+ SDS PAGE MS
+ WT
+ Y48pCMF
+ Guerra-Castellano Chem. Eur. J 21, 15004-15012 (2015)
+10
+ 5
+=== Página 6 ===
+ 17/09/2025
+ Directa
+ Entrada GC
+ MUESTRA LC
+ Fuente
+ IONES
+ Analizador 1
+ IONES
+ Analizador 2
+ IONES
+ DATOS
+ Detector Ordenador
+ Espectro
+ De Hoffmann E. & Stroobant V. (2007)
+11
+ Fuentes de ionización para MS
+ Matrix Assisted Laser Desorption Ionization ElectroSpray Ionization
+ MALDI ESI
+ Muestra + Matriz  cristalización Muestra líquida
+ Irradiación láser Vaporización: Rotura gotas (Fcoulomb > γ)
+ Excitación matriz  transferencia e- Disociación analito + evaporación  
+ analito repulsión
+ Desorción R. electroquímicas (H+)
+ C. Henry-Arnoud C&EN 2019
+12
+ 6
+=== Página 7 ===
+ 17/09/2025
+ Maldi vs ESI
+ GRAVY (grand average of hydropathy value) para secuencias proteicas : usuales entre -2 y +2. Valores positivos
+ indican hidrofobicidad.
+ Nadler et al. J. Proteome Res. 2017, 16, 3, 1207–1215
+13
+ Analizadores
+ Abr. Analizador Principio separación
+ E/ESA Sensor eléctrico Ec (Energía cinética)
+ B Sensor magnetico p (Momento)
+ Q Cuadrupolo m/z (estabilidad trayectoria)
+ IT Trampa iónica m/z (frecuencia resonancia)
+ TOF Tiempo de vuelo v (Velocidad; Time-of-Flight)
+ FTICR Resonancia ciclotrón m/z (frecuencia resonancia)
+ de iones ( T. Fourier)
+ FT-OT Orbitrap (T. Fourier) m/z (frecuencia resonancia)
+ De Hoffmann E. & Stroobant V, 2007
+14
+ 7
+=== Página 8 ===
+ 17/09/2025
+ Matrix-assisted laser desorption/ionization (MALDI-TOF)
+ Transferencia de H+ entre matriz y
+ analito tras desorción.
+ Iones de corta duración
+15
+ Digestión + ESI-MS= Huella peptídica
+ SDS PAGE
+ Digestión enzimática
+ Proteína aislada
+ Análisis péptidos
+ Búsqueda en bases de datos de fragmentos para identificar proteínas
+ C. Henry-Arnoud C&EN 2019
+16
+ 8
+=== Página 9 ===
+ 17/09/2025
+ Digestión de proteínas
+ Tratamiento Sitio de Corte No corta N o C terminal
+ Tripsina KR P C terminal
+ Arg-C R P C terminal
+ Asp-N D N terminal
+ Quimotripsina F Y W L I V M P C terminal
+ CNBr M C terminal
+ Acido formico D C terminal
+ Lys-C K P C terminal
+17
+ Huella peptídica: digestión + ESI-MS
+ Moreno-Beltran, B. et al. Proc Natl Acad Sci U S A 114, E3041-E3050 (2017).
+18
+ 9
+=== Página 10 ===
+ 17/09/2025
+ Oligomerización y agregación
+ La agregación puede corresponder al estado nativo
+ (v.g. proteínas multiméricas) o deberse a
+ desnaturalización.
+ Métodos
+ • Espectro UV-VIS
+ • Filtración en gel
+ • Electroforesis nativa
+ • Dispersión de luz (DLS, MALS)
+ • Ultracentrifugación analítica (AUC)
+ Separa ≠ señales Masas Forma Estructura
+ SEC-MALS Sí Sí Sí Sí
+ AUC Sí Sí Sí Sí
+ SANS Sí Sí Sí Sí
+19
+ Herramientas de predicción de agregación
+ ¡¡ENTRE OTRAS!!
+ Sequence-based methods
+ AGGRESCAN http://bioinf.uab.es/aggrescan [21]
+ Waltz Statistical method that exploits Position-Specific Substitution Matrices (PSSM)
+ https://waltz.switchlab.org/ [23]
+ SALSA b-strand propensity is calculated from a b-strand contiguity score based on Chou and Fasman’s
+ secondary structure
+ propensity scale and applied using a sliding window http://amypdb.genouest.org/e107_
+ plugins/amypdb_aggregation/db_prediction_salsa.php [24]
+ TANGO Statistical mechanics-based method that calculates the partition function of the phase-space
+ considering conformational
+ states and energy terms, together with physico-chemical andprotein stability parameters
+ http://tango.crg.es [26]
+ FoldAmyloid Predicts amyloidogenic regions (http://bioinfo.protres.ru/fold-amyloid/ [27]
+ Navarro & Ventura COSB (2022).
+20
+ 10
+=== Página 11 ===
+ 17/09/2025
+ UV-Vis y agregación
+21
+ Dispersión dinámica de luz
+ Método de baja resolución
+ Mide radios hidrodinámicos, masa
+ molecular y polidispersión
+22
+ 11
+=== Página 12 ===
+ 17/09/2025
+ Dispersión dinámica de luz
+ 𝑘 𝑇
+ 𝐷 Fluctuaciones Autocorrelación
+ 6𝜋𝜂𝑟 intensidad luz
+23
+ Función de autocorrelación en DLS
+ Linea base:
+ Debe ser lineal
+ Amplitud:
+ Valores entre 0 y 1
+ 0,2-0,9 aceptable
+ 0,4-0,8 es lo común
+ Amplitud
+24
+ 12
+=== Página 13 ===
+ 17/09/2025
+ DLS
+ OJO con las representaciones!
+25
+ Artefactos comunes:
+ Polvo en la muestra
+ Línea base irregular o ausente
+ Mal ajuste (cumulante)
+ Alto valor de PDI
+ Burbujas
+ Malos ajustes
+ Intensidades elevadas o muy bajas
+ Alto valor de PDI
+ Agregación y sedimentación
+ Intensidades elevadas
+ Caída gradual con hombro elongado
+ La línea base no se estabiliza
+26
+ 13
+=== Página 14 ===
+ 17/09/2025
+ Modelos de ajuste
+ 30
+ monodisperso 8
+ polidisperso
+ 25
+ 6
+ Intensity (%)
+ Intensity (%)
+ 20
+ 15 4
+ 10
+ 2
+ 5
+ 0 0
+ 0.01 0.1 1 10 100 1000 10000 0.01 0.1 1 10 100 1000 10000
+ RH (nm) RH (nm)
+ Radio cumulante Distribución de tamaños
+ Muestras monodispersas Muestras polidispersas
+ Rc en centro distribución Múltiples poblaciones discretas
+ Distribución Gausiana de tamaños No assume distribución particular de
+ tamaños
+ Tamaño promedio de las partículas Nº de poblaciones (tamaños)
+ en la disolución diferentes y proporción entre ellas
+27
+ Índice de polidispersión
+ El PDI mide la distribución de masas de una muestra de polímero.
+ Cociente entre el promedio de la masa molecular ponderada (por la propia
+ masa) y el promedio de las masas sin ponderar.
+ AJUSTE POR RADIO CUMULANTE AJUSTE POR DISTRIBUCIÓN DE TAMAÑO NO ANALIZABLE
+ <0.1 0.1 – 0.3 0.3-0.5 0.5-1 >1
+ MONODISPERSAS POLIDISPERSAS
+ 0.30
+ 0.25 Nativo Indices altos de PDI:
+ relative intensity
+ 0.20
+ (PDI = 0.17) • Posible desplegamiento
+ 0.15
+ • Agregados
+ Desplegado • Concurrencia de multiples especies
+ 0.10
+ (PDI =0.29) • Contaminaciones
+ 0.05
+ 𝑀 ∑ 𝑁 ·∑ 𝑁𝑀
+ 0.00
+ 𝑃𝐷𝐼
+ 1 10 100
+ 𝑀 ∑ 𝑁 𝑀
+ RH (nm)
+28
+ 14
+=== Página 15 ===
+ 17/09/2025
+ Ejemplo
+ SET/TAF-1 WT SET/TAF-1 A205C
+29
+ Ultracentrifugación analítica
+30
+ 15
+=== Página 16 ===
+ 17/09/2025
+ Ultracentrifugación analítica
+Youtube Video Beckman Howlett et al. (2006) Curr. Opin. Chem. Biol 10; 430-436
+31
+ Hay muchas formas de comprobar que la
+ muestra está en buen estado.
+ ¡¡Gastemos dinero sólo con muestras
+ analizables!!
+32
+ 16
+=== Página 17 ===
+ 17/09/2025
+ Espectrometría de masas
+ Fundamentos
+ C. Henry-Arnoud C&EN 2019
+33
+ C. Henry-Arnoud C&EN 2019
+34
+ 17
+=== Página 18 ===
+ 17/09/2025
+ Ionización de moléculas
+ Colisión electrónica
+ CH4 + e- CH4•+ + 2 e- (1 - ~100 eV)
+ N2O + e- N2O•- ( < 1 eV)
+ Ácido base
+ M + CH4+ CH3 + MH+
+ Sustracción de hidruro (hidrocarburos saturados)
+ RH + CH5•+ R+ + CH4 + H2
+ Transferencia de átomo de hidrógeno
+ NH3•+ + NH3 NH4+ + NH2•
+35
+ Deconvolución señales ESI-MS
+ Iones positivos
+ Ión con carga zl con relación q/m
+ Igual a r1
+ Ión con q/m = r2 separado por (j-
+ 1) picos
+ 𝑟 · 𝑧 𝑗 𝑀 𝑧 𝑗 ·𝑚
+ 𝑟 · 𝑧 𝑗 𝑀 𝑧 j ·𝑚
+ 𝑀 𝑧 · 𝑟 𝑚
+ 𝑗· 𝑟 𝑚
+ 𝑧
+ 𝑟 𝑟
+ De Hoffmann E. & Stroobant V, 2007
+36
+ 18
+=== Página 19 ===
+ 17/09/2025
+ Dispersión de luz Multiángulo (MALS)
+ La dispersion de luz depende del tamaño de las
+ partículas.
+ En el caso de las proteinas, se correlaciona con
+ la masa molecular
+ SEC-MALS
+ Folta-Stogniew & Williams J. of Biomol. Tech.
+ 10:51–63 (1999)
+37
+ 19
+=== Página 20 ===

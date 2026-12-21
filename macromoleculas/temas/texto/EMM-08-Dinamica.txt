@@ -1,0 +1,524 @@
+=== Página 1 ===
+ 05/11/2025
+ Tema 8
+ Dinámica en macromoléculas
+ Curso 2025/26
+ Antonio J. Díaz Quintana
+1
+ Resumen
+ Resumen
+ • Las macromoléculas son dinámicas
+ • Medidas experimentales de la dinámica molecular
+ • Funciones de energía potencial: minimización de energía
+ • Simulando la dinámica
+ • Análisis de los resultados.
+ Referencias:
+ • Gómez-Moreno, C. y Sancho, J. Estructura de Proteínas, Ariel Ciencia,
+ 2003.
+ • Whitford, D. Proteins: Structure and Function, Wiley, 2005.
+ • McCammon J.A. and Harvey SC (1987) Dynamics of proteins and nucleic
+ acids. Cambridge University Press, Cambridge.
+ • Leach, A. R. Molecular Modelling. Principles and applications (2nd ed).
+ Pearson Education, Harlow, 2001.
+2
+ 1
+=== Página 2 ===
+ 05/11/2025
+ Aporta la estructura toda la información?
+ García-Guerrero et al. (2016) PloSOne 11, e0154219.
+3
+ Movimientos internos
+4
+ 2
+=== Página 3 ===
+ 05/11/2025
+ El factor térmico en cristalografía
+ En XRD hay dos fuentes de incertidumbre en la posición
+ de los átomos
+ Movimiento térmico:
+ Corresponde a la vibraciones de los átomos respecto a
+ sus posiciones de equilibrio.
+ Desorden:
+ Átomos o grupos de átomos que no ocupan la misma
+ posición en cada celda unidad.
+5
+ El factor térmico
+ El factor térmico Bj obtenido durante el
+ refinado de las estructuras refleja ambas
+ fuentes de incertidumbre:
+ La ocupación nj del átomo j se ajusta a 1.0
+ Valores de Bj diferentes de la media.
+ Comprobar cartografiando FO-FC
+ Si Bj se debiera sólo al movimiento térmico:
+ 2 2
+ B j  8   2  u j  79  u j
+ Cadenas laterales: 5-60 Å2
+ Cadena principal: 5-35 Å2 Varianza de la
+ Bj puede ser anisotrópico posición
+6
+ 3
+=== Página 4 ===
+ 05/11/2025
+ Dinámica molecular y RMN
+7
+ DINÁMICA MOLECULAR POR RMN
+8
+ 4
+=== Página 5 ===
+ 05/11/2025
+ B0 INTERACCIÓN DIPOLAR
+ 
+ r12
+ BDD(t) = f(r12,)
+ Movilidad y Flexibilidad
+ Molecular Relajación
+9
+ B0 ANISOTROPÍA DE DESPLAZAMIENTO QUÍMICO
+ 
+ BCSA(t) = f(CSA,)
+ CSA = 0 CSA  0
+ Movilidad y Flexibilidad
+ Molecular Relajación
+10
+ 5
+=== Página 6 ===
+ 05/11/2025
+ Relajación y tiempo de correlación
+ Los distintos mecanismos de relajación R1 = 1/T1
+ dependen del tiempo de correlación. R2 = 1/T2
+ c  1.3.10-12 · MW (Da)
+ El óptimo de relajación
+ longitudinal es cuando la
+ probabilidad de fluctuaciones
+ de frecuencia 0 es máxima.
+ La velocidad de relajación
+ transversal aumenta con el
+ tiempo de correlación debido
+ al efecto de promediado de Masa Molecular
+ los campo magnéticos
+ locales.
+11
+ Midiendo T1: Inversión-Recuperación
+ B0 0 1 2 
+ 180º 90º
+ x
+12
+ 6
+=== Página 7 ===
+ 05/11/2025
+ Midiendo T2 90º 180º
+ Eco de espín
+ /2 /2
+ Carr-Purcell-Meiboom-Gill
+ 90º 180º 180º
+    
+ …
+ n
+13
+ Relajación y tiempo de correlación
+ Heteronuclear 15N 1H NOE
+ 6 𝜏
+ 𝜎 ∝𝛾 1
+ 1 4𝜔 𝜏 𝑟 Número del residuo
+14
+ 7
+=== Página 8 ===
+ 05/11/2025
+ Dinámica y RMN
+ Parámetro de orden
+ S2 indica el grado de restricción
+ (respecto a amplitudes) de los
+ movimientos internos rápidos de
+ la proteína.
+ Se relaciona con la entropía
+ conformacional Sconf
+ 𝑆 𝑘 ln 𝜋 3 1 8𝑆
+15
+ DINÁMICA DE PROTEÍNAS POR RMN
+16
+ 8
+=== Página 9 ===
+ 05/11/2025
+ Dinámica y RMN: Intercambio químico
+ A B
+  a  b (1  pB )
+   p A  pB  
+ kB kA  a  b koff
+ Intercambio Lento:
+ k << A - B<
+ Coalescencia:
+ k  A - B kexc = 2.22
+ Intercambio Rápido:
+ k >> A - B
+17
+ Ausencia de intercambio entre estados
+ x>y
+ x ppm y ppm
+ H H
+ FID
+ FT
+ x ppm y ppm
+18
+ 9
+=== Página 10 ===
+ 05/11/2025
+ Intercambio lento
+ x>y
+ x ppm kex y ppm
+ H H
+ Proceso de Intercambio
+ FID
+ FT
+ x ppm y ppm
+19
+ Intercambio rápido (poblaciones iguales)
+ x>y
+ x ppm kex y ppm
+ H H
+ FID
+ FT
+ ½(x+y) ppm
+20
+ 10
+=== Página 11 ===
+ 05/11/2025
+ Intercambio Intermedio: kex ≈ 
+ R2 = R2intrínseco + Rex (pA, pB, kex, )
+ Describen procesos cinéticos que suceden en la escala
+ del s – ms.
+ En proteínas pueden estar ligados a procesos catalíticos
+21
+ Dinámica y RMN
+ Efecto de la Temperatura sobre puentes de hidrógeno
+ Barnasa
+ Cordier y Grzesiek JMB 2002
+22
+ 11
+=== Página 12 ===
+ 05/11/2025
+ Modelando la dinámica
+ Solución general:
+ Aproximaciones a la ecuación de Schrödinger dependiente
+ del tiempo
+ ¡Las proteínas tienen miles de átomos!
+ Modelos empíricos:
+ Se trabaja en el marco de la mecánica clásica, pero sólo
+ para la integración de las ecuaciones del movimiento
+ Se generan funciones de energía potencial molecular
+ Cuantifican la energía de una o varias moléculas
+ Dependen de las coordenadas de todos los átomos del sistema
+23
+ Funciones de energía potencial
+ Gran diversidad
+ (MM2, CHARMM, AMBER, OPLS, GROMOS, TRIPOS...)
+ La forma de la función es similar en todas
+ Diferencias:
+ Tipos de moléculas
+ Método empleado para derivar los parámetros
+ Propiedades a estudiar
+  A B q q 
+ 2 2 V
+  K r  r  req  K  θ  θ  n 1  cos n φ  γ     ij  ij  i j 
+ E total    eq 
+   
+   θ 2 12
+ ij  R ij R6 εR 
+ enlaces ángulos torsiones
+ ij ij 
+  
+ Cornell WD et al.(1995) A second generation force field for the simulation of proteins, nucleic acids and organic molecules. J.
+ Am.Chem. Soc. 117,5179-5197.
+24
+ 12
+=== Página 13 ===
+ 05/11/2025
+ Miinimización de energía
+ Obtener conformaciones con la mínima energía
+ potencial para la molécula
+ Energía potencial
+ Estado inicial
+ Se mueven los
+ átomos haciendo
+ una búsqueda
+ Estado final
+ conformacional
+ dirigida Espacio de conformaciones
+25
+ Dificultades minimización energía
+ Gran cantidad de
+ mínimos
+ Podemos quedar
+ atrapados en
+ un mínimo local
+ Otras soluciones
+ v.g. algoritmos de búsqueda al
+ azar
+ (Monte Carlo-Metrópolis)
+26
+ 13
+=== Página 14 ===
+ 05/11/2025
+ Minimización de energía
+27
+ Dinámica Molecular
+28
+ 14
+=== Página 15 ===
+ 05/11/2025
+ Dinámica molecular: Teoría y práctica
+ TEORÍA: PRÁCTICA:
+ Ecuaciones de Newton Sistemas con muchas partículas
+ No hay solución algebraica
+ 𝑑 𝑟 𝑡
+ 𝐹 𝑚𝑎 𝑚 Hay que usar aproximaciones
+ 𝑑𝑡 numéricas
+ Sólo hay que obtener las Integración numérica de ecuaciones
+ fuerzas diferenciales empleando intervalos
+ cortos de tiempo t, entre 0,5 y 2,0 fs
+ 𝐹 ∇𝑉 𝑟 , . . . , 𝑟
+ 𝛿𝑉 𝑟 , . . . , 𝑟
+ 𝐹
+ 𝛿𝑟
+29
+ Modelando el efecto del disolvente
+ Implícito:
+ Apantallamiento electrostático
+ Inclusión términos hidrofóbicos
+ Dinámica de Langevin
+ etc...
+ Explícito
+ Modelos de moléculas de
+ disolvente
+ q =0,417
+ b=0,96 H H
+ Agua O
+ qO=-0,834 =104.5
+ TIP3P
+ =1,76 Å H
+ =-0,1521 kcal mol-1
+30
+ 15
+=== Página 16 ===
+ 05/11/2025
+ Agua
+31
+ La temperatura
+ Las biomoléculas no son sistemas aislados
+ Intercambian calor con el medio
+ Están en un régimen de temperaturas controladas
+ Esto se simula:
+ Escalando las velocidades Acoplando el sistema a un baño térmico
+ BAÑO CALOR MOLÉCULA
+ 3
+ 𝐾 𝑁𝑘 𝑇
+ 2
+ 1
+ 𝐾 𝑚𝑣
+ 2 𝑑𝑇 1
+ 2𝛾 𝑇 𝑇 ; 𝜏
+ 𝑑𝑡 𝛾
+ Δ𝑡 𝑇
+ 𝜆𝑣 ⇒ 𝑣 ; 𝜆 1 1
+ 𝜏 𝑇
+ Berendsen HJC et al., (1984)
+ Molecular dynamics with coupling to an external bath. J.Chem.Phys. 81, 3684-3690
+32
+ 16
+=== Página 17 ===
+ 05/11/2025
+ Condiciones de simulación
+ Colectivo canónico (NVT)
+ • Nº átomos, volumen y temperatura
+ constantes
+ • Algoritmos control temperatura
+ • Berendsen
+ • Langevin
+ Colectivo isobárico-isotérmico (NPT)
+ • Nº átomos, presión y temperatura
+ constantes
+ • Empleo de un pistón para ajustar
+ volumen.
+ Colectivo microcanónico (NVE)
+ • Nº átomos. volumen y energía
+ constantes
+ Gran colectivo canónico (mVT)
+ • Potencial químico, volumen y
+ temperatura constantes
+33
+ Protocolo
+ GAMESS,
+ Antechamber, Starting coordinates
+ Starting etc. Topology
+ coordinates
+ Residue modifications: Protein EM
+ HEME, HIS, CYS, MET
+ Additional Force-Field
+ LEAP parameters Solvent EM
+ Solvent and counterion
+ PMEMD
+ addition Solvent NPT-MD
+ File generation
+ Full system EM
+ Starting coordinates
+ Topology
+ Temperature equilibration NVT-MD
+ Use as reference!
+ Co-ordinates + Velocities (Temp)
+ Trajectory analysis Topology
+ NVE-MD production run
+ 34
+34
+ 17
+=== Página 18 ===
+ 05/11/2025
+ Aplicaciones de la dinámica molecular
+ Estudios sobre
+ movimiento de las moléculas
+ cambios de conformación inducidos por
+ Cambios redox en un cofactor
+ Mutaciones
+ Unión de un cofactor
+ Cálculos de energías libres
+ Unión de inhibidores
+ Estabilidad de proteínas
+ otros
+ Determinación de la conformación de la molécula
+ Plegamiento de proteínas
+35
+ Análisis de la dinámica
+ Depende del problema a estudiar:
+ •Cambios en la geometría (distancias, ángulos ...)
+ •Cambios en la accesibilidad al disolvente
+ •Estabilidad de los puentes de hidrógeno
+ •Cambios en la energía del sistema
+ • Contrastar con datos experimentales
+36
+ 18
+=== Página 19 ===
+ 05/11/2025
+ Análisis de la dinámica
+ Al comenzar la dinámica se
+ producen cambios en la
+ estructura de la proteína.
+ Condiciones de simulación
+ inadecuadas producen
+ grandes cambios en toda la
+ estructura.
+ Desviación típica (RMSD)
+ ∑ 𝑥 𝑥
+ 𝑅𝑀𝑆𝐷
+ 𝑛
+ Díaz-Moreno et al. Bioelectrochemistry 77, 43-52 (2009).
+37
+ Lignina Peroxidasa
+ Ejemplo
+ Ca2+ Determinar el papel del Calcio en la actividad de la enzima
+ Lignina Peroxidasa mediante cálculos de dinámica molecular
+ N N H2O2 H2O N O N
+ N N
+ FeIV
+ .+
+ FeIII N N
+ AH2
+ AH2 N O N
+ FeIV AH∙
+ AH∙
+ + H2O N N
+ PDB: 1LGA
+ Poulos TL et al (1993) J. Biol. Chem. 268, 4429-4440
+ Shoji & Watanabe (2015) J Biol Inorg Chem 19, 519-539
+38
+ 19
+=== Página 20 ===
+ 05/11/2025
+ Análisis de la dinámica
+ EF stretch Ø = RMSF
+ Con Ca2+ Sin Ca2+
+ Banci, L., et al. (1996). J. Biol. Inorg. Chem 1, 264-272.
+39
+ The isolated HLA head domain
+ Helix 3 Helix 1
+ C
+ N
+ E154
+ HLA
+ HLA-HUD
+ W147
+ HLA-TAX
+ Helix 2 Average of 9,000
+ structures
+ García-Guerrero et al. (2016) PloSOne 11, e0154219.
+40
+ 20
+=== Página 21 ===
+ 05/11/2025
+ The Ag-HLA complexes are stable along the trajectories
+ 𝐼
+ 𝑅 HLA
+ 𝑚 HLA-HUD
+ HLA-TAX
+ RMSD=0.939Å
+ García-Guerrero et al. (2016) PloSOne 11, e0154219.
+41
+ Fluctuaciones atómicas
+ ∑ 𝑟 𝑟̄
+ 𝑅𝑀𝑆𝐹
+ 𝑛
+ HLA
+ G162
+ Fluctuaciones HLA-HUD
+ Antigen (HUD or TAX)
+ HLA-TAX
+ Loop 7
+ Loop 4
+42
+ 21
+=== Página 22 ===
+ 05/11/2025
+ SET-TAF-1
+ 16
+ 14 -1 Raw model
+ RMSD (Å)
+ 12
+ 10 -2
+ 8
+ 6
+ Log (I(s))
+ -3
+ 4
+ 2
+ 40
+ 38 𝐼 -1 Including motions modes
+ 𝑅
+ 36 𝑚
+ RG (Å)
+ 34 -2
+ 32
+ -3
+ 30
+ 28
+ 0 2 4 6 8 0.00 0.05 0.10 0.15 0.20 0.25 0.30
+ Time (ns) s (Å-1)
+43
+ Estructura secundaria
+ KH1
+44
+ 22
+=== Página 23 ===
+ 05/11/2025
+ Movimientos concertados
+ Matriz de covarianza Análisis de componentes principales
+ 𝑅 𝐶𝑅 Λ𝐼
+45
+ Movimientos concertados en la plastocianina
+ Olloqui et al. (2018) ACS Omega 3, 10433-10973
+46
+ 23
+=== Página 24 ===
+ 05/11/2025
+ Movimientos concertados
+ Muñoz-López et al (2009)
+47
+48
+ 24
+=== Página 25 ===

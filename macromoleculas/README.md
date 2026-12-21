@@ -1,0 +1,74 @@
+# Estructura de Macromoléculas (EMM)
+
+Profesor: **Antonio J. Díaz Quintana**. Diapositivas del curso (cada PDF lleva 2 diapositivas por página).
+
+## Formato del examen (lo que ha contado Javier)
+
+| Bloque | Puntos | Qué piden |
+|---|---|---|
+| **Técnicas** | **7** | Una **gráfica sacada de un paper** → 1) **qué técnica es y su fundamento**, 2) **interpretar qué está pasando** |
+| **Ácidos nucleicos** | **3** | Preguntas propias (pendiente de que Javier las mande) |
+
+⚠️ Javier avisa de que **los documentos de ejercicios resueltos pueden tener errores**: hay que contrastarlos con las diapositivas y con la teoría, no copiarlos.
+
+## Material
+
+| Archivo | Tema | Técnicas que salen |
+|---|---|---|
+| `temas/EMM-01-Proteins.pdf` | 1. Proteínas: estructura | (base) aminoácidos, enlace peptídico, Ramachandran, hélices/láminas/giros, motivos, CATH/SCOP, fibrosas, membrana, IDPs |
+| `temas/EMM-02-QC.pdf` | 2. Control de calidad de las muestras | SEC, SDS-PAGE, **espectrometría de masas** (MALDI-TOF, ESI, deconvolución, huella peptídica), UV-Vis y agregación, **DLS**, AUC, **SEC-MALS** |
+| `temas/EMM-03-SY.pptx` | 3. Técnicas espectroscópicas | Lambert-Beer, UV-Vis, **fluorescencia** (Trp, sondas, BiFC, **FRET**), **dicroísmo circular**, **IR (amida I)**, FTIR-2D, **XAS (XANES/EXAFS)** |
+| `temas/EMM-04-SAXS-light.pdf` | 4. Morfología externa: **SAXS** | I(Q), Rg, Dmax, **Guinier**, **Kratky**, P(r), modelado de complejos |
+| `temas/EMM-05-TEM-light.pdf` | 5. **Microscopía electrónica** | TEM vs SEM, tinción negativa, **crio-EM**, contraste de fase/desenfoque, CTF, tomografía, partícula aislada y reconstrucción 3D, cristales 2D |
+| `temas/EMM-06-XRD.pdf` | 6. **Difracción de rayos X** | cristalización (diagrama de fases, gota colgante/sentada, LCP), Bragg, red recíproca/Ewald, factor de estructura, **problema de la fase** (MIR, MAD, MR), mapas 2Fo−Fc / Fo−Fc, resolución, **Rmerge, R, Rfree, factor B**, Patterson, tabla de estadísticas, SFX/XFEL |
+| `temas/EMM-07-RMN.pdf` | 7. **RMN** | Zeeman, Larmor, relajación T1/T2 y anchura de línea, desplazamiento químico, **dispersión de señales y plegamiento**, **HSQC**, paramagnetismo, **intercambio químico** (lento/coalescencia/rápido), J y RDCs, **NOE/NOESY**, determinación de estructuras, IDPs/PREs |
+| `temas/EMM-08-Dinamica.pdf` | 8. Dinámica en macromoléculas | factor B, **relajación RMN** (τc, T1, T2, NOE heteronuclear, **S²**), intercambio intermedio (Rex), campos de fuerza, minimización, **dinámica molecular** (RMSD, **RMSF**, Rg, PCA) |
+| `temas/EMM-09-PlegamientoI.pdf` | 9. Estabilidad y plegamiento | Anfinsen, **desnaturalización química (fluorescencia/CD)**, modelo de dos estados (ΔG, valor m), **DSC** (Tm, ΔH, ΔCp), curva de estabilidad, **cinética (stopped-flow), diagrama de Chevron**, βT, orden de contacto, **análisis Φ**, **intercambio H/D** (EX1/EX2, competición, pulso de marca), paisaje energético |
+| `temas/EMM-10-Interacciones.pdf` | 10. Interacciones biomoleculares | difusión/encuentro, KD, kon/koff, vida media, **ITC**, **SPR**, efecto de la fuerza iónica, interfaces, **RMN de interacción** (CSP, transferencia de saturación, **STD**, SAR by NMR, paramagnéticos), **polarización de fluorescencia**, barrido de alaninas, **docking** (BiGGER, HADDOCK) |
+| `temas/texto/*.txt` | — | Texto extraído de cada tema con marcas `=== Página N ===` (el .pptx va por diapositivas). Sirve para **buscar con grep**; las **gráficas solo se ven abriendo el PDF** (Read con `pages`) |
+
+Pendiente de recibir: **ejercicios resueltos de examen**, **apuntes de técnicas** y **preguntas de ácidos nucleicos**.
+
+## Mapa rápido de gráficas (dónde mirar en las diapositivas)
+
+Páginas aproximadas del PDF (no de la diapositiva).
+
+| Si en la gráfica ves… | Técnica | Dónde está |
+|---|---|---|
+| Elución vs volumen; bandas en gel | SEC / SDS-PAGE | T2 p. 3–4 |
+| m/z con serie de picos de carga | ESI-MS (deconvolución) | T2 p. 6–8, 18 |
+| Autocorrelación g(τ) o % intensidad vs RH (nm), PDI | DLS | T2 p. 11–14 |
+| Masa molar a lo largo de un pico de SEC | SEC-MALS | T2 p. 19 |
+| Absorción y emisión, desplazamiento de Stokes; FRET/BiFC | Fluorescencia | T3 diap. 14–19 |
+| Δε o θ vs λ (190–250 nm) | Dicroísmo circular | T3 diap. 21–25, 33 |
+| Banda amida I (1600–1700 cm⁻¹) | IR | T3 diap. 27–29, 31 |
+| μ(E) con umbral, transformada de Fourier vs R | XANES/EXAFS | T3 diap. 34–47 |
+| log I vs Q; Guinier (ln I vs Q²); Kratky (I·Q² vs Q); P(r) | SAXS | T4 p. 8–12 |
+| Micrografías, clases 2D, mapa 3D, serie de desenfoque | Crio-EM/TEM | T5 p. 2–24 |
+| Diagrama de fases de cristalización; patrón de difracción; mapa de densidad; tabla de estadísticas | XRD | T6 p. 6, 22–33 |
+| Espectro 1D ¹H (dispersión de amidas y metilos); HSQC ¹H-¹⁵N | RMN y plegamiento | T7 p. 11–15 |
+| Señales que se desplazan, ensanchan o se desdoblan en una valoración | Intercambio químico / CSP | T7 p. 18–19; T10 p. 13–16 |
+| R1, R2, NOE {¹H}-¹⁵N, S² vs nº de residuo | Dinámica por RMN | T8 p. 6–11 |
+| RMSD vs tiempo; RMSF vs residuo; Rg vs tiempo | Dinámica molecular | T8 p. 19–23 |
+| Señal (fluorescencia/CD) vs [urea]/[GdmCl] o vs T | Desnaturalización en equilibrio | T9 p. 5–6 |
+| Cp vs T | DSC | T9 p. 7–8 |
+| ΔG vs T (curva de estabilidad) | Termodinámica del plegamiento | T9 p. 8 |
+| log k vs [desnaturalizante] en forma de V | Chevron | T9 p. 20 |
+| Φ por residuo | Análisis Φ | T9 p. 22–23 |
+| Factor de protección o % ¹H vs tiempo | Intercambio H/D | T9 p. 24–27 |
+| Picos de calor por inyección + isoterma ΔH vs razón molar | ITC | T10 p. 5–7 |
+| Sensorgrama (RU vs tiempo, asociación y disociación) | SPR | T10 p. 7–9 |
+| ln k vs fuerza iónica, mutantes de carga | Electrostática de la interacción | T10 p. 11 |
+| Espectro de diferencia (on − off resonance) | STD-RMN | T10 p. 29–31 |
+| Anisotropía o polarización vs [ligando] | Polarización de fluorescencia | T10 p. 27 |
+
+## Posibles errores o ambigüedades detectados en las diapositivas
+
+Hay que contrastarlos antes de usarlos en el examen.
+
+1. **T3, IR, «Ovillo 1675 cm⁻¹»**: en la bibliografía habitual el ovillo aleatorio sale en ~1640–1648 cm⁻¹, y lo que está en ~1670–1680 cm⁻¹ son los giros. Puede que la diapositiva lo simplifique o que sea un error.
+2. **T7, espín nuclear, «núcleos con número impar de protones y neutrones»**: la regla correcta es que hay espín ≠ 0 si es impar el número de protones **o** el de neutrones. Por ejemplo, ¹H tiene 1 protón y 0 neutrones, y ¹³C tiene 6 protones y 7 neutrones. Si los dos son impares (²H, ¹⁴N), el espín es entero (1).
+3. **T9, «Para la mayoría de las proteínas de PM < 100 kDa es de dos estados»**: el resto del tema habla de **< 100 aminoácidos** (Chevron, CI2). Lo más probable es que deba poner «< 100 residuos».
+4. **T10, SPR (interleucina 7-heparina, «afinidad alta»)**: con kon = 61 000 M⁻¹s⁻¹ y koff = 0,012 s⁻¹ sale **KD = koff/kon ≈ 200 nM**, no 440 nM como pone (comprobado en la imagen, p. 9). El caso de «afinidad baja» sí cuadra: 0,011/177 ≈ 62 µM. Puede que el paper diera la KD de un ajuste en equilibrio y no de koff/kon, pero en el examen calcúlala como koff/kon.
+5. **Factor B**: en T6 pone B = 26,3·⟨u²⟩ y en T8 pone B = 8π²⟨u²⟩ ≈ 79·⟨u²⟩. Las dos son correctas según cómo se defina u²: 8π²/3 ≈ 26,3 si ⟨u²⟩ es el desplazamiento cuadrático total y 8π² si es la componente en una dirección. Conviene saber de dónde sale cada una.
+6. **T2, DLS, «PDI = Mw/Mn»**: esa es la definición de polímeros. El PDI que da el ajuste de cumulantes en DLS es otro parámetro (σ²/Γ̄²), aunque se interpreta igual: < 0,1 monodispersa, > 0,3 polidispersa.

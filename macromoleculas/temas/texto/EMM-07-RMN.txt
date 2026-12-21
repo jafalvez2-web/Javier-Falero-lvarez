@@ -1,0 +1,884 @@
+=== Página 1 ===
+ 22/10/2025
+ Tema 6
+ Resonancia Magnética Nuclear
+ Curso 2025/26
+ Antonio J. Díaz Quintana
+1
+ Resumen
+ 1. Introducción
+ 2. Condición de resonancia
+ 3. Relajación
+ 4. Desplazamiento químico
+ 5. Intercambio químico: Aplicaciones
+ 6. Acoplamiento escalar y dipolar
+ 7. Efecto Nuclear Overhaußer
+ 8. Determinación de estructuras de proteínas
+ 9. Proteínas de membrana
+ A.D.Q.
+2
+ 1
+=== Página 2 ===
+ 22/10/2025
+ Bibliografía
+ Textos
+ • Gómez-Moreno, C y Sancho, J.
+ Estructura de Proteínas;
+ Ariel Ciencia, 2003.
+ • Whitford, D.
+ Proteins: Structure and Function;
+ Wiley, 2005.
+ • Hore, P.J.
+ Nuclear Magnetic Resonance ;
+ Oxford University press, 2015.
+ • Claridge, T.W.D.
+ High Resolution NMR Techinques in Organic Chemistry;
+ Pergamon, 1999
+ A.D.Q.
+3
+ Resumen
+ 1. Introducción
+ 2. Condición de resonancia
+ 3. Relajación
+ 4. Desplazamiento químico
+ 5. Intercambio químico: Aplicaciones
+ 6. Acoplamiento escalar y dipolar
+ 7. Efecto Nuclear Overhaußer
+ 8. Determinación de estructuras de proteínas
+ 9. Proteínas de membrana
+ A.D.Q.
+4
+ 2
+=== Página 3 ===
+ 22/10/2025
+ Momento angular de espín
+ Todas las partículas subatómicas tienen 𝜇 𝑚·𝛾·ℏ
+ momento angular de espín
+ • Bosones (m es entero)
+ • Fermiones (ms es medio-entero)
+ 
+ • Electron
+ • Proton
+ • Neutron
+ Sólo algunos núcleos tienen momento Todo fermión se
+ angular de espín comporta como un imán
+ • En general núcleos con número impar
+ de protones y neutrones: 1H,13C,15N, 31P
+ • Excepciones: 2D
+ A.D.Q.
+5
+ Efecto Zeeman Nuclear
+ En presencia de un campo magnético B0,
+ ANTIPARALELA el número cuántico mI para los núcleos
+ con espín 1/2 puede tomar los valores
+ +1/2 y -1/2.
+ La señal de NMR es consecuencia de la
+ transición entre los dos niveles de
+ energía.
+ PARALELA
+ Cuanto mayor sea B0, mayor es E y
+ mayor es la sensibilidad.
+ LAS TRANSICIONES ENTRE LOS NIVELES DE ENERGÍA OCURREN AL APLICAR
+ PULSOS DE RADIOFRECUENCIA: CONDICIÓN DE RESONANCIA
+ A.D.Q.
+6
+ 3
+=== Página 4 ===
+ 22/10/2025
+ Efecto Zeeman nuclear
+ ∆𝐸 ℏ·𝛾·𝐵
+ 
+ 𝑁
+ Δ𝐸
+ 𝑒
+ k es la constante de Boltzmann
+ 𝑁
+ Para 1H’s a 400 MHz (Bo = 9.4 T)
+ E = 4 x 10-5 kcal / mol
+ 
+ La distribucion N / es solo 1.000064.
+ En 1.000.000 de núcleos, tenemos sólo una diferencia de 64
+ A.D.Q.
+7
+ Sensibilidad
+ La sensibilidad CUESTA!
+ 800.000 € 2.000.000 € 4.500.000 €
+ A.D.Q.
+8
+ 4
+=== Página 5 ===
+ 22/10/2025
+ Resumen
+ 1. Introducción
+ 2. Condición de resonancia
+ 3. Relajación
+ 4. Desplazamiento químico
+ 5. Intercambio químico: Aplicaciones
+ 6. Acoplamiento escalar y dipolar
+ 7. Efecto Nuclear Overhaußer
+ 8. Determinación de estructuras de proteínas
+ 9. Proteínas de membrana
+ A.D.Q.
+9
+ Condición de resonancia
+ A.D.Q.
+10
+ 5
+=== Página 6 ===
+ 22/10/2025
+ Frecuencia de Larmor
+ En presencia del campo
+ magnético B0 el momento
+ magnético  precesiona
+ alrededor de la dirección en
+ la que el dicho campo se
+ aplica
+ Núcleo  (107 T-1 s-1) Abundancia
+ 1H 26,75 99,99%
+  = ∙B0 (radꞏs-1) 2D 4,11 0,015%
+  = ∙B0 /2 (Hz)
+ 13C 6,73 1,1%
+ 15N -2,71 0,37%
+ 31P 10,84 100%
+ A.D.Q.
+11
+ ¿Dónde está la resonancia?
+     B0
+ En presencia de un campo
+ magnético, la frecuencia de
+ precesión de m a su alrededor
+ es la Frecuencia de Larmor Según la Condición de
+ Bohr
+     B0     B0
+ La frecuencia del fotón tiene que ser la frecuencia de Larmor del espín!
+ A.D.Q.
+12
+ 6
+=== Página 7 ===
+ 22/10/2025
+ Magnetización macroscópica
+ In the presence of a magnetic B0
+ field, the different spin states
+ populate according to their M0
+ energy, following a Boltzmann
+ distribution.
+ This leads to Curie Law:
+ 𝑁·ℏ ·𝛾 ·𝐵 ·𝐼· 𝐼 1
+ 𝑀
+ 3·𝑘·𝑇
+ A.D.Q.
+13
+ Condición de resonancia
+ Para que se produzca la absorción de
+ energía y ocurra la transición, el pulso de
+ RF ha de cumplir que:
+ = ∙B0 (rad·s-1)
+ = ∙B0 /2(Hz)
+ FRECUENCIA DE PRECESIÓN
+ O DE LARMOR
+ En una muestra con muchos núcleos girando con la
+ misma frecuencia de Larmor, los dos niveles no se
+ encuentran igualmente poblados.
+ Existe una MAGNETIZACIÓN NETA (M) paralela al
+ campo magnético B0.
+ A.D.Q.
+14
+ 7
+=== Página 8 ===
+ 22/10/2025
+ La señal de RMN
+ Free Induction Decay
+ Tras el pulso de 90°, la magnetización
+ sigue girando en dicho plano a su
+ frecuencia propia, lo que se detecta por
+ medio de bobinas. Transformada
+ De Fourier
+ La señal corresponde a una onda 
+ f     f t e
+ compleja. Mediante la transformada i  t
+ de Fourier extraemos sus distintas
+ dt
+ 
+ componentes en el dominio de
+ frecuencias.
+ A.D.Q.
+15
+ Resumen
+ 1. Introducción
+ 2. Condición de resonancia
+ 3. Relajación
+ 4. Desplazamiento químico
+ 5. Intercambio químico: Aplicaciones
+ 6. Acoplamiento escalar y dipolar
+ 7. Efecto Nuclear Overhaußer
+ 8. Determinación de estructuras de proteínas
+ 9. Proteínas de membrana
+ A.D.Q.
+16
+ 8
+=== Página 9 ===
+ 22/10/2025
+ Relajación
+ Es el proceso mediante el
+ cual se restaura el z
+ equilibrio, mediada por la
+ interacción entre el y
+ Mxy
+ sistema de espín y el x
+ ambiente.
+ z
+ Longitudinal (T1) Mz
+ Rotación molecular y
+ Aumenta con c Mxy
+ x
+ Transversal (T2)
+ Coherencia señal z
+ Mz
+ •R. Longitudinal
+ •Heterogeneidad B0 Mxy
+ y
+ •Heterogeneidad B1 x
+ A.D.Q.
+17
+ Relajación
+ Es el proceso mediante el z
+ cual se restaura el equilibrio,
+ mediada por la interacción
+ y 
+ entre el sistema de espín y el Mxy
+ ambiente. x
+ Longitudinal (T1) z 
+ Rotación molecular Mz
+ Aumenta con c Mxy
+ y
+ x
+ Transversal (T2)
+ Coherencia señal
+ z
+ •R. Longitudinal Mz
+ •Heterogeneidad B0
+ y
+ •Heterogeneidad B1 Mxy
+ x
+ A.D.Q.
+18
+ 9
+=== Página 10 ===
+ 22/10/2025
+ Relajación y anchura de línea
+ 1 / T2* = 1 / T2 + 1 / T2(DB0) T2*: cte de tiempo de R2 total
+ T2: cte de tiempo de R2 debido a
+ La anchura de banda es procesos de relajación típicos
+ inversamente proporcional (interacciones moleculares)
+ T2(DB0): cte de tiempo de R2 debido
+ al tiempo de relajación a las heterogeneidades del campo
+ transversal
+ 𝑹𝟐 1
+ ∆𝝂𝟏
+ 𝟐 𝜋 𝜋 · 𝑻𝟐
+ Relajación rápida Lenta
+ R2: velocidad de relajación
+ A.D.Q.
+19
+ Resumen
+ 1. Introducción
+ 2. Condición de resonancia
+ 3. Relajación
+ 4. Desplazamiento químico
+ 5. Intercambio químico: Aplicaciones
+ 6. Acoplamiento escalar y dipolar
+ 7. Efecto Nuclear Overhaußer
+ 8. Determinación de estructuras de proteínas
+ 9. Proteínas de membrana
+ A.D.Q.
+20
+ 10
+=== Página 11 ===
+ 22/10/2025
+ Desplazamiento químico ()
+ 𝐵 𝐵 𝐵
+ Corrientes diamagnéticas  =  B0/2 B0
+ •Densidad de electrones en torno al núcleo
+ •Efecto de apantallamiento
+ Corrientes paramagnéticas  =  B0(1-)/2
+ •Movimiento electrones entre orbitales
+ •Disminuye el apantallamiento APANTALLAMIENTO
+ •Aumenta el campo   p d - f lo
+ w
+ e
+ Movimiento electrónico en la proximidad
+ •Corrientes de anillo DESPLAZAMIENTO QUÍMICO
+ Otros 
+   obs
+  ref 
+ 
+ 6
+ •Puentes de hidrógeno
+ 10
+ •Campo eléctrico (grupos polares)
+ •Desplazamientos paramagnéticos  ref
+ A.D.Q.
+21
+ Desplazamientos químicos: Proteína plegada
+ Pho-Pc (WT)
+ Amidas cadena principal H H H alifáticos
+ Aromáticos H de Metilos
+ Amidas cad. laterales
+ H2O
+  (ppm)
+ A.D.Q.
+22
+ 11
+=== Página 12 ===
+ 22/10/2025
+ Plegamiento proteico y dispersión de señales
+ Aromáticos Metilos
+ Redfield C. (2004) In: Downing A.K. (eds) Protein NMR Techniques. Methods in Molecular
+ Biology , vol 278. Humana Press
+ A.D.Q.
+23
+ Plegamiento proteico y dispersion de señales
+ RMN
+ 12 11 10 9 8 7 6 5 4 3 2 1 0 -1
+ Amidas Aromáticos H H Sdch Met
+  (ppm)
+ 500 MHz 1H-NMR spectra of Aplysia metMbCN as a function of temperature at pH 8.6.
+ A.D.Q.
+24
+ 12
+=== Página 13 ===
+ 22/10/2025
+ Secuencias de pulsos 1D vs 2D
+ SECUENCIA DE PULSOS DE UN
+ EXPERIMENTO MONODIMENSIONAL
+ d1
+ SECUENCIA DE PULSOS DE UN
+ EXPERIMENTO BIDIMENSIONAL
+ d1 t1
+ A.D.Q.
+25
+ Adquisición en 2D
+ COSY
+ 90ºx
+ t1 90ºx
+ D1 D0 AQ
+ Para obtener información a lo largo
+ de F1, los distintos experimentos
+ del 2D deben presentar alguna
+ diferencia entre sí:
+ la evolución de la densidad de
+ espín a lo largo de t1.
+27
+ 13
+=== Página 14 ===
+ 22/10/2025
+ Adquisición espectros 2D
+ t1
+ 90ºx 90ºx
+ D1 D0 AQ
+ Experimento 1
+ 90ºx 90ºx
+ D1 D0 AQ
+ Experimento 2
+ 90ºx 90ºx
+ D1 D0 AQ
+ Experimento 3 …
+ Preparación Evolución Mezcla Detección
+28
+ Procesado en 2D
+ Keeler (2010)
+ A.D.Q.
+30
+ 14
+=== Página 15 ===
+ 22/10/2025
+ HSQC: Correlación N-H en amidas de la proteína
+HSQC 15N 1H Heteronuclear Single Quantum Coherence
+(1J = 90 Hz)
+ cv
+ 500 MHz 15N-1H cv
+ HSQC spectra of
+ pea Apo-Pc along
+ refolding at 1M
+ NaCl
+ A.D.Q.
+31
+ Plegamiento y dispersión de señales
+ Glóbulo fundido:
+ Señales anchas
+ Dispersas como nativo
+ Desplegado:
+ Pérdida de dispersion
+ Señales finas
+Redfield C. (2004) In: Downing A.K. (eds)
+Protein NMR Techniques. Methods in
+Molecular Biology , vol 278. Humana Press
+ A.D.Q.
+32
+ 15
+=== Página 16 ===
+ 22/10/2025
+ Desplazamiento químico 
+ https://www.protein-nmr.org.uk/solution-nmr/spectrum-descriptions/13c-hmqc/
+ A.D.Q.
+33
+ Desplazamiento Hiperfino de Contacto o de Fermi
+ SOMO en Plastocianina
+ PAC’s >> 100 ppm para Cys
+ coordinadas al Cu(II)
+ PAC’s < 100 ppm para His
+ coordinadas al Cu(II)
+ Ligandos
+ con
+ 
+ con
+ 
+ 250 200 150 100 50 0 -50
+ A.D.Q.
+34
+ 16
+=== Página 17 ===
+ 22/10/2025
+ Desplazamiento Hiperfino DE PSEUDOCONTACTO
+ 250 200 150 100 50 0 -50
+ Región Pseudo Diamagnética A.D.Q.
+35
+ Resumen
+ 1. Introducción
+ 2. Condición de resonancia
+ 3. Relajación
+ 4. Desplazamiento químico
+ 5. Intercambio químico: Aplicaciones
+ 6. Acoplamiento escalar y dipolar
+ 7. Efecto Nuclear Overhaußer
+ 8. Determinación de estructuras de proteínas
+ 9. Proteínas de membrana
+ A.D.Q.
+36
+ 17
+=== Página 18 ===
+ 22/10/2025
+ Intercambio químico
+ k 1
+ A B
+ k 1
+ Intercambio Lento:
+ K << dA - dB
+ Coalescencia:
+ K = dA - dB
+ Kexc = 2.22 Dd
+ Intercambio Rápido:
+ K >> dA - dB
+ A.D.Q.
+37
+ Intercambio químico
+ k 1
+ A B
+ k 1
+ Intercambio Lento:
+ K << dA - dB
+ Coalescencia:
+ K = dA - dB
+ Kexc = 2.22 Dd
+ Intercambio Rápido:
+ K >> dA - dB
+ A.D.Q.
+38
+ 18
+=== Página 19 ===
+ 22/10/2025
+ Intercambio químico
+ Interacción Citocromo c –Citocromo c1
+ B. Moreno-Beltrán et al. Biochimica et Biophysica Acta 1837 (2014) 1717–1729
+ A.D.Q.
+39
+ Resumen
+ 1. Introducción
+ 2. Condición de resonancia
+ 3. Relajación
+ 4. Desplazamiento químico
+ 5. Intercambio químico: Aplicaciones
+ 6. Acoplamiento escalar y dipolar
+ 7. Efecto Nuclear Overhaußer
+ 8. Determinación de estructuras de proteínas
+ 9. Proteínas de membrana
+ A.D.Q.
+40
+ 19
+=== Página 20 ===
+ 22/10/2025
+ Acoplamiento
+ Escalar Dipolar
+ A través de enlace A través del espacio
+ Magnitud  100 Hz Magnitud  100 Hz
+ Isotrópico Anisotrópico (3cos2 - 1)
+ Pequeño para >3 1/r3
+ enlaces
+ Produce Sólo cuando se
+ desdoblamiento restringe el movimiento
+ No induce relajación Induce relajación
+ asociada a movimiento
+ A.D.Q.
+41
+ Acoplamiento escalar
+ (Zero go) /2 d
+ b
+ a
+ d c
+ Bromo-metil-crotonato
+ c
+ a b
+42
+ 20
+=== Página 21 ===
+ 22/10/2025
+ Acoplamiento Escalar (J)
+ Supongamos 1H NMR
+ Manifestaciones del Acoplamiento Escalar en un espectro de RMN
+ Con acoplamiento
+ Espectro 2 protones (1 y 2)
+ (desdoblamiento simétrico)
+ sin acoplamiento
+ Construcción multiplete de 1 con
+ acoplamiento a 2 y 3
+43
+ Acoplamiento Escalar (J)
+ Mecanismo del
+ El acoplamiento-J tiene acoplamiento-J
+ SIGNO !! (idea básica, a 1-enlace)
+ electron spins
+ Jjk > 0 Jjk < 0 a
+ same energy
+ Spins parallel: Spins parallel: b
+ Energy increased by Energy decreased by
+ J-coupling J-coupling
+ higher energy lower energy
+ c
+ Spins antiparallel: Spins antiparallel:
+ Energy decreased by Energy increased by or or
+ J-coupling J-coupling
+ Ej: 1JC,H Ej: 1JN,H higher energy lower energy
+44
+ 21
+=== Página 22 ===
+ 22/10/2025
+ Acoplamientos dipolares residuals (RDCs)
+ Acoplamiento dipolar atenuado
+ Al restringir la movilidad de las moléculas en disolución
+ permitiéndoles sólo ciertas orientaciones con respecto al
+ campo magnético, sólo parte de las componentes dell
+ acoplamiento se anulan.
+ La proteína se alinea en:
+ 1.- Campos magnéticos intensos
+ 2.- Bicelas fosfolípidicas
+ 3.- Fagos filamentosos
+ 4.- Geles de poliacrilamida
+ A.D.Q.
+45
+ Acoplamientos dipolares residuals (RDCs)
+ Factor que describe las propiedades de los núcleos
+ Distancia internuclear
+ Acoplamiento dipolar residual
+ Ángulos que forma
+ el vector internuclear
+ con respecto al tensor
+ de la proteína
+ Magnitudes de la interacción
+ dipolar residual para vectores
+ paralelos a las componentes
+ axial y rómbica del tensor
+ de alineamiento
+ Si ax y rhom son idénticos para las distintas proteínas y dominios,
+ significa que ambas proteínas y dominios se mueven juntos,
+ comportándose como una única entidad: TENSORES COLINDARIOS
+ A.D.Q.
+46
+ 22
+=== Página 23 ===
+ 22/10/2025
+ Resumen
+ 1. Introducción
+ 2. Condición de resonancia
+ 3. Relajación
+ 4. Desplazamiento químico
+ 5. Intercambio químico: Aplicaciones
+ 6. Acoplamiento escalar y dipolar
+ 7. Efecto Nuclear Overhaußer
+ 8. Determinación de estructuras de proteínas
+ 9. Proteínas de membrana
+ A.D.Q.
+47
+ Efecto Nuclear Overhausser (NOE)
+ 𝐼 𝐼
+ 𝜂
+ 𝐼
+ 𝜂∝𝑟
+ A.D.Q.
+48
+ 23
+=== Página 24 ===
+ 22/10/2025
+ NOESY
+49
+ Acoplamiento dipolar (a través de espacio)
+ Experimentos:
+ NOESY
+ ROESY
+ A.D.Q.
+50
+ 24
+=== Página 25 ===
+ 22/10/2025
+ Efecto Nuclear Overhausser (NOE)
+ RESUMEN H H O H H O H H
+ V31 V29
+ N N N c
+ H N32 N E30 N K28 N
+ O H H O H H O H
+ O
+ H
+ D33 N
+ H O H H O H H O
+ Q35 F37
+ H N N N
+ O R34 N G36 N V38 d
+ H H O H H O H
+ O H O H H O O H
+ V43 K45
+ N
+ N K44
+ N
+ N L46
+ N e
+ H H H O H H H
+ O H H O H H O
+ L58 L56 L54
+ N N a
+ N N V55 N
+ A57
+ H H O H H O H H
+ H O H H
+ I15
+ N
+ T17 b
+ N N
+ L16
+ O H H O H
+ A.D.Q.
+51
+ NOE heteronuclear
+ Las distancias H-N son iguales para las
+ amidas de la cadena principal.
+ Los NOEs H-N dependen de la dinámica
+ del esqueleto.
+ Residuo
+ A.D.Q.
+52
+ 25
+=== Página 26 ===
+ 22/10/2025
+ Resumen
+ 1. Introducción
+ 2. Condición de resonancia
+ 3. Relajación
+ 4. Desplazamiento químico
+ 5. Intercambio químico: Aplicaciones
+ 6. Acoplamiento escalar y dipolar
+ 7. Efecto Nuclear Overhaußer
+ 8. Determinación de estructuras de proteínas
+ 9. Proteínas de membrana
+ A.D.Q.
+53
+ Determinaciónde estructuras por RMN
+ Ventajas:
+ No precisa obtener cristales
+ Coincidencia con datos cristalográficos
+ Condiciones más parecidas a las fisiológicas.
+ No hay contactos entre moléculas.
+ Se puede obtener información sobre la
+ dinámica de la molécula.
+ Inconvenientes:
+ Límite de tamaño
+ Preferible soluciones concentradas de
+ proteína (20-100 M).
+ No se obtienen las coordenadas directamente.
+ A.D.Q.
+54
+ 26
+=== Página 27 ===
+ 22/10/2025
+ Determinaciónde estructuras por RMN
+ Recolección de datos:
+ Espectros 2D y 3D.
+ NOESY es el experimento de referencia.
+ Asignación de las señales en el espectro.
+ Determinación de las restricciones espaciales.
+ Cálculos de Geometría de Distancias.
+ Optimización.
+ Se obtiene un conjunto de confórmeros compatibles con
+ las restricciones experimentales.
+ La dispersión entre dichos confórmeros, expresada en
+ RMSD, indica la precisión en la determinación de la
+ estructura.
+ A.D.Q.
+55
+ Asignación de señales
+ Identificación de los sistemas de espín.
+ Se basa en acoplamientos escalares
+ Asignación secuencial de los sistemas de espín.
+ Se basa en acoplamientos dipolares (NOEs).
+ A.D.Q.
+56
+ 27
+=== Página 28 ===
+ 22/10/2025
+ Espectroscopia bidimensional de RMN
+ Acoplamiento escalar:
+ A través de enlaces
+ Experimentos:
+ COSY
+ TOCSY
+ Región correspondiente a de protones de amidas
+ y anillos aromáticos del fragmentoMuI del IFN
+ TOCSY =100 ms, T=300K.
+ Sakai et alBiochemistry 1993, 32, 21, 5650–5655
+ A.D.Q.
+57
+ Acoplamiento escalar
+ En las proteínas se pueden medir diferentes constantes de
+ acoplamiento, siendo cada una de ellas dependiente de
+ distintos ángulos diedros del esqueleto peptídico:
+ Cte. HOMONUCLEAR: 3JHN-H
+ Ctes. HETERONUCLEARES: 3JHN-13C
+ 3J ÁNGULO DIEDRO 
+ HN-13CO
+ 3J
+ H-13C
+ 3J
+ H(i)-13CO(i-1)
+ Cte. HETERONUCLEAR: 3JH(i)-15N(i+1) ÁNGULO DIEDRO 
+ Cte. HETERONUCLEAR: 3JH-13C ÁNGULOS DIEDROS y
+ HÉLICES LÁMINAS  GIROS 
+ 3J 310 Anti
+ -35º <  < -85º
+ Para I II
+ HN-H < 6 Hz
+ 33,9 Hz 4,2 Hz 8,9 Hz 9,7 Hz 2,4 Hz 2,4 Hz
+ -80º <  < -175º 3,9 Hz
+ 3J
+ HN-H JHN-H > 8 Hz 3,5 Hz
+ A.D.Q.
+58
+ 28
+=== Página 29 ===
+ 22/10/2025
+ Estructura secundaria: distancias características
+ Interacción h 310 h Ap  P T tipo I T. Tipo II
+ dN 2.7 2.7 2.8 2.8 2.8 2.8
+ d 2.2-2.9
+ dN 2.2-3.4 2.2-3.4 2.2-3.7 2.2-3.8 2.2-3.5 2.2-3.4
+ dN (i,i+1) 3.5 3.4 2.2 2.2 3.4 2.2
+ dNN (i,i+1) 2.8 2.6 4.3 4.2 2.6 4.5
+ dN (i,i+1) 2.5-2.8 2.9-3.0 3.2-4.2 3.7-4.4 2.9-4.1 3.6-4.4
+ dN (i,i+2) 4.4 3.8 - - 3.6 3.3
+ dNN (i,i+2) 4.2 4.1 - - 3.8 4.2
+ dN (i,i+3) 3.4 3.3 - - 3.1-4.2 3.8-4.7
+ dNN (i,i+3) 2.5-4.4 3.1-5.1 - - - -
+ dN (i,i+4) 4.2 - - - - -
+ A.D.Q.
+59
+ Estructura secundaria
+ Fuentes de información
+ Acoplamiento escalar (3JHN-Ha)
+ Distancias (NOEs)
+ Intercambio de HN
+ Acoplamiento dipolar residual
+ A.D.Q.
+60
+ 29
+=== Página 30 ===
+ 22/10/2025
+ Estructura secundaria
+ Las -hélices se
+ caracterizan por las cortas
+ distancias entre los protones
+ de las amidas
+ A.D.Q.
+61
+ Asignación de señales
+ A.D.Q.
+63
+ 30
+=== Página 31 ===
+ 22/10/2025
+ Asignación de señales
+ A.D.Q.
+64
+ Asignación de señales en espectros 3D
+ CBCANH
+ CBCA(CO)NH
+ A.D.Q.
+65
+ 31
+=== Página 32 ===
+ 22/10/2025
+ Algoritmos de resolución de estructuras
+ Programas de resolución de estructuras (DYANA, CNS-Xplor):
+ Restricciones experimentales
+ Estructuras generadas
+ (NOEs, 3J, RDCs)
+ Satisfacer
+ A.D.Q.
+66
+ Algoritmos de muestreo conformacional
+ Exhaustivos No selectivos
+ Búsqueda sistemática Templado virtual Determinación de
+ Montecarlo-Metropolis: Dinámica (Thermal fuerzas (force
+ (grid search): Molecular annealing): biasing):
+ Se varían los ángulos de Se generan estructuras al
+ enlace de forma discreta y azar y se les aplican
+ sucesiva. restricciones.
+ Se hace un muestreo al
+ azar del espacio Se calienta el sistema y se
+ conformacional. enfría lentamente
+ Busca conformaciones aplicando restricciones.
+ accesibles a partir de una inicial
+ dada.
+ A.D.Q.
+67
+ 32
+=== Página 33 ===
+ 22/10/2025
+ Geometría de distancias (DYANA)
+ B
+ 𝑑 𝑑 𝑑
+ 𝑑 𝑑 𝑑
+ A ¿? C
+ N C
+ A.D.Q.
+68
+ Proteínas intrínsecamente desordenadas
+ 5D HabCabCONH
+ 5D HC(CC-TOCSY)CONH
+ 5D HN(CA)CONH 4D HNCOCA
+ 4D HNCACO
+ 5D hNCOncaCONH
+ 5D hAcaCONcaCONH
+ 5D NCOCANCO
+ 5D CACONCACO
+ 4D HNCANCO 4D HNCACON
+ 4D HCBCACON
+ 4D HCBCANCO
+ Novacek et al. J Magn Res 241, 41-52 (2014)
+ A.D.Q.
+ Konrat, R, J Magn Res 241 74-85 (2014).
+69
+ 33
+=== Página 34 ===
+ 22/10/2025
+ Paramagnetic labeling , PREs & IDPs
+ A.D.Q.
+70
+71
+ 34
+=== Página 35 ===

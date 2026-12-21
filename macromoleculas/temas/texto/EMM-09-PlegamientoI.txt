@@ -1,0 +1,913 @@
+=== Página 1 ===
+ 11/11/2025
+ Tema 9
+ Estabilidad y
+ plegamiento de las
+ proteínas
+ Curso 2022/23
+ Antonio J. Díaz Quintana
+1
+ Sumario
+ •Desnaturalización de proteínas
+ •Equilibrio del plegamiento
+ •Contribuciones mayoritarias y minoritarias a
+ la estabilidad
+2
+ 1
+=== Página 2 ===
+ 11/11/2025
+ Referencias generales
+ Libros de texto recomendados
+ - T.E. Creighton. Protein Structure.
+ Oxford University Press
+ - C. Gómez-Moreno y J. Sancho. Estructura de proteínas.
+ Ariel Ciencia
+ - C.K. Mathews, K.E. Van Holde y K.G. Ahern. Bioquímica. 3ª
+ edición.
+ Addison Wesley.
+ - R.H. Pain. Mechanism of Protein Folding.
+ Oxford University Press
+3
+ Objetivos
+ Determinar los factores que afectan la estabilidad de
+ proteínas frente a la desnaturalización y la agregación.
+ Descifrar la información contenida en la secuencia que
+ especifica la estructura tridimensional de la molécula.
+ Relevancia
+ Diseño de proteínas resistentes
+ Enfermedades ligadas a plegamiento anómalo de proteínas
+ Extremófilos
+ Proteómica
+4
+ 2
+=== Página 3 ===
+ 11/11/2025
+ Desnaturalización
+ Cambios en la solubilidad y funcionalidad de las
+ proteínas inducidos por determinados agentes
+ específicos o condiciones experimentales.
+ “La desnaturalización se debe a un cambio de configuración de la
+ molécula que conlleva la desorganización de su estructura compacta
+ y ordenada.”(Wu, 1931)
+ Características
+ Facilidad
+ Diversidad de condiciones
+ Reversibilidad
+ Cooperatividad
+5
+ 1. Experimento de Anfinsen
+ Actividad
+ 14 kDa enzimática
+ 4 S-S
+ - β-mercapto.
+ Activa Inactiva Activa
+ - Urea
+ Urea
+ β-mercapto.
+ Ribonucleasa - Urea
+ - β-mercapto. Inactiva
+ 1. Las interacciones no covalentes guían el plegamiento de
+ las proteínas
+ 2. La información básica para que una cadena polipeptídica
+ se pliegue está contenida en la secuencia de aminoácidos
+ Anfinsen et al. (1961). Proc. Natl. Acad. Sci. USA. 47, 1309-1314.
+6
+ 3
+=== Página 4 ===
+ 11/11/2025
+ Estabilidad y plegamiento de proteínas
+ Desnaturalización
+ Cambios en la solubilidad y funcionalidad de las proteínas inducidos por determinados
+ agentes específicos o condiciones experimentales.
+ La desnaturalización se debe a un cambio de configuración de la molécula que conlleva la
+ desorganización de su estructura compacta y ordenada.(Wu, 1931)
+ Características
+ Facilidad
+ Diversidad de condiciones
+ Reversibilidad
+ Cooperatividad
+7
+ Equilibrio del plegamiento
+ Dos estados
+ Nativo
+ Desnaturalizado
+ Tres estados
+ Nativo
+ Intermedio
+ Desnaturalizado
+8
+ 4
+=== Página 5 ===
+ 11/11/2025
+ Análisis de la estabilidad
+ En condiciones de equilibrio
+ Técnicas espectroscópicas
+ Fluorimetría
+ Dicroismo circular
+ Calorimetría
+ Estudios cinéticos
+ Técnicas espectroscópicas
+ Métodos de iniciación rápida
+ Condiciones de desnaturalización
+ Mutagénesis dirigida Por agentes químicos
+ Térmica
+9
+ Medida de la estabilidad: Codisolventes
+ Hydrated guanidinium
+10
+ 5
+=== Página 6 ===
+ 11/11/2025
+ Medida de la estabilidad: Codisolventes
+ Fluorimetría Dicroísmo circular
+ Akasaki et al. (2009) Biosci. Biotechnol. Biochem. 73 (1), 189-191.
+ Khan et al. (2007) IUBMB Life 59 (1), 34-43.
+11
+ Equilibrio del plegamiento
+ Modelo de dos estados
+ KD
+ N D
+ 𝑁 1 𝛼
+ 𝐾
+ 𝐷 𝛼
+ α es el grado de desnaturalización
+ Energía libre de plegamiento
+ En ausencia de agentes desnaturalizantes
+ Δ𝐺 𝑅 ⋅ 𝑇 ⋅ ln 𝐾
+ En presencia del agente desnaturalizante X
+ Δ𝐺 Δ𝐺 𝑚⋅ X
+12
+ 6
+=== Página 7 ===
+ 11/11/2025
+ Termodinámica del plegamiento: DSC
+ Microcalorimetría Diferencial de Barrido (DSC)
+ • Se aplica a denaturalización térmica
+ • Registra de forma continua la capacidad calorífica aparente de una
+ disolución.
+ • Sistema de compensación entre referencia y muestra
+ • Aporta
+ • Capacidad calorífica de los distintos
+ estados
+ • Parámetros termodinámicos
+ globales asociados a la 𝐶
+ desnaturalización ΔH 𝐶
+ • Función de partición, población de
+ los distintos estados del sistema y 𝐶 Δ𝐶
+ sus parámetros termodinámicos
+ Tm
+ 40 60 80 100
+ T (ºC)
+13
+ Análisis térmico de la estabilidad
+ Entalpía y entropía aumentan
+ de forma monótona y
+ asintótica con la temperatura.
+ La estabilidad es pequeña.
+ Ajuste al modelo de dos
+ estados en proteínas de bajo
+ peso molecular.
+ La energía requerida para
+ romper interacciones no
+ covalentes es sólo ligeramente
+ mayor que la energía cinética
+ media de las moléculas a
+ temperatura ambiente
+ Makhatadze GI y Privalov (1995) Adv. Prot. Chem. 47, 307-425
+15
+ 7
+=== Página 8 ===
+ 11/11/2025
+ Análisis térmico de la estabilidad en equilibrio
+ Dependencia de ΔH y TΔS vs. T
+ ΔG = ΔH – TΔS
+ ΔG > 0 Nativo estable
+ ΔG
+ Tm Temperatura de ΔG > 0
+ desnaturalización caliente Tm
+ ΔH Tf
+ Tf Temperatura de fusión ΔG
+ (desnaturalización fría) TH Ts
+ T ΔS
+ En el rango de interés de T,
+ ΔG es muy bajo
+ ΔG (25ºC): 20-60 kJ/mol
+ T
+ TH Temperatura de inversión de la entalpía
+ Ts Temperatura de inversión de la entropía (máxima estabilidad)
+ Griko et al. (1988) Proc. Natl. Acad. Sci. USA 85, 3343-3347.
+ Makhatadze GI y Privalov (1995) Adv. Prot. Chem. 47, 307-425
+16
+ Termodinámica e interacciones físicas
+ Premisa: Aditividad de las distintas contribuciones
+ Descomposición
+ Fallos conceptuales
+ De Van der Waals
+ Aditividad: Muchos de los
+ Hidrofóbicas términos están ya contenidos
+ en componentes elementales
+ Residuos aromáticos
+ de los campos de fuerza.
+ Residuos alifáticos Factorización: La entropía
+ depende de la totalidad de la
+ Puentes de hidrógeno función de distribución.
+ Energía conformacional Definición: La distinción entre
+ algunos términos es confusa.
+ Electrostática
+ Makhatadze GI y Privalov (1995) Adv. Prot. Chem. 47, 307-425
+17
+ 8
+=== Página 9 ===
+ 11/11/2025
+ Termodinámica e interacciones físicas
+ Contribuciones mayoritarias:
+ • Interacciones van der Waals
+ • Enlaces de H
+ • Entropía conformacional
+ Disolución acuosa
+ ΔG ~ ΔG (Efecto hidrófobo) + ΔG (Enlaces de H) – TΔS(Conformacional)
+ ΔG Rotura de interacciones de van der Waals de grupos apolares del estado nativo (ΔH)
+ (Efecto
+ hidrófobo) + contribuciones entálpicas (ΔH) y entrópicas (ΔS) de hidratación grupos apolares
+ Rotura de enlaces de H internos de grupos polares del estado nativo (ΔH)
+ ΔG
+(Enlaces de H) + contribuciones entálpicas (ΔH) y entrópicas (ΔS) de hidratación grupos polares
+ ΔS Entropía conformacional de los estados nativo y desplegado
+ Makhatadze GI y Privalov (1995) Adv. Prot. Chem. 47, 307-425
+18
+ Termodinámica e interacciones
+ Contribuciones minoritarias (~10 kJ/mol)
+ Interacciones electrostáticas entre grupos
+ ionizables
+ Balance entre estados N y D
+ Constante dielectrica: εH O=80 ; εproteína=¿?
+ 2
+ Entropía de configuración de carga
+ Puentes salinos
+ Interacciones electrostáticas entre dipolos
+ Interacciones Cuadrupolares
+ Anillos aromáticos
+ Interacciones entre anillos
+ Interacción π-catión
+19
+ 9
+=== Página 10 ===
+ 11/11/2025
+ Interacciones de Van der Waals
+ Vida media: 10-12 s
+ 20
+20
+ Van der Waals: Potencial de Lennard-Jones
+ Radios de Van der Waals
+ Átomo Intervalo (Å)
+ H 1,00 – 1,54
+ O 1,40 – 1,70
+ Suma de
+ los radios Repulsión N 1,55 – 1,60
+ de Van C 1,70 – 1,78
+ der S 1,75 – 1,80
+ Waals
+ 𝑨 𝑩
+ Interacción 𝑬 𝒅
+ óptima de Van Atracción 𝒅𝟏𝟐 𝒅𝟔
+ der Waals
+ 21
+21
+ 10
+=== Página 11 ===
+ 11/11/2025
+ Puentes de hidrógeno
+ rH…A
+ H A
+ α
+ 1,5 Å ≤ rH…A ≤ 3,3 Å
+ D
+ BLYP-D geometrically optimized structures of water clusters
+ with estimated hydrogen bond energies Eσ/σ+m in kJ/mol (red:
+ O, white: H): (a) dimer, (b) trimer, (c) pentamer, and (d)
+ hexamer.
+ Interaction energies in dependence of a
+ (a) distance rH···A and (b) angle αDH···A.
+ Published in: Katharina Wendler; Jens Thar; Stefan Zahn; Barbara
+ Kirchner; J. Phys. Chem. A 2010, 114, 9529-9536.
+ DOI: 10.1021/jp103470e 22
+ Copyright © 2010 American Chemical Society
+22
+ Puentes de hidrógeno
+ -INTERACCIÓN DE CARGAS Hidroxilo-carboxilo
+ -ENLACE COVALENTE PARCIAL
+ PDB: 2llh
+ Amina-H2O
+ Hidroxilo-hidroxilo Amida-carboxilo
+ Amina-H2O PDB: 3zcf
+ Amina-carbonilo Amina-H2O
+ PDB: 3zcf
+ Amida-carbonilo Amida-Imidazol
+ Imidazol-carbonilo
+ Hidroxilo-carbonilo
+ PDB: 2llh
+ NPM1 dominio C-terminal H2O-carbonilo
+ PDB: 3zcf H2O-amida
+ Citocromo c humano
+23
+ 11
+=== Página 12 ===
+ 11/11/2025
+ 24
+ Water-solute interactions
+ example Energy Comments
+ Interaction
+ range
+ kJ mol-1
+ Hydrogen-bonds 5-35
+ Water-water
+ Dipole-ion
+ Water / free ion 40-600 Depends strongly on
+ size and charge of
+ the ion
+ Water / charged group 5-25 Depends on pH and
+ ionic strength
+ Dipole-dipole
+ Water / protein amide 5-25
+ Water / protein carbonyl 5-25
+ Water / -OH 5-25
+ Additive effects
+ Hydrophobic hydration Water + R → R(hyd) Small
+ Additive effects
+ Hydrophilic hydration 2R(hyd) → R2(hyd) small
+24
+ Efecto hidrófobo
+ Difícil de evaluar
+ Se usan energías de transferencia del
+ compuesto desde agua a un disolvente:
+ 𝑋
+ ∆𝐺 𝑅𝑇 ln
+ 𝑋
+ ~150 J/Å2 de superficie apolar
+ • Alteración de puentes de hidrógeno y
+ fuerzas de Van der Waals del disolvente. From A. Ben-Naim, Solvation Thermodynamics; Plenum
+ • Interacciones de Van der Waals entre Press: New York, 1987.
+ soluto y disolvente
+ +
+ 25
+25
+ 12
+=== Página 13 ===
+ 11/11/2025
+ Interacciones electrostáticas
+ Interacciones monopolo-monopolo r
+ Q
+ • Ley de Coulomb
+ 1 𝑞 ·𝑞
+ 𝐹 · RA
+ 4𝜋𝜀 𝑟 R
+ RB
+ • Energía interna QA
+ θ
+ QB
+ 1 𝑞 ·𝑞 2∙d
+ 𝑈 ·
+ 4𝜋𝜀 𝑟
+ Interacciones monopolo-dipolo
+ 1 𝑄 𝑄
+ 𝑈 𝑄
+ 4𝜋𝜀 𝑅 𝑅
+ 26
+26
+ Interacciones iónicas: Puentes salinos
+ Electrostáticas (carga-carga)
+ Lys
+ Se produce entre grupos con
+ carga opuesta
+ Ley de Coulomb Glu
+ q1 · q2 q: carga
+ F= r: distancia
+ r2 D D: constante dieléctrica del medio (agua: 80)
+27
+ 13
+=== Página 14 ===
+ 11/11/2025
+ 5. Contribuciones minoritarias a la estabilidad
+ - Uniones electrostáticas: Carga-Carga
+ (Interacciones entre moléculas cargadas)
+ Enlace iónico Puente salino
+ - No siempre son estabilizantes
+ - Son apantalladas en medio acuoso
+ Lys
+ q1 · q2 q: carga
+ F= r: distancia
+ r2 ε
+ ε: constante dieléctrica
+ del medio (agua: 80) Glu
+28
+ Interacciones electrostáticas cuadrupolares
+ Catión-π
+ Aromático-Aromático (π−π o π stacking)
+ Catión-π
+ Aromático-Aromático
+ (π−π)
+ PDB 1A2P. Sancho et al. (1992) Biochemistry 31, 2253-2258.
+30
+ 14
+=== Página 15 ===
+ 11/11/2025
+ 5. Contribuciones minoritarias a la estabilidad
+ - Uniones electrostáticas: Interacciones
+ dipolares
+ Carga-Dipolo
+ Carga-Dipolo hélice α
+ Baker et al. (2015) Nat. Chem. Biol. 11, 221–228.
+31
+ Mecanismo del plegamiento
+ 𝑁
+ K K
+ 𝐷
+ ∆𝐺 𝑅 · 𝑇 · 𝑙𝑛K
+ D N
+ Desplegado Nativo
+ • Multitud de • Compacto, con interacciones
+ conformaciones estables
+ • Interacciones inestables • Núcleo hidrófobo y superficie
+ • Grupos apolares hidrofílica
+ expuestos • Número bajo de conformaciones
+ similares
+32
+ 15
+=== Página 16 ===
+ 11/11/2025
+ Mecanismo del plegamiento
+ un estado de transición
+ Dos estados
+ (proteínas pequeñas globulares)
+ Energía libre
+ D
+ N
+ D N
+ Desplegado Nativo Reacción de plegamiento
+ Múltiples estados Múltiples estados
+ (proteínas grandes, con dominios) de transición
+ Energía libre
+ D
+ I
+ K I
+ Intermediario(s) N
+ D N
+ Desplegado Nativo
+ Reacción de plegamiento
+33
+ Espacio conformacional y plegamiento
+ Dos estados:
+ Formación de todas las
+ interacciones nativas
+ Proteínas < 100 aas
+ Ej. Inhibidor de la
+ quimotripsina 2 (CI2)
+ Múltiples estados: Glóbulo
+ fundido
+ Plegamiento Reorganización
+ final Proteínas ≥ 100 aas
+ inicial
+ Ej. Citocromo c,
+ ribonucleasa H, anhidrasa
+ carbónica, β-lactamasa.
+ Intermediario
+ Plegamiento
+ estable
+ de una parte Plegamiento Proteínas ≥ 100 aas o
+ o del primer del resto multidominios
+ dominio
+ Ej. Apomioglobina,
+ lisozima, proteínas
+ multidominio.
+ Hamada et al. (2000) Nat. Struct. Mol. Biol. 7, 58-61.
+ Radford (2000) Trends Biochem. Sci. 25, 611-618.
+34
+ 16
+=== Página 17 ===
+ 11/11/2025
+ Plegamiento de proteínas multidominio
+ El plegamiento depende de la topología, es decir, de la
+ organización de los elementos de estructura secundaria y la
+ conectividad entre ellos.
+ Los espaciadores (linkers)
+ PDB 1HK0 juegan un papel clave PDB 1RX1
+ γ-cristalina Dihidrofolato reductase (DHFR)
+ (H. sapiens) (Escherichia coli
+ Inanami et al. (2014) Proc. Nat. Acad. Sci. USA 111,15969- 5974.
+35
+ Paradoja de Levinthal
+ Un mecanismo de plegamiento proteico basado
+ en la exploración aleatoria del espacio de
+ conformaciones es incompatible con la vida.
+ Péptido de 100 resíduos
+ 10 conformaciones por resíduo hacen 10100 confórmeros posibles
+ Los confórmeros se convierten en tiempos de 10-13 s
+ Para explorar el espacio conformacional completo se requieren 1085 s
+36
+ 17
+=== Página 18 ===
+ 11/11/2025
+ Teoría del bastidor
+ Formación estructura 2ria
+ La nucleación y formación de
+ los elementos de estructura
+ secundaria precede al
+ plegamiento.
+ Pasos iniciales dirigidos por
+ formación de puentes de
+ hidrógeno.
+ Ensamblaje
+ Las α-hélices se forman
+ espontáneamente
+37
+ Teoria del colapso hidrofóbico
+ El plegamiento se produce por
+ el colapso hidrofóbico del
+ Colapso
+ polímero.
+ El colapso está dirigido por la
+ entropía del sistema.
+ Posibles intermediarios
+ estructura 2ria
+ atrapados por barreras de
+ Formación
+ naturaleza entrópica.
+38
+ 18
+=== Página 19 ===
+ 11/11/2025
+ Cinética y ruta de reacción
+ Ecuación de Eyring
+ Δ𝐺
+ 𝑙𝑛𝑘 𝜆
+ 𝑅·𝑇
+ Δ𝐺
+ D
+ Δ𝐺
+ Δ𝐺
+ N
+ Comportamiento Hammond:
+ Cuanto más negativo es ΔGP, más se
+ parece el estado de transición al reactivo
+39
+ Técnicas análisis cinético
+ Se parte de la proteína desnaturalizada y se
+ Cinética
+ induce el replegamiento
+ - Flujo detenido (stopped-flow) ms
+ - Flujo continuo ms
+ - Pulso de presión ms
+ - Pulso de temperatura (T-jump) ns
+ Stopped-flow
+ Ramachandra Shastry MC and Roder H (1998) Nature Struct. Biol.5,385-392
+ Pappenberger et al. (1999) Proc. Natl. Acad. Sci. USA. 97, 17-22.
+ Greenfield (2006) Nat. Protoc. 1, 2891-2899.
+40
+ 19
+=== Página 20 ===
+ 11/11/2025
+ Análisis cinético: Representación de Chevron
+ log k vs. [Desnaturalizante] Cte. velocidad k
+ Dos estados Tres estados
+ D N D I N Dos estados
+ Log k
+ Log k
+ Log k
+ Tres estados
+ [Desnaturalizante] [Desnaturalizante]
+ Proteínas pequeñas Proteínas ≥ 100 aas,
+ (< 100 aas) multidominio [Desnaturalizante]
+ I
+ D Intermediario(s)
+ N
+ Brockwell y Radford (2007). Curr. Opin. Struct. Biol. 17, 30-37.
+ Borgia et al. (2012). Nat. Comm. 3, 1-9.
+41
+ Naturaleza del estado de transición
+ Se puede estimar según los
+ co-disolventes afecten más a
+ la velocidad de reacción en un
+ sentido o en otro Δ𝐺 ‡
+ ‡ Δ𝐺 ‡
+ 𝑚
+ 𝛽
+ 𝑚‡ 𝑚‡ Δ𝐺
+ Si βT ≈ 1 , el estado de transición se parece al nativo.
+ Si βT ≈ 0 , el estado de transición se parece al desplegado.
+ No hay correlación entre βT y estructura secundaria
+ de proteínas.
+42
+ 20
+=== Página 21 ===
+ 11/11/2025
+ Análisis cinético: Resumen
+ Utilidad
+ Se puede obtener información sobre la naturaleza del estado
+ de transición.
+ Información estructural
+ Compacidad del estado de transición
+ Δ𝐶 ‡ Variando temperatura.
+ βT Variando temperatura y concentración de agentes
+ desnaturalizantes.
+ Formación de elementos de estructura secundaria
+ ¡Sólo si se usa CD u otra técnica que lo mida!
+ Limitaciones
+ La información estructural no es detallada ni específica.
+43
+ Análisis cinético: contribuciones a la teoría
+ ¿Dos o tres estados?
+ Para la mayoría de las proteínas de PM<100 kDa es
+ de dos estados. También para dímeros
+ Las que presentan estados intermedios suelen tener
+ un estado nativo muy estable.
+ Papel de
+ isomerización de prolinas
+ formación de puentes disulfuros
+ Estructura secundaria
+ No hay correlación entre estructura secundaria y kP
+ Tampoco con βT
+ Jackson, S. (1998) Folding & Design 3, R81-R91
+44
+ 21
+=== Página 22 ===
+ 11/11/2025
+ Análisis cinético y Orden de Contacto
+ Orden de contacto
+ Razón entre contactos locales y de larga distancia
+ 1
+ CO ⋅ Δ𝑍 ,
+ 𝐿⋅𝑁
+ Alta correlación con
+ velocidad de plegamiento
+ Diversidad comportamiento
+ en proteínas homólogas y
+ mutantes puntuales.
+ Jackson, S. (1998) Folding & Design 3, R81-R91
+45
+ Cartografiando la ruta: Barrido de alaninas
+ ΔΔG‡P
+ ΔΔ𝐺 ‡
+ Φ ΔGP‡
+ ΔΔ𝐺 Δ𝐺 ‡
+ Δ𝐺
+ ΔΔGP
+ Φ refleja el grado de estructuración del entorno de la
+ mutación durante el estado de transición.
+ Si Φ = 0 no hay estructura en el estado de transición.
+ Si Φ = 1 el entorno de la mutación está muy
+ estructurado en el estado de transición.
+46
+ 22
+=== Página 23 ===
+ 11/11/2025
+ Cartografiando la ruta mediante mutagénesis
+ Inhibidor de quimiotripsina 2
+ 150 mutaciones
+ Los valores de Φ en el núcleo hidrófobo
+ son pequeños
+ 0,2 < Φ < 0,5
+ En la región N-cap de la α-hélice
+ 0,6 < Φ < 0,8
+ La mayoría de los residuos con Φ > 0,5
+ están en elementos de estructura
+ secundaria definida
+ Los datos son consistentes con un mecanismo
+ de plegamiento tipo nucleación-condensación
+ Nolting B and Andert K (2000) Proteins 41, 288-298
+47
+ Teoría nucleación-condensación
+ Nucleación-condensación
+ Formación transitoria de α-hélices
+ Las α-hélices aisladas no son estables
+ El colapso concomitante aporta interacciones estabilizantes a
+ la α-hélice
+ Ensamblaje jerárquico
+ El núcleo se estabiliza y permite el
+ crecimiento de la estructura a su alrededor
+48
+ 23
+=== Página 24 ===
+ 11/11/2025
+ Cartografiando la ruta: Intercambio 1H/2D
+ Análisis mediante RMN o espectrometría de masas de la reacción de
+ intercambio de protones de grupos amida del esqueleto o de otros grupos
+ polares de la proteína
+ kop kint
+ C H
+ O H OD CD
+ kcl
+ Condiciones límite
+ EX1 El intercambio es más rápido que la
+ 𝑘 ⋅𝑘 protección del grupo (kint>>kcl)
+ 𝑘 kex=kop
+ 𝑘 𝑘
+ EX2 Las especies abierta y cerrada
+ equilibran rápidamente (kcl>>kint)
+ kex=Kop.kint
+49
+ Cartografiando la ruta: Intercambio 1H/2D
+ Hidrógeno
+ - Los H de las amidas del esqueleto Deuterio
+ y cadenas laterales (Asn, Gln, Arg,
+ Lys, Trp e His) pueden
+ intercambiarse con los H del
+ disolvente
+ - Sin embargo, si los H forman
+ puentes de H se intercambiarán
+ muy lentamente
+ - Si se usa un disolvente deuterado,
+ el deuterio se intercambiará con
+ algunos H de la proteína
+ Engen et al. (2009) Anal. Chem. 81, 7870-7875.
+50
+ 24
+=== Página 25 ===
+ 11/11/2025
+ Cartografiando la ruta: Intercambio 1H/2D
+ 1H 15N HSQC RMN
+ Se disuelve la proteína en
+ (H2O)
+ D2O y se registran espectros
+ 2D a distintos tiempos
+ 15N (ppm)
+ - Las amidas que están protegidas
+ (D2O) 9’
+ por puentes de H intercambian de
+ forma lenta (núcleo de hélices)
+ - Las amidas que están expuestas
+ (D2O) 63’
+ al disolvente están en intercambio
+ rápido
+ - Otras regiones tienen intercambio
+ lento estando en lazos, por tener
+ (D2O) 133’ rigidez (ej. Pro)
+ 1H (ppm)
+ Andrec et al. (1995) Protein Sci. 4, 983-993.
+ Engen et al. (2009) Anal. Chem. 81, 7870-7875.
+51
+ Cartografiando la ruta: Intercambio 1H/2D
+ Marcar isotópicamente la proteína con deuterio y se registran
+ HSQC en H2O
+ Mustafi et al. (2013) Biochem. J. 453, 371-380.
+52
+ 25
+=== Página 26 ===
+ 11/11/2025
+ Intercambio 1H/2D: Competición
+ H D Compiten
+ intercambio y
+ Plegamiento
+ replegamiento
+ (Dilución en D2O
+ Bajar a pH 4
+ Proteína desplegada Proteína replegada
+ en H2O en D2O Factor de
+ protección (FP)
+ Silvestre Mutante FP < 1 Intercambio rápido
+ FP: 1-2 Intercambio intermedio
+ FP > 2 Intercambio lento
+ FP
+ Número de residuo Número de residuo
+ Karsisiotis et al. (2016) Sci. Reports 6, 30447.
+53
+ Intercambio 1H/2D: Pulso de marca
+ Se dan pulsos cortos de intercambio jugando con el pH
+ D H
+ Plegamiento Diluir en H2O
+ en D2O (pH 9)
+ Bajar a pH 4
+ Proteína desplegada Proteína replegada Proteína replegada
+ en D2O en D2O en H2O
+54
+ 26
+=== Página 27 ===
+ 11/11/2025
+ Intercambio 1H/2D: Pulso de marca
+ A) Dos estados
+ A B
+ Todas las sondas alcanzan 100% de
+ protección a la vez en un único paso
+ B) Tres estados (U  I  N secuencial)
+ % 1H
+ C D
+ I tiene grupos de sondas que se protegen
+ de forma sucesiva
+ C) Rutas paralelas heterogéneas
+ Todas las sondas alcanzan el 100% de
+ protección, pero con cinéticas complejas Log tf (s)
+ D) Varios estados, rutas paralelas
+ Al menos una ruta de dos estados y otra
+ secuencial.
+ Englander,S.W (2000) Ann. Rev. Biophys. Biomol. Struct. 29, 214-238
+55
+ Hilando evidencias: Intercambio 1H/2D
+ ¿Son las regiones de intercambio lento el núcleo de
+ plegamiento?
+ Ciertos elementos de estructura
+ secundaria presentan las amidas
+ más protegidas en los estados
+ nativo y parcialmente
+ desplegado y las que se
+ protegen antes en experimentos
+ plegamiento.
+ Alto valor de Φ
+ En dichos elementos
+ En lazos o acodamientos
+ que los estabilizan
+ Li R and Woodward, C. (1999) Protein Sci. 8, 1571-1590
+56
+ 27
+=== Página 28 ===
+ 11/11/2025
+ Usando la fuerza bruta: Dinámica Molecular
+ Simulaciones
+ Ventajas
+ Resolución a nivel atómico Villin
+ Precisión headpiece
+ Desventajas
+ Tiempo de simulación
+ 20
+ El primer microsegundo
+ 15
+ Colapso inicial dominado por
+ RG (Å)
+ Ciclos de expansión-contracción
+ 30% contactos nativos
+ Correlación con formación de α-hélices 10
+ Interacciones hidrofóbicas
+ Nucleación de α-hélices 5
+ 0 0,2 0,4 0,6 0,8 1
+ Tiempo (μs)
+ Duan et al (1998)PNAS 95, 9897-9902
+57
+ Visión global: Paisaje energético
+ La entropía va disminuyendo, lo que se compensa
+ estableciendo interacciones
+ ENTROPÍA
+ CONFORMACIONAL
+ Estados desplegados
+ Reacción de plegamiento
+ ENERGÍA LIBRE
+ Estados
+ inter-
+ mediarios
+ Estado
+ nativo
+ Mínimo de energía:
+ estado nativo
+ Kaltashov y Eyles (2002) Mass Spectrom. Rev. 21, 37-71.
+ Dill y Chan (1997) Nat. Struct. Biol. 4, 10-19.
+58
+ 28
+=== Página 29 ===
+ 11/11/2025
+ El paisaje energético
+ Embudo ideal: Embudo rugoso:
+ plegamiento en dos estados, múltiples estados
+ sin estado de transición
+ Único mínimo Diversos mínimos de
+ de energía energía locales
+ (intermediarios)
+ TRAMPAS CINÉTICAS:
+ intermediarios no productivos
+ Horwich (2002) J. Clin. Invest. 110, 1221-1232.
+59
+60
+ 29
+=== Página 30 ===
+ 11/11/2025
+ Modelos de la estructura del agua
+ De mezcla
+ Los puentes de H se encuentran en
+ agregados momentáneos, muy dinámicos.
+ Continuo
+ Los puentes de hidrógeno se distribuyen de
+ forma homogénea en todo el líquido
+ Intersticial
+ Los puentes de H se encuentran en
+ estructuras geliformes (clatratos).
+ Los espacios intersticiales están rellenos de
+ agua libre.
+ 61
+61
+ 63
+ Hydrogen mobility
+ The dynamics of both
+ electric fields and hydrogen bonding play
+ Modelos de Grotthuss important roles in the autoionization
+ mechanism.
+ Rare electric field fluctuations drive the
+ dissociation of oxygen-hydrogen bonds. Ions
+ produced in this way usually recombine
+ quickly because the solvation fluctuation
+ vanishes within tens of femtoseconds
+ Cation Mobility / cm2 V−1 s−1
+ NH4+ 0.763×10−3
+ Na+ 0.519×10−3
+ K+ 0.762×10−3
+ H+ 3.620×10−3
+ http://en.wikipedia.org/wiki/Grotthuss_mechanism
+ P L Geissler et al. Science 2001;291:2121-2124
+63
+ 30
+=== Página 31 ===

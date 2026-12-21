@@ -1,0 +1,321 @@
+=== Página 1 ===
+ 28/09/2025
+ Tema 4
+ Morfología externa de macromoleculas
+ biológicas y sus complejos:
+ Dispersión de Rayos X a bajo ángulo (SAXS)
+ Curso 2025/26
+ Antonio J. Díaz Quintana
+1
+ Resumen
+ 1. Variedad morfológica proteínas
+ 2. Dispersión de ondas
+ 3. Dispersión de rayos X a bajo ángulo
+ 4. Modelado de la molécula
+ • Ajuste de coordenadas
+ • Modelado ab initio
+2
+ 1
+=== Página 2 ===
+ 28/09/2025
+ Bibliografía
+ Textos
+ • Silvia, D. S.
+ Elementary Scattering Theory for X-ray and Neutron Users;
+ Oxford U Press, 2011.
+ • Whitford, D.
+ Proteins: Structure and Function;
+ Wiley, 2005.
+ Artículos:
+ • Brosey, C.A. & Tainer, J.A. Curr Opin Struct Biol 58, 197-213 (2019).
+ • Putnam, C.D. et al. Quarterly Reviews of Biophysics 40, 191-285 (2007).
+ • Hura, G.L. et al. Nat Methods 6, 606-12 (2009).
+3
+ Introducción
+ Diversidad en
+ estructura (forma y topología)
+ y tamaño
+ Relación
+ Estructura-Función
+4
+ 2
+=== Página 3 ===
+ 28/09/2025
+ Midiendo tamaño y forma: Radio de giro y distancia máxima
+ R
+ m
+ 𝐷 𝑀𝑖𝑛 𝑑 ,
+ Momento de inercia: 𝐷 𝑀𝑎𝑥 𝑑 ,
+ 𝐼 𝑚·𝑅
+ 𝐼 𝑚 ·𝑟
+ Radio de giro:
+ 𝐼 ∑𝑚 · 𝑟
+ 𝑅 𝑅
+ 𝑚 ∑𝑚
+5
+ Comparación técnicas estructurales
+ Tejidos Células Orgánulos Macromoléculas
+ Microscopía Óptica
+Dispersión de Rayos X de Ángulo Pequeño
+ (SAXS)
+ Microscopía de Fuerza
+ Atómica (AFM)
+ Microscopía Electrónica
+ Cristalografía de Rayos X
+ Resonancia Magnética Nuclear
+6
+ 3
+=== Página 4 ===
+ 28/09/2025
+ ¿para qué sirve el SAXS?
+ Técnica estructural de baja resolución
+ Alta resolución si se combina con modelos
+ moleculares
+ Muestra arquitectura macromolecular (forma)
+ No hay límite de tamaño
+ Muestra datos importantes sobre
+ Calidad de las muestras
+ Dimensiones y densidad de las partículas
+ Radio de giro (RG)
+ Distancia máxima entre átomos (Dmax)
+ Volumen y Masa Molecular
+ Longitud
+ Flexibilidad conformacional
+7
+ Ondas y partículas
+ Ψ 𝑥, 𝑡 𝐴 · 𝑠𝑒𝑛 𝑘 · 𝑥 𝜔·𝑡 Φ
+ (Fase)
+ Número de onda
+ 1 Longitud de onda
+ 𝜐̅
+ 𝜆 
+ Número de onda circular
+ 2𝜋
+ 𝑘 2 ⋅ π ⋅ 𝜐̅
+ 𝜆 A
+ Velocidad y frecuencia
+ 𝓋 𝜆⋅𝜈
+ 𝑌 𝐴 · 𝑠𝑒𝑛 𝑘 · 𝑥 2·𝜋
+ 𝜔 𝑟𝑎𝑑/𝑠
+ 𝜈 𝐻𝑧
+ 2·𝜋
+ 𝜔 𝑟𝑎𝑑/𝑠 2 · 𝜋 ⋅ 𝜐 𝐻𝑧
+8
+ 4
+=== Página 5 ===
+ 28/09/2025
+ La luz como onda
+ 𝑐
+ 𝐸 ó ℎ·𝜈 ℎ·
+ 𝜆
+ ℎ 6,626 · 10 𝐽. 𝑠
+ 𝐸 ó ℏ·𝜔
+ ℏ ℎ
+ 2𝜋
+9
+ Dispersión de ondas:
+ ℎ ℎ
+ 𝜆 (Hipótesis de De Broglie)
+ 𝑝 𝑚·𝓋
+ ℎ 2·𝜋·ℏ 𝑘 se conoce como número
+ 𝑝⃗ ℏ·𝑘 de onda.
+ 𝜆 𝜆
+ 𝜔
+ 𝜔 𝑘 𝑘
+ Onda dispersada
+ Partícula
+ Onda incidente
+10
+ 5
+=== Página 6 ===
+ 28/09/2025
+ Fenómenos de dispersión de ondas:
+ • Cambio en el momento asociado (p)
+ 𝑃 ∆𝑝⃗ ℏ·𝑘 ℏ·𝑘
+ Si definimos la transferencia de momento Q
+ (también abreviada S)
+ 𝑄 𝑘 𝑘 𝑃 ℏ·𝑄
+ • Cambio en su energía (E)
+ ∆𝐸 ℏ·𝜔 ℏ·𝜔
+ ∆𝐸 ℏ·𝜔
+11
+ Tipos de dispersión
+ Elástica
+ • Se produce un cambio de momento: 𝑄 0
+ • La energía se mantiene : ∆𝐸 0 ⟹ ∆𝜔 0
+ • Como ∆𝜔 0, la longitud de onda no cambia.
+ Inelástica
+ • Varían tanto el momento como la energía
+ OJO, en muchos textos la transferencia de momento se anota como S en lugar de Q
+12
+ 6
+=== Página 7 ===
+ 28/09/2025
+ Dispersión elástica: Geometría
+ 𝑘
+ 𝑄 𝑘 𝑘
+ 𝑘 
+ 
+ 𝑄 
+ 𝑘 Q (o S) es la transferencia de momento
+ 𝑄 Q 2 · 𝑘 · 𝑠𝑒𝑛𝜃 4·𝜋
+ 2·𝜋 𝑄 · 𝑠𝑒𝑛𝜃
+ 𝑘 𝜆
+ 𝜆
+En 3D:
+ 4 · 𝜋 · 𝑠𝑖𝑛𝜃
+𝑄 · 𝑐𝑜𝑠𝜃 · 𝑐𝑜𝑠𝜙, 𝑐𝑜𝑠𝜃 · 𝑠𝑒𝑛𝜙, 𝑠𝑒𝑛𝜃
+ 𝜆
+13
+ Dispersión de ondas por un átomo inmóvil
+ 𝜓 𝜓 ·𝑒 · ·
+ Tras interaccionar,
+ 𝑟⃗
+ 𝜓 𝜓 ·𝑒 · ·
+ las ondas se
+ dispersan dejando
+ de estar colimadas.
+ r << (Rayleigh) r (Mie)
+ Dispersión por un electrón por un átomo
+ Factor de dispersión atómica (f) es la dispersión de los rayos X debida
+ a los electrones de un átomo. · ·
+ 𝜓 𝜓 · 𝒇 𝝀, 𝜽 · 𝑒
+14
+ 7
+=== Página 8 ===
+ 28/09/2025
+ El factor de forma atómico 𝑓 𝜆, 𝜃
+ En ausencia de absorción del fotón por los
+ electrones del átomo, 𝑓 𝜆, 𝜃 :
+ • Es una función real
+ • Monotónica decreciente
+ • Tiene el mismo signo para todos los elementos
+ • Su magnitud depende del número atómico Z
+ • Depende de Q y, por tanto, de  y 
+ 𝑓 𝜆, 𝜃 se denomina factor de forma atómico:
+ 𝑓 𝜆, 𝜃 𝑍·𝑔 𝑄 ·𝑟
+ 𝑒
+ 𝑟 Longitud de dispersion de Thomsom
+ 4𝜋𝜖 𝑚 𝑐
+15
+ Dispersión de Rayos X de Ángulo Pequeño
+ (SAXS)
+ Una disolución de macromoléculas dispersa elásticamente un haz
+ de rayos X y se registra la intensidad dispersada (I) en función de
+ la transferencia de momento (Q),
+ I
+ 𝑠𝑒𝑛 𝑞𝑟
+ 𝐼 𝑄 4𝜋 𝑃 𝑟 𝑑𝑟
+ 𝑞𝑟 Albúmina
+ Tampón
+ Diferencia
+ Muestra
+ DETECTOR
+ 2 Q
+ Tampón
+ 4·𝜋 Q (Ǻ-1)
+ 𝑄 · 𝑠𝑒𝑛𝜃
+ 𝜆
+ Mertens et al. (2010) J. Struct. Biol. 172, 28-141
+16
+ 8
+=== Página 9 ===
+ 28/09/2025
+ SAXS
+ El perfil de intensidad dispersada (I) y transferencia de
+ momento (S) ( ángulo de dispersión 2) depende de la
+ forma y tamaño de la molécula.
+ 4·𝜋
+ 𝑆 𝑄 · 𝑠𝑒𝑛𝜃
+ 𝜆
+ Mertens et al. (2010) J. Struct. Biol. 172, 28-141
+17
+ SAXS
+ Rinde información precisa sobre la forma de las macromoléculas.
+ El ajuste de los patrones de SAXS requiere conocer de las
+ estructuras tridimensionales
+ Hura et al. (2009) Nat. Methods 6, 606-612.
+18
+ 9
+=== Página 10 ===
+ 28/09/2025
+ SAXS y estado de las macromoléculas
+Albúmina
+ Guinier plot Agregada
+ Buen estado
+ Diluida, repulsión
+ Indicativo del estado de
+ agregación y del
+ Lisozima plegamiento
+ Kratki plot
+ Plegada
+ Urea 8 M
+ 90ºC
+ Urea 8 M + 90ºC
+19
+ Introducción al análisis
+ De los datos se puede obtener : Citocromo c
+ • Estado de la molécula
+ • Rígida o flexible
+ • Forma (globular u otras)
+ • Volumen de la molécula
+ • Estimación masa
+ • Radio de giro de la molécula
+ 𝐼
+ 𝑅
+ 𝑀
+ • Distancia máxima (Dmax)
+ entre átomos.
+ I es el momento de inercia
+ M la masa de la molécula
+20
+ 10
+=== Página 11 ===
+ 28/09/2025
+ Modelos de complejos mediante SAXS
+ Modelado de la estructura de
+ complejos mediante SAXS
+ KaiA
+ Kinasa KaiC Complejo
+ Synechococcus elongatus KaiC-KaiA
+Pattanayek et al. (2011) PLoS One 6(8), e23697
+21
+ Cambios de conformación, intercambio
+ DNA-PKc (H. sapiens)
+ No fosforilada Fosforilada
+22
+ 11
+=== Página 12 ===
+ 28/09/2025
+ Para pensar
+ • La dispersión de rayos X depende de la naturaleza de los
+ compuestos:
+ Composición (Z)
+ Tamaño y forma
+ Flexibilidad
+ Factores físicos:
+ Longitud de onda
+ • La dispersión de rayos X decae monótonamente al
+ aumentar la transferencia de momento Q
+ • SAXS rinde información estructural de baja resolución
+ (>1 nm) a partir de muestras en disolución.
+ Es necesario sustraer el patrón de dispersión del
+ tampón.
+ La calidad de las muestras es clave.
+23
+ Midiendo tamaño y forma: Radio de giro y distancia máxima
+ 𝐷 𝑀𝑖𝑛 𝑑 ,
+ 𝐷 𝑀𝑎𝑥 𝑑 ,
+ R
+ m
+ 𝐷 2·𝑅
+ Momento de inercia:
+ 𝐼 𝑚·𝑅
+ 𝐼 𝑚 ·𝑟 𝐷 2·𝑅
+ Radio de giro:
+ 𝐼 ∑𝑚 · 𝑟
+ 𝑅 𝑅
+ 𝑚 ∑𝑚
+24
+ 12
+=== Página 13 ===

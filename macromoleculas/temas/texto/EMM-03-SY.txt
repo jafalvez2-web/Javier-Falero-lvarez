@@ -1,0 +1,487 @@
+
+=== Diapositiva 1 ===
+Tema 3Técnicas espectroscópicas: Los cromóforos de las proteínas
+Curso 2024/25
+Antonio J. Díaz Quintana
+
+=== Diapositiva 2 ===
+Absorción de luz
+Cromóforos de las proteínas
+Fluorescencia
+Actividad óptica: Dicroismo circular
+Espectroscopia infraroja
+
+=== Diapositiva 3 ===
+Bibliografía
+
+Gómez-Moreno, C y Sancho, J. 
+Estructura de Proteínas; 
+Ariel Ciencia, 2003.
+Whitford, D. 
+Proteins: Structure and Function; 
+Wiley, 2005.
+
+=== Diapositiva 4 ===
+Resumen
+Absorción de luz
+Cromóforos de las proteínas
+Fluorescencia
+Actividad óptica: Dicroismo circular
+Espectroscopia infraroja
+
+=== Diapositiva 5 ===
+Absorción de luz y transiciones
+1 erg = 10-7 J
+h = 6.626×10−34 J⋅Hz−1
+Perrin- Jablonski
+
+=== Diapositiva 6 ===
+Absorción de luz
+Condición de Böhr
+Regla de selección
+
+=== Diapositiva 7 ===
+Absorción: Ley de Lambert-Beer
+Ley de Lambert Beer: 
+El coeficiente de extinción (m, e):
+Es una propiedad intrínseca de cada sustancia en un ambiente específico
+Depende del tipo de transición
+Es anisotrópico
+En disolucion y luz sin polarizar se promedia, haciéndose isotrópica
+7
+
+=== Diapositiva 8 ===
+Absorción: Ley de Lambert-Beer
+Disolución a concentración c
+Transmitancia (T): fracción de la luz incidente que es transmitida.   
+Absorbancia (A) o Densidad Óptica (D.O.): el logaritmo en base 10 del inverso de la transmitancia.
+Sustituyendo y cambiando de base: 
+Cambiando signos y sustituyendo: 
+Ley de Lambert-Beer
+Ley de Lambert -Beer
+
+=== Diapositiva 9 ===
+Resumen
+Absorción de luz
+Cromóforos de las proteínas
+Fluorescencia
+Actividad óptica: Dicroismo circular
+Espectroscopia infraroja
+Absorción de rayos X
+
+=== Diapositiva 10 ===
+Absorción UV-Vis en proteínas
+Amidas 
+n—p* a 220 nm emax= 0.1 mM-1 cm-1
+p—p* a 190 nm emax= 7 mM-1 cm-1
+
+Anillos aromáticos: UV cercano
+Grupos prostéticos según su naturaleza.
+[BSA] = 65 mM 
+Xu H, et al. (2013) Int. J. of Mol. Sci. 2013; 14(7):14185-14203. 
+
+=== Diapositiva 11 ===
+Cromóforos de las proteínas
+
+=== Diapositiva 12 ===
+Cationes y radicales de imidazol 
+La  histidina no es un cromóforo en proteínas, tal cual, pero en algunos péptidos, la presencia de radicales de histidina puede dar lugar a bandas de absorción.
+Estos radicales se producen mediante transferencia de electrones.
+El cromóforo de las GFP contiene un catión imidazolio análogo al de la His+.
+Nguyen HT, et al. J Phys Chem B. (2015) 119(10):3948-61
+AAHAR
+AAHAK
+DSHAK
+FHEK
+HHGYK
+HHSHR
+
+=== Diapositiva 13 ===
+Resumen
+Absorción de luz
+Cromóforos de las proteínas
+Fluorescencia
+Actividad óptica: Dicroismo circular
+Espectroscopia infraroja
+
+=== Diapositiva 14 ===
+Fluorescencia:
+Diagrama de Perrin-Jablonski
+
+=== Diapositiva 15 ===
+Absorción y emisión del triptófano
+pH 12 (c, g)
+pH 7 (b, f)
+pH 2 (a, e)
+ Albani, J.F. J Fluoresc 24, 93–104 (2014).
+Desplazamiento de Stokes
+Las propiedades espectroscópicas de los fluoróforos dependen del ambiente.
+
+=== Diapositiva 16 ===
+Fluorescencia
+Los residuos aromáticos fluorescen en la región del U.V.
+El rendimiento cuántico depende del entorno del residuo
+Transferencia de energía al entorno
+Transferencia por resonancia con otros grupos
+Es sensible al estado de plegamiento
+
+=== Diapositiva 17 ===
+Sondas fluorescentes
+Si la proteína no contiene un fluoróforo intrínseco conveniente se le puede unir de forma covalente uno extrínseco para
+Determinación de la topografía de estructuras secundarias
+Análisis de mecanismos de acción enzimáticos
+Estudio de procesos dinámicos
+Plegamiento de proteínas: cambios conformacionales, plegamientos
+Análisis de interacciones cuaternarias
+Fluorescein 
+maleimide
+F (A.U.)
+l (nm)
+
+=== Diapositiva 18 ===
+Biomolecular Fluorescent Complementation (BiFC)
+Morell et al. (2008) Nat. Protocols 3, 22-33
+Martínez-Fábregas et al. (2014) Mol. Cell Proteomics 13, 1439–1456
+Las 2 moléculas que interaccionan se fusionan a fragmentos complementarios de una proteína fluorescente, que recobra su función y emite fluorescencia cuando las 2 moléculas interaccionan.
+
+=== Diapositiva 19 ===
+Transferencia de energía de resonancia de Förster (FRET)
+Broussard, J.A., et al. (2013) Nat. Protocols 8, 265
+
+=== Diapositiva 20 ===
+Resumen
+Absorción de luz
+Cromóforos de las proteínas
+Fluorescencia
+Actividad óptica: Dicroismo circular
+Espectroscopia infraroja
+
+=== Diapositiva 21 ===
+Actividad óptica
+Depende de la presencia de:
+Centros quirales
+Ca en proteínas
+C1-5 en ácidos nucleicos
+Conformaciones quirales 
+Hélice a, hoja b, hélices del DNA
+Fenómenos
+Birrefringencia 
+Diferencias en el índice de refracción con respecto a la luz polarizada
+Dicroismo Circular
+Diferencias en el coeficiente de extinción con respecto a la luz polarizada
+http://www.enzim.hu/~szia/cddemo/edemo9.htm
+Thanks to András Szilágyi 
+
+=== Diapositiva 22 ===
+Dicroismo circular
+Diferencias en el coeficiente de extinción con respecto a la luz polarizada
+Intrínseca de la muestra
+Sólo a las longitudes de onda donde hay absorción
+Elipticidad:
+
+
+Se mide la elipticidad molar
+De expresada en dM-1 cm-1
+De expresada en mM-1 cm-1
+
+=== Diapositiva 23 ===
+Dicroismo circular
+La elipticidad q se relaciona con la densidad óptica según:
+La elipticidad molar, De, incluye un factor arbitrario de 100:
+
+=== Diapositiva 24 ===
+Dicroismo circular y estructura secundaria
+
+=== Diapositiva 25 ===
+Dicroismo circular y estructura secundaria
+Hélice a
+Picos negativos a 209 y 222 nm
+Pico intenso positivo a 190 nm
+Lámina b
+Más variable que la hélice
+Paralela/antiparalela
+Magnitud del alabeo
+Picos negativos a 217 nm
+Pico positivo a 195
+Giros
+Variable, minoritario
+Desordenado
+Pico negativo intenso a 200 nm
+
+=== Diapositiva 26 ===
+Resumen
+Absorción de luz
+Cromóforos de las proteínas
+Fluorescencia
+Actividad óptica: Dicroismo circular
+Espectroscopia infraroja
+Absorción de rayos X
+
+=== Diapositiva 27 ===
+Espectroscopia de rayos infrarrojos
+Espectroscopia infrarroja
+Requiere que las vibraciones moleculares originen una distribución de carga asimétrica.
+
+Los tipos de vibración más comunes son
+Tensión
+Deformación (flexión)
+
+=== Diapositiva 28 ===
+IR y estructura secundaria
+Modos de vibración enlace peptídico
+Banda amida I (1600-1700 cm-1)
+Vibración concertada de 
+Tensión enlace C-O
+Flexión C-N-H
+Tensión enlace N-H
+Es sensible a:
+Puentes de hidrógeno
+Acoplamiento de dipolos planos peptídicos adyacentes
+IR y estructura
+Ovillo
+1675 cm-1
+Hélice a
+1650-1658 cm-1
+Lámina  b
+1620-1640 cm-1
+La b antiparalela presenta un gran desdoblamiento
+1625 y 1688 cm-1
+
+=== Diapositiva 29 ===
+Análisis preliminar del plegamiento
+b
+Ovillo
+Ley de Hooke
+Frecuencia oscilación M.O.A.S.
+Si tenemos dos enlaces, cada uno apuntando a un lado totalmente opuesto:
+
+=== Diapositiva 30 ===
+Resumen
+Absorción de luz
+Cromóforos de las proteínas
+Fluorescencia
+Actividad óptica: Dicroismo circular
+Espectroscopia infraroja
+
+=== Diapositiva 31 ===
+FTIR-2D
+
+=== Diapositiva 32 ===
+Actividad óptica: Birefringencia
+Fuente de luz
+Polarizador lineal
+Muestra
+Birrefringencia 
+Diferencia en el índice de refracción para luz polarizada
+Rotación óptica
+Intrínseca de la molécula
+A todas las longitudes de onda
+Se mide el ángulo de rotación del haz
+
+Detector
+a
+Polarizador lineal
+
+=== Diapositiva 33 ===
+Dicroismo circular y estructura secundaria
+a All CD spectra were normalized at 207 nm prior to the application of the models. E represents the ellipticity at a given wavelength.b Standard deviation obtained after a cross-validation process for each secondary structure.
+
+Raussens et al. (2003) anal. Biochem. 319, 114-121
+
+=== Diapositiva 34 ===
+34
+Estructura fina de la absorción de rayos X
+XAFS
+Modulación del coeficiente de absorción de rayos X en energías cercanas y superiores al umbral de absorción.
+2 regiones
+XANES X-ray Absorption Near-Edge Spectroscopy
+EXAFS Extended X-ray Absorption Fine-Structure
+
+=== Diapositiva 35 ===
+35
+La absorción de rayos X se rige por la ley de Lambert-Beer
+
+
+
+Además, µ presenta umbrales de absorción correspondientes a los niveles fundamentales característicos de cada átomo.
+Absorción de rayo X
+
+=== Diapositiva 36 ===
+36
+Absorción del rayo X
+Un fotón X excita un electrón de una capa interior (K, L, o M), y lo eyecta.
+El átomo queda en un estado excitado con un nivel electrónico vacío (core hole). 
+El electrón saliente se conoce como foto-electrón.
+
+=== Diapositiva 37 ===
+37
+Absorción del rayo X
+Teoría
+Asumiendo que toda la energía del fotón absorbido va al fotoelectrón emitido:
+
+El fotoelectrón es una onda, por tanto:
+
+
+El vector de onda k es:
+
+
+
+
+El coeficiente de absorción es proporcional a la probabilidad de tránsito durante la absorción
+
+=== Diapositiva 38 ===
+38
+Absorción del rayo X
+
+Es decir, m depende de las funciones de onda inicial y final
+
+
+
+PERO...
+¿y el estado final?
+El estado inicial está perfectamente definido y no depende de la energía del fotón
+El coeficiente de absorción es proporcional a la probabilidad de tránsito durante la absorción
+
+
+=== Diapositiva 39 ===
+39
+Modulación de la absorción de rayos X
+El foto-electrón emitido es una onda, y puede ser retro-dispersado por átomos que estén en el entorno del emisor.
+El estado excitado en la transición electrónica depende de la superposición de las ondas emitida y retro-dispersas del fotoelectrón.
+Interferencias constructivas
+Interferencias destructivas
+
+=== Diapositiva 40 ===
+40
+Modulación de la absorción de rayos X
+Para una energía determinada, la superposición depende de la geometría de la esfera de coordinación.
+
+=== Diapositiva 41 ===
+41
+Modulación de la absorción de rayos X
+Para una determinada distancia entre absorbente y dispersor, la super-posición de las ondas emitida y retro-dispersada depende de la frecuencia del fotoelectrón y, por tanto de la energía del fotón X incidente.
+
+=== Diapositiva 42 ===
+42
+Modulación de la absorción de rayos X
+Dispersión simple y múltiple 
+A
+A tener en cuenta:
+La eficiencia relativa de los dos tipos de dispersión depende de la geometría de coordinación del átomo absorbente.
+El retrodispersor 2rio induce cambios de fase en la onda.
+Cuando la energía cinética del fotoelectrón es pequeña, los fenómenos de dispersión múltiple predominan sobre la dispersión simple.
+A
+B
+Simple
+Múltiple
+A
+B
+C
+A
+B
+C
+C
+
+=== Diapositiva 43 ===
+43
+Modulación de la absorción de rayos X
+Regiones del espectro de absorción 
+EDGE
+PRE-PICO (pre-edge)
+Transiciones prohibidas (ej. 1s3d) al primer nivel energético desocupado
+Depende de:
+Transferencia de carga desde ligandos.
+Estado de espín
+Simetría
+UMBRAL (Edge)
+Con el pre-edge, da idea de la geometría y la estructura electrónica del átomo absorbente.
+Transiciones dipolares.
+Puede estar hasta 100 eV más allá del umbral.
+XANES 
+El electrón se eyecta al continuo.
+Hasta 40 eV por encima del salto (edge)
+Predominio dispersión múltiple
+EXAFS
+A partir de 40 eV por encima del salto, hasta 1 keV
+Predominio dispersión simple.
+Hasta 100 eV hay contribuciones de dispersión múltiple.
+
+=== Diapositiva 44 ===
+44
+Análisis de los datos
+El procesado consiste en:
+
+Aislar la onda EXAFS
+
+Substracción del pre-edge.
+Definición potencial interno E0.
+Substracción de la absorción atómica.
+Normalización.
+
+Analizar los datos
+
+XDAP
+FEFFIT
+Se requiere un modelo inicial de la estructura,
+Y ajustar los datos considerando las posibles rutas de dispersión. 
+
+=== Diapositiva 45 ===
+45
+Análisis de los datos
+El procesado consiste en:
+
+Aislar la onda EXAFS
+
+Substracción del pre-edge.
+Definición potencial interno E0.
+Substracción de la absorción atómica.
+Normalización.
+
+Transformada de Fourier
+La transformada de Fourier de la función EXAFS es una función de distribución radial.
+Procesado
+
+=== Diapositiva 46 ===
+46
+Análisis de los datos
+Análisis
+
+Se requiere un modelo inicial de la estructura.
+Se ajustan los datos considerando las posibles rutas de dispersión. 
+
+Parámetros para ajustar
+
+DE0	Corrección del potencial interno E0
+
+R		distancia entre absorbente y dispersor
+
+N		Número de coordinación
+
+Ds2	Factor de Debye-Waller  (desorden)
+
+
+
+=== Diapositiva 47 ===
+47
+Modulación de la absorción de rayos X
+En resumen:
+
+El XAS aporta información estructural local, pero de alta resolución, sobre el entorno del átomo absorbente
+
+La posición del umbral depende del estado electrónico del metal 
+La modulación del espectro  de absorción refleja:
+La geometría de las esferas de coordinación del metal
+El desorden de los ligandos.
+Utilidad:
+Se pueden utilizar distintos tipos de muestra:
+En disolución
+Polvo
+Pastillas
+Cristales
+Alta resolución en determinación estructural
+Permite hacer análisis cinéticos de baja resolución temporal
+
+Contras:
+Dificultad de interpretación de los datos
+Los datos están restringidos a un nivel local
+Requiere grandes instalaciones (sincrotón)
