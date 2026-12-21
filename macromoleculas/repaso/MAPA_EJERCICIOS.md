@@ -52,7 +52,7 @@ Fuentes: `examenes/Examen_EMM_Enero2026.pdf`, `examenes/Examen_EMM_Diciembre2019
 | Pregunta | Apartado | Técnica | Tema | Estado |
 |---|---|---|---|---|
 | PFTMK (3,5 p.) | Dato SEC 24,7 kDa / SDS 12,4 kDa → homodímero | Control de calidad | **T2** | ✅ pregunta entera en el T2 (EX-1) |
-| | 1) ITC en modo cinético: técnica y fundamento | Interacciones | **T10** | ✅ en el T2; repaso en su tema |
+| | 1) ITC de unión: técnica y fundamento | Interacciones | **T10** | ✅ en el T2; repaso en su tema |
 | | 2) Interpretar y consistencia con K<sub>M</sub> y k<sub>cat</sub> | Interacciones | **T10** | ✅ en el T2; repaso en su tema |
 | | ¹H-¹³C HMQC de I11 e I198 con dTMP y dGMP | RMN | **T7** | ✅ en el T2; repaso en su tema |
 | | 3) Dinámica molecular: RMSD de proteína, cadena principal y ligando | Dinámica | **T8** | ✅ en el T2; repaso en su tema |

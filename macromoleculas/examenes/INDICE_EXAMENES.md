@@ -66,7 +66,7 @@ Más copias de estos mismos exámenes: `acidos_nucleicos/VIOQUE_4.pdf` (protimos
 - **Timidilato quinasa de *P. falciparum* (PFTMK)** (3,5 puntos):
   - SEC (24,7 kDa) frente a SDS-PAGE (12,4 kDa);
   - Km y kcat de dTMP y dGMP;
-  - **ITC en modo cinético** (velocidad frente a [S]:[E], sigmoide);
+  - **ITC de unión** (isoterma kcal/mol frente a relación molar): dTMP n ≈ 1 por monómero (2 por dímero), dGMP n ≈ 0,5 (1 por dímero, «medio sitio»); ambas exotérmicas;
   - **¹H-¹³C HMQC de metilos de Ile** (I11, I198) con dTMP o dGMP;
   - **dinámica molecular** (RMSD de la proteína y del ligando);
   - un parámetro adicional que se pueda sacar de la trayectoria.
@@ -89,7 +89,7 @@ Recopilación anónima con respuestas (errores en `CORRECCIONES.md`). Además de
 - 10) **factores B** con un cofactor Zn²⁺, R = 0,202 y Ramachandran;
 - 11) **EMSA** para medir la afinidad proteína–ADN;
 - 12) PTR1: **dinámica** (RMSD, RMSF, Rg) + **SPR** + cribado por **STD**;
-- 13) SLR1 con GID1/GA: **SEC** de construcciones + **ITC**;
+- 13) SLR1 con GID1/GA: **SEC** de construcciones (se unen H327, A172 y M28-A112; E104 no) + **ITC** (unión exotérmica que compensa una dilución endotérmica);
 - 14) péptidos de colágeno: **CD a 225 nm frente a T** (triple hélice → cadenas sueltas), factores B de GPO frente a POG, **DSC**.
 
 ## Recuento por técnica (preguntas con figura o donde la técnica es la respuesta)

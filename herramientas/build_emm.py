@@ -33,10 +33,10 @@ table {{ border-collapse: collapse; width: 100%; margin: 8pt 0; font-size: 8.8pt
 tr {{ page-break-inside: avoid; }}
 th {{ background: #f4ede3; color: #000; text-align: left; }}
 th, td {{ border: 1px solid #dccbb2; padding: 3pt 6pt; vertical-align: top; }}
-blockquote {{ margin: 8pt 0 12pt; padding: 4pt 12pt; border-left: 3pt solid {LINE}; background: #faf6f0; }}
+blockquote {{ margin: 6pt 0 10pt; padding: 0; }}
 .fig {{ text-align: center; margin: 8pt 0; page-break-inside: avoid; }}
 .fig img {{ max-width: 100%; }}
-.enun {{ background: #f4f1ec; border-radius: 3pt; padding: 5pt 10pt; margin: 6pt 0; }}
+.enun {{ margin: 6pt 0 8pt; }}
 .newpage {{ page-break-before: always; }}
 ul, ol {{ margin: 4pt 0; padding-left: 20pt; }}
 li {{ margin: 2pt 0; }}

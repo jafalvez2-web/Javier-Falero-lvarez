@@ -750,7 +750,8 @@ Es la pregunta 1 del examen de Enero 2026 **tal cual**, con sus tres apartados. 
 **1.1.** Describa la estructura de la proteína: si es o no un oligómero, número de dominios por monómero, en qué clase de la clasificación estructural caerían sus dominios estructurales, etc.; y comente la figura en relación con los experimentos que luego se muestran (ver 1.2). **(0,5 puntos)**
 </div>
 
-[[IMG img/emm01/ex_ene26_11.jpg 100%]]
+[[IMG img/emm01/ex_ene26_2hau.jpg 78%]]
+<p class="cap">Figura del apartado 1.1: estructura de la apotransferrina humana (PDB 2HAU), tomada del original.</p>
 
 <div class="enun" markdown="1">
 **1.2.** En su estudio, comienzan analizando el efecto de **4 agentes surfactantes** diferentes —bromuros de Hexadecil-trimetilamonio (CTAB), dodecil-trimetilamonio (DTAB), tetradecil-trimetilamonio (TTAB) y, también, SDS— sobre la proteína, haciendo valoraciones, como lo que se muestra parcialmente (Flu = fluorescencia) debajo de este texto.
@@ -758,7 +759,11 @@ Es la pregunta 1 del examen de Enero 2026 **tal cual**, con sus tres apartados. 
 Explique brevemente el fundamento de las dos técnicas empleadas **(0,5 puntos)**. Luego, interprete y razone los resultados, teniendo en cuenta que CMC es la concentración a partir de la cual un detergente comienza a formar micelas. **(1 punto)**
 </div>
 
-[[IMG img/emm01/ex_ene26_12.jpg 85%]]
+[[IMG img/emm01/ex_ene26_cd.jpg 55%]]
+<p class="cap">(a) Espectros de CD de la apo-hTF con concentraciones crecientes de CTAB (figura original).</p>
+
+[[IMG img/emm01/ex_ene26_fluo.jpg 100%]]
+<p class="cap">(b) y (e) Fluorescencia de Trp, redibujadas del examen (valores aproximados).</p>
 
 <div class="enun" markdown="1">
 **1.3.** Dibuje un esquema que explique en detalle la interpretación que usted ha hecho de los resultados, explicando lo que sucede durante las valoraciones de los detergentes **(0,5 puntos)**, y haga un pie de figura al mismo que sea realmente informativo y ayude a interpretarlo **(0,5 puntos)**.
@@ -906,23 +911,32 @@ Es el centro activo de una proteína **α** (todo hélices). Hay **dos iones met
 
 ##### EX-6 · Péptidos de colágeno (ejercicio 14 de VIOQUE_3, pregunta completa)
 
-Es una pregunta de examen fotografiada (VIOQUE_3.pdf, p. 14). El apartado b es del Tema 1 (colágeno, apartado 10.3). El a es de **CD** (Tema 3), el c de **factores B** de rayos X (Tema 6) y el d de **DSC** (Tema 9); te los resuelvo aquí también, con lo justo de cada técnica.
-
-[[IMG img/emm01/ex_colageno.jpg 100%]]
+Es una pregunta de examen que solo tenemos en foto (VIOQUE_3.pdf, p. 14), así que las gráficas son **esquemas aproximados** y algunas palabras del enunciado estaban borrosas. El apartado b es del Tema 1 (colágeno, apartado 10.3). El a es de **CD** (Tema 3), el c de **factores B** de rayos X (Tema 6) y el d de **DSC** (Tema 9); te los resuelvo aquí también, con lo justo de cada técnica.
 
 <div class="enun" markdown="1">
 El colágeno es el componente estructural más importante de la matriz extracelular. Dicha proteína presenta una triple hélice formada por tres cadenas polipeptídicas superenrolladas de largas repeticiones (G-X-Y). El equipo de Li y colaboradores han caracterizado distintos péptidos colágenomiméticos (CMPs) con permutaciones de la secuencia desde el punto de vista estructural.
 
 **a)** El primer análisis se muestra a la derecha. Indique qué técnica se ha utilizado, describa muy brevemente su fundamento, y explique qué información se obtiene, interpretando el resultado de la figura. **(1 punto)**
+</div>
 
+[[IMG img/emm01/ex_col_cd.jpg 55%]]
+<p class="cap">Figura del apartado a, en esquema aproximado: la foto del examen no se lee bien. Señal de CD a 225 nm frente a la temperatura para los distintos péptidos.</p>
+
+<div class="enun" markdown="1">
 **b)** ¿Qué aminoácidos aparecen en las repeticiones de la figura? **(0,5 puntos)**
 
 **c)** Posteriormente analizan estructuras de distintos colágenos procedentes de la base de datos PDB, obteniendo los resultados de la figura a la izquierda. Explique brevemente cómo se obtuvieron las estructuras y qué indican los gráficos. **(1 punto)**
-
-**d)** En una última comparación entre las distintas construcciones, hicieron el experimento que se muestra —con línea base sustraída— a la derecha. Indique qué técnica se ha utilizado, y qué información se obtiene de ella. **(1 punto)**
-
-*(Transcrito de la foto; algunas palabras están borrosas.)*
 </div>
+
+[[IMG img/emm01/ex_col_b.jpg 65%]]
+<p class="cap">Figura del apartado c, en esquema aproximado (la foto no se lee): factor B por residuo a lo largo de las repeticiones. Las alturas de las barras son inventadas; solo sirve para ver qué tipo de gráfico es.</p>
+
+<div class="enun" markdown="1">
+**d)** En una última comparación entre las distintas construcciones, hicieron el experimento que se muestra —con línea base sustraída— a la derecha. Indique qué técnica se ha utilizado, y qué información se obtiene de ella. **(1 punto)**
+</div>
+
+[[IMG img/emm01/ex_col_dsc.jpg 55%]]
+<p class="cap">Figura del apartado d, en esquema aproximado (la foto no se lee): termogramas de DSC con la línea base restada.</p>
 
 > **Respuesta de 10 (b):** las repeticiones son **Gly-X-Y**, y en la figura aparecen como **GPO** y **POG**: **G = glicina**, **P = prolina** y **O = 4-hidroxiprolina (Hyp)**.
 >
@@ -931,7 +945,7 @@ El colágeno es el componente estructural más importante de la matriz extracelu
 > - La **Hyp** se forma por **hidroxilación postraduccional** de la Pro (necesita **vitamina C**) y su OH **estabiliza** la triple hélice (sobre todo en la posición Y).
 > - GPO y POG son la **misma repetición** con el marco de lectura desplazado (permutaciones de la secuencia, como dice el enunciado).
 
-> **Respuesta (a), CD (Tema 3):** es **dicroísmo circular** seguido a **225 nm** frente a la **temperatura**. La triple hélice de colágeno (hélices de tipo poliprolina II) da una **banda positiva hacia 225 nm**, que desaparece al separarse las cadenas. La curva es una **sigmoide**: arriba, **triple hélice** (círculo superior de la foto); abajo, **cadenas sueltas** (círculo inferior). El **punto medio** es la **Tm** (temperatura a la que la mitad de las triples hélices se han deshecho). Comparando las Tm de los distintos CMP se ve **cuál forma la triple hélice más estable**: la de mayor Tm.
+> **Respuesta (a), CD (Tema 3):** es **dicroísmo circular** seguido a **225 nm** frente a la **temperatura**. La triple hélice de colágeno (hélices de tipo poliprolina II) da una **banda positiva hacia 225 nm**, que desaparece al separarse las cadenas. La curva es una **sigmoide**: arriba, **triple hélice** (parte alta de la curva); abajo, **cadenas sueltas** (parte baja). El **punto medio** es la **Tm** (temperatura a la que la mitad de las triples hélices se han deshecho). Comparando las Tm de los distintos CMP se ve **cuál forma la triple hélice más estable**: la de mayor Tm.
 
 > **Respuesta (c), factores B (Tema 6):** las estructuras del PDB se obtuvieron por **difracción de rayos X** de cristales de los péptidos: el **patrón de difracción** da un **mapa de densidad electrónica** sobre el que se construye el modelo atómico. Las barras son los **factores B** (factores de temperatura) de cada residuo, que miden **cuánto se mueve o qué desordenado está** cada átomo en el cristal: B bajo = rígido y bien definido; B alto = móvil. Lo esperable es que la **Gly** (en el centro de la triple hélice) tenga B **bajo** y que los residuos expuestos y los **extremos** de los péptidos tengan B **más alto**.
 

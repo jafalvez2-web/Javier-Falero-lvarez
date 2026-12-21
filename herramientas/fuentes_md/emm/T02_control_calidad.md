@@ -371,11 +371,9 @@ Se centrifuga la muestra a velocidades enormes (50 000 rpm) y se sigue con un si
 
 # 6.Ejercicios de examen resueltos
 
-Aquí están **todos** los ejercicios de tus documentos que tienen algo del Tema 2, **tal cual salen en el examen** (enunciado copiado y figura original) y **resueltos enteros**, apartado por apartado. Muchos mezclan técnicas de otros temas: de esas te explico lo justo para resolverlas, y las repasaremos con más fondo en su tema.
+Aquí están **todos** los ejercicios de tus documentos que tienen algo del Tema 2, **tal cual salen en el examen** (enunciado copiado y gráficas redibujadas en digital) y **resueltos enteros**, apartado por apartado. Muchos mezclan técnicas de otros temas: de esas te explico lo justo para resolverlas, y las repasaremos con más fondo en su tema.
 
 ##### EX-1 · Timidilato quinasa de *P. falciparum* (PFTMK) · pregunta completa, 3,5 puntos (VIOQUE_5 p. 3 y Comp. p. 16)
-
-[[IMG img/emm02/ex_pftmk.jpg 100%]]
 
 <div class="enun" markdown="1">
 **2.** Un equipo de investigación estadounidense está estudiando la enzima Timidilato Kinasa de *P. falciparum* (PfTMK), esencial para la síntesis de deoxitimidina 5'-di-fosfato (TDP) a partir de deoxitimidina 5'-mono-fosfato (dTMP).
@@ -385,9 +383,19 @@ Según ensayos de cromatografía de exclusión molecular, la enzima tiene una ma
 **1)** Indique de qué técnica se trata y explique brevemente su fundamento.
 
 **2)** Interprete todos los experimentos indicando si estos serían consistentes con los datos previos expuestos.
+</div>
 
+[[IMG img/emm02/ex_pftmk_itc.jpg 88%]]
+<p class="cap">Figura del examen redibujada (valores aproximados). Arriba, potencia frente al tiempo en cada inyección; abajo, calor integrado por inyección frente a la relación molar ligando:PfTMK.</p>
+
+<div class="enun" markdown="1">
 Se registran entonces experimentos ¹H-¹³C HMQC, en presencia de dTMP y dGMP, del cual se muestra detalle. Explique razonadamente los resultados, discutiendo brevemente en relación a los modos de unión de los dos ligandos.
+</div>
 
+[[IMG img/emm02/ex_pftmk_hmqc.jpg 75%]]
+<p class="cap">Detalle del HMQC redibujado (posiciones aproximadas). Negro: con dTMP; rosa: con dGMP; gris: otros picos.</p>
+
+<div class="enun" markdown="1">
 Finalmente, se hace un análisis teórico mediante Dinámica Molecular de la enzima con sustratos unidos, dTMP en naranja, dGMP en azul, cuyos resultados se muestran en la última figura. Los datos en el panel A corresponden a la totalidad de los átomos de la proteína, los del panel B a los átomos de la cadena principal y el panel C a los átomos del deoxinucleótido utilizado en la simulación.
 
 **3)** Explique e interprete los resultados, indicando si son consistentes o no con lo expuesto anteriormente.
@@ -397,7 +405,10 @@ Finalmente, se hace un análisis teórico mediante Dinámica Molecular de la enz
 *(Puntuación máxima: 3,5 puntos)*
 </div>
 
-*(Transcrito de la foto de VIOQUE_5, p. 3. ⚠️ El enunciado pone «dGMT»: es **dGMP**.)*
+[[IMG img/emm02/ex_pftmk_md.jpg 70%]]
+<p class="cap">Dinámica molecular redibujada (forma aproximada): RMSD frente al tiempo. Naranja, dTMP; azul, dGMP.</p>
+
+⚠️ El enunciado pone «dGMT»: es **dGMP**.
 
 **De qué tema es cada parte:** el dato de SEC frente a SDS-PAGE es de este tema y lo necesitas para el apartado 2. La ITC (1 y 2) es del **Tema 10**, el HMQC del **Tema 7** y la dinámica molecular (3 y 4) del **Tema 8**. Te resuelvo **todos** los apartados aquí, explicando lo justo de cada técnica, y en esos temas los repasaremos con más fondo.
 
@@ -408,26 +419,29 @@ Finalmente, se hace un análisis teórico mediante Dinámica Molecular de la enz
 1. **¿Qué mide cada técnica?** La SEC es **nativa**: mide el complejo **plegado y entero**. La SDS-PAGE **desnaturaliza y separa** las subunidades: mide **una cadena**.
 2. **Divide:** 24,7 / 12,4 = **1,99 ≈ 2**.
 3. **¿Iguales o distintas?** Sale **una sola banda** en la SDS → las dos cadenas son **iguales**.
-4. **¿Qué implica para el resto del ejercicio?** Si es un dímero, tiene **dos centros activos**, y eso es lo que permite que un ligando ocupe **uno o los dos** (en el HMQC, dGMP desdobla la señal de I198, y en el paper se concluye que dGMP ocupa **medio sitio**: Tema 7).
+4. **¿Qué implica para el resto del ejercicio?** Si es un dímero, tiene **dos centros activos**, y un ligando puede ocupar **uno o los dos**. Esto es justo lo que distingue al dTMP del dGMP en la ITC.
 
-> **Respuesta de 10 (parte de SEC/SDS):** La SEC separa las proteínas **en estado nativo** según su **radio hidrodinámico**: las de mayor tamaño no entran en los poros de la resina y eluyen antes; con una recta de calibrado (log M frente a Ve) se obtiene una masa aparente de **24,7 kDa** para la enzima plegada. La SDS-PAGE es **desnaturalizante**: el SDS despliega la proteína, separa las subunidades y les da una carga proporcional a su longitud, por lo que la banda de **12,4 kDa** corresponde a **una cadena**. Como 24,7/12,4 ≈ 2 y aparece una única banda, la PfTMK es un **homodímero** en disolución, con dos centros activos potenciales. Esto es consistente con que los ligandos puedan ocupar uno o ambos sitios (asimetría que se ve en el HMQC). Para confirmar la masa sin depender de la forma, haría **SEC-MALS** o **AUC**.
+> **Respuesta de 10 (parte de SEC/SDS):** La SEC separa las proteínas **en estado nativo** según su **radio hidrodinámico**: las de mayor tamaño no entran en los poros de la resina y eluyen antes; con una recta de calibrado (log M frente a Ve) se obtiene una masa aparente de **24,7 kDa** para la enzima plegada. La SDS-PAGE es **desnaturalizante**: el SDS despliega la proteína, separa las subunidades y les da una carga proporcional a su longitud, por lo que la banda de **12,4 kDa** corresponde a **una cadena**. Como 24,7/12,4 ≈ 2 y aparece una única banda, la PfTMK es un **homodímero** en disolución, con **dos centros activos**. Para confirmar la masa sin depender de la forma, haría **SEC-MALS** o **AUC**.
 
 ###### Apartado 1: qué técnica es y su fundamento
 
-**Lo justo de la técnica (Tema 10):** la **calorimetría isotérmica de titulación (ITC)** mide el **calor** que se libera o se absorbe en una reacción a temperatura constante. Se va inyectando un compuesto con una jeringa en una celda con la proteína, y el aparato mide la **potencia** que necesita para mantener la celda a la misma temperatura que una de referencia. Aquí se usa en **modo cinético**: se inyecta **sustrato** sobre la **enzima**, la enzima lo transforma y la reacción desprende calor **mientras dura**. El calor por segundo es proporcional a la **velocidad de la reacción** (v ∝ dQ/dt ÷ ΔH). Cada inyección sube un escalón la señal (arriba), y representando la velocidad frente a la concentración de sustrato (abajo) se obtiene la **curva cinética**, como un Michaelis-Menten pero sin necesidad de un ensayo acoplado.
+**Lo justo de la técnica (Tema 10):** la **calorimetría isotérmica de titulación (ITC)** mide el **calor** que se libera o se absorbe cuando dos moléculas se unen, a temperatura constante. Con una jeringa se va inyectando el **ligando** (aquí dTMP o dGMP) en una celda con la **proteína**, y el aparato mide la **potencia** que necesita para mantener la celda a la misma temperatura que una de referencia. Cada inyección da un **pico** (arriba). Al principio casi todo el ligando inyectado se une y el pico es grande; según se van ocupando los sitios, cada inyección une menos y los picos se hacen pequeños, hasta que solo queda el calor de dilución. El **área** de cada pico, dividida por los moles inyectados, se representa frente a la **relación molar** ligando:proteína (abajo) y sale una **sigmoide**: de su ajuste se obtienen **K<sub>D</sub>** (por la pendiente del tramo central), **n** (la estequiometría: la relación molar en el punto de inflexión) y **ΔH** (la altura del escalón). Con K<sub>D</sub> se calcula **ΔG = RT ln K<sub>D</sub>** y luego **TΔS = ΔH − ΔG**.
 
-> **Respuesta de 10 (1):** Es una **calorimetría isotérmica de titulación (ITC) en modo cinético**. La ITC mide el calor liberado o absorbido en la celda de muestra a temperatura constante, a partir de la potencia que hay que aplicar para mantenerla a la misma temperatura que la celda de referencia. En modo cinético se inyecta el **sustrato** (dTMP o dGMP) sobre la **enzima**, y la potencia térmica es proporcional a la **velocidad de la reacción** catalizada (v = (dQ/dt)/(ΔH·V)). Arriba se ve el termograma (potencia frente a tiempo, con un escalón por inyección) y abajo la **velocidad frente a la relación [sustrato]:[enzima]**, de la que se obtienen K<sub>M</sub>, k<sub>cat</sub> y el tipo de cinética.
+> **Respuesta de 10 (1):** Es una **calorimetría isotérmica de titulación (ITC)**. Se valoran alícuotas del ligando (dTMP o dGMP) sobre la PfTMK en la celda y se mide, a temperatura constante, la potencia necesaria para compensar el calor que se libera o se absorbe en cada inyección (termograma: picos de potencia frente al tiempo). Integrando cada pico y normalizando por los moles inyectados se obtiene la **isoterma de unión** (kcal/mol de inyectante frente a la relación molar ligando:proteína), cuyo ajuste a un modelo de sitios da en un solo experimento la **constante de disociación K<sub>D</sub>**, la **estequiometría n** y la **entalpía de unión ΔH**, y de ellas **ΔG** y **ΔS**.
 
 ###### Apartado 2: interpretar y ver si es consistente
 
 **Cómo se razona:**
 
-1. **Forma de la curva:** con los dos sustratos la velocidad frente a [S] es **sigmoide**, no una hipérbola de Michaelis-Menten. Una sigmoide indica **cooperatividad**: la unión del sustrato a un sitio cambia la del otro.
-2. **¿Cuadra con la SEC/SDS?** Sí: la cooperatividad necesita **más de un sitio** que se «comuniquen», y la enzima es un **homodímero** con dos centros activos.
-3. **¿Cuadra con las constantes previas?** El dTMP tiene **menor K<sub>M</sub>** (22 frente a 30 µM, más afinidad aparente) y **mayor k<sub>cat</sub>** (3,2 frente a 2,7 s⁻¹): es el **mejor sustrato** (mayor k<sub>cat</sub>/K<sub>M</sub>: 0,15 frente a 0,09 µM⁻¹ s⁻¹). Aun así, los dos valores son **parecidos** y sus errores se solapan, así que la enzima usa bien los dos, que es lo que muestran las dos curvas, muy similares.
-4. **Lo que los datos previos no decían:** una K<sub>M</sub> calculada con Michaelis-Menten **supone que no hay cooperatividad**. Si la curva es sigmoide, el valor que corresponde es una **K<sub>0,5</sub>** con un **coeficiente de Hill**; los datos previos están «simplificados».
+1. **Signo:** los picos van **hacia abajo** y la isoterma empieza en valores **negativos**: las dos uniones son **exotérmicas** (ΔH < 0). El escalón del dGMP es más grande (≈ −14 kcal/mol) que el del dTMP (≈ −9 kcal/mol): el dGMP libera **más calor** al unirse.
+2. **Estequiometría (lo más importante):** mira dónde está el **punto de inflexión** en el eje x. Con dTMP está en **≈ 1**: **un dTMP por monómero**, es decir, **dos por dímero** (los dos centros activos ocupados). Con dGMP está en **≈ 0,5**: **un dGMP por dímero**, es decir, **solo uno de los dos centros** se ocupa (unión a **medio sitio**, *half-of-sites*).
+3. **¿Cuadra con la SEC/SDS?** Sí: el **homodímero** tiene dos sitios; con n ≈ 1 por monómero los llena los dos y con n ≈ 0,5 solo uno. Que un ligando en un centro impida la unión en el otro indica **comunicación entre las subunidades** (asimetría inducida).
+4. **¿Cuadra con las constantes cinéticas previas?** Las K<sub>M</sub> (22 y 30 µM) y las k<sub>cat</sub> (3,2 y 2,7 s⁻¹) son **parecidas**: la enzima usa bien **los dos sustratos**, dTMP algo mejor (mayor k<sub>cat</sub>/K<sub>M</sub>: 0,15 frente a 0,09 µM⁻¹ s⁻¹), y en la ITC **los dos se unen**. Las dos pendientes centrales son parecidas, así que las afinidades son del mismo orden. Pero ojo: **K<sub>M</sub> no es K<sub>D</sub>** (es una constante cinética), y los datos previos no decían nada de **cuántos sitios** se ocupan; eso es lo nuevo que aporta la ITC.
+5. **Cuidado con ΔH:** que el dGMP desprenda más calor **no significa** que se una más fuerte: la afinidad la da **ΔG (K<sub>D</sub>)**. Un ΔH más negativo con un ΔG parecido significa un **TΔS más desfavorable** (compensación entalpía-entropía).
 
-> **Respuesta de 10 (2):** Con dTMP y con dGMP, la velocidad frente a la relación [S]:[E] es **sigmoide**, lo que indica una cinética **cooperativa**: la unión del sustrato en un centro activo modifica la del otro. Es consistente con que la PfTMK sea un **homodímero** (24,7/12,4 ≈ 2 por SEC y SDS-PAGE), con dos centros activos. Las dos curvas son parecidas, lo que cuadra con que la enzima use ambos sustratos con eficiencia similar: dTMP algo mejor (K<sub>M</sub> menor, 22 frente a 30 µM, y k<sub>cat</sub> mayor, 3,2 frente a 2,7 s⁻¹, es decir, mayor k<sub>cat</sub>/K<sub>M</sub>). Sin embargo, las K<sub>M</sub> previas se obtuvieron suponiendo cinética de Michaelis-Menten. Con una curva sigmoide habría que ajustar un modelo cooperativo (K<sub>0,5</sub> y coeficiente de Hill), así que los datos son compatibles en orden de magnitud pero la ITC aporta un mecanismo más complejo.
+> **Respuesta de 10 (2):** Los dos ligandos se unen a la PfTMK de forma **exotérmica** (picos hacia abajo e isotermas negativas), con ΔH ≈ −9 kcal/mol para dTMP y ≈ −14 kcal/mol para dGMP. La diferencia principal está en la **estequiometría**: el punto de inflexión del dTMP está en una relación molar ≈ 1 (**un dTMP por monómero, dos por dímero**), mientras que el del dGMP está en ≈ 0,5 (**un dGMP por dímero**): el dGMP ocupa **solo uno de los dos centros activos** (unión a «medio sitio»), lo que implica que su unión en una subunidad impide o modifica la unión en la otra. Es **consistente** con la SEC y la SDS-PAGE, que muestran un **homodímero** (24,7/12,4 ≈ 2) con dos centros activos. También es compatible con los datos cinéticos previos: los dos nucleótidos son sustratos con K<sub>M</sub> y k<sub>cat</sub> parecidos (dTMP algo más eficiente), y en la ITC ambos se unen con afinidades del mismo orden. Sin embargo, la K<sub>M</sub> no es una constante de disociación, y los datos previos no informaban del número de sitios ocupados, que es lo que revela la ITC. El ΔH más negativo del dGMP no indica mayor afinidad (la da ΔG): con una K<sub>D</sub> parecida implica una contribución entrópica más desfavorable.
+
+⚠️ Los valores son lecturas aproximadas de la figura del examen. El resultado de un dGMP por dímero coincide con el paper original (Chen *et al.*, *Biochemistry* 2020).
 
 ###### HMQC: modos de unión de los dos ligandos
 
@@ -435,12 +449,13 @@ Finalmente, se hace un análisis teórico mediante Dinámica Molecular de la enz
 
 **Cómo se razona:**
 
-1. **I11 e I198 dan picos en posiciones distintas** con dTMP y con dGMP: su entorno **no es igual** con un ligando que con el otro, así que los dos se unen **de forma distinta**.
-2. **Con dGMP, la señal de I198 se desdobla** (aparecen dos picos donde con dTMP hay uno). En un homodímero simétrico cada Ile da **un solo pico**, porque las dos copias tienen el mismo entorno. Si se desdobla, las dos subunidades **ya no son iguales**: **asimetría**, como pasaría si el dGMP ocupa **un solo centro activo** del dímero (**medio sitio**) y el otro queda vacío o distinto.
+1. **Compara cada pareja negro/rosa.** La **I11** está casi en el mismo sitio con dTMP y con dGMP: su entorno apenas cambia (está lejos del sitio o se ve igual afectada por los dos).
+2. La **I198** se desplaza **bastante más** con dGMP que con dTMP: su entorno es **distinto** según qué nucleótido esté unido, así que los dos ligandos **no se unen igual**.
+3. **Relaciónalo con la ITC:** el dGMP solo ocupa **un centro del dímero**; un modo de unión distinto, que cambia el entorno de residuos como I198, es coherente con esa unión **asimétrica**.
 
-> **Respuesta de 10 (HMQC):** El ¹H-¹³C HMQC de los metilos de Ile muestra un pico por cada metilo, cuyo desplazamiento químico depende de su entorno. Las señales de **I11 e I198** aparecen en posiciones **diferentes** con dTMP y con dGMP, lo que indica que los dos nucleótidos producen **entornos (modos de unión o conformaciones) distintos** en la enzima. Además, con **dGMP la señal de I198 se desdobla**: las dos subunidades del dímero dejan de ser equivalentes, lo que sugiere una unión **asimétrica**, con el dGMP ocupando un solo centro activo (unión a «medio sitio»), mientras que el dTMP da una única señal compatible con una unión **simétrica** a ambos sitios. Es coherente con el homodímero de la SEC/SDS-PAGE y con la cooperatividad de la ITC.
+> **Respuesta de 10 (HMQC):** El ¹H-¹³C HMQC de los metilos de Ile da un pico por cada metilo, cuyo desplazamiento químico depende de su entorno. Con dTMP (negro) y con dGMP (rosa), la mayoría de los picos coinciden o se mueven poco, como el de **I11**, cuyo entorno es casi igual con los dos ligandos. En cambio, la señal de **I198** aparece en una posición claramente **diferente** con dGMP: el entorno de este residuo depende del nucleótido unido, lo que indica que dTMP y dGMP tienen **modos de unión (o conformaciones del complejo) distintos**. Es coherente con la ITC, donde el dTMP ocupa los dos centros del dímero y el dGMP solo uno (unión asimétrica a «medio sitio»), y con el homodímero de la SEC/SDS-PAGE. Para confirmarlo, buscaría si con dGMP alguna señal aparece **duplicada** (una por subunidad ocupada y otra por la vacía).
 
-⚠️ Lo de «medio sitio» es la conclusión del paper (Chen *et al.*, *Biochemistry* 2020); en la foto se ve el desdoblamiento de I198, pero no se puede leer con detalle.
+⚠️ En la figura del examen no se ve con claridad un desdoblamiento de los picos; la lectura de posiciones es aproximada.
 
 ###### Apartado 3: dinámica molecular
 
@@ -448,9 +463,9 @@ Finalmente, se hace un análisis teórico mediante Dinámica Molecular de la enz
 
 **Cómo se razona:** en los paneles A (toda la proteína) y B (cadena principal), el RMSD con **dGMP (azul)** es **más alto y fluctúa más** que con **dTMP (naranja)**. En el panel C (el ligando), el dGMP también se mueve más dentro del sitio.
 
-> **Respuesta de 10 (3):** Se representa el **RMSD** frente al tiempo de simulación respecto a la estructura inicial: (A) todos los átomos de la proteína, (B) la cadena principal y (C) el nucleótido. Con **dTMP** el RMSD alcanza una meseta **baja y estable**: el complejo es estable y el ligando permanece bien acomodado en el sitio. Con **dGMP** los valores son **mayores y más fluctuantes**, tanto en la proteína como en el ligando: el complejo es **menos estable** y el ligando más móvil. Es **consistente** con los datos previos: el dTMP es el mejor sustrato (menor K<sub>M</sub>, mayor k<sub>cat</sub>), y el dGMP se une de forma distinta y asimétrica (HMQC), probablemente con un ajuste peor en el centro activo.
+> **Respuesta de 10 (3):** Se representa el **RMSD** frente al tiempo de simulación respecto a la estructura inicial: (A) todos los átomos de la proteína, (B) la cadena principal y (C) el nucleótido. Con **dTMP** el RMSD alcanza una meseta **baja y estable**: el complejo es estable y el ligando permanece bien acomodado en el sitio. Con **dGMP** los valores son **mayores y más fluctuantes**, tanto en la proteína como en el ligando: el complejo es **menos estable** y el ligando más móvil. Es **consistente** con los datos previos: el dTMP es el mejor sustrato (menor K<sub>M</sub>, mayor k<sub>cat</sub>), y el dGMP se une de forma distinta y asimétrica, a un solo centro del dímero (ITC y HMQC), probablemente con un ajuste peor en el centro activo.
 
-⚠️ La foto es poco nítida: la lectura de qué curva está más alta en cada panel es aproximada (en el panel A la etiqueta «dGMP» está sobre la curva más alta).
+⚠️ La foto del examen es poco nítida: la forma de las curvas redibujadas es aproximada (en el panel A la etiqueta «dGMP» está sobre la curva más alta).
 
 ###### Apartado 4: otro parámetro de la trayectoria
 
@@ -460,8 +475,6 @@ Finalmente, se hace un análisis teórico mediante Dinámica Molecular de la enz
 
 ##### EX-2 · Diciembre 2019, pregunta 2 completa · Dominio N-terminal α/β de una proteína de membrana · 3 puntos
 
-[[IMG img/emm02/ex_dic19_2.jpg 100%]]
-
 <div class="enun" markdown="1">
 **2.** Un grupo de científicos holandeses quiere estudiar la **oligomerización** de proteína de **40 kDa** que contiene un dominio N-terminal α/β seguido de **dos hélices de transmembrana separadas por 17 residuos** y, finalmente, un segmento C-terminal intrínsecamente desordenado que, según algunos autores, interacciona con el dominio C-terminal. Atendiendo a análisis previos de mutagénesis dirigida, en los que las mutaciones que afectan a la oligomerización se encuentran en el dominio N-terminal, deciden hacer una construcción del mismo eliminando por deleción génica el resto del gen.
 
@@ -470,9 +483,19 @@ Hacen entonces un análisis de estabilidad mediante midiendo la fluorescencia de
 **K = (Y<sub>F</sub> − Y) / (Y − Y<sub>UF</sub>)**
 
 Donde Y<sub>F</sub> es la fluorescencia de la forma plegada cuyo valor asumen el extrapolado a 280 K e Y<sub>UF</sub> sería la correspondiente a la forma desplegada, asignándosele un valor extrapolado a 380 K.
+</div>
 
+[[IMG img/emm02/ex_dic19_fluo.jpg 62%]]
+<p class="cap">Fluorescencia a 345 nm frente a la temperatura, redibujada del examen (valores aproximados).</p>
+
+<div class="enun" markdown="1">
 Hacen entonces un análisis mediante calorimetría diferencial de barrido (**DSC**), con el resultado de la derecha.
+</div>
 
+[[IMG img/emm02/ex_dic19_dsc.jpg 62%]]
+<p class="cap">DSC redibujada del examen (valores aproximados).</p>
+
+<div class="enun" markdown="1">
 Cuando miden la disolución de la proteína por dispersión dinámica de luz (**DLS**) tras los experimentos anteriores, el diámetro promedio de las partículas es superior a **1 µm**.
 
 Explique, de forma breve y razonada, a qué se debe la aparente discrepancia de los resultados obtenidos mediante las dos técnicas, indicando si alguno(s) de los distintos valores de T<sub>m</sub> sería correcto.
@@ -480,7 +503,7 @@ Explique, de forma breve y razonada, a qué se debe la aparente discrepancia de 
 *(Puntuación máxima: 3,0 puntos)*
 </div>
 
-*(Copiado del examen. ⚠️ Dice que el segmento C-terminal «interacciona con el dominio C-terminal»; por el contexto debería ser el **N-terminal**.)*
+⚠️ El enunciado dice que el segmento C-terminal «interacciona con el dominio C-terminal»; por el contexto debería ser el **N-terminal**.
 
 **De qué tema es cada parte:** la clave es el **DLS** y la **agregación**, de este tema. La fluorescencia y la DSC las veremos a fondo en los **Temas 3 y 9**, pero con lo que sabes ya se resuelve **entera**.
 
@@ -499,21 +522,29 @@ Explique, de forma breve y razonada, a qué se debe la aparente discrepancia de 
 
 ##### EX-3 · SLR1 y OsGID1/GA (grupo de Katoh) · ejercicio 13 de VIOQUE_3, pregunta completa (pp. 13–14)
 
-[[IMG img/emm02/ex_slr1.jpg 100%]]
-
 <div class="enun" markdown="1">
 Durante la última década se ha avanzado en el conocimiento de las rutas de señalización mediadas por giberelina (GA), en las que están implicado su receptor (**OsGD1**), la proteína DELLA (**SLR1**, inhibidor de OsGD1:GA) y la proteína tipo F-box **GID2**. El equipo de Katoh ha estudiado mediante cromatografía de exclusión molecular (SEC) diversos complejos OsGD1/GA/SLR1 utilizando **diversas construcciones** de las proteínas fusionadas a etiquetas de tiorredoxina (Trx), entre ellas diversas **especies de SLR1 truncadas**.
 
 **i.** Explique muy brevemente el fundamento de la técnica e interprete las gráficas. **(1 puntos)**
 
 **ii.** ¿Qué experimento bioquímico usaría de control para este experimento? **(0.5 puntos)**
+</div>
 
+[[IMG img/emm02/ex_slr1_sec.jpg 80%]]
+<p class="cap">Cromatogramas de SEC redibujados del examen (volúmenes aproximados). Arriba, las flechas de los patrones.</p>
+
+<div class="enun" markdown="1">
 **iii.** Tras analizar los resultados, dicho equipo decide profundizar en la interacción OsGD1:SLR1(M28-A112). Para ello realizan el experimento que se muestra debajo. Explique lo más brevemente posible el fundamento de la técnica utilizada y lo que pueda deducir de los resultados de la gráfica. **(1 punto)**
+</div>
 
+[[IMG img/emm02/ex_slr1_itc.jpg 62%]]
+<p class="cap">Termogramas de ITC redibujados del examen (forma aproximada).</p>
+
+<div class="enun" markdown="1">
 **iv.** ¿Hay algún dato que se pueda obtener con la técnica pero que le es imposible deducir en esta representación? Razone la respuesta indicando qué datos necesita conocer. **(0.5 puntos)**
 </div>
 
-*(Transcrito de la foto de VIOQUE_3, p. 13. «OsGD1» es como lo escribe el enunciado; la proteína se llama OsGID1.)*
+«OsGD1» es como lo escribe el enunciado; la proteína se llama **OsGID1**.
 
 **De qué tema es cada parte:** i y ii son de este tema (SEC). iii y iv son de **ITC** (Tema 10): te los resuelvo también aquí con lo justo de la técnica.
 
@@ -524,11 +555,15 @@ Durante la última década se ha avanzado en el conocimiento de las rutas de se�
 **Cómo se razona:**
 
 1. **¿Qué buscas?** Si dos proteínas se unen, el complejo es **más grande** que cada una, así que **sale antes** (pico desplazado a **menor Ve**). Si no se unen, la mezcla da los dos picos de siempre, en su sitio.
-2. **Compara cada pareja:** en las mezclas con GID1/GA aparece un pico **a menor volumen** que el de la SLR1 sola y que el de GID1 solo (los compañeros lo marcan con números a mano). Eso indica que **se forma el complejo**.
-3. **¿Hasta dónde se puede recortar la SLR1?** El desplazamiento se mantiene incluso con la construcción **más corta, M28-A112**. Así que **la región de unión a GID1 está entre los residuos 28 y 112**, el extremo N-terminal de SLR1, donde están los motivos **DELLA y TVHYNP**. ⚠️ Lo de los motivos no está en el enunciado; es del paper (Sato *et al.*, grupo de Katoh). Precisamente por eso los autores eligen M28-A112 para la ITC del apartado iii.
+2. **Compara cada pareja**, fijándote en dónde sale el pico de **GID1** (≈ 13,6 mL en la primera fila) y el de cada SLR1 sola:
+   - **M1-H327** (sola ≈ 11,7 mL): en la mezcla el pico principal sale a ≈ 11,6 mL y **el de GID1 casi desaparece** → GID1 está **dentro del complejo**: **se une**.
+   - **M1-A172** (sola ≈ 12,9 mL): en la mezcla el pico se adelanta a ≈ 12,5 mL → **se une**.
+   - **M1-E104** (sola ≈ 14,2 mL): en la mezcla el pico sigue en ≈ 14,2 mL, **sin desplazarse**, y GID1 sigue libre → **no se une**.
+   - **M28-A112** (sola ≈ 14,8 mL): en la mezcla sale un pico a ≈ 13,5 mL, **antes** que las dos proteínas solas → **se une**.
+3. **¿Qué región hace falta?** M28-A112 se une y le faltan los 27 primeros residuos: **el extremo 1–27 no hace falta**. M1-E104 **no** se une y solo le faltan, respecto a A112, los residuos **105–112**: **esa zona es imprescindible**. Así, **la región mínima de unión a GID1 está entre los residuos 28 y 112**, en el extremo N-terminal de SLR1 (donde están los motivos **DELLA y TVHYNP**; ⚠️ lo de los motivos no está en el enunciado, es del paper de Sato *et al.*, grupo de Katoh). Por eso los autores eligen **M28-A112** para la ITC del apartado iii.
 4. **Un detalle fino que da nota:** la región N-terminal de las DELLA es **intrínsecamente desordenada**. Una IDP tiene un radio hidrodinámico **mayor** que una globular de la misma masa, así que **sale antes de lo que le tocaría** y la SEC **sobrestima su masa**. Por eso aquí la SEC sirve para ver **si** hay complejo (comparando los Ve), pero no para calcular su masa ni su estequiometría con el calibrado.
 
-> **Respuesta de 10 (i):** La SEC separa las moléculas en estado **nativo** según su **radio hidrodinámico**: las grandes no penetran en los poros de la resina y eluyen a **menor volumen**. Si dos proteínas forman un complejo estable, este eluye **antes** que cada componente por separado. En las gráficas, las mezclas de Trx-GID1 + GA con las distintas construcciones de Trx-SLR1 dan un pico a **menor volumen de elución** que las proteínas aisladas, lo que indica que se forma el complejo **GID1/GA/SLR1**. La unión se mantiene incluso con la construcción más corta, **SLR1(M28-A112)**, así que **la región N-terminal 28–112 basta para unirse a GID1:GA**. Como esa región es probablemente **desordenada**, su Ve no refleja bien su masa (la SEC la sobrestimaría), así que la técnica se usa aquí de forma **cualitativa** (se une / no se une), no para calcular masas.
+> **Respuesta de 10 (i):** La SEC separa las moléculas en estado **nativo** según su **radio hidrodinámico**: las grandes no penetran en los poros de la resina y eluyen a **menor volumen**. Si dos proteínas forman un complejo estable, este eluye **antes** que cada componente por separado y el pico de la proteína libre disminuye. Con **M1-H327, M1-A172 y M28-A112**, la mezcla con Trx-GID1 + GA da un pico a **menor volumen de elución** que las proteínas aisladas (o desaparece el pico de GID1 libre): se forma el complejo **GID1/GA/SLR1**. Con **M1-E104** el pico no se desplaza y GID1 sigue libre: **no hay unión**. Por tanto, el extremo 1–27 es prescindible y los residuos **105–112 son necesarios**: la región **28–112** del N-terminal de SLR1 es la que basta para unirse a GID1:GA (por eso se usa después en la ITC). Como esa región es probablemente **desordenada**, su Ve no refleja bien su masa (la SEC la sobrestimaría), así que aquí la técnica se usa de forma **cualitativa** (se une / no se une), no para calcular masas.
 
 > **Respuesta de 10 (ii):** Controles necesarios:
 >
@@ -538,14 +573,22 @@ Durante la última década se ha avanzado en el conocimiento de las rutas de se�
 
 ###### Apartado iii: la ITC
 
-**Lo justo de la técnica (Tema 10):** la **calorimetría isotérmica de titulación (ITC)** inyecta poco a poco un ligando sobre la proteína y mide el **calor** de cada inyección. Si se unen, cada inyección da un **pico** (hacia abajo si es **exotérmico**, desprende calor). Al principio casi todo lo inyectado se une y los picos son grandes; según la proteína se va **saturando**, queda menos sitio libre y los picos **se hacen más pequeños**, hasta que solo queda el **calor de dilución** (el calor de mezclar el ligando con el tampón, que no tiene nada que ver con la unión).
+**Lo justo de la técnica (Tema 10):** la **calorimetría isotérmica de titulación (ITC)** inyecta poco a poco un compuesto sobre otro y mide el **calor** de cada inyección. En cada pico se suman dos calores: el de la **unión** (si la hay) y el de **dilución**, que aparece siempre al mezclar lo inyectado con el tampón de la celda y no tiene nada que ver con la unión. Por eso se hace un **control** inyectando sobre tampón solo: ese es el calor de dilución, que luego se resta.
 
-**Cómo leer la figura:** hay dos trazas de potencia (µcal/s) frente al tiempo:
+**Cómo leer la figura:** hay dos trazas de potencia (µcal/s) frente al tiempo, y la flecha **EXO** apunta **hacia abajo** (exotérmico abajo):
 
-- **«SLR1: buffer»** (arriba): inyectar SLR1(M28-A112) **sobre tampón solo**. Salen picos **pequeños e iguales**: es el **control del calor de dilución**.
-- **«SLR1: buffer + OsGID1/GA»** (abajo): inyectar SLR1 sobre GID1 con GA. Los picos son **grandes y exotérmicos** al principio y **disminuyen** hasta igualarse a los del control.
+- **«SLR1: tampón»** (arriba): SLR1(M28-A112) inyectada **sobre tampón solo**. Salen picos **hacia arriba**, todos **iguales**: el calor de dilución de esta proteína es **endotérmico** (absorbe calor).
+- **«SLR1: tampón + OsGID1/GA»** (abajo): SLR1 inyectada sobre GID1 con GA. En las **primeras** inyecciones **casi no hay picos**; después van **creciendo** hasta igualarse con los del control.
 
-> **Respuesta de 10 (iii):** Es una **calorimetría isotérmica de titulación (ITC)**: se inyecta SLR1(M28-A112) sobre OsGID1/GA en la celda y se mide, a temperatura constante, la potencia necesaria para compensar el **calor liberado o absorbido en cada inyección**. La traza superior (SLR1 sobre tampón) es el **control**: picos pequeños y constantes debidos al **calor de dilución**. Con OsGID1/GA los picos son **exotérmicos** y **decrecen** a medida que la proteína se satura, hasta igualarse con los del control. Se deduce que SLR1(M28-A112) **se une directamente a OsGID1:GA** con una reacción **exotérmica** (ΔH < 0) y **saturable** (número de sitios finito), lo que confirma lo visto por SEC.
+**Cómo se razona:**
+
+1. **¿Por qué al principio casi no hay pico?** Porque la SLR1 inyectada **se une** a GID1:GA, y esa unión **desprende calor** (exotérmica, hacia abajo). Ese calor **compensa** el calor de dilución, que va hacia arriba, y la suma queda cerca de cero.
+2. **¿Por qué los picos crecen?** Según se **ocupa** GID1, cada inyección encuentra menos sitios libres: se une menos, hay menos calor de unión que compense y el pico se acerca al de dilución.
+3. **¿Y al final?** Cuando GID1 está **saturada**, ya no hay unión y los picos son **iguales a los del control**: solo queda la dilución.
+
+> **Respuesta de 10 (iii):** Es una **calorimetría isotérmica de titulación (ITC)**: se inyecta SLR1(M28-A112) sobre la celda y se mide, a temperatura constante, la potencia necesaria para compensar el **calor liberado o absorbido en cada inyección**. La traza superior (SLR1 sobre tampón) es el **control del calor de dilución**: picos **endotérmicos** (hacia arriba, con la flecha EXO hacia abajo) y constantes. Sobre OsGID1/GA, las primeras inyecciones dan picos **casi nulos**, que van **creciendo** hasta igualarse con los del control. Se explica porque la **unión** de SLR1 a OsGID1:GA es **exotérmica** (ΔH < 0) y su calor compensa el de dilución; a medida que OsGID1 se **satura**, se une menos ligando por inyección y solo queda el calor de dilución. Se deduce que SLR1(M28-A112) **se une directamente a OsGID1:GA** de forma **exotérmica y saturable**, lo que confirma la SEC.
+
+⚠️ La forma de los picos está redibujada de una foto poco nítida; lo seguro es que el control tiene picos constantes y que con GID1/GA los primeros picos son mucho menores que los últimos.
 
 ###### Apartado iv: lo que la ITC puede dar pero no se ve aquí
 
@@ -553,20 +596,23 @@ Durante la última década se ha avanzado en el conocimiento de las rutas de se�
 
 ⚠️ **Sobre la respuesta de los compañeros** (VIOQUE_3 p. 14):
 
-- En **i** dicen que el volumen de elución es el mismo en todos los casos «excepto en el de M28-A112». No cuadra con la figura ni con el propio enunciado: si las demás no se unieran, no tendría sentido que el grupo estudie después **precisamente** la M28-A112 como la región de interacción. Lo coherente es que **todas** las construcciones forman complejo y que M28-A112 es la **mínima** que lo mantiene.
+- En **i** dicen que el volumen de elución es el mismo en todos los casos «excepto en el de M28-A112». No es así: también se desplazan (o desaparece el pico de GID1 libre) con **M1-H327 y M1-A172**; la que **no** se une es **M1-E104**. Y ese resultado es justo el que da información: dice que los residuos 105–112 son necesarios.
 - Dicen que la Trx «no afecta en nada en la elución». Afecta, porque **suma masa y tamaño**; lo que hay que demostrar con un control es que **no se une** a GID1.
 - En **ii** proponen un **Western blot** «para comprobar que cada eluyente corresponde a los tamaños correctos». Es un control flojo: si usas un anticuerpo anti-Trx, **reconoce las dos proteínas** (las dos llevan Trx) y no te dice que se unan entre ellas. Los controles importantes son **Trx sola** y **sin GA**.
-- En **iii** dicen que la ITC «pasa de exotérmica a endotérmica al saturarse». ❌ Al saturarse **ya no hay unión**: los picos pequeños que quedan son el **calor de dilución**, que se resta como línea base (lo vemos en el Tema 10).
+- En **iii** dicen que la ITC «pasa de exotérmica a endotérmica al saturarse». Lo que **se ve** es cierto (al principio la señal neta es casi nula o algo exotérmica y al final los picos son endotérmicos), pero la explicación no: la **unión** es exotérmica siempre; lo que cambia es **cuánta unión hay** en cada inyección. Al saturarse **ya no hay unión** y solo queda el **calor de dilución**, que aquí es endotérmico y se resta como línea base.
 
 ##### EX-4 · Enero 2025, pregunta 2 completa · CDK2 y el inhibidor covalente NU6300 · 3,5 puntos
-
-[[IMG img/emm02/ex_cdk2.jpg 100%]]
 
 <div class="enun" markdown="1">
 **2** En un trabajo de varios equipos (DOI: j.chembiol.2015.07.018) se ha estudiado de la inhibición por una serie de compuestos de la quinasa dependiente de ciclinas 2 (**CDK2**). El primer compuesto testado, conteniendo un grupo sulfona presentaba *in vitro* una K<sub>i</sub> de 2 µM, pero resultó ser ineficaz *in vivo*.
 
 Buscando compuestos similares encontraron un derivado vinil-sulfona (NU6300) que, según datos de espectrometría de masas, se unía covalentemente a la proteína. Para comprobar este hallazgo hicieron los experimentos de la primera figura, con NU6300 y con NU6310, también inhibidor de CDK2. En el panel B se hizo lo mismo con distintas concentraciones de los dos compuestos. Los datos en negro son ajustes teóricos a las curvas.
+</div>
 
+[[IMG img/emm02/ex_cdk2_spr.jpg 80%]]
+<p class="cap">SPR redibujado del examen (valores aproximados). A: respuesta normalizada con distintos tiempos de contacto. B: distintas concentraciones de inhibidor; en negro, los ajustes.</p>
+
+<div class="enun" markdown="1">
 **2.1** Explique brevemente en qué consiste la técnica que están utilizando, para qué, qué se puede observar y qué parámetros se pueden deducir de las curvas. **(0,75 puntos)**
 
 **2.2** Comente los resultados de la gráfica, explicando de forma razonada si son o no consistentes con lo deducido de los datos de espectrometría de masas. **(0,75 puntos)**
@@ -578,9 +624,8 @@ Buscando compuestos similares encontraron un derivado vinil-sulfona (NU6300) que
 **2.5** ¿Hay otra técnica por la que se pueda estudiar la interacción? Coméntela en dos o tres líneas. **(0,5 puntos)**
 </div>
 
-*(Enunciado copiado de los recortes del examen que hay en el documento de compañeros, Comp. p. 3–5.)*
-
-[[IMG img/emm02/ex_cdk2_rx.jpg 95%]]
+[[IMG img/emm02/ex_cdk2_estructura.jpg 90%]]
+<p class="cap">Figura del apartado 2.3 (imagen estereoscópica del complejo CDK2/NU6300 con su mapa de densidad electrónica), tomada del original del paper.</p>
 
 **De qué tema es cada parte:** la **espectrometría de masas** del 2.2 es de este tema. El **SPR** (2.1 y 2.2) y el **STD** (2.4) son del **Tema 10** y los **rayos X** (2.3) del **Tema 6**: te los resuelvo todos aquí con lo justo de cada técnica.
 
