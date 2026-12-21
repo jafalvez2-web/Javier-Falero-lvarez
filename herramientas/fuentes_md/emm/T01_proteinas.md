@@ -434,8 +434,6 @@ Dos hélices unidas por un giro corto (T1 p. 26). Aparece en proteínas que **un
 - **greca:** el lazo largo lleva la hebra 4 al lado de la 1;
 - **jelly roll:** los lazos se anidan unos dentro de otros. Las hebras 1-8-3-6 forman una lámina y las 5-4-7-2 la otra.
 
-<div class="newpage"></div>
-
 # 6.Clasificación de las estructuras
 
 ## 6.1 Dominios
@@ -1106,6 +1104,120 @@ Una proteína de 50 aminoácidos casi sin hélices ni láminas es estable a 90 �
 Una proteína de membrana tiene un único tramo de 21 residuos seguidos muy hidrofóbicos. ¿Qué estructura secundaria forma en la membrana? ¿Por qué no podría ser una sola hebra β?
 </div>
 
+#### Tipo F · Gráficas de papers reales (las de los apuntes de compañeros)
+
+Son las **16 figuras del Tema 1** de los apuntes de tu compañera (*Gráficas analizadas*), agrupadas por paper y redibujadas en digital. ⚠️ **Casi ninguna está en las diapositivas del profesor**: solo las de Wimley y White (T1 p. 8) y las de GXXXG (T1 p. 29). Las demás no son materia segura de examen, pero se leen igual que las del examen y sirven para practicar. Donde los apuntes tienen un error, el ⚠️ está en la solución.
+
+##### F1 · La paradoja de la cisteína (figuras 1 y 2 de los apuntes)
+
+<div class="enun" markdown="1">
+**Paneles A y B:** Marino, S. M. y Gladyshev, V. N. (2010) «Cysteine function governs its conservation and degeneration and restricts its utilization on protein surfaces». *J. Mol. Biol.* 404, 902–916. **Panel C:** curva típica de valoración de un tiol (⚠️ en los apuntes no se dice de qué paper sale).
+</div>
+
+[[IMG img/emm01/pf_cys.jpg 100%]]
+<p class="cap">(A) % de cada átomo que queda enterrado en las proteínas; (B) carga parcial de cada átomo; (C) ε a 240 nm frente al pH para tres tioles con distinto pK<sub>a</sub>. Valores aproximados, leídos de las figuras.</p>
+
+<div class="enun" markdown="1">
+1. Según el panel A, ¿qué residuo es el **más enterrado**? ¿Qué esperarías por ello de su carácter?
+2. ¿Dónde está la **paradoja** al mirar el panel B?
+3. ¿Qué especie absorbe a 240 nm en el panel C? Lee el pK<sub>a</sub> de cada curva y calcula **qué fracción está como R–S⁻ a pH 7** en la de pK<sub>a</sub> 6 y en la de pK<sub>a</sub> 8,5.
+4. ¿Para qué le sirve a una enzima bajar el pK<sub>a</sub> de una Cys de su centro activo?
+</div>
+
+##### F2 · Hidrofobicidad medida en una membrana: Wimley y White (figuras 3, 4 y 5)
+
+<div class="enun" markdown="1">
+**Wimley, W. C. y White, S. H. (1996) «Experimentally determined hydrophobicity scale for proteins at membrane interfaces». *Nat. Struct. Biol.* 3, 842–848.** (Diapositiva T1 p. 8.) Se mide la energía libre de transferencia (ΔG) de péptidos pequeños entre **vesículas de POPC** y agua.
+</div>
+
+[[IMG img/emm01/pf_ww.jpg 100%]]
+<p class="cap">(A) Péptidos Ac-Trp-Leu<sub>m</sub>: ΔG frente a la longitud; (B) escala de interfase de cada residuo; (C) interfase frente a octanol. Valores de las tablas de Wimley y White (en (C), ⚠️ los de octanol son de su escala de 1996 y pueden variar unas centésimas).</p>
+
+<div class="enun" markdown="1">
+1. ¿Qué significa un ΔG (bicapa → agua) **positivo**? ¿Y uno negativo?
+2. Con la recta del panel A, ¿cuánto aporta **cada Leu**? ¿Qué ΔG esperas para AcWL<sub>8</sub> (m + 1 = 9)?
+3. En el panel B, ¿por qué el **Trp** es el que más prefiere la membrana y los **cargados** los que menos?
+4. En el panel C, ¿qué te dice que la pendiente sea **≈ 0,5** y no 1? ¿Por qué el **enlace peptídico** se sale tanto de la recta?
+</div>
+
+##### F3 · GXXXG y AXXXA (figuras 6, 7 y 8)
+
+<div class="enun" markdown="1">
+**Kleiger, G., Grothe, R., Mallick, P. y Eisenberg, D. (2002) «GXXXG and AXXXA: common α-helical interaction motifs in proteins, particularly in extremophiles». *Biochemistry* 41, 5990–5997.** (Diapositiva T1 p. 29.) En el resumen dan que el motivo GXXXG aparece en las hélices un **41 ± 9 %** más de lo esperado por azar, y el AXXXA, un **30 ± 3 %** más.
+</div>
+
+[[IMG img/emm01/pf_gxxxg.jpg 100%]]
+<p class="cap">(A) Enriquecimiento de las parejas Z–Z según los residuos que hay entre ellas; (B) distancia entre los ejes de dos hélices que se empaquetan; (C) enriquecimiento de AXXXA por genoma (⚠️ esquema: las barras no son los valores reales).</p>
+
+<div class="enun" markdown="1">
+1. ¿Por qué el máximo está en **ZX₃Z** y no en ZX₂Z o ZX₄Z?
+2. ¿Qué hace el GXXXG con la distancia entre las dos hélices, y por qué el AXXXA no hace tanto?
+3. ¿Qué relación encuentran entre AXXXA y los organismos **termófilos**?
+</div>
+
+##### F4 · Metaloproteasas y zinc: el «interruptor de cisteína» y el TIMP (figura 9)
+
+<div class="enun" markdown="1">
+Estructuras del PDB de la **metaloproteasa de matriz 3** (MMP-3, estromelisina-1): **1SLM** (proenzima, con su propéptido) y **1UEA** (dominio catalítico unido a su inhibidor **TIMP-1**). Los renders están hechos aquí con las coordenadas del PDB, y las distancias se han medido en esos archivos.
+</div>
+
+[[IMG img/emm01/r_mmp_pro.jpg 49%]] [[IMG img/emm01/r_mmp_pro_zoom.jpg 49%]]
+<p class="cap">1SLM: proMMP-3 completa (propéptido en amarillo) y su centro activo. Distancias al Zn<sup>2+</sup>: tres N de His a 1,8–1,9 Å y el S de la Cys75 a 2,2 Å.</p>
+
+[[IMG img/emm01/r_mmp_timp.jpg 49%]] [[IMG img/emm01/r_mmp_timp_zoom.jpg 49%]]
+<p class="cap">1UEA: MMP-3 (rojo) con TIMP-1 (azul) y su centro activo. Distancias al Zn<sup>2+</sup>: tres N de His a 2,0–2,3 Å, el N del NH₂ terminal de la Cys1 del TIMP a 2,2 Å y el O de su C=O a 2,1 Å.</p>
+
+<div class="enun" markdown="1">
+1. ¿Qué tres residuos sujetan siempre el Zn<sup>2+</sup> catalítico? ¿Qué cuarto ligando necesita la enzima para trabajar?
+2. ¿Por qué la proenzima (1SLM) está **inactiva**? ¿Por qué se llama «interruptor de cisteína»?
+3. Los apuntes dicen que el TIMP «bloquea el acceso del sustrato **sin unirse directamente al zinc**». ¿Es verdad, según 1UEA?
+</div>
+
+##### F5 · Los aminoácidos como vectores (figuras 10, 11 y 12)
+
+<div class="enun" markdown="1">
+⚠️ En los apuntes no se dice de qué paper sale y no está en las diapositivas. La idea: cada aminoácido se representa como un **vector** cuyas coordenadas son propiedades fisicoquímicas suyas. Una secuencia se convierte en un **recorrido** que suma los vectores uno tras otro, y así se comparan secuencias de distintas especies. Abajo hay un ejemplo de cómo se construye, con hidropatía y volumen (no es la figura original).
+</div>
+
+[[IMG img/emm01/pf_vect.jpg 88%]]
+<p class="cap">(A) Cada aminoácido como vector (hidropatía de Kyte–Doolittle, volumen); (B) suma acumulada de la hidropatía a lo largo de una secuencia de ejemplo.</p>
+
+<div class="enun" markdown="1">
+1. En el panel A, ¿dónde caen los aminoácidos hidrofóbicos y dónde los cargados?
+2. Si dos especies tienen recorridos casi iguales para la misma proteína, ¿qué te dice?
+</div>
+
+##### F6 · Oligoglicina: de hélice α a hélice de poliglicina (figuras 13 y 14)
+
+<div class="enun" markdown="1">
+**Liu, C., Ponder, J. W. y Marshall, G. R. (2014) «Helix stability of oligoglycine, oligoalanine, and oligo-β-alanine dodecamers reflected by hydrogen-bond persistence». *Proteins* 82, 3043–3061.** Dinámica molecular de dodecámeros que empiezan en hélice α. (⚠️ El panel A, de energía frente a ángulo de torsión, es un esquema; los apuntes no dicen de qué paper sale.)
+</div>
+
+[[IMG img/emm01/pf_polygly.jpg 92%]]
+<p class="cap">(A) Energía conformacional frente al ángulo de torsión (esquema); (B) % del tiempo en cada tipo de hélice durante la simulación (forma de las curvas aproximada).</p>
+
+<div class="enun" markdown="1">
+1. En el panel A, ¿qué ángulo es el más probable para cada curva y por qué?
+2. ¿Qué le pasa a la hélice α de la oligoglicina, y en qué se convierte? ¿Por qué con Gly?
+3. ¿Por qué la oligo-β-alanina no se queda en ninguna hélice concreta?
+</div>
+
+##### F7 · Vimentina: estirar un filamento intermedio (figuras 15 y 16)
+
+<div class="enun" markdown="1">
+**Qin, Z., Kreplak, L. y Buehler, M. J. (2009) «Hierarchical structure controls nanomechanical properties of vimentin intermediate filaments». *PLoS ONE* 4, e7294.** Dinámica molecular de un **dímero** (superhélice de dos hélices α) y de un **tetrámero** de vimentina, comparada con experimentos de AFM.
+</div>
+
+[[IMG img/emm01/pf_vim.jpg 92%]]
+<p class="cap">(A) Fuerza frente a deformación de un dímero, con sus tres regímenes; (B) nº de residuos en hélice α y en lámina β al estirar. Forma de las curvas aproximada.</p>
+
+<div class="enun" markdown="1">
+1. Explica qué pasa en la estructura en los regímenes I, II y III.
+2. ¿Por qué aparece **lámina β** al estirar?
+3. Los apuntes hablan de «deformación por **torsión**». ¿Es correcto?
+</div>
+
+
 <div class="newpage"></div>
 
 # 14.Soluciones de los ejercicios propuestos
@@ -1202,4 +1314,49 @@ Una proteína de membrana tiene un único tramo de 21 residuos seguidos muy hidr
 >
 > Una **hebra β sola** dejaría sus C=O y N–H **sin pareja** dentro de la membrana, donde no hay agua con la que formar puentes de H. Eso es muy desfavorable. Por eso las hebras β solo se usan en membrana cuando forman un **barril** cerrado, como las porinas, donde cada hebra se empareja con sus vecinas.
 
-**Recuento del tema:** 6 ejercicios de examen resueltos (Enero 2026 1.1, 2 de 2024, los 2 tests de las diapositivas y el apartado b del colágeno) y 34 ejercicios propuestos (6 de aminoácidos, 16 de estructuras, 3 de descripción, 1 de Ramachandran y 8 preguntas cortas).
+#### Tipo F
+
+> **F1.**
+>
+> 1. La **Cys** es la que tiene los átomos más enterrados (junto con la Met), más que Ala, Thr o Ser. Por eso suele clasificarse como **hidrofóbica**.
+> 2. En el panel B, la **carga parcial** de los átomos de la Cys es casi **igual que la de la Ser**, que es **polar**. Es decir: se entierra como un residuo apolar pero tiene la química de uno polar. Los autores lo explican así: si casi no hay Cys en la superficie no es por hidrofobicidad, sino porque la evolución **las ha quitado de la superficie por ser muy reactivas** (se oxidan y forman disulfuros donde no toca).
+> 3. Absorbe el **tiolato R–S⁻**; el R–SH casi no absorbe a 240 nm. El pK<sub>a</sub> es el **pH del punto medio** de cada curva: 6, 7,5 y 8,5. Con Henderson–Hasselbalch, la fracción de R–S⁻ es 1/(1 + 10<sup>pKa − pH</sup>). Con **pK<sub>a</sub> 6**: 1/(1 + 10<sup>−1</sup>) = **0,91 (91 %)**. Con **pK<sub>a</sub> 8,5**: 1/(1 + 10<sup>1,5</sup>) = **0,031 (3 %)**.
+> 4. Porque la forma **reactiva** (nucleófila) es la **R–S⁻**. Si la enzima baja el pK<sub>a</sub> de su Cys (por ejemplo, con cargas positivas cerca o con el extremo N de una hélice), a pH fisiológico casi toda está como R–S⁻ y es mucho más reactiva. ⚠️ Lo de las cargas cercanas y la hélice no se dijo en clase.
+>
+> **F2.**
+>
+> 1. ΔG (bicapa → agua) **> 0**: sacar el péptido de la membrana y pasarlo al agua **cuesta** energía, así que el péptido **prefiere la membrana**. **< 0**: prefiere el agua.
+> 2. Pendiente ≈ **+0,56 kcal/mol por Leu** (es justo el valor de la Leu en la escala del panel B). Para m + 1 = 9: ΔG ≈ 1,95 + 0,56 × 9 ≈ **7,0 kcal/mol** (extrapolando la recta).
+> 3. La **interfase** (la zona de las cabezas polares) es **anfipática**. El Trp encaja perfecto: su anillo aromático, grande y apolar, se mete entre las cadenas, y su **N–H del indol** forma puentes de H con los fosfatos y el agua de la superficie. Los **cargados** (sobre todo Asp⁻ y Glu⁻) pierden su capa de agua al entrar, lo que les cuesta mucho. ⚠️ Los apuntes dicen «preferencia por la membrana» sin más: es preferencia por la **interfase** de la membrana, no por su centro hidrofóbico.
+> 4. Pendiente ≈ 0,5: la interfase es **la mitad de hidrofóbica** que el octanol. Por eso el octanol **exagera** lo que cuesta llevar un residuo a la superficie de la membrana. El **enlace peptídico** cuesta mucho en octanol (−1,15) y casi nada en la interfase (−0,12), porque en la interfase puede seguir formando **puentes de H** con el agua y con las cabezas polares. Consecuencia: los péptidos se pegan a la interfase y allí forman **hélices** (todos los C=O y N–H emparejados). ⚠️ Los apuntes dicen que «el octanol no revela los resultados correctos». Mejor: el octanol es un buen modelo del **centro** de la bicapa, pero **no de la interfase**.
+>
+> **F3.**
+>
+> 1. La hélice α tiene **3,6 residuos por vuelta**. Dos residuos separados por tres (i e i+4) quedan **en la misma cara** de la hélice, uno encima del otro. Así forman una **superficie plana** de residuos pequeños por la que otra hélice se puede acercar. i+3 y i+5 quedan girados.
+> 2. **GXXXG:** las hélices quedan **mucho más juntas** (distancia entre ejes menor), porque la Gly **no tiene cadena lateral**: los esqueletos se tocan casi directamente y forman incluso puentes de H débiles Cα–H···O=C. **AXXXA:** la Ala tiene un **CH₃**, que ya estorba un poco, así que la distancia se parece a la de cualquier otra pareja de hélices.
+> 3. Los dos motivos están enriquecidos, pero **AXXXA lo está más en termófilos que en mesófilos**: los autores proponen que el empaquetamiento de hélices con AXXXA es un mecanismo de **termoestabilidad**. ⚠️ Los apuntes dicen que «GXXXG se evita en altas temperaturas (más común en mesófilos)». **El paper no dice eso**: dice que AXXXA aumenta **más** en termófilos. La explicación de los apuntes (la Ala da contactos más rígidos) es razonable, pero es una interpretación suya.
+>
+> **F4.**
+>
+> 1. **Tres His** (His201, His205 e His211 en la MMP-3: el motivo **HExxHxxGxxH**). El cuarto ligando, en la enzima activa, es una **molécula de agua**: es la que, activada por el Zn y el Glu del motivo, ataca el enlace peptídico del sustrato.
+> 2. En la proenzima, la **Cys75 del propéptido** pone su **S** como cuarto ligando del Zn (2,2 Å) **en lugar del agua**: el centro activo está ocupado y bloqueado. Al cortar el propéptido (o al modificar esa Cys), el S se suelta, entra el agua y la enzima se **«enciende»**: de ahí lo de **interruptor de cisteína**.
+> 3. **No.** ⚠️ Es un **error** de los apuntes. En 1UEA, el **NH₂ terminal** (2,2 Å) y el **O del C=O** (2,1 Å) de la **Cys1 del TIMP** se unen **directamente al Zn** (quelación bidentada) y **desplazan el agua catalítica**. El resto del TIMP tapa además la hendidura donde entraría el sustrato.
+>
+> **F5.**
+>
+> 1. Con estas dos coordenadas, los **hidrofóbicos** (I, V, L, F) apuntan hacia la **derecha** (hidropatía positiva) y los **cargados** (R, K, D, E) hacia la **izquierda**. Los grandes (W, Y, F) son los vectores más largos.
+> 2. Que la proteína tiene un **patrón de propiedades muy conservado** en la evolución. Aunque cambien residuos concretos, se sustituyen por otros **parecidos**, y se conservan el plegamiento y la función.
+>
+> **F6.**
+>
+> 1. El de **menor energía** (el **mínimo** de cada curva), porque es el más poblado: a menor energía, más probable es la conformación (distribución de Boltzmann).
+> 2. Empieza en **hélice α** y la pierde en pocos ns. Pasa a la **hélice 3₁ de poliglicina (PGII)**, una hélice extendida parecida a la PPII. La **Gly**, sin cadena lateral, es **muy flexible**: la hélice α no le compensa la pérdida de entropía, y en agua la forma extendida, que forma puentes de H con el disolvente, es más estable.
+> 3. La **β-alanina** tiene **un CH₂ más en el esqueleto**: cambian los ángulos y los puentes de H posibles. Compiten varias estructuras y **ninguna domina**. ⚠️ Los apuntes nombran «stacking y hélice 2₈»; esas formas no se dieron en clase.
+>
+> **F7.**
+>
+> 1. **I:** la fuerza sube **lineal**: se estiran los puentes de H de las hélices, que se comportan como un muelle (elástico). **II:** **meseta**: los puentes de H **se rompen** y las hélices **se desenrollan** con poca fuerza extra. **III:** la fuerza vuelve a **subir** mucho: ya no queda hélice que desenrollar y se estira la cadena extendida (y las láminas β formadas).
+> 2. Al desenrollarse, las cadenas quedan **extendidas y paralelas**, una al lado de la otra. Forman **puentes de H entre cadenas**: lámina β. Es la **transición α → β**, que ya se había visto en experimentos con filamentos estirados. En el **tetrámero** la caída de hélice es más gradual y aguanta más fuerza.
+> 3. **No.** ⚠️ Es **tracción** (estirar, *tensile*), no torsión.
+
+**Recuento del tema:** 6 ejercicios de examen resueltos (Enero 2026 1.1, 2 de 2024, los 2 tests de las diapositivas y el apartado b del colágeno) y 34 ejercicios propuestos (6 de aminoácidos, 16 de estructuras, 3 de descripción, 1 de Ramachandran y 8 preguntas cortas), más 7 ejercicios tipo F con las 16 gráficas de papers de los apuntes de compañeros.

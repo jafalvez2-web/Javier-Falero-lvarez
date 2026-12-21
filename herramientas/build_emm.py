@@ -49,13 +49,17 @@ table.imgs img {{ width: 100%; }} table.imgs .lbl {{ font-weight: bold; color: {
 """
 
 
-def _html(src, base, scales):
+def _html(src, base, scales, moves=()):
     h = build2.md_to_html(open(src, encoding='utf-8').read(), base)
     h = h.replace(build2.CSS, CSS, 1)
     # fuentes en local (fonts/), para no depender de la red al imprimir
     h = re.sub(r'<link rel="stylesheet" href="https://fonts.googleapis.com[^>]*>', '<link rel="stylesheet" href="fonts/fonts.css">', h)
-    # el pie de figura va DENTRO del bloque de la figura: nunca se separa de su imagen
-    h = re.sub(r'(<div class="fig">(?:(?!</div>).)*?)</div>\s*(<p class="cap">.*?</p>)', r'\1\2</div>', h, flags=re.S)
+    h = _figblocks(h)
+    # un título de ejercicio (h4-h6) justo antes de una figura va dentro del bloque: no se queda solo al final de la página
+    h = re.sub(r'(<h([456])[^>]*>(?:(?!<h\d|<p|<div|</h).)*</h\2>)\s*<div class="fig">', lambda m: '<div class="fig">' + m.group(1).replace('<h' + m.group(2), '<h' + m.group(2) + ' style="text-align:left"', 1), h, flags=re.S)
+    # figuras demasiado grandes para el hueco: se pasan detrás del párrafo siguiente (el texto rellena la página)
+    for k in sorted(moves, reverse=True):
+        h = _move_after_next(h, k)
     # cada <img> lleva su número; si el ajuste automático la encoge, se le cambia el ancho
     k = [-1]
     def num(m):
@@ -67,6 +71,68 @@ def _html(src, base, scales):
         return t
     h = re.sub(r'<img [^>]*>', num, h)
     return h, k[0] + 1
+
+
+def _figblocks(h):
+    """Une en un solo bloque de figura (que no se parte entre páginas): las imágenes en línea de párrafos seguidos
+    (en filas, si sus anchos suman ≤ 100 %), o la imagen de un div.fig, más su pie de figura si va justo detrás."""
+    WID = re.compile(r'width:(\d+(?:\.\d+)?)%')
+    parts = re.split(r'(\n\s*\n|\n(?=<p|<div))', h)
+    out, i = [], 0
+    def only_spans(x):
+        x = x.strip()
+        return x.startswith('<p><span class="fig"') and x.endswith('</span></p>') and '</p>' not in x[:-4]
+    while i < len(parts):
+        x = parts[i]
+        if only_spans(x):
+            spans = []
+            while i < len(parts) and (only_spans(parts[i]) or not parts[i].strip()):
+                spans += re.findall(r'<span class="fig".*?</span>', parts[i], re.S); i += 1
+            rows, cur, w = [], [], 0.0
+            for sp in spans:
+                ww = float(WID.search(sp).group(1))
+                if cur and w + ww > 100.5:
+                    rows.append(cur); cur, w = [], 0.0
+                cur.append(sp); w += ww
+            rows.append(cur)
+            blk = '<div class="fig">' + ''.join('<div>' + ' '.join(r) + '</div>' for r in rows)
+            j = i
+            while j < len(parts) and not parts[j].strip():
+                j += 1
+            if j < len(parts) and parts[j].strip().startswith('<p class="cap">'):
+                blk += parts[j].strip(); i = j + 1
+            out.append('\n\n' + blk + '</div>\n\n'); continue
+        xs = x.strip()
+        if xs.startswith('<div class="fig"><img') and xs.endswith('</div>'):
+            j = i + 1
+            while j < len(parts) and not parts[j].strip():
+                j += 1
+            if j < len(parts) and parts[j].strip().startswith('<p class="cap">'):
+                out.append('\n\n' + xs[:-6] + parts[j].strip() + '</div>\n\n'); i = j + 1; continue
+        out.append(x); i += 1
+    return ''.join(out)
+
+
+def _move_after_next(h, k):
+    imgs = [m.start() for m in re.finditer(r'<img ', h)]
+    if k >= len(imgs):
+        return h
+    i = imgs[k]
+    st = h.rfind('<div class="fig">', 0, i)
+    if st < 0 or -1 < h.find('</div>\n\n', st) < i:
+        return h
+    en = h.find('</div>\n\n', i)
+    if en < 0:
+        return h
+    en += len('</div>')
+    # la imagen k tiene que ser la primera del bloque (si no, ya se movió con la anterior)
+    if h.count('<img ', st, i) != 0:
+        return h
+    m = re.match(r'\s*(<(p|ul|ol)>.*?</\2>)', h[en:], re.S)
+    if not m or '<img' in m.group(1) or 'class="cap"' in m.group(1):
+        return h
+    blk = h[st:en]
+    return h[:st] + m.group(1) + '\n' + blk + h[en + m.end():]
 
 
 def _print(html_path, tmp):
@@ -109,6 +175,8 @@ def _gaps(doc, nimg):
         s = (gap - above - cap_h - 18) / need
         if 0.6 <= s < 1:
             out[k] = s
+        elif s < 0.6 and gap > 150:
+            out[k] = 'move'
     return out
 
 
@@ -116,17 +184,20 @@ def main(src, pdf):
     base = os.path.splitext(os.path.basename(src))[0]
     html = os.path.join(build2.O, 'emm_' + base + '.html')
     tmp = pdf + '.tmp.pdf'
-    scales = {}
+    scales, moves = {}, set()
     for it in range(6):  # ajuste automático: encoger la figura que deja una página a medias
-        h, nimg = _html(src, base, scales)
+        h, nimg = _html(src, base, scales, moves)
         open(html, 'w', encoding='utf-8').write(h)
         _print(html, tmp)
         doc = pymupdf.open(tmp)
         new = _gaps(doc, nimg)
-        if not new:
+        if not new or it == 5:
             break
         for k, s in new.items():
-            scales[k] = scales.get(k, 1) * s
+            if s == 'move':
+                moves.add(k)
+            else:
+                scales[k] = scales.get(k, 1) * s
         doc.close()
     col = tuple(int(LINE[i:i + 2], 16) / 255 for i in (1, 3, 5))
     for i, page in enumerate(doc):
@@ -138,7 +209,7 @@ def main(src, pdf):
     os.makedirs(os.path.dirname(os.path.abspath(pdf)), exist_ok=True)
     doc.save(pdf, garbage=3, deflate=True)
     os.remove(tmp)
-    print(pdf, doc.page_count, 'páginas;', len(scales), 'figuras encogidas para no dejar páginas a medias')
+    print(pdf, doc.page_count, 'páginas;', len(scales), 'figuras encogidas y', len(moves), 'movidas para no dejar páginas a medias')
 
 
 if __name__ == '__main__':
