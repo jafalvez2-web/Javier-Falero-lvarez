@@ -1,0 +1,128 @@
+=== Página 1 ===
+PREGUNTAS-1o-CONVOCATORIA-2024.pdf
+ mariadelmonte
+ Estructura de Macromoléculas
+ 2º Grado en Bioquímica
+ Facultad de Biología
+ Universidad de Sevilla
+ Accede al documento original
+ Reservados todos los derechos.
+No se permite la explotación económica ni la transformación de esta obra. Queda permitida la impresión en su totalidad.
+=== Página 2 ===
+a64b0469ff35958ef4ab887a898bd50bdfbbe91a-10671807
+ PREGUNTAS EXAMEN
+ 1. RELAJACIÓN SPIN-SPIN Y SPIN RED
+ La relajación es el proceso mediante el cual se restaura el equilibrio, mediada por la
+ interacción entre el sistema de espín y el ambiente. El espín sube al estado B y
+ posteriormente se relaja al estado alfa liberando la radiación. Dos tipos:
+ - Spin-spin (Transversal T2): disminuye con el tiempo ya que pierde coherencia.
+ Esta va a ser capaz de detectar la falta de homogeneidad del campo magnético,
+ interacción de spines con el ambiente (otros spines, orbitales…)
+ La rotación de las moléculas durante el experimento de RMN induce
+ heterogeneidades en el B0 que siente cada átomo, causando que núcleos
+ equivalentes no experimenten el mismo campo local (B1). Si el movimiento es
+ lento provoca una pérdida de coherencia la magnetización neta en el plano XY se
+ acaba anulando. Si el movimiento es rápido, los efectos se promedian y los
+ vectores no se anulan. La relajación transversal, es la pérdida de coherencia (en
+ un primer momento todos apuntan a un sentido, pero luego se va desenfocando).
+ - Spin red (Longitudinal T1): los spines nucleares recuperan su equilibrio térmico
+ con el entorno después de ser excitados.
+ Depende de la rotación molecular, y se hace más rápida cuanto mayor sea el
+ tiempo de correlación del tiempo de difusión de la muestra. (Tiempo de
+ correlación directamente proporcional al tamaño de la molécula).
+ Anchura de las bandas medidas por Fourier.
+ Reservados todos los derechos. No se permite la explotación económica ni la transformación de esta obra. Queda permitida la impresión en su totalidad.
+=== Página 3 ===
+a64b0469ff35958ef4ab887a898bd50bdfbbe91a-10671807
+ 2. DIBUJAR 3 AMINOÁCIDOS:
+ - Con carga
+ - Sin carga
+ Polares:
+ No polares:
+ - Hidrófobo
+ Reservados todos los derechos. No se permite la explotación económica ni la transformación de esta obra. Queda permitida la impresión en su totalidad.
+=== Página 4 ===
+a64b0469ff35958ef4ab887a898bd50bdfbbe91a-10671807
+ 3. Dibuja patrón beta-hélice-beta e indica las restricciones conformacionales y
+ las interacciones que se dan entre ellas.
+ Interacciones:
+ Las interacciones clave en el patrón "beta hoja-beta hélice" incluyen puentes de
+ hidrógeno entre los grupos amida y carbonilo de las hebras beta, así como
+ interacciones hidrofóbicas y posiblemente interacciones electrostáticas que
+ estabilizan la estructura tridimensional de la proteína (Van der Waals). Este patrón
+ es importante para la estabilidad y función de muchas proteínas, incluidas las
+ fibrosas y algunas enzimas.
+ Los enlaces de hidrógeno se forman dentro de una misma cadena polipeptídica
+ (intracatenarios), entre el carbonilo de un enlace peptídico y el amino de otro
+ Restricciones:
+ Láminas β Dan una conformación plana más o menos extendida. Los planos se
+ encuentran rotados entre sí más o menos 180º. Dependiendo de la disposición de
+ las hebras, distinguimos:
+ Reservados todos los derechos. No se permite la explotación económica ni la transformación de esta obra. Queda permitida la impresión en su totalidad.
+=== Página 5 ===
+a64b0469ff35958ef4ab887a898bd50bdfbbe91a-10671807
+ - Paralelas: todas en la misma dirección. Mayor distancia entre los pdh.
+ - Antiparalelas. Más frecuentes. Distancia más corta entre los pdh
+ 1. Distancia y ángulos de los puentes de hidrógeno: Las hebras beta deben estar
+ dispuestas a una distancia adecuada entre sí para permitir la formación de
+ puentes de hidrógeno entre los grupos amida y carboxilo de las cadenas laterales.
+ Además, los ángulos de los enlaces de hidrógeno deben estar en un rango que
+ favorezca la formación y estabilidad de estas interacciones.
+ 2. Longitud y orientación de las hebras beta: Las hebras beta deben tener una
+ longitud y orientación adecuadas para permitir el enrolamiento y formación de la
+ hélice beta. Las interacciones entre las hebras beta pueden ser facilitadas o
+ restringidas por la secuencia de aminoácidos y las características estructurales
+ locales de la proteína.
+ 3. Interacciones no covalentes adicionales: Además de los puentes de hidrógeno,
+ pueden existir interacciones hidrofóbicas, interacciones electrostáticas o
+ interacciones por enlace de metal que también contribuyen a estabilizar la
+ estructura de la hélice beta. Estas interacciones adicionales pueden imponer
+ restricciones específicas sobre cómo las hebras beta se organizan y se pliegan
+ para formar la hélice
+ ALPHA HÉLICE RESIUDOS PEQUES porq solo tenemos interacciones
+ intracatenarias
+ BETA: AA ramificados porque puede formar enlaces intercatenarios (cuanto +
+ grandes + pueden llegar a interacción)
+ 4. Era una frase y había que hablar básicamente del intercambio químico
+ 5. Relación orden de contacto con la velocidad de plegamiento
+ A menor orden de contacto mayor velocidad de plegamiento
+ OC= distancia promedio entre 2 residuos que interactúan entre sí en la secuencia
+ de una proteína.
+ Cuando OC= 1 → Residuos más lejanos
+ Cuando OC= 0 → Residuos más cercanos
+ 6. ¿Por qué los fosfodiésteres de ARN se rompen antes que los de ADN
+ Los enlaces fosfodiéster del ARN son más propensos a la hidrólisis debido a la
+ mayor reactividad proporcionada por el grupo OH de la ribosa.
+ No se cumple Ley de Bragg
+ Los electrones forman ondas y se pueden comportar como la luz, con fenómeno
+ de difracción (depende del ángulo de incidencia, la distancia y la longitud de onda
+ Reservados todos los derechos. No se permite la explotación económica ni la transformación de esta obra. Queda permitida la impresión en su totalidad.
+=== Página 6 ===
+a64b0469ff35958ef4ab887a898bd50bdfbbe91a-10671807
+ → ley de Bragg). No es el mismo fenómeno el disco que bajo una luz cambia de
+ color (difracción) que la luz que atraviesa el prisma que es refracción.
+ PROBLEMAS
+ 7. Cristalografía
+ Mostraba una tabla y había que comentar todos los R que salían (R work:
+ resolución, R merge: simetría…).
+ SIEMPRE BUSCAMOS R PEQUE
+ Preguntaba por qué había residuos (que se mostraban en la tabla) que no
+ podíamos ver en la imagen → dinámica
+ Pedía escribir un pie de foto
+ 8. Microscopía electrónica TEM y SEM y difracción de rayos X. ¿Por qué no sale
+ discreta la línea de giro y sale reflexión?
+ Reservados todos los derechos. No se permite la explotación económica ni la transformación de esta obra. Queda permitida la impresión en su totalidad.
+=== Página 7 ===
+a64b0469ff35958ef4ab887a898bd50bdfbbe91a-10671807
+ Se trata de un diagrama de fibras en el que observamos reflexión por elementos
+ del interior de la doble hélice (interacción bases nitrogenadas).
+ En cristales, por su parte, vemos puntos muy discretos distribuidos regularmente
+ por el diagrama.
+ La distancia de señales es inversa al periodo de difracción de fibra y de cristal.
+ No sale discreta porque es difracción de fibra y no de cristales
+ Con respecto a la microscopía había que poner que se trataba de TEM (la SEM no
+ entra)
+ 9. Calorimetría de barrido → SCD (no ITC)
+ No recuerdo nada más.
+ Reservados todos los derechos. No se permite la explotación económica ni la transformación de esta obra. Queda permitida la impresión en su totalidad.
+=== Página 8 ===

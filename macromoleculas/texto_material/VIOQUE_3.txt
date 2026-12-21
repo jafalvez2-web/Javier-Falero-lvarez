@@ -1,0 +1,389 @@
+=== Página 1 ===
+EJERCICIOS-EXAMENES-ESTRUCTURA-R...
+ Anónimo
+ Estructura de Macromoléculas
+ 2º Grado en Bioquímica
+ Facultad de Biología
+ Universidad de Sevilla
+ Accede al documento original
+ Reservados todos los derechos.
+No se permite la explotación económica ni la transformación de esta obra. Queda permitida la impresión en su totalidad.
+=== Página 2 ===
+a64b0469ff35958ef4ab887a898bd50bdfbbe91a-8784649
+ EJERCICIOS EXAMENES ESTRUCTURA
+ 1.-
+ 1) Nos encontramos con dos HSQC y dos situaciones distintas. Lo primero que debemos tener
+ en cuenta es que en un experimento de RMN 2D la dispersión de las señales es lo que indica el
+ buen plegamiento de la proteína, mientras que señales más anchas y concentradas en el centro
+ revelan estructuras intrínsecamente desorganizadas o desnaturalizadas.
+ En el panel A se observa que cuando el dominio ARID se encuentra libre (sin unión al ADN)
+ aparecen señales dispersas, lo que indica que la proteína se encuentra plegada ya que cada
+ núcleo siente un entorno químico distinto y determinado, sin embargo, también se observan
+ ciertas señales agregadas en posición central, lo que nos quiere decir que la proteína también
+ presenta ciertas zonas con el mismo entorno químico, y por lo tanto se encuentran desplegadas.
+ Es decir, la proteína ARID libre se encuentra plegada, pero a la vez presenta zonas
+ desestructuradas.
+ Al indicar que existe ausencia de NOEs heteronucleares para las amidas de los extremos N y C-
+ terminal, nos está indicando que los extremos C y N terminal se encuentran alejados entre sí (ya
+ que NOE estudia el acoplamiento con los que tiene cerca, sean vecinos o no). Esto permite intuir
+ que son dichos extremos los que corresponde a la zona desestructurada de la proteína.
+ En el espectro azul, es decir, cuando se añade ADN, se observa que las señales amida
+ desaparecen pero que las señales que se encuentran más agregadas permanecen, lo que nos
+ indica que el ADN al interaccionar no afecta a dichas señales, que como se ha comentado son
+ Reservados todos los derechos. No se permite la explotación económica ni la transformación de esta obra. Queda permitida la impresión en su totalidad.
+=== Página 3 ===
+a64b0469ff35958ef4ab887a898bd50bdfbbe91a-8784649
+ las que pertenecen a los extremos N y C terminal, por lo que la unión con el ADN no se produciría
+ por dichos extremos.
+ El panel B nos sirve para corroborar que son los extremos C y N terminal los que se encuentran
+ desordenados porque al quitar dichos extremos (verde) aparecen más señales amidas, dando
+ lugar a una señal más dispersa en ausencia de dichos extremos, lo que corroboraría que son
+ estos extremos los que se presentan desestructurados y la parte central de la proteína plegada.
+ 2) Para confirmar la hipótesis de que la unión del ADN se produce por la parte central de la
+ molécula se podría hacer un espectro N-HSQC con el dominio ARID con los extremos unido al
+ ADN y el dominio ARID sin extremos también unido a ADN, de manera que si las señales de
+ ambos espectros son iguales y solapan nos estaría confirmando nuestra teoría de que la unión
+ se produce por el centro del dominio y no por los extremos.
+ 3) En estos espectros se podría medir la constante de disociación (kd), de manera que a mayor
+ constante de disociación, menor afinidad tendrá la proteína por el ADN.
+ 4) Un experimento alternativo podría ser la calorimetría isotérmica de titulación (ITC), la cual
+ mide el calor absorbido o emitido durante la interacción entre dos moléculas, pudiendo obtener
+ datos como la estequiometría de unión, de la afinidad (1/Ka) y datos termodinámicos (AH, AG,
+ AS).
+ 2.-
+ Se está estudiando una enzima (PfTMK) que tiene una masa molecular de 24,7 kDa, como al
+ hacer la SDS-PAGE (la cual es desnaturalizante y las subunidades se separan) aparece una banda
+ Reservados todos los derechos. No se permite la explotación económica ni la transformación de esta obra. Queda permitida la impresión en su totalidad.
+=== Página 4 ===
+a64b0469ff35958ef4ab887a898bd50bdfbbe91a-8784649
+ equivalente a 12,4 kDa nos está indicando que la enzima está formada por dos subunidades
+ iguales.
+ 1) La primera de las técnicas que se usan en este estudio es la ITC (Calorimetría isotérmica de
+ titulación). La calorimetría isoterma de titulación es una técnica experimental calorimétrica que
+ permite determinar cualitativamente, de manera directa la entalpía de unión a la molécula o de
+ un complejo molecular mediante la medición del calor liberado o absorbido a presión constante
+ durante una reacción diseñada específicamente para la experiencia. La técnica ITC ofrece una
+ medida directa a partir de la estequiometría, de la entalpía de formación y de la constante de
+ unión de los enlaces moleculares de manera que es posible calcular la energía de Gibbs de
+ formación del enlace, representada por AG, y subsiguientemente la entropía del proceso.
+ 2) De las gráficas de ITC se puede obtener la estequiometría, la cual corresponde con el punto
+ medio de la sigmoide. En la gráfica A (donde se une el TMP) se observa que el eje de abscisas es
+ diferente al de la gráfica B (donde se une GMP), donde es el doble. Mirando la estequiometría
+ de enlace de ambas, se observa por tanto que la del TMP es prácticamente el doble que la de
+ GMP, lo que indica que el dTMP se une a las dos subunidades de la proteína y el dGMP solo a
+ uno.
+ Además de la pendiente, de la sigmoide se saca información sobre la constante de afinidad (a
+ mayor pendiente mayor afinidad). La sigmoide en A es más pronunciada que en B por lo que
+ podría decirse en un principio que el dTMP tiene mayor afinidad que el dGMP, coincidiendo esto
+ con los datos expuestos de Km (a mayor Km menor afinidad). También se puede confirmar
+ hallando la variación de entalpía directamente de la gráfica, donde AH = Qf-Qi, de manera que
+ a mayor AH, mayor energía requerirá para la formación del enlace, por lo que será menos afín a
+ la enzima. (Para TMP tiene un AH de 10 y para GMP AH es de 16).
+ En cuanto al espectro H-C HMQC, las señales en rojo corresponden a dGMP y las señales en
+ negro corresponden a dTMP. La proteína PfTMK saturada con dTMP presenta un solo pico para
+ el residuo de isoleucina 198 mientras que la muestra saturada con dGMP presenta una división
+ de picos en este mismo residuo. Esto concuerda con lo que se ha predicho anteriormente en la
+ gráfica de ITC para la estequiometría (recordemos que para dTMP había una estequiometría 1:1
+ y para dGMP 0,5:1), donde presentar una estequiometría 1:1 sugiere que ambos monómeros
+ que forman la proteína (dímero) tendrán la misma conformación, lo cual debe reflejarse en la
+ aparición de un único pico para todos los metilos (eje de abscisas va de 1-0,8 que es el
+ desplazamiento químico del metilo). Sin embargo, la división de estos picos y con ello la
+ estequiometría de 0,5:1 que encontramos para dGMP, nos indica que existen dos
+ conformaciones en esta proteína dimérica (apareciendo dos picos porque tienen distinto
+ desplazamiento químico).
+ 3) RMSD: Es un parámetro que refleja la variación de la posición de los átomos con respecto a
+ un punto de referencia.
+ En las gráficas puede verse que cuando la proteína se encuentra unida a dTMP, RMSD es menor
+ y más constante, lo que quiere decir que cuando la proteína se une a dTMP presenta una menor
+ dinámica que cuando se une a dGMP.
+ Se deduce, por tanto, que cuando se une a dTMP es más estable que cuando se une a dGMP.
+ Esto tiene sentido pues como se ha comentado antes el dTMP se une a ambas subunidades, lo
+ que reduce la movilidad de la proteína. Además, por los datos de afinidad proporcionados, dTMP
+ es más afín, por lo que tiene sentido que le otorgue a la proteína mayor estabilidad que dGMP,
+ el cual solo se une a una sola subunidad y la subunidad que queda libre presentará mayor
+ dinámica haciendo que el valor de RMSD aumente.
+ Reservados todos los derechos. No se permite la explotación económica ni la transformación de esta obra. Queda permitida la impresión en su totalidad.
+=== Página 5 ===
+a64b0469ff35958ef4ab887a898bd50bdfbbe91a-8784649
+ Valores bajos nos indican una mayor rigidez de la proteína, en estas gráficas se observa que los
+ valores de RMSD obtenidos para dTMP son más constantes y bajos que los obtenidos para dGMP
+ (que muestran un comportamiento más variable). Por ello, se puede suponer que la unión con
+ dTMP es mucho más estable que con dGMP, lo que concuerda con lo expuesto anteriormente
+ de que dTMP presentaba mayor afinidad por la proteína.
+ 4) Se podría medir como parámetro adicional el RMSF, el cual muestra información sobre la
+ flexibilidad de cada residuo que conforma la molécula. Valores elevados de dicho parámetro nos
+ indicaría que existen más fluctuaciones, por lo que la molécula presentaría mayor flexibilidad en
+ estos residuos y con ello más inestabilidad y confirmar así si la movilidad es mayor en la
+ subunidad que queda libre cuando se une dGMP.
+ 3.-
+ Se tienen mutantes de una metaloproteína de 16 kDa, donde la función del cofactor está
+ afectada por la unión del ion divalente.
+ Para la proteína silvestre (datos a 2,5 A) se tiene un factor R de 0,27 y la mutante C45S (datos a
+ 1,5 A) un R de 0,22.
+ El factor R es un factor residual que muestra la diferencia entre lo que observamos y lo que
+ calculamos. Cuanto menor sea dicho parámetro mejor será el ajuste del modelo teórico al
+ modelo experimental (valor óptimo inferior a 0,2).
+ 1) Se hace un modelo de la estructura del silvestre a partir del mutante, donde se obtiene que:
+ - El silvestre presenta un tiempo de estabilización de 24 ns con un valor de RMSD de 8 A, el radio
+ de giro aumenta 3 A.
+ -El mutante tiene un tiempo de estabilización de 3 ns y un RMSD de 2,1 A.
+ Reservados todos los derechos. No se permite la explotación económica ni la transformación de esta obra. Queda permitida la impresión en su totalidad.
+=== Página 6 ===
+a64b0469ff35958ef4ab887a898bd50bdfbbe91a-8784649
+ Comparando ambas proteínas, se observa que la proteína silvestre presenta un valor de RMSD
+ mayor que el mutante. Con estos datos obtenemos información acerca de las diferencias entre
+ valores predichos por un modelo y los valores del modelo observado, se puede determinar que
+ la estructura del silvestre se encuentra mucho más desordenada, pues se mueve más con
+ respecto a la estructura de referencia que el mutante. Además, el tiempo que se tarda en
+ estabilizarse también es mucho mayor que el del mutante. A esto se le suma que en el modelo
+ del silvestre el radio de giro aumenta, indicando que la proteína se encuentra más dispersa y
+ por tanto el modelo es más inexacto, además tiene un factor residual mayor. Por todo ello, la
+ proteína más adecuada para continuar es la del mutante.
+ 2) El análisis RMSF nos indica que el mutante presenta unas fluctuaciones de los carbonos alfa
+ muy similares al silvestre menos en el lazo de la proteína donde se presenta la mutación. Este
+ lazo es el sitio de unión remoto del ion divalente que afecta a la función del cofactor.
+ Al producirse la mutación en este lazo, puede provocar que los residuos de este no interaccionen
+ correctamente con el ion dando lugar a que el lazo pierda su estructura terciaria y se despliegue.
+ Esto explicaría el aumento de las fluctuaciones en dicha región. Con el objetivo de comprobar
+ dicha hipótesis, se podría estudiar el radio de giro de la molécula pues, si el lazo se despliega,
+ debería registrarse un aumento de este al existir mayor dispersión.
+ 3) Para la validación utilizaría el estudio sobre la relajación de espín más NOEs heteronucleares,
+ ya que si esa zona de la proteína se encuentra desestructurada como se ha indicado en el
+ apartado anterior, habrá una ausencia de NOEs ya que esto estudia el acoplamiento que existe
+ entre los protones que están cerca.
+ 4.-
+ En las gráficas se muestra la intensidad de fluorescencia. Por alguna razón el experimento está
+ mal hecho, a medida que aumenta la temperatura, la fluorescencia decrece.
+ No vemos cambio debido a la desnaturalización, sino que vemos que la proteína se está
+ agregando. A medida que caliento tengo agregación. Durante la agregación, esos grumos que se
+ Reservados todos los derechos. No se permite la explotación económica ni la transformación de esta obra. Queda permitida la impresión en su totalidad.
+=== Página 7 ===
+a64b0469ff35958ef4ab887a898bd50bdfbbe91a-8784649
+ forman decantan en la cubeta, por lo que pierdo fluorescencia, pero no por desnaturalización
+ sino por agregación.
+ Obtenemos datos de fluorimetría. Vemos con los datos que a proteína que han utilizado agrega.
+ Sin embargo, los autores no ven la sigmoide que se forma y asumen una cosa errónea, asumen
+ que el punto medio es la Tm.
+ En el segundo estudio vemos una curva que corresponde al artefacto con el que se miden estos
+ experimentos, no es una Tm. En la segunda parte la línea base tiene que ser plana o ligeramente
+ ascendente, aquí sin embargo es decreciente (después de la supuesta transición que ocurre),
+ eso es otra causa de la agregación ya que la proteína se está quedando en el fondo de la cubeta.
+ Además, están dando dos Tm cuando nosotros miraríamos el punto medio de estos dos valores.
+ Si que es verdad que parece que hay tipos de fase ya que parece como una sigmoide.
+ 5.-
+ El gráfico muestra un dicroísmo circular. Este tipo de gráficos nos dice el tipo de estructura
+ secundaria que presenta nuestra proteína. Se necesita de la absorción ya que depende de la
+ longitud de onda. Tiene relación con la polarización de la luz: cuando la luz se polariza en un
+ plano, va a tener dos contribuyentes (derecha e izquierda) de igual módulo. Esta incide sobre
+ las moléculas y aquellas con centros quirales desvían la luz. La medida que realizamos con el
+ dicroísmo circular es la elipticidad.
+ Nuestra proteína es ácida porque interacciona con una histona que es básica. Entonces, al ir
+ subiendo el pH podemos ver que se desnaturaliza (aproximadamente a pH 6 toda la proteína
+ está desnaturalizada).
+ Dicroísmo con respecto a la variación en la longitud de onda: podemos ver que la proteína no
+ tiene una estructura secundaria determinada como ya se decía en el enunciado.
+ Gráficos:
+ Reservados todos los derechos. No se permite la explotación económica ni la transformación de esta obra. Queda permitida la impresión en su totalidad.
+=== Página 8 ===
+a64b0469ff35958ef4ab887a898bd50bdfbbe91a-8784649
+ - FRET: nos dice que, a mayor concentración de histona, más intensa es la fluorescencia
+ (además nos dice que la histona interacciona con nuestra proteína). El espectro de
+ emisión de una coincide con el espectro de absorción de la otra y al estar cerca, al
+ excitarse una también excita a la otra.
+ - Segundo gráfico: nos dice que la histona se une mayoritariamente por el dominio C-
+ terminal, pues no hace falta tanta concentración de histona para que se una mucho.
+ - Tercer gráfico: al aumentar la concentración de sal aumenta kd (se hace menos afín a la
+ histona y a la proteína).
+ Un control que podría hacerse para comprobar los requisitos podría ser medir la fluorescencia
+ de cada proteína por separado.
+ Otros posibles métodos:
+ 1. Podemos hacer la técnica de la transferencia por saturación: saturamos nuestra
+ proteína y si la histona se une pues se transmite la saturación. Vemos menos señales en
+ el espectro HSQC.
+ 2. Podemos hacer un HSQC:
+ a. HSQC de la proteína entera.
+ b. HSQC de la proteína entera con la histona.
+ c. HSQC de la proteína mutada (solo C-terminal) con la histona.
+ d. HSQC de la proteína mutada (solo N-terminal) con la histona.
+ e. HSQC de la proteína mutada (dominio globular) con la histona.
+ Así podemos ver cuál es el que más cambia (nos tendría que dar que la proteína entera
+ cambia mucho su espectro con respecto a la proteína solo sin histona, pero después nos
+ debería dar que el segundo que más cambia es el del dominio C-terminal).
+ A mayor afinidad por el dominio, mayor es el desplazamiento químico.
+ 3. ITC: podemos ver la fuerza iónica:
+ a. ITC de la proteína y poca sal: nos debe dar una baja kd (curva abrupta).
+ b. ITC de la proteína y mucha sal: nos debe dar una alta kd.
+ 6.-
+ Reservados todos los derechos. No se permite la explotación económica ni la transformación de esta obra. Queda permitida la impresión en su totalidad.
+=== Página 9 ===
+a64b0469ff35958ef4ab887a898bd50bdfbbe91a-8784649
+ Los fundamentos de este experimento están basados en técnicas de RMN, esta técnica se trata
+ de una técnica espectroscópica que sirve para conocer la estructura de las macromoléculas y su
+ dinámica. Utiliza ondas de radio para afectar a los espines nucleares, excitando la molécula en
+ presencia de un campo magnético y registrar un espectro de resonancia.
+ Este ejercicio sería un caso de interacción entre dos proteínas, la proteína DnaT y la proteína
+ priB. En la primera gráfica se muestra un espectro HSQC protón-nitrógeno en la que
+ dependiendo de en qué lugar aparecen los picos y si esos picos están agrupados o no podremos
+ sacar unas conclusiones u otras. Como las señales se encuentran en la región entre 8,5 y 9,5 y
+ Reservados todos los derechos. No se permite la explotación económica ni la transformación de esta obra. Queda permitida la impresión en su totalidad.
+=== Página 10 ===
+a64b0469ff35958ef4ab887a898bd50bdfbbe91a-8784649
+ están dispersas concluimos que la proteína se encuentra plegada en las distintas condiciones en
+ las que se hace el experimento. A medida que se añade la proteína DnaT se observa que hay
+ señales que cambian de posición, esto se debe a los aminoácidos que se encuentran en interfase
+ de unión y que por tanto intervienen en la interacción entre las dos proteínas.
+ Las señales de la primera gráfica son señales de protones amida de todos los aminoácidos salvo
+ de la prolina ya que ésta nunca aparece.
+ En la segunda gráfica, correspondiente a la gráfica de desplazamiento químico en función del
+ residuo de la proteína priB. Es otro tipo de representación del desplazamiento químico en la que
+ en el eje X se representa los residuos que conforman la proteína priB y en el eje Y se representa
+ el desplazamiento químico que experimenta cada uno de ellos expresado en ppm. La gráfica en
+ forma de los residuos que sufren un desplazamiento químico cuando se produce la interacción
+ principalmente destacan 3 residuos (los tres picos en los que el desplazamiento químico es
+ superior a 0,225 ppm, lo que significa que esos residuos tienen que participar en la interacción
+ entre ambas proteínas).
+ Posteriormente se obtiene un modelo del complejo priB con el péptido DnaT que va del residuo
+ 63 al 87 (proteína sacada de la proteína principal de DnaT). Lo que se representa en la gráfica
+ son las distintas fluctuaciones que sufren los distintos residuos de la proteína DnaT que va del
+ residuo 63 al 87. La región comprendida entre los residuos 67 y 77 son los que interaccionan con
+ la proteína priB, ya que son los que menos fluctuaciones presentan y, por tanto, cuando se
+ produce la interacción son los que menos movilidad tienen (menor RMSF), lo que significa que
+ serán más estables e interaccionarán con el ligando.
+ Un experimento que podría realizarse para validar los resultados podría ser realizar, al igual que
+ en la segunda gráfica, un estudio del desplazamiento químico en función del número de
+ residuos, pero utilizando la proteína DnaT y comprobar que los residuos comprendidos entre el
+ 67 y el 77 son los que mayor desplazamiento químico presentan.
+ 7.-
+ Hago un experimento de fluorimetría. Representamos los datos de fluorimetría, mido la
+ intensidad de fluorescencia. Hago una curva. Hago una medida de dicroísmo circular
+ (estructura secundaria) y obtengo una curva desplazada a la anterior. Para cada curva obtengo
+ una Tm diferente. ¿Qué puede haber pasado?
+ Tener una diferente Tm para cada curva quiere decir que la desnaturalización afecta de forma
+ diferente a la estructura para el triptófano, por lo que hay un intermediario en la reacción.
+ Utilizar diferentes técnicas y obtener diferentes Tm indica que tengo diferentes estados. Si toda
+ mi proteína se desnaturaliza a la vez obtendríamos la misma Tm y solo obtendríamos un estado.
+ En el caso del Cit C cada estado se desnaturaliza por una técnica y es por lo que somos
+ conscientes de que tenemos diferentes estados.
+ Cuando hay una sigmoide la Tm se calcula con el punto medio, sin embargo, cuando hay picos
+ es el pico más alto.
+ Por fluorimetría midiendo el triptófano, cuando la proteína se desnaturaliza la intensidad decae.
+ En el citocromo es al revés. Cuando comienza la desnaturalización del triptófano se separa del
+ grupo hemo y florece, ya que estaba muy oculto y al desplegarse pasa a excitarse más.
+ 8.-
+ Reservados todos los derechos. No se permite la explotación económica ni la transformación de esta obra. Queda permitida la impresión en su totalidad.
+=== Página 11 ===
+a64b0469ff35958ef4ab887a898bd50bdfbbe91a-8784649
+ Se sustituyen dos residuos por alanina y glutamina y se unen a la molécula de agua. ¿Qué
+ ocurre?
+ La constante de disociación disminuía, la Km aumentaba y cuando el pH varía de 6 a 4,5
+ también aumenta la Km.
+ 9.-
+ 5 técnicas: dicroísmo circular, microcalorimetría diferencial de barrido, dispersión de luz
+ ultravioleta, resonancia de plasmón en superficie y calorimetría de titulación isotérmica. Unas
+ moléculas sintéticas macrocíclicas que se unen a lisinas dimetiladas. ¿Cómo varía el dicroísmo
+ según cuánto de la molécula le añades a la proteína?
+ 10.-
+ Explica los parámetros que te daban, el factor térmico de difracción de rayos X que si era el
+ esperado. El de la proteína era 32 a2 el de el metal 31 y el de los ligandos 56 y el de otra cosa
+ 30 y algo. Te pide que compruebes la hipótesis. El ejercicio te daba un modelado y el cofactor
+ que es el Zn 2+. Te da R= 0.202, resolución, interacciona la tirosina con algo. Ramachandram.
+ 11.-
+ Tienes en el laboratorio 3 sustancias y un aparato de electroforesis. ¿Qué harías para mediar
+ la afinidad de una proteína con DNA?
+ Explicar EMSA.
+ Un ensayo de cambio de movilidad electroforética (EMSA) es la separación electroforética de
+ una mezcla de proteína-ADN o proteína-ARN en un gel de poliacrilamida o de agarosa durante
+ un período. La velocidad a la que las diferentes moléculas (y combinaciones de las mismas) se
+ mueven a través del gel está determinada por su tamaño y carga y forma. El carril de control
+ (sonda de ADN sin proteína presente) contendrá una única banda correspondiente al fragmento
+ de ADN o ARN no unido. Sin embargo, asumiendo que la proteína es capaz de unirse al frag-
+ mento, el carril con una proteína que se une contendrá otra banda que representa el complejo
+ más grande y menos móvil de la sonda de ácido nucleico unida a la proteína que está 'desplaza-
+ da' hacia arriba en el gel. (ya que se ha movido más lentamente).
+ 12.-
+ Reservados todos los derechos. No se permite la explotación económica ni la transformación de esta obra. Queda permitida la impresión en su totalidad.
+=== Página 12 ===
+a64b0469ff35958ef4ab887a898bd50bdfbbe91a-8784649
+ a) En estos gráficos se representa la dinámica que presenta tanto la proteína pterina reductasa
+ (PTR1) como los ligandos que se unen a ella, para ello medimos el factor RMSD, que es un
+ parámetro que mide los cambios en la desviación típica de las coordenadas de los residuos de
+ la proteína en función a un valor de referencia (gráficas A y B). En cuanto al gráfico C, podemos
+ observar que medimos la variación de RMSF, un parámetro que mide los cambios en la
+ desviación típica entre los residuos aminoacídicos que conforman la proteína. En cuanto al
+ gráfico D, se mide otro parámetro diferente que es el radio de giro, que es un parámetro definido
+ por la raíz cuadrada del momento de inercia entre la masa.
+ Reservados todos los derechos. No se permite la explotación económica ni la transformación de esta obra. Queda permitida la impresión en su totalidad.
+=== Página 13 ===
+a64b0469ff35958ef4ab887a898bd50bdfbbe91a-8784649
+ En cuanto a la interpretación de las gráficas, esto son interacciones de una proteína con ligandos
+ pequeños, aunque la proteína es una proteína que participa en la síntesis del ADN (síntesis de
+ nucleótidos).
+ b) Para tratar esta enfermedad utilizaría el compuesto (línea negra) ya que es el ligando que
+ menor RMSD presenta y, por lo tanto, la unión de la proteína a este ligando será más estable.
+ Un experimento que podría hacerse para comprobar los valores de afinidad podría ser la
+ resonancia de plasmón de superficie, un fenómeno óptico que permite la detección de cambios
+ en el índice de refracción en las proximidades de la superficie de separación entre un metal y un
+ dieléctrico.
+ c) Para hacer un escrutinio de alto rendimiento mediante RMN podría hacerse una transferencia
+ de saturación diferencial en la que tenemos un ligando (molécula pequeña) y le damos un pulso
+ de radiofrecuencia para saturar las señales de la proteína de modo que, si el ligando está unido,
+ la saturación pasa al ligando. De manera que este experimento te permite que, en el mismo
+ tubo de RMN, se pueda meter un poco de proteína y la mezcla de los ligandos para saber cuáles
+ de ellos interaccionan.
+ 13.-
+ i) La cromatografía de exclusión molecular se basa en la elución de una muestra con la ayuda de
+ un eluyente a través de geles con poros de tamaños decrecientes, separando así las moléculas
+ por su tamaño.
+ Reservados todos los derechos. No se permite la explotación económica ni la transformación de esta obra. Queda permitida la impresión en su totalidad.
+=== Página 14 ===
+a64b0469ff35958ef4ab887a898bd50bdfbbe91a-8784649
+ En las gráficas vemos la elución de las diferentes construcciones truncadas de los inhibidores
+ SLR1 junto con una etiqueta de Trx (que no afecta en nada en la elución) de forma individual y
+ unidas a los complejos OsGD1/GA. Lo que observamos es que en todos los casos el volumen de
+ elución (y el tamaño molecular obtenido a partir del volumen) del inhibidor solo y el inhibidor
+ con el complejo son los mismos (lo que indica que este no se está uniendo) excepto en el caso
+ del Trx-SLR1(M28-A112), lo que nos indica que dicha construcción incluye la secuencia de
+ interacción con la giberelina.
+ ii) Como control podría realizarse un Western Blot para comprobar que cada uno de los
+ eluyentes corresponden a los tamaños correctos de cada una de las proteínas.
+ iii) La gráfica de abajo corresponde a una calorimetría isotérmica de titulación. La calorimetría
+ isotérmica de titulación es una técnica experimental calorimétrica que permite determinar
+ cualitativamente, de manera directa la entalpía de unión a la molécula o de un complejo
+ molecular mediante la medición del calor liberado o absorbido a presión constante durante una
+ reacción diseñada específicamente para la experiencia.
+ Cuando un ligando se una a una proteína, se libera calor (reacción exotérmica). Al principio de
+ la técnica, tenemos muchas moléculas sueltas disponibles para unirse a los ligandos, liberándose
+ energía en forma de calor porque se van a dar muchas reacciones de unión. Pero conforme
+ vamos avanzando en la gráfica, cada vez hay menos moléculas libres para unirse al ligando (se
+ satura), por lo que la reacción deja de ser exotérmica al no haber ya más moléculas que se unan
+ al ligando. En este gráfico podemos observar una reacción que era exotérmica que pasa a ser
+ endotérmica ya que está desfavorecida al estar saturada.
+ iv) Con esta técnica se podría obtener datos como la estequiometría, la constante de disociación
+ y la entropía.
+ 14.-
+ a) Se trata de un estudio de Dicroismo Circular. En este caso estamos midiendo como cambia la
+ polarización de la luz desviada elípticamente a 225 nm con respecto a un aumento en la
+ temperatura. De este gráfico deducimos que la proteína tiene dos estados gracias a que la
+ Reservados todos los derechos. No se permite la explotación económica ni la transformación de esta obra. Queda permitida la impresión en su totalidad.
+=== Página 15 ===
+a64b0469ff35958ef4ab887a898bd50bdfbbe91a-8784649
+ función que obtenemos es una sigmoide. En la zona inicial encontramos la forma de triple hélice
+ de ambos tipos de péptidos y en la zona más baja tenemos el estado de cadena simple. El punto
+ medio de la sigmoide nos indica la temperatura media (50% de proteína disociada).
+ b) Los aminoácidos que aparecen en las repeticiones de la figura son Glicina, prolina e
+ hidroxiprolina.
+ c) En ambos gráficos están estudiando los factores B o factor térmico de los residuos de cada
+ una de las dos proteínas (roja GPO y azul POG). Para realizar este estudio es necesario realizar
+ estudios de cristalografía (difracción de rayos X), por lo que las estructuras se obtuvieron por
+ cristalización. Como sabemos, el factor B nos da idea acerca de la flexibilidad y los movimientos
+ internos de las proteínas.
+ Como observamos en la primera gráfica, ambas proteínas presentan una mayor flexibilidad en
+ los extremos amino y carboxi terminal (factores B más altos), siendo esa tendencia mayor en el
+ caso de la proteína POG que en la GPO.
+ d) En este caso se ha realizado una microcalorimetría diferencial de barrido. Del área que
+ encierra la campana de Gauss podemos obtener el cambio en la entalpía de cada una de los
+ CMPs que estamos analizando. En este caso vemos que la mayor entalpía corresponde al CMP
+ 2, sugiriendo que es el que posee una mayor estabilidad. Además, el pico de la campana también
+ nos indica la temperatura media de cada una.
+ Reservados todos los derechos. No se permite la explotación económica ni la transformación de esta obra. Queda permitida la impresión en su totalidad.
+=== Página 16 ===

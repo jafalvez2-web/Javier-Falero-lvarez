@@ -7,7 +7,7 @@ Profesor: **Antonio J. Díaz Quintana**. Diapositivas del curso (cada PDF lleva 
 | Bloque | Puntos | Qué piden |
 |---|---|---|
 | **Técnicas** | **7** | Una **gráfica sacada de un paper** → 1) **qué técnica es y su fundamento**, 2) **interpretar qué está pasando** |
-| **Ácidos nucleicos** | **3** | Preguntas propias (pendiente de que Javier las mande) |
+| **Ácidos nucleicos** | **3** | Parte de **Agustín Vioque**: **6 preguntas cortas** de «justifica la respuesta» (Tm, Lk, formas A/B, hidrólisis del ARN, covariación, DMS/RNasas, dedos de zinc, HTH). Banco en `examenes/acidos_nucleicos/PREGUNTAS_ACIDOS_NUCLEICOS.md` |
 
 ⚠️ Javier avisa de que **los documentos de ejercicios resueltos pueden tener errores**: hay que contrastarlos con las diapositivas y con la teoría, no copiarlos.
 
@@ -42,9 +42,8 @@ No existe Tema 11: la numeración salta del 10 al 12 (confirmado por Javier).
 - `examenes/`: enunciados oficiales (Dic 2019, Ene 2026) y `EXAMENES_ESTRUCTURA_companeros.pdf` (enunciados y respuestas de compañeros, con errores).
 - `papers/`: papers del profesor del tipo de los que saca las figuras (Irvine 2014, Coombs 2020, Religa 2005).
 - `otros/`: apuntes de compañeros (`GRAFICAS_ANALIZADAS`, `GRAFICOS_EMM`, `TECNICAS_PRINCIPALES`).
-- `texto_material/*.txt`: texto de todo lo anterior, con marcas de página.
-
-Pendiente: **preguntas de ácidos nucleicos** y más material que vaya mandando Javier.
+- `examenes/acidos_nucleicos/`: `VIOQUE_1–5.pdf` (preguntas de ácidos nucleicos de 2025, convocatoria de 2024 recordada, recopilación de ejercicios con respuestas y más copias de exámenes) y **`PREGUNTAS_ACIDOS_NUCLEICOS.md`**: banco de preguntas con la clave de cada respuesta y la página de la diapositiva.
+- `texto_material/*.txt`: texto de todo lo anterior, con marcas de página (VIOQUE_1, 4 y 5 son de Wuolah y solo sale la marca de agua: hay que mirarlos como imagen).
 
 ## Mapa rápido de gráficas (dónde mirar en las diapositivas)
 

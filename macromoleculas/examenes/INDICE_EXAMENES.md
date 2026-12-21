@@ -13,9 +13,12 @@ Ordenados del más reciente al más antiguo. «Comp.» es `EXAMENES_ESTRUCTURA_c
   4. **proponer un experimento alternativo o de validación** y decir qué información daría;
   5. a veces, **dibujar un esquema con su pie de figura** (Enero 2026, 1.3).
 - Se mezclan técnicas: casi siempre hay RMN + otra técnica de interacción (ITC, SPR, STD) o de estabilidad (fluorescencia, DSC, CD).
-- En estos exámenes **no aparecen preguntas de ácidos nucleicos** (temas 12–15). Ese bloque de 3 puntos está pendiente de que Javier mande sus preguntas.
+- Reparto (según `acidos_nucleicos/VIOQUE_1.pdf`): la parte de Antonio son **2/3 del examen** (en 2025, 3 ejercicios de 3 puntos sobre dos artículos); la de **Agustín Vioque (ácidos nucleicos) es 1/3: 6 preguntas cortas de "justifica la respuesta"**, 3 por cara y con poco espacio. Banco de preguntas y claves en `acidos_nucleicos/PREGUNTAS_ACIDOS_NUCLEICOS.md`.
 
 ## Exámenes
+
+### 2.ª convocatoria 2025 (solo la parte de ácidos nucleicos, en `acidos_nucleicos/VIOQUE_1.pdf`)
+- 6 preguntas: Tm y cómo medirla; Lk de un ADN de 10 500 pb (= 1000) y superenrollamiento negativo; forma A frente a B; covariación; RNasas para la estructura del ARN; hélice-giro-hélice. La parte de técnicas de esta convocatoria no la tenemos.
 
 ### Enero 2026 (`Examen_EMM_Enero2026.pdf`; respuestas de compañeros en Comp. p. 10–15)
 1. **Apotransferrina humana y surfactantes** (3 puntos). Grupo de S. Mukherjee.
@@ -29,7 +32,8 @@ Ordenados del más reciente al más antiguo. «Comp.» es `EXAMENES_ESTRUCTURA_c
    - 2.4: consistencia entre RMN e ITC (0,75).
    - 2.5: ¿se podría hacer por **fluorimetría**? (0,5).
 
-### Enero 2025 (solo en Comp. p. 1–5)
+### Enero 2025 = 1.ª convocatoria 2025 (técnicas en Comp. p. 1–5; ácidos nucleicos en `acidos_nucleicos/VIOQUE_1.pdf`)
+- Ácidos nucleicos (6 preguntas): Tm de dos secuencias e interacciones que estabilizan el ADN; Lk y σ, cómo se cambian; hidrólisis del ARN y pH; covariación; DMS; dedos de zinc.
 1. **Lectina RSL dimetilada (RSL*) y mutante RSLex* con cucurbiturilo Q7.** Grupo de P. Crowley.
    - 1.1: **SAXS**: técnica, ejes e información que da (1).
    - 1.2: diferencia entre RSL* y RSLex* (0,5).
@@ -53,7 +57,12 @@ Ordenados del más reciente al más antiguo. «Comp.» es `EXAMENES_ESTRUCTURA_c
    - 3.2: el mutante E31A tiene el **RMSF** aumentado en el lazo: hipótesis y análisis de la trayectoria para comprobarla (1,5).
    - 3.3: qué datos experimentales validan la dinámica: **STD**, **relajación T1/T2 + NOE heteronuclear** o **PRE con lantánido** (0,5).
 
+### 1.ª convocatoria 2024 (recordada por una compañera, `acidos_nucleicos/VIOQUE_2.pdf`)
+- No es el enunciado, son preguntas recordadas: relajación T1/T2, dibujar 3 aminoácidos y un β-α-β, intercambio químico, orden de contacto, ley de Bragg, tabla de cristalografía (Rwork, Rmerge, residuos no visibles, pie de figura), difracción de fibra de ADN, DSC, hidrólisis del ARN.
+
 ### Otros exámenes, fecha sin identificar (Comp. p. 15–20)
+
+Más copias de estos mismos exámenes: `acidos_nucleicos/VIOQUE_4.pdf` (protimosina α + PriB; aquí la figura derecha de protimosina es **CD/plegamiento frente a pH**, no frente a fuerza iónica) y `acidos_nucleicos/VIOQUE_5.pdf` (ARID, PFTMK con notas de corrección, metaloproteína y fluorescencia/DSC/DLS). En la versión de VIOQUE_5 de la metaloproteína, la mutación E31A está a 27 Å, el RMSD es 1,8–2,2 Å y la opción 3 del apartado de validación es "un análisis reciente de SAXS" en vez de lantánidos: la respuesta sigue siendo **relajación R1/R2 + NOE heteronuclear**.
 - **Timidilato quinasa de *P. falciparum* (PFTMK)** (3,5 puntos):
   - SEC (24,7 kDa) frente a SDS-PAGE (12,4 kDa);
   - Km y kcat de dTMP y dGMP;
@@ -71,6 +80,17 @@ Ordenados del más reciente al más antiguo. «Comp.» es `EXAMENES_ESTRUCTURA_c
   - **¹⁵N-HSQC de PriB valorada con el péptido** y CSP por residuo;
   - **RMSF** del péptido en la dinámica del complejo;
   - proponer un experimento que valide la dinámica.
+
+### Ejercicios de práctica sin fecha (`acidos_nucleicos/VIOQUE_3.pdf`, ejercicios 7–14)
+Recopilación anónima con respuestas (errores en `CORRECCIONES.md`). Además de ARID, PFTMK, metaloproteína, fluorescencia, protimosina y PriB, trae:
+- 7) fluorescencia y CD dan Tm distintas → hay **intermediarios** (no es dos estados);
+- 8) mutantes, Km y pH;
+- 9) cucurbiturilos con **CD, DSC, dispersión de luz, SPR e ITC**;
+- 10) **factores B** con un cofactor Zn²⁺, R = 0,202 y Ramachandran;
+- 11) **EMSA** para medir la afinidad proteína–ADN;
+- 12) PTR1: **dinámica** (RMSD, RMSF, Rg) + **SPR** + cribado por **STD**;
+- 13) SLR1 con GID1/GA: **SEC** de construcciones + **ITC**;
+- 14) péptidos de colágeno: **CD a 225 nm frente a T** (triple hélice → cadenas sueltas), factores B de GPO frente a POG, **DSC**.
 
 ## Recuento por técnica (preguntas con figura o donde la técnica es la respuesta)
 
@@ -94,7 +114,7 @@ Ordenados del más reciente al más antiguo. «Comp.» es `EXAMENES_ESTRUCTURA_c
 | Clasificación estructural (CATH) | 1 | Ene26-1.1 |
 | EMSA | 1 (mencionado) | Dic19-1 |
 
-**Recuento:** 3 exámenes con fecha (7 preguntas) + 3 preguntas de otros exámenes = **10 preguntas**. Prioridades: **RMN (HSQC/CSP, intercambio, relajación) > dinámica molecular > ITC > fluorescencia y CD > el resto.**
+**Recuento:** 3 exámenes con fecha (7 preguntas) + 3 preguntas de otros exámenes = **10 preguntas largas de técnicas** (no cuento los ejercicios de práctica 7–14 de VIOQUE_3 ni la convocatoria de 2024 recordada). Las de ácidos nucleicos (13) se cuentan aparte en `acidos_nucleicos/PREGUNTAS_ACIDOS_NUCLEICOS.md`. Prioridades: **RMN (HSQC/CSP, intercambio, relajación) > dinámica molecular > ITC > fluorescencia y CD > el resto.**
 
 ## Papers del profesor (`../papers/`), del tipo de los que saca las figuras
 - **Irvine et al., PLoS ONE 2014**: la PDI se une a BPTI nativo, parcialmente plegado y desplegado. Usa HSQC/CSP, SPR (Kd ≈ 10⁻⁵ M), SEC y MS. Muestra el intercambio rápido.

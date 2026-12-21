@@ -63,3 +63,20 @@ Lo he comprobado mirando las figuras de los enunciados y comparándolas con las 
 ## `TECNICAS_PRINCIPALES_EMM_companeros.pdf`
 - ✅ Es el resumen más fiable de los que hay. Ya señala varias de las erratas de arriba (NU6200, la «compactación» en SAXS, la elección del lantánido).
 - ⚠️ **Rayos X.** Dice que la R-free < 0,25 es buena. Según las diapositivas, al terminar el refinado **R < 0,2**, y **R > 0,55 indica un error grave** (T6 p. 29).
+
+## `acidos_nucleicos/VIOQUE_1.pdf` (enunciados de 2025)
+- ❌ **1.ª conv., pregunta 5.** Pone «dimetil sulfuro». El reactivo es **dimetil sulfato** (DMS), que metila N1 de A y N3 de C no apareadas (T13 p. 27–28).
+
+## `acidos_nucleicos/VIOQUE_2.pdf` (1.ª convocatoria 2024, recordada)
+- ❌ **Relajación.** Dice que T1 se hace más rápida (más corta) cuanto mayor es el tiempo de correlación. En macromoléculas, que giran despacio, es al revés: **al subir τc, T1 se alarga y T2 se acorta** (R2 crece). Por eso las proteínas grandes dan señales anchas.
+- ❌ **Motivo β-α-β.** La respuesta habla de «beta hélice» y mezcla conceptos. Es **hebra β – hélice α – hebra β**, con las dos hebras **paralelas** en la misma lámina, unidas por puentes de H entre ellas; la conexión casi siempre es **dextrógira**.
+- ✅ Orden de contacto (menor CO → plegamiento más rápido), 2'-OH del ARN y difracción de fibra están bien.
+
+## `acidos_nucleicos/VIOQUE_3.pdf` (recopilación de ejercicios con respuestas)
+- ❌ **ARID.** Dice que la ausencia de NOE heteronuclear significa que los extremos están «alejados entre sí». El NOE heteronuclear no mide distancias: mide **flexibilidad en ps–ns**. Valores bajos o negativos = extremos **flexibles/desordenados** (T8).
+- ⚠️ **PFTMK.** Usa «mayor ΔH, menos afín», que no se sostiene: la afinidad la da **ΔG (Kd)**, no ΔH. Y pone «determinar cualitativamente» donde la ITC da datos **cuantitativos** (Kd, n, ΔH). Lo de la estequiometría y el desdoblamiento de la señal de I198 con dGMP sí lo lee bien.
+- ⚠️ **Metaloproteína.** Elige bien el modelo C45S y la validación por relajación + NOE heteronuclear, pero lo justifica con el «acoplamiento entre protones cercanos», que es otra cosa (NOESY). La relajación vale porque mide la **dinámica en ps–ns**, que es lo que da la simulación (RMSF, S²).
+- ⚠️ **Protimosina (smFRET).** Explica la eficiencia FRET como «fluorescencia más intensa». Lo que se mide es la **eficiencia de transferencia E** (cociente aceptor/(dador + aceptor)): E alta = dador y aceptor **más cerca** = cadena más compacta.
+- ❌ **Ejercicio 13 (ITC de SLR1).** Dice que la reacción «pasa de exotérmica a endotérmica al saturarse». Al saturarse **ya no hay unión**: los picos que quedan son solo el **calor de dilución**, que se resta como línea base.
+- ⚠️ **Ejercicio 14 (colágeno, DSC).** «Mayor entalpía = mayor estabilidad» no es correcto: la estabilidad se mide con **ΔG o con la Tm**; una ΔH mayor puede compensarse con una ΔS mayor.
+- ✅ Agregación en fluorescencia, núcleo rígido 67–77 de PriB y CD a 225 nm del colágeno están bien.
