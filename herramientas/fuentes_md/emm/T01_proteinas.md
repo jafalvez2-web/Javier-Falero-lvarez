@@ -1,269 +1,339 @@
-<div class="portada" markdown="1">
-
-# Tema 1 · Proteínas: estructura
-
-**Estructura de Macromoléculas · Grado en Bioquímica (Sevilla)**
-
-Teoría explicada desde cero · Cómo reconocer cada estructura en 3D · Ejercicios de examen resueltos · Ejercicios propuestos con solución
-
+<div class="cab" markdown="1">
+<div class="t1">Tema 1 : Proteínas. Estructura</div>
+<div class="t2">2º CURSO / PRIMER CUATRIMESTRE</div>
+<div class="n">JAVIER FALERO ÁLVAREZ</div>
+<div class="g">GRADO EN BIOQUÍMICA · ESTRUCTURA DE MACROMOLÉCULAS</div>
+<hr>
 </div>
 
-<div class="newpage"></div>
+# 0.Cómo usar estos apuntes
 
-# Cómo usar este documento
+Este tema es la base de toda la asignatura. En el examen no sale como una pregunta de técnica, sino de estas cuatro formas:
 
-Este tema es la **base de toda la asignatura**. En el examen no sale como una pregunta de técnica, sino así:
-
-- te ponen una **estructura en 3D** y tienes que decir **qué es** (barril TIM, *jelly roll*, greca, propulsor…) y **de qué clase** (α, β, α/β, α+β);
-- te piden **describir una proteína del PDB**: si es oligómero, cuántos dominios tiene y de qué clase son (Enero 2026, 1.1);
+- te ponen una **estructura en 3D** y tienes que decir qué es (barril TIM, *jelly roll*, propulsor…) y de qué clase (α, β, α/β, α+β);
+- te piden **describir una proteína del PDB**: si tiene una o varias cadenas, cuántos dominios y de qué clase (Enero 2026, pregunta 1.1);
 - te piden **dibujar** aminoácidos o un motivo β-α-β (1.ª convocatoria de 2024);
 - tienes que **reconocer aminoácidos** en un modelo de barras (los dos «Test» de las diapositivas).
 
-**Cómo está hecho:**
+**La idea de estos apuntes es que no memorices nada sin saber por qué.** Todo el tema sale de **tres ideas** (apartado 1). Si las entiendes, lo demás se deduce: por qué un aminoácido es «de aceite» o «de agua», por qué existe la hélice α, por qué el barril TIM tiene las hélices por fuera…
 
-- **Teoría (apartados 1–10):** solo lo que entra, explicado como si no supieras nada, con las imágenes de las diapositivas del profesor y con imágenes 3D de **proteínas reales del PDB** generadas para este documento.
-- **Cita de las diapositivas:** «(T1 p. 17)» quiere decir página 17 del PDF del Tema 1.
-- **Colores de las estructuras 3D** (igual que en las diapositivas): <span style="color:#e8202a">**rojo = hélice α**</span>, <span style="color:#18b4c8">**azul turquesa = hebra β**</span>, **gris = lazos y giros**. Cuando una imagen va en **arcoíris**, el color va del **azul (extremo N)** al **rojo (extremo C)**, para que puedas seguir la cadena.
+- «(T1 p. 17)» quiere decir página 17 del PDF del Tema 1 del profesor.
+- Colores de las estructuras 3D (los de las diapositivas): <span style="color:#e8202a">**rojo = hélice α**</span>, <span style="color:#18b4c8">**azul turquesa = hebra β**</span>, **gris = lazos**. En las imágenes en **arcoíris**, el color va del **azul (extremo N)** al **rojo (extremo C)**, para que puedas seguir la cadena.
 - ⚠️ marca lo que **no viene en las diapositivas** o algo que conviene comprobar.
-- **Ejercicios:** primero los **de examen, resueltos**; después los **propuestos**, con todas las **soluciones al final** para que los intentes antes.
+- Al final están los **ejercicios de examen resueltos** y después **ejercicios propuestos**, con las soluciones al final para que los intentes antes.
 
-| Apartado | Qué tienes que saber hacer | Peso en el examen |
-|---|---|---|
-| 1. Aminoácidos | Reconocer los 20 en 3D y dibujarlos | Medio (tests, dibujo) |
-| 2. Enlace peptídico y Ramachandran | φ, ψ, zonas α y β, Gly y Pro | Medio (también en rayos X) |
-| 3. Estructura secundaria | Hélice α, láminas β, giros | Base |
-| 4. Motivos | β-α-β, horquilla, greca, *jelly roll*, HTH | **Alto** |
-| 5. Clasificación | Clases α, β, α/β, α+β; CATH | **Alto** |
-| 6–9. Plegamientos | Reconocerlos en 3D | **Alto** |
-| 10. Fibrosas, membrana, IDPs | Reconocerlas y saber qué las caracteriza | Medio |
-| 11. Chuleta | Cómo identificar una estructura paso a paso | **Imprescindible** |
+# 1.Las tres ideas que explican todo el tema
+
+## Idea 1: el agua y el aceite (efecto hidrofóbico)
+
+Imagina una sopa con gotitas de aceite: por mucho que remuevas, las gotas acaban juntándose. No es que el aceite se «atraiga», es que **el agua prefiere estar con el agua** y va empujando al aceite a un rincón.
+
+Con una proteína pasa igual. La cadena tiene trozos «de aceite» (apolares) y trozos «de agua» (polares). Al plegarse, **los trozos de aceite se esconden dentro** formando un **núcleo hidrofóbico**, y **los polares se quedan fuera**, tocando el agua. Esta es la fuerza que más empuja a una proteína a plegarse.
+
+## Idea 2: el puente de hidrógeno (el «velcro»)
+
+¿Por qué un trozo es de aceite y otro de agua? Por cómo se reparten los electrones en los enlaces:
+
+[[IMG img/emm01/f_polar.jpg 100%]]
+
+- En un enlace **C–H**, los dos átomos tiran de los electrones más o menos igual. No se crean polos y el agua no tiene de dónde «agarrarse»: es **aceite**.
+- El **O** y el **N** tiran mucho de los electrones (son muy **electronegativos**). En un **O–H** o un **N–H**, el O o el N se queda algo negativo (δ−) y el H algo positivo (δ+): es **polar** y se mezcla con el agua.
+- Ese H «pelado» (δ+) se pega a un O o un N de otra molécula (δ−). Eso es un **puente de hidrógeno**. Uno solo es débil, pero **cientos juntos sujetan muchísimo, como el velcro**.
+
+En las proteínas los puentes de H más importantes son los del **esqueleto**: el **C=O** de un aminoácido con el **N–H** de otro. Con ellos se forman la hélice α y la lámina β (apartado 4).
+
+## Idea 3: los átomos no se pueden pisar (impedimento estérico)
+
+Cada átomo ocupa un espacio. Si al girar la cadena dos átomos chocan, esa forma **no es posible**. Esto explica por qué la cadena no puede adoptar cualquier forma (el diagrama de Ramachandran, apartado 3), por qué la Gly es tan flexible (no tiene nada con lo que chocar) y por qué la Pro es tan rígida.
+
+<div class="idea" markdown="1">
+**Resumen de las tres ideas en una diapositiva del profesor (T1 p. 9).** Cada nivel de estructura lo sujetan estas fuerzas:
+
+- **primaria** (la secuencia): enlaces covalentes;
+- **secundaria** (hélices y láminas): **puentes de H** del esqueleto;
+- **terciaria** (el plegamiento) y **cuaternaria** (varias cadenas juntas): puentes de H, **efecto hidrófobo** y **electrostática** (cargas + y − que se atraen).
+</div>
+
+[[IMG img/emm01/d18.jpg 62%]]
 
 <div class="newpage"></div>
 
-# 1. Los aminoácidos
+# 2.Los aminoácidos (entenderlos, no memorizarlos)
 
-## 1.1 Cómo es un aminoácido
+## 2.1 Todos son iguales menos en una pieza
 
-Todos los aminoácidos tienen la misma «base» y se diferencian en una sola pieza. En el centro hay un **carbono α (Cα)** con cuatro cosas unidas:
+Todos los aminoácidos tienen la misma «empuñadura» y se diferencian en un solo «diente», como las llaves de una casa. En el centro hay un **carbono α (Cα)** con cuatro cosas unidas:
 
 - un **grupo amino** (NH₂);
 - un **grupo carboxilo** (COOH);
 - un **hidrógeno**;
-- una **cadena lateral (R)**, que es la que cambia de un aminoácido a otro.
+- una **cadena lateral (R)**, que es lo único que cambia.
 
-En las proteínas son siempre **L-aminoácidos** (T1 p. 3). Es lo único que hay que saber de la isomería.
+En las proteínas siempre son **L-aminoácidos** (T1 p. 3).
 
-[[IMG img/emm01/d05.jpg 62%]]
+Cuando se unen, el NH₂ y el COOH desaparecen en el **enlace peptídico** y queda un **esqueleto** que se repite: N–Cα–C(=O)–N–Cα–C(=O)… **Por eso, para saber qué aminoácido es, solo hay que mirar lo que cuelga de cada Cα.**
 
-<p class="cap">T1 p. 3. Isomería: en las proteínas, siempre la forma L.</p>
+## 2.2 ¿Por qué unos son «de aceite» y otros «de agua»?
 
-**Idea clave para reconocerlos en 3D:** cuando los aminoácidos se unen, forman un **esqueleto** que se repite (N – Cα – C(=O) – N – Cα – C(=O)…). El esqueleto es igual en todos, así que **para saber cuál es, mira solo lo que cuelga del Cα**.
+Aplica la idea 2 a la cadena lateral:
 
-## 1.2 Los 20, dibujados
+- Si **solo tiene C y H** (todo gris en 3D), es **apolar**: Gly, Ala, Val, Leu, Ile, y también Phe y Pro.
+- Si tiene **O o N con un H** (rojo o azul), es **polar**: puede hacer puentes de H con el agua (Ser, Thr, Asn, Gln…).
+- **El S es un caso intermedio.** Tira poco de los electrones, así que la **Met** se comporta casi como aceite. La **Cys** tiene un S–H un poco polar (por eso el profesor pone «WHY?» al lado de la Cys en T1 p. 5).
+- Lo que cuenta es la **proporción**. La Tyr tiene un OH, pero en un anillo de 6 carbonos, así que sigue siendo bastante hidrofóbica. Al Trp le pasa lo mismo con su N.
 
-En el dibujo, la **cadena lateral va coloreada** según el grupo: <span style="background:#ffd98c">no polar</span>, <span style="background:#d9bfff">aromático</span>, <span style="background:#b3f2b3">polar neutro</span>, <span style="background:#ffb3b3">ácido</span>, <span style="background:#b3d9ff">básico</span>. Lo que no está coloreado es el «esqueleto» común (NH₂–CH–COOH).
+## 2.3 ¿Por qué unos tienen carga? El truco del pKa
 
-[[IMG img/emm01/f_aa20.jpg 100%]]
+Algunas cadenas laterales pueden **soltar o coger un protón (H⁺)**:
 
-<p class="cap">Los 20 aminoácidos (dibujo propio). La Gly no tiene nada coloreado porque su cadena lateral es solo un H.</p>
+- un grupo **ácido** (–COOH) puede soltar su H⁺ y quedarse como **–COO⁻**: **carga negativa**;
+- un grupo **básico** (–NH₂) puede coger un H⁺ y quedarse como **–NH₃⁺**: **carga positiva**.
 
-## 1.3 Cómo se ven en un modelo 3D de barras
+¿Lo hacen o no? Depende del **pKa** de cada grupo comparado con el **pH**. **Regla:** si el pH es **mayor** que el pKa, el grupo **ha perdido** su H⁺; si es **menor**, **lo conserva**. En la célula el pH es ≈ 7:
 
-**Código de colores** (el de todas las diapositivas): **gris = C**, **rojo = O**, **azul = N**, **amarillo = S**, **blanco = H** (en las estructuras de rayos X casi nunca se dibujan los H).
+[[IMG img/emm01/f_pka.jpg 100%]]
+
+- **Asp y Glu** (pKa ≈ 4, T1 p. 5): 7 > 4, así que ya soltaron el H⁺ y están como **COO⁻**: **ácidos, carga −**.
+- **Lys y Arg** (pKa ≈ 10,5 y ≈ 12,5 ⚠️; estos dos valores no vienen en las diapositivas): 7 < pKa, así que **conservan el H⁺** y tienen **carga +**.
+- **His** (pKa ≈ **6,5**, T1 p. 7): su pKa está **muy cerca de 7**, así que una parte está cargada y otra no. Por eso la His es tan útil en los centros activos: **puede coger y soltar protones** según lo necesite la enzima.
+
+**¿Y la Asn y la Gln?** Son el Asp y el Glu con el –OH de la punta cambiado por un **–NH₂** (una **amida**). Una amida no suelta protones, así que **no tienen carga**: son **polares neutros**. Se diferencian del Asp y el Glu en un solo átomo; por eso en 3D se confunden.
+
+## 2.4 Cómo se mide si un aminoácido es «de aceite»: el índice de hidropatía (T1 p. 8)
+
+Esta es la primera gráfica del tema. Vamos a leerla paso a paso.
+
+[[IMG img/emm01/d15.jpg 70%]]
+
+**Qué se ha hecho:** se pone cada aminoácido en una mezcla de **agua** y **un disolvente orgánico** («aceite»: octanol, a la derecha) y se mide **cuánto se va a cada lado**. Con eso se calcula **ΔG**, la energía que cuesta **pasar del aceite al agua**.
+
+**Cómo se lee:**
+
+1. **Eje Y:** cada barra es un aminoácido.
+2. **Eje X (ΔG):** cuanto **más a la izquierda** (ΔG negativo), **más prefiere el aceite**; cuanto **más a la derecha**, **más prefiere el agua**.
+3. **Abajo** (barras rojas y naranjas, a la izquierda): **Trp, Phe, Leu, Ile**. Son los más hidrofóbicos: los que forman el **núcleo** de las proteínas y los que atraviesan las **membranas**.
+4. **Arriba** (barras azules, a la derecha): **Asp⁻, Glu⁻, Lys⁺, Arg⁺**. Son los que **tienen carga**, y quedan **en la superficie**.
+5. **El detalle importante:** **Asp0** y **Glu0** (sin carga, con el H⁺ puesto) están mucho más abajo que **Asp⁻** y **Glu⁻**. **Lo que hace a un aminoácido realmente «de agua» es la carga.** Lo mismo pasa con His⁺ y His0.
+
+**Para qué sirve en el examen:** si te dan una secuencia y un tramo de unos 20 residuos es todo de la parte de abajo (Leu, Ile, Val, Phe…), es una **hélice transmembrana** (apartado 10.4).
+
+## 2.5 Los 20, como familias (así no hay que memorizar 20 dibujos)
+
+Los 20 aminoácidos son variaciones de unas pocas ideas. Mira cómo se pasa de uno a otro cambiando una sola pieza:
+
+[[IMG img/emm01/f_familias.jpg 100%]]
+
+<p class="cap">Dibujo propio. Lo sombreado es la cadena lateral; el resto es la parte común a todos.</p>
+
+1. **Familia de «solo carbonos» (aceite).** Gly (nada) → Ala (1 C) → Val, Leu, Ile (cadenas que se ramifican en «Y»). La diferencia entre Val, Leu e Ile es **dónde está la «Y»**:
+    - **Val:** la «Y» sale nada más salir del Cα;
+    - **Leu:** primero un CH₂ y luego la «Y»;
+    - **Ile:** la «Y» sale pronto y uno de sus brazos es más largo.
+
+    Leu e Ile tienen los mismos átomos colocados de otra forma.
+2. **Cambia una pieza y cambia el carácter.**
+    - Ala + OH = **Ser**, que ya es polar.
+    - Cambia el O de la Ser por un S y tienes la **Cys**.
+    - Cambia un CH₃ de la Val por un OH y tienes la **Thr**.
+    - A la Phe ponle un OH en la punta y tienes la **Tyr**.
+3. **Ácidos y sus amidas.**
+    - **Asp** y **Glu** acaban en COO⁻ (dos O). El Glu tiene un C más.
+    - **Asn** y **Gln** son lo mismo con un O cambiado por NH₂.
+4. **Anillos y cadenas largas.**
+    - **Phe** es un hexágono, la **Tyr** un hexágono con OH y el **Trp** dos anillos pegados con un N.
+    - La **His** es un anillo de 5 con 2 N, el que puede coger o soltar un H⁺.
+    - La **Lys** es una cadena larga con un NH₃⁺ al final. La **Arg** es otra cadena larga que acaba en un grupo con **3 N** (guanidinio).
+    - La **Pro** es especial: su cadena **se cierra sobre su propio N** y forma un anillo con el esqueleto.
+    - La **Met** es una cadena con un S en medio.
+
+Si entiendes estas familias, el dibujo de los 20 de abajo ya no es una lista que memorizar: es un repaso.
+
+[[IMG img/emm01/f_aa20.jpg 82%]]
+
+## 2.6 Cómo reconocerlos en un modelo 3D: un método, no memoria
+
+**Colores** (los de todas las diapositivas): **gris = C**, **rojo = O**, **azul = N**, **amarillo = S**. Los H casi nunca se dibujan en las estructuras de rayos X.
 
 [[IMG img/emm01/d06.jpg 49%]] [[IMG img/emm01/d09.jpg 49%]]
 
-[[IMG img/emm01/d10.jpg 49%]] [[IMG img/emm01/d11.jpg 49%]]
+<p class="cap">T1 p. 3 y 5: así pone el profesor los aminoácidos en el examen.</p>
 
-<p class="cap">T1 p. 3, 5 y 6: los aminoácidos tal y como los pone el profesor.</p>
+Con lo anterior, reconocer un aminoácido es **hacerse cuatro preguntas en orden**:
 
-### Truco para cada uno
+[[IMG img/emm01/f_arbol.jpg 100%]]
 
-| Grupo | Aminoácido | Cómo se reconoce en 3D |
-|---|---|---|
-| No polares | **Gly (G)** | No tiene nada colgando. Es el más pequeño. |
-| | **Ala (A)** | Un solo carbono colgando (CH₃). |
-| | **Val (V)** | Una **«Y»**: se ramifica nada más salir del Cα. |
-| | **Leu (L)** | Un carbono más y después la «Y». |
-| | **Ile (I)** | Se ramifica en el primer carbono: un brazo corto y otro largo. |
-| | **Met (M)** | Cadena lineal con un **S amarillo en medio**. |
-| Aromáticos | **Phe (F)** | Hexágono sin nada en la punta. |
-| | **Tyr (Y)** | Hexágono con un **OH rojo en la punta**. |
-| | **Trp (W)** | **Dos anillos pegados** (6 + 5) con un N azul. Es el más grande. |
-| Polares neutros | **Ser (S)** | CH₂ y un **OH rojo**. |
-| | **Thr (T)** | Como la Val, pero una punta de la «Y» es un **OH**. |
-| | **Cys (C)** | Como la Ser, pero con un **S amarillo** al final. |
-| | **Pro (P)** | **Anillo que se cierra sobre el N del esqueleto.** Es la única que lo hace. |
-| | **Asn (N)** | Corta; acaba en **C=O y NH₂** (un rojo y un azul). |
-| | **Gln (Q)** | Como la Asn, pero un carbono más larga. |
-| Ácidos (−) | **Asp (D)** | Corto; acaba en **dos O rojos**. |
-| | **Glu (E)** | Como el Asp, pero un carbono más largo. |
-| Básicos (+) | **His (H)** | **Anillo de 5 con dos N azules.** |
-| | **Lys (K)** | Cadena larga y recta con **un N** al final. |
-| | **Arg (R)** | Cadena larga que acaba en un C con **tres N**: una «Y» azul. |
+**¿Por qué en ese orden?** Los anillos y el azufre se ven a simple vista y sacan del juego a 7 aminoácidos de golpe. Con los que quedan, basta mirar la punta y contar carbonos.
 
-### Parejas que se confunden
+**Ejemplo resuelto paso a paso.** Te dan esta cadena lateral: sale del Cα un CH₂, luego otro CH₂ y acaba en un C con un O rojo y un N azul.
 
-| Pareja | Cómo distinguirlas |
-|---|---|
-| Asn / Asp (y Gln / Glu) | La punta: N azul + O rojo (amida) o dos O rojos (ácido). ⚠️ En rayos X real, N y O casi no se distinguen. |
-| Val / Thr | La Thr tiene un OH en lugar de un CH₃. |
-| Ser / Cys | O rojo o S amarillo. |
-| Phe / Tyr | La Tyr tiene un OH en la punta. |
-| Leu / Ile | La Leu se ramifica en el 2.º carbono y la Ile en el 1.º. |
-| Lys / Arg | La Lys acaba en 1 N y la Arg en 3 N. |
-| His / Trp | La His tiene un solo anillo de 5; el Trp tiene dos anillos pegados. |
+1. ¿Anillo? No.
+2. ¿Amarillo? No.
+3. ¿Rojo o azul en la punta? Sí: 1 O + 1 N, así que es una **amida (Asn o Gln)**.
+4. ¿Corta o larga? Hay 2 CH₂ antes de la punta: es la larga, la **Gln**.
 
-## 1.4 Los aminoácidos que vuelven a salir en otros temas
+⚠️ **Trampa real:** en una estructura de rayos X el **N y el O casi no se distinguen**, porque tienen casi el mismo número de electrones (7 y 8) y los rayos X «ven» electrones (Tema 6). Muchas veces **Asn/Asp** y **Gln/Glu** solo se pueden distinguir por el entorno. Si dudas en el examen, **dilo y razónalo**: eso da puntos.
 
-- **Trp y Tyr fluorescen** (T1 p. 4). Es la **fluorescencia intrínseca** del Tema 3, que cayó en Enero 2026: se usaron los **8 Trp de la transferrina**.
-- **His:** su pKa es **≈ 6,5**, cerca del pH de la célula, así que puede estar cargada o no. Además **une metales** (Cu, Zn, Fe; T1 p. 7).
-- **Cys:** forma **puentes disulfuro** (–S–S–) entre dos Cys y también une metales. Con la His forma los dedos de zinc del Tema 14.
-- **Pro:** rompe las hélices y es la única que forma enlaces peptídicos **cis** con cierta frecuencia (apartado 2).
-- **Gly:** es la más flexible porque no tiene cadena lateral. Aparece en giros y en el colágeno.
+## 2.7 Los aminoácidos que vuelven a salir en otros temas (y por qué)
+
+- **Trp y Tyr absorben luz UV y fluorescen** (T1 p. 4). Tienen **anillos con electrones repartidos** (aromáticos) que absorben luz hacia 280 nm y devuelven parte como fluorescencia. En eso se basa la **fluorescencia intrínseca** del Tema 3, que cayó en Enero 2026 con los 8 Trp de la transferrina.
+- **His y Cys unen metales** (Zn, Cu, Fe). Sus N y S tienen **pares de electrones libres** para «prestárselos» al metal (T1 p. 7). En el Tema 14 forman los **dedos de zinc**.
+- **Cys–Cys:** dos Cys pueden unirse por un enlace covalente **S–S (puente disulfuro)**, que «grapa» la proteína (apartado 10.2).
+- **Gly:** **no tiene cadena lateral**, así que no choca con nada (idea 3). Es la **más flexible** y aparece en los giros cerrados y en el colágeno.
+- **Pro:** su anillo **ata el N**, así que es **rígida**. **Rompe las hélices** porque su N no tiene H para hacer el puente de H de la hélice, y es la única que forma enlaces **cis** con cierta frecuencia (apartado 3).
 
 <div class="newpage"></div>
 
-# 2. El enlace peptídico y el diagrama de Ramachandran
+# 3.El enlace peptídico y el diagrama de Ramachandran
 
-## 2.1 El enlace peptídico es plano
+## 3.1 Por qué el enlace peptídico es plano
 
-Dos aminoácidos se unen perdiendo una molécula de agua: el COOH de uno se une al NH₂ del siguiente y se forma una **amida**, el **enlace peptídico** (T1 p. 10).
-
-Este enlace es un **híbrido de resonancia**: los electrones están repartidos entre el O, el C y el N, así que el enlace C–N tiene **carácter parcial de doble enlace** (T1 p. 11). **Consecuencia:** no puede girar, y los 6 átomos del grupo amida quedan en un **plano**.
+Dos aminoácidos se unen soltando una molécula de agua: el COOH de uno se une al NH₂ del siguiente y forma una **amida**, el **enlace peptídico** (T1 p. 10).
 
 [[IMG img/emm01/d20.jpg 49%]] [[IMG img/emm01/d21.jpg 49%]]
 
 <p class="cap">T1 p. 10–11: la amida y el híbrido de resonancia.</p>
 
-**¿Cis o trans?** Casi siempre es **trans**: los dos Cα quedan en lados opuestos y no chocan. El **cis** solo aparece con cierta frecuencia **cuando el segundo residuo es una prolina**. Ejemplo del profesor: la **plastocianina** de *Synechocystis*, con Pro36 y Pro86 en cis (T1 p. 11).
+El N tiene un par de electrones libre que **se reparte con el C=O** (**resonancia**). El enlace C–N queda **a medio camino entre simple y doble**, y un doble enlace **no puede girar**. **Consecuencia:** los 6 átomos del grupo (Cα, C, O, N, H, Cα) quedan **en un plano rígido**, como una tarjeta.
 
-[[IMG img/emm01/d22.jpg 60%]]
+**¿Cis o trans?** Casi siempre **trans**, con los dos Cα en lados opuestos, porque en cis las dos cadenas laterales **chocarían** (idea 3). **La excepción es la Pro.** Su N ya lleva un carbono del anillo, así que **en trans también hay choque**: las dos formas son casi igual de malas y el cis aparece más (p ≈ 1/4000 en general, solo si el segundo residuo es Pro, T1 p. 11). Ejemplo del profesor: la **plastocianina**, con **Pro36 y Pro86 en cis**.
 
-## 2.2 Los ángulos φ y ψ
+[[IMG img/emm01/d22.jpg 55%]]
 
-Si el enlace peptídico no gira, ¿qué gira? **Los dos enlaces que salen del Cα** (T1 p. 12):
+## 3.2 Los ángulos φ y ψ: las bisagras
+
+Si el enlace peptídico no gira, ¿qué gira? **Los dos enlaces que salen de cada Cα** (T1 p. 12):
 
 - **φ (fi):** el giro alrededor del enlace **N–Cα**;
 - **ψ (psi):** el giro alrededor del enlace **Cα–C**.
 
-Piensa en la cadena como una serie de **tarjetas planas** (los grupos amida) unidas por **bisagras** (los Cα). Cada bisagra tiene dos ángulos: φ y ψ. **Con los φ y ψ de todos los residuos queda definida la forma del esqueleto.**
+Imagina la cadena como una serie de **tarjetas planas** (los enlaces peptídicos) unidas por **bisagras** (los Cα). Cada bisagra tiene dos ángulos: φ y ψ. **Si conoces los φ y ψ de todos los residuos, conoces la forma entera del esqueleto.**
 
 [[IMG img/emm01/d23.jpg 55%]]
 
-## 2.3 El diagrama de Ramachandran
+## 3.3 Cómo leer un diagrama de Ramachandran (paso a paso)
 
-No todos los ángulos son posibles: con muchas combinaciones de φ y ψ los átomos chocan. Por ejemplo, **φ = ψ = 0 está prohibido** (T1 p. 12).
-
-El **diagrama de Ramachandran** pone φ en el eje X y ψ en el eje Y (los dos de −180° a +180°) y marca **un punto por residuo**. Los puntos se acumulan en pocas zonas:
+No todos los ángulos se pueden dar: con muchas combinaciones de φ y ψ los átomos **chocan** (idea 3). Por ejemplo, **φ = ψ = 0 está prohibido** (T1 p. 12). El diagrama de Ramachandran es simplemente **un mapa de qué combinaciones se usan**.
 
 [[IMG img/emm01/f_rama_zonas.jpg 58%]]
 
-| Zona | Dónde está | Valores típicos (T1 p. 17, 19 y 22) |
-|---|---|---|
-| **Hélice α** (dextrógira) | Abajo a la izquierda | φ = −57°, ψ = −47° |
-| **Lámina β** | Arriba a la izquierda | Paralela: φ = −119°, ψ = +113°. Antiparalela: φ = −139°, ψ = +135° |
-| **Poliprolina II (PPII)** | Arriba, a la derecha de la β | φ = −75°, ψ = +145° |
-| **Hélice levógira** | Arriba a la derecha (φ > 0) | Casi solo la **Gly** |
+1. **Los ejes:** φ en el eje X y ψ en el eje Y, los dos de −180° a +180°.
+2. **Cada punto es un aminoácido** de la proteína, colocado según sus dos ángulos.
+3. **Zonas en blanco:** combinaciones en las que los átomos chocarían. Casi no hay puntos.
+4. **Las manchas son las estructuras secundarias.** Esta es **la clave para entender el diagrama**: una hélice α es **repetir el mismo par de ángulos** (φ ≈ −57°, ψ ≈ −47°) en todos sus residuos. Por eso **todos los residuos de una hélice caen en el mismo sitio** y forman una mancha. Igual con las láminas β.
+5. **Mancha de abajo a la izquierda:** **hélice α** (φ −57°, ψ −47°; T1 p. 17).
+6. **Mancha de arriba a la izquierda:** **lámina β**: paralela φ −119°, ψ +113°; antiparalela φ −139°, ψ +135° (T1 p. 22). Muy cerca está la **PPII** (φ −75°, ψ +145°; T1 p. 19).
+7. **Mitad derecha (φ > 0):** casi vacía. Los pocos puntos que hay son **casi siempre Gly**, porque no tiene cadena lateral con la que chocar.
 
-**Dos excepciones importantes:**
+**Las dos excepciones, entendidas:**
 
-- **Gly:** como no tiene cadena lateral, choca con menos cosas y puede estar **casi en cualquier sitio**, también con φ positivo.
-- **Pro:** su anillo está atado al N, así que **φ queda fijo en ≈ −65°**. Por eso rompe las hélices. ⚠️ El valor de −65° no viene en las diapositivas; ahí solo se ve en el diagrama de la Pro (T1 p. 13).
+- **Gly:** sin cadena lateral, puede estar **casi en cualquier sitio**, también con φ positivo.
+- **Pro:** el anillo **ata el N al Cα**, así que el ángulo φ **no puede girar**: queda fijo en ≈ −65° ⚠️ (el número no viene en las diapositivas; se ve en el diagrama de la Pro, T1 p. 13).
 
-## 2.4 El diagrama de Ramachandran «delata» la clase de proteína
+## 3.4 El diagrama de Ramachandran «delata» la clase de proteína
 
 Estos dos diagramas los he calculado con las coordenadas reales del PDB (puntos verdes = Gly):
 
 [[IMG img/emm01/f_rama_mb.jpg 48%]] [[IMG img/emm01/f_rama_gfp.jpg 48%]]
 
-- **Mioglobina** (todo hélices): casi todos los puntos están en la **zona α**.
-- **GFP** (todo láminas): casi todos están en la **zona β**.
-- Los puntos verdes de la derecha (φ > 0) son **glicinas**.
+- **Mioglobina** (todo hélices): casi todos los puntos están en la **mancha α**.
+- **GFP** (todo láminas): casi todos están en la **mancha β**.
+- Los puntos verdes de la derecha son **glicinas**.
 
-💡 **Para rayos X (Tema 6):** una estructura bien hecha tiene **casi todos sus residuos en zonas permitidas**. Si hay residuos que no son Gly en zonas prohibidas, el modelo tiene errores. El diagrama de Ramachandran se usa para **validar** estructuras.
+**Razonamiento para el examen:** si una proteína tiene los puntos **repartidos entre las dos manchas**, tiene hélices y láminas: es **α/β o α+β**.
+
+💡 **Para rayos X (Tema 6):** una estructura bien resuelta tiene **casi todos sus residuos en zonas permitidas**. Si hay residuos que **no son Gly** en zonas prohibidas, probablemente el modelo tiene **errores**. Por eso el diagrama de Ramachandran se usa para **validar** estructuras.
 
 <div class="newpage"></div>
 
-# 3. Estructura secundaria
+# 4.Estructura secundaria
 
-Cuando varios residuos seguidos tienen φ y ψ parecidos, los planos peptídicos forman un **patrón que se repite**: eso es la **estructura secundaria** (T1 p. 14). Lo que la mantiene son los **puentes de hidrógeno** entre el **C=O** de un enlace peptídico y el **N–H** de otro.
+Cuando varios residuos seguidos tienen los mismos φ y ψ, la cadena forma un **patrón que se repite**: eso es la **estructura secundaria** (T1 p. 14). La sujetan los **puentes de H del esqueleto**, entre el **C=O** de un aminoácido y el **N–H** de otro (idea 2).
 
-## 3.1 La hélice α
+**¿Por qué existen hélices y láminas?** El esqueleto está lleno de C=O y N–H. Dentro de una proteína (o de una membrana) **no hay agua** con la que emparejarlos, y un C=O o un N–H sin pareja cuesta mucha energía. La hélice α y la lámina β son **las dos formas de que el esqueleto se empareje consigo mismo**.
+
+## 4.1 La hélice α
 
 [[IMG img/emm01/d33.jpg 49%]] [[IMG img/emm01/d34.jpg 49%]]
 
 <p class="cap">T1 p. 17: hélices α, 3₁₀ y π, y la tabla de sus parámetros.</p>
 
-| Dato | Hélice α | Para que te acuerdes |
-|---|---|---|
-| Residuos por vuelta | **3,6** | «3 y pico» |
-| Elevación por residuo | **0,15 nm** (1,5 Å) | Paso de vuelta = 3,6 × 0,15 = 0,54 nm |
-| Puente de H | **C=O del residuo i con N–H del i+4** | Cada residuo «agarra» al que está 4 más allá |
-| Sentido | **Dextrógira** | Gira como un tornillo normal |
-| Cadenas laterales | Apuntan **hacia fuera** | El interior lo llena el esqueleto |
-| Dipolo | Extremo N **+**, extremo C **−** | Todos los C=O apuntan hacia el mismo lado |
+**Cómo funciona:** la cadena se enrolla como un **muelle** hasta que el **C=O de cada residuo (i) queda justo delante del N–H del residuo i+4** y forman un puente de H. Como **cada residuo hace lo mismo**, **todos los C=O y N–H del esqueleto quedan emparejados** dentro de la propia hélice. Por eso es tan estable.
 
-**Hélices raras** (misma tabla): la **3₁₀** (3 residuos por vuelta, puente i→i+3, más estrecha) y la **π** (4,4 residuos por vuelta, i→i+5, más ancha). Suelen ser tramos cortos.
+De ahí salen sus datos:
 
-**Hélice anfipática:** una cara tiene residuos **apolares** y la contraria **polares**. Así, la cara apolar se apoya en el interior de la proteína o en la membrana (T1 p. 18).
+- **3,6 residuos por vuelta**: es lo que hace falta para que el i quede frente al i+4.
+- **0,15 nm de subida por residuo**: una vuelta mide 3,6 × 0,15 = 0,54 nm.
+- **Dextrógira:** gira como un tornillo normal.
+- **Las cadenas laterales apuntan hacia fuera**, porque el centro lo llena el esqueleto.
+- **Dipolo:** todos los C=O miran hacia el mismo lado, así que la hélice es como un pequeño imán, con el extremo N **+** y el extremo C **−**.
 
-[[IMG img/emm01/d36.jpg 55%]]
+**Hélices raras** (misma tabla): la **3₁₀** (puente i→i+3, más estrecha, 3 residuos por vuelta) y la **π** (i→i+5, más ancha, 4,4 residuos por vuelta). Suelen ser tramos cortos.
 
-## 3.2 La hélice de poliprolina II (PPII)
+## 4.2 Hélices con una cara de aceite: anfipáticas y superhélices
 
-Es una hélice **levógira**, muy estirada, de **3 residuos por vuelta** y **sin puentes de H internos** (T1 p. 19). Abunda en lazos y en las **proteínas desordenadas (IDPs)**. Tres hélices PPII enrolladas forman el **colágeno** (apartado 10).
+Si la hélice da una vuelta cada 3,6 residuos, **los residuos i, i+3/i+4 e i+7 quedan del mismo lado**. Si en esas posiciones pones aminoácidos apolares, la hélice tiene **una cara de aceite y otra de agua**: es una **hélice anfipática** (T1 p. 18). La cara apolar se apoya en el interior de la proteína o en la membrana.
 
-## 3.3 Las láminas β
+[[IMG img/emm01/d36.jpg 50%]]
 
-Una **hebra β** es un tramo de cadena casi estirado. Una sola hebra no es estable: necesita **otra hebra al lado** para formar puentes de H entre ellas. Varias hebras juntas forman una **lámina β** (T1 p. 22).
+[[IMG img/emm01/f_rueda.jpg 100%]]
+
+**De aquí sale la «héptada» de las superhélices (coiled coils, apartado 7.2).** 2 vueltas ≈ 7 residuos. Si pones hidrofóbicos en las posiciones **a y d** de cada grupo de 7 (**abcdefg**), quedan en **una franja recta a lo largo de la hélice**. Dos hélices se pegan por esa franja y se enrollan una sobre otra. No hay que memorizar «Leu cada 7»: **sale de 3,6 residuos por vuelta**.
+
+## 4.3 La hélice de poliprolina II (PPII)
+
+Es una hélice **levógira**, muy **estirada**, de **3 residuos por vuelta** y **sin puentes de H internos** (T1 p. 19). Como no se sujeta a sí misma, aparece donde la cadena está expuesta al agua: en lazos y en las **proteínas desordenadas (IDPs)**. Tres hélices PPII enrolladas forman el **colágeno** (apartado 10.3).
+
+## 4.4 Las láminas β
+
+Una **hebra β** es un tramo de cadena **casi estirado**, en zigzag. Una hebra sola no puede emparejar sus C=O y N–H consigo misma, así que **necesita otra hebra al lado**: los puentes de H van **de una hebra a la de al lado**. Varias hebras juntas forman una **lámina β** (T1 p. 22).
 
 [[IMG img/emm01/d43.jpg 49%]] [[IMG img/emm01/d44.jpg 49%]]
 
-<p class="cap">T1 p. 22: láminas paralelas y antiparalelas, y la lámina β, que se suele combar.</p>
+<p class="cap">T1 p. 22: láminas paralelas y antiparalelas, y la lámina β torcida.</p>
 
-- **Antiparalela:** las hebras vecinas van en **sentido contrario** (↑↓↑↓). Los puentes de H están rectos y son más estables. Es la más común.
-- **Paralela:** las hebras van en el **mismo sentido** (↑↑↑). Para pasar del final de una al principio de la siguiente hace falta un **conector largo**, que suele ser una hélice (motivo β-α-β, apartado 4).
+- **Antiparalela:** las hebras vecinas van **en sentidos contrarios** (↑↓↑↓). Los puentes de H quedan **rectos** y son más fuertes. Para pasar de una hebra a la siguiente basta **un giro corto** (una horquilla), así que es la más fácil de construir y la más común.
+- **Paralela:** las hebras van **en el mismo sentido** (↑↑↑). **Problema:** la hebra 1 acaba arriba y la 2 tiene que empezar abajo, así que hace falta un **conector largo que vuelva atrás**, normalmente una hélice. Esto es el motivo β-α-β (apartado 5) y explica por qué las láminas paralelas siempre van con hélices.
+- **Las cadenas laterales se alternan arriba y abajo** por el zigzag. Por eso **una cara de la lámina puede ser de aceite y la otra de agua** si los residuos se alternan apolar-polar. Esto sale en los **barriles β** y en la **seda** (apartados 9 y 10).
 - **Las láminas no son planas:** están **torcidas** (T1 p. 22).
-- En los dibujos, las hebras son **flechas** que apuntan del N al C.
+- En los dibujos, las hebras son **flechas** que apuntan del extremo N al C.
 
-## 3.4 Giros y lazos
+## 4.5 Giros y lazos
 
 Los **giros** cambian bruscamente la dirección de la cadena (T1 p. 23–24):
 
-- **giro β:** 4 residuos, con puente de H entre el O del residuo i y el N del i+3. Abundan **Pro y Gly** (en el tipo II, la posición i+2 es siempre **Gly**). Son el **25 %** de los residuos;
-- **giro γ:** 3 residuos (puente i→i+2);
+- **giro β:** 4 residuos, con un puente de H entre el residuo i y el i+3. Abundan **Gly** (flexible, se dobla sin chocar) y **Pro** (ya viene doblada). En el tipo II, la posición i+2 es siempre **Gly**. Son el **25 %** de los residuos.
+- **giro γ:** 3 residuos (puente i→i+2).
 - **giro α:** 5 residuos (puente i→i+4).
 
-Los **lazos** son tramos sin patrón fijo, normalmente en la superficie.
+Los **lazos** son tramos sin patrón fijo y suelen estar en la superficie, en contacto con el agua.
 
 <div class="newpage"></div>
 
-# 4. Motivos (estructura supersecundaria) y diagramas topológicos
+# 5.Motivos (estructura supersecundaria) y diagramas topológicos
 
-## 4.1 Cómo se dibuja una proteína
+## 5.1 Cómo se dibuja una proteína
 
 Hay tres formas de dibujar la misma proteína (T1 p. 25, con la plastocianina):
 
 [[IMG img/emm01/d50.jpg 70%]]
 
 - **cadena principal:** todos los átomos. No se entiende nada;
-- **diagrama de Richardson** (dibujo de cintas): hélices como **espirales** y hebras como **flechas**. Es el que usan casi todas las figuras de los exámenes;
-- **diagrama topológico:** un esquema plano con **flechas o triángulos (hebras) y cilindros o círculos (hélices)**, unidos en el orden de la secuencia. Sirve para ver **en qué orden se conectan** los elementos.
+- **diagrama de Richardson** (cintas): hélices como **espirales** y hebras como **flechas**. Es el que usan casi todas las figuras de examen;
+- **diagrama topológico:** un esquema plano con **flechas (hebras) y cilindros o círculos (hélices)** en el orden de la secuencia. Sirve para ver **en qué orden se conectan** los elementos.
 
-## 4.2 Los motivos
+## 5.2 Los motivos: las piezas de Lego
 
-Un **motivo** es una combinación sencilla de 2–4 elementos de estructura secundaria que aparece en muchas proteínas (T1 p. 26). Son las **piezas de Lego** con las que se construyen los plegamientos.
+Un **motivo** es una combinación sencilla de 2–4 elementos de estructura secundaria que aparece en muchas proteínas (T1 p. 26). Son las **piezas de Lego** con las que se construyen los plegamientos. Cada uno existe **por una razón geométrica**.
 
 ### Hélice-giro-hélice (HTH)
 
-Dos hélices unidas por un giro corto (T1 p. 26). Aparece en proteínas que **unen Ca²⁺** (el lazo tiene Asp y Glu, que agarran el calcio, y una Gly en la posición 6 para permitir el giro; ⚠️ se llama «mano EF», nombre que no viene en las diapositivas) y en las que **unen DNA** (Tema 14: la segunda hélice entra en el surco mayor).
+Dos hélices unidas por un giro corto (T1 p. 26). Aparece en proteínas que **unen Ca²⁺**: el lazo tiene Asp y Glu, que con su carga − agarran el Ca²⁺, y una Gly que permite el giro. ⚠️ Se llama «mano EF», nombre que no viene en las diapositivas. También aparece en las que **unen DNA** (Tema 14): la segunda hélice tiene el tamaño justo para **entrar en el surco mayor**.
 
 [[IMG img/emm01/d52.jpg 55%]]
 
 ### Horquilla β (*hairpin*)
 
-**Dos hebras antiparalelas seguidas, unidas por un giro corto** (T1 p. 29). Es el motivo más sencillo.
+**Dos hebras antiparalelas seguidas, unidas por un giro corto** (T1 p. 29). Es la forma más barata de hacer una lámina: la cadena llega al final de una hebra, gira y vuelve pegada a sí misma.
 
 [[IMG img/emm01/m_hairpin.jpg 30%]] [[IMG img/emm01/d58.jpg 49%]]
 
@@ -271,7 +341,7 @@ Dos hélices unidas por un giro corto (T1 p. 26). Aparece en proteínas que **un
 
 ### β-α-β
 
-**Dos hebras paralelas de la misma lámina, conectadas por una hélice α** que pasa por encima (T1 p. 30). Es la forma de unir dos hebras paralelas: hace falta un conector largo que «vuelva atrás». La hélice se apoya sobre la lámina por **efecto hidrofóbico**. ⚠️ El cruce es casi siempre **dextrógiro** (esto no viene escrito en la diapositiva).
+**Dos hebras paralelas de la misma lámina, conectadas por una hélice α** que pasa por encima (T1 p. 30). **Por qué existe:** dos hebras paralelas no se pueden unir con un giro corto (la primera acaba arriba y la segunda empieza abajo), así que hace falta un conector que **vuelva atrás**, y una hélice lo hace bien. Además, la hélice **tapa con su cara apolar** la cara apolar de la lámina (efecto hidrofóbico). ⚠️ El cruce es casi siempre **dextrógiro** (no viene escrito en la diapositiva).
 
 [[IMG img/emm01/m_bab.jpg 33%]] [[IMG img/emm01/d59.jpg 49%]]
 
@@ -283,11 +353,11 @@ Dos hélices unidas por un giro corto (T1 p. 26). Aparece en proteínas que **un
 
 ### Greca (*greek key*)
 
-**Cuatro hebras antiparalelas.** Las tres primeras van seguidas, una al lado de otra, y la **cuarta vuelve y se coloca junto a la primera** (T1 p. 30). Se llama así por el dibujo de las cerámicas griegas.
+**Cuatro hebras antiparalelas.** Las tres primeras van seguidas, una al lado de otra (como horquillas), y la **cuarta vuelve por un lazo largo y se coloca junto a la primera** (T1 p. 30). Se llama así por el dibujo de las cerámicas griegas.
 
 ### *Jelly roll* (brazo de gitano)
 
-**Ocho hebras antiparalelas en dos láminas** (T1 p. 31). Imagina una horquilla muy larga (hebras 1-2-3-4 emparejadas con 8-7-6-5) que **se enrolla sobre sí misma** como un brazo de gitano. Al final quedan **dos láminas enfrentadas** (un **sándwich β**).
+**Ocho hebras antiparalelas en dos láminas** (T1 p. 31). Coge una cinta, dóblala por la mitad (una horquilla muy larga: hebras 1-2-3-4 emparejadas con 8-7-6-5) y **enróllala como un brazo de gitano**. Al aplastarla quedan **dos láminas enfrentadas** (un **sándwich β**), y las hebras que quedan juntas **no son seguidas** en la secuencia.
 
 [[IMG img/emm01/d60.jpg 49%]] [[IMG img/emm01/d61.jpg 49%]]
 
@@ -307,67 +377,69 @@ Dos hélices unidas por un giro corto (T1 p. 26). Aparece en proteínas que **un
 
 <div class="newpage"></div>
 
-# 5. Clasificación de las estructuras
+# 6.Clasificación de las estructuras
 
-## 5.1 Dominios
+## 6.1 Dominios
 
-Un **dominio** es un trozo de la cadena que **se pliega por su cuenta**, con su propio núcleo hidrofóbico. Suelen tener entre 50 y 250 residuos. Una proteína grande suele tener varios dominios. Por ejemplo, la **transferrina** tiene **2 lóbulos y cada uno tiene 2 subdominios**.
+Un **dominio** es un trozo de la cadena que **se pliega por su cuenta**, con **su propio núcleo hidrofóbico** (idea 1). Suelen tener entre 50 y 250 residuos. Una proteína grande suele estar hecha de varios, como un tren de vagones. Por ejemplo, la **transferrina** tiene **2 lóbulos y cada uno tiene 2 subdominios**.
 
-## 5.2 Las cuatro clases (Chothia y Levitt)
+## 6.2 Las cuatro clases (Chothia y Levitt)
 
 Se clasifican los **dominios** según su estructura secundaria (T1 p. 32):
 
-| Clase | Qué tiene | Cómo reconocerla | Ejemplos |
+| Clase | Qué tiene | Cómo se ve | Ejemplos |
 |---|---|---|---|
 | **α** | Solo hélices | Todo rojo | Mioglobina, citocromo b562, bacteriorrodopsina |
 | **β** | Solo láminas (casi siempre antiparalelas) | Todo azul | GFP, inmunoglobulinas, *jelly roll*, propulsores |
-| **α/β** | Hélices y hebras **alternadas** en la secuencia (β-α-β-α…), láminas **paralelas** | Lámina central rodeada de hélices | Barril TIM, flavodoxina, LDH, herradura |
-| **α+β** | Hélices y hebras **en zonas separadas** de la secuencia, láminas **antiparalelas** | Una zona roja y otra azul, separadas | Lisozima, ubiquitina, IL-8 |
+| **α/β** | Hélices y hebras **alternadas** en la secuencia (β-α-β-α…); láminas **paralelas** | Lámina central rodeada de hélices | Barril TIM, flavodoxina, LDH, herradura |
+| **α+β** | Hélices y hebras **en zonas separadas** de la secuencia; láminas **antiparalelas** | Una zona roja y otra azul, separadas | Lisozima, ubiquitina, IL-8 |
 
 [[IMG img/emm01/d63.jpg 49%]] [[IMG img/emm01/d64.jpg 49%]]
 
 <p class="cap">T1 p. 32: clasificación de Chothia y Levitt, y CATH.</p>
 
-**La diferencia entre α/β y α+β** es la que más se confunde. Las dos tienen hélices y hebras, pero:
+**α/β frente a α+β, entendido (es lo que más se confunde):**
 
-- en **α/β**, la cadena **va y viene** entre hebra y hélice (β-α-β-α…). Las hebras son **paralelas** y las hélices **las rodean**;
-- en **α+β**, primero van unas y luego otras: hay una **parte α** y una **parte β**, y las hebras suelen ser **antiparalelas** (T1 p. 39).
+- En **α/β**, la cadena **va y viene**: hebra, hélice, hebra, hélice… Cada hélice sirve para **volver** al principio de la siguiente hebra, así que las hebras quedan **paralelas** (apartado 4.4) y **las hélices rodean la lámina**. Es el β-α-β repetido.
+- En **α+β**, la proteína tiene **una parte de hélices y otra de láminas**, como una casa con una planta de cada. Las hebras se conectan entre sí por horquillas, así que son **antiparalelas** (T1 p. 39).
 
-## 5.3 CATH y SCOP
+**Pregunta para decidir:** ¿las hélices están **entre** las hebras o **aparte**?
 
-Son las **bases de datos** que clasifican todos los dominios del PDB (T1 p. 32–33). **CATH** tiene cuatro niveles, uno por letra:
+## 6.3 CATH y SCOP
+
+Son las **bases de datos** que clasifican todos los dominios del PDB (T1 p. 32–33). **CATH** tiene cuatro niveles, uno por letra, de lo más general a lo más concreto:
 
 | Nivel | Qué mira | Ejemplo con el barril TIM |
 |---|---|---|
-| **C**lase | Estructura secundaria | α/β |
+| **C**lase | Qué estructura secundaria tiene | α/β |
 | **A**rquitectura | Forma global, sin mirar el orden de conexión | Barril α/β |
-| **T**opología | Forma + orden de conexión de los elementos | Barril TIM |
+| **T**opología | Forma + orden en que se conectan los elementos | Barril TIM |
 | **H**omología | Parentesco evolutivo | Superfamilia de la triosa fosfato isomerasa |
 
 **SCOP** hace lo mismo con otros nombres (clase, *fold*, superfamilia, familia).
 
 <div class="newpage"></div>
 
-# 6. Proteínas <span style="text-transform:none">α</span>
+# 7.Proteínas <span style="text-transform:none">α</span>
 
-Solo tienen hélices (T1 p. 33–34).
+Solo tienen hélices (T1 p. 33–34). Lo que decide la forma es **cómo se juntan las caras de aceite** de las hélices anfipáticas.
 
-## 6.1 Haces (fardos) de hélices
+## 7.1 Haces (fardos) de hélices
 
-Varias hélices **antiparalelas** con los ejes **casi paralelos**, empaquetadas como un manojo de lápices. El ejemplo del profesor es el **citocromo b562**: un **haz de 4 hélices** con un hemo.
+Varias hélices **antiparalelas** con los ejes **casi paralelos**, empaquetadas como un **manojo de lápices** con las caras de aceite hacia dentro. El ejemplo del profesor es el **citocromo b562**: un **haz de 4 hélices** con un hemo.
 
 [[IMG img/emm01/t_b562.jpg 30%]] [[IMG img/emm01/d67.jpg 49%]]
 
 <p class="cap">Izquierda: citocromo b562 (PDB 256B). Derecha: T1 p. 34.</p>
 
-**Cómo encajan dos hélices:**
+**Cómo encajan dos hélices:** sus superficies son rugosas, porque están llenas de cadenas laterales, y se acoplan como dos piezas que encajan:
 
 - **botón-ojal** (*knobs into holes*): las cadenas laterales de una hélice (botones) entran en los huecos de la otra (ojales). El ángulo entre hélices es de unos **20°**;
 - **crestas-ranuras** (*ridges into grooves*): las filas de cadenas laterales de una encajan en los surcos de la otra, con ángulos de ~20° o ~50°.
 
-## 6.2 Superhélices (*coiled coils*)
+## 7.2 Superhélices (*coiled coils*)
 
-Dos o más hélices **enrolladas una sobre otra**, como una cuerda (T1 p. 28). Necesitan una **secuencia periódica**: la **héptada «abcdefg»**, con residuos hidrofóbicos en **a y d** (Leu en d, Val/Ile en a). Esos residuos forman una «cremallera» hidrofóbica entre las dos hélices.
+Dos o más hélices **enrolladas una sobre otra**, como una cuerda (T1 p. 28). Ya sabes por qué existen (apartado 4.2): la **héptada abcdefg** con hidrofóbicos en **a y d** (Leu en d, Val/Ile en a) crea una franja de aceite, y dos hélices la esconden juntándose.
 
 Ejemplos: la **cremallera de leucinas** (GCN4) y la **queratina** (T1 p. 41).
 
@@ -375,103 +447,103 @@ Ejemplos: la **cremallera de leucinas** (GCN4) y la **queratina** (T1 p. 41).
 
 <p class="cap">Izquierda: cremallera de leucinas de GCN4 (PDB 2ZTA), dos hélices de colores distintos. Derecha: T1 p. 28.</p>
 
-**Cómo reconocer un *coiled coil*:** es **muy alargado**, está formado por **2–3 hélices larguísimas enrolladas** y no tiene un núcleo globular.
+**Cómo reconocerla:** es **muy alargada**, con **2–3 hélices larguísimas enrolladas** y sin núcleo globular.
 
-## 6.3 Globinas
+## 7.3 Globinas
 
-**Aspecto esférico** (T1 p. 34). Son **8 hélices (A–H)** unidas por lazos de longitud variable, con un **hemo** encajado en un bolsillo. Las hélices que van seguidas en la secuencia **no quedan al lado** en la estructura.
+**Aspecto esférico** (T1 p. 34): **8 hélices (A–H)** unidas por lazos de longitud variable, con un **hemo** encajado en un bolsillo. El hemo es plano y muy apolar, así que queda **metido en un bolsillo de aceite** entre las hélices. Las hélices que van seguidas en la secuencia **no quedan al lado** en la estructura.
 
 [[IMG img/emm01/t_mb.jpg 45%]] [[IMG img/emm01/d68.jpg 49%]]
 
 <p class="cap">Izquierda: mioglobina (PDB 1A6M) con el hemo en barras. Derecha: T1 p. 34.</p>
 
-**Cómo reconocerla:** es una bola **toda roja**, con hélices que se cruzan en distintos ángulos (no paralelas como en un haz) y un **grupo hemo**.
+**Cómo reconocerla:** una bola **toda roja**, con hélices que se cruzan en distintos ángulos (no paralelas como en un haz) y un **grupo hemo**.
 
 <div class="newpage"></div>
 
-# 7. Proteínas <span style="text-transform:none">α</span>/<span style="text-transform:none">β</span>
+# 8.Proteínas <span style="text-transform:none">α</span>/<span style="text-transform:none">β</span>
 
-Hélices y hebras alternadas, con **láminas paralelas** (T1 p. 35–36). Son **las más abundantes** en las enzimas.
+Hélices y hebras alternadas, con **láminas paralelas** (T1 p. 35–36). Son las más abundantes entre las enzimas. **Todas son el β-α-β repetido**: lo que cambia es si la lámina se cierra (barril), se queda abierta o se curva.
 
-## 7.1 Barril α/β o barril TIM
+## 8.1 Barril α/β o barril TIM
 
 [[IMG img/emm01/t_tim_top.jpg 40%]] [[IMG img/emm01/t_tim_rb.jpg 40%]]
 
 <p class="cap">Triosa fosfato isomerasa (PDB 7TIM) vista desde arriba del barril: izquierda por estructura secundaria y derecha en arcoíris (N azul → C rojo).</p>
 
-Es el plegamiento más famoso (T1 p. 35):
+**Cómo se construye, entendido:** repite **8 veces** una unidad **β-α**. Cada hebra va hacia arriba y su hélice baja por fuera para volver a empezar (como en el β-α-β), así que:
 
-- **8 unidades β-α** seguidas: **8 hebras paralelas** forman un **barril en el centro** y **8 hélices** lo rodean por fuera;
-- es grande: **más de 200 residuos**;
-- es muy **regular y simétrico**;
-- tiene un **núcleo hidrofóbico** y la interfase hoja-hélice es de **Val, Leu, Ile**;
-- **el centro activo** está siempre en los **lazos del extremo C de las hebras**, en la «boca» del barril.
+- las **8 hebras** quedan **paralelas** y, al ir girando, se cierran en un **barril en el centro**;
+- las **8 hélices** quedan **todas por fuera**, rodeando el barril;
+- entre la lámina y las hélices hay un **núcleo hidrofóbico** de **Val, Leu e Ile**;
+- es grande (**más de 200 residuos**) y muy **regular y simétrico**;
+- **el centro activo** está siempre en los **lazos del extremo C de las hebras**, en la «boca» del barril (T1 p. 35).
 
 [[IMG img/emm01/t_tim_side.jpg 38%]] [[IMG img/emm01/d70.jpg 49%]]
 
 <p class="cap">Izquierda: el mismo barril visto de lado. Derecha: T1 p. 35.</p>
 
-**Cómo reconocerlo:** visto **desde arriba**, es un **anillo de hélices rojas** con un **círculo de hebras azules dentro**, como una rosquilla. En el arcoíris se ve que la cadena **va dando la vuelta** como las agujas del reloj.
+**Cómo reconocerlo:** visto **desde arriba** es una **rosquilla**: un **anillo de hélices rojas** con un **círculo de hebras azules dentro**. En el arcoíris se ve que la cadena **va dando la vuelta**.
 
-## 7.2 Lámina α/β abierta (tipo Rossmann)
+## 8.2 Lámina α/β abierta (tipo Rossmann)
 
-**Una lámina central** (no cerrada en barril) con **hélices a los dos lados** (T1 p. 36). Es muy variable: cambia el número de hebras, no tienen por qué estar seguidas y puede haber hebras paralelas y antiparalelas. El **centro activo** está en una **ranura**. Ejemplo del profesor: la **lactato deshidrogenasa**, cuyo dominio de unión al NAD⁺ es un plegamiento de Rossmann. Otro ejemplo es la **flavodoxina**.
+La misma idea, pero **la lámina no se cierra**: queda **una lámina central con hélices a los dos lados** (T1 p. 36). Es muy variable: cambia el número de hebras, no tienen por qué ir seguidas y puede haber alguna antiparalela. El **centro activo** está en una **ranura** donde cambia el orden de las hebras. Ejemplo del profesor: la **lactato deshidrogenasa**, cuyo dominio de unión al NAD⁺ es un plegamiento de Rossmann. Otro ejemplo es la **flavodoxina**.
 
 [[IMG img/emm01/t_ldh.jpg 36%]] [[IMG img/emm01/d71.jpg 49%]]
 
 <p class="cap">Izquierda: dominio de unión a NAD de la lactato deshidrogenasa (PDB 1PZG, residuos 20–165). Derecha: T1 p. 36.</p>
 
-**Cómo reconocerla:** es un **«sándwich» rojo-azul-rojo**: una lámina azul en medio, vista de canto o de frente, con hélices rojas **por delante y por detrás**.
+**Cómo reconocerla:** un **sándwich rojo-azul-rojo**: una lámina azul en medio con hélices rojas **por delante y por detrás**.
 
-## 7.3 Herradura (repeticiones ricas en leucina, LRR)
+## 8.3 Herradura (repeticiones ricas en leucina, LRR)
 
 Unidades **β-lazo-α** repetidas muchas veces (T1 p. 36):
 
 - las **hebras** forman una **lámina paralela curvada** por la **cara interna**;
 - las **hélices** quedan todas en la **cara externa**;
-- las **leucinas** forman el núcleo hidrofóbico entre la lámina y las hélices.
+- las **leucinas** (de ahí el nombre) forman el núcleo hidrofóbico entre las dos capas.
 
-Ejemplo: el **inhibidor de ribonucleasa**.
+**¿Por qué se curva?** Las hélices de fuera ocupan más espacio que las hebras de dentro, así que la cadena se dobla como una herradura. Ejemplo: el **inhibidor de ribonucleasa**.
 
 [[IMG img/emm01/t_lrr.jpg 45%]] [[IMG img/emm01/d72.jpg 49%]]
 
 <p class="cap">Izquierda: inhibidor de ribonucleasa (PDB 1A4Y). Derecha: T1 p. 36.</p>
 
-**Cómo reconocerla:** tiene **forma de herradura o de «C»**, con hebras **azules por dentro** y hélices **rojas por fuera**. Es inconfundible.
+**Cómo reconocerla:** forma de **herradura o de «C»**, con hebras **azules por dentro** y hélices **rojas por fuera**.
 
 <div class="newpage"></div>
 
-# 8. Proteínas <span style="text-transform:none">β</span>
+# 9.Proteínas <span style="text-transform:none">β</span>
 
-Solo láminas, sobre todo **antiparalelas**, porque se unen por horquillas y **no necesitan grandes lazos** (T1 p. 37).
+Solo láminas, sobre todo **antiparalelas**, porque se conectan por horquillas y **no necesitan conectores largos** (T1 p. 37). El problema de una lámina sola es que tiene **dos caras** y una queda expuesta. Las soluciones son **cerrarla** (barril), **ponerle otra lámina enfrente** (sándwich) o **ponerla en círculo** (propulsor).
 
-## 8.1 Barriles β
+## 9.1 Barriles β
 
-Una lámina **antiparalela** que **se cierra sobre sí misma** formando un cilindro. Se construye con **horquillas β adyacentes**. Los residuos **hidrófilos e hidrófobos se alternan**, porque en una hebra las cadenas laterales apuntan una hacia dentro y otra hacia fuera (T1 p. 37).
+Una lámina **antiparalela** que **se cierra sobre sí misma** formando un cilindro, construida con **horquillas β adyacentes** (T1 p. 37). Como en una hebra las cadenas laterales **se alternan** dentro-fuera, los residuos **hidrófilos e hidrófobos se alternan**: los de aceite quedan **dentro** del barril (o fuera, si está en una membrana) y los de agua al otro lado.
 
-Ejemplo: la **GFP** (proteína verde fluorescente) es un barril de **11 hebras** con una hélice que pasa **por dentro** y lleva el cromóforo.
+Ejemplo: la **GFP**, un barril de **11 hebras** con una hélice que pasa **por dentro** y lleva el cromóforo.
 
 [[IMG img/emm01/t_gfp.jpg 36%]] [[IMG img/emm01/t_gfp_top.jpg 36%]]
 
 <p class="cap">GFP (PDB 1EMA) de lado y desde arriba.</p>
 
-**Cómo reconocerlo:** de lado es una **«lata» de hebras azules casi paralelas al eje**; desde arriba es un **anillo de hebras azules**. **No hay hélices rodeándolo**: esa es la diferencia con el barril TIM.
+**Cómo reconocerlo:** de lado es una **«lata» de hebras azules**; desde arriba es un **anillo de hebras azules**. **No hay hélices rodeándolo**: esa es la diferencia con el barril TIM.
 
-## 8.2 Propulsores β (*up-down*)
+## 9.2 Propulsores β
 
-**Láminas de 4 hebras** antiparalelas (las **palas**), unidas por lazos largos, colocadas **en círculo** alrededor de un eje central (T1 p. 38). Suelen tener **4 a 8 palas**. El ejemplo del profesor es la **neuraminidasa (sialidasa)**, con 6 palas.
+**Láminas de 4 hebras** antiparalelas (las **palas**) colocadas **en círculo** alrededor de un eje central (T1 p. 38), cada una apoyada en la siguiente. Suelen tener **de 4 a 8 palas**. El ejemplo del profesor es la **neuraminidasa (sialidasa)**, con 6 palas.
 
 [[IMG img/emm01/t_neu.jpg 40%]] [[IMG img/emm01/t_neu_rb.jpg 40%]]
 
 <p class="cap">Sialidasa (PDB 1EUR) vista desde el eje del propulsor. En el arcoíris se ve que cada pala es un tramo seguido de la secuencia.</p>
 
-[[IMG img/emm01/d75.jpg 60%]]
+[[IMG img/emm01/d75.jpg 55%]]
 
-**Cómo reconocerlo:** visto de frente, es un **«molinillo» o una flor** de 4–8 pétalos de hebras azules, con un **agujero o canal en el centro**.
+**Cómo reconocerlo:** de frente es un **molinillo o una flor** de 4–8 pétalos de hebras azules, con un **agujero en el centro**.
 
-## 8.3 Grecas: sándwiches β
+## 9.3 Grecas: sándwiches β
 
-Dos láminas antiparalelas enfrentadas, con conexiones de tipo **greca**. Son estructuras **quirales**: la greca siempre gira hacia el mismo lado (T1 p. 37–38). Ejemplos:
+**Dos láminas antiparalelas enfrentadas por sus caras de aceite**, con conexiones de tipo **greca**. Son estructuras **quirales**: la greca siempre gira hacia el mismo lado (T1 p. 37–38). Ejemplos:
 
 - la **γ-cristalina** del cristalino: dos dominios, cada uno con dos grecas (T1 p. 38);
 - la **plastocianina** (T1 p. 25);
@@ -481,34 +553,34 @@ Dos láminas antiparalelas enfrentadas, con conexiones de tipo **greca**. Son es
 
 <p class="cap">Izquierda: γ-cristalina (PDB 1ELP), dos dominios. Derecha: T1 p. 38.</p>
 
-## 8.4 *Jelly roll*
+## 9.4 *Jelly roll*
 
-También es un **sándwich β** de dos láminas, pero las 8 hebras están conectadas como en el brazo de gitano (apartado 4). Ejemplos: el **TNF-α**, las proteínas de la cápside de muchos **virus**, la concanavalina A y la proteína YPM de la diapositiva (T1 p. 31).
+También es un **sándwich β** de dos láminas, pero las 8 hebras están conectadas como en el brazo de gitano (apartado 5.2). Ejemplos: el **TNF-α**, las proteínas de la cápside de muchos **virus**, la concanavalina A y la proteína YPM de la diapositiva (T1 p. 31).
 
 [[IMG img/emm01/t_tnf.jpg 30%]] [[IMG img/emm01/t_tnf_rb.jpg 30%]]
 
 <p class="cap">Monómero de TNF-α (PDB 1TNF). En el arcoíris se ve que las hebras que quedan juntas no son seguidas en la secuencia.</p>
 
-**Greca o *jelly roll*?** Las dos son sándwiches β. **En el examen, con una imagen 3D sin colores por secuencia, basta con decir «sándwich β (tipo greca / *jelly roll*)»** y explicar por qué. Para distinguirlas hay que seguir la cadena (arcoíris o diagrama topológico):
+**¿Greca o *jelly roll*?** Las dos son sándwiches β, y **con una imagen 3D en colores normales no se pueden distinguir**, porque lo que cambia es **el orden de conexión**, no la forma. En el examen basta con decir **«sándwich β (tipo greca / *jelly roll*)»** y explicar por qué. Si te dan el arcoíris o el diagrama topológico:
 
 - *jelly roll*: **8 hebras**, con lazos que **cruzan de una lámina a la otra** por los dos extremos;
 - greca: grupos de **4 hebras** en los que la última vuelve junto a la primera.
 
-## 8.5 Hélice β paralela
+## 9.5 Hélice β paralela
 
-Las hebras **no forman una lámina plana**, sino que la cadena **da vueltas como un muelle**: en cada vuelta pone 2 o 3 hebras cortas. Las vueltas se apilan y forman **láminas paralelas** a lo largo del eje (T1 p. 39). Ejemplo: la **pectato liasa**.
+Las hebras **no forman una lámina plana**: la cadena **da vueltas como un muelle** y en cada vuelta pone 2 o 3 hebras cortas. Al apilarse las vueltas, las hebras de una vuelta quedan encima de las de la anterior y forman **láminas paralelas** a lo largo del eje (T1 p. 39). Ejemplo: la **pectato liasa**.
 
 [[IMG img/emm01/t_pel.jpg 32%]] [[IMG img/emm01/d77.jpg 49%]]
 
 <p class="cap">Izquierda: pectato liasa C (PDB 1AIR). Derecha: T1 p. 39.</p>
 
-**Cómo reconocerla:** es un **prisma alargado** con **muchas hebras cortas apiladas como los escalones de una escalera de caracol**, todas perpendiculares al eje largo.
+**Cómo reconocerla:** un **prisma alargado** con **muchas hebras cortas apiladas como escalones**, perpendiculares al eje largo.
 
 <div class="newpage"></div>
 
-# 9. Proteínas <span style="text-transform:none">α</span>+<span style="text-transform:none">β</span> y proteínas pequeñas
+# 10.Proteínas <span style="text-transform:none">α</span>+<span style="text-transform:none">β</span>, pequeñas, fibrosas, de membrana y desordenadas
 
-## 9.1 α+β
+## 10.1 α+β
 
 Las hélices y las hebras están **separadas en la secuencia**, no alternadas, y las láminas suelen ser **antiparalelas** (T1 p. 39). Ejemplos: la **interleucina 8** (una lámina de 3 hebras con una hélice C-terminal encima), la **lisozima** y la **ubiquitina**.
 
@@ -516,9 +588,9 @@ Las hélices y las hebras están **separadas en la secuencia**, no alternadas, y
 
 <p class="cap">Izquierda: lisozima de huevo (PDB 1LYZ): una zona de hélices (roja) y otra de lámina antiparalela (azul). Derecha: T1 p. 39, IL-8.</p>
 
-## 9.2 Proteínas pequeñas
+## 10.2 Proteínas pequeñas
 
-Tienen **menos de 60 aminoácidos**, **poca estructura secundaria** y se mantienen gracias a **puentes disulfuro** o a **cationes unidos** (T1 p. 40). Como son tan pequeñas, **no tienen un núcleo hidrofóbico suficiente** para estabilizarse solas.
+Tienen **menos de 60 aminoácidos** y **poca estructura secundaria**, y se mantienen gracias a **puentes disulfuro** o a **cationes unidos** (T1 p. 40). **¿Por qué?** Son tan pequeñas que **no tienen suficientes residuos para formar un núcleo de aceite** (idea 1) que las sujete. La solución es **graparlas con enlaces covalentes S–S** entre Cys.
 
 [[IMG img/emm01/t_crn.jpg 38%]] [[IMG img/emm01/d79.jpg 49%]]
 
@@ -526,56 +598,50 @@ Tienen **menos de 60 aminoácidos**, **poca estructura secundaria** y se mantien
 
 ⚠️ La α-bungarotoxina de la diapositiva tiene **74 aminoácidos**, algo más de 60, pero sirve de ejemplo porque tiene **5 puentes disulfuro** y muy poca estructura.
 
-**Cómo reconocerlas:** son **muy pequeñas**, con mucho lazo gris y pocas hebras o hélices cortas. Si en la imagen se ven **Cys unidas en barras**, son los disulfuros.
+**Cómo reconocerlas:** son **muy pequeñas**, con mucho lazo gris y pocas hebras o hélices cortas. Si se ven **Cys unidas en barras**, son los disulfuros.
 
-<div class="newpage"></div>
+## 10.3 Fibrosas
 
-# 10. Proteínas fibrosas, de membrana y desordenadas
+Son **alargadas**, tienen **función estructural** y una **secuencia muy repetitiva**, y **cristalizan mal** (T1 p. 41). La secuencia que se repite es justo la que obliga a formar una estructura que se repite:
 
-## 10.1 Fibrosas
+| Proteína | Secuencia | Qué estructura le obliga a formar |
+|---|---|---|
+| **α-queratina** (pelo, uñas) | Héptadas con Leu/Ile en a y d | **Superhélice** de hélices α (apartado 4.2), con **puentes disulfuro** entre cadenas: dura e insoluble |
+| **Fibroína** (seda) | **Gly-Ser-Gly-Ala-Gly-Ala** | **Láminas β** apiladas: como las cadenas laterales se alternan arriba y abajo, **una cara es toda de Gly** y la otra de Ala/Ser. Las caras de Gly (sin cadena lateral) se apilan muy juntas: blanda y flexible |
+| **Colágeno** (tendones, hueso) | **(Gly-X-Y)ₙ**, con X e Y = Pro o **hidroxiprolina** | **Triple hélice** de 3 hélices **PPII**. La Pro fija la forma PPII. La Gly cada 3 residuos es la que queda **en el centro** de la triple hélice, **donde solo cabe un H**: no se estira |
 
-Son **alargadas**, tienen **función estructural**, una **composición de aminoácidos peculiar** y **cristalizan mal** (T1 p. 41).
-
-| Proteína | Estructura | Secuencia típica | Propiedad |
-|---|---|---|---|
-| **α-queratina** (pelo, uñas) | **Superhélice** de hélices α + **puentes disulfuro** entre cadenas | Héptadas con Leu/Ile en a y d | Dura e insoluble |
-| **Fibroína** (seda) | **Láminas β** apiladas | **Gly-Ser-Gly-Ala-Gly-Ala**: una cara de Gly y otra de Ala/Ser | Blanda y flexible |
-| **Colágeno** (tendones, hueso) | **Triple hélice** de 3 hélices **PPII** enrolladas | **(Gly-X-Y)ₙ**, con X e Y = Pro o **hidroxiprolina** | No se estira |
-
-**¿Por qué hay una Gly cada 3 residuos en el colágeno?** Porque es la que queda **en el centro de la triple hélice**, donde solo cabe un H. Las tres cadenas se unen por puentes de H **(Gly)N–H···O=C(X)** (T1 p. 20).
+Las tres cadenas del colágeno se unen por puentes de H **(Gly)N–H···O=C(X)** (T1 p. 20).
 
 [[IMG img/emm01/t_col.jpg 18%]] [[IMG img/emm01/d39.jpg 49%]]
 
 <p class="cap">Izquierda: péptido de colágeno (PDB 1BKV), tres cadenas. Derecha: T1 p. 20.</p>
 
-## 10.2 Proteínas de membrana
+## 10.4 Proteínas de membrana
 
-En la membrana, el interior de la bicapa es **hidrofóbico** y **no hay agua** para hacer puentes de H. Por eso, **todos los grupos N–H y C=O del esqueleto tienen que estar emparejados entre sí**. Solo hay dos formas de conseguirlo (T1 p. 43):
+Dentro de la membrana pasan dos cosas: el interior de la bicapa es **aceite**, así que lo que toca los lípidos tiene que ser **apolar**, y **no hay agua**, así que **todos los C=O y N–H del esqueleto tienen que estar emparejados entre sí**. Solo hay dos estructuras que lo consiguen (T1 p. 43):
 
-| Tipo | Cómo es | Ejemplo |
+| Tipo | Por qué funciona | Ejemplo |
 |---|---|---|
-| **Haces de hélices α** | Hélices transmembrana de **~20 residuos hidrofóbicos** (lo justo para cruzar la bicapa) | Bacteriorrodopsina (7 hélices) |
-| **Barriles β** | Barril de hebras antiparalelas con la **cara exterior hidrofóbica** (hacia los lípidos) y el **interior hidrofílico** (un poro) | Porinas de la membrana externa de bacterias |
+| **Haces de hélices α** | La hélice empareja todo su esqueleto ella sola (i→i+4). **~20 residuos apolares** × 0,15 nm ≈ 3 nm, justo el grosor de la bicapa | Bacteriorrodopsina (7 hélices) |
+| **Barriles β** | Una hebra sola dejaría C=O y N–H sueltos, pero en un **barril cerrado** cada hebra se empareja con sus dos vecinas. Gracias a la alternancia, la **cara exterior es apolar** (hacia los lípidos) y el **interior polar** (un poro con agua) | Porinas de la membrana externa de bacterias |
 
 [[IMG img/emm01/t_br.jpg 26%]] [[IMG img/emm01/t_porin.jpg 32%]]
 
 <p class="cap">Bacteriorrodopsina (PDB 1C3W) y porina OmpF (PDB 2OMF).</p>
 
-Las hélices de membrana suelen empaquetarse mediante **motivos GxxxG**, en los que dos Gly permiten que las hélices se acerquen mucho (T1 p. 29 y 43).
+Las hélices de membrana suelen empaquetarse mediante **motivos GxxxG**: dos Gly separadas por 3 residuos quedan en la misma cara de la hélice (apartado 4.2) y, como no tienen cadena lateral, dejan una **zona plana** por la que dos hélices se acercan mucho (T1 p. 29 y 43).
 
-## 10.3 Proteínas intrínsecamente desordenadas (IDPs)
+## 10.5 Proteínas intrínsecamente desordenadas (IDPs)
 
 **No tienen una estructura fija**: son un conjunto de conformaciones que cambian todo el rato (T1 p. 45).
 
-- Tienen **secuencias de baja complejidad**, ricas en **Gln, Ser, Pro, Gly y Ala**, y pobres en residuos hidrofóbicos.
-- Tienden a formar **PPII**.
-- Muchas **se pliegan al unirse a su diana**.
+**¿Por qué no se pliegan?** Sus secuencias son **de baja complejidad**: muy ricas en **Gln, Ser, Pro, Gly y Ala** (o en aminoácidos cargados) y **pobres en residuos hidrofóbicos**. **Sin aceite no hay núcleo hidrofóbico** (idea 1) y no hay nada que empuje a plegarse. Tienden a formar **PPII**, y muchas **se pliegan al unirse a su diana**.
 
 [[IMG img/emm01/d89.jpg 49%]] [[IMG img/emm01/d90.jpg 49%]]
 
 <p class="cap">T1 p. 45: proteína Tau y distintos grados de desorden.</p>
 
-💡 **Sale en los exámenes:** la **protimosina α** es una IDP. Así se reconoce una IDP con las técnicas de los otros temas:
+💡 **Sale en los exámenes:** la **protimosina α** es una IDP. Así se reconoce una IDP con las técnicas de los otros temas (lo entenderás en cada tema):
 
 | Técnica | Qué se ve si es una IDP |
 |---|---|
@@ -586,7 +652,7 @@ Las hélices de membrana suelen empaquetarse mediante **motivos GxxxG**, en los 
 
 <div class="newpage"></div>
 
-# 11. Chuleta: cómo identificar una estructura en 3D
+# 11.Chuleta: cómo identificar una estructura en 3D
 
 ## Paso 1: ¿qué colores hay?
 
@@ -594,7 +660,7 @@ Las hélices de membrana suelen empaquetarse mediante **motivos GxxxG**, en los 
 |---|---|
 | Todo rojo (hélices) | **α** → paso 2A |
 | Todo azul (hebras) | **β** → paso 2B |
-| Una lámina azul **rodeada** de hélices rojas, alternadas | **α/β** → paso 2C |
+| Una lámina azul **rodeada** de hélices rojas | **α/β** → paso 2C |
 | Una zona roja **separada** de una zona azul | **α+β** |
 | Casi todo gris, muy pequeña, con Cys en barras | **Proteína pequeña** (disulfuros) |
 
@@ -631,15 +697,15 @@ Las hélices de membrana suelen empaquetarse mediante **motivos GxxxG**, en los 
 
 Además de nombrar el plegamiento, el profesor quiere que **describas lo que ves**:
 
-1. **¿Una o varias cadenas?** Si hay varios colores de cadena, es un **oligómero** (dímero, trímero…).
+1. **¿Una o varias cadenas?** Si hay varias cadenas de colores distintos, es un **oligómero** (dímero, trímero…).
 2. **¿Cuántos dominios?** Busca **zonas compactas separadas** por una «bisagra» o un conector.
-3. **¿Clase de cada dominio?**
+3. **¿Qué clase tiene cada dominio?**
 4. **¿Hay cofactores?** Hemo, metales (esferas), flavina… y **para qué sirven**.
 5. **¿Qué residuos señalan?** Por ejemplo, Trp para fluorescencia o His/Cys para metales. **Relaciónalo con la técnica** de la pregunta.
 
 <div class="newpage"></div>
 
-# 12. Ejercicios de examen resueltos
+# 12.Ejercicios de examen resueltos
 
 #### Tipo A · Describir una estructura del PDB
 
@@ -680,11 +746,11 @@ Además de nombrar el plegamiento, el profesor quiere que **describas lo que ves
 > - **Asp (ácido):** R = –CH₂–**COO⁻**, con carga negativa a pH 7.
 > - **Lys (básico):** R = –(CH₂)₄–**NH₃⁺**, con carga positiva a pH 7.
 >
-> Puedes copiar los dibujos de la tabla del apartado 1.2.
+> Los dibujos están en el apartado 2.5.
 
 ##### EX-3 · 1.ª convocatoria 2024 · «Dibuje un motivo β-α-β, indicando sus restricciones e interacciones»
 
-> **Respuesta de 10:** el dibujo del apartado 4.2 y estas ideas:
+> **Respuesta de 10:** el dibujo del apartado 5.2 y estas ideas:
 >
 > - Hay **dos hebras β paralelas** (flechas en el mismo sentido) **de la misma lámina**, unidas por puentes de H **entre hebras**.
 > - Las conecta una **hélice α** que va por **encima de la lámina**, en sentido contrario a las hebras.
@@ -703,20 +769,22 @@ Además de nombrar el plegamiento, el profesor quiere que **describas lo que ves
 
 1. Sigue el **esqueleto** (la cadena N–Cα–C=O que se repite).
 2. En cada Cα, mira **qué cuelga**.
-3. Usa la tabla del apartado 1.3.
+3. Hazte las cuatro preguntas del apartado 2.6 (anillo → azufre → punta → contar carbonos).
 
 Las dos vistas son la misma molécula girada 45°: úsalas para ver lo que queda tapado en una.
 
 > **Solución** (la que tiene la diapositiva, oculta en las casillas): **H – G – S – T – G – I – L – V**
 >
-> - **His**: el anillo de 5 con dos N azules, arriba a la derecha.
-> - **Gly**: nada colgando.
-> - **Ser**: un CH₂ con un OH.
-> - **Thr**: la «Y» con un OH y un CH₃.
-> - **Gly**.
-> - **Ile**: ramificada en el primer carbono, con un brazo largo.
-> - **Leu**: la «Y» un carbono más allá.
-> - **Val**: la «Y» pegada al Cα.
+> Razonado con las cuatro preguntas:
+>
+> - **1.º residuo:** ¿anillo? Sí, de 5 con dos N azules → **His**.
+> - **2.º:** no cuelga nada → **Gly**.
+> - **3.º:** sin anillo ni S; en la punta 1 O, y la cadena es recta (CH₂–OH) → **Ser**.
+> - **4.º:** 1 O, pero con «Y» (un brazo OH y otro CH₃) → **Thr**.
+> - **5.º:** nada → **Gly**.
+> - **6.º:** solo gris; «Y» pegada al Cα con un brazo largo → **Ile**.
+> - **7.º:** solo gris; un CH₂ y luego la «Y» → **Leu**.
+> - **8.º:** solo gris; «Y» pegada al Cα, brazos cortos → **Val**.
 
 ##### EX-5 · Diapositiva «Test 2: Identifique aminoácidos» (T1 p. 7)
 
@@ -735,7 +803,7 @@ Es el centro activo de una proteína **α** (todo hélices). Hay **dos iones met
 
 <div class="newpage"></div>
 
-# 13. Ejercicios propuestos
+# 13.Ejercicios propuestos
 
 Inténtalos antes de mirar las soluciones del apartado 14.
 
@@ -871,7 +939,7 @@ Una proteína de membrana tiene un único tramo de 21 residuos seguidos muy hidr
 
 <div class="newpage"></div>
 
-# 14. Soluciones de los ejercicios propuestos
+# 14.Soluciones de los ejercicios propuestos
 
 #### Tipo A
 
@@ -945,7 +1013,7 @@ Una proteína de membrana tiene un único tramo de 21 residuos seguidos muy hidr
 > - **α/β:** hélices y hebras **alternadas** en la secuencia (unidades β-α-β), con láminas **paralelas** rodeadas de hélices. Ejemplo: el **barril TIM**.
 > - **α+β:** hélices y hebras **en zonas separadas** de la secuencia, con láminas **antiparalelas**. Ejemplos: la **lisozima** o la **IL-8**.
 
-> **E3:** los diagramas del apartado 4.2.
+> **E3:** los diagramas del apartado 5.2.
 >
 > - **Greca:** 4 flechas antiparalelas en el orden espacial **4-1-2-3**; la hebra 4 vuelve junto a la 1 por un lazo largo.
 > - ***Jelly roll*:** 8 flechas en el orden espacial **1-8-3-6 | 5-4-7-2**, con los lazos metidos unos dentro de otros.

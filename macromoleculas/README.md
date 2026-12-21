@@ -40,7 +40,7 @@ No existe Tema 11: la numeración salta del 10 al 12 (confirmado por Javier).
 Sistema que pidió Javier: **un PDF por tema** con la teoría explicada desde cero, con ejemplos y gráficos (diapositivas del profesor e imágenes 3D de proteínas reales del PDB), después **los ejercicios de examen resueltos** y al final **ejercicios propuestos con sus soluciones**.
 
 - `apuntes/Tema01_Proteinas_estructura.pdf`: Tema 1 (49 páginas).
-- Se monta con `python herramientas/build_emm.py herramientas/fuentes_md/emm/TNN_….md macromoleculas/apuntes/TemaNN_….pdf` (mismo estilo verde/morado que los de Química). Imágenes en `herramientas/img/emmNN/` (JPEG); las 3D se generan con `herramientas/emm3d/`.
+- Se monta con `python herramientas/build_emm.py herramientas/fuentes_md/emm/TNN_….md macromoleculas/apuntes/TemaNN_….pdf` (con el estilo de los apuntes de Javier: `apuntes/estilo_javier/TEMA_2_Javier.pdf`). Imágenes en `herramientas/img/emmNN/` (JPEG); las 3D se generan con `herramientas/emm3d/`.
 
 ## Exámenes y material de compañeros
 
