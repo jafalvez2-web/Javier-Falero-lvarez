@@ -28,7 +28,11 @@ Cada cosa está explicada primero con palabras sencillas y, en el mismo párrafo
 
 Ya sabes que el aceite y el agua no se mezclan: si echas unas gotas de aceite en agua y agitas, al rato las gotitas se han juntado en una mancha grande. Lo curioso es que **no es que el aceite se atraiga a sí mismo, es el agua la que lo echa**. Las moléculas de agua están todo el rato haciendo y deshaciendo puentes de H entre ellas. Cuando tienen al lado una molécula **apolar**, con la que no pueden hacer puentes de H, se ven obligadas a **ordenarse a su alrededor** formando una especie de «jaula». Ordenarse supone **perder entropía**, y eso es desfavorable. Si las moléculas apolares se juntan, hay **menos superficie apolar en contacto con el agua**, se liberan esas moléculas de agua ordenadas y **la entropía del agua aumenta**. A esto se le llama **efecto hidrofóbico**.
 
+[[IMG img/emm01/f_hidro1.jpg 100%]]
+
 En una proteína ocurre exactamente lo mismo. La cadena tiene residuos **apolares (hidrofóbicos)** y residuos **polares (hidrofílicos)**. Al plegarse, los apolares quedan **enterrados en el interior** formando un **núcleo hidrofóbico**, y los polares y cargados quedan **expuestos al disolvente**, en la superficie. Es la principal fuerza que impulsa el **plegamiento**.
+
+[[IMG img/emm01/f_hidro2.jpg 92%]]
 
 ## 1.2 Los puentes de hidrógeno
 
@@ -69,6 +73,8 @@ Todos los aminoácidos tienen una parte común y se diferencian en una sola piez
 - un **hidrógeno**;
 - una **cadena lateral (R)**, que es lo único que cambia de uno a otro.
 
+[[IMG img/emm01/f_calfa.jpg 100%]]
+
 Como el Cα tiene cuatro sustituyentes distintos (salvo en la Gly), es un **carbono quiral**. En las proteínas los aminoácidos son siempre **L-aminoácidos** (T1 p. 3).
 
 Al unirse, el –NH₂ de uno y el –COOH del otro forman el **enlace peptídico** y queda una **cadena principal (esqueleto)** que se repite: N–Cα–C(=O)–N–Cα–C(=O)… Dentro de la proteína a cada aminoácido se le llama **residuo**. **Como el esqueleto es igual en todos, para saber qué residuo es solo hay que mirar la cadena lateral.**
@@ -85,6 +91,8 @@ Si aplicas el apartado 1.2 a la cadena lateral, la clasificación se deduce sola
 ## 2.3 Los aminoácidos con carga: ácidos y básicos
 
 Algunas cadenas laterales tienen grupos que pueden **ceder o captar un protón (H⁺)**: son grupos **ionizables**. Un grupo **ácido** (–COOH) puede soltar su H⁺ y quedar como **carboxilato (–COO⁻)**, con **carga negativa**. Un grupo **básico** (–NH₂) puede captar un H⁺ y quedar como **–NH₃⁺**, con **carga positiva**.
+
+[[IMG img/emm01/f_ioniza.jpg 92%]]
 
 Que lo hagan o no depende de comparar el **pKa** del grupo con el **pH** del medio. Piensa que el pKa es el pH al que el grupo está «a medias»: la mitad de las moléculas tienen el H⁺ y la otra mitad no. **Si el pH es mayor que el pKa, predomina la forma sin el H⁺ (desprotonada); si es menor, predomina la forma con el H⁺ (protonada).** A pH fisiológico (≈ 7):
 
@@ -176,6 +184,8 @@ El orden tiene sentido: los anillos y el azufre se ven enseguida y descartan 7 a
 - **Gly:** como su cadena lateral es solo un H, casi no tiene impedimento estérico. Es el residuo **más flexible**: aparece en los **giros** cerrados y en el **colágeno**.
 - **Pro:** su anillo bloquea el giro del enlace N–Cα, así que es **rígida**. Además, su N **no tiene H**, así que no puede actuar como **dador** en el puente de H de la hélice: por eso **rompe las hélices α**. Es también la única que forma enlaces peptídicos **cis** con cierta frecuencia (apartado 3.1).
 
+[[IMG img/emm01/f_pro.jpg 80%]]
+
 <div class="newpage"></div>
 
 # 3.El enlace peptídico y el diagrama de Ramachandran
@@ -184,11 +194,15 @@ El orden tiene sentido: los anillos y el azufre se ven enseguida y descartan 7 a
 
 Dos aminoácidos se unen por una **reacción de condensación**: el –COOH de uno reacciona con el –NH₂ del siguiente, se libera una molécula de agua y se forma una **amida**, que en las proteínas se llama **enlace peptídico** (T1 p. 10).
 
+[[IMG img/emm01/f_condensa.jpg 100%]]
+
 [[IMG img/emm01/d20.jpg 49%]] [[IMG img/emm01/d21.jpg 49%]]
 
 <p class="cap">T1 p. 10–11: la amida y el híbrido de resonancia.</p>
 
 El N tiene un par de electrones libre que no se queda en el N, sino que **se comparte con el grupo C=O de al lado**. Ese reparto se llama **resonancia** (o **deslocalización electrónica**), y el enlace real es un **híbrido de resonancia** entre dos formas. El resultado es que el enlace C–N tiene **carácter parcial de doble enlace**: es más corto que un enlace simple y, como cualquier doble enlace, **no puede girar**. Los 6 átomos del grupo (Cα, C, O, N, H y el Cα siguiente) quedan en el **mismo plano**: el **plano peptídico**.
+
+[[IMG img/emm01/f_cistrans.jpg 100%]]
 
 **¿Cis o trans?** Como el enlace no gira, solo hay dos posibilidades. En la configuración **trans** los dos Cα quedan a lados opuestos del enlace, y en la **cis** quedan del mismo lado, tan cerca que sus cadenas laterales **chocan (impedimento estérico)**. Por eso casi todos los enlaces son **trans**. **La excepción es la Pro:** su N ya lleva unido un carbono del anillo, así que también hay choque en la forma trans. Las dos formas quedan casi igual de desfavorecidas y la **cis** aparece mucho más que en el resto (aun así es rara, p ≈ 1/4000, y solo cuando el segundo residuo es Pro, T1 p. 11). El ejemplo del profesor es la **plastocianina** de *Synechocystis*, con **Pro36 y Pro86 en cis**.
 
@@ -202,6 +216,8 @@ Si el enlace peptídico no gira, la cadena solo se puede doblar por los Cα. Cad
 - **ψ (psi):** el giro alrededor del enlace **Cα–C**.
 
 La cadena es como una persiana de lamas rígidas: las lamas no se doblan (son los **planos peptídicos**) y todo el movimiento está en las uniones entre ellas (los **Cα**). Así, la conformación de todo el esqueleto queda descrita por **dos ángulos diedros por residuo, φ y ψ**.
+
+[[IMG img/emm01/f_phipsi.jpg 92%]]
 
 [[IMG img/emm01/d23.jpg 55%]]
 
@@ -218,6 +234,8 @@ No todas las parejas (φ, ψ) son posibles: con muchas combinaciones los átomos
 5. **Región de abajo a la izquierda:** **hélice α dextrógira** (φ −57°, ψ −47°; T1 p. 17).
 6. **Región de arriba a la izquierda:** **lámina β**. Paralela: φ −119°, ψ +113°. Antiparalela: φ −139°, ψ +135° (T1 p. 22). Al lado está la **hélice de poliprolina II** (φ −75°, ψ +145°; T1 p. 19).
 7. **Mitad derecha (φ > 0):** casi vacía. Ahí está la región de **hélice levógira**, que casi solo ocupa la **Gly**.
+
+[[IMG img/emm01/f_rama_idea.jpg 90%]]
 
 **Las dos excepciones:**
 
@@ -252,7 +270,11 @@ La **estructura secundaria** es lo que aparece cuando varios residuos seguidos t
 
 <p class="cap">T1 p. 17: hélices α, 3₁₀ y π, y la tabla de sus parámetros.</p>
 
-La cadena se enrolla como un muelle, con el paso justo para que **el C=O de cada residuo i quede enfrente del N–H del residuo i+4** y formen un puente de H. Como **todos los residuos hacen lo mismo**, todos los C=O y N–H del esqueleto quedan emparejados **dentro de la propia hélice**, con los puentes de H **casi paralelos al eje**. Esa es la razón de que sea tan estable. Sus parámetros (T1 p. 17) salen de esa geometría:
+La cadena se enrolla como un muelle, con el paso justo para que **el C=O de cada residuo i quede enfrente del N–H del residuo i+4** y formen un puente de H. Como **todos los residuos hacen lo mismo**, todos los C=O y N–H del esqueleto quedan emparejados **dentro de la propia hélice**, con los puentes de H **casi paralelos al eje**. Esa es la razón de que sea tan estable.
+
+[[IMG img/emm01/f_helice_hb.jpg 100%]]
+
+Sus parámetros (T1 p. 17) salen de esa geometría:
 
 - **3,6 residuos por vuelta**: es el giro necesario para que i quede frente a i+4.
 - **Elevación de 0,15 nm por residuo**: el **paso de rosca** es 3,6 × 0,15 = 0,54 nm.
@@ -281,6 +303,8 @@ Es una hélice **levógira**, muy **extendida**, de **3 residuos por vuelta** y 
 ## 4.4 Las láminas β
 
 Una **hebra β** es un tramo de cadena **casi totalmente extendido**, en zigzag. Una hebra sola no puede formar puentes de H consigo misma, porque sus C=O y N–H apuntan hacia los lados. **Necesita otra hebra al lado**: los puentes de H se forman **entre hebras vecinas**, perpendiculares a ellas. Varias hebras unidas así forman una **lámina β** (T1 p. 22).
+
+[[IMG img/emm01/f_laminas.jpg 100%]]
 
 [[IMG img/emm01/d43.jpg 49%]] [[IMG img/emm01/d44.jpg 49%]]
 
@@ -376,6 +400,8 @@ Dos hélices unidas por un giro corto (T1 p. 26). Aparece en proteínas que **un
 
 Un **dominio** es una región de la cadena que **se pliega de forma independiente**, con **su propio núcleo hidrofóbico**. Si cortaras la proteína y lo aislaras, en muchos casos seguiría plegado. Suelen tener entre 50 y 250 residuos, y las proteínas grandes suelen estar formadas por varios. Por ejemplo, la **transferrina** tiene **2 lóbulos y cada uno tiene 2 subdominios**.
 
+[[IMG img/emm01/f_dominios.jpg 85%]]
+
 ## 6.2 Las cuatro clases (Chothia y Levitt)
 
 Los **dominios** se clasifican según su estructura secundaria (T1 p. 32):
@@ -395,6 +421,8 @@ Los **dominios** se clasifican según su estructura secundaria (T1 p. 32):
 
 - En la **α/β**, la cadena alterna hebra, hélice, hebra, hélice… Cada hélice sirve de **conector** para volver al principio de la siguiente hebra, así que las hebras quedan **paralelas** (apartado 4.4) y las hélices **empaquetadas alrededor de la lámina**. En el fondo es el motivo **β-α-β repetido**.
 - En la **α+β**, las hélices están en una región de la secuencia y las hebras en otra. Las hebras se unen entre sí por horquillas, así que la lámina es **antiparalela** (T1 p. 39).
+
+[[IMG img/emm01/f_clases.jpg 100%]]
 
 **Para decidir:** ¿las hélices están **entre** las hebras de la secuencia o **aparte**?
 
@@ -472,6 +500,8 @@ Su nombre viene de la **triosa fosfato isomerasa (TIM)**. Se construye repitiend
 - es un dominio **grande** (más de 200 residuos) y muy **regular**;
 - el **centro activo** está siempre en los **lazos del extremo C de las hebras**, en uno de los extremos del barril.
 
+[[IMG img/emm01/f_tim_esq.jpg 55%]]
+
 [[IMG img/emm01/t_tim_side.jpg 38%]] [[IMG img/emm01/d70.jpg 49%]]
 
 <p class="cap">Izquierda: el mismo barril visto de lado. Derecha: T1 p. 35.</p>
@@ -513,6 +543,8 @@ Solo tienen láminas, casi siempre **antiparalelas**, porque las hebras se conec
 - **cerrar la lámina sobre sí misma**: los **barriles**;
 - **enfrentarla a otra lámina**: los **sándwiches**;
 - **disponer varias láminas en círculo**: los **propulsores**.
+
+[[IMG img/emm01/f_beta3.jpg 100%]]
 
 ## 9.1 Barriles β
 
@@ -621,6 +653,8 @@ En el interior de la bicapa lipídica hay dos condiciones que la proteína tiene
 |---|---|---|
 | **Haces de hélices α** | La hélice forma todos los puentes de H de su esqueleto ella sola (i→i+4). Unos **20 residuos apolares** × 0,15 nm ≈ 3 nm, justo el grosor del núcleo hidrofóbico de la bicapa. | Bacteriorrodopsina (7 hélices transmembrana) |
 | **Barriles β** | Una hebra aislada dejaría C=O y N–H sin pareja, pero en un **barril cerrado** cada hebra se empareja con sus dos vecinas. Por la alternancia de residuos, la **cara exterior es apolar** (hacia los lípidos) y el **interior es polar**: forma un poro acuoso. | Porinas de la membrana externa de bacterias |
+
+[[IMG img/emm01/f_membrana.jpg 100%]]
 
 [[IMG img/emm01/t_br.jpg 26%]] [[IMG img/emm01/t_porin.jpg 32%]]
 
