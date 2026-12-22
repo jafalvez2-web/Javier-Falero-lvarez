@@ -147,8 +147,10 @@ Va en el **Tema 1**: apartado 11, paso 3 (método de 6 pasos) y ejercicios propu
 - Figs. 13–14 (oligoglicina por dinámica molecular, Liu, Ponder y Marshall 2014) y 15–16 (vimentina estirada por dinámica molecular, Qin et al. 2009) → **T8 Dinámica** (pendiente). Imágenes ya hechas: `img/emm01/pf_polygly.jpg` y `pf_vim.jpg`.
 - Figs. 1–2 (paradoja de la cisteína), 3 y 5 (Wimley-White: longitud del péptido y octanol), 9 (MMP/TIMP) y 10–12 (aminoácidos como vectores) → **no aparecen en las diapositivas ni se vieron en clase**. Van explicadas en el **T1, apartado 15 (extra, por si acaso)**.
 
-Sección «Tema 2» → T2 (P4 y P5). «Tema 3 SAXS» → **T4**. «Tema 4 RMN» → **T7, T8, T10**. «Tema 9» → **T9**.
+Sección «Tema 2» → **T2**: figs. 1–4 (Nadler 2017, ESI frente a MALDI) explicadas en la teoría, apartado 3.3, y figs. 5–7 (Howlett 2006, AUC) en el 4.5; se practican en P4 y P5. ⚠️ Corregidos tres errores de Elena: el «pI bajo» (es pI alto), el Trp (son Tyr y Phe) y la Met oxidada (pérdida de 64 Da). «Tema 3 SAXS» → **T4**. «Tema 4 RMN» → **T7, T8, T10**. «Tema 9» → **T9**.
 
 `GRAFICOS_EMM_companeros.pdf`: RMN (valoración cit c / c1, NOE/R1/R2, COSY en D₂O del glóbulo fundido, HSQC con urea, HSQC con ADP-ribosa y CSP) → **T7**; desnaturalización térmica y con urea → **T9**.
+
+**T3, propuestos ya hechos con papers reales:** Xu 2013 BSA–eupatorina (P1–P2, es el paper de la diapositiva T3 p. 10), Olloqui-Sariego… Díaz-Quintana 2018 plastocianinas (P3), Religa 2005 En-HD L16A (P4), Márquez 2021 citocromo c (P5) y Nyström 2026 insulina IR (P6). Figuras: `herramientas/emm3d/figs_T2T3.py`.
 
 Papers para propuestos: plastocianina (ACS Omega 2018) → T3/T9; HuR (NAR 2019, SAXS) → T4; Coombs 2020 → T4/T7; Religa 2005 (En-HD L16A con sal: CD 222 + fluorescencia) y Márquez 2021 (citocromo c, rampa térmica: CD lejano, CD visible y Trp59; datos en `herramientas/emm3d/figs_P1.py`, imágenes en `img/emmP1/`) → **T3 o T9**.

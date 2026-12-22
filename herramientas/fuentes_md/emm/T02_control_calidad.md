@@ -158,6 +158,45 @@ Para proteínas se usan dos fuentes **suaves**, que ionizan sin romper la moléc
 
 La tabla de la diapositiva T2 p. 7 (Nadler *et al.* 2017) compara cuántos péptidos de un proteoma detecta cada fuente: ESI detecta más (42 % frente a 19 %) y MALDI favorece los péptidos con **Arg** en el extremo C. Ahí sale el **GRAVY** (*grand average of hydropathy*), la media del índice de hidropatía de la secuencia del Tema 1: **positivo = hidrofóbico**. No hace falta memorizar la tabla.
 
+### Cómo se leen las gráficas de Nadler (figuras 1–4 del Tema 2 de los apuntes de Elena)
+
+**De dónde salen.** Nadler *et al.* (2017) cogen el **proteoma completo de células humanas de páncreas**: miles de proteínas a la vez. Lo separan en un **gel SDS-PAGE** y cortan cada carril en trozos, que juntan en **13 fracciones** según el tamaño de las proteínas (el método se llama **GeLC-MS**: gel + cromatografía líquida + masas). Digieren cada fracción con **tripsina** y miden los péptidos con **ESI** o con **MALDI**, con el mismo tipo de analizador. Al final comparan **qué péptidos ve cada fuente**: más de 72 000, y solo el **39 %** salen con las dos. Es decir, **cada fuente ve cosas distintas**.
+
+**Figura 1 (fraccionamiento).** Es solo el control de que el experimento está bien hecho. El histograma (a) muestra la masa de todas las proteínas identificadas (en escala log, en torno a 30–100 kDa). Las barras (b) dicen que en cada una de las 13 fracciones se identifican más o menos las **mismas proteínas en número** (≈ 700–1000), así que ninguna fracción está vacía ni saturada. La nube de puntos (c) da la masa de las proteínas de cada fracción. La barra (d) dice que casi todos los péptidos aparecen en **1 o 2 fracciones**, no repartidos por todas: el gel separa bien. ¿Para qué separar? Para que en cada medida haya **menos péptidos a la vez** y las señales no se solapen (y, en ESI, no compitan por la carga).
+
+[[IMG img/emm02/t2_nadler.jpg 100%]]
+<p class="cap">Redibujado de Nadler <i>et al.</i> 2017 (figs. 2a y 3b–d). Valores leídos a ojo de la figura original; los asteriscos marcan las diferencias significativas. Naranja = MALDI; azul = ESI; verde = péptidos que ven las dos.</p>
+
+**Panel A (cada aminoácido).** Para cada aminoácido, el eje Y dice si los péptidos que lo llevan se identifican **más (> 1) o menos (< 1) de lo que tocaría** según su abundancia en la base de datos. El eje está en escala logarítmica: 2 es el doble y 0,5 la mitad. Hay que fijarse en los **asteriscos**:
+- **Arg (R): MALDI muy por encima.** En MALDI el péptido tiene que capturar **un solo protón**, y el grupo que mejor lo agarra es el **guanidinio de la Arg** (pK<sub>a</sub> ≈ 12,5). Como la tripsina corta detrás de Lys o Arg, cada péptido acaba en una de las dos, y los que acaban en **Arg** «ganan» en MALDI.
+- **Lys (K): ESI por encima.** En ESI el péptido coge **varios protones** en la gota, y basta con tener grupos básicos; no hace falta que sea el mejor.
+- **His (H): ESI la pierde.** Los péptidos con His tienen **una carga más** en ESI (pasan de 2+ a 3+) y quedan fuera de la zona donde el programa busca. ⚠️ Esta explicación es de los autores y no se dio en clase.
+- **Met (M): MALDI la pierde** (≈ 0,3). Es por la **Met oxidada** (figura 4, abajo).
+- **Tyr (Y), Phe (F), Gln (Q): un poco mejor en MALDI.** **Trp (W): igual de mal en las dos.**
+
+**Panel B (punto isoeléctrico).** La mayoría de péptidos trípsicos son **ácidos** (pI 4–6). Los que **solo ve MALDI** tienen muchos más casos en **pI 9–11**, es decir, **péptidos básicos**, con más Arg, Lys o His.
+
+**Panel C (carga a pH 1).** A pH 1 todos los grupos básicos están protonados y ningún ácido está cargado, así que la carga es simplemente **el número de grupos básicos** (más el N-terminal). Los péptidos «solo MALDI» tienen más a menudo **3 o 4 cargas**: lo mismo que el panel B.
+
+**Panel D (GRAVY, la hidropatía del Tema 1).** Las curvas casi se solapan. Los péptidos «solo MALDI» están un poco desplazados hacia lo **hidrofílico**. La hidrofobicidad influye poco comparada con la carga.
+
+⚠️ **Errores de los apuntes de Elena:**
+- Dice que se fracciona «la proteína en 13 partes». Se fracciona **el proteoma entero** (miles de proteínas) en 13 fracciones por tamaño.
+- Dice que MALDI detecta mejor los péptidos de **pI bajo** y a «pH más ácido». Es al revés: MALDI-solo está enriquecido en péptidos de **pI alto (básicos)**, y el «pH 1» del panel no es una condición del experimento: es una forma de **contar cargas**.
+- Dice que MALDI es mejor con el **Trp**. En el panel A, el Trp no tiene asterisco: las dos fuentes lo ven igual de mal. Los aromáticos que mejoran en MALDI son **Tyr y Phe**.
+
+**Figura 4 (Met oxidada).** La Met se **oxida** con facilidad durante la preparación (Met → Met-sulfóxido, **+16 Da**). Los paneles a–b dicen que **ESI identifica muchos más péptidos con Met oxidada** que MALDI. La razón está en el panel c: son los espectros **MS/MS**, en los que se rompe el péptido para leer su secuencia por los fragmentos.
+
+[[IMG img/emm02/t2_metox.jpg 100%]]
+<p class="cap">Esquema de la fig. 4c de Nadler <i>et al.</i> 2017 con el péptido AVEYLLM(ox)GIPGDR. Las masas de los fragmentos están calculadas; las alturas son un esquema.</p>
+
+- En **MALDI** (ion con 1 carga), el sulfóxido de la Met se rompe antes que nada y el péptido pierde una molécula de **CH₃SOH (64 Da)**. El espectro es casi solo un pico gordo a **«precursor − 64»**, con fragmentos b e y diminutos: **no se puede leer la secuencia** y el péptido no se identifica.
+- En **ESI** (ion 2+), la energía se reparte y sale la **serie completa de fragmentos b e y**: se lee la secuencia y se identifica sin problema.
+
+⚠️ Elena dice que en MALDI «el espectro del péptido oxidado es mucho más débil». No es que sea débil: está **dominado por la pérdida de 64 Da**, que no da información de secuencia. Lo de los 64 Da no se dio en clase, pero explica la gráfica.
+
+**Si te lo preguntan:** «ESI y MALDI son **complementarias**. MALDI favorece los péptidos básicos que acaban en Arg (un solo protón, que se queda el grupo más básico). ESI favorece los que tienen varios grupos básicos (Lys) y conserva las modificaciones lábiles como la Met oxidada. Para cubrir el máximo de secuencia hay que usar las dos.»
+
 ## 3.4 Analizadores: basta con el TOF
 
 La tabla de analizadores (T2 p. 7) dice qué propiedad del ion usa cada uno para separarlos: energía cinética (sector eléctrico), momento (sector magnético), estabilidad de la trayectoria (cuadrupolo), frecuencia de resonancia (trampa iónica, FT-ICR, Orbitrap) o **velocidad (TOF)**. Del único que conviene saber el fundamento es el **TOF** (*time of flight*, tiempo de vuelo):
@@ -376,6 +415,35 @@ Se centrifuga la muestra a velocidades enormes (50 000 rpm) y se sigue con un si
 
 <p class="cap">Velocidad de sedimentación frente a equilibrio de sedimentación (T2 p. 16).</p>
 
+### Cómo se leen las gráficas de Howlett (figuras 5–7 del Tema 2 de los apuntes de Elena)
+
+Son de la revisión de Howlett, Minton y Rivas (2006), la que cita la diapositiva T2 p. 16. Antes de mirarlas, la idea clave: en la ultracentrífuga **siempre** compiten dos cosas. La **fuerza centrífuga** empuja la proteína hacia el **fondo** (radio grande), y la **difusión** la reparte para que la concentración sea **igual en todo el tubo**.
+
+[[IMG img/emm02/t2_auc.jpg 100%]]
+<p class="cap">Redibujo cualitativo de Howlett <i>et al.</i> 2006 (figs. 1, 2b y 3d). En (b), las curvas están calculadas con la ecuación del equilibrio para 30, 65 y 130 kDa a 8000 rpm.</p>
+
+**(a) Velocidad de sedimentación (figura 5a de Elena).** Se centrifuga **muy rápido** (50 000 rpm) y se hace una «foto» de la concentración a lo largo de la celda cada pocos minutos. Cada curva es una foto:
+- A la izquierda hay **solvente sin proteína**: la proteína ya se ha ido de ahí.
+- En medio está la **frontera**, que avanza hacia el fondo con el tiempo. Su **velocidad** da el **coeficiente de sedimentación s** (en Svedberg, S).
+- A la derecha está la **meseta**, que va bajando poco a poco porque la celda es un sector que se ensancha (dilución radial).
+- Al fondo, la proteína se amontona (el pico de la derecha).
+
+**s depende de la masa y de la forma**: una proteína alargada roza más con el agua y va más despacio. Hay **transporte neto** de proteína: es un método **hidrodinámico**.
+
+**(b) Equilibrio de sedimentación (figura 5b de Elena).** Se centrifuga **despacio** (8000 rpm) durante horas, hasta que la sedimentación y la difusión **se compensan**. Entonces la curva **ya no cambia** (no hay transporte neto): es un método **termodinámico**. Lo que queda es un **gradiente exponencial**, con menos proteína arriba y más abajo, y **su pendiente solo depende de la masa** (la masa «flotante», corregida por el empuje del agua), **no de la forma**. Cuanto **más pesa**, más empinada es la curva. Fíjate en que todas las curvas **se cruzan en c₀**: la proteína no se crea ni se destruye, solo se redistribuye.
+
+⚠️ Elena dice que es «un gradiente suave». Lo es en este ejemplo (65 kDa a 8000 rpm), pero una proteína más grande da un gradiente más empinado. Lo importante es que **la pendiente da la masa**.
+
+**(c) Distribución c(s) (figura 6 de Elena).** Se le pasa a un programa la serie de fotos de (a) y devuelve **cuánta proteína hay con cada valor de s**: es como un «cromatograma» sin columna. Para un monómero que forma dímero hay dos casos:
+- **Irreversible o lento** (negro): **dos picos finos y separados**, uno del monómero y otro del dímero. Son dos especies que no se convierten una en otra durante el experimento.
+- **Reversible y rápido** (rojo): **un pico ancho en medio**, que se mueve con la concentración. Cada molécula pasa de monómero a dímero muchas veces mientras sedimenta, así que el aparato ve un **promedio**. Se llama **frontera de reacción**.
+
+Es la misma idea que el SEC-MALS del P3: un equilibrio rápido da valores medios que dependen de la concentración. En los paneles c–d de su figura 6 hay un ejemplo con dos especies de **2 S y 10 S** que se ven por separado según la longitud de onda o el sistema óptico.
+
+**(d) Unión de un ligando por equilibrio (figura 7 de Elena).** A\* es una proteína **marcada** (se ve solo ella, con un fluoróforo o a una longitud de onda que solo absorbe ella), y B es su ligando, que no se ve. Se hacen equilibrios de sedimentación con **cada vez más B**. Cuanto más B, más A\* va unida como A\*B y **más pesa en promedio**: la curva de A\* se hace más empinada (paneles a–c de su figura) y la **masa media** pasa de M(A\*) a M(A\*B) siguiendo una **sigmoide**. El punto medio está en **[B] ≈ K<sub>D</sub>** (con B en exceso). Ajustándola se saca la **constante de asociación** (K<sub>A</sub> = 1/K<sub>D</sub>) y, por la masa final, la **estequiometría**.
+
+**Si te lo preguntan:** «La velocidad de sedimentación da s, que depende de la masa y de la forma, y sirve para contar especies (monómero, dímero, agregados). El equilibrio de sedimentación da la masa absoluta sin suponer forma. Como trabaja en disolución, sin columna ni matriz, permite estudiar equilibrios reversibles y sacar K<sub>D</sub>.»
+
 # 5.Chuleta: qué técnica responde a cada pregunta
 
 | Pregunta | Técnica | Qué te da | Ojo |
@@ -573,11 +641,10 @@ Se analizan por **SEC-MALS** (columna Superdex 200) dos construcciones de la reg
 <div class="enun" markdown="1">
 **Nadler, W. M. *et al.* (2017) «MALDI versus ESI: the impact of the ion source on peptide identification». *J. Proteome Res.* 16, 1207–1215.** (Diapositiva T2 p. 7; son también las figuras 1–4 del Tema 2 de los apuntes de tu compañera.)
 
-Los autores digieren con tripsina **todo el proteoma** de una bacteria. Separan las proteínas en fracciones por tamaño y analizan los péptidos de cada fracción con ESI y con MALDI (los dos con el mismo tipo de analizador). Luego comparan qué péptidos ve cada fuente.
+Los autores digieren con tripsina **todo el proteoma** de células humanas de páncreas. Separan las proteínas en fracciones por tamaño y analizan los péptidos de cada fracción con ESI y con MALDI (los dos con el mismo tipo de analizador). Luego comparan qué péptidos ve cada fuente.
 </div>
 
-[[IMG img/emm02/pa_nadler.jpg 92%]]
-<p class="cap">Resumen de Nadler <i>et al.</i> 2017. El 42 % frente al 19 % es el dato de la diapositiva. La tabla de la derecha resume lo que muestran sus figuras (paneles de hidrofobicidad, pI, carga, His y Met oxidada), según los apuntes de compañeros. ⚠️ Es un resumen cualitativo, sin los valores exactos.</p>
+Usa las dos figuras de Nadler del apartado 3.3 (cada aminoácido, pI, carga, GRAVY y el MS/MS de la Met oxidada).
 
 <div class="enun" markdown="1">
 1. Explica en qué se diferencian ESI y MALDI: cómo pasa el péptido a gas y cuántas cargas suele llevar.
@@ -593,7 +660,8 @@ Los autores digieren con tripsina **todo el proteoma** de una bacteria. Separan 
 **Howlett, G. J., Minton, A. P. y Rivas, G. (2006) «Analytical ultracentrifugation for the study of protein association and assembly». *Curr. Opin. Chem. Biol.* 10, 430–436.** (Diapositivas T2 p. 16–17; figuras 5–7 del Tema 2 de los apuntes de tu compañera.)
 </div>
 
-[[IMG img/emm02/pa_auc.jpg 90%]]
+Usa la figura de Howlett del apartado 4.5.
+
 <p class="cap">Redibujado (cualitativo) de las figuras de Howlett <i>et al.</i> 2006: (a) perfiles de velocidad de sedimentación a tiempos crecientes; (b) gradientes de equilibrio; (c) c(s) de un sistema monómero–dímero irreversible frente a uno reversible; (d) masa media de A* frente a la concentración de B.</p>
 
 <div class="enun" markdown="1">
@@ -642,9 +710,9 @@ Los autores digieren con tripsina **todo el proteoma** de una bacteria. Separan 
 
 1. **ESI:** la muestra en disolución sale por un capilar a alto voltaje y forma **gotas cargadas** que se van evaporando hasta liberar los iones. Da **muchas cargas** (envolvente) y se acopla directamente a una **cromatografía líquida**. **MALDI:** la muestra cristaliza con una **matriz**, y un **láser** vaporiza la matriz y la ioniza. Da casi siempre **una carga** ([M+H]⁺). Las dos son **fuentes suaves**: la molécula no se rompe.
 2. En MALDI la carga es **un protón**, y se lo queda el grupo **más básico**. La **Arg** (guanidinio, pK<sub>a</sub> ≈ 12,5) lo capta mejor que la Lys, así que un péptido trípsico que **acaba en Arg** se ioniza y se detecta mejor.
-3. **ESI.** En la figura, los péptidos con **Met oxidada** dan una señal mucho más débil en MALDI que en ESI, mientras que en ESI las formas oxidada y sin oxidar salen equilibradas. ⚠️ El porqué químico no se dijo en clase.
-4. Porque **no ven los mismos péptidos**: cada fuente favorece péptidos distintos (Arg, aromáticos y pI en MALDI; Met oxidada en ESI). Combinando las dos se **cubre más secuencia** y la identificación es más completa.
-5. No se fracciona «la proteína», sino **el proteoma completo** (miles de proteínas distintas) en **13 fracciones por tamaño** (por electroforesis). Así cada fracción es **menos compleja**, y las señales de MS se solapan menos. El panel que lo comprueba muestra que cada péptido aparece en **una o dos** fracciones: la separación es buena.
+3. **ESI.** En MALDI, el péptido con Met oxidada pierde CH₃SOH (**64 Da**) al fragmentarse y casi no da fragmentos b e y: no se puede leer la secuencia. En ESI sale la serie completa. ⚠️ El porqué químico no se dijo en clase.
+4. Porque **no ven los mismos péptidos**: cada fuente favorece péptidos distintos (en MALDI, los que acaban en Arg, los básicos de pI alto y los que llevan Tyr o Phe; en ESI, los que llevan Lys o His y los de Met oxidada). Solo el 39 % de los péptidos salen con las dos. Combinando las dos se **cubre más secuencia** y la identificación es más completa.
+5. No se fracciona «la proteína», sino **el proteoma completo** (miles de proteínas distintas) en **13 fracciones por tamaño**, cortando el gel de SDS-PAGE (GeLC-MS). Así cada fracción es **menos compleja**, y las señales de MS se solapan menos. El panel que lo comprueba muestra que cada péptido aparece en **una o dos** fracciones: la separación es buena.
 
 **P5. AUC.**
 
