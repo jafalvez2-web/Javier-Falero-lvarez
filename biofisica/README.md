@@ -47,3 +47,29 @@ Sacado de sus apuntes de los Temas 4–8 (PDF). Los apuntes nuevos siguen este m
 - **Diapositivas**: recortadas, centradas, sin pie de foto, justo después del texto que las explica; las gráficas se explican en prosa.
 - **Sin emoticonos.** El subrayado amarillo lo pone él a mano; no reproducirlo.
 - Lo que no dijo el profesor se marca de forma discreta (recuadro «ESTO NO LO DIJO EN CLASE» o un paréntesis).
+
+## Cobertura de transcripciones por tema (estado final, dic. 2026)
+
+Diapositivas: Temas 4–22 en `temas/`. Javier tiene sus propios apuntes de los Temas 4–8 (PDF, no en el repo).
+
+| Tema | Transcripción |
+|---|---|
+| 4, 5, 6 | Ninguna |
+| 7 Canales iónicos | Completa (`tema07_…`) |
+| 8 Energética del transporte | Solo el principio (al final de `tema07_…`) |
+| 9 Agua y acuaporinas | Ninguna |
+| 10 Propiedades pasivas | Solo el final (repaso en `clase01_…`) |
+| 11 Potencial de acción | Completa (clases 01–04) |
+| 12 Conducción | Completa (clases 04–06) |
+| 13 Integración | Completa (clases 06–08) |
+| 14 Comunicación celular | Casi completa (final de clase 08 + principio de clase 09) |
+| 15 Sinapsis | Parcial (clase 09: eléctrica, química, neurotransmisores) |
+| 16 Mediadores | Fragmento (receptores adrenérgicos, `clase10_FRAGMENTO`) |
+| 17 Secreción | Fragmento (sinaptotagmina, SNARE, `clase10_FRAGMENTO`) |
+| 18 Células secretoras | Ninguna |
+| 19 Músculo esquelético | Dos clases (`tema19_…`) |
+| 20 Músculo cardíaco | Fragmentos (anatomía, conducción, canales, acoplamiento E-C). Faltan fases del PA, mecánica, regulación autónoma, ECG |
+| 21 Músculo liso | Ninguna |
+| 22 Receptores sensoriales | Dos clases parciales (clasificación, adaptación, ojo, fotorreceptores) |
+
+Lo que no tiene transcripción se escribe «como lo explicaría el profesor» y se avisa a Javier antes de hacerlo.
