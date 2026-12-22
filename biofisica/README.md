@@ -9,6 +9,7 @@ Profesor: Rafael J. Montoro. Dpto. de Fisiología Médica y Biofísica.
 | `temas/Tema_10_propiedades_pasivas_membrana.pdf` | Tema 10: modelo eléctrico de la membrana, propiedades pasivas (circuito RC, τ, λ, sumación) |
 | `temas/Tema_11_potencial_de_accion.pdf` | Tema 11: potencial de acción (fases, bases iónicas, voltage/patch clamp, separación de corrientes, curvas I/V, umbral, todo o nada, período refractario) |
 | `temas/Tema_12_conduccion_potencial_accion.pdf` | Tema 12: conducción del potencial de acción (cono axónico, circuitos locales, mielina, nodos de Ranvier, tipos de fibras, potencial de acción compuesto). Sin transcripción todavía |
+| `apuntes/tema10/` | Apuntes del Tema 10 en PDF con dibujos (`Tema10_Propiedades_pasivas_apuntes.pdf`). Solo el final tiene transcripción (clase01); el principio va «como lo explicaría el profesor» y marcado |
 | `apuntes/tema12/` | Apuntes del Tema 12 en PDF con el modelo de Javier. Lo explicado en clase (clase04) sigue al profesor; el resto lleva «(Aún no explicado en clase)». Generados desde `tema12_apuntes.html` con Chromium headless (`--print-to-pdf`) |
 | `apuntes/tema11/` | Apuntes completos del Tema 11 en PDF con el modelo de Javier (`Tema11_Potencial_de_accion_apuntes.pdf`), generados desde `tema11_apuntes.html` |
 | `transcripciones/clase03_…` | Última clase del Tema 11: repaso I/V y compuerta, umbral, respuesta regenerativa, todo o nada, período refractario, propagación sin decremento (deja pregunta pendiente para la clase siguiente) |
