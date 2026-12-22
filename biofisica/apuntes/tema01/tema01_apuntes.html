@@ -38,6 +38,7 @@
   svg text:not([fill="#fff"]) { paint-order: stroke; stroke: #fff; stroke-width: 3px; stroke-linejoin: round; }
   svg g[fill="#fff"] text { stroke: none; }
 </style>
+<style>.fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;margin:0 .12em;line-height:1.12}.fr>span{display:block;padding:0 .18em;white-space:nowrap}.fr>span:first-child{border-bottom:1.1px solid currentColor;padding-bottom:.05em}.fr>span:last-child{padding-top:.08em}sup .fr,sub .fr{font-size:88%;line-height:1.05}</style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute"><defs>
@@ -452,12 +453,12 @@
 <li><b>Kelvin-Planck:</b> no es posible un proceso que convierta <b>todo</b> el calor absorbido en trabajo. Siempre se «pierde» algo.</li>
 <li><b>Clausius:</b> no es posible ningún proceso cuyo único resultado sea sacar calor de un cuerpo frío y pasarlo a otro más caliente.</li>
 </ul>
-<p>Y la formulación que se usa: <b>la entropía de un sistema aislado nunca puede disminuir</b> (dS/dt ≥ 0).</p>
+<p>Y la formulación que se usa: <b>la entropía de un sistema aislado nunca puede disminuir</b> (<span class="fr"><span>dS</span><span>dt</span></span> ≥ 0).</p>
 <p>La <b>entropía (S)</b> es la magnitud que indica el grado de <b>«desorden» molecular</b> de un sistema, y se calcula como:</p>
 <div class="formula">S = k · ln W</div>
 <ul>
 <li><b>W:</b> número de <b>subestados</b> (microestados) de un sistema con la misma energía, es decir, de cuántas maneras distintas se pueden colocar las partículas manteniendo la misma energía total.</li>
-<li><b>k:</b> constante de Boltzmann, 1,38·10⁻²³ J/K, que es R/N<sub>A</sub> (8,314 entre 6,02·10²³).</li>
+<li><b>k:</b> constante de Boltzmann, 1,38·10⁻²³ J/K, que es <span class="fr"><span>R</span><span>N<sub>A</sub></span></span> (8,314 entre 6,02·10²³).</li>
 </ul>
 
 <div class="cero">
@@ -614,7 +615,7 @@
 <p>Los dos son positivos: vaporizar absorbe calor, y un gas está más desordenado que un líquido. Es el <b>caso 4</b>: será espontánea solo por encima de cierta temperatura. A 25 °C:</p>
 <div class="formula">ΔG = 40 790 − (298 · 109) = 40 790 − 32 482 = <b>+8,3 kJ/mol → NO espontánea</b></div>
 <p>Que es lo que observas: el agua no hierve sola a temperatura ambiente. ¿Y a partir de qué temperatura sí? En el punto de cambio ΔG = 0:</p>
-<div class="formula">0 = ΔH − T·ΔS → T = ΔH / ΔS = 40 790 / 109 = 374,2 K ≈ <b>101 °C</b></div>
+<div class="formula">0 = ΔH − T·ΔS → T = <span class="fr"><span>ΔH</span><span>ΔS</span></span> = <span class="fr"><span>40 790</span><span>109</span></span> = 374,2 K ≈ <b>101 °C</b></div>
 <figure>
 <svg viewBox="0 0 600 220" xmlns="http://www.w3.org/2000/svg">
 <g filter="url(#sh)"><rect x="5" y="5" width="410" height="210" rx="10" fill="#fff"/></g>
@@ -692,7 +693,7 @@
 <h2>4.POTENCIAL QUÍMICO</h2>
 
 <p>El <b>potencial químico</b> (Ḡ o μ) representa la cantidad de energía libre que tiene <b>un mol</b> de una sustancia en un sistema determinado. Para una sustancia pura es simplemente la energía libre dividida por el número de moles:</p>
-<div class="formula">Ḡ = G / n</div>
+<div class="formula">Ḡ = <span class="fr"><span>G</span><span>n</span></span></div>
 <p>Y significa dos cosas equivalentes: la <b>tendencia de la sustancia a desplazarse</b> espontáneamente, y la tendencia de un componente a <b>escapar</b> de una determinada fase. El sistema va siempre de donde el potencial químico es <b>alto</b> a donde es <b>bajo</b>, igual que una bola rueda cuesta abajo.</p>
 
 <figure>
@@ -738,7 +739,7 @@
 
 <div class="cero">
 <div class="tit">Para entenderlo desde cero: el logaritmo neperiano (ln)</div>
-<p>El <b>ln</b> es una función de la calculadora que va a salir en todo el temario. Solo hay que saber tres cosas: <b>ln 1 = 0</b>; si el número es <b>mayor que 1</b>, el ln es <b>positivo</b> (ln 10 = +2,30); y si es <b>menor que 1</b>, el ln es <b>negativo</b> (ln 0,1 = −2,30). Por eso, en cuanto veas un cociente dentro de un ln, basta con mirar si es mayor o menor que 1 para saber el signo del resultado. Y una propiedad: restar dos ln es el ln del cociente, ln a − ln b = ln (a/b).</p>
+<p>El <b>ln</b> es una función de la calculadora que va a salir en todo el temario. Solo hay que saber tres cosas: <b>ln 1 = 0</b>; si el número es <b>mayor que 1</b>, el ln es <b>positivo</b> (ln 10 = +2,30); y si es <b>menor que 1</b>, el ln es <b>negativo</b> (ln 0,1 = −2,30). Por eso, en cuanto veas un cociente dentro de un ln, basta con mirar si es mayor o menor que 1 para saber el signo del resultado. Y una propiedad: restar dos ln es el ln del cociente, ln a − ln b = ln (<span class="fr"><span>a</span><span>b</span></span>).</p>
 </div>
 
 <h3>Energía libre y difusión a través de una membrana</h3>
@@ -749,7 +750,7 @@
 </div>
 
 <p>Dos zonas, 1 y 2, con distintas concentraciones de un soluto A. ¿Se moverán las moléculas de la zona 1 a la 2? Se escribe el potencial químico en cada zona y se restan (siempre <b>final menos inicial</b>):</p>
-<div class="formula">Ḡ₁ = Ḡ<sub>A</sub>° + RT ln [A]₁ &nbsp;&nbsp;&nbsp; Ḡ₂ = Ḡ<sub>A</sub>° + RT ln [A]₂<br>ΔG = Ḡ₂ − Ḡ₁ = (Ḡ<sub>A</sub>° + RT ln[A]₂) − (Ḡ<sub>A</sub>° + RT ln[A]₁)<br><b>ΔG = RT · ln ( [A]₂ / [A]₁ )</b></div>
+<div class="formula">Ḡ₁ = Ḡ<sub>A</sub>° + RT ln [A]₁ &nbsp;&nbsp;&nbsp; Ḡ₂ = Ḡ<sub>A</sub>° + RT ln [A]₂<br>ΔG = Ḡ₂ − Ḡ₁ = (Ḡ<sub>A</sub>° + RT ln[A]₂) − (Ḡ<sub>A</sub>° + RT ln[A]₁)<br><b>ΔG = RT · ln ( <span class="fr"><span>[A]₂</span><span>[A]₁</span></span> )</b></div>
 <p>Dos cosas que salen solas de esa resta y que conviene fijar:</p>
 <ul>
 <li><b>El Ḡ° desaparece</b> porque es la misma sustancia a los dos lados, así que aparece dos veces y se cancela. Por eso en el transporte a través de la membrana no hay término estándar y en una reacción química sí.</li>
@@ -788,18 +789,18 @@
 <div class="prob">
 <div class="tit">Mini problema · Un transporte sencillo</div>
 <p>Mover un mol de soluto desde un compartimento a 100 mM hasta otro a 10 mM, a 37 °C.</p>
-<div class="formula">RT = 8,314 · 310 = 2577 J/mol<br>ΔG = 2577 · ln (10 / 100) = 2577 · (−2,303) = −5934 J/mol = <b>−5,93 kJ/mol → favorable</b></div>
+<div class="formula">RT = 8,314 · 310 = 2577 J/mol<br>ΔG = 2577 · ln (<span class="fr"><span>10</span><span>100</span></span>) = 2577 · (−2,303) = −5934 J/mol = <b>−5,93 kJ/mol → favorable</b></div>
 <p>Si fuera al revés, de 10 a 100 mM, saldría <b>+5,93 kJ/mol</b> y habría que poner esa energía. Es exactamente el término químico de los problemas del tema 8.</p>
 </div>
 
 <h3>Energía libre y reacciones químicas</h3>
 <p>Para una reacción aA + bB ⇄ cC + dD, haciendo lo mismo pero con los coeficientes estequiométricos como exponentes, queda:</p>
-<div class="formula">ΔG = ΔG° + RT · ln ( [C]<sup>c</sup>·[D]<sup>d</sup> / [A]<sup>a</sup>·[B]<sup>b</sup> )</div>
+<div class="formula">ΔG = ΔG° + RT · ln ( <span class="fr"><span>[C]<sup>c</sup>·[D]<sup>d</sup></span><span>[A]<sup>a</sup>·[B]<sup>b</sup></span></span> )</div>
 <p>Aquí sí aparece el ΔG°, porque productos y reactivos son <b>sustancias distintas</b> y sus términos estándar no se cancelan.</p>
 
 <h3>Relación con la constante de equilibrio</h3>
 <p>En el equilibrio se cumplen dos cosas a la vez: <b>ΔG = 0</b> y el cociente de concentraciones es la <b>constante de equilibrio K<sub>eq</sub></b>. Sustituyendo lo primero en la fórmula anterior:</p>
-<div class="formula">0 = ΔG° + RT ln K<sub>eq</sub> → −ΔG° = RT ln K<sub>eq</sub> → K<sub>eq</sub> = e<sup>−ΔG°/RT</sup></div>
+<div class="formula">0 = ΔG° + RT ln K<sub>eq</sub> → −ΔG° = RT ln K<sub>eq</sub> → K<sub>eq</sub> = e<sup><span class="fr"><span>−ΔG°</span><span>RT</span></span></sup></div>
 <p>En ese equilibrio la velocidad de la reacción es la misma en las dos direcciones: se forma producto tan rápido como se deshace, y por eso las concentraciones ya no cambian.</p>
 
 <figure>
@@ -825,7 +826,7 @@
 
 <h3>El caso de la glucosa-6-fosfato</h3>
 <p>El ejemplo que cierra la idea. La reacción glucosa-6-fosfato ⇄ fructosa-6-fosfato tiene ΔG° = +1,7 kJ/mol, o sea que es endergónica en condiciones estándar. Y sin embargo en la célula transcurre hacia la derecha. ¿Por qué?</p>
-<p>Porque la dirección real la marca el <b>ΔG</b>, no el ΔG°, y el ΔG depende además de las concentraciones. En una célula la G6P y la F6P no están a 1 M. Si se mantiene <b>[G6P] &gt; [F6P]</b>, el cociente [F6P]/[G6P] es menor que 1, el logaritmo sale negativo, y el ΔG total acaba siendo negativo.</p>
+<p>Porque la dirección real la marca el <b>ΔG</b>, no el ΔG°, y el ΔG depende además de las concentraciones. En una célula la G6P y la F6P no están a 1 M. Si se mantiene <b>[G6P] &gt; [F6P]</b>, el cociente <span class="fr"><span>[F6P]</span><span>[G6P]</span></span> es menor que 1, el logaritmo sale negativo, y el ΔG total acaba siendo negativo.</p>
 
 <figure>
 <svg viewBox="0 0 600 215" xmlns="http://www.w3.org/2000/svg">
@@ -894,7 +895,7 @@
 <table>
 <tr><th>Dato</th><th>Valor</th></tr>
 <tr><td>Constante de los gases, R</td><td>8,314 J/(K·mol)</td></tr>
-<tr><td>Constante de Boltzmann, k = R/N<sub>A</sub></td><td>1,38·10⁻²³ J/K</td></tr>
+<tr><td>Constante de Boltzmann, k = <span class="fr"><span>R</span><span>N<sub>A</sub></span></span></td><td>1,38·10⁻²³ J/K</td></tr>
 <tr><td>Número de Avogadro, N<sub>A</sub></td><td>6,02·10²³ mol⁻¹</td></tr>
 <tr><td>Condiciones estándar</td><td>1 M, 25 °C, 1 atm</td></tr>
 <tr><td>RT a 25 °C (298 K)</td><td>2478 J/mol</td></tr>
@@ -907,8 +908,8 @@
 <li><b>S = k ln W</b>.</li>
 <li><b>ΔG = ΔH − TΔS</b>. Negativa, exergónica y espontánea.</li>
 <li><b>Ḡ = Ḡ° + RT ln[A]</b>.</li>
-<li><b>ΔG = RT ln([A]₂/[A]₁)</b> para transporte, sin término estándar.</li>
-<li><b>ΔG = ΔG° + RT ln([productos]/[reactivos])</b> para reacciones, con término estándar.</li>
+<li><b>ΔG = RT ln(<span class="fr"><span>[A]₂</span><span>[A]₁</span></span>)</b> para transporte, sin término estándar.</li>
+<li><b>ΔG = ΔG° + RT ln(<span class="fr"><span>[productos]</span><span>[reactivos]</span></span>)</b> para reacciones, con término estándar.</li>
 <li><b>−ΔG° = RT ln K<sub>eq</sub></b>.</li>
 </ul>
 
@@ -917,5 +918,135 @@
 <p>ΔH suele venir en <b>kJ</b> y ΔS en <b>J</b>. Antes de restar, a la misma unidad. La temperatura, siempre en <b>kelvin</b>.</p>
 </div>
 
+<script data-fracciones>/* Fracciones verticales dentro de los dibujos SVG de los apuntes de Biofísica.
+   Regla de Javier: ninguna fracción en horizontal ("a/b"); siempre numerador arriba, raya y denominador abajo.
+   Este script busca en cada <text> de los SVG las fracciones escritas con "/" y las redibuja apiladas.
+   Se ejecuta al abrir el HTML (también al imprimirlo a PDF con Chrome). */
+(function () {
+  const NS = 'http://www.w3.org/2000/svg';
+  // Barras que NO son fracciones: unidades, parejas de iones, palabras alternativas, rótulos de aparatos
+  const NO_L = /^(kJ|J|cal|kcal|mEq|osmol|mOsm|mmol|mol|µF|μF|mV|V|m|km|Ω|Ag|VOLTS|TIME|A|sim|AMPc|AUTOINMUNE|INTERSTICIO|digital|túbulo|motores|ar)$/;
+  const NO_R = /^(mol|L|cm|cm²|s|ms|h|div|DIV|AgCl|D|m|antiporte|GMPc|TÓXICA|SANGRE|ouabaína|intestino|sensitivos|R)$/;
+  const ION = /[⁺⁻]$/;
+
+  function runsOf(t) {
+    const out = [];
+    t.childNodes.forEach(n => {
+      if (n.nodeType === 3) for (const ch of n.nodeValue) out.push({ ch, sub: null });
+      else if (n.nodeName === 'tspan') for (const ch of n.textContent) out.push({ ch, sub: { shift: n.getAttribute('baseline-shift'), size: n.getAttribute('font-size') } });
+    });
+    return out;
+  }
+  const isStop = c => /[\s=,;:+«»<]/.test(c) || c === '\u2009' || c === '\u00a0';
+  function leftOp(R, k) {
+    let j = k - 1; while (j >= 0 && /\s/.test(R[j].ch)) j--;
+    const end = j + 1;
+    while (j >= 0) {
+      const c = R[j].ch;
+      if (c === ')' || c === ']') { const o = c === ')' ? '(' : '['; let d = 0; let jj = j; for (; jj >= 0; jj--) { if (R[jj].ch === c) d++; else if (R[jj].ch === o && --d === 0) break; } if (jj < 0) break; j = jj - 1; continue; }
+      if (c === ',' && j > 0 && /\d/.test(R[j - 1].ch) && R[j + 1] && /\d/.test(R[j + 1].ch)) { j--; continue; }
+      if (isStop(c) || c === '(' || c === '[' || c === '/') break;
+      j--;
+    }
+    return [j + 1, end];
+  }
+  function rightOp(R, k) {
+    let j = k + 1; while (j < R.length && /\s/.test(R[j].ch)) j++;
+    const start = j;
+    while (j < R.length) {
+      const c = R[j].ch;
+      if (c === '(' || c === '[') { const cl = c === '(' ? ')' : ']'; let d = 0; let jj = j; for (; jj < R.length; jj++) { if (R[jj].ch === c) d++; else if (R[jj].ch === cl && --d === 0) break; } if (jj >= R.length) break; j = jj + 1; continue; }
+      if (c === ',' && /\d/.test((R[j - 1] || {}).ch || '') && R[j + 1] && /\d/.test(R[j + 1].ch)) { j++; continue; }
+      if (isStop(c) || c === ')' || c === ']' || c === '/') break;
+      j++;
+    }
+    while (j > start && /[.,;:]/.test(R[j - 1].ch)) j--;
+    return [start, j];
+  }
+  const txt = a => a.map(r => r.ch).join('');
+  function unwrap(a) {
+    const s = txt(a);
+    if (s[0] === '(' && s[s.length - 1] === ')') { let d = 0; for (let i = 0; i < s.length; i++) { d += s[i] === '(' ? 1 : s[i] === ')' ? -1 : 0; if (d === 0 && i < s.length - 1) return a; } return a.slice(1, -1); }
+    return a;
+  }
+
+  function mkText(t, runs, x, y, anchor, scale) {
+    const e = document.createElementNS(NS, 'text');
+    for (const at of t.attributes) if (!['x', 'y', 'text-anchor', 'transform', 'dx', 'dy'].includes(at.name)) e.setAttribute(at.name, at.value);
+    e.setAttribute('x', x); e.setAttribute('y', y); e.setAttribute('text-anchor', anchor);
+    if (scale) e.setAttribute('font-size', scale);
+    let i = 0;
+    while (i < runs.length) {
+      const s = runs[i].sub; let j = i; while (j < runs.length && JSON.stringify(runs[j].sub) === JSON.stringify(s)) j++;
+      const piece = txt(runs.slice(i, j));
+      if (s) { const sp = document.createElementNS(NS, 'tspan'); if (s.shift) sp.setAttribute('baseline-shift', s.shift); if (s.size) sp.setAttribute('font-size', s.size); sp.textContent = piece; e.append(sp); }
+      else e.append(document.createTextNode(piece));
+      i = j;
+    }
+    return e;
+  }
+
+  function convert(t) {
+    if (t.closest('[data-nofrac]')) return;
+    let R = runsOf(t);
+    const segs = []; let last = 0, any = false;
+    for (let k = 0; k < R.length; k++) {
+      if (R[k].ch !== '/') continue;
+      const [a, a2] = leftOp(R, k), [b1, b] = rightOp(R, k);
+      const L = txt(R.slice(a, a2)).trim(), Rt = txt(R.slice(b1, b)).trim();
+      if (!L || !Rt || a < last || NO_L.test(L.split(/[·\s]/).pop()) && NO_R.test(Rt) || ION.test(L) || NO_R.test(Rt) && !/^(\d|Δ|d|1)/.test(L) || L === 'Ω' || /Ω$/.test(L) && Rt === 'cm') continue;
+      if (L === 'productos' && Rt === 'reactivos') { /* fracción de verdad */ }
+      // exponente e^(x/y): se dibuja pequeño y subido
+      let exp = false, aa = a, bb = b;
+      if (a >= 2 && R[a - 1].ch === '(' && R[a - 2].ch === '^' && R[b] && R[b].ch === ')') { exp = true; aa = a - 2; bb = b + 1; }
+      segs.push({ plain: R.slice(last, aa) });
+      segs.push({ num: unwrap(R.slice(a, a2)), den: unwrap(R.slice(b1, b)), exp });
+      last = bb; k = bb - 1; any = true;
+    }
+    if (!any) return;
+    segs.push({ plain: R.slice(last) });
+    const cs = getComputedStyle(t);
+    const fs = parseFloat(cs.fontSize) || 12;
+    const anchor = cs.textAnchor || 'start';
+    const x = parseFloat(t.getAttribute('x')) || 0, y = parseFloat(t.getAttribute('y')) || 0;
+    const g = document.createElementNS(NS, 'g');
+    if (t.getAttribute('transform')) g.setAttribute('transform', t.getAttribute('transform'));
+    t.replaceWith(g);
+    const color = cs.fill && cs.fill !== 'none' ? cs.fill : '#222';
+    const pad = fs * 0.18;
+    const items = [];
+    for (const s of segs) {
+      if (s.plain) { if (!s.plain.length) continue; const e = mkText(t, s.plain, 0, y, 'start'); g.append(e); items.push({ e, w: e.getComputedTextLength() }); }
+      else {
+        const sz = s.exp ? fs * 0.72 : fs;
+        const n = mkText(t, s.num, 0, 0, 'middle', s.exp ? sz : null), d = mkText(t, s.den, 0, 0, 'middle', s.exp ? sz : null);
+        g.append(n, d);
+        const w = Math.max(n.getComputedTextLength(), d.getComputedTextLength()) + 2 * pad;
+        const ln = document.createElementNS(NS, 'line'); g.append(ln);
+        items.push({ frac: true, n, d, ln, w: w + pad, wf: w, sz, exp: s.exp });
+      }
+    }
+    const W = items.reduce((s, i) => s + i.w, 0);
+    let cx = anchor === 'middle' ? x - W / 2 : anchor === 'end' ? x - W : x;
+    for (const it of items) {
+      if (!it.frac) { it.e.setAttribute('x', cx); cx += it.w; continue; }
+      const mid = cx + it.w / 2;
+      const bar = it.exp ? y - fs * 0.95 : y - fs * 0.32;
+      const hasSub = el => !!el.querySelector('tspan[baseline-shift]');
+      it.n.setAttribute('x', mid); it.n.setAttribute('y', bar - it.sz * (hasSub(it.n) ? 0.42 : 0.22));
+      it.d.setAttribute('x', mid); it.d.setAttribute('y', bar + it.sz * 0.86);
+      it.ln.setAttribute('x1', mid - it.wf / 2); it.ln.setAttribute('x2', mid + it.wf / 2);
+      it.ln.setAttribute('y1', bar); it.ln.setAttribute('y2', bar);
+      it.ln.setAttribute('stroke', color); it.ln.setAttribute('stroke-width', Math.max(0.8, fs / 14));
+      cx += it.w;
+    }
+  }
+  function run() {
+    // subíndices de los dibujos: Chrome los baja demasiado al imprimir
+    document.querySelectorAll('svg tspan[baseline-shift="sub"]').forEach(t => t.setAttribute('baseline-shift', '-0.22em'));
+    document.querySelectorAll('svg text').forEach(t => { try { convert(t); } catch (e) {} }); }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run); else run();
+})();
+</script>
 </body>
 </html>

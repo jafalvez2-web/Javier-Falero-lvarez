@@ -38,6 +38,7 @@
   svg text:not([fill="#fff"]) { paint-order: stroke; stroke: #fff; stroke-width: 3px; stroke-linejoin: round; }
   svg g[fill="#fff"] text, svg g[fill="#9c2a1c"] text, svg g[fill="#1d4a8c"] text { stroke: none; }
 </style>
+<style>.fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;margin:0 .12em;line-height:1.12}.fr>span{display:block;padding:0 .18em;white-space:nowrap}.fr>span:first-child{border-bottom:1.1px solid currentColor;padding-bottom:.05em}.fr>span:last-child{padding-top:.08em}sup .fr,sub .fr{font-size:88%;line-height:1.05}</style>
 </head>
 <body>
 
@@ -241,7 +242,7 @@ table.tb td{border-bottom:1px solid #e6dccb;padding:5px 6px}
 </figure>
 
 <p>Si el factor de la superficie se pasa al otro miembro, el flujo dividido por la superficie da la <b>velocidad de flujo de agua</b>, que ya va en cm/s:</p>
-<div class="formula"><b>J<sub>v</sub> = Q<sub>v</sub> / S = L<sub>p</sub> (σΔπ − ΔP)</b></div>
+<div class="formula"><b>J<sub>v</sub> = <span class="fr"><span>Q<sub>v</sub></span><span>S</span></span> = L<sub>p</sub> (σΔπ − ΔP)</b></div>
 <p>Fíjate en las unidades de Lp: antes, con la difusión, el coeficiente dependía de la molécula que difundía. Aquí la molécula que difunde es siempre la misma, el agua, así que lo que caracteriza el proceso es <b>la membrana, no el soluto</b>. Y en el denominador aparecen atmósferas, porque las presiones son el elemento fundamental de este flujo.</p>
 <div class="caja">
 <div class="tit">Esto sí lo pregunta</div>
@@ -254,8 +255,8 @@ table.tb td{border-bottom:1px solid #e6dccb;padding:5px 6px}
 
 <h3>Coeficiente de permeabilidad hidráulica</h3>
 <p>En los libros no suele venir Lp sino el <b>coeficiente de permeabilidad hidráulica o de filtración, Pf</b>, que es lo que realmente se mide. Los dos están relacionados:</p>
-<div class="formula">P<sub>f</sub> = L<sub>p</sub> · RT / V<sub>w</sub></div>
-<p><b>Pf</b>: coeficiente de permeabilidad hidráulica, en cm/s. <b>Vw</b>: volumen molal parcial del agua, 18 cm³/mol. Sale de que el peso molecular del agua es 18 y un centímetro cúbico pesa un gramo, así que un mol ocupa 18 cm³. Despejando y sustituyendo en la fórmula anterior queda J<sub>v</sub> = P<sub>f</sub>V<sub>w</sub>(σΔπ − ΔP) / RT. (Ampliación) De esta parte dijo que no va a poner problemas.</p>
+<div class="formula">P<sub>f</sub> = L<sub>p</sub> · <span class="fr"><span>RT</span><span>V<sub>w</sub></span></span></div>
+<p><b>Pf</b>: coeficiente de permeabilidad hidráulica, en cm/s. <b>Vw</b>: volumen molal parcial del agua, 18 cm³/mol. Sale de que el peso molecular del agua es 18 y un centímetro cúbico pesa un gramo, así que un mol ocupa 18 cm³. Despejando y sustituyendo en la fórmula anterior queda J<sub>v</sub> = <span class="fr"><span>P<sub>f</sub>V<sub>w</sub>(σΔπ − ΔP)</span><span>RT</span></span>. (Ampliación) De esta parte dijo que no va a poner problemas.</p>
 
 <h3>Vías por las que pasa el agua</h3>
 <p>Aquí está el argumento que lleva al descubrimiento de las acuaporinas, y es un razonamiento de biofísica puro: <b>un número no cuadra</b>. En una membrana artificial, de lípido solo, Pf vale unos <b>0,0005 cm/s</b>. En una membrana biológica sube hasta unos <b>0,01 cm/s</b>, veinte veces más, y en algunas células hasta cien veces más.</p>
@@ -377,10 +378,10 @@ table.tb td{border-bottom:1px solid #e6dccb;padding:5px 6px}
 <p><b>Ósmosis</b> es el paso de agua del compartimento de menor concentración al de mayor concentración de soluto. La presión osmótica se calcula con la <b>ecuación de van't Hoff</b>:</p>
 <div class="formula">Δπ = π<sub>i</sub> − π<sub>e</sub> = RT ΔC</div>
 <p>Pero a medida que aumenta la concentración de la solución, la presión osmótica real se desvía de la que predice van't Hoff y hay que corregirla con el <b>coeficiente osmótico molar</b> o coeficiente de actividad, Ø:</p>
-<div class="formula">π<sub>real</sub> = RT Ø C = Ø · π<sub>teórica</sub> &nbsp;&nbsp;·&nbsp;&nbsp; Ø = π<sub>real</sub> / π<sub>teórica</sub></div>
+<div class="formula">π<sub>real</sub> = RT Ø C = Ø · π<sub>teórica</sub> &nbsp;&nbsp;·&nbsp;&nbsp; Ø = <span class="fr"><span>π<sub>real</sub></span><span>π<sub>teórica</sub></span></span></div>
 <figure>
 <svg viewBox="0 0 600 225" xmlns="http://www.w3.org/2000/svg">
-<g filter="url(#sh)"><rect x="5" y="5" width="590" height="220" rx="10" fill="#fff"/></g><line x1="60" y1="190" x2="330" y2="190" stroke="#222" stroke-width="1.3" marker-end="url(#ak)"/><line x1="60" y1="190" x2="60" y2="30" stroke="#222" stroke-width="1.3" marker-end="url(#ak)"/><text x="330" y="204" text-anchor="end" font-size="8.5" font-weight="400" fill="#555">concentración</text><text x="66" y="34" text-anchor="start" font-size="8.5" font-weight="400" fill="#555">π</text><line x1="60" y1="190" x2="320" y2="45" stroke="#7f8c9a" stroke-width="2.2" stroke-dasharray="6 4"/><path d="M60,190 C150,140 230,110 320,90" fill="none" stroke="#a0306a" stroke-width="2.2"/><text x="250" y="66" text-anchor="end" font-size="9.5" font-weight="700" fill="#555">teórica (van't Hoff)</text><text x="322" y="110" text-anchor="end" font-size="9.5" font-weight="700" fill="#a0306a">real</text><text x="120" y="182" text-anchor="start" font-size="9" font-weight="400" fill="#555">diluido: coinciden</text><text x="460" y="60" text-anchor="middle" font-size="11" font-weight="700" fill="#a0306a">Ø = π real / π teórica</text><text x="460" y="90" text-anchor="middle" font-size="9.5" font-weight="400" fill="#555">coeficiente osmótico molar</text><text x="460" y="104" text-anchor="middle" font-size="9.5" font-weight="400" fill="#555">(o de actividad)</text><text x="460" y="140" text-anchor="middle" font-size="11" font-weight="700" fill="#222">π real = RT · Ø · C</text><text x="460" y="175" text-anchor="middle" font-size="9.5" font-weight="400" fill="#555">Ø = 1 en solución muy diluida</text>
+<g filter="url(#sh)"><rect x="5" y="5" width="590" height="220" rx="10" fill="#fff"/></g><line x1="60" y1="190" x2="330" y2="190" stroke="#222" stroke-width="1.3" marker-end="url(#ak)"/><line x1="60" y1="190" x2="60" y2="30" stroke="#222" stroke-width="1.3" marker-end="url(#ak)"/><text x="330" y="204" text-anchor="end" font-size="8.5" font-weight="400" fill="#555">concentración</text><text x="66" y="34" text-anchor="start" font-size="8.5" font-weight="400" fill="#555">π</text><line x1="60" y1="190" x2="320" y2="45" stroke="#7f8c9a" stroke-width="2.2" stroke-dasharray="6 4"/><path d="M60,190 C150,140 230,110 320,90" fill="none" stroke="#a0306a" stroke-width="2.2"/><text x="250" y="66" text-anchor="end" font-size="9.5" font-weight="700" fill="#555">teórica (van't Hoff)</text><text x="322" y="110" text-anchor="end" font-size="9.5" font-weight="700" fill="#a0306a">real</text><text x="120" y="182" text-anchor="start" font-size="9" font-weight="400" fill="#555">diluido: coinciden</text><text x="460" y="60" text-anchor="middle" font-size="11" font-weight="700" fill="#a0306a">Ø = π<tspan baseline-shift="sub" font-size="75%">real</tspan> / π<tspan baseline-shift="sub" font-size="75%">teórica</tspan></text><text x="460" y="90" text-anchor="middle" font-size="9.5" font-weight="400" fill="#555">coeficiente osmótico molar</text><text x="460" y="104" text-anchor="middle" font-size="9.5" font-weight="400" fill="#555">(o de actividad)</text><text x="460" y="140" text-anchor="middle" font-size="11" font-weight="700" fill="#222">π real = RT · Ø · C</text><text x="460" y="175" text-anchor="middle" font-size="9.5" font-weight="400" fill="#555">Ø = 1 en solución muy diluida</text>
 </svg>
 <figcaption>Al aumentar la concentración, la presión osmótica real se separa de la de van't Hoff. Ø lo corrige. Las formas de las curvas son ilustrativas. (Dibujo mío.)</figcaption>
 </figure>
@@ -388,13 +389,13 @@ table.tb td{border-bottom:1px solid #e6dccb;padding:5px 6px}
 
 <h3>Presión osmótica efectiva y coeficiente de reflexión</h3>
 <p>Y ahora viene la corrección importante, la que de verdad se usa. Un líquido tiene una presión osmótica real, pero lo que la membrana nota depende de la propia membrana, porque no todas son igual de impermeables al soluto. Si la membrana es semipermeable perfecta, impermeable del todo al soluto, toda la presión osmótica del soluto actúa. Pero si deja pasar un poco ese soluto (como ocurre con la urea o el glicerol, a los que la membrana lipídica es algo permeable), el soluto acaba difundiendo, se iguala a los dos lados y su efecto osmótico se desvanece. Eso se recoge en el <b>coeficiente de reflexión σ</b>:</p>
-<div class="formula">Δπ<sub>ef</sub> = σ · Δπ<sub>real</sub> = σ · RT · Ø · ΔC &nbsp;&nbsp;·&nbsp;&nbsp; σ = π<sub>ef</sub> / π<sub>real</sub></div>
+<div class="formula">Δπ<sub>ef</sub> = σ · Δπ<sub>real</sub> = σ · RT · Ø · ΔC &nbsp;&nbsp;·&nbsp;&nbsp; σ = <span class="fr"><span>π<sub>ef</sub></span><span>π<sub>real</sub></span></span></div>
 <p>Si <b>σ = 1</b>, la membrana no deja pasar nada de ese soluto y la presión osmótica efectiva coincide con la real. Si <b>σ &lt; 1</b> (0,5; 0,8; lo que sea), parte del soluto pasa y la presión que de verdad actúa es menor. Esto es necesario precisamente porque nunca estamos en un medio semipermeable perfecto, sino en una membrana lipídica real, que es un poco permeable a unas cuantas cosas.</p>
 <figure>
 <svg viewBox="0 0 600 210" xmlns="http://www.w3.org/2000/svg">
 <g filter="url(#sh)"><rect x="5" y="5" width="190" height="200" rx="10" fill="#fff"/></g><text x="100" y="24" text-anchor="middle" font-size="13" font-weight="700" fill="#a0306a">σ = 1</text><rect x="20" y="45" width="78" height="110" fill="url(#gliq9)"/><rect x="102" y="45" width="78" height="110" fill="url(#gliq9c)"/><rect x="98" y="45" width="4" height="110" fill="#c9a27a"/><circle cx="163.2" cy="125.5" r="4.2" fill="url(#gurea)"/><circle cx="136.5" cy="79.1" r="4.2" fill="url(#gurea)"/><circle cx="142.2" cy="92.7" r="4.2" fill="url(#gurea)"/><circle cx="159.4" cy="83.2" r="4.2" fill="url(#gurea)"/><circle cx="140" cy="109.3" r="4.2" fill="url(#gurea)"/><circle cx="167.2" cy="101.9" r="4.2" fill="url(#gurea)"/><circle cx="127.8" cy="125.3" r="4.2" fill="url(#gurea)"/><circle cx="149" cy="78.3" r="4.2" fill="url(#gurea)"/><circle cx="167.3" cy="146.4" r="4.2" fill="url(#gurea)"/><circle cx="161" cy="138.9" r="4.2" fill="url(#gurea)"/><line x1="75" y1="100" x2="125" y2="100" stroke="#2f66b3" stroke-width="1.6" marker-end="url(#ab)"/><text x="100" y="178" text-anchor="middle" font-size="9" font-weight="700" fill="#222">nada pasa: π efectiva = π real</text><g filter="url(#sh)"><rect x="202" y="5" width="190" height="200" rx="10" fill="#fff"/></g><text x="297" y="24" text-anchor="middle" font-size="13" font-weight="700" fill="#a0306a">σ ≈ 0,5</text><rect x="217" y="45" width="78" height="110" fill="url(#gliq9)"/><rect x="299" y="45" width="78" height="110" fill="url(#gliq9c)"/><rect x="295" y="45" width="4" height="110" fill="#c9a27a"/><circle cx="315.5" cy="133.8" r="4.2" fill="url(#gurea)"/><circle cx="355.1" cy="78.7" r="4.2" fill="url(#gurea)"/><circle cx="338.2" cy="96.8" r="4.2" fill="url(#gurea)"/><circle cx="348.1" cy="128.4" r="4.2" fill="url(#gurea)"/><circle cx="312.9" cy="57.6" r="4.2" fill="url(#gurea)"/><circle cx="359.7" cy="95.2" r="4.2" fill="url(#gurea)"/><circle cx="355" cy="55.2" r="4.2" fill="url(#gurea)"/><circle cx="335.1" cy="122.1" r="4.2" fill="url(#gurea)"/><circle cx="321.4" cy="142.9" r="4.2" fill="url(#gurea)"/><circle cx="363.8" cy="57.8" r="4.2" fill="url(#gurea)"/><circle cx="225.6" cy="105.4" r="4.2" fill="url(#gurea)"/><circle cx="284.1" cy="90.5" r="4.2" fill="url(#gurea)"/><circle cx="237.9" cy="94.3" r="4.2" fill="url(#gurea)"/><circle cx="225.9" cy="75.6" r="4.2" fill="url(#gurea)"/><line x1="272" y1="100" x2="322" y2="100" stroke="#2f66b3" stroke-width="1.1" marker-end="url(#ab)"/><text x="297" y="178" text-anchor="middle" font-size="9" font-weight="700" fill="#222">parte pasa: actúa la mitad</text><g filter="url(#sh)"><rect x="399" y="5" width="190" height="200" rx="10" fill="#fff"/></g><text x="494" y="24" text-anchor="middle" font-size="13" font-weight="700" fill="#a0306a">σ ≈ 0</text><rect x="414" y="45" width="78" height="110" fill="url(#gliq9)"/><rect x="496" y="45" width="78" height="110" fill="url(#gliq9c)"/><rect x="492" y="45" width="4" height="110" fill="#c9a27a"/><circle cx="564.2" cy="143.1" r="4.2" fill="url(#gurea)"/><circle cx="507.6" cy="62.9" r="4.2" fill="url(#gurea)"/><circle cx="556.6" cy="123.4" r="4.2" fill="url(#gurea)"/><circle cx="546.2" cy="83.7" r="4.2" fill="url(#gurea)"/><circle cx="542.2" cy="111.4" r="4.2" fill="url(#gurea)"/><circle cx="540.6" cy="69.7" r="4.2" fill="url(#gurea)"/><circle cx="531.1" cy="91.6" r="4.2" fill="url(#gurea)"/><circle cx="549.5" cy="147.5" r="4.2" fill="url(#gurea)"/><circle cx="563.8" cy="105.6" r="4.2" fill="url(#gurea)"/><circle cx="532" cy="79.9" r="4.2" fill="url(#gurea)"/><circle cx="423.3" cy="57.6" r="4.2" fill="url(#gurea)"/><circle cx="450.8" cy="84.6" r="4.2" fill="url(#gurea)"/><circle cx="445.3" cy="137.9" r="4.2" fill="url(#gurea)"/><circle cx="454.6" cy="107.1" r="4.2" fill="url(#gurea)"/><circle cx="436.1" cy="57.2" r="4.2" fill="url(#gurea)"/><circle cx="441.8" cy="67.7" r="4.2" fill="url(#gurea)"/><circle cx="453.7" cy="147.9" r="4.2" fill="url(#gurea)"/><circle cx="464.2" cy="71.9" r="4.2" fill="url(#gurea)"/><circle cx="478.2" cy="129.1" r="4.2" fill="url(#gurea)"/><text x="494" y="178" text-anchor="middle" font-size="9" font-weight="700" fill="#222">pasa todo: no actúa</text>
 </svg>
-<figcaption>El coeficiente de reflexión σ = π efectiva / π real: qué fracción del soluto «rebota» en la membrana. Una flecha azul más fina quiere decir que entra menos agua. (Dibujo mío.)</figcaption>
+<figcaption>El coeficiente de reflexión σ = <span class="fr"><span>π efectiva</span><span>π real</span></span>: qué fracción del soluto «rebota» en la membrana. Una flecha azul más fina quiere decir que entra menos agua. (Dibujo mío.)</figcaption>
 </figure>
 
 
@@ -456,18 +457,148 @@ table.tb td{border-bottom:1px solid #e6dccb;padding:5px 6px}
 <ul>
 <li>Dos fuerzas: presión hidrostática y gradiente osmótico. El montaje del tubo no lo pregunta.</li>
 <li>Qv = S·Lp(σΔπ − ΔP); Jv = Lp(σΔπ − ΔP) en cm/s. −ΔP porque el agua va a menos presión; +σΔπ porque va a más presión osmótica. Lp depende de la membrana. Sí lo pregunta.</li>
-<li>Pf = Lp·RT/Vw (Vw = 18 cm³/mol): ampliación, sin problemas.</li>
+<li>Pf = <span class="fr"><span>Lp·RT</span><span>Vw</span></span> (Vw = 18 cm³/mol): ampliación, sin problemas.</li>
 <li>Pf: 0,0005 (bicapa) frente a 0,01 cm/s (×20, hasta ×100) + bloqueo por mercuriales → hay proteína.</li>
 <li>Agre 1992, Rh → 28 kDa → CHIP28 = AQP1; Nobel 2003. Ovocitos + ARNm en medio hipoosmótico: revientan.</li>
 <li>AQP1: 6 TM, lazos A–E, NPA en B y E que forman el poro; tetrámero con 4 poros.</li>
 <li>3·10⁹ aguas/s en fila; Asn de NPA atraen al agua; restricción ar/R 2,8 Å repele cationes; H⁺ no pasan (se corta la cadena de saltos).</li>
 <li>13 AQP (0–12); las diferencias, en la zona de restricción (algunas, glicerol). Riñón e intestino. AQP0 en cristalino: sin ella, cataratas.</li>
 <li>Riñón: 100 mOsm/L al final de la nefrona; médula 300 → 1200; colector impermeable; ADH → AQP2 → orina concentrada.</li>
-<li>van't Hoff Δπ = RTΔC; Ø = πreal/πteórica; σ = πef/πreal.</li>
+<li>van't Hoff Δπ = RTΔC; Ø = <span class="fr"><span>πreal</span><span>πteórica</span></span>; σ = <span class="fr"><span>πef</span><span>πreal</span></span>.</li>
 <li>Tonicidad = presión efectiva: iso, hipo, hiper. Sacarosa frente a urea: σsac &gt; σurea.</li>
 <li>Gibbs-Donnan: el anión no difusible atrae partículas y agua; lo compensa la bomba Na⁺/K⁺.</li>
 <li>DRV: K⁺/Cl⁻, canales por Ca²⁺, osmolitos fuera. ARV: Na⁺/H⁺, NKCC (1 Na⁺ 1 K⁺ 2 Cl⁻), osmolitos con Na⁺. La célula bombea solutos, no agua.</li>
 </ul>
 
+<script data-fracciones>/* Fracciones verticales dentro de los dibujos SVG de los apuntes de Biofísica.
+   Regla de Javier: ninguna fracción en horizontal ("a/b"); siempre numerador arriba, raya y denominador abajo.
+   Este script busca en cada <text> de los SVG las fracciones escritas con "/" y las redibuja apiladas.
+   Se ejecuta al abrir el HTML (también al imprimirlo a PDF con Chrome). */
+(function () {
+  const NS = 'http://www.w3.org/2000/svg';
+  // Barras que NO son fracciones: unidades, parejas de iones, palabras alternativas, rótulos de aparatos
+  const NO_L = /^(kJ|J|cal|kcal|mEq|osmol|mOsm|mmol|mol|µF|μF|mV|V|m|km|Ω|Ag|VOLTS|TIME|A|sim|AMPc|AUTOINMUNE|INTERSTICIO|digital|túbulo|motores|ar)$/;
+  const NO_R = /^(mol|L|cm|cm²|s|ms|h|div|DIV|AgCl|D|m|antiporte|GMPc|TÓXICA|SANGRE|ouabaína|intestino|sensitivos|R)$/;
+  const ION = /[⁺⁻]$/;
+
+  function runsOf(t) {
+    const out = [];
+    t.childNodes.forEach(n => {
+      if (n.nodeType === 3) for (const ch of n.nodeValue) out.push({ ch, sub: null });
+      else if (n.nodeName === 'tspan') for (const ch of n.textContent) out.push({ ch, sub: { shift: n.getAttribute('baseline-shift'), size: n.getAttribute('font-size') } });
+    });
+    return out;
+  }
+  const isStop = c => /[\s=,;:+«»<]/.test(c) || c === '\u2009' || c === '\u00a0';
+  function leftOp(R, k) {
+    let j = k - 1; while (j >= 0 && /\s/.test(R[j].ch)) j--;
+    const end = j + 1;
+    while (j >= 0) {
+      const c = R[j].ch;
+      if (c === ')' || c === ']') { const o = c === ')' ? '(' : '['; let d = 0; let jj = j; for (; jj >= 0; jj--) { if (R[jj].ch === c) d++; else if (R[jj].ch === o && --d === 0) break; } if (jj < 0) break; j = jj - 1; continue; }
+      if (c === ',' && j > 0 && /\d/.test(R[j - 1].ch) && R[j + 1] && /\d/.test(R[j + 1].ch)) { j--; continue; }
+      if (isStop(c) || c === '(' || c === '[' || c === '/') break;
+      j--;
+    }
+    return [j + 1, end];
+  }
+  function rightOp(R, k) {
+    let j = k + 1; while (j < R.length && /\s/.test(R[j].ch)) j++;
+    const start = j;
+    while (j < R.length) {
+      const c = R[j].ch;
+      if (c === '(' || c === '[') { const cl = c === '(' ? ')' : ']'; let d = 0; let jj = j; for (; jj < R.length; jj++) { if (R[jj].ch === c) d++; else if (R[jj].ch === cl && --d === 0) break; } if (jj >= R.length) break; j = jj + 1; continue; }
+      if (c === ',' && /\d/.test((R[j - 1] || {}).ch || '') && R[j + 1] && /\d/.test(R[j + 1].ch)) { j++; continue; }
+      if (isStop(c) || c === ')' || c === ']' || c === '/') break;
+      j++;
+    }
+    while (j > start && /[.,;:]/.test(R[j - 1].ch)) j--;
+    return [start, j];
+  }
+  const txt = a => a.map(r => r.ch).join('');
+  function unwrap(a) {
+    const s = txt(a);
+    if (s[0] === '(' && s[s.length - 1] === ')') { let d = 0; for (let i = 0; i < s.length; i++) { d += s[i] === '(' ? 1 : s[i] === ')' ? -1 : 0; if (d === 0 && i < s.length - 1) return a; } return a.slice(1, -1); }
+    return a;
+  }
+
+  function mkText(t, runs, x, y, anchor, scale) {
+    const e = document.createElementNS(NS, 'text');
+    for (const at of t.attributes) if (!['x', 'y', 'text-anchor', 'transform', 'dx', 'dy'].includes(at.name)) e.setAttribute(at.name, at.value);
+    e.setAttribute('x', x); e.setAttribute('y', y); e.setAttribute('text-anchor', anchor);
+    if (scale) e.setAttribute('font-size', scale);
+    let i = 0;
+    while (i < runs.length) {
+      const s = runs[i].sub; let j = i; while (j < runs.length && JSON.stringify(runs[j].sub) === JSON.stringify(s)) j++;
+      const piece = txt(runs.slice(i, j));
+      if (s) { const sp = document.createElementNS(NS, 'tspan'); if (s.shift) sp.setAttribute('baseline-shift', s.shift); if (s.size) sp.setAttribute('font-size', s.size); sp.textContent = piece; e.append(sp); }
+      else e.append(document.createTextNode(piece));
+      i = j;
+    }
+    return e;
+  }
+
+  function convert(t) {
+    if (t.closest('[data-nofrac]')) return;
+    let R = runsOf(t);
+    const segs = []; let last = 0, any = false;
+    for (let k = 0; k < R.length; k++) {
+      if (R[k].ch !== '/') continue;
+      const [a, a2] = leftOp(R, k), [b1, b] = rightOp(R, k);
+      const L = txt(R.slice(a, a2)).trim(), Rt = txt(R.slice(b1, b)).trim();
+      if (!L || !Rt || a < last || NO_L.test(L.split(/[·\s]/).pop()) && NO_R.test(Rt) || ION.test(L) || NO_R.test(Rt) && !/^(\d|Δ|d|1)/.test(L) || L === 'Ω' || /Ω$/.test(L) && Rt === 'cm') continue;
+      if (L === 'productos' && Rt === 'reactivos') { /* fracción de verdad */ }
+      // exponente e^(x/y): se dibuja pequeño y subido
+      let exp = false, aa = a, bb = b;
+      if (a >= 2 && R[a - 1].ch === '(' && R[a - 2].ch === '^' && R[b] && R[b].ch === ')') { exp = true; aa = a - 2; bb = b + 1; }
+      segs.push({ plain: R.slice(last, aa) });
+      segs.push({ num: unwrap(R.slice(a, a2)), den: unwrap(R.slice(b1, b)), exp });
+      last = bb; k = bb - 1; any = true;
+    }
+    if (!any) return;
+    segs.push({ plain: R.slice(last) });
+    const cs = getComputedStyle(t);
+    const fs = parseFloat(cs.fontSize) || 12;
+    const anchor = cs.textAnchor || 'start';
+    const x = parseFloat(t.getAttribute('x')) || 0, y = parseFloat(t.getAttribute('y')) || 0;
+    const g = document.createElementNS(NS, 'g');
+    if (t.getAttribute('transform')) g.setAttribute('transform', t.getAttribute('transform'));
+    t.replaceWith(g);
+    const color = cs.fill && cs.fill !== 'none' ? cs.fill : '#222';
+    const pad = fs * 0.18;
+    const items = [];
+    for (const s of segs) {
+      if (s.plain) { if (!s.plain.length) continue; const e = mkText(t, s.plain, 0, y, 'start'); g.append(e); items.push({ e, w: e.getComputedTextLength() }); }
+      else {
+        const sz = s.exp ? fs * 0.72 : fs;
+        const n = mkText(t, s.num, 0, 0, 'middle', s.exp ? sz : null), d = mkText(t, s.den, 0, 0, 'middle', s.exp ? sz : null);
+        g.append(n, d);
+        const w = Math.max(n.getComputedTextLength(), d.getComputedTextLength()) + 2 * pad;
+        const ln = document.createElementNS(NS, 'line'); g.append(ln);
+        items.push({ frac: true, n, d, ln, w: w + pad, wf: w, sz, exp: s.exp });
+      }
+    }
+    const W = items.reduce((s, i) => s + i.w, 0);
+    let cx = anchor === 'middle' ? x - W / 2 : anchor === 'end' ? x - W : x;
+    for (const it of items) {
+      if (!it.frac) { it.e.setAttribute('x', cx); cx += it.w; continue; }
+      const mid = cx + it.w / 2;
+      const bar = it.exp ? y - fs * 0.95 : y - fs * 0.32;
+      const hasSub = el => !!el.querySelector('tspan[baseline-shift]');
+      it.n.setAttribute('x', mid); it.n.setAttribute('y', bar - it.sz * (hasSub(it.n) ? 0.42 : 0.22));
+      it.d.setAttribute('x', mid); it.d.setAttribute('y', bar + it.sz * 0.86);
+      it.ln.setAttribute('x1', mid - it.wf / 2); it.ln.setAttribute('x2', mid + it.wf / 2);
+      it.ln.setAttribute('y1', bar); it.ln.setAttribute('y2', bar);
+      it.ln.setAttribute('stroke', color); it.ln.setAttribute('stroke-width', Math.max(0.8, fs / 14));
+      cx += it.w;
+    }
+  }
+  function run() {
+    // subíndices de los dibujos: Chrome los baja demasiado al imprimir
+    document.querySelectorAll('svg tspan[baseline-shift="sub"]').forEach(t => t.setAttribute('baseline-shift', '-0.22em'));
+    document.querySelectorAll('svg text').forEach(t => { try { convert(t); } catch (e) {} }); }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run); else run();
+})();
+</script>
 </body>
 </html>

@@ -38,6 +38,7 @@
   svg text:not([fill="#fff"]) { paint-order: stroke; stroke: #fff; stroke-width: 3px; stroke-linejoin: round; }
   svg g[fill="#fff"] text, svg g[fill="#9c2a1c"] text, svg g[fill="#1d4a8c"] text { stroke: none; }
 </style>
+<style>.fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;margin:0 .12em;line-height:1.12}.fr>span{display:block;padding:0 .18em;white-space:nowrap}.fr>span:first-child{border-bottom:1.1px solid currentColor;padding-bottom:.05em}.fr>span:last-child{padding-top:.08em}sup .fr,sub .fr{font-size:88%;line-height:1.05}</style>
 </head>
 <body>
 
@@ -366,12 +367,12 @@ table.tb td{border-bottom:1px solid #e6dccb;padding:5px 6px}
 
 <h3>Conductancias voltaje-dependientes</h3>
 <p>Si despejamos g de la fórmula, podemos sacar las conductancias a partir de las corrientes:</p>
-<div class="formula">g<sub>K</sub> = I<sub>K</sub> / (V<sub>m</sub> − E<sub>K</sub>) &nbsp;&nbsp;·&nbsp;&nbsp; g<sub>Na</sub> = I<sub>Na</sub> / (V<sub>m</sub> − E<sub>Na</sub>)</div>
+<div class="formula">g<sub>K</sub> = <span class="fr"><span>I<sub>K</sub></span><span>V<sub>m</sub> − E<sub>K</sub></span></span> &nbsp;&nbsp;·&nbsp;&nbsp; g<sub>Na</sub> = <span class="fr"><span>I<sub>Na</sub></span><span>V<sub>m</sub> − E<sub>Na</sub></span></span></div>
 <figure>
 <svg viewBox="0 0 600 240" xmlns="http://www.w3.org/2000/svg">
 <g filter="url(#sh)"><rect x="5" y="5" width="290" height="235" rx="10" fill="#fff"/></g><g filter="url(#sh)"><rect x="305" y="5" width="290" height="235" rx="10" fill="#fff"/></g><text x="150" y="24" text-anchor="middle" font-size="11" font-weight="700" fill="#c0392b">g<tspan baseline-shift="sub" font-size="75%">Na</tspan>: transitoria</text><line x1="40" y1="205" x2="285" y2="205" stroke="#222" stroke-width="1.3" marker-end="url(#ak)"/><line x1="40" y1="205" x2="40" y2="40" stroke="#222" stroke-width="1.3" marker-end="url(#ak)"/><text x="285" y="219" text-anchor="end" font-size="8.5" font-weight="400" fill="#555">tiempo (ms)</text><text x="46" y="44" text-anchor="start" font-size="8.5" font-weight="400" fill="#555">g</text><path d="M40,205 L41.6,204.8 L43.1,204.3 L44.7,203.6 L46.3,202.8 L47.8,201.7 L49.4,200.6 L51,199.4 L52.5,198.2 L54.1,197 L55.7,195.8 L57.2,194.7 L58.8,193.7 L60.4,192.7 L61.9,191.9 L63.5,191.1 L65.1,190.4 L66.6,189.9 L68.2,189.4 L69.8,188.9 L71.3,188.6 L72.9,188.3 L74.5,188.1 L76,187.9 L77.6,187.8 L79.2,187.7 L80.7,187.7 L82.3,187.7 L83.9,187.7 L85.4,187.8 L87,187.9 L88.6,188 L90.1,188.1 L91.7,188.3 L93.3,188.4 L94.8,188.6 L96.4,188.8 L98,189 L99.5,189.2 L101.1,189.4 L102.7,189.6 L104.2,189.8 L105.8,190 L107.4,190.2 L108.9,190.4 L110.5,190.6 L112.1,190.8 L113.6,191 L115.2,191.2 L116.8,191.5 L118.3,191.7 L119.9,191.9 L121.5,192.1 L123,192.3 L124.6,192.5 L126.2,192.6 L127.7,192.8 L129.3,193 L130.9,193.2 L132.4,193.4 L134,193.6 L135.6,193.7 L137.1,193.9 L138.7,194.1 L140.3,194.3 L141.8,194.4 L143.4,194.6 L145,194.7 L146.5,194.9 L148.1,195 L149.7,195.2 L151.2,195.3 L152.8,195.5 L154.4,195.6 L155.9,195.7 L157.5,195.9 L159.1,196 L160.6,196.1 L162.2,196.3 L163.8,196.4 L165.3,196.5 L166.9,196.6 L168.5,196.7 L170,196.9 L171.6,197 L173.2,197.1 L174.7,197.2 L176.3,197.3 L177.9,197.4 L179.4,197.5 L181,197.6 L182.6,197.7 L184.1,197.8 L185.7,197.9 L187.3,198 L188.8,198 L190.4,198.1 L192,198.2 L193.5,198.3 L195.1,198.4 L196.7,198.5 L198.2,198.5 L199.8,198.6 L201.4,198.7 L202.9,198.8 L204.5,198.8 L206.1,198.9 L207.6,199 L209.2,199 L210.8,199.1 L212.3,199.2 L213.9,199.2 L215.5,199.3 L217,199.3 L218.6,199.4 L220.2,199.5 L221.7,199.5 L223.3,199.6 L224.9,199.6 L226.4,199.7 L228,199.7 L229.6,199.8 L231.1,199.8 L232.7,199.9 L234.3,199.9 L235.8,200 L237.4,200 L239,200.1 L240.5,200.1 L242.1,200.2 L243.7,200.2 L245.2,200.2 L246.8,200.3 L248.4,200.3 L249.9,200.4 L251.5,200.4 L253.1,200.4 L254.6,200.5 L256.2,200.5 L257.8,200.5 L259.3,200.6 L260.9,200.6 L262.5,200.6 L264,200.7 L265.6,200.7 L267.2,200.7 L268.7,200.8 L270.3,200.8 L271.9,200.8 L273.4,200.8 L275,200.9" fill="none" stroke="#c0392b" stroke-width="1.4" opacity="0.45"/><path d="M40,205 L41.6,203.9 L43.1,200.9 L44.7,196 L46.3,189.7 L47.8,182.7 L49.4,175.5 L51,168.5 L52.5,162.1 L54.1,156.4 L55.7,151.5 L57.2,147.5 L58.8,144.4 L60.4,142 L61.9,140.3 L63.5,139.2 L65.1,138.8 L66.6,138.8 L68.2,139.1 L69.8,139.9 L71.3,140.9 L72.9,142.1 L74.5,143.4 L76,145 L77.6,146.6 L79.2,148.2 L80.7,150 L82.3,151.7 L83.9,153.5 L85.4,155.2 L87,156.9 L88.6,158.6 L90.1,160.3 L91.7,161.9 L93.3,163.5 L94.8,165.1 L96.4,166.6 L98,168 L99.5,169.4 L101.1,170.8 L102.7,172.1 L104.2,173.4 L105.8,174.6 L107.4,175.7 L108.9,176.9 L110.5,177.9 L112.1,179 L113.6,180 L115.2,180.9 L116.8,181.8 L118.3,182.7 L119.9,183.5 L121.5,184.3 L123,185.1 L124.6,185.8 L126.2,186.5 L127.7,187.2 L129.3,187.9 L130.9,188.5 L132.4,189.1 L134,189.6 L135.6,190.2 L137.1,190.7 L138.7,191.2 L140.3,191.7 L141.8,192.1 L143.4,192.6 L145,193 L146.5,193.4 L148.1,193.8 L149.7,194.1 L151.2,194.5 L152.8,194.8 L154.4,195.2 L155.9,195.5 L157.5,195.8 L159.1,196 L160.6,196.3 L162.2,196.6 L163.8,196.8 L165.3,197 L166.9,197.3 L168.5,197.5 L170,197.7 L171.6,197.9 L173.2,198.1 L174.7,198.3 L176.3,198.4 L177.9,198.6 L179.4,198.8 L181,198.9 L182.6,199.1 L184.1,199.2 L185.7,199.3 L187.3,199.5 L188.8,199.6 L190.4,199.7 L192,199.8 L193.5,199.9 L195.1,200 L196.7,200.1 L198.2,200.2 L199.8,200.3 L201.4,200.4 L202.9,200.5 L204.5,200.5 L206.1,200.6 L207.6,200.7 L209.2,200.8 L210.8,200.8 L212.3,200.9 L213.9,201 L215.5,201 L217,201.1 L218.6,201.1 L220.2,201.2 L221.7,201.2 L223.3,201.3 L224.9,201.3 L226.4,201.4 L228,201.4 L229.6,201.4 L231.1,201.5 L232.7,201.5 L234.3,201.5 L235.8,201.6 L237.4,201.6 L239,201.6 L240.5,201.7 L242.1,201.7 L243.7,201.7 L245.2,201.7 L246.8,201.8 L248.4,201.8 L249.9,201.8 L251.5,201.8 L253.1,201.9 L254.6,201.9 L256.2,201.9 L257.8,201.9 L259.3,201.9 L260.9,201.9 L262.5,202 L264,202 L265.6,202 L267.2,202 L268.7,202 L270.3,202 L271.9,202 L273.4,202 L275,202.1" fill="none" stroke="#c0392b" stroke-width="1.7" opacity="0.63"/><path d="M40,205 L41.6,201.6 L43.1,191.2 L44.7,175.9 L46.3,158.6 L47.8,142.1 L49.4,127.6 L51,116 L52.5,107.3 L54.1,101.3 L55.7,97.7 L57.2,96 L58.8,95.9 L60.4,97 L61.9,99 L63.5,101.6 L65.1,104.8 L66.6,108.2 L68.2,111.8 L69.8,115.6 L71.3,119.3 L72.9,123.1 L74.5,126.7 L76,130.3 L77.6,133.8 L79.2,137.2 L80.7,140.4 L82.3,143.5 L83.9,146.5 L85.4,149.3 L87,152 L88.6,154.6 L90.1,157.1 L91.7,159.4 L93.3,161.7 L94.8,163.8 L96.4,165.8 L98,167.7 L99.5,169.5 L101.1,171.3 L102.7,172.9 L104.2,174.5 L105.8,176 L107.4,177.4 L108.9,178.7 L110.5,180 L112.1,181.2 L113.6,182.3 L115.2,183.4 L116.8,184.5 L118.3,185.4 L119.9,186.4 L121.5,187.2 L123,188.1 L124.6,188.9 L126.2,189.6 L127.7,190.4 L129.3,191 L130.9,191.7 L132.4,192.3 L134,192.9 L135.6,193.4 L137.1,194 L138.7,194.5 L140.3,194.9 L141.8,195.4 L143.4,195.8 L145,196.2 L146.5,196.6 L148.1,197 L149.7,197.3 L151.2,197.7 L152.8,198 L154.4,198.3 L155.9,198.5 L157.5,198.8 L159.1,199.1 L160.6,199.3 L162.2,199.5 L163.8,199.8 L165.3,200 L166.9,200.2 L168.5,200.3 L170,200.5 L171.6,200.7 L173.2,200.8 L174.7,201 L176.3,201.1 L177.9,201.3 L179.4,201.4 L181,201.5 L182.6,201.6 L184.1,201.8 L185.7,201.9 L187.3,202 L188.8,202.1 L190.4,202.2 L192,202.2 L193.5,202.3 L195.1,202.4 L196.7,202.5 L198.2,202.5 L199.8,202.6 L201.4,202.7 L202.9,202.7 L204.5,202.8 L206.1,202.8 L207.6,202.9 L209.2,202.9 L210.8,203 L212.3,203 L213.9,203.1 L215.5,203.1 L217,203.1 L218.6,203.2 L220.2,203.2 L221.7,203.2 L223.3,203.3 L224.9,203.3 L226.4,203.3 L228,203.4 L229.6,203.4 L231.1,203.4 L232.7,203.4 L234.3,203.4 L235.8,203.5 L237.4,203.5 L239,203.5 L240.5,203.5 L242.1,203.5 L243.7,203.6 L245.2,203.6 L246.8,203.6 L248.4,203.6 L249.9,203.6 L251.5,203.6 L253.1,203.6 L254.6,203.6 L256.2,203.6 L257.8,203.7 L259.3,203.7 L260.9,203.7 L262.5,203.7 L264,203.7 L265.6,203.7 L267.2,203.7 L268.7,203.7 L270.3,203.7 L271.9,203.7 L273.4,203.7 L275,203.7" fill="none" stroke="#c0392b" stroke-width="2.0" opacity="0.81"/><path d="M40,205 L41.6,197.2 L43.1,174.8 L44.7,146 L46.3,118.8 L47.8,97 L49.4,81.6 L51,72 L52.5,67.1 L54.1,65.7 L55.7,66.8 L57.2,69.7 L58.8,73.7 L60.4,78.4 L61.9,83.4 L63.5,88.7 L65.1,94 L66.6,99.3 L68.2,104.4 L69.8,109.4 L71.3,114.1 L72.9,118.7 L74.5,123.1 L76,127.3 L77.6,131.2 L79.2,135 L80.7,138.6 L82.3,142 L83.9,145.2 L85.4,148.3 L87,151.2 L88.6,154 L90.1,156.6 L91.7,159.1 L93.3,161.4 L94.8,163.6 L96.4,165.8 L98,167.8 L99.5,169.7 L101.1,171.5 L102.7,173.2 L104.2,174.8 L105.8,176.4 L107.4,177.8 L108.9,179.2 L110.5,180.5 L112.1,181.8 L113.6,182.9 L115.2,184.1 L116.8,185.1 L118.3,186.1 L119.9,187.1 L121.5,188 L123,188.8 L124.6,189.7 L126.2,190.4 L127.7,191.2 L129.3,191.9 L130.9,192.5 L132.4,193.1 L134,193.7 L135.6,194.3 L137.1,194.8 L138.7,195.3 L140.3,195.8 L141.8,196.3 L143.4,196.7 L145,197.1 L146.5,197.5 L148.1,197.8 L149.7,198.2 L151.2,198.5 L152.8,198.8 L154.4,199.1 L155.9,199.4 L157.5,199.7 L159.1,199.9 L160.6,200.2 L162.2,200.4 L163.8,200.6 L165.3,200.8 L166.9,201 L168.5,201.2 L170,201.4 L171.6,201.5 L173.2,201.7 L174.7,201.8 L176.3,202 L177.9,202.1 L179.4,202.2 L181,202.4 L182.6,202.5 L184.1,202.6 L185.7,202.7 L187.3,202.8 L188.8,202.9 L190.4,203 L192,203 L193.5,203.1 L195.1,203.2 L196.7,203.3 L198.2,203.3 L199.8,203.4 L201.4,203.5 L202.9,203.5 L204.5,203.6 L206.1,203.6 L207.6,203.7 L209.2,203.7 L210.8,203.8 L212.3,203.8 L213.9,203.8 L215.5,203.9 L217,203.9 L218.6,203.9 L220.2,204 L221.7,204 L223.3,204 L224.9,204.1 L226.4,204.1 L228,204.1 L229.6,204.1 L231.1,204.2 L232.7,204.2 L234.3,204.2 L235.8,204.2 L237.4,204.2 L239,204.2 L240.5,204.3 L242.1,204.3 L243.7,204.3 L245.2,204.3 L246.8,204.3 L248.4,204.3 L249.9,204.3 L251.5,204.4 L253.1,204.4 L254.6,204.4 L256.2,204.4 L257.8,204.4 L259.3,204.4 L260.9,204.4 L262.5,204.4 L264,204.4 L265.6,204.4 L267.2,204.4 L268.7,204.4 L270.3,204.5 L271.9,204.5 L273.4,204.5 L275,204.5" fill="none" stroke="#c0392b" stroke-width="2.3" opacity="0.99"/><text x="450" y="24" text-anchor="middle" font-size="11" font-weight="700" fill="#2f66b3">g<tspan baseline-shift="sub" font-size="75%">K</tspan>: sostenida y lenta</text><line x1="340" y1="205" x2="585" y2="205" stroke="#222" stroke-width="1.3" marker-end="url(#ak)"/><line x1="340" y1="205" x2="340" y2="40" stroke="#222" stroke-width="1.3" marker-end="url(#ak)"/><text x="585" y="219" text-anchor="end" font-size="8.5" font-weight="400" fill="#555">tiempo (ms)</text><text x="346" y="44" text-anchor="start" font-size="8.5" font-weight="400" fill="#555">g</text><path d="M340,203.5 L341.6,203.4 L343.1,203.2 L344.7,203.1 L346.3,203 L347.8,202.9 L349.4,202.8 L351,202.6 L352.5,202.5 L354.1,202.4 L355.7,202.2 L357.2,202.1 L358.8,201.9 L360.4,201.8 L361.9,201.6 L363.5,201.5 L365.1,201.3 L366.6,201.2 L368.2,201 L369.8,200.8 L371.3,200.7 L372.9,200.5 L374.5,200.3 L376,200.1 L377.6,200 L379.2,199.8 L380.7,199.6 L382.3,199.4 L383.9,199.2 L385.4,199 L387,198.9 L388.6,198.7 L390.1,198.5 L391.7,198.3 L393.3,198.1 L394.8,197.9 L396.4,197.7 L398,197.5 L399.5,197.3 L401.1,197.1 L402.7,196.9 L404.2,196.7 L405.8,196.5 L407.4,196.3 L408.9,196.1 L410.5,195.9 L412.1,195.7 L413.6,195.5 L415.2,195.3 L416.8,195.1 L418.3,194.9 L419.9,194.7 L421.5,194.5 L423,194.3 L424.6,194.1 L426.2,193.9 L427.7,193.7 L429.3,193.5 L430.9,193.2 L432.4,193 L434,192.8 L435.6,192.6 L437.1,192.4 L438.7,192.2 L440.3,192 L441.8,191.9 L443.4,191.7 L445,191.5 L446.5,191.3 L448.1,191.1 L449.7,190.9 L451.2,190.7 L452.8,190.5 L454.4,190.3 L455.9,190.1 L457.5,189.9 L459.1,189.7 L460.6,189.6 L462.2,189.4 L463.8,189.2 L465.3,189 L466.9,188.8 L468.5,188.6 L470,188.5 L471.6,188.3 L473.2,188.1 L474.7,187.9 L476.3,187.8 L477.9,187.6 L479.4,187.4 L481,187.2 L482.6,187.1 L484.1,186.9 L485.7,186.7 L487.3,186.6 L488.8,186.4 L490.4,186.3 L492,186.1 L493.5,185.9 L495.1,185.8 L496.7,185.6 L498.2,185.5 L499.8,185.3 L501.4,185.2 L502.9,185 L504.5,184.9 L506.1,184.7 L507.6,184.6 L509.2,184.4 L510.8,184.3 L512.3,184.1 L513.9,184 L515.5,183.9 L517,183.7 L518.6,183.6 L520.2,183.5 L521.7,183.3 L523.3,183.2 L524.9,183.1 L526.4,182.9 L528,182.8 L529.6,182.7 L531.1,182.6 L532.7,182.4 L534.3,182.3 L535.8,182.2 L537.4,182.1 L539,181.9 L540.5,181.8 L542.1,181.7 L543.7,181.6 L545.2,181.5 L546.8,181.4 L548.4,181.3 L549.9,181.2 L551.5,181.1 L553.1,180.9 L554.6,180.8 L556.2,180.7 L557.8,180.6 L559.3,180.5 L560.9,180.4 L562.5,180.3 L564,180.2 L565.6,180.1 L567.2,180 L568.7,180 L570.3,179.9 L571.9,179.8 L573.4,179.7 L575,179.6" fill="none" stroke="#2f66b3" stroke-width="1.4" opacity="0.45"/><text x="573" y="175.6" text-anchor="end" font-size="8" font-weight="700" fill="#2f66b3">−40</text><path d="M340,203.5 L341.6,203.2 L343.1,203 L344.7,202.7 L346.3,202.4 L347.8,202.1 L349.4,201.7 L351,201.3 L352.5,201 L354.1,200.6 L355.7,200.1 L357.2,199.7 L358.8,199.2 L360.4,198.7 L361.9,198.2 L363.5,197.7 L365.1,197.2 L366.6,196.7 L368.2,196.1 L369.8,195.5 L371.3,194.9 L372.9,194.3 L374.5,193.7 L376,193.1 L377.6,192.5 L379.2,191.8 L380.7,191.2 L382.3,190.5 L383.9,189.8 L385.4,189.2 L387,188.5 L388.6,187.8 L390.1,187.1 L391.7,186.4 L393.3,185.7 L394.8,185 L396.4,184.3 L398,183.6 L399.5,182.9 L401.1,182.2 L402.7,181.5 L404.2,180.7 L405.8,180 L407.4,179.3 L408.9,178.6 L410.5,177.9 L412.1,177.2 L413.6,176.5 L415.2,175.8 L416.8,175.1 L418.3,174.4 L419.9,173.8 L421.5,173.1 L423,172.4 L424.6,171.7 L426.2,171.1 L427.7,170.4 L429.3,169.8 L430.9,169.1 L432.4,168.5 L434,167.9 L435.6,167.2 L437.1,166.6 L438.7,166 L440.3,165.4 L441.8,164.8 L443.4,164.2 L445,163.6 L446.5,163 L448.1,162.5 L449.7,161.9 L451.2,161.3 L452.8,160.8 L454.4,160.3 L455.9,159.7 L457.5,159.2 L459.1,158.7 L460.6,158.2 L462.2,157.7 L463.8,157.2 L465.3,156.7 L466.9,156.2 L468.5,155.7 L470,155.3 L471.6,154.8 L473.2,154.4 L474.7,153.9 L476.3,153.5 L477.9,153.1 L479.4,152.6 L481,152.2 L482.6,151.8 L484.1,151.4 L485.7,151 L487.3,150.6 L488.8,150.3 L490.4,149.9 L492,149.5 L493.5,149.2 L495.1,148.8 L496.7,148.5 L498.2,148.1 L499.8,147.8 L501.4,147.5 L502.9,147.1 L504.5,146.8 L506.1,146.5 L507.6,146.2 L509.2,145.9 L510.8,145.6 L512.3,145.3 L513.9,145 L515.5,144.8 L517,144.5 L518.6,144.2 L520.2,144 L521.7,143.7 L523.3,143.5 L524.9,143.2 L526.4,143 L528,142.7 L529.6,142.5 L531.1,142.3 L532.7,142.1 L534.3,141.9 L535.8,141.6 L537.4,141.4 L539,141.2 L540.5,141 L542.1,140.8 L543.7,140.6 L545.2,140.5 L546.8,140.3 L548.4,140.1 L549.9,139.9 L551.5,139.7 L553.1,139.6 L554.6,139.4 L556.2,139.2 L557.8,139.1 L559.3,138.9 L560.9,138.8 L562.5,138.6 L564,138.5 L565.6,138.3 L567.2,138.2 L568.7,138.1 L570.3,137.9 L571.9,137.8 L573.4,137.7 L575,137.6" fill="none" stroke="#2f66b3" stroke-width="1.7" opacity="0.63"/><text x="573" y="133.6" text-anchor="end" font-size="8" font-weight="700" fill="#2f66b3">−20</text><path d="M340,203.5 L341.6,203.1 L343.1,202.6 L344.7,202.1 L346.3,201.5 L347.8,200.9 L349.4,200.2 L351,199.5 L352.5,198.7 L354.1,197.8 L355.7,196.9 L357.2,196 L358.8,195 L360.4,193.9 L361.9,192.9 L363.5,191.7 L365.1,190.6 L366.6,189.4 L368.2,188.1 L369.8,186.9 L371.3,185.6 L372.9,184.3 L374.5,183 L376,181.6 L377.6,180.2 L379.2,178.9 L380.7,177.5 L382.3,176.1 L383.9,174.7 L385.4,173.3 L387,171.9 L388.6,170.5 L390.1,169.1 L391.7,167.7 L393.3,166.3 L394.8,165 L396.4,163.6 L398,162.2 L399.5,160.9 L401.1,159.6 L402.7,158.3 L404.2,156.9 L405.8,155.7 L407.4,154.4 L408.9,153.1 L410.5,151.9 L412.1,150.7 L413.6,149.5 L415.2,148.3 L416.8,147.2 L418.3,146 L419.9,144.9 L421.5,143.8 L423,142.7 L424.6,141.7 L426.2,140.6 L427.7,139.6 L429.3,138.6 L430.9,137.7 L432.4,136.7 L434,135.8 L435.6,134.9 L437.1,134 L438.7,133.1 L440.3,132.3 L441.8,131.4 L443.4,130.6 L445,129.8 L446.5,129.1 L448.1,128.3 L449.7,127.6 L451.2,126.9 L452.8,126.2 L454.4,125.5 L455.9,124.8 L457.5,124.2 L459.1,123.5 L460.6,122.9 L462.2,122.3 L463.8,121.8 L465.3,121.2 L466.9,120.7 L468.5,120.1 L470,119.6 L471.6,119.1 L473.2,118.6 L474.7,118.1 L476.3,117.7 L477.9,117.2 L479.4,116.8 L481,116.4 L482.6,115.9 L484.1,115.5 L485.7,115.2 L487.3,114.8 L488.8,114.4 L490.4,114.1 L492,113.7 L493.5,113.4 L495.1,113 L496.7,112.7 L498.2,112.4 L499.8,112.1 L501.4,111.8 L502.9,111.5 L504.5,111.3 L506.1,111 L507.6,110.8 L509.2,110.5 L510.8,110.3 L512.3,110 L513.9,109.8 L515.5,109.6 L517,109.4 L518.6,109.2 L520.2,109 L521.7,108.8 L523.3,108.6 L524.9,108.4 L526.4,108.2 L528,108 L529.6,107.9 L531.1,107.7 L532.7,107.6 L534.3,107.4 L535.8,107.3 L537.4,107.1 L539,107 L540.5,106.8 L542.1,106.7 L543.7,106.6 L545.2,106.5 L546.8,106.3 L548.4,106.2 L549.9,106.1 L551.5,106 L553.1,105.9 L554.6,105.8 L556.2,105.7 L557.8,105.6 L559.3,105.5 L560.9,105.4 L562.5,105.4 L564,105.3 L565.6,105.2 L567.2,105.1 L568.7,105 L570.3,105 L571.9,104.9 L573.4,104.8 L575,104.8" fill="none" stroke="#2f66b3" stroke-width="2.0" opacity="0.81"/><text x="573" y="100.8" text-anchor="end" font-size="8" font-weight="700" fill="#2f66b3">+0</text><path d="M340,203.5 L341.6,202.9 L343.1,202.2 L344.7,201.4 L346.3,200.5 L347.8,199.5 L349.4,198.4 L351,197.1 L352.5,195.8 L354.1,194.3 L355.7,192.8 L357.2,191.1 L358.8,189.4 L360.4,187.6 L361.9,185.7 L363.5,183.8 L365.1,181.9 L366.6,179.8 L368.2,177.8 L369.8,175.7 L371.3,173.6 L372.9,171.5 L374.5,169.3 L376,167.2 L377.6,165.1 L379.2,162.9 L380.7,160.8 L382.3,158.7 L383.9,156.6 L385.4,154.5 L387,152.5 L388.6,150.4 L390.1,148.4 L391.7,146.5 L393.3,144.6 L394.8,142.7 L396.4,140.8 L398,139 L399.5,137.2 L401.1,135.5 L402.7,133.8 L404.2,132.1 L405.8,130.5 L407.4,128.9 L408.9,127.4 L410.5,125.9 L412.1,124.5 L413.6,123.1 L415.2,121.7 L416.8,120.4 L418.3,119.1 L419.9,117.8 L421.5,116.6 L423,115.5 L424.6,114.3 L426.2,113.2 L427.7,112.2 L429.3,111.2 L430.9,110.2 L432.4,109.2 L434,108.3 L435.6,107.4 L437.1,106.6 L438.7,105.7 L440.3,104.9 L441.8,104.2 L443.4,103.4 L445,102.7 L446.5,102 L448.1,101.4 L449.7,100.7 L451.2,100.1 L452.8,99.5 L454.4,98.9 L455.9,98.4 L457.5,97.9 L459.1,97.3 L460.6,96.9 L462.2,96.4 L463.8,95.9 L465.3,95.5 L466.9,95.1 L468.5,94.7 L470,94.3 L471.6,93.9 L473.2,93.6 L474.7,93.2 L476.3,92.9 L477.9,92.6 L479.4,92.3 L481,92 L482.6,91.7 L484.1,91.4 L485.7,91.2 L487.3,90.9 L488.8,90.7 L490.4,90.5 L492,90.2 L493.5,90 L495.1,89.8 L496.7,89.6 L498.2,89.5 L499.8,89.3 L501.4,89.1 L502.9,88.9 L504.5,88.8 L506.1,88.6 L507.6,88.5 L509.2,88.3 L510.8,88.2 L512.3,88.1 L513.9,88 L515.5,87.8 L517,87.7 L518.6,87.6 L520.2,87.5 L521.7,87.4 L523.3,87.3 L524.9,87.2 L526.4,87.1 L528,87.1 L529.6,87 L531.1,86.9 L532.7,86.8 L534.3,86.8 L535.8,86.7 L537.4,86.6 L539,86.6 L540.5,86.5 L542.1,86.4 L543.7,86.4 L545.2,86.3 L546.8,86.3 L548.4,86.2 L549.9,86.2 L551.5,86.1 L553.1,86.1 L554.6,86.1 L556.2,86 L557.8,86 L559.3,85.9 L560.9,85.9 L562.5,85.9 L564,85.8 L565.6,85.8 L567.2,85.8 L568.7,85.7 L570.3,85.7 L571.9,85.7 L573.4,85.7 L575,85.6" fill="none" stroke="#2f66b3" stroke-width="2.3" opacity="0.99"/><text x="573" y="81.6" text-anchor="end" font-size="8" font-weight="700" fill="#2f66b3">+20</text><text x="150" y="228" text-anchor="middle" font-size="8.8" font-weight="400" fill="#555">sube enseguida y cae aunque siga el pulso</text><text x="275" y="60" text-anchor="end" font-size="8.5" font-weight="400" fill="#555">más oscuro =</text><text x="275" y="72" text-anchor="end" font-size="8.5" font-weight="400" fill="#555">pulso más despolarizado</text><text x="450" y="228" text-anchor="middle" font-size="8.8" font-weight="400" fill="#555">tarda en subir y se queda mientras dura el pulso</text>
 </svg>
-<figcaption>Conductancias voltaje-dependientes (diapositiva 18), calculadas con Hodgkin-Huxley para pulsos a −40, −20, 0 y +20 mV. Se obtienen despejando g = I / (V<sub>m</sub> − E). Las dos crecen cuanto más despolarizas.</figcaption>
+<figcaption>Conductancias voltaje-dependientes (diapositiva 18), calculadas con Hodgkin-Huxley para pulsos a −40, −20, 0 y +20 mV. Se obtienen despejando g = <span class="fr"><span>I</span><span>V<sub>m</sub> − E</span></span>. Las dos crecen cuanto más despolarizas.</figcaption>
 </figure>
 
 <p>A pesar de la morfología tan distinta de sus I/V, las dos conductancias <b>aumentan</b> según los pulsos son más despolarizantes. Hacia +20 mV casi se ha alcanzado el máximo, y a +40 pasa casi lo mismo.</p>
@@ -468,8 +469,8 @@ table.tb td{border-bottom:1px solid #e6dccb;padding:5px 6px}
 <div class="caja"><div class="tit">Tu respuesta en clase</div><p>Tú propusiste que «al final del axón, si hay menos mielina, se pierde corriente y bajaría». El profesor te dijo: «Recuerda esto para cuando lo veamos, porque <b>no va a ser así</b>». Lo verás en el tema 12: la mielina cambia sobre todo la velocidad. A Marco le contestó algo parecido sobre la resistencia axial: en un potencial pasivo sí bajaría la amplitud, pero en un potencial de acción «se está regenerando continuamente». Cambiará la velocidad, no la amplitud, salvo que haya menos canales.</p></div>
 
 <h2>5.PREGUNTAS Y EJERCICIOS RESUELTOS (MÍOS, CON SU ESTILO)</h2>
-<div class="caja"><div class="tit">Ejercicio 1 · E<sub>Na</sub> con poco sodio fuera</div><p>Si [Na⁺]<sub>o</sub> = 140 mM y [Na⁺]<sub>i</sub> = 14 mM, ¿cuánto vale E<sub>Na</sub>? ¿Y si bajo el de fuera al 10 %? (usa 58 mV · log).</p><p>E<sub>Na</sub> = 58 · log(140/14) = 58 · log 10 = <b>+58 mV</b>. Al 10 %: 58 · log(14/14) = 58 · log 1 = <b>0 mV</b>. Si doy un pulso a 0 mV con ese baño, el Na⁺ ni entra ni sale: es el truco de la separación de corrientes.</p></div>
-<div class="caja"><div class="tit">Ejercicio 2 · leer una I/V</div><p>Con E<sub>Na</sub> = +55 mV, un pulso a 0 mV da I<sub>Na</sub> = −400 pA y uno a +20 mV da −280 pA. La corriente es menor a +20 mV. ¿Hay menos canales abiertos?</p><p>Calcula g = I / (V − E). A 0 mV: −400 / (0 − 55) = <b>7,3 nS</b>. A +20 mV: −280 / (20 − 55) = <b>8 nS</b>. Hay MÁS canales abiertos. La corriente es menor porque la fuerza impulsora ha bajado de 55 a 35 mV. Es justo la trampa que avisó el profesor.</p></div>
+<div class="caja"><div class="tit">Ejercicio 1 · E<sub>Na</sub> con poco sodio fuera</div><p>Si [Na⁺]<sub>o</sub> = 140 mM y [Na⁺]<sub>i</sub> = 14 mM, ¿cuánto vale E<sub>Na</sub>? ¿Y si bajo el de fuera al 10 %? (usa 58 mV · log).</p><p>E<sub>Na</sub> = 58 · log(<span class="fr"><span>140</span><span>14</span></span>) = 58 · log 10 = <b>+58 mV</b>. Al 10 %: 58 · log(<span class="fr"><span>14</span><span>14</span></span>) = 58 · log 1 = <b>0 mV</b>. Si doy un pulso a 0 mV con ese baño, el Na⁺ ni entra ni sale: es el truco de la separación de corrientes.</p></div>
+<div class="caja"><div class="tit">Ejercicio 2 · leer una I/V</div><p>Con E<sub>Na</sub> = +55 mV, un pulso a 0 mV da I<sub>Na</sub> = −400 pA y uno a +20 mV da −280 pA. La corriente es menor a +20 mV. ¿Hay menos canales abiertos?</p><p>Calcula g = <span class="fr"><span>I</span><span>V − E</span></span>. A 0 mV: <span class="fr"><span>−400</span><span>0 − 55</span></span> = <b>7,3 nS</b>. A +20 mV: <span class="fr"><span>−280</span><span>20 − 55</span></span> = <b>8 nS</b>. Hay MÁS canales abiertos. La corriente es menor porque la fuerza impulsora ha bajado de 55 a 35 mV. Es justo la trampa que avisó el profesor.</p></div>
 <div class="caja"><div class="tit">Ejercicio 3 · el pico con Goldman</div><p>Con las concentraciones de la figura del tira y afloja: en reposo (P<sub>K</sub>:P<sub>Na</sub>:P<sub>Cl</sub> = 1 : 0,05 : 0,45) sale V<sub>m</sub> = <b>−65 mV</b>. En el pico (1 : 6 : 0,45), <b>+31 mV</b>. Si la mitad de los Na⁺ están inactivados y el K⁺ voltaje-dependiente sigue abierto (2 : 3 : 0,45), <b>+5 mV</b>: es el PA más pequeño del refractario relativo. E<sub>Na</sub> = +61 mV y E<sub>K</sub> = −89 mV: el pico nunca llega a ninguno de los dos.</p></div>
 <div class="caja"><div class="tit">Ejercicio 4 · preguntas cortas tipo examen</div><p><b>a)</b> Pongo TEA. ¿Qué le pasa al PA? Se tapan los de K⁺ voltaje-dependientes: la repolarización se hace mucho más lenta, depende solo de la inactivación del Na⁺ y de los de fuga, y desaparece la posthiperpolarización.<br><b>b)</b> ¿Por qué en el refractario absoluto no sirve un estímulo enorme? Porque los canales de Na⁺ están inactivados, no cerrados: no se pueden abrir.<br><b>c)</b> Doy un pulso de voltage clamp de −60 a −50 mV y veo corriente. ¿De qué es? Capacitativa (los picos de los bordes) y de fuga (el escalón). No hay voltaje-dependientes.<br><b>d)</b> Tengo corriente de compuerta pero no de Na⁺. ¿Qué pasa? La compuerta se mueve, pero el poro no conduce: por ejemplo, está bloqueado por TTX.</p></div>
 <p class="pend">(El apartado a) del ejercicio 4 no lo explicó en clase; lo deduzco de lo que sí explicó.)</p>
@@ -492,5 +493,135 @@ table.tb td{border-bottom:1px solid #e6dccb;padding:5px 6px}
 <li>Refractario absoluto (Na⁺ inactivado) y relativo (algunos aún inactivados, hiperpolarizado, K⁺ VD abierto): más estímulo y PA más pequeño.</li>
 <li>Propagación sin decremento: se regenera en cada trozo. La amplitud solo cambia si cambian la densidad de canales, las concentraciones o los E.</li>
 </ul>
+<script data-fracciones>/* Fracciones verticales dentro de los dibujos SVG de los apuntes de Biofísica.
+   Regla de Javier: ninguna fracción en horizontal ("a/b"); siempre numerador arriba, raya y denominador abajo.
+   Este script busca en cada <text> de los SVG las fracciones escritas con "/" y las redibuja apiladas.
+   Se ejecuta al abrir el HTML (también al imprimirlo a PDF con Chrome). */
+(function () {
+  const NS = 'http://www.w3.org/2000/svg';
+  // Barras que NO son fracciones: unidades, parejas de iones, palabras alternativas, rótulos de aparatos
+  const NO_L = /^(kJ|J|cal|kcal|mEq|osmol|mOsm|mmol|mol|µF|μF|mV|V|m|km|Ω|Ag|VOLTS|TIME|A|sim|AMPc|AUTOINMUNE|INTERSTICIO|digital|túbulo|motores|ar)$/;
+  const NO_R = /^(mol|L|cm|cm²|s|ms|h|div|DIV|AgCl|D|m|antiporte|GMPc|TÓXICA|SANGRE|ouabaína|intestino|sensitivos|R)$/;
+  const ION = /[⁺⁻]$/;
+
+  function runsOf(t) {
+    const out = [];
+    t.childNodes.forEach(n => {
+      if (n.nodeType === 3) for (const ch of n.nodeValue) out.push({ ch, sub: null });
+      else if (n.nodeName === 'tspan') for (const ch of n.textContent) out.push({ ch, sub: { shift: n.getAttribute('baseline-shift'), size: n.getAttribute('font-size') } });
+    });
+    return out;
+  }
+  const isStop = c => /[\s=,;:+«»<]/.test(c) || c === '\u2009' || c === '\u00a0';
+  function leftOp(R, k) {
+    let j = k - 1; while (j >= 0 && /\s/.test(R[j].ch)) j--;
+    const end = j + 1;
+    while (j >= 0) {
+      const c = R[j].ch;
+      if (c === ')' || c === ']') { const o = c === ')' ? '(' : '['; let d = 0; let jj = j; for (; jj >= 0; jj--) { if (R[jj].ch === c) d++; else if (R[jj].ch === o && --d === 0) break; } if (jj < 0) break; j = jj - 1; continue; }
+      if (c === ',' && j > 0 && /\d/.test(R[j - 1].ch) && R[j + 1] && /\d/.test(R[j + 1].ch)) { j--; continue; }
+      if (isStop(c) || c === '(' || c === '[' || c === '/') break;
+      j--;
+    }
+    return [j + 1, end];
+  }
+  function rightOp(R, k) {
+    let j = k + 1; while (j < R.length && /\s/.test(R[j].ch)) j++;
+    const start = j;
+    while (j < R.length) {
+      const c = R[j].ch;
+      if (c === '(' || c === '[') { const cl = c === '(' ? ')' : ']'; let d = 0; let jj = j; for (; jj < R.length; jj++) { if (R[jj].ch === c) d++; else if (R[jj].ch === cl && --d === 0) break; } if (jj >= R.length) break; j = jj + 1; continue; }
+      if (c === ',' && /\d/.test((R[j - 1] || {}).ch || '') && R[j + 1] && /\d/.test(R[j + 1].ch)) { j++; continue; }
+      if (isStop(c) || c === ')' || c === ']' || c === '/') break;
+      j++;
+    }
+    while (j > start && /[.,;:]/.test(R[j - 1].ch)) j--;
+    return [start, j];
+  }
+  const txt = a => a.map(r => r.ch).join('');
+  function unwrap(a) {
+    const s = txt(a);
+    if (s[0] === '(' && s[s.length - 1] === ')') { let d = 0; for (let i = 0; i < s.length; i++) { d += s[i] === '(' ? 1 : s[i] === ')' ? -1 : 0; if (d === 0 && i < s.length - 1) return a; } return a.slice(1, -1); }
+    return a;
+  }
+
+  function mkText(t, runs, x, y, anchor, scale) {
+    const e = document.createElementNS(NS, 'text');
+    for (const at of t.attributes) if (!['x', 'y', 'text-anchor', 'transform', 'dx', 'dy'].includes(at.name)) e.setAttribute(at.name, at.value);
+    e.setAttribute('x', x); e.setAttribute('y', y); e.setAttribute('text-anchor', anchor);
+    if (scale) e.setAttribute('font-size', scale);
+    let i = 0;
+    while (i < runs.length) {
+      const s = runs[i].sub; let j = i; while (j < runs.length && JSON.stringify(runs[j].sub) === JSON.stringify(s)) j++;
+      const piece = txt(runs.slice(i, j));
+      if (s) { const sp = document.createElementNS(NS, 'tspan'); if (s.shift) sp.setAttribute('baseline-shift', s.shift); if (s.size) sp.setAttribute('font-size', s.size); sp.textContent = piece; e.append(sp); }
+      else e.append(document.createTextNode(piece));
+      i = j;
+    }
+    return e;
+  }
+
+  function convert(t) {
+    if (t.closest('[data-nofrac]')) return;
+    let R = runsOf(t);
+    const segs = []; let last = 0, any = false;
+    for (let k = 0; k < R.length; k++) {
+      if (R[k].ch !== '/') continue;
+      const [a, a2] = leftOp(R, k), [b1, b] = rightOp(R, k);
+      const L = txt(R.slice(a, a2)).trim(), Rt = txt(R.slice(b1, b)).trim();
+      if (!L || !Rt || a < last || NO_L.test(L.split(/[·\s]/).pop()) && NO_R.test(Rt) || ION.test(L) || NO_R.test(Rt) && !/^(\d|Δ|d|1)/.test(L) || L === 'Ω' || /Ω$/.test(L) && Rt === 'cm') continue;
+      if (L === 'productos' && Rt === 'reactivos') { /* fracción de verdad */ }
+      // exponente e^(x/y): se dibuja pequeño y subido
+      let exp = false, aa = a, bb = b;
+      if (a >= 2 && R[a - 1].ch === '(' && R[a - 2].ch === '^' && R[b] && R[b].ch === ')') { exp = true; aa = a - 2; bb = b + 1; }
+      segs.push({ plain: R.slice(last, aa) });
+      segs.push({ num: unwrap(R.slice(a, a2)), den: unwrap(R.slice(b1, b)), exp });
+      last = bb; k = bb - 1; any = true;
+    }
+    if (!any) return;
+    segs.push({ plain: R.slice(last) });
+    const cs = getComputedStyle(t);
+    const fs = parseFloat(cs.fontSize) || 12;
+    const anchor = cs.textAnchor || 'start';
+    const x = parseFloat(t.getAttribute('x')) || 0, y = parseFloat(t.getAttribute('y')) || 0;
+    const g = document.createElementNS(NS, 'g');
+    if (t.getAttribute('transform')) g.setAttribute('transform', t.getAttribute('transform'));
+    t.replaceWith(g);
+    const color = cs.fill && cs.fill !== 'none' ? cs.fill : '#222';
+    const pad = fs * 0.18;
+    const items = [];
+    for (const s of segs) {
+      if (s.plain) { if (!s.plain.length) continue; const e = mkText(t, s.plain, 0, y, 'start'); g.append(e); items.push({ e, w: e.getComputedTextLength() }); }
+      else {
+        const sz = s.exp ? fs * 0.72 : fs;
+        const n = mkText(t, s.num, 0, 0, 'middle', s.exp ? sz : null), d = mkText(t, s.den, 0, 0, 'middle', s.exp ? sz : null);
+        g.append(n, d);
+        const w = Math.max(n.getComputedTextLength(), d.getComputedTextLength()) + 2 * pad;
+        const ln = document.createElementNS(NS, 'line'); g.append(ln);
+        items.push({ frac: true, n, d, ln, w: w + pad, wf: w, sz, exp: s.exp });
+      }
+    }
+    const W = items.reduce((s, i) => s + i.w, 0);
+    let cx = anchor === 'middle' ? x - W / 2 : anchor === 'end' ? x - W : x;
+    for (const it of items) {
+      if (!it.frac) { it.e.setAttribute('x', cx); cx += it.w; continue; }
+      const mid = cx + it.w / 2;
+      const bar = it.exp ? y - fs * 0.95 : y - fs * 0.32;
+      const hasSub = el => !!el.querySelector('tspan[baseline-shift]');
+      it.n.setAttribute('x', mid); it.n.setAttribute('y', bar - it.sz * (hasSub(it.n) ? 0.42 : 0.22));
+      it.d.setAttribute('x', mid); it.d.setAttribute('y', bar + it.sz * 0.86);
+      it.ln.setAttribute('x1', mid - it.wf / 2); it.ln.setAttribute('x2', mid + it.wf / 2);
+      it.ln.setAttribute('y1', bar); it.ln.setAttribute('y2', bar);
+      it.ln.setAttribute('stroke', color); it.ln.setAttribute('stroke-width', Math.max(0.8, fs / 14));
+      cx += it.w;
+    }
+  }
+  function run() {
+    // subíndices de los dibujos: Chrome los baja demasiado al imprimir
+    document.querySelectorAll('svg tspan[baseline-shift="sub"]').forEach(t => t.setAttribute('baseline-shift', '-0.22em'));
+    document.querySelectorAll('svg text').forEach(t => { try { convert(t); } catch (e) {} }); }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run); else run();
+})();
+</script>
 </body>
 </html>

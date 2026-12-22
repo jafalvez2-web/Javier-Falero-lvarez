@@ -48,6 +48,7 @@ Sacado de sus apuntes de los Temas 4–8 (PDF). Los apuntes nuevos siguen este m
 - **Subapartados**: sin número, negrita en color marrón/tostado («Las dos contribuciones al ΔG», «Ejemplo: …»).
 - **Texto**: prosa clara, impersonal, interlineado amplio, términos clave en **negrita**; viñetas y listas numeradas para enumeraciones. Referencias a la clase del tipo «el profesor lo preguntó en clase».
 - **Fórmulas**: bloque a todo el ancho, fondo beige claro con bordes finos arriba y abajo, fórmula centrada en serif; resultados clave en negrita.
+- **Fracciones SIEMPRE en vertical** (regla de Javier, dic. 2026: «nunca en horizontal, que si no me lío»): numerador arriba, raya y denominador abajo, también dentro del texto, de los exponentes y de los dibujos. Nada de «a/b» ni «a / b» en una fórmula. Las barras de unidades (kJ/mol, mV/ms), parejas de iones (Na⁺/K⁺) y rótulos (Ag/AgCl, VOLTS/DIV) se quedan como están. Después de generar el HTML de un tema, pasar siempre `python3 biofisica/herramientas/fracciones.py temaNN_apuntes.html` (convierte las del texto en `<span class="fr">` y mete `fracciones.js`, que apila las de los SVG al abrir/imprimir) y revisar a ojo que el numerador y el denominador cogen la expresión entera.
 - **Recuadros de aclaración**: fondo beige, borde izquierdo grueso tostado, título en mayúsculas pequeñas tostadas.
 - **Diapositivas**: recortadas, centradas, sin pie de foto, justo después del texto que las explica; las gráficas se explican en prosa.
 - **Sin emoticonos.** El subrayado amarillo lo pone él a mano; no reproducirlo.

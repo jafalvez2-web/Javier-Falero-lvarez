@@ -38,6 +38,7 @@
   svg text:not([fill="#fff"]) { paint-order: stroke; stroke: #fff; stroke-width: 3px; stroke-linejoin: round; }
   svg g[fill="#fff"] text, svg g[fill="#9c2a1c"] text, svg g[fill="#1d4a8c"] text { stroke: none; }
 </style>
+<style>.fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;margin:0 .12em;line-height:1.12}.fr>span{display:block;padding:0 .18em;white-space:nowrap}.fr>span:first-child{border-bottom:1.1px solid currentColor;padding-bottom:.05em}.fr>span:last-child{padding-top:.08em}sup .fr,sub .fr{font-size:88%;line-height:1.05}</style>
 </head>
 <body>
 
@@ -227,7 +228,7 @@
 
 <h3>1.ª ley de Fick</h3>
 <p>El flujo (en mol/s) es <b>directamente proporcional al área</b> en la que se produce la difusión (doble de área, doble de flujo), <b>directamente proporcional al gradiente de concentración</b> e <b>inversamente proporcional a la distancia</b>. Además, cada molécula se caracteriza por su <b>coeficiente de difusión</b>:</p>
-<div class="formula">J = − D<sub>s</sub> · A · ΔC<sub>s</sub> / Δx</div>
+<div class="formula">J = − D<sub>s</sub> · A · <span class="fr"><span>ΔC<sub>s</sub></span><span>Δx</span></span></div>
 <p>J es el flujo, D<sub>s</sub> el coeficiente de difusión del soluto (cm²/s), A el área de difusión, ΔC<sub>s</sub> la diferencia de concentración y Δx la distancia de difusión.</p>
 <figure>
 <svg viewBox="0 0 600 265" xmlns="http://www.w3.org/2000/svg">
@@ -240,7 +241,7 @@
 <p>De aquí salen tres conclusiones importantes: el <b>flujo es función lineal del gradiente</b> de concentración, la <b>difusión es muy eficiente para distancias cortas</b>, y el <b>flujo depende del tipo de molécula</b>, a través de su coeficiente de difusión.</p>
 
 <h3>El coeficiente de difusión: ecuación de Stokes-Einstein</h3>
-<div class="formula">D<sub>s</sub> = k T / (6 π r η)</div>
+<div class="formula">D<sub>s</sub> = <span class="fr"><span>k · T</span><span>6 π r η</span></span></div>
 <p>k es la constante de Boltzmann, T la temperatura absoluta (entre 20 °C y 37 °C la diferencia apenas influye), r el radio de la molécula y η la viscosidad del medio. El <b>radio</b> y la <b>viscosidad</b> son los parámetros que realmente determinan el coeficiente de difusión en cada caso.</p>
 <p>En la tabla de coeficientes en agua a 20 °C se ve que, según aumenta el tamaño de la molécula, el coeficiente es cada vez menor, <b>excepto para el K⁺ y el Na⁺</b>. Aunque el Na⁺ es más pequeño que el K⁺, su carga está concentrada en un volumen mucho menor, así que genera un campo eléctrico más intenso y atrae una <b>corona de hidratación mayor</b>. Al moverse arrastra consigo muchas más moléculas de agua que el potasio, roza más, y por eso difunde más despacio.</p>
 <figure>
@@ -253,13 +254,13 @@
 
 <h3>Relación de Einstein: tiempo de difusión según la distancia</h3>
 <p>La relación de Einstein da la distancia media que recorre una molécula en un tiempo t:</p>
-<div class="formula">x̄² = 2 D t &nbsp;&nbsp;(una dimensión, p. ej. a lo largo del ADN)<br>x = (4 D t)<sup>1/2</sup> &nbsp;&nbsp;(un plano, como la membrana)<br>x = (6 D t)<sup>1/2</sup> &nbsp;&nbsp;(un volumen)</div>
+<div class="formula">x̄² = 2 D t &nbsp;&nbsp;(una dimensión, p. ej. a lo largo del ADN)<br>x = √(4 D t) &nbsp;&nbsp;(un plano, como la membrana)<br>x = √(6 D t) &nbsp;&nbsp;(un volumen)</div>
 <p>Para recorrer <b>1 µm</b> una molécula tarda <b>0,5 ms</b>, pero para <b>1 cm</b> tarda <b>14 horas</b>. La distancia crece con la raíz del tiempo: multiplicar la distancia por 10 multiplica el tiempo por 100.</p>
 <figure>
 <svg viewBox="0 0 600 260" xmlns="http://www.w3.org/2000/svg">
 <g filter="url(#sh)"><rect x="5" y="5" width="590" height="250" rx="10" fill="#fff"/></g><text x="300" y="26" text-anchor="middle" font-size="11.5" font-weight="700" fill="#222">Tiempo que tarda en difundir una molécula (D ≈ 10⁻⁵ cm²/s)</text><line x1="130" y1="150" x2="560" y2="150" stroke="#222" stroke-width="1.3"/><defs><linearGradient id="gtiem" x1="0" x2="1"><stop offset="0" stop-color="#5fae78"/><stop offset=".55" stop-color="#e8b923"/><stop offset="1" stop-color="#c0392b"/></linearGradient></defs><rect x="130" y="156" width="430" height="8" rx="4" fill="url(#gtiem)"/><circle cx="140.8" cy="150" r="5" fill="#a8620d"/><line x1="140.8" y1="144" x2="140.8" y2="84" stroke="#bbb"/><text x="140.8" y="70" text-anchor="middle" font-size="11" font-weight="700" fill="#a8620d">20 nm</text><text x="140.8" y="84" text-anchor="middle" font-size="10.5" font-weight="700" fill="#222">0,2 µs</text><text x="140.8" y="97" text-anchor="middle" font-size="9" font-weight="400" fill="#555">hendidura sináptica</text><circle cx="262.5" cy="150" r="5" fill="#2f66b3"/><line x1="262.5" y1="156" x2="262.5" y2="174" stroke="#bbb"/><text x="262.5" y="196" text-anchor="middle" font-size="11" font-weight="700" fill="#2f66b3">1 µm</text><text x="262.5" y="210" text-anchor="middle" font-size="10.5" font-weight="700" fill="#222">0,5 ms</text><circle cx="323.4" cy="150" r="5" fill="#a8620d"/><line x1="323.4" y1="144" x2="323.4" y2="84" stroke="#bbb"/><text x="323.4" y="70" text-anchor="middle" font-size="11" font-weight="700" fill="#a8620d">7 µm</text><text x="323.4" y="84" text-anchor="middle" font-size="10.5" font-weight="700" fill="#222">25 ms</text><text x="323.4" y="97" text-anchor="middle" font-size="9" font-weight="400" fill="#555">un hematíe</text><circle cx="405.9" cy="150" r="5" fill="#2f66b3"/><line x1="405.9" y1="156" x2="405.9" y2="174" stroke="#bbb"/><text x="405.9" y="196" text-anchor="middle" font-size="11" font-weight="700" fill="#2f66b3">100 µm</text><text x="405.9" y="210" text-anchor="middle" font-size="10.5" font-weight="700" fill="#222">5 s</text><circle cx="477.5" cy="150" r="5" fill="#2f66b3"/><line x1="477.5" y1="144" x2="477.5" y2="84" stroke="#bbb"/><text x="477.5" y="70" text-anchor="middle" font-size="11" font-weight="700" fill="#2f66b3">1 mm</text><text x="477.5" y="84" text-anchor="middle" font-size="10.5" font-weight="700" fill="#222">8,3 min</text><circle cx="549.3" cy="150" r="5" fill="#2f66b3"/><line x1="549.3" y1="156" x2="549.3" y2="174" stroke="#bbb"/><text x="549.3" y="196" text-anchor="middle" font-size="11" font-weight="700" fill="#2f66b3">1 cm</text><text x="549.3" y="210" text-anchor="middle" font-size="10.5" font-weight="700" fill="#222">14 horas</text><text x="122" y="154" text-anchor="end" font-size="9.5" font-weight="400" fill="#555">distancia</text><text x="140" y="238" text-anchor="start" font-size="10" font-weight="700" fill="#2e7d4f">instantáneo</text><text x="555" y="238" text-anchor="end" font-size="10" font-weight="700" fill="#c0392b">demasiado lento: hace falta sangre o nervios</text>
 </svg>
-<figcaption>La tabla de la diapositiva 10 en una línea de tiempo (escala logarítmica). En azul, los datos de la diapositiva; en marrón, dos ejemplos de tus apuntes con el tiempo calculado por mí con t = x²/2D.</figcaption>
+<figcaption>La tabla de la diapositiva 10 en una línea de tiempo (escala logarítmica). En azul, los datos de la diapositiva; en marrón, dos ejemplos de tus apuntes con el tiempo calculado por mí con t = <span class="fr"><span>x²</span><span>2D</span></span>.</figcaption>
 </figure>
 
 <p>Esto tiene una consecuencia biológica clara. A distancias muy cortas (la hendidura sináptica, ~20 nm, o un hematíe, ~7 µm) la difusión es prácticamente instantánea. Pero a partir de milímetros o centímetros es demasiado lenta para el metabolismo, y los seres vivos necesitan otros sistemas: la <b>sangre</b> (~1 min en dar la vuelta) y el <b>sistema nervioso</b> (impulso eléctrico, del orden de milisegundos incluso a ~1 m de distancia).</p>
@@ -274,7 +275,7 @@
 
 <h3>Coeficiente de permeabilidad (Ps)</h3>
 <p>La ley de Fick vale para un medio acuoso. Pero para entrar en la célula la molécula tiene que pasar del agua a la membrana, que es un medio lipídico, y aparece una constante adicional: <b>K</b> (o β en otros libros), el <b>coeficiente de partición</b>, que es la concentración en aceite partida por la concentración en agua.</p>
-<div class="formula">J<sub>s</sub> = − K · D<sub>s</sub> · A · ΔC<sub>s</sub> / Δx</div>
+<div class="formula">J<sub>s</sub> = − K · D<sub>s</sub> · A · <span class="fr"><span>ΔC<sub>s</sub></span><span>Δx</span></span></div>
 <p>Una sustancia muy liposoluble tiene una K alta y, por tanto, un flujo grande. Una sustancia hidrofílica, con K muy pequeña, tendrá problemas para entrar en la membrana <b>independientemente del gradiente</b> de concentración.</p>
 <figure>
 <svg viewBox="0 0 600 260" xmlns="http://www.w3.org/2000/svg">
@@ -284,11 +285,11 @@
 </figure>
 
 <p>Agrupando las constantes aparece el <b>coeficiente de permeabilidad</b>:</p>
-<div class="formula">P<sub>s</sub> = K · D<sub>s</sub> / Δx &nbsp;&nbsp;&nbsp;&nbsp; J<sub>s</sub> = − P<sub>s</sub> · A · ΔC<sub>s</sub></div>
+<div class="formula">P<sub>s</sub> = K · <span class="fr"><span>D<sub>s</sub></span><span>Δx</span></span> &nbsp;&nbsp;&nbsp;&nbsp; J<sub>s</sub> = − P<sub>s</sub> · A · ΔC<sub>s</sub></div>
 <p>La distancia Δx es el grosor que separa exterior e interior, aproximadamente <b>3 nm</b>, y es constante; D<sub>s</sub> en la membrana y K también son constantes para cada molécula. Así que <b>P<sub>s</sub> es una constante propia de cada molécula</b>, y no depende de la célula en que se mida. Sus unidades son <b>cm/s</b>.</p>
 <div class="cero">
 <div class="tit">Para entenderlo desde cero: qué ventaja tiene Ps</div>
-<p>Medir por separado K, D dentro de la membrana y el grosor sería muy difícil. Ps los junta en un solo número que se mide directamente: se pone una diferencia de concentración, se mide el flujo, y J / (A·ΔC) da Ps. Por eso las tablas de permeabilidad, como la escala de la diapositiva 11, dan directamente Ps.</p>
+<p>Medir por separado K, D dentro de la membrana y el grosor sería muy difícil. Ps los junta en un solo número que se mide directamente: se pone una diferencia de concentración, se mide el flujo, y <span class="fr"><span>J</span><span>A·ΔC</span></span> da Ps. Por eso las tablas de permeabilidad, como la escala de la diapositiva 11, dan directamente Ps.</p>
 </div>
 
 <h3>Difusión facilitada</h3>
@@ -298,8 +299,8 @@
 <li><b>Específica</b>, de hecho estereoespecífica: un transportador distingue, por ejemplo, entre D-galactosa y L-galactosa.</li>
 <li><b>Competitiva:</b> moléculas parecidas pueden ser reconocidas por el mismo transportador, aunque peor que la original. El transportador de recaptación de noradrenalina también transporta dopamina, mucho menos; si están las dos, compiten y se transporta menos noradrenalina.</li>
 </ul>
-<p>Como hay un número limitado de transportadores, llega un momento en que el flujo se satura y se alcanza un <b>flujo máximo</b>. Aparece una constante similar a la de Michaelis-Menten: según aumenta la concentración, el cociente C/(C + Km) se acerca a 1 y el flujo se acerca al máximo.</p>
-<div class="formula">J = J<sub>max</sub> · C / (C + K<sub>m</sub>)</div>
+<p>Como hay un número limitado de transportadores, llega un momento en que el flujo se satura y se alcanza un <b>flujo máximo</b>. Aparece una constante similar a la de Michaelis-Menten: según aumenta la concentración, el cociente <span class="fr"><span>C</span><span>C + Km</span></span> se acerca a 1 y el flujo se acerca al máximo.</p>
+<div class="formula">J = J<sub>max</sub> · <span class="fr"><span>C</span><span>C + K<sub>m</sub></span></span></div>
 <figure>
 <svg viewBox="0 0 600 280" xmlns="http://www.w3.org/2000/svg">
 <g filter="url(#sh)"><rect x="5" y="5" width="340" height="270" rx="10" fill="#fff"/></g><g filter="url(#sh)"><rect x="355" y="5" width="240" height="270" rx="10" fill="#fdf9f3"/></g><line x1="50" y1="230" x2="50" y2="55" stroke="#222" stroke-width="1.3" marker-end="url(#ak)"/><line x1="50" y1="230" x2="320" y2="230" stroke="#222" stroke-width="1.3" marker-end="url(#ak)"/><line x1="50" y1="230" x2="265" y2="60" stroke="#2e7d4f" stroke-width="2.2"/><polyline points="50,230 55,216.7 60,206 65,197.3 70,190 75,183.8 80,178.6 85,174 90,170 95,166.5 100,163.3 105,160.5 110,158 115,155.7 120,153.6 125,151.7 130,150 135,148.4 140,146.9 145,145.6 150,144.3 155,143.1 160,142 165,141 170,140 175,139.1 180,138.2 185,137.4 190,136.7 195,135.9 200,135.3 205,134.6 210,134 215,133.4 220,132.9 225,132.3 230,131.8 235,131.3 240,130.9 245,130.4 250,130 255,129.6 260,129.2 265,128.8 270,128.5 275,128.1 280,127.8 285,127.5 290,127.1 295,126.8 300,126.6 305,126.3 310,126" fill="none" stroke="#7a3fb0" stroke-width="2.2"/><line x1="50" y1="110" x2="315" y2="110" stroke="#7a3fb0" stroke-dasharray="5 3"/><text x="45" y="114" text-anchor="end" font-size="10" font-weight="700" fill="#7a3fb0">Jmax</text><line x1="50" y1="170.0" x2="90" y2="170.0" stroke="#aaa" stroke-dasharray="3 3"/><line x1="90" y1="170.0" x2="90" y2="230" stroke="#aaa" stroke-dasharray="3 3"/><text x="45" y="174" text-anchor="end" font-size="9.5" font-weight="400" fill="#7a3fb0">Jmax/2</text><text x="90" y="244" text-anchor="middle" font-size="10" font-weight="700" fill="#7a3fb0">Km</text><text x="310" y="246" text-anchor="end" font-size="10" font-weight="400" fill="#222">concentración</text><text x="56" y="61" text-anchor="start" font-size="10" font-weight="400" fill="#222">flujo</text><text x="205" y="52" text-anchor="middle" font-size="10" font-weight="700" fill="#2e7d4f">simple: J = −Ps·A·ΔC</text><text x="205" y="66" text-anchor="middle" font-size="9" font-weight="400" fill="#2e7d4f">(recta, nunca se para)</text><text x="245" y="125" text-anchor="middle" font-size="10" font-weight="700" fill="#7a3fb0">facilitada: se satura</text><text x="175" y="22" text-anchor="middle" font-size="10.5" font-weight="700" fill="#222">Simple frente a facilitada (diapositiva 13)</text><text x="475" y="24" text-anchor="middle" font-size="11.5" font-weight="700" fill="#222">Tres propiedades</text><text x="370" y="48" text-anchor="start" font-size="10.5" font-weight="700" fill="#7a3fb0">SATURABLE</text><rect x="372" y="56" width="20" height="24" rx="5" fill="url(#gprotA)"/><polygon points="386.3,54.5 382,57 377.7,54.5 377.7,49.5 382,47 386.3,49.5" fill="url(#gazucar)" stroke="#2e7d4f" stroke-width=".7"/><rect x="398" y="56" width="20" height="24" rx="5" fill="url(#gprotA)"/><polygon points="412.3,54.5 408,57 403.7,54.5 403.7,49.5 408,47 412.3,49.5" fill="url(#gazucar)" stroke="#2e7d4f" stroke-width=".7"/><rect x="424" y="56" width="20" height="24" rx="5" fill="url(#gprotA)"/><polygon points="438.3,54.5 434,57 429.7,54.5 429.7,49.5 434,47 438.3,49.5" fill="url(#gazucar)" stroke="#2e7d4f" stroke-width=".7"/><rect x="450" y="56" width="20" height="24" rx="5" fill="url(#gprotA)"/><polygon points="464.3,54.5 460,57 455.7,54.5 455.7,49.5 460,47 464.3,49.5" fill="url(#gazucar)" stroke="#2e7d4f" stroke-width=".7"/><polygon points="494.3,68.5 490,71 485.7,68.5 485.7,63.5 490,61 494.3,63.5" fill="url(#gazucar)" stroke="#2e7d4f" stroke-width=".7"/><polygon points="507.3,76.5 503,79 498.7,76.5 498.7,71.5 503,69 507.3,71.5" fill="url(#gazucar)" stroke="#2e7d4f" stroke-width=".7"/><polygon points="520.3,64.5 516,67 511.7,64.5 511.7,59.5 516,57 520.3,59.5" fill="url(#gazucar)" stroke="#2e7d4f" stroke-width=".7"/><text x="560" y="72" text-anchor="middle" font-size="9" font-weight="400" fill="#555">esperan</text><text x="370" y="112" text-anchor="start" font-size="10.5" font-weight="700" fill="#7a3fb0">ESPECÍFICA</text><path d="M380,150 h20 v-14 l8,-8 l8,8 v14 h20 v12 h-56 z" fill="url(#gprotA)"/><polygon points="400,136 408,128 416,136 416,130 408,122 400,130" fill="none"/><path d="M402,133 l6,-7 l6,7 z" fill="url(#gca)"/><text x="408" y="176" text-anchor="middle" font-size="9" font-weight="700" fill="#2e7d4f">D-gal ✓</text><path d="M470,150 h20 v-14 l8,-8 l8,8 v14 h20 v12 h-56 z" fill="url(#gprotA)"/><rect x="491" y="116" width="14" height="10" fill="url(#gca)"/><text x="498" y="176" text-anchor="middle" font-size="9" font-weight="700" fill="#c0392b">L-gal ✗</text><text x="370" y="204" text-anchor="start" font-size="10.5" font-weight="700" fill="#7a3fb0">COMPETITIVA</text><rect x="380" y="218" width="40" height="30" rx="6" fill="url(#gprotA)"/><circle cx="390" cy="214" r="7" fill="url(#gpos)"/><text x="390" y="216.6" text-anchor="middle" font-size="6" font-weight="700" fill="#fff" style="stroke:none">NA</text><circle cx="410" cy="212" r="6" fill="url(#gneg)"/><text x="410" y="214.6" text-anchor="middle" font-size="5.5" font-weight="700" fill="#fff" style="stroke:none">DA</text><text x="430" y="230" text-anchor="start" font-size="9" font-weight="400" fill="#222">la dopamina ocupa sitio</text><text x="430" y="243" text-anchor="start" font-size="9" font-weight="400" fill="#222">y entra menos noradrenalina</text>
@@ -408,14 +409,144 @@
 <li>Macromoléculas: endocitosis (fagocitosis, pinocitosis, mediada por receptor con clatrina: LDL) y exocitosis (constitutiva, regulada).</li>
 <li>Pasivo (a favor, sin gastar) frente a activo (en contra, gasta); no depende de la dirección.</li>
 <li>Bicapa: pasan los hidrofóbicos; agua algo; glucosa casi no; iones no.</li>
-<li>Fick: J = −D·A·ΔC/Δx. Stokes-Einstein: D = kT/(6πrη). Na⁺ más lento que K⁺ por la hidratación.</li>
+<li>Fick: J = <span class="fr"><span>−D·A·ΔC</span><span>Δx</span></span>. Stokes-Einstein: D = <span class="fr"><span>kT</span><span>6πrη</span></span>. Na⁺ más lento que K⁺ por la hidratación.</li>
 <li>Einstein: x² = 2Dt; 1 µm en 0,5 ms, 1 cm en 14 h. Por eso hacen falta sangre y nervios.</li>
-<li>Ps = K·D/Δx (cm/s); J = −Ps·A·ΔC. Ps es propia de cada molécula.</li>
-<li>Facilitada: saturable, específica, competitiva; J = Jmax·C/(C+Km).</li>
+<li>Ps = <span class="fr"><span>K·D</span><span>Δx</span></span> (cm/s); J = −Ps·A·ΔC. Ps es propia de cada molécula.</li>
+<li>Facilitada: saturable, específica, competitiva; J = <span class="fr"><span>Jmax·C</span><span>C+Km</span></span>.</li>
 <li>Primario: unión, fosforilación por ATP, cambio conformacional, liberación. Na⁺/K⁺: 3 fuera, 2 dentro, electrogénica. PMCA (no electrogénica), SERCA, bombas de H⁺ (lisosoma pH 4,8; estómago pH 1–2).</li>
 <li>Secundario: simporte y antiporte. SGLT2 (1 Na⁺, ×10), SGLT1 (2 Na⁺, ×10 000), GLUT2. NCX (3 Na⁺ por 1 Ca²⁺), NHE, Cl⁻/HCO₃⁻ y transporte de CO₂.</li>
 <li>Osmolaridad: partículas por litro (2 M NaCl = 4 osmol/L).</li>
 </ul>
 
+<script data-fracciones>/* Fracciones verticales dentro de los dibujos SVG de los apuntes de Biofísica.
+   Regla de Javier: ninguna fracción en horizontal ("a/b"); siempre numerador arriba, raya y denominador abajo.
+   Este script busca en cada <text> de los SVG las fracciones escritas con "/" y las redibuja apiladas.
+   Se ejecuta al abrir el HTML (también al imprimirlo a PDF con Chrome). */
+(function () {
+  const NS = 'http://www.w3.org/2000/svg';
+  // Barras que NO son fracciones: unidades, parejas de iones, palabras alternativas, rótulos de aparatos
+  const NO_L = /^(kJ|J|cal|kcal|mEq|osmol|mOsm|mmol|mol|µF|μF|mV|V|m|km|Ω|Ag|VOLTS|TIME|A|sim|AMPc|AUTOINMUNE|INTERSTICIO|digital|túbulo|motores|ar)$/;
+  const NO_R = /^(mol|L|cm|cm²|s|ms|h|div|DIV|AgCl|D|m|antiporte|GMPc|TÓXICA|SANGRE|ouabaína|intestino|sensitivos|R)$/;
+  const ION = /[⁺⁻]$/;
+
+  function runsOf(t) {
+    const out = [];
+    t.childNodes.forEach(n => {
+      if (n.nodeType === 3) for (const ch of n.nodeValue) out.push({ ch, sub: null });
+      else if (n.nodeName === 'tspan') for (const ch of n.textContent) out.push({ ch, sub: { shift: n.getAttribute('baseline-shift'), size: n.getAttribute('font-size') } });
+    });
+    return out;
+  }
+  const isStop = c => /[\s=,;:+«»<]/.test(c) || c === '\u2009' || c === '\u00a0';
+  function leftOp(R, k) {
+    let j = k - 1; while (j >= 0 && /\s/.test(R[j].ch)) j--;
+    const end = j + 1;
+    while (j >= 0) {
+      const c = R[j].ch;
+      if (c === ')' || c === ']') { const o = c === ')' ? '(' : '['; let d = 0; let jj = j; for (; jj >= 0; jj--) { if (R[jj].ch === c) d++; else if (R[jj].ch === o && --d === 0) break; } if (jj < 0) break; j = jj - 1; continue; }
+      if (c === ',' && j > 0 && /\d/.test(R[j - 1].ch) && R[j + 1] && /\d/.test(R[j + 1].ch)) { j--; continue; }
+      if (isStop(c) || c === '(' || c === '[' || c === '/') break;
+      j--;
+    }
+    return [j + 1, end];
+  }
+  function rightOp(R, k) {
+    let j = k + 1; while (j < R.length && /\s/.test(R[j].ch)) j++;
+    const start = j;
+    while (j < R.length) {
+      const c = R[j].ch;
+      if (c === '(' || c === '[') { const cl = c === '(' ? ')' : ']'; let d = 0; let jj = j; for (; jj < R.length; jj++) { if (R[jj].ch === c) d++; else if (R[jj].ch === cl && --d === 0) break; } if (jj >= R.length) break; j = jj + 1; continue; }
+      if (c === ',' && /\d/.test((R[j - 1] || {}).ch || '') && R[j + 1] && /\d/.test(R[j + 1].ch)) { j++; continue; }
+      if (isStop(c) || c === ')' || c === ']' || c === '/') break;
+      j++;
+    }
+    while (j > start && /[.,;:]/.test(R[j - 1].ch)) j--;
+    return [start, j];
+  }
+  const txt = a => a.map(r => r.ch).join('');
+  function unwrap(a) {
+    const s = txt(a);
+    if (s[0] === '(' && s[s.length - 1] === ')') { let d = 0; for (let i = 0; i < s.length; i++) { d += s[i] === '(' ? 1 : s[i] === ')' ? -1 : 0; if (d === 0 && i < s.length - 1) return a; } return a.slice(1, -1); }
+    return a;
+  }
+
+  function mkText(t, runs, x, y, anchor, scale) {
+    const e = document.createElementNS(NS, 'text');
+    for (const at of t.attributes) if (!['x', 'y', 'text-anchor', 'transform', 'dx', 'dy'].includes(at.name)) e.setAttribute(at.name, at.value);
+    e.setAttribute('x', x); e.setAttribute('y', y); e.setAttribute('text-anchor', anchor);
+    if (scale) e.setAttribute('font-size', scale);
+    let i = 0;
+    while (i < runs.length) {
+      const s = runs[i].sub; let j = i; while (j < runs.length && JSON.stringify(runs[j].sub) === JSON.stringify(s)) j++;
+      const piece = txt(runs.slice(i, j));
+      if (s) { const sp = document.createElementNS(NS, 'tspan'); if (s.shift) sp.setAttribute('baseline-shift', s.shift); if (s.size) sp.setAttribute('font-size', s.size); sp.textContent = piece; e.append(sp); }
+      else e.append(document.createTextNode(piece));
+      i = j;
+    }
+    return e;
+  }
+
+  function convert(t) {
+    if (t.closest('[data-nofrac]')) return;
+    let R = runsOf(t);
+    const segs = []; let last = 0, any = false;
+    for (let k = 0; k < R.length; k++) {
+      if (R[k].ch !== '/') continue;
+      const [a, a2] = leftOp(R, k), [b1, b] = rightOp(R, k);
+      const L = txt(R.slice(a, a2)).trim(), Rt = txt(R.slice(b1, b)).trim();
+      if (!L || !Rt || a < last || NO_L.test(L.split(/[·\s]/).pop()) && NO_R.test(Rt) || ION.test(L) || NO_R.test(Rt) && !/^(\d|Δ|d|1)/.test(L) || L === 'Ω' || /Ω$/.test(L) && Rt === 'cm') continue;
+      if (L === 'productos' && Rt === 'reactivos') { /* fracción de verdad */ }
+      // exponente e^(x/y): se dibuja pequeño y subido
+      let exp = false, aa = a, bb = b;
+      if (a >= 2 && R[a - 1].ch === '(' && R[a - 2].ch === '^' && R[b] && R[b].ch === ')') { exp = true; aa = a - 2; bb = b + 1; }
+      segs.push({ plain: R.slice(last, aa) });
+      segs.push({ num: unwrap(R.slice(a, a2)), den: unwrap(R.slice(b1, b)), exp });
+      last = bb; k = bb - 1; any = true;
+    }
+    if (!any) return;
+    segs.push({ plain: R.slice(last) });
+    const cs = getComputedStyle(t);
+    const fs = parseFloat(cs.fontSize) || 12;
+    const anchor = cs.textAnchor || 'start';
+    const x = parseFloat(t.getAttribute('x')) || 0, y = parseFloat(t.getAttribute('y')) || 0;
+    const g = document.createElementNS(NS, 'g');
+    if (t.getAttribute('transform')) g.setAttribute('transform', t.getAttribute('transform'));
+    t.replaceWith(g);
+    const color = cs.fill && cs.fill !== 'none' ? cs.fill : '#222';
+    const pad = fs * 0.18;
+    const items = [];
+    for (const s of segs) {
+      if (s.plain) { if (!s.plain.length) continue; const e = mkText(t, s.plain, 0, y, 'start'); g.append(e); items.push({ e, w: e.getComputedTextLength() }); }
+      else {
+        const sz = s.exp ? fs * 0.72 : fs;
+        const n = mkText(t, s.num, 0, 0, 'middle', s.exp ? sz : null), d = mkText(t, s.den, 0, 0, 'middle', s.exp ? sz : null);
+        g.append(n, d);
+        const w = Math.max(n.getComputedTextLength(), d.getComputedTextLength()) + 2 * pad;
+        const ln = document.createElementNS(NS, 'line'); g.append(ln);
+        items.push({ frac: true, n, d, ln, w: w + pad, wf: w, sz, exp: s.exp });
+      }
+    }
+    const W = items.reduce((s, i) => s + i.w, 0);
+    let cx = anchor === 'middle' ? x - W / 2 : anchor === 'end' ? x - W : x;
+    for (const it of items) {
+      if (!it.frac) { it.e.setAttribute('x', cx); cx += it.w; continue; }
+      const mid = cx + it.w / 2;
+      const bar = it.exp ? y - fs * 0.95 : y - fs * 0.32;
+      const hasSub = el => !!el.querySelector('tspan[baseline-shift]');
+      it.n.setAttribute('x', mid); it.n.setAttribute('y', bar - it.sz * (hasSub(it.n) ? 0.42 : 0.22));
+      it.d.setAttribute('x', mid); it.d.setAttribute('y', bar + it.sz * 0.86);
+      it.ln.setAttribute('x1', mid - it.wf / 2); it.ln.setAttribute('x2', mid + it.wf / 2);
+      it.ln.setAttribute('y1', bar); it.ln.setAttribute('y2', bar);
+      it.ln.setAttribute('stroke', color); it.ln.setAttribute('stroke-width', Math.max(0.8, fs / 14));
+      cx += it.w;
+    }
+  }
+  function run() {
+    // subíndices de los dibujos: Chrome los baja demasiado al imprimir
+    document.querySelectorAll('svg tspan[baseline-shift="sub"]').forEach(t => t.setAttribute('baseline-shift', '-0.22em'));
+    document.querySelectorAll('svg text').forEach(t => { try { convert(t); } catch (e) {} }); }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run); else run();
+})();
+</script>
 </body>
 </html>

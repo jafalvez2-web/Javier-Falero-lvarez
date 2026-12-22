@@ -38,6 +38,7 @@
   svg text:not([fill="#fff"]) { paint-order: stroke; stroke: #fff; stroke-width: 3px; stroke-linejoin: round; }
   svg g[fill="#fff"] text, svg g[fill="#9c2a1c"] text, svg g[fill="#1d4a8c"] text { stroke: none; }
 </style>
+<style>.fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;margin:0 .12em;line-height:1.12}.fr>span{display:block;padding:0 .18em;white-space:nowrap}.fr>span:first-child{border-bottom:1.1px solid currentColor;padding-bottom:.05em}.fr>span:last-child{padding-top:.08em}sup .fr,sub .fr{font-size:88%;line-height:1.05}</style>
 </head>
 <body>
 
@@ -194,7 +195,7 @@ table.tb td{border-bottom:1px solid #e6dccb;padding:5px 6px}
 <figcaption>Las dos contribuciones al ΔG de transporte. Una molécula sin carga, como la glucosa, solo tiene la parte química. (Dibujo mío.)</figcaption>
 </figure>
 
-<div class="formula">ΔG<sub>químico</sub> = RT ln ([C]<sub>2</sub> / [C]<sub>1</sub>)<br>ΔG<sub>eléctrico</sub> = zFΔV = zF (V<sub>2</sub> − V<sub>1</sub>)<br><b>ΔG<sub>total</sub> = RT ln ([C]<sub>2</sub> / [C]<sub>1</sub>) + zF (V<sub>2</sub> − V<sub>1</sub>)</b></div>
+<div class="formula">ΔG<sub>químico</sub> = RT ln (<span class="fr"><span>[C]<sub>2</sub></span><span>[C]<sub>1</sub></span></span>)<br>ΔG<sub>eléctrico</sub> = zFΔV = zF (V<sub>2</sub> − V<sub>1</sub>)<br><b>ΔG<sub>total</sub> = RT ln (<span class="fr"><span>[C]<sub>2</sub></span><span>[C]<sub>1</sub></span></span>) + zF (V<sub>2</sub> − V<sub>1</sub>)</b></div>
 <p><b>R</b>: constante de los gases, 8,314 J/(K·mol). <b>T</b>: temperatura absoluta (37 °C = 310 K). <b>z</b>: valencia del ion con su signo (+1 para el sodio, −1 para el cloro, +2 para el calcio). <b>F</b>: constante de Faraday, 96 500 C/mol, que también se puede leer como 96 500 J/(V·mol). <b>[C]₁, V₁</b>: concentración y potencial en el sitio de origen; <b>[C]₂, V₂</b>: en el sitio de destino.</p>
 <p>Esta expresión da el gasto energético de transportar una molécula cargada en contra de su gradiente. Si la molécula no tiene carga, como la glucosa, basta con eliminar el segundo término: solo queda la parte química.</p>
 
@@ -211,12 +212,12 @@ table.tb td{border-bottom:1px solid #e6dccb;padding:5px 6px}
 
 <div class="caja">
 <div class="tit">Por qué aquí no aparece el ΔG° estándar</div>
-<p>En las reacciones químicas la fórmula lleva un ΔG° delante, y en el transporte a través de la membrana no. El motivo es que a cada lado tenemos la misma sustancia, así que el ΔG° aparece dos veces, uno en el destino y otro en el origen, y al restarse se cancelan. Lo que no se cancela es lo que va multiplicando: RT ln C₂ − RT ln C₁, que sacando factor común queda RT ln (C₂/C₁).</p>
+<p>En las reacciones químicas la fórmula lleva un ΔG° delante, y en el transporte a través de la membrana no. El motivo es que a cada lado tenemos la misma sustancia, así que el ΔG° aparece dos veces, uno en el destino y otro en el origen, y al restarse se cancelan. Lo que no se cancela es lo que va multiplicando: RT ln C₂ − RT ln C₁, que sacando factor común queda RT ln (<span class="fr"><span>C₂</span><span>C₁</span></span>).</p>
 </div>
 
 <h3>Ejemplo: sacar sodio de un glóbulo rojo</h3>
 <p>Se trata de transportar Na⁺ desde el interior al exterior de un eritrocito humano, con una diferencia de potencial a ambos lados de la membrana de 0,01 V. Datos: [Na⁺]ₑ = 140 mM, [Na⁺]ᵢ = 10 mM, T = 37 °C, F = 96 500 C/mol, R = 8,314 J/(K·mol).</p>
-<div class="formula">ΔG<sub>total</sub> = RT ln ([Na]<sub>e</sub> / [Na]<sub>i</sub>) + zF (V<sub>e</sub> − V<sub>i</sub>)</div>
+<div class="formula">ΔG<sub>total</sub> = RT ln (<span class="fr"><span>[Na]<sub>e</sub></span><span>[Na]<sub>i</sub></span></span>) + zF (V<sub>e</sub> − V<sub>i</sub>)</div>
 <figure>
 <svg viewBox="0 0 600 260" xmlns="http://www.w3.org/2000/svg">
 <g filter="url(#sh)"><rect x="5" y="5" width="300" height="250" rx="10" fill="#fff"/></g><g filter="url(#sh)"><rect x="315" y="5" width="280" height="250" rx="10" fill="#fdf9f3"/></g><text x="155" y="24" text-anchor="middle" font-size="11" font-weight="700" fill="#222">Sacar Na⁺ de un eritrocito</text><ellipse cx="150" cy="150" rx="105" ry="62" fill="#00000018"/><ellipse cx="150" cy="138" rx="105" ry="62" fill="url(#geritro)" stroke="#9a2a2a"/><ellipse cx="150" cy="134" rx="55" ry="26" fill="#00000018"/><circle cx="120" cy="150" r="6" fill="url(#gna)"/><text x="120" y="152.6" text-anchor="middle" font-size="7" font-weight="700" fill="#fff" style="stroke:none">Na⁺</text><text x="150" y="180" text-anchor="middle" font-size="9.5" font-weight="700" fill="#fff" style="stroke:none">[Na⁺]ᵢ = 10 mM</text><text x="150" y="120" text-anchor="middle" font-size="12" font-weight="700" fill="#fff" style="stroke:none">− − −</text><circle cx="30" cy="60" r="6" fill="url(#gna)"/><text x="30" y="62.6" text-anchor="middle" font-size="7" font-weight="700" fill="#fff" style="stroke:none">Na⁺</text><circle cx="60" cy="45" r="6" fill="url(#gna)"/><text x="60" y="47.6" text-anchor="middle" font-size="7" font-weight="700" fill="#fff" style="stroke:none">Na⁺</text><circle cx="250" cy="50" r="6" fill="url(#gna)"/><text x="250" y="52.6" text-anchor="middle" font-size="7" font-weight="700" fill="#fff" style="stroke:none">Na⁺</text><circle cx="275" cy="80" r="6" fill="url(#gna)"/><text x="275" y="82.6" text-anchor="middle" font-size="7" font-weight="700" fill="#fff" style="stroke:none">Na⁺</text><circle cx="40" cy="225" r="6" fill="url(#gna)"/><text x="40" y="227.6" text-anchor="middle" font-size="7" font-weight="700" fill="#fff" style="stroke:none">Na⁺</text><circle cx="270" cy="215" r="6" fill="url(#gna)"/><text x="270" y="217.6" text-anchor="middle" font-size="7" font-weight="700" fill="#fff" style="stroke:none">Na⁺</text><circle cx="210" cy="232" r="6" fill="url(#gna)"/><text x="210" y="234.6" text-anchor="middle" font-size="7" font-weight="700" fill="#fff" style="stroke:none">Na⁺</text><circle cx="95" cy="236" r="6" fill="url(#gna)"/><text x="95" y="238.6" text-anchor="middle" font-size="7" font-weight="700" fill="#fff" style="stroke:none">Na⁺</text><circle cx="285" cy="150" r="6" fill="url(#gna)"/><text x="285" y="152.6" text-anchor="middle" font-size="7" font-weight="700" fill="#fff" style="stroke:none">Na⁺</text><circle cx="22" cy="140" r="6" fill="url(#gna)"/><text x="22" y="142.6" text-anchor="middle" font-size="7" font-weight="700" fill="#fff" style="stroke:none">Na⁺</text><text x="150" y="50" text-anchor="middle" font-size="9.5" font-weight="700" fill="#222">[Na⁺]ₑ = 140 mM</text><text x="150" y="64" text-anchor="middle" font-size="9" font-weight="400" fill="#555">ΔV = 0,01 V</text><line x1="130" y1="140" x2="205" y2="95" stroke="#d9822b" stroke-width="1.6" marker-end="url(#ao)"/><text x="455" y="24" text-anchor="middle" font-size="11" font-weight="700" fill="#222">Lo que cuesta (kJ/mol)</text><rect x="410" y="79" width="70" height="136" fill="url(#goro2)" stroke="#ffffff70" stroke-width=".6"/><polygon points="410,79 418,72.6 488,72.6 480,79" fill="#fff" opacity=".45"/><polygon points="480,79 488,72.6 488,208.6 480,215" fill="#000" opacity=".22"/><text x="445" y="147" text-anchor="middle" font-size="11" font-weight="700" fill="#fff" style="stroke:none">+6,80</text><line x1="480" y1="145" x2="500" y2="150" stroke="#555" stroke-width=".9"/><text x="503" y="154" text-anchor="start" font-size="10" font-weight="700" fill="#222">química</text><text x="512" y="164" text-anchor="start" font-size="9" font-weight="400" fill="#555">2577 · ln 14</text><rect x="410" y="59.6" width="70" height="19.4" fill="url(#gazulbar)" stroke="#ffffff70" stroke-width=".6"/><polygon points="410,59.6 418,53.2 488,53.2 480,59.6" fill="#fff" opacity=".45"/><polygon points="480,59.6 488,53.2 488,72.6 480,79" fill="#000" opacity=".22"/><text x="445" y="73" text-anchor="middle" font-size="9" font-weight="700" fill="#fff" style="stroke:none">+0,97</text><line x1="480" y1="69" x2="500" y2="92" stroke="#555" stroke-width=".9"/><text x="503" y="96" text-anchor="start" font-size="10" font-weight="700" fill="#222">eléctrica</text><text x="512" y="106" text-anchor="start" font-size="9" font-weight="400" fill="#555">1 · 96 500 · 0,01</text><line x1="395" y1="215" x2="500" y2="215" stroke="#222"/><text x="445" y="240" text-anchor="middle" font-size="11" font-weight="700" fill="#c0392b">ΔG = +7,76 kJ/mol</text>
@@ -234,15 +235,15 @@ table.tb td{border-bottom:1px solid #e6dccb;padding:5px 6px}
 
 <h3>Energía liberada en la hidrólisis del ATP</h3>
 <p>La otra mitad del cálculo. Aquí sí es una reacción química, así que la fórmula lleva su término estándar:</p>
-<div class="formula">ΔG<sub>ATP</sub> = ΔG°<sub>ATP</sub> + RT ln ([ADP]·[P<sub>i</sub>] / [ATP])</div>
+<div class="formula">ΔG<sub>ATP</sub> = ΔG°<sub>ATP</sub> + RT ln (<span class="fr"><span>[ADP]·[P<sub>i</sub>]</span><span>[ATP]</span></span>)</div>
 <p>Con ΔG°<sub>ATP</sub> = −31 kJ/mol y las concentraciones celulares [ATP] = 2,25 mM, [ADP] = 0,25 mM y [Pᵢ] = 1,65 mM, a 37 °C:</p>
 <div class="formula"><b>ΔG<sub>ATP</sub> = −53,18 kJ/mol</b></div>
 <p>Conviene fijarse en que el valor real es bastante mayor que el estándar: la célula mantiene mucho ATP y poco ADP, el cociente es pequeño, su logaritmo es negativo y eso hace la hidrólisis todavía más favorable.</p>
-<p class="pend">(Las concentraciones se meten en molar: 0,25·10⁻³ × 1,65·10⁻³ / 2,25·10⁻³ = 1,83·10⁻⁴; ln = −8,60; × 2577 = −22,18 kJ/mol. Sumado a −31 da −53,18. Cuenta mía para que puedas comprobarla.)</p>
+<p class="pend">(Las concentraciones se meten en molar: 0,25·10⁻³ × <span class="fr"><span>1,65·10⁻³</span><span>2,25·10⁻³</span></span> = 1,83·10⁻⁴; ln = −8,60; × 2577 = −22,18 kJ/mol. Sumado a −31 da −53,18. Cuenta mía para que puedas comprobarla.)</p>
 
 <h3>Cuántos iones por cada ATP</h3>
 <p>Ya tenemos lo que cuesta mover un sodio y lo que da un ATP, así que basta con dividir:</p>
-<div class="formula">53,18 / 7,76 = 6,85 → <b>6 iones de Na⁺</b></div>
+<div class="formula"><span class="fr"><span>53,18</span><span>7,76</span></span> = 6,85 → <b>6 iones de Na⁺</b></div>
 <figure>
 <svg viewBox="0 0 600 290" xmlns="http://www.w3.org/2000/svg">
 <g filter="url(#sh)"><rect x="5" y="5" width="290" height="285" rx="10" fill="#fff"/></g><g filter="url(#sh)"><rect x="305" y="5" width="290" height="285" rx="10" fill="#fff"/></g><text x="150" y="24" text-anchor="middle" font-size="11" font-weight="700" fill="#222">Lo que da un ATP en la célula</text><line x1="30" y1="50" x2="275" y2="50" stroke="#222"/><text x="278" y="54" text-anchor="start" font-size="9" font-weight="400" fill="#222">0</text><rect x="45" y="50" width="55" height="111.60000000000001" fill="url(#goro2)"/><polygon points="45,50 52,44.4 107,44.4 100,50" fill="#ffffff" opacity=".45"/><polygon points="100,50 107,44.4 107,156 100,161.6" fill="#000" opacity=".22"/><text x="72" y="106" text-anchor="middle" font-size="11" font-weight="700" fill="#fff" style="stroke:none">−31</text><text x="72" y="177.6" text-anchor="middle" font-size="9" font-weight="700" fill="#222">ΔG° estándar</text><rect x="115" y="50" width="55" height="111.6" fill="none" stroke="#b8860b" stroke-dasharray="3 2"/><rect x="115" y="161.6" width="55" height="79.848" fill="url(#gazulbar)"/><polygon points="115,161.6 122,156 177,156 170,161.6" fill="#ffffff" opacity=".45"/><polygon points="170,161.6 177,156 177,235.8 170,241.4" fill="#000" opacity=".22"/><text x="142" y="203.6" text-anchor="middle" font-size="10" font-weight="700" fill="#fff" style="stroke:none">−22,2</text><text x="142" y="257.4" text-anchor="middle" font-size="9" font-weight="700" fill="#222">+ RT ln Q</text><rect x="195" y="50" width="55" height="191.448" fill="url(#gverdebar)"/><polygon points="195,50 202,44.4 257,44.4 250,50" fill="#ffffff" opacity=".45"/><polygon points="250,50 257,44.4 257,235.8 250,241.4" fill="#000" opacity=".22"/><text x="222" y="150" text-anchor="middle" font-size="11" font-weight="700" fill="#fff" style="stroke:none">−53,18</text><text x="222" y="257.4" text-anchor="middle" font-size="9" font-weight="700" fill="#2e7d4f">ΔG real</text><text x="150" y="280" text-anchor="middle" font-size="8.5" font-weight="400" fill="#555">mucho ATP y poco ADP: Q pequeño, ln Q negativo</text><text x="450" y="24" text-anchor="middle" font-size="11" font-weight="700" fill="#222">¿Cuántos Na⁺ por ATP?</text><rect x="345" y="63.6" width="50" height="191.4" fill="url(#goro2)" stroke="#ffffff70" stroke-width=".6"/><polygon points="345,63.6 353,57.2 403,57.2 395,63.6" fill="#fff" opacity=".45"/><polygon points="395,63.6 403,57.2 403,248.6 395,255" fill="#000" opacity=".22"/><text x="370" y="159" text-anchor="middle" font-size="10" font-weight="700" fill="#fff" style="stroke:none">53,18</text><text x="370" y="271" text-anchor="middle" font-size="9.5" font-weight="700" fill="#222">1 ATP</text><rect x="450" y="228.6" width="60" height="26.4" fill="url(#gmorbar)" stroke="#ffffff70" stroke-width=".6"/><polygon points="450,228.6 456,223.8 516,223.8 510,228.6" fill="#fff" opacity=".45"/><polygon points="510,228.6 516,223.8 516,250.2 510,255" fill="#000" opacity=".22"/><text x="480" y="245" text-anchor="middle" font-size="9" font-weight="700" fill="#fff" style="stroke:none">Na⁺ 1</text><rect x="450" y="200.6" width="60" height="26.4" fill="url(#gmorbar)" stroke="#ffffff70" stroke-width=".6"/><polygon points="450,200.6 456,195.8 516,195.8 510,200.6" fill="#fff" opacity=".45"/><polygon points="510,200.6 516,195.8 516,222.3 510,227.1" fill="#000" opacity=".22"/><text x="480" y="217.1" text-anchor="middle" font-size="9" font-weight="700" fill="#fff" style="stroke:none">Na⁺ 2</text><rect x="450" y="172.7" width="60" height="26.4" fill="url(#gmorbar)" stroke="#ffffff70" stroke-width=".6"/><polygon points="450,172.7 456,167.9 516,167.9 510,172.7" fill="#fff" opacity=".45"/><polygon points="510,172.7 516,167.9 516,194.3 510,199.1" fill="#000" opacity=".22"/><text x="480" y="189.1" text-anchor="middle" font-size="9" font-weight="700" fill="#fff" style="stroke:none">Na⁺ 3</text><rect x="450" y="144.8" width="60" height="26.4" fill="url(#gmorbar)" stroke="#ffffff70" stroke-width=".6"/><polygon points="450,144.8 456,140 516,140 510,144.8" fill="#fff" opacity=".45"/><polygon points="510,144.8 516,140 516,166.4 510,171.2" fill="#000" opacity=".22"/><text x="480" y="161.2" text-anchor="middle" font-size="9" font-weight="700" fill="#fff" style="stroke:none">Na⁺ 4</text><rect x="450" y="116.8" width="60" height="26.4" fill="url(#gmorbar)" stroke="#ffffff70" stroke-width=".6"/><polygon points="450,116.8 456,112 516,112 510,116.8" fill="#fff" opacity=".45"/><polygon points="510,116.8 516,112 516,138.5 510,143.3" fill="#000" opacity=".22"/><text x="480" y="133.3" text-anchor="middle" font-size="9" font-weight="700" fill="#fff" style="stroke:none">Na⁺ 5</text><rect x="450" y="88.9" width="60" height="26.4" fill="url(#gmorbar)" stroke="#ffffff70" stroke-width=".6"/><polygon points="450,88.9 456,84.1 516,84.1 510,88.9" fill="#fff" opacity=".45"/><polygon points="510,88.9 516,84.1 516,110.5 510,115.3" fill="#000" opacity=".22"/><text x="480" y="105.3" text-anchor="middle" font-size="9" font-weight="700" fill="#fff" style="stroke:none">Na⁺ 6</text><rect x="450" y="59.4" width="60" height="27.9" fill="#fbe0dc" stroke="#c0392b" stroke-dasharray="4 2"/><text x="480" y="78.4" text-anchor="middle" font-size="9" font-weight="700" fill="#c0392b">Na⁺ 7</text><line x1="340" y1="63.6" x2="580" y2="63.6" stroke="#b8860b" stroke-dasharray="5 3"/><text x="522" y="45.6" text-anchor="start" font-size="9" font-weight="700" fill="#c0392b">no llega</text><text x="522" y="200" text-anchor="start" font-size="9.5" font-weight="700" fill="#222">6 × 7,76</text><text x="522" y="214" text-anchor="start" font-size="9.5" font-weight="700" fill="#2e7d4f">= 46,6 ✓</text><text x="450" y="278" text-anchor="middle" font-size="9.5" font-weight="700" fill="#222">53,18 / 7,76 = 6,85 → 6 (entero de abajo)</text>
@@ -341,10 +342,10 @@ table.tb td{border-bottom:1px solid #e6dccb;padding:5px 6px}
 <p>Ahora se calcula el coste de un ciclo completo. El transporte es:</p>
 <div class="formula">3 Na⁺<sub>intracel.</sub> + 2 K⁺<sub>extracel.</sub> → 3 Na⁺<sub>extracel.</sub> + 2 K⁺<sub>intracel.</sub></div>
 <p>Se puede hacer por separado para el sodio y para el potasio y luego sumar, pero es más cómodo escribirlo todo de una vez. Tres sodios de dentro salen fuera y dos potasios de fuera van dentro, así que cada concentración va elevada a su estequiometría:</p>
-<div class="formula">ΔG<sub>total</sub> = RT ln ( [Na]<sub>e</sub>³ · [K]<sub>i</sub>² / [Na]<sub>i</sub>³ · [K]<sub>e</sub>² ) + (+1)F (V<sub>e</sub> − V<sub>i</sub>)</div>
+<div class="formula">ΔG<sub>total</sub> = RT ln ( <span class="fr"><span>[Na]<sub>e</sub>³ · [K]<sub>i</sub>²</span><span>[Na]<sub>i</sub>³ · [K]<sub>e</sub>²</span></span> ) + (+1)F (V<sub>e</sub> − V<sub>i</sub>)</div>
 <p>La carga que va en el término eléctrico es <b>+1</b>, y no 3 ni 5: lo que hay que mirar es el <b>balance neto</b>. Si salen 3 cargas positivas y entran 2, es lo mismo que si saliera una sola, y como va hacia afuera el término sale positivo.</p>
 <p>Con los datos de la diapositiva ([K]ₑ = 5 mM, [K]ᵢ = 140 mM, [Na]ₑ = 140 mM, [Na]ᵢ = 10 mM, Vm = −10 mV, T = 37 °C), el resultado es muy positivo, porque el sodio está más concentrado justo fuera y el potasio justo dentro, de modo que el logaritmo neperiano es enorme:</p>
-<div class="formula">ΔG<sub>total del transporte</sub> = 39,07 kJ · ΔG<sub>hidrólisis ATP</sub> = −53,18 kJ/mol<br><b>39,07 / 53,18 = 73 %</b></div>
+<div class="formula">ΔG<sub>total del transporte</sub> = 39,07 kJ · ΔG<sub>hidrólisis ATP</sub> = −53,18 kJ/mol<br><b><span class="fr"><span>39,07</span><span>53,18</span></span> = 73 %</b></div>
 <figure>
 <svg viewBox="0 0 600 215" xmlns="http://www.w3.org/2000/svg">
 <g filter="url(#sh)"><rect x="5" y="5" width="590" height="215" rx="10" fill="#fff"/></g><text x="300" y="24" text-anchor="middle" font-size="11" font-weight="700" fill="#222">Un ciclo de la bomba: 3 Na⁺ fuera + 2 K⁺ dentro</text><rect x="60" y="50" width="478.6" height="34" fill="url(#goro2)"/><polygon points="60,50 67,44.4 545.6,44.4 538.6,50" fill="#ffffff" opacity=".45"/><polygon points="538.6,50 545.6,44.4 545.6,78.4 538.6,84" fill="#000" opacity=".22"/><text x="299.3" y="72" text-anchor="middle" font-size="11" font-weight="700" fill="#fff" style="stroke:none">ATP: 53,18 kJ/mol</text><rect x="60" y="120" width="351.6" height="34" fill="url(#gverdebar)"/><polygon points="60,120 67,114.4 418.6,114.4 411.6,120" fill="#ffffff" opacity=".45"/><polygon points="411.6,120 418.6,114.4 418.6,148.4 411.6,154" fill="#000" opacity=".22"/><text x="235.8" y="142" text-anchor="middle" font-size="10.5" font-weight="700" fill="#fff" style="stroke:none">trabajo de transporte: 39,07</text><rect x="411.6" y="120" width="127" height="34" fill="url(#gcalorbar)"/><polygon points="411.6,120 418.6,114.4 545.6,114.4 538.6,120" fill="#ffffff" opacity=".45"/><polygon points="538.6,120 545.6,114.4 545.6,148.4 538.6,154" fill="#000" opacity=".22"/><text x="474.9" y="142" text-anchor="middle" font-size="10" font-weight="700" fill="#fff" style="stroke:none">calor</text><line x1="411.63" y1="44" x2="411.63" y2="160" stroke="#555" stroke-dasharray="3 2"/><text x="235.5" y="180" text-anchor="middle" font-size="11" font-weight="700" fill="#2e7d4f">rendimiento = 39,07 / 53,18 ≈ 73 %</text><path d="M456,116 q-6,-8 0,-16 q6,-8 0,-16" fill="none" stroke="#e2502b" stroke-width="1.4"/><path d="M478,116 q-6,-8 0,-16 q6,-8 0,-16" fill="none" stroke="#e2502b" stroke-width="1.4"/><path d="M500,116 q-6,-8 0,-16 q6,-8 0,-16" fill="none" stroke="#e2502b" stroke-width="1.4"/><text x="474" y="200" text-anchor="middle" font-size="9.5" font-weight="700" fill="#a8301a">≈ 27 % se pierde</text>
@@ -357,7 +358,7 @@ table.tb td{border-bottom:1px solid #e6dccb;padding:5px 6px}
 <div class="tit">Ojo con este número</div>
 <p>Rehaciendo la cuenta con los datos que da la propia diapositiva sale 38,5 kJ, no 39,07, y de hecho la versión anterior de la diapositiva ponía 38,6. El rendimiento queda en 72,6 % en vez de 73,5 %, y en clase lo redondeó a 74 %. La diferencia no cambia nada del razonamiento, pero si en el examen hay que calcularlo, merece la pena preguntarle qué valor da él por bueno.</p>
 </div>
-<p class="pend">(La cuenta: ln(140³·140² / 10³·5²) = 3 ln 14 + 2 ln 28 = 7,92 + 6,66 = 14,58; × 2577 = 37,58 kJ. La parte eléctrica: 96 500 × 0,01 = 0,97 kJ. Total 38,55 kJ. Comprobación mía.)</p>
+<p class="pend">(La cuenta: ln(<span class="fr"><span>140³·140²</span><span>10³·5²</span></span>) = 3 ln 14 + 2 ln 28 = 7,92 + 6,66 = 14,58; × 2577 = 37,58 kJ. La parte eléctrica: 96 500 × 0,01 = 0,97 kJ. Total 38,55 kJ. Comprobación mía.)</p>
 
 <h3>Inhibición por esteroides cardiotónicos</h3>
 <p>Los <b>esteroides cardiotónicos</b> son moléculas que dan tono al corazón, es decir, que aumentan su fuerza de contracción. Los dos del tema son la <b>digital</b> y la <b>ouabaína</b>, y los dos bloquean la bomba Na⁺/K⁺. La pregunta interesante es por qué bloquear la bomba hace que el corazón se contraiga con más fuerza, y la respuesta es una cadena:</p>
@@ -495,9 +496,9 @@ table.tb td{border-bottom:1px solid #e6dccb;padding:5px 6px}
 
 <h2>7.LO QUE HAY QUE LLEVAR SABIDO</h2>
 <ul>
-<li>ΔG = RT ln (C₂/C₁) + zF (V₂ − V₁): «a donde voy menos de donde vengo». Negativo, espontáneo; positivo, cuesta. Sin ΔG° porque se cancela.</li>
+<li>ΔG = RT ln (<span class="fr"><span>C₂</span><span>C₁</span></span>) + zF (V₂ − V₁): «a donde voy menos de donde vengo». Negativo, espontáneo; positivo, cuesta. Sin ΔG° porque se cancela.</li>
 <li>RT a 37 °C = 2577 J/mol. Na⁺ fuera del eritrocito: +6,80 + 0,97 = +7,76 kJ/mol.</li>
-<li>ΔG<sub>ATP</sub> = −31 + RT ln ([ADP][Pᵢ]/[ATP]) = −53,18 kJ/mol. Iones por ATP: 53,18/7,76 = 6,85 → 6 (entero de abajo).</li>
+<li>ΔG<sub>ATP</sub> = −31 + RT ln (<span class="fr"><span>[ADP][Pᵢ]</span><span>[ATP]</span></span>) = −53,18 kJ/mol. Iones por ATP: <span class="fr"><span>53,18</span><span>7,76</span></span> = 6,85 → 6 (entero de abajo).</li>
 <li>Primario (ATP, bombas) y secundario (gradiente; simporte/antiporte).</li>
 <li>Na⁺/K⁺: ubicua (fugas continuas); 3 funciones; α (10 TM, sitios) y β (1 TM, glicosilada); 3 Na⁺ fuera / 2 K⁺ dentro; electrogénica; 300/s; Mg²⁺; ouabaína, digital, vanadato.</li>
 <li>Tipo P: E1 (dentro) → P en Asp → E2 (fuera) → pierde P → E1. Vanadato imita al fosfato.</li>
@@ -509,5 +510,135 @@ table.tb td{border-bottom:1px solid #e6dccb;padding:5px 6px}
 <li>Intercambiadores: Na⁺/Ca²⁺ (clave en el corazón, PA de 250 ms), Na⁺/H⁺ (pH), Cl⁻/HCO₃⁻ (banda 3, CO₂).</li>
 </ul>
 
+<script data-fracciones>/* Fracciones verticales dentro de los dibujos SVG de los apuntes de Biofísica.
+   Regla de Javier: ninguna fracción en horizontal ("a/b"); siempre numerador arriba, raya y denominador abajo.
+   Este script busca en cada <text> de los SVG las fracciones escritas con "/" y las redibuja apiladas.
+   Se ejecuta al abrir el HTML (también al imprimirlo a PDF con Chrome). */
+(function () {
+  const NS = 'http://www.w3.org/2000/svg';
+  // Barras que NO son fracciones: unidades, parejas de iones, palabras alternativas, rótulos de aparatos
+  const NO_L = /^(kJ|J|cal|kcal|mEq|osmol|mOsm|mmol|mol|µF|μF|mV|V|m|km|Ω|Ag|VOLTS|TIME|A|sim|AMPc|AUTOINMUNE|INTERSTICIO|digital|túbulo|motores|ar)$/;
+  const NO_R = /^(mol|L|cm|cm²|s|ms|h|div|DIV|AgCl|D|m|antiporte|GMPc|TÓXICA|SANGRE|ouabaína|intestino|sensitivos|R)$/;
+  const ION = /[⁺⁻]$/;
+
+  function runsOf(t) {
+    const out = [];
+    t.childNodes.forEach(n => {
+      if (n.nodeType === 3) for (const ch of n.nodeValue) out.push({ ch, sub: null });
+      else if (n.nodeName === 'tspan') for (const ch of n.textContent) out.push({ ch, sub: { shift: n.getAttribute('baseline-shift'), size: n.getAttribute('font-size') } });
+    });
+    return out;
+  }
+  const isStop = c => /[\s=,;:+«»<]/.test(c) || c === '\u2009' || c === '\u00a0';
+  function leftOp(R, k) {
+    let j = k - 1; while (j >= 0 && /\s/.test(R[j].ch)) j--;
+    const end = j + 1;
+    while (j >= 0) {
+      const c = R[j].ch;
+      if (c === ')' || c === ']') { const o = c === ')' ? '(' : '['; let d = 0; let jj = j; for (; jj >= 0; jj--) { if (R[jj].ch === c) d++; else if (R[jj].ch === o && --d === 0) break; } if (jj < 0) break; j = jj - 1; continue; }
+      if (c === ',' && j > 0 && /\d/.test(R[j - 1].ch) && R[j + 1] && /\d/.test(R[j + 1].ch)) { j--; continue; }
+      if (isStop(c) || c === '(' || c === '[' || c === '/') break;
+      j--;
+    }
+    return [j + 1, end];
+  }
+  function rightOp(R, k) {
+    let j = k + 1; while (j < R.length && /\s/.test(R[j].ch)) j++;
+    const start = j;
+    while (j < R.length) {
+      const c = R[j].ch;
+      if (c === '(' || c === '[') { const cl = c === '(' ? ')' : ']'; let d = 0; let jj = j; for (; jj < R.length; jj++) { if (R[jj].ch === c) d++; else if (R[jj].ch === cl && --d === 0) break; } if (jj >= R.length) break; j = jj + 1; continue; }
+      if (c === ',' && /\d/.test((R[j - 1] || {}).ch || '') && R[j + 1] && /\d/.test(R[j + 1].ch)) { j++; continue; }
+      if (isStop(c) || c === ')' || c === ']' || c === '/') break;
+      j++;
+    }
+    while (j > start && /[.,;:]/.test(R[j - 1].ch)) j--;
+    return [start, j];
+  }
+  const txt = a => a.map(r => r.ch).join('');
+  function unwrap(a) {
+    const s = txt(a);
+    if (s[0] === '(' && s[s.length - 1] === ')') { let d = 0; for (let i = 0; i < s.length; i++) { d += s[i] === '(' ? 1 : s[i] === ')' ? -1 : 0; if (d === 0 && i < s.length - 1) return a; } return a.slice(1, -1); }
+    return a;
+  }
+
+  function mkText(t, runs, x, y, anchor, scale) {
+    const e = document.createElementNS(NS, 'text');
+    for (const at of t.attributes) if (!['x', 'y', 'text-anchor', 'transform', 'dx', 'dy'].includes(at.name)) e.setAttribute(at.name, at.value);
+    e.setAttribute('x', x); e.setAttribute('y', y); e.setAttribute('text-anchor', anchor);
+    if (scale) e.setAttribute('font-size', scale);
+    let i = 0;
+    while (i < runs.length) {
+      const s = runs[i].sub; let j = i; while (j < runs.length && JSON.stringify(runs[j].sub) === JSON.stringify(s)) j++;
+      const piece = txt(runs.slice(i, j));
+      if (s) { const sp = document.createElementNS(NS, 'tspan'); if (s.shift) sp.setAttribute('baseline-shift', s.shift); if (s.size) sp.setAttribute('font-size', s.size); sp.textContent = piece; e.append(sp); }
+      else e.append(document.createTextNode(piece));
+      i = j;
+    }
+    return e;
+  }
+
+  function convert(t) {
+    if (t.closest('[data-nofrac]')) return;
+    let R = runsOf(t);
+    const segs = []; let last = 0, any = false;
+    for (let k = 0; k < R.length; k++) {
+      if (R[k].ch !== '/') continue;
+      const [a, a2] = leftOp(R, k), [b1, b] = rightOp(R, k);
+      const L = txt(R.slice(a, a2)).trim(), Rt = txt(R.slice(b1, b)).trim();
+      if (!L || !Rt || a < last || NO_L.test(L.split(/[·\s]/).pop()) && NO_R.test(Rt) || ION.test(L) || NO_R.test(Rt) && !/^(\d|Δ|d|1)/.test(L) || L === 'Ω' || /Ω$/.test(L) && Rt === 'cm') continue;
+      if (L === 'productos' && Rt === 'reactivos') { /* fracción de verdad */ }
+      // exponente e^(x/y): se dibuja pequeño y subido
+      let exp = false, aa = a, bb = b;
+      if (a >= 2 && R[a - 1].ch === '(' && R[a - 2].ch === '^' && R[b] && R[b].ch === ')') { exp = true; aa = a - 2; bb = b + 1; }
+      segs.push({ plain: R.slice(last, aa) });
+      segs.push({ num: unwrap(R.slice(a, a2)), den: unwrap(R.slice(b1, b)), exp });
+      last = bb; k = bb - 1; any = true;
+    }
+    if (!any) return;
+    segs.push({ plain: R.slice(last) });
+    const cs = getComputedStyle(t);
+    const fs = parseFloat(cs.fontSize) || 12;
+    const anchor = cs.textAnchor || 'start';
+    const x = parseFloat(t.getAttribute('x')) || 0, y = parseFloat(t.getAttribute('y')) || 0;
+    const g = document.createElementNS(NS, 'g');
+    if (t.getAttribute('transform')) g.setAttribute('transform', t.getAttribute('transform'));
+    t.replaceWith(g);
+    const color = cs.fill && cs.fill !== 'none' ? cs.fill : '#222';
+    const pad = fs * 0.18;
+    const items = [];
+    for (const s of segs) {
+      if (s.plain) { if (!s.plain.length) continue; const e = mkText(t, s.plain, 0, y, 'start'); g.append(e); items.push({ e, w: e.getComputedTextLength() }); }
+      else {
+        const sz = s.exp ? fs * 0.72 : fs;
+        const n = mkText(t, s.num, 0, 0, 'middle', s.exp ? sz : null), d = mkText(t, s.den, 0, 0, 'middle', s.exp ? sz : null);
+        g.append(n, d);
+        const w = Math.max(n.getComputedTextLength(), d.getComputedTextLength()) + 2 * pad;
+        const ln = document.createElementNS(NS, 'line'); g.append(ln);
+        items.push({ frac: true, n, d, ln, w: w + pad, wf: w, sz, exp: s.exp });
+      }
+    }
+    const W = items.reduce((s, i) => s + i.w, 0);
+    let cx = anchor === 'middle' ? x - W / 2 : anchor === 'end' ? x - W : x;
+    for (const it of items) {
+      if (!it.frac) { it.e.setAttribute('x', cx); cx += it.w; continue; }
+      const mid = cx + it.w / 2;
+      const bar = it.exp ? y - fs * 0.95 : y - fs * 0.32;
+      const hasSub = el => !!el.querySelector('tspan[baseline-shift]');
+      it.n.setAttribute('x', mid); it.n.setAttribute('y', bar - it.sz * (hasSub(it.n) ? 0.42 : 0.22));
+      it.d.setAttribute('x', mid); it.d.setAttribute('y', bar + it.sz * 0.86);
+      it.ln.setAttribute('x1', mid - it.wf / 2); it.ln.setAttribute('x2', mid + it.wf / 2);
+      it.ln.setAttribute('y1', bar); it.ln.setAttribute('y2', bar);
+      it.ln.setAttribute('stroke', color); it.ln.setAttribute('stroke-width', Math.max(0.8, fs / 14));
+      cx += it.w;
+    }
+  }
+  function run() {
+    // subíndices de los dibujos: Chrome los baja demasiado al imprimir
+    document.querySelectorAll('svg tspan[baseline-shift="sub"]').forEach(t => t.setAttribute('baseline-shift', '-0.22em'));
+    document.querySelectorAll('svg text').forEach(t => { try { convert(t); } catch (e) {} }); }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run); else run();
+})();
+</script>
 </body>
 </html>
