@@ -1,0 +1,905 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Tema 3 · Instrumentación</title>
+<style>
+  @page {
+    size: A4;
+    margin: 22mm 20mm 22mm 20mm;
+    @top-left { content: ""; border-bottom: 2.5px solid #c3a27a; width: 100%; vertical-align: bottom; margin-bottom: 6mm; }
+    @bottom-left { content: counter(page); border-top: 2.5px solid #c3a27a; width: 100%; vertical-align: top; padding-top: 3mm; font-family: Carlito, sans-serif; font-size: 10pt; color: #333; }
+  }
+  body { font-family: Carlito, "Liberation Sans", sans-serif; font-size: 11.5pt; line-height: 1.7; color: #222; background: #fff; }
+  h1 { font-family: "Inter Display", sans-serif; font-weight: 900; font-size: 33pt; line-height: 1.08; letter-spacing: .3px; transform: scaleX(.84); transform-origin: left; width: 119%; margin: 4mm 0 5mm; color: #111; }
+  .regla { border: 0; border-top: 3px solid #c3a27a; margin: 0 0 8mm; }
+  h2 { font-weight: 700; font-size: 16.5pt; margin: 9mm 0 3mm; color: #111; break-after: avoid; }
+  h3 { font-weight: 700; font-size: 13.5pt; color: #9b7b55; margin: 6mm 0 2mm; break-after: avoid; }
+  p { margin: 0 0 3.2mm; }
+  ul, ol { margin: 0 0 3.2mm; padding-left: 7mm; }
+  li { margin-bottom: 1.4mm; }
+  .formula { background: #f7f3ec; border-top: 1px solid #e3d8c6; border-bottom: 1px solid #e3d8c6; text-align: center; padding: 3.5mm 4mm; margin: 3mm 0 4mm; font-family: "DejaVu Serif", "Liberation Serif", serif; font-size: 12.5pt; line-height: 1.6; break-inside: avoid; }
+  .caja { background: #f7f3ec; border-left: 5px solid #b0906a; padding: 3.5mm 5mm 1.5mm; margin: 4mm 0 5mm; break-inside: avoid; font-size: 11pt; }
+  .caja .tit { font-size: 9.5pt; font-weight: 700; letter-spacing: .8px; color: #9b7b55; text-transform: uppercase; margin-bottom: 1.5mm; }
+  .cero { background: #eef4fb; border-left: 5px solid #5b8fd0; padding: 3.5mm 5mm 1.5mm; margin: 4mm 0 5mm; break-inside: avoid; font-size: 11pt; }
+  .cero .tit { font-size: 9.5pt; font-weight: 700; letter-spacing: .8px; color: #3b6fb0; text-transform: uppercase; margin-bottom: 1.5mm; }
+  .prob { border: 1.5px solid #c3a27a; border-radius: 3mm; padding: 3.5mm 5mm 2mm; margin: 4mm 0 5mm; break-inside: avoid; font-size: 11pt; }
+  .prob .tit { font-size: 9.5pt; font-weight: 700; letter-spacing: .8px; color: #9b7b55; text-transform: uppercase; margin-bottom: 1.5mm; }
+  .prob .formula { margin: 2mm 0 3mm; font-size: 11.5pt; padding: 2.5mm 3mm; }
+  figure { margin: 3mm auto 5mm; text-align: center; break-inside: avoid; }
+  figure svg { width: 100%; max-width: 165mm; height: auto; }
+  figure img { max-width: 80%; max-height: 90mm; }
+  figcaption { font-size: 9.5pt; color: #9b7b55; font-style: italic; margin-top: 1mm; }
+  table { border-collapse: collapse; width: 100%; font-size: 10.5pt; margin: 3mm 0 5mm; break-inside: avoid; }
+  th, td { border: 1px solid #e3d8c6; padding: 1.5mm 2mm; text-align: center; }
+  th { background: #f7f3ec; color: #7a5f3f; }
+  sub, sup { line-height: 0; }
+  svg text { font-family: Carlito, "Liberation Sans", sans-serif; }
+  svg text:not([fill="#fff"]) { paint-order: stroke; stroke: #fff; stroke-width: 3px; stroke-linejoin: round; }
+  svg g[fill="#fff"] text, svg g[fill="#9c2a1c"] text, svg g[fill="#1d4a8c"] text { stroke: none; }
+</style>
+</head>
+<body>
+
+<!-- Definiciones comunes a todos los dibujos -->
+<svg width="0" height="0" style="position:absolute">
+<defs>
+  <marker id="ak" markerUnits="userSpaceOnUse" viewBox="0 0 10 10" markerWidth="9" markerHeight="9" refX="8" refY="5" orient="auto-start-reverse"><path d="M0,1 L10,5 L0,9 z" fill="#222"/></marker>
+  <marker id="ar" markerUnits="userSpaceOnUse" viewBox="0 0 10 10" markerWidth="9" markerHeight="9" refX="8" refY="5" orient="auto-start-reverse"><path d="M0,1 L10,5 L0,9 z" fill="#c0392b"/></marker>
+  <marker id="ab" markerUnits="userSpaceOnUse" viewBox="0 0 10 10" markerWidth="9" markerHeight="9" refX="8" refY="5" orient="auto-start-reverse"><path d="M0,1 L10,5 L0,9 z" fill="#2f66b3"/></marker>
+  <marker id="ag" markerUnits="userSpaceOnUse" viewBox="0 0 10 10" markerWidth="9" markerHeight="9" refX="8" refY="5" orient="auto-start-reverse"><path d="M0,1 L10,5 L0,9 z" fill="#2e7d4f"/></marker>
+  <marker id="ao" markerUnits="userSpaceOnUse" viewBox="0 0 10 10" markerWidth="9" markerHeight="9" refX="8" refY="5" orient="auto-start-reverse"><path d="M0,1 L10,5 L0,9 z" fill="#d9822b"/></marker>
+  <filter id="sh" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000" flood-opacity=".22"/></filter>
+  <radialGradient id="gpos" cx=".35" cy=".3" r=".75"><stop offset="0" stop-color="#ffd9d2"/><stop offset=".55" stop-color="#e2604f"/><stop offset="1" stop-color="#9c2a1c"/></radialGradient>
+  <radialGradient id="gneg" cx=".35" cy=".3" r=".75"><stop offset="0" stop-color="#dbe8fb"/><stop offset=".55" stop-color="#4f86d6"/><stop offset="1" stop-color="#1d4a8c"/></radialGradient>
+  <radialGradient id="gna" cx=".35" cy=".3" r=".75"><stop offset="0" stop-color="#fff0d6"/><stop offset=".55" stop-color="#eea040"/><stop offset="1" stop-color="#a8620d"/></radialGradient>
+  <radialGradient id="gk" cx=".35" cy=".3" r=".75"><stop offset="0" stop-color="#efe2fb"/><stop offset=".55" stop-color="#9a6bd0"/><stop offset="1" stop-color="#5a3290"/></radialGradient>
+  <radialGradient id="gcl" cx=".35" cy=".3" r=".75"><stop offset="0" stop-color="#ddf5e4"/><stop offset=".55" stop-color="#4fae72"/><stop offset="1" stop-color="#22663b"/></radialGradient>
+  <radialGradient id="ghead" cx=".35" cy=".3" r=".75"><stop offset="0" stop-color="#fff3e0"/><stop offset=".6" stop-color="#e9b06a"/><stop offset="1" stop-color="#a86f2c"/></radialGradient>
+  <linearGradient id="gmetal" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9aa3ad"/><stop offset=".45" stop-color="#eef1f4"/><stop offset="1" stop-color="#8a939d"/></linearGradient>
+  <linearGradient id="gcobre" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6c79a"/><stop offset=".45" stop-color="#d98a4b"/><stop offset="1" stop-color="#8f4f1d"/></linearGradient>
+  <linearGradient id="gprot" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6aa86f"/><stop offset=".45" stop-color="#b8e0b8"/><stop offset="1" stop-color="#4c8a52"/></linearGradient>
+  <linearGradient id="glec" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e3f0fb"/><stop offset="1" stop-color="#cfe4f6"/></linearGradient>
+  <linearGradient id="glic" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbf1df"/><stop offset="1" stop-color="#f6e4c4"/></linearGradient>
+  <linearGradient id="gbatcil" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2a2d33"/><stop offset=".4" stop-color="#6a7079"/><stop offset="1" stop-color="#1c1e22"/></linearGradient>
+  <linearGradient id="gcobrecil" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#a8620d"/><stop offset=".4" stop-color="#f7c58a"/><stop offset="1" stop-color="#8a4f0a"/></linearGradient>
+  <linearGradient id="gres" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6e4c0"/><stop offset=".5" stop-color="#e3c48f"/><stop offset="1" stop-color="#b8935a"/></linearGradient>
+  <linearGradient id="groca" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b59a78"/><stop offset="1" stop-color="#7d6649"/></linearGradient>
+  <linearGradient id="gcaida" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9cc9f0"/><stop offset="1" stop-color="#3b7dd8"/></linearGradient>
+  <radialGradient id="gagua2" cx=".5" cy=".4" r=".7"><stop offset="0" stop-color="#bfe0fb"/><stop offset="1" stop-color="#3b7dd8"/></radialGradient>
+  <linearGradient id="gtubo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c9d8e8"/><stop offset=".25" stop-color="#ffffff"/><stop offset=".6" stop-color="#e6eef7"/><stop offset="1" stop-color="#b3c4d6"/></linearGradient>
+  <radialGradient id="gpiedra" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#c7ad8a"/><stop offset=".6" stop-color="#7c654b"/><stop offset="1" stop-color="#4a3a28"/></radialGradient>
+  <linearGradient id="gbat" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a4f57"/><stop offset="1" stop-color="#2a2d33"/></linearGradient>
+  <linearGradient id="glosa" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f1d2a8"/><stop offset="1" stop-color="#d6a96d"/></linearGradient>
+  <linearGradient id="grojo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f08a7e"/><stop offset="1" stop-color="#c0392b"/></linearGradient>
+  <linearGradient id="gverde" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7fcf95"/><stop offset="1" stop-color="#2e7d4f"/></linearGradient>
+  <linearGradient id="gcajab" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbf3e4"/><stop offset="1" stop-color="#e5cfa8"/></linearGradient>
+  <radialGradient id="gplata" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#ffffff"/><stop offset=".5" stop-color="#c9ced4"/><stop offset="1" stop-color="#7d848c"/></radialGradient>
+  <linearGradient id="gfibra" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#555"/><stop offset=".4" stop-color="#bbb"/><stop offset="1" stop-color="#333"/></linearGradient>
+  <radialGradient id="gpiel" cx=".4" cy=".35" r=".75"><stop offset="0" stop-color="#fbe1cd"/><stop offset=".7" stop-color="#e8b48f"/><stop offset="1" stop-color="#b8805a"/></radialGradient>
+  <linearGradient id="gpielc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8b48f"/><stop offset="1" stop-color="#c08560"/></linearGradient>
+  <linearGradient id="gmusc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f0a296"/><stop offset=".5" stop-color="#d0604f"/><stop offset="1" stop-color="#8a2318"/></linearGradient>
+  <linearGradient id="gk3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c3a2ea"/><stop offset="1" stop-color="#5a3290"/></linearGradient>
+  <linearGradient id="gazul" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7fa9e6"/><stop offset="1" stop-color="#2f66b3"/></linearGradient>
+  <linearGradient id="gsol" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e6f2fc"/><stop offset="1" stop-color="#b9d8f3"/></linearGradient>
+  <linearGradient id="gsolZn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eef2f5"/><stop offset="1" stop-color="#c7d1da"/></linearGradient>
+  <linearGradient id="gsolCu" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9cdf0"/><stop offset="1" stop-color="#4f86d6"/></linearGradient>
+  <linearGradient id="gcable" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3b27a"/><stop offset=".5" stop-color="#c96d2b"/><stop offset="1" stop-color="#7d3d10"/></linearGradient>
+  <linearGradient id="goro" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#b8962e"/><stop offset=".45" stop-color="#fbe58a"/><stop offset="1" stop-color="#a8862a"/></linearGradient>
+  <linearGradient id="gplatino" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9aa3ad"/><stop offset=".5" stop-color="#f4f6f8"/><stop offset="1" stop-color="#8a939d"/></linearGradient>
+  <linearGradient id="gzinc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7a828c"/><stop offset=".45" stop-color="#dfe3e8"/><stop offset="1" stop-color="#6a727c"/></linearGradient>
+  <linearGradient id="gcu" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8f4f1d"/><stop offset=".45" stop-color="#f6c79a"/><stop offset="1" stop-color="#7d3d10"/></linearGradient>
+  <radialGradient id="gzn" cx=".35" cy=".3" r=".75"><stop offset="0" stop-color="#eef1f4"/><stop offset=".55" stop-color="#8a939d"/><stop offset="1" stop-color="#4a525c"/></radialGradient>
+  <radialGradient id="gbombilla" cx=".4" cy=".35" r=".7"><stop offset="0" stop-color="#fffbe0"/><stop offset=".6" stop-color="#ffe680"/><stop offset="1" stop-color="#e9b544"/></radialGradient>
+  <radialGradient id="gbola" cx=".35" cy=".3" r=".75"><stop offset="0" stop-color="#fff3e0"/><stop offset=".6" stop-color="#f0b46a"/><stop offset="1" stop-color="#b8742c"/></radialGradient>
+  <radialGradient id="gcel" cx=".4" cy=".35" r=".75"><stop offset="0" stop-color="#fffaf0"/><stop offset=".7" stop-color="#f6e2c4"/><stop offset="1" stop-color="#ddb887"/></radialGradient>
+  <linearGradient id="gvidrio" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#dfe9f2" stop-opacity=".9"/><stop offset=".3" stop-color="#ffffff" stop-opacity=".5"/><stop offset="1" stop-color="#c6d4e2" stop-opacity=".9"/></linearGradient>
+  <linearGradient id="gplast" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4f4f4"/><stop offset="1" stop-color="#c9c9c9"/></linearGradient>
+  <linearGradient id="ggel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e2f1fd"/><stop offset="1" stop-color="#a9cdf0"/></linearGradient>
+  <linearGradient id="gnorte" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e2604f"/><stop offset=".5" stop-color="#f08a7e"/><stop offset="1" stop-color="#9c2a1c"/></linearGradient>
+  <linearGradient id="gsur" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4f86d6"/><stop offset=".5" stop-color="#7fa9e6"/><stop offset="1" stop-color="#1d4a8c"/></linearGradient>
+  <linearGradient id="gimanbase" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a8f96"/><stop offset="1" stop-color="#4a4f57"/></linearGradient>
+  <linearGradient id="gcrt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dfe9f2"/><stop offset=".35" stop-color="#ffffff"/><stop offset="1" stop-color="#b8c8d8"/></linearGradient>
+  <radialGradient id="gpantalla" cx=".5" cy=".5" r=".6"><stop offset="0" stop-color="#2c5a3c"/><stop offset="1" stop-color="#12261b"/></radialGradient>
+  <!-- bicapa lipídica: se rellena un rectángulo de 76 de alto -->
+  <pattern id="bicapa" patternUnits="userSpaceOnUse" width="14" height="76">
+    <path d="M5,13 q-2,6 0,11 q2,6 0,12 M9,13 q2,6 0,11 q-2,6 0,12" stroke="#c9a77a" stroke-width="1.6" fill="none"/>
+    <path d="M5,63 q-2,-6 0,-11 q2,-6 0,-12 M9,63 q2,-6 0,-11 q-2,-6 0,-12" stroke="#c9a77a" stroke-width="1.6" fill="none"/>
+    <circle cx="7" cy="7" r="6" fill="url(#ghead)"/>
+    <circle cx="7" cy="69" r="6" fill="url(#ghead)"/>
+  </pattern>
+</defs>
+</svg>
+
+<h1>TEMA 3 : INSTRUMENTACIÓN</h1>
+<hr class="regla">
+
+<div class="caja">
+<div class="tit">Cómo están hechos estos apuntes</div>
+<p>Es el contenido de tus apuntes del tema 3 y de la parte del tema 3 de tu resumen (amplificadores, registro y osciloscopio), explicado desde cero y con un dibujo para cada idea. Los dibujos son míos; las diapositivas del profesor aparecen tal cual. Los recuadros azules <b>«Para entenderlo desde cero»</b> son explicaciones añadidas que no dio el profesor.</p>
+</div>
+
+<p>Este es el tema de los <b>aparatos</b>. Hay poco razonamiento y mucho vocabulario, así que es muy de test: las preguntas son concretas. Todo el tema responde a una sola pregunta: <b>¿cómo se coge un voltaje de unos pocos milivoltios que hay dentro de una célula y se consigue verlo en una pantalla?</b> La respuesta es una cadena de aparatos, cada uno con su trabajo:</p>
+
+<figure>
+<svg viewBox="0 0 600 175" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<g id="caja3"><polygon points="0,0 88,0 100,-12 12,-12" fill="#f1e3cc"/><polygon points="88,0 100,-12 100,58 88,70" fill="#b98a55"/><rect x="0" y="0" width="88" height="70" rx="3" fill="url(#gcajab)"/></g>
+</defs>
+<use href="#caja3" x="5" y="45" filter="url(#sh)"/><use href="#caja3" x="125" y="45" filter="url(#sh)"/><use href="#caja3" x="245" y="45" filter="url(#sh)"/><use href="#caja3" x="365" y="45" filter="url(#sh)"/><use href="#caja3" x="485" y="45" filter="url(#sh)"/>
+<g stroke="#9b7b55" stroke-width="2" marker-end="url(#ak)"><line x1="104" y1="80" x2="122" y2="80"/><line x1="224" y1="80" x2="242" y2="80"/><line x1="344" y1="80" x2="362" y2="80"/><line x1="464" y1="80" x2="482" y2="80"/></g>
+<!-- iconos -->
+<circle cx="49" cy="72" r="13" fill="url(#gplata)" stroke="#666"/><circle cx="49" cy="72" r="6" fill="#cfcfcf"/>
+<path d="M147,85 l15,-25 l15,25 z" fill="#fff" stroke="#2f66b3" stroke-width="1.5"/><text x="162" y="81" text-anchor="middle" font-size="11" font-weight="700" fill="#2f66b3">A</text>
+<path d="M262,75 q6,-14 12,0 q6,14 12,0 q6,-14 12,0 q6,14 12,0 q6,-14 12,0" fill="none" stroke="#c0392b" stroke-width="1.5" opacity=".5"/><path d="M262,75 q12,-12 24,0 q12,12 24,0 q8,-8 16,0" fill="none" stroke="#2e7d4f" stroke-width="2"/>
+<g fill="#5a3290" font-size="10" font-weight="700" font-family="DejaVu Sans Mono, monospace"><text x="380" y="70">0101</text><text x="380" y="84">1100</text></g>
+<rect x="500" y="57" width="56" height="34" rx="3" fill="#20302a" stroke="#555"/><path d="M504,78 l8,0 l4,-12 l5,22 l4,-10 l8,0 l4,-4 l4,4 l10,0" fill="none" stroke="#7fe08f" stroke-width="1.5"/>
+<g font-size="12" font-weight="700" text-anchor="middle">
+<text x="49" y="32">Electrodo</text><text x="169" y="32">Amplificador</text><text x="289" y="32">Filtro</text><text x="409" y="32">Conversor A/D</text><text x="529" y="32">Registro</text></g>
+<g font-size="11" text-anchor="middle" fill="#555">
+<text x="49" y="138">capta la señal</text><text x="49" y="152">(iones → e⁻)</text>
+<text x="169" y="138">la hace</text><text x="169" y="152">más grande</text>
+<text x="289" y="138">quita el ruido</text>
+<text x="409" y="138">la pasa</text><text x="409" y="152">a números</text>
+<text x="529" y="138">la muestra</text><text x="529" y="152">y se analiza</text></g>
+</svg>
+<figcaption>La cadena de medida. La pregunta típica es ordenar las etapas o decir qué hace cada una.</figcaption>
+</figure>
+
+<!-- ======================================================= -->
+<h2>1.RESUMEN DE LAS TÉCNICAS ELECTROFISIOLÓGICAS</h2>
+<p>Siempre estamos midiendo lo mismo: <b>voltaje</b> o <b>intensidad de corriente</b>. Lo que cambia de una técnica a otra es <b>a qué nivel</b> medimos (una célula, un tejido, un órgano entero…) y <b>cómo de invasiva</b> es la técnica. La historia empieza con Galvani y sus ranas: vio que una pata de rana se contraía al tocarla con metales, y de ahí nació la idea de que los seres vivos funcionan con electricidad (es la diapositiva con la que el profesor abre el tema).</p>
+
+<figure>
+<svg viewBox="0 0 600 300" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#sh)"><rect x="5" y="5" width="292" height="140" rx="10" fill="#fdf9f3"/><rect x="303" y="5" width="292" height="140" rx="10" fill="#fdf9f3"/><rect x="5" y="155" width="292" height="140" rx="10" fill="#fdf9f3"/><rect x="303" y="155" width="292" height="140" rx="10" fill="#fdf9f3"/></g>
+<text x="151" y="26" text-anchor="middle" font-size="13" font-weight="700">1. Voltaje (microelectrodo)</text>
+<text x="449" y="26" text-anchor="middle" font-size="13" font-weight="700">2. Corrientes (patch clamp)</text>
+<text x="151" y="176" text-anchor="middle" font-size="13" font-weight="700">3. Amperometría</text>
+<text x="449" y="176" text-anchor="middle" font-size="13" font-weight="700">4. Potencial de manifestación</text>
+<!-- 1 -->
+<ellipse cx="100" cy="128" rx="55" ry="6" fill="#000" opacity=".12"/>
+<circle cx="100" cy="92" r="38" fill="url(#gcel)" stroke="#b58c5a" stroke-width="1.5"/>
+<circle cx="88" cy="82" r="11" fill="#d9b5e6" opacity=".7"/>
+<path d="M160,40 L108,92" stroke="#7d93ad" stroke-width="5" stroke-linecap="round"/><path d="M160,40 L108,92" stroke="#e8f0f8" stroke-width="2" stroke-linecap="round"/>
+<g filter="url(#sh)"><rect x="190" y="50" width="90" height="50" rx="6" fill="#3a3f47"/></g>
+<rect x="198" y="58" width="74" height="24" rx="3" fill="#bfe3c4"/><text x="235" y="76" text-anchor="middle" font-size="14" font-weight="700" fill="#1b4d2a" font-family="DejaVu Sans Mono, monospace">−65 mV</text>
+<path d="M160,40 C175,38 185,55 190,65" fill="none" stroke="#222" stroke-width="1.3"/>
+<text x="235" y="122" text-anchor="middle" font-size="11">punta dentro de la célula:</text>
+<text x="235" y="136" text-anchor="middle" font-size="11">mide V dentro − fuera</text>
+<!-- 2 patch -->
+<ellipse cx="400" cy="128" rx="55" ry="6" fill="#000" opacity=".12"/>
+<circle cx="400" cy="95" r="36" fill="url(#gcel)" stroke="#b58c5a" stroke-width="1.5"/>
+<path d="M520,45 L436,88 L432,97 L444,96 L526,58 Z" fill="#e8f0f8" stroke="#7d93ad" stroke-width="1.5"/>
+<path d="M434,91 L440,97" stroke="#c0392b" stroke-width="3"/>
+<line x1="500" y1="72" x2="455" y2="92" stroke="#2f66b3" stroke-width="1.8" marker-end="url(#ab)"/>
+<text x="462" y="104" font-size="11">pipeta: succiona y</text>
+<text x="462" y="117" font-size="11">abre un trozo de</text>
+<text x="462" y="130" font-size="11">membrana →</text>
+<text x="462" y="143" font-size="11" fill="#c0392b" font-weight="700">circuito cerrado</text>
+<!-- 3 amperometría -->
+<ellipse cx="90" cy="280" rx="55" ry="6" fill="#000" opacity=".12"/>
+<circle cx="90" cy="242" r="36" fill="url(#gcel)" stroke="#b58c5a" stroke-width="1.5"/>
+<circle cx="112" cy="230" r="7" fill="url(#gbola)"/><circle cx="118" cy="252" r="7" fill="url(#gbola)"/>
+<g><circle cx="140" cy="232" r="3" fill="#e08a2c"/><circle cx="148" cy="242" r="3" fill="#e08a2c"/><circle cx="142" cy="252" r="3" fill="#e08a2c"/><circle cx="152" cy="230" r="3" fill="#e08a2c"/></g>
+<rect x="160" y="236" width="110" height="10" rx="5" fill="url(#gfibra)" stroke="#333" stroke-width=".8"/>
+<text x="200" y="222" font-size="11">detector FUERA</text>
+<text x="200" y="270" font-size="11">capta lo que se libera</text>
+<text x="200" y="284" font-size="11">(menos detalle)</text>
+<!-- 4 manifestación -->
+<ellipse cx="400" cy="283" rx="48" ry="6" fill="#000" opacity=".12"/>
+<ellipse cx="400" cy="238" rx="44" ry="48" fill="url(#gpiel)" stroke="#b07a55"/>
+<ellipse cx="385" cy="215" rx="14" ry="9" fill="#fff" opacity=".35"/>
+<g><circle cx="372" cy="198" r="5" fill="url(#gplata)" stroke="#555"/><circle cx="400" cy="191" r="5" fill="url(#gplata)" stroke="#555"/><circle cx="428" cy="198" r="5" fill="url(#gplata)" stroke="#555"/><circle cx="440" cy="220" r="5" fill="url(#gplata)" stroke="#555"/></g>
+<text x="460" y="210" font-size="11">lejos, desde fuera:</text>
+<text x="460" y="224" font-size="11">suma de muchísimas</text>
+<text x="460" y="238" font-size="11">células (EEG, ECG)</text>
+<text x="460" y="260" font-size="11" fill="#2e7d4f" font-weight="700">poco invasivo,</text>
+<text x="460" y="274" font-size="11" fill="#2e7d4f" font-weight="700">poco detalle</text>
+</svg>
+<figcaption>Las cuatro formas de medir, de más detalle (arriba a la izquierda) a menos detalle pero menos invasiva (abajo a la derecha).</figcaption>
+</figure>
+
+<h3>Medida del voltaje (potencial de membrana)</h3>
+<p>Con un <b>microelectrodo</b> (una pipeta de vidrio finísima) que se pincha dentro de la célula se mide la diferencia de potencial entre el interior y el exterior. Varía de unas células a otras, entre −65 y −95 mV, y hace falta un sistema de amplificación especial.</p>
+
+<h3>Medida de corrientes de membrana</h3>
+<p>Para medir <b>corrientes</b> no basta con pinchar: hace falta un <b>circuito cerrado</b>, es decir, que las cargas fluyan de verdad a través de la célula para poder recogerlas. Para ello se usa el <b>patch clamp</b>: se coge la célula con una pipeta de vidrio, se succiona y se rompe un trozo pequeño de membrana que queda dentro de la pipeta. Así se crea un camino que comunica el interior de la célula con el aparato de medida, el circuito queda cerrado y ya no solo se mide el voltaje, sino también las corrientes que atraviesan la membrana. Lo veréis en detalle en el tema 11.</p>
+
+<h3>Amperometría</h3>
+<p>El detector de corriente se coloca <b>fuera</b> de la célula (menos detalle). Cuando ocurre un evento, como la liberación de vesículas sinápticas, se produce un flujo de corriente por fuera de la célula y el dispositivo lo detecta.</p>
+
+<h3>Medida del potencial de manifestación</h3>
+<p>Se mide a <b>bastante distancia</b> del origen de la señal, y lo que se recoge es el resultado eléctrico de muchísimas células que disparan a la vez. La información es mucho menos detallada, pero la técnica es mucho menos invasiva (el EEG o el ECG se hacen con electrodos pegados a la piel).</p>
+
+<figure><img src="img/diap05.png" style="max-width:62%"></figure>
+
+<!-- ======================================================= -->
+<h2>2.PROCESO DE MEDIDA DE LOS POTENCIALES BIOLÓGICOS</h2>
+<p>Sea cual sea la técnica, lo que se recoge son señales de voltaje o de intensidad. Hay dos grandes grupos, según si se puede o no asociar el potencial recogido a una función directa:</p>
+
+<h3>Potenciales biológicos funcionales</h3>
+<p>Son los potenciales que son <b>la causa</b> de una función: sus responsables directos. Por ejemplo, el potencial sináptico, que transmite el impulso nervioso; o el potencial de acción de una neurona motora, que sabes que lleva a la contracción de un músculo.</p>
+
+<h3>Potenciales de manifestación</h3>
+<p>Aquí la medida es <b>indirecta</b>: no ves la causa, ves el <b>efecto</b> de una función que ya está ocurriendo. Por ejemplo, el ECG no hace latir al corazón, solo delata que está latiendo. O el EEG: muchas neuronas disparan de forma sincronizada y se detecta la suma de toda esa actividad, no la de una neurona concreta.</p>
+
+<figure>
+<svg viewBox="0 0 600 205" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#sh)"><rect x="5" y="5" width="292" height="195" rx="10" fill="#fdf9f3"/><rect x="303" y="5" width="292" height="195" rx="10" fill="#fdf9f3"/></g>
+<text x="151" y="28" text-anchor="middle" font-size="14" font-weight="700" fill="#c0392b">FUNCIONAL = la CAUSA</text>
+<text x="449" y="28" text-anchor="middle" font-size="14" font-weight="700" fill="#2f66b3">MANIFESTACIÓN = la CONSECUENCIA</text>
+<!-- neurona a músculo -->
+<circle cx="50" cy="95" r="22" fill="url(#gk)"/>
+<path d="M72,95 H170" stroke="#9a6bd0" stroke-width="6" stroke-linecap="round"/>
+<path d="M85,85 l5,-8 l4,16 l4,-14 l4,6 h40" fill="none" stroke="#c0392b" stroke-width="1.8"/>
+<line x1="120" y1="112" x2="160" y2="112" stroke="#c0392b" stroke-width="1.8" marker-end="url(#ar)"/>
+<rect x="175" y="70" width="105" height="50" rx="25" fill="url(#gmusc)" stroke="#8a2318"/>
+<g stroke="#8a2318" stroke-width="1" opacity=".5"><line x1="195" y1="72" x2="195" y2="118"/><line x1="215" y1="71" x2="215" y2="119"/><line x1="235" y1="71" x2="235" y2="119"/><line x1="255" y1="72" x2="255" y2="118"/></g>
+<text x="50" y="135" text-anchor="middle" font-size="11">neurona motora</text>
+<text x="228" y="140" text-anchor="middle" font-size="11">músculo: se contrae</text>
+<text x="151" y="172" text-anchor="middle" font-size="12">el potencial PROVOCA la función</text>
+<text x="151" y="188" text-anchor="middle" font-size="11" fill="#555">(ej.: potencial sináptico)</text>
+<!-- muchas neuronas a electrodo -->
+<g><circle cx="345" cy="130" r="9" fill="url(#gk)"/><circle cx="370" cy="140" r="9" fill="url(#gk)"/><circle cx="395" cy="128" r="9" fill="url(#gk)"/><circle cx="420" cy="142" r="9" fill="url(#gk)"/><circle cx="445" cy="130" r="9" fill="url(#gk)"/><circle cx="470" cy="140" r="9" fill="url(#gk)"/><circle cx="357" cy="110" r="9" fill="url(#gk)"/><circle cx="382" cy="114" r="9" fill="url(#gk)"/><circle cx="433" cy="112" r="9" fill="url(#gk)"/><circle cx="458" cy="114" r="9" fill="url(#gk)"/></g>
+<g stroke="#c0392b" stroke-width="1.5" marker-end="url(#ar)"><line x1="380" y1="100" x2="395" y2="70"/><line x1="410" y1="100" x2="408" y2="70"/><line x1="440" y1="100" x2="420" y2="70"/></g>
+<ellipse cx="410" cy="60" rx="22" ry="7" fill="url(#gplata)" stroke="#555"/>
+<path d="M432,58 C470,50 490,60 510,60" fill="none" stroke="#222" stroke-width="1.3"/>
+<rect x="510" y="45" width="70" height="35" rx="4" fill="#20302a"/><path d="M514,64 l6,0 l3,-8 l4,14 l3,-10 l5,4 l6,-6 l5,8 l5,-4 l8,0" fill="none" stroke="#7fe08f" stroke-width="1.4"/>
+<text x="449" y="172" text-anchor="middle" font-size="12">el registro DELATA la función</text>
+<text x="449" y="188" text-anchor="middle" font-size="11" fill="#555">(ej.: ECG, EEG: suma de muchas células)</text>
+</svg>
+<figcaption>Truco para el test: el funcional <b>hace</b>; el de manifestación <b>cuenta</b>.</figcaption>
+</figure>
+
+<h3>Señales bioeléctricas típicas</h3>
+<p>En el trazado de un EEG, cada línea es la diferencia de voltaje entre dos electrodos. Por ejemplo, la línea F4-P4 (frontal 4 y parietal 4) dice cómo cambia el voltaje entre esos dos puntos, y es la señal de un gran grupo de neuronas sincronizadas.</p>
+
+<figure><img src="img/diap07.png" style="max-width:72%"></figure>
+
+<p>De estas señales lo que más interesa es su <b>amplitud</b>. En un <b>ECG</b> (corazón) la amplitud entre electrodos es del orden de <b>1 mV</b>, mientras que en un <b>EEG</b> (cerebro) es del orden de <b>50 μV</b>, veinte veces más pequeña. <span class="pend">(En tus apuntes ponía «ECG» las dos veces; la segunda es EEG.)</span></p>
+
+<figure>
+<svg viewBox="0 0 600 240" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#sh)"><rect x="5" y="5" width="590" height="230" rx="10" fill="#fff"/></g>
+<text x="300" y="28" text-anchor="middle" font-size="13" font-weight="700">Amplitud típica de cada señal (tabla de la diapositiva 7)</text>
+<line x1="70" y1="190" x2="560" y2="190" stroke="#222" stroke-width="1.5"/>
+<!-- escala: 1 mV = 130 px de alto -->
+<g filter="url(#sh)">
+<rect x="100" y="60" width="60" height="130" fill="url(#grojo)"/><polygon points="100,60 160,60 170,52 110,52" fill="#f3a79c"/><polygon points="160,60 170,52 170,182 160,190" fill="#8a2318"/>
+<rect x="215" y="183.5" width="60" height="6.5" fill="url(#gk3)"/><polygon points="215,183.5 275,183.5 285,175.5 225,175.5" fill="#d8c3f2"/><polygon points="275,183.5 285,175.5 285,182 275,190" fill="#4b2a7a"/>
+<rect x="330" y="177" width="60" height="13" fill="url(#gverde)"/><polygon points="330,177 390,177 400,169 340,169" fill="#a7d8b4"/><polygon points="390,177 400,169 400,182 390,190" fill="#1f5a35"/>
+<rect x="445" y="125" width="60" height="65" fill="url(#gazul)"/><polygon points="445,125 505,125 515,117 455,117" fill="#b5cff3"/><polygon points="505,125 515,117 515,182 505,190" fill="#24508c"/>
+</g>
+<g font-size="13" font-weight="700" text-anchor="middle">
+<text x="135" y="45" fill="#c0392b">1 mV</text><text x="250" y="165" fill="#5a3290">50 μV</text><text x="365" y="160" fill="#2e7d4f">100 μV</text><text x="480" y="110" fill="#2f66b3">0,5 mV</text></g>
+<g font-size="12" text-anchor="middle">
+<text x="135" y="208" font-weight="700">ECG</text><text x="135" y="222">corazón</text>
+<text x="250" y="208" font-weight="700">EEG</text><text x="250" y="222">cerebro</text>
+<text x="365" y="208" font-weight="700">EMG (piel)</text><text x="365" y="222">músculo</text>
+<text x="480" y="208" font-weight="700">EOG</text><text x="480" y="222">ojo (párpado)</text></g>
+</svg>
+<figcaption>Dibujadas a la misma escala. El EEG es la más pequeña: por eso es la que necesita mejor amplificador.</figcaption>
+</figure>
+
+<p>Esto significa que cuanto más baja es la amplitud, <b>más difícil es detectar la señal</b>, así que para registrar un EEG el amplificador tiene que ser muy bueno. Y cuando varias señales se mezclan, se superponen, y las de mayor amplitud dominan y tapan a las demás.</p>
+
+<div class="caja">
+<div class="tit">Las siglas, que las pregunta</div>
+<p><b>ECG</b> = electrocardiograma (corazón) · <b>EEG</b> = electroencefalograma (cerebro) · <b>EMG</b> = electromiograma (músculo) · <b>EOG</b> = electrooculograma (ojo).</p>
+</div>
+
+<figure><img src="img/diap08.png" style="max-width:55%"></figure>
+
+<!-- ======================================================= -->
+<h2>3.AMPLIFICADORES</h2>
+<p>La señal biológica es <b>débil</b> y viene con mucho <b>ruido</b> (interferencias de la red eléctrica, de otros músculos, del movimiento…). Es demasiado pequeña para hacer funcionar ningún sistema de procesado, así que hace falta un <b>amplificador</b> que la haga más grande. Lo ideal es que aumente la señal <b>sin aumentar el ruido</b>, de forma que la <b>relación señal-ruido</b> suba.</p>
+<p>Un amplificador recibe una tensión de entrada e<sub>i</sub> y proporciona una tensión de salida e<sub>o</sub> más grande. El factor de proporcionalidad A es la <b>ganancia</b>: cuántas veces se amplía la señal.</p>
+<div class="formula">e<sub>o</sub> = A · e<sub>i</sub> &nbsp;&nbsp;&nbsp;&nbsp; A = e<sub>o</sub> / e<sub>i</sub></div>
+
+<figure>
+<svg viewBox="0 0 600 190" xmlns="http://www.w3.org/2000/svg">
+<path d="M20,95 q10,-12 20,0 q10,12 20,0 q10,-12 20,0 q10,12 20,0 q10,-12 20,0" fill="none" stroke="#2e7d4f" stroke-width="2"/>
+<text x="70" y="70" text-anchor="middle" font-size="15" font-weight="700">e<tspan baseline-shift="sub" font-size="10">i</tspan></text>
+<text x="70" y="130" text-anchor="middle" font-size="11">señal pequeña</text>
+<line x1="125" y1="95" x2="200" y2="95" stroke="#222" stroke-width="1.8" marker-end="url(#ak)"/>
+<g filter="url(#sh)">
+<polygon points="205,45 345,45 365,28 225,28" fill="#cfe0f3"/><polygon points="345,45 365,28 365,128 345,145" fill="#3a6cae"/><rect x="205" y="45" width="140" height="100" rx="4" fill="url(#gazul)"/>
+</g>
+<text x="275" y="105" text-anchor="middle" font-size="34" font-weight="700" fill="#fff">A</text>
+<text x="275" y="170" text-anchor="middle" font-size="12">amplificador (ganancia A)</text>
+<line x1="370" y1="95" x2="420" y2="95" stroke="#222" stroke-width="1.8" marker-end="url(#ak)"/>
+<path d="M425,95 q15,-70 30,0 q15,70 30,0 q15,-70 30,0 q15,70 30,0 q15,-70 30,0" fill="none" stroke="#2e7d4f" stroke-width="2.2"/>
+<text x="505" y="15" text-anchor="middle" font-size="15" font-weight="700">e<tspan baseline-shift="sub" font-size="10">o</tspan> = A · e<tspan baseline-shift="sub" font-size="10">i</tspan></text>
+<text x="505" y="183" text-anchor="middle" font-size="11">la misma señal, más grande</text>
+</svg>
+</figure>
+
+<h3>La ganancia en decibelios</h3>
+<p>Los amplificadores pueden multiplicar la señal por mil o por un millón, así que en la práctica se usa una <b>escala logarítmica</b> para no trabajar con tantos ceros. Esa escala se mide en <b>decibelios (dB)</b>:</p>
+<div class="formula">A<sub>dB</sub> = 10 · log (P<sub>salida</sub> / P<sub>entrada</sub>) &nbsp;&nbsp;(con potencias)<br>A<sub>dB</sub> = 20 · log |e<sub>o</sub> / e<sub>i</sub>| &nbsp;&nbsp;(con voltajes, la de la diapositiva)</div>
+<p class="pend">(Por qué hay un 10 y un 20: la potencia es proporcional al voltaje al cuadrado, y el cuadrado dentro del logaritmo sale como un 2 delante. Esta aclaración es mía.)</p>
+
+<div class="cero">
+<div class="tit">Para entenderlo desde cero: el logaritmo decimal (log)</div>
+<p>El <b>log</b> dice «cuántos ceros tiene» un número: log 10 = 1, log 100 = 2, log 1000 = 3, log 1 = 0. Por eso la escala logarítmica comprime: multiplicar por 10 solo suma 1 al logaritmo. Y log 2 ≈ 0,301 (doblar es sumar 0,3).</p>
+</div>
+
+<div class="prob">
+<div class="tit">Ejercicio de las diapositivas · Ganancia en dB</div>
+<p>Calcular la ganancia (en dB) de un amplificador que da 40 W cuando la entrada era de 20 W. ¿Y si fuera de 20 W a 2000 W?</p>
+<div class="formula">A = 10 · log (40 / 20) = 10 · log 2 = 10 · 0,301 = <b>3,01 dB</b><br>A = 10 · log (2000 / 20) = 10 · log 100 = 10 · 2 = <b>20 dB</b></div>
+<figure>
+<svg viewBox="0 0 560 180" xmlns="http://www.w3.org/2000/svg">
+<line x1="30" y1="150" x2="530" y2="150" stroke="#222"/>
+<g filter="url(#sh)">
+<rect x="60" y="140" width="40" height="10" fill="url(#gazul)"/><polygon points="60,140 100,140 108,134 68,134" fill="#b5cff3"/><polygon points="100,140 108,134 108,144 100,150" fill="#24508c"/>
+<rect x="120" y="130" width="40" height="20" fill="url(#gverde)"/><polygon points="120,130 160,130 168,124 128,124" fill="#a7d8b4"/><polygon points="160,130 168,124 168,144 160,150" fill="#1f5a35"/>
+<rect x="290" y="145" width="40" height="5" fill="url(#gazul)"/><polygon points="290,145 330,145 338,139 298,139" fill="#b5cff3"/><polygon points="330,145 338,139 338,144 330,150" fill="#24508c"/>
+<rect x="350" y="30" width="40" height="120" fill="url(#grojo)"/><polygon points="350,30 390,30 398,24 358,24" fill="#f3a79c"/><polygon points="390,30 398,24 398,144 390,150" fill="#8a2318"/>
+</g>
+<g font-size="11" text-anchor="middle"><text x="80" y="166">20 W</text><text x="140" y="166">40 W</text><text x="310" y="166">20 W</text><text x="370" y="166">2000 W</text></g>
+<text x="115" y="100" text-anchor="middle" font-size="13" font-weight="700" fill="#2e7d4f">×2 → 3 dB</text>
+<text x="470" y="80" text-anchor="middle" font-size="13" font-weight="700" fill="#c0392b">×100 → 20 dB</text>
+<text x="470" y="100" text-anchor="middle" font-size="11">cien veces más potencia</text>
+<text x="470" y="114" text-anchor="middle" font-size="11">solo sube 20 dB</text>
+</svg>
+</figure>
+<p>La gracia de los decibelios es esa: multiplicar la potencia por 100 solo sube 20 dB. Por eso se usan: las señales biológicas van de los microvoltios a los milivoltios, y en escala lineal no cabrían en la misma gráfica.</p>
+</div>
+
+<!-- ======================================================= -->
+<h2>4.ELECTRODOS</h2>
+<p>Para registrar actividad eléctrica hacen falta electrodos. ¿Por qué? Porque nuestro cuerpo <b>no es un cable</b>: no puedes empalmar directamente tu organismo (una disolución con iones) a un ordenador. Hace falta algo en medio que traduzca el movimiento de los iones en corriente eléctrica. Ese «algo en medio» es el <b>electrodo</b>: la <b>interfaz</b> entre el sistema que quieres medir y el aparato con el que mides.</p>
+<p>La clave es que hay <b>dos mundos</b> distintos:</p>
+<ul>
+<li><b>El organismo</b> es, al final, una disolución con iones que se mueven libremente. Ahí lo que se desplaza son <b>iones</b> (corriente iónica).</li>
+<li><b>La parte eléctrica</b> (el electrodo, los cables, el ordenador) funciona con <b>electrones</b>. Lo que mide tu ordenador son electrones moviéndose.</li>
+</ul>
+<p>Hay que traducir una señal hecha de iones a una señal hecha de electrones, y eso lo hace el electrodo actuando como <b>transductor</b>: un dispositivo que transforma un tipo de señal en otro. En este caso, transforma la corriente iónica en corriente de electrones.</p>
+
+<figure>
+<svg viewBox="0 0 600 200" xmlns="http://www.w3.org/2000/svg">
+<!-- mundo iones -->
+<rect x="10" y="30" width="230" height="140" rx="10" fill="url(#gsol)" stroke="#7fb3e6" filter="url(#sh)"/>
+<text x="125" y="22" text-anchor="middle" font-size="13" font-weight="700" fill="#2f66b3">ORGANISMO: se mueven IONES</text>
+<g font-size="9" font-weight="700" fill="#fff" text-anchor="middle">
+<circle cx="45" cy="70" r="10" fill="url(#gna)"/><text x="45" y="73">Na⁺</text>
+<circle cx="95" cy="110" r="10" fill="url(#gcl)"/><text x="95" y="113">Cl⁻</text>
+<circle cx="150" cy="65" r="10" fill="url(#gk)"/><text x="150" y="68">K⁺</text>
+<circle cx="60" cy="140" r="10" fill="url(#gcl)"/><text x="60" y="143">Cl⁻</text>
+<circle cx="190" cy="125" r="10" fill="url(#gna)"/><text x="190" y="128">Na⁺</text>
+<circle cx="130" cy="150" r="10" fill="url(#gk)"/><text x="130" y="153">K⁺</text>
+</g>
+<!-- electrodo -->
+<g filter="url(#sh)">
+<polygon points="240,40 280,40 292,30 252,30" fill="#e6e6e6"/><polygon points="280,40 292,30 292,150 280,160" fill="#8a8f96"/><rect x="240" y="40" width="40" height="120" fill="url(#gplata)"/>
+</g>
+<text x="260" y="185" text-anchor="middle" font-size="12" font-weight="700">ELECTRODO</text>
+<text x="260" y="198" text-anchor="middle" font-size="11">(transductor)</text>
+<!-- cable -->
+<path d="M292,95 H420" stroke="url(#gcable)" stroke-width="8" stroke-linecap="round"/>
+<g><circle cx="320" cy="95" r="4" fill="url(#gneg)"/><circle cx="350" cy="95" r="4" fill="url(#gneg)"/><circle cx="380" cy="95" r="4" fill="url(#gneg)"/><circle cx="410" cy="95" r="4" fill="url(#gneg)"/></g>
+<text x="356" y="80" text-anchor="middle" font-size="11" font-weight="700" fill="#2f66b3">electrones (e⁻)</text>
+<!-- ordenador -->
+<g filter="url(#sh)">
+<polygon points="430,45 570,45 580,37 440,37" fill="#6a7079"/><polygon points="570,45 580,37 580,137 570,145" fill="#24272c"/><rect x="430" y="45" width="140" height="100" rx="6" fill="#3a3f47"/>
+</g>
+<rect x="440" y="55" width="120" height="70" rx="3" fill="#20302a"/>
+<path d="M445,95 l15,0 l5,-18 l7,34 l6,-24 l6,8 l15,0 l5,-6 l5,6 l26,0" fill="none" stroke="#7fe08f" stroke-width="1.6"/>
+<rect x="485" y="145" width="30" height="14" fill="#555"/><rect x="465" y="159" width="70" height="6" rx="2" fill="#3a3f47"/>
+<text x="500" y="22" text-anchor="middle" font-size="13" font-weight="700">APARATO: mide e⁻</text>
+</svg>
+<figcaption>El electrodo es la frontera entre los dos mundos: a un lado se mueven iones, al otro electrones.</figcaption>
+</figure>
+
+<h3>Electrodos perfectamente polarizables</h3>
+<p>En estos, la carga <b>no cruza</b> la interfase: los electrones no pasan de la disolución al electrodo y de ahí al aparato. Se llaman así porque se comportan como un <b>condensador</b>. Y aquí está la parte bonita: no hace falta que la carga lo atraviese para poder detectar que hay corriente. Recuerda el condensador del tema 2: la corriente «pasa» aunque no lo cruce físicamente, porque al cargarse el condensador el circuito se cierra; y cómo se carga nos informa del flujo de corriente. Se usan metales que no se oxidan: el <b>platino</b> y el <b>oro</b>.</p>
+
+<h3>Electrodos perfectamente no polarizables</h3>
+<p>Aquí es al revés: la carga <b>sí pasa</b>. Hay paso de carga a través de la interfase, y para eso tiene que haber una reacción de <b>oxidación-reducción</b> en el electrodo, exactamente igual que en las pilas. Este electrodo ya no se comporta como un condensador, sino como una <b>resistencia</b>. Además, <b>no genera sobrepotenciales</b>. El más usado con diferencia es el de <b>plata / cloruro de plata (Ag/AgCl)</b>, porque la plata se puede oxidar y reducir con el cloruro de plata y eso permite que pasen los electrones. Es un buen electrodo no polarizable y es el que se usa en electrofisiología y cardiología.</p>
+
+<figure>
+<svg viewBox="0 0 600 245" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#sh)"><rect x="5" y="5" width="292" height="235" rx="10" fill="#fdf9f3"/><rect x="303" y="5" width="292" height="235" rx="10" fill="#fdf9f3"/></g>
+<text x="151" y="28" text-anchor="middle" font-size="13" font-weight="700">POLARIZABLE (Pt, Au)</text>
+<text x="449" y="28" text-anchor="middle" font-size="13" font-weight="700">NO POLARIZABLE (Ag/AgCl)</text>
+<!-- polarizable -->
+<rect x="25" y="45" width="120" height="140" fill="url(#gsol)"/>
+<g filter="url(#sh)"><polygon points="145,45 185,45 195,37 155,37" fill="#fff3c4"/><polygon points="185,45 195,37 195,177 185,185" fill="#a8862a"/><rect x="145" y="45" width="40" height="140" fill="url(#goro)"/></g>
+<g font-size="12" font-weight="700" fill="#fff" text-anchor="middle">
+<circle cx="132" cy="65" r="8" fill="url(#gpos)"/><text x="132" y="69">+</text><circle cx="132" cy="95" r="8" fill="url(#gpos)"/><text x="132" y="99">+</text><circle cx="132" cy="125" r="8" fill="url(#gpos)"/><text x="132" y="129">+</text><circle cx="132" cy="155" r="8" fill="url(#gpos)"/><text x="132" y="159">+</text>
+<circle cx="155" cy="65" r="6" fill="url(#gneg)"/><circle cx="155" cy="95" r="6" fill="url(#gneg)"/><circle cx="155" cy="125" r="6" fill="url(#gneg)"/><circle cx="155" cy="155" r="6" fill="url(#gneg)"/>
+</g>
+<line x1="215" y1="80" x2="215" y2="130" stroke="#222" stroke-width="3"/><line x1="228" y1="80" x2="228" y2="130" stroke="#222" stroke-width="3"/>
+<line x1="200" y1="105" x2="215" y2="105" stroke="#222" stroke-width="1.5"/><line x1="228" y1="105" x2="250" y2="105" stroke="#222" stroke-width="1.5"/>
+<text x="240" y="150" text-anchor="middle" font-size="11" font-weight="700">= condensador</text>
+<text x="151" y="205" text-anchor="middle" font-size="12">las cargas se acumulan a los lados:</text>
+<text x="151" y="221" text-anchor="middle" font-size="12" font-weight="700" fill="#c0392b">NO cruzan la interfase</text>
+<!-- no polarizable -->
+<rect x="323" y="45" width="120" height="140" fill="url(#gsol)"/>
+<g filter="url(#sh)"><polygon points="443,45 483,45 493,37 453,37" fill="#eeeeee"/><polygon points="483,45 493,37 493,177 483,185" fill="#8a8f96"/><rect x="443" y="45" width="40" height="140" fill="url(#gplata)"/></g>
+<rect x="443" y="45" width="7" height="140" fill="#8b7d6b"/>
+<g font-size="9" font-weight="700" fill="#fff" text-anchor="middle"><circle cx="400" cy="80" r="9" fill="url(#gcl)"/><text x="400" y="83">Cl⁻</text><circle cx="390" cy="140" r="9" fill="url(#gcl)"/><text x="390" y="143">Cl⁻</text></g>
+<line x1="412" y1="80" x2="470" y2="80" stroke="#2e7d4f" stroke-width="2" marker-end="url(#ag)"/>
+<line x1="470" y1="140" x2="402" y2="140" stroke="#2e7d4f" stroke-width="2" marker-end="url(#ag)"/>
+<path d="M495,110 H535 l5,-8 l8,16 l8,-16 l8,16 l5,-8 H580" fill="none" stroke="#222" stroke-width="1.6"/>
+<text x="545" y="94" text-anchor="middle" font-size="11" font-weight="700">= resistencia</text>
+<text x="449" y="205" text-anchor="middle" font-size="12">oxidación-reducción en el electrodo:</text>
+<text x="449" y="221" text-anchor="middle" font-size="12" font-weight="700" fill="#2e7d4f">la carga SÍ cruza</text>
+</svg>
+</figure>
+
+<table>
+<tr><th></th><th>Perfectamente POLARIZABLE</th><th>Perfectamente NO polarizable</th></tr>
+<tr><td><b>¿Cruza carga la interfase?</b></td><td>No</td><td>Sí</td></tr>
+<tr><td><b>Se comporta como</b></td><td>Un condensador</td><td>Una resistencia</td></tr>
+<tr><td><b>Sobrepotenciales</b></td><td>Sí los genera</td><td>No los genera</td></tr>
+<tr><td><b>Material típico</b></td><td>Metales nobles: platino, oro (no se oxidan)</td><td>Ag/AgCl</td></tr>
+<tr><td><b>Se usa en</b></td><td>Electrodo estándar de hidrógeno</td><td>Electrofisiología y cardiología</td></tr>
+</table>
+
+<h3>La pila galvánica zinc-cobre</h3>
+<p>Para entender cómo funciona un electrodo no polarizable, el profesor usa la pila de zinc y cobre. Hay dos metales, cada uno metido en una disolución con sus propios iones: el zinc en una disolución con Zn²⁺ y el cobre en una con Cu²⁺. Los dos metales se unen con un cable, y en ese cable se pone una bombilla solo para ver que fluyen las cargas.</p>
+<p>Pero si solo pusieras electrodo–bombilla–electrodo, el circuito estaría <b>abierto</b>, y por un circuito abierto las cargas no se mueven. Por eso se coloca un <b>puente salino</b>: cierra el circuito y mantiene la neutralidad eléctrica de cada lado. Si en un lado empiezan a acumularse iones positivos, el puente deja pasar iones que lo compensan. Y lo hace <b>sin que se mezclen</b> las dos disoluciones.</p>
+
+<figure>
+<svg viewBox="0 0 600 310" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<g id="vaso3">
+<ellipse cx="0" cy="280" rx="85" ry="10" fill="#000" opacity=".12"/>
+<path d="M-75,120 V265 A75,14 0 0 0 75,265 V120" fill="url(#gvidrio)" stroke="#6b7a8c" stroke-width="1.5"/>
+</g>
+</defs>
+<use href="#vaso3" x="130"/><use href="#vaso3" x="470"/>
+<!-- disoluciones -->
+<path d="M56,160 V265 A74,13 0 0 0 204,265 V160 Z" fill="url(#gsolZn)"/><ellipse cx="130" cy="160" rx="74" ry="13" fill="#e9eef3" stroke="#b9c4cf"/>
+<path d="M396,160 V265 A74,13 0 0 0 544,265 V160 Z" fill="url(#gsolCu)"/><ellipse cx="470" cy="160" rx="74" ry="13" fill="#a9cdf0" stroke="#6fa3e0"/>
+<ellipse cx="130" cy="120" rx="75" ry="14" fill="none" stroke="#6b7a8c" stroke-width="1.5"/><ellipse cx="470" cy="120" rx="75" ry="14" fill="none" stroke="#6b7a8c" stroke-width="1.5"/>
+<!-- barras -->
+<g filter="url(#sh)">
+<rect x="112" y="80" width="30" height="160" fill="url(#gzinc)"/><ellipse cx="127" cy="80" rx="15" ry="5" fill="#dfe3e8" stroke="#7a828c"/>
+<rect x="455" y="80" width="30" height="160" fill="url(#gcu)"/><ellipse cx="470" cy="80" rx="15" ry="5" fill="#f6c79a" stroke="#8f4f1d"/>
+</g>
+<text x="127" y="255" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">Zn</text>
+<text x="470" y="255" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">Cu</text>
+<!-- puente salino -->
+<path d="M175,215 V105 Q175,70 210,70 H390 Q425,70 425,105 V215" fill="none" stroke="#c9d6e3" stroke-width="26"/>
+<path d="M175,215 V105 Q175,70 210,70 H390 Q425,70 425,105 V215" fill="none" stroke="#f3ead6" stroke-width="20"/>
+<text x="300" y="66" text-anchor="middle" font-size="12" font-weight="700" fill="#7a5f3f">puente salino</text>
+<!-- cable y bombilla -->
+<path d="M127,75 V30 H270 M330,30 H470 V75" fill="none" stroke="#c96d2b" stroke-width="3"/>
+<circle cx="300" cy="28" r="20" fill="url(#gbombilla)" stroke="#a8862a"/>
+<rect x="290" y="45" width="20" height="10" fill="url(#gmetal)"/>
+<line x1="190" y1="18" x2="240" y2="18" stroke="#2f66b3" stroke-width="2" marker-end="url(#ab)"/>
+<text x="215" y="12" text-anchor="middle" font-size="11" font-weight="700" fill="#2f66b3">e⁻</text>
+<line x1="360" y1="18" x2="410" y2="18" stroke="#2f66b3" stroke-width="2" marker-end="url(#ab)"/>
+<!-- iones -->
+<g font-size="8" font-weight="700" fill="#fff" text-anchor="middle">
+<circle cx="80" cy="200" r="10" fill="url(#gzn)"/><text x="80" y="203">Zn²⁺</text>
+<circle cx="90" cy="240" r="10" fill="url(#gzn)"/><text x="90" y="243">Zn²⁺</text>
+<circle cx="520" cy="190" r="10" fill="url(#gneg)"/><text x="520" y="193">Cu²⁺</text>
+<circle cx="510" cy="235" r="10" fill="url(#gneg)"/><text x="510" y="238">Cu²⁺</text>
+</g>
+<line x1="108" y1="205" x2="94" y2="202" stroke="#555" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="507" y1="196" x2="490" y2="200" stroke="#555" stroke-width="1.5" marker-end="url(#ak)"/>
+<text x="130" y="300" text-anchor="middle" font-size="12" font-weight="700" fill="#555">OXIDACIÓN: Zn → Zn²⁺ + 2e⁻</text>
+<text x="470" y="300" text-anchor="middle" font-size="12" font-weight="700" fill="#2f66b3">REDUCCIÓN: Cu²⁺ + 2e⁻ → Cu</text>
+</svg>
+<figcaption>La pila de zinc y cobre. El zinc se disuelve, los electrones viajan por el cable y el cobre se deposita sobre la barra.</figcaption>
+</figure>
+
+<p>La pila funciona porque los dos metales tienen distinta tendencia a ganar o perder electrones:</p>
+<ul>
+<li><b>El zinc se oxida</b> (pierde electrones): un átomo de la barra se disuelve como ion Zn²⁺ y deja sueltos dos electrones: <b>Zn → Zn²⁺ + 2e⁻</b>. Esos electrones viajan por el cable hacia el otro electrodo.</li>
+<li>Lo que recoge los electrones no es la barra de cobre, sino los <b>iones Cu²⁺</b> de la disolución: <b>Cu²⁺ + 2e⁻ → Cu</b>. El ion captura los dos electrones, queda neutro y se deposita como metal sobre la barra. Por eso el profesor decía que el cobre «se va acumulando»: la barra engorda. Cuando se agotan los Cu²⁺ (o el zinc), la pila se apaga.</li>
+</ul>
+
+<figure><img src="img/diap12.png" style="max-width:55%"></figure>
+
+<h3>El electrodo estándar de hidrógeno</h3>
+<p>El potencial de un solo metal <b>no se puede medir</b>: un potencial siempre es una diferencia entre dos puntos. Por eso se escoge un punto de referencia común, el <b>hidrógeno</b>, y se construye una tabla con el potencial de cada metal respecto a él. El electrodo estándar de hidrógeno funciona igual que la pila anterior, con dos diferencias:</p>
+<ul>
+<li>En un lado se pone el metal y en el otro <b>hidrógeno</b>: se hace burbujear H₂ de forma constante.</li>
+<li>En el lado del hidrógeno se usa un electrodo de <b>platino</b>, perfectamente polarizable, que ni se oxida ni se reduce.</li>
+</ul>
+<p>El principio es el mismo: los iones y las cargas se mueven en una dirección, y el hidrógeno gana o pierde electrones según el otro metal tenga más o menos tendencia que él a reducirse. Ese valor de cada metal frente al hidrógeno es su <b>potencial de semipila</b>, y depende de la temperatura, la presión y la concentración. El electrodo de referencia puede actuar como ánodo o como cátodo.</p>
+
+<figure>
+<svg viewBox="0 0 600 280" xmlns="http://www.w3.org/2000/svg">
+<use href="#vaso3" x="140" y="-15"/><use href="#vaso3" x="460" y="-15"/>
+<path d="M66,150 V250 A74,13 0 0 0 214,250 V150 Z" fill="url(#gsolZn)"/><ellipse cx="140" cy="150" rx="74" ry="13" fill="#e9eef3" stroke="#b9c4cf"/>
+<path d="M386,150 V250 A74,13 0 0 0 534,250 V150 Z" fill="url(#gsol)"/><ellipse cx="460" cy="150" rx="74" ry="13" fill="#d7e9fa" stroke="#7fb3e6"/>
+<ellipse cx="140" cy="105" rx="75" ry="14" fill="none" stroke="#6b7a8c" stroke-width="1.5"/><ellipse cx="460" cy="105" rx="75" ry="14" fill="none" stroke="#6b7a8c" stroke-width="1.5"/>
+<g filter="url(#sh)"><rect x="125" y="70" width="30" height="155" fill="url(#gzinc)"/><ellipse cx="140" cy="70" rx="15" ry="5" fill="#dfe3e8" stroke="#7a828c"/></g>
+<text x="140" y="215" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">metal</text>
+<!-- campana de hidrógeno -->
+<path d="M435,60 V215 Q435,228 448,228 H472 Q485,228 485,215 V60" fill="url(#gvidrio)" stroke="#6b7a8c" stroke-width="1.5"/>
+<rect x="447" y="185" width="26" height="30" fill="url(#gplatino)" stroke="#666"/>
+<line x1="460" y1="40" x2="460" y2="185" stroke="#888" stroke-width="2"/>
+<g fill="#fff" stroke="#7fb3e6"><circle cx="452" cy="170" r="4"/><circle cx="466" cy="160" r="3.5"/><circle cx="455" cy="145" r="4"/><circle cx="468" cy="130" r="3"/><circle cx="450" cy="118" r="3.5"/></g>
+<path d="M485,75 H520" stroke="#7d93ad" stroke-width="6"/>
+<line x1="540" y1="75" x2="492" y2="75" stroke="#2f66b3" stroke-width="1.8" marker-end="url(#ab)"/>
+<text x="545" y="65" font-size="12" font-weight="700" fill="#2f66b3">H₂</text>
+<text x="545" y="80" font-size="11">burbujea</text>
+<text x="545" y="94" font-size="11">siempre</text>
+<line x1="474" y1="200" x2="545" y2="200" stroke="#555" stroke-width="1"/><text x="548" y="204" font-size="11" font-weight="700">platino</text>
+<!-- puente y voltímetro -->
+<path d="M185,200 V110 Q185,80 215,80 H385 Q415,80 415,110 V200" fill="none" stroke="#c9d6e3" stroke-width="22"/>
+<path d="M185,200 V110 Q185,80 215,80 H385 Q415,80 415,110 V200" fill="none" stroke="#f3ead6" stroke-width="16"/>
+<path d="M140,65 V22 H260 M340,22 H460 V40" fill="none" stroke="#c96d2b" stroke-width="2.5"/>
+<g filter="url(#sh)"><rect x="260" y="5" width="80" height="40" rx="6" fill="#3a3f47"/></g>
+<rect x="268" y="12" width="64" height="20" rx="3" fill="#bfe3c4"/><text x="300" y="27" text-anchor="middle" font-size="12" font-weight="700" fill="#1b4d2a" font-family="DejaVu Sans Mono, monospace">E° metal</text>
+<text x="140" y="275" text-anchor="middle" font-size="12" font-weight="700">semipila del metal</text>
+<text x="460" y="275" text-anchor="middle" font-size="12" font-weight="700">referencia: hidrógeno (E° = 0)</text>
+</svg>
+<figcaption>Se mide cada metal frente al hidrógeno, al que por convenio se le da potencial 0. Así sale la tabla de potenciales de electrodo.</figcaption>
+</figure>
+
+<figure><img src="img/diap15.png" style="max-width:62%"></figure>
+
+<h3>Potencial del electrodo y ecuación de Nernst</h3>
+<p>Cuando hay distintas concentraciones, la forma de saber si una reacción tiende a producirse es la <b>energía libre de Gibbs</b> (tema 1): si ΔG es negativa, el proceso es espontáneo. Pero eso solo tiene en cuenta las concentraciones (la parte química). Los iones, además, tienen <b>carga</b>, y eso añade otra fuerza: la diferencia de potencial (la parte eléctrica). Por eso se habla de <b>gradiente electroquímico</b>, que junta las dos. Así que hay dos formas de escribir ΔG, y son la misma energía vista de dos maneras:</p>
+
+<figure>
+<svg viewBox="0 0 600 210" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#sh)">
+<rect x="10" y="10" width="270" height="85" rx="10" fill="#fbeee2" stroke="#e5b98a"/>
+<rect x="320" y="10" width="270" height="85" rx="10" fill="#eef4fb" stroke="#a9c3e3"/>
+<rect x="150" y="135" width="300" height="65" rx="10" fill="#eef7f0" stroke="#7fbf94"/>
+</g>
+<text x="145" y="32" text-anchor="middle" font-size="12" font-weight="700" fill="#a8620d">1) ΔG por diferencia de POTENCIAL</text>
+<text x="145" y="62" text-anchor="middle" font-size="18" font-weight="700" font-family="DejaVu Serif, serif">ΔG = −n · F · ε</text>
+<text x="145" y="84" text-anchor="middle" font-size="10">n: mol de e⁻ · F: Faraday · ε: voltaje</text>
+<text x="455" y="32" text-anchor="middle" font-size="12" font-weight="700" fill="#2f66b3">2) ΔG por diferencia de CONCENTRACIÓN</text>
+<text x="455" y="62" text-anchor="middle" font-size="16" font-weight="700" font-family="DejaVu Serif, serif">ΔG = ΔG° + RT·ln Q</text>
+<text x="455" y="84" text-anchor="middle" font-size="10">(la del tema 1, con Q = productos/reactivos)</text>
+<line x1="145" y1="98" x2="250" y2="132" stroke="#2e7d4f" stroke-width="2" marker-end="url(#ag)"/>
+<line x1="455" y1="98" x2="350" y2="132" stroke="#2e7d4f" stroke-width="2" marker-end="url(#ag)"/>
+<text x="300" y="122" text-anchor="middle" font-size="11" font-weight="700" fill="#2e7d4f">se igualan</text>
+<text x="300" y="158" text-anchor="middle" font-size="12" font-weight="700" fill="#2e7d4f">ECUACIÓN DE NERNST</text>
+<text x="300" y="186" text-anchor="middle" font-size="17" font-weight="700" font-family="DejaVu Serif, serif">E = E° + (RT/nF) · ln a</text>
+</svg>
+</figure>
+
+<div class="formula">ΔG = −n · F · ε &nbsp;&nbsp;&nbsp;&nbsp; ΔG = ΔG° + RT · ln ( [C]<sup>c</sup>·[D]<sup>d</sup> / [A]<sup>a</sup>·[B]<sup>b</sup> )<br><b>E = E° + (RT / nF) · ln a(M<sup>n+</sup>)</b></div>
+<ul>
+<li><b>n:</b> número de moles de electrones que se intercambian. <b>ε (o E):</b> fuerza electromotriz o voltaje.</li>
+<li><b>F:</b> constante de Faraday = <b>96 485 C/mol</b>, la carga eléctrica de un mol de electrones. Es la misma F del tema 8.</li>
+<li><b>a:</b> la <b>actividad iónica</b>, que es la disponibilidad real del ion en la disolución. En la práctica se toma igual a la concentración.</li>
+</ul>
+<p>Con esta ecuación se calcula el potencial de reducción de un electrodo <b>fuera de las condiciones estándar</b> (1 M, 1 atm, 25 °C), igual que en el tema 1 el potencial químico permitía salir de ellas.</p>
+<p class="pend">(Cómo se llega, paso a paso, por si te ayuda: en condiciones estándar ΔG° = −nFε°. Sustituyendo las dos expresiones, −nFε = −nFε° + RT ln Q, y dividiendo entre −nF queda ε = ε° − (RT/nF) ln Q. Para una semipila M<sup>n+</sup> + n e⁻ → M, Q = 1/a(M<sup>n+</sup>), y el signo menos se convierte en más. Esta deducción es mía.)</p>
+
+<h3>El electrodo de Ag/AgCl</h3>
+<p>Es el electrodo más usado en electrofisiología. Es un disco que se pega a la superficie (a la piel, por ejemplo) y que por dentro tiene un núcleo de <b>plata</b> rodeado de una capa de <b>cloruro de plata</b>. Entre el metal y la piel hay un <b>gel</b>, que es agua con sales, sobre todo Cl⁻. El gel toca el metal por un lado y está pegado a la piel por el otro, así que el gel y el cuerpo están conectados: los iones del gel son como si fueran los del cuerpo.</p>
+
+<figure>
+<svg viewBox="0 0 600 290" xmlns="http://www.w3.org/2000/svg">
+<!-- piel 3D -->
+<polygon points="20,235 520,235 580,195 80,195" fill="#f5d2b8"/>
+<polygon points="20,235 520,235 520,262 20,262" fill="url(#gpielc)"/>
+<polygon points="520,235 580,195 580,222 520,262" fill="#c98f6a"/>
+<text x="560" y="255" text-anchor="end" font-size="12" font-weight="700" fill="#7a4a2a">PIEL (cuerpo)</text>
+<!-- electrodo corte -->
+<g filter="url(#sh)">
+<path d="M150,215 L150,120 Q150,95 175,95 L345,95 Q370,95 370,120 L370,215 Z" fill="url(#gplast)" stroke="#888"/>
+</g>
+<rect x="175" y="130" width="170" height="60" fill="url(#ggel)" stroke="#7fb3e6"/>
+<rect x="205" y="110" width="110" height="22" rx="3" fill="url(#gplata)" stroke="#777"/>
+<rect x="205" y="130" width="110" height="7" fill="#8b7d6b"/>
+<path d="M260,110 V45 C260,30 290,25 330,25 H420" fill="none" stroke="#c96d2b" stroke-width="4"/>
+<text x="430" y="30" font-size="12" font-weight="700">cable al aparato (e⁻)</text>
+<polygon points="175,190 345,190 360,200 160,200" fill="#cfe6fb" stroke="#7fb3e6"/>
+<g font-size="8" font-weight="700" fill="#fff" text-anchor="middle"><circle cx="200" cy="165" r="8" fill="url(#gcl)"/><text x="200" y="168">Cl⁻</text><circle cx="250" cy="175" r="8" fill="url(#gcl)"/><text x="250" y="178">Cl⁻</text><circle cx="300" cy="160" r="8" fill="url(#gcl)"/><text x="300" y="163">Cl⁻</text><circle cx="325" cy="178" r="8" fill="url(#gcl)"/><text x="325" y="181">Cl⁻</text></g>
+<!-- etiquetas -->
+<g font-size="11" font-weight="700">
+<line x1="320" y1="118" x2="420" y2="90" stroke="#555" stroke-width="1"/><text x="425" y="88">plata (Ag)</text>
+<line x1="320" y1="134" x2="420" y2="115" stroke="#555" stroke-width="1"/><text x="425" y="113">capa de AgCl</text>
+<line x1="345" y1="165" x2="420" y2="145" stroke="#555" stroke-width="1"/><text x="425" y="143" fill="#2f66b3">gel con Cl⁻</text>
+<line x1="150" y1="150" x2="95" y2="130" stroke="#555" stroke-width="1"/><text x="20" y="125">carcasa</text><text x="20" y="139">de plástico</text>
+</g>
+</svg>
+<figcaption>Corte de un electrodo de Ag/AgCl pegado a la piel: plata, capa de AgCl y gel con mucho Cl⁻.</figcaption>
+</figure>
+
+<p>La plata se oxida muy fácilmente liberando un electrón: <b>Ag → Ag⁺ + e⁻</b>, y ese electrón se va por el circuito. El Ag⁺ que queda reacciona con el cloruro y forma cloruro de plata, <b>Ag⁺ + Cl⁻ → AgCl</b>, que se acumula en el electrodo. Y también puede ocurrir al revés: <b>AgCl + e⁻ → Ag + Cl⁻</b>, se libera el cloruro y se recupera la plata metálica. Como el electrodo se puede oxidar y reducir, consigue transformar un movimiento de iones en un movimiento de electrones. El mecanismo exacto:</p>
+<ul>
+<li>Dentro del metal solo se pueden mover <b>electrones</b>; dentro del gel y del cuerpo solo se mueven <b>iones</b>.</li>
+<li><b>Reducción:</b> llega un electrón por el metal y el AgCl «se lo come»: <b>AgCl + e⁻ → Ag + Cl⁻</b>. El electrón desaparece del metal y, a cambio, aparece un Cl⁻ nuevo en el líquido. La carga negativa ha «cruzado» del metal al líquido, pero no porque el electrón saltara al agua, sino porque se consumió en un lado y se creó un ion en el otro.</li>
+<li><b>Oxidación:</b> al revés: <b>Ag + Cl⁻ → AgCl + e⁻</b>. Un Cl⁻ desaparece del líquido y aparece un electrón en el metal.</li>
+</ul>
+
+<figure>
+<svg viewBox="0 0 600 175" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#sh)"><rect x="5" y="5" width="292" height="165" rx="10" fill="#fdf9f3"/><rect x="303" y="5" width="292" height="165" rx="10" fill="#fdf9f3"/></g>
+<text x="151" y="27" text-anchor="middle" font-size="13" font-weight="700" fill="#2f66b3">REDUCCIÓN</text>
+<text x="449" y="27" text-anchor="middle" font-size="13" font-weight="700" fill="#c0392b">OXIDACIÓN</text>
+<g id="interfaz">
+<rect x="20" y="40" width="110" height="90" fill="url(#gplata)"/><rect x="130" y="40" width="12" height="90" fill="#8b7d6b"/><rect x="142" y="40" width="140" height="90" fill="url(#ggel)"/>
+<text x="75" y="145" text-anchor="middle" font-size="11" font-weight="700">metal (e⁻)</text><text x="212" y="145" text-anchor="middle" font-size="11" font-weight="700">gel (iones)</text>
+</g>
+<use href="#interfaz" x="298"/>
+<circle cx="70" cy="85" r="7" fill="url(#gneg)"/><text x="70" y="70" text-anchor="middle" font-size="10" font-weight="700" fill="#2f66b3">e⁻</text>
+<line x1="80" y1="85" x2="125" y2="85" stroke="#2f66b3" stroke-width="2" marker-end="url(#ab)"/>
+<line x1="148" y1="85" x2="205" y2="85" stroke="#2e7d4f" stroke-width="2" marker-end="url(#ag)"/>
+<circle cx="220" cy="85" r="10" fill="url(#gcl)"/><text x="220" y="88" text-anchor="middle" font-size="8" font-weight="700" fill="#fff">Cl⁻</text>
+<text x="151" y="162" text-anchor="middle" font-size="12" font-weight="700">AgCl + e⁻ → Ag + Cl⁻</text>
+<circle cx="518" cy="85" r="10" fill="url(#gcl)"/><text x="518" y="88" text-anchor="middle" font-size="8" font-weight="700" fill="#fff">Cl⁻</text>
+<line x1="505" y1="85" x2="448" y2="85" stroke="#2e7d4f" stroke-width="2" marker-end="url(#ag)"/>
+<line x1="425" y1="85" x2="380" y2="85" stroke="#2f66b3" stroke-width="2" marker-end="url(#ab)"/>
+<circle cx="368" cy="85" r="7" fill="url(#gneg)"/><text x="368" y="70" text-anchor="middle" font-size="10" font-weight="700" fill="#2f66b3">e⁻</text>
+<text x="449" y="162" text-anchor="middle" font-size="12" font-weight="700">Ag + Cl⁻ → AgCl + e⁻</text>
+</svg>
+<figcaption>La carga «cruza» la interfase sin que ningún electrón salte al agua: en un lado se consume y en el otro aparece.</figcaption>
+</figure>
+
+<div class="caja">
+<div class="tit">Recordar</div>
+<p>Este electrodo es <b>NO polarizable</b>, porque las cargas sí atraviesan el electrodo: hay paso de carga entre la disolución iónica y el metal.</p>
+</div>
+
+<figure><img src="img/diap17.png" style="max-width:62%"></figure>
+
+<h3>El potencial del electrodo de Ag/AgCl</h3>
+<p>El electrodo de Ag/AgCl es muy útil por el potencial que genera. La pregunta de la diapositiva es: <b>¿cuál es el potencial de este electrodo y cómo evoluciona con el tiempo?</b> La reacción Ag⁺ + Cl⁻ ⇌ AgCl alcanza el equilibrio en un punto que depende de la actividad de la plata y del cloruro. El AgCl es muy poco soluble y se queda en la interfase; su actividad, al ser sólido, vale 1. Así se define la <b>constante de solubilidad</b>:</p>
+<div class="formula">K<sub>s</sub> = a(Ag⁺) · a(Cl⁻) &nbsp;&nbsp;→&nbsp;&nbsp; a(Ag⁺) = K<sub>s</sub> / a(Cl⁻)</div>
+<p>Metiendo esto en la ecuación de Nernst de la plata, E = E°<sub>Ag</sub> + (RT/nF)·ln a(Ag⁺), queda:</p>
+<div class="formula">E = E°<sub>Ag</sub> + (RT/nF)·ln K<sub>s</sub> − (RT/nF)·ln a(Cl⁻)</div>
+
+<figure>
+<svg viewBox="0 0 600 230" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#sh)">
+<rect x="10" y="10" width="170" height="70" rx="10" fill="#eef7f0" stroke="#7fbf94"/>
+<rect x="215" y="10" width="170" height="70" rx="10" fill="#eef7f0" stroke="#7fbf94"/>
+<rect x="420" y="10" width="170" height="70" rx="10" fill="#eef7f0" stroke="#7fbf94"/>
+</g>
+<text x="95" y="36" text-anchor="middle" font-size="14" font-weight="700" font-family="DejaVu Serif, serif">E°<tspan baseline-shift="sub" font-size="9">Ag</tspan></text>
+<text x="95" y="58" text-anchor="middle" font-size="11">potencial estándar:</text><text x="95" y="72" text-anchor="middle" font-size="11" font-weight="700" fill="#2e7d4f">constante</text>
+<text x="300" y="36" text-anchor="middle" font-size="14" font-weight="700" font-family="DejaVu Serif, serif">(RT/nF)·ln K<tspan baseline-shift="sub" font-size="9">s</tspan></text>
+<text x="300" y="58" text-anchor="middle" font-size="11">AgCl poco soluble:</text><text x="300" y="72" text-anchor="middle" font-size="11" font-weight="700" fill="#2e7d4f">constante</text>
+<text x="505" y="36" text-anchor="middle" font-size="14" font-weight="700" font-family="DejaVu Serif, serif">(RT/nF)·ln a(Cl⁻)</text>
+<text x="505" y="58" text-anchor="middle" font-size="11">Cl⁻ siempre de sobra:</text><text x="505" y="72" text-anchor="middle" font-size="11" font-weight="700" fill="#2e7d4f">constante</text>
+<!-- gráfica -->
+<g filter="url(#sh)"><rect x="60" y="95" width="480" height="128" rx="10" fill="#fff"/></g>
+<line x1="100" y1="205" x2="100" y2="105" stroke="#222" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="100" y1="205" x2="390" y2="205" stroke="#222" stroke-width="1.5" marker-end="url(#ak)"/>
+<text x="92" y="112" text-anchor="end" font-size="12" font-weight="700">E</text>
+<text x="385" y="220" text-anchor="end" font-size="11">tiempo del experimento</text>
+<line x1="100" y1="150" x2="380" y2="150" stroke="#2e7d4f" stroke-width="2.2"/>
+<path d="M100,175 C160,170 200,150 250,140 C300,130 330,120 380,112" fill="none" stroke="#c0392b" stroke-width="2.2" stroke-dasharray="7 5"/>
+<g font-size="12">
+<line x1="400" y1="140" x2="425" y2="140" stroke="#2e7d4f" stroke-width="2.5"/><text x="431" y="136" font-weight="700" fill="#2e7d4f">Ag/AgCl: no vale 0,</text><text x="431" y="151" fill="#2e7d4f">pero es FIJO</text>
+<line x1="400" y1="180" x2="425" y2="180" stroke="#c0392b" stroke-width="2.5" stroke-dasharray="7 5"/><text x="431" y="176" font-weight="700" fill="#c0392b">un electrodo que</text><text x="431" y="191" fill="#c0392b">deriva: inservible</text>
+</g>
+</svg>
+<figcaption>Los tres términos son constantes, así que el potencial del electrodo es un número fijo durante todo el experimento. La línea roja es un ejemplo inventado de electrodo malo, para comparar.</figcaption>
+</figure>
+
+<div class="caja">
+<div class="tit">Por qué el Ag/AgCl es el rey (pregunta de desarrollo típica)</div>
+<p>El electrodo de Ag/AgCl <b>sí genera un potencial propio, y no vale cero</b>. Lo importante es que ese potencial <b>no cambia con el tiempo</b>, porque depende de tres constantes: E°<sub>Ag</sub> no cambia; K<sub>s</sub> es constante porque el AgCl es muy poco soluble y se queda en la interfase; y a(Cl⁻) tampoco varía porque la disolución tiene muchísimo Cl⁻ siempre disponible. Al ser constante, basta con restarlo una vez y lo que queda registrado es solo el potencial fisiológico que interesa durante todo el experimento. Un electrodo cuyo potencial fuera cambiando arruinaría el registro.</p>
+</div>
+
+<figure><img src="img/diap19.png" style="max-width:55%"></figure>
+
+<!-- ======================================================= -->
+<h2>5.SISTEMAS DE REGISTRO</h2>
+<p>Ya tenemos la interfaz que pasa la corriente iónica a corriente electrónica (el electrodo) y el amplificador que la hace grande. Ahora hay que <b>medir y guardar</b> esa señal.</p>
+
+<h3>El galvanómetro</h3>
+<p>Es la forma tradicional de medir la corriente: un registrador de <b>bobina móvil e imán fijo</b>. El galvanómetro tiene un imán fijo, y el cable que viene del electrodo (la señal) se enrolla en forma de <b>bobina</b> alrededor de una pieza que puede girar. ¿Por qué en bobina? Porque toda corriente eléctrica genera un campo magnético, y al enrollar el cable los campos de cada vuelta se van sumando.</p>
+<p>Cuando pasa corriente, la bobina se convierte en un <b>imán</b> que intenta alinearse con el imán fijo. Como está montada de forma que puede girar, al intentar alinearse hace girar una <b>aguja</b>. ¿Cuánto gira? Más cuanto más potente sea el imán de la bobina, y ese imán es más potente cuanta más corriente pase. Es decir, <b>el giro es proporcional a la intensidad de corriente</b>. Con una plumilla en la punta de la aguja, así se escribía la señal en papel.</p>
+
+<figure>
+<svg viewBox="0 0 600 260" xmlns="http://www.w3.org/2000/svg">
+<!-- imán en U 3D -->
+<g filter="url(#sh)">
+<path d="M90,60 H160 V180 H90 Z" fill="url(#gnorte)"/><polygon points="90,60 160,60 175,48 105,48" fill="#f3a79c"/>
+<path d="M330,60 H400 V180 H330 Z" fill="url(#gsur)"/><polygon points="330,60 400,60 415,48 345,48" fill="#b5cff3"/><polygon points="400,60 415,48 415,168 400,180" fill="#24508c"/>
+<rect x="90" y="180" width="310" height="45" fill="url(#gimanbase)"/><polygon points="400,180 415,168 415,213 400,225" fill="#5a5f66"/>
+</g>
+<text x="125" y="125" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">N</text>
+<text x="365" y="125" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">S</text>
+<text x="245" y="210" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">imán fijo</text>
+<!-- bobina -->
+<ellipse cx="245" cy="120" rx="55" ry="45" fill="#e8d6bb" stroke="#8a5a2b" stroke-width="1.5"/>
+<g stroke="#c96d2b" stroke-width="2.5" fill="none"><ellipse cx="245" cy="120" rx="50" ry="10"/><ellipse cx="245" cy="105" rx="50" ry="10"/><ellipse cx="245" cy="135" rx="50" ry="10"/><ellipse cx="245" cy="90" rx="44" ry="9"/><ellipse cx="245" cy="150" rx="44" ry="9"/></g>
+<circle cx="245" cy="120" r="6" fill="url(#gmetal)" stroke="#555"/>
+<text x="245" y="178" text-anchor="middle" font-size="11" font-weight="700" fill="#8a4a1f">bobina (gira)</text>
+<!-- aguja y escala -->
+<path d="M200,40 A90,90 0 0 1 290,40" fill="none" stroke="#222" stroke-width="1.5"/>
+<g stroke="#222" stroke-width="1"><line x1="200" y1="40" x2="204" y2="48"/><line x1="222" y1="33" x2="224" y2="41"/><line x1="245" y1="30" x2="245" y2="38"/><line x1="268" y1="33" x2="266" y2="41"/><line x1="290" y1="40" x2="286" y2="48"/></g>
+<line x1="245" y1="120" x2="275" y2="35" stroke="#c0392b" stroke-width="2.5"/>
+<circle cx="245" cy="120" r="3" fill="#c0392b"/>
+<!-- cable -->
+<path d="M195,125 C150,135 40,140 30,240" fill="none" stroke="#c96d2b" stroke-width="2.5"/>
+<text x="20" y="255" font-size="11" font-weight="700">señal del electrodo</text>
+<!-- explicación -->
+<g font-size="12">
+<text x="440" y="60" font-weight="700">1. Pasa corriente</text><text x="440" y="75">por la bobina</text>
+<text x="440" y="105" font-weight="700">2. La bobina se</text><text x="440" y="120">vuelve un imán</text>
+<text x="440" y="150" font-weight="700">3. Intenta alinearse</text><text x="440" y="165">con el imán fijo y gira</text>
+<text x="440" y="195" font-weight="700" fill="#c0392b">4. Más corriente →</text><text x="440" y="210" fill="#c0392b">más giro de la aguja</text>
+</g>
+</svg>
+</figure>
+
+<figure><img src="img/diap21.png" style="max-width:55%"></figure>
+
+<h3>La conversión analógica-digital (A/D)</h3>
+<p>Es lo que ha sustituido al papel. El conversor A/D convierte la señal continua (analógica) en una serie de <b>números</b> (digital): mide la señal muchas veces por segundo y redondea cada medida al escalón más cercano. Sus ventajas: no se degrada al copiarla, ocupa poco y, sobre todo, permite el <b>postprocesado</b> (filtrar, analizar, medir…), que hoy es la parte más importante del análisis.</p>
+
+<figure>
+<svg viewBox="0 0 600 215" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#sh)"><rect x="5" y="5" width="590" height="205" rx="10" fill="#fff"/></g>
+<g stroke="#eee" stroke-width="1"><line x1="60" y1="40" x2="420" y2="40"/><line x1="60" y1="65" x2="420" y2="65"/><line x1="60" y1="90" x2="420" y2="90"/><line x1="60" y1="115" x2="420" y2="115"/><line x1="60" y1="140" x2="420" y2="140"/><line x1="60" y1="165" x2="420" y2="165"/></g>
+<line x1="60" y1="190" x2="60" y2="22" stroke="#222" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="60" y1="190" x2="425" y2="190" stroke="#222" stroke-width="1.5" marker-end="url(#ak)"/>
+<text x="52" y="26" text-anchor="end" font-size="12" font-weight="700">V</text>
+<text x="420" y="205" text-anchor="end" font-size="11">tiempo</text>
+<path d="M60,115 C100,30 140,30 180,115 C220,200 260,200 300,115 C330,50 370,40 410,90" fill="none" stroke="#2f66b3" stroke-width="2"/>
+<path d="M60,115 H80 V90 H100 V65 H120 V40 H140 V40 H160 V65 H180 V115 H200 V140 H220 V165 H240 V190 H260 V165 H280 V140 H300 V115 H320 V65 H340 V65 H360 V40 H380 V65 H400 V90 H410" fill="none" stroke="#c0392b" stroke-width="1.8"/>
+<g font-size="12">
+<line x1="440" y1="70" x2="465" y2="70" stroke="#2f66b3" stroke-width="2.5"/><text x="471" y="66" font-weight="700" fill="#2f66b3">señal analógica</text><text x="471" y="81">(continua)</text>
+<line x1="440" y1="125" x2="465" y2="125" stroke="#c0392b" stroke-width="2"/><text x="471" y="121" font-weight="700" fill="#c0392b">señal digital</text><text x="471" y="136">(escalones = números)</text>
+<text x="440" y="175" font-size="11">más escalones = más</text><text x="440" y="189" font-size="11">fiel a la señal real</text>
+</g>
+</svg>
+<figcaption>La señal continua (azul) se convierte en escalones (rojo), cada uno con su número. Es la idea de las diapositivas 22 y 23.</figcaption>
+</figure>
+
+<h3>El osciloscopio</h3>
+<p>Es un instrumento de <b>visualización</b> que representa cómo varía una señal eléctrica con el tiempo: en el eje <b>Y van los voltios</b> y en el eje <b>X los segundos</b>. Tiene una <b>pantalla</b>, que muestra la señal frente al tiempo, y un <b>panel de control</b>, para ajustar cómo aparece. La señal entra por una <b>sonda</b>, un cable que se conecta al osciloscopio con un conector BNC.</p>
+
+<h3>El tubo de rayos catódicos: vertical frente a horizontal</h3>
+<p>Es la pregunta clásica, y se confunde. Dentro del osciloscopio antiguo, un <b>haz de electrones</b> sale disparado del cátodo y va hacia la pantalla, donde deja un punto de luz. Por el camino pasa entre dos pares de placas:</p>
+<ul>
+<li><b>Deflexión VERTICAL (placas V y V'):</b> aquí se aplica <b>la señal que se quiere ver</b>. La diferencia de potencial entre estas placas sube o baja el haz.</li>
+<li><b>Deflexión HORIZONTAL (placas H y H'):</b> aquí va una señal en <b>diente de sierra</b>, que barre el haz de izquierda a derecha a velocidad constante y así construye el <b>eje del tiempo</b>.</li>
+</ul>
+
+<figure>
+<svg viewBox="0 0 600 260" xmlns="http://www.w3.org/2000/svg">
+<!-- tubo de vidrio 3D -->
+<path d="M40,105 H250 L470,35 V225 L250,155 H40 Z" fill="url(#gcrt)" stroke="#7d93ad" stroke-width="1.5"/>
+<ellipse cx="40" cy="130" rx="10" ry="25" fill="#dfe7ef" stroke="#7d93ad"/>
+<ellipse cx="470" cy="130" rx="30" ry="95" fill="url(#gpantalla)" stroke="#556" stroke-width="2"/>
+<!-- cañón -->
+<rect x="50" y="120" width="50" height="20" rx="3" fill="url(#gmetal)" stroke="#555"/>
+<text x="75" y="100" text-anchor="middle" font-size="11" font-weight="700">cátodo</text>
+<!-- placas V -->
+<polygon points="150,108 200,108 210,102 160,102" fill="#f3a79c"/><rect x="150" y="108" width="50" height="5" fill="#c0392b"/>
+<polygon points="150,147 200,147 210,141 160,141" fill="#f3a79c"/><rect x="150" y="147" width="50" height="5" fill="#c0392b"/>
+<text x="175" y="95" text-anchor="middle" font-size="12" font-weight="700" fill="#c0392b">V</text><text x="175" y="168" text-anchor="middle" font-size="12" font-weight="700" fill="#c0392b">V'</text>
+<!-- placas H (verticales, vistas de canto) -->
+<polygon points="225,112 230,108 230,150 225,154" fill="#24508c"/><rect x="218" y="112" width="7" height="42" fill="#4f86d6"/>
+<polygon points="255,104 260,100 260,158 255,162" fill="#24508c"/><rect x="248" y="104" width="7" height="58" fill="#4f86d6"/>
+<text x="240" y="185" text-anchor="middle" font-size="12" font-weight="700" fill="#2f66b3">H y H'</text>
+<!-- haz -->
+<path d="M100,130 H190 Q260,125 455,90" fill="none" stroke="#2e7d4f" stroke-width="2" stroke-dasharray="5 3"/>
+<circle cx="458" cy="89" r="5" fill="#7fe08f" stroke="#2e7d4f"/>
+<text x="330" y="96" font-size="11" font-weight="700" fill="#2e7d4f">haz de electrones</text>
+<!-- leyenda -->
+<g font-size="12">
+<rect x="20" y="198" width="14" height="10" fill="#c0392b"/><text x="40" y="207" font-weight="700" fill="#c0392b">placas verticales: la SEÑAL (sube y baja el haz)</text>
+<rect x="20" y="220" width="14" height="10" fill="#4f86d6"/><text x="40" y="229" font-weight="700" fill="#2f66b3">placas horizontales: diente de sierra = el TIEMPO</text>
+</g>
+<path d="M505,175 l20,-30 v30 l20,-30 v30 l20,-30 v30" fill="none" stroke="#2f66b3" stroke-width="2"/>
+<text x="540" y="195" text-anchor="middle" font-size="10">diente de sierra</text>
+<text x="470" y="250" text-anchor="middle" font-size="11" font-weight="700">pantalla</text>
+</svg>
+<figcaption>Resumido: la vertical es la señal; la horizontal es el reloj.</figcaption>
+</figure>
+
+<figure><img src="img/diap27.png" style="max-width:60%"></figure>
+
+<h3>Los tres controles que hay que saber nombrar</h3>
+<ul>
+<li><b>s/div (base de tiempos):</b> cuánto tiempo representa cada división horizontal. En la diapositiva, cada división son 2 ms.</li>
+<li><b>V/div (amplitud):</b> cuántos voltios vale cada división vertical. Controla la ganancia del amplificador. En la diapositiva, 1 V por división.</li>
+<li><b>Disparo (trigger):</b> controla la <b>estabilidad</b> de la imagen. Las señales cambian más rápido de lo que el ojo puede seguir, así que hay que decirle al osciloscopio cuándo empezar a dibujar cada barrido. Se fija un <b>triggering level</b>: por ejemplo, «empieza a dibujar cuando la señal vaya subiendo y pase por 2,0 V». Sin ajustar el disparo, la onda sale bailando por la pantalla.</li>
+</ul>
+
+<figure>
+<svg viewBox="0 0 600 220" xmlns="http://www.w3.org/2000/svg">
+<!-- pantallas 3D -->
+<defs><g id="monitor"><polygon points="0,0 250,0 262,-10 12,-10" fill="#8a8f96"/><polygon points="250,0 262,-10 262,150 250,160" fill="#3a3f47"/><rect x="0" y="0" width="250" height="160" rx="8" fill="#5a5f66"/><rect x="12" y="12" width="226" height="136" rx="4" fill="#12261b"/>
+<g stroke="#2c5a3c" stroke-width=".8"><line x1="12" y1="46" x2="238" y2="46"/><line x1="12" y1="80" x2="238" y2="80"/><line x1="12" y1="114" x2="238" y2="114"/><line x1="57" y1="12" x2="57" y2="148"/><line x1="102" y1="12" x2="102" y2="148"/><line x1="147" y1="12" x2="147" y2="148"/><line x1="192" y1="12" x2="192" y2="148"/></g></g></defs>
+<use href="#monitor" x="20" y="30" filter="url(#sh)"/><use href="#monitor" x="320" y="30" filter="url(#sh)"/>
+<g fill="none" stroke="#7fe08f" stroke-width="1.4" opacity=".85">
+<path d="M32,110 q28,-60 56,0 q28,60 56,0 q28,-60 56,0 q14,30 38,20"/>
+<path d="M32,80 q28,60 56,0 q28,-60 56,0 q28,60 56,0 q14,-30 38,-20"/>
+<path d="M32,60 q28,30 56,40 q28,10 56,-30 q28,-40 56,0 q14,30 38,40"/>
+</g>
+<path d="M332,110 q28,-60 56,0 q28,60 56,0 q28,-60 56,0 q14,30 38,20" fill="none" stroke="#7fe08f" stroke-width="2"/>
+<line x1="332" y1="95" x2="558" y2="95" stroke="#e9b544" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="560" y="90" text-anchor="end" font-size="10" font-weight="700" fill="#e9b544" style="stroke:none">nivel de disparo</text>
+<text x="145" y="215" text-anchor="middle" font-size="12" font-weight="700" fill="#c0392b">sin ajuste de disparo: imagen bailando</text>
+<text x="445" y="215" text-anchor="middle" font-size="12" font-weight="700" fill="#2e7d4f">con ajuste: siempre empieza igual</text>
+</svg>
+<figcaption>Idea de la diapositiva 37: sin disparo se superponen barridos que empiezan en sitios distintos.</figcaption>
+</figure>
+
+<figure><img src="img/diap38.png" style="max-width:55%"></figure>
+
+<h3>Medir un voltaje en el osciloscopio</h3>
+<p>Se mueve la señal hasta que sus mínimos queden sobre una línea horizontal, y se cuenta el número de divisiones desde el mínimo hasta el máximo.</p>
+
+<figure>
+<svg viewBox="0 0 600 250" xmlns="http://www.w3.org/2000/svg">
+<defs><g id="monitor2"><polygon points="0,0 300,0 314,-12 14,-12" fill="#8a8f96"/><polygon points="300,0 314,-12 314,208 300,220" fill="#3a3f47"/><rect x="0" y="0" width="300" height="220" rx="8" fill="#5a5f66"/><rect x="14" y="14" width="272" height="192" rx="4" fill="#12261b"/></g></defs>
+<use href="#monitor2" x="20" y="20" filter="url(#sh)"/>
+<!-- rejilla: 8 divisiones verticales de 24 px, de y=34 a 226 -->
+<g stroke="#2c5a3c" stroke-width=".8">
+<line x1="34" y1="58" x2="306" y2="58"/><line x1="34" y1="82" x2="306" y2="82"/><line x1="34" y1="106" x2="306" y2="106"/><line x1="34" y1="130" x2="306" y2="130"/><line x1="34" y1="154" x2="306" y2="154"/><line x1="34" y1="178" x2="306" y2="178"/><line x1="34" y1="202" x2="306" y2="202"/>
+<line x1="68" y1="34" x2="68" y2="226"/><line x1="102" y1="34" x2="102" y2="226"/><line x1="136" y1="34" x2="136" y2="226"/><line x1="170" y1="34" x2="170" y2="226"/><line x1="204" y1="34" x2="204" y2="226"/><line x1="238" y1="34" x2="238" y2="226"/><line x1="272" y1="34" x2="272" y2="226"/>
+</g>
+<!-- onda de 5 divisiones: de y=70 a y=190 -->
+<path d="M34,190 C60,190 70,70 102,70 C134,70 144,190 170,190 C196,190 206,70 238,70 C270,70 280,190 306,190" fill="none" stroke="#7fe08f" stroke-width="2.2"/>
+<line x1="34" y1="190" x2="306" y2="190" stroke="#e9b544" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="255" y1="190" x2="255" y2="72" stroke="#ffffff" stroke-width="1.5" marker-start="url(#ak)" marker-end="url(#ak)"/>
+<g fill="#fff" font-size="10" font-weight="700"><text x="260" y="88">5 div</text></g>
+<!-- cálculo -->
+<g font-size="13">
+<text x="360" y="45" font-weight="700">V/div = 2 V</text>
+<text x="360" y="65">la onda ocupa 5 divisiones</text>
+<text x="360" y="100" font-weight="700" fill="#2f66b3">Pico a pico</text>
+<text x="360" y="120">= (V/div) · (nº div)</text>
+<text x="360" y="140" font-weight="700">= 2 · 5 = 10 V</text>
+<text x="360" y="175" font-weight="700" fill="#2e7d4f">Amplitud</text>
+<text x="360" y="195">= ½ · pico a pico</text>
+<text x="360" y="215" font-weight="700">= 5 V</text>
+</g>
+</svg>
+</figure>
+
+<div class="formula">Tensión pico a pico = (V/div) · (nº de divisiones) = 2 · 5 = <b>10 V</b> &nbsp;&nbsp;&nbsp;&nbsp; Amplitud = ½ · pico a pico = <b>5 V</b></div>
+
+<div class="caja">
+<div class="tit">El fallo típico</div>
+<p>Dar los 10 V como amplitud. La amplitud es la <b>mitad</b> del pico a pico, porque se mide desde el centro de la onda, no de extremo a extremo.</p>
+</div>
+
+<div class="prob">
+<div class="tit">Ejemplo de señal eléctrica (diapositiva 28)</div>
+<p>La señal de la diapositiva es una tensión <b>alterna</b>: a medida que pasa el tiempo, el voltaje cambia. ¿Cuánto vale en t = 5 s, 10 s y 15 s?</p>
+<figure>
+<svg viewBox="0 0 560 190" xmlns="http://www.w3.org/2000/svg">
+<line x1="60" y1="175" x2="60" y2="10" stroke="#222" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="60" y1="95" x2="370" y2="95" stroke="#222" stroke-width="1.5" marker-end="url(#ak)"/>
+<g font-size="10" text-anchor="end"><text x="54" y="29">5</text><text x="54" y="62">2,5</text><text x="54" y="99">0</text><text x="54" y="132">−2,5</text><text x="54" y="165">−5</text></g>
+<g stroke="#ddd"><line x1="60" y1="25" x2="360" y2="25"/><line x1="60" y1="165" x2="360" y2="165"/></g>
+<text x="20" y="15" font-size="11" font-weight="700">V (voltios)</text>
+<text x="370" y="112" font-size="11" text-anchor="end">t (s)</text>
+<!-- 1 s = 14 px -->
+<path d="M60,95 C80,25 110,25 130,25 C150,25 180,95 200,95 C220,95 250,165 270,165 C290,165 320,95 340,95" fill="none" stroke="#2f66b3" stroke-width="2.2"/>
+<g font-size="10" text-anchor="middle"><text x="130" y="110">5</text><text x="200" y="110">10</text><text x="270" y="82">15</text><text x="340" y="110">20</text></g>
+<circle cx="130" cy="25" r="5" fill="#c0392b" stroke="#fff" stroke-width="1.5"/><circle cx="200" cy="95" r="5" fill="#c0392b" stroke="#fff" stroke-width="1.5"/><circle cx="270" cy="165" r="5" fill="#c0392b" stroke="#fff" stroke-width="1.5"/>
+<g font-size="12"><text x="400" y="50" font-weight="700">t = 5 s → +5 V</text><text x="400" y="90" font-weight="700">t = 10 s → 0 V</text><text x="400" y="130" font-weight="700">t = 15 s → −5 V</text></g>
+</svg>
+</figure>
+<p>Son los valores que se leen en la gráfica de la diapositiva: máximo de +5 V a los 5 s, cruza por 0 a los 10 s y mínimo de −5 V a los 15 s.</p>
+</div>
+
+<figure><img src="img/diap39.png" style="max-width:55%"></figure>
+
+<!-- ======================================================= -->
+<h2>6.LO QUE HAY QUE LLEVAR SABIDO</h2>
+<ul>
+<li>Cadena de medida: <b>electrodo → amplificador → filtro → conversor A/D → registro</b>.</li>
+<li>Funcional = <b>causa</b> (potencial sináptico); manifestación = <b>consecuencia</b> (ECG, EEG).</li>
+<li>ECG ≈ 1 mV; EEG ≈ 50 μV (el más pequeño, necesita mejor amplificador).</li>
+<li>e<sub>o</sub> = A·e<sub>i</sub>; A<sub>dB</sub> = 10·log(P<sub>sal</sub>/P<sub>ent</sub>) = 20·log|e<sub>o</sub>/e<sub>i</sub>|. De 20 W a 40 W son 3 dB; de 20 W a 2000 W, 20 dB.</li>
+<li>Electrodo = <b>transductor</b> de corriente iónica a corriente de electrones.</li>
+<li>Polarizable = condensador, no cruza carga (platino, oro). No polarizable = resistencia, sí cruza carga, sin sobrepotenciales (Ag/AgCl).</li>
+<li>Pila Zn-Cu: el zinc se oxida, el Cu²⁺ se reduce y se deposita; el puente salino cierra el circuito sin mezclar.</li>
+<li>Electrodo estándar de hidrógeno: referencia común (platino + H₂), porque el potencial de un solo metal no se puede medir.</li>
+<li>ΔG = −n·F·ε y ΔG = ΔG° + RT·ln Q → Nernst. F = 96 485 C/mol.</li>
+<li>Ag/AgCl: su potencial no vale 0, pero es <b>constante</b> (E° fijo, AgCl poco soluble, Cl⁻ de sobra).</li>
+<li>Galvanómetro: bobina móvil + imán fijo; el giro es proporcional a la corriente.</li>
+<li>Osciloscopio: placas verticales = la señal; horizontales = diente de sierra = el tiempo. Amplitud = ½ · pico a pico.</li>
+</ul>
+
+</body>
+</html>
