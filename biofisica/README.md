@@ -9,9 +9,9 @@ Profesor: Rafael J. Montoro. Dpto. de Fisiología Médica y Biofísica.
 | `temas/Tema_10_propiedades_pasivas_membrana.pdf` | Tema 10: modelo eléctrico de la membrana, propiedades pasivas (circuito RC, τ, λ, sumación) |
 | `temas/Tema_11_potencial_de_accion.pdf` | Tema 11: potencial de acción (fases, bases iónicas, voltage/patch clamp, separación de corrientes, curvas I/V, umbral, todo o nada, período refractario) |
 | `temas/Tema_12_conduccion_potencial_accion.pdf` | Tema 12: conducción del potencial de acción (cono axónico, circuitos locales, mielina, nodos de Ranvier, tipos de fibras, potencial de acción compuesto). Sin transcripción todavía |
-| `apuntes/tema10/` | Apuntes del Tema 10 en PDF (`Tema10_Propiedades_pasivas_apuntes.pdf`): electricidad desde cero, analogías, ejercicios y autoevaluaciones. Solo el final tiene transcripción (clase01); el principio va «como lo explicaría el profesor» y marcado |
-| `apuntes/tema12/` | Apuntes del Tema 12 en PDF (`Tema12_Conduccion_potencial_accion_apuntes.pdf`), rehechos desde cero con las clases 04 (final), 05 y 06 (principio): simulaciones de cable Hodgkin-Huxley con y sin mielina, ejercicios y autoevaluaciones. Generados desde `tema12_apuntes.html` |
-| `apuntes/tema11/` | Apuntes del Tema 11 en PDF (`Tema11_Potencial_de_accion_apuntes.pdf`), rehechos desde cero: curvas simuladas con Hodgkin-Huxley, ejercicios y autoevaluaciones. Generados desde `tema11_apuntes.html` |
+| `apuntes/tema10/` | Apuntes del Tema 10 en PDF (`Tema10_Propiedades_pasivas_apuntes.pdf`): electricidad desde cero, analogías, ejercicios resueltos. Solo el final tiene transcripción (clase01); el principio va «como lo explicaría el profesor» y marcado |
+| `apuntes/tema12/` | Apuntes del Tema 12 en PDF (`Tema12_Conduccion_potencial_accion_apuntes.pdf`), rehechos desde cero con las clases 04 (final), 05 y 06 (principio): simulaciones de cable Hodgkin-Huxley con y sin mielina, ejercicios resueltos. Generados desde `tema12_apuntes.html` |
+| `apuntes/tema11/` | Apuntes del Tema 11 en PDF (`Tema11_Potencial_de_accion_apuntes.pdf`), rehechos desde cero: curvas simuladas con Hodgkin-Huxley, ejercicios resueltos. Generados desde `tema11_apuntes.html` |
 | `transcripciones/clase03_…` | Última clase del Tema 11: repaso I/V y compuerta, umbral, respuesta regenerativa, todo o nada, período refractario, propagación sin decremento (deja pregunta pendiente para la clase siguiente) |
 | `transcripciones/clase04_…` | Repaso del umbral y del pico (+30 mV, Goldman), de qué depende la amplitud del potencial de acción (respuesta a la pregunta pendiente) e inicio del Tema 12 (concepto, sentido de propagación, cono axónico) |
 | `temas/Tema_13_integracion_neuronal.pdf` | Tema 13: integración neuronal (aferencias, Gray I/II, potencial de reversión, compartimentos, reflejos, coactivación α-γ, localización, plasticidad NMDA) y propiedades intrínsecas (conductancias, patrones de disparo). Sin transcripción todavía |
@@ -26,7 +26,7 @@ Profesor: Rafael J. Montoro. Dpto. de Fisiología Médica y Biofísica.
 
 ## Examen y autoevaluaciones (petición de Javier)
 
-Convocatoria oficial: 50 % tipo test (4 opciones, una correcta, cada fallo resta 1/3) y 50 % PRAC (redacción corta en espacio limitado) y/o problemas. En los apuntes, **al final de cada apartado** va un recuadro verde «Autoevaluación» con preguntas tipo test y PRAC. Cuántas, según la longitud y la dificultad del apartado. Las soluciones, explicadas, van en un apartado final «Soluciones de las autoevaluaciones». Desde el tema 10, los apuntes se hacen «desde cero», muy gráficos y con ejercicios resueltos.
+Convocatoria oficial: 50 % tipo test (4 opciones, una correcta, cada fallo resta 1/3) y 50 % PRAC (redacción corta en espacio limitado) y/o problemas. Las preguntas **NO van en los PDF**. Se hacen en el chat, de forma interactiva y poco a poco: un apartado cada vez, primero el tipo test (Javier contesta y se corrige) y luego una pregunta de desarrollo, que Javier contesta por voz (dictado) para corregírsela. Desde el tema 10, los apuntes se hacen «desde cero», muy gráficos y con ejercicios resueltos.
 
 ## Estilo del profesor (para explicar como él)
 
