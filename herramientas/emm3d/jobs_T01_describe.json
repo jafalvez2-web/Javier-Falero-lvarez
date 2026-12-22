@@ -1,0 +1,891 @@
+[
+ {
+  "name": "d_pc",
+  "pdb": "pdb/1PLC.pdb",
+  "chains": [
+   "A"
+  ],
+  "orient": "pca",
+  "callout": true,
+  "labels": [
+   {
+    "sel": {
+     "resn": "CU"
+    },
+    "text": "Cu",
+    "bg": "#eeeeee",
+    "size": 19
+   }
+  ],
+  "hetero": true,
+  "spheres": {
+   "resn": "CU"
+  },
+  "sticks": {
+   "resi": [
+    37,
+    84,
+    87,
+    92
+   ]
+  }
+ },
+ {
+  "name": "d_pc_s",
+  "pdb": "pdb/1PLC.pdb",
+  "chains": [
+   "A"
+  ],
+  "orient": "pca",
+  "callout": true,
+  "labels": [
+   {
+    "sel": {
+     "resn": "CU"
+    },
+    "text": "Cu (cobre azul, tipo 1)",
+    "bg": "#eeeeee",
+    "size": 19
+   },
+   {
+    "sel": {
+     "resi": 37,
+     "atom": "ND1"
+    },
+    "text": "His37",
+    "bg": "#d4f1f6",
+    "size": 19
+   },
+   {
+    "sel": {
+     "resi": 84,
+     "atom": "SG"
+    },
+    "text": "Cys84",
+    "bg": "#ffe9a8",
+    "size": 19
+   },
+   {
+    "sel": {
+     "resi": 87,
+     "atom": "ND1"
+    },
+    "text": "His87",
+    "bg": "#d4f1f6",
+    "size": 19
+   },
+   {
+    "sel": {
+     "resi": 92,
+     "atom": "SD"
+    },
+    "text": "Met92",
+    "bg": "#ffe9a8",
+    "size": 19
+   },
+   {
+    "sel": {
+     "resi": 30,
+     "atom": "CA"
+    },
+    "text": "l\u00e1mina 1 (s\u00e1ndwich \u03b2)",
+    "bg": "#d4f1f6",
+    "size": 19
+   },
+   {
+    "sel": {
+     "resi": 95,
+     "atom": "CA"
+    },
+    "text": "l\u00e1mina 2 (s\u00e1ndwich \u03b2)",
+    "bg": "#d4f1f6",
+    "size": 19
+   },
+   {
+    "sel": {
+     "resi": 53,
+     "atom": "CA"
+    },
+    "text": "h\u00e9lice corta",
+    "bg": "#ffd6d6",
+    "size": 19
+   }
+  ],
+  "hetero": true,
+  "spheres": {
+   "resn": "CU"
+  },
+  "sticks": {
+   "resi": [
+    37,
+    84,
+    87,
+    92
+   ]
+  }
+ },
+ {
+  "name": "d_ci2",
+  "pdb": "pdb/2CI2.pdb",
+  "chains": [
+   "I"
+  ],
+  "orient": "pca",
+  "callout": true,
+  "labels": []
+ },
+ {
+  "name": "d_ci2_s",
+  "pdb": "pdb/2CI2.pdb",
+  "chains": [
+   "I"
+  ],
+  "orient": "pca",
+  "callout": true,
+  "labels": [
+   {
+    "sel": {
+     "resi": 37,
+     "atom": "CA"
+    },
+    "text": "h\u00e9lice \u03b1 (31\u201343)",
+    "bg": "#ffd6d6",
+    "size": 19
+   },
+   {
+    "sel": {
+     "resi": 67,
+     "atom": "CA"
+    },
+    "text": "l\u00e1mina \u03b2 mixta (4 hebras)",
+    "bg": "#d4f1f6",
+    "size": 19
+   },
+   {
+    "sel": {
+     "resi": 59,
+     "atom": "SD"
+    },
+    "text": "Met59: lazo reactivo",
+    "bg": "#ffe9a8",
+    "size": 19
+   },
+   {
+    "sel": {
+     "resi": 50,
+     "atom": "CA"
+    },
+    "text": "hebra paralela",
+    "bg": "#d4f1f6",
+    "size": 19
+   }
+  ],
+  "sticks": {
+   "resi": 59
+  }
+ },
+ {
+  "name": "d_tim",
+  "pdb": "pdb/7TIM.pdb",
+  "chains": [
+   "A",
+   "B"
+  ],
+  "orient": "pca",
+  "callout": true,
+  "labels": [],
+  "mode": "chain",
+  "hetero": true
+ },
+ {
+  "name": "d_tim_s",
+  "pdb": "pdb/7TIM.pdb",
+  "chains": [
+   "A",
+   "B"
+  ],
+  "orient": "pca",
+  "callout": true,
+  "labels": [
+   {
+    "sel": {
+     "chain": "A",
+     "resi": 200,
+     "atom": "CA"
+    },
+    "text": "mon\u00f3mero A: barril \u03b1/\u03b2 (TIM)",
+    "bg": "#ffd6d6",
+    "size": 19
+   },
+   {
+    "sel": {
+     "chain": "B",
+     "resi": 200,
+     "atom": "CA"
+    },
+    "text": "mon\u00f3mero B: barril \u03b1/\u03b2 (TIM)",
+    "bg": "#ffd6d6",
+    "size": 19
+   },
+   {
+    "sel": {
+     "chain": "A",
+     "resi": 165,
+     "atom": "CD"
+    },
+    "text": "Glu165 (catal\u00edtico)",
+    "bg": "#ffe9a8",
+    "size": 19
+   },
+   {
+    "sel": {
+     "chain": "A",
+     "resi": 95,
+     "atom": "NE2"
+    },
+    "text": "His95",
+    "bg": "#d4f1f6",
+    "size": 19
+   },
+   {
+    "sel": {
+     "chain": "A",
+     "resi": 12,
+     "atom": "NZ"
+    },
+    "text": "Lys12",
+    "bg": "#d4f1f6",
+    "size": 19
+   },
+   {
+    "sel": {
+     "chain": "A",
+     "resn": "PGH"
+    },
+    "text": "inhibidor (PGH)",
+    "bg": "#eeeeee",
+    "size": 19
+   },
+   {
+    "sel": {
+     "chain": "A",
+     "resi": 76,
+     "atom": "CA"
+    },
+    "text": "interfaz del d\u00edmero",
+    "bg": "#e3d7f5",
+    "size": 19
+   }
+  ],
+  "hetero": true,
+  "sticks": {
+   "chain": "A",
+   "resi": [
+    12,
+    95,
+    165
+   ]
+  }
+ },
+ {
+  "name": "d_ldh",
+  "pdb": "pdb/1PZG.pdb",
+  "chains": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "orient": "pca",
+  "callout": true,
+  "labels": [],
+  "mode": "chain",
+  "hetero": true
+ },
+ {
+  "name": "d_ldh_s",
+  "pdb": "pdb/1PZG.pdb",
+  "chains": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "orient": "pca",
+  "callout": true,
+  "labels": [
+   {
+    "sel": {
+     "chain": "A",
+     "resi": 200,
+     "atom": "CA"
+    },
+    "text": "subunidad A",
+    "bg": "#ffd6d6",
+    "size": 19
+   },
+   {
+    "sel": {
+     "chain": "B",
+     "resi": 200,
+     "atom": "CA"
+    },
+    "text": "subunidad B",
+    "bg": "#d4f1f6",
+    "size": 19
+   },
+   {
+    "sel": {
+     "chain": "C",
+     "resi": 200,
+     "atom": "CA"
+    },
+    "text": "subunidad C",
+    "bg": "#ffe9a8",
+    "size": 19
+   },
+   {
+    "sel": {
+     "chain": "D",
+     "resi": 200,
+     "atom": "CA"
+    },
+    "text": "subunidad D",
+    "bg": "#e3d7f5",
+    "size": 19
+   },
+   {
+    "sel": {
+     "chain": "A",
+     "resn": "A3D"
+    },
+    "text": "APAD (an\u00e1logo de NAD)",
+    "bg": "#eeeeee",
+    "size": 19
+   }
+  ],
+  "mode": "chain",
+  "hetero": true
+ },
+ {
+  "name": "d_ldh_m",
+  "pdb": "pdb/1PZG.pdb",
+  "chains": [
+   "A"
+  ],
+  "orient": "pca",
+  "callout": true,
+  "labels": [
+   {
+    "sel": {
+     "resi": 45,
+     "atom": "CA"
+    },
+    "text": "dominio de Rossmann (une NAD)",
+    "bg": "#d4f1f6",
+    "size": 19
+   },
+   {
+    "sel": {
+     "resi": 260,
+     "atom": "CA"
+    },
+    "text": "dominio catal\u00edtico",
+    "bg": "#ffd6d6",
+    "size": 19
+   },
+   {
+    "sel": {
+     "resn": "A3D"
+    },
+    "text": "APAD (an\u00e1logo de NAD)",
+    "bg": "#eeeeee",
+    "size": 19
+   }
+  ],
+  "hetero": true
+ },
+ {
+  "name": "d_hla",
+  "pdb": "pdb/1HSA.pdb",
+  "chains": [
+   "A",
+   "B",
+   "C"
+  ],
+  "orient": "pca",
+  "callout": true,
+  "labels": [],
+  "mode": "chain"
+ },
+ {
+  "name": "d_hla_s",
+  "pdb": "pdb/1HSA.pdb",
+  "chains": [
+   "A",
+   "B",
+   "C"
+  ],
+  "orient": "pca",
+  "callout": true,
+  "labels": [
+   {
+    "sel": {
+     "chain": "A",
+     "resi": 65,
+     "atom": "CA"
+    },
+    "text": "h\u00e9lice del dominio \u03b11",
+    "bg": "#ffd6d6",
+    "size": 19
+   },
+   {
+    "sel": {
+     "chain": "A",
+     "resi": 155,
+     "atom": "CA"
+    },
+    "text": "h\u00e9lice del dominio \u03b12",
+    "bg": "#ffd6d6",
+    "size": 19
+   },
+   {
+    "sel": {
+     "chain": "A",
+     "resi": 8,
+     "atom": "CA"
+    },
+    "text": "suelo: l\u00e1mina \u03b2 de \u03b11+\u03b12",
+    "bg": "#d4f1f6",
+    "size": 19
+   },
+   {
+    "sel": {
+     "chain": "A",
+     "resi": 230,
+     "atom": "CA"
+    },
+    "text": "dominio \u03b13 (tipo Ig)",
+    "bg": "#d4f1f6",
+    "size": 19
+   },
+   {
+    "sel": {
+     "chain": "B",
+     "resi": 60,
+     "atom": "CA"
+    },
+    "text": "\u03b22-microglobulina (tipo Ig)",
+    "bg": "#d4f1f6",
+    "size": 19
+   },
+   {
+    "sel": {
+     "chain": "C",
+     "resi": 5,
+     "atom": "CA"
+    },
+    "text": "p\u00e9ptido (9 residuos)",
+    "bg": "#ffe9a8",
+    "size": 19
+   }
+  ],
+  "sticks": {
+   "chain": "C"
+  }
+ },
+ {
+  "name": "d_set",
+  "pdb": "pdb/2E50.pdb",
+  "chains": [
+   "A",
+   "B"
+  ],
+  "orient": "pca",
+  "callout": true,
+  "labels": [],
+  "mode": "chain"
+ },
+ {
+  "name": "d_set_s",
+  "pdb": "pdb/2E50.pdb",
+  "chains": [
+   "A",
+   "B"
+  ],
+  "orient": "pca",
+  "callout": true,
+  "labels": [
+   {
+    "sel": {
+     "chain": "A",
+     "resi": 45,
+     "atom": "CA"
+    },
+    "text": "h\u00e9lice larga (mon\u00f3mero A)",
+    "bg": "#ffd6d6",
+    "size": 19
+   },
+   {
+    "sel": {
+     "chain": "B",
+     "resi": 45,
+     "atom": "CA"
+    },
+    "text": "h\u00e9lice larga (mon\u00f3mero B)",
+    "bg": "#ffd6d6",
+    "size": 19
+   },
+   {
+    "sel": {
+     "chain": "A",
+     "resi": 125,
+     "atom": "CA"
+    },
+    "text": "\u00aborejera\u00bb del mon\u00f3mero A (\u03b1+\u03b2)",
+    "bg": "#d4f1f6",
+    "size": 19
+   },
+   {
+    "sel": {
+     "chain": "B",
+     "resi": 125,
+     "atom": "CA"
+    },
+    "text": "\u00aborejera\u00bb del mon\u00f3mero B",
+    "bg": "#d4f1f6",
+    "size": 19
+   }
+  ]
+ },
+ {
+  "name": "d_lip",
+  "pdb": "pdb/1LGA.pdb",
+  "chains": [
+   "A"
+  ],
+  "orient": "pca",
+  "callout": true,
+  "labels": [],
+  "hetero": true,
+  "spheres": {
+   "resn": "CA",
+   "chain": "A"
+  }
+ },
+ {
+  "name": "d_lip_s",
+  "pdb": "pdb/1LGA.pdb",
+  "chains": [
+   "A"
+  ],
+  "orient": "pca",
+  "callout": true,
+  "labels": [
+   {
+    "sel": {
+     "resn": "HEM",
+     "atom": "FE"
+    },
+    "text": "hemo (no covalente)",
+    "bg": "#eeeeee",
+    "size": 19
+   },
+   {
+    "sel": {
+     "resi": 176,
+     "atom": "NE2"
+    },
+    "text": "His176 (proximal)",
+    "bg": "#d4f1f6",
+    "size": 19
+   },
+   {
+    "sel": {
+     "resi": 47,
+     "atom": "NE2"
+    },
+    "text": "His47 (distal)",
+    "bg": "#d4f1f6",
+    "size": 19
+   },
+   {
+    "sel": {
+     "resi": 171,
+     "atom": "CZ2"
+    },
+    "text": "Trp171 (superficie)",
+    "bg": "#ffe9a8",
+    "size": 19
+   },
+   {
+    "sel": {
+     "resn": "CA",
+     "resi": 398
+    },
+    "text": "Ca\u00b2\u207a",
+    "bg": "#eeeeee",
+    "size": 19
+   },
+   {
+    "sel": {
+     "resn": "CA",
+     "resi": 399
+    },
+    "text": "Ca\u00b2\u207a",
+    "bg": "#eeeeee",
+    "size": 19
+   },
+   {
+    "sel": {
+     "resn": "NAG"
+    },
+    "text": "az\u00facar (NAG)",
+    "bg": "#e3d7f5",
+    "size": 19
+   }
+  ],
+  "hetero": true,
+  "spheres": {
+   "resn": "CA",
+   "chain": "A"
+  },
+  "sticks": {
+   "resi": [
+    47,
+    171,
+    176
+   ]
+  }
+ },
+ {
+  "name": "d_omp",
+  "pdb": "pdb/6RCP.pdb",
+  "chains": [
+   "A",
+   "B",
+   "F"
+  ],
+  "orient": "pca",
+  "callout": true,
+  "labels": [],
+  "mode": "chain"
+ },
+ {
+  "name": "d_omp_s",
+  "pdb": "pdb/6RCP.pdb",
+  "chains": [
+   "A",
+   "B",
+   "F"
+  ],
+  "orient": "pca",
+  "callout": true,
+  "labels": [
+   {
+    "sel": {
+     "chain": "A",
+     "resi": 40,
+     "atom": "CA"
+    },
+    "text": "mon\u00f3mero 1: barril \u03b2 de 16 hebras",
+    "bg": "#ffd6d6",
+    "size": 19
+   },
+   {
+    "sel": {
+     "chain": "B",
+     "resi": 40,
+     "atom": "CA"
+    },
+    "text": "mon\u00f3mero 2",
+    "bg": "#d4f1f6",
+    "size": 19
+   },
+   {
+    "sel": {
+     "chain": "F",
+     "resi": 40,
+     "atom": "CA"
+    },
+    "text": "mon\u00f3mero 3",
+    "bg": "#ffe9a8",
+    "size": 19
+   }
+  ],
+  "mode": "chain"
+ },
+ {
+  "name": "d_omp_side",
+  "pdb": "pdb/6RCP.pdb",
+  "chains": [
+   "A"
+  ],
+  "orient": "barrel_side",
+  "callout": true,
+  "labels": [
+   {
+    "sel": {
+     "resi": 40,
+     "atom": "CA"
+    },
+    "text": "hebras \u03b2 antiparalelas",
+    "bg": "#d4f1f6",
+    "size": 19
+   }
+  ]
+ },
+ {
+  "name": "d_cam",
+  "pdb": "pdb/1CLL.pdb",
+  "chains": [
+   "A"
+  ],
+  "orient": "pca",
+  "callout": true,
+  "labels": [],
+  "hetero": true,
+  "spheres": {
+   "resn": "CA"
+  }
+ },
+ {
+  "name": "d_cam_s",
+  "pdb": "pdb/1CLL.pdb",
+  "chains": [
+   "A"
+  ],
+  "orient": "pca",
+  "callout": true,
+  "labels": [
+   {
+    "sel": {
+     "resi": 30,
+     "atom": "CA"
+    },
+    "text": "l\u00f3bulo N (EF-hands 1 y 2)",
+    "bg": "#ffd6d6",
+    "size": 19
+   },
+   {
+    "sel": {
+     "resi": 120,
+     "atom": "CA"
+    },
+    "text": "l\u00f3bulo C (EF-hands 3 y 4)",
+    "bg": "#ffd6d6",
+    "size": 19
+   },
+   {
+    "sel": {
+     "resi": 77,
+     "atom": "CA"
+    },
+    "text": "h\u00e9lice central",
+    "bg": "#ffd6d6",
+    "size": 19
+   },
+   {
+    "sel": {
+     "resn": "CA",
+     "resi": 149
+    },
+    "text": "Ca\u00b2\u207a (4 en total)",
+    "bg": "#eeeeee",
+    "size": 19
+   }
+  ],
+  "hetero": true,
+  "spheres": {
+   "resn": "CA"
+  }
+ },
+ {
+  "name": "d_lam",
+  "pdb": "pdb/1LMB.pdb",
+  "chains": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "orient": "pca",
+  "callout": true,
+  "labels": [],
+  "mode": "chain"
+ },
+ {
+  "name": "d_lam_s",
+  "pdb": "pdb/1LMB.pdb",
+  "chains": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "orient": "pca",
+  "callout": true,
+  "labels": [
+   {
+    "sel": {
+     "chain": "3",
+     "resi": 47,
+     "atom": "CA"
+    },
+    "text": "h\u00e9lice 3: reconocimiento",
+    "bg": "#ffd6d6",
+    "size": 19
+   },
+   {
+    "sel": {
+     "chain": "3",
+     "resi": 36,
+     "atom": "CA"
+    },
+    "text": "h\u00e9lice 2 (HTH)",
+    "bg": "#ffd6d6",
+    "size": 19
+   },
+   {
+    "sel": {
+     "chain": "3",
+     "resi": 86,
+     "atom": "CA"
+    },
+    "text": "h\u00e9lice 5: dimerizaci\u00f3n",
+    "bg": "#ffd6d6",
+    "size": 19
+   },
+   {
+    "sel": {
+     "chain": "4",
+     "resi": 47,
+     "atom": "CA"
+    },
+    "text": "h\u00e9lice 3 del otro mon\u00f3mero",
+    "bg": "#ffd6d6",
+    "size": 19
+   },
+   {
+    "sel": {
+     "chain": "1",
+     "resi": 10,
+     "atom": "P"
+    },
+    "text": "DNA operador",
+    "bg": "#eeeeee",
+    "size": 19
+   },
+   {
+    "sel": {
+     "chain": "4",
+     "resi": 4,
+     "atom": "CA"
+    },
+    "text": "brazo N-terminal",
+    "bg": "#eeeeee",
+    "size": 19
+   }
+  ]
+ }
+]

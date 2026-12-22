@@ -4,7 +4,7 @@ líneas color arena #cba67a arriba y abajo de cada página y el número abajo a 
 
 Uso (desde herramientas/):
   python build_emm.py fuentes_md/emm/T01_proteinas.md ../macromoleculas/apuntes/Tema01_Proteinas_estructura.pdf
-Imágenes: [[IMG img/emm01/archivo.jpg 60%]] (rutas relativas a herramientas/).
+Imágenes: [[IMG img/emm01/archivo.jpg 60%]] (rutas relativas a herramientas/); con «fija» al final no se encogen.
 Cabecera: <div class="cab">…</div> (ver T01_proteinas.md).
 """
 import os, re, sys, subprocess
@@ -50,7 +50,11 @@ table.imgs img {{ width: 100%; }} table.imgs .lbl {{ font-weight: bold; color: {
 
 
 def _html(src, base, scales, moves=()):
-    h = build2.md_to_html(open(src, encoding='utf-8').read(), base)
+    md = open(src, encoding='utf-8').read()
+    # [[IMG ruta 80% fija]]: imagen con etiquetas que no se debe encoger (si no cabe, se mueve)
+    fijas = set(os.path.basename(m) for m in re.findall(r'\[\[IMG\s+(\S+)\s+\S+\s+fija\]\]', md))
+    md = re.sub(r'(\[\[IMG\s+\S+\s+\S+)\s+fija\]\]', r'\1]]', md)
+    h = build2.md_to_html(md, base)
     h = h.replace(build2.CSS, CSS, 1)
     # fuentes en local (fonts/), para no depender de la red al imprimir
     h = re.sub(r'<link rel="stylesheet" href="https://fonts.googleapis.com[^>]*>', '<link rel="stylesheet" href="fonts/fonts.css">', h)
@@ -62,15 +66,19 @@ def _html(src, base, scales, moves=()):
         h = _move_after_next(h, k)
     # cada <img> lleva su número; si el ajuste automático la encoge, se le cambia el ancho
     k = [-1]
+    fixed = set()
     def num(m):
         k[0] += 1
         t = m.group(0)
+        src_ = re.search(r'src="([^"]+)"', t)
+        if src_ and os.path.basename(src_.group(1)) in fijas:
+            fixed.add(k[0])
         sc = scales.get(k[0])
         if sc:
             t = re.sub(r'width:\s*(\d+(?:\.\d+)?)%', lambda w: 'width:%.1f%%' % (float(w.group(1)) * sc), t, count=1)
         return t
     h = re.sub(r'<img [^>]*>', num, h)
-    return h, k[0] + 1
+    return h, k[0] + 1, fixed
 
 
 def _figblocks(h):
@@ -186,7 +194,7 @@ def main(src, pdf):
     tmp = pdf + '.tmp.pdf'
     scales, moves = {}, set()
     for it in range(6):  # ajuste automático: encoger la figura que deja una página a medias
-        h, nimg = _html(src, base, scales, moves)
+        h, nimg, fixed = _html(src, base, scales, moves)
         open(html, 'w', encoding='utf-8').write(h)
         _print(html, tmp)
         doc = pymupdf.open(tmp)
@@ -194,7 +202,7 @@ def main(src, pdf):
         if not new or it == 5:
             break
         for k, s in new.items():
-            if s == 'move':
+            if s == 'move' or (k in fixed and scales.get(k, 1) * s < 0.92):
                 moves.add(k)
             else:
                 scales[k] = scales.get(k, 1) * s

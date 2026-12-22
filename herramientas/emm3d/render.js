@@ -34,7 +34,7 @@ const lib = fs.readFileSync(path.join(__dirname,'node_modules/3dmol/build/3Dmol-
         chs.forEach((c,i)=>v.setStyle({chain:c},{cartoon:{color:chainCols[i%6], thickness:0.4}}));
       } else if (j.mode==='domains') {
         v.setStyle({},{cartoon:{color:'#cccccc', thickness:0.4}});
-        for (const [a,b,c] of j.domains) v.setStyle({resi:a+'-'+b},{cartoon:{color:c, thickness:0.4}});
+        for (const [a,b,c,ch] of j.domains) v.setStyle(ch?{chain:ch,resi:a+'-'+b}:{resi:a+'-'+b},{cartoon:{color:c, thickness:0.4}});
       } else {
         v.setStyle(sel,{cartoon:{colorfunc: ssc, thickness:0.4}});
       }

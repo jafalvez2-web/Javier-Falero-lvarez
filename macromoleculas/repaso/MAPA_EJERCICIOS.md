@@ -135,14 +135,20 @@ Todas en `examenes/acidos_nucleicos/PREGUNTAS_ACIDOS_NUCLEICOS.md`:
 - **En los PDF:** T1 → Enero 2026 1.1, 2024-2, 2024-3, colágeno b, Test 1 y Test 2. T2 → Diciembre 2019-2 y SLR1 i–ii. T3 → Enero 2026 1.2–1.3 y 2.5, protimosina α (CD, smFRET, requisitos), VIOQUE_3 ej. 7, colágeno a y cucurbiturilos (CD).
 - **Resueltos y guardados en el banco** (`herramientas/fuentes_md/emm/banco_otros_temas.md`): colágeno c (T6), d (T9); PFTMK (T10, T7, T8); SLR1 iii–iv (T10); Enero 2025-2 CDK2 (T10, T6); cucurbiturilos (T9, T10). (Lo del T3 ya está en su PDF.)
 
-## Entrenamiento de la pregunta 1 de Enero 2026 (pregunta fija)
+## Pregunta fija «describe la estructura» (Enero 2026, 1.1)
 
-`macromoleculas/apuntes/Entrenamiento_Pregunta1_Enero2026.pdf`: plantillas de 1.1 / 1.2 / 1.3, el original resumido y dos ejercicios nuevos con papers reales:
-- **E2:** homeodominio Engrailed L16A plegado con NaCl (Religa et al. 2005, Nature 437:1053; PDB 1ENH).
-- **E3:** citocromo c humano, rampa térmica con CD lejano, CD visible y fluorescencia de Trp59 (Márquez et al. 2021, FEBS Open Bio 11:3304, Tabla 2; PDB 3ZCF).
+Va en el **Tema 1**: apartado 11, paso 3 (método de 6 pasos) y ejercicios propuestos **Tipo C1–C15** (PH de CERT, TNF-α, hemoglobina, plastocianina 1PLC, CI2 2CI2, homeodominio Engrailed 1ENH, citocromo c 3ZCF, calmodulina 1CLL, lignina peroxidasa 1LGA, TIM 7TIM, LDH 1PZG, HLA-B27 1HSA, SET/TAF-Iβ 2E50, porina OmpK36 6RCP, represor λ 1LMB).
 
-## Gráficas de compañeros pendientes de meter en su tema
+## Gráficas de compañeros: en qué tema va cada una
 
-- `GRAFICAS_ANALIZADAS_companeros.pdf` (Elena): T1 figs 1–16 → ya en T1 (Tipo F). T2 figs 1–7 → ya en T2 (P4, P5). Su «Tema 3 SAXS» → **T4**; su «Tema 4 RMN» → **T7, T8, T10**; su T9 → **T9**.
-- `GRAFICOS_EMM_companeros.pdf`: RMN (valoración cit c / c1, NOE/R1/R2, COSY en D₂O del glóbulo fundido, HSQC con urea, HSQC con ADP-ribosa y CSP) → **T7**; desnaturalización térmica y con urea → **T9**.
-- Papers para propuestos: plastocianina (ACS Omega 2018) → T3/T9; HuR (NAR 2019, SAXS) → T4; Coombs 2020 → T4/T7; Religa 2005 → T7/T9.
+`GRAFICAS_ANALIZADAS_companeros.pdf` (Elena), sección «Tema 1»:
+- Fig. 4 (índice de hidropatía, Wimley y White) → **T1**, apartado 2.4 (es la diapositiva T1 p. 8).
+- Figs. 6–8 (GXXXG y AXXXA, Kleiger 2002) → **T1**, apartado 7.2 (diapositiva T1 p. 29).
+- Figs. 13–14 (oligoglicina por dinámica molecular, Liu, Ponder y Marshall 2014) y 15–16 (vimentina estirada por dinámica molecular, Qin et al. 2009) → **T8 Dinámica** (pendiente). Imágenes ya hechas: `img/emm01/pf_polygly.jpg` y `pf_vim.jpg`.
+- Figs. 1–2 (paradoja de la cisteína), 3 y 5 (Wimley-White: longitud del péptido y octanol), 9 (MMP/TIMP) y 10–12 (aminoácidos como vectores) → **no aparecen en las diapositivas de ningún tema**. Están fuera de los apuntes hasta que Javier confirme si se vieron en clase (imágenes guardadas: `pf_cys`, `pf_ww`, `r_mmp_*`, `pf_vect`).
+
+Sección «Tema 2» → T2 (P4 y P5). «Tema 3 SAXS» → **T4**. «Tema 4 RMN» → **T7, T8, T10**. «Tema 9» → **T9**.
+
+`GRAFICOS_EMM_companeros.pdf`: RMN (valoración cit c / c1, NOE/R1/R2, COSY en D₂O del glóbulo fundido, HSQC con urea, HSQC con ADP-ribosa y CSP) → **T7**; desnaturalización térmica y con urea → **T9**.
+
+Papers para propuestos: plastocianina (ACS Omega 2018) → T3/T9; HuR (NAR 2019, SAXS) → T4; Coombs 2020 → T4/T7; Religa 2005 (En-HD L16A con sal: CD 222 + fluorescencia) y Márquez 2021 (citocromo c, rampa térmica: CD lejano, CD visible y Trp59; datos en `herramientas/emm3d/figs_P1.py`, imágenes en `img/emmP1/`) → **T3 o T9**.
