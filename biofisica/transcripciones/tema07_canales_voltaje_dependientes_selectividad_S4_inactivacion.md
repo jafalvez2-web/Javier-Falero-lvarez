@@ -1,7 +1,7 @@
 # Biofísica – Clase sin numerar: canales iónicos dependientes de voltaje (familias, estructura de seis segmentos, subunidades, canales de K⁺ activados por calcio y por nucleótidos cíclicos, rectificador de entrada bloqueado por Mg²⁺, selectividad iónica, sensor de voltaje S4, inactivación en canales de Na⁺ y de K⁺)
 
 > Transcripción tal cual la pasó Javier, con bastantes errores de reconocimiento de voz (frases repetidas, palabras cambiadas: «polo» = poro, «alquilina/alicina» = arginina/lisina, etc.).
-> Tema: no indicado. Por el contenido parece del tema de canales iónicos, anterior al Tema 10 (posiblemente Tema 9). Pendiente de confirmar con Javier.
+> Tema 7: Canales iónicos (confirmado con las diapositivas).
 
 ---
 
