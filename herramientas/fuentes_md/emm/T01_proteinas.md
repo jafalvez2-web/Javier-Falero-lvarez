@@ -20,7 +20,7 @@ Cada cosa está explicada primero con palabras sencillas y, en el mismo párrafo
 - «(T1 p. 17)» quiere decir página 17 del PDF del Tema 1 del profesor.
 - Colores de las estructuras 3D (los de las diapositivas): <span style="color:#e8202a">**rojo = hélice α**</span>, <span style="color:#18b4c8">**azul turquesa = hebra β**</span>, **gris = lazos**. En las imágenes en **arcoíris**, el color va del **azul (extremo N)** al **rojo (extremo C)**, para seguir la cadena.
 - ⚠️ marca lo que **no viene en las diapositivas** o algo que conviene comprobar.
-- Al final están los **ejercicios de examen resueltos** y los **ejercicios propuestos**, con las soluciones al final.
+- Al final están los **ejercicios de examen resueltos** y los **ejercicios propuestos**, con las soluciones al final. Detrás va un **extra** (apartado 15) con gráficas de los apuntes de compañeros que no salen en las diapositivas, por si el profesor las saca.
 
 # 1.Las tres fuerzas que explican todo el tema
 
@@ -1497,3 +1497,97 @@ Una proteína de membrana tiene un único tramo de 21 residuos seguidos muy hidr
 > Una **hebra β sola** dejaría sus C=O y N–H **sin pareja** dentro de la membrana, donde no hay agua con la que formar puentes de H. Eso es muy desfavorable. Por eso las hebras β solo se usan en membrana cuando forman un **barril** cerrado, como las porinas, donde cada hebra se empareja con sus vecinas.
 
 **Recuento del tema:** 6 ejercicios de examen resueltos (Enero 2026 1.1, 2 de 2024, los 2 tests de las diapositivas y el apartado b del colágeno) y 46 ejercicios propuestos (6 de aminoácidos, 16 de estructuras, 15 de describir la estructura, 1 de Ramachandran y 8 preguntas cortas).
+
+<div class="newpage"></div>
+
+# 15.Extra: gráficas de los apuntes de compañeros que no salen en las diapositivas
+
+<div class="idea" markdown="1">
+Estas gráficas están en el apartado «Tema 1» de los apuntes de una compañera (*Gráficas analizadas*), pero **no aparecen en las diapositivas del profesor** y no se vieron en clase. Van aquí **por si acaso**, porque el profesor puede sacar cualquier gráfica de un paper. Están **explicadas desde cero**, igual que las del resto del tema. ⚠️ Todo este apartado es materia que **no dio en clase**.
+
+Las de **dinámica molecular** de esos mismos apuntes (oligoglicina y vimentina estirada) irán en el **Tema 8**, que es donde se explica la técnica.
+</div>
+
+## 15.1 La paradoja de la cisteína
+
+**De dónde sale.** Los paneles A y B son de **Marino y Gladyshev (2010) *J. Mol. Biol.* 404, 902**. Miraron miles de estructuras del PDB para ver **dónde se colocan** los átomos de cada aminoácido y **qué carga parcial** tienen. El panel C es una curva típica de valoración de un tiol (⚠️ los apuntes no dicen de qué paper sale).
+
+[[IMG img/emm01/pf_cys.jpg 100% fija]]
+<p class="cap">(A) % de veces que cada átomo de la cadena aparece enterrado; (B) carga parcial de cada átomo; (C) absorbancia a 240 nm frente al pH para tres tioles con distinto pK<sub>a</sub>. Valores aproximados, redibujados.</p>
+
+**Cómo se lee el panel A.** En el eje X están los **átomos** de la cadena, desde el esqueleto (N, C, Cα) hasta la punta de la cadena lateral (Cβ, γ, δ, ε). En el eje Y, el **% de veces que ese átomo está enterrado**, es decir, escondido del agua dentro de la proteína. Cada línea es un aminoácido. La **Cys** (naranja) es la línea **más alta** en todos los átomos: es el residuo que **más se entierra**, más incluso que la Met o la Ala. La **Ser** (azul), que es polar, es la más baja: suele estar en la superficie.
+
+**Cómo se lee el panel B.** Ahora el eje Y es la **carga parcial** de cada átomo: cuánto tira de los electrones (negativo) o cuánto los cede (positivo). Los átomos del esqueleto (N, C, O, Cα) son iguales en todos. Lo interesante es el final: la **Cys** (naranja) y la **Ser** (azul) tienen **casi la misma distribución de cargas**, con el **S** y el **O** de la punta negativos, mientras que la **Ala** (verde), apolar, no tiene ese átomo polar.
+
+**La paradoja.** Por el panel A, la Cys parece **hidrofóbica** (se esconde dentro). Por el panel B, su química se parece a la de un residuo **polar**, la Ser. Entonces, ¿por qué casi no hay Cys en la superficie? La explicación de los autores es que la evolución **las ha quitado de la superficie** porque el **–SH es muy reactivo**: en la superficie se oxidaría y formaría disulfuros donde no toca. No se esconde por ser apolar, sino por ser **peligrosa**.
+
+**Cómo se lee el panel C.** El –SH de la Cys es un **ácido débil**: R–SH ⇄ R–S⁻ + H⁺. Solo la forma **desprotonada (tiolato, R–S⁻)** absorbe a **240 nm**, así que la absorbancia a 240 nm mide **cuánto tiolato hay**. Cada curva es una **valoración**: a pH bajo casi todo está como R–SH (absorbancia baja) y a pH alto como R–S⁻ (absorbancia alta). El **punto medio** de cada curva es su **pK<sub>a</sub>** (6; 7,5 y 8,5).
+
+**Cuánto tiolato hay a pH 7.** Con Henderson-Hasselbalch, la fracción de R–S⁻ es 1/(1 + 10<sup>pKa − pH</sup>):
+
+- con **pK<sub>a</sub> = 6**: 1/(1 + 10<sup>−1</sup>) = **0,91**, es decir, el **91 %** está como tiolato;
+- con **pK<sub>a</sub> = 8,5** (el de una Cys libre en agua, aproximadamente): 1/(1 + 10<sup>1,5</sup>) = **0,03**, solo el **3 %**.
+
+**Para qué sirve.** La forma **reactiva** (nucleófila) es la **R–S⁻**. Una enzima que usa una Cys en su centro activo le **baja el pK<sub>a</sub>** (rodeándola de cargas positivas, por ejemplo) para que a pH fisiológico casi toda esté como tiolato y sea mucho más reactiva.
+
+> **Si te lo preguntan:** la Cys es el residuo **más enterrado** (panel A), pero su distribución de cargas es la de un residuo **polar** como la Ser (panel B). Su escasez en la superficie no se debe a que sea hidrofóbica, sino a su **reactividad**. Su reactividad depende de la fracción de **tiolato**, que se mide por la **absorbancia a 240 nm** frente al pH: el punto medio da el **pK<sub>a</sub>**, y cuanto más bajo es, más tiolato hay a pH 7 y más reactiva es la Cys.
+
+## 15.2 Hidrofobicidad medida en una membrana (Wimley y White)
+
+**De dónde sale.** **Wimley y White (1996) *Nat. Struct. Biol.* 3, 842**. Es el mismo paper de la escala de hidropatía de la diapositiva T1 p. 8 (apartado 2.4), pero estas tres gráficas no están en la diapositiva. Midieron cuánto le cuesta a un péptido pequeño pasar de una **membrana** (vesículas del lípido POPC) al **agua**: la **energía libre de transferencia, ΔG**.
+
+[[IMG img/emm01/pf_ww.jpg 100% fija]]
+<p class="cap">(A) Péptidos Ac-Trp-Leu<sub>m</sub>: ΔG frente a la longitud; (B) escala de interfase de cada residuo; (C) escala de interfase frente a la de octanol. Valores de las tablas de Wimley y White (⚠️ en C, los de octanol pueden variar unas centésimas).</p>
+
+**El signo de ΔG (bicapa → agua).** Si es **positivo**, sacar el péptido de la membrana **cuesta** energía: el péptido **prefiere la membrana**. Si es **negativo**, prefiere el **agua**.
+
+**Cómo se lee el panel A.** Usan péptidos con un Trp y un número creciente de **Leu** (AcWL<sub>m</sub>). Cada punto es un péptido; en el eje X, su longitud, y en el Y, su ΔG. Los puntos caen en una **recta**: **cada Leu que añades suma lo mismo**, unos **+0,56 kcal/mol**. Eso demuestra que la hidrofobicidad es **aditiva**: se puede dar un valor a **cada residuo** y sumarlos.
+
+**Cómo se lee el panel B.** Es la escala que sale de esas medidas: una barra por residuo, ordenadas de más negativa a más positiva.
+
+- A la **derecha** (positivas, prefieren la membrana) están los **aromáticos**: **Trp** (el que más), Phe y Tyr.
+- A la **izquierda** (negativas, prefieren el agua) están los **cargados**: Glu⁻, Asp⁻, Lys⁺, His⁺ y Arg⁺.
+- En el **centro** (cerca de 0), los polares sin carga y los pequeños.
+
+**¿Por qué el Trp es el que más?** Porque esta escala no mide el centro de la membrana, sino su **interfase**: la zona de las **cabezas polares** de los lípidos, que es mitad polar y mitad apolar. El Trp encaja perfecto: su anillo, grande y apolar, se mete entre las colas, y el **N–H del indol** forma puentes de H con los fosfatos y el agua de la superficie.
+
+**Cómo se lee el panel C.** Cada punto es un residuo. En el eje X, su ΔG medido con **octanol** (el disolvente apolar clásico, el de la diapositiva); en el Y, su ΔG en la **interfase** de la membrana. Los puntos siguen una recta, pero con **pendiente ≈ 0,5**: la interfase es **la mitad de hidrofóbica** que el octanol. El punto que más se sale es el **enlace peptídico** (triángulo): en octanol cuesta mucho (−1,15 kcal/mol) y en la interfase casi nada (−0,12), porque en la interfase puede seguir haciendo **puentes de H** con el agua y las cabezas polares.
+
+**Consecuencia.** Como al enlace peptídico le cuesta poco estar en la interfase, los péptidos se **pegan** a la superficie de la membrana, y allí tienden a formar **hélices α**, que emparejan todos sus C=O y N–H.
+
+> **Si te lo preguntan:** el ΔG de transferencia es **aditivo** (cada Leu suma ≈ 0,56 kcal/mol). En la **interfase** de la membrana los más favorecidos son los **aromáticos**, sobre todo el Trp, y los menos, los **cargados**. La interfase es la mitad de hidrofóbica que el octanol, y el **enlace peptídico** se tolera mucho mejor en ella: por eso los péptidos se unen a la superficie de las membranas formando hélices.
+
+⚠️ Los apuntes dicen que el octanol «no revela los resultados correctos». Es más exacto decir que el octanol es un buen modelo del **centro** de la bicapa, pero **no de la interfase**.
+
+## 15.3 Metaloproteasas y zinc: el «interruptor de cisteína» y el TIMP
+
+**De qué va.** Las **metaloproteasas de matriz** (MMP) son proteasas que cortan proteínas de la matriz extracelular, como el colágeno. Tienen en su centro activo un **Zn²⁺** sujeto por **tres His**, dentro del motivo **HExxHxxGxxH**. Para cortar, el Zn necesita un **cuarto ligando**: una **molécula de agua**, que, activada por el Zn y el **Glu** del motivo, **ataca el enlace peptídico** del sustrato. Las figuras son de dos estructuras del PDB de la **MMP-3**: **1SLM** (la enzima inactiva, con su propéptido) y **1UEA** (la enzima unida a su inhibidor natural, el **TIMP-1**). Las he dibujado y he medido las distancias en los propios ficheros.
+
+[[IMG img/emm01/r_mmp_pro.jpg 49%]] [[IMG img/emm01/r_mmp_pro_zoom.jpg 49%]]
+<p class="cap">1SLM: proMMP-3 completa (propéptido en amarillo) y su centro activo. Distancias al Zn²⁺: tres N de His a 1,8–1,9 Å y el S de la Cys75 a 2,2 Å.</p>
+
+**La proenzima (1SLM): el «interruptor de cisteína».** La enzima se fabrica con un trozo extra, el **propéptido**, que tiene una **Cys** (la Cys75). En la figura de la derecha se ve que el **S de esa Cys** está pegado al Zn, a **2,2 Å** (es un enlace de coordinación): ocupa el **sitio del agua**. Sin agua no hay ataque, y la enzima está **inactiva** (es un **zimógeno**). Cuando se corta el propéptido, la Cys se suelta, entra el agua y la enzima se **«enciende»**. Por eso se llama **interruptor de cisteína** (*cysteine switch*).
+
+[[IMG img/emm01/r_mmp_timp.jpg 49%]] [[IMG img/emm01/r_mmp_timp_zoom.jpg 49%]]
+<p class="cap">1UEA: MMP-3 (rojo) con TIMP-1 (azul) y su centro activo. Distancias al Zn²⁺: tres N de His a 2,0–2,3 Å, el N del extremo NH₂ de la Cys1 del TIMP a 2,2 Å y el O de su C=O a 2,1 Å.</p>
+
+**El inhibidor (1UEA).** El TIMP-1 es una proteína que mete su **extremo N-terminal** en la hendidura de la MMP. Su primer residuo, la **Cys1**, se une al Zn con **dos átomos a la vez**: el **N del grupo amino terminal** (2,2 Å) y el **O de su C=O** (2,1 Å). Es una **quelación bidentada**, que **desplaza el agua catalítica**. Además, el resto del TIMP **tapa la hendidura** por donde entraría el sustrato.
+
+> **Si te lo preguntan:** el Zn²⁺ catalítico de las MMP está unido a **tres His** y necesita un **agua** como cuarto ligando para hidrolizar el enlace peptídico. En la **proenzima**, el S de una **Cys del propéptido** ocupa ese sitio y la enzima está inactiva (interruptor de cisteína). El **TIMP** inhibe uniendo **directamente al Zn** el NH₂ y el C=O de su Cys1, desplazando el agua, y tapando la hendidura.
+
+⚠️ **Error en los apuntes de compañeros:** dicen que el TIMP bloquea el sitio activo «**sin unirse directamente al zinc**». En la estructura 1UEA se ve que **sí se une** directamente, con dos átomos de su Cys1.
+
+## 15.4 Los aminoácidos como vectores
+
+**De qué va.** ⚠️ Los apuntes no dicen de qué paper sale y no he encontrado la figura original. Lo que explican es una forma de **convertir una secuencia en números** para compararla. Esta figura es un **ejemplo mío** de cómo se construye, no la figura original:
+
+[[IMG img/emm01/pf_vect.jpg 88% fija]]
+<p class="cap">(A) Cada aminoácido como un vector cuyas coordenadas son dos propiedades suyas (hidropatía de Kyte-Doolittle y volumen); (B) suma acumulada de la hidropatía a lo largo de una secuencia de ejemplo.</p>
+
+**Cómo se lee el panel A.** Cada aminoácido es una **flecha** que sale del origen. La coordenada X es su **hidropatía** y la Y, su **volumen**. Los **hidrofóbicos** (I, V, L, F, en naranja) apuntan a la **derecha**; los **cargados y polares** (R, K, D, E, N, Q, en azul), a la **izquierda**. Los más **grandes** (W, Y, R) son las flechas más **altas**. Aminoácidos parecidos tienen flechas **parecidas**.
+
+**Cómo se lee el panel B.** Se recorre la secuencia **sumando** la propiedad de cada residuo, uno tras otro. El eje X es la **posición** en la secuencia y el Y, la **suma acumulada**. Un tramo que **sube** es una zona **hidrofóbica** (por ejemplo, un segmento que se entierra o que atraviesa la membrana); un tramo que **baja**, una zona **polar**.
+
+**Para qué sirve.** Si haces el recorrido de la **misma proteína en varias especies** y salen **casi iguales**, la proteína tiene un **patrón de propiedades conservado** en la evolución: aunque cambien residuos concretos, se cambian por otros **parecidos** (de flecha parecida), y se conservan el plegamiento y la función. Las pequeñas diferencias son las **mutaciones** de cada rama evolutiva.
+
+> **Si te lo preguntan:** representar cada aminoácido como un **vector de propiedades fisicoquímicas** (hidropatía, volumen…) permite convertir una secuencia en un **perfil numérico**. Si los perfiles de una proteína en varias especies son casi iguales, las sustituciones son **conservativas** y la estructura y la función se conservan.

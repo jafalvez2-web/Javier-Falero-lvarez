@@ -145,7 +145,7 @@ Va en el **Tema 1**: apartado 11, paso 3 (método de 6 pasos) y ejercicios propu
 - Fig. 4 (índice de hidropatía, Wimley y White) → **T1**, apartado 2.4 (es la diapositiva T1 p. 8).
 - Figs. 6–8 (GXXXG y AXXXA, Kleiger 2002) → **T1**, apartado 7.2 (diapositiva T1 p. 29).
 - Figs. 13–14 (oligoglicina por dinámica molecular, Liu, Ponder y Marshall 2014) y 15–16 (vimentina estirada por dinámica molecular, Qin et al. 2009) → **T8 Dinámica** (pendiente). Imágenes ya hechas: `img/emm01/pf_polygly.jpg` y `pf_vim.jpg`.
-- Figs. 1–2 (paradoja de la cisteína), 3 y 5 (Wimley-White: longitud del péptido y octanol), 9 (MMP/TIMP) y 10–12 (aminoácidos como vectores) → **no aparecen en las diapositivas de ningún tema**. Están fuera de los apuntes hasta que Javier confirme si se vieron en clase (imágenes guardadas: `pf_cys`, `pf_ww`, `r_mmp_*`, `pf_vect`).
+- Figs. 1–2 (paradoja de la cisteína), 3 y 5 (Wimley-White: longitud del péptido y octanol), 9 (MMP/TIMP) y 10–12 (aminoácidos como vectores) → **no aparecen en las diapositivas ni se vieron en clase**. Van explicadas en el **T1, apartado 15 (extra, por si acaso)**.
 
 Sección «Tema 2» → T2 (P4 y P5). «Tema 3 SAXS» → **T4**. «Tema 4 RMN» → **T7, T8, T10**. «Tema 9» → **T9**.
 
