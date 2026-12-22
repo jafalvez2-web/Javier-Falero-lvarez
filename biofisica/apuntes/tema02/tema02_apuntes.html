@@ -35,6 +35,8 @@
   th { background: #f7f3ec; color: #7a5f3f; }
   sub, sup { line-height: 0; }
   svg text { font-family: Carlito, "Liberation Sans", sans-serif; }
+  svg text:not([fill="#fff"]) { paint-order: stroke; stroke: #fff; stroke-width: 3px; stroke-linejoin: round; }
+  svg g[fill="#fff"] text { stroke: none; }
 </style>
 </head>
 <body>

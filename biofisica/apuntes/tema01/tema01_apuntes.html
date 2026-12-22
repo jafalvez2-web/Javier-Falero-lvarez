@@ -35,9 +35,42 @@
   th { background: #f7f3ec; color: #7a5f3f; }
   sub, sup { line-height: 0; }
   svg text { font-family: Carlito, "Liberation Sans", sans-serif; }
+  svg text:not([fill="#fff"]) { paint-order: stroke; stroke: #fff; stroke-width: 3px; stroke-linejoin: round; }
+  svg g[fill="#fff"] text { stroke: none; }
 </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute"><defs>
+<marker id="ak" markerUnits="userSpaceOnUse" viewBox="0 0 10 10" markerWidth="9" markerHeight="9" refX="8" refY="5" orient="auto-start-reverse"><path d="M0,1 L10,5 L0,9 z" fill="#222"/></marker>
+<marker id="ar" markerUnits="userSpaceOnUse" viewBox="0 0 10 10" markerWidth="9" markerHeight="9" refX="8" refY="5" orient="auto-start-reverse"><path d="M0,1 L10,5 L0,9 z" fill="#c0392b"/></marker>
+<marker id="ab" markerUnits="userSpaceOnUse" viewBox="0 0 10 10" markerWidth="9" markerHeight="9" refX="8" refY="5" orient="auto-start-reverse"><path d="M0,1 L10,5 L0,9 z" fill="#2f66b3"/></marker>
+<marker id="ag" markerUnits="userSpaceOnUse" viewBox="0 0 10 10" markerWidth="9" markerHeight="9" refX="8" refY="5" orient="auto-start-reverse"><path d="M0,1 L10,5 L0,9 z" fill="#2e7d4f"/></marker>
+<marker id="ao" markerUnits="userSpaceOnUse" viewBox="0 0 10 10" markerWidth="9" markerHeight="9" refX="8" refY="5" orient="auto-start-reverse"><path d="M0,1 L10,5 L0,9 z" fill="#d9822b"/></marker>
+<filter id="sh" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000" flood-opacity=".2"/></filter>
+<radialGradient id="gpos" cx=".35" cy=".3" r=".75"><stop offset="0" stop-color="#ffd9d2"/><stop offset=".55" stop-color="#e2604f"/><stop offset="1" stop-color="#9c2a1c"/></radialGradient>
+<radialGradient id="gneg" cx=".35" cy=".3" r=".75"><stop offset="0" stop-color="#dbe8fb"/><stop offset=".55" stop-color="#4f86d6"/><stop offset="1" stop-color="#1d4a8c"/></radialGradient>
+<radialGradient id="gk" cx=".35" cy=".3" r=".75"><stop offset="0" stop-color="#efe2fb"/><stop offset=".55" stop-color="#9a6bd0"/><stop offset="1" stop-color="#5a3290"/></radialGradient>
+<radialGradient id="gbola" cx=".35" cy=".3" r=".75"><stop offset="0" stop-color="#fff0d6"/><stop offset=".55" stop-color="#eea040"/><stop offset="1" stop-color="#a8620d"/></radialGradient>
+<radialGradient id="gesfera" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#ffffff"/><stop offset=".55" stop-color="#ead7b9"/><stop offset="1" stop-color="#b08a58"/></radialGradient>
+<radialGradient id="gesfera2" cx=".35" cy=".3" r=".75"><stop offset="0" stop-color="#e9dcfb"/><stop offset=".55" stop-color="#8e63c8"/><stop offset="1" stop-color="#4b2a7a"/></radialGradient>
+<radialGradient id="gdiam" cx=".35" cy=".3" r=".75"><stop offset="0" stop-color="#ffffff"/><stop offset=".55" stop-color="#9fd0f0"/><stop offset="1" stop-color="#3f7fb0"/></radialGradient>
+<radialGradient id="gcel" cx=".4" cy=".35" r=".75"><stop offset="0" stop-color="#fffaf1"/><stop offset=".7" stop-color="#f6dcb0"/><stop offset="1" stop-color="#dcae6c"/></radialGradient>
+<linearGradient id="gvidrio" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#c9d6e3"/><stop offset=".2" stop-color="#ffffff"/><stop offset=".55" stop-color="#e8eff6"/><stop offset="1" stop-color="#b3c2d2"/></linearGradient>
+<linearGradient id="gagua" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3f7fd0"/><stop offset=".3" stop-color="#8fc1f0"/><stop offset=".6" stop-color="#5d9be0"/><stop offset="1" stop-color="#2c63b0"/></linearGradient>
+<linearGradient id="gmad" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9a6535"/><stop offset=".4" stop-color="#d9a774"/><stop offset="1" stop-color="#8a5629"/></linearGradient>
+<linearGradient id="gmetal" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8f98a2"/><stop offset=".4" stop-color="#eef1f4"/><stop offset="1" stop-color="#7f8892"/></linearGradient>
+<linearGradient id="grojo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f08a7e"/><stop offset="1" stop-color="#c0392b"/></linearGradient>
+<linearGradient id="gazul" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8fb8ee"/><stop offset="1" stop-color="#2f66b3"/></linearGradient>
+<linearGradient id="gmor" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d6a6d6"/><stop offset="1" stop-color="#8e5a9e"/></linearGradient>
+<linearGradient id="gverde" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7fcf95"/><stop offset="1" stop-color="#2e7d4f"/></linearGradient>
+<linearGradient id="gverde2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5fb07a"/><stop offset="1" stop-color="#1f5a35"/></linearGradient>
+<linearGradient id="gbarra" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e08a2c"/><stop offset="1" stop-color="#f3b46a"/></linearGradient>
+<linearGradient id="glosa" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f1d2a8"/><stop offset="1" stop-color="#d6a96d"/></linearGradient>
+<linearGradient id="gdep" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#c9b08e"/><stop offset=".45" stop-color="#f6eddf"/><stop offset="1" stop-color="#b0916a"/></linearGradient>
+<linearGradient id="gcielo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dcebf9"/><stop offset="1" stop-color="#ffffff"/></linearGradient>
+<linearGradient id="gmont" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c8b496"/><stop offset=".5" stop-color="#9c8664"/><stop offset="1" stop-color="#6e8b5a"/></linearGradient>
+<linearGradient id="grampa" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e06a5a"/><stop offset="1" stop-color="#5fb07a"/></linearGradient>
+</defs></svg>
 
 <h1>TEMA 1 : BIOENERGÉTICA</h1>
 <hr class="regla">
@@ -70,49 +103,45 @@
 <p>Hay tres tipos de sistemas según lo que pueden intercambiar con el entorno, y es un clásico de test:</p>
 
 <figure>
-<svg viewBox="0 0 600 250" xmlns="http://www.w3.org/2000/svg">
-<defs>
-  <linearGradient id="agua1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9cc9f0"/><stop offset="1" stop-color="#3b7dd8"/></linearGradient>
-  <linearGradient id="vidrio1" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff" stop-opacity=".9"/><stop offset=".5" stop-color="#dfe9f3" stop-opacity=".5"/><stop offset="1" stop-color="#ffffff" stop-opacity=".9"/></linearGradient>
-  <linearGradient id="termo1" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8a8f98"/><stop offset=".45" stop-color="#e6e8ec"/><stop offset="1" stop-color="#7c818a"/></linearGradient>
-  <marker markerUnits="userSpaceOnUse" id="fr1" markerWidth="9" markerHeight="9" refX="6" refY="4" viewBox="0 0 8 8" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#d9534f"/></marker>
-  <marker markerUnits="userSpaceOnUse" id="fv1" markerWidth="9" markerHeight="9" refX="6" refY="4" viewBox="0 0 8 8" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#3a9b5c"/></marker>
-</defs>
-<!-- ABIERTO -->
-<rect x="5" y="5" width="190" height="240" rx="10" fill="#f7f3ec"/>
-<text x="100" y="26" text-anchor="middle" font-size="16" font-weight="700" fill="#111">ABIERTO</text>
-<path d="M60,90 L60,190 Q60,205 75,205 L125,205 Q140,205 140,190 L140,90" fill="url(#vidrio1)" stroke="#6b7a8c" stroke-width="2"/>
-<path d="M62,130 L62,190 Q62,203 75,203 L125,203 Q138,203 138,190 L138,130 Z" fill="url(#agua1)"/>
-<path d="M85,85 q-6,-10 0,-20 q6,-10 0,-20" fill="none" stroke="#7aa7d6" stroke-width="2.5" marker-end="url(#fv1)"/>
-<path d="M112,85 q-6,-10 0,-20 q6,-10 0,-20" fill="none" stroke="#7aa7d6" stroke-width="2.5" marker-end="url(#fv1)"/>
-<text x="140" y="56" font-size="11" fill="#3a9b5c">sale vapor</text>
-<text x="140" y="68" font-size="11" fill="#3a9b5c">(materia)</text>
-<path d="M18,175 q8,-6 16,0 q8,6 16,0" fill="none" stroke="#d9534f" stroke-width="2.5" marker-end="url(#fr1)"/>
-<text x="10" y="200" font-size="11" fill="#d9534f">calor</text>
-<text x="100" y="228" text-anchor="middle" font-size="12" fill="#333">materia: <tspan font-weight="700" fill="#3a9b5c">sí</tspan> · energía: <tspan font-weight="700" fill="#3a9b5c">sí</tspan></text>
-<!-- CERRADO -->
-<rect x="205" y="5" width="190" height="240" rx="10" fill="#f7f3ec"/>
-<text x="300" y="26" text-anchor="middle" font-size="16" font-weight="700" fill="#111">CERRADO</text>
-<path d="M260,90 L260,190 Q260,205 275,205 L325,205 Q340,205 340,190 L340,90" fill="url(#vidrio1)" stroke="#6b7a8c" stroke-width="2"/>
-<path d="M262,130 L262,190 Q262,203 275,203 L325,203 Q338,203 338,190 L338,130 Z" fill="url(#agua1)"/>
-<rect x="252" y="80" width="96" height="12" rx="4" fill="#a7744a"/>
-<text x="300" y="70" text-anchor="middle" font-size="11" fill="#7a5f3f">tapa: la materia no sale</text>
-<path d="M218,175 q8,-6 16,0 q8,6 16,0" fill="none" stroke="#d9534f" stroke-width="2.5" marker-end="url(#fr1)"/>
-<path d="M346,160 q8,-6 16,0 q8,6 16,0" fill="none" stroke="#d9534f" stroke-width="2.5" marker-end="url(#fr1)"/>
-<text x="210" y="200" font-size="11" fill="#d9534f">calor</text>
-<text x="350" y="185" font-size="11" fill="#d9534f">calor</text>
-<text x="300" y="228" text-anchor="middle" font-size="12" fill="#333">materia: <tspan font-weight="700" fill="#d9534f">no</tspan> · energía: <tspan font-weight="700" fill="#3a9b5c">sí</tspan></text>
-<!-- AISLADO -->
-<rect x="405" y="5" width="190" height="240" rx="10" fill="#f7f3ec"/>
-<text x="500" y="26" text-anchor="middle" font-size="16" font-weight="700" fill="#111">AISLADO</text>
-<rect x="455" y="70" width="90" height="140" rx="16" fill="url(#termo1)" stroke="#555" stroke-width="2"/>
-<rect x="467" y="82" width="66" height="116" rx="10" fill="#f2f2f2" stroke="#999" stroke-dasharray="4 3"/>
-<path d="M469,140 L531,140 L531,188 Q531,196 523,196 L477,196 Q469,196 469,188 Z" fill="url(#agua1)"/>
-<rect x="470" y="58" width="60" height="16" rx="5" fill="#555"/>
-<path d="M420,150 q8,-6 16,0" fill="none" stroke="#d9534f" stroke-width="3"/>
-<line x1="418" y1="140" x2="440" y2="160" stroke="#111" stroke-width="3"/><line x1="440" y1="140" x2="418" y2="160" stroke="#111" stroke-width="3"/>
-<text x="500" y="228" text-anchor="middle" font-size="12" fill="#333">materia: <tspan font-weight="700" fill="#d9534f">no</tspan> · energía: <tspan font-weight="700" fill="#d9534f">no</tspan></text>
-<text x="500" y="47" text-anchor="middle" font-size="11" fill="#555">(como un termo ideal)</text>
+<svg viewBox="0 0 600 262" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#sh)"><rect x="8" y="8" width="186" height="244" rx="12" fill="#f7f3ec"/><rect x="207" y="8" width="186" height="244" rx="12" fill="#f7f3ec"/><rect x="406" y="8" width="186" height="244" rx="12" fill="#f7f3ec"/></g>
+<text x="101" y="32" text-anchor="middle" font-size="16" font-weight="700">ABIERTO</text>
+<text x="300" y="32" text-anchor="middle" font-size="16" font-weight="700">CERRADO</text>
+<text x="499" y="32" text-anchor="middle" font-size="16" font-weight="700">AISLADO</text>
+<!-- vaso abierto -->
+<path d="M61,100 V195 A40,9 0 0 0 141,195 V100" fill="url(#gvidrio)" stroke="#6b7a8c" stroke-width="1.5"/>
+<path d="M62,140 V195 A39,8 0 0 0 140,195 V140 Z" fill="url(#gagua)"/>
+<ellipse cx="101" cy="140" rx="39" ry="8" fill="#bfe0fb" stroke="#7fb3e6"/>
+<ellipse cx="101" cy="100" rx="40" ry="9" fill="none" stroke="#6b7a8c" stroke-width="1.5"/>
+<path d="M88,128 q-5,-9 0,-18 q5,-9 0,-18 q-5,-9 0,-18" fill="none" stroke="#2e7d4f" stroke-width="2" marker-end="url(#ag)"/>
+<path d="M112,128 q-5,-9 0,-18 q5,-9 0,-18 q-5,-9 0,-18" fill="none" stroke="#2e7d4f" stroke-width="2" marker-end="url(#ag)"/>
+<text x="128" y="62" font-size="11" fill="#2e7d4f" font-weight="700">sale vapor</text>
+<text x="128" y="75" font-size="11" fill="#2e7d4f">(materia)</text>
+<path d="M18,168 q7,-6 14,0 q7,6 14,0" fill="none" stroke="#c0392b" stroke-width="2" marker-end="url(#ar)"/>
+<text x="18" y="190" font-size="11" fill="#c0392b" font-weight="700">calor</text>
+<text x="101" y="234" text-anchor="middle" font-size="12">materia: <tspan font-weight="700" fill="#2e7d4f">sí</tspan> · energía: <tspan font-weight="700" fill="#2e7d4f">sí</tspan></text>
+<!-- vaso cerrado -->
+<path d="M260,100 V195 A40,9 0 0 0 340,195 V100" fill="url(#gvidrio)" stroke="#6b7a8c" stroke-width="1.5"/>
+<path d="M261,140 V195 A39,8 0 0 0 339,195 V140 Z" fill="url(#gagua)"/>
+<ellipse cx="300" cy="140" rx="39" ry="8" fill="#bfe0fb" stroke="#7fb3e6"/>
+<path d="M255,92 v9 A45,10 0 0 0 345,101 v-9" fill="#7d5230"/>
+<ellipse cx="300" cy="92" rx="45" ry="10" fill="url(#gmad)"/>
+<text x="300" y="66" text-anchor="middle" font-size="11" fill="#7a5f3f" font-weight="700">tapa: la materia no sale</text>
+<path d="M217,168 q7,-6 14,0 q7,6 14,0" fill="none" stroke="#c0392b" stroke-width="2" marker-end="url(#ar)"/>
+<path d="M348,150 q7,-6 14,0 q7,6 14,0" fill="none" stroke="#c0392b" stroke-width="2" marker-end="url(#ar)"/>
+<text x="217" y="190" font-size="11" fill="#c0392b" font-weight="700">calor</text>
+<text x="352" y="175" font-size="11" fill="#c0392b" font-weight="700">calor</text>
+<text x="300" y="234" text-anchor="middle" font-size="12">materia: <tspan font-weight="700" fill="#c0392b">no</tspan> · energía: <tspan font-weight="700" fill="#2e7d4f">sí</tspan></text>
+<!-- termo -->
+<rect x="460" y="72" width="80" height="140" rx="18" fill="url(#gmetal)" stroke="#555" stroke-width="1.2"/>
+<ellipse cx="500" cy="74" rx="34" ry="7" fill="#c9ced4" stroke="#777"/>
+<rect x="474" y="54" width="52" height="20" rx="5" fill="#4a4f57"/>
+<ellipse cx="500" cy="54" rx="26" ry="5" fill="#6a7079"/>
+<rect x="470" y="88" width="16" height="110" rx="6" fill="#fff" opacity=".35"/>
+<path d="M418,145 q7,-6 14,0 q7,6 14,0" fill="none" stroke="#c0392b" stroke-width="2"/>
+<line x1="426" y1="133" x2="446" y2="157" stroke="#222" stroke-width="2.5"/><line x1="446" y1="133" x2="426" y2="157" stroke="#222" stroke-width="2.5"/>
+<text x="499" y="50" text-anchor="middle" font-size="11" fill="#555">(un termo ideal)</text>
+<text x="499" y="234" text-anchor="middle" font-size="12">materia: <tspan font-weight="700" fill="#c0392b">no</tspan> · energía: <tspan font-weight="700" fill="#c0392b">no</tspan></text>
 </svg>
 <figcaption>Los tres tipos de sistemas. Una célula es un sistema abierto: entra y sale materia y energía.</figcaption>
 </figure>
@@ -133,39 +162,24 @@
 </div>
 
 <figure>
-<svg viewBox="0 0 600 200" xmlns="http://www.w3.org/2000/svg">
-<defs>
-  <linearGradient id="rojo2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f08a7e"/><stop offset="1" stop-color="#c0392b"/></linearGradient>
-  <linearGradient id="azul2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8fb8ee"/><stop offset="1" stop-color="#2f66b3"/></linearGradient>
-  <linearGradient id="mor2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d6a6d6"/><stop offset="1" stop-color="#8e5a9e"/></linearGradient>
-  <marker markerUnits="userSpaceOnUse" id="fq2" markerWidth="11" markerHeight="11" refX="8" refY="5.5" viewBox="0 0 10 10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e08a2c"/></marker>
-</defs>
-<!-- bloque caliente 3D -->
-<polygon points="40,70 120,70 140,52 60,52" fill="#f3a79c"/>
-<polygon points="120,70 140,52 140,132 120,150" fill="#a93226"/>
-<rect x="40" y="70" width="80" height="80" fill="url(#rojo2)"/>
+<svg viewBox="0 0 600 205" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#sh)">
+<polygon points="40,70 120,70 140,52 60,52" fill="#f3a79c"/><polygon points="120,70 140,52 140,132 120,150" fill="#a93226"/><rect x="40" y="70" width="80" height="80" fill="url(#grojo)"/>
+<polygon points="200,70 280,70 300,52 220,52" fill="#b5cff3"/><polygon points="280,70 300,52 300,132 280,150" fill="#24508c"/><rect x="200" y="70" width="80" height="80" fill="url(#gazul)"/>
+<polygon points="395,70 475,70 495,52 415,52" fill="#e5c4e5"/><polygon points="475,70 495,52 495,132 475,150" fill="#6d3f7d"/><rect x="395" y="70" width="80" height="80" fill="url(#gmor)"/>
+<polygon points="500,70 580,70 598,54 518,54" fill="#e5c4e5"/><rect x="500" y="70" width="80" height="80" fill="url(#gmor)"/>
+</g>
 <text x="80" y="115" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">80 °C</text>
-<!-- bloque frío -->
-<polygon points="200,70 280,70 300,52 220,52" fill="#b5cff3"/>
-<polygon points="280,70 300,52 300,132 280,150" fill="#24508c"/>
-<rect x="200" y="70" width="80" height="80" fill="url(#azul2)"/>
 <text x="240" y="115" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">20 °C</text>
-<path d="M128,100 C150,85 170,115 192,100" fill="none" stroke="#e08a2c" stroke-width="2.5" marker-end="url(#fq2)"/>
-<text x="160" y="80" text-anchor="middle" font-size="14" font-weight="700" fill="#e08a2c">Q</text>
-<text x="170" y="180" text-anchor="middle" font-size="12" fill="#333">ANTES: la energía pasa del caliente al frío.</text>
-<text x="170" y="195" text-anchor="middle" font-size="12" fill="#333">Eso que pasa es el <tspan font-weight="700">calor</tspan>.</text>
-<!-- flecha a después -->
-<text x="355" y="108" font-size="26" fill="#9b7b55">→</text>
-<!-- después -->
-<polygon points="400,70 480,70 500,52 420,52" fill="#e5c4e5"/>
-<polygon points="480,70 500,52 500,132 480,150" fill="#6d3f7d"/>
-<rect x="400" y="70" width="80" height="80" fill="url(#mor2)"/>
-<text x="440" y="115" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">50 °C</text>
-<polygon points="505,70 585,70 600,55 520,55" fill="#e5c4e5"/>
-<rect x="505" y="70" width="80" height="80" fill="url(#mor2)"/>
-<text x="545" y="115" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">50 °C</text>
-<text x="492" y="180" text-anchor="middle" font-size="12" fill="#333">DESPUÉS: misma temperatura,</text>
-<text x="492" y="195" text-anchor="middle" font-size="12" fill="#333">ya no pasa calor (equilibrio térmico).</text>
+<text x="435" y="115" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">50 °C</text>
+<text x="540" y="115" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">50 °C</text>
+<path d="M146,100 C160,88 175,112 192,100" fill="none" stroke="#d9822b" stroke-width="2.5" marker-end="url(#ao)"/>
+<text x="168" y="84" text-anchor="middle" font-size="14" font-weight="700" fill="#d9822b">Q</text>
+<text x="347" y="110" text-anchor="middle" font-size="24" fill="#9b7b55">→</text>
+<text x="170" y="180" text-anchor="middle" font-size="12">ANTES: la energía pasa del caliente al frío.</text>
+<text x="170" y="196" text-anchor="middle" font-size="12">Eso que pasa es el <tspan font-weight="700">calor</tspan>.</text>
+<text x="490" y="180" text-anchor="middle" font-size="12">DESPUÉS: misma temperatura,</text>
+<text x="490" y="196" text-anchor="middle" font-size="12">ya no pasa calor (equilibrio térmico).</text>
 </svg>
 <figcaption>Ninguno de los dos bloques «tiene» calor: cada uno tiene energía interna. El calor es solo lo que viaja de uno a otro.</figcaption>
 </figure>
@@ -173,36 +187,32 @@
 <p>El <b>trabajo</b> es la energía que se transfiere de un objeto a otro como resultado de un cambio de volumen. El ejemplo típico es un gas dentro de un cilindro con un pistón: si el gas se expande, empuja el pistón y hace trabajo. De ahí sale su expresión, que conviene saber de dónde viene:</p>
 
 <figure>
-<svg viewBox="0 0 600 210" xmlns="http://www.w3.org/2000/svg">
-<defs>
-  <linearGradient id="cil3" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#b9c3cf"/><stop offset=".5" stop-color="#eef2f6"/><stop offset="1" stop-color="#aab4c0"/></linearGradient>
-  <linearGradient id="pist3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d7a86e"/><stop offset="1" stop-color="#8a5a2b"/></linearGradient>
-  <marker markerUnits="userSpaceOnUse" id="fa3" markerWidth="11" markerHeight="11" refX="8" refY="5.5" viewBox="0 0 10 10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#111"/></marker>
-  <marker markerUnits="userSpaceOnUse" id="fa3b" markerWidth="10" markerHeight="10" refX="3" refY="5" orient="auto"><path d="M10,0 L0,5 L10,10 z" fill="#111"/></marker>
-</defs>
-<!-- cilindro -->
-<rect x="60" y="40" width="150" height="150" fill="url(#cil3)" stroke="#556" stroke-width="2"/>
-<rect x="62" y="110" width="146" height="78" fill="#cfe3f7" opacity=".7"/>
-<g fill="#3b7dd8">
-<circle cx="80" cy="130" r="5"/><circle cx="110" cy="160" r="5"/><circle cx="140" cy="125" r="5"/><circle cx="175" cy="150" r="5"/><circle cx="95" cy="175" r="5"/><circle cx="160" cy="178" r="5"/><circle cx="190" cy="128" r="5"/><circle cx="125" cy="145" r="5"/>
-</g>
-<rect x="58" y="96" width="154" height="16" fill="url(#pist3)" stroke="#5a3a1a"/>
-<rect x="128" y="40" width="14" height="56" fill="#8a5a2b"/>
-<rect x="58" y="66" width="154" height="16" fill="#d7a86e" opacity=".35" stroke="#8a5a2b" stroke-dasharray="5 4"/>
-<line x1="225" y1="104" x2="225" y2="74" stroke="#111" stroke-width="2.0" marker-end="url(#fa3)" marker-start="url(#fa3b)"/>
-<text x="232" y="94" font-size="14" font-weight="700">dx</text>
-<text x="20" y="108" font-size="13" fill="#7a5f3f">pistón</text>
-<text x="20" y="160" font-size="13" fill="#3b7dd8">gas</text>
-<path d="M135,96 L135,62" stroke="#d9534f" stroke-width="2.5" marker-end="url(#fa3)"/>
-<text x="145" y="60" font-size="14" font-weight="700" fill="#d9534f">F</text>
-<text x="135" y="205" text-anchor="middle" font-size="12" fill="#333">Área del pistón = A</text>
-<!-- explicación -->
-<text x="290" y="60" font-size="14" fill="#111">El gas empuja el pistón con una fuerza F</text>
-<text x="290" y="80" font-size="14" fill="#111">y lo mueve una distancia dx.</text>
-<text x="290" y="110" font-size="14" fill="#111">Trabajo = fuerza × distancia:</text>
+<svg viewBox="0 0 600 225" xmlns="http://www.w3.org/2000/svg">
+<!-- cilindro de vidrio 3D -->
+<ellipse cx="135" cy="200" rx="78" ry="12" fill="#000" opacity=".12"/>
+<path d="M60,45 V195 A75,12 0 0 0 210,195 V45" fill="url(#gvidrio)" stroke="#6b7a8c" stroke-width="1.5"/>
+<path d="M61,110 V195 A74,11 0 0 0 209,195 V110 Z" fill="#d7e9fa" opacity=".8"/>
+<g><circle cx="85" cy="140" r="6" fill="url(#gneg)"/><circle cx="115" cy="170" r="6" fill="url(#gneg)"/><circle cx="145" cy="135" r="6" fill="url(#gneg)"/><circle cx="178" cy="160" r="6" fill="url(#gneg)"/><circle cx="98" cy="190" r="6" fill="url(#gneg)"/><circle cx="160" cy="192" r="6" fill="url(#gneg)"/><circle cx="192" cy="132" r="6" fill="url(#gneg)"/><circle cx="128" cy="155" r="6" fill="url(#gneg)"/></g>
+<!-- pistón fantasma (posición final) -->
+<ellipse cx="135" cy="72" rx="74" ry="11" fill="none" stroke="#8a5a2b" stroke-dasharray="5 4"/>
+<!-- pistón -->
+<path d="M61,100 v10 A74,11 0 0 0 209,110 v-10" fill="#7d5230"/>
+<ellipse cx="135" cy="100" rx="74" ry="11" fill="url(#gmad)"/>
+<rect x="128" y="25" width="14" height="75" fill="url(#gmetal)" stroke="#666" stroke-width=".8"/>
+<ellipse cx="135" cy="45" rx="75" ry="12" fill="none" stroke="#6b7a8c" stroke-width="1.5"/>
+<line x1="230" y1="100" x2="230" y2="72" stroke="#222" stroke-width="1.5" marker-start="url(#ak)" marker-end="url(#ak)"/>
+<text x="238" y="91" font-size="14" font-weight="700">dx</text>
+<line x1="175" y1="96" x2="175" y2="64" stroke="#c0392b" stroke-width="2.2" marker-end="url(#ar)"/>
+<text x="182" y="62" font-size="14" font-weight="700" fill="#c0392b">F</text>
+<text x="18" y="105" font-size="13" fill="#7a5f3f" font-weight="700">pistón</text>
+<text x="25" y="160" font-size="13" fill="#2f66b3" font-weight="700">gas</text>
+<text x="135" y="222" text-anchor="middle" font-size="12">Área del pistón = A</text>
+<text x="290" y="60" font-size="14">El gas empuja el pistón con una fuerza F</text>
+<text x="290" y="80" font-size="14">y lo mueve una distancia dx.</text>
+<text x="290" y="110" font-size="14">Trabajo = fuerza × distancia:</text>
 <text x="300" y="135" font-size="15" font-weight="700" fill="#9b7b55">dW = F·dx</text>
-<text x="290" y="160" font-size="14" fill="#111">Como presión = fuerza / área, F = P·A,</text>
-<text x="290" y="180" font-size="14" fill="#111">y A·dx es lo que ha crecido el volumen (dV):</text>
+<text x="290" y="160" font-size="14">Como presión = fuerza / área, F = P·A,</text>
+<text x="290" y="180" font-size="14">y A·dx es lo que ha crecido el volumen (dV):</text>
 <text x="300" y="203" font-size="15" font-weight="700" fill="#9b7b55">dW = P·A·dx = P·dV</text>
 </svg>
 <figcaption>De dónde sale dW = P·dV: un gas que empuja un pistón.</figcaption>
@@ -220,31 +230,23 @@
 
 <figure>
 <svg viewBox="0 0 600 240" xmlns="http://www.w3.org/2000/svg">
-<defs>
-  <radialGradient id="esf4" cx=".35" cy=".35" r=".7"><stop offset="0" stop-color="#ffffff"/><stop offset=".6" stop-color="#e8d6bb"/><stop offset="1" stop-color="#b58c5a"/></radialGradient>
-  <marker markerUnits="userSpaceOnUse" id="fg4" markerWidth="11" markerHeight="11" refX="8" refY="5.5" viewBox="0 0 10 10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3a9b5c"/></marker>
-  <marker markerUnits="userSpaceOnUse" id="fr4" markerWidth="11" markerHeight="11" refX="8" refY="5.5" viewBox="0 0 10 10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#d9534f"/></marker>
-</defs>
-<ellipse cx="300" cy="210" rx="80" ry="10" fill="#000" opacity=".12"/>
-<circle cx="300" cy="120" r="78" fill="url(#esf4)" stroke="#9b7b55" stroke-width="2"/>
-<text x="300" y="116" text-anchor="middle" font-size="18" font-weight="700" fill="#5a3a1a">SISTEMA</text>
-<text x="300" y="138" text-anchor="middle" font-size="13" fill="#5a3a1a">«convenio egoísta»</text>
-<!-- entra calor -->
-<line x1="90" y1="70" x2="215" y2="95" stroke="#3a9b5c" stroke-width="2.5" marker-end="url(#fg4)"/>
-<text x="40" y="52" font-size="15" font-weight="700" fill="#3a9b5c">q &gt; 0</text>
-<text x="40" y="68" font-size="12" fill="#333">le añaden calor</text>
-<!-- entra trabajo -->
-<line x1="90" y1="185" x2="215" y2="155" stroke="#3a9b5c" stroke-width="2.5" marker-end="url(#fg4)"/>
-<text x="40" y="205" font-size="15" font-weight="700" fill="#3a9b5c">w &gt; 0</text>
-<text x="40" y="221" font-size="12" fill="#333">lo comprimen (trabajo sobre él)</text>
-<!-- sale calor -->
-<line x1="385" y1="95" x2="510" y2="70" stroke="#d9534f" stroke-width="2.5" marker-end="url(#fr4)"/>
-<text x="470" y="52" font-size="15" font-weight="700" fill="#d9534f">q &lt; 0</text>
-<text x="470" y="68" font-size="12" fill="#333">pierde calor</text>
-<!-- sale trabajo -->
-<line x1="385" y1="155" x2="510" y2="185" stroke="#d9534f" stroke-width="2.5" marker-end="url(#fr4)"/>
-<text x="470" y="205" font-size="15" font-weight="700" fill="#d9534f">w &lt; 0</text>
-<text x="470" y="221" font-size="12" fill="#333">se expande (hace trabajo)</text>
+<ellipse cx="300" cy="212" rx="80" ry="10" fill="#000" opacity=".13"/>
+<circle cx="300" cy="120" r="78" fill="url(#gesfera)" stroke="#9b7b55" stroke-width="1.5"/>
+<ellipse cx="275" cy="80" rx="30" ry="16" fill="#fff" opacity=".45"/>
+<text x="300" y="118" text-anchor="middle" font-size="18" font-weight="700" fill="#5a3a1a">SISTEMA</text>
+<text x="300" y="139" text-anchor="middle" font-size="13" fill="#5a3a1a">«convenio egoísta»</text>
+<line x1="95" y1="75" x2="218" y2="98" stroke="#2e7d4f" stroke-width="2.5" marker-end="url(#ag)"/>
+<text x="40" y="52" font-size="15" font-weight="700" fill="#2e7d4f">q &gt; 0</text>
+<text x="40" y="68" font-size="12">le añaden calor</text>
+<line x1="95" y1="180" x2="218" y2="152" stroke="#2e7d4f" stroke-width="2.5" marker-end="url(#ag)"/>
+<text x="40" y="205" font-size="15" font-weight="700" fill="#2e7d4f">w &gt; 0</text>
+<text x="40" y="221" font-size="12">lo comprimen (trabajo sobre él)</text>
+<line x1="382" y1="98" x2="505" y2="75" stroke="#c0392b" stroke-width="2.5" marker-end="url(#ar)"/>
+<text x="470" y="52" font-size="15" font-weight="700" fill="#c0392b">q &lt; 0</text>
+<text x="470" y="68" font-size="12">pierde calor</text>
+<line x1="382" y1="152" x2="505" y2="180" stroke="#c0392b" stroke-width="2.5" marker-end="url(#ar)"/>
+<text x="470" y="205" font-size="15" font-weight="700" fill="#c0392b">w &lt; 0</text>
+<text x="470" y="221" font-size="12">se expande (hace trabajo)</text>
 </svg>
 <figcaption>Verde: lo que entra en el sistema (positivo). Rojo: lo que sale (negativo).</figcaption>
 </figure>
@@ -264,27 +266,23 @@
 
 <figure>
 <svg viewBox="0 0 600 250" xmlns="http://www.w3.org/2000/svg">
-<defs>
-  <linearGradient id="mont5" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".25" stop-color="#b9a38a"/><stop offset="1" stop-color="#6e8b5a"/></linearGradient>
-  <linearGradient id="cielo5" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e6f1fb"/><stop offset="1" stop-color="#ffffff"/></linearGradient>
-  <marker markerUnits="userSpaceOnUse" id="fa5" markerWidth="10" markerHeight="10" refX="5" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#111"/></marker>
-</defs>
-<rect x="0" y="0" width="600" height="250" fill="url(#cielo5)"/>
-<polygon points="40,220 230,40 300,95 360,60 560,220" fill="url(#mont5)" stroke="#5c4a36" stroke-width="2"/>
-<polygon points="230,40 255,64 235,58 215,62" fill="#fff"/>
-<!-- camino directo -->
-<path d="M70,215 L228,48" stroke="#d9534f" stroke-width="4" fill="none" stroke-dasharray="1 0"/>
-<!-- camino zigzag -->
-<path d="M70,215 L170,200 L110,175 L190,150 L140,125 L205,100 L170,80 L228,48" stroke="#3b7dd8" stroke-width="4" fill="none"/>
-<circle cx="70" cy="215" r="8" fill="#111"/><text x="45" y="240" font-size="14" font-weight="700">A (salida)</text>
-<circle cx="228" cy="48" r="8" fill="#111"/><text x="240" y="30" font-size="14" font-weight="700">B (cima)</text>
-<!-- altura -->
-<line x1="585" y1="215" x2="585" y2="48" stroke="#111" stroke-width="2.0" marker-end="url(#fa5)"/>
-<line x1="575" y1="215" x2="595" y2="215" stroke="#111"/><line x1="575" y1="48" x2="595" y2="48" stroke="#111"/>
-<text x="575" y="80" text-anchor="end" font-size="13" fill="#111" font-weight="700">altura ganada</text>
-<text x="575" y="96" text-anchor="end" font-size="12" fill="#111">igual por los dos caminos</text>
-<line x1="380" y1="22" x2="405" y2="22" stroke="#d9534f" stroke-width="4"/><text x="411" y="27" font-size="12" fill="#d9534f" font-weight="700">camino corto y empinado</text>
-<line x1="380" y1="42" x2="405" y2="42" stroke="#3b7dd8" stroke-width="4"/><text x="411" y="47" font-size="12" fill="#3b7dd8" font-weight="700">camino largo en zigzag</text>
+<rect x="0" y="0" width="600" height="250" rx="10" fill="url(#gcielo)"/>
+<ellipse cx="300" cy="226" rx="270" ry="10" fill="#000" opacity=".1"/>
+<polygon points="40,222 230,40 300,95 360,60 560,222" fill="url(#gmont)"/>
+<polygon points="230,40 300,95 280,222 250,222" fill="#3d3022" opacity=".28"/>
+<polygon points="360,60 560,222 430,222" fill="#3d3022" opacity=".28"/>
+<polygon points="230,40 252,61 238,57 222,64 214,56" fill="#fff"/>
+<polygon points="360,60 375,73 362,70 350,75 346,72" fill="#fff"/>
+<path d="M70,215 L226,48" stroke="#c0392b" stroke-width="2.5" fill="none"/>
+<path d="M70,215 L170,200 L110,175 L190,150 L140,125 L205,100 L170,80 L226,48" stroke="#2f66b3" stroke-width="2.5" fill="none" stroke-linejoin="round"/>
+<circle cx="70" cy="215" r="7" fill="url(#gesfera2)"/><text x="45" y="242" font-size="14" font-weight="700">A (salida)</text>
+<circle cx="228" cy="46" r="7" fill="url(#gesfera2)"/><text x="160" y="30" font-size="14" font-weight="700">B (cima)</text>
+<line x1="585" y1="215" x2="585" y2="48" stroke="#222" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="575" y1="215" x2="595" y2="215" stroke="#222"/><line x1="575" y1="48" x2="595" y2="48" stroke="#222"/>
+<text x="575" y="80" text-anchor="end" font-size="13" font-weight="700">altura ganada</text>
+<text x="575" y="96" text-anchor="end" font-size="12">igual por los dos caminos</text>
+<line x1="380" y1="22" x2="405" y2="22" stroke="#c0392b" stroke-width="2.5"/><text x="411" y="27" font-size="12" fill="#c0392b" font-weight="700">camino corto y empinado</text>
+<line x1="380" y1="42" x2="405" y2="42" stroke="#2f66b3" stroke-width="2.5"/><text x="411" y="47" font-size="12" fill="#2f66b3" font-weight="700">camino largo en zigzag</text>
 </svg>
 <figcaption>La altura ganada (como E, P, V o T) solo depende de dónde empiezas y dónde acabas. Los kilómetros andados (como Q y W) dependen del camino.</figcaption>
 </figure>
@@ -309,27 +307,21 @@
 <p>Si dos sistemas A y B están en equilibrio térmico con un tercero C, están en equilibrio térmico entre sí. Matemáticamente: si A = C y B = C, entonces A = B.</p>
 
 <figure>
-<svg viewBox="0 0 600 190" xmlns="http://www.w3.org/2000/svg">
-<defs>
-  <linearGradient id="vaso6" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfe3f7"/><stop offset="1" stop-color="#6fa3e0"/></linearGradient>
-</defs>
-<g id="v6">
-<rect x="30" y="70" width="110" height="90" rx="8" fill="url(#vaso6)" stroke="#456" stroke-width="2"/>
+<svg viewBox="0 0 600 210" xmlns="http://www.w3.org/2000/svg">
+<text x="300" y="18" text-anchor="middle" font-size="13">A igual que C, y B igual que C → A y B iguales (misma temperatura: no se pasan calor)</text>
+<g id="vasoT">
+<path d="M40,80 V165 A45,10 0 0 0 130,165 V80" fill="url(#gvidrio)" stroke="#6b7a8c" stroke-width="1.5"/>
+<path d="M41,100 V165 A44,9 0 0 0 129,165 V100 Z" fill="url(#gagua)"/>
+<ellipse cx="85" cy="100" rx="44" ry="9" fill="#bfe0fb" stroke="#7fb3e6"/>
+<ellipse cx="85" cy="80" rx="45" ry="10" fill="none" stroke="#6b7a8c" stroke-width="1.5"/>
+<rect x="80" y="35" width="10" height="110" rx="5" fill="#fff" stroke="#666"/><rect x="82" y="80" width="6" height="62" fill="#c0392b"/><circle cx="85" cy="147" r="9" fill="url(#gpos)"/>
 </g>
-<rect x="245" y="70" width="110" height="90" rx="8" fill="url(#vaso6)" stroke="#456" stroke-width="2"/>
-<rect x="460" y="70" width="110" height="90" rx="8" fill="url(#vaso6)" stroke="#456" stroke-width="2"/>
-<!-- termómetros -->
-<g>
-<rect x="80" y="30" width="10" height="100" rx="5" fill="#fff" stroke="#555"/><rect x="82" y="70" width="6" height="58" fill="#d9534f"/><circle cx="85" cy="132" r="9" fill="#d9534f" stroke="#555"/>
-<rect x="295" y="30" width="10" height="100" rx="5" fill="#fff" stroke="#555"/><rect x="297" y="70" width="6" height="58" fill="#d9534f"/><circle cx="300" cy="132" r="9" fill="#d9534f" stroke="#555"/>
-<rect x="510" y="30" width="10" height="100" rx="5" fill="#fff" stroke="#555"/><rect x="512" y="70" width="6" height="58" fill="#d9534f"/><circle cx="515" cy="132" r="9" fill="#d9534f" stroke="#555"/>
-</g>
-<text x="85" y="185" text-anchor="middle" font-size="18" font-weight="700">A</text>
-<text x="300" y="185" text-anchor="middle" font-size="18" font-weight="700">C</text>
-<text x="515" y="185" text-anchor="middle" font-size="18" font-weight="700">B</text>
-<text x="192" y="120" text-anchor="middle" font-size="22" font-weight="700" fill="#3a9b5c">=</text>
-<text x="408" y="120" text-anchor="middle" font-size="22" font-weight="700" fill="#3a9b5c">=</text>
-<text x="300" y="20" text-anchor="middle" font-size="13" fill="#333">Si A está igual que C, y B está igual que C → A y B están igual (misma temperatura, no se pasan calor)</text>
+<use href="#vasoT" x="215"/><use href="#vasoT" x="430"/>
+<text x="85" y="200" text-anchor="middle" font-size="18" font-weight="700">A</text>
+<text x="300" y="200" text-anchor="middle" font-size="18" font-weight="700">C</text>
+<text x="515" y="200" text-anchor="middle" font-size="18" font-weight="700">B</text>
+<text x="192" y="130" text-anchor="middle" font-size="24" font-weight="700" fill="#2e7d4f">=</text>
+<text x="408" y="130" text-anchor="middle" font-size="24" font-weight="700" fill="#2e7d4f">=</text>
 </svg>
 <figcaption>Es lo que permite usar un termómetro: el termómetro hace de «C».</figcaption>
 </figure>
@@ -344,25 +336,20 @@
 
 <figure>
 <svg viewBox="0 0 600 200" xmlns="http://www.w3.org/2000/svg">
-<defs>
-  <linearGradient id="dep7" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#c9b08e"/><stop offset=".5" stop-color="#f1e6d4"/><stop offset="1" stop-color="#b89a74"/></linearGradient>
-  <marker markerUnits="userSpaceOnUse" id="fg7" markerWidth="11" markerHeight="11" refX="8" refY="5.5" viewBox="0 0 10 10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3a9b5c"/></marker>
-  <marker markerUnits="userSpaceOnUse" id="fr7" markerWidth="11" markerHeight="11" refX="8" refY="5.5" viewBox="0 0 10 10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#d9534f"/></marker>
-</defs>
-<!-- depósito 3D -->
-<ellipse cx="300" cy="45" rx="70" ry="16" fill="#f1e6d4" stroke="#7a5f3f" stroke-width="2"/>
-<path d="M230,45 L230,155 A70,16 0 0 0 370,155 L370,45" fill="url(#dep7)" stroke="#7a5f3f" stroke-width="2"/>
-<path d="M232,100 L232,155 A68,15 0 0 0 368,155 L368,100 A68,15 0 0 1 232,100" fill="#e08a2c" opacity=".55"/>
-<text x="300" y="132" text-anchor="middle" font-size="15" font-weight="700" fill="#5a3a1a">Energía interna E</text>
-<!-- entradas -->
-<line x1="80" y1="70" x2="222" y2="90" stroke="#3a9b5c" stroke-width="2.5" marker-end="url(#fg7)"/>
-<text x="40" y="60" font-size="14" font-weight="700" fill="#3a9b5c">Q (calor que entra)</text>
-<line x1="80" y1="150" x2="222" y2="130" stroke="#3a9b5c" stroke-width="2.5" marker-end="url(#fg7)"/>
-<text x="40" y="175" font-size="14" font-weight="700" fill="#3a9b5c">W (trabajo que recibe)</text>
-<text x="400" y="90" font-size="15" fill="#111">Lo que cambia el depósito:</text>
+<ellipse cx="300" cy="172" rx="80" ry="12" fill="#000" opacity=".12"/>
+<path d="M230,45 L230,155 A70,16 0 0 0 370,155 L370,45" fill="url(#gdep)" stroke="#7a5f3f" stroke-width="1.5"/>
+<path d="M231,100 L231,155 A69,15 0 0 0 369,155 L369,100 A69,15 0 0 1 231,100" fill="#e08a2c" opacity=".6"/>
+<ellipse cx="300" cy="100" rx="69" ry="15" fill="#f0b46c" opacity=".8"/>
+<ellipse cx="300" cy="45" rx="70" ry="16" fill="#f1e6d4" stroke="#7a5f3f" stroke-width="1.5"/>
+<text x="300" y="140" text-anchor="middle" font-size="15" font-weight="700" fill="#5a3a1a">Energía interna E</text>
+<line x1="80" y1="72" x2="222" y2="92" stroke="#2e7d4f" stroke-width="2.5" marker-end="url(#ag)"/>
+<text x="40" y="60" font-size="14" font-weight="700" fill="#2e7d4f">Q (calor que entra)</text>
+<line x1="80" y1="150" x2="222" y2="130" stroke="#2e7d4f" stroke-width="2.5" marker-end="url(#ag)"/>
+<text x="40" y="177" font-size="14" font-weight="700" fill="#2e7d4f">W (trabajo que recibe)</text>
+<text x="400" y="90" font-size="15">Lo que cambia el depósito:</text>
 <text x="410" y="118" font-size="20" font-weight="700" fill="#9b7b55">ΔE = Q + W</text>
-<text x="400" y="150" font-size="12" fill="#333">(si salen, Q o W son negativos</text>
-<text x="400" y="166" font-size="12" fill="#333">y el depósito baja)</text>
+<text x="400" y="150" font-size="12">(si salen, Q o W son negativos</text>
+<text x="400" y="166" font-size="12">y el depósito baja)</text>
 </svg>
 <figcaption>El primer principio es una «contabilidad» de la energía: lo que hay al final es lo que había más lo que ha entrado menos lo que ha salido.</figcaption>
 </figure>
@@ -372,20 +359,23 @@
 <p>La oxidación completa de 1 mol de ácido palmítico, CH₃(CH₂)₁₄COOH + 23 O₂ → 16 CO₂ + 16 H₂O, da a volumen constante ΔE = Q = −9941,4 kJ/mol. ¿Y a presión constante, con el pistón libre?</p>
 <p>El volumen cambia porque cambia el número de moles de gas: se pasa de 23 (O₂) a 16 (CO₂). El agua sale líquida y no cuenta como gas. Así que Δn = 16 − 23 = −7. Como hay menos gas, el volumen disminuye: es el entorno el que <b>empuja el pistón hacia abajo</b> y hace trabajo sobre el sistema, así que W sale positivo:</p>
 <figure>
-<svg viewBox="0 0 600 170" xmlns="http://www.w3.org/2000/svg">
-<defs><marker markerUnits="userSpaceOnUse" id="fa8" markerWidth="11" markerHeight="11" refX="8" refY="5.5" viewBox="0 0 10 10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3a9b5c"/></marker></defs>
-<rect x="40" y="30" width="140" height="130" fill="#e9eef4" stroke="#556" stroke-width="2"/>
-<rect x="38" y="40" width="144" height="12" fill="#a7744a"/>
-<g fill="#3b7dd8"><circle cx="60" cy="70" r="4"/><circle cx="80" cy="90" r="4"/><circle cx="100" cy="65" r="4"/><circle cx="120" cy="100" r="4"/><circle cx="140" cy="75" r="4"/><circle cx="160" cy="95" r="4"/><circle cx="70" cy="120" r="4"/><circle cx="95" cy="140" r="4"/><circle cx="125" cy="130" r="4"/><circle cx="150" cy="145" r="4"/><circle cx="165" cy="120" r="4"/><circle cx="110" cy="80" r="4"/></g>
-<text x="110" y="25" text-anchor="middle" font-size="13" font-weight="700">ANTES: 23 mol de gas</text>
-<text x="255" y="100" font-size="26" fill="#9b7b55">→</text>
-<rect x="330" y="30" width="140" height="130" fill="#e9eef4" stroke="#556" stroke-width="2"/>
-<rect x="328" y="80" width="144" height="12" fill="#a7744a"/>
-<g fill="#7a4fc0"><circle cx="350" cy="110" r="4"/><circle cx="375" cy="130" r="4"/><circle cx="400" cy="105" r="4"/><circle cx="425" cy="140" r="4"/><circle cx="450" cy="115" r="4"/><circle cx="360" cy="148" r="4"/><circle cx="440" cy="150" r="4"/></g>
-<line x1="400" y1="40" x2="400" y2="76" stroke="#3a9b5c" stroke-width="2.5" marker-end="url(#fa8)"/>
-<text x="400" y="25" text-anchor="middle" font-size="13" font-weight="700">DESPUÉS: 16 mol de gas</text>
-<text x="480" y="60" font-size="12" fill="#3a9b5c">el entorno</text>
-<text x="480" y="74" font-size="12" fill="#3a9b5c">empuja: W &gt; 0</text>
+<svg viewBox="0 0 600 190" xmlns="http://www.w3.org/2000/svg">
+<g id="cilP">
+<ellipse cx="110" cy="176" rx="72" ry="10" fill="#000" opacity=".12"/>
+<path d="M40,35 V165 A70,11 0 0 0 180,165 V35" fill="url(#gvidrio)" stroke="#6b7a8c" stroke-width="1.5"/>
+<ellipse cx="110" cy="35" rx="70" ry="11" fill="none" stroke="#6b7a8c" stroke-width="1.5"/>
+</g>
+<use href="#cilP" x="290"/>
+<path d="M41,45 v9 A69,10 0 0 0 179,54 v-9" fill="#7d5230"/><ellipse cx="110" cy="45" rx="69" ry="10" fill="url(#gmad)"/>
+<path d="M331,90 v9 A69,10 0 0 0 469,99 v-9" fill="#7d5230"/><ellipse cx="400" cy="90" rx="69" ry="10" fill="url(#gmad)"/>
+<g><circle cx="62" cy="78" r="5" fill="url(#gneg)"/><circle cx="82" cy="98" r="5" fill="url(#gneg)"/><circle cx="102" cy="73" r="5" fill="url(#gneg)"/><circle cx="122" cy="108" r="5" fill="url(#gneg)"/><circle cx="142" cy="83" r="5" fill="url(#gneg)"/><circle cx="162" cy="103" r="5" fill="url(#gneg)"/><circle cx="72" cy="128" r="5" fill="url(#gneg)"/><circle cx="97" cy="148" r="5" fill="url(#gneg)"/><circle cx="127" cy="138" r="5" fill="url(#gneg)"/><circle cx="152" cy="153" r="5" fill="url(#gneg)"/><circle cx="167" cy="128" r="5" fill="url(#gneg)"/><circle cx="112" cy="88" r="5" fill="url(#gneg)"/></g>
+<g><circle cx="352" cy="120" r="5" fill="url(#gk)"/><circle cx="377" cy="140" r="5" fill="url(#gk)"/><circle cx="402" cy="115" r="5" fill="url(#gk)"/><circle cx="427" cy="148" r="5" fill="url(#gk)"/><circle cx="452" cy="125" r="5" fill="url(#gk)"/><circle cx="362" cy="158" r="5" fill="url(#gk)"/><circle cx="442" cy="160" r="5" fill="url(#gk)"/></g>
+<text x="110" y="18" text-anchor="middle" font-size="13" font-weight="700">ANTES: 23 mol de gas</text>
+<text x="400" y="18" text-anchor="middle" font-size="13" font-weight="700">DESPUÉS: 16 mol de gas</text>
+<text x="235" y="105" text-anchor="middle" font-size="24" fill="#9b7b55">→</text>
+<line x1="400" y1="40" x2="400" y2="76" stroke="#2e7d4f" stroke-width="2.5" marker-end="url(#ag)"/>
+<text x="485" y="60" font-size="12" fill="#2e7d4f" font-weight="700">el entorno empuja</text>
+<text x="485" y="75" font-size="12" fill="#2e7d4f" font-weight="700">el pistón: W &gt; 0</text>
 </svg>
 </figure>
 <div class="formula">W = −P·ΔV = −Δn·R·T = −(16 − 23)·8,314·298 = +17 343 J/mol ≈ <b>+17,3 kJ/mol</b></div>
@@ -400,32 +390,26 @@
 <p>Como E y V son funciones de estado, la entalpía también lo es: depende solo del estado inicial y del final. Esto resuelve un problema práctico, y es que no podemos medir la energía interna de un sistema de forma absoluta; lo útil es medir los <b>cambios</b>.</p>
 
 <figure>
-<svg viewBox="0 0 600 230" xmlns="http://www.w3.org/2000/svg">
-<defs>
-  <marker markerUnits="userSpaceOnUse" id="fr9" markerWidth="11" markerHeight="11" refX="8" refY="5.5" viewBox="0 0 10 10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#d9534f"/></marker>
-  <marker markerUnits="userSpaceOnUse" id="fb9" markerWidth="11" markerHeight="11" refX="8" refY="5.5" viewBox="0 0 10 10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3b7dd8"/></marker>
-  <marker markerUnits="userSpaceOnUse" id="fk9" markerWidth="11" markerHeight="11" refX="8" refY="5.5" viewBox="0 0 10 10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#111"/></marker>
-</defs>
-<!-- ejes -->
-<line x1="40" y1="200" x2="40" y2="20" stroke="#111" stroke-width="2.0" marker-end="url(#fk9)"/>
-<text x="20" y="15" font-size="13" font-weight="700">H</text>
-<line x1="330" y1="200" x2="330" y2="20" stroke="#111" stroke-width="2.0" marker-end="url(#fk9)"/>
-<text x="310" y="15" font-size="13" font-weight="700">H</text>
-<!-- exo -->
-<rect x="60" y="50" width="90" height="28" rx="4" fill="#f3d6b5" stroke="#9b7b55"/><text x="105" y="69" text-anchor="middle" font-size="13">reactivos</text>
-<rect x="180" y="150" width="90" height="28" rx="4" fill="#f3d6b5" stroke="#9b7b55"/><text x="225" y="169" text-anchor="middle" font-size="13">productos</text>
-<line x1="150" y1="64" x2="210" y2="146" stroke="#d9534f" stroke-width="2.5" marker-end="url(#fr9)"/>
-<text x="185" y="95" font-size="13" font-weight="700" fill="#d9534f">ΔH &lt; 0</text>
-<path d="M240,120 q6,-8 0,-16 q-6,-8 0,-16" fill="none" stroke="#e08a2c" stroke-width="3"/><path d="M258,120 q6,-8 0,-16 q-6,-8 0,-16" fill="none" stroke="#e08a2c" stroke-width="3"/>
-<text x="235" y="78" font-size="11" fill="#e08a2c">desprende calor</text>
-<text x="160" y="222" text-anchor="middle" font-size="15" font-weight="700" fill="#d9534f">EXOTÉRMICA</text>
-<!-- endo -->
-<rect x="350" y="150" width="90" height="28" rx="4" fill="#f3d6b5" stroke="#9b7b55"/><text x="395" y="169" text-anchor="middle" font-size="13">reactivos</text>
-<rect x="470" y="50" width="90" height="28" rx="4" fill="#f3d6b5" stroke="#9b7b55"/><text x="515" y="69" text-anchor="middle" font-size="13">productos</text>
-<line x1="440" y1="160" x2="500" y2="82" stroke="#3b7dd8" stroke-width="2.5" marker-end="url(#fb9)"/>
-<text x="475" y="135" font-size="13" font-weight="700" fill="#3b7dd8">ΔH &gt; 0</text>
-<text x="395" y="110" font-size="11" fill="#3b7dd8">absorbe calor</text>
-<text x="455" y="222" text-anchor="middle" font-size="15" font-weight="700" fill="#3b7dd8">ENDOTÉRMICA</text>
+<svg viewBox="0 0 600 235" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#sh)"><rect x="10" y="5" width="285" height="225" rx="10" fill="#fdf9f3"/><rect x="305" y="5" width="285" height="225" rx="10" fill="#fdf9f3"/></g>
+<line x1="35" y1="195" x2="35" y2="25" stroke="#222" stroke-width="1.5" marker-end="url(#ak)"/><text x="30" y="22" font-size="13" font-weight="700" text-anchor="end">H</text>
+<line x1="330" y1="195" x2="330" y2="25" stroke="#222" stroke-width="1.5" marker-end="url(#ak)"/><text x="325" y="22" font-size="13" font-weight="700" text-anchor="end">H</text>
+<defs><g id="losa"><polygon points="0,0 90,0 104,-10 14,-10" fill="#f8e3c6"/><polygon points="90,0 104,-10 104,12 90,22" fill="#b98a55"/><rect x="0" y="0" width="90" height="22" fill="url(#glosa)"/></g></defs>
+<use href="#losa" x="55" y="55"/><use href="#losa" x="170" y="150"/>
+<use href="#losa" x="350" y="150"/><use href="#losa" x="470" y="55"/>
+<text x="100" y="71" text-anchor="middle" font-size="13" font-weight="700">reactivos</text>
+<text x="215" y="166" text-anchor="middle" font-size="13" font-weight="700">productos</text>
+<text x="395" y="166" text-anchor="middle" font-size="13" font-weight="700">reactivos</text>
+<text x="515" y="71" text-anchor="middle" font-size="13" font-weight="700">productos</text>
+<line x1="125" y1="80" x2="185" y2="143" stroke="#c0392b" stroke-width="2.5" marker-end="url(#ar)"/>
+<text x="160" y="100" font-size="13" font-weight="700" fill="#c0392b">ΔH &lt; 0</text>
+<path d="M240,128 q5,-7 0,-14 q-5,-7 0,-14" fill="none" stroke="#d9822b" stroke-width="2"/><path d="M256,128 q5,-7 0,-14 q-5,-7 0,-14" fill="none" stroke="#d9822b" stroke-width="2"/>
+<text x="248" y="92" text-anchor="middle" font-size="11" fill="#d9822b" font-weight="700">desprende calor</text>
+<text x="152" y="218" text-anchor="middle" font-size="15" font-weight="700" fill="#c0392b">EXOTÉRMICA</text>
+<line x1="445" y1="148" x2="490" y2="85" stroke="#2f66b3" stroke-width="2.5" marker-end="url(#ab)"/>
+<text x="478" y="130" font-size="13" font-weight="700" fill="#2f66b3">ΔH &gt; 0</text>
+<text x="390" y="110" text-anchor="middle" font-size="11" fill="#2f66b3" font-weight="700">absorbe calor</text>
+<text x="447" y="218" text-anchor="middle" font-size="15" font-weight="700" fill="#2f66b3">ENDOTÉRMICA</text>
 </svg>
 <figcaption>Si los productos están «más abajo» que los reactivos, la diferencia sale como calor (exotérmica); si están «más arriba», hay que meter calor (endotérmica).</figcaption>
 </figure>
@@ -446,21 +430,19 @@
 <p>El primer principio dice que la energía se conserva, pero eso no basta para saber si un proceso <b>puede ocurrir</b>. Que el calor pasara de un cuerpo frío a uno caliente no violaría el primer principio, y sin embargo nunca ocurre solo. Hace falta otro criterio.</p>
 
 <figure>
-<svg viewBox="0 0 600 170" xmlns="http://www.w3.org/2000/svg">
-<defs>
-  <linearGradient id="r10" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f08a7e"/><stop offset="1" stop-color="#c0392b"/></linearGradient>
-  <linearGradient id="b10" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8fb8ee"/><stop offset="1" stop-color="#2f66b3"/></linearGradient>
-  <marker markerUnits="userSpaceOnUse" id="fq10" markerWidth="11" markerHeight="11" refX="8" refY="5.5" viewBox="0 0 10 10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e08a2c"/></marker>
-</defs>
-<rect x="20" y="40" width="80" height="80" rx="6" fill="url(#r10)"/><text x="60" y="86" text-anchor="middle" fill="#fff" font-weight="700">caliente</text>
-<rect x="190" y="40" width="80" height="80" rx="6" fill="url(#b10)"/><text x="230" y="86" text-anchor="middle" fill="#fff" font-weight="700">frío</text>
-<line x1="105" y1="80" x2="182" y2="80" stroke="#e08a2c" stroke-width="2.5" marker-end="url(#fq10)"/>
-<text x="145" y="150" text-anchor="middle" font-size="14" font-weight="700" fill="#3a9b5c">SÍ ocurre solo</text>
-<rect x="330" y="40" width="80" height="80" rx="6" fill="url(#r10)"/><text x="370" y="86" text-anchor="middle" fill="#fff" font-weight="700">caliente</text>
-<rect x="500" y="40" width="80" height="80" rx="6" fill="url(#b10)"/><text x="540" y="86" text-anchor="middle" fill="#fff" font-weight="700">frío</text>
-<line x1="492" y1="80" x2="418" y2="80" stroke="#e08a2c" stroke-width="2.5" marker-end="url(#fq10)"/>
-<line x1="440" y1="55" x2="470" y2="105" stroke="#111" stroke-width="5"/><line x1="470" y1="55" x2="440" y2="105" stroke="#111" stroke-width="5"/>
-<text x="455" y="150" text-anchor="middle" font-size="14" font-weight="700" fill="#d9534f">NUNCA ocurre solo (Clausius)</text>
+<svg viewBox="0 0 600 175" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#sh)">
+<polygon points="20,50 100,50 116,36 36,36" fill="#f3a79c"/><polygon points="100,50 116,36 116,116 100,130" fill="#a93226"/><rect x="20" y="50" width="80" height="80" fill="url(#grojo)"/>
+<polygon points="185,50 265,50 281,36 201,36" fill="#b5cff3"/><polygon points="265,50 281,36 281,116 265,130" fill="#24508c"/><rect x="185" y="50" width="80" height="80" fill="url(#gazul)"/>
+<polygon points="320,50 400,50 416,36 336,36" fill="#f3a79c"/><polygon points="400,50 416,36 416,116 400,130" fill="#a93226"/><rect x="320" y="50" width="80" height="80" fill="url(#grojo)"/>
+<polygon points="490,50 570,50 586,36 506,36" fill="#b5cff3"/><polygon points="570,50 586,36 586,116 570,130" fill="#24508c"/><rect x="490" y="50" width="80" height="80" fill="url(#gazul)"/>
+</g>
+<g font-weight="700" fill="#fff" text-anchor="middle" font-size="14"><text x="60" y="95">caliente</text><text x="225" y="95">frío</text><text x="360" y="95">caliente</text><text x="530" y="95">frío</text></g>
+<line x1="122" y1="90" x2="178" y2="90" stroke="#d9822b" stroke-width="3" marker-end="url(#ao)"/>
+<text x="150" y="160" text-anchor="middle" font-size="14" font-weight="700" fill="#2e7d4f">SÍ ocurre solo</text>
+<line x1="483" y1="90" x2="425" y2="90" stroke="#d9822b" stroke-width="3" marker-end="url(#ao)"/>
+<line x1="442" y1="72" x2="466" y2="108" stroke="#222" stroke-width="3"/><line x1="466" y1="72" x2="442" y2="108" stroke="#222" stroke-width="3"/>
+<text x="453" y="160" text-anchor="middle" font-size="14" font-weight="700" fill="#c0392b">NUNCA ocurre solo (Clausius)</text>
 </svg>
 <figcaption>El primer principio permitiría las dos cosas; el segundo dice cuál ocurre.</figcaption>
 </figure>
@@ -484,41 +466,38 @@
 </div>
 
 <figure>
-<svg viewBox="0 0 600 260" xmlns="http://www.w3.org/2000/svg">
-<defs>
-  <radialGradient id="bola11" cx=".35" cy=".35" r=".7"><stop offset="0" stop-color="#ffffff"/><stop offset=".5" stop-color="#e08a2c"/><stop offset="1" stop-color="#9a5a12"/></radialGradient>
-</defs>
-<!-- caja 4-0 -->
-<rect x="20" y="30" width="160" height="80" fill="#f7f3ec" stroke="#7a5f3f" stroke-width="2"/><line x1="100" y1="30" x2="100" y2="110" stroke="#7a5f3f" stroke-dasharray="5 4"/>
-<circle cx="45" cy="55" r="12" fill="url(#bola11)"/><circle cx="75" cy="55" r="12" fill="url(#bola11)"/><circle cx="45" cy="88" r="12" fill="url(#bola11)"/><circle cx="75" cy="88" r="12" fill="url(#bola11)"/>
-<text x="100" y="20" text-anchor="middle" font-size="13" font-weight="700">4 a un lado</text>
-<text x="100" y="130" text-anchor="middle" font-size="13">W = 1 manera → <tspan font-weight="700">ordenado</tspan></text>
-<!-- caja 2-2 -->
-<rect x="220" y="30" width="160" height="80" fill="#f7f3ec" stroke="#7a5f3f" stroke-width="2"/><line x1="300" y1="30" x2="300" y2="110" stroke="#7a5f3f" stroke-dasharray="5 4"/>
-<circle cx="250" cy="55" r="12" fill="url(#bola11)"/><circle cx="270" cy="88" r="12" fill="url(#bola11)"/><circle cx="330" cy="60" r="12" fill="url(#bola11)"/><circle cx="355" cy="88" r="12" fill="url(#bola11)"/>
-<text x="300" y="20" text-anchor="middle" font-size="13" font-weight="700">2 y 2</text>
-<text x="300" y="130" text-anchor="middle" font-size="13">W = 6 maneras → <tspan font-weight="700">desordenado</tspan></text>
-<!-- barras -->
-<text x="490" y="20" text-anchor="middle" font-size="13" font-weight="700">Maneras (W) de cada reparto</text>
-<line x1="410" y1="125" x2="580" y2="125" stroke="#111"/>
-<g fill="#e08a2c">
-<rect x="418" y="113" width="24" height="12"/><rect x="450" y="77" width="24" height="48"/><rect x="482" y="53" width="24" height="72"/><rect x="514" y="77" width="24" height="48"/><rect x="546" y="113" width="24" height="12"/>
+<svg viewBox="0 0 600 270" xmlns="http://www.w3.org/2000/svg">
+<!-- bandeja 3D 4-0 -->
+<defs><g id="bandeja"><polygon points="0,0 160,0 176,-14 16,-14" fill="#efe3cf" stroke="#9b7b55" stroke-width="1"/><polygon points="160,0 176,-14 176,66 160,80" fill="#c9a77a" stroke="#9b7b55" stroke-width="1"/><rect x="0" y="0" width="160" height="80" fill="#f7f0e3" stroke="#9b7b55"/><line x1="80" y1="0" x2="80" y2="80" stroke="#9b7b55" stroke-dasharray="5 4"/></g></defs>
+<use href="#bandeja" x="15" y="40"/><use href="#bandeja" x="215" y="40"/>
+<g><circle cx="40" cy="65" r="12" fill="url(#gbola)"/><circle cx="70" cy="65" r="12" fill="url(#gbola)"/><circle cx="40" cy="98" r="12" fill="url(#gbola)"/><circle cx="70" cy="98" r="12" fill="url(#gbola)"/></g>
+<g><circle cx="245" cy="65" r="12" fill="url(#gbola)"/><circle cx="265" cy="98" r="12" fill="url(#gbola)"/><circle cx="325" cy="70" r="12" fill="url(#gbola)"/><circle cx="350" cy="98" r="12" fill="url(#gbola)"/></g>
+<text x="95" y="18" text-anchor="middle" font-size="13" font-weight="700">4 a un lado</text>
+<text x="95" y="140" text-anchor="middle" font-size="13">W = 1 manera → <tspan font-weight="700">ordenado</tspan></text>
+<text x="295" y="18" text-anchor="middle" font-size="13" font-weight="700">2 y 2</text>
+<text x="295" y="140" text-anchor="middle" font-size="13">W = 6 maneras → <tspan font-weight="700">desordenado</tspan></text>
+<!-- barras 3D -->
+<text x="495" y="18" text-anchor="middle" font-size="13" font-weight="700">Maneras (W) de cada reparto</text>
+<line x1="410" y1="125" x2="585" y2="125" stroke="#222"/>
+<g fill="url(#gbarra)">
+<rect x="418" y="113" width="22" height="12"/><rect x="450" y="77" width="22" height="48"/><rect x="482" y="53" width="22" height="72"/><rect x="514" y="77" width="22" height="48"/><rect x="546" y="113" width="22" height="12"/>
 </g>
-<g font-size="11" text-anchor="middle"><text x="430" y="140">4-0</text><text x="462" y="140">3-1</text><text x="494" y="140">2-2</text><text x="526" y="140">1-3</text><text x="558" y="140">0-4</text>
-<text x="430" y="108">1</text><text x="462" y="72">4</text><text x="494" y="48">6</text><text x="526" y="72">4</text><text x="558" y="108">1</text></g>
-<!-- estados de la materia -->
-<text x="300" y="170" text-anchor="middle" font-size="13" font-weight="700">Lo mismo con los estados de la materia:</text>
-<g fill="#3b7dd8">
-<rect x="60" y="185" width="140" height="60" fill="#eef4fb" stroke="#3b7dd8"/>
-<circle cx="80" cy="200" r="7"/><circle cx="98" cy="200" r="7"/><circle cx="116" cy="200" r="7"/><circle cx="134" cy="200" r="7"/><circle cx="152" cy="200" r="7"/><circle cx="170" cy="200" r="7"/>
-<circle cx="80" cy="218" r="7"/><circle cx="98" cy="218" r="7"/><circle cx="116" cy="218" r="7"/><circle cx="134" cy="218" r="7"/><circle cx="152" cy="218" r="7"/><circle cx="170" cy="218" r="7"/>
-<circle cx="80" cy="236" r="7"/><circle cx="98" cy="236" r="7"/><circle cx="116" cy="236" r="7"/><circle cx="134" cy="236" r="7"/><circle cx="152" cy="236" r="7"/><circle cx="170" cy="236" r="7"/>
-<rect x="230" y="185" width="140" height="60" fill="#eef4fb" stroke="#3b7dd8"/>
-<circle cx="250" cy="236" r="7"/><circle cx="268" cy="230" r="7"/><circle cx="288" cy="237" r="7"/><circle cx="305" cy="222" r="7"/><circle cx="325" cy="236" r="7"/><circle cx="345" cy="228" r="7"/><circle cx="260" cy="214" r="7"/><circle cx="285" cy="210" r="7"/><circle cx="330" cy="208" r="7"/><circle cx="355" cy="236" r="7"/>
-<rect x="400" y="185" width="140" height="60" fill="#eef4fb" stroke="#3b7dd8"/>
-<circle cx="420" cy="198" r="7"/><circle cx="470" cy="230" r="7"/><circle cx="515" cy="200" r="7"/><circle cx="450" cy="210" r="7"/><circle cx="525" cy="235" r="7"/><circle cx="490" cy="195" r="7"/>
+<g fill="#f7c58a"><polygon points="418,113 440,113 447,107 425,107"/><polygon points="450,77 472,77 479,71 457,71"/><polygon points="482,53 504,53 511,47 489,47"/><polygon points="514,77 536,77 543,71 521,71"/><polygon points="546,113 568,113 575,107 553,107"/></g>
+<g fill="#a8620d"><polygon points="440,113 447,107 447,119 440,125"/><polygon points="472,77 479,71 479,119 472,125"/><polygon points="504,53 511,47 511,119 504,125"/><polygon points="536,77 543,71 543,119 536,125"/><polygon points="568,113 575,107 575,119 568,125"/></g>
+<g font-size="11" text-anchor="middle"><text x="429" y="140">4-0</text><text x="461" y="140">3-1</text><text x="493" y="140">2-2</text><text x="525" y="140">1-3</text><text x="557" y="140">0-4</text>
+<text x="431" y="102">1</text><text x="463" y="66">4</text><text x="495" y="42">6</text><text x="527" y="66">4</text><text x="559" y="102">1</text></g>
+<!-- estados 3D -->
+<text x="300" y="168" text-anchor="middle" font-size="13" font-weight="700">Lo mismo con los estados de la materia:</text>
+<defs><g id="caja"><polygon points="0,0 140,0 152,-10 12,-10" fill="#dbe8f6" stroke="#2f66b3" stroke-width=".8"/><polygon points="140,0 152,-10 152,50 140,60" fill="#a9c3e3" stroke="#2f66b3" stroke-width=".8"/><rect x="0" y="0" width="140" height="60" fill="#eef4fb" stroke="#2f66b3" stroke-width=".8"/></g></defs>
+<use href="#caja" x="50" y="188"/><use href="#caja" x="225" y="188"/><use href="#caja" x="400" y="188"/>
+<g>
+<circle cx="68" cy="202" r="7" fill="url(#gneg)"/><circle cx="86" cy="202" r="7" fill="url(#gneg)"/><circle cx="104" cy="202" r="7" fill="url(#gneg)"/><circle cx="122" cy="202" r="7" fill="url(#gneg)"/><circle cx="140" cy="202" r="7" fill="url(#gneg)"/><circle cx="158" cy="202" r="7" fill="url(#gneg)"/><circle cx="176" cy="202" r="7" fill="url(#gneg)"/>
+<circle cx="68" cy="220" r="7" fill="url(#gneg)"/><circle cx="86" cy="220" r="7" fill="url(#gneg)"/><circle cx="104" cy="220" r="7" fill="url(#gneg)"/><circle cx="122" cy="220" r="7" fill="url(#gneg)"/><circle cx="140" cy="220" r="7" fill="url(#gneg)"/><circle cx="158" cy="220" r="7" fill="url(#gneg)"/><circle cx="176" cy="220" r="7" fill="url(#gneg)"/>
+<circle cx="68" cy="238" r="7" fill="url(#gneg)"/><circle cx="86" cy="238" r="7" fill="url(#gneg)"/><circle cx="104" cy="238" r="7" fill="url(#gneg)"/><circle cx="122" cy="238" r="7" fill="url(#gneg)"/><circle cx="140" cy="238" r="7" fill="url(#gneg)"/><circle cx="158" cy="238" r="7" fill="url(#gneg)"/><circle cx="176" cy="238" r="7" fill="url(#gneg)"/>
+<circle cx="243" cy="238" r="7" fill="url(#gneg)"/><circle cx="261" cy="232" r="7" fill="url(#gneg)"/><circle cx="281" cy="239" r="7" fill="url(#gneg)"/><circle cx="299" cy="225" r="7" fill="url(#gneg)"/><circle cx="318" cy="238" r="7" fill="url(#gneg)"/><circle cx="338" cy="230" r="7" fill="url(#gneg)"/><circle cx="253" cy="216" r="7" fill="url(#gneg)"/><circle cx="278" cy="212" r="7" fill="url(#gneg)"/><circle cx="323" cy="210" r="7" fill="url(#gneg)"/><circle cx="352" cy="238" r="7" fill="url(#gneg)"/>
+<circle cx="418" cy="200" r="7" fill="url(#gneg)"/><circle cx="470" cy="232" r="7" fill="url(#gneg)"/><circle cx="515" cy="202" r="7" fill="url(#gneg)"/><circle cx="450" cy="212" r="7" fill="url(#gneg)"/><circle cx="525" cy="237" r="7" fill="url(#gneg)"/><circle cx="490" cy="196" r="7" fill="url(#gneg)"/>
 </g>
-<g font-size="12" text-anchor="middle" font-weight="700"><text x="130" y="258">sólido: S baja</text><text x="300" y="258">líquido: S media</text><text x="470" y="258">gas: S alta</text></g>
+<g font-size="12" text-anchor="middle" font-weight="700"><text x="120" y="264">sólido: S baja</text><text x="295" y="264">líquido: S media</text><text x="470" y="264">gas: S alta</text></g>
 </svg>
 <figcaption>Más maneras de colocar las partículas = más entropía. Por eso un gas tiene más entropía que un líquido, y este más que un sólido.</figcaption>
 </figure>
@@ -535,26 +514,29 @@
 <p>La lectura de los dos términos es la que da sentido a la fórmula: <b>ΔH</b> es la energía total que se pone en juego y <b>TΔS</b> es la parte que se «pierde» repartida como desorden. Lo que queda, ΔG, es la energía <b>libre</b>, la que de verdad está disponible para hacer algo. Si ΔG sale negativo, el proceso «baja» por sí solo.</p>
 
 <figure>
-<svg viewBox="0 0 600 220" xmlns="http://www.w3.org/2000/svg">
-<defs>
-  <linearGradient id="pl12" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9d8bd"/><stop offset="1" stop-color="#a88559"/></linearGradient>
-</defs>
-<!-- balanza -->
-<polygon points="300,190 280,215 320,215" fill="#7a5f3f"/>
-<rect x="296" y="70" width="8" height="122" fill="#7a5f3f"/>
-<line x1="150" y1="88" x2="450" y2="62" stroke="#5a3a1a" stroke-width="6"/>
-<circle cx="300" cy="75" r="9" fill="#5a3a1a"/>
-<!-- platos -->
-<line x1="150" y1="88" x2="120" y2="135" stroke="#5a3a1a"/><line x1="150" y1="88" x2="180" y2="135" stroke="#5a3a1a"/>
-<path d="M105,135 L195,135 Q190,155 150,155 Q110,155 105,135 Z" fill="url(#pl12)" stroke="#5a3a1a"/>
-<line x1="450" y1="62" x2="420" y2="109" stroke="#5a3a1a"/><line x1="450" y1="62" x2="480" y2="109" stroke="#5a3a1a"/>
-<path d="M405,109 L495,109 Q490,129 450,129 Q410,129 405,109 Z" fill="url(#pl12)" stroke="#5a3a1a"/>
-<rect x="115" y="103" width="70" height="32" rx="4" fill="#d9534f"/><text x="150" y="124" text-anchor="middle" fill="#fff" font-weight="700" font-size="15">ΔH</text>
-<rect x="420" y="80" width="60" height="29" rx="4" fill="#3b7dd8"/><text x="450" y="100" text-anchor="middle" fill="#fff" font-weight="700" font-size="15">TΔS</text>
-<text x="150" y="180" text-anchor="middle" font-size="12">energía puesta en juego</text>
-<text x="450" y="150" text-anchor="middle" font-size="12">parte que se va en desorden</text>
-<text x="300" y="25" text-anchor="middle" font-size="16" font-weight="700" fill="#9b7b55">ΔG = ΔH − TΔS</text>
-<text x="300" y="45" text-anchor="middle" font-size="12" fill="#333">lo que queda «libre» después de pagar el desorden</text>
+<svg viewBox="0 0 600 225" xmlns="http://www.w3.org/2000/svg">
+<ellipse cx="300" cy="215" rx="60" ry="7" fill="#000" opacity=".12"/>
+<polygon points="300,186 272,214 328,214" fill="url(#gmad)"/>
+<rect x="295" y="72" width="10" height="118" fill="url(#gmetal)" stroke="#666" stroke-width=".6"/>
+<line x1="150" y1="88" x2="450" y2="62" stroke="#5a3a1a" stroke-width="7" stroke-linecap="round"/>
+<line x1="150" y1="86" x2="450" y2="60" stroke="#a8784a" stroke-width="2" stroke-linecap="round"/>
+<circle cx="300" cy="75" r="9" fill="url(#gesfera)" stroke="#5a3a1a"/>
+<line x1="150" y1="88" x2="118" y2="136" stroke="#5a3a1a"/><line x1="150" y1="88" x2="182" y2="136" stroke="#5a3a1a"/>
+<path d="M102,136 L198,136 Q192,156 150,156 Q108,156 102,136 Z" fill="url(#gmetal)" stroke="#5a3a1a"/>
+<ellipse cx="150" cy="136" rx="48" ry="6" fill="#dfe3e8" stroke="#5a3a1a"/>
+<line x1="450" y1="62" x2="418" y2="110" stroke="#5a3a1a"/><line x1="450" y1="62" x2="482" y2="110" stroke="#5a3a1a"/>
+<path d="M402,110 L498,110 Q492,130 450,130 Q408,130 402,110 Z" fill="url(#gmetal)" stroke="#5a3a1a"/>
+<ellipse cx="450" cy="110" rx="48" ry="6" fill="#dfe3e8" stroke="#5a3a1a"/>
+<g filter="url(#sh)">
+<polygon points="118,104 178,104 188,96 128,96" fill="#f3a79c"/><polygon points="178,104 188,96 188,126 178,134" fill="#a93226"/><rect x="118" y="104" width="60" height="30" fill="url(#grojo)"/>
+<polygon points="425,84 475,84 484,77 434,77" fill="#b5cff3"/><polygon points="475,84 484,77 484,101 475,108" fill="#24508c"/><rect x="425" y="84" width="50" height="24" fill="url(#gazul)"/>
+</g>
+<text x="148" y="125" text-anchor="middle" fill="#fff" font-weight="700" font-size="15">ΔH</text>
+<text x="450" y="101" text-anchor="middle" fill="#fff" font-weight="700" font-size="13">TΔS</text>
+<text x="150" y="178" text-anchor="middle" font-size="12">energía puesta en juego</text>
+<text x="450" y="152" text-anchor="middle" font-size="12">parte que se va en desorden</text>
+<text x="300" y="24" text-anchor="middle" font-size="16" font-weight="700" fill="#9b7b55">ΔG = ΔH − TΔS</text>
+<text x="300" y="44" text-anchor="middle" font-size="12">lo que queda «libre» después de pagar el desorden</text>
 </svg>
 <figcaption>ΔG es como el saldo final de una cuenta: lo que aporta ΔH menos lo que se lleva TΔS.</figcaption>
 </figure>
@@ -581,30 +563,30 @@
 
 <figure>
 <svg viewBox="0 0 600 300" xmlns="http://www.w3.org/2000/svg">
-<defs><marker markerUnits="userSpaceOnUse" id="fk13" markerWidth="11" markerHeight="11" refX="8" refY="5.5" viewBox="0 0 10 10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#111"/></marker></defs>
-<rect x="70" y="150" width="360" height="120" fill="#e4f3e8"/>
-<rect x="70" y="30" width="360" height="120" fill="#fbe9e7"/>
-<text x="80" y="45" font-size="12" fill="#c0392b" font-weight="700">ΔG &gt; 0: NO espontánea</text>
-<text x="80" y="264" font-size="12" fill="#2e7d4f" font-weight="700">ΔG &lt; 0: espontánea</text>
-<line x1="70" y1="275" x2="70" y2="25" stroke="#111" stroke-width="2.0" marker-end="url(#fk13)"/>
-<line x1="70" y1="150" x2="440" y2="150" stroke="#111" stroke-width="2.0" marker-end="url(#fk13)"/>
-<text x="40" y="25" font-size="14" font-weight="700">ΔG</text>
-<text x="436" y="170" font-size="14" font-weight="700">T</text>
-<text x="55" y="155" font-size="11" text-anchor="end">0</text>
-<line x1="70" y1="190" x2="430" y2="250" stroke="#2e7d4f" stroke-width="4"/>
-<line x1="70" y1="110" x2="430" y2="50" stroke="#c0392b" stroke-width="4"/>
-<line x1="70" y1="210" x2="430" y2="100" stroke="#7a4fc0" stroke-width="4"/>
-<circle cx="266" cy="150" r="6" fill="#7a4fc0"/>
-<line x1="70" y1="95" x2="430" y2="200" stroke="#e08a2c" stroke-width="4"/>
-<circle cx="259" cy="150" r="6" fill="#e08a2c"/>
-<!-- leyenda -->
+<g filter="url(#sh)"><rect x="10" y="8" width="420" height="284" rx="10" fill="#fff"/></g>
+<rect x="60" y="150" width="355" height="120" fill="#e4f3e8"/>
+<rect x="60" y="30" width="355" height="120" fill="#fbe9e7"/>
+<text x="70" y="46" font-size="12" fill="#c0392b" font-weight="700">ΔG &gt; 0: NO espontánea</text>
+<text x="70" y="264" font-size="12" fill="#2e7d4f" font-weight="700">ΔG &lt; 0: espontánea</text>
+<line x1="60" y1="275" x2="60" y2="25" stroke="#222" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="60" y1="150" x2="425" y2="150" stroke="#222" stroke-width="1.5" marker-end="url(#ak)"/>
+<text x="52" y="30" text-anchor="end" font-size="14" font-weight="700">ΔG</text>
+<text x="420" y="168" font-size="14" font-weight="700">T</text>
+<text x="52" y="155" font-size="11" text-anchor="end">0</text>
+<line x1="60" y1="190" x2="415" y2="250" stroke="#2e7d4f" stroke-width="2.2"/>
+<line x1="60" y1="110" x2="415" y2="50" stroke="#c0392b" stroke-width="2.2"/>
+<line x1="60" y1="210" x2="415" y2="100" stroke="#7a4fc0" stroke-width="2.2"/>
+<line x1="60" y1="95" x2="415" y2="200" stroke="#d9822b" stroke-width="2.2"/>
+<circle cx="254" cy="150" r="5" fill="#7a4fc0" stroke="#fff" stroke-width="1.5"/>
+<circle cx="246" cy="150" r="5" fill="#d9822b" stroke="#fff" stroke-width="1.5"/>
 <g font-size="12">
-<line x1="455" y1="60" x2="480" y2="60" stroke="#2e7d4f" stroke-width="4"/><text x="486" y="56" fill="#2e7d4f" font-weight="700">1: ΔH&lt;0, ΔS&gt;0</text><text x="486" y="71" fill="#2e7d4f">siempre</text>
-<line x1="455" y1="105" x2="480" y2="105" stroke="#c0392b" stroke-width="4"/><text x="486" y="101" fill="#c0392b" font-weight="700">2: ΔH&gt;0, ΔS&lt;0</text><text x="486" y="116" fill="#c0392b">nunca</text>
-<line x1="455" y1="150" x2="480" y2="150" stroke="#7a4fc0" stroke-width="4"/><text x="486" y="146" fill="#7a4fc0" font-weight="700">3: ΔH&lt;0, ΔS&lt;0</text><text x="486" y="161" fill="#7a4fc0">solo a T baja</text>
-<line x1="455" y1="195" x2="480" y2="195" stroke="#e08a2c" stroke-width="4"/><text x="486" y="191" fill="#e08a2c" font-weight="700">4: ΔH&gt;0, ΔS&gt;0</text><text x="486" y="206" fill="#e08a2c">solo a T alta</text>
+<line x1="445" y1="45" x2="470" y2="45" stroke="#2e7d4f" stroke-width="2.5"/><text x="476" y="41" fill="#2e7d4f" font-weight="700">1: ΔH&lt;0, ΔS&gt;0</text><text x="476" y="56" fill="#2e7d4f">siempre</text>
+<line x1="445" y1="95" x2="470" y2="95" stroke="#c0392b" stroke-width="2.5"/><text x="476" y="91" fill="#c0392b" font-weight="700">2: ΔH&gt;0, ΔS&lt;0</text><text x="476" y="106" fill="#c0392b">nunca</text>
+<line x1="445" y1="145" x2="470" y2="145" stroke="#7a4fc0" stroke-width="2.5"/><text x="476" y="141" fill="#7a4fc0" font-weight="700">3: ΔH&lt;0, ΔS&lt;0</text><text x="476" y="156" fill="#7a4fc0">solo a T baja</text>
+<line x1="445" y1="195" x2="470" y2="195" stroke="#d9822b" stroke-width="2.5"/><text x="476" y="191" fill="#d9822b" font-weight="700">4: ΔH&gt;0, ΔS&gt;0</text><text x="476" y="206" fill="#d9822b">solo a T alta</text>
 </g>
-<text x="300" y="295" text-anchor="middle" font-size="12" fill="#333">El punto donde una recta cruza el cero es la temperatura de cambio: T = ΔH / ΔS</text>
+<text x="515" y="245" text-anchor="middle" font-size="11">El cruce con el cero es</text>
+<text x="515" y="260" text-anchor="middle" font-size="11">la T de cambio: T = ΔH/ΔS</text>
 </svg>
 <figcaption>Las cuatro rectas son los cuatro casos de la tabla. Las 3 y 4 cruzan el cero: a un lado del cruce son espontáneas y al otro no.</figcaption>
 </figure>
@@ -634,21 +616,23 @@
 <p>Que es lo que observas: el agua no hierve sola a temperatura ambiente. ¿Y a partir de qué temperatura sí? En el punto de cambio ΔG = 0:</p>
 <div class="formula">0 = ΔH − T·ΔS → T = ΔH / ΔS = 40 790 / 109 = 374,2 K ≈ <b>101 °C</b></div>
 <figure>
-<svg viewBox="0 0 520 210" xmlns="http://www.w3.org/2000/svg">
-<defs><marker markerUnits="userSpaceOnUse" id="fk14" markerWidth="11" markerHeight="11" refX="8" refY="5.5" viewBox="0 0 10 10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#111"/></marker></defs>
-<rect x="60" y="20" width="440" height="110" fill="#fbe9e7"/><rect x="60" y="130" width="440" height="60" fill="#e4f3e8"/>
-<line x1="60" y1="195" x2="60" y2="15" stroke="#111" stroke-width="2.0" marker-end="url(#fk14)"/>
-<line x1="60" y1="130" x2="505" y2="130" stroke="#111" stroke-width="2.0" marker-end="url(#fk14)"/>
-<text x="20" y="20" font-size="12" font-weight="700">ΔG (kJ/mol)</text>
-<text x="470" y="150" font-size="12" font-weight="700">T (K)</text>
-<!-- escala: x = 60 + (T-250)*2.6 ; y = 130 - ΔG*8 -->
-<line x1="60" y1="21" x2="502" y2="170" stroke="#3b7dd8" stroke-width="4"/>
-<!-- 298 K: x=184.8, ΔG=8.3 y=63.6 -->
-<circle cx="185" cy="64" r="6" fill="#d9534f"/><text x="195" y="58" font-size="12" fill="#c0392b" font-weight="700">25 °C: +8,3 → no hierve</text>
-<!-- 374 K: x=382, y=130 -->
-<circle cx="382" cy="130" r="7" fill="#2e7d4f"/><text x="330" y="118" font-size="12" fill="#2e7d4f" font-weight="700">374 K ≈ 101 °C: ΔG = 0</text>
-<text x="390" y="180" font-size="12" fill="#2e7d4f">por encima: hierve sola</text>
-<g font-size="10" text-anchor="middle"><text x="60" y="145">250</text><text x="185" y="145">298</text><text x="320" y="145">350</text><text x="476" y="145">410</text></g>
+<svg viewBox="0 0 600 220" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#sh)"><rect x="5" y="5" width="410" height="210" rx="10" fill="#fff"/></g>
+<rect x="55" y="25" width="350" height="100" fill="#fbe9e7"/><rect x="55" y="125" width="350" height="65" fill="#e4f3e8"/>
+<line x1="55" y1="195" x2="55" y2="18" stroke="#222" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="55" y1="125" x2="410" y2="125" stroke="#222" stroke-width="1.5" marker-end="url(#ak)"/>
+<text x="20" y="16" font-size="12" font-weight="700">ΔG (kJ/mol)</text>
+<text x="385" y="143" font-size="12" font-weight="700">T (K)</text>
+<!-- x = 55 + (T-250)*2.2 ; y = 125 - ΔG*7 -->
+<line x1="55" y1="22" x2="400" y2="179" stroke="#2f66b3" stroke-width="2.2"/>
+<circle cx="161" cy="70" r="5.5" fill="#c0392b" stroke="#fff" stroke-width="1.5"/>
+<circle cx="329" cy="125" r="6" fill="#2e7d4f" stroke="#fff" stroke-width="1.5"/>
+<g font-size="10" text-anchor="middle"><text x="55" y="140">250</text><text x="161" y="140">298</text><text x="329" y="140">374</text></g>
+<g font-size="12">
+<circle cx="440" cy="60" r="6" fill="#c0392b"/><text x="452" y="56" font-weight="700" fill="#c0392b">25 °C (298 K)</text><text x="452" y="72">ΔG = +8,3 → no hierve</text>
+<circle cx="440" cy="115" r="6" fill="#2e7d4f"/><text x="452" y="111" font-weight="700" fill="#2e7d4f">374 K ≈ 101 °C</text><text x="452" y="127">ΔG = 0 → ebullición</text>
+<text x="440" y="165" font-weight="700" fill="#2e7d4f">por encima de 101 °C:</text><text x="440" y="181">ΔG &lt; 0, hierve sola</text>
+</g>
 </svg>
 </figure>
 <p>O sea, el <b>punto de ebullición del agua</b>. La termodinámica te lo da solo con dos datos de una tabla.</p>
@@ -658,25 +642,24 @@
 <p><b>Favorable no es lo mismo que rápido.</b> Que un proceso sea favorable termodinámicamente no dice nada de su velocidad. El ejemplo es el paso de diamante a grafito, con ΔG = −2,88 kJ/mol: favorable y lentísimo (los diamantes no se convierten en lápices en tu vida). Los catalizadores y las enzimas aceleran algunas reacciones, pero <b>no cambian el ΔG</b>.</p>
 
 <figure>
-<svg viewBox="0 0 600 230" xmlns="http://www.w3.org/2000/svg">
-<defs>
-  <marker markerUnits="userSpaceOnUse" id="fk15" markerWidth="11" markerHeight="11" refX="8" refY="5.5" viewBox="0 0 10 10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#111"/></marker>
-  <marker markerUnits="userSpaceOnUse" id="fg15" markerWidth="11" markerHeight="11" refX="8" refY="5.5" viewBox="0 0 10 10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3a9b5c"/></marker>
-  <radialGradient id="ball15" cx=".35" cy=".35" r=".7"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#6aa0e0"/></radialGradient>
-</defs>
-<line x1="50" y1="210" x2="50" y2="20" stroke="#111" stroke-width="2.0" marker-end="url(#fk15)"/>
-<text x="20" y="18" font-size="13" font-weight="700">G</text>
-<line x1="50" y1="210" x2="570" y2="210" stroke="#111" stroke-width="2.0" marker-end="url(#fk15)"/>
-<text x="480" y="228" font-size="12">avance de la reacción</text>
-<path d="M60,120 C140,120 180,40 280,40 C380,40 420,160 560,160" fill="none" stroke="#c0392b" stroke-width="4"/>
-<path d="M60,120 C140,120 190,95 280,95 C370,95 420,160 560,160" fill="none" stroke="#3a9b5c" stroke-width="3.5" stroke-dasharray="8 5"/>
-<circle cx="90" cy="106" r="13" fill="url(#ball15)"/>
-<text x="60" y="140" font-size="12" font-weight="700">diamante</text>
-<text x="510" y="180" font-size="12" font-weight="700">grafito</text>
-<text x="230" y="30" font-size="12" fill="#c0392b" font-weight="700">barrera enorme → lentísimo</text>
-<text x="210" y="115" font-size="12" fill="#3a9b5c" font-weight="700">con catalizador / enzima: barrera más baja</text>
-<line x1="545" y1="120" x2="545" y2="155" stroke="#7a4fc0" stroke-width="2.5" marker-end="url(#fk15)"/>
-<text x="470" y="135" font-size="12" fill="#7a4fc0" font-weight="700">ΔG &lt; 0 (igual)</text>
+<svg viewBox="0 0 600 235" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#sh)"><rect x="5" y="5" width="590" height="225" rx="10" fill="#fff"/></g>
+<line x1="50" y1="205" x2="50" y2="20" stroke="#222" stroke-width="1.5" marker-end="url(#ak)"/>
+<text x="42" y="22" font-size="13" font-weight="700" text-anchor="end">G</text>
+<line x1="50" y1="205" x2="575" y2="205" stroke="#222" stroke-width="1.5" marker-end="url(#ak)"/>
+<text x="570" y="222" font-size="12" text-anchor="end">avance de la reacción</text>
+<path d="M60,110 C140,110 180,40 280,40 C380,40 420,160 560,160" fill="none" stroke="#c0392b" stroke-width="2.2"/>
+<path d="M60,110 C140,110 190,85 280,85 C370,85 420,160 560,160" fill="none" stroke="#2e7d4f" stroke-width="2.2" stroke-dasharray="7 5"/>
+<circle cx="88" cy="97" r="12" fill="url(#gdiam)"/>
+<text x="68" y="132" font-size="12" font-weight="700">diamante</text>
+<text x="520" y="180" font-size="12" font-weight="700">grafito</text>
+<line x1="545" y1="113" x2="545" y2="155" stroke="#7a4fc0" stroke-width="2" marker-end="url(#ak)"/>
+<line x1="535" y1="110" x2="555" y2="110" stroke="#7a4fc0" stroke-dasharray="3 3"/>
+<text x="535" y="100" font-size="12" fill="#7a4fc0" font-weight="700" text-anchor="end">ΔG &lt; 0 (igual en las dos)</text>
+<g font-size="12">
+<line x1="75" y1="160" x2="100" y2="160" stroke="#c0392b" stroke-width="2.5"/><text x="106" y="164" fill="#c0392b" font-weight="700">sin enzima: barrera enorme → lentísimo</text>
+<line x1="75" y1="182" x2="100" y2="182" stroke="#2e7d4f" stroke-width="2.5" stroke-dasharray="7 5"/><text x="106" y="186" fill="#2e7d4f" font-weight="700">con catalizador o enzima: barrera más baja</text>
+</g>
 </svg>
 <figcaption>ΔG solo compara el principio con el final. La velocidad la decide la «montaña» intermedia, que es lo que bajan las enzimas.</figcaption>
 </figure>
@@ -684,29 +667,23 @@
 <p><b>La entropía de un sistema cerrado o abierto sí puede disminuir.</b> De hecho, en los seres vivos disminuye continuamente: comemos moléculas pequeñas y desordenadas y con ellas fabricamos proteínas, ácidos nucleicos, células, tejidos y órganos, todo muy ordenado. Eso no viola nada, porque esa disminución <b>requiere absorber energía</b> y produce un <b>aumento mayor de la entropía en el entorno</b> (calor, CO₂, agua). Lo que no puede disminuir es la entropía de un sistema <b>aislado</b>, y un ser vivo no lo es.</p>
 
 <figure>
-<svg viewBox="0 0 600 220" xmlns="http://www.w3.org/2000/svg">
-<defs>
-  <radialGradient id="cel16" cx=".4" cy=".4" r=".7"><stop offset="0" stop-color="#fff7ea"/><stop offset="1" stop-color="#f0c98d"/></radialGradient>
-  <marker markerUnits="userSpaceOnUse" id="fg16" markerWidth="11" markerHeight="11" refX="8" refY="5.5" viewBox="0 0 10 10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3a9b5c"/></marker>
-  <marker markerUnits="userSpaceOnUse" id="fr16" markerWidth="11" markerHeight="11" refX="8" refY="5.5" viewBox="0 0 10 10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#d9534f"/></marker>
-</defs>
-<ellipse cx="300" cy="115" rx="120" ry="85" fill="url(#cel16)" stroke="#b58c5a" stroke-width="3"/>
-<!-- orden dentro -->
-<g stroke="#7a4fc0" stroke-width="4" fill="none"><path d="M240,90 h120"/><path d="M240,105 h120"/><path d="M240,120 h120"/></g>
-<g fill="#7a4fc0"><circle cx="250" cy="145" r="6"/><circle cx="265" cy="145" r="6"/><circle cx="280" cy="145" r="6"/><circle cx="295" cy="145" r="6"/><circle cx="310" cy="145" r="6"/><circle cx="325" cy="145" r="6"/><circle cx="340" cy="145" r="6"/></g>
-<text x="300" y="75" text-anchor="middle" font-size="13" font-weight="700" fill="#5a3a1a">dentro: ORDEN (S baja)</text>
-<text x="300" y="175" text-anchor="middle" font-size="11" fill="#5a3a1a">proteínas, ADN, membranas…</text>
-<!-- entra comida -->
-<line x1="40" y1="115" x2="170" y2="115" stroke="#3a9b5c" stroke-width="2.5" marker-end="url(#fg16)"/>
-<text x="20" y="95" font-size="12" fill="#3a9b5c" font-weight="700">entra: alimento</text>
-<text x="20" y="140" font-size="11" fill="#3a9b5c">(energía + moléculas sueltas)</text>
-<!-- sale desorden -->
-<line x1="425" y1="90" x2="560" y2="60" stroke="#d9534f" stroke-width="2.5" marker-end="url(#fr16)"/>
-<line x1="425" y1="140" x2="560" y2="170" stroke="#d9534f" stroke-width="2.5" marker-end="url(#fr16)"/>
-<text x="470" y="45" font-size="12" fill="#d9534f" font-weight="700">sale calor</text>
-<text x="450" y="195" font-size="12" fill="#d9534f" font-weight="700">sale CO₂ y H₂O</text>
-<g fill="#d9534f" opacity=".7"><circle cx="560" cy="110" r="4"/><circle cx="575" cy="125" r="4"/><circle cx="548" cy="132" r="4"/><circle cx="582" cy="98" r="4"/></g>
-<text x="300" y="215" text-anchor="middle" font-size="12" fill="#333">Fuera: desorden grande (S sube mucho) → la S del universo aumenta</text>
+<svg viewBox="0 0 600 225" xmlns="http://www.w3.org/2000/svg">
+<ellipse cx="300" cy="205" rx="115" ry="10" fill="#000" opacity=".12"/>
+<ellipse cx="300" cy="112" rx="120" ry="85" fill="url(#gcel)" stroke="#b58c5a" stroke-width="2.5"/>
+<ellipse cx="265" cy="70" rx="55" ry="22" fill="#fff" opacity=".35"/>
+<g stroke="#7a4fc0" stroke-width="3" fill="none" stroke-linecap="round"><path d="M240,92 q15,-8 30,0 q15,8 30,0 q15,-8 30,0 q15,8 30,0"/><path d="M240,110 q15,-8 30,0 q15,8 30,0 q15,-8 30,0 q15,8 30,0"/></g>
+<g><circle cx="250" cy="138" r="6" fill="url(#gk)"/><circle cx="264" cy="138" r="6" fill="url(#gk)"/><circle cx="278" cy="138" r="6" fill="url(#gk)"/><circle cx="292" cy="138" r="6" fill="url(#gk)"/><circle cx="306" cy="138" r="6" fill="url(#gk)"/><circle cx="320" cy="138" r="6" fill="url(#gk)"/><circle cx="334" cy="138" r="6" fill="url(#gk)"/><circle cx="348" cy="138" r="6" fill="url(#gk)"/></g>
+<text x="300" y="74" text-anchor="middle" font-size="13" font-weight="700" fill="#5a3a1a">dentro: ORDEN (S baja)</text>
+<text x="300" y="168" text-anchor="middle" font-size="11" fill="#5a3a1a">proteínas, ADN, membranas…</text>
+<line x1="45" y1="112" x2="172" y2="112" stroke="#2e7d4f" stroke-width="2.5" marker-end="url(#ag)"/>
+<text x="20" y="95" font-size="12" fill="#2e7d4f" font-weight="700">entra: alimento</text>
+<text x="20" y="135" font-size="11" fill="#2e7d4f">(energía + moléculas sueltas)</text>
+<line x1="422" y1="85" x2="545" y2="55" stroke="#c0392b" stroke-width="2.5" marker-end="url(#ar)"/>
+<line x1="422" y1="140" x2="545" y2="170" stroke="#c0392b" stroke-width="2.5" marker-end="url(#ar)"/>
+<text x="470" y="45" font-size="12" fill="#c0392b" font-weight="700">sale calor</text>
+<text x="465" y="192" font-size="12" fill="#c0392b" font-weight="700">sale CO₂ y H₂O</text>
+<g><circle cx="560" cy="105" r="5" fill="url(#gpos)"/><circle cx="578" cy="122" r="5" fill="url(#gpos)"/><circle cx="550" cy="128" r="5" fill="url(#gpos)"/><circle cx="582" cy="94" r="5" fill="url(#gpos)"/></g>
+<text x="300" y="220" text-anchor="middle" font-size="12">Fuera: desorden grande (S sube mucho) → la S del universo aumenta</text>
 </svg>
 <figcaption>Un ser vivo ordena su interior a costa de desordenar más su entorno.</figcaption>
 </figure>
@@ -719,28 +696,30 @@
 <p>Y significa dos cosas equivalentes: la <b>tendencia de la sustancia a desplazarse</b> espontáneamente, y la tendencia de un componente a <b>escapar</b> de una determinada fase. El sistema va siempre de donde el potencial químico es <b>alto</b> a donde es <b>bajo</b>, igual que una bola rueda cuesta abajo.</p>
 
 <figure>
-<svg viewBox="0 0 600 220" xmlns="http://www.w3.org/2000/svg">
-<defs>
-  <linearGradient id="ram17" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#c0392b"/><stop offset="1" stop-color="#3a9b5c"/></linearGradient>
-  <radialGradient id="ball17" cx=".35" cy=".35" r=".7"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#e08a2c"/></radialGradient>
-  <marker markerUnits="userSpaceOnUse" id="fk17" markerWidth="11" markerHeight="11" refX="8" refY="5.5" viewBox="0 0 10 10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#111"/></marker>
-</defs>
-<!-- compartimentos -->
-<rect x="20" y="40" width="160" height="150" fill="#fbe9e7" stroke="#c0392b" stroke-width="2"/>
-<rect x="196" y="40" width="160" height="150" fill="#e4f3e8" stroke="#2e7d4f" stroke-width="2"/>
-<rect x="180" y="40" width="16" height="150" fill="#e8d6bb"/>
-<g fill="#c0392b"><circle cx="40" cy="60" r="5"/><circle cx="70" cy="75" r="5"/><circle cx="100" cy="58" r="5"/><circle cx="130" cy="80" r="5"/><circle cx="160" cy="62" r="5"/><circle cx="50" cy="100" r="5"/><circle cx="85" cy="110" r="5"/><circle cx="120" cy="105" r="5"/><circle cx="155" cy="115" r="5"/><circle cx="40" cy="140" r="5"/><circle cx="75" cy="150" r="5"/><circle cx="110" cy="140" r="5"/><circle cx="145" cy="155" r="5"/><circle cx="60" cy="175" r="5"/><circle cx="100" cy="178" r="5"/><circle cx="140" cy="175" r="5"/><circle cx="165" cy="140" r="5"/><circle cx="95" cy="80" r="5"/></g>
-<g fill="#2e7d4f"><circle cx="230" cy="80" r="5"/><circle cx="300" cy="140" r="5"/><circle cx="330" cy="70" r="5"/></g>
-<text x="100" y="30" text-anchor="middle" font-size="13" font-weight="700">zona 1: 100 mM</text>
-<text x="276" y="30" text-anchor="middle" font-size="13" font-weight="700">zona 2: 10 mM</text>
-<line x1="140" y1="205" x2="245" y2="205" stroke="#111" stroke-width="2.5" marker-end="url(#fk17)"/>
-<text x="190" y="218" text-anchor="middle" font-size="11">las moléculas tienden a pasar</text>
-<!-- rampa -->
-<polygon points="390,60 580,170 390,170" fill="url(#ram17)" opacity=".85"/>
-<circle cx="420" cy="62" r="14" fill="url(#ball17)"/>
-<text x="400" y="45" font-size="12" font-weight="700" fill="#c0392b">Ḡ alto</text>
-<text x="530" y="190" font-size="12" font-weight="700" fill="#2e7d4f">Ḡ bajo</text>
-<text x="485" y="210" text-anchor="middle" font-size="11">«cuesta abajo» = espontáneo</text>
+<svg viewBox="0 0 600 230" xmlns="http://www.w3.org/2000/svg">
+<!-- tanque 3D con dos compartimentos -->
+<polygon points="20,50 356,50 376,32 40,32" fill="#eef2f6" stroke="#7d93ad"/>
+<polygon points="356,50 376,32 376,182 356,200" fill="#c5d2e0" stroke="#7d93ad"/>
+<rect x="20" y="50" width="160" height="150" fill="#fbe9e7" stroke="#c0392b" stroke-width="1.2"/>
+<rect x="196" y="50" width="160" height="150" fill="#e4f3e8" stroke="#2e7d4f" stroke-width="1.2"/>
+<polygon points="180,50 196,50 216,32 200,32" fill="#d9c09b"/>
+<rect x="180" y="50" width="16" height="150" fill="url(#gmad)"/>
+<g>
+<circle cx="40" cy="70" r="5.5" fill="url(#gpos)"/><circle cx="70" cy="85" r="5.5" fill="url(#gpos)"/><circle cx="100" cy="68" r="5.5" fill="url(#gpos)"/><circle cx="130" cy="90" r="5.5" fill="url(#gpos)"/><circle cx="160" cy="72" r="5.5" fill="url(#gpos)"/><circle cx="50" cy="110" r="5.5" fill="url(#gpos)"/><circle cx="85" cy="120" r="5.5" fill="url(#gpos)"/><circle cx="120" cy="115" r="5.5" fill="url(#gpos)"/><circle cx="155" cy="125" r="5.5" fill="url(#gpos)"/><circle cx="40" cy="150" r="5.5" fill="url(#gpos)"/><circle cx="75" cy="160" r="5.5" fill="url(#gpos)"/><circle cx="110" cy="150" r="5.5" fill="url(#gpos)"/><circle cx="145" cy="165" r="5.5" fill="url(#gpos)"/><circle cx="60" cy="185" r="5.5" fill="url(#gpos)"/><circle cx="100" cy="188" r="5.5" fill="url(#gpos)"/><circle cx="140" cy="185" r="5.5" fill="url(#gpos)"/><circle cx="165" cy="150" r="5.5" fill="url(#gpos)"/><circle cx="95" cy="90" r="5.5" fill="url(#gpos)"/>
+<circle cx="230" cy="90" r="5.5" fill="url(#gpos)"/><circle cx="300" cy="150" r="5.5" fill="url(#gpos)"/><circle cx="330" cy="80" r="5.5" fill="url(#gpos)"/>
+</g>
+<text x="100" y="22" text-anchor="middle" font-size="13" font-weight="700">zona 1: 100 mM</text>
+<text x="290" y="22" text-anchor="middle" font-size="13" font-weight="700">zona 2: 10 mM</text>
+<line x1="135" y1="216" x2="245" y2="216" stroke="#222" stroke-width="2" marker-end="url(#ak)"/>
+<text x="190" y="211" text-anchor="middle" font-size="11">tienden a pasar</text>
+<!-- rampa 3D -->
+<polygon points="400,70 570,180 400,180" fill="url(#grampa)"/>
+<polygon points="400,70 418,58 588,168 570,180" fill="#e7c4a0"/>
+<polygon points="570,180 588,168 588,170 570,182" fill="#8a6a45"/>
+<circle cx="426" cy="70" r="13" fill="url(#gbola)"/>
+<text x="400" y="50" font-size="12" font-weight="700" fill="#c0392b">Ḡ alto</text>
+<text x="560" y="200" font-size="12" font-weight="700" fill="#2e7d4f" text-anchor="end">Ḡ bajo</text>
+<text x="485" y="222" text-anchor="middle" font-size="11">«cuesta abajo» = espontáneo</text>
 </svg>
 <figcaption>Donde hay más concentración el potencial químico es más alto: las moléculas «ruedan» hacia donde hay menos.</figcaption>
 </figure>
@@ -783,22 +762,25 @@
 </ul>
 
 <figure>
-<svg viewBox="0 0 600 250" xmlns="http://www.w3.org/2000/svg">
-<defs><marker markerUnits="userSpaceOnUse" id="fk18" markerWidth="11" markerHeight="11" refX="8" refY="5.5" viewBox="0 0 10 10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#111"/></marker></defs>
-<!-- x: log10(ratio) from -2 to 2 → 60..540 ; y: ΔG kJ = 2.577*ln(r) = 5.934*log10(r); range -12..12 → y = 130 - ΔG*9 -->
-<rect x="60" y="130" width="240" height="105" fill="#e4f3e8"/><rect x="300" y="20" width="240" height="110" fill="#fbe9e7"/>
-<line x1="60" y1="240" x2="60" y2="15" stroke="#111" stroke-width="2.0" marker-end="url(#fk18)"/>
-<line x1="60" y1="130" x2="550" y2="130" stroke="#111" stroke-width="2.0" marker-end="url(#fk18)"/>
-<line x1="300" y1="20" x2="300" y2="240" stroke="#999" stroke-dasharray="4 4"/>
-<text x="20" y="15" font-size="12" font-weight="700">ΔG (kJ/mol)</text>
-<text x="430" y="150" font-size="12" font-weight="700">[A]₂ / [A]₁</text>
-<line x1="60" y1="237" x2="540" y2="23" stroke="#3b7dd8" stroke-width="4"/>
-<g font-size="11" text-anchor="middle"><text x="60" y="148">0,01</text><text x="180" y="148">0,1</text><text x="300" y="148">1</text><text x="420" y="148">10</text><text x="540" y="148">100</text></g>
-<circle cx="180" cy="183" r="6" fill="#2e7d4f"/><text x="190" y="200" font-size="12" fill="#2e7d4f" font-weight="700">100 → 10 mM: −5,93</text>
-<circle cx="420" cy="77" r="6" fill="#c0392b"/><text x="430" y="72" font-size="12" fill="#c0392b" font-weight="700">10 → 100 mM: +5,93</text>
-<text x="180" y="230" text-anchor="middle" font-size="12" fill="#2e7d4f" font-weight="700">hacia donde hay menos: favorable</text>
-<text x="420" y="38" text-anchor="middle" font-size="12" fill="#c0392b" font-weight="700">hacia donde hay más: cuesta energía</text>
-<text x="310" y="122" font-size="11">cociente = 1 → ΔG = 0</text>
+<svg viewBox="0 0 600 240" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#sh)"><rect x="5" y="5" width="400" height="230" rx="10" fill="#fff"/></g>
+<rect x="50" y="125" width="170" height="90" fill="#e4f3e8"/><rect x="220" y="25" width="175" height="100" fill="#fbe9e7"/>
+<line x1="50" y1="220" x2="50" y2="18" stroke="#222" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="50" y1="125" x2="400" y2="125" stroke="#222" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="220" y1="25" x2="220" y2="215" stroke="#999" stroke-dasharray="4 4"/>
+<text x="15" y="16" font-size="12" font-weight="700">ΔG (kJ/mol)</text>
+<text x="395" y="143" font-size="12" font-weight="700" text-anchor="end">[A]₂/[A]₁</text>
+<!-- x: log10(r) -2..2 → 50..390 (85 por década); y = 125 - ΔG*8 -->
+<line x1="50" y1="220" x2="390" y2="30" stroke="#2f66b3" stroke-width="2.2"/>
+<g font-size="10" text-anchor="middle"><text x="50" y="238">0,01</text><text x="135" y="238">0,1</text><text x="220" y="238">1</text><text x="305" y="238">10</text><text x="390" y="238">100</text></g>
+<circle cx="135" cy="172" r="6" fill="#2e7d4f" stroke="#fff" stroke-width="1.5"/>
+<circle cx="305" cy="78" r="6" fill="#c0392b" stroke="#fff" stroke-width="1.5"/>
+<circle cx="220" cy="125" r="5" fill="#222" stroke="#fff" stroke-width="1.5"/>
+<g font-size="12">
+<circle cx="430" cy="45" r="6" fill="#c0392b"/><text x="442" y="41" font-weight="700" fill="#c0392b">10 → 100 mM</text><text x="442" y="57">ΔG = +5,93 kJ/mol</text><text x="442" y="72">hacia donde hay más:</text><text x="442" y="87">cuesta energía</text>
+<circle cx="430" cy="120" r="5" fill="#222"/><text x="442" y="116" font-weight="700">cociente = 1</text><text x="442" y="132">ΔG = 0 (equilibrio)</text>
+<circle cx="430" cy="170" r="6" fill="#2e7d4f"/><text x="442" y="166" font-weight="700" fill="#2e7d4f">100 → 10 mM</text><text x="442" y="182">ΔG = −5,93 kJ/mol</text><text x="442" y="197">hacia donde hay menos:</text><text x="442" y="212">favorable</text>
+</g>
 </svg>
 <figcaption>ΔG del transporte según la relación de concentraciones (a 37 °C). El eje horizontal va en escala logarítmica.</figcaption>
 </figure>
@@ -821,22 +803,22 @@
 <p>En ese equilibrio la velocidad de la reacción es la misma en las dos direcciones: se forma producto tan rápido como se deshace, y por eso las concentraciones ya no cambian.</p>
 
 <figure>
-<svg viewBox="0 0 600 220" xmlns="http://www.w3.org/2000/svg">
-<defs>
-  <marker markerUnits="userSpaceOnUse" id="fk19" markerWidth="11" markerHeight="11" refX="8" refY="5.5" viewBox="0 0 10 10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#111"/></marker>
-  <radialGradient id="ball19" cx=".35" cy=".35" r=".7"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#7a4fc0"/></radialGradient>
-</defs>
-<line x1="50" y1="200" x2="50" y2="15" stroke="#111" stroke-width="2.0" marker-end="url(#fk19)"/>
-<line x1="50" y1="200" x2="560" y2="200" stroke="#111" stroke-width="2.0" marker-end="url(#fk19)"/>
-<text x="20" y="15" font-size="13" font-weight="700">G</text>
-<text x="60" y="216" font-size="11">solo reactivos</text><text x="470" y="216" font-size="11">solo productos</text>
-<path d="M60,40 C150,170 260,175 320,175 C400,175 470,110 550,70" fill="none" stroke="#3b7dd8" stroke-width="4"/>
-<circle cx="320" cy="162" r="12" fill="url(#ball19)"/>
+<svg viewBox="0 0 600 230" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#sh)"><rect x="5" y="5" width="590" height="220" rx="10" fill="#fff"/></g>
+<line x1="50" y1="200" x2="50" y2="18" stroke="#222" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="50" y1="200" x2="575" y2="200" stroke="#222" stroke-width="1.5" marker-end="url(#ak)"/>
+<text x="42" y="22" font-size="13" font-weight="700" text-anchor="end">G</text>
+<text x="60" y="216" font-size="11">solo reactivos</text><text x="570" y="216" font-size="11" text-anchor="end">solo productos</text>
+<path d="M60,45 C150,170 260,178 320,178 C400,178 470,115 560,75" fill="none" stroke="#2f66b3" stroke-width="2.2"/>
+<circle cx="320" cy="166" r="12" fill="url(#gesfera2)"/>
 <line x1="320" y1="180" x2="320" y2="200" stroke="#7a4fc0" stroke-dasharray="3 3"/>
-<text x="320" y="150" text-anchor="middle" font-size="12" font-weight="700" fill="#7a4fc0">equilibrio: ΔG = 0 (K<tspan baseline-shift="sub" font-size="9">eq</tspan>)</text>
-<text x="120" y="110" font-size="12" fill="#2e7d4f" font-weight="700">ΔG &lt; 0 → avanza</text>
-<text x="120" y="126" font-size="12" fill="#2e7d4f">hacia productos</text>
-<text x="420" y="160" font-size="12" fill="#c0392b" font-weight="700">ΔG &gt; 0 → retrocede</text>
+<text x="320" y="140" text-anchor="middle" font-size="12" font-weight="700" fill="#7a4fc0">equilibrio: ΔG = 0 (K<tspan baseline-shift="sub" font-size="9">eq</tspan>)</text>
+<path d="M140,128 Q170,152 205,163" fill="none" stroke="#2e7d4f" stroke-width="2" marker-end="url(#ag)"/>
+<path d="M480,118 Q450,140 418,155" fill="none" stroke="#c0392b" stroke-width="2" marker-end="url(#ar)"/>
+<text x="150" y="55" font-size="12" font-weight="700" fill="#2e7d4f">a la izquierda del fondo: ΔG &lt; 0</text>
+<text x="150" y="71" font-size="12" fill="#2e7d4f">la reacción avanza hacia productos</text>
+<text x="390" y="40" font-size="12" font-weight="700" fill="#c0392b">a la derecha: ΔG &gt; 0</text>
+<text x="390" y="56" font-size="12" fill="#c0392b">la reacción retrocede</text>
 </svg>
 <figcaption>La reacción «rueda» hacia el fondo del valle, que es el equilibrio. Allí ya no hay tendencia a moverse: ΔG = 0.</figcaption>
 </figure>
@@ -846,18 +828,21 @@
 <p>Porque la dirección real la marca el <b>ΔG</b>, no el ΔG°, y el ΔG depende además de las concentraciones. En una célula la G6P y la F6P no están a 1 M. Si se mantiene <b>[G6P] &gt; [F6P]</b>, el cociente [F6P]/[G6P] es menor que 1, el logaritmo sale negativo, y el ΔG total acaba siendo negativo.</p>
 
 <figure>
-<svg viewBox="0 0 600 210" xmlns="http://www.w3.org/2000/svg">
-<defs><marker markerUnits="userSpaceOnUse" id="fk20" markerWidth="11" markerHeight="11" refX="8" refY="5.5" viewBox="0 0 10 10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#111"/></marker></defs>
-<line x1="60" y1="110" x2="560" y2="110" stroke="#111" stroke-width="2"/>
-<text x="40" y="114" font-size="12" text-anchor="end">0</text>
-<!-- escala 10 px / kJ -->
-<rect x="110" y="93" width="90" height="17" fill="#c0392b"/><text x="155" y="85" text-anchor="middle" font-size="12" font-weight="700" fill="#c0392b">ΔG° = +1,7</text>
-<text x="230" y="110" font-size="26" fill="#9b7b55">+</text>
-<rect x="270" y="110" width="90" height="59" fill="#3a9b5c"/><text x="315" y="188" text-anchor="middle" font-size="12" font-weight="700" fill="#2e7d4f">RT ln Q = −5,9</text>
-<text x="390" y="110" font-size="26" fill="#9b7b55">=</text>
-<rect x="430" y="110" width="90" height="42" fill="#2e7d4f"/><text x="475" y="172" text-anchor="middle" font-size="13" font-weight="700" fill="#2e7d4f">ΔG = −4,2</text>
-<text x="300" y="25" text-anchor="middle" font-size="13" font-weight="700">G6P → F6P a 37 °C con [F6P]/[G6P] = 0,1 (ejemplo)</text>
-<text x="300" y="45" text-anchor="middle" font-size="11" fill="#555">(números de ejemplo, en kJ/mol: con 10 veces más G6P que F6P)</text>
+<svg viewBox="0 0 600 215" xmlns="http://www.w3.org/2000/svg">
+<text x="300" y="22" text-anchor="middle" font-size="13" font-weight="700">G6P → F6P a 37 °C con [F6P]/[G6P] = 0,1 (ejemplo)</text>
+<text x="300" y="40" text-anchor="middle" font-size="11" fill="#555">(números de ejemplo, en kJ/mol: con 10 veces más G6P que F6P)</text>
+<line x1="60" y1="110" x2="560" y2="110" stroke="#222" stroke-width="1.5"/>
+<text x="50" y="114" font-size="12" text-anchor="end">0</text>
+<g filter="url(#sh)">
+<polygon points="110,93 200,93 212,84 122,84" fill="#f3a79c"/><polygon points="200,93 212,84 212,101 200,110" fill="#8a2318"/><rect x="110" y="93" width="90" height="17" fill="url(#grojo)"/>
+<rect x="270" y="110" width="90" height="59" fill="url(#gverde)"/><polygon points="360,110 372,101 372,160 360,169" fill="#1f5a35"/><polygon points="270,110 360,110 372,101 282,101" fill="#a7d8b4"/>
+<rect x="430" y="110" width="90" height="42" fill="url(#gverde2)"/><polygon points="520,110 532,101 532,143 520,152" fill="#174a2b"/><polygon points="430,110 520,110 532,101 442,101" fill="#9ccfa9"/>
+</g>
+<text x="155" y="76" text-anchor="middle" font-size="12" font-weight="700" fill="#c0392b">ΔG° = +1,7</text>
+<text x="235" y="116" font-size="24" fill="#9b7b55" text-anchor="middle">+</text>
+<text x="315" y="188" text-anchor="middle" font-size="12" font-weight="700" fill="#2e7d4f">RT ln Q = −5,9</text>
+<text x="395" y="116" font-size="24" fill="#9b7b55" text-anchor="middle">=</text>
+<text x="475" y="172" text-anchor="middle" font-size="13" font-weight="700" fill="#1f5a35">ΔG = −4,2</text>
 </svg>
 <figcaption>Un ΔG° positivo pequeño se «compensa» manteniendo poco producto: el término de concentraciones gana y el ΔG real sale negativo.</figcaption>
 </figure>
@@ -874,31 +859,22 @@
 <div class="formula">A → B &nbsp; ΔG° = +10 kJ/mol<br>C → D &nbsp; ΔG° = −30 kJ/mol<br><b>A + C → B + D &nbsp; ΔG° = −20 kJ/mol</b></div>
 
 <figure>
-<svg viewBox="0 0 600 240" xmlns="http://www.w3.org/2000/svg">
-<defs>
-  <marker markerUnits="userSpaceOnUse" id="fr21" markerWidth="11" markerHeight="11" refX="8" refY="5.5" viewBox="0 0 10 10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker>
-  <marker markerUnits="userSpaceOnUse" id="fg21" markerWidth="11" markerHeight="11" refX="8" refY="5.5" viewBox="0 0 10 10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2e7d4f"/></marker>
-  <marker markerUnits="userSpaceOnUse" id="fk21" markerWidth="11" markerHeight="11" refX="8" refY="5.5" viewBox="0 0 10 10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#111"/></marker>
-</defs>
-<line x1="40" y1="225" x2="40" y2="15" stroke="#111" stroke-width="2.0" marker-end="url(#fk21)"/><text x="15" y="15" font-size="13" font-weight="700">G</text>
-<!-- y0 = 90 ; 4 px per kJ -->
-<line x1="40" y1="90" x2="580" y2="90" stroke="#bbb" stroke-dasharray="4 4"/>
-<!-- A->B -->
-<rect x="70" y="84" width="60" height="12" fill="#e8d6bb"/><text x="100" y="110" text-anchor="middle" font-size="13" font-weight="700">A</text>
-<rect x="140" y="44" width="60" height="12" fill="#e8d6bb"/><text x="170" y="38" text-anchor="middle" font-size="13" font-weight="700">B</text>
-<line x1="130" y1="88" x2="148" y2="60" stroke="#c0392b" stroke-width="2.5" marker-end="url(#fr21)"/>
-<text x="140" y="130" text-anchor="middle" font-size="12" fill="#c0392b" font-weight="700">+10: cuesta</text>
-<!-- C->D -->
-<rect x="250" y="84" width="60" height="12" fill="#e8d6bb"/><text x="280" y="78" text-anchor="middle" font-size="13" font-weight="700">C</text>
-<rect x="320" y="204" width="60" height="12" fill="#e8d6bb"/><text x="350" y="232" text-anchor="middle" font-size="13" font-weight="700">D</text>
-<line x1="310" y1="94" x2="335" y2="198" stroke="#2e7d4f" stroke-width="2.5" marker-end="url(#fg21)"/>
+<svg viewBox="0 0 600 245" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#sh)"><rect x="5" y="5" width="590" height="235" rx="10" fill="#fff"/></g>
+<line x1="35" y1="228" x2="35" y2="18" stroke="#222" stroke-width="1.5" marker-end="url(#ak)"/><text x="28" y="20" font-size="13" font-weight="700" text-anchor="end">G</text>
+<line x1="35" y1="90" x2="580" y2="90" stroke="#ccc" stroke-dasharray="4 4"/>
+<defs><g id="losa2"><polygon points="0,0 60,0 70,-7 10,-7" fill="#f8e3c6"/><polygon points="60,0 70,-7 70,5 60,12" fill="#b98a55"/><rect x="0" y="0" width="60" height="12" fill="url(#glosa)"/></g></defs>
+<use href="#losa2" x="65" y="84"/><use href="#losa2" x="140" y="44"/>
+<use href="#losa2" x="245" y="84"/><use href="#losa2" x="315" y="204"/>
+<use href="#losa2" x="435" y="84"/><use href="#losa2" x="510" y="164"/>
+<g font-size="13" font-weight="700" text-anchor="middle"><text x="95" y="114">A</text><text x="170" y="34">B</text><text x="275" y="74">C</text><text x="345" y="198">D</text><text x="465" y="74">A + C</text><text x="540" y="194">B + D</text></g>
+<line x1="128" y1="82" x2="150" y2="58" stroke="#c0392b" stroke-width="2.5" marker-end="url(#ar)"/>
+<text x="140" y="136" text-anchor="middle" font-size="12" fill="#c0392b" font-weight="700">+10: cuesta</text>
+<line x1="306" y1="100" x2="330" y2="196" stroke="#2e7d4f" stroke-width="2.5" marker-end="url(#ag)"/>
 <text x="345" y="150" font-size="12" fill="#2e7d4f" font-weight="700">−30: libera mucho</text>
-<!-- sum -->
-<rect x="440" y="84" width="60" height="12" fill="#d6c3a5"/><text x="470" y="78" text-anchor="middle" font-size="13" font-weight="700">A + C</text>
-<rect x="510" y="164" width="60" height="12" fill="#d6c3a5"/><text x="540" y="192" text-anchor="middle" font-size="13" font-weight="700">B + D</text>
-<line x1="500" y1="94" x2="520" y2="158" stroke="#2e7d4f" stroke-width="2.5" marker-end="url(#fg21)"/>
-<text x="470" y="135" text-anchor="middle" font-size="12" fill="#2e7d4f" font-weight="700">−20: sale solo</text>
-<text x="380" y="30" font-size="13" fill="#9b7b55" font-weight="700">acopladas:</text>
+<line x1="497" y1="100" x2="518" y2="156" stroke="#2e7d4f" stroke-width="2.5" marker-end="url(#ag)"/>
+<text x="524" y="126" font-size="12" fill="#2e7d4f" font-weight="700">−20: sale solo</text>
+<text x="465" y="40" font-size="13" fill="#9b7b55" font-weight="700" text-anchor="middle">acopladas:</text>
 </svg>
 <figcaption>La reacción que «cae» mucho (C → D) arrastra a la que tiene que «subir» (A → B), como un contrapeso.</figcaption>
 </figure>
