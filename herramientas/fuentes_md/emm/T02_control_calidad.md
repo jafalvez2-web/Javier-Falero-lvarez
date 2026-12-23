@@ -60,10 +60,15 @@ Para responder a cada pregunta hay técnicas de **baja resolución** (rápidas y
 
 [[IMG img/emm02/f_sec.jpg 100%]]
 
-Dos límites que conviene conocer:
+**Los dos límites de la columna: V₀ y Vt.** Para entenderlos hay que fijarse en **dónde está el agua (el tampón)** dentro de la columna. Hay agua en dos sitios: **entre las bolitas** (los huecos de fuera) y **dentro de las bolitas** (los poros de la red de fibras). Cada molécula solo puede recorrer el agua en la que cabe, y **cuanta más agua tiene que recorrer, más tarda en salir** (es como recorrer una casa: si solo puedes ir por el pasillo terminas enseguida, pero si puedes entrar en todas las habitaciones tardas mucho más).
 
-- Lo **tan grande que no entra en ningún poro** sale todo junto en el **volumen de exclusión** (*void volume*, V₀). Un pico en V₀ suele ser **agregado**.
-- Lo **tan pequeño que entra en todos los poros** sale todo junto al final, en el **volumen total**.
+[[IMG img/emm02/f_v0vt.jpg 90%]]
+
+- **V₀ (volumen de exclusión, *void volume*)**: es el volumen de **agua que hay fuera de las bolitas**. Lo **tan grande que no entra en ningún poro** (agregados, complejos enormes) solo puede recorrer esa agua, así que sale **todo junto y el primero**, en V₀. Por eso **un pico en V₀ suele significar agregado**. Nada puede salir antes de V₀.
+- **Vt (volumen total)**: es **toda el agua de la columna**, la de fuera más la de dentro de las bolitas. Lo **tan pequeño que entra en todos los poros** (sales, azida, el propio tampón) recorre toda esa agua y sale **todo junto y el último**, en Vt.
+- **Entre V₀ y Vt** salen las proteínas «normales», que entran en una parte de los poros: cuanto más pequeña, más poros puede usar y más tarde sale. Esa franja es la **zona útil** de la columna, y es donde se hace la recta de calibrado de abajo. Si dos proteínas salen las dos en V₀ (o las dos en Vt), la columna **no puede distinguirlas**: habría que usar otra columna con poros de otro tamaño.
+
+⚠️ La analogía de la casa y lo de cambiar de columna son míos, para que se entienda; no los dijo el profesor.
 
 **Cómo se saca la masa: el calibrado.** El Ve depende del tamaño, pero el tamaño no es directamente la masa. Por eso se pasan **patrones de masa conocida** y se hace una **recta de calibrado de log M frente a Ve** (en la zona útil de la columna es casi una recta). Luego pasas tu proteína, mides su Ve y lees su masa en la recta.
 
