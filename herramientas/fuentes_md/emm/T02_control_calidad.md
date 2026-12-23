@@ -54,6 +54,8 @@ Para responder a cada pregunta hay técnicas de **baja resolución** (rápidas y
 
 ## 2.1 Cromatografía de exclusión molecular (SEC)
 
+[[IMG img/emm02/x_sec.jpg 100% fija]]
+
 **Cómo funciona.** La columna está rellena de **bolitas porosas** (en tus apuntes, «esponjas»). Imagina un aparcamiento lleno de laberintos pequeñitos: un coche pequeño se mete por todos los recovecos y tarda mucho en salir, mientras que un camión no cabe por ninguno y cruza por el pasillo principal. En la columna pasa lo mismo: las moléculas **grandes no caben en los poros**, solo pueden ir por el espacio entre las bolitas y **salen antes**; las **pequeñas entran en los poros**, recorren mucho más volumen y **salen después**. Por eso se llama **cromatografía de exclusión molecular (SEC)** o **filtración en gel**: separa por **tamaño**, y el dato que se mide es el **volumen de elución (Ve)**, que es **menor cuanto mayor es la molécula**.
 
 [[IMG img/emm02/f_sec.jpg 100%]]
@@ -78,6 +80,8 @@ Dos límites que conviene conocer:
 </div>
 
 ## 2.2 SDS-PAGE
+
+[[IMG img/emm02/x_sds.jpg 100% fija]]
 
 **Cómo funciona.** Antes de cargar la muestra se calienta con **SDS**, un detergente con carga negativa, y normalmente con **β-mercaptoetanol** o **DTT**, que rompen los **puentes disulfuro**. El SDS **desnaturaliza** la proteína, **separa las subunidades** y las recubre de cargas negativas en una cantidad **proporcional a su longitud**. Así todas tienen la misma carga por unidad de longitud y la misma forma de «churro», y en el gel de poliacrilamida, que actúa como una malla, **solo cuenta el tamaño de la cadena**: las cortas avanzan más hacia el polo +. Comparando con un **marcador** de masas conocidas sale la masa de **cada cadena** (T2 p. 4).
 
@@ -140,6 +144,9 @@ Fíjate en que el eje X es **m/z**, no masa: un ion de 10 000 Da con 10 cargas s
 
 ## 3.3 Fuentes de ionización «suaves»: MALDI y ESI
 
+[[IMG img/emm02/x_maldi.jpg 100% fija]]
+[[IMG img/emm02/x_esi.jpg 100% fija]]
+
 Para proteínas se usan dos fuentes **suaves**, que ionizan sin romper la molécula:
 
 [[IMG img/emm02/f_maldi_esi.jpg 100%]]
@@ -198,6 +205,8 @@ La tabla de la diapositiva T2 p. 7 (Nadler *et al.* 2017) compara cuántos pépt
 **Si te lo preguntan:** «ESI y MALDI son **complementarias**. MALDI favorece los péptidos básicos que acaban en Arg (un solo protón, que se queda el grupo más básico). ESI favorece los que tienen varios grupos básicos (Lys) y conserva las modificaciones lábiles como la Met oxidada. Para cubrir el máximo de secuencia hay que usar las dos.»
 
 ## 3.4 Analizadores: basta con el TOF
+
+[[IMG img/emm02/x_tof.jpg 100% fija]]
 
 La tabla de analizadores (T2 p. 7) dice qué propiedad del ion usa cada uno para separarlos: energía cinética (sector eléctrico), momento (sector magnético), estabilidad de la trayectoria (cuadrupolo), frecuencia de resonancia (trampa iónica, FT-ICR, Orbitrap) o **velocidad (TOF)**. Del único que conviene saber el fundamento es el **TOF** (*time of flight*, tiempo de vuelo):
 
@@ -296,6 +305,8 @@ La diapositiva (T2 p. 11) muestra anticuerpos monoclonales estresados por calor 
 Es la técnica de este tema que más ha salido. Según la diapositiva (T2 p. 11), es un método de **baja resolución** que mide **radios hidrodinámicos, masa molecular** (estimada) **y polidispersión**.
 
 ### Fundamento
+
+[[IMG img/emm02/x_dls.jpg 100% fija]]
 
 Ilumina la muestra con un **láser** y pon un detector de lado. Las partículas **dispersan** la luz. Además se están moviendo todo el rato al azar, golpeadas por las moléculas de agua (**movimiento browniano**), así que la luz que llega al detector **parpadea** (**fluctúa**). El truco está en **cómo de rápido parpadea**: las partículas **pequeñas** se mueven **deprisa** y la intensidad cambia rápido; las **grandes** se mueven **despacio** y la intensidad cambia lento.
 
@@ -403,6 +414,8 @@ Si se pone el MALS **a la salida de una SEC (SEC-MALS)**: la SEC **separa** las 
 **Por qué es tan útil en el examen:** es la respuesta a casi todos los «¿qué experimento harías para confirmar el estado de oligomerización?». La SEC sola depende de la forma; el SEC-MALS no.
 
 ## 4.5 Ultracentrifugación analítica (AUC): solo la idea
+
+[[IMG img/emm02/x_auc.jpg 100% fija]]
 
 Se centrifuga la muestra a velocidades enormes (50 000 rpm) y se sigue con un sistema óptico **cómo se va al fondo** (T2 p. 15–16). Hay dos modos:
 
