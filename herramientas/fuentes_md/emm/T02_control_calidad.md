@@ -185,38 +185,69 @@ La tabla de la diapositiva T2 p. 7 (Nadler *et al.* 2017) compara cuántos pépt
 
 **De dónde salen.** Nadler *et al.* (2017) cogen el **proteoma completo de células humanas de páncreas**: miles de proteínas a la vez. Lo separan en un **gel SDS-PAGE** y cortan cada carril en trozos, que juntan en **13 fracciones** según el tamaño de las proteínas (el método se llama **GeLC-MS**: gel + cromatografía líquida + masas). Digieren cada fracción con **tripsina** y miden los péptidos con **ESI** o con **MALDI**, con el mismo tipo de analizador. Al final comparan **qué péptidos ve cada fuente**: más de 72 000, y solo el **39 %** salen con las dos. Es decir, **cada fuente ve cosas distintas**.
 
-**Figura 1 (fraccionamiento; no la he redibujado).** Es solo el control de que el experimento está bien hecho. El histograma (a) muestra la masa de todas las proteínas identificadas (en escala log, en torno a 30–100 kDa). Las barras (b) dicen que en cada una de las 13 fracciones se identifican más o menos las **mismas proteínas en número** (≈ 700–1000), así que ninguna fracción está vacía ni saturada. La nube de puntos (c) da la masa de las proteínas de cada fracción. La barra (d) dice que casi todos los péptidos aparecen en **1 o 2 fracciones**, no repartidos por todas: el gel separa bien. ¿Para qué separar? Para que en cada medida haya **menos péptidos a la vez** y las señales no se solapen (y, en ESI, no compitan por la carga).
+**Figura 1: el control de que el fraccionamiento ha salido bien.** Es la gráfica (redibujada) y debajo cómo se lee cada panel:
 
-**Figuras 2 y 3: qué péptidos ve cada fuente.** Esta es la gráfica (redibujada), y debajo cómo se lee cada panel:
+[[IMG img/emm02/t2_nadler_f1.jpg 92%]]
+<p class="cap">Redibujado de la figura 1 de Nadler <i>et al.</i> 2017 (valores leídos a ojo de la copia de los apuntes de Elena). a: masas de todas las proteínas; b: proteínas identificadas por fracción; c: masas de las proteínas de cada fracción; d: en cuántas fracciones aparece cada péptido.</p>
 
-[[IMG img/emm02/t2_nadler.jpg 100%]]
-<p class="cap">Redibujado de Nadler <i>et al.</i> 2017 (figs. 2a y 3b–d). Valores leídos a ojo de la figura original; los asteriscos marcan las diferencias significativas. Naranja = MALDI; azul = ESI; verde = péptidos que ven las dos.</p>
+- **Panel a (histograma de masas).** El eje X es el **log₁₀ de la masa**: 4 = 10 kDa, 5 = 100 kDa. La mayoría de las proteínas identificadas pesan entre **15 y 80 kDa** (máximo en log ≈ 4,3, unos 20 kDa). Hay pocas muy grandes (> 200 kDa): es la forma típica de un proteoma.
+- **Panel b (proteínas por fracción).** En cada una de las 13 fracciones se identifican **unas 750–1000 proteínas**. Todas las barras son parecidas: **ninguna fracción está vacía ni saturada**.
+- **Panel c (masas en cada fracción).** Cada punto es una proteína. La nube **sube un poco** de la fracción 1 a la 13: las primeras tienen proteínas más pequeñas y las últimas, más grandes. El gel ha separado **por tamaño**. Hay solapamiento porque una proteína puede aparecer también rota o modificada.
+- **Panel d (en cuántas fracciones sale cada péptido).** Cada color es un número de fracciones. Casi dos tercios de los péptidos salen en **una sola fracción** (blanco) y unos 20 % en **dos** (gris claro); el resto (colores) es muy poco. Eso quiere decir que **el gel separa bien**: cada proteína cae en su fracción y no se reparte por todas. ESI y MALDI dan casi lo mismo.
 
-**Panel A (cada aminoácido).** Para cada aminoácido, el eje Y dice si los péptidos que lo llevan se identifican **más (> 1) o menos (< 1) de lo que tocaría** según su abundancia en la base de datos. El eje está en escala logarítmica: 2 es el doble y 0,5 la mitad. Hay que fijarse en los **asteriscos**:
+**¿Para qué separar?** Para que en cada medida haya **menos péptidos a la vez** y las señales no se solapen. En ESI, además, así los péptidos no compiten por la carga.
+
+**Figura 2: qué aminoácidos ve mejor cada fuente.**
+
+[[IMG img/emm02/t2_nadler_f2.jpg 88%]]
+<p class="cap">Redibujado de la figura 2 de Nadler <i>et al.</i> 2017. a: identificación de los péptidos que contienen cada aminoácido, relativa a lo esperado. b: el original son tres logos de secuencia; aquí solo se dibuja la última posición (extremo C). ⚠️ Los porcentajes de K y R están estimados a ojo por la altura de las letras del logo.</p>
+
+**Panel a (cada aminoácido).** Para cada aminoácido, el eje Y dice si los péptidos que lo llevan se identifican **más (> 1) o menos (< 1) de lo que tocaría** según su abundancia en la base de datos. El eje es logarítmico: 2 es el doble y 0,5 la mitad. Hay que fijarse en los **asteriscos** (diferencias significativas):
 - **Arg (R): MALDI muy por encima.** En MALDI el péptido tiene que capturar **un solo protón**, y el grupo que mejor lo agarra es el **guanidinio de la Arg** (pK<sub>a</sub> ≈ 12,5). Como la tripsina corta detrás de Lys o Arg, cada péptido acaba en una de las dos, y los que acaban en **Arg** «ganan» en MALDI.
 - **Lys (K): ESI por encima.** En ESI el péptido coge **varios protones** en la gota, y basta con tener grupos básicos; no hace falta que sea el mejor.
-- **His (H): ESI la pierde.** Los péptidos con His tienen **una carga más** en ESI (pasan de 2+ a 3+) y quedan fuera de la zona donde el programa busca. ⚠️ Esta explicación es de los autores y no se dio en clase.
-- **Met (M): MALDI la pierde** (≈ 0,3). Es por la **Met oxidada** (figura 4, abajo).
-- **Tyr (Y), Phe (F), Gln (Q): un poco mejor en MALDI.** **Trp (W): igual de mal en las dos.**
+- **His (H): ESI la pierde.** Se explica en la figura 3e y 3h.
+- **Met (M): MALDI la pierde** (≈ 0,3). Es por la **Met oxidada** (figura 4).
+- **Tyr (Y), Phe (F) y Gln (Q): un poco mejor en MALDI.** **Asp (D): un poco mejor en ESI.** **Trp (W) y Cys (C): las dos fuentes los ven mal**, sin diferencia entre ellas.
 
-**Panel B (punto isoeléctrico).** La mayoría de péptidos trípsicos son **ácidos** (pI 4–6). Los que **solo ve MALDI** tienen muchos más casos en **pI 9–11**, es decir, **péptidos básicos**, con más Arg, Lys o His.
+**Panel b (logos de secuencia).** Un **logo** apila, en cada posición del péptido, las letras de los aminoácidos que aparecen ahí; cuanto más alta la letra, más frecuente. Lo único que cambia de verdad entre los tres grupos es la **última posición (extremo C)**:
+- **Solo ESI:** la mayoría acaban en **K**.
+- **Los dos:** más R que K.
+- **Solo MALDI:** casi todos acaban en **R**.
 
-**Panel C (carga a pH 1).** A pH 1 todos los grupos básicos están protonados y ningún ácido está cargado, así que la carga es simplemente **el número de grupos básicos** (más el N-terminal). Los péptidos «solo MALDI» tienen más a menudo **3 o 4 cargas**: lo mismo que el panel B.
+Es la misma conclusión que el panel a: **MALDI necesita la Arg**.
 
-**Panel D (GRAVY, la hidropatía del Tema 1).** Las curvas casi se solapan. Los péptidos «solo MALDI» están un poco desplazados hacia lo **hidrofílico**. La hidrofobicidad influye poco comparada con la carga.
+**Figura 3: qué propiedades tienen los péptidos que ve cada fuente.**
+
+[[IMG img/emm02/t2_nadler_f3.jpg 100%]]
+<p class="cap">Redibujado de la figura 3 de Nadler <i>et al.</i> 2017 (valores leídos a ojo). Naranja = péptidos que solo ve MALDI; azul = solo ESI; verde = los ven las dos; gris (f) = lo esperado según la base de datos.</p>
+
+En todos los paneles con curvas, el truco es el mismo: **buscar dónde se separa la curva naranja** (solo MALDI) de la azul y la verde.
+- **a, índice alifático** (cuántos Ala, Val, Ile y Leu hay; es una medida de lo «grasiento» que es el péptido). La naranja tiene su máximo **más a la izquierda** (≈ 50 frente a ≈ 100): los péptidos «solo MALDI» son **menos alifáticos**.
+- **b, GRAVY** (la hidropatía media del Tema 1: **positivo = hidrofóbico**). Las curvas casi se solapan; la naranja está **un poco hacia lo hidrofílico**. La hidrofobicidad influye poco comparada con la carga.
+- **c, punto isoeléctrico.** La mayoría de los péptidos trípsicos son **ácidos** (pI 4–6). La naranja tiene un **segundo máximo en pI 9–10**: los «solo MALDI» son a menudo **péptidos básicos**, con más Arg, Lys o His.
+- **d, carga neta a pH 1.** A pH 1 todos los grupos básicos están protonados y ningún ácido está cargado, así que la carga es **el número de grupos básicos** (más el N-terminal). Azul y verde tienen el pico en **2**; la naranja está repartida entre **2 y 3** y llega a 4. Es lo mismo que el panel c, contado de otra forma.
+- **e, carga del ion en ESI (z).** Las barras grises son **todos los péptidos**: la mayoría vuelan con **2+**. Las de colores son péptidos trípsicos con **una Arg, Lys o His de más**: casi todos vuelan con **3+**. Una **His** extra añade una carga.
+- **f, número de aminoácidos básicos.** Con **1** básico (el del extremo C) gana ESI (azul ≈ 68 %); con **2** gana MALDI (naranja ≈ 43 %).
+- **g, masa del péptido** (log₂: 10 ≈ 1000 Da, 11 ≈ 2000 Da). Las curvas casi coinciden en torno a 1000–1500 Da. MALDI-solo está un poco hacia lo **pequeño**, ESI-solo un poco hacia lo **grande**.
+- **h, His.** En ESI los péptidos con His se identifican **un 40 % menos de lo esperado** (≈ 0,6); en MALDI, más o menos lo esperado (≈ 1). Junta esto con el panel e: la His sube la carga a 3+, y el programa de búsqueda las encuentra peor. ⚠️ Esta explicación es de los autores y no se dio en clase.
 
 ⚠️ **Errores de los apuntes de Elena:**
 - Dice que se fracciona «la proteína en 13 partes». Se fracciona **el proteoma entero** (miles de proteínas) en 13 fracciones por tamaño.
 - Dice que MALDI detecta mejor los péptidos de **pI bajo** y a «pH más ácido». Es al revés: MALDI-solo está enriquecido en péptidos de **pI alto (básicos)**, y el «pH 1» del panel no es una condición del experimento: es una forma de **contar cargas**.
-- Dice que MALDI es mejor con el **Trp**. En el panel A, el Trp no tiene asterisco: las dos fuentes lo ven igual de mal. Los aromáticos que mejoran en MALDI son **Tyr y Phe**.
+- Dice que MALDI es mejor con el **Trp**. En la figura 2a, el Trp no tiene asterisco: las dos fuentes lo ven igual de mal. Los aromáticos que mejoran en MALDI son **Tyr y Phe**.
 
-**Figura 4 (Met oxidada).** La Met se **oxida** con facilidad durante la preparación (Met → Met-sulfóxido, **+16 Da**). Los paneles a–b dicen que **ESI identifica muchos más péptidos con Met oxidada** que MALDI. La razón está en el panel c: son los espectros **MS/MS**, en los que se rompe el péptido para leer su secuencia por los fragmentos.
+**Figura 4: por qué ESI ve las metioninas oxidadas y MALDI no.**
 
-[[IMG img/emm02/t2_metox.jpg 100%]]
-<p class="cap">Esquema de la fig. 4c de Nadler <i>et al.</i> 2017 con el péptido AVEYLLM(ox)GIPGDR. Las masas de los fragmentos están calculadas; las alturas son un esquema.</p>
+[[IMG img/emm02/t2_nadler_f4.jpg 100%]]
+<p class="cap">Redibujado de la figura 4 de Nadler <i>et al.</i> 2017 con el péptido AVEYLLMGIPGDR. a: modificaciones encontradas con cada fuente; b: cociente «sin oxidar / oxidado» del mismo péptido; c: espectros MS/MS (masas de los fragmentos calculadas, alturas a ojo); d: la reacción que da la pérdida de 64 Da.</p>
 
-- En **MALDI** (ion con 1 carga), el sulfóxido de la Met se rompe antes que nada y el péptido pierde una molécula de **CH₃SOH (64 Da)**. El espectro es casi solo un pico gordo a **«precursor − 64»**, con fragmentos b e y diminutos: **no se puede leer la secuencia** y el péptido no se identifica.
-- En **ESI** (ion 2+), la energía se reparte y sale la **serie completa de fragmentos b e y**: se lee la secuencia y se identifica sin problema.
+La Met se **oxida** con facilidad durante la preparación (Met → Met-sulfóxido, **+16 Da**).
+- **Panel a (modificaciones).** Cada pareja de barras es un tipo de modificación del péptido. La que más cambia es **oxidación (M)**: ESI la encuentra en el **≈ 13 %** de los péptidos y MALDI solo en el **≈ 3 %**. Las desamidaciones (N, Q) también salen más en ESI.
+- **Panel b (el mismo péptido, oxidado y sin oxidar).** Cada punto es un péptido que se ha visto de las dos formas. En ESI el cociente es **≈ 1** (los dos se ven igual); en MALDI es **≈ 4** (la forma oxidada se ve cuatro veces peor).
+- **Panel c (espectros MS/MS).** Se rompe el péptido para leer su secuencia por los fragmentos: **b** (morado) llevan el extremo N y **y** (azul) el extremo C.
+  - **MALDI, Met oxidada (ion con 1 carga):** el sulfóxido de la Met se rompe antes que nada y el péptido pierde una molécula de **CH₃SOH (64 Da)**, panel d. El espectro es casi solo un pico enorme a **«precursor − 64»**, con fragmentos b e y diminutos: **no se puede leer la secuencia** y el péptido no se identifica.
+  - **MALDI, sin oxidar:** sale una serie de fragmentos b e y que se puede leer.
+  - **ESI (ion 2+), oxidado o no:** la energía se reparte y sale la **serie completa de fragmentos b e y** (y4, y6, y8…): se lee la secuencia y se identifica sin problema.
 
 ⚠️ Elena dice que en MALDI «el espectro del péptido oxidado es mucho más débil». No es que sea débil: está **dominado por la pérdida de 64 Da**, que no da información de secuencia. Lo de los 64 Da no se dio en clase, pero explica la gráfica.
 
@@ -681,7 +712,7 @@ Se analizan por **SEC-MALS** (columna Superdex 200) dos construcciones de la reg
 Los autores digieren con tripsina **todo el proteoma** de células humanas de páncreas. Separan las proteínas en fracciones por tamaño y analizan los péptidos de cada fracción con ESI y con MALDI (los dos con el mismo tipo de analizador). Luego comparan qué péptidos ve cada fuente.
 </div>
 
-Usa las dos figuras de Nadler del apartado 3.3 (cada aminoácido, pI, carga, GRAVY y el MS/MS de la Met oxidada).
+Usa las cuatro figuras de Nadler del apartado 3.3 (fraccionamiento, cada aminoácido, propiedades de los péptidos y MS/MS de la Met oxidada).
 
 <div class="enun" markdown="1">
 1. Explica en qué se diferencian ESI y MALDI: cómo pasa el péptido a gas y cuántas cargas suele llevar.
@@ -748,8 +779,8 @@ Usa la figura de Howlett del apartado 4.5.
 1. **ESI:** la muestra en disolución sale por un capilar a alto voltaje y forma **gotas cargadas** que se van evaporando hasta liberar los iones. Da **muchas cargas** (envolvente) y se acopla directamente a una **cromatografía líquida**. **MALDI:** la muestra cristaliza con una **matriz**, y un **láser** vaporiza la matriz y la ioniza. Da casi siempre **una carga** ([M+H]⁺). Las dos son **fuentes suaves**: la molécula no se rompe.
 2. En MALDI la carga es **un protón**, y se lo queda el grupo **más básico**. La **Arg** (guanidinio, pK<sub>a</sub> ≈ 12,5) lo capta mejor que la Lys, así que un péptido trípsico que **acaba en Arg** se ioniza y se detecta mejor.
 3. **ESI.** En MALDI, el péptido con Met oxidada pierde CH₃SOH (**64 Da**) al fragmentarse y casi no da fragmentos b e y: no se puede leer la secuencia. En ESI sale la serie completa. ⚠️ El porqué químico no se dijo en clase.
-4. Porque **no ven los mismos péptidos**: cada fuente favorece péptidos distintos (en MALDI, los que acaban en Arg, los básicos de pI alto y los que llevan Tyr o Phe; en ESI, los que llevan Lys o His y los de Met oxidada). Solo el 39 % de los péptidos salen con las dos. Combinando las dos se **cubre más secuencia** y la identificación es más completa.
-5. No se fracciona «la proteína», sino **el proteoma completo** (miles de proteínas distintas) en **13 fracciones por tamaño**, cortando el gel de SDS-PAGE (GeLC-MS). Así cada fracción es **menos compleja**, y las señales de MS se solapan menos. El panel que lo comprueba muestra que cada péptido aparece en **una o dos** fracciones: la separación es buena.
+4. Porque **no ven los mismos péptidos**: cada fuente favorece péptidos distintos (en MALDI, los que acaban en Arg, los básicos de pI alto y los que llevan Tyr o Phe; en ESI, los que acaban en Lys, los más alifáticos y los de Met oxidada; la His, en cambio, la ve peor ESI, figura 3h). Solo el 39 % de los péptidos salen con las dos. Combinando las dos se **cubre más secuencia** y la identificación es más completa.
+5. No se fracciona «la proteína», sino **el proteoma completo** (miles de proteínas distintas) en **13 fracciones por tamaño**, cortando el gel de SDS-PAGE (GeLC-MS). Así cada fracción es **menos compleja**, y las señales de MS se solapan menos. La figura 1d lo comprueba: cada péptido aparece en **una o dos** fracciones: la separación es buena.
 
 **P5. AUC.**
 

@@ -1013,12 +1013,19 @@ El colágeno es el componente estructural más importante de la matriz extracelu
 **b)** ¿Qué aminoácidos aparecen en las repeticiones de la figura? **(0,5 puntos)**
 </div>
 
-> **Respuesta de 10 (b):** las repeticiones son **Gly-X-Y**, y en la figura aparecen como **GPO** y **POG**: **G = glicina**, **P = prolina** y **O = 4-hidroxiprolina (Hyp)**.
+**La figura del examen** (redibujada). La foto está muy borrosa: solo se copian la forma de las curvas y los rótulos que se leen.
+
+[[IMG img/emm01/ex_colageno.jpg 88%]]
+<p class="cap">Redibujo cualitativo de las figuras del ejercicio 14 de VIOQUE_3. (a) Desnaturalización seguida por CD a 225 nm: cada péptido pierde la triple hélice a su Tm. (c) Una barra por estructura de colágeno del PDB, agrupadas por el tipo de repetición. ⚠️ Los valores no se leen en la foto; que el péptido con PPG funda antes que el de GPO no se lee en la foto, lo sé de la bibliografía.</p>
+
+**Cómo se lee para este apartado:** los rótulos de los grupos (abajo en la gráfica c) dicen qué repeticiones tienen los péptidos: **PPG** y **GPO**. Basta con traducir las letras.
+
+> **Respuesta de 10 (b):** las repeticiones son **Gly-X-Y**, y en la figura aparecen como **PPG** y **GPO**: **G = glicina**, **P = prolina** y **O = 4-hidroxiprolina (Hyp)**. ⚠️ En la foto los rótulos se leen con dificultad; en estos estudios suelen usarse (PPG)ₙ, (POG)ₙ y (GPO)ₙ.
 >
 > - **Gly** está **cada tres residuos** porque en la triple hélice esa posición queda **en el eje, en el centro**, donde las tres cadenas se tocan: solo cabe un residuo **sin cadena lateral** (cualquier otro chocaría: **impedimento estérico**).
 > - **Pro** y **Hyp** tienen el **anillo** que fija el ángulo φ y obligan a cada cadena a adoptar una hélice **levógira extendida de tipo poliprolina II**, que es la que se enrolla en la triple hélice.
 > - La **Hyp** se forma por **hidroxilación postraduccional** de la Pro (necesita **vitamina C**) y su OH **estabiliza** la triple hélice (sobre todo en la posición Y).
-> - GPO y POG son la **misma repetición** con el marco de lectura desplazado (permutaciones de la secuencia, como dice el enunciado).
+> - **PPG** y **GPO** son las dos **Gly-X-Y** leídas desde otro punto: en PPG la Gly va al final, pero sigue estando **cada tres residuos** (…PPG PPG… = …P **G**PP **G**P…). Cambiar dónde empiezas a leer es la «permutación de la secuencia» del enunciado. La diferencia real es la posición **Y**: en PPG es **Pro** y en GPO es **Hyp**, que estabiliza más la triple hélice (por eso funde más tarde en la gráfica a).
 
 Los apartados **a** (CD, Tema 3), **c** (factores B de rayos X, Tema 6) y **d** (DSC, Tema 9) no se pueden hacer con este tema: van en sus temas.
 
