@@ -159,3 +159,14 @@ spec([0.3, 0.27, 0.2, 0.17], False, True, 'MALDI (z = 1) · sin oxidar')
 spec([0.55, 0.27, 0.2, 0.17], True, False, 'ESI (z = 2) · Met oxidada'); spec([0.79, 0.27, 0.2, 0.17], False, False, 'ESI (z = 2) · sin oxidar')
 fig.text(0.06, 0.155, 'Péptido AVEYLLMGIPGDR. Las posiciones m/z de los fragmentos b (morado) e y (azul) están calculadas; las alturas son aproximadas, copiadas a ojo del original.\nEn morado, fragmentos que conservan el extremo N (b); en azul, los que conservan el extremo C (y); en gris, picos sin asignar.', fontsize=10.5, color='#444')
 save(fig, 'emm02/t2_nadler_f4.jpg')
+
+# ---------------- Simplificada para la teoría: K, R y M (de la figura 2a) ----------------
+fig, ax = plt.subplots(figsize=(7, 3.6))
+aa3 = ['Lys (K)', 'Arg (R)', 'Met (M)']; e3 = [1.28, 0.93, 0.60]; m3 = [0.83, 1.60, 0.30]; xx = np.arange(3)
+ax.bar(xx - 0.2, e3, 0.38, color=EO, label='ESI'); ax.bar(xx + 0.2, m3, 0.38, color=MO, label='MALDI')
+for k in range(3):
+    ax.text(k - 0.2, e3[k] + 0.04, f'{e3[k]:.1f}'.replace('.', ','), ha='center', fontsize=10); ax.text(k + 0.2, m3[k] + 0.04, f'{m3[k]:.1f}'.replace('.', ','), ha='center', fontsize=10)
+ax.axhline(1, color='k', ls=':', lw=1.2); ax.text(2.62, 1.03, 'lo esperado', fontsize=9.5, color='#444', ha='right')
+ax.set_xticks(xx); ax.set_xticklabels(aa3, fontsize=11.5); ax.set_ylabel('identificación\n(relativa a lo esperado)'); ax.set_ylim(0, 1.9)
+ax.legend(frameon=False, loc='upper left'); clean(ax)
+save(fig, 'emm02/t2_ms_rk.jpg')

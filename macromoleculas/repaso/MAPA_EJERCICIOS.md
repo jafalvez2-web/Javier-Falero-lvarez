@@ -147,7 +147,7 @@ Va en el **Tema 1**: apartado 11, paso 3 (método de 6 pasos) y ejercicios propu
 - Figs. 13–14 (oligoglicina por dinámica molecular, Liu, Ponder y Marshall 2014) y 15–16 (vimentina estirada por dinámica molecular, Qin et al. 2009) → **T8 Dinámica** (pendiente). Imágenes ya hechas: `img/emm01/pf_polygly.jpg` y `pf_vim.jpg`.
 - Figs. 1–2 (paradoja de la cisteína), 3 y 5 (Wimley-White: longitud del péptido y octanol), 9 (MMP/TIMP) y 10–12 (aminoácidos como vectores) → **no aparecen en las diapositivas ni se vieron en clase**. Van explicadas en el **T1, apartado 15 (extra, por si acaso)**.
 
-Sección «Tema 2» → **T2**: figs. 1–4 (Nadler 2017, ESI frente a MALDI) explicadas en la teoría, apartado 3.3, y figs. 5–7 (Howlett 2006, AUC) en el 4.5; se practican en P4 y P5. ⚠️ Corregidos tres errores de Elena: el «pI bajo» (es pI alto), el Trp (son Tyr y Phe) y la Met oxidada (pérdida de 64 Da). «Tema 3 SAXS» → **T4**. «Tema 4 RMN» → **T7, T8, T10**. «Tema 9» → **T9**.
+Sección «Tema 2» → **T2**: figs. 1–4 (Nadler 2017, ESI frente a MALDI): la idea va integrada en la teoría (3.3) y las figuras enteras, en el ejercicio P8; figs. 5–7 (Howlett 2006, AUC): integradas en la teoría (4.5). Los propuestos P1–P7 del T2 usan figuras originales de papers CC BY (Márquez 2021, Irvine 2014, Giménez-Mascarell 2019, Qadri 2026, Fessel 2026, Considine 2025, Koul 2025). ⚠️ Corregidos tres errores de Elena: el «pI bajo» (es pI alto), el Trp (son Tyr y Phe) y la Met oxidada (pérdida de 64 Da). «Tema 3 SAXS» → **T4**. «Tema 4 RMN» → **T7, T8, T10**. «Tema 9» → **T9**.
 
 `GRAFICOS_EMM_companeros.pdf`: RMN (valoración cit c / c1, NOE/R1/R2, COSY en D₂O del glóbulo fundido, HSQC con urea, HSQC con ADP-ribosa y CSP) → **T7**; desnaturalización térmica y con urea → **T9**.
 

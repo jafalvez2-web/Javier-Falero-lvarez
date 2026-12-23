@@ -70,3 +70,10 @@ Eres el profesor de **Estructura de Macromoléculas** de Javier.
 - Nada de varias figuras seguidas que digan lo mismo (2D y 3D del mismo proceso): se queda la mejor, o solo la parte que aporta algo (p. ej., la gráfica).
 - Las diapositivas del profesor van al final de su apartado, después de la explicación y de los dibujos propios.
 - `build_emm.py` ya no mueve figuras de sitio (solo las encoge un poco si dejan una página a medias).
+
+## Gráficas de compañeros y ejercicios propuestos (lo pidió Javier: es lo más importante)
+
+- **Gráficas de compañeros/papers en la teoría:** van **integradas en la explicación**, nunca en bloques sueltos. Primero el concepto, luego una frase que dice qué muestra la gráfica, la gráfica (simplificada si hace falta, solo los paneles que ilustran la idea) y dos o tres frases sencillas de cómo se lee. Las figuras completas van a un ejercicio.
+- **Ejercicios propuestos:** con el **formato del profesor**: «Un grupo de investigadores…», el experimento, la figura y apartados con puntos («Indique qué técnica…, describa brevemente su fundamento e interprete el resultado (1 punto)»). Las soluciones se escriben como «**Respuesta de 10**» por apartado, como se escribirían en el examen.
+- **Figuras reales, no inventadas:** se buscan papers de acceso abierto con licencia CC BY (Europe PMC: `OPEN_ACCESS:y AND LICENSE:"cc by"`) y se usan sus **figuras originales**, citando la fuente en el pie. Se descargan con `herramientas/pmcfig.py PMCID carpeta` (usa el bucket oficial de PMC en AWS, que sí está permitido en la red). Solo se redibuja cuando el paper no es de acceso abierto, y se avisa.
+- Prioridad a los papers del grupo de Sevilla (Díaz-Quintana, Díaz-Moreno) y a figuras con **varias técnicas sobre la misma proteína**, porque el profesor pregunta por la coherencia entre técnicas. Si los datos del paper tienen errores o incoherencias, se añade un apartado para detectarlos.
