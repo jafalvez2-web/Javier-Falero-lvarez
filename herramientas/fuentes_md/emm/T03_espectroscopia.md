@@ -64,7 +64,7 @@ La **regla de selección** (T3 diap. 6, **Δl = ±1**) dice que no todos los sal
 
 ## 2.1 La ley
 
-[[IMG img/emm03/x_lambert.jpg 100% fija]]
+[[IMG img/emm03/x_lambert.jpg 78% fija]]
 
 Cuando la luz atraviesa una cubeta con una disolución, una parte la absorben las moléculas y sale menos luz de la que entró. Cuantas **más moléculas** hay (concentración **c**) y **más camino** recorre la luz (longitud de la cubeta **l**, normalmente 1 cm), más luz se pierde. La caída es **exponencial**: I/I₀ = e^(−µ·c·l) (T3 diap. 7). Para trabajar con números cómodos se define la **transmitancia** T = I/I₀ (la fracción de luz que pasa) y la **absorbancia A = log(I₀/I)**, y queda la **ley de Lambert-Beer**:
 
@@ -185,7 +185,7 @@ Que haya **pocos Trp** (1,4 %) es una ventaja: una proteína tiene 1, 2 o pocos 
 
 ## 4.3 Por qué la fluorescencia del Trp «siente» el plegamiento
 
-[[IMG img/emm03/x_fluo.jpg 100% fija]]
+[[IMG img/emm03/x_fluo.jpg 78% fija]]
 
 La diapositiva lo resume en tres frases (T3 diap. 16): **el rendimiento cuántico depende del entorno del residuo**, por **transferencia de energía al entorno** y por **transferencia por resonancia con otros grupos**; y por eso **es sensible al estado de plegamiento**. Hay dos cosas que cambian:
 
@@ -251,7 +251,7 @@ La diapositiva lo resume en tres frases (T3 diap. 16): **el rendimiento cuántic
 
 ## 4.6 FRET: una regla para medir distancias
 
-[[IMG img/emm03/x_fret.jpg 100% fija]]
+[[IMG img/emm03/x_fret.jpg 78% fija]]
 
 **La idea.** Si tienes dos fluoróforos muy cerca, el primero (el **donador**, D) puede pasarle su energía de excitación al segundo (el **aceptor**, A) **sin emitir ningún fotón**: es una transferencia «por resonancia», parecida a cuando haces sonar un diapasón y otro igual que está al lado empieza a vibrar. Entonces, aunque solo excites al donador, **emite el aceptor**. Es la **transferencia de energía de resonancia de Förster (FRET)** (T3 diap. 19).
 
@@ -322,7 +322,7 @@ Una molécula quiral trata distinto a la luz polarizada que gira hacia un lado q
 
 ## 5.2 Cómo se mide el CD
 
-[[IMG img/emm03/x_cd.jpg 100% fija]]
+[[IMG img/emm03/x_cd.jpg 78% fija]]
 
 La luz **polarizada circularmente** es luz cuyo campo eléctrico va girando como un sacacorchos, hacia la izquierda (L) o hacia la derecha (R). El aparato (T3 diap. 22) tiene una **fuente**, un **monocromador** que elige la λ, un **polarizador circular** que alterna L y R y un **detector**. Si la muestra es quiral, **absorbe un poco más una de las dos** (ε<sub>L</sub> ≠ ε<sub>R</sub>). La diferencia es **ΔA = A<sub>L</sub> − A<sub>R</sub>** (o **Δε = ε<sub>L</sub> − ε<sub>R</sub>**).
 
@@ -396,7 +396,7 @@ En el **UV cercano** absorben los **aromáticos** (π→π*, 250–300 nm) y los
 
 ## 6.1 El enlace como un muelle
 
-[[IMG img/emm03/x_ir.jpg 100% fija]]
+[[IMG img/emm03/x_ir.jpg 78% fija]]
 
 Un enlace entre dos átomos se comporta como un **muelle** con dos bolas: si lo estiras, tira hacia atrás con una fuerza proporcional a lo que lo has estirado (**ley de Hooke, F = −k·Δx**). Así que **vibra** con una frecuencia que depende de lo **duro** que sea el muelle (la constante de fuerza **k**, mayor en un doble enlace que en uno sencillo) y de lo **pesadas** que sean las bolas (la masa **m**): **ω₀ = √(k/m)** (T3 diap. 29, el oscilador armónico simple). La luz infrarroja tiene justo la energía de estas vibraciones, y cada enlace absorbe a **su** frecuencia (T3 diap. 27).
 

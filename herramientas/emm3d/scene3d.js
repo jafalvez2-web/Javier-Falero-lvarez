@@ -7,15 +7,15 @@ const fs = require('fs'); const path = require('path');
 const scenes = require(path.resolve(process.argv[2]));
 const out = process.argv[3]; fs.mkdirSync(out, { recursive: true });
 const only = process.argv.slice(4);
-const lib = fs.readFileSync(path.join(__dirname, 'node_modules/three/build/three.min.js'), 'utf8');
+const TH = path.join(__dirname, 'node_modules/three');
 
 // Ayudas que viven en el navegador
 const helpers = `
 window.mkH = function(T, S){
   const H = {};
-  const mat = (c, o={}) => new T.MeshStandardMaterial(Object.assign({color:c, roughness:0.45, metalness:0.05}, o));
+  const mat = (c, o={}) => new T.MeshPhysicalMaterial(Object.assign({color:c, roughness:0.38, metalness:0.0, clearcoat:0.25, clearcoatRoughness:0.35}, o));
   H.mat = mat;
-  H.glass = (c='#bfe3ff', op=0.18) => new T.MeshPhysicalMaterial({color:c, transparent:true, opacity:op, roughness:0.05, metalness:0, depthWrite:false, side:T.DoubleSide});
+  H.glass = (c='#bfe3ff', op=0.18) => new T.MeshPhysicalMaterial({color:c, transparent:true, opacity:op, roughness:0.04, metalness:0, depthWrite:false, side:T.DoubleSide, clearcoat:1, clearcoatRoughness:0.05, envMapIntensity:1.4});
   H.add = (m) => { S.add(m); return m; };
   H.sphere = (p, r, c, o={}) => { const m = new T.Mesh(new T.SphereGeometry(r, 40, 28), o.material || mat(c, o)); m.position.set(...p); return H.add(m); };
   H.box = (p, s, c, o={}) => { const m = new T.Mesh(new T.BoxGeometry(...s), o.material || mat(c, o)); m.position.set(...p); if (o.rot) m.rotation.set(...o.rot); return H.add(m); };
@@ -87,46 +87,83 @@ window.mkH = function(T, S){
     const W = sc.w || 1100, Hh = sc.h || 640;
     const p = await b.newPage({ viewport: { width: W, height: Hh }, deviceScaleFactor: 2 });
     p.on('pageerror', e => console.log(name, 'ERR', e.message));
-    await p.setContent(`<html><head><style>
+    await p.route('http://emm.local/**', route => {
+      const u = new URL(route.request().url()).pathname;
+      if (u === '/index.html') return route.fulfill({ contentType: 'text/html', body: html });
+      const f = u.startsWith('/jsm/') ? path.join(TH, 'examples', u) : path.join(TH, 'build', u);
+      route.fulfill({ contentType: 'application/javascript', body: fs.readFileSync(f, 'utf8') });
+    });
+    const html = `<html><head><style>
       body{margin:0;background:white;font-family:'DejaVu Sans',Arial,sans-serif}
       #wrap{position:relative;width:${W}px;height:${Hh}px;overflow:hidden}
-      .lab{position:absolute;font-size:15px;line-height:1.22;color:#111;background:rgba(255,255,255,0.93);border:1.3px solid #444;border-radius:6px;padding:4px 7px;max-width:250px}
+      .lab{position:absolute;font-size:${sc.font || 21}px;line-height:1.22;color:#1a1a1a;background:rgba(255,255,255,0.95);border:1px solid #8a8a8a;border-radius:5px;padding:4px 8px;max-width:${sc.font ? 250 : 330}px;box-shadow:0 1px 3px rgba(0,0,0,0.12)}
       .lab b{color:#000} .tit{position:absolute;left:14px;top:8px;font-size:19px;font-weight:bold;color:#222}
-      .num{display:inline-block;background:#222;color:#fff;border-radius:50%;width:21px;height:21px;text-align:center;line-height:21px;font-size:13px;margin-right:5px;font-weight:bold}
+      .num{display:inline-block;background:#333;color:#fff;border-radius:50%;width:1.35em;height:1.35em;text-align:center;line-height:1.35em;font-size:0.85em;margin-right:5px;font-weight:bold}
       svg{position:absolute;left:0;top:0}
-    </style></head><body><div id="wrap"></div><script>${lib}</script><script>${helpers}</script></body></html>`);
-    const ok = await p.evaluate(([src, W, Hh]) => {
+    </style>
+    <script type="importmap">{"imports":{"three":"/three.module.js","three/addons/":"/jsm/"}}</script></head>
+    <body><div id="wrap"></div><script>${helpers}</script>
+    <script type="module">import * as THREE from 'three'; import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+      window.THREE = THREE; window.RoomEnvironment = RoomEnvironment; window.__ready = true;</script></body></html>`;
+    await p.goto('http://emm.local/index.html'); await p.waitForFunction(() => window.__ready === true);
+    const ok = await p.evaluate(([src, W, Hh, WS]) => {
       const T = THREE; const S = new T.Scene(); S.background = new T.Color('#ffffff');
       const H = mkH(T, S);
       const build = eval('(' + src + ')');
       const r = build(T, S, H);
-      S.add(new T.HemisphereLight('#ffffff', '#b9b9c8', 1.25));
-      const dl = new T.DirectionalLight('#ffffff', 1.6); dl.position.set(...(r.light || [5, 9, 7])); S.add(dl);
-      const dl2 = new T.DirectionalLight('#ffffff', 0.45); dl2.position.set(-6, 2, -4); S.add(dl2);
-      const cam = new T.PerspectiveCamera(r.fov || 35, W / Hh, 0.1, 500); cam.position.set(...r.cam); cam.lookAt(new T.Vector3(...r.target));
       const ren = new T.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true }); ren.setPixelRatio(2); ren.setSize(W, Hh);
-      ren.toneMapping = T.NoToneMapping; ren.outputColorSpace = T.SRGBColorSpace;
+      ren.toneMapping = T.ACESFilmicToneMapping; ren.toneMappingExposure = r.exposure || 1.05; ren.outputColorSpace = T.SRGBColorSpace;
+      ren.shadowMap.enabled = true; ren.shadowMap.type = T.PCFSoftShadowMap;
+      const pm = new T.PMREMGenerator(ren); S.environment = pm.fromScene(new RoomEnvironment(), 0.04).texture;
+      S.add(new T.HemisphereLight('#ffffff', '#c8c8d2', 0.35));
+      const box = new T.Box3().setFromObject(S); const ctr = box.getCenter(new T.Vector3()), sz = box.getSize(new T.Vector3()).length();
+      const dl = new T.DirectionalLight('#ffffff', 1.5); const lp = r.light || [5, 9, 7];
+      dl.position.set(ctr.x + lp[0], ctr.y + lp[1], ctr.z + lp[2]); dl.target.position.copy(ctr); S.add(dl.target); S.add(dl);
+      dl.castShadow = true; dl.shadow.mapSize.set(2048, 2048); dl.shadow.radius = 6; dl.shadow.bias = -0.0005; dl.shadow.normalBias = 0.02;
+      Object.assign(dl.shadow.camera, { left: -sz, right: sz, top: sz, bottom: -sz, near: 0.1, far: sz * 4 }); dl.shadow.camera.updateProjectionMatrix();
+      S.traverse(o => { if (o.isMesh) { const m = o.material; const tr = m && (m.transparent && m.opacity < 0.6); o.castShadow = !tr && r.shadows !== false; o.receiveShadow = !tr; } });
+      if (r.ground !== undefined) { const g = new T.Mesh(new T.PlaneGeometry(sz * 4, sz * 4), new T.ShadowMaterial({ opacity: 0.16 })); g.rotation.x = -Math.PI / 2; g.position.y = r.ground; g.receiveShadow = true; S.add(g); }
+      const cam = new T.PerspectiveCamera(r.fov || 35, W / Hh, 0.1, 500); cam.position.set(...r.cam); cam.lookAt(new T.Vector3(...r.target));
       const wrap = document.getElementById('wrap'); wrap.appendChild(ren.domElement); ren.render(S, cam);
       const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg'); svg.setAttribute('width', W); svg.setAttribute('height', Hh); wrap.appendChild(svg);
       const proj = q => { const v = new T.Vector3(...q).project(cam); return [(v.x + 1) / 2 * W, (1 - v.y) / 2 * Hh]; };
+      const items = [];
       for (const L of (r.labels || [])) {
-        const d = document.createElement('div'); d.className = 'lab'; d.innerHTML = L.t; if (L.w) d.style.maxWidth = L.w + 'px'; if (L.c) d.style.borderColor = L.c;
+        const d = document.createElement('div'); d.className = 'lab'; d.innerHTML = L.t; if (L.w) d.style.maxWidth = Math.round(L.w * WS) + 'px'; if (L.c) d.style.borderColor = L.c;
         wrap.appendChild(d);
-        let bx, by;
-        if (L.at) { const [x, y] = proj(L.at); bx = x + (L.dx || 0); by = y + (L.dy || 0); } else { bx = L.x; by = L.y; }
-        const bw = d.offsetWidth, bh = d.offsetHeight; const left = bx - bw / 2, top = by - bh / 2;
-        d.style.left = left + 'px'; d.style.top = top + 'px';
-        if (L.at && !L.noline) { const [x, y] = proj(L.at);
-          const cx = Math.max(left, Math.min(x, left + bw)), cy = Math.max(top, Math.min(y, top + bh));
+        let bx, by, ax = null;
+        if (L.at) { ax = proj(L.at); bx = ax[0] + (L.dx || 0) * (WS > 1 ? 1.15 : 1); by = ax[1] + (L.dy || 0) * (WS > 1 ? 1.15 : 1); } else { bx = L.x; by = L.y; }
+        const bw = d.offsetWidth, bh = d.offsetHeight;
+        items.push({ L, d, ax, x: bx - bw / 2, y: by - bh / 2, w: bw, h: bh, fixed: !L.at });
+      }
+      // reparto: separar cajas que se solapan y mantenerlas dentro del lienzo
+      const M = 6;
+      for (let it = 0; it < 300; it++) {
+        let moved = false;
+        for (const a of items) { const nx = Math.max(M, Math.min(W - a.w - M, a.x)), ny = Math.max(M, Math.min(Hh - a.h - M, a.y)); if (nx !== a.x || ny !== a.y) { a.x = nx; a.y = ny; moved = true; } }
+        for (let i = 0; i < items.length; i++) for (let k = i + 1; k < items.length; k++) {
+          const a = items[i], b = items[k];
+          const ox = Math.min(a.x + a.w, b.x + b.w) - Math.max(a.x, b.x) + M, oy = Math.min(a.y + a.h, b.y + b.h) - Math.max(a.y, b.y) + M;
+          if (ox > 0 && oy > 0) { moved = true;
+            const sa = a.fixed ? 0 : (b.fixed ? 1 : 0.5), sb = 1 - sa;
+            if (oy <= ox) { const sg = (a.y + a.h / 2 <= b.y + b.h / 2) ? -1 : 1; a.y += sg * oy * sa; b.y -= sg * oy * sb; }
+            else { const sg = (a.x + a.w / 2 <= b.x + b.w / 2) ? -1 : 1; a.x += sg * ox * sa; b.x -= sg * ox * sb; } }
+        }
+        if (!moved) break;
+      }
+      for (const a of items) {
+        a.d.style.left = a.x + 'px'; a.d.style.top = a.y + 'px';
+        if (a.ax && !a.L.noline) { const [x, y] = a.ax; const L = a.L;
+          const cx = Math.max(a.x, Math.min(x, a.x + a.w)), cy = Math.max(a.y, Math.min(y, a.y + a.h));
           const ln = document.createElementNS('http://www.w3.org/2000/svg', 'line');
           ln.setAttribute('x1', cx); ln.setAttribute('y1', cy); ln.setAttribute('x2', x); ln.setAttribute('y2', y);
-          ln.setAttribute('stroke', L.c || '#333'); ln.setAttribute('stroke-width', '1.6'); svg.appendChild(ln);
-          const c = document.createElementNS('http://www.w3.org/2000/svg', 'circle'); c.setAttribute('cx', x); c.setAttribute('cy', y); c.setAttribute('r', 3.2); c.setAttribute('fill', L.c || '#333'); svg.appendChild(c); }
+          ln.setAttribute('stroke', L.c || '#555'); ln.setAttribute('stroke-width', '1.4'); svg.appendChild(ln);
+          const c = document.createElementNS('http://www.w3.org/2000/svg', 'circle'); c.setAttribute('cx', x); c.setAttribute('cy', y); c.setAttribute('r', 3.4); c.setAttribute('fill', L.c || '#555'); c.setAttribute('stroke', 'white'); c.setAttribute('stroke-width', '1'); svg.appendChild(c); }
       }
-      if (r.title) { const t = document.createElement('div'); t.className = 'tit'; t.innerHTML = r.title; wrap.appendChild(t); }
+      if (r.title && r.showTitle) { const t = document.createElement('div'); t.className = 'tit'; t.innerHTML = r.title; wrap.appendChild(t); }
       if (r.svg) svg.insertAdjacentHTML('beforeend', r.svg);
       return true;
-    }, [sc.build.toString(), W, Hh]);
+    }, [sc.build.toString(), W, Hh, sc.font ? 1 : 1.35]);
     await p.waitForTimeout(150);
     await p.screenshot({ path: path.join(out, name + '.png') });
     console.log(name, ok ? 'ok' : 'fail');
