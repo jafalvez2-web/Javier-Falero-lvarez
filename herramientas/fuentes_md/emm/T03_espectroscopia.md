@@ -218,10 +218,29 @@ La diapositiva lo resume en tres frases (T3 diap. 16): **el rendimiento cuántic
 **Controles que siempre te pueden preguntar** (⚠️ no vienen en las diapositivas, pero son los que se esperan en «¿qué controles haría?»):
 
 - **Medir el ligando solo**: puede fluorescer él mismo o dispersar luz (micelas, nanodiscos, agregados).
-- **Efecto de filtro interno**: si el ligando absorbe a la λ de excitación o de emisión, «se come» luz y la intensidad baja **sin que haya unión**. Se corrige con las absorbancias o con un control con Trp libre (N-acetil-triptófanamida, NATA).
+- **Efecto de filtro interno**: si el ligando absorbe a la λ de excitación o de emisión, «se come» luz y la intensidad baja **sin que haya unión**. Se corrige con las absorbancias o con un control con Trp libre (N-acetil-triptófanamida, NATA). Lo tienes dibujado justo debajo de este recuadro.
 - **Concentración de proteína** baja (A < 0,1) para que la señal sea proporcional a la concentración.
 - **Dilución**: corregir la señal por el volumen añadido.
 </div>
+
+[[IMG img/emm03/f_filtro.jpg 92%]]
+
+<p class="cap">Dibujo propio del efecto de filtro interno: el detector solo ve el centro de la cubeta, y un ligando que absorbe a esas λ hace de «gafas de sol» para la luz que entra y para la que sale.</p>
+
+### Apagamiento dinámico y estático (Stern-Volmer)
+
+⚠️ **No está en las diapositivas**, pero sale en casi todos los papers de «proteína + fármaco» con fluorescencia (como el propuesto P1), así que conviene entenderlo. Cuando un ligando **apaga** (*quench*) la fluorescencia del Trp, puede hacerlo de dos formas:
+
+- **Apagamiento dinámico (por choques):** el ligando no está unido. El Trp se excita y, **durante los ≈ 10 ns** que dura excitado, el ligando choca con él y le roba la energía. Si sube la temperatura, las moléculas se mueven más, chocan más y **el apagamiento aumenta**.
+- **Apagamiento estático (por unión):** el ligando **ya está unido** a la proteína formando un **complejo** antes de que llegue la luz, y ese complejo no emite. Si sube la temperatura, el complejo se deshace un poco y **el apagamiento disminuye**.
+
+Se distinguen con la **gráfica de Stern-Volmer**: se representa **F₀/F** (fluorescencia sin ligando entre fluorescencia con ligando) frente a la concentración de ligando **[Q]**. Sale una recta, **F₀/F = 1 + K<sub>SV</sub>·[Q]**, cuya pendiente es la **constante de Stern-Volmer (K<sub>SV</sub>)**. Se hace a varias temperaturas y se mira **hacia dónde va la pendiente**:
+
+[[IMG img/emm03/f_quench.jpg 92%]]
+
+<p class="cap">Dibujo propio. Arriba, qué pasa en cada tipo de apagamiento. Abajo, cómo se reconoce en la gráfica de Stern-Volmer: si la pendiente crece con la temperatura es dinámico; si baja, es estático (hay un complejo, es decir, el ligando se une).</p>
+
+Hay una segunda comprobación: como K<sub>SV</sub> = k<sub>q</sub>·τ₀ (τ₀ ≈ 10⁻⁸ s, el tiempo que dura excitado el Trp), se puede calcular la **constante de apagamiento k<sub>q</sub>**. Si sale **mucho mayor que ≈ 2 × 10¹⁰ M⁻¹ s⁻¹** (lo más rápido que pueden chocar dos moléculas en agua), no puede ser por choques: es **estático**. Es justo el razonamiento del P1.
 
 ## 4.5 Sondas extrínsecas y BiFC
 
@@ -396,7 +415,7 @@ En el **UV cercano** absorben los **aromáticos** (π→π*, 250–300 nm) y los
 
 ## 6.1 El enlace como un muelle
 
-[[IMG img/emm03/x_ir.jpg 78% fija]]
+[[IMG img/emm03/x_ir.jpg 64% fija]]
 
 Un enlace entre dos átomos se comporta como un **muelle** con dos bolas: si lo estiras, tira hacia atrás con una fuerza proporcional a lo que lo has estirado (**ley de Hooke, F = −k·Δx**). Así que **vibra** con una frecuencia que depende de lo **duro** que sea el muelle (la constante de fuerza **k**, mayor en un doble enlace que en uno sencillo) y de lo **pesadas** que sean las bolas (la masa **m**): **ω₀ = √(k/m)** (T3 diap. 29, el oscilador armónico simple). La luz infrarroja tiene justo la energía de estas vibraciones, y cada enlace absorbe a **su** frecuencia (T3 diap. 27).
 
@@ -452,6 +471,10 @@ La diapositiva 29 añade la tensión **N–H** (≈ 3290–3300 cm⁻¹ en héli
 ⚠️ **Estas diapositivas (34–47) están ocultas** en la presentación del curso y la técnica **no ha caído nunca**. Si no tienes tiempo, sáltatelo.
 
 **La idea.** Un fotón de rayos X con la energía justa **arranca un electrón de una capa interna** (K, L o M) de un átomo concreto, normalmente un **metal** de una metaloproteína. Ese electrón (el **fotoelectrón**) sale como una **onda** y **rebota** en los átomos vecinos (los ligandos). La onda que sale y la que vuelve **interfieren** (de forma constructiva o destructiva según la distancia), y eso hace que el coeficiente de absorción **oscile** por encima del umbral. Por eso el espectro tiene dos regiones:
+
+[[IMG img/emm03/f_xas.jpg 92%]]
+
+<p class="cap">Dibujo propio de un espectro de absorción de rayos X: el salto (umbral) y lo que hay justo alrededor es el XANES; las oscilaciones de después son el EXAFS, y salen de que la onda del electrón arrancado rebota en los átomos vecinos.</p>
 
 - **XANES** (hasta ≈ 40 eV por encima del umbral; predomina la **dispersión múltiple**): la **posición del umbral** da el **estado de oxidación** del metal y, con el **pre-pico**, su **geometría** de coordinación y su estado de espín.
 - **EXAFS** (de ≈ 40 eV hasta 1 keV; predomina la **dispersión simple**): con su **transformada de Fourier** se obtiene una función de distribución radial y, ajustándola a un modelo, el **número de ligandos (N)**, sus **distancias (R)** con mucha precisión y el **desorden** (factor de Debye-Waller, Δσ²).

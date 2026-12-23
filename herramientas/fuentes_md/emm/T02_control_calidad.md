@@ -81,8 +81,12 @@ Para responder a cada pregunta hay técnicas de **baja resolución** (rápidas y
 <p class="cap">Diapositiva del profesor (T2 p. 3): la muestra entra en la columna, las de alta masa salen antes (Ve menor) y las de baja masa después.</p>
 
 <div class="warn" markdown="1">
-**La trampa de la SEC (sale mucho en las preguntas de «¿es consistente?»):** la SEC **no mide la masa, mide el tamaño** (el **radio hidrodinámico**, lo que ocupa la molécula al moverse en el agua con su capa de agua). El calibrado supone que tu proteína es **globular como los patrones**. Si es **alargada** o **desordenada** (una IDP, un extremo flexible, una etiqueta larga), ocupa mucho más de lo que pesa y **sale antes de lo que le tocaría: la SEC sobrestima su masa**. Y si se pega a la resina, sale tarde y **la subestima**. Por eso la SEC sola nunca es una prueba definitiva; la masa real la da el **SEC-MALS** (apartado 4.5).
+**La trampa de la SEC (sale mucho en las preguntas de «¿es consistente?»):** la SEC **no mide la masa, mide el tamaño** (el **radio hidrodinámico**, lo que ocupa la molécula al moverse en el agua con su capa de agua). El calibrado supone que tu proteína es **globular como los patrones**. Si es **alargada** o **desordenada** (una IDP, un extremo flexible, una etiqueta larga), ocupa mucho más de lo que pesa y **sale antes de lo que le tocaría: la SEC sobrestima su masa**. Y si se pega a la resina, sale tarde y **la subestima**. Por eso la SEC sola nunca es una prueba definitiva; la masa real la da el **SEC-MALS** (apartado 4.4).
 </div>
+
+[[IMG img/emm02/f_rh_forma.jpg 92%]]
+
+<p class="cap">Dibujo propio. Dos proteínas que pesan lo mismo (30 kDa). La alargada, al girar en el agua, ocupa una esfera mucho mayor (radio hidrodinámico grande), así que en la SEC sale antes y el calibrado, que está hecho con proteínas globulares, le asigna una masa que no tiene.</p>
 
 ## 2.2 SDS-PAGE
 
@@ -133,6 +137,10 @@ Los cambios de masa que tienes que saber reconocer (⚠️ la tabla no está en 
 [[IMG img/emm02/f_shifts.jpg 92%]]
 
 La fila importante para el examen es la del **ligando covalente**: si un fármaco forma un **enlace covalente** con la proteína, el complejo **no se separa** al ionizarlo, y la masa de la proteína **aumenta exactamente lo que pesa el fármaco** (menos lo que pierda al reaccionar, si se libera algún grupo). Se llama **aducto**. Un ligando **no covalente**, en cambio, normalmente se suelta en la ionización y verías la proteína con su masa normal. Esto sale en Enero 2025 (CDK2), pero mezclado con SPR, así que esa pregunta va en el Tema 10.
+
+[[IMG img/emm02/f_aducto.jpg 92%]]
+
+<p class="cap">Dibujo propio con números de ejemplo. Lo que se mira es el espectro ya deconvolucionado (masa en el eje X): con un fármaco covalente el pico de la proteína se desplaza exactamente lo que pesa el fármaco; con uno no covalente no se mueve. El piquito que queda en M en el centro es proteína que no ha reaccionado.</p>
 
 ## 3.2 Partes de un espectrómetro de masas
 
@@ -402,6 +410,10 @@ Con un **PDI alto** hay que sospechar (T2 p. 14) que la proteína está **desple
 ## 4.4 SEC-MALS: la masa absoluta
 
 El **MALS** (*Multi-Angle Light Scattering*, dispersión de luz **estática** multiángulo) mide **cuánta luz** se dispersa (no cómo parpadea, que es lo del DLS) **a varios ángulos** (T2 p. 19). Para partículas del tamaño de una proteína, **la intensidad dispersada es proporcional a la masa molar × la concentración**. Si además sabes la concentración (con un detector de **índice de refracción** o de UV), sacas la **masa molar absoluta**, **sin patrones y sin suponer ninguna forma**.
+
+[[IMG img/emm02/f_mals.jpg 92%]]
+
+<p class="cap">Dibujo propio del montaje. La muestra sale de la columna y pasa por tres detectores seguidos: el UV (o el de índice de refracción, RI) dice cuánta proteína hay en cada gota (c), y el MALS dice cuánta luz dispersa. Dividiendo una cosa entre la otra sale la masa de lo que está pasando en ese momento.</p>
 
 Si se pone el MALS **a la salida de una SEC (SEC-MALS)**: la SEC **separa** las especies y el MALS **da la masa de cada pico**. Se representa la masa molar calculada en cada punto del pico:
 
