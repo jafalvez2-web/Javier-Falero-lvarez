@@ -56,5 +56,5 @@ ax.text(3.8, 0.55, 'antes de V₀ no\nsale nada', ha='center', fontsize=11, colo
 ax.set_xlim(0, 27); ax.set_ylim(0, 1.05); ax.set_xlabel('volumen de elución, Ve (mL) — ejemplo de una columna analítica típica'); ax.set_ylabel('A₂₈₀')
 for s in ['top', 'right']: ax.spines[s].set_visible(False)
 ax.set_title('④ El cromatograma: V₀ y Vt son las dos «paredes» entre las que sale todo', fontsize=13.5, fontweight='bold', loc='left', pad=48)
-fig.savefig(sys.argv[1] + '.png', dpi=110, facecolor='white')
-im = Image.open(sys.argv[1] + '.png').convert('RGB'); im.thumbnail((1600, 1600)); im.save(sys.argv[1], quality=88)
+import io; buf = io.BytesIO(); fig.savefig(buf, format='png', dpi=110, facecolor='white')
+im = Image.open(buf).convert('RGB'); im.thumbnail((1600, 1600)); im.save(sys.argv[1], quality=88)
