@@ -202,9 +202,11 @@ def main(src, pdf):
         if not new or it == 5:
             break
         for k, s in new.items():
-            if s == 'move' or (k in fixed and scales.get(k, 1) * s < 0.92):
-                moves.add(k)
-            else:
+            # nunca se mueven figuras (desordena la lectura): solo se encogen, con un mínimo
+            if s == 'move':
+                continue
+            lim = 0.75 if k in fixed else 0.6
+            if scales.get(k, 1) * s >= lim:
                 scales[k] = scales.get(k, 1) * s
         doc.close()
     col = tuple(int(LINE[i:i + 2], 16) / 255 for i in (1, 3, 5))
@@ -217,7 +219,7 @@ def main(src, pdf):
     os.makedirs(os.path.dirname(os.path.abspath(pdf)), exist_ok=True)
     doc.save(pdf, garbage=3, deflate=True)
     os.remove(tmp)
-    print(pdf, doc.page_count, 'páginas;', len(scales), 'figuras encogidas y', len(moves), 'movidas para no dejar páginas a medias')
+    print(pdf, doc.page_count, 'páginas;', len(scales), 'figuras encogidas para no dejar páginas a medias')
 
 
 if __name__ == '__main__':

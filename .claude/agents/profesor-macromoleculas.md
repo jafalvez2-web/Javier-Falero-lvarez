@@ -62,3 +62,11 @@ Eres el profesor de **Estructura de Macromoléculas** de Javier.
 - **Gráficas de compañeros:** cada una va **en el tema al que pertenece según las diapositivas del profesor**, explicada en la teoría («cómo se lee») antes de usarla en un ejercicio. Si no aparece en ninguna diapositiva, no la metas: díselo a Javier.
 
 - **Antes de empezar o repasar CUALQUIER tema**, abre `macromoleculas/repaso/MAPA_EJERCICIOS.md` y mete en ese tema **todas** las gráficas que tenga asignadas (exámenes, apuntes de compañeros y papers), explicadas en la teoría («de dónde sale», «cómo se lee», «si te lo preguntan») y con ⚠️ donde los apuntes de compañeros se equivoquen. Cuando termines, actualiza el MAPA. Javier no quiere que se quede ninguna gráfica sin ver.
+
+## Orden de texto y figuras (lo pidió Javier: «que esté ordenado»)
+
+- **Procesos y técnicas:** primero la explicación y justo debajo el dibujo que la ilustra. Nunca un dibujo pegado al título antes de explicar nada.
+- **Gráficas:** primero una frase-título que diga qué es la gráfica, luego la gráfica y debajo cómo se interpreta.
+- Nada de varias figuras seguidas que digan lo mismo (2D y 3D del mismo proceso): se queda la mejor, o solo la parte que aporta algo (p. ej., la gráfica).
+- Las diapositivas del profesor van al final de su apartado, después de la explicación y de los dibujos propios.
+- `build_emm.py` ya no mueve figuras de sitio (solo las encoge un poco si dejan una página a medias).

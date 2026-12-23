@@ -196,10 +196,6 @@ Dos aminoácidos se unen por una **reacción de condensación**: el –COOH de u
 
 [[IMG img/emm01/f_condensa.jpg 100%]]
 
-[[IMG img/emm01/d20.jpg 49%]] [[IMG img/emm01/d21.jpg 49%]]
-
-<p class="cap">T1 p. 10–11: la amida y el híbrido de resonancia.</p>
-
 El N tiene un par de electrones libre que no se queda en el N, sino que **se comparte con el grupo C=O de al lado**. Ese reparto se llama **resonancia** (o **deslocalización electrónica**), y el enlace real es un **híbrido de resonancia** entre dos formas. El resultado es que el enlace C–N tiene **carácter parcial de doble enlace**: es más corto que un enlace simple y, como cualquier doble enlace, **no puede girar**. Los 6 átomos del grupo (Cα, C, O, N, H y el Cα siguiente) quedan en el **mismo plano**: el **plano peptídico**.
 
 [[IMG img/emm01/f_cistrans.jpg 100%]]
@@ -207,6 +203,10 @@ El N tiene un par de electrones libre que no se queda en el N, sino que **se com
 **¿Cis o trans?** Como el enlace no gira, solo hay dos posibilidades. En la configuración **trans** los dos Cα quedan a lados opuestos del enlace, y en la **cis** quedan del mismo lado, tan cerca que sus cadenas laterales **chocan (impedimento estérico)**. Por eso casi todos los enlaces son **trans**. **La excepción es la Pro:** su N ya lleva unido un carbono del anillo, así que también hay choque en la forma trans. Las dos formas quedan casi igual de desfavorecidas y la **cis** aparece mucho más que en el resto (aun así es rara, p ≈ 1/4000, y solo cuando el segundo residuo es Pro, T1 p. 11). El ejemplo del profesor es la **plastocianina** de *Synechocystis*, con **Pro36 y Pro86 en cis**.
 
 [[IMG img/emm01/d22.jpg 55%]]
+
+[[IMG img/emm01/d20.jpg 49%]] [[IMG img/emm01/d21.jpg 49%]]
+
+<p class="cap">T1 p. 10–11: la amida y el híbrido de resonancia.</p>
 
 ## 3.2 Los ángulos φ y ψ
 
@@ -266,10 +266,6 @@ La **estructura secundaria** es lo que aparece cuando varios residuos seguidos t
 
 ## 4.1 La hélice α
 
-[[IMG img/emm01/d33.jpg 49%]] [[IMG img/emm01/d34.jpg 49%]]
-
-<p class="cap">T1 p. 17: hélices α, 3₁₀ y π, y la tabla de sus parámetros.</p>
-
 La cadena se enrolla como un muelle, con el paso justo para que **el C=O de cada residuo i quede enfrente del N–H del residuo i+4** y formen un puente de H. Como **todos los residuos hacen lo mismo**, todos los C=O y N–H del esqueleto quedan emparejados **dentro de la propia hélice**, con los puentes de H **casi paralelos al eje**. Esa es la razón de que sea tan estable.
 
 [[IMG img/emm01/f_helice_hb.jpg 100%]]
@@ -288,17 +284,21 @@ Sus parámetros (T1 p. 17) salen de esa geometría:
 
 En la misma tabla aparecen dos hélices menos frecuentes: la **3₁₀**, más estrecha (puente i→i+3, 3 residuos por vuelta), y la **π**, más ancha (puente i→i+5, 4,4 residuos por vuelta). Suelen ser tramos cortos.
 
+[[IMG img/emm01/d33.jpg 49%]] [[IMG img/emm01/d34.jpg 49%]]
+
+<p class="cap">T1 p. 17: hélices α, 3₁₀ y π, y la tabla de sus parámetros.</p>
+
 ## 4.2 Hélices anfipáticas y la héptada
 
 Si la hélice da una vuelta cada 3,6 residuos, **los residuos i, i+3/i+4 e i+7 quedan en la misma cara**. Si en esas posiciones hay residuos apolares, la hélice tiene **una cara hidrofóbica y otra hidrofílica**: es una **hélice anfipática** (T1 p. 18). La cara hidrofóbica mira hacia el núcleo de la proteína o hacia los lípidos de la membrana, y la hidrofílica hacia el agua.
-
-[[IMG img/emm01/d36.jpg 50%]]
 
 [[IMG img/emm01/f_rueda.jpg 100%]]
 
 <p class="cap">Rueda helicoidal: la hélice vista desde su eje.</p>
 
 De aquí sale la **héptada** de las superhélices (*coiled coils*, apartado 7.2). Dos vueltas son 7,2 residuos, casi 7, así que el residuo 8 cae casi encima del 1. Si se ponen residuos hidrofóbicos en las posiciones **a y d** de cada grupo de 7 (**abcdefg**), quedan alineados en **una franja a lo largo de la hélice**. Dos hélices se juntan para enterrar esa franja y se enrollan una sobre otra. La regla de «una Leu cada 7» **se deduce de los 3,6 residuos por vuelta**.
+
+[[IMG img/emm01/d36.jpg 50%]]
 
 ## 4.3 La hélice de poliprolina II (PPII)
 
@@ -312,21 +312,21 @@ Es una hélice **levógira**, muy **extendida**, de **3 residuos por vuelta** y 
 
 Una **hebra β** es un tramo de cadena **casi totalmente extendido**, en zigzag. Una hebra sola no puede formar puentes de H consigo misma, porque sus C=O y N–H apuntan hacia los lados. **Necesita otra hebra al lado**: los puentes de H se forman **entre hebras vecinas**, perpendiculares a ellas. Varias hebras unidas así forman una **lámina β** (T1 p. 22).
 
-[[IMG img/emm01/f_laminas.jpg 100%]]
-
-[[IMG img/emm01/d43.jpg 49%]] [[IMG img/emm01/d44.jpg 49%]]
-
-<p class="cap">T1 p. 22: láminas paralelas y antiparalelas, y la torsión de la lámina.</p>
-
-[[IMG img/emm01/r_anti.jpg 49%]] [[IMG img/emm01/r_par.jpg 49%]]
-
-<p class="cap">En 3D, con una proteína real (proteína G, PDB 1PGA; esqueleto y Cβ). Izquierda: hebras 1 y 2, <b>antiparalelas</b> (una horquilla): los puentes de H (naranja) van rectos de una hebra a otra. Derecha: hebras 1 y 4, <b>paralelas</b> (las dos empiezan por el mismo lado): los puentes de H van inclinados. Los Cβ salen alternando arriba y abajo de la lámina.</p>
-
 - **Lámina antiparalela:** las hebras vecinas van en **sentidos opuestos** (↑↓↑↓). Los puentes de H quedan **lineales**, más estables. Para pasar de una hebra a la siguiente basta un **giro corto** (una horquilla β), así que es la disposición más común.
 - **Lámina paralela:** las hebras van en el **mismo sentido** (↑↑↑) y los puentes de H quedan algo **inclinados**. Además hay un problema de conexión: la hebra 1 acaba en un extremo de la lámina y la 2 empieza en el contrario, así que hace falta un **conector largo que cruce de vuelta**, que suele ser una hélice α. Es el motivo **β-α-β** (apartado 5.2), y por eso las láminas paralelas casi siempre van acompañadas de hélices.
 - **Las cadenas laterales se alternan** a un lado y otro de la lámina por el zigzag. Si en la secuencia se alternan residuos apolares y polares, **una cara de la lámina es hidrofóbica y la otra hidrofílica**. Esto explica los **barriles β** y la **fibroína** de la seda (apartados 9 y 10).
 - Las láminas reales no son planas: tienen una **torsión** característica (T1 p. 22).
 - En los dibujos, cada hebra es una **flecha** que va del extremo N al C.
+
+[[IMG img/emm01/f_laminas.jpg 100%]]
+
+[[IMG img/emm01/r_anti.jpg 49%]] [[IMG img/emm01/r_par.jpg 49%]]
+
+<p class="cap">En 3D, con una proteína real (proteína G, PDB 1PGA; esqueleto y Cβ). Izquierda: hebras 1 y 2, <b>antiparalelas</b> (una horquilla): los puentes de H (naranja) van rectos de una hebra a otra. Derecha: hebras 1 y 4, <b>paralelas</b> (las dos empiezan por el mismo lado): los puentes de H van inclinados. Los Cβ salen alternando arriba y abajo de la lámina.</p>
+
+[[IMG img/emm01/d43.jpg 49%]] [[IMG img/emm01/d44.jpg 49%]]
+
+<p class="cap">T1 p. 22: láminas paralelas y antiparalelas, y la torsión de la lámina.</p>
 
 ## 4.5 Giros y lazos
 
@@ -368,13 +368,13 @@ Un **motivo** o **estructura supersecundaria** es una combinación sencilla de 2
 
 Dos hélices unidas por un giro corto (T1 p. 26). Aparece en proteínas que **unen Ca²⁺**: en el lazo hay Asp y Glu, cuyos carboxilatos (−) coordinan el Ca²⁺, y una Gly que da la flexibilidad necesaria para el giro. ⚠️ Esta versión se llama «mano EF», nombre que no viene en las diapositivas. También aparece en las proteínas que **unen DNA** (Tema 14), donde la segunda hélice, la **hélice de reconocimiento**, tiene el tamaño justo para **encajar en el surco mayor**.
 
-[[IMG img/emm01/d52.jpg 55%]]
-
 [[IMG img/emm01/r_ef.jpg 95%]]
 
 [[IMG img/emm01/r_hth.jpg 80%]]
 
 <p class="cap">Izquierda: calmodulina (PDB 1CLL), con 4 manos EF (2 en cada lóbulo); cada Ca²⁺ (esfera verde) está sujeto por el lazo que une dos hélices. La hélice larga del centro no es otro motivo: es la última hélice de la mano EF 2 que sigue sin cortarse y hace de primera hélice de la mano EF 3, uniendo los dos lóbulos (⚠️ en disolución su parte central es flexible). Derecha: represor del fago λ unido a DNA (PDB 1LMB): la hélice de reconocimiento (rojo) se mete en el surco mayor del DNA (azul) y la otra hélice del motivo (amarillo) la sostiene.</p>
+
+[[IMG img/emm01/d52.jpg 55%]]
 
 ### Horquilla β (*hairpin*)
 
@@ -520,10 +520,10 @@ Ejemplos: la **cremallera de leucinas** (GCN4) y la **α-queratina** (T1 p. 41).
 
 ### Patrones GXXXG y AXXXA: cómo se juntan dos hélices muy de cerca (T1 p. 29)
 
+**La idea:** **GXXXG** quiere decir **Gly, tres residuos cualesquiera y otra Gly** (en AXXXA son Ala). En una hélice α hay 3,6 residuos por vuelta, así que los residuos **i** e **i+4** caen **uno encima del otro, en la misma cara** de la hélice. Con dos Gly así, esa cara queda **plana**, sin cadenas laterales que estorben, como una pared lisa. Dos hélices con esa cara lisa se pueden **pegar muchísimo**: es la **interfaz de dimerización** de proteínas como la **glicoforina A**, una proteína de membrana que dimeriza a través de su hélice transmembrana. Como los esqueletos quedan tan juntos, incluso se forman **puentes de H entre las dos hélices**, del tipo **Cα–H···O=C** (las líneas de puntos de la diapositiva).
+
 [[IMG img/emm01/d57.jpg 62%]]
 <p class="cap">T1 p. 29: dímero de glicoforina A (PDB 1ALO) y de la resolvasa (1HJR). Las esferas son las Gly del motivo GXXXG; los puntos negros, puentes de H entre las dos hélices.</p>
-
-**La idea:** **GXXXG** quiere decir **Gly, tres residuos cualesquiera y otra Gly** (en AXXXA son Ala). En una hélice α hay 3,6 residuos por vuelta, así que los residuos **i** e **i+4** caen **uno encima del otro, en la misma cara** de la hélice. Con dos Gly así, esa cara queda **plana**, sin cadenas laterales que estorben, como una pared lisa. Dos hélices con esa cara lisa se pueden **pegar muchísimo**: es la **interfaz de dimerización** de proteínas como la **glicoforina A**, una proteína de membrana que dimeriza a través de su hélice transmembrana. Como los esqueletos quedan tan juntos, incluso se forman **puentes de H entre las dos hélices**, del tipo **Cα–H···O=C** (las líneas de puntos de la diapositiva).
 
 La diapositiva cita el paper de **Kleiger et al. (2002) *Biochemistry* 41, 5990**, que es de donde salen estas gráficas (redibujadas de los apuntes de una compañera; no vienen en la diapositiva):
 
@@ -558,12 +558,6 @@ Tienen hélices y hebras alternadas y **láminas paralelas** (T1 p. 35–36). So
 
 ## 8.1 Barril α/β o barril TIM
 
-[[IMG img/emm01/t_tim_top.jpg 70%]]
-
-[[IMG img/emm01/t_tim_rb.jpg 60%]]
-
-<p class="cap">Triosa fosfato isomerasa (PDB 7TIM) vista desde arriba del barril: izquierda por estructura secundaria y derecha en arcoíris (N azul → C rojo).</p>
-
 Su nombre viene de la **triosa fosfato isomerasa (TIM)**. Se construye repitiendo **8 veces una unidad β-α**: cada hebra «sube» y su hélice «baja» por fuera para empezar la siguiente, igual que en el β-α-β. Esto tiene varias consecuencias (T1 p. 35):
 
 - las **8 hebras quedan paralelas** y, como cada unidad está un poco girada respecto a la anterior, **se cierran formando un barril central**;
@@ -571,6 +565,12 @@ Su nombre viene de la **triosa fosfato isomerasa (TIM)**. Se construye repitiend
 - entre el barril y las hélices hay un **núcleo hidrofóbico**, con una interfase hoja-hélice rica en **Val, Leu e Ile**;
 - es un dominio **grande** (más de 200 residuos) y muy **regular**;
 - el **centro activo** está siempre en los **lazos del extremo C de las hebras**, en uno de los extremos del barril.
+
+[[IMG img/emm01/t_tim_top.jpg 70%]]
+
+[[IMG img/emm01/t_tim_rb.jpg 60%]]
+
+<p class="cap">Triosa fosfato isomerasa (PDB 7TIM) vista desde arriba del barril: izquierda por estructura secundaria y derecha en arcoíris (N azul → C rojo).</p>
 
 [[IMG img/emm01/f_tim_esq.jpg 55%]]
 
@@ -1563,15 +1563,15 @@ Las de **dinámica molecular** de esos mismos apuntes (oligoglicina y vimentina 
 
 **De qué va.** Las **metaloproteasas de matriz** (MMP) son proteasas que cortan proteínas de la matriz extracelular, como el colágeno. Tienen en su centro activo un **Zn²⁺** sujeto por **tres His**, dentro del motivo **HExxHxxGxxH**. Para cortar, el Zn necesita un **cuarto ligando**: una **molécula de agua**, que, activada por el Zn y el **Glu** del motivo, **ataca el enlace peptídico** del sustrato. Las figuras son de dos estructuras del PDB de la **MMP-3**: **1SLM** (la enzima inactiva, con su propéptido) y **1UEA** (la enzima unida a su inhibidor natural, el **TIMP-1**). Las he dibujado y he medido las distancias en los propios ficheros.
 
+**La proenzima (1SLM): el «interruptor de cisteína».** La enzima se fabrica con un trozo extra, el **propéptido**, que tiene una **Cys** (la Cys75). En la figura de la derecha se ve que el **S de esa Cys** está pegado al Zn, a **2,2 Å** (es un enlace de coordinación): ocupa el **sitio del agua**. Sin agua no hay ataque, y la enzima está **inactiva** (es un **zimógeno**). Cuando se corta el propéptido, la Cys se suelta, entra el agua y la enzima se **«enciende»**. Por eso se llama **interruptor de cisteína** (*cysteine switch*).
+
 [[IMG img/emm01/r_mmp_pro.jpg 49%]] [[IMG img/emm01/r_mmp_pro_zoom.jpg 49%]]
 <p class="cap">1SLM: proMMP-3 completa (propéptido en amarillo) y su centro activo. Distancias al Zn²⁺: tres N de His a 1,8–1,9 Å y el S de la Cys75 a 2,2 Å.</p>
 
-**La proenzima (1SLM): el «interruptor de cisteína».** La enzima se fabrica con un trozo extra, el **propéptido**, que tiene una **Cys** (la Cys75). En la figura de la derecha se ve que el **S de esa Cys** está pegado al Zn, a **2,2 Å** (es un enlace de coordinación): ocupa el **sitio del agua**. Sin agua no hay ataque, y la enzima está **inactiva** (es un **zimógeno**). Cuando se corta el propéptido, la Cys se suelta, entra el agua y la enzima se **«enciende»**. Por eso se llama **interruptor de cisteína** (*cysteine switch*).
+**El inhibidor (1UEA).** El TIMP-1 es una proteína que mete su **extremo N-terminal** en la hendidura de la MMP. Su primer residuo, la **Cys1**, se une al Zn con **dos átomos a la vez**: el **N del grupo amino terminal** (2,2 Å) y el **O de su C=O** (2,1 Å). Es una **quelación bidentada**, que **desplaza el agua catalítica**. Además, el resto del TIMP **tapa la hendidura** por donde entraría el sustrato.
 
 [[IMG img/emm01/r_mmp_timp.jpg 49%]] [[IMG img/emm01/r_mmp_timp_zoom.jpg 49%]]
 <p class="cap">1UEA: MMP-3 (rojo) con TIMP-1 (azul) y su centro activo. Distancias al Zn²⁺: tres N de His a 2,0–2,3 Å, el N del extremo NH₂ de la Cys1 del TIMP a 2,2 Å y el O de su C=O a 2,1 Å.</p>
-
-**El inhibidor (1UEA).** El TIMP-1 es una proteína que mete su **extremo N-terminal** en la hendidura de la MMP. Su primer residuo, la **Cys1**, se une al Zn con **dos átomos a la vez**: el **N del grupo amino terminal** (2,2 Å) y el **O de su C=O** (2,1 Å). Es una **quelación bidentada**, que **desplaza el agua catalítica**. Además, el resto del TIMP **tapa la hendidura** por donde entraría el sustrato.
 
 > **Si te lo preguntan:** el Zn²⁺ catalítico de las MMP está unido a **tres His** y necesita un **agua** como cuarto ligando para hidrolizar el enlace peptídico. En la **proenzima**, el S de una **Cys del propéptido** ocupa ese sitio y la enzima está inactiva (interruptor de cisteína). El **TIMP** inhibe uniendo **directamente al Zn** el NH₂ y el C=O de su Cys1, desplazando el agua, y tapando la hendidura.
 

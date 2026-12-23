@@ -64,14 +64,15 @@ La **regla de selección** (T3 diap. 6, **Δl = ±1**) dice que no todos los sal
 
 ## 2.1 La ley
 
-[[IMG img/emm03/x_lambert.jpg 78% fija]]
-
 Cuando la luz atraviesa una cubeta con una disolución, una parte la absorben las moléculas y sale menos luz de la que entró. Cuantas **más moléculas** hay (concentración **c**) y **más camino** recorre la luz (longitud de la cubeta **l**, normalmente 1 cm), más luz se pierde. La caída es **exponencial**: I/I₀ = e^(−µ·c·l) (T3 diap. 7). Para trabajar con números cómodos se define la **transmitancia** T = I/I₀ (la fracción de luz que pasa) y la **absorbancia A = log(I₀/I)**, y queda la **ley de Lambert-Beer**:
 
 **A = ε · c · l**
 
-[[IMG img/emm03/f_lambert.jpg 95%]]
-<p class="cap">Izquierda: entra I₀, las moléculas absorben y sale I. Derecha: la absorbancia es proporcional a la concentración, así que con A y ε se calcula c.</p>
+[[IMG img/emm03/x_lambert.jpg 78% fija]]
+
+**La gráfica de la ley:** si mides la absorbancia de disoluciones cada vez más concentradas, sale una **recta** que pasa por el cero. Su pendiente es ε·l, así que con la A de tu muestra lees su concentración.
+
+[[IMG img/emm03/f_lambert_graf.jpg 55%]]
 
 El **coeficiente de extinción ε** dice **cuánto absorbe** una sustancia a cada λ. Según la diapositiva (T3 diap. 7):
 
@@ -185,15 +186,16 @@ Que haya **pocos Trp** (1,4 %) es una ventaja: una proteína tiene 1, 2 o pocos 
 
 ## 4.3 Por qué la fluorescencia del Trp «siente» el plegamiento
 
-[[IMG img/emm03/x_fluo.jpg 78% fija]]
-
 La diapositiva lo resume en tres frases (T3 diap. 16): **el rendimiento cuántico depende del entorno del residuo**, por **transferencia de energía al entorno** y por **transferencia por resonancia con otros grupos**; y por eso **es sensible al estado de plegamiento**. Hay dos cosas que cambian:
 
 1. **La posición del máximo (λmax).** En el estado excitado el Trp es **más polar** que en el fundamental. Si está rodeado de **agua**, las moléculas de agua se reorientan a su alrededor y **lo estabilizan**: baja la energía del estado excitado y la luz emitida sale con **menos energía**, más hacia el rojo. Si está **enterrado** en el núcleo hidrofóbico, nadie lo estabiliza y emite más hacia el azul. Resultado: **Trp enterrado → λmax ≈ 330 nm; Trp expuesto al agua → λmax ≈ 350 nm**. ⚠️ Los valores concretos (330 y 350) no vienen en la diapositiva, que solo da los 348 nm del Trp libre en agua; son los de la bibliografía.
 2. **La intensidad.** Depende de qué grupos tenga **cerca** el Trp. Algunos le **roban la energía** sin emitir (**apagadores**, *quenchers*): otros grupos de la proteína (disulfuros, His protonada, el propio enlace peptídico), un **hemo** o un ligando que absorba donde emite el Trp. Por eso, al desplegarse, la intensidad puede **bajar** (el Trp queda expuesto al agua, que también apaga) o **subir** (el Trp se aleja de un apagador). **No hay una regla fija**: lo seguro es que **cambia**.
 
-[[IMG img/emm03/f_trp_entorno.jpg 100%]]
-<p class="cap">Izquierda: en la proteína plegada el Trp está enterrado; al desplegarse queda rodeado de agua. Derecha: el espectro se desplaza hacia el rojo (de ≈ 330 a ≈ 350 nm) y la intensidad cambia (aquí baja, pero puede subir).</p>
+[[IMG img/emm03/x_fluo.jpg 78% fija]]
+
+**Cómo se ve en el espectro de emisión** (al desplegarse, el máximo se va al rojo; la intensidad aquí baja, pero podría subir):
+
+[[IMG img/emm03/f_trp_espectro.jpg 60%]]
 
 **El ejemplo clásico de que la intensidad puede subir: el citocromo c.** Su único Trp (W59) está pegado al **hemo**, que absorbe justo donde emite el Trp y le roba la energía por FRET: en la proteína plegada la fluorescencia está **casi apagada**. Al desplegarse, el Trp se aleja del hemo y la fluorescencia **aumenta muchísimo**. (Es el ejemplo que sale en las respuestas de tus compañeros del ejercicio 7 de VIOQUE_3.)
 
@@ -270,12 +272,9 @@ Hay una segunda comprobación: como K<sub>SV</sub> = k<sub>q</sub>·τ₀ (τ₀
 
 ## 4.6 FRET: una regla para medir distancias
 
-[[IMG img/emm03/x_fret.jpg 78% fija]]
-
 **La idea.** Si tienes dos fluoróforos muy cerca, el primero (el **donador**, D) puede pasarle su energía de excitación al segundo (el **aceptor**, A) **sin emitir ningún fotón**: es una transferencia «por resonancia», parecida a cuando haces sonar un diapasón y otro igual que está al lado empieza a vibrar. Entonces, aunque solo excites al donador, **emite el aceptor**. Es la **transferencia de energía de resonancia de Förster (FRET)** (T3 diap. 19).
 
-[[IMG img/emm03/f_fret.jpg 100%]]
-<p class="cap">Arriba: requisitos del FRET. A la izquierda, el espectro de emisión del donador se solapa con el de absorción del aceptor; a la derecha, la eficiencia cae bruscamente con la distancia (R₀ es la distancia a la que E = 50 %). Abajo: si D y A están lejos emite el donador; si están cerca, emite el aceptor.</p>
+[[IMG img/emm03/x_fret.jpg 78% fija]]
 
 **Los tres requisitos** (T3 diap. 19, paneles a, b y c), que son lo que preguntan siempre:
 
@@ -286,6 +285,12 @@ Hay una segunda comprobación: como K<sub>SV</sub> = k<sub>q</sub>·τ₀ (τ₀
 
     donde **R₀** (el **radio de Förster**, típicamente 2–6 nm) es la distancia a la que la eficiencia es del 50 %. ⚠️ La fórmula no está en la diapositiva, pero es la que da sentido a «menos de 10 nm».
 3. **Orientación:** los dipolos de los dos fluoróforos tienen que estar **bien orientados** (panel c). Si están perpendiculares, no hay FRET aunque estén cerca.
+
+Las gráficas de los dos primeros requisitos:
+
+[[IMG img/emm03/f_fret_req.jpg 92%]]
+
+<p class="cap">Izquierda: el solapamiento (naranja) entre la emisión del donador y la absorción del aceptor. Derecha: la eficiencia cae de golpe alrededor de R₀; por debajo de R₀/2 es casi 1 y por encima de 2·R₀ casi 0.</p>
 
 **Por qué es tan útil.** Como E cambia tanto entre 0,5·R₀ y 1,5·R₀, el FRET funciona como una **«regla espectroscópica»** para distancias de **2 a 10 nm**, justo el tamaño de las proteínas y de sus complejos. Sirve para:
 
@@ -341,14 +346,14 @@ Una molécula quiral trata distinto a la luz polarizada que gira hacia un lado q
 
 ## 5.2 Cómo se mide el CD
 
+La luz **polarizada circularmente** es luz cuyo campo eléctrico va girando como un sacacorchos, hacia la izquierda (L) o hacia la derecha (R). El aparato (T3 diap. 22) tiene una **fuente**, un **monocromador** que elige la λ, un **polarizador circular** que alterna L y R y un **detector**. Si la muestra es quiral, **absorbe un poco más una de las dos** (ε<sub>L</sub> ≠ ε<sub>R</sub>). La diferencia es **ΔA = A<sub>L</sub> − A<sub>R</sub>** (o **Δε = ε<sub>L</sub> − ε<sub>R</sub>**).
+
 [[IMG img/emm03/x_cd.jpg 78% fija]]
 
-La luz **polarizada circularmente** es luz cuyo campo eléctrico va girando como un sacacorchos, hacia la izquierda (L) o hacia la derecha (R). El aparato (T3 diap. 22) tiene una **fuente**, un **monocromador** que elige la λ, un **polarizador circular** que alterna L y R y un **detector**. Si la muestra es quiral, **absorbe un poco más una de las dos** (ε<sub>L</sub> ≠ ε<sub>R</sub>). La diferencia es **ΔA = A<sub>L</sub> − A<sub>R</sub>** (o **Δε = ε<sub>L</sub> − ε<sub>R</sub>**).
+Al salir con amplitudes distintas, la suma de las dos ya no es luz polarizada en un plano sino **elíptica**, y el ángulo que describe esa elipse es la **elipticidad (θ)**. Es lo que mide el aparato, y es proporcional a ΔA (T3 diap. 22–23):
 
 [[IMG img/emm03/f_cd_luz.jpg 100%]]
 <p class="cap">Antes de la muestra, la luz circular izquierda y la derecha tienen la misma amplitud. Una muestra quiral absorbe más una que otra; al recombinarlas, la luz sale con polarización elíptica. El ángulo de esa elipse es la elipticidad θ.</p>
-
-Al salir con amplitudes distintas, la suma de las dos ya no es luz polarizada en un plano sino **elíptica**, y el ángulo que describe esa elipse es la **elipticidad (θ)**. Es lo que mide el aparato, y es proporcional a ΔA (T3 diap. 22–23):
 
 **θ(λ) = 2,303 · (180/4π) · c · l · Δε = 32,99 · ΔA**
 
@@ -415,12 +420,9 @@ En el **UV cercano** absorben los **aromáticos** (π→π*, 250–300 nm) y los
 
 ## 6.1 El enlace como un muelle
 
-[[IMG img/emm03/x_ir.jpg 64% fija]]
-
 Un enlace entre dos átomos se comporta como un **muelle** con dos bolas: si lo estiras, tira hacia atrás con una fuerza proporcional a lo que lo has estirado (**ley de Hooke, F = −k·Δx**). Así que **vibra** con una frecuencia que depende de lo **duro** que sea el muelle (la constante de fuerza **k**, mayor en un doble enlace que en uno sencillo) y de lo **pesadas** que sean las bolas (la masa **m**): **ω₀ = √(k/m)** (T3 diap. 29, el oscilador armónico simple). La luz infrarroja tiene justo la energía de estas vibraciones, y cada enlace absorbe a **su** frecuencia (T3 diap. 27).
 
-[[IMG img/emm03/f_ir_muelle.jpg 100%]]
-<p class="cap">Izquierda: el enlace C=O como un muelle. Derecha: la banda amida I es sobre todo el estiramiento del C=O del enlace peptídico, con algo de flexión del C–N–H.</p>
+[[IMG img/emm03/x_ir.jpg 64% fija]]
 
 Dos cosas de la diapositiva (T3 diap. 27):
 
