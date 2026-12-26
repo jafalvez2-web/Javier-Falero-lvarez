@@ -1308,7 +1308,7 @@ Una proteína de membrana tiene un único tramo de 21 residuos seguidos muy hidr
 > - Cada cadena tiene **plegamiento de globina** (clase **α**, 8 hélices A–H) con un **grupo hemo**, que es donde se une el O₂.
 > - **Cambios de estructura secundaria:** **CD en el UV lejano**. Para una proteína toda α se esperan **dos mínimos en 208 y 222 nm** y un máximo hacia 190 nm (Tema 3).
 
-> **C4 · Plastocianina:**
+**C4 · Plastocianina:**
 
 [[IMG img/emm01/d_pc_s.jpg 86% fija]]
 
@@ -1319,7 +1319,7 @@ Una proteína de membrana tiene un único tramo de 21 residuos seguidos muy hidr
 > 5. **Residuos señalados:** los **cuatro ligandos del Cu**.
 > 6. **Relación con el color azul:** el Cu²⁺ unido al **S de la Cys84** da una banda de **transferencia de carga S(Cys) → Cu** muy intensa hacia **600 nm**, que absorbe el naranja y deja pasar el azul. Esa banda se sigue por **absorción UV-visible** (y desaparece al reducirse a Cu⁺, que es incoloro), y el entorno del metal se estudia por **XAS** (Tema 3). Como es casi todo **lámina β**, su **CD en el UV lejano** tendrá un mínimo hacia **217 nm**.
 
-> **C5 · CI2:**
+**C5 · CI2:**
 
 [[IMG img/emm01/d_ci2_s.jpg 80% fija]]
 
@@ -1330,7 +1330,7 @@ Una proteína de membrana tiene un único tramo de 21 residuos seguidos muy hidr
 > 5. **Lazo reactivo:** el lazo largo que sobresale (con el enlace **Met59–Glu60**) es el que entra en el sitio activo de la proteasa como si fuera un sustrato, y así la inhibe.
 > 6. **Técnicas:** el **único Trp (Trp24 en la numeración del cristal; Trp5 en la de 64 residuos que usa Fersht)**, en la primera hebra, queda **enterrado** contra el núcleo: su **fluorescencia** cambia mucho al desplegarse (estructura terciaria). El **CD en el UV lejano** sigue la hélice y la lámina (secundaria). Si los dos dan la **misma curva**, el desplegamiento es de **dos estados**, que es lo que se encontró con el CI2.
 
-> **C6 · Homeodominio Engrailed:**
+**C6 · Homeodominio Engrailed:**
 
 [[IMG img/emm01/e_enh_sol.jpg 80% fija]]
 
@@ -1341,7 +1341,7 @@ Una proteína de membrana tiene un único tramo de 21 residuos seguidos muy hidr
 > 5. **Trp48:** el **único Trp**, en la hélice 3 y **enterrado en el núcleo hidrofóbico** que forman las tres hélices.
 > 6. **Técnicas:** al ser **todo α**, el **CD a 222 nm** mide cuánta **hélice** hay (secundaria). El **Trp48** solo tiene su fluorescencia «nativa» cuando las tres hélices están **empaquetadas** a su alrededor: informa de la **terciaria**. Comparar las dos curvas dice si se forman a la vez (dos estados) o no.
 
-> **C7 · Citocromo c humano:**
+**C7 · Citocromo c humano:**
 
 [[IMG img/emm01/e_cyc_sol.jpg 90% fija]]
 
@@ -1352,7 +1352,7 @@ Una proteína de membrana tiene un único tramo de 21 residuos seguidos muy hidr
 > 5. **Trp59:** el **único Trp**, **pegado al hemo**, que **apaga** su fluorescencia.
 > 6. **Técnicas:** el **CD en el UV lejano** sigue las **hélices**; el **CD en el visible** sigue el **hemo**, que solo da señal de CD porque está en el entorno **quiral** de la proteína; la **fluorescencia del Trp59** sube cuando el Trp se **aleja del hemo** (al desplegarse la zona que los rodea).
 
-> **C8 · Calmodulina:**
+**C8 · Calmodulina:**
 
 [[IMG img/emm01/d_cam_s.jpg 92% fija]]
 
@@ -1363,7 +1363,7 @@ Una proteína de membrana tiene un único tramo de 21 residuos seguidos muy hidr
 > 5. **Lo señalado:** las esferas son los Ca²⁺.
 > 6. **Técnicas:** como la hélice central es **flexible** en disolución, la forma global cambia; para verlo, la técnica de baja resolución es el **SAXS** (Tema 4), que da el **radio de giro** y la forma (más o menos alargada). Detalle útil: la calmodulina **no tiene Trp**, así que su fluorescencia intrínseca es la de sus **Tyr**.
 
-> **C9 · Lignina peroxidasa:**
+**C9 · Lignina peroxidasa:**
 
 [[IMG img/emm01/d_lip_s.jpg 92% fija]]
 
@@ -1377,7 +1377,7 @@ Una proteína de membrana tiene un único tramo de 21 residuos seguidos muy hidr
 > 5. **Trp171:** está en la **superficie**; es donde se oxidan los sustratos grandes, como la lignina, que no caben en el bolsillo del hemo.
 > 6. **Técnicas:** el hemo tiene la **banda Soret** (≈ 400 nm) y las bandas α/β en el visible: **absorción UV-visible** para seguir sus estados de oxidación, **CD en el visible** para el entorno del hemo y **XAS** para el Fe (Tema 3). El **CD en el UV lejano** dará el espectro de una proteína **α** (mínimos a 208 y 222 nm).
 
-> **C10 · Triosafosfato isomerasa:**
+**C10 · Triosafosfato isomerasa:**
 
 [[IMG img/emm01/d_tim_s.jpg 100% fija]]
 <p class="cap">Una de las dos cadenas, vista por el eje del barril, con el sitio activo señalado.</p>
@@ -1389,7 +1389,7 @@ Una proteína de membrana tiene un único tramo de 21 residuos seguidos muy hidr
 > 5. **Residuos del sitio activo:** **Lys12**, **His95** y **Glu165** (el catalítico); también se cierra encima un lazo móvil (el lazo 6).
 > 6. **Estado de oligomerización en disolución:** **SEC-MALS** (debe dar ≈ 2 × 27 kDa ≈ 54 kDa) o **ultracentrifugación analítica** (Tema 2). En la SEC sola, la masa depende de la forma; el MALS da la masa **absoluta**.
 
-> **C11 · Lactato deshidrogenasa:**
+**C11 · Lactato deshidrogenasa:**
 
 [[IMG img/emm01/d_ldh_s.jpg 74% fija]]
 
@@ -1403,7 +1403,7 @@ Una proteína de membrana tiene un único tramo de 21 residuos seguidos muy hidr
 > 5. **Residuos:** no se señalan.
 > 6. **Técnicas:** el oligómero se comprobaría por **SEC-MALS** (≈ 4 × 35 kDa ≈ 140 kDa). La unión del NAD(H) se puede seguir por la **fluorescencia del NADH** (se excita a 340 nm y emite hacia 460 nm) o por **ITC**.
 
-> **C12 · HLA-B27:**
+**C12 · HLA-B27:**
 
 [[IMG img/emm01/d_hla_s.jpg 92% fija]]
 
@@ -1416,7 +1416,7 @@ Una proteína de membrana tiene un único tramo de 21 residuos seguidos muy hidr
 > 5. **Lo señalado:** cada cadena de un color en el enunciado.
 > 6. **Técnicas:** la estabilidad del complejo con distintos péptidos se estudia por **dinámica molecular** (RMSD a lo largo de la trayectoria, Tema 8) y por **desnaturalización térmica** seguida por CD (Tema 9).
 
-> **C13 · SET/TAF-Iβ:**
+**C13 · SET/TAF-Iβ:**
 
 [[IMG img/emm01/d_set_s.jpg 96% fija]]
 
@@ -1427,7 +1427,7 @@ Una proteína de membrana tiene un único tramo de 21 residuos seguidos muy hidr
 > 5. **Lo señalado:** las dos cadenas.
 > 6. **Lo que falta:** la **cola C-terminal ácida** **no se ve** porque está **desordenada**: es una región **intrínsecamente desordenada** (apartado 10.5) que no tiene una posición fija en el cristal. Para estudiarla: **RMN** (picos poco dispersos, Tema 7), **SAXS** (Tema 4) o **CD** (mínimo hacia 200 nm).
 
-> **C14 · Porina OmpK36:**
+**C14 · Porina OmpK36:**
 
 [[IMG img/emm01/d_omp_s.jpg 70% fija]]
 
@@ -1441,7 +1441,7 @@ Una proteína de membrana tiene un único tramo de 21 residuos seguidos muy hidr
 > 5. **Lo señalado:** cada cadena de un color; cada monómero tiene **su propio poro**.
 > 6. **Resistencia:** los antibióticos como los carbapenémicos **entran** en la bacteria **por estos poros**. Si una mutación **estrecha el poro** (en estas cepas, en el lazo que se mete dentro del barril), entra **menos antibiótico** y la bacteria resiste más, aunque también le entran peor los nutrientes.
 
-> **C15 · Represor λ con su operador:**
+**C15 · Represor λ con su operador:**
 
 [[IMG img/emm01/d_lam_s.jpg 92% fija]]
 

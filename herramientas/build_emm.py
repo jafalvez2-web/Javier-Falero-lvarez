@@ -45,7 +45,8 @@ li {{ margin: 2pt 0; }}
 .warn {{ border-left: 3pt solid #e0a100; background: #fff8e6; padding: 4pt 10pt; margin: 6pt 0; }}
 table.imgs {{ border: none; }} table.imgs td {{ border: none; width: 33%; text-align: center; padding: 2pt; }}
 table.imgs img {{ width: 100%; }} table.imgs .lbl {{ font-weight: bold; color: {BR}; font-size: 9.5pt; }}
-p, li, blockquote, .examen, .tex {{ break-inside: avoid; page-break-inside: avoid; }}
+p.lead {{ break-after: avoid; page-break-after: avoid; }}
+p, li, blockquote, .examen, .tex, .keep {{ break-inside: avoid; page-break-inside: avoid; }}
 .toc {{ margin: 4pt 0 0; font-size: 10.5pt; line-height: 1.55; }}
 .toc .tt {{ font-family: 'Economica', sans-serif; font-weight: 700; font-size: 20pt; color: {BR}; margin-bottom: 8pt; }}
 .toc .r {{ display: flex; align-items: baseline; margin: 3pt 0; }}
@@ -100,6 +101,7 @@ def _html(src, base, scales, moves=(), pages=None):
     # fuentes en local (fonts/), para no depender de la red al imprimir
     h = re.sub(r'<link rel="stylesheet" href="https://fonts.googleapis.com[^>]*>', '<link rel="stylesheet" href="fonts/fonts.css">', h)
     h = _figblocks(h)
+    h = _keep(h)
     # un título de ejercicio (h4-h6) justo antes de una figura va dentro del bloque: no se queda solo al final de la página
     h = re.sub(r'(<h([456])[^>]*>(?:(?!<h\d|<p|<div|</h).)*</h\2>)\s*<div class="fig">', lambda m: '<div class="fig">' + m.group(1).replace('<h' + m.group(2), '<h' + m.group(2) + ' style="text-align:left"', 1), h, flags=re.S)
     # figuras demasiado grandes para el hueco: se pasan detrás del párrafo siguiente (el texto rellena la página)
@@ -120,6 +122,32 @@ def _html(src, base, scales, moves=(), pages=None):
         return t
     h = re.sub(r'<img [^>]*>', num, h)
     return h, k[0] + 1, fixed
+
+
+def _keep(h):
+    """La frase que presenta algo (acaba en «:») va en el mismo bloque que la lista, tabla o figura que presenta,
+    y los títulos que tiene justo encima entran también: nunca se queda «…como estas:» al pie de una página."""
+    nxt = r'(?:<(?P<tg>ul|ol|table)\b(?:(?!<(?P=tg)\b).)*?</(?P=tg)>|<div class="fig">(?:(?!<div class="fig">).)*?</div>(?=\s*(?:\n|$))|<p>(?:(?!</p>).)*</p>)'
+    pat = re.compile(r'((?:<h[1-6][^>]*>(?:(?!</h[1-6]>).)*</h[1-6]>\s*)*)(<p>(?:(?!</p>|<p[ >]).)*?:\s*(?:</strong>|</em>|</b>)?\s*</p>)\s*(' + nxt + ')', re.S)
+    def rep(m):
+        blk = m.group(3)
+        w = re.search(r'width:\s*(\d+(?:\.\d+)?)%', blk) if blk.startswith('<div class="fig"') else None
+        tg = m.group('tg')
+        if tg in ('ul', 'ol') and len(re.sub(r'<[^>]+>', '', blk)) > 1800:
+            # lista larga: la frase va atada al primer punto y la lista sigue después
+            mm = re.match(r'(<(ul|ol)[^>]*>\s*<li>.*?</li>)(.*)', blk, re.S)
+            if mm:
+                rest = mm.group(3)
+                cont = '<%s%s>' % (tg, ' start="2"' if tg == 'ol' else '') + rest if rest.strip() != '</%s>' % tg else ''
+                return '<div class="keep">' + m.group(1) + m.group(2) + mm.group(1) + '</%s></div>' % tg + cont
+        if len(re.sub(r'<[^>]+>', '', blk)) > 1800 or (w and float(w.group(1)) > 100):
+            # bloque muy largo o figura muy grande: no cabe atado; la frase solo pide no quedarse sola al pie
+            return m.group(1) + m.group(2).replace('<p>', '<p class="lead">', 1) + '\n' + blk
+        return '<div class="keep">' + m.group(1) + m.group(2) + blk + '</div>'
+    h = pat.sub(rep, h)
+    # enunciado en cita que acaba en «…:» seguido de su figura (ejercicios «describe la estructura»)
+    bq = re.compile(r'(<blockquote>(?:(?!</blockquote>).){0,1500}?:\s*(?:</strong>)?\s*</p>\s*</blockquote>)\s*(<div class="fig">(?:(?!<div class="fig">).)*?</div>(?=\s*(?:\n|$)))', re.S)
+    return bq.sub(lambda m: '<div class="keep">' + m.group(1) + m.group(2) + '</div>', h)
 
 
 def _figblocks(h):
@@ -221,7 +249,7 @@ def _gaps(doc, nimg):
                 if sz < 8.6 and y1 - 2 < ln['bbox'][1] < y1 + 15 + cap_h:
                     cap_h = max(cap_h, ln['bbox'][3] - y1)
         need = (y1 - y0)
-        s = (gap - above - cap_h - 18) / need
+        s = (gap - above - cap_h - 30) / need
         if 0.6 <= s < 1:
             out[k] = s
         elif s < 0.6 and gap > 150:
