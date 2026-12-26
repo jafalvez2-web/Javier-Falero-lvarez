@@ -39,7 +39,19 @@
   svg g[fill="#fff"] text { stroke: none; }
 </style>
 <style>.fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;margin:0 .12em;line-height:1.12}.fr>span{display:block;padding:0 .18em;white-space:nowrap}.fr>span:first-child{border-bottom:1.1px solid currentColor;padding-bottom:.05em}.fr>span:last-child{padding-top:.08em}sup .fr,sub .fr{font-size:88%;line-height:1.05}</style>
-</head>
+<style data-maquetar>
+.indice{border-top:3px solid #c3a27a;border-bottom:3px solid #c3a27a;padding:3mm 0 2mm;margin:2mm 0 6mm;font-size:10.5pt;line-height:1.5;break-inside:avoid}
+.indice .tit{font-size:9.5pt;font-weight:700;letter-spacing:.8px;color:#9b7b55;text-transform:uppercase;margin-bottom:2mm}
+.indice ol{margin:0;padding-left:0;list-style:none;columns:2;column-gap:8mm}
+.indice li{break-inside:avoid;margin:0 0 2mm}
+.indice li b{color:#111}
+.indice li span{display:block;color:#666;font-size:9.5pt;line-height:1.35}
+h2.salto{break-before:page;margin-top:0}
+.bloque{break-inside:avoid}
+figure,table,.caja,.cero,.pend,.prob,.formula,img{break-inside:avoid}
+p,li{orphans:3;widows:3}
+h2,h3{break-after:avoid}
+</style></head>
 <body>
 <svg width="0" height="0" style="position:absolute"><defs>
 <marker id="ak" markerUnits="userSpaceOnUse" viewBox="0 0 10 10" markerWidth="9" markerHeight="9" refX="8" refY="5" orient="auto-start-reverse"><path d="M0,1 L10,5 L0,9 z" fill="#222"/></marker>
@@ -74,12 +86,9 @@
 </defs></svg>
 
 <h1>TEMA 1 : BIOENERGÉTICA</h1>
-<hr class="regla">
+<hr class="regla"><div class="indice"><div class="tit">Contenido</div><ol><li><b>1. Conceptos de partida</b><span>Sistema y entorno · Energía interna, calor y trabajo · El convenio de signos · Estado termodinámico y funciones de estado</span></li><li><b>2. Las leyes de la termodinámica</b><span>Principio cero · Primer principio · Entalpía · Segundo principio</span></li><li><b>3. La energía libre de Gibbs</b><span>Cómo deciden los signos y la temperatura · Dos confusiones que aclara expresamente</span></li><li><b>4. Potencial químico</b><span>El potencial químico de referencia · Energía libre y difusión a través de una membrana · Energía libre y reacciones químicas · Relación con la constante de equilibrio · El caso de la glucosa-6-fosfato</span></li><li><b>5. Acoplamiento de reacciones</b><span>El ejemplo de la sacarosa</span></li><li><b>6. Lo que hay que llevar sabido</b></li></ol></div>
 
-<div class="caja">
-<div class="tit">Cómo están hechos estos apuntes</div>
-<p>Es el contenido de tus apuntes del tema 1, explicado desde cero y con un dibujo para cada idea importante. Los dibujos son míos, para que se entienda; las diapositivas del profesor aparecen tal cual. Los recuadros azules <b>«Para entenderlo desde cero»</b> son explicaciones añadidas que no dio el profesor, para quien no tiene base.</p>
-</div>
+
 
 <p>Este tema es la <b>caja de herramientas de toda la asignatura</b>. Casi nada de lo que viene después (el transporte, las bombas, el potencial de membrana, la ósmosis) se puede calcular sin lo que hay aquí. En particular, la fórmula del ΔG de transporte del tema 8 sale de este tema, de la parte del potencial químico.</p>
 
@@ -95,7 +104,7 @@
 <p>En química casi siempre se habla de energía <b>por mol</b> (J/mol o kJ/mol). Un <b>mol</b> es un «paquete» de 6,02·10²³ moléculas, igual que una docena son 12 huevos. Así, «ΔG = −30 kJ/mol» significa: cuando reacciona un mol entero, se liberan 30 kJ.</p>
 </div>
 
-<h3>Sistema y entorno</h3>
+<div class="bloque"><h3>Sistema y entorno</h3>
 <ul>
 <li><b>Sistema:</b> la parte del universo que elegimos para estudiar. Tiene que tener unos <b>límites bien definidos</b>: una célula, un vaso de agua, el interior de un pistón.</li>
 <li><b>Entorno:</b> la porción del universo con la que ese sistema puede interaccionar.</li>
@@ -145,7 +154,7 @@
 <text x="499" y="234" text-anchor="middle" font-size="12">materia: <tspan font-weight="700" fill="#c0392b">no</tspan> · energía: <tspan font-weight="700" fill="#c0392b">no</tspan></text>
 </svg>
 <figcaption>Los tres tipos de sistemas. Una célula es un sistema abierto: entra y sale materia y energía.</figcaption>
-</figure>
+</figure></div>
 
 <table>
 <tr><th>Tipo</th><th>¿Intercambia materia?</th><th>¿Intercambia energía?</th></tr>
@@ -154,7 +163,7 @@
 <tr><td><b>Aislado</b></td><td>No</td><td>No</td></tr>
 </table>
 
-<h3>Energía interna, calor y trabajo</h3>
+<div class="bloque"><h3>Energía interna, calor y trabajo</h3>
 <p>La <b>energía interna (E)</b> incluye todas las formas de energía que pueden intercambiarse mediante procesos físicos simples o reacciones químicas: el movimiento de las moléculas, las vibraciones, la energía de los enlaces… Lo que queda fuera son los procesos nucleares.</p>
 
 <div class="caja">
@@ -183,7 +192,7 @@
 <text x="490" y="196" text-anchor="middle" font-size="12">ya no pasa calor (equilibrio térmico).</text>
 </svg>
 <figcaption>Ninguno de los dos bloques «tiene» calor: cada uno tiene energía interna. El calor es solo lo que viaja de uno a otro.</figcaption>
-</figure>
+</figure></div>
 
 <p>El <b>trabajo</b> es la energía que se transfiere de un objeto a otro como resultado de un cambio de volumen. El ejemplo típico es un gas dentro de un cilindro con un pistón: si el gas se expande, empuja el pistón y hace trabajo. De ahí sale su expresión, que conviene saber de dónde viene:</p>
 
@@ -221,7 +230,7 @@
 
 <div class="formula">dW = F · dx = P · A · dx = P · dV</div>
 
-<h3>El convenio de signos</h3>
+<div class="bloque"><h3>El convenio de signos</h3>
 <p>Hay dos convenios y usan signos opuestos, así que esto hay que fijarlo bien:</p>
 <ul>
 <li>En termodinámica clásica e ingeniería (que <b>no</b> se usa aquí): ΔE = Q − W.</li>
@@ -250,7 +259,7 @@
 <text x="470" y="221" font-size="12">se expande (hace trabajo)</text>
 </svg>
 <figcaption>Verde: lo que entra en el sistema (positivo). Rojo: lo que sale (negativo).</figcaption>
-</figure>
+</figure></div>
 
 <table>
 <tr><th>Situación</th><th>Signo</th></tr>
@@ -260,7 +269,7 @@
 <tr><td>El sistema realiza trabajo (se expande)</td><td>w &lt; 0</td></tr>
 </table>
 
-<h3>Estado termodinámico y funciones de estado</h3>
+<div class="bloque"><h3>Estado termodinámico y funciones de estado</h3>
 <p>El <b>estado termodinámico</b> de un sistema es el conjunto de condiciones y propiedades que lo describen completamente, como una «foto» del sistema en un momento. Las tres variables principales son <b>temperatura, presión y volumen</b>, y basta con dos de las tres, porque la tercera se deduce de la fórmula que las relaciona (PV = nRT en gases ideales, y en general f(T,P,V) = 0).</p>
 <p>Un ejemplo de estado: 8,4 g de H₂O a 1 atm y 24 °C. Si el estado no cambia con el tiempo, estamos en <b>equilibrio termodinámico</b>: no hay flujo de masa ni de energía.</p>
 <p>Las <b>funciones de estado</b> son las propiedades que dependen <b>solo del estado</b> del sistema, no de cómo se haya llegado a él. La imagen que usa el profesor es la de la montaña:</p>
@@ -286,7 +295,7 @@
 <line x1="380" y1="42" x2="405" y2="42" stroke="#2f66b3" stroke-width="2.5"/><text x="411" y="47" font-size="12" fill="#2f66b3" font-weight="700">camino largo en zigzag</text>
 </svg>
 <figcaption>La altura ganada (como E, P, V o T) solo depende de dónde empiezas y dónde acabas. Los kilómetros andados (como Q y W) dependen del camino.</figcaption>
-</figure>
+</figure></div>
 
 <p>Para la energía potencial da igual el camino que tomes: solo cuenta dónde empiezas y dónde acabas. De hecho, mirando solo el principio y el final, los caminos son indistinguibles. Eso es una función de estado. En cambio, lo que te has cansado o los kilómetros que has andado sí dependen del camino: eso son el calor y el trabajo.</p>
 
@@ -298,13 +307,13 @@
 </div>
 
 <!-- ======================================================= -->
-<h2>2.LAS LEYES DE LA TERMODINÁMICA</h2>
+<h2 class="salto">2.LAS LEYES DE LA TERMODINÁMICA</h2>
 
 <p>Son cuatro principios, y son <b>leyes fenomenológicas</b>: se basan en observaciones empíricas y en la experimentación, no se deducen de principios más fundamentales de la física. Es decir: se han visto cumplirse siempre, y por eso se aceptan.</p>
 
 <figure><img src="img/diap29.png"></figure>
 
-<h3>Principio cero</h3>
+<div class="bloque"><h3>Principio cero</h3>
 <p>Si dos sistemas A y B están en equilibrio térmico con un tercero C, están en equilibrio térmico entre sí. Matemáticamente: si A = C y B = C, entonces A = B.</p>
 
 <figure>
@@ -325,11 +334,11 @@
 <text x="408" y="130" text-anchor="middle" font-size="24" font-weight="700" fill="#2e7d4f">=</text>
 </svg>
 <figcaption>Es lo que permite usar un termómetro: el termómetro hace de «C».</figcaption>
-</figure>
+</figure></div>
 
 <p>Habla del <b>equilibrio térmico</b>: si dos cuerpos lo están, no hay transferencia de calor entre ellos y tienen la misma temperatura. Si están a temperaturas distintas, intercambian calor hasta igualarse.</p>
 
-<h3>Primer principio</h3>
+<div class="bloque"><h3>Primer principio</h3>
 <p>Relaciona el trabajo y el calor a través de la energía interna. Cuando un sistema cerrado interacciona con su entorno:</p>
 <div class="formula">ΔE<sub>sist</sub> = Q + W &nbsp;&nbsp;&nbsp;&nbsp; ΔE<sub>sist</sub> = −ΔE<sub>entorno</sub></div>
 <p>Es decir, la energía interna de un sistema cerrado <b>solo puede cambiar</b> mediante intercambios de calor o de trabajo con el entorno. Y en un sistema aislado, la energía <b>ni se crea ni se destruye, solo se transforma</b>:</p>
@@ -353,7 +362,7 @@
 <text x="400" y="166" font-size="12">y el depósito baja)</text>
 </svg>
 <figcaption>El primer principio es una «contabilidad» de la energía: lo que hay al final es lo que había más lo que ha entrado menos lo que ha salido.</figcaption>
-</figure>
+</figure></div>
 
 <div class="prob">
 <div class="tit">Mini problema · Oxidación del ácido palmítico</div>
@@ -385,7 +394,7 @@
 <p>La energía química liberada es la misma en los dos casos; lo que cambia es el <b>reparto</b> entre calor y trabajo. Como el entorno ha hecho trabajo sobre el sistema, el calor que sale es mayor que a volumen constante.</p>
 </div>
 
-<h3>Entalpía</h3>
+<div class="bloque"><h3>Entalpía</h3>
 <p>La <b>entalpía (H)</b> es la magnitud que expresa la cantidad de calor transferida en un proceso <b>a presión constante</b>, que es como ocurren casi todas las reacciones en la célula. Su definición sale de lo anterior: si el único trabajo es por cambio de volumen, W = −PΔV, y sustituyendo en ΔE = Q + W queda</p>
 <div class="formula">ΔH = ΔE + P·ΔV &nbsp;&nbsp;&nbsp;&nbsp; ΔH = Σ H<sub>productos</sub> − Σ H<sub>reactivos</sub></div>
 <p>Como E y V son funciones de estado, la entalpía también lo es: depende solo del estado inicial y del final. Esto resuelve un problema práctico, y es que no podemos medir la energía interna de un sistema de forma absoluta; lo útil es medir los <b>cambios</b>.</p>
@@ -413,7 +422,7 @@
 <text x="447" y="218" text-anchor="middle" font-size="15" font-weight="700" fill="#2f66b3">ENDOTÉRMICA</text>
 </svg>
 <figcaption>Si los productos están «más abajo» que los reactivos, la diferencia sale como calor (exotérmica); si están «más arriba», hay que meter calor (endotérmica).</figcaption>
-</figure>
+</figure></div>
 
 <ul>
 <li><b>ΔH &gt; 0:</b> la entalpía de los productos es mayor que la de los reactivos → reacción <b>endotérmica</b> (absorbe calor).</li>
@@ -427,7 +436,7 @@
 <p>La entalpía de formación de un elemento en su forma estable, como el O₂, <b>vale cero por definición</b>. Es el dato que se suele olvidar.</p>
 </div>
 
-<h3>Segundo principio</h3>
+<div class="bloque"><h3>Segundo principio</h3>
 <p>El primer principio dice que la energía se conserva, pero eso no basta para saber si un proceso <b>puede ocurrir</b>. Que el calor pasara de un cuerpo frío a uno caliente no violaría el primer principio, y sin embargo nunca ocurre solo. Hace falta otro criterio.</p>
 
 <figure>
@@ -446,7 +455,7 @@
 <text x="453" y="160" text-anchor="middle" font-size="14" font-weight="700" fill="#c0392b">NUNCA ocurre solo (Clausius)</text>
 </svg>
 <figcaption>El primer principio permitiría las dos cosas; el segundo dice cuál ocurre.</figcaption>
-</figure>
+</figure></div>
 
 <p>Los dos enunciados clásicos:</p>
 <ul>
@@ -508,7 +517,7 @@
 <p>Lo que aporta el segundo principio es justo lo que le interesa a la bioenergética: <b>predecir la dirección de los procesos</b>, y saber si son reversibles o irreversibles y favorables o desfavorables.</p>
 
 <!-- ======================================================= -->
-<h2>3.LA ENERGÍA LIBRE DE GIBBS</h2>
+<h2 class="salto">3.LA ENERGÍA LIBRE DE GIBBS</h2>
 
 <p>Es la magnitud que junta las dos anteriores (entalpía y entropía) y responde de una vez a la pregunta del tema: <b>si una reacción ocurrirá de forma espontánea</b> a una temperatura y presión dadas.</p>
 <div class="formula">ΔG = ΔH − T · ΔS</div>
@@ -549,7 +558,7 @@
 <tr><td>= 0</td><td>—</td><td>Equilibrio</td></tr>
 </table>
 
-<h3>Cómo deciden los signos y la temperatura</h3>
+<div class="bloque"><h3>Cómo deciden los signos y la temperatura</h3>
 <p>Esta tabla es una pregunta de test casi segura. Combinando los signos de ΔH y ΔS salen cuatro casos:</p>
 
 <table>
@@ -590,7 +599,7 @@
 <text x="515" y="260" text-anchor="middle" font-size="11">la T de cambio: T = ΔH/ΔS</text>
 </svg>
 <figcaption>Las cuatro rectas son los cuatro casos de la tabla. Las 3 y 4 cruzan el cero: a un lado del cruce son espontáneas y al otro no.</figcaption>
-</figure>
+</figure></div>
 
 <p>Y una advertencia del propio tema: «temperatura alta o baja» <b>depende del sistema</b>. No hay un valor universal: alta significa lo bastante alta para ese caso concreto, es decir, por encima del punto de cruce.</p>
 
@@ -639,7 +648,7 @@
 <p>O sea, el <b>punto de ebullición del agua</b>. La termodinámica te lo da solo con dos datos de una tabla.</p>
 </div>
 
-<h3>Dos confusiones que aclara expresamente</h3>
+<div class="bloque"><h3>Dos confusiones que aclara expresamente</h3>
 <p><b>Favorable no es lo mismo que rápido.</b> Que un proceso sea favorable termodinámicamente no dice nada de su velocidad. El ejemplo es el paso de diamante a grafito, con ΔG = −2,88 kJ/mol: favorable y lentísimo (los diamantes no se convierten en lápices en tu vida). Los catalizadores y las enzimas aceleran algunas reacciones, pero <b>no cambian el ΔG</b>.</p>
 
 <figure>
@@ -663,7 +672,7 @@
 </g>
 </svg>
 <figcaption>ΔG solo compara el principio con el final. La velocidad la decide la «montaña» intermedia, que es lo que bajan las enzimas.</figcaption>
-</figure>
+</figure></div>
 
 <p><b>La entropía de un sistema cerrado o abierto sí puede disminuir.</b> De hecho, en los seres vivos disminuye continuamente: comemos moléculas pequeñas y desordenadas y con ellas fabricamos proteínas, ácidos nucleicos, células, tejidos y órganos, todo muy ordenado. Eso no viola nada, porque esa disminución <b>requiere absorber energía</b> y produce un <b>aumento mayor de la entropía en el entorno</b> (calor, CO₂, agua). Lo que no puede disminuir es la entropía de un sistema <b>aislado</b>, y un ser vivo no lo es.</p>
 
@@ -690,7 +699,7 @@
 </figure>
 
 <!-- ======================================================= -->
-<h2>4.POTENCIAL QUÍMICO</h2>
+<h2 class="salto">4.POTENCIAL QUÍMICO</h2>
 
 <p>El <b>potencial químico</b> (Ḡ o μ) representa la cantidad de energía libre que tiene <b>un mol</b> de una sustancia en un sistema determinado. Para una sustancia pura es simplemente la energía libre dividida por el número de moles:</p>
 <div class="formula">Ḡ = <span class="fr"><span>G</span><span>n</span></span></div>
@@ -798,7 +807,7 @@
 <div class="formula">ΔG = ΔG° + RT · ln ( <span class="fr"><span>[C]<sup>c</sup>·[D]<sup>d</sup></span><span>[A]<sup>a</sup>·[B]<sup>b</sup></span></span> )</div>
 <p>Aquí sí aparece el ΔG°, porque productos y reactivos son <b>sustancias distintas</b> y sus términos estándar no se cancelan.</p>
 
-<h3>Relación con la constante de equilibrio</h3>
+<div class="bloque"><h3>Relación con la constante de equilibrio</h3>
 <p>En el equilibrio se cumplen dos cosas a la vez: <b>ΔG = 0</b> y el cociente de concentraciones es la <b>constante de equilibrio K<sub>eq</sub></b>. Sustituyendo lo primero en la fórmula anterior:</p>
 <div class="formula">0 = ΔG° + RT ln K<sub>eq</sub> → −ΔG° = RT ln K<sub>eq</sub> → K<sub>eq</sub> = e<sup><span class="fr"><span>−ΔG°</span><span>RT</span></span></sup></div>
 <p>En ese equilibrio la velocidad de la reacción es la misma en las dos direcciones: se forma producto tan rápido como se deshace, y por eso las concentraciones ya no cambian.</p>
@@ -822,9 +831,9 @@
 <text x="390" y="56" font-size="12" fill="#c0392b">la reacción retrocede</text>
 </svg>
 <figcaption>La reacción «rueda» hacia el fondo del valle, que es el equilibrio. Allí ya no hay tendencia a moverse: ΔG = 0.</figcaption>
-</figure>
+</figure></div>
 
-<h3>El caso de la glucosa-6-fosfato</h3>
+<div class="bloque"><h3>El caso de la glucosa-6-fosfato</h3>
 <p>El ejemplo que cierra la idea. La reacción glucosa-6-fosfato ⇄ fructosa-6-fosfato tiene ΔG° = +1,7 kJ/mol, o sea que es endergónica en condiciones estándar. Y sin embargo en la célula transcurre hacia la derecha. ¿Por qué?</p>
 <p>Porque la dirección real la marca el <b>ΔG</b>, no el ΔG°, y el ΔG depende además de las concentraciones. En una célula la G6P y la F6P no están a 1 M. Si se mantiene <b>[G6P] &gt; [F6P]</b>, el cociente <span class="fr"><span>[F6P]</span><span>[G6P]</span></span> es menor que 1, el logaritmo sale negativo, y el ΔG total acaba siendo negativo.</p>
 
@@ -846,7 +855,7 @@
 <text x="475" y="172" text-anchor="middle" font-size="13" font-weight="700" fill="#1f5a35">ΔG = −4,2</text>
 </svg>
 <figcaption>Un ΔG° positivo pequeño se «compensa» manteniendo poco producto: el término de concentraciones gana y el ΔG real sale negativo.</figcaption>
-</figure>
+</figure></div>
 
 <div class="caja">
 <div class="tit">La conclusión general</div>
@@ -854,7 +863,7 @@
 </div>
 
 <!-- ======================================================= -->
-<h2>5.ACOPLAMIENTO DE REACCIONES</h2>
+<h2 class="salto">5.ACOPLAMIENTO DE REACCIONES</h2>
 
 <p>La otra forma de sacar adelante un proceso desfavorable, además de jugar con las concentraciones: si se <b>acopla</b> una reacción desfavorable con otra fuertemente favorable, el ΔG° del proceso global puede ser negativo. Los ΔG° simplemente <b>se suman</b>:</p>
 <div class="formula">A → B &nbsp; ΔG° = +10 kJ/mol<br>C → D &nbsp; ΔG° = −30 kJ/mol<br><b>A + C → B + D &nbsp; ΔG° = −20 kJ/mol</b></div>
@@ -880,17 +889,17 @@
 <figcaption>La reacción que «cae» mucho (C → D) arrastra a la que tiene que «subir» (A → B), como un contrapeso.</figcaption>
 </figure>
 
-<h3>El ejemplo de la sacarosa</h3>
+<div class="bloque"><h3>El ejemplo de la sacarosa</h3>
 <p>La glucosa y la fructosa no se unen espontáneamente para formar sacarosa: ese proceso tiene <b>ΔG = +27 kJ/mol</b>. ¿Significa eso que la transformación es imposible? No de manera espontánea, pero sí mediante acoplamiento. Lo que se hace es formar primero una <b>glucosa fosforilada</b>, que actúa de intermediario, aprovechando la hidrólisis de un compuesto de fosfato (el ATP), que es muy favorable. El conjunto sale negativo.</p>
 
-<figure><img src="img/diap43.png"></figure>
+<figure><img src="img/diap43.png"></figure></div>
 
 <p>La última diapositiva recoge los potenciales químicos de referencia de distintas reacciones de hidrólisis de compuestos de fosfato, que son el surtido de <b>«monedas» energéticas</b> de la célula: cuanto más abajo en la tabla, más energía libera al hidrolizarse. Y con el aviso de siempre: dependiendo de la temperatura y de la concentración serán espontáneas o no, porque lo que manda es el ΔG, no el ΔG°.</p>
 
 <figure><img src="img/diap44.png"></figure>
 
 <!-- ======================================================= -->
-<h2>6.LO QUE HAY QUE LLEVAR SABIDO</h2>
+<h2 class="salto">6.LO QUE HAY QUE LLEVAR SABIDO</h2>
 
 <table>
 <tr><th>Dato</th><th>Valor</th></tr>

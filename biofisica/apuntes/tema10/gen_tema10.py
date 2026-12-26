@@ -28,10 +28,6 @@ A = H.append
 A(f'''<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><title>Tema 10 · Propiedades pasivas de la membrana</title><style>{CSS}</style></head><body>
 <h1>TEMA 10 : MODELO ELÉCTRICO DE LA MEMBRANA. PROPIEDADES ELÉCTRICAS PASIVAS</h1><hr class="regla">''')
 
-A(caja('Cómo están hechos estos apuntes', '''
-<p>De este tema solo hay transcripción del <b>repaso</b> que el profesor hizo al principio de la clase del tema 11 (circuito RC, condensador, corriente capacitativa, τ, sumación temporal, λ y sumación espacial). Lo que dijo ahí va contado con sus palabras y sus números. El resto de las diapositivas (resistencia de entrada, tamaño celular, la fórmula del condensador) va <b>como lo explicaría él</b>, y lo que añado yo va en recuadros naranjas «Esto no lo dijo en clase».</p>
-<p>Todos los dibujos en 3D y todas las gráficas redibujadas son míos y están <b>calculados</b> con las fórmulas del tema, así que las curvas tienen la forma exacta. Cada gráfica de las diapositivas está explicada entera: qué hay en cada eje, qué es cada curva y, sobre todo, <b>por qué</b> tiene esa forma.</p>'''))
-
 # =====================================================================
 A('<h2>1.¿DE QUÉ VA ESTE TEMA?</h2>')
 A('''<p>Hasta ahora, con la ecuación de Goldman, sabíamos calcular <b>cuánto vale</b> el potencial de membrana en reposo: −70, −60 mV… Pero Goldman es una foto fija. No nos dice qué pasa cuando, de repente, entra corriente en la célula (por una sinapsis o porque la pinchamos con un electrodo): <b>cómo cambia el voltaje con el tiempo</b> y <b>cómo se reparte ese cambio por la membrana</b>, por ejemplo a lo largo de una dendrita de un milímetro.</p>
@@ -214,7 +210,7 @@ A(f'''<p>Con λ = √({FR('r<sub>m</sub>', 'r<sub>a</sub>')}) se razona todo: λ
 <p><b>1. El grosor (la sección) del conductor: el más importante.</b> En clase el profesor preguntó de qué depende la resistencia axial, y una alumna dijo «de la longitud». Le contestó que la resistencia total sí, pero que r<sub>a</sub> es por unidad de longitud, así que no. «En dos palabras: la sección. Cuanto mayor sea el diámetro, menos resistencia opone al paso de iones. Cuanto menor sea r<sub>a</sub>, mayor es λ, lo que quiere decir que más lejos va a llegar.» Y añadió: «un poquito de aumento de radio implica un aumento grande del área, y por lo tanto una disminución grande de la resistencia axial» (el área de la sección crece con el radio al cuadrado).</p>
 <p><b>2. El número de canales abiertos.</b> «Si hay pocos canales, la resistencia de la membrana, ¿es alta o baja? Alta. Como están en paralelo, cuantas más resistencias haya, menor es la resistencia total. De forma que cuantos menos canales haya, r<sub>m</sub> es mayor y λ es mayor: se va a perder menos corriente y va a llegar más lejos.»</p>
 <p><b>3. La resistividad del citoplasma</b> (cuántos iones hay para llevar la carga). Más iones, menos resistividad, menos r<sub>a</sub>. Pero el profesor aclaró que entre mamíferos casi no cambia; solo se nota al comparar con animales marinos, cuyas concentraciones iónicas son «casi cuatro veces superiores». «Para comparar una dendrita gruesa de una dendrita fina, lo que cuenta es la sección.»</p>''')
-A(mio(f'''<p><b>La fórmula de la sección</b> (las que faltan en la transcripción, donde dice «Y afecta mucho porque la sección:», seguramente eran estas). Para un cilindro de radio a: r<sub>a</sub> = {FR('ρ', 'π·a²')} (ρ, resistividad del citoplasma) y r<sub>m</sub> = {FR('R<sub>e</sub>', '2π·a')}, porque la membrana de 1 cm de dendrita es su perímetro. Juntándolas, λ = √({FR('R<sub>e</sub> · a', '2ρ')}): <b>λ crece con la raíz del radio</b>. Si duplico el diámetro, λ se multiplica por √2 ≈ 1,4; r<sub>a</sub> baja cuatro veces, pero r<sub>m</sub> también baja a la mitad porque hay el doble de membrana.</p>'''))
+A(mio(f'''<p><b>La fórmula de la sección.</b> Para un cilindro de radio a: r<sub>a</sub> = {FR('ρ', 'π·a²')} (ρ, resistividad del citoplasma) y r<sub>m</sub> = {FR('R<sub>e</sub>', '2π·a')}, porque la membrana de 1 cm de dendrita es su perímetro. Juntándolas, λ = √({FR('R<sub>e</sub> · a', '2ρ')}): <b>λ crece con la raíz del radio</b>. Si duplico el diámetro, λ se multiplica por √2 ≈ 1,4; r<sub>a</sub> baja cuatro veces, pero r<sub>m</sub> también baja a la mitad porque hay el doble de membrana.</p>'''))
 
 A('<h3>Propagación de un estímulo según la constante de longitud (diapositiva 17)</h3>')
 A(fig(F.fig_propagacion_lambda()))
@@ -274,3 +270,8 @@ A('</body></html>')
 html = ''.join(H)
 open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'tema10_apuntes.html'), 'w').write(html)
 print('ok', len(html))
+
+# fracciones verticales y maquetación final (índice, secciones en página nueva, bloques sin cortar)
+_h = os.path.dirname(os.path.abspath(__file__))
+os.system(f'python3 {_h}/../../herramientas/fracciones.py {_h}/tema10_apuntes.html > /dev/null')
+os.system(f'python3 {_h}/../../herramientas/maquetar.py {_h}/tema10_apuntes.html > /dev/null')

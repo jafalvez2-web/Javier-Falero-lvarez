@@ -39,7 +39,19 @@
   svg g[fill="#fff"] text, svg g[fill="#9c2a1c"] text, svg g[fill="#1d4a8c"] text { stroke: none; }
 </style>
 <style>.fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;margin:0 .12em;line-height:1.12}.fr>span{display:block;padding:0 .18em;white-space:nowrap}.fr>span:first-child{border-bottom:1.1px solid currentColor;padding-bottom:.05em}.fr>span:last-child{padding-top:.08em}sup .fr,sub .fr{font-size:88%;line-height:1.05}</style>
-</head>
+<style data-maquetar>
+.indice{border-top:3px solid #c3a27a;border-bottom:3px solid #c3a27a;padding:3mm 0 2mm;margin:2mm 0 6mm;font-size:10.5pt;line-height:1.5;break-inside:avoid}
+.indice .tit{font-size:9.5pt;font-weight:700;letter-spacing:.8px;color:#9b7b55;text-transform:uppercase;margin-bottom:2mm}
+.indice ol{margin:0;padding-left:0;list-style:none;columns:2;column-gap:8mm}
+.indice li{break-inside:avoid;margin:0 0 2mm}
+.indice li b{color:#111}
+.indice li span{display:block;color:#666;font-size:9.5pt;line-height:1.35}
+h2.salto{break-before:page;margin-top:0}
+.bloque{break-inside:avoid}
+figure,table,.caja,.cero,.pend,.prob,.formula,img{break-inside:avoid}
+p,li{orphans:3;widows:3}
+h2,h3{break-after:avoid}
+</style></head>
 <body>
 
 <!-- Definiciones comunes a todos los dibujos -->
@@ -85,12 +97,9 @@
 </svg>
 
 <h1>TEMA 2 : FENÓMENOS BIOELÉCTRICOS</h1>
-<hr class="regla">
+<hr class="regla"><div class="indice"><div class="tit">Contenido</div><ol><li><b>1. Introducción a los fenómenos bioeléctricos</b><span>Electroencefalograma (EEG) · Electrocardiograma (ECG)</span></li><li><b>2. Electrostática</b><span>Carga eléctrica (Q) · Fuerzas electrostáticas (ley de Coulomb) · Campo eléctrico (E) · Potencial y energía potencial eléctrica · Campo eléctrico entre dos placas paralelas</span></li><li><b>3. Electrodinámica</b><span>Generadores de tensión · Generadores de corriente · Corriente eléctrica · Ley de Ohm · De qué depende la resistencia · Canales iónicos como resistencia de la membrana · Capacidad eléctrica · La bicapa lipídica como condensador · Asociación de generadores · Asociación de resistencias · Asociación de condensadores</span></li><li><b>4. Circuito equivalente de una célula</b><span>Circuito equivalente para una célula esférica</span></li><li><b>5. Lo que hay que llevar sabido</b></li></ol></div>
 
-<div class="caja">
-<div class="tit">Cómo están hechos estos apuntes</div>
-<p>Es el contenido de tus apuntes del tema 2, explicado desde cero y con un dibujo para cada idea. Los dibujos son míos; las diapositivas del profesor aparecen tal cual. Los recuadros azules <b>«Para entenderlo desde cero»</b> son explicaciones añadidas que no dio el profesor. Los ejercicios de las diapositivas 36 y 37 están resueltos por mí.</p>
-</div>
+
 
 <p>La idea que sostiene todo el tema es una sola: <b>una célula, eléctricamente, es un circuito</b>. Tiene <b>pilas</b> (los gradientes de iones), <b>resistencias</b> (los canales iónicos) y un <b>condensador</b> (la bicapa lipídica). Todo lo demás del tema sirve para entender esas tres piezas, y al final se juntan en el «circuito equivalente de una célula», que es el dibujo que vas a ver en los temas 10, 11 y 12.</p>
 
@@ -181,12 +190,12 @@
 
 <figure><img class="peq" src="img/diap03.png" style="max-width:52%"></figure>
 
-<h3>Electroencefalograma (EEG)</h3>
+<div class="bloque"><h3>Electroencefalograma (EEG)</h3>
 <p>El EEG es un registro del voltaje eléctrico del cerebro medido <b>desde fuera del cráneo</b>, y refleja la actividad conjunta de muchísimas neuronas a la vez. Se colocan electrodos sobre el cuero cabelludo que miden diferencias de potencial entre dos puntos; ese voltaje es muy pequeño y hay que amplificarlo. Cada línea corresponde a una zona del cerebro, y viendo su <b>frecuencia</b> y su <b>amplitud</b> se obtiene información sobre el sueño, la epilepsia, el daño cerebral…</p>
 
-<figure><img src="img/diap05.png" style="max-width:70%"></figure>
+<figure><img src="img/diap05.png" style="max-width:70%"></figure></div>
 
-<h3>Electrocardiograma (ECG)</h3>
+<div class="bloque"><h3>Electrocardiograma (ECG)</h3>
 <div class="caja">
 <div class="tit">Nota de tus apuntes</div>
 <p>Estudiar a fondo cuando se vea el potencial de acción (temas 11 y 20). Aquí basta con la idea general.</p>
@@ -212,15 +221,15 @@
 <text x="480" y="190" text-anchor="middle" font-size="12" fill="#2f66b3">T: ventrículos se recuperan</text>
 </svg>
 <figcaption>Un latido en el ECG. La onda T (repolarización ventricular) no aparece en tus apuntes; la añado para que el trazado esté completo.</figcaption>
-</figure>
+</figure></div>
 
 <figure><img src="img/diap06.png" style="max-width:72%"></figure>
 
 <!-- ======================================================= -->
-<h2>2.ELECTROSTÁTICA</h2>
+<h2 class="salto">2.ELECTROSTÁTICA</h2>
 <p>La electrostática estudia las <b>cargas quietas</b> y lo que provocan a su alrededor: fuerzas, campos y potenciales. Más adelante, la electrodinámica estudiará las cargas en movimiento (corrientes).</p>
 
-<h3>Carga eléctrica (Q)</h3>
+<div class="bloque"><h3>Carga eléctrica (Q)</h3>
 <p>Es una propiedad de algunas partículas que, por haber <b>perdido o ganado electrones</b>, sufren interacciones eléctricas con otras partículas cargadas. No es una fuerza: es algo que las partículas «tienen», como tienen masa.</p>
 
 <figure>
@@ -249,11 +258,11 @@
 <text x="495" y="151" text-anchor="middle" font-size="11">le sobra un electrón</text>
 </svg>
 <figcaption>Así se forman el Na⁺ o el K⁺ (pierden un electrón) y el Cl⁻ (gana uno).</figcaption>
-</figure>
+</figure></div>
 
 <p>La carga se mide en <b>culombios (C)</b>. La carga del electrón es <b>q = 1,6·10⁻¹⁹ C</b>, y todas las cargas reales son múltiplos de esa cantidad (no existe «medio electrón»). Además, la <b>carga se conserva</b>: no se crea ni se destruye, solo pasa de unas partículas a otras, así que la carga total del universo permanece constante.</p>
 
-<h3>Fuerzas electrostáticas (ley de Coulomb)</h3>
+<div class="bloque"><h3>Fuerzas electrostáticas (ley de Coulomb)</h3>
 <p>La ley de Coulomb dice qué fuerza aparece entre dos cargas separadas una cierta distancia. Es la misma idea que la gravedad de Newton (que el profesor pone al lado en la diapositiva), pero con cargas en vez de masas, y muchísimo más fuerte.</p>
 <div class="formula">F = K · q₁ · <span class="fr"><span>q₂</span><span>d²</span></span> &nbsp;&nbsp;&nbsp;&nbsp; K = <span class="fr"><span>1</span><span>4πε</span></span> &nbsp;(en el vacío, K = 8,99·10⁹ N·m²/C²)</div>
 <ul>
@@ -292,9 +301,9 @@
 <text x="455" y="60" text-anchor="middle" font-size="12" fill="#5a3290">La fuerza cae muy rápido</text>
 <text x="455" y="76" text-anchor="middle" font-size="12" fill="#5a3290">con la distancia (1/d²)</text>
 </svg>
-</figure>
+</figure></div>
 
-<h3>Campo eléctrico (E)</h3>
+<div class="bloque"><h3>Campo eléctrico (E)</h3>
 <p>El <b>campo eléctrico</b> es la región del espacio alrededor de una carga donde se notan sus efectos: la «zona de influencia» de la carga. Para medirlo se coloca una pequeña <b>carga de prueba q'</b> y se mira qué fuerza siente, dividida entre su propia carga:</p>
 <div class="formula">E = <span class="fr"><span>F</span><span>q'</span></span> = K · <span class="fr"><span>Q</span><span>r²</span></span> &nbsp;&nbsp;&nbsp; (unidades: N/C, que es lo mismo que V/m)</div>
 <p>Si sustituyes la F de Coulomb (F = <span class="fr"><span>K·Q·q'</span><span>r²</span></span>) y divides entre q', la q' se va. Por eso <b>el campo no depende de la carga de prueba</b>: solo de la carga que lo crea (Q) y de la distancia (r).</p>
@@ -324,9 +333,9 @@
 <text x="452" y="205" text-anchor="middle" font-size="11">así que se cancela)</text>
 </svg>
 <figcaption>A la derecha, la pregunta que el profesor deja en las diapositivas 12 y 13: es pregunta típica.</figcaption>
-</figure>
+</figure></div>
 
-<h3>Potencial y energía potencial eléctrica</h3>
+<div class="bloque"><h3>Potencial y energía potencial eléctrica</h3>
 <p>Una carga crea un campo que «modifica» el espacio a su alrededor. El <b>potencial eléctrico</b> es una forma de describir cada punto de ese espacio: te dice <b>cuánta energía tendría una carga si la colocaras allí</b>. Un punto A cerca de una carga positiva tiene potencial alto; un punto B más lejos tiene potencial más bajo.</p>
 <div class="formula">V = <span class="fr"><span>W</span><span>q₀</span></span> &nbsp;&nbsp;&nbsp; (unidades: voltio, 1 V = 1 J/C)</div>
 <p><b>q₀</b> es la carga que usas para «probar» el punto y <b>W</b> es el trabajo necesario para llevarla desde ese punto hasta el <b>infinito</b>. El infinito es el sitio donde, por convenio, el potencial vale 0. Así que si la carga está en A tiene cierta energía, en el infinito no tiene ninguna, y el trabajo es justo la energía que tenía en A.</p>
@@ -344,14 +353,14 @@
 <text x="565" y="170" font-size="12" text-anchor="end">en el infinito, V = 0</text>
 </svg>
 <figcaption>El potencial es como la «altura eléctrica» de cada punto: alta junto a la carga positiva y cero muy lejos.</figcaption>
-</figure>
+</figure></div>
 
 <div class="caja">
 <div class="tit">La frase que hay que llevarse</div>
 <p>El trabajo es la <b>diferencia de energía potencial eléctrica</b> de una carga entre dos puntos del espacio. Y el voltaje (diferencia de potencial) es eso mismo por unidad de carga: lo que «sube o baja» una carga al ir de un punto a otro.</p>
 </div>
 
-<h3>Campo eléctrico entre dos placas paralelas</h3>
+<div class="bloque"><h3>Campo eléctrico entre dos placas paralelas</h3>
 <p>Dos placas metálicas enfrentadas, separadas una distancia d y conectadas a una batería. La batería no «empuja» cargas: lo que hace es <b>mantener una diferencia de potencial</b> entre las placas, una a potencial alto y otra a potencial bajo. Y cuando hay diferencia de potencial aparece un campo eléctrico, que entre dos placas es <b>uniforme</b>: vale lo mismo en cualquier punto entre ellas.</p>
 <div class="formula">E = <span class="fr"><span>ΔV</span><span>d</span></span></div>
 
@@ -382,7 +391,7 @@
 <text x="452" y="232" text-anchor="middle" font-size="13" font-weight="700" fill="#c0392b">E = 0,070 / 5·10⁻⁹ = 1,4·10⁷ V/m</text>
 </svg>
 <figcaption>A la izquierda, las placas; a la derecha, la membrana hace el mismo papel: dos lados cargados al revés y muy juntos.</figcaption>
-</figure>
+</figure></div>
 
 <p>El campo depende del voltaje y de la distancia entre las placas. Y aquí está lo sorprendente: como la membrana es finísima (d muy pequeña), una diferencia de potencial de solo milivoltios genera un campo <b>enorme</b> a través de la bicapa. Con 70 mV y 5 nm sale <b>1,4·10⁷ V/m</b>, casi 5 veces el campo que hace saltar un rayo en el aire. Unos milivoltios parecen poco, pero repartidos en 5 nanómetros son una barbaridad.</p>
 
@@ -392,14 +401,14 @@
 </div>
 
 <!-- ======================================================= -->
-<h2>3.ELECTRODINÁMICA</h2>
+<h2 class="salto">3.ELECTRODINÁMICA</h2>
 <p>Ahora las cargas se mueven. Hay que distinguir entre lo que <b>empuja</b> (el voltaje) y lo que <b>circula</b> (la corriente), y entre los aparatos que fijan uno u otro.</p>
 
 <h3>Generadores de tensión</h3>
 <p>El voltaje es una diferencia de energía eléctrica entre dos puntos, y es lo que permite que la corriente circule. El profesor lo compara con una <b>cascada</b>: la altura de la cascada es el voltaje, el agua son las cargas y el río es el circuito. En una pila la diferencia de potencial está siempre, aunque no haya circuito, igual que la altura de la cascada existe aunque no caiga agua. El voltaje <b>no mueve cargas</b>: permite que se muevan <b>si hay camino</b>.</p>
 <p>Un <b>generador de tensión</b> es un aparato que mantiene una diferencia de potencial <b>constante</b> entre dos puntos, pase o no pase corriente. Pila, generador de tensión, batería y fuerza electromotriz son cuatro nombres para lo mismo.</p>
 
-<h3>Generadores de corriente</h3>
+<div class="bloque"><h3>Generadores de corriente</h3>
 <p>La corriente son las partículas cargadas que fluyen por el circuito (en un cable, electrones). Se mide en <b>amperios (A)</b>. Un <b>generador de corriente</b> impone una <b>corriente fija</b>, no un voltaje fijo: ajusta el voltaje a lo que haga falta para que la corriente sea siempre la misma.</p>
 
 <figure>
@@ -432,9 +441,9 @@
 <text x="405" y="191" font-size="12">el voltaje es el que haga falta</text>
 </svg>
 <figcaption>La cascada de las diapositivas 20 y 21 y los dos símbolos. En la célula, los gradientes de iones son generadores de tensión y la bomba Na⁺/K⁺ es un generador de corriente.</figcaption>
-</figure>
+</figure></div>
 
-<h3>Corriente eléctrica</h3>
+<div class="bloque"><h3>Corriente eléctrica</h3>
 <p>La <b>corriente eléctrica</b> es la cantidad de carga que atraviesa una sección por unidad de tiempo, es decir, <b>cuánta carga pasa por aquí en cuánto tiempo</b>.</p>
 <div class="formula">I = <span class="fr"><span>Q</span><span>t</span></span> &nbsp;&nbsp;&nbsp; 1 amperio (A) = 1 C/s</div>
 <p><b>I</b> es la intensidad de corriente, <b>Q</b> la carga total que pasa y <b>t</b> el tiempo que tarda en pasar. Por convenio, el sentido de la corriente es el de las <b>cargas positivas</b>.</p>
@@ -459,7 +468,7 @@
 <line x1="120" y1="150" x2="460" y2="150" stroke="#d9822b" stroke-width="2" marker-end="url(#ao)"/>
 <text x="290" y="168" text-anchor="middle" font-size="12">I = carga que cruza la sección A cada segundo</text>
 </svg>
-</figure>
+</figure></div>
 
 <table>
 <tr><th></th><th>Electrónica</th><th>Biofísica</th></tr>
@@ -467,7 +476,7 @@
 <tr><td><b>Medio conductor</b></td><td>Cables</td><td>LIC y LEC</td></tr>
 </table>
 
-<h3>Ley de Ohm</h3>
+<div class="bloque"><h3>Ley de Ohm</h3>
 <p>La corriente que fluye entre dos puntos de un conductor es <b>directamente proporcional</b> a la diferencia de potencial entre ellos (V<sub>ab</sub>) e <b>inversamente proporcional</b> a la resistencia del conductor. Es decir: cuanto más voltaje, más corriente; cuanta más resistencia, menos corriente.</p>
 <div class="formula">I = <span class="fr"><span>V<sub>ab</sub></span><span>R</span></span> &nbsp;&nbsp;&nbsp; R = <span class="fr"><span>V<sub>ab</sub></span><span>I</span></span> &nbsp;(ohmio, 1 Ω = 1 V/A) &nbsp;&nbsp;&nbsp; G = <span class="fr"><span>1</span><span>R</span></span> &nbsp;(siemens, S = Ω⁻¹) &nbsp;&nbsp;&nbsp; I = G · V<sub>ab</sub></div>
 <p>La <b>resistencia</b> mide la oposición que ejerce un material al paso de cargas (en la diapositiva del río, las rocas que frenan el agua). La <b>conductancia G</b> es lo contrario: la facilidad con la que pasa la corriente. En biofísica se usa mucho más la conductancia, porque es lo que miden los canales.</p>
@@ -499,9 +508,9 @@
 <text x="470" y="175" text-anchor="middle" font-size="12" font-weight="700" fill="#c0392b">rocas en el río: poca corriente</text>
 <text x="470" y="193" text-anchor="middle" font-size="11">(mismo voltaje en las dos)</text>
 </svg>
-</figure>
+</figure></div>
 
-<h3>De qué depende la resistencia</h3>
+<div class="bloque"><h3>De qué depende la resistencia</h3>
 <p>Aquí hay dos parejas de conceptos que se confunden mucho, y es la distinción que más cae:</p>
 <ul>
 <li><b>Conductividad (σ) y resistividad (ρ = <span class="fr"><span>1</span><span>σ</span></span>):</b> son propiedades del <b>material</b>. «El cobre conduce así de bien», da igual la forma o el tamaño del trozo.</li>
@@ -535,9 +544,9 @@
 <text x="350" y="195" text-anchor="middle" font-size="12">cada OBJETO: R y G (R = ρ·d/S)</text>
 </svg>
 <figcaption>Mismo material en los tres; la conductividad es la misma, pero la resistencia de cada objeto no.</figcaption>
-</figure>
+</figure></div>
 
-<h3>Canales iónicos como resistencia de la membrana</h3>
+<div class="bloque"><h3>Canales iónicos como resistencia de la membrana</h3>
 <p>La bicapa lipídica es <b>aislante</b>: no deja pasar iones, así que por sí sola tendría una resistencia enorme y una conductancia casi cero. Los <b>canales iónicos</b> son los que dejan pasar iones: bajan la resistencia y suben la conductancia de la membrana.</p>
 <p>Parece contradictorio que los canales «sean resistencias» si lo que hacen es aumentar la conductancia. La clave está en que cada canal es un camino más, y al poner <b>más resistencias en paralelo</b> la resistencia total <b>baja</b> y la conductancia sube (se ve en las asociaciones, más abajo). Cuantos más canales abiertos, más fácil lo tienen los iones.</p>
 
@@ -567,11 +576,11 @@
 <text x="540" y="116" font-size="12" font-weight="700">resistencia</text>
 </svg>
 <figcaption>Cada canal es un «camino» con su resistencia. Abrir canales es como añadir caminos: pasa más corriente.</figcaption>
-</figure>
+</figure></div>
 
 <figure><img src="img/diap26.png" style="max-width:68%"></figure>
 
-<h3>Capacidad eléctrica</h3>
+<div class="bloque"><h3>Capacidad eléctrica</h3>
 <p>Un <b>condensador</b> son <b>dos placas conductoras separadas por un aislante</b>. No deja pasar corriente a través del aislante, pero sí permite <b>acumular cargas</b> a los dos lados. Si lo conectas a un voltaje, una placa se carga positiva y la otra negativa, aparece un campo eléctrico entre ellas y el sistema queda cargado.</p>
 <div class="formula">Q = C · (V₁ − V₂) &nbsp;&nbsp;&nbsp; unidad: faradio, 1 F = 1 C/V</div>
 <p>Cuanto más voltaje y más <b>capacidad</b> (lo fácil que es almacenar carga), más carga queda guardada. Y la capacidad depende de la forma del condensador:</p>
@@ -623,9 +632,9 @@
 <text x="460" y="232" text-anchor="middle" font-size="11">(y más ε, más C)</text>
 </svg>
 <figcaption>Un condensador plano visto en 3D, y cómo cambia su capacidad con el tamaño y la separación de las placas.</figcaption>
-</figure>
+</figure></div>
 
-<h3>La bicapa lipídica como condensador</h3>
+<div class="bloque"><h3>La bicapa lipídica como condensador</h3>
 <p>Un condensador necesita dos conductores con un aislante entre ellos. En la célula, el <b>LIC</b> y el <b>LEC</b> (dos disoluciones llenas de iones) son los conductores, y la <b>bicapa lipídica</b> es el aislante. Los iones no atraviesan la bicapa, pero sí se <b>acumulan a los dos lados</b>: se crea un campo eléctrico y se almacena energía. No hay corriente a través de la bicapa, solo almacenamiento de carga.</p>
 <div class="formula">Q = C<sub>m</sub> · V<sub>m</sub> &nbsp;&nbsp;&nbsp;&nbsp; C<sub>m</sub> ≈ 1 μF/cm²</div>
 <p><b>Q</b> es la carga almacenada en la membrana, <b>C<sub>m</sub></b> la capacidad de la membrana y <b>V<sub>m</sub></b> el potencial de membrana. Que C<sub>m</sub> ≈ 1 μF/cm² significa que cada centímetro cuadrado de membrana tiene una capacidad de un microfaradio.</p>
@@ -667,7 +676,7 @@
 <rect x="105" y="104" width="210" height="20" rx="4" fill="#fff" opacity=".92"/><text x="210" y="118" text-anchor="middle" font-size="12" font-weight="700" fill="#7a5f3f">bicapa = aislante (no pasan iones)</text>
 </svg>
 <figcaption>Las cargas se quedan pegadas a los dos lados de la bicapa, como en las placas de un condensador.</figcaption>
-</figure>
+</figure></div>
 
 <div class="prob">
 <div class="tit">Ejercicio (I) · La bicapa lipídica como condensador (diapositiva 36)</div>
@@ -678,7 +687,7 @@
 <p class="pend">(Explicación mía: la diferencia se debe a que el ejercicio usa la ε del vacío; los lípidos tienen una ε unas cuantas veces mayor, y con ella el resultado se acerca a 1 μF/cm².)</p>
 </div>
 
-<h3>Asociación de generadores</h3>
+<div class="bloque"><h3>Asociación de generadores</h3>
 <p>Con dos pilas de 12 V y 200 Ah se pueden montar dos cosas:</p>
 <ul>
 <li><b>En paralelo:</b> el voltaje <b>no cambia</b> (12 V), pero pueden dar corriente <b>durante más tiempo</b> (400 Ah).</li>
@@ -708,14 +717,14 @@
 <text x="455" y="192" text-anchor="middle" font-size="14" font-weight="700" fill="#c0392b">24 V · 200 Ah</text>
 <text x="455" y="212" text-anchor="middle" font-size="12">el voltaje se suma, dura lo mismo</text>
 </svg>
-</figure>
+</figure></div>
 
 <div class="caja">
 <div class="tit">La trampa de las pilas</div>
 <p>En los dos montajes la energía total es la misma: 12 V · 400 Ah = 4800 Wh y 24 V · 200 Ah = 4800 Wh. Asociar pilas <b>no crea energía</b>, solo la reparte. En serie si hace falta voltaje; en paralelo si hace falta autonomía.</p>
 </div>
 
-<h3>Asociación de resistencias</h3>
+<div class="bloque"><h3>Asociación de resistencias</h3>
 <p><b>En serie</b>, la corriente tiene que pasar por <b>todas</b> las resistencias una detrás de otra; cada una «molesta», así que la resistencia total <b>sube</b>. <b>En paralelo</b> hay varios caminos y la corriente se reparte entre ellos, así que la resistencia total <b>baja</b>. Esto último es lo que pasa con los canales iónicos de la membrana: están todos en paralelo, y cuantos más se abren, menos resistencia.</p>
 <div class="formula">Serie: R<sub>eq</sub> = R₁ + R₂ + … &nbsp;&nbsp;&nbsp;&nbsp; Paralelo: <span class="fr"><span>1</span><span>R<sub>eq</sub></span></span> = <span class="fr"><span>1</span><span>R₁</span></span> + <span class="fr"><span>1</span><span>R₂</span></span> + … &nbsp;(o G<sub>eq</sub> = G₁ + G₂ + …)</div>
 
@@ -737,9 +746,9 @@
 <text x="450" y="192" text-anchor="middle" font-size="12" font-weight="700">1/R<tspan baseline-shift="sub" font-size="9">eq</tspan> = 1/10 + 1/10 + 1/10 → R<tspan baseline-shift="sub" font-size="9">eq</tspan> = 3,3 Ω</text>
 </svg>
 <figcaption>Con tres resistencias de 10 Ω (números de ejemplo míos). En paralelo, cada canal abierto es una rama más.</figcaption>
-</figure>
+</figure></div>
 
-<h3>Asociación de condensadores</h3>
+<div class="bloque"><h3>Asociación de condensadores</h3>
 <p><b>En paralelo</b>, cada condensador almacena su carga y, como están al mismo voltaje, sus efectos se suman: la capacidad total <b>sube</b>. Es como tener más membrana: más superficie, más capacidad. <b>En serie</b>, todos tienen la misma carga Q, pero el voltaje se tiene que repartir entre ellos; cada uno queda con menos voltaje y, como Q = C·V, el conjunto almacena menos: la capacidad total <b>baja</b>.</p>
 <div class="formula">Paralelo: C<sub>eq</sub> = C₁ + C₂ + … &nbsp;&nbsp;&nbsp;&nbsp; Serie: <span class="fr"><span>1</span><span>C<sub>eq</sub></span></span> = <span class="fr"><span>1</span><span>C₁</span></span> + <span class="fr"><span>1</span><span>C₂</span></span> + …</div>
 
@@ -755,7 +764,7 @@
 <p>Las resistencias y los condensadores se comportan <b>al revés</b>. Si para uno es la suma directa, para el otro es la suma de inversas.</p>
 </div>
 
-<figure><img src="img/diap33.png" style="max-width:62%"></figure>
+<figure><img src="img/diap33.png" style="max-width:62%"></figure></div>
 
 <div class="prob">
 <div class="tit">Ejercicio (II) · Cantidad de carga de una neurona (diapositiva 37)</div>
@@ -793,10 +802,10 @@
 </div>
 
 <!-- ======================================================= -->
-<h2>4.CIRCUITO EQUIVALENTE DE UNA CÉLULA</h2>
+<h2 class="salto">4.CIRCUITO EQUIVALENTE DE UNA CÉLULA</h2>
 <p>Ahora se juntan todas las piezas. En la célula hay una diferencia de potencial generada por el <b>gradiente electroquímico</b> de los iones (distinta concentración dentro y fuera): eso es la <b>pila</b>. La bicapa lipídica es el <b>condensador</b>. Y los canales iónicos son las <b>resistencias</b>, porque dejan pasar iones (la corriente) pero de forma limitada: el flujo es finito.</p>
 
-<h3>Circuito equivalente para una célula esférica</h3>
+<div class="bloque"><h3>Circuito equivalente para una célula esférica</h3>
 <p>Es el modelo eléctrico completo de la membrana, en el que <b>cada ion tiene su propio camino</b>:</p>
 <ul>
 <li><b>E<sub>Na</sub>, E<sub>K</sub>, E<sub>Cl</sub> son pilas:</b> cada ion tiene su propio gradiente de concentración entre dentro y fuera, que genera su propio voltaje. Ese voltaje se calcula con la ecuación de Nernst (tema 6).</li>
@@ -850,7 +859,7 @@
 <text x="340" y="252" font-size="10" text-anchor="middle" fill="#5a3290">sale</text>
 </svg>
 <figcaption>Circuito equivalente dibujado de forma sencilla: un condensador y una rama (resistencia + pila) por cada ion, todas en paralelo, más la bomba como generador de corriente.</figcaption>
-</figure>
+</figure></div>
 
 <figure><img src="img/diap35.png" style="max-width:70%"></figure>
 
@@ -860,7 +869,7 @@
 </div>
 
 <!-- ======================================================= -->
-<h2>5.LO QUE HAY QUE LLEVAR SABIDO</h2>
+<h2 class="salto">5.LO QUE HAY QUE LLEVAR SABIDO</h2>
 <table>
 <tr><th>Concepto</th><th>Fórmula</th><th>Unidad</th></tr>
 <tr><td>Coulomb</td><td>F = <span class="fr"><span>K·q₁q₂</span><span>d²</span></span>, K = <span class="fr"><span>1</span><span>4πε</span></span></td><td>N</td></tr>
