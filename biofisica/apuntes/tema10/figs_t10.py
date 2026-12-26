@@ -54,7 +54,6 @@ def fig_rc():
          rotulo(X - 112, (T + B) / 2 + 4, 'C', 13, 'end', AZ, 700), rotulo(X + 14, T + 60, 'R', 13, 'start', MOR, 700),
          rotulo(X + 26, (T + B) / 2 + 62, 'E', 13, 'start', NAR, 700)]
     b += c
-    b.append(rotulo(515, 360, '(dibujo mío)', 9.5, 'middle', '#9b7b55', italic=True))
     return SVG(650, 370, ''.join(b))
 
 # ------------------------------------------------------------------ 2. canal de K+ por dentro
@@ -77,7 +76,7 @@ def fig_canal_k():
     b.append(llamada(254, 262, 120, 300, ['Hélice interna'], anchor='end', color=MOR))
     b.append(llamada(285, 272, 445, 292, ['Compuerta (cruce de las hélices internas)'], color=MOR))
     b.append(llamada(300, 338, 445, 330, ['K⁺ con su capa de agua'], color='#555', peso=400))
-    b.append(rotulo(560, 360, '(dibujo mío, basado en la estructura del canal de K⁺ KcsA; dos de las cuatro subunidades)', 9, 'end', '#9b7b55', italic=True))
+    b.append(rotulo(560, 360, '(basado en la estructura del canal de K⁺ KcsA; dos de las cuatro subunidades)', 9, 'end', '#9b7b55', italic=True))
     return SVG(640, 370, ''.join(b))
 
 # ------------------------------------------------------------------ 3. canales de K+ en paralelo
@@ -180,7 +179,7 @@ def fig_tres_iones():
     b.append(rotulo(470, 30, 'Cada canal tiene su pila:', 13.5, 'start', '#222', 700))
     for i, t in enumerate(['el polo que queda + es el lado', 'que ese ion dejaría positivo', 'si solo él pudiera moverse', '', 'Na⁺ entra → dentro +', 'K⁺ sale → fuera +', 'Cl⁻ entra → dentro −, fuera +']):
         b.append(rotulo(470, 52 + i * 18, t, 12, 'start', '#444', 700 if i > 3 else 400))
-    b.append(rotulo(640, 385, '(dibujo mío; valores de E típicos de neurona)', 9, 'end', '#9b7b55', italic=True))
+    b.append(rotulo(640, 385, '(valores de E típicos de neurona)', 9, 'end', '#9b7b55', italic=True))
     return SVG(650, 392, ''.join(b))
 
 # ------------------------------------------------------------------ 5. resistencia de entrada
@@ -270,7 +269,7 @@ def fig_tamano():
         return g.svg()
     b.append(traza(65, 290, 18, True) + rotulo(150, 382, 'despolarización grande → dispara', 10, 'middle', '#222', 700))
     b.append(traza(365, 290, 5, False) + rotulo(450, 382, 'despolarización pequeña → no llega', 10, 'middle', '#222', 700))
-    b.append(rotulo(640, 400, '(dibujo mío; puntos morados = canales abiertos en la superficie)', 9, 'end', '#9b7b55', italic=True))
+    b.append(rotulo(640, 400, '(puntos morados = canales abiertos en la superficie)', 9, 'end', '#9b7b55', italic=True))
     return SVG(650, 405, ''.join(b))
 
 # ------------------------------------------------------------------ 7. condensador
@@ -305,7 +304,6 @@ def fig_condensador():
     b.append(llamada(560, 112, 585, 90, ['solución extracelular', '= placa conductora'], color='#9c2a1c', size=9.5))
     b.append(llamada(552, 175, 585, 160, ['colas de los lípidos', '= aislante'], color='#9a7420', size=9.5))
     b.append(llamada(470, 222, 585, 235, ['citoplasma', '= placa conductora'], color=AZ, size=9.5))
-    b.append(rotulo(640, 290, '(dibujo mío)', 9, 'end', '#9b7b55', italic=True))
     return SVG(720, 298, ''.join(b))
 
 # ------------------------------------------------------------------ 8. corriente capacitativa (viñetas)
@@ -334,7 +332,6 @@ def fig_ic():
          vineta_carga(215, 0, 6, 6, entran=3, salen=3, titulo='2. Meto cargas + dentro', sub=['llegan + a la cara interna', 'y se van + de la externa']),
          vineta_carga(430, 0, 3, 3, titulo='3. Menos carga separada', sub=['el voltaje ha cambiado', '(se ha despolarizado)'])]
     b.append(rotulo(325, 262, 'Ningún ion ha atravesado la bicapa, pero ha circulado corriente a los dos lados: eso es ' + sb('I','c'), 10.5, 'middle', ROJ, 700))
-    b.append(rotulo(640, 282, '(dibujo mío)', 9, 'end', '#9b7b55', italic=True))
     return SVG(650, 288, ''.join(b))
 
 # ------------------------------------------------------------------ 9. I iónica e I capacitativa
@@ -423,7 +420,6 @@ def fig_vinetas_rc():
          vineta_rc(324, 0, 0, 1, 6, '③ Estado estable', ['membrana cargada del todo:', 'todo sale por el canal', 'V = I · R']),
          vineta_rc(486, 0, 0, 1, 3, '④ Corto el pulso', ['la membrana se descarga', 'por el canal: ' + sb('I','i') + ' = −' + sb('I','c'), 'V baja poco a poco'], descarga=True)]
     b.append(rotulo(325, 272, 'Flecha azul: corriente que carga la membrana (' + sb('I','c') + '). Flecha morada: corriente por los canales (' + sb('I','i') + ').', 10, 'middle', '#333', 700))
-    b.append(rotulo(640, 288, '(dibujo mío)', 9, 'end', '#9b7b55', italic=True))
     return SVG(650, 292, ''.join(b))
 
 # ------------------------------------------------------------------ 10. constante de tiempo
@@ -584,7 +580,6 @@ def fig_temporal_graf():
             return v
         h.curva(pre, color='#222', w=1.6, n=900)
         b.append(g.svg() + h.svg())
-    b.append(rotulo(640, 338, '(gráficas mías, calculadas, del mismo tipo que la diapositiva 12)', 9, 'end', '#9b7b55', italic=True))
     return SVG(650, 345, ''.join(b))
 
 # ------------------------------------------------------------------ 12. dendrita: decremento con la distancia
@@ -618,7 +613,6 @@ def fig_dendrita_3d():
     b.append(rotulo(x0 + L / 2, y0 + r + 88, 'electrodos de registro (1 a 7)', 10, 'middle', AZ, 700))
     b.append(llamada(xi + 240, y0 + 6, xi + 330, y0 + 52, ['corriente axial (por dentro): cada vez menos'], anchor='end', color='#8a4a3a', size=9.5))
     b.append(llamada(xi + 40, y0 - r - 30, xi + 90, y0 - r - 70, ['lo que se escapa por los canales en cada tramo'], color='#c0392b', size=9.5))
-    b.append(rotulo(640, 30, '(dibujo mío)', 9, 'end', '#9b7b55', italic=True))
     return SVG(650, 290, ''.join(b))
 
 def fig_trazas_dendrita():
@@ -727,7 +721,6 @@ def fig_lambda_factores():
     b.append(rotulo(150, 260, sb('r','m') + ' baja: se escapa mucha corriente → λ pequeña', 10, 'middle', MOR, 700))
     b.append(rotulo(470, 260, sb('r','m') + ' alta: se escapa poca → λ grande', 10, 'middle', MOR, 700))
     b.append(rotulo(150, 106 + 6, '', 1))
-    b.append(rotulo(640, 280, '(dibujo mío)', 9, 'end', '#9b7b55', italic=True))
     return SVG(650, 285, ''.join(b))
 
 # ------------------------------------------------------------------ 15. propagación según λ (diapositiva 17)
@@ -760,7 +753,6 @@ def fig_propagacion_lambda():
         b.append(rotulo(380, cy + 76, 'junto a la sinapsis', 9, 'middle', '#555'))
     b.append(mini_traza(30, 50, 0, ap=True, w=90, h=60))
     b.append(rotulo(75, 40, 'potencial de acción en A', 9, 'middle', '#555'))
-    b.append(rotulo(325, 330, '(dibujo mío, mismo esquema que la diapositiva 17)', 9, 'middle', '#9b7b55', italic=True))
     return SVG(650, 338, ''.join(b))
 
 # ------------------------------------------------------------------ 16. sumación espacial (viñetas)
@@ -799,7 +791,7 @@ def fig_espacial_vinetas():
         b.append(g.svg())
         b.append(rotulo(x0 + 115, 302, tit, 11, 'middle', '#222', 700))
         b.append(rotulo(x0 + 115, 316, sub, 9.5, 'middle', '#444'))
-    b.append(rotulo(640, 334, '(dibujo mío; números rojos = sinapsis; el electrodo registra en el soma)', 9, 'end', '#9b7b55', italic=True))
+    b.append(rotulo(640, 334, '(números rojos = sinapsis; el electrodo registra en el soma)', 9, 'end', '#9b7b55', italic=True))
     return SVG(650, 340, ''.join(b))
 
 def fig_temporal_vs_espacial():

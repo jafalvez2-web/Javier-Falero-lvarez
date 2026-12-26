@@ -10,12 +10,16 @@ Es idempotente. Uso: python3 maquetar.py temaNN_apuntes.html [...]
 import re, sys
 
 CSS = '''<style data-maquetar>
-.indice{margin:10mm 0 18mm;padding:0;break-inside:avoid;font-weight:300}
-.indice .tit{font-size:8.5pt;font-weight:400;letter-spacing:3px;color:#a88a63;text-transform:uppercase;margin-bottom:5mm}
+.portada{margin:-4mm 0 0;padding:0 0 6mm;border-bottom:3px solid #c3a27a}
+.portada .curso{font-family:"Inter Display",sans-serif;font-weight:300;font-size:20pt;color:#222;letter-spacing:.5px;margin:0 0 8mm}
+.portada .autor{font-size:9pt;letter-spacing:1.5px;color:#a88a63;text-transform:uppercase;line-height:1.6}
+.indice{margin:9mm 0 0;padding:0;break-inside:avoid}
+.indice .tit{font-family:"Inter Display",sans-serif;font-size:17pt;font-weight:500;color:#a88a63;margin-bottom:4mm;padding-bottom:2mm;border-bottom:.6pt solid #d9c7ad}
 .indice ol{margin:0;padding:0;list-style:none}
-.indice li{display:flex;align-items:baseline;gap:5mm;padding:2.2mm 0;border-bottom:.4pt solid #e6dccd;font-size:11pt;color:#333;font-weight:300}
-.indice li:first-child{border-top:.4pt solid #e6dccd}
-.indice li i{font-style:normal;color:#b39673;font-size:10pt;min-width:5mm}
+.indice li{display:flex;align-items:baseline;gap:4mm;padding:1.6mm 0;font-size:11pt;color:#222}
+.indice li i{font-style:normal;color:#a88a63;font-weight:600;min-width:5mm}
+.indice li .lead{flex:1;border-bottom:1.2pt dotted #bbb;transform:translateY(-1mm)}
+.indice li .pg{font-weight:700;min-width:6mm;text-align:right}
 figure,table,.caja,.cero,.pend,.prob,.formula,img{break-inside:avoid}
 p,li{orphans:3;widows:3}
 body{margin:0!important;padding:0!important}
@@ -62,8 +66,11 @@ def _indice(s):
             secs.append([_cap(_limpio(m.group(1))), []])
         elif secs:
             secs[-1][1].append(_limpio(m.group(2)))
-    items = ''.join(f'<li><i>{n:02d}</i>{t}</li>' for n, (t, sub) in enumerate(secs, 1))
-    return f'<div class="indice"><div class="tit">Contenido</div><ol>{items}</ol></div>'
+    items = ''.join(f'<li><i>{n}</i><span class="t">{t}</span><span class="lead"></span><span class="pg"></span></li>' for n, (t, sub) in enumerate(secs, 1))
+    return PORTADA + f'<div class="indice"><div class="tit">Índice</div><ol>{items}</ol></div>'
+
+PORTADA = ('<div class="portada"><div class="curso">Biofísica · 2.º curso</div>'
+           '<div class="autor">Javier Falero Álvarez<br>Grado en Bioquímica · Universidad de Sevilla</div></div>')
 
 JS = open(__file__.replace('maquetar.py', 'paginar.js')).read()
 
@@ -75,7 +82,7 @@ def _final(s):
 
 def maquetar(s):
     if 'data-maquetar' in s:
-        s = re.sub(r'<div class="indice">.*?</ol></div>', lambda m: _indice(s), s, count=1, flags=re.S)
+        s = re.sub(r'(<div class="portada">.*?</div></div>)?<div class="indice">.*?</ol></div>', lambda m: _indice(s), s, count=1, flags=re.S)
         return _final(s)
     s = _quitar_caja(s)
     s = s.replace('</head>', CSS + '</head>', 1) if '</head>' in s else s.replace('<body>', CSS + '<body>', 1)

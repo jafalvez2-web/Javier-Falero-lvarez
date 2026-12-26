@@ -40,12 +40,16 @@
 </style>
 <style>.fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;margin:0 .12em;line-height:1.12}.fr>span{display:block;padding:0 .18em;white-space:nowrap}.fr>span:first-child{border-bottom:1.1px solid currentColor;padding-bottom:.05em}.fr>span:last-child{padding-top:.08em}sup .fr,sub .fr{font-size:88%;line-height:1.05}</style>
 <style data-maquetar>
-.indice{margin:10mm 0 18mm;padding:0;break-inside:avoid;font-weight:300}
-.indice .tit{font-size:8.5pt;font-weight:400;letter-spacing:3px;color:#a88a63;text-transform:uppercase;margin-bottom:5mm}
+.portada{margin:-4mm 0 0;padding:0 0 6mm;border-bottom:3px solid #c3a27a}
+.portada .curso{font-family:"Inter Display",sans-serif;font-weight:300;font-size:20pt;color:#222;letter-spacing:.5px;margin:0 0 8mm}
+.portada .autor{font-size:9pt;letter-spacing:1.5px;color:#a88a63;text-transform:uppercase;line-height:1.6}
+.indice{margin:9mm 0 0;padding:0;break-inside:avoid}
+.indice .tit{font-family:"Inter Display",sans-serif;font-size:17pt;font-weight:500;color:#a88a63;margin-bottom:4mm;padding-bottom:2mm;border-bottom:.6pt solid #d9c7ad}
 .indice ol{margin:0;padding:0;list-style:none}
-.indice li{display:flex;align-items:baseline;gap:5mm;padding:2.2mm 0;border-bottom:.4pt solid #e6dccd;font-size:11pt;color:#333;font-weight:300}
-.indice li:first-child{border-top:.4pt solid #e6dccd}
-.indice li i{font-style:normal;color:#b39673;font-size:10pt;min-width:5mm}
+.indice li{display:flex;align-items:baseline;gap:4mm;padding:1.6mm 0;font-size:11pt;color:#222}
+.indice li i{font-style:normal;color:#a88a63;font-weight:600;min-width:5mm}
+.indice li .lead{flex:1;border-bottom:1.2pt dotted #bbb;transform:translateY(-1mm)}
+.indice li .pg{font-weight:700;min-width:6mm;text-align:right}
 figure,table,.caja,.cero,.pend,.prob,.formula,img{break-inside:avoid}
 p,li{orphans:3;widows:3}
 body{margin:0!important;padding:0!important}
@@ -218,7 +222,7 @@ table.tb td{border-bottom:1px solid #e6dccb;padding:5px 6px}
 </style>
 <style>table.tb{border-collapse:collapse;margin:8px auto 14px;font-size:10pt}table.tb td,table.tb th{border:1px solid #d9cbb5;padding:4px 9px;text-align:center}table.tb th{background:#f6efe2;color:#7a5a2e}</style>
 <h1>TEMA 12 : CONDUCCIÓN DEL POTENCIAL DE ACCIÓN. TIPOS DE FIBRAS NERVIOSAS</h1>
-<hr class="regla"><div class="indice"><div class="tit">Contenido</div><ol><li><i>01</i>Lo que necesitas traer de temas anteriores</li><li><i>02</i>Dónde nace el potencial de acción: el cono axónico</li><li><i>03</i>Conducción en fibras amielínicas: circuitos locales</li><li><i>04</i>Fibras mielínicas y conducción saltatoria</li><li><i>05</i>De qué depende la velocidad de conducción</li><li><i>06</i>Consecuencias de la desmielinización</li><li><i>07</i>Tipos de fibras y potencial de acción compuesto</li><li><i>08</i>Ejercicios resueltos</li><li><i>09</i>Lo que hay que llevar sabido</li></ol></div>
+<hr class="regla"><div class="portada"><div class="curso">Biofísica · 2.º curso</div><div class="autor">Javier Falero Álvarez<br>Grado en Bioquímica · Universidad de Sevilla</div></div><div class="indice"><div class="tit">Índice</div><ol><li><i>1</i><span class="t">Lo que necesitas traer de temas anteriores</span><span class="lead"></span><span class="pg"></span></li><li><i>2</i><span class="t">Dónde nace el potencial de acción: el cono axónico</span><span class="lead"></span><span class="pg"></span></li><li><i>3</i><span class="t">Conducción en fibras amielínicas: circuitos locales</span><span class="lead"></span><span class="pg"></span></li><li><i>4</i><span class="t">Fibras mielínicas y conducción saltatoria</span><span class="lead"></span><span class="pg"></span></li><li><i>5</i><span class="t">De qué depende la velocidad de conducción</span><span class="lead"></span><span class="pg"></span></li><li><i>6</i><span class="t">Consecuencias de la desmielinización</span><span class="lead"></span><span class="pg"></span></li><li><i>7</i><span class="t">Tipos de fibras y potencial de acción compuesto</span><span class="lead"></span><span class="pg"></span></li><li><i>8</i><span class="t">Ejercicios resueltos</span><span class="lead"></span><span class="pg"></span></li><li><i>9</i><span class="t">Lo que hay que llevar sabido</span><span class="lead"></span><span class="pg"></span></li></ol></div>
 
 
 
@@ -578,12 +582,14 @@ table.tb td{border-bottom:1px solid #e6dccb;padding:5px 6px}
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run); else run();
 })();
 </script>
-<script data-paginar>/* Paginador de los apuntes: reparte el contenido en páginas A4 llenas, sin partir nada.
-   - Ningún párrafo, fórmula, recuadro, tabla ni dibujo se parte entre dos páginas.
-   - Los títulos nunca se quedan solos al final de una página (van con lo que sigue).
-   - Si un dibujo o recuadro no cabe en el hueco que queda, ese hueco se rellena con el texto
-     que viene detrás, y el dibujo pasa arriba de la página siguiente (como en los libros).
-     Si casi cabe, se reduce un poco para que entre.
+<script data-paginar>/* Paginador de los apuntes (A4). Reglas:
+   1. Todo va en su orden: nunca se adelanta texto por delante de un dibujo.
+   2. Nada se parte: ni párrafo, ni fórmula, ni recuadro, ni dibujo.
+   3. Cada punto (h2) empieza en página nueva; la primera página es solo título + índice.
+   4. Cada apartado (h3) va pegado a su texto de entrada y a su primer dibujo: si no cabe
+      entero en lo que queda de página, pasa entero a la siguiente.
+   5. El hueco que queda al final de una página se rellena agrandando los dibujos de esa
+      página; si aún sobra un poco, se reparte el aire entre los bloques.
    Se ejecuta al cargar, antes de imprimir. */
 (function () {
   function run() {
@@ -595,7 +601,6 @@ table.tb td{border-bottom:1px solid #e6dccb;padding:5px 6px}
     var H = probe.getBoundingClientRect().height;
     body.removeChild(probe);
 
-    // deshacer agrupaciones previas
     Array.prototype.slice.call(body.querySelectorAll('div.bloque')).forEach(function (b) {
       while (b.firstChild) b.parentNode.insertBefore(b.firstChild, b);
       b.parentNode.removeChild(b);
@@ -607,98 +612,193 @@ table.tb td{border-bottom:1px solid #e6dccb;padding:5px 6px}
     var scripts = Array.prototype.slice.call(body.children);
 
     function isHead(u) { return /^H[1-4]$/.test(u.tagName); }
+    function isFig(u) { return u.tagName === 'FIGURE'; }
     function isFloat(u) {
-      return u.tagName === 'FIGURE' || u.tagName === 'TABLE' ||
-        /\b(caja|pend|cero|prob|indice)\b/.test(u.className);
+      return isFig(u) || u.tagName === 'TABLE' || /\b(caja|pend|cero|prob|indice)\b/.test(u.className);
     }
-    function isText(u) { return /^(P|UL|OL)$/.test(u.tagName) || /\bformula\b/.test(u.className); }
 
-    var page;
-    function newPage() {
+    // ---- bloques ----
+    var blocks = [], i = 0;
+    while (i < units.length) {
+      var u = units[i];
+      if (u.tagName === 'H2' || u.tagName === 'H1') {
+        blocks.push({ items: [u], h2: u.tagName === 'H2' }); i++;
+        continue;
+      }
+      if (isHead(u)) {
+        // h3 + texto de entrada + primer dibujo (como mucho 4 piezas)
+        var g = [u], k = i + 1;
+        while (k < units.length && g.length < 5 && !isHead(units[k])) {
+          g.push(units[k]); k++;
+          if (isFloat(units[k - 1])) break;
+        }
+        if (!isFloat(g[g.length - 1])) g = g.slice(0, 2);   // sin dibujo cerca: título + 1 párrafo
+        blocks.push({ items: g, sub: true, alt: [u, units[i + 1]].filter(Boolean) });
+        i += g.length; continue;
+      }
+      blocks.push({ items: [u] }); i++;
+    }
+    // un h2 siempre va con el bloque que le sigue
+    for (var b = blocks.length - 2; b >= 0; b--) {
+      if (blocks[b].h2) {
+        var nx = blocks[b + 1];
+        blocks[b] = { items: blocks[b].items.concat(nx.items), h2: true, alt: blocks[b].items.concat(nx.alt || nx.items.slice(0, 1)) };
+        blocks.splice(b + 1, 1);
+      }
+    }
+
+    // ---- paginado ----
+    var page, pages = [];
+    function newPage(finSeccion) {
+      if (page) page._fin = !!finSeccion;
       page = document.createElement('div');
       page.className = 'pagina';
       page.style.cssText = 'height:' + H + 'px;overflow:hidden;break-after:page;page-break-after:always;display:flow-root';
       body.insertBefore(page, scripts[0] || null);
+      page._bloques = [];
+      pages.push(page);
     }
     function fits() { return page.scrollHeight <= H + 0.5; }
     function put(list) {
-      list.forEach(function (u) { page.appendChild(u); });
+      list.forEach(function (x) { page.appendChild(x); });
       if (fits()) return true;
-      list.forEach(function (u) { page.removeChild(u); });
+      list.forEach(function (x) { page.removeChild(x); });
       return false;
     }
     function empty() { return page.children.length === 0; }
-    function shrink(u, min) {   // reduce un dibujo hasta que quepa (no menos de min)
-      var el = u.querySelector('svg, img');
-      if (!el) return false;
-      page.appendChild(u);
-      var w0 = el.getBoundingClientRect().width;
+    function escala(fig, f) {
+      fig.querySelectorAll('svg, img').forEach(function (el) {
+        if (el._w0 === undefined) el._w0 = el.getBoundingClientRect().width;
+        el.style.width = (el._w0 * f) + 'px'; el.style.maxWidth = 'none'; el.style.maxHeight = 'none'; el.style.height = 'auto';
+      });
+    }
+    function reducirHasta(list, min) {   // reduce los dibujos del bloque hasta que quepa
+      var figs = list.filter(isFig);
+      if (!figs.length) return false;
+      list.forEach(function (x) { page.appendChild(x); });
       for (var f = 0.95; f >= min - 1e-6; f -= 0.05) {
-        el.style.maxWidth = (w0 * f) + 'px'; el.style.width = (w0 * f) + 'px';
+        figs.forEach(function (x) { escala(x, f); });
         if (fits()) return true;
       }
-      el.style.maxWidth = ''; el.style.width = '';
-      page.removeChild(u);
+      figs.forEach(function (x) { escala(x, 1); });
+      list.forEach(function (x) { page.removeChild(x); });
       return false;
     }
-    function forcePut(u) {      // en página vacía: si aun así no cabe, se reduce lo necesario
-      page.appendChild(u);
-      if (fits()) return;
-      page.removeChild(u);
-      if (!shrink(u, 0.4)) page.appendChild(u);
+    function colocar(list) {
+      if (put(list) || reducirHasta(list, 0.85)) { page._bloques.push(list); return true; }
+      return false;
     }
 
     newPage();
-    var i = 0;
-    while (i < units.length) {
-      var u = units[i];
-      if (isHead(u)) {
-        // cada punto (h2) empieza en página nueva; el índice queda solo en la primera
-        if (u.tagName === 'H2' && !empty()) newPage();
-        // el título va con lo siguiente (y si lo siguiente es otro título, con el siguiente también)
-        var g = [u], k = i + 1;
-        while (k < units.length && isHead(units[k])) { g.push(units[k]); k++; }
-        if (k < units.length) g.push(units[k]);
-        var next = units[k];
-        if (put(g)) { i = k + 1; continue; }
-        // ¿cabe el título con el dibujo un poco reducido?
-        if (next && isFloat(next) && put(g.slice(0, -1))) {
-          if (shrink(next, 0.8)) { i = k + 1; continue; }
-          // si no: título + el texto que va detrás del dibujo, y el dibujo arriba de la página siguiente
-          var jj = k + 1, puestos = [];
-          while (jj < units.length && isText(units[jj]) && put([units[jj]])) { puestos.push(units[jj]); jj++; }
-          if (puestos.length) {
-            newPage(); forcePut(next);
-            units.splice(i, jj - i);
-            continue;
-          }
-          g.slice(0, -1).forEach(function (x) { page.removeChild(x); });
-        }
-        if (!empty()) newPage();
-        g.forEach(function (x) { page.appendChild(x); });
-        if (!fits()) { page.removeChild(g[g.length - 1]); forcePut(g[g.length - 1]); }
-        i = k + 1; continue;
+    blocks.forEach(function (bl) {
+      if (bl.h2 && !empty()) newPage(true);
+      if (colocar(bl.items)) return;
+      if (!empty()) {
+        newPage(false);
+        if (colocar(bl.items)) return;
       }
-      if (put([u])) { i++; continue; }
-      if (isFloat(u)) {
-        if (u.tagName === 'FIGURE' && shrink(u, 0.82)) { i++; continue; }
-        // rellenar el hueco con el texto que sigue, y el dibujo a la página siguiente
-        var j = i + 1;
-        while (j < units.length && isText(units[j]) && put([units[j]])) j++;
-        newPage();
-        forcePut(u);
-        units.splice(i, j - i);          // quita u y los textos ya colocados
-        units.splice(i, 0);              // (nada más que mover)
-        continue;
+      // no cabe ni en una página entera: se separa en piezas
+      var piezas = bl.items.slice();
+      while (piezas.length) {
+        var x = piezas.shift();
+        if (colocar([x])) continue;
+        if (!empty()) { newPage(false); if (colocar([x])) continue; }
+        if (!reducirHasta([x], 0.4)) { page.appendChild(x); page._bloques.push([x]); }
       }
-      // texto que no cabe: a la página siguiente
-      if (!empty()) newPage();
-      forcePut(u);
-      i++;
+    });
+    page._fin = true;
+
+    // ---- final de punto con muy poco: se intenta meter en la página anterior reduciendo sus dibujos ----
+    for (var q = 1; q < pages.length; q++) {
+      var pg = pages[q], prev = pages[q - 1];
+      if (!pg._fin || prev._fin || !pg.children.length) continue;
+      var ult = pg.lastElementChild; if (ult.getBoundingClientRect().bottom - pg.getBoundingClientRect().top > H * 0.35) continue;
+      var hijos = Array.prototype.slice.call(pg.children);
+      page = prev;
+      hijos.forEach(function (x) { prev.appendChild(x); });
+      var figsP = Array.prototype.filter.call(prev.children, isFig), ok = fits();
+      for (var f3 = 0.97; !ok && f3 >= 0.6 && figsP.length; f3 -= 0.03) {
+        figsP.forEach(function (fg) { escala(fg, f3); });
+        ok = fits();
+      }
+      if (ok) {
+        prev._bloques = prev._bloques.concat(pg._bloques); prev._fin = true;
+        pg.parentNode.removeChild(pg); pages.splice(q, 1); q--;
+      } else {
+        figsP.forEach(function (fg) { escala(fg, 1); });
+        hijos.forEach(function (x) { pg.appendChild(x); });
+      }
     }
-    // la última página sin salto ni altura fija
-    page.style.breakAfter = 'auto'; page.style.pageBreakAfter = 'auto'; page.style.height = 'auto';
-    Array.prototype.slice.call(body.querySelectorAll('.pagina')).forEach(function (p) {
+
+    // ---- rellenar huecos ----
+    pages.forEach(function (p) {
+      page = p;
+      if (!p.children.length) return;
+      var figs = Array.prototype.filter.call(p.children, isFig);
+      var inner = p.clientWidth;
+      // límite de cada figura: que su contenido no pase del ancho de la página
+      var fmax = 1.8;
+      figs.forEach(function (fg) {
+        var els = fg.querySelectorAll('svg, img');
+        if (!els.length) return;
+        var l = 1e9, r = -1e9;
+        els.forEach(function (el) { var bb = el.getBoundingClientRect(); l = Math.min(l, bb.left); r = Math.max(r, bb.right); });
+        var cs = getComputedStyle(fg);
+        var disp = inner - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight) - parseFloat(cs.borderLeftWidth) * 2 - 4;
+        fmax = Math.min(fmax, disp / Math.max(1, r - l));
+      });
+      if (figs.length && fmax > 1.02) {
+        var lo = 1, hi = fmax;
+        for (var n = 0; n < 12; n++) {
+          var mid = (lo + hi) / 2;
+          figs.forEach(function (fg) { escala(fg, mid * (fg._f || 1)); });
+          if (fits()) lo = mid; else hi = mid;
+        }
+        figs.forEach(function (fg) { escala(fg, lo * (fg._f || 1)); });
+      }
+      // seguridad: si por lo que sea se pasa, se reducen los dibujos de la página hasta que quepa
+      if (!fits()) {
+        var todas = Array.prototype.filter.call(p.children, isFig);
+        var f2 = 1;
+        while (!fits() && f2 > 0.5 && todas.length) {
+          f2 -= 0.03;
+          todas.forEach(function (fg) {
+            fg.querySelectorAll('svg, img').forEach(function (el) {
+              var w = el.getBoundingClientRect().width;
+              if (el._wb === undefined) el._wb = w;
+              el.style.width = (el._wb * f2) + 'px'; el.style.maxWidth = 'none'; el.style.maxHeight = 'none'; el.style.height = 'auto';
+            });
+          });
+        }
+      }
+      // aire repartido entre bloques (solo en páginas que siguen dentro del mismo punto)
+      if (p._fin) return;
+      var bls = p._bloques;
+      if (bls.length < 2) return;
+      var esp = [];
+      for (var k = 1; k < bls.length; k++) {
+        var sp = document.createElement('div');
+        sp.style.height = '0px';
+        p.insertBefore(sp, bls[k][0]);
+        esp.push(sp);
+      }
+      var lo2 = 0, hi2 = Math.min(H * 0.035, H * 0.15 / esp.length);
+      for (var m = 0; m < 12; m++) {
+        var md = (lo2 + hi2) / 2;
+        esp.forEach(function (s) { s.style.height = md + 'px'; });
+        if (fits()) lo2 = md; else hi2 = md;
+      }
+      esp.forEach(function (s) { s.style.height = lo2 + 'px'; });
+    });
+
+    // números de página en el índice
+    var h2s = [];
+    pages.forEach(function (p, n) { p.querySelectorAll('h2').forEach(function () { h2s.push(n + 1); }); });
+    document.querySelectorAll('.indice li .pg').forEach(function (el, n) { if (h2s[n]) el.textContent = h2s[n]; });
+
+    var last = pages[pages.length - 1];
+    last.style.breakAfter = 'auto'; last.style.pageBreakAfter = 'auto'; last.style.height = 'auto';
+    pages.forEach(function (p) {
       p.style.overflow = 'visible';
       if (!p.children.length) p.parentNode.removeChild(p);
     });
