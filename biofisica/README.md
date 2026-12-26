@@ -28,6 +28,8 @@ Profesor: Rafael J. Montoro. Dpto. de Fisiología Médica y Biofísica.
 
 Convocatoria oficial: 50 % tipo test (4 opciones, una correcta, cada fallo resta 1/3) y 50 % PRAC (redacción corta en espacio limitado) y/o problemas. Las preguntas **NO van en los PDF**. Se hacen en el chat, de forma interactiva y poco a poco: un apartado cada vez, primero el tipo test (Javier contesta y se corrige) y luego una pregunta de desarrollo, que Javier contesta por voz (dictado) para corregírsela. Desde el tema 10, los apuntes se hacen «desde cero», muy gráficos y con ejercicios resueltos.
 
+**Primer parcial (Javier lo suspendió; va a la convocatoria entera).** Las 3 preguntas de desarrollo fueron: (1) dibujar el circuito equivalente de la célula (tema 2, último apartado); (2) nombrar 5 cotransportadores: son literalmente los de la diapositiva 19 del tema 5 (SGLT1, Na⁺/aminoácido, Na⁺/neurotransmisor, Na⁺/HCO₃⁻, NCC), añadidos a los apuntes del tema 5 en dic. 2026; (3) un problema. Lección: el profesor pregunta listas y esquemas que salen **tal cual en una diapositiva**, aunque en clase pasara rápido por ella. Los apuntes deben recoger todo lo que aparece en las diapositivas (cada nombre, estequiometría y esquema), no solo lo que se explicó con detalle.
+
 ## Estilo del profesor (para explicar como él)
 
 - Pregunta mucho a la clase y pide reformular «con tus palabras» / «¿otra forma de decirlo?».
