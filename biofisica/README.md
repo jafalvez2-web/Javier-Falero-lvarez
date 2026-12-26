@@ -40,6 +40,14 @@ Convocatoria oficial: 50 % tipo test (4 opciones, una correcta, cada fallo resta
 - **Apuntes**: que se lean como sus clases (tono hablado: «fijaos», «¿vale?», «de forma que…», preguntas que se responden, ejemplos con números) y que **expliquen cada gráfica/figura** (qué hay en los ejes, qué curva es cada una, en qué fijarse y qué demuestra).
 - Dijo explícitamente que **en el examen hay que dibujar bien los pulsos de voltaje y las familias de corrientes** (curvas I/V, conductancias).
 
+## Segunda parte de la asignatura (desde el tema 14): petición de Javier, dic. 2026
+
+Javier irá pasando los temas uno a uno. Para cada tema, lo mismo que en los temas 10–13 («desde cero», con sus transcripciones, marcando lo que no dijo el profesor), y además:
+- **Ninguna gráfica sin explicar**: cada gráfica de las diapositivas se explica entera (qué hay en cada eje, qué significa cada curva o tramo, por qué tiene esa forma y qué se pregunta de ella).
+- **Dibujos en 3D y lo más realistas posible**: volumen, luz, sombras y perspectiva (proteínas, membranas, células, sinapsis, músculo…), no esquemas planos.
+- **Todos los procesos MUY gráficos**: cada proceso contado paso a paso con una secuencia de dibujos (viñetas numeradas), no solo con texto.
+- Se mantienen las reglas fijas: fracciones en vertical, nombres completos (tipo + nombre concreto), apuntar a todo lo que salga en las diapositivas, y pasar el PDF por `aligerar_pdf.py`.
+
 ## Modelo de apuntes de Javier (copiar exacto)
 
 Sacado de sus apuntes de los Temas 4–8 (PDF). Los apuntes nuevos siguen este modelo (sustituye al formato de los apuntes v1/v2 del Tema 12):
