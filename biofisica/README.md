@@ -9,7 +9,7 @@ Profesor: Rafael J. Montoro. Dpto. de Fisiología Médica y Biofísica.
 | `temas/Tema_10_propiedades_pasivas_membrana.pdf` | Tema 10: modelo eléctrico de la membrana, propiedades pasivas (circuito RC, τ, λ, sumación) |
 | `temas/Tema_11_potencial_de_accion.pdf` | Tema 11: potencial de acción (fases, bases iónicas, voltage/patch clamp, separación de corrientes, curvas I/V, umbral, todo o nada, período refractario) |
 | `temas/Tema_12_conduccion_potencial_accion.pdf` | Tema 12: conducción del potencial de acción (cono axónico, circuitos locales, mielina, nodos de Ranvier, tipos de fibras, potencial de acción compuesto). Sin transcripción todavía |
-| `apuntes/tema10/` | Apuntes del Tema 10 en PDF (`Tema10_Propiedades_pasivas_apuntes.pdf`): electricidad desde cero, analogías, ejercicios resueltos. Solo el final tiene transcripción (clase01); el principio va «como lo explicaría el profesor» y marcado |
+| `apuntes/tema10/` | Apuntes del Tema 10 en PDF (`Tema10_Propiedades_pasivas_apuntes.pdf`), **versión 3D (dic. 2026)**: membrana con fosfolípidos, canal de K⁺ por dentro, viñetas del pulso RC y de la sumación temporal/espacial, gráficas calculadas y cada gráfica explicada con su porqué. Se genera con `gen_tema10.py` + `figs_t10.py` (usan `herramientas/dibujos3d.py` y `herramientas/graficas.py`) |
 | `apuntes/tema12/` | Apuntes del Tema 12 en PDF (`Tema12_Conduccion_potencial_accion_apuntes.pdf`), rehechos desde cero con las clases 04 (final), 05 y 06 (principio): simulaciones de cable Hodgkin-Huxley con y sin mielina, ejercicios resueltos. Generados desde `tema12_apuntes.html` |
 | `apuntes/tema11/` | Apuntes del Tema 11 en PDF (`Tema11_Potencial_de_accion_apuntes.pdf`), rehechos desde cero: curvas simuladas con Hodgkin-Huxley, ejercicios resueltos. Generados desde `tema11_apuntes.html` |
 | `transcripciones/clase03_…` | Última clase del Tema 11: repaso I/V y compuerta, umbral, respuesta regenerativa, todo o nada, período refractario, propagación sin decremento (deja pregunta pendiente para la clase siguiente) |
@@ -46,6 +46,9 @@ Javier irá pasando los temas uno a uno. Para cada tema, lo mismo que en los tem
 - **Ninguna gráfica sin explicar**: cada gráfica de las diapositivas se explica entera (qué hay en cada eje, qué significa cada curva o tramo, por qué tiene esa forma y qué se pregunta de ella).
 - **Dibujos en 3D y lo más realistas posible**: volumen, luz, sombras y perspectiva (proteínas, membranas, células, sinapsis, músculo…), no esquemas planos.
 - **Todos los procesos MUY gráficos**: cada proceso contado paso a paso con una secuencia de dibujos (viñetas numeradas), no solo con texto.
+- **Lo complejo, todavía más gráfico** (Javier, dic. 2026): las sumaciones y cualquier parte difícil se cuentan en viñetas paso a paso (por ejemplo, la sinapsis en 3D liberando neurotransmisor y cada PPSE montándose sobre el anterior con los números del profesor).
+- **Moléculas exactas y realistas** y entender el porqué de cada gráfica, no solo qué contiene.
+- Herramientas: `herramientas/dibujos3d.py` (membranas, canales, iones hidratados, neuronas, electrodos) y `herramientas/graficas.py` (gráficas calculadas, fracciones verticales en SVG). Ejemplo completo: `apuntes/tema10/gen_tema10.py`.
 - Se mantienen las reglas fijas: fracciones en vertical, nombres completos (tipo + nombre concreto), apuntar a todo lo que salga en las diapositivas, y pasar el PDF por `aligerar_pdf.py`.
 
 ## Modelo de apuntes de Javier (copiar exacto)
