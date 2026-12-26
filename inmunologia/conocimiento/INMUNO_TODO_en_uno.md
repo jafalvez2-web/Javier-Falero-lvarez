@@ -323,10 +323,13 @@ otra cosa. Al final ofrece guardar la explicación completa como archivo
      se escribe directamente encima o al lado, con una línea fina que la señala.
 35. **Apuntes para subir a Wuolah, maquetación cuadriculada** (petición 2026-12-26). En los tres PDF de
      cada tema: **nada de "sin transcripción"** ni notas sobre de dónde sale el material, ni ⚠️, ni "tus
-     apuntes"; **índice de contenidos con páginas al principio** (lo pone `build.py` solo, en dos pasadas);
-     cada apartado H1 empieza en página nueva en apuntes y preguntas (en el resumen, `CFG: sin_saltos,
-     indice_h1` para que no quede medio vacío); los párrafos no se parten entre páginas y cada figura va
-     entera con su pie (alto máximo 10,5 cm). Nada cortado a mitad de página: todo encajado.
+     apuntes". **Índice corto** al principio (solo los apartados 1, 2, 3… con su página, sin subapartados)
+     y un espacio claro antes del primer apartado. **Cuadriculado = páginas llenas y ordenadas**: NO
+     poner cada apartado en página nueva (dejaba medias páginas en blanco y "queda fatal"); el texto
+     sigue seguido, pero **ningún subapartado se parte** si cabe entero en una página (se pasa a la
+     siguiente solo si el hueco que deja es pequeño), ningún dibujo se separa de su pie y, si un dibujo
+     no cabe al final de la página, sube el texto que sigue a rellenar el hueco. Todo esto lo hace
+     `build.py` solo (varias pasadas: tarda ~1 min por PDF).
      **Estilo de los dibujos de EMM** (visto en sus apuntes T1 Proteínas y T2 Control de calidad):
      dibujos propios hechos con código, no capturas; la escena real dibujada (bolitas del gel, placa
      con cristales, aguja con gotas…) y no solo cajas; **pasos numerados ①②③ con cajitas de texto

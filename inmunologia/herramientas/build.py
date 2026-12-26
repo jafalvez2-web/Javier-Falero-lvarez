@@ -38,7 +38,7 @@ from docx.oxml import OxmlElement
 PLANTILLA = Path(__file__).resolve().parent.parent / "plantilla" / "INMUNO T1.docx"
 ROJO = RGBColor(0xE0, 0x10, 0x10)
 GRIS = RGBColor(0x66, 0x66, 0x66)
-ALTO_MAX_FIG_CM = 10.5
+ALTO_MAX_FIG_CM = 8.5
 
 
 def _limpio(texto):
@@ -47,10 +47,15 @@ def _limpio(texto):
 
 
 def entero(p):
-    """El párrafo no se parte entre dos páginas."""
-    p.paragraph_format.keep_together = True
+    """Control de viudas y huérfanas (no quedan líneas sueltas)."""
     p.paragraph_format.widow_control = True
     return p
+
+
+def entera(p):
+    """Este párrafo (figura, pie) no se parte entre dos páginas."""
+    p.paragraph_format.keep_together = True
+    return entero(p)
 
 
 def indice(doc, entradas, paginas):
@@ -61,16 +66,22 @@ def indice(doc, entradas, paginas):
     for nivel, texto in entradas:
         q = doc.add_paragraph(style="normal")
         pf = q.paragraph_format
-        pf.space_before = Pt(4 if nivel == 1 else 0)
+        pf.space_before = Pt(3)
         pf.space_after = Pt(0)
         pf.line_spacing = 1.0
         pf.left_indent = Cm(0 if nivel == 1 else 0.7)
         pf.tab_stops.add_tab_stop(Cm(16), WD_TAB_ALIGNMENT.RIGHT, WD_TAB_LEADER.DOTS)
-        corto = texto if len(texto) <= 88 else texto[:85].rsplit(" ", 1)[0] + "…"
-        runs(q, ("**" + corto + "**") if nivel == 1 else corto, size=10.5 if nivel == 1 else 10)
+        corto = texto.split(":")[0].split(" (")[0]
+        tam = 10.5
+        runs(q, ("**" + corto + "**") if nivel == 1 else corto, size=tam + 0.5 if nivel == 1 else tam)
         r = q.add_run("\t" + str(paginas.get(texto, "")))
-        r.font.size = Pt(10)
-    doc.add_page_break()
+        r.font.size = Pt(tam)
+    sep = doc.add_paragraph(style="normal")
+    sep.paragraph_format.space_after = Pt(30)
+    pPr = sep._p.get_or_add_pPr()
+    bdr = OxmlElement("w:pBdr"); b = OxmlElement("w:bottom")
+    b.set(qn("w:val"), "single"); b.set(qn("w:sz"), "6"); b.set(qn("w:color"), "9AA6C8")
+    bdr.append(b); pPr.append(bdr)
 
 
 def runs(par, texto, color=None, italic=False, size=None):
@@ -128,7 +139,12 @@ def _fondo(celda, color):
     tcPr.append(sh)
 
 
-def construir(fuente, salida, paginas=None):
+def construir(fuente, salida, paginas=None, mover=None, escala=None, saltos=None):
+    saltos = saltos or set()
+    mover = mover or {}
+    escala = escala or {}
+    n_img = -1
+    pendientes = []  # [contador, linea]
     doc = docx.Document(str(PLANTILLA))
     lineas_fuente = Path(fuente).read_text(encoding="utf-8").splitlines()
     cfg = set()
@@ -138,7 +154,7 @@ def construir(fuente, salida, paginas=None):
     entradas = []
     for l in lineas_fuente:
         m_, _, t_ = l.partition(":")
-        if m_ in ("H1", "H2") and not l.startswith("#") and not (m_ == "H2" and "indice_h1" in cfg):
+        if m_ in ("H1", "H2") and not l.startswith("#") and m_ == "H1":
             entradas.append((1 if m_ == "H1" else 2, _limpio(t_)))
     con_indice = len(entradas) > 3
     indice_puesto = False
@@ -149,11 +165,32 @@ def construir(fuente, salida, paginas=None):
             body.remove(el)
     tabla = None
     cabecera = ("Columna A", "Columna B")
-    for linea in lineas_fuente:
+    cola = list(lineas_fuente)
+    while cola or pendientes:
+        if not cola:
+            cola = [l for _, l in pendientes]
+            pendientes = []
+        linea = cola.pop(0)
         if not linea.strip() or linea.startswith("#"):
             continue
         marca, _, texto = linea.partition(":")
         texto = texto.strip()
+        if marca == "IMG" and not linea.startswith("IMG!"):
+            n_img += 1
+            if mover.get(n_img, 0) > 0:
+                pendientes.append([mover[n_img], f"IMG!{n_img}" + linea[3:]])
+                continue
+        k_img = n_img
+        if marca.startswith("IMG!"):
+            k_img = int(marca[4:])
+            marca = "IMG"
+        if marca == "IMG":
+            factor_img = escala.get(k_img, 1.0)
+        if pendientes and marca in ("H1", "H2", "PB", "T"):
+            cola[:0] = [linea]
+            cola[:0] = [l for _, l in pendientes]
+            pendientes = []
+            continue
         if marca == "H1" and con_indice and not indice_puesto:
             if tabla is not None:
                 doc.add_paragraph(style="normal"); tabla = None
@@ -197,12 +234,14 @@ def construir(fuente, salida, paginas=None):
         elif marca == "H1":
             p = doc.add_paragraph(style="Heading 1")
             p.paragraph_format.keep_with_next = True
-            if not primer_h1 and "sin_saltos" not in cfg:
+            if (not primer_h1 and "saltos_h1" in cfg) or _limpio(texto) in saltos:
                 p.paragraph_format.page_break_before = True
             primer_h1 = False
             con_imp(p, texto)
         elif marca == "H2":
             p = doc.add_paragraph(style="Heading 2"); p.paragraph_format.keep_with_next = True
+            if _limpio(texto) in saltos:
+                p.paragraph_format.page_break_before = True
             con_imp(p, texto)
             for r in p.runs:
                 if r.text != " IMP":
@@ -227,21 +266,59 @@ def construir(fuente, salida, paginas=None):
             ancho = float(partes[2]) if len(partes) > 2 and partes[2] else 15
             with _PILImage.open(partes[0]) as im_:
                 rel = im_.height / im_.width
-            ancho = min(ancho, ALTO_MAX_FIG_CM / rel)
-            p = entero(doc.add_paragraph(style="normal"))
+            ancho = min(ancho, ALTO_MAX_FIG_CM / rel) * factor_img
+            p = entera(doc.add_paragraph(style="normal"))
             p.alignment = WD_ALIGN_PARAGRAPH.CENTER
             p.paragraph_format.space_before = Pt(6)
             p.add_run().add_picture(partes[0], width=Cm(ancho))
             if len(partes) > 1 and partes[1]:
                 p.paragraph_format.keep_with_next = True
-                c = entero(doc.add_paragraph(style="normal"))
+                c = entera(doc.add_paragraph(style="normal"))
                 c.alignment = WD_ALIGN_PARAGRAPH.CENTER
                 runs(c, partes[1], color=GRIS, italic=True, size=9)
         elif marca == "PB":
             doc.add_page_break()
         else:
             raise SystemExit(f"Marca desconocida: {linea[:60]}")
+        if pendientes and marca in ("P", "B", "B2"):
+            for pd in pendientes:
+                pd[0] -= 1
+            listos = [l for c_, l in pendientes if c_ <= 0]
+            pendientes = [pd for pd in pendientes if pd[0] > 0]
+            cola[:0] = listos
     doc.save(salida)
+
+
+def _bloques_enteros(doc):
+    """Cada subapartado (desde su título H2 hasta el siguiente título) va entero en la misma página:
+    todos sus párrafos quedan pegados al siguiente, salvo el último. Si un subapartado es más largo que
+    una página, LibreOffice lo parte igualmente."""
+    body = doc.element.body
+    bloque = []
+
+    def cerrar():
+        pars = [e for e in bloque if e.tag == qn("w:p")]
+        for e in pars[:-1]:
+            pPr = e.get_or_add_pPr()
+            if pPr.find(qn("w:keepNext")) is None:
+                pPr.insert(0, OxmlElement("w:keepNext"))
+        bloque.clear()
+
+    for el in list(body):
+        estilo = None
+        if el.tag == qn("w:p") and el.pPr is not None and el.pPr.pStyle is not None:
+            estilo = el.pPr.pStyle.val
+        es_tit = estilo is not None and any(k in estilo.lower().replace(" ", "") for k in ("heading1", "heading2", "título1", "título2", "titulo1", "titulo2"))
+        if es_tit and "1" in estilo:
+            cerrar()
+            continue  # el H1 ya lleva keep_with_next
+        if es_tit:
+            cerrar()
+        if el.tag == qn("w:tbl"):
+            cerrar()
+            continue
+        bloque.append(el)
+    cerrar()
 
 
 def a_pdf(salida):
@@ -257,26 +334,105 @@ def paginas_de(pdf, fuente):
     entradas = []
     for l in Path(fuente).read_text(encoding="utf-8").splitlines():
         m_, _, t_ = l.partition(":")
-        if m_ in ("H1", "H2") and not l.startswith("#"):
+        if m_ == "H1" and not l.startswith("#"):
             entradas.append(_limpio(t_))
     doc = fitz.open(str(pdf))
     textos = [" ".join(pg.get_text().split()) for pg in doc]
-    fin_indice = -1
-    for i, t in enumerate(textos):
-        if "ÍNDICE" in t:
-            fin_indice = i
-            while fin_indice + 1 < len(textos) and "........" in textos[fin_indice + 1]:
-                fin_indice += 1
-            break
-    out, desde = {}, fin_indice + 1
+    out, desde = {}, 0
     for e in entradas:
         clave = " ".join(e.split())[:40]
         for i in range(desde, len(textos)):
-            if clave in textos[i]:
+            t = textos[i]
+            if "ÍNDICE" in t:  # salta las líneas del índice (las que llevan puntos guía)
+                t = re.sub(r"[^.]*\.{6,}\s*\d*", " ", t)
+            if clave in t:
                 out[e] = i + 1
                 desde = i
                 break
     return out
+
+
+def huecos(pdf):
+    """Páginas que acaban con un hueco grande porque la figura siguiente no cabía.
+    Devuelve los índices (orden en el PDF) de esas figuras."""
+    import pymupdf
+    doc = pymupdf.open(str(pdf))
+    culpables, n = [], 0
+    info = []
+    for pg in doc:
+        h = pg.rect.height
+        bl = [b for b in pg.get_text("dict")["blocks"] if h * 0.07 < b["bbox"][1] < h * 0.9]
+        imgs = sorted([b for b in bl if b["type"] == 1], key=lambda b: b["bbox"][1])
+        info.append((h, bl, imgs, n))
+        n += len(imgs)
+    for i in range(len(info) - 1):
+        h, bl, _, _ = info[i]
+        h2, bl2, imgs2, n2 = info[i + 1]
+        if not bl or not bl2:
+            continue
+        fondo = max(b["bbox"][3] for b in bl)
+        primero = min(bl2, key=lambda b: b["bbox"][1])
+        if (h * 0.88 - fondo) > h * 0.12 and primero["type"] == 1:
+            culpables.append(n2)
+    return culpables
+
+
+def cortes(pdf, fuente, saltos):
+    """Busca el primer subapartado que queda partido entre dos páginas y que cabría entero en una.
+    Si moverlo a la página siguiente deja como mucho un tercio de página en blanco, devuelve el título
+    ante el que hay que poner el salto (el H1 si el subapartado es el primero de su apartado)."""
+    import pymupdf
+    tit = []
+    previo = None
+    for l in Path(fuente).read_text(encoding="utf-8").splitlines():
+        m_, _, t_ = l.partition(":")
+        if m_ in ("H1", "H2") and not l.startswith("#"):
+            tit.append((m_, _limpio(t_), previo))
+            previo = m_
+    doc = pymupdf.open(str(pdf))
+    h = doc[0].rect.height
+    arriba, abajo = h * 0.085, h * 0.885
+    cuerpo = abajo - arriba
+    pos, pg0 = [], 0
+    for m_, t_, pr in tit:
+        clave = " ".join(t_.split())[:28]
+        hallado = None
+        for i in range(pg0, len(doc)):
+            for r in doc[i].search_for(clave):
+                txt = " ".join(doc[i].get_text(clip=pymupdf.Rect(0, r.y0 - 2, doc[i].rect.width, r.y1 + 2)).split())
+                if "...." in txt:
+                    continue
+                if i > pg0 or not pos or r.y0 > pos[-1][3] - 1:
+                    hallado = (i, r.y0)
+                    break
+            if hallado:
+                break
+        if not hallado:
+            pos.append((m_, t_, pr, pos[-1][3] if pos else 0, pos[-1][4] if pos else 0)); continue
+        pos.append((m_, t_, pr, hallado[0], hallado[1]))
+        pg0 = hallado[0]
+    pos = [(m_, t_, pr, p_, y_) for (m_, t_, pr, p_, y_) in pos]
+    # fin del documento
+    ult = len(doc) - 1
+    fin_y = max([b["bbox"][3] for b in doc[ult].get_text("dict")["blocks"] if b["bbox"][3] < abajo] or [arriba])
+    for k, (m_, t_, pr, p_, y_) in enumerate(pos):
+        if m_ != "H2" or t_ in saltos:
+            continue
+        p2, y2 = (pos[k + 1][3], pos[k + 1][4]) if k + 1 < len(pos) else (ult, fin_y)
+        if p2 <= p_ or (p2 == p_ + 1 and y2 - arriba < h * 0.03):
+            continue
+        if p2 > p_ + 1:
+            continue  # más largo que una página: se parte igual
+        alto = (abajo - y_) + (y2 - arriba)
+        hueco = y_ - arriba
+        if alto <= cuerpo * 0.97 and (abajo - y_) <= cuerpo * 0.36:
+            # si justo antes está su H1 en la misma página, el salto va antes del H1
+            if k > 0 and pos[k - 1][0] == "H1" and pos[k - 1][3] == p_:
+                if k - 1 == 0:
+                    continue  # el primer apartado se queda debajo del índice
+                return pos[k - 1][1]
+            return t_
+    return None
 
 
 if __name__ == "__main__":
@@ -285,6 +441,29 @@ if __name__ == "__main__":
     if "--pdf" in sys.argv:
         pdf = a_pdf(salida)
         pags = paginas_de(pdf, fuente)
-        if pags:
-            construir(fuente, salida, pags)
+        mover, escala, vistos = {}, {}, {}
+        for _ in range(10):  # la figura que no cabe deja pasar delante el texto; si sigue sin caber, se encoge
+            construir(fuente, salida, pags, mover, escala)
+            pdf = a_pdf(salida)
+            malos = huecos(pdf)
+            if not malos:
+                break
+            for k in malos:
+                vistos[k] = vistos.get(k, 0) + 1
+                if vistos[k] <= 2:
+                    mover[k] = mover.get(k, 0) + 1
+                else:
+                    escala[k] = max(0.6, escala.get(k, 1.0) * 0.88)
+            pags = paginas_de(pdf, fuente) or pags
+        saltos = set()
+        for _ in range(40):  # ningún subapartado partido si cabe entero en una página
+            t = cortes(pdf, fuente, saltos)
+            if not t:
+                break
+            saltos.add(t)
+            construir(fuente, salida, pags, mover, escala, saltos)
+            pdf = a_pdf(salida)
+        pags2 = paginas_de(pdf, fuente)
+        if pags2 != pags:
+            construir(fuente, salida, pags2, mover, escala, saltos)
             a_pdf(salida)

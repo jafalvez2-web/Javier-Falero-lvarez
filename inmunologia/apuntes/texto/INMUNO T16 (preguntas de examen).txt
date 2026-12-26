@@ -11,28 +11,16 @@ del cambio de isotipo ya están en las preguntas del Tema 8, así que aquí no s
 
 
 ÍNDICE
-1. PREGUNTAS DE DESARROLLO QUE HAN CAÍDO..........................................................................2
-    1.1 Respuesta humoral timo-dependiente y timo-independiente (TI-1 y TI-2).............................2
-    1.2 Dos señales de activación del linfocito B con antígeno timo-dependiente y….......................4
-    1.3 Papel de CD40L en la activación del linfocito B..........................................................................6
-2. PREGUNTAS DE DESARROLLO PROBABLES (NO HAN CAÍDO, PERO SON LO CENTRAL DEL
-TEMA)............................................................................................................................................................ 8
-    2.1 El centro germinal y la maduración de la afinidad.....................................................................8
-    2.2 Funciones efectoras de los anticuerpos...................................................................................... 9
-3. PREGUNTAS DE EMPAREJAMIENTO (FORMATO DEL TERCER TEST)......................................12
-    3.1 Molécula y lo que hace en la respuesta B.................................................................................12
-    3.2 ¿T-dependiente, TI-1 o TI-2?........................................................................................................13
-    3.3 ¿Qué pasaría si…?......................................................................................................................... 14
-    3.4 Linfocito B y respuesta................................................................................................................. 15
-    3.5 Función efectora y lo que la define............................................................................................ 16
-4. PREGUNTAS TIPO TEST DE PRÁCTICA............................................................................................ 18
-SOLUCIONES DE LOS EJERCICIOS DE EMPAREJAMIENTO.............................................................22
+1. PREGUNTAS DE DESARROLLO QUE HAN CAÍDO...................................................................1
+2. PREGUNTAS DE DESARROLLO PROBABLES............................................................................7
+3. PREGUNTAS DE EMPAREJAMIENTO........................................................................................10
+4. PREGUNTAS TIPO TEST DE PRÁCTICA.....................................................................................15
+SOLUCIONES DE LOS EJERCICIOS DE EMPAREJAMIENTO.....................................................19
 
 
 
 
- 1
-1. PREGUNTAS DE DESARROLLO QUE HAN CAÍDO
+1. PREGUNTAS DE DESARROLLO QUE HAN CAÍDO
 
 1.1 Respuesta humoral timo-dependiente y timo-independiente (TI-1 y
 
@@ -54,7 +42,11 @@ se acerca al folículo, de modo que ambos se encuentran en la frontera T-B. All�
 
 reconoce el péptido:MHC-II del linfocito B y el linfocito T le aporta CD40L, que se une al
 
-CD40, junto con citocinas. Una parte de los linfocitos B forma un foco extrafolicular de
+
+
+
+ 1
+CD40, junto con citocinas. Una parte de los linfocitos B forma un foco extrafolicular de
 
 plasmáticas de vida corta que secretan IgM temprana; la otra forma el centro germinal,
 
@@ -74,11 +66,7 @@ marginal del bazo. La respuesta es rápida (unos 3 días) y casi solo de IgM, co
 
 maduración de la afinidad y poca memoria.
 
-
-
-
-2
-Hay dos tipos. Los TI-1, como el LPS de las gramnegativas, combinan la señal del BCR con
+Hay dos tipos. Los TI-1, como el LPS de las gramnegativas, combinan la señal del BCR con
 
 la de un TLR (el TLR4). A dosis baja solo activan a los linfocitos B específicos, pero a dosis
 
@@ -94,13 +82,16 @@ memoria; las vacunas conjugadas los unen a una proteína para que el linfocito B
 
 un péptido al linfocito T y la respuesta se convierta en timo-dependiente.
 
-Esquema para dibujar en el examen (para copiarlo a mano junto a la respuesta):
+
+
+
+2
+Esquema para dibujar en el examen (para copiarlo a mano junto a la respuesta):
 
 
 
 
-3
-1.2 Dos señales de activación del linfocito B con antígeno timo-
+1.2 Dos señales de activación del linfocito B con antígeno timo-
 
 dependiente y timo-independiente
 
@@ -112,7 +103,9 @@ El linfocito B necesita dos señales para activarse por completo, y la primera e
 
 misma: el antígeno unido al BCR. El BCR reconoce el antígeno nativo, con su forma
 
-tridimensional, y si el antígeno es multivalente entrecruza varios BCR. La señal la
+
+3
+tridimensional, y si el antígeno es multivalente entrecruza varios BCR. La señal la
 
 transmiten al interior las cadenas Igα e Igβ, que acompañan al BCR y llevan motivos ITAM.
 
@@ -126,11 +119,7 @@ antígeno. Al recibirla, el linfocito B sube Bcl-2 para sobrevivir, MHC-II y B7 
 
 los receptores de citocinas y CCR7 para migrar hacia la zona T.
 
-
-
-
-4
-La segunda señal depende del antígeno. Con un antígeno timo-dependiente, una
+La segunda señal depende del antígeno. Con un antígeno timo-dependiente, una
 
 proteína, la aporta un linfocito T cooperador. El linfocito B internaliza el antígeno y
 
@@ -158,13 +147,16 @@ familia de BAFF o por el complemento. Sin la ayuda T, la respuesta es rápida pe
 
 de IgM y con poca memoria.
 
-Esquema para dibujar en el examen (para copiarlo a mano junto a la respuesta):
+
+
+
+4
+Esquema para dibujar en el examen (para copiarlo a mano junto a la respuesta):
 
 
 
 
-5
-1.3 Papel de CD40L en la activación del linfocito B
+1.3 Papel de CD40L en la activación del linfocito B
 
 📝 Ha caído en: PT2.
 En los apuntes: Tema 16, apartados 5.1 a 5.3, 6.1, 6.2 y 7.2.
@@ -192,7 +184,11 @@ su supervivencia, y permite que parte de los linfocitos formen un foco extrafoli
 
 plasmáticas que secretan IgM temprana y que otros vuelvan al folículo y formen el centro
 
-germinal. Segundo, en la zona clara del centro germinal es la señal de selección: los
+
+
+
+5
+germinal. Segundo, en la zona clara del centro germinal es la señal de selección: los
 
 linfocitos B que capturan más antígeno de las células dendríticas foliculares presentan
 
@@ -216,16 +212,12 @@ tampoco desarrollan alta afinidad ni memoria. Las respuestas frente a antígenos
 
 independientes, que no dependen del linfocito T, se conservan.
 
+Esquema para dibujar en el examen (para copiarlo a mano junto a la respuesta):
+
 
 
 
 6
-Esquema para dibujar en el examen (para copiarlo a mano junto a la respuesta):
-
-
-
-
-7
 2. PREGUNTAS DE DESARROLLO PROBABLES (NO HAN
 
 CAÍDO, PERO SON LO CENTRAL DEL TEMA)
@@ -272,17 +264,16 @@ presentado y más ayuda, y por tanto supervivencia y proliferación; los que cap
 
 poco no reciben ayuda y mueren por apoptosis.
 
-
-
-
-8
-Los seleccionados vuelven a la zona oscura para otra ronda de proliferación y mutación,
+Los seleccionados vuelven a la zona oscura para otra ronda de proliferación y mutación,
 
 o salen como células plasmáticas de larga vida o linfocitos B de memoria. Cada ronda
 
 enriquece la población en clones de mayor afinidad: eso es la maduración de la afinidad,
 
-que es mutación más selección. La selección es indirecta, porque depende de la
+
+
+7
+que es mutación más selección. La selección es indirecta, porque depende de la
 
 capacidad de competir por el antígeno y por la ayuda T, y la AID no produce directamente
 
@@ -306,11 +297,7 @@ antígeno y la región constante (Fc) decide con qué receptor, célula o sistem
 
 conecta. Por eso, con la misma unión al antígeno, el resultado depende del isotipo.
 
-
-
-
-9
-La neutralización es una función directa del Fab: el anticuerpo se une a la estructura que
+La neutralización es una función directa del Fab: el anticuerpo se une a la estructura que
 
 un virus o una toxina necesitan para unirse a su receptor o entrar en la célula y la bloquea,
 
@@ -320,7 +307,10 @@ extracelulares y la IgA en las mucosas; así funcionan las vacunas de toxoides c
 
 difteria o el tétanos.
 
-La opsonización consiste en marcar al microbio para el fagocito. La IgG lo recubre dejando
+
+
+8
+La opsonización consiste en marcar al microbio para el fagocito. La IgG lo recubre dejando
 
 los Fc hacia fuera; los macrófagos y neutrófilos los reconocen con sus receptores Fcγ, cuyo
 
@@ -350,16 +340,12 @@ y libera histamina. Este mecanismo, junto con los eosinófilos, defiende frente 
 
 helmintos, pero también es la base de la alergia.
 
-
-
-
-10
-Esquema para dibujar en el examen (para copiarlo a mano junto a la respuesta):
+Esquema para dibujar en el examen (para copiarlo a mano junto a la respuesta):
 
 
 
 
-11
+9
 3. PREGUNTAS DE EMPAREJAMIENTO (FORMATO DEL
 
 TERCER TEST)
@@ -413,7 +399,7 @@ opciones que se repiten. Las soluciones están al final del documento.
 
 
 
-12
+10
  Columna A                                                  Columna B
 
  10. BCL-6                                                  j) En el T dirige el programa TFH; en el B
@@ -466,7 +452,7 @@ Opciones: a) Timo-dependiente · b) Timo-independiente tipo 1 (TI-1) · c) Timo-
 
 
 
-13
+11
  Enunciado                                                 Opción (escribe la letra)
 
  6. Muchísimas copias del mismo epítopo
@@ -522,7 +508,7 @@ Opciones: a) Timo-dependiente · b) Timo-independiente tipo 1 (TI-1) · c) Timo-
 
 
 
-14
+12
  Columna A                                                  Columna B
 
  6. No se induce BLIMP-1                                    f) El linfocito no deja de ser un B de centro
@@ -579,7 +565,7 @@ Célula plasmática de larga vida · f) Linfocito B de memoria.
 
 
 
-15
+13
  Enunciado                                                 Opción (escribe la letra)
 
  4. Sale del foco extrafolicular y secreta IgM
@@ -633,46 +619,45 @@ Célula plasmática de larga vida · f) Linfocito B de memoria.
 
 
 
-16
-Columna A                        Columna B
+14
+ Columna A                                                  Columna B
 
-4. Vía clásica del complemento   d) C1q se une a los Fc de anticuerpos pegados a
+ 4. Vía clásica del complemento                             d) C1q se une a los Fc de anticuerpos pegados a
 
-                                 una superficie
+                                                            una superficie
 
-5. IgE y mastocito               e) El receptor de alta afinidad se carga antes de
+ 5. IgE y mastocito                                         e) El receptor de alta afinidad se carga antes de
 
-                                 que llegue el antígeno
+                                                            que llegue el antígeno
 
-6. IgM                           f) Pentámero con mucha avidez, domina la
+ 6. IgM                                                     f) Pentámero con mucha avidez, domina la
 
-                                 primera respuesta
+                                                            primera respuesta
 
-7. IgG                           g) Principal isotipo sistémico; el FcRn alarga su
+ 7. IgG                                                     g) Principal isotipo sistémico; el FcRn alarga su
 
-                                 vida media
+                                                            vida media
 
-8. IgA                           h) Cruza el epitelio con el pIgR y protege la luz
+ 8. IgA                                                     h) Cruza el epitelio con el pIgR y protege la luz
 
-                                 con poca inflamación
+                                                            con poca inflamación
 
-9. IgD                           i) Acompaña a la IgM como receptor del B
+ 9. IgD                                                     i) Acompaña a la IgM como receptor del B
 
-                                 virgen
+                                                            virgen
 
-                                 j) El T CD8 reconoce el péptido en el MHC de
+                                                            j) El T CD8 reconoce el péptido en el MHC de
 
-                                 clase I
+                                                            clase I
 
-                                 k) Atraviesa la barrera hematoencefálica para
+                                                            k) Atraviesa la barrera hematoencefálica para
 
-                                 proteger el cerebro
-
-
+                                                            proteger el cerebro
 
 
-17
-4. PREGUNTAS TIPO TEST DE PRÁCTICA
+
+
+4. PREGUNTAS TIPO TEST DE PRÁCTICA
 
 Preguntas de práctica basadas en los apuntes del Tema 16, del estilo "¿qué pasaría si…?". Respuesta y explicación
 
@@ -687,9 +672,11 @@ Solo antígenos procesados por las FDC. e) Solo polisacáridos.
 
      ● Respuesta: b. El B reconoce antígeno nativo (epítopos conformacionales); el T
 
-         reconoce péptido en el MHC (apuntes 1.2 y 2.1).
+          reconoce péptido en el MHC (apuntes 1.2 y 2.1).
 
-2. Un antígeno grande, como un inmunocomplejo, llega al seno subcapsular del
+
+15
+2. Un antígeno grande, como un inmunocomplejo, llega al seno subcapsular del
 
 ganglio. ¿Qué le pasa? a) Difunde por los conductos hasta el folículo. b) Lo degrada por
 
@@ -699,7 +686,7 @@ pasa a las FDC. d) Lo presenta una dendrítica en el MHC-II al B. e) Sale por la
 
      ● Respuesta: c. Los pequeños van por los conductos; los grandes, por los macrófagos
 
-         del seno, que conservan la forma nativa (apuntes 2.1).
+        del seno, que conservan la forma nativa (apuntes 2.1).
 
 3. ¿Por qué un antígeno con C3d activa al linfocito B con menos cantidad? a) Porque
 
@@ -717,13 +704,9 @@ CXCR5. b) CXCR4. c) CCR7. d) CD19. e) S1PR1.
 
      ● Respuesta: c. CCR7 sigue CCL19 y CCL21 de la zona T; CXCR5 es la del folículo, que
 
-         baja (apuntes 3.2 y 5.1).
+        baja (apuntes 3.2 y 5.1).
 
-
-
-
-18
-5. El LPS a dosis muy alta activa linfocitos B con BCR muy distintos. ¿Cómo se llama
+5. El LPS a dosis muy alta activa linfocitos B con BCR muy distintos. ¿Cómo se llama
 
 esto? a) Selección clonal. b) Activación policlonal. c) Cooperación cognada. d) Maduración
 
@@ -745,7 +728,10 @@ tienen linfocitos B. e) Porque el polisacárido se presenta en el MHC-I.
 
         proteína al T y la respuesta pasa a ser TD (apuntes 4.2 y 4.3).
 
-7. En una vacuna conjugada, ¿qué reconoce el linfocito T? a) El polisacárido. b) Un
+
+
+16
+7. En una vacuna conjugada, ¿qué reconoce el linfocito T? a) El polisacárido. b) Un
 
 péptido de la proteína transportadora en el MHC-II del B. c) El BCR del linfocito B. d) El C3d.
 
@@ -773,11 +759,7 @@ extrafolicular.
 
      ● Respuesta: b. La zona oscura genera variantes; la clara selecciona (apuntes 6.1).
 
-
-
-
-19
-10. Un centrocito tiene un BCR que, tras mutar, se une peor al antígeno. ¿Qué le
+10. Un centrocito tiene un BCR que, tras mutar, se une peor al antígeno. ¿Qué le
 
 pasa? a) La AID lo corrige. b) Captura menos antígeno, recibe poca ayuda del TFH y muere
 
@@ -799,7 +781,11 @@ afinidad la da la selección. d) Solo actúa en la médula ósea. e) También mu
 
         6.2).
 
-12. Tras el cambio de isotipo de IgM a IgE, ¿qué se mantiene? a) La región constante. b)
+
+
+
+17
+12. Tras el cambio de isotipo de IgM a IgE, ¿qué se mantiene? a) La región constante. b)
 
 El VDJ y, por tanto, la especificidad. c) La función efectora. d) El ADN entre Sμ y Sε. e) Nada.
 
@@ -829,9 +815,7 @@ PAX5 y compromete al B con el destino plasmático. c) Amplía el retículo endop
 
 directamente. d) Sube CXCR5. e) Activa la AID.
 
-
-20
-     ● Respuesta: b. Quien amplía el retículo y el Golgi es XBP1 (apuntes 8.1).
+     ● Respuesta: b. Quien amplía el retículo y el Golgi es XBP1 (apuntes 8.1).
 
 16. ¿Qué decide que una Ig sea BCR o anticuerpo secretado? a) Un nuevo
 
@@ -849,11 +833,15 @@ Menos latencia. b) Más cantidad de anticuerpo. c) Más afinidad. d) Más IgG. e
 
      ● Respuesta: e. Predomina la IgG, aunque también existe memoria IgM (apuntes 8.3).
 
-18. ¿Qué función efectora NO necesita la región Fc? a) Opsonización. b) ADCC. c)
+
+
+
+18
+18. ¿Qué función efectora NO necesita la región Fc? a) Opsonización. b) ADCC. c)
 
 Neutralización. d) Activación del complemento. e) Degranulación del mastocito.
 
-     ● Respuesta: c. La neutralización es directa del Fab (apuntes 9.2).
+        ● Respuesta: c. La neutralización es directa del Fab (apuntes 9.2).
 
 19. ¿Por qué la IgG libre en el plasma no activa continuamente a las NK? a) Porque la
 
@@ -863,7 +851,7 @@ IgG agrupadas sobre una diana. c) Porque la IgG libre está unida a C1q. d) Porq
 
 solo reconocen IgE. e) Porque la IgG libre no tiene Fc.
 
-     ● Respuesta: b. Hace falta el entrecruzamiento de varios CD16 (apuntes 9.4).
+        ● Respuesta: b. Hace falta el entrecruzamiento de varios CD16 (apuntes 9.4).
 
 20. Un mastocito lleva IgE unida desde hace días y no ha degranulado. ¿Qué falta? a)
 
@@ -871,15 +859,12 @@ Más IgE libre. b) Un antígeno multivalente que entrecruce varias IgE. c) CD40L
 
 AID.
 
-     ● Respuesta: b. La señal clave es el entrecruzamiento del FcεRI, no la IgE libre
+        ● Respuesta: b. La señal clave es el entrecruzamiento del FcεRI, no la IgE libre
 
-        (apuntes 9.6).
-
-
+           (apuntes 9.6).
 
 
-21
-SOLUCIONES DE LOS EJERCICIOS DE EMPAREJAMIENTO
+SOLUCIONES DE LOS EJERCICIOS DE EMPAREJAMIENTO
 
 3.1 Molécula y lo que hace en la respuesta B: 1-c · 2-a · 3-f · 4-g · 5-d · 6-b · 7-e · 8-h · 9-i ·
 
@@ -898,5 +883,5 @@ j, k.
 
 
 
- 22
+ 19
 

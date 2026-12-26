@@ -6,21 +6,20 @@ el tema.
 
 
 ÍNDICE
-1. LA IDEA DEL TEMA................................................................................................................................ 2
-2. CÓMO LLEGA EL ANTÍGENO AL B..................................................................................................... 3
-3. LA ACTIVACIÓN DEL B.......................................................................................................................... 3
-4. RESPUESTAS T-INDEPENDIENTES..................................................................................................... 4
-5. RESPUESTAS T-DEPENDIENTES.......................................................................................................... 4
-6. EL CENTRO GERMINAL......................................................................................................................... 5
-7. EL CAMBIO DE ISOTIPO....................................................................................................................... 6
-8. CÉLULA PLASMÁTICA O MEMORIA.................................................................................................. 7
-9. FUNCIONES EFECTORAS...................................................................................................................... 7
+1. LA IDEA DEL TEMA..........................................................................................................................1
+2. CÓMO LLEGA EL ANTÍGENO AL B.............................................................................................. 2
+3. LA ACTIVACIÓN DEL B...................................................................................................................3
+4. RESPUESTAS T-INDEPENDIENTES..............................................................................................3
+5. RESPUESTAS T-DEPENDIENTES................................................................................................... 4
+6. EL CENTRO GERMINAL..................................................................................................................5
+7. EL CAMBIO DE ISOTIPO.................................................................................................................6
+8. CÉLULA PLASMÁTICA O MEMORIA...........................................................................................6
+9. FUNCIONES EFECTORAS...............................................................................................................7
 
 
 
 
- 1
-1. LA IDEA DEL TEMA
+1. LA IDEA DEL TEMA
 
 En sencillo: reconocer, multiplicarse y elegir: anticuerpo rápido ya o anticuerpo bueno más
 
@@ -29,22 +28,21 @@ tarde, con memoria.
 
 1.1 El viaje de un linfocito B
 
-    ● El B virgen (BCR IgM + IgD) reconoce antígeno nativo → selección clonal →
+     ● El B virgen (BCR IgM + IgD) reconoce antígeno nativo → selección clonal →
 
-       expansión clonal.
+           expansión clonal.
 
-    ● Ruta rápida (extrafolicular): plasmáticas de vida corta, sobre todo IgM, afinidad
+     ● Ruta rápida (extrafolicular): plasmáticas de vida corta, sobre todo IgM, afinidad
 
-       baja.
+           baja.
 
-    ● Centro germinal: hipermutación + selección + cambio de isotipo → plasmáticas
+     ● Centro germinal: hipermutación + selección + cambio de isotipo → plasmáticas
 
-       de larga vida y B de memoria.
-
-
+           de larga vida y B de memoria.
 
 
-                                 Las dos rutas de la respuesta B.
+ 1
+                                    Las dos rutas de la respuesta B.
 
 
 1.2 T-dependiente y T-independiente IMP
@@ -53,11 +51,7 @@ tarde, con memoria.
 
        → centro germinal, afinidad, isotipo y memoria.
 
-
-
-
-2
-    ● TI (polisacáridos repetidos): sin ayuda T → rápida, casi solo IgM, poco
+    ● TI (polisacáridos repetidos): sin ayuda T → rápida, casi solo IgM, poco
 
        refinamiento.
 
@@ -82,7 +76,9 @@ En sencillo: tiene que llegar intacto al folículo.
        epítopos conformacionales).
 
 
-2.2 En el bazo
+
+2
+2.2 En el bazo
 
     ● Zona marginal: macrófagos y B de zona marginal capturan el antígeno de la
 
@@ -103,10 +99,7 @@ En sencillo: el BCR da la especificidad; el correceptor y los TLR suben el volum
     ● TLR con PAMP: añade el contexto microbiano.
 
 
-
-
-3
-3.2 Qué cambia al activarse
+3.2 Qué cambia al activarse
 
     ● Sobrevivir (↑ Bcl-2) · presentar (↑ MHC-II y B7) · escuchar (↑ receptores de
 
@@ -129,7 +122,10 @@ En sencillo: azúcares repetidos que activan al B sin el T; respuesta rápida pe
        memoria).
 
 
-4.2 TI-1 y TI-2 IMP
+
+
+3
+4.2 TI-1 y TI-2 IMP
 
     ● TI-1 (ej. LPS → TLR4): BCR + TLR. A dosis alta, activación policlonal (mitógeno).
 
@@ -154,10 +150,7 @@ En sencillo: el B y el T que ven el mismo antígeno se buscan y se encuentran en
 del folículo.
 
 
-
-
-4
-5.1 El encuentro en la frontera T-B IMP
+5.1 El encuentro en la frontera T-B IMP
 
     ● B activado: ↑ CCR7, ↓ CXCR5 → hacia la zona T. T activado (TFH): ↓ CCR7, ↑
 
@@ -182,7 +175,10 @@ del folículo.
        ayuda al B que mejor compite.
 
 
-6. EL CENTRO GERMINAL
+
+
+4
+6. EL CENTRO GERMINAL
 
 En sencillo: sala oscura para equivocarse a propósito, sala clara para quedarse con los
 
@@ -204,8 +200,7 @@ mejores.
 
 
 
-5
-                                    El ciclo del centro germinal.
+                                   El ciclo del centro germinal.
 
 
 6.2 SHM y maduración de la afinidad IMP
@@ -219,7 +214,8 @@ mejores.
        recibir ayuda del TFH. La selección es indirecta; AID solo crea diversidad.
 
 
-7. EL CAMBIO DE ISOTIPO
+5
+7. EL CAMBIO DE ISOTIPO
 
 En sencillo: se cambia el mango del anticuerpo, no la punta.
 
@@ -237,10 +233,7 @@ En sencillo: se cambia el mango del anticuerpo, no la punta.
        un círculo (irreversible).
 
 
-
-
-6
-7.2 Quién lo decide
+7.2 Quién lo decide
 
     ● CD40L–CD40 es necesario; si falta: síndrome de hiper-IgM.
 
@@ -270,7 +263,10 @@ En sencillo: para fabricar anticuerpos, el B deja de ser un B.
        (cola hidrófila). No cambia ni el VDJ ni el isotipo.
 
 
-8.3 Respuesta secundaria
+
+
+6
+8.3 Respuesta secundaria
 
     ● Menos latencia, más cantidad, más afinidad y más IgG (aunque también hay
 
@@ -289,10 +285,7 @@ En sencillo: el Fab agarra; el Fc llama.
        Ej.: toxoides.
 
 
-
-
-7
-9.2 Opsonización
+9.2 Opsonización
 
     ● La IgG recubre; el fagocito la agarra con FcγR → fagosoma → fagolisosoma. Con
 
@@ -320,7 +313,10 @@ En sencillo: el Fab agarra; el Fc llama.
        histamina. Helmintos (con eosinófilos) y alergia.
 
 
-9.6 Cada isotipo
+
+
+7
+9.6 Cada isotipo
 
     ● IgM: pentámero, complemento, primaria. IgG: sistémica, todo; FcRn (placenta, vida
 
