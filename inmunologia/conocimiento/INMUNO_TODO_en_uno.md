@@ -309,6 +309,12 @@ otra cosa. Al final ofrece guardar la explicación completa como archivo
      emparejamientos solo usan lo que está en los apuntes. Si se cambian los apuntes, hay que regenerar
      también las respuestas. Las preguntas de los Temas 11-15 están todas en un solo documento,
      `INMUNO Preguntas Temas 11-15.pdf` (fuente `Preguntas_T11-15.txt`), ordenado por tema.
+  34. **Dibujos en los procesos complejos** (petición 2026-12-26: "el agente PROFESOR EMM… es muy
+     gráfico y pone unos dibujos de la leche… quiero que lo apliques en los procesos complejos y donde se
+     pueda"). En apuntes (y en las preguntas de desarrollo donde encaje) cada mecanismo, vía o estructura
+     complicada lleva un dibujo propio, claro, con colores y rótulos cortos, que se entienda solo mirándolo.
+     Refuerzo de la regla 31 el mismo día: si una diapositiva trae 10 nombres de receptores, quedarse con
+     los importantes (los que se repiten, ya han salido o pueden preguntar).
   12. **No narrar las diapositivas ni las figuras.** Nada de "la diapositiva 47 muestra…", "la
      diapositiva 48 es una tabla que…", "en esta figura se ve…", "las tres gráficas de abajo…",
      "arriba a la derecha…". Se explica **el contenido directamente**, como si fuera la clase: el
