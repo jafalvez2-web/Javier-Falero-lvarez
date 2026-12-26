@@ -32,8 +32,6 @@ tarde, con memoria.
                                            Las dos rutas de la respuesta B.
 
 
-
-
 1
 1.2 T-dependiente y T-independiente IMP
 

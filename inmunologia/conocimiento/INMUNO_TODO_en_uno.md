@@ -315,6 +315,12 @@ otra cosa. Al final ofrece guardar la explicación completa como archivo
      complicada lleva un dibujo propio, claro, con colores y rótulos cortos, que se entienda solo mirándolo.
      Refuerzo de la regla 31 el mismo día: si una diapositiva trae 10 nombres de receptores, quedarse con
      los importantes (los que se repiten, ya han salido o pueden preguntar).
+     **Siempre en 3D y realistas** (petición 2026-12-26, tras ver los primeros dibujos planos: "son muy
+     simples, no son en 3D y realistas"; aprobó la prueba: "haz todos los dibujos así siempre"): se hacen
+     con `herramientas/dibujos/realista.py` (escena 3D con luz, sombras y contornos): proteínas con su
+     estructura REAL del PDB (carpeta `dibujos/pdb/`), células como esferas con textura, microvellosidades
+     y corte para ver núcleo/retículo, membranas con su bicapa. **Sin leyendas**: el nombre de cada cosa
+     se escribe directamente encima o al lado, con una línea fina que la señala.
      **Estilo de los dibujos de EMM** (visto en sus apuntes T1 Proteínas y T2 Control de calidad):
      dibujos propios hechos con código, no capturas; la escena real dibujada (bolitas del gel, placa
      con cristales, aguja con gotas…) y no solo cajas; **pasos numerados ①②③ con cajitas de texto

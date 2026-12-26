@@ -109,13 +109,15 @@ proteína, la aporta un linfocito T cooperador. El linfocito B internaliza el an
 
 presenta sus péptidos en el MHC de clase II; el linfocito T CD4 que reconoce ese péptido le
 
-devuelve CD40L, que se une al CD40 del linfocito B, y citocinas. Esta segunda señal induce
 
-la proliferación, el centro germinal, el cambio de isotipo, la maduración de la afinidad y
 
 
 3
-la memoria. Es una cooperación cognada: el linfocito B y el T reconocen el mismo
+devuelve CD40L, que se une al CD40 del linfocito B, y citocinas. Esta segunda señal induce
+
+la proliferación, el centro germinal, el cambio de isotipo, la maduración de la afinidad y
+
+la memoria. Es una cooperación cognada: el linfocito B y el T reconocen el mismo
 
 antígeno, aunque distintos epítopos.
 
@@ -141,7 +143,9 @@ Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
 1.3 Papel de CD40L en la activación del linfocito B
 
 📝 Ha caído en: PT2.
-En los apuntes: Tema 16, apartados 5.1 a 5.3, 6.1, 6.2 y 7.2.
+
+4
+En los apuntes: Tema 16, apartados 5.1 a 5.3, 6.1, 6.2 y 7.2.
 
 
 El CD40L es una molécula que expresa el linfocito T CD4 activado y que se une al CD40,
@@ -154,9 +158,7 @@ El linfocito B que ha reconocido una proteína con su BCR la internaliza, presen
 
 péptidos en el MHC de clase II y sube CCR7, de modo que migra hacia la zona T. El linfocito
 
-
-4
-T activado sube CXCR5 y se acerca al folículo. Se encuentran en la frontera T-B, donde el
+T activado sube CXCR5 y se acerca al folículo. Se encuentran en la frontera T-B, donde el
 
 TCR reconoce el péptido:MHC-II y el linfocito T aporta CD40L y citocinas. Esta interacción
 
@@ -230,7 +232,6 @@ deja mutaciones, con una frecuencia de alrededor de una por cada mil nucleótido
 generación, sobre todo en las CDR, que contactan con el antígeno. Así cada célula hija tiene
 
 un BCR algo distinto: la zona oscura genera variantes, pero no las selecciona.
-
 
 
 
@@ -352,6 +353,7 @@ opciones que se repiten. Las soluciones están al final del documento.
                                                             pegado el antígeno
 
  2. CR2 (CD21)                                              b) Mantiene al centroblasto en la zona oscura
+
 
 
 
