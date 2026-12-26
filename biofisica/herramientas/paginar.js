@@ -73,6 +73,8 @@
     while (i < units.length) {
       var u = units[i];
       if (isHead(u)) {
+        // cada punto (h2) empieza en página nueva; el índice queda solo en la primera
+        if (u.tagName === 'H2' && !empty()) newPage();
         // el título va con lo siguiente (y si lo siguiente es otro título, con el siguiente también)
         var g = [u], k = i + 1;
         while (k < units.length && isHead(units[k])) { g.push(units[k]); k++; }
