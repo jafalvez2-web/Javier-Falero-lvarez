@@ -324,6 +324,9 @@ otra cosa. Al final ofrece guardar la explicación completa como archivo
      gráficas dibujadas cuando ayudan; pie corto debajo ("Dibujo propio: …"); y, cuando la figura
      de la diapositiva ya es buena, recortarla con un pie que diga de qué página es. Sin narrar la
      figura en el texto: el texto explica y el dibujo lo enseña.
+     Aclaración 2026-12-26: "en esta asignatura lo único que quiero son los dibujos así y que sea todo
+     muy gráfico": de EMM solo se copian los dibujos; el formato de Inmunología se mantiene, pero los
+     apuntes tienen que ser MUY gráficos (dibujo en cada proceso, comparación o estructura que lo admita).
   12. **No narrar las diapositivas ni las figuras.** Nada de "la diapositiva 47 muestra…", "la
      diapositiva 48 es una tabla que…", "en esta figura se ve…", "las tres gráficas de abajo…",
      "arriba a la derecha…". Se explica **el contenido directamente**, como si fuera la clase: el
