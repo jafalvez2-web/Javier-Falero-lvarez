@@ -6,33 +6,9 @@
 <hr>
 </div>
 
-# 0.Lo que vale este tema y lo mínimo que tienes que saber
+[[TOC]]
 
-<div class="idea" markdown="1">
-**Importancia: ⭐⭐ (media).** En los exámenes que tenemos, este tema **nunca ha salido como pregunta entera**. Siempre aparece como **un apartado o un dato** dentro de una pregunta de otra técnica:
-
-- **PFTMK:** la SEC da 24,7 kDa y la SDS-PAGE 12,4 kDa → hay que deducir que es un **dímero**.
-- **Diciembre 2019, pregunta 2:** el **DLS** da partículas de más de 1 µm → la proteína **ha agregado**, y por eso las Tm no valen.
-- **SLR1 (ejercicio 13 de VIOQUE_3):** fundamento de la **SEC** e interpretar qué construcciones forman complejo (1 punto), más un **control** (0,5 puntos).
-- **Enero 2025, 2.2:** la **espectrometría de masas** dice que el inhibidor se une **covalentemente**, y hay que ver si cuadra con el SPR.
-
-En la sección 6 solo están las preguntas que se contestan con este tema (Diciembre 2019 y SLR1 i–ii). PFTMK y Enero 2025 van en el Tema 10, porque sus apartados son de ITC, SPR, RMN y dinámica.
-
-**Lo mínimo (si vas justo de tiempo, estudia solo esto):**
-
-1. **SEC:** separa por **tamaño**; las grandes salen **antes**; con patrones se calcula la masa. Es **nativa**.
-2. **SDS-PAGE:** **desnaturaliza** y da la masa de **una cadena**. **SEC ÷ SDS = nº de subunidades.**
-3. **Espectrometría de masas:** masa **exacta** (± 1 Da). Sirve para ver **mutantes, modificaciones y ligandos covalentes** (la masa sube lo que pesa el ligando). MALDI da **una carga**, ESI da **muchas** (hay que **deconvolucionar**).
-4. **Oligómero ≠ agregado.**
-5. **DLS:** mide el **radio hidrodinámico** por cómo **parpadea** la luz dispersada. **Partículas enormes o PDI alto = agregados.** En **intensidad** las grandes dominan muchísimo (∝ d⁶).
-6. **SEC-MALS:** da la **masa absoluta** de cada pico de la SEC.
-
-**Lo que puedes saltarte:** la química de la ionización (colisión electrónica, ácido-base…), la tabla de analizadores salvo el **TOF**, la tabla de enzimas de la huella peptídica, los predictores de agregación (AGGRESCAN, TANGO…) y el detalle de la ultracentrifugación.
-</div>
-
-- «(T2 p. 5)» quiere decir página 5 del PDF del Tema 2 del profesor.
-- ⚠️ marca lo que **no viene en las diapositivas**, los errores de las diapositivas o de tus apuntes, y lo que conviene comprobar.
-- Al final están **todos los ejercicios de examen** en los que sale algo de este tema, **copiados tal cual y resueltos enteros**, y después los **ejercicios propuestos** con sus soluciones.
+<div class="newpage"></div>
 
 # 1.¿Por qué hay que controlar la calidad?
 
@@ -566,8 +542,6 @@ Los apartados **iii y iv** son de **ITC** y no se pueden hacer con este tema: va
 - En **i** dicen que el volumen de elución es el mismo en todos los casos «excepto en el de M28-A112». No es así: también se desplazan (o desaparece el pico de GID1 libre) con **M1-H327 y M1-A172**; la que **no** se une es **M1-E104**. Y ese resultado es justo el que da información: dice que los residuos 105–112 son necesarios.
 - Dicen que la Trx «no afecta en nada en la elución». Afecta, porque **suma masa y tamaño**; lo que hay que demostrar con un control es que **no se une** a GID1.
 - En **ii** proponen un **Western blot** «para comprobar que cada eluyente corresponde a los tamaños correctos». Es un control flojo: si usas un anticuerpo anti-Trx, **reconoce las dos proteínas** (las dos llevan Trx) y no te dice que se unan entre ellas. Los controles importantes son **Trx sola** y **sin GA**.
-
-<div class="newpage"></div>
 
 # 7.Ejercicios propuestos: papers reales, formato de examen
 

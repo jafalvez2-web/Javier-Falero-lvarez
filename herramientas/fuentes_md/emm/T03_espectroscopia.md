@@ -6,32 +6,9 @@
 <hr>
 </div>
 
-# 0.Lo que vale este tema y lo mínimo que tienes que saber
+[[TOC]]
 
-<div class="idea" markdown="1">
-**Importancia: ⭐⭐⭐ (muy alta).** Es de los temas que más caen, porque la **fluorescencia** y el **dicroísmo circular (CD)** salen en casi todas las preguntas de estabilidad o de interacción:
-
-- **Enero 2026, pregunta 1 (apartados 1.2 y 1.3, 2,5 puntos):** CD y fluorescencia de Trp con surfactantes.
-- **Enero 2026, apartado 2.5:** ¿se podría estudiar una interacción por **fluorimetría**?
-- **Protimosina α:** **FRET de molécula única** y **CD a 222 nm**.
-- **Ejercicios de VIOQUE_3:** fluorescencia y CD dan **Tm distintas** (ej. 7), CD del **colágeno** (ej. 14) y CD con **cucurbiturilos** (ej. 9).
-- Y como dato dentro de otras preguntas: la fluorescencia frente a la temperatura de **Diciembre 2019** (está en el Tema 2).
-
-**Lo mínimo (si vas justo de tiempo, estudia solo esto):**
-
-1. **Lambert-Beer:** A = ε·c·l. A 280 nm absorben **Trp y Tyr**: así se mide la concentración.
-2. **Fluorescencia del Trp:** se excita a 280–295 nm y emite a **330–350 nm**. **Enterrado → λmax ≈ 330 nm; expuesto al agua → ≈ 350 nm** (se va al rojo). La intensidad sube o baja según los grupos de alrededor (**apagamiento**). Informa de la **estructura terciaria** y de la **unión** de algo cerca del Trp.
-3. **FRET:** un fluoróforo **donador** cede su energía a un **aceptor** sin emitir luz, solo si están **a menos de 10 nm**, sus espectros **se solapan** y están **bien orientados**. Es una **regla para medir distancias**. En molécula única (**smFRET**) cada pico del histograma es una **población**.
-4. **CD:** diferencia de absorción de la luz polarizada circular izquierda y derecha. En el **UV lejano** da la **estructura secundaria**: **hélice α = mínimos a 208 y 222 nm** (y máximo a 190); **lámina β = mínimo a 217 nm**; **desordenado = mínimo a 200 nm**. Siguiendo **222 nm** frente a la temperatura o al desnaturalizante sale la **Tm**.
-5. **Si la fluorescencia (terciaria) y el CD (secundaria) dan Tm distintas, hay un intermediario:** el plegamiento no es de dos estados.
-6. **IR:** la **banda amida I** (1600–1700 cm⁻¹, sobre todo el C=O) también da la estructura secundaria: **hélice ≈ 1650–1658**, **lámina ≈ 1620–1640**.
-
-**Lo que puedes saltarte:** la física de la regla de selección, los radicales de His, el FTIR-2D y la **absorción de rayos X (XANES/EXAFS)**. ⚠️ Las diapositivas de XAS, FTIR-2D, birrefringencia y la tabla de análisis del CD están **ocultas** en la presentación del curso (no se proyectan), y nunca han caído. Te dejo un resumen corto al final por si acaso.
-</div>
-
-- «(T3 diap. 15)» quiere decir diapositiva 15 del Tema 3 del profesor.
-- ⚠️ marca lo que **no viene en las diapositivas**, los errores de las diapositivas o de los compañeros, y lo que conviene comprobar.
-- Al final están **las preguntas de examen que se contestan con este tema**, copiadas tal cual y resueltas, y después los **ejercicios propuestos** con sus soluciones.
+<div class="newpage"></div>
 
 # 1.La luz y la materia: qué mide un espectro
 
@@ -105,9 +82,9 @@ El grupo amida del enlace peptídico tiene dos transiciones:
 
 Como hay un enlace peptídico **por residuo**, todas las proteínas absorben muchísimo por debajo de 230 nm. Y lo más importante: como los enlaces peptídicos están **ordenados** de forma distinta en una hélice, en una lámina o en un ovillo, estas mismas transiciones son las que «ven» el **dicroísmo circular** (apartado 5). (Para la Pro, la π→π* está hacia 200 nm, T3 diap. 24.)
 
-[[IMG img/emm03/r3_pept.jpg 75%]]
+[[IMG img/emm03/x_pept_orb.jpg 88% fija]]
 
-<p class="cap">El cromóforo del UV lejano en 3D: un tramo de esqueleto real (proteína G, PDB 1PGA). Cada enlace peptídico (el C=O y el N–H del centro, por ejemplo) absorbe a 190–220 nm, y hay uno por residuo.</p>
+<p class="cap">Los dos saltos electrónicos del enlace peptídico, con sus orbitales reales en 3D (calculados para la N-metilacetamida, la molécula más sencilla con un enlace peptídico; azul y rojo son los dos signos del orbital). El salto <b>n → π*</b> saca un electrón del par libre del O, que está en el plano, y lo lleva a un orbital que está por encima y por debajo del plano: los dos orbitales casi no se solapan y por eso la transición es «casi prohibida» y débil. El <b>π → π*</b> ocurre entre orbitales que están en la misma región y es muy intenso. ⚠️ El cálculo es mío, no de las diapositivas. En él, n y π salen muy próximos en energía (π incluso algo por encima); el diagrama sigue el esquema habitual de los libros, que reproduce bien las dos longitudes de onda.</p>
 
 ## 3.2 Los aminoácidos aromáticos (UV cercano, 250–300 nm)
 

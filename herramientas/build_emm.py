@@ -45,13 +45,53 @@ li {{ margin: 2pt 0; }}
 .warn {{ border-left: 3pt solid #e0a100; background: #fff8e6; padding: 4pt 10pt; margin: 6pt 0; }}
 table.imgs {{ border: none; }} table.imgs td {{ border: none; width: 33%; text-align: center; padding: 2pt; }}
 table.imgs img {{ width: 100%; }} table.imgs .lbl {{ font-weight: bold; color: {BR}; font-size: 9.5pt; }}
+p, li, blockquote, .examen, .tex {{ break-inside: avoid; page-break-inside: avoid; }}
+.toc {{ margin: 4pt 0 0; font-size: 10.5pt; line-height: 1.55; }}
+.toc .tt {{ font-family: 'Economica', sans-serif; font-weight: 700; font-size: 20pt; color: {BR}; margin-bottom: 8pt; }}
+.toc .r {{ display: flex; align-items: baseline; margin: 3pt 0; }}
+.toc .n {{ color: {BR}; font-weight: 700; width: 22pt; flex: none; }}
+.toc .d {{ flex: 1; border-bottom: 1.2pt dotted #b8a68c; margin: 0 6pt; transform: translateY(-3pt); }}
+.toc .p {{ font-weight: 700; flex: none; }}
 .cap {{ font-size: 8pt; color: #666666; text-align: center; margin-top: -2pt; line-height: 1.4; }}
 .tex {{ margin: 8pt auto; padding: 4pt 10pt; background: #f4ede3; border-radius: 3pt; width: fit-content; max-width: 100%; }}
 """
 
 
-def _html(src, base, scales, moves=()):
+def _titles(md):
+    return [re.sub(r'\s+', ' ', t).strip() for t in re.findall(r'^# (.+)$', md, re.M)]
+
+
+def _toc(titles, pages):
+    rows = []
+    for t in titles:
+        m = re.match(r'(\d+)\.\s*(.*)', t)
+        n, txt = (m.group(1), m.group(2)) if m else ('', t)
+        pg = pages.get(t, '') if pages else ''
+        rows.append(f'<div class="r"><span class="n">{n}</span><span>{txt}</span><span class="d"></span><span class="p">{pg}</span></div>')
+    return '<div class="toc"><div class="tt">Índice</div>' + ''.join(rows) + '</div>'
+
+
+def _norm(x):
+    import unicodedata
+    x = ''.join(c for c in unicodedata.normalize('NFKD', x) if not unicodedata.combining(c))
+    return re.sub(r'[^0-9A-Z]', '', x)
+
+
+def _pages(doc, titles):
+    out, start = {}, 0
+    txt = [_norm(p.get_text()) for p in doc]
+    for t in titles:
+        key = _norm(re.sub(r'<[^>]+>', '', t).upper())[:28]
+        for i in range(start, len(txt)):
+            if key and key in txt[i]:
+                out[t] = i + 1; start = i; break
+    return out
+
+
+def _html(src, base, scales, moves=(), pages=None):
     md = open(src, encoding='utf-8').read()
+    if '[[TOC]]' in md:
+        md = md.replace('[[TOC]]', _toc(_titles(md), pages), 1)
     # [[IMG ruta 80% fija]]: imagen con etiquetas que no se debe encoger (si no cabe, se mueve)
     fijas = set(os.path.basename(m) for m in re.findall(r'\[\[IMG\s+(\S+)\s+\S+\s+fija\]\]', md))
     md = re.sub(r'(\[\[IMG\s+\S+\s+\S+)\s+fija\]\]', r'\1]]', md)
@@ -194,11 +234,14 @@ def main(src, pdf):
     html = os.path.join(build2.O, 'emm_' + base + '.html')
     tmp = pdf + '.tmp.pdf'
     scales, moves = {}, set()
+    titles = _titles(open(src, encoding='utf-8').read())
+    pages = None
     for it in range(6):  # ajuste automático: encoger la figura que deja una página a medias
-        h, nimg, fixed = _html(src, base, scales, moves)
+        h, nimg, fixed = _html(src, base, scales, moves, pages)
         open(html, 'w', encoding='utf-8').write(h)
         _print(html, tmp)
         doc = pymupdf.open(tmp)
+        used, pages = pages, _pages(doc, titles)
         new = _gaps(doc, nimg)
         if not new or it == 5:
             break
@@ -210,6 +253,15 @@ def main(src, pdf):
             if scales.get(k, 1) * s >= lim:
                 scales[k] = scales.get(k, 1) * s
         doc.close()
+    for _ in range(2):  # el índice necesita los números de página definitivos
+        if pages == used:
+            break
+        doc.close()
+        h, nimg, fixed = _html(src, base, scales, moves, pages)
+        open(html, 'w', encoding='utf-8').write(h)
+        _print(html, tmp)
+        doc = pymupdf.open(tmp)
+        used, pages = pages, _pages(doc, titles)
     col = tuple(int(LINE[i:i + 2], 16) / 255 for i in (1, 3, 5))
     for i, page in enumerate(doc):
         r = page.rect

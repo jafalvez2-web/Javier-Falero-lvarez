@@ -6,21 +6,9 @@
 <hr>
 </div>
 
-# 0.Cómo usar estos apuntes
+[[TOC]]
 
-Este tema es la base de toda la asignatura. En el examen no sale como una pregunta de técnica, sino de cuatro formas:
-
-- te ponen una **estructura en 3D** y tienes que decir qué es (barril TIM, *jelly roll*, propulsor β…) y de qué clase (α, β, α/β, α+β);
-- te piden **describir una proteína del PDB**: si es un oligómero, cuántos dominios tiene y de qué clase son (Enero 2026, pregunta 1.1). **El profesor ha dicho que esta pregunta saldrá en todos los exámenes**: el método está en el apartado 11 (paso 3) y hay 15 ejercicios para practicarla (Tipo C del apartado 13);
-- te piden **dibujar** aminoácidos o un motivo β-α-β (1.ª convocatoria de 2024);
-- tienes que **reconocer aminoácidos** en un modelo de barras (los dos «Test» de las diapositivas).
-
-Cada cosa está explicada primero con palabras sencillas y, en el mismo párrafo, con los términos que tienes que usar en el examen (**en negrita**). Casi todo el tema sale de tres fenómenos físicos (apartado 1): si los entiendes, el resto se deduce en lugar de memorizarse.
-
-- «(T1 p. 17)» quiere decir página 17 del PDF del Tema 1 del profesor.
-- Colores de las estructuras 3D (los de las diapositivas): <span style="color:#e8202a">**rojo = hélice α**</span>, <span style="color:#18b4c8">**azul turquesa = hebra β**</span>, **gris = lazos**. En las imágenes en **arcoíris**, el color va del **azul (extremo N)** al **rojo (extremo C)**, para seguir la cadena.
-- ⚠️ marca lo que **no viene en las diapositivas** o algo que conviene comprobar.
-- Al final están los **ejercicios de examen resueltos** y los **ejercicios propuestos**, con las soluciones al final. Detrás va un **extra** (apartado 15) con gráficas de los apuntes de compañeros que no salen en las diapositivas, por si el profesor las saca.
+<div class="newpage"></div>
 
 # 1.Las tres fuerzas que explican todo el tema
 
