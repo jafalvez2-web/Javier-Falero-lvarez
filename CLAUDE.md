@@ -9,3 +9,5 @@ Cuando Javier pida algo de **Química General** (cualquier tema: explicar, repas
 Material del 2.º parcial: Tema 7 en `tema7/` y `transcripciones/tema07_*`; los temas 8–12 están pendientes.
 
 **Regla fija de Javier para cualquier asignatura:** las fracciones de las fórmulas van **siempre en vertical** (numerador arriba, raya, denominador abajo), nunca escritas en línea con «/». Vale para apuntes, PDF, páginas de repaso y, en lo posible, para el chat. En Biofísica se aplica con `biofisica/herramientas/fracciones.py`.
+
+**Regla fija de Javier: nombres completos y bien definidos.** Cada proteína, estructura o concepto se nombra siempre con su tipo y su nombre concreto: «el cotransportador SGLT1», «el intercambiador Na⁺/Ca²⁺ (NCX)», «la bomba Na⁺/K⁺ ATPasa», nunca «el intercambiador», «el transportador» o «la bomba» a secas, ni aunque ya se haya nombrado antes. El profesor pregunta los nombres exactos. Vale para el chat, los apuntes y las preguntas de repaso.
