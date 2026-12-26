@@ -38,7 +38,7 @@ from docx.oxml import OxmlElement
 PLANTILLA = Path(__file__).resolve().parent.parent / "plantilla" / "INMUNO T1.docx"
 ROJO = RGBColor(0xE0, 0x10, 0x10)
 GRIS = RGBColor(0x66, 0x66, 0x66)
-ALTO_MAX_FIG_CM = 8.5
+ALTO_MAX_FIG_CM = 10.0
 
 
 def _limpio(texto):
@@ -473,7 +473,7 @@ def cortes(pdf, fuente, saltos, escala=None, prohibidos=()):
         if hueco <= cuerpo * 0.35 and (cabe or p2 > p_ + 1) and antes not in prohibidos:
             return ("salto", antes)          # pasa entero a la página siguiente: hueco de menos de media página
         imgs = imgs_de.get(t_, [])
-        if cabe and imgs and min(escala.get(i, 1.0) for i in imgs) > 0.55:
+        if cabe and imgs and min(escala.get(i, 1.0) for i in imgs) > 0.9:
             return ("escala", imgs)          # encoge su dibujo para que quepa entero donde está
     return None
 
@@ -496,7 +496,7 @@ if __name__ == "__main__":
                 if vistos[k] <= 2:
                     mover[k] = mover.get(k, 0) + 1
                 else:
-                    escala[k] = max(0.6, escala.get(k, 1.0) * 0.88)
+                    escala[k] = max(0.82, escala.get(k, 1.0) * 0.9)
             pags = paginas_de(pdf, fuente) or pags
         saltos, prohibidos = set(), set()
         for _ in range(40):  # ningún subapartado partido si cabe entero en una página

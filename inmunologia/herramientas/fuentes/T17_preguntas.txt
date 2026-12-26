@@ -1,0 +1,165 @@
+# Fuente de "INMUNO T17 (preguntas de examen).pdf"
+T: TEMA 17 : PREGUNTAS DE EXAMEN RESUELTAS
+N: Fuentes: PREGUNTAS POR TEMAS 2 (PT2), recopilación de preguntas de exámenes anteriores. Este tema no aparece en los exámenes oficiales E19 y F21. Las respuestas salen de los apuntes del Tema 17 y tienen unas 300-350 palabras. El tercer test (3 de diciembre) tiene 30 preguntas tipo test (5 puntos), emparejamiento (2 puntos) y 3 preguntas de desarrollo por profesor, de las que se eligen 2 (1,5 puntos cada una).
+
+H1: 1. PREGUNTA DE DESARROLLO QUE HA CAÍDO
+H2: 1.1 Explica el GALT
+X: Ha caído en: PT2.
+N: En los apuntes: Tema 17, apartados 1.1, 2.1, 2.2, 4.1, 4.2 y 6.1.
+P: El **GALT** (tejido linfoide asociado al intestino) es la parte intestinal del **MALT**, el tejido linfoide que protege las mucosas. Lo forman las **placas de Peyer**, agregados de folículos linfoides en la pared del intestino delgado, los **folículos linfoides aislados** repartidos por la mucosa, el **apéndice** y las **amígdalas y adenoides** de la entrada del tubo digestivo. Su ganglio de drenaje son los **ganglios mesentéricos**. Es el tejido linfoide más grande del cuerpo: el intestino tiene 200-300 m², unos 50 × 10⁹ linfocitos y es donde más anticuerpos se producen, sobre todo **IgA**. Su reto es responder a los patógenos y, a la vez, **tolerar la comida y la microbiota**.
+P: Sobre cada placa de Peyer el epitelio forma una cúpula con **células M**, que no tienen microvellosidades y captan microorganismos y antígenos de la luz para transportarlos por **transcitosis**, sin destruirlos, hasta la **cúpula subepitelial**. Allí los recogen las **células dendríticas de la cúpula**, que los presentan a los linfocitos T de la placa y favorecen la respuesta de los linfocitos B, sobre todo la producción de **IgA**. En la lámina propia, además, los **macrófagos CX3CR1⁺** asoman prolongaciones entre los enterocitos para captar antígeno de la luz y se lo pasan a las **DC CD103⁺**, que migran por la linfa (**CCR7**) al ganglio mesentérico.
+P: En la placa de Peyer y en el ganglio mesentérico tiene lugar la **fase inductora**. Según el contexto se generan linfocitos B que cambian a **IgA**, **Th17** que refuerzan la barrera con IL-17 e IL-22, y **Treg** que mantienen la tolerancia con TGF-β e IL-10. Las DC intestinales fabrican **ácido retinoico** a partir de la vitamina A, y este hace que los linfocitos activados expresen **α4β7 y CCR9**, su "código postal" para volver por la sangre a la **lámina propia**, que es el sitio efector. Allí se asientan las células plasmáticas IgA, cuya IgA dimérica cruza el epitelio por el **pIgR** y sale a la luz como **IgA secretora**, y en el epitelio se colocan los **linfocitos intraepiteliales**.
+N: Esquema para dibujar en el examen (para copiarlo a mano junto a la respuesta):
+IMG: inmunologia/herramientas/fuentes/fig_T17/01_mucosa.png | | 15
+IMG: inmunologia/herramientas/fuentes/fig_T17/03_captar.png | | 14
+
+H1: 2. PREGUNTAS DE DESARROLLO PROBABLES (NO HAN CAÍDO, PERO SON LO CENTRAL DEL TEMA)
+N: No salen en las recopilaciones, pero son los procesos con más peso del tema.
+H2: 2.1 La IgA secretora: producción, transporte por el pIgR y funciones
+N: En los apuntes: Tema 17, apartados 5.1, 8.1, 8.2 y 8.3.
+P: La **IgA** es el anticuerpo de las mucosas y el que más se produce en el cuerpo. El linfocito B intestinal cambia de isotipo a IgA por dos vías. En la **vía dependiente de linfocitos T**, en las **placas de Peyer** y los **ganglios mesentéricos**, el **Tfh** le da la señal **CD40L-CD40** y las citocinas **TGF-β, IL-10 e IL-21**, junto con el **ácido retinoico** de las DC; el linfocito B pasa por el centro germinal y sale un plasmablasto IgA⁺ de **alta afinidad**. En la **vía independiente de linfocitos T**, en la **lámina propia**, el B recibe señales microbianas por sus **TLR**, TGF-β, ácido retinoico y, sobre todo, **BAFF y APRIL**, que reconoce con su receptor **TACI**; la IgA resultante es de **menor afinidad**, pero importante frente a la **microbiota**.
+P: Los plasmablastos vuelven a la lámina propia y allí la **célula plasmática** secreta **IgA dimérica**: dos unidades unidas por la **cadena J**, que es la señal estructural para su transporte. La IgA dimérica se une al **pIgR** (receptor de inmunoglobulinas poliméricas) de la **cara basolateral** del enterocito. El complejo entra por **endocitosis** y cruza la célula por **transcitosis** en vesículas, **sin pasar por los lisosomas**. En la membrana apical el pIgR se **corta**, y el fragmento que se queda unido a la IgA es el **componente secretor**: el conjunto es la **IgA secretora**. El componente secretor la **protege de las proteasas** de la luz y **favorece su retención en el moco**. La inflamación y la **IL-17** aumentan la expresión del pIgR. La **IgM pentamérica**, que también tiene cadena J, usa el mismo receptor, mientras que la **IgG** no usa el pIgR, sino el **FcRn**.
+P: La IgA secretora hace la **exclusión inmunitaria**: **bloquea la adhesión** de los microorganismos al epitelio, **neutraliza toxinas y virus** y facilita su **eliminación** en el moco y con el tránsito intestinal, ayudando además a organizar la microbiota. Lo hace **sin activar la inflamación**, que es justo lo que necesita una mucosa que debe proteger sin perder su función.
+N: Esquema para dibujar en el examen (para copiarlo a mano junto a la respuesta):
+IMG: inmunologia/herramientas/fuentes/fig_T17/07_iga_pigr.png | | 15
+IMG: inmunologia/herramientas/fuentes/fig_T17/08_cambio_iga.png | | 14
+
+H2: 2.2 Tolerancia oral y mecanismos de supresión de las Treg
+N: En los apuntes: Tema 17, apartados 4.2, 9.1, 9.2 y 9.3.
+P: La **tolerancia oral** es la ausencia de respuesta inflamatoria frente a los antígenos que llegan por la boca, como los de la comida. No se debe a que el antígeno se ignore: **se muestrea y se presenta activamente**, pero en un contexto tolerogénico. El **macrófago CX3CR1⁺** de la lámina propia capta el antígeno de la luz y se lo transfiere a la **DC CD103⁺**, que migra con **CCR7** al **ganglio mesentérico**. Como la barrera está intacta y hay poca señal de peligro, la DC da **poca coestimulación**. En el ganglio, con **TGF-β y ácido retinoico**, el linfocito T CD4 virgen se convierte en una **Treg periférica (pTreg) FOXP3⁺** específica del antígeno; otros clones quedan **anérgicos** o se **eliminan**. Las pTreg expresan **α4β7 y CCR9**, vuelven a la mucosa y con **IL-10 y TGF-β** limitan la respuesta efectora. Los **ácidos grasos de cadena corta** de la microbiota favorecen la expansión de estas Treg.
+P: Las Treg son FOXP3⁺ y dependen de la **IL-2**. Las **tTreg** se generan en el **timo** y mantienen la tolerancia frente a lo propio, y las **pTreg** se inducen en la periferia frente a alimentos y microbiota. Hay además otras poblaciones reguladoras: los **Tr1**, FOXP3⁻ y productores de IL-10, y los **Th3**, productores de TGF-β y ligados a la tolerancia oral.
+P: Las Treg suprimen por cinco mecanismos. El primero son las **citocinas inmunosupresoras**: el **TGF-β** frena a los macrófagos inflamatorios, los neutrófilos y las células endoteliales, y la **IL-10** reduce las citocinas inflamatorias, la coestimulación y el MHC-II de las DC y los macrófagos. El segundo es la **citólisis** del T efector con **granzimas y perforina**. El tercero es la **disrupción metabólica**: con su abundante **CD25** consumen la **IL-2** que necesitan los efectores para proliferar, y además producen **adenosina**. El cuarto es **CTLA-4**, que retira las moléculas **B7 (CD80/CD86)** de la DC y la vuelve tolerogénica. El quinto es **LAG-3**, que impide que la DC madure. Si FOXP3 está mutado aparece el **síndrome IPEX**, una autoinmunidad grave y multiorgánica.
+N: Esquema para dibujar en el examen (para copiarlo a mano junto a la respuesta):
+IMG: inmunologia/herramientas/fuentes/fig_T17/09_tolerancia_oral.png | | 15
+IMG: inmunologia/herramientas/fuentes/fig_T17/10_treg.png | | 14
+
+H2: 2.3 El homing intestinal y los linfocitos intraepiteliales
+N: En los apuntes: Tema 17, apartados 6.1, 6.2 y 7.1.
+P: Los linfocitos que se activan en el GALT tienen que volver a la mucosa intestinal, que es donde actúan. Para eso, durante la activación reciben un **"código postal"**. Las **DC intestinales** transforman la **vitamina A** de la dieta en **ácido retinoico**, que actúa sobre receptores nucleares del linfocito y le hace expresar la integrina **α4β7** y el receptor de quimiocinas **CCR9**. A este proceso se le llama **imprinting**. El linfocito sale a la sangre y, al pasar por los vasos de la mucosa intestinal, la **α4β7** se une a **MAdCAM-1** del endotelio, lo que produce la **adhesión firme**, y el **CCR9** responde a la quimiocina **CCL25**, que se produce en el intestino delgado y dirige la salida del vaso. Una vez fuera, los **CD4 efectores y de memoria** y las **células plasmáticas IgA** se quedan en la **lámina propia**, y los **linfocitos intraepiteliales (IEL)** se anclan al epitelio porque su integrina **CD103** se une a la **E-cadherina** de los enterocitos. Bloquear α4β7 reduce la entrada de linfocitos en el intestino y se usa para frenar la inflamación intestinal crónica.
+P: Los IEL son sobre todo **CD8⁺** y **T γδ**, y actúan con **dos lógicas**. El **IEL convencional**, con **TCRαβ** y **CD8αβ**, reconoce la **infección**: la célula epitelial infectada por un virus presenta péptidos víricos en su **MHC de clase I**, el TCR los reconoce y el IEL la mata con **perforina y granzimas** y por la vía de **Fas**. El **IEL de tipo innato**, **CD8αα** o **TCRγδ**, reconoce el **estrés**: las células epiteliales dañadas, por ejemplo por péptidos de la **gliadina**, expresan **MIC-A y MIC-B**, que se unen al receptor activador **NKG2D** del IEL, con la ayuda de la **IL-15** del epitelio, y el IEL las mata con perforina y granzimas **sin necesitar el TCR**. En los dos casos los IEL eliminan rápidamente las células alteradas pegados al epitelio, **sin esperar a que la infección llegue al ganglio**.
+N: Esquema para dibujar en el examen (para copiarlo a mano junto a la respuesta):
+IMG: inmunologia/herramientas/fuentes/fig_T17/05_homing.png | | 15
+IMG: inmunologia/herramientas/fuentes/fig_T17/06_iel.png | | 14
+
+H1: 3. PREGUNTAS DE EMPAREJAMIENTO (FORMATO DEL TERCER TEST)
+N: Ejercicios con el nivel de un examen de 2 puntos: descripciones indirectas en vez de nombres, opciones que sobran y opciones que se repiten. Las soluciones están al final del documento.
+H2: 3.1 Célula de la mucosa y lo que hace
+N: 10 elementos y 12 opciones: sobran 2. Cada opción se usa una sola vez.
+TABH: Columna A | Columna B
+TAB: **1.** Célula caliciforme | **a)** Lleva microbios enteros de la luz a la cúpula sin destruirlos
+TAB: **2.** Célula de Paneth | **b)** Fabrica la mucina que separa la microbiota del epitelio
+TAB: **3.** Célula M | **c)** Desde el fondo de la cripta libera péptidos que perforan bacterias
+TAB: **4.** Célula en penacho | **d)** Asoma un brazo entre los enterocitos pero nunca sale de la lámina propia
+TAB: **5.** Macrófago CX3CR1⁺ | **e)** Viaja por la linfa al ganglio mesentérico y fabrica ácido retinoico
+TAB: **6.** DC CD103⁺ | **f)** Produce IL-25 y hace una vigilancia rápida del epitelio
+TAB: **7.** Enterocito | **g)** Sella el espacio entre células y lleva TLR en su cara basal
+TAB: **8.** Célula plasmática de la lámina propia | **h)** Secreta un dímero unido por una cadena J
+TAB: **9.** ILC | **i)** Responde a las citocinas del tejido en minutos, sin receptor de antígeno
+TAB: **10.** IEL de tipo innato | **j)** Mata a la célula estresada reconociendo MIC-A/B
+TAB:  | **k)** Transporta la IgG a través de la placenta
+TAB:  | **l)** Madura en el timo y reconoce antígenos propios para generar tolerancia central
+H2: 3.2 ¿Treg, Th17 o IgA?
+N: Cada opción puede usarse una vez, varias veces o ninguna.
+OPC: **Opciones:** **a)** Treg · **b)** Th17 · **c)** Programa de IgA (Tfh → B → plasmática) · **d)** Ninguno de los tres.
+TABH: Enunciado | Opción (escribe la letra)
+TAB: **1.** Se genera con TGF-β, IL-6, IL-1β e IL-23 |
+TAB: **2.** Lo inducen TGF-β, IL-2 y el ácido retinoico |
+TAB: **3.** Necesita la señal CD40L-CD40 y la IL-21 |
+TAB: **4.** Sus citocinas atraen neutrófilos y hacen que el epitelio fabrique más defensinas |
+TAB: **5.** Su efecto final es la exclusión: neutralizar sin inflamar |
+TAB: **6.** Lo favorecen los ácidos grasos de cadena corta de la microbiota |
+TAB: **7.** Necesita IL-12 y produce IFN-γ |
+TAB: **8.** Su falta por mutación de FOXP3 causa el síndrome IPEX |
+TAB: **9.** Su producto aumenta la expresión del pIgR en el epitelio |
+TAB: **10.** Se induce en el ganglio mesentérico frente a una proteína de la leche, sin peligro |
+H2: 3.3 ¿Qué pasaría si…?
+N: 10 elementos y 12 opciones: sobran 2. Cada opción se usa una sola vez.
+TABH: Columna A | Columna B
+TAB: **1.** El TLR4 del enterocito estuviera en la cara apical | **a)** La IgA dimérica no cruzaría el epitelio
+TAB: **2.** Faltara el pIgR | **b)** Inflamación continua frente a la microbiota normal
+TAB: **3.** La IgA dimérica no tuviera cadena J | **c)** Los linfocitos activados en el intestino no volverían a la mucosa
+TAB: **4.** No se cortara el pIgR en la membrana apical | **d)** No se uniría al receptor y no saldría a la luz
+TAB: **5.** La dieta careciera de vitamina A | **e)** La IgA no se liberaría como IgA secretora
+TAB: **6.** Se bloqueara la integrina α4β7 con un anticuerpo | **f)** Entrarían menos linfocitos en la mucosa intestinal
+TAB: **7.** Faltara CD40L | **g)** Solo quedaría la IgA de menor afinidad, frente a la microbiota
+TAB: **8.** Faltara FOXP3 | **h)** Autoinmunidad grave y multiorgánica
+TAB: **9.** El IEL de tipo innato no tuviera NKG2D | **i)** No reconocería MIC-A/B en la célula estresada
+TAB: **10.** El linfocito T efector se quedara sin IL-2 | **j)** No proliferaría
+TAB:  | **k)** La IgG no llegaría al feto
+TAB:  | **l)** El linfocito B no podría presentar en el MHC-II
+H2: 3.4 Molécula y pareja
+N: Cada opción puede usarse una vez, varias veces o ninguna.
+OPC: **Opciones:** **a)** MAdCAM-1 · **b)** CCL25 · **c)** E-cadherina · **d)** MIC-A/B · **e)** CD80/CD86 (B7) · **f)** TACI · **g)** pIgR · **h)** MHC de clase I.
+TABH: Enunciado | Opción (escribe la letra)
+TAB: **1.** Ligando endotelial de la integrina que imprime el ácido retinoico |
+TAB: **2.** Quimiocina del intestino delgado que guía al linfocito que lleva CCR9 |
+TAB: **3.** Lo que une CD103 para anclar al IEL entre los enterocitos |
+TAB: **4.** Lo que ve NKG2D en una célula dañada por la gliadina |
+TAB: **5.** Lo que CTLA-4 de la Treg le quita a la DC |
+TAB: **6.** Receptor del linfocito B que recibe BAFF y APRIL |
+TAB: **7.** Lo que reconoce la cadena J de la IgA dimérica |
+TAB: **8.** Lo que necesita el IEL convencional para ver un péptido vírico |
+TAB: **9.** Lo que reconoce también la IgM pentamérica |
+TAB: **10.** Une la integrina α4β7 para producir la adhesión firme |
+H2: 3.5 Tipo de linfocito T regulador
+N: Cada opción puede usarse una vez, varias veces o ninguna.
+OPC: **Opciones:** **a)** tTreg · **b)** pTreg (iTreg) · **c)** Tr1 · **d)** Th3 · **e)** Todas las Treg FOXP3⁺.
+TABH: Enunciado | Opción (escribe la letra)
+TAB: **1.** Se genera durante la selección en el timo |
+TAB: **2.** Se induce a partir de un T CD4 virgen con TGF-β y ácido retinoico |
+TAB: **3.** No expresa FOXP3 y produce mucha IL-10 |
+TAB: **4.** Se asocia a la tolerancia oral y produce sobre todo TGF-β |
+TAB: **5.** Su programa depende de la IL-2 |
+TAB: **6.** Mantiene la tolerancia frente a los antígenos propios |
+TAB: **7.** Vuelve a la mucosa con α4β7 y CCR9 tras formarse en el ganglio mesentérico |
+TAB: **8.** Es la que se genera frente a los alimentos y la microbiota |
+
+H1: 4. PREGUNTAS TIPO TEST DE PRÁCTICA
+N: Preguntas de práctica basadas en los apuntes del Tema 17, del estilo "¿qué pasaría si…?". Respuesta y explicación debajo de cada una.
+P: **1. ¿Cuál NO forma parte del GALT?** a) Placas de Peyer. b) Folículos linfoides aislados. c) Apéndice. d) Amígdalas y adenoides. e) Ganglios inguinales.
+B: **Respuesta: e.** El GALT drena a los ganglios mesentéricos (apuntes 1.1).
+P: **2. ¿Cuál es el objetivo de la mucosa intestinal frente a la microbiota?** a) Eliminarla por completo. b) Mantenerla en la luz con una inflamación mínima. c) Inflamarse ante cualquier PAMP. d) Dejarla entrar en la lámina propia. e) Ignorarla totalmente.
+B: **Respuesta: b.** La mucosa no busca la esterilidad, sino contener a los microbios en su compartimento (apuntes 1.2).
+P: **3. ¿Qué célula fabrica MUC2?** a) Paneth. b) Caliciforme. c) M. d) Penacho. e) Enterocito.
+B: **Respuesta: b.** Paneth secreta α-defensinas; la célula en penacho, IL-25 (apuntes 2.1).
+P: **4. ¿Por qué el LPS de las bacterias de la luz no inflama el intestino sano?** a) Porque el intestino no tiene TLR4. b) Porque el TLR4 está sobre todo en la cara basolateral y el umbral es alto. c) Porque la IgA destruye el LPS. d) Porque las bacterias comensales no tienen LPS. e) Porque el moco activa a las Treg.
+B: **Respuesta: b.** Un PAMP basolateral o citosólico indica invasión; uno luminal, no (apuntes 3.1).
+P: **5. ¿Qué caracteriza a los macrófagos intestinales?** a) Mucho TLR4 y poca IL-10. b) Mucha IL-10 y poco TLR4: fagocitan sin inflamar. c) No fagocitan. d) Migran al ganglio. e) Producen IL-17.
+B: **Respuesta: b.** Así eliminan lo que cruza sin dañar el tejido (apuntes 3.1).
+P: **6. ¿Qué diferencia a las ILC de los linfocitos T?** a) Tienen TCR más diverso. b) Responden rápido a citocinas locales, sin TCR. c) Solo existen en el timo. d) Producen anticuerpos. e) Necesitan MHC-II.
+B: **Respuesta: b.** No reconocen antígenos (apuntes 3.2).
+P: **7. ¿Qué hace la célula M?** a) Secreta defensinas. b) Transporta microbios enteros de la luz a la cúpula por transcitosis. c) Presenta antígeno en el MHC-II al T. d) Fabrica IgA. e) Produce moco.
+B: **Respuesta: b.** Quien presenta después es la DC de la cúpula (apuntes 4.1).
+P: **8. ¿Qué diferencia al macrófago CX3CR1⁺ de la DC CD103⁺?** a) El macrófago migra al ganglio y la DC no. b) El macrófago es residente y la DC es migratoria. c) Ninguno capta antígeno. d) La DC no fabrica ácido retinoico. e) Los dos son iguales.
+B: **Respuesta: b.** El macrófago capta y transfiere; la DC lleva el antígeno al ganglio con CCR7 (apuntes 4.2).
+P: **9. ¿Qué combinación de citocinas induce Th17?** a) TGF-β + ácido retinoico + IL-2. b) TGF-β + IL-6 (+ IL-1β, IL-23). c) IL-12 sola. d) IL-4 sola. e) IL-10 + TGF-β.
+B: **Respuesta: b.** La opción a induce Treg (apuntes 5.1).
+P: **10. ¿Qué metabolitos bacterianos favorecen la expansión de Treg?** a) LPS. b) Flagelina. c) Ácidos grasos de cadena corta. d) Gliadina. e) IL-25.
+B: **Respuesta: c.** Los producen comensales como Clostridium (apuntes 5.2).
+P: **11. ¿Qué imprime el "código postal" intestinal en un linfocito?** a) La IL-2. b) El ácido retinoico derivado de la vitamina A. c) La IL-17. d) El TGF-β solo. e) La IgA.
+B: **Respuesta: b.** Hace que expresen α4β7 y CCR9 (apuntes 6.1).
+P: **12. ¿Con qué se une la integrina α4β7?** a) E-cadherina. b) MAdCAM-1. c) CCL25. d) ICAM-1. e) MIC-A.
+B: **Respuesta: b.** CCR9 se une a CCL25 y CD103 a la E-cadherina (apuntes 6.2).
+P: **13. ¿Qué ancla a los IEL al epitelio?** a) α4β7 con MAdCAM-1. b) CD103 con la E-cadherina. c) CCR9 con CCL25. d) NKG2D con MIC-A. e) pIgR con la cadena J.
+B: **Respuesta: b.** CD103 es la integrina αEβ7 (apuntes 6.2).
+P: **14. Un IEL CD8αα mata a un enterocito dañado por la gliadina sin usar su TCR. ¿Qué reconoce?** a) Péptido en MHC-I. b) MIC-A/B con NKG2D. c) IgA. d) CD80. e) MAdCAM-1.
+B: **Respuesta: b.** La IL-15 lo potencia (apuntes 7.1).
+P: **15. ¿Qué caracteriza al cambio a IgA independiente de linfocitos T?** a) Ocurre en el centro germinal y da alta afinidad. b) Ocurre en la lámina propia, usa BAFF/APRIL y da menor afinidad. c) Necesita CD40L. d) Produce IgE. e) No existe.
+B: **Respuesta: b.** Es importante frente a la microbiota (apuntes 8.1).
+P: **16. ¿Qué es el componente secretor?** a) La cadena J. b) El fragmento del pIgR que queda unido a la IgA tras cortarse. c) La región Fc de la IgA. d) Una enzima del moco. e) El receptor FcRn.
+B: **Respuesta: b.** Protege a la IgA de las proteasas y la retiene en el moco (apuntes 8.2).
+P: **17. ¿Qué anticuerpo NO usa el pIgR?** a) IgA dimérica. b) IgM pentamérica. c) IgG. d) IgA secretora en formación. e) Ninguno.
+B: **Respuesta: c.** La IgG usa el FcRn; el pIgR transporta las Ig con cadena J (apuntes 8.2).
+P: **18. ¿Qué hace la IgA secretora en la luz?** a) Activa el complemento y produce inflamación. b) Bloquea la adhesión, neutraliza toxinas y virus y facilita su eliminación sin inflamar. c) Lisa bacterias por ADCC. d) Activa a los mastocitos. e) Cruza a la sangre.
+B: **Respuesta: b.** Es la exclusión inmunitaria (apuntes 8.3).
+P: **19. En la tolerancia oral, ¿qué se genera en el ganglio mesentérico frente al antígeno de la comida?** a) Th17. b) pTreg FOXP3⁺ con TGF-β y ácido retinoico. c) Th1. d) IgE. e) Linfocitos T CD8 citotóxicos.
+B: **Respuesta: b.** Además, otros clones quedan anérgicos o se eliminan (apuntes 9.1).
+P: **20. ¿Qué mecanismo de las Treg retira B7 (CD80/CD86) de la DC?** a) IL-10. b) Granzimas. c) CTLA-4. d) LAG-3. e) CD25.
+B: **Respuesta: c.** LAG-3 impide que la DC madure; CD25 sirve para consumir IL-2 (apuntes 9.3).
+
+H1: SOLUCIONES DE LOS EJERCICIOS DE EMPAREJAMIENTO
+P: **3.1 Célula de la mucosa y lo que hace:** 1-b · 2-c · 3-a · 4-f · 5-d · 6-e · 7-g · 8-h · 9-i · 10-j. Sobran: k, l.
+P: **3.2 ¿Treg, Th17 o IgA?:** 1-b · 2-a · 3-c · 4-b · 5-c · 6-a · 7-d · 8-a · 9-b · 10-a.
+P: **3.3 ¿Qué pasaría si…?:** 1-b · 2-a · 3-d · 4-e · 5-c · 6-f · 7-g · 8-h · 9-i · 10-j. Sobran: k, l.
+P: **3.4 Molécula y pareja:** 1-a · 2-b · 3-c · 4-d · 5-e · 6-f · 7-g · 8-h · 9-g · 10-a.
+P: **3.5 Tipo de linfocito T regulador:** 1-a · 2-b · 3-c · 4-d · 5-e · 6-a · 7-b · 8-b.

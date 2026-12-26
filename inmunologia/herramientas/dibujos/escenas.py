@@ -19,6 +19,11 @@ COL = {
     "epitelio": hex2rgb("#f1cfb8"), "virus": hex2rgb("#d07a6a"), "bacteria": hex2rgb("#d9a066"),
     "mhc": hex2rgb("#e7c64a"), "tcr": hex2rgb("#3d9a5b"), "cd40": hex2rgb("#6c8ebf"),
     "cd40l": hex2rgb("#d35454"), "itam": hex2rgb("#f4d03f"), "infectada": hex2rgb("#f0b0a0"),
+    "enterocito": hex2rgb("#f3d2bd"), "caliz": hex2rgb("#d9e4f2"), "mucina": hex2rgb("#bcd3ee"),
+    "paneth": hex2rgb("#f0c2a8"), "gran_paneth": hex2rgb("#c0392b"), "celM": hex2rgb("#e9dcc3"),
+    "dc": hex2rgb("#f2a65a"), "treg": hex2rgb("#e47c8a"), "th17": hex2rgb("#7fb2e5"),
+    "iga": hex2rgb("#2f8f83"), "iga_l": hex2rgb("#8fd1c6"), "jota": hex2rgb("#f4d03f"),
+    "sc": hex2rgb("#6ab04c"), "endotelio": hex2rgb("#e9a6a0"), "comensal": hex2rgb("#9cc76b"),
 }
 
 
@@ -360,3 +365,144 @@ def anillo_adn(esc, centro, Rc, segmentos, radio=40, n_vueltas=6):
             idx = int(np.searchsorted(acum / acum[-1], frac))
             rgb.append(segmentos[min(idx, len(segmentos) - 1)][1])
         esc.esferas(np.array(P), 8, np.array(rgb), obj=esc.nuevo_obj(), brillo=0.25)
+
+
+# ------------------------------------------------------------------ epitelio intestinal (Tema 17)
+def _columna(esc, apex, n, alto, ancho, color, obj, perfil=None, z=0.0):
+    """Célula cilíndrica orientada: cadena de esferas del ápice a la base (mismo objeto = superficie lisa)."""
+    k = max(6, int(alto / (ancho * 0.07)))
+    t = np.linspace(0, 1, k)
+    r = np.full(k, ancho * 0.52) if perfil is None else perfil(t) * ancho * 0.52
+    P = np.array([[apex[0] + n[0] * alto * tt, apex[1] + n[1] * alto * tt, z] for tt in t])
+    # la sección redondeada en los extremos
+    r = r * np.clip(np.minimum(t, 1 - t) * 9 + 0.55, 0, 1)
+    esc.esferas(P, r, color, obj=obj, brillo=0.1)
+    return P
+
+
+def epitelio(esc, pts, alto, ancho, color=None, semilla=0, z=0.0, vellos=True, especiales=None, hacia=1):
+    """Epitelio cilíndrico a lo largo de una línea apical pts (N, 2) en píxeles.
+    hacia=1: la base queda a la izquierda del sentido de avance (por debajo si se avanza hacia la derecha).
+    especiales: {índice: función(esc, apex, n, alto, ancho, z)} para caliciformes, Paneth, células M...
+    Devuelve [(apex, normal)] de cada célula."""
+    color = COL["enterocito"] if color is None else color
+    especiales = especiales or {}
+    rng = np.random.default_rng(semilla)
+    pts = np.asarray(pts, float)
+    seg = np.diff(pts, axis=0)
+    L = np.r_[0, np.cumsum(np.hypot(seg[:, 0], seg[:, 1]))]
+    s_cel = np.arange(ancho / 2, L[-1], ancho)
+    cel = []
+    for i, s_ in enumerate(s_cel):
+        x = np.interp(s_, L, pts[:, 0]); y = np.interp(s_, L, pts[:, 1])
+        x2 = np.interp(min(L[-1], s_ + 2), L, pts[:, 0]); y2 = np.interp(min(L[-1], s_ + 2), L, pts[:, 1])
+        x1 = np.interp(max(0, s_ - 2), L, pts[:, 0]); y1 = np.interp(max(0, s_ - 2), L, pts[:, 1])
+        tx, ty = x2 - x1, y2 - y1
+        nn = np.hypot(tx, ty)
+        tx, ty = tx / nn, ty / nn
+        n = np.array([-ty, tx]) * hacia  # hacia la base
+        apex = np.array([x, y])
+        cel.append((apex, n))
+        al = alto(apex, n) if callable(alto) else alto
+        f_esp = especiales(i, apex) if callable(especiales) else especiales.get(i)
+        if f_esp is not None:
+            f_esp(esc, apex, n, al, ancho, z)
+            continue
+        c = color * rng.uniform(0.95, 1.04)
+        _columna(esc, apex, n, al, ancho * 0.98, c, esc.nuevo_obj(), z=z)
+        if vellos:
+            tang = np.array([n[1], -n[0]])
+            for j in np.linspace(-0.38, 0.38, 7):
+                for zz in (-ancho * 0.25, 0, ancho * 0.25):
+                    b = apex + tang * j * ancho - n * ancho * 0.05
+                    P = np.array([[b[0] - n[0] * ancho * 0.07 * q, b[1] - n[1] * ancho * 0.07 * q, z + zz + ancho * 0.25]
+                                  for q in range(4)])
+                    esc.esferas(P, ancho * 0.045, np.clip(c * 1.06, 0, 1), brillo=0.1)
+    return cel
+
+
+def caliciforme(esc, apex, n, alto, ancho, z=0.0):
+    """Célula caliciforme: cáliz ancho lleno de gránulos de mucina que asoman por el ápice."""
+    rng = np.random.default_rng(int(apex[0]))
+    perfil = lambda t: np.interp(t, [0, 0.15, 0.5, 0.75, 1], [0.9, 1.25, 1.2, 0.55, 0.5])
+    _columna(esc, apex, n, alto, ancho, COL["caliz"], esc.nuevo_obj(), perfil=perfil, z=z)
+    for _ in range(26):
+        t = rng.uniform(0.02, 0.45); u = rng.uniform(-0.45, 0.45)
+        tang = np.array([n[1], -n[0]])
+        q = apex + n * alto * t + tang * u * ancho
+        esc.esferas(np.array([[q[0], q[1], z + ancho * 0.45]]), ancho * rng.uniform(0.11, 0.16), COL["mucina"], brillo=0.4)
+    for _ in range(10):  # moco saliendo
+        q = apex - n * ancho * rng.uniform(0.05, 0.6) + np.array([n[1], -n[0]]) * rng.uniform(-0.4, 0.4) * ancho
+        esc.esferas(np.array([[q[0], q[1], z + ancho * 0.3]]), ancho * rng.uniform(0.1, 0.16), COL["mucina"], brillo=0.4)
+
+
+def paneth(esc, apex, n, alto, ancho, z=0.0):
+    """Célula de Paneth (fondo de la cripta): gránulos rojos de defensinas en la parte apical."""
+    rng = np.random.default_rng(int(apex[1]))
+    perfil = lambda t: np.interp(t, [0, 0.4, 1], [1.0, 1.15, 1.05])
+    _columna(esc, apex, n, alto, ancho, COL["paneth"], esc.nuevo_obj(), perfil=perfil, z=z)
+    tang = np.array([n[1], -n[0]])
+    for _ in range(16):
+        t = rng.uniform(0.05, 0.45); u = rng.uniform(-0.38, 0.38)
+        q = apex + n * alto * t + tang * u * ancho
+        esc.esferas(np.array([[q[0], q[1], z + ancho * 0.5]]), ancho * rng.uniform(0.09, 0.13), COL["gran_paneth"], brillo=0.45)
+
+
+def celula_m(esc, apex, n, alto, ancho, z=0.0):
+    """Célula M: sin microvellosidades, con un 'bolsillo' basal donde se alojan linfocitos."""
+    perfil = lambda t: np.interp(t, [0, 0.3, 0.6, 1], [1.0, 0.95, 0.55, 0.5])
+    _columna(esc, apex, n, alto * 0.75, ancho * 1.1, COL["celM"], esc.nuevo_obj(), perfil=perfil, z=z)
+    q = apex + n * alto * 0.78
+    esc.celula((q[0], q[1], z + ancho * 0.35), ancho * 0.36, COL["B"], semilla=3)
+
+
+def penacho(esc, apex, n, alto, ancho, z=0.0):
+    """Célula en penacho (tuft): delgada, con un mechón de microvellosidades largas."""
+    perfil = lambda t: np.interp(t, [0, 0.3, 1], [0.55, 0.8, 1.0])
+    _columna(esc, apex, n, alto, ancho, hex2rgb("#e8c9e0"), esc.nuevo_obj(), perfil=perfil, z=z)
+    tang = np.array([n[1], -n[0]])
+    for j in np.linspace(-0.2, 0.2, 5):
+        b = apex + tang * j * ancho
+        P = np.array([[b[0] - n[0] * ancho * 0.08 * q, b[1] - n[1] * ancho * 0.08 * q, z + ancho * 0.3] for q in range(9)])
+        esc.esferas(P, ancho * 0.05, hex2rgb("#c98bb8"), brillo=0.15)
+
+
+def dendritica(esc, centro, R, color=None, n=8, largo=None, semilla=0, direccion=None):
+    """Célula dendrítica: cuerpo con prolongaciones finas (direccion: vector para alargar una de ellas)."""
+    color = COL["dc"] if color is None else color
+    rng = np.random.default_rng(semilla)
+    largo = R * 3.2 if largo is None else largo
+    esc.celula(centro, R, color, semilla=semilla, bultos=0.07)
+    puntas = []
+    for k in range(n):
+        ang = 2 * np.pi * k / n + rng.normal(0, 0.25)
+        d = np.array([np.cos(ang), np.sin(ang), rng.normal(0, 0.35)])
+        L = largo * rng.uniform(0.6, 1.0)
+        if direccion is not None and k == 0:
+            d = np.r_[np.asarray(direccion, float)[:2], 0.1]; L = np.linalg.norm(direccion)
+        d /= np.linalg.norm(d)
+        pts, p = [], np.array(centro, float)
+        for _ in range(60):
+            d = d + rng.normal(0, 0.03, 3) * (0 if (direccion is not None and k == 0) else 1); d /= np.linalg.norm(d)
+            p = p + d * L / 60
+            pts.append(p.copy())
+        pts = np.array(pts)
+        esc.esferas(pts, np.linspace(R * 0.32, R * 0.1, len(pts)), color, obj=esc.nuevo_obj(), brillo=0.1)
+        puntas.append(pts[-1])
+    return np.array(puntas)
+
+
+def iga_dimero(esc, centro, escala, ang=0, sc=False, ca=True):
+    """IgA dimérica: dos unidades en Y unidas por el Fc con la cadena J; sc=True añade el componente secretor."""
+    c = np.asarray(centro, float)
+    a = np.radians(ang)
+    u = np.array([np.sin(a), -np.cos(a), 0])  # eje de la molécula
+    d = 52 * escala
+    poner_igg(esc, tuple(c + u * d), escala, ang=ang, fab=COL["iga"], colfc=hex2rgb("#1f6b62"), colL=COL["iga_l"], ca=ca)
+    poner_igg(esc, tuple(c - u * d), escala, ang=ang + 180, fab=COL["iga"], colfc=hex2rgb("#1f6b62"), colL=COL["iga_l"], ca=ca)
+    esc.esferas(np.array([c + [0, 0, 6]]), 9 * escala + 2, COL["jota"], brillo=0.4)
+    if sc:
+        t = np.linspace(0, np.pi * 1.3, 18)
+        P = np.array([c + u * (np.cos(tt) * 40 * escala) + np.array([np.cos(a), np.sin(a), 0]) * (28 * escala + np.sin(tt) * 18 * escala) + [0, 0, 14]
+                      for tt in t])
+        esc.esferas(P, 7 * escala + 1.5, COL["sc"], brillo=0.3)
