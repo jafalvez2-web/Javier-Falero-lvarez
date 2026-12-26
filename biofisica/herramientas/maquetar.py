@@ -10,16 +10,15 @@ Es idempotente. Uso: python3 maquetar.py temaNN_apuntes.html [...]
 import re, sys
 
 CSS = '''<style data-maquetar>
-.indice{border-top:3px solid #c3a27a;border-bottom:3px solid #c3a27a;padding:3mm 0 2mm;margin:2mm 0 6mm;font-size:10.5pt;line-height:1.5;break-inside:avoid}
-.indice .tit{font-size:9.5pt;font-weight:700;letter-spacing:.8px;color:#9b7b55;text-transform:uppercase;margin-bottom:2mm}
-.indice ol{margin:0;padding-left:0;list-style:none;columns:2;column-gap:8mm}
-.indice li{break-inside:avoid;margin:0 0 2mm}
-.indice li b{color:#111}
-.indice li span{display:block;color:#666;font-size:9.5pt;line-height:1.35}
-h2.salto{break-before:page;margin-top:0}
-.bloque{break-inside:avoid}
+.indice{margin:10mm 0 18mm;padding:0;break-inside:avoid;font-weight:300}
+.indice .tit{font-size:8.5pt;font-weight:400;letter-spacing:3px;color:#a88a63;text-transform:uppercase;margin-bottom:5mm}
+.indice ol{margin:0;padding:0;list-style:none}
+.indice li{display:flex;align-items:baseline;gap:5mm;padding:2.2mm 0;border-bottom:.4pt solid #e6dccd;font-size:11pt;color:#333;font-weight:300}
+.indice li:first-child{border-top:.4pt solid #e6dccd}
+.indice li i{font-style:normal;color:#b39673;font-size:10pt;min-width:5mm}
 figure,table,.caja,.cero,.pend,.prob,.formula,img{break-inside:avoid}
 p,li{orphans:3;widows:3}
+body{margin:0!important;padding:0!important}
 h2,h3{break-after:avoid}
 </style>'''
 
@@ -63,13 +62,21 @@ def _indice(s):
             secs.append([_cap(_limpio(m.group(1))), []])
         elif secs:
             secs[-1][1].append(_limpio(m.group(2)))
-    items = ''.join(f'<li><b>{n}. {t}</b>' + (f'<span>{" · ".join(sub)}</span>' if sub else '') + '</li>'
-                    for n, (t, sub) in enumerate(secs, 1))
+    items = ''.join(f'<li><i>{n:02d}</i>{t}</li>' for n, (t, sub) in enumerate(secs, 1))
     return f'<div class="indice"><div class="tit">Contenido</div><ol>{items}</ol></div>'
+
+JS = open(__file__.replace('maquetar.py', 'paginar.js')).read()
+
+def _final(s):
+    s = re.sub(r'<style data-maquetar>.*?</style>', lambda m: CSS, s, count=1, flags=re.S)
+    s = s.replace('<h2 class="salto"', '<h2')
+    s = re.sub(r'<script data-paginar>.*?</script>', '', s, flags=re.S)
+    return s.replace('</body>', '<script data-paginar>' + JS + '</script></body>')
 
 def maquetar(s):
     if 'data-maquetar' in s:
-        return re.sub(r'<div class="indice">.*?</ol></div>', lambda m: _indice(s), s, count=1, flags=re.S)
+        s = re.sub(r'<div class="indice">.*?</ol></div>', lambda m: _indice(s), s, count=1, flags=re.S)
+        return _final(s)
     s = _quitar_caja(s)
     s = s.replace('</head>', CSS + '</head>', 1) if '</head>' in s else s.replace('<body>', CSS + '<body>', 1)
     # índice
@@ -92,7 +99,7 @@ def maquetar(s):
         if n[0] == 1:
             return m.group(0)
         return m.group(0).replace('<h2', '<h2 class="salto"', 1) if 'class=' not in m.group(0)[:10] else m.group(0)
-    s = re.sub(r'<h2[^>]*>', h2, s)
+    s = re.sub(r'<h2[^>]*>', h2, s) if False else s
     # agrupar h3 + texto de entrada + primer dibujo
     out, pos = [], 0
     for m in re.finditer(r'<h3[^>]*>.*?</h3>', s, re.S):
@@ -107,7 +114,7 @@ def maquetar(s):
             out.append('<div class="bloque">' + s[m.start():m.end() + fg.end()] + '</div>')
             pos = m.end() + fg.end()
     out.append(s[pos:])
-    return ''.join(out)
+    return _final(''.join(out))
 
 if __name__ == '__main__':
     for p in sys.argv[1:]:

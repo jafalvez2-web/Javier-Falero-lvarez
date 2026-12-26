@@ -40,16 +40,15 @@
 </style>
 <style>.fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;margin:0 .12em;line-height:1.12}.fr>span{display:block;padding:0 .18em;white-space:nowrap}.fr>span:first-child{border-bottom:1.1px solid currentColor;padding-bottom:.05em}.fr>span:last-child{padding-top:.08em}sup .fr,sub .fr{font-size:88%;line-height:1.05}</style>
 <style data-maquetar>
-.indice{border-top:3px solid #c3a27a;border-bottom:3px solid #c3a27a;padding:3mm 0 2mm;margin:2mm 0 6mm;font-size:10.5pt;line-height:1.5;break-inside:avoid}
-.indice .tit{font-size:9.5pt;font-weight:700;letter-spacing:.8px;color:#9b7b55;text-transform:uppercase;margin-bottom:2mm}
-.indice ol{margin:0;padding-left:0;list-style:none;columns:2;column-gap:8mm}
-.indice li{break-inside:avoid;margin:0 0 2mm}
-.indice li b{color:#111}
-.indice li span{display:block;color:#666;font-size:9.5pt;line-height:1.35}
-h2.salto{break-before:page;margin-top:0}
-.bloque{break-inside:avoid}
+.indice{margin:10mm 0 18mm;padding:0;break-inside:avoid;font-weight:300}
+.indice .tit{font-size:8.5pt;font-weight:400;letter-spacing:3px;color:#a88a63;text-transform:uppercase;margin-bottom:5mm}
+.indice ol{margin:0;padding:0;list-style:none}
+.indice li{display:flex;align-items:baseline;gap:5mm;padding:2.2mm 0;border-bottom:.4pt solid #e6dccd;font-size:11pt;color:#333;font-weight:300}
+.indice li:first-child{border-top:.4pt solid #e6dccd}
+.indice li i{font-style:normal;color:#b39673;font-size:10pt;min-width:5mm}
 figure,table,.caja,.cero,.pend,.prob,.formula,img{break-inside:avoid}
 p,li{orphans:3;widows:3}
+body{margin:0!important;padding:0!important}
 h2,h3{break-after:avoid}
 </style></head>
 <body>
@@ -214,7 +213,7 @@ table.tb td{border-bottom:1px solid #e6dccb;padding:5px 6px}
 </style>
 <style>table.tb{border-collapse:collapse;margin:8px auto 14px;font-size:10pt}table.tb td,table.tb th{border:1px solid #d9cbb5;padding:4px 9px;text-align:center}table.tb th{background:#f6efe2;color:#7a5a2e}</style>
 <h1>TEMA 11 : POTENCIAL DE ACCIÓN DE LAS FIBRAS NERVIOSAS</h1>
-<hr class="regla"><div class="indice"><div class="tit">Contenido</div><ol><li><b>1. Lo que necesitas traer de temas anteriores</b><span>Idea 1: Goldman, el tira y afloja · Idea 2: la corriente de cada ion · Los tres canales del tema</span></li><li><b>2. El potencial de acción</b><span>Concepto · Fases del potencial de acción · Dependencia del sodio extracelular · Compuertas de activación e inactivación · Bases iónicas: la secuencia completa</span></li><li><b>3. Cómo se miden las corrientes iónicas</b><span>Técnica de fijación de voltaje («voltage clamp») · Técnica de «patch clamp» o fijación de sello · Corrientes capacitativa y de fuga, y cómo se quitan · Separación de corrientes · Curvas I/V · Conductancias voltaje-dependientes · Corriente de compuerta</span></li><li><b>4. Características generales del potencial de acción</b><span>Umbral de activación · Respuesta autorregenerativa y ley del todo o nada · Período refractario · Propagación sin decremento · De qué depende la amplitud del potencial de acción</span></li><li><b>5. Preguntas y ejercicios resueltos</b></li><li><b>6. Lo que hay que llevar sabido</b></li></ol></div>
+<hr class="regla"><div class="indice"><div class="tit">Contenido</div><ol><li><i>01</i>Lo que necesitas traer de temas anteriores</li><li><i>02</i>El potencial de acción</li><li><i>03</i>Cómo se miden las corrientes iónicas</li><li><i>04</i>Características generales del potencial de acción</li><li><i>05</i>Preguntas y ejercicios resueltos</li><li><i>06</i>Lo que hay que llevar sabido</li></ol></div>
 
 
 
@@ -246,7 +245,7 @@ table.tb td{border-bottom:1px solid #e6dccb;padding:5px 6px}
 
 <p>Lo que repitió el profesor sobre el canal de Na⁺ es esto. Su poro está bordeado por los segmentos S5 y S6. La <b>compuerta de activación</b> la forma el <b>S4</b>, que tiene aminoácidos con carga y se mueve al despolarizar. La <b>compuerta de inactivación</b> es el lazo entre los dominios III y IV, que encuentra un sitio que reconoce y tapa el canal, «que es tanto como bloquear». El de K⁺ voltaje-dependiente no tiene inactivación: solo se abre y se cierra, y lo hace <b>más despacio</b> que el de Na⁺.</p>
 
-<h2 class="salto">2.EL POTENCIAL DE ACCIÓN</h2>
+<h2>2.EL POTENCIAL DE ACCIÓN</h2>
 <div class="bloque"><h3>Concepto</h3>
 <p>Un potencial de acción es un cambio de potencial muy rápido: estamos más o menos a −60 mV, de repente nos vamos a +30 mV, luego se hace «supernegativo» y vuelve, todo en alrededor de un milisegundo. En palabras del profesor: «es la razón por la que yo hablo y vosotros me escucháis, por la que yo ando, por la que muevo los dedos».</p>
 <figure><img src="img/diap03.png" style="max-width:62%"></figure></div>
@@ -307,7 +306,7 @@ table.tb td{border-bottom:1px solid #e6dccb;padding:5px 6px}
 <figure><img src="img/diap09.png" style="max-width:62%"></figure>
 
 
-<h2 class="salto">3.CÓMO SE MIDEN LAS CORRIENTES IÓNICAS</h2>
+<h2>3.CÓMO SE MIDEN LAS CORRIENTES IÓNICAS</h2>
 <div class="bloque"><h3>Técnica de fijación de voltaje («voltage clamp»)</h3>
 <p>Hasta ahora, en el tema 10, dábamos pulsos de <b>corriente</b> y mirábamos el voltaje. Ahora es al revés: fijamos el <b>voltaje</b> y medimos la corriente. ¿Por qué? Porque si el voltaje se moviera, los canales voltaje-dependientes cambiarían a la vez y sería un lío. Con el voltaje quieto podemos ver qué hacen los canales a cada voltaje.</p>
 <figure>
@@ -402,7 +401,7 @@ table.tb td{border-bottom:1px solid #e6dccb;padding:5px 6px}
 
 <p>Los aminoácidos con carga del S4 se mueven hacia arriba al despolarizar, y eso se sabe porque <b>generan una corriente</b>: la corriente de compuerta. No es una corriente a través de la membrana, sino justo en la membrana. En un registro normal es tan pequeña que parece un artefacto, pero existe. Sirve para distinguir problemas. Si no aparece, la compuerta está bloqueada y no se puede mover. Si aparece pero no hay corriente de Na⁺, la compuerta sí se mueve y el problema es otro.</p>
 
-<h2 class="salto">4.CARACTERÍSTICAS GENERALES DEL POTENCIAL DE ACCIÓN</h2>
+<h2>4.CARACTERÍSTICAS GENERALES DEL POTENCIAL DE ACCIÓN</h2>
 <div class="bloque"><h3>Umbral de activación</h3>
 <p>Es el voltaje al que hay que llevar la membrana para que se genere un potencial de acción. Para ser finos, es el voltaje al que se genera el 50 % de las veces, porque justo en el umbral no siempre sale.</p>
 <p>La trampa: no basta con que «se abran canales de Na⁺». «¿Se abren dos canales y ya tenemos umbral? No, hombre». Lo que tiene que pasar es que <b>la entrada de Na⁺ (por los de fuga más los voltaje-dependientes) supere a la salida de K⁺</b>. Es lo que dijo Pablo: «el flujo de sodio gana al flujo de potasio, entonces ya solo puede subir el voltaje».</p>
@@ -480,14 +479,14 @@ table.tb td{border-bottom:1px solid #e6dccb;padding:5px 6px}
 <p>Y la conclusión: como cuando el potencial de acción viaja no cambia nada de eso, ni concentraciones ni densidad de canales, su amplitud no cambia.</p>
 <div class="caja"><div class="tit">Tu respuesta en clase</div><p>Tú propusiste que «al final del axón, si hay menos mielina, se pierde corriente y bajaría». El profesor te dijo: «Recuerda esto para cuando lo veamos, porque <b>no va a ser así</b>». Lo verás en el tema 12: la mielina cambia sobre todo la velocidad. A Marco le contestó algo parecido sobre la resistencia axial: en un potencial pasivo sí bajaría la amplitud, pero en un potencial de acción «se está regenerando continuamente». Cambiará la velocidad, no la amplitud, salvo que haya menos canales.</p></div>
 
-<h2 class="salto">5.PREGUNTAS Y EJERCICIOS RESUELTOS (MÍOS, CON SU ESTILO)</h2>
+<h2>5.PREGUNTAS Y EJERCICIOS RESUELTOS (MÍOS, CON SU ESTILO)</h2>
 <div class="caja"><div class="tit">Ejercicio 1 · E<sub>Na</sub> con poco sodio fuera</div><p>Si [Na⁺]<sub>o</sub> = 140 mM y [Na⁺]<sub>i</sub> = 14 mM, ¿cuánto vale E<sub>Na</sub>? ¿Y si bajo el de fuera al 10 %? (usa 58 mV · log).</p><p>E<sub>Na</sub> = 58 · log(<span class="fr"><span>140</span><span>14</span></span>) = 58 · log 10 = <b>+58 mV</b>. Al 10 %: 58 · log(<span class="fr"><span>14</span><span>14</span></span>) = 58 · log 1 = <b>0 mV</b>. Si doy un pulso a 0 mV con ese baño, el Na⁺ ni entra ni sale: es el truco de la separación de corrientes.</p></div>
 <div class="caja"><div class="tit">Ejercicio 2 · leer una I/V</div><p>Con E<sub>Na</sub> = +55 mV, un pulso a 0 mV da I<sub>Na</sub> = −400 pA y uno a +20 mV da −280 pA. La corriente es menor a +20 mV. ¿Hay menos canales abiertos?</p><p>Calcula g = <span class="fr"><span>I</span><span>V − E</span></span>. A 0 mV: <span class="fr"><span>−400</span><span>0 − 55</span></span> = <b>7,3 nS</b>. A +20 mV: <span class="fr"><span>−280</span><span>20 − 55</span></span> = <b>8 nS</b>. Hay MÁS canales abiertos. La corriente es menor porque la fuerza impulsora ha bajado de 55 a 35 mV. Es justo la trampa que avisó el profesor.</p></div>
 <div class="caja"><div class="tit">Ejercicio 3 · el pico con Goldman</div><p>Con las concentraciones de la figura del tira y afloja: en reposo (P<sub>K</sub>:P<sub>Na</sub>:P<sub>Cl</sub> = 1 : 0,05 : 0,45) sale V<sub>m</sub> = <b>−65 mV</b>. En el pico (1 : 6 : 0,45), <b>+31 mV</b>. Si la mitad de los Na⁺ están inactivados y el K⁺ voltaje-dependiente sigue abierto (2 : 3 : 0,45), <b>+5 mV</b>: es el PA más pequeño del refractario relativo. E<sub>Na</sub> = +61 mV y E<sub>K</sub> = −89 mV: el pico nunca llega a ninguno de los dos.</p></div>
 <div class="caja"><div class="tit">Ejercicio 4 · preguntas cortas tipo examen</div><p><b>a)</b> Pongo TEA. ¿Qué le pasa al PA? Se tapan los de K⁺ voltaje-dependientes: la repolarización se hace mucho más lenta, depende solo de la inactivación del Na⁺ y de los de fuga, y desaparece la posthiperpolarización.<br><b>b)</b> ¿Por qué en el refractario absoluto no sirve un estímulo enorme? Porque los canales de Na⁺ están inactivados, no cerrados: no se pueden abrir.<br><b>c)</b> Doy un pulso de voltage clamp de −60 a −50 mV y veo corriente. ¿De qué es? Capacitativa (los picos de los bordes) y de fuga (el escalón). No hay voltaje-dependientes.<br><b>d)</b> Tengo corriente de compuerta pero no de Na⁺. ¿Qué pasa? La compuerta se mueve, pero el poro no conduce: por ejemplo, está bloqueado por TTX.</p></div>
 
 
-<h2 class="salto">6.LO QUE HAY QUE LLEVAR SABIDO</h2>
+<h2>6.LO QUE HAY QUE LLEVAR SABIDO</h2>
 <ul>
 <li>Vm siempre entre E<sub>K</sub> y E<sub>Na</sub>, más cerca del más permeable (Goldman). I = g·(V − E): canales × fuerza impulsora.</li>
 <li>Fases: umbral, despolarización, potencial invertido, repolarización, posthiperpolarización.</li>
@@ -635,5 +634,135 @@ table.tb td{border-bottom:1px solid #e6dccb;padding:5px 6px}
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run); else run();
 })();
 </script>
-</body>
+<script data-paginar>/* Paginador de los apuntes: reparte el contenido en páginas A4 llenas, sin partir nada.
+   - Ningún párrafo, fórmula, recuadro, tabla ni dibujo se parte entre dos páginas.
+   - Los títulos nunca se quedan solos al final de una página (van con lo que sigue).
+   - Si un dibujo o recuadro no cabe en el hueco que queda, ese hueco se rellena con el texto
+     que viene detrás, y el dibujo pasa arriba de la página siguiente (como en los libros).
+     Si casi cabe, se reduce un poco para que entre.
+   Se ejecuta al cargar, antes de imprimir. */
+(function () {
+  function run() {
+    var body = document.body;
+    body.style.margin = '0'; body.style.padding = '0'; body.style.width = '170mm';
+    var probe = document.createElement('div');
+    probe.style.cssText = 'height:250mm;position:absolute;visibility:hidden';
+    body.appendChild(probe);
+    var H = probe.getBoundingClientRect().height;
+    body.removeChild(probe);
+
+    // deshacer agrupaciones previas
+    Array.prototype.slice.call(body.querySelectorAll('div.bloque')).forEach(function (b) {
+      while (b.firstChild) b.parentNode.insertBefore(b.firstChild, b);
+      b.parentNode.removeChild(b);
+    });
+    var units = Array.prototype.slice.call(body.children).filter(function (e) {
+      return !/^(SCRIPT|STYLE|LINK|META)$/.test(e.tagName) && !e.classList.contains('pagina');
+    });
+    units.forEach(function (u) { body.removeChild(u); });
+    var scripts = Array.prototype.slice.call(body.children);
+
+    function isHead(u) { return /^H[1-4]$/.test(u.tagName); }
+    function isFloat(u) {
+      return u.tagName === 'FIGURE' || u.tagName === 'TABLE' ||
+        /\b(caja|pend|cero|prob|indice)\b/.test(u.className);
+    }
+    function isText(u) { return /^(P|UL|OL)$/.test(u.tagName) || /\bformula\b/.test(u.className); }
+
+    var page;
+    function newPage() {
+      page = document.createElement('div');
+      page.className = 'pagina';
+      page.style.cssText = 'height:' + H + 'px;overflow:hidden;break-after:page;page-break-after:always;display:flow-root';
+      body.insertBefore(page, scripts[0] || null);
+    }
+    function fits() { return page.scrollHeight <= H + 0.5; }
+    function put(list) {
+      list.forEach(function (u) { page.appendChild(u); });
+      if (fits()) return true;
+      list.forEach(function (u) { page.removeChild(u); });
+      return false;
+    }
+    function empty() { return page.children.length === 0; }
+    function shrink(u, min) {   // reduce un dibujo hasta que quepa (no menos de min)
+      var el = u.querySelector('svg, img');
+      if (!el) return false;
+      page.appendChild(u);
+      var w0 = el.getBoundingClientRect().width;
+      for (var f = 0.95; f >= min - 1e-6; f -= 0.05) {
+        el.style.maxWidth = (w0 * f) + 'px'; el.style.width = (w0 * f) + 'px';
+        if (fits()) return true;
+      }
+      el.style.maxWidth = ''; el.style.width = '';
+      page.removeChild(u);
+      return false;
+    }
+    function forcePut(u) {      // en página vacía: si aun así no cabe, se reduce lo necesario
+      page.appendChild(u);
+      if (fits()) return;
+      page.removeChild(u);
+      if (!shrink(u, 0.4)) page.appendChild(u);
+    }
+
+    newPage();
+    var i = 0;
+    while (i < units.length) {
+      var u = units[i];
+      if (isHead(u)) {
+        // el título va con lo siguiente (y si lo siguiente es otro título, con el siguiente también)
+        var g = [u], k = i + 1;
+        while (k < units.length && isHead(units[k])) { g.push(units[k]); k++; }
+        if (k < units.length) g.push(units[k]);
+        var next = units[k];
+        if (put(g)) { i = k + 1; continue; }
+        // ¿cabe el título con el dibujo un poco reducido?
+        if (next && isFloat(next) && put(g.slice(0, -1))) {
+          if (shrink(next, 0.8)) { i = k + 1; continue; }
+          // si no: título + el texto que va detrás del dibujo, y el dibujo arriba de la página siguiente
+          var jj = k + 1, puestos = [];
+          while (jj < units.length && isText(units[jj]) && put([units[jj]])) { puestos.push(units[jj]); jj++; }
+          if (puestos.length) {
+            newPage(); forcePut(next);
+            units.splice(i, jj - i);
+            continue;
+          }
+          g.slice(0, -1).forEach(function (x) { page.removeChild(x); });
+        }
+        if (!empty()) newPage();
+        g.forEach(function (x) { page.appendChild(x); });
+        if (!fits()) { page.removeChild(g[g.length - 1]); forcePut(g[g.length - 1]); }
+        i = k + 1; continue;
+      }
+      if (put([u])) { i++; continue; }
+      if (isFloat(u)) {
+        if (u.tagName === 'FIGURE' && shrink(u, 0.82)) { i++; continue; }
+        // rellenar el hueco con el texto que sigue, y el dibujo a la página siguiente
+        var j = i + 1;
+        while (j < units.length && isText(units[j]) && put([units[j]])) j++;
+        newPage();
+        forcePut(u);
+        units.splice(i, j - i);          // quita u y los textos ya colocados
+        units.splice(i, 0);              // (nada más que mover)
+        continue;
+      }
+      // texto que no cabe: a la página siguiente
+      if (!empty()) newPage();
+      forcePut(u);
+      i++;
+    }
+    // la última página sin salto ni altura fija
+    page.style.breakAfter = 'auto'; page.style.pageBreakAfter = 'auto'; page.style.height = 'auto';
+    Array.prototype.slice.call(body.querySelectorAll('.pagina')).forEach(function (p) {
+      p.style.overflow = 'visible';
+      if (!p.children.length) p.parentNode.removeChild(p);
+    });
+    document.documentElement.setAttribute('data-paginado', '1');
+  }
+  function go() {
+    var f = document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve();
+    f.then(function () { setTimeout(run, 50); });
+  }
+  if (document.readyState === 'complete') go(); else window.addEventListener('load', go);
+})();
+</script></body>
 </html>

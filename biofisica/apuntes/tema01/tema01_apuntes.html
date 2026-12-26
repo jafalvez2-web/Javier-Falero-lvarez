@@ -40,16 +40,15 @@
 </style>
 <style>.fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;margin:0 .12em;line-height:1.12}.fr>span{display:block;padding:0 .18em;white-space:nowrap}.fr>span:first-child{border-bottom:1.1px solid currentColor;padding-bottom:.05em}.fr>span:last-child{padding-top:.08em}sup .fr,sub .fr{font-size:88%;line-height:1.05}</style>
 <style data-maquetar>
-.indice{border-top:3px solid #c3a27a;border-bottom:3px solid #c3a27a;padding:3mm 0 2mm;margin:2mm 0 6mm;font-size:10.5pt;line-height:1.5;break-inside:avoid}
-.indice .tit{font-size:9.5pt;font-weight:700;letter-spacing:.8px;color:#9b7b55;text-transform:uppercase;margin-bottom:2mm}
-.indice ol{margin:0;padding-left:0;list-style:none;columns:2;column-gap:8mm}
-.indice li{break-inside:avoid;margin:0 0 2mm}
-.indice li b{color:#111}
-.indice li span{display:block;color:#666;font-size:9.5pt;line-height:1.35}
-h2.salto{break-before:page;margin-top:0}
-.bloque{break-inside:avoid}
+.indice{margin:10mm 0 18mm;padding:0;break-inside:avoid;font-weight:300}
+.indice .tit{font-size:8.5pt;font-weight:400;letter-spacing:3px;color:#a88a63;text-transform:uppercase;margin-bottom:5mm}
+.indice ol{margin:0;padding:0;list-style:none}
+.indice li{display:flex;align-items:baseline;gap:5mm;padding:2.2mm 0;border-bottom:.4pt solid #e6dccd;font-size:11pt;color:#333;font-weight:300}
+.indice li:first-child{border-top:.4pt solid #e6dccd}
+.indice li i{font-style:normal;color:#b39673;font-size:10pt;min-width:5mm}
 figure,table,.caja,.cero,.pend,.prob,.formula,img{break-inside:avoid}
 p,li{orphans:3;widows:3}
+body{margin:0!important;padding:0!important}
 h2,h3{break-after:avoid}
 </style></head>
 <body>
@@ -86,7 +85,7 @@ h2,h3{break-after:avoid}
 </defs></svg>
 
 <h1>TEMA 1 : BIOENERGÉTICA</h1>
-<hr class="regla"><div class="indice"><div class="tit">Contenido</div><ol><li><b>1. Conceptos de partida</b><span>Sistema y entorno · Energía interna, calor y trabajo · El convenio de signos · Estado termodinámico y funciones de estado</span></li><li><b>2. Las leyes de la termodinámica</b><span>Principio cero · Primer principio · Entalpía · Segundo principio</span></li><li><b>3. La energía libre de Gibbs</b><span>Cómo deciden los signos y la temperatura · Dos confusiones que aclara expresamente</span></li><li><b>4. Potencial químico</b><span>El potencial químico de referencia · Energía libre y difusión a través de una membrana · Energía libre y reacciones químicas · Relación con la constante de equilibrio · El caso de la glucosa-6-fosfato</span></li><li><b>5. Acoplamiento de reacciones</b><span>El ejemplo de la sacarosa</span></li><li><b>6. Lo que hay que llevar sabido</b></li></ol></div>
+<hr class="regla"><div class="indice"><div class="tit">Contenido</div><ol><li><i>01</i>Conceptos de partida</li><li><i>02</i>Las leyes de la termodinámica</li><li><i>03</i>La energía libre de Gibbs</li><li><i>04</i>Potencial químico</li><li><i>05</i>Acoplamiento de reacciones</li><li><i>06</i>Lo que hay que llevar sabido</li></ol></div>
 
 
 
@@ -307,7 +306,7 @@ h2,h3{break-after:avoid}
 </div>
 
 <!-- ======================================================= -->
-<h2 class="salto">2.LAS LEYES DE LA TERMODINÁMICA</h2>
+<h2>2.LAS LEYES DE LA TERMODINÁMICA</h2>
 
 <p>Son cuatro principios, y son <b>leyes fenomenológicas</b>: se basan en observaciones empíricas y en la experimentación, no se deducen de principios más fundamentales de la física. Es decir: se han visto cumplirse siempre, y por eso se aceptan.</p>
 
@@ -517,7 +516,7 @@ h2,h3{break-after:avoid}
 <p>Lo que aporta el segundo principio es justo lo que le interesa a la bioenergética: <b>predecir la dirección de los procesos</b>, y saber si son reversibles o irreversibles y favorables o desfavorables.</p>
 
 <!-- ======================================================= -->
-<h2 class="salto">3.LA ENERGÍA LIBRE DE GIBBS</h2>
+<h2>3.LA ENERGÍA LIBRE DE GIBBS</h2>
 
 <p>Es la magnitud que junta las dos anteriores (entalpía y entropía) y responde de una vez a la pregunta del tema: <b>si una reacción ocurrirá de forma espontánea</b> a una temperatura y presión dadas.</p>
 <div class="formula">ΔG = ΔH − T · ΔS</div>
@@ -699,7 +698,7 @@ h2,h3{break-after:avoid}
 </figure>
 
 <!-- ======================================================= -->
-<h2 class="salto">4.POTENCIAL QUÍMICO</h2>
+<h2>4.POTENCIAL QUÍMICO</h2>
 
 <p>El <b>potencial químico</b> (Ḡ o μ) representa la cantidad de energía libre que tiene <b>un mol</b> de una sustancia en un sistema determinado. Para una sustancia pura es simplemente la energía libre dividida por el número de moles:</p>
 <div class="formula">Ḡ = <span class="fr"><span>G</span><span>n</span></span></div>
@@ -863,7 +862,7 @@ h2,h3{break-after:avoid}
 </div>
 
 <!-- ======================================================= -->
-<h2 class="salto">5.ACOPLAMIENTO DE REACCIONES</h2>
+<h2>5.ACOPLAMIENTO DE REACCIONES</h2>
 
 <p>La otra forma de sacar adelante un proceso desfavorable, además de jugar con las concentraciones: si se <b>acopla</b> una reacción desfavorable con otra fuertemente favorable, el ΔG° del proceso global puede ser negativo. Los ΔG° simplemente <b>se suman</b>:</p>
 <div class="formula">A → B &nbsp; ΔG° = +10 kJ/mol<br>C → D &nbsp; ΔG° = −30 kJ/mol<br><b>A + C → B + D &nbsp; ΔG° = −20 kJ/mol</b></div>
@@ -899,7 +898,7 @@ h2,h3{break-after:avoid}
 <figure><img src="img/diap44.png"></figure>
 
 <!-- ======================================================= -->
-<h2 class="salto">6.LO QUE HAY QUE LLEVAR SABIDO</h2>
+<h2>6.LO QUE HAY QUE LLEVAR SABIDO</h2>
 
 <table>
 <tr><th>Dato</th><th>Valor</th></tr>
@@ -1057,5 +1056,135 @@ h2,h3{break-after:avoid}
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run); else run();
 })();
 </script>
-</body>
+<script data-paginar>/* Paginador de los apuntes: reparte el contenido en páginas A4 llenas, sin partir nada.
+   - Ningún párrafo, fórmula, recuadro, tabla ni dibujo se parte entre dos páginas.
+   - Los títulos nunca se quedan solos al final de una página (van con lo que sigue).
+   - Si un dibujo o recuadro no cabe en el hueco que queda, ese hueco se rellena con el texto
+     que viene detrás, y el dibujo pasa arriba de la página siguiente (como en los libros).
+     Si casi cabe, se reduce un poco para que entre.
+   Se ejecuta al cargar, antes de imprimir. */
+(function () {
+  function run() {
+    var body = document.body;
+    body.style.margin = '0'; body.style.padding = '0'; body.style.width = '170mm';
+    var probe = document.createElement('div');
+    probe.style.cssText = 'height:250mm;position:absolute;visibility:hidden';
+    body.appendChild(probe);
+    var H = probe.getBoundingClientRect().height;
+    body.removeChild(probe);
+
+    // deshacer agrupaciones previas
+    Array.prototype.slice.call(body.querySelectorAll('div.bloque')).forEach(function (b) {
+      while (b.firstChild) b.parentNode.insertBefore(b.firstChild, b);
+      b.parentNode.removeChild(b);
+    });
+    var units = Array.prototype.slice.call(body.children).filter(function (e) {
+      return !/^(SCRIPT|STYLE|LINK|META)$/.test(e.tagName) && !e.classList.contains('pagina');
+    });
+    units.forEach(function (u) { body.removeChild(u); });
+    var scripts = Array.prototype.slice.call(body.children);
+
+    function isHead(u) { return /^H[1-4]$/.test(u.tagName); }
+    function isFloat(u) {
+      return u.tagName === 'FIGURE' || u.tagName === 'TABLE' ||
+        /\b(caja|pend|cero|prob|indice)\b/.test(u.className);
+    }
+    function isText(u) { return /^(P|UL|OL)$/.test(u.tagName) || /\bformula\b/.test(u.className); }
+
+    var page;
+    function newPage() {
+      page = document.createElement('div');
+      page.className = 'pagina';
+      page.style.cssText = 'height:' + H + 'px;overflow:hidden;break-after:page;page-break-after:always;display:flow-root';
+      body.insertBefore(page, scripts[0] || null);
+    }
+    function fits() { return page.scrollHeight <= H + 0.5; }
+    function put(list) {
+      list.forEach(function (u) { page.appendChild(u); });
+      if (fits()) return true;
+      list.forEach(function (u) { page.removeChild(u); });
+      return false;
+    }
+    function empty() { return page.children.length === 0; }
+    function shrink(u, min) {   // reduce un dibujo hasta que quepa (no menos de min)
+      var el = u.querySelector('svg, img');
+      if (!el) return false;
+      page.appendChild(u);
+      var w0 = el.getBoundingClientRect().width;
+      for (var f = 0.95; f >= min - 1e-6; f -= 0.05) {
+        el.style.maxWidth = (w0 * f) + 'px'; el.style.width = (w0 * f) + 'px';
+        if (fits()) return true;
+      }
+      el.style.maxWidth = ''; el.style.width = '';
+      page.removeChild(u);
+      return false;
+    }
+    function forcePut(u) {      // en página vacía: si aun así no cabe, se reduce lo necesario
+      page.appendChild(u);
+      if (fits()) return;
+      page.removeChild(u);
+      if (!shrink(u, 0.4)) page.appendChild(u);
+    }
+
+    newPage();
+    var i = 0;
+    while (i < units.length) {
+      var u = units[i];
+      if (isHead(u)) {
+        // el título va con lo siguiente (y si lo siguiente es otro título, con el siguiente también)
+        var g = [u], k = i + 1;
+        while (k < units.length && isHead(units[k])) { g.push(units[k]); k++; }
+        if (k < units.length) g.push(units[k]);
+        var next = units[k];
+        if (put(g)) { i = k + 1; continue; }
+        // ¿cabe el título con el dibujo un poco reducido?
+        if (next && isFloat(next) && put(g.slice(0, -1))) {
+          if (shrink(next, 0.8)) { i = k + 1; continue; }
+          // si no: título + el texto que va detrás del dibujo, y el dibujo arriba de la página siguiente
+          var jj = k + 1, puestos = [];
+          while (jj < units.length && isText(units[jj]) && put([units[jj]])) { puestos.push(units[jj]); jj++; }
+          if (puestos.length) {
+            newPage(); forcePut(next);
+            units.splice(i, jj - i);
+            continue;
+          }
+          g.slice(0, -1).forEach(function (x) { page.removeChild(x); });
+        }
+        if (!empty()) newPage();
+        g.forEach(function (x) { page.appendChild(x); });
+        if (!fits()) { page.removeChild(g[g.length - 1]); forcePut(g[g.length - 1]); }
+        i = k + 1; continue;
+      }
+      if (put([u])) { i++; continue; }
+      if (isFloat(u)) {
+        if (u.tagName === 'FIGURE' && shrink(u, 0.82)) { i++; continue; }
+        // rellenar el hueco con el texto que sigue, y el dibujo a la página siguiente
+        var j = i + 1;
+        while (j < units.length && isText(units[j]) && put([units[j]])) j++;
+        newPage();
+        forcePut(u);
+        units.splice(i, j - i);          // quita u y los textos ya colocados
+        units.splice(i, 0);              // (nada más que mover)
+        continue;
+      }
+      // texto que no cabe: a la página siguiente
+      if (!empty()) newPage();
+      forcePut(u);
+      i++;
+    }
+    // la última página sin salto ni altura fija
+    page.style.breakAfter = 'auto'; page.style.pageBreakAfter = 'auto'; page.style.height = 'auto';
+    Array.prototype.slice.call(body.querySelectorAll('.pagina')).forEach(function (p) {
+      p.style.overflow = 'visible';
+      if (!p.children.length) p.parentNode.removeChild(p);
+    });
+    document.documentElement.setAttribute('data-paginado', '1');
+  }
+  function go() {
+    var f = document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve();
+    f.then(function () { setTimeout(run, 50); });
+  }
+  if (document.readyState === 'complete') go(); else window.addEventListener('load', go);
+})();
+</script></body>
 </html>

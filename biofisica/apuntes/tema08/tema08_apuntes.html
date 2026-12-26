@@ -40,16 +40,15 @@
 </style>
 <style>.fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;margin:0 .12em;line-height:1.12}.fr>span{display:block;padding:0 .18em;white-space:nowrap}.fr>span:first-child{border-bottom:1.1px solid currentColor;padding-bottom:.05em}.fr>span:last-child{padding-top:.08em}sup .fr,sub .fr{font-size:88%;line-height:1.05}</style>
 <style data-maquetar>
-.indice{border-top:3px solid #c3a27a;border-bottom:3px solid #c3a27a;padding:3mm 0 2mm;margin:2mm 0 6mm;font-size:10.5pt;line-height:1.5;break-inside:avoid}
-.indice .tit{font-size:9.5pt;font-weight:700;letter-spacing:.8px;color:#9b7b55;text-transform:uppercase;margin-bottom:2mm}
-.indice ol{margin:0;padding-left:0;list-style:none;columns:2;column-gap:8mm}
-.indice li{break-inside:avoid;margin:0 0 2mm}
-.indice li b{color:#111}
-.indice li span{display:block;color:#666;font-size:9.5pt;line-height:1.35}
-h2.salto{break-before:page;margin-top:0}
-.bloque{break-inside:avoid}
+.indice{margin:10mm 0 18mm;padding:0;break-inside:avoid;font-weight:300}
+.indice .tit{font-size:8.5pt;font-weight:400;letter-spacing:3px;color:#a88a63;text-transform:uppercase;margin-bottom:5mm}
+.indice ol{margin:0;padding:0;list-style:none}
+.indice li{display:flex;align-items:baseline;gap:5mm;padding:2.2mm 0;border-bottom:.4pt solid #e6dccd;font-size:11pt;color:#333;font-weight:300}
+.indice li:first-child{border-top:.4pt solid #e6dccd}
+.indice li i{font-style:normal;color:#b39673;font-size:10pt;min-width:5mm}
 figure,table,.caja,.cero,.pend,.prob,.formula,img{break-inside:avoid}
 p,li{orphans:3;widows:3}
+body{margin:0!important;padding:0!important}
 h2,h3{break-after:avoid}
 </style></head>
 <body>
@@ -187,7 +186,7 @@ table.tb th{background:#efe4d2;color:#5a3d1a;padding:5px 6px;text-align:left}
 table.tb td{border-bottom:1px solid #e6dccb;padding:5px 6px}
 </style>
 <h1>TEMA 8 : ENERGÉTICA DEL TRANSPORTE</h1>
-<hr class="regla"><div class="indice"><div class="tit">Contenido</div><ol><li><b>1. Energética del transporte de iones</b><span>Las dos contribuciones al ΔG · La regla de los signos · Ejemplo: sacar sodio de un glóbulo rojo · Energía liberada en la hidrólisis del ATP · Cuántos iones por cada ATP</span></li><li><b>2. Transporte activo</b><span>Bomba, cotransportador e intercambiador: cómo distinguirlos · Principales bombas iónicas o ATPasas</span></li><li><b>3. La ATPasa Na⁺/K⁺</b><span>Funciones · Estructura · Características · Dinámica: el ciclo de una bomba de tipo P · Energética de la bomba Na⁺/K⁺ ATPasa y rendimiento · Inhibición por esteroides cardiotónicos</span></li><li><b>4. Las ATPasas de calcio</b><span>La ATPasa de calcio del retículo (SERCA) · La ATPasa de calcio de la membrana plasmática (PMCA) · Dinámica de la SERCA · El fosfolambano</span></li><li><b>5. Otras ATPasas del organismo</b><span>La ATPasa K⁺/H⁺ · La ATPasa de H⁺ vesicular · Resumen de las cinco ATPasas</span></li><li><b>6. Transporte activo secundario</b><span>Cotransporte: la glucosa en el epitelio renal e intestinal · Intercambiadores</span></li><li><b>7. Lo que hay que llevar sabido</b></li></ol></div>
+<hr class="regla"><div class="indice"><div class="tit">Contenido</div><ol><li><i>01</i>Energética del transporte de iones</li><li><i>02</i>Transporte activo</li><li><i>03</i>La ATPasa Na⁺/K⁺</li><li><i>04</i>Las ATPasas de calcio</li><li><i>05</i>Otras ATPasas del organismo</li><li><i>06</i>Transporte activo secundario</li><li><i>07</i>Lo que hay que llevar sabido</li></ol></div>
 
 
 
@@ -262,7 +261,7 @@ table.tb td{border-bottom:1px solid #e6dccb;padding:5px 6px}
 
 <p>El cociente casi nunca sale entero, y hay que quedarse con el <b>entero de abajo</b>: no se puede hidrolizar media molécula de ATP, así que por cada ATP el número de iones transportados tiene que ser entero y no puede pasarse de la energía disponible. Con 6,85 la respuesta es 6, no 7.</p>
 
-<h2 class="salto">2.TRANSPORTE ACTIVO</h2>
+<h2>2.TRANSPORTE ACTIVO</h2>
 <p>Recordando lo del tema 5, el transporte activo tiene tres rasgos: se realiza <b>en contra del gradiente electroquímico</b>, necesita <b>aporte de energía</b> y necesita <b>proteínas transportadoras</b>. Y hay dos tipos, según de dónde salga esa energía:</p>
 <p><b>Transporte activo primario</b>: la energía procede directamente de la hidrólisis del ATP, y lo llevan a cabo las <b>bombas iónicas</b>. <b>Transporte activo secundario o acoplado</b>: la energía procede de la disipación de un gradiente iónico creado antes. Si las dos moléculas van en el mismo sentido es <b>simporte</b> o cotransporte; si van en sentidos contrarios, <b>antiporte</b> o contratransporte.</p>
 <figure>
@@ -305,7 +304,7 @@ table.tb td{border-bottom:1px solid #e6dccb;padding:5px 6px}
 </figure></div>
 
 
-<h2 class="salto">3.LA ATPasa Na⁺/K⁺</h2>
+<h2>3.LA ATPasa Na⁺/K⁺</h2>
 <h3>Funciones</h3>
 <p>Es muy <b>ubicua</b>: está en todas las células. Mantiene el sodio intracelular bajo y el potasio intracelular alto, y de ese mantenimiento se derivan tres funciones celulares:</p>
 <p><b>1.</b> Proporciona energía para el transporte de Na⁺ acoplado de otras moléculas, es decir, es la que hace posible todo el transporte activo secundario. <b>2.</b> Permite mantener el potencial de membrana y producir potenciales de acción, necesarios para el funcionamiento de nervios y músculo. <b>3.</b> Contribuye al mantenimiento del volumen celular, ya que la extrusión activa de Na⁺ es importante para mantener el equilibrio osmótico.</p>
@@ -403,7 +402,7 @@ table.tb td{border-bottom:1px solid #e6dccb;padding:5px 6px}
 
 <p>¿Y para qué sirve inhibir la bomba Na⁺/K⁺ ATPasa? Por un lado para el <b>estudio</b>, bloqueándola para ver qué pasa. Por otro, para la <b>aplicación clínica</b>: es el fundamento del uso de los digitálicos en cardiología.</p>
 
-<h2 class="salto">4.LAS ATPasas DE CALCIO</h2>
+<h2>4.LAS ATPasas DE CALCIO</h2>
 <p>Las dos bombas de calcio, la del retículo y la de la membrana plasmática, tienen la misma función: conseguir que el <b>calcio intracelular sea de muy baja concentración</b>. Fuera está en el orden milimolar y dentro en el orden nanomolar.</p>
 <p>Y el motivo de tanto empeño es que el calcio es una <b>señal intracelular, un segundo mensajero</b>. Para funcionar como señal necesita poder cambiar de concentración desde un nivel basal muy bajo: precisamente porque el gradiente es de unas 10 000 veces, en cuanto se abre una vía entra muchísimo calcio en proporción y la señal es enorme.</p>
 <figure>
@@ -449,7 +448,7 @@ table.tb td{border-bottom:1px solid #e6dccb;padding:5px 6px}
 
 <p>Adelantándose al temario, el profesor planteó en clase la situación del músculo cardíaco. Si entra mucho calcio a la célula, el calcio hace su función (la contracción) pero hay que eliminarlo rápidamente, y una de las formas es volver a meterlo en el retículo. Entonces, cuando llega la señal de que el corazón se contraiga con fuerza, ¿cómo tiene que estar el fosfolambano? <b>Fosforilado</b>, porque es cuando la bomba SERCA funciona a tope. Ya se verá que existe una ruta enzimática para fosforilarlo justo en ese momento.</p>
 
-<h2 class="salto">5.OTRAS ATPasas DEL ORGANISMO</h2>
+<h2>5.OTRAS ATPasas DEL ORGANISMO</h2>
 <div class="bloque"><h3>La ATPasa K⁺/H⁺</h3>
 <p><b>Estequiometría</b>: por cada ATP bombea <b>1 H⁺ fuera de la célula y 1 K⁺ hacia dentro</b>. Es electroneutra. Funciona de forma similar a la ATPasa Na⁺/K⁺, con los mismos dos estados: también es de <b>tipo P</b>. Es muy importante en las <b>células parietales del estómago</b>, para la secreción de ClH del jugo gástrico. Es la diana terapéutica del <b>omeprazol</b> y de los demás inhibidores de la bomba de protones.</p>
 <figure>
@@ -478,7 +477,7 @@ table.tb td{border-bottom:1px solid #e6dccb;padding:5px 6px}
 <p class="pend">(*) La SERCA mueve carga neta, pero entre el citosol y el retículo: no cambia el potencial de la membrana plasmática. Tabla de resumen mía con los datos de las diapositivas.</p>
 
 
-<h2 class="salto">6.TRANSPORTE ACTIVO SECUNDARIO</h2>
+<h2>6.TRANSPORTE ACTIVO SECUNDARIO</h2>
 <p>En el transporte activo secundario se <b>disipa un gradiente para transportar otra molécula en contra del suyo</b>. La energía no se gasta en el momento, pero antes hubo que gastarla para crear ese gradiente, y por eso sigue siendo transporte activo. Hay dos variantes, según el sentido relativo de las dos moléculas: <b>cotransporte o simporte</b> (el ion cotransportado y la molécula transportada van en el mismo sentido) y <b>antiporte o contratransporte</b> (van en sentidos contrarios). En los dos casos se habla de <b>transporte acoplado</b>.</p>
 <figure><img src="img/diap20.png" style="max-width:55%"></figure>
 
@@ -525,7 +524,7 @@ table.tb td{border-bottom:1px solid #e6dccb;padding:5px 6px}
 </figure>
 
 
-<h2 class="salto">7.LO QUE HAY QUE LLEVAR SABIDO</h2>
+<h2>7.LO QUE HAY QUE LLEVAR SABIDO</h2>
 <ul>
 <li>ΔG = RT ln (<span class="fr"><span>C₂</span><span>C₁</span></span>) + zF (V₂ − V₁): «a donde voy menos de donde vengo». Negativo, espontáneo; positivo, cuesta. Sin ΔG° porque se cancela.</li>
 <li>RT a 37 °C = 2577 J/mol. Na⁺ fuera del eritrocito: +6,80 + 0,97 = +7,76 kJ/mol.</li>
@@ -671,5 +670,135 @@ table.tb td{border-bottom:1px solid #e6dccb;padding:5px 6px}
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run); else run();
 })();
 </script>
-</body>
+<script data-paginar>/* Paginador de los apuntes: reparte el contenido en páginas A4 llenas, sin partir nada.
+   - Ningún párrafo, fórmula, recuadro, tabla ni dibujo se parte entre dos páginas.
+   - Los títulos nunca se quedan solos al final de una página (van con lo que sigue).
+   - Si un dibujo o recuadro no cabe en el hueco que queda, ese hueco se rellena con el texto
+     que viene detrás, y el dibujo pasa arriba de la página siguiente (como en los libros).
+     Si casi cabe, se reduce un poco para que entre.
+   Se ejecuta al cargar, antes de imprimir. */
+(function () {
+  function run() {
+    var body = document.body;
+    body.style.margin = '0'; body.style.padding = '0'; body.style.width = '170mm';
+    var probe = document.createElement('div');
+    probe.style.cssText = 'height:250mm;position:absolute;visibility:hidden';
+    body.appendChild(probe);
+    var H = probe.getBoundingClientRect().height;
+    body.removeChild(probe);
+
+    // deshacer agrupaciones previas
+    Array.prototype.slice.call(body.querySelectorAll('div.bloque')).forEach(function (b) {
+      while (b.firstChild) b.parentNode.insertBefore(b.firstChild, b);
+      b.parentNode.removeChild(b);
+    });
+    var units = Array.prototype.slice.call(body.children).filter(function (e) {
+      return !/^(SCRIPT|STYLE|LINK|META)$/.test(e.tagName) && !e.classList.contains('pagina');
+    });
+    units.forEach(function (u) { body.removeChild(u); });
+    var scripts = Array.prototype.slice.call(body.children);
+
+    function isHead(u) { return /^H[1-4]$/.test(u.tagName); }
+    function isFloat(u) {
+      return u.tagName === 'FIGURE' || u.tagName === 'TABLE' ||
+        /\b(caja|pend|cero|prob|indice)\b/.test(u.className);
+    }
+    function isText(u) { return /^(P|UL|OL)$/.test(u.tagName) || /\bformula\b/.test(u.className); }
+
+    var page;
+    function newPage() {
+      page = document.createElement('div');
+      page.className = 'pagina';
+      page.style.cssText = 'height:' + H + 'px;overflow:hidden;break-after:page;page-break-after:always;display:flow-root';
+      body.insertBefore(page, scripts[0] || null);
+    }
+    function fits() { return page.scrollHeight <= H + 0.5; }
+    function put(list) {
+      list.forEach(function (u) { page.appendChild(u); });
+      if (fits()) return true;
+      list.forEach(function (u) { page.removeChild(u); });
+      return false;
+    }
+    function empty() { return page.children.length === 0; }
+    function shrink(u, min) {   // reduce un dibujo hasta que quepa (no menos de min)
+      var el = u.querySelector('svg, img');
+      if (!el) return false;
+      page.appendChild(u);
+      var w0 = el.getBoundingClientRect().width;
+      for (var f = 0.95; f >= min - 1e-6; f -= 0.05) {
+        el.style.maxWidth = (w0 * f) + 'px'; el.style.width = (w0 * f) + 'px';
+        if (fits()) return true;
+      }
+      el.style.maxWidth = ''; el.style.width = '';
+      page.removeChild(u);
+      return false;
+    }
+    function forcePut(u) {      // en página vacía: si aun así no cabe, se reduce lo necesario
+      page.appendChild(u);
+      if (fits()) return;
+      page.removeChild(u);
+      if (!shrink(u, 0.4)) page.appendChild(u);
+    }
+
+    newPage();
+    var i = 0;
+    while (i < units.length) {
+      var u = units[i];
+      if (isHead(u)) {
+        // el título va con lo siguiente (y si lo siguiente es otro título, con el siguiente también)
+        var g = [u], k = i + 1;
+        while (k < units.length && isHead(units[k])) { g.push(units[k]); k++; }
+        if (k < units.length) g.push(units[k]);
+        var next = units[k];
+        if (put(g)) { i = k + 1; continue; }
+        // ¿cabe el título con el dibujo un poco reducido?
+        if (next && isFloat(next) && put(g.slice(0, -1))) {
+          if (shrink(next, 0.8)) { i = k + 1; continue; }
+          // si no: título + el texto que va detrás del dibujo, y el dibujo arriba de la página siguiente
+          var jj = k + 1, puestos = [];
+          while (jj < units.length && isText(units[jj]) && put([units[jj]])) { puestos.push(units[jj]); jj++; }
+          if (puestos.length) {
+            newPage(); forcePut(next);
+            units.splice(i, jj - i);
+            continue;
+          }
+          g.slice(0, -1).forEach(function (x) { page.removeChild(x); });
+        }
+        if (!empty()) newPage();
+        g.forEach(function (x) { page.appendChild(x); });
+        if (!fits()) { page.removeChild(g[g.length - 1]); forcePut(g[g.length - 1]); }
+        i = k + 1; continue;
+      }
+      if (put([u])) { i++; continue; }
+      if (isFloat(u)) {
+        if (u.tagName === 'FIGURE' && shrink(u, 0.82)) { i++; continue; }
+        // rellenar el hueco con el texto que sigue, y el dibujo a la página siguiente
+        var j = i + 1;
+        while (j < units.length && isText(units[j]) && put([units[j]])) j++;
+        newPage();
+        forcePut(u);
+        units.splice(i, j - i);          // quita u y los textos ya colocados
+        units.splice(i, 0);              // (nada más que mover)
+        continue;
+      }
+      // texto que no cabe: a la página siguiente
+      if (!empty()) newPage();
+      forcePut(u);
+      i++;
+    }
+    // la última página sin salto ni altura fija
+    page.style.breakAfter = 'auto'; page.style.pageBreakAfter = 'auto'; page.style.height = 'auto';
+    Array.prototype.slice.call(body.querySelectorAll('.pagina')).forEach(function (p) {
+      p.style.overflow = 'visible';
+      if (!p.children.length) p.parentNode.removeChild(p);
+    });
+    document.documentElement.setAttribute('data-paginado', '1');
+  }
+  function go() {
+    var f = document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve();
+    f.then(function () { setTimeout(run, 50); });
+  }
+  if (document.readyState === 'complete') go(); else window.addEventListener('load', go);
+})();
+</script></body>
 </html>
