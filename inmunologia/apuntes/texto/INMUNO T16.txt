@@ -1,20 +1,31 @@
 TEMA 16 : GENERACIÓN DE LINFOCITOS B
 EFECTORES
-ÍNDICE
-1. LA IDEA DEL TEMA..........................................................................................................................1
-2. CÓMO LLEGA EL ANTÍGENO AL LINFOCITO B....................................................................... 3
-3. LA ACTIVACIÓN DEL LINFOCITO B............................................................................................ 5
-4. RESPUESTAS T-INDEPENDIENTES..............................................................................................7
-5. RESPUESTAS T-DEPENDIENTES.................................................................................................10
-6. EL CENTRO GERMINAL................................................................................................................12
-7. EL CAMBIO DE ISOTIPO.............................................................................................................. 15
-8. EL DESTINO DEL LINFOCITO B..................................................................................................17
-9. LAS FUNCIONES EFECTORAS DE LOS ANTICUERPOS.........................................................20
+2.º CURSO / PRIMER CUATRIMESTRE
+
+JAVIER FALERO ÁLVAREZ
+
+GRADO EN BIOQUÍMICA · INMUNOLOGÍA
 
 
 
 
-1. LA IDEA DEL TEMA: DEL RECONOCIMIENTO A LOS
+Índice
+
+1   La idea del tema...........................................................................................................2
+2   Cómo llega el antígeno al linfocito B...........................................................................4
+3   La activación del linfocito B.........................................................................................6
+4   Respuestas T-independientes......................................................................................8
+5   Respuestas T-dependientes.......................................................................................11
+6   El centro germinal...................................................................................................... 13
+7   El cambio de isotipo................................................................................................... 17
+8   El destino del linfocito B............................................................................................. 19
+9   Las funciones efectoras de los anticuerpos..............................................................22
+
+
+
+
+1
+1. LA IDEA DEL TEMA: DEL RECONOCIMIENTO A LOS
 
 ANTICUERPOS Y LA MEMORIA
 
@@ -34,11 +45,7 @@ reconocimiento selecciona el clon: de los millones de linfocitos B distintos, so
 
 los pocos cuyo BCR encaja. A continuación el linfocito activado prolifera (expansión
 
-
-
-
- 1
-clonal), de modo que aumenta muchísimo el número de células específicas para ese
+clonal), de modo que aumenta muchísimo el número de células específicas para ese
 
 antígeno.
 
@@ -63,15 +70,14 @@ segunda exposición al mismo antígeno dé una respuesta más rápida y potente.
 
 
 
-    Dibujo propio: el viaje del linfocito B. Reconocer y expandir; después, ruta rápida (IgM pronto) o centro germinal
+2
+    Dibujo propio: el viaje del linfocito B. Reconocer y expandir; después, ruta rápida (IgM pronto) o centro germinal
 
                                               (afinidad, isotipo y memoria).
 
 
 
-
-2
-1.2 Dos estrategias según el antígeno: T-dependiente y T-independiente
+1.2 Dos estrategias según el antígeno: T-dependiente y T-independiente
 
 IMP
 
@@ -94,7 +100,11 @@ devuelve CD40L y citocinas. Solo esta respuesta desarrolla de forma robusta el c
 
 germinal, la alta afinidad, el cambio de isotipo y la memoria.
 
-Con un antígeno T-independiente, típicamente un polisacárido u otro polímero con el
+
+
+
+3
+Con un antígeno T-independiente, típicamente un polisacárido u otro polímero con el
 
 mismo epítopo repetido muchas veces, el linfocito B se activa sin la cooperación de un
 
@@ -107,6 +117,7 @@ idea que recorre todo el tema: el linfocito B reconoce antígeno nativo, mientra
 linfocito T reconoce un péptido procesado presentado en el MHC.
 
 
+
 2. CÓMO LLEGA EL ANTÍGENO AL LINFOCITO B
 
 2.1 En el ganglio: el tamaño del antígeno decide la ruta
@@ -117,11 +128,7 @@ es donde están los B. Los pequeños pasan por unos "tubitos"; los grandes los r
 
 macrófago, que no los destroza y se los pasa a otra célula que los guarda.
 
-
-
-
-3
-El antígeno de los tejidos llega al ganglio por la linfa aferente y alcanza el seno
+El antígeno de los tejidos llega al ganglio por la linfa aferente y alcanza el seno
 
 subcapsular, el espacio que hay justo debajo de la cápsula. Desde ahí, su tamaño decide
 
@@ -150,15 +157,12 @@ eso el órgano que organiza la respuesta depende de por dónde entre el antígen
 de los tejidos, el ganglio; si circula por la sangre, el bazo.
 
 
-
-
-               Dibujo propio: cómo llega el antígeno al folículo del ganglio sin perder su forma.
-
-
-
-
 4
-2.2 En el bazo: la zona marginal
+                Dibujo propio: cómo llega el antígeno al folículo del ganglio sin perder su forma.
+
+
+
+2.2 En el bazo: la zona marginal
 
 En sencillo: el bazo filtra la sangre; en su zona marginal, a medio camino entre la sangre y
 
@@ -179,7 +183,10 @@ transportan después los inmunocomplejos hacia la pulpa blanca y se los entregan
 FDC, que conservan el antígeno nativo durante mucho tiempo.
 
 
-3. LA ACTIVACIÓN DEL LINFOCITO B
+
+
+5
+3. LA ACTIVACIÓN DEL LINFOCITO B
 
 3.1 El BCR da la especificidad; el correceptor y los TLR ajustan la fuerza
 
@@ -210,13 +217,15 @@ receptores tipo Toll (TLR) del propio linfocito B en paralelo al BCR, lo que añ
 
 
 
-5
-Dibujo propio con las estructuras reales (PDB): dos BCR entrecruzados por la pared del microbio, el correceptor CR2-
+Dibujo propio con las estructuras reales (PDB): dos BCR entrecruzados por la pared del microbio, el correceptor CR2-
 
                                           CD19 con C3d y el TLR4 con LPS.
 
 
-3.2 Al activarse, el linfocito B se prepara para hablar con el T
+
+
+6
+3.2 Al activarse, el linfocito B se prepara para hablar con el T
 
 En sencillo: reconocer el antígeno todavía no convierte al B en una fábrica de anticuerpos;
 
@@ -239,7 +248,7 @@ cooperador.
 
 
 
-6
+7
 4. RESPUESTAS T-INDEPENDIENTES
 
 4.1 Los linfocitos B que las hacen
@@ -294,8 +303,7 @@ afinidad y memoria: es la respuesta más refinada pero más lenta.
 
 
 
-
-7
+8
 4.2 TI-1 y TI-2: dos mecanismos distintos IMP
 
 En sencillo: los TI-1 activan al B por dos sitios a la vez (BCR y un TLR); los TI-2 lo activan por
@@ -330,7 +338,7 @@ esta suele ser menos madura que la T-dependiente.
 
 
 
-8
+9
 4.3 Las vacunas conjugadas convierten un polisacárido en una
 
 respuesta T-dependiente
@@ -365,7 +373,7 @@ distintas del mismo conjugado.
 
 
 
-9
+10
 5. RESPUESTAS T-DEPENDIENTES
 
 5.1 El linfocito B y el T se encuentran en la frontera T-B IMP
@@ -406,10 +414,11 @@ eficaz (apartado 7.2).
 
 
 
-10
+11
  Dibujo propio: el B (CCR7↑) y el T (CXCR5↑) se encuentran en la frontera T-B; después, foco extrafolicular o centro
 
                                                      germinal.
+
 
 
 5.2 Tras el encuentro, la respuesta se bifurca
@@ -435,7 +444,7 @@ tiempos complementarios del mismo primer encuentro.
 
 
 
-11
+12
 5.3 Los TFH: los linfocitos T especializados en ayudar a los B
 
 En sencillo: los TFH son linfocitos T CD4 que se especializan en una sola cosa: ayudar a los
@@ -455,6 +464,7 @@ péptido:MHC-II, y el TFH le aporta CD40L e IL-21. Cuanta más ayuda recibe un l
 más sobrevive, más prolifera y más progresa: así la selección convierte la diversidad en
 
 maduración de la afinidad.
+
 
 
 6. EL CENTRO GERMINAL
@@ -479,7 +489,11 @@ regiones variables, de modo que cada célula hija tiene un BCR ligeramente disti
 
 oscura genera variantes, pero todavía no las selecciona.
 
-Tras varias rondas, los linfocitos bajan CXCR4 y suben CXCR5 y pasan a la zona clara
+
+
+
+13
+Tras varias rondas, los linfocitos bajan CXCR4 y suben CXCR5 y pasan a la zona clara
 
 siguiendo la CXCL13. Allí se llaman centrocitos y recuperan el BCR de superficie. Las FDC
 
@@ -487,9 +501,7 @@ retienen antígeno nativo en forma de inmunocomplejos; los linfocitos B con mejo
 
 capturan, lo procesan y presentan péptido:MHC-II a los TFH, que les dan CD40L e IL-21 (y
 
-
-12
-otras citocinas) como señales de supervivencia y proliferación. Los que captan poco
+otras citocinas) como señales de supervivencia y proliferación. Los que captan poco
 
 antígeno reciben poca ayuda y mueren por apoptosis. Los seleccionados vuelven a la
 
@@ -505,7 +517,10 @@ Dibujo propio: el ciclo del centro germinal. Zona oscura (proliferar y mutar) y 
                                              las FDC y la ayuda del TFH).
 
 
-6.2 La hipermutación somática y la maduración de la afinidad IMP
+
+
+14
+6.2 La hipermutación somática y la maduración de la afinidad IMP
 
 En sencillo: AID cambia letras del ADN de la región variable al azar; eso solo crea variedad.
 
@@ -525,9 +540,7 @@ la procesan de forma propensa a error, lo que genera otros tipos de mutaciones. 
 
 mutaciones son muy frecuentes (alrededor de una por cada mil nucleótidos y
 
-
-13
-generación), se concentran en los genes V que se están transcribiendo y afectan a
+generación), se concentran en los genes V que se están transcribiendo y afectan a
 
 menudo a las CDR, las zonas que contactan con el antígeno. Por eso cada clon acaba con
 
@@ -556,20 +569,16 @@ directamente alta afinidad, solo crea la diversidad sobre la que actúa la selec
 
 
 
-   Dibujo propio: la SHM genera variantes (C → U); la competición en la zona clara selecciona; ronda a ronda, la
+15
+ Dibujo propio: la SHM genera variantes (C → U); la competición en la zona clara selecciona; ronda a ronda, la
 
-                                    población se desplaza hacia más afinidad.
-
-
-
-
-14
-La AID y los pasos del cambio de isotipo se ven también en el Tema 8; aquí se ven dentro de la respuesta del linfocito
-
-B.
+                                  población se desplaza hacia más afinidad.
 
 
-7. EL CAMBIO DE ISOTIPO
+
+
+16
+7. EL CAMBIO DE ISOTIPO
 
 7.1 Se conserva la especificidad y cambia la función IMP
 
@@ -606,11 +615,13 @@ queda junto al VDJ.
 
 
 
-15
-       Dibujo propio: cambio de IgM a IgE en cuatro pasos. El ADN entre Sμ y Sε sale como un círculo y se pierde.
+     Dibujo propio: cambio de IgM a IgE en cuatro pasos. El ADN entre Sμ y Sε sale como un círculo y se pierde.
 
 
-7.2 El permiso de CD40 y la orientación de las citocinas
+
+
+17
+7.2 El permiso de CD40 y la orientación de las citocinas
 
 En sencillo: el T da permiso para cambiar (CD40L) y el ambiente decide a qué isotipo se
 
@@ -634,23 +645,17 @@ C usar y qué función tendrá el anticuerpo. La IgD es la excepción: el linfoc
 
 coexpresa IgM e IgD por procesamiento alternativo del ARN, no por cambio de isotipo.
 
- Isotipo                                                     Contexto y función principal
+ Isotipo                                        Contexto y función principal
 
- IgM                                                         Respuesta temprana; activa el complemento.
+ IgM                                            Respuesta temprana; activa el complemento.
 
-                                                             Primera respuesta y la que domina en las T-
+                                                Primera respuesta y la que domina en las T-
 
-                                                             independientes.
+                                                independientes.
 
- IgG                                                         Bacterias y virus; opsonización, fagocitosis y
+ IgG                                            Bacterias y virus; opsonización, fagocitosis y
 
-                                                             complemento. Respuesta sistémica y memoria.
-
-
-
-
-16
- Isotipo                                        Contexto y función principal
+                                                complemento. Respuesta sistémica y memoria.
 
  IgE                                            Helmintos y alergia; degranulación de los
 
@@ -663,7 +668,8 @@ coexpresa IgM e IgD por procesamiento alternativo del ARN, no por cambio de isot
 
 
 
-8. EL DESTINO DEL LINFOCITO B: CÉLULA PLASMÁTICA O
+18
+8. EL DESTINO DEL LINFOCITO B: CÉLULA PLASMÁTICA O
 
 MEMORIA
 
@@ -700,7 +706,7 @@ donde reciben señales de supervivencia.
 
 
 
-17
+19
 8.2 La misma Ig puede ser receptor de membrana o anticuerpo
 
 secretado
@@ -737,7 +743,7 @@ destino de la proteína.
 
 
 
-18
+20
 8.3 La memoria: una segunda respuesta más rápida y potente
 
 En sencillo: la segunda vez que llega el mismo antígeno, el cuerpo no empieza de cero: ya
@@ -770,7 +776,7 @@ IgG, aunque también existe memoria IgM.
 
 
 
-19
+21
 9. LAS FUNCIONES EFECTORAS DE LOS ANTICUERPOS
 
 9.1 El Fab reconoce; el Fc recluta IMP
@@ -795,7 +801,7 @@ conecta el anticuerpo. Con la misma unión al antígeno, el resultado cambia seg
 
 
 
-20
+22
 9.2 Neutralización: impedir el daño antes de que empiece
 
 En sencillo: el anticuerpo tapa la "llave" que el virus o la toxina usan para entrar o actuar, y
@@ -844,7 +850,7 @@ es más eficaz.
 
 
 
-21
+23
 9.4 ADCC: la NK mata la célula recubierta de IgG
 
 En sencillo: la IgG marca una célula infectada o tumoral, y la NK, que no sabe qué antígeno
@@ -895,7 +901,7 @@ isotipo, de la diana y de las células disponibles.
 
 
 
-22
+24
 9.6 La IgE arma primero al mastocito
 
 En sencillo: con la IgE el orden es al revés: el anticuerpo se pega primero al mastocito, y
@@ -952,7 +958,7 @@ uno va a un sitio distinto y hace una cosa distinta.
 
 
 
-23
+25
 Isotipo   Dónde actúa y qué hace
 
 IgA       Mucosas y secreciones. La IgA dimérica cruza
@@ -978,5 +984,5 @@ IgD       Sobre todo como BCR del linfocito B virgen
 
 
 
-24
+26
 

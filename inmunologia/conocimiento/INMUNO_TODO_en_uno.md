@@ -321,15 +321,16 @@ otra cosa. Al final ofrece guardar la explicación completa como archivo
      estructura REAL del PDB (carpeta `dibujos/pdb/`), células como esferas con textura, microvellosidades
      y corte para ver núcleo/retículo, membranas con su bicapa. **Sin leyendas**: el nombre de cada cosa
      se escribe directamente encima o al lado, con una línea fina que la señala.
-35. **Apuntes para subir a Wuolah, maquetación cuadriculada** (petición 2026-12-26). En los tres PDF de
-     cada tema: **nada de "sin transcripción"** ni notas sobre de dónde sale el material, ni ⚠️, ni "tus
-     apuntes". **Índice corto** al principio (solo los apartados 1, 2, 3… con su página, sin subapartados)
-     y un espacio claro antes del primer apartado. **Cuadriculado = páginas llenas y ordenadas**: NO
-     poner cada apartado en página nueva (dejaba medias páginas en blanco y "queda fatal"); el texto
-     sigue seguido, pero **ningún subapartado se parte** si cabe entero en una página (se pasa a la
-     siguiente solo si el hueco que deja es pequeño), ningún dibujo se separa de su pie y, si un dibujo
-     no cabe al final de la página, sube el texto que sigue a rellenar el hueco. Todo esto lo hace
-     `build.py` solo (varias pasadas: tarda ~1 min por PDF).
+35. **Apuntes para subir a Wuolah, maquetación ordenada** (petición 2026-12-26; modelo: sus apuntes
+     de EMM "Tema02_Control_calidad"). En los tres PDF de cada tema: **nada de "sin transcripción"** ni
+     notas sobre de dónde sale el material, ni ⚠️, ni "tus apuntes". **Portada en la página 1**: título,
+     "2.º CURSO / PRIMER CUATRIMESTRE", su nombre, "GRADO EN BIOQUÍMICA · INMUNOLOGÍA" e **índice corto**
+     numerado (solo apartados 1, 2, 3… con su página); el tema empieza en la página 2. **Nunca se parte
+     un párrafo** entre páginas ni un subapartado que quepa entero en una página; **aire entre puntos**
+     (no todo pegado); un poco de blanco entre un punto y otro está bien, pero **nunca media página o
+     una página en blanco**. Lo hace `build.py` solo (varias pasadas, ~2 min por PDF): pasa el
+     subapartado a la página siguiente si el hueco es pequeño, si no encoge su dibujo, y figuras siempre
+     enteras con su pie.
      **Estilo de los dibujos de EMM** (visto en sus apuntes T1 Proteínas y T2 Control de calidad):
      dibujos propios hechos con código, no capturas; la escena real dibujada (bolitas del gel, placa
      con cristales, aguja con gotas…) y no solo cajas; **pasos numerados ①②③ con cajitas de texto

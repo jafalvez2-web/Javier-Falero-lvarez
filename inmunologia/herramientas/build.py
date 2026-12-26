@@ -47,8 +47,9 @@ def _limpio(texto):
 
 
 def entero(p):
-    """Control de viudas y huérfanas (no quedan líneas sueltas)."""
+    """El párrafo nunca se parte entre dos páginas."""
     p.paragraph_format.widow_control = True
+    p.paragraph_format.keep_together = True
     return p
 
 
@@ -58,30 +59,50 @@ def entera(p):
     return entero(p)
 
 
+AZUL_IDX = RGBColor(0x09, 0x09, 0xB9)
+
+
+def portada(doc):
+    """Bajo el título: curso, autor y grado, como en los apuntes de EMM."""
+    for t, color, tam, sp in (("2.º CURSO / PRIMER CUATRIMESTRE", RGBColor(0x33, 0x33, 0x33), 15, 2),
+                              ("JAVIER FALERO ÁLVAREZ", GRIS, 10, 18),
+                              ("GRADO EN BIOQUÍMICA · INMUNOLOGÍA", AZUL_IDX, 10, 0)):
+        q = doc.add_paragraph(style="normal")
+        q.paragraph_format.space_before = Pt(sp)
+        q.paragraph_format.space_after = Pt(0)
+        r = q.add_run(t); r.font.size = Pt(tam); r.font.color.rgb = color
+    q = doc.add_paragraph(style="normal")
+    q.paragraph_format.space_after = Pt(18)
+    pPr = q._p.get_or_add_pPr()
+    bdr = OxmlElement("w:pBdr"); b = OxmlElement("w:bottom")
+    b.set(qn("w:val"), "single"); b.set(qn("w:sz"), "12"); b.set(qn("w:color"), "9AA6C8")
+    bdr.append(b); pPr.append(bdr)
+
+
 def indice(doc, entradas, paginas):
-    """Índice de contenidos: H1 en negrita, H2 sangrados, con puntos guía y número de página."""
+    """Índice de contenidos (solo apartados principales), numerado y con su página, en la portada."""
     from docx.enum.text import WD_TAB_ALIGNMENT, WD_TAB_LEADER
-    p = doc.add_paragraph(style="Heading 1")
-    runs(p, "ÍNDICE")
+    p = doc.add_paragraph(style="Heading 2")
+    r = p.add_run("Índice"); r.font.color.rgb = AZUL_IDX; r.font.size = Pt(16)
+    p.paragraph_format.space_after = Pt(8)
     for nivel, texto in entradas:
         q = doc.add_paragraph(style="normal")
         pf = q.paragraph_format
-        pf.space_before = Pt(3)
+        pf.space_before = Pt(5)
         pf.space_after = Pt(0)
         pf.line_spacing = 1.0
-        pf.left_indent = Cm(0 if nivel == 1 else 0.7)
+        pf.tab_stops.add_tab_stop(Cm(0.9))
         pf.tab_stops.add_tab_stop(Cm(16), WD_TAB_ALIGNMENT.RIGHT, WD_TAB_LEADER.DOTS)
         corto = texto.split(":")[0].split(" (")[0]
-        tam = 10.5
-        runs(q, ("**" + corto + "**") if nivel == 1 else corto, size=tam + 0.5 if nivel == 1 else tam)
-        r = q.add_run("\t" + str(paginas.get(texto, "")))
-        r.font.size = Pt(tam)
-    sep = doc.add_paragraph(style="normal")
-    sep.paragraph_format.space_after = Pt(30)
-    pPr = sep._p.get_or_add_pPr()
-    bdr = OxmlElement("w:pBdr"); b = OxmlElement("w:bottom")
-    b.set(qn("w:val"), "single"); b.set(qn("w:sz"), "6"); b.set(qn("w:color"), "9AA6C8")
-    bdr.append(b); pPr.append(bdr)
+        m = re.match(r"(\d+)\.\s*(.*)", corto)
+        num, nombre = (m.group(1), m.group(2)) if m else ("", corto)
+        nombre = nombre[:1] + nombre[1:].lower() if nombre.isupper() else nombre
+        for sig in ("ADCC", "IgM", "IgG", "IgE", "IgA", "TFH", "B", "T", "CD40", "MHC"):
+            nombre = re.sub(r"\b" + sig.lower() + r"\b", sig, nombre)
+        r = q.add_run(num); r.bold = True; r.font.color.rgb = AZUL_IDX; r.font.size = Pt(11)
+        r = q.add_run("\t" + nombre); r.font.size = Pt(11)
+        r = q.add_run("\t" + str(paginas.get(texto, ""))); r.bold = True; r.font.size = Pt(11)
+    doc.add_page_break()
 
 
 def runs(par, texto, color=None, italic=False, size=None):
@@ -231,15 +252,19 @@ def construir(fuente, salida, paginas=None, mover=None, escala=None, saltos=None
                 runs(pp, t, size=10)
         elif marca == "T":
             runs(doc.add_paragraph(style="Title"), texto)
+            if con_indice:
+                portada(doc)
         elif marca == "H1":
             p = doc.add_paragraph(style="Heading 1")
             p.paragraph_format.keep_with_next = True
+            p.paragraph_format.space_before = Pt(26)
             if (not primer_h1 and "saltos_h1" in cfg) or _limpio(texto) in saltos:
                 p.paragraph_format.page_break_before = True
             primer_h1 = False
             con_imp(p, texto)
         elif marca == "H2":
             p = doc.add_paragraph(style="Heading 2"); p.paragraph_format.keep_with_next = True
+            p.paragraph_format.space_before = Pt(18)
             if _limpio(texto) in saltos:
                 p.paragraph_format.page_break_before = True
             con_imp(p, texto)
@@ -247,7 +272,10 @@ def construir(fuente, salida, paginas=None, mover=None, escala=None, saltos=None
                 if r.text != " IMP":
                     r.font.color.rgb = RGBColor(0x09, 0x09, 0xB9)
         elif marca == "P":
-            runs(entero(doc.add_paragraph(style="normal")), texto)
+            p = entero(doc.add_paragraph(style="normal"))
+            if texto.startswith("**En sencillo"):
+                p.paragraph_format.keep_with_next = True
+            runs(p, texto)
         elif marca == "B":
             viñeta(doc, texto, 0)
         elif marca == "B2":
@@ -343,7 +371,7 @@ def paginas_de(pdf, fuente):
         clave = " ".join(e.split())[:40]
         for i in range(desde, len(textos)):
             t = textos[i]
-            if "ÍNDICE" in t:  # salta las líneas del índice (las que llevan puntos guía)
+            if "Índice" in t or "ÍNDICE" in t:  # salta las líneas del índice (las que llevan puntos guía)
                 t = re.sub(r"[^.]*\.{6,}\s*\d*", " ", t)
             if clave in t:
                 out[e] = i + 1
@@ -377,18 +405,27 @@ def huecos(pdf):
     return culpables
 
 
-def cortes(pdf, fuente, saltos):
+def cortes(pdf, fuente, saltos, escala=None, prohibidos=()):
+    escala = escala or {}
     """Busca el primer subapartado que queda partido entre dos páginas y que cabría entero en una.
     Si moverlo a la página siguiente deja como mucho un tercio de página en blanco, devuelve el título
     ante el que hay que poner el salto (el H1 si el subapartado es el primero de su apartado)."""
     import pymupdf
     tit = []
     previo = None
+    imgs_de, actual, n_i = {}, None, -1
     for l in Path(fuente).read_text(encoding="utf-8").splitlines():
         m_, _, t_ = l.partition(":")
-        if m_ in ("H1", "H2") and not l.startswith("#"):
+        if l.startswith("#"):
+            continue
+        if m_ in ("H1", "H2"):
             tit.append((m_, _limpio(t_), previo))
             previo = m_
+            actual = _limpio(t_) if m_ == "H2" else None
+        elif m_ == "IMG":
+            n_i += 1
+            if actual:
+                imgs_de.setdefault(actual, []).append(n_i)
     doc = pymupdf.open(str(pdf))
     h = doc[0].rect.height
     arriba, abajo = h * 0.085, h * 0.885
@@ -415,23 +452,29 @@ def cortes(pdf, fuente, saltos):
     # fin del documento
     ult = len(doc) - 1
     fin_y = max([b["bbox"][3] for b in doc[ult].get_text("dict")["blocks"] if b["bbox"][3] < abajo] or [arriba])
+    # saltos que ya no hacen falta (el texto de antes cambió) y dejan más de un tercio en blanco
+    for k, (m_, t_, pr, p_, y_) in enumerate(pos):
+        if t_ in saltos and p_ > 0:
+            prev = [b["bbox"][3] for b in doc[p_ - 1].get_text("dict")["blocks"] if arriba < b["bbox"][3] < abajo]
+            if prev and abajo - max(prev) > cuerpo * 0.36:
+                return ("quitar", t_)
     for k, (m_, t_, pr, p_, y_) in enumerate(pos):
         if m_ != "H2" or t_ in saltos:
             continue
         p2, y2 = (pos[k + 1][3], pos[k + 1][4]) if k + 1 < len(pos) else (ult, fin_y)
         if p2 <= p_ or (p2 == p_ + 1 and y2 - arriba < h * 0.03):
-            continue
-        if p2 > p_ + 1:
-            continue  # más largo que una página: se parte igual
-        alto = (abajo - y_) + (y2 - arriba)
-        hueco = y_ - arriba
-        if alto <= cuerpo * 0.97 and (abajo - y_) <= cuerpo * 0.36:
-            # si justo antes está su H1 en la misma página, el salto va antes del H1
-            if k > 0 and pos[k - 1][0] == "H1" and pos[k - 1][3] == p_:
-                if k - 1 == 0:
-                    continue  # el primer apartado se queda debajo del índice
-                return pos[k - 1][1]
-            return t_
+            continue  # entero en su página
+        libre = abajo - y_          # lo que ocupa en la primera página
+        sobra = y2 - arriba          # lo que se va a la siguiente
+        cabe = p2 == p_ + 1 and libre + sobra <= cuerpo * 0.97
+        con_h1 = k > 0 and pos[k - 1][0] == "H1" and pos[k - 1][3] == p_
+        antes = pos[k - 1][1] if con_h1 else t_
+        hueco = abajo - (pos[k - 1][4] if con_h1 else y_)   # lo que quedaría en blanco
+        if hueco <= cuerpo * 0.35 and (cabe or p2 > p_ + 1) and antes not in prohibidos:
+            return ("salto", antes)          # pasa entero a la página siguiente: hueco de menos de media página
+        imgs = imgs_de.get(t_, [])
+        if cabe and imgs and min(escala.get(i, 1.0) for i in imgs) > 0.55:
+            return ("escala", imgs)          # encoge su dibujo para que quepa entero donde está
     return None
 
 
@@ -455,12 +498,18 @@ if __name__ == "__main__":
                 else:
                     escala[k] = max(0.6, escala.get(k, 1.0) * 0.88)
             pags = paginas_de(pdf, fuente) or pags
-        saltos = set()
+        saltos, prohibidos = set(), set()
         for _ in range(40):  # ningún subapartado partido si cabe entero en una página
-            t = cortes(pdf, fuente, saltos)
-            if not t:
+            r = cortes(pdf, fuente, saltos, escala, prohibidos)
+            if not r:
                 break
-            saltos.add(t)
+            if r[0] == "salto":
+                saltos.add(r[1])
+            elif r[0] == "quitar":
+                saltos.discard(r[1]); prohibidos.add(r[1])
+            else:
+                for i in r[1]:
+                    escala[i] = escala.get(i, 1.0) * 0.86
             construir(fuente, salida, pags, mover, escala, saltos)
             pdf = a_pdf(salida)
         pags2 = paginas_de(pdf, fuente)

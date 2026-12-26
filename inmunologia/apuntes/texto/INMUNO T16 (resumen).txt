@@ -1,25 +1,36 @@
 TEMA 16 : GENERACIÓN DE LINFOCITOS B
 EFECTORES (RESUMEN)
+2.º CURSO / PRIMER CUATRIMESTRE
+
+JAVIER FALERO ÁLVAREZ
+
+GRADO EN BIOQUÍMICA · INMUNOLOGÍA
+
+
+
+
 Lo que hay que saberse tal cual. Los dibujos grandes están en los apuntes completos; aquí van los dos que resumen
 
 el tema.
 
 
-ÍNDICE
-1. LA IDEA DEL TEMA..........................................................................................................................1
-2. CÓMO LLEGA EL ANTÍGENO AL B.............................................................................................. 2
-3. LA ACTIVACIÓN DEL B...................................................................................................................3
-4. RESPUESTAS T-INDEPENDIENTES..............................................................................................3
-5. RESPUESTAS T-DEPENDIENTES................................................................................................... 4
-6. EL CENTRO GERMINAL..................................................................................................................5
-7. EL CAMBIO DE ISOTIPO.................................................................................................................6
-8. CÉLULA PLASMÁTICA O MEMORIA...........................................................................................6
-9. FUNCIONES EFECTORAS...............................................................................................................7
+Índice
+
+1     La idea del tema...........................................................................................................2
+2     Cómo llega el antígeno al B......................................................................................... 3
+3     La activación del B....................................................................................................... 4
+4     Respuestas T-independientes......................................................................................4
+5     Respuestas T-dependientes.........................................................................................5
+6     El centro germinal........................................................................................................ 6
+7     El cambio de isotipo..................................................................................................... 7
+8     Célula plasmática o memoria......................................................................................8
+9     Funciones efectoras..................................................................................................... 8
 
 
 
 
-1. LA IDEA DEL TEMA
+1
+1. LA IDEA DEL TEMA
 
 En sencillo: reconocer, multiplicarse y elegir: anticuerpo rápido ya o anticuerpo bueno más
 
@@ -28,24 +39,28 @@ tarde, con memoria.
 
 1.1 El viaje de un linfocito B
 
-     ● El B virgen (BCR IgM + IgD) reconoce antígeno nativo → selección clonal →
+    ● El B virgen (BCR IgM + IgD) reconoce antígeno nativo → selección clonal →
 
-           expansión clonal.
+       expansión clonal.
 
-     ● Ruta rápida (extrafolicular): plasmáticas de vida corta, sobre todo IgM, afinidad
+    ● Ruta rápida (extrafolicular): plasmáticas de vida corta, sobre todo IgM, afinidad
 
-           baja.
+       baja.
 
-     ● Centro germinal: hipermutación + selección + cambio de isotipo → plasmáticas
+    ● Centro germinal: hipermutación + selección + cambio de isotipo → plasmáticas
 
-           de larga vida y B de memoria.
-
-
- 1
-                                    Las dos rutas de la respuesta B.
+       de larga vida y B de memoria.
 
 
-1.2 T-dependiente y T-independiente IMP
+
+
+                                 Las dos rutas de la respuesta B.
+
+
+
+
+2
+1.2 T-dependiente y T-independiente IMP
 
     ● TD (proteínas): el B presenta péptido en MHC-II al T, que le da CD40L + citocinas
 
@@ -56,6 +71,7 @@ tarde, con memoria.
        refinamiento.
 
     ● El B reconoce antígeno nativo; el T, un péptido procesado en el MHC.
+
 
 
 2. CÓMO LLEGA EL ANTÍGENO AL B
@@ -76,16 +92,17 @@ En sencillo: tiene que llegar intacto al folículo.
        epítopos conformacionales).
 
 
-
-2
-2.2 En el bazo
+2.2 En el bazo
 
     ● Zona marginal: macrófagos y B de zona marginal capturan el antígeno de la
 
        sangre (mejor si lleva C3d, que reconoce CR2/CD21) y lo llevan a las FDC.
 
 
-3. LA ACTIVACIÓN DEL B
+
+
+3
+3. LA ACTIVACIÓN DEL B
 
 En sencillo: el BCR da la especificidad; el correceptor y los TLR suben el volumen.
 
@@ -106,6 +123,7 @@ En sencillo: el BCR da la especificidad; el correceptor y los TLR suben el volum
        citocinas) · moverse (↑ CCR7 → hacia la zona T).
 
 
+
 4. RESPUESTAS T-INDEPENDIENTES
 
 En sencillo: azúcares repetidos que activan al B sin el T; respuesta rápida pero pobre.
@@ -122,10 +140,7 @@ En sencillo: azúcares repetidos que activan al B sin el T; respuesta rápida pe
        memoria).
 
 
-
-
-3
-4.2 TI-1 y TI-2 IMP
+4.2 TI-1 y TI-2 IMP
 
     ● TI-1 (ej. LPS → TLR4): BCR + TLR. A dosis alta, activación policlonal (mitógeno).
 
@@ -134,13 +149,17 @@ En sencillo: azúcares repetidos que activan al B sin el T; respuesta rápida pe
        actividad mitogénica.
 
 
-4.3 Vacunas conjugadas
+
+
+4
+4.3 Vacunas conjugadas
 
     ● Polisacárido + proteína transportadora: el BCR ve el polisacárido, el B presenta
 
        un péptido de la proteína al T, que le da CD40L y citocinas → respuesta de calidad
 
        y memoria frente al polisacárido.
+
 
 
 5. RESPUESTAS T-DEPENDIENTES
@@ -177,7 +196,7 @@ del folículo.
 
 
 
-4
+5
 6. EL CENTRO GERMINAL
 
 En sencillo: sala oscura para equivocarse a propósito, sala clara para quedarse con los
@@ -203,7 +222,10 @@ mejores.
                                    El ciclo del centro germinal.
 
 
-6.2 SHM y maduración de la afinidad IMP
+
+
+6
+6.2 SHM y maduración de la afinidad IMP
 
     ● AID: sobre ADN monocatenario, C → U; reparación propensa a error (BER, MMR).
 
@@ -214,8 +236,8 @@ mejores.
        recibir ayuda del TFH. La selección es indirecta; AID solo crea diversidad.
 
 
-5
-7. EL CAMBIO DE ISOTIPO
+
+7. EL CAMBIO DE ISOTIPO
 
 En sencillo: se cambia el mango del anticuerpo, no la punta.
 
@@ -242,7 +264,10 @@ En sencillo: se cambia el mango del anticuerpo, no la punta.
        procesamiento alternativo del ARN, no por cambio.
 
 
-8. CÉLULA PLASMÁTICA O MEMORIA
+
+
+7
+8. CÉLULA PLASMÁTICA O MEMORIA
 
 En sencillo: para fabricar anticuerpos, el B deja de ser un B.
 
@@ -263,14 +288,12 @@ En sencillo: para fabricar anticuerpos, el B deja de ser un B.
        (cola hidrófila). No cambia ni el VDJ ni el isotipo.
 
 
-
-
-6
-8.3 Respuesta secundaria
+8.3 Respuesta secundaria
 
     ● Menos latencia, más cantidad, más afinidad y más IgG (aunque también hay
 
        memoria IgM). Memoria humoral = plasmáticas de larga vida + B de memoria.
+
 
 
 9. FUNCIONES EFECTORAS
@@ -292,7 +315,9 @@ En sencillo: el Fab agarra; el Fc llama.
        C3b, mejor.
 
 
-9.3 ADCC
+
+8
+9.3 ADCC
 
     ● NK con CD16 (FcγRIII), de baja afinidad: solo se activa con muchas IgG juntas →
 
@@ -313,10 +338,7 @@ En sencillo: el Fab agarra; el Fc llama.
        histamina. Helmintos (con eosinófilos) y alergia.
 
 
-
-
-7
-9.6 Cada isotipo
+9.6 Cada isotipo
 
     ● IgM: pentámero, complemento, primaria. IgG: sistémica, todo; FcRn (placenta, vida
 
@@ -325,5 +347,5 @@ En sencillo: el Fab agarra; el Fc llama.
 
 
 
-8
+9
 
