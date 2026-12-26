@@ -1,11 +1,26 @@
 TEMA 16 : GENERACIÓN DE LINFOCITOS B
 EFECTORES (RESUMEN)
-Lo que hay que saberse tal cual, con el nivel de detalle que pide la Prof. Gema. Los dibujos grandes están en los
+Lo que hay que saberse tal cual. Los dibujos grandes están en los apuntes completos; aquí van los dos que resumen
 
-apuntes; aquí van los dos que resumen el tema.
+el tema.
 
 
-1. LA IDEA DEL TEMA
+ÍNDICE
+1. LA IDEA DEL TEMA................................................................................................................................ 2
+2. CÓMO LLEGA EL ANTÍGENO AL B..................................................................................................... 3
+3. LA ACTIVACIÓN DEL B.......................................................................................................................... 3
+4. RESPUESTAS T-INDEPENDIENTES..................................................................................................... 4
+5. RESPUESTAS T-DEPENDIENTES.......................................................................................................... 4
+6. EL CENTRO GERMINAL......................................................................................................................... 5
+7. EL CAMBIO DE ISOTIPO....................................................................................................................... 6
+8. CÉLULA PLASMÁTICA O MEMORIA.................................................................................................. 7
+9. FUNCIONES EFECTORAS...................................................................................................................... 7
+
+
+
+
+ 1
+1. LA IDEA DEL TEMA
 
 En sencillo: reconocer, multiplicarse y elegir: anticuerpo rápido ya o anticuerpo bueno más
 
@@ -16,30 +31,33 @@ tarde, con memoria.
 
     ● El B virgen (BCR IgM + IgD) reconoce antígeno nativo → selección clonal →
 
-         expansión clonal.
+       expansión clonal.
 
     ● Ruta rápida (extrafolicular): plasmáticas de vida corta, sobre todo IgM, afinidad
 
-         baja.
+       baja.
 
     ● Centro germinal: hipermutación + selección + cambio de isotipo → plasmáticas
 
-         de larga vida y B de memoria.
+       de larga vida y B de memoria.
 
 
 
 
-                                           Las dos rutas de la respuesta B.
+                                 Las dos rutas de la respuesta B.
 
 
-1
-1.2 T-dependiente y T-independiente IMP
+1.2 T-dependiente y T-independiente IMP
 
     ● TD (proteínas): el B presenta péptido en MHC-II al T, que le da CD40L + citocinas
 
        → centro germinal, afinidad, isotipo y memoria.
 
-    ● TI (polisacáridos repetidos): sin ayuda T → rápida, casi solo IgM, poco
+
+
+
+2
+    ● TI (polisacáridos repetidos): sin ayuda T → rápida, casi solo IgM, poco
 
        refinamiento.
 
@@ -85,7 +103,9 @@ En sencillo: el BCR da la especificidad; el correceptor y los TLR suben el volum
     ● TLR con PAMP: añade el contexto microbiano.
 
 
-2
+
+
+3
 3.2 Qué cambia al activarse
 
     ● Sobrevivir (↑ Bcl-2) · presentar (↑ MHC-II y B7) · escuchar (↑ receptores de
@@ -136,7 +156,7 @@ del folículo.
 
 
 
-3
+4
 5.1 El encuentro en la frontera T-B IMP
 
     ● B activado: ↑ CCR7, ↓ CXCR5 → hacia la zona T. T activado (TFH): ↓ CCR7, ↑
@@ -184,7 +204,7 @@ mejores.
 
 
 
-4
+5
                                     El ciclo del centro germinal.
 
 
@@ -219,7 +239,7 @@ En sencillo: se cambia el mango del anticuerpo, no la punta.
 
 
 
-5
+6
 7.2 Quién lo decide
 
     ● CD40L–CD40 es necesario; si falta: síndrome de hiper-IgM.
@@ -271,7 +291,7 @@ En sencillo: el Fab agarra; el Fc llama.
 
 
 
-6
+7
 9.2 Opsonización
 
     ● La IgG recubre; el fagocito la agarra con FcγR → fagosoma → fagolisosoma. Con
@@ -309,5 +329,5 @@ En sencillo: el Fab agarra; el Fc llama.
 
 
 
-7
+8
 

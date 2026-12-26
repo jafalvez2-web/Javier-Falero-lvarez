@@ -1,6 +1,7 @@
+CFG: sin_saltos, indice_h1
 # Fuente de "INMUNO T16 (resumen).pdf". Misma numeración y títulos que los apuntes.
 T: TEMA 16 : GENERACIÓN DE LINFOCITOS B EFECTORES (RESUMEN)
-N: Lo que hay que saberse tal cual, con el nivel de detalle que pide la Prof. Gema. Los dibujos grandes están en los apuntes; aquí van los dos que resumen el tema.
+N: Lo que hay que saberse tal cual. Los dibujos grandes están en los apuntes completos; aquí van los dos que resumen el tema.
 
 H1: 1. LA IDEA DEL TEMA
 P: **En sencillo:** reconocer, multiplicarse y elegir: anticuerpo rápido ya o anticuerpo bueno más tarde, con memoria.

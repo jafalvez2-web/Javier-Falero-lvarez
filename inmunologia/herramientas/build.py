@@ -15,7 +15,12 @@ Marcas de línea en la fuente (una por línea; las líneas en blanco se ignoran)
   PB:  salto de página
   TAB: celda izquierda | celda derecha   (filas seguidas forman una tabla de dos columnas)
   TABH: cabecera izquierda | cabecera derecha   (antes de una tabla; si no, "Columna A | Columna B")
+  CFG: opciones separadas por comas: sin_saltos (los H1 no empiezan página), indice_h1 (índice solo con H1)
 Dentro del texto: **negrita**.
+
+Maquetación "cuadriculada" (petición de Javier, 2026-12-26): índice automático con páginas al principio
+(se rellena en una segunda pasada al exportar a PDF), cada H1 empieza en página nueva, los párrafos no se
+parten entre páginas y cada figura va pegada a su pie, con un alto máximo para que quepa entera.
 """
 import re
 import subprocess
@@ -24,6 +29,7 @@ import copy
 from pathlib import Path
 
 import docx
+from PIL import Image as _PILImage
 from docx.shared import Cm, Pt, RGBColor
 from docx.enum.text import WD_ALIGN_PARAGRAPH
 from docx.oxml.ns import qn
@@ -32,6 +38,39 @@ from docx.oxml import OxmlElement
 PLANTILLA = Path(__file__).resolve().parent.parent / "plantilla" / "INMUNO T1.docx"
 ROJO = RGBColor(0xE0, 0x10, 0x10)
 GRIS = RGBColor(0x66, 0x66, 0x66)
+ALTO_MAX_FIG_CM = 10.5
+
+
+def _limpio(texto):
+    t = texto.replace("**", "").strip()
+    return t[:-4] if t.endswith(" IMP") else t
+
+
+def entero(p):
+    """El párrafo no se parte entre dos páginas."""
+    p.paragraph_format.keep_together = True
+    p.paragraph_format.widow_control = True
+    return p
+
+
+def indice(doc, entradas, paginas):
+    """Índice de contenidos: H1 en negrita, H2 sangrados, con puntos guía y número de página."""
+    from docx.enum.text import WD_TAB_ALIGNMENT, WD_TAB_LEADER
+    p = doc.add_paragraph(style="Heading 1")
+    runs(p, "ÍNDICE")
+    for nivel, texto in entradas:
+        q = doc.add_paragraph(style="normal")
+        pf = q.paragraph_format
+        pf.space_before = Pt(4 if nivel == 1 else 0)
+        pf.space_after = Pt(0)
+        pf.line_spacing = 1.0
+        pf.left_indent = Cm(0 if nivel == 1 else 0.7)
+        pf.tab_stops.add_tab_stop(Cm(16), WD_TAB_ALIGNMENT.RIGHT, WD_TAB_LEADER.DOTS)
+        corto = texto if len(texto) <= 88 else texto[:85].rsplit(" ", 1)[0] + "…"
+        runs(q, ("**" + corto + "**") if nivel == 1 else corto, size=10.5 if nivel == 1 else 10)
+        r = q.add_run("\t" + str(paginas.get(texto, "")))
+        r.font.size = Pt(10)
+    doc.add_page_break()
 
 
 def runs(par, texto, color=None, italic=False, size=None):
@@ -89,19 +128,40 @@ def _fondo(celda, color):
     tcPr.append(sh)
 
 
-def construir(fuente, salida):
+def construir(fuente, salida, paginas=None):
     doc = docx.Document(str(PLANTILLA))
+    lineas_fuente = Path(fuente).read_text(encoding="utf-8").splitlines()
+    cfg = set()
+    for l in lineas_fuente:
+        if l.startswith("CFG:"):
+            cfg |= {x.strip() for x in l[4:].split(",")}
+    entradas = []
+    for l in lineas_fuente:
+        m_, _, t_ = l.partition(":")
+        if m_ in ("H1", "H2") and not l.startswith("#") and not (m_ == "H2" and "indice_h1" in cfg):
+            entradas.append((1 if m_ == "H1" else 2, _limpio(t_)))
+    con_indice = len(entradas) > 3
+    indice_puesto = False
+    primer_h1 = True
     body = doc.element.body
     for el in list(body):
         if el.tag != qn("w:sectPr"):
             body.remove(el)
     tabla = None
     cabecera = ("Columna A", "Columna B")
-    for linea in Path(fuente).read_text(encoding="utf-8").splitlines():
+    for linea in lineas_fuente:
         if not linea.strip() or linea.startswith("#"):
             continue
         marca, _, texto = linea.partition(":")
         texto = texto.strip()
+        if marca == "H1" and con_indice and not indice_puesto:
+            if tabla is not None:
+                doc.add_paragraph(style="normal"); tabla = None
+            indice(doc, entradas, paginas or {})
+            indice_puesto = True
+            primer_h1 = True
+        if marca == "CFG":
+            continue
         if marca == "TABH":
             iz, _, de = texto.partition("|"); cabecera = (iz.strip(), de.strip()); continue
         if marca != "TAB":
@@ -135,7 +195,12 @@ def construir(fuente, salida):
         elif marca == "T":
             runs(doc.add_paragraph(style="Title"), texto)
         elif marca == "H1":
-            con_imp(doc.add_paragraph(style="Heading 1"), texto)
+            p = doc.add_paragraph(style="Heading 1")
+            p.paragraph_format.keep_with_next = True
+            if not primer_h1 and "sin_saltos" not in cfg:
+                p.paragraph_format.page_break_before = True
+            primer_h1 = False
+            con_imp(p, texto)
         elif marca == "H2":
             p = doc.add_paragraph(style="Heading 2"); p.paragraph_format.keep_with_next = True
             con_imp(p, texto)
@@ -143,15 +208,16 @@ def construir(fuente, salida):
                 if r.text != " IMP":
                     r.font.color.rgb = RGBColor(0x09, 0x09, 0xB9)
         elif marca == "P":
-            runs(doc.add_paragraph(style="normal"), texto)
+            runs(entero(doc.add_paragraph(style="normal")), texto)
         elif marca == "B":
             viñeta(doc, texto, 0)
         elif marca == "B2":
             viñeta(doc, texto, 1)
         elif marca == "X":
-            runs(doc.add_paragraph(style="normal"), "📝 " + texto, color=ROJO)
+            p = entero(doc.add_paragraph(style="normal")); p.paragraph_format.keep_with_next = True
+            runs(p, "📝 " + texto, color=ROJO)
         elif marca == "N":
-            p = doc.add_paragraph(style="normal"); p.paragraph_format.keep_with_next = True
+            p = entero(doc.add_paragraph(style="normal")); p.paragraph_format.keep_with_next = True
             runs(p, texto, color=GRIS, italic=True, size=9)
         elif marca == "OPC":
             p = doc.add_paragraph(style="normal"); p.paragraph_format.keep_with_next = True
@@ -159,11 +225,16 @@ def construir(fuente, salida):
         elif marca == "IMG":
             partes = [s.strip() for s in texto.split("|")]
             ancho = float(partes[2]) if len(partes) > 2 and partes[2] else 15
-            p = doc.add_paragraph(style="normal")
+            with _PILImage.open(partes[0]) as im_:
+                rel = im_.height / im_.width
+            ancho = min(ancho, ALTO_MAX_FIG_CM / rel)
+            p = entero(doc.add_paragraph(style="normal"))
             p.alignment = WD_ALIGN_PARAGRAPH.CENTER
+            p.paragraph_format.space_before = Pt(6)
             p.add_run().add_picture(partes[0], width=Cm(ancho))
             if len(partes) > 1 and partes[1]:
-                c = doc.add_paragraph(style="normal")
+                p.paragraph_format.keep_with_next = True
+                c = entero(doc.add_paragraph(style="normal"))
                 c.alignment = WD_ALIGN_PARAGRAPH.CENTER
                 runs(c, partes[1], color=GRIS, italic=True, size=9)
         elif marca == "PB":
@@ -173,10 +244,47 @@ def construir(fuente, salida):
     doc.save(salida)
 
 
+def a_pdf(salida):
+    subprocess.run(["soffice", "--headless", "--convert-to", "pdf", "--outdir",
+                    str(Path(salida).resolve().parent), salida], check=True,
+                   stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    return Path(salida).with_suffix(".pdf")
+
+
+def paginas_de(pdf, fuente):
+    """Página en la que aparece cada H1/H2 (saltando el propio índice)."""
+    import pymupdf as fitz
+    entradas = []
+    for l in Path(fuente).read_text(encoding="utf-8").splitlines():
+        m_, _, t_ = l.partition(":")
+        if m_ in ("H1", "H2") and not l.startswith("#"):
+            entradas.append(_limpio(t_))
+    doc = fitz.open(str(pdf))
+    textos = [" ".join(pg.get_text().split()) for pg in doc]
+    fin_indice = -1
+    for i, t in enumerate(textos):
+        if "ÍNDICE" in t:
+            fin_indice = i
+            while fin_indice + 1 < len(textos) and "........" in textos[fin_indice + 1]:
+                fin_indice += 1
+            break
+    out, desde = {}, fin_indice + 1
+    for e in entradas:
+        clave = " ".join(e.split())[:40]
+        for i in range(desde, len(textos)):
+            if clave in textos[i]:
+                out[e] = i + 1
+                desde = i
+                break
+    return out
+
+
 if __name__ == "__main__":
     fuente, salida = sys.argv[1], sys.argv[2]
     construir(fuente, salida)
     if "--pdf" in sys.argv:
-        subprocess.run(["soffice", "--headless", "--convert-to", "pdf", "--outdir",
-                        str(Path(salida).resolve().parent), salida], check=True,
-                       stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        pdf = a_pdf(salida)
+        pags = paginas_de(pdf, fuente)
+        if pags:
+            construir(fuente, salida, pags)
+            a_pdf(salida)

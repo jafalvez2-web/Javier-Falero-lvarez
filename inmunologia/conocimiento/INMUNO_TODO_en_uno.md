@@ -321,6 +321,12 @@ otra cosa. Al final ofrece guardar la explicación completa como archivo
      estructura REAL del PDB (carpeta `dibujos/pdb/`), células como esferas con textura, microvellosidades
      y corte para ver núcleo/retículo, membranas con su bicapa. **Sin leyendas**: el nombre de cada cosa
      se escribe directamente encima o al lado, con una línea fina que la señala.
+35. **Apuntes para subir a Wuolah, maquetación cuadriculada** (petición 2026-12-26). En los tres PDF de
+     cada tema: **nada de "sin transcripción"** ni notas sobre de dónde sale el material, ni ⚠️, ni "tus
+     apuntes"; **índice de contenidos con páginas al principio** (lo pone `build.py` solo, en dos pasadas);
+     cada apartado H1 empieza en página nueva en apuntes y preguntas (en el resumen, `CFG: sin_saltos,
+     indice_h1` para que no quede medio vacío); los párrafos no se parten entre páginas y cada figura va
+     entera con su pie (alto máximo 10,5 cm). Nada cortado a mitad de página: todo encajado.
      **Estilo de los dibujos de EMM** (visto en sus apuntes T1 Proteínas y T2 Control de calidad):
      dibujos propios hechos con código, no capturas; la escena real dibujada (bolitas del gel, placa
      con cristales, aguja con gotas…) y no solo cajas; **pasos numerados ①②③ con cajitas de texto

@@ -1,7 +1,6 @@
 # Fuente de "INMUNO T16.pdf". Montar con: python3 inmunologia/herramientas/build.py <esto> <salida.docx> --pdf
 # Dibujos: python3 inmunologia/herramientas/dibujos/t16.py (genera fuentes/fig_T16/)
 T: TEMA 16 : GENERACIÓN DE LINFOCITOS B EFECTORES
-N: Prof. Gema Méndez Lagares. Sin transcripción: todo sale de las diapositivas. Lo que añado yo para que se entienda va marcado con ⚠️. Solo se nombran las moléculas que se repiten entre temas o que pueden caer; el resto se describe por lo que hace. Cada apartado empieza con "En sencillo:" y cada proceso complicado lleva su dibujo.
 
 H1: 1. LA IDEA DEL TEMA: DEL RECONOCIMIENTO A LOS ANTICUERPOS Y LA MEMORIA
 H2: 1.1 El viaje de un linfocito B
@@ -76,7 +75,7 @@ P: **En sencillo:** AID cambia letras del ADN de la región variable al azar; es
 P: La **AID** (citidina desaminasa inducida por activación) necesita **ADN monocatenario**, que aparece de forma transitoria cuando se transcriben los genes de las inmunoglobulinas. Allí convierte una **citosina en uracilo (C → U)**. El uracilo es una lesión: si la célula se divide, puede leerse como una timina, y además los sistemas de reparación del ADN (**BER** y **MMR**) la procesan de forma **propensa a error**, lo que genera otros tipos de mutaciones. Las mutaciones son muy frecuentes (alrededor de **una por cada mil nucleótidos y generación**), se concentran en los **genes V** que se están transcribiendo y afectan a menudo a las **CDR**, las zonas que contactan con el antígeno. Por eso cada clon acaba con un BCR algo distinto.
 P: La **maduración de la afinidad** es **mutación más selección**, y la selección pasa por **dos filtros** en la zona clara. Primero, **capturar antígeno de las FDC**: los linfocitos B con más afinidad capturan, en general, más antígeno. Segundo, **presentarlo y recibir ayuda del TFH**: el antígeno capturado se presenta como péptido:MHC-II y el TFH aporta CD40L e IL-21 si la interacción es suficiente. Así, mejor BCR significa más antígeno, más péptido presentado, más ayuda y, por tanto, **supervivencia y expansión**; los que capturan poco mueren. Los seleccionados vuelven a competir en nuevas rondas, y cada ronda enriquece la población en clones de mayor afinidad. La selección es **indirecta**: depende de la capacidad de competir por el antígeno y por la ayuda del TFH. AID **no produce directamente alta afinidad**, solo crea la diversidad sobre la que actúa la selección.
 IMG: inmunologia/herramientas/fuentes/fig_T16/08_maduracion_afinidad.png | Dibujo propio: la SHM genera variantes (C → U); la competición en la zona clara selecciona; ronda a ronda, la población se desplaza hacia más afinidad. | 16
-N: La AID y los pasos del cambio de isotipo ya los viste en el Tema 8; aquí se ven dentro de la respuesta del linfocito B.
+N: La AID y los pasos del cambio de isotipo se ven también en el Tema 8; aquí se ven dentro de la respuesta del linfocito B.
 
 H1: 7. EL CAMBIO DE ISOTIPO
 H2: 7.1 Se conserva la especificidad y cambia la función IMP
