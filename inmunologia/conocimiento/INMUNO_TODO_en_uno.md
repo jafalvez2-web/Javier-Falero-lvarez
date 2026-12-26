@@ -315,6 +315,15 @@ otra cosa. Al final ofrece guardar la explicación completa como archivo
      complicada lleva un dibujo propio, claro, con colores y rótulos cortos, que se entienda solo mirándolo.
      Refuerzo de la regla 31 el mismo día: si una diapositiva trae 10 nombres de receptores, quedarse con
      los importantes (los que se repiten, ya han salido o pueden preguntar).
+     **Estilo de los dibujos de EMM** (visto en sus apuntes T1 Proteínas y T2 Control de calidad):
+     dibujos propios hechos con código, no capturas; la escena real dibujada (bolitas del gel, placa
+     con cristales, aguja con gotas…) y no solo cajas; **pasos numerados ①②③ con cajitas de texto
+     corto unidas por una línea a la parte del dibujo que explican**, en el orden del proceso;
+     **paneles lado a lado** para comparar casos, cada uno con un **remate en color** debajo ("sale
+     la primera"); una **leyenda arriba** con los colores; un color fijo por cosa en todo el tema;
+     gráficas dibujadas cuando ayudan; pie corto debajo ("Dibujo propio: …"); y, cuando la figura
+     de la diapositiva ya es buena, recortarla con un pie que diga de qué página es. Sin narrar la
+     figura en el texto: el texto explica y el dibujo lo enseña.
   12. **No narrar las diapositivas ni las figuras.** Nada de "la diapositiva 47 muestra…", "la
      diapositiva 48 es una tabla que…", "en esta figura se ve…", "las tres gráficas de abajo…",
      "arriba a la derecha…". Se explica **el contenido directamente**, como si fuera la clase: el
