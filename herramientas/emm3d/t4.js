@@ -1,0 +1,41 @@
+// usage: node t4.js jobs.json outdir  (escenas 3D del Tema 4: cartoon + esferas/cilindros/etiquetas)
+const { chromium } = require('playwright');
+const fs = require('fs'); const path = require('path');
+const jobs = JSON.parse(fs.readFileSync(process.argv[2])); const out = process.argv[3];
+const lib = fs.readFileSync(path.join(__dirname,'node_modules/3dmol/build/3Dmol-min.js'),'utf8');
+(async () => {
+  const b = await chromium.launch({args:['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader']});
+  for (const j of jobs) {
+    const W=j.w||800,H=j.h||640;
+    const p = await b.newPage({viewport:{width:W,height:H}, deviceScaleFactor:2});
+    await p.setContent(`<html><body style="margin:0;background:white"><div id="v" style="width:${W}px;height:${H}px;position:relative"></div><script>${lib}</script></body></html>`);
+    const models = (j.models||[]).map(m => Object.assign({}, m, {txt: fs.readFileSync(m.pdb,'utf8')}));
+    await p.evaluate(([j,models]) => {
+      const v = $3Dmol.createViewer('v',{backgroundColor:'white', antialias:true});
+      const ssc = a => a.ss==='h' ? '#e8202a' : a.ss==='s' ? '#18b4c8' : '#9a9a9a';
+      const cc = ['#e8202a','#18b4c8','#f2a900','#7a3fc0','#2bb04a','#ff7fbf'];
+      models.forEach((m,k) => {
+        const mod = v.addModel(m.txt,'pdb');
+        if (m.T) { const at = mod.selectedAtoms({}); for (const a of at) { const x=a.x,y=a.y,z=a.z, T=m.T; a.x=T[0]*x+T[1]*y+T[2]*z+T[3]; a.y=T[4]*x+T[5]*y+T[6]*z+T[7]; a.z=T[8]*x+T[9]*y+T[10]*z+T[11]; } }
+        const s = Object.assign({model:mod}, m.sel||{});
+        v.setStyle({model:mod},{});
+        if (m.mode==='chain') { const chs=[...new Set(mod.selectedAtoms(m.sel||{}).map(a=>a.chain))]; chs.forEach((c,i)=>v.setStyle(Object.assign({model:mod,chain:c},m.sel||{}),{cartoon:{color:(m.colors||cc)[i%6], thickness:0.4, opacity:m.op||1}})); }
+        else if (m.mode==='color') v.setStyle(s,{cartoon:{color:m.color, thickness:0.4, opacity:m.op||1}});
+        else v.setStyle(s,{cartoon:{colorfunc:ssc, thickness:0.4, opacity:m.op||1}});
+        if (m.het) v.addStyle({model:mod, resn:m.het},{stick:{radius:0.22, colorscheme:m.hetc||'greenCarbon'}});
+        if (m.hetsph) v.addStyle({model:mod, resn:m.hetsph},{sphere:{scale:0.8, colorscheme:m.hetc||'greenCarbon'}});
+        if (m.surf) v.addSurface($3Dmol.SurfaceType.VDW,{opacity:m.surf, color:m.surfc||'#c8c8c8'},s);
+      });
+      for (const S of (j.spheres||[])) v.addSphere({center:{x:S[0],y:S[1],z:S[2]}, radius:S[3], color:S[4]||'#f2a900', opacity:S[5]===undefined?1:S[5]});
+      for (const C of (j.cyl||[])) v.addCylinder({start:{x:C.a[0],y:C.a[1],z:C.a[2]}, end:{x:C.b[0],y:C.b[1],z:C.b[2]}, radius:C.r||0.5, color:C.c||'black', dashed:!!C.dash, dashLength:1.2, gapLength:0.8, fromCap:1, toCap:1});
+      for (const L of (j.labels||[])) v.addLabel(L.t,{position:{x:L.p[0],y:L.p[1],z:L.p[2]}, inFront:true, fontSize:L.s||22, fontColor:L.c||'black', backgroundColor:L.bg||'white', backgroundOpacity:L.bgo===undefined?0.85:L.bgo, borderThickness:0, screenOffset:L.off||{x:0,y:0}});
+      v.zoomTo();
+      if (j.rot) for (const [ax,deg] of j.rot) v.rotate(deg,ax);
+      v.zoom(j.zoom||1); v.render();
+    }, [j,models]);
+    await p.waitForTimeout(900);
+    await p.screenshot({path: path.join(out, j.name + '.png')}); await p.close();
+    console.log('ok', j.name);
+  }
+  await b.close();
+})();

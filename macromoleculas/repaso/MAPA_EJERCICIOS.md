@@ -25,8 +25,8 @@ Fuentes: `examenes/Examen_EMM_Enero2026.pdf`, `examenes/Examen_EMM_Diciembre2019
 
 | Pregunta | Apartado | Técnica | Tema | Estado |
 |---|---|---|---|---|
-| 1. RSL* / RSLex* + cucurbiturilo Q7 | 1.1 SAXS: técnica, ejes e información (1) | SAXS | **T4** | pendiente |
-| | 1.2 Diferencia entre RSL* y RSLex* (0,5) | SAXS | **T4** | pendiente |
+| 1. RSL* / RSLex* + cucurbiturilo Q7 | 1.1 SAXS: técnica, ejes e información (1) | SAXS | **T4** | ✅ en el PDF del T4 (EX-1) |
+| | 1.2 Diferencia entre RSL* y RSLex* (0,5) | SAXS | **T4** | ✅ en el PDF del T4 (EX-1) |
 | | 1.3–1.4 ¹H-¹⁵N HSQC con Q7 y CAPS; por qué solo dos señales (0,5 + 0,75) | RMN | **T7** | pendiente |
 | | 1.5 Consistencia con el SAXS (0,25) | SAXS + RMN | **T7** | pendiente |
 | 2. CDK2 + NU6300 / NU6310 | 2.1 SPR: técnica y parámetros (0,75) | Interacciones | **T10** | 🗂 banco → T10 |
@@ -157,3 +157,6 @@ Papers para propuestos: plastocianina (ACS Omega 2018) → T3/T9; HuR (NAR 2019,
 
 
 **Actualización T3:** propuestos rehechos en formato del profesor (P1–P9). P1 CD1d+detergentes (forma de Ene26-1), P2 SRSF1 smFRET (forma de protimosina), P3 VP6 CD/fluorescencia/agregación (forma de VIOQUE_3-7 y Dic19-2), P4 BSA–eupatorina, P5 citocromo c acetilado (Sevilla), P6 hemoglobina+peroxinitrito (errores del paper), P7 insulina IR: figuras originales CC BY. P8 plastocianinas y P9 Engrailed siguen redibujados. En la teoría, recuadros rojos «Ha salido en examen».
+
+
+**Actualización T4 (SAXS):** EX-1 = Enero 2025, apartados 1.1 y 1.2 (paper: Guagnini *et al.* 2020, *Chem. Commun.*, DOI 10.1039/c9cc07198a: RSLex* se ensambla en disolución con Q7, RSL* no). ⚠️ Las respuestas de compañeros lo interpretan al revés. Propuestos P1–P7: VSG LiTat 1.3 (PLoS Pathog 2026), RTX-v + Ca²⁺ (Biophys J 2025), G4 2GKU (NAR 2025), TTR + tafamidis/tolcapona (J Appl Cryst 2025), TM287/288 TR-SAXS (Biophys J 2026), CD2AP K301M (Biosci Rep 2026, con errores), N D1 del virus Yezo (IJMS 2026).
