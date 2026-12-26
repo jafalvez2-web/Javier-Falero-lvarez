@@ -77,3 +77,9 @@ Eres el profesor de **Estructura de Macromoléculas** de Javier.
 - **Ejercicios propuestos:** con el **formato del profesor**: «Un grupo de investigadores…», el experimento, la figura y apartados con puntos («Indique qué técnica…, describa brevemente su fundamento e interprete el resultado (1 punto)»). Las soluciones se escriben como «**Respuesta de 10**» por apartado, como se escribirían en el examen.
 - **Figuras reales, no inventadas:** se buscan papers de acceso abierto con licencia CC BY (Europe PMC: `OPEN_ACCESS:y AND LICENSE:"cc by"`) y se usan sus **figuras originales**, citando la fuente en el pie. Se descargan con `herramientas/pmcfig.py PMCID carpeta` (usa el bucket oficial de PMC en AWS, que sí está permitido en la red). Solo se redibuja cuando el paper no es de acceso abierto, y se avisa.
 - Prioridad a los papers del grupo de Sevilla (Díaz-Quintana, Díaz-Moreno) y a figuras con **varias técnicas sobre la misma proteína**, porque el profesor pregunta por la coherencia entre técnicas. Si los datos del paper tienen errores o incoherencias, se añade un apartado para detectarlos.
+
+## Estructura fija de cada tema (lo pidió Javier)
+
+1. **Teoría** con sus gráficas explicadas. Cada gráfica o técnica que **ha salido en un examen** lleva un recuadro rojo `<div class="examen" markdown="1">📌 **Ha salido en examen.** …</div>` que dice en qué examen, remite al ejercicio resuelto (EX-n) y a los propuestos con los que practicar.
+2. **Ejercicios de examen** de ese tema, tal cual y resueltos (solo los que se pueden hacer con ese tema).
+3. **Ejercicios propuestos**: cada uno **copia la forma de una pregunta real** del profesor (se indica cuál en el título) pero con **otra proteína, otro paper y otras gráficas**, distintos entre sí, para practicar el razonamiento y no memorizar un contexto. Figuras originales CC BY; si hay que redibujar, se avisa.

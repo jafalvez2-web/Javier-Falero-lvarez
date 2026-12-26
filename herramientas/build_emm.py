@@ -41,6 +41,7 @@ blockquote {{ margin: 6pt 0 10pt; padding: 0; }}
 ul, ol {{ margin: 4pt 0; padding-left: 20pt; }}
 li {{ margin: 2pt 0; }}
 .idea {{ border: 1.3pt solid {LINE}; border-radius: 4pt; padding: 4pt 12pt; margin: 10pt 0; background: #fffdf9; page-break-inside: avoid; }}
+.examen {{ border-left: 3.5pt solid #b3261e; background: #fdecea; padding: 3pt 10pt; margin: 6pt 0 8pt; font-size: 9.5pt; page-break-inside: avoid; }}
 .warn {{ border-left: 3pt solid #e0a100; background: #fff8e6; padding: 4pt 10pt; margin: 6pt 0; }}
 table.imgs {{ border: none; }} table.imgs td {{ border: none; width: 33%; text-align: center; padding: 2pt; }}
 table.imgs img {{ width: 100%; }} table.imgs .lbl {{ font-weight: bold; color: {BR}; font-size: 9.5pt; }}

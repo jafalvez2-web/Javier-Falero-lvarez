@@ -154,3 +154,6 @@ Sección «Tema 2» → **T2**: figs. 1–4 (Nadler 2017, ESI frente a MALDI): l
 **T3, propuestos ya hechos con papers reales:** Xu 2013 BSA–eupatorina (P1–P2, es el paper de la diapositiva T3 p. 10), Olloqui-Sariego… Díaz-Quintana 2018 plastocianinas (P3), Religa 2005 En-HD L16A (P4), Márquez 2021 citocromo c (P5) y Nyström 2026 insulina IR (P6). Figuras: `herramientas/emm3d/figs_T2T3.py`.
 
 Papers para propuestos: plastocianina (ACS Omega 2018) → T3/T9; HuR (NAR 2019, SAXS) → T4; Coombs 2020 → T4/T7; Religa 2005 (En-HD L16A con sal: CD 222 + fluorescencia) y Márquez 2021 (citocromo c, rampa térmica: CD lejano, CD visible y Trp59; datos en `herramientas/emm3d/figs_P1.py`, imágenes en `img/emmP1/`) → **T3 o T9**.
+
+
+**Actualización T3:** propuestos rehechos en formato del profesor (P1–P9). P1 CD1d+detergentes (forma de Ene26-1), P2 SRSF1 smFRET (forma de protimosina), P3 VP6 CD/fluorescencia/agregación (forma de VIOQUE_3-7 y Dic19-2), P4 BSA–eupatorina, P5 citocromo c acetilado (Sevilla), P6 hemoglobina+peroxinitrito (errores del paper), P7 insulina IR: figuras originales CC BY. P8 plastocianinas y P9 Engrailed siguen redibujados. En la teoría, recuadros rojos «Ha salido en examen».
