@@ -113,15 +113,15 @@ f, a = plt.subplots(figsize=(5.4, 2.8)); a.plot(x, E, color='k', lw=1.6)
 x0 = -1.9; p = [x0]
 for i in range(200): g = (Ef(p[-1] + 1e-4) - Ef(p[-1] - 1e-4))/2e-4; p.append(p[-1] - 0.02*g)
 p = np.array(p); a.plot(p[::8], Ef(p[::8]), 'o', color=RD, ms=4); a.plot(x0, Ef(x0), 'o', color=RD, ms=9)
-a.annotate('minimización: baja\ny se queda en un\nmínimo LOCAL', xy=(p[-1], Ef(p[-1])), xytext=(-2.4, -1.35), fontsize=7.5, color=RD, arrowprops=dict(arrowstyle='->', color=RD))
+a.annotate('minimización: baja\ny se queda en un\nmínimo LOCAL', xy=(p[-1], Ef(p[-1])), xytext=(-2.4, E.max() + 0.55), fontsize=7.5, color=RD, arrowprops=dict(arrowstyle='->', color=RD))
 xm = [x0]; T = 0.5
 for i in range(3000):
     xn = xm[-1] + rng.normal(0, 0.25)
     if -2.5 < xn < 3.5 and (Ef(xn) < Ef(xm[-1]) or rng.random() < np.exp(-(Ef(xn) - Ef(xm[-1]))/T)): xm.append(xn)
     T = max(0.03, T*0.999)
 xm = np.array(xm); a.plot(xm[::60], Ef(xm[::60]) + 0.06, '.', color=GR, ms=4); gi = x[np.argmin(E)]
-a.annotate('Monte Carlo–Metrópolis:\nsalta barreras y\nencuentra el GLOBAL', xy=(gi, Ef(gi)), xytext=(1.6, 0.75), fontsize=7.5, color=GR, arrowprops=dict(arrowstyle='->', color=GR))
-a.set_xlabel('espacio de conformaciones'); a.set_ylabel('energía potencial'); a.set_xticks([]); a.set_yticks([])
+a.annotate('Monte Carlo–Metrópolis:\nsalta barreras y\nencuentra el GLOBAL', xy=(gi, Ef(gi)), xytext=(0.9, E.max() + 0.55), fontsize=7.5, color=GR, arrowprops=dict(arrowstyle='->', color=GR))
+a.set_xlabel('espacio de conformaciones'); a.set_ylabel('energía potencial'); a.set_xticks([]); a.set_yticks([]); a.set_ylim(E.min() - 0.2, E.max() + 1.4)
 save(f, 'f8_paisaje')
 f = plt.figure(figsize=(5.2, 3.6)); ax = f.add_subplot(111, projection='3d')
 X, Y = np.meshgrid(np.linspace(-3, 3, 90), np.linspace(-3, 3, 90))
@@ -132,8 +132,9 @@ pt = [np.array([-2.6, -2.2])]
 for i in range(400):
     g = np.array([(Z2(pt[-1][0] + 1e-4, pt[-1][1]) - Z2(pt[-1][0] - 1e-4, pt[-1][1]))/2e-4, (Z2(pt[-1][0], pt[-1][1] + 1e-4) - Z2(pt[-1][0], pt[-1][1] - 1e-4))/2e-4]); pt.append(pt[-1] - 0.05*g)
 pt = np.array(pt); ax.plot(pt[:, 0], pt[:, 1], Z2(pt[:, 0], pt[:, 1]) + 0.05, color=RD, lw=3); ax.scatter(*pt[0], Z2(*pt[0]) + 0.05, color=RD, s=50)
-ax.scatter(1.6, 1.2, Z2(1.6, 1.2) + 0.08, color=GR, s=80, marker='*'); ax.text(1.8, 1.4, Z2(1.6, 1.2) - 0.55, 'mínimo global', color=GR, fontsize=8.5)
-ax.text(pt[-1][0] - 2.0, pt[-1][1] - 1.2, Z2(*pt[-1]) - 0.6, 'mínimo local\n(atrapado)', color=RD, fontsize=8.5)
+ax.scatter(1.6, 1.2, Z2(1.6, 1.2) + 0.08, color=GR, s=80, marker='*')
+f.text(0.5, 0.96, 'línea roja: la minimización baja al mínimo local (atrapada)', color=RD, fontsize=8.5, ha='center')
+f.text(0.5, 0.91, 'estrella verde: el mínimo global', color=GR, fontsize=8.5, ha='center')
 ax.set_xticks([]); ax.set_yticks([]); ax.set_zticks([]); ax.set_xlabel('conformación 1', labelpad=-10); ax.set_ylabel('conformación 2', labelpad=-10); ax.set_zlabel('energía', labelpad=-10); ax.view_init(38, -60)
 save(f, 'f8_paisaje3d')
 
@@ -147,7 +148,7 @@ f, (a, b) = plt.subplots(1, 2, figsize=(6.8, 2.5))
 tt = np.linspace(0, 20, 400); a.plot(tt, np.cos(tt), color='#bbb', lw=4, label='solución exacta')
 for dt, c, lab in [(0.2, BL, 'Δt pequeño (≈ 1 fs)'), (2.1, RD, 'Δt demasiado grande: «explota»')]:
     t1, X1, E1 = verlet(dt, int(20/dt)); a.plot(t1, X1, 'o-', color=c, ms=3, lw=1.2, label=lab); b.plot(t1, E1, 'o-', color=c, ms=3, lw=1.2)
-a.set_ylim(-3, 3); a.set_xlabel('tiempo'); a.set_ylabel('posición del átomo'); a.legend(frameon=False, fontsize=7, loc='lower left')
+a.set_ylim(-3, 3); a.set_xlabel('tiempo'); a.set_ylabel('posición del átomo'); f.legend(*a.get_legend_handles_labels(), frameon=False, fontsize=7.5, loc='upper center', bbox_to_anchor=(0.5, -0.06), ncol=3)
 b.set_xlabel('tiempo'); b.set_ylabel('energía total'); b.set_title('la energía debe conservarse', fontsize=9, color=TT); b.set_ylim(0, 3); a.set_xlim(0, 20); b.set_xlim(0, 20)
 save(f, 'f8_dt')
 
@@ -155,7 +156,7 @@ save(f, 'f8_dt')
 f, a = plt.subplots(figsize=(4.4, 2.5)); t = np.linspace(0, 10, 300)
 for tau, c in [(0.3, RD), (1.5, OR), (4, BL)]:
     a.plot(t, 300 - 200*np.exp(-t/tau) + rng.normal(0, 3, 300), color=c, lw=1.2, label=f'τ = {tau} ps')
-a.axhline(300, color='k', ls='--', lw=0.8); a.text(9.9, 305, 'T₀ del baño', ha='right', fontsize=7.5)
+a.axhline(300, color='k', ls='--', lw=0.8, label='T₀ del baño')
 a.set_xlabel('tiempo (ps)'); a.set_ylabel('T del sistema (K)'); a.legend(frameon=False, fontsize=7.5, loc='lower right')
 a.set_title('dT/dt = (T₀ − T)/τ : reescalado λ de velocidades', fontsize=8.5, color=TT)
 save(f, 'f8_berendsen')
@@ -180,13 +181,13 @@ if not A or not os.path.exists(f'{A}/ana_T08.npz'): sys.exit()
 R = np.load(f'{A}/ana_T08.npz')
 f, (a, b) = plt.subplots(1, 2, figsize=(6.9, 2.6))
 a.plot(R['t300']/1000, R['rmsd300'], color=BL, lw=1, label='300 K'); a.plot(R['t450']/1000, R['rmsd450'], color=RD, lw=1, label='450 K')
-a.set_xlabel('tiempo (ns)'); a.set_ylabel('RMSD Cα (Å)'); a.legend(frameon=False, fontsize=8); a.set_title('RMSD frente a la estructura de partida', fontsize=9, color=TT)
+a.set_xlabel('tiempo (ns)'); a.set_ylabel('RMSD Cα (Å)'); f.legend(*a.get_legend_handles_labels(), frameon=False, fontsize=8, loc='upper center', bbox_to_anchor=(0.5, 0.0), ncol=2); a.set_title('RMSD frente a la estructura de partida', fontsize=9, color=TT)
 b.plot(R['t300']/1000, R['rg300'], color=BL, lw=1); b.plot(R['t450']/1000, R['rg450'], color=RD, lw=1); b.set_xlabel('tiempo (ns)'); b.set_ylabel('R$_g$ (Å)'); b.set_title('radio de giro', fontsize=9, color=TT)
 save(f, 'f8_rmsd')
 f, a = plt.subplots(figsize=(6.4, 2.7)); r = np.arange(1, 77)
 a.plot(r, R['rmsf300'], 'o-', color=BL, ms=3, lw=1.3, label='RMSF de la dinámica (300 K)'); a.plot(r, R['rmsf_b'], 's--', color=OR, ms=2.5, lw=1, label='RMSF a partir de B del cristal')
-cc = np.corrcoef(R['rmsf300'][:70], R['rmsf_b'][:70])[0, 1]; a.text(3, 0.92*max(R['rmsf300'].max(), R['rmsf_b'].max()), f'r = {cc:.2f} (residuos 1–70)', fontsize=8)
-a.set_xlabel('residuo'); a.set_ylabel('RMSF (Å)'); a.legend(frameon=False, fontsize=7.5, loc='upper center'); sscol(a, -0.32, 0.1); a.set_ylim(0, None)
+cc = np.corrcoef(R['rmsf300'][:70], R['rmsf_b'][:70])[0, 1]
+a.set_xlabel('residuo'); a.set_ylabel('RMSF (Å)'); a.legend(frameon=False, fontsize=7.5, loc='upper left', title=f'correlación r = {cc:.2f} (residuos 1–70)'.replace('.', ','), title_fontsize=7.5); sscol(a, -0.32, 0.1); a.set_ylim(0, None)
 save(f, 'f8_rmsf')
 # model-free: R1, R2, NOE a 600 MHz con el S² de la dinámica, τc = 4,1 ns, τe = 50 ps
 s2 = np.clip(R['s2'], 0.05, 1); rs = R['s2res']; tc, te = 4.1e-9, 50e-12; gH, gN = 2.675e8, -2.713e7; B0 = 14.1
@@ -197,7 +198,7 @@ NOE = 1 + d**2/(4*R1)*(gH/gN)*(6*J(wH + wN) - J(wH - wN))
 f, ax = plt.subplots(4, 1, figsize=(7.4, 4.6), sharex=True)
 for a, y, c, lab in [(ax[0], s2, PU, 'S²'), (ax[1], R1, GR, 'R₁ (s⁻¹)'), (ax[2], R2, BL, 'R₂ (s⁻¹)'), (ax[3], NOE, RD, '¹⁵N{¹H} NOE')]:
     a.plot(rs, y, 'o', color=c, ms=3.5); a.set_ylabel(lab, color=c)
-ax[3].axhline(0.65, color='#aaa', ls=':', lw=0.8); ax[3].text(2, 0.3, 'NOE < 0,65: zona flexible (ps–ns)', fontsize=7.5); ax[3].set_xlabel('residuo'); sscol(ax[3], -0.75, 0.08)
+ax[3].axhline(0.65, color='#aaa', ls=':', lw=0.8); ax[3].text(1.01, 0.65, '← por debajo de 0,65:\n  zona flexible (ps–ns)', transform=ax[3].get_yaxis_transform(), fontsize=7.5, va='center'); ax[3].set_xlabel('residuo'); sscol(ax[3], -0.75, 0.08)
 save(f, 'f8_modelfree')
 # PCA y DCCM
 f, ax = plt.subplots(1, 3, figsize=(9.0, 2.7), gridspec_kw={'width_ratios': [0.8, 1, 1]})

@@ -49,12 +49,12 @@ L = np.logspace(-10, -2, 300)
 for KD, c, n in [(10e-9, BL, '10 nM'), (1e-6, PU, '1 µM'), (100e-6, RD, '100 µM')]:
     a.semilogx(L, L/(KD + L), color=c, lw=2, label=f'K$_D$ = {n}'); a.plot(KD, 0.5, 'o', color=c, ms=4)
 a.axhline(0.5, color=GY, lw=0.6, ls=':'); a.text(1.2e-10, 0.56, 'α = 0,5\n([L] = K$_D$)', fontsize=7, color=GY)
-a.set_xlabel('[L] libre (M)'); a.set_ylabel('α = [C]/[P]$_0$'); a.legend(frameon=False, fontsize=7.5, loc='lower right'); tt(a, 'α = [L]/(K$_D$ + [L])')
+a.set_xlabel('[L] libre (M)'); a.set_ylabel('α = [C]/[P]$_0$'); a.legend(frameon=False, fontsize=7.5, loc='upper center', bbox_to_anchor=(0.5, -0.3), ncol=3); tt(a, 'α = [L]/(K$_D$ + [L])')
 t = np.linspace(0, 400, 300)
 for koff, c in [(0.1, RD), (0.01, PU), (0.001, BL)]:
     b.plot(t, np.exp(-koff*t), color=c, lw=2, label=f'k$_{{off}}$ = {koff} s⁻¹ → t$_{{1/2}}$ = {np.log(2)/koff:.0f} s')
     if koff >= 0.01: th = np.log(2)/koff; b.plot([th, th], [0, 0.5], ':', color=c)
-b.axhline(0.5, color=GY, lw=0.6, ls=':'); b.set_xlabel('tiempo (s)'); b.set_ylabel('complejo que queda'); b.legend(frameon=False, fontsize=7, loc='center right', bbox_to_anchor=(1.0, 0.4)); tt(b, 'λ = 1/k$_{off}$;  t$_{1/2}$ = λ·ln 2')
+b.axhline(0.5, color=GY, lw=0.6, ls=':'); b.set_xlabel('tiempo (s)'); b.set_ylabel('complejo que queda'); b.legend(frameon=False, fontsize=7, loc='upper center', bbox_to_anchor=(0.5, -0.3)); tt(b, 'λ = 1/k$_{off}$;  t$_{1/2}$ = λ·ln 2')
 f.tight_layout(w_pad=1.5); save(f, 'f10_kd')
 
 # ---------- 4. ITC: modelo de un tipo de sitios (Wiseman) ----------
@@ -136,7 +136,7 @@ for C, col in zip(Cs, cols):
     a.plot(t, R + rng.normal(0, 0.3, len(t)), color=col, lw=1.3, label=f'{C*1e9:g} nM')
 for x0, x1, n, c in [(-60, 0, 'línea\nbase', GY), (0, 300, 'asociación → equilibrio (meseta)', GR), (300, 420, 'disociación\n(tampón)', RD), (420, 520, 'regeneración', PU)]:
     a.axvspan(x0, x1, color=c, alpha=0.07); a.text((x0 + x1)/2, 104, n, ha='center', va='bottom', fontsize=6.8, color=c)
-a.set_xlabel('tiempo (s)'); a.set_ylabel('respuesta (RU)'); a.set_ylim(-5, 118); a.legend(frameon=False, fontsize=6.5, loc='center right', title='[analito]', title_fontsize=6.5)
+a.set_xlabel('tiempo (s)'); a.set_ylabel('respuesta (RU)'); a.set_ylim(-5, 118); a.legend(frameon=False, fontsize=6.5, loc='upper center', bbox_to_anchor=(0.5, -0.28), ncol=6, title='[analito]', title_fontsize=6.5)
 Cc = np.logspace(-9, -5.5, 200); KD = koff/kon
 b.semilogx(Cc*1e9, Rmax*Cc/(Cc + KD), color='k', lw=1.2); b.semilogx(np.array(Cs)*1e9, [Rmax*C/(C + KD) for C in Cs], 'o', color=BL, ms=4)
 b.axvline(KD*1e9, color=OR, ls=':'); b.text(KD*1e9*1.2, 15, f'K$_D$ = k$_{{off}}$/k$_{{on}}$\n= {KD*1e9:.0f} nM', fontsize=7.5, color=OR)

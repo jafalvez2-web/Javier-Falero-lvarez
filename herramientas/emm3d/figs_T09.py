@@ -36,7 +36,7 @@ G1, m1, G2, m2 = 14, 7, 18, 4          # N→I y I→D
 K1 = np.exp(-(G1 - m1*x)/(R*298)); K2 = np.exp(-(G2 - m2*x)/(R*298)); Z = 1 + K1 + K1*K2
 pN, pI, pD = 1/Z, K1/Z, K1*K2/Z
 b.plot(x, pN, color=GR, lw=2, label='N'); b.plot(x, pI, color=OR, lw=2, label='I (intermediario)'); b.plot(x, pD, color=RD, lw=2, label='D')
-b.plot(x, pN + 0.0, color=GR, lw=0); b.set_xlabel('[urea] (M)'); b.set_ylabel('población'); b.legend(frameon=False, fontsize=7.5, loc='center right'); b.set_title('tres estados: N ⇌ I ⇌ D', fontsize=9, color=TT)
+b.plot(x, pN + 0.0, color=GR, lw=0); b.set_xlabel('[urea] (M)'); b.set_ylabel('población'); b.legend(frameon=False, fontsize=7.5, loc='upper center', bbox_to_anchor=(0.5, -0.22), ncol=3); b.set_title('tres estados: N ⇌ I ⇌ D', fontsize=9, color=TT)
 save(f, 'f9_estados')
 
 # ---------- 3. espectros de fluorescencia y de CD frente a [urea] (como la diapositiva) ----------
@@ -51,12 +51,12 @@ for i, u in enumerate([0, 1, 2, 2.5, 3, 3.5, 4, 6]):
     cdD = -14*np.exp(-((wc - 198)/5)**2) + 0.5
     b.plot(wc, fn*cdN + (1 - fn)*cdD, color=col, lw=1.3)
 a.set_xlabel('λ de emisión (nm)'); a.set_ylabel('fluorescencia (u.a.)'); a.set_title('fluorescencia del Trp', fontsize=9, color=TT)
-a.annotate('0 M: λ$_{máx}$ 335 nm', xy=(335, 620), xytext=(355, 600), fontsize=7, color=cmap(0.0)); a.annotate('6 M: 352 nm\n(Trp expuesto al agua)', xy=(352, 330), xytext=(362, 420), fontsize=7, color=cmap(1.0), arrowprops=dict(arrowstyle='->', color=cmap(1.0)))
+a.text(0.5, -0.36, '0 M (azul): λ$_{máx}$ 335 nm\n6 M (rojo): 352 nm, Trp expuesto al agua', transform=a.transAxes, ha='center', va='top', fontsize=7)
 b.axhline(0, color=GY, lw=0.5); b.set_xlabel('λ (nm)'); b.set_ylabel('[θ] (×10³ deg cm² dmol⁻¹)'); b.set_title('CD en el UV lejano', fontsize=9, color=TT)
-b.text(224, -11, '0 M: mínimos a 208 y 222 nm\n(hélice)', fontsize=6.8, color=cmap(0.0)); b.text(201, -16.5, '6 M: ovillo (mínimo ~198 nm)', fontsize=6.8, color=cmap(1.0))
+b.text(0.5, -0.36, '0 M (azul): mínimos a 208 y 222 nm (hélice)\n6 M (rojo): ovillo, mínimo hacia 198 nm', transform=b.transAxes, ha='center', va='top', fontsize=7)
 xx = np.linspace(0, 7, 30); y1 = fN(20, 6, xx) + rng.normal(0, 0.02, 30); y2 = fN(20, 6, xx) + rng.normal(0, 0.02, 30)
 c.plot(xx, y1, 'o', ms=3.5, color=BL, label='fluorescencia (335 nm)'); c.plot(xx, y2, 's', ms=3, mfc='none', color=PU, label='CD (222 nm)'); c.plot(x, fN(20, 6, x), color='k', lw=1)
-c.set_xlabel('[urea] (M)'); c.set_ylabel('fracción nativa'); c.legend(frameon=False, fontsize=6.8, loc='upper right'); c.set_title('las dos coinciden: dos estados', fontsize=9, color=TT)
+c.set_xlabel('[urea] (M)'); c.set_ylabel('fracción nativa'); c.legend(frameon=False, fontsize=7, loc='upper center', bbox_to_anchor=(0.5, -0.36)); c.set_title('las dos coinciden: dos estados', fontsize=9, color=TT)
 f.tight_layout(w_pad=1.2); save(f, 'f9_espectros')
 
 # ---------- 4. de la curva a ΔG: K, extrapolación lineal y valor m ----------
@@ -81,12 +81,12 @@ f, (a, b) = plt.subplots(1, 2, figsize=(7.6, 2.9))
 YF = 200 - 0.6*(T - 280); YU = 120 - 0.5*(T - 280); fn = fNT(T, 335, 350)
 Ys = fn*YF + (1 - fn)*YU + rng.normal(0, 1.2, T.size)
 a.plot(T, Ys, '.', ms=2.5, color=BL); a.plot(T, YF, '--', color=GR, lw=1); a.plot(T, YU, '--', color=RD, lw=1)
-a.text(283, 205, 'línea base del nativo Y$_F$', fontsize=7.3, color=GR); a.text(283, 108, 'línea base del desplegado Y$_{UF}$', fontsize=7.3, color=RD)
-a.axvline(335, color=GY, ls=':', lw=1); a.text(336, 175, 'T$_m$ (K = 1)', fontsize=7.5, color=GY)
+a.lines[1].set_label('línea base del nativo Y$_F$'); a.lines[2].set_label('línea base del desplegado Y$_{UF}$')
+a.axvline(335, color=GY, ls=':', lw=1, label='T$_m$ (K = 1)'); a.legend(frameon=False, fontsize=7, loc='upper center', bbox_to_anchor=(0.5, -0.22))
 a.set_xlabel('T (K)'); a.set_ylabel('fluorescencia (u.a.)'); a.set_title('la señal tiene dos líneas base', fontsize=9, color=TT)
 b.plot(T - 273, fNT(T, 335, 350), color=BL, lw=2, label='proteína sola (apo)'); b.plot(T - 273, fNT(T, 352, 420), color=RD, lw=2, label='con ligando unido (holo)')
-b.axhline(0.5, color=GY, ls='--', lw=0.6); b.annotate('', xy=(79, 0.5), xytext=(62, 0.5), arrowprops=dict(arrowstyle='->', color=RD, lw=1.5)); b.text(64, 0.55, 'ΔT$_m$ ≈ +17 °C', fontsize=7.8, color=RD)
-b.set_xlabel('T (°C)'); b.set_ylabel('fracción nativa'); b.legend(frameon=False, fontsize=7.5, loc='lower left'); b.set_title('un ligando que se une al nativo lo estabiliza', fontsize=9, color=TT)
+b.axhline(0.5, color=GY, ls='--', lw=0.6); b.annotate('', xy=(79, 0.5), xytext=(62, 0.5), arrowprops=dict(arrowstyle='->', color=RD, lw=1.5)); b.text(30, 0.56, 'ΔT$_m$ ≈ +17 °C →', fontsize=7.8, color=RD)
+b.set_xlabel('T (°C)'); b.set_ylabel('fracción nativa'); b.legend(frameon=False, fontsize=7.5, loc='upper center', bbox_to_anchor=(0.5, -0.22), ncol=2); b.set_title('un ligando que se une al nativo lo estabiliza', fontsize=9, color=TT)
 save(f, 'f9_termica')
 
 # ---------- 6. DSC: termograma, ΔH, Tm, ΔCp; y reversible frente a irreversible ----------
@@ -100,12 +100,12 @@ base = bN + 6*fD
 a.plot(T - 273, Cp, color=RD, lw=2); a.fill_between(T - 273, base, Cp, color=RD, alpha=0.18); a.plot(T - 273, bN, '--', color=GR, lw=1); a.plot(T - 273, bD, '--', color=BL, lw=1)
 a.text(28, 21.5, 'C$_p$ del nativo', fontsize=7.5, color=GR); a.text(28, 27.5, 'C$_p$ del desplegado', fontsize=7.5, color=BL)
 a.annotate('', xy=(97, 26), xytext=(97, 20), arrowprops=dict(arrowstyle='<->', color=PU)); a.text(98, 22.5, 'ΔC$_p$', fontsize=8, color=PU)
-a.annotate('área = ΔH', xy=(70, 35), xytext=(40, 42), fontsize=8.5, color=RD, weight='bold', arrowprops=dict(arrowstyle='->', color=RD)); a.axvline(72, color=GY, ls=':', lw=1); a.text(76, 60, 'T$_m$ (máximo)', fontsize=7.5, color=GY)
+a.annotate('área = ΔH', xy=(70, 35), xytext=(40, 42), fontsize=8.5, color=RD, weight='bold', arrowprops=dict(arrowstyle='->', color=RD)); a.axvline(72, color=GY, ls=':', lw=1); a.text(78, 66, 'T$_m$ (máximo)', fontsize=7.5, color=GY)
 a.set_xlabel('T (°C)'); a.set_ylabel('C$_p$ (kJ mol⁻¹ K⁻¹)'); a.set_title('despliegue reversible en dos estados', fontsize=9, color=TT)
 Cp2 = Cp.copy(); b.plot(T - 273, Cp - 20, color=RD, lw=2, label='1.ª subida'); b.plot(T - 273, (Cp - 20)*0.92 + rng.normal(0, 0.15, T.size), color=RD, lw=1, ls='--', label='2.ª subida: reversible')
 irr = (Cp - 20)*np.where(T < 349, 1, np.exp(-(T - 349)/3)) - 18/(1 + np.exp(-(T - 352)/2.0)) + 0.0
 b.plot(T - 273, irr - 4, color=GY, lw=2, label='irreversible (agrega)'); b.plot(T - 273, 0*T - 4 + rng.normal(0, 0.15, T.size), color=GY, lw=1, ls='--', label='2.ª subida: nada')
-b.annotate('calor desprendido\n(exotérmico: agregación)', xy=(81, -20), xytext=(86, -10), fontsize=7, color=GY, arrowprops=dict(arrowstyle='->', color=GY))
+b.annotate('calor desprendido\n(exotérmico: agregación)', xy=(81, -20), xytext=(32, -16), fontsize=7, color=GY, arrowprops=dict(arrowstyle='->', color=GY))
 b.set_xlabel('T (°C)'); b.set_ylabel('C$_p$ exceso (desplazado)'); b.legend(frameon=False, fontsize=6.8, loc='upper left'); b.set_title('¿vuelve a aparecer el pico?', fontsize=9, color=TT)
 save(f, 'f9_dsc')
 
@@ -159,7 +159,7 @@ a.plot(np.where(t < 0.6, 0.08*t, 0.048 + (t - 0.6)/0.4*0.952), np.where(t < 0.6,
 a.plot(np.where(t < 0.6, t/0.6*0.85, 0.85 + (t - 0.6)/0.4*0.15), np.where(t < 0.6, 0.06*t, 0.036 + (t - 0.6)/0.4*0.964), color=OR, lw=2.2, label='colapso hidrofóbico: primero compacta')
 a.plot(t, t**1.0 + 0.06*np.sin(np.pi*t), color=GR, lw=2.2, label='nucleación-condensación: a la vez')
 a.plot(0, 0, 'o', color=RD, ms=8); a.plot(1, 1, 'o', color=BL, ms=8); a.text(0.02, -0.08, 'D', color=RD, fontsize=10, weight='bold'); a.text(1.01, 1.03, 'N', color=BL, fontsize=10, weight='bold')
-a.set_xlabel('compactación (contactos de largo alcance)'); a.set_ylabel('estructura secundaria'); a.set_xlim(-0.08, 1.12); a.set_ylim(-0.12, 1.12); a.legend(frameon=False, fontsize=7, loc='lower right', bbox_to_anchor=(1.02, 0.12))
+a.set_xlabel('compactación (contactos de largo alcance)'); a.set_ylabel('estructura secundaria'); a.set_xlim(-0.08, 1.12); a.set_ylim(-0.12, 1.12); a.legend(frameon=False, fontsize=7, loc='upper center', bbox_to_anchor=(0.5, -0.14))
 a.set_xticks([]); a.set_yticks([])
 save(f, 'f9_mecan')
 
@@ -174,13 +174,13 @@ a.set_xlabel('tiempo tras mezclar (s)'); a.set_ylabel('señal (fluorescencia)');
 x = np.linspace(0, 8, 200); xs = np.linspace(0.3, 7.6, 22)
 b.plot(xs, lnk2(xs) + rng.normal(0, 0.12, xs.size), 'o', color='k', ms=3.5); b.plot(x, lnk2(x), color='k', lw=1.2)
 b.plot(x, np.log(60) - 1.7*x, '--', color=BL, lw=1); b.plot(x, np.log(1e-3) + 1.0*x, '--', color=RD, lw=1)
-b.text(0.2, -7.5, 'rama de\nplegamiento\n(pendiente −m$_f$‡)', fontsize=7, color=BL); b.text(5.2, -7.6, 'rama de\ndesplegamiento\n(pendiente m$_u$‡)', fontsize=7, color=RD)
+b.lines[2].set_label('rama de plegamiento (pendiente −m$_f$‡)'); b.lines[3].set_label('rama de desplegamiento (pendiente m$_u$‡)'); b.legend(frameon=False, fontsize=7, loc='upper center', bbox_to_anchor=(0.5, -0.22))
 cmx = (np.log(60) - np.log(1e-3))/2.7; b.axvline(cmx, color=GY, ls=':', lw=1); b.text(cmx + 0.1, 4.0, 'C$_m$\n(k$_f$ = k$_u$)', fontsize=7, color=GY)
 b.set_ylim(-9, 6); b.set_xlabel('[urea] (M)'); b.set_ylabel('ln k$_{obs}$ (s⁻¹)'); b.set_title('Chevron: dos estados (forma de V)', fontsize=8.5, color=TT)
 def lnk3(x):  # intermediario en preequilibrio rápido con D: la rama de plegamiento se curva (roll-over) a baja [urea]
     KI = np.exp(2.0*(2.2 - x)); kf = np.exp(np.log(60) - 1.0*x)*KI/(1 + KI); return np.log(kf + np.exp(np.log(1e-3) + 1.0*x))
 b2 = lnk3(x); c.plot(xs, lnk3(xs) + rng.normal(0, 0.12, xs.size), 'o', color=PU, ms=3.5); c.plot(x, b2, color=PU, lw=1.2); c.plot(x, lnk2(x), color='k', lw=0.8, ls=':')
-c.annotate('«roll-over»: la rama se\ncurva a poca urea →\nintermediario (I)', xy=(0.6, b2[15]), xytext=(1.4, 3.2), fontsize=7, color=PU, arrowprops=dict(arrowstyle='->', color=PU))
+c.annotate('«roll-over»: la rama se\ncurva a poca urea →\nintermediario (I)', xy=(0.6, b2[15]), xytext=(3.2, -7.8), fontsize=7, color=PU, arrowprops=dict(arrowstyle='->', color=PU))
 c.set_ylim(-9, 6); c.set_xlabel('[urea] (M)'); c.set_ylabel('ln k$_{obs}$ (s⁻¹)'); c.set_title('Chevron: tres estados', fontsize=8.5, color=TT)
 f.tight_layout(w_pad=1.0); save(f, 'f9_chevron')
 
@@ -208,9 +208,9 @@ for k, (phi, tl) in enumerate([(0, 'Φ = 0'), (1, 'Φ = 1')]):
     def pr(g, n, sh=0): return np.where(xx < 0.45, g*np.sin(np.pi/2*xx/0.45)**2, n + (g - n)*np.cos(np.pi/2*(xx - 0.45)/0.55)**2)
     a.plot(xx + off, pr(30, -25), color='k', lw=1.6); a.plot(xx + off, pr(30 + 8*phi, -25 + 8), color=RD, lw=1.6)
     a.text(off + 0.3, 44, tl, fontsize=10, color=TT, weight='bold')
-a.text(0.0, -36, 'el mutante desestabiliza\nN pero no el ET:\nla zona no está formada\nen el ET', fontsize=6.8, color=TT); a.text(1.35, -36, 'desestabiliza N y ET\npor igual: la zona ya\nestá formada en el ET', fontsize=6.8, color=TT)
+a.text(0.0, -36, 'el mutante desestabiliza\nN pero no el ET:\nla zona no está formada\nen el ET', fontsize=6.8, color=TT, va='top'); a.text(1.35, -36, 'desestabiliza N y ET\npor igual: la zona ya\nestá formada en el ET', fontsize=6.8, color=TT, va='top')
 a.plot([], [], color='k', label='silvestre'); a.plot([], [], color=RD, label='mutante (Ala)'); a.legend(frameon=False, fontsize=7, loc='lower center', bbox_to_anchor=(0.5, -0.32), ncol=2)
-a.set_ylim(-52, 50); a.set_xlim(-0.05, 2.4); a.axis('off'); a.set_title('Φ = ΔΔG$_P$‡ / ΔΔG$_P$', fontsize=9, color=TT)
+a.set_ylim(-75, 50); a.set_xlim(-0.05, 2.4); a.axis('off'); a.set_title('Φ = ΔΔG$_P$‡ / ΔΔG$_P$', fontsize=9, color=TT)
 res = np.arange(20, 84); phi = np.full(res.size, np.nan)
 vals = {22: 0.15, 24: 0.1, 28: 0.0, 30: 0.25, 31: 0.75, 32: 0.7, 34: 0.6, 35: 0.95, 38: 0.55, 39: 0.5, 42: 0.45, 47: 0.35, 49: 0.4, 51: 0.3, 53: 0.25, 57: 0.05, 59: 0.0,
         64: 0.2, 66: 0.3, 68: 0.45, 69: 0.4, 70: 0.3, 76: 0.1, 80: 0.2, 82: 0.25}
@@ -218,7 +218,7 @@ for r, v in vals.items(): phi[res == r] = v
 cmapp = plt.get_cmap('coolwarm'); b.bar(res, np.nan_to_num(phi), color=[cmapp(v) if not np.isnan(v) else 'w' for v in phi], width=0.8)
 for (s, e, c, t) in [(31, 43, RD, 'hélice'), (22, 24, CY, ''), (47, 53, CY, 'β'), (64, 71, CY, 'β'), (80, 83, CY, '')]: b.add_patch(plt.Rectangle((s - 0.5, -0.12), e - s + 1, 0.06, color=c, clip_on=False))
 b.axhspan(0.6, 0.8, xmin=0.17, xmax=0.38, color=RD, alpha=0.08); b.text(31, 1.02, 'N-cap de la hélice: 0,6–0,8', fontsize=7, color=RD)
-b.text(55, 0.62, 'núcleo hidrófobo y hebras: 0,2–0,5', fontsize=7, color=BL); b.text(52, 0.15, 'lazo\nreactivo', fontsize=6.5, color=GY)
+b.text(55, 0.62, 'núcleo hidrófobo y hebras: 0,2–0,5', fontsize=7, color=BL); b.annotate('lazo reactivo', xy=(58, 0.07), xytext=(55, 0.42), fontsize=6.5, color=GY, arrowprops=dict(arrowstyle='->', color=GY))
 b.set_ylim(-0.14, 1.12); b.set_xlabel('residuo de CI2 (numeración de 2CI2)'); b.set_ylabel('Φ'); b.set_title('CI2: núcleo de nucleación-condensación', fontsize=9, color=TT)
 save(f, 'f9_phi')
 
@@ -264,13 +264,13 @@ tm = np.linspace(0, 140, 200); kint = 0.5
 for lp, col, lab in [(0.3, CY, 'amida expuesta (lazo)'), (2.0, OR, 'protegida a medias'), (4.0, RD, 'puente de H en la hélice')]:
     a.plot(tm, np.exp(-kint/10**lp*tm*60/60), color=col, lw=2, label=lab)
 for tt_ in (9, 63, 133): a.axvline(tt_, color=GY, ls=':', lw=0.8); a.text(tt_, 1.05, f"{tt_}'", fontsize=7, color=GY, ha='center')
-a.set_xlabel('tiempo en D$_2$O (min)'); a.set_ylabel('intensidad del pico (¹H)'); a.legend(frameon=False, fontsize=6.3, loc='center right'); a.set_ylim(0, 1.12)
+a.set_xlabel('tiempo en D$_2$O (min)'); a.set_ylabel('intensidad del pico (¹H)'); a.legend(frameon=False, fontsize=6.5, loc='upper center', bbox_to_anchor=(0.5, -0.3)); a.set_ylim(0, 1.12)
 b.bar(nres, np.nan_to_num(lpf), color=[RD if v > 4 else OR if v > 2.5 else CY for v in np.nan_to_num(lpf)], width=0.8)
 for (s, e, col) in [(31, 43, RD), (22, 24, CY), (47, 53, CY), (64, 71, CY), (80, 83, CY)]: b.add_patch(plt.Rectangle((s - 0.5, -0.5), e - s + 1, 0.25, color=col, clip_on=False))
 b.set_xlabel('residuo de CI2 (2CI2)'); b.set_ylabel('log FP (estimado)'); b.set_title('factores de protección: núcleo lento', fontsize=8.5, color=TT); b.set_ylim(-0.5, 6.2)
 lt = np.linspace(-3, 2, 200); s = lambda x0, w=0.25: 100/(1 + np.exp((lt - x0)/w))
 c.plot(lt, s(-1.0), color=RD, lw=2, label='hélice: se protege antes'); c.plot(lt, s(0.3), color=BL, lw=2, label='hebras: después'); c.plot(lt, s(-0.35), color='k', lw=1, ls=':', label='dos estados: todas a la vez')
-c.set_xlabel('log t$_f$ (s) antes del pulso'); c.set_ylabel('% ¹H que queda'); c.legend(frameon=False, fontsize=6.3, loc='lower left'); c.set_title('pulso de marca: tres estados', fontsize=8.5, color=TT)
+c.set_xlabel('log t$_f$ (s) antes del pulso'); c.set_ylabel('% ¹H que queda'); c.legend(frameon=False, fontsize=6.5, loc='upper center', bbox_to_anchor=(0.5, -0.3)); c.set_title('pulso de marca: tres estados', fontsize=8.5, color=TT)
 f.tight_layout(w_pad=1.0); save(f, 'f9_hdx')
 
 # ---------- 16. examen Dic19-2: lo que daría una proteína que se despliega bien frente a lo del examen ----------
@@ -278,13 +278,13 @@ T = np.linspace(280, 380, 200)
 f, (a, b) = plt.subplots(1, 2, figsize=(7.8, 2.9))
 fn = fNT(T, 335, 350); Ygood = fn*(200 - 0.6*(T - 280)) + (1 - fn)*(120 - 0.5*(T - 280))
 a.plot(T, Ygood, color=GR, lw=2, label='reversible, dos estados: sigmoide'); Ybad = 194.9 - 1.51*(T - 280) + 4*np.sin((T - 280)/12) + rng.normal(0, 1.5, T.size)
-a.plot(T, Ybad, '.', color=RD, ms=3, label='examen: bajada casi recta'); a.plot([280, 380], [194.91, 43.84], '--', color=GY, lw=1); a.text(330, 150, 'recta entre Y$_F$(280 K)\ny Y$_{UF}$(380 K)', fontsize=7, color=GY)
-a.set_xlabel('T (K)'); a.set_ylabel('fluorescencia a 345 nm'); a.legend(frameon=False, fontsize=6.8, loc='lower left')
+a.plot(T, Ybad, '.', color=RD, ms=3, label='examen: bajada casi recta'); a.plot([280, 380], [194.91, 43.84], '--', color=GY, lw=1, label='recta entre Y$_F$(280 K) e Y$_{UF}$(380 K)')
+a.set_xlabel('T (K)'); a.set_ylabel('fluorescencia a 345 nm'); a.legend(frameon=False, fontsize=6.8, loc='upper center', bbox_to_anchor=(0.5, -0.22))
 Tb = np.linspace(300, 375, 400); Cg, _, _, _ = cp_two(Tb, 338, 400, 5, 20)
 b.plot(Tb, Cg - 20, color=GR, lw=2, label='reversible: un pico endotérmico')
 Cb = 3*np.exp(-((Tb - 323)/3)**2) + 2.4*np.exp(-((Tb - 338)/2.5)**2) - 3.5*np.exp(-((Tb - 331)/2.2)**2) - 0.12*np.clip(Tb - 340, 0, None)
 b.plot(Tb, Cb, color=RD, lw=2, label='examen: picos pequeños, uno hacia abajo,\nlínea base que cae')
-b.set_xlabel('T (K)'); b.set_ylabel('C$_p$ exceso (u.a.)'); b.legend(frameon=False, fontsize=6.8, loc='upper left')
+b.set_xlabel('T (K)'); b.set_ylabel('C$_p$ exceso (u.a.)'); b.legend(frameon=False, fontsize=6.8, loc='upper center', bbox_to_anchor=(0.5, -0.22))
 save(f, 'f9_dic19')
 
 # ---------- 17. examen: fluorescencia y CD con Tm distintas → intermediario ----------
