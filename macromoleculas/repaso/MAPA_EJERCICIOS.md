@@ -31,7 +31,7 @@ Fuentes: `examenes/Examen_EMM_Enero2026.pdf`, `examenes/Examen_EMM_Diciembre2019
 | | 1.5 Consistencia con el SAXS (0,25) | SAXS + RMN | **T7** | pendiente |
 | 2. CDK2 + NU6300 / NU6310 | 2.1 SPR: técnica y parámetros (0,75) | Interacciones | **T10** | 🗂 banco → T10 |
 | | 2.2 Consistencia SPR – espectrometría de masas (0,75) | MS + SPR | **T10** (necesita el SPR) | 🗂 banco → T10 |
-| | 2.3 Mapa de densidad electrónica (1) | Rayos X | **T6** | 🗂 banco → T6 |
+| | 2.3 Mapa de densidad electrónica (1) | Rayos X | **T6** | ✅ T6 (EX-4) |
 | | 2.4 ¿Se distinguen por STD? (0,5) | Interacciones | **T10** | 🗂 banco → T10 |
 | | 2.5 Otra técnica para la interacción (0,5) | Interacciones | **T10** | 🗂 banco → T10 |
 
@@ -43,7 +43,7 @@ Fuentes: `examenes/Examen_EMM_Enero2026.pdf`, `examenes/Examen_EMM_Diciembre2019
 | | Panel B: construcción corta sin los extremos sin NOE heteronuclear | Dinámica (relajación) | **T8** | pendiente |
 | | CSP no coincide con EMSA: experimento alternativo | Interacciones | **T10** | pendiente |
 | 2. Dominio N-terminal α/β, 40 kDa (3 p.) | Fluorescencia frente a T, DSC, DLS > 1 µm: discrepancia y Tm | Control de calidad + espectroscopía + plegamiento | **T2** y **T9** | ✅ T2 (EX-1); se contesta con DLS/agregación |
-| 3. Dinámica de una metaloproteína de 16 kDa (3 p.) | 3.1 Estructura de partida (resolución, R) con RMSD y Rg (1) | Rayos X + dinámica | **T6** (R y resolución) + **T8** | pendiente |
+| 3. Dinámica de una metaloproteína de 16 kDa (3 p.) | 3.1 Estructura de partida (resolución, R) con RMSD y Rg (1) | Rayos X + dinámica | **T6** (R y resolución) + **T8** | ✅ T6 (EX-5) |
 | | 3.2 RMSF de E31A: hipótesis y análisis (1,5) | Dinámica | **T8** | pendiente |
 | | 3.3 Qué valida la dinámica: STD, relajación + NOE het. o PRE/SAXS (0,5) | Dinámica | **T8** | pendiente |
 
@@ -76,10 +76,10 @@ Fuentes: `examenes/Examen_EMM_Enero2026.pdf`, `examenes/Examen_EMM_Diciembre2019
 | 4. Intercambio químico | RMN | **T7** | pendiente |
 | 5. Orden de contacto y velocidad de plegamiento | Plegamiento | **T9** | pendiente |
 | 6. Por qué el ARN se hidroliza antes que el ADN | Ácidos nucleicos | **T13** | pendiente |
-| 6 bis. Ley de Bragg (difracción frente a refracción) | Rayos X | **T6** | pendiente |
-| 7. Tabla de cristalografía (Rwork, Rfree, Rmerge), residuos no visibles, pie de figura | Rayos X | **T6** | pendiente |
+| 6 bis. Ley de Bragg (difracción frente a refracción) | Rayos X | **T6** | ✅ T6 (EX-1) |
+| 7. Tabla de cristalografía (Rwork, Rfree, Rmerge), residuos no visibles, pie de figura | Rayos X | **T6** | ✅ T6 (EX-2) |
 | 8. Microscopía electrónica (TEM y SEM) | Crio-EM | **T5** | ✅ en el PDF del T5 (EX-1, reconstruida) |
-| 8 bis. Difracción de fibra de ADN (bandas, no puntos) | Rayos X / ácidos nucleicos | **T6** y **T12** | pendiente |
+| 8 bis. Difracción de fibra de ADN (bandas, no puntos) | Rayos X / ácidos nucleicos | **T6** y **T12** | ✅ T6 (EX-3) |
 | DSC (sin más detalle) | Plegamiento | **T9** | pendiente |
 
 ### Ejercicios de práctica (`VIOQUE_3.pdf`, ejercicios 1–14, con respuestas de compañeros)
@@ -94,12 +94,12 @@ Los ejercicios 1–6 repiten preguntas ya listadas: 1 = ARID, 2 = PFTMK, 3 = met
 | | CD según cuánto macrociclo se añade | **T3** | ✅ T3 (EX-6) |
 | | DSC | **T9** | 🗂 banco → T9 |
 | | SPR e ITC | **T10** | 🗂 banco → T10 |
-| 10. Factores B, Zn²⁺, R = 0,202 y Ramachandran (recordado) | Rayos X | **T6** | pendiente |
+| 10. Factores B, Zn²⁺, R = 0,202 y Ramachandran (recordado) | Rayos X | **T6** | ✅ T6 (EX-6) |
 | 11. EMSA para medir la afinidad proteína–ADN | Interacciones / ácidos nucleicos | **T10** y **T14** | pendiente |
 | 12. PTR1: a) dinámica (RMSD, RMSF, Rg); b) SPR; c) cribado por STD | Dinámica + interacciones | **T8** (a) y **T10** (b, c) | pendiente |
 | 13. SLR1 + GID1/GA: i) SEC (1 p.); ii) control (0,5) | Control de calidad | **T2** | ✅ T2 (EX-2, i y ii) |
 | | iii) ITC (1 p.); iv) dato que no se ve en la representación (0,5) | Interacciones | **T10** | 🗂 banco → T10 |
-| 14. Colágeno: a) CD a 225 nm frente a T; b) aminoácidos de las repeticiones; c) factores B de GPO/POG; d) DSC | Espectroscopía, proteínas, rayos X, plegamiento | **T1** (b), **T3** (a), **T6** (c), **T9** (d) | ✅ T1 (EX-6, solo b); ✅ T3 (EX-5, a); c, d 🗂 banco |
+| 14. Colágeno: a) CD a 225 nm frente a T; b) aminoácidos de las repeticiones; c) factores B de GPO/POG; d) DSC | Espectroscopía, proteínas, rayos X, plegamiento | **T1** (b), **T3** (a), **T6** (c), **T9** (d) | ✅ T1 (EX-6, solo b); ✅ T3 (EX-5, a); ✅ T6 (EX-7, c); d 🗂 banco |
 
 ### Diapositivas (tests del profesor)
 
@@ -162,3 +162,5 @@ Papers para propuestos: plastocianina (ACS Omega 2018) → T3/T9; HuR (NAR 2019,
 **Actualización T4 (SAXS):** EX-1 = Enero 2025, apartados 1.1 y 1.2 (paper: Guagnini *et al.* 2020, *Chem. Commun.*, DOI 10.1039/c9cc07198a: RSLex* se ensambla en disolución con Q7, RSL* no). ⚠️ Las respuestas de compañeros lo interpretan al revés. Propuestos P1–P7: VSG LiTat 1.3 (PLoS Pathog 2026), RTX-v + Ca²⁺ (Biophys J 2025), G4 2GKU (NAR 2025), TTR + tafamidis/tolcapona (J Appl Cryst 2025), TM287/288 TR-SAXS (Biophys J 2026), CD2AP K301M (Biosci Rep 2026, con errores), N D1 del virus Yezo (IJMS 2026).
 
 **Actualización T5 (microscopía electrónica):** no hay gráficas de examen; EX-1 = pregunta de memoria de VIOQUE_2 (decir que es TEM). Propuestos: p3/Aβ17-42 (Tian et al., Nat Commun 2025: TEM + CD + clases 2D), CgeA (Park et al., J Microbiol 2025: SEC-MALS + tinción negativa + crio-EM + AlphaFold; errata 6,08/6,8 Å), orientación preferente (Straub et al., Nat Methods 2025), lisozima con Di-Gembodies (Yi et al., Nat Chem Biol 2025: FSC 3,53/3,16 Å) y FSC simulada.
+
+**Actualización T6 (rayos X):** EX-1 Bragg, EX-2 tabla, EX-3 fibra de ADN, EX-4 CDK2 (Ene25 2.3), EX-5 Dic19 3.1, EX-6 VIOQUE_3 ej. 10, EX-7 colágeno c. Propuestos: YqdH/NADH (Bai et al., PLoS One 2025; erratas de la tabla), ligandos equivocados en FABP4 (Ehler et al., Acta D 2025), espinas amiloides de Als5 (Golan et al., Front Mol Biosci 2022), CyaY a 100 K y a temperatura ambiente (Shafiei et al., ChemBioChem 2025) y curvas R/Rfree simuladas.

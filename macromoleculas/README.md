@@ -44,6 +44,7 @@ Sistema que pidió Javier: **un PDF por tema** con la teoría explicada desde ce
 - `apuntes/Tema03_Espectroscopia.pdf`: Tema 3, técnicas espectroscópicas.
 - `apuntes/Tema04_SAXS.pdf`: Tema 4, SAXS (46 páginas). Gráficas de teoría calculadas con la fórmula de Debye sobre estructuras del PDB (`herramientas/emm3d/figs_T04.py`) y escenas 3D (`jobs_T04.py` + `t4.js`); examen Ene25-1.1/1.2 resuelto; 7 propuestos con figuras CC BY.
 - `apuntes/Tema05_Microscopia_electronica.pdf`: Tema 5, microscopía electrónica y crio-EM (43 páginas). Simulaciones propias (λ del electrón, tinción negativa frente a crio, CTF, desenfoque, promediado, clases 2D y FSC, en `herramientas/emm3d/figs_T05.py`) y mapas 3D a varias resoluciones (`jobs_T05.py` + `t5.js`); pregunta de memoria TEM/SEM resuelta; 5 propuestos (4 con figuras CC BY).
+- `apuntes/Tema06_Rayos_X.pdf`: Tema 6, difracción de rayos X (39 páginas). Formato nuevo: cada gráfica con el 3D de lo que la produce al lado; títulos con 📌 EXAMEN y cajas grises «📖 Solo leer» para lo que nunca ha caído. Figuras en `herramientas/emm3d/figs_T06.py`, `jobs_T06.py` + `t6.js` y `compose_T06.py`; 7 ejercicios de examen y 5 propuestos (4 con figuras CC BY).
 - Se monta con `python herramientas/build_emm.py herramientas/fuentes_md/emm/TNN_….md macromoleculas/apuntes/TemaNN_….pdf` (con el estilo de los apuntes de Javier: `apuntes/estilo_javier/TEMA_2_Javier.pdf`). Imágenes en `herramientas/img/emmNN/` (JPEG); las 3D se generan con `herramientas/emm3d/`.
 
 ## Exámenes y material de compañeros
