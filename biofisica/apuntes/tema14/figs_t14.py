@@ -689,7 +689,7 @@ def fig_calcio_celula():
     # entradas desde fuera (izquierda)
     def canalm(x, y, ang, col, lab, sub, ancla='end'):
         s = f'<g transform="rotate({ang} {x} {y})"><rect x="{x-12}" y="{y-11}" width="24" height="22" rx="5" fill="url(#c_{col})" stroke="#333" stroke-width=".7"/><rect x="{x-3}" y="{y-11}" width="6" height="22" fill="url(#agua)"/></g>'
-        dx = -16 if ancla == 'end' else 16
+        dx = -24 if ancla == 'end' else 26
         s += rotulo(x + dx, y - 2, lab, 9.5, ancla, '#222', 700) + rotulo(x + dx, y + 10, sub, 8.5, ancla, '#555')
         return s
     # posiciones en la elipse
@@ -706,16 +706,16 @@ def fig_calcio_celula():
         x, y = P(a)
         b.append(f'<g transform="rotate({a+90} {f(x)} {f(y)})"><rect x="{f(x-12)}" y="{f(y-11)}" width="24" height="22" rx="5" fill="url(#c_protK)" stroke="#333" stroke-width=".7"/></g>')
         b.append(flechita(x - 30, y, x + 22, y, '#1b6f87', 1.4))
-        b.append(rotulo(x - 34, y + (-14 if a < 0 else 24), lab, 9.5, 'end', '#222', 700) + rotulo(x - 34, y + (-3 if a < 0 else 35), sub, 8.5, 'end', '#555'))
-    b.append(rotulo(640, 120, 'SALIDA', 10.5, 'end', ROJ, 700) + rotulo(640, 133, 'hacia fuera', 9, 'end', ROJ))
+        b.append(rotulo(x + 28, y + 16, lab, 9.5, 'start', '#222', 700) + rotulo(x + 28, y + 28, sub, 8.5, 'start', '#555'))
+    b.append(rotulo(660, 120, 'SALIDA', 10.5, 'start', ROJ, 700) + rotulo(660, 133, 'hacia fuera', 9, 'start', ROJ))
     # SERCA, RyR, IP3R en el retículo
     b.append(f'<rect x="372" y="208" width="18" height="16" rx="4" fill="url(#c_protK)" stroke="#333" stroke-width=".7"/>')
-    b.append(flechita(340, 216, 380, 216, '#1b6f87', 1.3) + rotulo(336, 202, 'bomba SERCA', 9.5, 'end', '#222', 700) + rotulo(336, 213, '(Ca²⁺ ATPasa del retículo)', 8.5, 'end', '#555'))
+    b.append(flechita(340, 216, 380, 216, '#1b6f87', 1.3) + rotulo(345, 250, 'bomba SERCA', 9.5, 'end', '#222', 700) + rotulo(345, 261, '(Ca²⁺ ATPasa del retículo)', 8.5, 'end', '#555') + linea(345, 246, 372, 222, '#888', .6))
     b.append(f'<rect x="440" y="168" width="20" height="18" rx="4" fill="url(#c_protNa)" stroke="#333" stroke-width=".7"/><rect x="447" y="168" width="6" height="18" fill="url(#agua)"/>')
-    b.append(flechita(450, 182, 450, 140, '#1b6f87', 1.3) + rotulo(462, 132, 'receptor de rianodina (RyR)', 9.5, 'start', '#222', 700))
+    b.append(flechita(450, 182, 450, 140, '#1b6f87', 1.3) + rotulo(456, 128, 'receptor de rianodina (RyR)', 9.5, 'start', '#222', 700))
     b.append(f'<rect x="510" y="185" width="20" height="18" rx="4" fill="url(#c_protCl)" stroke="#333" stroke-width=".7"/><rect x="517" y="185" width="6" height="18" fill="url(#agua)"/>')
-    b.append(flechita(522, 196, 560, 168, '#1b6f87', 1.3) + rotulo(540, 150, 'receptor de IP₃', 9.5, 'start', '#222', 700))
-    return SVG(660, 432, ''.join(b))
+    b.append(flechita(522, 196, 560, 168, '#1b6f87', 1.3) + rotulo(540, 206, 'receptor de IP₃', 9.5, 'start', '#222', 700))
+    return SVG(840, 432, ''.join(b))
 
 # ====================================================================== F15. CICR (viñetas + curva)
 def fig_cicr():
