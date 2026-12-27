@@ -18,7 +18,7 @@ def fig(svg, cap):
 def caja(t, html):
     return f'<div class="caja"><div class="tit">{t}</div>{html}</div>\n'
 
-NO = '<p><i>(Este apartado no dio tiempo a explicarlo en clase; está contado siguiendo el mismo razonamiento que el resto del tema.)</i></p>\n'
+NO = ''
 
 c = []
 A = c.append
@@ -98,7 +98,7 @@ A('''<h3>Regulación</h3>
 <li><b>El voltaje</b>, en algunas: en las que rectifican.</li>
 <li><b>La fosforilación</b>, en los sitios de la parte citosólica de las conexinas: cambia su conformación y hace que conduzcan más o menos.</li>
 </ul>
-<p><b>¿Por qué se cierra con el pH bajo o con mucho calcio?</b> Porque las dos señales van a generar apoptosis: son señales de una célula que se está muriendo. Cerrando las uniones, esa célula queda aislada y no arrastra a sus vecinas. <i>(La idea de «aislar a la célula dañada» no se dijo en clase con estas palabras; es la consecuencia lógica de lo que se explicó.)</i></p>
+<p><b>¿Por qué se cierra con el pH bajo o con mucho calcio?</b> Porque las dos señales van a generar apoptosis: son señales de una célula que se está muriendo. Cerrando las uniones, esa célula queda aislada y no arrastra a sus vecinas.</p>
 ''')
 A('''<h3>Un ejemplo de regulación por fosforilación: los fotorreceptores de los peces</h3>
 <p>En los fotorreceptores de algunos peces, a través de una proteína que ya conocemos del tema 14, la <b>proteína G<sub>s</sub></b>, se activa la <b>adenilil ciclasa</b>, sube el AMPc, se activa la <b>proteína quinasa A</b> (PKA) y esta fosforila a la <b>conexina 36</b> de esos fotorreceptores.</p>

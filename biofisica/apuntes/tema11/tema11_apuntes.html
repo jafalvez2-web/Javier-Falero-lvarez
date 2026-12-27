@@ -469,23 +469,9 @@ table.tb td{border-bottom:1px solid #e6dccb;padding:5px 6px}
 
 
 <h2>6.LO QUE HAY QUE LLEVAR SABIDO</h2>
-<ul>
-<li>Vm siempre entre E<sub>K</sub> y E<sub>Na</sub>, más cerca del más permeable (Goldman). I = g·(V − E): canales × fuerza impulsora.</li>
-<li>Fases: umbral, despolarización, potencial invertido, repolarización, posthiperpolarización.</li>
-<li>Na⁺ fuera al 33 %: PA más pequeño y más lento, porque baja E<sub>Na</sub>.</li>
-<li>Canal de Na⁺: activación (S4, rápida) e inactivación (lazo III–IV, ~1 ms). Inactivado ≠ cerrado. Canal de K⁺ VD: lento, sin inactivación.</li>
-<li>Secuencia: se abre Na⁺ → pico (Goldman) → inactivación + K⁺ VD → posthiperpolarización (más P<sub>K</sub>) → cierre lento del K⁺.</li>
-<li>Voltage clamp: se inyecta lo mismo que pasa por la membrana, con signo contrario. Electrodo Ag/AgCl.</li>
-<li>Patch clamp: sello de gigaohmios. Cell-attached, whole-cell, inside-out (dentro: Ca²⁺, AMPc, ATP), outside-out (ligandos). Una sola proteína.</li>
-<li>Quitar fuga y capacitativa: pulso pequeño, escalar (×6 o P/4) y restar.</li>
-<li>Separar: TTX (queda K⁺), TEA (queda Na⁺), o Na⁺ al 10 % y pulso a E<sub>Na</sub>.</li>
-<li>I/V: K⁺ siempre sube (al final, recta); Na⁺ sube, baja, cruza en E<sub>Na</sub> y por encima sale. Las dos g aumentan con la despolarización.</li>
-<li>Corriente de compuerta: movimiento del S4.</li>
-<li>Umbral: cuando la entrada de Na⁺ (fuga + VD) supera la salida de K⁺ (50 % de las veces). Autorregenerativa → todo o nada.</li>
-<li>Pico ≈ +30 por Goldman, no por magia.</li>
-<li>Refractario absoluto (Na⁺ inactivado) y relativo (algunos aún inactivados, hiperpolarizado, K⁺ VD abierto): más estímulo y PA más pequeño.</li>
-<li>Propagación sin decremento: se regenera en cada trozo. La amplitud solo cambia si cambian la densidad de canales, las concentraciones o los E.</li>
-</ul>
+<ul><li>Vm siempre entre E<sub>K</sub> y E<sub>Na</sub>, más cerca del más permeable (Goldman). I = g·(V − E): canales × fuerza impulsora.</li><li>Fases: umbral, despolarización, potencial invertido, repolarización, posthiperpolarización.</li><li>Na⁺ fuera al 33 %: PA más pequeño y más lento, porque baja E<sub>Na</sub>.</li><li>Canal de Na⁺: activación (S4, rápida) e inactivación (lazo III–IV, ~1 ms). Inactivado ≠ cerrado. Canal de K⁺ VD: lento, sin inactivación.</li><li>Secuencia: se abre Na⁺ → pico (Goldman) → inactivación + K⁺ VD → posthiperpolarización (más P<sub>K</sub>) → cierre lento del K⁺.</li></ul>
+<ul><li>Voltage clamp: se inyecta lo mismo que pasa por la membrana, con signo contrario. Electrodo Ag/AgCl.</li><li>Patch clamp: sello de gigaohmios. Cell-attached, whole-cell, inside-out (dentro: Ca²⁺, AMPc, ATP), outside-out (ligandos). Una sola proteína.</li><li>Quitar fuga y capacitativa: pulso pequeño, escalar (×6 o P/4) y restar.</li><li>Separar: TTX (queda K⁺), TEA (queda Na⁺), o Na⁺ al 10 % y pulso a E<sub>Na</sub>.</li><li>I/V: K⁺ siempre sube (al final, recta); Na⁺ sube, baja, cruza en E<sub>Na</sub> y por encima sale. Las dos g aumentan con la despolarización.</li></ul>
+<ul><li>Corriente de compuerta: movimiento del S4.</li><li>Umbral: cuando la entrada de Na⁺ (fuga + VD) supera la salida de K⁺ (50 % de las veces). Autorregenerativa → todo o nada.</li><li>Pico ≈ +30 por Goldman, no por magia.</li><li>Refractario absoluto (Na⁺ inactivado) y relativo (algunos aún inactivados, hiperpolarizado, K⁺ VD abierto): más estímulo y PA más pequeño.</li><li>Propagación sin decremento: se regenera en cada trozo. La amplitud solo cambia si cambian la densidad de canales, las concentraciones o los E.</li></ul>
 <script data-fracciones>/* Fracciones verticales dentro de los dibujos SVG de los apuntes de Biofísica.
    Regla de Javier: ninguna fracción en horizontal ("a/b"); siempre numerador arriba, raya y denominador abajo.
    Este script busca en cada <text> de los SVG las fracciones escritas con "/" y las redibuja apiladas.
@@ -709,7 +695,7 @@ table.tb td{border-bottom:1px solid #e6dccb;padding:5px 6px}
     function escala(fig, f) {
       fig.querySelectorAll('svg, img').forEach(function (el) {
         if (el._w0 === undefined) el._w0 = el.getBoundingClientRect().width;
-        el.style.width = (el._w0 * f) + 'px'; el.style.maxWidth = 'none'; el.style.maxHeight = 'none'; el.style.height = 'auto';
+        el.style.width = Math.max(el._w0 * f, Math.min(el._w0, 400)) + 'px'; el.style.maxWidth = 'none'; el.style.maxHeight = 'none'; el.style.height = 'auto';
       });
     }
     function reducirHasta(list, min) {   // reduce los dibujos del bloque hasta que quepa
@@ -769,7 +755,7 @@ table.tb td{border-bottom:1px solid #e6dccb;padding:5px 6px}
     newPage();
     blocks.forEach(function (bl) {
       // un punto nuevo empieza página, salvo que la anterior se quede a medias (más de media página en blanco)
-      if (bl.h2 && !empty() && usado() > H * 0.5) newPage(true);
+      if (bl.h2 && !empty() && usado() > H * 0.62) newPage(true);
       else if (bl.h2 && !empty()) bl.items[0].style.marginTop = '9mm';
       if (colocar(bl.items)) return;
       var items = bl.items;
@@ -777,6 +763,8 @@ table.tb td{border-bottom:1px solid #e6dccb;padding:5px 6px}
       // bloque que llega; si no basta, el bloque se parte.
       if (!empty() && usado() < H * 0.8) {
         if (encajar(items, 0.6)) { page._bloques.push(items); return; }
+        // si al pasar de página quedaría media página en blanco, se encogen más los dibujos
+        if (usado() < H * 0.6 && encajar(items, 0.4)) { page._bloques.push(items); return; }
         var resto = usado() < H * 0.6 ? (partir(items, true) || partir(items, false)) : null;
         if (resto) items = resto;
       }

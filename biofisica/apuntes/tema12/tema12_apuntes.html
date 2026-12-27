@@ -425,16 +425,9 @@ table.tb td{border-bottom:1px solid #e6dccb;padding:5px 6px}
 <div class="caja"><div class="tit">Ejercicio 5 · razonar (tipo PRAC)</div><p>«Una fibra mielínica gruesa pierde la mielina en varios internodos. Explica qué le pasa a la conducción».</p><p>Pierde R<sub>m</sub> (ya no hay mielina que impida salir a la corriente) → λ menor → más lenta. Gana capacidad (d mucho menor en C = <span class="fr"><span>εS</span><span>d</span></span>) → la misma carga da un ΔV = <span class="fr"><span>ΔQ</span><span>C</span></span> mucho menor → cuesta más llegar al umbral en el siguiente nodo. Primero la conducción se enlentece; si la pérdida es grande, no se alcanza el umbral y se bloquea.</p></div>
 
 <h2>9.LO QUE HAY QUE LLEVAR SABIDO</h2>
-<ul>
-<li>El potencial de acción nace en el <b>cono axónico</b> porque allí hay más densidad de canales de Na⁺. La misma <b>proporción</b> da más canales abiertos, así que el <b>umbral es más bajo</b>.</li>
-<li>No vuelve atrás porque detrás está refractario. Estimulando en medio de un axón en reposo, va hacia los dos lados.</li>
-<li><b>Amielínicas</b>: circuitos locales, la corriente se cierra por los canales de <b>fuga</b> del trozo de al lado. Conducción <b>continua</b>.</li>
-<li><b>Mielina</b>: oligodendrocitos en el SNC (varios axones) y Schwann en el SNP (un internodo). Nodo 1–2 µm, internodo 1–2 mm. Na⁺ VD en el nodo.</li>
-<li>Conducción <b>saltatoria</b>: de nodo a nodo. Entre nodos la amplitud baja un poco (λ muy grande).</li>
-<li>Velocidad: diámetro ↑ (r<sub>a</sub> ↓, λ ↑); mielina (r<sub>m</sub> ↑↑, λ ↑↑; C ↓ → ΔV = <span class="fr"><span>ΔQ</span><span>C</span></span> grande). Los nodos son puntos de retraso (compromiso). Las mielínicas gastan menos.</li>
-<li>Desmielinización: R<sub>m</sub> ↓ (λ ↓) y C ↑. Primero más lenta, luego bloqueo.</li>
-<li>Fibras Aα,β, Aδ y C. El potencial de acción compuesto tiene varias ondas porque cada tipo llega a un tiempo.</li>
-</ul>
+<ul><li>El potencial de acción nace en el <b>cono axónico</b> porque allí hay más densidad de canales de Na⁺. La misma <b>proporción</b> da más canales abiertos, así que el <b>umbral es más bajo</b>.</li><li>No vuelve atrás porque detrás está refractario. Estimulando en medio de un axón en reposo, va hacia los dos lados.</li><li><b>Amielínicas</b>: circuitos locales, la corriente se cierra por los canales de <b>fuga</b> del trozo de al lado. Conducción <b>continua</b>.</li></ul>
+<ul><li><b>Mielina</b>: oligodendrocitos en el SNC (varios axones) y Schwann en el SNP (un internodo). Nodo 1–2 µm, internodo 1–2 mm. Na⁺ VD en el nodo.</li><li>Conducción <b>saltatoria</b>: de nodo a nodo. Entre nodos la amplitud baja un poco (λ muy grande).</li><li>Velocidad: diámetro ↑ (r<sub>a</sub> ↓, λ ↑); mielina (r<sub>m</sub> ↑↑, λ ↑↑; C ↓ → ΔV = <span class="fr"><span>ΔQ</span><span>C</span></span> grande). Los nodos son puntos de retraso (compromiso). Las mielínicas gastan menos.</li></ul>
+<ul><li>Desmielinización: R<sub>m</sub> ↓ (λ ↓) y C ↑. Primero más lenta, luego bloqueo.</li><li>Fibras Aα,β, Aδ y C. El potencial de acción compuesto tiene varias ondas porque cada tipo llega a un tiempo.</li></ul>
 <script data-fracciones>/* Fracciones verticales dentro de los dibujos SVG de los apuntes de Biofísica.
    Regla de Javier: ninguna fracción en horizontal ("a/b"); siempre numerador arriba, raya y denominador abajo.
    Este script busca en cada <text> de los SVG las fracciones escritas con "/" y las redibuja apiladas.
@@ -658,7 +651,7 @@ table.tb td{border-bottom:1px solid #e6dccb;padding:5px 6px}
     function escala(fig, f) {
       fig.querySelectorAll('svg, img').forEach(function (el) {
         if (el._w0 === undefined) el._w0 = el.getBoundingClientRect().width;
-        el.style.width = (el._w0 * f) + 'px'; el.style.maxWidth = 'none'; el.style.maxHeight = 'none'; el.style.height = 'auto';
+        el.style.width = Math.max(el._w0 * f, Math.min(el._w0, 400)) + 'px'; el.style.maxWidth = 'none'; el.style.maxHeight = 'none'; el.style.height = 'auto';
       });
     }
     function reducirHasta(list, min) {   // reduce los dibujos del bloque hasta que quepa
@@ -718,7 +711,7 @@ table.tb td{border-bottom:1px solid #e6dccb;padding:5px 6px}
     newPage();
     blocks.forEach(function (bl) {
       // un punto nuevo empieza página, salvo que la anterior se quede a medias (más de media página en blanco)
-      if (bl.h2 && !empty() && usado() > H * 0.5) newPage(true);
+      if (bl.h2 && !empty() && usado() > H * 0.62) newPage(true);
       else if (bl.h2 && !empty()) bl.items[0].style.marginTop = '9mm';
       if (colocar(bl.items)) return;
       var items = bl.items;
@@ -726,6 +719,8 @@ table.tb td{border-bottom:1px solid #e6dccb;padding:5px 6px}
       // bloque que llega; si no basta, el bloque se parte.
       if (!empty() && usado() < H * 0.8) {
         if (encajar(items, 0.6)) { page._bloques.push(items); return; }
+        // si al pasar de página quedaría media página en blanco, se encogen más los dibujos
+        if (usado() < H * 0.6 && encajar(items, 0.4)) { page._bloques.push(items); return; }
         var resto = usado() < H * 0.6 ? (partir(items, true) || partir(items, false)) : null;
         if (resto) items = resto;
       }

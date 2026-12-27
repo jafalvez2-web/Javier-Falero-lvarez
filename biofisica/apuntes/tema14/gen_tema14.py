@@ -16,7 +16,7 @@ def fig(svg, cap):
 def caja(t, html):
     return f'<div class="caja"><div class="tit">{t}</div>{html}</div>\n'
 
-NO = '<p><i>(Este apartado no dio tiempo a explicarlo en clase con detalle; está contado siguiendo el mismo razonamiento que el resto del tema.)</i></p>\n'
+NO = ''
 
 c = []
 A = c.append
