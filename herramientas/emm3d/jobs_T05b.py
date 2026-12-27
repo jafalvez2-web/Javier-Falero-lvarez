@@ -86,4 +86,9 @@ for i in range(-1, 2):
             Fo = ops[o](F); Fo = Fo - np.floor(Fo.mean(0)) + np.array([i, j, 0])
             mods.append({'pdb': wpdb(f'{OUT}/br{k}.pdb', L, Fo @ A), 'mode': 'color', 'color': cols[o]}); k += 1
 jobs.append({'name': 'x5b_cristal2d', 'w': 640, 'h': 560, 'models': mods, 'zoom': 1.0})
+for j in jobs:   # SEM: etiquetas fuera del dibujo, señalando cada pieza
+    if j['name'] == 'x5b_sem':
+        j['ext'] = True
+        A = {'haz fino que BARRE': [0, 0, 40], 'detector AL LADO': [34, 12, 28], 'superficie (relieve)': [-20, 10, 4]}
+        for L in j['labels']: L['a'] = A[L['t']]
 json.dump(jobs, open('jobs_T05b.json', 'w')); print(len(jobs))

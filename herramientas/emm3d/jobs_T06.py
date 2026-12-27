@@ -192,4 +192,23 @@ jobs.append({'name': 'x6_phipsi', 'w': 560, 'h': 480, 'models': [{'pdb': wpdb(f'
              'cyl': [{'a': pa, 'b': pb, 'r': 0.12, 'c': '#1f5fbf', 'dash': True}, {'a': qa, 'b': qb, 'r': 0.12, 'c': '#e8202a', 'dash': True}],
              'labels': [{'t': 'φ (gira el enlace N–Cα)', 'p': list((N1 + CA1)/2 + np.array([0, 0, 1.8])), 'c': '#1f5fbf', 's': 17, 'off': {'x': -60, 'y': -40}}, {'t': 'ψ (gira el enlace Cα–C)', 'p': list((CA1 + C1)/2 + np.array([0, 0, -1.8])), 'c': '#b01010', 's': 17, 'off': {'x': 60, 'y': 40}}],
              'zoom': 1.1})
+
+# ---------- etiquetas FUERA del dibujo (extlabels.py): punto exacto al que señala cada una ----------
+ANCH = {'x6_bragg3d': {'rayos X que llegan': [-22, 0, 12], 'rayos difractados': [22, 0, 12], 'planos (hkl) separados d': [20, -12, -dd]},
+        'x6_difrac': {'fuente (tubo o sincrotrón)': [-62, 0, 0], 'haz de rayos X (λ ≈ 1 Å)': [-34, 0, 0], 'cristal (gira)': [0, 0, 2.4], 'detector: cada punto = una reflexión hkl': [D0, 22, 28]},
+        'x6_gota': {'cubreobjetos': [22, 22, 13.2], 'gota: proteína + mitad de precipitante': [0, -5, 7.5], 'el agua pasa de la gota al pocillo': [13, 0, -3], 'reserva: precipitante concentrado': [0, 0, -21]},
+        'x6_ewald': {'esfera de Ewald (radio 1/λ)': [-Rw, 0, Rw], 'haz': [-40, 0, 0], 'punto en la esfera → difracta': list(hit[0]), 'esfera de resolución (1/d máx)': [0, 0, -25]},
+        'x6_mapas_antes': {}, 'x6_mapas_despues': {},
+        'x6_mr': {'modelo homólogo (ya conocido)': list(Xs.mean(0)), 'rotar (R) + trasladar (T)': [-10, cellh[1]/2, cellh[2]+8], 'colocado en la celdilla del cristal nuevo': list(cellh/2)},
+        'x6_fibra_adn': {'rayos X': [-24, 24, 55], 'eje de la fibra': [58, -6, 100]},
+        'x6_crossb': {},
+        'x6_phipsi': {'φ (gira el enlace N–Cα)': list((N1 + CA1)/2), 'ψ (gira el enlace Cα–C)': list((CA1 + C1)/2)}}
+for j in jobs:
+    if j['name'] in ANCH:
+        j['ext'] = True
+        for L in j.get('labels', []):
+            if L['t'] in ('θ', 'O'): L['inside'] = True
+            if L['t'] in ANCH[j['name']]: L['a'] = [float(x) for x in ANCH[j['name']][L['t']]]
+            L.pop('off', None)
+            if j['name'] == 'x6_mr': L['s'] = 30
 json.dump(jobs, open('jobs_T06.json', 'w')); print(len(jobs))

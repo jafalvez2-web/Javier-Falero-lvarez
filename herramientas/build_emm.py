@@ -55,7 +55,8 @@ p:not(.long) {{ break-inside: avoid; page-break-inside: avoid; }}
 .toc .n {{ color: {BR}; font-weight: 700; width: 22pt; flex: none; }}
 .toc .d {{ flex: 1; border-bottom: 1.2pt dotted #b8a68c; margin: 0 6pt; transform: translateY(-3pt); }}
 .toc .p {{ font-weight: 700; flex: none; }}
-.cap {{ font-size: 8pt; color: #666666; text-align: center; margin-top: -2pt; line-height: 1.4; }}
+.cap {{ font-size: 9.3pt; color: #000; text-align: left; margin: 4pt 0 10pt; line-height: 1.8; }}
+.cap.src {{ font-size: 6.8pt; color: #9a9a9a; text-align: right; margin: 0 0 8pt; line-height: 1.3; }}
 .ex {{ color: #c0281e; font-family: 'Open Sans', Arial, sans-serif; font-size: 7.4pt; font-weight: 700; text-transform: none; letter-spacing: 0.2pt; white-space: nowrap; vertical-align: middle; margin-left: 4pt; }}
 .nx {{ color: #8a8a8a; font-family: 'Open Sans', Arial, sans-serif; font-size: 7.4pt; font-weight: 600; font-style: italic; text-transform: none; white-space: nowrap; vertical-align: middle; margin-left: 4pt; }}
 .leer {{ margin: 6pt 0; }}

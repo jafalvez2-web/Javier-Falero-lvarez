@@ -18,14 +18,14 @@
 
 ## 1.1 Dónde encaja la microscopía electrónica
 
-La microscopía electrónica (**ME**, en inglés **EM**) cubre una franja enorme de tamaños: desde células y orgánulos hasta **macromoléculas** sueltas. En la diapositiva de comparación de técnicas (T5 diap. 4) se ve que solapa con la microscopía óptica por arriba y con la difracción de rayos X y la RMN por abajo. Hoy, con la **criomicroscopía electrónica (crio-EM)**, llega a **resolución casi atómica** (2–4 Å) en complejos grandes.
+La microscopía electrónica (**ME**, en inglés **EM**) cubre una franja enorme de tamaños: desde células y orgánulos hasta **macromoléculas** sueltas. En la diapositiva de comparación de técnicas se ve que solapa con la microscopía óptica por arriba y con la difracción de rayos X y la RMN por abajo. Hoy, con la **criomicroscopía electrónica (crio-EM)**, llega a **resolución casi atómica** (2–4 Å) en complejos grandes.
 
 [[IMG img/emm05/d04.jpg 58%]]
 <p class="cap">Rango de tamaños de cada técnica estructural. La microscopía electrónica (recuadro rojo) va de las células (µm) a las macromoléculas (nm y Å).</p>
 
 ## 1.2 El límite de resolución de un microscopio
 
-La **resolución** es la **distancia mínima entre dos puntos** a la que todavía se ven como dos puntos separados. En un microscopio óptico la limita la **difracción** de la luz, y la da la fórmula de **Abbe** (T5 diap. 5):
+La **resolución** es la **distancia mínima entre dos puntos** a la que todavía se ven como dos puntos separados. En un microscopio óptico la limita la **difracción** de la luz, y la da la fórmula de **Abbe**:
 
 **d = λ / (2·n·sen α) = λ / (2·N.A.)**
 
@@ -36,7 +36,7 @@ donde **λ** es la longitud de onda, **n** el índice de refracción del medio, 
 
 ## 1.3 Los electrones también son ondas
 
-La solución es usar algo con una λ mucho más corta. La **hipótesis de De Broglie** (T5 diap. 6) dice que toda partícula con momento **p** tiene asociada una onda:
+La solución es usar algo con una λ mucho más corta. La **hipótesis de De Broglie** dice que toda partícula con momento **p** tiene asociada una onda:
 
 **λ = h / p = h / (m·v)**
 
@@ -48,11 +48,11 @@ Un electrón acelerado a mucha velocidad tiene una λ **minúscula**. Que los el
 [[IMG img/emm05/f5_lambda.jpg 100%]]
 <p class="cap">A: longitud de onda del electrón según el voltaje que lo acelera (con la corrección relativista, porque a 100 kV ya va a más de la mitad de la velocidad de la luz). A 100 kV, λ = 0,037 Å, el valor de la diapositiva 8. B: comparación de escalas. ⚠️ Cálculo propio con λ = h/p.</p>
 
-Fíjate en la figura B: la λ de los electrones (0,02–0,04 Å) es **cien veces más pequeña que un enlace**. Si solo dependiera de la λ, veríamos átomos sin problema. **La resolución real la limitan otras cosas** (T5 diap. 47): las **aberraciones de las lentes**, el **contraste** de la imagen y, sobre todo, el **daño por radiación** de la muestra.
+Fíjate en la figura B: la λ de los electrones (0,02–0,04 Å) es **cien veces más pequeña que un enlace**. Si solo dependiera de la λ, veríamos átomos sin problema. **La resolución real la limitan otras cosas**: las **aberraciones de las lentes**, el **contraste** de la imagen y, sobre todo, el **daño por radiación** de la muestra.
 
 ## 1.4 Microscopio óptico frente a electrónico
 
-Los dos funcionan con **el mismo principio** (T5 diap. 8 y 47): una fuente, una lente **condensadora** que concentra el haz sobre la muestra, una lente **objetivo** que forma la imagen y lentes **proyectoras** que la amplían. La diferencia es que el electrónico usa **electrones acelerados** (λ = 0,037 Å a 100 kV) en lugar de luz (λ = 350–800 nm), y por eso es **ideal para ensamblados macromoleculares de gran tamaño** (T5 diap. 8).
+Los dos funcionan con **el mismo principio**: una fuente, una lente **condensadora** que concentra el haz sobre la muestra, una lente **objetivo** que forma la imagen y lentes **proyectoras** que la amplían. La diferencia es que el electrónico usa **electrones acelerados** (λ = 0,037 Å a 100 kV) en lugar de luz (λ = 350–800 nm), y por eso es **ideal para ensamblados macromoleculares de gran tamaño**.
 
 [[IMG img/emm05/d08.jpg 58%]]
 <p class="cap">Microscopio óptico frente a electrónico. Las piezas son equivalentes; el electrónico está «al revés» (la fuente arriba) y todo va dentro de un tubo en vacío.</p>
@@ -61,7 +61,7 @@ Los dos funcionan con **el mismo principio** (T5 diap. 8 y 47): una fuente, una 
 
 ## 2.1 La fuente de electrones <span class="nx">· solo leer</span>
 
-El **cañón de electrones** (T5 diap. 9) tiene tres partes:
+El **cañón de electrones** tiene tres partes:
 
 - un **filamento** (cátodo) de **wolframio** o de **hexaboruro de lantano (LaB₆)**, que se calienta y emite electrones;
 - el **cilindro de Wehnelt**, que tiene un voltaje algo más negativo que el filamento y **estrecha el haz**;
@@ -76,7 +76,7 @@ En la diapositiva, con 200 kV los electrones van a **209 000 km/s (0,7 c)** y ti
 
 ## 2.2 Las lentes son imanes
 
-Los electrones tienen carga, así que no se enfocan con vidrio sino con **campos eléctricos y magnéticos**. Sobre un electrón actúa la **fuerza de Lorentz** (T5 diap. 10):
+Los electrones tienen carga, así que no se enfocan con vidrio sino con **campos eléctricos y magnéticos**. Sobre un electrón actúa la **fuerza de Lorentz**:
 
 **F = −e·(E + v × B)**,   **|F| = e·v·B·sen(v, B)**
 
@@ -92,7 +92,7 @@ Una **lente electromagnética** es una **bobina** de cobre por la que pasa corri
 
 ## 3.1 Transmisión frente a barrido
 
-Hay dos tipos de microscopio electrónico (T5 diap. 13):
+Hay dos tipos de microscopio electrónico:
 
 | | **TEM** (transmisión) | **SEM** (barrido) |
 |---|---|---|
@@ -112,7 +112,7 @@ Hay dos tipos de microscopio electrónico (T5 diap. 13):
 
 ## 3.2 Qué le pasa al electrón al chocar con la muestra
 
-Cuando un electrón del haz pasa cerca de un átomo (T5 diap. 14):
+Cuando un electrón del haz pasa cerca de un átomo:
 
 - **no se dispersa** (pasa recto);
 - se **dispersa elásticamente**: el **núcleo**, con su carga positiva, le cambia la **dirección** sin quitarle energía. **Es lo que forma la imagen** en el TEM;
@@ -135,40 +135,40 @@ La diapositiva 15 resume cómo se forma la imagen. Son las cinco ideas del tema:
 [[IMG img/emm05/d15.jpg 55%]]
 <p class="cap">Formación de la imagen en el TEM, dispersión elástica e inelástica, y una proyección (la sombra de un objeto 3D).</p>
 
-**El daño por radiación** es el problema de fondo de toda la técnica. Para no destruir la proteína hay que usar **muy pocos electrones** (dosis baja), y con pocos electrones la imagen tiene **muchísimo ruido**: la **relación señal-ruido (SNR)** de una sola molécula es bajísima. Por eso, como dice la conclusión del tema (T5 diap. 47), **los mayores problemas son el contraste y la relación señal-ruido**, y la solución es **promediar miles de imágenes** (apartado 6).
+**El daño por radiación** es el problema de fondo de toda la técnica. Para no destruir la proteína hay que usar **muy pocos electrones** (dosis baja), y con pocos electrones la imagen tiene **muchísimo ruido**: la **relación señal-ruido (SNR)** de una sola molécula es bajísima. Por eso, como dice la conclusión del tema, **los mayores problemas son el contraste y la relación señal-ruido**, y la solución es **promediar miles de imágenes** (apartado 6).
 
 # 4.Preparación de muestras <span class="ex">· ha caído en examen</span>
 
-El problema: la proteína tiene que estar **en el vacío** del microscopio, y además, al ser de átomos ligeros (C, N, O, H), **casi no dispersa los electrones**: da muy poco contraste. Hay dos soluciones (T5 diap. 17–22).
+El problema: la proteína tiene que estar **en el vacío** del microscopio, y además, al ser de átomos ligeros (C, N, O, H), **casi no dispersa los electrones**: da muy poco contraste. Hay dos soluciones.
 
 ## 4.1 Tinción negativa
 
-Se pone una gota de la proteína sobre una **rejilla** con una película de carbono, se quita el exceso y se añade una disolución de una **sal de un metal pesado**: **uranio** (acetato de uranilo), **molibdeno** o **wolframio** (T5 diap. 18 y 19). Al secarse, la sal **rodea** a la proteína y la **moldea**, como la escayola alrededor de una huella. Los átomos pesados dispersan muchísimo los electrones, así que:
+Se pone una gota de la proteína sobre una **rejilla** con una película de carbono, se quita el exceso y se añade una disolución de una **sal de un metal pesado**: **uranio** (acetato de uranilo), **molibdeno** o **wolframio**. Al secarse, la sal **rodea** a la proteína y la **moldea**, como la escayola alrededor de una huella. Los átomos pesados dispersan muchísimo los electrones, así que:
 
 - la **sal** se ve **oscura** y la **proteína**, que la desplaza, se ve **clara**. Por eso se llama tinción «**negativa**»: no se tiñe la proteína, sino lo que la rodea;
 - la imagen tiene **mucho contraste** y es muy rápida de obtener;
-- pero solo se ve la **silueta** (el molde), con una resolución de **10–15 Å** (T5 diap. 19).
+- pero solo se ve la **silueta** (el molde), con una resolución de **10–15 Å**.
 
 [[IMG img/emm05/d18.jpg 55%]]
 <p class="cap">La gota de proteína en tampón y la de sal de metal pesado sobre la rejilla, y una micrografía real con las partículas claras sobre fondo oscuro.</p>
 
-Además de la baja resolución, **el agente de tinción puede alterar la muestra** (T5 diap. 19):
+Además de la baja resolución, **el agente de tinción puede alterar la muestra**:
 
 [[IMG img/emm05/d19.jpg 55%]]
 <p class="cap">Artefactos de la tinción negativa. De arriba abajo: fiel al original; parte de la muestra no se ve (la tinción es heterogénea); la tinción no ha entrado en las cavidades; la muestra está distorsionada (aplastada) por el tratamiento.</p>
 
 ## 4.2 Inclusión en azúcares (casi no se usa) <span class="nx">· solo leer</span>
 
-Otra opción es incluir la muestra en una **disolución de azúcares** (glucosa, trehalosa) que la protege de la deshidratación (T5 diap. 20). El contraste se debe a la **mayor opacidad de la muestra** frente al azúcar. Se usó con la **bacteriorrodopsina** y la **tubulina**, pero **no se usa mucho actualmente**.
+Otra opción es incluir la muestra en una **disolución de azúcares** (glucosa, trehalosa) que la protege de la deshidratación. El contraste se debe a la **mayor opacidad de la muestra** frente al azúcar. Se usó con la **bacteriorrodopsina** y la **tubulina**, pero **no se usa mucho actualmente**.
 
 ## 4.3 Crio-EM: la muestra en hielo vítreo
 
-La solución moderna es **congelar** la muestra **tan rápido** que el agua no tiene tiempo de formar cristales de hielo: se queda como un **sólido amorfo**, el **hielo vítreo** («vidrio» de agua). La proteína queda **hidratada**, en su **forma nativa** y en **orientaciones al azar** (T5 diap. 21):
+La solución moderna es **congelar** la muestra **tan rápido** que el agua no tiene tiempo de formar cristales de hielo: se queda como un **sólido amorfo**, el **hielo vítreo** («vidrio» de agua). La proteína queda **hidratada**, en su **forma nativa** y en **orientaciones al azar**:
 
 1. Se pone un **volumen muy pequeño** (unos 3 µL) de proteína en una **rejilla** sujeta con unas **pinzas**.
 2. Se quita el exceso con papel de filtro y queda una **capa de líquido finísima** (de decenas de nm) en los agujeros de la película de soporte.
 3. Se **hunde** de golpe la rejilla en **etano líquido** (a −160 °C según la diapositiva; ⚠️ normalmente se trabaja hacia −180 °C, enfriado con nitrógeno líquido). El etano enfría mucho más rápido que el nitrógeno líquido, que al tocar la rejilla hierve y forma una capa de gas aislante.
-4. La rejilla se guarda y se mete en el microscopio **siempre a temperatura de nitrógeno líquido**, con un **criosoporte** y una **estación de crio-transferencia** (T5 diap. 22), para que el hielo no se caliente y cristalice.
+4. La rejilla se guarda y se mete en el microscopio **siempre a temperatura de nitrógeno líquido**, con un **criosoporte** y una **estación de crio-transferencia**, para que el hielo no se caliente y cristalice.
 
 [[IMG img/emm05/d21.jpg 55%]]
 <p class="cap">Preparación de muestras para crio-EM. La rejilla con la gota se hunde en etano líquido y queda una capa fina de hielo con las partículas.</p>
@@ -200,17 +200,17 @@ La solución moderna es **congelar** la muestra **tan rápido** que el agua no t
 
 Hay dos maneras de que un objeto dé contraste:
 
-- **Objetos opacos** (T5 diap. 16): **absorben** parte de la radiación, y la **amplitud** (intensidad) de la onda **disminuye** donde está el objeto. Se ve una sombra. Es el **contraste de amplitud**: lo que pasa con la tinción negativa.
-- **Objetos translúcidos** (T5 diap. 24): **no absorben** casi nada. La onda los atraviesa **sin cambiar de intensidad**, pero se **retrasa** un poco donde el objeto es más grueso: **cambia de fase**. El ojo y las cámaras solo ven intensidad, así que **un objeto de fase es invisible**. Las células vivas al microscopio óptico y **las proteínas en hielo** son objetos de fase.
+- **Objetos opacos**: **absorben** parte de la radiación, y la **amplitud** (intensidad) de la onda **disminuye** donde está el objeto. Se ve una sombra. Es el **contraste de amplitud**: lo que pasa con la tinción negativa.
+- **Objetos translúcidos**: **no absorben** casi nada. La onda los atraviesa **sin cambiar de intensidad**, pero se **retrasa** un poco donde el objeto es más grueso: **cambia de fase**. El ojo y las cámaras solo ven intensidad, así que **un objeto de fase es invisible**. Las células vivas al microscopio óptico y **las proteínas en hielo** son objetos de fase.
 
 [[IMG img/emm05/d24.jpg 55%]]
 <p class="cap">Un objeto translúcido. La sección de la muestra varía, la onda se curva (cambia de fase) sin cambiar su intensidad.</p>
 
 ## 5.2 Convertir la fase en intensidad
 
-En el microscopio óptico, **Fritz Zernike** (1934) lo resolvió con el **disco de fase**: una placa que **retrasa 90° (¼ de λ)** la luz que no ha sido desviada por la muestra. Al interferir con la desviada, las diferencias de fase se convierten en **diferencias de intensidad** (T5 diap. 25: células en campo claro, casi invisibles, frente a contraste de fase).
+En el microscopio óptico, **Fritz Zernike** (1934) lo resolvió con el **disco de fase**: una placa que **retrasa 90° (¼ de λ)** la luz que no ha sido desviada por la muestra. Al interferir con la desviada, las diferencias de fase se convierten en **diferencias de intensidad** (células en campo claro, casi invisibles, frente a contraste de fase).
 
-En el microscopio electrónico (T5 diap. 26), el contraste se genera si:
+En el microscopio electrónico, el contraste se genera si:
 
 - se **eliminan** algunos electrones dispersados **cerrando la apertura** (contraste de amplitud);
 - hay **aberraciones esféricas** en la lente;
@@ -221,14 +221,14 @@ En el microscopio electrónico (T5 diap. 26), el contraste se genera si:
 
 ## 5.3 Las aberraciones
 
-Una lente real no enfoca todos los rayos en el mismo punto (T5 diap. 27). En la **aberración esférica**, los rayos que pasan por el borde de la lente se enfocan antes que los del centro. En la **cromática**, los electrones con distinta energía se enfocan en sitios distintos. Las lentes magnéticas tienen bastantes aberraciones, y por eso **la resolución real está muy lejos de la λ**.
+Una lente real no enfoca todos los rayos en el mismo punto. En la **aberración esférica**, los rayos que pasan por el borde de la lente se enfocan antes que los del centro. En la **cromática**, los electrones con distinta energía se enfocan en sitios distintos. Las lentes magnéticas tienen bastantes aberraciones, y por eso **la resolución real está muy lejos de la λ**.
 
 [[IMG img/emm05/d27.jpg 52%]]
 <p class="cap">Una lente ideal (A) y lentes con aberraciones (B–D), en las que los rayos no convergen en un solo punto F.</p>
 
 ## 5.4 El desenfoque da contraste
 
-Al **desenfocar** la lente objetivo (unos pocos **µm**), las proteínas en hielo empiezan a verse. Cuanto más desenfoque, **más contraste**, pero los detalles finos se **emborronan** y aparecen **halos** alrededor de las partículas (T5 diap. 28, serie de desenfoque de la ferritina).
+Al **desenfocar** la lente objetivo (unos pocos **µm**), las proteínas en hielo empiezan a verse. Cuanto más desenfoque, **más contraste**, pero los detalles finos se **emborronan** y aparecen **halos** alrededor de las partículas (serie de desenfoque de la ferritina).
 
 [[IMG img/emm05/d28.jpg 55%]]
 <p class="cap">Serie de desenfoque de la ferritina sobre película de carbono de 5 nm, a 100 kV, de −4,8 µm a +4,0 µm. Cerca del foco (~0 µm) casi no se ve nada; lejos del foco, sí.</p>
@@ -238,12 +238,12 @@ Al **desenfocar** la lente objetivo (unos pocos **µm**), las proteínas en hiel
 
 ## 5.5 La función de transferencia de contraste (CTF)
 
-La imagen que da el microscopio **no es el objeto**, sino el objeto «**emborronado**» por el microscopio. Matemáticamente es una **convolución** del objeto con la **función de dispersión de un punto (PSF)**, que es la imagen que daría un punto (T5 diap. 29, el elefante).
+La imagen que da el microscopio **no es el objeto**, sino el objeto «**emborronado**» por el microscopio. Matemáticamente es una **convolución** del objeto con la **función de dispersión de un punto (PSF)**, que es la imagen que daría un punto (el elefante).
 
 [[IMG img/emm05/d29.jpg 52%]]
 <p class="cap">El objeto (el elefante punteado) convolucionado con la función de dispersión de punto (PSF) da la imagen, que es una versión emborronada del objeto.</p>
 
-Lo mismo, visto en el **espacio de frecuencias** (en «detalles grandes y pequeños», que es como se analiza la imagen con la **transformada de Fourier**), se llama **función de transferencia de contraste (CTF)** (T5 diap. 30). Dice **cuánto contraste pasa a la imagen para cada tamaño de detalle**. Tiene tres características importantes:
+Lo mismo, visto en el **espacio de frecuencias** (en «detalles grandes y pequeños», que es como se analiza la imagen con la **transformada de Fourier**), se llama **función de transferencia de contraste (CTF)**. Dice **cuánto contraste pasa a la imagen para cada tamaño de detalle**. Tiene tres características importantes:
 
 - **oscila** entre valores positivos y negativos: algunos detalles salen con el contraste **invertido**;
 - tiene **ceros**: los detalles de esos tamaños **no salen en la imagen**;
@@ -265,7 +265,7 @@ La posición de los ceros depende del **desenfoque**: más desenfoque → oscila
 
 ## 6.1 La idea: una proyección por cada orientación
 
-Cada partícula del hielo está en una **orientación distinta**, y la imagen de cada una es una **proyección 2D** distinta de la misma estructura 3D (T5 diap. 33). Si se tienen proyecciones desde **muchas** orientaciones y se sabe desde dónde se tomó cada una, se puede **reconstruir el objeto 3D** (es la misma idea que un TAC del hospital).
+Cada partícula del hielo está en una **orientación distinta**, y la imagen de cada una es una **proyección 2D** distinta de la misma estructura 3D. Si se tienen proyecciones desde **muchas** orientaciones y se sabe desde dónde se tomó cada una, se puede **reconstruir el objeto 3D** (es la misma idea que un TAC del hospital).
 
 [[IMG img/emm05/d33.jpg 55%]]
 <p class="cap">El haz atraviesa la muestra vitrificada, se obtienen proyecciones 2D de partículas en distintas orientaciones y, a partir de ellas, el mapa 3D y el modelo atómico.</p>
@@ -282,7 +282,7 @@ Como la dosis tiene que ser baja (daño por radiación), **una sola partícula e
 
 ## 6.3 El procesado paso a paso
 
-El procesado de partículas aisladas (*single-particle analysis*, T5 diap. 37, con una vaca como ejemplo) es:
+El procesado de partículas aisladas (*single-particle analysis*, con una vaca como ejemplo) es:
 
 1. **Imágenes sin procesar:** se toman **miles de micrografías** y se **seleccionan** (a mano o con un programa) **cientos de miles** de partículas.
 2. **Alinear y clasificar:** las partículas que tienen **la misma orientación** se agrupan en **clases 2D** y se **promedian**. Cada clase es una vista limpia de la molécula.
@@ -300,12 +300,12 @@ El procesado de partículas aisladas (*single-particle analysis*, T5 diap. 37, c
 <p class="cap">Promedios de clases 2D del canal iónico TRPV1. Cada recuadro es una vista distinta (desde arriba, de lado, inclinada).</p>
 
 <div class="idea" markdown="1">
-**La regla de oro** (T5 diap. 34 y 38): **cuanto mayor sea el número de imágenes 2D y más amplio sea el rango de ángulos, más fidedigna será la reconstrucción 3D**. Si todas las partículas se ven desde el mismo lado (**orientación preferente**, porque se pegan a la superficie del hielo por una cara), faltan vistas y el mapa sale **deformado** en esa dirección. Es el ejercicio **P3**.
+**La regla de oro**: **cuanto mayor sea el número de imágenes 2D y más amplio sea el rango de ángulos, más fidedigna será la reconstrucción 3D**. Si todas las partículas se ven desde el mismo lado (**orientación preferente**, porque se pegan a la superficie del hielo por una cara), faltan vistas y el mapa sale **deformado** en esa dirección. Es el ejercicio **P3**.
 </div>
 
 ## 6.4 Lo que se obtiene: el mapa 3D
 
-El resultado es un **mapa de densidad 3D** (en realidad, de **potencial electrostático**: los electrones «ven» la carga de núcleos y electrones). Dentro del mapa se **construye el modelo atómico** (T5 diap. 38: TRPV1 a **3,4 Å**).
+El resultado es un **mapa de densidad 3D** (en realidad, de **potencial electrostático**: los electrones «ven» la carga de núcleos y electrones). Dentro del mapa se **construye el modelo atómico** (TRPV1 a **3,4 Å**).
 
 [[IMG img/emm05/d38.jpg 55%]]
 <p class="cap">Reconstrucción 3D del canal TRPV1 a 3,4 Å (Liao <i>et al.</i> 2013). Fue una de las primeras estructuras de una proteína de membrana a resolución casi atómica por crio-EM.</p>
@@ -315,14 +315,14 @@ El resultado es un **mapa de densidad 3D** (en realidad, de **potencial electros
 
 ## 6.5 Calidad mejor que cantidad
 
-No vale cualquier partícula. En el núcleo icosaédrico de la **piruvato deshidrogenasa** (T5 diap. 39), un mapa hecho con las **139 mejores** partículas es mejor que uno con las **138 peores** de un total de 963, y con solo las **9 mejores** todavía se ve la forma. Por eso se **criban** las partículas: se descartan las que no se alinean bien (rotas, agregadas, con mal hielo).
+No vale cualquier partícula. En el núcleo icosaédrico de la **piruvato deshidrogenasa**, un mapa hecho con las **139 mejores** partículas es mejor que uno con las **138 peores** de un total de 963, y con solo las **9 mejores** todavía se ve la forma. Por eso se **criban** las partículas: se descartan las que no se alinean bien (rotas, agregadas, con mal hielo).
 
 ## 6.6 La «revolución de la resolución»
 
 [[IMG img/emm05/d40.jpg 58%]]
 <p class="cap">El ribosoma por crio-EM a lo largo del tiempo. Subunidad 50S y ribosoma 70S a 25 Å (1987–1995), 14,9 Å (1998), 7,5 Å (2000), 5,7 Å (2005) y 2,9 Å; ribosoma 80S humano (Khatter <i>et al.</i> 2015).</p>
 
-En 30 años se pasó de **25 Å** (una mancha) a **menos de 3 Å** (cadenas laterales). Según la conclusión del tema (T5 diap. 47), se debe a **la nueva generación de detectores** (cámaras de detección directa de electrones, que permiten además corregir el movimiento de la muestra), **la mejora de la óptica** y **el desarrollo del software**. ⚠️ Por esto se dio el **Premio Nobel de Química de 2017** a Dubochet, Frank y Henderson (no lo dice la diapositiva).
+En 30 años se pasó de **25 Å** (una mancha) a **menos de 3 Å** (cadenas laterales). Según la conclusión del tema, se debe a **la nueva generación de detectores** (cámaras de detección directa de electrones, que permiten además corregir el movimiento de la muestra), **la mejora de la óptica** y **el desarrollo del software**. ⚠️ Por esto se dio el **Premio Nobel de Química de 2017** a Dubochet, Frank y Henderson (no lo dice la diapositiva).
 
 ## 6.7 Cómo se mide la resolución: la curva FSC
 
@@ -358,7 +358,7 @@ En 30 años se pasó de **25 Å** (una mancha) a **menos de 3 Å** (cadenas late
 
 ## 7.1 Una sola muestra, muchas inclinaciones
 
-En la **tomografía** (crio-ET) no se promedian moléculas distintas: se toman **imágenes de la misma zona** de la muestra **inclinándola** poco a poco (por ejemplo de −60° a +60°, de 2° en 2°) y con esas proyecciones se reconstruye en 3D **ese trozo concreto** (T5 diap. 32). Es como un TAC de la muestra.
+En la **tomografía** (crio-ET) no se promedian moléculas distintas: se toman **imágenes de la misma zona** de la muestra **inclinándola** poco a poco (por ejemplo de −60° a +60°, de 2° en 2°) y con esas proyecciones se reconstruye en 3D **ese trozo concreto**. Es como un TAC de la muestra.
 
 [[IMG img/emm05/c5_tomo.jpg 100% fija]]
 <p class="cap">Izquierda: la diapositiva. Derecha, en 3D: la <b>misma muestra</b> (las bolas rojas son las partículas dentro del hielo) se inclina a −60°, 0° y +60° bajo el haz, que siempre baja vertical. En cada inclinación las partículas se proyectan en otra posición; juntando todas las proyecciones se reconstruye el volumen. No se puede pasar de unos ±60–70°, porque la muestra se vuelve demasiado gruesa: por eso falta información (la «cuña perdida»). ⚠️ Dibujo propio.</p>
@@ -379,19 +379,19 @@ En la **tomografía** (crio-ET) no se promedian moléculas distintas: se toman *
 
 ## 8.1 Proteínas de membrana ordenadas en un plano
 
-Las **proteínas de membrana** tienden a colocarse **en un mismo plano**, el de la membrana (T5 diap. 42). Si se **solubilizan con detergentes** (dodecilmaltósido, decilmaltósido, octilglucósido, Tritón X-100…) y luego se **mezclan con lípidos** quitando poco a poco el detergente, a veces se ordenan en una red regular: un **cristal 2D**, de una sola molécula de espesor.
+Las **proteínas de membrana** tienden a colocarse **en un mismo plano**, el de la membrana. Si se **solubilizan con detergentes** (dodecilmaltósido, decilmaltósido, octilglucósido, Tritón X-100…) y luego se **mezclan con lípidos** quitando poco a poco el detergente, a veces se ordenan en una red regular: un **cristal 2D**, de una sola molécula de espesor.
 
 [[IMG img/emm05/d42.jpg 55%]]
 <p class="cap">Formación de cristales 2D de transportadores, canales y receptores. Solubilización con detergentes → mezcla con lípidos → cristales 2D.</p>
 
-Con un cristal 2D se combina **imagen y difracción de electrones**: las moléculas están todas en la misma orientación y repetidas miles de veces, así que el promediado es muy eficaz. Se ha usado con la **bacteriorrodopsina**, la **lactosa permeasa**, el complejo IV con citocromo c y la **ATP sintasa de Na⁺** de *Ilyobacter tartaricus* (T5 diap. 23, 41 y 44). ⚠️ La bacteriorrodopsina fue la primera proteína de membrana cuya estructura se vio, por cristalografía electrónica (Henderson y Unwin, 1975).
+Con un cristal 2D se combina **imagen y difracción de electrones**: las moléculas están todas en la misma orientación y repetidas miles de veces, así que el promediado es muy eficaz. Se ha usado con la **bacteriorrodopsina**, la **lactosa permeasa**, el complejo IV con citocromo c y la **ATP sintasa de Na⁺** de *Ilyobacter tartaricus*. ⚠️ La bacteriorrodopsina fue la primera proteína de membrana cuya estructura se vio, por cristalografía electrónica (Henderson y Unwin, 1975).
 
 [[IMG img/emm05/c5_cristal2d.jpg 100% fija]]
 <p class="cap">Cristal 2D del componente F0 (el anillo c) de la ATP sintasa de Na⁺: micrografía, mapa de proyección con los anillos y estructura. A la derecha, qué es un cristal 2D: <b>una sola capa</b> de proteína de membrana con las moléculas ordenadas en una red, aquí trímeros de <b>bacteriorrodopsina</b> como en la membrana púrpura (⚠️ dibujo propio con el PDB 1C3W y su simetría; la membrana púrpura real es una red parecida).</p>
 
 ## 8.2 Filtrado de la imagen con la transformada de Fourier
 
-En la imagen de un cristal 2D, la red regular es invisible entre el ruido. Pero su **transformada de Fourier** muestra **puntos** discretos (la red) sobre un fondo difuso (el ruido). El **filtrado** consiste en hacer la transformada de Fourier, **quedarse solo con los puntos** de la red (ajustando una función de filtrado que elimina el fondo disperso) y hacer la **transformada inversa**: sale una imagen limpia de la red (T5 diap. 45).
+En la imagen de un cristal 2D, la red regular es invisible entre el ruido. Pero su **transformada de Fourier** muestra **puntos** discretos (la red) sobre un fondo difuso (el ruido). El **filtrado** consiste en hacer la transformada de Fourier, **quedarse solo con los puntos** de la red (ajustando una función de filtrado que elimina el fondo disperso) y hacer la **transformada inversa**: sale una imagen limpia de la red.
 
 [[IMG img/emm05/d45.jpg 55%]]
 <p class="cap">Filtrado. (A) micrografía con ruido, (B) su transformada de Fourier con los puntos de la red, (C) solo los puntos, (D) la imagen filtrada con la red visible.</p>
@@ -418,10 +418,9 @@ En la imagen de un cristal 2D, la red regular es invisible entre el ruido. Pero 
 | Problema | Proteínas pequeñas, orientación preferente, flexibilidad | Hay que **cristalizar** | Tamaño | Baja resolución |
 
 [[IMG img/emm05/d47.jpg 52%]]
-<p class="cap">Conclusiones del tema.</p>
 
 <div class="idea" markdown="1">
-**Las cuatro conclusiones del profesor** (T5 diap. 47), que valen como respuesta de «fundamento»: (1) la microscopía electrónica se basa en **los mismos principios que la óptica**, pero la imagen se genera por la **dispersión de electrones**; (2) los mayores problemas son el **contraste** y la **relación señal-ruido**; (3) la resolución está limitada por el **daño por radiación** y la metodología; (4) los **nuevos detectores**, la **óptica** y el **software** han convertido la crio-EM en una técnica excelente en biología estructural.
+**Las cuatro conclusiones del profesor**, que valen como respuesta de «fundamento»: (1) la microscopía electrónica se basa en **los mismos principios que la óptica**, pero la imagen se genera por la **dispersión de electrones**; (2) los mayores problemas son el **contraste** y la **relación señal-ruido**; (3) la resolución está limitada por el **daño por radiación** y la metodología; (4) los **nuevos detectores**, la **óptica** y el **software** han convertido la crio-EM en una técnica excelente en biología estructural.
 </div>
 
 # 10.Ejercicios de examen resueltos
@@ -456,7 +455,7 @@ Tomaron muestras de **p3₄₀** y **p3₄₂** en distintas fases de la agregac
 </div>
 
 [[IMG img/emm05/pr5_p3_a.jpg 92% fija]]
-<p class="cap">Figura 1 del ejercicio. Original: Tian, Torres-Flores, Shang, Zhang… Viles (2025) <i>Nat. Commun.</i> 16, 2040, fig. 3 (CC BY).</p>
+<p class="cap src">Figura 1 del ejercicio. Original: Tian, Torres-Flores, Shang, Zhang… Viles (2025) <i>Nat. Commun.</i> 16, 2040, fig. 3 (CC BY).</p>
 
 **1.1.** Explique brevemente la técnica de la figura 1a–b. ¿Por qué las fibras se ven claras sobre fondo oscuro? ¿Por qué no se ve nada en las muestras de monómero? **(0,75 puntos)**
 
@@ -469,7 +468,7 @@ Por último, con imágenes de tinción negativa de los oligómeros hicieron un *
 </div>
 
 [[IMG img/emm05/pr5_p3_b.jpg 56% fija]]
-<p class="cap">Figura 2 del ejercicio. Original: Tian <i>et al.</i> (2025), fig. 9 (CC BY).</p>
+<p class="cap src">Figura 2 del ejercicio. Original: Tian <i>et al.</i> (2025), fig. 9 (CC BY).</p>
 
 **1.4.** ¿Qué es una clase 2D y por qué se ve mejor que una partícula suelta? ¿Qué limitaciones tiene usar solo ~150 partículas por clase y tinción negativa? **(0,5 puntos)**
 
@@ -484,7 +483,7 @@ La proteína **CgeA** (133 residuos) forma parte de la capa más externa de la e
 </div>
 
 [[IMG img/emm05/pr5_cgea_a.jpg 80% fija]]
-<p class="cap">Figura 1 del ejercicio. Original: Park, Kim, Baek, Jo… Ha (2025) <i>J. Microbiol.</i> 63, e2504013, fig. 1 (CC BY).</p>
+<p class="cap src">Figura 1 del ejercicio. Original: Park, Kim, Baek, Jo… Ha (2025) <i>J. Microbiol.</i> 63, e2504013, fig. 1 (CC BY).</p>
 
 **2.1.** Interprete la figura 1A. ¿Qué estado de oligomerización tiene CgeA? **(0,5 puntos)**
 
@@ -495,7 +494,7 @@ El mapa de la proteína silvestre (1D) tenía poca resolución, y en él **no ap
 </div>
 
 [[IMG img/emm05/pr5_cgea_b.jpg 62% fija]]
-<p class="cap">Figura 2 del ejercicio. Original: Park <i>et al.</i> (2025), fig. 3 (CC BY).</p>
+<p class="cap src">Figura 2 del ejercicio. Original: Park <i>et al.</i> (2025), fig. 3 (CC BY).</p>
 
 **2.3.** ¿Por qué no se ven en el mapa las hélices N-terminales ni el bucle 110–114? ¿Funcionó la estrategia del disulfuro para verlas? **(0,75 puntos)**
 
@@ -514,7 +513,7 @@ La figura muestra el esquema (a, b) y, para tres complejos, el mapa 3D y la **di
 </div>
 
 [[IMG img/emm05/pr5_laser.jpg 90% fija]]
-<p class="cap">Figura del ejercicio. Original: Straub, Harder, Mowry, Barrass… Lorenz (2025) <i>Nat. Methods</i> 22, 1880, fig. 3 (CC BY).</p>
+<p class="cap src">Figura del ejercicio. Original: Straub, Harder, Mowry, Barrass… Lorenz (2025) <i>Nat. Methods</i> 22, 1880, fig. 3 (CC BY).</p>
 
 **3.1.** Explique por qué la crio-EM necesita partículas en **muchas orientaciones** distintas para reconstruir un mapa 3D. ¿Qué le pasa al mapa si faltan vistas? **(0,75 puntos)**
 
@@ -533,7 +532,7 @@ La **lisozima** (14 kDa) es la proteína más estudiada por rayos X, pero nunca 
 </div>
 
 [[IMG img/emm05/pr5_lyz.jpg 84% fija]]
-<p class="cap">Figura del ejercicio. Original: Yi, Mamalis, Ye, Carrique… Gilbert (2025) <i>Nat. Chem. Biol.</i>, Extended Data Fig. 6 (CC BY).</p>
+<p class="cap src">Figura del ejercicio. Original: Yi, Mamalis, Ye, Carrique… Gilbert (2025) <i>Nat. Chem. Biol.</i>, Extended Data Fig. 6 (CC BY).</p>
 
 **4.1.** ¿Por qué es tan difícil ver por crio-EM una proteína de 14 kDa? ¿Cómo lo resuelve el andamio de nanocuerpos? **(0,75 puntos)**
 
@@ -581,7 +580,7 @@ Cada apartado lleva una **«Respuesta de 10»**, escrita como la pondrías en el
 
 **1.4. Respuesta de 10:** Una **clase 2D** es el **promedio** de muchas partículas que tienen la **misma orientación** (y forma), alineadas entre sí. Al promediar N imágenes, la señal se suma y el ruido se compensa: la **relación señal-ruido mejora como √N**, y se ven detalles (el canal central del anillo) que en una partícula suelta no se distinguen. **Limitaciones:** con **~150 partículas** la mejora es pequeña (√150 ≈ 12 veces) y puede haber **sesgo** (si se eligen las partículas a mano, se pueden «crear» formas por alineamiento de ruido); además, la **tinción negativa** solo da la **silueta** del molde de sal, puede **aplastar** o deformar oligómeros pequeños y no deja ver el interior. Un canal de 1–2 nm está en el límite de lo que resuelve. Son anillos **probables**, no una estructura.
 
-**1.5. Respuesta de 10:** **Crio-EM** (de partículas aisladas o, en la membrana, **tomografía crio-ET**), con los oligómeros **hidratados** en hielo vítreo, sin tinción, para ver la densidad del propio péptido. Mejor aún, **insertados en membranas** (liposomas o **nanodiscos**, T5 diap. 46), que es donde formarían el poro. Habría que recoger muchas más partículas (cientos de miles) y separar las distintas especies por **clasificación 2D y 3D**, porque los oligómeros son heterogéneos. ⚠️ Los autores citan que ya lo hicieron con Aβ₄₂ por crio-EM y crio-ET. Los poros también se pueden estudiar funcionalmente por patch-clamp (lo hacen en el paper: conductancias de ~200 pS).
+**1.5. Respuesta de 10:** **Crio-EM** (de partículas aisladas o, en la membrana, **tomografía crio-ET**), con los oligómeros **hidratados** en hielo vítreo, sin tinción, para ver la densidad del propio péptido. Mejor aún, **insertados en membranas** (liposomas o **nanodiscos**), que es donde formarían el poro. Habría que recoger muchas más partículas (cientos de miles) y separar las distintas especies por **clasificación 2D y 3D**, porque los oligómeros son heterogéneos. ⚠️ Los autores citan que ya lo hicieron con Aβ₄₂ por crio-EM y crio-ET. Los poros también se pueden estudiar funcionalmente por patch-clamp (lo hacen en el paper: conductancias de ~200 pS).
 
 ###### P2 · CgeA
 

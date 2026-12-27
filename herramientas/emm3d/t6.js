@@ -11,7 +11,7 @@ const lib = fs.readFileSync(path.join(__dirname,'node_modules/3dmol/build/3Dmol-
     await p.setContent(`<html><body style="margin:0;background:white"><div id="v" style="width:${W}px;height:${H}px;position:relative"></div><script>${lib}</script></body></html>`);
     const models = (j.models||[]).map(m => Object.assign({}, m, {txt: fs.readFileSync(m.pdb,'utf8')}));
     const vols = (j.vols||[]).map(o => Object.assign({}, o, {txt: fs.readFileSync(o.file,'utf8')}));
-    await p.evaluate(([j,models,vols]) => {
+    const labs = await p.evaluate(([j,models,vols]) => {
       const v = $3Dmol.createViewer('v',{backgroundColor:'white', antialias:true});
       const ssc = a => a.ss==='h' ? '#e8202a' : a.ss==='s' ? '#18b4c8' : '#9a9a9a';
       const cc = ['#e8202a','#18b4c8','#f2a900','#7a3fc0','#2bb04a','#ff7fbf'];
@@ -35,13 +35,16 @@ const lib = fs.readFileSync(path.join(__dirname,'node_modules/3dmol/build/3Dmol-
       for (const A of (j.arrows||[])) v.addArrow({start:{x:A.a[0],y:A.a[1],z:A.a[2]}, end:{x:A.b[0],y:A.b[1],z:A.b[2]}, radius:A.r||1, color:A.c||'black'});
       for (const S of (j.spheres||[])) v.addSphere({center:{x:S[0],y:S[1],z:S[2]}, radius:S[3], color:S[4]||'#f2a900', opacity:S[5]===undefined?1:S[5]});
       for (const C of (j.cyl||[])) v.addCylinder({start:{x:C.a[0],y:C.a[1],z:C.a[2]}, end:{x:C.b[0],y:C.b[1],z:C.b[2]}, radius:C.r||0.5, color:C.c||'black', opacity:C.op===undefined?1:C.op, dashed:!!C.dash, dashLength:1.2, gapLength:0.8, fromCap:1, toCap:1});
-      for (const L of (j.labels||[])) v.addLabel(L.t,{position:{x:L.p[0],y:L.p[1],z:L.p[2]}, inFront:true, fontSize:L.s||22, fontColor:L.c||'black', backgroundColor:L.bg||'white', backgroundOpacity:L.bgo===undefined?0.85:L.bgo, borderThickness:0, screenOffset:L.off||{x:0,y:0}});
+      const EXT = !!j.ext;  // etiquetas fuera del dibujo: no se pintan aquí, se devuelven sus posiciones en pantalla
+      for (const L of (EXT ? (j.labels||[]).filter(L=>L.inside) : (j.labels||[]))) v.addLabel(L.t,{position:{x:L.p[0],y:L.p[1],z:L.p[2]}, inFront:true, fontSize:L.s||22, fontColor:L.c||'black', backgroundColor:L.bg||'white', backgroundOpacity:L.bgo===undefined?0.85:L.bgo, borderThickness:0, screenOffset:L.off||{x:0,y:0}});
       if (j.zoomatoms) v.zoomTo({model:v.getModel(0)}); else v.zoomTo();
       if (j.rot) for (const [ax,deg] of j.rot) v.rotate(deg,ax);
       v.zoom(j.zoom||1); v.render();
+      return EXT ? (j.labels||[]).filter(L=>!L.inside).map(L => { const P = L.a||L.p; const q = v.modelToScreen({x:P[0],y:P[1],z:P[2]}); return {t:L.t, c:L.c||'#222222', s:L.s||22, x:q.x, y:q.y, side:L.side||null}; }) : null;
     }, [j,models,vols]);
     await p.waitForTimeout(900);
     await p.screenshot({path: path.join(out, j.name + '.png')}); await p.close();
+    if (labs) fs.writeFileSync(path.join(out, j.name + '.labels.json'), JSON.stringify({scale:2, labels:labs}));
     console.log('ok', j.name);
   }
   await b.close();

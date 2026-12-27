@@ -12,13 +12,13 @@
 
 # 1.¿Por qué hay que controlar la calidad?
 
-Las técnicas de los temas siguientes (RMN, rayos X, ITC, SAXS…) son **muy caras**: horas de aparato, proteína marcada con isótopos, cristales… Antes de gastar ese dinero tienes que estar seguro de **tres cosas**, que son las preguntas de la diapositiva (T2 p. 1):
+Las técnicas de los temas siguientes (RMN, rayos X, ITC, SAXS…) son **muy caras**: horas de aparato, proteína marcada con isótopos, cristales… Antes de gastar ese dinero tienes que estar seguro de **tres cosas**, que son las preguntas de la diapositiva:
 
 1. **¿Tengo exactamente la muestra que quiero?** Es la **identidad**: que sea mi proteína, que sea el mutante correcto y que no tenga modificaciones inesperadas.
 2. **¿Oligomeriza mi muestra?** Es el **estado de oligomerización**: si va sola o en grupos de 2, 3, 4…
 3. **¿Agrega?** Es la **homogeneidad**: si se está pegando en grumos que estropearán cualquier medida.
 
-La imagen del profesor de la «chatarra» convertida en una bola compacta resume la idea: **«¡Gastemos dinero solo con muestras analizables!»** (T2 p. 16). Y además, para todas las técnicas cuantitativas, hace falta **saber exactamente la concentración**.
+La imagen del profesor de la «chatarra» convertida en una bola compacta resume la idea: **«¡Gastemos dinero solo con muestras analizables!»**. Y además, para todas las técnicas cuantitativas, hace falta **saber exactamente la concentración**.
 
 Para responder a cada pregunta hay técnicas de **baja resolución** (rápidas y baratas, dan la masa aproximada: SEC y SDS-PAGE) y de **alta resolución** (dan la masa exacta: espectrometría de masas).
 
@@ -26,7 +26,7 @@ Para responder a cada pregunta hay técnicas de **baja resolución** (rápidas y
 
 <p class="cap">Las tres preguntas del tema con proteínas reales en 3D. ① Identidad: citocromo c (PDB 1HRC) con la Tyr48 que se cambia en el mutante del ejemplo de la diapositiva. ② Oligomerización: la hemoglobina (PDB 4HHB) es un tetrámero, cuatro cadenas (cada color, una) con contactos fijos. ③ Agregación: grumos de distintos tamaños, con las copias de la proteína pegadas sin orden.</p>
 
-# 2.Masa molecular a baja resolución
+# 2.Masa molecular a baja resolución <span class="ex">· ha caído en examen</span>
 
 ## 2.1 Cromatografía de exclusión molecular (SEC)
 
@@ -48,7 +48,7 @@ Para responder a cada pregunta hay técnicas de **baja resolución** (rápidas y
 
 [[IMG img/emm02/f_sec_calib.jpg 100%]]
 
-**Dos usos** (T2 p. 3): la SEC **preparativa** sirve para **purificar** (separar tu proteína de agregados y contaminantes) y la **analítica** sirve para **medir** la masa aparente y el estado de oligomerización. Y es una técnica **nativa**: la proteína pasa plegada y con sus subunidades unidas, así que **ves el complejo entero**.
+**Dos usos**: la SEC **preparativa** sirve para **purificar** (separar tu proteína de agregados y contaminantes) y la **analítica** sirve para **medir** la masa aparente y el estado de oligomerización. Y es una técnica **nativa**: la proteína pasa plegada y con sus subunidades unidas, así que **ves el complejo entero**.
 
 [[IMG img/emm02/d06.jpg 55%]]
 
@@ -60,17 +60,17 @@ Para responder a cada pregunta hay técnicas de **baja resolución** (rápidas y
 
 [[IMG img/emm02/f_rh_forma.jpg 92%]]
 
-<p class="cap">Dibujo propio. Dos proteínas que pesan lo mismo (30 kDa). La alargada, al girar en el agua, ocupa una esfera mucho mayor (radio hidrodinámico grande), así que en la SEC sale antes y el calibrado, que está hecho con proteínas globulares, le asigna una masa que no tiene.</p>
+<p class="cap">Dos proteínas que pesan lo mismo (30 kDa). La alargada, al girar en el agua, ocupa una esfera mucho mayor (radio hidrodinámico grande), así que en la SEC sale antes y el calibrado, que está hecho con proteínas globulares, le asigna una masa que no tiene.</p>
 
 ## 2.2 SDS-PAGE
 
-**Cómo funciona.** Antes de cargar la muestra se calienta con **SDS**, un detergente con carga negativa, y normalmente con **β-mercaptoetanol** o **DTT**, que rompen los **puentes disulfuro**. El SDS **desnaturaliza** la proteína, **separa las subunidades** y las recubre de cargas negativas en una cantidad **proporcional a su longitud**. Así todas tienen la misma carga por unidad de longitud y la misma forma de «churro», y en el gel de poliacrilamida, que actúa como una malla, **solo cuenta el tamaño de la cadena**: las cortas avanzan más hacia el polo +. Comparando con un **marcador** de masas conocidas sale la masa de **cada cadena** (T2 p. 4).
+**Cómo funciona.** Antes de cargar la muestra se calienta con **SDS**, un detergente con carga negativa, y normalmente con **β-mercaptoetanol** o **DTT**, que rompen los **puentes disulfuro**. El SDS **desnaturaliza** la proteína, **separa las subunidades** y las recubre de cargas negativas en una cantidad **proporcional a su longitud**. Así todas tienen la misma carga por unidad de longitud y la misma forma de «churro», y en el gel de poliacrilamida, que actúa como una malla, **solo cuenta el tamaño de la cadena**: las cortas avanzan más hacia el polo +. Comparando con un **marcador** de masas conocidas sale la masa de **cada cadena**.
 
 [[IMG img/emm02/x_sds.jpg 96% fija]]
 
 La idea clave es que, como desnaturaliza y separa las subunidades, **la SDS-PAGE te da la masa de UNA cadena polipeptídica**, no la del complejo. Además, si en el carril aparece una sola banda, sabes que la muestra está **pura**.
 
-## 2.3 SEC + SDS-PAGE = estado de oligomerización
+## 2.3 SEC + SDS-PAGE = estado de oligomerización <span class="ex">· ha caído en examen</span>
 
 Juntando las dos técnicas: la SEC (nativa) mide el complejo entero y la SDS-PAGE (desnaturalizante) mide una cadena. Al dividir, sale el **número de subunidades**:
 
@@ -82,11 +82,11 @@ Es exactamente el razonamiento del ejercicio de la **PFTMK** (la pregunta va en 
 **Cómo redactarlo:** «La SEC es una técnica **nativa** que separa por **radio hidrodinámico** y, tras calibrar con patrones, da una masa aparente de 24,7 kDa para la proteína **plegada**. La SDS-PAGE es **desnaturalizante**: separa las subunidades y da la masa de **cada cadena** (12,4 kDa). Como 24,7/12,4 ≈ 2 y aparece una sola banda, la enzima es un **homodímero** en disolución. Sería conveniente confirmarlo con **SEC-MALS** o **AUC**, porque la SEC supone que la proteína es globular.»
 </div>
 
-# 3.Masa a alta resolución: espectrometría de masas
+# 3.Masa a alta resolución: espectrometría de masas <span class="ex">· ha caído en examen</span>
 
 ## 3.1 ¿Para qué hace falta tanta precisión?
 
-La SDS-PAGE tiene un error de **varios kDa**. Eso no basta para responder a preguntas como estas (T2 p. 4):
+La SDS-PAGE tiene un error de **varios kDa**. Eso no basta para responder a preguntas como estas:
 
 - **¿Es esta realmente mi proteína?**
 - **¿Es el mutante que quiero?** Una mutación puntual cambia la masa unas decenas de Da.
@@ -94,7 +94,7 @@ La SDS-PAGE tiene un error de **varios kDa**. Eso no basta para responder a preg
 
 La **espectrometría de masas (MS)** mide la masa con un error de **≈ 1 Da o menos**.
 
-**Ejemplo de la diapositiva: citocromo c silvestre frente al mutante Y48pCMF** (Guerra-Castellano *et al.* 2015, T2 p. 5). En el mutante, la Tyr48 se cambia por p-carboximetil-fenilalanina, que imita una fosfotirosina. Primero, dónde está ese residuo:
+**Ejemplo de la diapositiva: citocromo c silvestre frente al mutante Y48pCMF** (Guerra-Castellano *et al.* 2015). En el mutante, la Tyr48 se cambia por p-carboximetil-fenilalanina, que imita una fosfotirosina. Primero, dónde está ese residuo:
 
 [[IMG img/emm02/r2_y48.jpg 45%]]
 
@@ -105,8 +105,6 @@ La **espectrometría de masas (MS)** mide la masa con un error de **≈ 1 Da o m
 Cómo se lee la gráfica: en la **SDS-PAGE** (izquierda) los dos dan **la misma banda**, porque 42 Da no se notan en un gel. En la **MS** (derecha) el WT sale a **12 235,3** y el mutante a **12 277,9**: **Δ ≈ 43 Da**. Cuadra con el cambio químico, porque el −OH de la Tyr (17 Da) se sustituye por un −CH₂−COOH (59 Da), que suma **42 Da**.
 
 [[IMG img/emm02/d10.jpg 55%]]
-
-<p class="cap">La diapositiva original: SDS-PAGE frente a MS de WT y Y48pCMF (T2 p. 5).</p>
 
 Los cambios de masa que tienes que saber reconocer (⚠️ la tabla no está en las diapositivas, pero es lo que se usa para interpretar un espectro):
 
@@ -120,7 +118,7 @@ La fila importante para el examen es la del **ligando covalente**: si un fármac
 
 ## 3.2 Partes de un espectrómetro de masas
 
-Un espectrómetro **no pesa moléculas, pesa iones**: no puede medir directamente la masa, pero sí cómo se mueve un ion en un campo eléctrico o magnético, y eso depende de la **relación masa/carga (m/z)**. Por eso la muestra pasa por cuatro partes (T2 p. 6):
+Un espectrómetro **no pesa moléculas, pesa iones**: no puede medir directamente la masa, pero sí cómo se mueve un ion en un campo eléctrico o magnético, y eso depende de la **relación masa/carga (m/z)**. Por eso la muestra pasa por cuatro partes:
 
 [[IMG img/emm02/f_ms_esquema.jpg 100%]]
 
@@ -139,7 +137,7 @@ Para proteínas se usan dos fuentes **suaves**, que ionizan sin romper la moléc
 
 [[IMG img/emm02/x_maldi.jpg 78% fija]]
 
-**ESI** (*ElectroSpray Ionization*). La muestra va **en líquido** por una aguja con **varios kV**. Sale en forma de un **spray de gotitas cargadas**. El disolvente se evapora, la gota **encoge**, sus cargas quedan cada vez más apretadas y, cuando la **repulsión entre cargas** supera a la **tensión superficial** (F<sub>Coulomb</sub> > γ, T2 p. 6), la gota **se rompe** en otras más pequeñas. Al final quedan iones de proteína con **muchas cargas**: [M+zH]^z+. Como trabaja con disoluciones, se acopla fácilmente a una **HPLC (LC/MS)**.
+**ESI** (*ElectroSpray Ionization*). La muestra va **en líquido** por una aguja con **varios kV**. Sale en forma de un **spray de gotitas cargadas**. El disolvente se evapora, la gota **encoge**, sus cargas quedan cada vez más apretadas y, cuando la **repulsión entre cargas** supera a la **tensión superficial** (F<sub>Coulomb</sub> > γ), la gota **se rompe** en otras más pequeñas. Al final quedan iones de proteína con **muchas cargas**: [M+zH]^z+. Como trabaja con disoluciones, se acopla fácilmente a una **HPLC (LC/MS)**.
 
 [[IMG img/emm02/x_esi.jpg 78% fija]]
 
@@ -153,11 +151,9 @@ Para proteínas se usan dos fuentes **suaves**, que ionizan sin romper la moléc
 
 [[IMG img/emm02/d12.jpg 55%]]
 
-<p class="cap">MALDI frente a ESI (T2 p. 6).</p>
-
 ### ¿Ven lo mismo MALDI y ESI?
 
-No. Como cargan la molécula de forma distinta, **cada fuente ve péptidos distintos**. Lo midieron Nadler *et al.* (2017), el paper de la tabla de la diapositiva T2 p. 7. Digirieron con **tripsina** todas las proteínas de unas células humanas de páncreas (miles a la vez) y midieron los péptidos con cada fuente. De más de 72 000 péptidos, solo el **39 %** salieron con las dos. Hay dos diferencias que se entienden con lo que acabas de ver.
+No. Como cargan la molécula de forma distinta, **cada fuente ve péptidos distintos**. Lo midieron Nadler *et al.* (2017), el paper de la tabla de la diapositiva. Digirieron con **tripsina** todas las proteínas de unas células humanas de páncreas (miles a la vez) y midieron los péptidos con cada fuente. De más de 72 000 péptidos, solo el **39 %** salieron con las dos. Hay dos diferencias que se entienden con lo que acabas de ver.
 
 **1. MALDI necesita una arginina.** En MALDI el péptido sale con **una sola carga**: tiene que quedarse con **un protón**, y se lo queda el grupo **más básico** que tenga. La tripsina corta siempre **detrás de una Lys o de una Arg**, así que todos los péptidos acaban en una de las dos. La **Arg** (grupo guanidinio, pK<sub>a</sub> ≈ 12,5) agarra el protón mucho mejor que la Lys (pK<sub>a</sub> ≈ 10,5). En **ESI**, en cambio, la gota reparte **varios protones**, y le basta con cualquier grupo básico.
 
@@ -181,9 +177,9 @@ Cómo se lee: en **MALDI** (izquierda) casi todo es **un pico enorme a «precurs
 
 ## 3.4 Analizadores: basta con el TOF
 
-La tabla de analizadores (T2 p. 7) dice qué propiedad del ion usa cada uno para separarlos: energía cinética (sector eléctrico), momento (sector magnético), estabilidad de la trayectoria (cuadrupolo), frecuencia de resonancia (trampa iónica, FT-ICR, Orbitrap) o **velocidad (TOF)**. Del único que conviene saber el fundamento es el **TOF** (*time of flight*, tiempo de vuelo):
+La tabla de analizadores dice qué propiedad del ion usa cada uno para separarlos: energía cinética (sector eléctrico), momento (sector magnético), estabilidad de la trayectoria (cuadrupolo), frecuencia de resonancia (trampa iónica, FT-ICR, Orbitrap) o **velocidad (TOF)**. Del único que conviene saber el fundamento es el **TOF** (*time of flight*, tiempo de vuelo):
 
-Todos los iones se **aceleran con el mismo campo**, así que salen con la **misma energía cinética** (E = ½mv²). Con la misma energía, los **ligeros van más rápido** y los pesados más lento, como si empujaras igual de fuerte a una pelota de ping-pong y a una de petanca. Midiendo **cuánto tardan en llegar** al detector se sabe su **m/z**. El **reflector** de la diapositiva (T2 p. 8) es un «espejo» de iones que alarga el recorrido y corrige pequeñas diferencias de energía, y así mejora la resolución.
+Todos los iones se **aceleran con el mismo campo**, así que salen con la **misma energía cinética** (E = ½mv²). Con la misma energía, los **ligeros van más rápido** y los pesados más lento, como si empujaras igual de fuerte a una pelota de ping-pong y a una de petanca. Midiendo **cuánto tardan en llegar** al detector se sabe su **m/z**. El **reflector** de la diapositiva es un «espejo» de iones que alarga el recorrido y corrige pequeñas diferencias de energía, y así mejora la resolución.
 
 [[IMG img/emm02/x_tof.jpg 78% fija]]
 
@@ -200,7 +196,7 @@ En un MALDI de una proteína pura no sale un solo pico. Aparecen siempre unos cu
 
 ## 3.6 ESI: la envolvente de cargas y la deconvolución
 
-En el ESI, cada molécula puede llevar un número distinto de protones (10, 11, 12…), así que **la misma proteína sale como un «peine» de picos**: uno por cada estado de carga. A esto se le llama **envolvente de cargas** (T2 p. 18). Cuantas más cargas, menor m/z, así que **los picos de la izquierda tienen más carga**.
+En el ESI, cada molécula puede llevar un número distinto de protones (10, 11, 12…), así que **la misma proteína sale como un «peine» de picos**: uno por cada estado de carga. A esto se le llama **envolvente de cargas**. Cuantas más cargas, menor m/z, así que **los picos de la izquierda tienen más carga**.
 
 [[IMG img/emm02/f_esi.jpg 100%]]
 
@@ -209,7 +205,7 @@ En el ESI, cada molécula puede llevar un número distinto de protones (10, 11, 
 - Un pico de m/z = **r₁** con **z₁** cargas cumple: **r₁ · z₁ = M + z₁ · m<sub>p</sub>**, donde m<sub>p</sub> ≈ 1,007 Da es la masa del protón.
 - Un pico **j posiciones a su derecha** tiene **z₁ − j** cargas y m/z = **r₂**: **r₂ · (z₁ − j) = M + (z₁ − j) · m<sub>p</sub>**.
 
-Restando una ecuación de la otra y despejando (T2 p. 18):
+Restando una ecuación de la otra y despejando:
 
 <div class="idea" markdown="1">
 **z₁ = j · (r₂ − m<sub>p</sub>) / (r₂ − r₁)**  y después  **M = z₁ · (r₁ − m<sub>p</sub>)**
@@ -228,9 +224,9 @@ Para dos picos **vecinos**, j = 1. r₁ es el de **menor** m/z (más cargas).
 
 <p class="cap">Espectro ESI con su envolvente de cargas, el pico deconvolucionado y las fórmulas.</p>
 
-## 3.7 Huella peptídica (basta con la idea)
+## 3.7 Huella peptídica (basta con la idea) <span class="nx">· no ha caído</span>
 
-Para **identificar** una proteína (por ejemplo, una banda de un gel que no sabes qué es) se usa la **huella peptídica** (T2 p. 8–9). Se **digiere** con una enzima que corta en sitios conocidos, se miden las masas de los **péptidos** por MS y se buscan en una base de datos: cada proteína da un conjunto de masas de péptidos característico, como una huella dactilar. La enzima típica es la **tripsina**, que corta **después de Lys (K) y Arg (R)**, **salvo si el siguiente residuo es Pro**. La tabla completa de la diapositiva (Arg-C, Asp-N, quimotripsina, CNBr…) no hace falta memorizarla.
+Para **identificar** una proteína (por ejemplo, una banda de un gel que no sabes qué es) se usa la **huella peptídica**. Se **digiere** con una enzima que corta en sitios conocidos, se miden las masas de los **péptidos** por MS y se buscan en una base de datos: cada proteína da un conjunto de masas de péptidos característico, como una huella dactilar. La enzima típica es la **tripsina**, que corta **después de Lys (K) y Arg (R)**, **salvo si el siguiente residuo es Pro**. La tabla completa de la diapositiva (Arg-C, Asp-N, quimotripsina, CNBr…) no hace falta memorizarla.
 
 ⚠️ En tus apuntes pones que la tripsina corta «K R en el C-terminal» pero no pones la excepción de la **Pro**, que sí está en la tabla de la diapositiva (columna «No corta»).
 
@@ -242,7 +238,7 @@ Para **identificar** una proteína (por ejemplo, una banda de un gel que no sabe
 
 ## 4.1 No es lo mismo
 
-Las dos cosas significan «varias cadenas juntas», pero son muy distintas (T2 p. 10):
+Las dos cosas significan «varias cadenas juntas», pero son muy distintas:
 
 - Un **oligómero** es parte del **estado nativo**: un **número fijo** de subunidades unidas por **contactos específicos**, como la hemoglobina (tetrámero). Todas las partículas son iguales (**monodisperso**) y es funcional.
 - Un **agregado** suele deberse a la **desnaturalización**: las cadenas desplegadas exponen sus zonas **hidrofóbicas**, que se pegan unas con otras sin orden, igual que en el efecto hidrofóbico del Tema 1. Salen grumos de **todos los tamaños** (**polidisperso**), sin función y, muchas veces, **irreversibles**.
@@ -255,27 +251,25 @@ Las dos cosas significan «varias cadenas juntas», pero son muy distintas (T2 p
 
 ¿Por qué importa en el examen? Porque **un agregado estropea casi cualquier medida**. Dispersa la luz (falsea la absorbancia, la fluorescencia y el CD) y la agregación es un proceso **irreversible**, así que en un experimento de **desnaturalización** ya no hay equilibrio entre plegada y desplegada, y **la Tm que calcules no vale**. Es exactamente lo que pasa en Diciembre 2019 (EX-2).
 
-**Métodos** (T2 p. 10): espectro **UV-Vis**, **filtración en gel (SEC)**, **electroforesis nativa**, **dispersión de luz (DLS, MALS)** y **ultracentrifugación analítica (AUC)**. La tabla de la diapositiva dice que **SEC-MALS, AUC y SANS** son las que dan a la vez separación, número de especies, **masas** y **forma** (el SANS también la estructura).
+**Métodos**: espectro **UV-Vis**, **filtración en gel (SEC)**, **electroforesis nativa**, **dispersión de luz (DLS, MALS)** y **ultracentrifugación analítica (AUC)**. La tabla de la diapositiva dice que **SEC-MALS, AUC y SANS** son las que dan a la vez separación, número de especies, **masas** y **forma** (el SANS también la estructura).
 
 [[IMG img/emm02/d19.jpg 55%]]
 
-<p class="cap">«Oligomerización y agregación» (T2 p. 10) con la tabla de qué da cada método.</p>
-
-## 4.2 UV-Vis: la forma más barata de ver agregados
+## 4.2 UV-Vis: la forma más barata de ver agregados <span class="nx">· no ha caído</span>
 
 Una proteína **solo absorbe por debajo de unos 300 nm** (el pico de 280 nm es de los Trp y Tyr). Por encima de **320 nm** la absorbancia **debería ser cero**. Si hay agregados, la luz choca con esas partículas grandes y **se desvía** (**dispersión**, *scattering*). Al detector le llega menos luz, y el aparato lo interpreta como absorbancia. Por eso, con agregados, el espectro tiene una **«línea base» que sube hacia las λ cortas**, porque la dispersión de partículas pequeñas frente a λ es **∝ 1/λ⁴** (dispersión de Rayleigh: por la misma razón el cielo es azul), y **no llega a cero a 320–400 nm**.
 
 [[IMG img/emm02/f_uv_agreg.jpg 75%]]
 
-La diapositiva (T2 p. 11) muestra anticuerpos monoclonales estresados por calor o por congelación: las muestras estresadas tienen la línea base levantada. En el recuadro se representa en **escala log-log**, donde la dispersión se ve como una recta. ⚠️ El detalle de la pendiente (−4 para partículas pequeñas, menos negativa si son más grandes) no lo pone la diapositiva.
+La diapositiva muestra anticuerpos monoclonales estresados por calor o por congelación: las muestras estresadas tienen la línea base levantada. En el recuadro se representa en **escala log-log**, donde la dispersión se ve como una recta. ⚠️ El detalle de la pendiente (−4 para partículas pequeñas, menos negativa si son más grandes) no lo pone la diapositiva.
 
 [[IMG img/emm02/d21.jpg 49%]]
 
 **En la práctica:** si ves absorbancia a 320–350 nm, **centrifuga o filtra** la muestra antes de medir y **no te fíes de la concentración** calculada con A₂₈₀, porque está inflada por la dispersión.
 
-## 4.3 Dispersión dinámica de luz (DLS)
+## 4.3 Dispersión dinámica de luz (DLS) <span class="ex">· ha caído en examen</span>
 
-Es la técnica de este tema que más ha salido. Según la diapositiva (T2 p. 11), es un método de **baja resolución** que mide **radios hidrodinámicos, masa molecular** (estimada) **y polidispersión**.
+Es la técnica de este tema que más ha salido. Según la diapositiva, es un método de **baja resolución** que mide **radios hidrodinámicos, masa molecular** (estimada) **y polidispersión**.
 
 ### Fundamento
 
@@ -287,7 +281,7 @@ Ilumina la muestra con un **láser** y pon un detector de lado. Las partículas 
 
 [[IMG img/emm02/f_dls.jpg 100%]]
 
-La velocidad con que se mueven es el **coeficiente de difusión (D)**, y está relacionado con el radio por la **ecuación de Stokes-Einstein** (T2 p. 12):
+La velocidad con que se mueven es el **coeficiente de difusión (D)**, y está relacionado con el radio por la **ecuación de Stokes-Einstein**:
 
 <div class="idea" markdown="1">
 **D = k<sub>B</sub>·T / (6π·η·r<sub>h</sub>)**
@@ -303,30 +297,30 @@ k<sub>B</sub>: constante de Boltzmann; T: temperatura; η: viscosidad del disolv
 
 [[IMG img/emm02/f_dls_corr.jpg 80%]]
 
-Lo que hay que mirar en la curva (T2 p. 12):
+Lo que hay que mirar en la curva:
 
 - **Línea base:** al final tiene que quedar **plana en cero**. Si no, algo va mal.
 - **Amplitud** (el valor al principio, o **intercepto**): entre 0 y 1. Se acepta de **0,2 a 0,9**; lo normal es **0,4–0,8**. Muy baja = poca señal (muestra muy diluida, fluorescencia); más de 1 = fluctuaciones del número de partículas (algo grande entra y sale del haz).
 
 [[IMG img/emm02/d24.jpg 49%]] [[IMG img/emm02/d26.jpg 49%]]
 
-<p class="cap">Izquierda: tipos de función de autocorrelación (T2 p. 12). Derecha: artefactos comunes (T2 p. 13).</p>
+<p class="cap">Izquierda: tipos de función de autocorrelación. Derecha: artefactos comunes.</p>
 
-### Artefactos (T2 p. 13)
+### Artefactos
 
 [[IMG img/emm02/f_dls_artef.jpg 100%]]
 
 - **Polvo:** línea base irregular o ausente, mal ajuste, PDI alto. → Filtra la muestra y limpia la cubeta.
 - **Burbujas:** malos ajustes, intensidades muy altas o muy bajas, PDI alto. → Desgasifica y no agites.
-- **Agregación y sedimentación:** intensidades elevadas, **caída gradual con un «hombro» alargado** y **la línea base no se estabiliza**. Es lo que se ve en el ejemplo de **SET/TAF-1β A205C** (T2 p. 15), donde el profesor apunta a mano «burbuja».
+- **Agregación y sedimentación:** intensidades elevadas, **caída gradual con un «hombro» alargado** y **la línea base no se estabiliza**. Es lo que se ve en el ejemplo de **SET/TAF-1β A205C**, donde el profesor apunta a mano «burbuja».
 
 [[IMG img/emm02/d29.jpg 55%]]
 
-<p class="cap">Ejemplo del profesor (T2 p. 15): SET/TAF-1β WT, con curvas limpias y superpuestas, frente al mutante A205C, con una curva con hombro anotada como «burbuja».</p>
+<p class="cap">Ejemplo del profesor: SET/TAF-1β WT, con curvas limpias y superpuestas, frente al mutante A205C, con una curva con hombro anotada como «burbuja».</p>
 
 ### ¡Ojo con las representaciones! Número, volumen e intensidad
 
-Este es el punto en el que más se equivoca la gente. La luz que dispersa una partícula pequeña crece **muchísimo** con su tamaño: la **intensidad dispersada es ∝ d⁶** (con el doble de diámetro dispersa 64 veces más). El volumen es ∝ d³. Así que la misma muestra se ve totalmente distinta según cómo la representes (T2 p. 13):
+Este es el punto en el que más se equivoca la gente. La luz que dispersa una partícula pequeña crece **muchísimo** con su tamaño: la **intensidad dispersada es ∝ d⁶** (con el doble de diámetro dispersa 64 veces más). El volumen es ∝ d³. Así que la misma muestra se ve totalmente distinta según cómo la representes:
 
 [[IMG img/emm02/f_dls_nvi.jpg 100%]]
 
@@ -340,7 +334,7 @@ Si tienes **el mismo número** de partículas de **5 nm** y de **50 nm** (diáme
 
 [[IMG img/emm02/d25.jpg 49%]] [[IMG img/emm02/d27.jpg 49%]]
 
-<p class="cap">Izquierda: la diapositiva «OJO con las representaciones» (T2 p. 13). Derecha: modelos de ajuste (T2 p. 14).</p>
+<p class="cap">Izquierda: la diapositiva «OJO con las representaciones». Derecha: modelos de ajuste.</p>
 
 ### Dos formas de ajustar: cumulantes o distribución
 
@@ -349,18 +343,18 @@ Si tienes **el mismo número** de partículas de **5 nm** y de **50 nm** (diáme
 
 [[IMG img/emm02/f_cumulantes.jpg 92%]]
 
-<p class="cap">Dibujo propio. Izquierda: el ajuste por cumulantes da un solo pico (un tamaño medio y el PDI). Derecha: el análisis de distribución puede separar el monómero de los agregados.</p>
+<p class="cap">Izquierda: el ajuste por cumulantes da un solo pico (un tamaño medio y el PDI). Derecha: el análisis de distribución puede separar el monómero de los agregados.</p>
 
 ### Índice de polidispersión (PDI)
 
-El PDI dice **cómo de distintos entre sí** son los tamaños de la muestra: **cuanto más bajo, más homogénea** (T2 p. 14).
+El PDI dice **cómo de distintos entre sí** son los tamaños de la muestra: **cuanto más bajo, más homogénea**.
 
 [[IMG img/emm02/f_pdi.jpg 100%]]
 
-Con un **PDI alto** hay que sospechar (T2 p. 14) que la proteína está **desplegándose** (desplegada es más heterogénea: en el ejemplo, nativa PDI = 0,17 y desplegada PDI = 0,29), que hay **agregados**, que conviven **varias especies** (monómero y dímero, por ejemplo) o que hay **contaminantes**.
+Con un **PDI alto** hay que sospechar que la proteína está **desplegándose** (desplegada es más heterogénea: en el ejemplo, nativa PDI = 0,17 y desplegada PDI = 0,29), que hay **agregados**, que conviven **varias especies** (monómero y dímero, por ejemplo) o que hay **contaminantes**.
 
 <div class="warn" markdown="1">
-⚠️ **Posible error en la diapositiva (T2 p. 14):** define el PDI como **M̄w / M̄n** (masa media ponderada / masa media numérica). Ese cociente es la **dispersidad de los polímeros** y siempre vale **≥ 1** (1 = todas iguales). Pero la escala de colores de la misma diapositiva va de < 0,1 a > 1, que es la del **PDI del DLS**, un número de **0 a 1** que sale del **ajuste por cumulantes** (PDI = (σ/media)², anchura relativa de la distribución). En el examen usa la **escala de 0 a 1** y di que **más bajo = más monodispersa**.
+⚠️ **Posible error en la diapositiva:** define el PDI como **M̄w / M̄n** (masa media ponderada / masa media numérica). Ese cociente es la **dispersidad de los polímeros** y siempre vale **≥ 1** (1 = todas iguales). Pero la escala de colores de la misma diapositiva va de < 0,1 a > 1, que es la del **PDI del DLS**, un número de **0 a 1** que sale del **ajuste por cumulantes** (PDI = (σ/media)², anchura relativa de la distribución). En el examen usa la **escala de 0 a 1** y di que **más bajo = más monodispersa**.
 
 ⚠️ **Errores en tus apuntes (TEMA_2_Javier.pdf):**
 
@@ -369,9 +363,9 @@ Con un **PDI alto** hay que sospechar (T2 p. 14) que la proteína está **desple
 - Pones «ESI-S»: es **ESI-MS**.
 </div>
 
-## 4.4 SEC-MALS: la masa absoluta
+## 4.4 SEC-MALS: la masa absoluta <span class="nx">· no ha caído</span>
 
-El **MALS** (*Multi-Angle Light Scattering*, dispersión de luz **estática** multiángulo) mide **cuánta luz** se dispersa (no cómo parpadea, que es lo del DLS) **a varios ángulos** (T2 p. 19). Para partículas del tamaño de una proteína, **la intensidad dispersada es proporcional a la masa molar × la concentración**. Si además sabes la concentración (con un detector de **índice de refracción** o de UV), sacas la **masa molar absoluta**, **sin patrones y sin suponer ninguna forma**.
+El **MALS** (*Multi-Angle Light Scattering*, dispersión de luz **estática** multiángulo) mide **cuánta luz** se dispersa (no cómo parpadea, que es lo del DLS) **a varios ángulos**. Para partículas del tamaño de una proteína, **la intensidad dispersada es proporcional a la masa molar × la concentración**. Si además sabes la concentración (con un detector de **índice de refracción** o de UV), sacas la **masa molar absoluta**, **sin patrones y sin suponer ninguna forma**.
 
 [[IMG img/emm02/f_mals.jpg 92%]]
 
@@ -384,17 +378,15 @@ Si se pone el MALS **a la salida de una SEC (SEC-MALS)**: la SEC **separa** las 
 - Una **línea plana** sobre un pico → todas las moléculas de ese pico pesan lo mismo (**homogéneo**).
 - Una línea **inclinada** → mezcla de especies que no se han separado bien (por ejemplo, monómero y dímero en equilibrio rápido).
 
-**El ejemplo del profesor** (Folta-Stogniew y Williams 1999, T2 p. 19) es la **enolasa de levadura**, que pesa unos 47 kDa por subunidad (⚠️ este dato no está en la diapositiva). **Con Mg²⁺** la masa promedio es **91,8 kDa** → es un **dímero**. **Con EDTA** (que secuestra el Mg²⁺) baja a **82,6 kDa** → parte de los dímeros **se disocian**: es una mezcla de dímero y monómero, y la masa promedio queda entre las dos. Conclusión: **el Mg²⁺ estabiliza el dímero**.
+**El ejemplo del profesor** (Folta-Stogniew y Williams 1999) es la **enolasa de levadura**, que pesa unos 47 kDa por subunidad (⚠️ este dato no está en la diapositiva). **Con Mg²⁺** la masa promedio es **91,8 kDa** → es un **dímero**. **Con EDTA** (que secuestra el Mg²⁺) baja a **82,6 kDa** → parte de los dímeros **se disocian**: es una mezcla de dímero y monómero, y la masa promedio queda entre las dos. Conclusión: **el Mg²⁺ estabiliza el dímero**.
 
 [[IMG img/emm02/d37.jpg 55%]]
 
-<p class="cap">SEC-MALS de la enolasa con Mg²⁺ y con EDTA (T2 p. 19).</p>
-
 **Por qué es tan útil en el examen:** es la respuesta a casi todos los «¿qué experimento harías para confirmar el estado de oligomerización?». La SEC sola depende de la forma; el SEC-MALS no.
 
-## 4.5 Ultracentrifugación analítica (AUC): solo la idea
+## 4.5 Ultracentrifugación analítica (AUC): solo la idea <span class="nx">· no ha caído</span>
 
-Se centrifuga la muestra a velocidades enormes (50 000 rpm) y se sigue con un sistema óptico **cómo se va al fondo** (T2 p. 15–16).
+Se centrifuga la muestra a velocidades enormes (50 000 rpm) y se sigue con un sistema óptico **cómo se va al fondo**.
 
 [[IMG img/emm02/x_auc.jpg 78% fija]]
 
@@ -405,7 +397,7 @@ En la ultracentrífuga **siempre compiten dos cosas**: la **fuerza centrífuga**
 **La gráfica: perfiles de velocidad de sedimentación.** Cada curva es una foto, de más clara a más oscura según pasa el tiempo.
 
 [[IMG img/emm02/t2_auc_a.jpg 58%]]
-<p class="cap">Redibujo cualitativo de Howlett, Minton y Rivas 2006 (la revisión que cita la diapositiva T2 p. 16).</p>
+<p class="cap">Redibujo cualitativo de Howlett, Minton y Rivas 2006 (la revisión que cita la diapositiva).</p>
 
 Cómo se lee: a la izquierda del frente ya **no queda proteína**; a la derecha está la **meseta**, que baja un poco con el tiempo porque la celda se ensancha hacia el fondo. El **frente avanza** hacia el fondo, y su velocidad da s. Al fondo del todo se amontona la proteína.
 
@@ -419,8 +411,6 @@ Cómo se lee: a la izquierda del frente ya **no queda proteína**; a la derecha 
 Cómo se lee: cuanto **más pesa**, **más empinada** es la curva (la de 130 kDa se amontona más en el fondo). Todas se cruzan cerca de c₀ porque la proteína no se crea ni se destruye: solo se redistribuye.
 
 [[IMG img/emm02/d31.jpg 49%]]
-
-<p class="cap">Velocidad de sedimentación frente a equilibrio de sedimentación (T2 p. 16).</p>
 
 **Para qué es especialmente bueno: los equilibrios.** Como trabaja en disolución, sin una columna que diluya ni una matriz con la que interaccionar, el AUC puede ver un equilibrio monómero ⇄ dímero **tal como está**. Con la serie de fotos de velocidad, un programa calcula la **distribución c(s)**: cuánta proteína hay con cada valor de s, como un cromatograma sin columna.
 
@@ -556,7 +546,7 @@ El citocromo c (Cc) humano se acetila en las células en dos lisinas, **Lys8** y
 </div>
 
 [[IMG img/emm02/pr_cc_maldi.jpg 80% fija]]
-<p class="cap">Figura original: Márquez <i>et al.</i> (2021) <i>FEBS Open Bio</i> 11, 3304, Fig. 3 (CC BY).</p>
+<p class="cap src">Figura original: Márquez <i>et al.</i> (2021) <i>FEBS Open Bio</i> 11, 3304, Fig. 3 (CC BY).</p>
 
 <div class="enun" markdown="1">
 **a)** Indique qué técnica se ha utilizado en el panel A, describa brevemente su fundamento e interprete el resultado. ¿Permite confirmar que se han obtenido los cuatro mutantes? (Masas de residuo: Lys 128,17; Gln 128,13; Ala 71,08 Da.) **(1,25 puntos)**
@@ -622,7 +612,7 @@ El inhibidor de tripsina pancreático bovino (**BPTI**) es una proteína pequeñ
 </div>
 
 [[IMG img/emm02/pr_cd2ap_sec.jpg 92% fija]]
-<p class="cap">Figura 1 del ejercicio. Original: Qadri <i>et al.</i> (2026) <i>Biosci. Rep.</i> 46, BSR20260426, Fig. 2 (CC BY).</p>
+<p class="cap src">Figura 1 del ejercicio. Original: Qadri <i>et al.</i> (2026) <i>Biosci. Rep.</i> 46, BSR20260426, Fig. 2 (CC BY).</p>
 
 <div class="enun" markdown="1">
 **a)** Describa brevemente el fundamento de la cromatografía de exclusión molecular e interprete la figura 1. ¿Qué aporta el gel? **(1 punto)**
@@ -631,7 +621,7 @@ A continuación analizan las muestras por **SEC-MALS** (figura 2). En A y A' se 
 </div>
 
 [[IMG img/emm02/pr_cd2ap_mals.jpg 92% fija]]
-<p class="cap">Figura 2 del ejercicio. Original: Qadri <i>et al.</i> (2026), Fig. 3 (CC BY).</p>
+<p class="cap src">Figura 2 del ejercicio. Original: Qadri <i>et al.</i> (2026), Fig. 3 (CC BY).</p>
 
 <div class="enun" markdown="1">
 **b)** ¿Qué información aporta esta técnica que no daba la de la figura 1? Interprete los resultados: ¿cuántas subunidades tiene cada oligómero? ¿Qué indica la forma de la curva de masa en cada caso? **(1 punto)**
@@ -640,7 +630,7 @@ Por último, miden por **DLS** la distribución de tamaños ponderada por intens
 </div>
 
 [[IMG img/emm02/pr_cd2ap_dls.jpg 92% fija]]
-<p class="cap">Figura 3 del ejercicio. Original: Qadri <i>et al.</i> (2026), Fig. 4 (CC BY).</p>
+<p class="cap src">Figura 3 del ejercicio. Original: Qadri <i>et al.</i> (2026), Fig. 4 (CC BY).</p>
 
 <div class="enun" markdown="1">
 **c)** Describa brevemente el fundamento del DLS e interprete la figura 3. ¿Son coherentes estos radios con las masas del SEC-MALS? Comente cualquier afirmación de los autores que le parezca incorrecta. **(1 punto)**
@@ -659,7 +649,7 @@ Las **cistatinas** son inhibidores de proteasas de cisteína. Un grupo de invest
 </div>
 
 [[IMG img/emm02/pr_cyshv.jpg 92% fija]]
-<p class="cap">Figura original: Fessel <i>et al.</i> (2026) <i>Toxins</i> 18, 300, Fig. 2A–D (CC BY; recortados los paneles E y F, de actividad).</p>
+<p class="cap src">Figura original: Fessel <i>et al.</i> (2026) <i>Toxins</i> 18, 300, Fig. 2A–D (CC BY; recortados los paneles E y F, de actividad).</p>
 
 <div class="enun" markdown="1">
 **a)** Interprete los paneles A y B. ¿Qué factores favorecen la dimerización? ¿Es un equilibrio rápido? **(1 punto)**
@@ -678,7 +668,7 @@ Las **cistatinas** son inhibidores de proteasas de cisteína. Un grupo de invest
 </div>
 
 [[IMG img/emm02/pr_ige_dls.jpg 76% fija]]
-<p class="cap">Figura original: Considine <i>et al.</i> (2025) <i>mAbs</i> 17, 2512211, Fig. 6 (CC BY).</p>
+<p class="cap src">Figura original: Considine <i>et al.</i> (2025) <i>mAbs</i> 17, 2512211, Fig. 6 (CC BY).</p>
 
 <div class="enun" markdown="1">
 **a)** Describa el fundamento del DLS y explique qué son el Z-average y el PDI. **(0,75 puntos)**
@@ -697,7 +687,7 @@ La **2'-5'-oligoadenilato sintetasa 2 (OAS2)** humana es una enzima antiviral. U
 </div>
 
 [[IMG img/emm02/pr_oas2.jpg 46% fija]]
-<p class="cap">Figura original: Koul <i>et al.</i> (2025) <i>Biophys. J.</i> 124, 1178, Fig. 1C (CC BY).</p>
+<p class="cap src">Figura original: Koul <i>et al.</i> (2025) <i>Biophys. J.</i> 124, 1178, Fig. 1C (CC BY).</p>
 
 <div class="enun" markdown="1">
 **a)** Describa brevemente el fundamento del experimento y qué información se obtiene de él. **(0,5 puntos)**
@@ -715,8 +705,7 @@ Un grupo de investigadores quiere identificar el mayor número posible de prote�
 **a)** La figura 1 muestra la caracterización del fraccionamiento: (a) masas de todas las proteínas identificadas; (b) proteínas identificadas en cada fracción; (c) masas de las proteínas de cada fracción; (d) número de fracciones en las que aparece cada péptido. ¿Qué indica? ¿Por qué conviene fraccionar la muestra? **(0,5 puntos)**
 </div>
 
-*Paper:* Nadler, W. M. *et al.* (2017) «MALDI versus ESI: the impact of the ion source on peptide identification». *J. Proteome Res.* 16, 1207–1215. Es el paper de la diapositiva T2 p. 7, y sus figuras son también las figuras 1–4 del Tema 2 de los apuntes de Elena.
-
+*Paper:* Nadler, W. M. *et al.* (2017) «MALDI versus ESI: the impact of the ion source on peptide identification». *J. Proteome Res.* 16, 1207–1215. Es el paper de la diapositiva, y sus figuras son también las figuras 1–4 del Tema 2 de los apuntes de Elena.
 
 [[IMG img/emm02/t2_nadler_f1.jpg 84% fija]]
 <p class="cap">Figura 1 del ejercicio. Redibujo de la figura 1 de Nadler <i>et al.</i> 2017 (valores leídos a ojo; el paper no es de acceso abierto).</p>
