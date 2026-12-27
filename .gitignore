@@ -3,3 +3,4 @@ herramientas/out/
 herramientas/*.html
 herramientas/img/sol_*.jpg
 __pycache__/
+*.tmp.pdf
