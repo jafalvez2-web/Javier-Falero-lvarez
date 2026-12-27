@@ -104,7 +104,8 @@ def _pages(doc, titles):
 def _enun_md(md):
     """Enunciados: las figuras (con su pie) que van justo detrás de un bloque enun, o entre dos, entran en el bloque;
     si detrás del enunciado viene la explicación (y no otro título), se marca con «RESOLUCIÓN»."""
-    FIG = r'(?:(?:\[\[IMG[^\]]*\]\]|<table class="imgs">(?:(?!</table>).)*</table>)\s*(?:<p class="cap[^"]*">(?:(?!</p>).)*</p>\s*)*)'
+    # un pie con la clase «fuera» marca un dibujo mío (no del examen ni del paper): nunca entra en el enunciado
+    FIG = r'(?:(?:\[\[IMG[^\]]*\]\]|<table class="imgs">(?:(?!</table>).)*</table>)(?!\s*<p class="cap[^"]*fuera)\s*(?:<p class="cap[^"]*">(?:(?!</p>).)*</p>\s*)*)'
     FIG = r'(?:' + FIG + r'|\*Paper:\*[^\n]*\n\s*)'
     # cerrar-figura-reabrir → una sola caja
     md = re.sub(r'\n</div>\s*\n(' + FIG + r'+)\s*<div class="enun" markdown="1">\n', lambda m: '\n\n' + m.group(1).strip() + '\n\n', md, flags=re.S)

@@ -571,7 +571,7 @@ Los apartados 2.1–2.4 de esta pregunta son de **RMN e ITC** (Temas 7 y 10). El
 
 [[IMG img/emm03/f3_nanodisco.jpg 100%]]
 
-<p class="cap">Dibujo propio del sistema (no es la figura del examen). Un nanodisco es un trocito de bicapa (lípidos en azul) rodeado por un cinturón de proteína (MSP, morado). El dominio PH lleva un Trp (★). Sin PI4P se acerca poco y de forma inespecífica; con PI4P (amarillo) se une de forma específica y el Trp puede quedar cerca de los lípidos. Ojo: la MSP también tiene Trp.</p>
+<p class="cap fuera">Dibujo mío del sistema (no es la figura del examen). Un nanodisco es un trocito de bicapa (lípidos en azul) rodeado por un cinturón de proteína (MSP, morado). El dominio PH lleva un Trp (★). Sin PI4P se acerca poco y de forma inespecífica; con PI4P (amarillo) se une de forma específica y el Trp puede quedar cerca de los lípidos. Ojo: la MSP también tiene Trp.</p>
 
 **Cómo se razona:**
 
