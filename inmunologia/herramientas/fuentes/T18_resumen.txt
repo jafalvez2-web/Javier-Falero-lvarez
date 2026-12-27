@@ -1,0 +1,96 @@
+CFG: sin_saltos, indice_h1
+# Fuente de "INMUNO T18 (resumen).pdf". Misma numeración y títulos que los apuntes.
+T: TEMA 18 : RESPUESTA INMUNITARIA INNATA Y RESPUESTA INFLAMATORIA (RESUMEN)
+N: Lo que hay que saberse tal cual. Los dibujos grandes están en los apuntes completos; aquí van los dos que resumen el tema.
+
+H1: 1. LA IDEA DEL TEMA
+P: **En sencillo:** que no entre; si entra, detectarlo y frenarlo; y si hace falta, especializar y recordar.
+H2: 1.1 Tres líneas de defensa
+B: **1.ª** evitar la entrada (epitelios) · **2.ª** detectar y contener (fagocitos, complemento, NK, citocinas) · **3.ª** especializar y recordar (T, B, anticuerpos, memoria).
+B: La innata activa a la adaptativa y la adaptativa refuerza a la innata (**IFN-γ** → macrófago).
+H2: 1.2 Tres componentes de la innata
+B: **Barrera mecánica y química** (piel, mucosas, pH, moco, péptidos antimicrobianos) → **excluir**.
+B: **Barrera celular** (macrófagos, neutrófilos, DC, mastocitos, NK, ILC) → **detectar y ejecutar**.
+B: **Barrera inflamatoria/humoral** (complemento, citocinas, quimiocinas, pentraxinas, colectinas, ficolinas) → **amplificar**.
+H2: 1.3 La innata instruye a la adaptativa
+B: La DC lleva al T: **antígeno en el MHC + coestimulación (CD80/86) + citocinas** que orientan el programa efector.
+
+H1: 2. RECONOCER EL PELIGRO: LOS PRR
+P: **En sencillo:** sensores que distinguen peligro según el patrón y el sitio.
+H2: 2.1 Detectar, activar, contener IMP
+B: **PAMP**: estructuras microbianas conservadas (LPS, flagelina, lipopéptidos, peptidoglucano, β-glucanos, ácidos nucleicos víricos).
+B: **DAMP**: señales de daño propio (ATP extracelular, cristales). Los PRR están en membrana, endosoma, citosol o **secretados**.
+H2: 2.2 PRR fagocíticos IMP
+B: **Directos**: lectinas tipo C (receptor de manosa, **Dectin-1** → β-glucanos), **scavenger**. **Por opsoninas**: **FcγR** (IgG), **CR1/CR3** (C3b).
+B: Reconocer → engullir → **fagosoma** → **fagolisosoma**: **ROS** (oxidasa del fagocito), **NO** (iNOS), proteasas, péptidos.
+B: **Captura ≠ señalización**, pero cooperan.
+IMG: inmunologia/herramientas/fuentes/fig_T18/02_fagocitosis.png | La fagocitosis en cuatro pasos. | 14
+H2: 2.3 PRR señalizadores por compartimento IMP
+B: **Membrana**: TLR1/2 y TLR2/6 (lipopéptidos), **TLR4 (LPS)**, **TLR5 (flagelina)**.
+B: **Endosoma**: **TLR3** (ARNdc), **TLR7/8** (ARNmc), **TLR9** (ADN CpG).
+B: **Citosol**: NLR, RLR (RIG-I, MDA5), sensores de ADN (cGAS). TLR = **LRR** (ligando) + **TIR** (señal).
+H2: 2.4 Señal → programa génico IMP
+B: Adaptador **MyD88 / TRIF** → **NF-κB / AP-1** → TNF, IL-1β, IL-6, CCL2, CXCL8, E-selectina, CD80/86 (**inflamación + coestimulación**).
+B: → **IRF3 / IRF7** → **IFN-α/β** → JAK/STAT → ISG (**estado antiviral**).
+H2: 2.5 NLR e inflamasoma IMP
+B: **LRR** (detectar) · **NACHT** (oligomerizar) · **CARD/PYD/BIR** (salida).
+B: **NOD1/NOD2** (peptidoglucano) → **RIPK2** → NF-κB. **NLRP3** (K⁺↓, ATP, cristales, ROS) → **ASC** → **caspasa-1**. **NLRC4** (flagelina). **AIM2** (ADN).
+B: **Señal 1** (TLR → NF-κB → pro-IL-1β) + **señal 2** → **IL-1β, IL-18** + **gasdermina D → piroptosis**.
+H2: 2.6 PRR solubles
+B: **Pentraxinas**: PCR (fosfocolina → opsoniza, activa **C1q**), SAP. **Colectinas**: **MBL** (vía de las lectinas), SP-A, SP-D. **Ficolinas** → **MASP**.
+H2: 2.7 Resumen: patrón, sensor, respuesta
+B: RIG-I/MDA5 → **MAVS** → IRF3/7 → IFN-I · cGAS → **cGAMP → STING** → IRF3 → IFN-I · AIM2 y NLRP3 → inflamasoma.
+
+H1: 3. VIRUS Y PATÓGENOS INTRACELULARES
+P: **En sencillo:** interferón para blindar vecinas; IL-12 ↔ IFN-γ para armar al macrófago.
+H2: 3.1 Interferones tipo I
+B: IFN-α/β → **IFNAR** → genes antivirales en la célula y sus **vecinas**. Grandes productoras: **pDC**.
+H2: 3.2 IL-12 e IFN-γ
+B: Macrófago/DC → **IL-12** → NK → **IFN-γ** → ↑ microbicida del macrófago. Frente a M. tuberculosis y Leishmania.
+
+H1: 4. COMPLEMENTO Y ANAFILOTOXINAS
+P: **En sencillo:** marcar, inflamar y agujerear.
+H2: 4.1 Tres salidas
+B: **C3b** → opsonización · **C3a/C5a** → inflamación · **C5b-9 (MAC)** → lisis.
+H2: 4.2 C3a y C5a IMP
+B: ↑ **acceso vascular** · **reclutan** neutrófilos y monocitos · **activan** fagocitos (↑ CR1/CR3) y mastocitos (histamina, TNF).
+B: GPCR. **C5a (C5aR1/CD88)** = la más potente (quimiotaxis). **C3a (C3aR)**: permeabilidad, músculo liso, mastocitos. **C4a**: débil.
+
+H1: 5. LA INFLAMACIÓN AGUDA
+P: **En sencillo:** las centinelas cambian los vasos para que lleguen plasma y leucocitos.
+H2: 5.1 Centinelas y endotelio IMP
+B: Macrófagos, DC, mastocitos → **TNF, IL-1, IL-6**, quimiocinas → **vasodilatación → adhesión → extravasación → coagulación**.
+B: Sirve para suministrar efectores, **limitar la diseminación** (fibrina) y recuperar la homeostasis. Local = protectora; excesiva o generalizada = dañina.
+H2: 5.2 Mediadores y signos cardinales IMP
+B: **Vasodilatación** (histamina, NO, prostaglandinas) → **calor y rubor**.
+B: **Activación endotelial** (TNF-α, IL-1β → E-selectina, ICAM-1, VCAM-1) → **reclutamiento**.
+B: **↑ Permeabilidad** (histamina, bradicinina, leucotrienos) → **edema (tumor)**.
+B: **Procoagulación** (factor tisular) → fibrina y microtrombos. **Dolor**: PGE₂ y bradicinina.
+IMG: inmunologia/herramientas/fuentes/fig_T18/06_inflamacion.png | La inflamación aguda. | 14
+H2: 5.3 Reclutamiento
+B: Quimiocinas = **gradientes**. **IL-10** frena. Neutrófilo: **rueda (selectinas) → adhesión (integrinas–ICAM/VCAM) → extravasación**.
+H2: 5.4 NETosis
+B: **ADN + histonas + proteínas de gránulos**. Activar → descondensar (**PAD4, MPO, elastasa**) → expulsar. Vía **lítica lenta** o **no lítica rápida**.
+H2: 5.5 Cascadas plasmáticas
+B: **Abrir**: calicreína → **bradicinina** · **Contener**: factor tisular → trombina → **fibrina** · **Resolver**: plasminógeno → **plasmina**.
+H2: 5.6 Mediadores lipídicos IMP
+B: **Fosfolipasa A₂** → ácido araquidónico + lyso-PAF.
+B: **COX** → **TXA₂** (vasoconstricción, plaquetas) y **prostaglandinas** (vasodilatación, permeabilidad, **fiebre y dolor: PGE₂**).
+B: **5-LOX** → **LTB₄** (neutrófilos) y **LTC₄/D₄/E₄** (bronquio, permeabilidad). **Lyso-PAF → PAF** (plaquetas, leucocitos, permeabilidad).
+
+H1: 6. RESPUESTA SISTÉMICA
+P: **En sencillo:** las citocinas pasan a la sangre: fiebre, fase aguda y leucocitosis.
+H2: 6.1 Tres órganos diana IMP
+B: **TNF-α, IL-1β, IL-6** → **cerebro** (PGE₂ → **fiebre**) · **hígado** (**fase aguda**) · **médula** (**leucocitosis**).
+H2: 6.2 Fase aguda IMP
+B: Sobre todo **IL-6** → hepatocito → **PCR, SAP, MBL, ficolinas, fibrinógeno, SAA** → opsonizan, activan complemento. **↑ Fibrinógeno → ↑ VSG**.
+H2: 6.3 Exceso de TNF-α IMP
+B: Corazón y vasos → **hipotensión** · endotelio → **procoagulante, trombos** · tejidos → ↓ lipoproteína lipasa, **resistencia a la insulina, caquexia**.
+B: Infección grave → desregulación → **choque séptico** (hipoperfusión, **CID**, fallo multiorgánico).
+H2: 6.4 Resistencia a la insulina
+B: Normal: receptor → **IRS-1 → PI3K → Akt → GLUT4**. Con TNF: **JNK** → **IRS-1 fosforilado en serina** → ↓ PI3K/Akt.
+
+H1: 7. INNATA FRENTE A ADAPTATIVA
+B: **Innata**: minutos/horas, receptores conservados, sin memoria; fagocitos, DC, NK, mastocitos, ILC; péptidos, complemento, citocinas.
+B: **Adaptativa**: días, receptores muy diversos, **memoria**; T y B; anticuerpos y citocinas.
+B: **Detectar → responder → resolver**: saber cuándo parar.

@@ -221,15 +221,17 @@ def construir(fuente, salida, paginas=None, mover=None, escala=None, saltos=None
         if marca == "CFG":
             continue
         if marca == "TABH":
-            iz, _, de = texto.partition("|"); cabecera = (iz.strip(), de.strip()); continue
+            cabecera = tuple(t.strip() for t in texto.split("|")); continue
         if marca != "TAB":
             if tabla is not None:
                 doc.add_paragraph(style="normal")
             tabla = None
         if marca == "TAB":
-            izq, _, der = texto.partition("|")
+            celdas = [t.strip() for t in texto.split("|")]
             if tabla is None:
-                tabla = doc.add_table(rows=0, cols=2)
+                ncol = max(2, len(cabecera))
+                ancho_c = Cm(16 / ncol)
+                tabla = doc.add_table(rows=0, cols=ncol)
                 tabla.autofit = False
                 fila_cab = tabla.add_row()
                 trPr = fila_cab._tr.get_or_add_trPr()
@@ -237,15 +239,16 @@ def construir(fuente, salida, paginas=None, mover=None, escala=None, saltos=None
                 cs = OxmlElement("w:cantSplit"); cs.set(qn("w:val"), "true"); trPr.append(cs)
                 cab = fila_cab.cells
                 for c, t in zip(cab, cabecera):
-                    c.width = Cm(8)
+                    c.width = ancho_c
                     _borde(c); _fondo(c, "DFE6FB")
                     pp = c.paragraphs[0]; runs(pp, "**" + t + "**", size=10)
                 cabecera = ("Columna A", "Columna B")
             fila_obj = tabla.add_row()
             cs = OxmlElement("w:cantSplit"); cs.set(qn("w:val"), "true"); fila_obj._tr.get_or_add_trPr().append(cs)
             fila = fila_obj.cells
-            for c, t in zip(fila, (izq.strip(), der.strip())):
-                c.width = Cm(8)
+            celdas += [""] * (len(fila) - len(celdas))
+            for c, t in zip(fila, celdas):
+                c.width = ancho_c
                 _borde(c)
                 pp = c.paragraphs[0]
                 pf = pp.paragraph_format; pf.space_before = Pt(3); pf.space_after = Pt(3)

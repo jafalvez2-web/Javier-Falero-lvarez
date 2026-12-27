@@ -1,0 +1,329 @@
+TEMA 18 : RESPUESTA INMUNITARIA INNATA Y
+RESPUESTA INFLAMATORIA (RESUMEN)
+2.º CURSO / PRIMER CUATRIMESTRE
+
+JAVIER FALERO ÁLVAREZ
+
+GRADO EN BIOQUÍMICA · INMUNOLOGÍA
+
+
+
+
+Lo que hay que saberse tal cual. Los dibujos grandes están en los apuntes completos; aquí van los dos que resumen
+
+el tema.
+
+
+Índice
+
+1     La idea del tema...........................................................................................................2
+2     Reconocer el peligro....................................................................................................3
+3     Virus y patógenos intracelulares.................................................................................5
+4     Complemento y anafilotoxinas.................................................................................... 5
+5     La inflamación aguda................................................................................................... 6
+6     Respuesta sistémica.................................................................................................... 7
+7     Innata frente a adaptativa...........................................................................................8
+
+
+
+
+1
+1. LA IDEA DEL TEMA
+
+En sencillo: que no entre; si entra, detectarlo y frenarlo; y si hace falta, especializar y
+
+recordar.
+
+
+1.1 Tres líneas de defensa
+
+    ● 1.ª evitar la entrada (epitelios) · 2.ª detectar y contener (fagocitos, complemento, NK,
+
+       citocinas) · 3.ª especializar y recordar (T, B, anticuerpos, memoria).
+
+    ● La innata activa a la adaptativa y la adaptativa refuerza a la innata (IFN-γ →
+
+       macrófago).
+
+
+1.2 Tres componentes de la innata
+
+    ● Barrera mecánica y química (piel, mucosas, pH, moco, péptidos antimicrobianos)
+
+       → excluir.
+
+    ● Barrera celular (macrófagos, neutrófilos, DC, mastocitos, NK, ILC) → detectar y
+
+       ejecutar.
+
+    ● Barrera inflamatoria/humoral (complemento, citocinas, quimiocinas, pentraxinas,
+
+       colectinas, ficolinas) → amplificar.
+
+
+1.3 La innata instruye a la adaptativa
+
+    ● La DC lleva al T: antígeno en el MHC + coestimulación (CD80/86) + citocinas que
+
+       orientan el programa efector.
+
+
+
+
+2
+2. RECONOCER EL PELIGRO: LOS PRR
+
+En sencillo: sensores que distinguen peligro según el patrón y el sitio.
+
+
+2.1 Detectar, activar, contener IMP
+
+    ● PAMP: estructuras microbianas conservadas (LPS, flagelina, lipopéptidos,
+
+       peptidoglucano, β-glucanos, ácidos nucleicos víricos).
+
+    ● DAMP: señales de daño propio (ATP extracelular, cristales). Los PRR están en
+
+       membrana, endosoma, citosol o secretados.
+
+
+2.2 PRR fagocíticos IMP
+
+    ● Directos: lectinas tipo C (receptor de manosa, Dectin-1 → β-glucanos), scavenger.
+
+       Por opsoninas: FcγR (IgG), CR1/CR3 (C3b).
+
+    ● Reconocer → engullir → fagosoma → fagolisosoma: ROS (oxidasa del fagocito), NO
+
+       (iNOS), proteasas, péptidos.
+
+    ● Captura ≠ señalización, pero cooperan.
+
+
+
+
+                                  La fagocitosis en cuatro pasos.
+
+
+
+
+3
+2.3 PRR señalizadores por compartimento IMP
+
+    ● Membrana: TLR1/2 y TLR2/6 (lipopéptidos), TLR4 (LPS), TLR5 (flagelina).
+
+    ● Endosoma: TLR3 (ARNdc), TLR7/8 (ARNmc), TLR9 (ADN CpG).
+
+    ● Citosol: NLR, RLR (RIG-I, MDA5), sensores de ADN (cGAS). TLR = LRR (ligando) + TIR
+
+       (señal).
+
+
+2.4 Señal → programa génico IMP
+
+    ● Adaptador MyD88 / TRIF → NF-κB / AP-1 → TNF, IL-1β, IL-6, CCL2, CXCL8, E-
+
+       selectina, CD80/86 (inflamación + coestimulación).
+
+    ● → IRF3 / IRF7 → IFN-α/β → JAK/STAT → ISG (estado antiviral).
+
+
+2.5 NLR e inflamasoma IMP
+
+    ● LRR (detectar) · NACHT (oligomerizar) · CARD/PYD/BIR (salida).
+
+    ● NOD1/NOD2 (peptidoglucano) → RIPK2 → NF-κB. NLRP3 (K⁺↓, ATP, cristales, ROS)
+
+       → ASC → caspasa-1. NLRC4 (flagelina). AIM2 (ADN).
+
+    ● Señal 1 (TLR → NF-κB → pro-IL-1β) + señal 2 → IL-1β, IL-18 + gasdermina D →
+
+       piroptosis.
+
+
+2.6 PRR solubles
+
+    ● Pentraxinas: PCR (fosfocolina → opsoniza, activa C1q), SAP. Colectinas: MBL (vía
+
+       de las lectinas), SP-A, SP-D. Ficolinas → MASP.
+
+
+2.7 Resumen: patrón, sensor, respuesta
+
+    ● RIG-I/MDA5 → MAVS → IRF3/7 → IFN-I · cGAS → cGAMP → STING → IRF3 → IFN-I ·
+
+       AIM2 y NLRP3 → inflamasoma.
+
+
+
+
+4
+3. VIRUS Y PATÓGENOS INTRACELULARES
+
+En sencillo: interferón para blindar vecinas; IL-12   ↔ IFN-γ para armar al macrófago.
+3.1 Interferones tipo I
+
+    ● IFN-α/β → IFNAR → genes antivirales en la célula y sus vecinas. Grandes
+
+       productoras: pDC.
+
+
+3.2 IL-12 e IFN-γ
+
+    ● Macrófago/DC → IL-12 → NK → IFN-γ → ↑ microbicida del macrófago. Frente a M.
+
+       tuberculosis y Leishmania.
+
+
+
+4. COMPLEMENTO Y ANAFILOTOXINAS
+
+En sencillo: marcar, inflamar y agujerear.
+
+
+4.1 Tres salidas
+
+    ● C3b → opsonización · C3a/C5a → inflamación · C5b-9 (MAC) → lisis.
+
+
+4.2 C3a y C5a IMP
+
+    ● ↑ acceso vascular · reclutan neutrófilos y monocitos · activan fagocitos (↑
+
+       CR1/CR3) y mastocitos (histamina, TNF).
+
+    ● GPCR. C5a (C5aR1/CD88) = la más potente (quimiotaxis). C3a (C3aR):
+
+       permeabilidad, músculo liso, mastocitos. C4a: débil.
+
+
+
+
+5
+5. LA INFLAMACIÓN AGUDA
+
+En sencillo: las centinelas cambian los vasos para que lleguen plasma y leucocitos.
+
+
+5.1 Centinelas y endotelio IMP
+
+    ● Macrófagos, DC, mastocitos → TNF, IL-1, IL-6, quimiocinas → vasodilatación →
+
+       adhesión → extravasación → coagulación.
+
+    ● Sirve para suministrar efectores, limitar la diseminación (fibrina) y recuperar la
+
+       homeostasis. Local = protectora; excesiva o generalizada = dañina.
+
+
+5.2 Mediadores y signos cardinales IMP
+
+    ● Vasodilatación (histamina, NO, prostaglandinas) → calor y rubor.
+
+    ● Activación endotelial (TNF-α, IL-1β → E-selectina, ICAM-1, VCAM-1) →
+
+       reclutamiento.
+
+    ● ↑ Permeabilidad (histamina, bradicinina, leucotrienos) → edema (tumor).
+
+    ● Procoagulación (factor tisular) → fibrina y microtrombos. Dolor: PGE₂ y bradicinina.
+
+
+
+
+                                     La inflamación aguda.
+
+
+
+
+6
+5.3 Reclutamiento
+
+    ● Quimiocinas = gradientes. IL-10 frena. Neutrófilo: rueda (selectinas) → adhesión
+
+       (integrinas–ICAM/VCAM) → extravasación.
+
+
+5.4 NETosis
+
+    ● ADN + histonas + proteínas de gránulos. Activar → descondensar (PAD4, MPO,
+
+       elastasa) → expulsar. Vía lítica lenta o no lítica rápida.
+
+
+5.5 Cascadas plasmáticas
+
+    ● Abrir: calicreína → bradicinina · Contener: factor tisular → trombina → fibrina ·
+
+       Resolver: plasminógeno → plasmina.
+
+
+5.6 Mediadores lipídicos IMP
+
+    ● Fosfolipasa A₂ → ácido araquidónico + lyso-PAF.
+
+    ● COX → TXA₂ (vasoconstricción, plaquetas) y prostaglandinas (vasodilatación,
+
+       permeabilidad, fiebre y dolor: PGE₂).
+
+    ● 5-LOX → LTB₄ (neutrófilos) y LTC₄/D₄/E₄ (bronquio, permeabilidad). Lyso-PAF →
+
+       PAF (plaquetas, leucocitos, permeabilidad).
+
+
+
+6. RESPUESTA SISTÉMICA
+
+En sencillo: las citocinas pasan a la sangre: fiebre, fase aguda y leucocitosis.
+
+
+6.1 Tres órganos diana IMP
+
+    ● TNF-α, IL-1β, IL-6 → cerebro (PGE₂ → fiebre) · hígado (fase aguda) · médula
+
+       (leucocitosis).
+
+
+
+
+7
+6.2 Fase aguda IMP
+
+    ● Sobre todo IL-6 → hepatocito → PCR, SAP, MBL, ficolinas, fibrinógeno, SAA →
+
+       opsonizan, activan complemento. ↑ Fibrinógeno → ↑ VSG.
+
+
+6.3 Exceso de TNF-α IMP
+
+    ● Corazón y vasos → hipotensión · endotelio → procoagulante, trombos · tejidos →
+
+       ↓ lipoproteína lipasa, resistencia a la insulina, caquexia.
+
+    ● Infección grave → desregulación → choque séptico (hipoperfusión, CID, fallo
+
+       multiorgánico).
+
+
+6.4 Resistencia a la insulina
+
+    ● Normal: receptor → IRS-1 → PI3K → Akt → GLUT4. Con TNF: JNK → IRS-1
+
+       fosforilado en serina → ↓ PI3K/Akt.
+
+
+
+7. INNATA FRENTE A ADAPTATIVA
+    ● Innata: minutos/horas, receptores conservados, sin memoria; fagocitos, DC, NK,
+
+       mastocitos, ILC; péptidos, complemento, citocinas.
+
+    ● Adaptativa: días, receptores muy diversos, memoria; T y B; anticuerpos y citocinas.
+
+    ● Detectar → responder → resolver: saber cuándo parar.
+
+
+
+
+8
+
