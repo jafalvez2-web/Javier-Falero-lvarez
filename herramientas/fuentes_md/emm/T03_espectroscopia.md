@@ -374,7 +374,7 @@ En el **UV lejano** los que absorben son los **enlaces peptídicos** (n→π* a 
 
 [[IMG img/emm03/d25.jpg 60%]]
 
-[[IMG img/emm03/f_cd_estructuras.jpg 100%]]
+[[IMG img/emm03/f_cd_estructuras.jpg 80%]]
 
 <p class="cap">Cada estructura con su espectro: una proteína toda α (mioglobina, PDB 1A6M) da la «W» con mínimos a 208 y 222 nm; una toda β (GFP, PDB 1EMA), un mínimo a 217 nm; una desordenada (dibujo de un conjunto de conformaciones), un pozo a 200 nm. Espectros esquemáticos.</p>
 

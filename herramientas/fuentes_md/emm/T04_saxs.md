@@ -185,7 +185,7 @@ La última línea de «Para pensar» es **«la calidad de las muestras es clave�
 
 El perfil de intensidad frente a q **depende de la forma y del tamaño** de la molécula. Moléculas con formas distintas dan curvas distintas:
 
-[[IMG img/emm04/d17.jpg 62%]]
+[[IMG img/emm04/d17.jpg 48%]]
 <p class="cap">Curvas calculadas para cuerpos de la misma masa con formas distintas. La esfera (negro) da oscilaciones muy marcadas; el elipsoide alargado (rojo) y el achatado (azul), oscilaciones más suaves; dos esferas juntas (verde), otro patrón; y un bastón largo (celeste), una caída casi recta sin oscilaciones.</p>
 
 Lo mismo con proteínas reales:

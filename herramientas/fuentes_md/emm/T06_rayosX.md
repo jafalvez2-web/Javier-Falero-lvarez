@@ -90,7 +90,7 @@ Dentro del cristal se pueden trazar **familias de planos paralelos** que pasan p
 
 **William L. Bragg** (1913) vio que la difracción se puede entender como si los rayos X **se reflejaran** en esos planos. El rayo que rebota en el segundo plano recorre un camino extra de **2·d·sen θ**. Si ese camino extra es un número **entero** de longitudes de onda, las dos ondas salen **en fase y se suman**; si no, se **anulan**:
 
-<div class="tex"><b>n · λ = 2 · d · sen θ</b>   (ley de Bragg)</div>
+<div class="fml"><b>n · λ = 2 · d · sen θ</b>   (ley de Bragg)</div>
 
 donde **n** es un número entero, **λ** la longitud de onda, **d** la distancia entre planos y **θ** el ángulo de incidencia.
 
@@ -136,7 +136,7 @@ La muestra (un cristal de 0,1 mm, congelado a 100 K con un crioprotector) se col
 
 **Todos los átomos** de la celdilla contribuyen a **todas** las reflexiones. Lo que aporta un átomo es su **factor de dispersión atómica (f)**, que crece con su **número de electrones** (un S dispersa mucho más que un H). La suma de todas las aportaciones para una reflexión hkl es el **factor de estructura F(hkl)**:
 
-<div class="tex"><b>F(hkl) = f<sub>A</sub> + f<sub>B</sub> + f<sub>C</sub> + … = |F(hkl)| · e<sup>iφ(hkl)</sup></b></div>
+<div class="fml"><b>F(hkl) = f<sub>A</sub> + f<sub>B</sub> + f<sub>C</sub> + … = |F(hkl)| · e<sup>iφ(hkl)</sup></b></div>
 
 Es un **número complejo**: tiene un **módulo |F|** (el tamaño de la onda) y una **fase φ** (cuándo empieza la onda).
 
@@ -144,7 +144,7 @@ Es un **número complejo**: tiene un **módulo |F|** (el tamaño de la onda) y u
 
 Si se conocieran todos los F, la **densidad electrónica** en cada punto (x, y, z) de la celdilla saldría de una **transformada de Fourier**: una suma de ondas, una por reflexión, cada una con su amplitud |F| y su fase φ.
 
-<div class="tex"><b>ρ(x, y, z) = (1/V) · Σ<sub>hkl</sub> |F(hkl)| · e<sup>−2πi(hx + ky + lz) + iφ(hkl)</sup></b></div>
+<div class="fml"><b>ρ(x, y, z) = (1/V) · Σ<sub>hkl</sub> |F(hkl)| · e<sup>−2πi(hx + ky + lz) + iφ(hkl)</sup></b></div>
 
 ## 4.3 El problema de la fase
 
@@ -218,7 +218,7 @@ Todo paper de cristalografía trae una **tabla de estadísticas**: arriba, la **
 
 Cada reflexión se mide **varias veces** (simetría del cristal y vueltas del giro: es la **redundancia** o **multiplicidad**). **R<sub>merge</sub>** (o R<sub>sym</sub>) mide **cuánto se parecen** esas medidas repetidas entre sí:
 
-<div class="tex"><b>R<sub>merge</sub> = Σ<sub>hkl</sub> Σ<sub>i</sub> |I<sub>i</sub>(hkl) − Ī(hkl)| / Σ<sub>hkl</sub> Σ<sub>i</sub> I<sub>i</sub>(hkl)</b></div>
+<div class="fml"><b>R<sub>merge</sub> = Σ<sub>hkl</sub> Σ<sub>i</sub> |I<sub>i</sub>(hkl) − Ī(hkl)| / Σ<sub>hkl</sub> Σ<sub>i</sub> I<sub>i</sub>(hkl)</b></div>
 
 Valores correctos: **< 0,05** a baja resolución, **< 0,1** de media; en la capa de alta resolución es normal que sea mucho mayor (⚠️ la diapositiva pone «< 0,55»; seguramente sea una errata y quiera decir algo como 0,35–0,5). R<sub>merge</sub> sube con la redundancia aunque los datos sean mejores. Por eso se usa también **R<sub>meas</sub>** (o R<sub>p.i.m.</sub>), que **corrige por la redundancia N**.
 
@@ -238,7 +238,7 @@ Valores correctos: **< 0,05** a baja resolución, **< 0,1** de media; en la capa
 
 El **factor R** mide **cuánto se parecen los datos medidos a lo que predice el modelo**:
 
-<div class="tex"><b>R<sub>work</sub> = Σ ||F<sub>obs</sub>| − |F<sub>calc</sub>|| / Σ |F<sub>obs</sub>|</b></div>
+<div class="fml"><b>R<sub>work</sub> = Σ ||F<sub>obs</sub>| − |F<sub>calc</sub>|| / Σ |F<sub>obs</sub>|</b></div>
 
 - Un modelo perfecto daría **R = 0**; átomos puestos **al azar**, ~0,6.
 - Se empieza a refinar con **R < 0,4**; **R > 0,55** indica un **error grave** (por ejemplo, una celdilla mal asignada); al terminar, **R < 0,2**.
@@ -272,7 +272,7 @@ Cada átomo del modelo lleva, además de sus coordenadas, un **factor B** (o **f
 
 Si se debiera solo a la vibración térmica, el B se relaciona con el **desplazamiento cuadrático medio** del átomo ⟨u²⟩:
 
-<div class="tex"><b>B = (8/3)·π²·⟨u²⟩ ≈ 26,3·⟨u²⟩</b></div>
+<div class="fml"><b>B = (8/3)·π²·⟨u²⟩ ≈ 26,3·⟨u²⟩</b></div>
 
 ⚠️ Esa fórmula de la diapositiva es la de un desplazamiento en 3D; en muchos libros aparece B = 8π²⟨u²⟩, con u medido en una sola dirección. Lo importante: **B alto = el átomo se mueve más o está peor definido**. Valores normales: **cadena principal 5–35 Å²**, **cadenas laterales 5–60 Å²**.
 

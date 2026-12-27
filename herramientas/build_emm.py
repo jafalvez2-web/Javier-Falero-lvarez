@@ -46,7 +46,7 @@ li {{ margin: 2pt 0; }}
 table.imgs {{ border: none; }} table.imgs td {{ border: none; width: 33%; text-align: center; padding: 2pt; }}
 table.imgs img {{ width: 100%; }} table.imgs .lbl {{ font-weight: bold; color: {BR}; font-size: 9.5pt; }}
 p.lead {{ break-after: avoid; page-break-after: avoid; }}
-li, .examen, .tex, .keep, tr {{ break-inside: avoid; page-break-inside: avoid; }}
+li, .examen, .tex, .fml, .keep, tr {{ break-inside: avoid; page-break-inside: avoid; }}
 p {{ orphans: 3; widows: 3; }}
 p:not(.long) {{ break-inside: avoid; page-break-inside: avoid; }}
 .toc {{ margin: 4pt 0 0; font-size: 10.5pt; line-height: 1.55; }}
@@ -61,6 +61,7 @@ p:not(.long) {{ break-inside: avoid; page-break-inside: avoid; }}
 .nx {{ color: #8a8a8a; font-family: 'Open Sans', Arial, sans-serif; font-size: 7.4pt; font-weight: 600; font-style: italic; text-transform: none; white-space: nowrap; vertical-align: middle; margin-left: 4pt; }}
 .leer {{ margin: 6pt 0; }}
 .leer::before {{ content: none; }}
+.fml {{ margin: 8pt auto; padding: 4pt 10pt; background: #f4ede3; border-radius: 3pt; width: fit-content; max-width: 100%; font-size: 10pt; }}
 .tex {{ margin: 8pt auto; padding: 4pt 10pt; background: #f4ede3; border-radius: 3pt; width: fit-content; max-width: 100%; }}
 """
 
@@ -136,7 +137,7 @@ def _html(src, base, scales, moves=(), pages=None):
 def _keep(h):
     """La frase que presenta algo (acaba en «:») va en el mismo bloque que la lista, tabla o figura que presenta,
     y los títulos que tiene justo encima entran también: nunca se queda «…como estas:» al pie de una página."""
-    nxt = r'(?:<(?P<tg>ul|ol|table)\b(?:(?!<(?P=tg)\b).)*?</(?P=tg)>|<div class="fig">(?:(?!<div class="fig">).)*?</div>(?=\s*(?:\n|$))|<p>(?:(?!</p>).)*</p>)'
+    nxt = r'(?:<(?P<tg>ul|ol|table)\b(?:(?!<(?P=tg)\b).)*?</(?P=tg)>|<div class="fig">(?:(?!<div class="fig">).)*?</div>(?=\s*(?:\n|$))|<div class="fml">(?:(?!</div>).)*</div>|<p>(?:(?!</p>).)*</p>)'
     pat = re.compile(r'((?:<h[1-6][^>]*>(?:(?!</h[1-6]>).)*</h[1-6]>\s*)*)(<p>(?:(?!</p>|<p[ >]).)*?:\s*(?:</strong>|</em>|</b>)?\s*</p>)\s*(' + nxt + ')', re.S)
     def rep(m):
         blk = m.group(3)

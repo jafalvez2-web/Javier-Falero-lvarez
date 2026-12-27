@@ -717,7 +717,7 @@ Un grupo de investigadores quiere identificar el mayor número posible de prote�
 [[IMG img/emm02/t2_nadler_f2.jpg 84% fija]]
 <p class="cap">Figura 2 del ejercicio. Redibujo de la figura 2 de Nadler <i>et al.</i> 2017. En el original, (b) son tres logos de secuencia; aquí solo se dibuja la última posición. ⚠️ Los porcentajes de K y R están estimados a ojo por la altura de las letras.</p>
 
-[[IMG img/emm02/t2_nadler_f3.jpg 100% fija]]
+[[IMG img/emm02/t2_nadler_f3.jpg 86% fija]]
 <p class="cap">Figura 3 del ejercicio. Redibujo de la figura 3 de Nadler <i>et al.</i> 2017: (a) índice alifático; (b) GRAVY; (c) punto isoeléctrico; (d) carga neta a pH 1; (e) carga del ion en ESI de los péptidos con una Arg, Lys o His de más; (f) número de aminoácidos básicos; (g) masa del péptido; (h) identificación de los péptidos con His.</p>
 
 <div class="enun" markdown="1">
