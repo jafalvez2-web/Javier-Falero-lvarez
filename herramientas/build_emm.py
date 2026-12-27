@@ -37,7 +37,7 @@ blockquote {{ margin: 6pt 0 10pt; padding: 0; }}
 .fig {{ text-align: center; margin: 8pt 0; page-break-inside: avoid; }}
 .fig img {{ max-width: 100%; }}
 .enun {{ margin: 10pt 0 8pt; border-left: 3pt solid #2e5c9a; padding: 1pt 0 1pt 11pt; }}
-.enun:not(.c)::before {{ content: 'ENUNCIADO'; display: block; font-size: 7.4pt; font-weight: 700; color: #2e5c9a; letter-spacing: 0.8pt; margin-bottom: 1pt; }}
+.enun .enlab {{ display: inline-block; font-size: 7.4pt; font-weight: 700; color: #2e5c9a; letter-spacing: 0.8pt; margin-bottom: 1pt; }}
 p.resol {{ font-size: 7.4pt; font-weight: 700; color: #2b8a3e; letter-spacing: 0.8pt; border-top: 0.8pt solid #2b8a3e; padding-top: 3pt; margin: 14pt 0 4pt; break-after: avoid; page-break-after: avoid; }}
 .newpage {{ page-break-before: always; }}
 ul, ol {{ margin: 4pt 0; padding-left: 20pt; }}
@@ -50,6 +50,7 @@ table.imgs img {{ width: 100%; }} table.imgs .lbl {{ font-weight: bold; color: {
 p.lead {{ break-after: avoid; page-break-after: avoid; }}
 li, .examen, .tex, .fml, .keep, tr {{ break-inside: avoid; page-break-inside: avoid; }}
 p {{ orphans: 3; widows: 3; }}
+.enun > :first-child {{ break-before: avoid; }}
 p:not(.long) {{ break-inside: avoid; page-break-inside: avoid; }}
 .toc {{ margin: 4pt 0 0; font-size: 10.5pt; line-height: 1.55; }}
 .toc .tt {{ font-family: 'Economica', sans-serif; font-weight: 700; font-size: 20pt; color: {BR}; margin-bottom: 8pt; }}
@@ -134,6 +135,9 @@ def _html(src, base, scales, moves=(), pages=None):
     h = re.sub(r'<link rel="stylesheet" href="https://fonts.googleapis.com[^>]*>', '<link rel="stylesheet" href="fonts/fonts.css">', h)
     h = _figblocks(h)
     h = _keep(h)
+    # la etiqueta ENUNCIADO va dentro del primer párrafo: así nunca se queda sola (con el título) al pie de página
+    h = re.sub(r'(<div class="enun">\s*(?:<div class="keep">\s*)?(?:<h[1-6][^>]*>.*?</h[1-6]>\s*)?<p(?: class="lead")?>)', r'\1<span class="enlab">ENUNCIADO</span><br>', h)
+    h = re.sub(r'(<div class="enun">)(?!\s*(?:<div class="keep">\s*)?(?:<h[1-6][^>]*>.*?</h[1-6]>\s*)?<p(?: class="lead")?><span class="enlab">)', r'\1<span class="enlab">ENUNCIADO</span>', h)
     # un título de ejercicio (h4-h6) justo antes de una figura va dentro del bloque: no se queda solo al final de la página
     h = re.sub(r'(<h([456])[^>]*>(?:(?!<h\d|<p|<div|</h).)*</h\2>)\s*<div class="fig">', lambda m: '<div class="fig">' + m.group(1).replace('<h' + m.group(2), '<h' + m.group(2) + ' style="text-align:left"', 1), h, flags=re.S)
     # figuras demasiado grandes para el hueco: se pasan detrás del párrafo siguiente (el texto rellena la página)

@@ -37,7 +37,7 @@ s_beads: { w: 700, h: 640, build: function (T, S, H) {
   window.__ring = [b[0] + 0.15, b[1] + 0.2, b[2] + b[3]];
   return { cam: [0, 0, 11.5], target: [0, 0, 0], fov: 42, labels: [] };
 } },
-s_zoom: { w: 1000, h: 760, font: 24, build: function (T, S, H) {
+s_zoom: { w: 1400, h: 1000, font: 33, build: function (T, S, H) {
   const r = H.rnd;
   // red de fibras (agarosa/dextrano) por debajo de la superficie y = 0
   for (let i = 0; i < 120; i++) { const p0 = [-4.2 + r() * 8.4, -3.6 + r() * 3.5, -2.2 + r() * 4.4]; const pts = [p0];
@@ -50,10 +50,10 @@ s_zoom: { w: 1000, h: 760, font: 24, build: function (T, S, H) {
   // proteínas pequeñas: dentro de la red
   for (const p of [[-2.6, -0.9, 0.8], [-1.2, -2.0, 1.0], [1.9, -1.4, 0.9], [3.0, -0.6, 1.2], [-0.3, -0.7, 1.3]]) H.blob(p, 0.28, '#13b886', { bump: 0.2, seed: p[0], emissive: '#0a6', emissiveIntensity: 0.25 });
   H.tube([[-3.6, 1.6, 1.0], [-2.9, 0.3, 0.9], [-2.6, -0.9, 0.8], [-1.6, -1.4, 1.0], [-1.2, -2.0, 1.0]], 0.025, '#22a37b');
-  return { cam: [0, 4.0, 11.2], target: [0, -0.4, 0], fov: 44, light: [3, 10, 8], labels: [
-    { at: [-3.4, -1.6, 1.5], t: 'dentro de una bolita: una <b>red de fibras</b> (agarosa o dextrano), como una esponja. Los <b>poros</b> son los huecos entre fibras', dx: 120, dy: 150, w: 520 },
-    { at: [0.6, 2.1, 0.6], t: 'proteína <b>grande</b>: más grande que los huecos → <b>rebota</b> y sigue con el tampón por fuera de las bolitas', dx: 330, dy: 60, w: 300, c: '#c01818' },
-    { at: [-1.2, -2.0, 1.0], t: 'proteína <b>pequeña</b>: se mete por los huecos y pasa un rato dentro → se <b>retrasa</b>', dx: -190, dy: -265, w: 290, c: '#0f7a5b' },
+  return { cam: [0, 4.6, 12.9], target: [0, -0.4, 0], fov: 44, light: [3, 10, 8], labels: [
+    { at: [-3.4, -1.6, 1.5], t: 'dentro de una bolita: una <b>red de fibras</b> (agarosa o dextrano), como una esponja. Los <b>poros</b> son los huecos entre fibras', dx: 150, dy: 300, w: 560 },
+    { at: [0.6, 2.1, 0.6], t: 'proteína <b>grande</b>: más grande que los huecos → <b>rebota</b> y sigue con el tampón por fuera de las bolitas', dx: 368, dy: -205, w: 520, c: '#c01818' },
+    { at: [-1.2, -2.0, 1.0], t: 'proteína <b>pequeña</b>: se mete por los huecos y pasa un rato dentro → se <b>retrasa</b>', dx: -406, dy: -460, w: 350, c: '#0f7a5b' },
   ] };
 } },
 };

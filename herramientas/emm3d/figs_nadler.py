@@ -53,9 +53,9 @@ esi = [1.10, 0.53, 1.27, 1.17, 0.97, 1.0, 0.60, 1.12, 1.28, 1.0, 0.60, 0.97, 0.9
 mal = [1.05, 0.60, 1.08, 1.20, 1.10, 1.0, 0.95, 1.02, 0.83, 0.90, 0.30, 1.0, 0.87, 1.17, 1.60, 0.78, 0.93, 1.08, 0.62, 1.38]
 x = np.arange(20); a.plot(x, esi, '-o', color=EO, lw=2, ms=5, label='ESI'); a.plot(x, mal, '-o', color=MO, lw=2, ms=5, label='MALDI')
 a.axhline(1, color='k', ls=':', lw=1); a.set_yscale('log'); a.set_yticks([0.25, 0.5, 1, 2, 4]); a.set_yticklabels(['0,25', '0,5', '1', '2', '4']); a.set_ylim(0.25, 4)
-a.set_xticks(x); a.set_xticklabels(aa); a.set_ylabel('nivel de identificación\nrelativo a la base de datos'); a.legend(loc='upper left', bbox_to_anchor=(0.0, 0.9), frameon=False, ncol=2); nominor(a)
-for k in [2, 4, 6, 8, 10, 13, 14, 19]: a.text(k, 2.6, '*', ha='center', fontsize=14)
-a.text(0.2, 3.1, '> 1: se identifica más de lo que tocaría · < 1: menos', fontsize=10, color='#555'); clean(a); lab(a, 'a')
+a.set_xticks(x); a.set_xticklabels(aa); a.set_ylabel('nivel de identificación\nrelativo a la base de datos'); a.legend(loc='upper left', bbox_to_anchor=(0.0, 0.84), frameon=False, ncol=2); nominor(a)
+for k in [2, 4, 6, 8, 10, 13, 14, 19]: a.text(k, 3.1, '*', ha='center', fontsize=14)
+a.set_title('> 1: se identifica más de lo que tocaría · < 1: menos', fontsize=10, color='#555', loc='left'); clean(a); lab(a, 'a')
 # b: solo la última posición del péptido (extremo C), que es lo que cambia
 for i, (t, r, k) in enumerate([('solo ESI', 30, 70), ('MALDI y ESI', 65, 35), ('solo MALDI', 90, 10)]):
     ax = fig.add_axes([0.1 + i * 0.3, 0.05, 0.2, 0.36]); ax.set_xlim(0, 1); ax.set_ylim(0, 100); ax.axis('off')
@@ -78,7 +78,7 @@ B.set_xlabel('GRAVY (hidropatía media)'); B.set_ylabel('frecuencia (%)'); clean
 E = axs[0, 2]; z = np.array([2, 3, 4]); W = 0.2
 for j, (nm, col, v) in enumerate([('+1 His', '#f4e04d', [19, 78, 3]), ('+1 Lys', MO, [19, 78, 2.5]), ('+1 Arg', EO, [20, 78, 3]), ('todos los péptidos', GR, [67, 30, 3])]):
     E.bar(z - 0.3 + j * W, v, W, color=col, ec='k', lw=0.6, label=nm)
-E.set_xticks([1, 2, 3, 4, 5]); E.set_xlim(0.5, 5.5); E.set_ylim(0, 100); E.set_xlabel('carga del ion (z)'); E.set_ylabel('frecuencia (%)'); E.legend(fontsize=9, frameon=False, loc='upper left', bbox_to_anchor=(0.62, 1.0)); clean(E); lab(E, 'e')
+E.set_xticks([1, 2, 3, 4, 5]); E.set_xlim(0.5, 5.5); E.set_ylim(0, 128); E.set_yticks(range(0, 101, 20)); E.set_xlabel('carga del ion (z)'); E.set_ylabel('frecuencia (%)'); E.legend(fontsize=9, frameon=False, loc='upper left'); clean(E); lab(E, 'e')
 F = axs[0, 3]; n = [1, 2, 3, 4, 5]
 F.plot(n, [54, 31, 10, 2, 0.5], '-o', color=GR, ms=4, lw=2, label='base de datos'); three(F, n, [39, 43, 15, 2, 0.5], [68, 25, 5, 1, 0], [63, 29, 5, 1, 0])
 F.set_xticks(n); F.set_ylim(0, 80); F.set_xlabel('nº de aminoácidos básicos'); F.set_ylabel('frecuencia (%)'); F.legend(fontsize=9, frameon=False); clean(F); lab(F, 'f')
@@ -92,7 +92,7 @@ lm = np.arange(8.85, 12.9, 0.25); G = axs[1, 2]
 pad = lambda v: v + [0] * (len(lm) - len(v))
 three(G, lm, pad([0, 0, 0.5, 9, 16, 21, 17.5, 17.5, 10.5, 6, 1.5, 0.5]), pad([0, 0, 0, 3, 13.5, 19, 20.5, 15.5, 10.5, 8, 5.5, 2.5, 1, 0.3]), pad([0, 0, 0, 1.5, 10, 19, 23.5, 21, 14.5, 8, 3, 1, 0.3]))
 G.set_xlabel('log₂ (masa del péptido)'); G.set_ylabel('frecuencia (%)'); G.set_ylim(0, 25); clean(G); lab(G, 'g')
-G.text(9.0, 22.5, '2¹⁰ ≈ 1000 Da', fontsize=9.5, color='#555')
+G.text(11.4, 22.5, '2¹⁰ ≈ 1000 Da', fontsize=9.5, color='#555')
 Hh = axs[1, 3]; Hh.errorbar([0], [0.6], yerr=[[0.03], [0.03]], fmt='_', color='#4aa3df', ms=40, capsize=10, lw=2)
 Hh.errorbar([1], [0.95], yerr=[[0.2], [0.25]], fmt='_', color=MO, ms=40, capsize=10, lw=2); Hh.axhline(1, color='k', ls=':', lw=1)
 Hh.set_yscale('log'); nominor(Hh); Hh.set_ylim(0.5, 2); Hh.set_yticks([0.5, 1, 2]); Hh.set_yticklabels(['0,5', '1', '2']); Hh.set_xlim(-0.6, 1.6); Hh.set_xticks([0, 1]); Hh.set_xticklabels(['ESI', 'MALDI'])

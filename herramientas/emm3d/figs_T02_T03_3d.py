@@ -34,6 +34,8 @@ def img(name):
 def f_tres_preguntas():
     fig, axs = plt.subplots(1, 3, figsize=(14, 5.2), gridspec_kw={'width_ratios': [1, 1.1, 1.3]})
     cyt = Image.open(os.path.join(RD, 'r2_y48.png')).convert('RGB')
+    from PIL import ImageChops
+    cyt = cyt.crop(ImageChops.difference(cyt, Image.new('RGB', cyt.size, 'white')).getbbox())
     axs[0].imshow(cyt); axs[0].set_title('① ¿Es exactamente mi proteína?\nIDENTIDAD (mutante, modificaciones)\n→ espectrometría de masas', fontsize=11.5)
     axs[1].imshow(img('r2_hb')); axs[1].set_title('② ¿Va sola o en grupos de n?\nOLIGOMERIZACIÓN (aquí, un tetrámero)\n→ SEC + SDS-PAGE, SEC-MALS', fontsize=11.5)
     # agregado: muchas copias del monómero, giradas y amontonadas sin orden
@@ -50,7 +52,7 @@ def f_tres_preguntas():
             canvas.alpha_composite(m, (max(int(cx + r * np.cos(t) - m.width / 2), 0), max(int(cy + r * np.sin(t) - m.height / 2), 0)))
     axs[2].imshow(canvas.convert('RGB')); axs[2].set_title('③ ¿Se pega en grumos sin orden?\nAGREGACIÓN (tamaños distintos, sin función)\n→ UV-Vis, DLS, SEC-MALS', fontsize=11.5)
     for a in axs:
-        a.axis('off')
+        a.axis('off'); a.set_anchor('N')
     save(fig, 'f_tres_preguntas')
 
 

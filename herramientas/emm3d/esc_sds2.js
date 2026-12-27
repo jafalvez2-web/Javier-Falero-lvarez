@@ -1,6 +1,6 @@
 // SDS-PAGE realista: (1) el gel tal como se ve; (2) qué le hace el SDS a la proteína; (3) dentro del gel
 module.exports = {
-d_gel: { w: 760, h: 820, font: 19, build: function (T, S, H) {
+d_gel: { w: 1150, h: 1000, font: 29, build: function (T, S, H) {
   const gw = 5.0, gh = 6.0;
   H.box([0, 0, 0.16], [gw + 0.6, gh + 0.8, 0.06], '#fff', { material: H.glass('#eaf4ff', 0.22) });
   H.box([0, -0.1, 0.0], [gw + 0.6, gh + 0.6, 0.06], '#fff', { material: H.glass('#eaf4ff', 0.3) });
@@ -17,12 +17,12 @@ d_gel: { w: 760, h: 820, font: 19, build: function (T, S, H) {
   H.box([0, gh / 2 + 0.55, 0.1], [gw + 0.8, 0.22, 0.4], '#222'); H.txt('−', [gw / 2 + 0.65, gh / 2 + 0.55, 0.3], 0.6, '#1f3fd1');
   H.box([0, -gh / 2 - 0.5, 0.1], [gw + 0.8, 0.22, 0.4], '#c81e1e'); H.txt('+', [gw / 2 + 0.65, -gh / 2 - 0.5, 0.3], 0.6, '#c81e1e');
   H.arrow([gw / 2 + 0.8, 1.6, 0.1], [gw / 2 + 0.8, -1.6, 0.1], 0.04, '#c81e1e');
-  return { cam: [1.2, 0.4, 12.0], target: [0.2, -0.2, 0], fov: 40, labels: [
-    { at: [xL(2), gh / 2 - 0.5, 0.15], t: '<b>pocillos</b>: aquí se carga cada muestra', dx: 80, dy: -95, w: 200 },
-    { at: [-gw / 2 - 0.55, 2.5, 0.2], t: '<b>marcador</b> (kDa): proteínas de masa conocida', dx: -10, dy: -140, w: 200 },
-    { at: [xL(3) + 0.3, -0.55, 0.15], t: '<b>banda</b> (azul de Coomassie): cada una es un tipo de cadena', dx: 200, dy: 30, w: 210 },
-    { at: [gw / 2 + 0.8, 0, 0.1], t: 'las proteínas bajan hacia el <b>+</b>', dx: 110, dy: -70, w: 150 },
-    { at: [0.4, -2.9, 0.2], t: 'gel entre dos <b>cristales</b>', dx: 0, dy: 70, w: 190 },
+  return { cam: [1.2, 0.4, 14.6], target: [0.2, -0.2, 0], fov: 40, labels: [
+    { at: [xL(2), gh / 2 - 0.5, 0.15], t: '<b>pocillos</b>: aquí se carga cada muestra', dx: 43, dy: -188, w: 200 },
+    { at: [-gw / 2 - 0.55, 2.5, 0.2], t: '<b>marcador</b> (kDa): proteínas de masa conocida', dx: -150, dy: -60, w: 240 },
+    { at: [xL(3) + 0.3, -0.55, 0.15], t: '<b>banda</b> (azul de Coomassie): cada una es un tipo de cadena', dx: 420, dy: 200, w: 250 },
+    { at: [gw / 2 + 0.8, 0, 0.1], t: 'las proteínas bajan hacia el <b>+</b>', dx: 140, dy: -182, w: 220 },
+    { at: [0.4, -2.9, 0.2], t: 'gel entre dos <b>cristales</b>', dx: 0, dy: 140, w: 300 },
   ] };
 } },
 d_sds: { w: 1000, h: 520, font: 21, build: function (T, S, H) {
@@ -45,7 +45,7 @@ d_sds: { w: 1000, h: 520, font: 21, build: function (T, S, H) {
     { at: [0.6, -0.35, 0], t: '≈ 1 SDS por cada 2 aminoácidos → <b>carga negativa proporcional a la longitud</b>', dx: 30, dy: 110, w: 380 },
   ] };
 } },
-d_mesh: { w: 1000, h: 720, font: 23, build: function (T, S, H) {
+d_mesh: { w: 1400, h: 1000, font: 29, build: function (T, S, H) {
   const r = H.rnd;
   // malla de poliacrilamida: cadenas largas casi rectas + puentes (bisacrilamida)
   const chains = [];
@@ -58,10 +58,10 @@ d_mesh: { w: 1000, h: 720, font: 23, build: function (T, S, H) {
   rod([[-3.6, 2.1, 0.8], [-2.6, 1.8, 0.9], [-1.7, 2.2, 1.0], [-0.8, 1.7, 0.9], [0.1, 2.0, 1.0]], '#e8202a');
   rod([[1.6, -1.6, 1.0], [2.2, -1.8, 1.1]], '#e8202a');
   H.arrow([2.6, -1.9, 1.1], [3.6, -2.3, 1.1], 0.04, '#c81e1e');
-  return { cam: [0, 0.6, 10.5], target: [0, 0, 0], fov: 46, labels: [
-    { at: [-4.2, -2.4, 0], t: '<b>malla de poliacrilamida</b>: cadenas largas unidas por puentes. Más % de acrilamida → huecos más pequeños', dx: 120, dy: 95, w: 520 },
-    { at: [-1.7, 2.3, 1.0], t: 'cadena <b>larga</b> (proteína grande): se enreda → <b>avanza poco</b>', dx: 120, dy: -110, w: 330, c: '#c01818' },
-    { at: [1.9, -1.7, 1.0], t: 'cadena <b>corta</b>: se cuela por los huecos → <b>llega lejos</b>', dx: 200, dy: 40, w: 280, c: '#c01818' },
+  return { cam: [0, 0.6, 14.6], target: [0, 0, 0], fov: 46, labels: [
+    { at: [-4.2, -2.4, 0], t: '<b>malla de poliacrilamida</b>: cadenas largas unidas por puentes. Más % de acrilamida → huecos más pequeños', dx: 137, dy: 165, w: 560 },
+    { at: [-1.7, 2.3, 1.0], t: 'cadena <b>larga</b> (proteína grande): se enreda → <b>avanza poco</b>', dx: 60, dy: -180, w: 380, c: '#c01818' },
+    { at: [1.9, -1.7, 1.0], t: 'cadena <b>corta</b>: se cuela por los huecos → <b>llega lejos</b>', dx: 416, dy: 0, w: 220, c: '#c01818' },
   ] };
 } },
 };

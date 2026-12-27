@@ -64,8 +64,8 @@ for ax, t, mode in [(axs[0], 'MALDI (ion 1+): MS/MS del péptido con Met oxidada
         ax.vlines(MH - 64, 0, 1, color='k', lw=2); ax.text(MH - 64, 1.03, 'precursor − 64 Da\n(pierde CH₃SOH)', ha='center', fontsize=9)
         ax.vlines(MH, 0, .05, color=GR); ax.text(MH + 15, .1, 'precursor', fontsize=8, color=GR)
     else:
-        ax.text(260, .9, 'serie completa de\nfragmentos b (azul) e y (rojo)\n→ se lee la secuencia', fontsize=9)
-    ax.set_xlim(200, 1600); ax.set_ylim(0, 1.25); ax.set_xlabel('m/z (fragmentos 1+)'); ax.set_ylabel('intensidad relativa'); ax.set_title(t, fontsize=10); sty(ax)
+        t = t + '\nserie completa de fragmentos b (azul) e y (rojo) → se lee la secuencia'
+    ax.set_xlim(200, 1600); ax.set_ylim(0, 1.15); ax.set_xlabel('m/z (fragmentos 1+)'); ax.set_ylabel('intensidad relativa'); ax.set_title(t, fontsize=10); sty(ax)
 fig.tight_layout(); save(fig, 't2_metox')
 
 # Howlett, Minton y Rivas 2006 Curr Opin Chem Biol 10:430 (figs. 1, 2 y 3; redibujo cualitativo)
@@ -77,7 +77,7 @@ for k, t in enumerate(np.linspace(0, 1, 9)):
     cc = plat * .5 * (1 + erfv((r - rb) / (.025 + .03 * t)))
     cc[r > 7.17] = 1.6
     ax.plot(r, cc, color=plt.cm.Blues(.35 + .07 * k))
-ax.annotate('', (7.0, .5), (6.35, .5), arrowprops=dict(arrowstyle='->', lw=1.2)); ax.text(6.45, .56, 'la frontera avanza con el tiempo', fontsize=9)
+ax.annotate('', (7.0, 1.38), (6.35, 1.38), arrowprops=dict(arrowstyle='->', lw=1.2)); ax.text(6.45, 1.44, 'la frontera avanza con el tiempo', fontsize=9)
 ax.text(6.22, 1.08, 'meseta: baja poco a poco\n(dilución radial)', fontsize=8.5, color=GR)
 ax.set_ylim(0, 1.75); ax.set_xlabel('radio (cm)'); ax.set_ylabel('c / c₀'); ax.set_title('(a) Velocidad de sedimentación (50 000 rpm)\ntransporte neto · depende de masa y forma', fontsize=10); sty(ax)
 ax = axs[0, 1]; r = np.linspace(6.90, 7.20, 300)

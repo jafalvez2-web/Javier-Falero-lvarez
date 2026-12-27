@@ -127,7 +127,7 @@ pts = [(278, 162), (283, 157), (289, 161), (295, 151), (305, 140), (312, 129), (
 xs, ys = zip(*pts); T = np.linspace(278, 368, 400); F = np.interp(T, xs, ys)
 ax.plot(T, gaussian_filter1d(F, 5), color='k', lw=2)
 ax.plot([270, 380], [194.91, 43.84], ':', color=RED, lw=1.5)
-ax.text(271, 190, 'Y$_F$: 194,91', fontsize=9); ax.text(352, 47, 'Y$_{UF}$: 43,84', fontsize=9)
+ax.text(286, 184, 'Y$_F$: 194,91', fontsize=9); ax.text(338, 44, 'Y$_{UF}$: 43,84', fontsize=9)
 ax.annotate('T$_m$ = 347,1', (320, 121), (310, 160), fontsize=11, color=RED, ha='center', arrowprops=dict(arrowstyle='->', color=RED, lw=1.5))
 ax.set_xlim(270, 380); ax.set_ylim(40, 200); ax.set_xlabel('Temperatura (K)'); ax.set_ylabel('Intensidad (u.a.)'); clean(ax)
 ax.text(272, 202, 'A', fontsize=12, fontweight='bold')
