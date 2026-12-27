@@ -37,6 +37,40 @@ TITULOS = {
 }
 
 
+# Dibujo 3D de cada pregunta resuelta que no lo tenía (fuentes/fig_*).
+_D = "inmunologia/herramientas/fuentes/"
+DIBUJOS = {
+    ("T1-15", "1.2"): "fig_T18/01_lineas", ("T1-15", "1.3"): "fig_T16/01_vision_general",
+    ("T1-15", "2.1"): "fig_DES/pdc", ("T1-15", "2.2"): "fig_DES/mieloide", ("T1-15", "2.3"): "fig_DES/linfocitos",
+    ("T1-15", "3.1"): "fig_DES/timo", ("T1-15", "3.2"): "fig_DES/bazo", ("T1-15", "3.3"): "fig_DES/ganglio",
+    ("T1-15", "3.4"): "fig_DES/medula",
+    ("T1-15", "4.1"): "fig_DES/macrofagos", ("T1-15", "4.3"): "fig_T18/03_prr", ("T1-15", "4.4"): "fig_T18/02_fagocitosis",
+    ("T1-15", "5.1"): "fig_DES/ilc", ("T1-15", "5.3"): "fig_T20/09_nk_paradoja", ("T1-15", "5.4"): "fig_DES/nk_subpob",
+    ("T06", "1.1"): "fig_DES/bcr", ("T06", "1.2"): "fig_DES/hapteno", ("T06", "1.3"): "fig_DES/avidez",
+    ("T06", "1.4"): "fig_DES/isotipos",
+    ("T1-15", "6.1"): "fig_DES/tcr", ("T1-15", "6.3"): "fig_DES/sinapsis", ("T1-15", "6.4"): "fig_DES/receptores",
+    ("T1-15", "7.1"): "fig_DES/vdj", ("T1-15", "7.2"): "fig_DES/diversidad", ("T1-15", "7.3"): "fig_T16/09_cambio_isotipo",
+    ("T1-15", "7.4"): "fig_DES/desarrollo_b", ("T1-15", "7.5"): "fig_DES/vdj", ("T1-15", "7.6"): "fig_T22/01_tolerancia",
+    ("T1-15", "8.1"): "fig_DES/cruzada", ("T1-15", "8.2"): "fig_DES/via_mhc1", ("T1-15", "8.3"): "fig_DES/via_mhc2",
+    ("T1-15", "8.4"): "fig_DES/mhc_estructura",
+    ("T1-15", "9.1"): "fig_T21/04_terminal", ("T1-15", "9.2"): "fig_DES/complemento_vias",
+    ("T1-15", "9.3"): "fig_DES/complemento_vias", ("T1-15", "9.4"): "fig_DES/complemento_vias",
+    ("T1-15", "10.1"): "fig_DES/citocinas_macro", ("T1-15", "10.3"): "fig_DES/jak_stat",
+    ("T1-15", "10.4"): "fig_DES/propiedades", ("T1-15", "10.6"): "fig_T18/06_inflamacion", ("T1-15", "10.7"): "fig_DES/il2r",
+    ("T1-15", "11.1"): "fig_T20/04_intracelulares", ("T1-15", "11.2"): "fig_T19/01_viaje",
+    ("T1-15", "11.3"): "fig_T19/03_citotoxicidad", ("T1-15", "11.4"): "fig_T19/04_agotamiento",
+    ("T1-15", "11.5"): "fig_T19/02_senales", ("T1-15", "11.6"): "fig_T20/06_helmintos", ("T1-15", "11.8"): "fig_T17/05_homing",
+}
+
+
+def con_dibujo(clave, cuerpo):
+    if clave not in DIBUJOS:
+        return cuerpo
+    img = f"IMG: {_D}{DIBUJOS[clave]}.png | | 15"
+    k = next((i for i, c in enumerate(cuerpo) if c.startswith("N: Esquema para dibujar")), len(cuerpo))
+    return cuerpo[:k] + [img] + cuerpo[k:]
+
+
 def limpiar(l):
     l = l.replace("tus apuntes", "los apuntes").replace("⚠️ ", "").replace("⚠️", "")
     return l
@@ -147,7 +181,7 @@ def main():
                 out.append(f"N: Esta pregunta se repite en {art} {tema_de[dest]} (pregunta {numero[dest]}): "
                            "está resuelta allí, en su versión más completa.")
                 continue
-            out += cuerpo
+            out += con_dibujo(q[3], cuerpo)
             total += 1
     (FUENTES / "Desarrollo_T1-22.txt").write_text("\n".join(out) + "\n", encoding="utf-8")
     print(total, "preguntas resueltas")

@@ -847,6 +847,399 @@ def desarrollo_b():
     guardar_fig(fig, "desarrollo_b.png")
 
 
+# ================================================================== piezas de la presentación de antígeno
+RE_COL = hex2rgb("#f5cba7")
+GOLGI = hex2rgb("#f9e79f")
+ENDO = hex2rgb("#d6eaf8")
+CD8C = hex2rgb("#5dade2")
+
+
+def mhc_pared(e, x, y, clase=1, hacia=-1, pep=True, z=60):
+    """MHC clavado en una membrana horizontal (hacia=-1: hacia arriba)."""
+    c1 = MHCc
+    c2 = hex2rgb("#d4ac0d") if clase == 2 else hex2rgb("#f9e79f")
+    columna(e, x, y, 2, c1, hacia=hacia, r=17, z=z)
+    columna(e, x + 36, y, 1 if clase == 1 else 2, c2, hacia=hacia, r=15 if clase == 1 else 17, z=z)
+    if pep:
+        cadena(e, [(x - 8, y + hacia * 70, z + 25), (x + 40, y + hacia * 70, z + 25)], 6, PEP)
+
+
+def ruta(e, pts, r, color):
+    cadena(e, pts, r, color, brillo=0.3)
+
+
+def celula_grande(e, c, R, color, semilla=0):
+    """Célula cortada por la mitad (vista del interior)."""
+    e.celula(c, R, color, corte=None, semilla=semilla, bultos=0.03, aplastar=(1.0, 0.75))
+
+
+# ================================================================== T9-10 · vía del MHC de clase I
+def via_mhc1():
+    W, H = 2000, 900
+    e = Escena(W, H)
+    rng = np.random.default_rng(14)
+    virus(e, (230, 330, 0), 46, semilla=2)
+    cadena(e, [(300, 400, 40), (380, 440, 40), (450, 420, 40), (520, 460, 40)], 7, hex2rgb("#e74c3c"))
+    for q in ((530, 440), (548, 448), (545, 470)):
+        bola(e, (q[0], q[1], 70), 7, hex2rgb("#58d68d"))
+    proteasoma(e, (650, 430, 60), r=30)
+    gotas(e, rng, (770, 430), 8, 18, PEP, r=6, z=90)
+    e.celula((1150, 560, -200), 230, RE_COL, aplastar=(1.6, 0.55), semilla=3, bultos=0.05)
+    for dx in (-10, 12):
+        cadena(e, [(900 + dx, 450, 90), (900 + dx, 520, 90)], 8, hex2rgb("#8e44ad"))
+    mhc_pared(e, 1100, 470, clase=1, hacia=1, pep=False, z=120)
+    bola(e, (1170, 480, 130), 14, hex2rgb("#85c1e9"))
+    bola(e, (1210, 490, 130), 12, hex2rgb("#a9cce3"))
+    mhc_pared(e, 1320, 470, clase=1, hacia=1, z=120)
+    for k in range(3):
+        e.celula((1500 + 40 * k, 330 - 25 * k, 30), 60 - 8 * k, GOLGI, aplastar=(1.5, 0.35), semilla=10 + k, bultos=0.02)
+    cadena(e, [(0, 120, 60), (2000, 120, 60)], 3, hex2rgb("#e9c98a"))
+    plano(e, 120)
+    mhc_pared(e, 1650, 120, clase=1, hacia=-1)
+    columna(e, 1650, 120 - 175, 1, hex2rgb("#5dade2"), hacia=1, r=1)
+    img = e.render()
+    fig, ax, P = figura(img, W, H)
+    rotulo(ax, "virus que se replica en el citosol", P(200, 600), P(225, 380), color=ROJO_OSC, fs=6)
+    rotulo(ax, "proteína marcada con ubiquitina", P(380, 210), P(500, 445), color=VERDE_OSC, fs=6)
+    rotulo(ax, "PROTEASOMA (inmunoproteasoma\ncon IFN-γ: LMP2, LMP7)", P(560, 700), P(650, 480), color=OCRE, fs=6)
+    rotulo(ax, "péptidos", P(800, 300), P(770, 420), color=ROJO_OSC, fs=6)
+    rotulo(ax, "TAP1-TAP2 (gasta ATP)", P(800, 800), P(905, 515), color=MOR_OSC, fs=6)
+    rotulo(ax, "RETÍCULO ENDOPLÁSMICO", P(1150, 820), P(1150, 700), color=NAR_OSC, fs=6)
+    rotulo(ax, "MHC I vacío en el complejo de carga:\ntapasina, calreticulina, ERp57; ERAP recorta", P(1150, 330), P(1180, 480), color=AZ_OSC, fs=6)
+    rotulo(ax, "MHC I + péptido (8-10 aa)", P(1420, 700), P(1340, 545), color=OCRE, fs=6)
+    rotulo(ax, "Golgi", P(1720, 420), P(1580, 300), color=OCRE, fs=6)
+    rotulo(ax, "membrana: lo ve el T CD8 (CTL)", P(1250, 40), P(1650, 50), color=AZ_OSC, fs=6)
+    guardar_fig(fig, "via_mhc1.png")
+
+
+# ================================================================== T9-10 · vía del MHC de clase II
+def via_mhc2():
+    W, H = 2000, 900
+    e = Escena(W, H)
+    rng = np.random.default_rng(15)
+    plano(e, 120)
+    for x in (180, 300):
+        bacteria(e, (x, 60, 0), 40, 18, semilla=x)
+    e.celula((320, 330, 20), 80, ENDO, semilla=2, bultos=0.03)
+    bacteria(e, (320, 330, 110), 34, 16, semilla=3)
+    e.celula((620, 380, 20), 85, hex2rgb("#aed6f1"), semilla=4, bultos=0.03)
+    gotas(e, rng, (620, 380), 10, 30, PEP, r=6, z=120)
+    e.celula((1150, 640, -190), 220, RE_COL, aplastar=(1.6, 0.5), semilla=5, bultos=0.05)
+    mhc_pared(e, 1100, 610, clase=2, hacia=1, pep=False, z=120)
+    cadena(e, [(1090, 680, 160), (1160, 680, 160)], 9, hex2rgb("#bdc3c7"))
+    e.celula((980, 380, 20), 95, hex2rgb("#a9cce3"), semilla=6, bultos=0.03)
+    mhc_pared(e, 950, 330, clase=2, hacia=1, pep=False, z=130)
+    cadena(e, [(940, 400, 175), (990, 400, 175)], 7, hex2rgb("#bdc3c7"))
+    bola(e, (1040, 430, 170), 15, hex2rgb("#bb8fce"))
+    mhc_pared(e, 1350, 120, clase=2, hacia=-1)
+    img = e.render()
+    fig, ax, P = figura(img, W, H)
+    rotulo(ax, "bacteria fagocitada\n(o antígeno captado)", P(120, 470), P(300, 340), color=NAR_OSC, fs=6)
+    rotulo(ax, "endosoma que se acidifica:\ncatepsinas → péptidos", P(640, 560), P(640, 450), color=AZ_OSC, fs=6)
+    rotulo(ax, "MHC II + cadena invariante (Ii)\nen el RE", P(1300, 840), P(1150, 690), color=NAR_OSC, fs=6)
+    rotulo(ax, "queda el CLIP en el surco", P(700, 240), P(965, 400), color=GRIS_OSC, fs=6)
+    rotulo(ax, "HLA-DM cambia CLIP\npor el péptido", P(1250, 400), P(1050, 430), color=MOR_OSC, fs=6, ha="left")
+    rotulo(ax, "MHC II + péptido (13-18 aa)\nen la membrana: T CD4", P(1650, 260), P(1370, 60), color=OCRE, fs=6)
+    rotulo(ax, "APC: DC, macrófago o linfocito B", P(1650, 760), None, color=GRIS_OSC, fs=6.3)
+    guardar_fig(fig, "via_mhc2.png")
+
+
+# ================================================================== T9-10 · presentación cruzada
+def cruzada():
+    W, H = 2000, 820
+    e = Escena(W, H)
+    rng = np.random.default_rng(16)
+    apoptotica(e, (170, 300, 0), 110, semilla=1)
+    for p in ((120, 210), (230, 380), (190, 260)):
+        virus(e, (p[0], p[1], 120), 16, semilla=p[0])
+    dendritica(e, (760, 420, 0), 190, n=8, largo=330, semilla=2)
+    e.celula((660, 360, 220), 60, ENDO, semilla=3, bultos=0.03)
+    proteasoma(e, (790, 420, 230), r=26)
+    e.celula((880, 500, 220), 55, RE_COL, semilla=4, bultos=0.03)
+    con_granulos(e, (1450, 420, 0), 120, COL["T"], hex2rgb("#c0392b"), n=8, semilla=5, nucleo=(15, -15, 40, hex2rgb("#2e6b44")))
+    receptores_sup(e, (1450, 420, 0), 120, 5, CD8C, TCRa, desde=150, hasta=210, largo=30, rcab=12)
+    linfocito(e, (1820, 220, 0), 60, COL["T"], semilla=6)
+    linfocito(e, (1850, 440, 0), 60, COL["T"], semilla=7)
+    linfocito(e, (1820, 650, 0), 60, COL["T"], semilla=8)
+    img = e.render()
+    fig, ax, P = figura(img, W, H)
+    flecha3d(ax, P(300, 320), P(560, 360), "#7f8c8d", lw=1.4)
+    flecha3d(ax, P(1580, 400), P(1740, 260), "#7f8c8d", lw=1.2)
+    flecha3d(ax, P(1580, 430), P(1770, 440), "#7f8c8d", lw=1.2)
+    flecha3d(ax, P(1580, 460), P(1740, 620), "#7f8c8d", lw=1.2)
+    rotulo(ax, "célula infectada o tumoral\n(o sus restos)", P(170, 520), P(170, 400), color=GRIS_OSC, fs=6)
+    rotulo(ax, "1 · la cDC1 la fagocita", P(420, 160), P(560, 340), color=NAR_OSC, fs=6)
+    rotulo(ax, "2 · el antígeno sale del\nfagosoma al CITOSOL", P(560, 720), P(660, 400), color=AZ_OSC, fs=6)
+    rotulo(ax, "3 · proteasoma", P(830, 160), P(790, 380), color=OCRE, fs=6)
+    rotulo(ax, "4 · TAP y carga en el MHC I", P(1000, 700), P(890, 540), color=NAR_OSC, fs=6)
+    rotulo(ax, "5 · MHC I + coestimulación\na un T CD8 VIRGEN", P(1160, 120), P(1335, 400), color=AZ_OSC, fs=6)
+    rotulo(ax, "6 · prolifera y se hace CTL", P(1700, 780), P(1800, 700), color=VERDE_OSC, fs=6)
+    guardar_fig(fig, "cruzada.png")
+
+
+# ================================================================== T9-10 · estructura del MHC
+def mhc_estructura():
+    W, H = 2000, 820
+    e = Escena(W, H)
+    Y = 640
+    plano(e, Y, 60, 940)
+    plano(e, Y, 1060, 1940)
+    # clase I: α1, α2 arriba; α3 y β2m abajo
+    bola(e, (470, Y - 40, 60), 30, MHCc * 0.9)
+    bola(e, (540, Y - 40, 60), 28, hex2rgb("#f9e79f"))
+    cadena(e, [(470, Y - 16, 60), (470, Y + 40, 60)], 6, MHCc)
+    for dx, c in ((-40, MHCc), (40, MHCc * 1.05)):
+        bola(e, (480 + dx, Y - 110, 60), 34, c)
+    cadena(e, [(430, Y - 150, 110), (540, Y - 150, 110)], 7, PEP)
+    # clase II: α y β atraviesan
+    for x, c in ((1440, MHCc), (1530, hex2rgb("#d4ac0d"))):
+        bola(e, (x, Y - 40, 60), 28, c * 0.9)
+        bola(e, (x, Y - 110, 60), 34, c)
+        cadena(e, [(x, Y - 16, 60), (x, Y + 40, 60)], 6, c)
+    cadena(e, [(1380, Y - 150, 110), (1600, Y - 150, 110)], 7, PEP)
+    img = e.render()
+    fig, ax, P = figura(img, W, H)
+    titulo_panel(ax, *P(500, 40), "MHC DE CLASE I (HLA-A, B, C)", AZ_OSC, fs=7)
+    titulo_panel(ax, *P(1500, 40), "MHC DE CLASE II (HLA-DR, DP, DQ)", NAR_OSC, fs=7)
+    ax.plot([P(1000, 60)[0]] * 2, [P(1000, 60)[1], P(1000, 800)[1]], color="#b9c3d1", lw=1, ls="--")
+    rotulo(ax, "α1 y α2 forman el surco CERRADO", P(220, 260), P(440, 500), color=OCRE, fs=6)
+    rotulo(ax, "péptido de 8-10 aa\n(sujeto por los extremos)", P(760, 230), P(530, 490), color=ROJO_OSC, fs=6)
+    rotulo(ax, "α3 (se une el CD8)", P(220, 700), P(460, 600), color=OCRE, fs=6)
+    rotulo(ax, "β2-microglobulina\n(no atraviesa la membrana)", P(800, 720), P(555, 605), color=OCRE, fs=6)
+    rotulo(ax, "casi todas las células nucleadas → T CD8", P(500, 120), None, color=GRIS_OSC, fs=6)
+    rotulo(ax, "α1 y β1 forman el surco ABIERTO", P(1220, 260), P(1450, 500), color=OCRE, fs=6)
+    rotulo(ax, "péptido de 13-18 aa\n(sobresale por los extremos)", P(1800, 240), P(1590, 490), color=ROJO_OSC, fs=6)
+    rotulo(ax, "α2 y β2 (al β2 se une el CD4)", P(1500, 720), P(1530, 600), color=OCRE, fs=6)
+    rotulo(ax, "las dos cadenas atraviesan\nla membrana", P(1830, 640), P(1545, 670), color=NAR_OSC, fs=6)
+    rotulo(ax, "células presentadoras profesionales → T CD4", P(1500, 120), None, color=GRIS_OSC, fs=6)
+    guardar_fig(fig, "mhc_estructura.png")
+
+
+# ================================================================== T11-12 · inicio de las tres vías del complemento
+def complemento_vias():
+    W, H = 2000, 860
+    e = Escena(W, H)
+    Y = 620
+    plano(e, Y)
+    C1Q = hex2rgb("#d35400")
+    C3B = hex2rgb("#27ae60")
+    MBL = hex2rgb("#8e44ad")
+    # clásica: dos IgG sobre la membrana + C1q
+    for x in (240, 400):
+        igg_en(e, (x, Y - 210, 60), 1.0, ang=180)
+    for k, a in enumerate(np.linspace(-60, 60, 6)):
+        ar = np.radians(a)
+        cadena(e, [(320, Y - 320, 90), (320 + 120 * np.sin(ar), Y - 230 + 30 * abs(np.sin(ar)), 90)], 6, C1Q)
+        bola(e, (320 + 125 * np.sin(ar), Y - 222 + 30 * abs(np.sin(ar)), 90), 16, C1Q * 1.1)
+    bola(e, (320, Y - 340, 90), 22, hex2rgb("#a04000"))
+    # lectinas: MBL sobre manosas
+    for x in np.arange(880, 1140, 40):
+        bola(e, (x, Y - 22, 70), 10, hex2rgb("#f4d03f"))
+    for a in np.linspace(-50, 50, 4):
+        ar = np.radians(a)
+        cadena(e, [(1010, Y - 230, 90), (1010 + 110 * np.sin(ar), Y - 40, 90)], 6, MBL)
+        bola(e, (1010 + 112 * np.sin(ar), Y - 36, 90), 14, MBL * 1.1)
+    bola(e, (1010, Y - 250, 90), 20, hex2rgb("#5b2c6f"))
+    # alternativa: C3b pegado + Bb
+    bola(e, (1650, Y - 34, 70), 26, C3B)
+    bola(e, (1690, Y - 80, 70), 20, hex2rgb("#e74c3c"))
+    gotas(e, np.random.default_rng(3), (1650, Y - 220), 10, 50, C3B * 0.8, r=8, z=90)
+    img = e.render()
+    fig, ax, P = figura(img, W, H)
+    titulo_panel(ax, *P(320, 40), "VÍA CLÁSICA", AZ_OSC, fs=7)
+    titulo_panel(ax, *P(1010, 40), "VÍA DE LAS LECTINAS", MOR_OSC, fs=7)
+    titulo_panel(ax, *P(1650, 40), "VÍA ALTERNATIVA", VERDE_OSC, fs=7)
+    rotulo(ax, "C1q (con C1r y C1s) se une\na dos IgG o a una IgM", P(320, 130), P(320, 270), color=NAR_OSC, fs=6)
+    rotulo(ax, "IgG unidas al microbio", P(120, 470), P(210, 430), color=AZ_OSC, fs=6)
+    rotulo(ax, "C1s corta C4 y C2 → C4b2a", P(320, 760), None, color=GRIS_OSC, fs=6)
+    rotulo(ax, "MBL o ficolinas (con MASP)", P(1010, 140), P(1010, 360), color=MOR_OSC, fs=6)
+    rotulo(ax, "manosa del microbio", P(1200, 520), P(1120, 595), color=OCRE, fs=6, ha="left")
+    rotulo(ax, "MASP-2 corta C4 y C2 → C4b2a", P(1010, 760), None, color=GRIS_OSC, fs=6)
+    rotulo(ax, "C3 se hidroliza solo en la sangre", P(1650, 170), P(1650, 360), color=VERDE_OSC, fs=6)
+    rotulo(ax, "C3b se pega a la superficie", P(1420, 470), P(1630, 580), color=VERDE_OSC, fs=6)
+    rotulo(ax, "factor B → Bb (factor D)", P(1880, 470), P(1700, 535), color=ROJO_OSC, fs=6)
+    rotulo(ax, "C3bBb (properdina la estabiliza): amplifica", P(1650, 760), None, color=GRIS_OSC, fs=6)
+    rotulo(ax, "membrana del microbio", P(1000, 830), None, color=NAR_OSC, fs=6)
+    guardar_fig(fig, "complemento_vias.png")
+
+
+# ================================================================== T13 · citocinas del macrófago
+def citocinas_macro():
+    W, H = 2000, 900
+    e = Escena(W, H)
+    rng = np.random.default_rng(17)
+    for p in ((140, 300), (220, 380)):
+        bacteria(e, (p[0], p[1], 0), 36, 15, semilla=p[0])
+    macrofago(e, (560, 450, 0), 150, semilla=1)
+    cols = {"TNF": hex2rgb("#e74c3c"), "IL1": hex2rgb("#e67e22"), "IL6": hex2rgb("#f1c40f"),
+            "IL12": hex2rgb("#27ae60"), "CXCL8": hex2rgb("#3498db"), "IL10": hex2rgb("#9b59b6")}
+    gotas(e, rng, (850, 170), 22, 45, cols["TNF"], r=7, z=120)
+    gotas(e, rng, (900, 330), 18, 40, cols["IL1"], r=7, z=120)
+    gotas(e, rng, (920, 500), 18, 40, cols["IL6"], r=7, z=120)
+    gotas(e, rng, (880, 680), 18, 40, cols["IL12"], r=7, z=120)
+    gotas(e, rng, (650, 790), 16, 40, cols["CXCL8"], r=7, z=120)
+    gotas(e, rng, (330, 700), 14, 40, cols["IL10"], r=7, z=120)
+    cadena(e, [(1150, 130, 0), (1500, 110, 0), (1900, 140, 0)], 24, hex2rgb("#e9a6a0"))
+    e.celula((1300, 470, 0), 90, hex2rgb("#a04000"), aplastar=(1.0, 0.85), semilla=2, bultos=0.08)
+    con_granulos(e, (1280, 700, 0), 70, COL["nk"], hex2rgb("#c0392b"), n=16, semilla=3, nucleo=(10, -10, 26, hex2rgb("#1f6b62")))
+    neutrofilo(e, (900, 830, 0), 45, semilla=4)
+    img = e.render()
+    fig, ax, P = figura(img, W, H)
+    rotulo(ax, "bacterias (PAMP → TLR)", P(150, 170), P(160, 290), color=NAR_OSC, fs=6)
+    rotulo(ax, "macrófago activado", P(560, 230), P(560, 320), color=NAR_OSC, fs=6)
+    rotulo(ax, "TNF: activa el endotelio; en exceso, shock séptico", P(1500, 40), P(870, 160), color=ROJO_OSC, fs=6)
+    rotulo(ax, "endotelio", P(1700, 220), P(1700, 140), color=ROJO_OSC, fs=6)
+    rotulo(ax, "IL-1β (necesita caspasa-1): FIEBRE", P(1380, 300), P(930, 330), color=NAR_OSC, fs=6, ha="left")
+    rotulo(ax, "hígado: IL-6 → proteínas de fase aguda (PCR)", P(1430, 470), P(1390, 470), color=OCRE, fs=6, ha="left")
+    rotulo(ax, "IL-12 → NK y Th1 fabrican IFN-γ", P(1400, 640), P(1340, 680), color=VERDE_OSC, fs=6, ha="left")
+    rotulo(ax, "CXCL8 (quimiocina): atrae neutrófilos", P(1000, 870), P(940, 820), color=AZ_OSC, fs=6, ha="left")
+    rotulo(ax, "IL-10: frena la inflamación", P(160, 820), P(320, 710), color=MOR_OSC, fs=6)
+    guardar_fig(fig, "citocinas_macro.png")
+
+
+# ================================================================== T13 · vía JAK–STAT
+def jak_stat():
+    W, H = 2000, 900
+    e = Escena(W, H)
+    Y = 260
+    plano(e, Y)
+    JAK = hex2rgb("#e67e22")
+    STAT = hex2rgb("#3498db")
+    CIT = hex2rgb("#e74c3c")
+    # receptor en reposo (izquierda)
+    for x in (260, 380):
+        columna(e, x, Y, 2, hex2rgb("#82c99a"), r=18)
+        cadena(e, [(x, Y - 16, 60), (x, Y + 110, 60)], 6, hex2rgb("#82c99a"))
+        bola(e, (x + (-26 if x == 260 else 26), Y + 80, 70), 24, JAK)
+    bola(e, (320, Y + 300, 60), 22, STAT)
+    # receptor activado (centro)
+    bola(e, (850, Y - 100, 80), 28, CIT)
+    for x in (820, 880):
+        columna(e, x, Y, 2, hex2rgb("#82c99a"), r=18)
+        cadena(e, [(x, Y - 16, 60), (x, Y + 110, 60)], 6, hex2rgb("#82c99a"))
+        bola(e, (x + (-30 if x == 820 else 30), Y + 80, 70), 24, JAK)
+        bola(e, (x + (-10 if x == 820 else 10), Y + 135, 90), 9, ITAM)
+    bola(e, (760, Y + 150, 80), 22, STAT)
+    bola(e, (940, Y + 150, 80), 22, STAT)
+    # dímero de STAT entrando al núcleo
+    e.celula((1550, 700, -150), 300, hex2rgb("#d2b4de"), aplastar=(1.3, 0.6), semilla=3, bultos=0.04)
+    bola(e, (1180, 470, 80), 22, STAT)
+    bola(e, (1220, 470, 80), 22, STAT)
+    bola(e, (1480, 640, 120), 22, STAT)
+    bola(e, (1520, 640, 120), 22, STAT)
+    adn(e, 1380, 1760, 720, z=120, radio=18, paso_hel=140, grosor=0.6, segmentos=[(1580, 1680, hex2rgb("#e74c3c"))])
+    bola(e, (1240, 330, 80), 24, hex2rgb("#7f8c8d"))
+    img = e.render()
+    fig, ax, P = figura(img, W, H)
+    flecha3d(ax, P(990, 420), P(1150, 460), "#7f8c8d", lw=1.3)
+    flecha3d(ax, P(1260, 500), P(1450, 620), "#7f8c8d", lw=1.3)
+    rotulo(ax, "receptor de clase I o II: dos cadenas\nsin actividad cinasa propia", P(320, 60), P(320, 210), color=VERDE_OSC, fs=6)
+    rotulo(ax, "JAK unida a cada cadena", P(150, 520), P(234, 340), color=NAR_OSC, fs=6)
+    rotulo(ax, "STAT inactivo en el citoplasma", P(320, 640), P(320, 580), color=AZ_OSC, fs=6)
+    rotulo(ax, "1 · la citocina junta las cadenas", P(850, 40), P(850, 140), color=ROJO_OSC, fs=6)
+    rotulo(ax, "2 · las JAK se fosforilan entre sí\ny fosforilan la cola del receptor", P(560, 470), P(790, 345), color=NAR_OSC, fs=6)
+    rotulo(ax, "3 · los STAT se anclan, se fosforilan,\nse sueltan y se emparejan", P(960, 620), P(1200, 490), color=AZ_OSC, fs=6)
+    rotulo(ax, "4 · en el NÚCLEO encienden los genes de respuesta", P(1550, 860), P(1630, 725), color=MOR_OSC, fs=6)
+    rotulo(ax, "FRENO: SOCS apaga a las JAK", P(1450, 420), P(1255, 340), color=GRIS_OSC, fs=6, ha="left")
+    guardar_fig(fig, "jak_stat.png")
+
+
+# ================================================================== T13 · propiedades de las citocinas
+def propiedades():
+    W, H = 2000, 900
+    e = Escena(W, H)
+    rng = np.random.default_rng(18)
+    IL4 = hex2rgb("#27ae60")
+    IL13 = hex2rgb("#16a085")
+    IFG = hex2rgb("#e74c3c")
+    # pleiotropía: un Th2 con IL-4 actuando sobre B y macrófago
+    linfocito(e, (230, 230, 0), 70, hex2rgb("#7fb2e5"), semilla=1)
+    gotas(e, rng, (380, 230), 18, 40, IL4, r=7, z=100)
+    linfocito(e, (600, 120, 0), 60, COL["B"], semilla=2)
+    macrofago(e, (600, 340, 0), 60, semilla=3)
+    # redundancia: IL-4 e IL-13 sobre un B
+    linfocito(e, (1200, 140, 0), 60, hex2rgb("#7fb2e5"), semilla=4)
+    linfocito(e, (1200, 330, 0), 60, hex2rgb("#7fb2e5"), semilla=5)
+    gotas(e, rng, (1340, 150), 12, 30, IL4, r=7, z=100)
+    gotas(e, rng, (1340, 320), 12, 30, IL13, r=7, z=100)
+    linfocito(e, (1600, 230, 0), 70, COL["B"], semilla=6)
+    # sinergia / antagonismo
+    linfocito(e, (230, 650, 0), 65, COL["T"], semilla=7)
+    gotas(e, rng, (380, 640), 14, 35, IFG, r=7, z=100)
+    linfocito(e, (560, 660, 0), 65, hex2rgb("#7fb2e5"), semilla=8)
+    # autocrina / paracrina / endocrina
+    linfocito(e, (1150, 650, 0), 60, COL["T"], semilla=9)
+    gotas(e, rng, (1150, 560), 10, 25, hex2rgb("#f1c40f"), r=6, z=100)
+    linfocito(e, (1350, 650, 0), 55, COL["T"], semilla=10)
+    cadena(e, [(1480, 760, 0), (1900, 760, 0)], 22, hex2rgb("#e9a6a0"))
+    gotas(e, rng, (1650, 760), 10, 40, hex2rgb("#e67e22"), r=6, z=100)
+    e.celula((1820, 560, 0), 75, hex2rgb("#a04000"), aplastar=(1.0, 0.85), semilla=11, bultos=0.08)
+    img = e.render()
+    fig, ax, P = figura(img, W, H)
+    ax.plot([P(1000, 40)[0]] * 2, [P(1000, 40)[1], P(1000, 860)[1]], color="#b9c3d1", lw=1, ls="--")
+    ax.plot([P(40, 470)[0], P(1960, 470)[0]], [P(0, 470)[1]] * 2, color="#b9c3d1", lw=1, ls="--")
+    titulo_panel(ax, *P(420, 30), "PLEIOTROPÍA: una citocina, muchos efectos", VERDE_OSC, fs=6.5)
+    rotulo(ax, "IL-4", P(380, 330), P(380, 260), color=VERDE_OSC, fs=6)
+    rotulo(ax, "B: cambio a IgE", P(780, 110), P(665, 120), color=AZ_OSC, fs=6, ha="left")
+    rotulo(ax, "macrófago: activación M2", P(700, 420), P(640, 380), color=NAR_OSC, fs=6, ha="left")
+    titulo_panel(ax, *P(1450, 30), "REDUNDANCIA: varias citocinas, el mismo efecto", AZ_OSC, fs=6.5)
+    rotulo(ax, "IL-4", P(1380, 70), P(1345, 140), color=VERDE_OSC, fs=6)
+    rotulo(ax, "IL-13", P(1380, 420), P(1345, 330), color=TEAL_OSC, fs=6)
+    rotulo(ax, "B: cambio a IgE", P(1780, 340), P(1650, 280), color=AZ_OSC, fs=6)
+    titulo_panel(ax, *P(420, 500), "ANTAGONISMO (y SINERGIA)", ROJO_OSC, fs=6.5)
+    rotulo(ax, "Th1: IFN-γ", P(230, 800), P(230, 720), color=VERDE_OSC, fs=6)
+    rotulo(ax, "frena al Th2 (y la IL-4 al Th1)", P(620, 800), P(570, 730), color=ROJO_OSC, fs=6)
+    titulo_panel(ax, *P(1450, 500), "AUTOCRINA · PARACRINA · ENDOCRINA", MOR_OSC, fs=6.5)
+    rotulo(ax, "autocrina:\nIL-2 sobre sí mismo", P(1080, 800), P(1140, 710), color=OCRE, fs=6)
+    rotulo(ax, "paracrina: célula vecina", P(1330, 560), P(1350, 600), color=VERDE_OSC, fs=6)
+    rotulo(ax, "endocrina: por la sangre\n(IL-6 al hígado)", P(1720, 860), P(1650, 770), color=NAR_OSC, fs=6)
+    guardar_fig(fig, "propiedades.png")
+
+
+# ================================================================== T13 · receptor de la IL-2 y X-SCID
+def il2r():
+    W, H = 2000, 860
+    e = Escena(W, H)
+    Y = 520
+    plano(e, Y)
+    IL2 = hex2rgb("#f1c40f")
+    A, B, G = hex2rgb("#e74c3c"), hex2rgb("#3498db"), hex2rgb("#27ae60")
+    # baja afinidad (βγ) en T en reposo
+    for x, c in ((300, B), (360, G)):
+        columna(e, x, Y, 2, c, r=17)
+        cola(e, x, Y, 100, c)
+    bola(e, (330, Y - 160, 80), 20, IL2)
+    # alta afinidad (αβγ) tras activarse
+    columna(e, 860, Y, 3, A, r=15)
+    cola(e, 860, Y, 40, A)
+    for x, c in ((920, B), (980, G)):
+        columna(e, x, Y, 2, c, r=17)
+        cola(e, x, Y, 100, c)
+    bola(e, (920, Y - 105, 90), 22, IL2)
+    bola(e, (900, Y + 140, 70), 20, hex2rgb("#e67e22"))
+    bola(e, (1000, Y + 140, 70), 20, hex2rgb("#e67e22"))
+    # X-SCID: γc defectuosa
+    for x, c in ((1500, B), (1560, hex2rgb("#7f8c8d"))):
+        columna(e, x, Y, 2 if c is B else 1, c, r=17)
+        cola(e, x, Y, 100 if c is B else 30, c)
+    bola(e, (1530, Y - 220, 80), 20, IL2)
+    img = e.render()
+    fig, ax, P = figura(img, W, H)
+    titulo_panel(ax, *P(330, 40), "AFINIDAD INTERMEDIA (βγ)", AZ_OSC, fs=7)
+    titulo_panel(ax, *P(920, 40), "ALTA AFINIDAD (αβγ)", ROJO_OSC, fs=7)
+    titulo_panel(ax, *P(1550, 40), "X-SCID: falla la cadena γc", GRIS_OSC, fs=7)
+    rotulo(ax, "IL-2", P(200, 300), P(315, 360), color=OCRE, fs=6)
+    rotulo(ax, "β (CD122)", P(150, 470), P(285, 470), color=AZ_OSC, fs=6)
+    rotulo(ax, "γc (CD132)", P(500, 470), P(375, 470), color=VERDE_OSC, fs=6)
+    rotulo(ax, "T en reposo y NK", P(330, 760), None, color=GRIS_OSC, fs=6)
+    rotulo(ax, "α (CD25): solo al activarse\n(NFAT, NF-κB y AP-1); captura la IL-2", P(650, 250), P(855, 460), color=ROJO_OSC, fs=6)
+    rotulo(ax, "JAK1 y JAK3 → STAT5:\nproliferación clonal", P(1180, 690), P(1012, 660), color=NAR_OSC, fs=6, ha="left")
+    rotulo(ax, "también las Treg (mucho CD25)", P(920, 760), None, color=GRIS_OSC, fs=6)
+    rotulo(ax, "γc mutada (cromosoma X)", P(1780, 400), P(1575, 480), color=GRIS_OSC, fs=6)
+    rotulo(ax, "sin señal de IL-2, IL-4, IL-7, IL-9,\nIL-15 ni IL-21: no hay T ni NK", P(1550, 700), None, color=ROJO_OSC, fs=6)
+    guardar_fig(fig, "il2r.png")
+
+
 if __name__ == "__main__":
     nombres = sys.argv[1:] or [n for n, f in list(globals().items())
                                if callable(f) and getattr(f, "__module__", "") == "__main__" and f.__code__.co_argcount == 0
