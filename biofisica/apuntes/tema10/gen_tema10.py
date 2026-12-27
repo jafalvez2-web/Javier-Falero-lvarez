@@ -233,7 +233,7 @@ A(diap(17, 95))
 A('<h3>Significado funcional: la sumación espacial</h3>')
 A('''<p>Si en una misma célula llegan dos estímulos en sitios distintos, cada uno se propaga según su λ hasta un punto donde se suman, y llega con un decremento mayor o menor según la λ de su dendrita. Eso es la <b>sumación espacial</b>: la suma de los potenciales que llegan <b>a la vez desde distintas aferencias</b> (distintas sinapsis, en distintos sitios del árbol dendrítico).</p>''')
 A(fig(F.fig_espacial_vinetas()))
-A('''<p><b>Cómo leer las viñetas.</b> El electrodo registra en el soma. Si solo se activa la sinapsis 1 (estímulo pequeño), llega al soma un potencial pequeño. Si solo se activa la 2 (estímulo grande), uno mayor, pero todavía bajo el umbral. Si se activan <b>las dos a la vez</b>, en el soma se suman (la curva gruesa es la suma de las dos de rayas) y se llega al umbral. Cada contribución llega ya «disminuida» por el camino según la λ de su dendrita y la distancia desde la sinapsis al soma.</p>''')
+A('''<p><b>Qué se ve en las viñetas.</b> El electrodo registra en el soma. Si solo se activa la sinapsis 1 (estímulo pequeño), llega al soma un potencial pequeño. Si solo se activa la 2 (estímulo grande), uno mayor, pero todavía bajo el umbral. Si se activan <b>las dos a la vez</b>, en el soma se suman (la curva gruesa es la suma de las dos de rayas) y se llega al umbral. Cada contribución llega ya «disminuida» por el camino según la λ de su dendrita y la distancia desde la sinapsis al soma.</p>''')
 A(diap(18, 100))
 A(fig(F.fig_temporal_vs_espacial()))
 A('''<table><tr><th></th><th>Sumación temporal</th><th>Sumación espacial</th></tr>

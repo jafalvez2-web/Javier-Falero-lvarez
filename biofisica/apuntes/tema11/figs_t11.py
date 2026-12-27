@@ -206,7 +206,7 @@ def fig_fases_vinetas():
         b.append('</g>')
     # leyenda en el hueco
     lx, ly = 6 + 2 * (W + 6) + 14, 350 + 40
-    b.append(rotulo(lx, ly, 'Cómo leerlo', 12, 'start', '#222', 700))
+    b.append(rotulo(lx, ly, 'Leyenda', 12, 'start', '#222', 700))
     ley = [('Dorado: canal de Na⁺ VD', NAR), ('Morado: canal de K⁺ VD', MOR),
            ('Flecha hacia abajo: entra Na⁺', NAR), ('Flecha hacia arriba: sale K⁺', MOR),
            ('+ y − : qué cara de la', '#444'), ('membrana es positiva', '#444'),
