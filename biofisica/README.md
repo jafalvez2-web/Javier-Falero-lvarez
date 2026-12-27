@@ -37,7 +37,7 @@ Convocatoria oficial: 50 % tipo test (4 opciones, una correcta, cada fallo resta
 - Razona las corrientes con `I = g·(V_m − E_ion)`: separa siempre lo que hace la conductancia (cuántos canales abiertos) de lo que hace la fuerza impulsora (distancia al potencial de equilibrio).
 - Usa ejemplos numéricos inventados sobre la marcha (−55, −50, −45, −40 mV; λ = 0,1 vs 1 mm; pulso de 10 mV ×6).
 - **Cómo quiere Javier las explicaciones**: por bloques, uno cada vez, esperando a que diga que lo tiene. Cada bloque dividido en **apartados numerados (2, 2.1, 2.2…) con título y emoticono**, y en cada apartado **un párrafo pequeño (2-4 frases)** con el tono del profesor. Ni listas de frases sueltas ni parrafadas largas.
-- **Apuntes**: que se lean como sus clases (tono hablado: «fijaos», «¿vale?», «de forma que…», preguntas que se responden, ejemplos con números) y que **expliquen cada gráfica/figura** (qué hay en los ejes, qué curva es cada una, en qué fijarse y qué demuestra).
+- **Apuntes**: redactados como apuntes normales, explicando directamente (sin «fijaos», sin «la diapositiva dice», sin «el profesor dijo», sin nombres de compañeros; ver la regla de dic. 2026 más abajo), con preguntas que se responden y ejemplos con números, y que **expliquen cada gráfica/figura** (qué hay en los ejes, qué curva es cada una, en qué fijarse y qué demuestra).
 - Dijo explícitamente que **en el examen hay que dibujar bien los pulsos de voltaje y las familias de corrientes** (curvas I/V, conductancias).
 
 ## Segunda parte de la asignatura (desde el tema 14): petición de Javier, dic. 2026
