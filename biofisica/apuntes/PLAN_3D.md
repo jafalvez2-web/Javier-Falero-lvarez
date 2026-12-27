@@ -12,7 +12,7 @@ Orden y estado:
 - [x] Tema 10 (hecho)
 - [x] Tema 11 · Potencial de acción (hecho: canales en 3D, fases, patch, umbral, refractario, propagación)
 - [x] Tema 12 · Conducción del PA (hecho: cono axónico, circuitos locales, mielina, saltatoria, desmielinización, diámetro)
-- [ ] Tema 13 · Integración neuronal (clases 06–08)
+- [x] Tema 13 · Integración neuronal (hecho: sinapsis E/I en 3D, sumaciones en viñetas, localización, compartimentos)
 - [ ] Tema 14 · Comunicación celular (clases 08–09)
 - [ ] Tema 15 · Introducción a la sinapsis (clase 09)
 - [ ] Tema 16 · Mediadores de las sinapsis químicas (clase 10, fragmento)
