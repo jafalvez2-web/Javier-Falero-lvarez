@@ -517,10 +517,12 @@ h2,h3{break-after:avoid}
 <script data-paginar>/* Paginador de los apuntes (A4). Reglas:
    1. Todo va en su orden: nunca se adelanta texto por delante de un dibujo.
    2. Nada se parte: ni párrafo, ni fórmula, ni recuadro, ni dibujo.
-   3. Cada punto (h2) empieza en página nueva; la primera página es solo título + índice.
+   3. Cada punto (h2) empieza en página nueva (salvo que la anterior quedara a medias); la primera página es solo título + índice.
    4. Cada apartado (h3) va pegado a su texto de entrada y a su primer dibujo: si no cabe
       entero en lo que queda de página, pasa entero a la siguiente.
    4b. Un párrafo seguido de un dibujo va siempre en la misma página que el dibujo.
+   6. Si un bloque no cabe y la página quedaría con más de un tercio en blanco, primero se
+      reducen sus dibujos y, si no basta, el bloque se parte (lo que quepa se queda).
    5. El hueco que queda al final de una página se rellena agrandando los dibujos de esa
       página; si aún sobra un poco, se reparte el aire entre los bloques.
    Se ejecuta al cargar, antes de imprimir. */
@@ -636,16 +638,41 @@ h2,h3{break-after:avoid}
       return false;
     }
 
+    function usado() {
+      if (empty()) return 0;
+      return page.lastElementChild.getBoundingClientRect().bottom - page.getBoundingClientRect().top;
+    }
+    // parte un bloque cuando dejaría media página en blanco: lo que quepa se queda aquí;
+    // nunca termina en un título, y el párrafo que presenta un dibujo se va con él (salvo último recurso)
+    function partir(items, estricto) {
+      for (var c = items.length - 1; c >= 1; c--) {
+        if (isHead(items[c - 1])) continue;
+        if (estricto && isFig(items[c]) && items[c - 1].tagName === 'P') continue;
+        var pre = items.slice(0, c);
+        if (put(pre)) { page._bloques.push(pre); return items.slice(c); }
+      }
+      return null;
+    }
+
     newPage();
     blocks.forEach(function (bl) {
-      if (bl.h2 && !empty()) newPage(true);
+      // un punto nuevo empieza página, salvo que la anterior se quede a medias (más de media página en blanco)
+      if (bl.h2 && !empty() && usado() > H * 0.5) newPage(true);
+      else if (bl.h2 && !empty()) bl.items[0].style.marginTop = '9mm';
       if (colocar(bl.items)) return;
+      var items = bl.items;
+      // regla 6: no dejar más de un tercio de página en blanco si se puede evitar
+      if (!empty() && usado() < H * 0.67) {
+        if (reducirHasta(items, 0.62)) { page._bloques.push(items); return; }
+        var resto = partir(items, true) || (usado() < H * 0.5 ? partir(items, false) : null);
+        if (resto) items = resto;
+      }
       if (!empty()) {
         newPage(false);
-        if (colocar(bl.items)) return;
+        if (colocar(items)) return;
       }
       // no cabe ni en una página entera: se separa en piezas
-      var piezas = bl.items.slice();
+      var piezas = items.slice();
       while (piezas.length) {
         var x = piezas.shift();
         if (colocar([x])) continue;
