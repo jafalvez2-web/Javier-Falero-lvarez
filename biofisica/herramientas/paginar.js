@@ -144,6 +144,7 @@
     function partir(items, estricto) {
       for (var c = items.length - 1; c >= 1; c--) {
         if (isHead(items[c - 1])) continue;
+        if (isHead(items[0]) && c <= 2) continue;   // un título con una sola línea no se queda solo al pie
         if (estricto && isFig(items[c]) && items[c - 1].tagName === 'P') continue;
         var pre = items.slice(0, c);
         if (put(pre)) { page._bloques.push(pre); return items.slice(c); }
