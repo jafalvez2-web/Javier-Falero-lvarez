@@ -4,6 +4,7 @@
    3. Cada punto (h2) empieza en página nueva; la primera página es solo título + índice.
    4. Cada apartado (h3) va pegado a su texto de entrada y a su primer dibujo: si no cabe
       entero en lo que queda de página, pasa entero a la siguiente.
+   4b. Un párrafo seguido de un dibujo va siempre en la misma página que el dibujo.
    5. El hueco que queda al final de una página se rellena agrandando los dibujos de esa
       página; si aún sobra un poco, se reparte el aire entre los bloques.
    Se ejecuta al cargar, antes de imprimir. */
@@ -27,6 +28,7 @@
     units.forEach(function (u) { body.removeChild(u); });
     var scripts = Array.prototype.slice.call(body.children);
 
+    function esLeer(u) { return u && u.tagName === 'P' && /^\s*<b>C[oó]mo le/.test(u.innerHTML); }
     function isHead(u) { return /^H[1-4]$/.test(u.tagName); }
     function isFig(u) { return u.tagName === 'FIGURE'; }
     function isFloat(u) {
@@ -51,6 +53,19 @@
         if (!isFloat(g[g.length - 1])) g = g.slice(0, 2);   // sin dibujo cerca: título + 1 párrafo
         blocks.push({ items: g, sub: true, alt: [u, units[i + 1]].filter(Boolean) });
         i += g.length; continue;
+      }
+      // un párrafo que presenta un dibujo va pegado a él (texto y dibujo se leen juntos)
+      if (u.tagName === 'P' && units[i + 1] && isFig(units[i + 1])) {
+        var gg = [u, units[i + 1]], kk = i + 2;
+        // y la explicación «Cómo leer…» que va justo debajo del dibujo, también
+        if (esLeer(units[kk])) { gg.push(units[kk]); kk++; if (units[kk] && isFig(units[kk])) gg.push(units[kk]); }
+        blocks.push({ items: gg }); i += gg.length; continue;
+      }
+      // diapositiva + «Cómo leer…» + dibujo 3D: se leen juntos
+      if (isFig(u) && esLeer(units[i + 1])) {
+        var g3 = [u, units[i + 1]];
+        if (units[i + 2] && isFig(units[i + 2])) g3.push(units[i + 2]);
+        blocks.push({ items: g3 }); i += g3.length; continue;
       }
       blocks.push({ items: [u] }); i++;
     }
