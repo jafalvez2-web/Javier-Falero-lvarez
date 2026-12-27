@@ -24,7 +24,7 @@ parten entre páginas y cada figura va pegada a su pie, con un alto máximo para
 """
 import re
 import subprocess
-import sys
+import os, sys
 import copy
 from pathlib import Path
 
@@ -502,7 +502,7 @@ if __name__ == "__main__":
                     escala[k] = max(0.82, escala.get(k, 1.0) * 0.9)
             pags = paginas_de(pdf, fuente) or pags
         saltos, prohibidos = set(), set()
-        for _ in range(40):  # ningún subapartado partido si cabe entero en una página
+        for _ in range(int(os.environ.get("BUILD_ITER_CORTES", 40))):  # ningún subapartado partido si cabe entero en una página
             r = cortes(pdf, fuente, saltos, escala, prohibidos)
             if not r:
                 break

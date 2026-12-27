@@ -1,7 +1,7 @@
 CFG: sin_saltos, indice_h1
 # Generado por herramientas/preguntas/desarrollo.py: no editar a mano.
 T: PREGUNTAS DE DESARROLLO · TEMAS 1 A 22
-N: Solo las preguntas de desarrollo, ordenadas por tema y resueltas con la información de los apuntes (300-350 palabras, lo que da para 1,5 puntos). Si una pregunta salía en dos temas, aparece una sola vez, en el tema posterior, que es donde está más completa. Las marcadas «Ha caído en» son de exámenes anteriores (E19 = enero 2019, F21 = febrero 2021, DES/PT1/PT2 = recopilaciones de preguntas). El Tema 6 no está porque no hay apuntes de ese tema.
+N: Solo las preguntas de desarrollo, resueltas con los apuntes. Las repetidas se resuelven en el tema posterior; en el anterior queda el título con una nota. El Tema 6 no está.
 
 H1: 1. TEMA 1 · INTRODUCCIÓN AL SISTEMA INMUNITARIO
 H2: 1.1 Propiedades esenciales de la respuesta inmune adaptativa
