@@ -78,6 +78,25 @@ def con_dibujo(clave, cuerpo):
     return cuerpo[:k] + [img] + cuerpo[k:]
 
 
+def cortas():
+    """Versiones cortas de las preguntas de los temas 1-15 (fuentes/Cortas_T1-15.txt)."""
+    d, k = {}, None
+    for l in (FUENTES / "Cortas_T1-15.txt").read_text(encoding="utf-8").split("\n"):
+        if l.startswith("H2: "):
+            k = l[4:].strip(); d[k] = []
+        elif k and l.startswith("P: "):
+            d[k].append(l)
+    return d
+
+
+def acortar(cuerpo, nuevas):
+    k = next(i for i, c in enumerate(cuerpo) if c.startswith("P:"))
+    resto = [c for c in cuerpo if not c.startswith("P:")]
+    resto = [("N: Respuesta corta (unas 170 palabras)."
+              if c.startswith("N: Respuesta sacada") else c) for c in resto]
+    return resto[:k] + nuevas + resto[k:]
+
+
 def limpiar(l):
     l = l.replace("tus apuntes", "los apuntes").replace("⚠️ ", "").replace("⚠️", "")
     return l
@@ -173,7 +192,7 @@ def main():
             if src == "T1-15":
                 numero[(n.split(".")[0], n)] = f"{k}.{j}"
                 tema_de[(n.split(".")[0], n)] = tema_de[(src, n)]
-    total = 0
+    total, cor = 0, cortas()
     for k, (tit, qs) in enumerate(temas, 1):
         out += ["", f"H1: {k}. {tit}"]
         for j, q in enumerate(qs, 1):
@@ -187,8 +206,13 @@ def main():
                 out.append(f"N: Esta pregunta se repite en {art} {tema_de[dest]} (pregunta {numero[dest]}): "
                            "está resuelta allí, en su versión más completa.")
                 continue
+            if f"{k}.{j}" in cor:
+                cuerpo = acortar(cuerpo, cor.pop(f"{k}.{j}"))
+            elif k <= 12:
+                raise SystemExit(f"falta la versión corta de {k}.{j}")
             out += con_dibujo(q[3], cuerpo)
             total += 1
+    assert not cor, f"versiones cortas sin pregunta: {list(cor)}"
     (FUENTES / "Desarrollo_T1-22.txt").write_text("\n".join(out) + "\n", encoding="utf-8")
     print(total, "preguntas resueltas")
     for k, (tit, qs) in enumerate(temas, 1):
