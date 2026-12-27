@@ -1,0 +1,78 @@
+CFG: sin_saltos, indice_h1
+# Fuente de "INMUNO T19 (resumen).pdf". Misma numeración y títulos que los apuntes.
+T: TEMA 19 : INMUNIDAD ADAPTATIVA, MEMORIA Y VACUNAS (RESUMEN)
+N: Lo que hay que saberse tal cual. Los dibujos grandes están en los apuntes completos; aquí van los dos que resumen el tema.
+
+H1: 1. LA IDEA DEL TEMA
+P: **En sencillo:** reconocer, combatir y recordar; y aplicarlo a las vacunas.
+H2: 1.1 De la innata a la adaptativa
+B: **Innata**: minutos/horas, receptores conservados, sin memoria. **Adaptativa**: días, receptores muy diversos, **memoria** (T, B, anticuerpos).
+B: **El clon ya existía** (selección clonal) → **expansión** → **efectores** → **contracción** → **memoria**.
+H2: 1.2 Dos lugares
+B: **DC** captura en el tejido → linfático → **ganglio**: T virgen + péptido–MHC + coestimulación → **expansión** → efectores vuelven al **tejido**.
+
+H1: 2. LOS BRAZOS EFECTORES
+P: **En sencillo:** CD4 coordina, CD8 mata y B fabrica anticuerpos.
+H2: 2.1 Tres señales y ayuda CD4 IMP
+B: **Señal 1**: TCR + péptido–MHC · **Señal 2**: **CD28 + B7 (CD80/86)** · **Señal 3**: **citocinas** (orientan el programa).
+B: El CD4 ayuda al CD8 a través de la APC: **CD40L–CD40** (más coestimulación) + **IL-2**.
+H2: 2.2 El CTL IMP
+B: Sinapsis → **perforina** (poros) + **granzimas** (apoptosis) · **FasL–Fas (CD95) → FADD → caspasas**. Las dos → **apoptosis**.
+H2: 2.3 Memoria o agotamiento IMP
+B: Antígeno **eliminado** → contracción + **memoria**. Antígeno **persistente** → **agotamiento**: **PD-1, TIM-3, LAG-3**, ↓ proliferación, citocinas y citotoxicidad (funciones residuales).
+H2: 2.4 Respuesta B
+B: Expansión → **Tfh** → **centro germinal**: hipermutación + selección (**maduración de afinidad**) + **cambio de clase** → **plasmáticas de larga vida + B memoria**.
+H2: 2.5 Anticuerpos
+B: **Neutralización** · **FcR**: fagocitosis o **ADCC** · **complemento** (IgM, algunas IgG → vía clásica). **Unirse ≠ proteger**.
+
+H1: 3. LA MEMORIA
+P: **En sencillo:** recuerda solo lo que ya vio.
+H2: 3.1 Experimento X + Y IMP
+B: Primar con **X** → memoria anti-X. Luego **X + Y**: X → **secundaria** (antes, más alta, más afín); Y → **primaria**.
+B: Demuestra **especificidad**, **reexpansión** de los B memoria y la base del **refuerzo vacunal**.
+IMG: inmunologia/herramientas/fuentes/fig_T19/05_memoria_xy.png | La memoria es específica. | 14
+H2: 3.2 Contracción
+B: T: la población efectora se reduce y quedan **T memoria**. B: **plasmáticas de larga vida** (médula) + **B memoria**.
+
+H1: 4. LA INMUNIZACIÓN
+P: **En sencillo:** preparar la memoria antes de la infección.
+H2: 4.1 La viruela
+B: **Al-Razi** (s. IX–X) la describe · **Jenner 1796** vacunación · **OMS 1967** intensifica · último caso **1977 (Somalia)** · **erradicada 1980**. La **polio** aún no.
+H2: 4.2 Impacto y factores IMP
+B: Difteria, polio, rubéola, sarampión: caídas de casos de **> 99 %**.
+B: Funciona mejor con **poca latencia**, **poca variación antigénica** y **poca evasión**.
+H2: 4.3 Componentes
+B: **Antígeno** (especificidad) · **adyuvante** (innata) · **sistema de liberación**. Ideal: **eficaz, segura, implementable** (barata, estable, fácil).
+H2: 4.4 Activa y pasiva IMP
+B: **Activa**: mis linfocitos → efectores + **memoria**; lenta, duradera. **Pasiva**: anticuerpos ya hechos → **inmediata**, **transitoria**, **sin memoria**.
+B: **Activa natural** (infección) · **activa artificial** (**vacuna**) · **pasiva natural** (**IgG placentaria, IgA del calostro**) · **pasiva artificial** (suero, inmunoglobulina).
+IMG: inmunologia/herramientas/fuentes/fig_T19/06_inmunizacion.png | Los cuatro tipos de inmunización. | 14
+H2: 4.5 Cuándo usar la pasiva
+B: **Inmunodeficiencia** · **toxinas y venenos** · **postexposición**. Neutraliza ya, protege ahora, no deja memoria.
+
+H1: 5. LAS VACUNAS
+P: **En sencillo:** segura, que proteja bien y que se pueda usar.
+H2: 5.1 Criterios
+B: ¿**Segura**? ¿**Protege** (anticuerpos, T o ambos; duradera)? ¿**Se puede usar** (estabilidad, coste)?
+H2: 5.2 Plataformas IMP
+B: **Completo**: bacterias muertas/atenuadas (BCG, cólera: protección corta) · virus atenuados/muertos (polio, sarampión, rubéola, parotiditis, rabia, gripe: duradera).
+B: **Componente**: **toxoide** (tétanos, difteria) + adyuvante · **conjugada** polisacárido + proteína (Hib, neumococo; sin CTL) · **recombinante** (hepatitis B, VPH).
+B: **Genética**: **vector** no replicante (adenovirus: COVID-19, ébola) · **ADN** (plásmido, poco inmunógeno) · **ARNm en LNP** (COVID-19).
+H2: 5.3 Adyuvantes y conjugadas
+B: Imitan **PAMP** → **activan la innata** → **movilizan APC** → **amplifican T y B**.
+B: **Sales de aluminio (alumbre)** · emulsiones con **escualeno: MF59, AS03** · **liposomas**. Ventajas: + inmunogenicidad, mejor en malos respondedores, **ahorro de dosis**.
+B: **Conjugada**: polisacárido (T-independiente) + proteína → el B recibe **ayuda T** → cambio de clase y memoria.
+H2: 5.4 ARNm IMP
+B: **Innata**: **TLR7/8** endosoma → **IFN-I** · **Celular**: proteasoma → **MHC-I → CD8** · **Humoral**: **MHC-II → CD4 → B** → anticuerpos.
+B: **Nucleósidos modificados** (↓ TLR7/8) · **cap 5′, UTR, ORF, poly(A)** (estabilidad y traducción) · **LNP** (protege, endocitosis, salida al citoplasma).
+
+H1: 6. LAS VACUNAS EN LA POBLACIÓN
+P: **En sencillo:** inmunidad de rebaño, fallos y VIH.
+H2: 6.1 Inmunidad de rebaño
+B: Suficientes inmunes → se cortan las **cadenas de transmisión** → protege a los susceptibles. **↑ R₀ → ↑ proporción inmune necesaria**.
+H2: 6.2 Fallo vacunal IMP
+B: **Cantidad** insuficiente · **duración** limitada · **baja afinidad** · **función** (isotipo) inadecuada · **escape antigénico** · **repertorio B** limitado · hace falta **otra respuesta** (CD8).
+H2: 6.3 VIH
+B: **VIH-1** (grupos **M, N, O, P**; M = pandemia; subtipos A–L + recombinantes **CRF/URF**) y **VIH-2**. Diversidad de **Env** + variación intrapaciente + **glicanos** → difícil inducir **anticuerpos ampliamente neutralizantes**.
+H2: 6.4 Cierre
+B: **El clon ya existía** · **brazos efectores** (CD4 coordina, CD8 mata, B anticuerpos) · **vacunar es preparar** (activa con memoria, pasiva sin ella).

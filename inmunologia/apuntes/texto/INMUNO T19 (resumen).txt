@@ -1,0 +1,286 @@
+TEMA 19 : INMUNIDAD ADAPTATIVA, MEMORIA Y
+VACUNAS (RESUMEN)
+2.º CURSO / PRIMER CUATRIMESTRE
+
+JAVIER FALERO ÁLVAREZ
+
+GRADO EN BIOQUÍMICA · INMUNOLOGÍA
+
+
+
+
+Lo que hay que saberse tal cual. Los dibujos grandes están en los apuntes completos; aquí van los dos que resumen
+
+el tema.
+
+
+Índice
+
+1     La idea del tema...........................................................................................................2
+2     Los brazos efectores....................................................................................................2
+3     La memoria..................................................................................................................3
+4     La inmunización...........................................................................................................4
+5     Las vacunas.................................................................................................................. 6
+6     Las vacunas en la población........................................................................................7
+
+
+
+
+1
+1. LA IDEA DEL TEMA
+
+En sencillo: reconocer, combatir y recordar; y aplicarlo a las vacunas.
+
+
+1.1 De la innata a la adaptativa
+
+    ● Innata: minutos/horas, receptores conservados, sin memoria. Adaptativa: días,
+
+       receptores muy diversos, memoria (T, B, anticuerpos).
+
+    ● El clon ya existía (selección clonal) → expansión → efectores → contracción →
+
+       memoria.
+
+
+1.2 Dos lugares
+
+    ● DC captura en el tejido → linfático → ganglio: T virgen + péptido–MHC +
+
+       coestimulación → expansión → efectores vuelven al tejido.
+
+
+
+2. LOS BRAZOS EFECTORES
+
+En sencillo: CD4 coordina, CD8 mata y B fabrica anticuerpos.
+
+
+2.1 Tres señales y ayuda CD4 IMP
+
+    ● Señal 1: TCR + péptido–MHC · Señal 2: CD28 + B7 (CD80/86) · Señal 3: citocinas
+
+       (orientan el programa).
+
+    ● El CD4 ayuda al CD8 a través de la APC: CD40L–CD40 (más coestimulación) + IL-2.
+
+
+2.2 El CTL IMP
+
+    ● Sinapsis → perforina (poros) + granzimas (apoptosis) · FasL–Fas (CD95) → FADD →
+
+       caspasas. Las dos → apoptosis.
+
+
+
+
+2
+2.3 Memoria o agotamiento IMP
+
+    ● Antígeno eliminado → contracción + memoria. Antígeno persistente →
+
+       agotamiento: PD-1, TIM-3, LAG-3, ↓ proliferación, citocinas y citotoxicidad
+
+       (funciones residuales).
+
+
+2.4 Respuesta B
+
+    ● Expansión → Tfh → centro germinal: hipermutación + selección (maduración de
+
+       afinidad) + cambio de clase → plasmáticas de larga vida + B memoria.
+
+
+2.5 Anticuerpos
+
+    ● Neutralización · FcR: fagocitosis o ADCC · complemento (IgM, algunas IgG → vía
+
+       clásica). Unirse ≠ proteger.
+
+
+
+3. LA MEMORIA
+
+En sencillo: recuerda solo lo que ya vio.
+
+
+3.1 Experimento X + Y IMP
+
+    ● Primar con X → memoria anti-X. Luego X + Y: X → secundaria (antes, más alta, más
+
+       afín); Y → primaria.
+
+    ● Demuestra especificidad, reexpansión de los B memoria y la base del refuerzo
+
+       vacunal.
+
+
+
+
+3
+                                    La memoria es específica.
+
+
+
+3.2 Contracción
+
+    ● T: la población efectora se reduce y quedan T memoria. B: plasmáticas de larga
+
+       vida (médula) + B memoria.
+
+
+
+4. LA INMUNIZACIÓN
+
+En sencillo: preparar la memoria antes de la infección.
+
+
+4.1 La viruela
+
+    ● Al-Razi (s. IX–X) la describe · Jenner 1796 vacunación · OMS 1967 intensifica · último
+
+       caso 1977 (Somalia) · erradicada 1980. La polio aún no.
+
+
+4.2 Impacto y factores IMP
+
+    ● Difteria, polio, rubéola, sarampión: caídas de casos de > 99 %.
+
+    ● Funciona mejor con poca latencia, poca variación antigénica y poca evasión.
+
+
+
+
+4
+4.3 Componentes
+
+    ● Antígeno (especificidad) · adyuvante (innata) · sistema de liberación. Ideal: eficaz,
+
+       segura, implementable (barata, estable, fácil).
+
+
+4.4 Activa y pasiva IMP
+
+    ● Activa: mis linfocitos → efectores + memoria; lenta, duradera. Pasiva: anticuerpos
+
+       ya hechos → inmediata, transitoria, sin memoria.
+
+    ● Activa natural (infección) · activa artificial (vacuna) · pasiva natural (IgG
+
+       placentaria, IgA del calostro) · pasiva artificial (suero, inmunoglobulina).
+
+
+
+
+                                 Los cuatro tipos de inmunización.
+
+
+
+4.5 Cuándo usar la pasiva
+
+    ● Inmunodeficiencia · toxinas y venenos · postexposición. Neutraliza ya, protege
+
+       ahora, no deja memoria.
+
+
+
+
+5
+5. LAS VACUNAS
+
+En sencillo: segura, que proteja bien y que se pueda usar.
+
+
+5.1 Criterios
+
+    ● ¿Segura? ¿Protege (anticuerpos, T o ambos; duradera)? ¿Se puede usar
+
+       (estabilidad, coste)?
+
+
+5.2 Plataformas IMP
+
+    ● Completo: bacterias muertas/atenuadas (BCG, cólera: protección corta) · virus
+
+       atenuados/muertos (polio, sarampión, rubéola, parotiditis, rabia, gripe: duradera).
+
+    ● Componente: toxoide (tétanos, difteria) + adyuvante · conjugada polisacárido +
+
+       proteína (Hib, neumococo; sin CTL) · recombinante (hepatitis B, VPH).
+
+    ● Genética: vector no replicante (adenovirus: COVID-19, ébola) · ADN (plásmido,
+
+       poco inmunógeno) · ARNm en LNP (COVID-19).
+
+
+5.3 Adyuvantes y conjugadas
+
+    ● Imitan PAMP → activan la innata → movilizan APC → amplifican T y B.
+
+    ● Sales de aluminio (alumbre) · emulsiones con escualeno: MF59, AS03 ·
+
+       liposomas. Ventajas: + inmunogenicidad, mejor en malos respondedores, ahorro
+
+       de dosis.
+
+    ● Conjugada: polisacárido (T-independiente) + proteína → el B recibe ayuda T →
+
+       cambio de clase y memoria.
+
+
+
+
+6
+5.4 ARNm IMP
+
+    ● Innata: TLR7/8 endosoma → IFN-I · Celular: proteasoma → MHC-I → CD8 ·
+
+       Humoral: MHC-II → CD4 → B → anticuerpos.
+
+    ● Nucleósidos modificados (↓ TLR7/8) · cap 5′, UTR, ORF, poly(A) (estabilidad y
+
+       traducción) · LNP (protege, endocitosis, salida al citoplasma).
+
+
+
+6. LAS VACUNAS EN LA POBLACIÓN
+
+En sencillo: inmunidad de rebaño, fallos y VIH.
+
+
+6.1 Inmunidad de rebaño
+
+    ● Suficientes inmunes → se cortan las cadenas de transmisión → protege a los
+
+       susceptibles. ↑ R₀ → ↑ proporción inmune necesaria.
+
+
+6.2 Fallo vacunal IMP
+
+    ● Cantidad insuficiente · duración limitada · baja afinidad · función (isotipo)
+
+       inadecuada · escape antigénico · repertorio B limitado · hace falta otra respuesta
+
+       (CD8).
+
+
+6.3 VIH
+
+    ● VIH-1 (grupos M, N, O, P; M = pandemia; subtipos A–L + recombinantes CRF/URF) y
+
+       VIH-2. Diversidad de Env + variación intrapaciente + glicanos → difícil inducir
+
+       anticuerpos ampliamente neutralizantes.
+
+
+6.4 Cierre
+
+    ● El clon ya existía · brazos efectores (CD4 coordina, CD8 mata, B anticuerpos) ·
+
+       vacunar es preparar (activa con memoria, pasiva sin ella).
+
+
+
+
+7
+
