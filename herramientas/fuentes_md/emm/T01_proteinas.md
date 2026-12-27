@@ -114,9 +114,9 @@ Esta es la primera gráfica del tema. Vamos a leerla paso a paso.
 
 ## 2.5 Los 20 aminoácidos, por familias
 
-Memorizar 20 dibujos sueltos no tiene sentido, porque la mayoría se obtienen unos de otros **cambiando un solo grupo**:
+Memorizar 20 dibujos sueltos no tiene sentido, porque la mayoría se obtienen unos de otros **cambiando un solo grupo**, como se ve en la figura.
 
-[[IMG img/emm01/f_familias.jpg 100%]]
+[[IMG img/emm01/f_familias.jpg 92%]]
 
 <p class="cap">Lo sombreado es la cadena lateral; el resto es la parte común.</p>
 
