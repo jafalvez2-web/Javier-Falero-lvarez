@@ -131,9 +131,11 @@ A('''<h3>Localización y función</h3>
 <li>Pero <b>no todos los hepatocitos están directamente inervados</b>. ¿Cómo responden los que no tienen nervio? El AMPc del hepatocito inervado <b>pasa por la sinapsis eléctrica</b> al de al lado, y también allí se produce la glucogenólisis; e incluso a un tercero.</li>
 <li>La prueba: en un ratón <i>knockout</i> sin las sinapsis eléctricas del hígado, las respuestas fallan. Ante una hipoglucemia, la glucosa sube, pero no hasta el nivel que debería.</li>
 </ol>
-<p>Así que existe un acoplamiento <b>metabólico</b> que no tiene nada que ver con la electricidad. De hecho, las señales de verdad entre hepatocitos no son eléctricas sino metabólicas: aunque se llame «sinapsis eléctrica» o <i>gap junction</i>, hay uniones que no tienen nada que ver con la electricidad.</p>
 ''')
 A(fig(F.fig_higado(), 'Acoplamiento metabólico en el hígado. Solo el primer hepatocito tiene terminal simpático; la adrenalina sube su AMPc (puntos rojos), que pasa por las sinapsis eléctricas a los hepatocitos vecinos, cada vez en menor cantidad. Todos los que reciben AMPc hacen glucogenólisis y sueltan glucosa a la sangre.'))
+A('''<p>Así que existe un acoplamiento <b>metabólico</b> que no tiene nada que ver con la electricidad. De hecho, las señales de verdad entre hepatocitos no son eléctricas sino metabólicas: aunque se llame «sinapsis eléctrica» o <i>gap junction</i>, hay uniones que no tienen nada que ver con la electricidad.</p>
+
+''')
 
 # =====================================================================================
 A('<h2>3.SINAPSIS QUÍMICAS: ESTRUCTURA</h2>\n')

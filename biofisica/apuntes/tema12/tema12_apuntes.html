@@ -690,18 +690,19 @@ table.tb td{border-bottom:1px solid #e6dccb;padding:5px 6px}
     }
     // parte un bloque cuando dejaría media página en blanco: lo que quepa se queda aquí;
     // nunca termina en un título, y el párrafo que presenta un dibujo se va con él (salvo último recurso)
-    function partir(items, estricto) {
+    function partir(items, estricto, antesFig) {
       for (var c = items.length - 1; c >= 1; c--) {
         if (isHead(items[c - 1])) continue;
         if (isHead(items[0]) && (c < 2 || c === 2 && (estricto || items[1].textContent.length < 300))) continue;   // un título con una sola línea no se queda solo al pie
         if (dosPuntos(items[c - 1])) continue;
         if (!items.slice(0, c).some(function (x) { return x.textContent.trim() || x.querySelector('svg,img'); })) continue;
-        if (isFig(items[c]) || esLeer(items[c])) continue;
+        if (esLeer(items[c]) || isFig(items[c]) && !antesFig) continue;
+        if (antesFig && !isFig(items[c])) continue;   // aquí solo se corta justo antes del dibujo
         if (estricto && !(isFloat(items[c - 1]) || /^\s*<b>/.test(items[c].innerHTML || ''))) continue;
         var pre = items.slice(0, c);
         if (put(pre)) {
           // un corte «bonito» que deja la página medio vacía no compensa: mejor otro corte
-          if (estricto && usado() < H * 0.6) { pre.forEach(function (x) { page.removeChild(x); }); return null; }
+          if (estricto && usado() < H * 0.6 || antesFig && usado() < H * 0.7) { pre.forEach(function (x) { page.removeChild(x); }); return null; }
           page._bloques.push(pre); return items.slice(c);
         }
       }
@@ -711,7 +712,7 @@ table.tb td{border-bottom:1px solid #e6dccb;padding:5px 6px}
     newPage();
     blocks.forEach(function (bl) {
       // un punto nuevo empieza página, salvo que la anterior se quede a medias (más de media página en blanco)
-      if (bl.h2 && !empty() && usado() > H * 0.62) newPage(true);
+      if (bl.h2 && !empty() && usado() > H * 0.7) newPage(true);
       else if (bl.h2 && !empty()) bl.items[0].style.marginTop = '9mm';
       if (colocar(bl.items)) return;
       var items = bl.items;
@@ -721,7 +722,10 @@ table.tb td{border-bottom:1px solid #e6dccb;padding:5px 6px}
         if (encajar(items, 0.6)) { page._bloques.push(items); return; }
         // si al pasar de página quedaría media página en blanco, se encogen más los dibujos
         if (usado() < H * 0.6 && encajar(items, 0.4)) { page._bloques.push(items); return; }
-        var resto = usado() < H * 0.6 ? (partir(items, true) || partir(items, false)) : null;
+        // primero: el texto rellena esta página y su dibujo abre la siguiente;
+        // si no, se corta por un buen sitio (antes de un párrafo en negrita o tras un dibujo)
+        var u0 = usado();
+        var resto = partir(items, false, true) || (u0 < H * 0.7 ? partir(items, true) : null) || (u0 < H * 0.6 ? partir(items, false) : null);
         if (resto) items = resto;
       }
       if (!empty()) {
@@ -734,7 +738,7 @@ table.tb td{border-bottom:1px solid #e6dccb;padding:5px 6px}
       // en negrita o después de un dibujo); solo si no hay ninguno, se separa en piezas
       var piezas = items.slice();
       while (empty()) {
-        var r2 = partir(piezas, true) || partir(piezas, false);
+        var r2 = partir(piezas, false, true) || partir(piezas, true) || partir(piezas, false);
         if (!r2) break;
         newPage(false);
         piezas = r2;
