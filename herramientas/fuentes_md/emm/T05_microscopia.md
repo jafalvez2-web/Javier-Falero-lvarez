@@ -8,9 +8,13 @@
 
 [[TOC]]
 
+<div class="idea" markdown="1">
+**Cómo leer estos apuntes.** De microscopía electrónica **solo ha caído una pregunta** (recordada por un compañero): reconocer que una imagen es de **TEM** y no de SEM, y explicarla. Lo que entra en esa respuesta lleva <span class="ex">📌 EXAMEN</span> en el título: TEM frente a SEM y la preparación de la muestra (tinción negativa o hielo). El resto lleva <span class="nx">📖 no ha caído</span>, y los detalles técnicos van en cajas grises «📖 SOLO LEER». Aun así, la crio-EM es la técnica estructural que más crece y puede caer en una gráfica de un paper (FSC, mapa a cierta resolución), así que el apartado 6 conviene entenderlo. Las figuras con ⚠️ las he calculado o dibujado yo.
+</div>
+
 <div class="newpage"></div>
 
-# 1.Por qué electrones y no luz
+# 1.Por qué electrones y no luz <span class="nx">📖 no ha caído</span>
 
 ## 1.1 Dónde encaja la microscopía electrónica
 
@@ -53,7 +57,9 @@ Los dos funcionan con **el mismo principio** (T5 diap. 8 y 47): una fuente, una 
 [[IMG img/emm05/d08.jpg 58%]]
 <p class="cap">Diapositiva del profesor (T5 diap. 8): microscopio óptico frente a electrónico. Las piezas son equivalentes; el electrónico está «al revés» (la fuente arriba) y todo va dentro de un tubo en vacío.</p>
 
-# 2.Cómo funciona un microscopio electrónico
+# 2.Cómo funciona un microscopio electrónico <span class="nx">📖 no ha caído</span>
+
+<div class="leer" markdown="1">
 
 ## 2.1 La fuente de electrones
 
@@ -67,6 +73,8 @@ En la diapositiva, con 200 kV los electrones van a **209 000 km/s (0,7 c)** y ti
 
 <div class="warn" markdown="1">
 ⚠️ **Todo va en vacío** (no lo dice la diapositiva, pero es clave): los electrones chocarían con las moléculas del aire y se dispersarían. Por eso la muestra no puede llevar agua líquida (se evaporaría en el vacío): o se **seca** (tinción negativa) o se **congela** (crio-EM). Es el problema central de la preparación de muestras (apartado 4).
+</div>
+
 </div>
 
 ## 2.2 Las lentes son imanes
@@ -83,7 +91,7 @@ Una **lente electromagnética** es una **bobina** de cobre por la que pasa corri
 [[IMG img/emm05/d11.jpg 58%]]
 <p class="cap">Diapositiva del profesor (T5 diap. 11, de myscope.training): óptica del TEM. El haz baja por la lente condensadora y la apertura, atraviesa la muestra y la lente objetivo forma la imagen: en foco, por debajo del foco o por encima (<i>over focus</i>).</p>
 
-# 3.TEM y SEM: cómo se forma la imagen
+# 3.TEM y SEM: cómo se forma la imagen <span class="ex">📌 EXAMEN</span>
 
 ## 3.1 Transmisión frente a barrido
 
@@ -98,8 +106,8 @@ Hay dos tipos de microscopio electrónico (T5 diap. 13):
 | Resolución | Hasta < 2 Å (crio-EM) | Unos nm |
 | Uso en biología estructural | **Sí: es el que se usa** (tinción negativa, crio-EM, tomografía) | No (células, tejidos, materiales) |
 
-[[IMG img/emm05/d13.jpg 55%]]
-<p class="cap">Diapositiva del profesor (T5 diap. 13): TEM (los electrones atraviesan la muestra y el detector está debajo) frente a SEM (se detectan los electrones retrodispersados y los secundarios).</p>
+[[IMG img/emm05/c5_temsem.jpg 100% fija]]
+<p class="cap">Izquierda: diapositiva del profesor (T5 diap. 13). Derecha, en 3D: en el **TEM** el haz baja por la columna, las lentes magnéticas (anillos de cobre) lo enfocan, **atraviesa** la muestra (muy fina) y forma la imagen en el detector **de debajo**: lo que se ve es una **proyección** de todo el espesor. En el **SEM** un haz muy fino **barre** la superficie punto a punto y un detector **al lado** recoge los electrones secundarios que salen de ella: se ve el **relieve**, no el interior. ⚠️ Dibujo propio.</p>
 
 <div class="examen" markdown="1">
 📌 **Ha salido en examen** (según recuerda un compañero, VIOQUE_2, pregunta 8): había que decir que la imagen era de **TEM**, «la SEM no entra». En el temario solo se estudia el TEM. Resuelto en **EX-1**.
@@ -132,7 +140,7 @@ La diapositiva 15 resume cómo se forma la imagen. Son las cinco ideas del tema:
 
 **El daño por radiación** es el problema de fondo de toda la técnica. Para no destruir la proteína hay que usar **muy pocos electrones** (dosis baja), y con pocos electrones la imagen tiene **muchísimo ruido**: la **relación señal-ruido (SNR)** de una sola molécula es bajísima. Por eso, como dice la conclusión del tema (T5 diap. 47), **los mayores problemas son el contraste y la relación señal-ruido**, y la solución es **promediar miles de imágenes** (apartado 6).
 
-# 4.Preparación de muestras
+# 4.Preparación de muestras <span class="ex">📌 EXAMEN</span>
 
 El problema: la proteína tiene que estar **en el vacío** del microscopio, y además, al ser de átomos ligeros (C, N, O, H), **casi no dispersa los electrones**: da muy poco contraste. Hay dos soluciones (T5 diap. 17–22).
 
@@ -152,9 +160,13 @@ Además de la baja resolución, **el agente de tinción puede alterar la muestra
 [[IMG img/emm05/d19.jpg 55%]]
 <p class="cap">Diapositiva del profesor (T5 diap. 19): artefactos de la tinción negativa. De arriba abajo: fiel al original; parte de la muestra no se ve (la tinción es heterogénea); la tinción no ha entrado en las cavidades; la muestra está distorsionada (aplastada) por el tratamiento.</p>
 
+<div class="leer" markdown="1">
+
 ## 4.2 Inclusión en azúcares (casi no se usa)
 
 Otra opción es incluir la muestra en una **disolución de azúcares** (glucosa, trehalosa) que la protege de la deshidratación (T5 diap. 20). El contraste se debe a la **mayor opacidad de la muestra** frente al azúcar. Se usó con la **bacteriorrodopsina** y la **tubulina**, pero **no se usa mucho actualmente**.
+
+</div>
 
 ## 4.3 Crio-EM: la muestra en hielo vítreo
 
@@ -173,8 +185,8 @@ La solución moderna es **congelar** la muestra **tan rápido** que el agua no t
 
 ## 4.4 Tinción negativa frente a crio-EM
 
-[[IMG img/emm05/f5_tincion.jpg 100%]]
-<p class="cap">Arriba: esquema de las dos preparaciones. Abajo: cómo se ven las micrografías, simuladas con la estructura de GroEL (1AON). En tinción negativa (A) se ven siluetas claras y nítidas. En crio-EM (B), las partículas se ven más oscuras que el fondo, con poco contraste y mucho ruido, pero con su estructura interna. ⚠️ Imágenes simuladas por mí.</p>
+[[IMG img/emm05/c5_tincion.jpg 100% fija]]
+<p class="cap">Arriba: esquema de las dos preparaciones. Abajo: cómo se ven las micrografías, simuladas con la estructura de GroEL (1AON). En tinción negativa (A) se ven siluetas claras y nítidas. En crio-EM (B), las partículas se ven más oscuras que el fondo, con poco contraste y mucho ruido, pero con su estructura interna. ⚠️ Imágenes simuladas por mí. A la derecha, en 3D, con la β-galactosidasa (PDB 5A1A): en **tinción negativa** la sal de uranilo (bolas negras) **rodea** la proteína y se seca hasta media altura, así que se ve su molde, no su interior; en **crio-EM** la proteína está entera, en su forma nativa, dentro de una capa de **hielo vítreo** (bolas azules, agua sin cristalizar). ⚠️ Dibujo propio.</p>
 
 | | **Tinción negativa** | **Crio-EM** |
 |---|---|---|
@@ -189,7 +201,7 @@ La solución moderna es **congelar** la muestra **tan rápido** que el agua no t
 **En la práctica se usan las dos:** primero tinción negativa para ver si la muestra es **homogénea** (partículas sueltas, del mismo tamaño, sin agregados), y después crio-EM para la estructura. Es como el **SEC** o el **DLS** del Tema 2: un control de calidad.
 </div>
 
-# 5.El contraste: de la fase a la intensidad
+# 5.El contraste: de la fase a la intensidad <span class="nx">📖 no ha caído</span>
 
 ## 5.1 Objetos opacos y objetos translúcidos
 
@@ -256,7 +268,7 @@ La posición de los ceros depende del **desenfoque**: más desenfoque → oscila
 **Lo que tienes que saber de la CTF** (sin fórmulas): el microscopio no transmite igual todos los detalles; hay tamaños que **no se ven** (ceros) y otros que salen **invertidos**. Se trabaja **desenfocado** para tener contraste, con **varios desenfoques**, y luego el ordenador **corrige la CTF** antes de promediar. Lo marca el PLAN de repaso como algo que se puede **saltar** en detalle.
 </div>
 
-# 6.Partículas aisladas: de miles de imágenes 2D a un mapa 3D
+# 6.Partículas aisladas: de miles de imágenes 2D a un mapa 3D <span class="nx">📖 no ha caído</span>
 
 ## 6.1 La idea: una proyección por cada orientación
 
@@ -349,14 +361,14 @@ En 30 años se pasó de **25 Å** (una mancha) a **menos de 3 Å** (cadenas late
 | **3–4 Å** | La **cadena principal** y las cadenas laterales **grandes** (Trp, Tyr, Phe, Arg) | **Construir el modelo atómico** |
 | **< 2,5 Å** | Casi todas las **cadenas laterales**, aguas, ligandos | Ver interacciones con detalle (como un buen cristal) |
 
-# 7.Tomografía electrónica
+# 7.Tomografía electrónica <span class="nx">📖 no ha caído</span>
 
 ## 7.1 Una sola muestra, muchas inclinaciones
 
 En la **tomografía** (crio-ET) no se promedian moléculas distintas: se toman **imágenes de la misma zona** de la muestra **inclinándola** poco a poco (por ejemplo de −60° a +60°, de 2° en 2°) y con esas proyecciones se reconstruye en 3D **ese trozo concreto** (T5 diap. 32). Es como un TAC de la muestra.
 
-[[IMG img/emm05/d32.jpg 55%]]
-<p class="cap">Diapositiva del profesor (T5 diap. 32): tomografía de macromoléculas por crio-EM. Se inclina el espécimen bajo el haz y la estructura 3D se reconstruye a partir de la colección de proyecciones.</p>
+[[IMG img/emm05/c5_tomo.jpg 100% fija]]
+<p class="cap">Izquierda: diapositiva del profesor (T5 diap. 32). Derecha, en 3D: la **misma muestra** (las bolas rojas son las partículas dentro del hielo) se inclina a −60°, 0° y +60° bajo el haz, que siempre baja vertical. En cada inclinación las partículas se proyectan en otra posición; juntando todas las proyecciones se reconstruye el volumen. No se puede pasar de unos ±60–70°, porque la muestra se vuelve demasiado gruesa: por eso falta información (la «cuña perdida»). ⚠️ Dibujo propio.</p>
 
 **Para qué sirve:** para objetos que **no son todos iguales** (virus pleomórficos, orgánulos, el interior de una **célula**). Se ven las macromoléculas **en su contexto celular (*in situ*)**. Si en el tomograma aparecen muchas copias de un mismo complejo, se pueden recortar y promediar (**promediado de subtomogramas**) para mejorar la resolución.
 
@@ -370,7 +382,7 @@ En la **tomografía** (crio-ET) no se promedian moléculas distintas: se toman *
 [[IMG img/emm05/d46.jpg 55%]]
 <p class="cap">Diapositiva del profesor (T5 diap. 46, Earl <i>et al.</i> 2017, <i>COSB</i>): estrategias para estudiar proteínas de membrana por crio-EM: en detergente, nanodiscos o liposomas, y tomografía con promediado de subtomogramas.</p>
 
-# 8.Cristales bidimensionales
+# 8.Cristales bidimensionales <span class="nx">📖 no ha caído</span>
 
 ## 8.1 Proteínas de membrana ordenadas en un plano
 
@@ -381,8 +393,8 @@ Las **proteínas de membrana** tienden a colocarse **en un mismo plano**, el de 
 
 Con un cristal 2D se combina **imagen y difracción de electrones**: las moléculas están todas en la misma orientación y repetidas miles de veces, así que el promediado es muy eficaz. Se ha usado con la **bacteriorrodopsina**, la **lactosa permeasa**, el complejo IV con citocromo c y la **ATP sintasa de Na⁺** de *Ilyobacter tartaricus* (T5 diap. 23, 41 y 44). ⚠️ La bacteriorrodopsina fue la primera proteína de membrana cuya estructura se vio, por cristalografía electrónica (Henderson y Unwin, 1975).
 
-[[IMG img/emm05/d44.jpg 55%]]
-<p class="cap">Diapositiva del profesor (T5 diap. 44, Vonck <i>et al.</i> 2002; Hakulinen <i>et al.</i> 2012): cristal 2D del componente F0 (el anillo c) de la ATP sintasa de Na⁺: micrografía, mapa de proyección con los anillos y estructura.</p>
+[[IMG img/emm05/c5_cristal2d.jpg 100% fija]]
+<p class="cap">Diapositiva del profesor (T5 diap. 44, Vonck <i>et al.</i> 2002; Hakulinen <i>et al.</i> 2012): cristal 2D del componente F0 (el anillo c) de la ATP sintasa de Na⁺: micrografía, mapa de proyección con los anillos y estructura. A la derecha, qué es un cristal 2D: **una sola capa** de proteína de membrana con las moléculas ordenadas en una red, aquí trímeros de **bacteriorrodopsina** como en la membrana púrpura (⚠️ dibujo propio con el PDB 1C3W y su simetría; la membrana púrpura real es una red parecida).</p>
 
 ## 8.2 Filtrado de la imagen con la transformada de Fourier
 
