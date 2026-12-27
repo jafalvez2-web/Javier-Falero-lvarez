@@ -9,7 +9,7 @@
 [[TOC]]
 
 <div class="idea" markdown="1">
-**Cómo leer estos apuntes.** Al lado de cada título va en rojo <span class="ex">· ha caído en examen</span> si ha salido en algún examen; en azul <span class="bx">· base para el examen</span> si no lo han preguntado directamente pero hace falta para contestar lo que sí cae; y en gris <span class="nx">· no ha caído</span> o <span class="nx">· solo leer</span> si nunca ha salido. Un subapartado sin marca lleva la de su sección. De este tema solo ha caído reconocer una imagen de **TEM** frente a SEM y explicarla. Las figuras con ⚠️ las he calculado o dibujado yo.
+De este tema solo ha caído reconocer una imagen de **TEM** frente a SEM y explicarla. Las figuras con ⚠️ las he calculado o dibujado yo.
 </div>
 
 <div class="newpage"></div>

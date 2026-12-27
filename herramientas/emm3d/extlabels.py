@@ -37,9 +37,9 @@ for n in names:
     for l in L:
         ax, ay = l['x']*sc, l['y']*sc
         dx, dy = (ax - cx)/max(1, x1 - x0), (ay - cy)/max(1, y1 - y0)
-        side.append('r' if dx >= 0 and abs(dx) >= abs(dy)*0.8 else 'l' if dx < 0 and abs(dx) >= abs(dy)*0.8 else ('b' if dy > 0 else 't'))
+        side.append(l['side'] if l.get('side') else 'r' if dx >= 0 and abs(dx) >= abs(dy)*0.8 else 'l' if dx < 0 and abs(dx) >= abs(dy)*0.8 else ('b' if dy > 0 else 't'))
     M = 40                                                     # margen entre el dibujo y las etiquetas (px)
-    wtxt = {i: max(len(s) for s in L[i]['t'].split('\n'))*fs[i]*200/72*0.56 for i in range(len(L))}
+    wtxt = {i: max(len(s) for s in L[i]['t'].split('\n'))*fs[i]*200/72*0.64 for i in range(len(L))}
     padL = max([wtxt[i] for i in range(len(L)) if side[i] == 'l'] + [0]) + (M if 'l' in side else 0)
     padR = max([wtxt[i] for i in range(len(L)) if side[i] == 'r'] + [0]) + (M if 'r' in side else 0)
     padT = max([lh[i] for i in range(len(L)) if side[i] == 't'] + [0]) + (M if 't' in side else 0)
