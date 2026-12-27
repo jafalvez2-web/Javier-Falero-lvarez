@@ -110,7 +110,7 @@ x_cd: { w: 1200, h: 720, build: function (T, S, H) {
 } },
 
 // ---------- IR: vibración del C=O y puente de H ----------
-x_ir: { w: 1150, h: 620, build: function (T, S, H) {
+x_ir: { w: 1600, h: 720, build: function (T, S, H) {
   const at = (p, el) => H.sphere(p, { C: 0.32, O: 0.3, N: 0.3, H: 0.18 }[el], { C: '#555', O: '#e8202a', N: '#1f3fd1', H: '#f0f0f0' }[el]);
   const bond = (a, b, dbl) => { if (!dbl) H.cyl(a, b, 0.09, '#9a9a9a'); else { H.cyl([a[0] - 0.12, a[1], a[2]], [b[0] - 0.12, b[1], b[2]], 0.07, '#9a9a9a'); H.cyl([a[0] + 0.12, a[1], a[2]], [b[0] + 0.12, b[1], b[2]], 0.07, '#9a9a9a'); } };
   // enlace peptídico de arriba
@@ -126,14 +126,14 @@ x_ir: { w: 1150, h: 620, build: function (T, S, H) {
   // muelle conceptual a la derecha
   const sp = []; for (let i = 0; i <= 200; i++) { const t = i / 200; sp.push([4.2 + 0.25 * Math.cos(t * 12 * 6.283), 1.6 - t * 2.4, 0.25 * Math.sin(t * 12 * 6.283)]); }
   H.sphere([4.2, 1.9, 0], 0.4, '#555'); H.tube(sp, 0.04, '#888'); H.sphere([4.2, -1.1, 0], 0.38, '#e8202a'); H.arrow([4.9, 1.0, 0], [4.9, -0.6, 0], 0.03, '#d01010'); H.arrow([4.9, -0.6, 0], [4.9, 1.0, 0], 0.03, '#d01010');
-  return { cam: [0.6, 0.4, 11.5], target: [0.4, 0.2, 0], fov: 42, title: 'IR: la banda amida I es el «muelle» C=O del enlace peptídico',
+  return { cam: [2.6, 0.4, 11.5], target: [2.4, 0.2, 0], fov: 42, title: 'IR: la banda amida I es el «muelle» C=O del enlace peptídico',
     labels: [
       { at: [-1.6, 1.6, 0], t: 'C del carbonilo', dx: -150, dy: -60, w: 120 },
       { at: [-1.6, 0.35, 0], t: '<b>O</b> del C=O', dx: -170, dy: 0, w: 100, c: '#c01818' },
-      { at: [-1.15, 0.6, 0.4], t: 'el C=O se <b>estira y se encoge</b>: absorbe IR a <b>1600–1700 cm⁻¹</b> (amida I)', dx: 250, dy: -40, w: 230, c: '#c01818' },
-      { at: [-1.6, -0.2, 0], t: '<b>puente de H</b> con un N–H de otra parte de la cadena', dx: 230, dy: 40, w: 210, c: '#1f6fd1' },
+      { at: [-1.15, 0.6, 0.4], t: 'el C=O se <b>estira y se encoge</b>: absorbe IR a <b>1600–1700 cm⁻¹</b> (amida I)', dx: 330, dy: -175, w: 300, c: '#c01818' },
+      { at: [-1.6, -0.2, 0], t: '<b>puente de H</b> con un N–H de otra parte de la cadena', dx: 290, dy: 190, w: 250, c: '#1f6fd1' },
       { at: [-0.3, 2.7, 0], t: 'N–H', dx: -70, dy: -50, w: 60 },
-      { at: [4.2, 0.4, 0], t: 'como un <b>muelle</b>: el puente de H lo «afloja» y baja su frecuencia. Cada estructura tiene sus puentes → su frecuencia: <b>hélice ≈ 1650–1658</b>, <b>lámina ≈ 1620–1640</b>, amiloide ≈ 1615–1630', dx: 120, dy: 230, w: 330 },
+      { at: [4.2, 0.4, 0], t: 'como un <b>muelle</b>: el puente de H lo «afloja» y baja su frecuencia. Cada estructura tiene sus puentes → su frecuencia: <b>hélice ≈ 1650–1658</b>, <b>lámina ≈ 1620–1640</b>, amiloide ≈ 1615–1630', dx: 340, dy: 0, w: 340 },
     ] };
 } },
 

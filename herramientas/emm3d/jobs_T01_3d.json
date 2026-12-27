@@ -86,7 +86,7 @@
      "resi": 126,
      "atom": "N"
     },
-    "text": "N-terminal (\u03b4+)",
+    "text": "N-terminal (δ+)",
     "bg": "#cfe8ff",
     "off": {
      "x": 0,
@@ -98,7 +98,7 @@
      "resi": 145,
      "atom": "C"
     },
-    "text": "C-terminal (\u03b4\u2212)",
+    "text": "C-terminal (δ−)",
     "bg": "#ffd6d6",
     "off": {
      "x": 0,
@@ -192,25 +192,27 @@
      "resi": 1,
      "atom": "N"
     },
-    "text": "N-terminal \u2192",
-    "bg": "#d9f3f6",
-    "off": {
-     "x": -30,
-     "y": -25
-    }
+    "text": "N-terminal",
+    "bg": "#d9f3f6"
    },
    {
     "sel": {
      "resi": 20,
      "atom": "C"
     },
-    "text": "\u2190 C-terminal",
-    "bg": "#d9f3f6",
-    "off": {
-     "x": -30,
-     "y": 25
-    }
+    "text": "C-terminal",
+    "bg": "#d9f3f6"
    }
+  ],
+  "callout": true,
+  "sel": {
+   "resi": "1-20"
+  },
+  "rot": [
+   [
+    "z",
+    -90
+   ]
   ]
  },
  {

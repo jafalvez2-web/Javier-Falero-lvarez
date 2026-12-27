@@ -200,7 +200,7 @@ wl = np.linspace(420, 680, 500)
 emD = np.where(wl < 520, g(wl, 520, 18), g(wl, 520, 30)); abA = np.where(wl < 590, g(wl, 590, 25), g(wl, 590, 14))
 a1.plot(wl, emD, color=GRN, lw=2.4, label='emisión del donador'); a1.plot(wl, abA, color=RED, lw=2.4, label='absorción del aceptor')
 a1.fill_between(wl, 0, np.minimum(emD, abA), color=ORA, alpha=0.6, label='solapamiento')
-a1.set_xlabel('λ (nm)'); a1.set_yticks([]); a1.legend(frameon=False, fontsize=8.5); a1.set_title('Requisito 1: que los espectros se solapen', fontsize=10); sty(a1)
+a1.set_xlabel('λ (nm)'); a1.set_yticks([]); a1.set_xlim(420, 780); a1.legend(frameon=False, fontsize=8.5, loc='center right'); a1.set_title('Requisito 1: que los espectros se solapen', fontsize=10); sty(a1)
 # b) E frente a r
 a2 = fig.add_axes([0.57, 0.58, 0.4, 0.36])
 r = np.linspace(0, 12, 300); R0 = 5.0
@@ -281,7 +281,7 @@ beta = g(wl, 196, 5, 3.0) - g(wl, 217, 7, 1.9)
 coil = -g(wl, 199, 5.5, 4.2) + g(wl, 218, 6, 0.35)
 ax.plot(wl, alpha, color=RED, lw=2.6, label='hélice α'); ax.plot(wl, beta, color=TUR, lw=2.6, label='lámina β'); ax.plot(wl, coil, color='k', lw=2.4, label='desordenado (ovillo)')
 ax.axhline(0, color=GR, lw=0.8)
-for x, t, c, y in [(208, '208', RED, -4.4), (222, '222', RED, -4.4), (217, '217', TUR, -2.6), (199, '200', 'k', -5.0), (191, '190', RED, 7.4), (196, '195', TUR, 3.6)]:
+for x, t, c, y in [(208, '208', RED, -4.95), (222, '222', RED, -4.95), (217, '217', TUR, -2.6), (199, '200', 'k', -5.0), (191, '190', RED, 7.4), (196, '195', TUR, 3.6)]:
     ax.text(x, y, t, ha='center', color=c, fontsize=9, fontweight='bold')
 ax.set_xlabel('λ (nm)'); ax.set_ylabel('[θ] (× 10⁴ deg cm² dmol⁻¹)'); ax.legend(frameon=False, fontsize=9); ax.set_xlim(185, 250); ax.set_ylim(-5.6, 8); sty(ax)
 fig.tight_layout(); save(fig, 'f_cd_ref')
@@ -296,7 +296,7 @@ wl2 = np.linspace(250, 320, 300)
 nat = -g(wl2, 292, 2.5, 0.9) - g(wl2, 284, 3, 0.7) + g(wl2, 270, 5, 0.5) - g(wl2, 262, 3, 0.25)
 a2.plot(wl2, nat, color=PUR, lw=2.6, label='plegada: bandas finas (Trp, Tyr, S–S\nfijos en un entorno quiral)')
 a2.plot(wl2, 0.06 * np.sin(wl2 / 6), color='k', lw=2.2, label='desplegada: casi plana')
-a2.axhline(0, color=GR, lw=0.8); a2.set_xlabel('λ (nm)'); a2.set_ylabel('[θ]'); a2.legend(frameon=False, fontsize=8.2, loc='lower left'); a2.set_title('UV cercano (250–320 nm): estructura terciaria', fontsize=10); sty(a2)
+a2.axhline(0, color=GR, lw=0.8); a2.set_xlabel('λ (nm)'); a2.set_ylabel('[θ]'); a2.legend(frameon=False, fontsize=8.2, loc='upper right'); a2.set_title('UV cercano (250–320 nm): estructura terciaria', fontsize=10); sty(a2)
 fig.tight_layout(); save(fig, 'f_cd_cercano')
 
 # ======================= 14. Desnaturalización seguida por CD a 222 nm =======================

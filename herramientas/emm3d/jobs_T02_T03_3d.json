@@ -174,8 +174,7 @@
     "b": {
      "resi": 150,
      "atom": "CA"
-    },
-    "text": "r ≈ 3,6 nm"
+    }
    }
   ],
   "labels": [
@@ -185,11 +184,7 @@
      "atom": "CA"
     },
     "text": "donador (S44C)",
-    "bg": "#d8f3dc",
-    "off": {
-     "x": 0,
-     "y": -38
-    }
+    "bg": "#d8f3dc"
    },
    {
     "sel": {
@@ -197,13 +192,21 @@
      "atom": "CA"
     },
     "text": "aceptor (I150C)",
-    "bg": "#ffd6d6",
-    "off": {
-     "x": 40,
-     "y": 55
-    }
+    "bg": "#ffd6d6"
+   },
+   {
+    "sel": {
+     "resi": [
+      44,
+      150
+     ],
+     "atom": "CA"
+    },
+    "text": "r ≈ 3,6 nm",
+    "bg": "#ffffff"
    }
-  ]
+  ],
+  "callout": true
  },
  {
   "name": "r3_alfa",
@@ -250,55 +253,35 @@
      "resn": "CU"
     },
     "text": "Cu",
-    "bg": "#bdeee5",
-    "off": {
-     "x": 0,
-     "y": -40
-    }
+    "bg": "#bdeee5"
    },
    {
     "sel": {
      "resi": 37,
      "atom": "CA"
     },
-    "text": "His37",
-    "off": {
-     "x": -70,
-     "y": -20
-    }
+    "text": "His37"
    },
    {
     "sel": {
      "resi": 84,
      "atom": "CA"
     },
-    "text": "Cys84",
-    "off": {
-     "x": -70,
-     "y": 25
-    }
+    "text": "Cys84"
    },
    {
     "sel": {
      "resi": 87,
      "atom": "CA"
     },
-    "text": "His87",
-    "off": {
-     "x": 60,
-     "y": -30
-    }
+    "text": "His87"
    },
    {
     "sel": {
      "resi": 92,
      "atom": "CA"
     },
-    "text": "Met92",
-    "off": {
-     "x": 60,
-     "y": 30
-    }
+    "text": "Met92"
    }
   ],
   "rot": [
@@ -306,7 +289,8 @@
     "y",
     180
    ]
-  ]
+  ],
+  "callout": true
  },
  {
   "name": "r2_hb",
@@ -340,12 +324,10 @@
     },
     "text": "Tyr48 → pCMF",
     "bg": "#ffe08a",
-    "off": {
-     "x": 0,
-     "y": -30
-    }
+    "color": "#b8860b"
    }
-  ]
+  ],
+  "callout": true
  },
  {
   "name": "r2_cytc",

@@ -131,11 +131,8 @@ def f3_quiral():
             p = c + 1.25 * dv
             ax.plot(*zip(c, p), color='#777', lw=4)
             ball(ax, p, r, col)
-            TX.append((p + 0.85 * dv + [0, 0, 0.1], name))
+            TX.append((p, c, name))
         ax.text(cx, 0, -2.4, lab, ha='center', fontsize=12, fontweight='bold')
-        ax.text(cx, -0.3, -0.75, 'Cα', fontsize=11, color='#333', ha='center')
-    for q, name in TX:
-        ax.text(*q, name, fontsize=12, ha='center', fontweight='bold', zorder=50, bbox=dict(fc='white', ec='none', alpha=0.75, pad=1))
     X, Z = np.meshgrid([0, 0], [-1.6, 1.8]); Y = np.array([[-1.4, 1.4], [-1.4, 1.4]])
     ax.add_collection3d(Poly3DCollection([[(0, -1.4, -1.6), (0, 1.4, -1.6), (0, 1.4, 1.8), (0, -1.4, 1.8)]], facecolor='#bfe3f0', alpha=0.35, edgecolor='#88aabb'))
     ax.text(0, 0, 2.15, 'espejo', ha='center', color='#557')
@@ -145,7 +142,14 @@ def f3_quiral():
         ax.set_box_aspect((9.2, 4, 5), zoom=1.12)
     except Exception:
         pass
-    fig.suptitle('Un Cα con 4 grupos distintos es quiral: L y D no se pueden superponer, como tus dos manos', fontsize=12)
+    fig.suptitle('Un Cα (bola negra del centro) con 4 grupos distintos es quiral: L y D no se pueden superponer, como tus dos manos', fontsize=12)
+    # etiquetas en 2D, empujadas hacia fuera desde el Cα en la proyección: nunca encima de una bola
+    from mpl_toolkits.mplot3d import proj3d
+    fig.canvas.draw(); M = ax.get_proj()
+    for p, c, name in TX:
+        x1, y1, _ = proj3d.proj_transform(*p, M); x0, y0, _ = proj3d.proj_transform(*c, M)
+        d1 = ax.transData.transform((x1, y1)); d0 = ax.transData.transform((x0, y0)); v = d1 - d0; v = v / (np.hypot(*v) + 1e-9)
+        ax.annotate(name, (x1, y1), xytext=(v[0] * 34, v[1] * 30), textcoords='offset points', ha='center', va='center', fontsize=12, fontweight='bold', zorder=50)
     save(fig, 'f3_quiral')
 
 
@@ -173,9 +177,8 @@ def f_cd_estructuras():
         a1.axis('off'); a1.set_title(t, fontsize=12.5, color=col, fontweight='bold')
         a2 = fig.add_axes([0.04 + i * 0.33, 0.07, 0.26, 0.33])
         a2.plot(lam, y, color=col, lw=2.5); a2.axhline(0, color='#999', lw=0.8)
-        a2.set_xlabel('λ (nm)'); a2.set_ylim(-45, 75); a2.set_yticks([0])
+        a2.set_xlabel('λ (nm)   ·   mínimo(s): ' + mins + ' nm'); a2.set_ylim(-45, 75); a2.set_yticks([0])
         a2.set_ylabel('[θ]')
-        a2.text(0.5, 0.06, 'mínimo(s): ' + mins + ' nm', transform=a2.transAxes, ha='center', fontsize=10.5)
         for s in ('top', 'right'):
             a2.spines[s].set_visible(False)
     save(fig, 'f_cd_estructuras')
@@ -202,14 +205,14 @@ def f3_nanodisco():
         t = np.linspace(0, 2 * np.pi, 120)
         for z in (-0.6, 0.6):
             ax.plot((R + 0.35) * np.cos(t), (R + 0.35) * np.sin(t), z, color='#7a3fc0', lw=6, alpha=0.9)
-        ax.text(R + 0.9, 0, 1.6, 'MSP\n(cinturón, con Trp)', color='#7a3fc0', fontsize=9.5)
+        ax.text(R + 1.5, -0.6, 1.9, 'MSP\n(cinturón, con Trp)', color='#7a3fc0', fontsize=9.5, zorder=30)
         # dominio PH
         cz = 3.0 if con else 4.4
         ball(ax, np.array([0.6, 0, cz]), 1.25, '#e8a0a0')
         ax.scatter([0.6], [-1.05], [cz - 0.6], s=160, marker='*', color='#7a3fc0', depthshade=False)
         ax.text(0.6, -1.4, cz + 1.7, 'dominio PH (★ = Trp)', ha='center', fontsize=10)
         if con:
-            ax.text(-6.5, -3, 1.0, 'PI4P (amarillo)', color='#b07800', fontsize=10)
+            ax.text(-5.6, -3, 1.0, 'PI4P\n(amarillo)', color='#b07800', fontsize=10, ha='right', zorder=30)
         ax.set_axis_off(); ax.view_init(elev=18, azim=-60)
         ax.set_xlim(-5, 7); ax.set_ylim(-5, 5); ax.set_zlim(-2.5, 6)
         try:

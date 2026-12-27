@@ -69,7 +69,7 @@ a2.plot(x, np.where(x < 0.3, 1.5, np.where(x < 1, 1.5 + 0.5 * np.log(x / 0.3) / 
 a2.set_xscale('log'); a2.set_xlabel('[surfactante] (mM, escala log)'); a2.set_ylabel('Fluorescencia de Trp'); a2.set_yticks([])
 for s in ['top', 'right']: a2.spines[s].set_visible(False)
 a2.legend(frameon=False, fontsize=9, ncol=4, loc='upper left')
-a2.text(0.012, 1.0, '①', fontsize=12, color=BR); a2.text(0.12, 2.6, '②', fontsize=12, color=BR); a2.text(4, 3.4, '③', fontsize=12, color=BR)
+a2.text(0.012, 1.0, '①', fontsize=12, color=BR); a2.text(0.15, 3.6, '②', fontsize=12, color=BR); a2.text(6, 3.75, '③', fontsize=12, color=BR)
 a2.set_ylim(0.6, 4.8)
 fig.savefig(OUT + 'f_ene26_esquema.png', dpi=130, bbox_inches='tight', facecolor='white')
 print('ok')

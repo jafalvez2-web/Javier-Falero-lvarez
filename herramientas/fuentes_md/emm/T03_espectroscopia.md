@@ -414,7 +414,7 @@ En el **UV cercano** absorben los **aromáticos** (π→π*, 250–300 nm) y los
 
 Un enlace entre dos átomos se comporta como un **muelle** con dos bolas: si lo estiras, tira hacia atrás con una fuerza proporcional a lo que lo has estirado (**ley de Hooke, F = −k·Δx**). Así que **vibra** con una frecuencia que depende de lo **duro** que sea el muelle (la constante de fuerza **k**, mayor en un doble enlace que en uno sencillo) y de lo **pesadas** que sean las bolas (la masa **m**): **ω₀ = √(k/m)** (el oscilador armónico simple). La luz infrarroja tiene justo la energía de estas vibraciones, y cada enlace absorbe a **su** frecuencia.
 
-[[IMG img/emm03/x_ir.jpg 64% fija]]
+[[IMG img/emm03/x_ir.jpg 80% fija]]
 
 Dos cosas de la diapositiva:
 
