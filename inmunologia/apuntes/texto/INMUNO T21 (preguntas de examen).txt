@@ -1,0 +1,656 @@
+TEMA 21 : PREGUNTAS DE EXAMEN RESUELTAS
+2.º CURSO / PRIMER CUATRIMESTRE
+
+JAVIER FALERO ÁLVAREZ
+
+GRADO EN BIOQUÍMICA · INMUNOLOGÍA
+
+
+
+
+Fuentes: PREGUNTAS POR TEMAS 1 y 2 (PT1, PT2) y exámenes E19 y F21. Del tema solo ha caído la pregunta de los
+
+reguladores del complemento; el resto son las preguntas de desarrollo más probables. Respuestas de unas 300-350
+
+palabras sacadas de los apuntes del Tema 21. El tercer test (3 de diciembre) tiene 30 preguntas tipo test (5 puntos),
+
+emparejamiento (2 puntos) y 3 preguntas de desarrollo por profesor, de las que se eligen 2 (1,5 puntos cada una).
+
+
+Índice
+
+1     Preguntas de desarrollo que han caído....................................................................... 2
+2     Preguntas de desarrollo probables.............................................................................4
+3     Preguntas de emparejamiento....................................................................................9
+4     Preguntas tipo test de práctica.................................................................................. 13
+      Soluciones de los ejercicios de emparejamiento......................................................16
+
+
+
+
+1
+1. PREGUNTAS DE DESARROLLO QUE HAN CAÍDO
+
+1.1 Diga las funciones de los siguientes inhibidores del complemento:
+
+C1-INH, MCP, DAF, factor H, factor I, C4BP, CR1 y CD59
+
+📝 Ha caído en: PT1.
+En los apuntes: Tema 21, apartados 2.1 a 2.6.
+
+
+El complemento es una cascada que se amplifica sola, y el C3b puede unirse a cualquier
+
+superficie. Por eso necesita frenos que permitan una activación intensa sobre el microbio
+
+y transitoria sobre las células propias. La regulación combina la inestabilidad de los
+
+complejos enzimáticos con inhibidores solubles y proteínas de membrana que actúan
+
+en serie, desde el inicio de la cascada hasta el MAC.
+
+En el inicio, el inhibidor de C1 (C1-INH) inactiva a C1r y C1s, favorece su separación de
+
+C1q e inhibe también las MASP de la vía de las lectinas, de modo que la señal no progresa
+
+hacia C4 y C2.
+
+Sobre las convertasas actúan varios reguladores. El DAF (CD55), anclado por GPI, acelera
+
+el decaimiento de las convertasas C4b2a y C3bBb: el C2a o el Bb se sueltan. El CR1 hace lo
+
+mismo y además es receptor del C3b y el C4b: tiene un doble papel. La C4BP (soluble) se
+
+une al C4b y favorece su decaimiento. El factor H (soluble) compite con el factor B por el
+
+C3b y frena la vía alternativa. La MCP (CD46), de membrana, no deshace la convertasa: es
+
+cofactor.
+
+El factor I es una proteasa que corta el C3b o el C4b, pero solo si tiene un cofactor: el
+
+factor H, la C4BP, el CR1 o el CD46. Convierte el C3b en iC3b, que ya no puede formar
+
+convertasas, aunque sigue unido a la superficie y actúa como opsonina reconocida por
+
+CR3 y CR4. Así se corta el bucle de amplificación sin perder la opsonización.
+
+
+
+
+2
+En la fase terminal, el CD59 (protectina), anclado por GPI a la membrana propia, se une al
+
+complejo C5b-8 y bloquea el paso C8 → C9, de modo que el C9 no polimeriza y no se forma
+
+el poro. En el plasma, la vitronectina (antigua proteína S) y la clusterina secuestran el
+
+C5b-7 soluble para que no se inserte en las membranas.
+
+Estas proteínas las tienen nuestras células pero no los microbios, y por eso el
+
+complemento solo progresa sobre los patógenos. Su importancia se ve en la
+
+hemoglobinuria paroxística nocturna: la pérdida de CD55 y CD59 deja a los eritrocitos
+
+sin protección y se produce una hemólisis por complemento.
+
+Esquema para dibujar en el examen (para copiarlo a mano junto a la respuesta):
+
+
+
+
+3
+2. PREGUNTAS DE DESARROLLO PROBABLES
+
+2.1 Regulación de la respuesta humoral por anticuerpos: FcγRIIB y redes
+
+idiotípicas
+
+En los apuntes: Tema 21, apartados 1.2, 3.1, 3.2 y 5.3.
+
+
+Una respuesta inmunitaria se apaga de dos formas. En la regulación pasiva, al eliminarse
+
+el antígeno disminuyen las señales de activación y supervivencia y la respuesta se contrae.
+
+En la regulación activa actúan receptores inhibidores, citocinas reguladoras y Treg. Los
+
+propios anticuerpos participan en esta regulación activa.
+
+El mecanismo principal es la retroalimentación negativa por el FcγRIIB (CD32B), un
+
+receptor inhibidor para el Fc de la IgG presente en los linfocitos B. Cuando todavía no hay
+
+anticuerpos, el antígeno libre se une al BCR y los ITAM de Igα/Igβ, fosforilados por cinasas
+
+Src, reclutan Syk y activan al linfocito B. Cuando ya se ha producido IgG, ocurre en tres
+
+pasos. Primero, la IgG secretada se une al antígeno y forma un inmunocomplejo.
+
+Segundo, el inmunocomplejo co-liga los receptores: el BCR reconoce el antígeno y el
+
+FcγRIIB reconoce el Fc de la IgG unida, de modo que ambos quedan juntos. Tercero, el
+
+ITIM del FcγRIIB se fosforila y recluta SHIP-1, una fosfatasa de lípidos que reduce el PIP3 de
+
+la membrana y frena la señal del BCR. Así, la IgG ya producida limita la activación adicional
+
+de nuevos linfocitos B frente al mismo antígeno: cuantos más anticuerpos hay, menos se
+
+activa la respuesta.
+
+
+
+
+4
+El segundo mecanismo es el modelo de las redes idiotípicas, propuesto por Jerne. Parte
+
+de que la región variable de una inmunoglobulina es tan particular que puede ser
+
+reconocida como antígeno: sus determinantes forman el idiotipo. Un clon B produce un
+
+Ac1 que reconoce el antígeno; otro clon puede producir un Ac2 anti-idiotipo que
+
+reconoce el idiotipo de Ac1. Este Ac2 puede bloquear al Ac1, frenando la respuesta, o
+
+imitar parcialmente al antígeno, lo que se llama imagen interna. El idiotipo existe, pero
+
+la red de Jerne es un modelo histórico, no el regulador central de la inmunidad. El freno
+
+real y bien demostrado es el FcγRIIB, que forma parte de una lógica general: los receptores
+
+con ITIM reclutan fosfatasas que contrarrestan la señal de los receptores con ITAM.
+
+Esquema para dibujar en el examen (para copiarlo a mano junto a la respuesta):
+
+
+
+
+5
+2.2 Regulación de los linfocitos T: CTLA-4, PD-1 y linfocitos T reguladores
+
+En los apuntes: Tema 21, apartados 4.1 a 4.5.
+
+
+La activación del linfocito T virgen necesita dos señales: el reconocimiento del péptido en
+
+el MHC por el TCR y la coestimulación B7–CD28, que aumenta la supervivencia, la IL-2 y la
+
+proliferación. Si el TCR se activa sin la señal 2, el T puede quedar anérgico, es decir, sin
+
+respuesta funcional al antígeno, que no es lo mismo que morir ni que agotarse. Una vez
+
+activado, el propio programa del T incluye sus frenos: a las 24-48 horas aumentan CTLA-4
+
+y PD-1.
+
+El CTLA-4 frena la coestimulación. Compite con CD28 por CD80/CD86 (B7) con mayor
+
+afinidad, y además retira el B7 de la superficie de la APC por transendocitosis: el linfocito
+
+T se lleva las moléculas B7 a su interior. La APC queda con menos coestimulación
+
+disponible para los demás T. El CTLA-4 inhibe, pero no tiene ITIM: su efecto se basa en
+
+limitar la señal de CD28. Destaca durante la activación inicial, en los órganos linfoides.
+
+El PD-1 actúa desde dentro de la célula. Al unirse a PD-L1 o PD-L2, sus motivos ITIM e
+
+ITSM se fosforilan y reclutan la fosfatasa SHP-2, que desfosforila los intermediarios del TCR
+
+y de CD28 y atenúa su señal. Cobra relevancia en los tejidos y en las respuestas
+
+persistentes, como las infecciones crónicas.
+
+Las Treg FOXP3⁺, de origen tímico o periférico, limitan la activación por varios mecanismos:
+
+expresan CTLA-4, producen IL-10 y TGF-β y captan IL-2, dejándola sin disponibilidad para
+
+los T efectores. La IL-10, mediante STAT3, reduce la producción de citocinas inflamatorias y
+
+la activación de las APC. El TGF-β con IL-2 favorece la diferenciación a Treg, mientras que
+
+con IL-6 favorece Th17. Las Treg mantienen la tolerancia frente a lo propio, los alimentos
+
+y la microbiota.
+
+En conjunto, estos frenos permiten que la respuesta T sea eficaz sin dañar los tejidos
+
+propios, y que al final se contraiga conservando la memoria.
+
+
+
+
+6
+Esquema para dibujar en el examen (para copiarlo a mano junto a la respuesta):
+
+
+
+
+2.3 Señales activadoras e inhibidoras: motivos ITAM e ITIM
+
+En los apuntes: Tema 21, apartados 5.1 a 5.3.
+
+
+Los receptores inmunitarios regulan la respuesta mediante motivos citoplasmáticos que,
+
+al fosforilarse en tirosina, reclutan enzimas distintas: fosforilar un motivo puede iniciar una
+
+señal activadora o reclutar un freno.
+
+El ITAM tiene la secuencia YxxL/I – x₆₋₈ – YxxL/I, con dos tirosinas. Suele estar en cadenas
+
+asociadas al receptor: CD3 y ζ en el TCR, Igα/Igβ en el BCR y cadenas señalizadoras en el
+
+FcεRI de los mastocitos y el FcγRI de las células mieloides. La activación sigue cuatro
+
+pasos. En el reconocimiento, el ligando organiza el complejo receptor. En la fosforilación,
+
+cinasas de la familia Src (como Lck en el T) fosforilan las dos tirosinas. En el
+
+reclutamiento, ZAP-70 (en el TCR) o Syk (en el BCR y el FcεRI) se unen al ITAM con sus dos
+
+dominios SH2. En la propagación, fosforilan adaptadores y enzimas que activan tres vías:
+
+Ca²⁺/calcineurina → NFAT, DAG/PKC → NF-κB y RAS/MAPK → AP-1. El ITAM no es una
+
+enzima: es el punto de anclaje de las cinasas.
+
+
+
+
+7
+El ITIM tiene la secuencia (I/V/L)xYxx(L/V), con una tirosina. También lo fosforilan las
+
+cinasas Src, pero recluta fosfatasas: las SHP-1/2 desfosforilan proteínas y la SHIP
+
+desfosforila lípidos como el PIP3. Ejemplos: el FcγRIIB del linfocito B recluta SHIP-1; el
+
+CD22 y los KIR inhibidores y NKG2A de las NK reclutan SHP-1/2; y el PD-1, con ITIM e
+
+ITSM, recluta SHP-2. El CTLA-4, en cambio, inhibe sin tener ITIM.
+
+El freno tiene tres funciones: en los linfocitos reduce la activación, la proliferación y las
+
+citocinas; en las NK limita la citotoxicidad frente a células que expresan MHC-I propio; y
+
+contribuye a la tolerancia y a proteger los tejidos propios. La célula suma las señales de
+
+sus receptores activadores e inhibidores junto con la coestimulación y el contexto, y la
+
+intensidad y la duración de estas señales fijan su umbral de respuesta.
+
+Esquema para dibujar en el examen (para copiarlo a mano junto a la respuesta):
+
+
+
+
+8
+3. PREGUNTAS DE EMPAREJAMIENTO (FORMATO DEL
+
+TERCER TEST)
+
+Ejercicios con el nivel de un examen de 2 puntos: descripciones indirectas en vez de nombres, opciones que sobran y
+
+opciones que se repiten. Las soluciones están al final del documento.
+
+
+
+3.1 Regulador del complemento y punto que frena
+
+Cada opción puede usarse una vez, varias veces o ninguna.
+
+
+Opciones: a) Inicio de las vías clásica y de las lectinas · b) Decaimiento de convertasas · c) Cofactor
+
+para cortar C3b o C4b · d) Proteólisis de C3b/C4b · e) Fase terminal (MAC).
+
+
+ Enunciado                                                  Opción (escribe la letra)
+
+ 1. Inhibe C1r, C1s y las MASP
+
+ 2. CD55 anclado por GPI
+
+ 3. CD46 de membrana
+
+ 4. Proteasa que convierte C3b en iC3b
+
+ 5. Proteína de membrana que bloquea el paso
+
+ C8 → C9
+
+ 6. Antigua «proteína S»
+
+ 7. Clusterina
+
+ 8. Proteína soluble que sujeta el C4b para que
+
+ el factor I lo corte
+
+ 9. Proteína soluble que sujeta el C3b en el
+
+ plasma para que el factor I lo corte
+
+ 10. Proteína de membrana con doble papel:
+
+ receptor de C3b y acelerador del decaimiento
+
+
+
+
+9
+3.2 Molécula y mecanismo
+
+10 elementos y 12 opciones: sobran 2. Cada opción se usa una sola vez.
+
+
+ Columna A                                                 Columna B
+
+ 1. Compite con CD28 y retira B7 por                       a) CD69
+
+ transendocitosis
+
+ 2. Recluta SHP-2 tras unirse a PD-L1                      b) CTLA-4
+
+ 3. Co-ligado con el BCR por un inmunocomplejo             c) C1-INH
+
+ 4. Fosfatasa de lípidos que reduce el PIP3                d) Syk
+
+ 5. Cinasa que se une a los ITAM del TCR                   e) SHIP-1
+
+ 6. Cinasa que se une a los ITAM del BCR y del             f) PD-1
+
+ FcεRI
+
+ 7. Cinasa Src que fosforila los ITAM del T                g) ICOS
+
+ 8. Factor de transcripción de las Treg                    h) FOXP3
+
+ 9. Retiene al T activado en el ganglio al bajar           i) ZAP-70
+
+ S1PR1
+
+ 10. Coestimulador que induce el programa Tfh              j) CD62L
+
+ por PI3K
+
+                                                           k) Lck
+
+                                                           l) FcγRIIB
+
+
+
+
+10
+3.3 ¿ITAM, ITIM o ninguno?
+
+Cada opción puede usarse una vez, varias veces o ninguna.
+
+
+Opciones: a) Señaliza por ITAM · b) Señaliza por ITIM · c) Inhibe sin tener ITIM · d) Tiene ITIM e ITSM.
+
+
+ Enunciado                                                  Opción (escribe la letra)
+
+ 1. Complejo TCR–CD3–ζ
+
+ 2. Igα/Igβ del BCR
+
+ 3. FcεRI del mastocito
+
+ 4. FcγRIIB
+
+ 5. CD22
+
+ 6. KIR inhibidores de las NK
+
+ 7. CTLA-4
+
+ 8. PD-1
+
+ 9. FcγRI de las células mieloides
+
+ 10. NKG2A
+
+
+
+
+3.4 ¿Qué pasaría si…?
+
+10 elementos y 12 opciones: sobran 2. Cada opción se usa una sola vez.
+
+
+ Columna A                                                  Columna B
+
+ 1. Falta CD55 y CD59 en los eritrocitos                    a) Los T de los tejidos recuperan función
+
+ 2. Falta el factor I                                       b) Más coestimulación B7–CD28 disponible
+
+ 3. Se bloquea CTLA-4 con un anticuerpo                     c) Los inmunocomplejos ya no frenan su
+
+                                                            activación
+
+
+
+
+11
+ Columna A                                                  Columna B
+
+ 4. Se bloquea PD-1 en una infección crónica                d) Aumenta la expresión de CD62L en los
+
+                                                            efectores
+
+ 5. Un B carece de FcγRIIB                                  e) Se favorece Th17
+
+ 6. El T recibe señal del TCR sin señal 2                   f) Contracción pasiva de la respuesta
+
+ 7. Una mutación cambia una tirosina del ITAM               g) Faltan Treg y aparece autoinmunidad
+
+ de ζ
+
+ 8. Falta FOXP3                                             h) El C3b no se convierte en iC3b y la vía
+
+                                                            alternativa se descontrola
+
+ 9. Se elimina el antígeno                                  i) ZAP-70 no se une bien y la señal del TCR cae
+
+ 10. El TGF-β actúa junto a IL-6                            j) Anergia
+
+                                                            k) El C9 polimeriza sobre el microbio con más
+
+                                                            dificultad
+
+                                                            l) Hemólisis por complemento (HPN)
+
+
+
+
+3.5 Fase de la activación T
+
+Cada opción puede usarse una vez, varias veces o ninguna.
+
+
+Opciones: a) Minutos · b) Horas · c) 24-48 horas · d) Días (después de la proliferación).
+
+
+ Enunciado                                                  Opción (escribe la letra)
+
+ 1. Translocación al núcleo de NFAT y NF-κB
+
+ 2. Inducción de c-FOS y MYC
+
+ 3. Producción de IL-2 y expresión de CD25
+
+ 4. Aumento de CD69
+
+
+
+
+12
+ Enunciado                                                  Opción (escribe la letra)
+
+ 5. Aparición de CTLA-4 y PD-1
+
+ 6. Aumento de CD40L
+
+ 7. Bajan CD62L y CCR7
+
+ 8. Suben VLA-4 y LFA-1
+
+
+
+
+4. PREGUNTAS TIPO TEST DE PRÁCTICA
+
+Preguntas de práctica basadas en los apuntes del Tema 21, del estilo "¿qué pasaría si…?". Respuesta y explicación
+
+debajo de cada una.
+
+
+1. ¿Qué define la regulación pasiva de una respuesta? a) La acción de las Treg. b) La
+
+disminución de señales al eliminarse el antígeno. c) El bloqueo por PD-1. d) La IL-10. e) La
+
+anergia.
+
+     ● Respuesta: b. (apuntes 1.2).
+
+2. ¿Sobre qué actúa el C1-INH? a) C3b. b) C1r, C1s y MASP. c) C5b-8. d) Factor B. e) C9.
+
+     ● Respuesta: b. (apuntes 2.2).
+
+3. ¿Qué regulador compite con el factor B por el C3b? a) CD59. b) Factor H. c) Factor I. d)
+
+C1-INH. e) Clusterina.
+
+     ● Respuesta: b. (apuntes 2.3).
+
+4. El factor I necesita, para cortar C3b: a) Ca²⁺. b) Un cofactor como el factor H, CR1 o
+
+CD46. c) La properdina. d) El C5a. e) Nada.
+
+     ● Respuesta: b. (apuntes 2.3).
+
+
+
+
+13
+5. ¿Qué le ocurre al iC3b? a) Forma convertasas más estables. b) Ya no forma convertasas,
+
+pero sigue siendo opsonina. c) Se convierte en C5a. d) Lisa la bacteria. e) Activa C1.
+
+     ● Respuesta: b. Lo reconocen CR3 y CR4 (apuntes 2.4).
+
+6. ¿Qué función tiene el DAF (CD55)? a) Cortar C3b. b) Acelerar el decaimiento de las
+
+convertasas. c) Bloquear C9. d) Inhibir C1. e) Secuestrar C5b-7.
+
+     ● Respuesta: b. (apuntes 2.4).
+
+7. ¿Cómo protege el CD59? a) Corta C4b. b) Bloquea el paso C8 → C9 e impide la
+
+polimerización de C9. c) Compite con el factor B. d) Se une a C1q. e) Activa el factor I.
+
+     ● Respuesta: b. (apuntes 2.5).
+
+8. ¿Qué proteína es la antigua «proteína S»? a) Clusterina. b) Vitronectina. c) Properdina.
+
+d) C4BP. e) CD46.
+
+     ● Respuesta: b. (apuntes 2.5).
+
+9. La HPN se debe a la pérdida en los eritrocitos de: a) CD46 y CR1. b) CD55 y CD59. c)
+
+Factor H. d) C1-INH. e) FcγRIIB.
+
+     ● Respuesta: b. (apuntes 2.6).
+
+10. ¿Qué receptor media la retroalimentación negativa de la IgG sobre el linfocito B?
+
+a) FcγRI. b) FcγRIIB (CD32B). c) FcεRI. d) CR2. e) CD40.
+
+     ● Respuesta: b. (apuntes 3.1).
+
+11. ¿Qué enzima recluta el ITIM del FcγRIIB? a) Syk. b) ZAP-70. c) SHIP-1. d) Lck. e) PKC-θ.
+
+     ● Respuesta: c. Reduce el PIP3 (apuntes 3.1).
+
+12. Un anticuerpo anti-idiotipo reconoce: a) El Fc de otro anticuerpo. b) La región
+
+variable de otro anticuerpo. c) El MHC. d) El complemento. e) El FcγRIIB.
+
+     ● Respuesta: b. (apuntes 3.2).
+
+
+
+
+14
+13. La «imagen interna» significa que el Ac2: a) Bloquea el Fc. b) Imita parcialmente al
+
+antígeno. c) Activa el complemento. d) Es una IgE. e) Destruye el Ac1.
+
+     ● Respuesta: b. (apuntes 3.2).
+
+14. ¿Qué es la anergia? a) Muerte del T. b) Agotamiento por antígeno crónico. c) Falta de
+
+respuesta funcional al antígeno. d) Diferenciación a memoria. e) Polarización a Th2.
+
+     ● Respuesta: c. (apuntes 4.1).
+
+15. ¿Qué hace el CTLA-4? a) Recluta SHIP-1. b) Compite con CD28 por B7 y lo retira por
+
+transendocitosis. c) Se une a PD-L1. d) Activa NFAT. e) Tiene ITAM.
+
+     ● Respuesta: b. (apuntes 4.4).
+
+16. ¿Qué fosfatasa recluta PD-1? a) SHIP-1. b) SHP-2. c) Calcineurina. d) CD45. e) PTEN.
+
+     ● Respuesta: b. (apuntes 4.4).
+
+17. ¿Qué combinación favorece la diferenciación a Treg? a) TGF-β + IL-6. b) TGF-β + IL-2.
+
+c) IL-12 + IFN-γ. d) IL-4 + STAT6. e) IL-23 sola.
+
+     ● Respuesta: b. (apuntes 4.6).
+
+18. ¿Cuántas tirosinas tiene un ITAM? a) Una. b) Dos. c) Tres. d) Cuatro. e) Ninguna.
+
+     ● Respuesta: b. El ITIM tiene una (apuntes 5.2).
+
+19. ¿Qué vía activa AP-1 tras la señal del ITAM? a) Ca²⁺/calcineurina. b) DAG/PKC. c)
+
+RAS/MAPK. d) JAK/STAT. e) SHIP.
+
+     ● Respuesta: c. Ca²⁺ → NFAT y PKC → NF-κB (apuntes 5.2).
+
+20. ¿Qué receptor inhibe sin tener ITIM? a) FcγRIIB. b) CD22. c) KIR inhibidor. d) CTLA-4. e)
+
+PD-1.
+
+     ● Respuesta: d. (apuntes 4.4 y 5.1).
+
+
+
+
+15
+SOLUCIONES DE LOS EJERCICIOS DE EMPAREJAMIENTO
+
+3.1 Regulador del complemento y punto que frena: 1-a · 2-b · 3-c · 4-d · 5-e · 6-e · 7-e · 8-c
+
+· 9-c · 10-b.
+
+3.2 Molécula y mecanismo: 1-b · 2-f · 3-l · 4-e · 5-i · 6-d · 7-k · 8-h · 9-a · 10-g. Sobran: c, j.
+
+3.3 ¿ITAM, ITIM o ninguno?: 1-a · 2-a · 3-a · 4-b · 5-b · 6-b · 7-c · 8-d · 9-a · 10-b.
+
+3.4 ¿Qué pasaría si…?: 1-l · 2-h · 3-b · 4-a · 5-c · 6-j · 7-i · 8-g · 9-f · 10-e. Sobran: d, k.
+
+3.5 Fase de la activación T: 1-a · 2-b · 3-b · 4-b · 5-c · 6-c · 7-d · 8-d.
+
+
+
+
+16
+
