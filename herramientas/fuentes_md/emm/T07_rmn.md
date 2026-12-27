@@ -8,9 +8,7 @@
 
 [[TOC]]
 
-<div class="idea" markdown="1">
-**La RMN es la técnica que más cae**: ha salido en **5 de las 10 preguntas largas** de técnicas que tenemos, casi siempre como un **HSQC** con un ligando (desplazamientos, señales que desaparecen, CSP). Si solo tienes tiempo para una cosa, apréndete bien los apartados **5 y 6**.
-</div>
+
 
 <div class="newpage"></div>
 

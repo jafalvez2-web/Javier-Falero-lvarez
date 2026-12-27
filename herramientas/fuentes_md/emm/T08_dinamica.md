@@ -10,12 +10,6 @@
 
 <div class="newpage"></div>
 
-<div class="idea" markdown="1">
-**La dinámica molecular cae casi siempre como la última parte de una pregunta larga**: te dan una gráfica de **RMSD**, **RMSF** o **radio de giro** de una simulación y te piden (1) explicar qué se representa, (2) interpretarla y (3) **proponer un experimento que la valide** o **otro parámetro** que medirías. Ha salido en Diciembre 2019 (pregunta entera, 3 puntos), en la PfTMK, en la PriB y en la PTR1. Lo imprescindible está en los apartados **8 y 9**.
-
-Todas las gráficas de dinámica de los apartados 7–9 salen de **simulaciones reales** que he hecho de la ubiquitina (76 residuos), a 300 K y a 450 K, con OpenMM (campo de fuerzas AMBER ff14SB y disolvente implícito). Son trayectorias **cortas** (0,4 ns y 0,4 ns), así que sirven para aprender a leer las gráficas, no como resultado científico. ⚠️ Esto no lo hizo el profesor.
-</div>
-
 # 1.Las proteínas se mueven <span class="bx">· base para el examen</span>
 
 Una estructura de rayos X, de crio-EM o el primer modelo de un PDB de RMN es una **foto fija**. Pero la proteína en disolución **se mueve** todo el rato, y muchas funciones dependen de ese movimiento: un lazo que se abre para dejar entrar el sustrato, un dominio que gira al unir un ligando, un cambio alostérico que se transmite a 30 Å.

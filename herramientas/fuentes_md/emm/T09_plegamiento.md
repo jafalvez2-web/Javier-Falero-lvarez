@@ -10,12 +10,6 @@
 
 <div class="newpage"></div>
 
-<div class="idea" markdown="1">
-**En el examen, este tema cae casi siempre como «te doy una curva de desnaturalización o una DSC: ¿qué técnica es, qué Tm o ΔG sale y es válida?»**. Ha salido en Diciembre 2019 (fluorescencia frente a T + DSC + DLS, pregunta entera de 3 puntos), en el ejercicio 7 de VIOQUE_3 (fluorescencia y CD dan Tm distintas), en el colágeno (DSC) y en las preguntas recordadas de 2024 (**DSC** y **orden de contacto**). Lo imprescindible está en los apartados **2, 3, 4 y 8.6**.
-
-La proteína modelo de casi todos los dibujos 3D es el **inhibidor de quimotripsina 2 (CI2, PDB 2CI2)**, la proteína de dos estados que usa el profesor en el análisis Φ. Las cadenas desplegadas e intermedias de los dibujos son **cadenas generadas al azar** (no son estructuras medidas): sirven para ver la idea.
-</div>
-
 # 1.Desnaturalización y el experimento de Anfinsen <span class="bx">· base para el examen</span>
 
 Una proteína **plegada** (nativa, **N**) está en equilibrio con su forma **desplegada** (desnaturalizada, **D** o **U**). La desplegada no es una estructura: es un **conjunto enorme de conformaciones** que se interconvierten, sin estructura terciaria y casi sin secundaria. Para estudiar el equilibrio hay que **desplazarlo** hacia D con:

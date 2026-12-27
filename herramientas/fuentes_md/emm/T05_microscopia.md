@@ -8,9 +8,7 @@
 
 [[TOC]]
 
-<div class="idea" markdown="1">
-De este tema solo ha caído reconocer una imagen de **TEM** frente a SEM y explicarla. Las figuras con ⚠️ las he calculado o dibujado yo.
-</div>
+
 
 <div class="newpage"></div>
 

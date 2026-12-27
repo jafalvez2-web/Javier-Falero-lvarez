@@ -36,13 +36,15 @@ th, td {{ border: 1px solid #dccbb2; padding: 3pt 6pt; vertical-align: top; }}
 blockquote {{ margin: 6pt 0 10pt; padding: 0; }}
 .fig {{ text-align: center; margin: 8pt 0; page-break-inside: avoid; }}
 .fig img {{ max-width: 100%; }}
-.enun {{ margin: 6pt 0 8pt; }}
+.enun {{ margin: 10pt 0 8pt; border-left: 3pt solid #2e5c9a; padding: 1pt 0 1pt 11pt; }}
+.enun:not(.c)::before {{ content: 'ENUNCIADO'; display: block; font-size: 7.4pt; font-weight: 700; color: #2e5c9a; letter-spacing: 0.8pt; margin-bottom: 1pt; }}
+p.resol {{ font-size: 7.4pt; font-weight: 700; color: #2b8a3e; letter-spacing: 0.8pt; border-top: 0.8pt solid #2b8a3e; padding-top: 3pt; margin: 14pt 0 4pt; break-after: avoid; page-break-after: avoid; }}
 .newpage {{ page-break-before: always; }}
 ul, ol {{ margin: 4pt 0; padding-left: 20pt; }}
 li {{ margin: 2pt 0; }}
-.idea {{ border: 1.3pt solid {LINE}; border-radius: 4pt; padding: 4pt 12pt; margin: 10pt 0; background: #fffdf9; page-break-inside: avoid; }}
-.examen {{ border-left: 3.5pt solid #b3261e; background: #fdecea; padding: 3pt 10pt; margin: 6pt 0 8pt; font-size: 9.5pt; page-break-inside: avoid; }}
-.warn {{ border-left: 3pt solid #e0a100; background: #fff8e6; padding: 4pt 10pt; margin: 6pt 0; }}
+.idea {{ margin: 6pt 0; }}
+.examen {{ color: #b3261e; margin: 6pt 0 8pt; font-size: 9.3pt; }}
+.warn {{ margin: 6pt 0; }}
 table.imgs {{ border: none; }} table.imgs td {{ border: none; width: 33%; text-align: center; padding: 2pt; }}
 table.imgs img {{ width: 100%; }} table.imgs .lbl {{ font-weight: bold; color: {BR}; font-size: 9.5pt; }}
 p.lead {{ break-after: avoid; page-break-after: avoid; }}
@@ -98,8 +100,29 @@ def _pages(doc, titles):
     return out
 
 
+def _enun_md(md):
+    """Enunciados: las figuras (con su pie) que van justo detrás de un bloque enun, o entre dos, entran en el bloque;
+    si detrás del enunciado viene la explicación (y no otro título), se marca con «RESOLUCIÓN»."""
+    FIG = r'(?:(?:\[\[IMG[^\]]*\]\]|<table class="imgs">(?:(?!</table>).)*</table>)\s*(?:<p class="cap[^"]*">(?:(?!</p>).)*</p>\s*)*)'
+    FIG = r'(?:' + FIG + r'|\*Paper:\*[^\n]*\n\s*)'
+    # cerrar-figura-reabrir → una sola caja
+    md = re.sub(r'\n</div>\s*\n(' + FIG + r'+)\s*<div class="enun" markdown="1">\n', lambda m: '\n\n' + m.group(1).strip() + '\n\n', md, flags=re.S)
+    # figura justo detrás del cierre → dentro
+    md = re.sub(r'(<div class="enun" markdown="1">(?:(?!</div>).)*?)\n</div>\s*\n(' + FIG + r'+)', lambda m: m.group(1) + '\n\n' + m.group(2).strip() + '\n</div>\n\n', md, flags=re.S)
+    def mark(m):
+        rest = md[m.end():].lstrip()
+        if not rest or rest.startswith('#') or rest.startswith('<div class="newpage"') or rest.startswith('<div class="enun"'):
+            return m.group(0)
+        return m.group(0) + '\n\n<p class="resol">RESOLUCIÓN</p>\n\n'
+    out, pos = [], 0
+    for m in re.finditer(r'<div class="enun" markdown="1">(?:(?!</div>).)*?\n</div>\n', md, flags=re.S):
+        out.append(md[pos:m.start()]); out.append(mark(m)); pos = m.end()
+    out.append(md[pos:])
+    return ''.join(out)
+
+
 def _html(src, base, scales, moves=(), pages=None):
-    md = open(src, encoding='utf-8').read()
+    md = _enun_md(open(src, encoding='utf-8').read())
     if '[[TOC]]' in md:
         md = md.replace('[[TOC]]', _toc(_titles(md), pages), 1)
     # [[IMG ruta 80% fija]]: imagen con etiquetas que no se debe encoger (si no cabe, se mueve)
@@ -138,7 +161,7 @@ def _html(src, base, scales, moves=(), pages=None):
 def _keep(h):
     """La frase que presenta algo (acaba en «:») va en el mismo bloque que la lista, tabla o figura que presenta,
     y los títulos que tiene justo encima entran también: nunca se queda «…como estas:» al pie de una página."""
-    nxt = r'(?:<(?P<tg>ul|ol|table)\b(?:(?!<(?P=tg)\b).)*?</(?P=tg)>|<div class="fig">(?:(?!<div class="fig">).)*?</div>(?=\s*(?:\n|$))|<div class="fml">(?:(?!</div>).)*</div>|<p>(?:(?!</p>).)*</p>)'
+    nxt = r'(?:<(?P<tg>ul|ol|table)\b(?:(?!<(?P=tg)\b).)*?</(?P=tg)>|<div class="fig">(?:(?!<div class="fig">).)*?</div>(?=\s*(?:\n|$))|<div class="fml">(?:(?!</div>).)*</div>|<div class="(?:idea|warn)">(?:(?!</div>).)*</div>|<p>(?:(?!</p>).)*</p>)'
     pat = re.compile(r'((?:<h[1-6][^>]*>(?:(?!</h[1-6]>).)*</h[1-6]>\s*)*)(<p>(?:(?!</p>|<p[ >]).)*?:\s*(?:</strong>|</em>|</b>)?\s*</p>)\s*(' + nxt + ')', re.S)
     def rep(m):
         blk = m.group(3)
@@ -187,7 +210,7 @@ def _figblocks(h):
             j = i
             while j < len(parts) and not parts[j].strip():
                 j += 1
-            if j < len(parts) and parts[j].strip().startswith('<p class="cap">'):
+            if j < len(parts) and parts[j].strip().startswith('<p class="cap">') and len(re.sub(r'<[^>]+>', '', parts[j])) < 330:
                 blk += parts[j].strip(); i = j + 1
             out.append('\n\n' + blk + '</div>\n\n'); continue
         xs = x.strip()
@@ -195,7 +218,7 @@ def _figblocks(h):
             j = i + 1
             while j < len(parts) and not parts[j].strip():
                 j += 1
-            if j < len(parts) and parts[j].strip().startswith('<p class="cap">'):
+            if j < len(parts) and parts[j].strip().startswith('<p class="cap">') and len(re.sub(r'<[^>]+>', '', parts[j])) < 330:
                 out.append('\n\n' + xs[:-6] + parts[j].strip() + '</div>\n\n'); i = j + 1; continue
         out.append(x); i += 1
     return ''.join(out)
@@ -257,8 +280,8 @@ def _gaps(doc, nimg):
         for b in nx.get_text('dict')['blocks']:
             for ln in b.get('lines', []):
                 sz = max((sp['size'] for sp in ln['spans']), default=99)
-                if sz < 8.6 and y1 - 2 < ln['bbox'][1] < y1 + 15 + cap_h:
-                    cap_h = max(cap_h, ln['bbox'][3] - y1)
+                if sz < 9.5 and y1 - 2 < ln['bbox'][1] < y1 + 14 + cap_h:
+                    cap_h = min(max(cap_h, ln['bbox'][3] - y1), 48)
         need = (y1 - y0)
         room = gap - above - cap_h - 30
         s = room / need

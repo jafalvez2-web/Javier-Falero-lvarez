@@ -39,7 +39,7 @@ a.plot(x, G, color='k', lw=2)
 a.fill_between(x, G, 0, where=(x > 3.9) & (x < 6.7), color=OR, alpha=0.15); a.fill_between(x, G, -4, where=(x < 2.4) & (G < -4), color=RD, alpha=0.15)
 a.text(9.0, 0.6, 'proteínas libres\n(difusión)', ha='center', fontsize=8, color=BL); a.text(5.3, 0.0, 'complejo de encuentro\n(muchas orientaciones,\npozo ancho y poco profundo)', ha='center', va='bottom', fontsize=7.5, color=OR)
 a.text(2.3, -9.5, 'complejo específico\n(una orientación,\npozo estrecho y profundo)', ha='left', va='bottom', fontsize=7.5, color=RD)
-a.annotate('', (2.0, 3.6), (6.0, 3.6), arrowprops=dict(arrowstyle='->', color=GY)); a.text(4.0, 3.75, 'desolvatación\ny ajuste fino', ha='center', fontsize=7, color=GY)
+a.annotate('', (2.0, 3.6), (6.0, 3.6), arrowprops=dict(arrowstyle='->', color=GY)); a.text(4.0, 3.8, 'desolvatación y ajuste fino', ha='center', va='bottom', fontsize=7, color=GY)
 a.set_xlabel('distancia / coordenada de unión'); a.set_ylabel('energía libre (u.a.)'); a.set_xlim(0, 10); a.set_ylim(-11.5, 5.2); a.set_yticks([])
 save(f, 'f10_paisaje')
 
@@ -48,7 +48,7 @@ f, (a, b) = plt.subplots(1, 2, figsize=(7.8, 2.8))
 L = np.logspace(-10, -2, 300)
 for KD, c, n in [(10e-9, BL, '10 nM'), (1e-6, PU, '1 µM'), (100e-6, RD, '100 µM')]:
     a.semilogx(L, L/(KD + L), color=c, lw=2, label=f'K$_D$ = {n}'); a.plot(KD, 0.5, 'o', color=c, ms=4)
-a.axhline(0.5, color=GY, lw=0.6, ls=':'); a.text(1.5e-10, 0.53, 'α = 0,5 cuando [L] = K$_D$', fontsize=7, color=GY)
+a.axhline(0.5, color=GY, lw=0.6, ls=':'); a.text(1.2e-10, 0.56, 'α = 0,5\n([L] = K$_D$)', fontsize=7, color=GY)
 a.set_xlabel('[L] libre (M)'); a.set_ylabel('α = [C]/[P]$_0$'); a.legend(frameon=False, fontsize=7.5, loc='lower right'); tt(a, 'α = [L]/(K$_D$ + [L])')
 t = np.linspace(0, 400, 300)
 for koff, c in [(0.1, RD), (0.01, PU), (0.001, BL)]:
@@ -84,21 +84,21 @@ for j, (n, col, lab) in enumerate([(1.0, BL, 'n = 1 (un ligando por monómero)')
     b.axhline(-0.6, color=GY, lw=0.8, ls='--'); b.text(iso[-1, 0], -0.1, 'calor de dilución', ha='right', fontsize=7, color=GY)
     b.annotate('', (0.15, -10.4), (0.15, -0.6), arrowprops=dict(arrowstyle='<->', color=GR)); b.text(0.22, -6.5, 'ΔH', color=GR, fontsize=9, weight='bold')
     b.plot([n, n], [-11.5, -5.3], ':', color=PU); b.text(n + 0.05, -11.2, f'inflexión = n = {n:g}', color=PU, fontsize=7.5)
-    b.text(n + 0.25, -3.2, 'pendiente → K$_D$', color=OR, fontsize=7.5)
+    xp = n + 0.12; b.annotate('pendiente → K$_D$', (xp, np.interp(xp, fit[:, 0], fit[:, 1])), (n + 0.42, -7.0), color=OR, fontsize=7.5, arrowprops=dict(arrowstyle='->', color=OR, lw=0.8))
     b.set_xlabel('relación molar ligando : proteína'); b.set_ylabel('kcal/mol de inyectante' if j == 0 else ''); b.set_ylim(-12, 1)
 save(f, 'f10_itc')
 
 # ---------- 5. valor c y signo ----------
-f, (a, b) = plt.subplots(1, 2, figsize=(8.4, 2.8), gridspec_kw={'width_ratios': [1, 1], 'wspace': 0.75})
+f, (a, b) = plt.subplots(1, 2, figsize=(8.4, 2.8), gridspec_kw={'width_ratios': [1, 1], 'wspace': 1.25})
 M0 = 20e-6
 for c, col in [(1, GY), (10, OR), (100, RD), (1000, PU), (1e5, 'k')]:
     Kd = M0/c; iso = itc(1.0, Kd, -10.0, M0=M0, N=200, dV=10e-6*25/200, X0=M0*10)
     a.plot(iso[:, 0], iso[:, 1], color=col, lw=1.8, label=f'c = {c:g}' + ('  (K$_D$ = 0,2 nM)' if c == 1e5 else ''))
 a.set_xlabel('relación molar'); a.set_ylabel('kcal/mol'); a.legend(frameon=False, fontsize=6.8, loc='center left', bbox_to_anchor=(1.0, 0.5)); tt(a, 'c = n·[P]·K$_a$: forma de la isoterma')
-a.text(0.05, -1.2, 'c bajo: sin sigmoide\n(no se ve n ni K$_D$)', fontsize=7, color=GY); a.annotate('c muy alto: escalón\n(n y ΔH sí; K$_D$ no)', (1.0, -9.6), (1.15, -8.6), fontsize=7, color='k', arrowprops=dict(arrowstyle='->', lw=0.7))
+a.text(0.03, -1.0, 'c bajo: sin\nsigmoide', va='top', fontsize=7, color=GY); a.annotate('c muy alto: escalón\n(n y ΔH sí; K$_D$ no)', (1.0, -9.6), (1.15, -8.6), fontsize=7, color='k', arrowprops=dict(arrowstyle='->', lw=0.7))
 for dH, col, lab in [(-8, BL, 'exotérmica (ΔH < 0)'), (6, RD, 'endotérmica (ΔH > 0)')]:
     iso = itc(1.0, 1e-6, dH, N=200, dV=10e-6*25/200, X0=M0*10); b.plot(iso[:, 0], iso[:, 1], color=col, lw=2, label=lab)
-b.axhline(0, color=GY, lw=0.6); b.set_xlabel('relación molar'); b.set_ylabel('kcal/mol'); b.legend(frameon=False, fontsize=7.5, loc='lower right'); tt(b, 'el signo de ΔH no dice si hay unión fuerte')
+b.axhline(0, color=GY, lw=0.6); b.set_xlabel('relación molar'); b.set_ylabel('kcal/mol'); b.legend(frameon=False, fontsize=7, loc='center left', bbox_to_anchor=(1.0, 0.5)); tt(b, 'el signo de ΔH no dice si hay unión fuerte')
 save(f, 'f10_itc_c')
 
 # ---------- 6. firmas termodinámicas ----------
@@ -148,7 +148,7 @@ f, (a, b) = plt.subplots(1, 2, figsize=(7.8, 2.6))
 t = np.linspace(0, 500, 800)
 for ax, kon, koff, Cs, col, lab in [(a, 177, 0.011, [20e-6, 50e-6, 100e-6, 200e-6], RD, 'afinidad baja: k$_{on}$ = 177 M⁻¹s⁻¹, k$_{off}$ = 0,011 s⁻¹'), (b, 61000, 0.012, [0.1e-6, 0.25e-6, 0.5e-6, 1e-6], BL, 'afinidad alta: k$_{on}$ = 61.000 M⁻¹s⁻¹, k$_{off}$ = 0,012 s⁻¹')]:
     for i, C in enumerate(Cs):
-        ax.plot(t, sensor(t, C, kon, koff, 100, 0, 240), color=col, lw=1.5, alpha=0.45 + 0.18*i); ax.text(236, sensor(np.array([239.0]), C, kon, koff, 100, 0, 240)[0], f'{C*1e6:g} µM', fontsize=6.5, color=col, ha='right', va='bottom')
+        ax.plot(t, sensor(t, C, kon, koff, 100, 0, 240), color=col, lw=1.5, alpha=0.45 + 0.18*i); ax.text(150, sensor(np.array([239.0]), C, kon, koff, 100, 0, 240)[0] + 1.5, f'{C*1e6:g} µM', fontsize=6.5, color=col, ha='center', va='bottom')
     ax.set_xlabel('tiempo (s)'); ax.set_ylabel('RU'); tt(ax, lab); ax.title.set_fontsize(7.5); ax.set_ylim(0, 100)
 a.text(300, 70, f'K$_D$ = k$_{{off}}$/k$_{{on}}$\n= {0.011/177*1e6:.0f} µM', fontsize=8, color=RD); b.text(300, 70, f'k$_{{off}}$/k$_{{on}}$ = {0.012/61000*1e9:.0f} nM\n(diapositiva: 440 nM)', fontsize=8, color=BL)
 f.tight_layout(w_pad=1.5); save(f, 'f10_il7')
@@ -191,7 +191,7 @@ for ax, kex, n in zip(axs, [15.0, 500.0, 2e4], ['lento (k$_{ex}$ ≪ Δω)', 'in
         ax.plot(nu, y + i*1.1, color=cm(i/5), lw=1.3)
     ax.set_yticks([]); ax.set_xlabel('frecuencia (Hz)'); tt(ax, n); ax.invert_xaxis(); ax.spines['left'].set_visible(False)
 axs[0].text(240, 0.15, 'libre', fontsize=7, color=cm(0)); axs[0].text(240, 5.65, 'saturada', fontsize=7, color=cm(1.0))
-axs[0].text(-145, 2.5, 'dos señales:\nuna crece y\nla otra baja', fontsize=7, color=TT, ha='right'); axs[1].text(-145, 2.5, 'se ensancha\ny casi\ndesaparece', fontsize=7, color=TT, ha='right'); axs[2].text(-145, 2.5, 'una señal\nque se\ndesplaza', fontsize=7, color=TT, ha='right')
+for ax, d in zip(axs, ['dos señales: una crece, la otra baja', 'se ensancha y casi desaparece', 'una señal que se desplaza']): ax.set_title(ax.get_title() + '\n' + d, fontsize=8, color=TT)
 f.tight_layout(w_pad=0.6); save(f, 'f10_regimenes')
 
 # ---------- 13. CSP: perfil por residuo (calculado de 2PCF) y titulación ----------
@@ -200,7 +200,12 @@ f, (a, b) = plt.subplots(1, 2, figsize=(7.8, 2.7), gridspec_kw={'width_ratios': 
 thr = 0.05; cols = [RD if v > thr else BL for v in csp[:, 1]]
 a.bar(csp[:, 0], csp[:, 1], color=cols, width=0.8); a.axhline(thr, color=GY, ls='--', lw=0.8); a.text(75, thr + 0.004, 'umbral', ha='center', fontsize=7, color=GY)
 for r_, v in csp:
-    if v > 0.1: a.text(r_, v + 0.004, f'{int(r_)}', ha='center', fontsize=6.3, color=RD)
+    pass
+run = []
+for r_, v in list(csp) + [(9999, 0)]:
+    if v > thr: run.append((r_, v)); continue
+    if run:
+        r0, v0 = max(run, key=lambda x: x[1]); a.text(r0, v0 + 0.006, f'{int(r0)}', ha='center', fontsize=6.5, color=RD); run = []
 a.set_xlabel('residuo de la plastocianina'); a.set_ylabel('Δδ (ppm)'); tt(a, 'Δδ = √[(Δδ$_H$² + Δδ$_N$²/25)/2]')
 P0 = 0.1e-3; Lr = np.linspace(0, 6, 60)
 for KD, col in [(5e-6, BL), (50e-6, PU), (500e-6, RD)]:
@@ -228,7 +233,7 @@ save(f, 'f10_std')
 f, (a, b) = plt.subplots(1, 2, figsize=(7.8, 2.6))
 P = np.logspace(-9, -4, 200); KD = 200e-9
 a.semilogx(P, 40 + 200*P/(P + KD), color=BL, lw=2); a.set_xlabel('[proteína] (M)'); a.set_ylabel('polarización (mP)'); tt(a, 'unión directa: sonda fluorescente pequeña')
-a.text(1.2e-9, 55, 'sonda libre: gira rápido\n→ polarización baja', fontsize=7, color=GY); a.text(2e-6, 200, 'sonda unida: gira\nlento → alta', fontsize=7, color=BL)
+a.text(1.2e-9, 125, 'sonda libre: gira rápido\n→ polarización baja', fontsize=7, color=GY); a.text(3e-6, 150, 'sonda unida: gira\nlento → alta', fontsize=7, color=BL)
 I_ = np.logspace(-9, -3, 200); IC = 3e-6
 b.semilogx(I_, 40 + 180/(1 + I_/IC), color=RD, lw=2); b.set_xlabel('[competidor sin marcar] (M)'); b.set_ylabel('mP'); tt(b, 'competición: el compuesto desplaza la sonda')
 b.axvline(IC, color=OR, ls=':'); b.text(IC*1.3, 160, 'IC$_{50}$', color=OR, fontsize=8)
@@ -256,7 +261,7 @@ a.add_patch(Rectangle((5.6, 1.1), 2.8, 2.6, fc='#fde9e9', ec=RD, lw=1.5)); a.tex
 a.add_patch(Rectangle((6.75, 2.6), 0.3, 3.9, fc='#dddddd', ec='k', lw=0.8)); a.add_patch(Rectangle((6.45, 5.6), 0.9, 1.0, fc='#c9e7c9', ec=GR, lw=1.2)); a.text(7.55, 6.1, 'jeringa con el ligando\n(~10 µL por inyección)', fontsize=6.8, color=GR, va='center')
 for k in range(6): a.add_patch(Circle((6.2 + 0.32*k, 2.3 + 0.3*(k % 3)), 0.09, color=GR))
 a.annotate('', (5.5, 2.4), (4.2, 2.4), arrowprops=dict(arrowstyle='<->', color=OR)); a.text(4.85, 2.6, 'ΔT → 0', ha='center', fontsize=7, color=OR)
-a.text(3.4, 4.3, 'se mide la potencia (µcal/s) que mantiene\nlas dos celdas a la misma temperatura', ha='center', fontsize=6.6, color=TT)
+a.text(0.85, 3.85, 'se mide la potencia (µcal/s) que\nmantiene las dos celdas a la\nmisma temperatura', ha='left', va='bottom', fontsize=6.4, color=TT)
 a.text(5, 6.85, 'ITC', ha='center', fontsize=10, weight='bold', color=TT)
 # SPR
 b.add_patch(Polygon([[2.0, 3.2], [8.0, 3.2], [5.0, 0.6]], fc='#e6f2fa', ec=CY, lw=1.3)); b.text(5, 1.5, 'prisma', ha='center', fontsize=7, color=CY)
