@@ -22,7 +22,9 @@ QUITAR = {
     "10.5": ("T18", "2.3"),   # Inflamasoma
     "11.7": ("T22", "1.1"),   # Vías de la apoptosis
 }
-QUITAR_POST = {("T17", "2.2"): ("T22", "2.1")}   # Tolerancia oral y Treg → Treg del Tema 22
+QUITAR_POST = {("T17", "2.2"): ("T22", "2.1"),
+               ("T06", "1.5"): ("7", "7.4"),     # Desarrollo del B → Tema 8
+               ("T06", "1.6"): ("T16", "1.1")}   # TD y TI → Tema 16   # Tolerancia oral y Treg → Treg del Tema 22
 
 TITULOS = {
     "T16": "TEMA 16 · GENERACIÓN DE LINFOCITOS B EFECTORES",
@@ -77,7 +79,25 @@ def temas_1_15():
     return temas
 
 
+def tema_suelto(t, fichero, titulo):
+    L = (FUENTES / fichero).read_text(encoding="utf-8").split("\n")
+    fin = next((k for k, l in enumerate(L) if l.startswith("H1:") and "EMPAREJAMIENTO" in l), len(L))
+    qs = []
+    for q in bloques(L[:fin]):
+        q.append((t, q[0]))
+        if (t, q[0]) in QUITAR_POST:
+            q.append(QUITAR_POST[(t, q[0])])
+        elif not any(x.startswith("X:") for x in q[2]):
+            q[2].insert(0, "X: Pregunta probable (de práctica).")
+        qs.append(q)
+    return (titulo, qs)
+
+
 def temas_16_22():
+    return [tema_suelto(t, f"{t}_preguntas.txt", TITULOS[t]) for t in TITULOS]
+
+
+def _viejo_16_22():
     temas = []
     for t in TITULOS:
         L = (FUENTES / f"{t}_preguntas.txt").read_text(encoding="utf-8").split("\n")
@@ -95,12 +115,14 @@ def temas_16_22():
 
 
 def main():
-    temas = temas_1_15() + temas_16_22()
+    t115 = temas_1_15()
+    t6 = tema_suelto("T06", "T06_desarrollo.txt", "TEMA 6 · RECEPTOR BCR, ANTICUERPOS Y ANTÍGENOS")
+    temas = t115[:5] + [t6] + t115[5:] + temas_16_22()
     out = ["CFG: sin_saltos, indice_h1",
            "# Generado por herramientas/preguntas/desarrollo.py: no editar a mano.",
            "T: PREGUNTAS DE DESARROLLO · TEMAS 1 A 22",
            "N: Solo las preguntas de desarrollo, resueltas con los apuntes. Las repetidas se resuelven en el "
-           "tema posterior; en el anterior queda el título con una nota. El Tema 6 no está."]
+           "tema posterior; en el anterior queda el título con una nota."]
     # número que tendrá cada pregunta en el documento
     numero, tema_de = {}, {}
     for k, (tit, qs) in enumerate(temas, 1):
