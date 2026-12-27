@@ -45,7 +45,7 @@ for n in names:
     padT = max([lh[i] for i in range(len(L)) if side[i] == 't'] + [0]) + (M if 't' in side else 0)
     padB = max([lh[i] for i in range(len(L)) if side[i] == 'b'] + [0]) + (M if 'b' in side else 0)
     for sd in 'tb':                                            # etiquetas arriba/abajo más anchas que el dibujo: se ensancha el lienzo
-        need = sum(wtxt[i] + 14 for i in range(len(L)) if side[i] == sd) - (x1 - x0) - padL - padR
+        ii_ = [i for i in range(len(L)) if side[i] == sd]; need = (len(ii_)*(max([wtxt[i] for i in ii_] + [0]) + 14) + 16) - (x1 - x0) - padL - padR
         if need > 0: padL += need/2 + 10; padR += need/2 + 10
     W = (x1 - x0) + padL + padR + 20; H = (y1 - y0) + padT + padB + 20
     f = plt.figure(figsize=(W/200, H/200), dpi=200); a = f.add_axes([0, 0, 1, 1]); a.axis('off')

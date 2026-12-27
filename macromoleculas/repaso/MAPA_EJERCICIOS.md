@@ -42,7 +42,7 @@ Fuentes: `examenes/Examen_EMM_Enero2026.pdf`, `examenes/Examen_EMM_Diciembre2019
 | 1. Dominio ARID + DNA (4 p.) | Panel A: ¹⁵N-HSQC con y sin DNA | RMN | **T7** | pendiente |
 | | Panel B: construcción corta sin los extremos sin NOE heteronuclear | Dinámica (relajación) | **T8** | pendiente |
 | | CSP no coincide con EMSA: experimento alternativo | Interacciones | **T10** | pendiente |
-| 2. Dominio N-terminal α/β, 40 kDa (3 p.) | Fluorescencia frente a T, DSC, DLS > 1 µm: discrepancia y Tm | Control de calidad + espectroscopía + plegamiento | **T2** y **T9** | ✅ T2 (EX-1); se contesta con DLS/agregación |
+| 2. Dominio N-terminal α/β, 40 kDa (3 p.) | Fluorescencia frente a T, DSC, DLS > 1 µm: discrepancia y Tm | Control de calidad + espectroscopía + plegamiento | **T2** y **T9** | ✅ T2 (EX-1); ✅ T9 (EX-1); se contesta con DLS/agregación |
 | 3. Dinámica de una metaloproteína de 16 kDa (3 p.) | 3.1 Estructura de partida (resolución, R) con RMSD y Rg (1) | Rayos X + dinámica | **T6** (R y resolución) + **T8** | ✅ T6 (EX-5) |
 | | 3.2 RMSF de E31A: hipótesis y análisis (1,5) | Dinámica | **T8** | pendiente |
 | | 3.3 Qué valida la dinámica: STD, relajación + NOE het. o PRE/SAXS (0,5) | Dinámica | **T8** | pendiente |
@@ -74,13 +74,13 @@ Fuentes: `examenes/Examen_EMM_Enero2026.pdf`, `examenes/Examen_EMM_Diciembre2019
 | 2. Dibujar 3 aminoácidos (con carga, polar sin carga, apolar) | Proteínas | **T1** | ✅ (EX-2 del T1) |
 | 3. Dibujar un β-α-β con restricciones e interacciones | Proteínas | **T1** | ✅ (EX-3 del T1) |
 | 4. Intercambio químico | RMN | **T7** | pendiente |
-| 5. Orden de contacto y velocidad de plegamiento | Plegamiento | **T9** | pendiente |
+| 5. Orden de contacto y velocidad de plegamiento | Plegamiento | **T9** | ✅ T9 (EX-4) |
 | 6. Por qué el ARN se hidroliza antes que el ADN | Ácidos nucleicos | **T13** | pendiente |
 | 6 bis. Ley de Bragg (difracción frente a refracción) | Rayos X | **T6** | ✅ T6 (EX-1) |
 | 7. Tabla de cristalografía (Rwork, Rfree, Rmerge), residuos no visibles, pie de figura | Rayos X | **T6** | ✅ T6 (EX-2) |
 | 8. Microscopía electrónica (TEM y SEM) | Crio-EM | **T5** | ✅ en el PDF del T5 (EX-1, reconstruida) |
 | 8 bis. Difracción de fibra de ADN (bandas, no puntos) | Rayos X / ácidos nucleicos | **T6** y **T12** | ✅ T6 (EX-3) |
-| DSC (sin más detalle) | Plegamiento | **T9** | pendiente |
+| DSC (sin más detalle) | Plegamiento | **T9** | ✅ T9 (EX-5) |
 
 ### Ejercicios de práctica (`VIOQUE_3.pdf`, ejercicios 1–14, con respuestas de compañeros)
 
@@ -88,18 +88,18 @@ Los ejercicios 1–6 repiten preguntas ya listadas: 1 = ARID, 2 = PFTMK, 3 = met
 
 | Ejercicio | Apartados / técnica | Tema | Estado |
 |---|---|---|---|
-| 7. Fluorescencia y CD dan Tm distintas → intermediarios | Espectroscopía + plegamiento | **T3** y **T9** | ✅ T3 (EX-4) |
+| 7. Fluorescencia y CD dan Tm distintas → intermediarios | Espectroscopía + plegamiento | **T3** y **T9** | ✅ T3 (EX-4); ✅ T9 (EX-2) |
 | 8. Mutantes, K<sub>M</sub> y pH (recordado) | Interacciones / cinética | **T10** | pendiente |
 | 9. Cucurbiturilos: CD, DSC, dispersión de luz, SPR e ITC (recordado) | CD (lo que pregunta) | **T3** | ✅ T3 (EX-6) |
 | | CD según cuánto macrociclo se añade | **T3** | ✅ T3 (EX-6) |
-| | DSC | **T9** | 🗂 banco → T9 |
+| | DSC | **T9** | ✅ T9 (EX-5) |
 | | SPR e ITC | **T10** | 🗂 banco → T10 |
 | 10. Factores B, Zn²⁺, R = 0,202 y Ramachandran (recordado) | Rayos X | **T6** | ✅ T6 (EX-6) |
 | 11. EMSA para medir la afinidad proteína–ADN | Interacciones / ácidos nucleicos | **T10** y **T14** | pendiente |
 | 12. PTR1: a) dinámica (RMSD, RMSF, Rg); b) SPR; c) cribado por STD | Dinámica + interacciones | **T8** (a) y **T10** (b, c) | pendiente |
 | 13. SLR1 + GID1/GA: i) SEC (1 p.); ii) control (0,5) | Control de calidad | **T2** | ✅ T2 (EX-2, i y ii) |
 | | iii) ITC (1 p.); iv) dato que no se ve en la representación (0,5) | Interacciones | **T10** | 🗂 banco → T10 |
-| 14. Colágeno: a) CD a 225 nm frente a T; b) aminoácidos de las repeticiones; c) factores B de GPO/POG; d) DSC | Espectroscopía, proteínas, rayos X, plegamiento | **T1** (b), **T3** (a), **T6** (c), **T9** (d) | ✅ T1 (EX-6, solo b); ✅ T3 (EX-5, a); ✅ T6 (EX-7, c); d 🗂 banco |
+| 14. Colágeno: a) CD a 225 nm frente a T; b) aminoácidos de las repeticiones; c) factores B de GPO/POG; d) DSC | Espectroscopía, proteínas, rayos X, plegamiento | **T1** (b), **T3** (a), **T6** (c), **T9** (d) | ✅ T1 (EX-6, solo b); ✅ T3 (EX-5, a); ✅ T6 (EX-7, c); ✅ T9 (EX-3, d) |
 
 ### Diapositivas (tests del profesor)
 
