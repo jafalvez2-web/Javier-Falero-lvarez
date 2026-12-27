@@ -9,7 +9,7 @@
 [[TOC]]
 
 <div class="idea" markdown="1">
-**Cómo leer estos apuntes.** Lo que ha caído en algún examen lleva en su título la etiqueta <span class="ex">📌 EXAMEN</span>: eso hay que **saber explicar**. Lo que **nunca ha caído** lleva <span class="nx">📖 no ha caído</span> o va en cajas grises «📖 SOLO LEER». Kratky y P(r) no han caído todavía, pero salen en casi todos los papers de SAXS, así que conviene saber leerlas. Casi todas las gráficas llevan **al lado el dibujo 3D** de la molécula que las produce. Las figuras con ⚠️ las he calculado o dibujado yo (no son del profesor ni de un paper).
+**Cómo leer estos apuntes.** Lo que ha caído en algún examen lleva en su título la etiqueta <span class="ex">📌 EXAMEN</span>: eso hay que **saber explicar**. Lo que **nunca ha caído** lleva la etiqueta gris <span class="nx">📖 no ha caído</span> o <span class="nx">📖 solo leer</span>. Kratky y P(r) no han caído todavía, pero salen en casi todos los papers de SAXS, así que conviene saber leerlas. Casi todas las gráficas llevan **al lado el dibujo 3D** de la molécula que las produce. Las figuras con ⚠️ las he calculado o dibujado yo (no son del profesor ni de un paper).
 </div>
 
 <div class="newpage"></div>
@@ -73,9 +73,7 @@ Fíjate en el ejemplo: **misma masa, tamaño muy distinto**. Por eso el SAXS no 
 
 # 3.Un poco de física: la dispersión y el vector q <span class="ex">📌 EXAMEN</span>
 
-<div class="leer" markdown="1">
-
-## 3.1 Ondas y fotones
+## 3.1 Ondas y fotones <span class="nx">📖 solo leer</span>
 
 Las diapositivas 8–10 repasan lo básico de las ondas. Solo necesitas quedarte con esto:
 
@@ -85,8 +83,6 @@ Las diapositivas 8–10 repasan lo básico de las ondas. Solo necesitas quedarte
 
 [[IMG img/emm04/d10.jpg 55%]]
 <p class="cap">Diapositiva del profesor (T4 diap. 10): una onda incidente (k<sub>i</sub>) choca con una partícula y sale una onda dispersada (k<sub>f</sub>) en otra dirección.</p>
-
-</div>
 
 ## 3.2 Dispersión elástica y transferencia de momento
 
@@ -276,13 +272,9 @@ Para comparar proteínas de tamaños distintos se normaliza: se representa **(q�
 [[IMG img/emm04/d20.jpg 62%]]
 <p class="cap">Diapositiva del profesor (T4 diap. 20): lo que se obtiene de los datos. Arriba, Kratky adimensional del citocromo c (globular: campana con máximo hacia √3 ≈ 1,73). Abajo, gráfica de Porod-Debye (apartado 7.3).</p>
 
-<div class="leer" markdown="1">
-
-## 7.3 El volumen de Porod (de pasada)
+## 7.3 El volumen de Porod (de pasada) <span class="nx">📖 solo leer</span>
 
 A q alto, una partícula compacta cumple la **ley de Porod**: I(q) ∝ q⁻⁴. Si se representa **q⁴·I(q) frente a q⁴** (gráfica de **Porod-Debye**, T4 diap. 20), una partícula compacta da una **meseta**. Con esa meseta y con I(0) se calcula el **volumen de Porod**, que da una estimación de la **masa** sin necesidad de saber la concentración (⚠️ la masa es aproximadamente la mitad del volumen de Porod en Å³; regla práctica, no de la diapositiva). Si no hay meseta, la partícula es flexible. Solo necesitas saber que existe.
-
-</div>
 
 <div class="warn" markdown="1">
 ⚠️ **Error en los apuntes de compañeros** (GRAFICAS_ANALIZADAS, p. 20): dice que en la gráfica de Kratky las «**partículas rígidas** se elevan continuamente a medida que q aumenta». Es al revés: la que **sube sin parar** es la cadena **desplegada y flexible**. Las partículas rígidas y compactas hacen la **campana que vuelve a bajar**.

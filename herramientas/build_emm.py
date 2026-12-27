@@ -56,8 +56,8 @@ p, li, blockquote, .examen, .tex, .keep {{ break-inside: avoid; page-break-insid
 .cap {{ font-size: 8pt; color: #666666; text-align: center; margin-top: -2pt; line-height: 1.4; }}
 .ex {{ background: #b3261e; color: #fff; font-family: 'Open Sans', Arial, sans-serif; font-size: 7.2pt; font-weight: 700; padding: 1pt 5pt; border-radius: 3pt; vertical-align: middle; text-transform: none; letter-spacing: 0.3pt; white-space: nowrap; }}
 .nx {{ background: #9e9e9e; color: #fff; font-family: 'Open Sans', Arial, sans-serif; font-size: 7.2pt; font-weight: 700; padding: 1pt 5pt; border-radius: 3pt; vertical-align: middle; text-transform: none; white-space: nowrap; }}
-.leer {{ break-inside: avoid; page-break-inside: avoid; border-left: 3pt solid #a0a0a0; background: #f2f2f2; color: #3a3a3a; padding: 2pt 10pt 4pt; margin: 8pt 0; font-size: 8.9pt; }}
-.leer::before {{ content: "📖 SOLO LEER · no ha caído en ningún examen"; display: block; font-weight: 700; color: #777; font-size: 7.6pt; letter-spacing: 0.3pt; margin: 2pt 0 2pt; }}
+.leer {{ margin: 6pt 0; }}
+.leer::before {{ content: none; }}
 .tex {{ margin: 8pt auto; padding: 4pt 10pt; background: #f4ede3; border-radius: 3pt; width: fit-content; max-width: 100%; }}
 """
 

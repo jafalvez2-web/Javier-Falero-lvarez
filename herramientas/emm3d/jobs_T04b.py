@@ -39,12 +39,16 @@ def one(name, pdb, mode=None, color=None, zoom=1.0, rotl=None, w=480, h=440, ext
     if extra: j.update(extra)
     jobs.append(j)
 # --- las cuatro moléculas de las curvas ---
-one('x4b_lyz', wpdb(f'{OUT}/lyz.pdb', LYZ, Xl - Xl.mean(0)), zoom=1.0)
-one('x4b_cam', wpdb(f'{OUT}/cam.pdb', CAM, Xc - Xc.mean(0)), zoom=1.0)
-one('x4b_rsl', wpdb(f'{OUT}/rsl.pdb', RSL, Xr - Xr.mean(0)), mode='chain', zoom=1.0)
+RED, BLU, GRN, ORA, TUR = '#e8202a', '#1f3fd1', '#1a8a3a', '#f2a541', '#18b4c8'   # los mismos colores que las curvas de figs_T04.py
+pl, pc, pr_ = wpdb(f'{OUT}/lyz.pdb', LYZ, Xl - Xl.mean(0)), wpdb(f'{OUT}/cam.pdb', CAM, Xc - Xc.mean(0)), wpdb(f'{OUT}/rsl.pdb', RSL, Xr - Xr.mean(0))
+one('x4b_lyz', pl, mode='color', color=RED)
+one('x4b_lyz_k', pl, mode='color', color='#333333')
+one('x4b_cam', pc, mode='color', color=BLU)
+jobs.append({'name': 'x4b_rsl', 'w': 480, 'h': 440, 'models': [{'pdb': pr_, 'mode': 'chain', 'colors': [GRN, '#4fc06a', '#0d5c25']}], 'zoom': 1.0})
+jobs.append({'name': 'x4b_rsl_y', 'w': 480, 'h': 440, 'models': [{'pdb': pr_, 'mode': 'chain', 'colors': ['#9bbf3a', '#c4dc6e', '#6f8f1c']}], 'zoom': 1.0})
 C = chain2(129, 3); C -= C.mean(0)
-cy = [{'a': list(C[i]), 'b': list(C[i+1]), 'r': 0.9, 'c': '#f2a900'} for i in range(len(C)-1)]
-jobs.append({'name': 'x4b_coil', 'w': 480, 'h': 440, 'models': [], 'cyl': cy, 'spheres': [list(C[0]) + [1.8, '#1f5fbf'], list(C[-1]) + [1.8, '#e8202a']], 'zoom': 1.0})
+cy = [{'a': list(C[i]), 'b': list(C[i+1]), 'r': 0.9, 'c': ORA} for i in range(len(C)-1)]
+jobs.append({'name': 'x4b_coil', 'w': 480, 'h': 440, 'models': [], 'cyl': cy, 'zoom': 1.0})
 # --- I(0): una subunidad frente al trímero ---
 RA = [l for l in RSL if l[21] == 'A']
 one('x4b_rsl_a', wpdb(f'{OUT}/rsl_a.pdb', RA, xyz(RA) - Xr.mean(0)), mode='color', color='#18b4c8', zoom=0.75)
@@ -59,8 +63,13 @@ mods = []
 cols = ['#e8202a', '#18b4c8', '#f2a900', '#7a3fc0', '#2bb04a', '#ff7fbf', '#8c7252', '#1f5fbf', '#555555']
 for k, c in enumerate(cen):
     R = rot('x', rng.uniform(0, 360)) @ rot('y', rng.uniform(0, 360))
-    mods.append({'pdb': wpdb(f'{OUT}/agg{k}.pdb', LYZ, (Xl - Xl.mean(0)) @ R.T + c), 'mode': 'color', 'color': cols[k]})
+    mods.append({'pdb': wpdb(f'{OUT}/agg{k}.pdb', LYZ, (Xl - Xl.mean(0)) @ R.T + c), 'mode': 'color', 'color': ['#e8202a', '#b8141c', '#ff5a5f'][k % 3]})
 jobs.append({'name': 'x4b_agreg', 'w': 520, 'h': 480, 'models': mods, 'zoom': 1.0})
+mods = []
+for k, c in enumerate([np.array([i, j, l])*34 for i in (-1, 0, 1) for j in (-1, 0, 1) for l in (0, 1)]):
+    R = rot('x', rng.uniform(0, 360)) @ rot('y', rng.uniform(0, 360))
+    mods.append({'pdb': wpdb(f'{OUT}/rep{k}.pdb', LYZ, (Xl - Xl.mean(0)) @ R.T + c), 'mode': 'color', 'color': ['#1f3fd1', '#4a6ae0', '#132a9a'][k % 3]})
+jobs.append({'name': 'x4b_repul', 'w': 520, 'h': 480, 'models': mods, 'zoom': 0.9})
 # --- montaje 3D: fuente -> capilar con proteínas -> detector con anillos ---
 sph = []
 for r_, I in [(6, 1.0), (11, 0.75), (16, 0.5), (21, 0.33), (26, 0.2)]:
@@ -84,7 +93,7 @@ def capilar(name, with_prot):
     if with_prot:
         for k, z in enumerate([-20, 0, 20]):
             R = rot('x', rng.uniform(0, 360)) @ rot('z', rng.uniform(0, 360))
-            mods.append({'pdb': wpdb(f'{OUT}/cap{k}.pdb', LYZ, (Xl - Xl.mean(0)) @ R.T * 0.42 + np.array([0, 0, z])), 'mode': 'color', 'color': '#e8202a'})
+            mods.append({'pdb': wpdb(f'{OUT}/cap{k}.pdb', LYZ, (Xl - Xl.mean(0)) @ R.T * 0.42 + np.array([0, 0, z])), 'mode': 'color', 'color': '#1f3fd1'})
     jobs.append({'name': name, 'w': 300, 'h': 520, 'models': mods, 'spheres': w, 'cyl': [{'a': [0, 0, -34], 'b': [0, 0, 34], 'r': 10, 'c': '#dfefff', 'op': 0.25}], 'rot': [['x', -80]], 'zoom': 1.0})
 capilar('x4b_tampon', False); capilar('x4b_muestra', True)
 # --- Enero 2025: trímero frente a lámina de trímeros unidos por Q7 ---
@@ -92,6 +101,6 @@ T = Xr - Xr.mean(0); u, s_, vt = np.linalg.svd(T); e1, e2 = vt[0], vt[1]
 mods = []
 for i in range(-1, 2):
     for j in range(-1, 2):
-        mods.append({'pdb': wpdb(f'{OUT}/lam{i+1}{j+1}.pdb', RSL, T + 62*(i*e1 + j*e2)), 'mode': 'chain'})
+        mods.append({'pdb': wpdb(f'{OUT}/lam{i+1}{j+1}.pdb', RSL, T + 62*(i*e1 + j*e2)), 'mode': 'chain', 'colors': ['#2e9a2e', '#5cc45c', '#176b17']})
 jobs.append({'name': 'x4b_lamina', 'w': 560, 'h': 520, 'models': mods, 'zoom': 1.0})
 json.dump(jobs, open('jobs_T04b.json', 'w')); print(len(jobs))

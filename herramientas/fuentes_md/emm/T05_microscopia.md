@@ -9,7 +9,7 @@
 [[TOC]]
 
 <div class="idea" markdown="1">
-**Cómo leer estos apuntes.** De microscopía electrónica **solo ha caído una pregunta** (recordada por un compañero): reconocer que una imagen es de **TEM** y no de SEM, y explicarla. Lo que entra en esa respuesta lleva <span class="ex">📌 EXAMEN</span> en el título: TEM frente a SEM y la preparación de la muestra (tinción negativa o hielo). El resto lleva <span class="nx">📖 no ha caído</span>, y los detalles técnicos van en cajas grises «📖 SOLO LEER». Aun así, la crio-EM es la técnica estructural que más crece y puede caer en una gráfica de un paper (FSC, mapa a cierta resolución), así que el apartado 6 conviene entenderlo. Las figuras con ⚠️ las he calculado o dibujado yo.
+**Cómo leer estos apuntes.** De microscopía electrónica **solo ha caído una pregunta** (recordada por un compañero): reconocer que una imagen es de **TEM** y no de SEM, y explicarla. Lo que entra en esa respuesta lleva <span class="ex">📌 EXAMEN</span> en el título: TEM frente a SEM y la preparación de la muestra (tinción negativa o hielo). El resto lleva la etiqueta gris <span class="nx">📖 no ha caído</span>, y los detalles técnicos, <span class="nx">📖 solo leer</span>. Aun así, la crio-EM es la técnica estructural que más crece y puede caer en una gráfica de un paper (FSC, mapa a cierta resolución), así que el apartado 6 conviene entenderlo. Las figuras con ⚠️ las he calculado o dibujado yo.
 </div>
 
 <div class="newpage"></div>
@@ -59,9 +59,7 @@ Los dos funcionan con **el mismo principio** (T5 diap. 8 y 47): una fuente, una 
 
 # 2.Cómo funciona un microscopio electrónico <span class="nx">📖 no ha caído</span>
 
-<div class="leer" markdown="1">
-
-## 2.1 La fuente de electrones
+## 2.1 La fuente de electrones <span class="nx">📖 solo leer</span>
 
 El **cañón de electrones** (T5 diap. 9) tiene tres partes:
 
@@ -73,7 +71,6 @@ En la diapositiva, con 200 kV los electrones van a **209 000 km/s (0,7 c)** y ti
 
 <div class="warn" markdown="1">
 ⚠️ **Todo va en vacío** (no lo dice la diapositiva, pero es clave): los electrones chocarían con las moléculas del aire y se dispersarían. Por eso la muestra no puede llevar agua líquida (se evaporaría en el vacío): o se **seca** (tinción negativa) o se **congela** (crio-EM). Es el problema central de la preparación de muestras (apartado 4).
-</div>
 
 </div>
 
@@ -160,13 +157,9 @@ Además de la baja resolución, **el agente de tinción puede alterar la muestra
 [[IMG img/emm05/d19.jpg 55%]]
 <p class="cap">Diapositiva del profesor (T5 diap. 19): artefactos de la tinción negativa. De arriba abajo: fiel al original; parte de la muestra no se ve (la tinción es heterogénea); la tinción no ha entrado en las cavidades; la muestra está distorsionada (aplastada) por el tratamiento.</p>
 
-<div class="leer" markdown="1">
-
-## 4.2 Inclusión en azúcares (casi no se usa)
+## 4.2 Inclusión en azúcares (casi no se usa) <span class="nx">📖 solo leer</span>
 
 Otra opción es incluir la muestra en una **disolución de azúcares** (glucosa, trehalosa) que la protege de la deshidratación (T5 diap. 20). El contraste se debe a la **mayor opacidad de la muestra** frente al azúcar. Se usó con la **bacteriorrodopsina** y la **tubulina**, pero **no se usa mucho actualmente**.
-
-</div>
 
 ## 4.3 Crio-EM: la muestra en hielo vítreo
 

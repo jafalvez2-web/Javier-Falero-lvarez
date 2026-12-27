@@ -9,7 +9,7 @@
 [[TOC]]
 
 <div class="idea" markdown="1">
-**Cómo leer estos apuntes.** Lo que ha caído en algún examen lleva en su título la etiqueta <span class="ex">📌 EXAMEN</span>: eso es lo que hay que **saber explicar**. Lo que **nunca ha caído** va en cajas grises «📖 SOLO LEER»: basta con leerlo una vez para entender el resto. Las figuras con ⚠️ las he calculado o dibujado yo (no son del profesor ni de un paper).
+**Cómo leer estos apuntes.** Lo que ha caído en algún examen lleva en su título la etiqueta <span class="ex">📌 EXAMEN</span>: eso es lo que hay que **saber explicar**. Lo que **nunca ha caído** lleva la etiqueta gris <span class="nx">📖 solo leer</span>: basta con leerlo una vez para entender el resto. Las figuras con ⚠️ las he calculado o dibujado yo (no son del profesor ni de un paper).
 </div>
 
 <div class="newpage"></div>
@@ -77,7 +77,7 @@ El método más usado es la **difusión de vapor** en **gota colgante** o **gota
 **¿Es de proteína o de sal?** (T6 diap. 19). Un cristal de proteína: solo aparece en las gotas con proteína (no en el control); es **frágil**; tiene **mucha agua** (~50 %), así que los **colorantes difunden** dentro; y da un **patrón de difracción** típico, con muchos puntos muy juntos, porque su celdilla es muy grande.
 
 <div class="leer" markdown="1">
-**Cómo se buscan las condiciones** (T6 diap. 19–21). Cada proteína necesita un **barrido** de condiciones (pH, sal, PEG, temperatura): con las **matrices de Jancarik** (condiciones que ya funcionaron con otras proteínas) o con barridos aleatorios (**CRYSTOOL**). El profesor pone como ejemplo los cristales de **plastocianina** de su grupo en gota colgante y sentada.
+<span class="nx">📖 solo leer</span> **Cómo se buscan las condiciones** (T6 diap. 19–21). Cada proteína necesita un **barrido** de condiciones (pH, sal, PEG, temperatura): con las **matrices de Jancarik** (condiciones que ya funcionaron con otras proteínas) o con barridos aleatorios (**CRYSTOOL**). El profesor pone como ejemplo los cristales de **plastocianina** de su grupo en gota colgante y sentada.
 
 **Proteínas de membrana** (T6 diap. 15–17). Son difíciles porque tienen una zona hidrofóbica. Se cristalizan *in surfo*, en **micelas de detergente**, o *in meso*, en **fases lipídicas cúbicas (LCP)**: un «queso» de bicapas de monoacilglicerol donde la proteína se mueve en 2D y se ordena (bacteriorrodopsina, Landau 1996).
 </div>
@@ -120,11 +120,11 @@ La muestra (un cristal de 0,1 mm, congelado a 100 K con un crioprotector) se col
 <p class="cap">⚠️ Dibujo 3D propio del difractómetro: la fuente da un haz de rayos X (amarillo); el cristal (verde) gira; cada rayo que cumple Bragg (rojo) llega al detector y deja un punto. Los puntos más intensos están cerca del centro.</p>
 
 <div class="leer" markdown="1">
-**La fuente: el sincrotrón** (T6 diap. 27–28 y 71). En el laboratorio los rayos X salen de un **tubo** (λ del cobre = 1,54 Å). Los mejores datos se toman en un **sincrotrón**: un anillo donde electrones casi a la velocidad de la luz emiten rayos X al curvarse (imanes de curvatura, onduladores, *wigglers*). Su haz es muy **brillante**, muy **colimado** y **sintonizable** (se puede elegir λ, útil para el MAD del apartado 6). En España está **ALBA** (Barcelona); el profesor muestra también **Diamond** (Reino Unido, línea I23) y los **láseres de electrones libres (XFEL)** de 4.ª generación, con pulsos de femtosegundos.
+<span class="nx">📖 solo leer</span> **La fuente: el sincrotrón** (T6 diap. 27–28 y 71). En el laboratorio los rayos X salen de un **tubo** (λ del cobre = 1,54 Å). Los mejores datos se toman en un **sincrotrón**: un anillo donde electrones casi a la velocidad de la luz emiten rayos X al curvarse (imanes de curvatura, onduladores, *wigglers*). Su haz es muy **brillante**, muy **colimado** y **sintonizable** (se puede elegir λ, útil para el MAD del apartado 6). En España está **ALBA** (Barcelona); el profesor muestra también **Diamond** (Reino Unido, línea I23) y los **láseres de electrones libres (XFEL)** de 4.ª generación, con pulsos de femtosegundos.
 </div>
 
 <div class="leer" markdown="1">
-**Espacio recíproco y esfera de Ewald** (T6 diap. 29–37). Como sen θ es proporcional a **1/d**, se representa cada familia de planos por un **punto** a una distancia 1/d del origen, en la dirección perpendicular a los planos. Todos esos puntos forman la **red recíproca**: el patrón de difracción es, literalmente, una imagen de ella. **P. P. Ewald** dio la construcción geométrica: se dibuja una esfera de radio **1/λ**; un punto de la red recíproca difracta **cuando toca la esfera**. Girar el cristal gira la red y va haciendo que nuevos puntos toquen la esfera. Los puntos que se pueden medir están dentro de la **esfera de resolución** (radio 2/λ): la resolución máxima posible es **λ/2**.
+<span class="nx">📖 solo leer</span> **Espacio recíproco y esfera de Ewald** (T6 diap. 29–37). Como sen θ es proporcional a **1/d**, se representa cada familia de planos por un **punto** a una distancia 1/d del origen, en la dirección perpendicular a los planos. Todos esos puntos forman la **red recíproca**: el patrón de difracción es, literalmente, una imagen de ella. **P. P. Ewald** dio la construcción geométrica: se dibuja una esfera de radio **1/λ**; un punto de la red recíproca difracta **cuando toca la esfera**. Girar el cristal gira la red y va haciendo que nuevos puntos toquen la esfera. Los puntos que se pueden medir están dentro de la **esfera de resolución** (radio 2/λ): la resolución máxima posible es **λ/2**.
 </div>
 
 [[IMG img/emm06/c6_ewald.jpg 84% fija]]
@@ -154,7 +154,7 @@ El detector solo mide **intensidades**, y la intensidad es el **cuadrado del mó
 <p class="cap">⚠️ Cálculo propio. Se toman las amplitudes de una molécula y las fases de la otra y se hace la transformada inversa: lo que sale se parece siempre a la que puso las fases. Por eso, sin fases no hay estructura.</p>
 
 <div class="leer" markdown="1">
-**Cómo se recuperan las fases** (T6 diap. 44–49 y 63–66). Son tres métodos:
+<span class="nx">📖 solo leer</span> **Cómo se recuperan las fases** (T6 diap. 44–49 y 63–66). Son tres métodos:
 
 - **Reemplazo isomorfo múltiple (MIR)**. Se empapa el cristal en sales de **metales pesados** (Hg, Pt, U…) que se unen sin cambiar la estructura (cristales **isomorfos**). El metal, con muchos electrones, cambia un poco las intensidades. De esas diferencias se sitúan los metales, con un **mapa de Patterson** (calculado solo con intensidades, sin fases), y con ellos se estiman las fases. Así se resolvieron la **hemoglobina** (Perutz) y la **mioglobina** (Kendrew).
 - **Dispersión anómala (MAD/SAD)**. A ciertas λ, cerca del borde de absorción de un átomo pesado, el factor de dispersión tiene una parte «anómala» (f = f⁰ + f' + if''). Entonces deja de cumplirse la **ley de Friedel**: I(hkl) ≠ I(−h−k−l). Esa diferencia da las fases. Lo típico es expresar la proteína con **selenometionina**. Necesita un sincrotrón, para poder elegir λ.
@@ -346,7 +346,7 @@ Una **fibra** es un conjunto de moléculas largas **alineadas a lo largo de un e
 # 10.Temperatura, sincrotrones y XFEL
 
 <div class="leer" markdown="1">
-**Datos a 100 K o a temperatura ambiente** (T6 diap. 54). Casi todos los cristales se miden **congelados a 100 K** (nitrógeno líquido) para **frenar el daño por radiación**. Pero el frío **congela** también conformaciones y cambia la red de aguas. Con la **cristalografía en serie de femtosegundos (SFX)** en un **XFEL** (como SACLA, en Japón), cada microcristal recibe **un solo pulso** de femtosegundos y se mide **antes de destruirse** («difracción antes de la destrucción»). Así se trabaja a **temperatura ambiente (293 K)** y se pueden hacer experimentos **resueltos en el tiempo**. En la diapositiva, la estructura del PAS-GAF a 77 K y a 293 K muestra cambios en la Cys24.
+<span class="nx">📖 solo leer</span> **Datos a 100 K o a temperatura ambiente** (T6 diap. 54). Casi todos los cristales se miden **congelados a 100 K** (nitrógeno líquido) para **frenar el daño por radiación**. Pero el frío **congela** también conformaciones y cambia la red de aguas. Con la **cristalografía en serie de femtosegundos (SFX)** en un **XFEL** (como SACLA, en Japón), cada microcristal recibe **un solo pulso** de femtosegundos y se mide **antes de destruirse** («difracción antes de la destrucción»). Así se trabaja a **temperatura ambiente (293 K)** y se pueden hacer experimentos **resueltos en el tiempo**. En la diapositiva, la estructura del PAS-GAF a 77 K y a 293 K muestra cambios en la Cys24.
 
 **Simetría** (T6 diap. 69–70). Los cristales tienen ejes de rotación de orden **2, 3, 4 y 6** (nunca 5) y traslaciones. Según los ejes y ángulos de la celdilla hay **7 sistemas cristalinos**: cúbico, hexagonal, tetragonal, romboédrico, ortorrómbico, monoclínico y triclínico. Las proteínas, al ser **quirales**, no pueden tener planos de reflexión ni centros de inversión.
 </div>
@@ -404,7 +404,11 @@ Son las preguntas de examen que se contestan con este tema. Casi todas son **rec
 | B medio (Å²) | 25,47 |
 | Desviación de enlaces (Å) / ángulos (°) | 0,010 / 1,506 |
 
-> **Respuesta de 10 (los R).** La tabla tiene dos bloques. **Toma de datos**: la resolución llega a **1,35 Å** (muy alta), con completitud del **98 %** y redundancia **4,4**. **R<sub>merge</sub>** mide cuánto difieren entre sí las medidas repetidas de una misma reflexión (equivalentes por simetría o medidas varias veces): **3,6 %** de media es excelente (< 5–10 %). En la última capa sube al 56 % porque las reflexiones de alta resolución son débiles, lo que se acepta si I/σ (2,3) y CC<sub>1/2</sub> (76,5 %) siguen siendo buenos. **Refinamiento**: **R<sub>work</sub>** compara las amplitudes observadas con las calculadas con el modelo, usando el 90–95 % de las reflexiones con que se ha refinado. **R<sub>free</sub>** es lo mismo con el 5–10 % que se apartaron y **nunca** se usaron para refinar: es una validación independiente que detecta el **sobreajuste**. Aquí R<sub>work</sub>/R<sub>free</sub> = **0,141/0,171**: ambos muy por debajo de 0,20 y con una diferencia de 0,03, normal. El modelo explica bien los datos y no está sobreajustado. Las desviaciones de la geometría ideal (0,010 Å y 1,5°) son correctas. En todos los R, **cuanto más pequeño, mejor**.
+> **Respuesta de 10 (los R).** La tabla tiene dos bloques. **Toma de datos**: la resolución llega a **1,35 Å** (muy alta), con completitud del **98 %** y redundancia **4,4**. **R<sub>merge</sub>** mide cuánto difieren entre sí las medidas repetidas de una misma reflexión (equivalentes por simetría o medidas varias veces): **3,6 %** de media es excelente (< 5–10 %). En la última capa sube al 56 % porque las reflexiones de alta resolución son débiles, lo que se acepta si I/σ (2,3) y CC<sub>1/2</sub> (76,5 %) siguen siendo buenos.
+
+<div></div>
+
+> **Refinamiento**: **R<sub>work</sub>** compara las amplitudes observadas con las calculadas con el modelo, usando el 90–95 % de las reflexiones con que se ha refinado. **R<sub>free</sub>** es lo mismo con el 5–10 % que se apartaron y **nunca** se usaron para refinar: es una validación independiente que detecta el **sobreajuste**. Aquí R<sub>work</sub>/R<sub>free</sub> = **0,141/0,171**: ambos muy por debajo de 0,20 y con una diferencia de 0,03, normal. El modelo explica bien los datos y no está sobreajustado. Las desviaciones de la geometría ideal (0,010 Å y 1,5°) son correctas. En todos los R, **cuanto más pequeño, mejor**.
 
 > **Respuesta de 10 (residuos que no se ven).** Los residuos que aparecen en la secuencia (o en la tabla) pero no en la estructura son zonas **desordenadas**: un extremo o un lazo muy **flexible** adopta una posición distinta en cada celdilla del cristal. Al promediar ~10¹² moléculas su densidad electrónica se diluye y **no hay densidad** donde construirlos, así que no se modelan. No faltan en la proteína: es una señal de **dinámica**, que se puede confirmar con RMN (NOE heteronuclear), con dinámica molecular (RMSF) o con SAXS. Los residuos que sí se ven pero tienen **factor B alto** son los que están en el límite: se mueven, pero aún se distinguen.
 
