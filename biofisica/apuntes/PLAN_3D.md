@@ -11,7 +11,7 @@ recuadros «Esto no lo dijo en clase», y al final `fracciones.py` + `maquetar.p
 Orden y estado:
 - [x] Tema 10 (hecho)
 - [x] Tema 11 · Potencial de acción (hecho: canales en 3D, fases, patch, umbral, refractario, propagación)
-- [ ] Tema 12 · Conducción del PA (clases 04–06)
+- [x] Tema 12 · Conducción del PA (hecho: cono axónico, circuitos locales, mielina, saltatoria, desmielinización, diámetro)
 - [ ] Tema 13 · Integración neuronal (clases 06–08)
 - [ ] Tema 14 · Comunicación celular (clases 08–09)
 - [ ] Tema 15 · Introducción a la sinapsis (clase 09)
