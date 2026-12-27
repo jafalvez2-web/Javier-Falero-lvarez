@@ -206,7 +206,7 @@ P: El **TCR** es el receptor de antígeno del linfocito T. Se genera en el timo 
 P: Es un **heterodímero** de dos cadenas, **α y β** en la mayoría, unidas por un puente disulfuro. Cada una tiene un dominio **variable** y uno **constante**, un tramo transmembrana y una cola muy corta.
 P: Cada dominio variable tiene tres bucles hipervariables, las **CDR1, CDR2 y CDR3**. La **CDR3**, la más variable, se coloca sobre el **centro del péptido**, y las CDR1 y CDR2 tocan sobre todo las hélices del MHC.
 P: Como su cola es tan corta, no señaliza solo: forma el **complejo TCR** con **CD3** (cadenas γ, δ y ε) y el dímero **ζζ**, que llevan los **ITAM**. El TCR **reconoce** y CD3 y ζ **señalizan**: al reconocer, **Lck** fosforila los ITAM y se une **ZAP-70**, que inicia la cascada.
-IMG: inmunologia/herramientas/fuentes/fig_DES/tcr.png | | 15
+IMG: inmunologia/herramientas/fuentes/fig_DES/tcr.png | | 13
 H2: 7.2 Las tres señales de las APC para la expansión clonal y la diferenciación del linfocito T
 X: Ha caído en: PT1 y PT2 (2 veces).
 N: Esta pregunta se repite en los Temas 14 y 15 (pregunta 12.5): está resuelta allí, en su versión más completa.
@@ -373,8 +373,6 @@ P: La MBL circula unida a las proteasas **MASP-1 y MASP-2**, inactivas. Al pegar
 P: Desde ahí todo sigue igual: corte de C3, **opsonización** con C3b, **convertasa de C5** y **complejo de ataque a la membrana**.
 P: Como **no necesita anticuerpos**, es una vía de la **inmunidad innata**. Además, la MBL es una **proteína de fase aguda**: la IL-6 hace que el hígado fabrique más durante la infección.
 IMG: inmunologia/herramientas/fuentes/fig_DES/complemento_vias.png | | 15
-N: Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
-IMG: inmunologia/herramientas/fuentes/esquemas/T11_lectinas.png | | 14
 H2: 10.5 Funciones de los inhibidores del complemento (RCA): C1-INH, MCP, DAF, factor H, factor I, C4BP, CR1 y CD59
 X: Ha caído en: PT1 (1 vez).
 N: Esta pregunta se repite en el Tema 21 (pregunta 18.1): está resuelta allí, en su versión más completa.
@@ -520,7 +518,7 @@ P: El **virgen** lleva el código para **entrar en el ganglio**: la **L-selectin
 P: Al **activarse** cambia el código: **pierde la L-selectina y CCR7**, así que ya no entra en el ganglio, y gana moléculas para los **tejidos inflamados**: rueda sobre la **E- y P-selectina** del endotelio activado y se adhiere con **VLA-4 a VCAM-1**.
 P: Además, depende de **dónde se activó**: los activados en el intestino adquieren **α4β7**, que se une a **MAdCAM-1**, y los de la piel adquieren **CLA**. Así cada efector vuelve a su tejido.
 P: Después, los de **memoria central** recuperan el patrón del virgen y los de **memoria efectora** mantienen el de los tejidos.
-IMG: inmunologia/herramientas/fuentes/fig_T17/05_homing.png | | 12
+IMG: inmunologia/herramientas/fuentes/fig_T17/05_homing.png | | 10
 
 H1: 13. TEMA 16 · GENERACIÓN DE LINFOCITOS B EFECTORES
 H2: 13.1 Respuesta humoral timo-dependiente y timo-independiente (TI-1 y TI-2)

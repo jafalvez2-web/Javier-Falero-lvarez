@@ -63,8 +63,8 @@ DIBUJOS = {
 }
 
 
-ANCHO = {("T1-15", "11.8"): 12}
-SIN_ESQUEMA = {("T1-15", "10.7")}   # el dibujo 3D ya enseña lo mismo y el esquema dejaba una página casi vacía
+ANCHO = {("T1-15", "11.8"): 10, ("T1-15", "6.1"): 13}
+SIN_ESQUEMA = {("T1-15", "10.7"), ("T1-15", "9.4")}   # el dibujo 3D ya enseña lo mismo y el esquema dejaba una página casi vacía
 
 
 def con_dibujo(clave, cuerpo):
