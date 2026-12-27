@@ -17,8 +17,8 @@ Fuentes: `examenes/Examen_EMM_Enero2026.pdf`, `examenes/Examen_EMM_Diciembre2019
 | | 1.3 Esquema de la valoración con pie de figura (1) | Espectroscopía | **T3** | ✅ T3 (EX-1) |
 | 2. Dominio PH de CERT + nanodiscos (3,5 p.) | 2.1 Parámetros del ¹⁵N-¹H HSQC y su origen físico (0,75) | RMN | **T7** | pendiente |
 | | 2.2 Unión específica frente a inespecífica (0,75) | RMN | **T7** | pendiente |
-| | 2.3 ITC con y sin PI4P (0,75) | Interacciones | **T10** | pendiente |
-| | 2.4 Consistencia RMN-ITC (0,75) | RMN + ITC | **T10** | pendiente |
+| | 2.3 ITC con y sin PI4P (0,75) | Interacciones | **T10** | ✅ T10 |
+| | 2.4 Consistencia RMN-ITC (0,75) | RMN + ITC | **T10** | ✅ T10 |
 | | 2.5 ¿Se podría por fluorimetría? (0,5) | Espectroscopía | **T3** (fluorescencia) | ✅ T3 (EX-2) |
 
 ### Enero 2025 (Comp. p. 1–5)
@@ -29,11 +29,11 @@ Fuentes: `examenes/Examen_EMM_Enero2026.pdf`, `examenes/Examen_EMM_Diciembre2019
 | | 1.2 Diferencia entre RSL* y RSLex* (0,5) | SAXS | **T4** | ✅ en el PDF del T4 (EX-1) |
 | | 1.3–1.4 ¹H-¹⁵N HSQC con Q7 y CAPS; por qué solo dos señales (0,5 + 0,75) | RMN | **T7** | pendiente |
 | | 1.5 Consistencia con el SAXS (0,25) | SAXS + RMN | **T7** | pendiente |
-| 2. CDK2 + NU6300 / NU6310 | 2.1 SPR: técnica y parámetros (0,75) | Interacciones | **T10** | 🗂 banco → T10 |
-| | 2.2 Consistencia SPR – espectrometría de masas (0,75) | MS + SPR | **T10** (necesita el SPR) | 🗂 banco → T10 |
+| 2. CDK2 + NU6300 / NU6310 | 2.1 SPR: técnica y parámetros (0,75) | Interacciones | **T10** | ✅ T10 |
+| | 2.2 Consistencia SPR – espectrometría de masas (0,75) | MS + SPR | **T10** (necesita el SPR) | ✅ T10 |
 | | 2.3 Mapa de densidad electrónica (1) | Rayos X | **T6** | ✅ T6 (EX-4) |
-| | 2.4 ¿Se distinguen por STD? (0,5) | Interacciones | **T10** | 🗂 banco → T10 |
-| | 2.5 Otra técnica para la interacción (0,5) | Interacciones | **T10** | 🗂 banco → T10 |
+| | 2.4 ¿Se distinguen por STD? (0,5) | Interacciones | **T10** | ✅ T10 |
+| | 2.5 Otra técnica para la interacción (0,5) | Interacciones | **T10** | ✅ T10 |
 
 ### Diciembre 2019 (`Examen_EMM_Diciembre2019.pdf`; Comp. p. 6–9)
 
@@ -41,7 +41,7 @@ Fuentes: `examenes/Examen_EMM_Enero2026.pdf`, `examenes/Examen_EMM_Diciembre2019
 |---|---|---|---|---|
 | 1. Dominio ARID + DNA (4 p.) | Panel A: ¹⁵N-HSQC con y sin DNA | RMN | **T7** | pendiente |
 | | Panel B: construcción corta sin los extremos sin NOE heteronuclear | Dinámica (relajación) | **T8** | pendiente |
-| | CSP no coincide con EMSA: experimento alternativo | Interacciones | **T10** | pendiente |
+| | CSP no coincide con EMSA: experimento alternativo | Interacciones | **T10** | ✅ T10 |
 | 2. Dominio N-terminal α/β, 40 kDa (3 p.) | Fluorescencia frente a T, DSC, DLS > 1 µm: discrepancia y Tm | Control de calidad + espectroscopía + plegamiento | **T2** y **T9** | ✅ T2 (EX-1); ✅ T9 (EX-1); se contesta con DLS/agregación |
 | 3. Dinámica de una metaloproteína de 16 kDa (3 p.) | 3.1 Estructura de partida (resolución, R) con RMSD y Rg (1) | Rayos X + dinámica | **T6** (R y resolución) + **T8** | ✅ T6 (EX-5) |
 | | 3.2 RMSF de E31A: hipótesis y análisis (1,5) | Dinámica | **T8** | pendiente |
@@ -52,8 +52,8 @@ Fuentes: `examenes/Examen_EMM_Enero2026.pdf`, `examenes/Examen_EMM_Diciembre2019
 | Pregunta | Apartado | Técnica | Tema | Estado |
 |---|---|---|---|---|
 | PFTMK (3,5 p.) | Dato SEC 24,7 kDa / SDS 12,4 kDa → homodímero | Control de calidad | dato, no apartado | 🗂 banco → T10 (va con la pregunta) |
-| | 1) ITC de unión: técnica y fundamento | Interacciones | **T10** | 🗂 banco → T10 |
-| | 2) Interpretar y consistencia con K<sub>M</sub> y k<sub>cat</sub> | Interacciones | **T10** | 🗂 banco → T10 |
+| | 1) ITC de unión: técnica y fundamento | Interacciones | **T10** | ✅ T10 |
+| | 2) Interpretar y consistencia con K<sub>M</sub> y k<sub>cat</sub> | Interacciones | **T10** | ✅ T10 |
 | | ¹H-¹³C HMQC de I11 e I198 con dTMP y dGMP | RMN | **T7** | 🗂 banco → T7 |
 | | 3) Dinámica molecular: RMSD de proteína, cadena principal y ligando | Dinámica | **T8** | 🗂 banco → T8 |
 | | 4) Parámetro adicional de la trayectoria | Dinámica | **T8** | 🗂 banco → T8 |
@@ -61,7 +61,7 @@ Fuentes: `examenes/Examen_EMM_Enero2026.pdf`, `examenes/Examen_EMM_Diciembre2019
 | | Kd frente a fuerza iónica | Interacciones (se lee con el smFRET) | **T3** | ✅ T3 (EX-3, panel c) |
 | | Fracción plegada con CD a 222 nm frente a fuerza iónica (o frente a pH, VIOQUE_4) | Espectroscopía | **T3** | ✅ T3 (EX-3) |
 | | Requisitos de la muestra y controles | FRET | **T3** | ✅ T3 (EX-3) |
-| | Comprobar los resultados con otros métodos | Interacciones | **T10** | pendiente |
+| | Comprobar los resultados con otros métodos | Interacciones | **T10** | ✅ T10 |
 | PriB + DnaT(63–87) (3,5 p.) | ¹⁵N-HSQC valorado y CSP por residuo | RMN | **T7** | pendiente |
 | | RMSF del péptido en la dinámica | Dinámica | **T8** | pendiente |
 | | Experimento que valide la dinámica | Dinámica | **T8** | pendiente |
@@ -93,12 +93,12 @@ Los ejercicios 1–6 repiten preguntas ya listadas: 1 = ARID, 2 = PFTMK, 3 = met
 | 9. Cucurbiturilos: CD, DSC, dispersión de luz, SPR e ITC (recordado) | CD (lo que pregunta) | **T3** | ✅ T3 (EX-6) |
 | | CD según cuánto macrociclo se añade | **T3** | ✅ T3 (EX-6) |
 | | DSC | **T9** | ✅ T9 (EX-5) |
-| | SPR e ITC | **T10** | 🗂 banco → T10 |
+| | SPR e ITC | **T10** | ✅ T10 |
 | 10. Factores B, Zn²⁺, R = 0,202 y Ramachandran (recordado) | Rayos X | **T6** | ✅ T6 (EX-6) |
 | 11. EMSA para medir la afinidad proteína–ADN | Interacciones / ácidos nucleicos | **T10** y **T14** | pendiente |
-| 12. PTR1: a) dinámica (RMSD, RMSF, Rg); b) SPR; c) cribado por STD | Dinámica + interacciones | **T8** (a) y **T10** (b, c) | pendiente |
+| 12. PTR1: a) dinámica (RMSD, RMSF, Rg); b) SPR; c) cribado por STD | Dinámica + interacciones | **T8** (a) y **T10** (b, c) | ✅ T8 (a, b); ✅ T10 (c, EX-5) |
 | 13. SLR1 + GID1/GA: i) SEC (1 p.); ii) control (0,5) | Control de calidad | **T2** | ✅ T2 (EX-2, i y ii) |
-| | iii) ITC (1 p.); iv) dato que no se ve en la representación (0,5) | Interacciones | **T10** | 🗂 banco → T10 |
+| | iii) ITC (1 p.); iv) dato que no se ve en la representación (0,5) | Interacciones | **T10** | ✅ T10 |
 | 14. Colágeno: a) CD a 225 nm frente a T; b) aminoácidos de las repeticiones; c) factores B de GPO/POG; d) DSC | Espectroscopía, proteínas, rayos X, plegamiento | **T1** (b), **T3** (a), **T6** (c), **T9** (d) | ✅ T1 (EX-6, solo b); ✅ T3 (EX-5, a); ✅ T6 (EX-7, c); ✅ T9 (EX-3, d) |
 
 ### Diapositivas (tests del profesor)
@@ -164,3 +164,6 @@ Papers para propuestos: plastocianina (ACS Omega 2018) → T3/T9; HuR (NAR 2019,
 **Actualización T5 (microscopía electrónica):** no hay gráficas de examen; EX-1 = pregunta de memoria de VIOQUE_2 (decir que es TEM). Propuestos: p3/Aβ17-42 (Tian et al., Nat Commun 2025: TEM + CD + clases 2D), CgeA (Park et al., J Microbiol 2025: SEC-MALS + tinción negativa + crio-EM + AlphaFold; errata 6,08/6,8 Å), orientación preferente (Straub et al., Nat Methods 2025), lisozima con Di-Gembodies (Yi et al., Nat Chem Biol 2025: FSC 3,53/3,16 Å) y FSC simulada.
 
 **Actualización T6 (rayos X):** EX-1 Bragg, EX-2 tabla, EX-3 fibra de ADN, EX-4 CDK2 (Ene25 2.3), EX-5 Dic19 3.1, EX-6 VIOQUE_3 ej. 10, EX-7 colágeno c. Propuestos: YqdH/NADH (Bai et al., PLoS One 2025; erratas de la tabla), ligandos equivocados en FABP4 (Ehler et al., Acta D 2025), espinas amiloides de Als5 (Golan et al., Front Mol Biosci 2022), CyaY a 100 K y a temperatura ambiente (Shafiei et al., ChemBioChem 2025) y curvas R/Rfree simuladas.
+
+
+**Actualización T10:** ITC, SPR, STD y «otra técnica» resueltos en el PDF del Tema 10 (EX-1 a EX-6). VIOQUE_3 ej. 8 (mutantes, K<sub>M</sub> y pH) no se incluye: es cinética enzimática y el enunciado recordado es demasiado vago; ej. 11 (EMSA) va al T14.
