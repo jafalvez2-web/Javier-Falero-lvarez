@@ -78,7 +78,7 @@ Fuentes: `examenes/Examen_EMM_Enero2026.pdf`, `examenes/Examen_EMM_Diciembre2019
 | 6. Por qué el ARN se hidroliza antes que el ADN | Ácidos nucleicos | **T13** | pendiente |
 | 6 bis. Ley de Bragg (difracción frente a refracción) | Rayos X | **T6** | pendiente |
 | 7. Tabla de cristalografía (Rwork, Rfree, Rmerge), residuos no visibles, pie de figura | Rayos X | **T6** | pendiente |
-| 8. Microscopía electrónica (TEM y SEM) | Crio-EM | **T5** | pendiente |
+| 8. Microscopía electrónica (TEM y SEM) | Crio-EM | **T5** | ✅ en el PDF del T5 (EX-1, reconstruida) |
 | 8 bis. Difracción de fibra de ADN (bandas, no puntos) | Rayos X / ácidos nucleicos | **T6** y **T12** | pendiente |
 | DSC (sin más detalle) | Plegamiento | **T9** | pendiente |
 
@@ -160,3 +160,5 @@ Papers para propuestos: plastocianina (ACS Omega 2018) → T3/T9; HuR (NAR 2019,
 
 
 **Actualización T4 (SAXS):** EX-1 = Enero 2025, apartados 1.1 y 1.2 (paper: Guagnini *et al.* 2020, *Chem. Commun.*, DOI 10.1039/c9cc07198a: RSLex* se ensambla en disolución con Q7, RSL* no). ⚠️ Las respuestas de compañeros lo interpretan al revés. Propuestos P1–P7: VSG LiTat 1.3 (PLoS Pathog 2026), RTX-v + Ca²⁺ (Biophys J 2025), G4 2GKU (NAR 2025), TTR + tafamidis/tolcapona (J Appl Cryst 2025), TM287/288 TR-SAXS (Biophys J 2026), CD2AP K301M (Biosci Rep 2026, con errores), N D1 del virus Yezo (IJMS 2026).
+
+**Actualización T5 (microscopía electrónica):** no hay gráficas de examen; EX-1 = pregunta de memoria de VIOQUE_2 (decir que es TEM). Propuestos: p3/Aβ17-42 (Tian et al., Nat Commun 2025: TEM + CD + clases 2D), CgeA (Park et al., J Microbiol 2025: SEC-MALS + tinción negativa + crio-EM + AlphaFold; errata 6,08/6,8 Å), orientación preferente (Straub et al., Nat Methods 2025), lisozima con Di-Gembodies (Yi et al., Nat Chem Biol 2025: FSC 3,53/3,16 Å) y FSC simulada.

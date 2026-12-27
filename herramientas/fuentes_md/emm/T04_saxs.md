@@ -640,7 +640,7 @@ Por último compararon los datos (azul) con el perfil calculado con **CRYSOL** a
 
 Cada apartado lleva una **«Respuesta de 10»**, escrita como la pondrías en el examen. Lo que no sale ni en las diapositivas ni en el paper va marcado con ⚠️.
 
-**P1 · VSG LiTat 1.3**
+###### P1 · VSG LiTat 1.3
 
 **1.1. Respuesta de 10:** La **AGF** separa por **tamaño hidrodinámico**: las moléculas grandes no entran en los poros de la resina y salen antes. Comparando con el patrón, el pico principal (≈ 11 mL, cerca de la γ-globulina de 158 kDa y algo antes) sale a ≈ 280 kDa y el menor (≈ 13 mL) a ≈ 100 kDa. Las dos fracciones contienen la VSG (el gel del recuadro). Con un monómero de ~50 kDa, 280 kDa serían 5–6 subunidades y 100 kDa unas 2, lo que no cuadra con nada sencillo. El pico principal domina a todas las concentraciones, así que hay un **oligómero estable** que no se disocia al diluir. Pero la AGF da una masa **aparente**: compara con proteínas globulares, y una proteína **alargada**, flexible o glicosilada sale antes de lo que le tocaría por su masa (parece más pesada). Además, la VSG está glicosilada y el gel da una masa aproximada.
 
@@ -652,7 +652,7 @@ Cada apartado lleva una **«Respuesta de 10»**, escrita como la pondrías en el
 
 **1.5. Respuesta de 10:** El **χ²** mide lo bien que el perfil calculado reproduce los datos dentro del error: ≈ 1 es un buen ajuste. **167,9** es pésimo: el trímero de AlphaFold como **una sola estructura rígida no existe así en disolución**. Que un **conjunto de conformaciones** con el dominio C-terminal en distintas posiciones ajuste bien indica que ese dominio es **flexible** y se mueve respecto al núcleo trimérico (lo que ya sugería el Kratky que no volvía a cero). El SAXS mide el **promedio** de todas las conformaciones de la disolución, y un modelo rígido no lo reproduce.
 
-**P2 · Dominio RTX y cationes**
+###### P2 · Dominio RTX y cationes
 
 **2.1. Respuesta de 10:** En la abscisa, **q** (nm⁻¹, en escala log) = 4π·sen θ/λ; en la ordenada, la intensidad dispersada **I(q)** en unidades arbitrarias (escala log), con las curvas **desplazadas** para que no se solapen. El R<sub>G</sub> se calcula con la **aproximación de Guinier**: se representa ln I frente a q² en la zona de **q bajo** (q·R<sub>G</sub> < 1,3, como dicen los autores), se ajusta una recta y R<sub>G</sub> = √(−3·pendiente).
 
@@ -664,7 +664,7 @@ Cada apartado lleva una **«Respuesta de 10»**, escrita como la pondrías en el
 
 **2.5. Respuesta de 10:** **Dicroísmo circular en el UV lejano** (Tema 3). Sin cationes, un espectro de **ovillo**, con un mínimo hacia **200 nm**. Con Ca²⁺, un espectro de **lámina β**, con un mínimo hacia **218 nm**. Una valoración con Ca²⁺ siguiendo la señal a 218 nm daría además la afinidad por cada ion. (Es lo que hicieron los autores: el Ca²⁺ se une unas cinco veces mejor que el Sr²⁺.) También valdría la **RMN** (un ¹H-¹⁵N HSQC con las señales muy dispersas al plegarse, Tema 7).
 
-**P3 · G-cuádruplex 2GKU**
+###### P3 · G-cuádruplex 2GKU
 
 **3.1. Respuesta de 10:** Los rayos X los dispersan los **electrones**, y la señal depende de la **diferencia de densidad electrónica** con el disolvente (el **contraste**). Los ácidos nucleicos tienen muchos **fosfatos** (P, con Z = 15) y son mucho más densos en electrones que las proteínas, así que tienen **mucho más contraste** con el agua. Por eso un oligonucleótido de solo ~7,5 kDa da buena señal. (La diapositiva 23 dice que la dispersión depende de la **composición (Z)**.)
 
@@ -676,7 +676,7 @@ Cada apartado lleva una **«Respuesta de 10»**, escrita como la pondrías en el
 
 **3.5. Respuesta de 10:** El **dicroísmo circular** en el UV cercano (Tema 3; ⚠️ los espectros de G4 no están en las diapositivas). Los G4 tienen espectros de CD característicos de las bases apiladas: el **híbrido 1** da un **máximo hacia 290 nm**, un hombro hacia 265 nm y un mínimo hacia 240 nm. La hebra desplegada da un espectro casi plano.
 
-**P4 · Transtiretina**
+###### P4 · Transtiretina
 
 **4.1. Respuesta de 10:** El **SEC-SAXS** separa la muestra por tamaño justo antes del haz, así que se mide cada especie **pura**, sin agregados, y se elige la zona del pico donde la muestra es homogénea. Que el **R<sub>G</sub> sea constante (24,3 Å)** en todo el pico indica una **sola especie** (monodispersa): si hubiera mezcla de oligómeros, el R<sub>G</sub> bajaría del principio al final del pico. Con la concentración (UV) y la I(0) se calcula **N ≈ 4** en todo el pico: la TTR es un **tetrámero** en disolución, como en el cristal.
 
@@ -688,7 +688,7 @@ Cada apartado lleva una **«Respuesta de 10»**, escrita como la pondrías en el
 
 **4.5. Respuesta de 10:** Por ejemplo, la **RMN**: un ¹H-¹⁵N HSQC (Tema 7) de la TTR marcada con ¹⁵N en urea creciente. Las señales del tetrámero plegado (dispersas) desaparecen y aparecen las del monómero desplegado (agrupadas en 7,8–8,5 ppm). O la **fluorescencia del Trp** o el **CD a 218 nm** frente a la concentración de urea (Tema 3), aunque esas miden el desplegamiento, no directamente la disociación. La **SEC-MALS** daría la masa de cada especie.
 
-**P5 · Transportador ABC TM287/288**
+###### P5 · Transportador ABC TM287/288
 
 **5.1. Respuesta de 10:** De cada curva se hace una **gráfica de Guinier** (ln I frente a q², a q bajo) y se calcula R<sub>G</sub> = √(−3·pendiente). Los errores salen del ajuste. Hace falta un **sincrotrón** porque para seguir un cambio en segundos hay que medir cada curva en **milisegundos** (exposiciones de 25 ms en el paper), y con una fuente de laboratorio no habría bastantes fotones dispersados para tener una curva con poco ruido en tan poco tiempo.
 
@@ -698,7 +698,7 @@ Cada apartado lleva una **«Respuesta de 10»**, escrita como la pondrías en el
 
 **5.4. Respuesta de 10:** El **IF abierto** (47,9 Å): con él, el paso a Occ da −3,9 Å, del orden del −3 Å medido. Un IF más cerrado, como el de la estructura cristalina, daría solo −0,2 Å al pasar a Occ, y no habría ningún mínimo visible. En disolución, el transportador en reposo está **más abierto** que en el cristal (el empaquetamiento del cristal o el detergente lo cierran). Es un ejemplo de lo que el SAXS aporta: comprobar si una estructura cristalina representa la molécula en disolución.
 
-**P6 · CD2AP**
+###### P6 · CD2AP
 
 **6.1. Respuesta de 10:** En la **WT** (A, B), la masa del MALS **no es constante** a lo largo del pico: baja de **≈ 650 kDa** al principio a **≈ 200 kDa** al final. Es una **mezcla de oligómeros** de distinto tamaño (de unas 3 a unas 9 subunidades de 73 kDa), que no se separan del todo: **no es una sola especie**. Los autores dan una media de 400–450 kDa (5–7 subunidades). En el **K301M** (A′, B′) la masa es casi **constante, ≈ 150–200 kDa**: **dímeros o trímeros**, más homogéneos, que eluyen más tarde (a 73 min frente a 65 min de la WT: son más pequeños). La mutación **reduce la oligomerización**.
 
@@ -717,7 +717,7 @@ Cada apartado lleva una **«Respuesta de 10»**, escrita como la pondrías en el
 5. La tabla del paper dice que el R<sub>G</sub> sale «de P(r)», mientras que el texto dice que sale de Guinier.
 6. Se midió el SAXS **sin SEC** en una muestra heterogénea: el R<sub>G</sub> es un promedio difícil de interpretar.
 
-**P7 · Nucleoproteína del virus Yezo**
+###### P7 · Nucleoproteína del virus Yezo
 
 **7.1. Respuesta de 10:** Es el **cromatograma del SEC-SAXS**: la intensidad dispersada media de cada fotograma (azul) a lo largo de la elución, que dibuja el pico de la proteína, y el **R<sub>G</sub>** calculado en cada fotograma (naranja). Se eligen los fotogramas **del centro del pico** (1300–1380) porque ahí la concentración es máxima (más señal) y el **R<sub>G</sub> es constante** (≈ 20 Å), es decir, la muestra es una **sola especie**. En los bordes del pico hay poca señal o mezcla con otras especies. El tampón se resta con los fotogramas de antes del pico.
 
