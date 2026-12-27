@@ -8,7 +8,7 @@ from figs_t11 import llamada, canal_vd, tira_membrana, sensor_s4, AZ, MOR, NAR, 
 from figs_t14 import SVG, blob, pill, lig, rec7, protG, alfa, betagam, flechita, mem
 
 def marco(x0, y0, w, h, tit=None, n=None):
-    s = f'<rect x="{f(x0)}" y="{f(y0)}" width="{f(w)}" height="{f(h)}" rx="9" fill="#fffdf9" stroke="#e2d6c4"/>'
+    s = ''   # sin recuadro: solo el título del panel
     if n is not None:
         s += f'<circle cx="{f(x0+16)}" cy="{f(y0+16)}" r="10" fill="#9b7b55"/>' + rotulo(x0 + 16, y0 + 20, str(n), 11, 'middle', '#fff', 700)
     if tit:

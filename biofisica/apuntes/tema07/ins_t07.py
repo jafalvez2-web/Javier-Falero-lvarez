@@ -6,11 +6,10 @@ import figs_t07 as F
 H = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'tema07_apuntes.html')
 s = open(H).read()
 
-# --- estructura general de un canal: diapositiva + explicación + dibujo 3D (sustituye al esquema plano)
-NUEVO = ('<!--3d:estr--><figure><img src="img/diap06c.png" style="max-width:88mm"></figure>'
- '<p><b>Cómo leer el esquema.</b> Es un canal voltaje-dependiente cortado de arriba abajo, con la bicapa lipídica a los dos lados (fuera a la izquierda, dentro a la derecha). En el centro está el <b>poro</b>, un hueco lleno de agua que atraviesa la proteína. En su entrada exterior están las cargas negativas del <b>filtro de selectividad</b>, que atraen a los cationes y rechazan a los aniones. Los dos cilindros con cargas positivas son el <b>sensor de voltaje</b>: al cambiar el potencial de membrana, esas cargas se desplazan (las flechas dobles) y arrastran a las <b>compuertas</b>, que abren o cierran el poro por un cambio conformacional. Abajo, la <b>proteína de anclaje</b> une el canal al citoesqueleto. La escala indica que todo el canal mide unos pocos nanómetros.</p>'
- '<figure>' + F.fig_estructura_canal() + '<figcaption>El mismo canal en 3D, cortado por la mitad para ver el poro por dentro. Hélices S5 y S6 (doradas) alrededor del poro, hélice S4 con sus cargas positivas a los lados (azules) y, arriba, el filtro con sus cargas negativas, al que llega un Na⁺ todavía hidratado.</figcaption></figure>'
- '<div class="caja"><div class="tit">Esto no lo dijo en clase</div><p>Las cadenas con cargas negativas que salen por fuera, a la izquierda del esquema, son azúcares (glicosilación del canal). La explicación de las hélices S4, S5 y S6 se ve con detalle en el punto 3 del tema.</p></div><!--/3d:estr-->')
+NUEVO = ('<!--3d:estr-->'
+
+ '<figure>' + F.fig_estructura_canal() + '<figcaption>Un canal dependiente de voltaje en 3D, cortado por la mitad para ver el poro por dentro. Hélices S5 y S6 (doradas) alrededor del poro, hélice S4 con sus cargas positivas a los lados (azules) y, arriba, el filtro con sus cargas negativas, al que llega un Na⁺ todavía hidratado.</figcaption></figure>'
+ '<div class="caja"><div class="tit">Esto no lo dijo en clase</div><p>Por la cara externa los canales llevan cadenas de azúcares con cargas negativas (glicosilación del canal). La explicación de las hélices S4, S5 y S6 se ve con detalle en el punto 3 del tema.</p></div><!--/3d:estr-->')
 s = re.sub(r'<!--3d:estr-->.*?<!--/3d:estr-->', '', s, flags=re.S)
 i = s.find('<h3>Estructura general de un canal</h3>')
 if '<!--fig:estr-->' not in s:   # primera vez: marca el esquema plano antiguo
@@ -34,10 +33,10 @@ import figs_t10, figs_t11
 s = open(H).read()
 
 def diap(n, ancho=110):
-    return f'<figure><img src="img/diap{n:02d}.png" style="max-width:{ancho}mm"></figure>'
+    return ''   # con dibujo 3D no se repite la diapositiva
 
 def leer(t):
-    return f'<p><b>Cómo leer la diapositiva.</b> {t}</p>'
+    return ''
 
 def fig3d(svg, cap):
     return f'<figure>{svg}<figcaption>{cap}</figcaption></figure>'
@@ -77,13 +76,16 @@ cambiar('hidra', 'capa de agua menor',
     diap(7, 110) + leer('A la izquierda, el ion rodeado de moléculas de agua y el mismo ion dentro del filtro, donde los oxígenos de la proteína sustituyen al agua: eso es la selectividad. A la derecha, la conductancia: registros de un solo canal que salta entre cerrado y abierto a distintos voltajes, y debajo su relación corriente-voltaje, que es una recta.') +
     fig3d(B.fig_hidratacion(), 'Por qué el filtro deja pasar al K⁺ y no al Na⁺: el K⁺ queda justo a la distancia de los oxígenos del filtro, que lo rodean como lo hacía el agua; el Na⁺, más pequeño y con más agua pegada, queda lejos y no le compensa soltarla.'))
 
+cambiar('s4vd', 'REPOSO: interior negativo', fig3d(figs_t11.fig_canal_k_vd(), 'El sensor de voltaje en 3D: en reposo el interior negativo sujeta abajo las cargas positivas del S4 y la compuerta está cerrada; al despolarizar, el S4 sube y la compuerta se abre.'))
+
 cambiar('criterios', 'Qué ion', fig3d(B.fig_tres_criterios(), 'El canal de sodio dependiente de voltaje clasificado de las tres maneras: por su ion, por lo que lo abre y por su familia.'))
 
 cambiar('funcional', 'Mecánico',
     diap(10, 110) + leer('Arriba cada canal cerrado y abajo abierto. De izquierda a derecha: el canal regulado por el potencial de membrana (se mueve el sensor cargado), el regulado por un ligando extracelular, el regulado por un ligando intracelular y el mecanosensible, que se abre cuando se estira la membrana.') +
     fig3d(B.fig_funcional(), 'Qué hace pasar al canal de cerrado a abierto: el voltaje mueve el S4, el ligando se une a su sitio y el estiramiento tira de la proteína desde la membrana.'))
 
-detras('ligandos', '<figure><img src="img/diap12.png" style="max-width:55%"></figure>',
+s = s.replace('<figure><img src="img/diap12.png" style="max-width:55%"></figure>', '<!--sin-diap12-->')
+detras('ligandos', '<!--sin-diap12-->',
     leer('De izquierda a derecha: el receptor de neurotransmisor (el glutamato se une por fuera y entra Na⁺ y sale K⁺), el canal de K⁺ activado por Ca²⁺ (el Ca²⁺ se une por dentro y sale K⁺) y el canal activado por nucleótidos cíclicos (el AMPc o GMPc se une por dentro y entra Na⁺).') +
     fig3d(B.fig_ligandos(), 'Los tres canales regulados por ligando del tema, cada uno con su ligando en su sitio y los iones que deja pasar.'))
 
@@ -148,5 +150,7 @@ for m in re.finditer(r'<figure>\s*<svg.*?</figure>', s, re.S):
         s = s[:m.start()] + '<!--3d:cinet-->' + diap(34, 100) + leer('Registros de un solo receptor: cada apertura llega en ráfagas, porque con las dos acetilcolinas unidas el canal se abre y se cierra varias veces antes de que se suelte una. Debajo, el esquema R → AR → A₂R → A₂R* que lo explica.') + '<!--/3d:cinet-->' + s[m.start():]
         break
 
+s = re.sub(r'<figure><img src="img/diap1[17]\.png"[^>]*></figure>', '', s)  # ya hay dibujo 3D al lado
+s = re.sub(r'<!--3d:(desolv|desens|cinet)-->.*?<!--/3d:\1-->', '', s, flags=re.S)
 open(H, 'w').write(s)
 print('ok resto')

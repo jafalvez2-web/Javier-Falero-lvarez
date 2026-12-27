@@ -48,7 +48,7 @@ def fosfato(x, y, r=6):
     return esfera(x, y, r, 'Na', txt='P', tsize=r * 1.2)
 
 def panel(x, y, w, h, n, tit):
-    s = f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="9" fill="#fffdf9" stroke="#e2d6c4"/>'
+    s = ""   # sin recuadro
     s += f'<circle cx="{x+16}" cy="{y+16}" r="10" fill="#9b7b55"/>' + rotulo(x + 16, y + 20, str(n), 11, 'middle', '#fff', 700)
     s += rotulo(x + 32, y + 20, tit, 11.5, 'start', '#222', 700)
     return s
@@ -545,7 +545,7 @@ def fig_plc():
 def fig_rtk_gc():
     b = []
     for k in range(2):
-        b.append(f'<rect x="{5+k*330}" y="5" width="320" height="275" rx="9" fill="#fffdf9" stroke="#e2d6c4"/>')
+        b.append(f'<rect x="{5+k*330}" y="5" width="320" height="275" rx="9" fill="#fffdf9" stroke="none" fill-opacity="0"/>')
     b.append(rotulo(165, 26, 'Receptores con actividad tirosina quinasa', 11.5, 'middle', '#222', 700))
     b.append(rotulo(495, 26, 'Receptores con actividad guanilil ciclasa', 11.5, 'middle', '#222', 700))
     ym = 120

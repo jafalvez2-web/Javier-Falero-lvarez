@@ -80,7 +80,15 @@ def _final(s):
     s = re.sub(r'<script data-paginar>.*?</script>', '', s, flags=re.S)
     return s.replace('</body>', '<script data-paginar>' + JS + '</script></body>')
 
+def _sin_recuadros(s):
+    """Los dibujos van sueltos, sin el marco redondeado de fondo crema (regla de Javier)."""
+    s = re.sub(r'<rect[^>]*rx="(?:8|9|10)"[^>]*stroke="#e2d6c4"[^>]*/>', '', s)
+    s = re.sub(r'<g filter="url\(#sh\)">\s*<rect[^>]*/>\s*</g>', '', s)
+    s = re.sub(r'<p><b>Cómo leer[^<]*</b>.*?</p>', '', s, flags=re.S)
+    return s
+
 def maquetar(s):
+    s = _sin_recuadros(s)
     if 'data-maquetar' in s:
         s = re.sub(r'(<div class="portada">.*?</div></div>)?<div class="indice">.*?</ol></div>', lambda m: _indice(s), s, count=1, flags=re.S)
         return _final(s)

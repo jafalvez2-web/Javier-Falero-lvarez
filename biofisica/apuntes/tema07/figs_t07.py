@@ -19,7 +19,6 @@ def actina(x1, x2, y, r=5.5):
 def fig_estructura_canal():
     """Canal de Na+ voltaje-dependiente (cerrado) cortado por la mitad, en su membrana, anclado al citoesqueleto."""
     b = []
-    b.append('<rect x="5" y="5" width="650" height="430" rx="10" fill="#fffdf9" stroke="#e2d6c4"/>')
     e, px, py = tira_membrana(30, 200, 380, 170, 112, 190, semilla=6)
     e.add(190, -30, 0, canal_vd(px, py, 170, 112, 'protNa', 'cerrado', False, 'Na', 3))
     b.append(e.svg())
