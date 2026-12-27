@@ -111,7 +111,7 @@ H2: 4.3 Los receptores tipo Toll (TLR): estructura, localización, ligandos y se
 X: Pregunta de práctica.
 N: En los apuntes: apartados 5 y 9.
 N: Respuesta corta (unas 170 palabras).
-P: Los **TLR** se llaman así por su parecido con **Toll** de *Drosophila*. Son **PRR** de membrana que reconocen patrones conservados de los microbios, y los tienen macrófagos, dendríticas, neutrófilos, linfocitos B y epitelios.
+P: Los **TLR** se llaman así por su parecido con **Toll** de Drosophila. Son **PRR** de membrana que reconocen patrones conservados de los microbios, y los tienen macrófagos, dendríticas, neutrófilos, linfocitos B y epitelios.
 P: Tienen dos partes. Por fuera, un dominio en **herradura** de **repeticiones ricas en leucina**, que decide qué reconoce cada uno. Por dentro, el dominio **TIR**, que se une a las proteínas adaptadoras y transmite la señal.
 P: Según dónde estén, los **de superficie** (1, 2, 4, 5 y 6) reconocen la pared de los microbios: el **TLR4** el **LPS** de las gramnegativas, el **TLR2** (con el 1 o el 6) lipoproteínas y peptidoglucano, y el **TLR5** la **flagelina**. Los **de los endosomas** (3, 7, 8 y 9) reconocen **ácidos nucleicos**: el **TLR3** ARN bicatenario, el **TLR7 y TLR8** ARN monocatenario y el **TLR9** ADN CpG.
 P: La mayoría señaliza por el adaptador **MyD88**, que activa **NF-κB** y la producción de **citocinas inflamatorias**. El TLR3 y el TLR4 usan además **TRIF**, que activa **IRF3** y fabrica **interferones de tipo I**, antivíricos.
