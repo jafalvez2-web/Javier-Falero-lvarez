@@ -59,6 +59,7 @@ p:not(.long) {{ break-inside: avoid; page-break-inside: avoid; }}
 .cap.src {{ font-size: 6.8pt; color: #9a9a9a; text-align: right; margin: 0 0 8pt; line-height: 1.3; }}
 .ex {{ color: #c0281e; font-family: 'Open Sans', Arial, sans-serif; font-size: 7.4pt; font-weight: 700; text-transform: none; letter-spacing: 0.2pt; white-space: nowrap; vertical-align: middle; margin-left: 4pt; }}
 .nx {{ color: #8a8a8a; font-family: 'Open Sans', Arial, sans-serif; font-size: 7.4pt; font-weight: 600; font-style: italic; text-transform: none; white-space: nowrap; vertical-align: middle; margin-left: 4pt; }}
+.bx {{ color: #2f6db5; font-family: 'Open Sans', Arial, sans-serif; font-size: 7.4pt; font-weight: 600; text-transform: none; white-space: nowrap; vertical-align: middle; margin-left: 4pt; }}
 .leer {{ margin: 6pt 0; }}
 .leer::before {{ content: none; }}
 .fml {{ margin: 8pt auto; padding: 4pt 10pt; background: #f4ede3; border-radius: 3pt; width: fit-content; max-width: 100%; font-size: 10pt; }}

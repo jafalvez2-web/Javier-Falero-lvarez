@@ -10,7 +10,9 @@
 
 <div class="newpage"></div>
 
-# 1.La luz y la materia: qué mide un espectro
+**Cómo leer estos apuntes.** Al lado de cada título va en rojo <span class="ex">· ha caído en examen</span> si ha salido en algún examen; en azul <span class="bx">· base para el examen</span> si no lo han preguntado directamente pero hace falta para contestar lo que sí cae; y en gris <span class="nx">· no ha caído</span> o <span class="nx">· solo leer</span> si nunca ha salido. Un subapartado sin marca lleva la de su sección.
+
+# 1.La luz y la materia: qué mide un espectro <span class="bx">· base para el examen</span>
 
 ## 1.1 La idea de todo el tema
 
@@ -68,7 +70,7 @@ El **coeficiente de extinción ε** dice **cuánto absorbe** una sustancia a cad
 - A **absorbancias muy altas** (A > 1,5–2) la relación deja de ser lineal: diluye la muestra.
 </div>
 
-# 3.Los cromóforos de las proteínas
+# 3.Los cromóforos de las proteínas <span class="bx">· base para el examen</span>
 
 Un **cromóforo** es el trozo de la molécula que absorbe la luz. En una proteína hay tres tipos:
 

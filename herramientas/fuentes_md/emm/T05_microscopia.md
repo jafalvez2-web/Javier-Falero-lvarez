@@ -9,7 +9,7 @@
 [[TOC]]
 
 <div class="idea" markdown="1">
-**Cómo leer estos apuntes.** De microscopía electrónica **solo ha caído una pregunta** (recordada por un compañero): reconocer que una imagen es de **TEM** y no de SEM, y explicarla. Lo que entra en esa respuesta lleva <span class="ex">· ha caído en examen</span> en el título: TEM frente a SEM y la preparación de la muestra (tinción negativa o hielo). El resto lleva en gris <span class="nx">· no ha caído</span>, y los detalles técnicos, <span class="nx">solo leer</span>. Aun así, la crio-EM es la técnica estructural que más crece y puede caer en una gráfica de un paper (FSC, mapa a cierta resolución), así que el apartado 6 conviene entenderlo. Las figuras con ⚠️ las he calculado o dibujado yo.
+**Cómo leer estos apuntes.** Al lado de cada título va en rojo <span class="ex">· ha caído en examen</span> si ha salido en algún examen; en azul <span class="bx">· base para el examen</span> si no lo han preguntado directamente pero hace falta para contestar lo que sí cae; y en gris <span class="nx">· no ha caído</span> o <span class="nx">· solo leer</span> si nunca ha salido. Un subapartado sin marca lleva la de su sección. De microscopía electrónica **solo ha caído una pregunta** (recordada por un compañero): reconocer que una imagen es de **TEM** y no de SEM, y explicarla; por eso solo llevan la marca roja TEM frente a SEM y la preparación de la muestra (tinción negativa o hielo). Aun así, la crio-EM es la técnica estructural que más crece y puede caer en una gráfica de un paper (FSC, mapa a cierta resolución), así que el apartado 6 conviene entenderlo. Las figuras con ⚠️ las he calculado o dibujado yo.
 </div>
 
 <div class="newpage"></div>
@@ -396,7 +396,7 @@ En la imagen de un cristal 2D, la red regular es invisible entre el ruido. Pero 
 [[IMG img/emm05/d45.jpg 55%]]
 <p class="cap">Filtrado. (A) micrografía con ruido, (B) su transformada de Fourier con los puntos de la red, (C) solo los puntos, (D) la imagen filtrada con la red visible.</p>
 
-# 9.Resumen: cómo leer una figura de microscopía electrónica
+# 9.Resumen: cómo leer una figura de microscopía electrónica <span class="bx">· base para el examen</span>
 
 ## 9.1 La receta para el examen
 

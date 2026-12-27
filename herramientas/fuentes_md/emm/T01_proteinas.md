@@ -10,7 +10,9 @@
 
 <div class="newpage"></div>
 
-# 1.Las tres fuerzas que explican todo el tema
+**Cómo leer estos apuntes.** Al lado de cada título va en rojo <span class="ex">· ha caído en examen</span> si ha salido en algún examen; en azul <span class="bx">· base para el examen</span> si no lo han preguntado directamente pero hace falta para contestar lo que sí cae; y en gris <span class="nx">· no ha caído</span> o <span class="nx">· solo leer</span> si nunca ha salido. Un subapartado sin marca lleva la de su sección.
+
+# 1.Las tres fuerzas que explican todo el tema <span class="bx">· base para el examen</span>
 
 ## 1.1 El efecto hidrofóbico
 
@@ -172,7 +174,7 @@ El orden tiene sentido: los anillos y el azufre se ven enseguida y descartan 7 a
 
 [[IMG img/emm01/f_pro.jpg 80%]]
 
-# 3.El enlace peptídico y el diagrama de Ramachandran
+# 3.El enlace peptídico y el diagrama de Ramachandran <span class="bx">· base para el examen</span>
 
 ## 3.1 El enlace peptídico es plano
 
@@ -238,7 +240,7 @@ Si una proteína tiene puntos **repartidos entre las dos regiones**, tiene héli
 
 💡 **Para rayos X (Tema 6):** en una estructura bien refinada **casi todos los residuos caen en regiones permitidas**. Si aparecen residuos que **no son Gly** en regiones prohibidas, probablemente hay **errores en el modelo**. Por eso el diagrama de Ramachandran se usa para **validar** estructuras.
 
-# 4.Estructura secundaria
+# 4.Estructura secundaria <span class="bx">· base para el examen</span>
 
 La **estructura secundaria** es lo que aparece cuando varios residuos seguidos tienen los mismos φ y ψ: la cadena forma un **patrón regular que se repite**. La mantienen los **puentes de H entre grupos del esqueleto**: el C=O de un residuo con el N–H de otro.
 
@@ -320,7 +322,7 @@ Los **lazos** son regiones sin un patrón regular y suelen estar en la **superfi
 
 <p class="cap">Citocromo c (PDB 1HRC): las hélices en rojo y dos lazos largos (morado, residuos 40–57, y magenta, 70–85) que rodean el hemo (barras grises). Son tramos sin hélice ni lámina, en la superficie de la proteína. Los lazos de este tipo, cuyos extremos quedan muy juntos, se llaman <b>lazos Ω</b> (⚠️ el nombre no viene en las diapositivas).</p>
 
-# 5.Motivos (estructura supersecundaria) y diagramas topológicos
+# 5.Motivos (estructura supersecundaria) y diagramas topológicos <span class="ex">· ha caído en examen</span>
 
 ## 5.1 Formas de representar una proteína
 
@@ -451,7 +453,7 @@ Son **bases de datos** que clasifican jerárquicamente todos los dominios del PD
 
 <p class="cap">Los cuatro niveles de CATH con el ejemplo del barril TIM.</p>
 
-# 7.Proteínas <span style="text-transform:none">α</span>
+# 7.Proteínas <span style="text-transform:none">α</span> <span class="bx">· base para el examen</span>
 
 Solo tienen hélices. Lo que decide la forma es **cómo se empaquetan las caras hidrofóbicas** de sus hélices anfipáticas.
 
@@ -516,7 +518,7 @@ Son proteínas de **forma globular** con **8 hélices (A–H)** unidas por lazos
 
 **Cómo reconocerla:** es globular, **toda roja**, con hélices que se cruzan en ángulos distintos (no paralelas como en un haz) y un **grupo hemo**.
 
-# 8.Proteínas <span style="text-transform:none">α</span>/<span style="text-transform:none">β</span>
+# 8.Proteínas <span style="text-transform:none">α</span>/<span style="text-transform:none">β</span> <span class="bx">· base para el examen</span>
 
 Tienen hélices y hebras alternadas y **láminas paralelas**. Son las más abundantes entre las enzimas. **Todas son el motivo β-α-β repetido**, y lo que cambia es qué hace la lámina: cerrarse en un barril, quedarse abierta o curvarse.
 
@@ -576,7 +578,7 @@ Está formada por **unidades β-lazo-α repetidas** muchas veces:
 
 **Cómo reconocerla:** tiene **forma de herradura o de «C»**, con las hebras **azules por dentro** y las hélices **rojas por fuera**.
 
-# 9.Proteínas <span style="text-transform:none">β</span>
+# 9.Proteínas <span style="text-transform:none">β</span> <span class="bx">· base para el examen</span>
 
 Solo tienen láminas, casi siempre **antiparalelas**, porque las hebras se conectan con horquillas y **no necesitan conectores largos**. El problema de una lámina β aislada es que tiene **dos caras**, y si una es hidrofóbica queda expuesta al agua. Hay tres formas de resolverlo:
 
@@ -659,7 +661,7 @@ En lugar de una lámina plana, la cadena **se enrolla como un solenoide** y en c
 
 **Cómo reconocerla:** es un **prisma alargado** con **muchas hebras cortas apiladas**, perpendiculares al eje largo.
 
-# 10.Proteínas <span style="text-transform:none">α</span>+<span style="text-transform:none">β</span>, pequeñas, fibrosas, de membrana y desordenadas
+# 10.Proteínas <span style="text-transform:none">α</span>+<span style="text-transform:none">β</span>, pequeñas, fibrosas, de membrana y desordenadas <span class="bx">· base para el examen</span>
 
 ## 10.1 α+β
 

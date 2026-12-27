@@ -10,7 +10,9 @@
 
 <div class="newpage"></div>
 
-# 1.¿Por qué hay que controlar la calidad?
+**Cómo leer estos apuntes.** Al lado de cada título va en rojo <span class="ex">· ha caído en examen</span> si ha salido en algún examen; en azul <span class="bx">· base para el examen</span> si no lo han preguntado directamente pero hace falta para contestar lo que sí cae; y en gris <span class="nx">· no ha caído</span> o <span class="nx">· solo leer</span> si nunca ha salido. Un subapartado sin marca lleva la de su sección.
+
+# 1.¿Por qué hay que controlar la calidad? <span class="bx">· base para el examen</span>
 
 Las técnicas de los temas siguientes (RMN, rayos X, ITC, SAXS…) son **muy caras**: horas de aparato, proteína marcada con isótopos, cristales… Antes de gastar ese dinero tienes que estar seguro de **tres cosas**, que son las preguntas de la diapositiva:
 
@@ -234,7 +236,7 @@ Para **identificar** una proteína (por ejemplo, una banda de un gel que no sabe
 
 <p class="cap">Dibujo propio de la huella peptídica con una secuencia inventada: la tripsina corta después de K y R (tijeras rojas) pero no antes de Pro (✗); cada trozo da un pico en el espectro de masas, y el conjunto de masas identifica la proteína.</p>
 
-# 4.Oligomerización y agregación
+# 4.Oligomerización y agregación <span class="ex">· ha caído en examen</span>
 
 ## 4.1 No es lo mismo
 

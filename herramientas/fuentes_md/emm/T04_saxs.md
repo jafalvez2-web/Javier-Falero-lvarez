@@ -9,7 +9,7 @@
 [[TOC]]
 
 <div class="idea" markdown="1">
-**Cómo leer estos apuntes.** Lo que ha caído en algún examen lleva en su título, en rojo, <span class="ex">· ha caído en examen</span>: eso hay que **saber explicar**. Lo que **nunca ha caído** lleva en gris <span class="nx">· no ha caído</span> o <span class="nx">solo leer</span>. Kratky y P(r) no han caído todavía, pero salen en casi todos los papers de SAXS, así que conviene saber leerlas. Casi todas las gráficas llevan **al lado el dibujo 3D** de la molécula que las produce. Las figuras con ⚠️ las he calculado o dibujado yo (no son del profesor ni de un paper).
+**Cómo leer estos apuntes.** Al lado de cada título va en rojo <span class="ex">· ha caído en examen</span> si ha salido en algún examen; en azul <span class="bx">· base para el examen</span> si no lo han preguntado directamente pero hace falta para contestar lo que sí cae; y en gris <span class="nx">· no ha caído</span> o <span class="nx">· solo leer</span> si nunca ha salido. Un subapartado sin marca lleva la de su sección. Kratky y P(r) no han caído todavía, pero salen en casi todos los papers de SAXS, así que conviene saber leerlas. Casi todas las gráficas llevan **al lado el dibujo 3D** de la molécula que las produce. Las figuras con ⚠️ las he calculado o dibujado yo (no son del profesor ni de un paper).
 </div>
 
 <div class="newpage"></div>
@@ -370,7 +370,7 @@ Si **no hay estructura**, se puede construir un modelo «desde cero» (**ab init
 **Ojo:** un modelo ab initio es **solo una forma posible**: varias formas distintas pueden dar la misma curva. Hay que ver que los modelos de varias repeticiones se parecen entre sí y, mejor aún, que encaja una estructura conocida. Y si la proteína es **flexible**, una sola forma no tiene sentido: se usan **conjuntos** de muchas conformaciones (el método **EOM**, ⚠️ no está en las diapositivas, sale en los ejercicios P1 y P3).
 </div>
 
-# 10.Resumen: cómo leer una figura de SAXS en el examen
+# 10.Resumen: cómo leer una figura de SAXS en el examen <span class="bx">· base para el examen</span>
 
 ## 10.1 Lo que te da cada gráfica
 

@@ -9,7 +9,7 @@
 [[TOC]]
 
 <div class="idea" markdown="1">
-**Cómo leer estos apuntes.** Lo que ha caído en algún examen lleva en su título, en rojo, <span class="ex">· ha caído en examen</span>: eso es lo que hay que **saber explicar**. Lo que **nunca ha caído** lleva en gris <span class="nx">solo leer</span>: basta con leerlo una vez para entender el resto. Las figuras con ⚠️ las he calculado o dibujado yo (no son del profesor ni de un paper).
+**Cómo leer estos apuntes.** Al lado de cada título va en rojo <span class="ex">· ha caído en examen</span> si ha salido en algún examen; en azul <span class="bx">· base para el examen</span> si no lo han preguntado directamente pero hace falta para contestar lo que sí cae; y en gris <span class="nx">· no ha caído</span> o <span class="nx">· solo leer</span> si nunca ha salido. Un subapartado sin marca lleva la de su sección. Las figuras con ⚠️ las he calculado o dibujado yo (no son del profesor ni de un paper).
 </div>
 
 <div class="newpage"></div>
@@ -49,7 +49,7 @@ Un **cristal** es una **repetición ordenada en 3D** de la misma unidad, la **ce
 **Las 3 ideas que hay que decir siempre en el fundamento.** (1) Se **cristaliza** la proteína y se irradia con **rayos X** (λ ≈ 1 Å, del orden de las distancias entre átomos). (2) Los electrones dispersan los rayos X y, por la **ley de Bragg**, solo hay señal en direcciones concretas: un **patrón de puntos** (reflexiones). (3) Con las **intensidades** y las **fases** se calcula, por **transformada de Fourier**, el **mapa de densidad electrónica**, y en él se construye y **refina** el modelo atómico.
 </div>
 
-# 2.Obtener el cristal
+# 2.Obtener el cristal <span class="nx">· no ha caído</span>
 
 ## 2.1 Cristalizar una proteína
 
@@ -130,7 +130,7 @@ La muestra (un cristal de 0,1 mm, congelado a 100 K con un crioprotector) se col
 [[IMG img/emm06/c6_ewald.jpg 84% fija]]
 <p class="cap">Izquierda: ⚠️ dibujo 3D propio. Los puntos de la red recíproca que tocan la esfera de Ewald (azul) están en rojo: son los que difractan con esa orientación del cristal. Derecha: el esquema de clase.</p>
 
-# 4.De los puntos al mapa: Fourier y la fase
+# 4.De los puntos al mapa: Fourier y la fase <span class="bx">· base para el examen</span>
 
 ## 4.1 Factor de estructura
 
@@ -352,7 +352,7 @@ Una **fibra** es un conjunto de moléculas largas **alineadas a lo largo de un e
 
 **Recuerda: en todos los casos, distancia real = 1 / distancia en el patrón** (más lejos del centro = distancia más pequeña).
 
-# 10.Temperatura, sincrotrones y XFEL
+# 10.Temperatura, sincrotrones y XFEL <span class="nx">· no ha caído</span>
 
 <div class="leer" markdown="1">
 **Datos a 100 K o a temperatura ambiente** <span class="nx">· solo leer</span><br>Casi todos los cristales se miden **congelados a 100 K** (nitrógeno líquido) para **frenar el daño por radiación**. Pero el frío **congela** también conformaciones y cambia la red de aguas. Con la **cristalografía en serie de femtosegundos (SFX)** en un **XFEL** (como SACLA, en Japón), cada microcristal recibe **un solo pulso** de femtosegundos y se mide **antes de destruirse** («difracción antes de la destrucción»). Así se trabaja a **temperatura ambiente (293 K)** y se pueden hacer experimentos **resueltos en el tiempo**. En la diapositiva, la estructura del PAS-GAF a 77 K y a 293 K muestra cambios en la Cys24.
@@ -360,7 +360,7 @@ Una **fibra** es un conjunto de moléculas largas **alineadas a lo largo de un e
 **Simetría**. Los cristales tienen ejes de rotación de orden **2, 3, 4 y 6** (nunca 5) y traslaciones. Según los ejes y ángulos de la celdilla hay **7 sistemas cristalinos**: cúbico, hexagonal, tetragonal, romboédrico, ortorrómbico, monoclínico y triclínico. Las proteínas, al ser **quirales**, no pueden tener planos de reflexión ni centros de inversión.
 </div>
 
-# 11.Resumen: cómo leer una figura de rayos X en el examen
+# 11.Resumen: cómo leer una figura de rayos X en el examen <span class="bx">· base para el examen</span>
 
 ## 11.1 La receta
 
