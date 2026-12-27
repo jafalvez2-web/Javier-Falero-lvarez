@@ -420,11 +420,11 @@ h2,h3{break-after:avoid}
         continue;
       }
       var g = [u], k = i + 1;
-      if (!isFloat(u) || isFig(u) && esLeer(units[k])) {
+      if (!isFig(u) || esLeer(units[k])) {
         while (k < units.length && !/^H[1-3]$/.test(units[k].tagName)) {
           var x = units[k];
           g.push(x); k++;
-          if (isFloat(x) && !esLeer(units[k]) && !(x.tagName === 'TABLE' && units[k] && isFig(units[k]))) break;
+          if (isFig(x) && !esLeer(units[k])) break;
         }
         // si no se llegó a ningún dibujo, el texto suelto se queda hasta el siguiente apartado
       }
@@ -504,12 +504,17 @@ h2,h3{break-after:avoid}
     function partir(items, estricto) {
       for (var c = items.length - 1; c >= 1; c--) {
         if (isHead(items[c - 1])) continue;
-        if (isHead(items[0]) && c <= 2) continue;   // un título con una sola línea no se queda solo al pie
+        if (isHead(items[0]) && (c < 2 || c === 2 && (estricto || items[1].textContent.length < 300))) continue;   // un título con una sola línea no se queda solo al pie
         if (dosPuntos(items[c - 1])) continue;
+        if (!items.slice(0, c).some(function (x) { return x.textContent.trim() || x.querySelector('svg,img'); })) continue;
         if (isFig(items[c]) || esLeer(items[c])) continue;
         if (estricto && !(isFloat(items[c - 1]) || /^\s*<b>/.test(items[c].innerHTML || ''))) continue;
         var pre = items.slice(0, c);
-        if (put(pre)) { page._bloques.push(pre); return items.slice(c); }
+        if (put(pre)) {
+          // un corte «bonito» que deja la página medio vacía no compensa: mejor otro corte
+          if (estricto && usado() < H * 0.6) { pre.forEach(function (x) { page.removeChild(x); }); return null; }
+          page._bloques.push(pre); return items.slice(c);
+        }
       }
       return null;
     }
@@ -525,7 +530,7 @@ h2,h3{break-after:avoid}
       // bloque que llega; si no basta, el bloque se parte.
       if (!empty() && usado() < H * 0.8) {
         if (encajar(items, 0.6)) { page._bloques.push(items); return; }
-        var resto = usado() < H * 0.6 ? partir(items, true) : null;
+        var resto = usado() < H * 0.6 ? (partir(items, true) || partir(items, false)) : null;
         if (resto) items = resto;
       }
       if (!empty()) {
@@ -537,8 +542,13 @@ h2,h3{break-after:avoid}
       // no cabe ni en una página entera: se corta por el mejor sitio (antes de un subapartado
       // en negrita o después de un dibujo); solo si no hay ninguno, se separa en piezas
       var piezas = items.slice();
-      var r2 = empty() ? partir(piezas, true) : null;
-      if (r2) { newPage(false); if (colocar(r2) || reducirHasta(r2, 0.45)) { page._bloques.push(r2); return; } piezas = r2; }
+      while (empty()) {
+        var r2 = partir(piezas, true) || partir(piezas, false);
+        if (!r2) break;
+        newPage(false);
+        piezas = r2;
+        if (colocar(piezas) || reducirHasta(piezas, 0.45)) { page._bloques.push(piezas); return; }
+      }
       while (piezas.length) {
         var x = piezas.shift();
         if (colocar([x])) continue;
