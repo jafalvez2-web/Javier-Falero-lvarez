@@ -9,12 +9,12 @@
 [[TOC]]
 
 <div class="idea" markdown="1">
-**Cómo leer estos apuntes.** Lo que ha caído en algún examen lleva en su título la etiqueta <span class="ex">📌 EXAMEN</span>: eso es lo que hay que **saber explicar**. Lo que **nunca ha caído** lleva la etiqueta gris <span class="nx">📖 solo leer</span>: basta con leerlo una vez para entender el resto. Las figuras con ⚠️ las he calculado o dibujado yo (no son del profesor ni de un paper).
+**Cómo leer estos apuntes.** Lo que ha caído en algún examen lleva en su título, en rojo, <span class="ex">· ha caído en examen</span>: eso es lo que hay que **saber explicar**. Lo que **nunca ha caído** lleva en gris <span class="nx">solo leer</span>: basta con leerlo una vez para entender el resto. Las figuras con ⚠️ las he calculado o dibujado yo (no son del profesor ni de un paper).
 </div>
 
 <div class="newpage"></div>
 
-# 1.La idea: ver átomos sin lente <span class="ex">📌 EXAMEN</span>
+# 1.La idea: ver átomos sin lente <span class="ex">· ha caído en examen</span>
 
 ## 1.1 Por qué rayos X
 
@@ -29,7 +29,7 @@ Pero hay tres problemas, y la cristalografía es la solución a cada uno (T6 dia
 | Además, el detector **no mide la fase** de las ondas | Hay que **recuperarla** con trucos (apartado 6): es el «problema de la fase» |
 
 [[IMG img/emm06/d07.jpg 55%]]
-<p class="cap">T6 diap. 7: «¿Dónde está la lente?». La lente del microscopio se sustituye por un ordenador: se miden los haces, se calcula el mapa de densidad electrónica y se construye un modelo que encaje en él.</p>
+<p class="cap">«¿Dónde está la lente?». La lente del microscopio se sustituye por un ordenador: se miden los haces, se calcula el mapa de densidad electrónica y se construye un modelo que encaje en él.</p>
 
 **Qué ven los rayos X: los electrones.** Los rayos X rebotan (se **dispersan**) en las **nubes de electrones** de los átomos. Por eso lo que se obtiene no es una foto de los átomos, sino un **mapa de densidad electrónica**: dónde hay muchos electrones (átomos pesados, enlaces) y dónde no. Sobre ese mapa se **construye el modelo atómico**.
 
@@ -77,12 +77,12 @@ El método más usado es la **difusión de vapor** en **gota colgante** o **gota
 **¿Es de proteína o de sal?** (T6 diap. 19). Un cristal de proteína: solo aparece en las gotas con proteína (no en el control); es **frágil**; tiene **mucha agua** (~50 %), así que los **colorantes difunden** dentro; y da un **patrón de difracción** típico, con muchos puntos muy juntos, porque su celdilla es muy grande.
 
 <div class="leer" markdown="1">
-<span class="nx">📖 solo leer</span> **Cómo se buscan las condiciones** (T6 diap. 19–21). Cada proteína necesita un **barrido** de condiciones (pH, sal, PEG, temperatura): con las **matrices de Jancarik** (condiciones que ya funcionaron con otras proteínas) o con barridos aleatorios (**CRYSTOOL**). El profesor pone como ejemplo los cristales de **plastocianina** de su grupo en gota colgante y sentada.
+<span class="nx">solo leer ·</span> **Cómo se buscan las condiciones** (T6 diap. 19–21). Cada proteína necesita un **barrido** de condiciones (pH, sal, PEG, temperatura): con las **matrices de Jancarik** (condiciones que ya funcionaron con otras proteínas) o con barridos aleatorios (**CRYSTOOL**). El profesor pone como ejemplo los cristales de **plastocianina** de su grupo en gota colgante y sentada.
 
 **Proteínas de membrana** (T6 diap. 15–17). Son difíciles porque tienen una zona hidrofóbica. Se cristalizan *in surfo*, en **micelas de detergente**, o *in meso*, en **fases lipídicas cúbicas (LCP)**: un «queso» de bicapas de monoacilglicerol donde la proteína se mueve en 2D y se ordena (bacteriorrodopsina, Landau 1996).
 </div>
 
-# 3.La ley de Bragg: cuándo hay un punto <span class="ex">📌 EXAMEN</span>
+# 3.La ley de Bragg: cuándo hay un punto <span class="ex">· ha caído en examen</span>
 
 ## 3.1 Los planos que reflejan
 
@@ -90,7 +90,7 @@ Dentro del cristal se pueden trazar **familias de planos paralelos** que pasan p
 
 **William L. Bragg** (1913) vio que la difracción se puede entender como si los rayos X **se reflejaran** en esos planos (T6 diap. 22–23). El rayo que rebota en el segundo plano recorre un camino extra de **2·d·sen θ**. Si ese camino extra es un número **entero** de longitudes de onda, las dos ondas salen **en fase y se suman**; si no, se **anulan**:
 
-<div class="tex">**n · λ = 2 · d · sen θ**   (ley de Bragg)</div>
+<div class="tex"><b>n · λ = 2 · d · sen θ</b>   (ley de Bragg)</div>
 
 donde **n** es un número entero, **λ** la longitud de onda, **d** la distancia entre planos y **θ** el ángulo de incidencia.
 
@@ -120,11 +120,11 @@ La muestra (un cristal de 0,1 mm, congelado a 100 K con un crioprotector) se col
 <p class="cap">⚠️ Dibujo 3D propio del difractómetro: la fuente da un haz de rayos X (amarillo); el cristal (verde) gira; cada rayo que cumple Bragg (rojo) llega al detector y deja un punto. Los puntos más intensos están cerca del centro.</p>
 
 <div class="leer" markdown="1">
-<span class="nx">📖 solo leer</span> **La fuente: el sincrotrón** (T6 diap. 27–28 y 71). En el laboratorio los rayos X salen de un **tubo** (λ del cobre = 1,54 Å). Los mejores datos se toman en un **sincrotrón**: un anillo donde electrones casi a la velocidad de la luz emiten rayos X al curvarse (imanes de curvatura, onduladores, *wigglers*). Su haz es muy **brillante**, muy **colimado** y **sintonizable** (se puede elegir λ, útil para el MAD del apartado 6). En España está **ALBA** (Barcelona); el profesor muestra también **Diamond** (Reino Unido, línea I23) y los **láseres de electrones libres (XFEL)** de 4.ª generación, con pulsos de femtosegundos.
+<span class="nx">solo leer ·</span> **La fuente: el sincrotrón** (T6 diap. 27–28 y 71). En el laboratorio los rayos X salen de un **tubo** (λ del cobre = 1,54 Å). Los mejores datos se toman en un **sincrotrón**: un anillo donde electrones casi a la velocidad de la luz emiten rayos X al curvarse (imanes de curvatura, onduladores, *wigglers*). Su haz es muy **brillante**, muy **colimado** y **sintonizable** (se puede elegir λ, útil para el MAD del apartado 6). En España está **ALBA** (Barcelona); el profesor muestra también **Diamond** (Reino Unido, línea I23) y los **láseres de electrones libres (XFEL)** de 4.ª generación, con pulsos de femtosegundos.
 </div>
 
 <div class="leer" markdown="1">
-<span class="nx">📖 solo leer</span> **Espacio recíproco y esfera de Ewald** (T6 diap. 29–37). Como sen θ es proporcional a **1/d**, se representa cada familia de planos por un **punto** a una distancia 1/d del origen, en la dirección perpendicular a los planos. Todos esos puntos forman la **red recíproca**: el patrón de difracción es, literalmente, una imagen de ella. **P. P. Ewald** dio la construcción geométrica: se dibuja una esfera de radio **1/λ**; un punto de la red recíproca difracta **cuando toca la esfera**. Girar el cristal gira la red y va haciendo que nuevos puntos toquen la esfera. Los puntos que se pueden medir están dentro de la **esfera de resolución** (radio 2/λ): la resolución máxima posible es **λ/2**.
+<span class="nx">solo leer ·</span> **Espacio recíproco y esfera de Ewald** (T6 diap. 29–37). Como sen θ es proporcional a **1/d**, se representa cada familia de planos por un **punto** a una distancia 1/d del origen, en la dirección perpendicular a los planos. Todos esos puntos forman la **red recíproca**: el patrón de difracción es, literalmente, una imagen de ella. **P. P. Ewald** dio la construcción geométrica: se dibuja una esfera de radio **1/λ**; un punto de la red recíproca difracta **cuando toca la esfera**. Girar el cristal gira la red y va haciendo que nuevos puntos toquen la esfera. Los puntos que se pueden medir están dentro de la **esfera de resolución** (radio 2/λ): la resolución máxima posible es **λ/2**.
 </div>
 
 [[IMG img/emm06/c6_ewald.jpg 84% fija]]
@@ -136,7 +136,7 @@ La muestra (un cristal de 0,1 mm, congelado a 100 K con un crioprotector) se col
 
 **Todos los átomos** de la celdilla contribuyen a **todas** las reflexiones (T6 diap. 38–39). Lo que aporta un átomo es su **factor de dispersión atómica (f)**, que crece con su **número de electrones** (un S dispersa mucho más que un H). La suma de todas las aportaciones para una reflexión hkl es el **factor de estructura F(hkl)**:
 
-<div class="tex">**F(hkl) = f<sub>A</sub> + f<sub>B</sub> + f<sub>C</sub> + … = |F(hkl)| · e<sup>iφ(hkl)</sup>**</div>
+<div class="tex"><b>F(hkl) = f<sub>A</sub> + f<sub>B</sub> + f<sub>C</sub> + … = |F(hkl)| · e<sup>iφ(hkl)</sup></b></div>
 
 Es un **número complejo**: tiene un **módulo |F|** (el tamaño de la onda) y una **fase φ** (cuándo empieza la onda) (T6 diap. 40).
 
@@ -144,7 +144,7 @@ Es un **número complejo**: tiene un **módulo |F|** (el tamaño de la onda) y u
 
 Si se conocieran todos los F, la **densidad electrónica** en cada punto (x, y, z) de la celdilla saldría de una **transformada de Fourier** (T6 diap. 40–42): una suma de ondas, una por reflexión, cada una con su amplitud |F| y su fase φ.
 
-<div class="tex">**ρ(x, y, z) = (1/V) · Σ<sub>hkl</sub> |F(hkl)| · e<sup>−2πi(hx + ky + lz) + iφ(hkl)</sup>**</div>
+<div class="tex"><b>ρ(x, y, z) = (1/V) · Σ<sub>hkl</sub> |F(hkl)| · e<sup>−2πi(hx + ky + lz) + iφ(hkl)</sup></b></div>
 
 ## 4.3 El problema de la fase
 
@@ -154,7 +154,7 @@ El detector solo mide **intensidades**, y la intensidad es el **cuadrado del mó
 <p class="cap">⚠️ Cálculo propio. Se toman las amplitudes de una molécula y las fases de la otra y se hace la transformada inversa: lo que sale se parece siempre a la que puso las fases. Por eso, sin fases no hay estructura.</p>
 
 <div class="leer" markdown="1">
-<span class="nx">📖 solo leer</span> **Cómo se recuperan las fases** (T6 diap. 44–49 y 63–66). Son tres métodos:
+<span class="nx">solo leer ·</span> **Cómo se recuperan las fases** (T6 diap. 44–49 y 63–66). Son tres métodos:
 
 - **Reemplazo isomorfo múltiple (MIR)**. Se empapa el cristal en sales de **metales pesados** (Hg, Pt, U…) que se unen sin cambiar la estructura (cristales **isomorfos**). El metal, con muchos electrones, cambia un poco las intensidades. De esas diferencias se sitúan los metales, con un **mapa de Patterson** (calculado solo con intensidades, sin fases), y con ellos se estiman las fases. Así se resolvieron la **hemoglobina** (Perutz) y la **mioglobina** (Kendrew).
 - **Dispersión anómala (MAD/SAD)**. A ciertas λ, cerca del borde de absorción de un átomo pesado, el factor de dispersión tiene una parte «anómala» (f = f⁰ + f' + if''). Entonces deja de cumplirse la **ley de Friedel**: I(hkl) ≠ I(−h−k−l). Esa diferencia da las fases. Lo típico es expresar la proteína con **selenometionina**. Necesita un sincrotrón, para poder elegir λ.
@@ -168,7 +168,7 @@ El detector solo mide **intensidades**, y la intensidad es el **cuadrado del mó
 
 Con unas fases aproximadas se calcula un primer mapa, se construye el modelo (programas **COOT**, **Phenix**, **CCP4**), se calculan con él unas fases mejores, sale un mapa mejor… y así en **ciclos** («síntesis de Fourier sucesivas», T6 diap. 50 y 55) hasta que el modelo explica los datos.
 
-# 5.El mapa de densidad electrónica <span class="ex">📌 EXAMEN</span>
+# 5.El mapa de densidad electrónica <span class="ex">· ha caído en examen</span>
 
 ## 5.1 Qué se ve en las figuras de los papers
 
@@ -210,7 +210,7 @@ La **resolución (d<sub>mín</sub>)** es la **distancia d más pequeña** cuyos 
 
 ⚠️ Los límites de la tabla son orientativos y no los dio así el profesor; en la diapositiva enseña los mapas a 1,5, 2,0 y 2,5 Å y los gráficos de Luzzati (R frente a resolución).
 
-# 6.¿Es bueno el modelo? R, R<sub>free</sub> y la tabla de estadísticas <span class="ex">📌 EXAMEN</span>
+# 6.¿Es bueno el modelo? R, R<sub>free</sub> y la tabla de estadísticas <span class="ex">· ha caído en examen</span>
 
 Todo paper de cristalografía trae una **tabla de estadísticas** (T6 diap. 56): arriba, la **toma de datos** (*data collection*); abajo, el **refinamiento** (*refinement*). Entre paréntesis va la **capa de más alta resolución** (*outer shell*), que siempre es la peor.
 
@@ -218,7 +218,7 @@ Todo paper de cristalografía trae una **tabla de estadísticas** (T6 diap. 56):
 
 Cada reflexión se mide **varias veces** (simetría del cristal y vueltas del giro: es la **redundancia** o **multiplicidad**). **R<sub>merge</sub>** (o R<sub>sym</sub>) mide **cuánto se parecen** esas medidas repetidas entre sí (T6 diap. 57):
 
-<div class="tex">**R<sub>merge</sub> = Σ<sub>hkl</sub> Σ<sub>i</sub> |I<sub>i</sub>(hkl) − Ī(hkl)| / Σ<sub>hkl</sub> Σ<sub>i</sub> I<sub>i</sub>(hkl)**</div>
+<div class="tex"><b>R<sub>merge</sub> = Σ<sub>hkl</sub> Σ<sub>i</sub> |I<sub>i</sub>(hkl) − Ī(hkl)| / Σ<sub>hkl</sub> Σ<sub>i</sub> I<sub>i</sub>(hkl)</b></div>
 
 Valores correctos (T6 diap. 57): **< 0,05** a baja resolución, **< 0,1** de media; en la capa de alta resolución es normal que sea mucho mayor (⚠️ la diapositiva pone «< 0,55»; seguramente sea una errata y quiera decir algo como 0,35–0,5). R<sub>merge</sub> sube con la redundancia aunque los datos sean mejores. Por eso se usa también **R<sub>meas</sub>** (o R<sub>p.i.m.</sub>), que **corrige por la redundancia N** (T6 diap. 68).
 
@@ -231,19 +231,22 @@ Valores correctos (T6 diap. 57): **< 0,05** a baja resolución, **< 0,1** de med
 | **CC<sub>1/2</sub>** | Correlación entre dos mitades de los datos | ~0,99 de media; ≥ 0,3–0,5 en la última capa |
 | **R<sub>merge</sub> / R<sub>meas</sub>** | Concordancia entre medidas repetidas | < 0,1 de media |
 
+[[IMG img/emm06/f6_datos.jpg 100% fija]]
+<p class="cap">Qué miden las filas de la tabla de toma de datos. A: en el detector, los puntos del borde son los de <b>más resolución</b> y también los más débiles; esa capa externa es la que va entre paréntesis. B: cada reflexión se mide varias veces (redundancia); R<sub>merge</sub> suma lo que se aparta cada medida de la media. C: la señal/ruido (azul) cae al ir a más resolución y se corta cuando I/σ ≈ 2; la completitud (verde) también baja en la última capa. ⚠️ Esquema y curvas propios.</p>
+
 ## 6.2 La calidad del modelo: R y R<sub>free</sub>
 
 El **factor R** mide **cuánto se parecen los datos medidos a lo que predice el modelo** (T6 diap. 58):
 
-<div class="tex">**R<sub>work</sub> = Σ ||F<sub>obs</sub>| − |F<sub>calc</sub>|| / Σ |F<sub>obs</sub>|**</div>
+<div class="tex"><b>R<sub>work</sub> = Σ ||F<sub>obs</sub>| − |F<sub>calc</sub>|| / Σ |F<sub>obs</sub>|</b></div>
 
 - Un modelo perfecto daría **R = 0**; átomos puestos **al azar**, ~0,6.
 - Se empieza a refinar con **R < 0,4**; **R > 0,55** indica un **error grave** (por ejemplo, una celdilla mal asignada); al terminar, **R < 0,2** (T6 diap. 58).
 
 **R<sub>free</sub>**: se aparta un **5–10 % de las reflexiones**, que **no se usan para refinar**, y se calcula R solo con ellas. Es el «examen sorpresa» del modelo: si el modelo se ha ajustado al ruido (**sobreajuste**), R<sub>work</sub> baja pero **R<sub>free</sub> no** (T6 diap. 58).
 
-[[IMG img/emm06/f6_rfree.jpg 88% fija]]
-<p class="cap">⚠️ Curvas simuladas. A: refinado normal; los dos R bajan juntos y R<sub>free</sub> queda unas centésimas por encima. B: se añaden parámetros sin datos que los justifiquen (aguas de más, B individuales a baja resolución): R<sub>work</sub> sigue bajando y R<sub>free</sub> sube.</p>
+[[IMG img/emm06/c6_rfree.jpg 100% fija]]
+<p class="cap">⚠️ Curvas simuladas. A la derecha, de dónde sale cada R: de todos los puntos medidos se aparta al azar un 5–10 % (cuadrados rojos) que nunca se usa para refinar; R<sub>work</sub> (azul) se calcula con el resto y R<sub>free</sub> (rojo) solo con los apartados. A: refinado normal; los dos R bajan juntos y R<sub>free</sub> queda unas centésimas por encima. B: se añaden parámetros sin datos que los justifiquen (aguas de más, B individuales a baja resolución): R<sub>work</sub> sigue bajando y R<sub>free</sub> sube.</p>
 
 **Lo que hay que mirar** (⚠️ los números son la regla habitual, no los dijo así el profesor):
 
@@ -252,13 +255,13 @@ El **factor R** mide **cuánto se parecen los datos medidos a lo que predice el 
 - **Desviaciones de la geometría ideal**: enlaces **< 0,02 Å** y ángulos **< 2–4°** (T6 diap. 60 da σ < 0,02 Å y σ < 4°).
 
 [[IMG img/emm06/d56.jpg 70%]]
-<p class="cap">T6 diap. 56: tabla de estadísticas de tres estructuras del mismo dominio PAS-GAF (a 100 K en sincrotrón y a temperatura ambiente con láser de electrones libres). La de 100 K, a 1,35 Å, tiene R<sub>work</sub>/R<sub>free</sub> = 0,141/0,171; las de temperatura ambiente, a 2,1–2,2 Å, ~0,18/0,21 y B medio mucho mayor (43–50 frente a 25 Å²).</p>
+<p class="cap">Tabla de estadísticas de tres estructuras del mismo dominio PAS-GAF (a 100 K en sincrotrón y a temperatura ambiente con láser de electrones libres). La de 100 K, a 1,35 Å, tiene R<sub>work</sub>/R<sub>free</sub> = 0,141/0,171; las de temperatura ambiente, a 2,1–2,2 Å, ~0,18/0,21 y B medio mucho mayor (43–50 frente a 25 Å²).</p>
 
 <div class="examen" markdown="1">
 📌 **Ha salido en examen**: comentar una tabla de cristalografía (todos los R) y escribir un pie de figura (VIOQUE_2, pregunta 7); elegir entre dos estructuras por su resolución y su R (Diciembre 2019, pregunta 3.1); y un R = 0,202 con factores B (VIOQUE_3, ejercicio 10). Resueltos en los EX-2, EX-5 y EX-6.
 </div>
 
-# 7.Factor B, ocupación y residuos que no se ven <span class="ex">📌 EXAMEN</span>
+# 7.Factor B, ocupación y residuos que no se ven <span class="ex">· ha caído en examen</span>
 
 ## 7.1 El factor B (factor térmico)
 
@@ -269,7 +272,7 @@ Cada átomo del modelo lleva, además de sus coordenadas, un **factor B** (o **f
 
 Si se debiera solo a la vibración térmica, el B se relaciona con el **desplazamiento cuadrático medio** del átomo ⟨u²⟩ (T6 diap. 59):
 
-<div class="tex">**B = (8/3)·π²·⟨u²⟩ ≈ 26,3·⟨u²⟩**</div>
+<div class="tex"><b>B = (8/3)·π²·⟨u²⟩ ≈ 26,3·⟨u²⟩</b></div>
 
 ⚠️ Esa fórmula de la diapositiva es la de un desplazamiento en 3D; en muchos libros aparece B = 8π²⟨u²⟩, con u medido en una sola dirección. Lo importante: **B alto = el átomo se mueve más o está peor definido**. Valores normales (T6 diap. 59): **cadena principal 5–35 Å²**, **cadenas laterales 5–60 Å²**.
 
@@ -287,9 +290,15 @@ Si se debiera solo a la vibración térmica, el B se relaciona con el **desplaza
 
 El **factor de población u ocupación** dice en **qué fracción de las celdillas** está ese átomo (T6 diap. 59 y 62): 1,0 si está siempre; 0,5 si en la mitad (por ejemplo, una cadena lateral con **dos conformaciones**, A y B, o un ligando que solo se une en parte). Ocupación y B están **acoplados**: un ligando a media ocupación refinado con ocupación 1 sale con **B muy alto**. Para comprobarlo se mira el **F<sub>o</sub> − F<sub>c</sub>** (T6 diap. 59).
 
+[[IMG img/emm06/c6_ocup.jpg 52% fija]]
+<p class="cap">Una cadena lateral con dos conformaciones en el cristal real de la FABP4 (PDB 7FWS): en la mitad de las celdillas el Glu129 apunta hacia un lado (A, azul) y en la otra mitad hacia el otro (B, naranja). En el fichero PDB aparece dos veces, con ocupación 0,50 cada una. ⚠️ Dibujo propio.</p>
+
 ## 7.3 Los residuos que «no se ven»
 
 Si una parte de la proteína es **muy flexible** (un extremo, un lazo largo, una etiqueta de His), en cada celdilla está en una posición distinta y su densidad se **promedia hasta desaparecer**. **No hay densidad, y esos residuos no se modelan**: faltan en el fichero PDB (aparecen como *missing residues* en la cabecera) y en las figuras.
+
+[[IMG img/emm06/c6_invis.jpg 100% fija]]
+<p class="cap">Por qué faltan residuos. Izquierda: la cola C-terminal de la lisozima T4 (roja) está en una posición distinta en cada celdilla, así que al promediar millones de celdillas su densidad se diluye. Derecha: el modelo final no la incluye. ⚠️ Dibujo propio con 2LZM; las posiciones de la cola son inventadas para ilustrarlo (en 2LZM sí se ve, aunque con B alto).</p>
 
 Qué hay que decir: **no es que no existan**, es que están **desordenados** (dinámicos o con muchas conformaciones). Es información sobre la **dinámica**: se puede confirmar con **RMN** (NOE heteronuclear bajo, Tema 8), **dinámica molecular** (RMSF alto) o **SAXS**.
 
@@ -297,7 +306,7 @@ Qué hay que decir: **no es que no existan**, es que están **desordenados** (di
 📌 **Ha salido en examen**: por qué hay residuos (de la tabla) que no se ven en la imagen; respuesta: **dinámica** (VIOQUE_2, pregunta 7). Factores B de la proteína (32 Å²), el metal (31 Å²) y los ligandos (56 Å²) con un Zn²⁺ (VIOQUE_3, ejercicio 10). Factores B de los péptidos de colágeno (VIOQUE_3, ejercicio 14c). Resueltos en los EX-2, EX-6 y EX-7.
 </div>
 
-# 8.Validación: geometría y Ramachandran <span class="ex">📌 EXAMEN</span>
+# 8.Validación: geometría y Ramachandran <span class="ex">· ha caído en examen</span>
 
 Un modelo puede ajustarse a los datos y aun así tener una **química imposible**. La validación comprueba (T6 diap. 60–61):
 
@@ -313,7 +322,7 @@ Un modelo puede ajustarse a los datos y aun así tener una **química imposible*
 
 **El fichero PDB** (T6 diap. 62). Cada línea ATOM tiene: número y nombre del átomo, residuo, cadena, número de residuo, **coordenadas x, y, z (Å)**, **ocupación** y **factor B**. Si el B es anisótropo, se añaden líneas ANISOU.
 
-# 9.Difracción de fibras (ADN y amiloides) <span class="ex">📌 EXAMEN</span>
+# 9.Difracción de fibras (ADN y amiloides) <span class="ex">· ha caído en examen</span>
 
 ⚠️ **No está en las diapositivas del Tema 6** (ni en las del Tema 12), pero **ha caído** en un examen (VIOQUE_2, pregunta 8 bis): había que decir por qué el patrón de un ADN no sale en **puntos discretos**, sino en **bandas**. Lo explico aquí con lo justo.
 
@@ -346,7 +355,7 @@ Una **fibra** es un conjunto de moléculas largas **alineadas a lo largo de un e
 # 10.Temperatura, sincrotrones y XFEL
 
 <div class="leer" markdown="1">
-<span class="nx">📖 solo leer</span> **Datos a 100 K o a temperatura ambiente** (T6 diap. 54). Casi todos los cristales se miden **congelados a 100 K** (nitrógeno líquido) para **frenar el daño por radiación**. Pero el frío **congela** también conformaciones y cambia la red de aguas. Con la **cristalografía en serie de femtosegundos (SFX)** en un **XFEL** (como SACLA, en Japón), cada microcristal recibe **un solo pulso** de femtosegundos y se mide **antes de destruirse** («difracción antes de la destrucción»). Así se trabaja a **temperatura ambiente (293 K)** y se pueden hacer experimentos **resueltos en el tiempo**. En la diapositiva, la estructura del PAS-GAF a 77 K y a 293 K muestra cambios en la Cys24.
+<span class="nx">solo leer ·</span> **Datos a 100 K o a temperatura ambiente** (T6 diap. 54). Casi todos los cristales se miden **congelados a 100 K** (nitrógeno líquido) para **frenar el daño por radiación**. Pero el frío **congela** también conformaciones y cambia la red de aguas. Con la **cristalografía en serie de femtosegundos (SFX)** en un **XFEL** (como SACLA, en Japón), cada microcristal recibe **un solo pulso** de femtosegundos y se mide **antes de destruirse** («difracción antes de la destrucción»). Así se trabaja a **temperatura ambiente (293 K)** y se pueden hacer experimentos **resueltos en el tiempo**. En la diapositiva, la estructura del PAS-GAF a 77 K y a 293 K muestra cambios en la Cys24.
 
 **Simetría** (T6 diap. 69–70). Los cristales tienen ejes de rotación de orden **2, 3, 4 y 6** (nunca 5) y traslaciones. Según los ejes y ángulos de la celdilla hay **7 sistemas cristalinos**: cúbico, hexagonal, tetragonal, romboédrico, ortorrómbico, monoclínico y triclínico. Las proteínas, al ser **quirales**, no pueden tener planos de reflexión ni centros de inversión.
 </div>
@@ -483,8 +492,6 @@ Un doctorando pretende hacer cálculos de dinámica molecular de diversos mutant
 > **Respuesta de 10.** Las estructuras se obtuvieron por **difracción de rayos X**: se **cristalizaron** los péptidos, se irradiaron los cristales con rayos X y, del patrón de difracción (intensidades más fases), se calculó un **mapa de densidad electrónica** sobre el que se construyó y **refinó** el modelo atómico depositado en el PDB. Los gráficos representan el **factor B** (factor térmico) de cada residuo, que mide su **movilidad o desorden** en el cristal: B bajo = rígido y bien definido; B alto = flexible. En los dos péptidos el B es **bajo en el centro** de la triple hélice y **sube en los extremos N- y C-terminales**, que están menos sujetos (efecto «deshilachado» de los extremos). Comparando ambos, el que tenga **B más alto** (en los esquemas de los compañeros, el **POG**) es más flexible: su triple hélice está **peor empaquetada** en los extremos, lo que sería coherente con una **menor estabilidad térmica** (la Tm del apartado a). Hay que recordar que el B también depende de la resolución y de los contactos del cristal, así que la comparación es más fiable entre estructuras de resolución parecida.
 
 ⚠️ No he podido ver los valores del gráfico original; la tendencia «extremos más móviles, más en POG» es la que recuerdan los compañeros (VIOQUE_3 p. 15).
-
-<div class="newpage"></div>
 
 # 13.Ejercicios propuestos: papers reales, formato de examen
 

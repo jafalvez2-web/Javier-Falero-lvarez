@@ -147,7 +147,7 @@ Con esto claro, la tabla de los 20 es solo un repaso:
 
 [[IMG img/emm01/d06.jpg 49%]] [[IMG img/emm01/d09.jpg 49%]]
 
-<p class="cap">T1 p. 3 y 5: así pone el profesor los aminoácidos.</p>
+<p class="cap">Así pone el profesor los aminoácidos.</p>
 
 Para reconocerlos no hace falta memoria, hace falta un orden. Hazte estas cuatro preguntas sobre la cadena lateral:
 
@@ -174,8 +174,6 @@ El orden tiene sentido: los anillos y el azufre se ven enseguida y descartan 7 a
 
 [[IMG img/emm01/f_pro.jpg 80%]]
 
-<div class="newpage"></div>
-
 # 3.El enlace peptídico y el diagrama de Ramachandran
 
 ## 3.1 El enlace peptídico es plano
@@ -194,7 +192,7 @@ El N tiene un par de electrones libre que no se queda en el N, sino que **se com
 
 [[IMG img/emm01/d20.jpg 49%]] [[IMG img/emm01/d21.jpg 49%]]
 
-<p class="cap">T1 p. 10–11: la amida y el híbrido de resonancia.</p>
+<p class="cap">La amida y el híbrido de resonancia.</p>
 
 ## 3.2 Los ángulos φ y ψ
 
@@ -244,8 +242,6 @@ Si una proteína tiene puntos **repartidos entre las dos regiones**, tiene héli
 
 💡 **Para rayos X (Tema 6):** en una estructura bien refinada **casi todos los residuos caen en regiones permitidas**. Si aparecen residuos que **no son Gly** en regiones prohibidas, probablemente hay **errores en el modelo**. Por eso el diagrama de Ramachandran se usa para **validar** estructuras.
 
-<div class="newpage"></div>
-
 # 4.Estructura secundaria
 
 La **estructura secundaria** es lo que aparece cuando varios residuos seguidos tienen los mismos φ y ψ: la cadena forma un **patrón regular que se repite** (T1 p. 14). La mantienen los **puentes de H entre grupos del esqueleto**: el C=O de un residuo con el N–H de otro.
@@ -274,7 +270,7 @@ En la misma tabla aparecen dos hélices menos frecuentes: la **3₁₀**, más e
 
 [[IMG img/emm01/d33.jpg 49%]] [[IMG img/emm01/d34.jpg 49%]]
 
-<p class="cap">T1 p. 17: hélices α, 3₁₀ y π, y la tabla de sus parámetros.</p>
+<p class="cap">Hélices α, 3₁₀ y π, y la tabla de sus parámetros.</p>
 
 ## 4.2 Hélices anfipáticas y la héptada
 
@@ -314,7 +310,7 @@ Una **hebra β** es un tramo de cadena **casi totalmente extendido**, en zigzag.
 
 [[IMG img/emm01/d43.jpg 49%]] [[IMG img/emm01/d44.jpg 49%]]
 
-<p class="cap">T1 p. 22: láminas paralelas y antiparalelas, y la torsión de la lámina.</p>
+<p class="cap">Láminas paralelas y antiparalelas, y la torsión de la lámina.</p>
 
 ## 4.5 Giros y lazos
 
@@ -333,8 +329,6 @@ Los **lazos** son regiones sin un patrón regular y suelen estar en la **superfi
 [[IMG img/emm01/r_loop.jpg 60%]]
 
 <p class="cap">Citocromo c (PDB 1HRC): las hélices en rojo y dos lazos largos (morado, residuos 40–57, y magenta, 70–85) que rodean el hemo (barras grises). Son tramos sin hélice ni lámina, en la superficie de la proteína. Los lazos de este tipo, cuyos extremos quedan muy juntos, se llaman <b>lazos Ω</b> (⚠️ el nombre no viene en las diapositivas).</p>
-
-<div class="newpage"></div>
 
 # 5.Motivos (estructura supersecundaria) y diagramas topológicos
 
@@ -410,7 +404,7 @@ Dos hélices unidas por un giro corto (T1 p. 26). Aparece en proteínas que **un
 
 [[IMG img/emm01/d60.jpg 49%]] [[IMG img/emm01/d61.jpg 49%]]
 
-<p class="cap">T1 p. 30–31: greca y jelly roll.</p>
+<p class="cap">Greca y jelly roll.</p>
 
 ### Diagramas topológicos de los tres motivos de hebras
 
@@ -443,7 +437,7 @@ Los **dominios** se clasifican según su estructura secundaria (T1 p. 32):
 
 [[IMG img/emm01/d63.jpg 49%]] [[IMG img/emm01/d64.jpg 49%]]
 
-<p class="cap">T1 p. 32: clasificación de Chothia y Levitt, y CATH.</p>
+<p class="cap">Clasificación de Chothia y Levitt, y CATH.</p>
 
 **α/β frente a α+β**, que es lo que más se confunde. Las dos tienen hélices y hebras; la diferencia está en **el orden en que aparecen en la secuencia**:
 
@@ -470,8 +464,6 @@ Son **bases de datos** que clasifican jerárquicamente todos los dominios del PD
 [[IMG img/emm01/f_cath.jpg 100%]]
 
 <p class="cap">Dibujo propio: los cuatro niveles de CATH con el ejemplo del barril TIM.</p>
-
-<div class="newpage"></div>
 
 # 7.Proteínas <span style="text-transform:none">α</span>
 
@@ -511,7 +503,7 @@ Ejemplos: la **cremallera de leucinas** (GCN4) y la **α-queratina** (T1 p. 41).
 **La idea:** **GXXXG** quiere decir **Gly, tres residuos cualesquiera y otra Gly** (en AXXXA son Ala). En una hélice α hay 3,6 residuos por vuelta, así que los residuos **i** e **i+4** caen **uno encima del otro, en la misma cara** de la hélice. Con dos Gly así, esa cara queda **plana**, sin cadenas laterales que estorben, como una pared lisa. Dos hélices con esa cara lisa se pueden **pegar muchísimo**: es la **interfaz de dimerización** de proteínas como la **glicoforina A**, una proteína de membrana que dimeriza a través de su hélice transmembrana. Como los esqueletos quedan tan juntos, incluso se forman **puentes de H entre las dos hélices**, del tipo **Cα–H···O=C** (las líneas de puntos de la diapositiva).
 
 [[IMG img/emm01/d57.jpg 62%]]
-<p class="cap">T1 p. 29: dímero de glicoforina A (PDB 1ALO) y de la resolvasa (1HJR). Las esferas son las Gly del motivo GXXXG; los puntos negros, puentes de H entre las dos hélices.</p>
+<p class="cap">Dímero de glicoforina A (PDB 1ALO) y de la resolvasa (1HJR). Las esferas son las Gly del motivo GXXXG; los puntos negros, puentes de H entre las dos hélices.</p>
 
 La diapositiva cita el paper de **Kleiger et al. (2002) *Biochemistry* 41, 5990**, que es de donde salen estas gráficas (redibujadas de los apuntes de una compañera; no vienen en la diapositiva):
 
@@ -537,8 +529,6 @@ Son proteínas de **forma globular** (T1 p. 34) con **8 hélices (A–H)** unida
 <p class="cap">Izquierda: mioglobina (PDB 1A6M) con el hemo en barras. Derecha: T1 p. 34.</p>
 
 **Cómo reconocerla:** es globular, **toda roja**, con hélices que se cruzan en ángulos distintos (no paralelas como en un haz) y un **grupo hemo**.
-
-<div class="newpage"></div>
 
 # 8.Proteínas <span style="text-transform:none">α</span>/<span style="text-transform:none">β</span>
 
@@ -599,8 +589,6 @@ Está formada por **unidades β-lazo-α repetidas** muchas veces (T1 p. 36):
 <p class="cap">Izquierda: inhibidor de ribonucleasa (PDB 1A4Y). Derecha: T1 p. 36.</p>
 
 **Cómo reconocerla:** tiene **forma de herradura o de «C»**, con las hebras **azules por dentro** y las hélices **rojas por fuera**.
-
-<div class="newpage"></div>
 
 # 9.Proteínas <span style="text-transform:none">β</span>
 
@@ -685,8 +673,6 @@ En lugar de una lámina plana, la cadena **se enrolla como un solenoide** y en c
 
 **Cómo reconocerla:** es un **prisma alargado** con **muchas hebras cortas apiladas**, perpendiculares al eje largo.
 
-<div class="newpage"></div>
-
 # 10.Proteínas <span style="text-transform:none">α</span>+<span style="text-transform:none">β</span>, pequeñas, fibrosas, de membrana y desordenadas
 
 ## 10.1 α+β
@@ -766,7 +752,7 @@ Las hélices transmembrana suelen empaquetarse mediante **motivos GxxxG** (T1 p.
 
 [[IMG img/emm01/d89.jpg 49%]] [[IMG img/emm01/d90.jpg 49%]]
 
-<p class="cap">T1 p. 45: proteína Tau y distintos grados de desorden.</p>
+<p class="cap">Proteína Tau y distintos grados de desorden.</p>
 
 💡 **Sale en los exámenes:** la **protimosina α** es una IDP. Así se reconoce una IDP con las técnicas de los otros temas (cada una la verás en su tema):
 
@@ -776,8 +762,6 @@ Las hélices transmembrana suelen empaquetarse mediante **motivos GxxxG** (T1 p.
 | HSQC | Picos **poco dispersos**, entre 7,5 y 8,5 ppm de ¹H |
 | NOE heteronuclear | Bajo o negativo (mucha flexibilidad) |
 | SAXS (Kratky) | Una curva que **no baja** (no es globular) |
-
-<div class="newpage"></div>
 
 # 11.Chuleta: cómo identificar una estructura en 3D
 
@@ -863,8 +847,6 @@ Contesta **siempre en este orden**. Son seis pasos y cada uno es una frase o dos
 | Un ligando, péptido o DNA unido | **ITC**, **SPR** (Tema 10), **RMN** (perturbación de desplazamientos químicos, Tema 7) |
 
 **Frase molde de 10:** «Es un **[monómero / homodímero / heterotetrámero α₂β₂…]**. Cada cadena tiene **[n]** dominios: **[nombre]**, de clase **[α / β / α/β / α+β]**, con un plegamiento **[tipo]**. Tiene **[cofactor]** unido **[covalentemente / no covalentemente]** a **[residuos]**. En la figura se señalan **[residuos]**, que **[son los fluoróforos / el sitio activo / la mutación]** de los experimentos: **[técnica]** seguirá **[qué]**.»
-
-<div class="newpage"></div>
 
 # 12.Ejercicios de examen resueltos
 
@@ -1017,8 +999,6 @@ El colágeno es el componente estructural más importante de la matriz extracelu
 
 Los apartados **a** (CD, Tema 3), **c** (factores B de rayos X, Tema 6) y **d** (DSC, Tema 9) no se pueden hacer con este tema: van en sus temas.
 
-<div class="newpage"></div>
-
 # 13.Ejercicios propuestos
 
 Inténtalos antes de mirar las soluciones del apartado 14.
@@ -1051,8 +1031,6 @@ Cada imagen es un trozo de **8 residuos** de una proteína real. Escribe la secu
 
 [[IMG img/emm01/a6.jpg 75%]]
 
-<div class="newpage"></div>
-
 #### Tipo B · ¿Qué estructura es?
 
 Para cada imagen di:
@@ -1064,8 +1042,6 @@ Para cada imagen di:
 Son proteínas reales del PDB con los colores de siempre (rojo hélice, azul hebra, gris lazo).
 
 <table class="imgs"><tr><td><img src="img/emm01/e01.jpg"><div class="lbl">B1</div></td><td><img src="img/emm01/e02.jpg"><div class="lbl">B2</div></td><td><img src="img/emm01/e03.jpg"><div class="lbl">B3</div></td></tr><tr><td><img src="img/emm01/e04.jpg"><div class="lbl">B4</div></td><td><img src="img/emm01/e05.jpg"><div class="lbl">B5</div></td><td><img src="img/emm01/e06.jpg"><div class="lbl">B6</div></td></tr><tr><td><img src="img/emm01/e07.jpg"><div class="lbl">B7</div></td><td><img src="img/emm01/e08.jpg"><div class="lbl">B8</div></td><td><img src="img/emm01/e09.jpg"><div class="lbl">B9</div></td></tr><tr><td><img src="img/emm01/e10.jpg"><div class="lbl">B10 (barras naranjas = Cys)</div></td><td><img src="img/emm01/e11.jpg"><div class="lbl">B11</div></td><td><img src="img/emm01/e12.jpg"><div class="lbl">B12</div></td></tr><tr><td><img src="img/emm01/e13.jpg"><div class="lbl">B13</div></td><td><img src="img/emm01/e14.jpg"><div class="lbl">B14 (esfera = Cu)</div></td><td><img src="img/emm01/e15.jpg"><div class="lbl">B15</div></td></tr><tr><td><img src="img/emm01/e16.jpg"><div class="lbl">B16</div></td></tr></table>
-
-<div class="newpage"></div>
 
 #### Tipo C · Describe la estructura (la pregunta fija del examen, 0,5 puntos)
 
@@ -1492,8 +1468,6 @@ Una proteína de membrana tiene un único tramo de 21 residuos seguidos muy hidr
 > Una **hebra β sola** dejaría sus C=O y N–H **sin pareja** dentro de la membrana, donde no hay agua con la que formar puentes de H. Eso es muy desfavorable. Por eso las hebras β solo se usan en membrana cuando forman un **barril** cerrado, como las porinas, donde cada hebra se empareja con sus vecinas.
 
 **Recuento del tema:** 6 ejercicios de examen resueltos (Enero 2026 1.1, 2 de 2024, los 2 tests de las diapositivas y el apartado b del colágeno) y 46 ejercicios propuestos (6 de aminoácidos, 16 de estructuras, 15 de describir la estructura, 1 de Ramachandran y 8 preguntas cortas).
-
-<div class="newpage"></div>
 
 # 15.Extra: gráficas de los apuntes de compañeros que no salen en las diapositivas
 

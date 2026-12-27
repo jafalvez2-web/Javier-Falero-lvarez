@@ -9,28 +9,31 @@
 [[TOC]]
 
 <div class="idea" markdown="1">
-**Cómo leer estos apuntes.** Lo que ha caído en algún examen lleva en su título la etiqueta <span class="ex">📌 EXAMEN</span>: eso hay que **saber explicar**. Lo que **nunca ha caído** lleva la etiqueta gris <span class="nx">📖 no ha caído</span> o <span class="nx">📖 solo leer</span>. Kratky y P(r) no han caído todavía, pero salen en casi todos los papers de SAXS, así que conviene saber leerlas. Casi todas las gráficas llevan **al lado el dibujo 3D** de la molécula que las produce. Las figuras con ⚠️ las he calculado o dibujado yo (no son del profesor ni de un paper).
+**Cómo leer estos apuntes.** Lo que ha caído en algún examen lleva en su título, en rojo, <span class="ex">· ha caído en examen</span>: eso hay que **saber explicar**. Lo que **nunca ha caído** lleva en gris <span class="nx">· no ha caído</span> o <span class="nx">solo leer</span>. Kratky y P(r) no han caído todavía, pero salen en casi todos los papers de SAXS, así que conviene saber leerlas. Casi todas las gráficas llevan **al lado el dibujo 3D** de la molécula que las produce. Las figuras con ⚠️ las he calculado o dibujado yo (no son del profesor ni de un paper).
 </div>
 
 <div class="newpage"></div>
 
-# 1.Para qué sirve el SAXS <span class="ex">📌 EXAMEN</span>
+# 1.Para qué sirve el SAXS <span class="ex">· ha caído en examen</span>
 
 ## 1.1 La idea de todo el tema
 
 Las proteínas tienen formas y tamaños muy distintos: la lisozima es una bolita, el colágeno un bastón larguísimo, la hemoglobina un tetrámero compacto y la aspartato transcarbamilasa un enorme complejo con forma de triángulo (T4 diap. 4). La **forma** está ligada a la **función**, así que necesitamos técnicas que nos digan **qué tamaño y qué forma tiene una macromolécula**.
 
 [[IMG img/emm04/d04.jpg 62%]]
-<p class="cap">Diapositiva del profesor (T4 diap. 4): diversidad de formas y tamaños de proteínas, todas a la misma escala (barra de 5 nm).</p>
+<p class="cap">Diversidad de formas y tamaños de proteínas, todas a la misma escala (barra de 5 nm).</p>
 
 El **SAXS** (*Small-Angle X-ray Scattering*, **dispersión de rayos X a bajo ángulo**) hace exactamente eso: se ilumina con rayos X una **disolución** de la proteína, sin cristalizarla, y se mide cómo **se desvía** la luz a ángulos muy pequeños. De ese patrón se saca el **tamaño**, la **forma**, si la proteína está **plegada o desordenada** y si hay **agregados**.
 
 La diferencia con los **rayos X de cristalografía** (Tema 6) es clave: en el cristal todas las moléculas están ordenadas y la difracción da posiciones atómicas. En disolución las moléculas **giran al azar**, la señal se **promedia** en todas las orientaciones y solo queda información de **baja resolución** (> 1 nm, T4 diap. 23): la «silueta» de la molécula, no sus átomos.
 
+[[IMG img/emm04/c4_idea.jpg 100% fija]]
+<p class="cap">Por qué el SAXS solo da la forma. En un cristal todas las moléculas están en la misma orientación y se pueden ver los átomos (izquierda). En disolución hay millones de moléculas girando al azar (centro): la señal de cada orientación se suma con todas las demás y lo que queda es una «silueta» borrosa, de 1–2 nm de resolución (derecha). ⚠️ Dibujo propio con la lisozima (1LYZ).</p>
+
 ## 1.2 Dónde encaja frente a otras técnicas
 
 [[IMG img/emm04/d06.jpg 62%]]
-<p class="cap">Diapositiva del profesor (T4 diap. 6): escala de tamaños que cubre cada técnica estructural. El SAXS va de ~1 nm a algunos cientos de nm: de macromoléculas a orgánulos pequeños.</p>
+<p class="cap">Escala de tamaños que cubre cada técnica estructural. El SAXS va de ~1 nm a algunos cientos de nm: de macromoléculas a orgánulos pequeños.</p>
 
 El SAXS cubre el **hueco** entre la microscopía (objetos grandes, poca resolución) y la cristalografía o la RMN (resolución atómica, pero con límites: hay que cristalizar, o la proteína tiene que ser pequeña). Según la diapositiva «¿para qué sirve el SAXS?» (T4 diap. 7):
 
@@ -43,7 +46,7 @@ El SAXS cubre el **hueco** entre la microscopía (objetos grandes, poca resoluci
 
 **Ventajas:** la proteína está **en disolución**, en condiciones casi fisiológicas, y se puede cambiar el tampón, añadir un ligando, calentar o mezclar rápido (SAXS resuelto en el tiempo). **Inconvenientes:** baja resolución, y necesita muestras **muy puras y monodispersas**, porque cualquier agregado domina la señal (apartado 6).
 
-# 2.Medir tamaño: radio de giro y D<sub>max</sub> <span class="ex">📌 EXAMEN</span>
+# 2.Medir tamaño: radio de giro y D<sub>max</sub> <span class="ex">· ha caído en examen</span>
 
 ## 2.1 El radio de giro (R<sub>G</sub>)
 
@@ -52,6 +55,9 @@ El tamaño de un objeto irregular no se puede dar con «un radio», así que se 
 **R<sub>G</sub> = √(I / m) = √(Σ mᵢ·rᵢ² / Σ mᵢ)**
 
 Dicho fácil: es la **distancia media (cuadrática) de los átomos al centro de la molécula**. Cuanto más **grande** o más **alargada** es la molécula, mayor es su R<sub>G</sub>. En SAXS las «masas» son en realidad **electrones** (los rayos X los dispersan los electrones), pero en una proteína viene a ser lo mismo.
+
+[[IMG img/emm04/c4_rg.jpg 100% fija]]
+<p class="cap">El radio de giro en 3D. Izquierda: cada bolita es un átomo (Cα), coloreada de azul (cerca del centro) a rojo (lejos); las líneas negras son algunas de las distancias r<sub>i</sub> al centro. R<sub>G</sub> es la raíz de la media de todos los r<sub>i</sub>², y la esfera amarilla tiene ese radio. Centro y derecha: la <b>misma cadena</b> de 129 residuos plegada (lisozima, R<sub>G</sub> ≈ 14 Å) y desplegada al azar (R<sub>G</sub> ≈ 34 Å). Al desplegarse, la masa se aleja del centro y el R<sub>G</sub> se dispara: así se ve por SAXS que una proteína se ha desnaturalizado. ⚠️ Cálculo propio (cadena desplegada simulada).</p>
 
 ## 2.2 La distancia máxima (D<sub>max</sub>)
 
@@ -71,9 +77,9 @@ Fíjate en el ejemplo: **misma masa, tamaño muy distinto**. Por eso el SAXS no 
 **Para el examen:** si te dan un R<sub>G</sub> y un D<sub>max</sub>, compáralos. D<sub>max</sub>/R<sub>G</sub> ≈ 2,6–3 → **globular**. D<sub>max</sub>/R<sub>G</sub> mucho mayor → **alargada, con varios dominios o desordenada**. Y si el R<sub>G</sub> **cambia** al añadir algo (un ligando, un ion, un desnaturalizante), la proteína **ha cambiado de tamaño o de forma**.
 </div>
 
-# 3.Un poco de física: la dispersión y el vector q <span class="ex">📌 EXAMEN</span>
+# 3.Un poco de física: la dispersión y el vector q <span class="ex">· ha caído en examen</span>
 
-## 3.1 Ondas y fotones <span class="nx">📖 solo leer</span>
+## 3.1 Ondas y fotones <span class="nx">· solo leer</span>
 
 Las diapositivas 8–10 repasan lo básico de las ondas. Solo necesitas quedarte con esto:
 
@@ -82,7 +88,7 @@ Las diapositivas 8–10 repasan lo básico de las ondas. Solo necesitas quedarte
 - un fotón también tiene **momento**: **p = h/λ = ħ·k** (hipótesis de De Broglie, T4 diap. 10). El vector **k** apunta en la dirección en que viaja la onda.
 
 [[IMG img/emm04/d10.jpg 55%]]
-<p class="cap">Diapositiva del profesor (T4 diap. 10): una onda incidente (k<sub>i</sub>) choca con una partícula y sale una onda dispersada (k<sub>f</sub>) en otra dirección.</p>
+<p class="cap">Una onda incidente (k<sub>i</sub>) choca con una partícula y sale una onda dispersada (k<sub>f</sub>) en otra dirección.</p>
 
 ## 3.2 Dispersión elástica y transferencia de momento
 
@@ -105,8 +111,8 @@ Como la dispersión es elástica, |k<sub>i</sub>| = |k<sub>f</sub>| = 2π/λ. Si
 
 **Q = 4π·sen θ / λ**
 
-[[IMG img/emm04/d13.jpg 55%]]
-<p class="cap">Diapositiva del profesor (T4 diap. 13): geometría de la dispersión elástica. El ángulo de dispersión es 2θ y Q es la diferencia entre los vectores de onda.</p>
+[[IMG img/emm04/c4_q.jpg 100% fija]]
+<p class="cap">Geometría de la dispersión elástica: la diapositiva (izquierda) y lo mismo en 3D (derecha). El haz llega con el vector k<sub>i</sub> (azul), choca con la proteína y sale con k<sub>f</sub> (rojo), de la <b>misma longitud</b> (dispersión elástica: λ no cambia) pero girado un ángulo 2θ. Q (verde) es el vector que une las dos puntas: cuanto mayor es el ángulo, más largo es Q. El signo (k<sub>i</sub> − k<sub>f</sub> o al revés) no importa, porque solo se usa su módulo. ⚠️ Dibujo propio.</p>
 
 Q mezcla el **ángulo** y la **longitud de onda** en un solo número. Así, experimentos hechos con distinta λ se pueden comparar en la misma escala.
 
@@ -119,8 +125,8 @@ Esta es la clave para leer **cualquier** gráfica de SAXS: q funciona «al revé
 
 Por eso para ver proteínas (decenas de Å) hacen falta **ángulos muy pequeños**: de ahí el nombre de la técnica.
 
-[[IMG img/emm04/f4_regiones.jpg 80%]]
-<p class="cap">Curva de SAXS de la lisozima (calculada a partir de 1LYZ) con las tres zonas. Arriba, la distancia aproximada que «mira» cada q (d ≈ 2π/q). ⚠️ Cálculo propio para enseñar la forma de la curva.</p>
+[[IMG img/emm04/c4_regiones.jpg 100% fija]]
+<p class="cap">Curva de SAXS de la lisozima (calculada a partir de 1LYZ) con las tres zonas. Arriba, la distancia aproximada que «mira» cada q (d ≈ 2π/q). A la derecha, lo que «ve» cada zona, con el mismo color de fondo: a q bajo solo el <b>tamaño global</b> (una esfera de radio R<sub>G</sub>), en la zona media la <b>forma</b> (la silueta de baja resolución) y a q alto los <b>detalles internos</b> (hélices, láminas), que en la práctica casi no se ven porque hay muy poca señal. ⚠️ Cálculo propio para enseñar la forma de la curva.</p>
 
 ## 3.5 Quién dispersa: los electrones
 
@@ -131,24 +137,27 @@ Los rayos X los dispersan los **electrones** de los átomos. Lo que dispersa un 
 
 ⚠️ Una consecuencia que no dice la diapositiva: lo que cuenta es la **diferencia de densidad electrónica** entre la proteína y el disolvente (el **contraste**). La proteína tiene algo más de electrones por volumen que el agua, y los ácidos nucleicos bastante más (por los fosfatos). Por eso el ADN y el ARN se ven muy bien por SAXS (ejercicio P3).
 
-# 4.El experimento <span class="ex">📌 EXAMEN</span>
+[[IMG img/emm04/c4_contraste.jpg 100% fija]]
+<p class="cap">El contraste. El agua también tiene electrones, así que la proteína solo «se ve» por la diferencia entre su densidad electrónica y la del agua (flecha). El ADN, con sus fosfatos, tiene muchos más electrones por volumen y da mucha más señal. ⚠️ Valores típicos de la bibliografía (agua 0,334 e⁻/Å³, proteína ≈ 0,42, ácidos nucleicos ≈ 0,55); no están en las diapositivas.</p>
+
+# 4.El experimento <span class="ex">· ha caído en examen</span>
 
 ## 4.1 Cómo se mide
 
 Un haz de rayos X **monocromático** (λ ≈ 1 Å, normalmente de un **sincrotrón**) atraviesa un **capilar** con la proteína en disolución. Casi todo el haz pasa recto y se para en el **beam stop**. Una pequeña parte se dispersa y llega a un **detector 2D**, donde forma **anillos** concéntricos (las moléculas giran al azar, así que la dispersión es igual en todas las direcciones alrededor del haz). Se **promedia cada anillo** y queda una curva de **intensidad frente a q**: el **perfil de SAXS, I(q)** (T4 diap. 16).
 
 [[IMG img/emm04/c4_montaje.jpg 100% fija]]
-<p class="cap">Montaje de un experimento de SAXS: esquema (izquierda) y el mismo montaje en 3D (derecha). El haz atraviesa el capilar con la proteína y los rayos dispersados llegan al detector. Como en disolución hay moléculas en **todas las orientaciones**, el patrón son **anillos**, no puntos: cada anillo corresponde a un ángulo 2θ, es decir, a un valor de q, y promediando cada anillo se obtiene I(q). ⚠️ Dibujo propio.</p>
+<p class="cap">Montaje de un experimento de SAXS: esquema (izquierda) y el mismo montaje en 3D (derecha). El haz atraviesa el capilar con la proteína y los rayos dispersados llegan al detector. Como en disolución hay moléculas en <b>todas las orientaciones</b>, el patrón son <b>anillos</b>, no puntos: cada anillo corresponde a un ángulo 2θ, es decir, a un valor de q, y promediando cada anillo se obtiene I(q). ⚠️ Dibujo propio.</p>
 
 ## 4.2 Restar el tampón
 
 El agua y las sales del tampón **también dispersan**. Por eso se mide la **muestra** (proteína + tampón) y luego **el tampón solo**, y se **resta**: lo que queda es la señal de la proteína (T4 diap. 16). El tampón tiene que ser **idéntico** (lo ideal es usar el de la última diálisis o el de la columna), porque cualquier diferencia queda como un error en la curva, sobre todo a q alto, donde la señal de la proteína es muy débil.
 
 [[IMG img/emm04/d16.jpg 66%]]
-<p class="cap">Diapositiva del profesor (T4 diap. 16): esquema del experimento y curvas reales de la albúmina sérica bovina (BSA, Mertens <i>et al.</i> 2010): (1) muestra, (2) tampón, (3) diferencia, que es el perfil de la proteína. A q alto la diferencia es casi todo ruido.</p>
+<p class="cap">Esquema del experimento y curvas reales de la albúmina sérica bovina (BSA, Mertens <i>et al.</i> 2010): (1) muestra, (2) tampón, (3) diferencia, que es el perfil de la proteína. A q alto la diferencia es casi todo ruido.</p>
 
 [[IMG img/emm04/c4_resta.jpg 92%]]
-<p class="cap">Lo mismo, con lo que hay dentro del capilar. Se mide primero el capilar **solo con tampón** (agua y sales: dispersa poco y casi igual a todos los ángulos, curva roja) y luego **con la proteína** (curva negra). La proteína es solo una pequeña parte de los electrones del capilar, así que su señal (azul) es la **diferencia** entre dos curvas casi iguales: a q alto, donde la proteína apenas dispersa, solo queda ruido. ⚠️ Curvas y dibujo propios.</p>
+<p class="cap">Lo mismo, con lo que hay dentro del capilar. Se mide primero el capilar <b>solo con tampón</b> (agua y sales: dispersa poco y casi igual a todos los ángulos, curva roja) y luego <b>con la proteína</b> (curva negra). La proteína es solo una pequeña parte de los electrones del capilar, así que su señal (azul) es la <b>diferencia</b> entre dos curvas casi iguales: a q alto, donde la proteína apenas dispersa, solo queda ruido. ⚠️ Curvas y dibujo propios.</p>
 
 La diapositiva también da la ecuación que une la curva con la estructura:
 
@@ -167,19 +176,22 @@ La última línea de «Para pensar» (T4 diap. 23) es **«la calidad de las mues
 - la muestra tiene que ser **monodispersa** (una sola especie). Se comprueba antes con **SEC** y **DLS** (Tema 2);
 - muchos sincrotrones hacen **SEC-SAXS** (⚠️ no viene en las diapositivas, pero sale en casi todos los papers): la muestra pasa por una columna de exclusión molecular justo antes del haz, se mide una curva cada pocos segundos y solo se usan las del **centro del pico**, donde el R<sub>G</sub> es constante. Así se separan los agregados y la proteína se mide pura (ejercicios P4 y P7).
 
-# 5.La curva I(q): tamaño, masa y forma <span class="ex">📌 EXAMEN</span>
+[[IMG img/emm04/c4_calidad.jpg 100% fija]]
+<p class="cap">Lo que hay en el tubo en cada caso. Si todas las moléculas son iguales (verde), la curva es la de una molécula. Si hay una mezcla de especies (naranja), la curva es un promedio y el R<sub>G</sub> y la masa salen intermedios. Si hay aunque sea un agregado grande (rojo), como dispersa en proporción al cuadrado de su masa, domina toda la curva a q bajo. ⚠️ Dibujo propio.</p>
+
+# 5.La curva I(q): tamaño, masa y forma <span class="ex">· ha caído en examen</span>
 
 ## 5.1 La forma de la curva depende de la forma de la molécula
 
 El perfil de intensidad frente a q **depende de la forma y del tamaño** de la molécula (T4 diap. 17). Moléculas con formas distintas dan curvas distintas:
 
 [[IMG img/emm04/d17.jpg 62%]]
-<p class="cap">Diapositiva del profesor (T4 diap. 17, de Mertens <i>et al.</i> 2010): curvas calculadas para cuerpos de la misma masa con formas distintas. La esfera (negro) da oscilaciones muy marcadas; el elipsoide alargado (rojo) y el achatado (azul), oscilaciones más suaves; dos esferas juntas (verde), otro patrón; y un bastón largo (celeste), una caída casi recta sin oscilaciones.</p>
+<p class="cap">Curvas calculadas para cuerpos de la misma masa con formas distintas. La esfera (negro) da oscilaciones muy marcadas; el elipsoide alargado (rojo) y el achatado (azul), oscilaciones más suaves; dos esferas juntas (verde), otro patrón; y un bastón largo (celeste), una caída casi recta sin oscilaciones.</p>
 
 Lo mismo con proteínas reales:
 
 [[IMG img/emm04/c4_formas.jpg 100% fija]]
-<p class="cap">Curvas calculadas a partir de estructuras del PDB. A: a la misma concentración en mg/mL, la intensidad a q → 0 es mayor cuanto mayor es la masa (el trímero de RSL, con 270 residuos, el doble que la lisozima). B: normalizadas a I(0), se ve solo la forma: la lisozima y el trímero compactos caen con oscilaciones, la calmodulina alargada cae antes, y la cadena desplegada cae poco a poco y sin oscilaciones. A la derecha, las cuatro moléculas con las que se han calculado las curvas: las dos compactas (lisozima y trímero) son las que tienen un **mínimo marcado**; la calmodulina, con forma de pesa, y la cadena desplegada no lo tienen. ⚠️ Cálculo propio (fórmula de Debye sobre los Cα).</p>
+<p class="cap">Curvas calculadas a partir de estructuras del PDB. A: a la misma concentración en mg/mL, la intensidad a q → 0 es mayor cuanto mayor es la masa (el trímero de RSL, con 270 residuos, el doble que la lisozima). B: normalizadas a I(0), se ve solo la forma: la lisozima y el trímero compactos caen con oscilaciones, la calmodulina alargada cae antes, y la cadena desplegada cae poco a poco y sin oscilaciones. A la derecha, las cuatro moléculas con las que se han calculado las curvas: las dos compactas (lisozima y trímero) son las que tienen un <b>mínimo marcado</b>; la calmodulina, con forma de pesa, y la cadena desplegada no lo tienen. ⚠️ Cálculo propio (fórmula de Debye sobre los Cα).</p>
 
 Cómo leer una curva I(q) en escala logarítmica:
 
@@ -188,7 +200,7 @@ Cómo leer una curva I(q) en escala logarítmica:
 3. **Oscilaciones (mínimos y máximos) en la zona media:** son propias de moléculas **compactas, plegadas y rígidas**. Una cadena **desordenada** cae suave, sin oscilaciones.
 
 [[IMG img/emm04/d18.jpg 62%]]
-<p class="cap">Diapositiva del profesor (T4 diap. 18, Hura <i>et al.</i> 2009): curvas de SAXS de muchas proteínas reales (colores) y el perfil calculado a partir de su estructura (negro), con las estructuras a la derecha. Cada forma deja una «huella» distinta. Para sacarle todo el partido hay que comparar con estructuras tridimensionales (apartado 9).</p>
+<p class="cap">Curvas de SAXS de muchas proteínas reales (colores) y el perfil calculado a partir de su estructura (negro), con las estructuras a la derecha. Cada forma deja una «huella» distinta. Para sacarle todo el partido hay que comparar con estructuras tridimensionales (apartado 9).</p>
 
 ## 5.2 I(0): la masa y el estado de oligomerización
 
@@ -209,7 +221,7 @@ En un SEC-SAXS se puede hacer en cada punto del pico: con la concentración (del
 📌 **Ha salido en examen.** Enero 2025, apartado 1.2: la lectina RSLex* con mucho Q7 da una curva que **sube mucho a q bajo** (aumenta I(0)), mientras que RSL* casi no cambia. Subir a q bajo = partículas **más grandes y más pesadas**: el Q7 «cose» varios trímeros de RSLex* en disolución. Resuelto en **EX-1**.
 </div>
 
-# 6.La gráfica de Guinier: R<sub>G</sub>, I(0) y agregados <span class="ex">📌 EXAMEN</span>
+# 6.La gráfica de Guinier: R<sub>G</sub>, I(0) y agregados <span class="ex">· ha caído en examen</span>
 
 ## 6.1 La aproximación de Guinier
 
@@ -229,7 +241,7 @@ Es la ecuación de una **recta** si se representa **ln I frente a q²**: es la *
 Solo vale a q pequeño: en la zona **q·R<sub>G</sub> < 1,3** (⚠️ el límite no lo da la diapositiva, pero es el que usan todos los papers).
 
 [[IMG img/emm04/c4_guinier.jpg 100% fija]]
-<p class="cap">Gráfica de Guinier calculada para la lisozima. Una buena muestra da una recta (negro); con un 1 % de agregados enormes la curva sube a q bajo (rojo); si las moléculas se repelen (muestra concentrada, poca sal), baja a q bajo (azul). La línea verde marca el límite q·R<sub>G</sub> = 1,3. A la derecha, qué hay en el tubo en cada caso: moléculas sueltas e iguales (recta) o, además, unas pocas partículas **enormes** formadas por muchas moléculas pegadas. Aunque sean pocas, dispersan muchísimo a q bajo (I(0) crece con el cuadrado de la masa de cada partícula), y por eso la curva se dispara cerca de q = 0. ⚠️ Cálculo y dibujo propios.</p>
+<p class="cap">Gráfica de Guinier calculada para la lisozima. Una buena muestra da una recta (negro); con un 1 % de agregados enormes la curva sube a q bajo (rojo); si las moléculas se repelen (muestra concentrada, poca sal), baja a q bajo (azul). La línea verde marca el límite q·R<sub>G</sub> = 1,3. A la derecha, qué hay en el tubo en cada caso: moléculas sueltas e iguales (recta) o, además, unas pocas partículas <b>enormes</b> formadas por muchas moléculas pegadas. Aunque sean pocas, dispersan muchísimo a q bajo (I(0) crece con el cuadrado de la masa de cada partícula), y por eso la curva se dispara cerca de q = 0. ⚠️ Cálculo y dibujo propios.</p>
 
 ## 6.2 Lo que dice la forma de la gráfica de Guinier
 
@@ -239,14 +251,14 @@ La gráfica de Guinier es el **primer control de calidad** de un experimento de 
 - **Se curva hacia arriba a q bajo** (sube a la izquierda) → hay **agregados** o partículas mucho más grandes. Los agregados pesan tanto que dominan la señal a q bajo y el R<sub>G</sub> que sale es falso (demasiado grande).
 - **Se curva hacia abajo a q bajo** → **repulsión entre moléculas**: la muestra está demasiado **concentrada** o con **poca fuerza iónica**, y las moléculas se mantienen separadas entre sí. Hay que **diluir** o añadir sal. El R<sub>G</sub> sale falso (demasiado pequeño).
 
-[[IMG img/emm04/d19.jpg 66%]]
-<p class="cap">Diapositiva del profesor (T4 diap. 19). Arriba, albúmina: (1) agregada, (2) en buen estado, (3) diluida con repulsión. A la derecha, su gráfica de Guinier: la agregada se curva hacia arriba, la buena es recta y la repulsiva se aplana a q bajo. Abajo, lisozima plegada y desnaturalizada (apartado 7). Ojo: aquí q se llama s y va en nm⁻¹.</p>
+[[IMG img/emm04/d19.jpg 54%]]
+<p class="cap">Arriba, albúmina: (1) agregada, (2) en buen estado, (3) diluida con repulsión. A la derecha, su gráfica de Guinier: la agregada se curva hacia arriba, la buena es recta y la repulsiva se aplana a q bajo. Abajo, lisozima plegada y desnaturalizada (apartado 7). Ojo: aquí q se llama s y va en nm⁻¹.</p>
 
 <div class="examen" markdown="1">
 📌 **Ha salido en examen.** Enero 2025, apartado 1.2: la curva verde de RSLex* sube mucho a q bajo, como la albúmina agregada de la diapositiva. Pero aquí no es «basura»: es un **ensamblaje controlado** de trímeros mediado por el Q7, porque depende de la cantidad de Q7 y no aparece en RSL*. Resuelto en **EX-1**.
 </div>
 
-# 7.La gráfica de Kratky: ¿plegada o desordenada? <span class="nx">📖 no ha caído</span>
+# 7.La gráfica de Kratky: ¿plegada o desordenada? <span class="nx">· no ha caído</span>
 
 ## 7.1 Qué se representa
 
@@ -270,9 +282,9 @@ Para comparar proteínas de tamaños distintos se normaliza: se representa **(q�
 - **sin máximo**, meseta o subida → **desordenada**.
 
 [[IMG img/emm04/d20.jpg 62%]]
-<p class="cap">Diapositiva del profesor (T4 diap. 20): lo que se obtiene de los datos. Arriba, Kratky adimensional del citocromo c (globular: campana con máximo hacia √3 ≈ 1,73). Abajo, gráfica de Porod-Debye (apartado 7.3).</p>
+<p class="cap">Lo que se obtiene de los datos. Arriba, Kratky adimensional del citocromo c (globular: campana con máximo hacia √3 ≈ 1,73). Abajo, gráfica de Porod-Debye (apartado 7.3).</p>
 
-## 7.3 El volumen de Porod (de pasada) <span class="nx">📖 solo leer</span>
+## 7.3 El volumen de Porod (de pasada) <span class="nx">· solo leer</span>
 
 A q alto, una partícula compacta cumple la **ley de Porod**: I(q) ∝ q⁻⁴. Si se representa **q⁴·I(q) frente a q⁴** (gráfica de **Porod-Debye**, T4 diap. 20), una partícula compacta da una **meseta**. Con esa meseta y con I(0) se calcula el **volumen de Porod**, que da una estimación de la **masa** sin necesidad de saber la concentración (⚠️ la masa es aproximadamente la mitad del volumen de Porod en Å³; regla práctica, no de la diapositiva). Si no hay meseta, la partícula es flexible. Solo necesitas saber que existe.
 
@@ -284,7 +296,7 @@ A q alto, una partícula compacta cumple la **ley de Porod**: I(q) ∝ q⁻⁴. 
 📌 **Todavía no ha salido en examen**, pero es la gráfica que mejor responde a «¿está plegada?», y en los papers sale siempre junto a la curva I(q). Para practicar: **P1, P2, P3 y P7**.
 </div>
 
-# 8.La función de distribución de distancias P(r) y D<sub>max</sub> <span class="nx">📖 no ha caído</span>
+# 8.La función de distribución de distancias P(r) y D<sub>max</sub> <span class="nx">· no ha caído</span>
 
 ## 8.1 Qué es P(r)
 
@@ -312,7 +324,7 @@ Lo que se lee en ella:
 ⚠️ **Corrección a los apuntes de compañeros** (GRAFICAS_ANALIZADAS, p. 20): dice que en un cilindro el pico está «desplazado hacia Vmax» y en un disco «hacia r = 0». En un objeto **alargado** (cilindro, bastón) el pico está a **r pequeño** (el diámetro) y la curva tiene una **cola larga** hasta D<sub>max</sub>. Lo de «Vmax» no tiene sentido aquí. Lo demás que dice de P(r) (simétrica = globular, cola larga = alargada) está bien.
 </div>
 
-# 9.Modelar la molécula a partir de la curva <span class="nx">📖 no ha caído</span>
+# 9.Modelar la molécula a partir de la curva <span class="nx">· no ha caído</span>
 
 Con una curva de SAXS se pueden hacer dos cosas para tener una imagen de la molécula (T4 diap. 2, «Modelado de la molécula»): **ajustar coordenadas** atómicas conocidas o construir un modelo **ab initio**.
 
@@ -340,12 +352,12 @@ También se miran los **residuos** (experimental − calculado, dividido por el 
 Con el ajuste de coordenadas se pueden **construir complejos**: se colocan las estructuras de las dos proteínas en distintas posiciones relativas y se busca la que mejor reproduce la curva del complejo. Es lo que hicieron con el reloj circadiano de cianobacterias (T4 diap. 21): la quinasa **KaiC** (un hexámero en anillo) y la **KaiA** se encajan en la **envoltura** obtenida por SAXS, y se ve dónde se une KaiA.
 
 [[IMG img/emm04/d21.jpg 62%]]
-<p class="cap">Diapositiva del profesor (T4 diap. 21, Pattanayek <i>et al.</i> 2011): curva experimental de KaiC y el ajuste del modelo (χ² = 1,0), envolturas de KaiA, KaiC y del complejo KaiC-KaiA, con las estructuras atómicas encajadas dentro.</p>
+<p class="cap">Curva experimental de KaiC y el ajuste del modelo (χ² = 1,0), envolturas de KaiA, KaiC y del complejo KaiC-KaiA, con las estructuras atómicas encajadas dentro.</p>
 
 También se ven **cambios de conformación**, como el de la **DNA-PKcs** humana al fosforilarse (T4 diap. 22): la envoltura de la forma fosforilada es distinta y la cavidad de la quinasa cambia de posición.
 
 [[IMG img/emm04/d22.jpg 55%]]
-<p class="cap">Diapositiva del profesor (T4 diap. 22): envolturas de SAXS de la DNA-PKcs sin fosforilar (gris) y fosforilada (naranja), con la estructura atómica encajada. Se señala la cavidad de la quinasa y el anillo.</p>
+<p class="cap">Envolturas de SAXS de la DNA-PKcs sin fosforilar (gris) y fosforilada (naranja), con la estructura atómica encajada. Se señala la cavidad de la quinasa y el anillo.</p>
 
 ## 9.3 Modelado ab initio: la envoltura de bolitas
 
@@ -379,7 +391,7 @@ Si **no hay estructura**, se puede construir un modelo «desde cero» (**ab init
 5. **Consistencia con otras técnicas:** el R<sub>G</sub> y el estado de oligomerización tienen que cuadrar con la **SEC**, la **SEC-MALS** y el **DLS** (Tema 2), y el plegamiento con el **CD** (Tema 3) y la **RMN** (Tema 7).
 
 [[IMG img/emm04/d23.jpg 55%]]
-<p class="cap">Diapositiva del profesor (T4 diap. 23), «Para pensar»: el resumen del tema en una diapositiva.</p>
+<p class="cap">«Para pensar»: el resumen del tema en una diapositiva.</p>
 
 <div class="idea" markdown="1">
 **SAXS frente a DLS (los dos miden «tamaño»):** el **DLS** (Tema 2) mide el **radio hidrodinámico R<sub>H</sub>** a partir de lo rápido que **difunde** la partícula; el **SAXS** mide el **R<sub>G</sub>** a partir de cómo **dispersa** los rayos X. Para una esfera compacta, R<sub>G</sub>/R<sub>H</sub> ≈ 0,77; para una molécula alargada o desordenada, el cociente es mayor (⚠️ valores de referencia que no están en las diapositivas). El DLS es más rápido y barato y es muy sensible a los agregados. El SAXS da además la **forma**.

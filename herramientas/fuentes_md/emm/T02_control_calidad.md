@@ -52,7 +52,7 @@ Para responder a cada pregunta hay técnicas de **baja resolución** (rápidas y
 
 [[IMG img/emm02/d06.jpg 55%]]
 
-<p class="cap">Diapositiva del profesor (T2 p. 3): la muestra entra en la columna, las de alta masa salen antes (Ve menor) y las de baja masa después.</p>
+<p class="cap">La muestra entra en la columna, las de alta masa salen antes (Ve menor) y las de baja masa después.</p>
 
 <div class="warn" markdown="1">
 **La trampa de la SEC (sale mucho en las preguntas de «¿es consistente?»):** la SEC **no mide la masa, mide el tamaño** (el **radio hidrodinámico**, lo que ocupa la molécula al moverse en el agua con su capa de agua). El calibrado supone que tu proteína es **globular como los patrones**. Si es **alargada** o **desordenada** (una IDP, un extremo flexible, una etiqueta larga), ocupa mucho más de lo que pesa y **sale antes de lo que le tocaría: la SEC sobrestima su masa**. Y si se pega a la resina, sale tarde y **la subestima**. Por eso la SEC sola nunca es una prueba definitiva; la masa real la da el **SEC-MALS** (apartado 4.4).
@@ -153,7 +153,7 @@ Para proteínas se usan dos fuentes **suaves**, que ionizan sin romper la moléc
 
 [[IMG img/emm02/d12.jpg 55%]]
 
-<p class="cap">Diapositiva del profesor: MALDI frente a ESI (T2 p. 6).</p>
+<p class="cap">MALDI frente a ESI (T2 p. 6).</p>
 
 ### ¿Ven lo mismo MALDI y ESI?
 
@@ -226,7 +226,7 @@ Para dos picos **vecinos**, j = 1. r₁ es el de **menor** m/z (más cargas).
 
 [[IMG img/emm02/d36.jpg 55%]]
 
-<p class="cap">Diapositiva de la deconvolución (T2 p. 18): espectro ESI con su envolvente de cargas, el pico deconvolucionado y las fórmulas.</p>
+<p class="cap">Espectro ESI con su envolvente de cargas, el pico deconvolucionado y las fórmulas.</p>
 
 ## 3.7 Huella peptídica (basta con la idea)
 
@@ -259,7 +259,7 @@ Las dos cosas significan «varias cadenas juntas», pero son muy distintas (T2 p
 
 [[IMG img/emm02/d19.jpg 55%]]
 
-<p class="cap">Diapositiva «Oligomerización y agregación» (T2 p. 10) con la tabla de qué da cada método.</p>
+<p class="cap">«Oligomerización y agregación» (T2 p. 10) con la tabla de qué da cada método.</p>
 
 ## 4.2 UV-Vis: la forma más barata de ver agregados
 
@@ -737,9 +737,6 @@ Un grupo de investigadores quiere identificar el mayor número posible de prote�
 
 [[IMG img/emm02/t2_nadler_f4.jpg 100% fija]]
 <p class="cap">Figura 4 del ejercicio. Redibujo de la figura 4 de Nadler <i>et al.</i> 2017 (masas de los fragmentos calculadas; alturas a ojo).</p>
-
-
-<div class="newpage"></div>
 
 # 8.Soluciones de los ejercicios propuestos
 

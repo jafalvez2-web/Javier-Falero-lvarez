@@ -46,7 +46,9 @@ li {{ margin: 2pt 0; }}
 table.imgs {{ border: none; }} table.imgs td {{ border: none; width: 33%; text-align: center; padding: 2pt; }}
 table.imgs img {{ width: 100%; }} table.imgs .lbl {{ font-weight: bold; color: {BR}; font-size: 9.5pt; }}
 p.lead {{ break-after: avoid; page-break-after: avoid; }}
-p, li, blockquote, .examen, .tex, .keep {{ break-inside: avoid; page-break-inside: avoid; }}
+li, .examen, .tex, .keep, tr {{ break-inside: avoid; page-break-inside: avoid; }}
+p {{ orphans: 3; widows: 3; }}
+p:not(.long) {{ break-inside: avoid; page-break-inside: avoid; }}
 .toc {{ margin: 4pt 0 0; font-size: 10.5pt; line-height: 1.55; }}
 .toc .tt {{ font-family: 'Economica', sans-serif; font-weight: 700; font-size: 20pt; color: {BR}; margin-bottom: 8pt; }}
 .toc .r {{ display: flex; align-items: baseline; margin: 3pt 0; }}
@@ -54,8 +56,8 @@ p, li, blockquote, .examen, .tex, .keep {{ break-inside: avoid; page-break-insid
 .toc .d {{ flex: 1; border-bottom: 1.2pt dotted #b8a68c; margin: 0 6pt; transform: translateY(-3pt); }}
 .toc .p {{ font-weight: 700; flex: none; }}
 .cap {{ font-size: 8pt; color: #666666; text-align: center; margin-top: -2pt; line-height: 1.4; }}
-.ex {{ background: #b3261e; color: #fff; font-family: 'Open Sans', Arial, sans-serif; font-size: 7.2pt; font-weight: 700; padding: 1pt 5pt; border-radius: 3pt; vertical-align: middle; text-transform: none; letter-spacing: 0.3pt; white-space: nowrap; }}
-.nx {{ background: #9e9e9e; color: #fff; font-family: 'Open Sans', Arial, sans-serif; font-size: 7.2pt; font-weight: 700; padding: 1pt 5pt; border-radius: 3pt; vertical-align: middle; text-transform: none; white-space: nowrap; }}
+.ex {{ color: #c0281e; font-family: 'Open Sans', Arial, sans-serif; font-size: 7.4pt; font-weight: 700; text-transform: none; letter-spacing: 0.2pt; white-space: nowrap; vertical-align: middle; margin-left: 4pt; }}
+.nx {{ color: #8a8a8a; font-family: 'Open Sans', Arial, sans-serif; font-size: 7.4pt; font-weight: 600; font-style: italic; text-transform: none; white-space: nowrap; vertical-align: middle; margin-left: 4pt; }}
 .leer {{ margin: 6pt 0; }}
 .leer::before {{ content: none; }}
 .tex {{ margin: 8pt auto; padding: 4pt 10pt; background: #f4ede3; border-radius: 3pt; width: fit-content; max-width: 100%; }}
@@ -125,6 +127,8 @@ def _html(src, base, scales, moves=(), pages=None):
             t = re.sub(r'width:\s*(\d+(?:\.\d+)?)%', lambda w: 'width:%.1f%%' % (float(w.group(1)) * sc), t, count=1)
         return t
     h = re.sub(r'<img [^>]*>', num, h)
+    # los párrafos largos (más de unas 6 líneas) se pueden partir entre páginas, para no dejar huecos
+    h = re.sub(r'<p>((?:(?!</p>).){700,}?)</p>', lambda m: '<p class="long">' + m.group(1) + '</p>', h, flags=re.S)
     return h, k[0] + 1, fixed
 
 
@@ -144,7 +148,7 @@ def _keep(h):
                 rest = mm.group(3)
                 cont = '<%s%s>' % (tg, ' start="2"' if tg == 'ol' else '') + rest if rest.strip() != '</%s>' % tg else ''
                 return '<div class="keep">' + m.group(1) + m.group(2) + mm.group(1) + '</%s></div>' % tg + cont
-        if len(re.sub(r'<[^>]+>', '', blk)) > 1800 or (w and float(w.group(1)) > 100):
+        if len(re.sub(r'<[^>]+>', '', blk)) > 1800 or (w and float(w.group(1)) > 100) or (tg == 'table' and len(re.sub(r'<[^>]+>', '', blk)) > 450):
             # bloque muy largo o figura muy grande: no cabe atado; la frase solo pide no quedarse sola al pie
             return m.group(1) + m.group(2).replace('<p>', '<p class="lead">', 1) + '\n' + blk
         return '<div class="keep">' + m.group(1) + m.group(2) + blk + '</div>'
@@ -237,7 +241,7 @@ def _gaps(doc, nimg):
         blocks = [b for b in pg.get_text('blocks') if TOP - 5 < b[1] < BOT + 5]
         last = max([b[3] for b in blocks] + [p[2] for p in places if p[0] == i] + [TOP])
         gap = BOT - last
-        if gap < 110:
+        if gap < 90:
             continue
         nxt = [(k, p) for k, p in enumerate(places) if p[0] == i + 1]
         if not nxt:
@@ -253,10 +257,19 @@ def _gaps(doc, nimg):
                 if sz < 8.6 and y1 - 2 < ln['bbox'][1] < y1 + 15 + cap_h:
                     cap_h = max(cap_h, ln['bbox'][3] - y1)
         need = (y1 - y0)
-        s = (gap - above - cap_h - 30) / need
-        if 0.6 <= s < 1:
+        room = gap - above - cap_h - 30
+        s = room / need
+        if 0.5 <= s < 1:
             out[k] = s
-        elif s < 0.6 and gap > 150:
+        elif s < 0.5 and gap > 150:
+            # no cabe ni encogida a la mitad: se encoge también la figura más grande de esta página
+            prev = [(kk, p[2] - p[1]) for kk, p in enumerate(places) if p[0] == i]
+            if prev:
+                kk, hh = max(prev, key=lambda t: t[1])
+                sp = (hh - (need * 0.6 - room)) / hh
+                if sp >= 0.6:
+                    out[k] = 0.6; out[kk] = sp
+                    continue
             out[k] = 'move'
     return out
 
@@ -281,7 +294,7 @@ def main(src, pdf):
             # nunca se mueven figuras (desordena la lectura): solo se encogen, con un mínimo
             if s == 'move':
                 continue
-            lim = 0.75 if k in fixed else 0.6
+            lim = 0.5
             if scales.get(k, 1) * s >= lim:
                 scales[k] = scales.get(k, 1) * s
         doc.close()

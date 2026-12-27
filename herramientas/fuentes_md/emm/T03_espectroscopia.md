@@ -35,7 +35,7 @@ Cada estado electrónico (el fundamental **S₀** y el excitado **S₁**) tiene 
 La **regla de selección** (T3 diap. 6, **Δl = ±1**) dice que no todos los saltos están igual de «permitidos»: un salto permitido absorbe mucho (coeficiente de extinción **ε** grande) y uno «prohibido» absorbe muy poco (ε pequeño). Por eso cada grupo químico absorbe **a sus λ** y **con su intensidad**, y eso es lo que nos deja reconocerlos en un espectro. No hace falta que sepas más de la física de esta regla.
 
 [[IMG img/emm03/d05.jpg 62%]]
-<p class="cap">Diapositiva del profesor (T3 diap. 5): energía de la luz según λ y transiciones entre niveles de energía.</p>
+<p class="cap">Energía de la luz según λ y transiciones entre niveles de energía.</p>
 
 # 2.Absorción: la ley de Lambert-Beer
 
@@ -106,14 +106,14 @@ Los anillos aromáticos de **Trp, Tyr y Phe** tienen electrones π deslocalizado
 Esto explica por qué **una proteína sin Trp ni Tyr casi no absorbe a 280 nm** y hay que medirla de otra forma (a 205–214 nm, donde absorbe el enlace peptídico, o por un método colorimétrico). Además, los **puentes disulfuro** absorben débilmente hacia **250–270 nm** (transición n → σ*, T3 diap. 24).
 
 [[IMG img/emm03/d11.jpg 60%]]
-<p class="cap">Diapositiva del profesor (T3 diap. 11): espectros de absorción del Trp (azul), la Tyr (verde) y la Phe (naranja), con su λmax y su ε.</p>
+<p class="cap">Espectros de absorción del Trp (azul), la Tyr (verde) y la Phe (naranja), con su λmax y su ε.</p>
 
 ## 3.3 Grupos prostéticos y ligandos
 
 Los **grupos prostéticos** absorben «según su naturaleza» (T3 diap. 10). ⚠️ Ejemplos que no vienen en la diapositiva: el **hemo** tiene una banda muy intensa hacia **410 nm** (banda de Soret; por eso la sangre es roja), las **flavinas** hacia **450 nm** (amarillas) y el **retinal** de la rodopsina hacia 500 nm. Muchos ligandos (fármacos, flavonoides) también absorben y se ven sumados al espectro de la proteína, como la **eupatorina** unida a la albúmina (BSA) del ejemplo de la diapositiva.
 
 [[IMG img/emm03/d10.jpg 60%]]
-<p class="cap">Diapositiva del profesor (T3 diap. 10): transiciones del enlace peptídico y espectro de la albúmina (BSA) sola y con el flavonoide eupatorina, que añade su propia banda.</p>
+<p class="cap">Transiciones del enlace peptídico y espectro de la albúmina (BSA) sola y con el flavonoide eupatorina, que añade su propia banda.</p>
 
 La **histidina** no es un cromóforo en las proteínas, salvo cuando forma **radicales** por transferencia de electrones en algunos péptidos (T3 diap. 12); y el cromóforo de la **GFP** contiene un anillo de **imidazolio** parecido al de la His⁺. No hace falta que te lo aprendas.
 
@@ -159,7 +159,7 @@ El **brillo** de un fluoróforo es lo que absorbe (ε) por la fracción que reem
 Que haya **pocos Trp** (1,4 %) es una ventaja: una proteína tiene 1, 2 o pocos más, así que cada uno es un **chivato** de **su zona concreta** de la proteína.
 
 [[IMG img/emm03/d16.jpg 60%]]
-<p class="cap">Diapositiva del profesor (T3 diap. 16): el rendimiento cuántico depende del entorno; tabla de λmax, Φ<sub>F</sub>, brillo y abundancia de los aromáticos.</p>
+<p class="cap">El rendimiento cuántico depende del entorno; tabla de λmax, Φ<sub>F</sub>, brillo y abundancia de los aromáticos.</p>
 
 ## 4.3 Por qué la fluorescencia del Trp «siente» el plegamiento
 
@@ -182,7 +182,7 @@ La diapositiva lo resume en tres frases (T3 diap. 16): **el rendimiento cuántic
 **El pH también cambia la fluorescencia** del Trp libre (T3 diap. 15): a pH 2, 7 y 12 cambian la intensidad de absorción y de emisión, porque se protonan o desprotonan los grupos cercanos al anillo. Es otro ejemplo de que **las propiedades de un fluoróforo dependen del ambiente**.
 
 [[IMG img/emm03/d15.jpg 60%]]
-<p class="cap">Diapositiva del profesor (T3 diap. 15): espectros de absorción (a–c) y de emisión (e–g) del Trp a pH 2, 7 y 12, con el desplazamiento de Stokes.</p>
+<p class="cap">Espectros de absorción (a–c) y de emisión (e–g) del Trp a pH 2, 7 y 12, con el desplazamiento de Stokes.</p>
 
 ## 4.4 Para qué se usa en el examen
 
@@ -246,7 +246,7 @@ Hay una segunda comprobación: como K<sub>SV</sub> = k<sub>q</sub>·τ₀ (τ₀
 ⚠️ Otras sondas que conviene conocer aunque no estén en la diapositiva: el **ANS**, que casi no fluoresce en agua y brilla al unirse a **parches hidrofóbicos expuestos** (sirve para detectar **glóbulos fundidos** e intermediarios), y la **tioflavina T (ThT)**, que brilla al unirse a **fibras amiloides** (la usa el paper de Coombs de tu carpeta).
 
 [[IMG img/emm03/d17.jpg 55%]]
-<p class="cap">Diapositiva del profesor (T3 diap. 17): espectros de excitación y emisión de la fluoresceína-maleimida y usos de las sondas extrínsecas.</p>
+<p class="cap">Espectros de excitación y emisión de la fluoresceína-maleimida y usos de las sondas extrínsecas.</p>
 
 **BiFC (complementación bimolecular de la fluorescencia).** Se parte una **proteína fluorescente** (por ejemplo, la YFP) en **dos mitades** que, por separado, no brillan. Cada mitad se fusiona por ingeniería genética a una de las dos proteínas que quieres saber si interaccionan. Si **se unen**, acercan las dos mitades, la proteína fluorescente **se reconstruye** y **brilla** (T3 diap. 18). Se usa sobre todo **en células**: en el ejemplo de la diapositiva, el citocromo c y SET/TAF-Iβ (trabajo del grupo del profesor en Sevilla) se ven juntos en el núcleo.
 
@@ -289,7 +289,7 @@ Las gráficas de los dos primeros requisitos:
 <p class="cap">Cómo se monta un FRET intramolecular en una proteína real (lisozima del fago T4, PDB 2LZM): se mutan dos residuos de la superficie a Cys (aquí S44C e I150C, elegidos como ejemplo) y se marcan con el donador (verde) y el aceptor (rojo). Sus Cα están a ≈ 3,6 nm, dentro del rango del FRET. Si la proteína se abre o se cierra, cambia r y con ella E.</p>
 
 [[IMG img/emm03/d19.jpg 60%]]
-<p class="cap">Diapositiva del profesor (T3 diap. 19): (a) solapamiento espectral, (b) distancia menor de 10 nm y (c) orientación correcta, con el par CFP–Venus.</p>
+<p class="cap">(a) solapamiento espectral, (b) distancia menor de 10 nm y (c) orientación correcta, con el par CFP–Venus.</p>
 
 **FRET de molécula única (smFRET).** ⚠️ No está en las diapositivas, pero **cayó en el examen de la protimosina**, así que tienes que entenderlo. En vez de medir millones de moléculas a la vez (que da un **promedio**), se usa una muestra **muy diluida** (picomolar) y un microscopio confocal con un láser enfocado en un volumen diminuto (≈ 1 fL). Las moléculas pasan **de una en una** por el láser y cada paso da un **destello** de fotones del donador y del aceptor, con el que se calcula la **E de esa molécula**. Con miles de destellos se construye un **histograma de eficiencias**:
 
@@ -298,7 +298,7 @@ Las gráficas de los dos primeros requisitos:
 - el **área** de cada pico dice **qué fracción** de moléculas está en ese estado. Por eso, valorando con un ligando, se puede calcular la **fracción unida** y la **K<sub>D</sub>**, incluso a concentraciones **picomolares**, imposibles para otras técnicas.
 
 [[IMG img/emm03/f_smfret.jpg 100%]]
-<p class="cap">smFRET. Derecha: una cadena con el donador y el aceptor en dos Cys pasa por el volumen del láser. Izquierda: histogramas de eficiencia; al añadir ligando, la población libre (E baja, extendida) se convierte en la unida (E alta, más compacta).</p>
+<p class="cap">SmFRET. Derecha: una cadena con el donador y el aceptor en dos Cys pasa por el volumen del láser. Izquierda: histogramas de eficiencia; al añadir ligando, la población libre (E baja, extendida) se convierte en la unida (E alta, más compacta).</p>
 
 <div class="examen" markdown="1">
 📌 **Ha salido en examen.** Protimosina α e histona H1: histogramas de eficiencia de smFRET y fracción unida frente a [H1], requisitos de la muestra y controles (**EX-3**). Para practicar: **P2**.
@@ -374,7 +374,7 @@ En el **UV lejano** los que absorben son los **enlaces peptídicos** (n→π* a 
 ⚠️ La diapositiva da 209 nm para el primer mínimo de la hélice; en casi todos los libros y papers verás **208 nm**. Las dos valen.
 
 [[IMG img/emm03/d25.jpg 60%]]
-<p class="cap">Diapositiva del profesor (T3 diap. 25): espectros de CD de la hélice α, la lámina β y el ovillo aleatorio.</p>
+<p class="cap">Espectros de CD de la hélice α, la lámina β y el ovillo aleatorio.</p>
 
 [[IMG img/emm03/f_cd_estructuras.jpg 100%]]
 
@@ -454,7 +454,7 @@ Como en una hélice, en una lámina y en un ovillo los C=O forman puentes de H d
 La diapositiva 29 añade la tensión **N–H** (≈ 3290–3300 cm⁻¹ en hélice y lámina; 3400 en ovillo) y la **amida II** (C–N–H, hacia 1520–1540). Y el ejemplo del panel A: una serie de espectros con dos bandas de **lámina β** (1626 y 1643 cm⁻¹) y una de **ovillo** (1679 cm⁻¹), cuya proporción va cambiando: así se sigue, por IR, cómo una proteína **gana o pierde lámina β** (por ejemplo, al formar agregados o fibras).
 
 [[IMG img/emm03/d29.jpg 60%]]
-<p class="cap">Diapositiva del profesor (T3 diap. 29): ley de Hooke, tabla de frecuencias y espectros de la banda amida I con las zonas de lámina β y de ovillo.</p>
+<p class="cap">Ley de Hooke, tabla de frecuencias y espectros de la banda amida I con las zonas de lámina β y de ovillo.</p>
 
 <div class="warn" markdown="1">
 ⚠️ **Discrepancias que conviene conocer:**
@@ -498,8 +498,6 @@ La diapositiva 29 añade la tensión **N–H** (≈ 3290–3300 cm⁻¹ en héli
 | ¿Interaccionan en la célula? | **BiFC** o **FRET** con proteínas fluorescentes | brilla / hay FRET | BiFC es irreversible |
 | ¿Hay lámina β en un agregado o fibra? | **IR (amida I)** | 1620–1640 cm⁻¹ | agua a 1640: usar D₂O |
 | ¿Cómo es el entorno del metal? | **XAS** (XANES/EXAFS) | umbral, N, R | sincrotrón |
-
-<div class="newpage"></div>
 
 # 9.Ejercicios de examen resueltos
 

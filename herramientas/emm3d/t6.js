@@ -23,9 +23,9 @@ const lib = fs.readFileSync(path.join(__dirname,'node_modules/3dmol/build/3Dmol-
         if (m.mode==='chain') { const chs=[...new Set(mod.selectedAtoms(m.sel||{}).map(a=>a.chain))]; chs.forEach((c,i)=>v.setStyle(Object.assign({model:mod,chain:c},m.sel||{}),{cartoon:{color:(m.colors||cc)[i%6], thickness:0.4, opacity:m.op||1}})); }
         else if (m.mode==='color') v.setStyle(s,{cartoon:{color:m.color, thickness:0.4, opacity:m.op||1}});
         else if (m.mode==='bfac') { const at=mod.selectedAtoms(s); const bs=at.map(a=>a.b); const lo=m.blo||Math.min(...bs), hi=m.bhi||Math.max(...bs); const g=new $3Dmol.Gradient.RWB(hi,lo); v.setStyle(s,{cartoon:{colorfunc:a=>g.valueToHex(Math.max(lo,Math.min(hi,a.b))), thickness:0.4}}); if (m.putty) for (const a of at) if (a.atom==='CA') v.addSphere({center:{x:a.x,y:a.y,z:a.z}, radius:0.25+1.6*Math.max(0,(a.b-lo)/(hi-lo))**1.5, color:g.valueToHex(Math.max(lo,Math.min(hi,a.b))), opacity:0.9}); }
-        else if (m.mode==='sphere') v.setStyle(s,{sphere:{scale:m.scale||1, colorscheme:m.cs||'Jmol', color:m.color}});
+        else if (m.mode==='sphere') v.setStyle(s,{sphere:(m.color && !m.cs) ? {scale:m.scale||1, color:m.color} : {scale:m.scale||1, colorscheme:m.cs||'Jmol'}});
         else if (m.mode==='line') v.setStyle(s,{stick:{radius:0.12, colorscheme:m.cs||'grayCarbon', opacity:m.op||1}});
-        else if (m.mode==='stick') v.setStyle(s,{stick:{radius:m.r||0.2, colorscheme:m.cs||'grayCarbon', color:m.color}}); else if (m.mode==='none') {} else v.setStyle(s,{cartoon:{colorfunc:ssc, thickness:0.4, opacity:m.op||1}});
+        else if (m.mode==='stick') v.setStyle(s,{stick:(m.color && !m.cs) ? {radius:m.r||0.2, color:m.color} : {radius:m.r||0.2, colorscheme:m.cs||'grayCarbon'}}); else if (m.mode==='none') {} else v.setStyle(s,{cartoon:{colorfunc:ssc, thickness:0.4, opacity:m.op||1}});
         if (m.het) v.addStyle({model:mod, resn:m.het},{stick:{radius:0.22, colorscheme:m.hetc||'greenCarbon'}});
         if (m.hetsph) v.addStyle({model:mod, resn:m.hetsph},{sphere:{scale:0.8, colorscheme:m.hetc||'greenCarbon'}});
         if (m.surf) v.addSurface($3Dmol.SurfaceType.VDW,{opacity:m.surf, color:m.surfc||'#c8c8c8'},s);
