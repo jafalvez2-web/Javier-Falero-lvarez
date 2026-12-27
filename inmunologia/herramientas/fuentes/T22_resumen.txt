@@ -1,0 +1,64 @@
+CFG: sin_saltos, indice_h1
+# Fuente de "INMUNO T22 (resumen).pdf". Misma numeración y títulos que los apuntes.
+T: TEMA 22 : REGULACIÓN POR CÉLULAS Y SISTEMAS (RESUMEN)
+N: Lo que hay que saberse tal cual. Los dibujos grandes están en los apuntes completos; aquí van los dos que resumen el tema.
+
+H1: 1. DE LAS MOLÉCULAS A LAS CÉLULAS
+P: **En sencillo:** quién usa los frenos y cómo el cuerpo ajusta la respuesta.
+H2: 1.1 Cinco niveles
+B: **Tolerancia y Treg** · **apoptosis** · **neuroendocrina** · **edad** · **microbiota**. Objetivos: **tolerancia**, **homeostasis**, adaptación al **contexto**.
+
+H1: 2. TOLERANCIA
+P: **En sencillo:** se elimina, se duerme o se frena al autorreactivo.
+H2: 2.1 Central IMP
+B: Timo: **selección positiva** (corteza, afinidad adecuada) · **muerte por negligencia** · **selección negativa** (reconocimiento intenso → apoptosis) · **AIRE** en mTEC (antígenos de otros tejidos) · **tTreg**.
+B: B en médula ósea: **edición del receptor**, deleción, anergia, ignorancia.
+H2: 2.2 Periférica IMP
+B: **Anergia** (sin coestimulación: vivo pero hiporreactivo) · **supresión** (Treg) · **deleción** (apoptosis).
+IMG: inmunologia/herramientas/fuentes/fig_T22/01_tolerancia.png | Tolerancia central y periférica. | 15
+
+H1: 3. CÉLULAS REGULADORAS
+P: **En sencillo:** Treg y compañía.
+H2: 3.1 Treg FOXP3⁺ IMP
+B: **FOXP3** (programa) · **CD25** (capta IL-2; STAT5) · **CTLA-4**. **tTreg** (timo, lo propio) · **pTreg** (intestino: DC CD103⁺ → ganglio mesentérico, **TGF-β + ácido retinoico**; vuelven con **α4β7 y CCR9**).
+H2: 3.2 Otras
+B: **Tr1**: CD4⁺ FOXP3⁻, **IL-10**, LAG-3, CD49b · **Th3**: histórica, tolerancia oral, **TGF-β** · **CD8⁺ reguladores**: sin marcador universal (Qa-1 en ratón = HLA-E). La función se demuestra por la **supresión**.
+H2: 3.3 Mecanismos de supresión IMP
+B: **1** citocinas (**TGF-β, IL-10**, IL-35) · **2** citólisis (**granzimas, perforina**) · **3** disrupción metabólica (**consumo de IL-2**; **CD39/CD73 → adenosina**, A2A) · **4** **CTLA-4** (↓ B7, **IDO**: DC tolerogénica) · **5** **LAG-3** (↓ maduración de la DC).
+IMG: inmunologia/herramientas/fuentes/fig_T22/02_treg_mecanismos.png | Los cinco mecanismos de supresión de las Treg. | 15
+H2: 3.4 IPEX
+B: Defecto de **FOXP3**, **ligado al X** → autoinmunidad precoz: **enteropatía, eczema, endocrinopatía**. Tratamiento: **trasplante hematopoyético**.
+H2: 3.5 Tfh y Tfr
+B: **Tfh**: CD40L e IL-21 ayudan al B · **Tfr**: **FOXP3, CXCR5, Bcl-6**, frenan con **CTLA-4** · CD8⁺ Qa-1 (ratón).
+H2: 3.6 iNKT
+B: **TCR invariante** + **CD1d con lípidos** · fenotipo híbrido (NKG2D, CD161) · respuesta **rápida** (IFN-γ o IL-4). DC (CD40L → IL-12), NK, B. **iNKT = NKT tipo I**; tipo II = TCR diverso.
+
+H1: 4. APOPTOSIS
+P: **En sencillo:** la mitocondria o Fas, y luego limpieza.
+H2: 4.1 Vía intrínseca IMP
+B: **Intrínseca**: pérdida de supervivencia → **BIM → BAX/BAK → citocromo c + Apaf-1 (apoptosoma) → caspasa-9**.
+H2: 4.2 Vía extrínseca IMP
+B: **Extrínseca**: **FasL–Fas (CD95) → FADD → procaspasa-8 (DISC) → caspasas 3/7**; elimina **T activados**. tBID conecta ambas.
+H2: 4.3 Eferocitosis y clínica
+B: Fagocitos retiran cuerpos con **fosfatidilserina** sin inflamación. **Defecto de Fas → ALPS**.
+
+H1: 5. SISTEMAS: NEUROENDOCRINO Y MICROBIOTA
+P: **En sencillo:** citocinas al cerebro, cortisol de vuelta.
+H2: 5.1 Eje HPA IMP
+B: **IL-1, IL-6, TNF** → cerebro (**PGE₂: fiebre**) → **hipotálamo (CRH, AVP)** → **hipófisis (ACTH)** → **suprarrenal (cortisol)** → ↓ inflamación. Simpático y vago.
+H2: 5.2 Glucocorticoides
+B: Cortisol → **GR** intracelular → **↓ NF-κB y AP-1**, ↑ genes antiinflamatorios → ↓ citocinas, quimiocinas, prostaglandinas, leucotrienos. Fármacos: **prednisona, dexametasona, metilprednisolona**.
+H2: 5.3 Microbiota
+B: **IgA** + **pTreg** en la mucosa. Intestino → cerebro: **metabolitos (AGCC, indoles)**, **nervio vago**, **citocinas y hormonas** (microglía).
+
+H1: 6. EDAD
+P: **En sencillo:** peor frente a lo nuevo y más inflamación de fondo.
+H2: 6.1 Inmunosenescencia e inflammaging IMP
+B: ↓ respuesta a antígenos nuevos, ↓ respuesta vacunal · **inflammaging**: inflamación de bajo grado (**DAMP**, **SASP**, **NF-κB**). Más inflamación ≠ mejor defensa.
+H2: 6.2 Timo
+B: **Involución tímica** (grasa) → ↓ T vírgenes, ↓ **diversidad del TCR**; la proliferación homeostática mantiene el número, no la diversidad.
+H2: 6.3 Poblaciones
+B: Neutrófilos: ↓ quimiotaxis y fagocitosis · B: **↓ AID** (↓ hipermutación y cambio de isotipo) · mucosas: ↓ IgA frente a lo nuevo; la tolerancia oral persiste.
+
+H1: 7. CIERRE
+B: **Tolerancia activa** (selección, anergia, Treg) · **control coordinado** (Treg, apoptosis) · **contexto sistémico** (hormonas, nervios, microbiota, edad).

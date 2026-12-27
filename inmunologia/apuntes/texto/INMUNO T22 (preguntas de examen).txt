@@ -1,0 +1,698 @@
+TEMA 22 : PREGUNTAS DE EXAMEN RESUELTAS
+2.º CURSO / PRIMER CUATRIMESTRE
+
+JAVIER FALERO ÁLVAREZ
+
+GRADO EN BIOQUÍMICA · INMUNOLOGÍA
+
+
+
+
+Fuentes: PREGUNTAS POR TEMAS 1 y 2 (PT1, PT2) y exámenes E19 y F21. Del tema ha caído la pregunta de las vías de
+
+la apoptosis; el resto son las preguntas de desarrollo más probables, y en las notas de PT2 se indica que el tema
+
+también puede caer en el tipo test. Respuestas de unas 300-350 palabras sacadas de los apuntes del Tema 22. El
+
+tercer test (3 de diciembre) tiene 30 preguntas tipo test (5 puntos), emparejamiento (2 puntos) y 3 preguntas de
+
+desarrollo por profesor, de las que se eligen 2 (1,5 puntos cada una).
+
+
+Índice
+
+1     Preguntas de desarrollo que han caído....................................................................... 2
+2     Preguntas de desarrollo probables.............................................................................4
+3     Preguntas de emparejamiento....................................................................................9
+4     Preguntas tipo test de práctica.................................................................................. 13
+      Soluciones de los ejercicios de emparejamiento......................................................16
+
+
+
+
+1
+1. PREGUNTAS DE DESARROLLO QUE HAN CAÍDO
+
+1.1 Vías de la apoptosis
+
+📝 Ha caído en: PT1, PT2.
+En los apuntes: Tema 22, apartados 4.1 a 4.3. La versión centrada en la citotoxicidad del CTL (perforina y granzimas)
+
+está en las preguntas del Tema 15.
+
+
+La apoptosis es una muerte celular programada y ordenada que, en el sistema
+
+inmunitario, cumple dos funciones: eliminar los clones autorreactivos (tolerancia) y
+
+reducir el número de linfocitos efectores cuando termina la respuesta (homeostasis).
+
+Existen dos vías que convergen en las caspasas ejecutoras.
+
+La vía intrínseca o mitocondrial se activa durante la selección de los linfocitos y cuando
+
+la célula pierde sus señales de supervivencia, por ejemplo al desaparecer el antígeno y
+
+los factores de crecimiento al final de una respuesta. La proteína BIM activa a BAX y BAK,
+
+que forman poros en la membrana externa de la mitocondria. Por ellos sale el citocromo c
+
+al citosol, donde se une a Apaf-1 y forma el apoptosoma. Este complejo activa la
+
+procaspasa-9, y la caspasa-9 activa a su vez a la caspasa-3, que ejecuta la apoptosis.
+
+La vía extrínseca empieza en un receptor de superficie y no en la mitocondria. El FasL,
+
+expresado por los linfocitos T activados y los CTL, se une al receptor Fas (CD95) de la célula
+
+diana y lo agrupa. El dominio de muerte de Fas recluta el adaptador FADD, que a su vez
+
+une los dominios DED de la procaspasa-8/10. Este complejo se llama DISC, y la proximidad
+
+de las procaspasas permite su activación. La caspasa-8 activa las caspasas efectoras 3 y 7.
+
+Esta vía contribuye sobre todo a eliminar los linfocitos T activados al final de la respuesta.
+
+Las dos vías están conectadas: la caspasa-8 genera tBID, que favorece BAX/BAK y amplifica
+
+la señal a través de la mitocondria.
+
+
+
+
+2
+Las caspasas ejecutoras degradan las proteínas celulares y activan nucleasas que
+
+fragmentan el ADN. La célula expone fosfatidilserina en su superficie, una señal de
+
+«cómeme», y los fagocitos la retiran por eferocitosis sin provocar inflamación secundaria.
+
+La importancia de esta vía se ve cuando falla: los defectos de Fas causan el síndrome
+
+linfoproliferativo autoinmune (ALPS), en el que los linfocitos activados no mueren, se
+
+acumulan y aparece autoinmunidad.
+
+Esquema para dibujar en el examen (para copiarlo a mano junto a la respuesta):
+
+
+
+
+3
+2. PREGUNTAS DE DESARROLLO PROBABLES
+
+2.1 Linfocitos T reguladores: origen, identidad y mecanismos de
+
+supresión
+
+En los apuntes: Tema 22, apartados 3.1 a 3.4.
+
+
+Los linfocitos T reguladores (Treg) son linfocitos CD4⁺CD25⁺FOXP3⁺ que frenan la
+
+respuesta inmunitaria sin apagar la vigilancia y mantienen la tolerancia frente a lo propio,
+
+los alimentos y la microbiota. Se definen por tres moléculas: el FOXP3, factor de
+
+transcripción esencial para su programa regulador; el CD25, cadena α del receptor de la IL-
+
+2, que les permite captarla (la señal por STAT5 sostiene su supervivencia); y el CTLA-4.
+
+Tienen dos orígenes. Las tTreg se generan en el timo cuando un timocito reconoce lo
+
+propio con cierta intensidad, y se encargan de la tolerancia a los antígenos propios. Las
+
+pTreg se generan en la periferia, sobre todo en el intestino: las DC CD103⁺ llevan los
+
+antígenos de la comida y la microbiota al ganglio mesentérico, donde el TGF-β y el ácido
+
+retinoico convierten al T CD4 virgen en Treg, que vuelve a la mucosa gracias a α4β7 y
+
+CCR9.
+
+Suprimen mediante cinco mecanismos. Primero, citocinas inmunosupresoras: el TGF-β
+
+inhibe macrófagos M1, neutrófilos y endotelio, y la IL-10 reduce la IL-12, el TNF-α, la
+
+coestimulación y el MHC-II de las DC. Segundo, citólisis de los efectores con granzimas y
+
+perforina. Tercero, disrupción metabólica: consumen la IL-2 que necesitan los efectores
+
+para proliferar y, con CD39/CD73, producen adenosina, que bloquea a los efectores por el
+
+receptor A2A. Cuarto, el CTLA-4 retira CD80/CD86 de las APC y les induce IDO, que
+
+consume triptófano y deja a la DC tolerogénica. Quinto, LAG-3 se une al MHC-II e impide la
+
+maduración de la DC.
+
+
+
+
+4
+Su importancia se demuestra en el síndrome IPEX, un defecto de FOXP3 ligado al X que
+
+provoca una autoinmunidad multiorgánica precoz con enteropatía, eczema y
+
+endocrinopatía; se trata con trasplante hematopoyético. Existen otras poblaciones
+
+reguladoras, como las Tr1 (FOXP3⁻, productoras de IL-10), las Th3 (TGF-β) o los Tfr del
+
+centro germinal, pero la regla es que la función reguladora se demuestra por su actividad
+
+supresora, no solo por los marcadores.
+
+Esquema para dibujar en el examen (para copiarlo a mano junto a la respuesta):
+
+
+
+
+2.2 Tolerancia central y periférica
+
+En los apuntes: Tema 22, apartados 2.1, 2.2 y 3.1.
+
+
+La tolerancia es la falta de respuesta frente a lo propio y lo inocuo. Es un proceso activo
+
+que elimina, inactiva o controla a los linfocitos potencialmente autorreactivos, y ocurre a
+
+dos niveles.
+
+
+
+
+5
+La tolerancia central tiene lugar en los órganos linfoides primarios. En el timo, los
+
+timocitos se prueban frente a los péptidos propios presentados en el MHC. En la corteza,
+
+los que reconocen el péptido–MHC propio con una intensidad adecuada sobreviven y
+
+maduran a CD4 o CD8 (selección positiva); los que no reciben señal suficiente mueren por
+
+negligencia. En la médula, los que reconocen lo propio con mucha intensidad mueren
+
+por apoptosis (selección negativa). Para que esta selección incluya proteínas de otros
+
+órganos, el factor AIRE hace que las células epiteliales medulares expresen antígenos de
+
+distintos tejidos. Además, algunos timocitos que reconocen lo propio no mueren, sino que
+
+se diferencian a Treg tímicas. En los linfocitos B, la tolerancia central ocurre en la médula
+
+ósea: el B inmaduro que reconoce lo propio puede hacer edición del receptor (nuevos
+
+reordenamientos V–J de la cadena ligera que cambian su especificidad), o sufrir deleción o
+
+anergia.
+
+La tolerancia periférica controla los clones autorreactivos que escapan de la selección
+
+central, con tres mecanismos distintos. En la anergia, el linfocito reconoce el antígeno sin
+
+la coestimulación adecuada (sin B7–CD28) y queda vivo pero hiporreactivo. En la
+
+supresión, las Treg frenan su respuesta con citocinas (IL-10, TGF-β), consumo de IL-2 y
+
+CTLA-4. En la deleción, el linfocito se elimina por apoptosis, por ejemplo por la vía Fas–
+
+FasL.
+
+En el intestino hay además una tolerancia periférica especial, la tolerancia oral: las pTreg
+
+generadas con TGF-β y ácido retinoico frenan las respuestas a los alimentos y a la
+
+microbiota. Cuando estos mecanismos fallan aparece la autoinmunidad, como en el
+
+síndrome IPEX (sin Treg funcionales) o en el ALPS (sin deleción por Fas).
+
+
+
+
+6
+Esquema para dibujar en el examen (para copiarlo a mano junto a la respuesta):
+
+
+
+
+2.3 Regulación por sistemas: eje neuroendocrino e inmunosenescencia
+
+En los apuntes: Tema 22, apartados 5.1, 5.2, 6.1 y 6.2.
+
+
+El sistema inmunitario no actúa aislado: el sistema neuroendocrino, la microbiota y la edad
+
+modulan su función. La comunicación entre inmunidad y cerebro es bidireccional.
+
+Durante una inflamación, la IL-1, la IL-6 y el TNF informan al cerebro: la PGE₂ produce
+
+fiebre y otras señales provocan cambios de conducta. El cerebro responde por el eje
+
+hipotálamo–hipófisis–suprarrenal (HPA): el hipotálamo libera CRH y AVP, la hipófisis
+
+libera ACTH y la corteza suprarrenal produce cortisol. El cortisol entra en las células y se
+
+une a su receptor intracelular (GR), que en el núcleo inhibe NF-κB y AP-1 e induce genes
+
+antiinflamatorios. Así bajan las citocinas, las quimiocinas, las prostaglandinas y los
+
+leucotrienos, y se reducen la activación de las APC y los linfocitos y el reclutamiento de
+
+leucocitos. Es un freno de la inflamación que regula también el propio eje, y es la base del
+
+uso de glucocorticoides como la prednisona o la dexametasona. El simpático y el vago
+
+modulan además la inmunidad.
+
+
+
+
+7
+Con la edad aparece la inmunosenescencia, una remodelación de la inmunidad innata y
+
+adaptativa que reduce la respuesta frente a antígenos nuevos. La causa principal en los
+
+linfocitos T es la involución tímica: el timo se sustituye por grasa y genera menos T
+
+vírgenes. La proliferación homeostática mantiene el número de T, pero no genera nuevos
+
+TCR, de modo que se pierde diversidad y se expanden algunos clones de memoria. En los
+
+B disminuye la AID, lo que empeora la hipermutación y el cambio de isotipo, y en la innata
+
+los neutrófilos migran y fagocitan peor.
+
+A la vez aparece el inflammaging, una inflamación crónica de bajo grado alimentada por
+
+los DAMP, las células senescentes que secretan SASP y la activación de NF-κB. El resultado
+
+es más susceptibilidad a infecciones y peor respuesta a las vacunas. Más inflamación no
+
+significa mejor defensa, y la edad no lo determina todo: la genética, la nutrición y las
+
+infecciones previas también influyen.
+
+Esquema para dibujar en el examen (para copiarlo a mano junto a la respuesta):
+
+
+
+
+8
+3. PREGUNTAS DE EMPAREJAMIENTO (FORMATO DEL
+
+TERCER TEST)
+
+Ejercicios con el nivel de un examen de 2 puntos: descripciones indirectas en vez de nombres, opciones que sobran y
+
+opciones que se repiten. Las soluciones están al final del documento.
+
+
+
+3.1 Mecanismo de tolerancia
+
+Cada opción puede usarse una vez, varias veces o ninguna.
+
+
+Opciones: a) Selección positiva · b) Selección negativa · c) Muerte por negligencia · d) Edición del
+
+receptor · e) Anergia · f) Supresión · g) Deleción periférica.
+
+
+ Enunciado                                                  Opción (escribe la letra)
+
+ 1. El timocito reconoce con fuerza un antígeno
+
+ propio expresado gracias a AIRE
+
+ 2. El timocito cortical reconoce el MHC propio
+
+ con intensidad adecuada
+
+ 3. El timocito no recibe ninguna señal de su TCR
+
+ 4. El B inmaduro hace un nuevo
+
+ reordenamiento V–J de la cadena ligera
+
+
+
+
+9
+ Enunciado                                                 Opción (escribe la letra)
+
+ 5. Un T maduro reconoce su antígeno en una
+
+ DC sin B7
+
+ 6. Una Treg le roba la IL-2 a un T efector
+
+ 7. Un T activado muere por FasL
+
+ 8. Una pTreg intestinal frena la respuesta a una
+
+ proteína de la leche
+
+ 9. El linfocito sigue vivo pero responde poco a
+
+ su antígeno
+
+ 10. Su fallo por defecto de Fas causa ALPS
+
+
+
+
+3.2 Población reguladora y rasgo
+
+10 elementos y 12 opciones: sobran 2. Cada opción se usa una sola vez.
+
+
+ Columna A                                                 Columna B
+
+ 1. CD4⁺ FOXP3⁻ productora de mucha IL-10, con             a) Tfr
+
+ LAG-3 y CD49b
+
+ 2. Denominación histórica ligada a la tolerancia          b) Th3
+
+ oral y al TGF-β
+
+ 3. Seleccionada en el timo, tolerancia a lo               c) Th17
+
+ propio
+
+ 4. Generada con TGF-β y ácido retinoico en el             d) iNKT
+
+ ganglio mesentérico
+
+ 5. FOXP3, CXCR5 y Bcl-6; regula el centro                 e) CD8⁺ regulador
+
+ germinal
+
+
+
+
+10
+ Columna A                                                  Columna B
+
+ 6. CD40L e IL-21; ayuda al B                               f) Macrófago (eferocitosis)
+
+ 7. TCR invariante que ve lípidos en CD1d                   g) Tfh
+
+ 8. NKT con repertorio de TCR más diverso                   h) Plasmática de vida larga
+
+ 9. CD8⁺ restringido por Qa-1 en el ratón                   i) NKT tipo II
+
+ 10. Retira cuerpos apoptóticos sin inflamación             j) Tr1
+
+                                                            k) pTreg
+
+                                                            l) tTreg
+
+
+
+
+3.3 Molécula y vía de apoptosis
+
+Cada opción puede usarse una vez, varias veces o ninguna.
+
+
+Opciones: a) Vía intrínseca (mitocondrial) · b) Vía extrínseca (Fas) · c) Común a ambas (ejecución) · d)
+
+Retirada de restos.
+
+
+ Enunciado                                                  Opción (escribe la letra)
+
+ 1. BIM
+
+ 2. BAX y BAK
+
+ 3. Apaf-1 y citocromo c
+
+ 4. FADD
+
+ 5. Procaspasa-8 en el DISC
+
+ 6. Caspasa-9
+
+ 7. Caspasas 3 y 7
+
+ 8. Fosfatidilserina expuesta
+
+
+
+
+11
+ Enunciado                                                 Opción (escribe la letra)
+
+ 9. Se activa por pérdida de señales de
+
+ supervivencia
+
+ 10. Elimina sobre todo T activados al final de la
+
+ respuesta
+
+
+
+
+3.4 ¿Qué pasaría si…?
+
+10 elementos y 12 opciones: sobran 2. Cada opción se usa una sola vez.
+
+
+ Columna A                                                 Columna B
+
+ 1. Mutación de FOXP3 en un niño                           a) Captan mal la IL-2 y suprimen peor
+
+ 2. Mutación de Fas                                        b) ALPS: linfoproliferación y autoinmunidad
+
+ 3. Falta AIRE en el timo                                  c) SASP e inflammaging
+
+ 4. Las Treg no expresan CD25                              d) Anticuerpos nuevos de menor afinidad
+
+ 5. Se administra dexametasona                             e) El GR inhibe NF-κB: menos citocinas
+
+ 6. Una infección produce IL-1, IL-6 y TNF                 f) Más IgE frente a la microbiota
+
+ 7. Involución tímica avanzada                             g) Más diversidad de TCR
+
+ 8. Disminuye la AID con la edad                           h) Menos T vírgenes y menos diversidad de TCR
+
+ 9. Se acumulan células senescentes                        i) Escapan T contra antígenos de otros tejidos
+
+ 10. La DC pierde CD80/CD86 por CTLA-4 de una              j) Menos coestimulación: anergia del T
+
+ Treg
+
+                                                           k) Fiebre por PGE₂ y activación del eje HPA
+
+                                                           l) IPEX: enteropatía, eczema y endocrinopatía
+
+
+
+
+12
+3.5 Señal o mediador sistémico
+
+Cada opción puede usarse una vez, varias veces o ninguna.
+
+
+Opciones: a) CRH/AVP · b) ACTH · c) Cortisol · d) Citocinas inflamatorias · e) Metabolitos de la
+
+microbiota.
+
+
+ Enunciado                                                  Opción (escribe la letra)
+
+ 1. Liberada por el hipotálamo
+
+ 2. Liberada por la hipófisis
+
+ 3. Producido por la corteza suprarrenal
+
+ 4. IL-1, IL-6 y TNF que informan al cerebro
+
+ 5. Se une al GR intracelular
+
+ 6. AGCC e indoles
+
+ 7. Regula el propio eje HPA (retroalimentación)
+
+ 8. Pueden modular la microglía desde el
+
+ intestino
+
+
+
+
+4. PREGUNTAS TIPO TEST DE PRÁCTICA
+
+Preguntas de práctica basadas en los apuntes del Tema 22, del estilo "¿qué pasaría si…?". Respuesta y explicación
+
+debajo de cada una.
+
+
+1. ¿Qué hace AIRE? a) Activa la apoptosis. b) Hace que las mTEC expresen antígenos de
+
+otros tejidos. c) Genera pTreg. d) Activa la AID. e) Bloquea Fas.
+
+     ● Respuesta: b. (apuntes 2.1).
+
+
+
+
+13
+2. La muerte por negligencia en el timo ocurre cuando: a) Se reconoce lo propio con
+
+fuerza. b) No hay señal de supervivencia suficiente. c) Falta FOXP3. d) Falta AIRE. e) Hay
+
+coestimulación excesiva.
+
+     ● Respuesta: b. Es distinta de la selección negativa (apuntes 2.1).
+
+3. La edición del receptor: a) Ocurre en el T maduro. b) Cambia la cadena ligera del BCR
+
+inmaduro. c) Cambia el isotipo. d) Es hipermutación. e) Ocurre en el ganglio.
+
+     ● Respuesta: b. (apuntes 2.1).
+
+4. ¿Qué define la anergia? a) Muerte celular. b) Linfocito vivo pero hiporreactivo. c)
+
+Supresión por Treg. d) Agotamiento crónico. e) Selección negativa.
+
+     ● Respuesta: b. (apuntes 2.2).
+
+5. ¿Qué es el CD25? a) Factor de transcripción de las Treg. b) Cadena α del receptor de la
+
+IL-2. c) Receptor de IL-10. d) Ligando de CTLA-4. e) Marcador de NK.
+
+     ● Respuesta: b. (apuntes 3.1).
+
+6. Las pTreg intestinales se generan con: a) IL-12 e IFN-γ. b) TGF-β y ácido retinoico. c) IL-
+
+4 e IL-13. d) IL-6 e IL-23. e) IL-21.
+
+     ● Respuesta: b. (apuntes 3.1).
+
+7. Las Tr1 se caracterizan por: a) FOXP3⁺ y TGF-β. b) FOXP3⁻ y mucha IL-10. c) CXCR5 y Bcl-
+
+6. d) TCR invariante. e) Qa-1.
+
+     ● Respuesta: b. (apuntes 3.2).
+
+8. ¿Cuál NO es un mecanismo de supresión de las Treg? a) IL-10 y TGF-β. b) Granzimas y
+
+perforina. c) Consumo de IL-2. d) CTLA-4 e IDO. e) Producción de IL-12.
+
+     ● Respuesta: e. La IL-10 de las Treg reduce la IL-12 (apuntes 3.3).
+
+9. CD39 y CD73 de las Treg producen: a) IDO. b) Adenosina. c) Óxido nítrico. d) Histamina.
+
+e) IL-2.
+
+
+
+
+14
+     ● Respuesta: b. Actúa por el receptor A2A (apuntes 3.3).
+
+10. El síndrome IPEX se debe a: a) Defecto de Fas. b) Defecto de FOXP3 ligado al X. c)
+
+Defecto de AIRE. d) Defecto de AID. e) Defecto de CD1d.
+
+     ● Respuesta: b. (apuntes 3.4).
+
+11. Los Tfr expresan: a) FOXP3, CXCR5 y Bcl-6. b) T-bet e IFN-γ. c) TCR invariante. d) CD8 y
+
+Qa-1. e) IL-17.
+
+     ● Respuesta: a. (apuntes 3.5).
+
+12. Las iNKT reconocen: a) Péptidos en MHC-II. b) Lípidos presentados por CD1d. c)
+
+Polisacáridos libres. d) MHC-I propio. e) IgE.
+
+     ● Respuesta: b. (apuntes 3.6).
+
+13. ¿Qué relación hay entre NKT e iNKT? a) Son sinónimos. b) Las iNKT son las NKT tipo I;
+
+las tipo II tienen un TCR más diverso. c) Las iNKT son NK. d) Las NKT tipo II son invariantes.
+
+e) Ninguna.
+
+     ● Respuesta: b. (apuntes 3.6).
+
+14. En la vía intrínseca de la apoptosis, el apoptosoma lo forman: a) Fas y FADD. b)
+
+Citocromo c y Apaf-1. c) BAX y BAK. d) Caspasa-8 y tBID. e) Perforina y granzimas.
+
+     ● Respuesta: b. Activa la caspasa-9 (apuntes 4.1).
+
+15. ¿Qué adaptador conecta Fas con la procaspasa-8? a) Apaf-1. b) FADD. c) BIM. d)
+
+MyD88. e) TRAF6.
+
+     ● Respuesta: b. (apuntes 4.2).
+
+16. Un defecto de Fas puede causar: a) IPEX. b) ALPS. c) HPN. d) Inmunodeficiencia
+
+combinada. e) Sepsis.
+
+     ● Respuesta: b. (apuntes 4.3).
+
+
+
+
+15
+17. ¿Qué hormona libera la hipófisis en el eje HPA? a) CRH. b) ACTH. c) Cortisol. d) AVP.
+
+e) Adrenalina.
+
+     ● Respuesta: b. (apuntes 5.1).
+
+18. El cortisol actúa: a) En un receptor de membrana con ITAM. b) En un receptor
+
+intracelular (GR) que modula NF-κB y AP-1. c) Activando el complemento. d) Activando la
+
+AID. e) Bloqueando Fas.
+
+     ● Respuesta: b. (apuntes 5.2).
+
+19. ¿Qué es el inflammaging? a) Una inflamación aguda intensa. b) Una inflamación
+
+crónica de bajo grado asociada a la edad. c) Un tipo de alergia. d) La involución tímica. e) La
+
+tolerancia oral.
+
+     ● Respuesta: b. (apuntes 6.1).
+
+20. Con la involución tímica: a) Aumenta la diversidad del TCR. b) Se generan menos T
+
+vírgenes, aunque la proliferación homeostática mantiene el número. c) Desaparecen todos
+
+los T. d) Aumentan las tTreg. e) Aumenta la AID.
+
+     ● Respuesta: b. (apuntes 6.2).
+
+
+
+SOLUCIONES DE LOS EJERCICIOS DE EMPAREJAMIENTO
+
+3.1 Mecanismo de tolerancia: 1-b · 2-a · 3-c · 4-d · 5-e · 6-f · 7-g · 8-f · 9-e · 10-g.
+
+3.2 Población reguladora y rasgo: 1-j · 2-b · 3-l · 4-k · 5-a · 6-g · 7-d · 8-i · 9-e · 10-f. Sobran:
+
+c, h.
+
+3.3 Molécula y vía de apoptosis: 1-a · 2-a · 3-a · 4-b · 5-b · 6-a · 7-c · 8-d · 9-a · 10-b.
+
+3.4 ¿Qué pasaría si…?: 1-l · 2-b · 3-i · 4-a · 5-e · 6-k · 7-h · 8-d · 9-c · 10-j. Sobran: f, g.
+
+3.5 Señal o mediador sistémico: 1-a · 2-b · 3-c · 4-d · 5-c · 6-e · 7-c · 8-e.
+
+
+
+
+16
+

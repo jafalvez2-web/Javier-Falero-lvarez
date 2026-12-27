@@ -1,0 +1,234 @@
+TEMA 22 : REGULACIÓN POR CÉLULAS Y
+SISTEMAS (RESUMEN)
+2.º CURSO / PRIMER CUATRIMESTRE
+
+JAVIER FALERO ÁLVAREZ
+
+GRADO EN BIOQUÍMICA · INMUNOLOGÍA
+
+
+
+
+Lo que hay que saberse tal cual. Los dibujos grandes están en los apuntes completos; aquí van los dos que resumen
+
+el tema.
+
+
+Índice
+
+1     De las moléculas a las células......................................................................................2
+2     Tolerancia..................................................................................................................... 2
+3     Células reguladoras.....................................................................................................3
+4     Apoptosis..................................................................................................................... 5
+5     Sistemas....................................................................................................................... 5
+6     Edad............................................................................................................................. 6
+7     Cierre............................................................................................................................ 6
+
+
+
+
+1
+1. DE LAS MOLÉCULAS A LAS CÉLULAS
+
+En sencillo: quién usa los frenos y cómo el cuerpo ajusta la respuesta.
+
+
+1.1 Cinco niveles
+
+    ● Tolerancia y Treg · apoptosis · neuroendocrina · edad · microbiota. Objetivos:
+
+       tolerancia, homeostasis, adaptación al contexto.
+
+
+
+2. TOLERANCIA
+
+En sencillo: se elimina, se duerme o se frena al autorreactivo.
+
+
+2.1 Central IMP
+
+    ● Timo: selección positiva (corteza, afinidad adecuada) · muerte por negligencia ·
+
+       selección negativa (reconocimiento intenso → apoptosis) · AIRE en mTEC
+
+       (antígenos de otros tejidos) · tTreg.
+
+    ● B en médula ósea: edición del receptor, deleción, anergia, ignorancia.
+
+
+2.2 Periférica IMP
+
+    ● Anergia (sin coestimulación: vivo pero hiporreactivo) · supresión (Treg) · deleción
+
+       (apoptosis).
+
+
+
+
+2
+                                   Tolerancia central y periférica.
+
+
+
+
+3. CÉLULAS REGULADORAS
+
+En sencillo: Treg y compañía.
+
+
+3.1 Treg FOXP3⁺ IMP
+
+    ● FOXP3 (programa) · CD25 (capta IL-2; STAT5) · CTLA-4. tTreg (timo, lo propio) ·
+
+       pTreg (intestino: DC CD103⁺ → ganglio mesentérico, TGF-β + ácido retinoico;
+
+       vuelven con α4β7 y CCR9).
+
+
+3.2 Otras
+
+    ● Tr1: CD4⁺ FOXP3⁻, IL-10, LAG-3, CD49b · Th3: histórica, tolerancia oral, TGF-β · CD8⁺
+
+       reguladores: sin marcador universal (Qa-1 en ratón = HLA-E). La función se
+
+       demuestra por la supresión.
+
+
+
+
+3
+3.3 Mecanismos de supresión IMP
+
+    ● 1 citocinas (TGF-β, IL-10, IL-35) · 2 citólisis (granzimas, perforina) · 3 disrupción
+
+       metabólica (consumo de IL-2; CD39/CD73 → adenosina, A2A) · 4 CTLA-4 (↓ B7,
+
+       IDO: DC tolerogénica) · 5 LAG-3 (↓ maduración de la DC).
+
+
+
+
+                            Los cinco mecanismos de supresión de las Treg.
+
+
+
+3.4 IPEX
+
+    ● Defecto de FOXP3, ligado al X → autoinmunidad precoz: enteropatía, eczema,
+
+       endocrinopatía. Tratamiento: trasplante hematopoyético.
+
+
+3.5 Tfh y Tfr
+
+    ● Tfh: CD40L e IL-21 ayudan al B · Tfr: FOXP3, CXCR5, Bcl-6, frenan con CTLA-4 · CD8⁺
+
+       Qa-1 (ratón).
+
+
+3.6 iNKT
+
+    ● TCR invariante + CD1d con lípidos · fenotipo híbrido (NKG2D, CD161) · respuesta
+
+       rápida (IFN-γ o IL-4). DC (CD40L → IL-12), NK, B. iNKT = NKT tipo I; tipo II = TCR
+
+       diverso.
+
+
+4
+4. APOPTOSIS
+
+En sencillo: la mitocondria o Fas, y luego limpieza.
+
+
+4.1 Vía intrínseca IMP
+
+    ● Intrínseca: pérdida de supervivencia → BIM → BAX/BAK → citocromo c + Apaf-1
+
+       (apoptosoma) → caspasa-9.
+
+
+4.2 Vía extrínseca IMP
+
+    ● Extrínseca: FasL–Fas (CD95) → FADD → procaspasa-8 (DISC) → caspasas 3/7;
+
+       elimina T activados. tBID conecta ambas.
+
+
+4.3 Eferocitosis y clínica
+
+    ● Fagocitos retiran cuerpos con fosfatidilserina sin inflamación. Defecto de Fas →
+
+       ALPS.
+
+
+
+5. SISTEMAS: NEUROENDOCRINO Y MICROBIOTA
+
+En sencillo: citocinas al cerebro, cortisol de vuelta.
+
+
+5.1 Eje HPA IMP
+
+    ● IL-1, IL-6, TNF → cerebro (PGE₂: fiebre) → hipotálamo (CRH, AVP) → hipófisis
+
+       (ACTH) → suprarrenal (cortisol) → ↓ inflamación. Simpático y vago.
+
+
+5.2 Glucocorticoides
+
+    ● Cortisol → GR intracelular → ↓ NF-κB y AP-1, ↑ genes antiinflamatorios → ↓
+
+       citocinas, quimiocinas, prostaglandinas, leucotrienos. Fármacos: prednisona,
+
+       dexametasona, metilprednisolona.
+
+
+
+5
+5.3 Microbiota
+
+    ● IgA + pTreg en la mucosa. Intestino → cerebro: metabolitos (AGCC, indoles),
+
+       nervio vago, citocinas y hormonas (microglía).
+
+
+
+6. EDAD
+
+En sencillo: peor frente a lo nuevo y más inflamación de fondo.
+
+
+6.1 Inmunosenescencia e inflammaging IMP
+
+    ● ↓ respuesta a antígenos nuevos, ↓ respuesta vacunal · inflammaging: inflamación
+
+       de bajo grado (DAMP, SASP, NF-κB). Más inflamación ≠ mejor defensa.
+
+
+6.2 Timo
+
+    ● Involución tímica (grasa) → ↓ T vírgenes, ↓ diversidad del TCR; la proliferación
+
+       homeostática mantiene el número, no la diversidad.
+
+
+6.3 Poblaciones
+
+    ● Neutrófilos: ↓ quimiotaxis y fagocitosis · B: ↓ AID (↓ hipermutación y cambio de
+
+       isotipo) · mucosas: ↓ IgA frente a lo nuevo; la tolerancia oral persiste.
+
+
+
+7. CIERRE
+    ● Tolerancia activa (selección, anergia, Treg) · control coordinado (Treg, apoptosis) ·
+
+       contexto sistémico (hormonas, nervios, microbiota, edad).
+
+
+
+
+6
+
