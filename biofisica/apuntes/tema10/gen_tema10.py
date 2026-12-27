@@ -10,7 +10,10 @@ def fig(svg, ancho=None):
     return f'<figure{st}>{svg}</figure>'
 
 def diap(n, ancho=120):
-    return f'<figure><img src="img/diap{n:02d}.png" style="max-width:{ancho}mm"></figure>'
+    # con dibujo 3D no se repite la diapositiva
+    if n == 13:
+        return f'<figure>{F.fig_morfologias()}</figure>'
+    return ''
 
 def caja(tit, html, clase='caja'):
     return f'<div class="{clase}"><div class="tit">{tit}</div>{html}</div>'
@@ -34,6 +37,15 @@ A('''<p>Hasta ahora, con la ecuación de Goldman, sabíamos calcular <b>cuánto 
 <p>Eso es lo que estudia este tema, y la idea es muy bonita: la membrana se comporta exactamente igual que un circuito eléctrico con una <b>resistencia</b> y un <b>condensador</b>. Con solo tres elementos pasivos (la resistencia de membrana R<sub>m</sub>, la capacidad de membrana C<sub>m</sub> y la resistencia axial del interior r<sub>a</sub>) salen dos números que lo explican todo: la <b>constante de tiempo τ</b> (cómo de rápido cambia el voltaje) y la <b>constante de longitud λ</b> (hasta dónde llega el cambio).</p>
 <p>Se llaman propiedades <b>pasivas</b> porque no hay nada que se abra o se cierre con el voltaje: los canales que hay están siempre igual. Lo activo (canales que se abren al despolarizar) es el potencial de acción, el tema 11.</p>''')
 A(caja('Para qué sirve todo esto', '''<p>Las propiedades pasivas son la clave de la <b>integración neuronal</b>: la geometría de la membrana determina, para una misma corriente que entra, cómo de grande es la despolarización de la neurona y, por tanto, si llega o no a disparar un potencial de acción. Dicho de otra forma: τ y λ deciden si los potenciales postsinápticos <b>se suman</b> o se pierden.</p>'''))
+
+A('<h3>Antes de empezar: electricidad desde cero</h3>')
+A('''<p>Todo este tema se entiende con cuatro palabras de electricidad: <b>voltaje</b>, <b>corriente</b>, <b>resistencia</b> y <b>condensador</b>. No hace falta saber física; basta con la idea del agua.</p>''')
+A(f'''<p><b>Voltaje (V).</b> Es el «empuje» que tienen las cargas para moverse, igual que la diferencia de altura entre dos depósitos de agua empuja al agua a pasar del alto al bajo. En la célula el voltaje es la diferencia de potencial entre el interior y el exterior, el <b>potencial de membrana V<sub>m</sub></b>, y se mide en milivoltios (mV): −70 mV quiere decir que el interior está 70 mV por debajo del exterior.</p>
+<p><b>Corriente (I).</b> Es la cantidad de carga que pasa por segundo, como los litros de agua que cruzan la tubería cada segundo. En la membrana, la carga la llevan los <b>iones</b> (Na⁺, K⁺, Cl⁻, Ca²⁺), no electrones. Se mide en nanoamperios (nA) para una célula entera o en picoamperios (pA) para un solo canal. Por convenio, la corriente de cargas positivas que <b>salen</b> de la célula es positiva (saliente) y la de cargas positivas que <b>entran</b> es negativa (entrante).</p>
+<p><b>Resistencia (R) y conductancia (g).</b> La resistencia es el freno al paso, como un estrechamiento de la tubería. La conductancia es justo lo contrario, la facilidad de paso: g = {FR('1','R')}. En la membrana, el freno lo ponen los canales iónicos: pocos canales abiertos, mucha resistencia; muchos canales abiertos, mucha conductancia.</p>
+<p><b>Ley de Ohm.</b> Une las tres cosas: la corriente es el empuje por la facilidad de paso, I = g · V (o, lo que es lo mismo, I = {FR('V','R')}). Si empujo el doble, pasa el doble; si abro el doble de canales, también pasa el doble.</p>
+<p><b>Condensador (C).</b> Son dos superficies que conducen separadas por un aislante. No deja pasar la corriente a través, pero sí acumula cargas a los dos lados, como un globo que se va llenando y se pone tirante: cuanta más carga acumula, más voltaje. En la membrana el aislante es la bicapa lipídica, y las superficies que conducen son las dos soluciones con iones. Lo importante de un condensador es que <b>no se carga de golpe</b>: necesita tiempo, y eso es lo que hace que el voltaje de la membrana cambie poco a poco y no de forma instantánea.</p>''')
+A(fig(F.fig_analogia()))
 
 # =====================================================================
 A('<h2>2.LA MEMBRANA COMO CIRCUITO RC</h2>')

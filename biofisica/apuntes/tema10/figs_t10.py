@@ -814,3 +814,100 @@ def fig_temporal_vs_espacial():
     b.append(soma(560, 110, 22, nucleo=False))
     b.append(rotulo(490, 190, 'depende de λ (y de la distancia al soma)', 10.5, 'middle', MOR, 700))
     return SVG(650, 200, ''.join(b))
+
+def sub(x, y, t, color='#555', size=9.5, peso=400):
+    return rotulo(x, y, t, size, 'middle', color, peso)
+
+# ------------------------------------------------------------------ morfología neuronal (5 neuronas en 3D)
+def _rama(x, y, ang, L, w, prof, rnd, abre=28, out=None, dens=2, decae=.72):
+    if out is None: out = []
+    a = math.radians(ang)
+    x2, y2 = x + L * math.cos(a), y + L * math.sin(a)
+    cx, cy = (x + x2) / 2 + rnd.uniform(-L, L) * .12, (y + y2) / 2 + rnd.uniform(-L, L) * .12
+    out.append((prof, f'M{f(x)},{f(y)} Q{f(cx)},{f(cy)} {f(x2)},{f(y2)}', w))
+    if prof > 0:
+        for k in range(dens):
+            da = (k - (dens - 1) / 2) * abre * 2 / max(1, dens - 1) + rnd.uniform(-8, 8) if dens > 1 else rnd.uniform(-10, 10)
+            _rama(x2, y2, ang + da, L * rnd.uniform(.62, .82), max(.8, w * decae), prof - 1, rnd, abre, out, dens, decae)
+    return out
+
+def _pintar(ramas, color='dend'):
+    return ''.join(tubo(d, w, color) for p, d, w in sorted(ramas, key=lambda r: -r[2]))
+
+def _axon(x, y, L, w=3.2):
+    return tubo(f'M{f(x)},{f(y)} C{f(x+4)},{f(y+L*.4)} {f(x-6)},{f(y+L*.7)} {f(x)},{f(y+L)}', w, 'mielina') + rotulo(x + 6, y + L - 4, 'axón', 9, 'start', '#7a5a2a', 700)
+
+def fig_morfologias():
+    b = []
+    W = 136
+    # 1 motoneurona
+    rnd = random.Random(3); x, y = 68, 140; r = []
+    for k in range(7):
+        ang = -90 + k * 52 + rnd.uniform(-10, 10)
+        if 60 < (ang % 360) < 120: continue
+        r += _rama(x, y, ang, 24, 5, 3, rnd, 24)
+    b.append(_pintar(r) + _axon(x, y + 12, 95) + soma(x, y, 14))
+    b.append(sub(x, 20, 'Motoneurona', '#333', 10.5, 700) + sub(x, 33, 'médula espinal', '#777', 9))
+    # 2 mitral
+    rnd = random.Random(5); x = W + 68; r = []
+    r += [(5, f'M{x},{170} C{x-6},120 {x+8},90 {x},62', 4.2)]
+    for k in range(9): r += _rama(x, 62, -90 + (k - 4) * 22, 10, 1.8, 2, rnd, 30)
+    for ang in (150, 30, 200, -20): r += _rama(x, 170, ang, 22, 3.6, 2, rnd, 22)
+    b.append(_pintar(r) + _axon(x, 182, 85) + soma(x, 172, 12))
+    b.append(sub(x, 20, 'Célula mitral', '#333', 10.5, 700) + sub(x, 33, 'bulbo olfatorio', '#777', 9))
+    # 3 piramidal
+    rnd = random.Random(8); x = 2 * W + 68; r = []
+    r += [(5, f'M{x},{180} C{x+3},140 {x-4},100 {x},72', 5)]
+    for yy, s_ in ((150, 1), (128, -1), (106, 1), (86, -1)): r += _rama(x, yy, -90 + s_ * 55, 19, 2.4, 2, rnd, 22)
+    for k in range(5): r += _rama(x, 72, -90 + (k - 2) * 28, 14, 2.4, 2, rnd, 24)
+    for ang in (160, 120, 60, 20): r += _rama(x, 186, ang, 26, 3.4, 2, rnd, 24)
+    b.append(_pintar(r) + _axon(x, 196, 70))
+    b.append(f'<path d="M{x-13},{196} L{x},{168} L{x+13},{196} Q{x},{202} {x-13},{196} Z" fill="url(#soma)" stroke="#8a4a3a"/>')
+    b.append(sub(x, 20, 'Célula piramidal', '#333', 10.5, 700) + sub(x, 33, 'corteza cerebral', '#777', 9))
+    # 4 Purkinje
+    rnd = random.Random(11); x = 3 * W + 68; r = []
+    r += [(6, f'M{x},{196} L{x},{170}', 6)]
+    for k in range(3): r += _rama(x, 170, -90 + (k - 1) * 30, 26, 4.4, 5, rnd, 20, dens=2, decae=.66)
+    b.append(_pintar(r) + _axon(x, 206, 60) + soma(x, 200, 11))
+    b.append(sub(x, 20, 'Célula de Purkinje', '#333', 10.5, 700) + sub(x, 33, 'cerebelo', '#777', 9))
+    # 5 ganglionar
+    rnd = random.Random(14); x = 4 * W + 68; r = []
+    for k in range(6): r += _rama(x, 120, -90 + (k - 2.5) * 26, 18, 3, 3, rnd, 24)
+    b.append(_pintar(r) + _axon(x, 130, 140) + soma(x, 124, 11))
+    b.append(sub(x, 20, 'Célula ganglionar', '#333', 10.5, 700) + sub(x, 33, 'retina', '#777', 9))
+    b.append(sub(5 * W / 2, 292, 'Las dendritas pueden medir cientos de micras o más: una sinapsis lejana tiene que recorrer mucha membrana hasta el soma', '#555', 9.5))
+    return SVG(5 * W, 300, ''.join(b))
+
+# ------------------------------------------------------------------ electricidad desde cero: la analogía del agua
+def fig_analogia():
+    b = []
+    # depósito alto y bajo unidos por tubería estrecha
+    def deposito(x, y, w, h, nivel, txt):
+        s = sombra(x + w / 2, y + h + 6, w * .6, 7)
+        s += f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="#f3f8fb" stroke="#7d97aa" stroke-width="1.4"/>'
+        s += f'<rect x="{x+1}" y="{y+h*(1-nivel)}" width="{w-2}" height="{h*nivel-1}" fill="url(#agua)"/>'
+        s += f'<ellipse cx="{x+w/2}" cy="{y+h*(1-nivel)}" rx="{w/2-1}" ry="5" fill="#cfe8f7" stroke="#8cc0e4"/>'
+        s += f'<rect x="{x+4}" y="{y+5}" width="4" height="{h-12}" rx="2" fill="#fff" opacity=".6"/>'
+        return s + sub(x + w / 2, y + h + 22, txt, '#333', 10, 700)
+    b.append(rotulo(205, 22, 'La idea con agua', 12, 'middle', AZ, 700))
+    b.append(deposito(80, 50, 80, 150, .85, 'mucha agua'))
+    b.append(deposito(250, 50, 80, 150, .3, 'poca agua'))
+    b.append(f'<rect x="160" y="182" width="90" height="10" fill="url(#c_vidrio)" stroke="#7d97aa"/>')
+    b.append(f'<rect x="195" y="184" width="22" height="6" fill="#7d97aa"/>')
+    b.append(flecha([(164, 187), (190, 187)], 2.4, AZ) + flecha([(220, 187), (246, 187)], 2.4, AZ))
+    b.append(linea(70, 50 + 150 * .15, 70, 50 + 150 * .7, '#c0392b', 1.2) + flecha([(70, 120), (70, 157)], 1.6, '#c0392b'))
+    b.append(rotulo(60, 100, 'diferencia', 9, 'end', '#c0392b', 700) + rotulo(60, 112, 'de altura', 9, 'end', '#c0392b', 700))
+    b.append(llamada(206, 184, 206, 232, ['estrechamiento', '= freno al paso'], 'middle', '#555', 9.5))
+    # columna de equivalencias
+    filas = [('diferencia de altura', 'VOLTAJE (V, en mV)', 'lo que empuja a las cargas'),
+             ('agua por segundo', 'CORRIENTE (I, en nA o pA)', 'cargas que cruzan por segundo'),
+             ('tubería estrecha', 'RESISTENCIA (R)', 'freno al paso (la conductancia g es lo contrario)'),
+             ('globo que se llena', 'CONDENSADOR (C)', 'almacena carga a los dos lados de la bicapa')]
+    b.append(rotulo(378, 40, 'agua', 10, 'start', '#777', 700) + rotulo(530, 40, 'electricidad (membrana)', 10, 'start', '#777', 700))
+    for i, (a, e, d) in enumerate(filas):
+        y = 70 + i * 52
+        b.append(f'<rect x="372" y="{y-16}" width="330" height="44" rx="6" fill="{["#eaf3fb","#fdf1e4","#eef6ea","#f4eefa"][i]}"/>')
+        b.append(rotulo(378, y, a, 9.5, 'start', '#333', 700) + rotulo(530, y, e, 10, 'start', [AZ, NAR, VER, MOR][i], 700) + rotulo(530, y + 15, d, 8.8, 'start', '#555'))
+        b.append(flecha([(500, y - 3), (524, y - 3)], 1.4, '#999'))
+    b.append(rotulo(378, 290, 'Ley de Ohm: más empuje o menos freno → más corriente (I = g · V)', 10.5, 'start', '#222', 700))
+    return SVG(710, 300, ''.join(b))
