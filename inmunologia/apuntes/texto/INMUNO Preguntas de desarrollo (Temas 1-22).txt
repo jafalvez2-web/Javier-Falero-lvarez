@@ -8,31 +8,30 @@ GRADO EN BIOQUÍMICA · INMUNOLOGÍA
 
 
 
-Solo las preguntas de desarrollo, resueltas con los apuntes. Las repetidas se resuelven en el tema posterior; en el
-
-anterior queda el título con una nota. El Tema 6 no está.
+Las preguntas repetidas se resuelven solo en el tema posterior.
 
 
 Índice
 
 1     Tema 1 · introducción al sistema inmunitario.............................................................2
-2     Tema 2 · células del sistema inmunitario....................................................................5
-3     Tema 3 · tejidos y órganos del sistema inmunitario....................................................9
-4     Tema 4 · inmunidad innata........................................................................................15
-5     Tema 5 · inmunidad innata........................................................................................20
-6     Tema 7 · receptor de antígeno del linfocito T............................................................24
-7     Tema 8 · generación de la diversidad de los linfocitos B y T.....................................29
-8     Temas 9 y 10 · MHC y presentación del antígeno......................................................37
-9     Temas 11 y 12 · el sistema del complemento............................................................43
-10    Tema 13 · citocinas, quimiocinas y sus receptores....................................................51
-11    Temas 14 y 15 · adhesión y linfocitos T efectores.....................................................60
-12    Tema 16 · generación de linfocitos B efectores.........................................................72
-13    Tema 17 · sistema inmune asociado a mucosas.......................................................81
-14    Tema 18 · respuesta innata y respuesta inflamatoria...............................................87
-15    Tema 19 · inmunidad adaptativa, memoria y vacunas..............................................96
-16    Tema 20 · inmunidad frente a las infecciones.........................................................105
-17    Tema 21 · regulación por moléculas........................................................................113
-18    Tema 22 · regulación por células y sistemas...........................................................120
+2     Tema 2 · células del sistema inmunitario....................................................................6
+3     Tema 3 · tejidos y órganos del sistema inmunitario..................................................10
+4     Tema 4 · inmunidad innata........................................................................................17
+5     Tema 5 · inmunidad innata........................................................................................23
+6     Tema 6 · receptor bcr, anticuerpos y antígenos........................................................28
+7     Tema 7 · receptor de antígeno del linfocito T............................................................34
+8     Tema 8 · generación de la diversidad de los linfocitos B y T.....................................40
+9     Temas 9 y 10 · MHC y presentación del antígeno......................................................50
+10    Temas 11 y 12 · el sistema del complemento............................................................56
+11    Tema 13 · citocinas, quimiocinas y sus receptores....................................................65
+12    Temas 14 y 15 · adhesión y linfocitos T efectores.....................................................75
+13    Tema 16 · generación de linfocitos B efectores.........................................................89
+14    Tema 17 · sistema inmune asociado a mucosas.......................................................98
+15    Tema 18 · respuesta innata y respuesta inflamatoria.............................................104
+16    Tema 19 · inmunidad adaptativa, memoria y vacunas............................................113
+17    Tema 20 · inmunidad frente a las infecciones.........................................................121
+18    Tema 21 · regulación por moléculas........................................................................129
+19    Tema 22 · regulación por células y sistemas...........................................................136
 
 
 
@@ -43,7 +42,7 @@ anterior queda el título con una nota. El Tema 6 no está.
 1.1 Propiedades esenciales de la respuesta inmune adaptativa
 
 📝 Ha caído en: PT1, PT2 (2 veces).
-Esta pregunta se repite en el Tema 19 (pregunta 15.1): está resuelta allí, en su versión más completa.
+Esta pregunta se repite en el Tema 19 (pregunta 16.1): está resuelta allí, en su versión más completa.
 
 
 
@@ -111,7 +110,10 @@ CD4 activan a los macrófagos para que maten con más fuerza, y el complemento p
 activarse tanto por el microbio como por un anticuerpo.
 
 
-1.3 La teoría de la selección clonal
+
+
+3
+1.3 La teoría de la selección clonal
 
 📝 Pregunta de práctica.
 En los apuntes: apartados 4 y 8.
@@ -130,11 +132,7 @@ distinto, y es el antígeno el que selecciona al linfocito cuyo receptor encaja,
 
 multiplica formando un clon (el conjunto de copias idénticas de un linfocito).
 
-
-
-
-3
-La teoría tiene tres pasos. Primero, el cuerpo genera al azar millones de linfocitos, cada
+La teoría tiene tres pasos. Primero, el cuerpo genera al azar millones de linfocitos, cada
 
 uno con un receptor distinto (el BCR en los B y el TCR en los T), y esto ocurre antes de ver
 
@@ -162,7 +160,11 @@ como en la diabetes tipo 1, en la que los linfocitos destruyen las células del 
 
 fabrican insulina.
 
-La tolerancia se aprende al principio de la vida, como demostró Medawar: si a un ratón
+
+
+
+4
+La tolerancia se aprende al principio de la vida, como demostró Medawar: si a un ratón
 
 recién nacido se le ponen células de otro, de adulto las acepta sin atacarlas. Y la selección
 
@@ -175,7 +177,7 @@ con una célula de mieloma (hibridoma, Köhler y Milstein).
 
 
 
-4
+5
 2. TEMA 2 · CÉLULAS DEL SISTEMA INMUNITARIO
 
 2.1 Definición y función de las células dendríticas plasmacitoides (pDC)
@@ -226,7 +228,7 @@ clase I, y así los linfocitos T CD8 reconocen mejor las células infectadas.
 
 
 
-5
+6
 Esto la diferencia de la DC clásica, cuyo papel principal es presentar el antígeno a los
 
 linfocitos T vírgenes, los que tienen su TCR pero nunca han visto su antígeno, para que se
@@ -240,6 +242,8 @@ Por tanto, la pDC es una dendrítica especializada en la defensa temprana frente
 virus: en lugar de dedicarse sobre todo a presentar antígenos, detecta su material genético
 
 y fabrica los interferones de tipo I que protegen a las células del alrededor.
+
+
 
 
 2.2 La línea mieloide y los tipos de células dendríticas
@@ -259,7 +263,11 @@ mieloide común. Este último se diferencia en el progenitor granulocito-macróf
 
 que salen los dos grandes grupos de células mieloides.
 
-Por un lado, los granulocitos: los neutrófilos, los más abundantes de la sangre,
+
+
+
+7
+Por un lado, los granulocitos: los neutrófilos, los más abundantes de la sangre,
 
 polimorfonucleares y fagocíticos, que se forman por acción del G-CSF; los eosinófilos, que
 
@@ -275,11 +283,7 @@ proceso que dirige el M-CSF. Además existen macrófagos residentes, de origen f
 
 como la microglía, las células de Kupffer, los macrófagos alveolares y los osteoclastos.
 
-
-
-
-6
-Las células dendríticas son en su mayoría de origen mieloide. Capturan el antígeno
+Las células dendríticas son en su mayoría de origen mieloide. Capturan el antígeno
 
 cuando están inmaduras y, al madurar, cambian de forma y migran para presentarlo. Hay
 
@@ -302,7 +306,10 @@ germinales y no procesa el antígeno: lo retiene en forma de inmunocomplejos par
 lo reconozcan los linfocitos B.
 
 
-2.3 Los linfocitos: del linfocito en reposo a la célula efectora y de
+
+
+8
+2.3 Los linfocitos: del linfocito en reposo a la célula efectora y de
 
 memoria
 
@@ -325,11 +332,7 @@ gracias a citoquinas. La mayoría de los linfocitos está en los órganos linfoi
 
 en la sangre.
 
-
-
-
-7
-El linfocito pequeño en reposo mide unos 8–10 µm y tiene un núcleo redondo que ocupa
+El linfocito pequeño en reposo mide unos 8–10 µm y tiene un núcleo redondo que ocupa
 
 casi toda la célula. Está inactivo: su ADN está muy apretado (heterocromatina densa),
 
@@ -359,7 +362,10 @@ B en células plasmáticas, de núcleo excéntrico y mucho retículo y Golgi, qu
 
 larga.
 
-Algunas copias se quedan como células de memoria, de vida larga. Los T de memoria
+
+
+9
+Algunas copias se quedan como células de memoria, de vida larga. Los T de memoria
 
 expresan el receptor de la IL-7 (CD127) y CD45RO, y los B de memoria tienen un BCR de
 
@@ -368,8 +374,7 @@ isotipo IgG, IgE o IgA (los vírgenes solo IgM e IgD) y expresan CD27.
 
 
 
-8
-3. TEMA 3 · TEJIDOS Y ÓRGANOS DEL SISTEMA
+3. TEMA 3 · TEJIDOS Y ÓRGANOS DEL SISTEMA
 
 INMUNITARIO
 
@@ -396,7 +401,11 @@ faríngeas. Alcanza su tamaño máximo hacia los 10 años y después involuciona
 
 con la edad bajan los T vírgenes, aunque mantiene una actividad residual.
 
-Está rodeado por una cápsula de colágeno de la que salen septos que lo dividen en
+
+
+
+10
+Está rodeado por una cápsula de colágeno de la que salen septos que lo dividen en
 
 lobulillos. Cada lobulillo tiene una corteza externa, basófila y oscura por su gran
 
@@ -416,11 +425,7 @@ minoría forma un TCR γδ, y la mayoría un TCR αβ, pasa por la fase doble po
 
 CD8+) y acaba quedándose con uno solo: CD4 (Th) o CD8 (Tc).
 
-
-
-
-9
-Las células epiteliales forman una red tridimensional que sostiene a los timocitos y les da
+Las células epiteliales forman una red tridimensional que sostiene a los timocitos y les da
 
 contacto directo durante su desarrollo. En la corteza, las células epiteliales corticales
 
@@ -440,7 +445,10 @@ formen bien las estructuras faríngeas, y aparece hipoplasia o aplasia tímica, 
 linfocitos T.
 
 
-3.2 El bazo: estructura y función
+
+
+11
+3.2 El bazo: estructura y función
 
 📝 Ha caído en: F21 (desarrollo a elegir), DES, PT1, PT2 (4 veces).
 En los apuntes: apartado 6.
@@ -467,11 +475,7 @@ Sale por las venas trabeculares y la vena esplénica, que desemboca en la circul
 
 portal.
 
-
-
-
-10
-El bazo tiene dos funciones, cada una en una zona. La pulpa roja es la depuradora de la
+El bazo tiene dos funciones, cada una en una zona. La pulpa roja es la depuradora de la
 
 sangre: sobre todo sus macrófagos reciclan los hematíes dañados y eliminan células
 
@@ -479,7 +483,10 @@ viejas, partículas, inmunocomplejos y microbios opsonizados con anticuerpos o
 
 complemento.
 
-La pulpa blanca es la parte inmunitaria, donde se inicia la respuesta adaptativa frente a
+
+
+12
+La pulpa blanca es la parte inmunitaria, donde se inicia la respuesta adaptativa frente a
 
 los antígenos de la sangre. Se organiza como una diana alrededor de la arteriola
 
@@ -504,7 +511,10 @@ organización que el ganglio, con una zona T y una zona B separadas, pero adapta
 filtrar sangre en lugar de linfa.
 
 
-3.3 El ganglio linfático: estructura y función
+
+
+13
+3.3 El ganglio linfático: estructura y función
 
 📝 Ha caído en: DES, PT1, PT2 (3 veces), también como "folículos".
 En los apuntes: apartados 4 y 5.
@@ -523,11 +533,7 @@ varios vasos aferentes y sale por un único vaso eferente por el hilio, por dond
 
 entran y salen los vasos sanguíneos.
 
-
-
-
-11
-Dentro, la linfa sigue una ruta fija de senos: entra al seno subcapsular, baja por los senos
+Dentro, la linfa sigue una ruta fija de senos: entra al seno subcapsular, baja por los senos
 
 corticales o trabeculares, llega a los senos medulares y sale por el eferente. Los
 
@@ -557,7 +563,11 @@ células plasmáticas, que sueltan anticuerpos a la linfa que sale, y macrófago
 
 la última limpieza.
 
-Cada célula llega a su zona gracias a las quimioquinas: los T y las dendríticas expresan
+
+
+
+14
+Cada célula llega a su zona gracias a las quimioquinas: los T y las dendríticas expresan
 
 CCR7 y van a la zona T, donde el estroma produce CCL19 y CCL21; los B expresan CXCR5 y
 
@@ -568,8 +578,7 @@ llena de folículos secundarios y aumenta de tamaño.
 
 
 
-12
-3.4 La médula ósea: función, estructura y componentes
+3.4 La médula ósea: función, estructura y componentes
 
 📝 Ha caído en: PT2 (1 vez).
 En los apuntes: apartado 2.
@@ -594,7 +603,10 @@ en los huesos axiales (vértebras, costillas, esternón, pelvis y cráneo) y en 
 
 proximales de los huesos largos.
 
-Además de fabricar sangre, tiene tres funciones inmunitarias. Es donde maduran los
+
+
+15
+Además de fabricar sangre, tiene tres funciones inmunitarias. Es donde maduran los
 
 linfocitos B; donde se hace su selección central frente a la autorreactividad,
 
@@ -614,11 +626,7 @@ atraviesa su pared y pasa a la sangre. En los espacios que quedan están las cé
 
 sanguíneas en distintas fases de maduración, junto con adipocitos.
 
-
-
-
-13
-Hay además un estroma de células de sostén, macrófagos y células endoteliales que
+Hay además un estroma de células de sostén, macrófagos y células endoteliales que
 
 fabrican factores tróficos para que las células sobrevivan y crezcan: los principales son el
 
@@ -635,11 +643,11 @@ convierten en T o B; los B activados darán células plasmáticas.
 
 
 
-14
+16
 3.5 El tejido linfoide asociado al intestino (GALT)
 
 📝 Ha caído en: PT2 (1 vez).
-Esta pregunta se repite en el Tema 17 (pregunta 13.1): está resuelta allí, en su versión más completa.
+Esta pregunta se repite en el Tema 17 (pregunta 14.1): está resuelta allí, en su versión más completa.
 
 
 
@@ -684,7 +692,7 @@ neutrófilos; y la IL-12, que activa a las NK e induce la diferenciación a Th1.
 
 
 
-15
+17
 El macrófago que ha fagocitado un microbio puede activarse más gracias a los linfocitos
 
 T CD4 Th1, por contacto directo mediante CD40L–CD40 y mediante el IFN-γ, que también
@@ -709,18 +717,14 @@ IL-10 y TGF-β, antiinflamatorias, usa la arginasa para producir poliaminas y se
 
 reparación tisular y la fibrosis; favorece la progresión tumoral.
 
-En una inflamación, primero llegan los neutrófilos y después los monocitos, que se hacen
-
-macrófagos M1 y, en la fase de reparación, M2.
 
 
 
-
-16
+18
 4.2 Defina y nombre los PRR y los PAMP
 
 📝 Ha caído en: PT1, PT2 (2 veces).
-Esta pregunta se repite en el Tema 18 (pregunta 14.1): está resuelta allí, en su versión más completa.
+Esta pregunta se repite en el Tema 18 (pregunta 15.1): está resuelta allí, en su versión más completa.
 
 
 
@@ -758,7 +762,7 @@ activan la señalización.
 
 
 
-17
+19
 Según su localización, los TLR de superficie son el 1, 2, 4, 5 y 6, que reconocen
 
 componentes de la pared: el TLR2, con el TLR1 o el TLR6, reconoce peptidoglucano,
@@ -792,7 +796,7 @@ en inmunocomplejos; y el TLR9, complejos de cromatina con IgG.
 
 
 
-18
+20
 4.4 La fagocitosis y los mecanismos microbicidas de los fagocitos
 
 📝 Pregunta de práctica.
@@ -845,7 +849,7 @@ elastasa y la catepsina G de los neutrófilos.
 
 
 
-19
+21
 Además, el fagocito activado presenta los antígenos del microbio a los linfocitos T
 
 mediante el HLA, expresa B7 para la sinapsis inmunológica y fabrica citoquinas que inician
@@ -856,7 +860,9 @@ células apoptóticas y permiten fagocitarlas, lo que ayuda a resolver la inflam
 
 
 
-5. TEMA 5 · INMUNIDAD INNATA: CÉLULAS NK, ILC Y NKT
+
+22
+5. TEMA 5 · INMUNIDAD INNATA: CÉLULAS NK, ILC Y NKT
 
 5.1 Linfocitos de la respuesta innata (ILC) y otros linfocitos innatos:
 
@@ -881,11 +887,7 @@ desarrollo lo dirigen factores de transcripción. El CLP da los linfocitos T y B
 
 precursor de las NK (NKP) y el precursor de las ILC (ILCP).
 
-
-
-
-20
-El ILCP da tres tipos de ILC, que se definen por las citoquinas que las activan y las que
+El ILCP da tres tipos de ILC, que se definen por las citoquinas que las activan y las que
 
 producen, y que reflejan a los linfocitos T cooperadores. Las ILC no son citotóxicas. Las
 
@@ -905,7 +907,11 @@ antimicrobianos y la supervivencia del epitelio; equivalen a los Th17 y actúan 
 
 bacterias y hongos extracelulares.
 
-Las células NK son el equivalente innato de los linfocitos T CD8. Son linfocitos grandes
+
+
+
+23
+Las células NK son el equivalente innato de los linfocitos T CD8. Son linfocitos grandes
 
 con gránulos, de fenotipo CD56+ CD16+ CD3−, que se activan con IL-12, IL-15 e IL-18. Sus
 
@@ -928,11 +934,11 @@ ayudan a los linfocitos B.
 
 
 
-21
+24
 5.2 Vías de la apoptosis inducidas por las células citotóxicas
 
 📝 Ha caído en: PT1 y PT2 (2 veces). Sirve también para los linfocitos T CD8.
-Esta pregunta se repite en el Tema 22 (pregunta 18.1): está resuelta allí, en su versión más completa.
+Esta pregunta se repite en el Tema 22 (pregunta 19.1): está resuelta allí, en su versión más completa.
 
 
 
@@ -978,7 +984,7 @@ al MHC I que aparecen en células infectadas, estresadas o tumorales.
 
 
 
-22
+25
 La señal la deciden las inmunotirosinas: los ITAM reclutan tirosina quinasas que activan;
 
 los ITIM reclutan fosfatasas que quitan los fosfatos e inhiben. La señal inhibidora es
@@ -998,6 +1004,8 @@ ligandos activadores y no muere. La NK necesita que falte el freno y haya una se
 activadora.
 
 
+
+
 5.4 Subpoblaciones de células NK y diferencias con los linfocitos T
 
 📝 Pregunta de práctica: no ha caído tal cual.
@@ -1013,7 +1021,11 @@ linfocitos T y B. Al activarse expresan CD69 y CD25. Son diversas, y hay dos
 
 subpoblaciones principales según la cantidad de CD56 y CD16.
 
-Las CD56bright predominan en los tejidos linfoides secundarios, como los ganglios.
+
+
+
+26
+Las CD56bright predominan en los tejidos linfoides secundarios, como los ganglios.
 
 Tienen poco o nada de CD16, no tienen KIR y tienen mucho CD94/NKG2A. Producen
 
@@ -1029,11 +1041,7 @@ CD56bright a CD56dim, ganando KIR, CD16 y perforina, y las más maduras expresan
 
 Al madurar pierden capacidad de proliferar y ganan capacidad de matar.
 
-
-
-
-23
-Hay además NK residentes en tejidos (hígado, útero, riñón, intestino) con marcadores de
+Hay además NK residentes en tejidos (hígado, útero, riñón, intestino) con marcadores de
 
 residencia como CD49a y CD103. Las dNK de la decidua tienen función reguladora y
 
@@ -1059,9 +1067,269 @@ lisa células sin MHC I y el T lisa células que presentan antígeno.
 
 
 
-6. TEMA 7 · RECEPTOR DE ANTÍGENO DEL LINFOCITO T (TCR)
 
-6.1 El receptor TCR: estructura y función
+27
+6. TEMA 6 · RECEPTOR BCR, ANTICUERPOS Y ANTÍGENOS
+
+6.1 El receptor BCR: estructura, correceptor y señalización
+
+📝 Ha caído en: PT1, PT2 (2 veces).
+El BCR es el receptor de antígeno del linfocito B. Es la misma inmunoglobulina que
+
+después se secreta como anticuerpo, pero anclada en la membrana: las dos formas tienen
+
+la misma especificidad y solo se diferencian por el corte y empalme del ARN, que añade a
+
+la de membrana un tramo transmembrana y una cola. El B virgen lleva a la vez IgM e IgD
+
+de membrana con el mismo sitio de unión.
+
+La inmunoglobulina tiene cuatro cadenas, dos pesadas y dos ligeras (κ o λ), unidas por
+
+puentes disulfuro. Los extremos N-terminales de una pesada y una ligera forman la región
+
+variable, cuyo parátopo reconoce el epítopo. El BCR reconoce el antígeno nativo, sea
+
+proteína, polisacárido o lípido, sin procesar y sin MHC, y es bivalente.
+
+El problema es que la cola de la inmunoglobulina de membrana tiene solo tres
+
+aminoácidos y no puede señalizar. Por eso se asocia al heterodímero Igα/Igβ
+
+(CD79a/CD79b), que lleva los ITAM. Así se reparten el trabajo: la inmunoglobulina
+
+reconoce e Igα/Igβ transmite la señal.
+
+La señal empieza cuando el antígeno agrupa varios BCR. Las cinasas de la familia Src,
+
+como Lyn, fosforilan los ITAM, que reclutan a Syk; Syk activa el adaptador BLNK, que
+
+reúne a la PLCγ2 y a la Btk. La PLCγ2 corta el PIP2 en IP3, que libera calcio y activa la
+
+calcineurina y NFAT, y en DAG, que activa la PKC y NF-κB; en paralelo, Ras activa las MAP
+
+cinasas y AP-1. El resultado es supervivencia, proliferación y diferenciación a célula
+
+plasmática y B de memoria.
+
+
+
+
+28
+Junto al BCR está el correceptor CD19–CD21–CD81. El CD21 es el receptor del fragmento
+
+C3d del complemento: si el microbio lleva C3d pegado, une a la vez el BCR y el CD21, y el
+
+umbral de activación baja muchísimo. Es un ejemplo de cómo la inmunidad innata avisa
+
+a la adaptativa.
+
+Esquema: antígeno → agrupación de BCR → Lyn → ITAM de Igα/Igβ → Syk → BLNK →
+
+PLCγ2 y Btk → NFAT, NF-κB y AP-1 → proliferación y diferenciación .
+
+
+
+
+6.2 Concepto de inmunogenicidad y propiedades que la afectan
+
+📝 Ha caído en: PT1, PT2 (2 veces).
+Conviene separar tres conceptos. La antigenicidad es la capacidad de una molécula de ser
+
+reconocida por un anticuerpo, un BCR o un TCR. La inmunogenicidad es la capacidad de
+
+inducir una respuesta adaptativa. Por eso todo inmunógeno es un antígeno, pero no
+
+todo antígeno es inmunógeno. Y la tolerogenicidad es la capacidad de inducir
+
+tolerancia, como hacen los antígenos propios o el polen en una persona sana.
+
+
+
+
+29
+El ejemplo clásico de antígeno que no es inmunógeno es el hapteno: una molécula
+
+pequeña que un anticuerpo puede reconocer, pero que por sí sola no provoca respuesta.
+
+Solo la induce si se une de forma covalente a una proteína transportadora, y entonces
+
+aparecen anticuerpos contra el hapteno y contra la proteína. Tampoco todas las partes de
+
+una proteína son igual de inmunógenas: en la proteína S del SARS-CoV-2, la más
+
+inmunógena es el dominio de unión al receptor (RBD).
+
+La inmunogenicidad depende de varias propiedades de la molécula. La primera es la
+
+alteridad: cuanto más distinta sea de lo propio, más respuesta, porque los linfocitos que
+
+reconocen lo propio se eliminan en la tolerancia central. La segunda es el tamaño: las
+
+moléculas muy pequeñas son malos inmunógenos y las grandes, buenos. La tercera es la
+
+complejidad química: las proteínas, con muchos epítopos distintos, son mejores
+
+inmunógenos que los polímeros repetitivos, y los polisacáridos solos dan respuestas
+
+pobres y sin memoria. También influye que pueda degradarse y presentarse en el MHC.
+
+Otras dependen del huésped y de cómo se da el antígeno. La constitución genética
+
+influye porque cada persona tiene alelos de MHC distintos, que presentan unos péptidos y
+
+otros no. La dosis tiene un óptimo: muy poca no activa y demasiada puede inducir
+
+tolerancia. La vía de administración también cuenta: la subcutánea y la intradérmica
+
+inmunizan mejor que la oral, que tiende a la tolerancia. Y los adyuvantes aumentan la
+
+inmunogenicidad porque activan la inmunidad innata.
+
+Todo esto se aplica en las vacunas: unir un polisacárido capsular a una proteína (vacuna
+
+conjugada) lo convierte en un antígeno timo-dependiente que sí genera memoria.
+
+
+
+
+30
+6.3 Afinidad y avidez
+
+📝 Ha caído en: PT2 (1 vez).
+La unión entre anticuerpo y antígeno se hace entre el parátopo, formado por las CDR de
+
+las regiones variables de la cadena pesada y la ligera, y el epítopo, la pequeña zona del
+
+antígeno que reconoce. Los epítopos pueden ser lineales, aminoácidos seguidos que se
+
+reconocen aunque la proteína se desnaturalice, o conformacionales, aminoácidos
+
+separados que se juntan al plegarse y se pierden al desnaturalizar.
+
+La unión es no covalente y reversible: puentes de hidrógeno, fuerzas electrostáticas, de
+
+Van der Waals e interacciones hidrofóbicas. Cada una es débil, pero juntas y con buen
+
+encaje dan una unión fuerte. Como es reversible, se rompe con sales, pH ácido o
+
+detergentes.
+
+La afinidad es la fuerza de la unión entre un solo parátopo y un solo epítopo. Depende
+
+de lo bien que encajen: cuanto mayor es, más tiempo permanece unido el anticuerpo. La
+
+afinidad mejora durante la respuesta: en el centro germinal, la hipermutación somática y
+
+la selección por el antígeno dejan los clones que mejor lo unen. Es la maduración de la
+
+afinidad, y por eso los anticuerpos de la respuesta secundaria tienen más afinidad.
+
+
+
+
+31
+La avidez es la fuerza total de la unión entre un anticuerpo multivalente y un antígeno
+
+polivalente, con epítopos repetidos. Es mucho mayor que la afinidad de cada sitio: si un
+
+brazo se suelta, los demás mantienen al anticuerpo pegado y el brazo libre vuelve a unirse
+
+antes de alejarse. Una IgG tiene dos sitios de unión y la IgM pentamérica, diez.
+
+Por eso la IgM, el primer anticuerpo de la respuesta, fabricada por plasmáticas de vida
+
+corta y sin hipermutación, tiene baja afinidad en cada sitio pero alta avidez: une con
+
+fuerza los antígenos repetitivos, como los polisacáridos de la cápsula bacteriana, y activa
+
+bien el complemento. La IgG de la respuesta secundaria tiene, en cambio, alta afinidad en
+
+cada brazo.
+
+Cuando se juntan muchos anticuerpos y antígenos polivalentes se forman
+
+inmunocomplejos. En la zona de equivalencia se forman redes grandes que precipitan,
+
+base de la técnica de Ouchterlony; con exceso de uno de los dos, los complejos son
+
+pequeños y solubles.
+
+
+
+
+32
+6.4 Isotipo, alotipo e idiotipo
+
+📝 Ha caído en: PT2 (1 vez).
+Las inmunoglobulinas se diferencian entre sí por tres tipos de determinantes, es decir, por
+
+zonas que otro anticuerpo podría reconocer. Según dónde estén y quién los tenga, se
+
+habla de isotipo, alotipo e idiotipo.
+
+El isotipo son las diferencias de la región constante que comparten todos los individuos
+
+de una especie. Lo define la cadena pesada: μ da la IgM, δ la IgD, γ la IgG, α la IgA y ε la
+
+IgE, y hay subclases (IgG1 a IgG4, IgA1 e IgA2). Las cadenas ligeras tienen también dos
+
+isotipos, κ y λ, en proporción 2:1 en humanos. El isotipo decide la función: la IgM
+
+pentamérica activa muy bien el complemento; la IgG pasa la placenta gracias al FcRn y dura
+
+más de tres semanas; la IgA dimérica protege las mucosas; y la IgE se une a mastocitos y
+
+basófilos. Un mismo linfocito B puede cambiar de isotipo manteniendo su región variable.
+
+El alotipo son pequeñas diferencias de la región constante entre individuos de la misma
+
+especie, porque los genes de las regiones constantes tienen varios alelos. Se heredan de
+
+forma codominante, como los grupos sanguíneos, así que dos personas pueden tener IgG1
+
+ligeramente distintas. Por eso, si alguien recibe inmunoglobulinas de otra persona, puede
+
+fabricar anticuerpos contra sus alotipos.
+
+El idiotipo está en la región variable, sobre todo en las CDR que forman el parátopo, y es
+
+propio de cada clon de linfocitos B: todos los anticuerpos de un clon comparten idiotipo y
+
+los de clones distintos, no. Cada determinante concreto es un idiotopo. Como el idiotipo es
+
+único, otro anticuerpo puede reconocerlo: es un anticuerpo antiidiotípico, que puede
+
+parecerse al antígeno original. En esto se basan las redes idiotípicas que regulan la
+
+respuesta humoral.
+
+En resumen, el isotipo distingue clases dentro de la especie, el alotipo distingue personas
+
+y el idiotipo distingue clones. Los dos primeros están en la región constante y el tercero, en
+
+la variable.
+
+
+33
+6.5 Desarrollo y maduración del linfocito B
+
+📝 Ha caído en: PT1, PT2 dos veces (3 veces).
+Esta pregunta se repite en el Tema 8 (pregunta 8.4): está resuelta allí, en su versión más completa.
+
+
+
+6.6 Respuesta humoral timo-dependiente y timo-independiente
+
+📝 Ha caído en: PT1, PT2 (2 veces).
+Esta pregunta se repite en el Tema 16 (pregunta 13.1): está resuelta allí, en su versión más completa.
+
+
+
+
+7. TEMA 7 · RECEPTOR DE ANTÍGENO DEL LINFOCITO T (TCR)
+
+7.1 El receptor TCR: estructura y función
 
 📝 Ha caído en: PT1 y PT2 (2 veces).
 En los apuntes: apartados 3.1, 3.2, 3.3 y 4.2.
@@ -1079,22 +1347,16 @@ A diferencia del BCR, no ve el antígeno libre: reconoce péptidos presentados e
 moléculas MHC de otra célula, el MHC de clase I en los T CD8 y el de clase II en los T CD4.
 
 
+34
+Pertenece a la superfamilia de las inmunoglobulinas. Es un heterodímero de dos
 
+cadenas distintas, α y β en la mayoría de los linfocitos, unidas por un puente disulfuro
 
-24
-Pertenece a la superfamilia de las inmunoglobulinas y tiene un plegamiento parecido al
+junto a la membrana. Cada cadena tiene un dominio variable (V) N-terminal y un dominio
 
-fragmento Fab de un anticuerpo. Es un heterodímero de dos cadenas distintas, α y β en
+constante (C), seguidos de un segmento corto conector, un dominio transmembrana con
 
-la mayoría de los linfocitos, unidas por un puente disulfuro junto a la membrana. Cada
-
-cadena tiene un dominio variable (V) N-terminal y un dominio constante (C), seguidos
-
-de un segmento corto conector, un dominio transmembrana con residuos cargados
-
-positivamente y una cola citoplasmática muy corta. Es monovalente: tiene un solo sitio
-
-de unión.
+residuos cargados positivamente y una cola citoplasmática muy corta.
 
 El reconocimiento lo hacen los dominios V, que tienen tres bucles hipervariables cada uno,
 
@@ -1127,17 +1389,17 @@ fosforila los ITAM y se une ZAP-70, que inicia la cascada.
 
 
 
-25
-6.2 Las tres señales de las APC para la expansión clonal y la
+35
+7.2 Las tres señales de las APC para la expansión clonal y la
 
 diferenciación del linfocito T
 
 📝 Ha caído en: PT1 y PT2 (2 veces).
-Esta pregunta se repite en los Temas 14 y 15 (pregunta 11.5): está resuelta allí, en su versión más completa.
+Esta pregunta se repite en los Temas 14 y 15 (pregunta 12.5): está resuelta allí, en su versión más completa.
 
 
 
-6.3 La sinapsis inmunológica y la señalización del TCR hasta la IL-2
+7.3 La sinapsis inmunológica y la señalización del TCR hasta la IL-2
 
 📝 Pregunta de práctica: no ha caído tal cual, pero completa la 6.1.
 En los apuntes: apartados 5, 6 y 7.
@@ -1171,7 +1433,7 @@ heterodímero αβ que se une al dominio α3 del MHC I.
 
 
 
-26
+36
 La señal empieza cuando la fosfatasa CD45 quita el fosfato inhibidor de Lck y Fyn. Al
 
 agruparse el TCR y los correceptores en las balsas lipídicas, la Lck fosforila los ITAM de
@@ -1201,7 +1463,10 @@ su receptor de alta afinidad, el CD25. La IL-2 hace proliferar al propio linfoci
 expansión clonal.
 
 
-6.4 TCR αβ frente a TCR γδ, y TCR frente a BCR
+
+
+37
+7.4 TCR αβ frente a TCR γδ, y TCR frente a BCR
 
 📝 Pregunta de práctica: no ha caído tal cual.
 En los apuntes: apartados 3.4, 3.5, 4.1 y 4.3.
@@ -1220,25 +1485,19 @@ directamente en un linfocito T γδ, o bien reordenar antes la cadena β, expres
 
 reordenar después la α y hacerse doble positivo con TCR αβ.
 
-
-
-
-27
-El TCR αβ predomina en la sangre y los órganos linfoides. Lo llevan los linfocitos T CD4 y
+El TCR αβ predomina en la sangre y los órganos linfoides. Lo llevan los linfocitos T CD4 y
 
 CD8, reconoce péptidos en MHC de clase I o II y es la base de la respuesta adaptativa
 
 celular. Los linfocitos T γδ son no convencionales: son menos del 5 % de los T y abundan
 
-en epitelios y mucosas (el 10 % de los intraepiteliales intestinales), donde vigilan las
+en epitelios y mucosas, donde vigilan las barreras como primera línea. Dan una respuesta
 
-barreras como primera línea. Dan una respuesta rápida de tipo innato, la mayoría son
+rápida de tipo innato, la mayoría son CD4− CD8− y reconocen ligandos diversos, también
 
-CD4− CD8− y reconocen ligandos diversos, también no peptídicos como fosfoantígenos y
+no peptídicos como fosfoantígenos y lípidos, a menudo sin restricción por el MHC
 
-lípidos, a menudo sin restricción por el MHC clásico. Pueden ser citotóxicos, producir
-
-citoquinas y algunos llevan NKG2D, que reconoce MICA/MICB.
+clásico.
 
 El TCR y el BCR siguen la misma lógica: son receptores específicos de antígeno, con
 
@@ -1252,7 +1511,11 @@ y cambio de isotipo. El TCR reconoce péptidos en el MHC, es monovalente, no se
 
 secreta ni tiene funciones efectoras propias, no cambia de isotipo y no madura su afinidad.
 
-Esto explica que los epítopos sean distintos. Los anticuerpos reconocen epítopos de la
+
+
+
+38
+Esto explica que los epítopos sean distintos. Los anticuerpos reconocen epítopos de la
 
 superficie de la proteína plegada. El T reconoce péptidos lineales, que pueden venir del
 
@@ -1269,12 +1532,12 @@ T y causan el síndrome de shock tóxico.
 
 
 
-28
-7. TEMA 8 · GENERACIÓN DE LA DIVERSIDAD DE LOS
+39
+8. TEMA 8 · GENERACIÓN DE LA DIVERSIDAD DE LOS
 
 LINFOCITOS B Y T
 
-7.1 Recombinación V(D)J
+8.1 Recombinación V(D)J
 
 📝 Ha caído en: E19 (pregunta corta), DES, PT1 y PT2 (4-5 veces). De las más repetidas.
 En los apuntes: apartados 1.1, 3.1, 4.1, 4.2, 4.4 y 4.5.
@@ -1311,14 +1574,12 @@ nonámero. Se cumple la regla 12/23: solo se une una RSS de 12 con una de 23. En
 
 pesada, V y J llevan RSS de 23 y D de 12 a ambos lados, de modo que V no puede unirse
 
-directamente a J y el D queda siempre en medio. Además, el locus tiene que tener la
-
-cromatina accesible.
+directamente a J y el D queda siempre en medio.
 
 
 
 
- 29
+ 40
 El mecanismo tiene cinco etapas. (1) Sinapsis: RAG alinea una RSS-12 y una RSS-23 y el
 
 ADN intermedio forma un bucle. (2) Corte: RAG corta entre el heptámero y el segmento;
@@ -1335,12 +1596,11 @@ molde, algunas nucleasas quitan otros y la ADN ligasa IV con XRCC4 sella. La uni
 
 codificante es imprecisa, y esa es la gran fuente de diversidad.
 
-Si los segmentos tienen la misma orientación, el ADN intermedio se pierde como un
-
-círculo (deleción); si es opuesta, se invierte.
 
 
-7.2 Función de RAG-1/RAG-2 y mecanismos que generan la diversidad de
+
+41
+8.2 Función de RAG-1/RAG-2 y mecanismos que generan la diversidad de
 
 los linfocitos B
 
@@ -1367,11 +1627,7 @@ su ADN. En el linfocito B se expresan en dos momentos: en la pro-B, para la cade
 
 pesada, y de nuevo en la pre-B pequeña, para la ligera.
 
-
-
-
-30
-Los linfocitos B generan su diversidad con tres mecanismos. El primero es la diversidad
+Los linfocitos B generan su diversidad con tres mecanismos. El primero es la diversidad
 
 combinatoria, que sale de combinar piezas al azar a dos niveles: la combinación de
 
@@ -1395,7 +1651,11 @@ unión, que es justo donde está la CDR3. Las CDR1 y CDR2 están codificadas den
 
 segmento V y solo varían según el V elegido; por eso la CDR3 es la más variable.
 
-Los dos primeros ocurren en la médula y antes del contacto con el antígeno. El tercero,
+
+
+
+42
+Los dos primeros ocurren en la médula y antes del contacto con el antígeno. El tercero,
 
 la hipermutación somática, ocurre después de la activación, en el centro germinal: la
 
@@ -1408,8 +1668,7 @@ hipermutación.
 
 
 
-31
-7.3 La proteína AID y el cambio de isotipo de las inmunoglobulinas
+8.3 La proteína AID y el cambio de isotipo de las inmunoglobulinas
 
 📝 Ha caído en: PT1 y PT2 ("proteína AID y sus funciones") y PT2 ("cambio de isotipo").
 En los apuntes: apartados 6.4, 7.1, 7.3 y 7.4.
@@ -1428,7 +1687,11 @@ Después la UNG (uracil-ADN glicosilasa) quita el uracilo y la APE1 corta el esq
 
 hueco. Según dónde actúe, tiene dos funciones.
 
-La primera es la hipermutación somática: actúa sobre los genes V reordenados y la
+
+
+
+43
+La primera es la hipermutación somática: actúa sobre los genes V reordenados y la
 
 reparación imperfecta de los uracilos deja mutaciones puntuales. Las que aumentan la
 
@@ -1460,22 +1723,17 @@ círculo; (5) el gen C elegido queda pegado al VDJ y la célula fabrica, por eje
 
 misma región variable. Como el ADN intermedio se pierde, el cambio es irreversible.
 
-
-
-
-32
-No hay que confundirlo con la coexpresión de IgM e IgD del B maduro virgen, que no es
+No hay que confundirlo con la coexpresión de IgM e IgD del B maduro virgen, que no es
 
 un cambio de isotipo: se hace por splicing alternativo de un transcrito largo, sin
 
-recombinación. Las clases resultantes difieren en su función: la IgM activa mejor el
-
-complemento, la IgG atraviesa la placenta, la IgE se une a mastocitos y la IgA está en las
-
-mucosas.
+recombinación.
 
 
-7.4 Desarrollo del linfocito B en la médula y el receptor pre-B
+
+
+44
+8.4 Desarrollo del linfocito B en la médula y el receptor pre-B
 
 📝 Ha caído en: PT2 ("receptor pre-B"). El desarrollo del linfocito B cae en PT1 y PT2 (se
 combina con el Tema 6).
@@ -1505,7 +1763,7 @@ como B maduro virgen IgM+ IgD+.
 
 
 
-33
+45
 El pre-BCR está formado por la cadena μ unida a la cadena ligera sustituta, formada por
 
 VpreB y λ5, que son invariables, y por las moléculas señalizadoras Igα e Igβ (CD79a y
@@ -1520,13 +1778,11 @@ cromosoma, bajando RAG y cerrando la cromatina del locus; inducir supervivencia 
 
 proliferación; y, después, permitir que RAG se reexprese para reordenar la ligera. Al
 
-madurar, se apaga la cadena sustituta. En ratones sin λ5 no se forma y hay células con dos
+madurar, se apaga la cadena sustituta. La señal del pre-BCR necesita la tirosina cinasa de
 
-pesadas productivas. La señal del pre-BCR necesita la tirosina cinasa de Bruton (Btk); sus
+Bruton (Btk); sus mutaciones causan la agammaglobulinemia ligada al X, en la que los B
 
-mutaciones causan la agammaglobulinemia ligada al X, en la que los B se bloquean en la
-
-fase pre-B y no hay anticuerpos.
+se bloquean en la fase pre-B y no hay anticuerpos.
 
 El B inmaduro que reconoce lo propio pasa por la tolerancia central: si reconoce una
 
@@ -1539,7 +1795,10 @@ Como la unión es imprecisa, el rendimiento es bajo: menos de la mitad de las c�
 a B inmaduro y la mayoría muere por apoptosis en la médula.
 
 
-7.5 Mecanismos que generan la diversidad del TCR y diferencias con las
+
+
+46
+8.5 Mecanismos que generan la diversidad del TCR y diferencias con las
 
 inmunoglobulinas
 
@@ -1558,11 +1817,7 @@ tiene solo V y J (como la ligera), unos 70 V y 61 J, y un solo C; la cadena β t
 
 (como la pesada). Siguen la regla 12/23 con la misma maquinaria (RAG, TdT…).
 
-
-
-
-34
-El orden es el mismo que en el B: primero la cadena con D y después la cadena sin D. La β
+El orden es el mismo que en el B: primero la cadena con D y después la cadena sin D. La β
 
 hace dos uniones, D-J y V-DJ, y cuando es productiva sale a la superficie con la cadena pTα
 
@@ -1597,8 +1852,8 @@ de isotipo, así que su afinidad no madura tras reconocer el antígeno.
 
 
 
-35
-7.6 Maduración de los timocitos y selección tímica
+47
+8.6 Maduración de los timocitos y selección tímica
 
 📝 Pregunta de práctica, pero entra en las preguntas de desarrollo de los T (y el timo cayó
 en E19).
@@ -1621,7 +1876,11 @@ TCR αβ y pasan la selección, que superan menos del 5 %. Los simple positivos 
 
 pierden uno de los correceptores, aumentan el TCR y salen a la periferia.
 
-La selección tímica busca linfocitos útiles, que vean el MHC propio, y seguros, que no
+
+
+
+48
+La selección tímica busca linfocitos útiles, que vean el MHC propio, y seguros, que no
 
 ataquen lo propio. La selección positiva ocurre en la corteza, entre los DP y las células
 
@@ -1641,21 +1900,15 @@ tolerancia central. La regla es: no reconoce nada, muere; reconoce débilmente, 
 
 reconoce con fuerza, muere o se hace Treg.
 
-
-
-
-36
-Para eliminar a los T que reconocen proteínas de otros tejidos, como la insulina, las
+Para eliminar a los T que reconocen proteínas de otros tejidos, como la insulina, las
 
 células epiteliales medulares expresan el gen AIRE, que induce en ellas proteínas propias
 
-de otros órganos. Sus mutaciones causan el APECED (síndrome autoinmune poliglandular
+de otros órganos. Los timocitos que reconocen lo propio con afinidad intermedia se
 
-tipo I). Los timocitos que reconocen lo propio con afinidad intermedia se convierten en
+convierten en Treg naturales, que dependen de FoxP3, expresan mucho CD25 y CTLA-4 y
 
-Treg naturales, que dependen de FoxP3, expresan mucho CD25 y CTLA-4 y controlan a los
-
-autorreactivos que escapen.
+controlan a los autorreactivos que escapen.
 
 Los T maduros salen del timo siguiendo el gradiente de esfingosina-1-fosfato (S1P), alto
 
@@ -1667,9 +1920,11 @@ muerte inducida por activación.
 
 
 
-8. TEMAS 9 Y 10 · MHC Y PRESENTACIÓN DEL ANTÍGENO
 
-8.1 Defina y describa el mecanismo de la presentación cruzada (cross-
+49
+9. TEMAS 9 Y 10 · MHC Y PRESENTACIÓN DEL ANTÍGENO
+
+9.1 Defina y describa el mecanismo de la presentación cruzada (cross-
 
 presentation)
 
@@ -1690,11 +1945,7 @@ en el proteasoma y se presentan en MHC de clase I a los T CD8; los antígenos ca
 
 exterior se degradan en vesículas y se presentan en MHC de clase II a los T CD4.
 
-
-
-
-37
-Esto plantea un problema. Para activar a un T CD8 virgen hace falta una célula dendrítica,
+Esto plantea un problema. Para activar a un T CD8 virgen hace falta una célula dendrítica,
 
 que es la única APC con suficientes moléculas coestimuladoras. Pero si un virus no infecta
 
@@ -1714,7 +1965,11 @@ célula, y porque el antígeno, siendo extracelular, se cruza a la vía de clase
 
 excepción a la regla.
 
-El mecanismo tiene seis pasos. (1) Captación: la dendrítica fagocita células infectadas,
+
+
+
+50
+El mecanismo tiene seis pasos. (1) Captación: la dendrítica fagocita células infectadas,
 
 células tumorales, sus restos o antígenos víricos. (2) Retrotranslocación: en vez de
 
@@ -1730,10 +1985,6 @@ coestimuladoras, a un T CD8 virgen específico. (6) El T CD8 se activa, prolifer
 
 convierte en CTL, que irá a matar a las células infectadas.
 
-La misma dendrítica puede presentar también péptidos de ese antígeno en MHC II a los T
-
-CD4 colaboradores, que a menudo hacen falta para una respuesta CD8 completa.
-
 Esquema: antígeno extracelular → fagosoma → citosol (retrotranslocación) →
 
 proteasoma → TAP → RE → MHC I → T CD8 virgen → CTL.
@@ -1741,8 +1992,8 @@ proteasoma → TAP → RE → MHC I → T CD8 virgen → CTL.
 
 
 
-38
-8.2 Procesamiento y presentación de antígenos a los linfocitos T CD8
+51
+9.2 Procesamiento y presentación de antígenos a los linfocitos T CD8
 
 📝 Ha caído en: F21 (pregunta corta), PT1 y PT2 (3 veces).
 En los apuntes: apartados 10.1 a 10.6.
@@ -1763,11 +2014,11 @@ Paso 1, el proteasoma. Las proteínas se marcan con ubiquitina y se degradan en 
 
 proteasoma, un barril de 28 subunidades en cuatro anillos de siete (α-β-β-α): los anillos β
 
-cortan y los α hacen de puerta, con dos casquetes reguladores. El IFN-γ lo convierte en
+cortan y los α hacen de puerta. El IFN-γ lo convierte en inmunoproteasoma: induce las
 
-inmunoproteasoma: induce las subunidades LMP2 y LMP7 y el activador PA28, que abre
+subunidades LMP2 y LMP7 y el activador PA28, que abre los extremos y produce péptidos
 
-los extremos y produce péptidos de la longitud justa.
+de la longitud justa.
 
 Paso 2, el transporte por TAP. El MHC I se fabrica en el retículo endoplásmico, así que
 
@@ -1787,19 +2038,16 @@ la aminopeptidasa ERAP lo recorta a 8-10 aminoácidos. Cuando un péptido encaja
 
 I se estabiliza, se suelta y sale del RE.
 
-
-
-
-39
-Paso 4, la presentación. El complejo viaja por el Golgi en vesículas hasta la membrana,
+Paso 4, la presentación. El complejo viaja por el Golgi en vesículas hasta la membrana,
 
 donde lo reconoce el TCR del T CD8, con el CD8 unido al dominio α3. Si el péptido es vírico
 
-o tumoral, el CTL mata a la célula. Los IFN aumentan la transcripción del MHC I, la β2-
+o tumoral, el CTL mata a la célula.
 
-microglobulina, LMP2 y LMP7, la tapasina y TAP.
 
-Algunos virus escapan con inmunoevasinas: ICP47 del herpes simple y US6 del
+
+52
+Algunos virus escapan con inmunoevasinas: ICP47 del herpes simple y US6 del
 
 citomegalovirus inhiben TAP, y E19 del adenovirus retiene el MHC I en el RE.
 
@@ -1808,7 +2056,9 @@ Esquema: proteína citosólica → ubiquitina → proteasoma → TAP → RE (tap
 calreticulina, ERAP) → MHC I → Golgi → superficie → T CD8.
 
 
-8.3 Procesamiento del antígeno por la APC y presentación al linfocito T
+
+
+9.3 Procesamiento del antígeno por la APC y presentación al linfocito T
 
 CD4
 
@@ -1829,21 +2079,17 @@ microbios que viven en vesículas, como las micobacterias, microbios fagocitados
 
 macrófago y proteínas que un linfocito B ha captado con su BCR.
 
-Paso 1, la degradación. El antígeno entra por endocitosis o fagocitosis. En los
+
+
+
+53
+Paso 1, la degradación. El antígeno entra por endocitosis o fagocitosis. En los
 
 endosomas tempranos, de pH neutro, las proteasas están inactivas, pero al acidificarse
 
-las vesículas se activan las catepsinas, que cortan el antígeno en péptidos. El linfocito B lo
+las vesículas se activan las catepsinas, que cortan el antígeno en péptidos.
 
-capta con su BCR de forma muy eficaz y presenta mucho péptido aunque haya poco
-
-antígeno.
-
-
-
-
-40
-Paso 2, la síntesis del MHC II y la cadena invariante. Las cadenas α y β del MHC II se
+Paso 2, la síntesis del MHC II y la cadena invariante. Las cadenas α y β del MHC II se
 
 ensamblan en el RE con la calnexina. Como el RE está lleno de péptidos que no le tocan, se
 
@@ -1857,9 +2103,7 @@ invariante y solo queda un fragmento metido en el surco, el CLIP, que sigue impi
 
 entrada de péptidos. Entonces HLA-DM, una molécula parecida al MHC II que no presenta,
 
-cataliza la liberación de CLIP y deja sitio a un péptido antigénico de alta afinidad. HLA-
-
-DO inhibe a HLA-DM.
+cataliza la liberación de CLIP y deja sitio a un péptido antigénico de alta afinidad.
 
 Paso 4, la presentación. El complejo péptido-MHC II, con péptidos de 13-18 aminoácidos
 
@@ -1871,7 +2115,7 @@ fagocitado o al linfocito B para que secrete anticuerpos.
 
 A diferencia de la vía de clase I, aquí no hay proteasoma ni TAP y el surco lo protege la
 
-cadena invariante. Si falta CIITA aparece el síndrome del linfocito desnudo.
+cadena invariante.
 
 Esquema: antígeno → endosoma ácido (catepsinas) → péptidos + MHC II-Ii → CLIP →
 
@@ -1880,8 +2124,8 @@ HLA-DM → péptido-MHC II → T CD4.
 
 
 
-41
-8.4 Estructura y función de las moléculas MHC
+54
+9.4 Estructura y función de las moléculas MHC
 
 📝 Ha caído en: PT2.
 En los apuntes: apartados 1.3, 3, 4, 5 y 8.5.
@@ -1928,31 +2172,28 @@ APC profesionales y presenta péptidos de vesículas a los T CD4.
 
 En los dos casos, el péptido se une mediante residuos de anclaje que encajan en huecos
 
-del surco, y cada alelo presenta péptidos distintos. Los agretopos miran al MHC y los
-
-epitopos, al TCR.
+del surco, y cada alelo presenta péptidos distintos.
 
 
 
 
-42
+55
 La diversidad del MHC se debe a cinco cosas: un polimorfismo muy amplio, concentrado
 
 en los dominios del surco; una elevada poligenia; la expresión codominante de los alelos
 
 de los dos progenitores; la heterocigosis frecuente; y, en la clase II, la combinación de
 
-cadenas α y β de distintos genes. Así es más difícil que un patógeno escape a todos los
-
-alelos.
+cadenas α y β de distintos genes.
 
 
 
-9. TEMAS 11 Y 12 · EL SISTEMA DEL COMPLEMENTO
 
-9.1 Defina con un esquema la fase terminal de la activación del sistema
+10. TEMAS 11 Y 12 · EL SISTEMA DEL COMPLEMENTO
 
-del complemento (formación del MAC)
+10.1 Defina con un esquema la fase terminal de la activación del
+
+sistema del complemento (formación del MAC)
 
 📝 Ha caído en: E19 (corta), DES, PT1, PT2 dos veces (5 veces). Es la pregunta del
 complemento que más se repite.
@@ -1963,17 +2204,19 @@ En los apuntes: 6.1, 6.2 y 6.3.
 Respuesta sacada de los apuntes (300-350 palabras, lo que da para 1,5 puntos).
 
 
-Cada vía tiene su convertasa de C3: C4b2a en las vías clásica y de las lectinas, C3bBb en la
+Cada vía tiene su convertasa de C3: C4b2a en las vías clásica y de las lectinas, y C3bBb en la
 
-alternativa y C3(H2O)Bb en la sangre. En todas ocurre lo mismo para pasar a la fase
+alternativa. En todas ocurre lo mismo para pasar a la fase siguiente: cuando un C3b más se
 
-siguiente: cuando un C3b más se une a la convertasa de C3, esta se transforma en
+une a la convertasa de C3, esta se transforma en convertasa de C5, que es C4b2a3b en las
 
-convertasa de C5, que es C4b2a3b en las vías clásica y de las lectinas, y C3b2Bb en la
+vías clásica y de las lectinas, y C3b2Bb en la alternativa.
 
-alternativa.
 
-C5 se une precisamente a esa pieza C3b añadida; así queda colocado junto a la parte que
+
+
+ 56
+C5 se une precisamente a esa pieza C3b añadida; así queda colocado junto a la parte que
 
 corta (C2a o Bb), que lo parte en dos. El fragmento pequeño, C5a, se libera y es un potente
 
@@ -1987,9 +2230,7 @@ corta nada. Las proteínas se van uniendo unas a otras y, al unirse, cambian de 
 
 cada cambio de forma permite el paso siguiente.
 
-
- 43
-El C5b recién formado se une a C6 y después a C7. Al unirse, C7 sufre un cambio
+El C5b recién formado se une a C6 y después a C7. Al unirse, C7 sufre un cambio
 
 conformacional y deja a la vista unos dominios hidrófobos; como el interior de la
 
@@ -2015,19 +2256,21 @@ la membrana.
 
 Por ese poro entran agua e iones sin control; la célula pierde su equilibrio osmótico, se
 
-hincha y termina rompiéndose: es la lisis osmótica. Al microscopio electrónico estos poros
-
-se ven como anillos de frente y como tubos de lado.
-
-Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
+hincha y termina rompiéndose: es la lisis osmótica.
 
 
 
 
-44
-9.2 Describa la vía alternativa del complemento acompañándola con un
+57
+Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
 
-esquema
+
+
+
+58
+10.2 Describa la vía alternativa del complemento acompañándola con
+
+un esquema
 
 📝 Ha caído en: F21 (corta), PT1, PT2 (3 veces).
 En los apuntes: 5.1 a 5.4.
@@ -2079,19 +2322,23 @@ que da paso a la fase final.
 
 
 
-45
+59
 Esta vía no ataca a nuestras células porque tienen proteínas reguladoras que inactivan el
 
 C3b y deshacen la convertasa en cuanto se forman. Los microbios no tienen esas
 
 proteínas, y por eso solo sobre ellos la cascada avanza.
 
+
+
+
 Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
 
 
 
 
-9.3 Vía clásica del complemento
+60
+10.3 Vía clásica del complemento
 
 📝 Ha caído en: PT1 (1 vez); y dentro de "vías de activación del complemento" en PT2.
 En los apuntes: 3.1 a 3.6.
@@ -2110,9 +2357,7 @@ bacterias, o a la proteína C reactiva pegada a la fosfocolina bacteriana; en es
 
 funciona sin anticuerpos.
 
-
-46
-C1q solo se activa si varias de sus cabezas se unen a la vez a la región Fc de anticuerpos.
+C1q solo se activa si varias de sus cabezas se unen a la vez a la región Fc de anticuerpos.
 
 Por eso los anticuerpos libres en la sangre no activan el complemento: solo lo hacen
 
@@ -2146,14 +2391,14 @@ ataque a la membrana.
 
 
 
-
-47
+61
 Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
 
 
 
 
-9.4 Vía de la lectina del complemento
+62
+10.4 Vía de la lectina del complemento
 
 📝 Ha caído en: PT1 (1 vez).
 En los apuntes: 4.1 a 4.3 y 8.5.
@@ -2174,11 +2419,7 @@ trímeros forman la MBL hexamérica, con 18 CRD. Reconoce manosa y fucosa; las
 
 ficolinas reconocen N-acetilglucosamina.
 
-
-
-
- 48
-Su estructura le permite distinguir lo microbiano de lo propio. La afinidad de un solo CRD
+Su estructura le permite distinguir lo microbiano de lo propio. La afinidad de un solo CRD
 
 por un azúcar es muy débil, así que la MBL solo se une con fuerza cuando varios CRD
 
@@ -2206,7 +2447,11 @@ el pulmón, además, las proteínas surfactantes SP-A y SP-D se pegan a las bact
 
 facilitan su fagocitosis.
 
-Como no necesita anticuerpos, es una vía de la inmunidad innata, y su intensidad
+
+
+
+ 63
+Como no necesita anticuerpos, es una vía de la inmunidad innata, y su intensidad
 
 aumenta durante la infección porque la MBL es una proteína de fase aguda: la IL-6 hace
 
@@ -2215,26 +2460,25 @@ que el hígado fabrique más.
 
 
 
-49
-Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
+Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
 
 
 
 
-50
-9.5 Funciones de los inhibidores del complemento (RCA): C1-INH, MCP,
+64
+10.5 Funciones de los inhibidores del complemento (RCA): C1-INH, MCP,
 
 DAF, factor H, factor I, C4BP, CR1 y CD59
 
 📝 Ha caído en: PT1 (1 vez).
-Esta pregunta se repite en el Tema 21 (pregunta 17.1): está resuelta allí, en su versión más completa.
+Esta pregunta se repite en el Tema 21 (pregunta 18.1): está resuelta allí, en su versión más completa.
 
 
 
 
-10. TEMA 13 · CITOCINAS, QUIMIOCINAS Y SUS RECEPTORES
+11. TEMA 13 · CITOCINAS, QUIMIOCINAS Y SUS RECEPTORES
 
-10.1 ¿Cuáles son las principales citoquinas secretadas por los
+11.1 ¿Cuáles son las principales citoquinas secretadas por los
 
 macrófagos?
 
@@ -2265,15 +2509,12 @@ más leucocitos. Pero si la producción es masiva, como en una infección genera
 
 mismo programa daña todo el cuerpo: el corazón bombea menos, se forman coágulos en
 
-los vasos, los vasos se dilatan y pierden líquido y cae la tensión; es el shock séptico. Y si el
-
-TNF se mantiene alto durante meses, consume las reservas y produce caquexia
-
-(adelgazamiento extremo).
+los vasos, los vasos se dilatan y pierden líquido y cae la tensión; es el shock séptico.
 
 
 
- 51
+
+ 65
 Basta con conocer tres miembros. La IL-1β es la principal: solo se fabrica cuando la célula
 
 se activa, se fabrica inactiva y necesita que la corte la caspasa-1 para funcionar; es la
@@ -2282,9 +2523,7 @@ responsable de la fiebre. La IL-18 también necesita la caspasa-1 y ayuda a la I
 
 fabrique IFN-γ. Y la IL-1Ra es un antagonista: ocupa el receptor de la IL-1 sin activarlo y
 
-así la frena. Como el TNF, la IL-1 actúa de forma local a dosis baja, produce fiebre y fase
-
-aguda a dosis moderada y daña si es alta o persistente.
+así la frena.
 
 El receptor de la IL-6 tiene dos piezas repartidas de forma muy distinta: la que transmite la
 
@@ -2300,23 +2539,25 @@ puede soltarse y circular libre; entonces la IL-6 se une a ella y el complejo pu
 
 cualquier célula. Es la trans-señalización, que amplía el alcance de la IL-6 y es
 
-proinflamatoria.      🩺 Por eso se usan fármacos que bloquean el receptor de la IL-6 en
-enfermedades como la artritis reumatoide.
-
-Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
+proinflamatoria.
 
 
 
 
-52
-10.2 Papel de CD40L en la activación del linfocito B
+66
+Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
+
+
+
+
+11.2 Papel de CD40L en la activación del linfocito B
 
 📝 Ha caído en: PT2 (1 vez).
-Esta pregunta se repite en el Tema 16 (pregunta 12.3): está resuelta allí, en su versión más completa.
+Esta pregunta se repite en el Tema 16 (pregunta 13.3): está resuelta allí, en su versión más completa.
 
 
 
-10.3 Describe la vía JAK–STAT y cómo se regula
+11.3 Describe la vía JAK–STAT y cómo se regula
 
 Respuesta sacada de los apuntes (300-350 palabras, lo que da para 1,5 puntos).
 
@@ -2325,15 +2566,17 @@ La vía JAK–STAT es la que usan las citocinas de clase I (como IL-2, IL-4, IL-
 
 de clase II (los interferones y la IL-10). El receptor de clase I tiene por fuera una zona que
 
-agarra la citocina con una "firma" reconocible, el motivo WSXWS; el de clase II no la tiene,
+agarra la citocina con el motivo WSXWS. Por dentro, ambos tienen una limitación: no
 
-pero funciona igual. Por dentro, ambos tienen una limitación: no pueden poner fosfatos
+pueden poner fosfatos por sí mismos (no tienen actividad quinasa), así que llevan
 
-por sí mismos (no tienen actividad quinasa), así que llevan enganchada una enzima que lo
+enganchada una enzima que lo hace por ellos, la JAK.
 
-hace por ellos, la JAK.
 
-La citocina no entra en la célula, así que la señal se va pasando de una proteína a otra. Al
+
+
+67
+La citocina no entra en la célula, así que la señal se va pasando de una proteína a otra. Al
 
 unirse, la citocina junta las cadenas del receptor, y con ellas sus JAK, que quedan tan cerca
 
@@ -2355,11 +2598,7 @@ decide qué programa se enciende; por eso citocinas que usan la misma vía produ
 
 efectos distintos.
 
-
-
-
-53
-La señal se regula para que no se quede encendida: los propios STAT encienden unos
+La señal se regula para que no se quede encendida: los propios STAT encienden unos
 
 genes cuyas proteínas, las SOCS, apagan a las JAK, de modo que la señal fabrica su propio
 
@@ -2375,13 +2614,17 @@ bloquea JAK–STAT, fallan a la vez IL-2, IL-4, IL-6, IL-12 e interferones, pero
 
 ni las quimiocinas.
 
-Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
+
+
+
+68
+Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
 
 
 
 
-54
-10.4 Propiedades de las citocinas, con un ejemplo de cada una
+69
+11.4 Propiedades de las citocinas, con un ejemplo de cada una
 
 Respuesta sacada de los apuntes (300-350 palabras, lo que da para 1,5 puntos).
 
@@ -2431,16 +2674,16 @@ qué célula recibe la citocina, cuánto receptor tiene y qué otras señales re
 
 
 
-55
-10.5 El inflamasoma NLRP3: componentes, señales de activación y
+70
+11.5 El inflamasoma NLRP3: componentes, señales de activación y
 
 consecuencias
 
-Esta pregunta se repite en el Tema 18 (pregunta 14.4): está resuelta allí, en su versión más completa.
+Esta pregunta se repite en el Tema 18 (pregunta 15.4): está resuelta allí, en su versión más completa.
 
 
 
-10.6 Quimiocinas: estructura, clasificación, receptores y papel en la
+11.6 Quimiocinas: estructura, clasificación, receptores y papel en la
 
 extravasación del neutrófilo
 
@@ -2465,7 +2708,11 @@ XC), y sus nombres llevan una L si son la quimiocina y una R si son el receptor.
 
 ejemplo, la CXCL8 (antes llamada IL-8) se une a sus receptores CXCR1 y CXCR2.
 
-Los receptores forman una red: una quimiocina puede unirse a varios receptores y un
+
+
+
+71
+Los receptores forman una red: una quimiocina puede unirse a varios receptores y un
 
 receptor a varias quimiocinas, así que a quién atrae cada una lo decide qué receptores
 
@@ -2477,11 +2724,7 @@ G: su señal no va al núcleo, sino que reorganiza el esqueleto de la célula, q
 
 activa sus integrinas.
 
-
-
-
-56
-En la extravasación del neutrófilo, cada paso prepara el siguiente. El TNF y la IL-1 del foco
+En la extravasación del neutrófilo, cada paso prepara el siguiente. El TNF y la IL-1 del foco
 
 han activado el endotelio, que expresa selectinas; los neutrófilos se pegan débilmente a
 
@@ -2495,12 +2738,16 @@ células endoteliales (diapédesis) y sigue el gradiente de CXCL8 hasta el foco.
 
 el receptor de CXCL8, rodaría pero no se pararía ni saldría del vaso.
 
-Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
+
+
+
+72
+Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
 
 
 
 
-10.7 Receptor de la IL-2 y X-SCID
+11.7 Receptor de la IL-2 y X-SCID
 
 Respuesta sacada de los apuntes (300-350 palabras, lo que da para 1,5 puntos).
 
@@ -2515,11 +2762,7 @@ ocurre en los T en reposo y las NK; con las tres, el receptor es de alta afinida
 
 poca. La pieza que marca la diferencia es CD25.
 
-
-
-
-57
-Esto explica cómo arranca la expansión de los T. Cuando un linfocito T reconoce su
+Esto explica cómo arranca la expansión de los T. Cuando un linfocito T reconoce su
 
 antígeno, empieza a la vez a fabricar IL-2 y a expresar CD25, así que completa su receptor
 
@@ -2535,7 +2778,11 @@ de forma permanente, así que captan la IL-2 del medio y, al quitársela a los d
 
 a los T efectores.
 
-Una de las piezas del receptor de la IL-2 es la cadena gamma común (γc), que también
+
+
+
+73
+Una de las piezas del receptor de la IL-2 es la cadena gamma común (γc), que también
 
 forma parte de los receptores de otras citocinas que hacen crecer y sobrevivir a los
 
@@ -2558,16 +2805,10 @@ una inmunodeficiencia muy grave.
 
 
 
-58
-Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
+74
+12. TEMAS 14 Y 15 · ADHESIÓN Y LINFOCITOS T EFECTORES
 
-
-
-
-59
-11. TEMAS 14 Y 15 · ADHESIÓN Y LINFOCITOS T EFECTORES
-
-11.1 Ilustra y describe la activación de células T CD4 en el caso de Th1 y
+12.1 Ilustra y describe la activación de células T CD4 en el caso de Th1 y
 
 la acción efectora de sus moléculas
 
@@ -2613,7 +2854,7 @@ refuerza T-bet, e inhibe el programa Th2.
 
 
 
-60
+75
 El IFN-γ es la principal citocina efectora del Th1, y su acción principal es la activación
 
 clásica del macrófago: el macrófago aumenta su producción de especies reactivas de
@@ -2634,13 +2875,16 @@ clásica del macrófago. Si esta respuesta se dirige contra lo propio o se manti
 
 demasiado, contribuye a la autoinmunidad y la inflamación crónica.
 
-Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
+
+
+
+76
+Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
 
 
 
 
-61
-11.2 ¿Cómo llega un linfocito T virgen a un ganglio linfático?
+12.2 ¿Cómo llega un linfocito T virgen a un ganglio linfático?
 
 📝 Es el ejemplo literal de pregunta que pone la profesora: explicar el proceso con las
 moléculas de cada etapa.
@@ -2665,7 +2909,11 @@ linfáticos aferentes. Para salir de la sangre, el linfocito sigue una secuencia
 
 que cada uno prepara el siguiente, guiado por su código de homing.
 
-Primero, la L-selectina (CD62L) del linfocito se une a PNAd de las HEV; son uniones
+
+
+
+77
+Primero, la L-selectina (CD62L) del linfocito se une a PNAd de las HEV; son uniones
 
 débiles y reversibles, así que el linfocito no se para, sino que rueda. Mientras rueda, su
 
@@ -2691,23 +2939,22 @@ sale por el linfático eferente; si lo reconoce, aumenta CD69, que hace desapare
 
 S1PR1, y se queda mientras se activa y se multiplica.
 
-
-
-
-62
-Si un linfocito rueda pero no se adhiere firmemente, el problema está en la activación de
+Si un linfocito rueda pero no se adhiere firmemente, el problema está en la activación de
 
 las integrinas: falta la señal de la quimiocina o fallan las propias integrinas (como en la LAD
 
 I), y el linfocito se suelta y sigue por la sangre.
 
-Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
+
+
+
+78
+Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
 
 
 
 
-63
-11.3 ¿Cuál es la función de los linfocitos T citotóxicos CD8? Describa el
+12.3 ¿Cuál es la función de los linfocitos T citotóxicos CD8? Describa el
 
 mecanismo de acción de las moléculas efectoras liberadas por los CTL
 
@@ -2736,7 +2983,11 @@ gracias a la IL-2 y se diferencia en CTL. Ya en el tejido, reconoce a la célula
 
 presenta el mismo péptido y la mata sin necesidad de coestimulación.
 
-El CTL mata de forma dirigida, para no dañar el tejido sano. El TCR reconoce el péptido
+
+
+
+79
+El CTL mata de forma dirigida, para no dañar el tejido sano. El TCR reconoce el péptido
 
 en el MHC-I de la diana, con ayuda de CD8, y se forma una sinapsis inmunológica. El CTL
 
@@ -2756,11 +3007,7 @@ caspasa-3, que activa la enzima que fragmenta el ADN, o daña la mitocondria, qu
 
 citocromo c, que también activa la cascada de caspasas.
 
-
-
-
-64
-El CTL también mata con FasL, que se une a Fas de la diana; Fas recluta a FADD, que atrae
+El CTL también mata con FasL, que se une a Fas de la diana; Fas recluta a FADD, que atrae
 
 a la caspasa-8, que activa las caspasas efectoras. La diferencia es que aquí no se introduce
 
@@ -2768,12 +3015,16 @@ nada: la señal empieza en un receptor de la superficie (vía extrínseca). Adem
 
 fabrican IFN-γ, que activa a los macrófagos, y TNF.
 
-Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
+
+
+
+80
+Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
 
 
 
 
-11.4 Agotamiento de los linfocitos T CD8
+12.4 Agotamiento de los linfocitos T CD8
 
 📝 Ha caído en: E19 (corta), F21 (corta), PT1, PT2 (4 veces). Está en los dos exámenes
 oficiales.
@@ -2794,10 +3045,7 @@ mueren y quedan células de memoria, que sobreviven gracias a la IL-7 y la IL-15
 
 capaces de responder más rápido ante una nueva exposición.
 
-
-
-65
-Pero si el antígeno persiste, como en algunas infecciones víricas crónicas o en los
+Pero si el antígeno persiste, como en algunas infecciones víricas crónicas o en los
 
 tumores, el CD8 recibe una estimulación repetida por su TCR, y esa estimulación
 
@@ -2805,7 +3053,10 @@ continua lleva al agotamiento funcional. El linfocito agotado sigue vivo, pero v
 
 función de forma progresiva.
 
-La característica principal del CD8 agotado es que expresa receptores inhibidores, sobre
+
+
+81
+La característica principal del CD8 agotado es que expresa receptores inhibidores, sobre
 
 todo PD-1. PD-1 aparece de forma normal en los linfocitos activados como freno, y al
 
@@ -2836,13 +3087,13 @@ estimulación repetida, PD-1 y pérdida de proliferación, citocinas y citotoxic
 
 
 
-66
+82
 Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
 
 
 
 
-11.5 Las 3 señales de las APC para la expansión clonal y la diferenciación
+12.5 Las 3 señales de las APC para la expansión clonal y la diferenciación
 
 del T
 
@@ -2872,7 +3123,7 @@ deciden el tipo de efector.
 
 
 
-67
+83
 Con la señal 2 sola no pasa nada. Con la señal 1 sola, el linfocito puede entrar en anergia:
 
 sigue vivo pero no responde a ese antígeno; es un mecanismo de tolerancia periférica,
@@ -2901,13 +3152,16 @@ La señal 3 decide el destino del T CD4: IL-12 lo convierte en Th1 (T-bet), IL-4
 
 (FoxP3).
 
-Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
+
+
+
+84
+Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
 
 
 
 
-68
-11.6 Definición de los linfocitos T CD4 Th2, sus moléculas efectoras y
+12.6 Definición de los linfocitos T CD4 Th2, sus moléculas efectoras y
 
 funciones
 
@@ -2928,7 +3182,11 @@ dendrítica, con señal 1 (TCR y péptido–MHC-II) y señal 2 (CD28 y B7), y su
 
 la señal 3, es decir, las citocinas presentes durante la activación.
 
-El programa Th2 aparece frente a helmintos y alérgenos. La citocina que lo induce es la IL-
+
+
+
+85
+El programa Th2 aparece frente a helmintos y alérgenos. La citocina que lo induce es la IL-
 
 4, que activa el factor de transcripción GATA-3, que consolida el programa Th2. Como la
 
@@ -2960,20 +3218,21 @@ IL-9 y participan frente a parásitos y en la alergia.
 
 
 
-69
+
+86
 Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
 
 
 
 
-11.7 Vías de la apoptosis (perforina/granzimas y Fas/FasL)
+12.7 Vías de la apoptosis (perforina/granzimas y Fas/FasL)
 
 📝 Ha caído en: PT1, PT2 (2 veces).
-Esta pregunta se repite en el Tema 22 (pregunta 18.1): está resuelta allí, en su versión más completa.
+Esta pregunta se repite en el Tema 22 (pregunta 19.1): está resuelta allí, en su versión más completa.
 
 
 
-11.8 ¿Por qué un linfocito T virgen y uno efector tienen patrones de
+12.8 ¿Por qué un linfocito T virgen y uno efector tienen patrones de
 
 migración diferentes?
 
@@ -2995,7 +3254,7 @@ distintos.
 
 
 
-70
+87
 El destino de un linfocito depende de la combinación de selectina, receptor de
 
 quimiocina e integrina que expresa: es su código de homing. El linfocito T virgen lleva el
@@ -3035,10 +3294,10 @@ los de memoria efectora mantienen el de los tejidos.
 
 
 
-71
-12. TEMA 16 · GENERACIÓN DE LINFOCITOS B EFECTORES
+88
+13. TEMA 16 · GENERACIÓN DE LINFOCITOS B EFECTORES
 
-12.1 Respuesta humoral timo-dependiente y timo-independiente (TI-1 y
+13.1 Respuesta humoral timo-dependiente y timo-independiente (TI-1 y
 
 TI-2)
 
@@ -3081,7 +3340,7 @@ maduración de la afinidad y poca memoria.
 
 
 
-72
+89
 Hay dos tipos. Los TI-1, como el LPS de las gramnegativas, combinan la señal del BCR con
 
 la de un TLR (el TLR4). A dosis baja solo activan a los linfocitos B específicos, pero a dosis
@@ -3103,8 +3362,8 @@ Esquema para dibujar en el examen (para copiarlo a mano junto a la respuesta):
 
 
 
-73
-12.2 Dos señales de activación del linfocito B con antígeno timo-
+90
+13.2 Dos señales de activación del linfocito B con antígeno timo-
 
 dependiente y timo-independiente
 
@@ -3130,11 +3389,7 @@ antígeno. Al recibirla, el linfocito B sube Bcl-2 para sobrevivir, MHC-II y B7 
 
 los receptores de citocinas y CCR7 para migrar hacia la zona T.
 
-
-
-
-74
-La segunda señal depende del antígeno. Con un antígeno timo-dependiente, una
+La segunda señal depende del antígeno. Con un antígeno timo-dependiente, una
 
 proteína, la aporta un linfocito T cooperador. El linfocito B internaliza el antígeno y
 
@@ -3148,7 +3403,11 @@ la memoria. Es una cooperación cognada: el linfocito B y el T reconocen el mism
 
 antígeno, aunque distintos epítopos.
 
-Con un antígeno timo-independiente, la segunda señal no la da un linfocito T. En los TI-1,
+
+
+
+91
+Con un antígeno timo-independiente, la segunda señal no la da un linfocito T. En los TI-1,
 
 como el LPS, la da un receptor innato del propio linfocito B, el TLR4; a dosis alta esta
 
@@ -3167,8 +3426,8 @@ Esquema para dibujar en el examen (para copiarlo a mano junto a la respuesta):
 
 
 
-75
-12.3 Papel de CD40L en la activación del linfocito B
+92
+13.3 Papel de CD40L en la activación del linfocito B
 
 📝 Ha caído en: PT2.
 En los apuntes: Tema 16, apartados 5.1 a 5.3, 6.1, 6.2 y 7.2.
@@ -3223,13 +3482,13 @@ independientes, que no dependen del linfocito T, se conservan.
 
 
 
-76
+93
 Esquema para dibujar en el examen (para copiarlo a mano junto a la respuesta):
 
 
 
 
-12.4 El centro germinal y la maduración de la afinidad
+13.4 El centro germinal y la maduración de la afinidad
 
 📝 Pregunta probable (de práctica).
 En los apuntes: Tema 16, apartados 5.3, 6.1 y 6.2.
@@ -3256,7 +3515,7 @@ un BCR algo distinto: la zona oscura genera variantes, pero no las selecciona.
 
 
 
-77
+94
 Después los linfocitos bajan CXCR4, suben CXCR5 y pasan a la zona clara, donde se llaman
 
 centrocitos. Allí la selección tiene dos filtros. El primero es capturar antígeno de las
@@ -3292,8 +3551,8 @@ Esquema para dibujar en el examen (para copiarlo a mano junto a la respuesta):
 
 
 
-78
-12.5 Funciones efectoras de los anticuerpos
+95
+13.5 Funciones efectoras de los anticuerpos
 
 📝 Pregunta probable (de práctica).
 En los apuntes: Tema 16, apartados 9.1 a 9.7.
@@ -3340,7 +3599,7 @@ membrana puede lisar la célula.
 
 
 
-79
+96
 Por último, la IgE se une con alta afinidad al FcεRI de los mastocitos antes de que llegue el
 
 antígeno. Cuando un antígeno multivalente entrecruza varias IgE, el mastocito degranula
@@ -3354,10 +3613,10 @@ Esquema para dibujar en el examen (para copiarlo a mano junto a la respuesta):
 
 
 
-80
-13. TEMA 17 · SISTEMA INMUNE ASOCIADO A MUCOSAS
+97
+14. TEMA 17 · SISTEMA INMUNE ASOCIADO A MUCOSAS
 
-13.1 Explica el GALT
+14.1 Explica el GALT
 
 📝 Ha caído en: PT2.
 En los apuntes: Tema 17, apartados 1.1, 2.1, 2.2, 4.1, 4.2 y 6.1.
@@ -3398,7 +3657,7 @@ mesentérico.
 
 
 
-81
+98
 En la placa de Peyer y en el ganglio mesentérico tiene lugar la fase inductora. Según el
 
 contexto se generan linfocitos B que cambian a IgA, Th17 que refuerzan la barrera con IL-
@@ -3420,8 +3679,8 @@ Esquema para dibujar en el examen (para copiarlo a mano junto a la respuesta):
 
 
 
-82
-13.2 La IgA secretora: producción, transporte por el pIgR y funciones
+99
+14.2 La IgA secretora: producción, transporte por el pIgR y funciones
 
 📝 Pregunta probable (de práctica).
 En los apuntes: Tema 17, apartados 5.1, 8.1, 8.2 y 8.3.
@@ -3446,7 +3705,7 @@ resultante es de menor afinidad, pero importante frente a la microbiota.
 
 
 
-83
+100
 Los plasmablastos vuelven a la lámina propia y allí la célula plasmática secreta IgA
 
 dimérica: dos unidades unidas por la cadena J, que es la señal estructural para su
@@ -3482,14 +3741,14 @@ Esquema para dibujar en el examen (para copiarlo a mano junto a la respuesta):
 
 
 
-84
-13.3 Tolerancia oral y mecanismos de supresión de las Treg
+101
+14.3 Tolerancia oral y mecanismos de supresión de las Treg
 
-Esta pregunta se repite en el Tema 22 (pregunta 18.2): está resuelta allí, en su versión más completa.
+Esta pregunta se repite en el Tema 22 (pregunta 19.2): está resuelta allí, en su versión más completa.
 
 
 
-13.4 El homing intestinal y los linfocitos intraepiteliales
+14.4 El homing intestinal y los linfocitos intraepiteliales
 
 📝 Pregunta probable (de práctica).
 En los apuntes: Tema 17, apartados 6.1, 6.2 y 7.1.
@@ -3521,7 +3780,7 @@ intestino y se usa para frenar la inflamación intestinal crónica.
 
 
 
-85
+102
 Los IEL son sobre todo CD8⁺ y T γδ, y actúan con dos lógicas. El IEL convencional, con
 
 TCRαβ y CD8αβ, reconoce la infección: la célula epitelial infectada por un virus presenta
@@ -3545,12 +3804,12 @@ Esquema para dibujar en el examen (para copiarlo a mano junto a la respuesta):
 
 
 
-86
-14. TEMA 18 · RESPUESTA INNATA Y RESPUESTA
+103
+15. TEMA 18 · RESPUESTA INNATA Y RESPUESTA
 
 INFLAMATORIA
 
-14.1 Defina y nombre PRR y PAMP
+15.1 Defina y nombre PRR y PAMP
 
 📝 Ha caído en: PT1 y PT2.
 En los apuntes: Tema 18, apartados 2.1 a 2.7. Esta pregunta también se relaciona con el Tema 4 (fagocitos y
@@ -3575,7 +3834,7 @@ los cristales.
 
 
 
-87
+104
 Los PRR (receptores de reconocimiento de patrones) son los receptores de la inmunidad
 
 innata que reconocen PAMP y DAMP. Están codificados en la línea germinal y tienen poca
@@ -3615,14 +3874,14 @@ aparece la señal decide qué receptor la detecta y qué respuesta se produce.
 
 
 
-88
+105
 Esquema para dibujar en el examen (para copiarlo a mano junto a la respuesta):
 
 
 
 
-89
-14.2 La inflamación aguda: mediadores y signos cardinales
+106
+15.2 La inflamación aguda: mediadores y signos cardinales
 
 📝 Pregunta probable (de práctica).
 En los apuntes: Tema 18, apartados 5.1 a 5.6.
@@ -3675,7 +3934,7 @@ encierran el foco.
 
 
 
-90
+107
 Ya en el tejido, los neutrófilos fagocitan y destruyen a los microbios en el fagolisosoma y
 
 pueden liberar NET, redes de ADN, histonas y proteínas de los gránulos que los atrapan. La
@@ -3689,8 +3948,8 @@ Esquema para dibujar en el examen (para copiarlo a mano junto a la respuesta):
 
 
 
-91
-14.3 Efectos sistémicos de la inflamación: fase aguda y exceso de TNF-α
+108
+15.3 Efectos sistémicos de la inflamación: fase aguda y exceso de TNF-α
 
 📝 Pregunta probable (de práctica).
 En los apuntes: Tema 18, apartados 6.1 a 6.4.
@@ -3729,7 +3988,7 @@ marcadores de inflamación.
 
 
 
-92
+109
 Si el TNF-α se produce en exceso en toda la circulación, como en una infección grave, la
 
 respuesta pasa de protectora a patológica. En el corazón y los vasos reduce el
@@ -3753,8 +4012,8 @@ Esquema para dibujar en el examen (para copiarlo a mano junto a la respuesta):
 
 
 
-93
-14.4 Los NLR y el inflamasoma
+110
+15.4 Los NLR y el inflamasoma
 
 📝 Pregunta probable (de práctica).
 En los apuntes: Tema 18, apartados 2.3, 2.4 y 2.5.
@@ -3787,7 +4046,7 @@ es un NLR sino un sensor de ADN del citosol, también forma un inflamasoma.
 
 
 
-94
+111
 El inflamasoma de NLRP3 necesita dos señales. La señal 1 o de primado llega por un
 
 TLR que activa NF-κB: la célula fabrica pro-IL-1β y NLRP3, todavía inactivos. La señal 2 o
@@ -3813,12 +4072,12 @@ Esquema para dibujar en el examen (para copiarlo a mano junto a la respuesta):
 
 
 
-95
-15. TEMA 19 · INMUNIDAD ADAPTATIVA, MEMORIA Y
+112
+16. TEMA 19 · INMUNIDAD ADAPTATIVA, MEMORIA Y
 
 VACUNAS
 
-15.1 Propiedades esenciales de la respuesta inmune adaptativa
+16.1 Propiedades esenciales de la respuesta inmune adaptativa
 
 📝 Ha caído en: PT1 y PT2.
 En los apuntes: Tema 19, apartados 1.1, 1.2, 2.3, 3.1 y 3.2. La pregunta también se relaciona con el Tema 1
@@ -3863,7 +4122,7 @@ En esta propiedad se basa la vacunación.
 
 
 
-96
+113
 La tercera es la autolimitación. Cuando el antígeno se elimina, los estímulos de activación
 
 desaparecen y la respuesta se contrae: la mayoría de los efectores muere por apoptosis y
@@ -3878,19 +4137,15 @@ La cuarta es la tolerancia a lo propio. Los clones capaces de reaccionar fuertem
 
 a antígenos propios se eliminan o se controlan, de modo que la respuesta distingue lo
 
-propio de lo ajeno. Además, la adaptativa se activa en dos lugares: el T virgen se activa en
-
-el ganglio, donde la célula dendrítica le presenta el antígeno con coestimulación y
-
-citocinas, y los efectores actúan después en el tejido infectado.
+propio de lo ajeno.
 
 Esquema para dibujar en el examen (para copiarlo a mano junto a la respuesta):
 
 
 
 
-97
-15.2 Tipos de inmunización: activa y pasiva, natural y artificial
+114
+16.2 Tipos de inmunización: activa y pasiva, natural y artificial
 
 📝 Pregunta probable (de práctica).
 En los apuntes: Tema 19, apartados 4.3, 4.4 y 4.5.
@@ -3916,11 +4171,7 @@ inmediata, porque los anticuerpos neutralizan en cuanto llegan, pero es transito
 
 (semanas o meses), porque se van eliminando y no se generan clones de memoria propios.
 
-
-
-
-98
-La segunda pregunta es la vía de adquisición: natural (por infección o por transferencia
+La segunda pregunta es la vía de adquisición: natural (por infección o por transferencia
 
 materna) o artificial (por una vacuna, un suero o una inmunoglobulina). Salen cuatro
 
@@ -3936,7 +4187,11 @@ durante sus primeros meses. La pasiva artificial es la administración de sueros
 
 antitoxinas o inmunoglobulinas.
 
-La pasiva tiene sentido en tres situaciones. En las inmunodeficiencias, cuando el individuo
+
+
+
+115
+La pasiva tiene sentido en tres situaciones. En las inmunodeficiencias, cuando el individuo
 
 no puede generar una respuesta protectora propia. Frente a toxinas y venenos, cuando el
 
@@ -3950,16 +4205,13 @@ y la pasiva cuando necesitamos proteger ya. Las dos son específicas, pero solo 
 
 construye memoria inmunológica.
 
-
-
-
-99
-Esquema para dibujar en el examen (para copiarlo a mano junto a la respuesta):
+Esquema para dibujar en el examen (para copiarlo a mano junto a la respuesta):
 
 
 
 
-15.3 Las vacunas de ARNm: mecanismo y diseño
+116
+16.3 Las vacunas de ARNm: mecanismo y diseño
 
 📝 Pregunta probable (de práctica).
 En los apuntes: Tema 19, apartados 5.2 y 5.4.
@@ -3971,11 +4223,7 @@ genética: en lugar del antígeno se inyecta la secuencia que lo codifica, y son
 
 hospedador las que lo fabrican. Están aprobadas para la COVID-19.
 
-
-
-
-100
-El ARNm va encapsulado en nanopartículas lipídicas (LNP), que lo protegen de la
+El ARNm va encapsulado en nanopartículas lipídicas (LNP), que lo protegen de la
 
 degradación, facilitan su entrada por endocitosis y favorecen su liberación al citoplasma.
 
@@ -4009,7 +4257,11 @@ antígeno y la cola poly(A) aumentan la estabilidad, la vida media y el reconoci
 
 ribosoma. Tercero, entregarlo al citoplasma mediante las LNP.
 
-Frente a las vacunas de subunidades, que dan sobre todo anticuerpos, el ARNm induce a la
+
+
+
+117
+Frente a las vacunas de subunidades, que dan sobre todo anticuerpos, el ARNm induce a la
 
 vez anticuerpos y CTL, y frente a las vacunas de ADN, de primera generación, produce
 
@@ -4017,16 +4269,13 @@ cantidades suficientes de inmunógeno. La secuencia es: detección innata, tradu
 
 antígeno, presentación por MHC-I y MHC-II, y respuesta de CTL, CD4 y anticuerpos.
 
-
-
-
-101
-Esquema para dibujar en el examen (para copiarlo a mano junto a la respuesta):
+Esquema para dibujar en el examen (para copiarlo a mano junto a la respuesta):
 
 
 
 
-15.4 Los adyuvantes y por qué puede fallar una vacuna
+118
+16.4 Los adyuvantes y por qué puede fallar una vacuna
 
 📝 Pregunta probable (de práctica).
 En los apuntes: Tema 19, apartados 5.1, 5.3 y 6.2.
@@ -4044,11 +4293,7 @@ de peligro. Un antígeno purificado, como un toxoide o una subunidad, apenas act
 
 innata y da una respuesta débil.
 
-
-
-
-102
-Actúan en tres pasos. Activan la innata: imitan señales de PAMP, interactúan con PRR y
+Actúan en tres pasos. Activan la innata: imitan señales de PAMP, interactúan con PRR y
 
 aumentan las citocinas y el reclutamiento local. Movilizan las APC: favorecen su activación
 
@@ -4080,7 +4325,11 @@ protectores son raros o difíciles de madurar; y que haga falta otra respuesta, 
 
 CD8⁺.
 
-El VIH reúne varias de ellas: su enorme diversidad (grupos M, N, O y P, subtipos y
+
+
+
+119
+El VIH reúne varias de ellas: su enorme diversidad (grupos M, N, O y P, subtipos y
 
 recombinantes), la variación dentro de cada paciente y los glicanos que tapan los epítopos
 
@@ -4090,19 +4339,15 @@ exige una respuesta de calidad, duradera, con cobertura antigénica y con los ef
 
 adecuados.
 
-
-
-
-103
-Esquema para dibujar en el examen (para copiarlo a mano junto a la respuesta):
+Esquema para dibujar en el examen (para copiarlo a mano junto a la respuesta):
 
 
 
 
-104
-16. TEMA 20 · INMUNIDAD FRENTE A LAS INFECCIONES
+120
+17. TEMA 20 · INMUNIDAD FRENTE A LAS INFECCIONES
 
-16.1 Respuesta inmunitaria frente a bacterias extracelulares y sus
+17.1 Respuesta inmunitaria frente a bacterias extracelulares y sus
 
 mecanismos de evasión
 
@@ -4143,7 +4388,7 @@ los Th1, con IFN-γ, potencian a los macrófagos.
 
 
 
-105
+121
 Las bacterias escapan evitando el reconocimiento (variación de antígenos y ocultación de
 
 PAMP), inactivando las células inmunes o resistiendo a los efectores: las cápsulas frenan
@@ -4167,8 +4412,8 @@ Esquema para dibujar en el examen (para copiarlo a mano junto a la respuesta):
 
 
 
-106
-16.2 Respuesta inmunitaria frente a bacterias intracelulares:
+122
+17.2 Respuesta inmunitaria frente a bacterias intracelulares:
 
 Mycobacterium tuberculosis
 
@@ -4203,7 +4448,7 @@ citosol, el CTL induce la apoptosis de la célula.
 
 
 
-107
+123
 Estas bacterias escapan controlando su compartimento: inhiben la formación del
 
 fagolisosoma (M. tuberculosis, Legionella), inactivan las especies reactivas (M. leprae, con el
@@ -4233,8 +4478,8 @@ Esquema para dibujar en el examen (para copiarlo a mano junto a la respuesta):
 
 
 
-108
-16.3 Respuesta antiviral y mecanismos de evasión de los virus
+124
+17.3 Respuesta antiviral y mecanismos de evasión de los virus
 
 📝 Pregunta probable (de práctica).
 En los apuntes: Tema 20, apartados 6.1 a 6.7.
@@ -4289,14 +4534,14 @@ través de CD94/NKG2A. Escapar bien exige neutralizar a la vez al CTL y a la NK.
 
 
 
-109
+125
 Esquema para dibujar en el examen (para copiarlo a mano junto a la respuesta):
 
 
 
 
-110
-16.4 Respuesta inmunitaria frente a hongos y helmintos
+126
+17.4 Respuesta inmunitaria frente a hongos y helmintos
 
 📝 Pregunta probable (de práctica).
 En los apuntes: Tema 20, apartados 4.1, 4.2, 5.2 y 5.3.
@@ -4347,16 +4592,16 @@ de antígenos.
 
 
 
-111
+127
 Esquema para dibujar en el examen (para copiarlo a mano junto a la respuesta):
 
 
 
 
-112
-17. TEMA 21 · REGULACIÓN POR MOLÉCULAS
+128
+18. TEMA 21 · REGULACIÓN POR MOLÉCULAS
 
-17.1 Diga las funciones de los siguientes inhibidores del complemento:
+18.1 Diga las funciones de los siguientes inhibidores del complemento:
 
 C1-INH, MCP, DAF, factor H, factor I, C4BP, CR1 y CD59
 
@@ -4403,14 +4648,12 @@ CR3 y CR4. Así se corta el bucle de amplificación sin perder la opsonización.
 
 
 
-113
+129
 En la fase terminal, el CD59 (protectina), anclado por GPI a la membrana propia, se une al
 
 complejo C5b-8 y bloquea el paso C8 → C9, de modo que el C9 no polimeriza y no se forma
 
-el poro. En el plasma, la vitronectina (antigua proteína S) y la clusterina secuestran el
-
-C5b-7 soluble para que no se inserte en las membranas.
+el poro.
 
 Estas proteínas las tienen nuestras células pero no los microbios, y por eso el
 
@@ -4425,8 +4668,8 @@ Esquema para dibujar en el examen (para copiarlo a mano junto a la respuesta):
 
 
 
-114
-17.2 Regulación de la respuesta humoral por anticuerpos: FcγRIIB y
+130
+18.2 Regulación de la respuesta humoral por anticuerpos: FcγRIIB y
 
 redes idiotípicas
 
@@ -4467,7 +4710,7 @@ activa la respuesta.
 
 
 
-115
+131
 El segundo mecanismo es el modelo de las redes idiotípicas, propuesto por Jerne. Parte
 
 de que la región variable de una inmunoglobulina es tan particular que puede ser
@@ -4491,8 +4734,8 @@ Esquema para dibujar en el examen (para copiarlo a mano junto a la respuesta):
 
 
 
-116
-17.3 Regulación de los linfocitos T: CTLA-4, PD-1 y linfocitos T
+132
+18.3 Regulación de los linfocitos T: CTLA-4, PD-1 y linfocitos T
 
 reguladores
 
@@ -4545,7 +4788,7 @@ y la microbiota.
 
 
 
-117
+133
 En conjunto, estos frenos permiten que la respuesta T sea eficaz sin dañar los tejidos
 
 propios, y que al final se contraiga conservando la memoria.
@@ -4555,7 +4798,7 @@ Esquema para dibujar en el examen (para copiarlo a mano junto a la respuesta):
 
 
 
-17.4 Señales activadoras e inhibidoras: motivos ITAM e ITIM
+18.4 Señales activadoras e inhibidoras: motivos ITAM e ITIM
 
 📝 Pregunta probable (de práctica).
 En los apuntes: Tema 21, apartados 5.1 a 5.3.
@@ -4570,7 +4813,7 @@ señal activadora o reclutar un freno.
 
 
 
-118
+134
 El ITAM tiene la secuencia YxxL/I – x₆₋₈ – YxxL/I, con dos tirosinas. Suele estar en cadenas
 
 asociadas al receptor: CD3 y ζ en el TCR, Igα/Igβ en el BCR y cadenas señalizadoras en el
@@ -4612,15 +4855,15 @@ intensidad y la duración de estas señales fijan su umbral de respuesta.
 
 
 
-119
+135
 Esquema para dibujar en el examen (para copiarlo a mano junto a la respuesta):
 
 
 
 
-18. TEMA 22 · REGULACIÓN POR CÉLULAS Y SISTEMAS
+19. TEMA 22 · REGULACIÓN POR CÉLULAS Y SISTEMAS
 
-18.1 Vías de la apoptosis
+19.1 Vías de la apoptosis
 
 📝 Ha caído en: PT1, PT2.
 En los apuntes: Tema 22, apartados 4.1 a 4.3. La versión centrada en la citotoxicidad del CTL (perforina y granzimas)
@@ -4649,7 +4892,7 @@ al citosol, donde se une a Apaf-1 y forma el apoptosoma. Este complejo activa la
 procaspasa-9, y la caspasa-9 activa a su vez a la caspasa-3, que ejecuta la apoptosis.
 
 
-120
+136
 La vía extrínseca empieza en un receptor de superficie y no en la mitocondria. El FasL,
 
 expresado por los linfocitos T activados y los CTL, se une al receptor Fas (CD95) de la célula
@@ -4683,8 +4926,8 @@ Esquema para dibujar en el examen (para copiarlo a mano junto a la respuesta):
 
 
 
-121
-18.2 Linfocitos T reguladores: origen, identidad y mecanismos de
+137
+19.2 Linfocitos T reguladores: origen, identidad y mecanismos de
 
 supresión
 
@@ -4733,7 +4976,7 @@ maduración de la DC.
 
 
 
-122
+138
 Su importancia se demuestra en el síndrome IPEX, un defecto de FOXP3 ligado al X que
 
 provoca una autoinmunidad multiorgánica precoz con enteropatía, eczema y
@@ -4751,7 +4994,7 @@ Esquema para dibujar en el examen (para copiarlo a mano junto a la respuesta):
 
 
 
-18.3 Tolerancia central y periférica
+19.3 Tolerancia central y periférica
 
 📝 Pregunta probable (de práctica).
 En los apuntes: Tema 22, apartados 2.1, 2.2 y 3.1.
@@ -4766,7 +5009,7 @@ dos niveles.
 
 
 
-123
+139
 La tolerancia central tiene lugar en los órganos linfoides primarios. En el timo, los
 
 timocitos se prueban frente a los péptidos propios presentados en el MHC. En la corteza,
@@ -4814,13 +5057,13 @@ síndrome IPEX (sin Treg funcionales) o en el ALPS (sin deleción por Fas).
 
 
 
-124
+140
 Esquema para dibujar en el examen (para copiarlo a mano junto a la respuesta):
 
 
 
 
-18.4 Regulación por sistemas: eje neuroendocrino e inmunosenescencia
+19.4 Regulación por sistemas: eje neuroendocrino e inmunosenescencia
 
 📝 Pregunta probable (de práctica).
 En los apuntes: Tema 22, apartados 5.1, 5.2, 6.1 y 6.2.
@@ -4853,7 +5096,7 @@ modulan además la inmunidad.
 
 
 
-125
+141
 Con la edad aparece la inmunosenescencia, una remodelación de la inmunidad innata y
 
 adaptativa que reduce la respuesta frente a antígenos nuevos. La causa principal en los
@@ -4883,6 +5126,6 @@ Esquema para dibujar en el examen (para copiarlo a mano junto a la respuesta):
 
 
 
-126
-127
+142
+143
 

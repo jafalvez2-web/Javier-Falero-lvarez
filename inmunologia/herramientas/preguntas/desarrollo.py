@@ -63,10 +63,17 @@ DIBUJOS = {
 }
 
 
+ANCHO = {("T1-15", "11.8"): 12}
+SIN_ESQUEMA = {("T1-15", "10.7")}   # el dibujo 3D ya enseña lo mismo y el esquema dejaba una página casi vacía
+
+
 def con_dibujo(clave, cuerpo):
+    if clave in SIN_ESQUEMA:
+        k = next(i for i, c in enumerate(cuerpo) if c.startswith("N: Esquema para dibujar"))
+        cuerpo = cuerpo[:k] + cuerpo[k + 2:]
     if clave not in DIBUJOS:
         return cuerpo
-    img = f"IMG: {_D}{DIBUJOS[clave]}.png | | 15"
+    img = f"IMG: {_D}{DIBUJOS[clave]}.png | | {ANCHO.get(clave, 15)}"
     k = next((i for i, c in enumerate(cuerpo) if c.startswith("N: Esquema para dibujar")), len(cuerpo))
     return cuerpo[:k] + [img] + cuerpo[k:]
 
@@ -155,8 +162,7 @@ def main():
     out = ["CFG: sin_saltos, indice_h1",
            "# Generado por herramientas/preguntas/desarrollo.py: no editar a mano.",
            "T: PREGUNTAS DE DESARROLLO · TEMAS 1 A 22",
-           "N: Solo las preguntas de desarrollo, resueltas con los apuntes. Las repetidas se resuelven en el "
-           "tema posterior; en el anterior queda el título con una nota."]
+           "N: Las preguntas repetidas se resuelven solo en el tema posterior."]
     # número que tendrá cada pregunta en el documento
     numero, tema_de = {}, {}
     for k, (tit, qs) in enumerate(temas, 1):

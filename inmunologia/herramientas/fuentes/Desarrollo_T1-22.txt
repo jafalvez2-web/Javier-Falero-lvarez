@@ -1,7 +1,7 @@
 CFG: sin_saltos, indice_h1
 # Generado por herramientas/preguntas/desarrollo.py: no editar a mano.
 T: PREGUNTAS DE DESARROLLO · TEMAS 1 A 22
-N: Solo las preguntas de desarrollo, resueltas con los apuntes. Las repetidas se resuelven en el tema posterior; en el anterior queda el título con una nota.
+N: Las preguntas repetidas se resuelven solo en el tema posterior.
 
 H1: 1. TEMA 1 · INTRODUCCIÓN AL SISTEMA INMUNITARIO
 H2: 1.1 Propiedades esenciales de la respuesta inmune adaptativa
@@ -448,8 +448,6 @@ P: Esto explica cómo arranca la expansión de los T. Cuando un linfocito T reco
 P: Una de las piezas del receptor de la IL-2 es la **cadena gamma común (γc)**, que también forma parte de los receptores de otras citocinas que hacen crecer y sobrevivir a los linfocitos: la **IL-4, la IL-7 y la IL-15**. Compartir pieza explica que varias citocinas hagan cosas parecidas y, sobre todo, que si falla esa pieza fallen todas a la vez.
 P: Un defecto en la γc no elimina las citocinas, sino **la pieza que todas necesitan para dar su señal**. Dos de ellas explican lo que ocurre: la **IL-7** es imprescindible para formar **linfocitos T** (y mantiene vivos a los T vírgenes) y la **IL-15** para formar **NK**. Así que sin γc no hay ni T ni NK, y los B, aunque existen, no funcionan bien sin la ayuda de los T. Es la **X-SCID** (inmunodeficiencia combinada grave ligada al X, porque el gen está en el cromosoma X), una inmunodeficiencia muy grave.
 IMG: inmunologia/herramientas/fuentes/fig_DES/il2r.png | | 15
-N: Esquema para dibujar en el examen (cópialo a mano junto a la respuesta):
-IMG: inmunologia/herramientas/fuentes/esquemas/T13_il2r.png | | 14
 
 H1: 12. TEMAS 14 Y 15 · ADHESIÓN Y LINFOCITOS T EFECTORES
 H2: 12.1 Ilustra y describe la activación de células T CD4 en el caso de Th1 y la acción efectora de sus moléculas
@@ -533,7 +531,7 @@ P: El destino de un linfocito depende de la **combinación de selectina, recepto
 P: Cuando el linfocito se activa, **cambia su código**: **pierde la L-selectina y CCR7**, así que ya no puede entrar en el ganglio, y gana moléculas para ir a los tejidos inflamados. Ahora rueda sobre la **E- y la P-selectina** del endotelio activado por TNF e IL-1, sigue las quimiocinas del tejido inflamado y se adhiere con **VLA-4 a VCAM-1** y con **LFA-1 a ICAM-1**. Por eso el virgen recircula por los ganglios y el efector va a donde está la infección.
 P: Además, el código del efector depende de **dónde se activó**. Los activados en los ganglios del intestino adquieren **α4β7**, que se une a **MAdCAM-1** del endotelio intestinal; los activados en los ganglios de la piel adquieren **CLA**, que se une a la **E-selectina** de la piel. Así, **tejido diferente, código diferente**, y cada efector vuelve al tejido donde se encontró el antígeno.
 P: Tras la infección, los de **memoria central** recuperan el patrón del virgen (**CCR7 y CD62L**), y los de **memoria efectora** mantienen el de los tejidos.
-IMG: inmunologia/herramientas/fuentes/fig_T17/05_homing.png | | 15
+IMG: inmunologia/herramientas/fuentes/fig_T17/05_homing.png | | 12
 
 H1: 13. TEMA 16 · GENERACIÓN DE LINFOCITOS B EFECTORES
 H2: 13.1 Respuesta humoral timo-dependiente y timo-independiente (TI-1 y TI-2)
