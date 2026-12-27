@@ -98,11 +98,15 @@ A('''<h3>Receptores asociados a proteínas G</h3>
 <ol>
 <li><b>Reposo.</b> La subunidad α tiene GDP y está unida al dímero βγ: el trímero está inactivo.</li>
 <li><b>Se une el ligando al receptor.</b> El receptor activado hace que la subunidad α <b>baje su afinidad por el GDP y aumente su afinidad por el GTP</b>: suelta el GDP y coge un GTP (en el citosol hay mucho más GTP que GDP).</li>
+</ol>
+''')
+A(fig(F.fig_ciclo_G((1, 2)), 'Los dos primeros pasos del ciclo: en reposo la subunidad α tiene GDP y está unida al dímero βγ; al unirse el ligando, el receptor activo hace que α suelte el GDP y coja un GTP.'))
+A('''<ol start="3">
 <li><b>Con el GTP, la proteína G está activa.</b> La α-GTP se separa del dímero βγ, y cada parte va a actuar sobre sus <b>efectores</b> (enzimas o canales). La α tiene efecto siempre; el dímero βγ, a veces sí y a veces no.</li>
 <li><b>Se apaga sola.</b> La subunidad α tiene <b>actividad GTPasa intrínseca</b>: hidroliza su propio GTP a GDP + fosfato. Por eso la señal tiene un tiempo de activación limitado. La α-GDP vuelve a ser inactiva, se une otra vez al βγ y el trímero espera otro receptor activado.</li>
 </ol>
 ''')
-A(fig(F.fig_ciclo_G(), 'El ciclo de la proteína G heterotrimérica en cuatro viñetas, sobre la membrana: reposo con GDP, activación por el receptor (cambio de GDP por GTP), separación de α-GTP y βγ que actúan sobre sus efectores, e hidrólisis del GTP, que la devuelve al reposo.'))
+A(fig(F.fig_ciclo_G((3, 4), columna=True), 'Los dos últimos pasos: α-GTP y βγ se separan y actúan sobre sus efectores; después α hidroliza su GTP y vuelve a unirse a βγ, lista para otra vuelta.'))
 
 A('''<h3>El dímero βγ actuando directamente: el canal GIRK</h3>
 <p>El caso más sencillo de proteína G no necesita ningún segundo mensajero en el citoplasma. En el corazón, la acetilcolina que libera el <b>nervio vago</b> se une al <b>receptor muscarínico M<sub>2</sub></b>, que activa una proteína G<sub>i</sub>. El dímero βγ que se suelta se une directamente al <b>canal de K⁺ GIRK</b> (canal de K⁺ activado por proteína G, de rectificación interna) y lo abre. Sale K⁺ y la célula se <b>hiperpolariza</b>: aumenta la permeabilidad al K⁺, así que el potencial se acerca a E<sub>K</sub>. Solo intervienen tres moléculas (receptor, proteína G y canal), y todo ocurre en la membrana. Se volverá a ver en el corazón: es cómo el vago frena el ritmo cardíaco.</p>

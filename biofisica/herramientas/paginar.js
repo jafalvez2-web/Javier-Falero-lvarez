@@ -38,6 +38,9 @@
     }
 
     // ---- bloques ----
+    // Una explicación es todo el texto que va hasta su dibujo (incluido): no se separa.
+    // Un apartado (h3) va con su explicación entera; sin dibujo, con todo su texto.
+    function dosPuntos(u) { return u && /^(P|DIV)$/.test(u.tagName) && /:\s*$/.test(u.textContent); }
     var blocks = [], i = 0;
     while (i < units.length) {
       var u = units[i];
@@ -45,31 +48,17 @@
         blocks.push({ items: [u], h2: u.tagName === 'H2' }); i++;
         continue;
       }
-      if (isHead(u)) {
-        // h3 + texto de entrada + primer dibujo (como mucho 4 piezas)
-        var g = [u], k = i + 1;
-        while (k < units.length && g.length < 5 && !isHead(units[k])) {
-          g.push(units[k]); k++;
-          if (isFloat(units[k - 1])) break;
+      var g = [u], k = i + 1;
+      if (!isFloat(u) || isFig(u) && esLeer(units[k])) {
+        while (k < units.length && !/^H[1-3]$/.test(units[k].tagName)) {
+          var x = units[k];
+          g.push(x); k++;
+          if (isFloat(x) && !esLeer(units[k]) && !(x.tagName === 'TABLE' && units[k] && isFig(units[k]))) break;
         }
-        if (!isFloat(g[g.length - 1])) g = g.slice(0, 2);   // sin dibujo cerca: título + 1 párrafo
-        blocks.push({ items: g, sub: true, alt: [u, units[i + 1]].filter(Boolean) });
-        i += g.length; continue;
+        // si no se llegó a ningún dibujo, el texto suelto se queda hasta el siguiente apartado
       }
-      // un párrafo que presenta un dibujo va pegado a él (texto y dibujo se leen juntos)
-      if (u.tagName === 'P' && units[i + 1] && isFig(units[i + 1])) {
-        var gg = [u, units[i + 1]], kk = i + 2;
-        // y la explicación «Cómo leer…» que va justo debajo del dibujo, también
-        if (esLeer(units[kk])) { gg.push(units[kk]); kk++; if (units[kk] && isFig(units[kk])) gg.push(units[kk]); }
-        blocks.push({ items: gg }); i += gg.length; continue;
-      }
-      // diapositiva + «Cómo leer…» + dibujo 3D: se leen juntos
-      if (isFig(u) && esLeer(units[i + 1])) {
-        var g3 = [u, units[i + 1]];
-        if (units[i + 2] && isFig(units[i + 2])) g3.push(units[i + 2]);
-        blocks.push({ items: g3 }); i += g3.length; continue;
-      }
-      blocks.push({ items: [u] }); i++;
+      blocks.push({ items: g, sub: isHead(u), alt: [u, units[i + 1]].filter(Boolean) });
+      i = k;
     }
     // un h2 siempre va con el bloque que le sigue
     for (var b = blocks.length - 2; b >= 0; b--) {
@@ -131,7 +120,7 @@
       return false;
     }
     function colocar(list) {
-      if (put(list) || reducirHasta(list, 0.85)) { page._bloques.push(list); return true; }
+      if (put(list) || reducirHasta(list, 0.6)) { page._bloques.push(list); return true; }
       return false;
     }
 
@@ -145,7 +134,9 @@
       for (var c = items.length - 1; c >= 1; c--) {
         if (isHead(items[c - 1])) continue;
         if (isHead(items[0]) && c <= 2) continue;   // un título con una sola línea no se queda solo al pie
-        if (estricto && isFig(items[c]) && items[c - 1].tagName === 'P') continue;
+        if (dosPuntos(items[c - 1])) continue;
+        if (isFig(items[c]) || esLeer(items[c])) continue;
+        if (estricto && !(isFloat(items[c - 1]) || /^\s*<b>/.test(items[c].innerHTML || ''))) continue;
         var pre = items.slice(0, c);
         if (put(pre)) { page._bloques.push(pre); return items.slice(c); }
       }
@@ -162,16 +153,21 @@
       // regla 6: no dejar huecos grandes. Se encogen a la vez los dibujos de la página y los del
       // bloque que llega; si no basta, el bloque se parte.
       if (!empty() && usado() < H * 0.8) {
-        if (encajar(items, 0.62)) { page._bloques.push(items); return; }
-        var resto = (usado() < H * 0.75 ? partir(items, true) : null) || (usado() < H * 0.5 ? partir(items, false) : null);
+        if (encajar(items, 0.6)) { page._bloques.push(items); return; }
+        var resto = usado() < H * 0.6 ? partir(items, true) : null;
         if (resto) items = resto;
       }
       if (!empty()) {
         newPage(false);
         if (colocar(items)) return;
       }
-      // no cabe ni en una página entera: se separa en piezas
+      // en página nueva, antes de partir la explicación se encogen más sus dibujos
+      if (reducirHasta(items, 0.45)) { page._bloques.push(items); return; }
+      // no cabe ni en una página entera: se corta por el mejor sitio (antes de un subapartado
+      // en negrita o después de un dibujo); solo si no hay ninguno, se separa en piezas
       var piezas = items.slice();
+      var r2 = empty() ? partir(piezas, true) : null;
+      if (r2) { newPage(false); if (colocar(r2) || reducirHasta(r2, 0.45)) { page._bloques.push(r2); return; } piezas = r2; }
       while (piezas.length) {
         var x = piezas.shift();
         if (colocar([x])) continue;

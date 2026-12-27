@@ -292,14 +292,15 @@ def fig_ionotropico():
     return SVG(660, 245, ''.join(b))
 
 # ====================================================================== F5. ciclo de la proteína G (viñetas)
-def fig_ciclo_G():
+def fig_ciclo_G(cuales=(1, 2, 3, 4), columna=False):
     b = []
     pasos = [
         (1, 'Reposo: α con GDP, unida a βγ'), (2, 'El ligando activa el receptor'),
         (3, 'α-GTP y βγ se separan y actúan'), (4, 'α hidroliza el GTP y vuelve'),
     ]
+    pasos = [p for p in pasos if p[0] in cuales]
     for i, (n, tit) in enumerate(pasos):
-        x0, y0 = 5 + (i % 2) * 330, 5 + (i // 2) * 225
+        x0, y0 = (5, 5 + i * 225) if columna else (5 + (i % 2) * 330, 5 + (i // 2) * 225)
         b.append(panel(x0, y0, 320, 215, n, tit))
         ym = y0 + 82
         b.append(mem(x0 + 10, x0 + 310, ym))
@@ -340,7 +341,9 @@ def fig_ciclo_G():
             b.append(flechita(rx + 85, ym + 55, rx + 112, ym + 68, '#9a6a08', 1.2))
             b.append(rotulo(x0 + 160, y0 + 185, 'actividad GTPasa propia: GTP → GDP + Pi', 9.5, 'middle', '#333', 700))
             b.append(rotulo(x0 + 160, y0 + 198, 'α-GDP se vuelve a unir a βγ y espera otro ligando', 9.5, 'middle', '#333'))
-    return SVG(660, 455, ''.join(b))
+    if columna:
+        return SVG(330, 5 + 225 * len(pasos), ''.join(b))
+    return SVG(660, 5 + 225 * ((len(pasos) + 1) // 2), ''.join(b))
 
 # ====================================================================== F6. GIRK por βγ (corazón)
 def fig_girk():
