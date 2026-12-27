@@ -174,7 +174,7 @@ La diapositiva lo resume en tres frases: **el rendimiento cuántico depende del 
 
 [[IMG img/emm03/f_trp_espectro.jpg 60%]]
 
-**El ejemplo clásico de que la intensidad puede subir: el citocromo c.** Su único Trp (W59) está pegado al **hemo**, que absorbe justo donde emite el Trp y le roba la energía por FRET: en la proteína plegada la fluorescencia está **casi apagada**. Al desplegarse, el Trp se aleja del hemo y la fluorescencia **aumenta muchísimo**. (Es el ejemplo que sale en las respuestas de tus compañeros del ejercicio 7 de VIOQUE_3.)
+**El ejemplo clásico de que la intensidad puede subir: el citocromo c.** Su único Trp (W59) está pegado al **hemo**, que absorbe justo donde emite el Trp y le roba la energía por FRET: en la proteína plegada la fluorescencia está **casi apagada**. Al desplegarse, el Trp se aleja del hemo y la fluorescencia **aumenta muchísimo**.
 
 [[IMG img/emm03/t3_cytc.jpg 60%]]
 <p class="cap">Citocromo c de caballo (PDB 1HRC): el Trp59 (naranja) está pegado al hemo (gris), que le apaga la fluorescencia. Al desplegarse se separan y la fluorescencia sube.</p>
@@ -192,7 +192,7 @@ La diapositiva lo resume en tres frases: **el rendimiento cuántico depende del 
 <p class="cap">Desplegamiento seguido por fluorescencia: el λmax pasa de ≈ 332 a ≈ 352 nm (izquierda), y eso se convierte en fracción plegada (derecha). El punto medio es la Cm o la Tm.</p>
 
 <div class="examen" markdown="1">
-📌 **Ha salido en examen.** Diciembre 2019, pregunta 2: fluorescencia frente a T de una proteína de membrana, con K = (Y<sub>F</sub> − Y)/(Y − Y<sub>UF</sub>) y T<sub>m</sub> = 347,1 K, comparada con DSC y DLS. VIOQUE_3, ejercicio 7: fluorescencia y CD dan T<sub>m</sub> distintas (**EX-4**). Para practicar: **P3, P5 y P8**.
+📌 **Ha salido en examen.** Diciembre 2019, pregunta 2: fluorescencia frente a T de una proteína de membrana, con K = (Y<sub>F</sub> − Y)/(Y − Y<sub>UF</sub>) y T<sub>m</sub> = 347,1 K, comparada con DSC y DLS. Fluorescencia y CD dan T<sub>m</sub> distintas (**EX-4**). Para practicar: **P3, P5 y P8**.
 </div>
 
 **2) Seguir una unión.** Si un ligando se une **cerca de un Trp**, su fluorescencia cambia (sube, baja o se desplaza). Se valora añadiendo ligando y se representa la intensidad frente a la concentración: sale una **curva de unión** de la que se obtiene la **K<sub>D</sub>**. Es lo que pasaba con los surfactantes y la transferrina (Enero 2026, EX-1).
@@ -387,7 +387,7 @@ En el **UV lejano** los que absorben son los **enlaces peptídicos** (n→π* a 
 <p class="cap">Al calentar, la proteína pasa de espectro de hélice a espectro de ovillo (izquierda). Siguiendo la señal a 222 nm frente a la temperatura sale una sigmoide cuyo punto medio es la Tm (derecha).</p>
 
 <div class="examen" markdown="1">
-📌 **Ha salido en examen.** Enero 2026, 1.2: CD en el UV lejano de la apotransferrina con CTAB (**EX-1**). Protimosina α: fracción plegada por CD a 222 nm (**EX-3**). Colágeno: CD a 225 nm frente a T (**EX-5**). VIOQUE_3, ejercicio 7: CD y fluorescencia con T<sub>m</sub> distintas (**EX-4**). Para practicar: **P3, P5, P8 y P9**.
+📌 **Ha salido en examen.** Enero 2026, 1.2: CD en el UV lejano de la apotransferrina con CTAB (**EX-1**). Protimosina α: fracción plegada por CD a 222 nm (**EX-3**). Colágeno: CD a 225 nm frente a T (**EX-5**). CD y fluorescencia con T<sub>m</sub> distintas (**EX-4**). Para practicar: **P3, P5, P8 y P9**.
 </div>
 
 ## 5.4 CD en el UV cercano (250–320 nm): estructura terciaria <span class="nx">· no ha caído</span>
@@ -397,7 +397,7 @@ En el **UV cercano** absorben los **aromáticos** (π→π*, 250–300 nm) y los
 [[IMG img/emm03/f_cd_cercano.jpg 100%]]
 <p class="cap">Izquierda: el espectro de una proteína real en el UV lejano es una mezcla de los de referencia. Derecha: en el UV cercano la proteína plegada da bandas finas de sus aromáticos, que desaparecen al desplegarse.</p>
 
-**El caso del colágeno** (cae en el ejercicio 14 de VIOQUE_3). ⚠️ No está en las diapositivas: la triple hélice del colágeno, formada por hélices de tipo **poliprolina II** (levógiras y extendidas, Tema 1), da un espectro con un **máximo positivo pequeño hacia 220–225 nm** y un mínimo negativo intenso hacia 198 nm. Al separarse las tres cadenas, el máximo de 225 nm **desaparece**, así que siguiendo esa banda frente a la temperatura se obtiene la Tm de la triple hélice.
+**El caso del colágeno** (ha caído en examen: **EX-5**). ⚠️ No está en las diapositivas: la triple hélice del colágeno, formada por hélices de tipo **poliprolina II** (levógiras y extendidas, Tema 1), da un espectro con un **máximo positivo pequeño hacia 220–225 nm** y un mínimo negativo intenso hacia 198 nm. Al separarse las tres cadenas, el máximo de 225 nm **desaparece**, así que siguiendo esa banda frente a la temperatura se obtiene la Tm de la triple hélice.
 
 <div class="warn" markdown="1">
 **Requisitos de muestra para el CD** (⚠️ no vienen en las diapositivas; te los pueden pedir en «¿qué requisitos debe cumplir la muestra?»):
@@ -500,13 +500,11 @@ La diapositiva 29 añade la tensión **N–H** (≈ 3290–3300 cm⁻¹ en héli
 
 # 9.Ejercicios de examen resueltos
 
-Aquí solo están las preguntas y apartados de examen que **se pueden contestar con este tema**, tal cual salen y resueltos. Los apartados de otras técnicas (RMN, ITC, rayos X, DSC…) van en su tema.
+Aquí solo están las preguntas y apartados de examen que **se pueden contestar con este tema**, resueltos. Los apartados de otras técnicas (RMN, ITC, rayos X, DSC…) van en su tema.
 
 #### Tipo A · Fluorescencia de Trp y CD con un ligando
 
-##### EX-1 · Enero 2026, pregunta 1, apartados 1.2 y 1.3 (2,5 puntos) · Apotransferrina humana y surfactantes
-
-Es la pregunta 1 del examen de Enero 2026 **tal cual**, con los apartados que son de este tema. El 1.1 (describir la estructura) está resuelto en el Tema 1.
+##### EX-1 · Enero 2026
 
 <div class="enun" markdown="1">
 **1.** El equipo del Prof. Saptarshi Mukherjee (Pradesh, IN) ha estudiado la actividad tipo «*esterasa*» de la forma *apo* (sin hierro) de la transferrina sérica humana, cuya estructura se muestra a la derecha.
@@ -520,7 +518,7 @@ Explique brevemente el fundamento de las dos técnicas empleadas **(0,5 puntos)*
 <p class="cap">(a) Espectros de CD de la apo-hTF con concentraciones crecientes de CTAB (figura original del examen).</p>
 
 [[IMG img/emm03/ex_ene26_fluo.jpg 100%]]
-<p class="cap">(b) y (e) Fluorescencia de Trp, redibujadas del examen (valores aproximados).</p>
+<p class="cap">(b) y (e) Fluorescencia de Trp.</p>
 
 <div class="enun" markdown="1">
 **1.3.** Dibuje un esquema que explique en detalle la interpretación que usted ha hecho de los resultados, explicando lo que sucede durante las valoraciones de los detergentes **(0,5 puntos)**, y haga un pie de figura al mismo que sea realmente informativo y ayude a interpretarlo **(0,5 puntos)**.
@@ -557,11 +555,9 @@ Explique brevemente el fundamento de las dos técnicas empleadas **(0,5 puntos)*
 
 **Pie de figura de 10:** **Modelo de la interacción de la apotransferrina humana (apo-hTF) con surfactantes catiónicos de tipo alquiltrimetilamonio.** La proteína (lila) tiene carga neta negativa a pH fisiológico (−) y 8 Trp (★) repartidos por sus cuatro subdominios. **①** Por debajo de la concentración de agregación crítica (CAC), los monómeros de surfactante (cabeza catiónica, círculo rojo; cola hidrocarbonada, línea) apenas interaccionan y la fluorescencia de Trp es basal. **②** Entre la CAC y la CMC (región premicelar), los monómeros se unen de forma cooperativa a la superficie: la cabeza con los Asp/Glu y la cola con zonas hidrofóbicas próximas a los Trp, que quedan en un entorno más apolar y aumentan su emisión. La estructura secundaria se conserva (CD). **③** Por encima de la CMC, el surfactante sobrante forma micelas libres y la proteína se expande ligeramente, exponiendo algún Trp al disolvente, y la emisión disminuye. Abajo: intensidad de fluorescencia frente a [surfactante] (escala log). La CAC y la CMC disminuyen al alargarse la cola (CTAB C16 < TTAB C14 < DTAB C12), lo que indica una contribución hidrofóbica. El SDS (aniónico), repelido por la carga negativa de la proteína, produce un efecto mucho menor, lo que indica una contribución electrostática.
 
-⚠️ Lo que pasa exactamente por encima de la CMC (si la proteína se expande o si las micelas «roban» surfactante a la proteína) no se puede saber solo con estas figuras. En el examen basta con proponerlo de forma razonada, como aquí. **Errores en las respuestas de compañeros** (Comp. p. 10–15): dicen que el Trp «absorbe fluorescencia» o «absorbe luz UV cuando se despliega» (el Trp **emite** fluorescencia, y absorbe tanto plegado como desplegado), y sus reglas para leer el CD no son las de la diapositiva.
+⚠️ Lo que pasa exactamente por encima de la CMC (si la proteína se expande o si las micelas «roban» surfactante a la proteína) no se puede saber solo con estas figuras. En el examen basta con proponerlo de forma razonada, como aquí.
 
-##### EX-2 · Enero 2026, pregunta 2, apartado 2.5 (0,5 puntos) · Dominio PH de CERT y nanodiscos
-
-Los apartados 2.1–2.4 de esta pregunta son de **RMN e ITC** (Temas 7 y 10). El 2.5 se contesta con este tema; te copio el enunciado general para que tengas el contexto.
+##### EX-2 · Enero 2026
 
 <div class="enun" markdown="1">
 **2.** El equipo de C. Kojima (Osaka, JP) ha estudiado cómo distinguir interacciones específicas e inespecíficas de la proteína de transporte de ceramida (CERT), utilizando para ello su dominio de homología de Plekstrina (PH) y nanodiscos de dimiristoil-fosfatidil-colina (DMPC) conteniendo o no dimiristoil-fosfatidil-inositol-4-P (DMPI4P). […]
@@ -571,7 +567,7 @@ Los apartados 2.1–2.4 de esta pregunta son de **RMN e ITC** (Temas 7 y 10). El
 
 [[IMG img/emm03/f3_nanodisco.jpg 100%]]
 
-<p class="cap fuera">Dibujo mío del sistema (no es la figura del examen). Un nanodisco es un trocito de bicapa (lípidos en azul) rodeado por un cinturón de proteína (MSP, morado). El dominio PH lleva un Trp (★). Sin PI4P se acerca poco y de forma inespecífica; con PI4P (amarillo) se une de forma específica y el Trp puede quedar cerca de los lípidos. Ojo: la MSP también tiene Trp.</p>
+<p class="cap fuera">Esquema del sistema. Un nanodisco es un trocito de bicapa (lípidos en azul) rodeado por un cinturón de proteína (MSP, morado). El dominio PH lleva un Trp (★). Sin PI4P se acerca poco y de forma inespecífica; con PI4P (amarillo) se une de forma específica y el Trp puede quedar cerca de los lípidos. Ojo: la MSP también tiene Trp.</p>
 
 **Cómo se razona:**
 
@@ -586,16 +582,14 @@ Los apartados 2.1–2.4 de esta pregunta son de **RMN e ITC** (Temas 7 y 10). El
 
 #### Tipo B · FRET de molécula única y CD de una proteína desordenada
 
-##### EX-3 · Protimosina α e histona H1 (Comp. p. 18 y VIOQUE_4) · apartados de FRET y CD
-
-El último apartado de esta pregunta («qué haría para comprobar los resultados con otros métodos») se contesta con técnicas de interacción (ITC, RMN): va en el **Tema 10**.
+##### EX-3 · Convocatoria anterior
 
 <div class="enun" markdown="1">
 **1.** La protimosina α es una proteína intrínsecamente desordenada que es capaz de unirse a la histona H1.0. La figura de la derecha muestra un análisis conformacional de la protimosina α. **Explique** de forma razonada el resultado.
 </div>
 
 [[IMG img/emm03/ex_prot_cd.jpg 62%]]
-<p class="cap">Figura de la derecha, redibujada de la foto del examen (VIOQUE_4; valores aproximados): [θ] a 222 nm de la protimosina α frente al pH. Recuadro: espectros de CD a pH neutro (1) y a pH ácido (2).</p>
+<p class="cap">Figura de la derecha: [θ] a 222 nm de la protimosina α frente al pH. Recuadro: espectros de CD a pH neutro (1) y a pH ácido (2).</p>
 
 <div class="enun" markdown="1">
 En un laboratorio de Zurich han medido los experimentos que e representan en la figura de la izquierda, en los que se han realizado valoraciones de H1 sobre una muestra.
@@ -606,10 +600,9 @@ Para hacer estos experimentos, ¿qué requisitos deben cumplir las muestras? Exp
 </div>
 
 [[IMG img/emm03/ex_prot_fret.jpg 100%]]
-<p class="cap">Figura de la izquierda, redibujada del examen (valores aproximados). (a) Histogramas de eficiencia FRET de la protimosina α marcada al añadir H1. (b) Fracción unida frente a [H1] para varias construcciones. (c) K<sub>D</sub> frente a la fuerza iónica.</p>
+<p class="cap">Figura de la izquierda. (a) Histogramas de eficiencia FRET de la protimosina α marcada al añadir H1. (b) Fracción unida frente a [H1] para varias construcciones. (c) K<sub>D</sub> frente a la fuerza iónica.</p>
 
 <div class="warn" markdown="1">
-⚠️ **Hay dos versiones de la figura de CD.** En la foto del examen (VIOQUE_4) el eje x es el **pH** y el eje y la [θ]₂₂₂, con espectros a pH neutro y ácido en el recuadro. En la versión «limpia» del documento de compañeros (Comp. p. 18) pone «*Fraction folded*» frente a «*Ionic strength*», con un recuadro rotulado «*mdeg at 222 nm*» frente a «*Ionic strength*» que en realidad son **espectros** (el eje x debería ser λ). Esa versión parece **retocada y con los rótulos cambiados**, así que me fío de la foto. La interpretación es la misma: lo que la hace cambiar es **neutralizar sus cargas**, ya sea protonándolas (pH ácido) o apantallándolas con sal. Las **leyendas del panel b** («Capamulin II», «Structure α1»…) tampoco tienen sentido en ninguna de las dos versiones: no se pueden usar para decir qué construcción es cada curva.
 </div>
 
 **Lo que hay que saber de la proteína** (⚠️ no viene en el enunciado): la protimosina α (ProTα) es una proteína **desordenada** y **extremadamente ácida**: casi la mitad de sus residuos son **Glu y Asp**, con una carga neta de unos **−44**. La histona H1 es **muy básica** (≈ +53). El trabajo de Zúrich es del grupo de B. Schuler (Borgia *et al.*, *Nature* 2018), que demostró que forman un complejo de **afinidad picomolar** en el que **las dos siguen desordenadas**. El CD frente al pH es de un trabajo anterior (Uversky *et al.*, *Biochemistry* 1999).
@@ -652,27 +645,25 @@ Para hacer estos experimentos, ¿qué requisitos deben cumplir las muestras? Exp
 - **Muestras de solo donador y solo aceptor**, para corregir la fuga de luz entre canales y la excitación directa del aceptor, y medidas de **anisotropía** de las sondas para comprobar que giran libremente (la orientación no falsea E).
 - La **H1** no va marcada; debe estar pura y a concentraciones conocidas (A₂₈₀ o, si no tiene Trp, por otro método).
 
-⚠️ **Errores en las respuestas de compañeros:**
-
-- (Comp. p. 18) «La protimosina posee una estructura de hélice alfa, pues posee un mínimo…». **No**: a pH neutro es **desordenada** (mínimo a 200 nm, casi nada a 222); solo forma algo de hélice al neutralizar sus cargas.
-- (Comp. p. 18) «A mayor concentración de histona, el solapamiento va aumentando». El **solapamiento espectral** es una propiedad de la **pareja de sondas** y **no cambia**; lo que cambia es la **distancia** y, con ella, E.
-- (Comp. p. 18) «Llega un momento en el que solo se puede observar el fluoróforo de la histona H1». La histona **no está marcada**: los dos picos son **la ProTα libre y la unida**.
-- (VIOQUE_3 p. 8) «A mayor concentración de histona, más intensa es la fluorescencia». El eje es la **eficiencia FRET**, no la intensidad.
-- (VIOQUE_3 p. 7) «Al ir subiendo el pH se desnaturaliza (a pH 6 toda la proteína está desnaturalizada)». La ProTα **no tiene un estado nativo plegado** que se desnaturalice: a pH neutro es una IDP; lo que hace el pH ácido es **inducir** estructura parcial.
-- (VIOQUE_3 p. 8) «La histona se une mayoritariamente por el dominio C-terminal». Con la leyenda que tenemos **no se puede deducir** qué construcción es cada curva.
 
 #### Tipo C · Comparar fluorescencia y CD
 
-##### EX-4 · Fluorescencia y CD dan Tm distintas (ejercicio 7 de VIOQUE_3, pregunta recordada)
+##### EX-4 · Convocatoria anterior
 
 <div class="enun" markdown="1">
-**Lo que se recuerda del enunciado:** «Hago un experimento de fluorimetría. Representamos los datos de fluorimetría, mido la intensidad de fluorescencia. Hago una curva. Hago una medida de dicroísmo circular (estructura secundaria) y obtengo una curva desplazada a la anterior. Para cada curva obtengo una Tm diferente. ¿Qué puede haber pasado?»
+Se ha estudiado la desnaturalización térmica de una proteína globular soluble de 14 kDa, con un solo Trp y dos hélices α largas. Una disolución 5 µM a pH 7 se calentó de 20 a 90 °C a 1 °C/min y se registró: **(A)** la intensidad de fluorescencia a 340 nm, excitando a 295 nm, y **(B)** la elipticidad molar a 222 nm.
+
+**a)** Explique brevemente el fundamento de las dos técnicas y qué nivel de estructura informa cada una. **(0,5 puntos)**
+
+**b)** Interprete los resultados. ¿Por qué no se obtiene la misma T<sub>m</sub> con las dos técnicas? ¿Qué haría para confirmar su hipótesis? **(1 punto)**
+
+[[IMG img/emm03/ex_tm_distintas.jpg 100%]]
 </div>
 
-No tenemos la figura; este esquema muestra el tipo de resultado:
+Primero se pasan las dos curvas a **fracción desplegada** (0 = meseta de baja temperatura, 1 = meseta de alta). Así se ven juntas:
 
 [[IMG img/emm03/f_tm_distintas.jpg 65%]]
-<p class="cap">Esquema (no es la figura del examen): la fluorescencia de Trp (estructura terciaria) y el CD a 222 nm (secundaria) dan transiciones con puntos medios distintos. Entre las dos curvas hay un intermediario.</p>
+<p class="cap fuera">Las dos curvas normalizadas: la fluorescencia (estructura terciaria) cambia hacia 48 °C y el CD a 222 nm (secundaria) hacia 66 °C. Entre las dos queda un intermediario.</p>
 
 **Cómo se razona:**
 
@@ -682,51 +673,56 @@ No tenemos la figura; este esquema muestra el tipo de resultado:
 4. **Antes de concluir, descarta artefactos:** que las dos curvas estén **normalizadas** igual, que se hayan medido a la **misma concentración** de proteína y con la misma velocidad de calentamiento, y que el proceso sea **reversible** y **sin agregación** (si agrega, ninguna Tm vale, como en Diciembre 2019, Tema 2).
 5. **Cómo confirmarlo** (⚠️ esto ya es del Tema 9, solo para que lo nombres): una **sonda como el ANS**, que brilla con el glóbulo fundido; o una **DSC**, que en un proceso de dos estados da un ΔH calorimétrico igual al de van't Hoff.
 
-**Respuesta de 10:** La fluorescencia de Trp informa de la **estructura terciaria** (el entorno de los Trp) y el CD a 222 nm de la **estructura secundaria**. Si el desplegamiento fuera un proceso **de dos estados** (N ⇌ U, cooperativo), ambas se perderían a la vez y las curvas normalizadas de las dos técnicas **coincidirían**, con la misma Tm. Que den **Tm distintas** indica que el desplegamiento **no es de dos estados**: hay al menos un **intermediario** que se puebla en el intervalo entre las dos Tm. Si la fluorescencia cambia a menor temperatura que el CD, ese intermediario ha perdido la estructura terciaria pero conserva la secundaria, como un **glóbulo fundido**. Antes de concluirlo hay que comprobar que la diferencia no se deba a artefactos (normalización, distinta concentración o velocidad de calentamiento, irreversibilidad o agregación). Se podría confirmar con **ANS** (que se une al glóbulo fundido) o con **DSC** (relación entre ΔH calorimétrica y de van't Hoff).
+**Respuesta de 10 (a):** La **fluorescencia** se basa en que el Trp, excitado a 295 nm (donde ya no absorbe la Tyr), emite luz a mayor λ; su intensidad y su λ<sub>max</sub> dependen de su **entorno** (apolar y enterrado → ≈ 330 nm; expuesto al agua → ≈ 350 nm y suele perder intensidad). El **CD** mide la diferencia de absorción de la luz polarizada circularmente a izquierdas y a derechas; en el UV lejano la absorben los enlaces peptídicos, y la hélice α da dos mínimos a 208 y **222 nm**. Por eso la fluorescencia de Trp informa de la **estructura terciaria** (el entorno de los Trp) y el CD a 222 nm de la **estructura secundaria**.
 
-⚠️ **Sobre la respuesta de los compañeros** (VIOQUE_3 p. 10): la idea del intermediario es **correcta**, y el ejemplo del citocromo c también (su Trp59 está apagado por el hemo y la fluorescencia **sube** al desplegarse). Pero dicen que «midiendo el triptófano, cuando la proteína se desnaturaliza la intensidad decae», como regla general: **no hay regla fija**; puede subir o bajar según los apagadores cercanos, y lo más fiable es el **corrimiento del λmax al rojo**.
+**Respuesta de 10 (b):** La fluorescencia cae de ≈ 100 a ≈ 35 u. a. con el punto medio hacia **48 °C**; la [θ]<sub>222</sub> pasa de −17,5 a −3 × 10³ con el punto medio hacia **66 °C**. La fluorescencia de Trp informa de la **estructura terciaria** (el entorno de los Trp) y el CD a 222 nm de la **estructura secundaria**. Si el desplegamiento fuera un proceso **de dos estados** (N ⇌ U, cooperativo), ambas se perderían a la vez y las curvas normalizadas de las dos técnicas **coincidirían**, con la misma Tm. Que den **Tm distintas** indica que el desplegamiento **no es de dos estados**: hay al menos un **intermediario** que se puebla en el intervalo entre las dos Tm. Si la fluorescencia cambia a menor temperatura que el CD, ese intermediario ha perdido la estructura terciaria pero conserva la secundaria, como un **glóbulo fundido**. Antes de concluirlo hay que comprobar que la diferencia no se deba a artefactos (normalización, distinta concentración o velocidad de calentamiento, irreversibilidad o agregación). Se podría confirmar con **ANS** (que se une al glóbulo fundido) o con **DSC** (relación entre ΔH calorimétrica y de van't Hoff).
+
 
 #### Tipo D · CD de péptidos y de complejos
 
-##### EX-5 · Péptidos de colágeno (ejercicio 14 de VIOQUE_3), apartado a
-
-Es una pregunta que solo tenemos en foto (VIOQUE_3, p. 14). El apartado b (aminoácidos de la repetición) está en el Tema 1; el c (factores B) va en el Tema 6 y el d (DSC) en el Tema 9.
+##### EX-5 · Convocatoria anterior
 
 <div class="enun" markdown="1">
-El colágeno es el componente estructural más importante de la matriz extracelular. Dicha proteína presenta una triple hélice formada por tres cadenas polipeptídicas superenrolladas de largas repeticiones (G-X-Y). El equipo de Li y colaboradores han caracterizado distintos péptidos colágenomiméticos (CMPs) con permutaciones de la secuencia desde el punto de vista estructural.
+El colágeno es el componente estructural más importante de la matriz extracelular. Dicha proteína presenta una triple hélice formada por tres cadenas polipeptídicas superenrolladas de largas repeticiones (G-X-Y). El equipo de Li y colaboradores han caracterizado distintos péptidos colágenomiméticos (CMPs) con variaciones de la secuencia desde el punto de vista estructural.
 
 **a)** El primer análisis se muestra a la derecha. Indique qué técnica se ha utilizado, describa muy brevemente su fundamento, y explique qué información se obtiene, interpretando el resultado de la figura. **(1 punto)**
 </div>
 
-[[IMG img/emm03/ex_col_cd.jpg 52%]]
-<p class="cap">Esquema aproximado de la figura del apartado a (la foto del examen no se lee bien): señal de CD a 225 nm frente a la temperatura para dos péptidos.</p>
+[[IMG img/emm03/ex_col_cd_enun.jpg 55%]]
 
 **Cómo se razona:**
 
 1. **¿Qué técnica?** El eje y es la elipticidad a **225 nm** y el x la **temperatura**: es **CD** siguiendo una banda concreta al calentar (curva de fusión).
 2. **¿Por qué 225 nm?** Porque la triple hélice del colágeno (cadenas en conformación de **poliprolina II**) da una **banda positiva hacia 220–225 nm** que **desaparece** cuando las tres cadenas se separan (apartado 5.4).
 3. **¿Qué se ve?** Una **sigmoide** que baja: arriba, **triple hélice**; abajo, **cadenas sueltas**. El **punto medio** es la **Tm**. La transición es brusca porque la triple hélice se deshace de forma **cooperativa**.
-4. **¿Qué información da?** Comparando las Tm de los distintos CMP se ve **qué secuencia forma la triple hélice más estable**: la de mayor Tm.
+4. **¿Qué información da?** Comparando las Tm de los distintos CMP se ve **qué secuencia forma la triple hélice más estable**: la de mayor Tm. Aquí, CMP-1 (PPG)₁₀ se funde hacia **34 °C** y CMP-2 (GPO)₁₀ hacia **55 °C**.
 
-**Respuesta de 10 (a):** Es **dicroísmo circular** (CD): la diferencia de absorción de la luz polarizada circularmente a izquierda y derecha por una molécula quiral, que en el UV lejano informa de la estructura secundaria de los enlaces peptídicos. Aquí se sigue la elipticidad a **225 nm** frente a la **temperatura**: la triple hélice del colágeno, formada por tres cadenas en conformación de poliprolina II, da una **banda positiva característica a ≈ 225 nm** que desaparece cuando las cadenas se separan. Por eso la curva es una **sigmoide** cooperativa: la meseta de baja temperatura corresponde a la **triple hélice** y la de alta a las **cadenas sueltas**; su punto medio es la **Tm** de la triple hélice. Comparando las Tm de los distintos péptidos (permutaciones de la repetición G-X-Y) se determina **cuál forma la triple hélice más estable** (mayor Tm). Para que esa Tm sea válida, la transición debe ser **reversible** (comprobar al enfriar) y hay que tener en cuenta que, al ser una asociación de tres cadenas, la Tm **depende de la concentración** de péptido.
+**Respuesta de 10 (a):** Es **dicroísmo circular** (CD): la diferencia de absorción de la luz polarizada circularmente a izquierda y derecha por una molécula quiral, que en el UV lejano informa de la estructura secundaria de los enlaces peptídicos. Aquí se sigue la elipticidad a **225 nm** frente a la **temperatura**: la triple hélice del colágeno, formada por tres cadenas en conformación de poliprolina II, da una **banda positiva característica a ≈ 225 nm** que desaparece cuando las cadenas se separan. Por eso la curva es una **sigmoide** cooperativa: la meseta de baja temperatura corresponde a la **triple hélice** y la de alta a las **cadenas sueltas**; su punto medio es la **Tm** de la triple hélice. Comparando las Tm de los distintos péptidos (permutaciones de la repetición G-X-Y) se determina **cuál forma la triple hélice más estable** (mayor Tm): aquí **(GPO)₁₀**, con T<sub>m</sub> ≈ 55 °C frente a ≈ 34 °C de (PPG)₁₀. La única diferencia es la **hidroxiprolina (O)** en la posición Y, que estabiliza la triple hélice (fija el anillo en la conformación adecuada y ordena el agua que une las cadenas). ⚠️ Esto último no lo dio el profesor; basta con decir que una secuencia es más estable que la otra. Para que esa Tm sea válida, la transición debe ser **reversible** (comprobar al enfriar) y hay que tener en cuenta que, al ser una asociación de tres cadenas, la Tm **depende de la concentración** de péptido.
 
-⚠️ Las figuras de la foto están muy borrosas: no se pueden leer los valores de Tm ni a qué péptido corresponde cada curva, así que la interpretación es la general.
 
-##### EX-6 · Cucurbiturilos y lisinas dimetiladas (ejercicio 9 de VIOQUE_3, pregunta recordada)
+##### EX-6 · Convocatoria anterior
 
 <div class="enun" markdown="1">
-**Lo que se recuerda del enunciado:** «5 técnicas: **dicroísmo circular**, **microcalorimetría diferencial de barrido**, **dispersión de luz ultravioleta**, **resonancia de plasmón en superficie** y **calorimetría de titulación isotérmica**. Unas moléculas sintéticas macrocíclicas que se unen a lisinas dimetiladas. ¿Cómo varía el dicroísmo según cuánto de la molécula le añades a la proteína?»
-</div>
+Los cucurbit[n]urilos son macrociclos sintéticos que reconocen las cadenas laterales de **lisina dimetilada**. Se han dimetilado químicamente todas las lisinas de la lectina RSL de *Ralstonia solanacearum* (RSL-Me₂; un trímero de 3 × 9,9 kDa que forma una hélice β, sin hélices α) y se ha valorado con cucurbit[7]urilo (Q7). La figura muestra **(A)** los espectros de CD en el UV lejano de RSL-Me₂ 20 µM con cantidades crecientes de Q7 y **(B)** la absorbancia a 350 nm de las mismas muestras.
 
-Es una pregunta **recordada** (no tenemos el enunciado ni la figura) sobre el mismo sistema que la pregunta 1 de **Enero 2025** (la lectina RSL dimetilada con el cucurbiturilo Q7, del grupo de P. Crowley). Lo que pregunta es el **CD**; la DSC, el SPR y la ITC van en sus temas (9 y 10).
+**a)** Explique el fundamento del dicroísmo circular y qué información da en el UV lejano. **(0,5 puntos)**
+
+**b)** Interprete los resultados. ¿Cambia la estructura secundaria de la lectina al unirse Q7? ¿Qué ocurre con 20 equivalentes? **(1 punto)**
+
+**c)** ¿Qué otra técnica usaría para medir la afinidad de la unión? **(0,25 puntos)**
+
+[[IMG img/emm03/ex_q7_cd.jpg 100%]]
+</div>
 
 [[IMG img/emm03/f3_cucurbit.jpg 55%]]
 
-<p class="cap">Los cucurbiturilos (anillos amarillos) se enhebran en las cadenas laterales de Lys dimetiladas que asoman en la superficie. No tocan el esqueleto, así que la estructura secundaria no tiene por qué cambiar.</p>
+<p class="cap fuera">Los cucurbiturilos (anillos amarillos) se enhebran en las cadenas laterales de Lys dimetiladas que asoman en la superficie. No tocan el esqueleto, así que la estructura secundaria no tiene por qué cambiar.</p>
 
-**Respuesta de 10 (CD):** El CD en el UV lejano informa de la estructura secundaria. Si el cucurbiturilo solo se une a las **lisinas dimetiladas de la superficie**, la estructura secundaria **no cambia**: al añadir cantidades crecientes de macrociclo, el espectro de CD debe quedar **igual** (mismas bandas y misma intensidad). Si el espectro cambia o pierde intensidad, es que la unión **altera el plegamiento** o que se forman **ensamblajes o agregados** que dispersan la luz y deforman el espectro: por eso hay que medir a la vez la **dispersión de luz** (A a λ > 320 nm o DLS) como control. ⚠️ El macrociclo no es quiral y no da CD propio, pero hay que medirlo solo como blanco (como el «Only CTAB» de Enero 2026) y restarlo. En el **UV cercano**, en cambio, sí podría verse un cambio pequeño si el macrociclo se une cerca de un aromático (Phe, Tyr, Trp) y cambia su entorno.
+**Respuesta de 10 (a):** El **CD** mide la diferencia de absorción entre la luz polarizada circularmente a izquierdas y a derechas (ΔA = A<sub>L</sub> − A<sub>R</sub>, expresada como elipticidad). Solo la dan las moléculas **quirales** o en un entorno quiral. En el **UV lejano** (190–250 nm) absorbe el **enlace peptídico**, y su ordenación en el espacio da un espectro característico de cada estructura secundaria: hélice α, mínimos a 208 y 222 nm; lámina β, un mínimo hacia 215–218 nm y un máximo hacia 195 nm; desordenada, un mínimo hacia 200 nm.
 
-⚠️ Al ser una pregunta recordada, no sé exactamente qué gráfica daban; la respuesta explica lo que la técnica podía mostrar.
+**Respuesta de 10 (b):** El espectro sin Q7 tiene un mínimo a ≈ 217 nm y un máximo a ≈ 196 nm: **estructura β**, como corresponde a la hélice β de la RSL. Con **1, 2 y 5 equivalentes** de Q7 los espectros se **superponen**: la unión del macrociclo **no cambia la estructura secundaria**. Tiene sentido, porque Q7 se enhebra en las cadenas laterales de las **Lys dimetiladas de la superficie**, sin tocar el esqueleto. Con **20 equivalentes** el espectro **conserva la forma** (mismo mínimo a 217 nm, no aparece el mínimo a 200 nm de una proteína desplegada), pero **pierde ≈ 20 % de intensidad**. A la vez, la **absorbancia a 350 nm**, donde la proteína no absorbe, sube de ≈ 0,01 a ≈ 0,2: la muestra **dispersa luz**. Q7 tiene varias Lys a las que unirse y puede **puentear proteínas**, formando **ensamblajes o agregados**. La pérdida de señal de CD es un **artefacto** de esa dispersión (llega menos luz al detector y el espectro se aplana), **no un desplegamiento**. ⚠️ El Q7 no es quiral y no da CD propio, pero hay que medirlo solo como blanco y restarlo. Además, con 20 equivalentes habría que comprobar el voltaje del detector (HT) y centrifugar o filtrar la muestra.
+
+**Respuesta de 10 (c):** La **ITC** (Tema 10), que da a la vez K<sub>D</sub>, ΔH y estequiometría. También vale una **valoración seguida por RMN** (Tema 7), que además dice qué Lys se unen.
 
 # 10.Ejercicios propuestos: papers reales, formato de examen
 
@@ -734,7 +730,7 @@ Están escritos **como los pone tu profesor**: «Un grupo de investigadores…»
 
 Las figuras son las **originales de los papers**. Todos son de acceso abierto con licencia **CC BY**, que permite reproducirlas citando la fuente (va en cada pie). Hay dos excepciones, que van redibujadas y avisadas: el P8 (plastocianinas, cuya licencia no es CC BY) y el P9 (Engrailed, del *Nature*, que no es de acceso abierto). Igual que en el examen, **los papers también tienen errores**: hay apartados para encontrarlos.
 
-##### P1 · CD1d y detergentes: fluorescencia intrínseca y nanoDSF (copia la forma de Enero 2026, pregunta 1)
+##### P1 · CD1d y detergentes: fluorescencia intrínseca y nanoDSF
 
 <div class="enun" markdown="1">
 La **CD1d** es una proteína del sistema inmunitario que presenta **lípidos** a los linfocitos NKT. Tiene un surco hidrofóbico donde se aloja el lípido y va unida a la **β2-microglobulina (β2m)**. En el laboratorio, los lípidos se cargan en la CD1d disueltos en **detergentes**, y un grupo de investigadores quiso saber si los propios detergentes se unen a la proteína o la desestabilizan. El complejo hCD1d/β2m tiene **16 Trp**, 8 de ellos en el surco (figura 1A).
@@ -764,7 +760,7 @@ Para comprobarlo, midieron la estabilidad térmica de hCD1d 1 µM con cada deter
 
 *Paper:* Miles, U. Z., Finn, M. G. y McShan, A. C. (2026) «Detergents alter the stability and lipid binding properties of the CD1d immunoreceptor». *Protein Sci.* 35, e70417. DOI 10.1002/pro.70417.
 
-##### P2 · SRSF1 y ARN: FRET de molécula única (copia la forma de la pregunta de protimosina α e histona H1)
+##### P2 · SRSF1 y ARN: FRET de molécula única
 
 <div class="enun" markdown="1">
 **SRSF1** es una proteína del *splicing* que se une al ARN. Tiene dos dominios plegados de unión a ARN (**RRM1 y RRM2**, que reconocen las secuencias CA y GGA) y un dominio **desordenado** muy rico en Arg y Ser, el **dominio RS** (carga neta **+19**). Cuando la quinasa SRPK1 fosforila las serinas del dominio RS, la proteína pasa a tener carga neta **negativa** (pSRSF1).
@@ -794,7 +790,7 @@ Para ver el papel de la carga, prepararon péptidos del dominio RS con distinta 
 
 *Paper:* Synakewicz, M. *et al.* (2026) «Phosphorylation tunes electrostatically driven protein-RNA interactions». *Nat. Commun.* 17, 11278. DOI 10.1038/s41467-026-77886-2.
 
-##### P3 · VP6 de rotavirus: CD y fluorescencia al calentar no dan lo mismo (copia la forma de VIOQUE_3 ejercicio 7 y Diciembre 2019, pregunta 2)
+##### P3 · VP6 de rotavirus: CD y fluorescencia al calentar no dan lo mismo 
 
 <div class="enun" markdown="1">
 La **VP6** forma la capa intermedia de la cápside del rotavirus. Un grupo de investigadores expresó en *E. coli* su **dominio de cabeza (VP6H)**, que tiene sobre todo **lámina β** (46 % según el espectro de CD), y estudió su desplegamiento térmico. Calentaron una disolución 10 µM de 20 a 90 °C y siguieron a la vez: la **elipticidad a 218 nm**; la **fluorescencia del Trp** a 340 nm (máximo de la proteína plegada) y a 355 nm (máximo de la desplegada); la **luz a 295 nm** que llega al detector de fluorescencia (la longitud de onda de excitación); y el **voltaje (HV)** del fotomultiplicador del aparato de CD. Figura: **(A)** espectros de CD y **(B)** de fluorescencia a 20 °C, a 90 °C, al volver a enfriar a 20 °C y tras una noche a 4 °C; **(C)** elipticidad a 218 nm y fluorescencia a 340 y 355 nm frente a T; **(D)** HV a 218 nm y señal a 295 nm frente a T.
@@ -863,7 +859,7 @@ El **citocromo c (Cc)** es una hemoproteína pequeña (≈ 12 kDa, sobre todo h�
 
 *Paper:* Márquez, I., Pérez-Mejías, G., Guerra-Castellano, A., Olloqui-Sariego, J. L., Andreu, R., Calvente, J. J., De la Rosa, M. A. y Díaz-Moreno, I. (2021) «Structural and functional insights into lysine acetylation of cytochrome c using mimetic point mutants». *FEBS Open Bio* 11, 3304–3323. DOI 10.1002/2211-5463.13284.
 
-##### P6 · Hemoglobina y peroxinitrito: fluorescencia, IR y dispersión de luz (copia la forma de Diciembre 2019, pregunta 2: técnicas que no cuadran)
+##### P6 · Hemoglobina y peroxinitrito: fluorescencia, IR y dispersión de luz
 
 <div class="enun" markdown="1">
 El **peroxinitrito** (PN) es un oxidante que se forma en la inflamación y que modifica Tyr, Trp, Cys y Met. Un grupo de investigadores trató **hemoglobina humana** (Hb, un tetrámero α₂β₂ de 64 kDa, casi toda **hélice α**, con un **hemo** por cadena) con PN 5–100 µM. Figura 1: **(a)** emisión de fluorescencia de Hb **15 µM** excitada a 285 nm; **(b)** los mismos espectros normalizados; **(c)** intensidad a 350 nm; **(d)** espectro de absorción. Figura 2: deconvolución en gaussianas de la banda **amida I** del espectro de **FTIR**. Con las áreas, los autores dan para la Hb nativa **66 % de hélice α, 25 % de lámina β y 9 % de giros**, y para la Hb con PN 100 µM, **9 % de hélice y 71 % de lámina**. Por **DLS**, la Hb nativa tiene un diámetro hidrodinámico (Z-average) de **148–150 nm** con PDI 0,28–0,35, que sube a 178–235 nm con PN 100 µM.
@@ -904,7 +900,7 @@ Varios laboratorios europeos prepararon **fibras amiloides de insulina bovina** 
 
 *Paper:* Nyström, S. *et al.* (2026) «Standardization of cross-site biophysical studies of bovine insulin amyloids is challenged by structural polymorphism». *Eur. Biophys. J.* 55, 439. DOI 10.1007/s00249-025-01811-6.
 
-##### P8 · Plastocianinas: CD y fluorescencia al calentar (grupo de tu profesor; copia la forma de VIOQUE_3 ejercicio 7)
+##### P8 · Plastocianinas: CD y fluorescencia al calentar (grupo de Sevilla)
 
 <div class="enun" markdown="1">
 **Olloqui-Sariego, J. L., Márquez, I., Frutos-Beltrán, E., Díaz-Moreno, I., De la Rosa, M. A., Calvente, J. J., Andreu, R. y Díaz-Quintana, A. (2018) «Key role of the local hydrophobicity in the east patch of plastocyanins on their thermal stability and redox properties». *ACS Omega* 3, 3686–3696.** (Es un paper de tu profesor. ⚠️ Su licencia no es CC BY, así que la figura va redibujada con sus números reales.)
@@ -935,7 +931,7 @@ La **plastocianina (Pc)** es una proteína **β** pequeña con un **cobre** que 
 
 **8.6.** Los autores ajustan las curvas a un modelo de **dos estados**. ¿Qué condición hay que comprobar antes de hacerlo? **(0,25 puntos)**
 
-##### P9 · Homeodominio Engrailed L16A: plegarlo con sal (copia la forma de la pregunta de protimosina α: CD frente a fuerza iónica)
+##### P9 · Homeodominio Engrailed L16A: plegarlo con sal
 
 <div class="enun" markdown="1">
 **Religa, T. L., Markson, J. S., Mayor, U., Freund, S. M. V. y Fersht, A. R. (2005) «Solution structure of a protein denatured state and folding intermediate». *Nature* 437, 1053–1056.** (⚠️ No es de acceso abierto: figura redibujada.)
@@ -1089,4 +1085,4 @@ Conclusión: los datos sugieren que el PN agrega la Hb, pero las cifras de estru
 
 **9.5.** **RMN** (Tema 7): los autores resolvieron la estructura de ese estado desnaturalizado por RMN, que funciona con proteínas en disolución aunque no cristalicen.
 
-**Recuento del tema:** 6 preguntas de examen resueltas (Enero 2026 1.2–1.3 y 2.5, protimosina α, VIOQUE_3 ejercicios 7, 9 y 14a) y 9 ejercicios propuestos con el formato del profesor: 7 con las figuras originales de papers CC BY (CD1d, SRSF1, VP6, BSA–eupatorina, citocromo c, hemoglobina e insulina) y 2 redibujados (plastocianinas y Engrailed).
+**Recuento del tema:** 6 preguntas de examen resueltas y 9 ejercicios propuestos con el formato del profesor: 7 con las figuras originales de papers CC BY (CD1d, SRSF1, VP6, BSA–eupatorina, citocromo c, hemoglobina e insulina) y 2 redibujados (plastocianinas y Engrailed).

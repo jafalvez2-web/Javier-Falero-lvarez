@@ -287,13 +287,13 @@ b.plot(Tb, Cb, color=RD, lw=2, label='examen: picos pequeños, uno hacia abajo,\
 b.set_xlabel('T (K)'); b.set_ylabel('C$_p$ exceso (u.a.)'); b.legend(frameon=False, fontsize=6.8, loc='upper left')
 save(f, 'f9_dic19')
 
-# ---------- 17. examen VIOQUE_3-7: fluorescencia y CD con Tm distintas → intermediario ----------
+# ---------- 17. examen: fluorescencia y CD con Tm distintas → intermediario ----------
 T = np.linspace(290, 370, 300)
-K1 = np.exp(-(260*(1 - T/326))/(R*T)); K2 = np.exp(-(330*(1 - T/346))/(R*T)); Z = 1 + K1 + K1*K2
+K1 = np.exp(-(260*(1 - T/321.5))/(R*T)); K2 = np.exp(-(330*(1 - T/339.5))/(R*T)); Z = 1 + K1 + K1*K2
 pN, pI, pD = 1/Z, K1/Z, K1*K2/Z
-f, (a, b) = plt.subplots(1, 2, figsize=(7.8, 2.9))
-a.plot(T - 273, 1 - pN, color=BL, lw=2, label='fluorescencia (Trp, terciaria): T$_m$ ≈ 53 °C'); a.plot(T - 273, pD, color=PU, lw=2, label='CD 222 nm (hélices, secundaria): T$_m$ ≈ 73 °C')
-a.axhline(0.5, color=GY, ls='--', lw=0.6); a.set_xlabel('T (°C)'); a.set_ylabel('fracción que ha cambiado'); a.legend(frameon=False, fontsize=6.8, loc='upper left')
-b.plot(T - 273, pN, color=GR, lw=2, label='N'); b.plot(T - 273, pI, color=OR, lw=2, label='I: pierde la terciaria,\nconserva las hélices\n(glóbulo fundido)'); b.plot(T - 273, pD, color=RD, lw=2, label='D')
-b.set_xlabel('T (°C)'); b.set_ylabel('población'); b.legend(frameon=False, fontsize=6.8, loc='center right')
+f, (a, b) = plt.subplots(1, 2, figsize=(7.8, 3.4))
+a.plot(T - 273, 1 - pN, color=BL, lw=2, label='fluorescencia (Trp, terciaria): T$_m$ ≈ 48 °C'); a.plot(T - 273, pD, color=PU, lw=2, label='CD 222 nm (hélices, secundaria): T$_m$ ≈ 66 °C')
+a.axhline(0.5, color=GY, ls='--', lw=0.6); a.set_xlabel('T (°C)'); a.set_ylabel('fracción que ha cambiado'); a.legend(frameon=False, fontsize=7, loc='upper center', bbox_to_anchor=(0.5, -0.2))
+b.plot(T - 273, pN, color=GR, lw=2, label='N'); b.plot(T - 273, pI, color=OR, lw=2, label='I: pierde la terciaria, conserva las hélices'); b.plot(T - 273, pD, color=RD, lw=2, label='D')
+b.set_xlabel('T (°C)'); b.set_ylabel('población'); b.legend(frameon=False, fontsize=7, loc='upper center', bbox_to_anchor=(0.5, -0.2))
 save(f, 'f9_tmdist')

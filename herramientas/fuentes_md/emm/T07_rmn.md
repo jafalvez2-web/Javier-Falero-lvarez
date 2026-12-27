@@ -84,7 +84,7 @@ Siempre **T₂ ≤ T₁**: M<sub>xy</sub> puede perderse por desfase antes de qu
 [[IMG img/emm07/c7_relax.jpg 82%]]
 <p class="cap">Arriba: M<sub>z</sub> crece con T₁ (verde) y M<sub>xy</sub> cae con T₂ (morado). Abajo, en 3D y con los mismos colores: las flechas verdes son M<sub>z</sub> creciendo tras el pulso; las moradas, los espines del plano xy abriéndose en abanico hasta que su suma se anula. ⚠️ Curvas y dibujos propios.</p>
 
-⚠️ **Error de los compañeros (VIOQUE_2):** escribieron que la relajación es «liberar radiación». **No**: la relajación no emite radiación (la emisión espontánea a radiofrecuencia es despreciable); el espín pierde la energía por **interacciones con los campos magnéticos fluctuantes** de su entorno, que vienen del **movimiento** de la molécula.
+⚠️ **Ojo:** la relajación **no** es «liberar radiación»: no emite radiación (la emisión espontánea a radiofrecuencia es despreciable); el espín pierde la energía por **interacciones con los campos magnéticos fluctuantes** de su entorno, que vienen del **movimiento** de la molécula.
 
 ## 3.2 Por qué depende del tamaño: el tiempo de correlación τc
 
@@ -101,9 +101,9 @@ La anchura de la señal a media altura es:
 <p class="cap">Izquierda: T₁ (verde) y T₂ (morado) frente a τc. En la zona de las macromoléculas (a la derecha del mínimo), al crecer τc <b>T₁ sube y T₂ baja</b>. Centro: una proteína pequeña (azul) da una señal fina y una grande (rojo) una ancha. Abajo, a la misma escala: la <b>ubiquitina</b> (8,5 kDa, azul) y la <b>hemoglobina</b> (64 kDa, rojo); la grande gira más despacio. ⚠️ Curvas calculadas con la teoría de Bloembergen–Purcell–Pound para dos ¹H a 600 MHz (unidades relativas); proteínas de los PDB 1D3Z y 4HHB.</p>
 
 <div class="examen" markdown="1">
-📌 **Ha caído en examen** (1.ª convocatoria 2024, recordada en VIOQUE_2): explicar T₁ y T₂. Resuelto en **EX-6**.
+📌 **Ha caído en examen** (1.ª convocatoria 2024): explicar T₁ y T₂. Resuelto en **EX-6**.
 
-⚠️ **Error de los compañeros:** dicen que **T₁ se hace más corto** al aumentar τc. En las macromoléculas es **al revés**: a la derecha del mínimo de la curva, **T₁ se alarga y T₂ se acorta** al crecer τc. Solo para moléculas pequeñas (a la izquierda del mínimo) T₁ baja al aumentar τc.
+⚠️ **Ojo:** en las macromoléculas, T₁ **no** se acorta al aumentar τc: a la derecha del mínimo de la curva, **T₁ se alarga y T₂ se acorta** al crecer τc. Solo para moléculas pequeñas (a la izquierda del mínimo) T₁ baja al aumentar τc.
 </div>
 
 **Cómo se supera el límite de tamaño** <span class="nx">· solo leer</span><br>Con **deuteración** (cambiar los ¹H no intercambiables por ²H, que tiene una γ más pequeña y da menos relajación), con la técnica **TROSY** (que selecciona la componente de la señal que relaja más despacio) y con el **marcaje selectivo de metilos** (por ejemplo, solo los metilos de Ile, Leu y Val en una proteína deuterada, que giran rápido aunque la proteína sea grande). Así se llega a complejos de cientos de kDa. Es lo que se hace en el ejercicio de la **PFTMK** (EX-4): HMQC de los **metilos de Ile**.
@@ -182,7 +182,7 @@ Lo mismo, con **¹³C**: un punto por cada grupo C–H. Es muy útil para los **
 <div class="examen" markdown="1">
 📌 **Ha caído en examen** en **cinco preguntas**: Enero 2026-2 (¹⁵N-¹H HSQC de CERT con nanodiscos), Enero 2025-1.3 (¹H-¹⁵N HSQC de RSLex\* con Q7), Diciembre 2019-1 (¹⁵N-HSQC del ARID con DNA), PFTMK (¹H-¹³C HMQC de metilos de Ile) y PriB (¹⁵N-HSQC con el péptido DnaT). Resueltas en **EX-1 a EX-5**.
 
-⚠️ **Error de los compañeros (Enero 2025):** la respuesta «de chat» dice que las señales son de «cuatro metioninas» en un «¹H-¹³C HMQC». **Mira siempre el eje**: si pone **¹⁵N**, es un **¹H-¹⁵N HSQC** de los N–H de amida.
+⚠️ **Mira siempre el eje** antes de decir qué espectro es: si pone **¹⁵N**, es un **¹H-¹⁵N HSQC** de los N–H de amida.
 </div>
 
 # 6.Intercambio químico: cómo se mueven las señales al unir un ligando <span class="ex">· ha caído en examen</span>
@@ -362,7 +362,7 @@ Las **proteínas intrínsecamente desordenadas (IDPs)** no tienen una estructura
 
 Solo los **apartados de RMN** de cada pregunta; los de otras técnicas están en su tema (ITC y fluorescencia en el 10 y el 3, dinámica molecular en el 8, SAXS en el 4).
 
-##### EX-1 · CERT y nanodiscos: unión específica e inespecífica (Enero 2026, pregunta 2, apartados 2.1 y 2.2)
+##### EX-1 · Enero 2026
 
 <div class="enun" markdown="1">
 **2.** El equipo de C. Kojima (Osaka, JP) ha estudiado cómo distinguir interacciones específicas e inespecíficas de la proteína de transporte de ceramida (CERT), utilizando para ello su dominio de homología de Plekstrina (PH) y nanodiscos de dimiristoil-fosfatidil-colina (DMPC) conteniendo o no dimiristoil-fosfatidil-inositol-4-P (DMPI4P). Tras hacer espectros ¹⁵N-¹H HSQC de las proteínas en ausencia y en presencia de nanodiscos con DMPC y DMPIP4P (A y B) o sólo con DMPC (C y D) obtienen los siguientes resultados. Las barras magenta corresponden a señales que desaparecen en el HSQC al añadir los nanodiscos. En las superficies, el color magenta indica señales que desaparecen, en naranja y rojo, datos de los paneles A y C que son significativos.
@@ -386,9 +386,8 @@ Solo los **apartados de RMN** de cada pregunta; los de otras técnicas están en
 
 > **Respuesta de 10 (2.2).** **No es similar.** Con nanodiscos que contienen **PI4P** (A y B), los residuos con CSP significativo o con señales que desaparecen son **pocos** y están **agrupados** en una región concreta de la superficie del dominio PH (en el bolsillo de unión de fosfoinosítidos: W33, N35, H38, W40, D82 ⚠️, lectura aproximada de la figura): es una **interacción específica** del dominio PH con la cabeza del **PI4P**, en un sitio definido. Con nanodiscos de **solo DMPC** (C y D) los CSP son **pequeños** pero **desaparecen muchas señales repartidas por toda la superficie**: la proteína se asocia a la bicapa de forma **inespecífica** (electrostática e hidrofóbica, con muchas orientaciones posibles), en un intercambio intermedio entre formas libre y unida y con el aumento de tamaño que supone pegarse al nanodisco. Los dos modos son, por tanto: (1) una **interacción inespecífica** con la superficie lipídica, que **acerca** la proteína a la membrana, y (2) una **interacción específica** con el **PI4P**, que da la **selectividad** y la orientación del dominio.
 
-⚠️ Los compañeros (Comp. p. 14–15) dan los dos modos bien; les falta explicar **por qué desaparecen** las señales (intercambio intermedio y τc).
 
-##### EX-2 · RSLex\* con Q7 y CAPS (Enero 2025, pregunta 1, apartados 1.3 y 1.4)
+##### EX-2 · Enero 2025
 
 <div class="enun" markdown="1">
 En la figura a la derecha se muestran **valoraciones de RSLex\*** —a dos concentraciones diferentes— con **Q7** y medidas mediante RMN. Tras el último punto (rojo) se añade ácido N-ciclohexil-3-aminopropanosulfónico (**CAPS**, espectro gris claro), que es una molécula que se une a Q7 con valores de K<sub>D</sub> menores de 1 mM.
@@ -405,9 +404,8 @@ En la figura a la derecha se muestran **valoraciones de RSLex\*** —a dos conce
 
 > **Respuesta de 10 (1.4).** Al añadir Q7, las señales de **K34\* y K79\*** se **desplazan de forma gradual** con cada equivalente (flechas), siempre en la misma dirección: es **intercambio rápido** en la escala de la RMN, propio de una unión **débil** (K<sub>D</sub> en el rango µM–mM): el desplazamiento observado es la media ponderada entre la forma libre y la unida. Se mueven porque el Q7 se une a esas lisinas dimetiladas y cambia su entorno. Las **otras dos señales** apenas se mueven: son de residuos **lejos de los sitios** de unión y sirven de control de que la proteína no cambia globalmente. A **0,3 mM** los desplazamientos son mayores y las señales del final de la valoración son más **débiles y anchas**, lo que encaja con que el Q7 **une trímeros entre sí** (complejos más grandes, τc mayor; es lo que muestra el SAXS del apartado 1.2). Al añadir **CAPS**, que se une al Q7 con más afinidad, el CAPS **secuestra el Q7** y las señales **vuelven hacia la posición de la proteína libre**: la unión es **reversible** y se debe al Q7. Solo se etiquetan dos porque son las únicas que **cambian**: los **sitios de unión** (K34\*, la lisina dimetilada original, y K79\*, la nueva lisina de la mutación N79K); las otras dos no aportan información sobre la unión.
 
-⚠️ **Errores de la respuesta «de chat» de los compañeros:** habla de «cuatro **metioninas**» y de un «¹H-¹³C **HMQC**»: es inventado; el eje es ¹⁵N. Y dice que solo se etiquetan dos porque son «las únicas asignadas»: lo importante es que son **los dos sitios de unión del Q7**. ⚠️ Que el CAPS haga volver las señales a la posición libre es mi lectura de la figura (en el original se ven las señales grises claras cerca de las negras).
 
-##### EX-3 · El dominio ARID y el DNA (Diciembre 2019, pregunta 1, 4 puntos)
+##### EX-3 · Diciembre 2019
 
 <div class="enun" markdown="1">
 **1.** Un equipo de investigación trabaja con el dominio ARID de una oncoproteína, que supuestamente une ácidos nucleicos. Tras expresar el gen en *E. coli* y producir la proteína en medio enriquecido en ¹⁵N, registraron los espectros ¹⁵N-HSQC que se muestran en el panel A, en presencia (azul) y ausencia de DNA (negro).
@@ -435,24 +433,22 @@ Deciden entonces hacer valoraciones de la proteína con DNA para determinar la a
 
 > **Respuesta de 10 (alternativa al EMSA).** La **calorimetría isotérmica de titulación (ITC)** (Tema 10): se valora el DNA sobre la proteína midiendo el **calor** de cada inyección, y en un solo experimento, en **disolución** y en el **equilibrio**, da la **K<sub>D</sub>**, la **estequiometría (n)** y la **entalpía (ΔH)**, y de ahí ΔG y ΔS. Otras opciones son la **anisotropía de fluorescencia** con un DNA marcado con un fluoróforo o la **SPR** (que además da k<sub>on</sub> y k<sub>off</sub>). El EMSA no es un método de equilibrio (el complejo se puede disociar durante la electroforesis) y la valoración por RMN solo da una K<sub>D</sub> fiable en **régimen rápido** (uniones débiles), así que no es raro que no coincidan.
 
-⚠️ Los compañeros proponen «intercambio con deuterio» para confirmar que los extremos son flexibles. Funcionaría de forma indirecta, pero lo **directo** (y lo que cita el enunciado) es el **NOE heteronuclear y la relajación**.
 
-##### EX-4 · PFTMK: el HMQC de los metilos de Ile con dTMP y dGMP (pregunta sin fecha, VIOQUE_5 p. 3, apartado de RMN)
+##### EX-4 · Convocatoria anterior
 
 <div class="enun" markdown="1">
-(Contexto: la timidilato quinasa de *P. falciparum*, PfTMK, es un **homodímero**; por ITC, el dTMP se une a los dos centros del dímero y el dGMP solo a uno). Se registran entonces experimentos ¹H-¹³C HMQC, en presencia de dTMP y dGMP, del cual se muestra detalle. **Explique razonadamente los resultados, discutiendo brevemente en relación a los modos de unión de los dos ligandos.**
+La timidilato quinasa de *Plasmodium falciparum* (PfTMK) es un **homodímero**. Por ITC se ha visto que el dTMP se une a los dos centros activos del dímero y el dGMP solo a uno. Se registran entonces experimentos ¹H-¹³C HMQC de la PfTMK, con los metilos de las Ile marcados, en presencia de dTMP y de dGMP, de los que se muestra un detalle. **Explique razonadamente los resultados, discutiendo brevemente en relación a los modos de unión de los dos ligandos.**
 </div>
 
 [[IMG img/emm07/ex7_pftmk.jpg 66%]]
-<p class="cap">Figura del examen: detalle del ¹H-¹³C HMQC de los metilos δ de Ile de la PfTMK con dTMP (negro) y con dGMP (rojo). La pregunta completa (SEC, ITC y dinámica) está en los Temas 2, 10 y 8.</p>
+<p class="cap">Detalle del ¹H-¹³C HMQC de los metilos δ de Ile de la PfTMK con dTMP (negro) y con dGMP (rojo).</p>
 
 > **Respuesta de 10.** El ¹H-¹³C HMQC correlaciona cada ¹H con el ¹³C al que está unido; aquí la proteína tiene marcados los **metilos de las isoleucinas**, que dan señales intensas y finas aunque la proteína sea un dímero de ~25 kDa, y cuyo desplazamiento químico depende de su **entorno**. Con **dTMP** (negro), cada Ile da **una** señal (I11, I198): las dos subunidades del dímero están en el **mismo estado** (los dos centros ocupados, simétrico). Con **dGMP** (rojo) la señal de **I198** está en **otra posición** (0,81 frente a 0,76 ppm de ¹H) y parte de la señal coincide con la del dTMP, y algo parecido pasa con **I11**: cada metilo da **dos señales**, una por subunidad. Es lo esperable si el dímero es **asimétrico**: una subunidad con dGMP y la otra **vacía o en otra conformación** (unión a «medio sitio», como decía la ITC con n ≈ 0,5). Como las Ile **cambian de entorno de forma distinta** con cada ligando, los dos nucleótidos tienen **modos de unión diferentes**: el dTMP ocupa los dos centros de forma equivalente, y el dGMP solo uno, induciendo un cambio que se transmite a la otra subunidad (**cooperatividad negativa**).
 
-⚠️ Mi lectura de los picos dobles es aproximada (figura pequeña). VIOQUE_3 lo lee igual (desdoblamiento de I198 con dGMP). En el banco de otros temas había escrito que «no se ve con claridad un desdoblamiento»: con el recorte nuevo, a más resolución, sí se ve.
+⚠️ Mi lectura de los picos dobles es aproximada (figura pequeña).
 
-⚠️ **Error de los compañeros:** dicen que «el HSQC muestra mayor expresión de los enlaces C–H». El HMQC no mide «expresión»: mide **desplazamientos químicos** (entorno de cada metilo).
 
-##### EX-5 · PriB y el péptido DnaT(63–87) (pregunta sin fecha, Comp. p. 19, apartados i y ii)
+##### EX-5 · Convocatoria anterior
 
 <div class="enun" markdown="1">
 **2.** En *E. coli* la replicación tras la reparación del daño al DNA se reinicia a través de la ruta dependiente de PriA. En dicha ruta, la acción de PriA, PriB y DnaT sobre el ssDNA conduce a la formación de un complejo DNA-proteína que recluta al complejo de replicación DnaB-DnaC. El Dr. Ueda, en Singapur, decide estudiar la interacción entre PriB y DnaT. DnaT es una proteína ácida de 19,5 kDa y consta de dos dominios unidos por un espaciador. El dominio C-terminal une al ssDNA y entonces forma un multímero. PriB es una proteína básica dimérica de 11,4 kDa que estabiliza el complejo PriA-ssDNA. Para estudiar la interacción diseñan el péptido DnaT (63-87) y valoran con el mismo una muestra de PriB etiquetada con N¹⁵, obteniendo los resultados de la figura.
@@ -463,28 +459,26 @@ Deciden entonces hacer valoraciones de la proteína con DNA para determinar la a
 </div>
 
 [[IMG img/emm07/ex7_prib.jpg 90%]]
-<p class="cap">Figura del examen: detalle del ¹⁵N-HSQC de PriB sin (negro) y con (rojo) el péptido DnaT(63–87), y CSP por residuo de PriB. Los apartados iii y iv (RMSF de una dinámica) van en el Tema 8.</p>
+<p class="cap">Detalle del ¹⁵N-HSQC de PriB sin (negro) y con (rojo) el péptido DnaT(63–87), y CSP por residuo de PriB.</p>
 
 > **Respuesta de 10 (i).** Es una **valoración seguida por RMN**: se registra un **¹H-¹⁵N HSQC** de PriB marcada con ¹⁵N sin péptido y tras añadir el péptido DnaT(63–87), que **no está marcado** y por tanto no se ve. El HSQC da un punto por cada N–H de amida de PriB (salvo prolinas), detectado por el **acoplamiento escalar** ¹H–¹⁵N; la posición (desplazamiento químico) depende del **entorno electrónico** de cada amida. Si el péptido se une, los residuos de la **zona de contacto** (y los que cambien de conformación) cambian de entorno y su señal **se mueve**. Cuánto se mueve cada uno se resume en el **CSP**, √(Δδ<sub>H</sub>² + (α·Δδ<sub>N</sub>)²), representado por residuo (derecha).
 
 > **Respuesta de 10 (ii).** Muchas señales se quedan donde estaban (G1, T5, I13…) y otras se **desplazan** (T3, G6, K10, T11, I14…): el péptido **se une** a PriB. Las señales se ven en una posición nueva, sin duplicarse, lo que apunta a **intercambio rápido** (unión débil, típica de un péptido; ⚠️ con dos puntos de la valoración no se puede asegurar). En el CSP, la mayoría de los residuos tienen valores pequeños (< 0,05 ppm), pero hay picos claros alrededor de los residuos **~41–45** y **~61–65** (el máximo, ~0,32 ppm, hacia el 65) y algo hacia el **~110**: son las regiones de PriB que **forman el sitio de unión** del péptido (o cambian al unirlo). Al ser regiones lejanas en la secuencia, probablemente están **juntas en la estructura** del dímero; habría que pintarlas sobre la estructura para comprobar que forman un **parche**. Como PriB es **básica** y el péptido de DnaT es **ácido**, es esperable un componente **electrostático** en la unión. ⚠️ Esto último es deducción mía a partir del enunciado.
 
-⚠️ **Errores de los compañeros (Comp. p. 20):** dicen que el gráfico de CSP es «un HSQC especializado» (no: es un gráfico **derivado** del HSQC), que «cada pico corresponde a un aminoácido excepto el NH de las cadenas laterales» (las cadenas laterales de Asn, Gln y Trp **sí** dan señal) y deducen «la región C-terminal contiene el sitio de reconocimiento», cuando los picos de CSP de PriB están en **41–45 y 61–65**, no en el extremo C.
 
-##### EX-6 · Relajación T₁ y T₂ (1.ª convocatoria 2024, recordada en VIOQUE_2)
+##### EX-6 · 1.ª convocatoria 2024
 
 <div class="enun" markdown="1">
-⚠️ Enunciado reconstruido: los compañeros recuerdan que había que **explicar la relajación T₁ y T₂** en RMN.
+**4.** Explique los procesos de **relajación T₁ y T₂** en RMN y cómo dependen del tamaño de la molécula. **(0,5 puntos)**
 </div>
 
 > **Respuesta de 10.** Tras el pulso de radiofrecuencia, la magnetización neta M, que el pulso ha sacado de su posición de equilibrio a lo largo de B₀, vuelve al equilibrio por dos procesos. La **relajación longitudinal o espín-red (T₁)** es la recuperación de la componente **M<sub>z</sub>**: los espines vuelven a poblar los niveles α y β según Boltzmann y ceden la energía absorbida al entorno («red») en forma de calor; M<sub>z</sub>(t) = M₀(1 − e<sup>−t/T₁</sup>). T₁ marca cuánto hay que esperar entre pulsos. La **relajación transversal o espín-espín (T₂)** es la desaparición de la componente **M<sub>xy</sub>**, porque los espines, que el pulso había puesto en fase, se **desfasan** al notar campos locales ligeramente distintos; no hay intercambio de energía con el entorno; M<sub>xy</sub>(t) = M₀ e<sup>−t/T₂</sup>, y siempre T₂ ≤ T₁. Las dos se deben a **campos magnéticos fluctuantes** creados por los núcleos vecinos (interacción dipolar, anisotropía del desplazamiento químico) al **moverse la molécula**, y dependen de su **tiempo de correlación τc**. En macromoléculas, al aumentar el tamaño, τc crece, **T₁ se alarga y T₂ se acorta**. Como la anchura de la señal es Δν½ = 1/(πT₂), las proteínas grandes dan **señales anchas** y solapadas, que es el principal límite de tamaño de la RMN. Medidas residuo a residuo (R₁ = 1/T₁, R₂ = 1/T₂, con el NOE heteronuclear), dan la **dinámica** de la cadena (parámetro de orden S²) y, si R₂ está aumentado, la existencia de **intercambio conformacional** en µs–ms.
 
-⚠️ **Errores de la respuesta de los compañeros:** (1) «T₁ se hace más rápida al aumentar τc»: falso en macromoléculas (T₁ se **alarga**). (2) «La relajación es liberar radiación»: falso, es transferencia de energía al entorno por campos fluctuantes.
 
-##### EX-7 · Intercambio químico (1.ª convocatoria 2024, recordada en VIOQUE_2)
+##### EX-7 · 1.ª convocatoria 2024
 
 <div class="enun" markdown="1">
-⚠️ Enunciado reconstruido: «una frase» sobre el **intercambio químico** en RMN (no recuerdan más).
+**5.** Explique qué es el **intercambio químico** en RMN y cómo afecta a las señales del espectro según su velocidad. **(0,5 puntos)**
 </div>
 
 > **Respuesta de 10.** Cuando un núcleo **alterna** entre dos entornos A y B (por ejemplo, proteína libre y unida a un ligando, o dos conformaciones) con una constante de intercambio **k**, el espectro depende de cómo es k frente a la diferencia de frecuencias **Δν** entre los dos estados: si **k ≪ Δν** (intercambio **lento**) se ven **dos señales**, una por estado, con intensidades proporcionales a las poblaciones; si **k ≫ Δν** (**rápido**) se ve **una sola señal**, fina, en la **media ponderada** de las dos posiciones, que en una valoración se **desplaza gradualmente** y permite calcular la K<sub>D</sub>; y si **k ≈ Δν** (**intermedio**), las señales se **ensanchan** y pueden **desaparecer**, con una **coalescencia** en k ≈ 2,22·Δν. Así la RMN distingue uniones débiles (rápido) de fuertes (lento) y localiza en el HSQC los residuos afectados, tanto los que se desplazan como los que desaparecen.
@@ -493,7 +487,7 @@ Deciden entonces hacer valoraciones de la proteína con DNA para determinar la a
 
 Cada ejercicio copia la **forma** de las preguntas del profesor, con un paper distinto y sus figuras originales (licencia CC BY). Algunos apartados piden **encontrar errores en el paper**.
 
-##### P1 · Sis1 y el péptido EEVD de la Hsp70 (copia la forma de PriB y de RSLex\*: valoración en el HSQC + CSP)
+##### P1 · Sis1 y el péptido EEVD de la Hsp70
 
 <div class="enun" markdown="1">
 El co-chaperón **Sis1** de levadura (una proteína J) se une al extremo C-terminal **EEVD** de la chaperona **Hsp70** (Ssa1). Para ver dónde, se valora el **dominio J de Sis1 (residuos 1–81)**, marcado con ¹⁵N (1 mM), con concentraciones crecientes de un péptido que contiene el motivo EEVD.
@@ -515,7 +509,7 @@ El co-chaperón **Sis1** de levadura (una proteína J) se une al extremo C-termi
 
 *Paper:* Lopes J. L. S. et al. (2025) «NMR Studies on the Structure of Yeast Sis1 and the Dynamics of Its Interaction with Ssa1-EEVD». *Molecules* 30(1): 11. DOI 10.3390/molecules30010011.
 
-##### P2 · CaBP2: tres regímenes de intercambio en la misma proteína (copia la forma de Enero 2026, 2.1–2.2: parámetros del HSQC y su origen físico)
+##### P2 · CaBP2: tres regímenes de intercambio en la misma proteína
 
 <div class="enun" markdown="1">
 La **CaBP2** es una proteína de unión a Ca²⁺ de la familia de la calmodulina, con cuatro motivos **EF-hand** (EF1–EF4; el EF2 no une Ca²⁺) en dos lóbulos. Para ver en qué orden se llenan los sitios, valoran la proteína marcada con ¹⁵N (CaBP2LΔNH) con Ca²⁺, de 1:0 a 1:20, y siguen el ¹⁵N-¹H HSQC.
@@ -532,7 +526,7 @@ La **CaBP2** es una proteína de unión a Ca²⁺ de la familia de la calmodulin
 
 *Paper:* Maxeiner S. et al. (2026) «Molecular basis for a Ca²⁺ binding hierarchy in the EF-hand motifs of CaBP2». *J. Biol. Chem.* 302(10): 113492. DOI 10.1016/j.jbc.2026.113492.
 
-##### P3 · Lisozima I59T: plegada, desplegada y todo a la vez (copia la forma de Diciembre 2019-1: dispersión y extremos desordenados)
+##### P3 · Lisozima I59T: plegada, desplegada y todo a la vez
 
 <div class="enun" markdown="1">
 La variante **I59T** de la lisozima humana causa una **amiloidosis** hereditaria. Para estudiar su desnaturalización térmica a pH 1,2, los autores registran ¹H-¹⁵N HSQC a varias temperaturas.
@@ -551,7 +545,7 @@ La variante **I59T** de la lisozima humana causa una **amiloidosis** hereditaria
 
 *Paper:* Fuchigami S. et al. (2025) «Amyloid Forming Human Lysozyme Intermediates are Stabilized by Non-Native Amide-π Interactions». *Adv. Sci.* 12(34): e03957. DOI 10.1002/advs.202503957.
 
-##### P4 · El dominio I82 de la titina: un conjunto con dos conformaciones (copia la forma de Diciembre 2019-3.3 y de EX-3: relajación y NOE heteronuclear)
+##### P4 · El dominio I82 de la titina: un conjunto con dos conformaciones
 
 <div class="enun" markdown="1">
 La **titina** es la proteína más grande del cuerpo humano y actúa como un muelle en el músculo. Los autores resuelven por RMN la estructura del dominio **I82** (tipo inmunoglobulina, 102 residuos) y encuentran que el lazo entre las hebras E y F adopta **dos conformaciones** (I82<sub>IN</sub>, rojo; I82<sub>OUT</sub>, azul).

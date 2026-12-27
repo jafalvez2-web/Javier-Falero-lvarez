@@ -91,7 +91,7 @@ for X, I, c, t in [(LYZ, I_lyz, RED, 'lisozima (129 res.) globular'), (CAM, I_ca
 ax[0].set_title('A. Misma concentración en g/L: I(0) ∝ masa', fontsize=10); ax[1].set_title('B. Normalizadas a I(0): solo cuenta la forma', fontsize=10)
 for a in ax: sty(a); a.set_xlabel('q (Å⁻¹)'); a.set_xlim(0, 0.45)
 ax[0].set_ylabel('I(q)  (log, unidades arbitrarias)'); ax[1].set_ylabel('I(q)/I(0)  (log)')
-ax[0].legend(fontsize=7.8, frameon=False, loc='lower left'); ax[1].set_ylim(5e-4, 1.3)
+fig.legend(*ax[0].get_legend_handles_labels(), fontsize=8.5, frameon=False, loc='upper center', bbox_to_anchor=(0.5, -0.01), ncol=2); ax[1].set_ylim(5e-4, 1.3)
 # a misma concentración en g/L, I(0) ∝ M: I(0) del Debye ∝ N² con N granos -> dividir por N (concentración en masa) ya está: I/N ∝ N
 for a in [ax[0]]:
     a.lines[0].set_ydata(I_lyz / 129); a.lines[1].set_ydata(I_cam / 144); a.lines[2].set_ydata(I_rsl / 270); a.lines[3].set_ydata(I_unf / 129)
@@ -137,24 +137,24 @@ for I, X, rg, c, t in [(I_lyz, LYZ, S.rg(LYZ), RED, 'plegada, globular (lisozima
     ax[0].plot(q, q ** 2 * I / I[0], color=c, lw=2, label=t)
     ax[1].plot(q * rg, (q * rg) ** 2 * I / I[0], color=c, lw=2)
 ax[1].axvline(np.sqrt(3), color=GR, ls=':', lw=1); ax[1].axhline(1.104, color=GR, ls=':', lw=1)
-ax[1].text(np.sqrt(3) + 0.1, 0.2, '√3', color=GR, fontsize=10); ax[1].text(5.6, 1.15, '1,1', color=GR, fontsize=10)
+ax[1].set_xticks([0, 1, np.sqrt(3), 3, 4, 5, 6, 7]); ax[1].set_xticklabels(['0', '1', '√3', '3', '4', '5', '6', '7']); ax[1].set_yticks([0, 0.5, 1.104, 1.5, 2]); ax[1].set_yticklabels(['0', '0,5', '1,1', '1,5', '2'])
 ax[0].set_xlabel('q (Å⁻¹)'); ax[0].set_ylabel('q²·I(q)/I(0)'); ax[0].set_title('A. Kratky: q²·I frente a q', fontsize=10)
 ax[1].set_xlabel('q·Rg'); ax[1].set_ylabel('(q·Rg)²·I(q)/I(0)'); ax[1].set_title('B. Kratky adimensional (normalizado)', fontsize=10)
-ax[0].legend(fontsize=8, frameon=False, loc='upper right'); ax[1].set_xlim(0, 7); ax[1].set_ylim(0, 2.2); ax[0].set_xlim(0, 0.45)
+fig.legend(*ax[0].get_legend_handles_labels(), fontsize=8.5, frameon=False, loc='upper center', bbox_to_anchor=(0.5, -0.02), ncol=3); ax[1].set_xlim(0, 7); ax[1].set_ylim(0, 2.2); ax[0].set_xlim(0, 0.45)
 for a in ax: sty(a)
 save(fig, 'f4_kratky')
 
 # ---------- 8. P(r) ----------
 fig, ax = plt.subplots(figsize=(7.4, 3.9)); sty(ax)
 for X, c, t in [(LYZ, RED, 'lisozima: campana simétrica'), (CAM, BLU, 'calmodulina: dos jorobas (dos dominios)'), (RSL, GRN, 'trímero de RSL: más grande')]:
-    r, p = S.pr(X, rmax=110, n=110); p = np.convolve(p, np.ones(5) / 5, 'same'); ax.plot(r, p / p.max(), color=c, lw=2.2, label=t)
-    d = S.dists(X).max(); off = {RED: (-13, 0.40), GRN: (9, 0.30), BLU: (10, 0.12)}[c]
-    ax.annotate(f'Dmax ≈ {d:.0f} Å', xy=(d, 0), xytext=(d + off[0], off[1]), ha='center', fontsize=8, color=c, arrowprops=dict(arrowstyle='->', color=c))
+    r, p = S.pr(X, rmax=110, n=110); p = np.convolve(p, np.ones(5) / 5, 'same'); d = S.dists(X).max()
+    ax.plot(r, p / p.max(), color=c, lw=2.2, label=f'{t} (Dmax ≈ {d:.0f} Å)')
+    ax.plot([d], [-0.045], marker='^', color=c, ms=8, clip_on=False)
 rr = []; pp = []
 for X in UNF:
     r, p = S.pr(X, rmax=180, n=180); pp.append(p)
 p = np.mean(pp, 0); p[r < 7] = np.interp(r[r < 7], [0, 7], [0, p[r >= 7][0]]); p = np.convolve(p, np.ones(7) / 7, 'same'); ax.plot(r, p / p.max(), color=ORA, lw=2.2, label='desplegada: cola larga hasta r grande')
-ax.set_xlabel('r (Å): distancia entre dos puntos de la molécula'); ax.set_ylabel('P(r) (normalizada)'); ax.legend(fontsize=8.3, frameon=False); ax.set_xlim(0, 180); ax.set_ylim(0, 1.1)
+ax.set_xlabel('r (Å): distancia entre dos puntos de la molécula'); ax.set_ylabel('P(r) (normalizada)'); ax.legend(fontsize=8.3, frameon=False, loc='upper center', bbox_to_anchor=(0.5, -0.17), ncol=2, title='▲ en el eje = Dmax (donde cada curva llega a 0)', title_fontsize=8.3); ax.set_xlim(0, 180); ax.set_ylim(0, 1.1)
 save(fig, 'f4_pr')
 
 # ---------- 9. Ajuste a modelos: χ² (MBP abierta frente a cerrada) ----------
@@ -170,11 +170,11 @@ a = ax[0]; sty(a)
 a.errorbar(qa, exp, yerr=sig, fmt='o', ms=2.5, color='k', ecolor='#bbb', elinewidth=0.8, label='«experimental» (MBP + maltosa)')
 a.plot(qa, k1 * Ic, color=GRN, lw=2, label=f'modelo cerrado (1ANF): χ² = {c1:.1f}')
 a.plot(qa, k2 * Io, color=RED, lw=2, label=f'modelo abierto (1OMP): χ² = {c2:.1f}')
-a.set_yscale('log'); a.set_xlabel('q (Å⁻¹)'); a.set_ylabel('I(q) (log)'); a.legend(fontsize=8, frameon=False, loc='lower left')
+a.set_yscale('log'); a.set_xlabel('q (Å⁻¹)'); a.set_ylabel('I(q) (log)'); a.legend(fontsize=8.5, frameon=False, loc='upper center', bbox_to_anchor=(0.5, -0.16))
 a = ax[1]; sty(a)
 a.plot(qa, (exp - k1 * Ic) / sig, '.', color=GRN, ms=3); a.plot(qa, (exp - k2 * Io) / sig - 8, '.', color=RED, ms=3)
 a.axhline(0, color=GRN, lw=0.8); a.axhline(-8, color=RED, lw=0.8); a.set_yticks([]); a.set_xlabel('q (Å⁻¹)'); a.set_title('residuos: (exp − modelo)/error', fontsize=9.5)
-a.text(0.2, 2.5, 'al azar alrededor de 0 → buen ajuste', fontsize=8, color=GRN); a.text(0.05, -3.2, 'con «ondas» → el modelo no vale', fontsize=8, color=RED)
+a.text(0.5, -0.17, 'verde (modelo cerrado): al azar alrededor de 0 → buen ajuste\nroja (modelo abierto): con «ondas» → el modelo no vale', transform=a.transAxes, ha='center', va='top', fontsize=8.5, color='#333')
 save(fig, 'f4_ajuste')
 print('chi', c1, c2, S.rg(MBPc), S.rg(MBPo))
 

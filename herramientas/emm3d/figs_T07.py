@@ -64,8 +64,8 @@ R1 = 1e9*(J(w0) + 4*J(2*w0)); R2 = 1e9*(1.5*J(0) + 2.5*J(w0) + J(2*w0))
 f, (a, b) = plt.subplots(1, 2, figsize=(6.6, 2.7), gridspec_kw={'width_ratios': [1.3, 1]})
 a.loglog(tc*1e9, 1/R1, color=GR, lw=2, label='T₁'); a.loglog(tc*1e9, 1/R2, color=PU, lw=2, label='T₂')
 for x, c, n in [(4.5, BL, 'ubiquitina\n8,5 kDa'), (30, RD, 'hemoglobina\n64 kDa')]:
-    a.axvline(x, color=c, ls='--', lw=1); a.text(x*1.08, 3e-1 if c == BL else 3e-2, n, color=c, fontsize=7.5)
-a.set_xlabel('τ$_c$ (ns)  → molécula más grande'); a.set_ylabel('tiempo de relajación (u. rel.)'); a.legend(frameon=False, fontsize=8)
+    a.axvline(x, color=c, ls='--', lw=1, label=n.replace('\n', ', '))
+a.set_xlabel('τ$_c$ (ns)  → molécula más grande'); a.set_ylabel('tiempo de relajación (u. rel.)'); a.legend(frameon=False, fontsize=7.5, loc='upper center', bbox_to_anchor=(0.5, -0.3), ncol=2)
 a.set_title('Al crecer τc: T₁ sube y T₂ baja', fontsize=9, color='#5a4630'); a.set_yticks([])
 x = np.linspace(-60, 60, 400)
 for w, c, n in [(4, BL, 'pequeña: fina'), (25, RD, 'grande: ancha')]:
@@ -97,8 +97,10 @@ Hu = rng.normal(8.25, 0.11, n); Nu = rng.normal(121, 3.4, n); gl = rng.choice(n,
 f, ax = plt.subplots(1, 2, figsize=(6.4, 3.0), sharey=True)
 for a, H_, N_, c, tt in [(ax[0], Hf, Nf, BL, 'Plegada: puntos dispersos'), (ax[1], Hu, Nu, RD, 'Desplegada: todos en 7,8–8,5 ppm')]:
     a.scatter(H_, N_, s=14, color=c); a.set_xlim(10.6, 6.4); a.set_ylim(134, 102); a.set_xlabel('δ ¹H (ppm)'); a.set_title(tt, fontsize=9, color=c)
-ax[0].set_ylabel('δ ¹⁵N (ppm)'); ax[0].text(8.0, 106.5, 'Gly', fontsize=7.5, color='grey'); ax[0].text(7.0, 112.5, 'NH₂ de Asn/Gln\n(parejas)', fontsize=7, color='grey')
-ax[0].scatter([7.5, 6.85, 7.3, 6.7], [112.4, 112.4, 113.6, 113.6], s=14, color='grey')
+ax[0].set_ylabel('δ ¹⁵N (ppm)')
+ax[0].scatter(Hf[gl], Nf[gl], s=14, color='#0b2f6b', label='Gly (¹⁵N ≈ 105–110 ppm)')
+ax[0].scatter([7.5, 6.85, 7.3, 6.7], [112.4, 112.4, 113.6, 113.6], s=14, color='grey', label='NH₂ de Asn/Gln (parejas)')
+ax[0].legend(frameon=False, fontsize=7, loc='upper center', bbox_to_anchor=(0.5, -0.22))
 f.tight_layout(); save(f, 'f7_hsqc')
 
 # ---------- 7. intercambio químico: forma de línea de dos sitios ----------
@@ -138,7 +140,7 @@ for a, tt, c in [(ax[0], 'Rápido:\nla señal «camina»', RD), (ax[1], 'Interme
     a.set_xlim(8.45, 7.9); a.set_ylim(125, 118); a.set_title(tt, fontsize=8.6, color=c); a.set_xlabel('δ ¹H (ppm)')
 ax[0].set_ylabel('δ ¹⁵N (ppm)')
 for e, c in zip(eqs, cols): ax[2].plot([], [], color=c, lw=3, label=f'{e} eq')
-ax[2].legend(frameon=False, fontsize=6.5, loc='upper right', title='ligando', title_fontsize=6.5)
+ax[2].legend(frameon=False, fontsize=7, loc='upper left', bbox_to_anchor=(1.02, 1.0), title='ligando', title_fontsize=7)
 f.tight_layout(); save(f, 'f7_valor')
 
 # ---------- 9. CSP por residuo (ubiquitina con un ligando en el parche de la Ile44) ----------
@@ -152,8 +154,8 @@ for r in res:
 rr = sorted(csp); vv = np.array([csp[r] for r in rr]); thr = vv.mean() + vv.std()
 f, a = plt.subplots(figsize=(6.4, 2.4))
 a.bar(rr, vv, color=[RD if v > thr else ('#f2a900' if v > vv.mean() else '#9a9a9a') for v in vv], width=0.8)
-a.axhline(thr, ls='--', c=RD, lw=0.8); a.text(1, thr + 0.004, 'media + 1σ', color=RD, fontsize=7.5, va='bottom', ha='left')
-a.axhline(vv.mean(), ls=':', c='#f2a900', lw=0.8)
+a.axhline(thr, ls='--', c=RD, lw=0.8, label='media + 1σ (por encima: sitio de unión)'); a.axhline(vv.mean(), ls=':', c='#f2a900', lw=0.8, label='media')
+a.legend(frameon=False, fontsize=7, loc='upper left')
 for r in rr:
     if csp[r] > thr and r in (8, 44, 46, 47, 68, 70, 71, 72, 49, 42, 48): a.text(r, csp[r] + 0.01, str(r), ha='center', fontsize=6.5, color=RD)
 a.set_xlabel('residuo'); a.set_ylabel('Δδ (ppm)'); a.set_xlim(0, 77)
@@ -188,9 +190,8 @@ f, a = plt.subplots(figsize=(4.6, 2.9)); p = np.linspace(-180, 180, 400)
 a.plot(p, kar(p), color='#333', lw=1.5)
 a.scatter([phi[r] for r in hel if r in phi], [kar(phi[r]) for r in hel if r in phi], color=RD, s=18, zorder=3, label='hélice α (res. 23–34)')
 a.scatter([phi[r] for r in strd if r in phi], [kar(phi[r]) for r in strd if r in phi], color='#18b4c8', s=18, zorder=3, label='hebras β')
-a.axhline(6, ls=':', c='grey', lw=0.8); a.axhline(8, ls=':', c='grey', lw=0.8)
-a.text(178, 4.3, '< 6 Hz: hélice', ha='right', fontsize=7.5, color=RD); a.text(178, 8.4, '> 8 Hz: lámina', ha='right', fontsize=7.5, color='#108090')
-a.set_xlabel('φ (grados)'); a.set_ylabel('³J$_{HN-Hα}$ (Hz)'); a.set_xlim(-180, 180); a.legend(frameon=False, fontsize=7, loc='upper left')
+a.axhline(6, ls=':', c=RD, lw=0.9, label='por debajo de 6 Hz: hélice'); a.axhline(8, ls=':', c='#108090', lw=0.9, label='por encima de 8 Hz: lámina')
+a.set_xlabel('φ (grados)'); a.set_ylabel('³J$_{HN-Hα}$ (Hz)'); a.set_xlim(-180, 180); a.legend(frameon=False, fontsize=7, loc='upper center', bbox_to_anchor=(0.5, -0.25), ncol=2)
 a.set_title('Karplus: la J depende del ángulo φ', fontsize=9, color='#5a4630')
 f.tight_layout(); save(f, 'f7_karplus')
 
@@ -199,7 +200,7 @@ r = np.linspace(1.8, 7, 300)
 f, a = plt.subplots(figsize=(4.4, 2.7)); a.plot(r, (2.0/r)**6, color=GR, lw=2.2)
 a.axvspan(5, 7, color='#eeeeee'); a.text(6, 0.5, 'más de 5 Å:\nno se ve', ha='center', fontsize=8, color='grey')
 for d, n in [(2.5, 'fuerte'), (3.5, 'media'), (4.5, 'débil')]:
-    a.plot(d, (2/d)**6, 'o', color=GR); a.text(d + 0.08, (2/d)**6 + 0.05, n, fontsize=7.5, color=GR)
+    a.plot(d, (2/d)**6, 'o', color=GR); a.text(d + 0.12, (2/d)**6 + 0.1, n, fontsize=7.5, color=GR)
 a.set_xlabel('distancia entre los dos H, r (Å)'); a.set_ylabel('intensidad del NOE (rel.)')
 a.set_title('NOE ∝ r⁻⁶: al doble de distancia, 64 veces menos', fontsize=9, color=GR)
 f.tight_layout(); save(f, 'f7_noe')

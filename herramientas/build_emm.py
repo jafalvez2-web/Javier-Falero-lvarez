@@ -37,6 +37,7 @@ blockquote {{ margin: 6pt 0 10pt; padding: 0; }}
 .fig {{ text-align: center; margin: 8pt 0; page-break-inside: avoid; }}
 .fig img {{ max-width: 100%; }}
 .enun {{ margin: 10pt 0 8pt; border-left: 3pt solid #2e5c9a; padding: 1pt 0 1pt 11pt; }}
+.enun.corto {{ break-inside: avoid; page-break-inside: avoid; }}
 .enun .enlab {{ display: inline-block; font-size: 7.4pt; font-weight: 700; color: #2e5c9a; letter-spacing: 0.8pt; margin-bottom: 1pt; }}
 p.resol {{ font-size: 7.4pt; font-weight: 700; color: #2b8a3e; letter-spacing: 0.8pt; border-top: 0.8pt solid #2b8a3e; padding-top: 3pt; margin: 14pt 0 4pt; break-after: avoid; page-break-after: avoid; }}
 .newpage {{ page-break-before: always; }}
@@ -136,6 +137,14 @@ def _html(src, base, scales, moves=(), pages=None):
     h = re.sub(r'<link rel="stylesheet" href="https://fonts.googleapis.com[^>]*>', '<link rel="stylesheet" href="fonts/fonts.css">', h)
     h = _figblocks(h)
     h = _keep(h)
+    # enunciado corto y sin figura: no se parte entre dos páginas
+    def _corto(m):
+        body = m.group(0)
+        if '<img' in body or len(re.sub(r'<[^>]+>', '', body)) > 900: return body
+        return body.replace('<div class="enun">', '<div class="enun corto">', 1)
+    h = re.sub(r'<div class="enun">(?:(?!<div class="enun">).)*?</div>\s*(?=<p class="resol"|<h|<div class="newpage")', _corto, h, flags=re.S)
+    # párrafo que es solo un título en negrita («**P4 · …**»): nunca solo al pie
+    h = re.sub(r'<p>(<strong>[^<]{1,90}</strong>)</p>', r'<p class="lead">\1</p>', h)
     # la etiqueta ENUNCIADO va dentro del primer párrafo: así nunca se queda sola (con el título) al pie de página
     h = re.sub(r'(<div class="enun">\s*(?:<div class="keep">\s*)?(?:<h[1-6][^>]*>.*?</h[1-6]>\s*)?<p(?: class="lead")?>)', r'\1<span class="enlab">ENUNCIADO</span><br>', h)
     h = re.sub(r'(<div class="enun">)(?!\s*(?:<div class="keep">\s*)?(?:<h[1-6][^>]*>.*?</h[1-6]>\s*)?<p(?: class="lead")?><span class="enlab">)', r'\1<span class="enlab">ENUNCIADO</span>', h)
@@ -186,7 +195,10 @@ def _keep(h):
     h = pat.sub(rep, h)
     # enunciado en cita que acaba en «…:» seguido de su figura (ejercicios «describe la estructura»)
     bq = re.compile(r'(<blockquote>(?:(?!</blockquote>).){0,1500}?:\s*(?:</strong>)?\s*</p>\s*</blockquote>)\s*(<div class="fig">(?:(?!<div class="fig">).)*?</div>(?=\s*(?:\n|$)))', re.S)
-    return bq.sub(lambda m: '<div class="keep">' + m.group(1) + m.group(2) + '</div>', h)
+    h = bq.sub(lambda m: '<div class="keep">' + m.group(1) + m.group(2) + '</div>', h)
+    # un título nunca se queda solo al pie: va atado a su primer párrafo si este no es muy largo
+    hp = re.compile(r'(?<!<div class="keep">)((?:<h[2-6][^>]*>(?:(?!</h[1-6]>).)*</h[2-6]>\s*)+)(<p>(?:(?!</p>|<p[ >]).)*</p>)', re.S)
+    return hp.sub(lambda m: ('<div class="keep">' + m.group(1) + m.group(2) + '</div>') if len(re.sub(r'<[^>]+>', '', m.group(2))) <= 1400 else m.group(0), h)
 
 
 def _figblocks(h):

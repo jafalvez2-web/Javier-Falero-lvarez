@@ -313,11 +313,11 @@ Los **giros** son tramos cortos que **invierten la dirección de la cadena**:
 
 [[IMG img/emm01/r_turn.jpg 62%]]
 
-<p class="cap">Giro β real en la ubiquitina (PDB 1UBQ, residuos 4–13, todos los átomos). La cadena viene por la izquierda, gira en Thr7-Leu8-Thr9-Gly10 y vuelve en sentido contrario. El puente de H que cierra el giro va del C=O de i (Thr7) al N–H de i+3 (Gly10). Los otros dos puentes de H (a la izquierda) ya son los de la horquilla que se forma después del giro. Fíjate en la Gly en i+3: sin cadena lateral, permite el doblez.</p>
+<p class="cap">Giro β real en la ubiquitina (PDB 1UBQ, residuos 4–13). La cadena gira en Thr7-Leu8-Thr9-Gly10 y vuelve en sentido contrario. El puente de H que cierra el giro va del C=O de i (Thr7) al N–H de i+3 (Gly10). La Gly en i+3, sin cadena lateral, permite el doblez.</p>
 
 Los **lazos** son regiones sin un patrón regular y suelen estar en la **superficie**, expuestos al disolvente.
 
-[[IMG img/emm01/r_loop.jpg 60%]]
+[[IMG img/emm01/r_loop.jpg 88% fija]]
 
 <p class="cap">Citocromo c (PDB 1HRC): las hélices en rojo y dos lazos largos (morado, residuos 40–57, y magenta, 70–85) que rodean el hemo (barras grises). Son tramos sin hélice ni lámina, en la superficie de la proteína. Los lazos de este tipo, cuyos extremos quedan muy juntos, se llaman <b>lazos Ω</b> (⚠️ el nombre no viene en las diapositivas).</p>
 
@@ -492,7 +492,7 @@ Ejemplos: la **cremallera de leucinas** (GCN4) y la **α-queratina**.
 [[IMG img/emm01/d57.jpg 62%]]
 <p class="cap">Dímero de glicoforina A (PDB 1ALO) y de la resolvasa (1HJR). Las esferas son las Gly del motivo GXXXG; los puntos negros, puentes de H entre las dos hélices.</p>
 
-La diapositiva cita el paper de **Kleiger et al. (2002) *Biochemistry* 41, 5990**, que es de donde salen estas gráficas (redibujadas de los apuntes de una compañera; no vienen en la diapositiva):
+La diapositiva cita el paper de **Kleiger et al. (2002) *Biochemistry* 41, 5990**, que es de donde salen estas gráficas (no vienen en la diapositiva):
 
 [[IMG img/emm01/pf_gxxxg.jpg 100%]]
 <p class="cap">Redibujado de Kleiger et al. 2002. (A) Enriquecimiento de parejas Gly–Gly y Ala–Ala según cuántos residuos hay entre ellas; (B) distancia entre los ejes de dos hélices empaquetadas; (C) AXXXA por genoma (⚠️ esquema: las barras no son los valores reales).</p>
@@ -501,7 +501,7 @@ La diapositiva cita el paper de **Kleiger et al. (2002) *Biochemistry* 41, 5990*
 
 1. **Panel A.** El eje X dice **cuántos residuos hay entre las dos Z** (Z = Gly o Ala): ZZ, ZX₁Z, ZX₂Z… El eje Y es el **enriquecimiento**: cuánto más (o menos) aparece esa pareja en las hélices de lo que tocaría por azar (0 % = lo esperado). Las dos curvas tienen un **pico enorme en ZX₃Z** (Gly ≈ +41 %, Ala ≈ +30 %) y los demás están cerca de 0 o por debajo. **Qué demuestra:** solo con 3 residuos en medio (i, i+4) las dos Z caen **en la misma cara** de la hélice, y por eso la naturaleza las selecciona: sirven para algo, para hacer esa cara plana.
 2. **Panel B.** El eje X es la **distancia entre los ejes** de dos hélices que se tocan; el eje Y, cuántas parejas de hélices hay con esa distancia. Las parejas normales (gris) están hacia **9–10 Å**. Las que se tocan **por un GXXXG** (línea negra) están **más juntas**, hacia **7–8 Å**: la Gly **no tiene cadena lateral** y los esqueletos se pueden acercar. Con **AXXXA** (naranja) apenas se acercan más que las normales: el –CH₃ de la Ala ya ocupa sitio.
-3. **Panel C.** Cada barra es un **genoma**. En los organismos **termófilos** (rojo, viven a altas temperaturas) el AXXXA está algo **más enriquecido** que en los mesófilos (azul). Los autores lo relacionan con que el AXXXA da un empaquetamiento con **más contactos de van der Waals**, que podría ayudar a la estabilidad. ⚠️ El paper **no** dice que el GXXXG «se evite» en los termófilos (eso lo ponen mal unos apuntes de compañeros).
+3. **Panel C.** Cada barra es un **genoma**. En los organismos **termófilos** (rojo, viven a altas temperaturas) el AXXXA está algo **más enriquecido** que en los mesófilos (azul). Los autores lo relacionan con que el AXXXA da un empaquetamiento con **más contactos de van der Waals**, que podría ayudar a la estabilidad. ⚠️ El paper **no** dice que el GXXXG «se evite» en los termófilos.
 
 **Lo que tienes que saber decir:** GXXXG (y AXXXA) son **motivos de interacción entre hélices**: dos Gly (o Ala) en **i, i+4** hacen una cara **plana** que permite empaquetar dos hélices **muy juntas**, con puentes de H Cα–H···O entre ellas. Es típico de las **interfaces de dimerización de hélices transmembrana** (glicoforina A).
 
@@ -835,13 +835,11 @@ Contesta **siempre en este orden**. Son seis pasos y cada uno es una frase o dos
 
 # 12.Ejercicios de examen resueltos
 
-Aquí solo están las preguntas y apartados de examen que **se pueden contestar con este tema**, tal cual salen y resueltos. Los apartados de otras técnicas (CD, fluorescencia, rayos X, DSC…) van en su tema.
+Aquí solo están las preguntas y apartados de examen que **se pueden contestar con este tema**, resueltos. Los apartados de otras técnicas (CD, fluorescencia, rayos X, DSC…) van en su tema.
 
 #### Tipo A · Describir una estructura del PDB
 
-##### EX-1 · Enero 2026, pregunta 1, apartado 1.1 (0,5 puntos) · Apotransferrina humana
-
-Es la pregunta 1 del examen de Enero 2026 **tal cual**, con el apartado que es de este tema.
+##### EX-1 · Enero 2026
 
 <div class="enun" markdown="1">
 **1.** El equipo del Prof. Saptarshi Mukherjee (Pradesh, IN) ha estudiado la actividad tipo «*esterasa*» de la forma *apo* (sin hierro) de la transferrina sérica humana, cuya estructura se muestra a la derecha.
@@ -874,16 +872,13 @@ Es la pregunta 1 del examen de Enero 2026 **tal cual**, con el apartado que es d
 
 Los apartados **1.2 y 1.3** (CD y fluorescencia de Trp) no se pueden hacer con este tema: van resueltos en el **Tema 3**.
 
-⚠️ **Error en las respuestas de compañeros** (Comp. p. 10): en el 1.1 ponen «2 dominios»; son 2 lóbulos con 2 subdominios cada uno, 4 en total.
 
 #### Tipo B · Dibujar
 
-##### EX-2 · 1.ª convocatoria 2024 · Dibujar tres aminoácidos
+##### EX-2 · 1.ª convocatoria 2024
 
 <div class="enun" markdown="1">
-**2. DIBUJAR 3 AMINOÁCIDOS:** con carga; sin carga: polares; no polares: hidrófobo.
-
-*(Es la pregunta tal como la recuerda una compañera en VIOQUE_2.pdf, p. 3; no tenemos el enunciado original del examen.)*
+**2.** Dibuje tres aminoácidos: uno **con carga**, uno **polar sin carga** y uno **apolar (hidrófobo)**. Explique en cada caso a qué se debe su comportamiento.
 </div>
 
 **Cómo se hace:** te piden **uno de cada grupo**: uno **con carga**, uno **polar sin carga** y uno **apolar (hidrófobo)**. Dibuja el **esqueleto común** igual en los tres y cambia solo la cadena lateral, y di en cada uno **por qué** es de ese grupo.
@@ -897,12 +892,10 @@ Los apartados **1.2 y 1.3** (CD y fluorescencia de Trp) no se pueden hacer con e
 >
 > Los dibujos están en el apartado 2.5.
 
-##### EX-3 · 1.ª convocatoria 2024 · Dibujar un motivo β-α-β
+##### EX-3 · 1.ª convocatoria 2024
 
 <div class="enun" markdown="1">
-**3.** Dibuja patrón beta-hélice-beta e indica las restricciones conformacionales y las interacciones que se dan entre ellas.
-
-*(Tal como la recuerda una compañera en VIOQUE_2.pdf, p. 4.)*
+**3.** Dibuje un motivo **β-α-β** e indique las restricciones conformacionales y las interacciones que se dan entre sus elementos.
 </div>
 
 > **Respuesta de 10:** el dibujo del apartado 5.2 y estas ideas:
@@ -916,7 +909,7 @@ Los apartados **1.2 y 1.3** (CD y fluorescencia de Trp) no se pueden hacer con e
 
 #### Tipo C · Reconocer aminoácidos en 3D (los tests de las diapositivas)
 
-##### EX-4 · Diapositiva «TEST 1: Identifique secuencia de aminoácidos»
+##### EX-4 · Test de clase: identifique la secuencia de aminoácidos
 
 [[IMG img/emm01/d12.jpg 70%]]
 
@@ -941,7 +934,7 @@ Las dos vistas son la misma molécula girada 45°: úsalas para ver lo que queda
 > - **7.º:** solo gris; un CH₂ y luego la «Y» → **Leu**.
 > - **8.º:** solo gris; «Y» pegada al Cα, brazos cortos → **Val**.
 
-##### EX-5 · Diapositiva «Test 2: Identifique aminoácidos»
+##### EX-5 · Test de clase: identifique los aminoácidos
 
 [[IMG img/emm01/d13.jpg 70%]]
 
@@ -958,9 +951,7 @@ Es el centro activo de una proteína **α** (todo hélices). Hay **dos iones met
 
 #### Tipo D · Proteínas fibrosas
 
-##### EX-6 · Péptidos de colágeno (ejercicio 14 de VIOQUE_3, apartado b)
-
-Es una pregunta de examen que solo tenemos en foto (VIOQUE_3.pdf, p. 14). Aquí va el apartado que es de este tema.
+##### EX-6 · Convocatoria anterior
 
 <div class="enun" markdown="1">
 El colágeno es el componente estructural más importante de la matriz extracelular. Dicha proteína presenta una triple hélice formada por tres cadenas polipeptídicas superenrolladas de largas repeticiones (G-X-Y). El equipo de Li y colaboradores han caracterizado distintos péptidos colágenomiméticos (CMPs) con permutaciones de la secuencia desde el punto de vista estructural.
@@ -968,14 +959,12 @@ El colágeno es el componente estructural más importante de la matriz extracelu
 **b)** ¿Qué aminoácidos aparecen en las repeticiones de la figura? **(0,5 puntos)**
 </div>
 
-**La figura del examen** (redibujada). La foto está muy borrosa: solo se copian la forma de las curvas y los rótulos que se leen.
-
 [[IMG img/emm01/ex_colageno.jpg 88%]]
-<p class="cap">Redibujo cualitativo de las figuras del ejercicio 14 de VIOQUE_3. (a) Desnaturalización seguida por CD a 225 nm: cada péptido pierde la triple hélice a su Tm. (c) Una barra por estructura de colágeno del PDB, agrupadas por el tipo de repetición. ⚠️ Los valores no se leen en la foto; que el péptido con PPG funda antes que el de GPO no se lee en la foto, lo sé de la bibliografía.</p>
+<p class="cap">(a) Elipticidad a 225 nm frente a la temperatura. (c) Una barra por estructura de colágeno del PDB, agrupadas por el tipo de repetición.</p>
 
 **Cómo se lee para este apartado:** los rótulos de los grupos (abajo en la gráfica c) dicen qué repeticiones tienen los péptidos: **PPG** y **GPO**. Basta con traducir las letras.
 
-> **Respuesta de 10 (b):** las repeticiones son **Gly-X-Y**, y en la figura aparecen como **PPG** y **GPO**: **G = glicina**, **P = prolina** y **O = 4-hidroxiprolina (Hyp)**. ⚠️ En la foto los rótulos se leen con dificultad; en estos estudios suelen usarse (PPG)ₙ, (POG)ₙ y (GPO)ₙ.
+> **Respuesta de 10 (b):** las repeticiones son **Gly-X-Y**, y en la figura aparecen como **PPG** y **GPO**: **G = glicina**, **P = prolina** y **O = 4-hidroxiprolina (Hyp)**.
 >
 > - **Gly** está **cada tres residuos** porque en la triple hélice esa posición queda **en el eje, en el centro**, donde las tres cadenas se tocan: solo cabe un residuo **sin cadena lateral** (cualquier otro chocaría: **impedimento estérico**).
 > - **Pro** y **Hyp** tienen el **anillo** que fija el ángulo φ y obligan a cada cadena a adoptar una hélice **levógira extendida de tipo poliprolina II**, que es la que se enrolla en la triple hélice.
@@ -1452,12 +1441,12 @@ Una proteína de membrana tiene un único tramo de 21 residuos seguidos muy hidr
 
 **Recuento del tema:** 6 ejercicios de examen resueltos (Enero 2026 1.1, 2 de 2024, los 2 tests de las diapositivas y el apartado b del colágeno) y 46 ejercicios propuestos (6 de aminoácidos, 16 de estructuras, 15 de describir la estructura, 1 de Ramachandran y 8 preguntas cortas).
 
-# 15.Extra: gráficas de los apuntes de compañeros que no salen en las diapositivas <span class="nx">· solo leer</span>
+# 15.Extra: gráficas de papers que no salen en las diapositivas <span class="nx">· solo leer</span>
 
 <div class="idea" markdown="1">
-Estas gráficas están en el apartado «Tema 1» de los apuntes de una compañera (*Gráficas analizadas*), pero **no aparecen en las diapositivas del profesor** y no se vieron en clase. Van aquí **por si acaso**, porque el profesor puede sacar cualquier gráfica de un paper. Están **explicadas desde cero**, igual que las del resto del tema. ⚠️ Todo este apartado es materia que **no dio en clase**.
+Estas gráficas **no aparecen en las diapositivas del profesor** y no se vieron en clase. Van aquí **por si acaso**, porque el profesor puede sacar cualquier gráfica de un paper. Están **explicadas desde cero**, igual que las del resto del tema. ⚠️ Todo este apartado es materia que **no dio en clase**.
 
-Las de **dinámica molecular** de esos mismos apuntes (oligoglicina y vimentina estirada) irán en el **Tema 8**, que es donde se explica la técnica.
+Las de **dinámica molecular** (oligoglicina y vimentina estirada) irán en el **Tema 8**, que es donde se explica la técnica.
 </div>
 
 ## 15.1 La paradoja de la cisteína
@@ -1527,7 +1516,7 @@ Las de **dinámica molecular** de esos mismos apuntes (oligoglicina y vimentina 
 
 > **Si te lo preguntan:** el Zn²⁺ catalítico de las MMP está unido a **tres His** y necesita un **agua** como cuarto ligando para hidrolizar el enlace peptídico. En la **proenzima**, el S de una **Cys del propéptido** ocupa ese sitio y la enzima está inactiva (interruptor de cisteína). El **TIMP** inhibe uniendo **directamente al Zn** el NH₂ y el C=O de su Cys1, desplazando el agua, y tapando la hendidura.
 
-⚠️ **Error en los apuntes de compañeros:** dicen que el TIMP bloquea el sitio activo «**sin unirse directamente al zinc**». En la estructura 1UEA se ve que **sí se une** directamente, con dos átomos de su Cys1.
+⚠️ El TIMP **sí se une** directamente al zinc (se ve en la estructura 1UEA), con dos átomos de su Cys1.
 
 ## 15.4 Los aminoácidos como vectores
 

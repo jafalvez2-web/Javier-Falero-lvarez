@@ -441,9 +441,9 @@ Cómo se lee: si el monómero y el dímero **no se interconvierten** (negro), sa
 
 # 6.Ejercicios de examen resueltos
 
-Aquí solo están las preguntas de examen que **se pueden contestar con este tema**, **tal cual salen** (enunciado copiado y gráficas redibujadas en digital) y resueltas. Los apartados de otras técnicas (ITC, SPR, RMN, dinámica…) van en su tema. Del Tema 2 casi nunca cae una pregunta entera: suele aparecer como **un apartado** o como dato de apoyo (SEC frente a SDS-PAGE, DLS, MS) dentro de preguntas de otras técnicas.
+Aquí solo están las preguntas de examen que **se pueden contestar con este tema**, resueltas. Los apartados de otras técnicas (ITC, SPR, RMN, dinámica…) van en su tema. Del Tema 2 casi nunca cae una pregunta entera: suele aparecer como **un apartado** o como dato de apoyo (SEC frente a SDS-PAGE, DLS, MS) dentro de preguntas de otras técnicas.
 
-##### EX-1 · Diciembre 2019, pregunta 2 completa · Dominio N-terminal α/β de una proteína de membrana · 3 puntos
+##### EX-1 · Diciembre 2019
 
 <div class="enun" markdown="1">
 **2.** Un grupo de científicos holandeses quiere estudiar la **oligomerización** de proteína de **40 kDa** que contiene un dominio N-terminal α/β seguido de **dos hélices de transmembrana separadas por 17 residuos** y, finalmente, un segmento C-terminal intrínsecamente desordenado que, según algunos autores, interacciona con el dominio C-terminal. Atendiendo a análisis previos de mutagénesis dirigida, en los que las mutaciones que afectan a la oligomerización se encuentran en el dominio N-terminal, deciden hacer una construcción del mismo eliminando por deleción génica el resto del gen.
@@ -456,14 +456,14 @@ Donde Y<sub>F</sub> es la fluorescencia de la forma plegada cuyo valor asumen el
 </div>
 
 [[IMG img/emm02/ex_dic19_fluo.jpg 62%]]
-<p class="cap">Fluorescencia a 345 nm frente a la temperatura, redibujada del examen (valores aproximados).</p>
+<p class="cap">Fluorescencia a 345 nm frente a la temperatura.</p>
 
 <div class="enun" markdown="1">
 Hacen entonces un análisis mediante calorimetría diferencial de barrido (**DSC**), con el resultado de la derecha.
 </div>
 
 [[IMG img/emm02/ex_dic19_dsc.jpg 62%]]
-<p class="cap">DSC redibujada del examen (valores aproximados).</p>
+<p class="cap">DSC.</p>
 
 <div class="enun" markdown="1">
 Cuando miden la disolución de la proteína por dispersión dinámica de luz (**DLS**) tras los experimentos anteriores, el diámetro promedio de las partículas es superior a **1 µm**.
@@ -488,9 +488,8 @@ Explique, de forma breve y razonada, a qué se debe la aparente discrepancia de 
 
 > **Respuesta de 10:** El DLS posterior a los experimentos muestra partículas de **más de 1 µm**, mucho mayores que una proteína de 40 kDa (unos pocos nm): la proteína **ha agregado** al calentarla. Es esperable, porque el dominio N-terminal aislado ha perdido las hélices transmembrana y el segmento C-terminal que interaccionaba con él, y probablemente expone **superficies hidrofóbicas** que, al desplegarse, favorecen la asociación inespecífica entre cadenas. Por eso la fluorescencia a 345 nm **no muestra una transición sigmoide** sino un descenso casi lineal, que se explica por el **apagamiento térmico** y por la **pérdida de proteína soluble** al agregar. La Tm = 347,1 K resulta de aplicar el modelo de **dos estados** con líneas base **extrapoladas** a una curva sin transición, así que no tiene significado (además, el punto medio de la curva está hacia 320 K, no en 347 K). La DSC tampoco muestra un pico endotérmico único, sino varias señales pequeñas (alguna **exotérmica**, típica de la agregación) y una línea base que cae a alta temperatura. Las dos técnicas discrepan porque **el proceso es irreversible**: no hay equilibrio entre la forma plegada y la desplegada, condición necesaria para definir la Tm y para usar K = (Y<sub>F</sub> − Y)/(Y − Y<sub>UF</sub>). **Ningún valor de Tm es correcto** como parámetro termodinámico; como mucho son temperaturas **aparentes**. Habría que repetir el estudio en condiciones que eviten la agregación (menor concentración, aditivos, detergente o la proteína completa en nanodiscos) y comprobar la **reversibilidad** (enfriar y volver a medir) y la ausencia de agregados por **DLS** antes y después.
 
-⚠️ **Error en la respuesta de los compañeros** (Comp. p. 8): dicen que «los Tm correctos se corresponden con los del DSC, pues muestra cada cambio sin que el oligómero interfiera». No es así: la DSC **también** está afectada por la agregación (las señales exotérmicas y la línea base que cae lo demuestran) y una DSC irreversible **no da Tm termodinámicas**. Además llaman «oligómeros» a lo que son **agregados**.
 
-##### EX-2 · SLR1 y OsGID1/GA (grupo de Katoh) · ejercicio 13 de VIOQUE_3, apartados i y ii
+##### EX-2 · Convocatoria anterior
 
 <div class="enun" markdown="1">
 Durante la última década se ha avanzado en el conocimiento de las rutas de señalización mediadas por giberelina (GA), en las que están implicado su receptor (**OsGD1**), la proteína DELLA (**SLR1**, inhibidor de OsGD1:GA) y la proteína tipo F-box **GID2**. El equipo de Katoh ha estudiado mediante cromatografía de exclusión molecular (SEC) diversos complejos OsGD1/GA/SLR1 utilizando **diversas construcciones** de las proteínas fusionadas a etiquetas de tiorredoxina (Trx), entre ellas diversas **especies de SLR1 truncadas**.
@@ -501,7 +500,7 @@ Durante la última década se ha avanzado en el conocimiento de las rutas de se�
 </div>
 
 [[IMG img/emm02/ex_slr1_sec.jpg 80%]]
-<p class="cap">Cromatogramas de SEC redibujados del examen (volúmenes aproximados). Arriba, las flechas de los patrones.</p>
+<p class="cap">Cromatogramas de SEC. Arriba, las flechas de los patrones.</p>
 
 Los apartados **iii y iv** son de **ITC** y no se pueden hacer con este tema: van resueltos en el **Tema 10**.
 
@@ -528,7 +527,6 @@ Los apartados **iii y iv** son de **ITC** y no se pueden hacer con este tema: va
 > - Repetir las mezclas **sin GA**: si la unión depende de la giberelina, no debe formarse el complejo.
 > - Analizar las **fracciones** del pico desplazado por **SDS-PAGE**, para comprobar que contienen **las dos proteínas** (las bandas de Trx-GID1 y Trx-SLR1 tienen masas distintas).
 
-⚠️ **Sobre la respuesta de los compañeros** (VIOQUE_3 p. 14):
 
 - En **i** dicen que el volumen de elución es el mismo en todos los casos «excepto en el de M28-A112». No es así: también se desplazan (o desaparece el pico de GID1 libre) con **M1-H327 y M1-A172**; la que **no** se une es **M1-E104**. Y ese resultado es justo el que da información: dice que los residuos 105–112 son necesarios.
 - Dicen que la Trx «no afecta en nada en la elución». Afecta, porque **suma masa y tamaño**; lo que hay que demostrar con un control es que **no se une** a GID1.

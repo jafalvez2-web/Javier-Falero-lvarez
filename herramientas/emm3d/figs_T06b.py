@@ -27,7 +27,7 @@ a.set_title('B. R$_{merge}$: cuánto se separan las medidas\nrepetidas de su med
 a = ax[2]
 d = np.linspace(8, 1.5, 60); ios = 45*np.exp(-7.65/d**2); comp = 99 - 8*np.clip((1/d - 0.5)/0.17, 0, 1)**2
 a.plot(d, ios, color=BLU, lw=2, label='I/σ(I) (señal/ruido)'); a.axhline(2, ls=':', color='#555'); a.text(7.8, 2.6, 'I/σ ≈ 2: se corta aquí', fontsize=8.5)
-dcut = d[np.argmin(abs(ios - 2))]; a.axvline(dcut, color=ORA, lw=1.2); a.text(4.9, 12, f'límite de resolución\n≈ {dcut:.1f} Å →'.replace('.', ','), color=ORA, fontsize=9)
+dcut = d[np.argmin(abs(ios - 2))]; a.axvline(dcut, color=ORA, lw=1.2); a.annotate(f'límite de resolución ≈ {dcut:.1f} Å'.replace('.', ','), xy=(dcut, 10), xytext=(7.9, 10), color=ORA, fontsize=9, va='center', arrowprops=dict(arrowstyle='->', color=ORA))
 a.invert_xaxis(); a.set_xlabel('resolución d (Å)  →  más detalle'); a.set_ylabel('I/σ(I)', color=BLU)
 b = a.twinx(); b.plot(d, comp, color=GRN, lw=2); b.set_ylim(80, 101); b.set_ylabel('completitud (%)', color=GRN); b.spines['top'].set_visible(False)
 a.set_title('C. La señal cae con la resolución:\nla última capa es la peor', fontsize=10, loc='left')

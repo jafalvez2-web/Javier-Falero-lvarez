@@ -215,7 +215,7 @@ K<sub>D</sub><sup>A|B</sup> es la K<sub>D</sub> aparente de A en presencia de B.
 ## 4.7 Errores típicos al leer una ITC
 
 - «Los picos hacia abajo son endotérmicos». Depende del aparato: **mira la flecha EXO**. En la mayoría, abajo = exotérmico.
-- «La reacción pasa de exotérmica a endotérmica al saturarse» (respuesta de compañeros en la SLR1, EX-3). La **unión** tiene siempre el mismo ΔH; lo que cambia es **cuánta unión hay** en cada inyección. Al final solo queda la **dilución**, que puede tener otro signo.
+- «La reacción pasa de exotérmica a endotérmica al saturarse» (EX-3). La **unión** tiene siempre el mismo ΔH; lo que cambia es **cuánta unión hay** en cada inyección. Al final solo queda la **dilución**, que puede tener otro signo.
 - «Mayor |ΔH| = más afinidad». La afinidad la da **ΔG** (la K<sub>D</sub>), no ΔH (EX-2).
 - «Si no hay sigmoide, no hay unión». Puede ser una unión **débil** (c bajo) o **inespecífica**. Lo que sí se puede decir es que no hay unión **saturable** medible en ese rango (EX-1).
 - Leer n sin saber **qué va en la celda y qué en la jeringa**. n = 0,5 con la proteína en la celda es «un ligando por cada dos proteínas»; si se invierten, sería al revés.
@@ -279,7 +279,7 @@ Fíjate en la columna de k<sub>off</sub>: **es casi igual**. Los dos complejos d
 
 ## 5.5 Errores típicos al leer un SPR
 
-- «La meseta indica que el compuesto se queda unido mucho tiempo» (compañeros, Enero 2025, EX-4). La meseta es solo el **equilibrio mientras pasa el analito**. Lo que dice cuánto dura el complejo es la **fase de disociación**.
+- «La meseta indica que el compuesto se queda unido mucho tiempo» (EX-4). La meseta es solo el **equilibrio mientras pasa el analito**. Lo que dice cuánto dura el complejo es la **fase de disociación**.
 - Una disociación que **no vuelve a la línea base** puede ser una unión casi irreversible o **covalente**, pero también **unión inespecífica** a la matriz o **agregación** del analito.
 - Curvas «cuadradas» (la señal sube y baja de golpe al empezar y acabar la inyección): k<sub>on</sub> y k<sub>off</sub> son demasiado rápidas para el aparato, y **solo** se puede usar la meseta (P1, compuesto A6). A veces es solo el **salto de índice de refracción** del propio tampón (típico con DMSO), y se corrige con el canal de referencia.
 - Si el analito se une más deprisa de lo que llega por el flujo (**transporte de masa**), la k<sub>on</sub> que sale es falsa (⚠️ no está en las diapositivas).
@@ -488,9 +488,9 @@ Las preguntas de examen del tipo «¿qué otra técnica usaría para medir la af
 
 # 11.Ejercicios de examen resueltos
 
-Cada enunciado va **tal cual** (con sus erratas); las erratas se señalan con ⚠️. Primero se explica **cómo se razona** y luego la **respuesta de 10**.
+Las erratas de los enunciados se señalan con ⚠️. Primero se explica **cómo se razona** y luego la **respuesta de 10**.
 
-##### EX-1 · CERT y nanodiscos: la ITC (Enero 2026, pregunta 2, apartados 2.3 y 2.4)
+##### EX-1 · Enero 2026
 
 <div class="enun" markdown="1">
 **2.** El equipo de C. Kojima (Osaka, JP) ha estudiado cómo distinguir interacciones específicas e inespecíficas de la proteína de transporte de ceramida (CERT), utilizando para ello su dominio de homología de Plekstrina (PH) y nanodiscos de dimiristoil-fosfatidil-colina (DMPC) conteniendo o no dimiristoil-fosfatidil-inositol-4-P (DMPI4P). *(Los apartados 2.1 y 2.2, de ¹⁵N-¹H HSQC, están resueltos en el Tema 7, EX-1.)*
@@ -516,7 +516,7 @@ Cada enunciado va **tal cual** (con sus erratas); las erratas se señalan con �
 
 > **Respuesta de 10 (2.4).** **Sí concuerdan.** En el HSQC, con PI4P las perturbaciones se concentran en **pocos residuos agrupados** (el bolsillo básico de unión del fosfoinosítido), y la ITC confirma que es una unión **específica**, **saturable**, de estequiometría definida y alta afinidad. Con solo DMPC el HSQC mostraba CSP pequeños pero **muchas señales que desaparecen** repartidas por la superficie, típico de una asociación **inespecífica** a la bicapa (intercambio intermedio con muchas orientaciones y aumento de tamaño al pegarse al nanodisco); la ITC lo confirma: **no hay isoterma** ni estequiometría, porque el dominio se asocia de forma débil y no saturable a cualquier zona de la membrana. La ITC añade la **termodinámica**: la unión específica al PI4P está dominada por la **entalpía** (ΔH ≈ −20 kcal/mol), propia de **puentes de H y pares iónicos** entre las Lys/Arg del bolsillo y el fosfato del inositol, mientras que la asociación inespecífica apenas da calor de unión, lo que sugiere que es **débil** y probablemente impulsada por **entropía** (contactos hidrofóbicos y liberación de agua o contraiones). El modelo que resulta: el dominio PH se **acerca** a la membrana mediante interacciones inespecíficas débiles y se **ancla** de forma específica y orientada al PI4P.
 
-##### EX-2 · Timidilato quinasa de *P. falciparum* (PfTMK): la ITC (VIOQUE_5 p. 3, apartados 1 y 2)
+##### EX-2 · Convocatoria anterior
 
 <div class="enun" markdown="1">
 **2.** Un equipo de investigación estadounidense está estudiando la enzima Timidilato Kinasa de *P. falciparum* (PfTMK), esencial para la síntesis de deoxitimidina 5'-di-fosfato (TDP) a partir de deoxitimidina 5'-mono-fosfato (dTMP).
@@ -529,7 +529,7 @@ Según ensayos de cromatografía de exclusión molecular, la enzima tiene una ma
 </div>
 
 [[IMG img/emm02/ex_pftmk_itc.jpg 80%]]
-<p class="cap">Figura del examen redibujada (valores aproximados). Arriba, potencia frente al tiempo en cada inyección; abajo, calor integrado por inyección frente a la relación molar ligando:PfTMK.</p>
+<p class="cap">Figura del examen. Arriba, potencia frente al tiempo en cada inyección; abajo, calor integrado por inyección frente a la relación molar ligando:PfTMK.</p>
 
 ⚠️ El enunciado pone «dGMT»: es **dGMP**. El resto de la pregunta (HMQC y dinámica) está en los Temas 7 y 8.
 
@@ -545,9 +545,8 @@ Según ensayos de cromatografía de exclusión molecular, la enzima tiene una ma
 
 > **Respuesta de 10 (2).** Los dos ligandos se unen a la PfTMK de forma **exotérmica** (picos hacia abajo e isotermas negativas), con ΔH ≈ −9 kcal/mol para dTMP y ≈ −14 kcal/mol para dGMP. La diferencia principal está en la **estequiometría**: el punto de inflexión del dTMP está en una relación molar ≈ 1 (**un dTMP por monómero, dos por dímero**), mientras que el del dGMP está en ≈ 0,5 (**un dGMP por dímero**): el dGMP ocupa **solo uno de los dos centros activos** (unión a «medio sitio»), lo que implica que su unión en una subunidad impide o modifica la unión en la otra (comunicación entre subunidades). Es **consistente** con la SEC y la SDS-PAGE, que muestran un **homodímero** (24,7/12,4 ≈ 2) con dos centros activos. También es compatible con los datos cinéticos previos: los dos nucleótidos son sustratos con K<sub>M</sub> y k<sub>cat</sub> parecidos (dTMP algo más eficiente, k<sub>cat</sub>/K<sub>M</sub> 0,15 frente a 0,09 µM⁻¹s⁻¹), y en la ITC ambos se unen con pendientes parecidas, es decir, afinidades del mismo orden. Sin embargo, la K<sub>M</sub> no es una constante de disociación, y los datos previos no informaban del número de sitios ocupados, que es lo que revela la ITC. El ΔH más negativo del dGMP no indica mayor afinidad (la da ΔG): con una K<sub>D</sub> parecida implica una contribución entrópica más desfavorable (**compensación entalpía-entropía**).
 
-⚠️ Los valores son lecturas aproximadas de la figura. El resultado de un dGMP por dímero coincide con el paper original (Chen *et al.*, *Biochemistry* 2020). ⚠️ **Errores típicos de compañeros** en esta pregunta: «mayor K<sub>M</sub> = mayor afinidad» (es al revés, y además K<sub>M</sub> no es afinidad) y «el dGMP tiene más ΔH, luego es menos afín» (ΔH no mide la afinidad).
 
-##### EX-3 · SLR1 y OsGID1/GA: ITC con calor de dilución (VIOQUE_3, ejercicio 13, apartados iii y iv)
+##### EX-3 · Convocatoria anterior
 
 <div class="enun" markdown="1">
 *(El enunciado general y los apartados i y ii, de SEC, están en el Tema 2.)*
@@ -558,7 +557,7 @@ Según ensayos de cromatografía de exclusión molecular, la enzima tiene una ma
 </div>
 
 [[IMG img/emm02/ex_slr1_itc.jpg 56% fija]]
-<p class="cap">Termogramas de ITC redibujados del examen (forma aproximada). Arriba: SLR1 inyectada sobre tampón; abajo: sobre OsGID1 con GA.</p>
+<p class="cap">Termogramas de ITC. Arriba: SLR1 inyectada sobre tampón; abajo: sobre OsGID1 con GA.</p>
 
 ⚠️ «OsGD1» es como lo escribe el enunciado; la proteína se llama **OsGID1**.
 
@@ -572,9 +571,9 @@ Según ensayos de cromatografía de exclusión molecular, la enzima tiene una ma
 
 > **Respuesta de 10 (iv).** Sí. La ITC permite obtener la **constante de afinidad (K<sub>a</sub> o K<sub>D</sub>)**, la **estequiometría (n)**, la **entalpía (ΔH)** y, a partir de ellas, **ΔG = −RT ln K<sub>a</sub>** y **ΔS = (ΔH − ΔG)/T**. Pero el termograma en bruto no basta: hay que **integrar cada pico** (calor por inyección), **restar el calor de dilución** del control y representar el calor por mol de inyectante frente a la **relación molar** (isoterma), y ajustarla a un modelo de unión. Para eso hace falta conocer las **concentraciones exactas** de las dos proteínas (en la celda y en la jeringa), el **volumen de la celda** y de cada inyección y la **temperatura**.
 
-⚠️ **Error de la respuesta de compañeros:** dicen que la ITC «pasa de exotérmica a endotérmica al saturarse». La **unión** es exotérmica siempre; lo que cambia es **cuánta unión hay** en cada inyección. Al saturarse **ya no hay unión** y solo queda el **calor de dilución**, que aquí es endotérmico.
+⚠️ **Ojo:** la ITC no «pasa de exotérmica a endotérmica al saturarse». La **unión** es exotérmica siempre; lo que cambia es **cuánta unión hay** en cada inyección. Al saturarse **ya no hay unión** y solo queda el **calor de dilución**, que aquí es endotérmico.
 
-##### EX-4 · CDK2 y los inhibidores NU6300 y NU6310: SPR, STD y otra técnica (Enero 2025, pregunta 2)
+##### EX-4 · Enero 2025
 
 <div class="enun" markdown="1">
 **2** En un trabajo de varios equipos (DOI: j.chembiol.2015.07.018) se ha estudiado de la inhibición por una serie de compuestos de la quinasa dependiente de ciclinas 2 (**CDK2**). El primer compuesto testado, conteniendo un grupo sulfona presentaba *in vitro* una K<sub>i</sub> de 2 µM, pero resultó ser ineficaz *in vivo*.
@@ -593,7 +592,7 @@ Buscando compuestos similares encontraron un derivado vinil-sulfona (NU6300) que
 </div>
 
 [[IMG img/emm02/ex_cdk2_spr.jpg 76% fija]]
-<p class="cap">SPR redibujado del examen (valores aproximados). A: respuesta normalizada con distintos tiempos de contacto. B: distintas concentraciones de inhibidor; en negro, los ajustes.</p>
+<p class="cap">SPR. A: respuesta normalizada con distintos tiempos de contacto. B: distintas concentraciones de inhibidor; en negro, los ajustes.</p>
 
 **Cómo se razona (2.2):**
 
@@ -609,9 +608,9 @@ Buscando compuestos similares encontraron un derivado vinil-sulfona (NU6300) que
 
 > **Respuesta de 10 (2.5).** Para NU6310 (reversible), la **ITC** daría directamente K<sub>D</sub>, n y ΔH, y con ellas ΔG y ΔS, en disolución y sin inmovilizar la proteína. Para NU6300 la ITC de equilibrio no tiene sentido, porque la unión covalente es **irreversible**: lo adecuado es seguir **la formación del aducto en el tiempo por espectrometría de masas** (fracción de CDK2 modificada frente al tiempo y la concentración), o un **ensayo de actividad con dilución rápida**: si la actividad no se recupera al diluir, la inhibición es irreversible. También se podría usar el **¹H-¹⁵N HSQC** para ver qué residuos del bolsillo cambian con cada inhibidor.
 
-⚠️ No he podido comprobar en el paper cuánto tiempo incubaron para la MS; la explicación de los dos pasos es la que encaja con la figura. ⚠️ **Errores de la respuesta de compañeros:** dicen que «la meseta que encontramos afirma que se queda mucho tiempo ligado a ella» (la meseta es el **equilibrio durante la inyección**; en cuanto se pasa tampón, la señal cae a cero) y en el 2.4 escriben «NU6200» (es **NU6300**).
+⚠️ No he podido comprobar en el paper cuánto tiempo incubaron para la MS; la explicación de los dos pasos es la que encaja con la figura.
 
-##### EX-5 · PTR1 de *Leishmania*: cribado por RMN (VIOQUE_3, ejercicio 12, apartado c)
+##### EX-5 · Convocatoria anterior
 
 <div class="enun" markdown="1">
 **1.** La leishmaniasis es una enfermedad tropical de importancia para la salud pública en ciertos países. Algunos productos naturales parecen ser efectivos para atajar la infección, pero sus dianas proteicas se desconocen. Mensah y colaboradores han abordado la búsqueda de inhibidores naturales para la **pteridina reductasa 1** (PTR1), enzima crucial para la biosíntesis del ADN como objetivo validado del parásito *Leishmania*. Para ello han recurrido a cálculos de acoplamiento (docking) seguidos de dinámica molecular obteniendo los resultados que se muestran en la figura *(apartados a y b, en el Tema 8, EX-4)*.
@@ -623,21 +622,17 @@ Buscando compuestos similares encontraron un derivado vinil-sulfona (NU6300) que
 
 > **Respuesta de 10 (c).** Haría **STD (*saturation transfer difference*)**, un experimento de RMN que observa el **ligando**. Se prepara la PTR1 (**sin marcar**, a concentración µM) con un **exceso** de 50–100 veces de cada compuesto o de **mezclas** de varios compuestos cuyas señales no se solapen. Se registran dos espectros ¹H: uno **on-resonance**, saturando selectivamente una región donde solo hay señales de la proteína (por ejemplo, metilos a ~0 ppm), y otro **off-resonance** (irradiando lejos de cualquier señal) como referencia. La saturación se extiende por toda la proteína por **difusión de espín** y pasa por **NOE** a los ligandos **unidos**; al disociarse, estos se llevan la saturación a la disolución, donde se **acumula** porque hay mucho ligando libre. En el **espectro diferencia** (off − on) solo aparecen las señales de los compuestos que **se unen**; los que no se unen se restan a cero. Se justifica porque: (1) no hace falta **marcar** isotópicamente la PTR1 ni asignar su espectro; (2) se necesita **poca proteína**; (3) se pueden cribar **mezclas** en un solo experimento (alto rendimiento); (4) funciona mejor con proteínas **grandes** como la PTR1 (difusión de espín eficiente); y (5) detecta uniones **débiles** (µM–mM), típicas de productos naturales sin optimizar. Además, la intensidad relativa de cada protón da el **epítopo** (qué parte del compuesto toca la proteína), que se puede comparar con la pose del docking. Como control, el STD de cada compuesto **sin proteína** debe ser nulo, y para confirmar que se unen al **sitio activo** se haría un experimento de **competición** con un ligando conocido (si lo desplaza, su STD baja).
 
-⚠️ Los compañeros proponen «HSQC de la proteína con cada compuesto». Funciona, pero no es de **alto rendimiento** (un experimento por compuesto, con proteína marcada y asignada); el STD es la respuesta que encaja con el enunciado.
 
-##### EX-6 · Preguntas cortas: «¿con qué otra técnica lo comprobaría?» (cucurbiturilos, VIOQUE_3 ej. 9; protimosina α, VIOQUE_4; ARID, Diciembre 2019)
-
-Son tres preguntas **recordadas o parciales** que piden lo mismo: proponer una técnica del Tema 10 para medir la interacción.
+##### EX-6 · Convocatorias anteriores
 
 <div class="enun" markdown="1">
-**a)** *(Cucurbiturilos, recordada.)* «5 técnicas: dicroísmo circular, microcalorimetría diferencial de barrido, dispersión de luz ultravioleta, **resonancia de plasmón en superficie** y **calorimetría de titulación isotérmica**. Unas moléculas sintéticas macrocíclicas que se unen a lisinas dimetiladas.» ¿Qué aporta cada una de las dos últimas?
+**a)** Se quiere estudiar la unión del cucurbit[7]urilo (Q7), un macrociclo sintético, a una proteína con todas sus lisinas dimetiladas (Me₂-P). ¿Qué información aportarían la **resonancia de plasmón en superficie** (SPR) y la **calorimetría de titulación isotérmica** (ITC)? ¿Cómo diseñaría cada experimento? **(0,5 puntos)**
 
-**b)** *(Protimosina α e histona H1, apartado final; el resto, en el Tema 3, EX-3.)* ¿Qué haría para comprobar los resultados por otros métodos?
+**b)** La protimosina α, muy ácida, y la histona H1, muy básica, son dos proteínas intrínsecamente desordenadas. Por FRET de molécula única se ha visto que se unen con una afinidad muy alta y que el complejo sigue desordenado. ¿Qué haría para comprobar estos resultados con otros métodos? **(0,5 puntos)**
 
-**c)** *(ARID y DNA, Diciembre 2019; el resto, en los Temas 7 y 8.)* Deciden entonces hacer valoraciones de la proteína con DNA para determinar la afinidad del complejo ARID:DNA midiendo cambios en desplazamientos químicos. Los resultados no coinciden con los previos de otros autores, obtenidos mediante EMSA. Sugiera un experimento alternativo e indique el tipo de información que podría obtener del mismo.
+**c)** El dominio ARID se une al DNA. Se hacen valoraciones de la proteína con DNA para determinar la afinidad del complejo ARID:DNA midiendo cambios en desplazamientos químicos. Los resultados no coinciden con los previos de otros autores, obtenidos mediante EMSA. Sugiera un experimento alternativo e indique el tipo de información que podría obtener del mismo.
 </div>
 
-⚠️ Los enunciados de a) y b) son **recordados**: no tenemos la figura de esa parte.
 
 > **Respuesta de 10 (a).** La **SPR** mide la unión en tiempo real: se inmoviliza la proteína dimetilada en el chip y se pasa el macrociclo (o al revés); da **k<sub>on</sub>**, **k<sub>off</sub>** y **K<sub>D</sub> = k<sub>off</sub>/k<sub>on</sub>**, es decir, cuánto dura cada contacto macrociclo–lisina. La **ITC** valora el macrociclo sobre la proteína en disolución y da **K<sub>D</sub>**, la **estequiometría n** (que debería coincidir con el número de **lisinas dimetiladas accesibles**, si cada una aloja un macrociclo) y **ΔH**, y de ahí ΔG y TΔS: la inclusión de un grupo catiónico y apolar en la cavidad del cucurbiturilo suele estar **dirigida por entalpía**, por la liberación de agua «de alta energía» de la cavidad y las interacciones ion-dipolo con los carbonilos del borde (⚠️ esto último no se dio en clase). Como el macrociclo es pequeño, en SPR conviene inmovilizar la **proteína** (la señal es proporcional a la masa que se une, y será pequeña).
 
@@ -649,7 +644,7 @@ Son tres preguntas **recordadas o parciales** que piden lo mismo: proponer una t
 
 Cada ejercicio copia la **forma** de las preguntas del profesor, con un paper distinto y sus figuras originales (licencia CC BY). Algunos apartados piden **encontrar errores**.
 
-##### P1 · El efector fúngico PevD1 y la proteína NRP: SPR e ITC (copia la forma de Enero 2025-2 y de Enero 2026-2.3)
+##### P1 · El efector fúngico PevD1 y la proteína NRP: SPR e ITC
 
 <div class="enun" markdown="1">
 El hongo *Verticillium dahliae* secreta la proteína efectora **PevD1**, que se une al dominio DCD de la proteína **NRP** de la planta y compite con el criptocromo **CRY2**. Para medir las interacciones, se inmovilizó NRP en un chip CM5 por acoplamiento de aminas y se inyectaron PevD1 o CRY2 a distintas concentraciones (panel B); además se hicieron ITC inyectando NRP (jeringa) sobre PevD1 o CRY2 (celda) (panel C). En el panel D se repitió el SPR con mutantes de PevD1 en la interfaz.
@@ -677,7 +672,7 @@ Por cribado virtual (docking contra la interfaz de PevD1) se encontró el compue
 **1.5** Interprete los paneles B y C. ¿Por qué en B solo se da una K<sub>D</sub> y no k<sub>on</sub> ni k<sub>off</sub>? ¿Qué fiabilidad tienen N = 1,05 ± 0,513 y K<sub>D</sub> = 65,8 µM de la ITC? **(0,75 puntos)**
 </div>
 
-##### P2 · Pirofosfatasa con dominios CBS: estequiometría por ITC (copia la forma de la PfTMK)
+##### P2 · Pirofosfatasa con dominios CBS: estequiometría por ITC
 
 <div class="enun" markdown="1">
 La **pirofosfatasa con dominios CBS** de *Desulfitobacterium hafniense* (dhPPase) es un **tetrámero** regulado por nucleótidos de adenina: el **AMP** la inhibe y el **Ap₄A** (dos adenosinas unidas por cuatro fosfatos) la activa. Las estructuras de una enzima homóloga muestran **un AMP por subunidad** y **un Ap₄A por cada dos subunidades**. Se titularon con AMP o Ap₄A (jeringa) los mutantes **K95A** y **E126A** (8 µM de subunidad en la celda). La tabla recoge los parámetros de los ajustes (n por subunidad; K<sub>N</sub>, constante de disociación).
@@ -704,7 +699,7 @@ La **pirofosfatasa con dominios CBS** de *Desulfitobacterium hafniense* (dhPPase
 **2.4** Encuentre el error: un estudiante concluye que «el Ap₄A se une con más afinidad que el AMP porque su ΔH es mucho más negativa». **(0,25 puntos)**
 </div>
 
-##### P3 · Inhibidores de la hemaglutinina del virus de la gripe: SPR y tiempo de residencia (copia la forma de Enero 2025-2.1)
+##### P3 · Inhibidores de la hemaglutinina del virus de la gripe: SPR y tiempo de residencia
 
 <div class="enun" markdown="1">
 Los compuestos **ING-1636** y **SA-67** se unen a la **hemaglutinina (HA)** del virus de la gripe e impiden el cambio de conformación que fusiona la membrana viral con la del endosoma, que ocurre a **pH ácido** (~5). Se inmovilizó HA de los subtipos H3 o H7 y se inyectaron los compuestos. La figura 3 muestra la respuesta en el equilibrio frente a la concentración (pH 7,2) y la figura 4, la K<sub>D</sub> y el tiempo de residencia a pH 7,2, 6,4 y 6,2. A pH 7,2, con H7: ING-1636, k<sub>on</sub> = 6,62·10³ M⁻¹s⁻¹ y k<sub>off</sub> = 5,21·10⁻² s⁻¹; SA-67, k<sub>on</sub> = 2,83·10⁴ M⁻¹s⁻¹ y k<sub>off</sub> = 2,14·10⁻² s⁻¹.
@@ -726,7 +721,7 @@ Los compuestos **ING-1636** y **SA-67** se unen a la **hemaglutinina (HA)** del 
 **3.4** Encuentre el error: un estudiante dice que «si la K<sub>D</sub> de SA-67 con H7 a pH 6,2 es 3 nM, su tiempo de residencia tiene que ser mucho mayor que a pH 7,2, porque K<sub>D</sub> y tiempo de residencia miden lo mismo». **(0,25 puntos)**
 </div>
 
-##### P4 · TDP-43 y la epigalocatequina galato (EGCG): STD, trNOE, CSP y HADDOCK (copia la forma de PTR1 c y de Enero 2026-2)
+##### P4 · TDP-43 y la epigalocatequina galato (EGCG): STD, trNOE, CSP y HADDOCK
 
 <div class="enun" markdown="1">
 La **TDP-43** forma agregados en la ELA. Su región de dos motivos de reconocimiento de RNA (**RRM1-RRM2**, residuos 102–269, ~20 kDa) agrega in vitro, y la **EGCG** (polifenol del té verde) lo impide. Para ver si se unen directamente, se registraron un STD (TDP-43 sin marcar con 100 veces de EGCG; saturación a 0,55 ppm) y un NOESY de la EGCG libre y con la proteína (figura 2). Después se valoró TDP-43 marcada con ¹⁵N con EGCG y se calcularon los CSP; los residuos con CSP > 0,045 ppm se usaron como restricciones en HADDOCK (figura 5).

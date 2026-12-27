@@ -314,7 +314,7 @@ Una dinámica es un **modelo**: hay que **contrastarla con datos experimentales*
 
 Solo los **apartados de dinámica** de cada pregunta; las demás partes están en su tema.
 
-##### EX-1 · Metaloproteína y mutante E31A (Diciembre 2019, pregunta 3, apartados 1, 2 y 3)
+##### EX-1 · Diciembre 2019
 
 <div class="enun" markdown="1">
 Un doctorando pretende hacer cálculos de dinámica molecular de diversos mutantes de una metaloproteína de 16 kDa de masa molecular, en los que la función del cofactor está afectada por la unión remota de un ión divalente, a unos 30 Å del centro catalítico. En la base de datos de Brookhaven, se encuentra con dos ficheros de coordenadas obtenidas mediante difracción de rayos X. La primera corresponde a la proteína silvestre, determinada con datos a 2,5 Å de resolución, y un factor R de 0.27. La segunda, a un mutante (C45S) con datos a 1.5 Å de resolución, con un R de 0.22.
@@ -340,7 +340,6 @@ El examen **no trae gráficas**: te dan los números. Te las dibujo para que vea
 
 > **Respuesta de 10 (1).** El **RMSD** mide cuánto se aleja la estructura de la de partida a lo largo de la simulación, y el **radio de giro**, lo compacta que es. Partiendo del **cristal del silvestre**, la proteína tarda 24 ns en estabilizarse y lo hace a un RMSD de **8 Å**, con un aumento de R<sub>g</sub> de 3 Å: la estructura **cambia mucho y se expande** respecto a la inicial. Eso indica que la estructura de partida **no era un buen modelo** de la proteína en disolución: es de **baja resolución (2,5 Å)** y tiene un **R de 0,27** (alto: el modelo explica mal los datos), así que probablemente tiene errores (cadenas laterales o lazos mal colocados, contactos incorrectos) que la dinámica «corrige» reorganizando la estructura, o incluso desplegándola parcialmente. Partiendo del **modelo basado en el C45S** (1,5 Å, R = 0,22), la trayectoria se equilibra en 3 ns con un RMSD de 2,1 Å (normal para una proteína globular que se relaja de la estructura cristalina a disolución) y el R<sub>g</sub> no cambia: la proteína se mantiene **estable y compacta**. Usaría el **modelo basado en el C45S**. La mutación C45S es conservativa (S y C son casi isostéricas; solo cambia el S por el O), así que el modelo del silvestre hecho a partir de ella es fiable, siempre que la Cys45 no tenga un papel estructural (un puente disulfuro o la unión del metal), cosa que convendría comprobar.
 
-⚠️ VIOQUE_3 dice que «el silvestre presenta un RMSD mayor que el mutante» y que «la proteína más adecuada es la del **mutante**». **No es así**: las dos simulaciones son del **silvestre**; una parte del cristal del silvestre y otra de un **modelo del silvestre** construido sobre el C45S. Se elige ese **modelo**, no «el mutante».
 
 [[IMG img/emm08/c8_dic19_rmsf.jpg 86%]]
 <p class="cap">Izquierda: lo que describe el apartado 2, RMSF del silvestre (azul) y del E31A (rojo), igual en toda la proteína salvo en el lazo de la mutación. ⚠️ Curvas dibujadas por mí. Derecha, en 3D: el problema sobre una metaloproteína real, la plastocianina (1PLC): el centro activo con el Cu (naranja) y un lazo lejano (rojo) a 26 Å. ⚠️ La proteína del examen no se nombra; la plastocianina es solo una ilustración.</p>
@@ -355,16 +354,16 @@ El examen **no trae gráficas**: te dan los números. Te las dibujo para que vea
 
 > **Respuesta de 10 (2).** **Hipótesis:** el Glu31 es uno de los **ligandos del ión divalente** en su sitio. Al quitar su carboxilato (E31A), el ión se une peor o **se pierde**, y el lazo que formaba el sitio de unión deja de estar «sujeto» por la coordinación: se vuelve **más flexible** (de ahí el aumento local del RMSF), mientras que el resto de la proteína sigue plegada (RMSD global casi igual). Como la función del cofactor depende de la unión **remota** del ión, esa flexibilidad (o un cambio de conformación del lazo) se **transmite** hasta el centro activo, a 33 Å, por una red de interacciones: es un efecto **alostérico**. **Análisis de la trayectoria:** (1) seguir la **distancia del ión** a sus ligandos (los demás residuos del sitio) a lo largo del tiempo, para ver si el ión **se escapa** o cambia de coordinación en el mutante; (2) los **puentes de H y salinos** del lazo con el resto de la proteína; (3) la **estructura secundaria** del lazo y de lo que hay alrededor frente al tiempo; (4) la **geometría del centro activo** (distancias y ángulos del metal-cofactor con sus ligandos) en silvestre y mutante, para ver si el cambio llega hasta allí; (5) un análisis de **movimientos concertados** (**matriz de covarianza y PCA**) para ver si el movimiento del lazo está **correlacionado** con el del centro activo, y qué camino de residuos los conecta. Si el ión se va, también se puede repetir la dinámica del silvestre **sin el ión**: si se reproduce el efecto del E31A, confirma que lo importante es la unión del ión.
 
-⚠️ VIOQUE_3 propone medir el **radio de giro** «porque si el lazo se despliega aumentaría»: un lazo de pocos residuos apenas cambia el R<sub>g</sub> de una proteína de 16 kDa, y el R<sub>g</sub> no dice nada del ión ni de la conexión con el centro activo. Es un análisis **pobre** para esta hipótesis.
 
 > **Respuesta de 10 (3).** Usaría el **estudio de relajación espín-espín (T₂) y espín-red (T₁) con NOEs heteronucleares**. Estos datos de RMN miden la **dinámica de la cadena principal residuo a residuo** en la escala de **ps–ns**, la misma que se simula, y se pueden comparar directamente con el **RMSF** (o calcular S² y NOE a partir de la trayectoria): las zonas con NOE heteronuclear bajo deben ser las de RMSF alto. El **STD** mide la unión de un **inhibidor** (qué partes del ligando tocan la proteína y la afinidad), no la flexibilidad de la proteína. La **relajación paramagnética con un lantánido** da **distancias** de cada núcleo al ión paramagnético (sirve para la estructura o para ver dónde se une el metal), no la dinámica en ps–ns.
 
-⚠️ En el material de compañeros hay respuestas que eligen la **relajación paramagnética** «porque la proteína es una metaloproteína»: es un error. Y VIOQUE_3 justifica la elección diciendo que en la zona desordenada «habrá una **ausencia de NOEs** ya que esto estudia el acoplamiento entre los protones que están cerca»: confunde el **NOE ¹H–¹H** (distancias, Tema 7) con el **NOE heteronuclear** ¹⁵N{¹H}, que mide **flexibilidad**. Los NOE heteronucleares **no desaparecen**: se hacen **pequeños o negativos**.
 
-##### EX-2 · PfTMK con dTMP y dGMP (pregunta de PfTMK, apartados 3 y 4)
+##### EX-2 · Convocatoria anterior
 
 <div class="enun" markdown="1">
-Finalmente, se hace un análisis teórico mediante Dinámica Molecular de la enzima con sustratos unidos, dTMP en naranja, dGMP en azul, cuyos resultados se muestran en la última figura. Los datos en el panel A corresponden a la totalidad de los átomos de la proteína, los del panel B a los átomos de la cadena principal y el panel C a los átomos del deoxinucleótido utilizado en la simulación.
+La timidilato quinasa de *Plasmodium falciparum* (PfTMK) es un **homodímero** que fosforila el dTMP y, con menor eficiencia, el dGMP. Por ITC se ha visto que el dTMP se une a los dos centros activos del dímero y el dGMP solo a uno.
+
+Se hace entonces un análisis teórico mediante Dinámica Molecular de la enzima con sustratos unidos, dTMP en naranja, dGMP en azul, cuyos resultados se muestran en la última figura. Los datos en el panel A corresponden a la totalidad de los átomos de la proteína, los del panel B a los átomos de la cadena principal y el panel C a los átomos del deoxinucleótido utilizado en la simulación.
 
 **3)** Explique e interprete los resultados, indicando si son consistentes o no con lo expuesto anteriormente.
 
@@ -372,7 +371,7 @@ Finalmente, se hace un análisis teórico mediante Dinámica Molecular de la enz
 </div>
 
 [[IMG img/emm02/ex_pftmk_md.jpg 62%]]
-<p class="cap">Dinámica molecular redibujada (forma aproximada): RMSD frente al tiempo. Naranja, dTMP; azul, dGMP.</p>
+<p class="cap">Dinámica molecular: RMSD frente al tiempo. Naranja, dTMP; azul, dGMP.</p>
 
 **Lo que se sabía antes** (apartados 1–2, Temas 2, 7 y 10): la PfTMK es un **dímero** (24,7 kDa en SEC, 12,4 kDa en SDS-PAGE); el **dTMP** es mejor sustrato (K<sub>M</sub> 22 µM, k<sub>cat</sub> 3,2 s⁻¹) que el dGMP (30 µM, 2,7 s⁻¹); la ITC da **n ≈ 1** por monómero con dTMP y **n ≈ 0,5** con dGMP, y en el HMQC las Ile del centro activo se **desdoblan** con dGMP (dímero **asimétrico**).
 
@@ -387,9 +386,8 @@ Finalmente, se hace un análisis teórico mediante Dinámica Molecular de la enz
 
 > **Respuesta de 10 (4).** Sí. El más útil es el **RMSF por residuo**: diría **qué regiones** se vuelven más flexibles con dGMP (por ejemplo, los lazos que cierran el centro activo o el lazo P), y si en el dímero las **dos subunidades se comportan distinto** (asimetría, como en el HMQC). También mediría: los **contactos y puentes de H ligando–proteína** frente al tiempo (qué residuos sujetan el dTMP y no el dGMP); la **distancia** del fosfato del nucleótido a los residuos catalíticos (o al ATP/Mg²⁺), que indicaría si el dGMP está en posición productiva; el **radio de giro** o la distancia entre subunidades (si el dímero se abre); y la **energía libre de unión** (MM-PBSA/GBSA) de cada ligando, para compararla con la ITC. El RMSF se puede validar con **relajación de RMN** (R₁, R₂ y NOE heteronuclear).
 
-⚠️ Errores en las respuestas de compañeros de esta pregunta (Comp. p. 16 y VIOQUE_3): dicen que «el dTMP posee **mayor K<sub>M</sub>**, por lo que posee **mayor afinidad**». Es al revés dos veces: el dTMP tiene **menor** K<sub>M</sub> (22 frente a 30 µM), y una K<sub>M</sub> menor indica **mayor** afinidad aparente.
 
-##### EX-3 · PriB y el péptido de DnaT (pregunta de PriB, apartados iii y iv)
+##### EX-3 · Convocatoria anterior
 
 <div class="enun" markdown="1">
 Posteriormente, el Dr. Ueda obtiene un modelo del complejo PriB con el péptido DnaT<sub>63-87</sub>, derivado de DnaT. Para apoyarlo, hace cálculos de dinámica molecular del complejo. Los resultados se muestran debajo.
@@ -402,7 +400,7 @@ Posteriormente, el Dr. Ueda obtiene un modelo del complejo PriB con el péptido 
 </div>
 
 [[IMG img/emm08/ex8_prib.jpg 52%]]
-<p class="cap src">Figura del examen (Comp. p. 19).</p>
+<p class="cap src">Figura del examen.</p>
 
 **Cómo se razona:**
 
@@ -417,9 +415,8 @@ Posteriormente, el Dr. Ueda obtiene un modelo del complejo PriB con el péptido 
 
 ⚠️ El enunciado dice DnaT<sub>63-87</sub>, pero el eje de la gráfica empieza en el **57**. O el péptido simulado era más largo, o hay un error en el enunciado: conviene comentarlo en el examen.
 
-⚠️ VIOQUE_3 propone como validación «un estudio del desplazamiento químico… utilizando la proteína DnaT». Es correcto pero incompleto: el CSP dice **dónde se une**, no **cuánto se mueve**. Para validar un RMSF lo directo es la **relajación y el NOE heteronuclear**.
 
-##### EX-4 · PTR1 de *Leishmania* y diez productos naturales (VIOQUE_3, ejercicio 12, apartados a y b)
+##### EX-4 · Convocatoria anterior
 
 <div class="enun" markdown="1">
 **1.** La leishmaniasis es una enfermedad tropical de importancia para la salud pública en ciertos países. Algunos productos naturales parecen ser efectivos para atajar la infección, pero sus dianas proteicas se desconocen. Mensah y colaboradores han abordado la búsqueda de inhibidores naturales para la **pteridina reductasa 1** (PTR1), enzima crucial para la biosíntesis del ADN como objetivo validado del parásito *Leishmania*. Para ello han recurrido a cálculos de acoplamiento (docking) seguidos de dinámica molecular obteniendo los resultados que se muestran en la figura:
@@ -431,29 +428,26 @@ Posteriormente, el Dr. Ueda obtiene un modelo del complejo PriB con el péptido 
 **c)** Para hacer un escrutinio experimental de alto rendimiento mediante resonancia magnética nuclear para seleccionar de los distintos compuestos aquellos que unen PTR1, ¿qué tipo de experimento haría? Explique su fundamento y justifique la respuesta. **(1,5 puntos)**
 </div>
 
-[[IMG img/emm08/ex8_ptr1.jpg 70%]]
-<p class="cap src">Foto del examen (VIOQUE_3, p. 12). A: RMSD de los ligandos; B: RMSD de la cadena principal de la proteína; C: RMSF por residuo; D: radio de giro. Diez complejos y la proteína sin ligando (apo).</p>
+[[IMG img/emm08/ex8_ptr1_d.jpg 100%]]
 
-⚠️ La foto es poco nítida y **no se distinguen bien los colores** de cada ligando: la interpretación de qué curva es cada compuesto es aproximada. El apartado c (STD) es del Tema 7/10.
 
 **Cómo se razona (a):**
 
-1. **A (RMSD de cada ligando, tras superponer la proteína)**: la mayoría se estabiliza en **< 1 nm**; uno o dos (rojo) saltan entre **2 y 6 nm**: **se salen del sitio** de unión. Uno (marcado con una flecha en la foto, casi plano y bajo) es el **más estable**.
+1. **A (RMSD de cada ligando, tras superponer la proteína)**: la mayoría se estabiliza por debajo de **1,5 nm**. La **biopterina** (roja) salta entre **2 y 6 nm**: **se sale del sitio** de unión. La **chimanina D** (azul) se queda en ≈ 2,2 nm: ha cambiado de pose. La **xilopina** (morada), casi plana en ≈ 0,4 nm, es la **más estable**, incluso más que el inhibidor de referencia TAQ (≈ 0,7 nm).
 2. **B (RMSD de la cadena principal de la proteína)**: todos entre **0,4 y 0,6 nm**, subiendo un poco: la proteína sigue plegada con todos los ligandos.
 3. **C (RMSF por residuo)**: todas las curvas casi superpuestas; picos en los mismos **lazos** (~120–140, ~230–250, extremo C): los ligandos **no cambian la flexibilidad** general.
 4. **D (R<sub>g</sub>)**: ~1,85–1,95 nm y estable → compacta con todos.
 
 > **Respuesta de 10 (a).** **A** es el **RMSD de cada ligando** (átomos pesados) a lo largo de 200 ns, tras superponer la cadena principal de la proteína: mide cuánto se **mueve el ligando dentro del sitio** respecto a la pose del docking. Los ligandos con RMSD bajo y estable (< 0,5–1 nm) se mantienen **unidos** en la pose predicha; los que dan saltos grandes (hasta 4–6 nm, curva roja) **abandonan el sitio** o cambian de pose: el docking no era fiable para ellos. **B** es el **RMSD de la cadena principal de la proteína**: con todos los ligandos se mantiene en 0,4–0,6 nm, así que la proteína está **equilibrada y plegada**; ninguno la desestabiliza. **C** es el **RMSF por residuo**: las curvas de todos los complejos y de la apo son casi iguales, con picos en los mismos **lazos** y en los extremos: los ligandos **no alteran la flexibilidad** de la proteína (o lo hacen solo en los lazos cercanos al sitio activo). **D** es el **radio de giro** (total y en cada eje) frente al tiempo: estable (~1,85–1,95 nm) en todos, la proteína sigue **compacta**. En conjunto, la información que más discrimina entre compuestos es la del **panel A**.
 
-> **Respuesta de 10 (b).** Elegiría el compuesto cuyo **RMSD de ligando es el más bajo y estable** durante toda la simulación (el señalado con la flecha en la foto, cerca de 0,3–0,5 nm), porque se mantiene en la pose de unión sin desplazarse. Lo ideal es combinarlo con las **energías de unión** (docking y MM-PBSA) del artículo. Para comprobar la afinidad experimentalmente: una **ITC** (Tema 10), que da directamente K<sub>D</sub>, estequiometría y ΔH en disolución sin marcar nada, o un **SPR** (inmovilizando la PTR1 y pasando el compuesto), que da además k<sub>on</sub> y k<sub>off</sub>. También se puede medir la **inhibición de la actividad** (IC₅₀, K<sub>i</sub>). Una dinámica estable **no demuestra** que el compuesto se una con alta afinidad: hay que medirlo.
+> **Respuesta de 10 (b).** Elegiría el compuesto cuyo **RMSD de ligando es el más bajo y estable** durante toda la simulación (la **xilopina**, estable en ≈ 0,4 nm, por debajo incluso del inhibidor de referencia), porque se mantiene en la pose de unión sin desplazarse. Lo ideal es combinarlo con las **energías de unión** (docking y MM-PBSA) del artículo. Para comprobar la afinidad experimentalmente: una **ITC** (Tema 10), que da directamente K<sub>D</sub>, estequiometría y ΔH en disolución sin marcar nada, o un **SPR** (inmovilizando la PTR1 y pasando el compuesto), que da además k<sub>on</sub> y k<sub>off</sub>. También se puede medir la **inhibición de la actividad** (IC₅₀, K<sub>i</sub>). Una dinámica estable **no demuestra** que el compuesto se una con alta afinidad: hay que medirlo.
 
-⚠️ VIOQUE_3 dice que el RMSD «mide los cambios en la desviación típica de las coordenadas» y que el RMSF «mide los cambios en la desviación típica entre los residuos»: son definiciones confusas. El **RMSD** compara cada fotograma con una **referencia** (uno por fotograma); el **RMSF** es la fluctuación de **cada residuo alrededor de su posición media** (uno por residuo). También dice que la PTR1 «participa en la síntesis del ADN (síntesis de nucleótidos)»: la PTR1 reduce **pterinas y folatos**, que el parásito necesita para sintetizar timidilato; la relación con el ADN es indirecta. Y elige «la línea negra» sin justificarlo con el panel A.
 
 # 12.Ejercicios propuestos: papers reales, formato de examen
 
 Cada ejercicio copia la **forma** de las preguntas del profesor, con un paper distinto y sus figuras originales (licencia CC BY). Algunos apartados piden **encontrar errores**.
 
-##### P1 · Lipasa pancreática G233E: ¿todo un dominio flexible? (copia la forma de Diciembre 2019-3.2: RMSF de un mutante)
+##### P1 · Lipasa pancreática G233E: ¿todo un dominio flexible?
 
 <div class="enun" markdown="1">
 Mutaciones de la **lipasa pancreática humana** (PNLIP, ~450 residuos, dos dominios: N y C) se asocian a pancreatitis crónica porque la proteína **se pliega mal** y no se secreta. Para ver qué hace cada mutación, se simulan el silvestre (WT) y cuatro variantes (3 réplicas de cada una, AMBER ff14SB, agua TIP3P, con ciclos de calentamiento a 400 K y enfriamiento). La figura 1 muestra el **RMSF** del WT y del G233E tras superponer **todos los Cα** (A) o **los Cα de cada dominio por separado** (B). La figura 2 muestra el **radio de giro** medio (A) y máximo (B) de cada variante.
@@ -475,7 +469,7 @@ Mutaciones de la **lipasa pancreática humana** (PNLIP, ~450 residuos, dos domin
 
 *Paper:* Hoffka G., Szabó A. (2026) «Molecular dynamics simulations elucidate the misfolding mechanisms of secretion-defective pancreatic lipase variants». *FEBS J* 293: 6828–6842. DOI 10.1111/febs.70627.
 
-##### P2 · Fitoquímicos frente a la quinasa ABL1 (copia la forma de la PTR1: RMSD de proteína y ligando, R<sub>g</sub>)
+##### P2 · Fitoquímicos frente a la quinasa ABL1
 
 <div class="enun" markdown="1">
 Para buscar inhibidores naturales de la quinasa **ABL1** (diana de la leucemia mieloide crónica), se hace docking de 146 compuestos de la planta *Paramignya trimera* y se simulan los mejores, 100 ns y 3 réplicas, unidos a la ABL1 **silvestre** (WT, PDB 2HYY, 264 residuos) y a un **mutante resistente** (MUT, PDB 5MO4, 429 residuos con huecos). La figura 1 muestra el RMSD de la cadena principal (a) y del ligando (b); la figura 2, el radio de giro (a) y la superficie accesible (b). Línea continua: WT; discontinua: MUT.
@@ -484,7 +478,7 @@ Para buscar inhibidores naturales de la quinasa **ABL1** (diana de la leucemia m
 
 **2.2** ¿Qué compuesto descartaría y por qué? ¿Cuál elegiría para el mutante? **(0,75 puntos)**
 
-**2.3** Un compañero escribe: «En la figura 2, el R<sub>g</sub> y la SASA del mutante son mucho mayores que los del silvestre (2,35 frente a 1,88 nm), así que **la mutación expande la quinasa** y por eso causa resistencia». Encuentre el error. **(0,5 puntos)**
+**2.3** Un estudiante escribe: «En la figura 2, el R<sub>g</sub> y la SASA del mutante son mucho mayores que los del silvestre (2,35 frente a 1,88 nm), así que **la mutación expande la quinasa** y por eso causa resistencia». Encuentre el error. **(0,5 puntos)**
 
 **2.4** Proponga dos experimentos para confirmar la unión y medir la afinidad del mejor compuesto. **(0,75 puntos)**
 </div>
@@ -497,7 +491,7 @@ Para buscar inhibidores naturales de la quinasa **ABL1** (diana de la leucemia m
 
 *Paper:* Do T. H. et al. (2026) «Discovery of Potential *Paramignya trimera* Phytochemical Inhibitors of the ABL1 Kinase by GNINA Docking…». *Int J Mol Sci* 27: 10690. DOI 10.3390/ijms272310690.
 
-##### P3 · PsrSp: validar una dinámica con relajación de RMN (copia la forma de Diciembre 2019-3.3)
+##### P3 · PsrSp: validar una dinámica con relajación de RMN
 
 <div class="enun" markdown="1">
 **PsrSp** es un dominio extracelular de una proteína de *Streptococcus pneumoniae*. Se hace una dinámica molecular **muy larga (6 µs)**, con agua explícita (TIP3P), partiendo de un modelo de AlphaFold, y se calcula el RMSF en cuatro tramos de la trayectoria (I–IV) (figura 1). Por otro lado, se mide por RMN la **relajación cruzada** ¹H-¹⁵N **η<sub>xy</sub>** de cada N–H (figura 2, barras grises). La η<sub>xy</sub> se parece a R₂ pero **no le afecta el intercambio químico** lento; su valor absoluto **disminuye** cuando el N–H es más **móvil** en ps–ns. Las líneas de color de la figura 2 son la η<sub>xy</sub> **recalculada** a partir de cada tramo de la dinámica.
@@ -519,7 +513,7 @@ Para buscar inhibidores naturales de la quinasa **ABL1** (diana de la leucemia m
 
 *Paper:* Lesovoy D. et al. (2025) «Accurate Protein Dynamic Conformational Ensembles: Combining AlphaFold, MD, and Amide ¹⁵N(¹H) NMR Relaxation». *Int J Mol Sci* 26: 8917. DOI 10.3390/ijms26188917.
 
-##### P4 · α-sinucleína T72M: dinámica de una proteína desordenada (copia la forma de PriB iii: RMSF e interpretación)
+##### P4 · α-sinucleína T72M: dinámica de una proteína desordenada
 
 <div class="enun" markdown="1">
 La **α-sinucleína** (140 residuos) es una proteína **intrínsecamente desordenada** relacionada con el Parkinson; tiene una región N-terminal, la región central **NAC** (que forma los agregados amiloides) y una cola C-terminal ácida. Se compara el silvestre (WT) con el mutante **T72M** mediante dinámica de **intercambio de réplicas** (REMD, 50 ns, disolvente implícito). La figura 1 muestra el **RMSF** de cada residuo (arriba) y la diferencia T72M − WT (abajo). La figura 2 es el **paisaje de energía libre** proyectado sobre los dos primeros componentes principales (PC1, PC2), con conformaciones representativas.

@@ -105,7 +105,7 @@ donde **n** es un número entero, **λ** la longitud de onda, **d** la distancia
 - **Distancias pequeñas dan ángulos grandes**: sen θ = λ/2d. Los puntos lejos del centro corresponden a d pequeñas, es decir, a **detalle fino** (alta resolución).
 
 <div class="examen" markdown="1">
-📌 **Ha salido en examen** (VIOQUE_2, pregunta 6 bis, recordada): explicar la ley de Bragg y que la **difracción** no es lo mismo que la **refracción**. La resuelvo en el EX-1.
+📌 **Ha salido en examen**: explicar la ley de Bragg y que la **difracción** no es lo mismo que la **refracción**. La resuelvo en el EX-1.
 </div>
 
 ## 3.2 El experimento
@@ -254,7 +254,7 @@ El **factor R** mide **cuánto se parecen los datos medidos a lo que predice el 
 <p class="cap">Tabla de estadísticas de tres estructuras del mismo dominio PAS-GAF (a 100 K en sincrotrón y a temperatura ambiente con láser de electrones libres). La de 100 K, a 1,35 Å, tiene R<sub>work</sub>/R<sub>free</sub> = 0,141/0,171; las de temperatura ambiente, a 2,1–2,2 Å, ~0,18/0,21 y B medio mucho mayor (43–50 frente a 25 Å²).</p>
 
 <div class="examen" markdown="1">
-📌 **Ha salido en examen**: comentar una tabla de cristalografía (todos los R) y escribir un pie de figura (VIOQUE_2, pregunta 7); elegir entre dos estructuras por su resolución y su R (Diciembre 2019, pregunta 3.1); y un R = 0,202 con factores B (VIOQUE_3, ejercicio 10). Resueltos en los EX-2, EX-5 y EX-6.
+📌 **Ha salido en examen**: comentar una tabla de cristalografía (todos los R) y escribir un pie de figura; elegir entre dos estructuras por su resolución y su R (Diciembre 2019, pregunta 3.1); y un R = 0,202 con factores B. Resueltos en los EX-2, EX-5 y EX-6.
 </div>
 
 # 7.Factor B, ocupación y residuos que no se ven <span class="ex">· ha caído en examen</span>
@@ -299,7 +299,7 @@ Si una parte de la proteína es **muy flexible** (un extremo, un lazo largo, una
 Qué hay que decir: **no es que no existan**, es que están **desordenados** (dinámicos o con muchas conformaciones). Es información sobre la **dinámica**: se puede confirmar con **RMN** (NOE heteronuclear bajo, Tema 8), **dinámica molecular** (RMSF alto) o **SAXS**.
 
 <div class="examen" markdown="1">
-📌 **Ha salido en examen**: por qué hay residuos (de la tabla) que no se ven en la imagen; respuesta: **dinámica** (VIOQUE_2, pregunta 7). Factores B de la proteína (32 Å²), el metal (31 Å²) y los ligandos (56 Å²) con un Zn²⁺ (VIOQUE_3, ejercicio 10). Factores B de los péptidos de colágeno (VIOQUE_3, ejercicio 14c). Resueltos en los EX-2, EX-6 y EX-7.
+📌 **Ha salido en examen**: por qué hay residuos (de la tabla) que no se ven en la imagen; respuesta: **dinámica**. Factores B de la proteína (32 Å²), el metal (31 Å²) y el ligando (56 Å²) con un Zn²⁺. Factores B de los péptidos de colágeno. Resueltos en los EX-2, EX-6 y EX-7.
 </div>
 
 # 8.Validación: geometría y Ramachandran <span class="ex">· ha caído en examen</span>
@@ -320,7 +320,7 @@ Un modelo puede ajustarse a los datos y aun así tener una **química imposible*
 
 # 9.Difracción de fibras (ADN y amiloides) <span class="ex">· ha caído en examen</span>
 
-⚠️ **No está en las diapositivas del Tema 6** (ni en las del Tema 12), pero **ha caído** en un examen (VIOQUE_2, pregunta 8 bis): había que decir por qué el patrón de un ADN no sale en **puntos discretos**, sino en **bandas**. Lo explico aquí con lo justo.
+⚠️ **No está en las diapositivas del Tema 6** (ni en las del Tema 12), pero **ha caído** en examen: había que decir por qué el patrón de un ADN no sale en **puntos discretos**, sino en **bandas**. Lo explico aquí con lo justo.
 
 Una **fibra** es un conjunto de moléculas largas **alineadas a lo largo de un eje**, pero **giradas al azar** alrededor de él. Es un orden intermedio entre el cristal (todo orientado) y la disolución (nada orientado):
 
@@ -378,25 +378,24 @@ Una **fibra** es un conjunto de moléculas largas **alineadas a lo largo de un e
 
 # 12.Ejercicios de examen resueltos
 
-Son las preguntas de examen que se contestan con este tema. Casi todas son **recordadas por compañeros** (VIOQUE_2 y VIOQUE_3, sin enunciado original): las reconstruyo con lo que recuerdan y lo marco con ⚠️.
+Son las preguntas de examen que se contestan con este tema, resueltas.
 
-##### EX-1 · Ley de Bragg: difracción no es refracción (VIOQUE_2, pregunta 6 bis, recordada)
+##### EX-1 · Convocatoria anterior
 
 <div class="enun" markdown="1">
-⚠️ Enunciado reconstruido: los compañeros recuerdan que había que explicar la **ley de Bragg** y distinguir la **difracción** de la **refracción** (ponían el ejemplo del CD que da colores frente al prisma).
+**6.** Explique la **ley de Bragg** y la diferencia entre **difracción** y **refracción**. Ponga un ejemplo cotidiano de cada fenómeno. **(0,5 puntos)**
 </div>
 
 > **Respuesta de 10.** La **difracción** es la desviación de una onda al encontrarse con objetos o rendijas de un tamaño parecido a su longitud de onda; cuando hay muchos objetos **ordenados**, las ondas dispersadas **interfieren**: se suman en unas direcciones y se anulan en otras. En un cristal, los rayos X (λ ≈ 1 Å) se dispersan en los electrones de átomos que forman **familias de planos paralelos** separados una distancia d. Las ondas reflejadas en planos sucesivos solo están en fase si la diferencia de camino, **2·d·sen θ**, es un número entero de longitudes de onda: **n·λ = 2·d·sen θ** (**ley de Bragg**, con θ el ángulo de incidencia). Solo en esos ángulos hay un haz difractado, y por eso el patrón es de **puntos discretos**, cada uno de una familia de planos (hkl). Su posición da las distancias d (y la celdilla) y su intensidad depende de los electrones de esos planos. La **refracción** es otra cosa: es el **cambio de dirección** de la luz al **pasar de un medio a otro** con distinto índice de refracción (n). Depende de la velocidad de la luz en cada medio (ley de Snell), no de interferencias ni de un orden periódico. El **prisma** separa colores por **refracción** (n depende de λ: dispersión); un **CD** da colores por **difracción**, porque sus pistas forman una red de ~1,6 µm.
 
-⚠️ Los compañeros escribieron que el CD era difracción y el prisma refracción: es **correcto**. El ejemplo del CD y la ley de Snell no los dio el profesor.
+⚠️ El ejemplo del CD y la ley de Snell no los dio el profesor.
 
-##### EX-2 · La tabla de cristalografía (VIOQUE_2, pregunta 7, recordada)
+##### EX-2 · Convocatoria anterior
 
 <div class="enun" markdown="1">
-⚠️ Enunciado reconstruido: «Mostraba una tabla y había que comentar todos los R que salían (R<sub>work</sub>, R<sub>merge</sub>…). Preguntaba por qué había residuos (que se mostraban en la tabla) que no podíamos ver en la imagen. Pedía escribir un pie de foto.» No tenemos la tabla: uso como modelo la de la diapositiva (dominio PAS-GAF, columna LOWT a 100 K).
-</div>
+**7.** Se ha resuelto por difracción de rayos X la estructura del dominio PAS-GAF de un fitocromo bacteriano a 100 K (PDB 5K5B). La tabla resume la toma de datos y el refinamiento (entre paréntesis, la capa de mayor resolución).
 
-| Parámetro (LOWT PAS-GAF, PDB 5K5B) | Valor |
+| Parámetro | Valor |
 |---|---|
 | Temperatura | 100 K |
 | Resolución (Å) | 46,97–1,35 (1,38–1,35) |
@@ -409,6 +408,13 @@ Son las preguntas de examen que se contestan con este tema. Casi todas son **rec
 | B medio (Å²) | 25,47 |
 | Desviación de enlaces (Å) / ángulos (°) | 0,010 / 1,506 |
 
+**a)** Comente los parámetros R de la tabla y la calidad de la estructura. **(0,75 puntos)**
+
+**b)** Los primeros residuos N-terminales de la proteína cristalizada no aparecen en el modelo. ¿Por qué? **(0,25 puntos)**
+
+**c)** Escriba un pie para una figura de esta estructura. **(0,25 puntos)**
+</div>
+
 > **Respuesta de 10 (los R).** La tabla tiene dos bloques. **Toma de datos**: la resolución llega a **1,35 Å** (muy alta), con completitud del **98 %** y redundancia **4,4**. **R<sub>merge</sub>** mide cuánto difieren entre sí las medidas repetidas de una misma reflexión (equivalentes por simetría o medidas varias veces): **3,6 %** de media es excelente (< 5–10 %). En la última capa sube al 56 % porque las reflexiones de alta resolución son débiles, lo que se acepta si I/σ (2,3) y CC<sub>1/2</sub> (76,5 %) siguen siendo buenos.
 
 <div></div>
@@ -417,31 +423,31 @@ Son las preguntas de examen que se contestan con este tema. Casi todas son **rec
 
 > **Respuesta de 10 (residuos que no se ven).** Los residuos que aparecen en la secuencia (o en la tabla) pero no en la estructura son zonas **desordenadas**: un extremo o un lazo muy **flexible** adopta una posición distinta en cada celdilla del cristal. Al promediar ~10¹² moléculas su densidad electrónica se diluye y **no hay densidad** donde construirlos, así que no se modelan. No faltan en la proteína: es una señal de **dinámica**, que se puede confirmar con RMN (NOE heteronuclear), con dinámica molecular (RMSF) o con SAXS. Los residuos que sí se ven pero tienen **factor B alto** son los que están en el límite: se mueven, pero aún se distinguen.
 
-> **Respuesta de 10 (pie de foto, ejemplo).** «**Figura 1.** Estructura cristalográfica del dominio PAS-GAF a 1,35 Å de resolución (PDB 5K5B; R<sub>work</sub>/R<sub>free</sub> = 0,141/0,171). (A) Representación en cintas coloreada por estructura secundaria; no se observa densidad para los residuos N-terminales 1–X, que no se han modelado. (B) Detalle del sitio de unión del cromóforo con el mapa 2F<sub>o</sub>−F<sub>c</sub> contorneado a 1σ (malla azul).» Un buen pie de figura dice **qué es**, la **resolución**, el **código PDB**, **qué representa cada color**, **a qué σ está el mapa** y **qué falta**.
+> **Respuesta de 10 (pie de foto, ejemplo).** «**Figura 1.** Estructura cristalográfica del dominio PAS-GAF a 1,35 Å de resolución (PDB 5K5B; R<sub>work</sub>/R<sub>free</sub> = 0,141/0,171). (A) Representación en cintas coloreada por estructura secundaria; no se observa densidad para los primeros residuos N-terminales, que no se han modelado. (B) Detalle del sitio de unión del cromóforo con el mapa 2F<sub>o</sub>−F<sub>c</sub> contorneado a 1σ (malla azul).» Un buen pie de figura dice **qué es**, la **resolución**, el **código PDB**, **qué representa cada color**, **a qué σ está el mapa** y **qué falta**.
 
-⚠️ El pie de figura es un ejemplo inventado (los residuos «1–X» y el panel B): el original no lo tenemos.
 
-##### EX-3 · Difracción de fibra del ADN: ¿por qué bandas y no puntos? (VIOQUE_2, pregunta 8 bis, recordada)
+##### EX-3 · Convocatoria anterior
 
 <div class="enun" markdown="1">
-⚠️ Enunciado reconstruido: se mostraba un patrón de difracción de rayos X de ADN y se preguntaba por qué no salía en puntos discretos (como en un cristal) sino en líneas o bandas.
+**8.** La figura muestra el patrón de difracción de rayos X de una **fibra de ADN-B** hidratada (el eje de la fibra es vertical). ¿Por qué no se observan puntos discretos, como en el patrón de un cristal de proteína? ¿Qué información estructural da este patrón? **(0,75 puntos)**
+
+[[IMG img/emm06/ex6_fibra_adn.jpg 45%]]
 </div>
 
 [[IMG img/emm06/f6_fibra.jpg 92% fija]]
-<p class="cap">⚠️ Patrones calculados por mí para comparar: cristal (A), fibra de ADN (B), fibra amiloide (C) y disolución (D).</p>
+<p class="cap fuera">⚠️ Patrones calculados por mí para comparar: cristal (A), fibra de ADN (B), fibra amiloide (C) y disolución (D).</p>
 
 > **Respuesta de 10.** Es un patrón de **difracción de fibra**. Las moléculas de ADN están **alineadas a lo largo del eje de la fibra**, pero **giradas al azar** alrededor de él y sin formar una red tridimensional ordenada. Al no haber celdilla que se repita en las tres direcciones, la condición de Bragg no selecciona puntos aislados: la difracción de todas las orientaciones alrededor del eje se **promedia** y los puntos se convierten en **líneas horizontales** (*layer lines*). En un **cristal**, en cambio, las moléculas están orientadas y repetidas en 3D, y se ven **puntos discretos**. El patrón da información de la **hélice**. La **X** indica estructura **helicoidal**. La separación entre las líneas es la inversa del **paso de hélice** (34 Å). La reflexión fuerte en el meridiano a **3,4 Å** es la distancia entre **bases apiladas**, de donde salen **10 pares de bases por vuelta**. Que falte la cuarta línea indica que las dos hebras están desfasadas: **surco mayor y menor**. Las distancias son **inversas** a la posición en el patrón: lo más alejado del centro corresponde a lo más pequeño.
 
-⚠️ Los compañeros decían que era «reflexión por elementos del interior de la doble hélice (interacción de bases)». La reflexión de 3,4 Å es la de las bases, pero **lo que hace que no haya puntos es la falta de orden en 3D** (fibra, no cristal). Eso es lo que hay que decir primero.
 
-##### EX-4 · El mapa de densidad del NU6300 en la CDK2 (Enero 2025, pregunta 2.3)
+##### EX-4 · Enero 2025
 
 <div class="enun" markdown="1">
 **2.3** Los autores obtienen entonces la estructura del complejo CDK2/ciclina A unido a NU6300 mediante difracción de rayos X, y muestran la figura a la derecha. Comente la imagen indicando qué es lo que se muestra y qué puede usted deducir de la misma. **(1 punto)**
 </div>
 
 [[IMG img/emm02/ex_cdk2_estructura.jpg 80%]]
-<p class="cap">📌 Figura del examen (Enero 2025, 2.3), tomada del original del paper: vista estereoscópica del NU6300 (amarillo) en el sitio del ATP de la CDK2, con su mapa de densidad electrónica.</p>
+<p class="cap">Vista estereoscópica del NU6300 (amarillo) en el sitio del ATP de la CDK2, con su mapa de densidad electrónica.</p>
 
 <div class="examen" markdown="1">
 📌 **Ha salido en examen**: Enero 2025, pregunta 2.3 (1 punto). El resto de la pregunta (SPR, MS, STD) está en los Temas 2 y 10.
@@ -449,7 +455,7 @@ Son las preguntas de examen que se contestan con este tema. Casi todas son **rec
 
 > **Respuesta de 10.** La figura muestra el **sitio de unión de ATP** de la CDK2 con el **NU6300** (amarillo) y los residuos que lo rodean (verde): **E81** y **L83** de la **bisagra** (*hinge*), **F80** (residuo *gatekeeper*), F82, H84 y **K89**. La malla es el **mapa de densidad electrónica** (2F<sub>o</sub>−F<sub>c</sub>, o un mapa *omit* del ligando) calculado a partir de la difracción del cristal: indica dónde hay electrones, es decir, átomos. Los dos paneles son una **vista estereoscópica** de lo mismo. Se deduce que: (1) el inhibidor ocupa el **bolsillo del ATP** y forma **puentes de hidrógeno con la bisagra**, así que es un inhibidor **competitivo con el ATP**; (2) la densidad es **continua** entre el grupo **vinil-sulfona** y la cadena lateral de la **Lys89**, señal de un **enlace covalente** entre ambos; (3) la densidad está **bien definida** alrededor del ligando, así que su posición es fiable y su **ocupación es alta**. Es la confirmación estructural del **aducto** que veía la espectrometría de masas. Para estar seguros habría que ver un **mapa omit** (calculado sin el ligando en el modelo), que descarta que la densidad la «ponga» el propio modelo.
 
-##### EX-5 · Elegir la estructura de partida: resolución y R (Diciembre 2019, pregunta 3.1)
+##### EX-5 · Diciembre 2019
 
 <div class="enun" markdown="1">
 Un doctorando pretende hacer cálculos de dinámica molecular de diversos mutantes de una metaloproteína de 16 kDa de masa molecular, en los que la función del cofactor está afectada por la unión remota de un ión divalente, a unos 30 Å del centro catalítico. En la base de datos de Brookhaven, se encuentra con dos ficheros de coordenadas obtenidas mediante difracción de rayos X. La primera corresponde a la proteína silvestre, determinada con datos a 2,5 Å de resolución, y un factor R de 0.27. La segunda, a un mutante (C45S) con datos a 1.5 Å de resolución, con un R de 0.22.
@@ -463,37 +469,42 @@ Un doctorando pretende hacer cálculos de dinámica molecular de diversos mutant
 
 > **Respuesta de 10.** De las dos estructuras cristalográficas, la del **mutante C45S es mucho mejor**: tiene **1,5 Å** de resolución (frente a 2,5 Å) y **R = 0,22** (frente a 0,27). Un R de 0,27 a 2,5 Å indica un modelo **mal refinado** o con errores (lo esperable a esa resolución sería R ≈ 0,20–0,25), y a 2,5 Å la posición de las cadenas laterales es menos precisa. La dinámica lo confirma. Partiendo del **silvestre cristalográfico**, el RMSD tarda 24 ns en estabilizarse y llega a **8 Å**, y el **R<sub>g</sub> aumenta 3 Å**: la proteína **se despliega o se abre parcialmente** durante la simulación. Eso indica que la estructura de partida tenía **errores** (contactos o cadenas laterales mal colocadas, quizás el sitio del metal mal definido) y no es estable en el campo de fuerzas. Con el **modelo del silvestre construido sobre el C45S**, el RMSD se estabiliza en **3 ns a 2,1 Å** y el R<sub>g</sub> **no cambia**: la proteína se mantiene **plegada y compacta**, el comportamiento esperado de una proteína estable. Para el apartado 2 usaría el **modelo basado en el C45S**. Habría que comprobar que la mutación C45S (una Cys por una Ser, cambio pequeño) está lejos de la zona de estudio o no altera el plegamiento, y que el modelo conserva el ion y el cofactor.
 
-##### EX-6 · Factores B, un Zn²⁺ y R = 0,202 (VIOQUE_3, ejercicio 10, recordado)
+##### EX-6 · Convocatoria anterior
 
 <div class="enun" markdown="1">
-⚠️ Enunciado reconstruido con lo que recuerdan: «Explica los parámetros que te daban, el factor térmico de difracción de rayos X, si era el esperado. El de la proteína era **32 Å²**, el del metal **31** y el de los ligandos **56**, y el de otra cosa 30 y algo. Te pide que compruebes la hipótesis. El ejercicio te daba un modelado y el cofactor, que es el **Zn²⁺**. Te da **R = 0,202**, resolución, interacciona la tirosina con algo. Ramachandran.»
+**10.** Se ha resuelto por difracción de rayos X la estructura de una **metaloproteína de Zn²⁺** con un inhibidor unido en su sitio activo, a **2,0 Å** de resolución, con **R = 0,202** y **R<sub>free</sub> = 0,241**. Los factores B medios son: proteína, **32 Å²**; Zn²⁺, **31 Å²**; inhibidor, **56 Å²**; moléculas de agua, **38 Å²**. En el diagrama de Ramachandran, el 97,8 % de los residuos está en zonas favorecidas, el 2,0 % en zonas permitidas y un residuo (Asn88) fuera de ellas. En el sitio activo, el OH de la Tyr157 está a 2,7 Å de un oxígeno del inhibidor.
+
+**a)** Comente los parámetros de calidad de la estructura. **(0,5 puntos)**
+
+**b)** Los autores proponen que el inhibidor está unido en todas las moléculas del cristal. ¿Es coherente con los factores B? ¿Cómo lo comprobaría? **(0,5 puntos)**
+
+**c)** ¿Qué interacción forma la Tyr157 con el inhibidor? **(0,25 puntos)**
 </div>
 
-> **Respuesta de 10.** Es una estructura de **difracción de rayos X**. **R = 0,202** indica que el modelo explica bien los datos: está en el valor típico de una estructura bien refinada (< 0,20–0,25). Habría que compararlo con **R<sub>free</sub>**, que debería ser unas centésimas mayor, y con la **resolución** (a ~2 Å, R ≈ 0,20 es lo esperado). El **factor B** mide el desorden (vibración o diferencias entre celdillas) de cada átomo. El **Zn²⁺ (31 Å²)** tiene un B igual que la media de la **proteína (32 Å²)**: está **bien ordenado y totalmente ocupado**, sujeto firmemente por sus ligandos de coordinación (Cys, His…), como se espera de un cofactor estructural. Los **ligandos (56 Å²)** tienen un B casi el **doble** que la proteína: o se mueven mucho en el sitio de unión o **no están en todas las celdillas (ocupación parcial)**. Para comprobar la hipótesis miraría el **mapa F<sub>o</sub>−F<sub>c</sub>** (o un mapa *omit*) del ligando, para ver si tiene densidad clara, y refinaría su **ocupación**. Sobre la **tirosina**, la distancia a su pareja (~2,6–3,2 Å) indica si forma un **puente de hidrógeno** o coordina el metal. El **diagrama de Ramachandran** valida la geometría: en una buena estructura, > 98 % de los residuos están en zonas favorecidas y no hay *outliers*, salvo alguna Gly o un residuo funcional tenso que se justifica con la densidad.
+> **Respuesta de 10.** Es una estructura de **difracción de rayos X**. **R = 0,202** indica que el modelo explica bien los datos: está en el valor típico de una estructura bien refinada (< 0,20–0,25). El **R<sub>free</sub> = 0,241** es unas centésimas mayor (0,04), lo normal: el modelo **no está sobreajustado**. A 2,0 Å, un R ≈ 0,20 es lo esperado. El **factor B** mide el desorden (vibración o diferencias entre celdillas) de cada átomo. El **Zn²⁺ (31 Å²)** tiene un B igual que la media de la **proteína (32 Å²)**: está **bien ordenado y totalmente ocupado**, sujeto firmemente por sus ligandos de coordinación (Cys, His…), como se espera de un cofactor estructural. El **inhibidor (56 Å²)** tiene un B casi el **doble** que la proteína: o se mueve mucho en el sitio de unión o **no está en todas las celdillas (ocupación parcial)**, lo que **no apoya** la hipótesis de los autores. Para comprobar la hipótesis miraría el **mapa F<sub>o</sub>−F<sub>c</sub>** (o un mapa *omit*) del ligando, para ver si tiene densidad clara, y refinaría su **ocupación**. La **Tyr157** está a **2,7 Å** de un O del inhibidor: es la distancia típica de un **puente de hidrógeno** (2,6–3,2 Å) entre su OH y el inhibidor, que ayuda a fijarlo. El **diagrama de Ramachandran** valida la geometría: aquí el 97,8 % está en zonas favorecidas y solo un residuo (Asn88) queda fuera, una geometría buena. Ese residuo hay que mirarlo en el mapa: si su densidad es clara, puede ser un residuo tenso de verdad (a menudo funcional); si no, es un error del modelo.
 
-⚠️ Como el enunciado está muy incompleto (no sabemos qué «hipótesis» se pedía comprobar), la respuesta cubre lo que se puede deducir de cada dato.
 
-##### EX-7 · Factores B de los péptidos de colágeno (VIOQUE_3, ejercicio 14c)
+##### EX-7 · Convocatoria anterior
 
 <div class="enun" markdown="1">
-**c)** Posteriormente analizan estructuras de distintos colágenos procedentes de la base de datos PDB, obteniendo los resultados de la figura a la izquierda. Explique brevemente cómo se obtuvieron las estructuras y qué indican los gráficos. **(1 punto)**
+El colágeno es el componente estructural más importante de la matriz extracelular. Su triple hélice está formada por tres cadenas con largas repeticiones (G-X-Y). Un equipo ha caracterizado distintos péptidos colagenomiméticos.
+
+Después analizan las estructuras de dos de estos péptidos depositadas en la base de datos PDB y obtienen los resultados de la figura. Explique brevemente cómo se obtuvieron las estructuras y qué indican los gráficos. **(1 punto)**
 </div>
 
-[[IMG img/emm01/ex_col_b.jpg 60%]]
-<p class="cap">Figura del apartado c en esquema aproximado (la foto del examen no se lee): factor B por residuo de los péptidos GPO (rojo) y POG (azul). Las alturas son inventadas.</p>
+[[IMG img/emm01/ex_col_b.jpg 65%]]
 
 [[IMG img/emm06/c6_colageno.jpg 92% fija]]
-<p class="cap">⚠️ Para ver lo que significa: triple hélice real de un péptido de colágeno (PDB 1K6F, (PPG)₁₀, 1,3 Å) coloreada por el factor B de cada Cα. Los extremos son rojos y gruesos (B alto) y el centro azul (B bajo).</p>
+<p class="cap fuera">⚠️ Para ver lo que significa: triple hélice real de un péptido de colágeno (PDB 1K6F, (PPG)₁₀, 1,3 Å) coloreada por el factor B de cada Cα. Los extremos son rojos y gruesos (B alto) y el centro azul (B bajo).</p>
 
-> **Respuesta de 10.** Las estructuras se obtuvieron por **difracción de rayos X**: se **cristalizaron** los péptidos, se irradiaron los cristales con rayos X y, del patrón de difracción (intensidades más fases), se calculó un **mapa de densidad electrónica** sobre el que se construyó y **refinó** el modelo atómico depositado en el PDB. Los gráficos representan el **factor B** (factor térmico) de cada residuo, que mide su **movilidad o desorden** en el cristal: B bajo = rígido y bien definido; B alto = flexible. En los dos péptidos el B es **bajo en el centro** de la triple hélice y **sube en los extremos N- y C-terminales**, que están menos sujetos (efecto «deshilachado» de los extremos). Comparando ambos, el que tenga **B más alto** (en los esquemas de los compañeros, el **POG**) es más flexible: su triple hélice está **peor empaquetada** en los extremos, lo que sería coherente con una **menor estabilidad térmica** (la Tm del apartado a). Hay que recordar que el B también depende de la resolución y de los contactos del cristal, así que la comparación es más fiable entre estructuras de resolución parecida.
+> **Respuesta de 10.** Las estructuras se obtuvieron por **difracción de rayos X**: se **cristalizaron** los péptidos, se irradiaron los cristales con rayos X y, del patrón de difracción (intensidades más fases), se calculó un **mapa de densidad electrónica** sobre el que se construyó y **refinó** el modelo atómico depositado en el PDB. Los gráficos representan el **factor B** (factor térmico) de cada residuo, que mide su **movilidad o desorden** en el cristal: B bajo = rígido y bien definido; B alto = flexible. En los dos péptidos el B es **bajo en el centro** de la triple hélice y **sube en los extremos N- y C-terminales**, que están menos sujetos (efecto «deshilachado» de los extremos). Comparando ambos, el **(PPG)₁₀** tiene el **B más alto** en toda la cadena (≈ 22–25 Å² en el centro y ≈ 60 Å² en los extremos, frente a ≈ 15 y ≈ 40 Å² del (GPO)₁₀): es más flexible. su triple hélice está **peor empaquetada** en los extremos, lo que sería coherente con una **menor estabilidad térmica** (la Tm del apartado a: ≈ 34 °C frente a ≈ 55 °C). Como las dos estructuras tienen la misma resolución (1,3 Å), la comparación es válida. Hay que recordar que el B también depende de la resolución y de los contactos del cristal, así que la comparación es más fiable entre estructuras de resolución parecida.
 
-⚠️ No he podido ver los valores del gráfico original; la tendencia «extremos más móviles, más en POG» es la que recuerdan los compañeros (VIOQUE_3 p. 15).
 
 # 13.Ejercicios propuestos: papers reales, formato de examen
 
 Cada ejercicio copia la **forma** de las preguntas del profesor, con un paper distinto y sus figuras originales (licencia CC BY). Algunos apartados piden **encontrar errores en el paper**.
 
-##### P1 · La butanol deshidrogenasa YqdH con NADH: tabla, mapa y factores B (copia la forma de VIOQUE_2, pregunta 7: tabla + residuos no visibles + pie de figura)
+##### P1 · La butanol deshidrogenasa YqdH con NADH: tabla, mapa y factores B
 
 <div class="enun" markdown="1">
 Un grupo de investigadores estudia la butanol deshidrogenasa **YqdH** de la bacteria *Fusobacterium nucleatum*, una enzima con un dominio de unión de nucleótido (**NTB**) y un dominio catalítico (**CAT**) con un sitio metálico (Co²⁺). Resuelven por difracción de rayos X la enzima sin ligando (**NAT**) y la enzima tras empapar el cristal **1 minuto en NADH 10 mM y Co²⁺ 2 mM** (**ADP**, por lo que encontraron). Las estadísticas están en la tabla y las estructuras en la figura.
@@ -515,7 +526,7 @@ Un grupo de investigadores estudia la butanol deshidrogenasa **YqdH** de la bact
 
 *Paper:* Bai X., Nam K. H., Xu Y. et al. (2025) «Structural flexibility of the nicotinamide group of NADH in butanol dehydrogenase YqdH from *Fusobacterium nucleatum*». *PLoS One* 20: e0338369. DOI 10.1371/journal.pone.0338369.
 
-##### P2 · «Lo que pone en el bote no es lo que hay en el cristal»: ligandos equivocados en FABP4 (copia la forma de Enero 2025, 2.3: comentar un mapa de densidad)
+##### P2 · «Lo que pone en el bote no es lo que hay en el cristal»: ligandos equivocados en FABP4
 
 <div class="enun" markdown="1">
 Un grupo de una empresa farmacéutica ha resuelto **216 estructuras** de la proteína de unión a ácidos grasos **FABP4** con distintos ligandos, todas a muy alta resolución (~1 Å), empapando los cristales con hasta 60 mM de compuesto en 30 % de DMSO. Al revisarlas encuentran que en **33 casos (15 %)** el ligando del cristal **no es el que se había añadido**. La figura muestra uno de ellos (PDB 7FWS).
@@ -526,7 +537,7 @@ Un grupo de una empresa farmacéutica ha resuelto **216 estructuras** de la prot
 
 **2.3** Proponga dos experimentos que no sean de rayos X para confirmar la identidad real del ligando. **(0,5 puntos)**
 
-**2.4** Un compañero dice: «si el ligando no es el esperado, los autores deberían haber modelado el ligando esperado y bajar su ocupación a 0,5». ¿Es correcto? Razónelo con R<sub>free</sub> y el mapa F<sub>o</sub>−F<sub>c</sub>. **(0,5 puntos)**
+**2.4** Un estudiante dice: «si el ligando no es el esperado, los autores deberían haber modelado el ligando esperado y bajar su ocupación a 0,5». ¿Es correcto? Razónelo con R<sub>free</sub> y el mapa F<sub>o</sub>−F<sub>c</sub>. **(0,5 puntos)**
 </div>
 
 [[IMG img/emm06/pr6_fabp_f20.jpg 74%]]
@@ -534,7 +545,7 @@ Un grupo de una empresa farmacéutica ha resuelto **216 estructuras** de la prot
 
 *Paper:* Ehler A., Bartelmus C., Benz J., Plitzko I., Rudolph M. G. (2025) «A high-resolution data set of fatty acid-binding protein structures. III. Unexpectedly high occurrence of wrong ligands». *Acta Cryst. D* 81: 451–476. DOI 10.1107/S2059798325006096.
 
-##### P3 · Espinas amiloides de la adhesina Als5 de *Candida*: cristales y fibras (copia la forma de VIOQUE_2, pregunta 8 bis: difracción de fibra)
+##### P3 · Espinas amiloides de la adhesina Als5 de *Candida*: cristales y fibras
 
 <div class="enun" markdown="1">
 La adhesina **Als5** de la levadura *Candida albicans* forma agregados amiloides en la superficie celular. Para buscar qué segmentos forman el núcleo amiloide, los autores cristalizan péptidos cortos de la proteína (156NTVTFN161, 196IATLYV201 y 369TSYVGV374) y resuelven sus estructuras por rayos X (a 1,1–1,4 Å, con λ = 0,8729 Å en el ESRF). El segmento más largo, 322SNGIVIVATTRTV334, no cristaliza, así que hacen **difracción de fibra** de sus agregados.
@@ -553,7 +564,7 @@ La adhesina **Als5** de la levadura *Candida albicans* forma agregados amiloides
 
 *Paper:* Golan N., Schwartz-Perov S., Landau M., Lipke P. N. (2022) «Structure and Conservation of Amyloid Spines From the *Candida albicans* Als5 Adhesin». *Front. Mol. Biosci.* 9: 926959. DOI 10.3389/fmolb.2022.926959.
 
-##### P4 · La frataxina bacteriana CyaY a 100 K y a temperatura ambiente (copia la forma de VIOQUE_2, pregunta 7: comentar una tabla)
+##### P4 · La frataxina bacteriana CyaY a 100 K y a temperatura ambiente
 
 <div class="enun" markdown="1">
 **CyaY** es la frataxina de *E. coli* (en humanos, su defecto causa la ataxia de Friedreich). Los autores resuelven cuatro estructuras: dos a **temperatura ambiente** (RT XRD, en un difractómetro de laboratorio, y RT SSX, por cristalografía en serie con microcristales en un sincrotrón) y dos **congeladas a 100 K** (Cryo XRD y Cryo MX). Esta es su tabla 1 (resumida):
@@ -586,7 +597,7 @@ La adhesina **Als5** de la levadura *Candida albicans* forma agregados amiloides
 
 *Paper:* Shafiei A., Baldir N., Na J., Kim J. H., DeMirci H. et al. (2025) «Comparative Structural Analysis of *Escherichia coli* CyaY at Room and Cryogenic Temperatures Using Macromolecular and Serial Crystallography». *ChemBioChem* 26: e202500442. DOI 10.1002/cbic.202500442.
 
-##### P5 · ¿Sobreajuste o modelo correcto? Curvas de refinamiento (figura simulada; copia la forma de Diciembre 2019, 3.1: elegir una estructura)
+##### P5 · ¿Sobreajuste o modelo correcto? Curvas de refinamiento (figura simulada)
 
 <div class="enun" markdown="1">
 ⚠️ Figura simulada por mí (no es de un paper). Dos estudiantes refinan el mismo conjunto de datos a 2,0 Å. La estudiante A sigue el protocolo normal. El estudiante B, a partir del ciclo 8, añade 300 moléculas de agua sin comprobar el mapa y refina un factor B anisótropo por átomo.

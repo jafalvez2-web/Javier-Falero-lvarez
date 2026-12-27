@@ -105,7 +105,7 @@ Hay dos tipos de microscopio electrónico:
 <p class="cap">Izquierda: la diapositiva. Derecha, en 3D: en el <b>TEM</b> el haz baja por la columna, las lentes magnéticas (anillos de cobre) lo enfocan, <b>atraviesa</b> la muestra (muy fina) y forma la imagen en el detector <b>de debajo</b>: lo que se ve es una <b>proyección</b> de todo el espesor. En el <b>SEM</b> un haz muy fino <b>barre</b> la superficie punto a punto y un detector <b>al lado</b> recoge los electrones secundarios que salen de ella: se ve el <b>relieve</b>, no el interior. ⚠️ Dibujo propio.</p>
 
 <div class="examen" markdown="1">
-📌 **Ha salido en examen** (según recuerda un compañero, VIOQUE_2, pregunta 8): había que decir que la imagen era de **TEM**, «la SEM no entra». En el temario solo se estudia el TEM. Resuelto en **EX-1**.
+📌 **Ha salido en examen**: había que reconocer que la imagen era de **TEM** y no de SEM. En el temario solo se estudia el TEM. Resuelto en **EX-1**.
 </div>
 
 ## 3.2 Qué le pasa al electrón al chocar con la muestra
@@ -324,7 +324,7 @@ En 30 años se pasó de **25 Å** (una mancha) a **menos de 3 Å** (cadenas late
 
 ## 6.7 Cómo se mide la resolución: la curva FSC
 
-⚠️ **Esto no está en las diapositivas**, pero sale en **todos** los papers de crio-EM (y los compañeros lo ponen como la gráfica típica de crio-EM). Las partículas se dividen al azar en **dos mitades** y se hace un mapa con cada una (**dos medios mapas independientes**, el método *gold standard*). Luego se comparan los dos mapas **para cada tamaño de detalle**: la **correlación de capas de Fourier (FSC)**.
+⚠️ **Esto no está en las diapositivas**, pero sale en **todos** los papers de crio-EM. Las partículas se dividen al azar en **dos mitades** y se hace un mapa con cada una (**dos medios mapas independientes**, el método *gold standard*). Luego se comparan los dos mapas **para cada tamaño de detalle**: la **correlación de capas de Fourier (FSC)**.
 
 - A **frecuencias bajas** (detalles grandes) los dos mapas coinciden: **FSC ≈ 1**.
 - A **frecuencias altas** (detalles finos) hay más ruido que señal, cada mapa tiene su propio ruido y no coinciden: **FSC → 0**.
@@ -423,14 +423,18 @@ En la imagen de un cristal 2D, la red regular es invisible entre el ruido. Pero 
 
 # 10.Ejercicios de examen resueltos
 
-En los exámenes que tenemos **no ha salido ninguna gráfica de microscopía electrónica**. Solo hay una pregunta, que un compañero recuerda de memoria (VIOQUE_2, pregunta 8, junto con la difracción de fibra de ADN, que va en los Temas 6 y 12). La pongo reconstruida para que sepas qué contestar si sale algo parecido.
+De microscopía electrónica solo ha salido una pregunta: reconocer el tipo de microscopía de una imagen.
 
-##### EX-1 · Pregunta de memoria (VIOQUE_2, pregunta 8): ¿TEM o SEM?
+##### EX-1 · Convocatoria anterior
 
 <div class="enun" markdown="1">
-⚠️ **Enunciado reconstruido** a partir de lo que recuerda un compañero: «Microscopía electrónica TEM y SEM […] Con respecto a la microscopía había que poner que se trataba de TEM (la SEM no entra)». No tenemos la imagen. La pregunta sería del tipo:
+La figura muestra una micrografía electrónica de la chaperonina **GroEL** de *E. coli* (≈ 800 kDa, dos anillos apilados de 7 subunidades cada uno), preparada sobre una rejilla de carbono.
 
-**Se muestra una micrografía electrónica de [una macromolécula o un complejo]. ¿De qué tipo de microscopía electrónica se trata? Explica su fundamento y en qué se diferencia del otro tipo.**
+**a)** ¿De qué tipo de microscopía electrónica se trata? Explique su fundamento y en qué se diferencia del otro tipo de microscopía electrónica. **(0,75 puntos)**
+
+**b)** ¿Qué método de preparación de la muestra se ha usado? ¿Qué representan las partículas redondas y las rectangulares? **(0,5 puntos)**
+
+[[IMG img/emm05/ex5_tem.jpg 55%]]
 </div>
 
 **Respuesta de 10:**
@@ -438,13 +442,14 @@ En los exámenes que tenemos **no ha salido ninguna gráfica de microscopía ele
 - **Es microscopía electrónica de transmisión (TEM).** Es la que se usa en biología estructural: un haz de electrones acelerados (100–300 kV, λ ≈ 0,02–0,04 Å según De Broglie, λ = h/m·v) **atraviesa** una muestra muy fina, y el detector está **debajo** de ella. Los electrones que **se dispersan elásticamente** en los núcleos de los átomos interfieren con los que pasan intactos y forman una imagen de **contraste de fase**, que es la **proyección 2D** del objeto 3D. Las lentes son **electromagnéticas** (bobinas que desvían los electrones por la fuerza de Lorentz) y todo trabaja en vacío.
 - **La SEM (barrido)** detecta los electrones **retrodispersados** y los **secundarios** que salen de la **superficie** de la muestra, con el detector **al lado**; da imágenes del **relieve** de objetos grandes (células, tejidos), con resolución de nm. No sirve para ver la estructura de macromoléculas.
 - **Cómo se reconoce una imagen de TEM:** se ven **proyecciones** (siluetas o partículas «transparentes» con estructura interna), no superficies con sombras. Si las partículas se ven **claras sobre fondo oscuro**, es **tinción negativa** (sal de U, Mo o W; resolución 10–15 Å). Si se ven con poco contraste sobre gris, es **crio-EM** (muestra vitrificada en hielo).
+- **Lo que se ve en la figura (b):** las partículas se ven **claras sobre fondo oscuro**: es **tinción negativa**. La sal de uranilo, densa en electrones, rodea la proteína y la proteína queda como un «hueco» claro. Las partículas **redondas** con 7 lóbulos y un hueco central son GroEL vista **desde arriba** (vista polar: el anillo de 7 subunidades). Las **rectangulares** con 4 bandas son GroEL vista **de lado**: los dos anillos apilados, cada uno con su dominio apical y su dominio ecuatorial. Las dos vistas son proyecciones 2D del mismo objeto en distintas orientaciones, y con muchas vistas distintas se puede reconstruir el 3D. Las dimensiones (≈ 14–15 nm, según la barra) cuadran con un complejo de 800 kDa.
 - **Para qué sirve:** comprobar la homogeneidad y el tamaño de la muestra (tinción negativa) y, promediando cientos de miles de partículas en orientaciones al azar, reconstruir el **mapa 3D** a resolución casi atómica (crio-EM). La resolución está limitada por el **daño por radiación**, que obliga a usar dosis bajas y da imágenes con mucho ruido.
 
 # 11.Ejercicios propuestos: papers reales, formato de examen
 
 Como en el examen nunca ha salido una gráfica de microscopía, estos ejercicios copian la **forma** de las preguntas de otras técnicas («Un grupo de investigadores…», fundamento + interpretación + consistencia con otra técnica). Las figuras son las **originales** de papers de acceso abierto con licencia **CC BY**. El **P5** usa figuras calculadas por mí y va marcado. Los papers también tienen errores: hay apartados para encontrarlos (sobre todo en el **P2**).
 
-##### P1 · Los péptidos p3 del Alzheimer: TEM y CD (copia la forma de Diciembre 2019, pregunta 2: varias técnicas sobre la agregación)
+##### P1 · Los péptidos p3 del Alzheimer: TEM y CD
 
 <div class="enun" markdown="1">
 La proteína precursora del amiloide (APP) se corta de dos maneras. Por la vía «amiloidogénica» da el péptido **Aβ** (40 o 42 residuos), que forma las placas del Alzheimer. Por la otra vía, la α-secretasa corta entre la Lys16 y la Leu17 y da los péptidos **p3** (Aβ17–40 y Aβ17–42, de **~2,4 kDa**), que se consideraban inofensivos. Un grupo de investigadores de Londres estudió si los p3 también se agregan.
@@ -474,7 +479,7 @@ Por último, con imágenes de tinción negativa de los oligómeros hicieron un *
 
 *Paper:* Tian, Y., Torres-Flores, A. P., Shang, Q., Zhang, H. … Viles, J. H. (2025) «The p3 peptides (Aβ17-40/42) rapidly form amyloid fibrils that cross-seed with full-length Aβ». *Nat. Commun.* 16, 2040. DOI 10.1038/s41467-025-57341-4.
 
-##### P2 · CgeA, una proteína de la cubierta de la espora: SEC-MALS, tinción negativa, crio-EM y AlphaFold (copia la forma de la pregunta de la PFTMK: masa por dos técnicas)
+##### P2 · CgeA, una proteína de la cubierta de la espora: SEC-MALS, tinción negativa, crio-EM y AlphaFold
 
 <div class="enun" markdown="1">
 La proteína **CgeA** (133 residuos) forma parte de la capa más externa de la espora de *Bacillus subtilis*, donde se glicosila en la Thr112. Un grupo de investigadores coreanos la purificó (con una cola de His en el extremo N) y la analizó por **SEC-MALS** (figura 1A: A₂₈₀ en línea continua y masa molar en línea discontinua; la masa media del pico principal es **84 kDa**) y por **TEM con tinción negativa** (B, el recuadro es una partícula ampliada). Después midieron por **crio-EM** la proteína silvestre: (C) clases 2D y (D) mapa 3D con simetría C6.
@@ -502,7 +507,7 @@ El mapa de la proteína silvestre (1D) tenía poca resolución, y en él **no ap
 
 *Paper:* Park, M., Kim, D., Baek, Y., Jo, E. … Ha, N.-C. (2025) «Cryo-EM structure of the glycosylated protein CgeA in the crust of *Bacillus subtilis* endospores». *J. Microbiol.* 63, e2504013. DOI 10.71150/jm.2504013.
 
-##### P3 · Orientación preferente: fundir la muestra con un láser (copia la forma de un apartado de «fundamento + interpretación»)
+##### P3 · Orientación preferente: fundir la muestra con un láser
 
 <div class="enun" markdown="1">
 Al preparar una rejilla de crio-EM, muchas proteínas se **pegan a la interfase aire-agua** de la capa de líquido por su cara más hidrofóbica antes de congelarse, y quedan casi todas en la misma orientación. Un grupo de investigadores de Lausana propuso una solución: **fundir** la muestra ya vitrificada con un pulso de **láser de 30 µs** (tras depositar encima una capa de 20 nm de hielo amorfo), dejar que las partículas giren mientras está líquida y volver a **vitrificarla** al apagar el láser.
@@ -523,7 +528,7 @@ La figura muestra el esquema (a, b) y, para tres complejos, el mapa 3D y la **di
 
 *Paper:* Straub, M. S., Harder, O. F., Mowry, N. J., Barrass, S. V. … Lorenz, U. J. (2025) «Laser flash melting cryo-EM samples to overcome preferred orientation». *Nat. Methods* 22, 1880–1886. DOI 10.1038/s41592-025-02796-y.
 
-##### P4 · La lisozima por crio-EM: el problema de las proteínas pequeñas (copia la forma de Enero 2025, pregunta 1: técnica + ejes + interpretación)
+##### P4 · La lisozima por crio-EM: el problema de las proteínas pequeñas
 
 <div class="enun" markdown="1">
 La **lisozima** (14 kDa) es la proteína más estudiada por rayos X, pero nunca se había resuelto por crio-EM de partículas aisladas. Un grupo de investigadores de Oxford la unió a un «andamio» de **dos nanocuerpos unidos covalentemente** (un *homoDi-Gembody*, homoDiGb), de modo que cada complejo lleva **dos lisozimas** y pesa unos **60 kDa**. La figura muestra: (a) una micrografía (barra de 5 nm), (b) clases 2D, (c) el procesado (número de partículas en cada paso, clasificación 3D en 8 clases y refinamiento local con una **máscara** sobre una lisozima), (d) detalles del mapa final, (e) curvas **FSC** del mapa completo (*Whole*) y del refinamiento local (*Local*) y (f) distribución de orientaciones.
@@ -544,7 +549,7 @@ La **lisozima** (14 kDa) es la proteína más estudiada por rayos X, pero nunca 
 
 *Paper:* Yi, G., Mamalis, D., Ye, M., Carrique, L. … Gilbert, R. J. C. (2025) «Covalently constrained 'Di-Gembodies' enable parallel structure solutions by cryo-EM». *Nat. Chem. Biol.* DOI 10.1038/s41589-025-01972-7.
 
-##### P5 · Leer una curva FSC y elegir el mapa (figuras simuladas; copia la forma de una pregunta de interpretación)
+##### P5 · Leer una curva FSC y elegir el mapa (figuras simuladas)
 
 <div class="enun" markdown="1">
 ⚠️ **Figuras calculadas por mí** (no son de un paper), para practicar la lectura de una FSC. Un grupo de investigadores ha procesado dos conjuntos de datos de crio-EM de la **β-galactosidasa** (465 kDa, tetrámero). La figura 1 muestra las curvas **FSC** entre medios mapas independientes de los dos mapas resultantes. La figura 2 muestra cómo se ve un mismo fragmento de proteína a distintas resoluciones.

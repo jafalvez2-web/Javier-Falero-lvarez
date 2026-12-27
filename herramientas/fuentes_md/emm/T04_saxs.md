@@ -285,7 +285,7 @@ Para comparar proteínas de tamaños distintos se normaliza: se representa **(q�
 A q alto, una partícula compacta cumple la **ley de Porod**: I(q) ∝ q⁻⁴. Si se representa **q⁴·I(q) frente a q⁴** (gráfica de **Porod-Debye**), una partícula compacta da una **meseta**. Con esa meseta y con I(0) se calcula el **volumen de Porod**, que da una estimación de la **masa** sin necesidad de saber la concentración (⚠️ la masa es aproximadamente la mitad del volumen de Porod en Å³; regla práctica, no de la diapositiva). Si no hay meseta, la partícula es flexible. Solo necesitas saber que existe.
 
 <div class="warn" markdown="1">
-⚠️ **Error en los apuntes de compañeros** (GRAFICAS_ANALIZADAS, p. 20): dice que en la gráfica de Kratky las «**partículas rígidas** se elevan continuamente a medida que q aumenta». Es al revés: la que **sube sin parar** es la cadena **desplegada y flexible**. Las partículas rígidas y compactas hacen la **campana que vuelve a bajar**.
+⚠️ **Ojo:** en la gráfica de Kratky, la que **sube sin parar** es la cadena **desplegada y flexible**. Las partículas rígidas y compactas hacen la **campana que vuelve a bajar**.
 </div>
 
 <div class="examen" markdown="1">
@@ -317,7 +317,7 @@ Lo que se lee en ella:
 | **Pico pequeño y D<sub>max</sub> enorme**, cola que baja muy despacio | Cadena **desordenada** (IDP o desnaturalizada) |
 
 <div class="warn" markdown="1">
-⚠️ **Corrección a los apuntes de compañeros** (GRAFICAS_ANALIZADAS, p. 20): dice que en un cilindro el pico está «desplazado hacia Vmax» y en un disco «hacia r = 0». En un objeto **alargado** (cilindro, bastón) el pico está a **r pequeño** (el diámetro) y la curva tiene una **cola larga** hasta D<sub>max</sub>. Lo de «Vmax» no tiene sentido aquí. Lo demás que dice de P(r) (simétrica = globular, cola larga = alargada) está bien.
+⚠️ **Ojo:** en un objeto **alargado** (cilindro, bastón) el pico está a **r pequeño** (el diámetro) y la curva tiene una **cola larga** hasta D<sub>max</sub>.
 </div>
 
 # 9.Modelar la molécula a partir de la curva <span class="nx">· no ha caído</span>
@@ -394,16 +394,16 @@ Si **no hay estructura**, se puede construir un modelo «desde cero» (**ab init
 
 # 11.Ejercicios de examen resueltos
 
-Aquí solo están las preguntas y apartados de examen que **se pueden contestar con este tema**, tal cual salen y resueltos. En los exámenes que tenemos, el SAXS ha salido **una vez**, en Enero 2025. Los apartados 1.3–1.5 de esa misma pregunta son de **RMN** y van en el Tema 7.
+Aquí solo están las preguntas y apartados de examen que **se pueden contestar con este tema**, resueltos. El SAXS ha salido en **Enero 2025**. Los apartados 1.3–1.5 de esa misma pregunta son de **RMN** y van en el Tema 7.
 
-##### EX-1 · Enero 2025, pregunta 1, apartados 1.1 y 1.2 (1,5 puntos) · Lectina RSL, lisinas dimetiladas y cucurbiturilo Q7
+##### EX-1 · Enero 2025
 
 <div class="enun" markdown="1">
 **1.** Los **cucurbiturilos** son moléculas macrocíclicas sintéticas formadas por monómeros de glicourilo unidas por puentes metilenos. Dichas moléculas **reconocen los residuos de lisinas dimetilados**. Recientemente, el equipo de P. Crowley ha dimetilado una lisina de **la lectina de *Ralstonia solanacearum*** (**RSL**), que forma **trímeros hexagonales** con estructura tipo «*β-propeller*», para acomplejarla con el cucurbiturilo **Q7**. La forma con dimetil-lisina en posición 34 se denomina **RSL\***. Posteriormente diseña una mutación (N79K/T82Y) dando lugar a **RSLex**, cuya forma dimetilada es **RSLex\***.
 </div>
 
 [[IMG img/emm04/ex4_ene25_saxs.jpg 90% fija]]
-<p class="cap src">Figura original del examen con su texto (copia de la recopilación de compañeros).</p>
+<p class="cap src">Figura original del examen.</p>
 
 <div class="enun" markdown="1">
 **1.1** Explicar **brevemente** de qué técnica se trata, qué son las variables que aparecen como ordenada y abscisa en la gráfica y qué información aporta. **(1 punto)**
@@ -451,7 +451,6 @@ Aquí solo están las preguntas y apartados de examen que **se pueden contestar 
 - **Diferencia:** RSL\* une Q7 sin oligomerizar; RSLex\* forma **ensamblajes de orden superior mediados por Q7 en disolución**. Para confirmarlo se podría medir la masa por **SEC-MALS** o el tamaño por **DLS**, o analizar la curva por Guinier y P(r) para calcular el R<sub>G</sub>, la D<sub>max</sub> y el número de trímeros.
 
 <div class="warn" markdown="1">
-⚠️ **Errores en las respuestas de compañeros** (Comp. p. 1–2 y GRAFICAS_ANALIZADAS p. 24–25):
 
 - Dicen que en RSL\* la molécula «se vuelve **más compacta**, al tener **mayor densidad interna**», y por eso dispersa más. **Mal:** más intensidad a q bajo es **más masa y más tamaño**, no más compactación. Una molécula que se compacta tiene **menor** R<sub>G</sub> y su curva cae **más tarde**, sin aumentar I(0).
 - Dicen que en **RSLex\*** «los cambios son **menores**» y que la mutación **disminuye la afinidad**. **Es al revés:** el cambio grande es el de RSLex\* (la curva verde de la derecha), y la mutación **añade** un sitio de unión.
@@ -465,7 +464,7 @@ Están escritos **como los pone tu profesor**: «Un grupo de investigadores…»
 
 Todas las figuras son las **originales de los papers**, todos de acceso abierto con licencia **CC BY**, que permite reproducirlas citando la fuente (va en cada pie). Igual que en el examen, **los papers también tienen errores**: hay apartados para encontrarlos (sobre todo en el P6 y el P7).
 
-##### P1 · VSG LiTat 1.3: ¿monómero, dímero o trímero? (copia la forma de Enero 2025, pregunta 1, y de la pregunta de la PFTMK: SEC frente a otra técnica)
+##### P1 · VSG LiTat 1.3: ¿monómero, dímero o trímero?
 
 <div class="enun" markdown="1">
 El parásito *Trypanosoma brucei gambiense*, causante de la enfermedad del sueño, está cubierto por millones de copias de una **glicoproteína variable de superficie (VSG)**. La VSG **LiTat 1.3** es el antígeno en el que se basan las pruebas de diagnóstico de la enfermedad. El grupo de W. Versées (VIB-VUB, Bruselas) quiso saber si en disolución es un **dímero** o un **trímero**, porque AlphaFold predice las dos cosas. En SDS-PAGE, la proteína purificada da una sola banda algo por encima de **50 kDa**.
@@ -488,7 +487,7 @@ Primero la analizaron por **cromatografía de exclusión molecular analítica** 
 
 *Paper:* Danel, P., Geens, R., Mares-Mejía, I., Versées, W. *et al.* (2026) «The major diagnostic VSG LiTat 1.3 of the human parasite *Trypanosoma brucei gambiense* is a trimer in solution». *PLoS Pathog.* 22, e1014530. DOI 10.1371/journal.ppat.1014530.
 
-##### P2 · Dominio RTX y cationes: plegar una proteína desordenada con calcio (copia la forma de Enero 2025, apartado 1.2: comparar comportamientos)
+##### P2 · Dominio RTX y cationes: plegar una proteína desordenada con calcio
 
 <div class="enun" markdown="1">
 Las toxinas bacterianas de tipo **RTX** (*repeats-in-toxin*), como la toxina adenilato ciclasa de *Bordetella pertussis* (tos ferina), tienen dominios con muchas repeticiones del motivo GGXGXDXUX. Dentro de la bacteria, donde casi no hay Ca²⁺, estos dominios están **desordenados**. Cuando la toxina sale al medio extracelular, rico en Ca²⁺, se **pliegan en un «rollo β»** (β-roll) que une un ion en cada vuelta.
@@ -518,7 +517,7 @@ Con los mismos datos representaron el **Kratky adimensional** (figura 2A, cada i
 
 *Paper:* Gudinas, A., Shambharkar, P., Chang, Y., Fernández, J. *et al.* (2025) «Ion-selective conformational stabilization of a disordered repeats-in-toxin protein domain». *Biophys. J.* 124, 4243. DOI 10.1016/j.bpj.2025.10.014.
 
-##### P3 · Un G-cuádruplex de ADN telomérico: plegado frente a desplegado (copia la forma de Enero 2025, pregunta 1, con un ácido nucleico)
+##### P3 · Un G-cuádruplex de ADN telomérico: plegado frente a desplegado
 
 <div class="enun" markdown="1">
 Los extremos de los cromosomas humanos (los **telómeros**) tienen repeticiones de la secuencia TTAGGG, ricas en guanina. En presencia de **K⁺**, cuatro guaninas forman un **cuarteto de G** y varios cuartetos se apilan en un **G-cuádruplex** (G4). El oligonucleótido **2GKU** (24 nucleótidos) forma en K⁺ un G4 llamado «híbrido 1». El **Li⁺** es demasiado pequeño para estabilizar el G4, y a **pH 11,5** las guaninas se desprotonan y el G4 se deshace.
@@ -541,7 +540,7 @@ Un grupo de investigadores midió por SEC-SAXS el 2GKU en **KCl a pH 7,2** (negr
 
 *Paper:* Monsen, R. C., Sabo, T. M., Gray, R., Hopkins, J. B. *et al.* (2025) «Early events in G-quadruplex folding captured by time-resolved small-angle X-ray scattering». *Nucleic Acids Res.* 53, gkaf043. DOI 10.1093/nar/gkaf043.
 
-##### P4 · Transtiretina y fármacos contra la amiloidosis: SEC-SAXS y ajuste a estructuras (copia la forma de Enero 2025, pregunta 2: «¿es consistente con…?»)
+##### P4 · Transtiretina y fármacos contra la amiloidosis: SEC-SAXS y ajuste a estructuras
 
 <div class="enun" markdown="1">
 La **transtiretina (TTR)** es una proteína de la sangre que transporta la hormona tiroidea (T4). Es un **homotetrámero** de 4 subunidades de ~14 kDa con **dos sitios de unión de T4**. Cuando el tetrámero se disocia, los monómeros se despliegan parcialmente y forman fibras **amiloides** (amiloidosis por TTR). Dos fármacos, el **tafamidis** y el **tolcapona**, se unen a los sitios de T4 y **estabilizan el tetrámero**.
@@ -571,7 +570,7 @@ Después incubaron la TTR con cada fármaco en relación **1:1** (un fármaco po
 
 *Paper:* Shih, O., Feng, Y.-H., Agrawal, A., Liao, K.-F. *et al.* (2025) «Differentiating the solution structures and stability of transthyretin tetramer complexed with tolcapone and tafamidis using SEC-SWAXS and NMR». *J. Appl. Cryst.* 58, 1373. DOI 10.1107/S1600576725004716.
 
-##### P5 · Un transportador ABC visto en movimiento: SAXS resuelto en el tiempo (copia la forma de la diapositiva 22: cambios de conformación)
+##### P5 · Un transportador ABC visto en movimiento: SAXS resuelto en el tiempo
 
 <div class="enun" markdown="1">
 **TM287/288** es un transportador ABC heterodimérico de la bacteria *Thermotoga maritima*. Como todos los exportadores ABC, usa la energía del **ATP** para cambiar de conformación: pasa de **abierto hacia dentro** (IF, *inward-facing*) a un estado **ocluido** (Occ) y luego a **abierto hacia fuera** (OF, *outward-open*).
@@ -592,7 +591,7 @@ Un grupo de investigadores mezcló el transportador con **ATP-Mg²⁺** en un ap
 
 *Paper:* Schröder, C., De Vecchis, D., Gruzinov, A., Schäfer, L. V. *et al.* (2026) «Capturing transient states of heterodimeric ABC transporter TM287/288 by time-resolved small-angle X-ray scattering». *Biophys. J.* 125, 2648. DOI 10.1016/j.bpj.2026.04.016.
 
-##### P6 · CD2AP y una mutación del síndrome nefrótico: SEC-MALS y SAXS que no cuadran (copia la forma de Diciembre 2019, pregunta 2: técnicas que no cuadran)
+##### P6 · CD2AP y una mutación del síndrome nefrótico: SEC-MALS y SAXS que no cuadran
 
 <div class="enun" markdown="1">
 La **CD2AP** es una proteína adaptadora del **diafragma de filtración** del riñón (en los podocitos), con regiones intrínsecamente desordenadas. La mutación **K301M** está asociada al **síndrome nefrótico**. Un grupo de investigadores de Lucknow (India) comparó la proteína normal (WT) y el mutante. El monómero tiene **≈ 73 kDa**.
@@ -622,7 +621,7 @@ Después midieron el SAXS (figura 2: A y A′, perfiles; B y B′, gráficas de 
 
 *Paper:* Qadri, S., Tripathi, P., Faheem, M., Meshram, R. J. *et al.* (2026) «The K301M mutation impairs the structure and oligomerization of CD2AP: consequences for nephrotic syndrome». *Biosci. Rep.* 46, BSR20260426. DOI 10.1042/BSR20260426.
 
-##### P7 · Nucleoproteína del virus Yezo: SEC-SAXS, AlphaFold y modelo ab initio (copia la forma de la diapositiva 21 y de la «curva celeste» de Enero 2025)
+##### P7 · Nucleoproteína del virus Yezo: SEC-SAXS, AlphaFold y modelo ab initio
 
 <div class="enun" markdown="1">
 El **virus Yezo** es un ortonairovirus transmitido por garrapatas, descubierto en Japón en 2021. Su **nucleoproteína (N)** envuelve el ARN del virus. Un grupo de investigadores purificó el **dominio 1 (D1)** de la N (**14,3 kDa**) y lo estudió por **SEC-SAXS**: la figura 1 muestra la intensidad media (azul) y el R<sub>G</sub> (naranja) a lo largo de la elución (b), el perfil de SAXS (c, con s = q), el **Kratky adimensional** (d) y la **P(r)** (e).
