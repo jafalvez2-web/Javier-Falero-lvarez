@@ -1,0 +1,852 @@
+TEMA 20 : RESPUESTA INMUNITARIA III:
+INMUNIDAD FRENTE A LAS INFECCIONES
+2.º CURSO / PRIMER CUATRIMESTRE
+
+JAVIER FALERO ÁLVAREZ
+
+GRADO EN BIOQUÍMICA · INMUNOLOGÍA
+
+
+
+
+Índice
+
+1   La idea del tema...........................................................................................................2
+2   Bacterias extracelulares...............................................................................................4
+3   Bacterias intracelulares...............................................................................................8
+4   Hongos....................................................................................................................... 11
+5   Parásitos....................................................................................................................13
+6   Virus........................................................................................................................... 15
+7   Cierre.......................................................................................................................... 22
+
+
+
+
+1
+1. LA IDEA DEL TEMA: CADA MICROBIO, SU EFECTOR
+
+1.1 Control frente a daño
+
+En sencillo: una infección es una carrera entre el microbio que se multiplica y una
+
+respuesta que intenta frenarlo sin destrozar el tejido. Puede acabar bien, quedarse a
+
+medias o ir a peor.
+
+El desenlace de una infección depende del equilibrio entre el control del microbio y el
+
+daño tisular. La innata contiene primero; la adaptativa aporta especificidad, más
+
+potencia y memoria. El mismo contacto puede terminar sin enfermedad, con
+
+recuperación o con persistencia. Y controlar no siempre significa eliminar: una respuesta
+
+activa puede mantener al microorganismo bajo control sin erradicarlo.
+
+Tres situaciones cambian el desenlace. La persistencia: el control es parcial, el microbio
+
+permanece y aparecen la latencia y las recurrencias. La inmunosupresión: las defensas
+
+bajan y surgen las infecciones oportunistas. Y la inmunopatología: la inflamación y la
+
+citotoxicidad eliminan patógenos, pero si son excesivas lesionan el tejido. Además, la
+
+virulencia de un microbio depende también de su capacidad para resistir o escapar de los
+
+mecanismos efectores: la evasión.
+
+
+
+
+2
+1.2 Cuatro grandes grupos de patógenos
+
+En sencillo: virus, bacterias, hongos y parásitos; saber qué es el agente orienta el
+
+problema, pero lo decisivo es dónde vive.
+
+Los virus son patógenos intracelulares obligados (poliovirus, gripe, sarampión, VIH). Las
+
+bacterias pueden ser extracelulares o intracelulares (tuberculosis, tétanos, tos ferina).
+
+Los hongos incluyen levaduras y hongos filamentosos (candidiasis o algodoncillo, tiña). Los
+
+parásitos incluyen protozoos y helmintos (paludismo, leishmaniasis). La carga de
+
+enfermedad no se reparte por igual: medida en DALY (mortalidad más años vividos con
+
+discapacidad), las diarreas infecciosas (unos 80 millones de DALY) y la tuberculosis (unos
+
+55 millones) encabezan la lista. Las enfermedades infecciosas causan unos 15 millones de
+
+muertes al año; las vacunas y los tratamientos reducen la mortalidad, pero no eliminan la
+
+carga global.
+
+
+1.3 El nicho decide el brazo efector IMP
+
+En sencillo: fuera de la célula mandan los anticuerpos; dentro, depende de si el microbio
+
+está suelto en el citosol o metido en una vesícula.
+
+Hay tres escenarios. Si el microbio es extracelular, los anticuerpos y el complemento
+
+actúan directamente y los neutrófilos y macrófagos eliminan los microbios opsonizados.
+
+Si vive en el citosol, sus péptidos llegan al MHC-I y los T CD8⁺ citotóxicos reconocen y
+
+destruyen la célula infectada. Si persiste dentro de una vesícula (fagosoma), los Th1 y el
+
+IFN-γ activan al macrófago para potenciar la destrucción intracelular.
+
+
+
+
+3
+    Dibujo propio: el lugar donde vive el microbio decide qué efector lo elimina. Fuera de las células, anticuerpos,
+
+     complemento y fagocitos; en el citosol, el CTL; en las vesículas del macrófago, la activación por Th1 e IFN-γ.
+
+
+
+
+2. BACTERIAS EXTRACELULARES
+
+2.1 Cómo producen el daño
+
+En sencillo: dañan de tres formas: por la inflamación que provocan, por las toxinas que
+
+segregan y por los componentes de su pared que disparan las citocinas.
+
+Las bacterias extracelulares se multiplican fuera de las células. La inflamación local ayuda
+
+a controlarlas: neutrófilos y macrófagos acuden, pero sus ROS y enzimas lisosómicas
+
+también lesionan el tejido y aparecen abscesos o neumonía. Las exotoxinas son
+
+proteínas secretadas que alteran funciones celulares, como las toxinas diftérica y
+
+tetánica. Algunas toxinas alteran la propia respuesta inmunitaria, como los
+
+superantígenos, que activan masivamente linfocitos T y producen una inflamación
+
+sistémica: el shock tóxico. Por último, la endotoxina (LPS) de las gramnegativas activa
+
+macrófagos y citocinas inflamatorias; si la respuesta se generaliza aparecen la sepsis y el
+
+shock séptico.
+
+
+
+
+4
+2.2 La defensa innata: complemento y fagocitosis
+
+En sencillo: el complemento marca, inflama y agujerea; el fagocito captura, se activa y
+
+mata dentro del fagolisosoma.
+
+El complemento actúa en tres frentes: el C3b favorece la fagocitosis, el C3a y el C5a
+
+promueven la inflamación y el C5b-9 lisa los microbios susceptibles. La fagocitosis integra
+
+tres pasos. Capturar: receptores fagocíticos, scavenger y de complemento facilitan la
+
+unión y la ingestión. Activar: los TLR señalizan la presencia microbiana e inducen TNF, IL-1,
+
+IL-6 y quimiocinas. Matar: el fagosoma se fusiona con lisosomas y el fagolisosoma se
+
+acidifica y concentra los sistemas microbicidas.
+
+Son tres. Las especies reactivas de oxígeno: la NOX2 (oxidasa del fagocito) produce
+
+superóxido, que pasa a H₂O₂, y la mieloperoxidasa (MPO) genera HOCl, sobre todo en los
+
+neutrófilos. El óxido nítrico: la iNOS (NOS2) convierte la L-arginina en NO, que coopera
+
+con las otras especies reactivas. Y el ambiente fagolisosomal: catepsinas, proteasas,
+
+hidrolasas y un pH bajo degradan los componentes microbianos.
+
+
+
+
+Dibujo propio: bacterias extracelulares. A la izquierda, cómo dañan (absceso, exotoxinas y LPS que lleva a la sepsis);
+
+    a la derecha, la defensa adaptativa: anticuerpos que neutralizan y opsonizan, Th17 que reclutan neutrófilos y
+
+                                             refuerzan el epitelio, y Th1.
+
+
+
+5
+2.3 La defensa adaptativa: los anticuerpos IMP
+
+En sencillo: frente a estas bacterias el arma principal son los anticuerpos; los T CD4
+
+ayudan reforzando la inflamación, la fagocitosis y a los B.
+
+Los anticuerpos son la defensa adaptativa principal frente a las bacterias extracelulares.
+
+Neutralizan las toxinas y bloquean la adhesión; opsonizan, porque los receptores Fc de
+
+los fagocitos reconocen la IgG unida; y activan el complemento, ya que la IgM y
+
+determinadas subclases de IgG activan la vía clásica. La respuesta celular también
+
+participa: los Tfh ayudan a los B a producir anticuerpos; los Th17 reclutan neutrófilos
+
+mediante IL-17 y refuerzan las barreras epiteliales mediante IL-22; y los Th1, con IFN-γ,
+
+potencian la actividad microbicida de los macrófagos.
+
+
+2.4 Cómo escapan IMP
+
+En sencillo: cambian lo que se reconoce, estropean las células que las atacan o resisten lo
+
+que las mata; y una sola bacteria puede hacer varias cosas a la vez.
+
+La evasión ocurre a tres niveles. Evitar el reconocimiento: modificar o enmascarar los
+
+PAMP y variar los antígenos de superficie para escapar de los PRR y de los anticuerpos.
+
+Inactivar las células: toxinas o proteínas bacterianas que bloquean la fagocitosis, la
+
+señalización o la presentación antigénica. Resistir a los efectores: las cápsulas permiten
+
+escapar de los anticuerpos y del complemento; la catalasa y la superóxido dismutasa
+
+(SOD) neutralizan las ROS; y la proteína M de Streptococcus pyogenes dificulta la
+
+opsonización.
+
+
+
+
+6
+2.5 Neisseria gonorrhoeae: varias capas de evasión
+
+En sencillo: el gonococo cambia de pelos, se disfraza de propio, lanza señuelos y corta la
+
+IgA.
+
+Neisseria gonorrhoeae combina cuatro estrategias en paralelo. Cambiar la diana: la
+
+recombinación de los genes de la pilina genera una gran diversidad antigénica en los pili
+
+(vellosidades con unas 10⁶ moléculas de pilina, que sirven para adherirse a las células), y
+
+los anticuerpos dirigidos contra los pili anteriores pierden eficacia. Reducir el
+
+complemento: la sialilación de los oligosacáridos de superficie imita al huésped y
+
+disminuye la activación del complemento y la opsonización, y además la bacteria recluta el
+
+factor H, un regulador negativo de la vía alternativa. Vesículas señuelo (blebs): libera
+
+antígenos de superficie en vesículas que desvían los anticuerpos lejos de la bacteria
+
+intacta. Y cortar los anticuerpos: una IgA proteasa escinde la región bisagra de la IgA1 en
+
+las mucosas.
+
+
+
+
+ Dibujo propio: las cuatro capas de evasión de Neisseria gonorrhoeae: pili variables, sialilación y reclutamiento del
+
+                                   factor H, vesículas señuelo y la IgA1 proteasa.
+
+
+
+
+7
+2.6 Neumococo: la memoria protege contra el serotipo que reconoce
+
+En sencillo: hay más de 90 «disfraces» de neumococo; la memoria contra uno no sirve
+
+para otro, y por eso las vacunas llevan muchos.
+
+Los distintos polisacáridos capsulares definen serotipos inmunológicamente distintos:
+
+hay más de 90 tipos de S. pneumoniae. La inmunidad es tipo-específica: los anticuerpos
+
+contra un serotipo lo eliminan eficazmente, pero no necesariamente reaccionan de forma
+
+cruzada con otro. La variación no significa «empezar de cero»: la memoria frente al primer
+
+serotipo persiste, pero puede no reconocer un serotipo diferente. Por eso las vacunas
+
+frente al neumococo son multivalentes: incorporan polisacáridos de varios serotipos. En
+
+Neisseria y E. coli, la variación de pili o fimbrias puede hacer ineficaces los anticuerpos
+
+que bloqueaban la adhesión.
+
+
+
+3. BACTERIAS INTRACELULARES
+
+3.1 Tres nichos, tres lógicas efectoras IMP
+
+En sencillo: si la bacteria vive dentro, los anticuerpos poco pueden hacer; hace falta activar
+
+al macrófago o matar la célula infectada.
+
+Los anticuerpos pueden actuar durante las fases extracelulares, pero la eliminación del
+
+reservorio intracelular depende de fagocitos activados y linfocitos T. Hay tres nichos.
+
+Vesícula del fagocito: Mycobacterium, Brucella o Salmonella sobreviven en
+
+compartimentos vesiculares, y la defensa exige activar intensamente al macrófago, sobre
+
+todo mediante Th1 e IFN-γ. Escape al citosol: Listeria sale del fagosoma; sus antígenos
+
+acceden al MHC-I y los CTL CD8⁺ eliminan la célula infectada. Célula no fagocítica:
+
+Rickettsia infecta el endotelio y Chlamydia el epitelio; aquí la citotoxicidad frente a la
+
+célula infectada es clave.
+
+
+
+
+8
+3.2 NK, Th1 y CTL refuerzan la defensa
+
+En sencillo: primero la NK da un empujón al macrófago con IFN-γ; después el Th1 lo activa
+
+a fondo; y si el microbio está en el citosol, el CTL mata la célula.
+
+En la contención temprana, macrófagos y DC producen IL-12 y las NK aportan IFN-γ, que
+
+aumenta la capacidad microbicida del macrófago. En la activación específica, el Th1
+
+reconoce el péptido en el MHC-II del macrófago infectado y, con IFN-γ y CD40L–CD40,
+
+refuerza la destrucción de los microbios en las vesículas. Si el microbio está en el citosol, el
+
+CTL reconoce el péptido en el MHC-I e induce la apoptosis de la célula infectada. El nicho
+
+del microorganismo condiciona el mecanismo efector: Th1 o CTL.
+
+
+3.3 Cómo escapan
+
+En sencillo: no se trata solo de esconderse de los anticuerpos, sino de controlar el
+
+compartimento en el que viven o resistir lo que intenta destruirlas.
+
+Las bacterias intracelulares corren el riesgo de ser digeridas o de ser presentadas en el
+
+MHC, y escapan con cuatro mecanismos. Inhiben la formación del fagolisosoma
+
+(Mycobacterium tuberculosis, Legionella pneumophila). Inactivan las especies reactivas
+
+de oxígeno y nitrógeno (Mycobacterium leprae, con su glucolípido fenólico PGL-1).
+
+Rompen la membrana del fagosoma y escapan al citoplasma (Listeria monocytogenes,
+
+con la listeriolisina O). Y se diseminan directamente de célula a célula, evitando la
+
+respuesta humoral (Listeria). El precio de escapar al citosol es que sus antígenos quedan
+
+accesibles al MHC-I y a los CTL.
+
+
+
+
+9
+3.4 Mycobacterium tuberculosis sobrevive dentro del macrófago IMP
+
+En sencillo: el bacilo de la tuberculosis se queda en un fagosoma que nunca llega a ser un
+
+fagolisosoma, aguanta los radicales y hace que el macrófago se muestre menos.
+
+M. tuberculosis usa tres mecanismos. Frena la maduración del fagosoma: dificulta la
+
+acidificación y la fusión con los lisosomas y limita su exposición a las enzimas. Resiste las
+
+ROS y el NO: la SodA (superóxido dismutasa) y la KatG (catalasa-peroxidasa) neutralizan el
+
+estrés oxidativo. Reduce la presentación por MHC-II: la estimulación prolongada de TLR2
+
+atenúa la respuesta del macrófago al IFN-γ y reduce el reconocimiento por los T CD4⁺. La
+
+evasión favorece la supervivencia intracelular, la persistencia y la infección latente.
+
+
+
+
+Dibujo propio: bacterias intracelulares dentro del macrófago. M. tuberculosis en un fagosoma que no se fusiona con
+
+ los lisosomas y neutraliza las ROS; Listeria rompe el fagosoma, se mueve con una cola de actina y pasa a la célula
+
+                       vecina. Fuera, el Th1 activa al macrófago y el CTL reconoce el MHC-I.
+
+
+
+
+10
+4. HONGOS
+
+4.1 Nicho y susceptibilidad del huésped
+
+En sencillo: los hongos son un problema sobre todo cuando las defensas fallan, y el tipo
+
+de fallo predice qué hongo aparece.
+
+Algunos hongos patógenos son Aspergillus (infecciones respiratorias y neumonía),
+
+Blastomyces dermatitidis (lesiones de la piel y neumonía), Candida (vaginitis, cistitis),
+
+Cryptococcus neoformans (meningitis, neumonía), Histoplasma capsulatum (lesiones
+
+pulmonares), los Mucorales (mucormicosis del cerebro, los senos paranasales y el pulmón),
+
+Paracoccidioides brasiliensis (úlceras de la mucosa nasal y la boca), Pneumocystis jirovecii
+
+(neumonía) y los dermatofitos (piel, uñas y pelo).
+
+Hay tres escenarios. En la barrera epitelial, Candida y los dermatofitos colonizan
+
+superficies y la protección depende de la barrera, los neutrófilos y las respuestas Th17. En
+
+el tejido o la sangre, en la enfermedad invasiva, los neutrófilos, macrófagos y
+
+complemento limitan el crecimiento y la diseminación (Aspergillus). En el nicho
+
+intrafagocítico, Histoplasma sobrevive en los macrófagos y requiere una inmunidad
+
+celular semejante a la usada frente a las bacterias intracelulares. Los hongos causan
+
+mucha morbilidad en los inmunodeprimidos (VIH/sida, quimioterapia, corticoides), y el
+
+defecto orienta: neutropenia → mohos; defecto Th17 → candidiasis mucocutánea
+
+crónica; defecto T → Cryptococcus, Histoplasma y Pneumocystis.
+
+
+
+
+11
+4.2 Fagocitos, Th17 y Th1 IMP
+
+En sencillo: se reconocen por sus azúcares; en las mucosas protege el Th17 y dentro del
+
+macrófago, el Th1.
+
+El reconocimiento lo hacen las lectinas tipo C: Dectin-1 reconoce los β-glucanos y
+
+Dectin-2, los α-mananos, y los TLR cooperan con ellas. La eliminación la hacen los
+
+neutrófilos y macrófagos (fagocitosis, ROS y enzimas) y el complemento (opsonización e
+
+inflamación); los anticuerpos tienen un papel protector variable. En las mucosas (Candida),
+
+la IL-1β, IL-6 e IL-23 inducen Th17, que con la IL-17 reclutan neutrófilos y con la IL-22
+
+refuerzan el epitelio, en cooperación con las ILC3. En el nicho intrafagocítico, la IL-12
+
+induce Th1, cuyo IFN-γ activa a los macrófagos frente a hongos como Histoplasma. Para
+
+evadirse, según el hongo, enmascaran los β-glucanos o modulan las citocinas (↓ TNF e
+
+IL-12, ↑ IL-10).
+
+
+
+
+Dibujo propio: la defensa frente a hongos. En la mucosa, Candida es reconocida por Dectin-1 y Dectin-2 de la DC, que
+
+induce Th17 (IL-17 y neutrófilos, IL-22 y epitelio); dentro del macrófago, Histoplasma requiere la activación por Th1 e
+
+                                                        IFN-γ.
+
+
+
+
+12
+5. PARÁSITOS
+
+5.1 Protozoos, helmintos y ectoparásitos
+
+En sencillo: son muy distintos en tamaño y en ciclo vital, y por eso cada uno exige
+
+defensas distintas; muchos acaban siendo crónicos.
+
+Los protozoos son unicelulares: Entamoeba histolytica (enfermedad entérica), Leishmania
+
+donovani (leishmaniasis visceral) y L. major (cutánea), Plasmodium falciparum (malaria o
+
+paludismo), Toxoplasma gondii (toxoplasmosis), Trypanosoma brucei (enfermedad del
+
+sueño, transmitida por la mosca tsetsé) y T. cruzi (enfermedad de Chagas). Los helmintos
+
+son gusanos: Ascaris (ascariasis), cestodos (tenia o solitaria), Echinococcus (equinococosis),
+
+Onchocerca (ceguera de los ríos), Schistosoma (esquistosomiasis), Trichinella (triquinosis) y
+
+Wuchereria (elefantiasis o filariasis). Los ectoparásitos incluyen garrapatas (que
+
+transmiten la enfermedad de Lyme), el ácaro de la sarna, Demodex y las chinches. Cerca
+
+del 30 % de la población tiene infestaciones parasitarias. Sus ciclos vitales complejos y su
+
+capacidad para resistir o evadir la respuesta explican que muchas parasitosis sean
+
+persistentes.
+
+
+5.2 La defensa innata
+
+En sencillo: a los protozoos se los comen los fagocitos; a los gusanos, demasiado grandes,
+
+se les ataca desde fuera con una respuesta de tipo 2.
+
+Frente a los protozoos, macrófagos y neutrófilos fagocitan las formas accesibles y las
+
+destruyen en el fagolisosoma, y las NK/ILC1 producen IFN-γ, que refuerza la destrucción
+
+intracelular. Frente a los helmintos hay una respuesta innata de tipo 2: el epitelio libera
+
+IL-25, que activa las ILC2; la IL-5 favorece los eosinófilos y la IL-13 aumenta el moco y la
+
+expulsión. Los eosinófilos dañan al helminto con sus gránulos. El complemento participa
+
+(C3b opsoniza, C5a inflama), aunque muchos parásitos lo evaden.
+
+
+
+
+13
+5.3 La defensa adaptativa IMP
+
+En sencillo: contra el protozoo dentro del macrófago, Th1; contra sus formas libres,
+
+anticuerpos; contra el gusano, Th2 e IgE.
+
+Frente a los protozoos, la localización orienta la respuesta. Si viven en macrófagos, el IFN-γ
+
+y el CD40L del Th1 aumentan la capacidad microbicida del macrófago (control de
+
+Leishmania). Sobre las formas extracelulares, los anticuerpos bloquean la adhesión o la
+
+entrada y facilitan su eliminación. Los CD8 contribuyen frente a ciertos estadios
+
+intracelulares, según el parásito y el tejido.
+
+Frente a los helmintos, la respuesta de tipo 2 coordinada por los Th2 actúa desde el
+
+exterior. La IL-4 favorece el cambio a IgE; la IL-5 activa a los eosinófilos; y la IL-13 aumenta
+
+el moco y favorece la expulsión. La IgE se fija a FcεRI del mastocito, y cuando el antígeno
+
+entrecruza las IgE unidas se liberan los mediadores. La respuesta de tipo 2 persigue tres
+
+objetivos: dañar al helminto, favorecer su expulsión y reparar el tejido.
+
+
+
+
+  Dibujo propio: la respuesta de tipo 2 frente a un helminto intestinal. Las ILC2 y los Th2 producen IL-4, IL-5 e IL-13:
+
+más moco y células caliciformes para expulsarlo, eosinófilos que lo dañan con sus gránulos y cambio a IgE, que arma
+
+                                                    a los mastocitos.
+
+
+
+
+14
+5.4 Cómo escapan los parásitos
+
+En sencillo: cambian sus antígenos, resisten lo que los mata, apagan al huésped y se
+
+quitan de encima los anticuerpos.
+
+Las estrategias se agrupan en cuatro. Cambiar antígenos: los tripanosomas africanos y
+
+Plasmodium falciparum alteran la expresión antigénica, y el anticuerpo generado contra
+
+una fase o variante deja de reconocer la siguiente, lo que también dificulta la vacunación.
+
+Resistir a los efectores: bloquear la fusión del fagosoma con el lisosoma (Toxoplasma
+
+gondii), escapar del fagosoma al citoplasma (Trypanosoma cruzi), bloquear el estallido
+
+respiratorio (Leishmania major) y adquirir resistencia al complemento (Schistosoma, L.
+
+major). Inhibir al huésped: favorecer un ambiente inmunorregulador con IL-10, TGF-β y
+
+Treg, causar anergia de los T (Plasmodium), resistir a los CTL (Leishmania) o dejar APC
+
+deficientes (filarias). Y desprender antígenos: Entamoeba suelta sus antígenos de
+
+superficie tras la unión de los anticuerpos.
+
+
+
+6. VIRUS
+
+6.1 Parásitos intracelulares obligados
+
+En sencillo: el virus no puede vivir sin la célula; al usarla la daña, y algunos se quedan
+
+dormidos dentro para siempre.
+
+Ser intracelular tiene tres consecuencias. Dependencia del huésped: los virus no se
+
+replican de forma autónoma y usan la maquinaria celular de síntesis de ácidos nucleicos y
+
+proteínas. Daño celular: la replicación interfiere con la función celular, causa muerte lítica
+
+o desencadena una inflamación que lesiona el tejido. Persistencia o latencia: algunos
+
+virus establecen infecciones persistentes o latentes; el VIH integra su genoma en el ADN de
+
+la célula y puede permanecer latente sin producir nuevas partículas.
+
+
+
+
+15
+6.2 La defensa antiviral IMP
+
+En sencillo: el interferón blinda a las vecinas, los anticuerpos impiden que el virus entre en
+
+células nuevas y la NK y el CTL matan las que ya están infectadas.
+
+En la innata, la detección del ARN o ADN vírico por los PRR induce interferones tipo I, que
+
+activan genes que dificultan la replicación en la célula infectada y en sus vecinas (estado
+
+antiviral). Las NK integran señales activadoras e inhibitorias: menos MHC-I y más señales
+
+de estrés favorecen su citotoxicidad.
+
+En la adaptativa, anticuerpos y CTL actúan en fases distintas. En las mucosas, la IgA
+
+secretora limita la adhesión y neutraliza el virus; en la sangre y los tejidos, la IgG neutraliza
+
+los viriones, favorece su eliminación por fagocitosis y complemento y contribuye a eliminar
+
+las células infectadas por ADCC (NK). El CTL reconoce el péptido vírico en el MHC-I y libera
+
+perforina y granzimas. En resumen: los anticuerpos impiden que el virus infecte nuevas
+
+células y los CD8⁺ eliminan las que ya están infectadas.
+
+
+
+
+Dibujo propio: la defensa antiviral. La IgA secretora neutraliza el virus en la mucosa; la célula infectada libera IFN-α/β
+
+ y deja a sus vecinas en estado antiviral; la NK (directamente o por ADCC) y el CTL eliminan las células ya infectadas.
+
+
+
+
+16
+6.3 Cómo escapan los virus
+
+En sencillo: cada virus combina sus trucos: cambiar de cara, apagar el interferón, esconder
+
+la célula infectada o frenar a los efectores.
+
+Los principales mecanismos con sus ejemplos son: la variación antigénica o deriva (gripe,
+
+rinovirus, VIH); la inhibición del procesamiento y la presentación antigénica (VHS), el
+
+bloqueo de TAP y la eliminación del MHC-I en el RE (CMV); los MHC «señuelo» que
+
+inhiben a las NK (CMV); los homólogos de receptores de citocinas que actúan como
+
+antagonistas (virus vaccinia y poxvirus frente a IL-1, IL-18, IFN-γ y TNF; CMV frente a
+
+quimiocinas); las citocinas inmunosupresoras (IL-10 del virus de Epstein-Barr); la
+
+infección y el deterioro de las células inmunitarias con agotamiento de los CTL (VIH); la
+
+inhibición del complemento (VIH; reclutamiento del factor H por VIH y vaccinia;
+
+incorporación de CD59 en la cubierta del CMV); y la inhibición de la inmunidad innata,
+
+interfiriendo con los adaptadores de los TLR (vaccinia) o con la señal del receptor de IFN
+
+(VHC, VHS, polio). No hay una regla «ARN frente a ADN»: la estrategia depende de cada
+
+virus y de la fase de la infección.
+
+
+
+
+17
+6.4 La gripe A: deriva y cambio antigénico IMP
+
+En sencillo: la gripe cambia un poco cada año (deriva) y, de vez en cuando, cambia
+
+muchísimo de golpe al mezclar sus genes con los de un virus animal (cambio).
+
+El virus de la gripe tiene un genoma de 8 segmentos de ARN, y sus antígenos principales
+
+son la hemaglutinina (HA) y la neuraminidasa (NA). La deriva (drift) son mutaciones
+
+puntuales acumuladas en HA y NA que reducen progresivamente el reconocimiento por
+
+los anticuerpos previos. El cambio (shift) es el reasortamiento de segmentos entre virus
+
+de gripe A distintos que infectan la misma célula: la descendencia puede tener una
+
+combinación antigénica muy diferente. Cuanto mayor es el cambio, menor es la eficacia de
+
+la inmunidad humoral preexistente. La gripe A es especial no porque mute más, sino
+
+porque combina la deriva con el reasortamiento entre virus de distintos hospedadores
+
+(aves, cerdos); las gripes B y C sufren principalmente deriva.
+
+
+
+
+  Dibujo propio: deriva y cambio antigénico de la gripe. En la deriva, las mutaciones puntuales en la HA hacen que
+
+cada año se unan menos anticuerpos; en el cambio, un virus humano y uno aviar o porcino reasortan sus segmentos
+
+                                     en la misma célula y sale un virus nuevo.
+
+
+
+
+18
+6.5 El SARS-CoV-2
+
+En sencillo: gana tiempo apagando el interferón al principio y, con sus variantes, esquiva
+
+en parte a los anticuerpos.
+
+Frente a la innata, el mecanismo mejor establecido es frenar el eje detección del ARN →
+
+interferón tipo I → estado antiviral en tres puntos: camuflar el ARN para reducir su
+
+reconocimiento por RIG-I/MDA5; frenar la producción o la traducción del IFN-α/β con
+
+múltiples proteínas víricas; y responder menos, interfiriendo con la señal del IFN en las
+
+células infectadas y vecinas. El virus gana así una ventana inicial de replicación. Frente a los
+
+anticuerpos, las variantes (VOC de 2020–2021) cambian proteínas de superficie y alteran
+
+epítopos. El escape es parcial y cuantitativo: si baja la unión de los anticuerpos, la
+
+neutralización es menos eficiente, y la variante que conserva buena transmisión y evade
+
+parte de la inmunidad previa se selecciona en la población.
+
+
+6.6 Los virus ADN atacan la vía del MHC-I IMP
+
+En sencillo: los virus ADN grandes traen genes «antiinmunes»; los más famosos impiden
+
+que la célula infectada enseñe sus péptidos al CTL.
+
+Los virus ADN de genoma grande (poxvirus, adenovirus, herpesvirus) codifican proteínas
+
+que interfieren con la inmunidad con cuatro estrategias: bloquear el MHC-I (menos
+
+reconocimiento por los CD8⁺), inhibir a las NK, modular las citocinas con homólogos o
+
+receptores señuelo (poxvirus) y establecer latencia con expresión génica restringida y
+
+posible reactivación.
+
+
+
+
+19
+Las inmunoevasinas atacan puntos sucesivos de la presentación por MHC-I. No entra el
+
+péptido: ICP47 (VHS-1) y US6 (CMV humano) bloquean TAP, y sin péptido el MHC-I se
+
+estabiliza peor. El MHC-I no madura o no sale: E3-19K (adenovirus) retiene el MHC-I en el
+
+RE y compite con la tapasina, y US3 altera su maduración. El MHC-I se elimina: US2 y
+
+US11 (CMV) lo redirigen a la retrotranslocación (ERAD) y a la degradación en el
+
+proteasoma. Algunos virus, como el EBV y el CMV, interfieren además con la actividad del
+
+proteasoma.
+
+
+
+
+Dibujo propio: las inmunoevasinas de los virus ADN sobre la vía del MHC-I: bloqueo de TAP (ICP47, US6), retención en
+
+ el RE (E3-19K) y degradación (US2/US11). Llegan pocas moléculas a la superficie y el CTL no ve la célula infectada.
+
+
+
+
+20
+6.7 La paradoja de las NK y el doble escape del HCMV IMP
+
+En sencillo: si el virus quita el MHC-I se libra del CTL, pero la NK lo detecta por la falta de
+
+MHC-I; los mejores virus fabrican además un MHC-I falso para calmar a la NK.
+
+Bajar el MHC-I reduce el reconocimiento por el CTL, pero la célula pierde la señal inhibitoria
+
+de las NK y puede ser destruida por «missing-self». Escapar bien exige neutralizar los dos
+
+sistemas. El citomegalovirus humano (HCMV) lo resuelve: fabrica UL18, una molécula
+
+que imita al MHC-I y se une a los receptores inhibidores de las NK; y su péptido líder UL40
+
+estabiliza HLA-E en la superficie, que envía una señal inhibitoria a través de CD94/NKG2A.
+
+Así reduce las señales útiles para el CTL y conserva un freno para la NK. El HCMV además
+
+elimina ligandos activadores de las NK, produce una IL-10 vírica (cmvIL-10, UL111A) que
+
+reduce la activación de las APC y la IL-12, reduce la inflamación y el IFN y retrasa la muerte
+
+de la célula infectada. Esta redundancia dificulta que una sola rama inmune elimine la
+
+infección.
+
+
+
+
+  Dibujo propio: la paradoja de las NK. Una célula sana con MHC-I frena a la NK; si el virus quita el MHC-I, la NK la
+
+             mata («missing-self»); el HCMV usa UL18 y HLA-E con UL40 para mantener frenada a la NK.
+
+
+
+
+21
+7. CIERRE: CADA MICROBIO ENCONTRÓ SU EFECTOR
+
+En sencillo: el tema en tres frases.
+
+Fuera de la célula actúan los anticuerpos, el complemento y los fagocitos, y frente a los
+
+helmintos, los Th2 y los eosinófilos. Dentro de la célula, el Th1 activa a los macrófagos, y
+
+el IFN-I, las NK y los CTL defienden frente a los virus. Frente a los hongos, el Th17 protege
+
+las mucosas. Y la evasión (variación antigénica, bloqueo del IFN y del MHC-I) permite a
+
+muchos microbios persistir, mientras la inflamación debe saber cuándo parar para no
+
+dañar al huésped.
+
+
+
+
+22
+

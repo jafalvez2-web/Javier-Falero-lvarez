@@ -1,0 +1,164 @@
+# Fuente de "INMUNO T20 (preguntas de examen).pdf"
+T: TEMA 20 : PREGUNTAS DE EXAMEN RESUELTAS
+N: Fuentes: PREGUNTAS POR TEMAS 1 y 2 (PT1, PT2) y exámenes E19 y F21. Ninguna pregunta de desarrollo de las recopilaciones corresponde a este tema, y en las notas de PT2 se indica que suele preguntarse en el tipo test. Por eso aquí van las preguntas de desarrollo más probables, con respuestas de unas 300-350 palabras sacadas de los apuntes del Tema 20. El tercer test (3 de diciembre) tiene 30 preguntas tipo test (5 puntos), emparejamiento (2 puntos) y 3 preguntas de desarrollo por profesor, de las que se eligen 2 (1,5 puntos cada una).
+
+H1: 1. PREGUNTAS DE DESARROLLO PROBABLES
+H2: 1.1 Respuesta inmunitaria frente a bacterias extracelulares y sus mecanismos de evasión
+N: En los apuntes: Tema 20, apartados 1.3 y 2.1 a 2.6.
+P: Las **bacterias extracelulares** se multiplican fuera de las células y dañan de tres formas: por la **inflamación local** (los neutrófilos y macrófagos liberan ROS y enzimas que producen abscesos o neumonía), por las **exotoxinas** (diftérica, tetánica; los **superantígenos** causan el shock tóxico) y por la **endotoxina (LPS)**, que activa macrófagos y citocinas y, si se generaliza, produce **sepsis** y **shock séptico**.
+P: La **defensa innata** se basa en el complemento y la fagocitosis. El **C3b** opsoniza, el **C3a y el C5a** inflaman y el **C5b-9** lisa las bacterias susceptibles. El fagocito **captura** con receptores fagocíticos, scavenger y de complemento, se **activa** por sus TLR (TNF, IL-1, IL-6, quimiocinas) y **mata** en el fagolisosoma: la **NOX2** genera superóxido y H₂O₂, la **MPO** produce HOCl, la **iNOS** fabrica NO a partir de L-arginina, y las catepsinas y el pH ácido degradan la bacteria.
+P: La **defensa adaptativa** principal son los **anticuerpos**, que **neutralizan** las toxinas y la adhesión, **opsonizan** (receptores Fc) y **activan el complemento** (IgM e IgG). Los **Tfh** ayudan a los B; los **Th17** reclutan neutrófilos con **IL-17** y refuerzan el epitelio con **IL-22**; y los **Th1**, con IFN-γ, potencian a los macrófagos.
+P: Las bacterias **escapan** evitando el reconocimiento (variación de antígenos y ocultación de PAMP), inactivando las células inmunes o resistiendo a los efectores: las **cápsulas** frenan los anticuerpos y el complemento, la **catalasa y la SOD** neutralizan las ROS y la **proteína M** de S. pyogenes dificulta la opsonización. Neisseria gonorrhoeae combina cuatro capas: **pili variables** por recombinación de la pilina, **sialilación** y reclutamiento del **factor H** para activar menos el complemento, **vesículas señuelo** que desvían los anticuerpos y una **IgA1 proteasa** que corta la bisagra de la IgA. En el **neumococo**, los más de **90 serotipos capsulares** dan una inmunidad tipo-específica: la memoria contra uno no protege frente a otro, y por eso las vacunas son **multivalentes**.
+N: Esquema para dibujar en el examen (para copiarlo a mano junto a la respuesta):
+IMG: inmunologia/herramientas/fuentes/fig_T20/02_extracelulares.png | | 15
+IMG: inmunologia/herramientas/fuentes/fig_T20/03_neisseria.png | | 13
+
+H2: 1.2 Respuesta inmunitaria frente a bacterias intracelulares: Mycobacterium tuberculosis
+N: En los apuntes: Tema 20, apartados 1.3 y 3.1 a 3.4.
+P: Las **bacterias intracelulares** viven dentro de las células, donde los anticuerpos solo actúan durante sus fases extracelulares. Su eliminación depende de los **fagocitos activados** y de los **linfocitos T**, y el mecanismo depende del nicho. En la **vesícula del fagocito** viven Mycobacterium, Brucella y Salmonella, y la defensa exige activar intensamente al macrófago con **Th1 e IFN-γ**. Listeria **escapa al citosol**: sus antígenos llegan al **MHC-I** y los **CTL** eliminan la célula. Rickettsia (endotelio) y Chlamydia (epitelio) infectan **células no fagocíticas**, donde la citotoxicidad es clave.
+P: La respuesta se escalona. Primero, macrófagos y DC producen **IL-12** y las **NK** aportan **IFN-γ**, que aumenta la capacidad microbicida del macrófago. Después, el **Th1** reconoce el péptido en el **MHC-II** del macrófago infectado y, con **IFN-γ y CD40L–CD40**, lo activa a fondo: más ROS, más NO y más enzimas en el fagolisosoma. Si el microbio está en el citosol, el **CTL** induce la apoptosis de la célula.
+P: Estas bacterias escapan **controlando su compartimento**: inhiben la formación del fagolisosoma (M. tuberculosis, Legionella), inactivan las especies reactivas (M. leprae, con el glucolípido PGL-1), rompen la membrana del fagosoma (Listeria, con la **listeriolisina O**) y se diseminan de **célula a célula**, evitando los anticuerpos.
+P: M. tuberculosis es el ejemplo clásico de supervivencia en el macrófago, con tres mecanismos. **Frena la maduración del fagosoma**: dificulta su acidificación y su fusión con los lisosomas y se libra de las enzimas. **Resiste las ROS y el NO** gracias a la **SodA** (superóxido dismutasa) y la **KatG** (catalasa-peroxidasa). Y **reduce la presentación por MHC-II**: la estimulación prolongada de **TLR2** atenúa la respuesta del macrófago al IFN-γ y su reconocimiento por los T CD4⁺. El resultado es la supervivencia intracelular, la persistencia y la **infección latente**. Como el control depende del eje IL-12–IFN-γ–Th1, los defectos de este eje o de los CD4 (como en el sida) favorecen la tuberculosis.
+N: Esquema para dibujar en el examen (para copiarlo a mano junto a la respuesta):
+IMG: inmunologia/herramientas/fuentes/fig_T20/04_intracelulares.png | | 16
+
+H2: 1.3 Respuesta antiviral y mecanismos de evasión de los virus
+N: En los apuntes: Tema 20, apartados 6.1 a 6.7.
+P: Los virus son **parásitos intracelulares obligados**: dependen de la maquinaria celular, dañan la célula al replicarse y algunos establecen **latencia**, como el VIH, que integra su genoma. En la **innata**, la detección del ARN o ADN vírico induce **interferones tipo I**, que ponen en **estado antiviral** a la célula infectada y a sus vecinas, y las **NK** matan las células con **menos MHC-I y más señales de estrés**. En la **adaptativa**, la **IgA secretora** neutraliza el virus en las mucosas y la **IgG** lo neutraliza en la sangre, activa el complemento y permite la **ADCC**; el **CTL** reconoce el péptido vírico en el **MHC-I** y mata con perforina y granzimas. Los anticuerpos impiden que el virus infecte células nuevas y los CD8 eliminan las ya infectadas.
+P: Los virus escapan en varias capas. **Cambian sus antígenos**: la gripe A, con **8 segmentos**, sufre **deriva** (mutaciones puntuales en la HA y la NA) y **cambio** (reasortamiento con virus de otros hospedadores), y las variantes del SARS-CoV-2 escapan parcialmente de los anticuerpos. **Apagan el interferón**: el SARS-CoV-2 camufla su ARN frente a RIG-I/MDA5, reduce la producción de IFN y la respuesta a él. **Frenan los efectores**: homólogos de receptores de citocinas (poxvirus), **IL-10 vírica** (EBV), inhibición del complemento (factor H, CD59) y agotamiento de los CTL (VIH).
+P: Los virus ADN grandes **ocultan la célula infectada** bloqueando la vía del MHC-I: **ICP47** (VHS) y **US6** (CMV) bloquean **TAP**; **E3-19K** (adenovirus) retiene el MHC-I en el RE y compite con la tapasina; y **US2/US11** (CMV) lo envían a la **degradación** por ERAD. Pero bajar el MHC-I crea una **paradoja**: la NK detecta la falta de MHC-I (**«missing-self»**) y mata la célula. El **HCMV** resuelve este doble problema: fabrica **UL18**, que imita al MHC-I y se une a receptores inhibidores de las NK, y su péptido **UL40** estabiliza **HLA-E**, que frena a la NK a través de **CD94/NKG2A**. Escapar bien exige neutralizar a la vez al CTL y a la NK.
+N: Esquema para dibujar en el examen (para copiarlo a mano junto a la respuesta):
+IMG: inmunologia/herramientas/fuentes/fig_T20/08_mhc_evasion.png | | 15
+IMG: inmunologia/herramientas/fuentes/fig_T20/09_nk_paradoja.png | | 14
+
+H2: 1.4 Respuesta inmunitaria frente a hongos y helmintos
+N: En los apuntes: Tema 20, apartados 4.1, 4.2, 5.2 y 5.3.
+P: Los **hongos** causan sobre todo enfermedad en los inmunodeprimidos, y el tipo de defecto predice el hongo: la **neutropenia** favorece los mohos, el **defecto Th17** la candidiasis mucocutánea crónica y el **defecto de los T** Cryptococcus, Histoplasma y Pneumocystis. Se reconocen por las **lectinas tipo C**: **Dectin-1** une los **β-glucanos** y **Dectin-2** los **α-mananos**, en cooperación con los TLR. Neutrófilos y macrófagos los fagocitan y los matan con ROS y enzimas, y el complemento los opsoniza. En las **mucosas**, como frente a Candida, la **IL-1β, IL-6 e IL-23** inducen **Th17**: la **IL-17** recluta neutrófilos y la **IL-22** refuerza el epitelio, con la ayuda de las ILC3. En el **nicho intrafagocítico**, como Histoplasma, la **IL-12** induce **Th1**, cuyo IFN-γ activa al macrófago. Los hongos se evaden ocultando sus β-glucanos o reduciendo el TNF y la IL-12 y aumentando la IL-10.
+P: Los **helmintos** son demasiado grandes para fagocitarlos y se atacan desde fuera con una **respuesta de tipo 2**. En la fase **innata**, el epitelio libera **IL-25**, que activa las **ILC2**; en la **adaptativa**, los **Th2** producen las mismas citocinas, con más fuerza. La **IL-4** induce en el linfocito B el cambio de clase a **IgE**, que se fija al **FcεRI** de los mastocitos: cuando el antígeno del gusano entrecruza las IgE, el mastocito libera sus mediadores. La **IL-5** activa a los **eosinófilos**, que dañan al helminto con las proteínas de sus gránulos. La **IL-13** aumenta el **moco** y las células caliciformes y favorece la **expulsión**.
+P: La respuesta de tipo 2 persigue así tres objetivos: **dañar** al helminto, **expulsarlo** y **reparar** el tejido. Aun así, muchas parasitosis son crónicas por sus ciclos complejos y su evasión: variación antigénica, ambientes con IL-10, TGF-β y Treg, anergia de los T o desprendimiento de antígenos.
+N: Esquema para dibujar en el examen (para copiarlo a mano junto a la respuesta):
+IMG: inmunologia/herramientas/fuentes/fig_T20/05_hongos.png | | 15
+IMG: inmunologia/herramientas/fuentes/fig_T20/06_helmintos.png | | 15
+
+H1: 2. PREGUNTAS DE EMPAREJAMIENTO (FORMATO DEL TERCER TEST)
+N: Ejercicios con el nivel de un examen de 2 puntos: descripciones indirectas en vez de nombres, opciones que sobran y opciones que se repiten. Las soluciones están al final del documento.
+H2: 2.1 Microorganismo y nicho
+N: Cada opción puede usarse una vez, varias veces o ninguna.
+OPC: **Opciones:** **a)** Extracelular · **b)** Vesícula del fagocito · **c)** Citosol tras escapar del fagosoma · **d)** Célula no fagocítica (endotelio o epitelio) · **e)** Superficie mucosa.
+TABH: Enunciado | Opción (escribe la letra)
+TAB: **1.** Bacilo de la tuberculosis |
+TAB: **2.** Bacteria que usa la listeriolisina O |
+TAB: **3.** Rickettsia |
+TAB: **4.** Neumococo con su cápsula |
+TAB: **5.** Brucella y Salmonella |
+TAB: **6.** Chlamydia |
+TAB: **7.** Candida colonizando la boca |
+TAB: **8.** Histoplasma |
+TAB: **9.** Gonococo |
+TAB: **10.** Bacteria productora de la toxina tetánica |
+H2: 2.2 Evasión y patógeno
+N: 10 elementos y 12 opciones: sobran 2. Cada opción se usa una sola vez.
+TABH: Columna A | Columna B
+TAB: **1.** Recombina los genes de la pilina y corta la IgA1 | **a)** Tripanosoma africano
+TAB: **2.** Proteína M que dificulta la opsonización | **b)** Mycobacterium leprae
+TAB: **3.** SodA, KatG y fagosoma que no madura | **c)** Neisseria gonorrhoeae
+TAB: **4.** Glucolípido PGL-1 que protege frente a ROS | **d)** Virus de Epstein-Barr
+TAB: **5.** Rompe el fagosoma y pasa de célula a célula | **e)** Virus de la gripe A
+TAB: **6.** Cambia su glucoproteína de superficie en cada oleada | **f)** Citomegalovirus humano
+TAB: **7.** Desprende sus antígenos tras unirse los anticuerpos | **g)** Entamoeba histolytica
+TAB: **8.** IL-10 vírica | **h)** Streptococcus pyogenes
+TAB: **9.** Reasortamiento de 8 segmentos | **i)** Listeria monocytogenes
+TAB: **10.** UL18 y UL40 | **j)** Mycobacterium tuberculosis
+TAB:  | **k)** Virus de la hepatitis A
+TAB:  | **l)** Escherichia coli comensal
+H2: 2.3 Inmunoevasina y paso que bloquea
+N: Cada opción puede usarse una vez, varias veces o ninguna.
+OPC: **Opciones:** **a)** Entrada del péptido al RE por TAP · **b)** Carga o salida del MHC-I del RE · **c)** Degradación del MHC-I por ERAD · **d)** Freno de las NK · **e)** Señal del interferón.
+TABH: Enunciado | Opción (escribe la letra)
+TAB: **1.** ICP47 del virus del herpes simple |
+TAB: **2.** US6 del citomegalovirus |
+TAB: **3.** E3-19K del adenovirus |
+TAB: **4.** US2 y US11 |
+TAB: **5.** UL18 |
+TAB: **6.** HLA-E estabilizado por el péptido de UL40 |
+TAB: **7.** Proteínas del SARS-CoV-2 que reducen la respuesta al IFN |
+TAB: **8.** US3 |
+H2: 2.4 ¿Qué pasaría si…?
+N: 10 elementos y 12 opciones: sobran 2. Cada opción se usa una sola vez.
+TABH: Columna A | Columna B
+TAB: **1.** Un paciente con neutropenia grave | **a)** Sepsis y shock séptico
+TAB: **2.** Un defecto genético de la vía Th17 | **b)** Los anticuerpos previos no lo reconocen
+TAB: **3.** Un paciente con sida y pocos CD4 | **c)** Infecciones por mohos como Aspergillus
+TAB: **4.** Se bloquea la IL-5 en una helmintiasis | **d)** Fagocita pero mata mal: sin superóxido
+TAB: **5.** Se bloquea la IL-13 | **e)** Mejora la presentación por MHC-II
+TAB: **6.** Un virus elimina todo el MHC-I y nada más | **f)** Menos moco y peor expulsión del helminto
+TAB: **7.** Una bacteria pierde su cápsula | **g)** Menos eosinófilos dañando al gusano
+TAB: **8.** Falta la NOX2 del fagocito | **h)** La NK la mata por «missing-self»
+TAB: **9.** Aparece un neumococo de otro serotipo | **i)** Cryptococcus, Histoplasma y Pneumocystis
+TAB: **10.** El LPS activa macrófagos en todo el organismo | **j)** Aumentan las células plasmáticas de IgE
+TAB:  | **k)** Candidiasis mucocutánea crónica
+TAB:  | **l)** Se opsoniza y se fagocita mucho mejor
+H2: 2.5 Citocina y efecto
+N: Cada opción puede usarse una vez, varias veces o ninguna.
+OPC: **Opciones:** **a)** IL-17 · **b)** IL-22 · **c)** IFN-γ · **d)** IL-12 · **e)** IL-4 · **f)** IL-5 · **g)** IL-13 · **h)** IL-25.
+TABH: Enunciado | Opción (escribe la letra)
+TAB: **1.** Recluta neutrófilos frente a Candida |
+TAB: **2.** Refuerza el epitelio |
+TAB: **3.** La produce el epitelio y activa las ILC2 |
+TAB: **4.** Induce el cambio de clase a IgE |
+TAB: **5.** Activa a los eosinófilos |
+TAB: **6.** Aumenta el moco y la expulsión |
+TAB: **7.** La producen macrófagos y DC para inducir Th1 y activar NK |
+TAB: **8.** Activa al macrófago frente a micobacterias |
+TAB: **9.** Su respuesta se atenúa por la estimulación prolongada de TLR2 |
+TAB: **10.** La reducen algunos hongos para evadirse |
+
+H1: 3. PREGUNTAS TIPO TEST DE PRÁCTICA
+N: Preguntas de práctica basadas en los apuntes del Tema 20, del estilo "¿qué pasaría si…?". Respuesta y explicación debajo de cada una.
+P: **1. ¿Qué efector es el principal frente a un microorganismo que vive en el citosol?** a) Anticuerpos. b) Complemento. c) CTL CD8⁺. d) Eosinófilos. e) IgE.
+B: **Respuesta: c.** Sus péptidos llegan al MHC-I (apuntes 1.3).
+P: **2. ¿Qué es un DALY?** a) Una dosis de vacuna. b) Mortalidad más años vividos con discapacidad. c) Un tipo de anticuerpo. d) Un índice de virulencia. e) La tasa de contagio.
+B: **Respuesta: b.** (apuntes 1.2).
+P: **3. ¿Qué produce un superantígeno?** a) Neutralización. b) Shock tóxico por activación masiva de T. c) Anergia de los B. d) Latencia. e) Inmunidad tipo-específica.
+B: **Respuesta: b.** (apuntes 2.1).
+P: **4. ¿Qué enzima convierte la L-arginina en óxido nítrico?** a) NOX2. b) MPO. c) iNOS (NOS2). d) Catalasa. e) SOD.
+B: **Respuesta: c.** (apuntes 2.2).
+P: **5. ¿Qué enzima genera HOCl en los neutrófilos?** a) iNOS. b) Mieloperoxidasa. c) Catepsina. d) Lisozima. e) KatG.
+B: **Respuesta: b.** (apuntes 2.2).
+P: **6. ¿Qué subpoblación T recluta neutrófilos con IL-17 frente a bacterias extracelulares?** a) Th1. b) Th2. c) Th17. d) Treg. e) Tfh.
+B: **Respuesta: c.** (apuntes 2.3).
+P: **7. ¿Qué estrategia NO usa Neisseria gonorrhoeae?** a) Variar los pili. b) Sialilar su superficie. c) Liberar vesículas señuelo. d) Cortar la IgA1. e) Fabricar UL18.
+B: **Respuesta: e.** UL18 es del citomegalovirus (apuntes 2.5).
+P: **8. ¿Por qué las vacunas antineumocócicas son multivalentes?** a) Porque el neumococo es intracelular. b) Porque hay más de 90 serotipos capsulares con inmunidad tipo-específica. c) Porque no hay memoria. d) Porque necesitan CTL. e) Porque usan ARNm.
+B: **Respuesta: b.** (apuntes 2.6).
+P: **9. ¿Qué bacteria rompe el fagosoma con la listeriolisina O?** a) M. tuberculosis. b) Salmonella. c) Listeria monocytogenes. d) Legionella. e) Brucella.
+B: **Respuesta: c.** (apuntes 3.3).
+P: **10. ¿Qué células infecta Rickettsia?** a) Linfocitos B. b) Endotelio. c) Neutrófilos. d) Hepatocitos. e) Eritrocitos.
+B: **Respuesta: b.** Chlamydia infecta el epitelio (apuntes 3.1).
+P: **11. ¿Cómo reduce M. tuberculosis la presentación por MHC-II?** a) Bloqueando TAP. b) Con la estimulación prolongada de TLR2. c) Produciendo IL-10 vírica. d) Con UL18. e) Degradando la IgA.
+B: **Respuesta: b.** (apuntes 3.4).
+P: **12. ¿Qué receptor reconoce los β-glucanos de los hongos?** a) Dectin-1. b) Dectin-2. c) TLR3. d) FcεRI. e) CD94.
+B: **Respuesta: a.** Dectin-2 reconoce α-mananos (apuntes 4.2).
+P: **13. Un defecto de la vía Th17 predispone sobre todo a:** a) Aspergilosis. b) Candidiasis mucocutánea crónica. c) Tuberculosis. d) Malaria. e) Gripe.
+B: **Respuesta: b.** (apuntes 4.1).
+P: **14. ¿Qué citocina del epitelio activa a las ILC2 frente a helmintos?** a) IL-12. b) IL-25. c) IFN-γ. d) IL-17. e) TNF.
+B: **Respuesta: b.** (apuntes 5.2).
+P: **15. ¿Qué citocina Th2 induce el cambio de clase a IgE?** a) IL-4. b) IL-5. c) IL-13. d) IL-22. e) IL-2.
+B: **Respuesta: a.** (apuntes 5.3).
+P: **16. ¿Qué parásito escapa del fagosoma al citoplasma?** a) Toxoplasma gondii. b) Trypanosoma cruzi. c) Schistosoma. d) Entamoeba. e) Ascaris.
+B: **Respuesta: b.** Toxoplasma bloquea la fusión con el lisosoma (apuntes 5.4).
+P: **17. ¿Qué diferencia el cambio antigénico (shift) de la deriva (drift) en la gripe?** a) El shift son mutaciones puntuales. b) El shift es un reasortamiento de segmentos entre virus distintos. c) El drift solo ocurre en la gripe A. d) El shift afecta solo a la NA. e) No hay diferencia.
+B: **Respuesta: b.** (apuntes 6.4).
+P: **18. ¿Qué proteína vírica bloquea TAP?** a) US2. b) E3-19K. c) ICP47. d) UL18. e) UL40.
+B: **Respuesta: c.** También US6 del CMV (apuntes 6.6).
+P: **19. Un virus que solo elimina el MHC-I de la célula infectada:** a) Escapa de todo. b) Escapa del CTL, pero la NK lo detecta por «missing-self». c) Activa más al CTL. d) Se vuelve latente. e) Activa el complemento.
+B: **Respuesta: b.** (apuntes 6.7).
+P: **20. ¿Cómo mantiene el HCMV frenadas a las NK?** a) Con IL-10 vírica solamente. b) Con UL18 y con HLA-E estabilizado por UL40, que actúa por CD94/NKG2A. c) Aumentando el MHC-I. d) Bloqueando la IgE. e) Con la listeriolisina O.
+B: **Respuesta: b.** (apuntes 6.7).
+
+H1: SOLUCIONES DE LOS EJERCICIOS DE EMPAREJAMIENTO
+P: **2.1 Microorganismo y nicho:** 1-b · 2-c · 3-d · 4-a · 5-b · 6-d · 7-e · 8-b · 9-a · 10-a.
+P: **2.2 Evasión y patógeno:** 1-c · 2-h · 3-j · 4-b · 5-i · 6-a · 7-g · 8-d · 9-e · 10-f. Sobran: k, l.
+P: **2.3 Inmunoevasina y paso que bloquea:** 1-a · 2-a · 3-b · 4-c · 5-d · 6-d · 7-e · 8-b.
+P: **2.4 ¿Qué pasaría si…?:** 1-c · 2-k · 3-i · 4-g · 5-f · 6-h · 7-l · 8-d · 9-b · 10-a. Sobran: e, j.
+P: **2.5 Citocina y efecto:** 1-a · 2-b · 3-h · 4-e · 5-f · 6-g · 7-d · 8-c · 9-c · 10-d.

@@ -1,0 +1,324 @@
+TEMA 20 : INMUNIDAD FRENTE A LAS
+INFECCIONES (RESUMEN)
+2.º CURSO / PRIMER CUATRIMESTRE
+
+JAVIER FALERO ÁLVAREZ
+
+GRADO EN BIOQUÍMICA · INMUNOLOGÍA
+
+
+
+
+Lo que hay que saberse tal cual. Los dibujos grandes están en los apuntes completos; aquí van los dos que resumen
+
+el tema.
+
+
+Índice
+
+1     La idea del tema...........................................................................................................2
+2     Bacterias extracelulares...............................................................................................3
+3     Bacterias intracelulares...............................................................................................4
+4     Hongos......................................................................................................................... 5
+5     Parásitos......................................................................................................................5
+6     Virus............................................................................................................................. 7
+7     Cierre............................................................................................................................ 8
+
+
+
+
+1
+1. LA IDEA DEL TEMA
+
+En sencillo: cada microbio, según dónde viva, necesita un efector.
+
+
+1.1 Control frente a daño
+
+    ● Desenlaces: sin enfermedad, recuperación o persistencia. Controlar ≠ eliminar.
+
+    ● Persistencia (latencia, recurrencia) · inmunosupresión (oportunistas) ·
+
+       inmunopatología (respuesta excesiva). Virulencia = también evasión.
+
+
+1.2 Cuatro grupos
+
+    ● Virus (intracelulares obligados) · bacterias (extra o intracelulares) · hongos ·
+
+       parásitos (protozoos y helmintos). DALY: diarreas (~80 M), tuberculosis (~55 M); ~15
+
+       M muertes/año.
+
+
+1.3 El nicho decide el efector IMP
+
+    ● Extracelular → anticuerpos, complemento, fagocitos · citosol → MHC-I → CTL ·
+
+       vesícula → Th1 + IFN-γ activan al macrófago.
+
+
+
+
+                                     El nicho decide el efector.
+
+
+
+
+2
+2. BACTERIAS EXTRACELULARES
+
+En sencillo: dañan por inflamación y toxinas; se combaten con anticuerpos.
+
+
+2.1 Daño
+
+    ● Inflamación local (ROS, enzimas: abscesos, neumonía) · exotoxinas (diftérica,
+
+       tetánica; superantígenos → shock tóxico) · LPS → citocinas → sepsis y shock
+
+       séptico.
+
+
+2.2 Innata
+
+    ● Complemento: C3b opsoniza, C3a/C5a inflaman, C5b-9 lisa. Fagocito: capturar →
+
+       activar (TLR) → matar.
+
+    ● NOX2 → O₂•⁻ → H₂O₂; MPO → HOCl · iNOS: L-arginina → NO · catepsinas,
+
+       hidrolasas, pH ↓.
+
+
+2.3 Adaptativa IMP
+
+    ● Anticuerpos = defensa principal: neutralizar toxinas y adhesión, opsonizar (FcR),
+
+       complemento (IgM, IgG).
+
+    ● Tfh → B · Th17: IL-17 (neutrófilos), IL-22 (epitelio) · Th1: IFN-γ.
+
+
+2.4 Evasión IMP
+
+    ● Evitar reconocimiento (variar antígenos, ocultar PAMP) · inactivar células ·
+
+       resistir efectores: cápsula, catalasa/SOD, proteína M de S. pyogenes.
+
+
+2.5 Neisseria gonorrhoeae
+
+    ● Pili variables (recombinación de pilina) · sialilación + factor H (↓ complemento) ·
+
+       blebs señuelo · IgA1 proteasa (corta la bisagra).
+
+
+
+
+3
+2.6 Neumococo
+
+    ● > 90 serotipos capsulares; inmunidad tipo-específica → vacunas multivalentes.
+
+       La memoria al serotipo previo persiste.
+
+
+
+3. BACTERIAS INTRACELULARES
+
+En sencillo: dentro de la célula mandan el Th1 y el CTL.
+
+
+3.1 Tres nichos IMP
+
+    ● Vesícula: Mycobacterium, Brucella, Salmonella → Th1/IFN-γ · citosol: Listeria →
+
+       MHC-I → CTL · no fagocítica: Rickettsia (endotelio), Chlamydia (epitelio) →
+
+       citotoxicidad.
+
+
+3.2 NK, Th1, CTL
+
+    ● IL-12 (macrófago, DC) → NK → IFN-γ → Th1 (IFN-γ + CD40L) → macrófago activado.
+
+       Citosol → CTL.
+
+
+3.3 Evasión
+
+    ● Bloquear fagolisosoma (M. tuberculosis, Legionella) · inactivar ROS/NO (M.
+
+       leprae, PGL-1) · romper el fagosoma (Listeria, listeriolisina O) · célula a célula
+
+       (Listeria).
+
+
+3.4 M. tuberculosis IMP
+
+    ● Frena la maduración del fagosoma · resiste ROS con SodA y KatG · TLR2
+
+       prolongado → ↓ respuesta al IFN-γ y ↓ MHC-II → latencia.
+
+
+
+
+4
+4. HONGOS
+
+En sencillo: mucosas → Th17; dentro del macrófago → Th1.
+
+
+4.1 Nicho y huésped
+
+    ● Barrera (Candida, dermatofitos: neutrófilos, Th17) · tejido/sangre (Aspergillus:
+
+       fagocitos, complemento) · intrafagocítico (Histoplasma: inmunidad celular).
+
+    ● Neutropenia → mohos · defecto Th17 → candidiasis mucocutánea crónica ·
+
+       defecto T → Cryptococcus, Histoplasma, Pneumocystis.
+
+
+4.2 Defensa IMP
+
+    ● Dectin-1 → β-glucanos · Dectin-2 → α-mananos · TLR. IL-1β/IL-6/IL-23 → Th17 (IL-
+
+       17, IL-22; con ILC3) · IL-12 → Th1 → IFN-γ.
+
+    ● Evasión: ocultar β-glucanos, ↓ TNF/IL-12, ↑ IL-10.
+
+
+
+5. PARÁSITOS
+
+En sencillo: protozoos → fagocitos y Th1; helmintos → tipo 2.
+
+
+5.1 Diversidad
+
+    ● Protozoos (Plasmodium, Leishmania, Toxoplasma, Trypanosoma, Entamoeba) ·
+
+       helmintos (Ascaris, tenia, Schistosoma, filarias) · ectoparásitos. ~30 % de la
+
+       población; persistentes.
+
+
+5.2 Innata
+
+    ● Protozoos: fagocitos + NK/ILC1 (IFN-γ) · helmintos: IL-25 → ILC2; IL-5 →
+
+       eosinófilos; IL-13 → moco y expulsión.
+
+
+
+
+5
+5.3 Adaptativa IMP
+
+    ● Protozoos: Th1 (Leishmania) · anticuerpos sobre formas extracelulares · CD8 en
+
+       algunos estadios.
+
+    ● Helmintos: Th2: IL-4 → IgE, IL-5 → eosinófilos, IL-13 → moco; IgE–FcεRI del
+
+       mastocito. Objetivos: dañar, expulsar, reparar.
+
+
+
+
+                             La respuesta de tipo 2 frente a un helminto.
+
+
+
+5.4 Evasión
+
+    ● Variación antigénica (tripanosomas africanos, P. falciparum) · resistir efectores
+
+       (Toxoplasma, T. cruzi, L. major, Schistosoma) · inhibir al huésped (IL-10, TGF-β,
+
+       Treg; anergia T) · desprender antígenos (Entamoeba).
+
+
+
+
+6
+6. VIRUS
+
+En sencillo: anticuerpos para que no entren; NK y CTL para las ya infectadas; y muchos
+
+trucos de evasión.
+
+
+6.1 Intracelulares obligados
+
+    ● Dependencia del huésped · daño celular (lisis, inflamación) · latencia (VIH
+
+       integrado).
+
+
+6.2 Defensa IMP
+
+    ● IFN-I → estado antiviral · NK (↓ MHC-I, ↑ estrés) · IgA secretora (mucosas), IgG
+
+       (neutraliza, complemento, ADCC) · CTL (MHC-I, perforina/granzimas).
+
+
+6.3 Evasión
+
+    ● Variación (gripe, rinovirus, VIH) · bloqueo de TAP y del MHC-I (VHS, CMV) · MHC
+
+       señuelo (CMV) · homólogos de receptores de citocinas (poxvirus) · IL-10 vírica
+
+       (EBV) · agotamiento CTL (VIH) · inhibir complemento (factor H, CD59) · bloquear
+
+       TLR/IFN (vaccinia, VHC, VHS, polio).
+
+
+6.4 Gripe A IMP
+
+    ● 8 segmentos de ARN; HA y NA. Deriva (drift): mutaciones puntuales · cambio
+
+       (shift): reasortamiento entre virus de distintos hospedadores (solo gripe A). B y C:
+
+       deriva.
+
+
+6.5 SARS-CoV-2
+
+    ● Frena el IFN-I: camuflar ARN (RIG-I/MDA5), ↓ producción de IFN, ↓ respuesta al
+
+       IFN. Variantes: escape parcial, cuantitativo, seleccionado.
+
+
+
+
+7
+6.6 Virus ADN y MHC-I IMP
+
+    ● ICP47 (VHS) y US6 (CMV) → TAP · E3-19K (adenovirus) retiene en el RE / compite
+
+       con tapasina; US3 · US2/US11 (CMV) → ERAD y proteasoma.
+
+
+6.7 Paradoja NK y HCMV IMP
+
+    ● ↓ MHC-I → escapa del CTL pero «missing-self» activa a la NK.
+
+    ● HCMV: UL18 (señuelo de MHC-I) · UL40 → HLA-E → CD94/NKG2A (freno a la NK) ·
+
+       cmvIL-10 (UL111A) · redundancia.
+
+
+
+7. CIERRE
+    ● Fuera: anticuerpos, complemento, fagocitos; Th2 y eosinófilos frente a helmintos.
+
+       Dentro: Th1, IFN-I, NK, CTL. Hongos: Th17 en mucosas. Evasión → persistencia.
+
+
+
+
+8
+
