@@ -1,0 +1,442 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><title>Biofísica · Problemas resueltos</title><style>  @page {
+    size: A4;
+    margin: 22mm 20mm 22mm 20mm;
+    @top-left { content: ""; border-bottom: 2.5px solid #c3a27a; width: 100%; vertical-align: bottom; margin-bottom: 6mm; }
+    @bottom-left { content: counter(page); border-top: 2.5px solid #c3a27a; width: 100%; vertical-align: top; padding-top: 3mm; font-family: Carlito, sans-serif; font-size: 10pt; color: #333; }
+  }
+  body { font-family: Carlito, "Liberation Sans", sans-serif; font-size: 11.5pt; line-height: 1.7; color: #222; background: #fff; }
+  h1 { font-family: "Inter Display", sans-serif; font-weight: 900; font-size: 33pt; line-height: 1.08; letter-spacing: .3px; transform: scaleX(.84); transform-origin: left; width: 119%; margin: 4mm 0 5mm; color: #111; }
+  .regla { border: 0; border-top: 3px solid #c3a27a; margin: 0 0 8mm; }
+  h2 { font-weight: 700; font-size: 16.5pt; margin: 9mm 0 3mm; color: #111; break-after: avoid; }
+  h3 { font-weight: 700; font-size: 13.5pt; color: #9b7b55; margin: 6mm 0 2mm; break-after: avoid; }
+  p { margin: 0 0 3.2mm; }
+  ul, ol { margin: 0 0 3.2mm; padding-left: 7mm; }
+  li { margin-bottom: 1.4mm; }
+  .formula { background: #f7f3ec; border-top: 1px solid #e3d8c6; border-bottom: 1px solid #e3d8c6; text-align: center; padding: 3.5mm 4mm; margin: 3mm 0 4mm; font-family: "DejaVu Serif", "Liberation Serif", serif; font-size: 12.5pt; line-height: 1.6; break-inside: avoid; }
+  .caja { background: #f7f3ec; border-left: 5px solid #b0906a; padding: 3.5mm 5mm 1.5mm; margin: 4mm 0 5mm; break-inside: avoid; font-size: 11pt; }
+  .caja .tit { font-size: 9.5pt; font-weight: 700; letter-spacing: .8px; color: #9b7b55; text-transform: uppercase; margin-bottom: 1.5mm; }
+  .cero { background: #eef4fb; border-left: 5px solid #5b8fd0; padding: 3.5mm 5mm 1.5mm; margin: 4mm 0 5mm; break-inside: avoid; font-size: 11pt; }
+  .cero .tit { font-size: 9.5pt; font-weight: 700; letter-spacing: .8px; color: #3b6fb0; text-transform: uppercase; margin-bottom: 1.5mm; }
+  .prob { border: 1.5px solid #c3a27a; border-radius: 3mm; padding: 3.5mm 5mm 2mm; margin: 4mm 0 5mm; break-inside: avoid; font-size: 11pt; }
+  .prob .tit { font-size: 9.5pt; font-weight: 700; letter-spacing: .8px; color: #9b7b55; text-transform: uppercase; margin-bottom: 1.5mm; }
+  .prob .formula { margin: 2mm 0 3mm; font-size: 11.5pt; padding: 2.5mm 3mm; }
+  figure { margin: 3mm auto 5mm; text-align: center; break-inside: avoid; }
+  figure svg { width: 100%; max-width: 165mm; height: auto; }
+  figure img { max-width: 80%; max-height: 90mm; }
+  figcaption { font-size: 9.5pt; color: #9b7b55; font-style: italic; margin-top: 1mm; }
+  table { border-collapse: collapse; width: 100%; font-size: 10.5pt; margin: 3mm 0 5mm; break-inside: avoid; }
+  th, td { border: 1px solid #e3d8c6; padding: 1.5mm 2mm; text-align: center; }
+  th { background: #f7f3ec; color: #7a5f3f; }
+  sub, sup { line-height: 0; }
+  svg text { font-family: Carlito, "Liberation Sans", sans-serif; }
+  svg text:not([fill="#fff"]) { paint-order: stroke; stroke: #fff; stroke-width: 3px; stroke-linejoin: round; }
+  svg g[fill="#fff"] text, svg g[fill="#9c2a1c"] text, svg g[fill="#1d4a8c"] text { stroke: none; }
+  .pend { background: #fdf3e7; border-left: 5px solid #e08a2e; padding: 3.5mm 5mm 1.5mm; margin: 4mm 0 5mm; break-inside: avoid; font-size: 10.8pt; }
+  .pend .tit { font-size: 9.5pt; font-weight: 700; letter-spacing: .8px; color: #c06a12; text-transform: uppercase; margin-bottom: 1.5mm; }
+  .raiz { border-top: 1.2px solid currentColor; padding: 0 .15em; display: inline-block; }
+  figure svg { max-width: 170mm; }
+  .fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;margin:0 .12em;line-height:1.12}.fr>span{display:block;padding:0 .18em;white-space:nowrap}.fr>span:first-child{border-bottom:1.1px solid currentColor;padding-bottom:.05em}.fr>span:last-child{padding-top:.08em}sup .fr,sub .fr{font-size:88%;line-height:1.05}
+</style><style>.fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;margin:0 .12em;line-height:1.12}.fr>span{display:block;padding:0 .18em;white-space:nowrap}.fr>span:first-child{border-bottom:1.1px solid currentColor;padding-bottom:.05em}.fr>span:last-child{padding-top:.08em}sup .fr,sub .fr{font-size:88%;line-height:1.05}</style>
+<style data-maquetar>
+.portada{margin:-4mm 0 0;padding:0 0 6mm;border-bottom:3px solid #c3a27a}
+.portada .curso{font-family:"Inter Display",sans-serif;font-weight:300;font-size:20pt;color:#222;letter-spacing:.5px;margin:0 0 8mm}
+.portada .autor{font-size:9pt;letter-spacing:1.5px;color:#a88a63;text-transform:uppercase;line-height:1.6}
+.indice{margin:9mm 0 0;padding:0;break-inside:avoid}
+.indice .tit{font-family:"Inter Display",sans-serif;font-size:17pt;font-weight:500;color:#a88a63;margin-bottom:4mm;padding-bottom:2mm;border-bottom:.6pt solid #d9c7ad}
+.indice ol{margin:0;padding:0;list-style:none}
+.indice li{display:flex;align-items:baseline;gap:4mm;padding:1.6mm 0;font-size:11pt;color:#222}
+.indice li i{font-style:normal;color:#a88a63;font-weight:600;min-width:5mm}
+.indice li .lead{flex:1;border-bottom:1.2pt dotted #bbb;transform:translateY(-1mm)}
+.indice li .pg{font-weight:700;min-width:6mm;text-align:right}
+figure,table,.caja,.cero,.pend,.prob,.formula,img{break-inside:avoid}
+p,li{orphans:3;widows:3}
+body{margin:0!important;padding:0!important}
+h2,h3{break-after:avoid}
+</style></head><body>
+<h1>PROBLEMAS RESUELTOS DE BIOFÍSICA</h1><hr class="regla"><div class="portada"><div class="curso">Biofísica · 2.º curso</div><div class="autor">Javier Falero Álvarez<br>Grado en Bioquímica · Universidad de Sevilla</div></div><div class="indice"><div class="tit">Índice</div><ol><li><i>1</i><span class="t">Tema 5 · intercambio de moléculas a través de la membrana</span><span class="lead"></span><span class="pg"></span></li><li><i>2</i><span class="t">Tema 6 · composición iónica y potencial de membrana</span><span class="lead"></span><span class="pg"></span></li><li><i>3</i><span class="t">Tema 8 · energética del transporte</span><span class="lead"></span><span class="pg"></span></li><li><i>4</i><span class="t">Tema 10 · propiedades pasivas de la membrana</span><span class="lead"></span><span class="pg"></span></li><li><i>5</i><span class="t">Tema 11 · potencial de acción</span><span class="lead"></span><span class="pg"></span></li><li><i>6</i><span class="t">Tema 12 · conducción del potencial de acción</span><span class="lead"></span><span class="pg"></span></li></ol></div><h2>1.TEMA 5 · INTERCAMBIO DE MOLÉCULAS A TRAVÉS DE LA MEMBRANA</h2><h3>Problema 1 · Tiempo de difusión de agua, glucosa y hemoglobina</h3><div class="prob"><div class="tit">Enunciado</div>Calcular los tiempos que tardarían en difundir 10 µm y 1 cm una molécula de agua, glucosa o hemoglobina disueltas en un medio acuoso, a temperatura ambiente (20 ºC). Utilice los valores del coeficiente de difusión indicados en la tabla correspondiente del Tema. Comente los resultados en relación a la eficacia de la difusión en función de la distancia.</div><p><b>Datos (tabla del tema, a 20 ºC):</b> D(agua) = 2,2·10<sup>−5</sup> cm²·s<sup>−1</sup>; D(glucosa) = 0,6·10<sup>−5</sup> cm²·s<sup>−1</sup>; D(hemoglobina) = 0,07·10<sup>−5</sup> cm²·s<sup>−1</sup>.</p>
+<p><b>Planteamiento.</b> Las moléculas están disueltas en agua y se mueven en las tres dimensiones, así que se usa la relación de Einstein en 3D. Se despeja el tiempo y se pone todo en centímetros (10 µm = 10<sup>−3</sup> cm).</p><div class="formula">x² = 6 · D · t &nbsp;&nbsp;→&nbsp;&nbsp; t = <span class="fr"><span>x²</span><span>6 · D</span></span></div><p>Por ejemplo, el agua a 10 µm: t = <span class="fr"><span>(10<sup>−3</sup> cm)²</span><span>6 · 2,2·10<sup>−5</sup> cm²·s<sup>−1</sup></span></span> = <span class="fr"><span>10<sup>−6</sup></span><span>1,32·10<sup>−4</sup></span></span> s = 7,6·10<sup>−3</sup> s. El resto se calcula igual:</p><table><tr><th>Molécula</th><th>D (cm²·s⁻¹)</th><th>t para 10 µm</th><th>t para 1 cm</th></tr><tr><td>Agua</td><td>2,2·10⁻⁵</td><td>7,6 ms</td><td>7,6·10³ s ≈ 2,1 horas</td></tr><tr><td>Glucosa</td><td>0,6·10⁻⁵</td><td>28 ms</td><td>2,8·10⁴ s ≈ 7,7 horas</td></tr><tr><td>Hemoglobina</td><td>0,07·10⁻⁵</td><td>2,4 s</td><td>2,4·10⁶ s ≈ 28 días</td></tr></table><div class="cero"><div class="tit">Resultado</div>Agua: 7,6 ms y 2,1 h. Glucosa: 28 ms y 7,7 h. Hemoglobina: 2,4 s y 28 días.<br><b>Comentario:</b> el tiempo crece con el <b>cuadrado</b> de la distancia (doble de distancia, cuatro veces más tiempo). Distancia × 1000 (de 10 µm a 1 cm) significa tiempo × 10⁶. La difusión es eficacísima a escala celular (milisegundos) e inútil a escala de órganos (horas o días): por eso hacen falta sistemas de transporte como la circulación. Además, las moléculas grandes (D pequeño) difunden mucho más despacio.</div><h3>Problema 2 · Tiempo para atravesar una bicapa lipídica</h3><div class="prob"><div class="tit">Enunciado</div>Calcule el tiempo que tardaría en difundir a través de una bicapa lipídica de 1000 micras cuadradas 1 mol de colesterol, agua, glucosa o Na⁺ asumiendo que existe en los cuatro casos una diferencia de concentración entre ambos lados de la bicapa lipídica de 4 <span class="fr"><span>moles</span><span>litro</span></span> y que los coeficientes de permeabilidad (en cm/s) en la bicapa lipídica son: Colesterol: 0,1; Agua: 0,005; Glucosa: 10⁻⁷; Na⁺: 10⁻¹².</div><p><b>Planteamiento.</b> Se usa la ley de Fick escrita con el coeficiente de permeabilidad P, que ya incluye el coeficiente de partición y el grosor de la membrana. Sale el flujo J (moles por segundo), y el tiempo para que pase 1 mol es 1 mol dividido entre J. Ojo con las unidades: todo en centímetros.</p><div class="formula">J = P · A · ΔC &nbsp;&nbsp;&nbsp;&nbsp; t = <span class="fr"><span>1 mol</span><span>J</span></span></div><p><b>Paso de unidades.</b> A = 1000 µm² = 1000 · 10<sup>−8</sup> cm² = 10<sup>−5</sup> cm². ΔC = 4 mol·L<sup>−1</sup> = 4 mol por cada 1000 cm³ = 4·10<sup>−3</sup> mol·cm<sup>−3</sup>.</p>
+<p>Así, J = P · 10<sup>−5</sup> · 4·10<sup>−3</sup> = P · 4·10<sup>−8</sup> (en mol·s<sup>−1</sup> si P va en cm·s<sup>−1</sup>). Para el colesterol: J = 0,1 · 4·10<sup>−8</sup> = 4·10<sup>−9</sup> mol·s<sup>−1</sup>, y t = <span class="fr"><span>1</span><span>4·10<sup>−9</sup></span></span> = 2,5·10<sup>8</sup> s.</p><table><tr><th>Molécula</th><th>P (cm·s⁻¹)</th><th>J (mol·s⁻¹)</th><th>t para 1 mol</th></tr><tr><td>Colesterol</td><td>0,1</td><td>4·10⁻⁹</td><td>2,5·10⁸ s ≈ 8 años</td></tr><tr><td>Agua</td><td>0,005</td><td>2·10⁻¹⁰</td><td>5·10⁹ s ≈ 160 años</td></tr><tr><td>Glucosa</td><td>10⁻⁷</td><td>4·10⁻¹⁵</td><td>2,5·10¹⁴ s ≈ 8 millones de años</td></tr><tr><td>Na⁺</td><td>10⁻¹²</td><td>4·10⁻²⁰</td><td>2,5·10¹⁹ s ≈ 8·10¹¹ años</td></tr></table><div class="cero"><div class="tit">Resultado</div>Colesterol ≈ 8 años; agua ≈ 160 años; glucosa ≈ 8 millones de años; Na⁺ ≈ 8·10¹¹ años (más que la edad del universo).<br><b>Comentario:</b> las moléculas liposolubles (colesterol) atraviesan bien la bicapa; las polares grandes (glucosa) y, sobre todo, los iones (Na⁺) prácticamente no pasan. Por eso la célula necesita proteínas de transporte: canales iónicos, transportadores como el transportador de glucosa GLUT y acuaporinas para el agua. (Se supone que ΔC se mantiene constante todo el tiempo.)</div><h3>Problema 3 · Difusión lateral de un lípido en la membrana</h3><div class="prob"><div class="tit">Enunciado</div>Si un lípido se desplaza 6 μm en un segundo en el plano de la membrana, calcular la distancia media recorrida (x) en a) 1 μs, b) 1 ms, c) 1 s, d) 1 h.</div><p><b>Planteamiento.</b> El lípido se mueve en el plano de la membrana, que tiene dos dimensiones, así que se usa la relación de Einstein en 2D. Primero se saca D con el dato de 6 µm en 1 s y después se calcula x para cada tiempo.</p><div class="formula">x² = 4 · D · t &nbsp;&nbsp;→&nbsp;&nbsp; D = <span class="fr"><span>x²</span><span>4 · t</span></span> = <span class="fr"><span>(6 µm)²</span><span>4 · 1 s</span></span> = 9 µm²·s<sup>−1</sup> = 9·10<sup>−8</sup> cm²·s<sup>−1</sup></div><table><tr><th>Tiempo</th><th>x = √(4·D·t) = 6 µm · √t</th><th>Distancia media</th></tr><tr><td>a) 1 µs = 10⁻⁶ s</td><td>6 µm · √10⁻⁶ = 6 µm · 10⁻³</td><td>6·10⁻³ µm = 6 nm</td></tr><tr><td>b) 1 ms = 10⁻³ s</td><td>6 µm · √10⁻³ = 6 µm · 0,0316</td><td>0,19 µm = 190 nm</td></tr><tr><td>c) 1 s</td><td>6 µm · 1</td><td>6 µm</td></tr><tr><td>d) 1 h = 3600 s</td><td>6 µm · 60</td><td>360 µm</td></tr></table><div class="cero"><div class="tit">Resultado</div>a) 6 nm; b) 0,19 µm; c) 6 µm; d) 360 µm. La distancia crece con la <b>raíz</b> del tiempo.</div><h3>Problema 4 · Flujo neto a través de poros</h3><div class="prob"><div class="tit">Enunciado</div>En dos compartimentos (A y B), separados por una membrana permeable a un soluto (S) se añaden a la vez diferentes concentraciones de S (10 y 100 mM, respectivamente). Calcular el flujo neto inicial si la membrana posee 1000 poros cilíndricos de 10 nm de diámetro y 20 nm de longitud, asumiendo que no se producen cambios de volumen entre los dos compartimentos. Dato: Ds = 0,6·10⁻⁵ cm²/s.</div><p><b>Planteamiento.</b> Ley de Fick: el soluto difunde por el agua de los poros (sin coeficiente de partición). A es la suma de las secciones de los poros y Δx su longitud.</p><div class="formula">J = D<sub>s</sub> · A · <span class="fr"><span>ΔC</span><span>Δx</span></span></div><p><b>Datos en cm.</b> ΔC = 100 − 10 = 90 mM = 9·10<sup>−5</sup> mol·cm<sup>−3</sup>. Radio del poro: 5 nm = 5·10<sup>−7</sup> cm, así que A = 1000 · π · (5·10<sup>−7</sup> cm)² = 7,85·10<sup>−10</sup> cm². Δx = 20 nm = 2·10<sup>−6</sup> cm.</p><div class="formula">J = 0,6·10<sup>−5</sup> · 7,85·10<sup>−10</sup> · <span class="fr"><span>9·10<sup>−5</sup></span><span>2·10<sup>−6</sup></span></span> = 2,12·10<sup>−13</sup> mol·s<sup>−1</sup></div><div class="cero"><div class="tit">Resultado</div>J = 2,1·10⁻¹³ mol·s⁻¹ (unos 1,3·10¹¹ moléculas por segundo), de B (100 mM) hacia A (10 mM), a favor de gradiente. Es el flujo <b>inicial</b>: según se igualen las concentraciones, ΔC y el flujo irán bajando.</div><h2>2.TEMA 6 · COMPOSICIÓN IÓNICA Y POTENCIAL DE MEMBRANA</h2><p>La tabla del tema que se usa en estos problemas es la de las concentraciones aproximadas a cada lado de la membrana neuronal:</p><table><tr><th>Ion</th><th>Exterior</th><th>Interior</th></tr><tr><td>K⁺</td><td>5 mM</td><td>100 mM</td></tr><tr><td>Na⁺</td><td>150 mM</td><td>15 mM</td></tr><tr><td>Ca²⁺</td><td>2 mM</td><td>0,0002 mM</td></tr><tr><td>Cl⁻</td><td>150 mM</td><td>13 mM</td></tr></table><p>A 37 ºC, <span class="fr"><span>RT</span><span>F</span></span> = 26,73 mV; a 20 ºC, <span class="fr"><span>RT</span><span>F</span></span> = 25,26 mV.</p><h3>Problema 1 · Potenciales de equilibrio con la ecuación de Nernst</h3><div class="prob"><div class="tit">Enunciado</div>Calcular el E<sub>K</sub>, E<sub>Na</sub>, E<sub>Ca</sub> y E<sub>Cl</sub> para las concentraciones extra- e intracelulares, indicadas en la tabla del tema 6, utilizando la ecuación de Nernst y considerando una temperatura de 37 ºC.</div><div class="formula">E<sub>ion</sub> = <span class="fr"><span>RT</span><span>zF</span></span> · ln <span class="fr"><span>[ion]<sub>e</sub></span><span>[ion]<sub>i</sub></span></span> = <span class="fr"><span>26,73 mV</span><span>z</span></span> · ln <span class="fr"><span>[ion]<sub>e</sub></span><span>[ion]<sub>i</sub></span></span></div><p><b>K⁺</b> (z = +1): E<sub>K</sub> = 26,73 · ln <span class="fr"><span>5</span><span>100</span></span> = 26,73 · (−3,00) = −80,1 mV.<br>
+<b>Na⁺</b> (z = +1): E<sub>Na</sub> = 26,73 · ln <span class="fr"><span>150</span><span>15</span></span> = 26,73 · 2,30 = +61,5 mV.<br>
+<b>Ca²⁺</b> (z = +2): E<sub>Ca</sub> = <span class="fr"><span>26,73</span><span>2</span></span> · ln <span class="fr"><span>2</span><span>0,0002</span></span> = 13,37 · 9,21 = +123 mV.<br>
+<b>Cl⁻</b> (z = −1): E<sub>Cl</sub> = <span class="fr"><span>26,73</span><span>−1</span></span> · ln <span class="fr"><span>150</span><span>13</span></span> = −26,73 · 2,45 = −65,4 mV.</p><div class="cero"><div class="tit">Resultado</div>E<sub>K</sub> = −80 mV; E<sub>Na</sub> = +62 mV; E<sub>Ca</sub> = +123 mV; E<sub>Cl</sub> = −65 mV. Ojo con el signo de z en el Cl⁻: al ser un anión, el cociente queda «al revés» y el potencial sale negativo aunque haya más Cl⁻ fuera.</div><div class="bloque"><h3>Problema 2 · Gradientes eléctrico y químico del Na⁺ y del K⁺</h3><div class="prob"><div class="tit">Enunciado</div>Dibuje el sentido y la magnitud relativa de los gradientes eléctricos y químicos para los iones de Na⁺ y K⁺ en una célula con potencial de membrana de a) −70 mV y b) 0 mV. Asuma las concentraciones fisiológicas de estos iones a ambos lados de la membrana.</div><p><b>Planteamiento.</b> El gradiente <b>químico</b> se puede expresar en milivoltios con el potencial de equilibrio: empuja al ion hacia donde hay menos concentración con una «fuerza» equivalente a E<sub>ion</sub>. El Na⁺ (más concentrado fuera) tiende a entrar con el equivalente de 61,5 mV, y el K⁺ (más concentrado dentro) tiende a salir con el equivalente de 80 mV. El gradiente <b>eléctrico</b> vale lo que el potencial de membrana: con el interior negativo, atrae los cationes hacia dentro. El resultado neto es la fuerza impulsora, V<sub>m</sub> − E<sub>ion</sub>.</p><figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 340" font-family="Carlito, sans-serif"><defs><marker id="pk" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="context-stroke"/></marker></defs><rect x="20" y="10" width="310" height="300" rx="10" fill="#fff" stroke="#e2d6c4"/><text x="175" y="34" font-size="15" font-weight="700" text-anchor="middle">Vm = −70 mV</text><rect x="167" y="50" width="16" height="240" fill="#e9d9a8" stroke="#c9a23e"/><text x="60" y="62" font-size="11" fill="#777" font-weight="700">FUERA</text><text x="248" y="62" font-size="11" fill="#777" font-weight="700">DENTRO</text><text x="34" y="128" font-size="16" font-weight="700" fill="#b5650d">Na⁺</text><line x1="142.7" y1="100" x2="207.3" y2="100" stroke="#b5650d" stroke-width="5" stroke-dasharray="" marker-end="url(#pk)"/><text x="320" y="104" font-size="10" text-anchor="end" fill="#555">químico 62</text><line x1="138.2" y1="126" x2="211.8" y2="126" stroke="#b5650d" stroke-width="5" stroke-dasharray="6,4" marker-end="url(#pk)"/><text x="320" y="130" font-size="10" text-anchor="end" fill="#555">eléctrico 70</text><text x="175" y="162" font-size="11.5" text-anchor="middle" font-weight="700" fill="#b5650d">neto: entra (132 mV)</text><text x="34" y="238" font-size="16" font-weight="700" fill="#5b3a99">K⁺</text><line x1="217.1" y1="210" x2="132.9" y2="210" stroke="#5b3a99" stroke-width="5" stroke-dasharray="" marker-end="url(#pk)"/><text x="320" y="214" font-size="10" text-anchor="end" fill="#555">químico 80</text><line x1="138.2" y1="236" x2="211.8" y2="236" stroke="#5b3a99" stroke-width="5" stroke-dasharray="6,4" marker-end="url(#pk)"/><text x="320" y="240" font-size="10" text-anchor="end" fill="#555">eléctrico 70</text><text x="175" y="272" font-size="11.5" text-anchor="middle" font-weight="700" fill="#5b3a99">neto: sale (10 mV)</text><rect x="350" y="10" width="310" height="300" rx="10" fill="#fff" stroke="#e2d6c4"/><text x="505" y="34" font-size="15" font-weight="700" text-anchor="middle">Vm = 0 mV</text><rect x="497" y="50" width="16" height="240" fill="#e9d9a8" stroke="#c9a23e"/><text x="390" y="62" font-size="11" fill="#777" font-weight="700">FUERA</text><text x="578" y="62" font-size="11" fill="#777" font-weight="700">DENTRO</text><text x="364" y="128" font-size="16" font-weight="700" fill="#b5650d">Na⁺</text><line x1="472.7" y1="100" x2="537.3" y2="100" stroke="#b5650d" stroke-width="5" stroke-dasharray="" marker-end="url(#pk)"/><text x="650" y="104" font-size="10" text-anchor="end" fill="#555">químico 62</text><text x="505" y="130" font-size="11" text-anchor="middle" fill="#999">eléctrico: 0 (no hay)</text><text x="505" y="162" font-size="11.5" text-anchor="middle" font-weight="700" fill="#b5650d">neto: entra (62 mV)</text><text x="364" y="238" font-size="16" font-weight="700" fill="#5b3a99">K⁺</text><line x1="547.1" y1="210" x2="462.9" y2="210" stroke="#5b3a99" stroke-width="5" stroke-dasharray="" marker-end="url(#pk)"/><text x="650" y="214" font-size="10" text-anchor="end" fill="#555">químico 80</text><text x="505" y="240" font-size="11" text-anchor="middle" fill="#999">eléctrico: 0 (no hay)</text><text x="505" y="272" font-size="11.5" text-anchor="middle" font-weight="700" fill="#5b3a99">neto: sale (80 mV)</text><text x="345" y="330" font-size="11" text-anchor="middle" fill="#9b7b55" font-style="italic">Flecha continua: gradiente químico. Discontinua: gradiente eléctrico. Longitud proporcional a los mV.</text></svg></figure></div><p><b>a) A −70 mV.</b> Na⁺: los dos gradientes empujan hacia dentro; fuerza impulsora V<sub>m</sub> − E<sub>Na</sub> = −70 − 61,5 = −131,5 mV (negativa en un catión significa que entra). K⁺: el químico empuja hacia fuera (80 mV) y el eléctrico hacia dentro (70 mV); gana el químico por poco, V<sub>m</sub> − E<sub>K</sub> = −70 − (−80) = +10 mV, y sale.</p>
+<p><b>b) A 0 mV.</b> No hay gradiente eléctrico: solo queda el químico. El Na⁺ entra con fuerza impulsora −61,5 mV y el K⁺ sale con +80 mV.</p><div class="cero"><div class="tit">Resultado</div>A −70 mV: Na⁺ con los dos gradientes hacia dentro (gran fuerza neta de entrada, 131,5 mV); K⁺ con el químico hacia fuera y el eléctrico hacia dentro, casi equilibrados (sale con 10 mV). A 0 mV: solo gradientes químicos (Na⁺ entra con 61,5 mV, K⁺ sale con 80 mV).</div><div class="bloque"><h3>Problema 3 · Potencial de una membrana permeable solo al K⁺</h3><div class="prob"><div class="tit">Enunciado</div>Si la membrana de una célula es solamente permeable al ion K⁺ y la concentración intracelular de este ion es de 140 mM, calcule el potencial de membrana cuando la concentración extracelular de potasio es: a) 5 mM; b) 15 mM; c) 30 mM; d) 100 mM; e) 140 mM. Considere una temperatura a 37 ºC. Represente gráficamente los resultados y comente cómo cambia el potencial de equilibrio de un ión con respecto a su gradiente de concentración.</div><p><b>Planteamiento.</b> Si la membrana solo deja pasar K⁺, el potencial de membrana es el potencial de equilibrio del K⁺ (Nernst).</p><div class="formula">V<sub>m</sub> = E<sub>K</sub> = 26,73 mV · ln <span class="fr"><span>[K⁺]<sub>e</sub></span><span>140 mM</span></span></div><table><tr><th>[K⁺] exterior</th><th>Cociente</th><th>V<sub>m</sub></th></tr><tr><td>a) 5 mM</td><td>5 : 140</td><td>−89,1 mV</td></tr><tr><td>b) 15 mM</td><td>15 : 140</td><td>−59,7 mV</td></tr><tr><td>c) 30 mM</td><td>30 : 140</td><td>−41,2 mV</td></tr><tr><td>d) 100 mM</td><td>100 : 140</td><td>−9,0 mV</td></tr><tr><td>e) 140 mM</td><td>1</td><td>0 mV</td></tr></table><figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 330" font-family="Carlito, sans-serif"><defs><marker id="pk" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="context-stroke"/></marker></defs><line x1="70" y1="280" x2="590" y2="280" stroke="#222" stroke-width="1.3"/><line x1="70" y1="280" x2="70" y2="30" stroke="#222" stroke-width="1.3"/><line x1="70" y1="52.7" x2="590" y2="52.7" stroke="#bbb" stroke-dasharray="4,3"/><text x="62" y="56.7" font-size="11" text-anchor="end">0</text><line x1="66" y1="52.7" x2="70" y2="52.7" stroke="#222"/><text x="62" y="102.2" font-size="11" text-anchor="end">-20</text><line x1="66" y1="98.2" x2="70" y2="98.2" stroke="#222"/><text x="62" y="147.6" font-size="11" text-anchor="end">-40</text><line x1="66" y1="143.6" x2="70" y2="143.6" stroke="#222"/><text x="62" y="193.1" font-size="11" text-anchor="end">-60</text><line x1="66" y1="189.1" x2="70" y2="189.1" stroke="#222"/><text x="62" y="238.5" font-size="11" text-anchor="end">-80</text><line x1="66" y1="234.5" x2="70" y2="234.5" stroke="#222"/><text x="62" y="284.0" font-size="11" text-anchor="end">-100</text><line x1="66" y1="280.0" x2="70" y2="280.0" stroke="#222"/><text x="133.2" y="298" font-size="11" text-anchor="middle">5</text><line x1="133.2" y1="280" x2="133.2" y2="284" stroke="#222"/><text x="219.1" y="298" font-size="11" text-anchor="middle">10</text><line x1="219.1" y1="280" x2="219.1" y2="284" stroke="#222"/><text x="304.9" y="298" font-size="11" text-anchor="middle">20</text><line x1="304.9" y1="280" x2="304.9" y2="284" stroke="#222"/><text x="418.4" y="298" font-size="11" text-anchor="middle">50</text><line x1="418.4" y1="280" x2="418.4" y2="284" stroke="#222"/><text x="504.2" y="298" font-size="11" text-anchor="middle">100</text><line x1="504.2" y1="280" x2="504.2" y2="284" stroke="#222"/><text x="545.8" y="298" font-size="11" text-anchor="middle">140</text><line x1="545.8" y1="280" x2="545.8" y2="284" stroke="#222"/><line x1="78.0" y1="282.3" x2="583.6" y2="34.2" stroke="#5b3a99" stroke-width="2"/><circle cx="133.2" cy="255.2" r="5" fill="#5b3a99" stroke="#fff" stroke-width="1.2"/><text x="141.2" y="271.2" font-size="11" fill="#5b3a99" font-weight="700">-89,1 mV</text><circle cx="269.3" cy="188.4" r="5" fill="#5b3a99" stroke="#fff" stroke-width="1.2"/><text x="277.3" y="204.4" font-size="11" fill="#5b3a99" font-weight="700">-59,7 mV</text><circle cx="355.1" cy="146.4" r="5" fill="#5b3a99" stroke="#fff" stroke-width="1.2"/><text x="363.1" y="162.4" font-size="11" fill="#5b3a99" font-weight="700">-41,2 mV</text><circle cx="504.2" cy="73.2" r="5" fill="#5b3a99" stroke="#fff" stroke-width="1.2"/><text x="512.2" y="89.2" font-size="11" fill="#5b3a99" font-weight="700">-9,0 mV</text><circle cx="545.8" cy="52.7" r="5" fill="#5b3a99" stroke="#fff" stroke-width="1.2"/><text x="553.8" y="68.7" font-size="11" fill="#5b3a99" font-weight="700">0,0 mV</text><text x="330.0" y="318" font-size="12" text-anchor="middle" font-weight="700">[K⁺] exterior (mM, escala logarítmica)</text><text x="18" y="155.0" font-size="12" text-anchor="middle" font-weight="700" transform="rotate(-90 18 155.0)">E_K (mV)</text><text x="390.7" y="223.2" font-size="11.5" fill="#5b3a99">pendiente: 61,5 mV por cada década</text></svg></figure></div><div class="cero"><div class="tit">Resultado</div>−89,1; −59,7; −41,2; −9,0 y 0 mV.<br><b>Comentario:</b> el potencial de equilibrio depende del <b>logaritmo</b> del cociente de concentraciones: cada vez que [K⁺]<sub>e</sub> se multiplica por 10, E<sub>K</sub> sube 61,5 mV (a 37 ºC). Por eso en escala logarítmica sale una recta. Cuanto menor es el gradiente, menor es el potencial, y si las concentraciones son iguales (140 = 140) no hay gradiente y el potencial es 0. Subir el K⁺ de fuera despolariza la célula.</div><h3>Problema 4 · Potencial de membrana con la ecuación de Goldman</h3><div class="prob"><div class="tit">Enunciado</div>Dados los valores relativos de permeabilidades P<sub>K</sub> : P<sub>Na</sub> : P<sub>Cl</sub> = 1,0 : 0,12 : 0,44 correspondientes a una membrana en reposo, a. Calcular el potencial de membrana que predice la ecuación de Goldman. Tome las concentraciones dadas en la tabla del tema 6. b. ¿Cuál sería el potencial de membrana si las permeabilidades relativas fuesen P<sub>K</sub> : P<sub>Na</sub> : P<sub>Cl</sub> = 1,0 : 12 : 1,44? Considere una temperatura de 20 ºC.</div><p><b>Planteamiento.</b> En la ecuación de Goldman, los cationes van con su concentración exterior arriba, y el Cl⁻, por ser anión, va al revés (la interior arriba). A 20 ºC, <span class="fr"><span>RT</span><span>F</span></span> = 25,26 mV.</p><div class="formula">V<sub>m</sub> = <span class="fr"><span>RT</span><span>F</span></span> · ln <span class="fr"><span>P<sub>K</sub>[K⁺]<sub>e</sub> + P<sub>Na</sub>[Na⁺]<sub>e</sub> + P<sub>Cl</sub>[Cl⁻]<sub>i</sub></span><span>P<sub>K</sub>[K⁺]<sub>i</sub> + P<sub>Na</sub>[Na⁺]<sub>i</sub> + P<sub>Cl</sub>[Cl⁻]<sub>e</sub></span></span></div><p><b>a) Reposo (1 : 0,12 : 0,44).</b></p><div class="formula">V<sub>m</sub> = 25,26 · ln <span class="fr"><span>1·5 + 0,12·150 + 0,44·13</span><span>1·100 + 0,12·15 + 0,44·150</span></span> = 25,26 · ln <span class="fr"><span>28,72</span><span>167,8</span></span> = 25,26 · (−1,765) = −44,6 mV</div><p><b>b) Permeabilidades 1 : 12 : 1,44.</b></p><div class="formula">V<sub>m</sub> = 25,26 · ln <span class="fr"><span>1·5 + 12·150 + 1,44·13</span><span>1·100 + 12·15 + 1,44·150</span></span> = 25,26 · ln <span class="fr"><span>1823,7</span><span>496</span></span> = 25,26 · 1,302 = +32,9 mV</div><div class="cero"><div class="tit">Resultado</div>a) −44,6 mV. b) +32,9 mV.<br><b>Comentario:</b> el potencial de membrana se va hacia el potencial de equilibrio del ion más permeable. En reposo domina el K⁺ y el potencial es negativo; si la permeabilidad al Na⁺ aumenta 100 veces (lo que pasa en el pico del potencial de acción), el potencial se hace positivo y se acerca a E<sub>Na</sub>.</div><h2>3.TEMA 8 · ENERGÉTICA DEL TRANSPORTE</h2><p>Todos los problemas comparan dos energías libres. La que libera la hidrólisis del ATP (o el gradiente de otro ion) tiene que ser mayor, en valor absoluto, que la que cuesta mover el ion en contra de su gradiente.</p><div class="formula">ΔG<sub>ATP</sub> = ΔG°′ + RT · ln <span class="fr"><span>[ADP][P<sub>i</sub>]</span><span>[ATP]</span></span></div><div class="formula">ΔG<sub>transporte</sub> = RT · ln <span class="fr"><span>[ion]<sub>destino</sub></span><span>[ion]<sub>origen</sub></span></span> + zF · (V<sub>destino</sub> − V<sub>origen</sub>)</div><p>El potencial de fuera se toma como 0, y el de dentro es el potencial de membrana. A 37 ºC (310 K), RT = 8,314 · 310 = 2577 J·mol<sup>−1</sup>.</p><h3>Problema 1 · ¿Cuántos Na⁺ puede bombear una ATPasa por cada ATP?</h3><div class="prob"><div class="tit">Enunciado</div>En una célula las concentraciones de ATP, ADP y Pi son 2,25, 0,25 y 1,65 mM, respectivamente. Calcule el cambio de energía libre real de la hidrólisis de 1 mol de ATP en estas condiciones. Las concentraciones intra y extracelulares de Na⁺ son 10 y 100 mM, respectivamente, y su potencial de membrana es de −80 mV. ¿Cuántos iones de Na⁺ podría transportar una hipotética ATPasa por cada molécula de ATP hidrolizada? (R = 8,314 <span class="fr"><span>J</span><span>K·mol</span></span>; T = 37 ºC; F = 96500 C/mol; ΔG°′ de hidrólisis del ATP = −31 kJ/mol.)</div><p><b>1. Energía real de la hidrólisis del ATP.</b></p><div class="formula">ΔG<sub>ATP</sub> = −31000 + 2577 · ln <span class="fr"><span>0,25·10⁻³ · 1,65·10⁻³</span><span>2,25·10⁻³</span></span> = −31000 + 2577 · (−8,60) = −53,2 kJ·mol<sup>−1</sup></div><p><b>2. Energía para sacar 1 mol de Na⁺</b> (de dentro, 10 mM y −80 mV, a fuera, 100 mM y 0 mV):</p><div class="formula">ΔG<sub>Na</sub> = 2577 · ln <span class="fr"><span>100</span><span>10</span></span> + 1 · 96500 · (0 − (−0,080)) = 5934 + 7720 = +13,65 kJ·mol<sup>−1</sup></div><p><b>3. Cociente.</b> <span class="fr"><span>53,2</span><span>13,65</span></span> = 3,9. Con un ATP hay energía para sacar 3,9 Na⁺, pero los iones van enteros: como máximo, 3.</p><div class="cero"><div class="tit">Resultado</div>ΔG<sub>ATP</sub> = −53,2 kJ/mol; sacar un mol de Na⁺ cuesta 13,65 kJ/mol; la ATPasa podría sacar como máximo <b>3 Na⁺ por ATP</b> (justo la estequiometría de la bomba Na⁺/K⁺ ATPasa en cuanto al Na⁺).</div><h3>Problema 2 · Bomba Ca²⁺ ATPasa (PMCA) frente al intercambiador Na⁺/Ca²⁺ (NCX)</h3><div class="prob"><div class="tit">Enunciado</div>En una célula las concentraciones citoplasmáticas de ATP, ADP y Pi son 2,00; 1,50 y 2,20 mM, respectivamente. La concentración de Na⁺ intracelular es de 5 mM y la extracelular de 145 mM. Las concentraciones de Ca²⁺ intra y extracelular son 100 nM y 2 mM, respectivamente. El potencial de membrana es de −60 mV. ¿Qué sistema de expulsión de Ca²⁺ al exterior es más eficiente en esta célula: una ATPasa de Ca²⁺ en la membrana plasmática (estequiometría 1 ATP : 1 Ca²⁺) o un intercambiador 3Na⁺ : 1Ca²⁺? ¿Cuál sería el porcentaje de eficiencia en cada caso? (R = 8,314 <span class="fr"><span>J</span><span>K·mol</span></span>; T = 37 ºC; F = 96500 C/mol; ΔG°′ = −31 kJ/mol.)</div><p><b>1. Energía que da el ATP.</b></p><div class="formula">ΔG<sub>ATP</sub> = −31000 + 2577 · ln <span class="fr"><span>1,50·10⁻³ · 2,20·10⁻³</span><span>2,00·10⁻³</span></span> = −31000 + 2577 · (−6,41) = −47,5 kJ·mol<sup>−1</sup></div><p><b>2. Energía para sacar 1 mol de Ca²⁺</b> (z = 2; de dentro, 10<sup>−7</sup> M y −60 mV, a fuera, 2·10<sup>−3</sup> M y 0 mV):</p><div class="formula">ΔG<sub>Ca</sub> = 2577 · ln <span class="fr"><span>2·10⁻³</span><span>10⁻⁷</span></span> + 2 · 96500 · 0,060 = 25524 + 11580 = +37,1 kJ·mol<sup>−1</sup></div><p><b>3. Bomba Ca²⁺ ATPasa de la membrana plasmática (PMCA).</b> Usa un ATP por cada Ca²⁺. Eficiencia = <span class="fr"><span>energía usada</span><span>energía disponible</span></span> = <span class="fr"><span>37,1</span><span>47,5</span></span> = 0,781 → <b>78,1 %</b>. El resto se disipa como calor.</p>
+<p><b>4. Intercambiador Na⁺/Ca²⁺ (NCX).</b> La energía la da la entrada de 3 Na⁺ a favor de su gradiente (de fuera, 145 mM y 0 mV, a dentro, 5 mM y −60 mV):</p><div class="formula">ΔG<sub>Na</sub> = 2577 · ln <span class="fr"><span>5</span><span>145</span></span> + 1 · 96500 · (−0,060 − 0) = −8678 − 5790 = −14,47 kJ·mol<sup>−1</sup></div><p>Con 3 Na⁺: 3 · (−14,47) = −43,4 kJ. El balance del ciclo es +37,1 − 43,4 = −6,3 kJ: negativo, así que el intercambio es espontáneo. Eficiencia = <span class="fr"><span>37,1</span><span>43,4</span></span> = 0,855 → <b>85,5 %</b>.</p><div class="cero"><div class="tit">Resultado</div>La bomba Ca²⁺ ATPasa (PMCA) aprovecha el 78,1 % de la energía del ATP; el intercambiador Na⁺/Ca²⁺ (NCX) aprovecha el 85,5 % de la energía del gradiente de Na⁺. En esta célula es <b>más eficiente el intercambiador Na⁺/Ca²⁺ (NCX)</b>.<br>Ojo: la eficiencia es la energía que se usa (la del transporte del Ca²⁺) dividida entre la que se dispone (la del ATP o la de los 3 Na⁺), nunca al revés.</div><h3>Problema 3 · ¿Cuántos H⁺ expulsa una ATPasa hacia un pH de 1?</h3><div class="prob"><div class="tit">Enunciado</div>Considere una célula con un potencial de membrana de −50 mV. El pH intracelular es de 7,2 y una ATPasa expulsa H⁺ a un medio extracelular con un pH = 1. ¿Cuántos H⁺ serán expulsados por cada molécula de ATP hidrolizada? Las concentraciones citoplasmáticas de ATP, ADP y Pi son 2,00; 1,50 y 2,20 mM, respectivamente. (R = 8,314 <span class="fr"><span>J</span><span>K·mol</span></span>; T = 37 ºC; F = 96500 C/mol; ΔG°′ = −31 kJ/mol.)</div><p><b>1. Energía del ATP.</b> Las mismas concentraciones que en el problema 2: ΔG<sub>ATP</sub> = −47,5 kJ·mol<sup>−1</sup>.</p>
+<p><b>2. Energía para sacar 1 mol de H⁺.</b> [H⁺] = 10<sup>−pH</sup>: dentro, 10<sup>−7,2</sup> M; fuera, 10<sup>−1</sup> M. El cociente es 10<sup>6,2</sup> (más de un millón de veces más H⁺ fuera).</p><div class="formula">ΔG<sub>H</sub> = 2577 · ln <span class="fr"><span>10⁻¹</span><span>10⁻⁷·²</span></span> + 1 · 96500 · (0 − (−0,050)) = 2577 · 14,28 + 4825 = +41,6 kJ·mol<sup>−1</sup></div><p><b>3. Cociente.</b> <span class="fr"><span>47,5</span><span>41,6</span></span> = 1,14.</p><div class="cero"><div class="tit">Resultado</div>Solo hay energía para expulsar <b>1 H⁺ por cada ATP</b> (1,14 no llega a 2). Contra un gradiente tan enorme (pH 1 fuera), cada H⁺ cuesta casi toda la energía de un ATP; es el caso de la bomba H⁺/K⁺ ATPasa de las células parietales del estómago.</div><h3>Problema 4 · Acumulación de glucosa por el cotransportador SGLT2 y el cotransportador SGLT1</h3><div class="prob"><div class="tit">Enunciado</div>Una célula epitelial del túbulo contorneado proximal de una nefrona tiene una concentración intracelular de Na⁺ de 14 mM, siendo la del líquido tubular de 140 mM. Sabiendo que el potencial de membrana de la célula es de −62 mV: a. ¿Cuál podría ser la razón de concentraciones de la glucosa entre el interior celular y el líquido tubular, por la acción del transportador SGLT2? b. ¿Y por el transportador SGLT1? (R = 8,314 <span class="fr"><span>J</span><span>K·mol</span></span>; T = 37 ºC; F = 96500 C/mol.)</div><p><b>Planteamiento.</b> Los cotransportadores no usan ATP: usan la energía de la entrada de Na⁺ a favor de su gradiente para meter glucosa en contra del suyo. La acumulación máxima se alcanza cuando las dos energías se igualan (equilibrio). El cotransportador SGLT2 mete 1 Na⁺ por glucosa; el cotransportador SGLT1, 2 Na⁺ por glucosa. La glucosa no tiene carga, así que solo tiene término químico.</p>
+<p><b>1. Energía que libera la entrada de 1 mol de Na⁺</b> (de la luz, 140 mM y 0 mV, al interior, 14 mM y −62 mV):</p><div class="formula">ΔG<sub>Na</sub> = 2577 · ln <span class="fr"><span>14</span><span>140</span></span> + 96500 · (−0,062) = −5934 − 5983 = −11,92 kJ·mol<sup>−1</sup></div><p><b>2. Equilibrio.</b> n · ΔG<sub>Na</sub> + RT · ln <span class="fr"><span>[glu]<sub>i</sub></span><span>[glu]<sub>e</sub></span></span> = 0, con n Na⁺ por glucosa.</p><div class="formula">ln <span class="fr"><span>[glu]<sub>i</sub></span><span>[glu]<sub>e</sub></span></span> = <span class="fr"><span>n · 11917</span><span>2577</span></span> = n · 4,62</div><p><b>a) Cotransportador SGLT2 (n = 1):</b> ln = 4,62 → cociente = e<sup>4,62</sup> ≈ 102.<br>
+<b>b) Cotransportador SGLT1 (n = 2):</b> ln = 9,25 → cociente = e<sup>9,25</sup> ≈ 1,04·10<sup>4</sup>.</p><div class="cero"><div class="tit">Resultado</div>a) Cotransportador SGLT2: glucosa unas <b>100 veces</b> más concentrada dentro. b) Cotransportador SGLT1: unas <b>10 000 veces</b>. Con el doble de Na⁺ por glucosa, el cociente se eleva al cuadrado (100² = 10⁴).</div><h3>Problema 5 · Concentración de Ca²⁺ que consigue el intercambiador Na⁺/Ca²⁺ (NCX)</h3><div class="prob"><div class="tit">Enunciado</div>Una célula con una concentración extracelular de Ca²⁺ de 1,2 mM presenta en su membrana el intercambiador NCX. Si las concentraciones extracelular e intracelular de Na⁺ son 140 y 14 mM respectivamente y el potencial de membrana es de −62 mV, ¿qué concentración intracelular de Ca²⁺ puede conseguir el intercambiador?</div><p><b>Planteamiento.</b> El intercambiador Na⁺/Ca²⁺ (NCX) mete 3 Na⁺ por cada Ca²⁺ que saca. En el equilibrio, sacar 1 Ca²⁺ cuesta lo que dan los 3 Na⁺ al entrar (problema 4): 3 · 11,92 = 35,75 kJ.</p><div class="formula">ΔG<sub>Ca</sub> = 2577 · ln <span class="fr"><span>[Ca²⁺]<sub>e</sub></span><span>[Ca²⁺]<sub>i</sub></span></span> + 2 · 96500 · 0,062 = 35750 J &nbsp;→&nbsp; ln <span class="fr"><span>[Ca²⁺]<sub>e</sub></span><span>[Ca²⁺]<sub>i</sub></span></span> = <span class="fr"><span>35750 − 11966</span><span>2577</span></span> = 9,23</div><div class="formula">[Ca²⁺]<sub>i</sub> = <span class="fr"><span>1,2·10⁻³ M</span><span>e<sup>9,23</sup></span></span> = <span class="fr"><span>1,2·10⁻³ M</span><span>1,02·10⁴</span></span> = 1,2·10<sup>−7</sup> M ≈ 120 nM</div><div class="cero"><div class="tit">Resultado</div>El intercambiador Na⁺/Ca²⁺ (NCX) puede bajar el Ca²⁺ intracelular hasta unos <b>120 nM</b>, del orden del Ca²⁺ de reposo de una célula.</div><h2>4.TEMA 10 · PROPIEDADES PASIVAS DE LA MEMBRANA</h2><p>Lo que hay que tener a mano para este tema:</p><div class="formula">C<sub>m</sub> = C<sub>e</sub> · 4πr² &nbsp;&nbsp;&nbsp; Q = C · V &nbsp;&nbsp;&nbsp; ΔV<sub>máx</sub> = I · R<sub>m</sub> &nbsp;&nbsp;&nbsp; τ = R<sub>m</sub> · C<sub>m</sub> &nbsp;&nbsp;&nbsp; λ = √<span class="fr"><span>r<sub>m</sub></span><span>r<sub>a</sub></span></span></div><p>C<sub>e</sub> (capacidad específica) = 1 µF·cm<sup>−2</sup>. La capacidad total es proporcional al área (al tamaño), y la resistencia es inversamente proporcional al número de canales abiertos. Para llegar al voltaje máximo con un pulso cuadrado se tarda unos 4τ.</p><h3>Problema 1 · Cuántos K⁺ salen para llegar a −60 mV</h3><div class="prob"><div class="tit">Enunciado</div>Una célula de 10 μm de diámetro tiene un potencial de membrana inicial de 0 mV. a) ¿Cuántos iones K⁺ deben salir de la misma para que el potencial de membrana cambie a −60 mV? b) Calcular cuánto cambia la concentración de K⁺ en el interior celular. Datos: C<sub>e</sub> = 1 μF/cm², N<sub>A</sub> = 6,022·10²³, carga de un ion: 1,6·10⁻¹⁹ C.</div><p><b>a) 1. Capacidad de la célula.</b> r = 5 µm = 5·10<sup>−4</sup> cm. Área = 4π · (5·10<sup>−4</sup> cm)² = 3,14·10<sup>−6</sup> cm². C<sub>m</sub> = 1 µF·cm<sup>−2</sup> · 3,14·10<sup>−6</sup> cm² = 3,14·10<sup>−12</sup> F = 3,14 pF.</p>
+<p><b>2. Carga.</b> Q = C · ΔV = 3,14·10<sup>−12</sup> F · 0,060 V = 1,885·10<sup>−13</sup> C.</p>
+<p><b>3. Número de iones.</b></p><div class="formula">n = <span class="fr"><span>Q</span><span>carga de un ion</span></span> = <span class="fr"><span>1,885·10⁻¹³ C</span><span>1,6·10⁻¹⁹ C</span></span> = 1,18·10<sup>6</sup> iones K⁺</div><p><b>b) 1. Moles.</b> <span class="fr"><span>1,18·10⁶</span><span>6,022·10²³</span></span> = 1,96·10<sup>−18</sup> mol.</p>
+<p><b>2. Volumen de la célula</b> (en dm³, para que salga en litros): r = 5·10<sup>−5</sup> dm; V = <span class="fr"><span>4</span><span>3</span></span> π r³ = <span class="fr"><span>4</span><span>3</span></span> π · (5·10<sup>−5</sup> dm)³ = 5,24·10<sup>−13</sup> L.</p><div class="formula">Δ[K⁺] = <span class="fr"><span>1,96·10⁻¹⁸ mol</span><span>5,24·10⁻¹³ L</span></span> = 3,74·10<sup>−6</sup> M = 3,74 µM</div><div class="cero"><div class="tit">Resultado</div>a) Salen 1,18·10⁶ iones K⁺. b) La concentración interna de K⁺ baja solo 3,7 µM. Comparado con los 140 mM que hay dentro, es un 0,003 %: para cambiar el potencial basta con mover poquísimos iones, y las concentraciones prácticamente no cambian.</div><h3>Problema 2 · Capacidad y velocidad de cambio de voltaje según el tamaño</h3><div class="prob"><div class="tit">Enunciado</div>Si una célula esférica de 10 μm de diámetro tiene una capacidad eléctrica de 10 pF, a) ¿Cuál sería la capacidad de la célula si su diámetro aumentase a 20 μm? b) ¿En cuál de los dos casos cambiará más rápidamente su voltaje si tienen el mismo número de canales iónicos abiertos en sus membranas? Comente los resultados.</div><p><b>a)</b> La capacidad es proporcional al área, C = C<sub>e</sub> · 4πr², es decir, al cuadrado del diámetro. Si el diámetro se duplica, el área se multiplica por 2² = 4: C = 10 pF · 4 = 40 pF.</p>
+<p><b>b)</b> Con el mismo número de canales abiertos, la resistencia total R<sub>m</sub> es la misma en las dos células. Entonces τ = R<sub>m</sub> · C<sub>m</sub> solo depende de la capacidad: la célula grande tiene una τ 4 veces mayor.</p><div class="cero"><div class="tit">Resultado</div>a) 40 pF. b) Cambia más rápido el voltaje de la célula <b>pequeña</b> (10 µm), con una τ 4 veces menor. Con los mismos canales abiertos, la célula grande tiene que cargar un condensador cuatro veces mayor con la misma corriente, y tarda más.</div><h3>Problema 3 · Cambio máximo de potencial con la ley de Ohm</h3><div class="prob"><div class="tit">Enunciado</div>Si por la membrana de una célula cuya resistencia es de 1 GΩ fluye una corriente iónica de 10 pA, ¿cuál es el valor máximo del cambio de potencial de membrana que se produce?</div><div class="formula">ΔV<sub>máx</sub> = I · R<sub>m</sub> = 10·10<sup>−12</sup> A · 10<sup>9</sup> Ω = 10<sup>−2</sup> V = 10 mV</div><div class="cero"><div class="tit">Resultado</div>10 mV. Es el máximo porque se alcanza cuando el condensador ya está cargado (estado estacionario) y toda la corriente pasa por la resistencia.</div><h3>Problema 4 · Constante de espacio de dos dendritas de distinto grosor</h3><div class="prob"><div class="tit">Enunciado</div>En una neurona dos dendritas tienen la misma resistencia eléctrica de membrana, pero una es dos veces más delgada que otra (r<sub>1</sub> = <span class="fr"><span>r<sub>2</sub></span><span>4</span></span>). Explique en cuál de ellas una señal generada en el extremo apical llegaría con menor decremento al soma y por qué. Si suponemos, en un segundo caso, que las dos dendritas tienen la misma densidad de canales en su membrana, ¿podría saber la relación entre las constantes de longitud de cada dendrita?</div><p><b>Planteamiento.</b> La señal llega con menos decremento a la dendrita con mayor λ. La resistencia axial depende del radio al cuadrado, r<sub>a</sub> = <span class="fr"><span>ρ</span><span>πr²</span></span>, y la resistencia de membrana por unidad de longitud depende del radio, r<sub>m</sub> = <span class="fr"><span>R<sub>m</sub></span><span>2πr</span></span> (R<sub>m</sub> es la resistencia específica, que depende de la densidad de canales).</p>
+<p><b>Primer caso: misma resistencia de membrana (r<sub>m</sub> igual).</b> Solo cambia r<sub>a</sub>. La dendrita delgada tiene más resistencia axial: con r<sub>1</sub> = <span class="fr"><span>r<sub>2</sub></span><span>4</span></span>, r<sub>a1</sub> = <span class="fr"><span>ρ</span><span>π (<span class="fr"><span>r<sub>2</sub></span><span>4</span></span>)²</span></span> = 16 · r<sub>a2</sub>. Como λ = √<span class="fr"><span>r<sub>m</sub></span><span>r<sub>a</sub></span></span>, λ<sub>1</sub> = <span class="fr"><span>λ<sub>2</sub></span><span>√16</span></span> = <span class="fr"><span>λ<sub>2</sub></span><span>4</span></span>. La señal llega con menos decremento por la dendrita <b>gruesa</b>.</p>
+<p><b>Segundo caso: misma densidad de canales (R<sub>m</sub> igual).</b> Entonces r<sub>m</sub> también depende del radio, y queda λ = √<span class="fr"><span>R<sub>m</sub> · r</span><span>2ρ</span></span>, es decir, λ ∝ √r:</p><div class="formula"><span class="fr"><span>λ<sub>1</sub></span><span>λ<sub>2</sub></span></span> = √<span class="fr"><span>r<sub>1</sub></span><span>r<sub>2</sub></span></span> = √<span class="fr"><span>1</span><span>4</span></span> = <span class="fr"><span>1</span><span>2</span></span></div><div class="cero"><div class="tit">Resultado</div>Llega con menor decremento por la dendrita <b>más gruesa</b>, porque su resistencia axial es menor y su λ mayor. Con la misma densidad de canales, λ ∝ √r: si el radio de una es la cuarta parte del de la otra, su λ es la mitad (λ<sub>1</sub> = <span class="fr"><span>λ<sub>2</sub></span><span>2</span></span>).<br>(Si «dos veces más delgada» se toma como la mitad de radio, el resultado sería λ<sub>1</sub> = <span class="fr"><span>λ<sub>2</sub></span><span>√2</span></span> ≈ 0,71 · λ<sub>2</sub>.)</div><h3>Problema 5 · Qué célula responde antes, cuál es mayor y cuál tiene más canales</h3><div class="prob"><div class="tit">Enunciado</div>Suponga que tenemos dos células (A y B). En la célula A la resistencia de la membrana y la capacidad tienen los siguientes valores: R<sub>m</sub> = 1·10⁹ Ω y C<sub>m</sub> = 5 pF. En la célula B, al aplicar un pulso cuadrado de corriente, registramos un cambio de potencial exponencial que tarda 1 ms en llegar a su valor máximo. Razonar: a. ¿Cuál de las dos células cambiará más rápido su potencial en respuesta a un estímulo? b. Si la R<sub>m</sub> de la célula B es de 0,5·10⁹ Ω, ¿cuál de las dos células tiene mayor tamaño, y cuál mayor número de canales iónicos abiertos en reposo? Nota: se puede asumir que para llegar al máximo se tarda aproximadamente 4τ.</div><p><b>a)</b> τ<sub>A</sub> = 10<sup>9</sup> Ω · 5·10<sup>−12</sup> F = 5·10<sup>−3</sup> s = 5 ms. Para B: 4τ<sub>B</sub> = 1 ms → τ<sub>B</sub> = 0,25 ms. La célula B tiene una τ 20 veces menor: cambia más rápido su potencial.</p>
+<p><b>b) Tamaño.</b> C<sub>B</sub> = <span class="fr"><span>τ<sub>B</sub></span><span>R<sub>B</sub></span></span> = <span class="fr"><span>0,25·10⁻³ s</span><span>0,5·10⁹ Ω</span></span> = 0,5 pF. C<sub>A</sub> = 5 pF. Como la capacidad es proporcional al área, la célula A tiene 10 veces más superficie: <b>A es mayor</b>.</p>
+<p><b>Canales.</b> La resistencia es inversamente proporcional al número de canales abiertos. R<sub>B</sub> (0,5 GΩ) &lt; R<sub>A</sub> (1 GΩ): B tiene el doble de canales abiertos en total, y eso que es 10 veces más pequeña. Por unidad de área tiene unas 20 veces más.</p><div class="cero"><div class="tit">Resultado</div>a) La célula B (τ = 0,25 ms frente a 5 ms). b) La célula A es mayor (5 pF frente a 0,5 pF, 10 veces más área); la célula B tiene más canales abiertos en reposo (menor resistencia, el doble de canales en una célula 10 veces más pequeña).</div><h3>Problema 6 · Dos células con la misma resistencia y distinta capacidad</h3><div class="prob"><div class="tit">Enunciado</div>A dos células (A y B) con los siguientes parámetros eléctricos: A: R<sub>m</sub> 1 GΩ, C<sub>m</sub> 10 pF; y B: R<sub>m</sub> 1 GΩ, C<sub>m</sub> 30 pF, se les inyecta un pulso de corriente de 10 pA. a. ¿En qué célula se alcanzará el potencial máximo más rápidamente? b. ¿Cuál es el valor de la constante de tiempo en cada una? c. ¿Cuál será el valor del potencial de membrana máximo que se alcance si ambas tienen un potencial de reposo de −90 mV?</div><p><b>b)</b> τ<sub>A</sub> = 10<sup>9</sup> Ω · 10·10<sup>−12</sup> F = 10<sup>−2</sup> s = 10 ms. τ<sub>B</sub> = 10<sup>9</sup> Ω · 30·10<sup>−12</sup> F = 3·10<sup>−2</sup> s = 30 ms.</p>
+<p><b>a)</b> El máximo se alcanza en unos 4τ: 40 ms en A y 120 ms en B. Llega antes la célula A.</p>
+<p><b>c)</b> El cambio máximo solo depende de la corriente y de la resistencia, que son iguales en las dos: ΔV<sub>máx</sub> = I · R<sub>m</sub> = 10·10<sup>−12</sup> A · 10<sup>9</sup> Ω = 10 mV.</p><div class="formula">V<sub>máx</sub> = V<sub>reposo</sub> + ΔV<sub>máx</sub> = −90 mV + 10 mV = −80 mV</div><div class="cero"><div class="tit">Resultado</div>a) La célula A. b) τ<sub>A</sub> = 10 ms; τ<sub>B</sub> = 30 ms. c) Las dos llegan a −80 mV: la célula A llega antes, pero las dos alcanzan el mismo valor porque tienen la misma resistencia de membrana. La capacidad cambia la velocidad, no el valor final.</div><h3>Problema 7 · Constante de espacio de dos dendritas</h3><div class="prob"><div class="tit">Enunciado</div>En una dendrita A, el cambio de potencial que se registra tras la inyección de un pulso cuadrado de corriente decae al 37 % del valor máximo a una distancia de 0,5 mm. Si una segunda dendrita B tiene una resistencia axial (r<sub>a</sub>) de 8 kΩ/cm y una resistencia de membrana (r<sub>m</sub>) de 2 kΩ·cm, calcular: a. La constante de espacio para cada dendrita indicando cuál de las dos dendritas conduce mejor. b. Si la resistencia de fuga y la resistividad del medio son iguales para ambas fibras, indicar cuál de las dos dendritas tendrá una sección mayor.</div><p><b>a)</b> λ es, por definición, la distancia a la que el voltaje cae al 37 % de su valor: λ<sub>A</sub> = 0,5 mm = 0,05 cm.</p><div class="formula">λ<sub>B</sub> = √<span class="fr"><span>r<sub>m</sub></span><span>r<sub>a</sub></span></span> = √<span class="fr"><span>2 kΩ·cm</span><span>8 kΩ·cm⁻¹</span></span> = √<span class="fr"><span>1</span><span>4</span></span> cm = 0,5 cm = 5 mm</div><p>La dendrita B tiene una λ 10 veces mayor: conduce mejor.</p>
+<p><b>b)</b> Con la misma resistencia específica de membrana y la misma resistividad, λ ∝ √r (problema 4). Así, <span class="fr"><span>r<sub>B</sub></span><span>r<sub>A</sub></span></span> = (<span class="fr"><span>λ<sub>B</sub></span><span>λ<sub>A</sub></span></span>)² = 10² = 100.</p><div class="cero"><div class="tit">Resultado</div>a) λ<sub>A</sub> = 0,5 mm y λ<sub>B</sub> = 5 mm: conduce mejor la dendrita B. b) La dendrita B tiene mayor sección: su radio es 100 veces el de A.</div><h3>Problema 8 · Constantes de tiempo y número de canales</h3><div class="prob"><div class="tit">Enunciado</div>Una célula esférica A tiene una R<sub>m</sub> de 4,5 kΩ y un valor de capacidad de 20 nF. Otra célula esférica B tarda 0,1 ms en llegar al voltaje máximo tras la aplicación de un pulso cuadrado de corriente. Con estos datos, calcular: a. La constante de tiempo para cada una de las células, indicando la célula que alcanzará antes el valor de voltaje máximo. b. Si las dos células tienen el mismo tamaño, comentar las diferencias que presentan respecto al número de canales.</div><p><b>a)</b> τ<sub>A</sub> = 4,5·10<sup>3</sup> Ω · 20·10<sup>−9</sup> F = 9·10<sup>−5</sup> s = 90 µs. Para B: 4τ<sub>B</sub> = 0,1 ms → τ<sub>B</sub> = 0,025 ms = 25 µs. La célula B llega antes al máximo.</p>
+<p><b>b)</b> Si tienen el mismo tamaño, tienen la misma capacidad (20 nF). Entonces R<sub>B</sub> = <span class="fr"><span>τ<sub>B</sub></span><span>C</span></span> = <span class="fr"><span>25·10⁻⁶ s</span><span>20·10⁻⁹ F</span></span> = 1,25 kΩ, frente a los 4,5 kΩ de A. Como la resistencia es inversamente proporcional al número de canales abiertos, B tiene unas <span class="fr"><span>4,5</span><span>1,25</span></span> = 3,6 veces más canales abiertos.</p><div class="cero"><div class="tit">Resultado</div>a) τ<sub>A</sub> = 90 µs y τ<sub>B</sub> = 25 µs: la célula B alcanza antes el voltaje máximo. b) Con el mismo tamaño, la célula B tiene menor resistencia de membrana y, por tanto, más canales abiertos (unas 3,6 veces más).</div><h3>Problema 9 · Conductancia específica, resistencia específica y τ</h3><div class="prob"><div class="tit">Enunciado</div>Supongamos una célula con un diámetro de 10 μm cuya membrana contiene canales selectivos para K⁺ con una conductancia unitaria de 20 pS. Si en promedio 0,5 canales están abiertos por micrómetro cuadrado, calcular: a. La conductancia específica; b. La resistencia específica; c. La constante de tiempo de la membrana.</div><p><b>a)</b> g<sub>m</sub> = densidad de canales abiertos × conductancia de un canal = 0,5 canales·µm<sup>−2</sup> · 20 pS = 10 pS·µm<sup>−2</sup>. Pasado a cm² (1 cm² = 10<sup>8</sup> µm²): g<sub>m</sub> = 10·10<sup>−12</sup> S · 10<sup>8</sup> cm<sup>−2</sup> = 10<sup>−3</sup> S·cm<sup>−2</sup> = 1 mS·cm<sup>−2</sup>.</p>
+<p><b>b)</b> R<sub>m</sub> = <span class="fr"><span>1</span><span>g<sub>m</sub></span></span> = <span class="fr"><span>1</span><span>10⁻³ S·cm⁻²</span></span> = 10<sup>3</sup> Ω·cm² = 1 kΩ·cm².</p>
+<p><b>c)</b> Con valores específicos, el área se cancela y τ no depende del tamaño:</p><div class="formula">τ = R<sub>m</sub> · C<sub>e</sub> = 10<sup>3</sup> Ω·cm² · 10<sup>−6</sup> F·cm<sup>−2</sup> = 10<sup>−3</sup> s = 1 ms</div><p>Comprobación con valores totales: área = 4π · (5·10<sup>−4</sup> cm)² = 3,14·10<sup>−6</sup> cm²; C = 3,14 pF; R = <span class="fr"><span>10³ Ω·cm²</span><span>3,14·10⁻⁶ cm²</span></span> = 3,2·10<sup>8</sup> Ω; τ = 3,2·10<sup>8</sup> · 3,14·10<sup>−12</sup> = 1 ms.</p><div class="cero"><div class="tit">Resultado</div>a) g<sub>m</sub> = 10⁻³ S·cm⁻² (1 mS·cm⁻²). b) R<sub>m</sub> = 10³ Ω·cm² (1 kΩ·cm²). c) τ = 1 ms.</div><h2>5.TEMA 11 · POTENCIAL DE ACCIÓN</h2><h3>Problema 1 · Cuántos Na⁺ entran en un potencial de acción y cuánto ATP cuesta</h3><div class="prob"><div class="tit">Enunciado</div>En una neurona de 15 pF de capacidad eléctrica cuyo umbral para generar un potencial de acción está a −45 mV y alcanza un potencial máximo de +60 mV, indique: a. ¿Cuántos iones de sodio pasan del exterior al interior celular durante cada potencial de acción? b. Si la neurona genera cada hora 50 000 potenciales de acción, ¿cuántos moles de ATP harán falta para restituir los gradientes iónicos? Utilice la estequiometría normal de la bomba de Na/K. (N<sub>A</sub> = 6,022·10²³; carga elemental: 1,6·10⁻¹⁹ C.)</div><p><b>a) Planteamiento.</b> En la despolarización (del umbral al pico), la carga que carga el condensador de la membrana la aportan los Na⁺ que entran.</p>
+<p><b>1. Cambio de voltaje.</b> ΔV = +60 − (−45) = 105 mV = 0,105 V.</p>
+<p><b>2. Carga.</b> Q = C · ΔV = 15·10<sup>−12</sup> F · 0,105 V = 1,575·10<sup>−12</sup> C.</p><div class="formula">n = <span class="fr"><span>1,575·10⁻¹² C</span><span>1,6·10⁻¹⁹ C</span></span> = 9,84·10<sup>6</sup> iones Na⁺ por potencial de acción</div><p><b>b) 1. Na⁺ que entran en una hora.</b> 9,84·10<sup>6</sup> · 50 000 = 4,92·10<sup>11</sup> Na⁺.</p>
+<p><b>2. ATP.</b> La bomba Na⁺/K⁺ ATPasa saca 3 Na⁺ (y mete 2 K⁺) por cada ATP: <span class="fr"><span>4,92·10¹¹</span><span>3</span></span> = 1,64·10<sup>11</sup> moléculas de ATP.</p><div class="formula">moles de ATP = <span class="fr"><span>1,64·10¹¹</span><span>6,022·10²³</span></span> = 2,72·10<sup>−13</sup> mol de ATP por hora</div><div class="cero"><div class="tit">Resultado</div>a) Entran unos 9,8·10⁶ Na⁺ por potencial de acción. b) Hacen falta 2,7·10⁻¹³ moles de ATP por hora.<br>Es un cálculo mínimo: supone que solo entra el Na⁺ justo para cargar la membrana. En realidad entra algo más, porque a la vez sale K⁺.</div><h2>6.TEMA 12 · CONDUCCIÓN DEL POTENCIAL DE ACCIÓN</h2><h3>Problema 1 · Velocidad, diámetro y constante de espacio</h3><div class="prob"><div class="tit">Enunciado</div>Dos axones con membranas con las mismas propiedades conducen el potencial de acción con velocidades de A = 50 m/s y B = 80 m/s. Si su mielinización es similar, a. ¿Cuál de ellos tiene mayor diámetro? b. ¿Cuál de ellos tiene una constante de espacio más pequeña?</div><p><b>a)</b> En axones con las mismas propiedades de membrana y una mielinización parecida, la velocidad de conducción aumenta con el diámetro (en las fibras mielínicas, de forma casi proporcional). Un diámetro mayor reduce la resistencia axial, r<sub>a</sub> = <span class="fr"><span>ρ</span><span>πr²</span></span>: la corriente local avanza más fácilmente y despolariza antes el nodo de Ranvier siguiente. El axón B, más rápido, es el de <b>mayor diámetro</b>.</p>
+<p><b>b)</b> λ = √<span class="fr"><span>r<sub>m</sub></span><span>r<sub>a</sub></span></span> y, con las mismas propiedades de membrana, λ ∝ √r. El axón A, más delgado, tiene mayor resistencia axial y la <b>constante de espacio más pequeña</b>: la corriente se disipa en menos distancia.</p><div class="cero"><div class="tit">Resultado</div>a) El axón B (80 m/s) tiene mayor diámetro. b) El axón A (50 m/s) tiene la constante de espacio más pequeña.</div><h3>Problema 2 · Tiempo de un nodo a otro frente a la duración del potencial de acción</h3><div class="prob"><div class="tit">Enunciado</div>Considere una fibra mielínica que conduce a 100 m/s y cuya distancia internodal es de 1,5 mm (valores propios de una fibra motora de 18 μm de diámetro). a. Teóricamente, ¿cuánto tiempo tardaría un potencial de acción en propagarse de un nodo a otro contiguo? b. Compare el valor obtenido anteriormente con el tiempo que tarda en producirse un potencial de acción. ¿Qué conclusión sacaría de este análisis?</div><div class="formula">a) &nbsp; t = <span class="fr"><span>distancia</span><span>velocidad</span></span> = <span class="fr"><span>1,5·10⁻³ m</span><span>100 m·s⁻¹</span></span> = 1,5·10<sup>−5</sup> s = 15 µs</div><p><b>b)</b> Un potencial de acción dura 1–2 ms, unas 100 veces más que lo que tarda la señal en ir de un nodo al siguiente (15 µs). Dicho de otra forma: mientras un nodo está todavía en su potencial de acción, la señal ya ha recorrido 1 ms · 100 m·s<sup>−1</sup> = 10 cm, es decir, unos 65 internodos.</p><div class="cero"><div class="tit">Resultado</div>a) 15 µs. b) El paso por el internodo es casi instantáneo comparado con el potencial de acción (15 µs frente a 1–2 ms). Conclusiones: (1) lo que limita la velocidad no es el viaje por el internodo, sino el <b>retraso en cada nodo</b>, el tiempo que tardan en abrirse los canales de Na⁺ voltaje-dependientes y en llegar al umbral; (2) en cada momento el potencial de acción no ocupa un solo nodo: hay <b>muchos nodos despolarizados a la vez</b> a lo largo del axón.</div><script data-fracciones>/* Fracciones verticales dentro de los dibujos SVG de los apuntes de Biofísica.
+   Regla de Javier: ninguna fracción en horizontal ("a/b"); siempre numerador arriba, raya y denominador abajo.
+   Este script busca en cada <text> de los SVG las fracciones escritas con "/" y las redibuja apiladas.
+   Se ejecuta al abrir el HTML (también al imprimirlo a PDF con Chrome). */
+(function () {
+  const NS = 'http://www.w3.org/2000/svg';
+  // Barras que NO son fracciones: unidades, parejas de iones, palabras alternativas, rótulos de aparatos
+  const NO_L = /^(kJ|J|cal|kcal|mEq|osmol|mOsm|mmol|mol|µF|μF|mV|V|m|km|Ω|Ag|VOLTS|TIME|A|sim|AMPc|AUTOINMUNE|INTERSTICIO|digital|túbulo|motores|ar)$/;
+  const NO_R = /^(mol|L|cm|cm²|s|ms|h|div|DIV|AgCl|D|m|antiporte|GMPc|TÓXICA|SANGRE|ouabaína|intestino|sensitivos|R)$/;
+  const ION = /[⁺⁻]$/;
+
+  function runsOf(t) {
+    const out = [];
+    t.childNodes.forEach(n => {
+      if (n.nodeType === 3) for (const ch of n.nodeValue) out.push({ ch, sub: null });
+      else if (n.nodeName === 'tspan') for (const ch of n.textContent) out.push({ ch, sub: { shift: n.getAttribute('baseline-shift'), size: n.getAttribute('font-size') } });
+    });
+    return out;
+  }
+  const isStop = c => /[\s=,;:+«»<]/.test(c) || c === '\u2009' || c === '\u00a0';
+  function leftOp(R, k) {
+    let j = k - 1; while (j >= 0 && /\s/.test(R[j].ch)) j--;
+    const end = j + 1;
+    while (j >= 0) {
+      const c = R[j].ch;
+      if (c === ')' || c === ']') { const o = c === ')' ? '(' : '['; let d = 0; let jj = j; for (; jj >= 0; jj--) { if (R[jj].ch === c) d++; else if (R[jj].ch === o && --d === 0) break; } if (jj < 0) break; j = jj - 1; continue; }
+      if (c === ',' && j > 0 && /\d/.test(R[j - 1].ch) && R[j + 1] && /\d/.test(R[j + 1].ch)) { j--; continue; }
+      if (isStop(c) || c === '(' || c === '[' || c === '/') break;
+      j--;
+    }
+    return [j + 1, end];
+  }
+  function rightOp(R, k) {
+    let j = k + 1; while (j < R.length && /\s/.test(R[j].ch)) j++;
+    const start = j;
+    while (j < R.length) {
+      const c = R[j].ch;
+      if (c === '(' || c === '[') { const cl = c === '(' ? ')' : ']'; let d = 0; let jj = j; for (; jj < R.length; jj++) { if (R[jj].ch === c) d++; else if (R[jj].ch === cl && --d === 0) break; } if (jj >= R.length) break; j = jj + 1; continue; }
+      if (c === ',' && /\d/.test((R[j - 1] || {}).ch || '') && R[j + 1] && /\d/.test(R[j + 1].ch)) { j++; continue; }
+      if (isStop(c) || c === ')' || c === ']' || c === '/') break;
+      j++;
+    }
+    while (j > start && /[.,;:]/.test(R[j - 1].ch)) j--;
+    return [start, j];
+  }
+  const txt = a => a.map(r => r.ch).join('');
+  function unwrap(a) {
+    const s = txt(a);
+    if (s[0] === '(' && s[s.length - 1] === ')') { let d = 0; for (let i = 0; i < s.length; i++) { d += s[i] === '(' ? 1 : s[i] === ')' ? -1 : 0; if (d === 0 && i < s.length - 1) return a; } return a.slice(1, -1); }
+    return a;
+  }
+
+  function mkText(t, runs, x, y, anchor, scale) {
+    const e = document.createElementNS(NS, 'text');
+    for (const at of t.attributes) if (!['x', 'y', 'text-anchor', 'transform', 'dx', 'dy'].includes(at.name)) e.setAttribute(at.name, at.value);
+    e.setAttribute('x', x); e.setAttribute('y', y); e.setAttribute('text-anchor', anchor);
+    if (scale) e.setAttribute('font-size', scale);
+    let i = 0;
+    while (i < runs.length) {
+      const s = runs[i].sub; let j = i; while (j < runs.length && JSON.stringify(runs[j].sub) === JSON.stringify(s)) j++;
+      const piece = txt(runs.slice(i, j));
+      if (s) { const sp = document.createElementNS(NS, 'tspan'); if (s.shift) sp.setAttribute('baseline-shift', s.shift); if (s.size) sp.setAttribute('font-size', s.size); sp.textContent = piece; e.append(sp); }
+      else e.append(document.createTextNode(piece));
+      i = j;
+    }
+    return e;
+  }
+
+  function convert(t) {
+    if (t.closest('[data-nofrac]')) return;
+    let R = runsOf(t);
+    const segs = []; let last = 0, any = false;
+    for (let k = 0; k < R.length; k++) {
+      if (R[k].ch !== '/') continue;
+      const [a, a2] = leftOp(R, k), [b1, b] = rightOp(R, k);
+      const L = txt(R.slice(a, a2)).trim(), Rt = txt(R.slice(b1, b)).trim();
+      if (!L || !Rt || a < last || NO_L.test(L.split(/[·\s]/).pop()) && NO_R.test(Rt) || ION.test(L) || NO_R.test(Rt) && !/^(\d|Δ|d|1)/.test(L) || L === 'Ω' || /Ω$/.test(L) && Rt === 'cm') continue;
+      if (L === 'productos' && Rt === 'reactivos') { /* fracción de verdad */ }
+      // exponente e^(x/y): se dibuja pequeño y subido
+      let exp = false, aa = a, bb = b;
+      if (a >= 2 && R[a - 1].ch === '(' && R[a - 2].ch === '^' && R[b] && R[b].ch === ')') { exp = true; aa = a - 2; bb = b + 1; }
+      segs.push({ plain: R.slice(last, aa) });
+      segs.push({ num: unwrap(R.slice(a, a2)), den: unwrap(R.slice(b1, b)), exp });
+      last = bb; k = bb - 1; any = true;
+    }
+    if (!any) return;
+    segs.push({ plain: R.slice(last) });
+    const cs = getComputedStyle(t);
+    const fs = parseFloat(cs.fontSize) || 12;
+    const anchor = cs.textAnchor || 'start';
+    const x = parseFloat(t.getAttribute('x')) || 0, y = parseFloat(t.getAttribute('y')) || 0;
+    const g = document.createElementNS(NS, 'g');
+    if (t.getAttribute('transform')) g.setAttribute('transform', t.getAttribute('transform'));
+    t.replaceWith(g);
+    const color = cs.fill && cs.fill !== 'none' ? cs.fill : '#222';
+    const pad = fs * 0.18;
+    const items = [];
+    for (const s of segs) {
+      if (s.plain) { if (!s.plain.length) continue; const e = mkText(t, s.plain, 0, y, 'start'); g.append(e); items.push({ e, w: e.getComputedTextLength() }); }
+      else {
+        const sz = s.exp ? fs * 0.72 : fs;
+        const n = mkText(t, s.num, 0, 0, 'middle', s.exp ? sz : null), d = mkText(t, s.den, 0, 0, 'middle', s.exp ? sz : null);
+        g.append(n, d);
+        const w = Math.max(n.getComputedTextLength(), d.getComputedTextLength()) + 2 * pad;
+        const ln = document.createElementNS(NS, 'line'); g.append(ln);
+        items.push({ frac: true, n, d, ln, w: w + pad, wf: w, sz, exp: s.exp });
+      }
+    }
+    const W = items.reduce((s, i) => s + i.w, 0);
+    let cx = anchor === 'middle' ? x - W / 2 : anchor === 'end' ? x - W : x;
+    for (const it of items) {
+      if (!it.frac) { it.e.setAttribute('x', cx); cx += it.w; continue; }
+      const mid = cx + it.w / 2;
+      const bar = it.exp ? y - fs * 0.95 : y - fs * 0.32;
+      const hasSub = el => !!el.querySelector('tspan[baseline-shift]');
+      it.n.setAttribute('x', mid); it.n.setAttribute('y', bar - it.sz * (hasSub(it.n) ? 0.42 : 0.22));
+      it.d.setAttribute('x', mid); it.d.setAttribute('y', bar + it.sz * 0.86);
+      it.ln.setAttribute('x1', mid - it.wf / 2); it.ln.setAttribute('x2', mid + it.wf / 2);
+      it.ln.setAttribute('y1', bar); it.ln.setAttribute('y2', bar);
+      it.ln.setAttribute('stroke', color); it.ln.setAttribute('stroke-width', Math.max(0.8, fs / 14));
+      cx += it.w;
+    }
+  }
+  function run() {
+    // subíndices de los dibujos: Chrome los baja demasiado al imprimir
+    document.querySelectorAll('svg tspan[baseline-shift="sub"]').forEach(t => t.setAttribute('baseline-shift', '-0.22em'));
+    document.querySelectorAll('svg text').forEach(t => { try { convert(t); } catch (e) {} }); }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run); else run();
+})();
+</script>
+<script data-paginar>/* Paginador de los apuntes (A4). Reglas:
+   1. Todo va en su orden: nunca se adelanta texto por delante de un dibujo.
+   2. Nada se parte: ni párrafo, ni fórmula, ni recuadro, ni dibujo.
+   3. Cada punto (h2) empieza en página nueva; la primera página es solo título + índice.
+   4. Cada apartado (h3) va pegado a su texto de entrada y a su primer dibujo: si no cabe
+      entero en lo que queda de página, pasa entero a la siguiente.
+   5. El hueco que queda al final de una página se rellena agrandando los dibujos de esa
+      página; si aún sobra un poco, se reparte el aire entre los bloques.
+   Se ejecuta al cargar, antes de imprimir. */
+(function () {
+  function run() {
+    var body = document.body;
+    body.style.margin = '0'; body.style.padding = '0'; body.style.width = '170mm';
+    var probe = document.createElement('div');
+    probe.style.cssText = 'height:250mm;position:absolute;visibility:hidden';
+    body.appendChild(probe);
+    var H = probe.getBoundingClientRect().height;
+    body.removeChild(probe);
+
+    Array.prototype.slice.call(body.querySelectorAll('div.bloque')).forEach(function (b) {
+      while (b.firstChild) b.parentNode.insertBefore(b.firstChild, b);
+      b.parentNode.removeChild(b);
+    });
+    var units = Array.prototype.slice.call(body.children).filter(function (e) {
+      return !/^(SCRIPT|STYLE|LINK|META)$/.test(e.tagName) && !e.classList.contains('pagina');
+    });
+    units.forEach(function (u) { body.removeChild(u); });
+    var scripts = Array.prototype.slice.call(body.children);
+
+    function isHead(u) { return /^H[1-4]$/.test(u.tagName); }
+    function isFig(u) { return u.tagName === 'FIGURE'; }
+    function isFloat(u) {
+      return isFig(u) || u.tagName === 'TABLE' || /\b(caja|pend|cero|prob|indice)\b/.test(u.className);
+    }
+
+    // ---- bloques ----
+    var blocks = [], i = 0;
+    while (i < units.length) {
+      var u = units[i];
+      if (u.tagName === 'H2' || u.tagName === 'H1') {
+        blocks.push({ items: [u], h2: u.tagName === 'H2' }); i++;
+        continue;
+      }
+      if (isHead(u)) {
+        // h3 + texto de entrada + primer dibujo (como mucho 4 piezas)
+        var g = [u], k = i + 1;
+        while (k < units.length && g.length < 5 && !isHead(units[k])) {
+          g.push(units[k]); k++;
+          if (isFloat(units[k - 1])) break;
+        }
+        if (!isFloat(g[g.length - 1])) g = g.slice(0, 2);   // sin dibujo cerca: título + 1 párrafo
+        blocks.push({ items: g, sub: true, alt: [u, units[i + 1]].filter(Boolean) });
+        i += g.length; continue;
+      }
+      blocks.push({ items: [u] }); i++;
+    }
+    // un h2 siempre va con el bloque que le sigue
+    for (var b = blocks.length - 2; b >= 0; b--) {
+      if (blocks[b].h2) {
+        var nx = blocks[b + 1];
+        blocks[b] = { items: blocks[b].items.concat(nx.items), h2: true, alt: blocks[b].items.concat(nx.alt || nx.items.slice(0, 1)) };
+        blocks.splice(b + 1, 1);
+      }
+    }
+
+    // ---- paginado ----
+    var page, pages = [];
+    function newPage(finSeccion) {
+      if (page) page._fin = !!finSeccion;
+      page = document.createElement('div');
+      page.className = 'pagina';
+      page.style.cssText = 'height:' + H + 'px;overflow:hidden;break-after:page;page-break-after:always;display:flow-root';
+      body.insertBefore(page, scripts[0] || null);
+      page._bloques = [];
+      pages.push(page);
+    }
+    function fits() { return page.scrollHeight <= H + 0.5; }
+    function put(list) {
+      list.forEach(function (x) { page.appendChild(x); });
+      if (fits()) return true;
+      list.forEach(function (x) { page.removeChild(x); });
+      return false;
+    }
+    function empty() { return page.children.length === 0; }
+    function escala(fig, f) {
+      fig.querySelectorAll('svg, img').forEach(function (el) {
+        if (el._w0 === undefined) el._w0 = el.getBoundingClientRect().width;
+        el.style.width = (el._w0 * f) + 'px'; el.style.maxWidth = 'none'; el.style.maxHeight = 'none'; el.style.height = 'auto';
+      });
+    }
+    function reducirHasta(list, min) {   // reduce los dibujos del bloque hasta que quepa
+      var figs = list.filter(isFig);
+      if (!figs.length) return false;
+      list.forEach(function (x) { page.appendChild(x); });
+      for (var f = 0.95; f >= min - 1e-6; f -= 0.05) {
+        figs.forEach(function (x) { escala(x, f); });
+        if (fits()) return true;
+      }
+      figs.forEach(function (x) { escala(x, 1); });
+      list.forEach(function (x) { page.removeChild(x); });
+      return false;
+    }
+    function colocar(list) {
+      if (put(list) || reducirHasta(list, 0.85)) { page._bloques.push(list); return true; }
+      return false;
+    }
+
+    newPage();
+    blocks.forEach(function (bl) {
+      if (bl.h2 && !empty()) newPage(true);
+      if (colocar(bl.items)) return;
+      if (!empty()) {
+        newPage(false);
+        if (colocar(bl.items)) return;
+      }
+      // no cabe ni en una página entera: se separa en piezas
+      var piezas = bl.items.slice();
+      while (piezas.length) {
+        var x = piezas.shift();
+        if (colocar([x])) continue;
+        if (!empty()) { newPage(false); if (colocar([x])) continue; }
+        if (!reducirHasta([x], 0.4)) { page.appendChild(x); page._bloques.push([x]); }
+      }
+    });
+    page._fin = true;
+
+    // ---- final de punto con muy poco: se intenta meter en la página anterior reduciendo sus dibujos ----
+    for (var q = 1; q < pages.length; q++) {
+      var pg = pages[q], prev = pages[q - 1];
+      if (!pg._fin || prev._fin || !pg.children.length) continue;
+      var ult = pg.lastElementChild; if (ult.getBoundingClientRect().bottom - pg.getBoundingClientRect().top > H * 0.35) continue;
+      var hijos = Array.prototype.slice.call(pg.children);
+      page = prev;
+      hijos.forEach(function (x) { prev.appendChild(x); });
+      var figsP = Array.prototype.filter.call(prev.children, isFig), ok = fits();
+      for (var f3 = 0.97; !ok && f3 >= 0.6 && figsP.length; f3 -= 0.03) {
+        figsP.forEach(function (fg) { escala(fg, f3); });
+        ok = fits();
+      }
+      if (ok) {
+        prev._bloques = prev._bloques.concat(pg._bloques); prev._fin = true;
+        pg.parentNode.removeChild(pg); pages.splice(q, 1); q--;
+      } else {
+        figsP.forEach(function (fg) { escala(fg, 1); });
+        hijos.forEach(function (x) { pg.appendChild(x); });
+      }
+    }
+
+    // ---- rellenar huecos ----
+    pages.forEach(function (p) {
+      page = p;
+      if (!p.children.length) return;
+      var figs = Array.prototype.filter.call(p.children, isFig);
+      var inner = p.clientWidth;
+      // límite de cada figura: que su contenido no pase del ancho de la página
+      var fmax = 1.8;
+      figs.forEach(function (fg) {
+        var els = fg.querySelectorAll('svg, img');
+        if (!els.length) return;
+        var l = 1e9, r = -1e9;
+        els.forEach(function (el) { var bb = el.getBoundingClientRect(); l = Math.min(l, bb.left); r = Math.max(r, bb.right); });
+        var cs = getComputedStyle(fg);
+        var disp = inner - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight) - parseFloat(cs.borderLeftWidth) * 2 - 4;
+        fmax = Math.min(fmax, disp / Math.max(1, r - l));
+      });
+      if (figs.length && fmax > 1.02) {
+        var lo = 1, hi = fmax;
+        for (var n = 0; n < 12; n++) {
+          var mid = (lo + hi) / 2;
+          figs.forEach(function (fg) { escala(fg, mid * (fg._f || 1)); });
+          if (fits()) lo = mid; else hi = mid;
+        }
+        figs.forEach(function (fg) { escala(fg, lo * (fg._f || 1)); });
+      }
+      // seguridad: si por lo que sea se pasa, se reducen los dibujos de la página hasta que quepa
+      if (!fits()) {
+        var todas = Array.prototype.filter.call(p.children, isFig);
+        var f2 = 1;
+        while (!fits() && f2 > 0.5 && todas.length) {
+          f2 -= 0.03;
+          todas.forEach(function (fg) {
+            fg.querySelectorAll('svg, img').forEach(function (el) {
+              var w = el.getBoundingClientRect().width;
+              if (el._wb === undefined) el._wb = w;
+              el.style.width = (el._wb * f2) + 'px'; el.style.maxWidth = 'none'; el.style.maxHeight = 'none'; el.style.height = 'auto';
+            });
+          });
+        }
+      }
+      // aire repartido entre bloques (solo en páginas que siguen dentro del mismo punto)
+      if (p._fin) return;
+      var bls = p._bloques;
+      if (bls.length < 2) return;
+      var esp = [];
+      for (var k = 1; k < bls.length; k++) {
+        var sp = document.createElement('div');
+        sp.style.height = '0px';
+        p.insertBefore(sp, bls[k][0]);
+        esp.push(sp);
+      }
+      var lo2 = 0, hi2 = Math.min(H * 0.035, H * 0.15 / esp.length);
+      for (var m = 0; m < 12; m++) {
+        var md = (lo2 + hi2) / 2;
+        esp.forEach(function (s) { s.style.height = md + 'px'; });
+        if (fits()) lo2 = md; else hi2 = md;
+      }
+      esp.forEach(function (s) { s.style.height = lo2 + 'px'; });
+    });
+
+    // números de página en el índice
+    var h2s = [];
+    pages.forEach(function (p, n) { p.querySelectorAll('h2').forEach(function () { h2s.push(n + 1); }); });
+    document.querySelectorAll('.indice li .pg').forEach(function (el, n) { if (h2s[n]) el.textContent = h2s[n]; });
+
+    var last = pages[pages.length - 1];
+    last.style.breakAfter = 'auto'; last.style.pageBreakAfter = 'auto'; last.style.height = 'auto';
+    pages.forEach(function (p) {
+      p.style.overflow = 'visible';
+      if (!p.children.length) p.parentNode.removeChild(p);
+    });
+    document.documentElement.setAttribute('data-paginado', '1');
+  }
+  function go() {
+    var f = document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve();
+    f.then(function () { setTimeout(run, 50); });
+  }
+  if (document.readyState === 'complete') go(); else window.addEventListener('load', go);
+})();
+</script></body></html>

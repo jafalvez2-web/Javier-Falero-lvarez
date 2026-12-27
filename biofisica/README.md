@@ -95,3 +95,8 @@ Diapositivas: Temas 4–22 en `temas/`. Javier tiene sus propios apuntes de los 
 | 22 Receptores sensoriales | Dos clases parciales (clasificación, adaptación, ojo, fotorreceptores) |
 
 Lo que no tiene transcripción se escribe «como lo explicaría el profesor» y se avisa a Javier antes de hacerlo.
+
+## Problemas resueltos (dic. 2026)
+- `problemas/enunciados/`: los boletines de problemas del profesor (temas 5, 6, 8, 10, 11 y 12; 25 problemas).
+- `problemas/cuaderno/`: fotos del cuaderno de Javier con sus soluciones (desordenadas).
+- `problemas/gen_solucionario.py` → `solucionario_problemas.html` → `Biofisica_problemas_resueltos.pdf`: solucionario ordenado por temas (enunciado, planteamiento, resolución con fracciones verticales y resultado). Todas las cuentas están rehechas y comprobadas; datos de las tablas de las diapositivas (T5: coeficientes de difusión a 20 ºC; T6: K⁺ 5/100, Na⁺ 150/15, Ca²⁺ 2/0,0002, Cl⁻ 150/13 mM).
