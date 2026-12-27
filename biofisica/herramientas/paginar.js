@@ -111,9 +111,22 @@
       list.forEach(function (x) { page.appendChild(x); });
       for (var f = 0.95; f >= min - 1e-6; f -= 0.05) {
         figs.forEach(function (x) { escala(x, f); });
-        if (fits()) return true;
+        if (fits()) { figs.forEach(function (x) { x._f = f; }); return true; }
       }
       figs.forEach(function (x) { escala(x, 1); });
+      list.forEach(function (x) { page.removeChild(x); });
+      return false;
+    }
+    function encajar(list, min) {   // encoge todos los dibujos de la página + los del bloque
+      list.forEach(function (x) { page.appendChild(x); });
+      var figs = Array.prototype.filter.call(page.children, isFig);
+      if (!figs.length) { list.forEach(function (x) { page.removeChild(x); }); return false; }
+      var base = figs.map(function (x) { return x._f || 1; });
+      for (var f = 0.97; f >= min - 1e-6; f -= 0.03) {
+        figs.forEach(function (x, n) { escala(x, Math.min(base[n], f)); });
+        if (fits()) { figs.forEach(function (x, n) { x._f = Math.min(base[n], f); }); return true; }
+      }
+      figs.forEach(function (x, n) { escala(x, base[n]); });
       list.forEach(function (x) { page.removeChild(x); });
       return false;
     }
@@ -145,10 +158,11 @@
       else if (bl.h2 && !empty()) bl.items[0].style.marginTop = '9mm';
       if (colocar(bl.items)) return;
       var items = bl.items;
-      // regla 6: no dejar más de un tercio de página en blanco si se puede evitar
-      if (!empty() && usado() < H * 0.67) {
-        if (reducirHasta(items, 0.62)) { page._bloques.push(items); return; }
-        var resto = partir(items, true) || (usado() < H * 0.5 ? partir(items, false) : null);
+      // regla 6: no dejar huecos grandes. Se encogen a la vez los dibujos de la página y los del
+      // bloque que llega; si no basta, el bloque se parte.
+      if (!empty() && usado() < H * 0.8) {
+        if (encajar(items, 0.62)) { page._bloques.push(items); return; }
+        var resto = (usado() < H * 0.75 ? partir(items, true) : null) || (usado() < H * 0.5 ? partir(items, false) : null);
         if (resto) items = resto;
       }
       if (!empty()) {
