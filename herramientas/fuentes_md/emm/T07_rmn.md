@@ -14,58 +14,81 @@
 
 # 1.Qué es la RMN y para qué sirve <span class="bx">· base para el examen</span>
 
-La **resonancia magnética nuclear (RMN)** mide cómo absorben **radiofrecuencia** ciertos núcleos atómicos (¹H, ¹³C, ¹⁵N, ³¹P…) cuando la muestra está dentro de un **campo magnético muy intenso** (B₀). Cada núcleo absorbe a una frecuencia que depende de su **entorno químico**, así que el espectro es una especie de «huella» de cada átomo de la proteína.
+## 1.1 La técnica en una frase
 
-Frente a las otras técnicas estructurales, lo que la hace especial es:
+Algunos núcleos atómicos se comportan como **imanes diminutos**. Si se mete la proteína dentro de un **imán muy potente**, esos núcleos se orientan con el campo, y se les puede dar un «empujón» con una onda de **radio** (la misma clase de onda que la de una emisora de FM). Cada núcleo solo responde a **una frecuencia concreta**, y esa frecuencia cambia un poquito según **qué tiene alrededor**: si está en una hélice o en un lazo, junto a un anillo aromático o rodeado de agua, si hay un ligando pegado cerca… La **resonancia magnética nuclear (RMN)** mide esas frecuencias. El resultado, el **espectro**, es una lista de señales en la que cada una corresponde a un átomo concreto de la proteína.
 
-- La proteína está **en disolución**, a temperatura y pH controlados: no hace falta cristal (rayos X, Tema 6) ni congelarla (crio-EM, Tema 5).
-- Da información **átomo a átomo**: qué residuo cambia cuando se une un ligando, cuál se mueve, cuál está desplegado.
-- Mide **dinámica** en muchas escalas de tiempo (de picosegundos a segundos).
-- Su gran limitación es el **tamaño**: por encima de ~30–50 kDa las señales se ensanchan y se solapan (apartado 3). Y necesita mucha muestra (~0,1–1 mM, cientos de µL) **marcada con ¹⁵N y ¹³C**.
+Es la misma física que la **resonancia magnética de los hospitales**: allí se miden los H del agua del cuerpo; aquí, los de una proteína en un tubo.
+
+## 1.2 Qué la hace especial
+
+- La proteína está **en disolución**, como en la célula, a la temperatura y el pH que se quieran. No hace falta cristalizarla (rayos X, Tema 6) ni congelarla (crio-EM, Tema 5).
+- Da información **átomo a átomo**: se puede saber qué residuo concreto cambia cuando se une un ligando, cuál se mueve o cuál está desplegado.
+- Mide **movimientos** (dinámica) en tiempos muy distintos, desde picosegundos hasta segundos.
+- **Su gran limitación es el tamaño.** Por encima de ~30–50 kDa las señales se hacen anchas y se pisan unas a otras (apartado 3).
+- **Necesita mucha muestra** (~0,1–1 mM, cientos de µL), y además **marcada con isótopos** ¹⁵N y ¹³C (apartado 2.1).
 
 | Para qué se usa la RMN en proteínas | Qué se mira | Apartado |
 |---|---|---|
-| ¿Está **plegada**? | Dispersión de las señales | 4 |
-| ¿Dónde se une un **ligando**? | Desplazamientos (CSP) y señales que desaparecen | 5–6 |
-| ¿Cómo de **rápido** se une? | Tipo de intercambio | 6 |
+| ¿Está **plegada**? | Si las señales están repartidas o amontonadas | 4 |
+| ¿Dónde se une un **ligando**? | Qué señales se mueven (CSP) o desaparecen | 5–6 |
+| ¿Cómo de **rápido** se une? | Cómo se mueven las señales al añadir ligando | 6 |
 | ¿Qué partes son **flexibles**? | Relajación y NOE heteronuclear | 3, 9 |
-| La **estructura** 3D | NOEs, J, RDCs → conjunto de modelos | 8–10 |
+| La **estructura** 3D | Distancias entre H (NOE) → conjunto de modelos | 9–10 |
 
-# 2.La condición de resonancia: espín, campo y pulso <span class="bx">· base para el examen</span>
+# 2.Cómo funciona: espín, campo y pulso <span class="bx">· base para el examen</span>
 
-## 2.1 El espín nuclear y los dos niveles (efecto Zeeman)
+## 2.1 Núcleos que son imanes: el espín
 
-Algunos núcleos tienen **espín** (I ≠ 0) y se comportan como **pequeños imanes**. Los que usamos en proteínas tienen **I = ½**: ¹H, ¹³C, ¹⁵N y ³¹P. El ¹²C y el ¹⁶O (I = 0) no se ven, y por eso hay que **marcar** las proteínas con ¹³C y ¹⁵N (se expresan en *E. coli* con ¹⁵NH₄Cl y ¹³C-glucosa como únicas fuentes).
+Muchos núcleos tienen una propiedad llamada **espín**: se comportan como si fueran pequeñas bolas cargadas girando sobre sí mismas, y una carga que gira es un **imán** (como una brújula diminuta). No todos los núcleos la tienen:
 
-Sin campo, las orientaciones del espín tienen la misma energía. Dentro de un campo **B₀**, un núcleo de espín ½ solo puede estar en **dos estados**: **α** (a favor del campo, más estable) y **β** (en contra). La diferencia de energía es proporcional al campo:
+- **Sí** tienen espín útil (**I = ½**): el **¹H**, el **¹³C**, el **¹⁵N** y el **³¹P**.
+- **No** tienen (I = 0): el **¹²C** y el **¹⁶O**, que son justo los isótopos normales del C y del O. Son «invisibles».
+
+Esto es un problema: en una proteína normal, casi todos los C son ¹²C y casi todos los N son ¹⁴N (que da señales malas). Por eso hay que **marcar** la proteína: se expresa en *E. coli* dándole como **únicas fuentes** de N y C el **¹⁵NH₄Cl** y la **¹³C-glucosa**, y así todos los N y C de la proteína salen ¹⁵N y ¹³C.
+
+## 2.2 Dentro del imán: dos niveles de energía (efecto Zeeman)
+
+Fuera de un campo magnético, las brújulas nucleares apuntan en cualquier dirección y todas tienen la misma energía. Dentro de un campo **B₀** (el del imán del aparato), un núcleo de espín ½ solo puede ponerse de **dos maneras**:
+
+- **α**: a favor del campo. Es la más cómoda, la de **menos energía**.
+- **β**: en contra del campo. Más energía.
+
+Es como una brújula en el campo de la Tierra: apuntar al norte cuesta menos que apuntar al sur. La diferencia de energía entre los dos niveles es proporcional a la intensidad del imán:
 
 <div class="fml">ΔE = h·ν = ħ·γ·B₀</div>
 
-donde **γ** es la **razón giromagnética**, propia de cada núcleo (la del ¹H es ~4 veces la del ¹³C y ~10 veces la del ¹⁵N). Este desdoblamiento se llama **efecto Zeeman**.
+- **B₀**: lo potente que es el imán (en teslas, T). Cuanto más fuerte, más separados los niveles.
+- **γ** (**razón giromagnética**): lo «buen imán» que es cada tipo de núcleo. El ¹H es el mejor: su γ es ~4 veces la del ¹³C y ~10 veces la del ¹⁵N.
+- **h** y **ħ** (= h/2π): la constante de Planck.
+
+Esta separación en dos niveles se llama **efecto Zeeman**.
 
 [[IMG img/emm07/c7_zeeman.jpg 100%]]
 <p class="cap">Izquierda: los dos niveles se separan más cuanto mayor es B₀. Centro: la población de α es solo un poco mayor que la de β. Derecha: los espines en el campo; los rojos (α) apuntan a favor de B₀ y los azules (β) en contra, y cada uno gira en cono alrededor de B₀.</p>
 
-La diferencia de energía es **muy pequeña** (radiofrecuencia), así que, por la distribución de **Boltzmann**, sobra muy poco en el nivel α: unos **64 núcleos por millón** a 400 MHz. Por eso **la RMN es poco sensible**: solo esa pequeña diferencia da señal. Para ganar señal se usan **campos más altos** (imanes de 600–1200 MHz), **más muestra** y **sondas criogénicas**.
+**Por qué la RMN es tan poco sensible.** Para que haya señal tiene que haber **más núcleos abajo (α) que arriba (β)**: los de abajo absorben la onda de radio y suben. Pero la diferencia de energía es tan pequeña que el calor del ambiente casi iguala las dos poblaciones (es la **distribución de Boltzmann**). A 400 MHz, de cada millón de ¹H solo sobran unos **64** en α. Solo esos pocos dan señal. Por eso se usan **imanes cada vez más potentes** (de 600 a 1200 MHz), **muestras concentradas** y **sondas enfriadas** (criogénicas, que meten menos ruido).
 
-## 2.2 La frecuencia de Larmor
+## 2.3 La frecuencia de Larmor: la «emisora» de cada núcleo
 
-Los espines no están quietos: **precesan** (giran en cono, como una peonza) alrededor de B₀ a la **frecuencia de Larmor**:
+Las brújulas nucleares no se quedan quietas apuntando al campo: **giran en cono** alrededor de él, como una **peonza** inclinada que bambolea mientras gira. A ese movimiento se le llama **precesión**, y su velocidad es la **frecuencia de Larmor**:
 
 <div class="fml">ν₀ = γ·B₀ / 2π</div>
 
-Es justo la frecuencia de la radiación que absorben: es la **condición de resonancia**. En un imán de 14,1 T, el ¹H resuena a **600 MHz**, el ¹³C a ~150 y el ¹⁵N a ~60. Por eso los espectrómetros se nombran por la frecuencia del ¹H («un 600»).
+Es justo la frecuencia de la onda de radio que el núcleo es capaz de absorber: si se le manda esa frecuencia, absorbe (**entra en resonancia**, de ahí el nombre); si se le manda otra, no le pasa nada. Igual que un columpio: solo sube si lo empujas al ritmo de su balanceo.
 
-## 2.3 Magnetización, pulso y FID
+En un imán de 14,1 T, el ¹H resuena a **600 MHz**, el ¹³C a ~150 MHz y el ¹⁵N a ~60 MHz. Por eso los aparatos se nombran por la frecuencia del ¹H: «un 600», «un 900».
 
-Sumando todos los espines de la muestra se obtiene una **magnetización neta M**, paralela a B₀ (eje z), porque hay un poco más de α. M no se puede medir mientras esté en z.
+## 2.4 El experimento: pulso, señal (FID) y espectro
 
-El experimento es:
+**El punto de partida.** Si se suman todas las brújulas nucleares de la muestra, como hay un poquito más en α, sale una pequeña **magnetización neta (M)** que apunta en la dirección del campo (el eje **z**). Mientras M apunte en z, no se puede medir: es una flecha quieta en la misma dirección que el imán gigante.
 
-1. Se aplica un **pulso de radiofrecuencia** (campo B₁, perpendicular a B₀, a la frecuencia de Larmor) de unos µs. Un **pulso de 90°** tumba M al **plano xy**.
-2. En el plano xy, M **gira** a la frecuencia de Larmor e induce una corriente en la **bobina** del aparato.
-3. Esa corriente es la **FID** (*free induction decay*): una señal oscilante que **decae** porque M vuelve al equilibrio (relajación, apartado 3).
-4. La **transformada de Fourier** convierte la FID (tiempo) en el **espectro** (frecuencia): un **pico** por cada frecuencia distinta.
+**Los pasos:**
+
+1. **El pulso.** Se envía durante unos microsegundos una onda de radio a la frecuencia de Larmor (es un segundo campo, **B₁**, perpendicular a B₀). El efecto es **tumbar M**. Un **pulso de 90°** la deja en el **plano xy**, perpendicular al campo.
+2. **La señal.** Tumbada en el plano xy, M **gira** alrededor de z a la frecuencia de Larmor, como la aguja de un reloj muy rápido. Un imán que gira junto a una **bobina** de cable genera una corriente eléctrica en ella (es el principio de una dinamo). Esa corriente es la señal.
+3. **La FID.** La señal oscila y se va **apagando** poco a poco, porque M vuelve a su posición de equilibrio (es la **relajación**, apartado 3). Por eso se llama **FID** (*free induction decay*, «decaimiento de la inducción libre»).
+4. **Del tiempo a las frecuencias.** En la muestra hay muchos núcleos, cada uno girando a **su** frecuencia, así que la FID es una **mezcla** de muchas oscilaciones a la vez, como un acorde con muchas notas. La **transformada de Fourier** es una operación matemática que separa esa mezcla en sus notas: convierte la FID (señal frente a tiempo) en el **espectro** (intensidad frente a frecuencia), con **un pico por cada frecuencia** distinta.
 
 [[IMG img/emm07/c7_pulso.jpg 96%]]
 <p class="cap">Izquierda: la FID, suma de dos frecuencias que decaen, y su transformada de Fourier, con dos picos. Derecha: el pulso B₁ (verde) tumba M (gris → morado) al plano xy; al girar ahí, M induce la señal en la bobina (naranja).</p>
@@ -74,28 +97,32 @@ El experimento es:
 
 ## 3.1 Qué son T₁ y T₂
 
-Tras el pulso, M vuelve al equilibrio por dos caminos a la vez:
+Después del pulso, M está tumbada en el plano xy. Poco a poco vuelve a su sitio (de pie, en z). Esa vuelta al equilibrio se llama **relajación**, y tiene **dos partes** que ocurren a la vez:
 
-- **T₁, relajación longitudinal (espín-red)**: M<sub>z</sub> **vuelve a crecer** hasta M₀. Los espines devuelven la energía absorbida al **entorno** («la red»). Marca cuánto hay que **esperar entre pulsos** para repetir el experimento.
-- **T₂, relajación transversal (espín-espín)**: M<sub>xy</sub> **desaparece** porque los espines individuales se **desfasan** entre sí (cada uno gira a una velocidad un poco distinta por los campos de sus vecinos). No hay intercambio de energía con el entorno.
+- **T₁ (relajación longitudinal o espín-red)**: es lo que tarda la componente **vertical** (M<sub>z</sub>) en **volver a crecer** hasta su valor inicial. Para eso los núcleos tienen que **devolver la energía** que absorbieron al **entorno** (al resto de la molécula y al disolvente, lo que se llama «la red»). En la práctica, T₁ dice **cuánto hay que esperar** antes de repetir el experimento.
+- **T₂ (relajación transversal o espín-espín)**: es lo que tarda en **desaparecer** la componente **horizontal** (M<sub>xy</sub>), que es la que da la señal. Desaparece porque las brújulas individuales **se desfasan**: cada una nota campos un poco distintos de sus vecinas y gira a una velocidad algo distinta. Al principio todas giran juntas, como un grupo de corredores que sale a la vez; al rato están repartidas por toda la pista, y si se suman se anulan. Aquí no hay intercambio de energía con el entorno.
 
-Siempre **T₂ ≤ T₁**: M<sub>xy</sub> puede perderse por desfase antes de que M<sub>z</sub> se recupere.
+Siempre se cumple **T₂ ≤ T₁**: la señal horizontal se puede perder por desfase antes de que la vertical se haya recuperado.
 
 [[IMG img/emm07/c7_relax.jpg 82%]]
 <p class="cap">Arriba: M<sub>z</sub> crece con T₁ (verde) y M<sub>xy</sub> cae con T₂ (morado). Abajo, en 3D y con los mismos colores: las flechas verdes son M<sub>z</sub> creciendo tras el pulso; las moradas, los espines del plano xy abriéndose en abanico hasta que su suma se anula.</p>
 
-**Ojo:** la relajación **no** es «liberar radiación»: no emite radiación (la emisión espontánea a radiofrecuencia es despreciable); el espín pierde la energía por **interacciones con los campos magnéticos fluctuantes** de su entorno, que vienen del **movimiento** de la molécula.
+**Ojo:** relajarse **no** es «emitir radiación». El núcleo no suelta la energía en forma de luz u ondas de radio (eso es despreciable). La pierde porque los **campos magnéticos que fluctúan** a su alrededor (creados por los núcleos vecinos al moverse la molécula) le «roban» la energía.
 
 ## 3.2 Por qué depende del tamaño: el tiempo de correlación τc
 
-Lo que hace relajar a un núcleo son los **campos magnéticos fluctuantes** que crean sus vecinos al **girar la molécula** en la disolución. La velocidad de giro se mide con el **tiempo de correlación rotacional (τc)**: el tiempo que tarda la molécula en girar ~1 radián. Es **proporcional al tamaño** (en agua a 25 °C, τc en ns ≈ 0,6 × masa en kDa, regla aproximada).
+Lo que hace relajar a un núcleo son esos **campos que fluctúan** cuando la molécula **gira** en la disolución (las moléculas en agua están dando vueltas sin parar). Lo rápido que gira una molécula se mide con el **tiempo de correlación rotacional (τc)**: aproximadamente, el tiempo que tarda en girar un radián (~57°). Cuanto **más grande** es la molécula, **más despacio** gira y más largo es τc. Una regla aproximada, en agua a 25 °C: **τc (ns) ≈ 0,6 × masa (kDa)**. Una proteína de 10 kDa tiene τc ≈ 6 ns.
 
-- Una **molécula pequeña** gira rápido (τc corto): **T₂ largo** → la FID dura mucho → **señales finas**.
-- Una **proteína grande** gira lento (τc largo): **T₂ corto** → la FID se apaga enseguida → **señales anchas**. Además, hay más señales y se **solapan**.
+**Y el tamaño cambia la forma de las señales:**
 
-La anchura de la señal a media altura es:
+- Una **molécula pequeña** gira rápido (τc corto). Los campos de alrededor fluctúan tan deprisa que se promedian, las brújulas apenas se desfasan, y **T₂ es largo**: la FID dura mucho y las **señales son finas**.
+- Una **proteína grande** gira lento (τc largo). Las brújulas se desfasan enseguida, **T₂ es corto**: la FID se apaga pronto y las **señales son anchas**. Además, una proteína grande tiene **más** señales, así que se **pisan** unas con otras.
+
+La relación entre la anchura de una señal (a media altura) y T₂ es:
 
 <div class="fml">Δν½ = 1 / (π·T₂)</div>
+
+Cuanto más corto es T₂, más ancha la señal. Una señal que dura poco en el tiempo es ancha en frecuencia: es una propiedad general de la transformada de Fourier.
 
 [[IMG img/emm07/c7_tauc.jpg 70%]]
 <p class="cap">Izquierda: T₁ (verde) y T₂ (morado) frente a τc. En la zona de las macromoléculas (a la derecha del mínimo), al crecer τc <b>T₁ sube y T₂ baja</b>. Centro: una proteína pequeña (azul) da una señal fina y una grande (rojo) una ancha. Abajo, a la misma escala: la <b>ubiquitina</b> (8,5 kDa, azul) y la <b>hemoglobina</b> (64 kDa, rojo); la grande gira más despacio.</p>
@@ -106,33 +133,37 @@ La anchura de la señal a media altura es:
 **Ojo:** en las macromoléculas, T₁ **no** se acorta al aumentar τc: a la derecha del mínimo de la curva, **T₁ se alarga y T₂ se acorta** al crecer τc. Solo para moléculas pequeñas (a la izquierda del mínimo) T₁ baja al aumentar τc.
 </div>
 
-**Cómo se supera el límite de tamaño** <span class="nx">· solo leer</span><br>Con **deuteración** (cambiar los ¹H no intercambiables por ²H, que tiene una γ más pequeña y da menos relajación), con la técnica **TROSY** (que selecciona la componente de la señal que relaja más despacio) y con el **marcaje selectivo de metilos** (por ejemplo, solo los metilos de Ile, Leu y Val en una proteína deuterada, que giran rápido aunque la proteína sea grande). Así se llega a complejos de cientos de kDa. Es lo que se hace en el ejercicio de la **PFTMK** (EX-4): HMQC de los **metilos de Ile**.
+**Cómo se supera el límite de tamaño** <span class="nx">· solo leer</span><br>Hay tres trucos. La **deuteración** cambia los ¹H que no se intercambian con el agua por ²H (deuterio), que es peor imán (γ más pequeña) y por tanto «molesta» menos a sus vecinos, con lo que T₂ se alarga. El **TROSY** es un tipo de experimento que se queda solo con la parte de la señal que relaja más despacio. El **marcaje selectivo de metilos** marca solo los grupos CH₃ de Ile, Leu y Val en una proteína deuterada: los metilos giran muy rápido sobre su enlace aunque la proteína sea enorme, así que dan señales finas. Así se llega a complejos de cientos de kDa. Es lo que se hace en el ejercicio de la **PFTMK** (EX-4): HMQC de los **metilos de Ile**.
 
 # 4.El desplazamiento químico <span class="ex">· ha caído en examen</span>
 
 ## 4.1 Qué es
 
-Si todos los ¹H resonaran a la misma frecuencia, la RMN no serviría. Pero los **electrones** que rodean a cada núcleo crean un pequeño campo que se opone a B₀: lo **apantallan**. Cada núcleo nota un campo efectivo distinto según su **entorno químico** y resuena a una frecuencia un poco diferente.
+Si todos los ¹H de la proteína resonaran exactamente a la misma frecuencia, el espectro sería un solo pico y la RMN no serviría para nada. Lo que la hace útil es que **cada núcleo nota un campo un poco distinto**.
 
-Esa diferencia se expresa como **desplazamiento químico (δ)**, en **partes por millón (ppm)** respecto a una referencia (TMS o DSS):
+**Por qué.** Cada núcleo está rodeado de **electrones**. Dentro del imán, esos electrones se mueven y crean un pequeño campo **en contra** de B₀, que **protege** al núcleo de una parte del campo externo. Es el **apantallamiento**: como una sombrilla que tapa un poco el sol. Cuantos más electrones tiene alrededor, más apantallado está, menos campo nota y a menor frecuencia resuena. Como la cantidad de electrones depende de **a qué está unido el átomo y qué tiene cerca**, la frecuencia de cada núcleo es una pista de su **entorno químico**.
+
+**Cómo se expresa.** Las diferencias son minúsculas (unas pocas millonésimas de la frecuencia), así que se dan en **partes por millón (ppm)** respecto a una molécula de referencia (TMS o DSS). Eso es el **desplazamiento químico (δ)**:
 
 <div class="fml">δ (ppm) = (ν − ν<sub>ref</sub>) / ν<sub>ref</sub> × 10⁶</div>
 
-Al dividir por ν<sub>ref</sub>, δ **no depende del imán**: una señal a 8,3 ppm sale a 8,3 ppm en un aparato de 400 y en uno de 900 MHz. En el eje, δ crece **hacia la izquierda** (por tradición).
+La ventaja de dividir por ν<sub>ref</sub> es que δ **no depende del imán**: una señal a 8,3 ppm sale a 8,3 ppm en un aparato de 400 MHz y en uno de 900 MHz. Por tradición, en los espectros δ **crece hacia la izquierda**.
 
-- **Desapantallado** (cerca de átomos electronegativos o de anillos aromáticos): δ **alto**, a la izquierda.
-- **Apantallado** (rodeado de electrones, como un metilo): δ **bajo**, a la derecha.
+- **Desapantallado** (pocos electrones alrededor: unido a un N o un O, que se los llevan, o cerca de un anillo aromático): δ **alto**, a la **izquierda**.
+- **Apantallado** (muchos electrones alrededor, como los H de un metilo): δ **bajo**, a la **derecha**.
 
 <div class="keep" markdown="1">
 
 ## 4.2 Las regiones del espectro ¹H de una proteína
 
+Cada tipo de H de una proteína cae en una zona característica:
+
 | Grupo | δ ¹H típico |
 |---|---|
-| **H de amida** (N–H), azul | **7–10 ppm** |
-| **Aromáticos**, verde | 6,5–7,5 ppm |
-| **Hα**, gris | 3,5–5,5 ppm |
-| **Metilos** y alifáticos, naranja | 0–2 ppm |
+| **H de amida** (N–H de la cadena principal), azul | **7–10 ppm** |
+| **Aromáticos** (anillos de Phe, Tyr, Trp), verde | 6,5–7,5 ppm |
+| **Hα** (el H del carbono α), gris | 3,5–5,5 ppm |
+| **Metilos** (CH₃) y otros alifáticos, naranja | 0–2 ppm |
 
 </div>
 
@@ -141,13 +172,15 @@ Al dividir por ν<sub>ref</sub>, δ **no depende del imán**: una señal a 8,3 p
 
 ## 4.3 Dispersión: ver si la proteína está plegada
 
-En una proteína **plegada**, cada residuo tiene un entorno **único** (enterrado, junto a un anillo aromático, en una hélice o en una lámina), así que las señales están **repartidas** («**dispersas**»): amidas desde ~6,5 hasta ~10 ppm y metilos por debajo de 0 ppm (los que están encima de un anillo aromático).
+Esta es la aplicación más sencilla y una de las que más se pregunta.
 
-En una proteína **desplegada**, todos los residuos están rodeados de agua y su entorno es parecido: las señales se **amontonan** en los valores de los aminoácidos sueltos («*random coil*»): las **amidas entre 7,8 y 8,5 ppm** y los metilos en ~0,9 ppm.
+**En una proteína plegada**, cada residuo tiene un entorno **único**: uno está enterrado en el núcleo, otro justo encima de un anillo de Phe, otro en una hélice, otro en una lámina. Cada uno nota un apantallamiento distinto, así que las señales salen **repartidas** por todo el espectro (se dice que están **dispersas**): las amidas, desde ~6,5 hasta ~10 ppm; y hay metilos incluso **por debajo de 0 ppm** (los que quedan encima de un anillo aromático).
+
+**En una proteína desplegada**, todos los residuos están igual: rodeados de agua y sin vecinos fijos. Sus entornos se parecen, así que las señales se **amontonan** en los valores típicos de los aminoácidos sueltos (llamados de «*random coil*», ovillo al azar): las **amidas entre 7,8 y 8,5 ppm** y los metilos en ~0,9 ppm.
 
 **Regla de examen:** **señales dispersas = plegada**; **señales amontonadas en 7,8–8,5 ppm = desplegada o desordenada**. Es lo que hay que reconocer en el ARID de Diciembre 2019 (EX-3).
 
-Hay un caso intermedio, el **glóbulo fundido**: tiene estructura secundaria pero las cadenas laterales se mueven. Sus señales están **dispersas como en el nativo pero son anchas** (intercambio intermedio entre muchas conformaciones), y a veces ni se ven. Al desnaturalizar con urea se ven aparecer las señales finas y amontonadas del desplegado:
+Hay un caso intermedio, el **glóbulo fundido** (Tema 9): tiene estructura secundaria pero las cadenas laterales se mueven mucho. Sus señales están **dispersas como en el nativo pero son anchas** (cada residuo salta entre muchas conformaciones, apartado 6), y a veces ni se ven. Al desnaturalizarlo con urea aparecen las señales finas y amontonadas del desplegado:
 
 [[IMG img/emm07/s7_d30.jpg 68%]]
 <p class="cap">HSQC de una proteína con urea creciente. A 0 M (glóbulo fundido) casi no se ven señales, porque son muy anchas; a 10 M urea o 8 M cloruro de guanidinio (desplegada) hay muchas señales finas, todas entre ~7,7 y 8,8 ppm de ¹H.</p>
@@ -157,27 +190,29 @@ Hay un caso intermedio, el **glóbulo fundido**: tiene estructura secundaria per
 
 ## 5.1 Por qué hace falta el 2D
 
-En el espectro ¹H de una proteína de 100 residuos hay **cientos de señales solapadas** (figura del apartado 4.2): no se distinguen. Un espectro **bidimensional** separa las señales en dos ejes, cada uno con el δ de un núcleo distinto, y así cada una queda en su sitio.
+Una proteína de 100 residuos tiene **cientos de H**. En un espectro normal (1D, solo el eje de ¹H) sus señales se pisan unas con otras (figura del apartado 4.2) y no se puede distinguir ninguna. La solución es **abrir un segundo eje**: un espectro **bidimensional (2D)** reparte las señales en un **plano**, con el δ de un núcleo en un eje y el de otro núcleo en el otro. Es como pasar de una lista de nombres a un mapa con calles y números: lo que en una línea se pisaba, en el plano queda separado.
 
 ## 5.2 El ¹H-¹⁵N HSQC: la «huella dactilar» de la proteína
 
-El **HSQC** (*heteronuclear single quantum coherence*) correlaciona cada **¹H** con el **heteronúcleo (¹⁵N o ¹³C) al que está directamente unido**. La transferencia se hace a través del **acoplamiento escalar** de un enlace (¹J<sub>NH</sub> ≈ 90 Hz, apartado 8), así que solo dan pico los pares **unidos por un enlace**.
+El **HSQC** (*heteronuclear single quantum coherence*) es el espectro 2D más usado. Da **un punto por cada pareja H–N unidos directamente por un enlace**. Cada punto se coloca en el plano según el δ de su ¹H (eje x) y el de su ¹⁵N (eje y).
 
-Cómo se lee:
+**Cómo «sabe» el aparato qué H está unido a qué N.** Los dos núcleos se «comunican» a través de los electrones del enlace que los une (es el **acoplamiento escalar**, apartado 8; para un enlace N–H vale ¹J<sub>NH</sub> ≈ 90 Hz). El experimento pasa la magnetización del ¹H al ¹⁵N por ese enlace y de vuelta. Solo los pares **unidos por un enlace** dan pico.
+
+**Cómo se lee:**
 
 - **Eje x**: δ ¹H (6–10 ppm). **Eje y**: δ ¹⁵N (100–135 ppm).
-- **Cada punto es un enlace N–H**. Sobre todo, el **N–H de amida de la cadena principal**: **un punto por residuo**, **salvo las prolinas** (no tienen H en el N) y el primer residuo (NH₃⁺, que intercambia rápido con el agua).
-- Salen también algunos N–H de cadenas laterales: **parejas** de puntos a la misma altura de ¹⁵N (~112 ppm) de los NH₂ de **Asn y Gln**; los N<sup>ε</sup>–H de los **Trp** (~10 ppm de ¹H, ~129 de ¹⁵N); y las **Gly**, más arriba (~105–110 ppm de ¹⁵N).
-- Necesita la proteína **marcada con ¹⁵N**.
+- **Cada punto es un enlace N–H**. Casi todos son el **N–H de la cadena principal** (el del enlace peptídico), y cada residuo tiene uno, así que hay **un punto por residuo**. **Excepciones:** las **prolinas** no dan punto (su N está en el anillo y no tiene H), ni el **primer residuo** (su NH₃⁺ intercambia el H con el agua tan rápido que no se ve).
+- Salen también algunos N–H de **cadenas laterales**: **parejas** de puntos a la misma altura de ¹⁵N (~112 ppm), que son los NH₂ de **Asn y Gln**; los N–H del anillo de los **Trp** (~10 ppm de ¹H, ~129 de ¹⁵N); y las **Gly**, más arriba (~105–110 ppm de ¹⁵N).
+- Necesita la proteína **marcada con ¹⁵N** (apartado 2.1).
 
 [[IMG img/emm07/c7_hsqc.jpg 70%]]
 <p class="cap">Arriba: HSQC de una proteína plegada (azul, puntos dispersos) y desplegada (rojo, puntos amontonados en 7,8–8,5 ppm de ¹H). Abajo, con los mismos colores: cada palito azul es un enlace N–H de amida de la ubiquitina, y cada uno da un punto del HSQC; en la cadena desplegada (rojo) todos los N–H tienen un entorno parecido.</p>
 
-Un HSQC es tan sensible al entorno que se usa como «**huella dactilar**»: si cambia la conformación, se une un ligando, se pliega o se despliega la proteína, los puntos **se mueven**. Para saber qué residuo es cada punto hay que **asignar** el espectro (apartado 10).
+El HSQC es tan sensible al entorno que funciona como una **huella dactilar** de la proteína: si cambia la conformación, se une un ligando, se pliega o se despliega, los puntos **se mueven**. Para saber qué residuo es cada punto hay que **asignar** el espectro (apartado 10).
 
 ## 5.3 El ¹H-¹³C HSQC/HMQC
 
-Lo mismo, con **¹³C**: un punto por cada grupo C–H. Es muy útil para los **metilos** (CH₃ de Ile, Leu, Val, Ala, Met, Thr): dan señales **intensas** (tres H iguales) y estrechas (giran rápido), y permiten estudiar proteínas grandes. El **HMQC** (*heteronuclear multiple quantum coherence*) es una variante que da la misma información (un pico por C–H unido); para el examen, **HSQC y HMQC se leen igual**.
+Es lo mismo, pero con **¹³C**: un punto por cada grupo C–H. Se usa sobre todo para los **metilos** (los CH₃ de Ile, Leu, Val, Ala, Met y Thr). Sus señales son **intensas** (tres H iguales suman su señal) y **finas** (el metilo gira muy rápido sobre su enlace), así que sirven para estudiar proteínas grandes. El **HMQC** (*heteronuclear multiple quantum coherence*) es una variante que da la misma información; para el examen, **HSQC y HMQC se leen igual**.
 
 <div class="examen" markdown="1">
 📌 **Ha caído en examen** en **cinco preguntas**: Enero 2026-2 (¹⁵N-¹H HSQC de CERT con nanodiscos), Enero 2025-1.3 (¹H-¹⁵N HSQC de RSLex\* con Q7), Diciembre 2019-1 (¹⁵N-HSQC del ARID con DNA), PFTMK (¹H-¹³C HMQC de metilos de Ile) y PriB (¹⁵N-HSQC con el péptido DnaT). Resueltas en **EX-1 a EX-5**.
@@ -189,34 +224,44 @@ Lo mismo, con **¹³C**: un punto por cada grupo C–H. Es muy útil para los **
 
 ## 6.1 Dos estados y la escala de tiempo de la RMN
 
-Imagina una proteína que se une a un ligando. Un residuo del sitio de unión tiene **dos entornos**: libre (**A**, con δ<sub>A</sub>) y unido (**B**, con δ<sub>B</sub>). La proteína salta de uno a otro con una **constante de intercambio k** (k = k<sub>on</sub>[L] + k<sub>off</sub>). Lo que se ve en el espectro depende de cómo es **k comparada con la diferencia de frecuencias Δν** (en Hz) entre A y B:
+**El planteamiento.** Una proteína se une a un ligando. Un residuo del sitio de unión tiene ahora **dos entornos posibles**: el de la proteína **libre** (**A**, en el que su señal sale a δ<sub>A</sub>) y el de la proteína **unida** (**B**, con su señal en δ<sub>B</sub>). Las moléculas de proteína no se quedan quietas en uno de los dos: el ligando se une y se suelta continuamente, así que cada residuo **salta** de A a B y de B a A. Lo rápido que salta se mide con la **constante de intercambio k** (k = k<sub>on</sub>[L] + k<sub>off</sub>, en s⁻¹).
+
+**La pregunta es qué se ve en el espectro**, y la respuesta depende de comparar dos cosas:
+
+- **k**: cuántas veces por segundo salta el residuo entre A y B.
+- **Δν**: la diferencia de frecuencia (en Hz) entre las dos señales. Es, por así decirlo, el tiempo que necesita el aparato para «darse cuenta» de que son dos frecuencias distintas.
+
+Una comparación cotidiana: una foto de alguien que se mueve. Si se mueve **muy despacio** comparado con la velocidad de la cámara, en la foto salen nítidas las dos posturas (dos fotos). Si se mueve **muy deprisa**, sale una sola figura, la postura media. Si se mueve **a una velocidad parecida** a la de la cámara, sale **borroso**.
 
 | Régimen | Condición | Qué se ve |
 |---|---|---|
-| **Lento** | k ≪ Δν | **Dos señales**, una en A y otra en B; sus intensidades reflejan las poblaciones |
+| **Lento** | k ≪ Δν | **Dos señales**, una en A y otra en B; sus intensidades dicen cuánto hay de cada uno |
 | **Coalescencia** | k = π·Δν/√2 ≈ **2,22·Δν** | **Una sola señal muy ancha**, a mitad de camino |
 | **Intermedio** | k ≈ Δν | Señales **muy anchas**, que a menudo **desaparecen** |
 | **Rápido** | k ≫ Δν | **Una señal** fina en la **media ponderada** de δ<sub>A</sub> y δ<sub>B</sub> |
 
-La idea física: si el núcleo salta mucho más rápido de lo que se tarda en distinguir las dos frecuencias, el aparato solo «ve» el **promedio**; si salta muy despacio, ve **las dos**; si salta a una velocidad parecida, la frecuencia del núcleo cambia **al azar** mientras se mide, la señal se **desfasa** (como un T₂ más corto) y se ensancha.
+En el régimen intermedio, la frecuencia del núcleo cambia al azar **mientras se está midiendo**: las brújulas se desfasan, igual que con un T₂ corto, y la señal se ensancha tanto que puede perderse en el ruido.
 
 [[IMG img/emm07/c7_inter.jpg 92%]]
 <p class="cap">Izquierda: forma de la señal de un núcleo que salta entre A (azul) y B (rojo), separados 200 Hz, al aumentar k de arriba abajo: dos señales (lento), ensanchamiento, coalescencia (morado), una señal ancha y una fina en la media (rápido). Derecha: los dos estados en 3D, con los mismos colores: la proteína libre (A, azul) y unida al ligando (B, rojo; ligando en verde).</p>
 
-Δν depende del núcleo y del imán (Δν = Δδ en ppm × frecuencia en MHz): la **misma** unión puede estar en régimen rápido para un residuo con Δδ pequeño y en intermedio para otro con Δδ grande. Y una unión **fuerte** (K<sub>D</sub> < µM, k<sub>off</sub> lento) suele estar en régimen **lento**; una **débil** (K<sub>D</sub> de µM–mM) en **rápido**.
+**Dos consecuencias importantes:**
+
+- Δν depende del residuo (Δν en Hz = Δδ en ppm × frecuencia del aparato en MHz). Así, la **misma** unión puede estar en régimen rápido para un residuo cuya señal se mueve poco (Δδ pequeño) y en intermedio para otro cuya señal se mueve mucho (Δδ grande).
+- Una unión **fuerte** (K<sub>D</sub> < µM) suele tener k<sub>off</sub> lento y estar en régimen **lento**. Una unión **débil** (K<sub>D</sub> de µM a mM) suele estar en régimen **rápido**.
 
 ## 6.2 Valoraciones en el HSQC
 
-En una **valoración** se registra un HSQC de la proteína marcada con ¹⁵N tras cada adición del ligando (no marcado, así que **no se ve**). Lo que hacen las señales dice el régimen:
+Una **valoración** es el experimento típico para estudiar una unión: se registra un HSQC de la proteína (marcada con ¹⁵N) sola, y luego otro después de cada adición de ligando. El ligando **no está marcado**, así que **no se ve**: solo se ven las señales de la proteína y cómo se mueven. Lo que hacen esas señales dice en qué régimen estamos:
 
 [[IMG img/emm07/c7_valor.jpg 92%]]
 <p class="cap">Lo que se ve en el HSQC al añadir ligando (de negro, 0 eq, a rojo, 4 eq). Rápido: la señal se desplaza poco a poco hasta la posición del complejo. Intermedio: se ensancha y desaparece a mitad de valoración, y reaparece al final. Lento: la señal libre pierde intensidad y la unida aparece en otro sitio.</p>
 
-- **Rápido**: la señal **«camina»** en línea recta. Del desplazamiento frente a [L] se puede ajustar la **K<sub>D</sub>**. Es lo que pasa, por ejemplo, con el **citocromo c** valorado con el **citocromo c₁** (Moreno-Beltrán et al., 2014).
+- **Rápido**: la señal **«camina»** en línea recta desde la posición libre hacia la unida. Como la posición es la media de libre y unida, cuánto ha caminado dice qué fracción está unida, y de ahí se puede ajustar la **K<sub>D</sub>**. Es lo que pasa, por ejemplo, con el **citocromo c** valorado con el **citocromo c₁** (Moreno-Beltrán et al., 2014).
 - **Intermedio**: las señales se **ensanchan y desaparecen**. ¡Cuidado!: una señal que desaparece **también es un residuo afectado** por la unión.
-- **Lento**: una señal se **apaga** y otra **aparece**; no hay posiciones intermedias.
+- **Lento**: la señal libre se va **apagando** y la del complejo va **apareciendo** en otro sitio; no hay posiciones intermedias.
 
-Además, si el complejo es **mucho más grande** que la proteína libre (por ejemplo, al unirse a un nanodisco, a una membrana o a un DNA largo), **todas** las señales del complejo se ensanchan porque **τc aumenta** (apartado 3): es otra razón por la que **desaparecen señales** (EX-1 y EX-3).
+Además, si el complejo es **mucho más grande** que la proteína sola (por ejemplo, al unirse a un nanodisco, a una membrana o a un DNA largo), **todas** las señales del complejo se ensanchan porque gira más despacio (**τc aumenta**, apartado 3.2). Es otra razón por la que **desaparecen señales** (EX-1 y EX-3).
 
 [[IMG img/emm07/s7_d37.jpg 64% fija]]
 <p class="cap">Valoración del citocromo c (¹⁵N) con su pareja, el citocromo c₁. Las señales de Gln24, Gly9 y Gly85 se desplazan poco a poco al añadir c₁ (régimen rápido); las de Gly53, Phe44 o Ser62 no se mueven. Abajo a la izquierda, los residuos afectados pintados sobre la superficie: forman un <b>parche</b> en una cara (la que se une a c₁), mientras que la cara opuesta (azul) no cambia.</p>
@@ -224,48 +269,47 @@ Además, si el complejo es **mucho más grande** que la proteína libre (por eje
 
 ## 6.3 El CSP: dónde se une el ligando
 
-Para resumir cuánto se ha movido cada señal se calcula la **perturbación del desplazamiento químico (CSP)**, combinando los dos ejes (el ¹⁵N se pondera porque su escala en ppm es ~5–10 veces más amplia):
+Para resumir cuánto se ha movido cada señal en un solo número se calcula la **perturbación del desplazamiento químico (CSP)**. Como cada punto del HSQC se mueve en dos ejes a la vez, se combinan los dos movimientos (como la distancia en un plano, con Pitágoras). El ¹⁵N se multiplica por un factor α pequeño porque su escala en ppm es ~5–10 veces más amplia que la del ¹H:
 
 <div class="fml">CSP = Δδ = √( Δδ<sub>H</sub>² + (α·Δδ<sub>N</sub>)² ),  con α ≈ 0,1–0,2</div>
 
-Se representa como **barras por residuo**, con un umbral (normalmente la **media** o la **media + 1 desviación estándar**). Los residuos por encima del umbral se pintan sobre la estructura (figura de abajo).
+Se representa como **barras por residuo**, con una línea de umbral (normalmente la **media**, o la **media + 1 desviación estándar**). Los residuos por encima del umbral se pintan sobre la estructura (figura de abajo).
 
 **Cómo se interpreta** (lo que se pide en el examen):
 
-1. Los residuos con **CSP grande** o cuyas **señales desaparecen** son los que cambian de entorno: el **sitio de unión** o zonas con **cambio conformacional**.
-2. Si esos residuos forman un **parche continuo** en la superficie, es una **unión específica** en un sitio.
-3. Si los cambios están **repartidos por toda la superficie**, son de poca magnitud o afectan a casi todas las señales, la interacción es **inespecífica** (o hay un cambio global, o el complejo es muy grande).
-4. ¡Ojo!: un CSP puede deberse a un efecto **alostérico** (un cambio de conformación lejos del sitio) y no a contacto directo. Para separar unos de otros se usan mutantes o los NOEs intermoleculares.
+1. Los residuos con **CSP grande** o cuyas **señales desaparecen** son los que han cambiado de entorno: el **sitio de unión** o zonas que han **cambiado de conformación**.
+2. Si esos residuos, aunque estén lejos en la secuencia, forman un **parche continuo** en la superficie de la estructura, es una **unión específica** en ese sitio.
+3. Si los cambios están **repartidos por toda la superficie**, son pequeños o afectan a casi todas las señales, la interacción es **inespecífica** (o hay un cambio global, o el complejo es muy grande).
+4. ¡Ojo!: un CSP puede deberse a un efecto **alostérico** (un cambio de conformación lejos del sitio) y no a contacto directo con el ligando. Para distinguirlo se usan mutantes o los NOEs entre proteína y ligando.
 
 [[IMG img/emm07/c7_csp.jpg 90% fija]]
 <p class="cap">Arriba: CSP por residuo de la ubiquitina al unirse un ligando, con la media (naranja) y la media + 1σ (rojo). Abajo: los mismos residuos pintados sobre la superficie con los mismos colores. Los residuos de CSP grande (8, 42–44, 68–72) están lejos en la secuencia pero <b>juntos en la superficie</b>, alrededor del ligando (verde): es el <b>sitio de unión</b> (en la ubiquitina real es el parche hidrofóbico de la Ile44).</p>
 
 # 7.Paramagnetismo: contacto, pseudocontacto y PRE <span class="nx">· no ha caído</span>
 
-Un **electrón desapareado** (un metal como Cu²⁺, Fe³⁺ o un lantánido, o una sonda con un radical nitróxido) tiene un momento magnético ~**660 veces** mayor que el de un ¹H. Si está cerca, cambia las señales de tres maneras:
+Un **electrón desapareado** (el de un metal como Cu²⁺ o Fe³⁺, el de un lantánido o el de una sonda química con un radical nitróxido) también es un imán, y **muchísimo más potente** que un núcleo: ~**660 veces** más que un ¹H. Si hay uno cerca de un núcleo, lo nota de tres maneras:
 
-- **Contacto (Fermi)**: el electrón desapareado se **deslocaliza** a través de los enlaces hasta el núcleo. Da desplazamientos enormes en los átomos **unidos** al metal (decenas o cientos de ppm, fuera del rango normal).
-- **Pseudocontacto**: interacción **a través del espacio** con un metal de susceptibilidad **anisótropa** (lantánidos). El desplazamiento depende de la **distancia (r⁻³) y del ángulo**: sirve como restricción para calcular estructuras.
-- **PRE** (*paramagnetic relaxation enhancement*): el electrón acelera la **relajación** de los núcleos cercanos (∝ **r⁻⁶**), que se **ensanchan hasta desaparecer**. Se miden distancias de hasta **~25 Å**, mucho más que con el NOE.
+- **Contacto (de Fermi)**: el electrón desapareado se «reparte» a través de los enlaces hasta el núcleo. Solo afecta a los átomos **unidos** al metal, pero los desplaza muchísimo (decenas o cientos de ppm, fuera de las zonas normales del espectro).
+- **Pseudocontacto**: el metal actúa **a través del espacio**, sin pasar por los enlaces. Pasa con metales cuyo campo no es igual en todas las direcciones (los lantánidos). El desplazamiento depende de la **distancia** al metal (como r⁻³) y del **ángulo**, así que da información de dónde está cada núcleo y sirve para calcular estructuras.
+- **PRE** (*paramagnetic relaxation enhancement*, aumento paramagnético de la relajación): el electrón hace que los núcleos cercanos **relajen mucho más rápido** (T₂ corto), así que sus señales se **ensanchan hasta desaparecer**. El efecto baja muy deprisa con la distancia (como **r⁻⁶**), pero el electrón es tan potente que llega hasta **~25 Å**, mucho más lejos que el NOE (apartado 9). Las señales que desaparecen dicen qué residuos están cerca de la sonda.
 
 [[IMG img/emm07/c7_pre.jpg 70%]]
 <p class="cap">PRE en la plastocianina. Arriba: intensidad con Cu(II) paramagnético frente a Cu(I) diamagnético por residuo; las barras rojas (por debajo de 0,5) son los residuos cuyas señales desaparecen, los ligandos del cobre (His37, Cys84, His87, Met92) y los que tienen su N a menos de ~12 Å. Abajo, en 3D y con los mismos colores: el Cu (naranja) y los residuos borrados (rojo), todos a su alrededor.</p>
 
-
 # 8.Acoplamientos: escalar (J), dipolar y RDCs <span class="nx">· solo leer</span>
 
-Dos núcleos pueden «hablarse» de dos maneras:
+Dos núcleos cercanos no son independientes: cada uno nota el pequeño imán del otro. Se pueden «comunicar» de dos maneras:
 
 | | Acoplamiento **escalar (J)** | Acoplamiento **dipolar** |
 |---|---|---|
-| Cómo | **A través de los enlaces** (por los electrones de enlace) | **A través del espacio** (como dos imanes) |
-| Alcance | 1–3 enlaces | Hasta ~5 Å (NOE) |
-| En disolución | Se ve: desdobla las señales en multipletes | Se promedia a cero por la rotación, pero queda su efecto en la relajación: el **NOE** (apartado 9) |
-| Da | Qué está **unido** a qué y **ángulos diedros** | **Distancias** entre H |
+| Por dónde | **A través de los enlaces** (por los electrones que los unen) | **A través del espacio** (como dos imanes cerca) |
+| Alcance | 1–3 enlaces | Hasta ~5 Å (el NOE) |
+| En disolución | Se ve: parte cada señal en varias (multipletes) | Se anula al girar la molécula, pero deja su efecto en la relajación: el **NOE** (apartado 9) |
+| Da | Qué está **unido** a qué y **ángulos** | **Distancias** entre H |
 
 ## 8.1 La constante J y la ecuación de Karplus
 
-El acoplamiento entre dos H separados por **tres enlaces** (³J) depende del **ángulo diedro** entre ellos, según la **ecuación de Karplus**. Para el H<sup>N</sup> y el Hα de un mismo residuo, el ángulo es **φ**:
+El acoplamiento entre dos H separados por **tres enlaces** (se escribe ³J, en Hz) depende del **ángulo de giro** entre ellos: cuando están alineados se «oyen» bien y J es grande; cuando están en ángulo recto, J es casi cero. Esa relación es la **ecuación de Karplus**. Para el H del N (H<sup>N</sup>) y el Hα de un mismo residuo, ese ángulo es el **φ** del diagrama de Ramachandran (Tema 1), así que J dice en qué estructura secundaria está el residuo:
 
 - **³J<sub>HN-Hα</sub> < 6 Hz** → φ ≈ −60°: **hélice α**.
 - **³J<sub>HN-Hα</sub> > 8 Hz** → φ ≈ −120°: **lámina β**.
@@ -275,29 +319,29 @@ El acoplamiento entre dos H separados por **tres enlaces** (³J) depende del **�
 
 ## 8.2 Acoplamientos dipolares residuales (RDCs)
 
-Si se **orienta un poco** la proteína (con bicelas, fagos o geles estirados), el acoplamiento dipolar ya no se promedia del todo y queda un **residuo** de unos Hz. Depende del **ángulo del enlace N–H respecto al campo**: da la **orientación** de cada enlace respecto a un sistema común, información de **largo alcance** que complementa a los NOEs (que son locales).
+En disolución, la molécula gira en todas direcciones y el acoplamiento dipolar se anula al promediar. Si se consigue que la proteína se **oriente un poco** (disolviéndola en un medio con cierto orden, como bicelas, fagos o geles estirados), ya no se anula del todo y queda un **resto** de unos Hz: el **RDC**. Su valor depende del **ángulo del enlace N–H respecto al campo**, así que dice cómo está **orientado** cada enlace respecto a un eje común para toda la molécula. Es información de **largo alcance** (cómo se colocan zonas lejanas entre sí), que complementa a los NOEs, que solo ven lo cercano.
 
 # 9.El NOE: distancias entre hidrógenos <span class="ex">· ha caído en examen</span>
 
 ## 9.1 El NOE y el NOESY <span class="bx">· base para el examen</span>
 
-El **efecto nuclear Overhauser (NOE)** es la transferencia de magnetización entre dos ¹H **cercanos en el espacio** a través del acoplamiento dipolar. Si se perturba un H, la intensidad del otro cambia:
+Dos ¹H que están **muy cerca en el espacio** (aunque no haya enlaces entre ellos) se influyen como dos imanes. Si se perturba uno de ellos con un pulso, la señal del otro **cambia de intensidad**: parte de la magnetización pasa de uno al otro. Es el **efecto nuclear Overhauser (NOE)**. Se mide como el cambio relativo de intensidad:
 
 <div class="fml">η = (I − I₀) / I₀  ∝  r⁻⁶</div>
 
-Por la dependencia con **r⁻⁶**, el NOE solo se ve entre H a **menos de ~5 Å**, y es una **regla** de distancias: fuerte (< 2,5–3 Å), medio (< 3,5 Å), débil (< 5 Å).
+donde I₀ es la intensidad normal, I la intensidad tras perturbar al vecino y r la distancia entre los dos H. **Lo importante es el r⁻⁶**: el NOE baja **muy rápido** con la distancia (al doble de distancia, 2⁶ = 64 veces menos). Por eso solo se ve entre H a **menos de ~5 Å**, y la intensidad da una **regla** de distancias: NOE fuerte (< 2,5–3 Å), medio (< 3,5 Å), débil (< 5 Å).
 
-En el espectro **NOESY** (2D, ¹H frente a ¹H), cada pico fuera de la diagonal es un **par de H a menos de 5 Å**, sea cual sea su separación en la secuencia. Los NOEs entre residuos **lejanos en la secuencia** son los que definen el **plegamiento**.
+El espectro **NOESY** es un 2D con el ¹H en los dos ejes. En la diagonal salen las señales normales; cada pico **fuera de la diagonal** dice que **esos dos H están a menos de 5 Å**, estén donde estén en la secuencia. Los más valiosos son los NOEs entre residuos **lejanos en la secuencia** (el 5 con el 70, por ejemplo): si se tocan, la cadena tiene que estar plegada de forma que los acerque. Con cientos de estas distancias se reconstruye el **plegamiento** (apartado 10).
 
 [[IMG img/emm07/c7_noe.jpg 100%]]
 <p class="cap">Izquierda: intensidad del NOE frente a la distancia; al doble de distancia, 64 veces menos. Derecha, en 3D con el mismo verde: los H que están a menos de 5 Å del metilo δ de la Ile44 de la ubiquitina (líneas discontinuas; más oscuras cuanto más cerca). Cada línea sería un pico del NOESY.</p>
 
 ## 9.2 Los NOEs de la estructura secundaria <span class="nx">· no ha caído</span>
 
-Cada estructura secundaria deja un **patrón** de NOEs entre residuos cercanos:
+Cada estructura secundaria coloca los H de residuos cercanos a distancias características, y por eso deja un **patrón** de NOEs:
 
-- **Hélice α**: los H<sup>N</sup> de residuos **seguidos** están cerca (**d<sub>NN</sub>(i,i+1) ≈ 2,8 Å**) y aparecen NOEs **(i,i+3)** y **(i,i+4)**.
-- **Hebra β**: el Hα de un residuo está muy cerca del H<sup>N</sup> del siguiente (**d<sub>αN</sub>(i,i+1) ≈ 2,2 Å**) y hay NOEs entre **hebras vecinas**.
+- **Hélice α** (la cadena enrollada): los H<sup>N</sup> de residuos **seguidos** quedan cerca (**d<sub>NN</sub>(i,i+1) ≈ 2,8 Å**), y también aparecen NOEs entre el residuo i y el **i+3** y el **i+4**, que en la hélice quedan una vuelta por encima.
+- **Hebra β** (la cadena estirada): el Hα de un residuo queda muy cerca del H<sup>N</sup> del siguiente (**d<sub>αN</sub>(i,i+1) ≈ 2,2 Å**), y hay NOEs entre **hebras vecinas** de la lámina.
 
 [[IMG img/emm07/c7_ssnoe.jpg 78%]]
 <p class="cap">Arriba: tres distancias medidas en la hélice (rojo) y en las hebras (cian) de la ubiquitina. En la hélice, d<sub>NN</sub>(i,i+1) y d<sub>αN</sub>(i,i+3) están por debajo de 5 Å (dan NOE); en la hebra, d<sub>αN</sub>(i,i+1) es muy corta y d<sub>αN</sub>(i,i+3) está a 8,7 Å (no da NOE). Abajo, en 3D: los H<sup>N</sup>–H<sup>N</sup> seguidos de la hélice (verde) y los Hα–H<sup>N</sup> seguidos de una horquilla β (morado).</p>
@@ -308,12 +352,12 @@ Cada estructura secundaria deja un **patrón** de NOEs entre residuos cercanos:
 📌 **Ha caído en examen**: Diciembre 2019-1 (el ARID: «ausencia de NOEs heteronucleares para las amidas de los extremos») y Diciembre 2019-3.3 (qué datos validan una dinámica: relajación T₁/T₂ + NOE heteronuclear). Resuelto en **EX-3**; el 3.3 va en el Tema 8.
 </div>
 
-**No confundir con el NOE ¹H–¹H.** El **NOE heteronuclear {¹H}-¹⁵N** mide cómo cambia la señal del ¹⁵N de cada amida al saturar los ¹H. **No da distancias**: da la **flexibilidad** de cada N–H en la escala de **picosegundos–nanosegundos**:
+**No confundir con el NOE entre dos ¹H.** El **NOE heteronuclear {¹H}-¹⁵N** se mide entre el ¹H y el ¹⁵N de **un mismo enlace N–H**. Como la distancia N–H es siempre la misma, **no da distancias**: lo que cambia de un residuo a otro es **cuánto se mueve** ese enlace. Mide la **flexibilidad** de cada N–H en movimientos muy rápidos (de **picosegundos a nanosegundos**):
 
-- **≈ 0,8**: el N–H está **rígido** (en la estructura plegada).
-- **< 0,6, o negativo**: el N–H se **mueve mucho** (extremos, lazos y regiones **desordenadas**).
+- **≈ 0,8**: el N–H está **rígido**, sujeto por la estructura plegada.
+- **< 0,6, o negativo**: el N–H **se mueve mucho**. Pasa en los extremos de la cadena, en lazos y en regiones **desordenadas**.
 
-Se mide junto con **R₁ (= 1/T₁)** y **R₂ (= 1/T₂)**. De los tres se saca el **parámetro de orden S²** (de 0, movimiento libre, a 1, rígido) y el término **R<sub>ex</sub>**, que indica **intercambio conformacional** en µs–ms (R₂ anormalmente alto).
+Se suele medir junto con **R₁ (= 1/T₁)** y **R₂ (= 1/T₂)**. Con los tres se calcula el **parámetro de orden S²**, que va de **0** (el enlace se mueve libremente en todas direcciones) a **1** (totalmente rígido), y el término **R<sub>ex</sub>**, un R₂ más alto de lo normal que indica que esa zona **cambia de conformación** en tiempos más lentos (µs–ms).
 
 [[IMG img/emm07/c7_conjunto.jpg 62% fija]]
 <p class="cap">Arriba: dispersión (RMSD) de los 10 modelos RMN de la ubiquitina por residuo (real) y NOE heteronuclear esperado (simulado). Los dos coinciden: el núcleo (azul) es rígido y está bien definido, y la cola C-terminal 71–76 (rojo) es flexible, con NOE heteronuclear bajo o negativo y cada modelo en una posición distinta. Abajo, en 3D y con los mismos colores: los 10 modelos superpuestos.</p>
@@ -322,17 +366,21 @@ Se mide junto con **R₁ (= 1/T₁)** y **R₂ (= 1/T₂)**. De los tres se saca
 
 ## 10.1 Asignación
 
-Antes de nada hay que saber **qué residuo es cada señal**: la **asignación**. En proteínas pequeñas sin marcar se usan el **TOCSY** (todos los H de un mismo residuo, conectados por J: da el «tipo» de aminoácido) y el **NOESY** (para encadenar cada residuo con el siguiente por los NOEs d<sub>αN</sub>(i,i+1)).
+Un HSQC con 100 puntos no sirve de mucho si no se sabe **qué residuo es cada punto**. Averiguarlo es la **asignación**, y es el primer paso de cualquier estudio.
 
-En proteínas marcadas con **¹³C y ¹⁵N** se usan experimentos **triple resonancia** (3D), como el **HNCA**, el **HNCACB** o el **CBCA(CO)NH**: cada amida del HSQC se conecta con los Cα y Cβ de **su residuo y del anterior**. Los δ de Cα y Cβ dicen qué tipo de aminoácido es (por ejemplo, la Gly no tiene Cβ y la Ala tiene un Cβ a ~19 ppm), y así se «camina» por la cadena: es la **asignación secuencial**.
+En proteínas pequeñas sin marcar se usan dos espectros de ¹H. El **TOCSY** conecta todos los H de un **mismo residuo** (por acoplamiento J), y el dibujo que forman dice el **tipo** de aminoácido. El **NOESY** conecta cada residuo con el **siguiente** (por el NOE d<sub>αN</sub>(i,i+1), apartado 9.2).
+
+En proteínas marcadas con **¹³C y ¹⁵N** se usan experimentos 3D de **triple resonancia** (¹H, ¹⁵N y ¹³C), como el **HNCA**, el **HNCACB** o el **CBCA(CO)NH**. Cada punto del HSQC se conecta con los Cα y Cβ de **su residuo y del anterior**. Los δ de Cα y Cβ dicen qué aminoácido es (por ejemplo, la Gly no tiene Cβ y la Ala tiene un Cβ a ~19 ppm), y como cada residuo «apunta» al anterior se puede ir **caminando** por la cadena, como en un dominó. Es la **asignación secuencial**.
 
 ## 10.2 De las restricciones al conjunto de modelos
 
-1. Se recogen las **restricciones**: distancias de los **NOEs** (cientos o miles), **ángulos** φ y ψ (de las J y de los δ de Cα, Cβ, C' y Hα), **puentes de H**, y las **RDCs**.
-2. Un programa (CYANA/DYANA, XPLOR-NIH, ARIA) busca, por **dinámica molecular simulada** (*simulated annealing*), estructuras que **cumplan todas las restricciones** sin choques.
-3. Se calculan cientos de estructuras y se guardan las **~20 de menor energía** (las que menos violan las restricciones): el **conjunto** (*ensemble*), que se deposita en el PDB.
+La RMN no da una «foto» de la proteína, sino una **lista de condiciones** que la estructura tiene que cumplir (**restricciones**). Con ellas se calcula la estructura:
 
-**El RMSD del conjunto** mide cuánto se parecen entre sí los modelos: es la **precisión** de la estructura (no su exactitud). Un RMSD **< 0,5–1 Å** en la cadena principal indica una zona **bien definida**; las zonas con RMSD alto son o **flexibles** (si el NOE heteronuclear es bajo) o **mal definidas por falta de NOEs**. Esta distinción es importante: para saber si una zona «abierta» del conjunto se mueve de verdad hay que mirar la relajación.
+1. Se reúnen las restricciones: **distancias** de los NOEs (cientos o miles: «el H tal está a menos de 5 Å del H cual»), **ángulos** φ y ψ (de las J y de los δ de Cα, Cβ, C' y Hα), **puentes de H** y **RDCs**.
+2. Un programa (CYANA/DYANA, XPLOR-NIH, ARIA) parte de cadenas al azar y las va moviendo por **dinámica molecular simulada** (*simulated annealing*: se «calienta» la cadena en el ordenador para que se mueva mucho y se enfría poco a poco) hasta encontrar formas que **cumplan todas las restricciones** sin que choquen átomos.
+3. Se calculan cientos de estructuras y se quedan las **~20 de menor energía** (las que menos incumplen). Ese grupo es el **conjunto** (*ensemble*), y es lo que se deposita en el PDB.
+
+**El RMSD del conjunto** mide cuánto se parecen entre sí esos ~20 modelos (la distancia media entre átomos equivalentes). Es la **precisión** de la estructura (no su exactitud). Un RMSD **< 0,5–1 Å** en la cadena principal indica una zona **bien definida**. Una zona con RMSD alto (los modelos apuntan cada uno a un sitio) puede ser de dos tipos: **flexible de verdad** (si el NOE heteronuclear es bajo) o simplemente **mal definida** porque había pocos NOEs ahí. Para distinguirlo hay que mirar la relajación.
 
 | RMN frente a rayos X | RMN | Rayos X |
 |---|---|---|
@@ -345,7 +393,7 @@ En proteínas marcadas con **¹³C y ¹⁵N** se usan experimentos **triple reso
 
 # 11.Proteínas desordenadas y de membrana <span class="nx">· solo leer</span>
 
-Las **proteínas intrínsecamente desordenadas (IDPs)** no tienen una estructura fija. La RMN es de las pocas técnicas que dan información **residuo a residuo**: su HSQC tiene las señales **amontonadas** en 7,8–8,5 ppm, pero **finas** (se mueven mucho, como moléculas pequeñas). Con los δ de Cα y Cβ se ve si tienen **tendencia** a formar hélice en algún tramo (estructura secundaria «residual») y con las **PREs** de una sonda paramagnética se ven contactos **transitorios** de largo alcance. Las **proteínas de membrana** se estudian en **micelas, bicelas o nanodiscos** (como en EX-1), con RMN en disolución o en estado sólido.
+Las **proteínas intrínsecamente desordenadas (IDPs)** no tienen una estructura fija: son cadenas que cambian de forma continuamente. La RMN es de las pocas técnicas que dan información **residuo a residuo** sobre ellas. Su HSQC tiene las señales **amontonadas** en 7,8–8,5 ppm (como cualquier desplegada), pero **finas**, porque se mueven tanto que se comportan como moléculas pequeñas. Con los δ de Cα y Cβ se ve si algún tramo tiene **tendencia** a formar hélice, y con el **PRE** de una sonda paramagnética se ven **contactos pasajeros** entre zonas lejanas. Las **proteínas de membrana** se estudian metidas en **micelas, bicelas o nanodiscos** (pequeños trozos de membrana solubles, como en EX-1), con RMN en disolución o en estado sólido.
 
 # 12.Resumen: cómo leer una figura de RMN en el examen <span class="bx">· base para el examen</span>
 
