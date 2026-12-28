@@ -301,3 +301,46 @@ def fig_grosor():
         b += tubo_lambda(40, y, 600, r, lam, nc, t, col)
         y += 2 * r + 66
     return SVG(680, y - 20, ''.join(b))
+
+
+# ------------------------------------------------------------------ sumación temporal: efecto de la frecuencia (misma τ)
+def _ppse_suma(t, tiempos, amp=5.5, tau=8.0, subida=1.0):
+    v = -60.0
+    for t0 in tiempos:
+        if t >= t0:
+            u = t - t0
+            v += amp * (1 - math.exp(-u / subida)) * math.exp(-u / tau)
+    return v
+
+
+def fig_frecuencia():
+    b = []
+    casos = [('Frecuencia BAJA: un potencial de acción cada 30 ms', [5, 35, 65, 95], AZ),
+             ('Frecuencia ALTA: un potencial de acción cada 3 ms', [5, 8, 11, 14, 17], ROJ)]
+    for i, (tit, ts, col) in enumerate(casos):
+        x0 = 40 + i * 330
+        b.append(rotulo(x0 + 140, 16, tit, 10, 'middle', col, 700))
+        g = Graf(x0, 30, 280, 150, 0, 110, -62, -49)
+        g.raw(linea(x0, g.Y(-60), x0 + 280, g.Y(-60), '#bbb', .8, '4 3'))
+        g.raw(linea(x0, g.Y(-50), x0 + 280, g.Y(-50), ROJ, 1, '6 3'))
+        g.texto(110, -50, 'umbral', 9, 'end', ROJ, 700, dy=-4)
+        g.texto(110, -60, 'reposo', 9, 'end', '#888', 400, dy=12)
+        if i == 1:
+            tc = next(t / 10 for t in range(0, 1100) if _ppse_suma(t / 10, ts) >= -50)
+            pts = [(g.X(t / 10), g.Y(_ppse_suma(t / 10, ts))) for t in range(0, int(tc * 10) + 1)]
+            b.append('<path d="M' + ' L'.join(f'{f(x)},{f(y)}' for x, y in pts) + f'" fill="none" stroke="{col}" stroke-width="2.4"/>')
+            ts = [t0 for t0 in ts if t0 <= tc]
+            b.append(flecha([(g.X(tc), g.Y(-50)), (g.X(tc), 22)], 2.2, ROJ))
+        else:
+            g.curva(lambda t: _ppse_suma(t, ts), color=col, w=2.4)
+        # rayitas de los potenciales de acción presinápticos
+        for t0 in ts:
+            xx = g.X(t0)
+            b.append(f'<line x1="{f(xx)}" y1="196" x2="{f(xx)}" y2="214" stroke="#222" stroke-width="2"/>')
+        b.append(g.svg())
+        b.append(linea(x0, 214, x0 + 280, 214, '#222', .8))
+        b.append(rotulo(x0 + 140, 230, 'potenciales de acción que llegan al terminal', 9, 'middle', '#444'))
+        if i == 1:
+            b.append(rotulo(g.X(tc) + 18, 50, '¡llega al umbral y dispara', 10, 'start', ROJ, 700) + rotulo(g.X(tc) + 18, 63, 'un potencial de acción!', 10, 'start', ROJ, 700))
+    b.append(rotulo(350, 252, 'Misma célula, misma τ y el mismo PPSE cada vez: lo único que cambia es el tiempo entre un estímulo y el siguiente', 9.6, 'middle', '#222', 700))
+    return SVG(700, 262, ''.join(b))
