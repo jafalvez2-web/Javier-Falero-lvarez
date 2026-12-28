@@ -23,7 +23,9 @@ La microscopía electrónica (**ME**, en inglés **EM**) cubre una franja enorme
 
 ## 1.2 El límite de resolución de un microscopio
 
-La **resolución** es la **distancia mínima entre dos puntos** a la que todavía se ven como dos puntos separados. En un microscopio óptico la limita la **difracción** de la luz, y la da la fórmula de **Abbe**:
+La **resolución** es la **distancia mínima entre dos puntos** a la que todavía se ven como dos puntos separados. Por ejemplo, los dos faros de un coche que se acerca de noche: de lejos se ven como una sola luz; al acercarse, se separan en dos. La distancia a la que «se separan» es la resolución.
+
+¿Qué la limita en un microscopio? La luz es una onda (Tema 6, apartado 1.1), y una onda no puede marcar detalles más pequeños que su propio tamaño: al pasar junto a un objeto se **abre** un poco (**difracción**), y cada punto del objeto sale en la imagen como una manchita borrosa, no como un punto. Si dos puntos están tan cerca que sus manchitas se solapan, se ven como uno. Esto lo resume la fórmula de **Abbe**:
 
 **d = λ / (2·n·sen α) = λ / (2·N.A.)**
 
@@ -34,11 +36,11 @@ donde **λ** es la longitud de onda, **n** el índice de refracción del medio, 
 
 ## 1.3 Los electrones también son ondas
 
-La solución es usar algo con una λ mucho más corta. La **hipótesis de De Broglie** dice que toda partícula con momento **p** tiene asociada una onda:
+La solución es usar algo con una λ mucho más corta. Y aquí entra una idea sorprendente de la física cuántica: **las partículas también se comportan como ondas**. La **hipótesis de De Broglie** dice que toda partícula en movimiento tiene asociada una onda, cuya λ depende de su **momento p** (masa × velocidad):
 
 **λ = h / p = h / (m·v)**
 
-Un electrón acelerado a mucha velocidad tiene una λ **minúscula**. Que los electrones se comportan como ondas se demostró con el **experimento de Davisson y Germer**: un haz de electrones que choca con un cristal da un **patrón de difracción** que cumple la **ley de Bragg** (2d·sen θ = n·λ), igual que los rayos X (Tema 6).
+Como p está en el denominador, **cuanto más rápido va el electrón, más corta es su λ**. Un electrón acelerado a mucha velocidad tiene una λ **minúscula**. Que los electrones se comportan como ondas se demostró con el **experimento de Davisson y Germer**: un haz de electrones que choca con un cristal da un **patrón de difracción** que cumple la **ley de Bragg** (2d·sen θ = n·λ), igual que los rayos X (Tema 6).
 
 [[IMG img/emm05/d06.jpg 52%]]
 <p class="cap">Dualidad onda-partícula, experimento de Davisson y Germer y patrón de difracción de electrones de una aleación Ni-Mn.</p>
@@ -74,7 +76,7 @@ Con 200 kV, los electrones van a **209 000 km/s (0,7 c)** y tienen una λ de **0
 
 ## 2.2 Las lentes son imanes
 
-Los electrones tienen carga, así que no se enfocan con vidrio sino con **campos eléctricos y magnéticos**. Sobre un electrón actúa la **fuerza de Lorentz**:
+Los electrones no atraviesan el vidrio, así que no sirven lentes normales. Pero tienen **carga**, y una carga en movimiento se desvía cuando pasa por un **campo magnético** (es lo que hace que la aguja de una brújula se mueva cerca de un cable con corriente, pero al revés). La fuerza que nota el electrón es la **fuerza de Lorentz** (e es la carga del electrón, E el campo eléctrico, v su velocidad y B el campo magnético):
 
 **F = −e·(E + v × B)**,   **|F| = e·v·B·sen(v, B)**
 
@@ -236,12 +238,12 @@ Al **desenfocar** la lente objetivo (unos pocos **µm**), las proteínas en hiel
 
 ## 5.5 La función de transferencia de contraste (CTF)
 
-La imagen que da el microscopio **no es el objeto**, sino el objeto «**emborronado**» por el microscopio. Matemáticamente es una **convolución** del objeto con la **función de dispersión de un punto (PSF)**, que es la imagen que daría un punto (el elefante).
+La imagen que da el microscopio **no es el objeto**, sino el objeto «**emborronado**» por el microscopio. Piensa en un sello de goma que, en vez de dejar un punto limpio, deja una manchita con halos alrededor. La imagen de cualquier objeto es como si se estampara ese sello en cada uno de sus puntos y se sumaran todas las manchitas. Esa manchita es la **función de dispersión de un punto (PSF)**, y la operación de «estampar y sumar» se llama **convolución** (el ejemplo del elefante).
 
 [[IMG img/emm05/d29.jpg 52%]]
 <p class="cap">El objeto (el elefante punteado) convolucionado con la función de dispersión de punto (PSF) da la imagen, que es una versión emborronada del objeto.</p>
 
-Lo mismo, visto en el **espacio de frecuencias** (en «detalles grandes y pequeños», que es como se analiza la imagen con la **transformada de Fourier**), se llama **función de transferencia de contraste (CTF)**. Dice **cuánto contraste pasa a la imagen para cada tamaño de detalle**. Tiene tres características importantes:
+Hay otra forma de mirar lo mismo. Una imagen se puede descomponer en **detalles de distintos tamaños**: formas grandes (las «frecuencias bajas») y detalles finos (las «frecuencias altas»), igual que un sonido se descompone en notas graves y agudas. Esa descomposición la hace la **transformada de Fourier** (Tema 6, apartado 4.2). Visto así, el emborronado del microscopio se describe con la **función de transferencia de contraste (CTF)**. Dice **cuánto contraste pasa a la imagen para cada tamaño de detalle**. Tiene tres características importantes:
 
 - **oscila** entre valores positivos y negativos: algunos detalles salen con el contraste **invertido**;
 - tiene **ceros**: los detalles de esos tamaños **no salen en la imagen**;
@@ -256,7 +258,7 @@ La posición de los ceros depende del **desenfoque**: más desenfoque → oscila
 <p class="cap">A: CTF calculada a 300 kV para dos desenfoques: oscila, tiene ceros (frecuencias que no se ven) y se amortigua. B y C: anillos de Thon que darían. Con más desenfoque, los anillos están más juntos.</p>
 
 <div class="warn" markdown="1">
-**Lo que tienes que saber de la CTF** (sin fórmulas): el microscopio no transmite igual todos los detalles; hay tamaños que **no se ven** (ceros) y otros que salen **invertidos**. Se trabaja **desenfocado** para tener contraste, con **varios desenfoques**, y luego el ordenador **corrige la CTF** antes de promediar. Lo marca el PLAN de repaso como algo que se puede **saltar** en detalle.
+**Lo que tienes que saber de la CTF** (sin fórmulas): el microscopio no transmite igual todos los detalles; hay tamaños que **no se ven** (ceros) y otros que salen **invertidos**. Se trabaja **desenfocado** para tener contraste, con **varios desenfoques**, y luego el ordenador **corrige la CTF** antes de promediar.
 </div>
 
 # 6.Partículas aisladas: de miles de imágenes 2D a un mapa 3D <span class="nx">· no ha caído</span>
@@ -273,7 +275,7 @@ Cada partícula del hielo está en una **orientación distinta**, y la imagen de
 
 ## 6.2 El ruido y el promediado
 
-Como la dosis tiene que ser baja (daño por radiación), **una sola partícula es casi todo ruido**. La solución es **promediar**: si se suman N imágenes **iguales** (misma orientación, bien alineadas), la señal se suma N veces y el ruido solo √N veces, así que la **relación señal-ruido mejora como √N**.
+Como la dosis tiene que ser baja (daño por radiación), **una sola partícula es casi todo ruido**: es como una foto hecha casi a oscuras, llena de «grano». La solución es **promediar**. La señal (la forma de la proteína) es **la misma** en todas las imágenes, así que al sumarlas se refuerza. El ruido es **al azar**, en unas imágenes hacia arriba y en otras hacia abajo, así que al sumar se va compensando. Si se suman N imágenes **iguales** (misma orientación, bien alineadas), la señal crece N veces y el ruido solo √N veces: la **relación señal-ruido mejora como √N**. Con 100 imágenes, 10 veces mejor; con 10 000, 100 veces.
 
 [[IMG img/emm05/f5_promedio.jpg 100%]]
 <p class="cap">GroEL de perfil (simulado). Con una partícula (N = 1) casi no se ve nada; con 10 se intuye la forma; con 100 se ve bien, y con 1000 es casi igual que la señal real.</p>
@@ -324,7 +326,7 @@ En 30 años se pasó de **25 Å** (una mancha) a **menos de 3 Å** (cadenas late
 
 ## 6.7 Cómo se mide la resolución: la curva FSC
 
-Sale en **todos** los papers de crio-EM. Las partículas se dividen al azar en **dos mitades** y se hace un mapa con cada una (**dos medios mapas independientes**, el método *gold standard*). Luego se comparan los dos mapas **para cada tamaño de detalle**: la **correlación de capas de Fourier (FSC)**.
+Sale en **todos** los papers de crio-EM. La pregunta es: ¿hasta qué tamaño de detalle es fiable el mapa? Para responderla, las partículas se dividen al azar en **dos mitades** y se hace un mapa con cada una (**dos medios mapas independientes**, el método *gold standard*). Luego se comparan los dos mapas **para cada tamaño de detalle**: lo que es señal de verdad debe salir igual en los dos; lo que es ruido, no. Esa comparación es la **correlación de capas de Fourier (FSC)**, que va de 1 (idénticos) a 0 (nada que ver).
 
 - A **frecuencias bajas** (detalles grandes) los dos mapas coinciden: **FSC ≈ 1**.
 - A **frecuencias altas** (detalles finos) hay más ruido que señal, cada mapa tiene su propio ruido y no coinciden: **FSC → 0**.
