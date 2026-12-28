@@ -46,11 +46,15 @@ El SAXS cubre el **hueco** entre la microscopía (objetos grandes, poca resoluci
 
 ## 2.1 El radio de giro (R<sub>G</sub>)
 
-El tamaño de un objeto irregular no se puede dar con «un radio», así que se usa el **radio de giro**. La idea viene de la física: una masa m que gira a una distancia R de un eje tiene un **momento de inercia I = m·R²**. Para un objeto con muchas masas, I = Σ mᵢ·rᵢ², y el **radio de giro** es la distancia a la que habría que poner **toda la masa junta** para que el objeto tuviera el mismo momento de inercia:
+Una esfera tiene un radio, pero una proteína real es irregular: ¿qué «radio» se le da? Se usa el **radio de giro (R<sub>G</sub>)**, que es, dicho de forma sencilla, **lo lejos que están, de media, los átomos del centro de la molécula**.
 
-**R<sub>G</sub> = √(I / m) = √(Σ mᵢ·rᵢ² / Σ mᵢ)**
+Cómo se calcula: se toma el centro de la molécula, se mide la distancia r de cada átomo a ese centro, se eleva cada distancia al cuadrado, se hace la media y se saca la raíz:
 
-Dicho fácil: es la **distancia media (cuadrática) de los átomos al centro de la molécula**. Cuanto más **grande** o más **alargada** es la molécula, mayor es su R<sub>G</sub>. En SAXS las «masas» son en realidad **electrones** (los rayos X los dispersan los electrones), pero en una proteína viene a ser lo mismo.
+**R<sub>G</sub> = √(media de r²) = √(Σ mᵢ·rᵢ² / Σ mᵢ)**
+
+(cada átomo cuenta según su masa mᵢ; en SAXS, según sus electrones, pero en una proteína viene a ser lo mismo). Se usa la media de los cuadrados y no la media normal porque así pesan más los átomos alejados, que son los que dicen si la molécula es grande o alargada.
+
+**Qué hay que retener:** cuanto más **grande** es la molécula, mayor es su R<sub>G</sub>; y a igual masa, una molécula **alargada** o **desplegada** tiene un R<sub>G</sub> **mayor** que una compacta, porque tiene átomos más lejos del centro. Valores típicos: una proteína globular de 15 kDa tiene un R<sub>G</sub> de unos 15 Å; desplegada, puede doblarlo.
 
 [[IMG img/emm04/c4_rg.jpg 100% fija]]
 <p class="cap">El radio de giro en 3D. Izquierda: cada bolita es un átomo (Cα), coloreada de azul (cerca del centro) a rojo (lejos); las líneas negras son algunas de las distancias r<sub>i</sub> al centro. R<sub>G</sub> es la raíz de la media de todos los r<sub>i</sub>², y la esfera amarilla tiene ese radio. Centro y derecha: la <b>misma cadena</b> de 129 residuos plegada (lisozima, R<sub>G</sub> ≈ 14 Å) y desplegada al azar (R<sub>G</sub> ≈ 34 Å). Al desplegarse, la masa se aleja del centro y el R<sub>G</sub> se dispara: así se ve por SAXS que una proteína se ha desnaturalizado.</p>
@@ -113,7 +117,7 @@ Por eso para ver proteínas (decenas de Å) hacen falta **ángulos muy pequeños
 
 ## 3.4 Quién dispersa: los electrones
 
-Los rayos X los dispersan los **electrones** de los átomos: cuantos más electrones tiene un átomo (mayor **número atómico Z**), más dispersa. Lo que dispersa un átomo se llama **factor de forma atómico f**, y es mayor cuanto mayor es Z y menor cuanto mayor es q (f = Z·g(Q)·r<sub>e</sub>). Consecuencias:
+Los rayos X los dispersan los **electrones** de los átomos: cuantos más electrones tiene un átomo (mayor **número atómico Z**), más dispersa. Consecuencias:
 
 - la dispersión depende de la **composición (Z)**, del **tamaño y la forma** y de la **flexibilidad**, y de la **λ**;
 - la intensidad **decae de forma monótona** al aumentar Q.

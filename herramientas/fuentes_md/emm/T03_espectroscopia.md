@@ -328,34 +328,35 @@ Una molécula es **quiral** si no se puede superponer con su imagen en el espejo
 
 <p class="cap">La L-alanina y su imagen en el espejo (D). Por mucho que la gires, no la puedes superponer con la otra: eso es ser quiral.</p>
 
-Una molécula quiral trata distinto a la luz polarizada que gira hacia un lado que a la que gira hacia el otro. Hay dos fenómenos:
+**Primero, qué es la luz polarizada.** La luz es una onda: un campo eléctrico que oscila mientras avanza. En la luz normal (la de una bombilla) ese campo oscila en todas las direcciones a la vez. Si se filtra para que oscile **siempre en el mismo plano**, por ejemplo solo arriba y abajo, es luz **polarizada en un plano** (la que dejan pasar unas gafas de sol polarizadas). Y si el campo, en vez de oscilar arriba y abajo, va **girando** mientras avanza, como la rosca de un sacacorchos, es luz **polarizada circularmente**. Puede girar hacia la **izquierda (L)** o hacia la **derecha (R)**.
 
-- **Birrefringencia:** distinto **índice de refracción** para las dos polarizaciones. Gira el plano de la luz polarizada (**rotación óptica**), ocurre a **todas** las λ y es la del polarímetro de las clases de química orgánica.
-- **Dicroísmo circular (CD):** distinto **coeficiente de extinción** (distinta absorción) para las dos polarizaciones. Es el que se usa en proteínas.
+**Qué le pasa a esa luz en una molécula quiral.** Una molécula quiral es como una tuerca: no le da igual que el sacacorchos gire a un lado o al otro. Por eso trata de forma distinta a la luz circular izquierda y a la derecha. Hay dos efectos:
+
+- **Birrefringencia:** las dos luces **avanzan a distinta velocidad** dentro de la muestra (distinto índice de refracción). El resultado es que el plano de la luz polarizada **gira**: es la **rotación óptica** del polarímetro de química orgánica. No es lo que se usa en proteínas.
+- **Dicroísmo circular (CD):** la muestra **absorbe un poco más** una de las dos luces que la otra (distinto coeficiente de extinción, ε<sub>L</sub> ≠ ε<sub>R</sub>). **Esto es el CD**, y es lo que se usa en proteínas.
 
 ## 5.2 Cómo se mide el CD
 
-La luz **polarizada circularmente** es luz cuyo campo eléctrico va girando como un sacacorchos, hacia la izquierda (L) o hacia la derecha (R). El aparato tiene una **fuente**, un **monocromador** que elige la λ, un **polarizador circular** que alterna L y R y un **detector**. Si la muestra es quiral, **absorbe un poco más una de las dos** (ε<sub>L</sub> ≠ ε<sub>R</sub>). La diferencia es **ΔA = A<sub>L</sub> − A<sub>R</sub>** (o **Δε = ε<sub>L</sub> − ε<sub>R</sub>**).
+El aparato es un espectrofotómetro con una pieza más: un **polarizador** que manda a la muestra, alternando muy deprisa, luz circular **izquierda** y luz circular **derecha**, a cada longitud de onda. Mide cuánto absorbe la muestra de cada una y las **resta**:
+
+**ΔA = A<sub>L</sub> − A<sub>R</sub>**
+
+Si la muestra no es quiral, absorbe igual las dos y ΔA = 0. Si es quiral, ΔA es distinto de cero, positivo o negativo según cuál absorba más. **Representar ΔA frente a λ es el espectro de CD.** La diferencia es pequeñísima (una parte entre mil o menos de la absorbancia), por eso hace falta un aparato específico.
 
 [[IMG img/emm03/x_cd.jpg 78% fija]]
 
-Al salir con amplitudes distintas, la suma de las dos ya no es luz polarizada en un plano sino **elíptica**, y el ángulo que describe esa elipse es la **elipticidad (θ)**. Es lo que mide el aparato, y es proporcional a ΔA:
+**Las unidades: la elipticidad.** Por tradición, el aparato no da ΔA sino la **elipticidad (θ)**, en **miligrados (mdeg)**. La razón: al absorberse más una luz que otra, las dos dejan de ser iguales y, sumadas, la luz que sale ya no gira en un círculo sino en una **elipse**; θ mide lo «aplastada» que está esa elipse. Lo que importa es que **θ es simplemente ΔA multiplicado por un número** (θ = 32,99·ΔA, en grados): dice lo mismo.
 
 [[IMG img/emm03/f_cd_luz.jpg 100%]]
-<p class="cap">Antes de la muestra, la luz circular izquierda y la derecha tienen la misma amplitud. Una muestra quiral absorbe más una que otra; al recombinarlas, la luz sale con polarización elíptica. El ángulo de esa elipse es la elipticidad θ.</p>
+<p class="cap">Antes de la muestra, la luz circular izquierda y la derecha tienen la misma amplitud; si la muestra absorbe más una que otra, salen con amplitudes distintas y, sumadas, dan una elipse.</p>
 
-**θ(λ) = 2,303 · (180/4π) · c · l · Δε = 32,99 · ΔA**
-
-Para comparar proteínas y concentraciones distintas se usa la **elipticidad molar**:
-
-**[θ] = 3299 · Δε**   (en deg cm² dmol⁻¹; el 100 es un factor arbitrario que se arrastra por convención)
+**Para comparar muestras.** Como θ depende de cuánta proteína hay, para comparar proteínas o concentraciones distintas se divide por la concentración, el camino óptico y el número de residuos: es la **elipticidad molar por residuo**, [θ]<sub>MRW</sub>, en deg·cm²·dmol⁻¹. En los papers verás o esto o directamente los mdeg que da el aparato. Para interpretar un espectro, lo que importa es su **forma** (dónde están los mínimos), no las unidades.
 
 Dos ideas importantes para el examen:
 
 - el CD es una propiedad **intrínseca** de la muestra;
 - **solo aparece a las λ donde hay absorción**: si un grupo no absorbe a una λ, no puede dar CD a esa λ.
 
-En los papers casi siempre verás la **elipticidad molar por residuo** ([θ]<sub>MRW</sub>, en deg cm² dmol⁻¹), que divide por el número de enlaces peptídicos para que proteínas de distinto tamaño sean comparables, o directamente los **mdeg** que da el aparato (como en la protimosina).
 
 ## 5.3 CD y estructura secundaria (UV lejano, 190–250 nm) <span class="ex">· ha caído en examen</span>
 
