@@ -75,46 +75,33 @@ Fíjate en el ejemplo: **misma masa, tamaño muy distinto**. Por eso el SAXS no 
 
 # 3.Un poco de física: la dispersión y el vector q <span class="ex">· ha caído en examen</span>
 
-## 3.1 Ondas y fotones <span class="nx">· solo leer</span>
+## 3.1 Qué se mide: hacia dónde se desvían los rayos X
 
-Lo básico de las ondas que hace falta:
+Cuando los rayos X atraviesan la disolución, casi todos pasan **rectos**. Unos pocos chocan con los electrones de la proteína y **salen desviados** un pequeño ángulo, sin perder energía (es decir, con la **misma λ**): es la **dispersión elástica**. **El SAXS es dispersión elástica.** (Si además perdieran energía, sería **inelástica**.)
 
-- una onda tiene **longitud de onda λ** y **número de onda circular k = 2π/λ**;
-- la energía de un fotón es **E = h·ν = h·c/λ**;
-- un fotón también tiene **momento**: **p = h/λ = ħ·k** (hipótesis de De Broglie). El vector **k** apunta en la dirección en que viaja la onda.
+El ángulo entre el haz que entra y el que sale desviado se llama **2θ**. Lo que mide el SAXS es **cuánta intensidad sale a cada ángulo**. Y la gracia es que ese reparto depende del **tamaño y la forma** de la molécula.
 
-[[IMG img/emm04/d10.jpg 55%]]
-<p class="cap">Una onda incidente (k<sub>i</sub>) choca con una partícula y sale una onda dispersada (k<sub>f</sub>) en otra dirección.</p>
+**Una analogía.** Piensa en la sombra de una mano delante de una linterna, pero al revés: aquí no se mira la sombra, sino el «halo» de luz desviada alrededor del haz. Un objeto grande desvía la luz poco, hacia ángulos muy pequeños, cerca del centro; un objeto pequeño la desvía más, hacia ángulos mayores. Por eso el tamaño de la molécula se lee en **cómo cae la intensidad al alejarse del centro**.
 
-## 3.2 Dispersión elástica y transferencia de momento
-
-Cuando la onda choca con la partícula y sale en otra dirección, cambia su momento. Se define la **transferencia de momento Q**:
-
-**Q = k<sub>i</sub> − k<sub>f</sub>**
-
-Hay dos tipos de dispersión:
-
-- **Elástica:** cambia la **dirección** (Q ≠ 0), pero **no la energía** (ΔE = 0): la **λ no cambia**. **El SAXS es dispersión elástica.**
-- **Inelástica:** cambian la dirección y la energía.
+<div class="leer" markdown="1">
+**De dónde sale el nombre «transferencia de momento»** <span class="nx">· solo leer</span><br>Una onda tiene un **número de onda k = 2π/λ** y transporta un **momento** (p = h/λ = ħ·k, de De Broglie). El vector **k** apunta hacia donde viaja la onda. Al desviarse, la onda cambia de dirección y por tanto de momento: la diferencia entre el k que entra y el que sale es la **transferencia de momento**, **Q = k<sub>i</sub> − k<sub>f</sub>**.
+</div>
 
 <div class="warn" markdown="1">
 **OJO con la notación:** en muchos textos y papers la transferencia de momento se llama **S** en lugar de **Q** (o q minúscula). Es lo mismo. Y fíjate en las **unidades**: puede venir en **Å⁻¹** o en **nm⁻¹**, y **1 Å⁻¹ = 10 nm⁻¹**. Un R<sub>G</sub> sacado con q en nm⁻¹ sale en nm.
 </div>
 
-## 3.3 La fórmula de q
+## 3.2 El eje x de todas las gráficas: q
 
-Como la dispersión es elástica, |k<sub>i</sub>| = |k<sub>f</sub>| = 2π/λ. Si el ángulo entre el haz que entra y el que sale es **2θ**, la geometría del triángulo da:
+En vez de dar el ángulo, en SAXS se usa siempre una magnitud que combina el **ángulo** y la **longitud de onda**:
 
-**Q = 4π·sen θ / λ**
+**q = 4π·sen θ / λ**
 
-[[IMG img/emm04/c4_q.jpg 100% fija]]
-<p class="cap">Geometría de la dispersión elástica: esquema (izquierda) y lo mismo en 3D (derecha). El haz llega con el vector k<sub>i</sub> (azul), choca con la proteína y sale con k<sub>f</sub> (rojo), de la <b>misma longitud</b> (dispersión elástica: λ no cambia) pero girado un ángulo 2θ. Q (verde) es el vector que une las dos puntas: cuanto mayor es el ángulo, más largo es Q. El signo (k<sub>i</sub> − k<sub>f</sub> o al revés) no importa, porque solo se usa su módulo.</p>
+(sale de la geometría del triángulo que forman el haz que entra y el que sale, con |k<sub>i</sub>| = |k<sub>f</sub>| = 2π/λ porque la λ no cambia). Se usa q y no el ángulo porque así los experimentos hechos con distinta λ caen en la misma escala y se pueden comparar. **q pequeño = ángulo pequeño, cerca del haz directo.**
 
-Q mezcla el **ángulo** y la **longitud de onda** en un solo número. Así, experimentos hechos con distinta λ se pueden comparar en la misma escala.
+## 3.3 Lo más importante: q pequeño = distancias grandes
 
-## 3.4 Lo más importante: q pequeño = distancias grandes
-
-Esta es la clave para leer **cualquier** gráfica de SAXS: q funciona «al revés» que las distancias. Una zona de la curva con un valor de q informa sobre distancias del orden de **d ≈ 2π/q**:
+Esta es la clave para leer **cualquier** gráfica de SAXS: q funciona «al revés» que las distancias (igual que en la ley de Bragg del Tema 6, donde distancias pequeñas daban ángulos grandes). Una zona de la curva con un valor de q informa sobre distancias del orden de **d ≈ 2π/q**. Por ejemplo, q = 0,05 Å⁻¹ corresponde a d ≈ 125 Å (el tamaño de una proteína entera); q = 0,5 Å⁻¹, a d ≈ 12 Å (detalles internos):
 
 - **q pequeño** (ángulos muy pequeños) → **distancias grandes** → el **tamaño global** de la molécula;
 - **q grande** → **distancias pequeñas** → **detalles internos**.
@@ -124,9 +111,9 @@ Por eso para ver proteínas (decenas de Å) hacen falta **ángulos muy pequeños
 [[IMG img/emm04/c4_regiones.jpg 100% fija]]
 <p class="cap">Curva de SAXS de la lisozima (calculada a partir de 1LYZ) con las tres zonas. Arriba, la distancia aproximada que «mira» cada q (d ≈ 2π/q). A la derecha, lo que «ve» cada zona, con el mismo color de fondo: a q bajo solo el <b>tamaño global</b> (una esfera de radio R<sub>G</sub>), en la zona media la <b>forma</b> (la silueta de baja resolución) y a q alto los <b>detalles internos</b> (hélices, láminas), que en la práctica casi no se ven porque hay muy poca señal.</p>
 
-## 3.5 Quién dispersa: los electrones
+## 3.4 Quién dispersa: los electrones
 
-Los rayos X los dispersan los **electrones** de los átomos. Lo que dispersa un átomo se llama **factor de forma atómico f(λ, θ)**. Sin absorción, es una función **real**, **decreciente** con Q, con el **mismo signo** para todos los elementos, y su tamaño depende del **número atómico Z** (f = Z·g(Q)·r<sub>e</sub>). Por eso («Para pensar»):
+Los rayos X los dispersan los **electrones** de los átomos: cuantos más electrones tiene un átomo (mayor **número atómico Z**), más dispersa. Lo que dispersa un átomo se llama **factor de forma atómico f**, y es mayor cuanto mayor es Z y menor cuanto mayor es q (f = Z·g(Q)·r<sub>e</sub>). Consecuencias:
 
 - la dispersión depende de la **composición (Z)**, del **tamaño y la forma** y de la **flexibilidad**, y de la **λ**;
 - la intensidad **decae de forma monótona** al aumentar Q.
@@ -167,7 +154,7 @@ No hay que saber usarla, solo entender lo que dice: la curva I(q) es una **suma 
 
 ## 4.3 La calidad de la muestra es clave
 
-La última línea de «Para pensar» es **«la calidad de las muestras es clave»**. La intensidad dispersada por una partícula crece con el **cuadrado de su masa** (apartado 5.2), así que **un 1 % de agregados grandes puede dominar toda la curva a q bajo**. Por eso:
+**La calidad de la muestra es clave.** La intensidad dispersada por una partícula crece con el **cuadrado de su masa** (apartado 5.2), así que **un 1 % de agregados grandes puede dominar toda la curva a q bajo**. Por eso:
 
 - la muestra tiene que ser **monodispersa** (una sola especie). Se comprueba antes con **SEC** y **DLS** (Tema 2);
 - muchos sincrotrones hacen **SEC-SAXS**: la muestra pasa por una columna de exclusión molecular justo antes del haz, se mide una curva cada pocos segundos y solo se usan las del **centro del pico**, donde el R<sub>G</sub> es constante. Así se separan los agregados y la proteína se mide pura (ejercicios P4 y P7).
@@ -189,7 +176,7 @@ Lo mismo con proteínas reales:
 [[IMG img/emm04/c4_formas.jpg 100% fija]]
 <p class="cap">Curvas calculadas a partir de estructuras del PDB. A: a la misma concentración en mg/mL, la intensidad a q → 0 es mayor cuanto mayor es la masa (el trímero de RSL, con 270 residuos, el doble que la lisozima). B: normalizadas a I(0), se ve solo la forma: la lisozima y el trímero compactos caen con oscilaciones, la calmodulina alargada cae antes, y la cadena desplegada cae poco a poco y sin oscilaciones. A la derecha, las cuatro moléculas con las que se han calculado las curvas: las dos compactas (lisozima y trímero) son las que tienen un <b>mínimo marcado</b>; la calmodulina, con forma de pesa, y la cadena desplegada no lo tienen.</p>
 
-Cómo leer una curva I(q) en escala logarítmica:
+La intensidad cae muchísimo (miles de veces) desde q pequeño a q grande, así que el eje y se pone en **escala logarítmica**: cada marca del eje es 10 veces la anterior. Cómo leer una curva I(q) así:
 
 1. **El principio (q → 0), I(0):** cuanto más alto, **más masa** (a igual concentración).
 2. **Lo rápido que cae al principio:** cuanto antes cae, **más grande** es la molécula (mayor R<sub>G</sub>).
@@ -229,7 +216,7 @@ Tomando logaritmos:
 
 **ln I(q) = ln I(0) − (R<sub>G</sub>²/3)·q²**
 
-Es la ecuación de una **recta** si se representa **ln I frente a q²**: es la **gráfica de Guinier**. De ella salen dos números:
+¿Por qué tomar logaritmos? Porque una curva exponencial es difícil de leer a ojo, pero su logaritmo es una **recta**, y de una recta se saca fácilmente la pendiente y el corte con el eje. Es la ecuación de una **recta** si se representa **ln I frente a q²**: es la **gráfica de Guinier**. De ella salen dos números:
 
 - la **pendiente = −R<sub>G</sub>²/3**, así que **R<sub>G</sub> = √(−3 · pendiente)**;
 - el **corte con el eje** (q = 0) = **ln I(0)**.
@@ -241,7 +228,7 @@ Solo vale a q pequeño: en la zona **q·R<sub>G</sub> < 1,3**.
 
 ## 6.2 Lo que dice la forma de la gráfica de Guinier
 
-La gráfica de Guinier es el **primer control de calidad** de un experimento de SAXS («indicativo del estado de agregación»):
+La gráfica de Guinier es el **primer control de calidad** de un experimento de SAXS, porque indica el **estado de agregación**:
 
 - **Recta** en toda la zona de Guinier → muestra **monodispersa**, en buen estado. Se puede fiar uno del R<sub>G</sub>.
 - **Se curva hacia arriba a q bajo** (sube a la izquierda) → hay **agregados** o partículas mucho más grandes. Los agregados pesan tanto que dominan la señal a q bajo y el R<sub>G</sub> que sale es falso (demasiado grande).
@@ -258,7 +245,7 @@ La gráfica de Guinier es el **primer control de calidad** de un experimento de 
 
 ## 7.1 Qué se representa
 
-En la **gráfica de Kratky** se representa **q²·I(q) frente a q**. Multiplicar por q² amplifica la zona media de la curva y deja ver muy bien si la proteína está **plegada** o **desplegada** («indicativo del plegamiento»):
+En la **gráfica de Kratky** se representa **q²·I(q) frente a q**. Multiplicar por q² amplifica la zona media de la curva y deja ver muy bien si la proteína está **plegada** o **desplegada**:
 
 - **Proteína plegada y globular:** sube, hace un **pico en forma de campana** y **vuelve a bajar** hacia cero. Es porque una partícula compacta tiene una superficie definida y su intensidad cae muy deprisa (como q⁻⁴, la **ley de Porod**).
 - **Proteína desplegada** (cadena al azar, IDP): sube y se queda en una **meseta**, o **sigue subiendo** a q alto, sin volver a bajar. Una cadena flexible cae mucho más despacio (como q⁻²).
@@ -322,7 +309,7 @@ Lo que se lee en ella:
 
 # 9.Modelar la molécula a partir de la curva <span class="nx">· no ha caído</span>
 
-Con una curva de SAXS se pueden hacer dos cosas para tener una imagen de la molécula («Modelado de la molécula»): **ajustar coordenadas** atómicas conocidas o construir un modelo **ab initio**.
+Con una curva de SAXS se pueden hacer dos cosas para tener una imagen de la molécula: **ajustar coordenadas** atómicas conocidas o construir un modelo **ab initio**.
 
 ## 9.1 Ajuste de coordenadas: ¿cuadra la estructura con la disolución?
 
@@ -345,7 +332,7 @@ También se miran los **residuos** (experimental − calculado, dividido por el 
 
 ## 9.2 Modelos de complejos y cambios de conformación
 
-Con el ajuste de coordenadas se pueden **construir complejos**: se colocan las estructuras de las dos proteínas en distintas posiciones relativas y se busca la que mejor reproduce la curva del complejo. Es lo que hicieron con el reloj circadiano de cianobacterias: la quinasa **KaiC** (un hexámero en anillo) y la **KaiA** se encajan en la **envoltura** obtenida por SAXS, y se ve dónde se une KaiA.
+Con el ajuste de coordenadas se pueden **construir complejos**: se colocan las estructuras de las dos proteínas en distintas posiciones relativas y se busca la que mejor reproduce la curva del complejo. Es lo que se hizo con el reloj circadiano de cianobacterias: la quinasa **KaiC** (un hexámero en anillo) y la **KaiA** se encajan en la **envoltura** obtenida por SAXS, y se ve dónde se une KaiA.
 
 [[IMG img/emm04/d21.jpg 62%]]
 <p class="cap">Curva experimental de KaiC y el ajuste del modelo (χ² = 1,0), envolturas de KaiA, KaiC y del complejo KaiC-KaiA, con las estructuras atómicas encajadas dentro.</p>
