@@ -209,3 +209,95 @@ def fig_cubos():
     g.raw(rotulo(48, 340, 'V', 11, 'end', '#222', 700) + rotulo(660, 418, 'tiempo →', 9.5, 'end', '#444'))
     b.append(g.svg())
     return SVG(700, 424, ''.join(b))
+
+
+# ------------------------------------------------------------------ resistencia axial y de membrana desde cero
+from figs_t10 import llamada
+
+
+def fig_dos_caminos():
+    """Dendrita abierta: los cationes que entran pueden seguir por dentro (axial) o escaparse por un canal (membrana)."""
+    b = []
+    x0, y0, L, r = 40, 150, 600, 48
+    b.append(sombra(x0 + L / 2, y0 + r + 18, L / 2, 9))
+    b.append(cilindro_h(x0, y0, L, r, 'dend', corte=True))
+    xi = x0 + 70
+    # canales en la pared de arriba, con fugas cada vez más pequeñas
+    random.seed(4)
+    for k, x in enumerate(range(int(xi + 60), int(x0 + L - 20), 70)):
+        a = math.exp(-(x - xi) / 230)
+        b.append(f'<rect x="{f(x-6)}" y="{f(y0-r-6)}" width="12" height="14" rx="3" fill="#4b2a86"/>')
+        b.append(flecha([(x, y0 - r + 2), (x, y0 - r - 12 - 26 * a)], 1.2 + 4.5 * a, ROJ))
+        b.append(ion(x, y0 - r - 22 - 28 * a, 5, POS))
+    # cationes dentro: más densos cerca de la entrada
+    for i in range(70):
+        x = xi + 10 + random.expovariate(1 / 170)
+        if x > x0 + L - 14: continue
+        y = y0 - r + 16 + random.random() * (2 * r - 32)
+        b.append(ion(x, y, 4.6, POS))
+    # flecha axial que adelgaza (por tramos)
+    pts = list(range(int(xi + 10), int(x0 + L - 30), 60))
+    for a_, b_ in zip(pts[:-1], pts[1:]):
+        w = 2 + 9 * math.exp(-(a_ - xi) / 230)
+        b.append(f'<line x1="{f(a_)}" y1="{y0+r-14}" x2="{f(b_)}" y2="{y0+r-14}" stroke="#6e3220" stroke-width="{f(w)}"/>')
+    b.append(flecha([(pts[-1] - 4, y0 + r - 14), (pts[-1] + 22, y0 + r - 14)], 2.2, '#6e3220'))
+    el, top = electrodo(xi, y0 - r + 4, 90, -100, 10)
+    b.append(el + rotulo(top[0] - 4, top[1] - 6, 'entran cargas positivas', 10, 'middle', ROJ, 700))
+    b.append(rotulo(x0 + L / 2 + 40, 44, 'CAMINO 2: salir por un canal → lo frena la resistencia de membrana (rm)', 10.5, 'middle', ROJ, 700))
+    b.append(rotulo(x0 + L / 2, y0 + r + 44, 'CAMINO 1: seguir por dentro, a lo largo del eje → lo frena la resistencia axial (ra)', 10.5, 'middle', '#8a4a3a', 700))
+    b.append(rotulo(x0 + L / 2, y0 + r + 62, 'Cada tramo pierde algo por los canales: lo que sigue avanzando es cada vez menos, y el voltaje también', 9.6, 'middle', '#333'))
+    b.append(rotulo(x0 + L - 4, y0 - r - 14, 'FUERA', 8.5, 'end', '#4a6e8c', 700))
+    b.append(rotulo(x0 + L - 30, y0 + 4, 'citoplasma', 8.5, 'end', '#a0644a', 700))
+    return SVG(680, 280, ''.join(b))
+
+
+def corte_redondo(cx, cy, R, n, titulo, sub_):
+    """Sección transversal de una dendrita: cuántos iones caben para llevar la corriente."""
+    s = [f'<circle cx="{f(cx)}" cy="{f(cy)}" r="{f(R+5)}" fill="#c98f75" stroke="#8a4a3a" stroke-width="1.2"/>',
+         f'<circle cx="{f(cx)}" cy="{f(cy)}" r="{f(R)}" fill="#fbe9e1" stroke="#8a4a3a" stroke-width=".8"/>']
+    random.seed(int(R))
+    k = 0
+    while k < n:
+        x, y = cx + (random.random() * 2 - 1) * R, cy + (random.random() * 2 - 1) * R
+        if (x - cx) ** 2 + (y - cy) ** 2 < (R - 6) ** 2:
+            s.append(ion(x, y, 4.2, POS)); k += 1
+    s.append(rotulo(cx, cy + R + 24, titulo, 10.3, 'middle', '#222', 700))
+    for i, t in enumerate(sub_):
+        s.append(rotulo(cx, cy + R + 39 + i * 13, t, 9.3, 'middle', '#444'))
+    return ''.join(s)
+
+
+def tubo_lambda(x0, y, L, r, lam, ncan, titulo, color):
+    """Dendrita con la corriente axial (cuña marrón) que se apaga según λ; ncan = canales dibujados."""
+    s = [cilindro_h(x0, y, L, r, 'dend', corte=True)]
+    w0 = r * 1.1
+    xs = [x0 + 12 + k * 6 for k in range(int((L - 40) / 6))]
+    top = [(x, y - w0 / 2 * math.exp(-(x - x0) / lam)) for x in xs]
+    bot = [(x, y + w0 / 2 * math.exp(-(x - x0) / lam)) for x in reversed(xs)]
+    d = 'M' + ' L'.join(f'{f(a)},{f(b)}' for a, b in top + bot) + ' Z'
+    s.append(f'<path d="{d}" fill="#7a3b26" opacity=".85"/>')
+    for k in range(ncan):
+        x = x0 + 40 + k * (L - 80) / max(ncan - 1, 1)
+        a = math.exp(-(x - x0) / lam)
+        s.append(f'<rect x="{f(x-4)}" y="{f(y-r-4)}" width="8" height="9" rx="2" fill="#4b2a86"/>')
+        if a > .06:
+            s.append(flecha([(x, y - r), (x, y - r - 6 - 14 * a)], .8 + 2.6 * a, ROJ, cabeza=2))
+    s.append(rotulo(x0, y - r - 30, titulo, 10, 'start', color, 700))
+    return s
+
+
+def fig_grosor():
+    b = []
+    b.append(corte_redondo(110, 70, 22, 10, 'Dendrita fina', ['poco sitio para los iones:', 'ra ALTA (cuesta avanzar)']))
+    b.append(corte_redondo(330, 70, 50, 55, 'Dendrita gruesa', ['mucho más sitio para los iones:', 'ra BAJA (es fácil avanzar)']))
+    b.append(rotulo(545, 50, 'Como una pajita frente', 10, 'middle', '#444') + rotulo(545, 64, 'a una manguera ancha:', 10, 'middle', '#444')
+             + rotulo(545, 84, 'cuanta más sección,', 10, 'middle', '#8a4a3a', 700) + rotulo(545, 98, 'menos resistencia axial', 10, 'middle', '#8a4a3a', 700))
+    b.append(rotulo(340, 206, 'Cuánta corriente sigue avanzando por dentro (cuña marrón) a lo largo de la dendrita', 10.5, 'middle', '#222', 700))
+    filas = [(11, 'Dendrita fina, pocos canales: ra alta → se apaga pronto → λ pequeña', 110, 4, AZ),
+             (22, 'Dendrita gruesa, pocos canales: ra baja → llega lejos → λ grande', 330, 4, ROJ),
+             (22, 'Dendrita gruesa, muchos canales abiertos: rm baja → se escapa pronto → λ pequeña', 100, 12, MOR)]
+    y = 270
+    for r, t, lam, nc, col in filas:
+        b += tubo_lambda(40, y, 600, r, lam, nc, t, col)
+        y += 2 * r + 66
+    return SVG(680, y - 20, ''.join(b))
