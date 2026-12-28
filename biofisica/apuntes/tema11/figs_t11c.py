@@ -156,3 +156,54 @@ def fig_na_fuerza():
         b.append(rotulo(x0 + 6, 38, 'FUERA', 8, 'start', '#4a6e8c', 700) + rotulo(x0 + 6, 196, 'DENTRO', 8, 'start', '#a0644a', 700))
     b.append(rotulo(350, 214, 'Con menos Na⁺ fuera, cada canal abierto mete menos carga positiva por segundo: la membrana se carga más despacio y el PA sube más despacio', 9.4, 'middle', '#222', 700))
     return SVG(720, 222, ''.join(b))
+
+
+# ------------------------------------------------------------------ quitar lo pasivo, paso a paso
+from graficas import Graf
+
+def _pasiva(t, A):
+    """Corriente capacitativa (picos en los bordes) + fuga (escalón), proporcional al tamaño del pulso A (en múltiplos de 10 mV)."""
+    v = 0.0
+    if 10 <= t < 40:
+        v += A * 0.22                                   # fuga: escalón hacia fuera
+        v += A * 1.6 * math.exp(-(t - 10) / 0.35)       # pico capacitativo al empezar
+    if t >= 40:
+        v -= A * 1.6 * math.exp(-(t - 40) / 0.35)       # pico al acabar, al revés
+    return v
+
+def _vd(t):
+    """Corrientes voltaje-dependientes del pulso grande: Na+ hacia dentro (abajo) y K+ hacia fuera (arriba)."""
+    if t < 10: return 0.0
+    u = t - 10
+    na = -11 * (1 - math.exp(-u / 0.35)) ** 3 * math.exp(-u / 1.4) if t < 40 else 0
+    k = 3.6 * (1 - math.exp(-u / 4)) ** 4 if t < 40 else 3.6 * (1 - math.exp(-30 / 4)) ** 4 * math.exp(-(t - 40) / 2.5)
+    return na + k
+
+def _panel(x0, y0, tit, fn, col, notas, pulso, W=300):
+    s = [rotulo(x0, y0 - 8, tit, 10, 'start', '#222', 700)]
+    gv = Graf(x0, y0 + 4, W, 24, 0, 50, 0, 1)
+    gv.curva(lambda t: pulso if 10 <= t < 40 else 0, color='#555', w=1.6)
+    gv.texto(-1, 0, '−70', 8, 'end', '#555')
+    gv.texto(25, pulso, '−10 mV' if pulso == 1 else '−60 mV', 8.5, 'middle', '#555', 700, dy=12)
+    s.append(gv.svg())
+    g = Graf(x0, y0 + 36, W, 96, 0, 50, -9, 8)
+    g.raw(linea(x0, g.Y(0), x0 + W, g.Y(0), '#bbb', .8))
+    g.curva(fn, n=600, color=col, w=2.2)
+    s.append(g.svg())
+    for i, (t, c) in enumerate(notas):
+        s.append(rotulo(x0, y0 + 148 + i * 13, t, 9.2, 'start', c, 700 if i == 0 else 400))
+    return ''.join(s)
+
+def fig_resta_pasiva():
+    b = []
+    clip = lambda v: max(-9, min(8, v))
+    b.append(_panel(30, 24, '1. Pulso GRANDE (de −70 a −10 mV): lo que se registra', lambda t: clip(_pasiva(t, 6) + _vd(t)), '#222',
+                    [('Todo mezclado: picos en los bordes (capacitativa),', '#222'), ('escalón (fuga), bajada (Na⁺ que entra) y subida (K⁺ que sale)', '#333')], 1))
+    b.append(_panel(390, 24, '2. Pulso PEQUEÑO (de −70 a −60 mV)', lambda t: clip(_pasiva(t, 1)), AZ,
+                    [('No abre canales voltaje-dependientes: solo sale', AZ), ('lo pasivo, picos y escalón pequeños', '#333')], 0.17))
+    b.append(_panel(30, 234, '3. El registro 2 multiplicado por 6', lambda t: clip(_pasiva(t, 6)), AZ,
+                    [('Lo pasivo es proporcional: ×6 da exactamente', AZ), ('los picos y el escalón escondidos en el registro 1', '#333')], 1))
+    b.append(_panel(390, 234, '4. Registro 1 − registro 3, punto a punto', lambda t: clip(_vd(t)), ROJ,
+                    [('Queda solo lo voltaje-dependiente:', ROJ), ('la bajada del Na⁺ y la subida del K⁺, limpias', '#333')], 1))
+    b.append(rotulo(360, 432, 'En cada gráfica: arriba, el pulso de voltaje; abajo, la corriente (hacia abajo = entra carga positiva).', 9.3, 'middle', '#444'))
+    return SVG(720, 440, ''.join(b))
