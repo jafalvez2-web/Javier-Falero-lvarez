@@ -455,12 +455,7 @@ Además está la tensión **N–H** (≈ 3290–3300 cm⁻¹ en hélice y lámin
 [[IMG img/emm03/d29.jpg 60%]]
 <p class="cap">Ley de Hooke, tabla de frecuencias y espectros de la banda amida I con las zonas de lámina β y de ovillo.</p>
 
-<div class="warn" markdown="1">
-**Discrepancias que conviene conocer:**
-
-- Para el **ovillo** se dan números distintos (1675 frente a 1680–1700). Y en la bibliografía general el ovillo suele ponerse hacia **1640–1650 cm⁻¹** y la zona de **1660–1690** se asigna a **giros**. En el examen usa los valores de la tabla, pero no te sorprendas si un paper dice otra cosa.
-- El **agua absorbe muchísimo hacia 1640 cm⁻¹**, justo encima de la amida I. Por eso las proteínas se miden en **D₂O** o en capas muy finas.
-</div>
+**Ojo:** el **agua absorbe muchísimo hacia 1640 cm⁻¹**, justo encima de la amida I. Por eso las proteínas se miden en **D₂O** o en capas muy finas.
 
 **IR frente a CD:** el CD es mejor para la **hélice α**; el IR es mejor para la **lámina β** y funciona con muestras que el CD no admite (**agregados, fibras amiloides, membranas, sólidos**). El **FTIR-2D** (correlación bidimensional) sirve para ver **en qué orden** cambian las distintas bandas en una transición.
 

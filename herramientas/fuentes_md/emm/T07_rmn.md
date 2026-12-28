@@ -366,21 +366,13 @@ Se suele medir junto con **R₁ (= 1/T₁)** y **R₂ (= 1/T₂)**. Con los tres
 
 ## 10.1 Asignación
 
-Un HSQC con 100 puntos no sirve de mucho si no se sabe **qué residuo es cada punto**. Averiguarlo es la **asignación**, y es el primer paso de cualquier estudio.
-
-En proteínas pequeñas sin marcar se usan dos espectros de ¹H. El **TOCSY** conecta todos los H de un **mismo residuo** (por acoplamiento J), y el dibujo que forman dice el **tipo** de aminoácido. El **NOESY** conecta cada residuo con el **siguiente** (por el NOE d<sub>αN</sub>(i,i+1), apartado 9.2).
-
-En proteínas marcadas con **¹³C y ¹⁵N** se usan experimentos 3D de **triple resonancia** (¹H, ¹⁵N y ¹³C), como el **HNCA**, el **HNCACB** o el **CBCA(CO)NH**. Cada punto del HSQC se conecta con los Cα y Cβ de **su residuo y del anterior**. Los δ de Cα y Cβ dicen qué aminoácido es (por ejemplo, la Gly no tiene Cβ y la Ala tiene un Cβ a ~19 ppm), y como cada residuo «apunta» al anterior se puede ir **caminando** por la cadena, como en un dominó. Es la **asignación secuencial**.
+Un HSQC con 100 puntos no sirve de mucho si no se sabe **qué residuo es cada punto**. Averiguarlo es la **asignación**: con experimentos 3D (en proteína marcada con ¹³C y ¹⁵N) se conecta cada punto con su residuo y con el anterior, y se va «caminando» por la cadena, como en un dominó.
 
 ## 10.2 De las restricciones al conjunto de modelos
 
-La RMN no da una «foto» de la proteína, sino una **lista de condiciones** que la estructura tiene que cumplir (**restricciones**). Con ellas se calcula la estructura:
+La RMN no da una «foto» de la proteína, sino una **lista de condiciones** que la estructura tiene que cumplir (**restricciones**): sobre todo **distancias** entre H sacadas de los NOEs («el H tal está a menos de 5 Å del H cual»), y también ángulos. Un programa busca formas de la cadena que **cumplan todas** sin que choquen átomos, calcula cientos y se queda con las **~20 mejores**. Ese grupo es el **conjunto** (*ensemble*) que se deposita en el PDB.
 
-1. Se reúnen las restricciones: **distancias** de los NOEs (cientos o miles: «el H tal está a menos de 5 Å del H cual»), **ángulos** φ y ψ (de las J y de los δ de Cα, Cβ, C' y Hα), **puentes de H** y **RDCs**.
-2. Un programa (CYANA/DYANA, XPLOR-NIH, ARIA) parte de cadenas al azar y las va moviendo por **dinámica molecular simulada** (*simulated annealing*: se «calienta» la cadena en el ordenador para que se mueva mucho y se enfría poco a poco) hasta encontrar formas que **cumplan todas las restricciones** sin que choquen átomos.
-3. Se calculan cientos de estructuras y se quedan las **~20 de menor energía** (las que menos incumplen). Ese grupo es el **conjunto** (*ensemble*), y es lo que se deposita en el PDB.
-
-**El RMSD del conjunto** mide cuánto se parecen entre sí esos ~20 modelos (la distancia media entre átomos equivalentes). Es la **precisión** de la estructura (no su exactitud). Un RMSD **< 0,5–1 Å** en la cadena principal indica una zona **bien definida**. Una zona con RMSD alto (los modelos apuntan cada uno a un sitio) puede ser de dos tipos: **flexible de verdad** (si el NOE heteronuclear es bajo) o simplemente **mal definida** porque había pocos NOEs ahí. Para distinguirlo hay que mirar la relajación.
+**El RMSD del conjunto** mide cuánto se parecen entre sí esos modelos: es la **precisión** de la estructura. Un RMSD **< 0,5–1 Å** indica una zona **bien definida**. Una zona con RMSD alto (cada modelo apunta a un sitio) puede ser **flexible de verdad** (si el NOE heteronuclear es bajo) o solo **mal definida** porque había pocos NOEs ahí; para distinguirlo hay que mirar la relajación.
 
 | RMN frente a rayos X | RMN | Rayos X |
 |---|---|---|

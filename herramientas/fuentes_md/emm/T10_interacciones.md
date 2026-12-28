@@ -12,32 +12,7 @@
 
 # 1.Las interacciones en la célula: difusión y encuentro <span class="nx">· solo leer</span>
 
-Casi nada de lo que hace una proteína lo hace sola. Una enzima tiene que encontrarse con su sustrato, un receptor con su hormona, un transportador de electrones con su pareja redox, un factor de transcripción con su trozo de DNA. Todo el tema va de eso: **cómo se juntan dos moléculas, con qué fuerza se quedan juntas y cómo se mide**.
-
-El primer paso es trivial de decir pero no de hacer: **para unirse, las dos moléculas tienen que encontrarse**. Y dentro de la célula nadie las lleva de la mano: se mueven al azar, chocando con el agua y con todo lo que tienen alrededor. Ese movimiento al azar es la **difusión**, y pone el límite de lo rápido que puede formarse cualquier complejo.
-
-Además, la célula no es un tubo de ensayo con agua: está **abarrotada**. Hay unos 300–400 g/L de macromoléculas (proteínas, RNA, membranas), así que una proteína se mueve más bien como una persona intentando cruzar una discoteca llena que como alguien paseando por una plaza vacía. A esto se le llama **aglomeración** (*crowding*).
-
-**¿De qué depende lo rápido que se mueve una molécula?** Se mide con el **coeficiente de difusión, D** (en m²/s o cm²/s): cuanto mayor es D, más deprisa se aleja la molécula de donde estaba. D depende de dos cosas, y es fácil de entender pensando en una pelota que se mueve dentro de un líquido:
-
-- de la **energía térmica** que la empuja (los golpes de las moléculas de agua), que crece con la temperatura: es **k<sub>B</sub>T**;
-- del **rozamiento** que la frena, que es mayor cuanto más **grande** es la molécula (radio **r**) y cuanto más **viscoso** es el medio (viscosidad **η**). Para una esfera, ese rozamiento vale **f = 6πηr**.
-
-Juntando las dos cosas sale la **ecuación de Stokes-Einstein**, que ya salió en el DLS del Tema 2:
-
-<div class="fml">D = k<sub>B</sub>T / f = k<sub>B</sub>T / (6π·η·r)</div>
-
-Léela así: **más temperatura, más rápido; más grande o más viscoso, más lento**. En el citoplasma, con tanta aglomeración, la viscosidad efectiva es varias veces la del agua y D es varias veces menor.
-
-**¿Cuántas veces chocan dos moléculas por segundo?** Si las dos difunden al azar, el número de encuentros por segundo depende de lo rápido que se mueven (D<sub>A</sub> + D<sub>B</sub>) y de lo grande que es la «diana» (la distancia r<sub>AB</sub> a la que se consideran en contacto). Eso da la **constante de encuentro**, k<sub>enc</sub> = 4·10³·π·N<sub>0</sub>·r<sub>AB</sub>·(D<sub>A</sub> + D<sub>B</sub>) M⁻¹s⁻¹ (N<sub>0</sub>, número de Avogadro). Para moléculas pequeñas sale del orden de **10⁹–10¹⁰ M⁻¹s⁻¹**, y es la velocidad **máxima** posible para una reacción: nada puede unirse más deprisa de lo que tarda en encontrarse. Para dos proteínas la velocidad real de unión es bastante menor, porque **no basta con chocar**: tienen que chocar **por la cara correcta**, y la mayoría de los choques no sirven (el rango típico para proteínas es 10⁵–10⁷ M⁻¹s⁻¹).
-
-**Un truco de la célula: buscar en menos dimensiones (canalización).** Imagina que has perdido las llaves en un campo de fútbol. Si las buscas andando al azar por todo el campo (3D, en el aire, si pudieras volar) tardas muchísimo; si sabes que están sobre la línea de banda y la recorres de punta a punta (1D), las encuentras enseguida. Berg y von Hippel calcularon el tiempo medio que tarda una molécula en encontrar una diana de tamaño ρ a una distancia R, según en cuántas dimensiones busque:
-
-- en **3D** (por todo el volumen): τ<sub>3D</sub> = (R²/3D<sub>3D</sub>)·(R/ρ), que crece muy deprisa con R;
-- en **2D** (pegada a una membrana): τ<sub>2D</sub> = (R²/2D<sub>2D</sub>)·ln(R/ρ);
-- en **1D** (deslizándose a lo largo del DNA): τ<sub>1D</sub> = R²/3D<sub>1D</sub>.
-
-No hace falta saberse las fórmulas: lo que importa es que **cuantas menos dimensiones, más rápida es la búsqueda**, sobre todo a distancias grandes. Así encuentran su sitio los **factores de transcripción** (primero se pegan al DNA en cualquier sitio y luego resbalan por él) y así se pasan los electrones los transportadores de la mitocondria, que forman **supercomplejos** para no tener que buscarse por todo el volumen. Las **modificaciones postraduccionales** pueden cambiar estas rutas: el citocromo c fosforilado, por ejemplo, se mueve de forma distinta (Moreno-Beltrán 2017).
+Todo el tema va de **cómo se juntan dos moléculas, con qué fuerza y durante cuánto tiempo**. Antes de unirse, tienen que **encontrarse**, y en la célula se mueven al azar (**difusión**). Lo rápido que se mueve una molécula lo da la ecuación de **Stokes-Einstein** del DLS (Tema 2): más grande o en un medio más viscoso (el citoplasma está abarrotado de macromoléculas), más lenta. Por eso hay un **límite de velocidad** para cualquier unión: dos moléculas no pueden unirse más deprisa de lo que tardan en chocar (unos 10⁹–10¹⁰ M⁻¹ s⁻¹ en agua). La célula lo acelera **buscando en menos dimensiones**: un factor de transcripción que resbala a lo largo del DNA (1D) o una proteína pegada a la membrana (2D) encuentran su diana mucho antes que buscando por todo el volumen (3D).
 
 [[IMG img/emm10/c10_difusion.jpg 84% fija]]
 <p class="cap"><b>Cómo leer la figura.</b> Izquierda: D frente al radio de la molécula (Stokes-Einstein a 25 °C). Las dos curvas caen: cuanto más grande, más lenta. La discontinua es un citoplasma unas 5 veces más viscoso que el agua: todo va 5 veces más despacio. Derecha: tiempo que se tarda en encontrar la diana según la distancia, buscando en 3D, 2D o 1D (Berg-von Hippel, con valores típicos). A distancias pequeñas da casi igual; a distancias grandes, la búsqueda en 1D es órdenes de magnitud más rápida.</p>

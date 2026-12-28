@@ -59,28 +59,15 @@ Los dos funcionan con **el mismo principio**: una fuente, una lente **condensado
 
 # 2.Cómo funciona un microscopio electrónico <span class="nx">· no ha caído</span>
 
-## 2.1 La fuente de electrones <span class="nx">· solo leer</span>
+## 2.1 La fuente y el vacío
 
-El **cañón de electrones** tiene tres partes:
+Un **filamento** caliente emite electrones y un voltaje muy alto (**100–300 kV**) los **acelera** hacia la muestra. A 200 kV van al 70 % de la velocidad de la luz y su λ es de solo **0,025 Å**.
 
-- un **filamento** (cátodo) de **wolframio** o de **hexaboruro de lantano (LaB₆)**, que se calienta y emite electrones;
-- el **cilindro de Wehnelt**, que tiene un voltaje algo más negativo que el filamento y **estrecha el haz**;
-- un **ánodo** circular, a un voltaje muy positivo respecto al cátodo (100–300 kV), que **acelera** los electrones. El haz pasa por su agujero central.
-
-Con 200 kV, los electrones van a **209 000 km/s (0,7 c)** y tienen una λ de **0,0025 nm** (0,025 Å). Los microscopios modernos de crio-EM usan además **cañones de emisión de campo** (FEG), con un haz más coherente.
-
-<div class="warn" markdown="1">
-**Todo va en vacío**: los electrones chocarían con las moléculas del aire y se dispersarían. Por eso la muestra no puede llevar agua líquida (se evaporaría en el vacío): o se **seca** (tinción negativa) o se **congela** (crio-EM). Es el problema central de la preparación de muestras (apartado 4).
-
-</div>
+**Todo va en vacío**, porque los electrones chocarían con las moléculas del aire. Por eso la muestra no puede llevar agua líquida (se evaporaría): o se **seca** (tinción negativa) o se **congela** (crio-EM). Es el problema central de la preparación de muestras (apartado 4).
 
 ## 2.2 Las lentes son imanes
 
-Los electrones no atraviesan el vidrio, así que no sirven lentes normales. Pero tienen **carga**, y una carga en movimiento se desvía cuando pasa por un **campo magnético** (es lo que hace que la aguja de una brújula se mueva cerca de un cable con corriente, pero al revés). La fuerza que nota el electrón es la **fuerza de Lorentz** (e es la carga del electrón, E el campo eléctrico, v su velocidad y B el campo magnético):
-
-**F = −e·(E + v × B)**,   **|F| = e·v·B·sen(v, B)**
-
-Una **lente electromagnética** es una **bobina** de cobre por la que pasa corriente: crea un campo magnético que hace que los electrones **giren en espiral** y converjan en un punto (el foco). Cambiando la corriente se cambia la distancia focal, sin mover nada. Así se **enfoca** y se **desenfoca** el microscopio (apartado 5).
+Los electrones no atraviesan el vidrio, así que no sirven lentes normales. Pero tienen **carga**, y una carga en movimiento se desvía al pasar por un **campo magnético**. Una **lente electromagnética** es una **bobina** de cobre por la que pasa corriente: su campo hace que los electrones **giren en espiral** y converjan en un punto (el foco). Cambiando la corriente se cambia el foco sin mover nada; así se **enfoca** y se **desenfoca** el microscopio (apartado 5).
 
 [[IMG img/emm05/d10.jpg 52%]]
 <p class="cap">Fuerza de Lorentz, una bobina real y el esquema de una lente magnética, con la trayectoria en espiral de los electrones hacia el foco.</p>

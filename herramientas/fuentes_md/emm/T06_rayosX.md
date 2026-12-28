@@ -32,7 +32,7 @@ Pero hay tres problemas, y la cristalografía es la solución a cada uno:
 |---|---|
 | **No hay lentes para rayos X**: no se pueden enfocar para formar una imagen | Se **miden** la dirección y la intensidad de los rayos que salen desviados y la imagen se **reconstruye calculando** (con la transformada de Fourier) |
 | **Una molécula sola dispersa muy poco** | Se usa un **cristal**: millones de moléculas iguales y ordenadas que **suman** su señal |
-| Además, el detector **no mide la fase** de las ondas | Hay que **recuperarla** con trucos (apartado 6): es el «problema de la fase» |
+| Además, el detector **no mide la fase** de las ondas | Hay que **recuperarla** con trucos (apartado 4.3): es el «problema de la fase» |
 
 [[IMG img/emm06/d07.jpg 55%]]
 <p class="cap">«¿Dónde está la lente?». La lente del microscopio se sustituye por un ordenador: se miden los haces, se calcula el mapa de densidad electrónica y se construye un modelo que encaje en él.</p>
@@ -57,36 +57,11 @@ Un **cristal** es una **repetición ordenada en 3D** de la misma unidad, la **ce
 
 # 2.Obtener el cristal <span class="nx">· no ha caído</span>
 
-## 2.1 Cristalizar una proteína
-
-Para que una proteína cristalice hay que llevarla **poco a poco** a un estado en el que «sobra» proteína disuelta (**sobresaturación**), pero sin que precipite de golpe como un amorfo. Se baja su solubilidad con:
-
-- **quitar agua** (evaporación);
-- llevar el **pH cerca del punto isoeléctrico** (pI), donde la proteína es menos soluble;
-- **sal** (efecto *salting-out*), **polietilenglicol (PEG)** o disolventes orgánicos como **precipitantes**;
-- **temperatura** y **ligandos** que estabilicen una conformación.
-
-El **diagrama de fases** dice qué pasa a cada concentración de proteína y de precipitante:
-
-- **soluble** (subsaturación): no pasa nada;
-- **metaestable**: los cristales que ya existen **crecen**, pero no nacen nuevos;
-- **nucleación**: nacen cristales (núcleos) espontáneamente;
-- **precipitación**: la proteína cae como un **agregado amorfo** (no sirve).
-
-El método más usado es la **difusión de vapor** en **gota colgante** o **gota sentada**. Se mezcla una gota de proteína con la misma cantidad de solución precipitante, y se cierra junto a un pocillo con precipitante **más concentrado**. El agua pasa en forma de vapor de la gota al pocillo; la gota se concentra poco a poco y recorre el diagrama de fases hasta la zona de **nucleación**.
+Para que una proteína cristalice hay que llevarla **poco a poco** a una concentración a la que «sobra» proteína disuelta (**sobresaturación**), pero sin que precipite de golpe como un grumo desordenado. Se consigue bajando su solubilidad: quitando agua, acercando el pH a su **punto isoeléctrico** o añadiendo **sal** o **polietilenglicol (PEG)**. El método más usado es la **difusión de vapor**: una gota de proteína con precipitante se cierra junto a un pocillo con precipitante más concentrado; el agua pasa de la gota al pocillo como vapor y la gota se concentra lentamente hasta que nacen los cristales.
 
 [[IMG img/emm06/c6_gota.jpg 92% fija]]
-<p class="cap">Izquierda: una gota colgante: la gota cuelga del cubreobjetos sobre el pocillo; el agua sale de la gota (flechas) hacia la reserva, más concentrada. Derecha: el diagrama de fases. La gota empieza en C<sub>p</sub>/C<sub>A</sub> y, al perder agua, se concentra a lo largo de la diagonal hasta 2C<sub>p</sub>/2C<sub>A</sub>, en la zona de nucleación.</p>
 
-**Requisitos de la muestra:** **5–20 mg/mL** y unos **20 mg** en total, **pureza ≥ 95 %** (homogénea en electroforesis) y bien plegada (se comprueba por **dicroísmo circular** o un **espectro de RMN 1D**). La calidad del cristal se juzga al **microscopio**: transparente, caras lisas, bordes nítidos y que brille con **luz polarizada**.
-
-**¿Es de proteína o de sal?** Un cristal de proteína: solo aparece en las gotas con proteína (no en el control); es **frágil**; tiene **mucha agua** (~50 %), así que los **colorantes difunden** dentro; y da un **patrón de difracción** típico, con muchos puntos muy juntos, porque su celdilla es muy grande.
-
-<div class="leer" markdown="1">
-**Cómo se buscan las condiciones** <span class="nx">· solo leer</span><br>Cada proteína necesita un **barrido** de condiciones (pH, sal, PEG, temperatura): con las **matrices de Jancarik** (condiciones que ya funcionaron con otras proteínas) o con barridos aleatorios (**CRYSTOOL**). Así se han obtenido, por ejemplo, cristales de **plastocianina** en gota colgante y sentada.
-
-**Proteínas de membrana.** Son difíciles porque tienen una zona hidrofóbica. Se cristalizan *in surfo*, en **micelas de detergente**, o *in meso*, en **fases lipídicas cúbicas (LCP)**: un «queso» de bicapas de monoacilglicerol donde la proteína se mueve en 2D y se ordena (bacteriorrodopsina, Landau 1996).
-</div>
+Hace falta proteína **muy pura (≥ 95 %)**, concentrada (**5–20 mg/mL**) y bien plegada. Cada proteína necesita probar cientos de condiciones (pH, sal, PEG, temperatura) hasta dar con una que funcione, y las proteínas de membrana son especialmente difíciles. Un cristal de proteína se distingue de uno de sal en que es **frágil**, tiene mucha agua (~50 %) y da un patrón de difracción con **muchos puntos muy juntos**.
 
 # 3.La ley de Bragg: cuándo hay un punto <span class="ex">· ha caído en examen</span>
 
@@ -101,7 +76,7 @@ Piensa en un huerto plantado en filas perfectas. Según desde dónde lo mires, v
 donde **n** es un número entero, **λ** la longitud de onda, **d** la distancia entre planos y **θ** el ángulo de incidencia.
 
 [[IMG img/emm06/c6_bragg.jpg 74% fija]]
-<p class="cap">el haz (azul y rojo) llega a planos paralelos de átomos (en marrón) y sale con el mismo ángulo θ.</p>
+<p class="cap">El haz (azul y rojo) llega a planos paralelos de átomos (en marrón) y sale con el mismo ángulo θ.</p>
 
 [[IMG img/emm06/f6_bragg.jpg 92% fija]]
 <p class="cap"> A: con el ángulo adecuado, el camino extra (verde) es justo una λ: las dos ondas salen en fase y su suma es una onda el doble de alta (recuadro). B: con otro ángulo salen a destiempo y se anulan: no hay punto.</p>
@@ -123,52 +98,18 @@ donde **n** es un número entero, **λ** la longitud de onda, **d** la distancia
 La muestra (un cristal de 0,1 mm, congelado a 100 K con un crioprotector) se coloca en un **goniómetro** que la **gira** en el haz; detrás, un **detector** registra los puntos.
 
 [[IMG img/emm06/c6_difrac.jpg 72% fija]]
-<p class="cap">del difractómetro: la fuente da un haz de rayos X (amarillo); el cristal (verde) gira; cada rayo que cumple Bragg (rojo) llega al detector y deja un punto. Los puntos más intensos están cerca del centro.</p>
+<p class="cap">Esquema del difractómetro: la fuente da un haz de rayos X (amarillo); el cristal (verde) gira; cada rayo que cumple Bragg (rojo) llega al detector y deja un punto. Los puntos más intensos están cerca del centro.</p>
 
 <div class="leer" markdown="1">
-**La fuente: el sincrotrón** <span class="nx">· solo leer</span><br>En el laboratorio los rayos X salen de un **tubo** (λ del cobre = 1,54 Å). Los mejores datos se toman en un **sincrotrón**: un anillo donde electrones casi a la velocidad de la luz emiten rayos X al curvarse (imanes de curvatura, onduladores, *wigglers*). Su haz es muy **brillante**, muy **colimado** y **sintonizable** (se puede elegir λ, útil para el MAD del apartado 6). En España está **ALBA** (Barcelona); otros ejemplos son **Diamond** (Reino Unido, línea I23) y los **láseres de electrones libres (XFEL)** de 4.ª generación, con pulsos de femtosegundos.
+**La fuente: el sincrotrón** <span class="nx">· solo leer</span><br>En el laboratorio los rayos X salen de un **tubo** (λ del cobre = 1,54 Å). Los mejores datos se toman en un **sincrotrón**: un anillo donde electrones casi a la velocidad de la luz emiten rayos X al curvarse (imanes de curvatura, onduladores, *wigglers*). Su haz es muy **brillante**, muy **colimado** y **sintonizable** (se puede elegir λ, útil para recuperar las fases, apartado 4.3). En España está **ALBA** (Barcelona); otros ejemplos son **Diamond** (Reino Unido, línea I23) y los **láseres de electrones libres (XFEL)** de 4.ª generación, con pulsos de femtosegundos.
 </div>
 
-<div class="leer" markdown="1">
-**Espacio recíproco y esfera de Ewald** <span class="nx">· solo leer</span><br>Como sen θ es proporcional a **1/d**, se representa cada familia de planos por un **punto** a una distancia 1/d del origen, en la dirección perpendicular a los planos. Todos esos puntos forman la **red recíproca**: el patrón de difracción es, literalmente, una imagen de ella. **P. P. Ewald** dio la construcción geométrica: se dibuja una esfera de radio **1/λ**; un punto de la red recíproca difracta **cuando toca la esfera**. Girar el cristal gira la red y va haciendo que nuevos puntos toquen la esfera. Los puntos que se pueden medir están dentro de la **esfera de resolución** (radio 2/λ): la resolución máxima posible es **λ/2**.
-</div>
-
-[[IMG img/emm06/c6_ewald.jpg 84% fija]]
-<p class="cap">Izquierda: los puntos de la red recíproca que tocan la esfera de Ewald (azul) están en rojo: son los que difractan con esa orientación del cristal. Derecha: el esquema de clase.</p>
-
-# 4.De los puntos al mapa: Fourier y la fase <span class="bx">· base para el examen</span>
-
-## 4.1 Factor de estructura
-
-Cada punto del patrón (cada reflexión hkl) es una onda que sale del cristal. Esa onda es la **suma** de las ondas que salen de **todos los átomos** de la celdilla: cada átomo contribuye a **todos** los puntos. Lo que aporta cada átomo es su **factor de dispersión atómica (f)**, que crece con su **número de electrones**: un S (16 electrones) dispersa mucho más que un H (1). Y cada átomo contribuye con una **fase** distinta, según dónde esté colocado dentro de la celdilla. La suma de todas las aportaciones para una reflexión es el **factor de estructura F(hkl)**:
-
-<div class="fml"><b>F(hkl) = f<sub>A</sub> + f<sub>B</sub> + f<sub>C</sub> + … = |F(hkl)| · e<sup>iφ(hkl)</sup></b></div>
-
-Se escribe como un **número complejo** porque así se guardan a la vez los dos datos de una onda: el **módulo |F|** (la amplitud, lo grande que es) y la **fase φ** (en qué punto del ciclo empieza). Una forma de imaginarlo es una flecha: |F| es su longitud y φ el ángulo hacia el que apunta. Sumar las aportaciones de los átomos es poner sus flechas una detrás de otra.
-
-## 4.2 La densidad electrónica es la transformada de Fourier de F
-
-Ahora el camino inverso: de los puntos medidos a la molécula. Cualquier forma, por complicada que sea, se puede construir **sumando ondas** sencillas de distintas longitudes de onda, cada una con su amplitud y su fase (igual que un sonido complejo es la suma de muchas notas). Cada reflexión hkl aporta una de esas ondas. Si se conocieran todos los F (amplitud y fase de cada una), al sumarlas se reconstruiría la **densidad electrónica** en cada punto (x, y, z) de la celdilla. Esa suma es la **transformada de Fourier**:
-
-<div class="fml"><b>ρ(x, y, z) = (1/V) · Σ<sub>hkl</sub> |F(hkl)| · e<sup>−2πi(hx + ky + lz) + iφ(hkl)</sup></b></div>
-
-## 4.3 El problema de la fase
-
-El detector solo mide **cuánta luz** llega a cada punto, es decir, la **intensidad**, que es el **cuadrado de la amplitud**: **I ∝ |F|²**. **La fase se pierde**: el detector no sabe en qué punto del ciclo llegó cada onda. Es como tener todas las notas de una canción con su volumen, pero sin saber en qué momento suena cada una: no se puede reconstruir la canción. Y la fase lleva **la mayor parte de la información**: si se combinan las amplitudes de una molécula con las fases de otra, sale la **segunda**, como se ve con dos «moléculas» de juguete.
-
-[[IMG img/emm06/f6_fase.jpg 90% fija]]
 <p class="cap">Se toman las amplitudes de una molécula y las fases de la otra y se hace la transformada inversa: lo que sale se parece siempre a la que puso las fases. Por eso, sin fases no hay estructura.</p>
 
-<div class="leer" markdown="1">
-**Cómo se recuperan las fases** <span class="nx">· solo leer</span><br>Son tres métodos:
-
-- **Reemplazo isomorfo múltiple (MIR)**. Se empapa el cristal en sales de **metales pesados** (Hg, Pt, U…) que se unen sin cambiar la estructura (cristales **isomorfos**). El metal, con muchos electrones, cambia un poco las intensidades. De esas diferencias se sitúan los metales, con un **mapa de Patterson** (calculado solo con intensidades, sin fases), y con ellos se estiman las fases. Así se resolvieron la **hemoglobina** (Perutz) y la **mioglobina** (Kendrew).
-- **Dispersión anómala (MAD/SAD)**. A ciertas λ, cerca del borde de absorción de un átomo pesado, el factor de dispersión tiene una parte «anómala» (f = f⁰ + f' + if''). Entonces deja de cumplirse la **ley de Friedel**: I(hkl) ≠ I(−h−k−l). Esa diferencia da las fases. Lo típico es expresar la proteína con **selenometionina**. Necesita un sincrotrón, para poder elegir λ.
-- **Reemplazo molecular (MR)**. Se usan las fases de una **proteína homóloga** ya resuelta (con **≥ 30–40 % de identidad**, porque tiene un plegamiento parecido). Se **gira (R)** y se **traslada (T)** su modelo dentro de la celdilla nueva hasta que encaje con las intensidades medidas. Es el método más usado hoy; también con modelos de **AlphaFold**.
-</div>
+**Cómo se recuperan las fases** <span class="nx">· solo leer</span><br>Hay tres trucos. El más usado hoy es el **reemplazo molecular**: se toman las fases de una **proteína parecida** ya resuelta (o de un modelo de AlphaFold), colocando su modelo dentro de la celdilla del cristal nuevo hasta que encaje con los datos. Los otros dos meten en el cristal **átomos pesados** (metales como Hg o Pt, o selenio en vez de azufre en las Met) que, como tienen muchos electrones, cambian un poco las intensidades; de esos cambios se deducen las fases (**reemplazo isomorfo** y **dispersión anómala**).
 
 [[IMG img/emm06/c6_mr.jpg 78% fija]]
-<p class="cap">del reemplazo molecular: la lisozima humana (PDB 1LZ1) como modelo conocido (gris); girada y trasladada, se coloca con sus copias de simetría (colores) en la celdilla del cristal nuevo (caja azul).</p>
+<p class="cap">Esquema del reemplazo molecular: la lisozima humana (PDB 1LZ1) como modelo conocido (gris); girada y trasladada, se coloca con sus copias de simetría (colores) en la celdilla del cristal nuevo (caja azul).</p>
 
 ## 4.4 Refinar el modelo
 
@@ -205,7 +146,7 @@ El **mapa de densidad electrónica** es una nube 3D: en cada punto de la celdill
 La **resolución (d<sub>mín</sub>)** es la **distancia d más pequeña** cuyos puntos se han medido bien, es decir, los puntos **más alejados** del centro del detector: **1/d = 2·sen θ/λ**. **Cuanto más pequeño el número, mejor.**
 
 [[IMG img/emm06/c6_res.jpg 100% fija]]
-<p class="cap">mapa de los residuos 42–46 de la crambina (PDB 1CRN, con la Tyr44 arriba) a cuatro resoluciones. A 1,0–1,5 Å el anillo aromático tiene su «agujero» en el centro; a 2,5 Å es un disco macizo; a 3,5 Å la cadena es un tubo con bultos.</p>
+<p class="cap">Mapa de los residuos 42–46 de la crambina (PDB 1CRN, con la Tyr44 arriba) a cuatro resoluciones. A 1,0–1,5 Å el anillo aromático tiene su «agujero» en el centro; a 2,5 Å es un disco macizo; a 3,5 Å la cadena es un tubo con bultos.</p>
 
 | Resolución | Qué se ve | Cómo de fiable es el modelo |
 |---|---|---|
@@ -324,7 +265,7 @@ Un modelo puede ajustarse a los datos y aun así tener una **química imposible*
 **El diagrama de Ramachandran.** Cada residuo tiene dos giros libres en la cadena principal: **φ** (alrededor del enlace N–Cα) y **ψ** (alrededor de Cα–C). Por choques entre átomos, solo unas combinaciones son posibles: las de la **hélice α**, la **lámina β** y, menos, la **α levógira**. En un buen modelo, **> 98 %** de los residuos caen en las zonas **favorecidas** y casi ninguno en las **prohibidas** (*outliers*) (criterio de MolProbity).
 
 [[IMG img/emm06/c6_ramach.jpg 100% fija]]
-<p class="cap">diagrama de Ramachandran calculado con 746 residuos de seis estructuras de alta resolución (2LZM, 3PTB, 1CRN, 7FWS, 1UBQ, 1LZ1). Azul oscuro: zona favorecida (80 % de los residuos); azul claro: permitida (98 %). La Gly, sin cadena lateral, ocupa zonas prohibidas para el resto. Derecha: qué son φ y ψ en un tripéptido real.</p>
+<p class="cap">Diagrama de Ramachandran calculado con 746 residuos de seis estructuras de alta resolución (2LZM, 3PTB, 1CRN, 7FWS, 1UBQ, 1LZ1). Azul oscuro: zona favorecida (80 % de los residuos); azul claro: permitida (98 %). La Gly, sin cadena lateral, ocupa zonas prohibidas para el resto. Derecha: qué son φ y ψ en un tripéptido real.</p>
 
 **El fichero PDB.** Cada línea ATOM tiene: número y nombre del átomo, residuo, cadena, número de residuo, **coordenadas x, y, z (Å)**, **ocupación** y **factor B**. Si el B es anisótropo, se añaden líneas ANISOU.
 
@@ -344,7 +285,7 @@ Una **fibra** es un conjunto de moléculas largas **alineadas a lo largo de un e
 <p class="cap">A: cristal. B: fibra de ADN-B (modelo de fosfatos en hélice de 34 Å de paso, 10 pares por vuelta, más las bases apiladas cada 3,4 Å). C: fibra amiloide cross-β (hebras cada 4,75 Å, láminas cada 10 Å). D: la misma molécula en disolución.</p>
 
 [[IMG img/emm06/c6_fibra3d.jpg 84% fija]]
-<p class="cap">izquierda, fibra de ADN (dodecámero 1BNA apilado en 9 fibras paralelas); derecha, la espina amiloide del segmento IATLYV de la adhesina Als5 (PDB 6RHB, el paper del P3), repetida con la simetría del cristal.</p>
+<p class="cap">Izquierda, fibra de ADN (dodecámero 1BNA apilado en 9 fibras paralelas); derecha, la espina amiloide del segmento IATLYV de la adhesina Als5 (PDB 6RHB, el paper del P3), repetida con la simetría del cristal.</p>
 
 **Cómo se lee el patrón del ADN** (la famosa «Foto 51» de **Rosalind Franklin**):
 
@@ -358,17 +299,9 @@ Una **fibra** es un conjunto de moléculas largas **alineadas a lo largo de un e
 
 **Recuerda: en todos los casos, distancia real = 1 / distancia en el patrón** (más lejos del centro = distancia más pequeña).
 
-# 10.Temperatura, sincrotrones y XFEL <span class="nx">· no ha caído</span>
+# 10.Resumen: cómo leer una figura de rayos X en el examen <span class="bx">· base para el examen</span>
 
-<div class="leer" markdown="1">
-**Datos a 100 K o a temperatura ambiente** <span class="nx">· solo leer</span><br>Casi todos los cristales se miden **congelados a 100 K** (nitrógeno líquido) para **frenar el daño por radiación**. Pero el frío **congela** también conformaciones y cambia la red de aguas. Con la **cristalografía en serie de femtosegundos (SFX)** en un **XFEL** (como SACLA, en Japón), cada microcristal recibe **un solo pulso** de femtosegundos y se mide **antes de destruirse** («difracción antes de la destrucción»). Así se trabaja a **temperatura ambiente (293 K)** y se pueden hacer experimentos **resueltos en el tiempo**. Por ejemplo, la estructura del PAS-GAF a 77 K y a 293 K muestra cambios en la Cys24.
-
-**Simetría.** Los cristales tienen ejes de rotación de orden **2, 3, 4 y 6** (nunca 5) y traslaciones. Según los ejes y ángulos de la celdilla hay **7 sistemas cristalinos**: cúbico, hexagonal, tetragonal, romboédrico, ortorrómbico, monoclínico y triclínico. Las proteínas, al ser **quirales**, no pueden tener planos de reflexión ni centros de inversión.
-</div>
-
-# 11.Resumen: cómo leer una figura de rayos X en el examen <span class="bx">· base para el examen</span>
-
-## 11.1 La receta
+## 10.1 La receta
 
 1. **Fundamento en 4 frases**: cristal → rayos X → Bragg da un patrón de puntos (intensidades) → con las fases, la transformada de Fourier da el mapa de densidad electrónica → se construye y refina el modelo.
 2. **Si te dan la tabla**: comenta la **resolución**, la **completitud**, **I/σ** y **R<sub>merge</sub>** (datos) y luego **R<sub>work</sub>/R<sub>free</sub>**, la geometría y el **Ramachandran** (modelo). Mira **siempre** la última capa (entre paréntesis).
@@ -376,7 +309,7 @@ Una **fibra** es un conjunto de moléculas largas **alineadas a lo largo de un e
 4. **Si te dan factores B**: compáralos con la media y busca los extremos, los lazos, la ocupación y la flexibilidad.
 5. **Si faltan residuos**: están **desordenados**, no ausentes.
 
-## 11.2 Rayos X frente a las otras técnicas estructurales
+## 10.2 Rayos X frente a las otras técnicas estructurales
 
 | | Rayos X | Crio-EM (T5) | RMN (T7) | SAXS (T4) |
 |---|---|---|---|---|
@@ -386,7 +319,7 @@ Una **fibra** es un conjunto de moléculas largas **alineadas a lo largo de un e
 | **Dinámica** | Solo a través de B y ocupación | Clases 3D | Sí, directa | Flexibilidad global |
 | **Lo malo** | Hay que cristalizar; partes flexibles invisibles | Proteínas pequeñas, difíciles | Tamaño | Baja resolución |
 
-# 12.Ejercicios de examen resueltos
+# 11.Ejercicios de examen resueltos
 
 Son las preguntas de examen que se contestan con este tema, resueltas.
 
@@ -509,7 +442,7 @@ Después analizan las estructuras de dos de estos péptidos depositadas en la ba
 > **Respuesta de 10.** Las estructuras se obtuvieron por **difracción de rayos X**: se **cristalizaron** los péptidos, se irradiaron los cristales con rayos X y, del patrón de difracción (intensidades más fases), se calculó un **mapa de densidad electrónica** sobre el que se construyó y **refinó** el modelo atómico depositado en el PDB. Los gráficos representan el **factor B** (factor térmico) de cada residuo, que mide su **movilidad o desorden** en el cristal: B bajo = rígido y bien definido; B alto = flexible. En los dos péptidos el B es **bajo en el centro** de la triple hélice y **sube en los extremos N- y C-terminales**, que están menos sujetos (efecto «deshilachado» de los extremos). Comparando ambos, el **(PPG)₁₀** tiene el **B más alto** en toda la cadena (≈ 22–25 Å² en el centro y ≈ 60 Å² en los extremos, frente a ≈ 15 y ≈ 40 Å² del (GPO)₁₀): es más flexible. su triple hélice está **peor empaquetada** en los extremos, lo que sería coherente con una **menor estabilidad térmica** (la Tm del apartado a: ≈ 34 °C frente a ≈ 55 °C). Como las dos estructuras tienen la misma resolución (1,3 Å), la comparación es válida. Hay que recordar que el B también depende de la resolución y de los contactos del cristal, así que la comparación es más fiable entre estructuras de resolución parecida.
 
 
-# 13.Ejercicios propuestos: papers reales, formato de examen
+# 12.Ejercicios propuestos: papers reales, formato de examen
 
 Cada ejercicio copia la **forma** de las preguntas de examen, con un paper distinto y sus figuras originales (licencia CC BY). Algunos apartados piden **encontrar errores en el paper**.
 
@@ -620,7 +553,7 @@ Dos estudiantes refinan el mismo conjunto de datos a 2,0 Å. La estudiante A sig
 **5.3** ¿Qué mapas miraría para decidir qué aguas sobran? ¿Qué factor B esperaría para un agua bien colocada? **(0,5 puntos)**
 </div>
 
-# 14.Soluciones de los ejercicios propuestos
+# 13.Soluciones de los ejercicios propuestos
 
 ###### P1 · YqdH con NADH
 
