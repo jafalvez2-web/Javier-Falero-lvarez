@@ -14,9 +14,9 @@
 
 Una estructura de rayos X, de crio-EM o el primer modelo de un PDB de RMN es una **foto fija**. Pero la proteína en disolución **se mueve** todo el rato, y muchas funciones dependen de ese movimiento: un lazo que se abre para dejar entrar el sustrato, un dominio que gira al unir un ligando, un cambio alostérico que se transmite a 30 Å.
 
-El profesor lo introduce con el complejo **HLA–péptido–receptor de células T** (García-Guerrero et al. 2016): las estructuras cristalinas del HLA con péptidos distintos son casi iguales, y **la estructura no explica** por qué unos péptidos activan la célula T y otros no. La diferencia está en **cómo se mueve** el complejo, y eso hay que medirlo (RMN) o simularlo (dinámica molecular).
+Un buen ejemplo es el complejo **HLA–péptido–receptor de células T** (García-Guerrero et al. 2016): las estructuras cristalinas del HLA con péptidos distintos son casi iguales, y **la estructura no explica** por qué unos péptidos activan la célula T y otros no. La diferencia está en **cómo se mueve** el complejo, y eso hay que medirlo (RMN) o simularlo (dinámica molecular).
 
-**Tipos de movimientos internos.** El profesor los clasifica según **cuánto** se desplazan los átomos y **cuánto tardan**:
+**Tipos de movimientos internos.** Se clasifican según **cuánto** se desplazan los átomos y **cuánto tardan**:
 
 | Tipo | Amplitud | Escala de tiempo | Ejemplos |
 |---|---|---|---|
@@ -31,7 +31,7 @@ Lo importante para el examen: **cada técnica ve una ventana de tiempo**. La rel
 
 # 2.El factor térmico (B) en cristalografía <span class="bx">· base para el examen</span>
 
-**La idea.** En rayos X (Tema 6) no se ve un átomo quieto, sino la **media** de ese átomo en millones de celdas del cristal y durante todo el tiempo que dura la medida. Si el átomo está quieto y en el mismo sitio en todas las celdas, su densidad electrónica sale **nítida**; si se mueve o está en sitios distintos, sale **emborronada**. El **factor B** (o factor térmico) es el número que mide ese emborronamiento, átomo a átomo.
+En rayos X (Tema 6) no se ve un átomo quieto, sino la **media** de ese átomo en millones de celdas del cristal y durante todo el tiempo que dura la medida. Si el átomo está quieto y en el mismo sitio en todas las celdas, su densidad electrónica sale **nítida**; si se mueve o está en sitios distintos, sale **emborronada**. El **factor B** (o factor térmico) es el número que mide ese emborronamiento, átomo a átomo.
 
 El emborronamiento tiene **dos causas**, y el B no las distingue:
 
@@ -40,7 +40,7 @@ El emborronamiento tiene **dos causas**, y el B no las distingue:
 
 Durante el refinado se ajusta un B para cada átomo *j*. La ocupación (*n<sub>j</sub>*) se fija en 1,0, y los B que se salen de la media se comprueban con el mapa F<sub>o</sub> − F<sub>c</sub>.
 
-**La fórmula.** Si todo el emborronamiento se debiera a la vibración, el B sería proporcional a **cuánto se desplaza el átomo de media al cuadrado**, ⟨u<sub>j</sub>²⟩ (la varianza de su posición en una dirección):
+Si todo el emborronamiento se debiera a la vibración, el B sería proporcional a **cuánto se desplaza el átomo de media al cuadrado**, ⟨u<sub>j</sub>²⟩ (la varianza de su posición en una dirección):
 
 <div class="fml">B<sub>j</sub> = 8·π²·⟨u<sub>j</sub>²⟩ ≈ 79·⟨u<sub>j</sub>²⟩</div>
 
@@ -49,7 +49,7 @@ Es decir, un B de 79 Å² corresponde a un átomo que se aparta ~1 Å de su siti
 [[IMG img/emm08/c8_bfac.jpg 74% fija]]
 <p class="cap">Arriba: factor B real de la ubiquitina (1UBQ, 1,8 Å) por residuo, con la media de la cadena principal (azul) y de las cadenas laterales (naranja); la barra inferior marca las hebras (cian) y las hélices (rojo). Abajo, en 3D: el mismo B pintado como «putty» (cuanto más gruesa y roja, mayor B). La cola C-terminal y el lazo β1–β2 son las zonas más móviles, y las cadenas laterales siempre tienen B mayor que la cadena principal.</p>
 
-**Cómo se usa:** un B **alto** en una zona indica que se **mueve** o que está **desordenada** (con un solo cristal no se puede saber cuál de las dos). Para comparar el B con una dinámica, se pasa a fluctuación: **RMSF ≈ √(3B/8π²)** (lo hago en el apartado 8.3). ⚠️ Esta conversión no la dio el profesor; el factor 3 aparece porque el RMSF es en 3D y el ⟨u²⟩ del B, en una dirección.
+**Cómo se usa:** un B **alto** en una zona indica que se **mueve** o que está **desordenada** (con un solo cristal no se puede saber cuál de las dos). Para comparar el B con una dinámica, se pasa a fluctuación: **RMSF ≈ √(3B/8π²)** (apartado 8.3). El factor 3 aparece porque el RMSF es en 3D y el ⟨u²⟩ del B, en una dirección.
 
 # 3.Dinámica por RMN: relajación y parámetro de orden <span class="ex">· ha caído en examen</span>
 
@@ -59,18 +59,18 @@ Es decir, un B de 79 Å² corresponde a un átomo que se aparta ~1 Å de su siti
 
 ## 3.1 Por qué la relajación mide el movimiento
 
-**La idea.** Tras un pulso, la magnetización vuelve al equilibrio (relajación, T₁ y T₂, Tema 7). Para volver, cada núcleo necesita que **algo a su alrededor cambie**: un campo magnético local que **fluctúe**. Y esos campos fluctúan precisamente **porque la molécula se mueve**. Por eso la relajación es un «chivato» del movimiento: si cambia cómo se mueve un N–H, cambia cómo relaja su ¹⁵N.
+Tras un pulso, la magnetización vuelve al equilibrio (relajación, T₁ y T₂, Tema 7). Para volver, cada núcleo necesita que **algo a su alrededor cambie**: un campo magnético local que **fluctúe**. Y esos campos fluctúan precisamente **porque la molécula se mueve**. Por eso la relajación es un «chivato» del movimiento: si cambia cómo se mueve un N–H, cambia cómo relaja su ¹⁵N.
 
 En el ¹⁵N de una amida hay dos fuentes de campo local:
 
 - **Interacción dipolar** con su H: el H es un pequeño imán pegado al N (a 1,02 Å). El campo que crea sobre el N depende del **ángulo θ** del enlace N–H con B₀. Al girar la molécula, θ cambia y el campo **fluctúa**.
 - **Anisotropía del desplazamiento químico (CSA)**: la nube electrónica que apantalla al N no es esférica sino un elipsoide; al girar, el apantallamiento que siente el N también fluctúa.
 
-**¿Cómo de rápido fluctúan?** Depende de lo rápido que **gira** la molécula entera en el disolvente. Una molécula pequeña da volteretas muy deprisa; una grande, despacio. Eso se mide con el **tiempo de correlación τc**: lo que tarda la molécula en girar un radián. Para una proteína globular, el profesor da la regla:
+**¿Cómo de rápido fluctúan?** Depende de lo rápido que **gira** la molécula entera en el disolvente. Una molécula pequeña da volteretas muy deprisa; una grande, despacio. Eso se mide con el **tiempo de correlación τc**: lo que tarda la molécula en girar un radián. Para una proteína globular, se usa la regla:
 
 <div class="fml">τ<sub>c</sub> ≈ 1,3·10⁻¹² · M (Da) &nbsp; segundos</div>
 
-⚠️ Es una regla de orden de magnitud: para la ubiquitina (8,6 kDa) da ~11 ns, y el valor medido a 25 °C es de ~4 ns. Sirve para ver la **tendencia**: a más masa, más τc.
+Es una regla de orden de magnitud: para la ubiquitina (8,6 kDa) da ~11 ns, y el valor medido a 25 °C es de ~4 ns. Sirve para ver la **tendencia**: a más masa, más τc.
 
 **Cómo afecta τc a cada relajación:**
 
@@ -93,10 +93,10 @@ Con R₁, R₂ y NOE se ajusta el modelo **«model-free»** (Lipari–Szabo), qu
 - **S²** (**parámetro de orden**): indica **cuánto se restringe** la orientación del N–H. Va de **1** (N–H rígido, solo gira con la proteína) a **0** (gira libremente). Se puede imaginar el N–H moviéndose **dentro de un cono**: cuanto más abierto el cono, menor S².
 - **τ<sub>e</sub>**: lo rápido que es ese movimiento interno (ps).
 
-**S² se relaciona con la entropía conformacional** (lo dice el profesor): un N–H más libre (menor S²) contribuye con **más entropía**. Por eso, si al unir un ligando una zona se vuelve más rígida, se paga entropía.
+**S² se relaciona con la entropía conformacional**: un N–H más libre (menor S²) contribuye con **más entropía**. Por eso, si al unir un ligando una zona se vuelve más rígida, se paga entropía.
 
 [[IMG img/emm08/c8_s2.jpg 82% fija]]
-<p class="cap">Arriba, en 3D: el N–H se mueve dentro de un cono estrecho (S² ≈ 0,9, azul) o ancho (S² ≈ 0,4, rojo), y a la derecha el S² de mi dinámica a 300 K pintado sobre la estructura (azul y fino, rígido; rojo y grueso, móvil). Abajo: S² de cada N–H y los R₁, R₂ y NOE heteronuclear que predice el modelo «model-free» con ese S² (600 MHz, τc = 4,1 ns, τe = 50 ps). La cola C-terminal (72–76) tiene S² y NOE bajos y R₂ menor: es la zona flexible. ⚠️ R₁, R₂ y NOE son calculados por mí a partir del S² de la simulación, no medidos.</p>
+<p class="cap">Arriba, en 3D: el N–H se mueve dentro de un cono estrecho (S² ≈ 0,9, azul) o ancho (S² ≈ 0,4, rojo), y a la derecha el S² de una dinámica a 300 K pintado sobre la estructura (azul y fino, rígido; rojo y grueso, móvil). Abajo: S² de cada N–H y los R₁, R₂ y NOE heteronuclear que predice el modelo «model-free» con ese S² (600 MHz, τc = 4,1 ns, τe = 50 ps). La cola C-terminal (72–76) tiene S² y NOE bajos y R₂ menor: es la zona flexible. R₁, R₂ y NOE están calculados a partir del S² de la simulación.</p>
 
 ## 3.4 Cómo se miden T₁ y T₂ <span class="nx">· solo leer</span>
 
@@ -118,12 +118,12 @@ En la zona **intermedia** (µs–ms), el intercambio **añade** un término a la
 
 <div class="fml">R₂ = R₂<sup>intrínseca</sup> + R<sub>ex</sub>(p<sub>A</sub>, p<sub>B</sub>, k<sub>ex</sub>, Δω)</div>
 
-Estos procesos en **µs–ms** son muy interesantes porque suelen estar **ligados a la catálisis** (apertura de lazos, cambios de conformación del centro activo). Se detectan como residuos con **R₂ más alta** que el resto, y se caracterizan con la **dispersión de relajación CPMG**: al aumentar la frecuencia de los pulsos de 180°, se «congela» el intercambio y R₂ efectiva baja hasta R₂ intrínseca. ⚠️ El experimento de dispersión no está en las diapositivas; lo añado porque es como se mide R<sub>ex</sub> en la práctica.
+Estos procesos en **µs–ms** son muy interesantes porque suelen estar **ligados a la catálisis** (apertura de lazos, cambios de conformación del centro activo). Se detectan como residuos con **R₂ más alta** que el resto, y se caracterizan con la **dispersión de relajación CPMG**: al aumentar la frecuencia de los pulsos de 180°, se «congela» el intercambio y R₂ efectiva baja hasta R₂ intrínseca.
 
 [[IMG img/emm08/c8_rex.jpg 80%]]
-<p class="cap">Izquierda: perfil de R₂ por residuo con cuatro residuos en intercambio (en rojo, el R<sub>ex</sub> que se suma). Derecha: dispersión CPMG de un residuo con intercambio (rojo), que baja al aumentar ν<sub>CPMG</sub>, frente a uno sin intercambio (gris, plano). ⚠️ Datos simulados con valores típicos.</p>
+<p class="cap">Izquierda: perfil de R₂ por residuo con cuatro residuos en intercambio (en rojo, el R<sub>ex</sub> que se suma). Derecha: dispersión CPMG de un residuo con intercambio (rojo), que baja al aumentar ν<sub>CPMG</sub>, frente a uno sin intercambio (gris, plano).</p>
 
-**Efecto de la temperatura sobre los puentes de H** <span class="nx">· solo leer</span>. El profesor muestra la barnasa (Cordier y Grzesiek 2002): midiendo **acoplamientos escalares a través del puente de H** (<sup>h3</sup>J<sub>NC'</sub>) a varias temperaturas, se ve qué puentes de H se **debilitan** al calentar. Es otra forma de ver la dinámica, puente a puente.
+**Efecto de la temperatura sobre los puentes de H** <span class="nx">· solo leer</span>. Un ejemplo es la barnasa (Cordier y Grzesiek 2002): midiendo **acoplamientos escalares a través del puente de H** (<sup>h3</sup>J<sub>NC'</sub>) a varias temperaturas, se ve qué puentes de H se **debilitan** al calentar. Es otra forma de ver la dinámica, puente a puente.
 
 # 5.Modelar la dinámica: funciones de energía potencial <span class="bx">· base para el examen</span>
 
@@ -146,7 +146,7 @@ Los tres primeros son los términos **enlazantes** (entre átomos unidos por 1, 
 [[IMG img/emm08/c8_ff.jpg 90% fija]]
 <p class="cap">Arriba: la forma de cada término. Abajo, en 3D y con los mismos colores, los tres primeros residuos de la ubiquitina (Met1–Gln2–Ile3): un enlace N–Cα (azul), el ángulo N–Cα–C (verde), la torsión φ (morado), un par de átomos no enlazados con interacción de van der Waals (naranja) y una interacción electrostática O···N (rojo).</p>
 
-**La fórmula.** Sumando los cinco términos para todos los enlaces, ángulos, torsiones y pares de átomos sale la energía total. Por ejemplo, la de AMBER (Cornell et al. 1995):
+Sumando los cinco términos para todos los enlaces, ángulos, torsiones y pares de átomos sale la energía total. Por ejemplo, la de AMBER (Cornell et al. 1995):
 
 <div class="fml">E<sub>total</sub> = Σ<sub>enlaces</sub> K<sub>r</sub>(r − r<sub>eq</sub>)² + Σ<sub>ángulos</sub> K<sub>θ</sub>(θ − θ<sub>eq</sub>)² + Σ<sub>torsiones</sub> (V<sub>n</sub>/2)[1 + cos(nφ − γ)] + Σ<sub>i&lt;j</sub> [A<sub>ij</sub>/R<sub>ij</sub>¹² − B<sub>ij</sub>/R<sub>ij</sub>⁶ + q<sub>i</sub>q<sub>j</sub>/(εR<sub>ij</sub>)]</div>
 
@@ -167,7 +167,7 @@ Cada sumando es una fila de la tabla: K<sub>r</sub> y K<sub>θ</sub> son la «du
 
 ## 7.1 Teoría y práctica: integrar las ecuaciones de Newton
 
-**La idea.** Si sé dónde está cada átomo y qué fuerza siente, sé hacia dónde se moverá en el instante siguiente. Y la fuerza la da el campo de fuerzas: cada átomo es empujado **hacia donde baja la energía**, como una bola en una ladera (cuanto más empinada la ladera, más fuerza). Repitiendo esto paso a paso se obtiene una **película** del movimiento de la proteína: la **trayectoria**.
+Si sé dónde está cada átomo y qué fuerza siente, sé hacia dónde se moverá en el instante siguiente. Y la fuerza la da el campo de fuerzas: cada átomo es empujado **hacia donde baja la energía**, como una bola en una ladera (cuanto más empinada la ladera, más fuerza). Repitiendo esto paso a paso se obtiene una **película** del movimiento de la proteína: la **trayectoria**.
 
 **Teoría:** cada átomo obedece la **segunda ley de Newton**, y la fuerza es menos la **pendiente** (el gradiente) de la energía potencial del apartado 5:
 
@@ -176,7 +176,7 @@ Cada sumando es una fila de la tabla: K<sub>r</sub> y K<sub>θ</sub> son la «du
 **Práctica:** con tantas partículas **no hay solución algebraica**. Se usan **aproximaciones numéricas**: se calculan las fuerzas, se mueven todos los átomos durante un **intervalo de tiempo corto Δt** como si la fuerza no cambiara, se recalculan las fuerzas y así sucesivamente. Para que esa aproximación valga, Δt tiene que ser **mucho menor que la vibración más rápida** (los enlaces con H, ~10 fs): se usan **Δt de 0,5 a 2,0 fs**. Por eso una simulación de 1 µs necesita ~10⁹ pasos.
 
 [[IMG img/emm08/c8_dt.jpg 72% fija]]
-<p class="cap">Un átomo unido por un enlace (oscilador), integrado con un Δt pequeño (azul: sigue la solución exacta y la energía total se conserva) y con un Δt demasiado grande (rojo: la posición diverge y la energía «explota»). ⚠️ Ejemplo propio, en unidades arbitrarias.</p>
+<p class="cap">Un átomo unido por un enlace (oscilador), integrado con un Δt pequeño (azul: sigue la solución exacta y la energía total se conserva) y con un Δt demasiado grande (rojo: la posición diverge y la energía «explota»).</p>
 
 ## 7.2 El disolvente
 
@@ -184,7 +184,7 @@ Cada sumando es una fila de la tabla: K<sub>r</sub> y K<sub>θ</sub> son la «du
 - **Explícito**: se ponen **moléculas de agua** de verdad alrededor de la proteína, en una caja. El modelo más usado es el **TIP3P**: tres puntos (O y dos H) con cargas parciales (**q<sub>O</sub> = −0,834**, **q<sub>H</sub> = +0,417**), enlace O–H de **0,96 Å** y ángulo de **104,5°**; solo el O tiene van der Waals (σ = 1,76 Å, ε = −0,1521 kcal/mol). Es más **realista** pero mucho más caro: suele haber **diez veces más átomos de agua** que de proteína.
 
 [[IMG img/emm08/c8_disolv.jpg 80% fija]]
-<p class="cap">En 3D, la ubiquitina con disolvente implícito (izquierda: un continuo, en azul) y explícito (derecha: un corte de una caja de moléculas de agua; O en rojo, H en blanco). ⚠️ Caja de agua construida por mí, solo para el dibujo.</p>
+<p class="cap">En 3D, la ubiquitina con disolvente implícito (izquierda: un continuo, en azul) y explícito (derecha: un corte de una caja de moléculas de agua; O en rojo, H en blanco).</p>
 
 ## 7.3 La temperatura
 
@@ -201,7 +201,7 @@ Las biomoléculas **no son sistemas aislados**: intercambian calor con el medio,
 Fíjate en λ: si T = T₀, λ = 1 y no se toca nada; si T > T₀, λ < 1 y se frena.
 
 [[IMG img/emm08/c8_berendsen.jpg 50% fija]]
-<p class="cap">Termostato de Berendsen: con τ corto (rojo) el sistema llega enseguida a la T del baño; con τ largo (azul), poco a poco. ⚠️ Curvas ilustrativas.</p>
+<p class="cap">Termostato de Berendsen: con τ corto (rojo) el sistema llega enseguida a la T del baño; con τ largo (azul), poco a poco.</p>
 
 ## 7.4 Condiciones de simulación (colectivos)
 
@@ -221,7 +221,7 @@ Fíjate en λ: si T = T₀, λ = 1 y no se toca nada; si T > T₀, λ < 1 y se f
 5. **Producción** (NVE o NVT): la trayectoria que se analiza.
 6. **Análisis** de la trayectoria, usando la estructura de partida como **referencia**.
 
-**Para qué se usa** (según el profesor): estudiar el **movimiento** y los **cambios de conformación** inducidos por cambios redox, **mutaciones** o la unión de un cofactor; calcular **energías libres** (unión de inhibidores, estabilidad); determinar la **conformación**; y estudiar el **plegamiento**.
+**Para qué se usa**: estudiar el **movimiento** y los **cambios de conformación** inducidos por cambios redox, **mutaciones** o la unión de un cofactor; calcular **energías libres** (unión de inhibidores, estabilidad); determinar la **conformación**; y estudiar el **plegamiento**.
 
 # 8.Análisis de la trayectoria <span class="ex">· ha caído en examen</span>
 
@@ -233,7 +233,7 @@ El análisis **depende del problema** que se quiera estudiar: cambios en la **ge
 
 ## 8.1 RMSD frente al tiempo: ¿es estable la simulación?
 
-**La idea.** Se superpone cada fotograma de la trayectoria con la estructura **de partida** y se mira **cuánto se ha alejado**: para cada átomo, la distancia entre donde está ahora y donde estaba al principio; se elevan al cuadrado, se hace la media de todos los átomos y se saca la raíz. Sale **un número por fotograma**, y se representa frente al tiempo:
+Se superpone cada fotograma de la trayectoria con la estructura **de partida** y se mira **cuánto se ha alejado**: para cada átomo, la distancia entre donde está ahora y donde estaba al principio; se elevan al cuadrado, se hace la media de todos los átomos y se saca la raíz. Sale **un número por fotograma**, y se representa frente al tiempo:
 
 <div class="fml">RMSD(t) = √[ Σ<sub>i</sub> (x<sub>i</sub>(t) − x<sub>i</sub><sup>ref</sup>)² / n ]</div>
 
@@ -241,22 +241,22 @@ Se calcula con los Cα, la cadena principal o todos los átomos, o con los átom
 
 - **Sube al principio y luego se estabiliza en una meseta**: la proteína se ha **relajado** desde la estructura del cristal y ya está **equilibrada**. Solo se analiza la parte de la meseta.
 - **Meseta baja** (1–3 Å en una proteína globular): la estructura es **estable** y se parece a la inicial.
-- **Sube mucho o no se estabiliza**: la estructura **cambia mucho** (se despliega o cambia de conformación), o las **condiciones de la simulación son inadecuadas** (el profesor lo dice así: «condiciones inadecuadas producen grandes cambios en toda la estructura»), o la estructura de partida era mala.
+- **Sube mucho o no se estabiliza**: la estructura **cambia mucho** (se despliega o cambia de conformación), o las **condiciones de la simulación son inadecuadas**, o la estructura de partida era mala.
 
 ## 8.2 Radio de giro (R<sub>g</sub>): ¿se mantiene compacta?
 
-**La idea.** El **R<sub>g</sub>** mide lo **compacta** que es la proteína, como en SAXS (Tema 4): es la distancia media (ponderada por la masa) de los átomos a su centro de masas. Una proteína plegada tiene los átomos apiñados y R<sub>g</sub> pequeño; si se despliega o un dominio se separa, los átomos se alejan del centro y R<sub>g</sub> **aumenta**:
+El **R<sub>g</sub>** mide lo **compacta** que es la proteína, como en SAXS (Tema 4): es la distancia media (ponderada por la masa) de los átomos a su centro de masas. Una proteína plegada tiene los átomos apiñados y R<sub>g</sub> pequeño; si se despliega o un dominio se separa, los átomos se alejan del centro y R<sub>g</sub> **aumenta**:
 
 <div class="fml">R<sub>g</sub> = √(I/m) = √[ Σ m<sub>i</sub>·(r<sub>i</sub> − r<sub>cm</sub>)² / Σ m<sub>i</sub> ]</div>
 
 Si se mantiene **constante** a lo largo de la trayectoria, la proteína sigue plegada.
 
 [[IMG img/emm08/c8_rmsd.jpg 70% fija]]
-<p class="cap">Arriba: RMSD de los Cα frente a la estructura de partida y R<sub>g</sub> de la ubiquitina en mis simulaciones a 300 K (azul) y 450 K (rojo). Abajo, en 3D y con los mismos colores: la estructura inicial (gris) superpuesta con la final a 300 K y a 450 K, y la final de cada una con una esfera de radio R<sub>g</sub>. A 300 K el RMSD oscila entre ~0,6 y 2 Å y acaba en una meseta de ~0,9 Å, y el R<sub>g</sub> se mantiene en ~11,9 Å: la proteína está estable. A 450 K la estructura se aleja más (RMSD ~2,2 Å, con mucho más ruido), pero el R<sub>g</sub> no aumenta (12,2–12,1 Å): en 0,4 ns la ubiquitina, que es muy estable, todavía no se despliega. Para verla desplegarse harían falta simulaciones mucho más largas.</p>
+<p class="cap">Arriba: RMSD de los Cα frente a la estructura de partida y R<sub>g</sub> de la ubiquitina en las simulaciones a 300 K (azul) y 450 K (rojo). Abajo, en 3D y con los mismos colores: la estructura inicial (gris) superpuesta con la final a 300 K y a 450 K, y la final de cada una con una esfera de radio R<sub>g</sub>. A 300 K el RMSD oscila entre ~0,6 y 2 Å y acaba en una meseta de ~0,9 Å, y el R<sub>g</sub> se mantiene en ~11,9 Å: la proteína está estable. A 450 K la estructura se aleja más (RMSD ~2,2 Å, con mucho más ruido), pero el R<sub>g</sub> no aumenta (12,2–12,1 Å): en 0,4 ns la ubiquitina, que es muy estable, todavía no se despliega. Para verla desplegarse harían falta simulaciones mucho más largas.</p>
 
 ## 8.3 RMSF por residuo: ¿qué partes se mueven?
 
-**La idea.** Ahora no interesa cuándo, sino **dónde**. Para cada residuo se calcula su **posición media** a lo largo de toda la trayectoria y luego cuánto se aparta de ella de media. Sale **un número por residuo**, y se representa a lo largo de la secuencia:
+Ahora no interesa cuándo, sino **dónde**. Para cada residuo se calcula su **posición media** a lo largo de toda la trayectoria y luego cuánto se aparta de ella de media. Sale **un número por residuo**, y se representa a lo largo de la secuencia:
 
 <div class="fml">RMSF<sub>i</sub> = √[ Σ<sub>t</sub> (r<sub>i</sub>(t) − r̄<sub>i</sub>)² / n ]</div>
 
@@ -265,23 +265,23 @@ Si se mantiene **constante** a lo largo de la trayectoria, la proteína sigue pl
 **No confundir RMSD y RMSF:** el RMSD es **uno por fotograma** (cuánto se aleja **toda** la estructura en cada instante, frente a una referencia); el RMSF es **uno por residuo** (cuánto se mueve **cada residuo**, frente a su media).
 
 [[IMG img/emm08/c8_rmsf.jpg 74% fija]]
-<p class="cap">Arriba: RMSF de los Cα en mi dinámica a 300 K (azul) y el RMSF que se deduce del factor B del cristal 1UBQ (naranja, RMSF = √(3B/8π²)). Abajo, en 3D: el RMSF pintado sobre la estructura (grueso y rojo = se mueve mucho). El perfil es casi plano (~0,5 Å) en el núcleo y sube mucho en la cola C-terminal (hasta 6 Å en la Gly76). Los dos perfiles se parecen (r = 0,66 en los residuos 1–70), pero en la simulación la cola fluctúa mucho más que en el cristal, donde los contactos con las moléculas vecinas la sujetan.</p>
+<p class="cap">Arriba: RMSF de los Cα en una dinámica a 300 K (azul) y el RMSF que se deduce del factor B del cristal 1UBQ (naranja, RMSF = √(3B/8π²)). Abajo, en 3D: el RMSF pintado sobre la estructura (grueso y rojo = se mueve mucho). El perfil es casi plano (~0,5 Å) en el núcleo y sube mucho en la cola C-terminal (hasta 6 Å en la Gly76). Los dos perfiles se parecen (r = 0,66 en los residuos 1–70), pero en la simulación la cola fluctúa mucho más que en el cristal, donde los contactos con las moléculas vecinas la sujetan.</p>
 
-**Comparar RMSF y factores B** es una primera validación barata (el profesor lo hace en la lignina peroxidasa: el RMSF calculado con y sin Ca²⁺ muestra qué lazos se vuelven flexibles al quitar el calcio, Banci et al. 1996). Y en el complejo **HLA**, el RMSF muestra que los **lazos 4 y 7** y la **G162** se mueven menos con el antígeno unido.
+**Comparar RMSF y factores B** es una primera validación barata (por ejemplo, en la lignina peroxidasa el RMSF calculado con y sin Ca²⁺ muestra qué lazos se vuelven flexibles al quitar el calcio, Banci et al. 1996). Y en el complejo **HLA**, el RMSF muestra que los **lazos 4 y 7** y la **G162** se mueven menos con el antígeno unido.
 
 ## 8.4 Estructura secundaria frente al tiempo
 
-Se asigna la estructura secundaria (DSSP) a **cada fotograma** y se pinta como un mapa **residuo × tiempo**. Sirve para ver si una hélice o una lámina **se pierde** o **se forma** durante la simulación (el profesor pone como ejemplo el dominio **KH1**).
+Se asigna la estructura secundaria (DSSP) a **cada fotograma** y se pinta como un mapa **residuo × tiempo**. Sirve para ver si una hélice o una lámina **se pierde** o **se forma** durante la simulación (por ejemplo, en el dominio **KH1**).
 
 [[IMG img/emm08/c8_dssp.jpg 86% fija]]
-<p class="cap">Estructura secundaria (DSSP) de cada residuo de la ubiquitina a lo largo de mis dos simulaciones: hélice α en rojo, 3₁₀ en rosa, lámina β en cian, giros en amarillo. En 0,4 ns la estructura secundaria se mantiene a las dos temperaturas: la hélice α (23–34) y las hebras siguen ahí. A 450 K los extremos de la hélice, la zona 56–60 (hélice 3₁₀ y giros) y las hebras de los bordes «parpadean» mucho más entre un tipo y otro.</p>
+<p class="cap">Estructura secundaria (DSSP) de cada residuo de la ubiquitina a lo largo de las dos simulaciones: hélice α en rojo, 3₁₀ en rosa, lámina β en cian, giros en amarillo. En 0,4 ns la estructura secundaria se mantiene a las dos temperaturas: la hélice α (23–34) y las hebras siguen ahí. A 450 K los extremos de la hélice, la zona 56–60 (hélice 3₁₀ y giros) y las hebras de los bordes «parpadean» mucho más entre un tipo y otro.</p>
 
 ## 8.5 Distancias, puentes de H, superficie accesible
 
 Cualquier **distancia** o **ángulo** concreto se puede seguir frente al tiempo: un **puente salino**, un **puente de H**, la distancia de un ligando a un residuo catalítico, la apertura de un lazo… También el número total de **puentes de H** y la **superficie accesible al disolvente** (SASA), que aumenta si la proteína se despliega.
 
 [[IMG img/emm08/c8_sb.jpg 92% fija]]
-<p class="cap">Izquierda: distancia entre Lys27 y Asp52 de la ubiquitina a lo largo de mis dos simulaciones. Derecha, en 3D: el puente salino (azul, línea discontinua). El puente salino se mantiene formado (< 4 Å) en el 95 % (300 K) y el 98 % (450 K) de los fotogramas, con aperturas breves.</p>
+<p class="cap">Izquierda: distancia entre Lys27 y Asp52 de la ubiquitina a lo largo de las dos simulaciones. Derecha, en 3D: el puente salino (azul, línea discontinua). El puente salino se mantiene formado (< 4 Å) en el 95 % (300 K) y el 98 % (450 K) de los fotogramas, con aperturas breves.</p>
 
 ## 8.6 Movimientos concertados: covarianza y PCA <span class="nx">· no ha caído</span>
 
@@ -291,10 +291,10 @@ Muchos átomos se mueven **a la vez** (un lazo entero, un dominio). Para encontr
 2. Se **diagonaliza** (análisis de componentes principales, **PCA**: R<sup>T</sup>CR = Λ). Los **autovectores** son los **modos de movimiento** y los **autovalores**, cuánto aporta cada uno.
 3. Unos **pocos modos** (los primeros) explican **la mayor parte** del movimiento. Se representa la trayectoria **proyectada** sobre PC1 y PC2 (cada punto es un fotograma) y se ven las **poblaciones** de conformaciones.
 
-El profesor lo usa en la **plastocianina** (Olloqui-Sariego et al. 2018) y en Muñoz-López et al. (2009).
+Se ha usado, por ejemplo, en la **plastocianina** (Olloqui-Sariego et al. 2018).
 
 [[IMG img/emm08/c8_pca.jpg 96% fija]]
-<p class="cap">Arriba, de mi dinámica a 300 K: autovalores de los 10 primeros modos, proyección de la trayectoria sobre PC1 y PC2 (color = tiempo) y mapa de correlación entre residuos. Abajo, en 3D y en morado: las flechas del PC1 sobre cada Cα (dirección y amplitud del movimiento colectivo más grande). El primer modo (3,1 Å²) es casi el doble que los siguientes, y en el mapa de correlación se ven bloques de residuos que se mueven a la vez (las hebras emparejadas de la lámina). La proyección no muestra poblaciones separadas: en 0,4 ns la proteína solo vibra alrededor de una conformación.</p>
+<p class="cap">Arriba, de una dinámica a 300 K: autovalores de los 10 primeros modos, proyección de la trayectoria sobre PC1 y PC2 (color = tiempo) y mapa de correlación entre residuos. Abajo, en 3D y en morado: las flechas del PC1 sobre cada Cα (dirección y amplitud del movimiento colectivo más grande). El primer modo (3,1 Å²) es casi el doble que los siguientes, y en el mapa de correlación se ven bloques de residuos que se mueven a la vez (las hebras emparejadas de la lámina). La proyección no muestra poblaciones separadas: en 0,4 ns la proteína solo vibra alrededor de una conformación.</p>
 
 ## 8.7 Resumen: qué parámetro responde a qué pregunta
 
@@ -310,10 +310,10 @@ El profesor lo usa en la **plastocianina** (Olloqui-Sariego et al. 2018) y en Mu
 
 # 9.Validar la dinámica con experimentos <span class="ex">· ha caído en examen</span>
 
-Una dinámica es un **modelo**: hay que **contrastarla con datos experimentales** (el profesor lo destaca en rojo). La regla es elegir un experimento que mida **lo mismo** (flexibilidad, compacidad, distancias) **en la misma escala de tiempo**:
+Una dinámica es un **modelo**: hay que **contrastarla con datos experimentales**. La regla es elegir un experimento que mida **lo mismo** (flexibilidad, compacidad, distancias) **en la misma escala de tiempo**:
 
 - **Flexibilidad (RMSF)** ↔ **relajación de RMN**: R₁, R₂ y sobre todo el **NOE heteronuclear** y el **S²**, que miden los movimientos de cada N–H en **ps–ns**, justo la escala de una dinámica. Es la validación más directa. También los **factores B** de un cristal (pero mezclan desorden).
-- **Compacidad y forma (R<sub>g</sub>)** ↔ **SAXS**. En el ejemplo del profesor (**SET/TAF-1β**), la curva de SAXS solo se ajusta bien **incluyendo los modos de movimiento** de la dinámica: el modelo rígido no basta.
+- **Compacidad y forma (R<sub>g</sub>)** ↔ **SAXS**. En la proteína **SET/TAF-1β**, la curva de SAXS solo se ajusta bien **incluyendo los modos de movimiento** de la dinámica: el modelo rígido no basta.
 - **Distancias** ↔ **NOEs**, **PRE** (Tema 7), FRET.
 - **Unión** (afinidad, qué residuos contactan) ↔ CSP en el HSQC, **ITC**, **SPR** (Temas 7 y 10).
 
@@ -355,7 +355,7 @@ Un doctorando pretende hacer cálculos de dinámica molecular de diversos mutant
 El examen **no trae gráficas**: te dan los números. Te las dibujo para que veas qué se está describiendo.
 
 [[IMG img/emm08/c8_dic19.jpg 82%]]
-<p class="cap">Lo que describe el apartado 1: RMSD y R<sub>g</sub> de la dinámica partiendo del cristal del silvestre (rojo) y del modelo hecho desde el C45S (azul). ⚠️ Curvas dibujadas por mí a partir de los números del enunciado.</p>
+<p class="cap">Lo que describe el apartado 1: RMSD y R<sub>g</sub> de la dinámica partiendo del cristal del silvestre (rojo) y del modelo hecho desde el C45S (azul).</p>
 
 **Cómo se razona (1):**
 
@@ -368,7 +368,7 @@ El examen **no trae gráficas**: te dan los números. Te las dibujo para que vea
 
 
 [[IMG img/emm08/c8_dic19_rmsf.jpg 86%]]
-<p class="cap">Izquierda: lo que describe el apartado 2, RMSF del silvestre (azul) y del E31A (rojo), igual en toda la proteína salvo en el lazo de la mutación. ⚠️ Curvas dibujadas por mí. Derecha, en 3D: el problema sobre una metaloproteína real, la plastocianina (1PLC): el centro activo con el Cu (naranja) y un lazo lejano (rojo) a 26 Å. ⚠️ La proteína del examen no se nombra; la plastocianina es solo una ilustración.</p>
+<p class="cap">Izquierda: lo que describe el apartado 2, RMSF del silvestre (azul) y del E31A (rojo), igual en toda la proteína salvo en el lazo de la mutación. Derecha, en 3D: el problema sobre una metaloproteína real, la plastocianina (1PLC): el centro activo con el Cu (naranja) y un lazo lejano (rojo) a 26 Å.</p>
 
 **Cómo se razona (2):**
 
@@ -408,7 +408,7 @@ Se hace entonces un análisis teórico mediante Dinámica Molecular de la enzima
 3. **C (ligando)**: el dGMP fluctúa entre **1,2 y 2,5 Å**; el dTMP se queda en **~1 Å**: el dTMP está bien **anclado** y el dGMP se **mueve** dentro del sitio.
 4. Que A (todos los átomos) suba más que B (cadena principal) con dGMP indica que se reorganizan sobre todo las **cadenas laterales**.
 
-> **Respuesta de 10 (3).** Se representa el **RMSD** frente al tiempo, respecto a la estructura de partida, de (A) todos los átomos de la proteína, (B) los de la cadena principal y (C) los del nucleótido. Todas las trayectorias se **estabilizan** (mesetas), así que los complejos son estables durante los 20 ns. Con **dTMP**, el ligando apenas se mueve en el sitio (RMSD ~1 Å) y la proteína llega despacio a una meseta moderada. Con **dGMP**, el ligando **fluctúa mucho más** (1,2–2,5 Å: cambia de orientación dentro del sitio), la proteína tiene un RMSD de todos los átomos **mayor** (~3,5 Å), y la cadena principal pasa por un cambio transitorio entre 10 y 15 ns. Como la cadena principal acaba igual con los dos ligandos (~2,2 Å) pero el RMSD de todos los átomos es mayor con dGMP, la diferencia está sobre todo en las **cadenas laterales** del sitio, que se **reacomodan** para alojar un ligando que no encaja bien. Es **consistente** con lo anterior: el **dTMP** es el sustrato fisiológico, con **menor K<sub>M</sub>** y **mayor k<sub>cat</sub>**, y se une a los dos sitios del dímero de forma equivalente; el **dGMP** se une peor, solo a **un sitio** del dímero (n ≈ 0,5 en la ITC) y de forma **asimétrica** (desdoblamiento de las Ile en el HMQC). Su peor acomodo en el sitio es coherente con su menor eficiencia catalítica. ⚠️ El enunciado no dice si la dinámica se hizo con el dímero o con un monómero ni con cuántos ligandos.
+> **Respuesta de 10 (3).** Se representa el **RMSD** frente al tiempo, respecto a la estructura de partida, de (A) todos los átomos de la proteína, (B) los de la cadena principal y (C) los del nucleótido. Todas las trayectorias se **estabilizan** (mesetas), así que los complejos son estables durante los 20 ns. Con **dTMP**, el ligando apenas se mueve en el sitio (RMSD ~1 Å) y la proteína llega despacio a una meseta moderada. Con **dGMP**, el ligando **fluctúa mucho más** (1,2–2,5 Å: cambia de orientación dentro del sitio), la proteína tiene un RMSD de todos los átomos **mayor** (~3,5 Å), y la cadena principal pasa por un cambio transitorio entre 10 y 15 ns. Como la cadena principal acaba igual con los dos ligandos (~2,2 Å) pero el RMSD de todos los átomos es mayor con dGMP, la diferencia está sobre todo en las **cadenas laterales** del sitio, que se **reacomodan** para alojar un ligando que no encaja bien. Es **consistente** con lo anterior: el **dTMP** es el sustrato fisiológico, con **menor K<sub>M</sub>** y **mayor k<sub>cat</sub>**, y se une a los dos sitios del dímero de forma equivalente; el **dGMP** se une peor, solo a **un sitio** del dímero (n ≈ 0,5 en la ITC) y de forma **asimétrica** (desdoblamiento de las Ile en el HMQC). Su peor acomodo en el sitio es coherente con su menor eficiencia catalítica. El enunciado no dice si la dinámica se hizo con el dímero o con un monómero ni con cuántos ligandos.
 
 > **Respuesta de 10 (4).** Sí. El más útil es el **RMSF por residuo**: diría **qué regiones** se vuelven más flexibles con dGMP (por ejemplo, los lazos que cierran el centro activo o el lazo P), y si en el dímero las **dos subunidades se comportan distinto** (asimetría, como en el HMQC). También mediría: los **contactos y puentes de H ligando–proteína** frente al tiempo (qué residuos sujetan el dTMP y no el dGMP); la **distancia** del fosfato del nucleótido a los residuos catalíticos (o al ATP/Mg²⁺), que indicaría si el dGMP está en posición productiva; el **radio de giro** o la distancia entre subunidades (si el dímero se abre); y la **energía libre de unión** (MM-PBSA/GBSA) de cada ligando, para compararla con la ITC. El RMSF se puede validar con **relajación de RMN** (R₁, R₂ y NOE heteronuclear).
 
@@ -439,7 +439,7 @@ Posteriormente, el Dr. Ueda obtiene un modelo del complejo PriB con el péptido 
 
 > **Respuesta de 10 (iv).** Medir la **dinámica del péptido en el complejo por RMN**: con el péptido de DnaT **marcado con ¹⁵N** (y PriB sin marcar), registrar el HSQC y la **relajación** (R₁, R₂) y el **NOE heteronuclear** de cada residuo del péptido unido. Los residuos 66–76 deberían tener **NOE alto** (~0,8, rígidos, como la proteína a la que se unen) y los extremos, **NOE bajo o negativo** (flexibles): sería una validación **residuo a residuo** del perfil de RMSF. Además, en la valoración del péptido ¹⁵N con PriB, los residuos 66–76 deberían ser los de **mayor CSP**. Otra validación complementaria: **mutar** residuos del centro del péptido (o los de PriB que contactan con ellos según el modelo) y medir la afinidad por **ITC** o SPR: debería **caer**, mientras que mutar los extremos no debería afectar.
 
-⚠️ El enunciado dice DnaT<sub>63-87</sub>, pero el eje de la gráfica empieza en el **57**. O el péptido simulado era más largo, o hay un error en el enunciado: conviene comentarlo en el examen.
+Ojo: el enunciado dice DnaT<sub>63-87</sub>, pero el eje de la gráfica empieza en el **57**. O el péptido simulado era más largo, o hay un error en el enunciado: conviene comentarlo en el examen.
 
 
 ##### EX-4 · Convocatoria anterior
@@ -471,7 +471,7 @@ Posteriormente, el Dr. Ueda obtiene un modelo del complejo PriB con el péptido 
 
 # 12.Ejercicios propuestos: papers reales, formato de examen
 
-Cada ejercicio copia la **forma** de las preguntas del profesor, con un paper distinto y sus figuras originales (licencia CC BY). Algunos apartados piden **encontrar errores**.
+Cada ejercicio copia la **forma** de las preguntas de examen, con un paper distinto y sus figuras originales (licencia CC BY). Algunos apartados piden **encontrar errores**.
 
 ##### P1 · Lipasa pancreática G233E: ¿todo un dominio flexible?
 
@@ -569,7 +569,7 @@ La **α-sinucleína** (140 residuos) es una proteína **intrínsecamente desorde
 
 **1.3. Respuesta de 10:** El **radio de giro medio** (A) del G233E es **mayor** que el del WT (~27,0 frente a 26,7 Å; efecto «grande»). Las demás variantes apenas cambian. El **R<sub>g</sub> máximo** (B) del G233E tiene una distribución **más ancha** (de ~54 a 62 Å). Es **coherente** con 1.2: si los dos dominios se separan o se mueven uno respecto al otro, la proteína es en promedio **menos compacta** y explora conformaciones más diversas. El cambio es pequeño (~0,3 Å): los dominios no se despliegan, se **desplazan**.
 
-**1.4. Respuesta de 10:** **SAXS** de la proteína purificada (silvestre y G233E): el R<sub>g</sub>, la P(r) y el ajuste de las curvas con un conjunto de conformaciones de la dinámica indicarían si los dominios están más separados o son más móviles en el mutante (como en el ejemplo SET/TAF-1β del tema). También un **FRET** entre una sonda en cada dominio, o la **relajación de RMN** si el tamaño lo permitiera (~50 kDa, en el límite). ⚠️ La mutación impide la secreción, así que habría que expresarla en un sistema que la produzca soluble. Además, las simulaciones incluyen **ciclos a 400 K** (recocido simulado) para acelerar el desplegamiento: el RMSF y el R<sub>g</sub> no son solo los del estado nativo a 37 °C, y conviene tenerlo en cuenta al compararlos con un experimento.
+**1.4. Respuesta de 10:** **SAXS** de la proteína purificada (silvestre y G233E): el R<sub>g</sub>, la P(r) y el ajuste de las curvas con un conjunto de conformaciones de la dinámica indicarían si los dominios están más separados o son más móviles en el mutante (como en el ejemplo SET/TAF-1β del tema). También un **FRET** entre una sonda en cada dominio, o la **relajación de RMN** si el tamaño lo permitiera (~50 kDa, en el límite). La mutación impide la secreción, así que habría que expresarla en un sistema que la produzca soluble. Además, las simulaciones incluyen **ciclos a 400 K** (recocido simulado) para acelerar el desplegamiento: el RMSF y el R<sub>g</sub> no son solo los del estado nativo a 37 °C, y conviene tenerlo en cuenta al compararlos con un experimento.
 
 ###### P2 · ABL1 y fitoquímicos
 
@@ -585,7 +585,7 @@ La **α-sinucleína** (140 residuos) es una proteína **intrínsecamente desorde
 
 **3.1. Respuesta de 10:** Es el **RMSF** de cada Cα, calculado en cuatro tramos de 500 ns de una dinámica de 6 µs. Las zonas flexibles son las regiones **A** (~155–160), la de **~195–205**, la **B** (~280–295, la más flexible, hasta 0,9 nm), la de **~345–350** y la **D** (~395–405); el resto (hélices y hebras) está en ~0,1 nm. Los tramos no coinciden porque en una simulación tan larga la proteína **cambia de conformación**: en cada tramo pasa más tiempo en un subconjunto distinto de estados (la **región D** y la zona **~200** son mucho más flexibles en el tramo IV, rojo; la **B** cambia según el tramo). Indica que hay **varios estados** con distinta dinámica y que tramos cortos no muestran todo.
 
-**3.2. Respuesta de 10:** Sí, en general: las zonas con η<sub>xy</sub> **menos negativa** en el experimento (barras grises por encima de −10 s⁻¹: región A ~150–160, ~195–205 y región B ~270–300) son las mismas que tienen **RMSF alto** en la dinámica, y en las hélices y hebras la η<sub>xy</sub> es ~−14 s⁻¹ (rígido) con RMSF bajo. La validación es **residuo a residuo** y en la misma escala de tiempo (ps–ns). En la región B, los tramos **I, II y III** (negro, azul, verde) siguen bien la forma de las barras, mientras que el **IV** (rojo) da un perfil muy distinto en ~285–295 (una caída que no está en el experimento). La conformación del tramo IV está **menos poblada** en la realidad. ⚠️ Lectura aproximada de la figura; los autores eligen el conjunto I como el que mejor reproduce los datos y lo depositan en el PDB (9A9G).
+**3.2. Respuesta de 10:** Sí, en general: las zonas con η<sub>xy</sub> **menos negativa** en el experimento (barras grises por encima de −10 s⁻¹: región A ~150–160, ~195–205 y región B ~270–300) son las mismas que tienen **RMSF alto** en la dinámica, y en las hélices y hebras la η<sub>xy</sub> es ~−14 s⁻¹ (rígido) con RMSF bajo. La validación es **residuo a residuo** y en la misma escala de tiempo (ps–ns). En la región B, los tramos **I, II y III** (negro, azul, verde) siguen bien la forma de las barras, mientras que el **IV** (rojo) da un perfil muy distinto en ~285–295 (una caída que no está en el experimento). La conformación del tramo IV está **menos poblada** en la realidad. Lectura aproximada de la figura; los autores eligen el conjunto I como el que mejor reproduce los datos y lo depositan en el PDB (9A9G).
 
 **3.3. Respuesta de 10:** Porque **R₂** incluye el término **R<sub>ex</sub>** (intercambio conformacional en µs–ms), que la dinámica de ps–ns no reproduce y que «sube» R₂ en las zonas con intercambio. La η<sub>xy</sub> (relajación cruzada entre la interacción dipolar y la CSA) **no depende de R<sub>ex</sub>**, así que solo refleja el giro global y los movimientos rápidos, justo lo que la dinámica sí calcula.
 
@@ -595,6 +595,6 @@ La **α-sinucleína** (140 residuos) es una proteína **intrínsecamente desorde
 
 **4.1. Respuesta de 10:** Es el **RMSF** de cada residuo del WT y del T72M, y su diferencia. A diferencia de una proteína plegada (RMSF de 0,5–2 Å en el núcleo), aquí los valores son **enormes** en toda la cadena (2–10 Å en el WT, hasta 28 Å en el extremo del T72M): no hay núcleo estable. Es una proteína **desordenada** en la que el «RMSF alrededor de la posición media» tiene poco sentido físico, porque **no hay** una posición media bien definida. Los mínimos relativos (~15–25 y ~45–60 en el WT) son las zonas **algo más estructuradas o compactas**. La mutación **T72M** (en la región **NAC**) aumenta algo el RMSF del N-terminal y de la NAC (+2–5 Å), y sobre todo cambia la **cola C-terminal**: mucho más móvil en ~100–118 y en ~130–140 (+15–22 Å), y algo menos en ~120–128. El efecto se transmite **lejos** del sitio de la mutación.
 
-**4.2. Respuesta de 10:** El **PCA** diagonaliza la matriz de covarianza de las posiciones atómicas de la trayectoria. Sus **autovectores** son los movimientos colectivos (modos), ordenados por cuánto contribuyen. PC1 y PC2 son los dos más importantes. Cada fotograma se **proyecta** sobre PC1 y PC2, y con su frecuencia se calcula un **paisaje de energía libre** (ΔG = −kT·ln P): las zonas **oscuras (rojas)** son las conformaciones **más pobladas** (mínimos); las azules, las raras. El **WT** explora una región **compacta** del espacio PC1–PC2 con dos o tres mínimos cercanos (en uno domina, ~PC1 −10, PC2 −5). El **T72M** explora una región **mucho más amplia** (un anillo de −30 a +30), con dos poblaciones **separadas** (~PC1 −22 y ~+20): la mutación hace el conjunto de conformaciones **más heterogéneo** y redistribuye las poblaciones. ⚠️ El PCA de WT y mutante se hace por separado («independent PC1–PC2»), así que los ejes **no son los mismos** en las dos gráficas: solo se puede comparar la forma y la extensión, no la posición de los mínimos.
+**4.2. Respuesta de 10:** El **PCA** diagonaliza la matriz de covarianza de las posiciones atómicas de la trayectoria. Sus **autovectores** son los movimientos colectivos (modos), ordenados por cuánto contribuyen. PC1 y PC2 son los dos más importantes. Cada fotograma se **proyecta** sobre PC1 y PC2, y con su frecuencia se calcula un **paisaje de energía libre** (ΔG = −kT·ln P): las zonas **oscuras (rojas)** son las conformaciones **más pobladas** (mínimos); las azules, las raras. El **WT** explora una región **compacta** del espacio PC1–PC2 con dos o tres mínimos cercanos (en uno domina, ~PC1 −10, PC2 −5). El **T72M** explora una región **mucho más amplia** (un anillo de −30 a +30), con dos poblaciones **separadas** (~PC1 −22 y ~+20): la mutación hace el conjunto de conformaciones **más heterogéneo** y redistribuye las poblaciones. El PCA de WT y mutante se hace por separado («independent PC1–PC2»), así que los ejes **no son los mismos** en las dos gráficas: solo se puede comparar la forma y la extensión, no la posición de los mínimos.
 
-**4.3. Respuesta de 10:** En una proteína desordenada **no hay estructura de referencia**: la conformación inicial es una de tantas, y el RMSD respecto a ella crece mucho y fluctúa siempre (no llega a una meseta) aunque la simulación esté bien. Es mejor seguir el **radio de giro** (su **distribución**: debe dejar de cambiar con el tiempo o ser igual en tramos o réplicas distintas), y validarlo con **SAXS** (R<sub>g</sub> y la curva de Kratky, Tema 4). El contenido de estructura secundaria se valida con **dicroísmo circular** y con los **desplazamientos químicos** de la RMN (Tema 7), y la flexibilidad con el **NOE heteronuclear**. ⚠️ Además, la simulación usa **disolvente implícito**, que suele dar proteínas desordenadas **demasiado compactas**: otro motivo para compararla con SAXS.
+**4.3. Respuesta de 10:** En una proteína desordenada **no hay estructura de referencia**: la conformación inicial es una de tantas, y el RMSD respecto a ella crece mucho y fluctúa siempre (no llega a una meseta) aunque la simulación esté bien. Es mejor seguir el **radio de giro** (su **distribución**: debe dejar de cambiar con el tiempo o ser igual en tramos o réplicas distintas), y validarlo con **SAXS** (R<sub>g</sub> y la curva de Kratky, Tema 4). El contenido de estructura secundaria se valida con **dicroísmo circular** y con los **desplazamientos químicos** de la RMN (Tema 7), y la flexibilidad con el **NOE heteronuclear**. Además, la simulación usa **disolvente implícito**, que suele dar proteínas desordenadas **demasiado compactas**: otro motivo para compararla con SAXS.
