@@ -10,284 +10,387 @@
 
 <div class="newpage"></div>
 
-# 1.Desnaturalización y el experimento de Anfinsen <span class="bx">· base para el examen</span>
+# 1.Qué es plegarse y cómo se estudia <span class="bx">· base para el examen</span>
 
-Una proteína **plegada** (nativa, **N**) está en equilibrio con su forma **desplegada** (desnaturalizada, **D** o **U**). La desplegada no es una estructura: es un **conjunto enorme de conformaciones** que se interconvierten, sin estructura terciaria y casi sin secundaria. Para estudiar el equilibrio hay que **desplazarlo** hacia D con:
+Una proteína sale del ribosoma como una **cadena** de aminoácidos, un hilo largo. Para funcionar tiene que **plegarse**: enrollarse sobre sí misma hasta una forma 3D concreta, la **estructura nativa** (**N**). Este tema trata de tres preguntas:
 
-- **Agentes químicos** (codisolventes): **urea** y **cloruro de guanidinio** (GdnHCl, unas 2 veces más potente). Se unen mejor a la forma **desplegada**, que expone mucha más superficie (cadena principal y cadenas laterales), y por eso la favorecen.
-- **Temperatura**: al calentar gana el término entrópico (−TΔS) y la proteína se despliega.
+1. **¿Cuánto le cuesta a la proteína perder esa forma?** Es su **estabilidad** (apartados 2–6).
+2. **¿Cómo de rápido se pliega, y por qué camino?** Es la **cinética** del plegamiento (apartados 7–10).
+3. **¿Qué partes se forman primero?** (apartados 9 y 10).
+
+## 1.1 Lo mínimo de termodinámica que hace falta
+
+Todo el tema se apoya en cuatro magnitudes. Merece la pena tenerlas claras antes de seguir.
+
+- **Equilibrio y constante K.** Una proteína en disolución no está «plegada o desplegada para siempre»: cada molécula se despliega y se vuelve a plegar continuamente. En un momento dado, una parte de las moléculas está nativa (N) y otra desplegada (**D**, a veces llamada U, de *unfolded*). La **constante de equilibrio** dice cuántas hay de cada: K = [D]/[N]. Si K = 0,001, por cada molécula desplegada hay mil nativas.
+- **Energía libre ΔG.** Es la forma de expresar K en energía: **ΔG = −RT·ln K** (R = 8,314 J mol⁻¹ K⁻¹; T en kelvin). Se usa ΔG porque es más cómodo de comparar y de sumar. La **estabilidad** de una proteína es el **ΔG de desplegarla (ΔG<sub>D</sub>)**: cuanto más positivo, más le cuesta desplegarse y más estable es. Con el ejemplo de antes, K = 0,001 a 25 °C da ΔG<sub>D</sub> = −8,314 × 298 × ln 0,001 ≈ **+17 kJ/mol**.
+- **Entalpía ΔH.** El **calor** que se absorbe o se desprende. Desplegar una proteína rompe muchas interacciones (puentes de H, contactos de van der Waals), y eso **cuesta calor**: ΔH de desplegar es positivo y grande.
+- **Entropía ΔS.** Mide el **desorden**, el número de formas posibles. Una cadena desplegada puede adoptar muchísimas conformaciones; la nativa, una sola. Al desplegarse la entropía **aumenta**, y eso **favorece** el desplegamiento.
+
+Las tres se relacionan así: **ΔG = ΔH − T·ΔS**. Desplegar cuesta calor (ΔH > 0) pero gana desorden (TΔS > 0). La proteína es estable mientras gane el primer término. Al **calentar**, el término T·ΔS crece y acaba ganando: por eso el calor desnaturaliza.
+
+## 1.2 Desnaturalizar: cómo se «empuja» el equilibrio
+
+Para medir la estabilidad hay que **desplegar** la proteína de forma controlada y ver cuánto cuesta. La forma desplegada **no es una estructura**: es un **conjunto enorme de conformaciones** que cambian sin parar, sin estructura terciaria y casi sin secundaria. Se puede desplegar de varias formas:
+
+- **Agentes químicos** (desnaturalizantes): **urea** y **cloruro de guanidinio** (GdnHCl, unas 2 veces más potente). Interaccionan mejor con la forma desplegada, sobre todo con la **cadena principal** (puentes de H con los grupos peptídicos), porque esta expone mucha más superficie. Cuanta más urea, más se favorece D. Decir que «la urea se une a las regiones hidrofóbicas» es una **simplificación**: lo importante es que la D expone **más superficie** que la N.
+- **Temperatura**: al calentar gana el término −TΔS (apartado 1.1) y la proteína se despliega.
 - Otros: pH extremo, presión, detergentes.
 
-Decir que «la urea se une a las regiones hidrofóbicas» es una **simplificación**: la urea interacciona sobre todo con la **cadena principal** (puentes de H con los grupos peptídicos) y con cadenas laterales de todo tipo de la forma desplegada; lo importante es que la D expone **más superficie** que la N.
+## 1.3 El experimento de Anfinsen: la secuencia decide la forma
 
-**El experimento de Anfinsen** (ribonucleasa A, 124 aa, **14 kDa**, **4 puentes disulfuro**). Con **urea 8 M + β-mercaptoetanol** (rompe los S–S) la enzima se despliega y pierde toda la actividad. Si se **quita la urea y después el β-mercaptoetanol**, los S–S se vuelven a formar **bien** y se recupera ~95 % de la actividad. Si se oxida **en urea** (los S–S se forman con la cadena desplegada) se recupera ~1 %: hay **105 formas** de emparejar 8 Cys y solo una es la nativa.
+**La pregunta:** ¿la forma nativa está «escrita» en la secuencia, o hace falta algo externo que la construya?
+
+**El experimento** se hizo con la ribonucleasa A (124 aminoácidos, **14 kDa**, **4 puentes disulfuro**, es decir, 4 enlaces covalentes S–S entre pares de Cys).
+
+1. Con **urea 8 M + β-mercaptoetanol** (un reductor que rompe los S–S), la enzima se despliega del todo y pierde toda la actividad.
+2. Si se **quita primero la urea y después el β-mercaptoetanol**, la cadena se pliega sola, los S–S se vuelven a formar **entre las Cys correctas** y se recupera ~95 % de la actividad.
+3. Si se hace al revés (se deja que los S–S se formen **en urea**, con la cadena todavía desplegada), solo se recupera ~1 %. Las 8 Cys se emparejan al azar, y de las **105 formas** posibles de emparejarlas solo una es la nativa.
 
 [[IMG img/emm09/c9_anfinsen.jpg 70% fija]]
 <p class="cap">Arriba: actividad de la ribonucleasa en cada paso del experimento de Anfinsen (valores aproximados). Abajo, en 3D: la ribonucleasa A (7RSA) con sus 4 puentes disulfuro en dorado, los mismos que se forman bien o mal según el orden en que se quitan la urea y el reductor.</p>
 
-**Conclusión (dogma de Anfinsen):** la **secuencia contiene toda la información** para llegar a la estructura nativa, que es la de **mínima energía libre** (control **termodinámico**). Las chaperonas y las isomerasas aceleran el proceso o evitan la agregación, pero no deciden la estructura.
+**Conclusión (dogma de Anfinsen):** la **secuencia contiene toda la información** para llegar a la estructura nativa, que es la de **mínima energía libre**. Por eso se habla de control **termodinámico**. Las chaperonas y las isomerasas de la célula ayudan (aceleran el proceso o evitan que la proteína se pegue a otras), pero no deciden la forma.
 
 # 2.Modelos de dos y de tres estados <span class="ex">· ha caído en examen</span>
 
-**Dos estados (N ⇌ D).** Solo se pueblan la forma nativa y la desplegada: el desplegamiento es **cooperativo** (todo o nada). Es lo que hacen casi todas las proteínas **pequeñas, de un dominio y menos de ~100 residuos** (CI2, Sso7d, SH3…).
+Cuando una proteína se despliega, ¿pasa directamente de N a D o se para en algún punto intermedio? Hay dos casos.
 
-**Tres estados (N ⇌ I ⇌ D).** Se puebla un **intermediario (I)** en equilibrio. El típico es el **glóbulo fundido** (*molten globule*): compacto, **conserva la estructura secundaria** pero ha perdido el empaquetamiento de las cadenas laterales (la estructura terciaria). Pasa en proteínas **de más de ~100 residuos** o de **varios dominios** (cada dominio puede desplegarse por su cuenta).
+**Dos estados (N ⇌ D).** En cada momento, cada molécula está **o** nativa **o** desplegada, y nunca a medias. El desplegamiento es **cooperativo**, de todo o nada: en cuanto se rompe una parte, se cae todo, como un castillo de naipes. Es lo que hacen casi todas las proteínas **pequeñas, de un solo dominio y de menos de ~100 residuos** (CI2, Sso7d, SH3…).
+
+**Tres estados (N ⇌ I ⇌ D).** Entre N y D aparece una forma intermedia estable, el **intermediario (I)**, que llega a acumularse en la disolución. El más típico es el **glóbulo fundido** (*molten globule*): es compacto y **conserva la estructura secundaria** (las hélices y las láminas), pero ha perdido el empaquetamiento fino de las cadenas laterales (la **estructura terciaria**). Pasa en proteínas **de más de ~100 residuos** o de **varios dominios**, porque cada dominio puede desplegarse por su cuenta.
 
 [[IMG img/emm09/c9_estados.jpg 70% fija]]
 <p class="cap">Arriba a la izquierda: dos estados, fracción nativa frente a urea del silvestre (azul) y de un mutante desestabilizado (rojo, la curva se desplaza a menos urea). A la derecha: poblaciones en tres estados, con el intermediario (naranja) que aparece entre N (verde) y D (rojo). Abajo, en 3D y con los mismos colores: CI2 nativa (verde), un intermediario que solo conserva la hélice (naranja con la hélice en morado) y la cadena desplegada (rojo). CI2 es de dos estados: el intermediario solo ilustra el concepto.</p>
 
-**Cómo se sabe si son dos estados (lo que se pregunta):**
+**Cómo se sabe si son dos estados** (es lo que se pregunta en el examen):
 
-1. **Distintas técnicas dan la misma curva.** Si la fluorescencia (terciaria), el CD a 222 nm (secundaria) y cualquier otra sonda dan curvas normalizadas **superpuestas**, con la misma Tm o Cm, solo hay N y D. Si **no coinciden**, hay intermediario (EX-2).
-2. **DSC**: en dos estados la entalpía calorimétrica (área del pico) es **igual** a la de van't Hoff (forma del pico).
-3. **Cinética**: un diagrama de Chevron en forma de **V** (apartado 8.5).
+1. **Distintas técnicas dan la misma curva.** Cada técnica «mira» una cosa distinta. La fluorescencia del Trp ve la estructura **terciaria**, y el CD a 222 nm, la **secundaria** (apartado 3.1). Si las curvas normalizadas **se superponen** (misma Tm o Cm), la secundaria y la terciaria se pierden a la vez: solo hay N y D. Si **no coinciden** (por ejemplo, la terciaria se pierde antes que la secundaria), existe un intermediario con secundaria pero sin terciaria (EX-2).
+2. **Calorimetría (DSC)**: en dos estados, el calor medido directamente (ΔH<sub>cal</sub>, el área del pico) es **igual** al que se deduce de la forma del pico (ΔH<sub>vH</sub>) (apartado 4.1).
+3. **Cinética**: un diagrama de Chevron en forma de **V** (apartado 8.4).
 
 # 3.Estabilidad en el equilibrio: desnaturalización química y térmica <span class="ex">· ha caído en examen</span>
 
+**La estrategia general:** se añade cada vez más urea (o se calienta cada vez más), se mide en cada punto una **señal** que sea distinta para N y para D, y de cómo cambia la señal se saca la fracción desplegada, la K y el ΔG.
+
 ## 3.1 Qué se mide: fluorescencia y CD
 
-Se añade urea (o se calienta) y se sigue una **señal** que distinga N de D:
+Hacen falta señales que **cambien** al desplegarse. Las dos más usadas son:
 
-- **Fluorescencia del Trp**: en el nativo el Trp suele estar **enterrado** y emite a **~330–335 nm**; desplegado queda **expuesto al agua** y el máximo se desplaza al **rojo (~350–355 nm)**. La intensidad puede **bajar o subir**: depende de qué grupos apagan el Trp en el nativo (en el citocromo c, el **hemo** lo apaga en el nativo y la intensidad **sube** al desplegar). Ojo: la intensidad no siempre disminuye; lo fiable es el **desplazamiento de λ<sub>max</sub>**, no el sentido del cambio de intensidad (Tema 3).
-- **CD en el UV lejano**: la hélice da mínimos a **208 y 222 nm**; el desplegado, un mínimo hacia **198 nm**. Se sigue la elipticidad a **222 nm**.
+- **Fluorescencia del Trp** (Tema 3). El triptófano emite luz, y el color de esa luz depende de su entorno. En el nativo suele estar **enterrado** en el interior apolar de la proteína y emite hacia **330–335 nm**. Al desplegarse queda **rodeado de agua** y su máximo se desplaza al **rojo (~350–355 nm)**. La intensidad, en cambio, puede **bajar o subir**, según qué grupos «apagaban» el Trp en el nativo (en el citocromo c, el **hemo** lo apaga en el nativo y la intensidad **sube** al desplegar). Ojo: lo fiable es el **desplazamiento de λ<sub>max</sub>**, no el sentido del cambio de intensidad.
+- **Dicroísmo circular (CD) en el UV lejano** (Tema 3). Ve la **estructura secundaria**. La hélice α da dos mínimos, a **208 y 222 nm**; la cadena desplegada, un mínimo hacia **198 nm**. Basta con seguir la señal a **222 nm**: al desplegarse, la hélice se pierde y la señal se hace menos negativa.
 
 [[IMG img/emm09/c9_espectros.jpg 84% fija]]
 <p class="cap">Arriba: espectros de emisión del Trp (izquierda) y de CD (centro) de 0 M (azul) a 6 M de urea (rojo). Derecha: las dos señales, normalizadas, coinciden (dos estados). Abajo, en 3D: CI2 nativa (verde) con el Trp24 enterrado (azul) y la cadena desplegada (rojo) con el Trp24 expuesto al agua.</p>
 
 ## 3.2 De la señal a K y a ΔG
 
-En la zona de transición, la señal **Y** es la media de la del nativo (**Y<sub>F</sub>** o Y<sub>N</sub>) y la del desplegado (**Y<sub>UF</sub>**), pesadas por sus fracciones. Si α es la fracción desplegada:
+En la zona de la transición hay una mezcla de moléculas nativas y desplegadas. La señal que se mide (**Y**) es la **media** de la señal del nativo (**Y<sub>F</sub>**, de *folded*) y la del desplegado (**Y<sub>UF</sub>**, de *unfolded*), cada una pesada por cuántas moléculas hay. Si la señal está justo a mitad de camino entre Y<sub>F</sub> e Y<sub>UF</sub>, la mitad de las moléculas está desplegada.
+
+Si α es la fracción desplegada (de 0 a 1):
 
 **Y = (1 − α)·Y<sub>F</sub> + α·Y<sub>UF</sub> → α = (Y<sub>F</sub> − Y)/(Y<sub>F</sub> − Y<sub>UF</sub>)**
 
-**K<sub>P</sub> = [N]/[D] = (1 − α)/α**  y  **ΔG<sub>P</sub> = −RT·ln K<sub>P</sub>**
+Con α ya se tiene la constante de **desplegamiento** y su ΔG:
 
-La constante de **desplegamiento** es la inversa: **K<sub>D</sub> = [D]/[N] = (Y<sub>F</sub> − Y)/(Y − Y<sub>UF</sub>)** (la fórmula de Diciembre 2019) y **ΔG<sub>D</sub> = −RT·ln K<sub>D</sub> = −ΔG<sub>P</sub>**.
+**K<sub>D</sub> = [D]/[N] = α/(1 − α) = (Y<sub>F</sub> − Y)/(Y − Y<sub>UF</sub>)** y **ΔG<sub>D</sub> = −RT·ln K<sub>D</sub>**
 
-**Cuidado con los signos.** Si se define K = [N]/[D] (plegamiento), ΔG<sub>P</sub> < 0 cuando el nativo es estable. Si se usa el ΔG de **desplegar**, ΔG > 0 significa nativo estable. En los papers casi siempre se da **ΔG<sub>D</sub>** (de desplegar): **positivo = estable**. En el examen, di siempre cuál usas.
+La de **plegamiento** es la inversa: K<sub>P</sub> = [N]/[D] = 1/K<sub>D</sub>, y ΔG<sub>P</sub> = −ΔG<sub>D</sub>.
 
-**Las líneas base.** Y<sub>F</sub> e Y<sub>UF</sub> **no son constantes**: cambian con la urea o con la temperatura (la fluorescencia baja al calentar aunque no cambie la estructura). Se ajustan **rectas** a las mesetas de antes y de después de la transición y se **extrapolan** a la zona de transición. Sin mesetas claras **no hay líneas base** y la K no tiene sentido (Diciembre 2019).
+**Ejemplo.** Si Y<sub>F</sub> = 100, Y<sub>UF</sub> = 20 y se mide Y = 80: α = (100 − 80)/(100 − 20) = 0,25. Hay un 25 % desplegado, K<sub>D</sub> = 0,25/0,75 = 0,33 y, a 25 °C, ΔG<sub>D</sub> = −8,314 × 298 × ln 0,33 ≈ +2,7 kJ/mol.
+
+**Cuidado con los signos.** Con el ΔG de **desplegar** (ΔG<sub>D</sub>), positivo significa nativo estable. Con el de **plegar** (ΔG<sub>P</sub>), es al revés: negativo significa nativo estable. En los papers casi siempre se da **ΔG<sub>D</sub>**. En el examen, di siempre cuál usas.
+
+**Las líneas base.** Y<sub>F</sub> e Y<sub>UF</sub> **no son constantes**: cambian algo con la urea o con la temperatura aunque la estructura no cambie (por ejemplo, la fluorescencia baja al calentar). Por eso se ajustan **rectas** a las mesetas de antes y de después de la transición, y se **prolongan** hasta la zona de transición para saber qué valdrían Y<sub>F</sub> e Y<sub>UF</sub> en cada punto. **Sin mesetas claras no hay líneas base**, y la K no tiene sentido (es justo lo que había que ver en EX-1).
 
 [[IMG img/emm09/c9_termica.jpg 70% fija]]
 <p class="cap">Arriba a la izquierda: desnaturalización térmica seguida por fluorescencia, con las líneas base del nativo (verde) y del desplegado (rojo), cada una con su pendiente; la Tm es donde K = 1. A la derecha: un ligando que se une al nativo lo estabiliza y desplaza la curva a mayor temperatura (rojo). Abajo, en 3D: la mioglobina (1A6M) con su hemo (rojo), un ligando que la hace más estable que la apomioglobina.</p>
 
 ## 3.3 Desnaturalización química: ΔG en agua, valor m y Cm
 
-Con K solo se puede calcular ΔG en la **zona de transición** (entre ~10 y 90 % desplegado; fuera, el error es enorme). Para saber la estabilidad **sin urea** se usa la **extrapolación lineal**:
+**El problema.** Lo que interesa es la estabilidad de la proteína **en agua, sin urea**. Pero sin urea casi todo está nativo (K diminuta) y no se puede medir. Solo se puede calcular ΔG en la **zona de transición** (entre ~10 y 90 % desplegado); fuera de ella, el error es enorme.
+
+**La solución: extrapolar.** En la zona de transición, ΔG<sub>D</sub> baja **en línea recta** al aumentar la urea. Se calcula ΔG<sub>D</sub> en varios puntos, se traza la recta y se **prolonga hasta 0 M**:
 
 **ΔG<sub>D</sub> = ΔG<sub>D</sub><sup>H₂O</sup> − m·[urea]**
 
-- **ΔG<sub>D</sub><sup>H₂O</sup>**: la estabilidad en agua (ordenada en el origen). Valores típicos: **20–60 kJ/mol** a 25 °C. Es **poco**: el equivalente a unos pocos puentes de H.
-- **m**: la pendiente (kJ mol⁻¹ M⁻¹). Es **proporcional a la superficie que se expone** al desplegar, que a su vez depende del **tamaño** de la proteína. Un mutante que no cambia la forma del desplegamiento tiene la **misma m**.
-- **C<sub>m</sub> = ΔG<sub>D</sub><sup>H₂O</sup>/m**: la concentración de urea a la que la mitad está desplegada (ΔG = 0).
+- **ΔG<sub>D</sub><sup>H₂O</sup>** (donde la recta corta el eje, a 0 M) es la **estabilidad en agua**. Valores típicos: **20–60 kJ/mol** a 25 °C. Es **muy poco**, el equivalente a unos pocos puentes de H.
+- **m** (la pendiente, en kJ mol⁻¹ M⁻¹) dice **cuánto desestabiliza cada molar de urea**. Como la urea actúa sobre la superficie que se expone al desplegar, **m es proporcional a esa superficie** y, por tanto, al **tamaño** de la proteína. Un mutante que se despliega igual que el silvestre tiene la **misma m**.
+- **C<sub>m</sub> = ΔG<sub>D</sub><sup>H₂O</sup>/m** es la concentración de urea a la que la mitad está desplegada (ΔG = 0, K = 1). Es el **punto medio** de la curva.
 
 [[IMG img/emm09/c9_dG.jpg 72% fija]]
 <p class="cap">Arriba: curva de urea seguida por una señal (izquierda) y ΔG<sub>D</sub> calculado en la zona útil y extrapolado a 0 M (derecha): ΔG<sub>H₂O</sub> ≈ 19 kJ/mol, m ≈ 5,6 kJ mol⁻¹ M⁻¹, C<sub>m</sub> = 3,3 M. Abajo, en 3D: CI2 con las cadenas laterales apolares en naranja, enterradas en el nativo y expuestas en el desplegado. La superficie que se expone es lo que mide m.</p>
 
-**Comparar mutantes.** Lo que se pregunta es **ΔΔG = ΔG<sub>silvestre</sub> − ΔG<sub>mutante</sub>**. Si la m es parecida, lo más fiable es **ΔΔG ≈ ⟨m⟩·ΔC<sub>m</sub>** (la extrapolación a 0 M tiene mucho error). Un mutante que **cambia mucho la m** es sospechoso: o el desplegamiento ya no es de dos estados, o el ajuste está mal (propuesto P1).
+**Comparar mutantes.** Si se cambia un aminoácido, ¿la proteína es más o menos estable? Se calcula **ΔΔG = ΔG<sub>silvestre</sub> − ΔG<sub>mutante</sub>**. Si la m de los dos es parecida, lo más fiable es **ΔΔG ≈ ⟨m⟩·ΔC<sub>m</sub>** (la m media por la diferencia de C<sub>m</sub>), porque la extrapolación a 0 M tiene mucho error. Un mutante que **cambia mucho la m** es sospechoso: o ya no se despliega en dos estados, o el ajuste está mal (propuesto P1).
 
 ## 3.4 Desnaturalización térmica: Tm
 
-Con temperatura, la **Tm** es la temperatura a la que **[N] = [D]** (K = 1, ΔG = 0). Un mutante desestabilizado tiene **menos Tm**; un ligando que se une **al nativo** la **sube**. Requisitos para que la Tm sea **termodinámica**:
+Si en vez de urea se usa calor, el equivalente a la C<sub>m</sub> es la **Tm** (temperatura de *melting*, de fusión): la temperatura a la que hay **tantas nativas como desplegadas** (K = 1, ΔG = 0). Cuanto más alta la Tm, más calor aguanta la proteína. Un mutante desestabilizado tiene **menos Tm**; un ligando que se une **al nativo** la **sube**, porque «sujeta» la forma nativa (figura anterior, derecha).
 
-1. **Reversible**: al enfriar se recupera la señal del nativo. Si la proteína **agrega** o se modifica químicamente, no hay equilibrio y la Tm es solo **aparente** (depende de la velocidad de calentamiento y de la concentración).
-2. **Mesetas** antes y después para trazar las líneas base.
-3. Si el sistema es un **oligómero** (como la triple hélice del colágeno), la Tm **depende de la concentración**.
+Para que la Tm signifique algo termodinámico se tienen que cumplir tres condiciones:
+
+1. **Reversible**: al enfriar, la proteína se vuelve a plegar y se recupera la señal del nativo. Si la proteína **agrega** (las cadenas desplegadas se pegan entre sí) o se modifica químicamente, no hay equilibrio, y la Tm es solo **aparente**: depende de lo rápido que se caliente y de la concentración.
+2. **Mesetas** antes y después de la transición, para trazar las líneas base.
+3. Si es un **oligómero** (varias cadenas que se separan al desplegarse, como la triple hélice del colágeno), la Tm **depende de la concentración**.
 
 # 4.Calorimetría diferencial de barrido (DSC) <span class="ex">· ha caído en examen</span>
 
 ## 4.1 Qué se mide
 
-Dos células, una con la **muestra** y otra con el **tampón** (referencia), se calientan a la misma velocidad. El aparato mide la **potencia extra** que hay que dar a la muestra para que su temperatura suba igual: eso es la **capacidad calorífica de exceso, C<sub>p</sub>** frente a T. Al desplegarse, la proteína **absorbe calor** (rompe interacciones): aparece un **pico endotérmico**.
+Desplegar una proteína **absorbe calor**, porque hay que romper sus interacciones. La DSC mide directamente ese calor mientras se calienta la muestra.
+
+**El aparato.** Tiene dos células: una con la **muestra** (proteína en tampón) y otra con **solo tampón** (la referencia). Las dos se calientan a la misma velocidad. Cuando la proteína empieza a desplegarse, la célula de la muestra «se come» calor y el aparato tiene que darle **potencia extra** para que no se quede atrás. Esa potencia extra, dividida por la velocidad de calentamiento, es la **capacidad calorífica de exceso, C<sub>p</sub>**, y se representa frente a T. El resultado (el **termograma**) es un **pico** hacia arriba (**endotérmico**, que absorbe calor) justo donde se despliega la proteína.
 
 **De un termograma se sacan cuatro cosas:**
 
-- **T<sub>m</sub>**: el **máximo** del pico (en dos estados).
-- **ΔH<sub>cal</sub>**: el **área** bajo el pico (con la línea base restada). Es una medida **directa**, sin modelo.
-- **ΔC<sub>p</sub>**: el **salto** entre la línea base de antes (nativo) y la de después (desplegado). Es **positivo**: el desplegado expone grupos apolares que ordenan el agua a su alrededor, y esa agua «absorbe» calor.
-- **ΔH<sub>vH</sub>** (van't Hoff): sale de la **forma** del pico (lo estrecho que es). Si **ΔH<sub>cal</sub> = ΔH<sub>vH</sub>**, el despliegue es de **dos estados**. Si ΔH<sub>cal</sub>/ΔH<sub>vH</sub> > 1, hay **intermediarios** (o varios dominios); si < 1, hay **oligómeros** que se despliegan juntos.
+- **T<sub>m</sub>**: la temperatura del **máximo** del pico (en dos estados).
+- **ΔH<sub>cal</sub>**: el **área** bajo el pico, después de restar la línea base. Es el calor total de desplegar, medido **directamente**, sin suponer ningún modelo.
+- **ΔC<sub>p</sub>**: el **escalón** entre la línea base de antes (nativo) y la de después (desplegado). Siempre es **positivo**. El desplegado expone grupos apolares, que ordenan el agua a su alrededor, y esa agua ordenada hace falta calentarla más (absorbe más calor por grado).
+- **ΔH<sub>vH</sub>** (de van't Hoff): sale de la **forma** del pico, de lo estrecho que es. Un pico estrecho significa una transición muy cooperativa. Si **ΔH<sub>cal</sub> = ΔH<sub>vH</sub>**, el despliegue es de **dos estados**. Si ΔH<sub>cal</sub>/ΔH<sub>vH</sub> > 1, hay **intermediarios** (o varios dominios); si es < 1, hay **oligómeros** que se despliegan juntos.
 
-A partir de Tm, ΔH y ΔC<sub>p</sub> se calcula ΔG a cualquier T (apartado 5), y con la **función de partición** se pueden deconvolucionar picos de varios estados.
+Con Tm, ΔH y ΔC<sub>p</sub> se puede calcular ΔG a cualquier temperatura (apartado 5). Con un análisis más fino (la **función de partición**) se pueden separar picos de varios estados.
 
 [[IMG img/emm09/c9_dsc.jpg 78% fija]]
 <p class="cap">Arriba a la izquierda: termograma de dos estados, con T<sub>m</sub> en el máximo, el área (rojo) = ΔH y el salto de línea base = ΔC<sub>p</sub>. A la derecha: la prueba de reversibilidad, volviendo a calentar: si se despliega reversiblemente el pico vuelve a salir (discontinua roja); si agrega, aparece calor desprendido (exotérmico) y en la segunda subida no hay pico (gris). Abajo, en 3D: el agua ordenada (azul claro) alrededor de los grupos apolares expuestos de una cadena desplegada, el origen de ΔC<sub>p</sub> > 0 (izquierda), y un agregado de cadenas desplegadas (derecha).</p>
 
+**Cómo se comprueba la reversibilidad:** se calienta, se enfría y se **vuelve a calentar**. Si el pico vuelve a salir igual, el despliegue es reversible y los números valen.
+
 ## 4.2 Errores típicos al leer una DSC
 
-- **«Más área (más ΔH) = más estable».** **Falso**. La estabilidad es **ΔG**, no ΔH: **ΔG = ΔH − TΔS**, y ΔH y TΔS son enormes y **se compensan** (apartado 5). Lo que dice directamente «más estable» en una DSC es una **Tm más alta**.
-- **Picos hacia abajo** = procesos **exotérmicos**: en una proteína suele ser la **agregación**, no el desplegamiento.
-- **Línea base que cae sin parar** a alta T: la proteína **precipita**.
-- **Varios picos**: varios dominios que se despliegan por separado, intermediarios o mezcla de especies.
-- **No reversible**: la Tm es aparente y ΔG no se puede calcular.
+- **«Más área (más ΔH) = más estable».** **Falso**. La estabilidad es **ΔG**, no ΔH. Como **ΔG = ΔH − TΔS**, y ΔH y TΔS son números enormes que **se compensan** casi del todo (apartado 5), un ΔH grande no dice nada por sí solo. Lo que en una DSC indica directamente «más estable» es una **Tm más alta**.
+- **Picos hacia abajo** = procesos que **desprenden** calor (exotérmicos). En una proteína suele ser la **agregación**, no el desplegamiento.
+- **Línea base que cae sin parar** a alta temperatura: la proteína **precipita**.
+- **Varios picos**: varios dominios que se despliegan por separado, intermediarios o una mezcla de especies.
+- **No reversible**: la Tm es aparente y no se puede calcular ΔG.
 
 # 5.La curva de estabilidad <span class="bx">· base para el examen</span>
 
-Con la ecuación de Gibbs-Helmholtz y un ΔC<sub>p</sub> constante:
+**La pregunta:** ¿cómo cambia la estabilidad (ΔG<sub>D</sub>) con la temperatura? Parece lógico que una proteína sea más estable cuanto más fría esté, pero no es así: **también se despliega con el frío**.
+
+ΔH y ΔS de desplegar no son constantes: los dos **cambian con la temperatura**, y lo que los hace cambiar es el ΔC<sub>p</sub> de la DSC. Al calentar crece TΔS y gana el desplegado. Al enfriar mucho, ΔH se hace cada vez más pequeño (incluso negativo) y deja de compensar. El resultado es que ΔG<sub>D</sub> frente a T tiene forma de **parábola invertida**, y la proteína solo es estable (ΔG > 0) en una **ventana** de temperaturas.
+
+La ecuación de Gibbs-Helmholtz (con ΔC<sub>p</sub> constante) permite dibujar esa curva con los tres números de la DSC:
 
 **ΔG<sub>D</sub>(T) = ΔH<sub>m</sub>·(1 − T/T<sub>m</sub>) + ΔC<sub>p</sub>·[(T − T<sub>m</sub>) − T·ln(T/T<sub>m</sub>)]**
 
-La curva es una **parábola invertida**: la proteína solo es estable (ΔG > 0) en una ventana de temperaturas.
+donde ΔH<sub>m</sub> es el ΔH de desplegar a la Tm. Los puntos importantes de la curva:
 
-- **T<sub>m</sub>**: desnaturalización por **calor** (ΔG = 0 a alta T).
-- **T<sub>f</sub>** (o T<sub>c</sub>): desnaturalización por **frío** (ΔG = 0 a baja T, muchas veces por debajo de 0 °C).
-- **T<sub>S</sub>**: **máxima estabilidad** (ΔS = 0, el máximo de la parábola).
+- **T<sub>m</sub>**: desnaturalización por **calor** (el corte con ΔG = 0 a alta T).
+- **T<sub>f</sub>** (o T<sub>c</sub>): desnaturalización por **frío** (el corte con ΔG = 0 a baja T; muchas veces por debajo de 0 °C, y por eso no se suele ver).
+- **T<sub>S</sub>**: temperatura de **máxima estabilidad** (el máximo de la parábola, donde ΔS = 0).
 - **T<sub>H</sub>**: donde ΔH = 0.
 
 [[IMG img/emm09/c9_estab.jpg 92% fija]]
 <p class="cap">Izquierda: ΔH, TΔS y ΔG de desplegar frente a T (como en las gráficas de Makhatadze y Privalov): ΔH y TΔS valen cientos de kJ/mol y se compensan; ΔG es la pequeña diferencia. Derecha: la curva de estabilidad de una proteína con T<sub>m</sub> = 65 °C, ΔH<sub>m</sub> = 400 kJ/mol y ΔC<sub>p</sub> = 7 kJ mol⁻¹ K⁻¹: T<sub>S</sub> ≈ 12 °C, T<sub>H</sub> ≈ 8 °C y T<sub>f</sub> ≈ −37 °C; a 25 °C, ΔG ≈ 30 kJ/mol.</p>
 
-**Lo que hay que retener:** ΔG(25 °C) es de solo **20–60 kJ/mol**, la diferencia entre dos números enormes. Por eso **una sola mutación** (un ΔΔG de 5–15 kJ/mol) puede desplegar una proteína, y por eso **ΔH no mide la estabilidad**.
+**Lo que hay que retener:** ΔG a 25 °C es de solo **20–60 kJ/mol**, y sale de **restar dos números enormes** (ΔH y TΔS, de cientos de kJ/mol). Por eso las proteínas son **marginalmente estables**: **una sola mutación** (un ΔΔG de 5–15 kJ/mol) puede desplegarlas. Y por eso **ΔH no mide la estabilidad**.
 
 # 6.Qué estabiliza el nativo <span class="nx">· no ha caído</span>
 
 ## 6.1 Contribuciones mayoritarias y minoritarias
 
-**Falacia de la aditividad**: no se puede sumar «lo que aporta cada interacción», porque cada una cambia el entorno de las demás y porque en el desplegado también se forman interacciones (con el agua). Con esa advertencia, el balance aproximado es:
+¿Qué «fuerzas» mantienen plegada a la proteína? Antes de contestar, una advertencia (la **falacia de la aditividad**): no se puede medir lo que aporta cada interacción por separado y sumarlo, porque cada una cambia el entorno de las demás, y porque en el desplegado también se forman interacciones (con el agua). Con esa advertencia, el balance aproximado es:
 
 **ΔG<sub>D</sub> ≈ ΔG<sub>hidrófobo</sub> + ΔG<sub>puentes de H</sub> + ΔG<sub>vdW</sub> − TΔS<sub>conf</sub>**
 
-- **Efecto hidrófobo**: el que más **estabiliza**. Enterrar grupos apolares libera el agua ordenada a su alrededor. Energías de transferencia del orden de **~150 J por Å²** de superficie apolar enterrada.
-- **Puentes de H** (distancia D···A de **1,5–3,3 Å** según Wendler 2010; los fuertes, ~2,8–3,0 Å entre N y O) y **van der Waals** (fuerzas de London, Keesom y Debye; potencial de Lennard-Jones): cada uno aporta poco, pero hay cientos y el empaquetamiento del nativo es casi perfecto.
-- **Entropía conformacional**: la que más **desestabiliza**. La cadena desplegada tiene muchísimas conformaciones; el nativo, una.
-- **Minoritarias (≲ 10 kJ/mol en total)**: electrostática, **puentes salinos**, interacciones **catión-π** y **π-π** (como en la barnasa, 1A2P), y el **dipolo de la hélice** (Baker 2015): una carga negativa en el extremo N (N-cap) y una positiva en el C la estabilizan.
+- **Efecto hidrófobo**: el que más **estabiliza**. Los grupos apolares (cadenas de Leu, Ile, Val, Phe…) obligan al agua de su alrededor a ordenarse. Al **enterrarlos** dentro de la proteína, esa agua queda libre y gana desorden, y eso favorece el plegamiento. Aporta del orden de **~150 J por Å²** de superficie apolar enterrada.
+- **Puentes de H** (distancia D···A de **1,5–3,3 Å**; los fuertes, de ~2,8–3,0 Å entre N y O) y **van der Waals** (atracciones débiles entre átomos muy próximos; potencial de Lennard-Jones). Cada uno aporta poco, pero hay cientos, y en el nativo los átomos encajan casi a la perfección.
+- **Entropía conformacional**: la que más **desestabiliza**. La cadena desplegada tiene muchísimas formas posibles; el nativo, una. Plegarse obliga a «renunciar» a ese desorden.
+- **Minoritarias (≲ 10 kJ/mol en total)**: electrostática, **puentes salinos** (un + y un − enfrentados), interacciones **catión-π** y **π-π** (como en la barnasa, 1A2P), y el **dipolo de la hélice** (Baker 2015): una hélice es como un pequeño imán eléctrico, y una carga negativa en su extremo N (N-cap) o una positiva en el C la estabilizan.
 
 [[IMG img/emm09/c9_contrib.jpg 74% fija]]
 <p class="cap">Arriba: balance de las contribuciones a ΔG de desplegar (positivo = estabiliza el nativo). Son órdenes de magnitud, no medidas de una proteína concreta. Abajo, en 3D: CI2 con su núcleo hidrófobo (naranja), los puentes de H de la cadena principal (azul claro) y sus puentes salinos (morado).</p>
 
 ## 6.2 El agua <span class="nx">· solo leer</span>
 
-Conviene recordar los **modelos de agua** (tetraédrica, con puentes de H que se forman y rompen en ps), el mecanismo de **Grotthuss** de transporte del protón y la **tabla de interacciones agua–soluto**. Lo que necesitas es la idea: el agua alrededor de un grupo apolar está **más ordenada**; al enterrar ese grupo se libera (gana entropía), y por eso el efecto hidrófobo es **entrópico** a temperatura ambiente.
+El agua forma una red **tetraédrica** de puentes de H que se rompen y se rehacen en picosegundos. Por esa red el protón «salta» de molécula en molécula (mecanismo de **Grotthuss**). Lo que necesitas es la idea: el agua alrededor de un grupo apolar está **más ordenada**; al enterrar ese grupo se libera (gana entropía), y por eso el efecto hidrófobo es **entrópico** a temperatura ambiente.
 
 # 7.Cómo se pliega: Levinthal y los mecanismos <span class="bx">· base para el examen</span>
 
-**La paradoja de Levinthal.** Si cada residuo tuviera solo unas pocas conformaciones (pongamos 10) y la proteína las probara **todas al azar** a 10⁻¹³ s cada una, una de **100 residuos** tardaría 10¹⁰⁰ × 10⁻¹³ = **10⁸⁷ s**, muchísimo más que la edad del universo (~10¹⁷ s). Las proteínas se pliegan en **µs–s**. Conclusión: **no buscan al azar**: hay **caminos** que llevan al nativo.
+Hasta aquí, el **equilibrio** (cuánto cuesta desplegar). A partir de aquí, el **camino**: cómo llega la cadena desde el desplegado hasta el nativo.
 
-El cálculo se hace con una proteína de **100 residuos** (unos 11 kDa); el número exacto depende de cuántas conformaciones se asignan a cada residuo.
+**La paradoja de Levinthal.** Supón que cada residuo pudiera estar solo en unas pocas conformaciones (pongamos 10) y que la proteína las probara **todas al azar**, a 10⁻¹³ s cada una. Una proteína de **100 residuos** tiene 10¹⁰⁰ combinaciones, y tardaría 10¹⁰⁰ × 10⁻¹³ = **10⁸⁷ s**, muchísimo más que la edad del universo (~10¹⁷ s). Pero las proteínas reales se pliegan en **µs–s**. Conclusión: **no buscan al azar**; hay **caminos** que llevan al nativo, y cada paso bien dado se «guarda». (El número exacto depende de cuántas conformaciones se asignan a cada residuo, pero la conclusión es la misma.)
 
-**Mecanismos propuestos:**
+**Mecanismos propuestos** (tres formas de imaginar ese camino):
 
-- **Bastidor** (*framework*): primero se forma la **estructura secundaria** local (hélices, horquillas) y después se ensambla.
-- **Colapso hidrofóbico**: primero la cadena se **compacta** (glóbulo fundido) para enterrar lo apolar, y dentro se forma la secundaria.
-- **Nucleación-condensación** (el que mejor explica las proteínas de dos estados como CI2): se forma un **núcleo** pequeño, con algo de secundaria y algo de contactos de largo alcance **a la vez**, y el resto «condensa» alrededor.
+- **Bastidor** (*framework*): primero se forma la **estructura secundaria** local (hélices, horquillas), cada trozo por su cuenta, y después esas piezas se ensamblan.
+- **Colapso hidrofóbico**: primero la cadena se **compacta** de golpe para esconder lo apolar del agua (como una bola desordenada, el glóbulo fundido), y dentro de esa bola se va formando la estructura secundaria.
+- **Nucleación-condensación** (el que mejor explica las proteínas de dos estados, como CI2): se forma un **núcleo** pequeño, con algo de estructura secundaria y algunos contactos lejanos **a la vez**, y el resto de la proteína se «condensa» alrededor rápidamente.
 
 [[IMG img/emm09/c9_mecan.jpg 92% fija]]
 <p class="cap">Izquierda: los tres mecanismos como caminos en un plano «estructura secundaria frente a compactación»: bastidor (rojo, primero secundaria), colapso hidrofóbico (naranja, primero compactación) y nucleación-condensación (verde, las dos a la vez). Derecha, en 3D: CI2 con la hélice (rojo), que forma el núcleo junto con el colapso, y las hebras β (azul claro), que condensan alrededor.</p>
 
 # 8.Cinética de plegamiento <span class="ex">· ha caído en examen</span>
 
+**Lo mínimo de cinética.** La termodinámica dice **adónde** se llega (cuántas moléculas hay de N y de D al final). La cinética dice **cómo de rápido**. La rapidez se mide con una **constante de velocidad k** (en s⁻¹). Por ejemplo, k = 10 s⁻¹ significa que el proceso tarda del orden de 1/k = 0,1 s. Hay dos:
+
+- **k<sub>P</sub>**: velocidad de **plegamiento** (D → N).
+- **k<sub>D</sub>**: velocidad de **desplegamiento** (N → D).
+
+Las dos están relacionadas con el equilibrio: **K = k<sub>P</sub>/k<sub>D</sub>** (con K de plegamiento). Una proteína estable se pliega deprisa y se despliega despacio.
+
 ## 8.1 Medir reacciones rápidas
 
-El plegamiento de una proteína pequeña tarda **ms o menos**: no da tiempo a mezclar a mano. Técnicas:
+El plegamiento de una proteína pequeña tarda **milisegundos o menos**: no da tiempo a mezclar a mano. Hacen falta aparatos especiales. El «**tiempo muerto**» de cada uno es lo que tarda en mezclar: lo que pase antes no se ve.
 
-- **Flujo detenido** (*stopped-flow*): dos jeringas mezclan en ~1 ms la proteína desplegada (en urea) con tampón (o la nativa con urea); el flujo se **para** y se sigue la señal (fluorescencia, CD) en la cubeta. Tiempo muerto ~**ms**.
-- **Flujo continuo**: la mezcla fluye por un tubo y cada distancia es un tiempo. Tiempo muerto ~**µs**.
+- **Flujo detenido** (*stopped-flow*): dos jeringas empujadas a la vez mezclan en ~1 ms la proteína desplegada (en mucha urea) con tampón, de modo que la urea se diluye y la proteína empieza a plegarse. El flujo se **para** y se sigue la señal (fluorescencia, CD) en la cubeta. Tiempo muerto ~**ms**.
+- **Flujo continuo**: la mezcla fluye sin parar por un tubo, y cada distancia a lo largo del tubo corresponde a un tiempo. Tiempo muerto ~**µs**.
 - **Salto de presión**: ~**ms**.
-- **Salto de temperatura** (*T-jump*, con un láser que calienta en ns): ~**ns**.
+- **Salto de temperatura** (*T-jump*, con un láser que calienta la muestra en nanosegundos): ~**ns**.
 
-La señal sigue una exponencial **Y(t) = Y<sub>∞</sub> + A·e<sup>−k<sub>obs</sub>·t</sup>**, de la que se saca **k<sub>obs</sub>**. En dos estados, **k<sub>obs</sub> = k<sub>P</sub> + k<sub>D</sub>** (la suma de plegamiento y desplegamiento, siempre, sea cual sea la dirección en que se mezcle).
+La señal cambia con el tiempo siguiendo una **exponencial**:
+
+**Y(t) = Y<sub>∞</sub> + A·e<sup>−k<sub>obs</sub>·t</sup>**
+
+donde Y<sub>∞</sub> es la señal final, A cuánto cambia y **k<sub>obs</sub>** (la constante observada) lo rápido que cambia. En dos estados, **k<sub>obs</sub> = k<sub>P</sub> + k<sub>D</sub>**. Ojo: es siempre la **suma**, tanto si se mezcla para plegar como para desplegar, porque lo que se ve es lo rápido que el sistema llega al equilibrio, y a eso contribuyen las dos reacciones.
 
 ## 8.2 Eyring y el estado de transición
 
-**ln k<sub>P</sub> = λ − ΔG<sub>P</sub><sup>‡</sup>/RT** (λ incluye el factor preexponencial). El **estado de transición (ET‡)** es la configuración de máxima energía en el camino D → N. Por el postulado de **Hammond**, el ET se parece más al estado del que está más cerca en energía.
+Para pasar de D a N, la proteína tiene que superar una **barrera de energía**, como una bola que tiene que subir una colina antes de caer al valle del otro lado. La cima de esa colina es el **estado de transición (ET‡)**: la conformación de **máxima energía** del camino, por la que tienen que pasar todas las moléculas. Dura picosegundos, así que no se puede ver directamente. Cuanto más alta la barrera (ΔG<sup>‡</sup>), más lenta la reacción.
+
+La ecuación de Eyring relaciona la velocidad con la altura de la barrera:
+
+**ln k<sub>P</sub> = λ − ΔG<sub>P</sub><sup>‡</sup>/RT**
+
+donde λ es una constante (incluye el factor preexponencial) y ΔG<sub>P</sub><sup>‡</sup> es la altura de la barrera de plegamiento. Según el postulado de **Hammond**, el ET **se parece más** al estado que tiene más cerca en energía.
 
 ## 8.3 βT (o α de Tanford): dónde está el estado de transición
 
-El ET expone **una parte** de la superficie que expone el desplegado. Esa fracción es:
+**La pregunta:** ¿el ET se parece más al desplegado (aún «abierto») o al nativo (ya compacto)?
+
+La urea actúa sobre la superficie expuesta (apartado 3.3): el valor m mide cuánta superficie se expone al pasar de N a D. Pues bien, la urea también cambia la velocidad, y de cuánto la cambia se saca cuánta superficie expone **el ET** comparado con el desplegado. Esa fracción es β<sub>T</sub>:
 
 **β<sub>T</sub> = m<sub>P</sub><sup>‡</sup>/(m<sub>P</sub><sup>‡</sup> − m<sub>D</sub><sup>‡</sup>) = m<sub>P</sub><sup>‡</sup>/m**
 
-con m<sub>P</sub><sup>‡</sup> y m<sub>D</sub><sup>‡</sup> las pendientes de las dos ramas del Chevron (de signos opuestos). **β<sub>T</sub> ≈ 0**: ET parecido al desplegado; **β<sub>T</sub> ≈ 1**: parecido al nativo (compacto). En la mayoría de proteínas sale **0,6–0,9**: el ET ya es bastante compacto.
+con m<sub>P</sub><sup>‡</sup> y m<sub>D</sub><sup>‡</sup> las pendientes de las dos ramas del Chevron (apartado 8.4; tienen signos opuestos).
+
+- **β<sub>T</sub> ≈ 0**: el ET expone casi tanta superficie como el desplegado; se parece a D.
+- **β<sub>T</sub> ≈ 1**: el ET está casi tan enterrado como el nativo; se parece a N.
+- En la mayoría de proteínas sale **0,6–0,9**: el ET ya es bastante compacto.
 
 [[IMG img/emm09/c9_energia.jpg 82% fija]]
 <p class="cap">Izquierda: diagrama de energía libre del plegamiento, con la barrera de plegamiento (ΔG<sub>P</sub><sup>‡</sup>, azul), la de desplegamiento (ΔG<sub>D</sub><sup>‡</sup>, rojo) y la estabilidad (ΔG<sub>P</sub>, verde). Derecha: perfiles con el ET cerca del desplegado (β<sub>T</sub> ≈ 0,2, rojo), en medio (negro) o cerca del nativo (β<sub>T</sub> ≈ 0,8, azul).</p>
 
 ## 8.4 El diagrama de Chevron
 
-Se mide k<sub>obs</sub> a **muchas concentraciones de urea** (plegando a poca urea, desplegando a mucha) y se representa **ln k<sub>obs</sub> frente a [urea]**:
+**Qué es.** Es la gráfica clave de la cinética de plegamiento. Se mide k<sub>obs</sub> a **muchas concentraciones de urea**: a poca urea, mezclando para plegar; a mucha urea, mezclando para desplegar. Luego se representa **ln k<sub>obs</sub> frente a [urea]**. Sale una forma de **V** (*chevron* es el galón en V de los uniformes).
 
-- **Rama izquierda** (poca urea): domina **k<sub>P</sub>**, que **baja** al subir la urea (ln k<sub>P</sub> = ln k<sub>P</sub><sup>H₂O</sup> − m<sub>P</sub><sup>‡</sup>[urea]/RT).
-- **Rama derecha** (mucha urea): domina **k<sub>D</sub>**, que **sube** con la urea.
-- **Mínimo**: en la **C<sub>m</sub>** (k<sub>P</sub> = k<sub>D</sub>, K = 1). Debe coincidir con la C<sub>m</sub> del equilibrio.
-- **Dos estados**: forma de **V** con dos ramas rectas. Además, **K = k<sub>P</sub>/k<sub>D</sub>** calculada con las cinéticas da la misma ΔG que el equilibrio, y m = m<sub>P</sub><sup>‡</sup> − m<sub>D</sub><sup>‡</sup>.
-- **Tres estados**: la rama de plegamiento se **curva** a poca urea (***roll-over***): se forma rápido un **intermediario** que se acumula y frena el plegamiento (Brockwell y Radford 2007).
+**Cómo se lee:**
+
+- **Rama izquierda** (poca urea): domina **k<sub>P</sub>** (casi todo se pliega). Al subir la urea el plegamiento se frena, y la rama **baja**: ln k<sub>P</sub> = ln k<sub>P</sub><sup>H₂O</sup> − m<sub>P</sub><sup>‡</sup>[urea]/RT.
+- **Rama derecha** (mucha urea): domina **k<sub>D</sub>** (casi todo se despliega). Al subir la urea el desplegamiento se acelera, y la rama **sube**.
+- **Mínimo**: donde k<sub>P</sub> = k<sub>D</sub>, es decir, K = 1. Es la **C<sub>m</sub>**, y debe coincidir con la C<sub>m</sub> de la curva de equilibrio.
+- **Dos estados**: una **V** con dos ramas rectas. Además, la K calculada con las velocidades (k<sub>P</sub>/k<sub>D</sub>) da el mismo ΔG que el equilibrio, y m = m<sub>P</sub><sup>‡</sup> − m<sub>D</sub><sup>‡</sup>.
+- **Tres estados**: la rama de plegamiento se **curva** a poca urea (***roll-over***). Lo que pasa es que se forma rápido un **intermediario**, que se acumula y frena el paso final al nativo (Brockwell y Radford 2007).
 
 [[IMG img/emm09/c9_chevron.jpg 98% fija]]
 <p class="cap">Izquierda: trazas de replegamiento en flujo detenido a distinta urea final: cuanta más urea, más lento. Centro: Chevron de dos estados (forma de V), con la rama de plegamiento (azul), la de desplegamiento (rojo) y el mínimo en la C<sub>m</sub>. Derecha: Chevron de tres estados, con la curvatura (roll-over) de la rama de plegamiento.</p>
 
-**Resumen de la cinética:** la cinética da **k<sub>P</sub>, k<sub>D</sub>, ΔG<sup>‡</sup>, β<sub>T</sub>** y, midiendo a varias T, **ΔC<sub>p</sub><sup>‡</sup>** (también da β<sub>T</sub>: qué fracción del ΔC<sub>p</sub> ya tiene el ET). Para saber si hay **estructura secundaria** en el ET o en un intermediario hay que medir con **CD**, no solo con fluorescencia.
+**Resumen de la cinética:** la cinética da **k<sub>P</sub>, k<sub>D</sub>, ΔG<sup>‡</sup> y β<sub>T</sub>**. Midiendo a varias temperaturas también da **ΔC<sub>p</sub><sup>‡</sup>**, otra forma de saber qué fracción de la superficie ya está enterrada en el ET. Para saber si el ET o un intermediario tienen **estructura secundaria** hay que medir con **CD**, no solo con fluorescencia.
 
 ## 8.5 Qué decide la velocidad
 
-Datos de proteínas de dos estados:
+En las proteínas de dos estados se ha visto que:
 
 - Suelen ser de **menos de ~100 residuos** (~11 kDa).
-- Las **prolinas** (isomerización cis/trans, lenta) y los **disulfuros** complican la cinética.
-- **No hay correlación** entre el contenido de estructura secundaria y k<sub>P</sub> o β<sub>T</sub>.
-- **Sí la hay con la topología**: el **orden de contacto**.
+- Las **prolinas** (que giran lentamente entre las formas cis y trans) y los **disulfuros** complican la cinética.
+- **No hay relación** entre cuánta estructura secundaria tiene una proteína y lo rápido que se pliega (k<sub>P</sub>) o su β<sub>T</sub>.
+- **Sí la hay con la topología**, es decir, con **qué residuos se tocan** en el nativo. Se mide con el **orden de contacto** (apartado 8.6).
 
 ## 8.6 Orden de contacto y velocidad de plegamiento <span class="ex">· ha caído en examen</span>
 
-El **orden de contacto relativo** (Plaxco, Simons y Baker 1998) mide **lo lejos en la secuencia** que están, en promedio, los residuos que se tocan en el nativo:
+Si en el nativo se tocan residuos que están **cerca en la secuencia** (el 5 con el 8, por ejemplo), es fácil juntarlos: basta con un pequeño giro. Si se tocan residuos **muy lejanos** (el 5 con el 80), hay que «atrapar» un lazo largo de cadena en la posición justa, y eso es mucho menos probable (cuesta mucha entropía). El **orden de contacto relativo** (RCO; Plaxco, Simons y Baker 1998) mide eso: **lo lejos en la secuencia** que están, de media, los residuos que se tocan en el nativo.
 
 **RCO = (1/(L·N))·Σ ΔS<sub>ij</sub>**
 
-con N el número de contactos, ΔS<sub>ij</sub> = |i − j| la separación en secuencia de cada par en contacto y L la longitud de la proteína.
+con N el número de pares en contacto, ΔS<sub>ij</sub> = |i − j| la separación en secuencia de cada par y L la longitud de la proteína. Es decir: se suma la separación de todos los pares, se divide por cuántos pares hay (separación media) y por la longitud (para poder comparar proteínas de distinto tamaño).
 
-- **RCO bajo**: casi todos los contactos son **locales** (i con i+3, i+4: **hélices**). El núcleo se forma con poca pérdida de entropía → **plegamiento rápido**.
-- **RCO alto**: muchos contactos entre residuos **lejanos** en secuencia (**láminas β** con hebras alejadas). Para formarlos hay que fijar un lazo largo (mucha entropía que pagar) → **plegamiento lento**.
+- **RCO bajo**: casi todos los contactos son **locales** (el i con el i+3 o el i+4, como en las **hélices**). Se forman con poca pérdida de entropía → **plegamiento rápido**.
+- **RCO alto**: muchos contactos entre residuos **lejanos** (**láminas β** con hebras alejadas en la secuencia) → **plegamiento lento**.
 
-Por eso las proteínas **todo α** se pliegan, en general, más rápido que las **todo β**, con independencia del tamaño.
+Por eso las proteínas **todo α** se pliegan, en general, más rápido que las **todo β**, sea cual sea su tamaño.
 
 [[IMG img/emm09/c9_co.jpg 74% fija]]
 <p class="cap">Arriba: ln k<sub>f</sub> frente al orden de contacto relativo de 16 proteínas de dos estados. El RCO está calculado sobre cada PDB (contactos entre átomos pesados a < 6 Å); las k<sub>f</sub> son aproximadas, de la bibliografía. r = −0,84. Abajo, en 3D: los contactos entre Cα del λ-represor (todo α, RCO bajo), casi todos locales (azul), y de un dominio Fn3 de la tenascina (todo β, RCO alto), casi todos lejanos en secuencia (rojo).</p>
 
 # 9.Análisis Φ: la estructura del estado de transición <span class="bx">· base para el examen</span>
 
-El ET no se puede «ver» (dura ps), pero se puede saber **qué partes ya están formadas** en él con **mutagénesis**: se cambia un residuo (normalmente por Ala, quitando contactos sin cambiar la cadena principal) y se mide cómo cambian el equilibrio y la cinética.
+**La pregunta:** el ET dura picosegundos y no se puede «ver». ¿Cómo saber **qué partes de la proteína ya están formadas** en él?
+
+**El truco: mutar y medir.** Se cambia un aminoácido (normalmente por Ala, que quita los contactos de la cadena lateral sin tocar la cadena principal) y se miden dos cosas:
+
+- cuánto **se desestabiliza el nativo** (ΔΔG<sub>P</sub>, del equilibrio, apartado 3.3);
+- cuánto **se desestabiliza el ET**, es decir, cuánto sube la barrera (ΔΔG<sub>P</sub><sup>‡</sup>, de la velocidad de plegamiento, apartado 8).
+
+Si la zona de la mutación **ya está formada** en el ET, al quitarle contactos el ET pierde lo mismo que el nativo. Si **aún no está formada**, el ET ni se entera (en él esa zona estaba «suelta» igual que en el desplegado). El cociente es Φ:
 
 **Φ = ΔΔG<sub>P</sub><sup>‡</sup>/ΔΔG<sub>P</sub>**
 
-(el cambio de la barrera de plegamiento dividido entre el cambio de estabilidad)
+(cuánto sube la barrera dividido entre cuánto baja la estabilidad)
 
-- **Φ = 0**: la mutación desestabiliza el nativo pero **no el ET** → en el ET esa zona **aún no está formada** (está como en el desplegado). Solo cambia k<sub>D</sub>.
-- **Φ = 1**: desestabiliza **igual** el ET que el nativo → en el ET esa zona **ya está formada** como en el nativo. Solo cambia k<sub>P</sub>.
-- **Φ intermedio**: formada **a medias** (o mezcla de caminos).
+- **Φ = 0**: la mutación desestabiliza el nativo pero **no el ET** → en el ET esa zona **aún no está formada**. Solo cambia k<sub>D</sub>.
+- **Φ = 1**: desestabiliza **igual** el ET y el nativo → en el ET esa zona **ya está formada** como en el nativo. Solo cambia k<sub>P</sub>.
+- **Φ intermedio**: la zona está formada **a medias** (o hay una mezcla de caminos).
 
-**CI2** (Fersht; ~150 mutaciones): Φ de **0,6–0,8** en el **N-cap de la hélice** y de **0,2–0,5** en el resto del núcleo y en las hebras: **no hay** una parte totalmente formada y otra nada formada, sino un **núcleo difuso** con la hélice algo más formada. Es la prueba del mecanismo de **nucleación-condensación**.
+**El ejemplo clásico: CI2** (Fersht; unas 150 mutaciones). Φ vale **0,6–0,8** en el **N-cap de la hélice** y **0,2–0,5** en el resto del núcleo y en las hebras. Es decir, **no hay** una parte totalmente formada y otra nada formada, sino un **núcleo difuso**, con la hélice algo más formada. Es la prueba del mecanismo de **nucleación-condensación** (apartado 7).
 
 [[IMG img/emm09/c9_phi.jpg 66% fija]]
 <p class="cap">Arriba a la izquierda: qué significa Φ = 0 y Φ = 1 en el diagrama de energía (negro, silvestre; rojo, mutante). A la derecha: perfil de Φ por residuo en CI2, con la hélice (barra roja) y las hebras (azul claro). Abajo, en 3D: CI2 coloreada y engrosada según Φ (rojo alto, azul bajo).</p>
 
-**Condiciones para que Φ valga**: ΔΔG<sub>P</sub> tiene que ser **grande** (más de ~2–4 kJ/mol; si no, Φ es un cociente de dos números pequeños con mucho error), la mutación **no** debe cambiar la estructura del nativo ni el camino, y conviene que sea **conservativa** (las Gly → Ala, por ejemplo, cambian la **cadena principal** y dan Φ engañosos).
+**Condiciones para que Φ valga**:
+
+- ΔΔG<sub>P</sub> tiene que ser **grande** (más de ~2–4 kJ/mol). Si no, Φ es el cociente de dos números pequeños, con mucho error.
+- La mutación **no** debe cambiar la estructura del nativo ni el camino de plegamiento.
+- Conviene que sea **conservativa**: un cambio Gly → Ala, por ejemplo, cambia la **cadena principal** y da valores de Φ engañosos.
 
 # 10.Intercambio hidrógeno/deuterio <span class="bx">· base para el examen</span>
 
 ## 10.1 El modelo
 
-Los H de las **amidas** de la cadena principal se intercambian con el disolvente. En D₂O, cada N–H pasa a N–D, que **no se ve** en un HSQC ¹H-¹⁵N (Tema 7). Una amida **expuesta** se intercambia en segundos o minutos; una con **puente de H en una hélice o lámina**, enterrada, puede tardar **días**, porque solo se intercambia cuando la proteína **se abre** localmente:
+Cada aminoácido tiene en la cadena principal un grupo **N–H** (la amida). Ese H no está fijo: se puede **intercambiar** con los H del agua. Si la proteína se pone en **agua pesada (D₂O)**, los N–H se van convirtiendo en N–D. El deuterio **no se ve** en un HSQC ¹H-¹⁵N (Tema 7), así que la señal de cada residuo **va desapareciendo** a medida que se intercambia.
 
-**N–H (cerrado) ⇌ N–H (abierto) → N–D**, con k<sub>op</sub>, k<sub>cl</sub> y la velocidad química **k<sub>int</sub>**
+Lo rápido que se intercambia cada N–H depende de lo **protegido** que esté:
+
+- Una amida **expuesta** al agua (en un lazo) se intercambia en segundos o minutos.
+- Una amida **enterrada** y con **puente de H** (en una hélice o una lámina) puede tardar **días**, porque solo se intercambia cuando esa zona de la proteína **se abre** un momento.
+
+Así, la velocidad de intercambio de cada residuo dice lo **estable** que es la estructura a su alrededor.
+
+En forma de esquema (cada N–H protegido se abre, y solo abierto se puede intercambiar):
+
+**N–H (cerrado) ⇌ N–H (abierto) → N–D**
+
+con k<sub>op</sub> (velocidad de apertura), k<sub>cl</sub> (de cierre) y **k<sub>int</sub>** (la velocidad química de intercambio de una amida libre, sin proteger). La velocidad que se mide es:
 
 **k<sub>ex</sub> = k<sub>op</sub>·k<sub>int</sub>/(k<sub>cl</sub> + k<sub>int</sub>)**
 
-- **EX1** (k<sub>int</sub> ≫ k<sub>cl</sub>): cada apertura acaba en intercambio, **k<sub>ex</sub> = k<sub>op</sub>** → mide la **velocidad de apertura**.
-- **EX2** (k<sub>cl</sub> ≫ k<sub>int</sub>, lo normal a pH neutro): **k<sub>ex</sub> = K<sub>op</sub>·k<sub>int</sub>** → mide el **equilibrio** de apertura. **Factor de protección FP = k<sub>int</sub>/k<sub>ex</sub> = 1/K<sub>op</sub>** y **ΔG<sub>op</sub> = RT·ln FP**: las amidas más protegidas solo se abren cuando se **despliega toda la proteína**, y su ΔG<sub>op</sub> es ≈ ΔG<sub>D</sub>.
+Hay dos casos límite:
+
+- **EX1** (k<sub>int</sub> ≫ k<sub>cl</sub>): cada vez que se abre, da tiempo a intercambiarse antes de cerrar. **k<sub>ex</sub> = k<sub>op</sub>**, así que se mide la **velocidad de apertura**.
+- **EX2** (k<sub>cl</sub> ≫ k<sub>int</sub>; es lo normal a pH neutro): se abre y se cierra muchas veces antes de intercambiarse. **k<sub>ex</sub> = K<sub>op</sub>·k<sub>int</sub>** (con K<sub>op</sub> = k<sub>op</sub>/k<sub>cl</sub>), así que se mide el **equilibrio** de apertura.
+
+En EX2 se define el **factor de protección**, que dice cuántas veces más lento se intercambia esa amida que una libre: **FP = k<sub>int</sub>/k<sub>ex</sub> = 1/K<sub>op</sub>**. De él sale la energía de apertura: **ΔG<sub>op</sub> = RT·ln FP**. Las amidas más protegidas solo se abren cuando se **despliega toda la proteína**, y su ΔG<sub>op</sub> coincide con ΔG<sub>D</sub>.
 
 ## 10.2 Cómo se mide
 
-- **HSQC en D₂O a distintos tiempos** (Andrec 1995: 9, 63 y 133 min): las señales se van apagando; la velocidad de cada una da su k<sub>ex</sub>. También al revés: proteína **deuterada en H₂O** (Mustafi 2013).
+- **HSQC en D₂O a distintos tiempos** (Andrec 1995: 9, 63 y 133 min): las señales se van apagando, y lo rápido que se apaga cada una da su k<sub>ex</sub>. También se puede hacer al revés: proteína **deuterada en H₂O** (Mustafi 2013).
 - **Método de competición** (Karsisiotis 2016): para intercambios rápidos. Según log FP, la amida es **rápida (< 1)**, **intermedia (1–2)** o **lenta (> 2)**.
-- **Pulso de marca** (*pulse labeling*, Englander 2000): se deja plegar en D₂O un tiempo t<sub>f</sub> (stopped-flow), se da un **pulso** corto a pH alto en H₂O (las amidas aún no protegidas se marcan con H) y se apaga bajando el pH; después se mide por RMN qué amidas tienen H. Así se ve **en qué orden** se protege cada zona durante el plegamiento. En la **apomioglobina** (Li y Woodward 1999), las hélices **A, G y H** se protegen en los primeros ms (intermediario), y el resto después.
+- **Pulso de marca** (*pulse labeling*, Englander 2000). Sirve para ver **en qué orden** se forma cada zona durante el plegamiento:
+  1. Se deja plegar la proteína (desplegada y deuterada) durante un tiempo t<sub>f</sub>, en un stopped-flow.
+  2. Se da un **pulso** corto en H₂O a pH alto: las amidas que **todavía no** están protegidas se marcan con H; las ya protegidas no.
+  3. Se baja el pH para «congelar» el marcaje y se mide por RMN qué amidas tienen H.
+  
+  Repitiendo con varios t<sub>f</sub>, se ve qué zonas se protegen antes. En la **apomioglobina** (Li y Woodward 1999), las hélices **A, G y H** se protegen en los primeros milisegundos (un intermediario), y el resto después.
 
 [[IMG img/emm09/c9_hdx.jpg 90% fija]]
 <p class="cap">Arriba: decaimiento de la señal de tres tipos de amida en D₂O (izquierda); log FP estimado para cada residuo de CI2 (centro; estimado a partir de los puentes de H del cristal y de la superficie expuesta), con los más protegidos en la hélice y en las hebras; y pulso de marca de una proteína de tres estados (derecha): la hélice se protege antes que las hebras. Abajo, en 3D: las amidas de CI2 coloreadas por protección (rojo lenta, naranja intermedia, azul claro rápida) y la apomioglobina con las hélices A, G y H (rojo), que se protegen primero, la B (naranja) y el resto (gris).</p>
 
 # 11.El paisaje energético y la simulación <span class="nx">· solo leer</span>
 
-La visión moderna (Dill y Chan) sustituye el «camino» por un **embudo de energía**: arriba, la anchura es la **entropía** (muchísimas conformaciones desplegadas); abajo, el nativo. Cada molécula baja por **su** camino.
+La visión moderna (Dill y Chan) cambia la idea de «un camino» por la de un **embudo de energía**. Arriba del embudo, que es muy ancho, están las muchísimas conformaciones desplegadas (mucha **entropía**). Abajo, en la punta, está el nativo. Cada molécula **baja por su propio camino**, pero todas acaban en el mismo sitio.
 
-- **Embudo liso**: dos estados, plegamiento rápido.
-- **Embudo rugoso**: hay **mínimos locales** (intermediarios, **trampas cinéticas**: estructuras mal plegadas de las que cuesta salir).
+- **Embudo liso**: se baja sin obstáculos; dos estados y plegamiento rápido.
+- **Embudo rugoso**: hay **hoyos** por el camino (**mínimos locales**): intermediarios y **trampas cinéticas**, estructuras mal plegadas de las que cuesta salir.
 
 [[IMG img/emm09/c9_paisaje.jpg 92% fija]]
 <p class="cap">Izquierda: tiempo de una búsqueda al azar frente al número de residuos (la paradoja de Levinthal) comparado con el tiempo real de plegamiento. Centro y derecha: embudo liso (dos estados) y rugoso, con trampas cinéticas.</p>
