@@ -12,9 +12,19 @@
 
 # 1.La idea: ver átomos sin lente <span class="ex">· ha caído en examen</span>
 
-## 1.1 Por qué rayos X
+## 1.1 Lo mínimo sobre ondas
 
-Para ver un objeto, la luz que usamos tiene que tener una **longitud de onda (λ)** del orden de lo que queremos ver: con la fórmula de **Abbe** (la misma del Tema 5), la resolución es, como mucho, **λ/2**. La luz visible (400–700 nm) no sirve para ver átomos, que están separados ~**1,5 Å** (0,15 nm). Los **rayos X** tienen justo esa λ: **~1,5 Å**.
+La luz, los rayos X y las ondas de radio son la misma cosa: **ondas electromagnéticas**. Una onda se describe con tres datos:
+
+- La **longitud de onda (λ)**: la distancia entre dos crestas seguidas. Los rayos X tienen una λ diminuta, de **~1 Å** (0,1 nm); la luz visible, de 400–700 nm.
+- La **amplitud**: lo alta que es la cresta. Lo que mide un detector es la **intensidad**, que es la amplitud **al cuadrado**.
+- La **fase**: en qué punto del ciclo está la onda en un sitio dado (en una cresta, en un valle o a medio camino). Dos ondas pueden ser iguales en λ y amplitud y estar **desfasadas**: una en cresta cuando la otra está en valle.
+
+Cuando dos ondas llegan al mismo punto, **se suman**. Si llegan **en fase** (cresta con cresta), se refuerzan: **interferencia constructiva**. Si llegan **desfasadas media onda** (cresta con valle), se anulan: **interferencia destructiva**. Es lo que pasa con las olas de dos piedras tiradas a un estanque: en unos sitios el agua sube el doble y en otros se queda quieta. **Toda la cristalografía se basa en esto.**
+
+## 1.2 Por qué rayos X
+
+Para ver un objeto, la luz que usamos tiene que tener una **longitud de onda** del orden de lo que queremos ver. Con la fórmula de **Abbe** (la misma del Tema 5), lo más pequeño que se puede distinguir es, como mucho, **λ/2**. Con luz visible no se pueden ver átomos, que están separados ~**1,5 Å** (0,15 nm): es como intentar palpar las letras de un libro con guantes de boxeo. Los **rayos X** tienen justo la λ adecuada: **~1,5 Å**.
 
 Pero hay tres problemas, y la cristalografía es la solución a cada uno:
 
@@ -29,14 +39,14 @@ Pero hay tres problemas, y la cristalografía es la solución a cada uno:
 
 **Qué ven los rayos X: los electrones.** Los rayos X rebotan (se **dispersan**) en las **nubes de electrones** de los átomos. Por eso lo que se obtiene no es una foto de los átomos, sino un **mapa de densidad electrónica**: dónde hay muchos electrones (átomos pesados, enlaces) y dónde no. Sobre ese mapa se **construye el modelo atómico**.
 
-## 1.2 Por qué hace falta un cristal
+## 1.3 Por qué hace falta un cristal
 
 Un **cristal** es una **repetición ordenada en 3D** de la misma unidad, la **celdilla unidad**, que contiene una o varias moléculas relacionadas por **simetría**. En la figura se ve el proceso de una molécula a un cristal, con una proteína real (la ubiquitina).
 
 [[IMG img/emm06/c6_cristal.jpg 100% fija]]
 <p class="cap">1: una molécula. 2: la celdilla (a = 50,8, b = 42,8, c = 29,0 Å) contiene 4 copias (cada color) que se obtienen de la primera girándola 180° alrededor de tres ejes. 3: el cristal es esa caja repetida en las tres direcciones (aquí 3 × 2 × 2; uno real tiene ~10¹² moléculas).</p>
 
-**Por qué el cristal amplifica la señal.** Cuando las ondas que salen de muchas moléculas **iguales e igual orientadas** coinciden en fase, se **suman** (interferencia **constructiva**); en el resto de direcciones se **anulan** (interferencia **destructiva**). Resultado: la señal, que con una sola molécula era continua y débil, se concentra en **puntos** muy intensos. Por ejemplo, con la crambina:
+**Por qué el cristal amplifica la señal.** Cada molécula desvía (dispersa) un poquito de los rayos X en todas direcciones. En un cristal hay millones de moléculas **iguales y colocadas igual**. En casi todas las direcciones, las ondas que salen de unas y otras llegan desfasadas y **se anulan** (interferencia destructiva, apartado 1.1). Pero en unas **pocas direcciones concretas** llegan todas en fase y **se suman** (constructiva). Resultado: la señal, que con una sola molécula era continua y débil, se concentra en **puntos** muy intensos. Por ejemplo, con la crambina:
 
 [[IMG img/emm06/f6_cristal_fft.jpg 92% fija]]
 <p class="cap">Proyección 2D de la crambina (PDB 1CRN) y su transformada de Fourier. Arriba, el objeto; abajo, su difracción. Con 2 × 2 moléculas el pico central es 16 (= 4²) veces más intenso; con 6 × 6, 1296 (= 36²) veces. Si la celdilla es más grande, los puntos salen más juntos: la separación de los puntos es la inversa del tamaño de la celdilla.</p>
@@ -68,23 +78,23 @@ El método más usado es la **difusión de vapor** en **gota colgante** o **gota
 [[IMG img/emm06/c6_gota.jpg 92% fija]]
 <p class="cap">Izquierda: una gota colgante: la gota cuelga del cubreobjetos sobre el pocillo; el agua sale de la gota (flechas) hacia la reserva, más concentrada. Derecha: el diagrama de fases. La gota empieza en C<sub>p</sub>/C<sub>A</sub> y, al perder agua, se concentra a lo largo de la diagonal hasta 2C<sub>p</sub>/2C<sub>A</sub>, en la zona de nucleación.</p>
 
-**Requisitos de la muestra**: **5–20 mg/mL** y unos **20 mg** en total, **pureza ≥ 95 %** (homogénea en electroforesis) y bien plegada (se comprueba por **dicroísmo circular** o un **espectro de RMN 1D**). La calidad del cristal se juzga al **microscopio**: transparente, caras lisas, bordes nítidos y que brille con **luz polarizada**.
+**Requisitos de la muestra:** **5–20 mg/mL** y unos **20 mg** en total, **pureza ≥ 95 %** (homogénea en electroforesis) y bien plegada (se comprueba por **dicroísmo circular** o un **espectro de RMN 1D**). La calidad del cristal se juzga al **microscopio**: transparente, caras lisas, bordes nítidos y que brille con **luz polarizada**.
 
-**¿Es de proteína o de sal?**. Un cristal de proteína: solo aparece en las gotas con proteína (no en el control); es **frágil**; tiene **mucha agua** (~50 %), así que los **colorantes difunden** dentro; y da un **patrón de difracción** típico, con muchos puntos muy juntos, porque su celdilla es muy grande.
+**¿Es de proteína o de sal?** Un cristal de proteína: solo aparece en las gotas con proteína (no en el control); es **frágil**; tiene **mucha agua** (~50 %), así que los **colorantes difunden** dentro; y da un **patrón de difracción** típico, con muchos puntos muy juntos, porque su celdilla es muy grande.
 
 <div class="leer" markdown="1">
 **Cómo se buscan las condiciones** <span class="nx">· solo leer</span><br>Cada proteína necesita un **barrido** de condiciones (pH, sal, PEG, temperatura): con las **matrices de Jancarik** (condiciones que ya funcionaron con otras proteínas) o con barridos aleatorios (**CRYSTOOL**). Así se han obtenido, por ejemplo, cristales de **plastocianina** en gota colgante y sentada.
 
-**Proteínas de membrana**. Son difíciles porque tienen una zona hidrofóbica. Se cristalizan *in surfo*, en **micelas de detergente**, o *in meso*, en **fases lipídicas cúbicas (LCP)**: un «queso» de bicapas de monoacilglicerol donde la proteína se mueve en 2D y se ordena (bacteriorrodopsina, Landau 1996).
+**Proteínas de membrana.** Son difíciles porque tienen una zona hidrofóbica. Se cristalizan *in surfo*, en **micelas de detergente**, o *in meso*, en **fases lipídicas cúbicas (LCP)**: un «queso» de bicapas de monoacilglicerol donde la proteína se mueve en 2D y se ordena (bacteriorrodopsina, Landau 1996).
 </div>
 
 # 3.La ley de Bragg: cuándo hay un punto <span class="ex">· ha caído en examen</span>
 
 ## 3.1 Los planos que reflejan
 
-Dentro del cristal se pueden trazar **familias de planos paralelos** que pasan por átomos equivalentes, separados una distancia **d**. Cada familia se nombra con tres números, los **índices de Miller (hkl)**, que dicen cuántas veces cortan los planos los ejes a, b y c de la celdilla.
+Piensa en un huerto plantado en filas perfectas. Según desde dónde lo mires, ves los árboles alineados en **filas** de distintas direcciones: filas rectas, filas en diagonal, filas en otra diagonal más inclinada… Un cristal es igual, en 3D: dentro se pueden trazar **familias de planos paralelos** que pasan por puntos equivalentes, separados una distancia **d**. Cada familia (cada «dirección de filas») se nombra con tres números, los **índices de Miller (hkl)**, que dicen cuántas veces cortan esos planos los ejes a, b y c de la celdilla.
 
-**William L. Bragg** (1913) vio que la difracción se puede entender como si los rayos X **se reflejaran** en esos planos. El rayo que rebota en el segundo plano recorre un camino extra de **2·d·sen θ**. Si ese camino extra es un número **entero** de longitudes de onda, las dos ondas salen **en fase y se suman**; si no, se **anulan**:
+**William L. Bragg** (1913) vio que la difracción se entiende como si los rayos X **rebotaran** en esos planos, como la luz en un espejo. Pero hay muchos planos uno detrás de otro, y el rayo que rebota en el segundo plano recorre un **camino más largo** que el que rebota en el primero: exactamente **2·d·sen θ** de más. Si ese camino extra es un número **entero** de longitudes de onda (1, 2, 3…), las dos ondas salen **en fase y se suman**; si no, salen desfasadas y, sumando todos los planos, se **anulan**:
 
 <div class="fml"><b>n · λ = 2 · d · sen θ</b>   (ley de Bragg)</div>
 
@@ -105,7 +115,7 @@ donde **n** es un número entero, **λ** la longitud de onda, **d** la distancia
 - **Distancias pequeñas dan ángulos grandes**: sen θ = λ/2d. Los puntos lejos del centro corresponden a d pequeñas, es decir, a **detalle fino** (alta resolución).
 
 <div class="examen" markdown="1">
-📌 **Ha salido en examen**: explicar la ley de Bragg y que la **difracción** no es lo mismo que la **refracción**. La resuelvo en el EX-1.
+📌 **Ha salido en examen**: explicar la ley de Bragg y que la **difracción** no es lo mismo que la **refracción**. Resuelto en EX-1.
 </div>
 
 ## 3.2 El experimento
@@ -130,21 +140,21 @@ La muestra (un cristal de 0,1 mm, congelado a 100 K con un crioprotector) se col
 
 ## 4.1 Factor de estructura
 
-**Todos los átomos** de la celdilla contribuyen a **todas** las reflexiones. Lo que aporta un átomo es su **factor de dispersión atómica (f)**, que crece con su **número de electrones** (un S dispersa mucho más que un H). La suma de todas las aportaciones para una reflexión hkl es el **factor de estructura F(hkl)**:
+Cada punto del patrón (cada reflexión hkl) es una onda que sale del cristal. Esa onda es la **suma** de las ondas que salen de **todos los átomos** de la celdilla: cada átomo contribuye a **todos** los puntos. Lo que aporta cada átomo es su **factor de dispersión atómica (f)**, que crece con su **número de electrones**: un S (16 electrones) dispersa mucho más que un H (1). Y cada átomo contribuye con una **fase** distinta, según dónde esté colocado dentro de la celdilla. La suma de todas las aportaciones para una reflexión es el **factor de estructura F(hkl)**:
 
 <div class="fml"><b>F(hkl) = f<sub>A</sub> + f<sub>B</sub> + f<sub>C</sub> + … = |F(hkl)| · e<sup>iφ(hkl)</sup></b></div>
 
-Es un **número complejo**: tiene un **módulo |F|** (el tamaño de la onda) y una **fase φ** (cuándo empieza la onda).
+Se escribe como un **número complejo** porque así se guardan a la vez los dos datos de una onda: el **módulo |F|** (la amplitud, lo grande que es) y la **fase φ** (en qué punto del ciclo empieza). Una forma de imaginarlo es una flecha: |F| es su longitud y φ el ángulo hacia el que apunta. Sumar las aportaciones de los átomos es poner sus flechas una detrás de otra.
 
 ## 4.2 La densidad electrónica es la transformada de Fourier de F
 
-Si se conocieran todos los F, la **densidad electrónica** en cada punto (x, y, z) de la celdilla saldría de una **transformada de Fourier**: una suma de ondas, una por reflexión, cada una con su amplitud |F| y su fase φ.
+Ahora el camino inverso: de los puntos medidos a la molécula. Cualquier forma, por complicada que sea, se puede construir **sumando ondas** sencillas de distintas longitudes de onda, cada una con su amplitud y su fase (igual que un sonido complejo es la suma de muchas notas). Cada reflexión hkl aporta una de esas ondas. Si se conocieran todos los F (amplitud y fase de cada una), al sumarlas se reconstruiría la **densidad electrónica** en cada punto (x, y, z) de la celdilla. Esa suma es la **transformada de Fourier**:
 
 <div class="fml"><b>ρ(x, y, z) = (1/V) · Σ<sub>hkl</sub> |F(hkl)| · e<sup>−2πi(hx + ky + lz) + iφ(hkl)</sup></b></div>
 
 ## 4.3 El problema de la fase
 
-El detector solo mide **intensidades**, y la intensidad es el **cuadrado del módulo**: **I ∝ |F|²**. **La fase se pierde**. Y la fase lleva **la mayor parte de la información estructural**, como se ve con dos «moléculas» de juguete.
+El detector solo mide **cuánta luz** llega a cada punto, es decir, la **intensidad**, que es el **cuadrado de la amplitud**: **I ∝ |F|²**. **La fase se pierde**: el detector no sabe en qué punto del ciclo llegó cada onda. Es como tener todas las notas de una canción con su volumen, pero sin saber en qué momento suena cada una: no se puede reconstruir la canción. Y la fase lleva **la mayor parte de la información**: si se combinan las amplitudes de una molécula con las fases de otra, sale la **segunda**, como se ve con dos «moléculas» de juguete.
 
 [[IMG img/emm06/f6_fase.jpg 90% fija]]
 <p class="cap">Se toman las amplitudes de una molécula y las fases de la otra y se hace la transformada inversa: lo que sale se parece siempre a la que puso las fases. Por eso, sin fases no hay estructura.</p>
@@ -168,7 +178,7 @@ Con unas fases aproximadas se calcula un primer mapa, se construye el modelo (pr
 
 ## 5.1 Qué se ve en las figuras de los papers
 
-El **mapa de densidad electrónica** se dibuja como una **malla** (*mesh*): una superficie que rodea las zonas donde la densidad pasa de cierto valor. Ese valor se da en **σ** (desviaciones estándar del mapa): «contorneado a 1σ» quiere decir que la malla envuelve los puntos con densidad una σ por encima de la media. Hay tres tipos:
+El **mapa de densidad electrónica** es una nube 3D: en cada punto de la celdilla dice cuántos electrones hay. Para dibujarlo se elige un valor y se traza una **malla** (*mesh*) que rodea las zonas donde la densidad pasa de ese valor, como las curvas de nivel de un mapa de montaña que rodean las zonas por encima de cierta altura. Ese valor se da en **σ** (desviaciones estándar del mapa, una medida de cuánto varía la densidad de media): «contorneado a 1σ» quiere decir que la malla envuelve los puntos con densidad una σ por encima de la media. Cuanto más alto el σ, más exigente: solo quedan las zonas con muchos electrones. Hay tres tipos:
 
 | Mapa | Qué es | Para qué sirve | Color típico |
 |---|---|---|---|
@@ -187,7 +197,7 @@ El **mapa de densidad electrónica** se dibuja como una **malla** (*mesh*): una 
 <p class="cap">Mallas azules: 2F<sub>o</sub>−F<sub>c</sub> a 1σ. A: el modelo no lleva la benzamidina y tiene la Gln192 girada; aparece densidad verde (+3σ) donde falta el ligando y roja (−3σ) donde sobra la cadena lateral. B: con el ligando colocado y la Gln192 corregida, el verde y el rojo desaparecen y el 2F<sub>o</sub>−F<sub>c</sub> envuelve el ligando.</p>
 
 <div class="examen" markdown="1">
-📌 **Ha salido en examen** (Enero 2025, pregunta 2.3): comentar el mapa de densidad del inhibidor NU6300 en la CDK2 (densidad continua entre el inhibidor y la Lys89, es decir, un enlace covalente). Lo resuelvo en el EX-4.
+📌 **Ha salido en examen** (Enero 2025, pregunta 2.3): comentar el mapa de densidad del inhibidor NU6300 en la CDK2 (densidad continua entre el inhibidor y la Lys89, es decir, un enlace covalente). Resuelto en EX-4.
 </div>
 
 ## 5.2 La resolución: cuánto detalle tiene el mapa
@@ -212,7 +222,7 @@ Todo paper de cristalografía trae una **tabla de estadísticas**: arriba, la **
 
 ## 6.1 La calidad de los datos: R<sub>merge</sub>, I/σ, completitud
 
-Cada reflexión se mide **varias veces** (simetría del cristal y vueltas del giro: es la **redundancia** o **multiplicidad**). **R<sub>merge</sub>** (o R<sub>sym</sub>) mide **cuánto se parecen** esas medidas repetidas entre sí:
+Antes de juzgar el modelo hay que juzgar los **datos**: si las intensidades están mal medidas, ningún modelo será bueno. Cada reflexión se mide **varias veces** (por la simetría del cristal y por las vueltas del giro: es la **redundancia** o **multiplicidad**). Si los datos son buenos, todas esas medidas de lo mismo deberían dar casi lo mismo. **R<sub>merge</sub>** (o R<sub>sym</sub>) mide **cuánto se diferencian** de su media, en tanto por uno:
 
 <div class="fml"><b>R<sub>merge</sub> = Σ<sub>hkl</sub> Σ<sub>i</sub> |I<sub>i</sub>(hkl) − Ī(hkl)| / Σ<sub>hkl</sub> Σ<sub>i</sub> I<sub>i</sub>(hkl)</b></div>
 
@@ -232,7 +242,7 @@ Valores correctos: **< 0,05** a baja resolución, **< 0,1** de media; en la capa
 
 ## 6.2 La calidad del modelo: R y R<sub>free</sub>
 
-El **factor R** mide **cuánto se parecen los datos medidos a lo que predice el modelo**:
+Una vez construido el modelo (las posiciones de todos los átomos), se puede **calcular** qué patrón de puntos daría, y compararlo con el que se **midió**. Si el modelo es bueno, se parecerán mucho. El **factor R** mide la diferencia relativa entre los dos (cuánto se equivoca el modelo, en tanto por uno):
 
 <div class="fml"><b>R<sub>work</sub> = Σ ||F<sub>obs</sub>| − |F<sub>calc</sub>|| / Σ |F<sub>obs</sub>|</b></div>
 
@@ -266,7 +276,7 @@ Cada átomo del modelo lleva, además de sus coordenadas, un **factor B** (o **f
 - **dinámico**: el átomo **vibra o se mueve** (movilidad de la molécula);
 - **estático**: está en posiciones **algo distintas** de una celdilla a otra.
 
-Si se debiera solo a la vibración térmica, el B se relaciona con el **desplazamiento cuadrático medio** del átomo ⟨u²⟩:
+Si se debiera solo a la vibración térmica, el B se relaciona con cuánto se aparta el átomo, de media, de su posición: el **desplazamiento cuadrático medio** ⟨u²⟩ (la media de los cuadrados de esos desplazamientos, en Å²):
 
 <div class="fml"><b>B = (8/3)·π²·⟨u²⟩ ≈ 26,3·⟨u²⟩</b></div>
 
@@ -316,7 +326,7 @@ Un modelo puede ajustarse a los datos y aun así tener una **química imposible*
 [[IMG img/emm06/c6_ramach.jpg 100% fija]]
 <p class="cap">diagrama de Ramachandran calculado con 746 residuos de seis estructuras de alta resolución (2LZM, 3PTB, 1CRN, 7FWS, 1UBQ, 1LZ1). Azul oscuro: zona favorecida (80 % de los residuos); azul claro: permitida (98 %). La Gly, sin cadena lateral, ocupa zonas prohibidas para el resto. Derecha: qué son φ y ψ en un tripéptido real.</p>
 
-**El fichero PDB**. Cada línea ATOM tiene: número y nombre del átomo, residuo, cadena, número de residuo, **coordenadas x, y, z (Å)**, **ocupación** y **factor B**. Si el B es anisótropo, se añaden líneas ANISOU.
+**El fichero PDB.** Cada línea ATOM tiene: número y nombre del átomo, residuo, cadena, número de residuo, **coordenadas x, y, z (Å)**, **ocupación** y **factor B**. Si el B es anisótropo, se añaden líneas ANISOU.
 
 # 9.Difracción de fibras (ADN y amiloides) <span class="ex">· ha caído en examen</span>
 
@@ -353,7 +363,7 @@ Una **fibra** es un conjunto de moléculas largas **alineadas a lo largo de un e
 <div class="leer" markdown="1">
 **Datos a 100 K o a temperatura ambiente** <span class="nx">· solo leer</span><br>Casi todos los cristales se miden **congelados a 100 K** (nitrógeno líquido) para **frenar el daño por radiación**. Pero el frío **congela** también conformaciones y cambia la red de aguas. Con la **cristalografía en serie de femtosegundos (SFX)** en un **XFEL** (como SACLA, en Japón), cada microcristal recibe **un solo pulso** de femtosegundos y se mide **antes de destruirse** («difracción antes de la destrucción»). Así se trabaja a **temperatura ambiente (293 K)** y se pueden hacer experimentos **resueltos en el tiempo**. Por ejemplo, la estructura del PAS-GAF a 77 K y a 293 K muestra cambios en la Cys24.
 
-**Simetría**. Los cristales tienen ejes de rotación de orden **2, 3, 4 y 6** (nunca 5) y traslaciones. Según los ejes y ángulos de la celdilla hay **7 sistemas cristalinos**: cúbico, hexagonal, tetragonal, romboédrico, ortorrómbico, monoclínico y triclínico. Las proteínas, al ser **quirales**, no pueden tener planos de reflexión ni centros de inversión.
+**Simetría.** Los cristales tienen ejes de rotación de orden **2, 3, 4 y 6** (nunca 5) y traslaciones. Según los ejes y ángulos de la celdilla hay **7 sistemas cristalinos**: cúbico, hexagonal, tetragonal, romboédrico, ortorrómbico, monoclínico y triclínico. Las proteínas, al ser **quirales**, no pueden tener planos de reflexión ni centros de inversión.
 </div>
 
 # 11.Resumen: cómo leer una figura de rayos X en el examen <span class="bx">· base para el examen</span>
