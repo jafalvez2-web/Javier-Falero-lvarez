@@ -151,3 +151,61 @@ def fig_dvdt():
         b.append(rotulo(x0 + 90, 222, res, 10.5, 'middle', AZ, 700))
     b.append(rotulo(350, 244, 'La corriente capacitativa no depende de cuánto voltaje hay, sino de lo rápido que cambia', 9.8, 'middle', '#222', 700))
     return SVG(700, 254, ''.join(b))
+
+
+# ------------------------------------------------------------------ cubos: R y C explicados con agua
+def cubo(cx, base, ancho, nivel, agujeros, titulo, sub_):
+    s = []
+    alto = 120
+    w2 = ancho / 2
+    top = base - alto
+    # grifo
+    s.append(f'<rect x="{f(cx-46)}" y="{f(top-52)}" width="40" height="12" rx="3" fill="url(#c_metal)" stroke="#555"/>')
+    s.append(f'<rect x="{f(cx-12)}" y="{f(top-52)}" width="12" height="22" rx="2" fill="url(#c_metal)" stroke="#555"/>')
+    s.append(f'<rect x="{f(cx-9)}" y="{f(top-30)}" width="6" height="{f(30+alto-nivel)}" fill="#7fb8e6" opacity=".85"/>')
+    # cubo (cuerpo, con algo de perspectiva)
+    s.append(f'<path d="M{f(cx-w2)},{f(top)} L{f(cx-w2+8)},{f(base)} L{f(cx+w2-8)},{f(base)} L{f(cx+w2)},{f(top)} Z" fill="#eef2f5" stroke="#7b828c" stroke-width="1.4"/>')
+    # agua
+    yl = base - nivel
+    fr = nivel / alto
+    xl, xr = cx - w2 + 8 * (1 - fr), cx + w2 - 8 * (1 - fr)
+    s.append(f'<path d="M{f(xl)},{f(yl)} L{f(cx-w2+8)},{f(base)} L{f(cx+w2-8)},{f(base)} L{f(xr)},{f(yl)} Z" fill="#9fd0f2" opacity=".9"/>')
+    s.append(f'<ellipse cx="{f(cx)}" cy="{f(yl)}" rx="{f((xr-xl)/2)}" ry="5" fill="#c6e6fb" stroke="#6aaedc" stroke-width=".8"/>')
+    s.append(f'<ellipse cx="{f(cx)}" cy="{f(top)}" rx="{f(w2)}" ry="6" fill="none" stroke="#7b828c" stroke-width="1.4"/>')
+    # agujeros con chorros (solo los que están bajo el nivel)
+    for k in range(agujeros):
+        yy = base - 12 - (k // 2) * 22
+        lado = -1 if k % 2 == 0 else 1
+        xx = (cx - w2 + 6) if lado < 0 else (cx + w2 - 6)
+        s.append(f'<circle cx="{f(xx)}" cy="{f(yy)}" r="3" fill="#333"/>')
+        if yy > yl:
+            s.append(f'<path d="M{f(xx)},{f(yy)} q{f(lado*16)},0 {f(lado*22)},18" fill="none" stroke="#5aa4d8" stroke-width="2.4" stroke-linecap="round"/>')
+    # regla del nivel
+    s.append(f'<line x1="{f(cx+w2+30)}" y1="{f(base)}" x2="{f(cx+w2+30)}" y2="{f(yl)}" stroke="{ROJ}" stroke-width="2"/>')
+    s.append(f'<path d="M{f(cx+w2+26)},{f(yl+6)} l4,-7 l4,7 Z" fill="{ROJ}"/>')
+    s.append(rotulo(cx + w2 + 36, (base + yl) / 2 + 4, 'V', 11, 'start', ROJ, 700))
+    s.append(rotulo(cx, base + 22, titulo, 10.5, 'middle', '#222', 700))
+    for i, t in enumerate(sub_):
+        s.append(rotulo(cx, base + 37 + i * 13, t, 9.3, 'middle', '#444'))
+    return ''.join(s)
+
+
+def fig_cubos():
+    b = []
+    base = 196
+    b.append(cubo(110, base, 90, 100, 2, 'Pocos canales (R alta)', ['mismo grifo: el agua apenas se', 'escapa y el nivel sube mucho']))
+    b.append(cubo(350, base, 90, 40, 8, 'Muchos canales (R baja)', ['mismo grifo: el agua se escapa', 'enseguida y el nivel sube poco']))
+    b.append(cubo(572, base, 136, 100, 2, 'Cubo ancho (C grande)', ['llega al mismo nivel que el', 'primero, pero tarda más']))
+    b.append(rotulo(350, 22, 'grifo = corriente que entra (igual en los tres) · agujeros = canales · nivel del agua = voltaje', 9.8, 'middle', '#222', 700))
+    # curvas debajo
+    g = Graf(60, 290, 600, 110, 0, 100, 0, 1.15)
+    g.raw(linea(60, g.Y(0), 660, g.Y(0), '#999', .9))
+    g.curva(lambda t: 1 - math.exp(-t / 12), color=ROJ, w=2.6)
+    g.curva(lambda t: 0.4 * (1 - math.exp(-t / 4.8)), color=AZ, w=2.6)
+    g.curva(lambda t: 1 - math.exp(-t / 30), color=MOR, w=2.6, dash='6 3')
+    g.texto(100, 1, 'R alta: sube más y tarda más', 9.5, 'end', ROJ, 700, dy=-8)
+    g.texto(100, .4, 'R baja: sube menos y antes', 9.5, 'end', AZ, 700, dy=-8)
+    g.texto(55, .72, 'C grande: mismo final, más lento', 9.5, 'start', MOR, 700, dy=16)
+    g.raw(rotulo(48, 340, 'V', 11, 'end', '#222', 700) + rotulo(660, 418, 'tiempo →', 9.5, 'end', '#444'))
+    b.append(g.svg())
+    return SVG(700, 424, ''.join(b))
