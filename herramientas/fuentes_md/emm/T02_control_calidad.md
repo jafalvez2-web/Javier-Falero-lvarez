@@ -151,29 +151,9 @@ Para proteínas se usan dos fuentes **suaves**, que ionizan sin romper la moléc
 
 [[IMG img/emm02/d12.jpg 55%]]
 
-### ¿Ven lo mismo MALDI y ESI?
+### ¿Ven lo mismo MALDI y ESI? <span class="nx">· solo leer</span>
 
-No. Como cargan la molécula de forma distinta, **cada fuente ve péptidos distintos**. Lo midieron Nadler *et al.* (2017). Digirieron con **tripsina** todas las proteínas de unas células humanas de páncreas (miles a la vez) y midieron los péptidos con cada fuente. De más de 72 000 péptidos, solo el **39 %** salieron con las dos. Hay dos diferencias que se entienden con lo que acabas de ver.
-
-**1. MALDI necesita una arginina.** En MALDI el péptido sale con **una sola carga**: tiene que quedarse con **un protón**, y se lo queda el grupo **más básico** que tenga. La tripsina corta siempre **detrás de una Lys o de una Arg**, así que todos los péptidos acaban en una de las dos. La **Arg** (grupo guanidinio, pK<sub>a</sub> ≈ 12,5) agarra el protón mucho mejor que la Lys (pK<sub>a</sub> ≈ 10,5). En **ESI**, en cambio, la gota reparte **varios protones**, y le basta con cualquier grupo básico.
-
-**La gráfica: cuánto se identifican los péptidos según el aminoácido que llevan.** Un 1 es «lo esperado», según lo abundante que es ese aminoácido; por encima de 1, se identifican más de lo esperado, y por debajo, menos.
-
-[[IMG img/emm02/t2_ms_rk.jpg 58%]]
-<p class="cap">Simplificado de la figura 2a de Nadler <i>et al.</i> 2017: solo tres aminoácidos (valores leídos a ojo). La figura entera está en el ejercicio P8.</p>
-
-Cómo se lee: con **MALDI** (naranja), los péptidos con **Arg** se identifican 1,6 veces más de lo esperado, y los de **Lys**, menos (0,8). Con **ESI** (azul) es al revés: la Lys sale bien (1,3) y la Arg, normal. Es justo lo que predice el número de cargas de cada fuente.
-
-**2. MALDI pierde las metioninas oxidadas.** Durante la preparación, la **Met** se oxida con facilidad (Met → Met-sulfóxido, **+16 Da**). Para saber qué péptido es, dentro del espectrómetro se **rompe** y se miden los trozos (**espectro MS/MS**). Cada trozo tiene un aminoácido más que el anterior, así que la distancia entre picos dice la **secuencia**. Con una sola carga (MALDI), la Met oxidada se rompe la primera: pierde una molécula de CH₃SOH (**64 Da**), y el resto del péptido casi no se rompe.
-
-**La gráfica: espectro de trozos (MS/MS) del mismo péptido con la Met oxidada, con cada fuente.**
-
-[[IMG img/emm02/t2_metox.jpg 100%]]
-<p class="cap">Esquema de la fig. 4c de Nadler <i>et al.</i> 2017 con el péptido AVEYLLM(ox)GIPGDR. Las masas de los trozos están calculadas; las alturas son un esquema.</p>
-
-Cómo se lee: en **MALDI** (izquierda) casi todo es **un pico enorme a «precursor − 64»**, y los trozos (b, e y) son diminutos: no se puede leer la secuencia, y el péptido **no se identifica**. En **ESI** (derecha) sale la **escalera completa de trozos**, y la secuencia se lee sin problema.
-
-**Conclusión:** ESI identifica más péptidos (42 % frente a 19 %), pero cada fuente ve algunos que la otra no ve: **son complementarias**, y lo ideal es usar las dos. En la tabla sale también el **GRAVY**, la media del índice de hidropatía del Tema 1 (**positivo = hidrofóbico**); no hace falta memorizarla.
+No del todo: como cargan la molécula de forma distinta, cada fuente identifica péptidos distintos (Nadler *et al.* 2017, ejercicio P8). Con MALDI el péptido lleva **una sola carga**, así que salen mejor los que tienen una **Arg** (el grupo más básico, que retiene el protón). Con ESI, que reparte varios protones, eso da igual. Por eso las dos fuentes son **complementarias**.
 
 ## 3.4 Analizadores: basta con el TOF
 
@@ -268,91 +248,187 @@ Un ejemplo son los anticuerpos monoclonales estresados por calor o por congelaci
 
 ## 4.3 Dispersión dinámica de luz (DLS) <span class="ex">· ha caído en examen</span>
 
-Es la técnica de este tema que más ha salido. Es un método de **baja resolución** que mide **radios hidrodinámicos, masa molecular** (estimada) **y polidispersión**.
+Es la técnica de este tema que **más sale en el examen**, así que va despacio y en orden. Responde a tres preguntas sobre la muestra:
 
-### Fundamento
+1. **¿Qué tamaño tienen las partículas?**
+2. **¿Son todas del mismo tamaño** (muestra **monodispersa**, homogénea) **o hay de muchos tamaños** (**polidispersa**)?
+3. **¿Hay agregados?**
 
-Ilumina la muestra con un **láser** y pon un detector de lado. Las partículas **dispersan** la luz. Además se están moviendo todo el rato al azar, golpeadas por las moléculas de agua (**movimiento browniano**), así que la luz que llega al detector **parpadea** (**fluctúa**). El truco está en **cómo de rápido parpadea**: las partículas **pequeñas** se mueven **deprisa** y la intensidad cambia rápido; las **grandes** se mueven **despacio** y la intensidad cambia lento.
+El camino que sigue el aparato para responderlas es siempre el mismo, y cada paso se explica abajo:
+
+**parpadeo de la luz → lo rápido que parpadea (autocorrelación) → lo rápido que se mueven las partículas (D) → su tamaño (r<sub>h</sub>)**
+
+### Paso 1. La luz parpadea porque las partículas se mueven
+
+Se ilumina la muestra con un **láser** y se pone un detector a un lado. Cada partícula (cada proteína) **desvía** un poco de luz hacia el detector: la **dispersa**. Si las partículas estuvieran quietas, al detector le llegaría siempre la misma cantidad de luz.
+
+Pero no están quietas. Las moléculas de agua chocan con ellas sin parar y las empujan al azar de un lado a otro. Es el **movimiento browniano**: el mismo que hace temblar las motas de polvo que se ven flotando en un rayo de sol. Al moverse, la luz que dispersan unas partículas y otras se suma unas veces y se resta otras, así que la intensidad que llega al detector **sube y baja continuamente: parpadea**.
+
+**Lo importante es la velocidad del parpadeo:**
+
+- Las partículas **pequeñas** se mueven **deprisa** (los golpes del agua las lanzan lejos), así que la luz **parpadea rápido**.
+- Las partículas **grandes** se mueven **despacio** (los golpes casi no las mueven, como una pelota de playa frente a una canica), así que la luz **parpadea lento**.
 
 [[IMG img/emm02/x_dls.jpg 78% fija]]
 
-**Lo que registra el detector:** la intensidad frente al tiempo, para partículas pequeñas y grandes.
+Esto es lo que registra el detector en los dos casos:
 
 [[IMG img/emm02/f_dls.jpg 100%]]
 
-La velocidad con que se mueven es el **coeficiente de difusión (D)**, y está relacionado con el radio por la **ecuación de Stokes-Einstein**:
+### Paso 2. Medir lo rápido que parpadea: la función de autocorrelación
+
+Mirando la señal de arriba a ojo se ve que una cambia más rápido que la otra, pero hace falta un **número**. Para eso el aparato hace una cosa sencilla: **compara la señal consigo misma un poco más tarde**.
+
+**La idea, con un ejemplo cotidiano.** Imagina que haces una foto de una sala con gente y otra foto un tiempo τ después.
+
+- Si τ es **una décima de segundo**, la gente casi no se ha movido: las dos fotos **se parecen muchísimo**.
+- Si τ es **una hora**, todo el mundo se ha cambiado de sitio: las fotos **no se parecen en nada**.
+- Si la gente **corre**, las fotos dejan de parecerse **antes** que si la gente **pasea**.
+
+El aparato hace eso con la intensidad de luz: para cada tiempo τ calcula **cuánto se parece la señal a sí misma τ después**. Ese parecido se llama **correlación**: vale un máximo cuando se parecen mucho y **0** cuando no se parecen nada. La gráfica de la correlación frente a τ es la **función de autocorrelación** («auto» porque se compara la señal consigo misma).
+
+[[IMG img/emm02/f_dls_corr.jpg 80%]]
+
+**Cómo se lee esta gráfica** (es la que suele salir en los papers):
+
+- **Eje x: τ**, el tiempo entre las dos «fotos», en **escala logarítmica** (cada marca es 10 veces la anterior: 1, 10, 100, 1000 µs…), porque hay que abarcar desde microsegundos hasta segundos.
+- **Eje y: la correlación** (aparece como g₂(τ) − 1 o «correlation coefficient»).
+- **A la izquierda** (τ muy corto) la curva está **arriba**: la señal todavía se parece a sí misma.
+- **En algún momento cae**: las partículas ya se han movido y la señal ya no se parece.
+- **A la derecha** queda **plana en 0**.
+- **Lo que importa es dónde cae.** Si cae **pronto** (más a la izquierda), las partículas se mueven rápido: son **pequeñas**. Si cae **tarde** (más a la derecha), son **grandes**.
+
+**Del tiempo al que cae la curva, el aparato saca el coeficiente de difusión D**, que es la velocidad con la que se mueven las partículas (paso 3).
+
+### Paso 3. De la velocidad al tamaño: Stokes-Einstein
+
+La velocidad con la que una partícula se mueve al azar se mide con el **coeficiente de difusión (D)**. Depende de dos cosas: lo fuerte que la empuja el agua (la temperatura) y lo que le cuesta moverse (su tamaño y lo espeso que es el líquido). Eso lo dice la **ecuación de Stokes-Einstein**:
 
 <div class="idea" markdown="1">
 **D = k<sub>B</sub>·T / (6π·η·r<sub>h</sub>)**
 
-k<sub>B</sub>: constante de Boltzmann; T: temperatura; η: viscosidad del disolvente; **r<sub>h</sub>: radio hidrodinámico**, el radio de una esfera que difundiría igual que tu partícula, contando su capa de agua.
+- **k<sub>B</sub>·T**: la energía de los golpes del agua (k<sub>B</sub> es la constante de Boltzmann y T la temperatura en kelvin). Más temperatura → golpes más fuertes → se mueve más.
+- **η**: la **viscosidad** del líquido, lo espeso que es. En miel, todo se mueve más despacio que en agua.
+- **r<sub>h</sub>**: el **radio hidrodinámico**.
 
-**Cuanto más grande, menor D (difunde más despacio).** El DLS mide D y de ahí saca r<sub>h</sub>.
+**Cuanto más grande es la partícula, menor es D**: se mueve más despacio. El aparato mide D, conoce T y η, y despeja r<sub>h</sub>.
 </div>
 
-### La función de autocorrelación
+**Qué es exactamente el radio hidrodinámico.** Una proteína no es una bola perfecta, y además arrastra una capa de agua pegada a su superficie. El r<sub>h</sub> es **el radio de una esfera que se movería igual de rápido** que la proteína, con su capa de agua incluida. Por eso:
 
-¿Cómo se mide «lo rápido que parpadea»? Se compara la señal con **ella misma un tiempo τ después**. Si τ es muy corto, la partícula casi no se ha movido y la señal es casi igual: **correlación alta**. Si τ es largo, ya se ha movido y no se parece en nada: **correlación cero**. La curva de la correlación frente a τ (**función de autocorrelación**) cae antes para partículas pequeñas y más tarde para las grandes. **Del tiempo al que cae sale D, y de D sale r<sub>h</sub>.**
+- una proteína **globular** tiene un r<sub>h</sub> parecido a su tamaño real (por ejemplo, una proteína de ~15 kDa tiene un r<sub>h</sub> de unos 2 nm, es decir, un diámetro de unos 4 nm);
+- una proteína **alargada o desordenada** roza más con el agua y se mueve más despacio, así que da un r<sub>h</sub> **mayor** del que le correspondería por su masa (es la misma trampa que la SEC, apartado 2.1).
 
-[[IMG img/emm02/f_dls_corr.jpg 80%]]
+Ojo con un detalle de los papers: unos dan el **radio** y otros el **diámetro** (el doble). Mira siempre cuál es antes de comparar.
 
-Lo que hay que mirar en la curva:
+### Paso 4. De la curva a los tamaños: las dos formas de ajustar
 
-- **Línea base:** al final tiene que quedar **plana en cero**. Si no, algo va mal.
-- **Amplitud** (el valor al principio, o **intercepto**): entre 0 y 1. Se acepta de **0,2 a 0,9**; lo normal es **0,4–0,8**. Muy baja = poca señal (muestra muy diluida, fluorescencia); más de 1 = fluctuaciones del número de partículas (algo grande entra y sale del haz).
+El aparato tiene una curva de autocorrelación y quiere sacar tamaños. Hay dos maneras de hacerlo, según lo que se suponga sobre la muestra.
 
-[[IMG img/emm02/d24.jpg 49%]] [[IMG img/emm02/d26.jpg 49%]]
+**Forma 1: ajuste por cumulantes (un solo tamaño medio).** Supone que en la muestra hay **una sola población** de partículas, todas más o menos del mismo tamaño. Ajusta la curva con eso y da **dos números**:
 
-<p class="cap">Izquierda: tipos de función de autocorrelación. Derecha: artefactos comunes.</p>
+- el **tamaño medio**, llamado **Z-average** (o radio cumulante);
+- el **índice de polidispersión (PDI)**, que dice **cómo de distintos entre sí** son los tamaños alrededor de esa media (se explica justo abajo).
 
-### Artefactos
+Es el resultado que da siempre el aparato por defecto, y **solo es fiable si la muestra es homogénea**. Si hay dos poblaciones (por ejemplo, proteína y agregados), el cumulante da un «tamaño medio» que no es ninguna de las dos, como decir que la altura media de una clase con niños y padres es 1,40 m.
 
-[[IMG img/emm02/f_dls_artef.jpg 100%]]
-
-- **Polvo:** línea base irregular o ausente, mal ajuste, PDI alto. → Filtra la muestra y limpia la cubeta.
-- **Burbujas:** malos ajustes, intensidades muy altas o muy bajas, PDI alto. → Desgasifica y no agites.
-- **Agregación y sedimentación:** intensidades elevadas, **caída gradual con un «hombro» alargado** y **la línea base no se estabiliza**. Es lo que se ve en el ejemplo de **SET/TAF-1β A205C**.
-
-[[IMG img/emm02/d29.jpg 55%]]
-
-<p class="cap">Ejemplo: SET/TAF-1β WT, con curvas limpias y superpuestas, frente al mutante A205C, con una curva con hombro anotada como «burbuja».</p>
-
-### ¡Ojo con las representaciones! Número, volumen e intensidad
-
-Este es el punto en el que más se equivoca la gente. La luz que dispersa una partícula pequeña crece **muchísimo** con su tamaño: la **intensidad dispersada es ∝ d⁶** (con el doble de diámetro dispersa 64 veces más). El volumen es ∝ d³. Así que la misma muestra se ve totalmente distinta según cómo la representes:
-
-[[IMG img/emm02/f_dls_nvi.jpg 100%]]
-
-Si tienes **el mismo número** de partículas de **5 nm** y de **50 nm** (diámetro 10 veces mayor):
-
-- en **número**, los dos picos son iguales (1 : 1);
-- en **volumen**, el de 50 nm es **1000 veces** mayor (10³);
-- en **intensidad**, que es lo que mide de verdad el aparato, el de 50 nm es **un millón de veces** mayor (10⁶) y el pequeño **ni se ve**.
-
-**Consecuencia para interpretar gráficas:** en una distribución **por intensidad**, un pico grande de agregados **no significa que haya muchos**: basta una cantidad minúscula para dominar la señal. Y al revés: si en intensidad casi todo es el pico pequeño, la muestra está **muy limpia**. Para decir **cuánta** proteína está agregada, mira la distribución en **volumen** o en **número**.
-
-[[IMG img/emm02/d25.jpg 49%]] [[IMG img/emm02/d27.jpg 49%]]
-
-<p class="cap">Izquierda: ojo con las representaciones (intensidad, volumen y número). Derecha: modelos de ajuste.</p>
-
-### Dos formas de ajustar: cumulantes o distribución
-
-- **Radio cumulante** (*cumulant*): ajusta **un solo tamaño medio**, con una distribución **gaussiana** alrededor. Es para muestras **monodispersas** y da el **tamaño promedio** de las partículas y el **PDI**.
-- **Distribución de tamaños:** no supone ninguna forma y puede dar **varias poblaciones** (por ejemplo, monómero + agregados) con su **proporción**. Es para muestras **polidispersas**.
+**Forma 2: distribución de tamaños.** No supone nada: busca **qué mezcla de tamaños** explica la curva. El resultado es una gráfica con **uno o varios picos**, uno por cada población (por ejemplo, el monómero a 5 nm y los agregados a 300 nm), con la **proporción** de cada uno. Es la que hay que mirar cuando la muestra **no es homogénea**.
 
 [[IMG img/emm02/f_cumulantes.jpg 92%]]
-
 <p class="cap">Izquierda: el ajuste por cumulantes da un solo pico (un tamaño medio y el PDI). Derecha: el análisis de distribución puede separar el monómero de los agregados.</p>
 
-### Índice de polidispersión (PDI)
+### El índice de polidispersión (PDI)
 
-El PDI dice **cómo de distintos entre sí** son los tamaños de la muestra: **cuanto más bajo, más homogénea**.
+Ahora que ya sabes de dónde sale: el **PDI** es un número entre **0 y 1** que mide **lo ancha que es la distribución de tamaños** comparada con el tamaño medio. Dicho de otro modo, cuánto se parecen entre sí las partículas.
+
+- **PDI cercano a 0**: todas las partículas miden casi lo mismo. Muestra **monodispersa** (homogénea). Es lo que quieres.
+- **PDI alto**: hay partículas de tamaños muy distintos. Muestra **polidispersa**.
+
+Una comparación: en una caja de huevos de la misma talla, el PDI sería casi 0; en una bolsa con canicas, pelotas de tenis y balones, sería alto.
 
 [[IMG img/emm02/f_pdi.jpg 100%]]
 
-Con un **PDI alto** hay que sospechar que la proteína está **desplegándose** (desplegada es más heterogénea: en el ejemplo, nativa PDI = 0,17 y desplegada PDI = 0,29), que hay **agregados**, que conviven **varias especies** (monómero y dímero, por ejemplo) o que hay **contaminantes**.
+**Valores de referencia:** < 0,1 monodispersa; 0,1–0,3 casi monodispersa (aceptable para proteínas); > 0,3 polidispersa; cerca de 1, la muestra no se puede analizar.
 
-**Dos PDI distintos.** En polímeros se define la dispersidad como **M̄w / M̄n** (masa media ponderada / masa media numérica), que siempre vale **≥ 1** (1 = todas iguales). El **PDI del DLS** es otra cosa: un número de **0 a 1** que sale del **ajuste por cumulantes** (PDI = (σ/media)², anchura relativa de la distribución). **Más bajo = más monodispersa**, y a partir de **~0,3** la muestra se considera polidispersa.
+**Qué hacer si el PDI sale alto.** Sospecha, por este orden:
+
+- que hay **agregados** (lo más frecuente);
+- que conviven **varias especies**, por ejemplo monómero y dímero;
+- que la proteína se está **desplegando**: una cadena desplegada adopta muchas formas y la muestra se vuelve más heterogénea (en el ejemplo, la proteína nativa da PDI = 0,17 y la desplegada 0,29);
+- que hay **polvo o contaminantes** (ver artefactos, más abajo).
+
+Ojo: el PDI se calcula con el ajuste de cumulantes. Si el PDI es alto, el Z-average **no vale** como tamaño de la proteína: hay que mirar la **distribución**.
+
+### Paso 5. Número, volumen o intensidad: la trampa de las gráficas de DLS
+
+Esto es lo que más se equivoca al leer un DLS, y se pregunta mucho.
+
+**El problema.** Las partículas grandes dispersan **muchísima** más luz que las pequeñas. La intensidad que dispersa una partícula crece con la **sexta potencia** de su diámetro (**∝ d⁶**):
+
+- con el **doble** de diámetro, dispersa 2⁶ = **64 veces** más luz;
+- con **10 veces** el diámetro, dispersa 10⁶ = **un millón de veces** más.
+
+Es como intentar contar cuánta gente hay en una habitación por el ruido: una sola persona gritando tapa a cien que susurran.
+
+**La consecuencia.** El aparato mide luz, así que lo que da directamente es una distribución **en intensidad**. Pero se puede recalcular para expresarla de otras dos formas:
+
+- **En intensidad**: cuánta **luz** dispersa cada población. Es lo que mide el aparato.
+- **En volumen**: cuánto **volumen** (es decir, cuánta **masa** de proteína) hay en cada población. El volumen crece con d³.
+- **En número**: cuántas **partículas** hay de cada tamaño.
+
+**Ejemplo.** Una muestra con **el mismo número** de partículas de **5 nm** y de **50 nm** (diámetro 10 veces mayor):
+
+[[IMG img/emm02/f_dls_nvi.jpg 100%]]
+
+- **En número**: dos picos iguales (1 : 1), porque hay las mismas.
+- **En volumen**: el de 50 nm es **1000 veces** mayor (10³), porque cada una ocupa 1000 veces más.
+- **En intensidad**: el de 50 nm es **un millón de veces** mayor (10⁶) y el de 5 nm **ni se ve**.
+
+**Cómo usarlo al interpretar una gráfica:**
+
+1. **Mira primero el título del eje y**: «Intensity», «Volume» o «Number».
+2. Si es **en intensidad** y hay un **pico grande de agregados**, eso **no significa que haya muchos agregados**: una cantidad minúscula basta para dominar la señal.
+3. Si es **en intensidad** y **casi todo es el pico pequeño**, la muestra está **muy limpia**: si hubiera agregados, aunque fueran pocos, se verían.
+4. Para decir **cuánta proteína está agregada**, mira la distribución **en volumen** (o en número).
+
+### La calidad de la medida: amplitud y línea base
+
+Antes de fiarse del tamaño hay que comprobar que la curva de autocorrelación es buena. Se miran dos cosas:
+
+**La amplitud (o intercepto).** Es **la altura de la curva al principio**, a la izquierda, antes de caer. Dice **cuánta señal útil** hay: cuánto parpadea la luz de verdad comparado con el ruido del aparato. En teoría podría valer 1, pero en la práctica la óptica del aparato la rebaja.
+
+- **Entre 0,2 y 0,9** se acepta; lo normal es **0,4–0,8**. Medida buena.
+- **Muy baja** (cerca de 0): hay **poca señal**. La muestra está muy **diluida**, o la proteína **emite fluorescencia** (esa luz llega al detector pero no parpadea, y «aplana» la curva).
+- **Mayor que 1**: algo **grande entra y sale** del haz de luz (polvo, un agregado enorme), y al pasar da destellos. Se llama «fluctuación del número de partículas».
+
+**La línea base.** Es la **parte final** de la curva, a la derecha. Tiene que quedar **plana y en 0**: a tiempos largos, la señal ya no se parece a sí misma. Si no llega a 0 o se ve irregular, hay partículas muy grandes que se mueven tan despacio que siguen «parecidas» a tiempos largos (agregados) o algo raro en la muestra.
+
+[[IMG img/emm02/d24.jpg 62%]]
+<p class="cap">Tipos de curva de autocorrelación: medida buena (azul), fluctuación del número de partículas (rojo, amplitud por encima de 1), dispersión múltiple (verde, muestra demasiado concentrada: la luz rebota en varias partículas antes de salir) y fluorescencia (naranja, amplitud casi nula).</p>
+
+### Artefactos: cómo se ve cada problema en la curva
+
+Cada problema de la muestra deja una huella reconocible en la curva de autocorrelación (en la figura, la discontinua azul es una medida buena):
+
+[[IMG img/emm02/f_dls_artef.jpg 100%]]
+
+- **Polvo.** Unas pocas motas grandes cruzan el haz de vez en cuando y dan destellos enormes. La curva cae bien pero la **línea base sale irregular, con ruido**, el ajuste es malo y el PDI sale alto. **Solución:** filtrar la muestra y limpiar la cubeta.
+- **Burbujas.** Una burbuja es una partícula enorme que dispersa muchísimo y se mueve de forma rara. La curva tiene un **escalón** o una segunda caída, y la intensidad sale anormalmente alta o baja. **Solución:** desgasificar la muestra y no agitarla al cargarla.
+- **Agregación y sedimentación.** Los agregados son grandes y lentos, así que la curva tiene una **segunda caída muy tardía** (un **«hombro» alargado** a τ largos) y la **línea base no llega a 0** o no se estabiliza. La intensidad sale alta. Si además los agregados se van al fondo (sedimentan), la señal va cambiando mientras se mide. Es lo importante para el examen: **hombro a tiempos largos = partículas grandes = agregados**.
+
+**Un ejemplo real:** la proteína SET/TAF-1β silvestre da curvas limpias y todas iguales al repetir la medida. El mutante A205C da curvas que no se superponen, y una de ellas con un hombro (una burbuja o un agregado).
+
+[[IMG img/emm02/d29.jpg 55%]]
+
+### Cómo interpretar un DLS en el examen
+
+1. **Di qué es:** el DLS mide las fluctuaciones de la luz dispersada por partículas que se mueven por movimiento browniano; con la función de autocorrelación saca el coeficiente de difusión D y, con la ecuación de Stokes-Einstein, el **radio hidrodinámico**.
+2. **Mira qué gráfica te dan:**
+   - **Curva de autocorrelación**: ¿cae pronto (pequeñas) o tarde (grandes)? ¿Una sola caída limpia o un hombro a τ largos (agregados)? ¿Línea base en 0?
+   - **Distribución de tamaños**: ¿un pico o varios? ¿En intensidad, volumen o número?
+3. **Compara el tamaño con lo esperado.** Una proteína globular de 10–100 kDa mide **pocos nm** (r<sub>h</sub> de 2–5 nm). Si sale de **cientos de nm o µm**, son **agregados** (es la clave de EX-1). Si sale algo mayor de lo esperado, puede ser un **oligómero** o una proteína **alargada o desordenada**.
+4. **Comenta la homogeneidad con el PDI**: < 0,3 homogénea; alto → agregados, varias especies o despliegue.
+5. **Si hay un pico de agregados en intensidad**, aclara que en intensidad pesan muchísimo (∝ d⁶) y que en volumen probablemente son muy pocos.
 
 ## 4.4 SEC-MALS: la masa absoluta <span class="nx">· no ha caído</span>
 
@@ -377,42 +453,17 @@ Si se pone el MALS **a la salida de una SEC (SEC-MALS)**: la SEC **separa** las 
 
 ## 4.5 Ultracentrifugación analítica (AUC): solo la idea <span class="nx">· no ha caído</span>
 
-Se centrifuga la muestra a velocidades enormes (50 000 rpm) y se sigue con un sistema óptico **cómo se va al fondo**.
+Se centrifuga la muestra a velocidades enormes y se sigue con un sistema óptico **cómo se va al fondo** la proteína. Compiten dos cosas: la **fuerza centrífuga**, que la empuja al fondo, y la **difusión**, que tiende a repartirla por todo el tubo.
 
 [[IMG img/emm02/x_auc.jpg 78% fija]]
 
-En la ultracentrífuga **siempre compiten dos cosas**: la **fuerza centrífuga** empuja la proteína hacia el **fondo**, y la **difusión** tiende a repartirla **igual por todo el tubo**. Según cuál gane, hay dos modos de trabajo.
+- **Velocidad de sedimentación** (muy rápido, ≈ 50 000 rpm): se mide lo rápido que avanza la proteína hacia el fondo. Eso da el **coeficiente de sedimentación (s)**, que depende de la **masa y de la forma**. Sirve para **contar especies** (monómero, dímero, agregados): el programa da una gráfica **c(s)** con un pico por especie.
+- **Equilibrio de sedimentación** (despacio, horas): la proteína deja de moverse y queda un gradiente que depende **solo de la masa**. Da la **masa absoluta**.
 
-**Velocidad de sedimentación.** Se centrifuga **muy rápido** (≈ 50 000 rpm): gana la fuerza centrífuga y la proteína se va al fondo. Cada pocos minutos se hace una «foto» de la concentración a lo largo de la celda, y se mide **lo rápido que avanza el frente** de proteína. Esa velocidad da el **coeficiente de sedimentación (s)**, en Svedberg (S). s depende de la **masa y de la forma**: una proteína alargada roza más con el agua y va más despacio.
-
-**La gráfica: perfiles de velocidad de sedimentación.** Cada curva es una foto, de más clara a más oscura según pasa el tiempo.
-
-[[IMG img/emm02/t2_auc_a.jpg 58%]]
-<p class="cap">Redibujo cualitativo de Howlett, Minton y Rivas 2006.</p>
-
-Cómo se lee: a la izquierda del frente ya **no queda proteína**; a la derecha está la **meseta**, que baja un poco con el tiempo porque la celda se ensancha hacia el fondo. El **frente avanza** hacia el fondo, y su velocidad da s. Al fondo del todo se amontona la proteína.
-
-**Equilibrio de sedimentación.** Se centrifuga **despacio** (≈ 8000 rpm) durante horas, hasta que la sedimentación y la difusión **se compensan**. La proteína deja de moverse y queda un **gradiente estable**, con menos proteína arriba y más abajo. Ese gradiente depende **solo de la masa** (la masa «de flotación», corregida por el empuje del agua) y no de la forma, así que da la **masa absoluta**.
-
-**La gráfica: gradientes de equilibrio de tres proteínas de distinta masa.**
-
-[[IMG img/emm02/t2_auc_b.jpg 58%]]
-<p class="cap">Redibujo de Howlett <i>et al.</i> 2006; las curvas están calculadas con la ecuación del equilibrio para 30, 65 y 130 kDa a 8000 rpm.</p>
-
-Cómo se lee: cuanto **más pesa**, **más empinada** es la curva (la de 130 kDa se amontona más en el fondo). Todas se cruzan cerca de c₀ porque la proteína no se crea ni se destruye: solo se redistribuye.
-
-[[IMG img/emm02/d31.jpg 49%]]
-
-**Para qué es especialmente bueno: los equilibrios.** Como trabaja en disolución, sin una columna que diluya ni una matriz con la que interaccionar, el AUC puede ver un equilibrio monómero ⇄ dímero **tal como está**. Con la serie de fotos de velocidad, un programa calcula la **distribución c(s)**: cuánta proteína hay con cada valor de s, como un cromatograma sin columna.
-
-**La gráfica: c(s) de una proteína que forma dímeros, en dos casos.**
+Su ventaja es que trabaja en disolución, sin columna, así que ve los equilibrios monómero ⇄ dímero tal como están: si el equilibrio es rápido, en vez de dos picos sale **un pico ancho en medio** que se mueve al cambiar la concentración.
 
 [[IMG img/emm02/t2_auc_c.jpg 58%]]
-<p class="cap">Redibujo cualitativo de Howlett <i>et al.</i> 2006.</p>
-
-Cómo se lee: si el monómero y el dímero **no se interconvierten** (negro), salen **dos picos finos**, uno por especie. Si el equilibrio es **rápido** (rojo), cada molécula pasa muchas veces de monómero a dímero mientras sedimenta, y el aparato ve un **promedio**: un **pico ancho en medio**, que se mueve con la concentración. Es lo mismo que le pasa al SEC-MALS con un equilibrio rápido (apartado 4.4).
-
-**Si te lo preguntan:** «La velocidad de sedimentación da s, que depende de la masa y de la forma, y sirve para contar especies (monómero, dímero, agregados). El equilibrio de sedimentación da la masa absoluta sin suponer una forma. Como trabaja en disolución, sin columna ni matriz, permite estudiar equilibrios reversibles y sacar K<sub>D</sub>.»
+<p class="cap">c(s) de una proteína que forma dímeros. Si monómero y dímero no se interconvierten (negro), salen dos picos; si el equilibrio es rápido (rojo), un pico ancho en medio.</p>
 
 # 5.Chuleta: qué técnica responde a cada pregunta
 
