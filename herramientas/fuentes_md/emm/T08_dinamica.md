@@ -16,7 +16,7 @@ Una estructura de rayos X, de crio-EM o el primer modelo de un PDB de RMN es una
 
 El profesor lo introduce con el complejo **HLA–péptido–receptor de células T** (García-Guerrero et al. 2016): las estructuras cristalinas del HLA con péptidos distintos son casi iguales, y **la estructura no explica** por qué unos péptidos activan la célula T y otros no. La diferencia está en **cómo se mueve** el complejo, y eso hay que medirlo (RMN) o simularlo (dinámica molecular).
 
-**Tipos de movimientos internos** (clasificación de la diapositiva):
+**Tipos de movimientos internos.** El profesor los clasifica según **cuánto** se desplazan los átomos y **cuánto tardan**:
 
 | Tipo | Amplitud | Escala de tiempo | Ejemplos |
 |---|---|---|---|
@@ -31,21 +31,25 @@ Lo importante para el examen: **cada técnica ve una ventana de tiempo**. La rel
 
 # 2.El factor térmico (B) en cristalografía <span class="bx">· base para el examen</span>
 
-En rayos X (Tema 6), la posición de cada átomo tiene **dos fuentes de incertidumbre**:
+**La idea.** En rayos X (Tema 6) no se ve un átomo quieto, sino la **media** de ese átomo en millones de celdas del cristal y durante todo el tiempo que dura la medida. Si el átomo está quieto y en el mismo sitio en todas las celdas, su densidad electrónica sale **nítida**; si se mueve o está en sitios distintos, sale **emborronada**. El **factor B** (o factor térmico) es el número que mide ese emborronamiento, átomo a átomo.
+
+El emborronamiento tiene **dos causas**, y el B no las distingue:
 
 - **Movimiento térmico**: el átomo **vibra** alrededor de su posición de equilibrio.
 - **Desorden**: el átomo (o un grupo de átomos) **no ocupa la misma posición en todas las celdas** del cristal.
 
-Durante el refinado se ajusta para cada átomo *j* su **factor B**. La ocupación (*n<sub>j</sub>*) se fija en 1,0, y los B distintos de la media se comprueban con el mapa F<sub>o</sub> − F<sub>c</sub>. **El B refleja las dos cosas a la vez.** Si se debiera solo al movimiento térmico:
+Durante el refinado se ajusta un B para cada átomo *j*. La ocupación (*n<sub>j</sub>*) se fija en 1,0, y los B que se salen de la media se comprueban con el mapa F<sub>o</sub> − F<sub>c</sub>.
+
+**La fórmula.** Si todo el emborronamiento se debiera a la vibración, el B sería proporcional a **cuánto se desplaza el átomo de media al cuadrado**, ⟨u<sub>j</sub>²⟩ (la varianza de su posición en una dirección):
 
 <div class="fml">B<sub>j</sub> = 8·π²·⟨u<sub>j</sub>²⟩ ≈ 79·⟨u<sub>j</sub>²⟩</div>
 
-donde ⟨u<sub>j</sub>²⟩ es la **varianza de la posición** del átomo (en una dirección). Valores típicos: **cadenas laterales 5–60 Å²**, **cadena principal 5–35 Å²**. El B también puede ser **anisotrópico** (el átomo vibra más en una dirección que en otra). Esto solo se refina con datos de muy alta resolución.
+Es decir, un B de 79 Å² corresponde a un átomo que se aparta ~1 Å de su sitio. Valores típicos: **cadenas laterales 5–60 Å²**, **cadena principal 5–35 Å²** (la cadena principal está más sujeta). El B también puede ser **anisotrópico** (el átomo vibra más en una dirección que en otra), pero eso solo se refina con datos de muy alta resolución.
 
 [[IMG img/emm08/c8_bfac.jpg 74% fija]]
 <p class="cap">Arriba: factor B real de la ubiquitina (1UBQ, 1,8 Å) por residuo, con la media de la cadena principal (azul) y de las cadenas laterales (naranja); la barra inferior marca las hebras (cian) y las hélices (rojo). Abajo, en 3D: el mismo B pintado como «putty» (cuanto más gruesa y roja, mayor B). La cola C-terminal y el lazo β1–β2 son las zonas más móviles, y las cadenas laterales siempre tienen B mayor que la cadena principal.</p>
 
-**Cómo se usa:** un B **alto** en una zona indica que se **mueve** o que está **desordenada** (las dos cosas no se pueden separar con un solo cristal). Para comparar el B con una dinámica, se pasa a fluctuación: **RMSF ≈ √(3B/8π²)** (lo hago en el apartado 8.3). ⚠️ Esta conversión no la dio el profesor; el factor 3 aparece porque el RMSF es en 3D y el ⟨u²⟩ del B, en una dirección.
+**Cómo se usa:** un B **alto** en una zona indica que se **mueve** o que está **desordenada** (con un solo cristal no se puede saber cuál de las dos). Para comparar el B con una dinámica, se pasa a fluctuación: **RMSF ≈ √(3B/8π²)** (lo hago en el apartado 8.3). ⚠️ Esta conversión no la dio el profesor; el factor 3 aparece porque el RMSF es en 3D y el ⟨u²⟩ del B, en una dirección.
 
 # 3.Dinámica por RMN: relajación y parámetro de orden <span class="ex">· ha caído en examen</span>
 
@@ -55,19 +59,23 @@ donde ⟨u<sub>j</sub>²⟩ es la **varianza de la posición** del átomo (en un
 
 ## 3.1 Por qué la relajación mide el movimiento
 
-La relajación nuclear (T₁ y T₂, Tema 7) ocurre porque cada núcleo siente **campos magnéticos locales que fluctúan** cuando la molécula se mueve. En el ¹⁵N de una amida hay dos mecanismos:
+**La idea.** Tras un pulso, la magnetización vuelve al equilibrio (relajación, T₁ y T₂, Tema 7). Para volver, cada núcleo necesita que **algo a su alrededor cambie**: un campo magnético local que **fluctúe**. Y esos campos fluctúan precisamente **porque la molécula se mueve**. Por eso la relajación es un «chivato» del movimiento: si cambia cómo se mueve un N–H, cambia cómo relaja su ¹⁵N.
 
-- **Interacción dipolar** con su H: el campo que crea el H sobre el N depende de la distancia (fija, 1,02 Å) y del **ángulo θ** del enlace N–H con B₀. Al girar la molécula, θ cambia y el campo **fluctúa**.
-- **Anisotropía del desplazamiento químico (CSA)**: el apantallamiento del N no es igual en todas las direcciones (la nube electrónica es un elipsoide); al girar, también fluctúa.
+En el ¹⁵N de una amida hay dos fuentes de campo local:
 
-Cómo de rápido fluctúan esos campos lo da el **tiempo de correlación τc** (lo que tarda la molécula en girar un radián). Para una proteína globular, el profesor da la regla:
+- **Interacción dipolar** con su H: el H es un pequeño imán pegado al N (a 1,02 Å). El campo que crea sobre el N depende del **ángulo θ** del enlace N–H con B₀. Al girar la molécula, θ cambia y el campo **fluctúa**.
+- **Anisotropía del desplazamiento químico (CSA)**: la nube electrónica que apantalla al N no es esférica sino un elipsoide; al girar, el apantallamiento que siente el N también fluctúa.
+
+**¿Cómo de rápido fluctúan?** Depende de lo rápido que **gira** la molécula entera en el disolvente. Una molécula pequeña da volteretas muy deprisa; una grande, despacio. Eso se mide con el **tiempo de correlación τc**: lo que tarda la molécula en girar un radián. Para una proteína globular, el profesor da la regla:
 
 <div class="fml">τ<sub>c</sub> ≈ 1,3·10⁻¹² · M (Da) &nbsp; segundos</div>
 
 ⚠️ Es una regla de orden de magnitud: para la ubiquitina (8,6 kDa) da ~11 ns, y el valor medido a 25 °C es de ~4 ns. Sirve para ver la **tendencia**: a más masa, más τc.
 
-- **R₁ = 1/T₁** es **máxima** cuando hay muchas fluctuaciones a la frecuencia de Larmor ω₀ (ω₀·τc ≈ 1). Por encima, R₁ vuelve a bajar.
-- **R₂ = 1/T₂** **aumenta siempre** con τc: cuanto más lento gira la molécula, menos se promedian los campos locales. Por eso las proteínas grandes tienen señales **anchas** (Tema 7).
+**Cómo afecta τc a cada relajación:**
+
+- **R₁ = 1/T₁** (volver a z) necesita intercambiar energía con el entorno, y eso solo ocurre con fluctuaciones **a la frecuencia de Larmor** ω₀ (como empujar un columpio a su ritmo). Hay más fluctuaciones a esa frecuencia cuando ω₀·τc ≈ 1: ahí R₁ es **máxima**. Si la molécula gira más lento, R₁ vuelve a bajar.
+- **R₂ = 1/T₂** (perder la fase en el plano xy) crece con cualquier campo local que **no se promedie**. Cuanto más lento gira la molécula, menos se promedian, y antes se desfasan los espines: R₂ **aumenta siempre** con τc. Por eso las proteínas grandes tienen señales **anchas** (Tema 7).
 
 ## 3.2 Lo que se mide: R₁, R₂ y NOE heteronuclear por residuo
 
@@ -85,7 +93,7 @@ Con R₁, R₂ y NOE se ajusta el modelo **«model-free»** (Lipari–Szabo), qu
 - **S²** (**parámetro de orden**): indica **cuánto se restringe** la orientación del N–H. Va de **1** (N–H rígido, solo gira con la proteína) a **0** (gira libremente). Se puede imaginar el N–H moviéndose **dentro de un cono**: cuanto más abierto el cono, menor S².
 - **τ<sub>e</sub>**: lo rápido que es ese movimiento interno (ps).
 
-**S² se relaciona con la entropía conformacional** (diapositiva): un N–H más libre (menor S²) contribuye con **más entropía**. Por eso, si al unir un ligando una zona se vuelve más rígida, se paga entropía.
+**S² se relaciona con la entropía conformacional** (lo dice el profesor): un N–H más libre (menor S²) contribuye con **más entropía**. Por eso, si al unir un ligando una zona se vuelve más rígida, se paga entropía.
 
 [[IMG img/emm08/c8_s2.jpg 82% fija]]
 <p class="cap">Arriba, en 3D: el N–H se mueve dentro de un cono estrecho (S² ≈ 0,9, azul) o ancho (S² ≈ 0,4, rojo), y a la derecha el S² de mi dinámica a 300 K pintado sobre la estructura (azul y fino, rígido; rojo y grueso, móvil). Abajo: S² de cada N–H y los R₁, R₂ y NOE heteronuclear que predice el modelo «model-free» con ese S² (600 MHz, τc = 4,1 ns, τe = 50 ps). La cola C-terminal (72–76) tiene S² y NOE bajos y R₂ menor: es la zona flexible. ⚠️ R₁, R₂ y NOE son calculados por mí a partir del S² de la simulación, no medidos.</p>
@@ -121,22 +129,28 @@ Estos procesos en **µs–ms** son muy interesantes porque suelen estar **ligado
 
 La solución «exacta» sería la **ecuación de Schrödinger dependiente del tiempo**, pero las proteínas tienen **miles de átomos** y es imposible. Se usan **modelos empíricos**: se trabaja con **mecánica clásica** (los átomos son bolas con carga unidas por muelles) y solo se resuelven las ecuaciones del movimiento. Para eso hace falta una **función de energía potencial** (el **campo de fuerzas**), que da la energía de la molécula **a partir de las coordenadas** de todos sus átomos.
 
-Hay muchos campos de fuerza (**MM2, CHARMM, AMBER, OPLS, GROMOS, TRIPOS…**). La **forma de la función es similar en todos**; cambian los tipos de moléculas para los que están hechos, el método para obtener los parámetros y las propiedades que reproducen bien. La de AMBER (Cornell et al. 1995):
+Hay muchos campos de fuerza (**MM2, CHARMM, AMBER, OPLS, GROMOS, TRIPOS…**). La **forma de la función es similar en todos**; cambian los tipos de moléculas para los que están hechos, el método para obtener los parámetros y las propiedades que reproducen bien.
 
-<div class="fml">E<sub>total</sub> = Σ<sub>enlaces</sub> K<sub>r</sub>(r − r<sub>eq</sub>)² + Σ<sub>ángulos</sub> K<sub>θ</sub>(θ − θ<sub>eq</sub>)² + Σ<sub>torsiones</sub> (V<sub>n</sub>/2)[1 + cos(nφ − γ)] + Σ<sub>i&lt;j</sub> [A<sub>ij</sub>/R<sub>ij</sub>¹² − B<sub>ij</sub>/R<sub>ij</sub>⁶ + q<sub>i</sub>q<sub>j</sub>/(εR<sub>ij</sub>)]</div>
+**La idea: la molécula como bolas y muelles.** La energía se construye sumando cosas sencillas, cada una con un dibujo mental claro:
 
-| Término | Qué describe | Forma |
+| Término | Qué describe | Cómo es la energía |
 |---|---|---|
-| **Enlaces** | estirar o comprimir un enlace | muelle (parábola) alrededor de r<sub>eq</sub> |
-| **Ángulos** | abrir o cerrar el ángulo entre dos enlaces | muelle alrededor de θ<sub>eq</sub> |
-| **Torsiones** (diedros) | girar alrededor de un enlace (φ, ψ, χ) | periódica, con n mínimos |
-| **van der Waals** (Lennard-Jones) | repulsión de corto alcance (R⁻¹²) y atracción de dispersión (R⁻⁶) entre átomos **no enlazados** | pozo con mínimo a ~3–4 Å |
-| **Electrostática** (Coulomb) | atracción o repulsión entre cargas parciales | 1/R, de largo alcance |
+| **Enlaces** | estirar o comprimir un enlace | un **muelle**: cuesta energía alejarse de la longitud de equilibrio r<sub>eq</sub>, tanto si se estira como si se comprime (parábola) |
+| **Ángulos** | abrir o cerrar el ángulo entre dos enlaces | otro muelle, alrededor del ángulo de equilibrio θ<sub>eq</sub> |
+| **Torsiones** (diedros) | girar alrededor de un enlace (φ, ψ, χ) | **periódica**: al dar la vuelta se repiten los mínimos (alternado, eclipsado…) |
+| **van der Waals** (Lennard-Jones) | dos átomos **no enlazados** que se acercan | lejos, se atraen un poco (dispersión, R⁻⁶); demasiado cerca, chocan sus nubes y se repelen muy fuerte (R⁻¹²); el mínimo queda a ~3–4 Å |
+| **Electrostática** (Coulomb) | atracción o repulsión entre cargas parciales | 1/R: decae despacio, es de **largo alcance** |
+
+Los tres primeros son los términos **enlazantes** (entre átomos unidos por 1, 2 o 3 enlaces). Los dos últimos son los **no enlazantes** (entre todos los demás pares); como hay muchísimos pares, son los que más cuesta calcular.
 
 [[IMG img/emm08/c8_ff.jpg 90% fija]]
 <p class="cap">Arriba: la forma de cada término. Abajo, en 3D y con los mismos colores, los tres primeros residuos de la ubiquitina (Met1–Gln2–Ile3): un enlace N–Cα (azul), el ángulo N–Cα–C (verde), la torsión φ (morado), un par de átomos no enlazados con interacción de van der Waals (naranja) y una interacción electrostática O···N (rojo).</p>
 
-Los tres primeros términos son los **enlazantes** (entre átomos unidos por 1, 2 o 3 enlaces); los dos últimos, los **no enlazantes** (entre todos los demás pares), que son los que más cuesta calcular.
+**La fórmula.** Sumando los cinco términos para todos los enlaces, ángulos, torsiones y pares de átomos sale la energía total. Por ejemplo, la de AMBER (Cornell et al. 1995):
+
+<div class="fml">E<sub>total</sub> = Σ<sub>enlaces</sub> K<sub>r</sub>(r − r<sub>eq</sub>)² + Σ<sub>ángulos</sub> K<sub>θ</sub>(θ − θ<sub>eq</sub>)² + Σ<sub>torsiones</sub> (V<sub>n</sub>/2)[1 + cos(nφ − γ)] + Σ<sub>i&lt;j</sub> [A<sub>ij</sub>/R<sub>ij</sub>¹² − B<sub>ij</sub>/R<sub>ij</sub>⁶ + q<sub>i</sub>q<sub>j</sub>/(εR<sub>ij</sub>)]</div>
+
+Cada sumando es una fila de la tabla: K<sub>r</sub> y K<sub>θ</sub> son la «dureza» de los muelles, V<sub>n</sub> la altura de la barrera de giro, A y B los parámetros de van der Waals de cada pareja de átomos, q las cargas parciales y ε la constante dieléctrica.
 
 # 6.Minimización de energía y Monte Carlo <span class="nx">· no ha caído</span>
 
@@ -153,11 +167,13 @@ Los tres primeros términos son los **enlazantes** (entre átomos unidos por 1, 
 
 ## 7.1 Teoría y práctica: integrar las ecuaciones de Newton
 
-**Teoría:** cada átomo obedece la **segunda ley de Newton**, y la fuerza es menos el **gradiente** de la energía potencial (el campo de fuerzas del apartado 5):
+**La idea.** Si sé dónde está cada átomo y qué fuerza siente, sé hacia dónde se moverá en el instante siguiente. Y la fuerza la da el campo de fuerzas: cada átomo es empujado **hacia donde baja la energía**, como una bola en una ladera (cuanto más empinada la ladera, más fuerza). Repitiendo esto paso a paso se obtiene una **película** del movimiento de la proteína: la **trayectoria**.
+
+**Teoría:** cada átomo obedece la **segunda ley de Newton**, y la fuerza es menos la **pendiente** (el gradiente) de la energía potencial del apartado 5:
 
 <div class="fml">F<sub>i</sub> = m<sub>i</sub>·a<sub>i</sub> = m<sub>i</sub>·d²r<sub>i</sub>/dt² &nbsp;&nbsp;&nbsp; F<sub>i</sub> = −∂V(r₁, …, r<sub>n</sub>)/∂r<sub>i</sub></div>
 
-**Práctica:** con tantas partículas **no hay solución algebraica**. Se usan **aproximaciones numéricas**: se calculan las fuerzas, se mueven todos los átomos un **intervalo de tiempo corto Δt**, se recalculan las fuerzas y así sucesivamente. El Δt debe ser **mucho menor que la vibración más rápida** (los enlaces con H, ~10 fs): se usan **Δt de 0,5 a 2,0 fs**. Por eso una simulación de 1 µs necesita ~10⁹ pasos.
+**Práctica:** con tantas partículas **no hay solución algebraica**. Se usan **aproximaciones numéricas**: se calculan las fuerzas, se mueven todos los átomos durante un **intervalo de tiempo corto Δt** como si la fuerza no cambiara, se recalculan las fuerzas y así sucesivamente. Para que esa aproximación valga, Δt tiene que ser **mucho menor que la vibración más rápida** (los enlaces con H, ~10 fs): se usan **Δt de 0,5 a 2,0 fs**. Por eso una simulación de 1 µs necesita ~10⁹ pasos.
 
 [[IMG img/emm08/c8_dt.jpg 72% fija]]
 <p class="cap">Un átomo unido por un enlace (oscilador), integrado con un Δt pequeño (azul: sigue la solución exacta y la energía total se conserva) y con un Δt demasiado grande (rojo: la posición diverge y la energía «explota»). ⚠️ Ejemplo propio, en unidades arbitrarias.</p>
@@ -172,13 +188,17 @@ Los tres primeros términos son los **enlazantes** (entre átomos unidos por 1, 
 
 ## 7.3 La temperatura
 
-Las biomoléculas **no son sistemas aislados**: intercambian calor con el medio, a temperatura controlada. En la simulación, la temperatura sale de la **energía cinética** de los átomos:
+Las biomoléculas **no son sistemas aislados**: intercambian calor con el medio, a temperatura controlada, y la simulación tiene que imitarlo.
 
-<div class="fml">⟨K⟩<sub>NVT</sub> = (3/2)·N·k<sub>B</sub>·T &nbsp;&nbsp;&nbsp; K = (1/2)·Σ m<sub>i</sub>v<sub>i</sub>²</div>
+**Medir la temperatura.** La temperatura no es más que **lo deprisa que se mueven los átomos** de media. En la simulación se conocen las velocidades de todos ellos, así que se calcula su energía cinética K y de ahí sale T (cada átomo aporta (3/2)k<sub>B</sub>T, uno por cada dirección del espacio):
 
-Para controlarla, se **escalan las velocidades** (v<sub>i</sub> → λ·v<sub>i</sub>) o se **acopla el sistema a un baño térmico** (Berendsen 1984): la temperatura tiende a la del baño con un tiempo característico τ:
+<div class="fml">K = (1/2)·Σ m<sub>i</sub>v<sub>i</sub>² &nbsp;&nbsp;&nbsp; ⟨K⟩<sub>NVT</sub> = (3/2)·N·k<sub>B</sub>·T</div>
+
+**Controlar la temperatura (termostato).** Si la T calculada se pasa de la deseada, se **frenan un poco** todos los átomos; si se queda corta, se **aceleran**: se multiplican las velocidades por un factor λ (v<sub>i</sub> → λ·v<sub>i</sub>). Hacerlo de golpe es brusco; el termostato de **Berendsen** (1984) lo hace suave, como si el sistema estuviera **acoplado a un baño** a T₀: la temperatura se acerca a la del baño con un tiempo característico τ (τ corto = acoplamiento fuerte):
 
 <div class="fml">dT/dt = (T₀ − T)/τ &nbsp;&nbsp;&nbsp; λ = [1 + (Δt/τ)(T₀/T − 1)]<sup>1/2</sup></div>
+
+Fíjate en λ: si T = T₀, λ = 1 y no se toca nada; si T > T₀, λ < 1 y se frena.
 
 [[IMG img/emm08/c8_berendsen.jpg 50% fija]]
 <p class="cap">Termostato de Berendsen: con τ corto (rojo) el sistema llega enseguida a la T del baño; con τ largo (azul), poco a poco. ⚠️ Curvas ilustrativas.</p>
@@ -201,7 +221,7 @@ Para controlarla, se **escalan las velocidades** (v<sub>i</sub> → λ·v<sub>i<
 5. **Producción** (NVE o NVT): la trayectoria que se analiza.
 6. **Análisis** de la trayectoria, usando la estructura de partida como **referencia**.
 
-**Para qué se usa** (diapositiva): estudiar el **movimiento** y los **cambios de conformación** inducidos por cambios redox, **mutaciones** o la unión de un cofactor; calcular **energías libres** (unión de inhibidores, estabilidad); determinar la **conformación**; y estudiar el **plegamiento**.
+**Para qué se usa** (según el profesor): estudiar el **movimiento** y los **cambios de conformación** inducidos por cambios redox, **mutaciones** o la unión de un cofactor; calcular **energías libres** (unión de inhibidores, estabilidad); determinar la **conformación**; y estudiar el **plegamiento**.
 
 # 8.Análisis de la trayectoria <span class="ex">· ha caído en examen</span>
 
@@ -213,9 +233,11 @@ El análisis **depende del problema** que se quiera estudiar: cambios en la **ge
 
 ## 8.1 RMSD frente al tiempo: ¿es estable la simulación?
 
+**La idea.** Se superpone cada fotograma de la trayectoria con la estructura **de partida** y se mira **cuánto se ha alejado**: para cada átomo, la distancia entre donde está ahora y donde estaba al principio; se elevan al cuadrado, se hace la media de todos los átomos y se saca la raíz. Sale **un número por fotograma**, y se representa frente al tiempo:
+
 <div class="fml">RMSD(t) = √[ Σ<sub>i</sub> (x<sub>i</sub>(t) − x<sub>i</sub><sup>ref</sup>)² / n ]</div>
 
-El **RMSD** mide cuánto se **aleja**, en cada instante, la estructura de la **de partida** (tras superponerlas). Se calcula con los Cα, la cadena principal o todos los átomos, o con los átomos de un ligando. **Cómo se lee:**
+Se calcula con los Cα, la cadena principal o todos los átomos, o con los átomos de un ligando. **Cómo se lee:**
 
 - **Sube al principio y luego se estabiliza en una meseta**: la proteína se ha **relajado** desde la estructura del cristal y ya está **equilibrada**. Solo se analiza la parte de la meseta.
 - **Meseta baja** (1–3 Å en una proteína globular): la estructura es **estable** y se parece a la inicial.
@@ -223,18 +245,22 @@ El **RMSD** mide cuánto se **aleja**, en cada instante, la estructura de la **d
 
 ## 8.2 Radio de giro (R<sub>g</sub>): ¿se mantiene compacta?
 
+**La idea.** El **R<sub>g</sub>** mide lo **compacta** que es la proteína, como en SAXS (Tema 4): es la distancia media (ponderada por la masa) de los átomos a su centro de masas. Una proteína plegada tiene los átomos apiñados y R<sub>g</sub> pequeño; si se despliega o un dominio se separa, los átomos se alejan del centro y R<sub>g</sub> **aumenta**:
+
 <div class="fml">R<sub>g</sub> = √(I/m) = √[ Σ m<sub>i</sub>·(r<sub>i</sub> − r<sub>cm</sub>)² / Σ m<sub>i</sub> ]</div>
 
-El **R<sub>g</sub>** mide lo **compacta** que es la proteína (como en SAXS, Tema 4). Si se mantiene **constante**, la proteína sigue plegada; si **aumenta**, se está **expandiendo** o desplegando (o un dominio se separa).
+Si se mantiene **constante** a lo largo de la trayectoria, la proteína sigue plegada.
 
 [[IMG img/emm08/c8_rmsd.jpg 70% fija]]
 <p class="cap">Arriba: RMSD de los Cα frente a la estructura de partida y R<sub>g</sub> de la ubiquitina en mis simulaciones a 300 K (azul) y 450 K (rojo). Abajo, en 3D y con los mismos colores: la estructura inicial (gris) superpuesta con la final a 300 K y a 450 K, y la final de cada una con una esfera de radio R<sub>g</sub>. A 300 K el RMSD oscila entre ~0,6 y 2 Å y acaba en una meseta de ~0,9 Å, y el R<sub>g</sub> se mantiene en ~11,9 Å: la proteína está estable. A 450 K la estructura se aleja más (RMSD ~2,2 Å, con mucho más ruido), pero el R<sub>g</sub> no aumenta (12,2–12,1 Å): en 0,4 ns la ubiquitina, que es muy estable, todavía no se despliega. Para verla desplegarse harían falta simulaciones mucho más largas.</p>
 
 ## 8.3 RMSF por residuo: ¿qué partes se mueven?
 
+**La idea.** Ahora no interesa cuándo, sino **dónde**. Para cada residuo se calcula su **posición media** a lo largo de toda la trayectoria y luego cuánto se aparta de ella de media. Sale **un número por residuo**, y se representa a lo largo de la secuencia:
+
 <div class="fml">RMSF<sub>i</sub> = √[ Σ<sub>t</sub> (r<sub>i</sub>(t) − r̄<sub>i</sub>)² / n ]</div>
 
-El **RMSF** (fluctuación cuadrática media) mide, **para cada residuo**, cuánto se mueve **alrededor de su posición media** a lo largo de la trayectoria. No mira el tiempo: da un **perfil a lo largo de la secuencia**. **Picos** = zonas **flexibles** (lazos, extremos); **valles** = zonas **rígidas** (hélices, láminas, núcleo, zonas de unión).
+**Picos** = zonas **flexibles** (lazos, extremos); **valles** = zonas **rígidas** (hélices, láminas, núcleo, zonas de unión).
 
 **No confundir RMSD y RMSF:** el RMSD es **uno por fotograma** (cuánto se aleja **toda** la estructura en cada instante, frente a una referencia); el RMSF es **uno por residuo** (cuánto se mueve **cada residuo**, frente a su media).
 
@@ -245,7 +271,7 @@ El **RMSF** (fluctuación cuadrática media) mide, **para cada residuo**, cuánt
 
 ## 8.4 Estructura secundaria frente al tiempo
 
-Se asigna la estructura secundaria (DSSP) a **cada fotograma** y se pinta como un mapa **residuo × tiempo**. Sirve para ver si una hélice o una lámina **se pierde** o **se forma** durante la simulación (el ejemplo de la diapositiva es el dominio **KH1**).
+Se asigna la estructura secundaria (DSSP) a **cada fotograma** y se pinta como un mapa **residuo × tiempo**. Sirve para ver si una hélice o una lámina **se pierde** o **se forma** durante la simulación (el profesor pone como ejemplo el dominio **KH1**).
 
 [[IMG img/emm08/c8_dssp.jpg 86% fija]]
 <p class="cap">Estructura secundaria (DSSP) de cada residuo de la ubiquitina a lo largo de mis dos simulaciones: hélice α en rojo, 3₁₀ en rosa, lámina β en cian, giros en amarillo. En 0,4 ns la estructura secundaria se mantiene a las dos temperaturas: la hélice α (23–34) y las hebras siguen ahí. A 450 K los extremos de la hélice, la zona 56–60 (hélice 3₁₀ y giros) y las hebras de los bordes «parpadean» mucho más entre un tipo y otro.</p>
@@ -284,7 +310,7 @@ El profesor lo usa en la **plastocianina** (Olloqui-Sariego et al. 2018) y en Mu
 
 # 9.Validar la dinámica con experimentos <span class="ex">· ha caído en examen</span>
 
-Una dinámica es un **modelo**: hay que **contrastarla con datos experimentales** (el profesor lo pone en rojo en la diapositiva de análisis). La regla es elegir un experimento que mida **lo mismo** (flexibilidad, compacidad, distancias) **en la misma escala de tiempo**:
+Una dinámica es un **modelo**: hay que **contrastarla con datos experimentales** (el profesor lo destaca en rojo). La regla es elegir un experimento que mida **lo mismo** (flexibilidad, compacidad, distancias) **en la misma escala de tiempo**:
 
 - **Flexibilidad (RMSF)** ↔ **relajación de RMN**: R₁, R₂ y sobre todo el **NOE heteronuclear** y el **S²**, que miden los movimientos de cada N–H en **ps–ns**, justo la escala de una dinámica. Es la validación más directa. También los **factores B** de un cristal (pero mezclan desorden).
 - **Compacidad y forma (R<sub>g</sub>)** ↔ **SAXS**. En el ejemplo del profesor (**SET/TAF-1β**), la curva de SAXS solo se ajusta bien **incluyendo los modos de movimiento** de la dinámica: el modelo rígido no basta.
