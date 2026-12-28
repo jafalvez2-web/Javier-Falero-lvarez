@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Test · Tema 11 · Potencial de acción</title>
+<style>
+:root{--v:#2b7a2a;--r:#b3261e;--a:#1d4a8c;--f:#f6f7fb}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;margin:0;background:var(--f);color:#222;line-height:1.45}
+header{background:var(--a);color:#fff;padding:18px 20px}
+header h1{margin:0;font-size:1.25rem}header p{margin:4px 0 0;opacity:.85;font-size:.9rem}
+main{max-width:760px;margin:0 auto;padding:16px}
+.q{background:#fff;border-radius:12px;padding:16px 18px;margin:14px 0;box-shadow:0 1px 3px #0001}
+.q h2{font-size:1rem;margin:0 0 10px}.q h2 span{color:var(--a)}
+button.op{display:block;width:100%;text-align:left;border:1.5px solid #d5d9e2;background:#fff;border-radius:9px;padding:10px 12px;margin:7px 0;font-size:.95rem;cursor:pointer;color:#222}
+button.op:hover:not(:disabled){border-color:var(--a);background:#f1f5fc}
+button.op:disabled{cursor:default}
+button.ok{border-color:var(--v);background:#e8f5e7}button.mal{border-color:var(--r);background:#fbeaea}
+.exp{display:none;margin-top:10px;padding:10px 12px;border-radius:9px;background:#f3f4f8;font-size:.93rem}
+.exp b.si{color:var(--v)}.exp b.no{color:var(--r)}
+#nota{position:sticky;bottom:0;background:#fff;border-top:1px solid #ddd;padding:12px 20px;text-align:center;font-weight:600}
+#reset{margin-left:12px;border:0;background:var(--a);color:#fff;border-radius:8px;padding:6px 12px;cursor:pointer}
+sub{font-size:.7em}
+</style></head><body>
+<header><h1>Test del Tema 11 · Potencial de acción</h1><p>15 preguntas. Pulsa una opción: verás al momento si es correcta y por qué.</p></header>
+<main id="test"></main>
+<div id="nota">Llevas <span id="ac">0</span> de <span id="hec">0</span> contestadas bien · Nota: <span id="nt">–</span><button id="reset">Empezar de nuevo</button></div>
+<script>
+const Q=[
+["Goldman (punto 1)","En el pico del potencial de acción la membrana llega a unos +30 mV y no a E<sub>Na</sub> (unos +55 mV). ¿Por qué?",
+["Porque los canales de Na⁺ ya se han inactivado del todo.","Porque la bomba Na⁺/K⁺ ATPasa saca el Na⁺ que entra.","Porque los canales de K⁺ de fuga siguen abiertos y el voltaje queda entre E<sub>K</sub> y E<sub>Na</sub>.","Porque se agota el Na⁺ del exterior."],2,
+"Por Goldman, el voltaje queda entre E<sub>K</sub> y E<sub>Na</sub>, más cerca del ion más permeable. En el pico hay muchísimos canales de Na⁺ abiertos, pero los de K⁺ de fuga siguen abiertos y tiran hacia E<sub>K</sub>. Ni la bomba ni el «agotamiento» del Na⁺ tienen nada que ver."],
+["Signo de la corriente (punto 1)","En los registros, la corriente de Na⁺ que entra en la célula se dibuja…",
+["hacia abajo, porque por convenio la entrada de cargas positivas es negativa.","hacia arriba, porque el Na⁺ es positivo.","hacia abajo, porque el Na⁺ hiperpolariza.","hacia arriba, porque despolariza."],0,
+"Es un convenio: la entrada de cargas positivas es corriente negativa y va hacia abajo; la salida, positiva y hacia arriba. El Na⁺ que entra despolariza, no hiperpolariza."],
+["Estructura del canal (punto 1)","¿Qué parte del canal de Na⁺ voltaje-dependiente «nota» el voltaje?",
+["El lazo P, entre el S5 y el S6.","El segmento S4, que tiene aminoácidos con carga positiva.","El lazo entre los dominios III y IV.","El segmento S6, que forra el poro."],1,
+"El S4 es el sensor de voltaje: sus cargas positivas se mueven con el voltaje y abren la compuerta de activación. El lazo P es el filtro de selectividad, el lazo III–IV es la partícula de inactivación y el S6 forra el poro."],
+["Inactivado y cerrado (punto 2)","Un canal de Na⁺ inactivado…",
+["tiene la compuerta de activación cerrada y se abre si se despolariza.","es lo mismo que un canal cerrado, pero tarda más en abrirse.","tiene la compuerta de activación abierta, el poro tapado y, para volver a abrirse, la membrana tiene que repolarizarse antes.","solo existe cuando hay TTX."],2,
+"Inactivado no es cerrado: la compuerta de activación está abierta, pero la partícula IFM tapa el poro. Aunque despolarices, no se abre. Tiene que repolarizarse la membrana para que pase a cerrado y vuelva a estar disponible."],
+["Fases (punto 2)","El potencial invertido (overshoot) es la parte del potencial de acción en la que…",
+["el voltaje baja por debajo del reposo.","el voltaje está por encima de 0 mV: el interior es positivo respecto al exterior.","se alcanza el umbral.","el voltaje vuelve al reposo."],1,
+"Por encima de 0 mV la membrana vuelve a estar polarizada, pero al revés (dentro positivo). Lo de bajar por debajo del reposo es la posthiperpolarización (undershoot)."],
+["Sodio extracelular (punto 2)","Si se baja el Na⁺ de fuera, el potencial de acción…",
+["es igual, porque el reposo depende del K⁺.","es más grande, porque entra menos Na⁺ y se inactiva menos.","es más pequeño y sube más despacio, porque baja E<sub>Na</sub> y la fuerza impulsora del Na⁺.","no cambia de tamaño, pero dura más."],2,
+"Al bajar el Na⁺ de fuera baja E<sub>Na</sub>, el «techo» de la cuerda de Goldman, y el pico baja con él. Además, a cada voltaje la fuerza impulsora es menor, entra menos Na⁺ por segundo y la subida es más lenta. El reposo casi no cambia, pero el potencial de acción sí."],
+["Bases iónicas (punto 2)","La posthiperpolarización se produce porque…",
+["los canales de Na⁺ se inactivan.","la permeabilidad al K⁺ es mayor que en reposo, porque los canales de K⁺ voltaje-dependientes aún no se han cerrado.","entra Cl⁻ en la célula.","la bomba Na⁺/K⁺ ATPasa saca más Na⁺ de lo normal."],1,
+"Al volver al reposo siguen abiertos los de fuga y, además, los de K⁺ voltaje-dependientes, que se cierran despacio. La permeabilidad al K⁺ es mayor que en reposo y el voltaje se acerca más a E<sub>K</sub>. En el examen, contesta siempre con permeabilidad y potencial de equilibrio."],
+["Voltage clamp (punto 3)","En el voltage clamp, el amplificador…",
+["mide el voltaje mientras se inyecta una corriente fija.","inyecta la misma corriente que pasa por la membrana, pero con el signo contrario, para que el voltaje no cambie.","bloquea los canales para medir solo la corriente capacitativa.","cambia las concentraciones de los iones para fijar el voltaje."],1,
+"Fija el voltaje y compensa al instante lo que pasa por la membrana con una corriente igual y de signo contrario. Midiendo lo que inyecta, sabes lo que pasa por la membrana. La opción a) es el current clamp, lo del tema 10."],
+["Patch clamp (punto 3)","Quieres ver qué le hace el ATP a un canal por dentro de la célula. ¿Qué configuración usas?",
+["Dentro-fuera (inside-out), porque la cara citoplasmática del parche queda mirando al baño.","Fuera-fuera (outside-out), porque la cara de fuera queda mirando al baño.","Célula adherida (cell-attached), porque la célula queda intacta.","Célula entera (whole-cell), porque se registra toda la membrana."],0,
+"En la dentro-fuera la cara que daba al citoplasma queda hacia el baño, así que echas ATP, Ca²⁺ o AMPc en el baño y actúan por dentro del canal. La fuera-fuera sirve para ligandos que actúan por fuera, como la acetilcolina o el GABA."],
+["Corrientes pasivas (punto 3)","Para quitar la corriente capacitativa y la de fuga se da un pulso pequeño, se multiplica y se resta. Funciona porque…",
+["las corrientes pasivas son proporcionales al tamaño del pulso y, en el pulso pequeño, no se abren canales voltaje-dependientes.","el pulso pequeño inactiva los canales de Na⁺.","las corrientes voltaje-dependientes también son proporcionales al pulso.","la corriente capacitativa solo aparece en los pulsos grandes."],0,
+"Un pulso 6 veces mayor da 6 veces más fuga y 6 veces más capacitativa. El pulso pequeño solo tiene lo pasivo: al multiplicarlo y restarlo se borra lo pasivo y quedan las corrientes de Na⁺ y K⁺. Las voltaje-dependientes NO son proporcionales: en el pulso pequeño ni aparecen."],
+["Separación de corrientes (punto 3)","Si añades TTX a la preparación…",
+["desaparece la corriente de K⁺ y queda solo la de Na⁺.","desaparecen las dos corrientes.","desaparece la corriente de Na⁺ y queda solo la de K⁺.","desaparece solo la corriente de fuga."],2,
+"La TTX (tetrodotoxina, del pez globo) tapa el canal de Na⁺ voltaje-dependiente: queda solo el K⁺. El que quita el K⁺ y deja el Na⁺ es el TEA (tetraetilamonio)."],
+["Curvas I/V (punto 3)","Entre 0 y +20 mV la corriente de Na⁺ se hace más pequeña. Esto pasa porque…",
+["se cierran canales de Na⁺.","hay más canales abiertos, pero la fuerza impulsora (lo lejos que se está de E<sub>Na</sub>) disminuye más.","los canales de K⁺ tapan a los de Na⁺.","el Na⁺ empieza a salir de la célula."],1,
+"I = g · (V<sub>m</sub> − E). g sigue subiendo (más canales abiertos), pero cada vez estás más cerca de E<sub>Na</sub> y la fuerza impulsora baja más de lo que sube g. Es la trampa típica. El Na⁺ solo sale por encima de E<sub>Na</sub>."],
+["Corriente de compuerta (punto 3)","Registras corriente de compuerta pero no corriente de Na⁺. Lo más probable es que…",
+["los sensores de voltaje S4 estén bloqueados.","la membrana no se haya despolarizado.","el S4 se mueve bien, pero el poro no conduce, por ejemplo porque está tapado con TTX.","los canales de K⁺ estén abiertos."],2,
+"La corriente de compuerta es el movimiento de las cargas del S4. Si la ves, el S4 se mueve y la membrana se ha despolarizado. Si aun así no hay corriente de Na⁺, el problema está en el poro."],
+["Umbral y todo o nada (punto 4)","Una vez alcanzado el umbral, el potencial de acción ya no se puede parar porque…",
+["la bomba Na⁺/K⁺ ATPasa deja de funcionar.","la despolarización abre canales de Na⁺, entra Na⁺, se despolariza más y se abren más canales: un círculo que se refuerza solo.","los canales de K⁺ se inactivan.","el estímulo sigue actuando durante todo el potencial de acción."],1,
+"Es la respuesta autorregenerativa (retroalimentación positiva). Por eso es todo o nada: por debajo del umbral no sale, y por encima sale entero y del mismo tamaño aunque aumentes el estímulo. Los canales de K⁺ voltaje-dependientes no se inactivan."],
+["Período refractario y propagación (punto 4)","Un potencial de acción viaja por el axón en un solo sentido porque…",
+["la membrana de detrás acaba de disparar: sus canales de Na⁺ están inactivados (período refractario).","los canales de Na⁺ solo están por delante.","la corriente solo puede moverse hacia el terminal.","la mielina bloquea el camino hacia atrás."],0,
+"La corriente se reparte hacia los dos lados, pero detrás la membrana está refractaria: sus canales de Na⁺ están inactivados y no puede disparar. Si estimulas en medio de un axón en reposo, el potencial de acción sale hacia los dos lados."]
+];
+const L="abcd";let ac=0,hec=0;
+function pinta(){const m=document.getElementById('test');m.innerHTML='';ac=0;hec=0;upd();
+Q.forEach((q,i)=>{const d=document.createElement('div');d.className='q';
+d.innerHTML=`<h2><span>${i+1}.</span> ${q[0]}</h2><p>${q[1]}</p>`;
+const ex=document.createElement('div');ex.className='exp';
+q[2].forEach((o,j)=>{const b=document.createElement('button');b.className='op';b.innerHTML=`<b>${L[j]})</b> ${o}`;
+b.onclick=()=>{d.querySelectorAll('button').forEach(x=>x.disabled=true);
+d.querySelectorAll('button')[q[3]].classList.add('ok');
+if(j===q[3]){ac++;ex.innerHTML='<b class="si">¡Correcta!</b> '+q[4];}else{b.classList.add('mal');ex.innerHTML=`<b class="no">No. La correcta es la ${L[q[3]]}).</b> `+q[4];}
+hec++;ex.style.display='block';upd();};d.appendChild(b);});
+d.appendChild(ex);m.appendChild(d);});}
+function upd(){document.getElementById('ac').textContent=ac;document.getElementById('hec').textContent=hec;
+document.getElementById('nt').textContent=hec?(10*ac/Q.length).toFixed(1).replace('.',',')+' sobre 10'+(hec<Q.length?' (provisional)':''):'–';}
+document.getElementById('reset').onclick=()=>{pinta();scrollTo(0,0)};pinta();
+</script></body></html>
