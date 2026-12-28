@@ -13,9 +13,11 @@ BL, RD, GR, PU, OR, CY, GY = '#1f5fbf', '#d62728', '#2bb04a', '#7a3fc0', '#e08a0
 TT = '#5a4630'
 def save(f, n): f.savefig(f'{O}/{n}.png', dpi=200, bbox_inches='tight'); plt.close(f); print('ok', n)
 SS = 'MQIFVKTLTGKTITLEVEPSDTIENVKAKIQDKEGIPPDQQRLIFAGKQLEDGRTLSDYNIQKESTLHLVLRLRGG'
-def sscol(ax, y0, h):      # barra de estructura secundaria de la ubiquitina (1UBQ)
+def sscol(ax, *_):        # barra de estructura secundaria de la ubiquitina (1UBQ), DENTRO del eje y por debajo de los datos
+    ylo, yhi = ax.get_ylim(); rg = yhi - ylo; ax.set_ylim(ylo - 0.12*rg, yhi)
     for a, b, c in [(1, 7, CY), (10, 17, CY), (23, 34, RD), (40, 45, CY), (48, 49, CY), (56, 59, RD), (66, 72, CY)]:
-        ax.add_patch(plt.Rectangle((a - 0.5, y0), b - a + 1, h, color=c, clip_on=False, lw=0))
+        ax.add_patch(plt.Rectangle((a - 0.5, ylo - 0.1*rg), b - a + 1, 0.055*rg, color=c, lw=0))
+    ax.set_yticks([t for t in ax.get_yticks() if ylo <= t <= yhi])
 
 # ---------- 1. escalas de tiempo de los movimientos y de las técnicas ----------
 f, a = plt.subplots(figsize=(7.6, 3.3))
@@ -43,8 +45,8 @@ Bsc = [np.mean([float(l[60:66]) for l in L if int(l[22:26]) == r and l[12:16].st
 f, a = plt.subplots(figsize=(6.4, 2.9))
 a.plot(res, Bsc, 'o-', color=OR, ms=3, lw=1.2, label='cadenas laterales'); a.plot(res, Bbb, 'o-', color=BL, ms=3, lw=1.4, label='cadena principal')
 a.set_xlabel('residuo (ubiquitina, 1UBQ, 1,8 Å)'); a.set_ylabel('B (Å²)'); a.legend(frameon=False, fontsize=8, loc='upper left')
-a.annotate('cola C-terminal\n(72–76): muy móvil', xy=(74, 40), xytext=(56, 52), fontsize=7.5, color=RD, arrowprops=dict(arrowstyle='->', color=RD))
-a.annotate('lazo β1–β2\n(7–10)', xy=(9, 22), xytext=(12, 40), fontsize=7.5, color=GR, arrowprops=dict(arrowstyle='->', color=GR))
+a.annotate('cola C-terminal\n(72–76): muy móvil', xy=(74, 41), xytext=(50, 50), fontsize=7.5, color=RD, arrowprops=dict(arrowstyle='->', color=RD))
+a.annotate('lazo β1–β2\n(7–10)', xy=(9, 22), xytext=(24, 44), fontsize=7.5, color=GR, arrowprops=dict(arrowstyle='->', color=GR))
 a.set_ylim(0, 65); sscol(a, -6.5, 2.2)
 save(f, 'f8_bfac')
 
@@ -187,7 +189,7 @@ save(f, 'f8_rmsd')
 f, a = plt.subplots(figsize=(6.4, 2.7)); r = np.arange(1, 77)
 a.plot(r, R['rmsf300'], 'o-', color=BL, ms=3, lw=1.3, label='RMSF de la dinámica (300 K)'); a.plot(r, R['rmsf_b'], 's--', color=OR, ms=2.5, lw=1, label='RMSF a partir de B del cristal')
 cc = np.corrcoef(R['rmsf300'][:70], R['rmsf_b'][:70])[0, 1]
-a.set_xlabel('residuo'); a.set_ylabel('RMSF (Å)'); a.legend(frameon=False, fontsize=7.5, loc='upper left', title=f'correlación r = {cc:.2f} (residuos 1–70)'.replace('.', ','), title_fontsize=7.5); sscol(a, -0.32, 0.1); a.set_ylim(0, None)
+a.set_xlabel('residuo'); a.set_ylabel('RMSF (Å)'); a.legend(frameon=False, fontsize=7.5, loc='upper left', title=f'correlación r = {cc:.2f} (residuos 1–70)'.replace('.', ','), title_fontsize=7.5); a.set_ylim(0, None); sscol(a)
 save(f, 'f8_rmsf')
 # model-free: R1, R2, NOE a 600 MHz con el S² de la dinámica, τc = 4,1 ns, τe = 50 ps
 s2 = np.clip(R['s2'], 0.05, 1); rs = R['s2res']; tc, te = 4.1e-9, 50e-12; gH, gN = 2.675e8, -2.713e7; B0 = 14.1
