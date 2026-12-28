@@ -19,7 +19,7 @@ Las técnicas de los temas siguientes (RMN, rayos X, ITC, SAXS…) son **muy car
 2. **¿Oligomeriza mi muestra?** Es el **estado de oligomerización**: si va sola o en grupos de 2, 3, 4…
 3. **¿Agrega?** Es la **homogeneidad**: si se está pegando en grumos que estropearán cualquier medida.
 
-La imagen de la «chatarra» convertida en una bola compacta resume la idea: **«¡Gastemos dinero solo con muestras analizables!»**. Y además, para todas las técnicas cuantitativas, hace falta **saber exactamente la concentración**.
+En resumen: **hay que gastar dinero solo con muestras analizables**. Y además, para todas las técnicas cuantitativas, hace falta **saber exactamente la concentración**.
 
 Para responder a cada pregunta hay técnicas de **baja resolución** (rápidas y baratas, dan la masa aproximada: SEC y SDS-PAGE) y de **alta resolución** (dan la masa exacta: espectrometría de masas).
 
@@ -260,7 +260,7 @@ Una proteína **solo absorbe por debajo de unos 300 nm** (el pico de 280 nm es d
 
 [[IMG img/emm02/f_uv_agreg.jpg 75%]]
 
-Un ejemplo son los anticuerpos monoclonales estresados por calor o por congelación: las muestras estresadas tienen la línea base levantada. En el recuadro se representa en **escala log-log**, donde la dispersión se ve como una recta. La pendiente es −4 para partículas pequeñas y menos negativa si son más grandes.
+Un ejemplo son los anticuerpos monoclonales estresados por calor o por congelación: las muestras estresadas tienen la línea base levantada. En el recuadro pequeño de la figura se representa en **escala log-log**, donde la dispersión se ve como una recta. La pendiente es −4 para partículas pequeñas y menos negativa si son más grandes.
 
 [[IMG img/emm02/d21.jpg 49%]]
 

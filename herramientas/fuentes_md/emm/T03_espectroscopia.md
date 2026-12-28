@@ -205,7 +205,7 @@ En tres frases: **el rendimiento cuántico depende del entorno del residuo**, po
 **Controles que siempre te pueden preguntar** (los que se esperan en «¿qué controles haría?»):
 
 - **Medir el ligando solo**: puede fluorescer él mismo o dispersar luz (micelas, nanodiscos, agregados).
-- **Efecto de filtro interno**: si el ligando absorbe a la λ de excitación o de emisión, «se come» luz y la intensidad baja **sin que haya unión**. Se corrige con las absorbancias o con un control con Trp libre (N-acetil-triptófanamida, NATA). Lo tienes dibujado justo debajo de este recuadro.
+- **Efecto de filtro interno**: si el ligando absorbe a la λ de excitación o de emisión, «se come» luz y la intensidad baja **sin que haya unión**. Se corrige con las absorbancias o con un control con Trp libre (N-acetil-triptófanamida, NATA). Está dibujado justo debajo.
 - **Concentración de proteína** baja (A < 0,1) para que la señal sea proporcional a la concentración.
 - **Dilución**: corregir la señal por el volumen añadido.
 </div>
