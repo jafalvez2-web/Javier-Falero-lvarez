@@ -73,7 +73,7 @@ A('''<h3>Componentes de las vesículas</h3>
 <ul>
 <li><b>De transporte</b>, para llenar la vesícula:
 <ul><li>la <b>bomba de protones de tipo vacuolar</b> (V-ATPasa), que mete H⁺ gastando ATP. Es la que acidifica la vesícula y crea el gradiente de H⁺;</li>
-<li>los <b>transportadores de neurotransmisor</b> (por ejemplo, el de catecolaminas), que meten el neurotransmisor a cambio de sacar H⁺: usan el gradiente que ha creado la bomba (transporte activo secundario, tema 8);</li>
+<li>los <b>transportadores de neurotransmisor</b> (por ejemplo, el de catecolaminas), que meten el neurotransmisor a cambio de sacar H⁺: usan el gradiente que ha creado la bomba de protones V-ATPasa (transporte activo secundario, tema 8);</li>
 <li>el <b>transportador de ATP</b> y el <b>transportador de Ca²⁺</b> (que mete Ca²⁺ a cambio de H⁺).</li></ul></li>
 <li><b>De unión al citoesqueleto</b>, como la <b>sinapsina</b>, que sujeta la vesícula a la actina.</li>
 <li><b>De ensamblaje a la membrana presináptica</b>, como la <b>sinaptobrevina</b>, que se verá en la fusión.</li>
@@ -153,7 +153,7 @@ A('''<h3>Reciclaje de vesículas</h3>
 <li>En la membrana se forma una invaginación recubierta de <b>clatrina</b>, una proteína que se ensambla en forma de cesta y curva la membrana.</li>
 <li>La invaginación se cierra y forma una <b>vacuola endocítica</b>.</li>
 <li>Esa vacuola se funde con un <b>endosoma</b>, donde se seleccionan las proteínas.</li>
-<li>Del endosoma salen <b>vesículas intracelulares</b> nuevas, que se vuelven a llenar: la bomba de protones mete H⁺ y el transportador mete el neurotransmisor. Pasan al conjunto de reserva y el ciclo empieza otra vez.</li>
+<li>Del endosoma salen <b>vesículas intracelulares</b> nuevas, que se vuelven a llenar: la bomba de protones V-ATPasa mete H⁺ y el transportador vesicular de neurotransmisor mete el neurotransmisor. Pasan al conjunto de reserva y el ciclo empieza otra vez.</li>
 </ol>
 <p>Las vesículas densas, que llevan péptidos, no se pueden rellenar en el terminal (los péptidos se fabrican en el soma), así que se forman de nuevo en el <b>aparato de Golgi</b>.</p>
 ''')

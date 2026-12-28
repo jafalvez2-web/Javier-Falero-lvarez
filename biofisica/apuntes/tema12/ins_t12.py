@@ -40,7 +40,7 @@ for a, b in [
 # ---- 1. cono axónico
 tras_figura('Por qué en el cono y no en el soma', bloque('cono', fig(F.fig_cono_3d(),
     'Arriba, una neurona con sus canales de Na⁺ voltaje-dependientes (puntos naranjas): pocos en el soma, muchísimos en el cono axónico. Abajo, el mismo voltaje (−50 mV) en un trozo de membrana de cada sitio.') +
-    '''<p><b>Cómo leer la ampliación.</b> Un mismo voltaje abre la misma <i>proporción</i> de canales en cualquier sitio, porque cada canal de Na⁺ voltaje-dependiente responde solo al voltaje. Pero en el cono hay muchos más canales, así que ese mismo porcentaje son muchos más canales abiertos y entra mucho más Na⁺. La entrada de Na⁺ supera antes a la salida de K⁺: el umbral del cono es más bajo (más cerca del reposo) que el del soma, y por eso el potencial de acción nace ahí.</p>'''))
+    '''<p><b>Qué se ve en la ampliación.</b> Un mismo voltaje abre la misma <i>proporción</i> de canales en cualquier sitio, porque cada canal de Na⁺ voltaje-dependiente responde solo al voltaje. Pero en el cono hay muchos más canales, así que ese mismo porcentaje son muchos más canales abiertos y entra mucho más Na⁺. La entrada de Na⁺ supera antes a la salida de K⁺: el umbral del cono es más bajo (más cerca del reposo) que el del soma, y por eso el potencial de acción nace ahí.</p>'''))
 
 # ---- 2. circuitos locales
 tras_figura('3.CONDUCCIÓN EN FIBRAS AMIELÍNICAS: CIRCUITOS LOCALES', bloque('circ', fig(F.fig_circuitos_3d(),

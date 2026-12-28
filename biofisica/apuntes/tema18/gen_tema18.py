@@ -93,12 +93,12 @@ A(fig(F.fig_vm_glucosa(), 'Potencial de membrana de una célula β al subir la g
 
 A('''<h3>Los canales iónicos: el canal de K⁺ regulado por ATP</h3>
 <p>El protagonista de la célula β es el <b>canal de K⁺ regulado por ATP</b> (canal K-ATP). Es un canal de K⁺ que <b>se cierra cuando aumenta la concentración intracelular de ATP</b>.</p>
-<p><b>Por qué despolariza al cerrarse.</b> En reposo, con glucosa baja, estos canales están abiertos: el K⁺ sale y mantiene la membrana cerca del potencial de equilibrio del K⁺, hiperpolarizada (unos −70 mV). Recuerda del tema 10 que el potencial de membrana se acerca al potencial de equilibrio del ion que tiene más permeabilidad. Si los canales K-ATP se cierran, baja la permeabilidad al K⁺, el potencial se aleja del potencial de equilibrio del K⁺ y la membrana <b>se despolariza</b>.</p>
+<p><b>Por qué despolariza al cerrarse.</b> En reposo, con glucosa baja, estos canales están abiertos: el K⁺ sale y mantiene la membrana cerca del potencial de equilibrio del K⁺, hiperpolarizada (unos −70 mV). Recuerda del tema 10 que el potencial de membrana se acerca al potencial de equilibrio del ion que tiene más permeabilidad. Si los canales de K⁺ regulados por ATP (K-ATP) se cierran, baja la permeabilidad al K⁺, el potencial se aleja del potencial de equilibrio del K⁺ y la membrana <b>se despolariza</b>.</p>
 <p><b>Cómo se demostró.</b> Con el patch clamp en configuración <b>«inside-out»</b> (tema 11), en la que la cara de dentro del parche queda mirando al baño. Así se puede poner ATP por dentro del canal y ver qué pasa: el canal, que se abría y se cerraba, <b>queda cerrado</b> al añadir 3 mM de ATP. Y en la célula intacta, al subir la glucosa de 0 a 2 y a 5 mM, las aperturas del canal son cada vez más raras, porque la célula metaboliza la glucosa y fabrica ATP.</p>
-<p><b>Estructura.</b> El canal K-ATP está formado por dos tipos de subunidad: <b>Kir6.2</b>, un canal de K⁺ rectificador de entrada que forma el poro, y <b>SUR1</b> (el receptor de sulfonilureas), la subunidad reguladora. Las <b>sulfonilureas</b>, unos fármacos para la diabetes tipo II, se unen a SUR1 y cierran el canal: despolarizan la célula β y hacen que libere insulina aunque la glucosa no haya subido.</p>
+<p><b>Estructura.</b> El canal de K⁺ regulado por ATP (K-ATP) está formado por dos tipos de subunidad: <b>Kir6.2</b>, un canal de K⁺ rectificador de entrada que forma el poro, y <b>SUR1</b> (el receptor de sulfonilureas), la subunidad reguladora. Las <b>sulfonilureas</b>, unos fármacos para la diabetes tipo II, se unen a SUR1 y cierran el canal: despolarizan la célula β y hacen que libere insulina aunque la glucosa no haya subido.</p>
 ''')
 A(fig(F.fig_katp(), 'El canal de K⁺ regulado por ATP. A la izquierda, abierto con ATP bajo (sale K⁺) y cerrado con ATP alto. A la derecha, un registro «inside-out»: al añadir ATP por dentro el canal deja de abrirse; y en la célula intacta, cuanta más glucosa, menos aperturas.'))
-A('''<p><b>Además del canal K-ATP</b>, la célula β tiene otros dos canales de K⁺:</p>
+A('''<p><b>Además del canal de K⁺ regulado por ATP (K-ATP)</b>, la célula β tiene otros dos canales de K⁺:</p>
 <ul>
 <li><b>Canales de K⁺ activados por Ca²⁺</b> (canales K-Ca), que participan en la <b>repolarización tras los brotes</b> de potenciales de acción: son los que acaban cada ráfaga.</li>
 <li><b>Canales de K⁺ voltaje-dependientes</b>, que, como en el axón (tema 11), participan en la <b>repolarización de cada potencial de acción</b>. Son del tipo rectificador tardío («delayed rectifier»).</li>
@@ -106,9 +106,9 @@ A('''<p><b>Además del canal K-ATP</b>, la célula β tiene otros dos canales de
 <h3>Los canales de Ca²⁺ tipo L en el patrón de disparo</h3>
 <p>¿Y quién hace la subida de cada potencial de acción? En la célula β no es el Na⁺, como en el axón, sino el <b>Ca²⁺</b>: los responsables son los <b>canales de Ca²⁺ voltaje-dependientes tipo L</b>.</p>
 <ul>
-<li><b>Se activan a −40 mV</b>: cuando el cierre de los canales K-ATP lleva la membrana hasta ahí, se abren y empieza el disparo.</li>
+<li><b>Se activan a −40 mV</b>: cuando el cierre de los canales de K⁺ regulados por ATP (K-ATP) lleva la membrana hasta ahí, se abren y empieza el disparo.</li>
 <li>Son los <b>responsables de la despolarización de los potenciales de acción</b>. Así que cada potencial de acción es, a la vez, una entrada de Ca²⁺: la señal eléctrica y la señal química van juntas.</li>
-<li>Son <b>bloqueados por las dihidropiridinas</b>, como el nifedipino. Por eso al canal de Ca²⁺ tipo L también se le llama <b>receptor de dihidropiridina</b> (saldrá otra vez en el músculo, tema 19). Con nifedipino la célula β se despolariza al subir la glucosa (porque los canales K-ATP se siguen cerrando), pero <b>no dispara potenciales de acción</b> ni secreta insulina.</li>
+<li>Son <b>bloqueados por las dihidropiridinas</b>, como el nifedipino. Por eso al canal de Ca²⁺ tipo L también se le llama <b>receptor de dihidropiridina</b> (saldrá otra vez en el músculo, tema 19). Con nifedipino la célula β se despolariza al subir la glucosa (porque los canales de K⁺ regulados por ATP (K-ATP) se siguen cerrando), pero <b>no dispara potenciales de acción</b> ni secreta insulina.</li>
 </ul>
 ''')
 A(fig(F.fig_nifedipino(), 'Arriba, una célula β que dispara ráfagas al subir la glucosa. Abajo, la misma con nifedipino (una dihidropiridina): la membrana se despolariza poco a poco, pero sin canales de Ca²⁺ tipo L no hay potenciales de acción.'))
@@ -126,17 +126,17 @@ A('''<h3>Activación de las conductancias en la célula β: la secuencia complet
 <li><b>Aumenta la glucosa extracelular.</b></li>
 <li><b>Aumenta la glucosa intracelular</b>: entra por el transportador de glucosa GLUT2, que la deja pasar según su gradiente.</li>
 <li>La célula metaboliza la glucosa (glucólisis y mitocondria) y <b>sube el ATP</b>.</li>
-<li><b>Se cierran los canales K-ATP.</b></li>
+<li><b>Se cierran los canales de K⁺ regulados por ATP (K-ATP).</b></li>
 <li><b>Despolarización</b> lenta de la membrana.</li>
 <li>Al llegar a unos −40 mV se activan los <b>potenciales de acción de Ca²⁺</b> por los canales de Ca²⁺ tipo L.</li>
 <li>Cada potencial se <b>repolariza</b> gracias a los canales de K⁺ voltaje-dependientes (rectificador tardío).</li>
 <li>Con cada potencial entra Ca²⁺, así que <b>aumenta el Ca²⁺ intracelular</b> (y se libera insulina).</li>
-<li>El Ca²⁺ acumulado <b>activa los canales K-Ca</b>.</li>
-<li>Al abrirse los canales K-Ca hay una <b>repolarización parcial</b>: se acaba la ráfaga y empieza la fase silente. Durante la fase silente el Ca²⁺ baja, los canales K-Ca se cierran, la membrana vuelve a despolarizarse y empieza una ráfaga nueva… y así sucesivamente.</li>
+<li>El Ca²⁺ acumulado <b>activa los canales de K⁺ activados por Ca²⁺ (K-Ca)</b>.</li>
+<li>Al abrirse los canales de K⁺ activados por Ca²⁺ (K-Ca) hay una <b>repolarización parcial</b>: se acaba la ráfaga y empieza la fase silente. Durante la fase silente el Ca²⁺ baja, los canales de K⁺ activados por Ca²⁺ (K-Ca) se cierran, la membrana vuelve a despolarizarse y empieza una ráfaga nueva… y así sucesivamente.</li>
 </ol>
-<p><b>Con glucosa muy alta</b>, por encima de 20 mM, <b>se inhibe el canal K-Ca</b> y nada corta las ráfagas: el disparo se hace <b>continuo</b>.</p>
+<p><b>Con glucosa muy alta</b>, por encima de 20 mM, <b>se inhibe el canal de K⁺ activado por Ca²⁺ (K-Ca)</b> y nada corta las ráfagas: el disparo se hace <b>continuo</b>.</p>
 ''')
-A(fig(F.fig_conductancias(), 'Una ráfaga de la célula β con las conductancias que actúan en cada fase (números). La despolarización lenta la produce el cierre de los canales K-ATP; la subida de cada potencial, los canales de Ca²⁺ tipo L; su bajada, los canales de K⁺ voltaje-dependientes; y el final de la ráfaga, los canales K-Ca.'))
+A(fig(F.fig_conductancias(), 'Una ráfaga de la célula β con las conductancias que actúan en cada fase (números). La despolarización lenta la produce el cierre de los canales de K⁺ regulados por ATP (K-ATP); la subida de cada potencial, los canales de Ca²⁺ tipo L; su bajada, los canales de K⁺ voltaje-dependientes; y el final de la ráfaga, los canales de K⁺ activados por Ca²⁺ (K-Ca).'))
 
 A('''<h3>Modificación del Ca²⁺ intracelular en la célula β</h3>
 <p>Si a la vez que se registra el potencial se mide el Ca²⁺ intracelular con un indicador fluorescente, se ve que, <b>coincidiendo con los brotes de potenciales de acción</b>, la concentración de Ca²⁺ cambia en <b>todo el islote</b> (otra vez, gracias al acoplamiento eléctrico). Ese cambio de Ca²⁺:</p>
@@ -151,12 +151,12 @@ A(fig(F.fig_calcio(), 'Arriba, el Ca²⁺ intracelular; abajo, el potencial de m
 A('''<h3>Esquema del acoplamiento excitación-secreción en la célula β</h3>
 <p>Para terminar, el esquema completo, con glucosa baja y con glucosa alta:</p>
 <ul>
-<li><b>Glucosa baja:</b> poco metabolismo, ATP bajo, canales K-ATP abiertos, membrana hiperpolarizada (unos −70 mV), canales de Ca²⁺ tipo L cerrados y <b>no se libera insulina</b>.</li>
-<li><b>Glucosa alta:</b> entra glucosa por el GLUT2, mucho metabolismo, ATP alto, canales K-ATP cerrados, despolarización, se abren los canales de Ca²⁺ tipo L, entra Ca²⁺ y <b>se libera insulina</b>.</li>
+<li><b>Glucosa baja:</b> poco metabolismo, ATP bajo, canales de K⁺ regulados por ATP (K-ATP) abiertos, membrana hiperpolarizada (unos −70 mV), canales de Ca²⁺ tipo L cerrados y <b>no se libera insulina</b>.</li>
+<li><b>Glucosa alta:</b> entra glucosa por el GLUT2, mucho metabolismo, ATP alto, canales de K⁺ regulados por ATP (K-ATP) cerrados, despolarización, se abren los canales de Ca²⁺ tipo L, entra Ca²⁺ y <b>se libera insulina</b>.</li>
 </ul>
 <p><b>¿Y la fusión de los gránulos de insulina?</b> En la célula β se han encontrado las mismas proteínas que se estudiaron para la secreción en el tema 17: la sinaptotagmina, la sinaptobrevina, la sintaxina, la SNAP-25… Así que el modelo actual de la exocitosis en la célula β es <b>idéntico</b> al del tema anterior: el Ca²⁺ que entra por los canales tipo L se une a la sinaptotagmina y el complejo SNARE funde el gránulo con la membrana.</p>
 ''')
-A(fig(F.fig_beta_dos(), 'El acoplamiento excitación-secreción en la célula β. Con glucosa baja (izquierda), el canal K-ATP está abierto, la membrana hiperpolarizada y el canal de Ca²⁺ tipo L cerrado. Con glucosa alta (derecha), el ATP cierra el canal K-ATP, la membrana se despolariza, entra Ca²⁺ por el canal tipo L y los gránulos liberan insulina.'))
+A(fig(F.fig_beta_dos(), 'El acoplamiento excitación-secreción en la célula β. Con glucosa baja (izquierda), el canal de K⁺ regulado por ATP (K-ATP) está abierto, la membrana hiperpolarizada y el canal de Ca²⁺ tipo L cerrado. Con glucosa alta (derecha), el ATP cierra el canal de K⁺ regulado por ATP (K-ATP), la membrana se despolariza, entra Ca²⁺ por el canal tipo L y los gránulos liberan insulina.'))
 
 # =====================================================================================
 A('<h2>4.LO QUE HAY QUE LLEVAR SABIDO</h2>\n')

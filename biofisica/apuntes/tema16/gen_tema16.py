@@ -25,7 +25,7 @@ A('''<h1>TEMA 16 : MEDIADORES DE LAS<br>SINAPSIS QUÍMICAS</h1>
 <li><b>Los mediadores en general:</b> cómo actúan los neurotransmisores (sinapsis rápidas y lentas) y qué tienen de especial los neuropéptidos.</li>
 <li><b>Las sinapsis más importantes, una por una:</b> colinérgicas, glutamatérgicas, catecolaminérgicas, serotoninérgicas, gabaérgicas y purinérgicas. De cada una hay que saber lo mismo: <b>cómo se fabrica, se guarda y se elimina</b> su neurotransmisor, y <b>qué receptores</b> tiene y qué hacen en la célula postsináptica.</li>
 </ol>
-<p>Parece mucho, pero todas siguen el mismo esquema del tema 15 (síntesis → almacenamiento en vesículas → liberación → receptor → eliminación). Lo que cambia es el nombre de las moléculas y de las enzimas, y el profesor pregunta esos nombres exactos.</p>
+<p>Parece mucho, pero todas siguen el mismo esquema del tema 15 (síntesis → almacenamiento en vesículas → liberación → receptor → eliminación). Lo que cambia es el nombre de las moléculas y de las enzimas, y en el examen se preguntan esos nombres exactos.</p>
 ''')
 
 # =====================================================================================
@@ -189,7 +189,7 @@ A('''<h3>Receptores adrenérgicos</h3>
 <tr><td><b>β1</b></td><td>músculo auricular y ventricular</td><td>aumento de la velocidad de conducción y de la contractilidad</td><td>noradrenalina desde fibras posganglionares simpáticas</td></tr>
 <tr><td><b>β1</b></td><td>nódulo auriculoventricular y fibras de Purkinje</td><td>aumento de la velocidad de conducción</td><td>noradrenalina desde fibras posganglionares simpáticas</td></tr>
 <tr><td><b>β2</b></td><td>músculo liso de arterias y venas (y de los bronquios)</td><td>relajación</td><td>adrenalina desde la médula suprarrenal</td></tr></table>
-<p><b>Cómo leerlo:</b></p>
+<p><b>Qué se ve en la tabla:</b></p>
 <ul>
 <li><b>α1</b> activa: contrae el músculo liso de los vasos. Funciona con ↑IP₃ y DAG.</li>
 <li><b>α2</b> inhibe: es el receptor presináptico que se activa para <b>impedir que se libere más neurotransmisor</b>. Funciona bajando el AMPc.</li>
@@ -199,7 +199,7 @@ A('''<h3>Receptores adrenérgicos</h3>
 <p><b>La afinidad.</b> Aunque las dos moléculas usan los mismos receptores, no se unen igual de bien:</p>
 <ul>
 <li>Los <b>α</b> tienen más afinidad por la <b>noradrenalina</b>: primero la noradrenalina y después la adrenalina.</li>
-<li>El <b>β1</b> tiene más bien algo más por la adrenalina.</li>
+<li>El <b>β1</b> tiene una afinidad parecida por las dos, algo mayor por la adrenalina.</li>
 <li>El <b>β2</b> tiene <b>muchísima más afinidad por la adrenalina</b> que por la noradrenalina. Por eso, en la tabla, su agonista fisiológico es la adrenalina que viene por la sangre desde la médula suprarrenal: cuando solo hay noradrenalina, el β2 apenas se entera.</li>
 </ul>
 ''')
