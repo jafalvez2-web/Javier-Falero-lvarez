@@ -13,25 +13,25 @@
 
 # 1.¿Por qué hay que controlar la calidad? <span class="bx">· base para el examen</span>
 
-Las técnicas de los temas siguientes (RMN, rayos X, ITC, SAXS…) son **muy caras**: horas de aparato, proteína marcada con isótopos, cristales… Antes de gastar ese dinero tienes que estar seguro de **tres cosas**, que son las preguntas de la diapositiva:
+Las técnicas de los temas siguientes (RMN, rayos X, ITC, SAXS…) son **muy caras**: horas de aparato, proteína marcada con isótopos, cristales… Antes de gastar ese dinero tienes que estar seguro de **tres cosas**:
 
 1. **¿Tengo exactamente la muestra que quiero?** Es la **identidad**: que sea mi proteína, que sea el mutante correcto y que no tenga modificaciones inesperadas.
 2. **¿Oligomeriza mi muestra?** Es el **estado de oligomerización**: si va sola o en grupos de 2, 3, 4…
 3. **¿Agrega?** Es la **homogeneidad**: si se está pegando en grumos que estropearán cualquier medida.
 
-La imagen del profesor de la «chatarra» convertida en una bola compacta resume la idea: **«¡Gastemos dinero solo con muestras analizables!»**. Y además, para todas las técnicas cuantitativas, hace falta **saber exactamente la concentración**.
+La imagen de la «chatarra» convertida en una bola compacta resume la idea: **«¡Gastemos dinero solo con muestras analizables!»**. Y además, para todas las técnicas cuantitativas, hace falta **saber exactamente la concentración**.
 
 Para responder a cada pregunta hay técnicas de **baja resolución** (rápidas y baratas, dan la masa aproximada: SEC y SDS-PAGE) y de **alta resolución** (dan la masa exacta: espectrometría de masas).
 
 [[IMG img/emm02/f_tres_preguntas.jpg 100%]]
 
-<p class="cap">Las tres preguntas del tema con proteínas reales en 3D. ① Identidad: citocromo c (PDB 1HRC) con la Tyr48 que se cambia en el mutante del ejemplo de la diapositiva. ② Oligomerización: la hemoglobina (PDB 4HHB) es un tetrámero, cuatro cadenas (cada color, una) con contactos fijos. ③ Agregación: grumos de distintos tamaños, con las copias de la proteína pegadas sin orden.</p>
+<p class="cap">Las tres preguntas del tema con proteínas reales en 3D. ① Identidad: citocromo c (PDB 1HRC) con la Tyr48 que se cambia en el mutante del ejemplo del apartado 3. ② Oligomerización: la hemoglobina (PDB 4HHB) es un tetrámero, cuatro cadenas (cada color, una) con contactos fijos. ③ Agregación: grumos de distintos tamaños, con las copias de la proteína pegadas sin orden.</p>
 
 # 2.Masa molecular a baja resolución <span class="ex">· ha caído en examen</span>
 
 ## 2.1 Cromatografía de exclusión molecular (SEC)
 
-**Cómo funciona.** La columna está rellena de **bolitas porosas** (en tus apuntes, «esponjas»). Imagina un aparcamiento lleno de laberintos pequeñitos: un coche pequeño se mete por todos los recovecos y tarda mucho en salir, mientras que un camión no cabe por ninguno y cruza por el pasillo principal. En la columna pasa lo mismo: las moléculas **grandes no caben en los poros**, solo pueden ir por el espacio entre las bolitas y **salen antes**; las **pequeñas entran en los poros**, recorren mucho más volumen y **salen después**. Por eso se llama **cromatografía de exclusión molecular (SEC)** o **filtración en gel**: separa por **tamaño**, y el dato que se mide es el **volumen de elución (Ve)**, que es **menor cuanto mayor es la molécula**.
+**Cómo funciona.** La columna está rellena de **bolitas porosas**. Imagina un aparcamiento lleno de laberintos pequeñitos: un coche pequeño se mete por todos los recovecos y tarda mucho en salir, mientras que un camión no cabe por ninguno y cruza por el pasillo principal. En la columna pasa lo mismo: las moléculas **grandes no caben en los poros**, solo pueden ir por el espacio entre las bolitas y **salen antes**; las **pequeñas entran en los poros**, recorren mucho más volumen y **salen después**. Por eso se llama **cromatografía de exclusión molecular (SEC)** o **filtración en gel**: separa por **tamaño**, y el dato que se mide es el **volumen de elución (Ve)**, que es **menor cuanto mayor es la molécula**.
 
 [[IMG img/emm02/x_sec.jpg 96% fija]]
 
@@ -43,7 +43,6 @@ Para responder a cada pregunta hay técnicas de **baja resolución** (rápidas y
 - **Vt (volumen total)**: es **toda el agua de la columna**, la de fuera más la de dentro de las bolitas. Lo **tan pequeño que entra en todos los poros** (sales, azida, el propio tampón) recorre toda esa agua y sale **todo junto y el último**, en Vt.
 - **Entre V₀ y Vt** salen las proteínas «normales», que entran en una parte de los poros: cuanto más pequeña, más poros puede usar y más tarde sale. Esa franja es la **zona útil** de la columna, y es donde se hace la recta de calibrado de abajo. Si dos proteínas salen las dos en V₀ (o las dos en Vt), la columna **no puede distinguirlas**: habría que usar otra columna con poros de otro tamaño.
 
-⚠️ La analogía de la casa y lo de cambiar de columna son míos, para que se entienda; no los dijo el profesor.
 
 **Cómo se saca la masa: el calibrado.** El Ve depende del tamaño, pero el tamaño no es directamente la masa. Por eso se pasan **patrones de masa conocida** y se hace una **recta de calibrado de log M frente a Ve** (en la zona útil de la columna es casi una recta). Luego pasas tu proteína, mides su Ve y lees su masa en la recta.
 
@@ -95,7 +94,7 @@ La SDS-PAGE tiene un error de **varios kDa**. Eso no basta para responder a preg
 
 La **espectrometría de masas (MS)** mide la masa con un error de **≈ 1 Da o menos**.
 
-**Ejemplo de la diapositiva: citocromo c silvestre frente al mutante Y48pCMF** (Guerra-Castellano *et al.* 2015). En el mutante, la Tyr48 se cambia por p-carboximetil-fenilalanina, que imita una fosfotirosina. Primero, dónde está ese residuo:
+**Ejemplo: citocromo c silvestre frente al mutante Y48pCMF** (Guerra-Castellano *et al.* 2015). En el mutante, la Tyr48 se cambia por p-carboximetil-fenilalanina, que imita una fosfotirosina. Primero, dónde está ese residuo:
 
 [[IMG img/emm02/r2_y48.jpg 45%]]
 
@@ -107,7 +106,7 @@ Cómo se lee la gráfica: en la **SDS-PAGE** (izquierda) los dos dan **la misma 
 
 [[IMG img/emm02/d10.jpg 55%]]
 
-Los cambios de masa que tienes que saber reconocer (⚠️ la tabla no está en las diapositivas, pero es lo que se usa para interpretar un espectro):
+Los cambios de masa que tienes que saber reconocer:
 
 [[IMG img/emm02/f_shifts.jpg 92%]]
 
@@ -154,7 +153,7 @@ Para proteínas se usan dos fuentes **suaves**, que ionizan sin romper la moléc
 
 ### ¿Ven lo mismo MALDI y ESI?
 
-No. Como cargan la molécula de forma distinta, **cada fuente ve péptidos distintos**. Lo midieron Nadler *et al.* (2017), el paper de la tabla de la diapositiva. Digirieron con **tripsina** todas las proteínas de unas células humanas de páncreas (miles a la vez) y midieron los péptidos con cada fuente. De más de 72 000 péptidos, solo el **39 %** salieron con las dos. Hay dos diferencias que se entienden con lo que acabas de ver.
+No. Como cargan la molécula de forma distinta, **cada fuente ve péptidos distintos**. Lo midieron Nadler *et al.* (2017). Digirieron con **tripsina** todas las proteínas de unas células humanas de páncreas (miles a la vez) y midieron los péptidos con cada fuente. De más de 72 000 péptidos, solo el **39 %** salieron con las dos. Hay dos diferencias que se entienden con lo que acabas de ver.
 
 **1. MALDI necesita una arginina.** En MALDI el péptido sale con **una sola carga**: tiene que quedarse con **un protón**, y se lo queda el grupo **más básico** que tenga. La tripsina corta siempre **detrás de una Lys o de una Arg**, así que todos los péptidos acaban en una de las dos. La **Arg** (grupo guanidinio, pK<sub>a</sub> ≈ 12,5) agarra el protón mucho mejor que la Lys (pK<sub>a</sub> ≈ 10,5). En **ESI**, en cambio, la gota reparte **varios protones**, y le basta con cualquier grupo básico.
 
@@ -165,7 +164,7 @@ No. Como cargan la molécula de forma distinta, **cada fuente ve péptidos disti
 
 Cómo se lee: con **MALDI** (naranja), los péptidos con **Arg** se identifican 1,6 veces más de lo esperado, y los de **Lys**, menos (0,8). Con **ESI** (azul) es al revés: la Lys sale bien (1,3) y la Arg, normal. Es justo lo que predice el número de cargas de cada fuente.
 
-**2. MALDI pierde las metioninas oxidadas.** Durante la preparación, la **Met** se oxida con facilidad (Met → Met-sulfóxido, **+16 Da**). Para saber qué péptido es, dentro del espectrómetro se **rompe** y se miden los trozos (**espectro MS/MS**). Cada trozo tiene un aminoácido más que el anterior, así que la distancia entre picos dice la **secuencia**. Con una sola carga (MALDI), la Met oxidada se rompe la primera: pierde una molécula de CH₃SOH (**64 Da**), y el resto del péptido casi no se rompe. ⚠️ El MS/MS y la pérdida de 64 Da no se explicaron en clase.
+**2. MALDI pierde las metioninas oxidadas.** Durante la preparación, la **Met** se oxida con facilidad (Met → Met-sulfóxido, **+16 Da**). Para saber qué péptido es, dentro del espectrómetro se **rompe** y se miden los trozos (**espectro MS/MS**). Cada trozo tiene un aminoácido más que el anterior, así que la distancia entre picos dice la **secuencia**. Con una sola carga (MALDI), la Met oxidada se rompe la primera: pierde una molécula de CH₃SOH (**64 Da**), y el resto del péptido casi no se rompe.
 
 **La gráfica: espectro de trozos (MS/MS) del mismo péptido con la Met oxidada, con cada fuente.**
 
@@ -174,13 +173,13 @@ Cómo se lee: con **MALDI** (naranja), los péptidos con **Arg** se identifican 
 
 Cómo se lee: en **MALDI** (izquierda) casi todo es **un pico enorme a «precursor − 64»**, y los trozos (b, e y) son diminutos: no se puede leer la secuencia, y el péptido **no se identifica**. En **ESI** (derecha) sale la **escalera completa de trozos**, y la secuencia se lee sin problema.
 
-**Conclusión:** ESI identifica más péptidos (42 % frente a 19 % en la tabla de la diapositiva), pero cada fuente ve algunos que la otra no ve: **son complementarias**, y lo ideal es usar las dos. En la tabla sale también el **GRAVY**, la media del índice de hidropatía del Tema 1 (**positivo = hidrofóbico**); no hace falta memorizarla.
+**Conclusión:** ESI identifica más péptidos (42 % frente a 19 %), pero cada fuente ve algunos que la otra no ve: **son complementarias**, y lo ideal es usar las dos. En la tabla sale también el **GRAVY**, la media del índice de hidropatía del Tema 1 (**positivo = hidrofóbico**); no hace falta memorizarla.
 
 ## 3.4 Analizadores: basta con el TOF
 
 La tabla de analizadores dice qué propiedad del ion usa cada uno para separarlos: energía cinética (sector eléctrico), momento (sector magnético), estabilidad de la trayectoria (cuadrupolo), frecuencia de resonancia (trampa iónica, FT-ICR, Orbitrap) o **velocidad (TOF)**. Del único que conviene saber el fundamento es el **TOF** (*time of flight*, tiempo de vuelo):
 
-Todos los iones se **aceleran con el mismo campo**, así que salen con la **misma energía cinética** (E = ½mv²). Con la misma energía, los **ligeros van más rápido** y los pesados más lento, como si empujaras igual de fuerte a una pelota de ping-pong y a una de petanca. Midiendo **cuánto tardan en llegar** al detector se sabe su **m/z**. El **reflector** de la diapositiva es un «espejo» de iones que alarga el recorrido y corrige pequeñas diferencias de energía, y así mejora la resolución.
+Todos los iones se **aceleran con el mismo campo**, así que salen con la **misma energía cinética** (E = ½mv²). Con la misma energía, los **ligeros van más rápido** y los pesados más lento, como si empujaras igual de fuerte a una pelota de ping-pong y a una de petanca. Midiendo **cuánto tardan en llegar** al detector se sabe su **m/z**. El **reflector** es un «espejo» de iones que alarga el recorrido y corrige pequeñas diferencias de energía, y así mejora la resolución.
 
 [[IMG img/emm02/x_tof.jpg 78% fija]]
 
@@ -192,7 +191,7 @@ En un MALDI de una proteína pura no sale un solo pico. Aparecen siempre unos cu
 
 - **[M+H]⁺:** el principal. Su m/z es la masa + 1 (un protón pesa ≈ 1,007 Da).
 - **[M+2H]²⁺:** la misma molécula con dos protones. Sale a **(M+2)/2**, más o menos **a la mitad**.
-- **[2M+H]⁺:** **dos moléculas pegadas** con un protón, al **doble**. ⚠️ Puede ser un **dímero formado en la propia ionización**, no uno real de la disolución, así que el MALDI **no sirve para demostrar que una proteína es un dímero**: para eso, SEC, SEC-MALS o AUC.
+- **[2M+H]⁺:** **dos moléculas pegadas** con un protón, al **doble**. Puede ser un **dímero formado en la propia ionización**, no uno real de la disolución, así que el MALDI **no sirve para demostrar que una proteína es un dímero**: para eso, SEC, SEC-MALS o AUC.
 - Picos pequeños **justo a la derecha** del principal: **aductos** de matriz o de sales (Na⁺ +22, K⁺ +38).
 
 ## 3.6 ESI: la envolvente de cargas y la deconvolución
@@ -227,9 +226,8 @@ Para dos picos **vecinos**, j = 1. r₁ es el de **menor** m/z (más cargas).
 
 ## 3.7 Huella peptídica (basta con la idea) <span class="nx">· no ha caído</span>
 
-Para **identificar** una proteína (por ejemplo, una banda de un gel que no sabes qué es) se usa la **huella peptídica**. Se **digiere** con una enzima que corta en sitios conocidos, se miden las masas de los **péptidos** por MS y se buscan en una base de datos: cada proteína da un conjunto de masas de péptidos característico, como una huella dactilar. La enzima típica es la **tripsina**, que corta **después de Lys (K) y Arg (R)**, **salvo si el siguiente residuo es Pro**. La tabla completa de la diapositiva (Arg-C, Asp-N, quimotripsina, CNBr…) no hace falta memorizarla.
+Para **identificar** una proteína (por ejemplo, una banda de un gel que no sabes qué es) se usa la **huella peptídica**. Se **digiere** con una enzima que corta en sitios conocidos, se miden las masas de los **péptidos** por MS y se buscan en una base de datos: cada proteína da un conjunto de masas de péptidos característico, como una huella dactilar. La enzima típica es la **tripsina**, que corta **después de Lys (K) y Arg (R)**, **salvo si el siguiente residuo es Pro**. Hay otras enzimas (Arg-C, Asp-N, quimotripsina, CNBr…), pero no hace falta memorizarlas.
 
-⚠️ En tus apuntes pones que la tripsina corta «K R en el C-terminal» pero no pones la excepción de la **Pro**, que sí está en la tabla de la diapositiva (columna «No corta»).
 
 [[IMG img/emm02/f_huella.jpg 100%]]
 
@@ -252,7 +250,7 @@ Las dos cosas significan «varias cadenas juntas», pero son muy distintas:
 
 ¿Por qué importa en el examen? Porque **un agregado estropea casi cualquier medida**. Dispersa la luz (falsea la absorbancia, la fluorescencia y el CD) y la agregación es un proceso **irreversible**, así que en un experimento de **desnaturalización** ya no hay equilibrio entre plegada y desplegada, y **la Tm que calcules no vale**. Es exactamente lo que pasa en Diciembre 2019 (EX-2).
 
-**Métodos**: espectro **UV-Vis**, **filtración en gel (SEC)**, **electroforesis nativa**, **dispersión de luz (DLS, MALS)** y **ultracentrifugación analítica (AUC)**. La tabla de la diapositiva dice que **SEC-MALS, AUC y SANS** son las que dan a la vez separación, número de especies, **masas** y **forma** (el SANS también la estructura).
+**Métodos**: espectro **UV-Vis**, **filtración en gel (SEC)**, **electroforesis nativa**, **dispersión de luz (DLS, MALS)** y **ultracentrifugación analítica (AUC)**. **SEC-MALS, AUC y SANS** son las que dan a la vez separación, número de especies, **masas** y **forma** (el SANS también la estructura).
 
 [[IMG img/emm02/d19.jpg 55%]]
 
@@ -262,7 +260,7 @@ Una proteína **solo absorbe por debajo de unos 300 nm** (el pico de 280 nm es d
 
 [[IMG img/emm02/f_uv_agreg.jpg 75%]]
 
-La diapositiva muestra anticuerpos monoclonales estresados por calor o por congelación: las muestras estresadas tienen la línea base levantada. En el recuadro se representa en **escala log-log**, donde la dispersión se ve como una recta. ⚠️ El detalle de la pendiente (−4 para partículas pequeñas, menos negativa si son más grandes) no lo pone la diapositiva.
+Un ejemplo son los anticuerpos monoclonales estresados por calor o por congelación: las muestras estresadas tienen la línea base levantada. En el recuadro se representa en **escala log-log**, donde la dispersión se ve como una recta. La pendiente es −4 para partículas pequeñas y menos negativa si son más grandes.
 
 [[IMG img/emm02/d21.jpg 49%]]
 
@@ -270,7 +268,7 @@ La diapositiva muestra anticuerpos monoclonales estresados por calor o por conge
 
 ## 4.3 Dispersión dinámica de luz (DLS) <span class="ex">· ha caído en examen</span>
 
-Es la técnica de este tema que más ha salido. Según la diapositiva, es un método de **baja resolución** que mide **radios hidrodinámicos, masa molecular** (estimada) **y polidispersión**.
+Es la técnica de este tema que más ha salido. Es un método de **baja resolución** que mide **radios hidrodinámicos, masa molecular** (estimada) **y polidispersión**.
 
 ### Fundamento
 
@@ -313,11 +311,11 @@ Lo que hay que mirar en la curva:
 
 - **Polvo:** línea base irregular o ausente, mal ajuste, PDI alto. → Filtra la muestra y limpia la cubeta.
 - **Burbujas:** malos ajustes, intensidades muy altas o muy bajas, PDI alto. → Desgasifica y no agites.
-- **Agregación y sedimentación:** intensidades elevadas, **caída gradual con un «hombro» alargado** y **la línea base no se estabiliza**. Es lo que se ve en el ejemplo de **SET/TAF-1β A205C**, donde el profesor apunta a mano «burbuja».
+- **Agregación y sedimentación:** intensidades elevadas, **caída gradual con un «hombro» alargado** y **la línea base no se estabiliza**. Es lo que se ve en el ejemplo de **SET/TAF-1β A205C**.
 
 [[IMG img/emm02/d29.jpg 55%]]
 
-<p class="cap">Ejemplo del profesor: SET/TAF-1β WT, con curvas limpias y superpuestas, frente al mutante A205C, con una curva con hombro anotada como «burbuja».</p>
+<p class="cap">Ejemplo: SET/TAF-1β WT, con curvas limpias y superpuestas, frente al mutante A205C, con una curva con hombro anotada como «burbuja».</p>
 
 ### ¡Ojo con las representaciones! Número, volumen e intensidad
 
@@ -335,7 +333,7 @@ Si tienes **el mismo número** de partículas de **5 nm** y de **50 nm** (diáme
 
 [[IMG img/emm02/d25.jpg 49%]] [[IMG img/emm02/d27.jpg 49%]]
 
-<p class="cap">Izquierda: la diapositiva «OJO con las representaciones». Derecha: modelos de ajuste.</p>
+<p class="cap">Izquierda: ojo con las representaciones (intensidad, volumen y número). Derecha: modelos de ajuste.</p>
 
 ### Dos formas de ajustar: cumulantes o distribución
 
@@ -354,15 +352,7 @@ El PDI dice **cómo de distintos entre sí** son los tamaños de la muestra: **c
 
 Con un **PDI alto** hay que sospechar que la proteína está **desplegándose** (desplegada es más heterogénea: en el ejemplo, nativa PDI = 0,17 y desplegada PDI = 0,29), que hay **agregados**, que conviven **varias especies** (monómero y dímero, por ejemplo) o que hay **contaminantes**.
 
-<div class="warn" markdown="1">
-⚠️ **Posible error en la diapositiva:** define el PDI como **M̄w / M̄n** (masa media ponderada / masa media numérica). Ese cociente es la **dispersidad de los polímeros** y siempre vale **≥ 1** (1 = todas iguales). Pero la escala de colores de la misma diapositiva va de < 0,1 a > 1, que es la del **PDI del DLS**, un número de **0 a 1** que sale del **ajuste por cumulantes** (PDI = (σ/media)², anchura relativa de la distribución). En el examen usa la **escala de 0 a 1** y di que **más bajo = más monodispersa**.
-
-⚠️ **Errores en tus apuntes (TEMA_2_Javier.pdf):**
-
-- Pones «cuando PDI > 3». Es **> 0,3**: a partir de ahí la muestra se considera polidispersa.
-- Pones que el PDI es «cuanto más cercano a 1, más dispersa». Con la escala del DLS es correcto, pero no cuadra con la fórmula M̄w/M̄n que copias justo al lado (en esa, 1 = homogénea). Quédate con la escala de 0 a 1.
-- Pones «ESI-S»: es **ESI-MS**.
-</div>
+**Dos PDI distintos.** En polímeros se define la dispersidad como **M̄w / M̄n** (masa media ponderada / masa media numérica), que siempre vale **≥ 1** (1 = todas iguales). El **PDI del DLS** es otra cosa: un número de **0 a 1** que sale del **ajuste por cumulantes** (PDI = (σ/media)², anchura relativa de la distribución). **Más bajo = más monodispersa**, y a partir de **~0,3** la muestra se considera polidispersa.
 
 ## 4.4 SEC-MALS: la masa absoluta <span class="nx">· no ha caído</span>
 
@@ -379,7 +369,7 @@ Si se pone el MALS **a la salida de una SEC (SEC-MALS)**: la SEC **separa** las 
 - Una **línea plana** sobre un pico → todas las moléculas de ese pico pesan lo mismo (**homogéneo**).
 - Una línea **inclinada** → mezcla de especies que no se han separado bien (por ejemplo, monómero y dímero en equilibrio rápido).
 
-**El ejemplo del profesor** (Folta-Stogniew y Williams 1999) es la **enolasa de levadura**, que pesa unos 47 kDa por subunidad (⚠️ este dato no está en la diapositiva). **Con Mg²⁺** la masa promedio es **91,8 kDa** → es un **dímero**. **Con EDTA** (que secuestra el Mg²⁺) baja a **82,6 kDa** → parte de los dímeros **se disocian**: es una mezcla de dímero y monómero, y la masa promedio queda entre las dos. Conclusión: **el Mg²⁺ estabiliza el dímero**.
+**Ejemplo** (Folta-Stogniew y Williams 1999) es la **enolasa de levadura**, que pesa unos 47 kDa por subunidad. **Con Mg²⁺** la masa promedio es **91,8 kDa** → es un **dímero**. **Con EDTA** (que secuestra el Mg²⁺) baja a **82,6 kDa** → parte de los dímeros **se disocian**: es una mezcla de dímero y monómero, y la masa promedio queda entre las dos. Conclusión: **el Mg²⁺ estabiliza el dímero**.
 
 [[IMG img/emm02/d37.jpg 55%]]
 
@@ -398,7 +388,7 @@ En la ultracentrífuga **siempre compiten dos cosas**: la **fuerza centrífuga**
 **La gráfica: perfiles de velocidad de sedimentación.** Cada curva es una foto, de más clara a más oscura según pasa el tiempo.
 
 [[IMG img/emm02/t2_auc_a.jpg 58%]]
-<p class="cap">Redibujo cualitativo de Howlett, Minton y Rivas 2006 (la revisión que cita la diapositiva).</p>
+<p class="cap">Redibujo cualitativo de Howlett, Minton y Rivas 2006.</p>
 
 Cómo se lee: a la izquierda del frente ya **no queda proteína**; a la derecha está la **meseta**, que baja un poco con el tiempo porque la celda se ensancha hacia el fondo. El **frente avanza** hacia el fondo, y su velocidad da s. Al fondo del todo se amontona la proteína.
 
@@ -473,7 +463,7 @@ Explique, de forma breve y razonada, a qué se debe la aparente discrepancia de 
 *(Puntuación máxima: 3,0 puntos)*
 </div>
 
-⚠️ El enunciado dice que el segmento C-terminal «interacciona con el dominio C-terminal»; por el contexto debería ser el **N-terminal**.
+El enunciado dice que el segmento C-terminal «interacciona con el dominio C-terminal»; por el contexto debería ser el **N-terminal**.
 
 **Por qué va en este tema:** la clave para contestarla es el **DLS** y la **agregación**, que son de este tema. La fluorescencia y la DSC las veremos a fondo en los Temas 3 y 9, pero aquí solo hace falta saber que una Tm necesita un despliegue reversible.
 
@@ -482,7 +472,7 @@ Explique, de forma breve y razonada, a qué se debe la aparente discrepancia de 
 1. **Empieza por el dato más fuerte, el DLS.** Una proteína de 40 kDa (y aquí solo su dominio N-terminal, más pequeño todavía) tiene un diámetro de **unos pocos nm**. Partículas de **más de 1 µm** son **cientos de veces** más grandes: son **agregados**. Y como el DLS se midió **después** de calentar, la proteína **ha agregado durante los experimentos**.
 2. **¿Por qué agrega?** La construcción es un dominio **aislado** de una proteína de membrana: le han quitado las hélices transmembrana y el segmento C-terminal que interacciona con él. Es probable que deje **zonas hidrofóbicas expuestas** que en la proteína completa estaban tapadas. Al calentar, se despliega, expone más zonas hidrofóbicas y **se pega con otras cadenas** (efecto hidrofóbico).
 3. **Mira la fluorescencia (figura A).** No hay una **sigmoide** (dos mesetas unidas por una transición), que es lo que da un despliegue cooperativo de dos estados. La intensidad **baja de forma casi lineal** con ondulaciones. Una bajada así se explica por el **apagamiento térmico** normal de la fluorescencia y por la **pérdida de proteína** de la disolución al agregar y precipitar (menos moléculas en el haz).
-4. **¿De dónde sale entonces la Tm = 347,1 K?** De la fórmula de **dos estados**, con unas Y<sub>F</sub> e Y<sub>UF</sub> **extrapoladas** de una recta (194,91 a 280 K y 43,84 a 380 K). Con esa fórmula, la «Tm» es simplemente el punto donde la curva pasa por la mitad, **(194,91 + 43,84)/2 ≈ 119**, y en la gráfica eso ocurre hacia **320 K** (donde apunta la flecha). Es un número **sin significado físico**: sale de dividir una recta por la mitad. ⚠️ **Posible error en el enunciado:** la flecha marca unos **320 K**, pero la etiqueta dice **347,1 K**. Puede que sea a propósito, para ver si lo detectas. En cualquier caso, ese valor no vale.
+4. **¿De dónde sale entonces la Tm = 347,1 K?** De la fórmula de **dos estados**, con unas Y<sub>F</sub> e Y<sub>UF</sub> **extrapoladas** de una recta (194,91 a 280 K y 43,84 a 380 K). Con esa fórmula, la «Tm» es simplemente el punto donde la curva pasa por la mitad, **(194,91 + 43,84)/2 ≈ 119**, y en la gráfica eso ocurre hacia **320 K** (donde apunta la flecha). Es un número **sin significado físico**: sale de dividir una recta por la mitad. **Posible error en el enunciado:** la flecha marca unos **320 K**, pero la etiqueta dice **347,1 K**. Puede que sea a propósito, para ver si lo detectas. En cualquier caso, ese valor no vale.
 5. **Mira la DSC.** Salen **varias** «transiciones» (Tm1 ≈ 282 K, Tm2 ≈ 323 K, Tm3 ≈ 338 K), pequeñas, una de ellas **hacia abajo** (un proceso que **desprende calor**, que es típico de la agregación y no del despliegue, que absorbe calor), y una capacidad calorífica que **cae** sin parar a alta temperatura. Una proteína que se despliega en dos estados daría **un solo pico endotérmico** con líneas base razonables antes y después.
 6. **Conclusión sobre la Tm.** La Tm de equilibrio solo tiene sentido si el despliegue es **reversible** (plegada ⇌ desplegada). La agregación lo hace **irreversible**: hay una tercera especie (el agregado) que va «robando» proteína del equilibrio. Por eso las Tm de las dos técnicas **no coinciden** y **ninguna** es una Tm termodinámica válida; como mucho son **temperaturas aparentes** a las que pasa algo (como el inicio de la agregación).
 
@@ -516,7 +506,7 @@ Los apartados **iii y iv** son de **ITC** y no se pueden hacer con este tema: va
    - **M1-A172** (sola ≈ 12,9 mL): en la mezcla el pico se adelanta a ≈ 12,5 mL → **se une**.
    - **M1-E104** (sola ≈ 14,2 mL): en la mezcla el pico sigue en ≈ 14,2 mL, **sin desplazarse**, y GID1 sigue libre → **no se une**.
    - **M28-A112** (sola ≈ 14,8 mL): en la mezcla sale un pico a ≈ 13,5 mL, **antes** que las dos proteínas solas → **se une**.
-3. **¿Qué región hace falta?** M28-A112 se une y le faltan los 27 primeros residuos: **el extremo 1–27 no hace falta**. M1-E104 **no** se une y solo le faltan, respecto a A112, los residuos **105–112**: **esa zona es imprescindible**. Así, **la región mínima de unión a GID1 está entre los residuos 28 y 112**, en el extremo N-terminal de SLR1 (donde están los motivos **DELLA y TVHYNP**; ⚠️ lo de los motivos no está en el enunciado, es del paper de Sato *et al.*, grupo de Katoh). Por eso los autores eligen **M28-A112** para la ITC del apartado iii.
+3. **¿Qué región hace falta?** M28-A112 se une y le faltan los 27 primeros residuos: **el extremo 1–27 no hace falta**. M1-E104 **no** se une y solo le faltan, respecto a A112, los residuos **105–112**: **esa zona es imprescindible**. Así, **la región mínima de unión a GID1 está entre los residuos 28 y 112**, en el extremo N-terminal de SLR1 (donde están los motivos **DELLA y TVHYNP**). Por eso los autores eligen **M28-A112** para la ITC del apartado iii.
 4. **Un detalle fino que da nota:** la región N-terminal de las DELLA es **intrínsecamente desordenada**. Una IDP tiene un radio hidrodinámico **mayor** que una globular de la misma masa, así que **sale antes de lo que le tocaría** y la SEC **sobrestima su masa**. Por eso aquí la SEC sirve para ver **si** hay complejo (comparando los Ve), pero no para calcular su masa ni su estequiometría con el calibrado.
 
 > **Respuesta de 10 (i):** La SEC separa las moléculas en estado **nativo** según su **radio hidrodinámico**: las grandes no penetran en los poros de la resina y eluyen a **menor volumen**. Si dos proteínas forman un complejo estable, este eluye **antes** que cada componente por separado y el pico de la proteína libre disminuye. Con **M1-H327, M1-A172 y M28-A112**, la mezcla con Trx-GID1 + GA da un pico a **menor volumen de elución** que las proteínas aisladas (o desaparece el pico de GID1 libre): se forma el complejo **GID1/GA/SLR1**. Con **M1-E104** el pico no se desplaza y GID1 sigue libre: **no hay unión**. Por tanto, el extremo 1–27 es prescindible y los residuos **105–112 son necesarios**: la región **28–112** del N-terminal de SLR1 es la que basta para unirse a GID1:GA (por eso se usa después en la ITC). Como esa región es probablemente **desordenada**, su Ve no refleja bien su masa (la SEC la sobrestimaría), así que aquí la técnica se usa de forma **cualitativa** (se une / no se une), no para calcular masas.
@@ -528,15 +518,12 @@ Los apartados **iii y iv** son de **ITC** y no se pueden hacer con este tema: va
 > - Analizar las **fracciones** del pico desplazado por **SDS-PAGE**, para comprobar que contienen **las dos proteínas** (las bandas de Trx-GID1 y Trx-SLR1 tienen masas distintas).
 
 
-- En **i** dicen que el volumen de elución es el mismo en todos los casos «excepto en el de M28-A112». No es así: también se desplazan (o desaparece el pico de GID1 libre) con **M1-H327 y M1-A172**; la que **no** se une es **M1-E104**. Y ese resultado es justo el que da información: dice que los residuos 105–112 son necesarios.
-- Dicen que la Trx «no afecta en nada en la elución». Afecta, porque **suma masa y tamaño**; lo que hay que demostrar con un control es que **no se une** a GID1.
-- En **ii** proponen un **Western blot** «para comprobar que cada eluyente corresponde a los tamaños correctos». Es un control flojo: si usas un anticuerpo anti-Trx, **reconoce las dos proteínas** (las dos llevan Trx) y no te dice que se unan entre ellas. Los controles importantes son **Trx sola** y **sin GA**.
 
 # 7.Ejercicios propuestos: papers reales, formato de examen
 
-Están escritos **como las preguntas del profesor**: un grupo de investigadores, un experimento, la figura y apartados con su puntuación. Las figuras son las **originales de los papers** (todos de acceso abierto con licencia CC BY, que permite reproducirlas citando la fuente), salvo la del P8, que es de un paper sin acceso abierto y está redibujada. Debajo de cada enunciado está la referencia. Las soluciones están en el apartado 8 y van **como las escribirías en el examen**.
+Están escritos **como las preguntas de examen**: un grupo de investigadores, un experimento, la figura y apartados con su puntuación. Las figuras son las **originales de los papers** (todos de acceso abierto con licencia CC BY, que permite reproducirlas citando la fuente), salvo la del P8, que es de un paper sin acceso abierto y está redibujada. Debajo de cada enunciado está la referencia. Las soluciones están en el apartado 8 y van **como las escribirías en el examen**.
 
-Como en los exámenes, **los papers también tienen errores**. En varios ejercicios hay un apartado que te pide buscarlos: el profesor valora mucho que detectes cuándo los datos no cuadran.
+Como en los exámenes, **los papers también tienen errores**. En varios ejercicios hay un apartado que te pide buscarlos: se valora mucho que detectes cuándo los datos no cuadran.
 
 ##### P1 · Citocromo c acetil-mimético: MALDI-TOF y espectro visible
 
@@ -592,7 +579,7 @@ El inhibidor de tripsina pancreático bovino (**BPTI**) es una proteína pequeñ
 </div>
 
 [[IMG img/emm02/pr_cnnm4.jpg 80% fija]]
-<p class="cap">Figura original: Giménez-Mascarell <i>et al.</i> (2019) <i>Int. J. Mol. Sci.</i> 20, 6279, Fig. 4A–B (CC BY; recortado el panel C, de SAXS, que es del Tema 4). En B, la absorbancia (líneas finas) y la masa medida a lo largo del pico (líneas gruesas, eje derecho). ⚠️ El pie no dice qué línea es cada concentración; por las masas, las continuas son 10 mg/mL y las discontinuas, 1 mg/mL.</p>
+<p class="cap">Figura original: Giménez-Mascarell <i>et al.</i> (2019) <i>Int. J. Mol. Sci.</i> 20, 6279, Fig. 4A–B (CC BY; recortado el panel C, de SAXS, que es del Tema 4). En B, la absorbancia (líneas finas) y la masa medida a lo largo del pico (líneas gruesas, eje derecho).</p>
 
 <div class="enun" markdown="1">
 **a)** Describa brevemente el fundamento de la técnica. ¿Por qué da una masa absoluta y la SEC sola no? **(0,75 puntos)**
@@ -602,7 +589,7 @@ El inhibidor de tripsina pancreático bovino (**BPTI**) es una proteína pequeñ
 **c)** ¿Por qué la mutación F631A apenas afecta a BAT-cNMP-Ctail? ¿Por qué la masa no es constante a lo largo de cada pico? **(1 punto)**
 </div>
 
-*Paper:* Giménez-Mascarell, P. *et al.* (2019) «Structural insights into the intracellular region of the human magnesium transport mediator CNNM4». *Int. J. Mol. Sci.* 20, 6279. DOI 10.3390/ijms20246279. Es del grupo de Sevilla: el profesor es coautor.
+*Paper:* Giménez-Mascarell, P. *et al.* (2019) «Structural insights into the intracellular region of the human magnesium transport mediator CNNM4». *Int. J. Mol. Sci.* 20, 6279. DOI 10.3390/ijms20246279.
 
 ##### P4 · CD2AP: una mutación que rompe oligómeros (SEC, gel nativo, SEC-MALS y DLS)
 
@@ -704,7 +691,7 @@ Un grupo de investigadores quiere identificar el mayor número posible de prote�
 **a)** La figura 1 muestra la caracterización del fraccionamiento: (a) masas de todas las proteínas identificadas; (b) proteínas identificadas en cada fracción; (c) masas de las proteínas de cada fracción; (d) número de fracciones en las que aparece cada péptido. ¿Qué indica? ¿Por qué conviene fraccionar la muestra? **(0,5 puntos)**
 </div>
 
-*Paper:* Nadler, W. M. *et al.* (2017) «MALDI versus ESI: the impact of the ion source on peptide identification». *J. Proteome Res.* 16, 1207–1215. Es el paper de la diapositiva, y sus figuras son también las figuras 1–4 del Tema 2 de los apuntes de Elena.
+*Paper:* Nadler, W. M. *et al.* (2017) «MALDI versus ESI: the impact of the ion source on peptide identification». *J. Proteome Res.* 16, 1207–1215.
 
 [[IMG img/emm02/t2_nadler_f1.jpg 84% fija]]
 <p class="cap">Figura 1 del ejercicio. Redibujo de la figura 1 de Nadler <i>et al.</i> 2017 (valores leídos a ojo; el paper no es de acceso abierto).</p>
@@ -714,7 +701,7 @@ Un grupo de investigadores quiere identificar el mayor número posible de prote�
 </div>
 
 [[IMG img/emm02/t2_nadler_f2.jpg 84% fija]]
-<p class="cap">Figura 2 del ejercicio. Redibujo de la figura 2 de Nadler <i>et al.</i> 2017. En el original, (b) son tres logos de secuencia; aquí solo se dibuja la última posición. ⚠️ Los porcentajes de K y R están estimados a ojo por la altura de las letras.</p>
+<p class="cap">Figura 2 del ejercicio. Redibujo de la figura 2 de Nadler <i>et al.</i> 2017. En el original, (b) son tres logos de secuencia; aquí solo se dibuja la última posición.</p>
 
 [[IMG img/emm02/t2_nadler_f3.jpg 86% fija]]
 <p class="cap">Figura 3 del ejercicio. Redibujo de la figura 3 de Nadler <i>et al.</i> 2017: (a) índice alifático; (b) GRAVY; (c) punto isoeléctrico; (d) carga neta a pH 1; (e) carga del ion en ESI de los péptidos con una Arg, Lys o His de más; (f) número de aminoácidos básicos; (g) masa del péptido; (h) identificación de los péptidos con His.</p>
@@ -732,11 +719,11 @@ Un grupo de investigadores quiere identificar el mayor número posible de prote�
 
 > **a) Respuesta de 10.** Es **MALDI-TOF**. La proteína se cocristaliza con una **matriz** que absorbe el láser. Al disparar, la matriz se vaporiza, arrastra a la proteína a fase gas y le cede un protón: sale casi siempre como **[M+H]⁺**, con **una sola carga**. El **TOF** separa los iones por su tiempo de vuelo (los más pesados tardan más), así que cada proteína da **un pico principal a m/z ≈ M**. La masa incluye el **hemo**, que en los citocromos c va unido **covalentemente** a dos Cys. El WT, K8Q y K53Q dan **≈ 12 237 Da**, y K8A y K53A, **≈ 12 177–12 180 Da**. El cambio **K→A** debería restar 128,17 − 71,08 = **57,09 Da**, y se miden ≈ 57–60 Da: cuadra con la precisión del MALDI a 12 kDa (± 2–3 Da). En cambio, **K→Q** solo cambia la masa en 128,13 − 128,17 = **−0,04 Da**, que es indetectable. Por tanto, el MALDI confirma los mutantes K→A (pero no distingue K8A de K53A, que pierden lo mismo) y **no sirve** para los K→Q.
 
-⚠️ El pie de figura dice 12 235 y 12 179 Da, y los rótulos del panel, 12 237 y 12 177–12 180 Da: es la misma medida con ± 2 Da.
+El pie de figura dice 12 235 y 12 179 Da, y los rótulos del panel, 12 237 y 12 177–12 180 Da: es la misma medida con ± 2 Da.
 
 > **b) Respuesta de 10.** La **tripsina corta detrás de Lys y de Arg**. En la proteína silvestre corta detrás de la Lys8 y sale **IFIMK**. Si el residuo 8 es Ala o Gln, **no corta** ahí, y sale un péptido más largo que **contiene el residuo 8**: **AIFIMK (722 Da)** o **QIFIMK (779 Da)**. La diferencia, 779 − 722 = **57 Da**, es justo Gln − Ala. Con la posición 53 pasa lo mismo: sale el péptido largo con **A (1741 Da)** o con **Q (1799 Da)**. Así se demuestra **qué residuo hay** y **en qué posición**, cosa que la masa de la proteína entera no podía decir.
 
-⚠️ 1799 − 1741 = 58, no 57: es el redondeo de las masas del paper.
+1799 − 1741 = 58, no 57: es el redondeo de las masas del paper.
 
 > **c) Respuesta de 10.** Todos los mutantes dan el **mismo espectro** que el WT: la banda de **Soret** (≈ 410–415 nm) y, en la forma reducida, las **bandas α y β** (550 y 520 nm). Por tanto, el **entorno del hemo** no ha cambiado, y las proteínas se reducen y se oxidan igual. Concentración (Lambert-Beer): c = A/(ε·l) = 0,578 / (28,92 mM⁻¹ cm⁻¹ × 1 cm) = **0,0200 mM = 20,0 µM**.
 
@@ -746,7 +733,7 @@ Un grupo de investigadores quiere identificar el mayor número posible de prote�
 
 > **b) Respuesta de 10.** Cada puente disulfuro **resta 2 H** (2,016 Da). **Silvestre:** 6649,3 − 6643,0 = 6,3 ≈ 3 × 2,016 → **3 puentes**. **Mutante:** 6616,4 − 6613,1 = 3,3 ≈ 2 × 2,016 = 4,0 → **2 puentes**, dentro de la precisión (± 1 Da). Cada –SH libre que reacciona con la IAM suma un carboxamidometilo: **+57,02 Da**. **Silvestre:** 6991,5 − 6649,3 = 342,2 = 6 × 57,03 → **6 Cys libres**. **Mutante:** 6844,9 − 6616,4 = 228,5 ≈ 4 × 57,02 → **4 Cys libres**. **Cys→Ser** cambia un S (32,07) por un O (16,00): −16,06 Da por mutación, **−32,1 Da** las dos. 6649,3 − 32,1 = 6617,2, y se miden 6616,4 ✓.
 
-⚠️ El paper dice que el carboxamidometilo pesa **58 Da**. Eso es lo que pesa el grupo, pero lo que **se suma** es 57, porque sustituye a un H. Con 58 no cuadraría (6 × 58 = 348).
+El paper dice que el carboxamidometilo pesa **58 Da**. Eso es lo que pesa el grupo, pero lo que **se suma** es 57, porque sustituye a un H. Con 58 no cuadraría (6 × 58 = 348).
 
 > **c) Respuesta de 10.** Si la forma replegada **no gana masa** con IAM, es que **no le queda ningún –SH libre**: todas las Cys están formando puentes. La **urea 8 M desnaturaliza** la proteína para que la IAM llegue también a las Cys **enterradas**. Sin urea, una Cys libre escondida en el interior no reaccionaría y daría un falso «no hay –SH libres».
 
@@ -764,11 +751,10 @@ Un grupo de investigadores quiere identificar el mayor número posible de prote�
 
 > **b) Respuesta de 10.** El **SEC-MALS** da la **masa absoluta** en cada punto del pico, sin depender de la forma, que es justo el problema de la figura 1. **Silvestre:** la masa va de **≈ 650 kDa** en el frente del pico a **≈ 200 kDa** en la cola (media ≈ 400–450 kDa): con un monómero de 73 kDa son **unas 5–7 subunidades** de media. Como la masa **no es constante**, es una **mezcla heterogénea** de oligómeros de distintos tamaños, que pueden estar en equilibrio. **K301M:** **≈ 150–200 kDa** y la línea es casi **plana**: una especie más homogénea, de **2–3 subunidades** (sobre todo dímero). La mutación **rompe los oligómeros grandes**. El pico pequeño de dispersión a ≈ 45 min, sin apenas señal de índice de refracción, son **agregados grandes**, que dispersan mucha luz aunque haya muy poca masa (la luz dispersada es ∝ M × c).
 
-⚠️ El paper da tres rangos distintos para la proteína silvestre: 300–500 kDa en el texto, 350–600 en el pie y ≈ 650–200 en la gráfica.
+El paper da tres rangos distintos para la proteína silvestre: 300–500 kDa en el texto, 350–600 en el pie y ≈ 650–200 en la gráfica.
 
 > **c) Respuesta de 10.** El **DLS** ilumina la muestra con un láser y mide cómo **fluctúa** la intensidad dispersada por el movimiento browniano de las partículas. La **función de autocorrelación** decae más deprisa cuanto más rápido se mueven, lo que da el **coeficiente de difusión**, y con **Stokes-Einstein**, el **radio hidrodinámico**. Las dos proteínas tienen **dos poblaciones**, de **≈ 8–10 nm** y de **≈ 60–80 nm**. La distribución está **ponderada por intensidad**, y la intensidad crece con **r⁶**: una partícula de 70 nm dispersa millones de veces más que una de 8 nm. La población grande **domina la señal pero es minoritaria en número y en masa**. Los oligómeros del SEC-MALS (≈ 400 kDa, que en una proteína globular serían ≈ 5–6 nm de radio, y algo más al ser desordenada) se corresponden con el pico **pequeño**. Los radios de **54 y 37 nm** no describen la especie mayoritaria: son agregados. **Errores:** (1) el **PDI no tiene unidades**: es 0,285, no «0,285 %», y un PDI > 0,2 indica una muestra polidispersa; (2) en **urea 8 M**, una cadena desplegada de 73 kDa (≈ 640 residuos) tendría un radio de **≈ 9 nm**, no de 100–120 nm: un pico único a 100 nm indica que en urea **la proteína agrega**, no que esté «expandida».
 
-⚠️ Las dos críticas finales son mías, no del paper, y el cálculo del radio de la cadena desplegada es aproximado.
 
 ### P5 · CysHv
 
@@ -778,7 +764,6 @@ Un grupo de investigadores quiere identificar el mayor número posible de prote�
 
 > **c) Respuesta de 10.** El **DLS** mide las **fluctuaciones** de la luz dispersada por el movimiento browniano: de su autocorrelación sale el **coeficiente de difusión** y, con Stokes-Einstein, el **diámetro hidrodinámico**. En el panel D, el monómero tiene un máximo en **≈ 2,1 nm** y el dímero, en **≈ 3,9 nm**: el dímero es claramente mayor, lo que confirma que son dos especies distintas. El cociente (≈ 1,9) es mucho mayor que el de dos esferas compactas (2^(1/3) ≈ 1,26), lo que apunta a un dímero **alargado**, como uno por intercambio de dominios. **No estoy de acuerdo** con que coincida con el modelo: el monómero da **2,1 nm frente a 3,80 nm**. Además, una proteína globular de 12 kDa tiene un diámetro de **≈ 3 nm**, así que 2,1 nm es **demasiado pequeño**. La distribución **en número** desplaza los picos hacia los tamaños pequeños, y los propios autores dan **3,75 nm** de media en otra figura del mismo paper.
 
-⚠️ El desacuerdo con el modelo es una lectura mía de la gráfica, no de los autores.
 
 ### P6 · IgE por DLS
 
@@ -788,7 +773,6 @@ Un grupo de investigadores quiere identificar el mayor número posible de prote�
 
 > **c) Respuesta de 10.** **No.** El PDI mide la **anchura relativa** de la distribución, no si la proteína está bien. Al calentar, **toda** la población se ha hecho más grande a la vez, y la distribución es más estrecha en proporción, pero la proteína está **agregada** (el Z-average se ha duplicado). Hay que mirar **siempre el tamaño y el PDI juntos**. Los picos de **≈ 1 nm** son demasiado pequeños para una proteína de 190 kDa: son componentes del **tampón** o ruido del ajuste. Los de **> 1000 nm** son **polvo o agregados muy grandes**, en el límite de lo que el DLS puede medir. En intensidad parecen pequeños, pero no se deben interpretar como especies de la muestra.
 
-⚠️ La explicación de los picos de 1 nm y > 1000 nm es mía; el paper no la da.
 
 ### P7 · OAS2 por AUC
 
@@ -796,7 +780,6 @@ Un grupo de investigadores quiere identificar el mayor número posible de prote�
 
 > **b) Respuesta de 10.** A las **cuatro concentraciones** (un intervalo de 8 veces) sale **un único pico estrecho** en el **mismo valor, 6,5 S**, cuyo tamaño solo crece con la concentración. No aparece ningún pico de monómero, y el pico **no se desplaza ni se ensancha**. Si hubiera un equilibrio monómero ⇄ dímero en este intervalo, el pico se movería con la concentración (como el SEC-MALS de CNNM4). Por tanto, es **una sola especie estable**: si es un dímero, su K<sub>D</sub> está **muy por debajo** de 0,16 g/L. El valor de s **no basta** para decir que es un dímero, porque depende de la masa **y de la forma**: hace falta combinarlo con la fricción (el coeficiente friccional f/f₀), con el **equilibrio de sedimentación** o con el **SEC-MALS** para obtener la masa.
 
-⚠️ Del paper solo se puede leer esta figura en abierto, así que no he comprobado con qué técnica confirman la masa del dímero.
 
 ### P8 · ESI frente a MALDI
 
@@ -819,9 +802,3 @@ Un grupo de investigadores quiere identificar el mayor número posible de prote�
 > **b) Respuesta de 10.** En **MALDI** el péptido se cocristaliza con una matriz que absorbe el láser y le cede **un protón**: sale con **una sola carga**. En **ESI** sale de un capilar a alto voltaje en gotas cargadas que se evaporan y se rompen, y queda con **varias cargas**. Como en MALDI el péptido debe quedarse con un único protón, se ionizan mejor los que tienen un grupo **muy básico**: la **Arg** (guanidinio, pK<sub>a</sub> ≈ 12,5). Como la tripsina corta detrás de Lys o Arg, los péptidos que **acaban en Arg** y los **más básicos** son los que gana MALDI (2a, 2b, 3c, 3d, 3f). En ESI basta con cualquier grupo básico, así que ve bien los que acaban en **Lys**. La His sube la carga en ESI a 3+ (3e), y esos péptidos se identifican peor (3h). La **hidrofobicidad influye poco** (3a–b). **Conclusión:** cada fuente ve péptidos distintos (solo el 39 % en común), así que son **complementarias**.
 
 > **c) Respuesta de 10.** La oxidación de la **Met** (+16 Da) se encuentra mucho más con **ESI** (≈ 13 % de los péptidos) que con **MALDI** (≈ 3 %) (panel a). Además, en MALDI la forma oxidada de un mismo péptido se ve **unas 4 veces peor** que la no oxidada, y en ESI, igual (panel b). La razón está en los espectros **MS/MS** (panel c), en los que se rompe el péptido para leer su secuencia por los fragmentos b (extremo N) e y (extremo C). En **MALDI**, con una carga, la Met oxidada pierde **CH₃SOH (64 Da)** (panel d) antes que nada, y el espectro es un único pico a «**precursor − 64**», sin fragmentos útiles: el péptido no se identifica. En **ESI**, con dos cargas, sale la **serie completa de fragmentos** y se lee la secuencia.
-
-⚠️ **Errores de los apuntes de Elena** sobre estas figuras:
-- Dice que se fracciona «la proteína en 13 partes». Se fracciona **el proteoma entero** (miles de proteínas).
-- Dice que MALDI detecta mejor los péptidos de **pI bajo** y a «pH más ácido». Es al revés: **pI alto (básicos)**. El «pH 1» no es una condición del experimento, sino una forma de **contar cargas**.
-- Dice que MALDI es mejor con el **Trp**. En la figura 2a el Trp no tiene asterisco: las dos fuentes lo ven igual de mal. Los aromáticos que mejoran en MALDI son **Tyr y Phe**.
-- Dice que en MALDI el espectro del péptido oxidado «es mucho más débil». No es débil: está **dominado por la pérdida de 64 Da**.

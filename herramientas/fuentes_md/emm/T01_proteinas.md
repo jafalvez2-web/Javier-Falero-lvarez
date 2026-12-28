@@ -42,7 +42,7 @@ Cada átomo ocupa un volumen (su **radio de van der Waals**). Si dos átomos se 
 Parece una tontería, pero explica muchas cosas del tema: por qué la cadena no puede adoptar cualquier forma (diagrama de **Ramachandran**, apartado 3), por qué la **Gly**, que no tiene cadena lateral, es tan flexible, y por qué la **Pro** es tan rígida.
 
 <div class="idea" markdown="1">
-**Las tres fuerzas en una diapositiva.** Cada nivel de estructura se mantiene por fuerzas distintas:
+**Las tres fuerzas, de un vistazo.** Cada nivel de estructura se mantiene por fuerzas distintas:
 
 - **estructura primaria** (la secuencia): enlaces covalentes;
 - **estructura secundaria** (hélices y láminas): **puentes de H** del esqueleto;
@@ -74,7 +74,7 @@ Si aplicas el apartado 1.2 a la cadena lateral, la clasificación se deduce sola
 
 - Si la cadena lateral **solo tiene C e H** (todo gris en 3D), no tiene dipolos y es **apolar o hidrofóbica**. Es el caso de los **alifáticos** (Gly, Ala, Val, Leu, Ile), la **Pro** y la **Phe**. Estos residuos son los que quedan enterrados en el núcleo hidrofóbico.
 - Si tiene **O o N con H** (rojo o azul), puede hacer **puentes de H con el agua** y es **polar o hidrofílica**: Ser, Thr, Asn, Gln…
-- **El S es un caso intermedio**, porque es poco electronegativo. La **Met** se comporta prácticamente como apolar. El –SH de la **Cys** es algo polar, y por eso el profesor la pone entre las polares con un «WHY?» al lado.
+- **El S es un caso intermedio**, porque es poco electronegativo. La **Met** se comporta prácticamente como apolar. El –SH de la **Cys** es algo polar, y por eso a veces se clasifica entre las polares.
 - Lo que cuenta es la **proporción**. La **Tyr** tiene un –OH, pero va en un anillo de 6 carbonos, así que en conjunto es bastante hidrofóbica. Con el **Trp** y su N pasa lo mismo.
 
 ## 2.3 Los aminoácidos con carga: ácidos y básicos
@@ -88,7 +88,7 @@ Que lo hagan o no depende de comparar el **pKa** del grupo con el **pH** del med
 [[IMG img/emm01/f_pka.jpg 100%]]
 
 - **Asp y Glu** (pKa ≈ 3,9–4,5): como 7 > 4, están **desprotonados (–COO⁻)**. Son los **residuos ácidos** y tienen carga −. Por eso se les llama aspartato y glutamato.
-- **Lys y Arg** (pKa ≈ 10,5 y ≈ 12,5 ⚠️; estos dos valores no vienen en las diapositivas): como 7 < pKa, están **protonados**. Son los **residuos básicos** y tienen carga +. La Lys acaba en un grupo **amina** y la Arg en un **guanidinio**.
+- **Lys y Arg** (pKa ≈ 10,5 y ≈ 12,5): como 7 < pKa, están **protonados**. Son los **residuos básicos** y tienen carga +. La Lys acaba en un grupo **amina** y la Arg en un **guanidinio**.
 - **His** (pKa del imidazol ≈ **6,5**): su pKa está **muy cerca de 7**, así que a pH fisiológico coexisten la forma **protonada (histidinio, +)** y la **neutra**, y basta un pequeño cambio de pH para pasar de una a otra. Por eso la His aparece tanto en los **centros activos**: puede actuar como **dador o aceptor de protones** en la catálisis.
 
 La **Asn** y la **Gln** son el Asp y el Glu con el –OH del carboxilo cambiado por un **–NH₂**, es decir, son sus **amidas**. Una amida no se ioniza, así que son **polares sin carga**. Como solo se diferencian en un átomo, en 3D se confunden mucho con el Asp y el Glu.
@@ -144,7 +144,7 @@ Con esto claro, la tabla de los 20 es solo un repaso:
 
 ## 2.6 Cómo reconocerlos en un modelo 3D
 
-**Colores** (los de las diapositivas): **gris = C**, **rojo = O**, **azul = N**, **amarillo = S**. En las estructuras de rayos X los H casi nunca se ven.
+**Colores** (los habituales): **gris = C**, **rojo = O**, **azul = N**, **amarillo = S**. En las estructuras de rayos X los H casi nunca se ven.
 
 [[IMG img/emm01/d06.jpg 49%]] [[IMG img/emm01/d09.jpg 49%]]
 
@@ -161,7 +161,7 @@ El orden tiene sentido: los anillos y el azufre se ven enseguida y descartan 7 a
 3. ¿Qué hay al final? Un O y un N en el mismo carbono: es un **grupo amida**, así que es **Asn o Gln**.
 4. ¿Corta o larga? Hay dos –CH₂– antes de la amida: es la larga, la **Gln**.
 
-⚠️ **Trampa real:** en una estructura de rayos X el **N y el O apenas se distinguen**, porque los rayos X se dispersan por los electrones (Tema 6) y el N y el O tienen casi los mismos (7 y 8). Por eso **Asn/Asp** y **Gln/Glu** muchas veces solo se distinguen por el entorno: con qué forman puentes de H o si están cerca de un metal. Si dudas en el examen, **dilo y razónalo**: eso también puntúa.
+**Trampa real:** en una estructura de rayos X el **N y el O apenas se distinguen**, porque los rayos X se dispersan por los electrones (Tema 6) y el N y el O tienen casi los mismos (7 y 8). Por eso **Asn/Asp** y **Gln/Glu** muchas veces solo se distinguen por el entorno: con qué forman puentes de H o si están cerca de un metal. Si dudas en el examen, **dilo y razónalo**: eso también puntúa.
 
 ## 2.7 Los aminoácidos que vuelven a salir en otros temas
 
@@ -185,7 +185,7 @@ El N tiene un par de electrones libre que no se queda en el N, sino que **se com
 
 [[IMG img/emm01/f_cistrans.jpg 100%]]
 
-**¿Cis o trans?** Como el enlace no gira, solo hay dos posibilidades. En la configuración **trans** los dos Cα quedan a lados opuestos del enlace, y en la **cis** quedan del mismo lado, tan cerca que sus cadenas laterales **chocan (impedimento estérico)**. Por eso casi todos los enlaces son **trans**. **La excepción es la Pro:** su N ya lleva unido un carbono del anillo, así que también hay choque en la forma trans. Las dos formas quedan casi igual de desfavorecidas y la **cis** aparece mucho más que en el resto (aun así es rara, p ≈ 1/4000, y solo cuando el segundo residuo es Pro). El ejemplo del profesor es la **plastocianina** de *Synechocystis*, con **Pro36 y Pro86 en cis**.
+**¿Cis o trans?** Como el enlace no gira, solo hay dos posibilidades. En la configuración **trans** los dos Cα quedan a lados opuestos del enlace, y en la **cis** quedan del mismo lado, tan cerca que sus cadenas laterales **chocan (impedimento estérico)**. Por eso casi todos los enlaces son **trans**. **La excepción es la Pro:** su N ya lleva unido un carbono del anillo, así que también hay choque en la forma trans. Las dos formas quedan casi igual de desfavorecidas y la **cis** aparece mucho más que en el resto (aun así es rara, p ≈ 1/4000, y solo cuando el segundo residuo es Pro). Un ejemplo es la **plastocianina** de *Synechocystis*, con **Pro36 y Pro86 en cis**.
 
 [[IMG img/emm01/d22.jpg 55%]]
 
@@ -223,11 +223,11 @@ No todas las parejas (φ, ψ) son posibles: con muchas combinaciones los átomos
 **Las dos excepciones:**
 
 - **Gly:** como no tiene cadena lateral, tiene muchos menos choques posibles y ocupa **regiones prohibidas para el resto**, también con φ positivo.
-- **Pro:** el anillo une la cadena lateral al N, así que el enlace N–Cα no puede girar y **φ queda fijo en ≈ −65°** ⚠️ (el número no viene en las diapositivas; se ve en el diagrama de la Pro).
+- **Pro:** el anillo une la cadena lateral al N, así que el enlace N–Cα no puede girar y **φ queda fijo en ≈ −65°**.
 
 ## 3.4 El diagrama de Ramachandran y la clase de proteína
 
-Estos dos diagramas los he calculado con las coordenadas reales del PDB (puntos verdes = Gly):
+Estos dos diagramas están calculados con las coordenadas reales del PDB (puntos verdes = Gly):
 
 [[IMG img/emm01/f_rama_mb.jpg 48%]] [[IMG img/emm01/f_rama_gfp.jpg 48%]]
 
@@ -319,7 +319,7 @@ Los **lazos** son regiones sin un patrón regular y suelen estar en la **superfi
 
 [[IMG img/emm01/r_loop.jpg 88% fija]]
 
-<p class="cap">Citocromo c (PDB 1HRC): las hélices en rojo y dos lazos largos (morado, residuos 40–57, y magenta, 70–85) que rodean el hemo (barras grises). Son tramos sin hélice ni lámina, en la superficie de la proteína. Los lazos de este tipo, cuyos extremos quedan muy juntos, se llaman <b>lazos Ω</b> (⚠️ el nombre no viene en las diapositivas).</p>
+<p class="cap">Citocromo c (PDB 1HRC): las hélices en rojo y dos lazos largos (morado, residuos 40–57, y magenta, 70–85) que rodean el hemo (barras grises). Son tramos sin hélice ni lámina, en la superficie de la proteína. Los lazos de este tipo, cuyos extremos quedan muy juntos, se llaman <b>lazos Ω</b> (</p>
 
 # 5.Motivos (estructura supersecundaria) y diagramas topológicos <span class="ex">· ha caído en examen</span>
 
@@ -339,13 +339,13 @@ Un **motivo** o **estructura supersecundaria** es una combinación sencilla de 2
 
 ### Hélice-giro-hélice (HTH)
 
-Dos hélices unidas por un giro corto. Aparece en proteínas que **unen Ca²⁺**: en el lazo hay Asp y Glu, cuyos carboxilatos (−) coordinan el Ca²⁺, y una Gly que da la flexibilidad necesaria para el giro. ⚠️ Esta versión se llama «mano EF», nombre que no viene en las diapositivas. También aparece en las proteínas que **unen DNA** (Tema 14), donde la segunda hélice, la **hélice de reconocimiento**, tiene el tamaño justo para **encajar en el surco mayor**.
+Dos hélices unidas por un giro corto. Aparece en proteínas que **unen Ca²⁺**: en el lazo hay Asp y Glu, cuyos carboxilatos (−) coordinan el Ca²⁺, y una Gly que da la flexibilidad necesaria para el giro. Esta versión se llama «mano EF». También aparece en las proteínas que **unen DNA** (Tema 14), donde la segunda hélice, la **hélice de reconocimiento**, tiene el tamaño justo para **encajar en el surco mayor**.
 
 [[IMG img/emm01/r_ef.jpg 95%]]
 
 [[IMG img/emm01/r_hth.jpg 80%]]
 
-<p class="cap">Izquierda: calmodulina (PDB 1CLL), con 4 manos EF (2 en cada lóbulo); cada Ca²⁺ (esfera verde) está sujeto por el lazo que une dos hélices. La hélice larga del centro no es otro motivo: es la última hélice de la mano EF 2 que sigue sin cortarse y hace de primera hélice de la mano EF 3, uniendo los dos lóbulos (⚠️ en disolución su parte central es flexible). Derecha: represor del fago λ unido a DNA (PDB 1LMB): la hélice de reconocimiento (rojo) se mete en el surco mayor del DNA (azul) y la otra hélice del motivo (amarillo) la sostiene.</p>
+<p class="cap">Izquierda: calmodulina (PDB 1CLL), con 4 manos EF (2 en cada lóbulo); cada Ca²⁺ (esfera verde) está sujeto por el lazo que une dos hélices. La hélice larga del centro no es otro motivo: es la última hélice de la mano EF 2 que sigue sin cortarse y hace de primera hélice de la mano EF 3, uniendo los dos lóbulos (en disolución su parte central es flexible). Derecha: represor del fago λ unido a DNA (PDB 1LMB): la hélice de reconocimiento (rojo) se mete en el surco mayor del DNA (azul) y la otra hélice del motivo (amarillo) la sostiene.</p>
 
 [[IMG img/emm01/d52.jpg 55%]]
 
@@ -361,7 +361,7 @@ Dos hélices unidas por un giro corto. Aparece en proteínas que **unen Ca²⁺*
 
 ### β-α-β <span class="ex">· ha caído en examen</span>
 
-**Dos hebras paralelas de la misma lámina, conectadas por una hélice α** que pasa por encima. Dos hebras paralelas no se pueden unir con un giro corto, porque la primera acaba en un extremo de la lámina y la segunda empieza en el otro. Hace falta un conector que vuelva atrás, y la hélice lo hace. Además, la hélice no está colocada al azar: **empaqueta su cara apolar contra la cara apolar de la lámina** (efecto hidrofóbico). ⚠️ El cruce es casi siempre **dextrógiro** (no viene escrito en la diapositiva).
+**Dos hebras paralelas de la misma lámina, conectadas por una hélice α** que pasa por encima. Dos hebras paralelas no se pueden unir con un giro corto, porque la primera acaba en un extremo de la lámina y la segunda empieza en el otro. Hace falta un conector que vuelva atrás, y la hélice lo hace. Además, la hélice no está colocada al azar: **empaqueta su cara apolar contra la cara apolar de la lámina** (efecto hidrofóbico). El cruce es casi siempre **dextrógiro**.
 
 [[IMG img/emm01/m_bab.jpg 60%]]
 
@@ -458,7 +458,7 @@ Solo tienen hélices. Lo que decide la forma es **cómo se empaquetan las caras 
 
 ## 7.1 Haces de hélices
 
-Varias hélices **antiparalelas**, con los ejes **casi paralelos**, empaquetadas como los cilindros de un manojo y con sus caras hidrofóbicas hacia el centro. El ejemplo del profesor es el **citocromo b562**, un **haz de 4 hélices** que une un grupo hemo.
+Varias hélices **antiparalelas**, con los ejes **casi paralelos**, empaquetadas como los cilindros de un manojo y con sus caras hidrofóbicas hacia el centro. Un ejemplo es el **citocromo b562**, un **haz de 4 hélices** que une un grupo hemo.
 
 [[IMG img/emm01/t_b562.jpg 50%]]
 
@@ -487,21 +487,21 @@ Ejemplos: la **cremallera de leucinas** (GCN4) y la **α-queratina**.
 
 ### Patrones GXXXG y AXXXA: cómo se juntan dos hélices muy de cerca
 
-**La idea:** **GXXXG** quiere decir **Gly, tres residuos cualesquiera y otra Gly** (en AXXXA son Ala). En una hélice α hay 3,6 residuos por vuelta, así que los residuos **i** e **i+4** caen **uno encima del otro, en la misma cara** de la hélice. Con dos Gly así, esa cara queda **plana**, sin cadenas laterales que estorben, como una pared lisa. Dos hélices con esa cara lisa se pueden **pegar muchísimo**: es la **interfaz de dimerización** de proteínas como la **glicoforina A**, una proteína de membrana que dimeriza a través de su hélice transmembrana. Como los esqueletos quedan tan juntos, incluso se forman **puentes de H entre las dos hélices**, del tipo **Cα–H···O=C** (las líneas de puntos de la diapositiva).
+**La idea:** **GXXXG** quiere decir **Gly, tres residuos cualesquiera y otra Gly** (en AXXXA son Ala). En una hélice α hay 3,6 residuos por vuelta, así que los residuos **i** e **i+4** caen **uno encima del otro, en la misma cara** de la hélice. Con dos Gly así, esa cara queda **plana**, sin cadenas laterales que estorben, como una pared lisa. Dos hélices con esa cara lisa se pueden **pegar muchísimo**: es la **interfaz de dimerización** de proteínas como la **glicoforina A**, una proteína de membrana que dimeriza a través de su hélice transmembrana. Como los esqueletos quedan tan juntos, incluso se forman **puentes de H entre las dos hélices**, del tipo **Cα–H···O=C**.
 
 [[IMG img/emm01/d57.jpg 62%]]
 <p class="cap">Dímero de glicoforina A (PDB 1ALO) y de la resolvasa (1HJR). Las esferas son las Gly del motivo GXXXG; los puntos negros, puentes de H entre las dos hélices.</p>
 
-La diapositiva cita el paper de **Kleiger et al. (2002) *Biochemistry* 41, 5990**, que es de donde salen estas gráficas (no vienen en la diapositiva):
+Estas gráficas salen de **Kleiger et al. (2002) *Biochemistry* 41, 5990**:
 
 [[IMG img/emm01/pf_gxxxg.jpg 100%]]
-<p class="cap">Redibujado de Kleiger et al. 2002. (A) Enriquecimiento de parejas Gly–Gly y Ala–Ala según cuántos residuos hay entre ellas; (B) distancia entre los ejes de dos hélices empaquetadas; (C) AXXXA por genoma (⚠️ esquema: las barras no son los valores reales).</p>
+<p class="cap">Redibujado de Kleiger et al. 2002. (A) Enriquecimiento de parejas Gly–Gly y Ala–Ala según cuántos residuos hay entre ellas; (B) distancia entre los ejes de dos hélices empaquetadas; (C) AXXXA por genoma (</p>
 
 **Cómo se lee cada panel:**
 
 1. **Panel A.** El eje X dice **cuántos residuos hay entre las dos Z** (Z = Gly o Ala): ZZ, ZX₁Z, ZX₂Z… El eje Y es el **enriquecimiento**: cuánto más (o menos) aparece esa pareja en las hélices de lo que tocaría por azar (0 % = lo esperado). Las dos curvas tienen un **pico enorme en ZX₃Z** (Gly ≈ +41 %, Ala ≈ +30 %) y los demás están cerca de 0 o por debajo. **Qué demuestra:** solo con 3 residuos en medio (i, i+4) las dos Z caen **en la misma cara** de la hélice, y por eso la naturaleza las selecciona: sirven para algo, para hacer esa cara plana.
 2. **Panel B.** El eje X es la **distancia entre los ejes** de dos hélices que se tocan; el eje Y, cuántas parejas de hélices hay con esa distancia. Las parejas normales (gris) están hacia **9–10 Å**. Las que se tocan **por un GXXXG** (línea negra) están **más juntas**, hacia **7–8 Å**: la Gly **no tiene cadena lateral** y los esqueletos se pueden acercar. Con **AXXXA** (naranja) apenas se acercan más que las normales: el –CH₃ de la Ala ya ocupa sitio.
-3. **Panel C.** Cada barra es un **genoma**. En los organismos **termófilos** (rojo, viven a altas temperaturas) el AXXXA está algo **más enriquecido** que en los mesófilos (azul). Los autores lo relacionan con que el AXXXA da un empaquetamiento con **más contactos de van der Waals**, que podría ayudar a la estabilidad. ⚠️ El paper **no** dice que el GXXXG «se evite» en los termófilos.
+3. **Panel C.** Cada barra es un **genoma**. En los organismos **termófilos** (rojo, viven a altas temperaturas) el AXXXA está algo **más enriquecido** que en los mesófilos (azul). Los autores lo relacionan con que el AXXXA da un empaquetamiento con **más contactos de van der Waals**, que podría ayudar a la estabilidad. El paper **no** dice que el GXXXG «se evite» en los termófilos.
 
 **Lo que tienes que saber decir:** GXXXG (y AXXXA) son **motivos de interacción entre hélices**: dos Gly (o Ala) en **i, i+4** hacen una cara **plana** que permite empaquetar dos hélices **muy juntas**, con puentes de H Cα–H···O entre ellas. Es típico de las **interfaces de dimerización de hélices transmembrana** (glicoforina A).
 
@@ -549,7 +549,7 @@ Su nombre viene de la **triosa fosfato isomerasa (TIM)**. Se construye repitiend
 
 ## 8.2 Lámina α/β abierta (plegamiento de Rossmann)
 
-Es la misma idea, pero **la lámina no se cierra**: queda una **lámina central, mayoritariamente paralela, con hélices empaquetadas a los dos lados**. Es una familia muy variable: cambia el número de hebras, su orden en la lámina no tiene por qué coincidir con el de la secuencia y puede haber alguna antiparalela. El **centro activo** está en una **hendidura** que se forma donde se invierte el orden de las hebras. El ejemplo del profesor es la **lactato deshidrogenasa**, cuyo dominio de unión al NAD⁺ es un **plegamiento de Rossmann**. Otro ejemplo es la **flavodoxina**.
+Es la misma idea, pero **la lámina no se cierra**: queda una **lámina central, mayoritariamente paralela, con hélices empaquetadas a los dos lados**. Es una familia muy variable: cambia el número de hebras, su orden en la lámina no tiene por qué coincidir con el de la secuencia y puede haber alguna antiparalela. El **centro activo** está en una **hendidura** que se forma donde se invierte el orden de las hebras. Un ejemplo es la **lactato deshidrogenasa**, cuyo dominio de unión al NAD⁺ es un **plegamiento de Rossmann**. Otro ejemplo es la **flavodoxina**.
 
 [[IMG img/emm01/t_ldh.jpg 60%]]
 
@@ -603,7 +603,7 @@ Ejemplo: la **GFP** (proteína verde fluorescente), un barril de **11 hebras** c
 
 ## 9.2 Propulsores β
 
-Varias **láminas de 4 hebras antiparalelas** (las **palas**) dispuestas **radialmente alrededor de un eje central**, como las aspas de una hélice de barco. Cada pala empaqueta su cara hidrofóbica contra la siguiente. Suelen tener **de 4 a 8 palas**. El ejemplo del profesor es la **neuraminidasa (sialidasa)**, con 6.
+Varias **láminas de 4 hebras antiparalelas** (las **palas**) dispuestas **radialmente alrededor de un eje central**, como las aspas de una hélice de barco. Cada pala empaqueta su cara hidrofóbica contra la siguiente. Suelen tener **de 4 a 8 palas**. Un ejemplo es la **neuraminidasa (sialidasa)**, con 6.
 
 [[IMG img/emm01/t_neu.jpg 55%]]
 
@@ -631,7 +631,7 @@ Son **dos láminas antiparalelas enfrentadas por sus caras hidrofóbicas**, con 
 
 ## 9.4 *Jelly roll*
 
-También es un **sándwich β** de dos láminas, pero sus 8 hebras siguen la conectividad del brazo de gitano (apartado 5.2). Ejemplos: el **TNF-α**, las proteínas de la **cápside de muchos virus**, la concanavalina A y la proteína YPM de la diapositiva.
+También es un **sándwich β** de dos láminas, pero sus 8 hebras siguen la conectividad del brazo de gitano (apartado 5.2). Ejemplos: el **TNF-α**, las proteínas de la **cápside de muchos virus**, la concanavalina A y la proteína YPM.
 
 [[IMG img/emm01/t_tnf.jpg 45%]]
 
@@ -670,7 +670,7 @@ Las hélices y las hebras están en **regiones separadas de la secuencia**, sin 
 
 [[IMG img/emm01/d78.jpg 49%]]
 
-<p class="cap">Izquierda: lisozima de huevo (PDB 1LYZ): una región de hélices (roja) y otra de lámina antiparalela (azul). Derecha: la diapositiva, IL-8.</p>
+<p class="cap">Izquierda: lisozima de huevo (PDB 1LYZ): una región de hélices (roja) y otra de lámina antiparalela (azul). Derecha: IL-8.</p>
 
 ## 10.2 Proteínas pequeñas
 
@@ -680,9 +680,9 @@ Tienen **menos de 60 aminoácidos**, **poca estructura secundaria**, y se estabi
 
 [[IMG img/emm01/d79.jpg 49%]]
 
-<p class="cap">Izquierda: crambina (PDB 1CRN, 46 aa) con sus 6 Cys (3 puentes disulfuro) en naranja. Derecha: la diapositiva, α-bungarotoxina.</p>
+<p class="cap">Izquierda: crambina (PDB 1CRN, 46 aa) con sus 6 Cys (3 puentes disulfuro) en naranja. Derecha: α-bungarotoxina.</p>
 
-⚠️ La α-bungarotoxina de la diapositiva tiene **74 aminoácidos**, algo más de 60, pero sirve de ejemplo porque tiene **5 puentes disulfuro** y muy poca estructura.
+La α-bungarotoxina tiene **74 aminoácidos**, algo más de 60, pero sirve de ejemplo porque tiene **5 puentes disulfuro** y muy poca estructura.
 
 **Cómo reconocerlas:** son **muy pequeñas**, con mucho lazo gris y pocas hebras o hélices cortas. Si se ven **Cys unidas en barras**, son los disulfuros.
 
@@ -698,7 +698,7 @@ Son **alargadas**, tienen **función estructural** y una **secuencia muy repetit
 
 [[IMG img/emm01/f3_fibroina.jpg 92%]]
 
-<p class="cap">Dibujo propio de la fibroína de la seda. Cada lámina tiene una cara con solo Gly (gris, un H) y otra con Ala/Ser (amarillo). Las láminas se apilan cara de Gly con cara de Gly (muy juntas) y cara de Ala con cara de Ala (más separadas). ⚠️ Las distancias (≈ 3,5 y 5,7 Å) son las de la bibliografía, no vienen en las diapositivas.</p>
+<p class="cap">Dibujo propio de la fibroína de la seda. Cada lámina tiene una cara con solo Gly (gris, un H) y otra con Ala/Ser (amarillo). Las láminas se apilan cara de Gly con cara de Gly (muy juntas) y cara de Ala con cara de Ala (más separadas).</p>
 
 Las tres cadenas del colágeno se mantienen unidas por puentes de H **(Gly)N–H···O=C(X)**.
 
@@ -792,7 +792,7 @@ Las hélices transmembrana suelen empaquetarse mediante **motivos GxxxG**. Dos G
 ## Paso 3: describir la estructura (la pregunta fija del examen) <span class="ex">· ha caído en examen</span>
 
 <div class="idea" markdown="1">
-**El profesor ha dicho que pondrá en todos los exámenes una pregunta como la 1.1 de Enero 2026:** te enseña la estructura de una proteína del PDB y te pide que la **describas**: «si es o no un oligómero, número de dominios por monómero, en qué clase de la clasificación estructural caerían sus dominios, etc.; y comente la figura en relación con los experimentos». Vale **0,5 puntos**, pero sale **siempre**, así que hay que llevarla automatizada. En el apartado 13 (Tipo C) tienes **15 ejercicios** de este tipo con proteínas reales de papers.
+**En todos los exámenes hay una pregunta como la 1.1 de Enero 2026:** te enseña la estructura de una proteína del PDB y te pide que la **describas**: «si es o no un oligómero, número de dominios por monómero, en qué clase de la clasificación estructural caerían sus dominios, etc.; y comente la figura en relación con los experimentos». Vale **0,5 puntos**, pero sale **siempre**, así que hay que llevarla automatizada. En el apartado 13 (Tipo C) tienes **15 ejercicios** de este tipo con proteínas reales de papers.
 </div>
 
 Contesta **siempre en este orden**. Son seis pasos y cada uno es una frase o dos.
@@ -802,7 +802,7 @@ Contesta **siempre en este orden**. Son seis pasos y cada uno es una frase o dos
 - **Monómero:** una sola cadena.
 - **Oligómero:** varias cadenas unidas **sin enlaces covalentes**. Se nombra por el número de cadenas: **dímero** (2), **trímero** (3), **tetrámero** (4)…
 - **Homo-** si las cadenas son **iguales** (homodímero de la triosafosfato isomerasa), **hetero-** si son **distintas** (la hemoglobina es un heterotetrámero **α₂β₂**: dos cadenas α y dos β).
-- ⚠️ **La trampa del cristal:** el fichero del PDB guarda la **unidad asimétrica** del cristal, que puede tener **varias copias** de la proteína sin que sea un oligómero de verdad (el citocromo c de 3ZCF tiene 4 copias y es un monómero; la lignina peroxidasa de 1LGA tiene 2 y es un monómero). Lo que vale es la **unidad biológica**, la que existe en disolución. Si te dicen que es un oligómero, o ves que las cadenas tienen una **interfaz grande** y simétrica, lo es; si dudas, dilo y propón cómo comprobarlo: **SEC-MALS** o **ultracentrifugación** (Tema 2).
+- **La trampa del cristal:** el fichero del PDB guarda la **unidad asimétrica** del cristal, que puede tener **varias copias** de la proteína sin que sea un oligómero de verdad (el citocromo c de 3ZCF tiene 4 copias y es un monómero; la lignina peroxidasa de 1LGA tiene 2 y es un monómero). Lo que vale es la **unidad biológica**, la que existe en disolución. Si te dicen que es un oligómero, o ves que las cadenas tienen una **interfaz grande** y simétrica, lo es; si dudas, dilo y propón cómo comprobarlo: **SEC-MALS** o **ultracentrifugación** (Tema 2).
 
 [[IMG img/emm01/d_tim.jpg 32%]] [[IMG img/emm01/d_omp.jpg 30%]] [[IMG img/emm01/d_hla.jpg 32%]]
 <p class="cap">Tres oligómeros reales, cada cadena de un color. Izquierda: homodímero (triosafosfato isomerasa, 7TIM). Centro: homotrímero visto desde arriba (porina OmpK36, 6RCP). Derecha: heterotrímero (HLA-B27: cadena pesada en rojo, β2-microglobulina en turquesa y péptido en amarillo, 1HSA).</p>
@@ -868,7 +868,7 @@ Aquí solo están las preguntas y apartados de examen que **se pueden contestar 
 > - **Hierro:** el hierro se une en la **hendidura entre los dos subdominios** de cada lóbulo. En la forma **apo** (sin hierro) la hendidura está **abierta**.
 > - **Relación con los experimentos:** la figura señala los **8 Trp** (W8, W128 y W264 en el lóbulo N; W344, W358, W441, W460 y W550 en el C) porque son los **fluoróforos intrínsecos** que se siguen en la **fluorescencia** del apartado 1.2. Están repartidos por los cuatro subdominios y algunos cerca de las hendiduras, así que su fluorescencia cambia si los surfactantes alteran el plegamiento o se unen cerca. Como tiene muchas hélices y láminas, el **CD en el UV lejano** sirve para seguir los cambios de estructura secundaria.
 
-⚠️ Los límites exactos de los subdominios del dibujo son aproximados. En el examen basta con decir que hay 2 lóbulos × 2 subdominios.
+Los límites exactos de los subdominios del dibujo son aproximados. En el examen basta con decir que hay 2 lóbulos × 2 subdominios.
 
 Los apartados **1.2 y 1.3** (CD y fluorescencia de Trp) no se pueden hacer con este tema: van resueltos en el **Tema 3**.
 
@@ -904,10 +904,10 @@ Los apartados **1.2 y 1.3** (CD y fluorescencia de Trp) no se pueden hacer con e
 > - Las conecta una **hélice α** que va por **encima de la lámina**, en sentido contrario a las hebras.
 > - **Restricción:** dos hebras paralelas no se pueden unir con un giro corto, porque una acaba arriba y la otra empieza abajo. Hace falta un **conector largo** que vuelva, y ese conector es la hélice.
 > - **Interacciones:** **puentes de H** entre las dos hebras y **efecto hidrofóbico** entre la cara apolar de la hélice y la lámina.
-> - El cruce es casi siempre **dextrógiro** ⚠️ (no viene en las diapositivas).
+> - El cruce es casi siempre **dextrógiro**.
 > - Es la unidad básica de las proteínas **α/β** (barril TIM, Rossmann).
 
-#### Tipo C · Reconocer aminoácidos en 3D (los tests de las diapositivas)
+#### Tipo C · Reconocer aminoácidos en 3D
 
 ##### EX-4 · Test de clase: identifique la secuencia de aminoácidos
 
@@ -921,7 +921,7 @@ Los apartados **1.2 y 1.3** (CD y fluorescencia de Trp) no se pueden hacer con e
 
 Las dos vistas son la misma molécula girada 45°: úsalas para ver lo que queda tapado en una.
 
-> **Solución** (la que tiene la diapositiva, oculta en las casillas): **H – G – S – T – G – I – L – V**
+> **Solución**: **H – G – S – T – G – I – L – V**
 >
 > Razonado con las cuatro preguntas:
 >
@@ -940,7 +940,7 @@ Las dos vistas son la misma molécula girada 45°: úsalas para ver lo que queda
 
 Es el centro activo de una proteína **α** (todo hélices). Hay **dos iones metálicos** (esferas verdes) y un **ácido graso** (en verde) unido.
 
-> **Lo que se puede asegurar** ⚠️ (la diapositiva no trae la solución):
+> **Lo que se puede asegurar**:
 >
 > - Los dos **anillos de 5 con dos N** (abajo en el centro y abajo a la izquierda) son **His**, y la de arriba a la izquierda también parece una His. Están **coordinando los metales** con sus N.
 > - Las cadenas que acaban en **dos O rojos** y que **apuntan a los metales** son **Asp o Glu** (carboxilatos que se unen al metal). El que hace de puente entre los dos metales es largo, así que probablemente es un **Glu**.
@@ -1019,7 +1019,7 @@ Son proteínas reales del PDB con los colores de siempre (rojo hélice, azul heb
 
 #### Tipo C · Describe la estructura (la pregunta fija del examen, 0,5 puntos)
 
-Es la pregunta que el profesor pone **en todos los exámenes** (Enero 2026, 1.1). Contesta siempre con los **6 pasos** del apartado 11 (paso 3): oligómero → dominios → clase → cofactores → residuos señalados → relación con los experimentos. Las proteínas son **reales** y el contexto sale del paper que se cita. Las figuras van como en el examen: cada cadena de un color, o rojo = hélice, turquesa = hebra y gris = lazo. Las soluciones, con la figura señalada, están en el apartado 14.
+Es la pregunta que sale **en todos los exámenes** (Enero 2026, 1.1). Contesta siempre con los **6 pasos** del apartado 11 (paso 3): oligómero → dominios → clase → cofactores → residuos señalados → relación con los experimentos. Las proteínas son **reales** y el contexto sale del paper que se cita. Las figuras van como en el examen: cada cadena de un color, o rojo = hélice, turquesa = hebra y gris = lazo. Las soluciones, con la figura señalada, están en el apartado 14.
 
 ##### C1 · Dominio PH de CERT (PDB 2RSG)
 
@@ -1048,7 +1048,7 @@ Describe la estructura (cada cadena en un color, hemos en barras): oligómero, p
 ##### C4 · Plastocianina de álamo (PDB 1PLC)
 
 <div class="enun" markdown="1">
-La **plastocianina** transporta electrones en la fotosíntesis, del citocromo *f* al fotosistema I; el grupo del profesor estudia esta transferencia en Sevilla. Su estructura se resolvió a 1,33 Å (Guss, Bartunik y Freeman 1992, *Acta Cryst. B* 48, 790), y se muestra a la derecha. **Describa la estructura** de la proteína y coméntela en relación con el hecho de que la proteína oxidada es de un **color azul intenso**.
+La **plastocianina** transporta electrones en la fotosíntesis, del citocromo *f* al fotosistema I. Su estructura se resolvió a 1,33 Å (Guss, Bartunik y Freeman 1992, *Acta Cryst. B* 48, 790), y se muestra a la derecha. **Describa la estructura** de la proteína y coméntela en relación con el hecho de que la proteína oxidada es de un **color azul intenso**.
 </div>
 
 [[IMG img/emm01/d_pc.jpg 60%]]
@@ -1104,7 +1104,7 @@ Davenport y colaboradores (1991, *Biochemistry* 30, 5821) resolvieron la **trios
 ##### C11 · Lactato deshidrogenasa de *Toxoplasma gondii* (PDB 1PZG)
 
 <div class="enun" markdown="1">
-Kavanagh, Elling y Wilson (2004, *Biochemistry* 43, 879) resolvieron la **lactato deshidrogenasa 1** (LDH1) del parásito *Toxoplasma gondii* con un análogo del NAD, el APAD (en barras). Es la misma estructura que usa el profesor en la diapositiva. Cada cadena va de un color. **Describa la estructura**: oligomerización, número de dominios de cada cadena y su clase, y dónde se une el cofactor.
+Kavanagh, Elling y Wilson (2004, *Biochemistry* 43, 879) resolvieron la **lactato deshidrogenasa 1** (LDH1) del parásito *Toxoplasma gondii* con un análogo del NAD, el APAD (en barras). Cada cadena va de un color. **Describa la estructura**: oligomerización, número de dominios de cada cadena y su clase, y dónde se une el cofactor.
 </div>
 
 [[IMG img/emm01/d_ldh.jpg 60%]]
@@ -1112,7 +1112,7 @@ Kavanagh, Elling y Wilson (2004, *Biochemistry* 43, 879) resolvieron la **lactat
 ##### C12 · HLA-B27 (PDB 1HSA)
 
 <div class="enun" markdown="1">
-Madden y colaboradores (1992, *Cell* 70, 1035) resolvieron la molécula de histocompatibilidad **HLA-B27** con un péptido unido. El profesor usa complejos HLA–péptido en el Tema 8 (dinámica molecular). En la figura, cada cadena va de un color. **Describa la estructura**: cuántas cadenas hay y de qué tipo, dominios de cada una, su clase, y dónde se une el péptido.
+Madden y colaboradores (1992, *Cell* 70, 1035) resolvieron la molécula de histocompatibilidad **HLA-B27** con un péptido unido. Los complejos HLA–péptido salen también en el Tema 8 (dinámica molecular). En la figura, cada cadena va de un color. **Describa la estructura**: cuántas cadenas hay y de qué tipo, dominios de cada una, su clase, y dónde se une el péptido.
 </div>
 
 [[IMG img/emm01/d_hla.jpg 60%]]
@@ -1156,7 +1156,7 @@ Estos son los diagramas de Ramachandran de tres proteínas reales (puntos verdes
 ##### E1
 
 <div class="enun" markdown="1">
-¿Por qué el enlace peptídico es plano? ¿Qué configuración tiene casi siempre y cuándo aparece la otra? Pon el ejemplo de la diapositiva.
+¿Por qué el enlace peptídico es plano? ¿Qué configuración tiene casi siempre y cuándo aparece la otra? Pon un ejemplo.
 </div>
 
 ##### E2
@@ -1231,7 +1231,7 @@ Una proteína de membrana tiene un único tramo de 21 residuos seguidos muy hidr
 | **B11** | Membrana β | **Porina** (OmpF, 2OMF): barril de 16 hebras | Barril β enorme, de muchas hebras. |
 | **B12** | α | **Haz de 4 hélices** (citocromo b562, 256B) | Cuatro hélices paralelas en un manojo. |
 | **B13** | β | **Barril β de 11 hebras** (GFP, 1EMA) | Lata de hebras con una hélice **dentro** del barril. |
-| **B14** | β | **Sándwich β tipo greca: plastocianina** (cupredoxina, 1PLC), con su Cu | Dos láminas enfrentadas con un ion Cu en un extremo. Es el ejemplo del profesor. |
+| **B14** | β | **Sándwich β tipo greca: plastocianina** (cupredoxina, 1PLC), con su Cu | Dos láminas enfrentadas con un ion Cu en un extremo. |
 | **B15** | Membrana α | **Haz de 7 hélices transmembrana** (bacteriorrodopsina, 1C3W) | Siete hélices largas, paralelas, de unos 20 residuos. |
 | **B16** | α+β | **Interleucina 8** (3IL8) | Lámina de 3 hebras antiparalelas con una hélice C-terminal encima. |
 
@@ -1294,7 +1294,7 @@ Una proteína de membrana tiene un único tramo de 21 residuos seguidos muy hidr
 
 [[IMG img/emm01/e_cyc_sol.jpg 90% fija]]
 
-> 1. **Oligómero:** **monómero** (104 residuos). ⚠️ Las 4 cadenas de 3ZCF son **copias del cristal**, no un tetrámero.
+> 1. **Oligómero:** **monómero** (104 residuos). Las 4 cadenas de 3ZCF son **copias del cristal**, no un tetrámero.
 > 2. **Dominios:** **uno**, globular.
 > 3. **Clase α:** **5 hélices** (N-terminal, 50s, 60s, 70s y C-terminal; las N- y C-terminal empaquetadas entre sí) y muchos **lazos Ω** que envuelven el hemo. Las dos hebras β son muy cortas y no cambian la clase.
 > 4. **Cofactor:** un **hemo c** unido **covalentemente** por dos enlaces **tioéter** con la **Cys14** y la **Cys17** (motivo CXXCH). El Fe tiene dos **ligandos axiales**: **His18** y **Met80**. El hemo queda en una **hendidura**, con un borde expuesto por donde entran y salen los electrones.
@@ -1316,7 +1316,7 @@ Una proteína de membrana tiene un único tramo de 21 residuos seguidos muy hidr
 
 [[IMG img/emm01/d_lip_s.jpg 92% fija]]
 
-> 1. **Oligómero:** **monómero** (unos 340 residuos). ⚠️ Las dos cadenas del fichero son copias del cristal.
+> 1. **Oligómero:** **monómero** (unos 340 residuos). Las dos cadenas del fichero son copias del cristal.
 > 2. **Dominios:** el hemo queda **entre dos dominios**, uno **distal** y otro **proximal** (el plegamiento típico de las peroxidasas de clase II).
 > 3. **Clase α:** unas **8 hélices** principales; solo tiene alguna hebra corta suelta.
 > 4. **Cofactores:**
@@ -1356,7 +1356,7 @@ Una proteína de membrana tiene un único tramo de 21 residuos seguidos muy hidr
 
 [[IMG img/emm01/d_hla_s.jpg 92% fija]]
 
-> 1. **Oligómero:** **heterotrímero**: la **cadena pesada** (276 residuos), la **β2-microglobulina** (99 residuos) y el **péptido** (9 residuos). ⚠️ El fichero tiene dos complejos iguales en la unidad asimétrica.
+> 1. **Oligómero:** **heterotrímero**: la **cadena pesada** (276 residuos), la **β2-microglobulina** (99 residuos) y el **péptido** (9 residuos). El fichero tiene dos complejos iguales en la unidad asimétrica.
 > 2. **Dominios:** la cadena pesada tiene **tres**: **α1**, **α2** y **α3**. La β2-microglobulina es **un dominio**.
 > 3. **Clase:**
 >     - **α1 + α2** forman juntos una **plataforma**: una **lámina β de 8 hebras antiparalelas** (4 de cada dominio) que hace de **suelo**, con **dos hélices α largas** encima, una de cada dominio. Es **α+β**;
@@ -1369,7 +1369,7 @@ Una proteína de membrana tiene un único tramo de 21 residuos seguidos muy hidr
 
 [[IMG img/emm01/d_set_s.jpg 96% fija]]
 
-> 1. **Oligómero:** **homodímero**. ⚠️ Las 4 cadenas de la unidad asimétrica son **dos dímeros**.
+> 1. **Oligómero:** **homodímero**. Las 4 cadenas de la unidad asimétrica son **dos dímeros**.
 > 2. **Dominios:** cada cadena tiene una **hélice N-terminal muy larga** (unos 55 residuos) y un dominio globular, la **«orejera»** (*earmuff*). El dímero tiene forma de **auriculares**: las dos hélices largas son la diadema y las dos orejeras, los cascos.
 > 3. **Clase:** las dos hélices largas se empaquetan **en antiparalelo** formando una **superhélice** (*coiled coil*, apartado 7.2), que es la **interfaz de dimerización**. La orejera es **α+β** (una lámina β con hélices).
 > 4. **Cofactores:** ninguno (la glucosa del fichero es del tampón de cristalización).
@@ -1383,7 +1383,7 @@ Una proteína de membrana tiene un único tramo de 21 residuos seguidos muy hidr
 [[IMG img/emm01/d_omp_side.jpg 48% fija]]
 <p class="cap">Arriba: el trímero visto desde fuera de la bacteria. Abajo: un monómero visto de lado (dentro de la membrana).</p>
 
-> 1. **Oligómero:** **homotrímero** (3 cadenas iguales de unos 350 residuos). ⚠️ Las 18 cadenas del fichero son **6 trímeros**.
+> 1. **Oligómero:** **homotrímero** (3 cadenas iguales de unos 350 residuos). Las 18 cadenas del fichero son **6 trímeros**.
 > 2. **Dominios:** **uno por cadena**.
 > 3. **Clase β:** cada monómero es un **barril β** de **16 hebras antiparalelas** (apartado 10.4): una **proteína de membrana β**, de la **membrana externa** de las bacterias gramnegativas. Por fuera del barril quedan residuos **hidrofóbicos** (tocan los lípidos) y por dentro, **polares** (tocan el agua del poro).
 > 4. **Cofactores:** ninguno.
@@ -1439,19 +1439,19 @@ Una proteína de membrana tiene un único tramo de 21 residuos seguidos muy hidr
 >
 > Una **hebra β sola** dejaría sus C=O y N–H **sin pareja** dentro de la membrana, donde no hay agua con la que formar puentes de H. Eso es muy desfavorable. Por eso las hebras β solo se usan en membrana cuando forman un **barril** cerrado, como las porinas, donde cada hebra se empareja con sus vecinas.
 
-**Recuento del tema:** 6 ejercicios de examen resueltos (Enero 2026 1.1, 2 de 2024, los 2 tests de las diapositivas y el apartado b del colágeno) y 46 ejercicios propuestos (6 de aminoácidos, 16 de estructuras, 15 de describir la estructura, 1 de Ramachandran y 8 preguntas cortas).
+**Recuento del tema:** 6 ejercicios de examen resueltos (Enero 2026 1.1, 2 de 2024, los 2 tests de aminoácidos y el apartado b del colágeno) y 46 ejercicios propuestos (6 de aminoácidos, 16 de estructuras, 15 de describir la estructura, 1 de Ramachandran y 8 preguntas cortas).
 
-# 15.Extra: gráficas de papers que no salen en las diapositivas <span class="nx">· solo leer</span>
+# 15.Extra: otras gráficas de papers <span class="nx">· solo leer</span>
 
 <div class="idea" markdown="1">
-Estas gráficas **no aparecen en las diapositivas del profesor** y no se vieron en clase. Van aquí **por si acaso**, porque el profesor puede sacar cualquier gráfica de un paper. Están **explicadas desde cero**, igual que las del resto del tema. ⚠️ Todo este apartado es materia que **no dio en clase**.
+Estas gráficas son de ampliación: en el examen puede salir cualquier gráfica de un paper. Están **explicadas desde cero**, igual que las del resto del tema.
 
 Las de **dinámica molecular** (oligoglicina y vimentina estirada) irán en el **Tema 8**, que es donde se explica la técnica.
 </div>
 
 ## 15.1 La paradoja de la cisteína
 
-**De dónde sale.** Los paneles A y B son de **Marino y Gladyshev (2010) *J. Mol. Biol.* 404, 902**. Miraron miles de estructuras del PDB para ver **dónde se colocan** los átomos de cada aminoácido y **qué carga parcial** tienen. El panel C es una curva típica de valoración de un tiol (⚠️ los apuntes no dicen de qué paper sale).
+**De dónde sale.** Los paneles A y B son de **Marino y Gladyshev (2010) *J. Mol. Biol.* 404, 902**. Miraron miles de estructuras del PDB para ver **dónde se colocan** los átomos de cada aminoácido y **qué carga parcial** tienen. El panel C es una curva típica de valoración de un tiol.
 
 [[IMG img/emm01/pf_cys.jpg 100% fija]]
 <p class="cap">(A) % de veces que cada átomo de la cadena aparece enterrado; (B) carga parcial de cada átomo; (C) absorbancia a 240 nm frente al pH para tres tioles con distinto pK<sub>a</sub>. Valores aproximados, redibujados.</p>
@@ -1475,10 +1475,10 @@ Las de **dinámica molecular** (oligoglicina y vimentina estirada) irán en el *
 
 ## 15.2 Hidrofobicidad medida en una membrana (Wimley y White)
 
-**De dónde sale.** **Wimley y White (1996) *Nat. Struct. Biol.* 3, 842**. Es el mismo paper de la escala de hidropatía de la diapositiva (apartado 2.4), pero estas tres gráficas no están en la diapositiva. Midieron cuánto le cuesta a un péptido pequeño pasar de una **membrana** (vesículas del lípido POPC) al **agua**: la **energía libre de transferencia, ΔG**.
+**De dónde sale.** **Wimley y White (1996) *Nat. Struct. Biol.* 3, 842**. Es el mismo paper de la escala de hidropatía del apartado 2.4. Midieron cuánto le cuesta a un péptido pequeño pasar de una **membrana** (vesículas del lípido POPC) al **agua**: la **energía libre de transferencia, ΔG**.
 
 [[IMG img/emm01/pf_ww.jpg 100% fija]]
-<p class="cap">(A) Péptidos Ac-Trp-Leu<sub>m</sub>: ΔG frente a la longitud; (B) escala de interfase de cada residuo; (C) escala de interfase frente a la de octanol. Valores de las tablas de Wimley y White (⚠️ en C, los de octanol pueden variar unas centésimas).</p>
+<p class="cap">(A) Péptidos Ac-Trp-Leu<sub>m</sub>: ΔG frente a la longitud; (B) escala de interfase de cada residuo; (C) escala de interfase frente a la de octanol. Valores de las tablas de Wimley y White (</p>
 
 **El signo de ΔG (bicapa → agua).** Si es **positivo**, sacar el péptido de la membrana **cuesta** energía: el péptido **prefiere la membrana**. Si es **negativo**, prefiere el **agua**.
 
@@ -1492,17 +1492,17 @@ Las de **dinámica molecular** (oligoglicina y vimentina estirada) irán en el *
 
 **¿Por qué el Trp es el que más?** Porque esta escala no mide el centro de la membrana, sino su **interfase**: la zona de las **cabezas polares** de los lípidos, que es mitad polar y mitad apolar. El Trp encaja perfecto: su anillo, grande y apolar, se mete entre las colas, y el **N–H del indol** forma puentes de H con los fosfatos y el agua de la superficie.
 
-**Cómo se lee el panel C.** Cada punto es un residuo. En el eje X, su ΔG medido con **octanol** (el disolvente apolar clásico, el de la diapositiva); en el Y, su ΔG en la **interfase** de la membrana. Los puntos siguen una recta, pero con **pendiente ≈ 0,5**: la interfase es **la mitad de hidrofóbica** que el octanol. El punto que más se sale es el **enlace peptídico** (triángulo): en octanol cuesta mucho (−1,15 kcal/mol) y en la interfase casi nada (−0,12), porque en la interfase puede seguir haciendo **puentes de H** con el agua y las cabezas polares.
+**Cómo se lee el panel C.** Cada punto es un residuo. En el eje X, su ΔG medido con **octanol** (el disolvente apolar clásico); en el Y, su ΔG en la **interfase** de la membrana. Los puntos siguen una recta, pero con **pendiente ≈ 0,5**: la interfase es **la mitad de hidrofóbica** que el octanol. El punto que más se sale es el **enlace peptídico** (triángulo): en octanol cuesta mucho (−1,15 kcal/mol) y en la interfase casi nada (−0,12), porque en la interfase puede seguir haciendo **puentes de H** con el agua y las cabezas polares.
 
 **Consecuencia.** Como al enlace peptídico le cuesta poco estar en la interfase, los péptidos se **pegan** a la superficie de la membrana, y allí tienden a formar **hélices α**, que emparejan todos sus C=O y N–H.
 
 > **Si te lo preguntan:** el ΔG de transferencia es **aditivo** (cada Leu suma ≈ 0,56 kcal/mol). En la **interfase** de la membrana los más favorecidos son los **aromáticos**, sobre todo el Trp, y los menos, los **cargados**. La interfase es la mitad de hidrofóbica que el octanol, y el **enlace peptídico** se tolera mucho mejor en ella: por eso los péptidos se unen a la superficie de las membranas formando hélices.
 
-⚠️ Los apuntes dicen que el octanol «no revela los resultados correctos». Es más exacto decir que el octanol es un buen modelo del **centro** de la bicapa, pero **no de la interfase**.
+El octanol es un buen modelo del **centro** de la bicapa, pero **no de la interfase**.
 
 ## 15.3 Metaloproteasas y zinc: el «interruptor de cisteína» y el TIMP
 
-**De qué va.** Las **metaloproteasas de matriz** (MMP) son proteasas que cortan proteínas de la matriz extracelular, como el colágeno. Tienen en su centro activo un **Zn²⁺** sujeto por **tres His**, dentro del motivo **HExxHxxGxxH**. Para cortar, el Zn necesita un **cuarto ligando**: una **molécula de agua**, que, activada por el Zn y el **Glu** del motivo, **ataca el enlace peptídico** del sustrato. Las figuras son de dos estructuras del PDB de la **MMP-3**: **1SLM** (la enzima inactiva, con su propéptido) y **1UEA** (la enzima unida a su inhibidor natural, el **TIMP-1**). Las he dibujado y he medido las distancias en los propios ficheros.
+**De qué va.** Las **metaloproteasas de matriz** (MMP) son proteasas que cortan proteínas de la matriz extracelular, como el colágeno. Tienen en su centro activo un **Zn²⁺** sujeto por **tres His**, dentro del motivo **HExxHxxGxxH**. Para cortar, el Zn necesita un **cuarto ligando**: una **molécula de agua**, que, activada por el Zn y el **Glu** del motivo, **ataca el enlace peptídico** del sustrato. Las figuras son de dos estructuras del PDB de la **MMP-3**: **1SLM** (la enzima inactiva, con su propéptido) y **1UEA** (la enzima unida a su inhibidor natural, el **TIMP-1**).
 
 **La proenzima (1SLM): el «interruptor de cisteína».** La enzima se fabrica con un trozo extra, el **propéptido**, que tiene una **Cys** (la Cys75). En la figura de la derecha se ve que el **S de esa Cys** está pegado al Zn, a **2,2 Å** (es un enlace de coordinación): ocupa el **sitio del agua**. Sin agua no hay ataque, y la enzima está **inactiva** (es un **zimógeno**). Cuando se corta el propéptido, la Cys se suelta, entra el agua y la enzima se **«enciende»**. Por eso se llama **interruptor de cisteína** (*cysteine switch*).
 
@@ -1516,11 +1516,11 @@ Las de **dinámica molecular** (oligoglicina y vimentina estirada) irán en el *
 
 > **Si te lo preguntan:** el Zn²⁺ catalítico de las MMP está unido a **tres His** y necesita un **agua** como cuarto ligando para hidrolizar el enlace peptídico. En la **proenzima**, el S de una **Cys del propéptido** ocupa ese sitio y la enzima está inactiva (interruptor de cisteína). El **TIMP** inhibe uniendo **directamente al Zn** el NH₂ y el C=O de su Cys1, desplazando el agua, y tapando la hendidura.
 
-⚠️ El TIMP **sí se une** directamente al zinc (se ve en la estructura 1UEA), con dos átomos de su Cys1.
+El TIMP **sí se une** directamente al zinc (se ve en la estructura 1UEA), con dos átomos de su Cys1.
 
 ## 15.4 Los aminoácidos como vectores
 
-**De qué va.** ⚠️ Los apuntes no dicen de qué paper sale y no he encontrado la figura original. Lo que explican es una forma de **convertir una secuencia en números** para compararla. Esta figura es un **ejemplo mío** de cómo se construye, no la figura original:
+**De qué va.** Es una forma de **convertir una secuencia en números** para compararla. Así se construye:
 
 [[IMG img/emm01/pf_vect.jpg 88% fija]]
 <p class="cap">(A) Cada aminoácido como un vector cuyas coordenadas son dos propiedades suyas (hidropatía de Kyte-Doolittle y volumen); (B) suma acumulada de la hidropatía a lo largo de una secuencia de ejemplo.</p>

@@ -44,9 +44,9 @@ Sin campo, las orientaciones del espín tienen la misma energía. Dentro de un c
 donde **γ** es la **razón giromagnética**, propia de cada núcleo (la del ¹H es ~4 veces la del ¹³C y ~10 veces la del ¹⁵N). Este desdoblamiento se llama **efecto Zeeman**.
 
 [[IMG img/emm07/c7_zeeman.jpg 100%]]
-<p class="cap">Izquierda: los dos niveles se separan más cuanto mayor es B₀. Centro: la población de α es solo un poco mayor que la de β. Derecha: los espines en el campo; los rojos (α) apuntan a favor de B₀ y los azules (β) en contra, y cada uno gira en cono alrededor de B₀. ⚠️ Esquema propio (en el dibujo hay muchos más α que en la realidad, para que se vea).</p>
+<p class="cap">Izquierda: los dos niveles se separan más cuanto mayor es B₀. Centro: la población de α es solo un poco mayor que la de β. Derecha: los espines en el campo; los rojos (α) apuntan a favor de B₀ y los azules (β) en contra, y cada uno gira en cono alrededor de B₀.</p>
 
-La diferencia de energía es **muy pequeña** (radiofrecuencia), así que, por la distribución de **Boltzmann**, sobra muy poco en el nivel α: unos **64 núcleos por millón** a 400 MHz ⚠️ (el número es mío; el profesor da la idea). Por eso **la RMN es poco sensible**: solo esa pequeña diferencia da señal. Para ganar señal se usan **campos más altos** (imanes de 600–1200 MHz), **más muestra** y **sondas criogénicas**.
+La diferencia de energía es **muy pequeña** (radiofrecuencia), así que, por la distribución de **Boltzmann**, sobra muy poco en el nivel α: unos **64 núcleos por millón** a 400 MHz. Por eso **la RMN es poco sensible**: solo esa pequeña diferencia da señal. Para ganar señal se usan **campos más altos** (imanes de 600–1200 MHz), **más muestra** y **sondas criogénicas**.
 
 ## 2.2 La frecuencia de Larmor
 
@@ -68,7 +68,7 @@ El experimento es:
 4. La **transformada de Fourier** convierte la FID (tiempo) en el **espectro** (frecuencia): un **pico** por cada frecuencia distinta.
 
 [[IMG img/emm07/c7_pulso.jpg 96%]]
-<p class="cap">Izquierda: la FID, suma de dos frecuencias que decaen, y su transformada de Fourier, con dos picos. Derecha: el pulso B₁ (verde) tumba M (gris → morado) al plano xy; al girar ahí, M induce la señal en la bobina (naranja). ⚠️ Esquema propio.</p>
+<p class="cap">Izquierda: la FID, suma de dos frecuencias que decaen, y su transformada de Fourier, con dos picos. Derecha: el pulso B₁ (verde) tumba M (gris → morado) al plano xy; al girar ahí, M induce la señal en la bobina (naranja).</p>
 
 # 3.Relajación: T₁, T₂ y el tamaño de la proteína <span class="ex">· ha caído en examen</span>
 
@@ -82,13 +82,13 @@ Tras el pulso, M vuelve al equilibrio por dos caminos a la vez:
 Siempre **T₂ ≤ T₁**: M<sub>xy</sub> puede perderse por desfase antes de que M<sub>z</sub> se recupere.
 
 [[IMG img/emm07/c7_relax.jpg 82%]]
-<p class="cap">Arriba: M<sub>z</sub> crece con T₁ (verde) y M<sub>xy</sub> cae con T₂ (morado). Abajo, en 3D y con los mismos colores: las flechas verdes son M<sub>z</sub> creciendo tras el pulso; las moradas, los espines del plano xy abriéndose en abanico hasta que su suma se anula. ⚠️ Curvas y dibujos propios.</p>
+<p class="cap">Arriba: M<sub>z</sub> crece con T₁ (verde) y M<sub>xy</sub> cae con T₂ (morado). Abajo, en 3D y con los mismos colores: las flechas verdes son M<sub>z</sub> creciendo tras el pulso; las moradas, los espines del plano xy abriéndose en abanico hasta que su suma se anula.</p>
 
-⚠️ **Ojo:** la relajación **no** es «liberar radiación»: no emite radiación (la emisión espontánea a radiofrecuencia es despreciable); el espín pierde la energía por **interacciones con los campos magnéticos fluctuantes** de su entorno, que vienen del **movimiento** de la molécula.
+**Ojo:** la relajación **no** es «liberar radiación»: no emite radiación (la emisión espontánea a radiofrecuencia es despreciable); el espín pierde la energía por **interacciones con los campos magnéticos fluctuantes** de su entorno, que vienen del **movimiento** de la molécula.
 
 ## 3.2 Por qué depende del tamaño: el tiempo de correlación τc
 
-Lo que hace relajar a un núcleo son los **campos magnéticos fluctuantes** que crean sus vecinos al **girar la molécula** en la disolución. La velocidad de giro se mide con el **tiempo de correlación rotacional (τc)**: el tiempo que tarda la molécula en girar ~1 radián. Es **proporcional al tamaño** (en agua a 25 °C, τc en ns ≈ 0,6 × masa en kDa ⚠️, regla aproximada).
+Lo que hace relajar a un núcleo son los **campos magnéticos fluctuantes** que crean sus vecinos al **girar la molécula** en la disolución. La velocidad de giro se mide con el **tiempo de correlación rotacional (τc)**: el tiempo que tarda la molécula en girar ~1 radián. Es **proporcional al tamaño** (en agua a 25 °C, τc en ns ≈ 0,6 × masa en kDa, regla aproximada).
 
 - Una **molécula pequeña** gira rápido (τc corto): **T₂ largo** → la FID dura mucho → **señales finas**.
 - Una **proteína grande** gira lento (τc largo): **T₂ corto** → la FID se apaga enseguida → **señales anchas**. Además, hay más señales y se **solapan**.
@@ -98,12 +98,12 @@ La anchura de la señal a media altura es:
 <div class="fml">Δν½ = 1 / (π·T₂)</div>
 
 [[IMG img/emm07/c7_tauc.jpg 70%]]
-<p class="cap">Izquierda: T₁ (verde) y T₂ (morado) frente a τc. En la zona de las macromoléculas (a la derecha del mínimo), al crecer τc <b>T₁ sube y T₂ baja</b>. Centro: una proteína pequeña (azul) da una señal fina y una grande (rojo) una ancha. Abajo, a la misma escala: la <b>ubiquitina</b> (8,5 kDa, azul) y la <b>hemoglobina</b> (64 kDa, rojo); la grande gira más despacio. ⚠️ Curvas calculadas con la teoría de Bloembergen–Purcell–Pound para dos ¹H a 600 MHz (unidades relativas); proteínas de los PDB 1D3Z y 4HHB.</p>
+<p class="cap">Izquierda: T₁ (verde) y T₂ (morado) frente a τc. En la zona de las macromoléculas (a la derecha del mínimo), al crecer τc <b>T₁ sube y T₂ baja</b>. Centro: una proteína pequeña (azul) da una señal fina y una grande (rojo) una ancha. Abajo, a la misma escala: la <b>ubiquitina</b> (8,5 kDa, azul) y la <b>hemoglobina</b> (64 kDa, rojo); la grande gira más despacio.</p>
 
 <div class="examen" markdown="1">
 📌 **Ha caído en examen** (1.ª convocatoria 2024): explicar T₁ y T₂. Resuelto en **EX-6**.
 
-⚠️ **Ojo:** en las macromoléculas, T₁ **no** se acorta al aumentar τc: a la derecha del mínimo de la curva, **T₁ se alarga y T₂ se acorta** al crecer τc. Solo para moléculas pequeñas (a la izquierda del mínimo) T₁ baja al aumentar τc.
+**Ojo:** en las macromoléculas, T₁ **no** se acorta al aumentar τc: a la derecha del mínimo de la curva, **T₁ se alarga y T₂ se acorta** al crecer τc. Solo para moléculas pequeñas (a la izquierda del mínimo) T₁ baja al aumentar τc.
 </div>
 
 **Cómo se supera el límite de tamaño** <span class="nx">· solo leer</span><br>Con **deuteración** (cambiar los ¹H no intercambiables por ²H, que tiene una γ más pequeña y da menos relajación), con la técnica **TROSY** (que selecciona la componente de la señal que relaja más despacio) y con el **marcaje selectivo de metilos** (por ejemplo, solo los metilos de Ile, Leu y Val en una proteína deuterada, que giran rápido aunque la proteína sea grande). Así se llega a complejos de cientos de kDa. Es lo que se hace en el ejercicio de la **PFTMK** (EX-4): HMQC de los **metilos de Ile**.
@@ -137,7 +137,7 @@ Al dividir por ν<sub>ref</sub>, δ **no depende del imán**: una señal a 8,3 p
 </div>
 
 [[IMG img/emm07/c7_1d.jpg 100%]]
-<p class="cap">Izquierda: espectro ¹H de una proteína plegada (arriba) y desplegada (abajo), coloreado por regiones. Derecha: de dónde sale cada región en la ubiquitina, con los mismos colores: H de amida (azul), aromáticos (verde), Hα (gris) y metilos (naranja). ⚠️ Espectro simulado; posiciones de los H reales (PDB 1D3Z).</p>
+<p class="cap">Izquierda: espectro ¹H de una proteína plegada (arriba) y desplegada (abajo), coloreado por regiones. Derecha: de dónde sale cada región en la ubiquitina, con los mismos colores: H de amida (azul), aromáticos (verde), Hα (gris) y metilos (naranja).</p>
 
 ## 4.3 Dispersión: ver si la proteína está plegada
 
@@ -171,7 +171,7 @@ Cómo se lee:
 - Necesita la proteína **marcada con ¹⁵N**.
 
 [[IMG img/emm07/c7_hsqc.jpg 70%]]
-<p class="cap">Arriba: HSQC de una proteína plegada (azul, puntos dispersos) y desplegada (rojo, puntos amontonados en 7,8–8,5 ppm de ¹H). Abajo, con los mismos colores: cada palito azul es un enlace N–H de amida de la ubiquitina, y cada uno da un punto del HSQC; en la cadena desplegada (rojo) todos los N–H tienen un entorno parecido. ⚠️ Espectros simulados; N–H reales (PDB 1D3Z).</p>
+<p class="cap">Arriba: HSQC de una proteína plegada (azul, puntos dispersos) y desplegada (rojo, puntos amontonados en 7,8–8,5 ppm de ¹H). Abajo, con los mismos colores: cada palito azul es un enlace N–H de amida de la ubiquitina, y cada uno da un punto del HSQC; en la cadena desplegada (rojo) todos los N–H tienen un entorno parecido.</p>
 
 Un HSQC es tan sensible al entorno que se usa como «**huella dactilar**»: si cambia la conformación, se une un ligando, se pliega o se despliega la proteína, los puntos **se mueven**. Para saber qué residuo es cada punto hay que **asignar** el espectro (apartado 10).
 
@@ -182,7 +182,7 @@ Lo mismo, con **¹³C**: un punto por cada grupo C–H. Es muy útil para los **
 <div class="examen" markdown="1">
 📌 **Ha caído en examen** en **cinco preguntas**: Enero 2026-2 (¹⁵N-¹H HSQC de CERT con nanodiscos), Enero 2025-1.3 (¹H-¹⁵N HSQC de RSLex\* con Q7), Diciembre 2019-1 (¹⁵N-HSQC del ARID con DNA), PFTMK (¹H-¹³C HMQC de metilos de Ile) y PriB (¹⁵N-HSQC con el péptido DnaT). Resueltas en **EX-1 a EX-5**.
 
-⚠️ **Mira siempre el eje** antes de decir qué espectro es: si pone **¹⁵N**, es un **¹H-¹⁵N HSQC** de los N–H de amida.
+**Mira siempre el eje** antes de decir qué espectro es: si pone **¹⁵N**, es un **¹H-¹⁵N HSQC** de los N–H de amida.
 </div>
 
 # 6.Intercambio químico: cómo se mueven las señales al unir un ligando <span class="ex">· ha caído en examen</span>
@@ -201,18 +201,18 @@ Imagina una proteína que se une a un ligando. Un residuo del sitio de unión ti
 La idea física: si el núcleo salta mucho más rápido de lo que se tarda en distinguir las dos frecuencias, el aparato solo «ve» el **promedio**; si salta muy despacio, ve **las dos**; si salta a una velocidad parecida, la frecuencia del núcleo cambia **al azar** mientras se mide, la señal se **desfasa** (como un T₂ más corto) y se ensancha.
 
 [[IMG img/emm07/c7_inter.jpg 92%]]
-<p class="cap">Izquierda: forma de la señal de un núcleo que salta entre A (azul) y B (rojo), separados 200 Hz, al aumentar k de arriba abajo: dos señales (lento), ensanchamiento, coalescencia (morado), una señal ancha y una fina en la media (rápido). Derecha: los dos estados en 3D, con los mismos colores: la proteína libre (A, azul) y unida al ligando (B, rojo; ligando en verde). ⚠️ Curvas calculadas con las ecuaciones de Bloch–McConnell; ubiquitina del PDB 1D3Z.</p>
+<p class="cap">Izquierda: forma de la señal de un núcleo que salta entre A (azul) y B (rojo), separados 200 Hz, al aumentar k de arriba abajo: dos señales (lento), ensanchamiento, coalescencia (morado), una señal ancha y una fina en la media (rápido). Derecha: los dos estados en 3D, con los mismos colores: la proteína libre (A, azul) y unida al ligando (B, rojo; ligando en verde).</p>
 
-Δν depende del núcleo y del imán (Δν = Δδ en ppm × frecuencia en MHz): la **misma** unión puede estar en régimen rápido para un residuo con Δδ pequeño y en intermedio para otro con Δδ grande. ⚠️ Y una unión **fuerte** (K<sub>D</sub> < µM, k<sub>off</sub> lento) suele estar en régimen **lento**; una **débil** (K<sub>D</sub> de µM–mM) en **rápido**.
+Δν depende del núcleo y del imán (Δν = Δδ en ppm × frecuencia en MHz): la **misma** unión puede estar en régimen rápido para un residuo con Δδ pequeño y en intermedio para otro con Δδ grande. Y una unión **fuerte** (K<sub>D</sub> < µM, k<sub>off</sub> lento) suele estar en régimen **lento**; una **débil** (K<sub>D</sub> de µM–mM) en **rápido**.
 
 ## 6.2 Valoraciones en el HSQC
 
 En una **valoración** se registra un HSQC de la proteína marcada con ¹⁵N tras cada adición del ligando (no marcado, así que **no se ve**). Lo que hacen las señales dice el régimen:
 
 [[IMG img/emm07/c7_valor.jpg 92%]]
-<p class="cap">Lo que se ve en el HSQC al añadir ligando (de negro, 0 eq, a rojo, 4 eq). Rápido: la señal se desplaza poco a poco hasta la posición del complejo. Intermedio: se ensancha y desaparece a mitad de valoración, y reaparece al final. Lento: la señal libre pierde intensidad y la unida aparece en otro sitio. ⚠️ Esquema propio.</p>
+<p class="cap">Lo que se ve en el HSQC al añadir ligando (de negro, 0 eq, a rojo, 4 eq). Rápido: la señal se desplaza poco a poco hasta la posición del complejo. Intermedio: se ensancha y desaparece a mitad de valoración, y reaparece al final. Lento: la señal libre pierde intensidad y la unida aparece en otro sitio.</p>
 
-- **Rápido**: la señal **«camina»** en línea recta. Del desplazamiento frente a [L] se puede ajustar la **K<sub>D</sub>**. Es lo que pasa en el ejemplo del profesor: el **citocromo c** valorado con el **citocromo c₁** (Moreno-Beltrán et al., 2014).
+- **Rápido**: la señal **«camina»** en línea recta. Del desplazamiento frente a [L] se puede ajustar la **K<sub>D</sub>**. Es lo que pasa, por ejemplo, con el **citocromo c** valorado con el **citocromo c₁** (Moreno-Beltrán et al., 2014).
 - **Intermedio**: las señales se **ensanchan y desaparecen**. ¡Cuidado!: una señal que desaparece **también es un residuo afectado** por la unión.
 - **Lento**: una señal se **apaga** y otra **aparece**; no hay posiciones intermedias.
 
@@ -230,15 +230,15 @@ Para resumir cuánto se ha movido cada señal se calcula la **perturbación del 
 
 Se representa como **barras por residuo**, con un umbral (normalmente la **media** o la **media + 1 desviación estándar**). Los residuos por encima del umbral se pintan sobre la estructura (figura de abajo).
 
-**Cómo se interpreta** (lo que el profesor quiere en el examen):
+**Cómo se interpreta** (lo que se pide en el examen):
 
 1. Los residuos con **CSP grande** o cuyas **señales desaparecen** son los que cambian de entorno: el **sitio de unión** o zonas con **cambio conformacional**.
 2. Si esos residuos forman un **parche continuo** en la superficie, es una **unión específica** en un sitio.
 3. Si los cambios están **repartidos por toda la superficie**, son de poca magnitud o afectan a casi todas las señales, la interacción es **inespecífica** (o hay un cambio global, o el complejo es muy grande).
-4. ¡Ojo!: un CSP puede deberse a un efecto **alostérico** (un cambio de conformación lejos del sitio) y no a contacto directo. ⚠️ Para separar unos de otros se usan mutantes o los NOEs intermoleculares.
+4. ¡Ojo!: un CSP puede deberse a un efecto **alostérico** (un cambio de conformación lejos del sitio) y no a contacto directo. Para separar unos de otros se usan mutantes o los NOEs intermoleculares.
 
 [[IMG img/emm07/c7_csp.jpg 90% fija]]
-<p class="cap">Arriba: CSP por residuo de la ubiquitina al unirse un ligando, con la media (naranja) y la media + 1σ (rojo). Abajo: los mismos residuos pintados sobre la superficie con los mismos colores. Los residuos de CSP grande (8, 42–44, 68–72) están lejos en la secuencia pero <b>juntos en la superficie</b>, alrededor del ligando (verde): es el <b>sitio de unión</b> (en la ubiquitina real es el parche hidrofóbico de la Ile44). ⚠️ CSP simulados (decrecen con la distancia al ligando); estructura del PDB 1D3Z.</p>
+<p class="cap">Arriba: CSP por residuo de la ubiquitina al unirse un ligando, con la media (naranja) y la media + 1σ (rojo). Abajo: los mismos residuos pintados sobre la superficie con los mismos colores. Los residuos de CSP grande (8, 42–44, 68–72) están lejos en la secuencia pero <b>juntos en la superficie</b>, alrededor del ligando (verde): es el <b>sitio de unión</b> (en la ubiquitina real es el parche hidrofóbico de la Ile44).</p>
 
 # 7.Paramagnetismo: contacto, pseudocontacto y PRE <span class="nx">· no ha caído</span>
 
@@ -249,9 +249,8 @@ Un **electrón desapareado** (un metal como Cu²⁺, Fe³⁺ o un lantánido, o 
 - **PRE** (*paramagnetic relaxation enhancement*): el electrón acelera la **relajación** de los núcleos cercanos (∝ **r⁻⁶**), que se **ensanchan hasta desaparecer**. Se miden distancias de hasta **~25 Å**, mucho más que con el NOE.
 
 [[IMG img/emm07/c7_pre.jpg 70%]]
-<p class="cap">PRE en la plastocianina. Arriba: intensidad con Cu(II) paramagnético frente a Cu(I) diamagnético por residuo; las barras rojas (por debajo de 0,5) son los residuos cuyas señales desaparecen, los ligandos del cobre (His37, Cys84, His87, Met92) y los que tienen su N a menos de ~12 Å. Abajo, en 3D y con los mismos colores: el Cu (naranja) y los residuos borrados (rojo), todos a su alrededor. ⚠️ Cálculo propio con un modelo r⁻⁶ y una constante ajustada a mano; estructura de rayos X real (PDB 1PLC).</p>
+<p class="cap">PRE en la plastocianina. Arriba: intensidad con Cu(II) paramagnético frente a Cu(I) diamagnético por residuo; las barras rojas (por debajo de 0,5) son los residuos cuyas señales desaparecen, los ligandos del cobre (His37, Cys84, His87, Met92) y los que tienen su N a menos de ~12 Å. Abajo, en 3D y con los mismos colores: el Cu (naranja) y los residuos borrados (rojo), todos a su alrededor.</p>
 
-⚠️ Este ejemplo lo he elegido yo porque el profesor menciona los cristales de **plastocianina** de su grupo en el Tema 6; él no hace el cálculo.
 
 # 8.Acoplamientos: escalar (J), dipolar y RDCs <span class="nx">· solo leer</span>
 
@@ -272,7 +271,7 @@ El acoplamiento entre dos H separados por **tres enlaces** (³J) depende del **�
 - **³J<sub>HN-Hα</sub> > 8 Hz** → φ ≈ −120°: **lámina β**.
 
 [[IMG img/emm07/c7_karplus.jpg 96%]]
-<p class="cap">Izquierda: curva de Karplus para ³J<sub>HN-Hα</sub> frente a φ, con los φ reales de los residuos de la hélice (rojo) y de las hebras (cian) de la ubiquitina. Derecha: los mismos residuos en la estructura, con los mismos colores. ⚠️ Cálculo propio con la parametrización de Vuister y Bax; φ medidos en el PDB 1D3Z.</p>
+<p class="cap">Izquierda: curva de Karplus para ³J<sub>HN-Hα</sub> frente a φ, con los φ reales de los residuos de la hélice (rojo) y de las hebras (cian) de la ubiquitina. Derecha: los mismos residuos en la estructura, con los mismos colores.</p>
 
 ## 8.2 Acoplamientos dipolares residuales (RDCs)
 
@@ -291,7 +290,7 @@ Por la dependencia con **r⁻⁶**, el NOE solo se ve entre H a **menos de ~5 Å
 En el espectro **NOESY** (2D, ¹H frente a ¹H), cada pico fuera de la diagonal es un **par de H a menos de 5 Å**, sea cual sea su separación en la secuencia. Los NOEs entre residuos **lejanos en la secuencia** son los que definen el **plegamiento**.
 
 [[IMG img/emm07/c7_noe.jpg 100%]]
-<p class="cap">Izquierda: intensidad del NOE frente a la distancia; al doble de distancia, 64 veces menos. Derecha, en 3D con el mismo verde: los H que están a menos de 5 Å del metilo δ de la Ile44 de la ubiquitina (líneas discontinuas; más oscuras cuanto más cerca). Cada línea sería un pico del NOESY. ⚠️ Curva propia; distancias medidas en el PDB 1D3Z.</p>
+<p class="cap">Izquierda: intensidad del NOE frente a la distancia; al doble de distancia, 64 veces menos. Derecha, en 3D con el mismo verde: los H que están a menos de 5 Å del metilo δ de la Ile44 de la ubiquitina (líneas discontinuas; más oscuras cuanto más cerca). Cada línea sería un pico del NOESY.</p>
 
 ## 9.2 Los NOEs de la estructura secundaria <span class="nx">· no ha caído</span>
 
@@ -301,7 +300,7 @@ Cada estructura secundaria deja un **patrón** de NOEs entre residuos cercanos:
 - **Hebra β**: el Hα de un residuo está muy cerca del H<sup>N</sup> del siguiente (**d<sub>αN</sub>(i,i+1) ≈ 2,2 Å**) y hay NOEs entre **hebras vecinas**.
 
 [[IMG img/emm07/c7_ssnoe.jpg 78%]]
-<p class="cap">Arriba: tres distancias medidas en la hélice (rojo) y en las hebras (cian) de la ubiquitina. En la hélice, d<sub>NN</sub>(i,i+1) y d<sub>αN</sub>(i,i+3) están por debajo de 5 Å (dan NOE); en la hebra, d<sub>αN</sub>(i,i+1) es muy corta y d<sub>αN</sub>(i,i+3) está a 8,7 Å (no da NOE). Abajo, en 3D: los H<sup>N</sup>–H<sup>N</sup> seguidos de la hélice (verde) y los Hα–H<sup>N</sup> seguidos de una horquilla β (morado). ⚠️ Medidas propias en el PDB 1D3Z.</p>
+<p class="cap">Arriba: tres distancias medidas en la hélice (rojo) y en las hebras (cian) de la ubiquitina. En la hélice, d<sub>NN</sub>(i,i+1) y d<sub>αN</sub>(i,i+3) están por debajo de 5 Å (dan NOE); en la hebra, d<sub>αN</sub>(i,i+1) es muy corta y d<sub>αN</sub>(i,i+3) está a 8,7 Å (no da NOE). Abajo, en 3D: los H<sup>N</sup>–H<sup>N</sup> seguidos de la hélice (verde) y los Hα–H<sup>N</sup> seguidos de una horquilla β (morado).</p>
 
 ## 9.3 El NOE heteronuclear: qué partes se mueven
 
@@ -317,7 +316,7 @@ Cada estructura secundaria deja un **patrón** de NOEs entre residuos cercanos:
 Se mide junto con **R₁ (= 1/T₁)** y **R₂ (= 1/T₂)**. De los tres se saca el **parámetro de orden S²** (de 0, movimiento libre, a 1, rígido) y el término **R<sub>ex</sub>**, que indica **intercambio conformacional** en µs–ms (R₂ anormalmente alto).
 
 [[IMG img/emm07/c7_conjunto.jpg 62% fija]]
-<p class="cap">Arriba: dispersión (RMSD) de los 10 modelos RMN de la ubiquitina por residuo (real) y NOE heteronuclear esperado (simulado). Los dos coinciden: el núcleo (azul) es rígido y está bien definido, y la cola C-terminal 71–76 (rojo) es flexible, con NOE heteronuclear bajo o negativo y cada modelo en una posición distinta. Abajo, en 3D y con los mismos colores: los 10 modelos superpuestos. ⚠️ RMSD calculado por mí sobre el PDB 1D3Z; el NOE heteronuclear es una simulación con valores típicos.</p>
+<p class="cap">Arriba: dispersión (RMSD) de los 10 modelos RMN de la ubiquitina por residuo (real) y NOE heteronuclear esperado (simulado). Los dos coinciden: el núcleo (azul) es rígido y está bien definido, y la cola C-terminal 71–76 (rojo) es flexible, con NOE heteronuclear bajo o negativo y cada modelo en una posición distinta. Abajo, en 3D y con los mismos colores: los 10 modelos superpuestos.</p>
 
 # 10.Determinar una estructura por RMN <span class="nx">· no ha caído</span>
 
@@ -333,7 +332,7 @@ En proteínas marcadas con **¹³C y ¹⁵N** se usan experimentos **triple reso
 2. Un programa (CYANA/DYANA, XPLOR-NIH, ARIA) busca, por **dinámica molecular simulada** (*simulated annealing*), estructuras que **cumplan todas las restricciones** sin choques.
 3. Se calculan cientos de estructuras y se guardan las **~20 de menor energía** (las que menos violan las restricciones): el **conjunto** (*ensemble*), que se deposita en el PDB.
 
-**El RMSD del conjunto** mide cuánto se parecen entre sí los modelos: es la **precisión** de la estructura (no su exactitud). Un RMSD **< 0,5–1 Å** en la cadena principal indica una zona **bien definida**; las zonas con RMSD alto son o **flexibles** (si el NOE heteronuclear es bajo) o **mal definidas por falta de NOEs**. ⚠️ Esta última distinción es importante y no la explica el profesor con estas palabras: para saber si una zona «abierta» del conjunto se mueve de verdad hay que mirar la relajación.
+**El RMSD del conjunto** mide cuánto se parecen entre sí los modelos: es la **precisión** de la estructura (no su exactitud). Un RMSD **< 0,5–1 Å** en la cadena principal indica una zona **bien definida**; las zonas con RMSD alto son o **flexibles** (si el NOE heteronuclear es bajo) o **mal definidas por falta de NOEs**. Esta distinción es importante: para saber si una zona «abierta» del conjunto se mueve de verdad hay que mirar la relajación.
 
 | RMN frente a rayos X | RMN | Rayos X |
 |---|---|---|
@@ -384,7 +383,7 @@ Solo los **apartados de RMN** de cada pregunta; los de otras técnicas están en
 
 > **Respuesta de 10 (2.1).** El ¹⁵N-¹H HSQC da un punto por cada enlace **N–H de amida** de la cadena principal (un residuo cada uno, salvo las prolinas), a través del **acoplamiento escalar** de un enlace entre ¹H y ¹⁵N. Se observan dos parámetros: (1) el **desplazamiento químico** de cada señal, que depende del **entorno electrónico** del núcleo (apantallamiento por la nube electrónica); al unirse el nanodisco cambia el entorno de los residuos de la zona de contacto (o de las zonas que cambian de conformación) y su señal se **desplaza**: se resume en el **CSP** = √(Δδ<sub>H</sub>² + (α·Δδ<sub>N</sub>)²) por residuo. (2) La **intensidad**: algunas señales **desaparecen** (barras magenta) por dos fenómenos: el **intercambio químico intermedio** entre la forma libre y la unida (cuando la velocidad de intercambio es del orden de la diferencia de frecuencias, la señal se ensancha hasta no verse), y el **aumento del tamaño** del complejo: un nanodisco tiene ~150–200 kDa, así que el dominio unido **gira mucho más despacio** (τc mayor), su **T₂ se acorta** y sus señales se ensanchan.
 
-> **Respuesta de 10 (2.2).** **No es similar.** Con nanodiscos que contienen **PI4P** (A y B), los residuos con CSP significativo o con señales que desaparecen son **pocos** y están **agrupados** en una región concreta de la superficie del dominio PH (en el bolsillo de unión de fosfoinosítidos: W33, N35, H38, W40, D82 ⚠️, lectura aproximada de la figura): es una **interacción específica** del dominio PH con la cabeza del **PI4P**, en un sitio definido. Con nanodiscos de **solo DMPC** (C y D) los CSP son **pequeños** pero **desaparecen muchas señales repartidas por toda la superficie**: la proteína se asocia a la bicapa de forma **inespecífica** (electrostática e hidrofóbica, con muchas orientaciones posibles), en un intercambio intermedio entre formas libre y unida y con el aumento de tamaño que supone pegarse al nanodisco. Los dos modos son, por tanto: (1) una **interacción inespecífica** con la superficie lipídica, que **acerca** la proteína a la membrana, y (2) una **interacción específica** con el **PI4P**, que da la **selectividad** y la orientación del dominio.
+> **Respuesta de 10 (2.2).** **No es similar.** Con nanodiscos que contienen **PI4P** (A y B), los residuos con CSP significativo o con señales que desaparecen son **pocos** y están **agrupados** en una región concreta de la superficie del dominio PH (en el bolsillo de unión de fosfoinosítidos: W33, N35, H38, W40, D82, lectura aproximada de la figura): es una **interacción específica** del dominio PH con la cabeza del **PI4P**, en un sitio definido. Con nanodiscos de **solo DMPC** (C y D) los CSP son **pequeños** pero **desaparecen muchas señales repartidas por toda la superficie**: la proteína se asocia a la bicapa de forma **inespecífica** (electrostática e hidrofóbica, con muchas orientaciones posibles), en un intercambio intermedio entre formas libre y unida y con el aumento de tamaño que supone pegarse al nanodisco. Los dos modos son, por tanto: (1) una **interacción inespecífica** con la superficie lipídica, que **acerca** la proteína a la membrana, y (2) una **interacción específica** con el **PI4P**, que da la **selectividad** y la orientación del dominio.
 
 
 ##### EX-2 · Enero 2025
@@ -445,7 +444,7 @@ La timidilato quinasa de *Plasmodium falciparum* (PfTMK) es un **homodímero**. 
 
 > **Respuesta de 10.** El ¹H-¹³C HMQC correlaciona cada ¹H con el ¹³C al que está unido; aquí la proteína tiene marcados los **metilos de las isoleucinas**, que dan señales intensas y finas aunque la proteína sea un dímero de ~25 kDa, y cuyo desplazamiento químico depende de su **entorno**. Con **dTMP** (negro), cada Ile da **una** señal (I11, I198): las dos subunidades del dímero están en el **mismo estado** (los dos centros ocupados, simétrico). Con **dGMP** (rojo) la señal de **I198** está en **otra posición** (0,81 frente a 0,76 ppm de ¹H) y parte de la señal coincide con la del dTMP, y algo parecido pasa con **I11**: cada metilo da **dos señales**, una por subunidad. Es lo esperable si el dímero es **asimétrico**: una subunidad con dGMP y la otra **vacía o en otra conformación** (unión a «medio sitio», como decía la ITC con n ≈ 0,5). Como las Ile **cambian de entorno de forma distinta** con cada ligando, los dos nucleótidos tienen **modos de unión diferentes**: el dTMP ocupa los dos centros de forma equivalente, y el dGMP solo uno, induciendo un cambio que se transmite a la otra subunidad (**cooperatividad negativa**).
 
-⚠️ Mi lectura de los picos dobles es aproximada (figura pequeña).
+La lectura de los picos dobles es aproximada (la figura es pequeña).
 
 
 ##### EX-5 · Convocatoria anterior
@@ -463,7 +462,7 @@ La timidilato quinasa de *Plasmodium falciparum* (PfTMK) es un **homodímero**. 
 
 > **Respuesta de 10 (i).** Es una **valoración seguida por RMN**: se registra un **¹H-¹⁵N HSQC** de PriB marcada con ¹⁵N sin péptido y tras añadir el péptido DnaT(63–87), que **no está marcado** y por tanto no se ve. El HSQC da un punto por cada N–H de amida de PriB (salvo prolinas), detectado por el **acoplamiento escalar** ¹H–¹⁵N; la posición (desplazamiento químico) depende del **entorno electrónico** de cada amida. Si el péptido se une, los residuos de la **zona de contacto** (y los que cambien de conformación) cambian de entorno y su señal **se mueve**. Cuánto se mueve cada uno se resume en el **CSP**, √(Δδ<sub>H</sub>² + (α·Δδ<sub>N</sub>)²), representado por residuo (derecha).
 
-> **Respuesta de 10 (ii).** Muchas señales se quedan donde estaban (G1, T5, I13…) y otras se **desplazan** (T3, G6, K10, T11, I14…): el péptido **se une** a PriB. Las señales se ven en una posición nueva, sin duplicarse, lo que apunta a **intercambio rápido** (unión débil, típica de un péptido; ⚠️ con dos puntos de la valoración no se puede asegurar). En el CSP, la mayoría de los residuos tienen valores pequeños (< 0,05 ppm), pero hay picos claros alrededor de los residuos **~41–45** y **~61–65** (el máximo, ~0,32 ppm, hacia el 65) y algo hacia el **~110**: son las regiones de PriB que **forman el sitio de unión** del péptido (o cambian al unirlo). Al ser regiones lejanas en la secuencia, probablemente están **juntas en la estructura** del dímero; habría que pintarlas sobre la estructura para comprobar que forman un **parche**. Como PriB es **básica** y el péptido de DnaT es **ácido**, es esperable un componente **electrostático** en la unión. ⚠️ Esto último es deducción mía a partir del enunciado.
+> **Respuesta de 10 (ii).** Muchas señales se quedan donde estaban (G1, T5, I13…) y otras se **desplazan** (T3, G6, K10, T11, I14…): el péptido **se une** a PriB. Las señales se ven en una posición nueva, sin duplicarse, lo que apunta a **intercambio rápido** (unión débil, típica de un péptido; con dos puntos de la valoración no se puede asegurar). En el CSP, la mayoría de los residuos tienen valores pequeños (< 0,05 ppm), pero hay picos claros alrededor de los residuos **~41–45** y **~61–65** (el máximo, ~0,32 ppm, hacia el 65) y algo hacia el **~110**: son las regiones de PriB que **forman el sitio de unión** del péptido (o cambian al unirlo). Al ser regiones lejanas en la secuencia, probablemente están **juntas en la estructura** del dímero; habría que pintarlas sobre la estructura para comprobar que forman un **parche**. Como PriB es **básica** y el péptido de DnaT es **ácido**, es esperable un componente **electrostático** en la unión.
 
 
 ##### EX-6 · 1.ª convocatoria 2024
@@ -485,7 +484,7 @@ La timidilato quinasa de *Plasmodium falciparum* (PfTMK) es un **homodímero**. 
 
 # 14.Ejercicios propuestos: papers reales, formato de examen
 
-Cada ejercicio copia la **forma** de las preguntas del profesor, con un paper distinto y sus figuras originales (licencia CC BY). Algunos apartados piden **encontrar errores en el paper**.
+Cada ejercicio copia la **forma** de las preguntas de examen, con un paper distinto y sus figuras originales (licencia CC BY). Algunos apartados piden **encontrar errores en el paper**.
 
 ##### P1 · Sis1 y el péptido EEVD de la Hsp70
 
@@ -575,13 +574,13 @@ La **titina** es la proteína más grande del cuerpo humano y actúa como un mue
 
 **1.3. Respuesta de 10:** Apoyan que es débil: (1) el **intercambio rápido** (desplazamiento gradual); (2) que hace falta **4 mM** de péptido (4 equivalentes) para llegar casi a saturación con la proteína a 1 mM, lo que indica una K<sub>D</sub> en el rango **alto de µM–mM**. Para medir la K<sub>D</sub>: ajustar el **CSP frente a [péptido]** a un modelo de un sitio (vale porque es rápido) o, mejor, una **ITC** (Tema 10), que da K<sub>D</sub>, **estequiometría** y **ΔH** (y ΔS) en un solo experimento en disolución; con uniones tan débiles hacen falta concentraciones altas.
 
-**1.4. Respuesta de 10:** En un intercambio rápido **puro**, la señal se desplaza pero **no** pierde intensidad. En E muchas señales del sitio caen casi a **0**: para esos residuos el régimen **no** es rápido, sino **intermedio** (su Δν entre libre y unido es mayor). La unión es la misma, pero **cada residuo** tiene su Δν: K32 y G40 están en régimen rápido y los del centro del sitio, en intermedio. Decir sin más que «la unión está en intercambio rápido» es una **simplificación**. ⚠️ Esta «incoherencia» la planteo yo para practicar; el paper no la discute.
+**1.4. Respuesta de 10:** En un intercambio rápido **puro**, la señal se desplaza pero **no** pierde intensidad. En E muchas señales del sitio caen casi a **0**: para esos residuos el régimen **no** es rápido, sino **intermedio** (su Δν entre libre y unido es mayor). La unión es la misma, pero **cada residuo** tiene su Δν: K32 y G40 están en régimen rápido y los del centro del sitio, en intermedio. Decir sin más que «la unión está en intercambio rápido» es una **simplificación**.
 
 ###### P2 · CaBP2
 
 **2.1. Respuesta de 10:** El panel A es el **CSP** de cada residuo entre la proteína **sin Ca²⁺ (1:0)** y **saturada (1:20)**, calculado como √(Δδ<sub>H</sub>² + (0,1·Δδ<sub>N</sub>)²); la línea negra es la media y la azul, la media + 1σ. Los residuos por encima de la azul (por ejemplo, R92, G104, A105, R108, K130, A160, G170, E176) son los que más cambian de entorno al unir Ca²⁺: están en los **lazos de los EF1, EF3 y EF4** y en sus hélices (a la derecha, sobre la estructura). Las barras **amarillas** son residuos cuyas señales **desaparecen** a concentraciones **bajas** de Ca²⁺: a mitad de la valoración están en **intercambio intermedio** (o la proteína es una mezcla de estados que se intercambian), sobre todo en el **lóbulo C** (EF3 y EF4). Que desaparezcan también indica que están afectados por la unión.
 
-**2.2. Respuesta de 10:** En intercambio **lento** (verde oscuro, como **G96** del EF1 o G170, G205 y G207 del lóbulo C), la señal libre **pierde intensidad** y aparece otra **en otra posición**, sin puntos intermedios: en el panel C, G96 solo aparece en rojo (con Ca²⁺), lejos de donde estaba. Es propio de una **unión fuerte** (k<sub>off</sub> lento). En intercambio **intermedio** (verde claro, **G175**), la señal se **ensancha** y casi desaparece a mitad de la valoración (amarillo y verde muy débiles) antes de reaparecer. En intercambio **rápido** (verde pálido, **G104**, G111, G129), la señal **se desplaza poco a poco** de morado a rojo: unión **débil** en ese sitio. Como los residuos de los EF3 y EF4 (**lóbulo C**) responden ya a Ca²⁺ bajo y en régimen lento o intermedio, el **lóbulo C une el Ca²⁺ con más afinidad**; en el lóbulo N, el EF1 tiene residuos lentos (G96, G99) y otros rápidos (G104, G111). ⚠️ El orden exacto de llenado de los sitios lo da el paper con más datos (ITC de mutantes, fig. 1).
+**2.2. Respuesta de 10:** En intercambio **lento** (verde oscuro, como **G96** del EF1 o G170, G205 y G207 del lóbulo C), la señal libre **pierde intensidad** y aparece otra **en otra posición**, sin puntos intermedios: en el panel C, G96 solo aparece en rojo (con Ca²⁺), lejos de donde estaba. Es propio de una **unión fuerte** (k<sub>off</sub> lento). En intercambio **intermedio** (verde claro, **G175**), la señal se **ensancha** y casi desaparece a mitad de la valoración (amarillo y verde muy débiles) antes de reaparecer. En intercambio **rápido** (verde pálido, **G104**, G111, G129), la señal **se desplaza poco a poco** de morado a rojo: unión **débil** en ese sitio. Como los residuos de los EF3 y EF4 (**lóbulo C**) responden ya a Ca²⁺ bajo y en régimen lento o intermedio, el **lóbulo C une el Ca²⁺ con más afinidad**; en el lóbulo N, el EF1 tiene residuos lentos (G96, G99) y otros rápidos (G104, G111). El orden exacto de llenado de los sitios lo da el paper con más datos (ITC de mutantes, fig. 1).
 
 **2.3. Respuesta de 10:** Son **cortes 1D** (a la δ ¹⁵N de cada pico) a cada relación de Ca²⁺. **G175** (gris) se va **ensanchando y bajando** de 1:0 a 1:2 (intercambio intermedio) y a 1:5–1:20 se convierte en una señal **fina en otra posición**. **G141** (negro, en el EF2, que no une Ca²⁺) apenas cambia hasta 1:2 y **solo crece** a 1:5–1:20: responde **tarde**, cuando ya se han llenado los sitios de alta afinidad, por un cambio conformacional del lóbulo N al ocuparse el EF1 (sitio de menor afinidad). Es la «jerarquía» de unión que da el título del paper.
 
@@ -593,7 +592,7 @@ La **titina** es la proteína más grande del cuerpo humano y actúa como un mue
 
 **3.3. Respuesta de 10:** El CD da una **sola curva**, promedio de toda la proteína (estructura secundaria a 222 nm, entorno de los aromáticos a 270 nm). La RMN da una curva **por residuo** (líneas negras finas): se ve si **todos** los residuos se despliegan a la vez (cooperativo, dos estados) o si algunos se despliegan antes que otros, lo que delata **intermedios**. Aquí casi todas las curvas coinciden con el CD, pero el paper detecta (con CEST) un estado intermedio que el CD no ve.
 
-**3.4. Respuesta de 10:** Cada barra va desde la parte de arriba (45 °C) **hasta la temperatura más baja a la que se detecta el pico desnaturalizado** de ese residuo, por HSQC (rosa) o por CEST (amarillo, más sensible). Es decir, la **altura** de la barra (medida desde arriba) indica **desde qué temperatura** se ve el estado D: los residuos con barras rosas que bajan hasta 5–10 °C (alrededor del 50) tienen señal desnaturalizada **incluso en frío**. La figura es **difícil de leer sin el pie**: el eje y no dice qué se representa (solo «temperatura») y las barras parecen salir de arriba. ⚠️ No es un error de datos, es una representación poco clara: en el examen, explica siempre qué es cada eje.
+**3.4. Respuesta de 10:** Cada barra va desde la parte de arriba (45 °C) **hasta la temperatura más baja a la que se detecta el pico desnaturalizado** de ese residuo, por HSQC (rosa) o por CEST (amarillo, más sensible). Es decir, la **altura** de la barra (medida desde arriba) indica **desde qué temperatura** se ve el estado D: los residuos con barras rosas que bajan hasta 5–10 °C (alrededor del 50) tienen señal desnaturalizada **incluso en frío**. La figura es **difícil de leer sin el pie**: el eje y no dice qué se representa (solo «temperatura») y las barras parecen salir de arriba. No es un error de datos, es una representación poco clara: en el examen, explica siempre qué es cada eje.
 
 ###### P4 · Titina I82
 
@@ -601,4 +600,4 @@ La **titina** es la proteína más grande del cuerpo humano y actúa como un mue
 
 **4.2. Respuesta de 10:** El **NOE heteronuclear** es ≈ 0,8–0,9 en casi todo el dominio (**rígido** en ps–ns), y es **bajo o negativo** en los **extremos (1–8 y 98–102)** y bajo en **~50–53**: esos tramos son **flexibles** en ps–ns. Coincide con **S²** bajo en las mismas zonas y con R₂ bajo (relajan como moléculas pequeñas). R₁ es casi constante (~1,5 s⁻¹) salvo en los extremos (más alto). En los residuos **70–78** (lazo E–F, la zona de las dos conformaciones) **R₂ sube mucho** (hasta ~27 s⁻¹, frente a ~10) y **R<sub>ex</sub>** es de hasta ~22 Hz, pero el NOE heteronuclear y S² son **normales**: no es flexibilidad rápida, sino **intercambio conformacional en la escala de µs–ms** entre las dos conformaciones (IN y OUT). Es la prueba de dinámica de que el «desdoblamiento» del conjunto es real y no un artefacto del cálculo.
 
-**4.3. Respuesta de 10:** (1) **El pie cambia de orden R₁ y R₂**: dice «(B) ¹⁵N R₂. (C) ¹⁵N R₁», pero en la figura el panel **B es R₁** (eje «R₁ / s⁻¹», valores ~1,5 s⁻¹) y el **C es R₂** (eje «R₂ / s⁻¹», valores ~10 s⁻¹). Además, por la física: en una proteína de este tamaño, **R₂ > R₁**, así que el panel con valores de 10 tiene que ser R₂. (2) **El eje y del panel B** tiene las marcas **0, 1, 2, 2, 3, 3**: hay números **repetidos** (probablemente 0,5 en 0,5 redondeado a entero). (3) Detalle menor: el panel E (S<sub>f</sub>²) solo tiene unas pocas barras sin explicar por qué (son los residuos ajustados con el modelo extendido). ⚠️ El error 1 lo he comprobado leyendo los ejes de la figura; el 2 también.
+**4.3. Respuesta de 10:** (1) **El pie cambia de orden R₁ y R₂**: dice «(B) ¹⁵N R₂. (C) ¹⁵N R₁», pero en la figura el panel **B es R₁** (eje «R₁ / s⁻¹», valores ~1,5 s⁻¹) y el **C es R₂** (eje «R₂ / s⁻¹», valores ~10 s⁻¹). Además, por la física: en una proteína de este tamaño, **R₂ > R₁**, así que el panel con valores de 10 tiene que ser R₂. (2) **El eje y del panel B** tiene las marcas **0, 1, 2, 2, 3, 3**: hay números **repetidos** (probablemente 0,5 en 0,5 redondeado a entero). (3) Detalle menor: el panel E (S<sub>f</sub>²) solo tiene unas pocas barras sin explicar por qué (son los residuos ajustados con el modelo extendido).

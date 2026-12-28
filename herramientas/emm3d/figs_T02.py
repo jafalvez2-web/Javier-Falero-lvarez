@@ -324,7 +324,7 @@ for x0, x1, v, t, c in segs:
     note(ax, (x0 + x1) / 2, 1.9, t, fs=9.5)
 note(ax, 5.5, 4.4, 'ajuste por CUMULANTES (un tamaño medio)', fs=9.5, c=BR); note(ax, 15.5, 4.4, 'ajuste por DISTRIBUCIÓN de tamaños', fs=9.5, c=BR)
 ax.plot([0.2, 10.8], [4.0, 4.0], color=BR, lw=1.5); ax.plot([11.2, 22.8], [4.0, 4.0], color=BR, lw=1.5)
-note(ax, 12, 0.7, 'Ejemplo de la diapositiva: proteína nativa PDI = 0,17 · desplegada PDI = 0,29 (más heterogénea)', fs=9.5, c=GR)
+note(ax, 12, 0.7, 'Ejemplo: proteína nativa PDI = 0,17 · desplegada PDI = 0,29 (más heterogénea)', fs=9.5, c=GR)
 save(fig, 'f_pdi')
 
 # ======================= 17. Artefactos DLS =======================

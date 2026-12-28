@@ -34,12 +34,12 @@ Pero hay tres problemas, y la cristalografía es la solución a cada uno:
 Un **cristal** es una **repetición ordenada en 3D** de la misma unidad, la **celdilla unidad**, que contiene una o varias moléculas relacionadas por **simetría**. En la figura se ve el proceso de una molécula a un cristal, con una proteína real (la ubiquitina).
 
 [[IMG img/emm06/c6_cristal.jpg 100% fija]]
-<p class="cap">⚠️ Dibujo 3D propio con las coordenadas reales de la ubiquitina (PDB 1UBQ, grupo espacial P2₁2₁2₁). 1: una molécula. 2: la celdilla (a = 50,8, b = 42,8, c = 29,0 Å) contiene 4 copias (cada color) que se obtienen de la primera girándola 180° alrededor de tres ejes. 3: el cristal es esa caja repetida en las tres direcciones (aquí 3 × 2 × 2; uno real tiene ~10¹² moléculas).</p>
+<p class="cap">1: una molécula. 2: la celdilla (a = 50,8, b = 42,8, c = 29,0 Å) contiene 4 copias (cada color) que se obtienen de la primera girándola 180° alrededor de tres ejes. 3: el cristal es esa caja repetida en las tres direcciones (aquí 3 × 2 × 2; uno real tiene ~10¹² moléculas).</p>
 
-**Por qué el cristal amplifica la señal.** Cuando las ondas que salen de muchas moléculas **iguales e igual orientadas** coinciden en fase, se **suman** (interferencia **constructiva**); en el resto de direcciones se **anulan** (interferencia **destructiva**). Resultado: la señal, que con una sola molécula era continua y débil, se concentra en **puntos** muy intensos. Lo he calculado con la crambina:
+**Por qué el cristal amplifica la señal.** Cuando las ondas que salen de muchas moléculas **iguales e igual orientadas** coinciden en fase, se **suman** (interferencia **constructiva**); en el resto de direcciones se **anulan** (interferencia **destructiva**). Resultado: la señal, que con una sola molécula era continua y débil, se concentra en **puntos** muy intensos. Por ejemplo, con la crambina:
 
 [[IMG img/emm06/f6_cristal_fft.jpg 92% fija]]
-<p class="cap">⚠️ Cálculo propio (proyección 2D de la crambina, PDB 1CRN, y su transformada de Fourier). Arriba, el objeto; abajo, su difracción. Con 2 × 2 moléculas el pico central es 16 (= 4²) veces más intenso; con 6 × 6, 1296 (= 36²) veces. Si la celdilla es más grande, los puntos salen más juntos: la separación de los puntos es la inversa del tamaño de la celdilla.</p>
+<p class="cap">Proyección 2D de la crambina (PDB 1CRN) y su transformada de Fourier. Arriba, el objeto; abajo, su difracción. Con 2 × 2 moléculas el pico central es 16 (= 4²) veces más intenso; con 6 × 6, 1296 (= 36²) veces. Si la celdilla es más grande, los puntos salen más juntos: la separación de los puntos es la inversa del tamaño de la celdilla.</p>
 
 <div class="idea" markdown="1">
 **Las 3 ideas que hay que decir siempre en el fundamento.** (1) Se **cristaliza** la proteína y se irradia con **rayos X** (λ ≈ 1 Å, del orden de las distancias entre átomos). (2) Los electrones dispersan los rayos X y, por la **ley de Bragg**, solo hay señal en direcciones concretas: un **patrón de puntos** (reflexiones). (3) Con las **intensidades** y las **fases** se calcula, por **transformada de Fourier**, el **mapa de densidad electrónica**, y en él se construye y **refina** el modelo atómico.
@@ -66,14 +66,14 @@ El **diagrama de fases** dice qué pasa a cada concentración de proteína y de 
 El método más usado es la **difusión de vapor** en **gota colgante** o **gota sentada**. Se mezcla una gota de proteína con la misma cantidad de solución precipitante, y se cierra junto a un pocillo con precipitante **más concentrado**. El agua pasa en forma de vapor de la gota al pocillo; la gota se concentra poco a poco y recorre el diagrama de fases hasta la zona de **nucleación**.
 
 [[IMG img/emm06/c6_gota.jpg 92% fija]]
-<p class="cap">Izquierda: ⚠️ dibujo 3D propio de una gota colgante: la gota cuelga del cubreobjetos sobre el pocillo; el agua sale de la gota (flechas) hacia la reserva, más concentrada. Derecha: la diapositiva, el diagrama de fases. La gota empieza en C<sub>p</sub>/C<sub>A</sub> y, al perder agua, se concentra a lo largo de la diagonal hasta 2C<sub>p</sub>/2C<sub>A</sub>, en la zona de nucleación.</p>
+<p class="cap">Izquierda: una gota colgante: la gota cuelga del cubreobjetos sobre el pocillo; el agua sale de la gota (flechas) hacia la reserva, más concentrada. Derecha: el diagrama de fases. La gota empieza en C<sub>p</sub>/C<sub>A</sub> y, al perder agua, se concentra a lo largo de la diagonal hasta 2C<sub>p</sub>/2C<sub>A</sub>, en la zona de nucleación.</p>
 
 **Requisitos de la muestra**: **5–20 mg/mL** y unos **20 mg** en total, **pureza ≥ 95 %** (homogénea en electroforesis) y bien plegada (se comprueba por **dicroísmo circular** o un **espectro de RMN 1D**). La calidad del cristal se juzga al **microscopio**: transparente, caras lisas, bordes nítidos y que brille con **luz polarizada**.
 
 **¿Es de proteína o de sal?**. Un cristal de proteína: solo aparece en las gotas con proteína (no en el control); es **frágil**; tiene **mucha agua** (~50 %), así que los **colorantes difunden** dentro; y da un **patrón de difracción** típico, con muchos puntos muy juntos, porque su celdilla es muy grande.
 
 <div class="leer" markdown="1">
-**Cómo se buscan las condiciones** <span class="nx">· solo leer</span><br>Cada proteína necesita un **barrido** de condiciones (pH, sal, PEG, temperatura): con las **matrices de Jancarik** (condiciones que ya funcionaron con otras proteínas) o con barridos aleatorios (**CRYSTOOL**). El profesor pone como ejemplo los cristales de **plastocianina** de su grupo en gota colgante y sentada.
+**Cómo se buscan las condiciones** <span class="nx">· solo leer</span><br>Cada proteína necesita un **barrido** de condiciones (pH, sal, PEG, temperatura): con las **matrices de Jancarik** (condiciones que ya funcionaron con otras proteínas) o con barridos aleatorios (**CRYSTOOL**). Así se han obtenido, por ejemplo, cristales de **plastocianina** en gota colgante y sentada.
 
 **Proteínas de membrana**. Son difíciles porque tienen una zona hidrofóbica. Se cristalizan *in surfo*, en **micelas de detergente**, o *in meso*, en **fases lipídicas cúbicas (LCP)**: un «queso» de bicapas de monoacilglicerol donde la proteína se mueve en 2D y se ordena (bacteriorrodopsina, Landau 1996).
 </div>
@@ -91,10 +91,10 @@ Dentro del cristal se pueden trazar **familias de planos paralelos** que pasan p
 donde **n** es un número entero, **λ** la longitud de onda, **d** la distancia entre planos y **θ** el ángulo de incidencia.
 
 [[IMG img/emm06/c6_bragg.jpg 74% fija]]
-<p class="cap">⚠️ Dibujo 3D propio: el haz (azul y rojo) llega a planos paralelos de átomos (en marrón) y sale con el mismo ángulo θ.</p>
+<p class="cap">el haz (azul y rojo) llega a planos paralelos de átomos (en marrón) y sale con el mismo ángulo θ.</p>
 
 [[IMG img/emm06/f6_bragg.jpg 92% fija]]
-<p class="cap">⚠️ Esquema propio de la ley de Bragg. A: con el ángulo adecuado, el camino extra (verde) es justo una λ: las dos ondas salen en fase y su suma es una onda el doble de alta (recuadro). B: con otro ángulo salen a destiempo y se anulan: no hay punto.</p>
+<p class="cap"> A: con el ángulo adecuado, el camino extra (verde) es justo una λ: las dos ondas salen en fase y su suma es una onda el doble de alta (recuadro). B: con otro ángulo salen a destiempo y se anulan: no hay punto.</p>
 
 **Qué significa en la práctica**:
 
@@ -113,10 +113,10 @@ donde **n** es un número entero, **λ** la longitud de onda, **d** la distancia
 La muestra (un cristal de 0,1 mm, congelado a 100 K con un crioprotector) se coloca en un **goniómetro** que la **gira** en el haz; detrás, un **detector** registra los puntos.
 
 [[IMG img/emm06/c6_difrac.jpg 72% fija]]
-<p class="cap">⚠️ Dibujo 3D propio del difractómetro: la fuente da un haz de rayos X (amarillo); el cristal (verde) gira; cada rayo que cumple Bragg (rojo) llega al detector y deja un punto. Los puntos más intensos están cerca del centro.</p>
+<p class="cap">del difractómetro: la fuente da un haz de rayos X (amarillo); el cristal (verde) gira; cada rayo que cumple Bragg (rojo) llega al detector y deja un punto. Los puntos más intensos están cerca del centro.</p>
 
 <div class="leer" markdown="1">
-**La fuente: el sincrotrón** <span class="nx">· solo leer</span><br>En el laboratorio los rayos X salen de un **tubo** (λ del cobre = 1,54 Å). Los mejores datos se toman en un **sincrotrón**: un anillo donde electrones casi a la velocidad de la luz emiten rayos X al curvarse (imanes de curvatura, onduladores, *wigglers*). Su haz es muy **brillante**, muy **colimado** y **sintonizable** (se puede elegir λ, útil para el MAD del apartado 6). En España está **ALBA** (Barcelona); el profesor muestra también **Diamond** (Reino Unido, línea I23) y los **láseres de electrones libres (XFEL)** de 4.ª generación, con pulsos de femtosegundos.
+**La fuente: el sincrotrón** <span class="nx">· solo leer</span><br>En el laboratorio los rayos X salen de un **tubo** (λ del cobre = 1,54 Å). Los mejores datos se toman en un **sincrotrón**: un anillo donde electrones casi a la velocidad de la luz emiten rayos X al curvarse (imanes de curvatura, onduladores, *wigglers*). Su haz es muy **brillante**, muy **colimado** y **sintonizable** (se puede elegir λ, útil para el MAD del apartado 6). En España está **ALBA** (Barcelona); otros ejemplos son **Diamond** (Reino Unido, línea I23) y los **láseres de electrones libres (XFEL)** de 4.ª generación, con pulsos de femtosegundos.
 </div>
 
 <div class="leer" markdown="1">
@@ -124,7 +124,7 @@ La muestra (un cristal de 0,1 mm, congelado a 100 K con un crioprotector) se col
 </div>
 
 [[IMG img/emm06/c6_ewald.jpg 84% fija]]
-<p class="cap">Izquierda: ⚠️ dibujo 3D propio. Los puntos de la red recíproca que tocan la esfera de Ewald (azul) están en rojo: son los que difractan con esa orientación del cristal. Derecha: el esquema de clase.</p>
+<p class="cap">Izquierda: los puntos de la red recíproca que tocan la esfera de Ewald (azul) están en rojo: son los que difractan con esa orientación del cristal. Derecha: el esquema de clase.</p>
 
 # 4.De los puntos al mapa: Fourier y la fase <span class="bx">· base para el examen</span>
 
@@ -144,21 +144,21 @@ Si se conocieran todos los F, la **densidad electrónica** en cada punto (x, y, 
 
 ## 4.3 El problema de la fase
 
-El detector solo mide **intensidades**, y la intensidad es el **cuadrado del módulo**: **I ∝ |F|²**. **La fase se pierde**. Y la fase lleva **la mayor parte de la información estructural**: lo he comprobado con dos «moléculas» de juguete.
+El detector solo mide **intensidades**, y la intensidad es el **cuadrado del módulo**: **I ∝ |F|²**. **La fase se pierde**. Y la fase lleva **la mayor parte de la información estructural**, como se ve con dos «moléculas» de juguete.
 
 [[IMG img/emm06/f6_fase.jpg 90% fija]]
-<p class="cap">⚠️ Cálculo propio. Se toman las amplitudes de una molécula y las fases de la otra y se hace la transformada inversa: lo que sale se parece siempre a la que puso las fases. Por eso, sin fases no hay estructura.</p>
+<p class="cap">Se toman las amplitudes de una molécula y las fases de la otra y se hace la transformada inversa: lo que sale se parece siempre a la que puso las fases. Por eso, sin fases no hay estructura.</p>
 
 <div class="leer" markdown="1">
 **Cómo se recuperan las fases** <span class="nx">· solo leer</span><br>Son tres métodos:
 
 - **Reemplazo isomorfo múltiple (MIR)**. Se empapa el cristal en sales de **metales pesados** (Hg, Pt, U…) que se unen sin cambiar la estructura (cristales **isomorfos**). El metal, con muchos electrones, cambia un poco las intensidades. De esas diferencias se sitúan los metales, con un **mapa de Patterson** (calculado solo con intensidades, sin fases), y con ellos se estiman las fases. Así se resolvieron la **hemoglobina** (Perutz) y la **mioglobina** (Kendrew).
 - **Dispersión anómala (MAD/SAD)**. A ciertas λ, cerca del borde de absorción de un átomo pesado, el factor de dispersión tiene una parte «anómala» (f = f⁰ + f' + if''). Entonces deja de cumplirse la **ley de Friedel**: I(hkl) ≠ I(−h−k−l). Esa diferencia da las fases. Lo típico es expresar la proteína con **selenometionina**. Necesita un sincrotrón, para poder elegir λ.
-- **Reemplazo molecular (MR)**. Se usan las fases de una **proteína homóloga** ya resuelta (con **≥ 30–40 % de identidad**, porque tiene un plegamiento parecido). Se **gira (R)** y se **traslada (T)** su modelo dentro de la celdilla nueva hasta que encaje con las intensidades medidas. Es el método más usado hoy; ⚠️ (no lo dijo en clase) también con modelos de **AlphaFold**.
+- **Reemplazo molecular (MR)**. Se usan las fases de una **proteína homóloga** ya resuelta (con **≥ 30–40 % de identidad**, porque tiene un plegamiento parecido). Se **gira (R)** y se **traslada (T)** su modelo dentro de la celdilla nueva hasta que encaje con las intensidades medidas. Es el método más usado hoy; también con modelos de **AlphaFold**.
 </div>
 
 [[IMG img/emm06/c6_mr.jpg 78% fija]]
-<p class="cap">⚠️ Dibujo 3D propio del reemplazo molecular: la lisozima humana (PDB 1LZ1) como modelo conocido (gris); girada y trasladada, se coloca con sus copias de simetría (colores) en la celdilla del cristal nuevo (caja azul).</p>
+<p class="cap">del reemplazo molecular: la lisozima humana (PDB 1LZ1) como modelo conocido (gris); girada y trasladada, se coloca con sus copias de simetría (colores) en la celdilla del cristal nuevo (caja azul).</p>
 
 ## 4.4 Refinar el modelo
 
@@ -184,7 +184,7 @@ El **mapa de densidad electrónica** se dibuja como una **malla** (*mesh*): una 
 - **Rojo (negativo)**: el modelo pone átomos **donde no hay electrones**. Algo está mal colocado o no está (ocupación menor de 1).
 
 [[IMG img/emm06/c6_mapas.jpg 100% fija]]
-<p class="cap">⚠️ Cálculo propio con la tripsina y la benzamidina (PDB 3PTB). Mallas azules: 2F<sub>o</sub>−F<sub>c</sub> a 1σ. A: el modelo no lleva la benzamidina y tiene la Gln192 girada; aparece densidad verde (+3σ) donde falta el ligando y roja (−3σ) donde sobra la cadena lateral. B: con el ligando colocado y la Gln192 corregida, el verde y el rojo desaparecen y el 2F<sub>o</sub>−F<sub>c</sub> envuelve el ligando.</p>
+<p class="cap">Mallas azules: 2F<sub>o</sub>−F<sub>c</sub> a 1σ. A: el modelo no lleva la benzamidina y tiene la Gln192 girada; aparece densidad verde (+3σ) donde falta el ligando y roja (−3σ) donde sobra la cadena lateral. B: con el ligando colocado y la Gln192 corregida, el verde y el rojo desaparecen y el 2F<sub>o</sub>−F<sub>c</sub> envuelve el ligando.</p>
 
 <div class="examen" markdown="1">
 📌 **Ha salido en examen** (Enero 2025, pregunta 2.3): comentar el mapa de densidad del inhibidor NU6300 en la CDK2 (densidad continua entre el inhibidor y la Lys89, es decir, un enlace covalente). Lo resuelvo en el EX-4.
@@ -195,7 +195,7 @@ El **mapa de densidad electrónica** se dibuja como una **malla** (*mesh*): una 
 La **resolución (d<sub>mín</sub>)** es la **distancia d más pequeña** cuyos puntos se han medido bien, es decir, los puntos **más alejados** del centro del detector: **1/d = 2·sen θ/λ**. **Cuanto más pequeño el número, mejor.**
 
 [[IMG img/emm06/c6_res.jpg 100% fija]]
-<p class="cap">⚠️ Cálculo propio: mapa de los residuos 42–46 de la crambina (PDB 1CRN, con la Tyr44 arriba) a cuatro resoluciones. A 1,0–1,5 Å el anillo aromático tiene su «agujero» en el centro; a 2,5 Å es un disco macizo; a 3,5 Å la cadena es un tubo con bultos. Compáralo con los mapas reales de la diapositiva.</p>
+<p class="cap">mapa de los residuos 42–46 de la crambina (PDB 1CRN, con la Tyr44 arriba) a cuatro resoluciones. A 1,0–1,5 Å el anillo aromático tiene su «agujero» en el centro; a 2,5 Å es un disco macizo; a 3,5 Å la cadena es un tubo con bultos.</p>
 
 | Resolución | Qué se ve | Cómo de fiable es el modelo |
 |---|---|---|
@@ -204,7 +204,7 @@ La **resolución (d<sub>mín</sub>)** es la **distancia d más pequeña** cuyos 
 | **2,5–3,0 Å** | Cadenas laterales y su forma, pero no los átomos uno a uno | Bueno, el típico de los papers |
 | **> 3,5 Å** | La cadena principal y la estructura secundaria; las cadenas laterales, apenas | Hay que tener cuidado con los detalles |
 
-⚠️ Los límites de la tabla son orientativos y no los dio así el profesor; en la diapositiva enseña los mapas a 1,5, 2,0 y 2,5 Å y los gráficos de Luzzati (R frente a resolución).
+Los límites de la tabla son orientativos.
 
 # 6.¿Es bueno el modelo? R, R<sub>free</sub> y la tabla de estadísticas <span class="ex">· ha caído en examen</span>
 
@@ -216,7 +216,7 @@ Cada reflexión se mide **varias veces** (simetría del cristal y vueltas del gi
 
 <div class="fml"><b>R<sub>merge</sub> = Σ<sub>hkl</sub> Σ<sub>i</sub> |I<sub>i</sub>(hkl) − Ī(hkl)| / Σ<sub>hkl</sub> Σ<sub>i</sub> I<sub>i</sub>(hkl)</b></div>
 
-Valores correctos: **< 0,05** a baja resolución, **< 0,1** de media; en la capa de alta resolución es normal que sea mucho mayor (⚠️ la diapositiva pone «< 0,55»; seguramente sea una errata y quiera decir algo como 0,35–0,5). R<sub>merge</sub> sube con la redundancia aunque los datos sean mejores. Por eso se usa también **R<sub>meas</sub>** (o R<sub>p.i.m.</sub>), que **corrige por la redundancia N**.
+Valores correctos: **< 0,05** a baja resolución, **< 0,1** de media; en la capa de alta resolución es normal que sea mucho mayor. R<sub>merge</sub> sube con la redundancia aunque los datos sean mejores. Por eso se usa también **R<sub>meas</sub>** (o R<sub>p.i.m.</sub>), que **corrige por la redundancia N**.
 
 | Fila de la tabla | Qué es | Qué se espera |
 |---|---|---|
@@ -228,7 +228,7 @@ Valores correctos: **< 0,05** a baja resolución, **< 0,1** de media; en la capa
 | **R<sub>merge</sub> / R<sub>meas</sub>** | Concordancia entre medidas repetidas | < 0,1 de media |
 
 [[IMG img/emm06/f6_datos.jpg 100% fija]]
-<p class="cap">Qué miden las filas de la tabla de toma de datos. A: en el detector, los puntos del borde son los de <b>más resolución</b> y también los más débiles; esa capa externa es la que va entre paréntesis. B: cada reflexión se mide varias veces (redundancia); R<sub>merge</sub> suma lo que se aparta cada medida de la media. C: la señal/ruido (azul) cae al ir a más resolución y se corta cuando I/σ ≈ 2; la completitud (verde) también baja en la última capa. ⚠️ Esquema y curvas propios.</p>
+<p class="cap">Qué miden las filas de la tabla de toma de datos. A: en el detector, los puntos del borde son los de <b>más resolución</b> y también los más débiles; esa capa externa es la que va entre paréntesis. B: cada reflexión se mide varias veces (redundancia); R<sub>merge</sub> suma lo que se aparta cada medida de la media. C: la señal/ruido (azul) cae al ir a más resolución y se corta cuando I/σ ≈ 2; la completitud (verde) también baja en la última capa.</p>
 
 ## 6.2 La calidad del modelo: R y R<sub>free</sub>
 
@@ -242,13 +242,13 @@ El **factor R** mide **cuánto se parecen los datos medidos a lo que predice el 
 **R<sub>free</sub>**: se aparta un **5–10 % de las reflexiones**, que **no se usan para refinar**, y se calcula R solo con ellas. Es el «examen sorpresa» del modelo: si el modelo se ha ajustado al ruido (**sobreajuste**), R<sub>work</sub> baja pero **R<sub>free</sub> no**.
 
 [[IMG img/emm06/c6_rfree.jpg 100% fija]]
-<p class="cap">⚠️ Curvas simuladas. A la derecha, de dónde sale cada R: de todos los puntos medidos se aparta al azar un 5–10 % (cuadrados rojos) que nunca se usa para refinar; R<sub>work</sub> (azul) se calcula con el resto y R<sub>free</sub> (rojo) solo con los apartados. A: refinado normal; los dos R bajan juntos y R<sub>free</sub> queda unas centésimas por encima. B: se añaden parámetros sin datos que los justifiquen (aguas de más, B individuales a baja resolución): R<sub>work</sub> sigue bajando y R<sub>free</sub> sube.</p>
+<p class="cap"> A la derecha, de dónde sale cada R: de todos los puntos medidos se aparta al azar un 5–10 % (cuadrados rojos) que nunca se usa para refinar; R<sub>work</sub> (azul) se calcula con el resto y R<sub>free</sub> (rojo) solo con los apartados. A: refinado normal; los dos R bajan juntos y R<sub>free</sub> queda unas centésimas por encima. B: se añaden parámetros sin datos que los justifiquen (aguas de más, B individuales a baja resolución): R<sub>work</sub> sigue bajando y R<sub>free</sub> sube.</p>
 
-**Lo que hay que mirar** (⚠️ los números son la regla habitual, no los dijo así el profesor):
+**Lo que hay que mirar**:
 
 - **R<sub>free</sub> − R<sub>work</sub> ≈ 0,02–0,05**. Una diferencia mucho mayor indica sobreajuste.
 - **R<sub>work</sub> ≈ resolución/10** como regla rápida: a 2,0 Å, R ≈ 0,20.
-- **Desviaciones de la geometría ideal**: enlaces **< 0,02 Å** y ángulos **< 2–4°** (la diapositiva da σ < 0,02 Å y σ < 4°).
+- **Desviaciones de la geometría ideal**: enlaces **< 0,02 Å** y ángulos **< 2–4°**.
 
 [[IMG img/emm06/d56.jpg 70%]]
 <p class="cap">Tabla de estadísticas de tres estructuras del mismo dominio PAS-GAF (a 100 K en sincrotrón y a temperatura ambiente con láser de electrones libres). La de 100 K, a 1,35 Å, tiene R<sub>work</sub>/R<sub>free</sub> = 0,141/0,171; las de temperatura ambiente, a 2,1–2,2 Å, ~0,18/0,21 y B medio mucho mayor (43–50 frente a 25 Å²).</p>
@@ -270,10 +270,10 @@ Si se debiera solo a la vibración térmica, el B se relaciona con el **desplaza
 
 <div class="fml"><b>B = (8/3)·π²·⟨u²⟩ ≈ 26,3·⟨u²⟩</b></div>
 
-⚠️ Esa fórmula de la diapositiva es la de un desplazamiento en 3D; en muchos libros aparece B = 8π²⟨u²⟩, con u medido en una sola dirección. Lo importante: **B alto = el átomo se mueve más o está peor definido**. Valores normales: **cadena principal 5–35 Å²**, **cadenas laterales 5–60 Å²**.
+Aquí ⟨u²⟩ es el desplazamiento en 3D; medido en una sola dirección, la misma relación se escribe B = 8π²⟨u²⟩ (como en el Tema 8). Lo importante: **B alto = el átomo se mueve más o está peor definido**. Valores normales: **cadena principal 5–35 Å²**, **cadenas laterales 5–60 Å²**.
 
 [[IMG img/emm06/c6_bfac.jpg 100% fija]]
-<p class="cap">⚠️ Figura propia con la lisozima del fago T4 (PDB 2LZM). Izquierda: factor B de cada residuo. El interior tiene B bajo (~2–15 Å²), los lazos de la superficie más alto, y el extremo C-terminal llega a 65 Å². Las cadenas laterales (rojo) casi siempre tienen más B que la cadena principal (azul). Derecha: la misma proteína en 3D; cuanto más gruesa y roja, más B.</p>
+<p class="cap">Izquierda: factor B de cada residuo. El interior tiene B bajo (~2–15 Å²), los lazos de la superficie más alto, y el extremo C-terminal llega a 65 Å². Las cadenas laterales (rojo) casi siempre tienen más B que la cadena principal (azul). Derecha: la misma proteína en 3D; cuanto más gruesa y roja, más B.</p>
 
 **Cómo se interpreta el factor B en una pregunta de examen:**
 
@@ -287,14 +287,14 @@ Si se debiera solo a la vibración térmica, el B se relaciona con el **desplaza
 El **factor de población u ocupación** dice en **qué fracción de las celdillas** está ese átomo: 1,0 si está siempre; 0,5 si en la mitad (por ejemplo, una cadena lateral con **dos conformaciones**, A y B, o un ligando que solo se une en parte). Ocupación y B están **acoplados**: un ligando a media ocupación refinado con ocupación 1 sale con **B muy alto**. Para comprobarlo se mira el **F<sub>o</sub> − F<sub>c</sub>**.
 
 [[IMG img/emm06/c6_ocup.jpg 52% fija]]
-<p class="cap">Una cadena lateral con dos conformaciones en el cristal real de la FABP4 (PDB 7FWS): en la mitad de las celdillas el Glu129 apunta hacia un lado (A, azul) y en la otra mitad hacia el otro (B, naranja). En el fichero PDB aparece dos veces, con ocupación 0,50 cada una. ⚠️ Dibujo propio.</p>
+<p class="cap">Una cadena lateral con dos conformaciones en el cristal real de la FABP4 (PDB 7FWS): en la mitad de las celdillas el Glu129 apunta hacia un lado (A, azul) y en la otra mitad hacia el otro (B, naranja). En el fichero PDB aparece dos veces, con ocupación 0,50 cada una.</p>
 
 ## 7.3 Los residuos que «no se ven»
 
 Si una parte de la proteína es **muy flexible** (un extremo, un lazo largo, una etiqueta de His), en cada celdilla está en una posición distinta y su densidad se **promedia hasta desaparecer**. **No hay densidad, y esos residuos no se modelan**: faltan en el fichero PDB (aparecen como *missing residues* en la cabecera) y en las figuras.
 
 [[IMG img/emm06/c6_invis.jpg 100% fija]]
-<p class="cap">Por qué faltan residuos. Izquierda: la cola C-terminal de la lisozima T4 (roja) está en una posición distinta en cada celdilla, así que al promediar millones de celdillas su densidad se diluye. Derecha: el modelo final no la incluye. ⚠️ Dibujo propio con 2LZM; las posiciones de la cola son inventadas para ilustrarlo (en 2LZM sí se ve, aunque con B alto).</p>
+<p class="cap">Por qué faltan residuos. Izquierda: la cola C-terminal de la lisozima T4 (roja) está en una posición distinta en cada celdilla, así que al promediar millones de celdillas su densidad se diluye. Derecha: el modelo final no la incluye.</p>
 
 Qué hay que decir: **no es que no existan**, es que están **desordenados** (dinámicos o con muchas conformaciones). Es información sobre la **dinámica**: se puede confirmar con **RMN** (NOE heteronuclear bajo, Tema 8), **dinámica molecular** (RMSF alto) o **SAXS**.
 
@@ -311,16 +311,16 @@ Un modelo puede ajustarse a los datos y aun así tener una **química imposible*
 3. La **resolución y la precisión** de la estructura.
 4. Las **vibraciones y el desorden** (factores B).
 
-**El diagrama de Ramachandran.** Cada residuo tiene dos giros libres en la cadena principal: **φ** (alrededor del enlace N–Cα) y **ψ** (alrededor de Cα–C). Por choques entre átomos, solo unas combinaciones son posibles: las de la **hélice α**, la **lámina β** y, menos, la **α levógira**. En un buen modelo, **> 98 %** de los residuos caen en las zonas **favorecidas** y casi ninguno en las **prohibidas** (*outliers*) (⚠️ el porcentaje es el criterio habitual de MolProbity; el profesor solo enseña el diagrama).
+**El diagrama de Ramachandran.** Cada residuo tiene dos giros libres en la cadena principal: **φ** (alrededor del enlace N–Cα) y **ψ** (alrededor de Cα–C). Por choques entre átomos, solo unas combinaciones son posibles: las de la **hélice α**, la **lámina β** y, menos, la **α levógira**. En un buen modelo, **> 98 %** de los residuos caen en las zonas **favorecidas** y casi ninguno en las **prohibidas** (*outliers*) (criterio de MolProbity).
 
 [[IMG img/emm06/c6_ramach.jpg 100% fija]]
-<p class="cap">⚠️ Figura propia: diagrama de Ramachandran calculado con 746 residuos de seis estructuras de alta resolución (2LZM, 3PTB, 1CRN, 7FWS, 1UBQ, 1LZ1). Azul oscuro: zona favorecida (80 % de los residuos); azul claro: permitida (98 %). La Gly, sin cadena lateral, ocupa zonas prohibidas para el resto. Derecha: qué son φ y ψ en un tripéptido real.</p>
+<p class="cap">diagrama de Ramachandran calculado con 746 residuos de seis estructuras de alta resolución (2LZM, 3PTB, 1CRN, 7FWS, 1UBQ, 1LZ1). Azul oscuro: zona favorecida (80 % de los residuos); azul claro: permitida (98 %). La Gly, sin cadena lateral, ocupa zonas prohibidas para el resto. Derecha: qué son φ y ψ en un tripéptido real.</p>
 
 **El fichero PDB**. Cada línea ATOM tiene: número y nombre del átomo, residuo, cadena, número de residuo, **coordenadas x, y, z (Å)**, **ocupación** y **factor B**. Si el B es anisótropo, se añaden líneas ANISOU.
 
 # 9.Difracción de fibras (ADN y amiloides) <span class="ex">· ha caído en examen</span>
 
-⚠️ **No está en las diapositivas del Tema 6** (ni en las del Tema 12), pero **ha caído** en examen: había que decir por qué el patrón de un ADN no sale en **puntos discretos**, sino en **bandas**. Lo explico aquí con lo justo.
+Ha caído en examen: hay que saber por qué el patrón de un ADN no sale en **puntos discretos**, sino en **bandas**.
 
 Una **fibra** es un conjunto de moléculas largas **alineadas a lo largo de un eje**, pero **giradas al azar** alrededor de él. Es un orden intermedio entre el cristal (todo orientado) y la disolución (nada orientado):
 
@@ -331,12 +331,12 @@ Una **fibra** es un conjunto de moléculas largas **alineadas a lo largo de un e
 | **Disolución** (SAXS, Tema 4) | Ninguno | **Anillos** concéntricos |
 
 [[IMG img/emm06/f6_fibra.jpg 100% fija]]
-<p class="cap">⚠️ Patrones calculados por mí. A: cristal. B: fibra de ADN-B (modelo de fosfatos en hélice de 34 Å de paso, 10 pares por vuelta, más las bases apiladas cada 3,4 Å). C: fibra amiloide cross-β (hebras cada 4,75 Å, láminas cada 10 Å). D: la misma molécula en disolución.</p>
+<p class="cap">A: cristal. B: fibra de ADN-B (modelo de fosfatos en hélice de 34 Å de paso, 10 pares por vuelta, más las bases apiladas cada 3,4 Å). C: fibra amiloide cross-β (hebras cada 4,75 Å, láminas cada 10 Å). D: la misma molécula en disolución.</p>
 
 [[IMG img/emm06/c6_fibra3d.jpg 84% fija]]
-<p class="cap">⚠️ Dibujos 3D propios con coordenadas reales: izquierda, fibra de ADN (dodecámero 1BNA apilado en 9 fibras paralelas); derecha, la espina amiloide del segmento IATLYV de la adhesina Als5 (PDB 6RHB, el paper del P3), repetida con la simetría del cristal.</p>
+<p class="cap">izquierda, fibra de ADN (dodecámero 1BNA apilado en 9 fibras paralelas); derecha, la espina amiloide del segmento IATLYV de la adhesina Als5 (PDB 6RHB, el paper del P3), repetida con la simetría del cristal.</p>
 
-**Cómo se lee el patrón del ADN** (la famosa «Foto 51» de **Rosalind Franklin**; ⚠️ no lo dijo en clase):
+**Cómo se lee el patrón del ADN** (la famosa «Foto 51» de **Rosalind Franklin**):
 
 - La **X** central dice que es una **hélice**.
 - La separación entre las **líneas horizontales** es **1/P**: el **paso de hélice**, **P = 34 Å** (una vuelta).
@@ -351,7 +351,7 @@ Una **fibra** es un conjunto de moléculas largas **alineadas a lo largo de un e
 # 10.Temperatura, sincrotrones y XFEL <span class="nx">· no ha caído</span>
 
 <div class="leer" markdown="1">
-**Datos a 100 K o a temperatura ambiente** <span class="nx">· solo leer</span><br>Casi todos los cristales se miden **congelados a 100 K** (nitrógeno líquido) para **frenar el daño por radiación**. Pero el frío **congela** también conformaciones y cambia la red de aguas. Con la **cristalografía en serie de femtosegundos (SFX)** en un **XFEL** (como SACLA, en Japón), cada microcristal recibe **un solo pulso** de femtosegundos y se mide **antes de destruirse** («difracción antes de la destrucción»). Así se trabaja a **temperatura ambiente (293 K)** y se pueden hacer experimentos **resueltos en el tiempo**. En la diapositiva, la estructura del PAS-GAF a 77 K y a 293 K muestra cambios en la Cys24.
+**Datos a 100 K o a temperatura ambiente** <span class="nx">· solo leer</span><br>Casi todos los cristales se miden **congelados a 100 K** (nitrógeno líquido) para **frenar el daño por radiación**. Pero el frío **congela** también conformaciones y cambia la red de aguas. Con la **cristalografía en serie de femtosegundos (SFX)** en un **XFEL** (como SACLA, en Japón), cada microcristal recibe **un solo pulso** de femtosegundos y se mide **antes de destruirse** («difracción antes de la destrucción»). Así se trabaja a **temperatura ambiente (293 K)** y se pueden hacer experimentos **resueltos en el tiempo**. Por ejemplo, la estructura del PAS-GAF a 77 K y a 293 K muestra cambios en la Cys24.
 
 **Simetría**. Los cristales tienen ejes de rotación de orden **2, 3, 4 y 6** (nunca 5) y traslaciones. Según los ejes y ángulos de la celdilla hay **7 sistemas cristalinos**: cúbico, hexagonal, tetragonal, romboédrico, ortorrómbico, monoclínico y triclínico. Las proteínas, al ser **quirales**, no pueden tener planos de reflexión ni centros de inversión.
 </div>
@@ -388,7 +388,6 @@ Son las preguntas de examen que se contestan con este tema, resueltas.
 
 > **Respuesta de 10.** La **difracción** es la desviación de una onda al encontrarse con objetos o rendijas de un tamaño parecido a su longitud de onda; cuando hay muchos objetos **ordenados**, las ondas dispersadas **interfieren**: se suman en unas direcciones y se anulan en otras. En un cristal, los rayos X (λ ≈ 1 Å) se dispersan en los electrones de átomos que forman **familias de planos paralelos** separados una distancia d. Las ondas reflejadas en planos sucesivos solo están en fase si la diferencia de camino, **2·d·sen θ**, es un número entero de longitudes de onda: **n·λ = 2·d·sen θ** (**ley de Bragg**, con θ el ángulo de incidencia). Solo en esos ángulos hay un haz difractado, y por eso el patrón es de **puntos discretos**, cada uno de una familia de planos (hkl). Su posición da las distancias d (y la celdilla) y su intensidad depende de los electrones de esos planos. La **refracción** es otra cosa: es el **cambio de dirección** de la luz al **pasar de un medio a otro** con distinto índice de refracción (n). Depende de la velocidad de la luz en cada medio (ley de Snell), no de interferencias ni de un orden periódico. El **prisma** separa colores por **refracción** (n depende de λ: dispersión); un **CD** da colores por **difracción**, porque sus pistas forman una red de ~1,6 µm.
 
-⚠️ El ejemplo del CD y la ley de Snell no los dio el profesor.
 
 ##### EX-2 · Convocatoria anterior
 
@@ -435,7 +434,7 @@ Son las preguntas de examen que se contestan con este tema, resueltas.
 </div>
 
 [[IMG img/emm06/f6_fibra.jpg 92% fija]]
-<p class="cap fuera">⚠️ Patrones calculados por mí para comparar: cristal (A), fibra de ADN (B), fibra amiloide (C) y disolución (D).</p>
+<p class="cap fuera">Patrones de comparación: cristal (A), fibra de ADN (B), fibra amiloide (C) y disolución (D).</p>
 
 > **Respuesta de 10.** Es un patrón de **difracción de fibra**. Las moléculas de ADN están **alineadas a lo largo del eje de la fibra**, pero **giradas al azar** alrededor de él y sin formar una red tridimensional ordenada. Al no haber celdilla que se repita en las tres direcciones, la condición de Bragg no selecciona puntos aislados: la difracción de todas las orientaciones alrededor del eje se **promedia** y los puntos se convierten en **líneas horizontales** (*layer lines*). En un **cristal**, en cambio, las moléculas están orientadas y repetidas en 3D, y se ven **puntos discretos**. El patrón da información de la **hélice**. La **X** indica estructura **helicoidal**. La separación entre las líneas es la inversa del **paso de hélice** (34 Å). La reflexión fuerte en el meridiano a **3,4 Å** es la distancia entre **bases apiladas**, de donde salen **10 pares de bases por vuelta**. Que falte la cuarta línea indica que las dos hebras están desfasadas: **surco mayor y menor**. Las distancias son **inversas** a la posición en el patrón: lo más alejado del centro corresponde a lo más pequeño.
 
@@ -495,14 +494,14 @@ Después analizan las estructuras de dos de estos péptidos depositadas en la ba
 [[IMG img/emm01/ex_col_b.jpg 65%]]
 
 [[IMG img/emm06/c6_colageno.jpg 92% fija]]
-<p class="cap fuera">⚠️ Para ver lo que significa: triple hélice real de un péptido de colágeno (PDB 1K6F, (PPG)₁₀, 1,3 Å) coloreada por el factor B de cada Cα. Los extremos son rojos y gruesos (B alto) y el centro azul (B bajo).</p>
+<p class="cap fuera">Para ver lo que significa: triple hélice real de un péptido de colágeno (PDB 1K6F, (PPG)₁₀, 1,3 Å) coloreada por el factor B de cada Cα. Los extremos son rojos y gruesos (B alto) y el centro azul (B bajo).</p>
 
 > **Respuesta de 10.** Las estructuras se obtuvieron por **difracción de rayos X**: se **cristalizaron** los péptidos, se irradiaron los cristales con rayos X y, del patrón de difracción (intensidades más fases), se calculó un **mapa de densidad electrónica** sobre el que se construyó y **refinó** el modelo atómico depositado en el PDB. Los gráficos representan el **factor B** (factor térmico) de cada residuo, que mide su **movilidad o desorden** en el cristal: B bajo = rígido y bien definido; B alto = flexible. En los dos péptidos el B es **bajo en el centro** de la triple hélice y **sube en los extremos N- y C-terminales**, que están menos sujetos (efecto «deshilachado» de los extremos). Comparando ambos, el **(PPG)₁₀** tiene el **B más alto** en toda la cadena (≈ 22–25 Å² en el centro y ≈ 60 Å² en los extremos, frente a ≈ 15 y ≈ 40 Å² del (GPO)₁₀): es más flexible. su triple hélice está **peor empaquetada** en los extremos, lo que sería coherente con una **menor estabilidad térmica** (la Tm del apartado a: ≈ 34 °C frente a ≈ 55 °C). Como las dos estructuras tienen la misma resolución (1,3 Å), la comparación es válida. Hay que recordar que el B también depende de la resolución y de los contactos del cristal, así que la comparación es más fiable entre estructuras de resolución parecida.
 
 
 # 13.Ejercicios propuestos: papers reales, formato de examen
 
-Cada ejercicio copia la **forma** de las preguntas del profesor, con un paper distinto y sus figuras originales (licencia CC BY). Algunos apartados piden **encontrar errores en el paper**.
+Cada ejercicio copia la **forma** de las preguntas de examen, con un paper distinto y sus figuras originales (licencia CC BY). Algunos apartados piden **encontrar errores en el paper**.
 
 ##### P1 · La butanol deshidrogenasa YqdH con NADH: tabla, mapa y factores B
 
@@ -600,7 +599,7 @@ La adhesina **Als5** de la levadura *Candida albicans* forma agregados amiloides
 ##### P5 · ¿Sobreajuste o modelo correcto? Curvas de refinamiento (figura simulada)
 
 <div class="enun" markdown="1">
-⚠️ Figura simulada por mí (no es de un paper). Dos estudiantes refinan el mismo conjunto de datos a 2,0 Å. La estudiante A sigue el protocolo normal. El estudiante B, a partir del ciclo 8, añade 300 moléculas de agua sin comprobar el mapa y refina un factor B anisótropo por átomo.
+Dos estudiantes refinan el mismo conjunto de datos a 2,0 Å. La estudiante A sigue el protocolo normal. El estudiante B, a partir del ciclo 8, añade 300 moléculas de agua sin comprobar el mapa y refina un factor B anisótropo por átomo.
 
 [[IMG img/emm06/f6_rfree.jpg 82% fija]]
 

@@ -16,7 +16,7 @@
 
 ## 1.1 Dónde encaja la microscopía electrónica
 
-La microscopía electrónica (**ME**, en inglés **EM**) cubre una franja enorme de tamaños: desde células y orgánulos hasta **macromoléculas** sueltas. En la diapositiva de comparación de técnicas se ve que solapa con la microscopía óptica por arriba y con la difracción de rayos X y la RMN por abajo. Hoy, con la **criomicroscopía electrónica (crio-EM)**, llega a **resolución casi atómica** (2–4 Å) en complejos grandes.
+La microscopía electrónica (**ME**, en inglés **EM**) cubre una franja enorme de tamaños: desde células y orgánulos hasta **macromoléculas** sueltas. Comparada con otras técnicas, solapa con la microscopía óptica por arriba y con la difracción de rayos X y la RMN por abajo. Hoy, con la **criomicroscopía electrónica (crio-EM)**, llega a **resolución casi atómica** (2–4 Å) en complejos grandes.
 
 [[IMG img/emm05/d04.jpg 58%]]
 <p class="cap">Rango de tamaños de cada técnica estructural. La microscopía electrónica (recuadro rojo) va de las células (µm) a las macromoléculas (nm y Å).</p>
@@ -44,7 +44,7 @@ Un electrón acelerado a mucha velocidad tiene una λ **minúscula**. Que los el
 <p class="cap">Dualidad onda-partícula, experimento de Davisson y Germer y patrón de difracción de electrones de una aleación Ni-Mn.</p>
 
 [[IMG img/emm05/f5_lambda.jpg 100%]]
-<p class="cap">A: longitud de onda del electrón según el voltaje que lo acelera (con la corrección relativista, porque a 100 kV ya va a más de la mitad de la velocidad de la luz). A 100 kV, λ = 0,037 Å, el valor de la diapositiva 8. B: comparación de escalas. ⚠️ Cálculo propio con λ = h/p.</p>
+<p class="cap">A: longitud de onda del electrón según el voltaje que lo acelera (con la corrección relativista, porque a 100 kV ya va a más de la mitad de la velocidad de la luz). A 100 kV, λ = 0,037 Å. B: comparación de escalas.</p>
 
 Fíjate en la figura B: la λ de los electrones (0,02–0,04 Å) es **cien veces más pequeña que un enlace**. Si solo dependiera de la λ, veríamos átomos sin problema. **La resolución real la limitan otras cosas**: las **aberraciones de las lentes**, el **contraste** de la imagen y, sobre todo, el **daño por radiación** de la muestra.
 
@@ -65,10 +65,10 @@ El **cañón de electrones** tiene tres partes:
 - el **cilindro de Wehnelt**, que tiene un voltaje algo más negativo que el filamento y **estrecha el haz**;
 - un **ánodo** circular, a un voltaje muy positivo respecto al cátodo (100–300 kV), que **acelera** los electrones. El haz pasa por su agujero central.
 
-En la diapositiva, con 200 kV los electrones van a **209 000 km/s (0,7 c)** y tienen una λ de **0,0025 nm** (0,025 Å). ⚠️ Los microscopios modernos de crio-EM usan además **cañones de emisión de campo** (FEG), con un haz más coherente; no viene en las diapositivas.
+Con 200 kV, los electrones van a **209 000 km/s (0,7 c)** y tienen una λ de **0,0025 nm** (0,025 Å). Los microscopios modernos de crio-EM usan además **cañones de emisión de campo** (FEG), con un haz más coherente.
 
 <div class="warn" markdown="1">
-⚠️ **Todo va en vacío** (no lo dice la diapositiva, pero es clave): los electrones chocarían con las moléculas del aire y se dispersarían. Por eso la muestra no puede llevar agua líquida (se evaporaría en el vacío): o se **seca** (tinción negativa) o se **congela** (crio-EM). Es el problema central de la preparación de muestras (apartado 4).
+**Todo va en vacío**: los electrones chocarían con las moléculas del aire y se dispersarían. Por eso la muestra no puede llevar agua líquida (se evaporaría en el vacío): o se **seca** (tinción negativa) o se **congela** (crio-EM). Es el problema central de la preparación de muestras (apartado 4).
 
 </div>
 
@@ -102,7 +102,7 @@ Hay dos tipos de microscopio electrónico:
 | Uso en biología estructural | **Sí: es el que se usa** (tinción negativa, crio-EM, tomografía) | No (células, tejidos, materiales) |
 
 [[IMG img/emm05/c5_temsem.jpg 100% fija]]
-<p class="cap">Izquierda: la diapositiva. Derecha, en 3D: en el <b>TEM</b> el haz baja por la columna, las lentes magnéticas (anillos de cobre) lo enfocan, <b>atraviesa</b> la muestra (muy fina) y forma la imagen en el detector <b>de debajo</b>: lo que se ve es una <b>proyección</b> de todo el espesor. En el <b>SEM</b> un haz muy fino <b>barre</b> la superficie punto a punto y un detector <b>al lado</b> recoge los electrones secundarios que salen de ella: se ve el <b>relieve</b>, no el interior. ⚠️ Dibujo propio.</p>
+<p class="cap">Izquierda: esquema. Derecha, en 3D: en el <b>TEM</b> el haz baja por la columna, las lentes magnéticas (anillos de cobre) lo enfocan, <b>atraviesa</b> la muestra (muy fina) y forma la imagen en el detector <b>de debajo</b>: lo que se ve es una <b>proyección</b> de todo el espesor. En el <b>SEM</b> un haz muy fino <b>barre</b> la superficie punto a punto y un detector <b>al lado</b> recoge los electrones secundarios que salen de ella: se ve el <b>relieve</b>, no el interior.</p>
 
 <div class="examen" markdown="1">
 📌 **Ha salido en examen**: había que reconocer que la imagen era de **TEM** y no de SEM. En el temario solo se estudia el TEM. Resuelto en **EX-1**.
@@ -122,7 +122,7 @@ Cuando un electrón del haz pasa cerca de un átomo:
 
 ## 3.3 La imagen del TEM: cinco ideas clave
 
-La diapositiva 15 resume cómo se forma la imagen. Son las cinco ideas del tema:
+Cómo se forma la imagen, en cinco ideas:
 
 1. **La muestra dispersa electrones.**
 2. Las **interferencias** entre los electrones dispersados y los que pasan intactos dan una imagen de **contraste de fase** (apartado 5).
@@ -133,7 +133,7 @@ La diapositiva 15 resume cómo se forma la imagen. Son las cinco ideas del tema:
 [[IMG img/emm05/d15.jpg 55%]]
 <p class="cap">Formación de la imagen en el TEM, dispersión elástica e inelástica, y una proyección (la sombra de un objeto 3D).</p>
 
-**El daño por radiación** es el problema de fondo de toda la técnica. Para no destruir la proteína hay que usar **muy pocos electrones** (dosis baja), y con pocos electrones la imagen tiene **muchísimo ruido**: la **relación señal-ruido (SNR)** de una sola molécula es bajísima. Por eso, como dice la conclusión del tema, **los mayores problemas son el contraste y la relación señal-ruido**, y la solución es **promediar miles de imágenes** (apartado 6).
+**El daño por radiación** es el problema de fondo de toda la técnica. Para no destruir la proteína hay que usar **muy pocos electrones** (dosis baja), y con pocos electrones la imagen tiene **muchísimo ruido**: la **relación señal-ruido (SNR)** de una sola molécula es bajísima. Por eso, **los mayores problemas son el contraste y la relación señal-ruido**, y la solución es **promediar miles de imágenes** (apartado 6).
 
 # 4.Preparación de muestras <span class="ex">· ha caído en examen</span>
 
@@ -165,19 +165,19 @@ La solución moderna es **congelar** la muestra **tan rápido** que el agua no t
 
 1. Se pone un **volumen muy pequeño** (unos 3 µL) de proteína en una **rejilla** sujeta con unas **pinzas**.
 2. Se quita el exceso con papel de filtro y queda una **capa de líquido finísima** (de decenas de nm) en los agujeros de la película de soporte.
-3. Se **hunde** de golpe la rejilla en **etano líquido** (a −160 °C según la diapositiva; ⚠️ normalmente se trabaja hacia −180 °C, enfriado con nitrógeno líquido). El etano enfría mucho más rápido que el nitrógeno líquido, que al tocar la rejilla hierve y forma una capa de gas aislante.
+3. Se **hunde** de golpe la rejilla en **etano líquido** (a unos −160/−180 °C, enfriado con nitrógeno líquido). El etano enfría mucho más rápido que el nitrógeno líquido, que al tocar la rejilla hierve y forma una capa de gas aislante.
 4. La rejilla se guarda y se mete en el microscopio **siempre a temperatura de nitrógeno líquido**, con un **criosoporte** y una **estación de crio-transferencia**, para que el hielo no se caliente y cristalice.
 
 [[IMG img/emm05/d21.jpg 55%]]
 <p class="cap">Preparación de muestras para crio-EM. La rejilla con la gota se hunde en etano líquido y queda una capa fina de hielo con las partículas.</p>
 
 [[IMG img/emm05/x5_hielo_c.jpg 70% fija]]
-<p class="cap">Cómo es una muestra de crio-EM: una lámina de hielo vítreo con complejos de GroEL (amarillo) congelados en orientaciones al azar. El haz de electrones la atraviesa de arriba abajo, y cada partícula da una proyección distinta según cómo esté girada. ⚠️ Escena construida por mí con la estructura 1AON a baja resolución.</p>
+<p class="cap">Cómo es una muestra de crio-EM: una lámina de hielo vítreo con complejos de GroEL (amarillo) congelados en orientaciones al azar. El haz de electrones la atraviesa de arriba abajo, y cada partícula da una proyección distinta según cómo esté girada.</p>
 
 ## 4.4 Tinción negativa frente a crio-EM
 
 [[IMG img/emm05/c5_tincion.jpg 100% fija]]
-<p class="cap">Arriba: esquema de las dos preparaciones. Abajo: cómo se ven las micrografías, simuladas con la estructura de GroEL (1AON). En tinción negativa (A) se ven siluetas claras y nítidas. En crio-EM (B), las partículas se ven más oscuras que el fondo, con poco contraste y mucho ruido, pero con su estructura interna. ⚠️ Imágenes simuladas por mí. A la derecha, en 3D, con la β-galactosidasa (PDB 5A1A): en <b>tinción negativa</b> la sal de uranilo (bolas negras) <b>rodea</b> la proteína y se seca hasta media altura, así que se ve su molde, no su interior; en <b>crio-EM</b> la proteína está entera, en su forma nativa, dentro de una capa de <b>hielo vítreo</b> (bolas azules, agua sin cristalizar). ⚠️ Dibujo propio.</p>
+<p class="cap">Arriba: esquema de las dos preparaciones. Abajo: cómo se ven las micrografías, simuladas con la estructura de GroEL (1AON). En tinción negativa (A) se ven siluetas claras y nítidas. En crio-EM (B), las partículas se ven más oscuras que el fondo, con poco contraste y mucho ruido, pero con su estructura interna.</p>
 
 | | **Tinción negativa** | **Crio-EM** |
 |---|---|---|
@@ -232,7 +232,7 @@ Al **desenfocar** la lente objetivo (unos pocos **µm**), las proteínas en hiel
 <p class="cap">Serie de desenfoque de la ferritina sobre película de carbono de 5 nm, a 100 kV, de −4,8 µm a +4,0 µm. Cerca del foco (~0 µm) casi no se ve nada; lejos del foco, sí.</p>
 
 [[IMG img/emm05/f5_desenfoque.jpg 100%]]
-<p class="cap">Lo mismo con GroEL vista desde arriba (imágenes simuladas a 300 kV). Fila de arriba: sin ruido; de abajo: con el ruido de una imagen real de dosis baja. En foco no se distingue del fondo; a 1,5–3 µm se ve el anillo de 7 subunidades; a 5 µm se ve bien la forma, pero los detalles finos se han perdido. ⚠️ Simulación propia.</p>
+<p class="cap">Lo mismo con GroEL vista desde arriba (imágenes simuladas a 300 kV). Fila de arriba: sin ruido; de abajo: con el ruido de una imagen real de dosis baja. En foco no se distingue del fondo; a 1,5–3 µm se ve el anillo de 7 subunidades; a 5 µm se ve bien la forma, pero los detalles finos se han perdido.</p>
 
 ## 5.5 La función de transferencia de contraste (CTF)
 
@@ -253,7 +253,7 @@ La posición de los ceros depende del **desenfoque**: más desenfoque → oscila
 <p class="cap">Dos CTF distintas dan dos imágenes distintas del mismo elefante. Abajo, los anillos de Thon de tres micrografías.</p>
 
 [[IMG img/emm05/f5_ctf.jpg 100%]]
-<p class="cap">A: CTF calculada a 300 kV para dos desenfoques: oscila, tiene ceros (frecuencias que no se ven) y se amortigua. B y C: anillos de Thon que darían. Con más desenfoque, los anillos están más juntos. ⚠️ Cálculo propio (Cs = 2,7 mm, 7 % de contraste de amplitud).</p>
+<p class="cap">A: CTF calculada a 300 kV para dos desenfoques: oscila, tiene ceros (frecuencias que no se ven) y se amortigua. B y C: anillos de Thon que darían. Con más desenfoque, los anillos están más juntos.</p>
 
 <div class="warn" markdown="1">
 **Lo que tienes que saber de la CTF** (sin fórmulas): el microscopio no transmite igual todos los detalles; hay tamaños que **no se ven** (ceros) y otros que salen **invertidos**. Se trabaja **desenfocado** para tener contraste, con **varios desenfoques**, y luego el ordenador **corrige la CTF** antes de promediar. Lo marca el PLAN de repaso como algo que se puede **saltar** en detalle.
@@ -269,14 +269,14 @@ Cada partícula del hielo está en una **orientación distinta**, y la imagen de
 <p class="cap">El haz atraviesa la muestra vitrificada, se obtienen proyecciones 2D de partículas en distintas orientaciones y, a partir de ellas, el mapa 3D y el modelo atómico.</p>
 
 [[IMG img/emm05/x5_groel.jpg 100%]]
-<p class="cap">GroEL (14 subunidades en dos anillos de 7) y sus proyecciones. Desde arriba se ve un anillo con simetría 7; de lado, una «caja» con bandas horizontales. Son la misma molécula vista desde dos direcciones. ⚠️ Estructura 1AON (sin GroES) y proyecciones calculadas por mí.</p>
+<p class="cap">GroEL (14 subunidades en dos anillos de 7) y sus proyecciones. Desde arriba se ve un anillo con simetría 7; de lado, una «caja» con bandas horizontales. Son la misma molécula vista desde dos direcciones.</p>
 
 ## 6.2 El ruido y el promediado
 
 Como la dosis tiene que ser baja (daño por radiación), **una sola partícula es casi todo ruido**. La solución es **promediar**: si se suman N imágenes **iguales** (misma orientación, bien alineadas), la señal se suma N veces y el ruido solo √N veces, así que la **relación señal-ruido mejora como √N**.
 
 [[IMG img/emm05/f5_promedio.jpg 100%]]
-<p class="cap">GroEL de perfil (simulado). Con una partícula (N = 1) casi no se ve nada; con 10 se intuye la forma; con 100 se ve bien, y con 1000 es casi igual que la señal real. ⚠️ Simulación propia.</p>
+<p class="cap">GroEL de perfil (simulado). Con una partícula (N = 1) casi no se ve nada; con 10 se intuye la forma; con 100 se ve bien, y con 1000 es casi igual que la señal real.</p>
 
 ## 6.3 El procesado paso a paso
 
@@ -292,7 +292,7 @@ El procesado de partículas aisladas (*single-particle analysis*, con una vaca c
 <p class="cap">Criba de partículas y reconstrucción 3D. Imágenes sin procesar → alinear y clasificar → promedios de clases 2D → modelo 3D inicial → proyecciones → reconstrucción del modelo 3D.</p>
 
 [[IMG img/emm05/f5_clases2d.jpg 76%]]
-<p class="cap">De partículas sueltas a clases 2D, con GroEL simulada: arriba, una partícula de cada vista tal como sale en la micrografía; abajo, la clase 2D (promedio de ~300 partículas con la misma orientación). ⚠️ Simulación propia.</p>
+<p class="cap">De partículas sueltas a clases 2D, con GroEL simulada: arriba, una partícula de cada vista tal como sale en la micrografía; abajo, la clase 2D (promedio de ~300 partículas con la misma orientación).</p>
 
 [[IMG img/emm05/d34.jpg 55%]]
 <p class="cap">Promedios de clases 2D del canal iónico TRPV1. Cada recuadro es una vista distinta (desde arriba, de lado, inclinada).</p>
@@ -320,18 +320,18 @@ No vale cualquier partícula. En el núcleo icosaédrico de la **piruvato deshid
 [[IMG img/emm05/d40.jpg 58%]]
 <p class="cap">El ribosoma por crio-EM a lo largo del tiempo. Subunidad 50S y ribosoma 70S a 25 Å (1987–1995), 14,9 Å (1998), 7,5 Å (2000), 5,7 Å (2005) y 2,9 Å; ribosoma 80S humano (Khatter <i>et al.</i> 2015).</p>
 
-En 30 años se pasó de **25 Å** (una mancha) a **menos de 3 Å** (cadenas laterales). Según la conclusión del tema, se debe a **la nueva generación de detectores** (cámaras de detección directa de electrones, que permiten además corregir el movimiento de la muestra), **la mejora de la óptica** y **el desarrollo del software**. ⚠️ Por esto se dio el **Premio Nobel de Química de 2017** a Dubochet, Frank y Henderson (no lo dice la diapositiva).
+En 30 años se pasó de **25 Å** (una mancha) a **menos de 3 Å** (cadenas laterales). Se debe a **la nueva generación de detectores** (cámaras de detección directa de electrones, que permiten además corregir el movimiento de la muestra), **la mejora de la óptica** y **el desarrollo del software**. Por esto se dio el **Premio Nobel de Química de 2017** a Dubochet, Frank y Henderson.
 
 ## 6.7 Cómo se mide la resolución: la curva FSC
 
-⚠️ **Esto no está en las diapositivas**, pero sale en **todos** los papers de crio-EM. Las partículas se dividen al azar en **dos mitades** y se hace un mapa con cada una (**dos medios mapas independientes**, el método *gold standard*). Luego se comparan los dos mapas **para cada tamaño de detalle**: la **correlación de capas de Fourier (FSC)**.
+Sale en **todos** los papers de crio-EM. Las partículas se dividen al azar en **dos mitades** y se hace un mapa con cada una (**dos medios mapas independientes**, el método *gold standard*). Luego se comparan los dos mapas **para cada tamaño de detalle**: la **correlación de capas de Fourier (FSC)**.
 
 - A **frecuencias bajas** (detalles grandes) los dos mapas coinciden: **FSC ≈ 1**.
 - A **frecuencias altas** (detalles finos) hay más ruido que señal, cada mapa tiene su propio ruido y no coinciden: **FSC → 0**.
 - La **resolución** es la frecuencia a la que la FSC cae por debajo de **0,143** (el criterio que se usa con medios mapas). Antes se usaba **0,5**, que es más estricto.
 
 [[IMG img/emm05/f5_fsc.jpg 76%]]
-<p class="cap">Curvas FSC calculadas con dos medios mapas de β-galactosidasa (6CVM) con ruido. El mapa bueno cruza 0,143 a 2,7 Å; el peor, a 4,0 Å. ⚠️ Cálculo propio; un mapa real se hace con partículas, no añadiendo ruido.</p>
+<p class="cap">Curvas FSC calculadas con dos medios mapas de β-galactosidasa (6CVM) con ruido. El mapa bueno cruza 0,143 a 2,7 Å; el peor, a 4,0 Å.</p>
 
 <div class="warn" markdown="1">
 **Ojo con dos cosas al leer un paper:**
@@ -343,7 +343,7 @@ En 30 años se pasó de **25 Å** (una mancha) a **menos de 3 Å** (cadenas late
 ## 6.8 Qué se ve a cada resolución
 
 [[IMG img/emm05/x5_res.jpg 100%]]
-<p class="cap">Mapa de densidad (malla azul) de un fragmento de lisozima (residuos 1–40, dos hélices) calculado a cuatro resoluciones, con el modelo atómico dentro. ⚠️ Mapas calculados por mí a partir de 1LYZ.</p>
+<p class="cap">Mapa de densidad (malla azul) de un fragmento de lisozima (residuos 1–40, dos hélices) calculado a cuatro resoluciones, con el modelo atómico dentro.</p>
 
 | Resolución | Qué se ve | Qué se puede hacer |
 |---|---|---|
@@ -359,7 +359,7 @@ En 30 años se pasó de **25 Å** (una mancha) a **menos de 3 Å** (cadenas late
 En la **tomografía** (crio-ET) no se promedian moléculas distintas: se toman **imágenes de la misma zona** de la muestra **inclinándola** poco a poco (por ejemplo de −60° a +60°, de 2° en 2°) y con esas proyecciones se reconstruye en 3D **ese trozo concreto**. Es como un TAC de la muestra.
 
 [[IMG img/emm05/c5_tomo.jpg 100% fija]]
-<p class="cap">Izquierda: la diapositiva. Derecha, en 3D: la <b>misma muestra</b> (las bolas rojas son las partículas dentro del hielo) se inclina a −60°, 0° y +60° bajo el haz, que siempre baja vertical. En cada inclinación las partículas se proyectan en otra posición; juntando todas las proyecciones se reconstruye el volumen. No se puede pasar de unos ±60–70°, porque la muestra se vuelve demasiado gruesa: por eso falta información (la «cuña perdida»). ⚠️ Dibujo propio.</p>
+<p class="cap">Izquierda: esquema. Derecha, en 3D: la <b>misma muestra</b> (las bolas rojas son las partículas dentro del hielo) se inclina a −60°, 0° y +60° bajo el haz, que siempre baja vertical. En cada inclinación las partículas se proyectan en otra posición; juntando todas las proyecciones se reconstruye el volumen. No se puede pasar de unos ±60–70°, porque la muestra se vuelve demasiado gruesa: por eso falta información (la «cuña perdida»).</p>
 
 **Para qué sirve:** para objetos que **no son todos iguales** (virus pleomórficos, orgánulos, el interior de una **célula**). Se ven las macromoléculas **en su contexto celular (*in situ*)**. Si en el tomograma aparecen muchas copias de un mismo complejo, se pueden recortar y promediar (**promediado de subtomogramas**) para mejorar la resolución.
 
@@ -367,7 +367,7 @@ En la **tomografía** (crio-ET) no se promedian moléculas distintas: se toman *
 <p class="cap">Tomografía y análisis <i>in situ</i> del ensamblaje de rotavirus dentro de células infectadas, con promediado de subtomogramas de los intermedios (TLP inmaduro, SLP, DLP y DLP con envoltura).</p>
 
 <div class="warn" markdown="1">
-⚠️ **Limitaciones** (no vienen en las diapositivas): no se puede inclinar la muestra hasta 90° (la rejilla se interpone y el hielo se vuelve muy grueso), así que **faltan las proyecciones de los ángulos altos** (la **cuña perdida**, *missing wedge*) y el mapa sale estirado en la dirección del haz. Además, cada inclinación recibe dosis, así que el **ruido es mayor** que en partículas aisladas. Las células enteras son demasiado gruesas y hay que cortarlas en láminas finas con un haz de iones (**cryo-FIB**).
+**Limitaciones**: no se puede inclinar la muestra hasta 90° (la rejilla se interpone y el hielo se vuelve muy grueso), así que **faltan las proyecciones de los ángulos altos** (la **cuña perdida**, *missing wedge*) y el mapa sale estirado en la dirección del haz. Además, cada inclinación recibe dosis, así que el **ruido es mayor** que en partículas aisladas. Las células enteras son demasiado gruesas y hay que cortarlas en láminas finas con un haz de iones (**cryo-FIB**).
 </div>
 
 [[IMG img/emm05/d46.jpg 55%]]
@@ -382,10 +382,10 @@ Las **proteínas de membrana** tienden a colocarse **en un mismo plano**, el de 
 [[IMG img/emm05/d42.jpg 55%]]
 <p class="cap">Formación de cristales 2D de transportadores, canales y receptores. Solubilización con detergentes → mezcla con lípidos → cristales 2D.</p>
 
-Con un cristal 2D se combina **imagen y difracción de electrones**: las moléculas están todas en la misma orientación y repetidas miles de veces, así que el promediado es muy eficaz. Se ha usado con la **bacteriorrodopsina**, la **lactosa permeasa**, el complejo IV con citocromo c y la **ATP sintasa de Na⁺** de *Ilyobacter tartaricus*. ⚠️ La bacteriorrodopsina fue la primera proteína de membrana cuya estructura se vio, por cristalografía electrónica (Henderson y Unwin, 1975).
+Con un cristal 2D se combina **imagen y difracción de electrones**: las moléculas están todas en la misma orientación y repetidas miles de veces, así que el promediado es muy eficaz. Se ha usado con la **bacteriorrodopsina**, la **lactosa permeasa**, el complejo IV con citocromo c y la **ATP sintasa de Na⁺** de *Ilyobacter tartaricus*. La bacteriorrodopsina fue la primera proteína de membrana cuya estructura se vio, por cristalografía electrónica (Henderson y Unwin, 1975).
 
 [[IMG img/emm05/c5_cristal2d.jpg 100% fija]]
-<p class="cap">Cristal 2D del componente F0 (el anillo c) de la ATP sintasa de Na⁺: micrografía, mapa de proyección con los anillos y estructura. A la derecha, qué es un cristal 2D: <b>una sola capa</b> de proteína de membrana con las moléculas ordenadas en una red, aquí trímeros de <b>bacteriorrodopsina</b> como en la membrana púrpura (⚠️ dibujo propio con el PDB 1C3W y su simetría; la membrana púrpura real es una red parecida).</p>
+<p class="cap">Cristal 2D del componente F0 (el anillo c) de la ATP sintasa de Na⁺: micrografía, mapa de proyección con los anillos y estructura. A la derecha, qué es un cristal 2D: <b>una sola capa</b> de proteína de membrana con las moléculas ordenadas en una red, aquí trímeros de <b>bacteriorrodopsina</b> como en la membrana púrpura (</p>
 
 ## 8.2 Filtrado de la imagen con la transformada de Fourier
 
@@ -418,7 +418,7 @@ En la imagen de un cristal 2D, la red regular es invisible entre el ruido. Pero 
 [[IMG img/emm05/d47.jpg 52%]]
 
 <div class="idea" markdown="1">
-**Las cuatro conclusiones del profesor**, que valen como respuesta de «fundamento»: (1) la microscopía electrónica se basa en **los mismos principios que la óptica**, pero la imagen se genera por la **dispersión de electrones**; (2) los mayores problemas son el **contraste** y la **relación señal-ruido**; (3) la resolución está limitada por el **daño por radiación** y la metodología; (4) los **nuevos detectores**, la **óptica** y el **software** han convertido la crio-EM en una técnica excelente en biología estructural.
+**Las cuatro conclusiones del tema**, que valen como respuesta de «fundamento»: (1) la microscopía electrónica se basa en **los mismos principios que la óptica**, pero la imagen se genera por la **dispersión de electrones**; (2) los mayores problemas son el **contraste** y la **relación señal-ruido**; (3) la resolución está limitada por el **daño por radiación** y la metodología; (4) los **nuevos detectores**, la **óptica** y el **software** han convertido la crio-EM en una técnica excelente en biología estructural.
 </div>
 
 # 10.Ejercicios de examen resueltos
@@ -447,7 +447,7 @@ La figura muestra una micrografía electrónica de la chaperonina **GroEL** de *
 
 # 11.Ejercicios propuestos: papers reales, formato de examen
 
-Como en el examen nunca ha salido una gráfica de microscopía, estos ejercicios copian la **forma** de las preguntas de otras técnicas («Un grupo de investigadores…», fundamento + interpretación + consistencia con otra técnica). Las figuras son las **originales** de papers de acceso abierto con licencia **CC BY**. El **P5** usa figuras calculadas por mí y va marcado. Los papers también tienen errores: hay apartados para encontrarlos (sobre todo en el **P2**).
+Como en el examen nunca ha salido una gráfica de microscopía, estos ejercicios copian la **forma** de las preguntas de otras técnicas («Un grupo de investigadores…», fundamento + interpretación + consistencia con otra técnica). Las figuras son las **originales** de papers de acceso abierto con licencia **CC BY**. El **P5** usa figuras simuladas. Los papers también tienen errores: hay apartados para encontrarlos (sobre todo en el **P2**).
 
 ##### P1 · Los péptidos p3 del Alzheimer: TEM y CD
 
@@ -552,14 +552,14 @@ La **lisozima** (14 kDa) es la proteína más estudiada por rayos X, pero nunca 
 ##### P5 · Leer una curva FSC y elegir el mapa (figuras simuladas)
 
 <div class="enun" markdown="1">
-⚠️ **Figuras calculadas por mí** (no son de un paper), para practicar la lectura de una FSC. Un grupo de investigadores ha procesado dos conjuntos de datos de crio-EM de la **β-galactosidasa** (465 kDa, tetrámero). La figura 1 muestra las curvas **FSC** entre medios mapas independientes de los dos mapas resultantes. La figura 2 muestra cómo se ve un mismo fragmento de proteína a distintas resoluciones.
+Un grupo de investigadores ha procesado dos conjuntos de datos de crio-EM de la **β-galactosidasa** (465 kDa, tetrámero). La figura 1 muestra las curvas **FSC** entre medios mapas independientes de los dos mapas resultantes. La figura 2 muestra cómo se ve un mismo fragmento de proteína a distintas resoluciones.
 </div>
 
 [[IMG img/emm05/f5_fsc.jpg 64%]]
-<p class="cap">Figura 1 del ejercicio (la del apartado 6.7). ⚠️ Calculada por mí.</p>
+<p class="cap">Figura 1 del ejercicio (la del apartado 6.7).</p>
 
 [[IMG img/emm05/x5_res.jpg 90%]]
-<p class="cap">Figura 2 del ejercicio (la del apartado 6.8). ⚠️ Calculada por mí con la lisozima.</p>
+<p class="cap">Figura 2 del ejercicio (la del apartado 6.8).</p>
 
 **5.1.** ¿Qué resolución tiene cada mapa? ¿Por qué se usa el umbral 0,143 y no 0,5? ¿Qué resolución daría cada mapa con el criterio 0,5? **(0,75 puntos)**
 
@@ -571,7 +571,7 @@ La **lisozima** (14 kDa) es la proteína más estudiada por rayos X, pero nunca 
 
 # 12.Soluciones de los ejercicios propuestos
 
-Cada apartado lleva una **«Respuesta de 10»**, escrita como la pondrías en el examen. Lo que no sale ni en las diapositivas ni en el paper va marcado con ⚠️.
+Cada apartado lleva una **«Respuesta de 10»**, escrita como la pondrías en el examen.
 
 ###### P1 · Péptidos p3
 
@@ -583,27 +583,27 @@ Cada apartado lleva una **«Respuesta de 10»**, escrita como la pondrías en el
 
 **1.4. Respuesta de 10:** Una **clase 2D** es el **promedio** de muchas partículas que tienen la **misma orientación** (y forma), alineadas entre sí. Al promediar N imágenes, la señal se suma y el ruido se compensa: la **relación señal-ruido mejora como √N**, y se ven detalles (el canal central del anillo) que en una partícula suelta no se distinguen. **Limitaciones:** con **~150 partículas** la mejora es pequeña (√150 ≈ 12 veces) y puede haber **sesgo** (si se eligen las partículas a mano, se pueden «crear» formas por alineamiento de ruido); además, la **tinción negativa** solo da la **silueta** del molde de sal, puede **aplastar** o deformar oligómeros pequeños y no deja ver el interior. Un canal de 1–2 nm está en el límite de lo que resuelve. Son anillos **probables**, no una estructura.
 
-**1.5. Respuesta de 10:** **Crio-EM** (de partículas aisladas o, en la membrana, **tomografía crio-ET**), con los oligómeros **hidratados** en hielo vítreo, sin tinción, para ver la densidad del propio péptido. Mejor aún, **insertados en membranas** (liposomas o **nanodiscos**), que es donde formarían el poro. Habría que recoger muchas más partículas (cientos de miles) y separar las distintas especies por **clasificación 2D y 3D**, porque los oligómeros son heterogéneos. ⚠️ Los autores citan que ya lo hicieron con Aβ₄₂ por crio-EM y crio-ET. Los poros también se pueden estudiar funcionalmente por patch-clamp (lo hacen en el paper: conductancias de ~200 pS).
+**1.5. Respuesta de 10:** **Crio-EM** (de partículas aisladas o, en la membrana, **tomografía crio-ET**), con los oligómeros **hidratados** en hielo vítreo, sin tinción, para ver la densidad del propio péptido. Mejor aún, **insertados en membranas** (liposomas o **nanodiscos**), que es donde formarían el poro. Habría que recoger muchas más partículas (cientos de miles) y separar las distintas especies por **clasificación 2D y 3D**, porque los oligómeros son heterogéneos. Los autores citan que ya lo hicieron con Aβ₄₂ por crio-EM y crio-ET. Los poros también se pueden estudiar funcionalmente por patch-clamp (lo hacen en el paper: conductancias de ~200 pS).
 
 ###### P2 · CgeA
 
-**2.1. Respuesta de 10:** El **SEC-MALS** (Tema 2) mide la **masa molar absoluta** de lo que sale de la columna, sin depender de la forma. El pico principal (≈ 27 min) tiene una masa casi **constante de 84 kDa** a lo largo del pico (una sola especie). La CgeA tiene 133 residuos: ⚠️ ≈ **15 kDa** por subunidad (≈ 17 kDa con la cola de His, cálculo mío con ~110 Da por residuo). 84/15 ≈ 5,6, es decir, unas **6 subunidades**: un **hexámero**. El pequeño pico anterior (≈ 25 min) es una especie mayor, minoritaria (agregados u oligómeros de hexámeros).
+**2.1. Respuesta de 10:** El **SEC-MALS** (Tema 2) mide la **masa molar absoluta** de lo que sale de la columna, sin depender de la forma. El pico principal (≈ 27 min) tiene una masa casi **constante de 84 kDa** a lo largo del pico (una sola especie). La CgeA tiene 133 residuos: ≈ **15 kDa** por subunidad (≈ 17 kDa con la cola de His, con ~110 Da por residuo). 84/15 ≈ 5,6, es decir, unas **6 subunidades**: un **hexámero**. El pequeño pico anterior (≈ 25 min) es una especie mayor, minoritaria (agregados u oligómeros de hexámeros).
 
 **2.2. Respuesta de 10:** La tinción negativa muestra **partículas sueltas, homogéneas**, de **~10 nm**, con forma de **anillo** o **rosquilla** con un **poro central** (recuadro). Las clases 2D de crio-EM muestran **dos tipos de vista**: anillos con **simetría de 6** (vista desde arriba) y formas **rectangulares** (vista de lado, el anillo de canto). En la tinción negativa se ven casi solo anillos porque la partícula, plana, **se apoya sobre su cara** en la película de carbono al secarse: **orientación preferente**. En crio-EM, en hielo, las partículas están más **al azar** y aparecen vistas laterales, imprescindibles para reconstruir en 3D. Es **consistente** con el SEC-MALS: un anillo de **6 subunidades** con simetría C6.
 
-**2.3. Respuesta de 10:** Lo que **no se ve** en un mapa de crio-EM es lo que **no tiene una posición fija** en todas las partículas: al promediar miles de partículas, una parte **flexible** está en un sitio distinto en cada una y su densidad se **difumina** hasta desaparecer. Las hélices N-terminales están unidas al núcleo por **bucles flexibles** (AlphaFold les da **pLDDT bajo**, poca confianza) y el bucle 110–114 está en la superficie: los dos son **flexibles o desordenados**. La estrategia del disulfuro **no funcionó del todo**: mejoró la calidad global del mapa (de ~6 a 3,05 Å), pero las hélices N-terminales **siguen sin verse** (en amarillo en el modelo de AlphaFold, fuera del mapa; solo hay una densidad débil, la flecha), y los autores reconocen que **el disulfuro no se ve** en el mapa. ⚠️ Es posible que no se forme, o que las hélices sigan moviéndose. Es como los residuos «que faltan» en un cristal (Tema 6).
+**2.3. Respuesta de 10:** Lo que **no se ve** en un mapa de crio-EM es lo que **no tiene una posición fija** en todas las partículas: al promediar miles de partículas, una parte **flexible** está en un sitio distinto en cada una y su densidad se **difumina** hasta desaparecer. Las hélices N-terminales están unidas al núcleo por **bucles flexibles** (AlphaFold les da **pLDDT bajo**, poca confianza) y el bucle 110–114 está en la superficie: los dos son **flexibles o desordenados**. La estrategia del disulfuro **no funcionó del todo**: mejoró la calidad global del mapa (de ~6 a 3,05 Å), pero las hélices N-terminales **siguen sin verse** (en amarillo en el modelo de AlphaFold, fuera del mapa; solo hay una densidad débil, la flecha), y los autores reconocen que **el disulfuro no se ve** en el mapa. Es posible que no se forme, o que las hélices sigan moviéndose. Es como los residuos «que faltan» en un cristal (Tema 6).
 
 **2.4. Respuesta de 10:** A **~6–7 Å** solo se ven la **forma** del hexámero y, como mucho, las hélices como cilindros: no se puede construir un modelo atómico (por eso usaron AlphaFold). A **3,05 Å** se ve la **cadena principal** y las **cadenas laterales** grandes, así que se puede construir el **modelo atómico** y ver las **interacciones**: los enlaces de hidrógeno entre Ser84 y Thr82 de una subunidad y Glu127 de la vecina alrededor del poro, y las interacciones **hidrofóbicas** y de **apilamiento π-π** entre subunidades. Y se ve que la Thr112 (la que se glicosila) queda en la superficie expuesta del hexámero.
 
-**2.5. Respuesta de 10:** **6,08 Å y 6,8 Å no son lo mismo**: es una errata en una de las dos partes del paper. Se comprueba con la **curva FSC** (Supplementary Fig. S1) y la tabla de datos (Table S2): la resolución es la frecuencia a la que la FSC entre medios mapas cruza **0,143**. Sobre la masa: 84 kDa entre 6 da **14 kDa por subunidad**, que cuadra con los 133 residuos **sin** la cola de His, pero la proteína se purificó con una cola de His N-terminal (≈ 2–3 kDa más por subunidad, ⚠️ si no se cortó). Con la cola, un hexámero pesaría ~100 kDa. Hay que comprobar si se cortó la cola y comparar con la masa teórica; o el SEC-MALS subestima la masa (por ejemplo, por un mal valor de dn/dc), o la muestra es una mezcla con algo de pentámero. Además, en la figura 1A la curva de masa a la izquierda (≈ 22–24 min) baja de 300 a 150 kDa y es muy ruidosa: es la **zona sin proteína** (señal baja) y no debería representarse.
+**2.5. Respuesta de 10:** **6,08 Å y 6,8 Å no son lo mismo**: es una errata en una de las dos partes del paper. Se comprueba con la **curva FSC** (Supplementary Fig. S1) y la tabla de datos (Table S2): la resolución es la frecuencia a la que la FSC entre medios mapas cruza **0,143**. Sobre la masa: 84 kDa entre 6 da **14 kDa por subunidad**, que cuadra con los 133 residuos **sin** la cola de His, pero la proteína se purificó con una cola de His N-terminal (≈ 2–3 kDa más por subunidad, si no se cortó). Con la cola, un hexámero pesaría ~100 kDa. Hay que comprobar si se cortó la cola y comparar con la masa teórica; o el SEC-MALS subestima la masa (por ejemplo, por un mal valor de dn/dc), o la muestra es una mezcla con algo de pentámero. Además, en la figura 1A la curva de masa a la izquierda (≈ 22–24 min) baja de 300 a 150 kDa y es muy ruidosa: es la **zona sin proteína** (señal baja) y no debería representarse.
 
 ###### P3 · Orientación preferente
 
-**3.1. Respuesta de 10:** Cada imagen de crio-EM es una **proyección 2D** de la partícula a lo largo del haz. Para reconstruir el objeto 3D hacen falta proyecciones desde **todas las direcciones** (como en un TAC): cada proyección aporta información sobre un «corte» del objeto en el espacio de Fourier, y solo con muchas orientaciones distintas se llena todo el espacio. Si las partículas tienen **orientación preferente** (se pegan a la interfase aire-agua siempre por la misma cara), faltan vistas: el mapa queda **mal muestreado** en algunas direcciones, sale **estirado o con artefactos** (rayas) en esa dirección, con resolución **anisótropa** (buena en unas direcciones y mala en otras), y a veces ni siquiera se puede reconstruir. Lo dice la diapositiva: **cuanto más amplio sea el rango de ángulos, más fidedigna será la reconstrucción 3D**.
+**3.1. Respuesta de 10:** Cada imagen de crio-EM es una **proyección 2D** de la partícula a lo largo del haz. Para reconstruir el objeto 3D hacen falta proyecciones desde **todas las direcciones** (como en un TAC): cada proyección aporta información sobre un «corte» del objeto en el espacio de Fourier, y solo con muchas orientaciones distintas se llena todo el espacio. Si las partículas tienen **orientación preferente** (se pegan a la interfase aire-agua siempre por la misma cara), faltan vistas: el mapa queda **mal muestreado** en algunas direcciones, sale **estirado o con artefactos** (rayas) en esa dirección, con resolución **anisótropa** (buena en unas direcciones y mala en otras), y a veces ni siquiera se puede reconstruir. Por eso, **cuanto más amplio sea el rango de ángulos, más fidedigna será la reconstrucción 3D**.
 
 **3.2. Respuesta de 10:** El **50S** (d, arriba) es el peor: casi toda la gráfica está **en blanco** (orientaciones sin ninguna partícula) y las partículas se concentran en **unas pocas manchas**: SCF\* = **0,42**. La **hemaglutinina** (e) tiene una preferencia clara por las vistas de **arriba y abajo** (franjas rojas en la parte alta y baja), SCF\* = 0,60. El **proteasoma** (c) prefiere las **vistas laterales** (la banda roja en elevación ≈ 0), pero tiene partículas en todas las orientaciones: SCF\* = 0,89. Lo sufre menos porque tiene **simetría D7**: cada partícula aporta 14 vistas equivalentes, y con muy pocas orientaciones distintas ya se cubren todas. El 50S **no tiene simetría** (C1) y necesita todas las vistas de verdad.
 
-**3.3. Respuesta de 10:** En el **50S** el tratamiento redistribuye las partículas por casi todas las orientaciones: el SCF\* sube de **0,42 a 0,90** y la resolución mejora algo (**3,5 → 3,4 Å**), y según los autores desaparecen los artefactos del mapa. En el **proteasoma**, el SCF\* sube de 0,89 a 0,97 (el reparto ya era bueno), pero la resolución **no mejora** (2,6 → 2,8 Å; ⚠️ puede deberse a que el hielo queda algo más grueso, menos partículas u otras diferencias entre muestras). En la **hemaglutinina** no funciona: el SCF\* casi no cambia (**0,60 → 0,58**) y la resolución empeora un poco (2,9 → 3,0 Å); según los autores, porque al estar líquida la muestra las partículas **vuelven a pegarse** a la interfase en su orientación preferida. **No mejora siempre:** ayuda mucho cuando faltan vistas por completo (50S), poco cuando la distribución ya era aceptable, y nada si la proteína se readsorbe enseguida.
+**3.3. Respuesta de 10:** En el **50S** el tratamiento redistribuye las partículas por casi todas las orientaciones: el SCF\* sube de **0,42 a 0,90** y la resolución mejora algo (**3,5 → 3,4 Å**), y según los autores desaparecen los artefactos del mapa. En el **proteasoma**, el SCF\* sube de 0,89 a 0,97 (el reparto ya era bueno), pero la resolución **no mejora** (2,6 → 2,8 Å; puede deberse a que el hielo queda algo más grueso, menos partículas u otras diferencias entre muestras). En la **hemaglutinina** no funciona: el SCF\* casi no cambia (**0,60 → 0,58**) y la resolución empeora un poco (2,9 → 3,0 Å); según los autores, porque al estar líquida la muestra las partículas **vuelven a pegarse** a la interfase en su orientación preferida. **No mejora siempre:** ayuda mucho cuando faltan vistas por completo (50S), poco cuando la distribución ya era aceptable, y nada si la proteína se readsorbe enseguida.
 
 **3.4. Respuesta de 10:** **Inclinar la rejilla** en el microscopio (por ejemplo 30–40°) al tomar las imágenes, para ver la misma partícula desde otro ángulo (con el inconveniente de que el hielo parece más grueso y el desenfoque varía en la imagen). Otras opciones citadas en el paper: añadir **detergentes** o proteínas pequeñas que tapen la interfase aire-agua, usar soportes de **grafeno** u **óxido de grafeno**, **vitrificar más rápido** para que las partículas no lleguen a la interfase, o unir un **Fab o un nanocuerpo** que cambie la cara que se pega.
 
@@ -611,9 +611,9 @@ Cada apartado lleva una **«Respuesta de 10»**, escrita como la pondrías en el
 
 **4.1. Respuesta de 10:** Una proteína de 14 kDa es muy **pequeña** (~3 nm) y está hecha de átomos ligeros: en el hielo da **muy poco contraste**, y con la dosis baja (daño por radiación) su imagen queda enterrada en el ruido. Así no se puede **localizar** la partícula en la micrografía ni, sobre todo, **determinar su orientación** al alinearla: sin orientaciones fiables no hay reconstrucción 3D. Por eso menos del 3,5 % de las estructuras del EMDB son de menos de 100 kDa (según los autores). El andamio de dos nanocuerpos unidos covalentemente forma un complejo **más grande** (~60 kDa, con dos lisozimas), **rígido** y con una forma **asimétrica y reconocible** (en «V»), así que las partículas se ven y se pueden alinear; las lisozimas «van de pasajeras».
 
-**4.2. Respuesta de 10:** Es la **curva FSC** (correlación de capas de Fourier) *gold standard*: las partículas se dividen en **dos mitades independientes**, se hace un mapa con cada una y se calcula su correlación para cada **frecuencia espacial** (cada tamaño de detalle). A frecuencias bajas (detalles grandes) los dos mapas coinciden (FSC ≈ 1); a frecuencias altas el ruido domina y la correlación cae a 0. La **resolución** es la frecuencia a la que la FSC cruza el umbral **0,143** (línea discontinua). El mapa completo tiene **3,53 Å** y el refinamiento local sobre la lisozima, **3,16 Å**. ⚠️ En la figura el eje X no está rotulado (frecuencia espacial, Å⁻¹).
+**4.2. Respuesta de 10:** Es la **curva FSC** (correlación de capas de Fourier) *gold standard*: las partículas se dividen en **dos mitades independientes**, se hace un mapa con cada una y se calcula su correlación para cada **frecuencia espacial** (cada tamaño de detalle). A frecuencias bajas (detalles grandes) los dos mapas coinciden (FSC ≈ 1); a frecuencias altas el ruido domina y la correlación cae a 0. La **resolución** es la frecuencia a la que la FSC cruza el umbral **0,143** (línea discontinua). El mapa completo tiene **3,53 Å** y el refinamiento local sobre la lisozima, **3,16 Å**. En la figura el eje X no está rotulado (frecuencia espacial, Å⁻¹).
 
-**4.3. Respuesta de 10:** El complejo **no es totalmente rígido**: las dos mitades pueden **oscilar** un poco una respecto de la otra (los autores lo miden con un análisis de variabilidad 3D). Si se alinea la partícula entera, las partes que se mueven se emborronan. Con una **máscara** sobre una sola lisozima y su nanocuerpo, el programa alinea solo esa parte, y su densidad sale más nítida (**3,16 Å** frente a 3,53 Å). La **clasificación 3D en 8 clases** de tamaño parecido (10–14 % cada una) con mapas casi iguales indica **heterogeneidad continua** (pequeños movimientos), no estados bien distintos; los autores se quedan con las mejores clases (233 961 partículas de 1,27 millones iniciales). Es lo de la diapositiva 39: **calidad mejor que cantidad**.
+**4.3. Respuesta de 10:** El complejo **no es totalmente rígido**: las dos mitades pueden **oscilar** un poco una respecto de la otra (los autores lo miden con un análisis de variabilidad 3D). Si se alinea la partícula entera, las partes que se mueven se emborronan. Con una **máscara** sobre una sola lisozima y su nanocuerpo, el programa alinea solo esa parte, y su densidad sale más nítida (**3,16 Å** frente a 3,53 Å). La **clasificación 3D en 8 clases** de tamaño parecido (10–14 % cada una) con mapas casi iguales indica **heterogeneidad continua** (pequeños movimientos), no estados bien distintos; los autores se quedan con las mejores clases (233 961 partículas de 1,27 millones iniciales). **Calidad mejor que cantidad**.
 
 **4.4. Respuesta de 10:** A **3,2 Å** se ve la **cadena principal** con sus hélices y la mayoría de **cadenas laterales** (los recuadros de los residuos 21–40 y 87–110), y se puede **construir el modelo atómico**; incluso se identifican interacciones en la interfase (con un ion cloruro, en rojo). La **cristalografía de rayos X** (Tema 6) da la lisozima a **resolución mucho mayor** (< 1 Å, cristaliza muy bien). El interés de hacerla por crio-EM es **demostrar el método**: si funciona con una proteína de 14 kDa, se puede aplicar a proteínas pequeñas **que no cristalizan** o a varias proteínas a la vez (con los heteroDiGb), sin necesidad de cristales.
 

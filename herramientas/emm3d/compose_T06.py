@@ -25,7 +25,7 @@ row('c6_cristal', [(P('x6_molecula'), '1. Una molécula\n(ubiquitina)'), (P('x6_
 row('c6_gota', [(P('x6_gota'), 'Gota colgante (difusión de vapor)'), (S('d14'), 'Lo que pasa en la gota: diagrama de fases')])
 row('c6_bragg', [(P('x6_bragg3d'), 'En 3D: el haz «rebota» en planos paralelos de átomos')], h=3.4)
 row('c6_difrac', [(P('x6_difrac'), 'El experimento: haz → cristal que gira → detector')], h=4.4)
-row('c6_ewald', [(P('x6_ewald'), 'Esfera de Ewald en 3D'), (S('d35'), 'La misma idea en la diapositiva')])
+row('c6_ewald', [(P('x6_ewald'), 'Esfera de Ewald en 3D'), (S('d35'), 'La misma idea en 2D')])
 row('c6_res', [(P(f'x6_res_{r}'), t) for r, t in [('1.0', '1,0 Å: átomos sueltos\ny el hueco del anillo'), ('1.5', '1,5 Å: aún se ve\nel agujero del anillo'), ('2.5', '2,5 Å: anillo macizo,\ncadena lateral clara'), ('3.5', '3,5 Å: «tubo» con bultos;\nla Tyr apenas se distingue')]], h=3.6)
 row('c6_mapas', [(P('x6_mapas_antes'), 'A. Primer modelo: sin ligando y con la Gln192 mal'), (P('x6_mapas_despues'), 'B. Modelo corregido')], h=4.2)
 row('c6_bfac', [(J('f6_bfactor'), ''), (P('x6_bput'), 'En 3D: grosor y color = factor B\n(azul rígido · rojo móvil)')], h=4.2)

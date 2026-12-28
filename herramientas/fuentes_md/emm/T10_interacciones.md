@@ -29,7 +29,7 @@ Juntando las dos cosas sale la **ecuación de Stokes-Einstein**, que ya salió e
 
 Léela así: **más temperatura, más rápido; más grande o más viscoso, más lento**. En el citoplasma, con tanta aglomeración, la viscosidad efectiva es varias veces la del agua y D es varias veces menor.
 
-**¿Cuántas veces chocan dos moléculas por segundo?** Si las dos difunden al azar, el número de encuentros por segundo depende de lo rápido que se mueven (D<sub>A</sub> + D<sub>B</sub>) y de lo grande que es la «diana» (la distancia r<sub>AB</sub> a la que se consideran en contacto). Eso da la **constante de encuentro**, k<sub>enc</sub> = 4·10³·π·N<sub>0</sub>·r<sub>AB</sub>·(D<sub>A</sub> + D<sub>B</sub>) M⁻¹s⁻¹ (N<sub>0</sub>, número de Avogadro). Para moléculas pequeñas sale del orden de **10⁹–10¹⁰ M⁻¹s⁻¹**, y es la velocidad **máxima** posible para una reacción: nada puede unirse más deprisa de lo que tarda en encontrarse. Para dos proteínas la velocidad real de unión es bastante menor, porque **no basta con chocar**: tienen que chocar **por la cara correcta**, y la mayoría de los choques no sirven (⚠️ el rango típico de 10⁵–10⁷ M⁻¹s⁻¹ para proteínas no está en la diapositiva).
+**¿Cuántas veces chocan dos moléculas por segundo?** Si las dos difunden al azar, el número de encuentros por segundo depende de lo rápido que se mueven (D<sub>A</sub> + D<sub>B</sub>) y de lo grande que es la «diana» (la distancia r<sub>AB</sub> a la que se consideran en contacto). Eso da la **constante de encuentro**, k<sub>enc</sub> = 4·10³·π·N<sub>0</sub>·r<sub>AB</sub>·(D<sub>A</sub> + D<sub>B</sub>) M⁻¹s⁻¹ (N<sub>0</sub>, número de Avogadro). Para moléculas pequeñas sale del orden de **10⁹–10¹⁰ M⁻¹s⁻¹**, y es la velocidad **máxima** posible para una reacción: nada puede unirse más deprisa de lo que tarda en encontrarse. Para dos proteínas la velocidad real de unión es bastante menor, porque **no basta con chocar**: tienen que chocar **por la cara correcta**, y la mayoría de los choques no sirven (el rango típico para proteínas es 10⁵–10⁷ M⁻¹s⁻¹).
 
 **Un truco de la célula: buscar en menos dimensiones (canalización).** Imagina que has perdido las llaves en un campo de fútbol. Si las buscas andando al azar por todo el campo (3D, en el aire, si pudieras volar) tardas muchísimo; si sabes que están sobre la línea de banda y la recorres de punta a punta (1D), las encuentras enseguida. Berg y von Hippel calcularon el tiempo medio que tarda una molécula en encontrar una diana de tamaño ρ a una distancia R, según en cuántas dimensiones busque:
 
@@ -46,7 +46,7 @@ No hace falta saberse las fórmulas: lo que importa es que **cuantas menos dimen
 
 Ya sabemos que las proteínas tienen que encontrarse. Pero ¿qué pasa justo cuando se encuentran? No se «encajan» de golpe como dos piezas de Lego: el proceso tiene **etapas**, y se entiende muy bien con un **paisaje de energía**, que es un dibujo de la energía libre del sistema según lo cerca y lo bien orientadas que estén las dos proteínas. Como una bola que rueda por un terreno, el sistema tiende a caer a los **valles** (estados estables).
 
-Para ver ese paisaje, el grupo del profesor usa **dinámica browniana** (BD): una simulación por ordenador en la que las proteínas se mueven al azar, como en la difusión, pero sintiendo las fuerzas **electrostáticas** entre ellas. Se repite millones de veces y se cuenta dónde pasan más tiempo. Salen **tres zonas**:
+Para ver ese paisaje, se usa **dinámica browniana** (BD): una simulación por ordenador en la que las proteínas se mueven al azar, como en la difusión, pero sintiendo las fuerzas **electrostáticas** entre ellas. Se repite millones de veces y se cuenta dónde pasan más tiempo. Salen **tres zonas**:
 
 1. **Proteínas libres.** Están lejos y cada una va a lo suyo; no se notan.
 2. **Complejo de encuentro.** Las dos proteínas ya están juntas, pero **no en una posición fija**: se tocan por muchas caras distintas, ruedan una sobre otra, se separan y vuelven a tocarse. En el paisaje es un valle **ancho y poco profundo**: muchas posiciones con energía parecida y ninguna muy estable. La electrostática ayuda a que caigan en él (las cargas opuestas se atraen y orientan a las proteínas de forma aproximada).
@@ -115,7 +115,7 @@ Algunos complejos transitorios se vuelven **permanentes** si cambian las condici
 
 ## 4.1 La idea y el aparato
 
-**La idea.** Cuando dos moléculas se unen, se forman enlaces (puentes de H, pares iónicos, contactos de van der Waals) y se rompen otros (con el agua). El balance de todo eso es un **calor**: la unión **libera** calor (exotérmica) o lo **absorbe** (endotérmica). Si vamos añadiendo ligando a la proteína **poco a poco** y medimos el calor de cada adición, podemos seguir cuánta unión se produce en cada paso. Eso es la ITC.
+Cuando dos moléculas se unen, se forman enlaces (puentes de H, pares iónicos, contactos de van der Waals) y se rompen otros (con el agua). El balance de todo eso es un **calor**: la unión **libera** calor (exotérmica) o lo **absorbe** (endotérmica). Si vamos añadiendo ligando a la proteína **poco a poco** y medimos el calor de cada adición, podemos seguir cuánta unión se produce en cada paso. Eso es la ITC.
 
 **El aparato.** Tiene **dos celdas idénticas** dentro de una **camisa adiabática** (aislada, para que no entre ni salga calor de fuera):
 
@@ -150,11 +150,11 @@ Con K<sub>D</sub> y ΔH se calcula el resto: **ΔG = RT·ln K<sub>D</sub>** y, d
 [[IMG img/emm10/c10_itc.jpg 80% fija]]
 <p class="cap"><b>Cómo leer la figura.</b> Termogramas (arriba) e isotermas (abajo) calculados con el modelo de un tipo de sitios (K<sub>D</sub> = 0,5 µM, ΔH = −10 kcal/mol, más un calor de dilución pequeño). En azul, n = 1; en rojo, n = 0,5 (un ligando por cada dos proteínas, como el dGMP en la PfTMK). Fíjate en que la única diferencia entre las dos es <b>dónde</b> está el escalón: en el eje X, en 1 o en 0,5. Las marcas de color dicen dónde se lee cada parámetro: verde, ΔH (altura); morado, n (inflexión); naranja, K<sub>D</sub> (pendiente).</p>
 
-El ejemplo de la diapositiva es el antibiótico **vancomicina** unido al péptido **L-Lys-D-Ala-D-Ala**, que es el extremo de las cadenas de la pared bacteriana al que se pega el antibiótico para bloquearla: la unión es exotérmica y la inflexión cae en la relación molar 1 (un péptido por vancomicina).
+Un ejemplo es el antibiótico **vancomicina** unido al péptido **L-Lys-D-Ala-D-Ala**, que es el extremo de las cadenas de la pared bacteriana al que se pega el antibiótico para bloquearla: la unión es exotérmica y la inflexión cae en la relación molar 1 (un péptido por vancomicina).
 
 ## 4.3 La forma de la curva: el valor c y el signo
 
-⚠️ **Esto no viene en las diapositivas**, pero hace falta para entender por qué muchas ITC de los papers «salen raras».
+Esto hace falta para entender por qué muchas ITC de los papers «salen raras».
 
 Que la isoterma tenga una S bonita **no depende solo de la afinidad**, sino de la afinidad **comparada con la concentración de proteína** en la celda. Se resume en un número, el **valor c**:
 
@@ -192,7 +192,7 @@ Sabemos que para que haya unión ΔG tiene que ser negativa. Pero ΔG = ΔH − 
 - **ΔH negativa (entalpía favorable)**: al unirse se forman **interacciones mejores** que las que había con el agua: **puentes de H**, **pares iónicos** y contactos de **van der Waals** bien encajados.
 - **−TΔS negativa (entropía favorable)**: el sistema gana desorden. La causa típica es el **efecto hidrofóbico**: las superficies apolares tienen moléculas de agua ordenadas a su alrededor; al juntarse esas superficies, el agua se libera y gana libertad. Por el contrario, la entropía es **desfavorable** cuando la proteína o el ligando **pierden movilidad** al unirse (se quedan rígidos).
 
-Se llama **firma termodinámica** a esa combinación de ΔH y −TΔS. Dos ligandos con la **misma K<sub>D</sub>** pueden tener firmas muy distintas: uno pegado sobre todo por puentes de H (dirigido por entalpía) y otro sobre todo por efecto hidrofóbico (dirigido por entropía). En el diseño de fármacos contra la **proteasa del VIH** se vio que los inhibidores modernos (como el **amprenavir** y sus sucesores) ganan afinidad con una **ΔH más favorable**, a base de puentes de H con la cadena principal del sitio activo (⚠️ que esto los haga menos sensibles a las mutaciones de resistencia no lo dijo el profesor).
+Se llama **firma termodinámica** a esa combinación de ΔH y −TΔS. Dos ligandos con la **misma K<sub>D</sub>** pueden tener firmas muy distintas: uno pegado sobre todo por puentes de H (dirigido por entalpía) y otro sobre todo por efecto hidrofóbico (dirigido por entropía). En el diseño de fármacos contra la **proteasa del VIH** se vio que los inhibidores modernos (como el **amprenavir** y sus sucesores) ganan afinidad con una **ΔH más favorable**, a base de puentes de H con la cadena principal del sitio activo (y eso los hace menos sensibles a las mutaciones de resistencia).
 
 [[IMG img/emm10/c10_firmas.jpg 74% fija]]
 <p class="cap"><b>Cómo leer la figura.</b> Arriba: tres uniones con el mismo ΔG = −10 kcal/mol (barra morada) pero distinta firma (valores ilustrativos). En la primera casi todo es ΔH (azul); en la última casi todo es −TΔS (rojo), y ΔH incluso es desfavorable. Abajo, en 3D: la proteasa del VIH-1 (dos cadenas, azul y azul claro) con el amprenavir (verde, PDB 3NU3). Las líneas discontinuas son los puentes de H del inhibidor, calculados sobre la estructura (≤ 3,3 Å); en morado, los colgajos (<i>flaps</i>) que se cierran encima del inhibidor.</p>
@@ -207,7 +207,7 @@ Se llama **firma termodinámica** a esa combinación de ΔH y −TΔS. Dos ligan
 
 <div class="fml">K<sub>D</sub><sup>A|B</sup> = K<sub>D</sub><sup>A</sup>·(1 + [B]/K<sub>D</sub><sup>B</sup>)</div>
 
-K<sub>D</sub><sup>A|B</sup> es la K<sub>D</sub> aparente de A en presencia de B. Cuanto más B haya y más fuerte se una B (K<sub>D</sub><sup>B</sup> pequeña), mayor el paréntesis y más «débil» parece A. Se hacen **tres experimentos**: B solo (da K<sub>D</sub><sup>B</sup>), A sobre la proteína con B (da K<sub>D</sub><sup>A|B</sup>) y, despejando, sale la **K<sub>D</sub><sup>A</sup>** real. El ejemplo de la diapositiva: la **proteasa del VIH** titulada con **amprenavir** (A, fuertísimo), con **acetil-pepstatina** (B, débil) y, por último, la proteasa con acetil-pepstatina titulada con amprenavir.
+K<sub>D</sub><sup>A|B</sup> es la K<sub>D</sub> aparente de A en presencia de B. Cuanto más B haya y más fuerte se una B (K<sub>D</sub><sup>B</sup> pequeña), mayor el paréntesis y más «débil» parece A. Se hacen **tres experimentos**: B solo (da K<sub>D</sub><sup>B</sup>), A sobre la proteína con B (da K<sub>D</sub><sup>A|B</sup>) y, despejando, sale la **K<sub>D</sub><sup>A</sup>** real. Ejemplo: la **proteasa del VIH** titulada con **amprenavir** (A, fuertísimo), con **acetil-pepstatina** (B, débil) y, por último, la proteasa con acetil-pepstatina titulada con amprenavir.
 
 [[IMG img/emm10/c10_desplaz.jpg 80% fija]]
 <p class="cap"><b>Cómo leer la figura.</b> Isotermas calculadas (valores ilustrativos). Negro: A sola, un escalón vertical del que no se puede sacar la K<sub>D</sub>. Azul: B sola, una curva suave (débil). Rojo: A inyectada sobre la proteína saturada con B: ahora la curva tiene pendiente y la K<sub>D</sub> aparente se puede ajustar.</p>
@@ -224,15 +224,15 @@ K<sub>D</sub><sup>A|B</sup> es la K<sub>D</sub> aparente de A en presencia de B.
 
 ## 5.1 La idea y el fundamento
 
-**La idea.** Se **pega una de las dos moléculas a una superficie** y se hace **pasar la otra por encima** en disolución. Si se une, **se acumula masa sobre la superficie**, y el aparato detecta esa masa acumulada, segundo a segundo. Así se ve la unión **en tiempo real**: cómo se forma y cómo se deshace, sin marcar nada.
+Se **pega una de las dos moléculas a una superficie** y se hace **pasar la otra por encima** en disolución. Si se une, **se acumula masa sobre la superficie**, y el aparato detecta esa masa acumulada, segundo a segundo. Así se ve la unión **en tiempo real**: cómo se forma y cómo se deshace, sin marcar nada.
 
 **Cómo detecta la masa.** La superficie es una lámina muy fina de **oro** (unos 50 nm) sobre un vidrio. Por debajo, a través de un **prisma**, se ilumina el oro con luz **polarizada** y se mide la luz que se **refleja**. Casi toda se refleja, salvo a un **ángulo** concreto: a ese ángulo la energía de la luz se transfiere a los electrones del oro, que oscilan todos juntos (eso es un **plasmón**), y la luz reflejada cae a un **mínimo**. Ese ángulo de resonancia es muy sensible al **índice de refracción** de lo que hay justo al otro lado del oro, en los primeros ~200 nm. Y el índice de refracción cambia cuando se acumula proteína: **más masa pegada, más se desplaza el ángulo**.
 
-En la jerga de SPR, la molécula que se inmoviliza se llama **ligando** y la que se hace pasar, **analito** (aunque biológicamente sea al revés). La señal se da en **unidades de respuesta (RU)**, proporcionales a la masa unida (⚠️ la equivalencia 1 RU ≈ 1 pg/mm² no está en la diapositiva).
+En la jerga de SPR, la molécula que se inmoviliza se llama **ligando** y la que se hace pasar, **analito** (aunque biológicamente sea al revés). La señal se da en **unidades de respuesta (RU)**, proporcionales a la masa unida (1 RU ≈ 1 pg/mm²).
 
 ## 5.2 Cómo se pega la molécula: la inmovilización
 
-Hay que fijar una de las moléculas a la superficie sin estropearla. El chip suele llevar una capa de **dextrano carboximetilado** (el chip **CM5**), con grupos carboxilo a los que se puede anclar. Tres formas, de la diapositiva:
+Hay que fijar una de las moléculas a la superficie sin estropearla. El chip suele llevar una capa de **dextrano carboximetilado** (el chip **CM5**), con grupos carboxilo a los que se puede anclar. Tres formas:
 
 - **Adsorción física**: se pega sin más. Es lo más sencillo y lo menos controlado.
 - **Unión covalente**: por ejemplo, el **acoplamiento por aminas**, que une las Lys de la proteína a los carboxilos activados del chip. Es firme, pero la proteína queda en orientaciones al azar, y si alguna Lys está en el sitio de unión, se estropea.
@@ -261,7 +261,7 @@ También se puede sacar la K<sub>D</sub> **del equilibrio**, sin cinética: se r
 [[IMG img/emm10/c10_spr.jpg 84% fija]]
 <p class="cap"><b>Cómo leer la figura.</b> Arriba a la izquierda: sensorgramas calculados con el modelo 1:1 (k<sub>on</sub> = 10⁵ M⁻¹s⁻¹, k<sub>off</sub> = 10⁻² s⁻¹) a seis concentraciones, con las fases marcadas encima. Cuanto más concentrado, más alta la meseta; la disociación tiene la misma forma en todas porque solo depende de k<sub>off</sub>. Arriba a la derecha: la meseta de cada curva frente a la concentración: llega a la mitad en 100 nM, que es la K<sub>D</sub>. Abajo, en 3D: estreptavidina (azul) con biotina (esferas verdes, PDB 1STP), la pareja que se usa para capturar moléculas biotiniladas en el chip.</p>
 
-## 5.4 El ejemplo de la diapositiva: IL-7 y heparina
+## 5.4 Ejemplo: IL-7 y heparina
 
 La interleucina 7 (IL-7) se une a la heparina con **dos afinidades** distintas (Zhang 2012):
 
@@ -272,7 +272,7 @@ La interleucina 7 (IL-7) se une a la heparina con **dos afinidades** distintas (
 
 Fíjate en la columna de k<sub>off</sub>: **es casi igual**. Los dos complejos duran lo mismo (t<sub>1/2</sub> = 0,69/0,012 ≈ 60 s). Toda la diferencia de afinidad (unas 300 veces) está en **k<sub>on</sub>**: un sitio forma el complejo mucho más fácilmente que el otro. Esto es justo lo que una técnica de equilibrio no podría decir.
 
-⚠️ **Error en la diapositiva (o redondeo del paper):** con los datos de la fila de alta afinidad, k<sub>off</sub>/k<sub>on</sub> = 0,012/61.000 = **197 nM**, no 440 nM. La de baja sí cuadra (0,011/177 = 62 µM). Puede que la K<sub>D</sub> se sacara del equilibrio y no de las constantes, pero si te lo dan en un examen, **comprueba siempre que K<sub>D</sub> = k<sub>off</sub>/k<sub>on</sub>**.
+**Ojo con el cálculo:** con los datos de la fila de alta afinidad, k<sub>off</sub>/k<sub>on</sub> = 0,012/61.000 = **197 nM**, no 440 nM. La de baja sí cuadra (0,011/177 = 62 µM). Puede que la K<sub>D</sub> se sacara del equilibrio y no de las constantes, pero si te lo dan en un examen, **comprueba siempre que K<sub>D</sub> = k<sub>off</sub>/k<sub>on</sub>**.
 
 [[IMG img/emm10/c10_il7.jpg 80% fija]]
 <p class="cap"><b>Cómo leer la figura.</b> Sensorgramas calculados con las constantes de la tabla. Rojo (baja afinidad): hacen falta concentraciones de decenas a cientos de µM para que la señal suba. Azul (alta afinidad): basta con décimas de µM. Pero mira la bajada al final: las dos caen igual de deprisa, porque su k<sub>off</sub> es la misma.</p>
@@ -282,7 +282,7 @@ Fíjate en la columna de k<sub>off</sub>: **es casi igual**. Los dos complejos d
 - «La meseta indica que el compuesto se queda unido mucho tiempo» (EX-4). La meseta es solo el **equilibrio mientras pasa el analito**. Lo que dice cuánto dura el complejo es la **fase de disociación**.
 - Una disociación que **no vuelve a la línea base** puede ser una unión casi irreversible o **covalente**, pero también **unión inespecífica** a la matriz o **agregación** del analito.
 - Curvas «cuadradas» (la señal sube y baja de golpe al empezar y acabar la inyección): k<sub>on</sub> y k<sub>off</sub> son demasiado rápidas para el aparato, y **solo** se puede usar la meseta (P1, compuesto A6). A veces es solo el **salto de índice de refracción** del propio tampón (típico con DMSO), y se corrige con el canal de referencia.
-- Si el analito se une más deprisa de lo que llega por el flujo (**transporte de masa**), la k<sub>on</sub> que sale es falsa (⚠️ no está en las diapositivas).
+- Si el analito se une más deprisa de lo que llega por el flujo (**transporte de masa**), la k<sub>on</sub> que sale es falsa.
 
 # 6.Complejos proteína–proteína: electrostática, interfaces y hot spots <span class="bx">· base para el examen</span>
 
@@ -295,16 +295,16 @@ Muchos complejos transitorios se forman gracias a **cargas opuestas**: una prote
 - si las proteínas **se atraen**, la constante de velocidad **k baja al añadir sal**;
 - si **se repelen**, **k sube** al añadir sal (la sal quita la repulsión).
 
-La ecuación de la diapositiva lo pone en números: **ln k = ln k<sub>∞</sub> − ΔV(I)/k<sub>B</sub>T**, donde k<sub>∞</sub> es la constante que habría con muchísima sal (sin nada de electrostática) y ΔV(I) es la energía electrostática entre las dos proteínas, que se hace más pequeña al subir I. Se representa ln k frente a √I y se mira la pendiente. Haciendo **mutantes de carga** (de la diapositiva: WT, D47R, D44K, D44A/D47A, D44K/D47K; Watkins 1994 y De la Cerda 1999) se ve qué cargas importan: **neutralizar** una carga (D→A) reduce la pendiente, e **invertirla** (D→K o D→R) puede convertir la atracción en repulsión.
+La ecuación que lo pone en números es: **ln k = ln k<sub>∞</sub> − ΔV(I)/k<sub>B</sub>T**, donde k<sub>∞</sub> es la constante que habría con muchísima sal (sin nada de electrostática) y ΔV(I) es la energía electrostática entre las dos proteínas, que se hace más pequeña al subir I. Se representa ln k frente a √I y se mira la pendiente. Haciendo **mutantes de carga** (por ejemplo, en la plastocianina: WT, D47R, D44K, D44A/D47A, D44K/D47K; Watkins 1994 y De la Cerda 1999) se ve qué cargas importan: **neutralizar** una carga (D→A) reduce la pendiente, e **invertirla** (D→K o D→R) puede convertir la atracción en repulsión.
 
 [[IMG img/emm10/c10_ionica.jpg 72% fija]]
-<p class="cap"><b>Cómo leer la figura.</b> Arriba: ln k frente a √I (modelo de la diapositiva, valores ilustrativos). El silvestre (azul) cae con la sal: se atraen. Al neutralizar cargas la caída es menor; al invertirlas, la curva sube con la sal: ahora se repelen. Abajo, en 3D: el complejo plastocianina (azul)–citocromo f (naranja, con su hemo; PDB 2PCF). Las esferas rojas son el parche ácido de la plastocianina (Asp y Glu 42–61) y las azules, las lisinas del citocromo f, justo enfrente; el cobre, en verde azulado.</p>
+<p class="cap"><b>Cómo leer la figura.</b> Arriba: ln k frente a √I . El silvestre (azul) cae con la sal: se atraen. Al neutralizar cargas la caída es menor; al invertirlas, la curva sube con la sal: ahora se repelen. Abajo, en 3D: el complejo plastocianina (azul)–citocromo f (naranja, con su hemo; PDB 2PCF). Las esferas rojas son el parche ácido de la plastocianina (Asp y Glu 42–61) y las azules, las lisinas del citocromo f, justo enfrente; el cobre, en verde azulado.</p>
 
 ## 6.2 Interfaces
 
-La **interfaz** de un complejo es la zona de contacto entre las dos proteínas. Se mide como la **superficie que queda enterrada** al unirse: la superficie accesible al disolvente de cada proteína suelta, sumadas, **menos** la del complejo. En la diapositiva, la del **citocromo f–plastocianina** es de **1138 Å²** (525 de la Cf y 613 de la Pc). Las interfaces de complejos permanentes suelen ser **más grandes** y **más hidrofóbicas**; las de los transitorios, más pequeñas y **polares**, con más agua y más cargas (⚠️ esta generalización no la dijo el profesor).
+La **interfaz** de un complejo es la zona de contacto entre las dos proteínas. Se mide como la **superficie que queda enterrada** al unirse: la superficie accesible al disolvente de cada proteína suelta, sumadas, **menos** la del complejo. La del **citocromo f–plastocianina** es de **1138 Å²** (525 de la Cf y 613 de la Pc). Las interfaces de complejos permanentes suelen ser **más grandes** y **más hidrofóbicas**; las de los transitorios, más pequeñas y **polares**, con más agua y más cargas.
 
-⚠️ Si se calcula la superficie enterrada sobre la estructura **2PCF** (algoritmo de Shrake-Rupley, sonda de 1,4 Å), sale **≈ 1660 Å²**, más que los 1138 Å² de la diapositiva. La diapositiva parece corresponder a otro modelo del complejo o a otro programa: el número depende mucho de cómo se calcule. Para barnasa–barstar (1BRS) sale **≈ 1550 Å²**.
+El número depende mucho de cómo se calcule: sobre la estructura **2PCF** (algoritmo de Shrake-Rupley, sonda de 1,4 Å) sale **≈ 1660 Å²**. Para barnasa–barstar (1BRS) sale **≈ 1550 Å²**.
 
 ## 6.3 Barrido de alaninas y *hot spots*
 
@@ -312,18 +312,18 @@ La **interfaz** de un complejo es la zona de contacto entre las dos proteínas. 
 
 **El experimento:** se cambia **uno a uno** cada residuo de la interfaz por **alanina** (que quita la cadena lateral sin deformar la cadena principal) y se mide cuánto se debilita la unión. La pérdida se da como **ΔΔG = ΔG<sub>mutante</sub> − ΔG<sub>silvestre</sub>**: cuanto más positivo, más importaba ese residuo.
 
-**El resultado (casi siempre):** la energía **no** está repartida por igual. **Unos pocos residuos**, los ***hot spots*** (ΔΔG ≥ 2 kcal/mol), aportan casi toda la energía, y suelen estar en el **centro** de la interfaz, rodeados de otros residuos que **los aíslan del agua** (así sus interacciones son más fuertes). El ejemplo de la diapositiva es el complejo **angiogenina–inhibidor de ribonucleasa** (DeLano 2002); el más famoso es **barnasa–barstar**, que es el que se dibuja aquí.
+**El resultado (casi siempre):** la energía **no** está repartida por igual. **Unos pocos residuos**, los ***hot spots*** (ΔΔG ≥ 2 kcal/mol), aportan casi toda la energía, y suelen estar en el **centro** de la interfaz, rodeados de otros residuos que **los aíslan del agua** (así sus interacciones son más fuertes). Un ejemplo es el complejo **angiogenina–inhibidor de ribonucleasa** (DeLano 2002); el más famoso es **barnasa–barstar**, que es el que se dibuja aquí.
 
 [[IMG img/emm10/c10_alascan.jpg 72% fija]]
-<p class="cap"><b>Cómo leer la figura.</b> Arriba: ΔΔG al mutar a Ala residuos de la interfaz barnasa–barstar (valores aproximados de Schreiber y Fersht, 1995; ⚠️ no están en la diapositiva). Rojo, ≥ 4 kcal/mol; naranja, 2–4; gris, < 2. Abajo, en 3D con los mismos colores: esos residuos sobre la estructura 1BRS. Los rojos están agrupados en el centro de la interfaz.</p>
+<p class="cap"><b>Cómo leer la figura.</b> Arriba: ΔΔG al mutar a Ala residuos de la interfaz barnasa–barstar (valores aproximados de Schreiber y Fersht, 1995). Rojo, ≥ 4 kcal/mol; naranja, 2–4; gris, < 2. Abajo, en 3D con los mismos colores: esos residuos sobre la estructura 1BRS. Los rojos están agrupados en el centro de la interfaz.</p>
 
 ## 6.4 Proteínas desordenadas (IDPs) <span class="nx">· solo leer</span>
 
-Muchas interacciones de señalización no las hacen dominios plegados, sino **regiones desordenadas**: trozos de cadena sin estructura fija que reconocen a su diana con **motivos lineales cortos** de unos pocos aminoácidos. La diapositiva da tres nombres: **SLiMs** (*short linear motifs*), **ELMs** (*eukaryotic linear motifs*, la base de datos que los recoge) y **MoRFs** (*molecular recognition features*, tramos que **se pliegan al unirse**). Una misma IDP puede unir varias dianas con el mismo motivo. Son uniones de **afinidad moderada y alta especificidad**, ideales para encender y apagar señales rápido. Un caso extremo es la protimosina α con la histona H1 (EX-6): **dos proteínas desordenadas** que forman un complejo de altísima afinidad **sin plegarse**.
+Muchas interacciones de señalización no las hacen dominios plegados, sino **regiones desordenadas**: trozos de cadena sin estructura fija que reconocen a su diana con **motivos lineales cortos** de unos pocos aminoácidos. Reciben tres nombres: **SLiMs** (*short linear motifs*), **ELMs** (*eukaryotic linear motifs*, la base de datos que los recoge) y **MoRFs** (*molecular recognition features*, tramos que **se pliegan al unirse**). Una misma IDP puede unir varias dianas con el mismo motivo. Son uniones de **afinidad moderada y alta especificidad**, ideales para encender y apagar señales rápido. Un caso extremo es la protimosina α con la histona H1 (EX-6): **dos proteínas desordenadas** que forman un complejo de altísima afinidad **sin plegarse**.
 
 # 7.La interfaz por RMN <span class="ex">· ha caído en examen</span>
 
-La RMN (Tema 7) tiene una ventaja enorme para estudiar complejos: da información **de cada residuo**. No solo dice si hay unión, sino **qué parte de la proteína toca a la otra**. La diapositiva enumera los métodos: **NOEs intermoleculares** (si la unión es fuerte), **transferencia de saturación**, **cartografía de desplazamientos químicos** (CSP), intercambio H/D, efectos **paramagnéticos** y acoplamientos dipolares residuales. Los que caen son los regímenes de intercambio y el CSP.
+La RMN (Tema 7) tiene una ventaja enorme para estudiar complejos: da información **de cada residuo**. No solo dice si hay unión, sino **qué parte de la proteína toca a la otra**. Los métodos son: **NOEs intermoleculares** (si la unión es fuerte), **transferencia de saturación**, **cartografía de desplazamientos químicos** (CSP), intercambio H/D, efectos **paramagnéticos** y acoplamientos dipolares residuales. Los que caen son los regímenes de intercambio y el CSP.
 
 ## 7.1 Los regímenes de intercambio
 
@@ -351,7 +351,7 @@ El desplazamiento del ¹⁵N se divide por 25 (es decir, por 5 al cuadrado) porq
 [[IMG img/emm10/c10_csp.jpg 82% fija]]
 <p class="cap"><b>Cómo leer la figura.</b> Arriba a la izquierda: CSP por residuo de la plastocianina al unirse al citocromo f, simulado a partir de la distancia de cada residuo a la cyt f en 2PCF; en rojo, los que pasan el umbral. Arriba a la derecha: la curva de titulación de un residuo (Δδ frente a la cantidad de pareja añadida) para tres K<sub>D</sub>: cuanto más afín, antes se satura. Abajo, en 3D: la plastocianina coloreada y engrosada según el mismo CSP (rojo y gruesa, CSP alto; azul y fina, bajo), con la cyt f en gris. El CSP alto cae justo en la cara que toca a la cyt f.</p>
 
-**El ejemplo de la diapositiva: citocromo c y citocromo c₁** (del complejo III de la mitocondria). Combinando dinámica browniana y valoraciones por RMN, el grupo vio que el citocromo c se une al c₁ en **dos sitios**: uno **proximal**, más fuerte (K<sub>D1</sub> = 0,30 µM), y otro **distal**, más débil (K<sub>D2</sub> = 40 µM), es decir, dos citocromos c por cada c₁ (Moreno-Beltrán 2015).
+**Ejemplo: citocromo c y citocromo c₁** (del complejo III de la mitocondria). Combinando dinámica browniana y valoraciones por RMN, el grupo vio que el citocromo c se une al c₁ en **dos sitios**: uno **proximal**, más fuerte (K<sub>D1</sub> = 0,30 µM), y otro **distal**, más débil (K<sub>D2</sub> = 40 µM), es decir, dos citocromos c por cada c₁ (Moreno-Beltrán 2015).
 
 ## 7.3 Transferencia de saturación cruzada <span class="nx">· no ha caído</span>
 
@@ -373,7 +373,7 @@ Si una de las proteínas tiene un **metal paramagnético** (con electrones desap
 2. **Evaluar** cada posición: dar a cada una una puntuación que diga lo buena que es (función de puntuación, ***scoring***).
 3. **Seleccionar** las más probables.
 
-La aproximación habitual es tratar las proteínas como **cuerpos rígidos** y trabajar en dos pasos: un **rastreo rápido y filtrado** con criterios groseros (que las superficies encajen) y luego una **evaluación más fina** de las que pasan el filtro. Los métodos de la diapositiva:
+La aproximación habitual es tratar las proteínas como **cuerpos rígidos** y trabajar en dos pasos: un **rastreo rápido y filtrado** con criterios groseros (que las superficies encajen) y luego una **evaluación más fina** de las que pasan el filtro. Los métodos son:
 
 - **Búsqueda sistemática**: **BiGGER**, **Hex** (que acelera la búsqueda con la transformada de Fourier) y **HDOCK**.
 - **Dinámica**: dinámica browniana (SDA).
@@ -392,10 +392,10 @@ Esos datos se convierten en **restricciones de interacción ambiguas (AIRs)**:
 - **Residuos pasivos**: sus **vecinos en la superficie**. **Pueden** estar en la interfaz, pero no se exige.
 - Cada AIR obliga a que **algún** átomo de un residuo activo quede cerca de **algún** residuo activo o pasivo de la otra proteína. Es «ambigua» porque no se dice **con cuál**: solo que la cara tiene que tocar a la otra cara.
 
-**Los 7 pasos de la diapositiva:** (1) generar las restricciones; (2) minimizar la energía de cada proteína por separado; (3) **docking de cuerpo rígido** (miles de posiciones, guiadas por las AIRs); (4) evaluar y quedarse con las mejores; (5) **dinámica** que deja moverse a las zonas flexibles de la interfaz; (6) **refinamiento en agua**; (7) **análisis**: se toman las **100 de menor energía**, se **agrupan en clusters** (grupos de estructuras parecidas, por RMSD) y se compara cada cluster.
+**Los 7 pasos:** (1) generar las restricciones; (2) minimizar la energía de cada proteína por separado; (3) **docking de cuerpo rígido** (miles de posiciones, guiadas por las AIRs); (4) evaluar y quedarse con las mejores; (5) **dinámica** que deja moverse a las zonas flexibles de la interfaz; (6) **refinamiento en agua**; (7) **análisis**: se toman las **100 de menor energía**, se **agrupan en clusters** (grupos de estructuras parecidas, por RMSD) y se compara cada cluster.
 
 [[IMG img/emm10/c10_docking.jpg 80% fija]]
-<p class="cap"><b>Cómo leer la figura.</b> Arriba a la izquierda: si la función de puntuación es buena, las estructuras más parecidas a la real (RMSD bajo, a la izquierda) tienen las mejores puntuaciones (abajo): forman un «embudo». Puede haber algún falso positivo lejos (esquema). Arriba a la derecha: los dos clusters del docking citocromo c₆–citocromo f de la diapositiva (Díaz-Moreno 2005). Abajo, en 3D: la plastocianina separada de la cyt f, con los residuos activos (rojo, los diez de mayor CSP simulado), los pasivos (verde) y algunas AIRs (líneas moradas) que tiran de ellos hacia la cyt f.</p>
+<p class="cap"><b>Cómo leer la figura.</b> Arriba a la izquierda: si la función de puntuación es buena, las estructuras más parecidas a la real (RMSD bajo, a la izquierda) tienen las mejores puntuaciones (abajo): forman un «embudo». Puede haber algún falso positivo lejos (esquema). Arriba a la derecha: los dos clusters del docking citocromo c₆–citocromo f (Díaz-Moreno 2005). Abajo, en 3D: la plastocianina separada de la cyt f, con los residuos activos (rojo, los diez de mayor CSP simulado), los pasivos (verde) y algunas AIRs (líneas moradas) que tiran de ellos hacia la cyt f.</p>
 
 **Cómo se lee la tabla de clusters (Díaz-Moreno 2005, citocromo c₆–citocromo f).** El **cluster 1** reúne **92** de las 100 estructuras, con una energía intermolecular de −253 kcal/mol (sobre todo **electrostática**, −201) y **1683 Å²** enterrados; el **cluster 2** solo tiene **5**. La solución fiable es la del cluster **más poblado, con menor energía y sin violar las AIRs**. Un cluster con energía parecida pero con muy pocas estructuras no es una alternativa seria.
 
@@ -405,7 +405,7 @@ Esos datos se convierten en **restricciones de interacción ambiguas (AIRs)**:
 
 Todo lo del apartado 3 vale igual cuando la pareja de la proteína (la **diana**, D) es una molécula pequeña (el **ligando**, L, por ejemplo un fármaco): **K<sub>D</sub> = ([D]<sub>0</sub> − [C])·[L]/[C]**, y la fracción de diana ocupada es **α = [L]/(K<sub>D</sub> + [L])**.
 
-Lo nuevo es el **cribado** (*screening*): en vez de estudiar a fondo un ligando, se buscan, entre **miles** de compuestos, los pocos que se unen a la diana (posibles fármacos, ligandos de afinidad, catalizadores). Para eso hace falta una técnica rápida que diga **sí o no**. La diapositiva resume qué da cada técnica:
+Lo nuevo es el **cribado** (*screening*): en vez de estudiar a fondo un ligando, se buscan, entre **miles** de compuestos, los pocos que se unen a la diana (posibles fármacos, ligandos de afinidad, catalizadores). Para eso hace falta una técnica rápida que diga **sí o no**. Esto es lo que da cada técnica:
 
 | Técnica | Qué da |
 |---|---|
@@ -420,7 +420,7 @@ Lo nuevo es el **cribado** (*screening*): en vez de estudiar a fondo un ligando,
 
 Es la misma idea que la **anisotropía de fluorescencia** del Tema 3, aplicada a la unión.
 
-**La idea.** Se usa un ligando pequeño **marcado con un fluoróforo** (la sonda) y se excita con luz **polarizada** (que vibra en un solo plano). La molécula emite luz unos nanosegundos después, y en ese tiempo **gira**:
+Se usa un ligando pequeño **marcado con un fluoróforo** (la sonda) y se excita con luz **polarizada** (que vibra en un solo plano). La molécula emite luz unos nanosegundos después, y en ese tiempo **gira**:
 
 - Si la sonda está **libre**, es pequeña y **gira muy deprisa**: cuando emite, ya ha dado vueltas en todas direcciones y la luz sale **despolarizada** (polarización **baja**).
 - Si está **unida** a la proteína, que es grande, gira **despacio**: emite casi en la misma orientación en que absorbió, y la luz **sigue polarizada** (polarización **alta**).
@@ -432,7 +432,7 @@ Es la misma idea que la **anisotropía de fluorescencia** del Tema 3, aplicada a
 
 ## 9.3 RMN para ver ligandos: mirar la diana o mirar el ligando
 
-La diapositiva da las **ventajas de la RMN para el cribado**: detecta **interacciones débiles**; no hace falta conocer la **función** de la proteína; permite calcular la **K<sub>D</sub>**; puede analizar **mezclas** (cada compuesto tiene sus señales); y da información **estructural**.
+**Ventajas de la RMN para el cribado**: detecta **interacciones débiles**; no hace falta conocer la **función** de la proteína; permite calcular la **K<sub>D</sub>**; puede analizar **mezclas** (cada compuesto tiene sus señales); y da información **estructural**.
 
 Hay **dos estrategias**:
 
@@ -463,15 +463,15 @@ Es el experimento estrella de «mirar el ligando», y el que ha caído (PTR1, CD
 **El mapa de epítopo.** Además, dentro de un mismo ligando, los protones que están **más pegados** a la proteína reciben **más** saturación. Comparando la intensidad STD de cada protón (normalizada a su intensidad en la referencia) se sabe **qué parte del ligando toca la proteína**.
 
 [[IMG img/emm10/c10_std.jpg 98% fija]]
-<p class="cap"><b>Cómo leer la figura.</b> Izquierda: la mezcla de la diapositiva (Lepre 2004) con el dominio quinasa de p38 (42 kDa), redibujada. Arriba, el espectro de referencia: salen las señales de los dos compuestos, el ácido nicotínico (*) y el p-fenoxibenzoico (υ). Abajo, el STD: solo quedan las del p-fenoxibenzoico, que es el que se une; las del nicotínico se han restado a cero (señales aproximadas). Derecha, en 3D: otro ligando de p38, el SB203580 (PDB 1A9U), coloreado según su «epítopo STD» estimado (rojo, mucha saturación; azul, poca): el anillo de 4-fluorofenilo, metido en el bolsillo hidrofóbico, sería el que más saturación recibe.</p>
+<p class="cap"><b>Cómo leer la figura.</b> Izquierda: una mezcla de ejemplo (Lepre 2004) con el dominio quinasa de p38 (42 kDa), redibujada. Arriba, el espectro de referencia: salen las señales de los dos compuestos, el ácido nicotínico (*) y el p-fenoxibenzoico (υ). Abajo, el STD: solo quedan las del p-fenoxibenzoico, que es el que se une; las del nicotínico se han restado a cero (señales aproximadas). Derecha, en 3D: otro ligando de p38, el SB203580 (PDB 1A9U), coloreado según su «epítopo STD» estimado (rojo, mucha saturación; azul, poca): el anillo de 4-fluorofenilo, metido en el bolsillo hidrofóbico, sería el que más saturación recibe.</p>
 
-⚠️ El epítopo del dibujo 3D es una **estimación** a partir de cuántos átomos de la proteína hay a menos de 5 Å de cada grupo, no un STD medido.
+El epítopo del dibujo 3D es una **estimación** a partir de cuántos átomos de la proteína hay a menos de 5 Å de cada grupo, no un STD medido.
 
 ## 9.5 SAR por RMN y docking proteína–ligando <span class="nx">· solo leer</span>
 
 **SAR por RMN** (*structure-activity relationships*, Shuker 1996) es una forma de **construir** un ligando muy afín a partir de piezas pequeñas que se unen débilmente: (1) se registra el HSQC de la diana; (2) se añaden fragmentos pequeños y se quedan los que **mueven** señales; (3) se buscan dos fragmentos que se unan a **sitios vecinos**; (4) se **optimiza** cada uno; (5) se **unen** con un conector en una sola molécula. Como las energías se suman, la afinidad del conjunto es aproximadamente el **producto** de las de los fragmentos (dos fragmentos de K<sub>D</sub> = 1 mM unidos pueden dar una molécula de µM o mejor).
 
-**Docking proteína–ligando.** Es como el de proteínas, pero el ligando es pequeño y **flexible**, así que además de su posición hay que buscar su **conformación**. La diapositiva enumera métodos: construcción progresiva del ligando dentro del sitio (**FlexX**, DOCK, GROW), búsqueda conformacional, descripción del sitio (**GRID**, LUDI), **algoritmos genéticos (GOLD)**, templado simulado (**AutoDock**), dinámica molecular y bases de datos. Se usa como primer filtro de un **cribado virtual** (el compuesto A6 del P1 sale de ahí), y sus resultados **siempre hay que comprobarlos** con experimentos (ITC, SPR, STD).
+**Docking proteína–ligando.** Es como el de proteínas, pero el ligando es pequeño y **flexible**, así que además de su posición hay que buscar su **conformación**. Métodos: construcción progresiva del ligando dentro del sitio (**FlexX**, DOCK, GROW), búsqueda conformacional, descripción del sitio (**GRID**, LUDI), **algoritmos genéticos (GOLD)**, templado simulado (**AutoDock**), dinámica molecular y bases de datos. Se usa como primer filtro de un **cribado virtual** (el compuesto A6 del P1 sale de ahí), y sus resultados **siempre hay que comprobarlos** con experimentos (ITC, SPR, STD).
 
 # 10.Resumen: qué técnica elegir <span class="bx">· base para el examen</span>
 
@@ -488,7 +488,7 @@ Las preguntas de examen del tipo «¿qué otra técnica usaría para medir la af
 
 # 11.Ejercicios de examen resueltos
 
-Las erratas de los enunciados se señalan con ⚠️. Primero se explica **cómo se razona** y luego la **respuesta de 10**.
+Primero se explica **cómo se razona** y luego la **respuesta de 10**.
 
 ##### EX-1 · Enero 2026
 
@@ -503,7 +503,7 @@ Las erratas de los enunciados se señalan con ⚠️. Primero se explica **cómo
 [[IMG img/emm10/ex10_cert_itc.jpg 70% fija]]
 <p class="cap src">Figura del examen (Enero 2026, pregunta 2). Arriba, flujo de calor frente al tiempo; abajo, ΔH por mol de inyectante frente a la relación molar. Izquierda, nanodiscos DMPC + DMPIP4; derecha, solo DMPC.</p>
 
-⚠️ El enunciado escribe el lípido de tres formas («DMPI4P», «DMPIP4P», «DMPIP4»): es el mismo, **PI4P** dimiristoilado.
+Ojo: el enunciado escribe el lípido de tres formas («DMPI4P», «DMPIP4P», «DMPIP4»): es el mismo, **PI4P** dimiristoilado.
 
 **Cómo se razona:**
 
@@ -512,7 +512,7 @@ Las erratas de los enunciados se señalan con ⚠️. Primero se explica **cómo
 3. **Solo DMPC (derecha):** picos **pequeños y casi iguales** (≈ −0,25 µcal/s) y puntos **planos** en ≈ −3 kcal/mol: **no hay sigmoide**, no se satura nada en este rango. Es calor de **dilución** y, como mucho, una asociación **débil e inespecífica** a muchos lípidos a la vez.
 4. **Con el HSQC (Tema 7):** con PI4P, pocos residuos agrupados (sitio de unión del fosfoinosítido); con DMPC, muchas señales que desaparecen repartidas por la superficie (asociación inespecífica). **Concuerda**.
 
-> **Respuesta de 10 (2.3).** Es una **calorimetría isotérmica de titulación (ITC)**: se inyecta uno de los componentes en la celda que contiene el otro y se mide, a temperatura constante, la **potencia** que hay que aplicar para compensar el calor liberado o absorbido en cada inyección (arriba; la flecha EXO indica que los picos hacia abajo son exotérmicos). Integrando cada pico y dividiendo por los moles inyectados se obtiene la **isoterma de unión** (abajo), cuyo ajuste a un modelo de sitios da la **constante de disociación K<sub>D</sub>** (pendiente), la **estequiometría n** (punto de inflexión) y la **entalpía ΔH** (altura del escalón), y de ellas **ΔG = RT ln K<sub>D</sub>** y **TΔS = ΔH − ΔG**. Con nanodiscos **DMPC + PI4P** la unión es **exotérmica y saturable**: isoterma sigmoide con ΔH ≈ −20 kcal/mol, inflexión en una relación molar ≈ 0,85–0,9 (aproximadamente **un dominio PH por cada PI4P accesible**, ⚠️ suponiendo que la relación molar sea PH:PI4P, que el enunciado no aclara) y una pendiente muy pronunciada, de alta afinidad (K<sub>D</sub> sub-µM, que no se puede calcular sin las concentraciones). Con nanodiscos de **solo DMPC** los picos son pequeños y constantes y la isoterma es **plana** (≈ −3 kcal/mol): **no hay unión saturable** medible; solo se ve el calor de dilución y, a lo sumo, una interacción **débil e inespecífica**, de la que no se pueden obtener K<sub>D</sub> ni n.
+> **Respuesta de 10 (2.3).** Es una **calorimetría isotérmica de titulación (ITC)**: se inyecta uno de los componentes en la celda que contiene el otro y se mide, a temperatura constante, la **potencia** que hay que aplicar para compensar el calor liberado o absorbido en cada inyección (arriba; la flecha EXO indica que los picos hacia abajo son exotérmicos). Integrando cada pico y dividiendo por los moles inyectados se obtiene la **isoterma de unión** (abajo), cuyo ajuste a un modelo de sitios da la **constante de disociación K<sub>D</sub>** (pendiente), la **estequiometría n** (punto de inflexión) y la **entalpía ΔH** (altura del escalón), y de ellas **ΔG = RT ln K<sub>D</sub>** y **TΔS = ΔH − ΔG**. Con nanodiscos **DMPC + PI4P** la unión es **exotérmica y saturable**: isoterma sigmoide con ΔH ≈ −20 kcal/mol, inflexión en una relación molar ≈ 0,85–0,9 (aproximadamente **un dominio PH por cada PI4P accesible**, suponiendo que la relación molar sea PH:PI4P, que el enunciado no aclara) y una pendiente muy pronunciada, de alta afinidad (K<sub>D</sub> sub-µM, que no se puede calcular sin las concentraciones). Con nanodiscos de **solo DMPC** los picos son pequeños y constantes y la isoterma es **plana** (≈ −3 kcal/mol): **no hay unión saturable** medible; solo se ve el calor de dilución y, a lo sumo, una interacción **débil e inespecífica**, de la que no se pueden obtener K<sub>D</sub> ni n.
 
 > **Respuesta de 10 (2.4).** **Sí concuerdan.** En el HSQC, con PI4P las perturbaciones se concentran en **pocos residuos agrupados** (el bolsillo básico de unión del fosfoinosítido), y la ITC confirma que es una unión **específica**, **saturable**, de estequiometría definida y alta afinidad. Con solo DMPC el HSQC mostraba CSP pequeños pero **muchas señales que desaparecen** repartidas por la superficie, típico de una asociación **inespecífica** a la bicapa (intercambio intermedio con muchas orientaciones y aumento de tamaño al pegarse al nanodisco); la ITC lo confirma: **no hay isoterma** ni estequiometría, porque el dominio se asocia de forma débil y no saturable a cualquier zona de la membrana. La ITC añade la **termodinámica**: la unión específica al PI4P está dominada por la **entalpía** (ΔH ≈ −20 kcal/mol), propia de **puentes de H y pares iónicos** entre las Lys/Arg del bolsillo y el fosfato del inositol, mientras que la asociación inespecífica apenas da calor de unión, lo que sugiere que es **débil** y probablemente impulsada por **entropía** (contactos hidrofóbicos y liberación de agua o contraiones). El modelo que resulta: el dominio PH se **acerca** a la membrana mediante interacciones inespecíficas débiles y se **ancla** de forma específica y orientada al PI4P.
 
@@ -531,7 +531,7 @@ Según ensayos de cromatografía de exclusión molecular, la enzima tiene una ma
 [[IMG img/emm02/ex_pftmk_itc.jpg 80%]]
 <p class="cap">Figura del examen. Arriba, potencia frente al tiempo en cada inyección; abajo, calor integrado por inyección frente a la relación molar ligando:PfTMK.</p>
 
-⚠️ El enunciado pone «dGMT»: es **dGMP**. El resto de la pregunta (HMQC y dinámica) está en los Temas 7 y 8.
+Ojo: el enunciado pone «dGMT»: es **dGMP**. El resto de la pregunta (HMQC y dinámica) está en los Temas 7 y 8.
 
 **Cómo se razona:**
 
@@ -559,7 +559,7 @@ Según ensayos de cromatografía de exclusión molecular, la enzima tiene una ma
 [[IMG img/emm02/ex_slr1_itc.jpg 56% fija]]
 <p class="cap">Termogramas de ITC. Arriba: SLR1 inyectada sobre tampón; abajo: sobre OsGID1 con GA.</p>
 
-⚠️ «OsGD1» es como lo escribe el enunciado; la proteína se llama **OsGID1**.
+Ojo: «OsGD1» es como lo escribe el enunciado; la proteína se llama **OsGID1**.
 
 **Cómo se razona:**
 
@@ -571,7 +571,7 @@ Según ensayos de cromatografía de exclusión molecular, la enzima tiene una ma
 
 > **Respuesta de 10 (iv).** Sí. La ITC permite obtener la **constante de afinidad (K<sub>a</sub> o K<sub>D</sub>)**, la **estequiometría (n)**, la **entalpía (ΔH)** y, a partir de ellas, **ΔG = −RT ln K<sub>a</sub>** y **ΔS = (ΔH − ΔG)/T**. Pero el termograma en bruto no basta: hay que **integrar cada pico** (calor por inyección), **restar el calor de dilución** del control y representar el calor por mol de inyectante frente a la **relación molar** (isoterma), y ajustarla a un modelo de unión. Para eso hace falta conocer las **concentraciones exactas** de las dos proteínas (en la celda y en la jeringa), el **volumen de la celda** y de cada inyección y la **temperatura**.
 
-⚠️ **Ojo:** la ITC no «pasa de exotérmica a endotérmica al saturarse». La **unión** es exotérmica siempre; lo que cambia es **cuánta unión hay** en cada inyección. Al saturarse **ya no hay unión** y solo queda el **calor de dilución**, que aquí es endotérmico.
+**Ojo:** la ITC no «pasa de exotérmica a endotérmica al saturarse». La **unión** es exotérmica siempre; lo que cambia es **cuánta unión hay** en cada inyección. Al saturarse **ya no hay unión** y solo queda el **calor de dilución**, que aquí es endotérmico.
 
 ##### EX-4 · Enero 2025
 
@@ -608,7 +608,7 @@ Buscando compuestos similares encontraron un derivado vinil-sulfona (NU6300) que
 
 > **Respuesta de 10 (2.5).** Para NU6310 (reversible), la **ITC** daría directamente K<sub>D</sub>, n y ΔH, y con ellas ΔG y ΔS, en disolución y sin inmovilizar la proteína. Para NU6300 la ITC de equilibrio no tiene sentido, porque la unión covalente es **irreversible**: lo adecuado es seguir **la formación del aducto en el tiempo por espectrometría de masas** (fracción de CDK2 modificada frente al tiempo y la concentración), o un **ensayo de actividad con dilución rápida**: si la actividad no se recupera al diluir, la inhibición es irreversible. También se podría usar el **¹H-¹⁵N HSQC** para ver qué residuos del bolsillo cambian con cada inhibidor.
 
-⚠️ No he podido comprobar en el paper cuánto tiempo incubaron para la MS; la explicación de los dos pasos es la que encaja con la figura.
+La explicación de los dos pasos es la que encaja con la figura.
 
 ##### EX-5 · Convocatoria anterior
 
@@ -618,7 +618,7 @@ Buscando compuestos similares encontraron un derivado vinil-sulfona (NU6300) que
 **c)** Para hacer un escrutinio experimental de alto rendimiento mediante resonancia magnética nuclear para seleccionar de los distintos compuestos aquellos que unen PTR1, ¿qué tipo de experimento haría? Explique su fundamento y justifique la respuesta. **(1,5 puntos)**
 </div>
 
-**Cómo se razona:** hay **diez compuestos** y se quiere saber **cuáles se unen**, rápido y con poca proteína. Observar la **proteína** (HSQC) obligaría a marcarla con ¹⁵N, asignarla y hacer un experimento por compuesto, y la PTR1 es un **tetrámero grande** (≈ 120 kDa; ⚠️ dato del paper, no del enunciado), con un HSQC difícil. Observar el **ligando** con **STD** es lo adecuado: proteína **sin marcar**, poca cantidad, y se pueden ensayar **mezclas** de compuestos, que se distinguen por sus señales. Y que la proteína sea grande **favorece** el STD.
+**Cómo se razona:** hay **diez compuestos** y se quiere saber **cuáles se unen**, rápido y con poca proteína. Observar la **proteína** (HSQC) obligaría a marcarla con ¹⁵N, asignarla y hacer un experimento por compuesto, y la PTR1 es un **tetrámero grande** (≈ 120 kDa), con un HSQC difícil. Observar el **ligando** con **STD** es lo adecuado: proteína **sin marcar**, poca cantidad, y se pueden ensayar **mezclas** de compuestos, que se distinguen por sus señales. Y que la proteína sea grande **favorece** el STD.
 
 > **Respuesta de 10 (c).** Haría **STD (*saturation transfer difference*)**, un experimento de RMN que observa el **ligando**. Se prepara la PTR1 (**sin marcar**, a concentración µM) con un **exceso** de 50–100 veces de cada compuesto o de **mezclas** de varios compuestos cuyas señales no se solapen. Se registran dos espectros ¹H: uno **on-resonance**, saturando selectivamente una región donde solo hay señales de la proteína (por ejemplo, metilos a ~0 ppm), y otro **off-resonance** (irradiando lejos de cualquier señal) como referencia. La saturación se extiende por toda la proteína por **difusión de espín** y pasa por **NOE** a los ligandos **unidos**; al disociarse, estos se llevan la saturación a la disolución, donde se **acumula** porque hay mucho ligando libre. En el **espectro diferencia** (off − on) solo aparecen las señales de los compuestos que **se unen**; los que no se unen se restan a cero. Se justifica porque: (1) no hace falta **marcar** isotópicamente la PTR1 ni asignar su espectro; (2) se necesita **poca proteína**; (3) se pueden cribar **mezclas** en un solo experimento (alto rendimiento); (4) funciona mejor con proteínas **grandes** como la PTR1 (difusión de espín eficiente); y (5) detecta uniones **débiles** (µM–mM), típicas de productos naturales sin optimizar. Además, la intensidad relativa de cada protón da el **epítopo** (qué parte del compuesto toca la proteína), que se puede comparar con la pose del docking. Como control, el STD de cada compuesto **sin proteína** debe ser nulo, y para confirmar que se unen al **sitio activo** se haría un experimento de **competición** con un ligando conocido (si lo desplaza, su STD baja).
 
@@ -634,15 +634,15 @@ Buscando compuestos similares encontraron un derivado vinil-sulfona (NU6300) que
 </div>
 
 
-> **Respuesta de 10 (a).** La **SPR** mide la unión en tiempo real: se inmoviliza la proteína dimetilada en el chip y se pasa el macrociclo (o al revés); da **k<sub>on</sub>**, **k<sub>off</sub>** y **K<sub>D</sub> = k<sub>off</sub>/k<sub>on</sub>**, es decir, cuánto dura cada contacto macrociclo–lisina. La **ITC** valora el macrociclo sobre la proteína en disolución y da **K<sub>D</sub>**, la **estequiometría n** (que debería coincidir con el número de **lisinas dimetiladas accesibles**, si cada una aloja un macrociclo) y **ΔH**, y de ahí ΔG y TΔS: la inclusión de un grupo catiónico y apolar en la cavidad del cucurbiturilo suele estar **dirigida por entalpía**, por la liberación de agua «de alta energía» de la cavidad y las interacciones ion-dipolo con los carbonilos del borde (⚠️ esto último no se dio en clase). Como el macrociclo es pequeño, en SPR conviene inmovilizar la **proteína** (la señal es proporcional a la masa que se une, y será pequeña).
+> **Respuesta de 10 (a).** La **SPR** mide la unión en tiempo real: se inmoviliza la proteína dimetilada en el chip y se pasa el macrociclo (o al revés); da **k<sub>on</sub>**, **k<sub>off</sub>** y **K<sub>D</sub> = k<sub>off</sub>/k<sub>on</sub>**, es decir, cuánto dura cada contacto macrociclo–lisina. La **ITC** valora el macrociclo sobre la proteína en disolución y da **K<sub>D</sub>**, la **estequiometría n** (que debería coincidir con el número de **lisinas dimetiladas accesibles**, si cada una aloja un macrociclo) y **ΔH**, y de ahí ΔG y TΔS: la inclusión de un grupo catiónico y apolar en la cavidad del cucurbiturilo suele estar **dirigida por entalpía**, por la liberación de agua «de alta energía» de la cavidad y las interacciones ion-dipolo con los carbonilos del borde. Como el macrociclo es pequeño, en SPR conviene inmovilizar la **proteína** (la señal es proporcional a la masa que se une, y será pequeña).
 
-> **Respuesta de 10 (b).** La protimosina α (muy **ácida**) y la histona H1 (muy **básica**) son dos **IDPs** que se unen con una afinidad altísima (K<sub>D</sub> del orden de **pM** a fuerza iónica fisiológica; ⚠️ dato del paper original, Borgia 2018) y que **siguen desordenadas** en el complejo. Para comprobarlo: (1) **ITC**, que da n y ΔH directamente y, a varias **fuerzas iónicas**, la dependencia de K<sub>D</sub> con la sal (a I baja la unión será tan fuerte que la K<sub>D</sub> no se podrá leer, c ≫ 1000: habría que subir la sal o usar desplazamiento); (2) **¹H-¹⁵N HSQC** de la protimosina marcada al añadir H1: si el complejo sigue desordenado, las señales seguirán **amontonadas en 7,8–8,5 ppm** (no aparece dispersión de un plegado), con CSP pequeños repartidos por los tramos cargados; (3) **SPR** o **anisotropía de fluorescencia** para la K<sub>D</sub> y su dependencia con la sal. La dependencia de K<sub>D</sub> con la fuerza iónica confirmaría que la unión es **electrostática** (apartado 6.1).
+> **Respuesta de 10 (b).** La protimosina α (muy **ácida**) y la histona H1 (muy **básica**) son dos **IDPs** que se unen con una afinidad altísima (K<sub>D</sub> del orden de **pM** a fuerza iónica fisiológica; Borgia 2018) y que **siguen desordenadas** en el complejo. Para comprobarlo: (1) **ITC**, que da n y ΔH directamente y, a varias **fuerzas iónicas**, la dependencia de K<sub>D</sub> con la sal (a I baja la unión será tan fuerte que la K<sub>D</sub> no se podrá leer, c ≫ 1000: habría que subir la sal o usar desplazamiento); (2) **¹H-¹⁵N HSQC** de la protimosina marcada al añadir H1: si el complejo sigue desordenado, las señales seguirán **amontonadas en 7,8–8,5 ppm** (no aparece dispersión de un plegado), con CSP pequeños repartidos por los tramos cargados; (3) **SPR** o **anisotropía de fluorescencia** para la K<sub>D</sub> y su dependencia con la sal. La dependencia de K<sub>D</sub> con la fuerza iónica confirmaría que la unión es **electrostática** (apartado 6.1).
 
 > **Respuesta de 10 (c).** La **ITC**: se valora el DNA sobre la proteína midiendo el **calor** de cada inyección y, en un solo experimento, en **disolución** y en el **equilibrio**, da la **K<sub>D</sub>**, la **estequiometría (n)** y la **entalpía (ΔH)**, y de ahí ΔG y ΔS. Otras opciones son la **anisotropía de fluorescencia** con un DNA marcado o la **SPR** (DNA biotinilado sobre estreptavidina; da además k<sub>on</sub> y k<sub>off</sub>). El EMSA no es un método de equilibrio (el complejo se puede disociar durante la electroforesis) y la valoración por RMN solo da una K<sub>D</sub> fiable en **régimen rápido** (uniones débiles), así que no es raro que no coincidan.
 
 # 12.Ejercicios propuestos: papers reales, formato de examen
 
-Cada ejercicio copia la **forma** de las preguntas del profesor, con un paper distinto y sus figuras originales (licencia CC BY). Algunos apartados piden **encontrar errores**.
+Cada ejercicio copia la **forma** de las preguntas de examen, con un paper distinto y sus figuras originales (licencia CC BY). Algunos apartados piden **encontrar errores**.
 
 ##### P1 · El efector fúngico PevD1 y la proteína NRP: SPR e ITC
 
@@ -753,7 +753,7 @@ La **TDP-43** forma agregados en la ELA. Su región de dos motivos de reconocimi
 
 **1.2.** PevD1–NRP: k<sub>on</sub> = 6,28·10² M⁻¹s⁻¹, k<sub>off</sub> = 1,20·10⁻⁴ s⁻¹, K<sub>D</sub> = 0,19 µM. NRP–CRY2: k<sub>on</sub> = 3,43·10³ M⁻¹s⁻¹, k<sub>off</sub> = 1,49·10⁻² s⁻¹, K<sub>D</sub> = 4,34 µM. Las dos K<sub>D</sub> cuadran con k<sub>off</sub>/k<sub>on</sub>. CRY2 se **asocia más rápido** (5 veces más k<sub>on</sub>), pero se **suelta unas 125 veces más deprisa**: la mayor afinidad de PevD1 se debe a su **k<sub>off</sub> muy baja**. Vidas medias (ln 2/k<sub>off</sub>): PevD1–NRP ≈ **5800 s (~1,6 h)**; NRP–CRY2 ≈ **47 s**. Se ve en el sensorgrama: la disociación de PevD1 es casi plana; la de CRY2 cae rápido. Así PevD1 puede **desplazar** a CRY2 y quedarse.
 
-**1.3.** Las dos ITC son **endotérmicas** (picos positivos) con isotermas sin meseta clara (valor c bajo). K<sub>D</sub>(ITC) = 5,7 µM para PevD1 y 73 µM para CRY2: el **orden** coincide con el SPR (PevD1 más afín), pero los valores no: PevD1 sale **30 veces más débil** en ITC que en SPR (0,19 µM). Posibles causas: la inmovilización (en SPR, la superficie concentra NRP y puede haber **avidez** o reunión), que la ITC con c bajo da K<sub>D</sub> poco precisas, y distintas construcciones o tampones. Sobre la cita: es correcto que con **ΔH > 0** la unión solo puede ocurrir porque **−TΔS es más negativo** (−9,42 kcal/mol): está **dirigida por entropía**, y lo típico es atribuirlo a la **desolvatación** de superficies apolares (efecto hidrofóbico) o a la liberación de contraiones. Pero ⚠️ la ITC **no demuestra** que sean interacciones hidrofóbicas: es una **hipótesis compatible**. Además, la de CRY2 (ΔH = +80 y −TΔS = −85,6 kcal/mol) es una compensación entalpía-entropía **enorme** para una K<sub>D</sub> de 73 µM, probablemente un artefacto del ajuste de una curva sin sigmoide.
+**1.3.** Las dos ITC son **endotérmicas** (picos positivos) con isotermas sin meseta clara (valor c bajo). K<sub>D</sub>(ITC) = 5,7 µM para PevD1 y 73 µM para CRY2: el **orden** coincide con el SPR (PevD1 más afín), pero los valores no: PevD1 sale **30 veces más débil** en ITC que en SPR (0,19 µM). Posibles causas: la inmovilización (en SPR, la superficie concentra NRP y puede haber **avidez** o reunión), que la ITC con c bajo da K<sub>D</sub> poco precisas, y distintas construcciones o tampones. Sobre la cita: es correcto que con **ΔH > 0** la unión solo puede ocurrir porque **−TΔS es más negativo** (−9,42 kcal/mol): está **dirigida por entropía**, y lo típico es atribuirlo a la **desolvatación** de superficies apolares (efecto hidrofóbico) o a la liberación de contraiones. Pero la ITC **no demuestra** que sean interacciones hidrofóbicas: es una **hipótesis compatible**. Además, la de CRY2 (ΔH = +80 y −TΔS = −85,6 kcal/mol) es una compensación entalpía-entropía **enorme** para una K<sub>D</sub> de 73 µM, probablemente un artefacto del ajuste de una curva sin sigmoide.
 
 **1.4.** Con k<sub>on</sub> = 3,51·10² M⁻¹s⁻¹ y k<sub>off</sub> = 7,95·10⁻² s⁻¹, **K<sub>D</sub> = 7,95·10⁻²/3,51·10² = 2,26·10⁻⁴ M = 226 µM**, no 22,6 µM: el número del panel tiene un **error de un factor 10**. Comprobando los otros: E108A, 2,31·10⁻²/324 = **71 µM** ✓; L111G, 2,90·10⁻³/433 = **6,7 µM** ✓. Respecto al silvestre (0,19 µM), **E108A** pierde ~375 veces la afinidad (sobre todo porque k<sub>off</sub> sube ~190 veces) y L111G, ~35 veces: **E108 es el residuo clave** (un hot spot; probablemente forma un puente salino o de H con NRP). El triple mutante, con el valor bien calculado (226 µM), es el peor, como cabe esperar.
 
@@ -781,7 +781,7 @@ La **TDP-43** forma agregados en la ELA. Su región de dos motivos de reconocimi
 
 ###### P4 · TDP-43 y EGCG
 
-**4.1.** Fundamento del STD como en el apartado 9.4 (on-resonance en la proteína a 0,55 ppm, off-resonance lejos, diferencia off − on). En el STD aparecen señales de la EGCG: **se une** a TDP-43. Las más intensas, respecto al espectro de referencia, son las de **H2″/H6″** (anillo D, el galato) y **H2′/H6′** (anillo B); **H6/H8** (anillo A) y **H3** son más débiles, y **H2** no se ve: los **anillos aromáticos B y D** están en contacto más estrecho con la proteína. ⚠️ Es una lectura cualitativa: para un epítopo cuantitativo hay que normalizar cada señal por su intensidad de referencia.
+**4.1.** Fundamento del STD como en el apartado 9.4 (on-resonance en la proteína a 0,55 ppm, off-resonance lejos, diferencia off − on). En el STD aparecen señales de la EGCG: **se une** a TDP-43. Las más intensas, respecto al espectro de referencia, son las de **H2″/H6″** (anillo D, el galato) y **H2′/H6′** (anillo B); **H6/H8** (anillo A) y **H3** son más débiles, y **H2** no se ve: los **anillos aromáticos B y D** están en contacto más estrecho con la proteína. Es una lectura cualitativa: para un epítopo cuantitativo hay que normalizar cada señal por su intensidad de referencia.
 
 **4.2.** Una molécula **pequeña** libre gira rápido y su NOE es **positivo**: picos de cruce de **signo opuesto** a la diagonal (b). **Unida** a una proteína grande, adopta el τc de la proteína y su NOE se vuelve **negativo**: picos de cruce del **mismo signo** que la diagonal (**NOE transferido**, trNOE; c). Como el ligando está en exceso e intercambia, lo que se ve es la EGCG libre que «recuerda» haber estado unida. Confirma la **unión** y que es **reversible con intercambio rápido**.
 

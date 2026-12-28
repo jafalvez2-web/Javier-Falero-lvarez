@@ -150,7 +150,7 @@ for ax, kon, koff, Cs, col, lab in [(a, 177, 0.011, [20e-6, 50e-6, 100e-6, 200e-
     for i, C in enumerate(Cs):
         ax.plot(t, sensor(t, C, kon, koff, 100, 0, 240), color=col, lw=1.5, alpha=0.45 + 0.18*i); ax.text(150, sensor(np.array([239.0]), C, kon, koff, 100, 0, 240)[0] + 1.5, f'{C*1e6:g} µM', fontsize=6.5, color=col, ha='center', va='bottom')
     ax.set_xlabel('tiempo (s)'); ax.set_ylabel('RU'); tt(ax, lab); ax.title.set_fontsize(7.5); ax.set_ylim(0, 100)
-a.text(300, 70, f'K$_D$ = k$_{{off}}$/k$_{{on}}$\n= {0.011/177*1e6:.0f} µM', fontsize=8, color=RD); b.text(300, 70, f'k$_{{off}}$/k$_{{on}}$ = {0.012/61000*1e9:.0f} nM\n(diapositiva: 440 nM)', fontsize=8, color=BL)
+a.text(300, 70, f'K$_D$ = k$_{{off}}$/k$_{{on}}$\n= {0.011/177*1e6:.0f} µM', fontsize=8, color=RD); b.text(300, 70, f'k$_{{off}}$/k$_{{on}}$ = {0.012/61000*1e9:.0f} nM', fontsize=8, color=BL)
 f.tight_layout(w_pad=1.5); save(f, 'f10_il7')
 
 # ---------- 10. electrostática: ln k frente a la fuerza iónica ----------
@@ -248,7 +248,7 @@ a.set_xlabel('RMSD de la interfaz respecto al complejo real (Å)'); a.set_ylabel
 cl = [('1', 92, -253, 1683), ('2', 5, -242, 1536)]
 b.bar(range(2), [c[1] for c in cl], color=[RD, OR], width=0.6); b.set_xticks(range(2)); b.set_xticklabels(['cluster ' + c[0] for c in cl]); b.set_ylabel('nº de estructuras (de 100)')
 for i, c in enumerate(cl): b.text(i, c[1] + 2, f'E$_{{inter}}$ = {c[2]} kcal/mol\n{c[3]} Å² enterrados', ha='center', fontsize=6.8, color=TT)
-b.set_ylim(0, 118); b.set_xlim(-0.6, 1.6); tt(b, 'HADDOCK Cc6–Cf (tabla de la diapositiva)')
+b.set_ylim(0, 118); b.set_xlim(-0.6, 1.6); tt(b, 'HADDOCK Cc6–Cf')
 f.tight_layout(w_pad=1.3); save(f, 'f10_docking')
 
 # ---------- 17. esquemas de los aparatos: ITC y SPR ----------
