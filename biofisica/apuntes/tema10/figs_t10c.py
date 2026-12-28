@@ -1,0 +1,153 @@
+"""Figuras nuevas de la corriente capacitativa (Tema 10). Las usa gen_tema10.py."""
+import sys, math, random
+sys.path.insert(0, '/home/user/Javier-Falero-lvarez/biofisica/herramientas')
+from dibujos3d import *
+from graficas import Graf
+from figs_t10 import SVG, sb, ROJ, AZ, MOR
+
+POS, NEG = 'pos', 'neg'
+
+
+def caja(x, y, w, h, lineas, col, fondo):
+    s = f'<rect x="{f(x)}" y="{f(y)}" width="{w}" height="{h}" rx="6" fill="{fondo}" stroke="{col}" stroke-width="1.2"/>'
+    for i, (t, peso) in enumerate(lineas):
+        s += rotulo(x + w / 2, y + 15 + i * 14, t, 9.6, 'middle', col, peso)
+    return s
+
+
+def pipeta_abajo(xt, yt):
+    """Microelectrodo de vidrio que entra desde abajo (desde el citoplasma) con la punta en (xt, yt)."""
+    return (f'<path d="M{f(xt-3)},{f(yt)} L{f(xt-12)},{f(yt+50)} L{f(xt+12)},{f(yt+50)} L{f(xt+3)},{f(yt)} Z" '
+            f'fill="#e4f1f7" stroke="#6b7f8c" stroke-width="1.1" opacity=".95"/>'
+            f'<path d="M{f(xt-1)},{f(yt+6)} L{f(xt-6)},{f(yt+50)}" stroke="#fff" stroke-width="2" opacity=".8"/>')
+
+
+def panel(x0, estado):
+    """estado: 0 reposo, 1 metiendo carga, 2 final."""
+    s = []
+    y_m = 112                           # centro de la membrana
+    s.append(f'<rect x="{x0}" y="22" width="216" height="62" fill="#e6f2fb"/>')
+    s.append(f'<rect x="{x0}" y="140" width="216" height="86" fill="#fbeee6"/>')
+    s.append(rotulo(x0 + 6, 34, 'FUERA', 8.5, 'start', '#4a6e8c', 700) + rotulo(x0 + 6, 222, 'DENTRO', 8.5, 'start', '#a0644a', 700))
+    e = Escena(x0 + 10, y_m + 14, k=.62, kz=.4)
+    e.membrana(150, 34, h=20, r=4.4, semilla=21)
+    s.append(e.svg())
+    xs = [x0 + 26 + i * 23 for i in range(8)]
+    # cara externa: cationes pegados a la membrana
+    n_fuera = 8 if estado == 0 else (8 if estado == 1 else 5)
+    for i in range(n_fuera):
+        if estado == 1 and i in (2, 4, 6):
+            s.append(ion(xs[i], 56, 6.2, POS) + flecha([(xs[i], 48), (xs[i], 30)], 2.2, ROJ))
+        else:
+            s.append(ion(xs[i] if estado != 2 else xs[[0, 1, 3, 5, 7][i]], 76, 6.2, POS))
+    # cara interna: aniones pegados a la membrana
+    for i in range(8):
+        s.append(ion(xs[i], 150, 6.2, NEG))
+    # cationes que mete el electrodo
+    if estado >= 1:
+        xt = x0 + 192
+        s.append(pipeta_abajo(xt, 176))
+        if estado == 1:
+            for k, i in enumerate((2, 4, 6)):
+                s.append(ion(xs[i], 176, 6.2, POS) + flecha([(xs[i], 168), (xs[i], 160)], 2.2, ROJ))
+            s.append(f'<path d="M{f(xt)},{f(178)} Q{f(xt-30)},{f(200)} {f(xs[6]+10)},{f(184)}" fill="none" stroke="{ROJ}" stroke-width="1.4" stroke-dasharray="3 2"/>')
+        else:
+            for i in (2, 4, 6):
+                s.append(ion(xs[i], 166, 6.2, POS))
+    return ''.join(s)
+
+
+def fig_ic_paso():
+    b = []
+    tit = ['1. Reposo', '2. El electrodo mete cargas +', '3. Ya no entra más carga']
+    for k in range(3):
+        x0 = 4 + k * 234
+        b.append(rotulo(x0 + 108, 14, tit[k], 11, 'middle', '#222', 700))
+        b.append(panel(x0, k))
+    # cuadros de estado
+    b.append(caja(14, 234, 196, 46, [('V = −70 mV (no cambia)', 700), ('I' + '<tspan font-size="7" dy="2">c</tspan><tspan dy="-2"> = 0</tspan>', 700)], '#1d4a8c', '#eef4ff'))
+    b.append(caja(248, 234, 196, 46, [('V cambiando: de −70 a −60 mV', 700), ('I<tspan font-size="7" dy="2">c</tspan><tspan dy="-2"> ≠ 0 (hay corriente)</tspan>', 700)], ROJ, '#fff0ee'))
+    b.append(caja(482, 234, 196, 46, [('V = −60 mV (ya no cambia)', 700), ('I<tspan font-size="7" dy="2">c</tspan><tspan dy="-2"> = 0 otra vez</tspan>', 700)], '#1d4a8c', '#eef4ff'))
+    # registro debajo, alineado con las viñetas
+    X0, X1 = 70, 690
+    t1, t2 = 245, 470
+    def vm(x):
+        if x < t1: return -70
+        if x < t2: return -70 + 10 * (1 - math.exp(-(x - t1) / 60)) / (1 - math.exp(-(t2 - t1) / 60))
+        return -60
+    g = Graf(X0, 322, X1 - X0, 60, X0, X1, -72, -58)
+    g.raw(f'<rect x="{t1}" y="310" width="{t2-t1}" height="180" fill="#fff0ee"/>')
+    g.curva(vm, color='#222', w=2.4, n=300)
+    g.texto(X0, -60, '−60', 9, 'end', '#444', dx=-6, dy=3).texto(X0, -70, '−70', 9, 'end', '#444', dx=-6, dy=3)
+    g.raw(rotulo(X0 - 40, 352, 'V (mV)', 10, 'middle', '#222', 700))
+    g2 = Graf(X0, 408, X1 - X0, 60, X0, X1, -0.1, 1.1)
+    def ic(x):
+        if x < t1 or x >= t2: return 0
+        return math.exp(-(x - t1) / 60)
+    g2.raw(linea(X0, g2.Y(0), X1, g2.Y(0), '#999', .8))
+    g2.curva(ic, color=AZ, w=2.4, n=400)
+    g2.raw(rotulo(X0 - 40, 440, sb('I', 'c'), 12, 'middle', AZ, 700))
+    g2.raw(rotulo((X1 + X0) / 2, 486, 'tiempo →', 9.5, 'middle', '#444'))
+    b.append(g.svg() + g2.svg())
+    b.append(ion(20, 296, 6, POS) + rotulo(32, 300, 'catión (+): Na⁺, K⁺…', 9.5, 'start', '#333') + ion(190, 296, 6, NEG) + rotulo(202, 300, 'anión (−): proteínas, Cl⁻…', 9.5, 'start', '#333'))
+    b.append(rotulo(t1 + (t2 - t1) / 2, 400, 'solo hay corriente capacitativa mientras el voltaje cambia', 9.6, 'middle', ROJ, 700))
+    return SVG(700, 494, ''.join(b))
+
+
+# ------------------------------------------------------------------ la goma en la tubería
+def tuberia(y, abomb, piston_x, flujo):
+    s = []
+    x0, x1, h = 20, 330, 60
+    s.append(f'<rect x="{x0}" y="{y}" width="{x1-x0}" height="{h}" fill="#cfe8f7" stroke="#6b8ea8" stroke-width="1.4"/>')
+    s.append(f'<rect x="{x0}" y="{y+4}" width="{x1-x0}" height="8" fill="#fff" opacity=".45"/>')
+    # pistón
+    s.append(f'<rect x="{piston_x}" y="{y+2}" width="12" height="{h-4}" fill="url(#c_metal)" stroke="#555"/>')
+    s.append(f'<rect x="{piston_x-50}" y="{y+h/2-4}" width="50" height="8" fill="#888"/>')
+    # goma
+    cx = 190
+    s.append(f'<path d="M{cx},{y} Q{cx+abomb*2},{y+h/2} {cx},{y+h}" fill="none" stroke="#d9822b" stroke-width="7" stroke-linecap="round"/>')
+    if flujo:
+        for yy in (y + 20, y + 40):
+            s.append(flecha([(80, yy), (130, yy)], 2.4, AZ) + flecha([(230, yy), (290, yy)], 2.4, AZ))
+    return ''.join(s)
+
+
+def fig_goma():
+    b = []
+    datos = [('1. Reposo: nadie empuja', 0, 40, False, 'el agua está quieta y la goma, plana'),
+             ('2. Empujo el pistón', 16, 70, True, 'el agua se mueve a los dos lados de la goma'),
+             ('3. Dejo de empujar', 22, 82, False, 'la goma queda estirada y el agua se para')]
+    for i, (t, ab, px, fl, txt) in enumerate(datos):
+        y = 22 + i * 96
+        b.append(rotulo(20, y - 6, t, 10.5, 'start', '#222', 700))
+        b.append(tuberia(y, ab, px, fl))
+        b.append(rotulo(345, y + 34, txt, 9.6, 'start', '#444'))
+    b.append(rotulo(190, 14, 'goma', 9.5, 'middle', '#b5651d', 700))
+    ley = [('agua', 'cargas (iones)'), ('goma (no deja pasar el agua)', 'bicapa lipídica (no deja pasar iones)'),
+           ('cuánto está estirada la goma', 'voltaje de la membrana'), ('agua moviéndose a los dos lados', 'corriente capacitativa')]
+    b.append(rotulo(400, 314, 'Equivale en la membrana a…', 10, 'start', '#222', 700))
+    for i, (a, m) in enumerate(ley):
+        yy = 332 + i * 15
+        b.append(rotulo(400, yy, a + ' →', 9.3, 'start', '#555') + rotulo(690, yy, m, 9.3, 'end', AZ, 700))
+    return SVG(700, 392, ''.join(b))
+
+
+# ------------------------------------------------------------------ Ic = C dV/dt con tres casos
+def fig_dvdt():
+    b = []
+    casos = [('V no cambia', 0, sb('I','c') + ' = 0'), ('V sube despacio', 0.4, sb('I','c') + ' pequeña'), ('V sube deprisa', 1.6, sb('I','c') + ' grande')]
+    for i, (t, pend, res) in enumerate(casos):
+        x0 = 40 + i * 225
+        b.append(rotulo(x0 + 90, 14, t, 10.5, 'middle', '#222', 700))
+        g = Graf(x0, 30, 180, 70, 0, 100, -0.1, 1.2)
+        g.raw(linea(x0, g.Y(0), x0 + 180, g.Y(0), '#ccc', .7))
+        g.curva(lambda x, p=pend: 0.1 if x < 20 else (min(1.15, 0.1 + p * (x - 20) / 60) if x < 80 else min(1.15, 0.1 + p)), color='#222', w=2.2)
+        g.raw(rotulo(x0 - 6, 70, 'V', 10, 'end', '#222', 700))
+        g2 = Graf(x0, 128, 180, 70, 0, 100, -0.1, 1.2)
+        g2.raw(linea(x0, g2.Y(0), x0 + 180, g2.Y(0), '#ccc', .7))
+        g2.curva(lambda x, p=pend: (p * 0.6 if 20 <= x < 80 else 0) if p < 1.5 else (0.95 if 20 <= x < 20 + 60 * (1.05 / p) else 0), color=AZ, w=2.4)
+        g2.raw(rotulo(x0 - 6, 168, sb('I', 'c'), 11, 'end', AZ, 700))
+        b.append(g.svg() + g2.svg())
+        b.append(rotulo(x0 + 90, 222, res, 10.5, 'middle', AZ, 700))
+    b.append(rotulo(350, 244, 'La corriente capacitativa no depende de cuánto voltaje hay, sino de lo rápido que cambia', 9.8, 'middle', '#222', 700))
+    return SVG(700, 254, ''.join(b))

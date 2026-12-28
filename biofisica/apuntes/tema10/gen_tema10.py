@@ -1,6 +1,7 @@
 """Genera tema10_apuntes.html (versión 3D, dic. 2026). Uso: python3 gen_tema10.py"""
 import os
 import figs_t10 as F
+import figs_t10c as F2
 
 def FR(a, b):
     return f'<span class="fr"><span>{a}</span><span>{b}</span></span>'
@@ -121,12 +122,29 @@ A(diap(8, 115))
 A(mio(f'''<p><b>¿Cuántos iones hacen falta para cargar la membrana?</b> Una célula de radio 25 µm (2,5·10⁻³ cm) tiene una superficie de 4π(2,5·10⁻³)² = 7,9·10⁻⁵ cm², así que C<sub>m</sub> = 7,9·10⁻⁵ µF = 79 pF. Para tenerla a −70 mV necesita Q = C · V = 79·10⁻¹² × 0,07 = 5,5·10⁻¹² C, que son {FR('5,5·10⁻¹²', '1,6·10⁻¹⁹')} ≈ 3,4·10⁷ iones. Parece mucho, pero dentro de esa célula hay unos 10¹³ iones de K⁺: el potencial de membrana lo crea <b>una fracción ridícula de los iones (uno de cada 300 000)</b>, pegados a las dos caras de la bicapa. Por eso, cuando hay un potencial de acción, las concentraciones prácticamente no cambian.</p>'''))
 
 A('<h3>Corriente capacitativa en la membrana</h3>')
-A(f'''<p>Si la carga que guarda el condensador es proporcional al voltaje, y la corriente es lo que cambia la carga por unidad de tiempo, sale la corriente capacitativa: la carga que guarda el condensador es proporcional a la capacidad y a la diferencia de potencial, y la corriente es siempre la derivada de la carga con respecto al tiempo.</p>
-<div class="formula">Q = C<sub>m</sub> · V<sub>m</sub> &nbsp;&nbsp;&nbsp;&nbsp; I<sub>c</sub> = {FR('dQ', 'dt')} &nbsp;&nbsp;&nbsp;⟹&nbsp;&nbsp;&nbsp; <b>I<sub>c</sub> = C<sub>m</sub> · {FR('dV<sub>m</sub>', 'dt')}</b></div>
-<p>Conclusión: la corriente capacitativa es mayor cuanto más rápido cambia el voltaje. Y al revés, muy importante: <b>si el voltaje no cambia, no hay corriente capacitativa</b>, por grande que sea la capacidad.</p>''')
-A(fig(F.fig_ic()))
-A('''<p><b>¿Cómo puede circular corriente por un aislante?</b> Esto confunde mucho, así que va paso a paso en las viñetas. Ningún ion atraviesa la bicapa. Lo que pasa es que, cuando meto cargas + dentro (viñeta 2), se acumulan en la cara interna y neutralizan parte de las − que había; a la vez, en la cara externa, ya no hay tanto − dentro que sujete a las + de fuera, y algunas se van. Resultado: por dentro han llegado cargas a la membrana y por fuera se han ido, así que <b>ha circulado corriente a los dos lados</b> sin que nadie cruce. Eso es I<sub>c</sub>. Al final (viñeta 3) hay menos carga separada: el voltaje ha cambiado.</p>''')
-A(diap(9, 110))
+A('''<p><b>De dónde sale el voltaje.</b> Lo primero es tener clara una idea: el potencial de membrana <b>no</b> lo crean todos los iones de la célula, sino solo una capa finísima de cargas <b>pegadas a las dos caras de la bicapa</b>. En reposo, por fuera hay cationes (+) pegados a la membrana y, por dentro, aniones (−) pegados a la membrana, atrayéndose a través de ella. <b>Cuantas más cargas separadas haya, más voltaje.</b> Eso es exactamente lo que dice la fórmula del condensador: la carga es proporcional a la capacidad y al voltaje.</p>''')
+A(f'''<div class="formula">Q = C<sub>m</sub> · V<sub>m</sub></div>
+<p>Así que, <b>para cambiar el voltaje, hay que cambiar la carga que hay pegada a la membrana</b>: o meter cargas, o quitarlas. Y mover cargas de un sitio a otro es, por definición, una corriente. Esa corriente, la que va a cargar o descargar la membrana, es la <b>corriente capacitativa</b> (I<sub>c</sub>).</p>
+<p><b>Paso a paso, con un electrodo.</b> En el dibujo se mete un microelectrodo dentro de la célula y se inyectan cargas positivas:</p>
+<ol>
+<li><b>Reposo.</b> 8 cationes fuera y 8 aniones dentro, pegados a la bicapa. El voltaje es −70 mV y no cambia, así que no se mueve ninguna carga: I<sub>c</sub> = 0.</li>
+<li><b>El electrodo mete cargas +.</b> Los cationes que entran por el electrodo van hacia la cara interna de la membrana, porque ahí están los aniones que los atraen, y se colocan junto a 3 de ellos. Esos 3 aniones ya tienen «pareja» dentro, así que dejan de sujetar a los 3 cationes que tenían enfrente, fuera; esos 3 cationes se sueltan de la membrana y se van hacia el líquido extracelular. Es decir: <b>por dentro se han movido cargas + hacia la membrana y por fuera se han movido cargas + alejándose de ella</b>. Hay corriente a los dos lados, en el mismo sentido, y <b>ningún ion ha atravesado la bicapa</b>. Mientras pasa esto, el voltaje está cambiando.</li>
+<li><b>Ya no entra más carga.</b> Ahora solo quedan 5 parejas separadas por la membrana en vez de 8: hay menos carga separada, así que el voltaje es menos negativo (−60 mV, se ha despolarizado). Como ya no se mueve nada, I<sub>c</sub> vuelve a ser 0, aunque el voltaje se haya quedado en otro valor.</li>
+</ol>''')
+A(fig(F2.fig_ic_paso()))
+A('''<p><b>Qué se ve en la gráfica de debajo.</b> Arriba, el voltaje: está quieto en −70 mV (viñeta 1), sube mientras el electrodo mete carga (viñeta 2, zona rosa) y se queda quieto en −60 mV (viñeta 3). Abajo, la corriente capacitativa: <b>solo existe en la zona rosa</b>, mientras el voltaje está cambiando. Antes y después vale cero, aunque el voltaje sea distinto en cada caso. Esa es la clave del apartado.</p>
+<p><b>Una comparación: la goma en la tubería.</b> Imagina una tubería llena de agua con una goma elástica que la corta por la mitad. La goma no deja pasar el agua, igual que la bicapa no deja pasar los iones. Si empujo el pistón, el agua de la izquierda empuja la goma, la goma se estira y empuja el agua de la derecha: <b>el agua se mueve a los dos lados de la goma, sin cruzarla</b>. En cuanto dejo de empujar, la goma se queda estirada (eso es el voltaje que queda) y el agua se para (ya no hay corriente). La corriente solo existe mientras la goma se está estirando.</p>''')
+A(fig(F2.fig_goma()))
+A(f'''<p><b>La fórmula.</b> La corriente siempre es la derivada de la carga con respecto al tiempo, es decir, cuánta carga se mueve por segundo. Si se deriva la ecuación del condensador (la capacidad es constante, lo que cambia es el voltaje), sale la corriente capacitativa:</p>
+<div class="formula">I<sub>c</sub> = {FR('dQ', 'dt')} &nbsp;&nbsp;&nbsp;⟹&nbsp;&nbsp;&nbsp; <b>I<sub>c</sub> = C<sub>m</sub> · {FR('dV<sub>m</sub>', 'dt')}</b></div>
+<p>{FR('dV<sub>m</sub>', 'dt')} es la <b>velocidad</b> a la que cambia el voltaje. Así que la corriente capacitativa es <b>mayor cuanto más rápido cambia el voltaje</b>, y si el voltaje no cambia, no hay corriente capacitativa, por grande que sea la capacidad. Las tres gráficas lo enseñan:</p>
+<ul>
+<li><b>V no cambia</b> (aunque valga −70 o −60 mV): la pendiente es cero, I<sub>c</sub> = 0.</li>
+<li><b>V sube despacio</b>: la pendiente es pequeña, I<sub>c</sub> es pequeña y dura mientras sube.</li>
+<li><b>V sube deprisa</b> hasta el mismo sitio: la pendiente es grande, I<sub>c</sub> es grande, pero dura menos. La carga total que se ha movido es la misma en los dos casos, porque el cambio de voltaje es el mismo; solo cambia lo rápido que se ha movido.</li>
+</ul>''')
+A(fig(F2.fig_dvdt()))
+A('''<p><b>Y C<sub>m</sub> delante.</b> Con el mismo cambio de voltaje, una membrana con más capacidad (más superficie, una célula más grande) necesita mover más carga, así que su corriente capacitativa es mayor. Por eso las células grandes tardan más en cambiar su voltaje con la misma corriente: tienen más membrana que cargar.</p>''')
 
 A('<h3>Interrelación de la corriente iónica y la capacitativa</h3>')
 A('''<p>Ahora juntamos todo. A una célula se le inyecta un pulso cuadrado de corriente I<sub>m</sub>. La célula es una resistencia (sus canales) y un condensador (su bicapa) <b>en paralelo</b>, así que la corriente inyectada tiene dos caminos: o carga el condensador (I<sub>c</sub>) o sale por los canales (I<sub>i</sub>, corriente iónica). En todo momento:</p>
