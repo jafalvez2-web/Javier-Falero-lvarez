@@ -357,6 +357,19 @@ Una comparación: en una caja de huevos de la misma talla, el PDI sería casi 0;
 - que la proteína se está **desplegando**: una cadena desplegada adopta muchas formas y la muestra se vuelve más heterogénea (en el ejemplo, la proteína nativa da PDI = 0,17 y la desplegada 0,29);
 - que hay **polvo o contaminantes** (ver artefactos, más abajo).
 
+**Ejemplo: cómo leer una gráfica con dos PDI.** Esta gráfica compara la **misma proteína** nativa y desplegada (con desnaturalizante):
+
+[[IMG img/emm02/f_pdi_ej.jpg 70% fija]]
+<p class="cap">Distribución de tamaños en intensidad de una proteína nativa (azul) y desplegada (rojo).</p>
+
+Los dos PDI están por debajo de 0,3, así que **cada muestra, por separado, es aceptablemente homogénea**: hay **una sola población** de partículas, sin agregados (no hay ningún pico a cientos de nm) y el tamaño medio es fiable. Pero la gráfica no está para decir eso, sino para **comparar las dos curvas**, y hay tres cosas que leer:
+
+1. **El pico se desplaza a la derecha** (R<sub>H</sub> de ~3,5 a ~5 nm). La cadena desplegada está **estirada**, ocupa más y se mueve más despacio, así que su radio hidrodinámico es **mayor**, aunque la masa sea la misma.
+2. **El pico se ensancha y baja.** Una proteína nativa tiene **una sola forma**, así que todas las moléculas miden casi lo mismo: pico estrecho. Una desplegada no tiene forma fija: cada molécula está en una conformación distinta, unas más estiradas y otras más recogidas, así que hay **más variedad de tamaños**: pico ancho. (El pico es más bajo porque, al ser más ancho, la misma señal se reparte en más tamaños.)
+3. **Por eso sube el PDI** (de 0,17 a 0,29): mide justo ese ensanchamiento. Que se acerque a 0,3 dice que la muestra desplegada es **más heterogénea**, no que tenga agregados.
+
+**Conclusión que se escribiría:** las dos muestras son monodispersas y sin agregados; al desplegarse, la proteína **aumenta su R<sub>H</sub>** (se expande) y la muestra se vuelve **más heterogénea en tamaños** (PDI mayor), como se espera de una cadena sin estructura fija. El umbral de 0,3 sirve para decidir si la medida es fiable, **no** para decir si la proteína está plegada.
+
 Ojo: el PDI se calcula con el ajuste de cumulantes. Si el PDI es alto, el Z-average **no vale** como tamaño de la proteína: hay que mirar la **distribución**.
 
 ### Paso 5. Número, volumen o intensidad: la trampa de las gráficas de DLS
