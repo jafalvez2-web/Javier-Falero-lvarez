@@ -109,6 +109,45 @@ Siempre los mismos cinco pasos. Las soluciones de los ejercicios van con estos m
    - **Si se mezclan dos proteínas** y sale un pico **antes** que las dos por separado, forman un **complejo**. Si salen sus dos picos como cuando van solas, **no** se unen.
 5. **Recuerda que la masa es aparente:** la SEC mide tamaño, no masa. Una proteína **alargada o desordenada** sale antes de lo que le toca y parece más pesada. Para el número de subunidades, se combina con la **SDS-PAGE** (masa de una cadena).
 
+### Qué verás según cómo esté la proteína
+
+Estos son los casos que salen en los ejercicios. En todos, las flechas de arriba son los **patrones** (en kDa) y la línea gris a trazos marca dónde sale el **monómero**, que es la referencia. Debajo de cada pico, la proteína que lo da, todas a la misma escala (cistatina, PDB 3GAX y 1G96; barnasa y barstar, PDB 1BRS).
+
+[[IMG img/emm02/c2_sec_casos1.jpg 92%]]
+
+<p class="cap">Casos 1 y 2: la línea gris a trazos marca dónde sale el monómero.</p>
+
+1. **Un pico junto al patrón de su masa:** la proteína es un **monómero** globular y la muestra es **homogénea**.
+2. **Un pico antes del monómero:** es más grande. Si sale hacia el doble de la masa, es un **dímero**; hacia el triple o el cuádruple, un trímero o un tetrámero.
+
+[[IMG img/emm02/c2_sec_casos2.jpg 92%]]
+
+<p class="cap">Casos 3 y 4: dos especies en la misma muestra (el agregado, a menor escala).</p>
+
+3. **Dos picos:** hay **dos especies**, por ejemplo monómero y dímero. La altura de cada pico dice cuánta proteína hay en cada una.
+4. **Un pico en V₀:** es un **agregado**, tan grande que no entra en ningún poro. Si es pequeño, la mayor parte de la proteína sigue bien; para quitarlo, la SEC preparativa.
+
+[[IMG img/emm02/c2_sec_casos3.jpg 92%]]
+
+<p class="cap">Casos 5 y 6: A (azul), B (verde) y la mezcla de las dos (gris).</p>
+
+5. **Mezcla de A y B que sale antes que cada una:** forman un **complejo**. Si en la mezcla desaparecen los picos de A y B sueltas, todo está unido; si quedan, sobra una de las dos.
+6. **Mezcla de A y B que da los dos picos de siempre:** **no** se unen (o se unen tan poco que el complejo no aguanta la carrera).
+
+[[IMG img/emm02/c2_sec_casos4.jpg 60% fija]]
+
+<p class="cap">Caso 7: una proteína desordenada de la misma masa que el monómero.</p>
+
+7. **Una proteína que sale mucho antes de lo que le toca por su masa:** no es globular. Es **desordenada** o **alargada**: ocupa más volumen y la SEC la hace parecer más pesada. Se comprueba con la masa de la SDS-PAGE o de la espectrometría de masas.
+
+**Cómo te lo pueden preguntar:**
+
+- «Explique el fundamento de la técnica e interprete la figura» → pasos 1–5 de arriba y decir qué caso es cada cromatograma.
+- «¿En qué estado de oligomerización está la proteína?» → casos 1–3, comparando con los patrones y con la masa de una cadena (SDS-PAGE).
+- «¿Se forma el complejo?» → casos 5 y 6. Es lo que se preguntó con SLR1 y GID1 (**EX-1**).
+- «¿Es consistente la masa con la de la secuencia?» → caso 7: si sale más pesada, sospecha de una proteína desordenada o alargada antes que de un oligómero.
+- «¿Qué control haría?» → pasar cada proteína **por separado**, pasar los **patrones** en la misma columna y analizar las **fracciones** de cada pico por **SDS-PAGE** para ver qué proteínas hay en él.
+
 # 3.Masa a alta resolución: espectrometría de masas <span class="ex">· ha caído en examen</span>
 
 ## 3.1 ¿Para qué hace falta tanta precisión?
