@@ -528,11 +528,11 @@ Su ventaja es que trabaja en disolución, sin columna, así que ve los equilibri
 
 # 6.Ejercicios propuestos: papers reales, formato de examen
 
-Están escritos **como las preguntas de examen**: un grupo de investigadores, un experimento, la figura y apartados con su puntuación. Las figuras son las **originales de los papers** (todos de acceso abierto con licencia CC BY, que permite reproducirlas citando la fuente), salvo la del P8, que es de un paper sin acceso abierto y está redibujada. Debajo de cada enunciado está la referencia. Las soluciones están en el apartado 8 y van **como las escribirías en el examen**.
+Están escritos **como las preguntas de examen**: un grupo de investigadores, un experimento, la figura y apartados con su puntuación. Todos se pueden hacer **solo con lo que has visto en este tema**: si hace falta un dato que no se ha explicado, va en el enunciado. Las figuras son las **originales de los papers** (de acceso abierto con licencia CC BY, que permite reproducirlas citando la fuente). Debajo de cada enunciado está la referencia. Las soluciones están en el apartado 7 y van **como las escribirías en el examen**. Hazlos antes que los de examen: son un entrenamiento.
 
 Como en los exámenes, **los papers también tienen errores**. En varios ejercicios hay un apartado que te pide buscarlos: se valora mucho que detectes cuándo los datos no cuadran.
 
-##### P1 · Citocromo c acetil-mimético: MALDI-TOF y espectro visible
+##### P1 · Citocromo c acetil-mimético: MALDI-TOF
 
 <div class="enun" markdown="1">
 El citocromo c (Cc) humano se acetila en las células en dos lisinas, **Lys8** y **Lys53**. Un grupo de investigadores quiere estudiar el efecto de esta modificación. Para imitar la acetilación, sustituyen cada lisina por **glutamina** (K8Q, K53Q) y, como control, por **alanina** (K8A, K53A). Antes de estudiar las proteínas comprueban su identidad y su estado, con los resultados de la figura: (A) espectros de masas, normalizados, de la proteína silvestre (WT) y de los mutantes; (B) espectros de absorción visible de las formas oxidada (línea discontinua) y reducida (línea continua); el panel B se interpreta en el Tema 3, aquí solo se usa el A.
@@ -552,7 +552,7 @@ El citocromo c (Cc) humano se acetila en las células en dos lisinas, **Lys8** y
 ##### P2 · BPTI: contar puentes disulfuro con ESI-MS
 
 <div class="enun" markdown="1">
-El inhibidor de tripsina pancreático bovino (**BPTI**) es una proteína pequeña con **6 cisteínas** que forman **3 puentes disulfuro** en el estado nativo. Un grupo de investigadores estudia su plegamiento oxidativo y, como control, prepara un doble mutante **C38S/C55S**, que solo puede formar 2 puentes. Miden cada proteína por **ESI-MS** en cuatro estados: **reducida**; **reducida y tratada con iodoacetamida (IAM)** en urea 8 M (la IAM se une a cada –SH libre); **replegada**; y **replegada y tratada con IAM** en urea 8 M. Las masas deconvolucionadas (Da) son:
+El inhibidor de tripsina pancreático bovino (**BPTI**) es una proteína pequeña con **6 cisteínas** que forman **3 puentes disulfuro** en el estado nativo. Un grupo de investigadores estudia su plegamiento oxidativo y, como control, prepara un doble mutante **C38S/C55S**, que solo puede formar 2 puentes. Miden cada proteína por **ESI-MS** en cuatro estados: **reducida**; **reducida y tratada con iodoacetamida (IAM)** en urea 8 M (la IAM se une a cada –SH libre); **replegada**; y **replegada y tratada con IAM** en urea 8 M. Datos: al formarse un **puente disulfuro** entre dos Cys, cada una pierde el H de su –SH, así que la proteína pesa **2,016 Da menos por puente**. La IAM se une a cada –SH libre y **suma 57,02 Da** por cada uno. Cambiar una **Cys por Ser** cambia un S (32,07 Da) por un O (16,00 Da). Las masas deconvolucionadas (Da) son:
 
 | | **BPTI silvestre** | **C38S/C55S** |
 |---|---|---|
@@ -570,36 +570,10 @@ El inhibidor de tripsina pancreático bovino (**BPTI**) es una proteína pequeñ
 
 *Paper:* Irvine, A. G. *et al.* (2014) «Protein disulfide-isomerase interacts with a substrate protein at all stages along its folding pathway». *PLoS ONE* 9, e82511 (Tabla 1). DOI 10.1371/journal.pone.0082511. El paper solo da la tabla, así que aquí no hay gráfica.
 
-##### P3 · CNNM4: ¿existe el dímero del cristal en disolución? (SEC-MALS)
+##### P3 · CD2AP: una mutación que rompe oligómeros (SEC, gel nativo y DLS)
 
 <div class="enun" markdown="1">
-**CNNM4** es una proteína de membrana implicada en el transporte de Mg²⁺. Un grupo de investigadores resuelve la estructura cristalina de su dominio intracelular **cNMP** y observa que forma un **dímero** (panel A: a la izquierda, el dímero; a la derecha, los residuos de la interfaz). Para saber si ese dímero existe en disolución, analizan por **SEC-MALS** (panel B) el dominio cNMP (izquierda; monómero de 20 936,78 Da) y la región intracelular completa **BAT-cNMP-Ctail** (derecha; monómero de 47 861,17 Da), silvestres (gris) y con la mutación **F631A** (naranja y amarillo), a **1 y a 10 mg/mL**. Las masas medidas son:
-
-| Construcción | 1 mg/mL | 10 mg/mL |
-|---|---|---|
-| cNMP silvestre | 24 740 ± 60 Da | 33 920 ± 50 Da |
-| cNMP F631A | 21 730 ± 50 Da | 26 440 ± 50 Da |
-| BAT-cNMP-Ctail silvestre | 51 120 ± 60 Da | 63 610 ± 100 Da |
-| BAT-cNMP-Ctail F631A | 49 230 ± 80 Da | 60 920 ± 90 Da |
-</div>
-
-[[IMG img/emm02/pr_cnnm4.jpg 80% fija]]
-<p class="cap">Figura original: Giménez-Mascarell <i>et al.</i> (2019) <i>Int. J. Mol. Sci.</i> 20, 6279, Fig. 4A–B (CC BY; recortado el panel C, de SAXS, que es del Tema 4). En B, la absorbancia (líneas finas) y la masa medida a lo largo del pico (líneas gruesas, eje derecho).</p>
-
-<div class="enun" markdown="1">
-**a)** Describa brevemente el fundamento de la técnica. ¿Por qué da una masa absoluta y la SEC sola no? **(0,75 puntos)**
-
-**b)** Interprete los resultados del dominio cNMP. Si en disolución solo hay monómero y dímero, la masa medida es M = M<sub>monómero</sub> × (1 + f), donde f es la fracción en peso de dímero: calcule f en cada caso. ¿Qué efecto tiene la mutación F631A y por qué, a la vista del panel A? **(1,25 puntos)**
-
-**c)** ¿Por qué la mutación F631A apenas afecta a BAT-cNMP-Ctail? ¿Por qué la masa no es constante a lo largo de cada pico? **(1 punto)**
-</div>
-
-*Paper:* Giménez-Mascarell, P. *et al.* (2019) «Structural insights into the intracellular region of the human magnesium transport mediator CNNM4». *Int. J. Mol. Sci.* 20, 6279. DOI 10.3390/ijms20246279.
-
-##### P4 · CD2AP: una mutación que rompe oligómeros (SEC, gel nativo, SEC-MALS y DLS)
-
-<div class="enun" markdown="1">
-**CD2AP** es una proteína de andamiaje de los podocitos del riñón, con grandes regiones intrínsecamente desordenadas. Su monómero pesa **≈ 73 kDa** y tiende a formar oligómeros. La mutación **K301M** se ha encontrado en pacientes con síndrome nefrótico. Un grupo de investigadores quiere saber si la mutación afecta a la oligomerización. Primero analizan las dos proteínas por **cromatografía de exclusión molecular** en una columna Superose 6 (figura 1A; en 1B, superpuestos con los patrones de masa molecular) y por **electroforesis en gel nativo azul** (BN-PAGE, figura 1C, a 5 y 12 µM).
+**CD2AP** es una proteína de andamiaje de los podocitos del riñón, con grandes regiones intrínsecamente desordenadas. Su monómero pesa **≈ 73 kDa** y tiende a formar oligómeros. La mutación **K301M** se ha encontrado en pacientes con síndrome nefrótico. Un grupo de investigadores quiere saber si la mutación afecta a la oligomerización. Primero analizan las dos proteínas por **cromatografía de exclusión molecular** en una columna Superose 6 (figura 1A; en 1B, superpuestos con los patrones de masa molecular) y por **electroforesis en gel nativo** (figura 1C, a 5 y 12 µM). Un gel nativo es como una SDS-PAGE pero **sin SDS**: la proteína no se despliega y sus subunidades siguen juntas, así que cada banda es un oligómero entero, y los más grandes corren menos.
 </div>
 
 [[IMG img/emm02/pr_cd2ap_sec.jpg 92% fija]]
@@ -608,28 +582,19 @@ El inhibidor de tripsina pancreático bovino (**BPTI**) es una proteína pequeñ
 <div class="enun" markdown="1">
 **a)** Describa brevemente el fundamento de la cromatografía de exclusión molecular e interprete la figura 1. ¿Qué aporta el gel? **(1 punto)**
 
-A continuación analizan las muestras por **SEC-MALS** (figura 2). En A y A' se representan la señal de dispersión de luz a 90° (azul) y la de índice de refracción (rojo); en B y B', la masa molecular calculada a lo largo del pico (azul) junto con el índice de refracción (rojo).
-</div>
-
-[[IMG img/emm02/pr_cd2ap_mals.jpg 92% fija]]
-<p class="cap src">Figura 2 del ejercicio. Original: Qadri <i>et al.</i> (2026), Fig. 3 (CC BY).</p>
-
-<div class="enun" markdown="1">
-**b)** ¿Qué información aporta esta técnica que no daba la de la figura 1? Interprete los resultados: ¿cuántas subunidades tiene cada oligómero? ¿Qué indica la forma de la curva de masa en cada caso? **(1 punto)**
-
-Por último, miden por **DLS** la distribución de tamaños ponderada por intensidad (figura 3; A–C en condiciones nativas, D en **urea 8 M**). En el texto, los autores dan un radio hidrodinámico de **54 nm** para la proteína silvestre y de **37 nm** para K301M, con un índice de polidispersión de «**0,285 %**», y dicen que en urea las dos proteínas tienen un radio de 100–120 nm porque están «desplegadas o expandidas».
+Por último, miden por **DLS** la distribución de tamaños ponderada por intensidad (figura 2; A–C en condiciones nativas, D en **urea 8 M**). En el texto, los autores dan un radio hidrodinámico de **54 nm** para la proteína silvestre y de **37 nm** para K301M, con un índice de polidispersión de «**0,285 %**», y dicen que en urea las dos proteínas tienen un radio de 100–120 nm porque están «desplegadas o expandidas».
 </div>
 
 [[IMG img/emm02/pr_cd2ap_dls.jpg 92% fija]]
-<p class="cap src">Figura 3 del ejercicio. Original: Qadri <i>et al.</i> (2026), Fig. 4 (CC BY).</p>
+<p class="cap src">Figura 2 del ejercicio. Original: Qadri <i>et al.</i> (2026), Fig. 4 (CC BY).</p>
 
 <div class="enun" markdown="1">
-**c)** Describa brevemente el fundamento del DLS e interprete la figura 3. ¿Son coherentes estos radios con las masas del SEC-MALS? Comente cualquier afirmación de los autores que le parezca incorrecta. **(1 punto)**
+**b)** Describa brevemente el fundamento del DLS e interprete la figura 2. ¿Son coherentes estos radios con lo que se vio en la figura 1? Comente cualquier afirmación de los autores que le parezca incorrecta. **(1 punto)**
 </div>
 
 *Paper:* Qadri, S. *et al.* (2026) «The K301M mutation impairs the structure and oligomerization of CD2AP: consequences for nephrotic syndrome». *Biosci. Rep.* 46, BSR20260426. DOI 10.1042/BSR20260426.
 
-##### P5 · CysHv: una cistatina que se inactiva al dimerizar (SEC, SDS-PAGE y DLS)
+##### P4 · CysHv: una cistatina que se inactiva al dimerizar (SEC, SDS-PAGE y DLS)
 
 <div class="enun" markdown="1">
 Las **cistatinas** son inhibidores de proteasas de cisteína. Un grupo de investigadores purifica **CysHv**, una cistatina de sanguijuela de **12,3 kDa** con dos puentes disulfuro internos, como **monómero activo**. Observan que, al guardarla, pierde actividad, así que estudian su estado de oligomerización:
@@ -647,12 +612,12 @@ Las **cistatinas** son inhibidores de proteasas de cisteína. Un grupo de invest
 
 **b)** ¿Está el dímero unido por puentes disulfuro entre las dos cadenas? Razónelo con el panel C. ¿Por qué la proteína migra a distinta altura en condiciones reductoras y no reductoras? **(1 punto)**
 
-**c)** Describa brevemente el fundamento del DLS e interprete el panel D. Con un modelo del monómero y otro de un dímero por **intercambio de dominios** (*domain swapping*), los autores calculan diámetros hidrodinámicos de **3,80 y 5,08 nm**, y dicen que coinciden con el DLS. ¿Está de acuerdo? **(1 punto)**
+**c)** Describa brevemente el fundamento del DLS e interprete el panel D. Con un modelo del monómero y otro de un dímero por **intercambio de dominios** (*domain swapping*: cada subunidad cede un trozo de su cadena a la otra, así que las dos quedan entrelazadas y forman un dímero **alargado**), los autores calculan diámetros hidrodinámicos de **3,80 y 5,08 nm**, y dicen que coinciden con el DLS. ¿Está de acuerdo? **(1 punto)**
 </div>
 
 *Paper:* Fessel, M. R. *et al.* (2026) «Environment-dependent dimerization as a functional switch in leech cystatin CysHv». *Toxins* 18, 300. DOI 10.3390/toxins18070300.
 
-##### P6 · Anticuerpo IgE terapéutico: estabilidad por DLS
+##### P5 · Anticuerpo IgE terapéutico: estabilidad por DLS
 
 <div class="enun" markdown="1">
 **MOv18 IgE** es un anticuerpo terapéutico contra el cáncer (una IgE pesa unos **190 kDa**). Para comprobar su estabilidad, un grupo de investigadores somete la formulación (1 mg/mL) a **calor** (56 °C durante 24 h; 80 °C durante 15 min) o a un ciclo de **congelación-descongelación (FT)**. Analizan las muestras por **NTA** (*nanoparticle tracking analysis*, que sigue al microscopio las partículas grandes una a una; paneles a y b) y por **DLS** (c: distribución de diámetros ponderada por intensidad, con el valor de cada pico; d: **Z-average** y **PDI**).
@@ -670,53 +635,6 @@ Las **cistatinas** son inhibidores de proteasas de cisteína. Un grupo de invest
 </div>
 
 *Paper:* Considine, A. *et al.* (2025) «Assessment of biophysical properties of the first-in-class anti-cancer IgE antibody drug MOv18 IgE demonstrates monomeric purity and stability». *mAbs* 17, 2512211. DOI 10.1080/19420862.2025.2512211.
-
-##### P7 · OAS2: ¿dímero estable o equilibrio? (ultracentrifugación analítica)
-
-<div class="enun" markdown="1">
-La **2'-5'-oligoadenilato sintetasa 2 (OAS2)** humana es una enzima antiviral. Un grupo de investigadores quiere saber en qué estado de asociación está en disolución. Para ello realizan experimentos de **velocidad de sedimentación** a cuatro concentraciones de proteína (de 0,16 a 1,33 g/L) y obtienen las distribuciones **c(s)** de la figura.
-</div>
-
-[[IMG img/emm02/pr_oas2.jpg 46% fija]]
-<p class="cap src">Figura original: Koul <i>et al.</i> (2025) <i>Biophys. J.</i> 124, 1178, Fig. 1C (CC BY).</p>
-
-<div class="enun" markdown="1">
-**a)** Describa brevemente el fundamento del experimento y qué información se obtiene de él. **(0,5 puntos)**
-
-**b)** Interprete la figura. ¿Qué se puede decir del equilibrio monómero ⇄ dímero? ¿Basta el valor de s para afirmar que es un dímero? **(1 punto)**
-</div>
-
-*Paper:* Koul, A. *et al.* (2025) «Structural and hydrodynamic characterization of dimeric human oligoadenylate synthetase 2». *Biophys. J.* 124, 1178. DOI 10.1016/j.bpj.2025.02.025. En acceso abierto solo está esta figura.
-
-##### P8 · ESI frente a MALDI en un proteoma completo
-
-<div class="enun" markdown="1">
-Un grupo de investigadores quiere identificar el mayor número posible de proteínas de células humanas de páncreas por espectrometría de masas, y se pregunta qué fuente de ionización es mejor. Separan las proteínas por **SDS-PAGE**, cortan los carriles en **13 fracciones** según el tamaño, las digieren con **tripsina** y analizan los péptidos por espectrometría de masas en tándem, con una fuente **ESI** o **MALDI** y analizadores equivalentes. Identifican más de **72 000 péptidos**, de los que solo un **39 %** se detectan con las dos fuentes.
-
-**a)** La figura 1 muestra la caracterización del fraccionamiento: (a) masas de todas las proteínas identificadas; (b) proteínas identificadas en cada fracción; (c) masas de las proteínas de cada fracción; (d) número de fracciones en las que aparece cada péptido. ¿Qué indica? ¿Por qué conviene fraccionar la muestra? **(0,5 puntos)**
-</div>
-
-*Paper:* Nadler, W. M. *et al.* (2017) «MALDI versus ESI: the impact of the ion source on peptide identification». *J. Proteome Res.* 16, 1207–1215.
-
-[[IMG img/emm02/t2_nadler_f1.jpg 84% fija]]
-<p class="cap">Figura 1 del ejercicio. Redibujo de la figura 1 de Nadler <i>et al.</i> 2017 (valores leídos a ojo; el paper no es de acceso abierto).</p>
-
-<div class="enun" markdown="1">
-**b)** Las figuras 2 y 3 comparan los péptidos que identifica cada fuente: en la 2, (a) la identificación de los péptidos que llevan cada aminoácido, relativa a lo esperado, y (b) el último aminoácido del péptido; en la 3, distintas propiedades de los péptidos que ve solo MALDI (naranja), solo ESI (azul) o las dos (verde). Describa brevemente el fundamento de las dos fuentes de ionización e interprete los resultados. **(1,5 puntos)**
-</div>
-
-[[IMG img/emm02/t2_nadler_f2.jpg 84% fija]]
-<p class="cap">Figura 2 del ejercicio. Redibujo de la figura 2 de Nadler <i>et al.</i> 2017. En el original, (b) son tres logos de secuencia; aquí solo se dibuja la última posición.</p>
-
-[[IMG img/emm02/t2_nadler_f3.jpg 86% fija]]
-<p class="cap">Figura 3 del ejercicio. Redibujo de la figura 3 de Nadler <i>et al.</i> 2017: (a) índice alifático; (b) GRAVY; (c) punto isoeléctrico; (d) carga neta a pH 1; (e) carga del ion en ESI de los péptidos con una Arg, Lys o His de más; (f) número de aminoácidos básicos; (g) masa del péptido; (h) identificación de los péptidos con His.</p>
-
-<div class="enun" markdown="1">
-**c)** Explique los resultados de la figura 4: (a) modificaciones encontradas con cada fuente; (b) cociente entre la forma sin oxidar y la oxidada del mismo péptido; (c) espectros MS/MS del péptido AVEYLLMGIPGDR con la Met oxidada y sin oxidar; (d) una reacción. **(1 punto)**
-</div>
-
-[[IMG img/emm02/t2_nadler_f4.jpg 100% fija]]
-<p class="cap">Figura 4 del ejercicio. Redibujo de la figura 4 de Nadler <i>et al.</i> 2017 (masas de los fragmentos calculadas; alturas a ojo).</p>
 
 # 7.Soluciones de los ejercicios propuestos
 
@@ -744,42 +662,22 @@ El pie de figura dice 12 235 y 12 179 Da, y los rótulos del panel, 12 237 y 12 
 
 El paper dice que el carboxamidometilo pesa **58 Da**. Eso es lo que pesa el grupo, pero lo que **se suma** es 57, porque sustituye a un H. Con 58 no cuadraría (6 × 58 = 348).
 
-Ojo: en el mutante C38S/C55S quedan las Cys 5, 14, 30 y 51. En la estructura nativa solo la 30 y la 51 están juntas (la 5 y la 14 están a unos 24 Å), así que el segundo puente que indica la masa tiene que ser un puente **no nativo**.
-
 > **c) Respuesta de 10.** Si la forma replegada **no gana masa** con IAM, es que **no le queda ningún –SH libre**: todas las Cys están formando puentes. La **urea 8 M desnaturaliza** la proteína para que la IAM llegue también a las Cys **enterradas**. Sin urea, una Cys libre escondida en el interior no reaccionaría y daría un falso «no hay –SH libres».
 
-### P3 · CNNM4 por SEC-MALS
-
-[[IMG img/emm02/c2_p3.jpg 58%]]
-<p class="cap">Lo que hay en cada pico marcado (dominio cNMP de CNNM4, PDB 6G52; la Phe631 de cada cadena, en rojo). La masa medida es intermedia entre monómero y dímero porque los dos se interconvierten deprisa; con F631A el equilibrio se desplaza hacia el monómero.</p>
-
-> **a) Respuesta de 10.** La **SEC** separa por **tamaño (radio hidrodinámico)**, y la masa se obtiene de una **calibración con patrones globulares**: es una masa **aparente**, que falla si la proteína no es globular o interacciona con la columna. En el **SEC-MALS**, a la salida de la columna se miden la **dispersión de luz a varios ángulos** y la **concentración** (índice de refracción o absorbancia). Como la luz dispersada es ∝ **M × c**, la masa sale **en cada punto del pico**, sin calibración y sin suponer ninguna forma: es una masa **absoluta**.
-
-> **b) Respuesta de 10.** El monómero de cNMP pesa 20,9 kDa y el dímero, 41,9 kDa. Se miden **24,7 kDa** a 1 mg/mL y **33,9 kDa** a 10 mg/mL: valores **intermedios** que **suben con la concentración**. Es un **equilibrio monómero ⇄ dímero rápido**: el MALS ve la masa media, y al concentrar, el equilibrio se desplaza hacia el dímero. Con f = M<sub>medida</sub>/M<sub>mono</sub> − 1: **silvestre**, f = **0,18** y **0,62**; **F631A**, f = **0,04** y **0,26**. La mutación **dimeriza mucho menos**, porque en el panel A la **Phe631** está en el centro de la **interfaz** del dímero (entre las hebras β4 y β5 de las dos subunidades, rodeada de residuos hidrofóbicos). Cambiarla por Ala debilita la interfaz.
-
-> **c) Respuesta de 10.** En BAT-cNMP-Ctail, f = **0,07** y **0,33** (silvestre), y **0,03** y **0,27** (F631A): la mutación casi no cambia nada, porque esta construcción tiene **otra interfaz de dimerización**, el **módulo de Bateman**, que sigue intacto. La masa **baja a lo largo del pico** porque el equilibrio es rápido: la parte más concentrada del pico (y la delantera, donde sale el dímero, que es más grande) tiene más dímero, y la cola, más diluida, tiene más monómero. Una línea de masa **plana** indicaría una especie homogénea.
-
-### P4 · CD2AP
+### P3 · CD2AP
 
 > **a) Respuesta de 10.** En la **SEC**, la columna está rellena de bolitas porosas: las moléculas grandes no entran en los poros y salen **antes**, y las pequeñas recorren los poros y salen **después**. Se separa por **radio hidrodinámico**. La proteína silvestre eluye a **≈ 13 mL**, con un hombro hacia 12 mL, y K301M a **≈ 16 mL**: el mutante es **mucho más pequeño**. Comparado con los patrones (1B), el silvestre sale entre los más grandes. Pero CD2AP es en buena parte **desordenada**, y una proteína desordenada ocupa mucho más volumen que una globular de la misma masa: **la SEC sobreestima su masa**, así que no se puede convertir el volumen de elución en un número de subunidades. El **gel nativo** (sin SDS, las proteínas conservan su estado de oligomerización) lo confirma: el silvestre forma sobre todo especies muy grandes (> 669 kDa, que apenas entran en el gel, más a 12 µM), y K301M da bandas más pequeñas (≈ 440 y ≈ 150 kDa).
 
 [[IMG img/emm02/c2_p4_sec.jpg 88%]]
-<p class="cap">Lo que eluye en cada pico (CD2AP dibujada con sus tres dominios SH3 reales, PDB 3U23, unidos por tramos desordenados): el silvestre sale antes porque forma oligómeros grandes; K301M, sobre todo dímeros.</p>
+<p class="cap">Lo que eluye en cada pico (CD2AP dibujada con sus tres dominios SH3 reales, PDB 3U23, unidos por tramos desordenados): el silvestre sale antes porque forma oligómeros grandes; K301M forma oligómeros más pequeños.</p>
 
-> **b) Respuesta de 10.** El **SEC-MALS** da la **masa absoluta** en cada punto del pico, sin depender de la forma, que es justo el problema de la figura 1. **Silvestre:** la masa va de **≈ 650 kDa** en el frente del pico a **≈ 200 kDa** en la cola (media ≈ 400–450 kDa): con un monómero de 73 kDa son **unas 5–7 subunidades** de media. Como la masa **no es constante**, es una **mezcla heterogénea** de oligómeros de distintos tamaños, que pueden estar en equilibrio. **K301M:** **≈ 150–200 kDa** y la línea es casi **plana**: una especie más homogénea, de **2–3 subunidades** (sobre todo dímero). La mutación **rompe los oligómeros grandes**. El pico pequeño de dispersión a ≈ 45 min, sin apenas señal de índice de refracción, son **agregados grandes**, que dispersan mucha luz aunque haya muy poca masa (la luz dispersada es ∝ M × c).
-
-[[IMG img/emm02/c2_p4_mals.jpg 88%]]
-<p class="cap">Los mismos oligómeros vistos con el MALS: en el silvestre la masa cambia a lo largo del pico (oligómeros de varios tamaños); en K301M es casi constante.</p>
-
-El paper da tres rangos distintos para la proteína silvestre: 300–500 kDa en el texto, 350–600 en el pie y ≈ 650–200 en la gráfica.
-
-> **c) Respuesta de 10.** El **DLS** ilumina la muestra con un láser y mide cómo **fluctúa** la intensidad dispersada por el movimiento browniano de las partículas. La **función de autocorrelación** decae más deprisa cuanto más rápido se mueven, lo que da el **coeficiente de difusión**, y con **Stokes-Einstein**, el **radio hidrodinámico**. Las dos proteínas tienen **dos poblaciones**, de **≈ 8–10 nm** y de **≈ 60–80 nm**. La distribución está **ponderada por intensidad**, y la intensidad crece con **r⁶**: una partícula de 70 nm dispersa millones de veces más que una de 8 nm. La población grande **domina la señal pero es minoritaria en número y en masa**. Los oligómeros del SEC-MALS (≈ 400 kDa, que en una proteína globular serían ≈ 5–6 nm de radio, y algo más al ser desordenada) se corresponden con el pico **pequeño**. Los radios de **54 y 37 nm** no describen la especie mayoritaria: son agregados. **Errores:** (1) el **PDI no tiene unidades**: es 0,285, no «0,285 %», y un PDI > 0,2 indica una muestra polidispersa; (2) en **urea 8 M**, una cadena desplegada de 73 kDa (≈ 640 residuos) tendría un radio de **≈ 9 nm**, no de 100–120 nm: un pico único a 100 nm indica que en urea **la proteína agrega**, no que esté «expandida».
+> **b) Respuesta de 10.** El **DLS** ilumina la muestra con un láser y mide cómo **fluctúa** la intensidad dispersada por el movimiento browniano de las partículas. La **función de autocorrelación** decae más deprisa cuanto más rápido se mueven, lo que da el **coeficiente de difusión**, y con **Stokes-Einstein**, el **radio hidrodinámico**. Las dos proteínas tienen **dos poblaciones**, de **≈ 8–10 nm** y de **≈ 60–80 nm**. La distribución está **ponderada por intensidad**, y la intensidad crece con **r⁶**: una partícula de 70 nm dispersa millones de veces más que una de 8 nm. La población grande **domina la señal pero es minoritaria en número y en masa**. Los oligómeros que se veían en la SEC y en el gel se corresponden con el pico **pequeño**, que es el que tiene casi toda la proteína. Los radios de **54 y 37 nm** que dan los autores no describen la especie mayoritaria: son los **agregados**, que se llevan casi toda la luz. Lo que sí es coherente con la figura 1 es que K301M es **más pequeña** que la silvestre. **Errores:** (1) el **PDI no tiene unidades**: es 0,285, no «0,285 %», y un PDI > 0,2 indica una muestra polidispersa; (2) en **urea 8 M**, un pico único a 100–120 nm es **diez veces mayor** que los oligómeros nativos (≈ 8–10 nm). Desplegar una cadena la hace más grande, pero no tanto: lo que indica es que en urea **la proteína agrega**, no que esté «expandida».
 
 [[IMG img/emm02/c2_p4_dls.jpg 88%]]
 <p class="cap">Qué da cada pico del DLS: el pequeño, los oligómeros (la mayoría de la proteína); el grande, unos pocos agregados que, por ser grandes, dispersan casi toda la luz.</p>
 
 
-### P5 · CysHv
+### P4 · CysHv
 
 [[IMG img/emm02/c2_p5.jpg 80%]]
 <p class="cap">Las dos especies de los paneles A y D (cistatina C humana: monómero, PDB 3GAX; dímero por intercambio de dominios, PDB 1G96). El dímero es alargado, por eso sale algo antes de lo que le tocaría en la SEC y su diámetro en el DLS casi duplica el del monómero.</p>
@@ -788,10 +686,10 @@ El paper da tres rangos distintos para la proteína silvestre: 300–500 kDa en 
 
 > **b) Respuesta de 10.** En condiciones **reductoras** (que rompen los puentes disulfuro) sale **una sola banda** de ≈ 14 kDa en todas las muestras. En condiciones **no reductoras**, casi todo sigue siendo monómero, y solo a 1,2 g/L aparece una banda **muy débil** a ≈ 27–30 kDa. Como la SEC ve hasta un **≈ 48 % de dímero**, la mayor parte del dímero **no está unida por puentes disulfuro**: se separa con el SDS, así que es **no covalente** (encaja con un intercambio de dominios). La proteína migra **más abajo** (≈ 11 kDa) en condiciones no reductoras porque los **puentes disulfuro internos** la mantienen **compacta** incluso en SDS, y una proteína compacta corre más que una cadena estirada.
 
-> **c) Respuesta de 10.** El **DLS** mide las **fluctuaciones** de la luz dispersada por el movimiento browniano: de su autocorrelación sale el **coeficiente de difusión** y, con Stokes-Einstein, el **diámetro hidrodinámico**. En el panel D, el monómero tiene un máximo en **≈ 2,1 nm** y el dímero, en **≈ 3,9 nm**: el dímero es claramente mayor, lo que confirma que son dos especies distintas. El cociente (≈ 1,9) es mucho mayor que el de dos esferas compactas (2^(1/3) ≈ 1,26), lo que apunta a un dímero **alargado**, como uno por intercambio de dominios. **No estoy de acuerdo** con que coincida con el modelo: el monómero da **2,1 nm frente a 3,80 nm**. Además, una proteína globular de 12 kDa tiene un diámetro de **≈ 3 nm**, así que 2,1 nm es **demasiado pequeño**. La distribución **en número** desplaza los picos hacia los tamaños pequeños, y los propios autores dan **3,75 nm** de media en otra figura del mismo paper.
+> **c) Respuesta de 10.** El **DLS** mide las **fluctuaciones** de la luz dispersada por el movimiento browniano: de su autocorrelación sale el **coeficiente de difusión** y, con Stokes-Einstein, el **diámetro hidrodinámico**. En el panel D, el monómero tiene un máximo en **≈ 2,1 nm** y el dímero, en **≈ 3,9 nm**: el dímero es claramente mayor, lo que confirma que son dos especies distintas. El dímero mide casi el **doble** que el monómero. Si las dos subunidades se juntaran en una bola compacta, el tamaño crecería mucho menos; casi el doble apunta a un dímero **alargado**, como uno por intercambio de dominios. **No estoy de acuerdo** con que coincida con el modelo: el monómero da **2,1 nm frente a 3,80 nm**. La explicación más probable es que el panel D es una distribución **en número**, que desplaza los picos hacia los tamaños pequeños (apartado 4.3, paso 5): para comparar con un modelo hay que usar el mismo tipo de distribución.
 
 
-### P6 · IgE por DLS
+### P5 · IgE por DLS
 
 [[IMG img/emm02/c2_p6.jpg 80%]]
 <p class="cap">Lo que hay en cada muestra, con el número de su pico (el anticuerpo se dibuja con la estructura de una IgG, PDB 1IGT, que tiene la misma forma en Y).</p>
@@ -802,38 +700,6 @@ El paper da tres rangos distintos para la proteína silvestre: 300–500 kDa en 
 
 > **c) Respuesta de 10.** **No.** El PDI mide la **anchura relativa** de la distribución, no si la proteína está bien. Al calentar, **toda** la población se ha hecho más grande a la vez, y la distribución es más estrecha en proporción, pero la proteína está **agregada** (el Z-average se ha duplicado). Hay que mirar **siempre el tamaño y el PDI juntos**. Los picos de **≈ 1 nm** son demasiado pequeños para una proteína de 190 kDa: son componentes del **tampón** o ruido del ajuste. Los de **> 1000 nm** son **polvo o agregados muy grandes**, en el límite de lo que el DLS puede medir. En intensidad parecen pequeños, pero no se deben interpretar como especies de la muestra.
 
-
-### P7 · OAS2 por AUC
-
-[[IMG img/emm02/c2_p7.jpg 50%]]
-<p class="cap">El único pico, a 6,5 S, es el dímero de OAS2 (PDB 9H1Z): no aparece monómero a ninguna concentración.</p>
-
-> **a) Respuesta de 10.** Es **velocidad de sedimentación** en una **ultracentrífuga analítica**. Se centrifuga a alta velocidad y se sigue con un sistema óptico **cómo avanza el frente** de proteína hacia el fondo. Del análisis de la serie de perfiles se obtiene la **distribución c(s)**: cuánta proteína hay con cada **coeficiente de sedimentación s**, que depende de la **masa y de la forma**.
-
-> **b) Respuesta de 10.** A las **cuatro concentraciones** (un intervalo de 8 veces) sale **un único pico estrecho** en el **mismo valor, 6,5 S**, cuyo tamaño solo crece con la concentración. No aparece ningún pico de monómero, y el pico **no se desplaza ni se ensancha**. Si hubiera un equilibrio monómero ⇄ dímero en este intervalo, el pico se movería con la concentración (como el SEC-MALS de CNNM4). Por tanto, es **una sola especie estable**: si es un dímero, su K<sub>D</sub> está **muy por debajo** de 0,16 g/L. El valor de s **no basta** para decir que es un dímero, porque depende de la masa **y de la forma**: hace falta combinarlo con la fricción (el coeficiente friccional f/f₀), con el **equilibrio de sedimentación** o con el **SEC-MALS** para obtener la masa.
-
-
-### P8 · ESI frente a MALDI
-
-**Cómo se razona la figura 1:**
-- (a) La mayoría de las proteínas pesan entre **15 y 80 kDa**: es la forma típica de un proteoma.
-- (b) En cada fracción se identifican **≈ 750–1000 proteínas**: ninguna fracción está vacía ni saturada.
-- (c) La nube de masas **sube** de la fracción 1 a la 13: el gel ha separado **por tamaño**.
-- (d) ≈ 2/3 de los péptidos salen en **una sola fracción** y ≈ 20 % en dos: cada proteína cae en su fracción, así que **el gel separa bien**.
-
-> **a) Respuesta de 10.** La figura 1 es el **control del fraccionamiento**. Las proteínas se reparten bien entre las 13 fracciones, la masa sube de la primera a la última, y casi todos los péptidos aparecen en una o dos fracciones: el gel ha separado por tamaño. Conviene fraccionar para que en cada medida haya **menos péptidos a la vez**, sus señales **no se solapen** y, en ESI, **no compitan por la carga**.
-
-**Cómo se razonan las figuras 2 y 3:**
-- 2a: **Arg**, MALDI muy por encima (≈ 1,6); **Lys**, ESI por encima; **Met**, MALDI muy por debajo (≈ 0,3); **His**, ESI por debajo (≈ 0,6).
-- 2b: los péptidos que solo ve MALDI acaban **casi todos en R**, y los que solo ve ESI, sobre todo en **K**.
-- 3a–b: los péptidos «solo MALDI» son **menos alifáticos** y un poco **más hidrofílicos**, aunque las curvas casi se solapan.
-- 3c–d y 3f: los «solo MALDI» son más a menudo **básicos** (pI 9–10, 2–3 cargas a pH 1, dos aminoácidos básicos).
-- 3e: en ESI, un **Arg, Lys o His de más** sube la carga del ion de 2+ a **3+**.
-- 3h: los péptidos con **His** se identifican peor en ESI (≈ 0,6) que en MALDI (≈ 1).
-
-> **b) Respuesta de 10.** En **MALDI** el péptido se cocristaliza con una matriz que absorbe el láser y le cede **un protón**: sale con **una sola carga**. En **ESI** sale de un capilar a alto voltaje en gotas cargadas que se evaporan y se rompen, y queda con **varias cargas**. Como en MALDI el péptido debe quedarse con un único protón, se ionizan mejor los que tienen un grupo **muy básico**: la **Arg** (guanidinio, pK<sub>a</sub> ≈ 12,5). Como la tripsina corta detrás de Lys o Arg, los péptidos que **acaban en Arg** y los **más básicos** son los que gana MALDI (2a, 2b, 3c, 3d, 3f). En ESI basta con cualquier grupo básico, así que ve bien los que acaban en **Lys**. La His sube la carga en ESI a 3+ (3e), y esos péptidos se identifican peor (3h). La **hidrofobicidad influye poco** (3a–b). **Conclusión:** cada fuente ve péptidos distintos (solo el 39 % en común), así que son **complementarias**.
-
-> **c) Respuesta de 10.** La oxidación de la **Met** (+16 Da) se encuentra mucho más con **ESI** (≈ 13 % de los péptidos) que con **MALDI** (≈ 3 %) (panel a). Además, en MALDI la forma oxidada de un mismo péptido se ve **unas 4 veces peor** que la no oxidada, y en ESI, igual (panel b). La razón está en los espectros **MS/MS** (panel c), en los que se rompe el péptido para leer su secuencia por los fragmentos b (extremo N) e y (extremo C). En **MALDI**, con una carga, la Met oxidada pierde **CH₃SOH (64 Da)** (panel d) antes que nada, y el espectro es un único pico a «**precursor − 64**», sin fragmentos útiles: el péptido no se identifica. En **ESI**, con dos cargas, sale la **serie completa de fragmentos** y se lee la secuencia.
 
 # 8.Ejercicios de examen
 
