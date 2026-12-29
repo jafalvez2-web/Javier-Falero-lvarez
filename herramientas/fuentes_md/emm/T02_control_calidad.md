@@ -80,6 +80,8 @@ Para responder a cada pregunta hay técnicas de **baja resolución** (rápidas y
 
 La idea clave es que, como desnaturaliza y separa las subunidades, **la SDS-PAGE te da la masa de UNA cadena polipeptídica**, no la del complejo. Además, si en el carril aparece una sola banda, sabes que la muestra está **pura**.
 
+Si se quita el agente reductor (DTT o β-mercaptoetanol), la SDS-PAGE es **no reductora**: los puentes disulfuro **no se rompen**, y dos cadenas unidas por un puente S–S salen juntas, en una banda del doble de masa. Y si además se quita el SDS, el gel es **nativo**: la proteína no se despliega y sus subunidades siguen juntas, así que cada banda es un **oligómero entero**, y los más grandes corren menos.
+
 ## 2.3 SEC + SDS-PAGE = estado de oligomerización <span class="ex">· ha caído en examen</span>
 
 Juntando las dos técnicas: la SEC (nativa) mide el complejo entero y la SDS-PAGE (desnaturalizante) mide una cadena. Al dividir, sale el **número de subunidades**:
@@ -542,38 +544,36 @@ El citocromo c (Cc) humano se acetila en las células en dos lisinas, **Lys8** y
 <p class="cap src">Figura original: Márquez <i>et al.</i> (2021) <i>FEBS Open Bio</i> 11, 3304, Fig. 3 (CC BY).</p>
 
 <div class="enun" markdown="1">
-**a)** Indique qué técnica se ha utilizado en el panel A, describa brevemente su fundamento e interprete el resultado. ¿Permite confirmar que se han obtenido los cuatro mutantes? (Masas de residuo: Lys 128,17; Gln 128,13; Ala 71,08 Da.) **(1,25 puntos)**
+**a)** Indique qué técnica se ha utilizado en el panel A, describa brevemente su fundamento e interprete el resultado. ¿Permite confirmar que se han obtenido los cuatro mutantes? **(1,25 puntos)**
 
-**b)** Para confirmar los mutantes, cortan la banda de la SDS-PAGE, la digieren con **tripsina** y miden los péptidos. Obtienen **AIFIMK (722 Da)** en K8A, **QIFIMK (779 Da)** en K8Q, **KTGQAPGYSYTAANANK (1741 Da)** en K53A y **KTGQAPGYSYTAANQNK (1799 Da)** en K53Q, mientras que la proteína silvestre da el péptido **IFIMK**. Explique por qué este experimento sí permite confirmar qué residuo hay en cada posición. **(1 punto)**
+**b)** ¿Qué experimento haría para confirmar en qué posición está cada mutación? **(0,75 puntos)**
 </div>
 
 *Paper:* Márquez, I. *et al.* (2021) «Structural and functional insights into lysine acetylation of cytochrome c using mimetic point mutants». *FEBS Open Bio* 11, 3304–3323. DOI 10.1002/2211-5463.13284.
 
-##### P2 · BPTI: contar puentes disulfuro con ESI-MS
+##### P2 · Porfobilinógeno desaminasa: intermedios de reacción por ESI-MS
 
 <div class="enun" markdown="1">
-El inhibidor de tripsina pancreático bovino (**BPTI**) es una proteína pequeña con **6 cisteínas** que forman **3 puentes disulfuro** en el estado nativo. Un grupo de investigadores estudia su plegamiento oxidativo y, como control, prepara un doble mutante **C38S/C55S**, que solo puede formar 2 puentes. Miden cada proteína por **ESI-MS** en cuatro estados: **reducida**; **reducida y tratada con iodoacetamida (IAM)** en urea 8 M (la IAM se une a cada –SH libre); **replegada**; y **replegada y tratada con IAM** en urea 8 M. Datos: al formarse un **puente disulfuro** entre dos Cys, cada una pierde el H de su –SH, así que la proteína pesa **2,016 Da menos por puente**. La IAM se une a cada –SH libre y **suma 57,02 Da** por cada uno. Cambiar una **Cys por Ser** cambia un S (32,07 Da) por un O (16,00 Da). Las masas deconvolucionadas (Da) son:
-
-| | **BPTI silvestre** | **C38S/C55S** |
-|---|---|---|
-| Reducida | 6649,3 | 6616,4 |
-| Reducida + IAM | 6991,5 | 6844,9 |
-| Replegada | 6643,0 | 6613,1 |
-| Replegada + IAM | 6641,9 | 6611,8 |
-
-**a)** Describa brevemente el fundamento de la técnica. ¿Por qué se dan masas «deconvolucionadas»? **(0,75 puntos)**
-
-**b)** Interprete los resultados: ¿cuántos puentes disulfuro tiene cada proteína replegada y cuántas cisteínas libres tenía cada proteína reducida? Compruebe que la diferencia entre las dos proteínas reducidas se corresponde con la mutación. **(1,5 puntos)**
-
-**c)** ¿Qué demuestra que la masa de las formas replegadas no cambie al tratarlas con IAM? ¿Para qué se añade la urea? **(0,75 puntos)**
+La **porfobilinógeno desaminasa (PBGD)** humana es una enzima de la síntesis del hemo. Antes de trabajar une a su Cys261 un **cofactor** formado por dos anillos de pirrol, y después va añadiendo, uno a uno, anillos de su **sustrato** (el porfobilinógeno) a esa cadena. Los intermedios se llaman **E<sub>apo</sub>** (sin cofactor), **E<sub>holo</sub>** (con el cofactor) y **ES, ES<sub>2</sub> y ES<sub>3</sub>** (con 1, 2 y 3 anillos de sustrato). En pacientes con porfiria aguda intermitente se han encontrado las mutaciones **R167W** y **R173W**. Un grupo de investigadores analiza la enzima silvestre y los dos mutantes por espectrometría de masas, en **condiciones desnaturalizantes**:
 </div>
 
-*Paper:* Irvine, A. G. *et al.* (2014) «Protein disulfide-isomerase interacts with a substrate protein at all stages along its folding pathway». *PLoS ONE* 9, e82511 (Tabla 1). DOI 10.1371/journal.pone.0082511. El paper solo da la tabla, así que aquí no hay gráfica.
+[[IMG img/emm02/pr_pbgd_esi.jpg 84% fija]]
+<p class="cap src">Figura original: Bustad <i>et al.</i> (2021) <i>iScience</i> 24, 102152, Fig. 2 (CC BY).</p>
+
+<div class="enun" markdown="1">
+**a)** Indique qué técnica se ha utilizado y describa brevemente su fundamento. ¿Por qué en el panel A hay tantos picos? Con dos picos vecinos del panel A, estime la masa de la proteína y compárela con la de los paneles B–D. **(1,25 puntos)**
+
+**b)** Interprete los paneles B–D. ¿A qué corresponde la diferencia de masa entre picos consecutivos? ¿Qué efecto tiene cada mutación? **(1,25 puntos)**
+
+**c)** ¿Qué indica que, en condiciones desnaturalizantes, se sigan viendo el cofactor y los anillos de sustrato unidos a la proteína? ¿Por qué todos los picos de los mutantes están unos 30 Da por encima de los de la silvestre? **(0,5 puntos)**
+</div>
+
+*Paper:* Bustad, H. J. *et al.* (2021) «Characterization of porphobilinogen deaminase mutants reveals that arginine-173 is crucial for polypyrrole elongation mechanism». *iScience* 24, 102152. DOI 10.1016/j.isci.2021.102152.
 
 ##### P3 · CD2AP: una mutación que rompe oligómeros (SEC, gel nativo y DLS)
 
 <div class="enun" markdown="1">
-**CD2AP** es una proteína de andamiaje de los podocitos del riñón, con grandes regiones intrínsecamente desordenadas. Su monómero pesa **≈ 73 kDa** y tiende a formar oligómeros. La mutación **K301M** se ha encontrado en pacientes con síndrome nefrótico. Un grupo de investigadores quiere saber si la mutación afecta a la oligomerización. Primero analizan las dos proteínas por **cromatografía de exclusión molecular** en una columna Superose 6 (figura 1A; en 1B, superpuestos con los patrones de masa molecular) y por **electroforesis en gel nativo** (figura 1C, a 5 y 12 µM). Un gel nativo es como una SDS-PAGE pero **sin SDS**: la proteína no se despliega y sus subunidades siguen juntas, así que cada banda es un oligómero entero, y los más grandes corren menos.
+**CD2AP** es una proteína de andamiaje de los podocitos del riñón, con grandes regiones intrínsecamente desordenadas. Tiende a formar oligómeros. La mutación **K301M** se ha encontrado en pacientes con síndrome nefrótico. Un grupo de investigadores quiere saber si la mutación afecta a la oligomerización. Primero analizan las dos proteínas por **cromatografía de exclusión molecular** en una columna Superose 6 (figura 1A; en 1B, superpuestos con los patrones de masa molecular) y por **electroforesis en gel nativo** (figura 1C, a 5 y 12 µM).
 </div>
 
 [[IMG img/emm02/pr_cd2ap_sec.jpg 92% fija]]
@@ -612,7 +612,7 @@ Las **cistatinas** son inhibidores de proteasas de cisteína. Un grupo de invest
 
 **b)** ¿Está el dímero unido por puentes disulfuro entre las dos cadenas? Razónelo con el panel C. ¿Por qué la proteína migra a distinta altura en condiciones reductoras y no reductoras? **(1 punto)**
 
-**c)** Describa brevemente el fundamento del DLS e interprete el panel D. Con un modelo del monómero y otro de un dímero por **intercambio de dominios** (*domain swapping*: cada subunidad cede un trozo de su cadena a la otra, así que las dos quedan entrelazadas y forman un dímero **alargado**), los autores calculan diámetros hidrodinámicos de **3,80 y 5,08 nm**, y dicen que coinciden con el DLS. ¿Está de acuerdo? **(1 punto)**
+**c)** Describa brevemente el fundamento del DLS e interprete el panel D. Los autores proponen que el dímero se forma por **intercambio de dominios** (*domain swapping*: cada subunidad cede un trozo de su cadena a la otra, así que las dos quedan entrelazadas y forman un dímero **alargado**). ¿Es coherente con el panel D? **(1 punto)**
 </div>
 
 *Paper:* Fessel, M. R. *et al.* (2026) «Environment-dependent dimerization as a functional switch in leech cystatin CysHv». *Toxins* 18, 300. DOI 10.3390/toxins18070300.
@@ -620,7 +620,7 @@ Las **cistatinas** son inhibidores de proteasas de cisteína. Un grupo de invest
 ##### P5 · Anticuerpo IgE terapéutico: estabilidad por DLS
 
 <div class="enun" markdown="1">
-**MOv18 IgE** es un anticuerpo terapéutico contra el cáncer (una IgE pesa unos **190 kDa**). Para comprobar su estabilidad, un grupo de investigadores somete la formulación (1 mg/mL) a **calor** (56 °C durante 24 h; 80 °C durante 15 min) o a un ciclo de **congelación-descongelación (FT)**. Analizan las muestras por **NTA** (*nanoparticle tracking analysis*, que sigue al microscopio las partículas grandes una a una; paneles a y b) y por **DLS** (c: distribución de diámetros ponderada por intensidad, con el valor de cada pico; d: **Z-average** y **PDI**).
+**MOv18 IgE** es un anticuerpo terapéutico contra el cáncer. Para comprobar su estabilidad, un grupo de investigadores somete la formulación (1 mg/mL) a **calor** (56 °C durante 24 h; 80 °C durante 15 min) o a un ciclo de **congelación-descongelación (FT)**. Analizan las muestras por **NTA** (*nanoparticle tracking analysis*, que sigue al microscopio las partículas grandes una a una; paneles a y b) y por **DLS** (c: distribución de diámetros ponderada por intensidad, con el valor de cada pico; d: **Z-average** y **PDI**).
 </div>
 
 [[IMG img/emm02/pr_ige_dls.jpg 76% fija]]
@@ -643,26 +643,24 @@ Las **cistatinas** son inhibidores de proteasas de cisteína. Un grupo de invest
 [[IMG img/emm02/c2_p1.jpg 80%]]
 <p class="cap">Debajo, cada proteína del panel A, con el número de su pico (citocromo c humano, PDB 3ZCF, con su hemo y, en amarillo, el residuo 8 o 53). Cambiar Lys por Ala quita 57 Da; cambiarla por Gln no cambia la masa, y por eso el WT, K8Q y K53Q salen en el mismo sitio.</p>
 
-> **a) Respuesta de 10.** Es **MALDI-TOF**. La proteína se cocristaliza con una **matriz** que absorbe el láser. Al disparar, la matriz se vaporiza, arrastra a la proteína a fase gas y le cede un protón: sale casi siempre como **[M+H]⁺**, con **una sola carga**. El **TOF** separa los iones por su tiempo de vuelo (los más pesados tardan más), así que cada proteína da **un pico principal a m/z ≈ M**. La masa incluye el **hemo**, que en los citocromos c va unido **covalentemente** a dos Cys. El WT, K8Q y K53Q dan **≈ 12 237 Da**, y K8A y K53A, **≈ 12 177–12 180 Da**. El cambio **K→A** debería restar 128,17 − 71,08 = **57,09 Da**, y se miden ≈ 57–60 Da: cuadra con la precisión del MALDI a 12 kDa (± 2–3 Da). En cambio, **K→Q** solo cambia la masa en 128,13 − 128,17 = **−0,04 Da**, que es indetectable. Por tanto, el MALDI confirma los mutantes K→A (pero no distingue K8A de K53A, que pierden lo mismo) y **no sirve** para los K→Q.
+> **a) Respuesta de 10.** Es **MALDI-TOF**. La proteína se cocristaliza con una **matriz** que absorbe el láser. Al disparar, la matriz se vaporiza, arrastra a la proteína a fase gas y le cede un protón: sale casi siempre como **[M+H]⁺**, con **una sola carga**. El **TOF** separa los iones por su tiempo de vuelo (los más pesados tardan más), así que cada proteína da **un pico principal a m/z ≈ M**. La masa incluye el **hemo**, que en los citocromos c va unido **covalentemente** a dos Cys. El WT, K8Q y K53Q dan **≈ 12 237 Da**, y K8A y K53A, **≈ 12 177–12 180 Da**. Cambiar una **Lys por Ala** quita ≈ **57–60 Da**: se le quita casi toda la cadena lateral, y el MALDI lo detecta. Cambiar una **Lys por Gln** no cambia la masa que se mide: las dos cadenas laterales pesan casi lo mismo, así que esos mutantes salen en el mismo sitio que el WT. Por tanto, el MALDI confirma que se han obtenido los mutantes K→A (pero no distingue K8A de K53A, que pierden lo mismo) y **no sirve** para los K→Q.
 
 El pie de figura dice 12 235 y 12 179 Da, y los rótulos del panel, 12 237 y 12 177–12 180 Da: es la misma medida con ± 2 Da.
 
-> **b) Respuesta de 10.** La **tripsina corta detrás de Lys y de Arg**. En la proteína silvestre corta detrás de la Lys8 y sale **IFIMK**. Si el residuo 8 es Ala o Gln, **no corta** ahí, y sale un péptido más largo que **contiene el residuo 8**: **AIFIMK (722 Da)** o **QIFIMK (779 Da)**. La diferencia, 779 − 722 = **57 Da**, es justo Gln − Ala. Con la posición 53 pasa lo mismo: sale el péptido largo con **A (1741 Da)** o con **Q (1799 Da)**. Así se demuestra **qué residuo hay** y **en qué posición**, cosa que la masa de la proteína entera no podía decir.
+> **b) Respuesta de 10.** Una **huella peptídica**: se corta la banda de la proteína del gel, se **digiere con tripsina** y se miden las masas de los **péptidos**. La tripsina corta detrás de cada **Lys** y **Arg**. Si la Lys8 o la Lys53 se ha cambiado por Ala o por Gln, la tripsina **ya no corta ahí**, y el péptido de esa zona sale **más largo** que en el WT: así se sabe **en qué posición** está la mutación. Además, ese péptido es pequeño, así que con él sí se distingue Ala de Gln.
 
-1799 − 1741 = 58, no 57: es el redondeo de las masas del paper.
+### P2 · PBGD por ESI-MS
 
-### P2 · BPTI y sus disulfuros
+[[IMG img/emm02/c2_pbgd.jpg 70%]]
+<p class="cap">Debajo, la enzima en cada estado, con el número de su pico (PBGD humana: E<sub>apo</sub> y E<sub>holo</sub>, PDB 7AAJ; ES<sub>2</sub> del mutante R173W, PDB 7AAK). La Cys261, en amarillo; el cofactor, en marrón; los anillos de sustrato, en verde; el Trp173 del mutante, en rojo.</p>
 
-[[IMG img/emm02/c2_p2.jpg 80%]]
-<p class="cap">BPTI (PDB 5PTI) en tres de los estados de la tabla: cada puente S–S quita 2 H, y cada –SH libre que reacciona con la IAM suma 57 Da (bolitas verdes).</p>
+> **a) Respuesta de 10.** Es **ESI-MS**. La muestra en disolución sale por un capilar a varios kV y forma **gotas cargadas**; al evaporarse el disolvente, las gotas se rompen y quedan iones con **muchos protones**, [M+zH]<sup>z+</sup>. Como cada molécula puede llevar un número distinto de protones, **la misma proteína da un peine de picos**, uno por cada carga (panel A: de 18+ a 40+). Los de la izquierda tienen más carga. La **deconvolución** usa dos picos vecinos para calcular z y M, y convierte el peine en un solo pico de masa M (paneles B–D). Con dos picos vecinos del panel A, **26+ a m/z ≈ 1547** y **25+ a m/z ≈ 1609** (leídos a ojo en el eje): z₁ = (1609 − 1) / (1609 − 1547) = 1608 / 62 ≈ **26** ✓ (coincide con la etiqueta), y M = 26 × (1547 − 1) ≈ **40 200 Da**: unos **40 kDa**, la masa de la enzima de los paneles B–D. Leyendo a ojo no se puede decir de qué intermedio es, porque se diferencian en solo 210 Da: por eso la deconvolución la hace el ordenador con todos los picos del peine, y da los valores exactos de B–D.
 
-> **a) Respuesta de 10.** Es **ESI-MS**. La muestra en disolución sale por un capilar a varios kV y forma **gotas cargadas**. Al evaporarse el disolvente, las gotas encogen hasta que la repulsión entre cargas las rompe, y al final quedan iones con **muchas cargas**, [M+zH]^z+. Cada molécula da una **envolvente** de picos a distintos m/z (uno por cada valor de z). La **deconvolución** usa dos picos vecinos para calcular z y convierte toda la envolvente en **un solo pico de masa M**.
+> **b) Respuesta de 10.** Restando picos consecutivos de la silvestre (B): E<sub>holo</sub> − E<sub>apo</sub> = 39 891,68 − 39 473,57 = **418 Da**, la masa del **cofactor** (dos anillos); ES − E<sub>holo</sub> = **209 Da**, ES<sub>2</sub> − ES = **210 Da** y ES<sub>3</sub> − ES<sub>2</sub> = **209 Da**: cada intermedio tiene **un anillo de sustrato más**, y cada anillo suma ≈ 210 Da (la mitad que el cofactor, que tiene dos). Así que la ESI separa y pesa **cada paso de la reacción**. En la **silvestre** hay sobre todo E<sub>holo</sub> y ES<sub>2</sub>, y algo de ES<sub>3</sub>: la enzima avanza por todos los pasos. **R167W** (C) tiene los mismos intermedios, pero con **más E<sub>holo</sub>** y menos ES<sub>2</sub>: los primeros pasos van **más lentos**. **R173W** (D) tiene casi solo **ES<sub>2</sub>**, sin ES<sub>3</sub>: se queda **atascada** en ES<sub>2</sub>, así que la Arg173 hace falta para añadir el tercer anillo.
 
-> **b) Respuesta de 10.** Cada puente disulfuro **resta 2 H** (2,016 Da). **Silvestre:** 6649,3 − 6643,0 = 6,3 ≈ 3 × 2,016 → **3 puentes**. **Mutante:** 6616,4 − 6613,1 = 3,3 ≈ 2 × 2,016 = 4,0 → **2 puentes**, dentro de la precisión (± 1 Da). Cada –SH libre que reacciona con la IAM suma un carboxamidometilo: **+57,02 Da**. **Silvestre:** 6991,5 − 6649,3 = 342,2 = 6 × 57,03 → **6 Cys libres**. **Mutante:** 6844,9 − 6616,4 = 228,5 ≈ 4 × 57,02 → **4 Cys libres**. **Cys→Ser** cambia un S (32,07) por un O (16,00): −16,06 Da por mutación, **−32,1 Da** las dos. 6649,3 − 32,1 = 6617,2, y se miden 6616,4 ✓.
+> **c) Respuesta de 10.** En condiciones desnaturalizantes la proteína se despliega y **pierde todo lo que va unido de forma no covalente**. Si el cofactor y los anillos siguen ahí, es que están unidos **covalentemente** (a la Cys261). Los picos de los mutantes están ≈ 30 Da por encima en **todos** los intermedios (E<sub>holo</sub>: 39 921 frente a 39 892; ES<sub>2</sub>: 40 340 frente a 40 311): la diferencia está en la **cadena de la proteína**, no en lo que lleva unido. Es lo que cambia la masa al sustituir una **Arg por un Trp**.
 
-El paper dice que el carboxamidometilo pesa **58 Da**. Eso es lo que pesa el grupo, pero lo que **se suma** es 57, porque sustituye a un H. Con 58 no cuadraría (6 × 58 = 348).
-
-> **c) Respuesta de 10.** Si la forma replegada **no gana masa** con IAM, es que **no le queda ningún –SH libre**: todas las Cys están formando puentes. La **urea 8 M desnaturaliza** la proteína para que la IAM llegue también a las Cys **enterradas**. Sin urea, una Cys libre escondida en el interior no reaccionaría y daría un falso «no hay –SH libres».
+Ojo: en el panel C pone «hPGBD» en lugar de «hPBGD»: es una errata.
 
 ### P3 · CD2AP
 
@@ -686,7 +684,7 @@ El paper dice que el carboxamidometilo pesa **58 Da**. Eso es lo que pesa el gru
 
 > **b) Respuesta de 10.** En condiciones **reductoras** (que rompen los puentes disulfuro) sale **una sola banda** de ≈ 14 kDa en todas las muestras. En condiciones **no reductoras**, casi todo sigue siendo monómero, y solo a 1,2 g/L aparece una banda **muy débil** a ≈ 27–30 kDa. Como la SEC ve hasta un **≈ 48 % de dímero**, la mayor parte del dímero **no está unida por puentes disulfuro**: se separa con el SDS, así que es **no covalente** (encaja con un intercambio de dominios). La proteína migra **más abajo** (≈ 11 kDa) en condiciones no reductoras porque los **puentes disulfuro internos** la mantienen **compacta** incluso en SDS, y una proteína compacta corre más que una cadena estirada.
 
-> **c) Respuesta de 10.** El **DLS** mide las **fluctuaciones** de la luz dispersada por el movimiento browniano: de su autocorrelación sale el **coeficiente de difusión** y, con Stokes-Einstein, el **diámetro hidrodinámico**. En el panel D, el monómero tiene un máximo en **≈ 2,1 nm** y el dímero, en **≈ 3,9 nm**: el dímero es claramente mayor, lo que confirma que son dos especies distintas. El dímero mide casi el **doble** que el monómero. Si las dos subunidades se juntaran en una bola compacta, el tamaño crecería mucho menos; casi el doble apunta a un dímero **alargado**, como uno por intercambio de dominios. **No estoy de acuerdo** con que coincida con el modelo: el monómero da **2,1 nm frente a 3,80 nm**. La explicación más probable es que el panel D es una distribución **en número**, que desplaza los picos hacia los tamaños pequeños (apartado 4.3, paso 5): para comparar con un modelo hay que usar el mismo tipo de distribución.
+> **c) Respuesta de 10.** El **DLS** mide las **fluctuaciones** de la luz dispersada por el movimiento browniano: de su autocorrelación sale el **coeficiente de difusión** y, con Stokes-Einstein, el **diámetro hidrodinámico**. En el panel D, el monómero tiene un máximo en **≈ 2,1 nm** y el dímero, en **≈ 3,9 nm**: el dímero es claramente mayor, lo que confirma que son dos especies distintas. El dímero mide casi el **doble** que el monómero. Si las dos subunidades se juntaran en una bola compacta, el tamaño crecería mucho menos; casi el doble apunta a un dímero **alargado**, como uno por intercambio de dominios. Hay que tener en cuenta que es una distribución **en número**, que desplaza los picos hacia los tamaños pequeños (apartado 4.3, paso 5): los valores absolutos salen algo bajos, pero la comparación entre las dos especies, medidas igual, sí vale.
 
 
 ### P5 · IgE por DLS
@@ -696,9 +694,9 @@ El paper dice que el carboxamidometilo pesa **58 Da**. Eso es lo que pesa el gru
 
 > **a) Respuesta de 10.** El **DLS** mide las fluctuaciones de la luz dispersada por las partículas que se mueven por **movimiento browniano**. De la **función de autocorrelación** sale el coeficiente de difusión y, con **Stokes-Einstein**, el **diámetro hidrodinámico**. El **Z-average** es el diámetro medio que da el ajuste por **cumulantes**, ponderado por **intensidad**. El **PDI** (índice de polidispersión, sin unidades, de 0 a 1) mide **lo ancha que es la distribución**: < 0,1, una muestra monodispersa; > 0,2–0,3, una mezcla de tamaños.
 
-> **b) Respuesta de 10.** **Sin tratar:** pico principal a **16,5 nm** y Z-average de ≈ **14 nm**, lo esperable para un anticuerpo de 190 kDa: está **monomérico**. **56 °C:** todo el pico se desplaza a **34,5 nm** (Z ≈ 29 nm): el anticuerpo forma **oligómeros o agregados solubles** pequeños. **80 °C:** pico a **29 nm** (Z ≈ 24 nm), y además el **NTA** cuenta muchas partículas de **50–250 nm**: **agregados grandes**. **Congelación-descongelación:** pico a **17,5 nm** y Z ≈ 15 nm, sin diferencias significativas con la muestra sin tratar: el anticuerpo **resiste** este tratamiento.
+> **b) Respuesta de 10.** **Sin tratar:** pico principal a **16,5 nm** y Z-average de ≈ **14 nm**, es la **referencia**: el anticuerpo sin agregar. **56 °C:** todo el pico se desplaza a **34,5 nm** (Z ≈ 29 nm): el anticuerpo forma **oligómeros o agregados solubles** pequeños. **80 °C:** pico a **29 nm** (Z ≈ 24 nm), y además el **NTA** cuenta muchas partículas de **50–250 nm**: **agregados grandes**. **Congelación-descongelación:** pico a **17,5 nm** y Z ≈ 15 nm, sin diferencias significativas con la muestra sin tratar: el anticuerpo **resiste** este tratamiento.
 
-> **c) Respuesta de 10.** **No.** El PDI mide la **anchura relativa** de la distribución, no si la proteína está bien. Al calentar, **toda** la población se ha hecho más grande a la vez, y la distribución es más estrecha en proporción, pero la proteína está **agregada** (el Z-average se ha duplicado). Hay que mirar **siempre el tamaño y el PDI juntos**. Los picos de **≈ 1 nm** son demasiado pequeños para una proteína de 190 kDa: son componentes del **tampón** o ruido del ajuste. Los de **> 1000 nm** son **polvo o agregados muy grandes**, en el límite de lo que el DLS puede medir. En intensidad parecen pequeños, pero no se deben interpretar como especies de la muestra.
+> **c) Respuesta de 10.** **No.** El PDI mide la **anchura relativa** de la distribución, no si la proteína está bien. Al calentar, **toda** la población se ha hecho más grande a la vez, y la distribución es más estrecha en proporción, pero la proteína está **agregada** (el Z-average se ha duplicado). Hay que mirar **siempre el tamaño y el PDI juntos**. Los picos de **≈ 1 nm** son demasiado pequeños para un anticuerpo, que en la muestra sin tratar mide ≈ 16 nm: son componentes del **tampón** o ruido del ajuste. Los de **> 1000 nm** son **polvo o agregados muy grandes**, en el límite de lo que el DLS puede medir. En intensidad parecen pequeños, pero no se deben interpretar como especies de la muestra.
 
 
 # 8.Ejercicios de examen
