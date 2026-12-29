@@ -107,3 +107,14 @@ class Scene:
              'labels': list(labels), 'zoom': zoom, 'ext': True}
         if rot: j['rot'] = rot
         self.jobs.append(j); return j
+
+def smiles_atoms(smi, seed=3, keepH=False, resn='LIG'):
+    """molécula pequeña desde SMILES → líneas HETATM centradas en el origen (RDKit)"""
+    from rdkit import Chem; from rdkit.Chem import AllChem
+    m = Chem.AddHs(Chem.MolFromSmiles(smi)); AllChem.EmbedMolecule(m, randomSeed=seed); AllChem.MMFFOptimizeMolecule(m)
+    if not keepH: m = Chem.RemoveHs(m)
+    X = m.GetConformer().GetPositions(); X -= X.mean(0); out = []
+    for i, a in enumerate(m.GetAtoms()):
+        el = a.GetSymbol(); nm = (el + str(i + 1))[:4]
+        out.append('HETATM%5d %-4s %3s L   1    %8.3f%8.3f%8.3f  1.00  0.00          %2s\n' % (i + 1, nm, resn, *X[i], el))
+    return out

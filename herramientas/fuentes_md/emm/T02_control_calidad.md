@@ -526,101 +526,13 @@ Su ventaja es que trabaja en disolución, sin columna, así que ve los equilibri
 | ¿Es homogénea? | **DLS** (PDI) | PDI < 0,1 mono; > 0,3 poli | |
 | ¿Masa absoluta de cada especie? | **SEC-MALS**, **AUC** (equilibrio) | M sin suponer forma | |
 
-# 6.Ejercicios de examen resueltos
+# 6.Ejercicios de examen
 
-Aquí solo están las preguntas de examen que **se pueden contestar con este tema**, resueltas. Los apartados de otras técnicas (ITC, SPR, RMN, dinámica…) van en su tema. Del Tema 2 casi nunca cae una pregunta entera: suele aparecer como **un apartado** o como dato de apoyo (SEC frente a SDS-PAGE, DLS, MS) dentro de preguntas de otras técnicas.
+Las preguntas de examen que usan este tema mezclan técnicas que todavía no has visto, así que cada una se hace **entera en el tema donde ya conoces todas sus técnicas**. Cuando llegues allí te servirán también para repasar este tema:
 
-##### EX-1 · Diciembre 2019
-
-<div class="enun" markdown="1">
-**2.** Un grupo de científicos holandeses quiere estudiar la **oligomerización** de proteína de **40 kDa** que contiene un dominio N-terminal α/β seguido de **dos hélices de transmembrana separadas por 17 residuos** y, finalmente, un segmento C-terminal intrínsecamente desordenado que, según algunos autores, interacciona con el dominio C-terminal. Atendiendo a análisis previos de mutagénesis dirigida, en los que las mutaciones que afectan a la oligomerización se encuentran en el dominio N-terminal, deciden hacer una construcción del mismo eliminando por deleción génica el resto del gen.
-
-Hacen entonces un análisis de estabilidad mediante midiendo la fluorescencia de la proteína a 345 nm, con el resultado que se muestra a la derecha e incluyendo el valor de T<sub>m</sub> que obtienen con la siguiente fórmula para la constante del equilibrio del plegamiento:
-
-**K = (Y<sub>F</sub> − Y) / (Y − Y<sub>UF</sub>)**
-
-Donde Y<sub>F</sub> es la fluorescencia de la forma plegada cuyo valor asumen el extrapolado a 280 K e Y<sub>UF</sub> sería la correspondiente a la forma desplegada, asignándosele un valor extrapolado a 380 K.
-</div>
-
-[[IMG img/emm02/ex_dic19_fluo.jpg 62%]]
-<p class="cap">Fluorescencia a 345 nm frente a la temperatura.</p>
-
-<div class="enun" markdown="1">
-Hacen entonces un análisis mediante calorimetría diferencial de barrido (**DSC**), con el resultado de la derecha.
-</div>
-
-[[IMG img/emm02/ex_dic19_dsc.jpg 62%]]
-<p class="cap">DSC.</p>
-
-<div class="enun" markdown="1">
-Cuando miden la disolución de la proteína por dispersión dinámica de luz (**DLS**) tras los experimentos anteriores, el diámetro promedio de las partículas es superior a **1 µm**.
-
-Explique, de forma breve y razonada, a qué se debe la aparente discrepancia de los resultados obtenidos mediante las dos técnicas, indicando si alguno(s) de los distintos valores de T<sub>m</sub> sería correcto.
-
-*(Puntuación máxima: 3,0 puntos)*
-</div>
-
-El enunciado dice que el segmento C-terminal «interacciona con el dominio C-terminal»; por el contexto debería ser el **N-terminal**.
-
-**Por qué va en este tema:** la clave para contestarla es el **DLS** y la **agregación**, que son de este tema. La fluorescencia y la DSC las veremos a fondo en los Temas 3 y 9, pero aquí solo hace falta saber que una Tm necesita un despliegue reversible.
-
-**Cómo se razona, paso a paso:**
-
-1. **Empieza por el dato más fuerte, el DLS.** Una proteína de 40 kDa (y aquí solo su dominio N-terminal, más pequeño todavía) tiene un diámetro de **unos pocos nm**. Partículas de **más de 1 µm** son **cientos de veces** más grandes: son **agregados**. Y como el DLS se midió **después** de calentar, la proteína **ha agregado durante los experimentos**.
-2. **¿Por qué agrega?** La construcción es un dominio **aislado** de una proteína de membrana: le han quitado las hélices transmembrana y el segmento C-terminal que interacciona con él. Es probable que deje **zonas hidrofóbicas expuestas** que en la proteína completa estaban tapadas. Al calentar, se despliega, expone más zonas hidrofóbicas y **se pega con otras cadenas** (efecto hidrofóbico).
-3. **Mira la fluorescencia (figura A).** No hay una **sigmoide** (dos mesetas unidas por una transición), que es lo que da un despliegue cooperativo de dos estados. La intensidad **baja de forma casi lineal** con ondulaciones. Una bajada así se explica por el **apagamiento térmico** normal de la fluorescencia y por la **pérdida de proteína** de la disolución al agregar y precipitar (menos moléculas en el haz).
-[[IMG img/emm02/c2_ex1_fluo.jpg 70%]]
-<p class="cap">Lo que va pasando en la cubeta al calentar (el dominio N-terminal representado con una proteína α/β pequeña): a baja temperatura, dominios plegados y sueltos; hacia 330 K, algunos se despliegan y se pegan; a alta temperatura, agregados enormes, que son los que ve el DLS al final.</p>
-
-4. **¿De dónde sale entonces la Tm = 347,1 K?** De la fórmula de **dos estados**, con unas Y<sub>F</sub> e Y<sub>UF</sub> **extrapoladas** de una recta (194,91 a 280 K y 43,84 a 380 K). Con esa fórmula, la «Tm» es simplemente el punto donde la curva pasa por la mitad, **(194,91 + 43,84)/2 ≈ 119**, y en la gráfica eso ocurre hacia **320 K** (donde apunta la flecha). Es un número **sin significado físico**: sale de dividir una recta por la mitad. **Posible error en el enunciado:** la flecha marca unos **320 K**, pero la etiqueta dice **347,1 K**. Puede que sea a propósito, para ver si lo detectas. En cualquier caso, ese valor no vale.
-5. **Mira la DSC.** Salen **varias** «transiciones» (Tm1 ≈ 282 K, Tm2 ≈ 323 K, Tm3 ≈ 338 K), pequeñas, una de ellas **hacia abajo** (un proceso que **desprende calor**, que es típico de la agregación y no del despliegue, que absorbe calor), y una capacidad calorífica que **cae** sin parar a alta temperatura. Una proteína que se despliega en dos estados daría **un solo pico endotérmico** con líneas base razonables antes y después.
-6. **Conclusión sobre la Tm.** La Tm de equilibrio solo tiene sentido si el despliegue es **reversible** (plegada ⇌ desplegada). La agregación lo hace **irreversible**: hay una tercera especie (el agregado) que va «robando» proteína del equilibrio. Por eso las Tm de las dos técnicas **no coinciden** y **ninguna** es una Tm termodinámica válida; como mucho son **temperaturas aparentes** a las que pasa algo (como el inicio de la agregación).
-
-> **Respuesta de 10:** El DLS posterior a los experimentos muestra partículas de **más de 1 µm**, mucho mayores que una proteína de 40 kDa (unos pocos nm): la proteína **ha agregado** al calentarla. Es esperable, porque el dominio N-terminal aislado ha perdido las hélices transmembrana y el segmento C-terminal que interaccionaba con él, y probablemente expone **superficies hidrofóbicas** que, al desplegarse, favorecen la asociación inespecífica entre cadenas. Por eso la fluorescencia a 345 nm **no muestra una transición sigmoide** sino un descenso casi lineal, que se explica por el **apagamiento térmico** y por la **pérdida de proteína soluble** al agregar. La Tm = 347,1 K resulta de aplicar el modelo de **dos estados** con líneas base **extrapoladas** a una curva sin transición, así que no tiene significado (además, el punto medio de la curva está hacia 320 K, no en 347 K). La DSC tampoco muestra un pico endotérmico único, sino varias señales pequeñas (alguna **exotérmica**, típica de la agregación) y una línea base que cae a alta temperatura. Las dos técnicas discrepan porque **el proceso es irreversible**: no hay equilibrio entre la forma plegada y la desplegada, condición necesaria para definir la Tm y para usar K = (Y<sub>F</sub> − Y)/(Y − Y<sub>UF</sub>). **Ningún valor de Tm es correcto** como parámetro termodinámico; como mucho son temperaturas **aparentes**. Habría que repetir el estudio en condiciones que eviten la agregación (menor concentración, aditivos, detergente o la proteína completa en nanodiscos) y comprobar la **reversibilidad** (enfriar y volver a medir) y la ausencia de agregados por **DLS** antes y después.
-
-
-##### EX-2 · Convocatoria anterior
-
-<div class="enun" markdown="1">
-Durante la última década se ha avanzado en el conocimiento de las rutas de señalización mediadas por giberelina (GA), en las que están implicado su receptor (**OsGD1**), la proteína DELLA (**SLR1**, inhibidor de OsGD1:GA) y la proteína tipo F-box **GID2**. El equipo de Katoh ha estudiado mediante cromatografía de exclusión molecular (SEC) diversos complejos OsGD1/GA/SLR1 utilizando **diversas construcciones** de las proteínas fusionadas a etiquetas de tiorredoxina (Trx), entre ellas diversas **especies de SLR1 truncadas**.
-
-**i.** Explique muy brevemente el fundamento de la técnica e interprete las gráficas. **(1 puntos)**
-
-**ii.** ¿Qué experimento bioquímico usaría de control para este experimento? **(0.5 puntos)**
-</div>
-
-[[IMG img/emm02/ex_slr1_sec.jpg 80%]]
-<p class="cap">Cromatogramas de SEC. Arriba, las flechas de los patrones.</p>
-
-Los apartados **iii y iv** son de **ITC** y no se pueden hacer con este tema: van resueltos en el **Tema 10**.
-
-###### Apartados i y ii: la SEC
-
-**Cómo leer la figura:** cada fila es un cromatograma (absorbancia frente al **volumen de elución**, de 10 a 20 mL). Arriba están las flechas de los **patrones** (134, 67, 43 y 25 kDa): cuanto más a la izquierda, más grande. Las filas van por parejas: cada construcción de SLR1 **sola** y, debajo, **mezclada con Trx-GID1 y GA**. La primera fila es **Trx-GID1 sola**.
-
-[[IMG img/emm02/c2_ex2_sec.jpg 70%]]
-<p class="cap">Lo que eluye en cada pico marcado (estructuras de GID1 con giberelina y del dominio DELLA unido, PDB 2ZSH; la etiqueta Trx no se dibuja). 1: GID1 con su GA. 2: el N-terminal de SLR1 solo, desordenado. 3: los dos juntos, más grande, sale antes. 4: sin los residuos 105–112, SLR1 no se une y cada una sale en su sitio.</p>
-
-**Cómo se razona:**
-
-1. **¿Qué buscas?** Si dos proteínas se unen, el complejo es **más grande** que cada una, así que **sale antes** (pico desplazado a **menor Ve**). Si no se unen, la mezcla da los dos picos de siempre, en su sitio.
-2. **Compara cada pareja**, fijándote en dónde sale el pico de **GID1** (≈ 13,6 mL en la primera fila) y el de cada SLR1 sola:
-   - **M1-H327** (sola ≈ 11,7 mL): en la mezcla el pico principal sale a ≈ 11,6 mL y **el de GID1 casi desaparece** → GID1 está **dentro del complejo**: **se une**.
-   - **M1-A172** (sola ≈ 12,9 mL): en la mezcla el pico se adelanta a ≈ 12,5 mL → **se une**.
-   - **M1-E104** (sola ≈ 14,2 mL): en la mezcla el pico sigue en ≈ 14,2 mL, **sin desplazarse**, y GID1 sigue libre → **no se une**.
-   - **M28-A112** (sola ≈ 14,8 mL): en la mezcla sale un pico a ≈ 13,5 mL, **antes** que las dos proteínas solas → **se une**.
-3. **¿Qué región hace falta?** M28-A112 se une y le faltan los 27 primeros residuos: **el extremo 1–27 no hace falta**. M1-E104 **no** se une y solo le faltan, respecto a A112, los residuos **105–112**: **esa zona es imprescindible**. Así, **la región mínima de unión a GID1 está entre los residuos 28 y 112**, en el extremo N-terminal de SLR1 (donde están los motivos **DELLA y TVHYNP**). Por eso los autores eligen **M28-A112** para la ITC del apartado iii.
-4. **Un detalle fino que da nota:** la región N-terminal de las DELLA es **intrínsecamente desordenada**. Una IDP tiene un radio hidrodinámico **mayor** que una globular de la misma masa, así que **sale antes de lo que le tocaría** y la SEC **sobrestima su masa**. Por eso aquí la SEC sirve para ver **si** hay complejo (comparando los Ve), pero no para calcular su masa ni su estequiometría con el calibrado.
-
-> **Respuesta de 10 (i):** La SEC separa las moléculas en estado **nativo** según su **radio hidrodinámico**: las grandes no penetran en los poros de la resina y eluyen a **menor volumen**. Si dos proteínas forman un complejo estable, este eluye **antes** que cada componente por separado y el pico de la proteína libre disminuye. Con **M1-H327, M1-A172 y M28-A112**, la mezcla con Trx-GID1 + GA da un pico a **menor volumen de elución** que las proteínas aisladas (o desaparece el pico de GID1 libre): se forma el complejo **GID1/GA/SLR1**. Con **M1-E104** el pico no se desplaza y GID1 sigue libre: **no hay unión**. Por tanto, el extremo 1–27 es prescindible y los residuos **105–112 son necesarios**: la región **28–112** del N-terminal de SLR1 es la que basta para unirse a GID1:GA (por eso se usa después en la ITC). Como esa región es probablemente **desordenada**, su Ve no refleja bien su masa (la SEC la sobrestimaría), así que aquí la técnica se usa de forma **cualitativa** (se une / no se une), no para calcular masas.
-
-> **Respuesta de 10 (ii):** Controles necesarios:
->
-> - Pasar **Trx sola** mezclada con GID1/GA, para descartar que el desplazamiento se deba a la **etiqueta** y no a SLR1. Todas las proteínas llevan Trx, así que es el control clave.
-> - Repetir las mezclas **sin GA**: si la unión depende de la giberelina, no debe formarse el complejo.
-> - Analizar las **fracciones** del pico desplazado por **SDS-PAGE**, para comprobar que contienen **las dos proteínas** (las bandas de Trx-GID1 y Trx-SLR1 tienen masas distintas).
-
-
+- **Diciembre 2019, pregunta 2** (oligomerización de una proteína de membrana: fluorescencia, DSC y DLS) → **Tema 9**, EX-1.
+- **SLR1 y GID1** (SEC de construcciones truncadas y después ITC) → **Tema 10**, EX-3.
+- **PfTMK** (SEC + SDS-PAGE para el estado de oligomerización, con ITC, RMN y dinámica) → **Tema 10**.
 
 # 7.Ejercicios propuestos: papers reales, formato de examen
 
@@ -631,7 +543,7 @@ Como en los exámenes, **los papers también tienen errores**. En varios ejercic
 ##### P1 · Citocromo c acetil-mimético: MALDI-TOF y espectro visible
 
 <div class="enun" markdown="1">
-El citocromo c (Cc) humano se acetila en las células en dos lisinas, **Lys8** y **Lys53**. Un grupo de investigadores quiere estudiar el efecto de esta modificación. Para imitar la acetilación, sustituyen cada lisina por **glutamina** (K8Q, K53Q) y, como control, por **alanina** (K8A, K53A). Antes de estudiar las proteínas comprueban su identidad y su estado, con los resultados de la figura: (A) espectros de masas, normalizados, de la proteína silvestre (WT) y de los mutantes; (B) espectros de absorción visible de las formas oxidada (línea discontinua) y reducida (línea continua).
+El citocromo c (Cc) humano se acetila en las células en dos lisinas, **Lys8** y **Lys53**. Un grupo de investigadores quiere estudiar el efecto de esta modificación. Para imitar la acetilación, sustituyen cada lisina por **glutamina** (K8Q, K53Q) y, como control, por **alanina** (K8A, K53A). Antes de estudiar las proteínas comprueban su identidad y su estado, con los resultados de la figura: (A) espectros de masas, normalizados, de la proteína silvestre (WT) y de los mutantes; (B) espectros de absorción visible de las formas oxidada (línea discontinua) y reducida (línea continua); el panel B se interpreta en el Tema 3, aquí solo se usa el A.
 </div>
 
 [[IMG img/emm02/pr_cc_maldi.jpg 80% fija]]
@@ -641,8 +553,6 @@ El citocromo c (Cc) humano se acetila en las células en dos lisinas, **Lys8** y
 **a)** Indique qué técnica se ha utilizado en el panel A, describa brevemente su fundamento e interprete el resultado. ¿Permite confirmar que se han obtenido los cuatro mutantes? (Masas de residuo: Lys 128,17; Gln 128,13; Ala 71,08 Da.) **(1,25 puntos)**
 
 **b)** Para confirmar los mutantes, cortan la banda de la SDS-PAGE, la digieren con **tripsina** y miden los péptidos. Obtienen **AIFIMK (722 Da)** en K8A, **QIFIMK (779 Da)** en K8Q, **KTGQAPGYSYTAANANK (1741 Da)** en K53A y **KTGQAPGYSYTAANQNK (1799 Da)** en K53Q, mientras que la proteína silvestre da el péptido **IFIMK**. Explique por qué este experimento sí permite confirmar qué residuo hay en cada posición. **(1 punto)**
-
-**c)** ¿Qué indica el panel B sobre los mutantes? Si una muestra reducida da A<sub>550</sub> = 0,578 en una cubeta de 1 cm (ε<sub>550</sub> = 28,92 mM⁻¹ cm⁻¹), ¿qué concentración tiene? **(0,75 puntos)**
 </div>
 
 *Paper:* Márquez, I. *et al.* (2021) «Structural and functional insights into lysine acetylation of cytochrome c using mimetic point mutants». *FEBS Open Bio* 11, 3304–3323. DOI 10.1002/2211-5463.13284.
@@ -831,8 +741,6 @@ El pie de figura dice 12 235 y 12 179 Da, y los rótulos del panel, 12 237 y 12 
 
 1799 − 1741 = 58, no 57: es el redondeo de las masas del paper.
 
-> **c) Respuesta de 10.** Todos los mutantes dan el **mismo espectro** que el WT: la banda de **Soret** (≈ 410–415 nm) y, en la forma reducida, las **bandas α y β** (550 y 520 nm). Por tanto, el **entorno del hemo** no ha cambiado, y las proteínas se reducen y se oxidan igual. Concentración (Lambert-Beer): c = A/(ε·l) = 0,578 / (28,92 mM⁻¹ cm⁻¹ × 1 cm) = **0,0200 mM = 20,0 µM**.
-
 ### P2 · BPTI y sus disulfuros
 
 [[IMG img/emm02/c2_p2.jpg 80%]]
@@ -850,7 +758,7 @@ Ojo: en el mutante C38S/C55S quedan las Cys 5, 14, 30 y 51. En la estructura nat
 
 ### P3 · CNNM4 por SEC-MALS
 
-[[IMG img/emm02/c2_p3.jpg 80%]]
+[[IMG img/emm02/c2_p3.jpg 58%]]
 <p class="cap">Lo que hay en cada pico marcado (dominio cNMP de CNNM4, PDB 6G52; la Phe631 de cada cadena, en rojo). La masa medida es intermedia entre monómero y dímero porque los dos se interconvierten deprisa; con F631A el equilibrio se desplaza hacia el monómero.</p>
 
 > **a) Respuesta de 10.** La **SEC** separa por **tamaño (radio hidrodinámico)**, y la masa se obtiene de una **calibración con patrones globulares**: es una masa **aparente**, que falla si la proteína no es globular o interacciona con la columna. En el **SEC-MALS**, a la salida de la columna se miden la **dispersión de luz a varios ángulos** y la **concentración** (índice de refracción o absorbancia). Como la luz dispersada es ∝ **M × c**, la masa sale **en cada punto del pico**, sin calibración y sin suponer ninguna forma: es una masa **absoluta**.

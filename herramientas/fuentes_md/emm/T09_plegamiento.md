@@ -446,6 +446,9 @@ Explique, de forma breve y razonada, a qué se debe la aparente discrepancia de 
 [[IMG img/emm09/c9_dic19.jpg 80%]]
 <p class="cap">Lo que se esperaría si el despliegue fuera reversible y de dos estados (verde) frente a lo que da el examen (rojo): en fluorescencia, una sigmoide con mesetas frente a una bajada casi recta; en DSC, un pico endotérmico frente a señales pequeñas, una exotérmica, y una línea base que cae.</p>
 
+[[IMG img/emm02/c2_ex1_fluo.jpg 62%]]
+<p class="cap fuera">Lo que va pasando en la cubeta al calentar (el dominio N-terminal representado con una proteína α/β pequeña): a baja temperatura, dominios plegados y sueltos; hacia 330 K, algunos se despliegan y se pegan; a alta temperatura, agregados enormes, que son los que ve el DLS al final.</p>
+
 **Cómo se razona (con lo de este tema):**
 
 1. **La fórmula exige dos estados y equilibrio.** K = (Y<sub>F</sub> − Y)/(Y − Y<sub>UF</sub>) es la constante de **desplegamiento** de un modelo **N ⇌ D reversible** (apartado 3.2). Ojo: el enunciado la llama «del plegamiento», pero tal como está escrita es [D]/[N].
