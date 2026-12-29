@@ -531,35 +531,11 @@ Durante la última década se ha avanzado en el conocimiento de las rutas de se�
 **ii.** ¿Qué experimento bioquímico usaría de control para este experimento? **(0.5 puntos)**
 </div>
 
-[[IMG img/emm02/ex_slr1_sec.jpg 80%]]
-<p class="cap">Cromatogramas de SEC. Arriba, las flechas de los patrones.</p>
+[[IMG img/emm02/ex_slr1_sec.jpg 74%]]
+<p class="cap">Figura del examen: cromatogramas de SEC. Arriba, las flechas de los patrones (kDa).</p>
 
 
-###### Apartados i y ii: la SEC
-
-**Cómo leer la figura:** cada fila es un cromatograma (absorbancia frente al **volumen de elución**, de 10 a 20 mL). Arriba están las flechas de los **patrones** (134, 67, 43 y 25 kDa): cuanto más a la izquierda, más grande. Las filas van por parejas: cada construcción de SLR1 **sola** y, debajo, **mezclada con Trx-GID1 y GA**. La primera fila es **Trx-GID1 sola**.
-
-[[IMG img/emm02/c2_ex2_sec.jpg 70%]]
-<p class="cap">Lo que eluye en cada pico marcado (estructuras de GID1 con giberelina y del dominio DELLA unido, PDB 2ZSH; la etiqueta Trx no se dibuja). 1: GID1 con su GA. 2: el N-terminal de SLR1 solo, desordenado. 3: los dos juntos, más grande, sale antes. 4: sin los residuos 105–112, SLR1 no se une y cada una sale en su sitio.</p>
-
-**Cómo se razona:**
-
-1. **¿Qué buscas?** Si dos proteínas se unen, el complejo es **más grande** que cada una, así que **sale antes** (pico desplazado a **menor Ve**). Si no se unen, la mezcla da los dos picos de siempre, en su sitio.
-2. **Compara cada pareja**, fijándote en dónde sale el pico de **GID1** (≈ 13,6 mL en la primera fila) y el de cada SLR1 sola:
-   - **M1-H327** (sola ≈ 11,7 mL): en la mezcla el pico principal sale a ≈ 11,6 mL y **el de GID1 casi desaparece** → GID1 está **dentro del complejo**: **se une**.
-   - **M1-A172** (sola ≈ 12,9 mL): en la mezcla el pico se adelanta a ≈ 12,5 mL → **se une**.
-   - **M1-E104** (sola ≈ 14,2 mL): en la mezcla el pico sigue en ≈ 14,2 mL, **sin desplazarse**, y GID1 sigue libre → **no se une**.
-   - **M28-A112** (sola ≈ 14,8 mL): en la mezcla sale un pico a ≈ 13,5 mL, **antes** que las dos proteínas solas → **se une**.
-3. **¿Qué región hace falta?** M28-A112 se une y le faltan los 27 primeros residuos: **el extremo 1–27 no hace falta**. M1-E104 **no** se une y solo le faltan, respecto a A112, los residuos **105–112**: **esa zona es imprescindible**. Así, **la región mínima de unión a GID1 está entre los residuos 28 y 112**, en el extremo N-terminal de SLR1 (donde están los motivos **DELLA y TVHYNP**). Por eso los autores eligen **M28-A112** para la ITC del apartado iii.
-4. **Un detalle fino que da nota:** la región N-terminal de las DELLA es **intrínsecamente desordenada**. Una IDP tiene un radio hidrodinámico **mayor** que una globular de la misma masa, así que **sale antes de lo que le tocaría** y la SEC **sobrestima su masa**. Por eso aquí la SEC sirve para ver **si** hay complejo (comparando los Ve), pero no para calcular su masa ni su estequiometría con el calibrado.
-
-> **Respuesta de 10 (i):** La SEC separa las moléculas en estado **nativo** según su **radio hidrodinámico**: las grandes no penetran en los poros de la resina y eluyen a **menor volumen**. Si dos proteínas forman un complejo estable, este eluye **antes** que cada componente por separado y el pico de la proteína libre disminuye. Con **M1-H327, M1-A172 y M28-A112**, la mezcla con Trx-GID1 + GA da un pico a **menor volumen de elución** que las proteínas aisladas (o desaparece el pico de GID1 libre): se forma el complejo **GID1/GA/SLR1**. Con **M1-E104** el pico no se desplaza y GID1 sigue libre: **no hay unión**. Por tanto, el extremo 1–27 es prescindible y los residuos **105–112 son necesarios**: la región **28–112** del N-terminal de SLR1 es la que basta para unirse a GID1:GA (por eso se usa después en la ITC). Como esa región es probablemente **desordenada**, su Ve no refleja bien su masa (la SEC la sobrestimaría), así que aquí la técnica se usa de forma **cualitativa** (se une / no se une), no para calcular masas.
-
-> **Respuesta de 10 (ii):** Controles necesarios:
->
-> - Pasar **Trx sola** mezclada con GID1/GA, para descartar que el desplazamiento se deba a la **etiqueta** y no a SLR1. Todas las proteínas llevan Trx, así que es el control clave.
-> - Repetir las mezclas **sin GA**: si la unión depende de la giberelina, no debe formarse el complejo.
-> - Analizar las **fracciones** del pico desplazado por **SDS-PAGE**, para comprobar que contienen **las dos proteínas** (las bandas de Trx-GID1 y Trx-SLR1 tienen masas distintas).
+Los apartados **i y ii** (la SEC) están resueltos en el **Tema 2**, EX-1. Repásalos antes: aquí se usa su conclusión (el trozo **M28-A112** es el que basta para unirse a GID1:GA).
 
 ###### Apartados iii y iv: la ITC
 
