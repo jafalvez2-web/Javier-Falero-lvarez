@@ -33,11 +33,15 @@ Para responder a cada pregunta hay técnicas de **baja resolución** (rápidas y
 
 **Cómo funciona.** La columna está rellena de **bolitas porosas**. Imagina un aparcamiento lleno de laberintos pequeñitos: un coche pequeño se mete por todos los recovecos y tarda mucho en salir, mientras que un camión no cabe por ninguno y cruza por el pasillo principal. En la columna pasa lo mismo: las moléculas **grandes no caben en los poros**, solo pueden ir por el espacio entre las bolitas y **salen antes**; las **pequeñas entran en los poros**, recorren mucho más volumen y **salen después**. Por eso se llama **cromatografía de exclusión molecular (SEC)** o **filtración en gel**: separa por **tamaño**, y el dato que se mide es el **volumen de elución (Ve)**, que es **menor cuanto mayor es la molécula**.
 
-[[IMG img/emm02/x_sec.jpg 96% fija]]
+[[IMG img/emm02/c2_x_sec.jpg 96% fija]]
+
+<p class="cap">Debajo de cada pico, la proteína que lo da, todas dibujadas a la misma escala: la aldolasa (158 kDa, roja) es grande, no entra en los poros y sale antes; la ribonucleasa A (13,7 kDa, verde) es pequeña, entra en los poros y sale después.</p>
 
 **Los dos límites de la columna: V₀ y Vt.** Para entenderlos hay que fijarse en **dónde está el agua (el tampón)** dentro de la columna. Hay agua en dos sitios: **entre las bolitas** (los huecos de fuera) y **dentro de las bolitas** (los poros de la red de fibras). Cada molécula solo puede recorrer el agua en la que cabe, y **cuanta más agua tiene que recorrer, más tarda en salir** (es como recorrer una casa: si solo puedes ir por el pasillo terminas enseguida, pero si puedes entrar en todas las habitaciones tardas mucho más).
 
-[[IMG img/emm02/f_v0vt.jpg 90%]]
+[[IMG img/emm02/c2_v0vt.jpg 92%]]
+
+<p class="cap">Debajo, lo que sale en cada sitio: en V₀ un agregado de muchas ovoalbúminas (no entra en ningún poro), entre V₀ y Vt una ovoalbúmina suelta (entra en parte de los poros) y en Vt la azida, una molécula diminuta que entra en todos.</p>
 
 - **V₀ (volumen de exclusión, *void volume*)**: es el volumen de **agua que hay fuera de las bolitas**. Lo **tan grande que no entra en ningún poro** (agregados, complejos enormes) solo puede recorrer esa agua, así que sale **todo junto y el primero**, en V₀. Por eso **un pico en V₀ suele significar agregado**. Nada puede salir antes de V₀.
 - **Vt (volumen total)**: es **toda el agua de la columna**, la de fuera más la de dentro de las bolitas. Lo **tan pequeño que entra en todos los poros** (sales, azida, el propio tampón) recorre toda esa agua y sale **todo junto y el último**, en Vt.
@@ -46,21 +50,27 @@ Para responder a cada pregunta hay técnicas de **baja resolución** (rápidas y
 
 **Cómo se saca la masa: el calibrado.** El Ve depende del tamaño, pero el tamaño no es directamente la masa. Por eso se pasan **patrones de masa conocida** y se hace una **recta de calibrado de log M frente a Ve** (en la zona útil de la columna es casi una recta). Luego pasas tu proteína, mides su Ve y lees su masa en la recta.
 
-[[IMG img/emm02/f_sec_calib.jpg 100%]]
+[[IMG img/emm02/c2_sec_calib.jpg 100%]]
+
+<p class="cap">Cromatograma de los patrones, cada uno de un color y con su estructura real debajo de su pico (a la misma escala): de izquierda a derecha, ferritina, aldolasa, conalbúmina, ovoalbúmina, anhidrasa carbónica y ribonucleasa A. Cuanto más grande la proteína, antes sale.</p>
+
+[[IMG img/emm02/c2_sec_recta.jpg 80%]]
+
+<p class="cap">Con el Ve de cada patrón se hace la recta log M frente a Ve (mismos colores). Tu proteína se pasa igual y, con su Ve, se lee su masa en la recta.</p>
 
 **Dos usos**: la SEC **preparativa** sirve para **purificar** (separar tu proteína de agregados y contaminantes) y la **analítica** sirve para **medir** la masa aparente y el estado de oligomerización. Y es una técnica **nativa**: la proteína pasa plegada y con sus subunidades unidas, así que **ves el complejo entero**.
 
-[[IMG img/emm02/d06.jpg 55%]]
+[[IMG img/emm02/c2_d06.jpg 70%]]
 
-<p class="cap">La muestra entra en la columna, las de alta masa salen antes (Ve menor) y las de baja masa después.</p>
+<p class="cap">La muestra entra en la columna; debajo de cada pico, lo que lo forma: primero el agregado (en V₀), luego la proteína (en su Ve) y al final las sales y la azida (en Vt).</p>
 
 <div class="warn" markdown="1">
 **La trampa de la SEC (sale mucho en las preguntas de «¿es consistente?»):** la SEC **no mide la masa, mide el tamaño** (el **radio hidrodinámico**, lo que ocupa la molécula al moverse en el agua con su capa de agua). El calibrado supone que tu proteína es **globular como los patrones**. Si es **alargada** o **desordenada** (una IDP, un extremo flexible, una etiqueta larga), ocupa mucho más de lo que pesa y **sale antes de lo que le tocaría: la SEC sobrestima su masa**. Y si se pega a la resina, sale tarde y **la subestima**. Por eso la SEC sola nunca es una prueba definitiva; la masa real la da el **SEC-MALS** (apartado 4.4).
 </div>
 
-[[IMG img/emm02/f_rh_forma.jpg 92%]]
+[[IMG img/emm02/c2_rh_forma.jpg 92%]]
 
-<p class="cap">Dos proteínas que pesan lo mismo (30 kDa). La alargada, al girar en el agua, ocupa una esfera mucho mayor (radio hidrodinámico grande), así que en la SEC sale antes y el calibrado, que está hecho con proteínas globulares, le asigna una masa que no tiene.</p>
+<p class="cap">Dos proteínas reales de masa parecida (≈ 30 kDa), a la misma escala: la anhidrasa carbónica (azul) es globular; la tropomiosina (roja) es una hélice larguísima. Al girar en el agua, cada una barre la esfera dibujada alrededor (su radio hidrodinámico): la de la tropomiosina es mucho mayor, así que sale antes (pico rojo) y el calibrado le asigna una masa que no tiene.</p>
 
 ## 2.2 SDS-PAGE
 
@@ -74,7 +84,9 @@ La idea clave es que, como desnaturaliza y separa las subunidades, **la SDS-PAGE
 
 Juntando las dos técnicas: la SEC (nativa) mide el complejo entero y la SDS-PAGE (desnaturalizante) mide una cadena. Al dividir, sale el **número de subunidades**:
 
-[[IMG img/emm02/f_sec_sds.jpg 100%]]
+[[IMG img/emm02/c2_sec_sds.jpg 100%]]
+
+<p class="cap">A la izquierda, la SEC ve el dímero entero (las dos cadenas, en dos naranjas, unidas como en la proteína nativa). A la derecha, en la SDS-PAGE cada cadena va por separado, desplegada y recubierta de SDS (colas amarillas, cabezas azules con carga negativa): la banda da la masa de una sola cadena.</p>
 
 Es exactamente el razonamiento del ejercicio de la **PFTMK** (la pregunta va en el Tema 10, porque sus apartados son de ITC, RMN y dinámica): 24,7 / 12,4 ≈ 2, así que es un **homodímero**. «Homo» porque en la SDS sale **una sola banda**: las dos cadenas son iguales. Si salieran dos bandas distintas cuya suma diera la masa de la SEC, sería un **heterodímero**.
 
@@ -100,11 +112,13 @@ La **espectrometría de masas (MS)** mide la masa con un error de **≈ 1 Da o m
 
 <p class="cap">Citocromo c (PDB 1HRC): la Tyr48 (barras naranjas) que se cambia por pCMF. Es un cambio de un solo residuo, de 42 Da en una proteína de 12 235 Da: en el gel no se nota, en MS sí.</p>
 
-[[IMG img/emm02/f_sds_vs_ms.jpg 100%]]
+[[IMG img/emm02/c2_sds_vs_ms.jpg 100%]]
 
 Cómo se lee la gráfica: en la **SDS-PAGE** (izquierda) los dos dan **la misma banda**, porque 42 Da no se notan en un gel. En la **MS** (derecha) el WT sale a **12 235,3** y el mutante a **12 277,9**: **Δ ≈ 43 Da**. Cuadra con el cambio químico, porque el −OH de la Tyr (17 Da) se sustituye por un −CH₂−COOH (59 Da), que suma **42 Da**.
 
-[[IMG img/emm02/d10.jpg 55%]]
+[[IMG img/emm02/c2_d10.jpg 70%]]
+
+<p class="cap">Debajo de cada banda y de cada pico, la proteína que lo da: el citocromo c silvestre (gris, con su hemo y la Tyr48 en naranja) y el mutante Y48pCMF (rojo, con el −CH₂−COOH de la pCMF en azul). En el gel salen a la misma altura; en la MS, separados 43 Da.</p>
 
 Los cambios de masa que tienes que saber reconocer:
 
@@ -112,9 +126,9 @@ Los cambios de masa que tienes que saber reconocer:
 
 La fila importante para el examen es la del **ligando covalente**: si un fármaco forma un **enlace covalente** con la proteína, el complejo **no se separa** al ionizarlo, y la masa de la proteína **aumenta exactamente lo que pesa el fármaco** (menos lo que pierda al reaccionar, si se libera algún grupo). Se llama **aducto**. Un ligando **no covalente**, en cambio, normalmente se suelta en la ionización y verías la proteína con su masa normal. Esto sale en Enero 2025 (CDK2), pero mezclado con SPR, así que esa pregunta va en el Tema 10.
 
-[[IMG img/emm02/f_aducto.jpg 92%]]
+[[IMG img/emm02/c2_aducto.jpg 100%]]
 
-<p class="cap">Dibujo propio con números de ejemplo. Lo que se mira es el espectro ya deconvolucionado (masa en el eje X): con un fármaco covalente el pico de la proteína se desplaza exactamente lo que pesa el fármaco; con uno no covalente no se mueve. El piquito que queda en M en el centro es proteína que no ha reaccionado.</p>
+<p class="cap">Ejemplo real: KRAS G12C (19 292 Da) con el fármaco sotorasib (561 Da), que se une de forma covalente a la Cys12 (en amarillo). Espectros ya deconvolucionados (masa en el eje X). Izquierda: la proteína sola. Centro: con el fármaco covalente (verde) el pico se desplaza exactamente +561 Da, a 19 853; el piquito que queda en 19 292 es proteína que no ha reaccionado. Derecha: con un fármaco no covalente, la unión se pierde al ionizar y el pico no se mueve.</p>
 
 ## 3.2 Partes de un espectrómetro de masas
 
@@ -167,7 +181,9 @@ Todos los iones se **aceleran con el mismo campo**, así que salen con la **mism
 
 En un MALDI de una proteína pura no sale un solo pico. Aparecen siempre unos cuantos, y hay que saber qué es cada uno:
 
-[[IMG img/emm02/f_maldi_spec.jpg 100%]]
+[[IMG img/emm02/c2_maldi_spec.jpg 100%]]
+
+En el ejemplo, el citocromo c (M = 12 235 Da). Debajo de cada pico está el ion que lo produce (los protones, en amarillo):
 
 - **[M+H]⁺:** el principal. Su m/z es la masa + 1 (un protón pesa ≈ 1,007 Da).
 - **[M+2H]²⁺:** la misma molécula con dos protones. Sale a **(M+2)/2**, más o menos **a la mitad**.
@@ -178,7 +194,9 @@ En un MALDI de una proteína pura no sale un solo pico. Aparecen siempre unos cu
 
 En el ESI, cada molécula puede llevar un número distinto de protones (10, 11, 12…), así que **la misma proteína sale como un «peine» de picos**: uno por cada estado de carga. A esto se le llama **envolvente de cargas**. Cuantas más cargas, menor m/z, así que **los picos de la izquierda tienen más carga**.
 
-[[IMG img/emm02/f_esi.jpg 100%]]
+[[IMG img/emm02/c2_esi.jpg 100%]]
+
+<p class="cap">Apomioglobina de caballo (M = 16 951 Da). Debajo, la misma proteína con 18, 15 y 12 protones (en amarillo): cada estado de carga da un pico distinto del peine. A la derecha, el pico deconvolucionado: la proteína sin cargas, con su masa M.</p>
 
 **Deconvolucionar** es pasar de ese peine a **un solo pico con la masa M**. Se hace con dos picos del peine. La idea es que tienes dos ecuaciones (una por pico) y dos incógnitas (M y z):
 
@@ -200,18 +218,18 @@ Para dos picos **vecinos**, j = 1. r₁ es el de **menor** m/z (más cargas).
 
 **Truco para comprobar:** z tiene que salir un **número entero**. Si te sale 13,6, te has equivocado de pico o en las cuentas.
 
-[[IMG img/emm02/d36.jpg 55%]]
+[[IMG img/emm02/c2_d36.jpg 80%]]
 
-<p class="cap">Espectro ESI con su envolvente de cargas, el pico deconvolucionado y las fórmulas.</p>
+<p class="cap">Una mezcla de citocromo c y glucagón por ESI. Arriba, el espectro en m/z: los picos 8⁺ a 16⁺ son del citocromo c y los 3⁺ y 4⁺, del glucagón. Abajo, tras deconvolucionar, cada proteína da un solo pico con su masa: el glucagón (péptido de 29 residuos, verde) a 3 483 Da y el citocromo c a 12 355 Da.</p>
 
 ## 3.7 Huella peptídica (basta con la idea) <span class="nx">· no ha caído</span>
 
 Para **identificar** una proteína (por ejemplo, una banda de un gel que no sabes qué es) se usa la **huella peptídica**. Se **digiere** con una enzima que corta en sitios conocidos, se miden las masas de los **péptidos** por MS y se buscan en una base de datos: cada proteína da un conjunto de masas de péptidos característico, como una huella dactilar. La enzima típica es la **tripsina**, que corta **después de Lys (K) y Arg (R)**, **salvo si el siguiente residuo es Pro**. Hay otras enzimas (Arg-C, Asp-N, quimotripsina, CNBr…), pero no hace falta memorizarlas.
 
 
-[[IMG img/emm02/f_huella.jpg 100%]]
+[[IMG img/emm02/c2_huella.jpg 100%]]
 
-<p class="cap">Dibujo propio de la huella peptídica con una secuencia inventada: la tripsina corta después de K y R (tijeras rojas) pero no antes de Pro (✗); cada trozo da un pico en el espectro de masas, y el conjunto de masas identifica la proteína.</p>
+<p class="cap">Huella peptídica de la ubiquitina. Arriba, su secuencia: la tripsina corta después de cada K y R, y cada trozo (péptido) va de un color. En el centro, el espectro: cada péptido da un pico con su masa [M+H]⁺, del mismo color. Abajo, la ubiquitina en 3D con cada péptido coloreado igual, para ver de qué parte de la proteína sale cada pico.</p>
 
 # 4.Oligomerización y agregación <span class="ex">· ha caído en examen</span>
 
@@ -222,11 +240,9 @@ Las dos cosas significan «varias cadenas juntas», pero son muy distintas:
 - Un **oligómero** es parte del **estado nativo**: un **número fijo** de subunidades unidas por **contactos específicos**, como la hemoglobina (tetrámero). Todas las partículas son iguales (**monodisperso**) y es funcional.
 - Un **agregado** suele deberse a la **desnaturalización**: las cadenas desplegadas exponen sus zonas **hidrofóbicas**, que se pegan unas con otras sin orden, igual que en el efecto hidrofóbico del Tema 1. Salen grumos de **todos los tamaños** (**polidisperso**), sin función y, muchas veces, **irreversibles**.
 
-[[IMG img/emm02/f_olig_agreg.jpg 100%]]
+[[IMG img/emm02/c2_olig_agreg.jpg 92%]]
 
-[[IMG img/emm02/r2_hb.jpg 60%]]
-
-<p class="cap">Un oligómero de verdad: la hemoglobina (PDB 4HHB), dos cadenas α y dos β (cada una de un color), siempre 4 y siempre unidas por los mismos contactos. Cada cadena lleva su hemo (barras).</p>
+<p class="cap">Izquierda: la hemoglobina (PDB 4HHB), dos cadenas α y dos β (verde oscuro y claro), siempre 4 y siempre unidas por los mismos contactos. Derecha: un agregado, varias cadenas desplegadas (cada una de un rojo) enredadas al azar.</p>
 
 ¿Por qué importa en el examen? Porque **un agregado estropea casi cualquier medida**. Dispersa la luz (falsea la absorbancia, la fluorescencia y el CD) y la agregación es un proceso **irreversible**, así que en un experimento de **desnaturalización** ya no hay equilibrio entre plegada y desplegada, y **la Tm que calcules no vale**. Es exactamente lo que pasa en Diciembre 2019 (EX-2).
 
@@ -238,11 +254,13 @@ Las dos cosas significan «varias cadenas juntas», pero son muy distintas:
 
 Una proteína **solo absorbe por debajo de unos 300 nm** (el pico de 280 nm es de los Trp y Tyr). Por encima de **320 nm** la absorbancia **debería ser cero**. Si hay agregados, la luz choca con esas partículas grandes y **se desvía** (**dispersión**, *scattering*). Al detector le llega menos luz, y el aparato lo interpreta como absorbancia. Por eso, con agregados, el espectro tiene una **«línea base» que sube hacia las λ cortas**, porque la dispersión de partículas pequeñas frente a λ es **∝ 1/λ⁴** (dispersión de Rayleigh: por la misma razón el cielo es azul), y **no llega a cero a 320–400 nm**.
 
-[[IMG img/emm02/f_uv_agreg.jpg 75%]]
+[[IMG img/emm02/c2_uv_agreg.jpg 90%]]
 
 Un ejemplo son los anticuerpos monoclonales estresados por calor o por congelación: las muestras estresadas tienen la línea base levantada. En el recuadro pequeño de la figura se representa en **escala log-log**, donde la dispersión se ve como una recta. La pendiente es −4 para partículas pequeñas y menos negativa si son más grandes.
 
-[[IMG img/emm02/d21.jpg 49%]]
+[[IMG img/emm02/c2_d21.jpg 75%]]
+
+<p class="cap">Debajo, lo que hay en cada muestra del anticuerpo (IgG): en el control, anticuerpos sueltos (verde) y la línea base a cero; cuanto más tiempo a 65 °C, más anticuerpos pegados (azul, rojo) y más alta la línea base por encima de 320 nm.</p>
 
 **En la práctica:** si ves absorbancia a 320–350 nm, **centrifuga o filtra** la muestra antes de medir y **no te fíes de la concentración** calculada con A₂₈₀, porque está inflada por la dispersión.
 
@@ -273,7 +291,7 @@ Pero no están quietas. Las moléculas de agua chocan con ellas sin parar y las 
 
 Esto es lo que registra el detector en los dos casos:
 
-[[IMG img/emm02/f_dls.jpg 100%]]
+[[IMG img/emm02/c2_dls_parpadeo.jpg 100%]]
 
 ### Paso 2. Medir lo rápido que parpadea: la función de autocorrelación
 
@@ -287,7 +305,7 @@ Mirando la señal de arriba a ojo se ve que una cambia más rápido que la otra,
 
 El aparato hace eso con la intensidad de luz: para cada tiempo τ calcula **cuánto se parece la señal a sí misma τ después**. Ese parecido se llama **correlación**: vale un máximo cuando se parecen mucho y **0** cuando no se parecen nada. La gráfica de la correlación frente a τ es la **función de autocorrelación** («auto» porque se compara la señal consigo misma).
 
-[[IMG img/emm02/c2_dls_corr.jpg 80%]]
+[[IMG img/emm02/c2_dls_corr.jpg 72%]]
 
 **Cómo se lee esta gráfica** (es la que suele salir en los papers):
 
@@ -334,8 +352,8 @@ Es el resultado que da siempre el aparato por defecto, y **solo es fiable si la 
 
 **Forma 2: distribución de tamaños.** No supone nada: busca **qué mezcla de tamaños** explica la curva. El resultado es una gráfica con **uno o varios picos**, uno por cada población (por ejemplo, el monómero a 5 nm y los agregados a 300 nm), con la **proporción** de cada uno. Es la que hay que mirar cuando la muestra **no es homogénea**.
 
-[[IMG img/emm02/c2_cumulantes.jpg 88%]]
-<p class="cap">Izquierda: el ajuste por cumulantes da un solo pico (un tamaño medio y el PDI). Derecha: el análisis de distribución puede separar el monómero de los agregados.</p>
+[[IMG img/emm02/c2_cumulantes.jpg 92%]]
+<p class="cap">Izquierda: una muestra de proteínas sueltas, todas iguales; el ajuste por cumulantes da un solo pico (un tamaño medio y el PDI). Derecha: la misma proteína con agregados (rojo); el análisis de distribución separa el pico del monómero del de los agregados.</p>
 
 ### El índice de polidispersión (PDI)
 
@@ -346,7 +364,9 @@ Ahora que ya sabes de dónde sale: el **PDI** es un número entre **0 y 1** que 
 
 Una comparación: en una caja de huevos de la misma talla, el PDI sería casi 0; en una bolsa con canicas, pelotas de tenis y balones, sería alto.
 
-[[IMG img/emm02/f_pdi.jpg 100%]]
+[[IMG img/emm02/c2_pdi.jpg 100%]]
+
+<p class="cap">Debajo de cada intervalo de PDI, cómo es una muestra con ese valor (la misma proteína en todas): todas iguales; casi todas, con algún dímero; una mezcla de monómeros, dímeros y oligómeros; y, por último, de todo, desde monómeros hasta agregados grandes.</p>
 
 **Valores de referencia:** < 0,1 monodispersa; 0,1–0,3 casi monodispersa (aceptable para proteínas); > 0,3 polidispersa; cerca de 1, la muestra no se puede analizar.
 
@@ -371,7 +391,7 @@ Los dos PDI están por debajo de 0,3, así que **cada muestra, por separado, es 
 
 **¿Y si en una sola muestra solo una parte está desplegada?** Entonces **no salen dos picos**: 3,5 y 5 nm están demasiado cerca para que el DLS los separe (necesita que un tamaño sea unas **3–5 veces** el otro). Sale **un solo pico**, algo desplazado a la derecha, más ancho y con un PDI intermedio. **Dos picos en una misma muestra** quieren decir dos poblaciones de tamaños muy distintos; en una proteína, un segundo pico a decenas o cientos de nm suele ser **agregación**. Antes de afirmarlo, mira la distribución en **número o volumen** (Paso 5): la intensidad exagera tanto lo grande que ese pico puede ser de muy pocos agregados, o incluso de polvo.
 
-[[IMG img/emm02/c2_una_muestra.jpg 92% fija]]
+[[IMG img/emm02/c2_una_muestra.jpg 96% fija]]
 
 Ojo: el PDI se calcula con el ajuste de cumulantes. Si el PDI es alto, el Z-average **no vale** como tamaño de la proteína: hay que mirar la **distribución**.
 
@@ -396,6 +416,8 @@ Es como intentar contar cuánta gente hay en una habitación por el ruido: una s
 
 [[IMG img/emm02/c2_dls_nvi.jpg 100%]]
 
+<p class="cap">Debajo, las dos partículas a la misma escala: una hemoglobina (5 nm, azul; a la izquierda, ampliada) y una partícula de 50 nm (roja) en la que cabrían unas mil hemoglobinas (cada bolita roja tiene su tamaño). Por eso, con el mismo número de cada una, la grande se lleva casi todo el volumen y casi toda la luz.</p>
+
 - **En número**: dos picos iguales (1 : 1), porque hay las mismas.
 - **En volumen**: el de 50 nm es **1000 veces** mayor (10³), porque cada una ocupa 1000 veces más.
 - **En intensidad**: el de 50 nm es **un millón de veces** mayor (10⁶) y el de 5 nm **ni se ve**.
@@ -419,8 +441,8 @@ Antes de fiarse del tamaño hay que comprobar que la curva de autocorrelación e
 
 **La línea base.** Es la **parte final** de la curva, a la derecha. Tiene que quedar **plana y en 0**: a tiempos largos, la señal ya no se parece a sí misma. Si no llega a 0 o se ve irregular, hay partículas muy grandes que se mueven tan despacio que siguen «parecidas» a tiempos largos (agregados) o algo raro en la muestra.
 
-[[IMG img/emm02/d24.jpg 62%]]
-<p class="cap">Tipos de curva de autocorrelación: medida buena (azul), fluctuación del número de partículas (rojo, amplitud por encima de 1), dispersión múltiple (verde, muestra demasiado concentrada: la luz rebota en varias partículas antes de salir) y fluorescencia (naranja, amplitud casi nula).</p>
+[[IMG img/emm02/c2_d24.jpg 82%]]
+<p class="cap">Tipos de curva de autocorrelación y, debajo, lo que hay en la cubeta en cada caso. Rojo: tan pocas partículas que su número en el haz cambia mucho (fluctuación del número: amplitud por encima de 1). Azul: concentración adecuada, medida buena. Verde: demasiadas partículas, la luz rebota en varias antes de salir (dispersión múltiple: amplitud baja). Naranja: una proteína fluorescente (la GFP) emite luz propia que no parpadea con el movimiento (amplitud casi nula).</p>
 
 ### Artefactos: cómo se ve cada problema en la curva
 
@@ -434,7 +456,9 @@ Cada problema de la muestra deja una huella reconocible en la curva de autocorre
 
 **Un ejemplo real:** la proteína SET/TAF-1β silvestre da curvas limpias y todas iguales al repetir la medida. El mutante A205C da curvas que no se superponen, y una de ellas con un hombro (una burbuja o un agregado).
 
-[[IMG img/emm02/d29.jpg 55%]]
+[[IMG img/emm02/c2_d29.jpg 75%]]
+
+<p class="cap">Debajo, lo que hay en cada muestra: en el silvestre, solo dímeros de SET sueltos (morado), y por eso todas las repeticiones caen igual; en el A205C, además, una burbuja (o un agregado), que da la curva con hombro.</p>
 
 ### Cómo interpretar un DLS en el examen
 
@@ -456,14 +480,18 @@ El **MALS** (*Multi-Angle Light Scattering*, dispersión de luz **estática** mu
 
 Si se pone el MALS **a la salida de una SEC (SEC-MALS)**: la SEC **separa** las especies y el MALS **da la masa de cada pico**. Se representa la masa molar calculada en cada punto del pico:
 
-[[IMG img/emm02/f_secmals.jpg 85%]]
+[[IMG img/emm02/c2_secmals.jpg 90%]]
+
+<p class="cap">SEC-MALS de la enolasa. Debajo de cada pico, la especie que sale: primero el dímero (93 kDa, dos cadenas en rojo y rosa), por ser más grande; después el monómero (47 kDa, azul). La línea de puntos de cada pico es la masa que calcula el MALS: plana, porque cada pico tiene una sola especie.</p>
 
 - Una **línea plana** sobre un pico → todas las moléculas de ese pico pesan lo mismo (**homogéneo**).
 - Una línea **inclinada** → mezcla de especies que no se han separado bien (por ejemplo, monómero y dímero en equilibrio rápido).
 
 **Ejemplo** (Folta-Stogniew y Williams 1999) es la **enolasa de levadura**, que pesa unos 47 kDa por subunidad. **Con Mg²⁺** la masa promedio es **91,8 kDa** → es un **dímero**. **Con EDTA** (que secuestra el Mg²⁺) baja a **82,6 kDa** → parte de los dímeros **se disocian**: es una mezcla de dímero y monómero, y la masa promedio queda entre las dos. Conclusión: **el Mg²⁺ estabiliza el dímero**.
 
-[[IMG img/emm02/d37.jpg 55%]]
+[[IMG img/emm02/c2_d37.jpg 75%]]
+
+<p class="cap">Debajo, lo que hay en cada muestra: con Mg²⁺ (esferas verdes), solo dímeros de enolasa; con EDTA, dímeros y monómeros sueltos, y por eso la masa media baja.</p>
 
 **Por qué es tan útil en el examen:** es la respuesta a casi todos los «¿qué experimento harías para confirmar el estado de oligomerización?». La SEC sola depende de la forma; el SEC-MALS no.
 
@@ -478,8 +506,8 @@ Se centrifuga la muestra a velocidades enormes y se sigue con un sistema óptico
 
 Su ventaja es que trabaja en disolución, sin columna, así que ve los equilibrios monómero ⇄ dímero tal como están: si el equilibrio es rápido, en vez de dos picos sale **un pico ancho en medio** que se mueve al cambiar la concentración.
 
-[[IMG img/emm02/t2_auc_c.jpg 58%]]
-<p class="cap">c(s) de una proteína que forma dímeros. Si monómero y dímero no se interconvierten (negro), salen dos picos; si el equilibrio es rápido (rojo), un pico ancho en medio.</p>
+[[IMG img/emm02/c2_auc.jpg 82%]]
+<p class="cap">c(s) de una proteína que forma dímeros (aquí, la enolasa). Si monómero y dímero no se interconvierten (negro), salen dos picos: el monómero, más pequeño, sedimenta más despacio (S menor). Si se unen y separan muy rápido (rojo, ⇌), cada molécula pasa parte del tiempo de monómero y parte de dímero y sale un pico ancho en medio.</p>
 
 # 5.Chuleta: qué técnica responde a cada pregunta
 
