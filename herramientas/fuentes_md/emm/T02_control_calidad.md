@@ -526,73 +526,7 @@ Su ventaja es que trabaja en disolución, sin columna, así que ve los equilibri
 | ¿Es homogénea? | **DLS** (PDI) | PDI < 0,1 mono; > 0,3 poli | |
 | ¿Masa absoluta de cada especie? | **SEC-MALS**, **AUC** (equilibrio) | M sin suponer forma | |
 
-# 6.Ejercicios de examen
-
-Aquí están los apartados de examen que **se pueden hacer enteros con este tema**. Las preguntas en las que este tema solo aporta una frase se hacen en el tema de la otra técnica:
-
-- **Diciembre 2019, pregunta 2** (oligomerización de una proteína de membrana: fluorescencia, DSC y DLS) → **Tema 9**, EX-1.
-- **PfTMK** (la SEC y la SDS-PAGE solo son un dato para interpretar una ITC) → **Tema 10**, EX-2.
-
-##### EX-1 · Convocatoria anterior
-
-<div class="enun" markdown="1">
-Durante la última década se ha avanzado en el conocimiento de las rutas de señalización mediadas por giberelina (GA), en las que están implicado su receptor (**OsGD1**), la proteína DELLA (**SLR1**, inhibidor de OsGD1:GA) y la proteína tipo F-box **GID2**. El equipo de Katoh ha estudiado mediante cromatografía de exclusión molecular (SEC) diversos complejos OsGD1/GA/SLR1 utilizando **diversas construcciones** de las proteínas fusionadas a etiquetas de tiorredoxina (Trx), entre ellas diversas **especies de SLR1 truncadas**.
-
-**i.** Explique muy brevemente el fundamento de la técnica e interprete las gráficas. **(1 puntos)**
-
-**ii.** ¿Qué experimento bioquímico usaría de control para este experimento? **(0.5 puntos)**
-</div>
-
-[[IMG img/emm02/ex_slr1_sec.jpg 74%]]
-<p class="cap">Figura del examen: cromatogramas de SEC. Arriba, las flechas de los patrones (kDa).</p>
-
-Los apartados **iii y iv** (otra técnica, la ITC) se hacen en el **Tema 10**, EX-3.
-
-
-
-**Primero, qué significa cada nombre.** Todas las proteínas llevan pegada la **tiorredoxina (Trx)**, una proteína pequeña que se fusiona como **etiqueta**. Como la llevan todas, no cambia la comparación. Entre paréntesis va **qué trozo de SLR1** lleva cada construcción: el primer y el último residuo, con la letra de su aminoácido y su número en la secuencia. Así:
-
-- **M1-H327** = desde el residuo 1 (una Met) hasta el 327 (una His).
-- **M1-A172** = del residuo 1 al 172.
-- **M1-E104** = del residuo 1 al 104.
-- **M28-A112** = del residuo 28 al 112.
-
-«Truncadas» quiere decir eso: **cortadas**, trozos más cortos de la misma proteína.
-
-**Cómo leer la figura.** Cada fila es un cromatograma: cuánta proteína sale (absorbancia) frente al **volumen de elución**. Arriba están las flechas de los **patrones**: cuanto más a la izquierda sale algo, **más grande** es. La primera fila es **GID1 sola**. Después van **por parejas**: cada trozo de SLR1 **solo** y, debajo, **mezclado con GID1 y giberelina (GA<sub>3</sub>)**.
-
-**Qué buscas.** Si las dos proteínas **se unen**, el complejo es **más grande** que cada una, así que sale **antes** (más a la izquierda), y los picos de las proteínas libres **bajan o desaparecen**. Si **no se unen**, la mezcla da los picos de las dos proteínas solas, **cada uno en su sitio**. Si esos dos picos salen muy cerca, se **solapan** y se ven como un solo pico más ancho.
-
-[[IMG img/emm02/c2_ex2_sec.jpg 74%]]
-<p class="cap">La misma figura con lo que hay en cada pico (estructuras de GID1 con giberelina y de un trozo N-terminal de una DELLA unido, PDB 2ZSH; la Trx no se dibuja). La línea verde punteada marca dónde sale GID1 sola; la gris punteada es de la figura original. 1: GID1 sola, o la que sobra en una mezcla. 2: el trozo 28–112 solo. 3: el complejo, un solo pico. 4: SLR1 1–104 y GID1 sin unirse, con sus picos solapados.</p>
-
-**Fila a fila** (volúmenes leídos de la figura, aproximados):
-
-1. **GID1 sola** sale a **≈ 13,2 mL** (1). Es la referencia: la línea verde.
-2. **M1-H327.** Sola sale a ≈ 11,7 mL. En la mezcla, el pico grande sale a ≈ 11,5 mL y en la línea verde queda **un bultito pequeño** (1): es el GID1 que ha sobrado. Casi todo el GID1 **ha salido de su sitio** y ha ido al pico grande → **se une**. El pico se mueve muy poco porque esta SLR1 ya sale muy pronto, junto al patrón de 134 kDa: ahí la columna separa mal y sumarle GID1 apenas cambia dónde sale.
-3. **M1-A172.** Sola sale a ≈ 12,5 mL. En la mezcla se adelanta a ≈ 12,3 mL y en la línea verde queda un **hombro** (1), el GID1 que sobra → **se une**.
-4. **M1-E104.** Sola sale a ≈ 13,6 mL. En la mezcla (4) sale **un solo pico más ancho**, con el máximo hacia 13,8 mL y un hombro hacia 14,6 mL. **No aparece nada antes del GID1** (a la izquierda de la línea verde): no se ha formado nada más grande que GID1 → **no se une**. GID1 (13,2) y este trozo (13,6) salen tan cerca que sus picos se solapan. Con lo borrosa que es la figura, no se puede afinar más dónde está cada uno.
-5. **M28-A112.** Solo sale a ≈ 14,2 mL (2). En la mezcla sale **un único pico** a ≈ 13,2 mL (3) y **no queda nada a 14,2 mL** → **todo el trozo está unido**. El complejo sale casi donde GID1 sola porque el trozo es pequeño comparado con GID1 y apenas cambia el tamaño. La prueba de la unión es que **el pico del trozo solo ha desaparecido**.
-
-**Ojo con la afinidad.** Que en las mezclas con H327 y A172 sobre algo de GID1 **no** quiere decir que se unan peor. No sabemos **cuánto se cargó** de cada proteína: puede que simplemente pusieran **GID1 de más**. Además, en la SEC el complejo se **diluye** y se separa de las proteínas libres mientras baja por la columna. Un complejo débil **se rompería** por el camino, así que uno que llega entero al final es **bastante estable**. Con esta figura solo se puede decir **si se unen o no**, no cuál se une más fuerte. Para medir la afinidad hace falta otra técnica (la ITC del apartado iii).
-
-**Qué trozo hace falta.** Compara las construcciones que se unen con la que no:
-
-- **M28-A112 se une** y no tiene los residuos 1–27 → **los residuos 1–27 no hacen falta**.
-- **M1-E104 no se une**, y tiene casi todo ese trozo (del 28 al 104). Lo único que le falta respecto a M28-A112 son los **residuos 105–112** → **esos residuos son imprescindibles**.
-- Por tanto, **el trozo 28–112 basta para unirse a GID1 con giberelina**. Por eso los autores lo eligen para el experimento siguiente.
-
-**Por qué H327 sale tan pronto.** Tiene 327 residuos (unos 36 kDa) más la Trx, unos 50 kDa en total, pero sale junto al patrón de 134 kDa. Es la trampa de la SEC del apartado 2.1: la SEC **mide el tamaño, no la masa**. Una cadena **alargada o poco compacta** ocupa más y sale antes de lo que le tocaría por su masa. Por eso aquí la SEC sirve para ver **si** hay complejo comparando dónde salen los picos, pero no para calcular su masa con los patrones.
-
-> **Respuesta de 10 (i):** La SEC separa las moléculas **nativas** por su **tamaño (radio hidrodinámico)**: las grandes no entran en los poros de la resina y salen a **menor volumen**. Si dos proteínas forman un complejo estable, este sale **antes** que cada una por separado y los picos de las proteínas libres bajan o desaparecen. Con **M1-H327** y **M1-A172**, el pico de SLR1 se adelanta ligeramente y el de GID1 libre casi desaparece (queda un resto pequeño, que puede ser GID1 en exceso): **se forma el complejo GID1/GA/SLR1**. Con **M28-A112**, el pico del trozo libre desaparece y sale un único pico: **todo el trozo forma complejo**. Con **M1-E104** no aparece ningún pico antes que el de GID1, solo los de las dos proteínas libres solapados: **no hay unión**. Por tanto, los residuos 1–27 son prescindibles y los **105–112 son necesarios**: la región **28–112** del extremo N-terminal de SLR1 basta para unirse a GID1:GA. Como la SEC depende de la forma (la SLR1 de 50 kDa sale como una de más de 134 kDa), aquí se usa de forma **cualitativa**: se une o no se une, sin calcular masas ni afinidades.
-
-> **Respuesta de 10 (ii):** Controles necesarios:
->
-> - Pasar **Trx sola** mezclada con GID1/GA, para descartar que el desplazamiento se deba a la **etiqueta** y no a SLR1. Todas las proteínas llevan Trx, así que es el control clave.
-> - Repetir las mezclas **sin GA**: si la unión depende de la giberelina, no debe formarse el complejo.
-> - Analizar las **fracciones** de cada pico por **SDS-PAGE**, para comprobar que el pico del complejo contiene **las dos proteínas** (Trx-GID1 y Trx-SLR1 dan bandas de masas distintas).
-
-# 7.Ejercicios propuestos: papers reales, formato de examen
+# 6.Ejercicios propuestos: papers reales, formato de examen
 
 Están escritos **como las preguntas de examen**: un grupo de investigadores, un experimento, la figura y apartados con su puntuación. Las figuras son las **originales de los papers** (todos de acceso abierto con licencia CC BY, que permite reproducirlas citando la fuente), salvo la del P8, que es de un paper sin acceso abierto y está redibujada. Debajo de cada enunciado está la referencia. Las soluciones están en el apartado 8 y van **como las escribirías en el examen**.
 
@@ -784,7 +718,7 @@ Un grupo de investigadores quiere identificar el mayor número posible de prote�
 [[IMG img/emm02/t2_nadler_f4.jpg 100% fija]]
 <p class="cap">Figura 4 del ejercicio. Redibujo de la figura 4 de Nadler <i>et al.</i> 2017 (masas de los fragmentos calculadas; alturas a ojo).</p>
 
-# 8.Soluciones de los ejercicios propuestos
+# 7.Soluciones de los ejercicios propuestos
 
 ### P1 · Citocromo c acetil-mimético
 
@@ -900,3 +834,70 @@ El paper da tres rangos distintos para la proteína silvestre: 300–500 kDa en 
 > **b) Respuesta de 10.** En **MALDI** el péptido se cocristaliza con una matriz que absorbe el láser y le cede **un protón**: sale con **una sola carga**. En **ESI** sale de un capilar a alto voltaje en gotas cargadas que se evaporan y se rompen, y queda con **varias cargas**. Como en MALDI el péptido debe quedarse con un único protón, se ionizan mejor los que tienen un grupo **muy básico**: la **Arg** (guanidinio, pK<sub>a</sub> ≈ 12,5). Como la tripsina corta detrás de Lys o Arg, los péptidos que **acaban en Arg** y los **más básicos** son los que gana MALDI (2a, 2b, 3c, 3d, 3f). En ESI basta con cualquier grupo básico, así que ve bien los que acaban en **Lys**. La His sube la carga en ESI a 3+ (3e), y esos péptidos se identifican peor (3h). La **hidrofobicidad influye poco** (3a–b). **Conclusión:** cada fuente ve péptidos distintos (solo el 39 % en común), así que son **complementarias**.
 
 > **c) Respuesta de 10.** La oxidación de la **Met** (+16 Da) se encuentra mucho más con **ESI** (≈ 13 % de los péptidos) que con **MALDI** (≈ 3 %) (panel a). Además, en MALDI la forma oxidada de un mismo péptido se ve **unas 4 veces peor** que la no oxidada, y en ESI, igual (panel b). La razón está en los espectros **MS/MS** (panel c), en los que se rompe el péptido para leer su secuencia por los fragmentos b (extremo N) e y (extremo C). En **MALDI**, con una carga, la Met oxidada pierde **CH₃SOH (64 Da)** (panel d) antes que nada, y el espectro es un único pico a «**precursor − 64**», sin fragmentos útiles: el péptido no se identifica. En **ESI**, con dos cargas, sale la **serie completa de fragmentos** y se lee la secuencia.
+
+# 8.Ejercicios de examen
+
+Aquí están los apartados de examen que **se pueden hacer enteros con este tema**. Las preguntas en las que este tema solo aporta una frase se hacen en el tema de la otra técnica:
+
+- **Diciembre 2019, pregunta 2** (oligomerización de una proteína de membrana: fluorescencia, DSC y DLS) → **Tema 9**, EX-1.
+- **PfTMK** (la SEC y la SDS-PAGE solo son un dato para interpretar una ITC) → **Tema 10**, EX-2.
+
+##### EX-1 · Convocatoria anterior
+
+<div class="enun" markdown="1">
+Durante la última década se ha avanzado en el conocimiento de las rutas de señalización mediadas por giberelina (GA), en las que están implicado su receptor (**OsGD1**), la proteína DELLA (**SLR1**, inhibidor de OsGD1:GA) y la proteína tipo F-box **GID2**. El equipo de Katoh ha estudiado mediante cromatografía de exclusión molecular (SEC) diversos complejos OsGD1/GA/SLR1 utilizando **diversas construcciones** de las proteínas fusionadas a etiquetas de tiorredoxina (Trx), entre ellas diversas **especies de SLR1 truncadas**.
+
+**i.** Explique muy brevemente el fundamento de la técnica e interprete las gráficas. **(1 puntos)**
+
+**ii.** ¿Qué experimento bioquímico usaría de control para este experimento? **(0.5 puntos)**
+</div>
+
+[[IMG img/emm02/ex_slr1_sec.jpg 74%]]
+<p class="cap">Figura del examen: cromatogramas de SEC. Arriba, las flechas de los patrones (kDa).</p>
+
+Los apartados **iii y iv** (otra técnica, la ITC) se hacen en el **Tema 10**, EX-3.
+
+
+
+**Primero, qué significa cada nombre.** Todas las proteínas llevan pegada la **tiorredoxina (Trx)**, una proteína pequeña que se fusiona como **etiqueta**. Como la llevan todas, no cambia la comparación. Entre paréntesis va **qué trozo de SLR1** lleva cada construcción: el primer y el último residuo, con la letra de su aminoácido y su número en la secuencia. Así:
+
+- **M1-H327** = desde el residuo 1 (una Met) hasta el 327 (una His).
+- **M1-A172** = del residuo 1 al 172.
+- **M1-E104** = del residuo 1 al 104.
+- **M28-A112** = del residuo 28 al 112.
+
+«Truncadas» quiere decir eso: **cortadas**, trozos más cortos de la misma proteína.
+
+**Cómo leer la figura.** Cada fila es un cromatograma: cuánta proteína sale (absorbancia) frente al **volumen de elución**. Arriba están las flechas de los **patrones**: cuanto más a la izquierda sale algo, **más grande** es. La primera fila es **GID1 sola**. Después van **por parejas**: cada trozo de SLR1 **solo** y, debajo, **mezclado con GID1 y giberelina (GA<sub>3</sub>)**.
+
+**Qué buscas.** Si las dos proteínas **se unen**, el complejo es **más grande** que cada una, así que sale **antes** (más a la izquierda), y los picos de las proteínas libres **bajan o desaparecen**. Si **no se unen**, la mezcla da los picos de las dos proteínas solas, **cada uno en su sitio**. Si esos dos picos salen muy cerca, se **solapan** y se ven como un solo pico más ancho.
+
+[[IMG img/emm02/c2_ex2_sec.jpg 74%]]
+<p class="cap">La misma figura con lo que hay en cada pico (estructuras de GID1 con giberelina y de un trozo N-terminal de una DELLA unido, PDB 2ZSH; la Trx no se dibuja). La línea verde punteada marca dónde sale GID1 sola; la gris punteada es de la figura original. 1: GID1 sola, o la que sobra en una mezcla. 2: el trozo 28–112 solo. 3: el complejo, un solo pico. 4: SLR1 1–104 y GID1 sin unirse, con sus picos solapados.</p>
+
+**Fila a fila** (volúmenes leídos de la figura, aproximados):
+
+1. **GID1 sola** sale a **≈ 13,2 mL** (1). Es la referencia: la línea verde.
+2. **M1-H327.** Sola sale a ≈ 11,7 mL. En la mezcla, el pico grande sale a ≈ 11,5 mL y en la línea verde queda **un bultito pequeño** (1): es el GID1 que ha sobrado. Casi todo el GID1 **ha salido de su sitio** y ha ido al pico grande → **se une**. El pico se mueve muy poco porque esta SLR1 ya sale muy pronto, junto al patrón de 134 kDa: ahí la columna separa mal y sumarle GID1 apenas cambia dónde sale.
+3. **M1-A172.** Sola sale a ≈ 12,5 mL. En la mezcla se adelanta a ≈ 12,3 mL y en la línea verde queda un **hombro** (1), el GID1 que sobra → **se une**.
+4. **M1-E104.** Sola sale a ≈ 13,6 mL. En la mezcla (4) sale **un solo pico más ancho**, con el máximo hacia 13,8 mL y un hombro hacia 14,6 mL. **No aparece nada antes del GID1** (a la izquierda de la línea verde): no se ha formado nada más grande que GID1 → **no se une**. GID1 (13,2) y este trozo (13,6) salen tan cerca que sus picos se solapan. Con lo borrosa que es la figura, no se puede afinar más dónde está cada uno.
+5. **M28-A112.** Solo sale a ≈ 14,2 mL (2). En la mezcla sale **un único pico** a ≈ 13,2 mL (3) y **no queda nada a 14,2 mL** → **todo el trozo está unido**. El complejo sale casi donde GID1 sola porque el trozo es pequeño comparado con GID1 y apenas cambia el tamaño. La prueba de la unión es que **el pico del trozo solo ha desaparecido**.
+
+**Ojo con la afinidad.** Que en las mezclas con H327 y A172 sobre algo de GID1 **no** quiere decir que se unan peor. No sabemos **cuánto se cargó** de cada proteína: puede que simplemente pusieran **GID1 de más**. Además, en la SEC el complejo se **diluye** y se separa de las proteínas libres mientras baja por la columna. Un complejo débil **se rompería** por el camino, así que uno que llega entero al final es **bastante estable**. Con esta figura solo se puede decir **si se unen o no**, no cuál se une más fuerte. Para medir la afinidad hace falta otra técnica (la ITC del apartado iii).
+
+**Qué trozo hace falta.** Compara las construcciones que se unen con la que no:
+
+- **M28-A112 se une** y no tiene los residuos 1–27 → **los residuos 1–27 no hacen falta**.
+- **M1-E104 no se une**, y tiene casi todo ese trozo (del 28 al 104). Lo único que le falta respecto a M28-A112 son los **residuos 105–112** → **esos residuos son imprescindibles**.
+- Por tanto, **el trozo 28–112 basta para unirse a GID1 con giberelina**. Por eso los autores lo eligen para el experimento siguiente.
+
+**Por qué H327 sale tan pronto.** Tiene 327 residuos (unos 36 kDa) más la Trx, unos 50 kDa en total, pero sale junto al patrón de 134 kDa. Es la trampa de la SEC del apartado 2.1: la SEC **mide el tamaño, no la masa**. Una cadena **alargada o poco compacta** ocupa más y sale antes de lo que le tocaría por su masa. Por eso aquí la SEC sirve para ver **si** hay complejo comparando dónde salen los picos, pero no para calcular su masa con los patrones.
+
+> **Respuesta de 10 (i):** La SEC separa las moléculas **nativas** por su **tamaño (radio hidrodinámico)**: las grandes no entran en los poros de la resina y salen a **menor volumen**. Si dos proteínas forman un complejo estable, este sale **antes** que cada una por separado y los picos de las proteínas libres bajan o desaparecen. Con **M1-H327** y **M1-A172**, el pico de SLR1 se adelanta ligeramente y el de GID1 libre casi desaparece (queda un resto pequeño, que puede ser GID1 en exceso): **se forma el complejo GID1/GA/SLR1**. Con **M28-A112**, el pico del trozo libre desaparece y sale un único pico: **todo el trozo forma complejo**. Con **M1-E104** no aparece ningún pico antes que el de GID1, solo los de las dos proteínas libres solapados: **no hay unión**. Por tanto, los residuos 1–27 son prescindibles y los **105–112 son necesarios**: la región **28–112** del extremo N-terminal de SLR1 basta para unirse a GID1:GA. Como la SEC depende de la forma (la SLR1 de 50 kDa sale como una de más de 134 kDa), aquí se usa de forma **cualitativa**: se une o no se une, sin calcular masas ni afinidades.
+
+> **Respuesta de 10 (ii):** Controles necesarios:
+>
+> - Pasar **Trx sola** mezclada con GID1/GA, para descartar que el desplazamiento se deba a la **etiqueta** y no a SLR1. Todas las proteínas llevan Trx, así que es el control clave.
+> - Repetir las mezclas **sin GA**: si la unión depende de la giberelina, no debe formarse el complejo.
+> - Analizar las **fracciones** de cada pico por **SDS-PAGE**, para comprobar que el pico del complejo contiene **las dos proteínas** (Trx-GID1 y Trx-SLR1 dan bandas de masas distintas).
+
