@@ -96,6 +96,19 @@ Es exactamente el razonamiento del ejercicio de la **PFTMK** (la pregunta va en 
 **Cómo redactarlo:** «La SEC es una técnica **nativa** que separa por **radio hidrodinámico** y, tras calibrar con patrones, da una masa aparente de 24,7 kDa para la proteína **plegada**. La SDS-PAGE es **desnaturalizante**: separa las subunidades y da la masa de **cada cadena** (12,4 kDa). Como 24,7/12,4 ≈ 2 y aparece una sola banda, la enzima es un **homodímero** en disolución. Sería conveniente confirmarlo con **SEC-MALS** o **AUC**, porque la SEC supone que la proteína es globular.»
 </div>
 
+### Cómo interpretar una SEC en el examen
+
+Siempre los mismos cinco pasos. Las soluciones de los ejercicios van con estos mismos números.
+
+1. **Di qué es:** cromatografía **nativa** que separa por **radio hidrodinámico**: lo grande sale **antes** (menos volumen), lo pequeño **después**.
+2. **Mira la gráfica y la referencia:** en el eje X, el **volumen de elución**; en el Y, cuánta proteína sale (absorbancia). ¿Hay **patrones** de masa conocida (arriba o en otra curva)? ¿Hay una muestra de **referencia** (la proteína sola, el silvestre, a 0 °C…)?
+3. **Compara cada pico con los patrones y con la referencia:** si sale **antes**, es más grande (un oligómero, un complejo); si sale **después**, más pequeño. Un pico en **V₀** es agregado.
+4. **Cuenta los picos:**
+   - **Un pico**: una especie.
+   - **Dos picos separados**: dos especies que **no** se interconvierten durante la carrera (si lo hicieran deprisa, saldría un solo pico en medio).
+   - **Si se mezclan dos proteínas** y sale un pico **antes** que las dos por separado, forman un **complejo**. Si salen sus dos picos como cuando van solas, **no** se unen.
+5. **Recuerda que la masa es aparente:** la SEC mide tamaño, no masa. Una proteína **alargada o desordenada** sale antes de lo que le toca y parece más pesada. Para el número de subunidades, se combina con la **SDS-PAGE** (masa de una cadena).
+
 # 3.Masa a alta resolución: espectrometría de masas <span class="ex">· ha caído en examen</span>
 
 ## 3.1 ¿Para qué hace falta tanta precisión?
@@ -464,13 +477,26 @@ Cada problema de la muestra deja una huella reconocible en la curva de autocorre
 
 ### Cómo interpretar un DLS en el examen
 
+Siempre los mismos cinco pasos. Las soluciones de los ejercicios van con estos mismos números.
+
 1. **Di qué es:** el DLS mide las fluctuaciones de la luz dispersada por partículas que se mueven por movimiento browniano; con la función de autocorrelación saca el coeficiente de difusión D y, con la ecuación de Stokes-Einstein, el **radio hidrodinámico**.
-2. **Mira qué gráfica te dan:**
+2. **Mira qué gráfica te dan y cuál es la referencia:**
    - **Curva de autocorrelación**: ¿cae pronto (pequeñas) o tarde (grandes)? ¿Una sola caída limpia o un hombro a τ largos (agregados)? ¿Línea base en 0?
    - **Distribución de tamaños**: ¿un pico o varios? ¿En intensidad, volumen o número?
-3. **Compara el tamaño con lo esperado.** Una proteína globular de 10–100 kDa mide **pocos nm** (r<sub>h</sub> de 2–5 nm). Si sale de **cientos de nm o µm**, son **agregados** (es la clave de EX-1). Si sale algo mayor de lo esperado, puede ser un **oligómero** o una proteína **alargada o desordenada**.
-4. **Comenta la homogeneidad con el PDI**: < 0,3 homogénea; alto → agregados, varias especies o despliegue.
-5. **Si hay un pico de agregados en intensidad**, aclara que en intensidad pesan muchísimo (∝ d⁶) y que en volumen probablemente son muy pocos.
+   - **¿Con qué comparo?** Si hay una muestra de referencia (la proteína sin tratar, el silvestre…), cada muestra se compara con ella.
+3. **Compara el tamaño con lo esperado:**
+   - Una proteína globular de 10–100 kDa mide **pocos nm** (r<sub>h</sub> de 2–5 nm, d de 4–10 nm).
+   - Si sale de **cientos de nm o µm**, son **agregados**.
+   - Si sale algo mayor de lo esperado, puede ser un **oligómero** o una proteína **alargada o desordenada**. Un dímero **compacto** mide solo un poco más que el monómero; si mide **casi el doble**, es **alargado**.
+   - Un pico **por debajo de 1 nm** es demasiado pequeño para una proteína: es ruido del ajuste o algo del tampón.
+4. **Comenta la homogeneidad con el PDI** (no tiene unidades):
+   - **< 0,1**: monodispersa, todas iguales.
+   - **0,1–0,3**: una sola población, algo ancha; aceptable.
+   - **> 0,3**: polidispersa: agregados, varias especies o despliegue.
+   - Mírelo **siempre junto al tamaño**: un PDI bajo con un tamaño enorme sigue siendo un agregado.
+5. **Fíjate en cómo está ponderada la distribución:**
+   - **En intensidad**, las partículas grandes pesan muchísimo (∝ d⁶): un pico de agregados puede dominar la gráfica aunque sean muy pocos.
+   - **En número**, pasa lo contrario: pesan más las pequeñas, y los picos salen a tamaños algo menores.
 
 ## 4.4 SEC-MALS: la masa absoluta <span class="nx">· no ha caído</span>
 
@@ -525,7 +551,7 @@ Su ventaja es que trabaja en disolución, sin columna, así que ve los equilibri
 | ¿El ligando se une covalentemente? | **MS** | aducto: M + M<sub>ligando</sub> | |
 | ¿Qué proteína es esta banda? | **huella peptídica** (digestión + MS) | identidad | |
 | ¿Hay agregados? | **UV-Vis** (A₃₂₀–₄₀₀ ≠ 0), **DLS**, pico en V₀ de la SEC | presencia de partículas grandes | en DLS-intensidad dominan las grandes |
-| ¿Es homogénea? | **DLS** (PDI) | PDI < 0,1 mono; > 0,3 poli | |
+| ¿Es homogénea? | **DLS** (PDI) | PDI < 0,1 mono; 0,1–0,3 aceptable; > 0,3 poli | |
 | ¿Masa absoluta de cada especie? | **SEC-MALS**, **AUC** (equilibrio) | M sin suponer forma | |
 
 # 6.Ejercicios propuestos: papers reales, formato de examen
@@ -608,9 +634,9 @@ Las **cistatinas** son inhibidores de proteasas de cisteína. Un grupo de invest
 <p class="cap src">Figura original: Fessel <i>et al.</i> (2026) <i>Toxins</i> 18, 300, Fig. 2A–D (CC BY; recortados los paneles E y F, de actividad).</p>
 
 <div class="enun" markdown="1">
-**a)** Interprete los paneles A y B. ¿Qué factores favorecen la dimerización? ¿Es un equilibrio rápido? **(1 punto)**
+**a)** Explique el fundamento de la SEC e interprete los paneles A y B. ¿Qué especies hay en cada muestra? ¿Qué factores favorecen la dimerización? **(1 punto)**
 
-**b)** ¿Está el dímero unido por puentes disulfuro entre las dos cadenas? Razónelo con el panel C. ¿Por qué la proteína migra a distinta altura en condiciones reductoras y no reductoras? **(1 punto)**
+**b)** ¿Está el dímero unido por puentes disulfuro entre las dos cadenas? Razónelo con el panel C. **(1 punto)**
 
 **c)** Describa brevemente el fundamento del DLS e interprete el panel D. Los autores proponen que el dímero se forma por **intercambio de dominios** (*domain swapping*: cada subunidad cede un trozo de su cadena a la otra, así que las dos quedan entrelazadas y forman un dímero **alargado**). ¿Es coherente con el panel D? **(1 punto)**
 </div>
@@ -664,12 +690,26 @@ Ojo: en el panel C pone «hPGBD» en lugar de «hPBGD»: es una errata.
 
 ### P3 · CD2AP
 
-> **a) Respuesta de 10.** En la **SEC**, la columna está rellena de bolitas porosas: las moléculas grandes no entran en los poros y salen **antes**, y las pequeñas recorren los poros y salen **después**. Se separa por **radio hidrodinámico**. La proteína silvestre eluye a **≈ 13 mL**, con un hombro hacia 12 mL, y K301M a **≈ 16 mL**: el mutante es **mucho más pequeño**. Comparado con los patrones (1B), el silvestre sale entre los más grandes. Pero CD2AP es en buena parte **desordenada**, y una proteína desordenada ocupa mucho más volumen que una globular de la misma masa: **la SEC sobreestima su masa**, así que no se puede convertir el volumen de elución en un número de subunidades. El **gel nativo** (sin SDS, las proteínas conservan su estado de oligomerización) lo confirma: el silvestre forma sobre todo especies muy grandes (> 669 kDa, que apenas entran en el gel, más a 12 µM), y K301M da bandas más pequeñas (≈ 440 y ≈ 150 kDa).
+> **a) Respuesta de 10.** Con los pasos de la SEC:
+> 1. **Qué es:** la SEC separa por **radio hidrodinámico**: lo grande sale antes y lo pequeño después.
+> 2. **Gráfica y referencia:** absorbancia frente a volumen de elución; en 1B, los patrones de masa conocida, y la referencia es la proteína silvestre.
+> 3. **Comparación:** el silvestre sale a **≈ 13 mL**, con un hombro hacia 12 mL, entre los patrones más grandes; K301M sale mucho después, a **≈ 16 mL**: el mutante es **mucho más pequeño**.
+> 4. **Picos:** cada proteína da un pico principal; el hombro del silvestre indica especies aún más grandes.
+> 5. **Masa aparente:** CD2AP es en buena parte **desordenada**, así que sale antes de lo que le tocaría por su masa: no se puede pasar el volumen de elución a número de subunidades.
+>
+> El **gel nativo** (sin SDS, las subunidades siguen juntas) lo confirma: el silvestre forma especies muy grandes, que apenas entran en el gel (más a 12 µM), y K301M da bandas más pequeñas. **Conclusión:** la mutación K301M **rompe los oligómeros grandes** de CD2AP.
 
 [[IMG img/emm02/c2_p4_sec.jpg 88%]]
 <p class="cap">Lo que eluye en cada pico (CD2AP dibujada con sus tres dominios SH3 reales, PDB 3U23, unidos por tramos desordenados): el silvestre sale antes porque forma oligómeros grandes; K301M forma oligómeros más pequeños.</p>
 
-> **b) Respuesta de 10.** El **DLS** ilumina la muestra con un láser y mide cómo **fluctúa** la intensidad dispersada por el movimiento browniano de las partículas. La **función de autocorrelación** decae más deprisa cuanto más rápido se mueven, lo que da el **coeficiente de difusión**, y con **Stokes-Einstein**, el **radio hidrodinámico**. Las dos proteínas tienen **dos poblaciones**, de **≈ 8–10 nm** y de **≈ 60–80 nm**. La distribución está **ponderada por intensidad**, y la intensidad crece con **r⁶**: una partícula de 70 nm dispersa millones de veces más que una de 8 nm. La población grande **domina la señal pero es minoritaria en número y en masa**. Los oligómeros que se veían en la SEC y en el gel se corresponden con el pico **pequeño**, que es el que tiene casi toda la proteína. Los radios de **54 y 37 nm** que dan los autores no describen la especie mayoritaria: son los **agregados**, que se llevan casi toda la luz. Lo que sí es coherente con la figura 1 es que K301M es **más pequeña** que la silvestre. **Errores:** (1) el **PDI no tiene unidades**: es 0,285, no «0,285 %», y un PDI > 0,2 indica una muestra polidispersa; (2) en **urea 8 M**, un pico único a 100–120 nm es **diez veces mayor** que los oligómeros nativos (≈ 8–10 nm). Desplegar una cadena la hace más grande, pero no tanto: lo que indica es que en urea **la proteína agrega**, no que esté «expandida».
+> **b) Respuesta de 10.** Con los pasos del DLS:
+> 1. **Qué es:** mide las fluctuaciones de la luz dispersada por el movimiento browniano; de la autocorrelación sale D y, con Stokes-Einstein, el radio hidrodinámico.
+> 2. **Gráfica y referencia:** distribuciones **en intensidad**; A–C en condiciones nativas (silvestre como referencia) y D en urea 8 M.
+> 3. **Tamaños:** las dos proteínas tienen **dos picos**, uno de **≈ 8–10 nm** y otro de **≈ 60–80 nm**. El pequeño son los **oligómeros** que se veían en la SEC; el grande, de muchas decenas de nm, son **agregados**. En **urea**, un pico único a **100–120 nm**, del orden de cientos de nm, son también **agregados**: una cadena desplegada es más grande que plegada, pero no tanto. Los autores dicen que está «expandida», y eso no cuadra.
+> 4. **PDI:** 0,285, sin unidades (no «%»), cerca de 0,3: muestra poco homogénea, como cuadra con los dos picos.
+> 5. **Ponderación:** está **en intensidad**, así que el pico de agregados domina la gráfica aunque sean muy pocos. Los radios de **54 y 37 nm** que dan los autores son los de esos agregados, no los de la proteína mayoritaria.
+>
+> **Conclusión:** la mayor parte de la proteína son oligómeros de unos 8–10 nm, con unos pocos agregados; K301M es más pequeña, coherente con la figura 1. Errores de los autores: el «%» del PDI, dar como tamaño de la proteína el de los agregados y llamar «expandida» a una proteína agregada en urea.
 
 [[IMG img/emm02/c2_p4_dls.jpg 88%]]
 <p class="cap">Qué da cada pico del DLS: el pequeño, los oligómeros (la mayoría de la proteína); el grande, unos pocos agregados que, por ser grandes, dispersan casi toda la luz.</p>
@@ -680,24 +720,44 @@ Ojo: en el panel C pone «hPGBD» en lugar de «hPBGD»: es una errata.
 [[IMG img/emm02/c2_p5.jpg 80%]]
 <p class="cap">Las dos especies de los paneles A y D (cistatina C humana: monómero, PDB 3GAX; dímero por intercambio de dominios, PDB 1G96). El dímero es alargado, por eso sale algo antes de lo que le tocaría en la SEC y su diámetro en el DLS casi duplica el del monómero.</p>
 
-> **a) Respuesta de 10.** A 0 °C hay **un solo pico** a ≈ 14,4 mL, junto al patrón de 13,7 kDa: es el **monómero** (12,3 kDa). A 37 °C, el pico del monómero baja y aparece otro a **≈ 11,7 mL**, entre los patrones de 44 y 29 kDa: es el **dímero** (24,6 kDa). Sale algo más grande de lo esperado porque la SEC da masas **aparentes**, y un dímero alargado (por intercambio de dominios) tiene un radio hidrodinámico mayor que uno globular. En el panel B, el dímero **aumenta con el tiempo**, con la **temperatura** (A) y con la **concentración** (≈ 28 % a 0,4 g/L y ≈ 48 % a 1,2 g/L tras 72 h): es una asociación entre dos moléculas, que se favorece al concentrar. **No es un equilibrio rápido**: tarda **días**, y en la SEC salen **dos picos separados** (si se interconvirtieran durante la carrera, saldría un pico intermedio).
+> **a) Respuesta de 10.** Con los pasos de la SEC:
+> 1. **Qué es:** separa por radio hidrodinámico; lo grande sale antes.
+> 2. **Gráfica y referencia:** absorbancia frente a volumen, con los patrones arriba (en kDa); la referencia es la muestra a 0 °C.
+> 3. **Comparación:** a 0 °C sale un pico a **≈ 14,4 mL**, junto al patrón de 13,7 kDa: es el **monómero**. A 37 °C aparece otro **antes**, a **≈ 11,7 mL**, entre los patrones de 29 y 44 kDa: algo del doble de tamaño, el **dímero**.
+> 4. **Picos:** salen **dos picos separados**: hay **dos especies**, monómero y dímero.
+> 5. **Masa aparente:** el dímero sale algo más grande de lo que le tocaría: puede ser alargado.
+>
+> En el panel B, el porcentaje de dímero sube con el **tiempo** y con la **concentración** (más a 1,2 que a 0,4 g/L), y en A, con la **temperatura**. **Conclusión:** la dimerización la favorecen la temperatura, la concentración y el tiempo.
 
-> **b) Respuesta de 10.** En condiciones **reductoras** (que rompen los puentes disulfuro) sale **una sola banda** de ≈ 14 kDa en todas las muestras. En condiciones **no reductoras**, casi todo sigue siendo monómero, y solo a 1,2 g/L aparece una banda **muy débil** a ≈ 27–30 kDa. Como la SEC ve hasta un **≈ 48 % de dímero**, la mayor parte del dímero **no está unida por puentes disulfuro**: se separa con el SDS, así que es **no covalente** (encaja con un intercambio de dominios). La proteína migra **más abajo** (≈ 11 kDa) en condiciones no reductoras porque los **puentes disulfuro internos** la mantienen **compacta** incluso en SDS, y una proteína compacta corre más que una cadena estirada.
+> **b) Respuesta de 10.** En condiciones **reductoras** (que rompen los puentes disulfuro) sale **una sola banda** de ≈ 14 kDa en todas las muestras. En condiciones **no reductoras**, casi todo sigue siendo monómero, y solo a 1,2 g/L aparece una banda **muy débil** a ≈ 27–30 kDa. Como la SEC ve hasta un **≈ 48 % de dímero**, la mayor parte del dímero **no está unida por puentes disulfuro**: se separa con el SDS, así que es **no covalente** (encaja con un intercambio de dominios).
 
-> **c) Respuesta de 10.** El **DLS** mide las **fluctuaciones** de la luz dispersada por el movimiento browniano: de su autocorrelación sale el **coeficiente de difusión** y, con Stokes-Einstein, el **diámetro hidrodinámico**. En el panel D, el monómero tiene un máximo en **≈ 2,1 nm** y el dímero, en **≈ 3,9 nm**: el dímero es claramente mayor, lo que confirma que son dos especies distintas. El dímero mide casi el **doble** que el monómero. Si las dos subunidades se juntaran en una bola compacta, el tamaño crecería mucho menos; casi el doble apunta a un dímero **alargado**, como uno por intercambio de dominios. Hay que tener en cuenta que es una distribución **en número**, que desplaza los picos hacia los tamaños pequeños (apartado 4.3, paso 5): los valores absolutos salen algo bajos, pero la comparación entre las dos especies, medidas igual, sí vale.
-
+> **c) Respuesta de 10.** Con los pasos del DLS:
+> 1. **Qué es:** fluctuaciones de la luz dispersada → autocorrelación → D → con Stokes-Einstein, el tamaño hidrodinámico.
+> 2. **Gráfica y referencia:** distribución **en número** del monómero y del dímero, aislados por SEC; la referencia es el monómero.
+> 3. **Tamaños:** el monómero, **≈ 2,1 nm**; el dímero, **≈ 3,9 nm**. Los dos son de pocos nm, sin agregados. El dímero mide **casi el doble**: un dímero compacto mediría solo un poco más, así que este es **alargado**, como el que forma el intercambio de dominios. **Sí es coherente.**
+> 4. **PDI:** no lo dan.
+> 5. **Ponderación:** está **en número**, que da tamaños algo menores; por eso los valores salen pequeños. La comparación entre las dos muestras, medidas igual, sí vale.
 
 ### P5 · IgE por DLS
 
 [[IMG img/emm02/c2_p6.jpg 80%]]
 <p class="cap">Lo que hay en cada muestra, con el número de su pico (el anticuerpo se dibuja con la estructura de una IgG, PDB 1IGT, que tiene la misma forma en Y).</p>
 
-> **a) Respuesta de 10.** El **DLS** mide las fluctuaciones de la luz dispersada por las partículas que se mueven por **movimiento browniano**. De la **función de autocorrelación** sale el coeficiente de difusión y, con **Stokes-Einstein**, el **diámetro hidrodinámico**. El **Z-average** es el diámetro medio que da el ajuste por **cumulantes**, ponderado por **intensidad**. El **PDI** (índice de polidispersión, sin unidades, de 0 a 1) mide **lo ancha que es la distribución**: < 0,1, una muestra monodispersa; > 0,2–0,3, una mezcla de tamaños.
+> **a) Respuesta de 10.** (Paso 1.) El **DLS** mide las fluctuaciones de la luz dispersada por las partículas que se mueven por **movimiento browniano**. De la **función de autocorrelación** sale el coeficiente de difusión y, con **Stokes-Einstein**, el **diámetro hidrodinámico**. El **Z-average** es el diámetro medio que da el ajuste por cumulantes, ponderado por intensidad. El **PDI** (sin unidades) mide lo ancha que es la distribución: < 0,1 monodispersa; 0,1–0,3, una población algo ancha; > 0,3, polidispersa.
 
-> **b) Respuesta de 10.** **Sin tratar:** pico principal a **16,5 nm** y Z-average de ≈ **14 nm**, es la **referencia**: el anticuerpo sin agregar. **56 °C:** todo el pico se desplaza a **34,5 nm** (Z ≈ 29 nm): el anticuerpo forma **oligómeros o agregados solubles** pequeños. **80 °C:** pico a **29 nm** (Z ≈ 24 nm), y además el **NTA** cuenta muchas partículas de **50–250 nm**: **agregados grandes**. **Congelación-descongelación:** pico a **17,5 nm** y Z ≈ 15 nm, sin diferencias significativas con la muestra sin tratar: el anticuerpo **resiste** este tratamiento.
+> **b) Respuesta de 10.**
+> 2. **Gráfica y referencia:** distribución en intensidad, con el valor de cada pico, y Z-average y PDI; la referencia es el anticuerpo **sin tratar**.
+> 3. **Tamaños**, comparados con la referencia (pico a **16,5 nm**, Z ≈ 14 nm):
+>    - **56 °C:** el pico pasa a **34,5 nm** (Z ≈ 29 nm), el **doble**: oligómeros o agregados solubles pequeños.
+>    - **80 °C:** pico a **29 nm** (Z ≈ 24 nm), y el NTA ve muchas partículas de **50–250 nm**: agregados grandes.
+>    - **Congelación-descongelación:** pico a **17,5 nm** (Z ≈ 15 nm), igual que la referencia: el anticuerpo lo aguanta.
+>
+> **Conclusión:** el calor agrega el anticuerpo; la congelación, no.
 
-> **c) Respuesta de 10.** **No.** El PDI mide la **anchura relativa** de la distribución, no si la proteína está bien. Al calentar, **toda** la población se ha hecho más grande a la vez, y la distribución es más estrecha en proporción, pero la proteína está **agregada** (el Z-average se ha duplicado). Hay que mirar **siempre el tamaño y el PDI juntos**. Los picos de **≈ 1 nm** son demasiado pequeños para un anticuerpo, que en la muestra sin tratar mide ≈ 16 nm: son componentes del **tampón** o ruido del ajuste. Los de **> 1000 nm** son **polvo o agregados muy grandes**, en el límite de lo que el DLS puede medir. En intensidad parecen pequeños, pero no se deben interpretar como especies de la muestra.
-
+> **c) Respuesta de 10.**
+> 4. **PDI:** **no**, un PDI más bajo no quiere decir que estén mejor. El PDI se mira **junto al tamaño**: las muestras calentadas tienen el doble de tamaño, así que están **agregadas**; solo pasa que **todas** han crecido a la vez y la distribución es más estrecha.
+> 3. **Picos raros:** el de **≈ 1 nm** es demasiado pequeño para una proteína, y más para un anticuerpo que mide ≈ 16 nm: es ruido o algo del tampón. Los de **> 1000 nm** son µm: polvo o agregados muy grandes.
+> 5. **Ponderación:** en intensidad, esos picos grandes parecen pequeños pero corresponden a muy pocas partículas.
 
 # 8.Ejercicios de examen
 
@@ -732,14 +792,16 @@ Los apartados **iii y iv** (otra técnica, la ITC) se hacen en el **Tema 10**, E
 
 «Truncadas» quiere decir eso: **cortadas**, trozos más cortos de la misma proteína.
 
-**Cómo leer la figura.** Cada fila es un cromatograma: cuánta proteína sale (absorbancia) frente al **volumen de elución**. Arriba están las flechas de los **patrones**: cuanto más a la izquierda sale algo, **más grande** es. La primera fila es **GID1 sola**. Después van **por parejas**: cada trozo de SLR1 **solo** y, debajo, **mezclado con GID1 y giberelina (GA<sub>3</sub>)**.
+Se resuelve con los pasos de la SEC (apartado 2.3).
 
-**Qué buscas.** Si las dos proteínas **se unen**, el complejo es **más grande** que cada una, así que sale **antes** (más a la izquierda), y los picos de las proteínas libres **bajan o desaparecen**. Si **no se unen**, la mezcla da los picos de las dos proteínas solas, **cada uno en su sitio**. Si esos dos picos salen muy cerca, se **solapan** y se ven como un solo pico más ancho.
+**Pasos 1 y 2 · Qué es y cómo leer la figura.** Cada fila es un cromatograma: cuánta proteína sale (absorbancia) frente al **volumen de elución**. Arriba están las flechas de los **patrones**: cuanto más a la izquierda sale algo, **más grande** es. La primera fila es **GID1 sola**. Después van **por parejas**: cada trozo de SLR1 **solo** y, debajo, **mezclado con GID1 y giberelina (GA<sub>3</sub>)**.
+
+**Paso 4 · Qué buscas al mezclar.** Si las dos proteínas **se unen**, el complejo es **más grande** que cada una, así que sale **antes** (más a la izquierda), y los picos de las proteínas libres **bajan o desaparecen**. Si **no se unen**, la mezcla da los picos de las dos proteínas solas, **cada uno en su sitio**. Si esos dos picos salen muy cerca, se **solapan** y se ven como un solo pico más ancho.
 
 [[IMG img/emm02/c2_ex2_sec.jpg 74%]]
 <p class="cap">La misma figura con lo que hay en cada pico (estructuras de GID1 con giberelina y de un trozo N-terminal de una DELLA unido, PDB 2ZSH; la Trx no se dibuja). La línea verde punteada marca dónde sale GID1 sola; la gris punteada es de la figura original. 1: GID1 sola, o la que sobra en una mezcla. 2: el trozo 28–112 solo. 3: el complejo, un solo pico. 4: SLR1 1–104 y GID1 sin unirse, con sus picos solapados.</p>
 
-**Fila a fila** (volúmenes leídos de la figura, aproximados):
+**Pasos 3 y 4 · Fila a fila**, comparando con la referencia, GID1 sola (volúmenes leídos de la figura, aproximados):
 
 1. **GID1 sola** sale a **≈ 13,2 mL** (1). Es la referencia: la línea verde.
 2. **M1-H327.** Sola sale a ≈ 11,7 mL. En la mezcla, el pico grande sale a ≈ 11,5 mL y en la línea verde queda **un bultito pequeño** (1): es el GID1 que ha sobrado. Casi todo el GID1 **ha salido de su sitio** y ha ido al pico grande → **se une**. El pico se mueve muy poco porque esta SLR1 ya sale muy pronto, junto al patrón de 134 kDa: ahí la columna separa mal y sumarle GID1 apenas cambia dónde sale.
@@ -755,7 +817,7 @@ Los apartados **iii y iv** (otra técnica, la ITC) se hacen en el **Tema 10**, E
 - **M1-E104 no se une**, y tiene casi todo ese trozo (del 28 al 104). Lo único que le falta respecto a M28-A112 son los **residuos 105–112** → **esos residuos son imprescindibles**.
 - Por tanto, **el trozo 28–112 basta para unirse a GID1 con giberelina**. Por eso los autores lo eligen para el experimento siguiente.
 
-**Por qué H327 sale tan pronto.** Tiene 327 residuos (unos 36 kDa) más la Trx, unos 50 kDa en total, pero sale junto al patrón de 134 kDa. Es la trampa de la SEC del apartado 2.1: la SEC **mide el tamaño, no la masa**. Una cadena **alargada o poco compacta** ocupa más y sale antes de lo que le tocaría por su masa. Por eso aquí la SEC sirve para ver **si** hay complejo comparando dónde salen los picos, pero no para calcular su masa con los patrones.
+**Paso 5 · Por qué H327 sale tan pronto.** Tiene 327 residuos (unos 36 kDa) más la Trx, unos 50 kDa en total, pero sale junto al patrón de 134 kDa. Es la trampa de la SEC del apartado 2.1: la SEC **mide el tamaño, no la masa**. Una cadena **alargada o poco compacta** ocupa más y sale antes de lo que le tocaría por su masa. Por eso aquí la SEC sirve para ver **si** hay complejo comparando dónde salen los picos, pero no para calcular su masa con los patrones.
 
 > **Respuesta de 10 (i):** La SEC separa las moléculas **nativas** por su **tamaño (radio hidrodinámico)**: las grandes no entran en los poros de la resina y salen a **menor volumen**. Si dos proteínas forman un complejo estable, este sale **antes** que cada una por separado y los picos de las proteínas libres bajan o desaparecen. Con **M1-H327** y **M1-A172**, el pico de SLR1 se adelanta ligeramente y el de GID1 libre casi desaparece (queda un resto pequeño, que puede ser GID1 en exceso): **se forma el complejo GID1/GA/SLR1**. Con **M28-A112**, el pico del trozo libre desaparece y sale un único pico: **todo el trozo forma complejo**. Con **M1-E104** no aparece ningún pico antes que el de GID1, solo los de las dos proteínas libres solapados: **no hay unión**. Por tanto, los residuos 1–27 son prescindibles y los **105–112 son necesarios**: la región **28–112** del extremo N-terminal de SLR1 basta para unirse a GID1:GA. Como la SEC depende de la forma (la SLR1 de 50 kDa sale como una de más de 134 kDa), aquí se usa de forma **cualitativa**: se une o no se une, sin calcular masas ni afinidades.
 
