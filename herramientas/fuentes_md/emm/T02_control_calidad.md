@@ -480,6 +480,8 @@ El **MALS** (*Multi-Angle Light Scattering*, dispersión de luz **estática** mu
 
 Si se pone el MALS **a la salida de una SEC (SEC-MALS)**: la SEC **separa** las especies y el MALS **da la masa de cada pico**. Se representa la masa molar calculada en cada punto del pico:
 
+**Ojo, la gráfica tiene dos ejes Y y cada cosa se lee en el suyo.** La **curva gris** es la señal de concentración (índice de refracción o UV) y se lee en el eje **izquierdo**: dice **cuánta proteína** sale en cada momento. Los **puntos de color** son la masa que calcula el MALS y se leen en el eje **derecho**, en kDa: dicen **cuánto pesa** lo que sale en ese momento. Por eso los puntos del dímero quedan **por encima** de su pico: su pico es más bajo porque hay **menos** dímero, pero cada dímero **pesa más** (93 kDa) que un monómero (47 kDa). La altura del pico y la altura de los puntos no tienen nada que ver entre sí. Los puntos solo se dibujan donde hay pico, porque sin proteína no hay masa que calcular.
+
 [[IMG img/emm02/c2_secmals.jpg 90%]]
 
 <p class="cap">SEC-MALS de la enolasa. Debajo de cada pico, la especie que sale: primero el dímero (93 kDa, dos cadenas en rojo y rosa), por ser más grande; después el monómero (47 kDa, azul). La línea de puntos de cada pico es la masa que calcula el MALS: plana, porque cada pico tiene una sola especie.</p>
@@ -567,6 +569,9 @@ El enunciado dice que el segmento C-terminal «interacciona con el dominio C-ter
 1. **Empieza por el dato más fuerte, el DLS.** Una proteína de 40 kDa (y aquí solo su dominio N-terminal, más pequeño todavía) tiene un diámetro de **unos pocos nm**. Partículas de **más de 1 µm** son **cientos de veces** más grandes: son **agregados**. Y como el DLS se midió **después** de calentar, la proteína **ha agregado durante los experimentos**.
 2. **¿Por qué agrega?** La construcción es un dominio **aislado** de una proteína de membrana: le han quitado las hélices transmembrana y el segmento C-terminal que interacciona con él. Es probable que deje **zonas hidrofóbicas expuestas** que en la proteína completa estaban tapadas. Al calentar, se despliega, expone más zonas hidrofóbicas y **se pega con otras cadenas** (efecto hidrofóbico).
 3. **Mira la fluorescencia (figura A).** No hay una **sigmoide** (dos mesetas unidas por una transición), que es lo que da un despliegue cooperativo de dos estados. La intensidad **baja de forma casi lineal** con ondulaciones. Una bajada así se explica por el **apagamiento térmico** normal de la fluorescencia y por la **pérdida de proteína** de la disolución al agregar y precipitar (menos moléculas en el haz).
+[[IMG img/emm02/c2_ex1_fluo.jpg 70%]]
+<p class="cap">Lo que va pasando en la cubeta al calentar (el dominio N-terminal representado con una proteína α/β pequeña): a baja temperatura, dominios plegados y sueltos; hacia 330 K, algunos se despliegan y se pegan; a alta temperatura, agregados enormes, que son los que ve el DLS al final.</p>
+
 4. **¿De dónde sale entonces la Tm = 347,1 K?** De la fórmula de **dos estados**, con unas Y<sub>F</sub> e Y<sub>UF</sub> **extrapoladas** de una recta (194,91 a 280 K y 43,84 a 380 K). Con esa fórmula, la «Tm» es simplemente el punto donde la curva pasa por la mitad, **(194,91 + 43,84)/2 ≈ 119**, y en la gráfica eso ocurre hacia **320 K** (donde apunta la flecha). Es un número **sin significado físico**: sale de dividir una recta por la mitad. **Posible error en el enunciado:** la flecha marca unos **320 K**, pero la etiqueta dice **347,1 K**. Puede que sea a propósito, para ver si lo detectas. En cualquier caso, ese valor no vale.
 5. **Mira la DSC.** Salen **varias** «transiciones» (Tm1 ≈ 282 K, Tm2 ≈ 323 K, Tm3 ≈ 338 K), pequeñas, una de ellas **hacia abajo** (un proceso que **desprende calor**, que es típico de la agregación y no del despliegue, que absorbe calor), y una capacidad calorífica que **cae** sin parar a alta temperatura. Una proteína que se despliega en dos estados daría **un solo pico endotérmico** con líneas base razonables antes y después.
 6. **Conclusión sobre la Tm.** La Tm de equilibrio solo tiene sentido si el despliegue es **reversible** (plegada ⇌ desplegada). La agregación lo hace **irreversible**: hay una tercera especie (el agregado) que va «robando» proteína del equilibrio. Por eso las Tm de las dos técnicas **no coinciden** y **ninguna** es una Tm termodinámica válida; como mucho son **temperaturas aparentes** a las que pasa algo (como el inicio de la agregación).
@@ -592,6 +597,9 @@ Los apartados **iii y iv** son de **ITC** y no se pueden hacer con este tema: va
 ###### Apartados i y ii: la SEC
 
 **Cómo leer la figura:** cada fila es un cromatograma (absorbancia frente al **volumen de elución**, de 10 a 20 mL). Arriba están las flechas de los **patrones** (134, 67, 43 y 25 kDa): cuanto más a la izquierda, más grande. Las filas van por parejas: cada construcción de SLR1 **sola** y, debajo, **mezclada con Trx-GID1 y GA**. La primera fila es **Trx-GID1 sola**.
+
+[[IMG img/emm02/c2_ex2_sec.jpg 70%]]
+<p class="cap">Lo que eluye en cada pico marcado (estructuras de GID1 con giberelina y del dominio DELLA unido, PDB 2ZSH; la etiqueta Trx no se dibuja). 1: GID1 con su GA. 2: el N-terminal de SLR1 solo, desordenado. 3: los dos juntos, más grande, sale antes. 4: sin los residuos 105–112, SLR1 no se une y cada una sale en su sitio.</p>
 
 **Cómo se razona:**
 
@@ -812,6 +820,9 @@ Un grupo de investigadores quiere identificar el mayor número posible de prote�
 
 ### P1 · Citocromo c acetil-mimético
 
+[[IMG img/emm02/c2_p1.jpg 80%]]
+<p class="cap">Debajo, cada proteína del panel A, con el número de su pico (citocromo c humano, PDB 3ZCF, con su hemo y, en amarillo, el residuo 8 o 53). Cambiar Lys por Ala quita 57 Da; cambiarla por Gln no cambia la masa, y por eso el WT, K8Q y K53Q salen en el mismo sitio.</p>
+
 > **a) Respuesta de 10.** Es **MALDI-TOF**. La proteína se cocristaliza con una **matriz** que absorbe el láser. Al disparar, la matriz se vaporiza, arrastra a la proteína a fase gas y le cede un protón: sale casi siempre como **[M+H]⁺**, con **una sola carga**. El **TOF** separa los iones por su tiempo de vuelo (los más pesados tardan más), así que cada proteína da **un pico principal a m/z ≈ M**. La masa incluye el **hemo**, que en los citocromos c va unido **covalentemente** a dos Cys. El WT, K8Q y K53Q dan **≈ 12 237 Da**, y K8A y K53A, **≈ 12 177–12 180 Da**. El cambio **K→A** debería restar 128,17 − 71,08 = **57,09 Da**, y se miden ≈ 57–60 Da: cuadra con la precisión del MALDI a 12 kDa (± 2–3 Da). En cambio, **K→Q** solo cambia la masa en 128,13 − 128,17 = **−0,04 Da**, que es indetectable. Por tanto, el MALDI confirma los mutantes K→A (pero no distingue K8A de K53A, que pierden lo mismo) y **no sirve** para los K→Q.
 
 El pie de figura dice 12 235 y 12 179 Da, y los rótulos del panel, 12 237 y 12 177–12 180 Da: es la misma medida con ± 2 Da.
@@ -824,15 +835,23 @@ El pie de figura dice 12 235 y 12 179 Da, y los rótulos del panel, 12 237 y 12 
 
 ### P2 · BPTI y sus disulfuros
 
+[[IMG img/emm02/c2_p2.jpg 80%]]
+<p class="cap">BPTI (PDB 5PTI) en tres de los estados de la tabla: cada puente S–S quita 2 H, y cada –SH libre que reacciona con la IAM suma 57 Da (bolitas verdes).</p>
+
 > **a) Respuesta de 10.** Es **ESI-MS**. La muestra en disolución sale por un capilar a varios kV y forma **gotas cargadas**. Al evaporarse el disolvente, las gotas encogen hasta que la repulsión entre cargas las rompe, y al final quedan iones con **muchas cargas**, [M+zH]^z+. Cada molécula da una **envolvente** de picos a distintos m/z (uno por cada valor de z). La **deconvolución** usa dos picos vecinos para calcular z y convierte toda la envolvente en **un solo pico de masa M**.
 
 > **b) Respuesta de 10.** Cada puente disulfuro **resta 2 H** (2,016 Da). **Silvestre:** 6649,3 − 6643,0 = 6,3 ≈ 3 × 2,016 → **3 puentes**. **Mutante:** 6616,4 − 6613,1 = 3,3 ≈ 2 × 2,016 = 4,0 → **2 puentes**, dentro de la precisión (± 1 Da). Cada –SH libre que reacciona con la IAM suma un carboxamidometilo: **+57,02 Da**. **Silvestre:** 6991,5 − 6649,3 = 342,2 = 6 × 57,03 → **6 Cys libres**. **Mutante:** 6844,9 − 6616,4 = 228,5 ≈ 4 × 57,02 → **4 Cys libres**. **Cys→Ser** cambia un S (32,07) por un O (16,00): −16,06 Da por mutación, **−32,1 Da** las dos. 6649,3 − 32,1 = 6617,2, y se miden 6616,4 ✓.
 
 El paper dice que el carboxamidometilo pesa **58 Da**. Eso es lo que pesa el grupo, pero lo que **se suma** es 57, porque sustituye a un H. Con 58 no cuadraría (6 × 58 = 348).
 
+Ojo: en el mutante C38S/C55S quedan las Cys 5, 14, 30 y 51. En la estructura nativa solo la 30 y la 51 están juntas (la 5 y la 14 están a unos 24 Å), así que el segundo puente que indica la masa tiene que ser un puente **no nativo**.
+
 > **c) Respuesta de 10.** Si la forma replegada **no gana masa** con IAM, es que **no le queda ningún –SH libre**: todas las Cys están formando puentes. La **urea 8 M desnaturaliza** la proteína para que la IAM llegue también a las Cys **enterradas**. Sin urea, una Cys libre escondida en el interior no reaccionaría y daría un falso «no hay –SH libres».
 
 ### P3 · CNNM4 por SEC-MALS
+
+[[IMG img/emm02/c2_p3.jpg 80%]]
+<p class="cap">Lo que hay en cada pico marcado (dominio cNMP de CNNM4, PDB 6G52; la Phe631 de cada cadena, en rojo). La masa medida es intermedia entre monómero y dímero porque los dos se interconvierten deprisa; con F631A el equilibrio se desplaza hacia el monómero.</p>
 
 > **a) Respuesta de 10.** La **SEC** separa por **tamaño (radio hidrodinámico)**, y la masa se obtiene de una **calibración con patrones globulares**: es una masa **aparente**, que falla si la proteína no es globular o interacciona con la columna. En el **SEC-MALS**, a la salida de la columna se miden la **dispersión de luz a varios ángulos** y la **concentración** (índice de refracción o absorbancia). Como la luz dispersada es ∝ **M × c**, la masa sale **en cada punto del pico**, sin calibración y sin suponer ninguna forma: es una masa **absoluta**.
 
@@ -844,14 +863,26 @@ El paper dice que el carboxamidometilo pesa **58 Da**. Eso es lo que pesa el gru
 
 > **a) Respuesta de 10.** En la **SEC**, la columna está rellena de bolitas porosas: las moléculas grandes no entran en los poros y salen **antes**, y las pequeñas recorren los poros y salen **después**. Se separa por **radio hidrodinámico**. La proteína silvestre eluye a **≈ 13 mL**, con un hombro hacia 12 mL, y K301M a **≈ 16 mL**: el mutante es **mucho más pequeño**. Comparado con los patrones (1B), el silvestre sale entre los más grandes. Pero CD2AP es en buena parte **desordenada**, y una proteína desordenada ocupa mucho más volumen que una globular de la misma masa: **la SEC sobreestima su masa**, así que no se puede convertir el volumen de elución en un número de subunidades. El **gel nativo** (sin SDS, las proteínas conservan su estado de oligomerización) lo confirma: el silvestre forma sobre todo especies muy grandes (> 669 kDa, que apenas entran en el gel, más a 12 µM), y K301M da bandas más pequeñas (≈ 440 y ≈ 150 kDa).
 
+[[IMG img/emm02/c2_p4_sec.jpg 88%]]
+<p class="cap">Lo que eluye en cada pico (CD2AP dibujada con sus tres dominios SH3 reales, PDB 3U23, unidos por tramos desordenados): el silvestre sale antes porque forma oligómeros grandes; K301M, sobre todo dímeros.</p>
+
 > **b) Respuesta de 10.** El **SEC-MALS** da la **masa absoluta** en cada punto del pico, sin depender de la forma, que es justo el problema de la figura 1. **Silvestre:** la masa va de **≈ 650 kDa** en el frente del pico a **≈ 200 kDa** en la cola (media ≈ 400–450 kDa): con un monómero de 73 kDa son **unas 5–7 subunidades** de media. Como la masa **no es constante**, es una **mezcla heterogénea** de oligómeros de distintos tamaños, que pueden estar en equilibrio. **K301M:** **≈ 150–200 kDa** y la línea es casi **plana**: una especie más homogénea, de **2–3 subunidades** (sobre todo dímero). La mutación **rompe los oligómeros grandes**. El pico pequeño de dispersión a ≈ 45 min, sin apenas señal de índice de refracción, son **agregados grandes**, que dispersan mucha luz aunque haya muy poca masa (la luz dispersada es ∝ M × c).
+
+[[IMG img/emm02/c2_p4_mals.jpg 88%]]
+<p class="cap">Los mismos oligómeros vistos con el MALS: en el silvestre la masa cambia a lo largo del pico (oligómeros de varios tamaños); en K301M es casi constante.</p>
 
 El paper da tres rangos distintos para la proteína silvestre: 300–500 kDa en el texto, 350–600 en el pie y ≈ 650–200 en la gráfica.
 
 > **c) Respuesta de 10.** El **DLS** ilumina la muestra con un láser y mide cómo **fluctúa** la intensidad dispersada por el movimiento browniano de las partículas. La **función de autocorrelación** decae más deprisa cuanto más rápido se mueven, lo que da el **coeficiente de difusión**, y con **Stokes-Einstein**, el **radio hidrodinámico**. Las dos proteínas tienen **dos poblaciones**, de **≈ 8–10 nm** y de **≈ 60–80 nm**. La distribución está **ponderada por intensidad**, y la intensidad crece con **r⁶**: una partícula de 70 nm dispersa millones de veces más que una de 8 nm. La población grande **domina la señal pero es minoritaria en número y en masa**. Los oligómeros del SEC-MALS (≈ 400 kDa, que en una proteína globular serían ≈ 5–6 nm de radio, y algo más al ser desordenada) se corresponden con el pico **pequeño**. Los radios de **54 y 37 nm** no describen la especie mayoritaria: son agregados. **Errores:** (1) el **PDI no tiene unidades**: es 0,285, no «0,285 %», y un PDI > 0,2 indica una muestra polidispersa; (2) en **urea 8 M**, una cadena desplegada de 73 kDa (≈ 640 residuos) tendría un radio de **≈ 9 nm**, no de 100–120 nm: un pico único a 100 nm indica que en urea **la proteína agrega**, no que esté «expandida».
 
+[[IMG img/emm02/c2_p4_dls.jpg 88%]]
+<p class="cap">Qué da cada pico del DLS: el pequeño, los oligómeros (la mayoría de la proteína); el grande, unos pocos agregados que, por ser grandes, dispersan casi toda la luz.</p>
+
 
 ### P5 · CysHv
+
+[[IMG img/emm02/c2_p5.jpg 80%]]
+<p class="cap">Las dos especies de los paneles A y D (cistatina C humana: monómero, PDB 3GAX; dímero por intercambio de dominios, PDB 1G96). El dímero es alargado, por eso sale algo antes de lo que le tocaría en la SEC y su diámetro en el DLS casi duplica el del monómero.</p>
 
 > **a) Respuesta de 10.** A 0 °C hay **un solo pico** a ≈ 14,4 mL, junto al patrón de 13,7 kDa: es el **monómero** (12,3 kDa). A 37 °C, el pico del monómero baja y aparece otro a **≈ 11,7 mL**, entre los patrones de 44 y 29 kDa: es el **dímero** (24,6 kDa). Sale algo más grande de lo esperado porque la SEC da masas **aparentes**, y un dímero alargado (por intercambio de dominios) tiene un radio hidrodinámico mayor que uno globular. En el panel B, el dímero **aumenta con el tiempo**, con la **temperatura** (A) y con la **concentración** (≈ 28 % a 0,4 g/L y ≈ 48 % a 1,2 g/L tras 72 h): es una asociación entre dos moléculas, que se favorece al concentrar. **No es un equilibrio rápido**: tarda **días**, y en la SEC salen **dos picos separados** (si se interconvirtieran durante la carrera, saldría un pico intermedio).
 
@@ -862,6 +893,9 @@ El paper da tres rangos distintos para la proteína silvestre: 300–500 kDa en 
 
 ### P6 · IgE por DLS
 
+[[IMG img/emm02/c2_p6.jpg 80%]]
+<p class="cap">Lo que hay en cada muestra, con el número de su pico (el anticuerpo se dibuja con la estructura de una IgG, PDB 1IGT, que tiene la misma forma en Y).</p>
+
 > **a) Respuesta de 10.** El **DLS** mide las fluctuaciones de la luz dispersada por las partículas que se mueven por **movimiento browniano**. De la **función de autocorrelación** sale el coeficiente de difusión y, con **Stokes-Einstein**, el **diámetro hidrodinámico**. El **Z-average** es el diámetro medio que da el ajuste por **cumulantes**, ponderado por **intensidad**. El **PDI** (índice de polidispersión, sin unidades, de 0 a 1) mide **lo ancha que es la distribución**: < 0,1, una muestra monodispersa; > 0,2–0,3, una mezcla de tamaños.
 
 > **b) Respuesta de 10.** **Sin tratar:** pico principal a **16,5 nm** y Z-average de ≈ **14 nm**, lo esperable para un anticuerpo de 190 kDa: está **monomérico**. **56 °C:** todo el pico se desplaza a **34,5 nm** (Z ≈ 29 nm): el anticuerpo forma **oligómeros o agregados solubles** pequeños. **80 °C:** pico a **29 nm** (Z ≈ 24 nm), y además el **NTA** cuenta muchas partículas de **50–250 nm**: **agregados grandes**. **Congelación-descongelación:** pico a **17,5 nm** y Z ≈ 15 nm, sin diferencias significativas con la muestra sin tratar: el anticuerpo **resiste** este tratamiento.
@@ -870,6 +904,9 @@ El paper da tres rangos distintos para la proteína silvestre: 300–500 kDa en 
 
 
 ### P7 · OAS2 por AUC
+
+[[IMG img/emm02/c2_p7.jpg 50%]]
+<p class="cap">El único pico, a 6,5 S, es el dímero de OAS2 (PDB 9H1Z): no aparece monómero a ninguna concentración.</p>
 
 > **a) Respuesta de 10.** Es **velocidad de sedimentación** en una **ultracentrífuga analítica**. Se centrifuga a alta velocidad y se sigue con un sistema óptico **cómo avanza el frente** de proteína hacia el fondo. Del análisis de la serie de perfiles se obtiene la **distribución c(s)**: cuánta proteína hay con cada **coeficiente de sedimentación s**, que depende de la **masa y de la forma**.
 
