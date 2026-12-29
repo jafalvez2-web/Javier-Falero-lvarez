@@ -80,15 +80,15 @@ axs[1].set_ylabel('RMSD (Å)'); axs[2].set_xlabel('tiempo (ns)')
 fig.tight_layout(); save(fig, 'ex_pftmk_md')
 
 # ---------------- SLR1: SEC ----------------
-rows = [('Trx-GID1', [(13.6, 0.38, 1)]),
-        ('Trx-SLR1(M1-H327)', [(11.7, 0.32, 1)]),
-        ('Trx-GID1/GA₃/Trx-SLR1(M1-H327)', [(11.6, 0.32, 1), (13.6, 0.4, 0.12)]),
-        ('Trx-SLR1(M1-A172)', [(12.9, 0.35, 1)]),
-        ('Trx-GID1/GA₃/Trx-SLR1(M1-A172)', [(12.5, 0.33, 1), (14.0, 0.4, 0.25)]),
-        ('Trx-SLR1(M1-E104)', [(14.2, 0.36, 1)]),
-        ('Trx-GID1/GA₃/Trx-SLR1(M1-E104)', [(14.2, 0.40, 1), (15.4, 0.5, 0.25)]),
-        ('Trx-SLR1(M28-A112)', [(14.8, 0.36, 1)]),
-        ('Trx-GID1/GA₃/Trx-SLR1(M28-A112)', [(13.5, 0.30, 1)])]
+rows = [('Trx-GID1', [(13.4, 0.36, 1)]),
+        ('Trx-SLR1(M1-H327)', [(11.75, 0.32, 1)]),
+        ('Trx-GID1/GA₃/Trx-SLR1(M1-H327)', [(11.6, 0.30, 1), (13.4, 0.4, 0.15)]),
+        ('Trx-SLR1(M1-A172)', [(12.7, 0.34, 1)]),
+        ('Trx-GID1/GA₃/Trx-SLR1(M1-A172)', [(12.45, 0.30, 1), (13.5, 0.4, 0.25)]),
+        ('Trx-SLR1(M1-E104)', [(13.8, 0.36, 1)]),
+        ('Trx-GID1/GA₃/Trx-SLR1(M1-E104)', [(14.0, 0.40, 1), (15.0, 0.45, 0.3)]),
+        ('Trx-SLR1(M28-A112)', [(14.45, 0.36, 1)]),
+        ('Trx-GID1/GA₃/Trx-SLR1(M28-A112)', [(13.3, 0.30, 1)])]
 fig, ax = plt.subplots(figsize=(8, 7.2))
 x = np.linspace(10, 20, 800)
 for i, (lab, pk) in enumerate(rows):
@@ -97,7 +97,7 @@ for i, (lab, pk) in enumerate(rows):
     for m, s, h in pk: y += h * (g(x, m, s) + 0.35 * g(x, m + 0.9, 0.9))
     ax.plot(x, off + y * 0.95, color='k', lw=1.2)
     ax.text(9.8, off + 0.15, lab, ha='right', fontsize=9.5, fontweight='bold' if 'GA' in lab else 'normal')
-for M, v in [(134, 11.5), (67, 13.4), (43, 14.6), (25, 16.9)]:
+for M, v in [(134, 11.7), (67, 13.15), (43, 14.3), (25, 16.1)]:
     ax.annotate(f'{M}', (v, len(rows) * 1.25 - 0.05), (v, len(rows) * 1.25 + 0.55), ha='center', fontsize=9, arrowprops=dict(arrowstyle='->', lw=1))
 ax.text(14.2, len(rows) * 1.25 + 1.1, 'patrones (kDa)', ha='center', fontsize=9, color=GR)
 ax.set_xlim(10, 20); ax.set_yticks([]); ax.set_xlabel('Volumen de elución (mL)')
