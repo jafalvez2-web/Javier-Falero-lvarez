@@ -287,7 +287,7 @@ Mirando la señal de arriba a ojo se ve que una cambia más rápido que la otra,
 
 El aparato hace eso con la intensidad de luz: para cada tiempo τ calcula **cuánto se parece la señal a sí misma τ después**. Ese parecido se llama **correlación**: vale un máximo cuando se parecen mucho y **0** cuando no se parecen nada. La gráfica de la correlación frente a τ es la **función de autocorrelación** («auto» porque se compara la señal consigo misma).
 
-[[IMG img/emm02/f_dls_corr.jpg 80%]]
+[[IMG img/emm02/c2_dls_corr.jpg 80%]]
 
 **Cómo se lee esta gráfica** (es la que suele salir en los papers):
 
@@ -334,7 +334,7 @@ Es el resultado que da siempre el aparato por defecto, y **solo es fiable si la 
 
 **Forma 2: distribución de tamaños.** No supone nada: busca **qué mezcla de tamaños** explica la curva. El resultado es una gráfica con **uno o varios picos**, uno por cada población (por ejemplo, el monómero a 5 nm y los agregados a 300 nm), con la **proporción** de cada uno. Es la que hay que mirar cuando la muestra **no es homogénea**.
 
-[[IMG img/emm02/f_cumulantes.jpg 92%]]
+[[IMG img/emm02/c2_cumulantes.jpg 88%]]
 <p class="cap">Izquierda: el ajuste por cumulantes da un solo pico (un tamaño medio y el PDI). Derecha: el análisis de distribución puede separar el monómero de los agregados.</p>
 
 ### El índice de polidispersión (PDI)
@@ -357,10 +357,9 @@ Una comparación: en una caja de huevos de la misma talla, el PDI sería casi 0;
 - que la proteína se está **desplegando**: una cadena desplegada adopta muchas formas y la muestra se vuelve más heterogénea (en el ejemplo, la proteína nativa da PDI = 0,17 y la desplegada 0,29);
 - que hay **polvo o contaminantes** (ver artefactos, más abajo).
 
-**Ejemplo: cómo leer una gráfica con dos PDI.** Esta gráfica compara la **misma proteína** nativa y desplegada (con desnaturalizante):
+**Ejemplo: cómo leer una gráfica con dos PDI.** Esta gráfica tiene **dos medidas distintas**, una por curva: la proteína **nativa** y **la misma proteína** ya desnaturalizada (con urea o guanidinio, o calentando). Debajo está lo que hay en cada muestra:
 
-[[IMG img/emm02/f_pdi_ej.jpg 70% fija]]
-<p class="cap">Distribución de tamaños en intensidad de una proteína nativa (azul) y desplegada (rojo).</p>
+[[IMG img/emm02/c2_pdi_natdesp.jpg 82% fija]]
 
 Los dos PDI están por debajo de 0,3, así que **cada muestra, por separado, es aceptablemente homogénea**: hay **una sola población** de partículas, sin agregados (no hay ningún pico a cientos de nm) y el tamaño medio es fiable. Pero la gráfica no está para decir eso, sino para **comparar las dos curvas**, y hay tres cosas que leer:
 
@@ -369,6 +368,10 @@ Los dos PDI están por debajo de 0,3, así que **cada muestra, por separado, es 
 3. **Por eso sube el PDI** (de 0,17 a 0,29): mide justo ese ensanchamiento. Que se acerque a 0,3 dice que la muestra desplegada es **más heterogénea**, no que tenga agregados.
 
 **Conclusión que se escribiría:** las dos muestras son monodispersas y sin agregados; al desplegarse, la proteína **aumenta su R<sub>H</sub>** (se expande) y la muestra se vuelve **más heterogénea en tamaños** (PDI mayor), como se espera de una cadena sin estructura fija. El umbral de 0,3 sirve para decidir si la medida es fiable, **no** para decir si la proteína está plegada.
+
+**¿Y si en una sola muestra solo una parte está desplegada?** Entonces **no salen dos picos**: 3,5 y 5 nm están demasiado cerca para que el DLS los separe (necesita que un tamaño sea unas **3–5 veces** el otro). Sale **un solo pico**, algo desplazado a la derecha, más ancho y con un PDI intermedio. **Dos picos en una misma muestra** quieren decir dos poblaciones de tamaños muy distintos; en una proteína, un segundo pico a decenas o cientos de nm suele ser **agregación**. Antes de afirmarlo, mira la distribución en **número o volumen** (Paso 5): la intensidad exagera tanto lo grande que ese pico puede ser de muy pocos agregados, o incluso de polvo.
+
+[[IMG img/emm02/c2_una_muestra.jpg 92% fija]]
 
 Ojo: el PDI se calcula con el ajuste de cumulantes. Si el PDI es alto, el Z-average **no vale** como tamaño de la proteína: hay que mirar la **distribución**.
 
@@ -391,7 +394,7 @@ Es como intentar contar cuánta gente hay en una habitación por el ruido: una s
 
 **Ejemplo.** Una muestra con **el mismo número** de partículas de **5 nm** y de **50 nm** (diámetro 10 veces mayor):
 
-[[IMG img/emm02/f_dls_nvi.jpg 100%]]
+[[IMG img/emm02/c2_dls_nvi.jpg 100%]]
 
 - **En número**: dos picos iguales (1 : 1), porque hay las mismas.
 - **En volumen**: el de 50 nm es **1000 veces** mayor (10³), porque cada una ocupa 1000 veces más.
@@ -421,9 +424,9 @@ Antes de fiarse del tamaño hay que comprobar que la curva de autocorrelación e
 
 ### Artefactos: cómo se ve cada problema en la curva
 
-Cada problema de la muestra deja una huella reconocible en la curva de autocorrelación (en la figura, la discontinua azul es una medida buena):
+Cada problema de la muestra deja una huella reconocible en la curva de autocorrelación (arriba, la curva; debajo, lo que hay en la cubeta; la discontinua azul es una muestra buena):
 
-[[IMG img/emm02/f_dls_artef.jpg 100%]]
+[[IMG img/emm02/c2_dls_artef.jpg 100%]]
 
 - **Polvo.** Unas pocas motas grandes cruzan el haz de vez en cuando y dan destellos enormes. La curva cae bien pero la **línea base sale irregular, con ruido**, el ajuste es malo y el PDI sale alto. **Solución:** filtrar la muestra y limpiar la cubeta.
 - **Burbujas.** Una burbuja es una partícula enorme que dispersa muchísimo y se mueve de forma rara. La curva tiene un **escalón** o una segunda caída, y la intensidad sale anormalmente alta o baja. **Solución:** desgasificar la muestra y no agitarla al cargarla.
