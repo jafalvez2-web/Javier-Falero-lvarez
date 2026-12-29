@@ -197,6 +197,8 @@ En tres frases: **el rendimiento cuántico depende del entorno del residuo**, po
 📌 **Ha salido en examen.** Diciembre 2019, pregunta 2: fluorescencia frente a T de una proteína de membrana, con K = (Y<sub>F</sub> − Y)/(Y − Y<sub>UF</sub>) y T<sub>m</sub> = 347,1 K, comparada con DSC y DLS. Fluorescencia y CD dan T<sub>m</sub> distintas (**EX-4**). Para practicar: **P3**.
 </div>
 
+Si la curva tiene **dos escalones** con una meseta en medio, la proteína **no** pasa directamente de plegada a desplegada: hay un **intermediario**. Y si se sigue con dos técnicas (por ejemplo, fluorescencia del Trp, que ve la estructura terciaria, y CD, que ve la secundaria) y las curvas **no coinciden**, tampoco: se pierde una estructura antes que la otra. Cuando solo hay plegada y desplegada (desplegamiento **de dos estados**), todas las técnicas dan la misma curva.
+
 **2) Seguir una unión.** Si un ligando se une **cerca de un Trp**, su fluorescencia cambia (sube, baja o se desplaza). Se valora añadiendo ligando y se representa la intensidad frente a la concentración: sale una **curva de unión** de la que se obtiene la **K<sub>D</sub>**. Es lo que pasaba con los surfactantes y la transferrina (Enero 2026, EX-1).
 
 <div class="examen" markdown="1">
@@ -500,7 +502,7 @@ Un fotón de rayos X con la energía justa **arranca un electrón de una capa in
 
 # 9.Ejercicios propuestos: papers reales, formato de examen
 
-Son como las preguntas del examen: una figura de un paper, el contexto del experimento y **dos o tres preguntas** que se razonan con lo que has visto en el tema. Hazlos antes que los de examen, para llegar a ellos entrenado. Las figuras son las **originales** de los papers (de acceso abierto con licencia CC BY, que permite reproducirlas citando la fuente). Las soluciones están en el apartado 10.
+Son como las preguntas del examen: una figura original de un paper, el contexto del experimento y **dos o tres preguntas**. **Las figuras solo tienen lo que se explica en este tema** (fluorescencia del Trp, apagamiento, FRET y CD), y todo se razona con la teoría de los apartados 4 y 5. Las figuras son de acceso abierto con licencia CC BY, que permite reproducirlas citando la fuente. Las soluciones están en el apartado 10. Hazlos antes que los de examen.
 
 ##### P1 · CD1d y detergentes: fluorescencia del Trp
 
@@ -519,16 +521,105 @@ La **CD1d** es una proteína del sistema inmunitario que presenta **lípidos**: 
 
 *Paper:* Miles, U. Z., Finn, M. G. y McShan, A. C. (2026) «Detergents alter the stability and lipid binding properties of the CD1d immunoreceptor». *Protein Sci.* 35, e70417. DOI 10.1002/pro.70417.
 
-##### P2 · SRSF1 y ARN
+##### P2 · SRSF1 y ARN: FRET de molécula única
+
+<div class="enun" markdown="1">
+**SRSF1** es una proteína que se une al ARN. Tiene dos dominios **plegados** de unión a ARN (**RRM1 y RRM2**) y un dominio **desordenado** muy rico en arginina, el **dominio RS**, con mucha carga positiva. Cuando una quinasa fosforila las serinas del dominio RS, la proteína (**pSRSF1**) pasa a tener carga neta **negativa**.
+
+Un grupo de investigadores marcó un ARN de cadena sencilla con un **fluoróforo donador** en un extremo y un **aceptor** en el otro, y midió el **FRET de molécula única** del ARN a 50 pM, solo y con distintas partes de la proteína. Figura: **(c)** histogramas de eficiencia de transferencia del ARN solo y con los dos RRM (RRM12), con el dominio RS, con la SRSF1 completa y con la pSRSF1 (los asteriscos y los recuadros marcan agregados: no hace falta interpretarlos); **(d)** fracción de ARN unido frente a la concentración de SRSF1, con los histogramas de la valoración en el recuadro.
+</div>
+
+[[IMG img/emm03/pr3_srsf1_cd.jpg 84% fija]]
+<p class="cap src">Figura original: Synakewicz <i>et al.</i> (2026) <i>Nat. Commun.</i> 17, 11278, fig. 1c–d (CC BY).</p>
+
+<div class="enun" markdown="1">
+**a)** Explique el fundamento de la técnica y sus conclusiones sobre los resultados de la figura. **(1,25 puntos)**
+
+**b)** Para hacer estos experimentos, ¿qué requisitos deben cumplir las muestras? Explique brevemente qué controles haría para comprobar que los cumplen. **(1 punto)**
+</div>
+
+*Paper:* Synakewicz, M. *et al.* (2026) «Phosphorylation tunes electrostatically driven protein-RNA interactions». *Nat. Commun.* 17, 11278. DOI 10.1038/s41467-026-77886-2.
+
+##### P3 · VP6 de rotavirus: CD y fluorescencia al calentar
+
+<div class="enun" markdown="1">
+La **VP6** forma una de las capas de la cápside del rotavirus. Un grupo de investigadores expresó en bacterias su **dominio de cabeza**, que tiene sobre todo **lámina β**, y lo calentó de 20 a 90 °C. Figura: **(A)** espectros de CD y **(B)** espectros de fluorescencia del Trp a 20 °C, a 90 °C, al volver a enfriar a 20 °C y tras una noche a 4 °C; **(C)** elipticidad a 218 nm (rojo) y fluorescencia a 340 y 355 nm (azul y verde) frente a la temperatura.
+</div>
+
+[[IMG img/emm03/pr3_vp6_abc.jpg 80% fija]]
+<p class="cap src">Figura original: Strachan, Mashapa y Gildenhuys (2024) <i>Biosci. Rep.</i> 44, BSR20232178, fig. 3A–C (CC BY; recortado el panel D).</p>
+
+<div class="enun" markdown="1">
+**a)** ¿Qué parte de la estructura sigue cada técnica? ¿Por qué el CD se sigue a 218 nm y no a 222 nm? **(0,75 puntos)**
+
+**b)** Explique de forma razonada el panel C. ¿Coinciden las dos técnicas? ¿Se despliega la proteína en un solo paso? **(1 punto)**
+
+**c)** Con los paneles A y B, ¿es reversible el desplegamiento? **(0,75 puntos)**
+</div>
+
+*Paper:* Strachan, Mashapa y Gildenhuys (2024) «Spectroscopic analysis of the bacterially expressed head domain of rotavirus VP6». *Biosci. Rep.* 44, BSR20232178. DOI 10.1042/BSR20232178.
+
+##### P4 · Albúmina y eupatorina: apagamiento, FRET y CD
+
+<div class="enun" markdown="1">
+La **seroalbúmina bovina (BSA)** transporta fármacos en la sangre. Tiene **dos Trp**: uno en la superficie y otro en un bolsillo hidrofóbico donde se unen muchos fármacos. La **eupatorina** es un flavonoide. Un grupo de investigadores excitó la BSA a 280 nm y fue añadiendo eupatorina. Figura: **(A)** espectros de emisión de la BSA sola (a) y con cantidades crecientes de eupatorina (b→i); (j) es la eupatorina sola. **(B)** Representación de Stern-Volmer a tres temperaturas. **(C)** Emisión de la BSA (a) y absorción de la eupatorina (b). **(D)** CD en el UV lejano de la BSA sola y con 1, 4 y 8 eupatorinas por cada BSA.
+</div>
+
+[[IMG img/emm03/pr3_bsa.jpg 86% fija]]
+<p class="cap src">Figura original: Xu <i>et al.</i> (2013) <i>Int. J. Mol. Sci.</i> 14, 14185, figs. 2, 3, 7 y 9 (CC BY).</p>
+
+<div class="enun" markdown="1">
+**a)** Explique de forma razonada los paneles A y B. ¿Se une la eupatorina a la BSA? **(1,25 puntos)**
+
+**b)** ¿Qué condiciones hacen falta para que haya FRET entre el Trp y la eupatorina? ¿Cuáles muestra el panel C? **(0,75 puntos)**
+
+**c)** Explique de forma razonada el panel D. **(0,5 puntos)**
+</div>
+
+*Paper:* Xu, H. *et al.* (2013) «Characterization of the interaction between eupatorin and bovine serum albumin by spectroscopic and molecular modeling methods». *Int. J. Mol. Sci.* 14, 14185–14203. DOI 10.3390/ijms140714185.
+
+##### P5 · Citocromo c: CD en el UV lejano y en el visible
+
+<div class="enun" markdown="1">
+El **citocromo c** es una proteína pequeña, sobre todo de **hélice α**, con un **hemo**. Un grupo de investigadores preparó mutantes que imitan la acetilación de dos lisinas (K8A, K8Q, K53A y K53Q) y midió su CD en **(A)** el UV lejano y **(B)** el visible. Los autores concluyen que las mutaciones tienen «un efecto despreciable sobre el entorno del hemo».
+</div>
+
+[[IMG img/emm03/pr3_cyc_cd.jpg 70% fija]]
+<p class="cap src">Figura original: Márquez <i>et al.</i> (2021) <i>FEBS Open Bio</i> 11, 3304, fig. 4 (CC BY).</p>
+
+<div class="enun" markdown="1">
+**a)** ¿Qué información da el CD en cada región de la figura? **(0,75 puntos)**
+
+**b)** Explique de forma razonada el panel A. ¿Qué precaución tendría antes de decir que el K8Q tiene «más hélice»? **(0,75 puntos)**
+
+**c)** Explique de forma razonada el panel B. ¿Está de acuerdo con la conclusión de los autores? **(0,75 puntos)**
+</div>
+
+*Paper:* Márquez, I. *et al.* (2021) «Structural and functional insights into lysine acetylation of cytochrome c using mimetic point mutants». *FEBS Open Bio* 11, 3304–3323. DOI 10.1002/2211-5463.13284.
+
+# 10.Soluciones de los ejercicios propuestos
+
+Cada apartado lleva una **«Respuesta de 10»**, escrita como la pondrías en el examen.
+
+### P1 · CD1d y detergentes
+
+[[IMG img/emm03/c3_p1.jpg 52%]]
+<p class="cap">Debajo, lo que pasa en cada tipo de curva, con el número de su panel (CD1d humana con la β2m, PDB 1ZT4; los Trp del surco, en rosa).</p>
+
+> **a) Respuesta de 10.** Es **fluorescencia intrínseca del Trp**. El Trp absorbe hacia 280 nm y emite hacia 330–350 nm, y su emisión depende de su **entorno**: enterrado en un sitio hidrofóbico emite más y hacia el azul; expuesto al agua o cerca de un grupo que la apaga, emite menos. Varios Trp de la CD1d están en el **surco**, así que si un detergente se mete en él, o cambia la forma de la proteína, la fluorescencia cambia. Puede **subir** si los Trp quedan más protegidos o más lejos de los grupos que los apagaban, y **bajar** si quedan más expuestos o el detergente los apaga. Por eso se representa (F − F₀)/F₀, que puede ser positivo o negativo.
+
+> **b) Respuesta de 10.** Dan una **curva de unión** que llega a una meseta el **Tween 20, el Tween 80, el Brij-35, el DDM y el CTAB** (la señal sube) y el **SDS** (la señal baja): se unen a la proteína. En casi todos, la curva se completa **antes de la línea de la CMC**, cuando todavía no hay micelas: lo que se une son **moléculas sueltas** de detergente, probablemente en el surco hidrofóbico, donde iría la cola del lípido. El **desoxicolato** y el **ODG** no cambian la señal (puntos al azar alrededor de 0): no se unen, o su unión no afecta a los Trp, y el CHAPS solo sube un poco al final. El **LDAO** no cambia nada hasta su **CMC** y entonces la señal sube de golpe: no se une como molécula suelta, y lo que se ve es el efecto de las **micelas**, que perturban la proteína. Por eso su «K<sub>D</sub> > 10 000 µM» no es una afinidad real.
+
+Ojo: en el panel del DDM pone K<sub>D</sub> = 251,4 µM, pero la mitad de su subida está hacia **5 × 10⁻⁵ M** (≈ 50 µM). El valor que cuadra con la curva es ≈ 50 µM; el «2» delante sobra.
+
+### P2 · SRSF1 y ARN
 
 > **a) Respuesta de 10.** Es **FRET de molécula única**. Un fluoróforo **donador** excitado pasa su energía, sin emitir luz, a un **aceptor** cercano, y la eficiencia de esa transferencia, E = 1/[1 + (r/R₀)⁶], depende mucho de la **distancia** r entre los dos: es una regla para distancias de unos 2–8 nm. Con el ARN a pM, por el foco del láser pasa **una molécula cada vez**, y con los fotones del donador y del aceptor se calcula la E de cada una. El histograma muestra las **poblaciones** que hay, no un promedio. Aquí E mide lo **cerca que están los dos extremos del ARN**. El ARN solo da E ≈ **0,45**. Con los **RRM12** baja un poco (**0,41**): los dominios plegados se unen al ARN y lo **estiran** algo. Con el **dominio RS** sube mucho (**0,78**): el ARN se **compacta**. Con la **SRSF1 completa**, **0,71**: domina el efecto del dominio RS. Con la **pSRSF1**, **0,41**, igual que con los RRM solos: fosforilado, el dominio RS ya no compacta el ARN. En el panel d, durante la valoración hay **dos picos** (ARN libre y unido); la fracción unida es el área del pico de E alta, y la mitad del ARN está unido a **0,48 nM** de SRSF1: una afinidad **muy alta**.
 
 [[IMG img/emm03/c3_p2.jpg 80%]]
 <p class="cap">Debajo, el ARN marcado (donador amarillo, aceptor rojo) en cada histograma, con el número de su pico: libre, con los RRM (dominios RRM de SRSF1, PDB 1X4A y 2O3D) y con el dominio RS desordenado, que lo compacta.</p>
 
-> **b) Respuesta de 10.** Cuanto **más positiva** es la carga neta del fragmento, **más compacta** el ARN (b) y **más fuerte** se une (c: la K<sub>D</sub> baja unos cinco órdenes de magnitud de +3 a +20, en línea recta en escala logarítmica). Los fragmentos con glutamato y con fosfoserina caen en la **misma recta**: lo único que importa es la **carga**, no qué residuo la pone. La unión es **electrostática**, entre las cargas positivas del dominio RS y las negativas de los fosfatos del ARN. Por eso la fosforilación, que llena el dominio RS de cargas negativas, la apaga.
-
-> **c) Respuesta de 10.** El ARN tiene que llevar **un donador y un aceptor** en posiciones conocidas (aquí, los dos extremos), y el marcaje **no debe cambiar la unión**. Las muestras tienen que estar **puras**, sin fluoróforo suelto ni **agregados**, y muy **diluidas** (pM), para que pase una sola molécula cada vez por el foco. Controles: el **ARN solo** como referencia; una muestra **solo con donador**, para ver dónde cae E = 0 y corregir la luz que se cuela de un canal a otro; y comprobar con ARN sin marcar (por ejemplo, compitiendo con el marcado) que el marcaje no cambia la afinidad. Los agregados se descartan porque se ven como poblaciones aparte (los asteriscos de la figura).
+> **b) Respuesta de 10.** El ARN tiene que llevar **un donador y un aceptor** en posiciones conocidas (aquí, los dos extremos), y el marcaje **no debe cambiar la unión**. Las muestras tienen que estar **puras**, sin fluoróforo suelto ni **agregados**, y muy **diluidas** (pM), para que pase una sola molécula cada vez por el foco. Controles: el **ARN solo** como referencia; una muestra **solo con donador**, para ver dónde cae E = 0 y corregir la luz que se cuela de un canal a otro; y comprobar con ARN sin marcar (por ejemplo, compitiendo con el marcado) que el marcaje no cambia la afinidad. Los agregados se descartan porque se ven como poblaciones aparte (los asteriscos de la figura).
 
 ### P3 · VP6 de rotavirus
 
