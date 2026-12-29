@@ -235,6 +235,24 @@ Se distinguen con la **gráfica de Stern-Volmer**: se representa **F₀/F** (flu
 
 Hay una segunda comprobación: como K<sub>SV</sub> = k<sub>q</sub>·τ₀ (τ₀ ≈ 10⁻⁸ s, el tiempo que dura excitado el Trp), se puede calcular la **constante de apagamiento k<sub>q</sub>**. Si sale **mucho mayor que ≈ 2 × 10¹⁰ M⁻¹ s⁻¹** (lo más rápido que pueden chocar dos moléculas en agua), no puede ser por choques: es **estático**. En el P4, la temperatura basta para decidirlo.
 
+### Qué verás según cómo esté la proteína
+
+[[IMG img/emm03/c3_flu_casos1.jpg 92%]]
+
+<p class="cap">Casos 1 y 2: la proteína GB1 plegada (con su Trp enterrado, amarillo) y desplegada.</p>
+
+1. **Máximo hacia 330 nm y mucha intensidad:** el Trp está **enterrado** en un sitio hidrofóbico: la proteína está **plegada**.
+2. **Máximo hacia 350 nm y menos intensidad:** el Trp está **expuesto al agua**: la proteína se ha **desplegado** (desplazamiento al rojo).
+
+[[IMG img/emm03/c3_flu_casos2.jpg 92%]]
+
+<p class="cap">Casos 3 y 4: albúmina sola y con eupatorina (verde) unida cerca de un Trp; la proteína GB1 a 0, 4 y 8 M de urea.</p>
+
+3. **Baja la intensidad al añadir un ligando, sin moverse el máximo:** el ligando **apaga** el Trp, así que está cerca de él: **se une**. Con Stern-Volmer a varias temperaturas se ve si el apagamiento es por unión (estático).
+4. **λmax (o la intensidad) frente a la urea o la temperatura da una sigmoide:** es la **curva de desplegamiento**. El punto medio es la Cm (o la Tm).
+
+**Cómo te lo pueden preguntar:** «¿está plegada la proteína?» (casos 1 y 2: mira el máximo); «¿se une el ligando?» (caso 3, y los controles del filtro interno y del ligando solo); «¿cómo seguiría el desplegamiento?» (caso 4).
+
 ## 4.5 Sondas extrínsecas y BiFC <span class="nx">· no ha caído</span>
 
 **Sondas extrínsecas.** Si tu proteína **no tiene un Trp en el sitio que te interesa** (o no tiene ninguno), puedes **pegarle un fluoróforo** artificial de forma covalente. Un ejemplo es la **fluoresceína-maleimida**: la **maleimida** reacciona con el **–SH de una Cys**, así que con un mutante con una sola Cys pones la sonda **exactamente donde quieres**. La fluoresceína absorbe hacia 490 nm y emite hacia 520 nm, lejos de la proteína, y brilla mucho más que el Trp. Sirven para:
@@ -321,6 +339,26 @@ Las gráficas de los dos primeros requisitos:
 - Para **smFRET**: concentración **picomolar** (una molécula cada vez en el volumen), tampones **filtrados** y sin impurezas fluorescentes, y superficies tratadas para que la proteína no se pegue.
 </div>
 
+### Qué verás según cómo esté la proteína
+
+Histogramas de **FRET de molécula única**: cuántas moléculas tienen cada eficiencia E. Aquí, un ARN con el donador (amarillo) y el aceptor (rojo) en sus extremos.
+
+[[IMG img/emm03/c3_fret_casos1.jpg 92%]]
+
+<p class="cap">Casos 1 y 2: el ARN libre, extendido, y compactado al unirse a una proteína (en turquesa).</p>
+
+1. **Un pico a E baja:** donador y aceptor **lejos**: la cadena está **extendida**.
+2. **Un pico a E alta:** donador y aceptor **cerca**: la cadena se ha **compactado** (por ejemplo, al unirse a otra molécula).
+
+[[IMG img/emm03/c3_fret_casos2.jpg 92%]]
+
+<p class="cap">Casos 3 y 4: libre y unido en la misma muestra; la valoración.</p>
+
+3. **Dos picos:** hay **dos poblaciones**, libre y unida. El **área** de cada pico es la fracción de moléculas en ese estado.
+4. **Fracción unida frente a la concentración de ligando:** una curva de unión; donde vale 0,5 está la **K<sub>D</sub>**.
+
+**Cómo te lo pueden preguntar:** «explique el fundamento y las conclusiones» (casos 1–3: qué significa cada pico); «¿qué afinidad tiene?» (caso 4); «¿qué requisitos y controles?» (los del recuadro de arriba).
+
 # 5.Actividad óptica: el dicroísmo circular <span class="ex">· ha caído en examen</span>
 
 ## 5.1 Qué es la actividad óptica
@@ -396,6 +434,24 @@ El primer mínimo de la hélice se da a **208–209 nm**; las dos cifras valen.
 <div class="examen" markdown="1">
 📌 **Ha salido en examen.** Enero 2026, 1.2: CD en el UV lejano de la apotransferrina con CTAB (**EX-1**). Protimosina α: fracción plegada por CD a 222 nm (**EX-3**). Colágeno: CD a 225 nm frente a T (**EX-5**). CD y fluorescencia con T<sub>m</sub> distintas (**EX-4**). Para practicar: **P3, P4 y P5**.
 </div>
+
+### Qué verás según cómo esté la proteína
+
+[[IMG img/emm03/c3_cd_casos1.jpg 92%]]
+
+<p class="cap">Casos 1 y 2: una proteína toda hélice (mioglobina) y una toda lámina (tenascina).</p>
+
+1. **Dos mínimos, a 208 y 222 nm, y un máximo hacia 192 nm:** **hélice α**.
+2. **Un solo mínimo hacia 217 nm:** **lámina β**. Suele ser menos intenso que el de la hélice.
+
+[[IMG img/emm03/c3_cd_casos2.jpg 92%]]
+
+<p class="cap">Casos 3 y 4: una cadena desordenada; la mioglobina plegada y desplegada al calentar.</p>
+
+3. **Un mínimo hacia 198 nm y casi nada a 222 nm:** proteína **desordenada** (o desplegada).
+4. **[θ]₂₂₂ frente a la temperatura da una sigmoide:** se pierde la hélice al calentar. El punto medio es la **Tm**. Para dar una Tm, el desplegamiento tiene que ser **reversible**.
+
+**Cómo te lo pueden preguntar:** «¿qué estructura secundaria tiene?» (casos 1–3: mira dónde están los mínimos); «¿cambia la estructura con la mutación o el ligando?» (si la forma es la misma, no cambia el tipo de estructura); «¿es estable?» (caso 4).
 
 ## 5.4 CD en el UV cercano (250–320 nm): estructura terciaria <span class="nx">· no ha caído</span>
 

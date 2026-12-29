@@ -42,4 +42,4 @@ def panel(ks, fn, ncol=2):
         fig.text(x0 + W*0.5, yb + Hh*0.13, cap, ha='center', va='top', fontsize=8.5)
     save(fig, f'{I}/{fn}')
 panel([0, 1], 'c2_sec_casos1.jpg'); panel([2, 3], 'c2_sec_casos2.jpg')
-panel([4, 5], 'c2_sec_casos3.jpg'); panel([6], 'c2_sec_casos4.jpg', 1)
+panel([4, 5], 'c2_sec_casos3.jpg'); panel([6], 'c2_sec_casos4.jpg', 2)

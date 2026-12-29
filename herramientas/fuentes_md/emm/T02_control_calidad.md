@@ -82,6 +82,26 @@ La idea clave es que, como desnaturaliza y separa las subunidades, **la SDS-PAGE
 
 Si se quita el agente reductor (DTT o β-mercaptoetanol), la SDS-PAGE es **no reductora**: los puentes disulfuro **no se rompen**, y dos cadenas unidas por un puente S–S salen juntas, en una banda del doble de masa. Y si además se quita el SDS, el gel es **nativo**: la proteína no se despliega y sus subunidades siguen juntas, así que cada banda es un **oligómero entero**, y los más grandes corren menos.
 
+### Qué verás según cómo esté la proteína
+
+En cada gel: los **marcadores** (M, en kDa), la muestra **sin reductor** (no reductora: los puentes disulfuro siguen) y **con reductor** (reductora: se rompen).
+
+[[IMG img/emm02/c2_sds_casos1.jpg 92%]]
+
+<p class="cap">Casos 1 y 2: cistatina (PDB 3GAX) sola y en dímero (PDB 1G96).</p>
+
+1. **La misma banda con y sin reductor, a la masa de una cadena:** una sola cadena, sin puentes disulfuro con otras.
+2. **Un dímero que en la SEC sale como dímero da en la SDS-PAGE la banda de una cadena:** sus cadenas están unidas **sin** puentes disulfuro, y el SDS las separa.
+
+[[IMG img/emm02/c2_sds_casos2.jpg 92%]]
+
+<p class="cap">Casos 3 y 4: insulina (PDB 4INS), cuyas dos cadenas van unidas por puentes disulfuro (amarillo), y cistatina cortada en dos trozos.</p>
+
+3. **Sin reductor, una banda; con reductor, dos más pequeñas que suman lo mismo:** las cadenas están unidas por **puentes disulfuro**. Si con reductor sale una sola banda de la mitad de masa, es un homodímero unido por S–S.
+4. **Bandas más pequeñas que la cadena entera, con y sin reductor:** la proteína está **degradada** (cortada por proteasas).
+
+**Cómo te lo pueden preguntar:** «¿está el dímero unido por puentes disulfuro?» (casos 2 y 3: compara no reductora y reductora); «¿cuántas subunidades tiene?» (masa de la SEC entre masa de la banda); «¿está pura y entera la proteína?» (caso 4).
+
 ## 2.3 SEC + SDS-PAGE = estado de oligomerización <span class="ex">· ha caído en examen</span>
 
 Juntando las dos técnicas: la SEC (nativa) mide el complejo entero y la SDS-PAGE (desnaturalizante) mide una cadena. Al dividir, sale el **número de subunidades**:
@@ -134,7 +154,7 @@ Estos son los casos que salen en los ejercicios. En todos, las flechas de arriba
 5. **Mezcla de A y B que sale antes que cada una:** forman un **complejo**. Si en la mezcla desaparecen los picos de A y B sueltas, todo está unido; si quedan, sobra una de las dos.
 6. **Mezcla de A y B que da los dos picos de siempre:** **no** se unen (o se unen tan poco que el complejo no aguanta la carrera).
 
-[[IMG img/emm02/c2_sec_casos4.jpg 60% fija]]
+[[IMG img/emm02/c2_sec_casos4.jpg 46%]]
 
 <p class="cap">Caso 7: una proteína desordenada de la misma masa que el monómero.</p>
 
@@ -275,6 +295,33 @@ Para dos picos **vecinos**, j = 1. r₁ es el de **menor** m/z (más cargas).
 [[IMG img/emm02/c2_d36.jpg 80%]]
 
 <p class="cap">Una mezcla de citocromo c y glucagón por ESI. Arriba, el espectro en m/z: los picos 8⁺ a 16⁺ son del citocromo c y los 3⁺ y 4⁺, del glucagón. Abajo, tras deconvolucionar, cada proteína da un solo pico con su masa: el glucagón (péptido de 29 residuos, verde) a 3 483 Da y el citocromo c a 12 355 Da.</p>
+
+### Qué verás según cómo esté la proteína
+
+Espectros ya **deconvolucionados**: en el eje X está la **masa** (no m/z). La comparación siempre es con la **masa calculada** con la secuencia, o con la proteína silvestre medida igual.
+
+[[IMG img/emm02/c2_ms_casos1.jpg 92%]]
+
+<p class="cap">Casos 1 y 2: KRAS (PDB 6OIM) y citocromo c silvestre y mutante (PDB 1HRC).</p>
+
+1. **Un pico en la masa calculada:** es la proteína que querías, entera y sin modificaciones.
+2. **El pico se desplaza unas decenas de Da:** ha cambiado un aminoácido (una mutación) o hay una modificación. La diferencia de masa dice cuál.
+
+[[IMG img/emm02/c2_ms_casos2.jpg 92%]]
+
+<p class="cap">Casos 3 y 4: KRAS con sotorasib unido de forma covalente (rojo) y con un ligando no covalente (azul); el ligando, en verde.</p>
+
+3. **Un pico que pesa lo que la proteína más el ligando:** el ligando está unido **covalentemente**, porque aguanta la ionización y las condiciones desnaturalizantes.
+4. **Solo el pico de la proteína aunque el ligando estuviera unido:** en condiciones desnaturalizantes, lo **no covalente** se suelta. Que no se vea no quiere decir que no se una.
+
+[[IMG img/emm02/c2_ms_casos3.jpg 92%]]
+
+<p class="cap">Casos 5 y 6: mezcla de KRAS libre y con ligando; citocromo c y un dímero de dos cadenas unidas.</p>
+
+5. **Dos picos, sin y con el ligando (o la modificación):** solo **una parte** de la proteína ha reaccionado. La altura de cada pico da una idea de cuánto hay de cada una.
+6. **Un pico al doble de la masa:** dos cadenas **unidas covalentemente** (por ejemplo, por un puente disulfuro).
+
+**Cómo te lo pueden preguntar:** «¿se ha obtenido la proteína correcta / los mutantes?» (casos 1 y 2: resta masas); «¿se une el compuesto covalentemente?» (casos 3 y 4); «¿qué porcentaje ha reaccionado?» (caso 5); «¿por qué sale un pico al doble?» (caso 6).
 
 ## 3.7 Huella peptídica (basta con la idea) <span class="nx">· no ha caído</span>
 
@@ -536,6 +583,32 @@ Siempre los mismos cinco pasos. Las soluciones de los ejercicios van con estos m
 5. **Fíjate en cómo está ponderada la distribución:**
    - **En intensidad**, las partículas grandes pesan muchísimo (∝ d⁶): un pico de agregados puede dominar la gráfica aunque sean muy pocos.
    - **En número**, pasa lo contrario: pesan más las pequeñas, y los picos salen a tamaños algo menores.
+
+### Qué verás según cómo esté la proteína
+
+Distribuciones de tamaño **en intensidad**, con el diámetro en escala logarítmica. La línea gris marca el tamaño del monómero, que es la referencia. Las proteínas son las de la SEC (cistatina), a la misma escala.
+
+[[IMG img/emm02/c2_dls_casos1.jpg 92%]]
+
+<p class="cap">Casos 1 y 2: monómero y dímero.</p>
+
+1. **Un pico estrecho de pocos nm y PDI bajo:** muestra **monodispersa**, todas las moléculas iguales. Es lo que quieres antes de cualquier experimento.
+2. **Un pico algo mayor que el del monómero:** **oligómero**. El DLS no separa monómero y dímero mezclados: sale un solo pico intermedio.
+
+[[IMG img/emm02/c2_dls_casos2.jpg 92%]]
+
+<p class="cap">Casos 3 y 4: unos pocos agregados (marrón) entre muchos monómeros; la proteína desplegada.</p>
+
+3. **Un segundo pico de cientos de nm:** **agregados**. En intensidad parecen la mayoría, pero son muy pocos: lo grande dispersa muchísimo más (∝ d⁶).
+4. **Un pico mayor y más ancho que el de la proteína plegada:** la proteína se ha **desplegado**; la cadena abierta ocupa más volumen.
+
+[[IMG img/emm02/c2_dls_casos3.jpg 45%]]
+
+<p class="cap">Caso 5: una mezcla de monómeros, oligómeros y agregados.</p>
+
+5. **Un pico muy ancho y PDI > 0,3:** muestra **polidispersa**, con tamaños de todo tipo. El Z-average no sirve como tamaño de la proteína.
+
+**Cómo te lo pueden preguntar:** «¿está la muestra en condiciones para el experimento?» (caso 1 frente a 3 y 5); «¿qué le pasa a la proteína al calentarla / con el tratamiento?» (casos 2–4, comparando con la referencia); «¿qué significa el PDI?» (casos 1 y 5).
 
 ## 4.4 SEC-MALS: la masa absoluta <span class="nx">· no ha caído</span>
 

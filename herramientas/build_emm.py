@@ -124,6 +124,9 @@ def _enun_md(md):
     return ''.join(out)
 
 
+NOSHRINK = set()
+
+
 def _html(src, base, scales, moves=(), pages=None):
     md = _enun_md(open(src, encoding='utf-8').read())
     if '[[TOC]]' in md:
@@ -162,6 +165,8 @@ def _html(src, base, scales, moves=(), pages=None):
         src_ = re.search(r'src="([^"]+)"', t)
         if src_ and os.path.basename(src_.group(1)) in fijas:
             fixed.add(k[0])
+        if src_ and '_casos' in src_.group(1):  # figuras de «casos típicos»: letra pequeña, nunca se encogen
+            NOSHRINK.add(k[0])
         sc = scales.get(k[0])
         if sc:
             t = re.sub(r'width:\s*(\d+(?:\.\d+)?)%', lambda w: 'width:%.1f%%' % (float(w.group(1)) * sc), t, count=1)
@@ -336,6 +341,8 @@ def main(src, pdf):
         for k, s in new.items():
             # nunca se mueven figuras (desordena la lectura): solo se encogen, con un mínimo
             if s == 'move':
+                continue
+            if k in NOSHRINK:
                 continue
             lim = 0.5
             if scales.get(k, 1) * s >= lim:
