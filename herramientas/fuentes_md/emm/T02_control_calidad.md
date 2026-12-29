@@ -556,9 +556,7 @@ Su ventaja es que trabaja en disolución, sin columna, así que ve los equilibri
 
 # 6.Ejercicios propuestos: papers reales, formato de examen
 
-Están escritos **como las preguntas de examen**: un grupo de investigadores, un experimento, la figura y apartados con su puntuación. Todos se pueden hacer **solo con lo que has visto en este tema**: si hace falta un dato que no se ha explicado, va en el enunciado. Las figuras son las **originales de los papers** (de acceso abierto con licencia CC BY, que permite reproducirlas citando la fuente). Debajo de cada enunciado está la referencia. Las soluciones están en el apartado 7 y van **como las escribirías en el examen**. Hazlos antes que los de examen: son un entrenamiento.
-
-Como en los exámenes, **los papers también tienen errores**. En varios ejercicios hay un apartado que te pide buscarlos: se valora mucho que detectes cuándo los datos no cuadran.
+Están escritos **como las preguntas de examen**: un grupo de investigadores, un experimento, la figura original del paper y dos o tres preguntas. **Las figuras solo tienen lo que se ha explicado en este tema** (se han recortado los paneles de otras técnicas), y todo se resuelve con los pasos de la teoría: los de la SEC (apartado 2.3), los del MALDI y el ESI (apartado 3) y los del DLS (apartado 4.3). Las soluciones están en el apartado 7, con esos mismos pasos. Hazlos antes que los de examen.
 
 ##### P1 · Citocromo c acetil-mimético: MALDI-TOF
 
@@ -591,54 +589,43 @@ La **porfobilinógeno desaminasa (PBGD)** humana es una enzima de la síntesis d
 
 **b)** Interprete los paneles B–D. ¿A qué corresponde la diferencia de masa entre picos consecutivos? ¿Qué efecto tiene cada mutación? **(1,25 puntos)**
 
-**c)** ¿Qué indica que, en condiciones desnaturalizantes, se sigan viendo el cofactor y los anillos de sustrato unidos a la proteína? ¿Por qué todos los picos de los mutantes están unos 30 Da por encima de los de la silvestre? **(0,5 puntos)**
+**c)** ¿Qué indica que, en condiciones desnaturalizantes, se sigan viendo el cofactor y los anillos de sustrato unidos a la proteína? **(0,5 puntos)**
 </div>
 
 *Paper:* Bustad, H. J. *et al.* (2021) «Characterization of porphobilinogen deaminase mutants reveals that arginine-173 is crucial for polypyrrole elongation mechanism». *iScience* 24, 102152. DOI 10.1016/j.isci.2021.102152.
 
-##### P3 · CD2AP: una mutación que rompe oligómeros (SEC, gel nativo y DLS)
+##### P3 · CD2AP: tamaño por DLS
 
 <div class="enun" markdown="1">
-**CD2AP** es una proteína de andamiaje de los podocitos del riñón, con grandes regiones intrínsecamente desordenadas. Tiende a formar oligómeros. La mutación **K301M** se ha encontrado en pacientes con síndrome nefrótico. Un grupo de investigadores quiere saber si la mutación afecta a la oligomerización. Primero analizan las dos proteínas por **cromatografía de exclusión molecular** en una columna Superose 6 (figura 1A; en 1B, superpuestos con los patrones de masa molecular) y por **electroforesis en gel nativo** (figura 1C, a 5 y 12 µM).
+**CD2AP** es una proteína de los podocitos del riñón que tiende a formar oligómeros. La mutación **K301M** se ha encontrado en pacientes con síndrome nefrótico. Para saber si la mutación cambia el tamaño de la proteína, un grupo de investigadores mide por **DLS** la proteína silvestre (A) y el mutante (B). La figura muestra la distribución de radios ponderada por **intensidad**.
 </div>
 
-[[IMG img/emm02/pr_cd2ap_sec.jpg 92% fija]]
-<p class="cap src">Figura 1 del ejercicio. Original: Qadri <i>et al.</i> (2026) <i>Biosci. Rep.</i> 46, BSR20260426, Fig. 2 (CC BY).</p>
+[[IMG img/emm02/pr_cd2ap_ab.jpg 92% fija]]
+<p class="cap src">Figura original: Qadri <i>et al.</i> (2026) <i>Biosci. Rep.</i> 46, BSR20260426, Fig. 4A–B (CC BY).</p>
 
 <div class="enun" markdown="1">
-**a)** Describa brevemente el fundamento de la cromatografía de exclusión molecular e interprete la figura 1. ¿Qué aporta el gel? **(1 punto)**
+**a)** Describa brevemente el fundamento del DLS. **(0,75 puntos)**
 
-Por último, miden por **DLS** la distribución de tamaños ponderada por intensidad (figura 2; A–C en condiciones nativas, D en **urea 8 M**). En el texto, los autores dan un radio hidrodinámico de **54 nm** para la proteína silvestre y de **37 nm** para K301M, con un índice de polidispersión de «**0,285 %**», y dicen que en urea las dos proteínas tienen un radio de 100–120 nm porque están «desplegadas o expandidas».
-</div>
-
-[[IMG img/emm02/pr_cd2ap_dls.jpg 92% fija]]
-<p class="cap src">Figura 2 del ejercicio. Original: Qadri <i>et al.</i> (2026), Fig. 4 (CC BY).</p>
-
-<div class="enun" markdown="1">
-**b)** Describa brevemente el fundamento del DLS e interprete la figura 2. ¿Son coherentes estos radios con lo que se vio en la figura 1? Comente cualquier afirmación de los autores que le parezca incorrecta. **(1 punto)**
+**b)** Interprete la figura. ¿Cuántas poblaciones hay y qué son? ¿En cuál está la mayor parte de la proteína? ¿Afecta la mutación al tamaño? **(1,25 puntos)**
 </div>
 
 *Paper:* Qadri, S. *et al.* (2026) «The K301M mutation impairs the structure and oligomerization of CD2AP: consequences for nephrotic syndrome». *Biosci. Rep.* 46, BSR20260426. DOI 10.1042/BSR20260426.
 
-##### P4 · CysHv: una cistatina que se inactiva al dimerizar (SEC, SDS-PAGE y DLS)
+##### P4 · CysHv: una cistatina que dimeriza (SEC y SDS-PAGE)
 
 <div class="enun" markdown="1">
-Las **cistatinas** son inhibidores de proteasas de cisteína. Un grupo de investigadores purifica **CysHv**, una cistatina de sanguijuela de **12,3 kDa** con dos puentes disulfuro internos, como **monómero activo**. Observan que, al guardarla, pierde actividad, así que estudian su estado de oligomerización:
-- (A) **SEC** de la proteína (0,4 g/L) tras 72 h a 0 °C o a 37 °C. Arriba, los volúmenes de elución de los patrones (en kDa).
-- (B) **Porcentaje de monómero (M) y de dímero (D)** frente al tiempo a 37 °C, a tres concentraciones, calculado a partir de cromatogramas como los de A.
-- (C) **SDS-PAGE** de las muestras incubadas 72 h, en condiciones **reductoras** y **no reductoras**.
-- (D) **DLS** (distribución en número) del monómero y del dímero aislados por SEC.
+Las **cistatinas** son inhibidores de proteasas. Un grupo de investigadores purifica **CysHv**, una cistatina de sanguijuela de **12,3 kDa**, como **monómero**. Al guardarla pierde actividad, así que estudian si cambia su estado de oligomerización:
+- (A) **SEC** de la proteína tras 72 h a 0 °C o a 37 °C. Arriba, los volúmenes de elución de los patrones (en kDa).
+- (B) **SDS-PAGE** de muestras a tres concentraciones incubadas 72 h a 0 °C o 37 °C, en condiciones **reductoras** y **no reductoras**.
 </div>
 
-[[IMG img/emm02/pr_cyshv.jpg 92% fija]]
-<p class="cap src">Figura original: Fessel <i>et al.</i> (2026) <i>Toxins</i> 18, 300, Fig. 2A–D (CC BY; recortados los paneles E y F, de actividad).</p>
+[[IMG img/emm02/pr_cyshv_ac.jpg 86% fija]]
+<p class="cap src">Figura original: Fessel <i>et al.</i> (2026) <i>Toxins</i> 18, 300, Fig. 2A y 2C (CC BY; recortados los demás paneles).</p>
 
 <div class="enun" markdown="1">
-**a)** Explique el fundamento de la SEC e interprete los paneles A y B. ¿Qué especies hay en cada muestra? ¿Qué factores favorecen la dimerización? **(1 punto)**
+**a)** Explique el fundamento de la SEC e interprete el panel A. ¿Qué especies hay en cada muestra? **(1 punto)**
 
-**b)** ¿Está el dímero unido por puentes disulfuro entre las dos cadenas? Razónelo con el panel C. **(1 punto)**
-
-**c)** Describa brevemente el fundamento del DLS e interprete el panel D. Los autores proponen que el dímero se forma por **intercambio de dominios** (*domain swapping*: cada subunidad cede un trozo de su cadena a la otra, así que las dos quedan entrelazadas y forman un dímero **alargado**). ¿Es coherente con el panel D? **(1 punto)**
+**b)** Interprete el panel B. ¿Está el dímero unido por puentes disulfuro entre las dos cadenas? **(1 punto)**
 </div>
 
 *Paper:* Fessel, M. R. *et al.* (2026) «Environment-dependent dimerization as a functional switch in leech cystatin CysHv». *Toxins* 18, 300. DOI 10.3390/toxins18070300.
@@ -646,18 +633,16 @@ Las **cistatinas** son inhibidores de proteasas de cisteína. Un grupo de invest
 ##### P5 · Anticuerpo IgE terapéutico: estabilidad por DLS
 
 <div class="enun" markdown="1">
-**MOv18 IgE** es un anticuerpo terapéutico contra el cáncer. Para comprobar su estabilidad, un grupo de investigadores somete la formulación (1 mg/mL) a **calor** (56 °C durante 24 h; 80 °C durante 15 min) o a un ciclo de **congelación-descongelación (FT)**. Analizan las muestras por **NTA** (*nanoparticle tracking analysis*, que sigue al microscopio las partículas grandes una a una; paneles a y b) y por **DLS** (c: distribución de diámetros ponderada por intensidad, con el valor de cada pico; d: **Z-average** y **PDI**).
+**MOv18 IgE** es un anticuerpo terapéutico contra el cáncer. Para comprobar su estabilidad, un grupo de investigadores somete la formulación a **calor** (56 °C durante 24 h; 80 °C durante 15 min) o a un ciclo de **congelación-descongelación (FT)**, y mide las muestras por **DLS**: (c) distribución de diámetros ponderada por intensidad, con el valor de cada pico; (d) **Z-average** (barras) y **PDI** (puntos azules). *Baseline* es el anticuerpo sin tratar.
 </div>
 
-[[IMG img/emm02/pr_ige_dls.jpg 76% fija]]
-<p class="cap src">Figura original: Considine <i>et al.</i> (2025) <i>mAbs</i> 17, 2512211, Fig. 6 (CC BY).</p>
+[[IMG img/emm02/pr_ige_cd.jpg 62% fija]]
+<p class="cap src">Figura original: Considine <i>et al.</i> (2025) <i>mAbs</i> 17, 2512211, Fig. 6c–d (CC BY).</p>
 
 <div class="enun" markdown="1">
 **a)** Describa el fundamento del DLS y explique qué son el Z-average y el PDI. **(0,75 puntos)**
 
-**b)** Interprete los paneles c y d. ¿Qué le ocurre al anticuerpo con cada tratamiento? **(0,75 puntos)**
-
-**c)** Las muestras calentadas tienen un PDI **menor** que la muestra sin tratar. ¿Quiere decir que están mejor? ¿Qué son los picos de ≈ 1 nm y de más de 1000 nm? **(0,5 puntos)**
+**b)** Interprete la figura. ¿Qué le ocurre al anticuerpo con cada tratamiento? **(1,25 puntos)**
 </div>
 
 *Paper:* Considine, A. *et al.* (2025) «Assessment of biophysical properties of the first-in-class anti-cancer IgE antibody drug MOv18 IgE demonstrates monomeric purity and stability». *mAbs* 17, 2512211. DOI 10.1080/19420862.2025.2512211.
@@ -684,32 +669,21 @@ El pie de figura dice 12 235 y 12 179 Da, y los rótulos del panel, 12 237 y 12 
 
 > **b) Respuesta de 10.** Restando picos consecutivos de la silvestre (B): E<sub>holo</sub> − E<sub>apo</sub> = 39 891,68 − 39 473,57 = **418 Da**, la masa del **cofactor** (dos anillos); ES − E<sub>holo</sub> = **209 Da**, ES<sub>2</sub> − ES = **210 Da** y ES<sub>3</sub> − ES<sub>2</sub> = **209 Da**: cada intermedio tiene **un anillo de sustrato más**, y cada anillo suma ≈ 210 Da (la mitad que el cofactor, que tiene dos). Así que la ESI separa y pesa **cada paso de la reacción**. En la **silvestre** hay sobre todo E<sub>holo</sub> y ES<sub>2</sub>, y algo de ES<sub>3</sub>: la enzima avanza por todos los pasos. **R167W** (C) tiene los mismos intermedios, pero con **más E<sub>holo</sub>** y menos ES<sub>2</sub>: los primeros pasos van **más lentos**. **R173W** (D) tiene casi solo **ES<sub>2</sub>**, sin ES<sub>3</sub>: se queda **atascada** en ES<sub>2</sub>, así que la Arg173 hace falta para añadir el tercer anillo.
 
-> **c) Respuesta de 10.** En condiciones desnaturalizantes la proteína se despliega y **pierde todo lo que va unido de forma no covalente**. Si el cofactor y los anillos siguen ahí, es que están unidos **covalentemente** (a la Cys261). Los picos de los mutantes están ≈ 30 Da por encima en **todos** los intermedios (E<sub>holo</sub>: 39 921 frente a 39 892; ES<sub>2</sub>: 40 340 frente a 40 311): la diferencia está en la **cadena de la proteína**, no en lo que lleva unido. Es lo que cambia la masa al sustituir una **Arg por un Trp**.
+> **c) Respuesta de 10.** En condiciones desnaturalizantes la proteína se despliega y **pierde todo lo que va unido de forma no covalente**. Si el cofactor y los anillos siguen ahí, es que están unidos **covalentemente** (a la Cys261).
 
 Ojo: en el panel C pone «hPGBD» en lugar de «hPBGD»: es una errata.
 
 ### P3 · CD2AP
 
-> **a) Respuesta de 10.** Con los pasos de la SEC:
-> 1. **Qué es:** la SEC separa por **radio hidrodinámico**: lo grande sale antes y lo pequeño después.
-> 2. **Gráfica y referencia:** absorbancia frente a volumen de elución; en 1B, los patrones de masa conocida, y la referencia es la proteína silvestre.
-> 3. **Comparación:** el silvestre sale a **≈ 13 mL**, con un hombro hacia 12 mL, entre los patrones más grandes; K301M sale mucho después, a **≈ 16 mL**: el mutante es **mucho más pequeño**.
-> 4. **Picos:** cada proteína da un pico principal; el hombro del silvestre indica especies aún más grandes.
-> 5. **Masa aparente:** CD2AP es en buena parte **desordenada**, así que sale antes de lo que le tocaría por su masa: no se puede pasar el volumen de elución a número de subunidades.
->
-> El **gel nativo** (sin SDS, las subunidades siguen juntas) lo confirma: el silvestre forma especies muy grandes, que apenas entran en el gel (más a 12 µM), y K301M da bandas más pequeñas. **Conclusión:** la mutación K301M **rompe los oligómeros grandes** de CD2AP.
-
-[[IMG img/emm02/c2_p4_sec.jpg 88%]]
-<p class="cap">Lo que eluye en cada pico (CD2AP dibujada con sus tres dominios SH3 reales, PDB 3U23, unidos por tramos desordenados): el silvestre sale antes porque forma oligómeros grandes; K301M forma oligómeros más pequeños.</p>
+> **a) Respuesta de 10.** (Paso 1.) El **DLS** ilumina la muestra con un láser y mide cómo **fluctúa** la luz dispersada, porque las partículas se mueven por **movimiento browniano**. Con la **función de autocorrelación** se saca el **coeficiente de difusión** (las pequeñas se mueven más rápido) y, con **Stokes-Einstein**, el **radio hidrodinámico**.
 
 > **b) Respuesta de 10.** Con los pasos del DLS:
-> 1. **Qué es:** mide las fluctuaciones de la luz dispersada por el movimiento browniano; de la autocorrelación sale D y, con Stokes-Einstein, el radio hidrodinámico.
-> 2. **Gráfica y referencia:** distribuciones **en intensidad**; A–C en condiciones nativas (silvestre como referencia) y D en urea 8 M.
-> 3. **Tamaños:** las dos proteínas tienen **dos picos**, uno de **≈ 8–10 nm** y otro de **≈ 60–80 nm**. El pequeño son los **oligómeros** que se veían en la SEC; el grande, de muchas decenas de nm, son **agregados**. En **urea**, un pico único a **100–120 nm**, del orden de cientos de nm, son también **agregados**: una cadena desplegada es más grande que plegada, pero no tanto. Los autores dicen que está «expandida», y eso no cuadra.
-> 4. **PDI:** 0,285, sin unidades (no «%»), cerca de 0,3: muestra poco homogénea, como cuadra con los dos picos.
-> 5. **Ponderación:** está **en intensidad**, así que el pico de agregados domina la gráfica aunque sean muy pocos. Los radios de **54 y 37 nm** que dan los autores son los de esos agregados, no los de la proteína mayoritaria.
+> 2. **Gráfica y referencia:** distribución de radios **en intensidad**; la referencia es la silvestre (A).
+> 3. **Tamaños:** las dos tienen **dos poblaciones**. Una de **≈ 8–10 nm**, de pocos nm: es la proteína (sus oligómeros). Otra de **≈ 60–80 nm**, mucho mayor que una proteína: son **agregados**.
+> 5. **Ponderación:** está **en intensidad**, donde lo grande pesa muchísimo (∝ d⁶). El pico grande parece el principal, pero son **muy pocas partículas**: la mayor parte de la proteína está en el pico **pequeño**.
+> 4. **PDI:** no lo dan, pero con dos poblaciones la muestra es **polidispersa**.
 >
-> **Conclusión:** la mayor parte de la proteína son oligómeros de unos 8–10 nm, con unos pocos agregados; K301M es más pequeña, coherente con la figura 1. Errores de los autores: el «%» del PDI, dar como tamaño de la proteína el de los agregados y llamar «expandida» a una proteína agregada en urea.
+> **Efecto de la mutación:** los dos picos de K301M salen **algo más a la izquierda** que los de la silvestre (≈ 8 frente a ≈ 10 nm, y ≈ 60 frente a ≈ 80 nm): el mutante es **algo más pequeño**, forma oligómeros menores. Además su pico pequeño es más alto, así que tiene relativamente **menos agregados**.
 
 [[IMG img/emm02/c2_p4_dls.jpg 88%]]
 <p class="cap">Qué da cada pico del DLS: el pequeño, los oligómeros (la mayoría de la proteína); el grande, unos pocos agregados que, por ser grandes, dispersan casi toda la luz.</p>
@@ -718,46 +692,43 @@ Ojo: en el panel C pone «hPGBD» en lugar de «hPBGD»: es una errata.
 ### P4 · CysHv
 
 [[IMG img/emm02/c2_p5.jpg 80%]]
-<p class="cap">Las dos especies de los paneles A y D (cistatina C humana: monómero, PDB 3GAX; dímero por intercambio de dominios, PDB 1G96). El dímero es alargado, por eso sale algo antes de lo que le tocaría en la SEC y su diámetro en el DLS casi duplica el del monómero.</p>
+<p class="cap">Las dos especies del panel A (cistatina C humana, de la misma familia: monómero, PDB 3GAX; dímero, PDB 1G96).</p>
 
 > **a) Respuesta de 10.** Con los pasos de la SEC:
-> 1. **Qué es:** separa por radio hidrodinámico; lo grande sale antes.
+> 1. **Qué es:** cromatografía **nativa** que separa por **radio hidrodinámico**: lo grande sale antes, lo pequeño después.
 > 2. **Gráfica y referencia:** absorbancia frente a volumen, con los patrones arriba (en kDa); la referencia es la muestra a 0 °C.
-> 3. **Comparación:** a 0 °C sale un pico a **≈ 14,4 mL**, junto al patrón de 13,7 kDa: es el **monómero**. A 37 °C aparece otro **antes**, a **≈ 11,7 mL**, entre los patrones de 29 y 44 kDa: algo del doble de tamaño, el **dímero**.
-> 4. **Picos:** salen **dos picos separados**: hay **dos especies**, monómero y dímero.
-> 5. **Masa aparente:** el dímero sale algo más grande de lo que le tocaría: puede ser alargado.
+> 3. **Comparación:** a 0 °C sale un solo pico a **≈ 14,4 mL**, junto al patrón de 13,7 kDa: es el **monómero** (12,3 kDa). A 37 °C, ese pico baja y aparece otro **antes**, a **≈ 11,7 mL**, entre los patrones de 29 y 44 kDa: unos 25 kDa, el doble del monómero, el **dímero**.
+> 4. **Picos:** dos picos separados, dos especies.
+> 5. **Masa aparente:** la SEC da masa aparente; para confirmarlo se usa la SDS-PAGE (apartado b).
 >
-> En el panel B, el porcentaje de dímero sube con el **tiempo** y con la **concentración** (más a 1,2 que a 0,4 g/L), y en A, con la **temperatura**. **Conclusión:** la dimerización la favorecen la temperatura, la concentración y el tiempo.
+> **Conclusión:** a 0 °C solo hay monómero; a 37 °C, parte de la proteína forma **dímeros**.
 
-> **b) Respuesta de 10.** En condiciones **reductoras** (que rompen los puentes disulfuro) sale **una sola banda** de ≈ 14 kDa en todas las muestras. En condiciones **no reductoras**, casi todo sigue siendo monómero, y solo a 1,2 g/L aparece una banda **muy débil** a ≈ 27–30 kDa. Como la SEC ve hasta un **≈ 48 % de dímero**, la mayor parte del dímero **no está unida por puentes disulfuro**: se separa con el SDS, así que es **no covalente** (encaja con un intercambio de dominios).
+> **b) Respuesta de 10.** La **SDS-PAGE** desnaturaliza con SDS y separa por **masa de cada cadena**. En condiciones **reductoras** (con DTT o β-mercaptoetanol) se rompen los puentes disulfuro; en **no reductoras**, no.
+> - **Reductoras:** una sola banda de ≈ 14 kDa en todas las muestras: es la **cadena** de CysHv.
+> - **No reductoras:** casi todo sigue a la altura del monómero, también en las muestras a 37 °C, que en la SEC tenían dímero. Solo a 1,2 g/L aparece una banda **muy débil** hacia 27–30 kDa.
+>
+> **Conclusión:** si el dímero estuviera unido por puentes S–S, en condiciones no reductoras saldría como una banda fuerte del doble de masa. Como no sale, el SDS lo separa: el dímero es **no covalente**, sin puentes disulfuro entre las cadenas. Solo una parte mínima, a la concentración más alta, lleva un puente disulfuro.
 
-> **c) Respuesta de 10.** Con los pasos del DLS:
-> 1. **Qué es:** fluctuaciones de la luz dispersada → autocorrelación → D → con Stokes-Einstein, el tamaño hidrodinámico.
-> 2. **Gráfica y referencia:** distribución **en número** del monómero y del dímero, aislados por SEC; la referencia es el monómero.
-> 3. **Tamaños:** el monómero, **≈ 2,1 nm**; el dímero, **≈ 3,9 nm**. Los dos son de pocos nm, sin agregados. El dímero mide **casi el doble**: un dímero compacto mediría solo un poco más, así que este es **alargado**, como el que forma el intercambio de dominios. **Sí es coherente.**
-> 4. **PDI:** no lo dan.
-> 5. **Ponderación:** está **en número**, que da tamaños algo menores; por eso los valores salen pequeños. La comparación entre las dos muestras, medidas igual, sí vale.
 
 ### P5 · IgE por DLS
 
 [[IMG img/emm02/c2_p6.jpg 80%]]
 <p class="cap">Lo que hay en cada muestra, con el número de su pico (el anticuerpo se dibuja con la estructura de una IgG, PDB 1IGT, que tiene la misma forma en Y).</p>
 
-> **a) Respuesta de 10.** (Paso 1.) El **DLS** mide las fluctuaciones de la luz dispersada por las partículas que se mueven por **movimiento browniano**. De la **función de autocorrelación** sale el coeficiente de difusión y, con **Stokes-Einstein**, el **diámetro hidrodinámico**. El **Z-average** es el diámetro medio que da el ajuste por cumulantes, ponderado por intensidad. El **PDI** (sin unidades) mide lo ancha que es la distribución: < 0,1 monodispersa; 0,1–0,3, una población algo ancha; > 0,3, polidispersa.
+> **a) Respuesta de 10.** (Paso 1.) El **DLS** mide las fluctuaciones de la luz dispersada por las partículas que se mueven por **movimiento browniano**. De la **función de autocorrelación** sale el coeficiente de difusión y, con **Stokes-Einstein**, el **diámetro hidrodinámico**. El **Z-average** es el diámetro medio que da el ajuste por cumulantes. El **PDI** (sin unidades) mide lo ancha que es la distribución: < 0,1 monodispersa; 0,1–0,3, una población algo ancha; > 0,3, polidispersa.
 
-> **b) Respuesta de 10.**
-> 2. **Gráfica y referencia:** distribución en intensidad, con el valor de cada pico, y Z-average y PDI; la referencia es el anticuerpo **sin tratar**.
-> 3. **Tamaños**, comparados con la referencia (pico a **16,5 nm**, Z ≈ 14 nm):
->    - **56 °C:** el pico pasa a **34,5 nm** (Z ≈ 29 nm), el **doble**: oligómeros o agregados solubles pequeños.
->    - **80 °C:** pico a **29 nm** (Z ≈ 24 nm), y el NTA ve muchas partículas de **50–250 nm**: agregados grandes.
->    - **Congelación-descongelación:** pico a **17,5 nm** (Z ≈ 15 nm), igual que la referencia: el anticuerpo lo aguanta.
+> **b) Respuesta de 10.** Con los pasos del DLS:
+> 2. **Gráfica y referencia:** distribución en intensidad (c) y Z-average y PDI (d); la referencia es el anticuerpo **sin tratar** (*baseline*), con su pico a **16,5 nm** y Z ≈ 14 nm.
+> 3. **Tamaños**, comparados con la referencia:
+>    - **56 °C:** el pico pasa a **34,5 nm** y el Z-average a ≈ 29 nm, el **doble**: el anticuerpo se ha **agregado** (oligómeros pequeños).
+>    - **80 °C:** pico a **29 nm** y Z ≈ 24 nm: también **agregado**.
+>    - **Congelación-descongelación:** pico a **17,5 nm** y Z ≈ 15 nm, casi igual que la referencia: lo **aguanta**.
+>    - Los picos de **≈ 1 nm** son demasiado pequeños para una proteína (ruido o tampón), y los de **> 1000 nm**, polvo o agregados enormes.
+> 4. **PDI:** las calentadas tienen un PDI **más bajo**, pero eso **no** quiere decir que estén mejor: se mira junto al tamaño, y su tamaño se ha duplicado. Simplemente **todo** el anticuerpo ha crecido a la vez.
+> 5. **Ponderación:** en intensidad, los picos de > 1000 nm son muy pocas partículas.
 >
-> **Conclusión:** el calor agrega el anticuerpo; la congelación, no.
+> **Conclusión:** el calor agrega el anticuerpo; la congelación-descongelación, no.
 
-> **c) Respuesta de 10.**
-> 4. **PDI:** **no**, un PDI más bajo no quiere decir que estén mejor. El PDI se mira **junto al tamaño**: las muestras calentadas tienen el doble de tamaño, así que están **agregadas**; solo pasa que **todas** han crecido a la vez y la distribución es más estrecha.
-> 3. **Picos raros:** el de **≈ 1 nm** es demasiado pequeño para una proteína, y más para un anticuerpo que mide ≈ 16 nm: es ruido o algo del tampón. Los de **> 1000 nm** son µm: polvo o agregados muy grandes.
-> 5. **Ponderación:** en intensidad, esos picos grandes parecen pequeños pero corresponden a muy pocas partículas.
 
 # 8.Ejercicios de examen
 
