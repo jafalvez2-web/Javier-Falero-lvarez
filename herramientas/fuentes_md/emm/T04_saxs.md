@@ -383,6 +383,34 @@ Si **no hay estructura**, se puede construir un modelo «desde cero» (**ab init
 **SAXS frente a DLS (los dos miden «tamaño»):** el **DLS** (Tema 2) mide el **radio hidrodinámico R<sub>H</sub>** a partir de lo rápido que **difunde** la partícula; el **SAXS** mide el **R<sub>G</sub>** a partir de cómo **dispersa** los rayos X. Para una esfera compacta, R<sub>G</sub>/R<sub>H</sub> ≈ 0,77; para una molécula alargada o desordenada, el cociente es mayor (valores de referencia). El DLS es más rápido y barato y es muy sensible a los agregados. El SAXS da además la **forma**.
 </div>
 
+## 10.3 Qué verás según cómo esté la proteína
+
+En el SAXS, cada situación de la proteína deja su huella en **las cuatro gráficas a la vez**. Cada fila es un caso: perfil I(q), Guinier, Kratky y P(r), calculados a partir de estructuras reales del PDB, y a la derecha la molécula. En gris discontinuo va la **referencia** con la que se compara: la lisozima plegada (1LYZ) o, en el caso 2, una sola subunidad.
+
+[[IMG img/emm04/c4_saxs_casos1.jpg 100%]]
+
+<p class="cap">Casos 1–3: lisozima (PDB 1LYZ); lectina RSL, una subunidad y el trímero (PDB 2BT9), a la misma concentración en mg/mL; lisozima con un 1 % de agregados.</p>
+
+1. **Globular y compacta:** la I(q) cae y hace una pequeña oscilación; el **Guinier es una recta**; el **Kratky es una campana que vuelve a bajar**; la **P(r) es una campana simétrica** que llega a cero en la D<sub>max</sub>. Es la proteína «buena», plegada y monodispersa.
+2. **Oligómero (trímero):** la **I(0)/c es tres veces mayor** (pesa el triple); la I(q) **cae antes** y el Guinier tiene **más pendiente** (R<sub>G</sub> mayor); la P(r) se va a distancias mayores (D<sub>max</sub> mayor). Sigue siendo compacto: campana en el Kratky.
+3. **Con unos pocos agregados:** la curva **sube a q bajo** y el **Guinier se curva hacia arriba** a la izquierda. El resto de la curva (Kratky) casi no cambia, porque la mayoría de las moléculas siguen bien. El R<sub>G</sub> que sale del Guinier es falso. Si se curvara **hacia abajo**, sería repulsión (muestra muy concentrada, poca sal).
+
+[[IMG img/emm04/c4_saxs_casos2.jpg 100%]]
+
+<p class="cap">Casos 4 y 5: la cadena de la lisozima desplegada al azar (misma masa) y la calmodulina (PDB 1CLL), dos dominios unidos por una hélice larga.</p>
+
+4. **Desplegada o desordenada:** misma I(0) (misma masa), pero **sin oscilaciones**; R<sub>G</sub> mucho mayor (más pendiente en el Guinier); el **Kratky no baja: se queda en meseta**; la P(r) tiene el pico a r pequeño y una **cola larguísima**.
+5. **Alargada, con dos dominios:** R<sub>G</sub> mayor que el de una globular de masa parecida; el Kratky tiene **dos máximos** (o un pico que no vuelve a cero); la P(r) tiene **dos jorobas** y una D<sub>max</sub> mucho mayor.
+
+**Cómo te lo pueden preguntar:**
+
+- «**Explique la técnica y los ejes**»: siempre igual (pasos 1–3 de la receta del apartado 10.2).
+- «**¿Qué le pasa a la proteína con el ligando / la mutación / el tratamiento?**»: compara con la referencia **a q bajo** (¿sube? → más grande: oligomeriza o agrega, casos 2 y 3) y **en la zona media** (¿pierde las oscilaciones? → se despliega, caso 4). Es el EX-1 (la RSLex* con Q7 que sube a q bajo).
+- «**¿Está la muestra en buen estado?**»: el Guinier (caso 3: recta o curvada).
+- «**¿Está plegada?**»: el Kratky (campana frente a meseta, casos 1 y 4).
+- «**¿Qué forma tiene?**»: la P(r) (simétrica, cola o jorobas, casos 1, 4 y 5).
+- «**¿Es un monómero o un oligómero?**»: la I(0)/c comparada con la de un patrón o con la masa de la secuencia (caso 2), y que cuadre con la SEC-MALS (Tema 2).
+
 # 11.Ejercicios de examen resueltos
 
 Aquí solo están las preguntas y apartados de examen que **se pueden contestar con este tema**, resueltos. El SAXS ha salido en **Enero 2025**. Los apartados 1.3–1.5 de esa misma pregunta son de **RMN** y van en el Tema 7.
