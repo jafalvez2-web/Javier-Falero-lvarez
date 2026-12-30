@@ -76,3 +76,43 @@ def fig_tres_cables():
     b.append(rotulo(300, 22, 'Ia: «el músculo se está estirando» (información que VUELVE a la médula)', 9.5, 'middle', '#2b7a2a', 700))
     b.append(rotulo(340, 310, 'α y γ son órdenes que SALEN de la médula; Ia es información que ENTRA en ella.', 10, 'middle', '#333', 700))
     return SVG(680, 318, ''.join(b))
+
+
+def _huso_panel(y, x1, x2, ext, tit, sub, ia, colcen='#f7e27a', notacen='', medcen='centro normal'):
+    """Un huso entre dos «clavos» (x1, x2). ext = longitud de cada extremo contráctil."""
+    b = [rotulo(20, y - 56, tit, 11.5, 'start', '#222', 700), rotulo(20, y - 41, sub, 9.8, 'start', '#444')]
+    # clavos = puntos donde el huso se ancla al músculo
+    for x in (x1, x2):
+        b.append(f'<rect x="{x-7}" y="{y-26}" width="14" height="52" rx="3" fill="#8a8f96"/>')
+    b.append(f'<line x1="{x1}" y1="{y+34}" x2="{x2}" y2="{y+34}" stroke="#9c2a1c" stroke-width="1.4"/>')
+    b.append(f'<line x1="{x1}" y1="{y+29}" x2="{x1}" y2="{y+39}" stroke="#9c2a1c" stroke-width="1.4"/><line x1="{x2}" y1="{y+29}" x2="{x2}" y2="{y+39}" stroke="#9c2a1c" stroke-width="1.4"/>')
+    b.append(rotulo((x1 + x2) / 2, y + 50, f'longitud del músculo (y del huso entero)', 9, 'middle', '#9c2a1c'))
+    a, c1, c2 = x1 + 7, x1 + 7 + ext, x2 - 7 - ext
+    # extremos contráctiles (azules, con rayas)
+    for xa, xb in ((a, c1), (c2, x2 - 7)):
+        b.append(f'<rect x="{xa}" y="{y-11}" width="{xb-xa}" height="22" rx="5" fill="#6c9be0" stroke="#1d4a8c"/>')
+        for k in range(int(xa) + 6, int(xb) - 3, 7):
+            b.append(f'<line x1="{k}" y1="{y-9}" x2="{k}" y2="{y+9}" stroke="#1d4a8c" stroke-width=".8"/>')
+    # centro = sensor (amarillo)
+    b.append(f'<rect x="{c1}" y="{y-9}" width="{c2-c1}" height="18" rx="9" fill="{colcen}" stroke="#a68a12" stroke-width="1.2"/>')
+    b.append(rotulo((c1 + c2) / 2, y + 4, 'sensor' + notacen, 9.5, 'middle', '#6b5a08', 700))
+    # medida del centro
+    b.append(f'<line x1="{c1}" y1="{y-18}" x2="{c2}" y2="{y-18}" stroke="#6b5a08" stroke-width="1"/>')
+    b.append(rotulo((c1 + c2) / 2, y - 22, medcen, 8.8, 'middle', '#6b5a08', 700))
+    # Ia
+    b.append(rotulo(560, y - 12, 'fibra Ia', 9.5, 'start', '#2b7a2a', 700))
+    for i in range(ia):
+        xx = 560 + i * (100 / max(ia, 1))
+        b.append(f'<line x1="{xx:.1f}" y1="{y-2}" x2="{xx:.1f}" y2="{y+14}" stroke="#2b7a2a" stroke-width="1.6"/>')
+    b.append(f'<line x1="560" y1="{y+14}" x2="665" y2="{y+14}" stroke="#2b7a2a" stroke-width=".8"/>')
+    return ''.join(b)
+
+def fig_huso_maleta():
+    b = []
+    b.append(rotulo(340, 18, 'El huso: dos extremos que se contraen (azul, los mueve la γ) y un centro que es el sensor (amarillo)', 10.2, 'middle', '#222', 700))
+    b.append(_huso_panel(115, 60, 500, 90, 'A. Antes de levantar la maleta', 'Músculo relajado. El centro mide lo normal: la Ia dispara a su ritmo.', 5))
+    b.append(_huso_panel(260, 100, 460, 50, 'B. La maleta pesa lo que creías', 'α acorta el músculo (los clavos se acercan) y γ acorta los extremos lo mismo: el centro no cambia.', 5, medcen='centro igual que en A'))
+    b.append(_huso_panel(405, 60, 500, 50, 'C. La maleta pesa MÁS de lo que creías', 'El músculo NO se acorta (los clavos siguen igual de lejos), pero γ sí acorta los extremos: el centro se ESTIRA.', 14, '#ffd24a', ' ¡estirado!', 'centro más largo que en A'))
+    b.append(rotulo(340, 478, 'En C la longitud total no cambia: si los trozos azules se acortan, el amarillo tiene que alargarse.', 9.8, 'middle', '#333', 700))
+    b.append(rotulo(340, 493, 'La Ia dispara mucho más, y la médula manda más fuerza por la motoneurona α.', 9.8, 'middle', '#333', 700))
+    return SVG(680, 502, ''.join(b))
