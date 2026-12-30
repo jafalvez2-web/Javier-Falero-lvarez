@@ -62,6 +62,7 @@ A('''<h3>Estructura</h3>
 <p>Imagina dos células, por ejemplo de una capa epitelial, una al lado de la otra. Para conectarse, sus membranas se acercan muchísimo (yuxtaposición) y en cada membrana hay unas proteínas que forman un poro: los <b>conexones</b>. Un conexón de una membrana se coloca justo enfrente de un conexón de la otra, y los dos poros alineados forman un <b>canal hidrofílico</b> que conecta un citoplasma con el otro. Por eso a esta unión también se la llama <b>unión gap</b> (<i>gap junction</i>, «unión en hendidura»).</p>
 <p><b>¿Cuánto espacio queda entre las dos membranas?</b> Muy poco: unos <b>2 nm</b>. Los autores no dan siempre la misma cifra, pero todos coinciden en lo importante: la distancia entre las dos células es <b>menor que el grosor de una membrana</b>. Están pegadísimas.</p>
 <p><b>Qué pasa por el poro.</b> La señal puede ser eléctrica (iones como K⁺, Na⁺ o Ca²⁺), pero también <b>cualquier molécula de menos de unos 1500 daltons</b>: el ATP, el AMP cíclico, el IP<sub>3</sub>, el GMP cíclico… casi todos los segundos mensajeros. Lo que <b>no</b> puede pasar son las proteínas, que son demasiado grandes. Así que, aunque se llamen «eléctricas», por ellas pasan muchas más cosas que la electricidad.</p>
+<p><b>Qué es un dalton.</b> Es la unidad en la que se mide la masa de las moléculas: un átomo de hidrógeno pesa más o menos 1 dalton. Un ion o el ATP (unos 500 daltons) pesan poco y caben por el poro; una proteína normal pesa decenas de miles de daltons (se escribe en kilodaltons, kDa) y no cabe.</p>
 ''')
 A(fig(F.fig_gap3d(), 'Una sinapsis eléctrica cortada de lado. Arriba la membrana de la célula 1 y abajo la de la célula 2, separadas solo unos 2 nm. Cada pareja de conexones enfrentados forma un canal de agua de citoplasma a citoplasma: por él pasan iones y moléculas pequeñas (AMPc, ATP, IP<sub>3</sub>…), en los dos sentidos; una proteína no cabe.'))
 
@@ -79,11 +80,12 @@ A(fig(F.fig_conexon(), '1: el conexón visto desde arriba; las seis conexinas de
 A('''<h3>Características biofísicas</h3>
 <p><b>1. La señal.</b> Como se ha dicho, puede ser eléctrica o pueden ser moléculas de menos de unos 1500 daltons.</p>
 <p><b>2. Hay retraso sináptico, aunque pequeño.</b> Algunos libros dicen que en la sinapsis eléctrica no hay retraso, pero sí lo hay, y se entiende con lo del tema 10. ¿De qué dependía la constante de longitud λ? De la resistencia axial: cuanto <b>menor es el diámetro</b> del conductor, mayor es la resistencia axial, menor es λ y peor se transmite la señal. Aquí el «conductor» es el poro de los conexones, que es estrechísimo. Así que por ahí la señal va <b>más despacio</b> que por cualquier otro sitio (que por la dendrita o el soma), y eso da un pequeño retraso.</p>
-<p><b>3. Llega más pequeña a la segunda célula.</b> El experimento: se inyecta un pulso de corriente en una célula, sin llegar a disparar un potencial de acción, y se registra el voltaje en las dos células. En la segunda también se ve el cambio de voltaje, pero <b>más pequeño</b>. ¿Por qué? Pensadlo antes de seguir leyendo.</p>
+<p><b>3. Llega más pequeña a la segunda célula.</b> (Dos células unidas por una sinapsis eléctrica se llaman <b>acopladas</b>: lo que le pasa a una le llega a la otra.) El experimento: se inyecta un pulso de corriente en una célula, sin llegar a disparar un potencial de acción, y se registra el voltaje en las dos células. En la segunda también se ve el cambio de voltaje, pero <b>más pequeño</b>. ¿Por qué? Piénsalo antes de seguir leyendo.</p>
 <ul>
 <li>Primera razón: la <b>resistencia axial</b> del poro, que es muchísimo mayor, y hace que la señal ya se reduzca al pasar.</li>
 <li>Segunda razón, muy sencilla: los <b>canales de fuga</b>. De la corriente que se inyecta en la primera célula, una parte se pierde por sus canales de fuga y solo otra parte entra en la segunda célula. No entra toda. Así que la corriente que produce la señal en la segunda célula siempre es menor que la que se inyectó en la primera.</li>
 </ul>
+<p><b>Qué se ve en el dibujo.</b> A la izquierda, las dos células y los tres electrodos: uno inyecta corriente en la célula 1 (I), otro registra su voltaje (V<sub>1</sub>) y el tercero registra el voltaje de la célula 2 (V<sub>2</sub>). A la derecha, tres registros frente al tiempo (eje horizontal, hacia la derecha): arriba, el pulso de corriente inyectado; en medio, V<sub>1</sub>; abajo, V<sub>2</sub>. En los dos registros de voltaje, hacia arriba es que el voltaje sube (la célula se despolariza). La curva de V<sub>2</sub> sube mucho menos que la de V<sub>1</sub>.</p>
 ''')
 A(fig(F.fig_acople(), 'El experimento de las dos células acopladas. Se inyecta un pulso de corriente en la célula 1 y se registra el voltaje en las dos. En la célula 2 la respuesta es más pequeña (y algo más lenta): parte de la corriente se escapa por las fugas de la célula 1 (flechas rojas) y el poro del conexón tiene mucha resistencia.'))
 A('''<p><b>4. Son bidireccionales.</b> Igual que se puede pinchar en la célula 1 y registrar en la 2, se puede pinchar en la 2 y registrar en la 1: la señal pasa en los dos sentidos.</p>
@@ -98,7 +100,7 @@ A('''<h3>Regulación</h3>
 <li><b>El voltaje</b>, en algunas: en las que rectifican.</li>
 <li><b>La fosforilación</b>, en los sitios de la parte citosólica de las conexinas: cambia su conformación y hace que conduzcan más o menos.</li>
 </ul>
-<p><b>¿Por qué se cierra con el pH bajo o con mucho calcio?</b> Porque las dos señales van a generar apoptosis: son señales de una célula que se está muriendo. Cerrando las uniones, esa célula queda aislada y no arrastra a sus vecinas.</p>
+<p><b>¿Por qué se cierra con el pH bajo o con mucho calcio?</b> Porque las dos señales van a generar <b>apoptosis</b> (la muerte celular programada, en la que la célula se desmonta a sí misma): son señales de una célula que se está muriendo. Cerrando las uniones, esa célula queda aislada y no arrastra a sus vecinas.</p>
 ''')
 A('''<h3>Un ejemplo de regulación por fosforilación: los fotorreceptores de los peces</h3>
 <p>En los fotorreceptores de algunos peces, a través de una proteína que ya conocemos del tema 14, la <b>proteína G<sub>s</sub></b>, se activa la <b>adenilil ciclasa</b>, sube el AMPc, se activa la <b>proteína quinasa A</b> (PKA) y esta fosforila a la <b>conexina 36</b> de esos fotorreceptores.</p>
@@ -129,7 +131,7 @@ A('''<h3>Localización y función</h3>
 <li>Si me pongo a correr, necesito glucosa en la sangre. ¿Qué va a generar el simpático en el hígado, glucogénesis o glucogenólisis? <b>Glucogenólisis</b>: romper glucógeno para dar glucosa a la sangre.</li>
 <li>Lo hace a través de una proteína G: la adrenalina sube el AMPc y se pone en marcha la glucogenólisis.</li>
 <li>Pero <b>no todos los hepatocitos están directamente inervados</b>. ¿Cómo responden los que no tienen nervio? El AMPc del hepatocito inervado <b>pasa por la sinapsis eléctrica</b> al de al lado, y también allí se produce la glucogenólisis; e incluso a un tercero.</li>
-<li>La prueba: en un ratón <i>knockout</i> sin las sinapsis eléctricas del hígado, las respuestas fallan. Ante una hipoglucemia, la glucosa sube, pero no hasta el nivel que debería.</li>
+<li>La prueba: en un ratón <i>knockout</i> (un ratón al que se le ha quitado un gen, aquí el de la conexina del hígado, así que no tiene esas sinapsis eléctricas), las respuestas fallan. Ante una <b>hipoglucemia</b> (poca glucosa en sangre), la glucosa sube, pero no hasta el nivel que debería.</li>
 </ol>
 ''')
 A(fig(F.fig_higado(), 'Acoplamiento metabólico en el hígado. Solo el primer hepatocito tiene terminal simpático; la adrenalina sube su AMPc (puntos rojos), que pasa por las sinapsis eléctricas a los hepatocitos vecinos, cada vez en menor cantidad. Todos los que reciben AMPc hacen glucogenólisis y sueltan glucosa a la sangre.'))
@@ -138,7 +140,7 @@ A('''<p>Así que existe un acoplamiento <b>metabólico</b> que no tiene nada que
 ''')
 
 # =====================================================================================
-A('<h2>3.SINAPSIS QUÍMICAS: ESTRUCTURA</h2>\n')
+A('<h2>3.SINAPSIS QUÍMICAS: ESTRUCTURA Y FENÓMENOS PRESINÁPTICOS</h2>\n')
 A('''<h3>Las tres partes</h3>
 <p>La sinapsis química es totalmente distinta. En su visión clásica (luego se verá que hay excepciones) tiene tres partes:</p>
 <ol>
@@ -156,7 +158,7 @@ A('''<h3>Las tres partes</h3>
 <li>El neurotransmisor difunde por la hendidura.</li>
 <li>Se une al receptor y el receptor se abre.</li>
 </ol>
-<p>¿Cuánto creéis que tarda todo esto? Por término medio, unos <b>0,5 ms</b>. Y aun así, para que sea tan poco, todo tiene que estar muy preparado. Interesa que sea rápido: el sistema nervioso es una estructura hecha para llevar la información muy deprisa, y si la sinapsis tardara mucho «se acabó la carrera». En los reflejos del tema 13 había varias sinapsis en serie (la aferente sensorial, una interneurona…): si cada una se retrasara mucho, todo se retrasaría.</p>
+<p>¿Cuánto tarda todo esto? Por término medio, unos <b>0,5 ms</b>. Y aun así, para que sea tan poco, todo tiene que estar muy preparado. Interesa que sea rápido: el sistema nervioso es una estructura hecha para llevar la información muy deprisa, y si la sinapsis tardara mucho «se acabó la carrera». En los reflejos del tema 13 había varias sinapsis en serie (la aferente sensorial, una interneurona…): si cada una se retrasara mucho, todo se retrasaría.</p>
 ''')
 A(fig(F.fig_quimica3d(), 'Una sinapsis química cortada por la mitad. Arriba el terminal presináptico, con sus vesículas y los canales de Ca²⁺ voltaje-dependientes de la zona activa; una vesícula se está fusionando y suelta neurotransmisor a la hendidura (30–50 nm). Abajo, la membrana postsináptica con sus receptores: el del centro tiene el neurotransmisor unido y está abierto. A la derecha, los seis pasos que suman el retraso sináptico.'))
 
@@ -181,7 +183,7 @@ A('''<h3>Diferencias entre sinapsis eléctricas y químicas</h3>
 ''')
 
 # =====================================================================================
-A('<h2>4.FENÓMENOS PRESINÁPTICOS</h2>\n')
+A('<h3>Fenómenos presinápticos</h3>\n<p>Lo que viene ahora es todo lo que pasa en el elemento presináptico: qué molécula cuenta como neurotransmisor, cómo se fabrica, cómo se libera y cómo se retira.</p>\n')
 A('''<h3>Criterios para considerar a una sustancia como neurotransmisor</h3>
 <p>Son las características clásicas de un neurotransmisor. Son bastante obvias:</p>
 <ol>
@@ -240,9 +242,9 @@ A('''<h3>Eliminación del neurotransmisor</h3>
 A(fig(F.fig_eliminacion(), 'Las tres formas de retirar el neurotransmisor de la hendidura: 1, recaptación por un transportador del terminal; 2, difusión fuera de la hendidura; 3, degradación por una enzima, como la acetilcolinesterasa.'))
 
 # =====================================================================================
-A('<h2>5.FENÓMENOS POSTSINÁPTICOS</h2>\n')
+A('<h2>4.FENÓMENOS POSTSINÁPTICOS</h2>\n')
 A('''<h3>Los receptores postsinápticos cambian la permeabilidad</h3>
-''' + NO + '''<p>Al final, lo que hace el neurotransmisor en la célula postsináptica es <b>cambiar su permeabilidad a algún ion</b>: abre (o cierra) canales. Y si cambia la permeabilidad, ya sabemos por Goldman que cambia el potencial de membrana. Con lo visto en el tema 14, hay tres formas de hacerlo:</p>
+''' + NO + '''<p>Al final, lo que hace el neurotransmisor en la célula postsináptica es <b>cambiar su permeabilidad a algún ion</b>: abre (o cierra) canales. Y si cambia la permeabilidad, cambia el potencial de membrana: según la ecuación de Goldman, el voltaje se acerca al potencial de equilibrio del ion que más pasa. Con lo visto en el tema 14, hay tres formas de hacerlo:</p>
 <ul>
 <li><b>A. Receptor ionotrópico:</b> el receptor <b>es</b> el canal. Se une el neurotransmisor y el canal se abre. Es lo más rápido (milisegundos). Por ejemplo, el receptor nicotínico de acetilcolina o el receptor de glutamato tipo AMPA.</li>
 <li><b>B. Receptor metabotrópico con acción directa de la proteína G:</b> el receptor activa una proteína G y una parte de ella (el dímero βγ) abre el canal directamente, como el <b>canal de K⁺ GIRK</b> que abre la acetilcolina en el corazón.</li>
@@ -267,7 +269,8 @@ A('''<h3>Tipos: excitadores e inhibidores</h3>
 </ul>
 ''')
 A(fig(F13b.fig_ppse_ppsi(), 'Un PPSE (despolariza, hacia el umbral), un PPSI (hiperpolariza, lejos del umbral) y los dos a la vez, que se restan.'))
-A('''<p><b>Bases iónicas del PPSE.</b> El receptor excitador típico (el nicotínico, el de glutamato tipo AMPA) es un <b>canal catiónico</b>: deja pasar a la vez Na⁺ y K⁺. Se razona como en el tema 13, con números: E<sub>K</sub> ≈ −75 mV, E<sub>Na</sub> ≈ +55 mV, y la célula en reposo a unos −60 mV.</p>
+A('''<p><b>Qué se ve en el dibujo.</b> Cada viñeta tiene abajo el voltaje en el cono axónico frente al tiempo: hacia arriba, el voltaje sube (despolariza); la línea discontinua roja es el umbral y la gris, el reposo. Los triángulos marcan cuándo llega cada estímulo. Un PPSE es una pequeña subida; un PPSI, una pequeña bajada.</p>
+<p><b>Bases iónicas del PPSE.</b> El receptor excitador típico (el nicotínico, el de glutamato tipo AMPA) es un <b>canal catiónico</b>: deja pasar a la vez Na⁺ y K⁺. Se razona como en el tema 13, con números: E<sub>K</sub> ≈ −75 mV, E<sub>Na</sub> ≈ +55 mV, y la célula en reposo a unos −60 mV.</p>
 <ul>
 <li>A −60 mV el Na⁺ está muy lejos de su equilibrio (+55): tiene una fuerza impulsora enorme hacia dentro.</li>
 <li>El K⁺ está cerca del suyo (−75): sale, pero poco.</li>
@@ -281,14 +284,14 @@ A('''<p><b>Bases iónicas del PPSI.</b> El receptor inhibidor típico (el de GAB
 ''')
 
 # =====================================================================================
-A('<h2>6.CARACTERÍSTICAS FUNCIONALES DE LAS SINAPSIS QUÍMICAS</h2>\n')
+A('<h2>5.CARACTERÍSTICAS FUNCIONALES DE LAS SINAPSIS QUÍMICAS</h2>\n')
 A('''<h3>Direccionalidad y retraso sináptico</h3>
 ''' + NO + '''<p>Dos propiedades que salen directamente de la estructura:</p>
 <ul>
 <li><b>Direccionalidad:</b> la información va <b>solo del elemento presináptico al postsináptico</b>. Si se estimula la célula postsináptica, en la presináptica no se registra nada.</li>
-<li><b>Retraso sináptico:</b> entre el potencial de acción del terminal y el comienzo del potencial postsináptico pasan unos <b>0,5 ms</b>, el tiempo de los seis pasos del apartado 3.</li>
+<li><b>Retraso sináptico:</b> entre el potencial de acción del terminal y el comienzo del potencial postsináptico pasan unos <b>0,5 ms</b>, el tiempo de los seis pasos del punto 3.</li>
 </ul>
-<p><b>Qué se ve en la gráfica.</b> Arriba, el voltaje del terminal presináptico; abajo, el de la célula postsináptica, en el mismo tiempo (la barra mide 1 ms). Entre el pico del potencial de acción y el comienzo del PPSE (líneas rojas) está el retraso sináptico.</p>
+<p><b>Qué se ve en la gráfica.</b> Arriba, el voltaje del terminal presináptico; abajo, el de la célula postsináptica. En los dos, el eje vertical es el voltaje (hacia arriba, despolariza) y el horizontal el tiempo, el mismo para los dos (la barra mide 1 ms). Entre el pico del potencial de acción y el comienzo del PPSE (líneas rojas) está el retraso sináptico.</p>
 ''')
 A(fig(F.fig_retardo(), 'Registro simultáneo en el terminal presináptico (arriba) y en la célula postsináptica (abajo). El PPSE empieza unos 0,5 ms después del potencial de acción presináptico: es el retraso sináptico.'))
 A('''<h3>Sumación temporal y espacial</h3>
@@ -298,6 +301,7 @@ A('''<h3>Sumación temporal y espacial</h3>
 <li><b>Sumación espacial:</b> varias sinapsis distintas se activan a la vez; sus potenciales se suman en el cono axónico. Depende de λ.</li>
 </ul>
 ''')
+A('<p><b>Qué se ve en los dos dibujos.</b> Igual que antes: abajo, el voltaje en el cono axónico frente al tiempo (hacia arriba, despolariza), con el umbral en rojo discontinuo y los triángulos marcando cada estímulo. Cuando la suma llega al umbral, sale el potencial de acción («¡PA!»).</p>')
 A(fig(F13.fig_sumacion_temporal(), 'Sumación temporal: un solo PPSE no llega al umbral; varios seguidos de la misma sinapsis, montados unos encima de otros, sí.'))
 A(fig(F13.fig_sumacion_espacial(), 'Sumación espacial: tres sinapsis distintas activadas casi a la vez suman sus PPSE en el cono axónico y se llega al umbral.'))
 
@@ -322,7 +326,7 @@ A('''<h3>Potenciación postetánica y fatiga sináptica</h3>
 <li><b>Potenciación postetánica:</b> si en vez de dos estímulos se da un <b>tren muy rápido</b> (un «tétanos», por ejemplo 100 estímulos por segundo durante unos segundos), se acumula muchísimo Ca²⁺ en el terminal. Después del tren, las respuestas a estímulos sueltos son mayores durante <b>unos minutos</b>, hasta que el terminal retira ese Ca²⁺. Es lo mismo que la facilitación, pero más grande y más duradero.</li>
 <li><b>Fatiga sináptica:</b> si el tren sigue y sigue, las respuestas acaban <b>bajando</b>. El terminal libera vesículas más deprisa de lo que las repone y se va quedando sin neurotransmisor listo. Es una depresión a corto plazo; con un rato de descanso se recupera.</li>
 </ul>
-<p><b>Qué se ve en las gráficas.</b> A la izquierda, cada barra es el tamaño de un PPSE durante un tren de estímulos: primero suben (facilitación) y luego bajan (fatiga). A la derecha, el tamaño del PPSE (100 % es el inicial) antes y después de un tétanos (franja amarilla): sube mucho y vuelve poco a poco al 100 % en unos minutos.</p>
+<p><b>Qué se ve en las gráficas.</b> A la izquierda, cada barra es un estímulo del tren, en orden de izquierda a derecha, y su altura es el tamaño del PPSE que produce: primero suben (facilitación) y luego bajan (fatiga). A la derecha, cada punto es un PPSE: el eje vertical es su tamaño (100 % es el inicial; hacia arriba, mayor) y el horizontal el tiempo en minutos, antes y después de un tétanos (franja amarilla): sube mucho y vuelve poco a poco al 100 % en unos minutos.</p>
 ''')
 A(fig(F.fig_ptp_fatiga(), 'Izquierda: durante un tren de estímulos, los PPSE primero crecen (facilitación) y después decaen (fatiga sináptica). Derecha: tras un tétanos, los PPSE quedan aumentados durante minutos (potenciación postetánica).'))
 
@@ -334,6 +338,8 @@ A('''<h3>Potenciación y depresión a largo plazo (LTP y LTD)</h3>
 <li>Con una estimulación de <b>baja frecuencia</b> pero larga (por ejemplo, 1 Hz durante 15 min), el PPSE se queda <b>disminuido</b>, por ejemplo al 70 %: <b>depresión a largo plazo (LTD)</b>.</li>
 </ul>
 ''')
+A('''<p><b>Qué se ve en la gráfica.</b> Cada punto es un PPSE provocado con un estímulo suelto. El eje vertical es su tamaño en porcentaje del inicial (100 % = como al principio; hacia arriba, mayor) y el horizontal el tiempo en minutos; el 0 es el momento del acondicionamiento. Los puntos rojos se quedan por encima del 100 % (LTP) y los azules por debajo (LTD), y siguen así hasta el final del registro.</p>
+''')
 A(fig(F.fig_ltp_curva(), 'Tamaño del PPSE (porcentaje del inicial) frente al tiempo. En rojo, tras una estimulación breve de alta frecuencia (franja amarilla), la respuesta se queda aumentada: LTP. En azul, tras una estimulación larga de baja frecuencia (franja azul), se queda disminuida: LTD.'))
 A('''<p><b>El mecanismo de la LTP, paso a paso.</b> La clave es el receptor de glutamato tipo NMDA, que en reposo está tapado por un ion Mg²⁺:</p>
 <ol>
@@ -343,12 +349,12 @@ A('''<p><b>El mecanismo de la LTP, paso a paso.</b> La clave es el receptor de g
 <li>Ese Ca²⁺ activa <b>quinasas</b> (sobre todo la quinasa dependiente de Ca²⁺ y calmodulina, CaMKII), que fosforilan los receptores de glutamato tipo AMPA y hacen que se <b>inserten más</b> en la membrana.</li>
 <li>Con más receptores de glutamato tipo AMPA, el mismo glutamato produce más corriente: la sinapsis se ha <b>potenciado</b>.</li>
 </ol>
-<p><b>Y la LTD, al revés.</b> Con baja frecuencia, la espina se despolariza poco, el Mg²⁺ sale poco y entra <b>poco Ca²⁺</b>, pero durante mucho tiempo. Una subida pequeña y mantenida de Ca²⁺ no activa las quinasas sino <b>fosfatasas</b> (la calcineurina y la proteína fosfatasa 1), que desfosforilan y hacen que se <b>retiren</b> receptores de glutamato tipo AMPA de la membrana. Menos receptores: la sinapsis es menos eficaz. Fíjate en que el mismo ion, el Ca²⁺, decide si la sinapsis se refuerza o se debilita según <b>cuánto</b> entre.</p>
+<p><b>Y la LTD, al revés.</b> Con baja frecuencia, la espina se despolariza poco, el Mg²⁺ sale poco y entra <b>poco Ca²⁺</b>, pero durante mucho tiempo. Una subida pequeña y mantenida de Ca²⁺ no activa las quinasas sino <b>fosfatasas</b> (las enzimas que hacen lo contrario que una quinasa: quitan el fosfato) (la calcineurina y la proteína fosfatasa 1), que desfosforilan y hacen que se <b>retiren</b> receptores de glutamato tipo AMPA de la membrana. Menos receptores: la sinapsis es menos eficaz. Fíjate en que el mismo ion, el Ca²⁺, decide si la sinapsis se refuerza o se debilita según <b>cuánto</b> entre.</p>
 ''')
 A(fig(F.fig_ltp_ltd3d(), 'La misma espina dendrítica en LTP (izquierda) y en LTD (derecha). Con alta frecuencia sale el Mg²⁺ del receptor de glutamato tipo NMDA, entra mucho Ca²⁺, se activa la CaMKII y se insertan más receptores de glutamato tipo AMPA. Con baja frecuencia entra poco Ca²⁺, se activan fosfatasas y se retiran receptores de glutamato tipo AMPA.'))
 
 # =====================================================================================
-A('<h2>7.LO QUE HAY QUE LLEVAR SABIDO</h2>\n')
+A('<h2>6.LO QUE HAY QUE LLEVAR SABIDO</h2>\n')
 A('''<ul>
 <li>Sinapsis: <b>yuxtaposición de dos membranas celulares en la que se transmite información entre dos células</b> (no dice «neurona», porque las eléctricas están en muchas células). Dos tipos: eléctricas y químicas.</li>
 <li>Cajal: <b>contigüidad</b> (doctrina de la neurona) frente a <b>continuidad</b> (teoría reticular). Al final las dos tenían parte de razón: hay sinapsis eléctricas.</li>
