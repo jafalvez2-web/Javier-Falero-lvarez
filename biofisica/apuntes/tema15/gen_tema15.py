@@ -86,8 +86,15 @@ A('''<h3>Características biofísicas</h3>
 ''')
 A(fig(F.fig_acople(), 'Dos células acopladas. La respuesta de la célula 2 es menor (y algo más lenta): parte de la corriente se escapa por las fugas de la célula 1 (flechas rojas) y el poro tiene mucha resistencia.'))
 A('''<ol start="4">
-<li><b>Son bidireccionales:</b> la señal pasa de la 1 a la 2 y de la 2 a la 1. Algunas <b>rectifican</b>: sus conexones son algo sensibles al voltaje y el poro se cierra un poco según qué célula esté más positiva, así que conducen mejor en un sentido. Siguen siendo bidireccionales, pero no igual de bien.</li>
+<li><b>Son bidireccionales.</b> El poro está abierto a los dos citoplasmas, así que la señal puede ir en los dos sentidos: si pinchas e inyectas corriente en la célula 1, la célula 2 cambia de voltaje; y si pinchas en la 2, la que cambia es la 1. En la química no pasa esto: solo un lado tiene vesículas y solo el otro tiene receptores.</li>
 </ol>
+<p><b>Las que rectifican.</b> «Rectificar» quiere decir que un sentido está favorecido: la corriente pasa mejor de la célula 1 a la 2 que de la 2 a la 1. Pasa porque en estas sinapsis los conexones son algo <b>sensibles al voltaje</b>: el poro se estrecha un poco según cuál de las dos células esté más positiva. Como los iones tienen que pasar por el poro, lo que importa es el diámetro que queda libre:</p>
+<ul>
+<li>Si la célula 1 está más positiva que la 2, el poro se queda ancho y la corriente pasa bien de la 1 a la 2.</li>
+<li>Si es la 2 la que está más positiva, el poro se estrecha un poco y la corriente de la 2 a la 1 pasa peor.</li>
+</ul>
+<p>Es como una puerta que se abre bien hacia un lado y cuesta más empujarla hacia el otro: se puede pasar en los dos sentidos, pero no igual de fácil. Por eso <b>siguen siendo bidireccionales</b>, solo que no conducen igual de bien en los dos sentidos. (Qué célula favorece cada sinapsis depende de sus conexones; los sentidos de la lista son un ejemplo.)</p>
+
 ''')
 
 A('''<h3>Regulación</h3>
