@@ -746,3 +746,121 @@ def fig_ltp_ltd3d():
         for j, t in enumerate(txt):
             b.append(sub(cx, 290 + j * 13, t, '#444', 9))
     return SVG(696, 332, ''.join(b))
+
+
+# ---- Pulsos pareados, redibujados de las diapositivas 22 y 23 ----
+from graficas import Graf
+import math as _m
+
+def _psc(t, t0, amp, tr=1.2, td=9.0):
+    """Corriente postsináptica de entrada (negativa) que empieza en t0."""
+    if t < t0:
+        return 0.0
+    u = t - t0
+    pk = (td / tr) ** (tr / (td - tr))
+    norm = (_m.exp(-(tr * _m.log(td / tr) / (td - tr)) * 1 / 1) if False else 1)
+    v = _m.exp(-u / td) - _m.exp(-u / tr)
+    vmax = max(_m.exp(-x / td) - _m.exp(-x / tr) for x in [i * 0.1 for i in range(1, 200)])
+    return -amp * v / vmax
+
+def _par(x0, y0, w, dt, a1, a2, tmax, etiqueta, col='#1d4a8c'):
+    b = []
+    g = Graf(x0, y0 + 22, w, 62, 0, tmax, -1.25, 0.12)
+    t1 = 6
+    # línea de estímulos (arriba)
+    ys = y0 + 8
+    b.append(linea(x0, ys, x0 + w, ys, '#555', 1))
+    for t in (t1, t1 + dt):
+        x = g.X(t)
+        b.append(f'<path d="M{x-2:.1f},{ys} l2,-7 l2,10 l2,-3" fill="none" stroke="#555" stroke-width="1"/>')
+    # respuesta: suma de las dos corrientes
+    g.curva(lambda t: _psc(t, t1 + 0.6, a1) + _psc(t, t1 + dt + 0.6, a2), n=400, color=col, w=1.8)
+    b.append(g.svg())
+    b.append(rotulo(x0 + w + 50, y0 + 50, etiqueta, 9, 'start', '#333'))
+    return ''.join(b)
+
+def fig_ppr_diapo():
+    """Diapositiva 22: tres parejas de estímulos con intervalos distintos y la gráfica del PPR."""
+    b = []
+    b.append(rotulo(20, 16, 'A. Dos estímulos (arriba) y la corriente postsináptica (abajo; hacia abajo = entra)', 10, 'start', '#222', 700))
+    b.append(_par(30, 26, 250, 3, 0.55, 0.62, 60, 'intervalo muy corto (≈ 3 ms): la 2.ª sale casi el doble'))
+    b.append(_par(30, 120, 250, 20, 0.6, 0.66, 90, 'intervalo de 20 ms: la 2.ª, un poco mayor'))
+    b.append(_par(30, 214, 250, 40, 0.75, 0.72, 90, 'intervalo de 40 ms: las dos iguales'))
+    # escala
+    b.append(linea(300, 70, 300, 100, '#333', 1.4) + rotulo(305, 104, '100 pA', 8.5, 'start', '#333'))
+    g = Graf(80, 346, 300, 100, 0, 100, 0, 2.1)
+    g.ejes('intervalo entre los dos estímulos (ms)', 'PPR = 2.ª respuesta ÷ 1.ª respuesta', flechas=True)
+    g.ticks_x([0, 20, 40, 60, 80, 100]).ticks_y([0, 1, 2])
+    g.guia(y=1, x=100, color='#999', dash='3 3')
+    pts = [(3, 1.8), (10, 1.3), (20, 1.02), (40, 0.92), (100, 1.05)]
+    g.curva(lambda x: None, color='#c0392b')
+    g.raw('<polyline points="' + ' '.join(f'{g.X(x):.1f},{g.Y(y):.1f}' for x, y in pts) + '" fill="none" stroke="#c0392b" stroke-width="1.6"/>')
+    g.puntos(pts, '#c0392b', 3.6)
+    g.texto(30, 1.75, 'PPR > 1: facilitación', 9.5, 'start', '#c0392b', 700)
+    g.texto(55, 1.12, 'PPR = 1: las dos iguales', 9.5, 'start', '#666')
+    b.append(rotulo(20, 312, 'B. Cuánto mayor es la 2.ª respuesta según el intervalo', 10, 'start', '#222', 700))
+    b.append(g.svg())
+    return SVG(690, 478, ''.join(b))
+
+def fig_pulsos_diapo():
+    """Diapositiva 23: facilitación y depresión en pulsos pareados frente al intervalo."""
+    b = []
+    b.append(rotulo(170, 16, 'Facilitación en pulsos pareados', 11, 'middle', '#c0392b', 700))
+    b.append(rotulo(520, 16, 'Depresión en pulsos pareados', 11, 'middle', '#1d4a8c', 700))
+    # trazos de ejemplo
+    b.append(_par(40, 26, 260, 45, 0.35, 0.95, 110, '', '#c0392b'))
+    b.append(rotulo(170, 128, 'I₁ pequeña, I₂ mucho mayor', 9, 'middle', '#c0392b'))
+    b.append(_par(390, 26, 260, 45, 1.0, 0.6, 110, '', '#1d4a8c'))
+    b.append(rotulo(520, 128, 'I₁ grande, I₂ menor', 9, 'middle', '#1d4a8c'))
+    # facilitación: (I2-I1)/I1 frente a Δt (ms)
+    g = Graf(55, 160, 250, 120, 0, 2000, 0, 2.3)
+    g.ejes('Δt entre estímulos (ms)', 'facilitación = (I₂ − I₁) ÷ I₁')
+    g.ticks_x([0, 500, 1000, 1500, 2000]).ticks_y([0, 1, 2])
+    g.curva(lambda x: 0.15 + 1.85 * _m.exp(-x / 170), color='#c0392b', w=2)
+    g.puntos([(5, 2.1), (20, 1.75), (40, 1.65), (60, 1.5), (100, 1.3), (200, 0.78), (300, 0.6), (400, 0.3), (500, 0.24), (650, 0.1), (800, 0.22), (1000, 0.19), (1500, 0.22), (2000, 0.15)], '#c0392b', 3)
+    g.texto(700, 0.45, '0 = las dos iguales', 9, 'start', '#666')
+    b.append(g.svg())
+    # depresión: I2/I1 frente a Δt (s)
+    h = Graf(405, 160, 250, 120, 0, 10, 0.5, 1.05)
+    h.ejes('Δt entre estímulos (s)', 'I₂ ÷ I₁')
+    h.ticks_x([0, 5, 10]).ticks_y([0.5, 1.0], fmt=lambda v: f'{v:.1f}'.replace('.', ','))
+    h.curva(lambda x: 1 - 0.38 * _m.exp(-x / 3.0), color='#1d4a8c', w=2)
+    h.puntos([(0, 0.62), (0.5, 0.66), (1, 0.69), (1.5, 0.72), (2, 0.78), (2.5, 0.8), (3, 0.83), (4, 0.88), (6, 0.9), (8, 0.94), (10, 0.98)], '#1d4a8c', 3)
+    h.texto(6, 0.75, '1 = las dos iguales', 9, 'start', '#666')
+    b.append(h.svg())
+    return SVG(690, 318, ''.join(b))
+
+
+def _epp(t, t0, amp, tr=0.25, td=1.6):
+    if t < t0:
+        return 0.0
+    u = t - t0
+    vmax = max(_m.exp(-x / td) - _m.exp(-x / tr) for x in [i * 0.02 for i in range(1, 300)])
+    return amp * (_m.exp(-u / td) - _m.exp(-u / tr)) / vmax
+
+def fig_ptp_diapo():
+    """Diapositiva 21: facilitación con estímulos repetidos y potenciación postetánica."""
+    b = []
+    b.append(rotulo(165, 16, 'Facilitación', 11, 'middle', '#c0392b', 700))
+    b.append(rotulo(500, 16, 'Potenciación postetánica', 11, 'middle', '#c0392b', 700))
+    g = Graf(30, 40, 270, 150, 0, 16, -0.05, 1.6)
+    amps = [0.12, 0.22, 0.38, 0.55, 0.72, 0.85, 0.98]
+    g.curva(lambda t: sum(_epp(t, 1.5 + 1.8 * i, a) for i, a in enumerate(amps)), n=600, color='#1d4a8c', w=1.8)
+    b.append(g.svg())
+    b.append(linea(26, 172, 26, 188, '#333', 1.2) + rotulo(22, 184, '1 mV', 8.5, 'end', '#333'))
+    b.append(linea(30, 196, 60, 196, '#333', 1.2) + rotulo(45, 208, '3 ms', 8.5, 'middle', '#333'))
+    b.append(rotulo(165, 228, 'estímulos seguidos: cada potencial', 9, 'middle', '#333'))
+    b.append(rotulo(165, 240, 'sale más alto que el anterior', 9, 'middle', '#333'))
+    filas = [('antes del tétanos', 0.18), ('antes del tétanos', 0.18), ('4 s después', 1.0), ('8 s después', 0.85), ('14 s después', 0.7), ('27 s después', 0.5)]
+    for i, (t, a) in enumerate(filas):
+        y0 = 34 + i * 36
+        h = Graf(440, y0, 190, 30, 0, 12, -0.05, 1.05)
+        h.curva(lambda x, a=a: _epp(x, 1.5, a, 0.3, 2.2), n=200, color='#c0392b', w=1.8)
+        b.append(h.svg())
+        b.append(rotulo(432, y0 + 26, t, 9, 'end', '#444'))
+    b.append(linea(380, 104, 380, 248, '#666', 1) + f'<path d="M380,252 l-3.5,-7 h7 Z" fill="#666"/>')
+    b.append(f'<text transform="translate(372,180) rotate(-90)" font-size="9" text-anchor="middle" fill="#666" font-family="Lato, sans-serif">tiempo después del tétanos</text>')
+    b.append(linea(600, 262, 640, 262, '#333', 1.2) + rotulo(620, 274, '10 ms', 8.5, 'middle', '#333'))
+    b.append(rotulo(530, 292, 'tras el tétanos, el mismo estímulo da un potencial', 9, 'middle', '#333'))
+    b.append(rotulo(530, 304, 'mucho mayor, que va volviendo poco a poco a lo normal', 9, 'middle', '#333'))
+    return SVG(690, 314, ''.join(b))
