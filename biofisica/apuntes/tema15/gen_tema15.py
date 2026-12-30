@@ -291,9 +291,34 @@ A(fig(F13.fig_sumacion_temporal(), 'Sumación temporal: un PPSE solo no llega al
 A(fig(F13.fig_sumacion_espacial(), 'Sumación espacial: tres sinapsis distintas a la vez suman sus PPSE y llegan al umbral.'))
 
 A('''<h3>Modificaciones funcionales: la sinapsis cambia con el uso</h3>
+<p><b>La idea.</b> Una sinapsis no da siempre la misma respuesta. El mismo potencial de acción en el terminal puede producir un PPSE más grande o más pequeño según <b>cómo se haya usado la sinapsis justo antes</b>. A eso se le llama modificación funcional.</p>
+<p><b>Dónde puede cambiar algo.</b> El tamaño del PPSE depende de dos cosas, y cada una puede cambiar:</p>
+<ul>
+<li><b>Cuánto neurotransmisor suelta el terminal</b>, que depende del Ca²⁺ que haya dentro y de las vesículas listas. Estos cambios son <b>presinápticos</b> y duran poco: de milisegundos a minutos. Son los de <b>corto plazo</b>.</li>
+<li><b>Cuántos receptores tiene la célula postsináptica</b> para recibirlo. Estos cambios son <b>postsinápticos</b> y duran mucho: horas o días. Son los de <b>largo plazo</b>.</li>
+</ul>
+<p><b>Corto plazo (presinápticos).</b> Hay tres:</p>
+<ul>
+<li><b>Facilitación</b> (corto plazo): si se estimula varias veces seguidas, el Ca²⁺ de cada potencial de acción se suma al que quedó del anterior. Con más Ca²⁺ se liberan más vesículas y el PPSE crece.</li>
+<li><b>Potenciación postetánica</b> (corto-medio plazo): es lo mismo, pero tras un tren muy rápido de estímulos (un «tétanos»). Se acumula tanto Ca²⁺ que las respuestas siguen siendo mayores durante un rato después del tren.</li>
+<li><b>Fatiga sináptica</b> (depresión a corto plazo): lo contrario. Si se estimula demasiado, el terminal se queda sin vesículas listas y el PPSE baja.</li>
+</ul>
+<p>Las dos primeras salen de lo mismo: la <b>acumulación de Ca²⁺</b> en el terminal.</p>
+<p><b>Largo plazo (postsinápticos).</b> Aquí lo que cambia es la <b>eficacia sináptica</b>: cuánta respuesta da la célula postsináptica a la misma cantidad de neurotransmisor. Depende de la frecuencia con que se estimuló:</p>
+<ul>
+<li>A <b>alta frecuencia</b> la sinapsis se refuerza: <b>potenciación a largo plazo (LTP)</b>.</li>
+<li>A <b>baja frecuencia</b> se debilita: <b>depresión a largo plazo (LTD)</b>.</li>
+</ul>
+<p><b>Qué se ve en la diapositiva.</b></p>
+<ul>
+<li><b>Facilitation</b> (abajo a la izquierda): voltaje (hacia arriba, despolariza) frente al tiempo. Se dan estímulos seguidos y cada potencial postsináptico sale más alto que el anterior. Las escalas son 1 mV y 3 ms.</li>
+<li><b>Posttetanic potentiation</b> (en medio): cada línea es un potencial postsináptico suelto. Arriba, dos antes del tétanos, pequeños. Debajo, los registrados 4, 8, 14 y 27 s después del tétanos: mucho más grandes, y van bajando poco a poco. (Los llama EPP, potenciales de placa motora: son los potenciales postsinápticos excitadores del músculo.)</li>
+<li><b>El dibujo de la espina dendrítica</b> (derecha): el glutamato abre el receptor NMDA, entra Ca²⁺ y activa quinasas (<i>kinases</i>), que hacen dos cosas: (1) fosforilan (PO<sub>4</sub>) los receptores AMPA que ya había, y (2) meten receptores AMPA nuevos en la membrana. Más receptores AMPA, más respuesta: es la LTP.</li>
+</ul>
 <table class="tb"><tr><th>Corto plazo (presinápticos)</th><th>Largo plazo (postsinápticos)</th></tr>
-<tr><td>Más respuesta por <b>acumulación de Ca²⁺</b> en el terminal: <b>facilitación</b> y <b>potenciación postetánica</b></td><td><b>Potenciación a largo plazo</b> (LTP), con alta frecuencia, y <b>depresión a largo plazo</b> (LTD), con baja frecuencia</td></tr>
-<tr><td><b>Fatiga sináptica:</b> depresión a corto plazo</td><td></td></tr></table>
+<tr><td>Más respuesta por <b>acumulación de Ca²⁺</b> en el terminal: <b>facilitación</b> y <b>potenciación postetánica</b></td><td><b>LTP</b> con alta frecuencia y <b>LTD</b> con baja frecuencia: cambia la eficacia sináptica</td></tr>
+<tr><td><b>Fatiga sináptica:</b> depresión a corto plazo, por falta de vesículas</td><td></td></tr></table>
+<p>En los apartados siguientes se ve cada uno con su experimento.</p>
 ''')
 A('''<h3>Facilitación y depresión de pulso par</h3>
 <p>Se dan <b>dos estímulos seguidos</b> y se compara la respuesta a cada uno.</p>
