@@ -58,7 +58,7 @@ A('<h2>2.SINAPSIS ELÉCTRICAS</h2>\n')
 A('''<h3>Estructura</h3>
 <p>Dos células (por ejemplo, de una capa epitelial) acercan muchísimo sus membranas, y cada una pone una proteína que forma un poro, el <b>conexón</b>. Dos conexones enfrentados forman un <b>canal hidrofílico</b> que une los dos citoplasmas. Por eso también se llama <b>unión gap</b> (<i>gap junction</i>, «unión en hendidura»). Los conexones se ven con microscopía electrónica de transmisión.</p>
 <ul>
-<li><b>Separación:</b> unos <b>2 nm</b>, menos que el grosor de una membrana (los autores no dan todos la misma cifra, pero en eso coinciden).</li>
+<li><b>Separación:</b> unos <b>2 nm</b>, menos que el grosor de una membrana (los autores no dan todos la misma cifra, pero en eso coinciden). En el dibujo de clase cada membrana mide unos 42 Å, el hueco entre ellas unos 35 Å y el conjunto unos 87 Å (1 nm = 10 Å).</li>
 <li><b>Qué pasa:</b> iones (K⁺, Na⁺, Ca²⁺) y <b>cualquier molécula de menos de unos 1500 daltons</b> (ATP, AMPc, IP<sub>3</sub>, GMPc: casi todos los segundos mensajeros). Las <b>proteínas no</b>, que son demasiado grandes. El dalton es la unidad de masa de las moléculas: el ATP pesa unos 500 daltons y una proteína, decenas de miles (kilodaltons, kDa).</li>
 </ul>
 ''')
@@ -105,12 +105,18 @@ A('''<h3>Regulación</h3>
 <li><b>Voltaje</b>, solo en las que rectifican. Sus conexones son algo sensibles al voltaje: según la diferencia de voltaje entre las dos células, el poro se estrecha un poco y conduce peor en ese sentido.</li>
 <li><b>Fosforilación.</b> Una quinasa pone fosfatos en la parte citosólica de las conexinas; eso cambia su forma y hace que conduzcan más o menos (el ejemplo de los peces de abajo).</li>
 </ul>
+<p>En el dibujo de la regulación, las bolitas «S» (Ca²⁺, IP<sub>3</sub>, AMPc) cruzan de la célula 1 a la 2, y la «L» (una proteína) no cabe. Los canales de distintos colores son conexones hechos de conexinas distintas.</p>
 <p><b>¿Por qué se cierra con pH bajo o Ca²⁺ alto?</b> Son señales de <b>apoptosis</b> (muerte celular programada). Cerrando las uniones, la célula que se muere queda aislada y no arrastra a sus vecinas.</p>
 ''')
-A('''<h3>Un ejemplo de regulación por fosforilación: los fotorreceptores de los peces</h3>
+A('''<h3>Regulación desde el exterior celular: los fotorreceptores de los peces</h3>
 <p><b>De noche</b>: proteína G<sub>s</sub> → adenilil ciclasa → AMPc → PKA → <b>fosforila la conexina 36</b> → los fotorreceptores quedan <b>acoplados</b>. <b>De día</b> el acoplamiento es unas <b>diez veces menor</b>.</p>
 <p><b>Para qué:</b> de noche, cada fotorreceptor suma su señal con la de sus vecinos y el pez ve con poca luz, aunque más borroso. De día se desacoplan y ve con más definición. Algo parecido se verá entre conos y bastones, aunque por otro motivo.</p>
-<p>El mecanismo real es más complejo (la adenosina participa de día y de noche), pero la idea que hay que quedarse es esta:</p>
+<p><b>Quién da la orden desde fuera.</b> Son dos moléculas del exterior, la <b>adenosina</b> y la <b>dopamina</b>, a través de receptores acoplados a proteína G. Todas acaban en la misma enzima, la <b>adenilil ciclasa</b> (en el dibujo, AC):</p>
+<ul>
+<li><b>De noche</b> manda la adenosina sobre el <b>receptor de adenosina A<sub>2a</sub></b>, que va por G<sub>s</sub> y <b>activa</b> la adenilil ciclasa: sube el AMPc, la PKA fosforila la conexina 36 (Cx36) y las células se acoplan.</li>
+<li><b>De día</b> mandan el <b>receptor de dopamina D<sub>4</sub></b> y el <b>receptor de adenosina A<sub>1</sub></b>, que van por G<sub>i</sub> e <b>inhiben</b> la adenilil ciclasa: baja el AMPc. Además, una <b>fosfatasa</b> (en el dibujo, PPase) quita los fosfatos de la conexina 36, y las células se desacoplan.</li>
+</ul>
+<p>Entre la noche y el día el acoplamiento cambia al menos diez veces. En clase se dijo que el mecanismo es más complejo (la adenosina participa de día y de noche), pero la idea que hay que quedarse es esta:</p>
 <p><b>fosforilando las conexinas se regula cuánto se conectan las células, y eso cambia la función</b>.</p>
 ''')
 A(fig(F.fig_peces(), 'Fotorreceptores de pez. De noche, G<sub>s</sub> → AMPc → PKA fosforila la conexina 36 y quedan acoplados. De día el acoplamiento es unas diez veces menor.'))
@@ -197,18 +203,21 @@ A('''<h3>Sustancias propuestas como neurotransmisores</h3>
 A('''<h3>Síntesis y almacenamiento</h3>
 <p>Depende de dónde haya ribosomas, y solo hay en el soma:</p>
 <ul>
-<li><b>Neuropéptidos:</b> son proteínas, así que se fabrican en el <b>retículo endoplásmico rugoso del soma</b>, pasan por el <b>Golgi</b> y viajan en <b>vesículas grandes</b> por el axón (transporte axónico, por los microtúbulos). El terminal no puede fabricar más: tienen que llegar del soma.</li>
-<li><b>Aminoácidos y aminas:</b> se fabrican <b>en el propio terminal</b>, con enzimas que vinieron del soma y un precursor captado del medio. Un transportador los mete en <b>vesículas pequeñas</b>. Así el terminal repone rápido.</li>
+<li><b>Neuropéptidos:</b> son proteínas, así que se fabrican en el soma. En el dibujo de clase: (1) en el <b>retículo endoplásmico rugoso</b> se fabrica un <b>péptido precursor</b>; (2) en el <b>aparato de Golgi</b> se corta y queda el <b>neurotransmisor peptídico activo</b>; (3) se empaqueta en <b>gránulos de secreción</b> (vesículas grandes); (4) viajan por el axón hasta el terminal (transporte axónico, por los microtúbulos). El terminal no puede fabricar más: tienen que llegar del soma.</li>
+<li><b>Aminoácidos y aminas:</b> se fabrican <b>en el propio terminal</b>, con enzimas que vinieron del soma: <b>molécula precursora</b> → (<b>enzima sintética</b>) → <b>molécula del neurotransmisor</b> → (<b>proteína transportadora</b>) → dentro de una <b>vesícula sináptica</b> pequeña. Así el terminal repone rápido.</li>
 </ul>
 ''')
 A(fig(F.fig_sintesis(), 'Izquierda: neuropéptidos, fabricados en el retículo rugoso y el Golgi del soma, viajan en vesículas grandes. Derecha: en el terminal, una enzima fabrica el neurotransmisor a partir de un precursor y se guarda en vesículas pequeñas.'))
 
-A('''<h3>Liberación</h3>
+A('''<h3>Liberación del neurotransmisor: mecanismo</h3>
+<p>En el dibujo de clase (izquierda) hay tres vesículas, cada una en un estado:</p>
 <ol>
-<li><b>Acercamiento:</b> las vesículas pasan de <b>reserva</b> (unidas al citoesqueleto, lejos) a <b>ancladas</b> en la <b>zona activa</b>, junto a los canales de Ca²⁺ voltaje-dependientes.</li>
-<li><b>Fusión:</b> llega el potencial de acción, se abren esos canales y entra mucho Ca²⁺ (fuera hay unas 10 000 veces más, tema 14). El Ca²⁺ dispara la fusión de las vesículas ancladas con la membrana y sueltan el neurotransmisor: <b>exocitosis</b>.</li>
+<li><b>Vesícula 1, de reserva.</b> Está atada a la <b>actina</b> (los filamentos del citoesqueleto) por una proteína de la vesícula, la <b>sinapsina I</b>. Así queda sujeta lejos de la membrana y no se puede liberar.</li>
+<li><b>Vesícula 2, anclada.</b> Se ha soltado de la actina y se ha pegado a la membrana en un <b>sitio de anclaje</b> de la zona activa, justo al lado de un <b>canal de Ca²⁺</b> voltaje-dependiente. Está lista.</li>
+<li><b>Vesícula 3, fusionándose.</b> Llega el potencial de acción y el canal de Ca²⁺ se abre (<b>canal de calcio abierto</b>). Entra mucho Ca²⁺ (fuera hay unas 10 000 veces más, tema 14) justo al lado, y las proteínas de la vesícula y de la membrana forman el <b>complejo de fusión</b>, que une las dos membranas: la vesícula se abre a la hendidura y suelta el neurotransmisor (<b>exocitosis</b>).</li>
 </ol>
-<p>Tienen que estar ya ancladas porque en 0,5 ms no da tiempo a que una vesícula venga de lejos. Las proteínas que lo hacen (las SNARE: sinaptobrevina, sintaxina y SNAP-25, y el sensor de Ca²⁺, la sinaptotagmina) se ven en el tema 17.</p>
+<p>Resumido en las dos frases de la diapositiva: <b>acercamiento de las vesículas desde posiciones de reserva a la posición de anclada a la membrana</b>, y <b>fusión con la membrana citoplasmática</b>. Tienen que estar ya ancladas porque en 0,5 ms no da tiempo a que una vesícula venga de lejos. Las proteínas del complejo de fusión (las SNARE: sinaptobrevina, sintaxina y SNAP-25, y el sensor de Ca²⁺, la sinaptotagmina) se ven en el tema 17.</p>
+<p><b>La transmisión completa</b> (dibujo de la derecha de la diapositiva, siete pasos): (1) llega el potencial de acción al terminal; (2) se abre el canal de Ca²⁺ voltaje-dependiente; (3) entra Ca²⁺; (4) exocitosis del neurotransmisor; (5) el neurotransmisor abre los receptores-canal de la neurona postsináptica y pasan iones; (6) la neurona postsináptica se despolariza; (7) si llega al umbral, dispara su propio potencial de acción.</p>
 ''')
 A(fig(F.fig_liberacion(), '1: vesículas de reserva. 2: vesícula anclada en la zona activa. 3: llega el potencial de acción y entra Ca²⁺. 4: la vesícula se fusiona y suelta el neurotransmisor.'))
 
@@ -245,6 +254,7 @@ A('''<h3>Potenciales postsinápticos</h3>
 <li><b>Potencial postsináptico excitador (PPSE):</b> despolariza, acerca al umbral.</li>
 <li><b>Potencial postsináptico inhibidor (PPSI):</b> hiperpolariza (o sujeta el voltaje cerca del reposo), aleja del umbral.</li>
 </ul>
+<p>En la diapositiva, el experimento es una neurona con dos terminales encima: uno excitador (Pre 1) y otro inhibidor (Pre 2). Si se estimula el Pre 1, en la neurona aparecen PPSE (hacia arriba); si se estimula el Pre 2, PPSI (hacia abajo); y si se estimulan los dos, se restan.</p>
 <p><b>Qué se ve en el dibujo.</b> Abajo de cada viñeta, el voltaje en el cono axónico frente al tiempo (hacia arriba, despolariza); en rojo discontinuo el umbral, en gris el reposo; los triángulos son los estímulos.</p>
 ''')
 A(fig(F13b.fig_ppse_ppsi(), 'Un PPSE (sube hacia el umbral), un PPSI (baja) y los dos a la vez, que se restan.'))
@@ -289,27 +299,27 @@ A('''<h3>Facilitación y depresión de pulso par</h3>
 <p>Se dan <b>dos estímulos seguidos</b> y se compara la respuesta a cada uno.</p>
 <ul>
 <li><b>Facilitación:</b> la segunda es <b>mayor</b>. Al Ca²⁺ nuevo se le suma el <b>Ca²⁺ residual</b> del primer estímulo, que la bomba Ca²⁺ ATPasa de membrana (PMCA) y el intercambiador Na⁺/Ca²⁺ (NCX) aún no han retirado, y se liberan más vesículas. Cuanto más juntos los estímulos, más facilitación; a unos 100 ms ya casi no hay.</li>
-<li><b>Depresión de pulso par:</b> la segunda es <b>menor</b>. Pasa en sinapsis que gastan casi todas sus vesículas ancladas con el primer estímulo.</li>
+<li><b>Depresión de pulso par:</b> la segunda es <b>menor</b>. Pasa en sinapsis que gastan casi todas sus vesículas ancladas con el primer estímulo. Se recupera al separar los estímulos: en la diapositiva hacen falta unos segundos (hasta unos 10 s) para que la segunda respuesta vuelva a ser igual que la primera.</li>
 </ul>
 <p><b>Qué se ve en las gráficas.</b> Izquierda y centro: corrientes postsinápticas (hacia abajo = entrada) a los dos estímulos (triángulos). Derecha: segunda respuesta dividida entre la primera, según el tiempo entre estímulos: cerca de 2 con intervalos cortos y casi 1 a los 100 ms.</p>
 ''')
 A(fig(F.fig_pulso_par(), 'Izquierda: facilitación (Ca²⁺ residual). Centro: depresión (faltan vesículas listas). Derecha: la facilitación baja al separar los estímulos.'))
 A('''<h3>Potenciación postetánica y fatiga sináptica</h3>
 <ul>
-<li><b>Potenciación postetánica:</b> tras un <b>tren muy rápido</b> («tétanos», por ejemplo 100 estímulos por segundo) se acumula mucho Ca²⁺ y las respuestas quedan mayores <b>unos minutos</b>. Es una facilitación más grande y más larga.</li>
+<li><b>Potenciación postetánica:</b> tras un <b>tren muy rápido</b> («tétanos», por ejemplo 100 estímulos por segundo) se acumula mucho Ca²⁺ y las respuestas quedan mayores durante un tiempo (corto-medio plazo). En la diapositiva se ven los potenciales antes del tren (pequeños) y a los 4, 8, 14 y 27 s después: siguen siendo mayores y van bajando poco a poco; según la sinapsis, dura de segundos a minutos. Es una facilitación más grande y más larga.</li>
 <li><b>Fatiga sináptica:</b> si el tren sigue, las respuestas <b>bajan</b> porque el terminal gasta vesículas más rápido de lo que las repone. Se recupera con descanso.</li>
 </ul>
 <p><b>Qué se ve en las gráficas.</b> Izquierda: cada barra es un estímulo del tren, en orden, y su altura el tamaño del PPSE. Derecha: cada punto es un PPSE; vertical, su tamaño (100 % = el inicial); horizontal, el tiempo en minutos, con el tétanos en la franja amarilla.</p>
 ''')
-A(fig(F.fig_ptp_fatiga(), 'Izquierda: durante el tren, los PPSE crecen (facilitación) y luego caen (fatiga). Derecha: tras el tétanos quedan aumentados unos minutos (potenciación postetánica).'))
+A(fig(F.fig_ptp_fatiga(), 'Izquierda: durante el tren, los PPSE crecen (facilitación) y luego caen (fatiga). Derecha: tras el tétanos quedan aumentados un tiempo, de segundos a minutos según la sinapsis (potenciación postetánica).'))
 
 A('''<h3>Potenciación y depresión a largo plazo (LTP y LTD)</h3>
-<p>Duran <b>horas o días</b> y son la base celular del <b>aprendizaje y la memoria</b>. Ejemplo: una sinapsis de glutamato del hipocampo, con el receptor de glutamato tipo AMPA y el receptor de glutamato tipo NMDA (tema 13).</p>
+<p>Duran <b>horas o días</b> y son la base celular del <b>aprendizaje y la memoria</b>. Ejemplo: una sinapsis de glutamato del hipocampo, con el receptor de glutamato tipo AMPA y el receptor de glutamato tipo NMDA (tema 13). En las diapositivas en inglés, al receptor AMPA lo llaman <i>non-NMDA receptor</i> (receptor no NMDA); y en la gráfica en castellano, la LTP aparece como <b>PLP</b> (potenciación a largo plazo).</p>
 <ul>
 <li><b>Alta frecuencia</b> (por ejemplo, 100 Hz durante 1 s): el PPSE queda al 140–150 % durante horas → <b>LTP</b>.</li>
 <li><b>Baja frecuencia</b> larga (por ejemplo, 1 Hz durante 15 min): el PPSE queda al 70 % → <b>LTD</b>.</li>
 </ul>
-<p><b>Qué se ve en la gráfica.</b> Cada punto es un PPSE. Vertical: su tamaño en % del inicial (hacia arriba, mayor). Horizontal: tiempo en minutos; en 0, la estimulación. Rojos por encima del 100 % (LTP), azules por debajo (LTD).</p>
+<p><b>Qué se ve en la gráfica.</b> Cada punto es un PPSE (en la diapositiva, «respuesta postsináptica al choque presináptico»: el estímulo eléctrico que se da al terminal). Primero las «mediciones de referencia», luego la «estimulación de acondicionamiento» (para producir una activación fuerte de los receptores NMDA) y después las «mediciones posteriores al condicionamiento». Vertical: su tamaño en % del inicial (hacia arriba, mayor). Horizontal: tiempo en minutos; en 0, la estimulación. Rojos por encima del 100 % (LTP), azules por debajo (LTD).</p>
 ''')
 A(fig(F.fig_ltp_curva(), 'Tras alta frecuencia (franja amarilla), la respuesta queda aumentada: LTP. Tras baja frecuencia larga (franja azul), queda disminuida: LTD.'))
 A('''<p><b>Mecanismo de la LTP.</b> La clave es el receptor de glutamato tipo NMDA, que en reposo está <b>tapado por Mg²⁺</b>:</p>
@@ -320,7 +330,7 @@ A('''<p><b>Mecanismo de la LTP.</b> La clave es el receptor de glutamato tipo NM
 <li>El Ca²⁺ activa la <b>CaMKII</b> (quinasa dependiente de Ca²⁺ y calmodulina), que fosforila los receptores AMPA y hace que se <b>inserten más</b> en la membrana.</li>
 <li>Más receptores AMPA → más corriente con el mismo glutamato → sinapsis <b>potenciada</b>.</li>
 </ol>
-<p><b>LTD, al revés:</b> con baja frecuencia entra <b>poco Ca²⁺</b> durante mucho tiempo. Eso activa <b>fosfatasas</b> (quitan fosfatos: calcineurina y proteína fosfatasa 1) y se <b>retiran</b> receptores AMPA. Así, el Ca²⁺ decide si la sinapsis se refuerza o se debilita según <b>cuánto</b> entre.</p>
+<p><b>LTD, al revés:</b> con baja frecuencia entra <b>poco Ca²⁺</b> durante mucho tiempo. Eso activa <b>fosfatasas</b> (quitan fosfatos: calcineurina y proteína fosfatasa 1) y se <b>retiran</b> receptores AMPA. En los dos casos hay un <b>paso 5</b>: la CaMKII (en la LTP) o la calcineurina (en la LTD) ponen en marcha la <b>transcripción o la traducción</b> de proteínas nuevas, que son las que mantienen el cambio a largo plazo. Así, el Ca²⁺ decide si la sinapsis se refuerza o se debilita según <b>cuánto</b> entre.</p>
 ''')
 A(fig(F.fig_ltp_ltd3d(), 'LTP (izquierda): sale el Mg²⁺ del receptor NMDA, entra mucho Ca²⁺, la CaMKII inserta más receptores AMPA. LTD (derecha): entra poco Ca²⁺, las fosfatasas retiran receptores AMPA.'))
 
