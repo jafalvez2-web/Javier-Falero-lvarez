@@ -258,18 +258,25 @@ Es lo que pasaba con los surfactantes y la transferrina (Enero 2026, EX-1).
 📌 **Ha salido en examen.** Enero 2026, 1.2: intensidad de fluorescencia del Trp de la apotransferrina frente a la concentración de surfactante (CTAB, TTAB, DTAB y SDS), con su CAC y su CMC (**EX-1**). Enero 2026, 2.5: «¿se podría hacer por fluorimetría?» (**EX-2**). Para practicar: **P1 y P4**.
 </div>
 
-### Los controles: ¿seguro que baja porque se une? <span class="ex">· ha caído en examen</span>
+### Los controles: ¿seguro que el cambio es por la unión? <span class="ex">· ha caído en examen</span>
 
-**El problema.** Ves que la fluorescencia **baja** al añadir el ligando y quieres concluir «se une». Pero la fluorescencia puede bajar por motivos que **no tienen nada que ver con la unión**. Un **control** es un experimento extra que haces para **descartar** cada uno de esos motivos. Así que, cuando en el examen te preguntan «¿qué controles haría?», lo que te piden es: **qué cosas te podrían engañar y cómo comprobarías que no están pasando.**
+**El problema.** El fluorímetro no sabe de dónde viene la luz: solo cuenta **cuánta luz llega al detector** a esa λ. Tú quieres que esa luz sea **solo la del Trp**, y que cambie **solo porque el ligando se une**. Pero hay cosas que cambian la luz que llega al detector **sin que haya unión**: unas la hacen **bajar** y otras la hacen **subir**. Un **control** es un experimento extra que haces para **descartar** cada una. Así que, cuando en el examen te preguntan «¿qué controles haría?», lo que te piden es: **qué cosas te podrían engañar y cómo comprobarías que no están pasando.**
 
-En fluorescencia son siempre las mismas cuatro:
+**A. Cosas que hacen BAJAR la señal sin que haya unión** (te harían creer que se une cuando no):
 
-| Lo que te puede engañar | Por qué cambia la señal sin que haya unión | El control |
+| Lo que te puede engañar | Por qué baja la señal | El control |
 |---|---|---|
-| **1. El ligando emite o dispersa luz** | Si el ligando fluoresce a esas λ, o forma partículas (micelas, nanodiscos, agregados) que desvían luz hacia el detector, esa luz se suma a la del Trp. | Medir **el ligando solo** en tampón, a las mismas concentraciones, y restarlo. |
-| **2. El ligando absorbe la luz** (efecto de **filtro interno**) | Si el ligando absorbe a la λ con la que excitas o a la que emite el Trp, se «come» parte de la luz (dibujo de abajo). Llega menos luz al detector y la señal baja aunque no se una. | Medir la **absorbancia del ligando** a esas λ y corregir; o repetir la valoración con **Trp libre** (NATA), que no tiene dónde unirse: si también baja, es filtro interno y no unión. |
-| **3. La dilución** | Cada vez que añades ligando añades volumen: la proteína se diluye y la señal baja un poco. | Corregir por el volumen añadido, o hacer la misma valoración añadiendo **solo tampón**. |
-| **4. Demasiada proteína** | Si la proteína está muy concentrada, ella misma absorbe la luz y la señal deja de ser proporcional. | Trabajar con la proteína diluida (A < 0,1). |
+| **1. El ligando absorbe la luz** (efecto de **filtro interno**) | Si el ligando absorbe a la λ con la que excitas o a la que emite el Trp, se «come» parte de la luz (dibujo de abajo). Llega menos luz al detector, aunque el ligando esté suelto. | Medir la **absorbancia del ligando** a esas λ y corregir; o repetir la valoración con **Trp libre** (NATA), que no tiene dónde unirse: si también baja, es filtro interno y no unión. |
+| **2. La dilución** | Cada vez que añades ligando añades volumen: la proteína se diluye y hay menos Trp en el haz. | Corregir por el volumen añadido, o hacer la misma valoración añadiendo **solo tampón**. |
+| **3. Demasiada proteína** | Si la proteína está muy concentrada, ella misma hace de filtro interno: la señal deja de ser proporcional a la cantidad de proteína. | Trabajar con la proteína diluida (A < 0,1). |
+
+**B. Cosas que hacen SUBIR la señal sin que haya unión** (añaden luz que no es del Trp):
+
+| Lo que te puede engañar | Por qué sube la señal | El control |
+|---|---|---|
+| **4. El ligando emite o dispersa luz** | Si el ligando **fluoresce** a esas λ, o forma partículas (micelas, nanodiscos, agregados) que **desvían** luz hacia el detector, esa luz **se suma** a la del Trp. | Medir **el ligando solo** en tampón, a las mismas concentraciones, y **restarlo** de cada medida. |
+
+**¿Y por qué importa el caso B si lo que yo veo es que baja?** Porque lo que mides es la **suma** de las dos cosas: lo que baja el Trp al unirse **más** lo que añade el ligando. Si el ligando añade luz, **tapa parte de la bajada**: verás que baja menos de lo que baja de verdad, y la curva de unión (y la K<sub>D</sub>) saldrá mal. Y si la unión hace **subir** la fluorescencia (pasa a veces, por ejemplo cuando el Trp se mete en un sitio apolar), la luz extra del ligando parecería una unión que no existe. Por eso, **sea cual sea el sentido del cambio**, siempre hay que medir el ligando solo y restarlo.
 
 [[IMG img/emm03/f_filtro.jpg 92%]]
 
