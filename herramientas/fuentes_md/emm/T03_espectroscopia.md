@@ -228,7 +228,7 @@ Si la curva tiene **dos escalones** con una meseta en medio, la proteína **no**
 
 **Qué quieres saber.** Dos cosas: **si se une**, y **con qué fuerza** (la **afinidad**). Un ligando muy afín se pega con poquísima cantidad; uno poco afín necesita mucha.
 
-**Por qué sirve la fluorescencia.** Si el ligando se pega **cerca de un Trp**, le cambia el entorno y la fluorescencia del Trp **cambia**: casi siempre **baja** (el ligando le roba la energía, se dice que lo **apaga**), a veces sube o se desplaza el máximo. Así que el cambio de fluorescencia te dice **cuántas proteínas tienen ya el ligando**.
+**Por qué sirve la fluorescencia.** Si el ligando se pega **cerca de un Trp**, le cambia el entorno y la fluorescencia del Trp **cambia**: muchas veces **baja** (el ligando le roba la energía, se dice que lo **apaga**), y otras sube o se desplaza el máximo. Lo que importa es que **cambie**. Así que el cambio de fluorescencia te dice **cuántas proteínas tienen ya el ligando**.
 
 **El experimento: una valoración.**
 
@@ -244,7 +244,7 @@ Si la curva tiene **dos escalones** con una meseta en medio, la proteína **no**
 
 **La fracción unida (gráfica 2).** Es la misma curva puesta en otra escala: en vez de la intensidad, **qué parte de las proteínas tiene el ligando puesto**. Sin ligando vale 0 (ninguna); en la meseta vale 1 (todas). Se calcula con lo que ha bajado la señal respecto a lo que baja en total.
 
-**La K<sub>D</sub> (constante de disociación).** Es **la concentración de ligando a la que la mitad de las proteínas lo tienen puesto** (fracción unida = 0,5). Se lee en la gráfica: vas a 0,5 en el eje Y, cruzas hasta la curva y bajas al eje X. Se mide en unidades de concentración (µM, nM).
+**La K<sub>D</sub> (constante de disociación).** Es **la concentración de ligando a la que la mitad de las proteínas lo tienen puesto** (fracción unida = 0,5). Para ser exactos, es la concentración de ligando **libre** (el que no está pegado); cuando añades mucho más ligando que proteína, como en estas valoraciones, el libre es prácticamente todo el que has añadido y se usa ese. Se lee en la gráfica: vas a 0,5 en el eje Y, cruzas hasta la curva y bajas al eje X. Se mide en unidades de concentración (µM, nM).
 
 [[IMG img/emm03/c3_union_casos2.jpg 46%]]
 
@@ -266,7 +266,7 @@ Es lo que pasaba con los surfactantes y la transferrina (Enero 2026, EX-1).
 
 | Lo que te puede engañar | Por qué baja la señal | El control |
 |---|---|---|
-| **1. El ligando absorbe la luz** (efecto de **filtro interno**) | Si el ligando absorbe a la λ con la que excitas o a la que emite el Trp, se «come» parte de la luz (dibujo de abajo). Llega menos luz al detector, aunque el ligando esté suelto. | Medir la **absorbancia del ligando** a esas λ y corregir; o repetir la valoración con **Trp libre** (NATA), que no tiene dónde unirse: si también baja, es filtro interno y no unión. |
+| **1. El ligando absorbe la luz** (efecto de **filtro interno**) | Si el ligando absorbe a la λ con la que excitas o a la que emite el Trp, se «come» parte de la luz (dibujo de abajo). Llega menos luz al detector, aunque el ligando esté suelto. | Medir la **absorbancia del ligando** a esas λ y corregir; o repetir la valoración con **Trp libre** (NATA), que no tiene dónde unirse: si su fluorescencia también baja, la bajada no es por unión (es filtro interno o choques, apartado siguiente). |
 | **2. La dilución** | Cada vez que añades ligando añades volumen: la proteína se diluye y hay menos Trp en el haz. | Corregir por el volumen añadido, o hacer la misma valoración añadiendo **solo tampón**. |
 | **3. Demasiada proteína** | Si la proteína está muy concentrada, ella misma hace de filtro interno: la señal deja de ser proporcional a la cantidad de proteína. | Trabajar con la proteína diluida (A < 0,1). |
 
@@ -275,6 +275,8 @@ Es lo que pasaba con los surfactantes y la transferrina (Enero 2026, EX-1).
 | Lo que te puede engañar | Por qué sube la señal | El control |
 |---|---|---|
 | **4. El ligando emite o dispersa luz** | Si el ligando **fluoresce** a esas λ, o forma partículas (micelas, nanodiscos, agregados) que **desvían** luz hacia el detector, esa luz **se suma** a la del Trp. | Medir **el ligando solo** en tampón, a las mismas concentraciones, y **restarlo** de cada medida. |
+
+**Ojo:** si las partículas son muchas y la muestra se pone **turbia**, además de desviar luz hacia el detector **le quitan luz al haz** (como un filtro interno) y la señal puede bajar. El control es el mismo: medir el ligando solo y su absorbancia.
 
 **¿Y por qué importa el caso B si lo que yo veo es que baja?** Porque lo que mides es la **suma** de las dos cosas: lo que baja el Trp al unirse **más** lo que añade el ligando. Si el ligando añade luz, **tapa parte de la bajada**: verás que baja menos de lo que baja de verdad, y la curva de unión (y la K<sub>D</sub>) saldrá mal. Y si la unión hace **subir** la fluorescencia (pasa a veces, por ejemplo cuando el Trp se mete en un sitio apolar), la luz extra del ligando parecería una unión que no existe. Por eso, **sea cual sea el sentido del cambio**, siempre hay que medir el ligando solo y restarlo.
 
@@ -318,7 +320,7 @@ Hay una segunda comprobación: como K<sub>SV</sub> = k<sub>q</sub>·τ₀ (τ₀
 
 <p class="cap">Casos 3 y 4: albúmina sola y con eupatorina (verde) unida cerca de un Trp; la proteína GB1 a 0, 4 y 8 M de urea.</p>
 
-3. **Baja la intensidad al añadir un ligando, sin moverse el máximo:** el ligando **apaga** el Trp, así que está cerca de él: **se une**. Con Stern-Volmer a varias temperaturas se ve si el apagamiento es por unión (estático).
+3. **Baja la intensidad al añadir un ligando, sin moverse el máximo:** el ligando **apaga** el Trp. Si los controles descartan el filtro interno y la dilución, y la bajada llega a una meseta, está **unido** cerca del Trp. Con Stern-Volmer a varias temperaturas se ve si el apagamiento es por unión (estático).
 4. **λmax (o la intensidad) frente a la urea o la temperatura da una sigmoide:** es la **curva de desplegamiento**. El punto medio es la Cm (o la Tm).
 
 **Cómo te lo pueden preguntar:** «¿está plegada la proteína?» (casos 1 y 2: mira el máximo); «¿se une el ligando?» (caso 3, y los controles del filtro interno y del ligando solo); «¿cómo seguiría el desplegamiento?» (caso 4).
