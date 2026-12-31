@@ -631,5 +631,5 @@ def fig_purinergicos():
     b.append(caja(440, 104, 150, 'P2X: ionotrópicos', '#1d6d8c', '#e9f6fb'))
     b.append(caja(610, 104, 160, 'P2Y: metabotrópicos', '#24774f', '#effaea'))
     b.append(sub(440, 150, 'P2X1 a P2X7 (canales)', '#1d6d8c', 9.2, 700) + sub(440, 163, 'ligando: ATP', '#444', 9.2))
-    b.append(sub(610, 150, 'P2Y1 a P2Y14 (proteína G)', '#24774f', 9.2, 700) + sub(610, 163, 'ligandos: ATP, ADP, UTP, UDP', '#444', 9.2))
+    b.append(sub(610, 150, '8 tipos: P2Y1, 2, 4, 6, 11–14 (prot. G)', '#24774f', 9.2, 700) + sub(610, 163, 'ligandos: ATP, ADP, UTP, UDP', '#444', 9.2))
     return SVG(700, 172, ''.join(b))
