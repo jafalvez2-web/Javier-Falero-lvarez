@@ -12,6 +12,9 @@ head = m[:m.find('<body')]
 head = re.sub(r'<title>.*?</title>', '<title>Tema 15 · Introducción a la sinapsis</title>', head, flags=re.S)
 head = re.sub(r'<script.*?</script>', '', head, flags=re.S)
 
+def figx(svg, cap, exp):
+    return f'<figure>{svg}<figcaption>{cap}</figcaption><div class="exp" style="text-align:left;margin-top:3mm">{exp}</div></figure>\n'
+
 def fig(svg, cap):
     return f'<figure>{svg}<figcaption>{cap}</figcaption></figure>\n'
 
@@ -82,9 +85,10 @@ A('''<h3>Características biofísicas</h3>
 <ul><li>la <b>resistencia del poro</b>;</li>
 <li>los <b>canales de fuga</b> de la primera célula: parte de la corriente se escapa por ellos y no llega a la segunda.</li></ul></li>
 </ol>
-<p><b>Qué se ve en el dibujo.</b> Un electrodo inyecta corriente en la célula 1 (I) y otros dos registran el voltaje de cada célula (V<sub>1</sub> y V<sub>2</sub>). A la derecha, los tres registros frente al tiempo: arriba, el pulso de corriente; debajo, V<sub>1</sub> y V<sub>2</sub> (hacia arriba, el voltaje sube). V<sub>2</sub> sube mucho menos.</p>
+
 ''')
-A(fig(F.fig_acople(), 'Dos células acopladas. La respuesta de la célula 2 es menor (y algo más lenta): parte de la corriente se escapa por las fugas de la célula 1 (flechas rojas) y el poro tiene mucha resistencia.'))
+A(figx(F.fig_acople(), 'Dos células acopladas. La respuesta de la célula 2 es menor (y algo más lenta): parte de la corriente se escapa por las fugas de la célula 1 (flechas rojas) y el poro tiene mucha resistencia.', '''<p><b>Explicación del dibujo de arriba.</b> Un electrodo inyecta corriente en la célula 1 (I) y otros dos registran el voltaje de cada célula (V<sub>1</sub> y V<sub>2</sub>). A la derecha, los tres registros frente al tiempo: arriba, el pulso de corriente; debajo, V<sub>1</sub> y V<sub>2</sub> (hacia arriba, el voltaje sube). V<sub>2</sub> sube mucho menos.</p>
+'''))
 A('''<ol start="4">
 <li><b>Son bidireccionales.</b> El poro está abierto a los dos citoplasmas, así que la señal puede ir en los dos sentidos: si pinchas e inyectas corriente en la célula 1, la célula 2 cambia de voltaje; y si pinchas en la 2, la que cambia es la 1. En la química no pasa esto: solo un lado tiene vesículas y solo el otro tiene receptores.</li>
 </ol>
@@ -255,9 +259,10 @@ A('''<h3>Potenciales postsinápticos</h3>
 <li><b>Potencial postsináptico inhibidor (PPSI):</b> hiperpolariza (o sujeta el voltaje cerca del reposo), aleja del umbral.</li>
 </ul>
 <p>En la diapositiva, el experimento es una neurona con dos terminales encima: uno excitador (Pre 1) y otro inhibidor (Pre 2). Si se estimula el Pre 1, en la neurona aparecen PPSE (hacia arriba); si se estimula el Pre 2, PPSI (hacia abajo); y si se estimulan los dos, se restan.</p>
-<p><b>Qué se ve en el dibujo.</b> Abajo de cada viñeta, el voltaje en el cono axónico frente al tiempo (hacia arriba, despolariza); en rojo discontinuo el umbral, en gris el reposo; los triángulos son los estímulos.</p>
+
 ''')
-A(fig(F13b.fig_ppse_ppsi(), 'Un PPSE (sube hacia el umbral), un PPSI (baja) y los dos a la vez, que se restan.'))
+A(figx(F13b.fig_ppse_ppsi(), 'Un PPSE (sube hacia el umbral), un PPSI (baja) y los dos a la vez, que se restan.', '''<p><b>Explicación del dibujo de arriba.</b> Abajo de cada viñeta, el voltaje en el cono axónico frente al tiempo (hacia arriba, despolariza); en rojo discontinuo el umbral, en gris el reposo; los triángulos son los estímulos.</p>
+'''))
 A('''<p><b>Bases iónicas del PPSE.</b> El receptor excitador típico (nicotínico, AMPA) es un <b>canal catiónico</b>: deja pasar Na⁺ y K⁺ a la vez. Con E<sub>K</sub> ≈ −75 mV, E<sub>Na</sub> ≈ +55 mV y la célula a −60 mV:</p>
 <ul>
 <li>El Na⁺ está muy lejos de su equilibrio: entra con mucha fuerza.</li>
@@ -265,9 +270,10 @@ A('''<p><b>Bases iónicas del PPSE.</b> El receptor excitador típico (nicotíni
 <li><b>Entra más Na⁺ del K⁺ que sale</b> → corriente neta de entrada → <b>despolariza</b>.</li>
 <li>Subiendo el voltaje, hay un punto entre E<sub>K</sub> y E<sub>Na</sub> (cerca de 0 mV) donde se igualan: el <b>potencial de reversión</b>. Por encima, la corriente se invierte.</li>
 </ul>
-<p><b>Qué se ve en la gráfica.</b> Eje horizontal, el voltaje; eje vertical, la corriente (hacia arriba sale, hacia abajo entra). Morado: K⁺ (cero en E<sub>K</sub>). Naranja: Na⁺ (cero en E<sub>Na</sub>). Negro: la suma, que corta el eje en el potencial de reversión. En reposo (punto azul) la corriente neta entra.</p>
+
 ''')
-A(fig(F.fig_flujos(), 'Flujos de Na⁺ y K⁺ por un canal catiónico. En reposo domina la entrada de Na⁺; la corriente neta se anula en el potencial de reversión.'))
+A(figx(F.fig_flujos(), 'Flujos de Na⁺ y K⁺ por un canal catiónico. En reposo domina la entrada de Na⁺; la corriente neta se anula en el potencial de reversión.', '''<p><b>Explicación de la gráfica de arriba.</b> Eje horizontal, el voltaje; eje vertical, la corriente (hacia arriba sale, hacia abajo entra). Morado: K⁺ (cero en E<sub>K</sub>). Naranja: Na⁺ (cero en E<sub>Na</sub>). Negro: la suma, que corta el eje en el potencial de reversión. En reposo (punto azul) la corriente neta entra.</p>
+'''))
 A('''<p><b>Bases iónicas del PPSI.</b> El receptor inhibidor típico (GABA tipo A, glicina) es un <b>canal de Cl⁻</b>; otros abren <b>canales de K⁺</b> (como el canal de K⁺ GIRK). E<sub>Cl</sub> ≈ −70 mV y E<sub>K</sub> ≈ −90 mV están por debajo del umbral, así que el voltaje se aleja de él. Aunque casi no se mueva, la sinapsis inhibe igual: <b>sujeta</b> el voltaje y hace falta más excitación (tema 13).</p>
 ''')
 
@@ -277,104 +283,92 @@ A('''<h3>Direccionalidad y retraso sináptico</h3>
 <li><b>Direccionalidad:</b> solo del presináptico al postsináptico. Si se estimula la postsináptica, en la presináptica no se registra nada.</li>
 <li><b>Retraso sináptico:</b> unos <b>0,5 ms</b> entre el potencial de acción del terminal y el comienzo del potencial postsináptico.</li>
 </ul>
-<p><b>Qué se ve en la gráfica.</b> Arriba el voltaje del terminal, abajo el de la célula postsináptica (hacia arriba, despolariza), con el mismo tiempo en horizontal (la barra mide 1 ms). Entre las dos líneas rojas, el retraso.</p>
+
 ''')
-A(fig(F.fig_retardo(), 'El PPSE empieza unos 0,5 ms después del potencial de acción presináptico: el retraso sináptico.'))
+A(figx(F.fig_retardo(), 'El PPSE empieza unos 0,5 ms después del potencial de acción presináptico: el retraso sináptico.', '''<p><b>Explicación de la gráfica de arriba.</b> Arriba el voltaje del terminal, abajo el de la célula postsináptica (hacia arriba, despolariza), con el mismo tiempo en horizontal (la barra mide 1 ms). Entre las dos líneas rojas, el retraso.</p>
+'''))
 A('''<h3>Sumación temporal y espacial</h3>
 <ul>
 <li><b>Temporal:</b> la misma sinapsis varias veces seguidas; cada PPSE se monta sobre el anterior. Depende de τ.</li>
 <li><b>Espacial:</b> varias sinapsis distintas a la vez; se suman en el cono axónico. Depende de λ.</li>
 </ul>
-<p><b>Qué se ve en los dibujos.</b> Igual que antes: voltaje en el cono axónico (hacia arriba, despolariza), umbral en rojo discontinuo y triángulos para los estímulos. «¡PA!» es que se ha llegado al umbral.</p>
+
 ''')
 A(fig(F13.fig_sumacion_temporal(), 'Sumación temporal: un PPSE solo no llega al umbral; varios seguidos de la misma sinapsis, sí.'))
-A(fig(F13.fig_sumacion_espacial(), 'Sumación espacial: tres sinapsis distintas a la vez suman sus PPSE y llegan al umbral.'))
+A(figx(F13.fig_sumacion_espacial(), 'Sumación espacial: tres sinapsis distintas a la vez suman sus PPSE y llegan al umbral.', '''<p><b>Explicación de los dibujos de arriba.</b> Igual que antes: voltaje en el cono axónico (hacia arriba, despolariza), umbral en rojo discontinuo y triángulos para los estímulos. «¡PA!» es que se ha llegado al umbral.</p>
+'''))
 
 A('''<h3>Modificaciones funcionales: la sinapsis cambia con el uso</h3>
-<p><b>La idea.</b> Una sinapsis no da siempre la misma respuesta. El mismo potencial de acción en el terminal puede producir un PPSE más grande o más pequeño según <b>cómo se haya usado la sinapsis justo antes</b>. A eso se le llama modificación funcional.</p>
-<p><b>Dónde puede cambiar algo.</b> El tamaño del PPSE depende de dos cosas, y cada una puede cambiar:</p>
+<p>Una sinapsis no da siempre la misma respuesta. El mismo potencial de acción en el terminal puede dar un PPSE más grande o más pequeño según <b>cómo se haya usado la sinapsis justo antes</b>. El cambio puede estar en dos sitios:</p>
 <ul>
-<li><b>Cuánto neurotransmisor suelta el terminal</b>, que depende del Ca²⁺ que haya dentro y de las vesículas listas. Estos cambios son <b>presinápticos</b> y duran poco: de milisegundos a minutos. Son los de <b>corto plazo</b>.</li>
-<li><b>Cuántos receptores tiene la célula postsináptica</b> para recibirlo. Estos cambios son <b>postsinápticos</b> y duran mucho: horas o días. Son los de <b>largo plazo</b>.</li>
-</ul>
-<p><b>Corto plazo (presinápticos).</b> Hay tres:</p>
-<ul>
-<li><b>Facilitación</b> (corto plazo): si se estimula varias veces seguidas, el Ca²⁺ de cada potencial de acción se suma al que quedó del anterior. Con más Ca²⁺ se liberan más vesículas y el PPSE crece.</li>
-<li><b>Potenciación postetánica</b> (corto-medio plazo): es lo mismo, pero tras un tren muy rápido de estímulos (un «tétanos»). Se acumula tanto Ca²⁺ que las respuestas siguen siendo mayores durante un rato después del tren.</li>
-<li><b>Fatiga sináptica</b> (depresión a corto plazo): lo contrario. Si se estimula demasiado, el terminal se queda sin vesículas listas y el PPSE baja.</li>
-</ul>
-<p>Las dos primeras salen de lo mismo: la <b>acumulación de Ca²⁺</b> en el terminal.</p>
-<p><b>Largo plazo (postsinápticos).</b> Aquí lo que cambia es la <b>eficacia sináptica</b>: cuánta respuesta da la célula postsináptica a la misma cantidad de neurotransmisor. Depende de la frecuencia con que se estimuló:</p>
-<ul>
-<li>A <b>alta frecuencia</b> la sinapsis se refuerza: <b>potenciación a largo plazo (LTP)</b>.</li>
-<li>A <b>baja frecuencia</b> se debilita: <b>depresión a largo plazo (LTD)</b>.</li>
-</ul>
-<p><b>Qué se ve en la diapositiva.</b></p>
-<ul>
-<li>Las dos gráficas de abajo a la izquierda (facilitación y potenciación postetánica) se explican, redibujadas, en el apartado de la potenciación postetánica.</li>
-<li><b>El dibujo de la espina dendrítica</b> (derecha): el glutamato abre el receptor NMDA, entra Ca²⁺ y activa quinasas (<i>kinases</i>), que hacen dos cosas: (1) fosforilan (PO<sub>4</sub>) los receptores AMPA que ya había, y (2) meten receptores AMPA nuevos en la membrana. Más receptores AMPA, más respuesta: es la LTP.</li>
+<li><b>En el terminal (fenómenos presinápticos):</b> cambia <b>cuánto neurotransmisor se suelta</b>, que depende del Ca²⁺ que haya dentro y de las vesículas listas. Duran poco (de milisegundos a minutos): son las modificaciones a <b>corto plazo</b>.</li>
+<li><b>En la célula postsináptica (fenómenos postsinápticos):</b> cambia la <b>eficacia sináptica</b>, es decir, cuánta respuesta da la célula con la misma cantidad de neurotransmisor, porque cambian sus receptores. Duran horas o días: son las modificaciones a <b>largo plazo</b>.</li>
 </ul>
 <table class="tb"><tr><th>Corto plazo (presinápticos)</th><th>Largo plazo (postsinápticos)</th></tr>
-<tr><td>Más respuesta por <b>acumulación de Ca²⁺</b> en el terminal: <b>facilitación</b> y <b>potenciación postetánica</b></td><td><b>LTP</b> con alta frecuencia y <b>LTD</b> con baja frecuencia: cambia la eficacia sináptica</td></tr>
-<tr><td><b>Fatiga sináptica:</b> depresión a corto plazo, por falta de vesículas</td><td></td></tr></table>
-<p>En los apartados siguientes se ve cada uno con su experimento.</p>
+<tr><td><b>Aumento de la respuesta</b> con la estimulación repetida, por <b>acumulación de Ca²⁺</b>:<br>• facilitación (corto plazo)<br>• potenciación postetánica (corto-medio plazo)</td><td>Cambio de la eficacia sináptica por estimulación repetida:<br>• a <b>alta frecuencia</b>: potenciación a largo plazo (<b>LTP</b>)<br>• a <b>baja frecuencia</b>: depresión a largo plazo (<b>LTD</b>)</td></tr>
+<tr><td><b>Fatiga sináptica:</b> depresión a corto plazo</td><td></td></tr></table>
 ''')
+A('''<h3>Facilitación, potenciación postetánica y fatiga sináptica</h3>
+<ul>
+<li><b>Facilitación</b> (corto plazo): si se dan estímulos seguidos, el Ca²⁺ que entra con cada potencial de acción se suma al que quedó del anterior, porque la bomba Ca²⁺ ATPasa de membrana (PMCA) y el intercambiador Na⁺/Ca²⁺ (NCX) aún no lo han sacado. Con más Ca²⁺ se liberan más vesículas y cada PPSE sale mayor que el anterior.</li>
+<li><b>Potenciación postetánica</b> (corto-medio plazo): es lo mismo, pero tras un <b>tren muy rápido</b> de estímulos (un «tétanos», por ejemplo 100 por segundo). Se acumula tanto Ca²⁺ que, después del tren, un estímulo suelto da una respuesta mucho mayor de lo normal, y así sigue un rato (de segundos a minutos, según la sinapsis) mientras el Ca²⁺ se retira.</li>
+<li><b>Fatiga sináptica</b> (depresión a corto plazo): si el tren sigue mucho rato, el terminal gasta las vesículas más deprisa de lo que las repone y las respuestas <b>bajan</b>. Se recupera con descanso.</li>
+</ul>
+
+''')
+A(figx(F.fig_ptp_diapo(), 'Izquierda: facilitación, cada potencial mayor que el anterior. Derecha: potenciación postetánica, respuestas mucho mayores tras el tétanos, que van bajando con los segundos.', '''<p><b>Explicación de las gráficas de arriba.</b> En las dos, el eje vertical es el voltaje de la célula postsináptica (hacia arriba, despolariza) y el horizontal, el tiempo.</p>
+<ul>
+<li><b>Facilitación</b> (izquierda): estímulos seguidos; cada potencial sale más alto que el anterior. Escalas: 1 mV y 3 ms.</li>
+<li><b>Potenciación postetánica</b> (derecha): cada línea es la respuesta a un estímulo suelto (escala de 10 ms). Las dos de arriba son de antes del tétanos: pequeñas. Las de debajo, de 4, 8, 14 y 27 s después: con el mismo estímulo son mucho mayores, y van bajando poco a poco hacia lo normal.</li>
+</ul>
+'''))
 A('''<h3>Facilitación y depresión de pulso par</h3>
-<p><b>El experimento.</b> Se dan <b>dos estímulos seguidos</b> (un «par de pulsos») al terminal presináptico y se mide la corriente postsináptica que produce cada uno: I<sub>1</sub> la del primero e I<sub>2</sub> la del segundo. Luego se repite cambiando el tiempo entre los dos estímulos (el intervalo, Δt).</p>
+<p><b>El experimento.</b> Se dan <b>dos estímulos seguidos</b> (un «par de pulsos») y se mide la corriente postsináptica de cada uno: I<sub>1</sub> la del primero e I<sub>2</sub> la del segundo. Se repite cambiando el intervalo entre los dos (Δt). Según la sinapsis pasa una de dos cosas:</p>
 <ul>
-<li><b>Facilitación de pulso par:</b> I<sub>2</sub> sale <b>mayor</b> que I<sub>1</sub>. El Ca²⁺ que entró con el primer estímulo aún no se ha retirado del terminal (la bomba Ca²⁺ ATPasa de membrana (PMCA) y el intercambiador Na⁺/Ca²⁺ (NCX) necesitan su tiempo). Al Ca²⁺ nuevo se le suma ese <b>Ca²⁺ residual</b> y se liberan más vesículas. Cuanto más juntos los estímulos, más Ca²⁺ queda y más facilitación.</li>
-<li><b>Depresión de pulso par:</b> en otras sinapsis I<sub>2</sub> sale <b>menor</b>. Son sinapsis que con el primer estímulo gastan casi todas sus vesículas ancladas, así que al segundo quedan pocas listas.</li>
+<li><b>Facilitación de pulso par:</b> I<sub>2</sub> sale <b>mayor</b> que I<sub>1</sub>, por el <b>Ca²⁺ residual</b> del primer estímulo (igual que en la facilitación). Cuanto más juntos los estímulos, más Ca²⁺ queda y más facilitación.</li>
+<li><b>Depresión de pulso par:</b> I<sub>2</sub> sale <b>menor</b>. Son sinapsis que con el primer estímulo gastan casi todas sus vesículas listas, y al segundo quedan pocas.</li>
 </ul>
-<p><b>Diapositiva «Facilitación de pulso par»</b> (redibujada abajo):</p>
-<ul>
-<li><b>A, los tres registros.</b> En cada uno, la línea fina de arriba marca los dos estímulos (los dos piquitos) y la curva de debajo es la corriente postsináptica, que va <b>hacia abajo porque es de entrada</b> (la barra mide 100 pA). Arriba, los dos estímulos casi juntos (unos 3 ms): las dos corrientes se montan y la segunda sale casi el doble. En medio, separados unos 20 ms: la segunda, solo un poco mayor. Abajo, separados unos 40 ms: las dos iguales.</li>
-<li><b>B, la gráfica.</b> Eje horizontal: el intervalo entre los dos estímulos, en ms. Eje vertical: el <b>PPR</b> (<i>paired-pulse ratio</i>, cociente de pulsos pareados), que es la segunda respuesta dividida entre la primera. PPR = 1 quiere decir que las dos son iguales (línea de puntos); PPR mayor que 1, que hay facilitación. Con 3 ms el PPR es casi 2; a los 20 ms ya es 1, y así se queda.</li>
-</ul>
+
 ''')
-A(fig(F.fig_ppr_diapo(), 'Diapositiva «Facilitación de pulso par». A: con los estímulos muy juntos la segunda corriente es casi el doble; a 40 ms son iguales. B: el PPR (2.ª ÷ 1.ª) baja de casi 2 a 1 en unos 20 ms.'))
-A('''<p><b>Diapositiva «Modificaciones funcionales a corto plazo»</b> (redibujada abajo). Compara una sinapsis que facilita con otra que se deprime:</p>
+A(figx(F.fig_ppr_diapo(), 'Facilitación de pulso par. A: con los estímulos muy juntos la segunda corriente es casi el doble; a 40 ms son iguales. B: el PPR baja de casi 2 a 1 en unos 20 ms.', '''<p><b>Explicación de la gráfica de arriba (facilitación de pulso par).</b></p>
 <ul>
-<li><b>Arriba, los registros.</b> Igual que antes: dos estímulos separados Δt y las dos corrientes hacia abajo. A la izquierda I<sub>2</sub> es mucho mayor que I<sub>1</sub> (facilitación); a la derecha I<sub>2</sub> es menor (depresión).</li>
-<li><b>Abajo a la izquierda, la facilitación.</b> Eje vertical: (I<sub>2</sub> − I<sub>1</sub>) ÷ I<sub>1</sub>, es decir, cuánto ha crecido la segunda respecto a la primera (0 = iguales; 1 = el doble; 2 = el triple). Eje horizontal: Δt en ms. Con los estímulos muy juntos vale cerca de 2 y va bajando hasta casi 0 hacia los 500 ms.</li>
-<li><b>Abajo a la derecha, la depresión.</b> Eje vertical: I<sub>2</sub> ÷ I<sub>1</sub> (1 = iguales). Eje horizontal: Δt, ahora en <b>segundos</b>. Con los estímulos juntos la segunda es solo un 60 % de la primera, y hace falta separarlos unos 10 s para que vuelva a ser igual: la sinapsis tarda en reponer sus vesículas listas.</li>
+<li><b>A, tres registros.</b> En cada uno, la línea fina de arriba marca los dos estímulos y la curva de debajo es la corriente postsináptica, <b>hacia abajo porque es de entrada</b> (la barra mide 100 pA). Con los estímulos casi juntos (unos 3 ms) la segunda corriente sale casi el doble; a unos 20 ms, solo un poco mayor; a unos 40 ms, las dos iguales.</li>
+<li><b>B.</b> Eje horizontal: el intervalo entre los estímulos, en ms. Eje vertical: el <b>PPR</b> (<i>paired-pulse ratio</i>, cociente de pulsos pareados), la segunda respuesta dividida entre la primera. PPR = 1 (línea de puntos) es que son iguales; mayor que 1, facilitación. A 3 ms vale casi 2, baja rápido y a los 20 ms ya es 1.</li>
 </ul>
-<p>Fíjate en que cada sinapsis tiene sus tiempos: en la primera diapositiva la facilitación se acaba en unos 20 ms y en esta dura cientos de milisegundos.</p>
+'''))
+A('''
+<p>Fíjate en que la facilitación se pasa en milisegundos (lo que tarda en irse el Ca²⁺) y la depresión tarda segundos en recuperarse (lo que tarda en reponer vesículas). Además, cada sinapsis tiene sus tiempos: en la gráfica anterior la facilitación se acababa en unos 20 ms y aquí dura cientos.</p>
 ''')
-A(fig(F.fig_pulsos_diapo(), 'Diapositiva «Modificaciones funcionales a corto plazo». Izquierda: la facilitación cae al separar los estímulos (escala en ms). Derecha: la depresión se recupera al separar los estímulos, pero tarda segundos.'))
-A('''<h3>Potenciación postetánica y fatiga sináptica</h3>
+A(figx(F.fig_pulsos_diapo(), 'Izquierda: la facilitación de pulso par cae al separar los estímulos (escala en ms). Derecha: la depresión de pulso par se recupera al separarlos, pero tarda segundos.', '''<p><b>Explicación de las gráficas de arriba (facilitación frente a depresión).</b></p>
 <ul>
-<li><b>Potenciación postetánica:</b> tras un <b>tren muy rápido</b> («tétanos», por ejemplo 100 estímulos por segundo) se acumula mucho Ca²⁺ y las respuestas quedan mayores durante un tiempo (corto-medio plazo). En la diapositiva se ven los potenciales antes del tren (pequeños) y a los 4, 8, 14 y 27 s después: siguen siendo mayores y van bajando poco a poco; según la sinapsis, dura de segundos a minutos. Es una facilitación más grande y más larga.</li>
-<li><b>Fatiga sináptica:</b> si el tren sigue, las respuestas <b>bajan</b> porque el terminal gasta vesículas más rápido de lo que las repone. Se recupera con descanso.</li>
+<li><b>Arriba, los registros:</b> dos estímulos separados Δt y las dos corrientes hacia abajo. A la izquierda I<sub>2</sub> es mucho mayor que I<sub>1</sub> (facilitación); a la derecha, menor (depresión).</li>
+<li><b>Abajo a la izquierda, la facilitación.</b> Eje vertical: (I<sub>2</sub> − I<sub>1</sub>) ÷ I<sub>1</sub>, cuánto ha crecido la segunda respecto a la primera (0 = iguales; 1 = el doble). Eje horizontal: Δt en ms. Con los estímulos juntos vale cerca de 2 y cae hasta casi 0 hacia los 500 ms, cuando el Ca²⁺ residual ya se ha retirado.</li>
+<li><b>Abajo a la derecha, la depresión.</b> Eje vertical: I<sub>2</sub> ÷ I<sub>1</sub> (1 = iguales). Eje horizontal: Δt, ahora en <b>segundos</b>. Con los estímulos juntos la segunda es solo un 60 % de la primera, y hay que separarlos unos 10 s para que vuelva a ser igual: es lo que tarda la sinapsis en reponer sus vesículas.</li>
 </ul>
-<p><b>Qué se ve en la diapositiva</b> (redibujada abajo; es la de «Modificaciones funcionales a corto y largo plazo»):</p>
-<ul>
-<li><b>Facilitación</b> (izquierda): voltaje en la célula postsináptica (hacia arriba, despolariza) frente al tiempo, mientras se dan estímulos seguidos. Cada potencial sale más alto que el anterior porque se va acumulando Ca²⁺ en el terminal. Escalas: 1 mV y 3 ms.</li>
-<li><b>Potenciación postetánica</b> (derecha): cada línea es la respuesta a un estímulo suelto (voltaje hacia arriba frente al tiempo; escala de 10 ms). Las dos de arriba, antes del tétanos: pequeñas. Las de debajo, a los 4, 8, 14 y 27 s después del tétanos (la flecha es el tiempo que pasa): con el mismo estímulo, mucho mayores, y van bajando poco a poco hacia lo normal.</li>
-</ul>
-<p>La fatiga sináptica no sale en la diapositiva: sería ver cómo, si el tren sigue mucho rato, los potenciales acaban haciéndose más pequeños.</p>
-''')
-A(fig(F.fig_ptp_diapo(), 'Diapositiva «Modificaciones funcionales a corto y largo plazo». Izquierda: facilitación, cada potencial mayor que el anterior. Derecha: potenciación postetánica, respuestas mucho mayores tras el tétanos que van bajando con los segundos.'))
+'''))
 
 A('''<h3>Potenciación y depresión a largo plazo (LTP y LTD)</h3>
-<p>Duran <b>horas o días</b> y son la base celular del <b>aprendizaje y la memoria</b>. Ejemplo: una sinapsis de glutamato del hipocampo, con el receptor de glutamato tipo AMPA y el receptor de glutamato tipo NMDA (tema 13). En las diapositivas en inglés, al receptor AMPA lo llaman <i>non-NMDA receptor</i> (receptor no NMDA); y en la gráfica en castellano, la LTP aparece como <b>PLP</b> (potenciación a largo plazo).</p>
+<p>Duran <b>horas o días</b> y son la base celular del <b>aprendizaje y la memoria</b>. Ejemplo: una sinapsis de glutamato del hipocampo, con el receptor de glutamato tipo AMPA y el receptor de glutamato tipo NMDA (tema 13). En las figuras en inglés al receptor de glutamato tipo AMPA lo llaman <i>non-NMDA receptor</i>, y en la gráfica en castellano la LTP aparece como <b>PLP</b> (potenciación a largo plazo).</p>
 <ul>
 <li><b>Alta frecuencia</b> (por ejemplo, 100 Hz durante 1 s): el PPSE queda al 140–150 % durante horas → <b>LTP</b>.</li>
-<li><b>Baja frecuencia</b> larga (por ejemplo, 1 Hz durante 15 min): el PPSE queda al 70 % → <b>LTD</b>.</li>
+<li><b>Baja frecuencia</b> durante mucho rato (por ejemplo, 1 Hz durante 15 min): el PPSE queda al 70 % → <b>LTD</b>.</li>
 </ul>
-<p><b>Qué se ve en la gráfica.</b> Cada punto es un PPSE (en la diapositiva, «respuesta postsináptica al choque presináptico»: el estímulo eléctrico que se da al terminal). Primero las «mediciones de referencia», luego la «estimulación de acondicionamiento» (para producir una activación fuerte de los receptores NMDA) y después las «mediciones posteriores al condicionamiento». Vertical: su tamaño en % del inicial (hacia arriba, mayor). Horizontal: tiempo en minutos; en 0, la estimulación. Rojos por encima del 100 % (LTP), azules por debajo (LTD).</p>
+
 ''')
-A(fig(F.fig_ltp_curva(), 'Tras alta frecuencia (franja amarilla), la respuesta queda aumentada: LTP. Tras baja frecuencia larga (franja azul), queda disminuida: LTD.'))
+A(figx(F.fig_ltp_curva(), 'Tras alta frecuencia (franja amarilla), la respuesta queda aumentada: LTP. Tras baja frecuencia larga (franja azul), queda disminuida: LTD.', '''<p><b>Explicación de la gráfica de arriba.</b> Cada punto es un PPSE («respuesta postsináptica al choque presináptico», el estímulo eléctrico que se da al terminal). Eje vertical: su tamaño en % del inicial (hacia arriba, mayor). Eje horizontal: tiempo en minutos; en 0, la estimulación. Primero van las «mediciones de referencia», luego la «estimulación de acondicionamiento» (la que activa fuerte los receptores de glutamato tipo NMDA) y después las «mediciones posteriores al condicionamiento». Los puntos rojos quedan por encima del 100 % (LTP) y los azules por debajo (LTD).</p>
+'''))
 A('''<p><b>Mecanismo de la LTP.</b> La clave es el receptor de glutamato tipo NMDA, que en reposo está <b>tapado por Mg²⁺</b>:</p>
 <ol>
 <li>Con un estímulo suelto solo se abren los receptores de glutamato tipo AMPA (entra Na⁺); el NMDA sigue tapado.</li>
 <li>Con alta frecuencia la espina se <b>despolariza</b> mucho y el Mg²⁺ <b>sale</b> del poro (el interior ya no lo atrae).</li>
-<li>El receptor NMDA deja entrar <b>mucho Ca²⁺</b>. Es un <b>detector de coincidencia</b>: necesita glutamato <b>y</b> despolarización.</li>
-<li>El Ca²⁺ activa la <b>CaMKII</b> (quinasa dependiente de Ca²⁺ y calmodulina), que fosforila los receptores AMPA y hace que se <b>inserten más</b> en la membrana.</li>
-<li>Más receptores AMPA → más corriente con el mismo glutamato → sinapsis <b>potenciada</b>.</li>
+<li>El receptor de glutamato tipo NMDA deja entrar <b>mucho Ca²⁺</b>. Es un <b>detector de coincidencia</b>: necesita glutamato <b>y</b> despolarización.</li>
+<li>El Ca²⁺ activa quinasas, sobre todo la <b>CaMKII</b> (quinasa dependiente de Ca²⁺ y calmodulina), que hacen dos cosas (es el dibujo de la espina dendrítica de clase): (1) <b>fosforilan</b> (PO<sub>4</sub>) los receptores de glutamato tipo AMPA que ya había, que así conducen más, y (2) <b>insertan</b> receptores nuevos en la membrana.</li>
+<li>Para que dure, la CaMKII pone en marcha la <b>transcripción o la traducción</b> de proteínas nuevas.</li>
 </ol>
-<p><b>LTD, al revés:</b> con baja frecuencia entra <b>poco Ca²⁺</b> durante mucho tiempo. Eso activa <b>fosfatasas</b> (quitan fosfatos: calcineurina y proteína fosfatasa 1) y se <b>retiran</b> receptores AMPA. En los dos casos hay un <b>paso 5</b>: la CaMKII (en la LTP) o la calcineurina (en la LTD) ponen en marcha la <b>transcripción o la traducción</b> de proteínas nuevas, que son las que mantienen el cambio a largo plazo. Así, el Ca²⁺ decide si la sinapsis se refuerza o se debilita según <b>cuánto</b> entre.</p>
+<p>Resultado: más receptores de glutamato tipo AMPA, más corriente con el mismo glutamato, sinapsis <b>potenciada</b>.</p>
+<p><b>LTD, al revés:</b> con baja frecuencia entra <b>poco Ca²⁺</b> durante mucho tiempo. Eso activa <b>fosfatasas</b> (quitan fosfatos: la calcineurina y la proteína fosfatasa 1), que <b>retiran</b> receptores de glutamato tipo AMPA; también aquí la calcineurina pone en marcha la transcripción o la traducción para mantener el cambio. Así, el Ca²⁺ decide si la sinapsis se refuerza o se debilita según <b>cuánto</b> entre.</p>
 ''')
-A(fig(F.fig_ltp_ltd3d(), 'LTP (izquierda): sale el Mg²⁺ del receptor NMDA, entra mucho Ca²⁺, la CaMKII inserta más receptores AMPA. LTD (derecha): entra poco Ca²⁺, las fosfatasas retiran receptores AMPA.'))
+A(fig(F.fig_ltp_ltd3d(), 'LTP (izquierda): sale el Mg²⁺ del receptor de glutamato tipo NMDA, entra mucho Ca²⁺ y la CaMKII inserta más receptores de glutamato tipo AMPA. LTD (derecha): entra poco Ca²⁺ y las fosfatasas retiran receptores de glutamato tipo AMPA.'))
 
 # =====================================================================================
 A('<h2>6.LO QUE HAY QUE LLEVAR SABIDO</h2>\n')

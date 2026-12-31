@@ -11,6 +11,9 @@ head = m[:m.find('<body')]
 head = re.sub(r'<title>.*?</title>', '<title>Tema 16 · Mediadores de las sinapsis químicas</title>', head, flags=re.S)
 head = re.sub(r'<script.*?</script>', '', head, flags=re.S)
 
+def figx(svg, cap, exp):
+    return f'<figure>{svg}<figcaption>{cap}</figcaption><div class="exp" style="text-align:left;margin-top:3mm">{exp}</div></figure>\n'
+
 def fig(svg, cap):
     return f'<figure>{svg}<figcaption>{cap}</figcaption></figure>\n'
 
@@ -36,9 +39,10 @@ A('''<h3>Sinapsis rápidas y sinapsis lentas</h3>
 <li><b>Sinapsis lenta o metabotrópica.</b> La unión del neurotransmisor a su receptor induce la formación de un <b>segundo mensajero</b>, que modifica la permeabilidad de un canal iónico. Hay más pasos, así que tarda más, pero dura más y se amplifica. Así actúan la <b>acetilcolina</b> (receptor muscarínico), las <b>catecolaminas</b>, el <b>GABA</b> (receptor GABA tipo B) y el <b>glutamato</b> (receptores metabotrópicos).</li>
 </ul>
 <p>Fíjate en que <b>la misma molécula puede hacer las dos cosas</b> (acetilcolina, glutamato, GABA). Lo que decide si la sinapsis es rápida o lenta es el receptor de la célula postsináptica.</p>
-<p><b>Qué se ve en los dibujos.</b> A (rápida): el receptor nicotínico de acetilcolina, con su lugar de unión para la acetilcolina; al unirse, el canal iónico se abre y entra Na⁺ (y sale algo de K⁺). B (lenta): la acetilcolina se une a su receptor (muscarínico), la subunidad de la proteína G se disocia, y la proteína G se une al canal de K⁺ y hace que se abra (es lo del corazón, tema 14).</p>
+
 ''')
-A(fig(F.fig_rapida_lenta(), 'A: sinapsis rápida. El receptor nicotínico de acetilcolina es un canal: al unirse la acetilcolina se abre y entra Na⁺. B: sinapsis lenta. El receptor muscarínico de acetilcolina activa una proteína G, y esta abre un canal de K⁺.'))
+A(figx(F.fig_rapida_lenta(), 'A: sinapsis rápida. El receptor nicotínico de acetilcolina es un canal: al unirse la acetilcolina se abre y entra Na⁺. B: sinapsis lenta. El receptor muscarínico de acetilcolina activa una proteína G, y esta abre un canal de K⁺.', '''<p><b>Explicación de los dibujos de arriba.</b> A (rápida): el receptor nicotínico de acetilcolina, con su lugar de unión para la acetilcolina; al unirse, el canal iónico se abre y entra Na⁺ (y sale algo de K⁺). B (lenta): la acetilcolina se une a su receptor (muscarínico), la subunidad de la proteína G se disocia, y la proteína G se une al canal de K⁺ y hace que se abra (es lo del corazón, tema 14).</p>
+'''))
 A('''<h3>Los neuropéptidos</h3>
 <p>Son <b>cadenas de aminoácidos</b> que pueden actuar como neurotransmisores, pero también como <b>neuromoduladores</b> (tema 15). Su acción es <b>siempre metabotrópica</b>, y se diferencian de los neurotransmisores clásicos en tres cosas:</p>
 <ol>
@@ -80,10 +84,11 @@ A('''<h3>Receptores colinérgicos</h3>
 <li><b>Receptor nicotínico:</b> agonista la <b>nicotina</b>, antagonista el <b>curare</b>. Es <b>ionotrópico</b>: canal catiónico, entra Na⁺ y despolariza. Está en la placa motora (por eso el curare paraliza) y en los ganglios.</li>
 <li><b>Receptor muscarínico:</b> agonista la <b>muscarina</b>, antagonista la <b>atropina</b>. Es <b>metabotrópico</b>, con cinco subtipos: M1, M3, M4 (glandular) y M5 suben el IP₃ y el DAG; el <b>M2 (cardíaco)</b> baja el AMPc y abre canales de K⁺, y por eso la acetilcolina frena el corazón.</li>
 </ul>
-<p><b>Qué se ve en los dibujos.</b> El de la sinapsis completa: glucosa → mitocondria → acetil-CoA; con la colina, la colina acetiltransferasa hace la acetilcolina, que se guarda en vesículas; en la hendidura la acetilcolinesterasa la rompe y la colina vuelve al terminal; abajo, el receptor nicotínico (N) y el muscarínico (M). El otro dibujo pone cada receptor con su agonista (+) y su antagonista (−).</p>
+
 ''')
 A(fig(F.fig_colinergica(), 'La sinapsis colinérgica completa: síntesis, vesículas, degradación por la acetilcolinesterasa, recaptación de la colina y los dos receptores.'))
-A(fig(F.fig_nic_musc(), 'Receptor nicotínico (agonista nicotina, antagonista curare) y receptor muscarínico (agonista muscarina, antagonista atropina).'))
+A(figx(F.fig_nic_musc(), 'Receptor nicotínico (agonista nicotina, antagonista curare) y receptor muscarínico (agonista muscarina, antagonista atropina).', '''<p><b>Explicación de los dos dibujos de arriba.</b> El de la sinapsis completa: glucosa → mitocondria → acetil-CoA; con la colina, la colina acetiltransferasa hace la acetilcolina, que se guarda en vesículas; en la hendidura la acetilcolinesterasa la rompe y la colina vuelve al terminal; abajo, el receptor nicotínico (N) y el muscarínico (M). El otro dibujo pone cada receptor con su agonista (+) y su antagonista (−).</p>
+'''))
 A('''<h3>Glutamato: síntesis y recaptación</h3>
 <p>El <b>glutamato</b> es el principal neurotransmisor <b>excitador</b> del sistema nervioso central.</p>
 <ul>
@@ -100,14 +105,16 @@ A('''<h3>Receptores glutamatérgicos</h3>
 </ul>
 ''')
 A(fig(F.fig_receptores_glu(), 'Izquierda, los tres receptores ionotrópicos de glutamato (tipo AMPA, tipo NMDA y tipo kainato). Derecha, un receptor metabotrópico: grupo I por la fosfolipasa C, grupos II y III por la adenilil ciclasa.'))
-A('''<p><b>El receptor de glutamato tipo NMDA está regulado por la glicina extracelular y por el Mg²⁺.</b> La glicina es <b>coagonista</b>: sin ella, el glutamato solo no lo abre. El Mg²⁺ tapa el poro en reposo. Lo que muestra la diapositiva:</p>
-<ol>
-<li><b>(a) V<sub>m</sub> = −65 mV, solo glutamato:</b> el interior negativo atrae al Mg²⁺ dentro del poro. No pasa nada.</li>
-<li><b>(b) V<sub>m</sub> = −30 mV, glutamato y despolarización</b> (la despolarización la dan los receptores de glutamato tipo AMPA): el Mg²⁺ sale y entran <b>Ca²⁺ y Na⁺</b> y sale K⁺.</li>
-<li><b>En la espina dendrítica</b> (dibujo de la derecha), ese Ca²⁺ activa <b>quinasas</b> que (1) fosforilan los receptores de glutamato tipo AMPA y (2) insertan otros nuevos: es la LTP del tema 15.</li>
-</ol>
+A('''<p><b>El receptor de glutamato tipo NMDA está regulado por la glicina extracelular y por el Mg²⁺.</b> La glicina es <b>coagonista</b>: sin ella, el glutamato solo no lo abre. El Mg²⁺ tapa el poro en reposo.</p>
 ''')
-A(fig(F13b.fig_nmda3d(), 'El receptor de glutamato tipo NMDA: tapado por el Mg²⁺ en reposo; el receptor de glutamato tipo AMPA despolariza; sale el Mg²⁺ y entra Ca²⁺; el Ca²⁺ hace insertar más receptores de glutamato tipo AMPA.'))
+A(figx(F13b.fig_nmda3d(), 'El receptor de glutamato tipo NMDA: tapado por el Mg²⁺ en reposo; el receptor de glutamato tipo AMPA despolariza; sale el Mg²⁺ y entra Ca²⁺; el Ca²⁺ hace insertar más receptores de glutamato tipo AMPA.', '''<p><b>Explicación del dibujo de arriba</b>, paso a paso:</p>
+<ol>
+<li><b>A −65 mV, solo glutamato:</b> el interior negativo atrae al Mg²⁺ dentro del poro. No pasa nada.</li>
+<li><b>A −30 mV, glutamato y despolarización</b> (la despolarización la dan los receptores de glutamato tipo AMPA): el Mg²⁺ sale y entran <b>Ca²⁺ y Na⁺</b> y sale K⁺.</li>
+<li><b>Último paso:</b> ese Ca²⁺ activa <b>quinasas</b> que (1) fosforilan los receptores de glutamato tipo AMPA y (2) insertan otros nuevos: es la LTP del tema 15.</li>
+</ol>
+
+'''))
 A('''<p><b>Glutamato y muerte neuronal.</b> El glutamato puede ser responsable de la <b>muerte neuronal en situaciones de hipoxia</b> (falta de oxígeno, como en un ictus) <b>y en algunas enfermedades</b>. Es la excitotoxicidad. (Ampliación, el mecanismo: sin O₂ no hay ATP, la bomba Na⁺/K⁺ ATPasa se para y los transportadores de glutamato, que dependen del gradiente de Na⁺, dejan de recaptarlo. El glutamato se acumula, los receptores de glutamato tipo NMDA se quedan abiertos y entra tanto Ca²⁺ que se activan proteasas, lipasas y endonucleasas que destruyen la neurona. Al morir suelta más glutamato y daña a las vecinas.)</p>
 ''')
 
@@ -121,10 +128,11 @@ A('''<h3>Síntesis de las catecolaminas</h3>
 <li><b>Dopamina → noradrenalina</b>, por la <b>dopamina β-hidroxilasa</b> (DβH): añade un OH a la cadena. Ocurre <b>dentro de la vesícula</b> («vesicular» en la diapositiva).</li>
 <li><b>Noradrenalina → adrenalina</b>, por la <b>feniletanolamina N-metiltransferasa</b> (PNMT): añade un CH₃ al nitrógeno.</li>
 </ol>
-<p><b>Qué se ve en la diapositiva.</b> Al lado de cada paso, la molécula con lo que cambia coloreado (el OH nuevo, el COOH que se va, el CH₃). Las <b>flechas de puntos</b> que salen de la dopamina y de la noradrenalina y vuelven a la tirosina hidroxilasa indican que <b>los productos inhiben el primer paso</b>: si hay mucha catecolamina, se frena su síntesis.</p>
+
 <p>Cada célula tiene las enzimas solo hasta su paso: la neurona dopaminérgica se para en la dopamina, la noradrenérgica en la noradrenalina, y la adrenalina la hace sobre todo la médula suprarrenal.</p>
 ''')
-A(fig(F.fig_catecol(), 'La vía de síntesis de las catecolaminas, con la enzima de cada paso y lo que cambia en la molécula.'))
+A(figx(F.fig_catecol(), 'La vía de síntesis de las catecolaminas, con la enzima de cada paso y lo que cambia en la molécula.', '''<p><b>Explicación del dibujo de arriba.</b> Cada óvalo es una molécula de la vía, de izquierda a derecha. Encima de cada flecha va la enzima del paso; debajo, lo que cambia en la molécula y qué neuronas se quedan en ese producto. En la diapositiva, junto a cada paso, sale la fórmula con lo que cambia coloreado (el OH nuevo, el COOH que se va, el CH₃), y unas <b>flechas de puntos</b> que van de la dopamina y la noradrenalina a la tirosina hidroxilasa: <b>los productos inhiben el primer paso</b>, y si hay mucha catecolamina se frena su síntesis.</p>
+'''))
 A('''<h3>Sinapsis noradrenérgicas</h3>
 <ul>
 <li><b>Síntesis:</b> tirosina → L-DOPA → dopamina en el citosol; la dopamina entra en la vesícula y allí la DβH la hace noradrenalina (en las vesículas del dibujo pone «NA, DβH, ATP»).</li>
@@ -182,15 +190,17 @@ A('''<h3>GABA: síntesis e inactivación</h3>
 ''')
 A(fig(F.fig_ciclo_gaba(), 'Síntesis e inactivación del GABA: glutamato descarboxilasa en el terminal; recaptación; en la glía, GABA transaminasa → semialdehído succínico → ciclo de Krebs → glutamato → glutamina, que vuelve al terminal.'))
 A('''<h3>Receptor GABA tipo A</h3>
-<p>Es <b>ionotrópico</b>: un <b>canal de Cl⁻</b> de cinco subunidades. Con el GABA unido entra Cl⁻ y la célula se aleja del umbral. Lo que rotula la diapositiva:</p>
+<p>Es <b>ionotrópico</b>: un <b>canal de Cl⁻</b> de cinco subunidades. Con el GABA unido entra Cl⁻ y la célula se aleja del umbral.</p>
+''')
+A(figx(F.fig_gabaa(), 'El receptor GABA tipo A: canal de Cl⁻ con sitios para el GABA, las benzodiacepinas, los barbitúricos y los esteroides, y sitios de fosforilación.', '''<p><b>Explicación del dibujo de arriba.</b> Tiene rotulado:</p>
 <ul>
 <li>el <b>sitio para el GABA</b>;</li>
 <li>un <b>sitio de unión para benzodiacepinas</b>, otro <b>para barbitúricos</b> y otro <b>para esteroides</b>: no abren el canal solas, pero <b>refuerzan el efecto del GABA</b> (por eso son depresores);</li>
 <li><b>sitios de fosforilación</b> en la cara del citosol;</li>
-<li>en el recuadro, cada subunidad tiene <b>cuatro segmentos transmembrana (M1 a M4)</b>, y el <b>M2</b> (rojo) es el que forma la pared del poro.</li>
+<li>en el recuadro de la diapositiva, cada subunidad tiene <b>cuatro segmentos transmembrana (M1 a M4)</b>, y el <b>M2</b> (rojo) es el que forma la pared del poro.</li>
 </ul>
-''')
-A(fig(F.fig_gabaa(), 'El receptor GABA tipo A: canal de Cl⁻ con sitios para el GABA, las benzodiacepinas, los barbitúricos y los esteroides, y sitios de fosforilación.'))
+
+'''))
 A('''<h3>Receptor GABA tipo B</h3>
 <p>Es <b>metabotrópico</b> y es un <b>dímero</b> de dos receptores de siete segmentos (7TM), unidos por una hélice enrollada (<i>coiled-coil</i>):</p>
 <ul>
