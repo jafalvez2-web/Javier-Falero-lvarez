@@ -188,7 +188,28 @@ En tres frases: **el rendimiento cuántico depende del entorno del residuo**, po
 
 ## 4.4 Para qué se usa en el examen <span class="ex">· ha caído en examen</span>
 
-**1) Seguir el desplegamiento.** Se mide el espectro de emisión a distintas concentraciones de **urea** o **cloruro de guanidinio**, o a distintas **temperaturas**, y se representa el **λmax** o la **intensidad** frente a la condición. Sale una **sigmoide**: arriba y abajo las dos mesetas (plegada y desplegada) y en medio la transición. El **punto medio** es la **Cm** (concentración de desnaturalizante) o la **Tm** (temperatura). Con el modelo de dos estados se pasa a fracción plegada y a **ΔG** (Tema 9). Fíjate en que la fluorescencia informa de la **estructura terciaria** (el entorno del Trp), no de la secundaria.
+La fluorescencia del Trp se usa para dos preguntas: **¿cómo de estable es la proteína?** (seguir su desplegamiento) y **¿se le une un ligando?** (seguir una unión). Las dos se hacen igual: cambias algo poco a poco y vas midiendo cómo cambia la fluorescencia.
+
+**1) Seguir el desplegamiento.**
+
+**Qué quieres saber.** Cuánto aguanta la proteína plegada: cuánto hay que «castigarla» para que se despliegue. Una proteína que aguanta más es **más estable**.
+
+**Cómo se la castiga.** Hay dos maneras:
+
+- **Calentándola:** el calor agita la cadena y rompe las interacciones débiles que la mantienen plegada.
+- **Con un desnaturalizante**, como la **urea** o el **cloruro de guanidinio**: son moléculas que, a concentraciones altas (varios molar), rodean la cadena y hacen que estar desplegada le «cueste» menos, así que la proteína se despliega.
+
+**Qué haces.** Preparas varias muestras con cada vez más urea (o las calientas cada vez más), mides el espectro de emisión en cada una y apuntas el **λmax** (o la intensidad). Recuerda (apartado 4.3): plegada → λmax ≈ 330 nm; desplegada → λmax ≈ 350 nm.
+
+**Qué sale: una sigmoide** (una curva en forma de S tumbada):
+
+- **Al principio, una meseta:** con poca urea la proteína aguanta y sigue plegada; el λmax no cambia (≈ 330 nm).
+- **En medio, una subida brusca:** se despliega en un intervalo estrecho. Es brusca porque el plegamiento es **cooperativo**: las interacciones se sujetan unas a otras, y cuando empiezan a romperse se cae todo a la vez.
+- **Al final, otra meseta:** ya está toda desplegada (≈ 350 nm).
+
+**El número que se saca: el punto medio.** En el centro de la subida, **la mitad de las moléculas están plegadas y la mitad desplegadas**. Si lo que variabas era la urea, ese punto se llama **Cm** (la concentración media de desnaturalizante); si era la temperatura, **Tm** (temperatura media, o de fusión). **Cuanto mayor es la Cm o la Tm, más estable es la proteína**, porque hace falta más castigo para desplegarla. Así se comparan, por ejemplo, una proteína silvestre y un mutante.
+
+Si la proteína solo puede estar **plegada o desplegada** (sin estados intermedios), se dice que el desplegamiento es **de dos estados**. Entonces cada punto de la curva se puede pasar a **fracción plegada** (de 1 a 0, gráfica de la derecha) y, de ahí, a la energía de estabilización **ΔG**; eso se hace en el Tema 9. Fíjate en que la fluorescencia informa de la **estructura terciaria** (el entorno del Trp), no de la secundaria.
 
 [[IMG img/emm03/f_desnat.jpg 100%]]
 <p class="cap">Desplegamiento seguido por fluorescencia: el λmax pasa de ≈ 332 a ≈ 352 nm (izquierda), y eso se convierte en fracción plegada (derecha). El punto medio es la Cm o la Tm.</p>
@@ -201,13 +222,37 @@ Si la curva tiene **dos escalones** con una meseta en medio, la proteína **no**
 
 **¿Es reversible?** Después de desplegar, se vuelve a enfriar (o se diluye la urea) y se mide otra vez el espectro. Si recupera el de la proteína nativa, el desplegamiento es **reversible**. Si no lo recupera, no lo es: lo más frecuente es que la proteína desplegada haya **agregado**. Solo si es reversible tiene sentido calcular una Tm o una ΔG de la curva.
 
-**2) Seguir una unión.** La pregunta aquí es: «**¿se une este ligando a mi proteína, y con qué afinidad?**». Si el ligando se une **cerca de un Trp**, le cambia el entorno y la fluorescencia del Trp **cambia**: casi siempre **baja** (el ligando la «apaga»), a veces sube o se desplaza el máximo. El experimento es una **valoración**:
+**2) Seguir una unión.**
+
+**Qué es una unión.** Un **ligando** es cualquier molécula que se pega a la proteína: un fármaco, un lípido, un surfactante, otra proteína… Se pega de forma **no covalente** (con interacciones débiles), así que está continuamente pegándose y soltándose. En cada momento, unas moléculas de proteína tienen el ligando puesto (**unidas**) y otras no (**libres**). Cuanto más ligando añades, más proteínas lo tienen puesto.
+
+**Qué quieres saber.** Dos cosas: **si se une**, y **con qué fuerza** (la **afinidad**). Un ligando muy afín se pega con poquísima cantidad; uno poco afín necesita mucha.
+
+**Por qué sirve la fluorescencia.** Si el ligando se pega **cerca de un Trp**, le cambia el entorno y la fluorescencia del Trp **cambia**: casi siempre **baja** (el ligando le roba la energía, se dice que lo **apaga**), a veces sube o se desplaza el máximo. Así que el cambio de fluorescencia te dice **cuántas proteínas tienen ya el ligando**.
+
+**El experimento: una valoración.**
 
 1. Pones la proteína en la cubeta y mides su espectro de emisión.
 2. Añades un poco de ligando, mezclas y vuelves a medir. Repites con cada vez más ligando.
 3. Representas la intensidad frente a la concentración de ligando.
 
-Al principio la señal cambia mucho; cuando ya todas las moléculas de proteína tienen su ligando, deja de cambiar (meseta). Es una **curva de unión**, y la concentración a la que va por la mitad del cambio da la **K<sub>D</sub>**. Es lo que pasaba con los surfactantes y la transferrina (Enero 2026, EX-1).
+[[IMG img/emm03/c3_union_casos1.jpg 92%]]
+
+<p class="cap">Seroalbúmina bovina (marrón, PDB 4F5S) sola (1) y con eupatorina unida cerca de su Trp (2, verde). Curvas dibujadas para explicar, con K<sub>D</sub> = 10 µM.</p>
+
+**Cómo se lee la curva (gráfica 1).** Al principio, cada poco de ligando que añades encuentra muchas proteínas libres y se une: la señal **baja mucho**. Según se van ocupando, cada adición encuentra menos proteínas libres y la señal baja cada vez menos. Al final ya están **todas unidas** y añadir más ligando no cambia nada: **meseta**. Esa meseta es la prueba de que hay un **sitio de unión** que se llena (se **satura**).
+
+**La fracción unida (gráfica 2).** Es la misma curva puesta en otra escala: en vez de la intensidad, **qué parte de las proteínas tiene el ligando puesto**. Sin ligando vale 0 (ninguna); en la meseta vale 1 (todas). Se calcula con lo que ha bajado la señal respecto a lo que baja en total.
+
+**La K<sub>D</sub> (constante de disociación).** Es **la concentración de ligando a la que la mitad de las proteínas lo tienen puesto** (fracción unida = 0,5). Se lee en la gráfica: vas a 0,5 en el eje Y, cruzas hasta la curva y bajas al eje X. Se mide en unidades de concentración (µM, nM).
+
+[[IMG img/emm03/c3_union_casos2.jpg 46%]]
+
+<p class="cap">Dos ligandos que se unen a la misma proteína con distinta afinidad.</p>
+
+**Lo que tienes que recordar: cuanto MENOR es la K<sub>D</sub>, MÁS AFÍN es el ligando.** Parece al revés, pero tiene lógica: si con solo 2 µM ya tienes la mitad de las proteínas ocupadas, el ligando se pega muy fuerte; si necesitas 40 µM, se pega peor. En el examen, cuando comparas dos curvas, la que **sube antes** (a menos concentración) es la más afín.
+
+Es lo que pasaba con los surfactantes y la transferrina (Enero 2026, EX-1).
 
 <div class="examen" markdown="1">
 📌 **Ha salido en examen.** Enero 2026, 1.2: intensidad de fluorescencia del Trp de la apotransferrina frente a la concentración de surfactante (CTAB, TTAB, DTAB y SDS), con su CAC y su CMC (**EX-1**). Enero 2026, 2.5: «¿se podría hacer por fluorimetría?» (**EX-2**). Para practicar: **P1 y P4**.
@@ -337,7 +382,7 @@ Las gráficas de los dos primeros requisitos:
 
 - **cada pico es una población** de moléculas con una distancia D–A típica;
 - la **posición** del pico dice **cuánto de cerca** están las sondas (E alta = cerca = cadena **compacta**; E baja = lejos = cadena **extendida**);
-- el **área** de cada pico dice **qué fracción** de moléculas está en ese estado. Por eso, valorando con un ligando, se puede calcular la **fracción unida** y la **K<sub>D</sub>**, incluso a concentraciones **picomolares**, imposibles para otras técnicas.
+- el **área** de cada pico dice **qué fracción** de moléculas está en ese estado. Por eso, valorando con un ligando, se puede calcular la **fracción unida** y la **K<sub>D</sub>** (explicadas en el apartado 4.4), incluso a concentraciones **picomolares**, imposibles para otras técnicas.
 
 [[IMG img/emm03/f_smfret.jpg 100%]]
 <p class="cap">SmFRET. Derecha: una cadena con el donador y el aceptor en dos Cys pasa por el volumen del láser. Izquierda: histogramas de eficiencia; al añadir ligando, la población libre (E baja, extendida) se convierte en la unida (E alta, más compacta).</p>
