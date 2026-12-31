@@ -102,6 +102,26 @@ En cada gel: los **marcadores** (M, en kDa), la muestra **sin reductor** (no red
 
 **Cómo te lo pueden preguntar:** «¿está el dímero unido por puentes disulfuro?» (casos 2 y 3: compara no reductora y reductora); «¿cuántas subunidades tiene?» (masa de la SEC entre masa de la banda); «¿está pura y entera la proteína?» (caso 4).
 
+### Controles
+
+**Para qué sirven.** Un control es una medida extra para estar seguro de que lo que ves significa lo que crees. En la SDS-PAGE bastan dos.
+
+[[IMG img/emm02/c2_ctrl_sds_casos.jpg 92%]]
+
+<p class="cap">Cistatina (PDB 3GAX) e insulina (PDB 4INS), con sus dos cadenas unidas por puentes disulfuro (amarillo).</p>
+
+**Control 1 · Los marcadores.**
+
+- **El problema:** una banda sola no dice cuánto pesa la proteína.
+- **Qué haces:** en otra calle del mismo gel cargas una **escalera de proteínas de masa conocida** (los marcadores, M).
+- **Qué ves:** comparas la altura de tu banda con la de los marcadores y lees su masa (aquí, ≈ 12 kDa).
+
+**Control 2 · Sin y con reductor.**
+
+- **El problema:** el SDS separa las cadenas que van pegadas por fuerzas débiles, pero **no rompe los puentes disulfuro**.
+- **Qué haces:** cargas la misma muestra **sin reductor** y **con reductor** (DTT o β-mercaptoetanol, que sí los rompen).
+- **Qué ves:** si la banda **cambia** al añadir reductor, había cadenas unidas por puentes disulfuro; si no cambia, no los había.
+
 ## 2.3 SEC + SDS-PAGE = estado de oligomerización <span class="ex">· ha caído en examen</span>
 
 Juntando las dos técnicas: la SEC (nativa) mide el complejo entero y la SDS-PAGE (desnaturalizante) mide una cadena. Al dividir, sale el **número de subunidades**:
@@ -166,7 +186,29 @@ Estos son los casos que salen en los ejercicios. En todos, las flechas de arriba
 - «¿En qué estado de oligomerización está la proteína?» → casos 1–3, comparando con los patrones y con la masa de una cadena (SDS-PAGE).
 - «¿Se forma el complejo?» → casos 5 y 6. Es lo que se preguntó con SLR1 y GID1 (**EX-1**).
 - «¿Es consistente la masa con la de la secuencia?» → caso 7: si sale más pesada, sospecha de una proteína desordenada o alargada antes que de un oligómero.
-- «¿Qué control haría?» → pasar cada proteína **por separado**, pasar los **patrones** en la misma columna y analizar las **fracciones** de cada pico por **SDS-PAGE** para ver qué proteínas hay en él.
+- «¿Qué control haría?» → los dos controles de abajo.
+
+### Controles
+
+**Para qué sirven.** En la SEC, la pregunta típica es «¿se forma el complejo?», y salió en el examen (**EX-1**, «¿qué experimento usaría de control?»). Bastan dos controles.
+
+[[IMG img/emm02/c2_ctrl_sec_casos.jpg 92%]]
+
+<p class="cap">Barnasa (A) y barstar (B), que forman un complejo (PDB 1BRS).</p>
+
+**Control 1 · Pasar cada proteína por separado.**
+
+- **El problema:** si solo pasas la mezcla, no sabes si su pico sale **antes** de lo que saldría cada una sola.
+- **Qué haces:** pasas **A sola**, **B sola** y la **mezcla**, en la misma columna y con los mismos patrones.
+- **Qué ves:** si la mezcla sale antes que las dos, han formado un complejo más grande. El piquito que queda donde sale B sola es la B que sobraba.
+
+**Control 2 · SDS-PAGE de las fracciones.**
+
+- **El problema:** que la mezcla salga antes dice que hay algo más grande, pero no **qué proteínas** lleva.
+- **Qué haces:** recoges las fracciones que salen de la columna (cada mL) y las pasas por **SDS-PAGE**.
+- **Qué ves:** si en las fracciones del pico de la mezcla aparecen **las bandas de A y de B juntas**, el complejo lleva las dos.
+
+**Ojo:** si las proteínas llevan una etiqueta (como la Trx del EX-1), pasa también **la etiqueta sola** con la otra proteína, para descartar que sea la etiqueta la que se une.
 
 # 3.Masa a alta resolución: espectrometría de masas <span class="ex">· ha caído en examen</span>
 
@@ -322,6 +364,26 @@ Espectros ya **deconvolucionados**: en el eje X está la **masa** (no m/z). La c
 6. **Un pico al doble de la masa:** dos cadenas **unidas covalentemente** (por ejemplo, por un puente disulfuro).
 
 **Cómo te lo pueden preguntar:** «¿se ha obtenido la proteína correcta / los mutantes?» (casos 1 y 2: resta masas); «¿se une el compuesto covalentemente?» (casos 3 y 4); «¿qué porcentaje ha reaccionado?» (caso 5); «¿por qué sale un pico al doble?» (caso 6).
+
+### Controles
+
+**Para qué sirven.** En la espectrometría de masas, todo se decide **comparando masas**, así que los controles son las referencias con las que comparas. Bastan dos.
+
+[[IMG img/emm02/c2_ctrl_ms_casos.jpg 92%]]
+
+<p class="cap">KRAS (PDB 6OIM) sin tratar y con el sotorasib unido (verde).</p>
+
+**Control 1 · Medir la proteína sin tratar.**
+
+- **El problema:** un pico solo no dice si la proteína ha cambiado.
+- **Qué haces:** mides igual, el mismo día y en las mismas condiciones, la proteína **sin el tratamiento** (sin el ligando, sin la mutación…).
+- **Qué ves:** la **diferencia de masa** entre las dos es lo que se ha añadido o cambiado (aquí, +561 Da, lo que pesa el ligando).
+
+**Control 2 · Comparar con la masa de la secuencia.**
+
+- **El problema:** tienes que saber si lo que mides es la proteína que querías, entera.
+- **Qué haces:** calculas la masa a partir de su **secuencia de aminoácidos** (con un programa) y la comparas con la medida.
+- **Qué ves:** si coinciden, es la proteína correcta y entera. Si no, la diferencia te dice qué le pasa: le falta un trozo, tiene una modificación…
 
 ## 3.7 Huella peptídica (basta con la idea) <span class="nx">· no ha caído</span>
 
@@ -609,6 +671,26 @@ Distribuciones de tamaño **en intensidad**, con el diámetro en escala logarít
 5. **Un pico muy ancho y PDI > 0,3:** muestra **polidispersa**, con tamaños de todo tipo. El Z-average no sirve como tamaño de la proteína.
 
 **Cómo te lo pueden preguntar:** «¿está la muestra en condiciones para el experimento?» (caso 1 frente a 3 y 5); «¿qué le pasa a la proteína al calentarla / con el tratamiento?» (casos 2–4, comparando con la referencia); «¿qué significa el PDI?» (casos 1 y 5).
+
+### Controles
+
+**Para qué sirven.** El DLS es muy sensible a lo grande, así que los controles sirven para que unas pocas partículas grandes no te engañen. Bastan dos.
+
+[[IMG img/emm02/c2_ctrl_dls_casos.jpg 92%]]
+
+<p class="cap">Cistatina (PDB 3GAX) y unos agregados (marrón).</p>
+
+**Control 1 · Filtrar o centrifugar la muestra.**
+
+- **El problema:** unas pocas motas de **polvo** dispersan muchísima luz y dan un pico enorme de micras que no es la proteína.
+- **Qué haces:** **filtras** (o centrifugas) la muestra y el tampón antes de medir, y mides también **el tampón solo**.
+- **Qué ves:** el pico del polvo **desaparece** al filtrar; el que queda, de pocos nm, es la proteína.
+
+**Control 2 · Mirar la distribución en número.**
+
+- **El problema:** en **intensidad**, unos pocos agregados parecen la mayoría, porque lo grande dispersa muchísimo más.
+- **Qué haces:** pides al programa la distribución **en número** (cuántas partículas hay de cada tamaño).
+- **Qué ves:** si en número casi todo es monómero, los agregados son **muy pocos** y la muestra sirve.
 
 ## 4.4 SEC-MALS: la masa absoluta <span class="nx">· no ha caído</span>
 

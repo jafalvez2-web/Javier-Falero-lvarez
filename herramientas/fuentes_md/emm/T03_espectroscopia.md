@@ -398,20 +398,6 @@ Las gráficas de los dos primeros requisitos:
 📌 **Ha salido en examen.** Protimosina α e histona H1: histogramas de eficiencia de smFRET y fracción unida frente a [H1], requisitos de la muestra y controles (**EX-3**). Para practicar: **P2**.
 </div>
 
-### Requisitos y controles de un experimento de FRET <span class="ex">· ha caído en examen</span>
-
-**El problema** es el mismo que en la fluorescencia del Trp: tú mides la luz del donador y la del aceptor, calculas E y de ahí la distancia. Todo lo que meta **luz que no toca** o cambie la molécula te da una E falsa. Un **requisito** es lo que tiene que cumplir la muestra para que E signifique distancia; el **control** es cómo compruebas que lo cumple. En el examen se contesta así: **requisito → por qué → control**.
-
-| Requisito | Por qué, si no se cumple, E engaña | El control |
-|---|---|---|
-| **1. Cada molécula lleva un donador y un aceptor**, en el sitio elegido (normalmente dos Cys puestas por mutagénesis y marcadas con maleimidas) | Una molécula con solo donador da E = 0 aunque esté compacta; la sonda suelta da luz que no es de la proteína. | **Espectrometría de masas** (Tema 2) para ver que lleva las dos sondas, y **purificar** para quitar la sonda libre. |
-| **2. Las sondas no cambian la proteína** | Le has cambiado dos aminoácidos y le has pegado dos moléculas; si eso cambia cómo se pliega o se une, mides otra cosa. | Comparar la proteína marcada con la silvestre: mismo **CD**, misma **unión** (competición con proteína sin marcar). |
-| **3. Una pareja de sondas adecuada** | El FRET solo mide bien distancias cerca de R₀ (apartado de arriba). | Elegir sondas con buen solapamiento y R₀ parecido a la distancia esperada. |
-| **4. La luz de cada canal es de quien debe** | Parte de la luz del donador se cuela en el canal del aceptor, y el láser excita un poco al aceptor directamente: parece que hay transferencia sin haberla. | Muestras de **solo donador** y **solo aceptor**, para medir esa luz y restarla. |
-| **5. Las sondas giran libremente** | La fórmula de E supone que la orientación de las sondas no importa; si una está rígida, E deja de ser solo distancia. | Medir la **anisotropía** de las sondas: tiene que ser baja. |
-| **6. En smFRET, una molécula cada vez** | Si pasan dos moléculas a la vez por el láser, el destello mezcla dos E. | Concentración **picomolar**, tampones **filtrados** y sin impurezas fluorescentes, y superficies tratadas para que la proteína no se pegue. |
-
-
 ### Qué verás según cómo esté la proteína
 
 Histogramas de **FRET de molécula única**: cuántas moléculas tienen cada eficiencia E. Aquí, un ARN con el donador (amarillo) y el aceptor (rojo) en sus extremos.
@@ -430,7 +416,33 @@ Histogramas de **FRET de molécula única**: cuántas moléculas tienen cada efi
 3. **Dos picos:** hay **dos poblaciones**, libre y unida. El **área** de cada pico es la fracción de moléculas en ese estado.
 4. **Fracción unida frente a la concentración de ligando:** una curva de unión; donde vale 0,5 está la **K<sub>D</sub>**.
 
-**Cómo te lo pueden preguntar:** «explique el fundamento y las conclusiones» (casos 1–3: qué significa cada pico); «¿qué afinidad tiene?» (caso 4); «¿qué requisitos y controles?» (la tabla de arriba: requisito → por qué → control).
+**Cómo te lo pueden preguntar:** «explique el fundamento y las conclusiones» (casos 1–3: qué significa cada pico); «¿qué afinidad tiene?» (caso 4); «¿qué requisitos y controles?» (lo de abajo).
+
+### Requisitos y controles del FRET <span class="ex">· ha caído en examen</span>
+
+**Para qué sirven.** En el examen de la protimosina (**EX-3**) preguntaron qué requisitos debe cumplir la muestra y qué controles harías. Los **requisitos** son tres:
+
+- la molécula lleva **un donador y un aceptor** en dos puntos concretos (normalmente dos Cys puestas por mutagénesis);
+- las sondas están elegidas para que **R₀** se parezca a la distancia que quieres medir;
+- en smFRET, la muestra está **muy diluida** (picomolar), para que pase una molécula cada vez.
+
+Y los **controles** que lo comprueban son dos:
+
+[[IMG img/emm03/c3_ctrl_fret_casos.jpg 92%]]
+
+<p class="cap">El ARN marcado de los casos de arriba: con solo donador (gris) y con las dos sondas, unido a la proteína (en turquesa).</p>
+
+**Control 1 · Una muestra con solo donador.**
+
+- **El problema:** si a una molécula le falta el aceptor, no hay transferencia y da **E = 0** aunque esté compacta. En el histograma sale un pico que no es una población de verdad.
+- **Qué haces:** mides una muestra marcada **solo con el donador**.
+- **Qué ves:** dónde cae su pico (E ≈ 0). Así sabes que el pico a E ≈ 0 de tus medidas son moléculas mal marcadas, y no lo cuentas.
+
+**Control 2 · Que las sondas no estorben.**
+
+- **El problema:** le has cambiado dos aminoácidos y le has pegado dos moléculas; si eso cambia cómo se une, mides otra cosa.
+- **Qué haces:** comparas la molécula marcada con la que **no lleva sondas**: que se una igual (misma curva de unión, o que la sin marcar compita con la marcada) y que tenga el mismo espectro de CD.
+- **Qué ves:** si las curvas coinciden, las sondas no estorban.
 
 # 5.Actividad óptica: el dicroísmo circular <span class="ex">· ha caído en examen</span>
 
@@ -525,6 +537,26 @@ El primer mínimo de la hélice se da a **208–209 nm**; las dos cifras valen.
 4. **[θ]₂₂₂ frente a la temperatura da una sigmoide:** se pierde la hélice al calentar. El punto medio es la **Tm**. Para dar una Tm, el desplegamiento tiene que ser **reversible**.
 
 **Cómo te lo pueden preguntar:** «¿qué estructura secundaria tiene?» (casos 1–3: mira dónde están los mínimos); «¿cambia la estructura con la mutación o el ligando?» (si la forma es la misma, no cambia el tipo de estructura); «¿es estable?» (caso 4).
+
+### Controles
+
+**Para qué sirven.** Que el espectro de CD que comparas sea **solo de la proteína** y que se pueda comparar entre muestras. Bastan dos.
+
+[[IMG img/emm03/c3_ctrl_cd_casos.jpg 92%]]
+
+<p class="cap">Mioglobina (PDB 1A6M), toda hélice. Curvas dibujadas para explicar.</p>
+
+**Control 1 · Restar el tampón.**
+
+- **El problema:** el tampón y la cubeta también dan algo de señal, que se suma a la de la proteína.
+- **Qué haces:** mides **el tampón solo**, en la misma cubeta, y lo **restas** del espectro de la muestra.
+- **Qué ves:** lo que queda es el espectro de la proteína (aquí, una hélice α).
+
+**Control 2 · Saber la concentración.**
+
+- **El problema:** la elipticidad θ crece con la cantidad de proteína: la misma proteína, el doble de concentrada, da el doble de señal. Así no se pueden comparar dos muestras.
+- **Qué haces:** mides bien la **concentración** (por ejemplo, con la absorbancia a 280 nm) y pasas a **elipticidad molar por residuo [θ]** (apartado 5.2).
+- **Qué ves:** las dos curvas quedan iguales, como deben, porque es la misma proteína. Solo entonces una diferencia entre muestras significa un cambio de estructura.
 
 ## 5.4 CD en el UV cercano (250–320 nm): estructura terciaria <span class="nx">· no ha caído</span>
 

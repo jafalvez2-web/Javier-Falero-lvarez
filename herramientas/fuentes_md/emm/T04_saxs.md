@@ -411,6 +411,26 @@ En el SAXS, cada situación de la proteína deja su huella en **las cuatro gráf
 - «**¿Qué forma tiene?**»: la P(r) (simétrica, cola o jorobas, casos 1, 4 y 5).
 - «**¿Es un monómero o un oligómero?**»: la I(0)/c comparada con la de un patrón o con la masa de la secuencia (caso 2), y que cuadre con la SEC-MALS (Tema 2).
 
+## 10.4 Controles
+
+**Para qué sirven.** Que la curva que interpretas sea **solo de la proteína** y que la muestra esté **en buen estado**. Bastan dos.
+
+[[IMG img/emm04/c4_ctrl_saxs_casos.jpg 92%]]
+
+<p class="cap">Lisozima (PDB 1LYZ) y unos agregados. Curvas dibujadas para explicar.</p>
+
+**Control 1 · Restar el tampón** (apartado 4.2).
+
+- **El problema:** el agua y las sales del tampón **también dispersan** los rayos X.
+- **Qué haces:** mides el capilar con **el tampón solo**, exactamente el mismo en que está la proteína, y lo **restas** de la muestra.
+- **Qué ves:** lo que queda es la curva de la proteína. Donde más se nota es a q alto, porque allí la proteína ya dispersa muy poco.
+
+**Control 2 · Mirar el Guinier** (apartado 6.2).
+
+- **El problema:** unos pocos agregados disparan la señal a q bajo y dan un R<sub>G</sub> y una masa falsos.
+- **Qué haces:** antes de sacar ningún número, haces la gráfica de Guinier.
+- **Qué ves:** si es una **recta**, la muestra está bien y el R<sub>G</sub> vale; si **se curva hacia arriba** a q bajo, hay agregados (hacia abajo, repulsión).
+
 # 11.Ejercicios de examen resueltos
 
 Aquí solo están las preguntas y apartados de examen que **se pueden contestar con este tema**, resueltos. El SAXS ha salido en **Enero 2025**. Los apartados 1.3–1.5 de esa misma pregunta son de **RMN** y van en el Tema 7.
