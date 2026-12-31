@@ -260,31 +260,29 @@ Es lo que pasaba con los surfactantes y la transferrina (Enero 2026, EX-1).
 
 ### Los controles: ¿seguro que el cambio es por la unión? <span class="ex">· ha caído en examen</span>
 
-**El problema.** El fluorímetro no sabe de dónde viene la luz: solo cuenta **cuánta luz llega al detector** a esa λ. Tú quieres que esa luz sea **solo la del Trp**, y que cambie **solo porque el ligando se une**. Pero hay cosas que cambian la luz que llega al detector **sin que haya unión**: unas la hacen **bajar** y otras la hacen **subir**. Un **control** es un experimento extra que haces para **descartar** cada una. Así que, cuando en el examen te preguntan «¿qué controles haría?», lo que te piden es: **qué cosas te podrían engañar y cómo comprobarías que no están pasando.**
+**Para qué sirven.** Haces la valoración y la fluorescencia baja. Antes de decir «se une», hay que descartar que el ligando esté **estropeando la medida** por sí solo. Un **control** es una medida extra que hace justo eso. En el examen (Enero 2026, 2.5) basta con dar **dos**: el ligando solo y el filtro interno.
 
-**A. Cosas que hacen BAJAR la señal sin que haya unión** (te harían creer que se une cuando no):
+[[IMG img/emm03/c3_ctrl_casos1.jpg 92%]]
 
-| Lo que te puede engañar | Por qué baja la señal | El control |
-|---|---|---|
-| **1. El ligando absorbe la luz** (efecto de **filtro interno**) | Si el ligando absorbe a la λ con la que excitas o a la que emite el Trp, se «come» parte de la luz (dibujo de abajo). Llega menos luz al detector, aunque el ligando esté suelto. | Medir la **absorbancia del ligando** a esas λ y corregir; o repetir la valoración con **Trp libre** (NATA), que no tiene dónde unirse: si su fluorescencia también baja, la bajada no es por unión (es filtro interno o choques, apartado siguiente). |
-| **2. La dilución** | Cada vez que añades ligando añades volumen: la proteína se diluye y hay menos Trp en el haz. | Corregir por el volumen añadido, o hacer la misma valoración añadiendo **solo tampón**. |
-| **3. Demasiada proteína** | Si la proteína está muy concentrada, ella misma hace de filtro interno: la señal deja de ser proporcional a la cantidad de proteína. | Trabajar con la proteína diluida (A < 0,1). |
+<p class="cap">Seroalbúmina bovina (PDB 4F5S) con eupatorina (verde). Curvas dibujadas para explicar.</p>
 
-**B. Cosas que hacen SUBIR la señal sin que haya unión** (añaden luz que no es del Trp):
+**Control 1 · Medir el ligando solo.**
 
-| Lo que te puede engañar | Por qué sube la señal | El control |
-|---|---|---|
-| **4. El ligando emite o dispersa luz** | Si el ligando **fluoresce** a esas λ, o forma partículas (micelas, nanodiscos, agregados) que **desvían** luz hacia el detector, esa luz **se suma** a la del Trp. | Medir **el ligando solo** en tampón, a las mismas concentraciones, y **restarlo** de cada medida. |
+- **El problema:** algunos ligandos **emiten luz** a las mismas λ que el Trp, o forman partículas (micelas, nanodiscos) que la **dispersan** hacia el detector. El fluorímetro no distingue de quién es la luz: **suma** la del ligando a la del Trp.
+- **Qué haces:** repites la valoración **sin proteína**, solo tampón y ligando (curva verde), y la **restas** de lo que mediste (curva marrón).
+- **Qué ves:** lo que queda (negro a trazos) es la bajada que de verdad se debe a la unión. Sin restar, la bajada parece más pequeña de lo que es, y la K<sub>D</sub> sale mal.
 
-**Ojo:** si las partículas son muchas y la muestra se pone **turbia**, además de desviar luz hacia el detector **le quitan luz al haz** (como un filtro interno) y la señal puede bajar. El control es el mismo: medir el ligando solo y su absorbancia.
+**Control 2 · Descartar el filtro interno.**
 
-**¿Y por qué importa el caso B si lo que yo veo es que baja?** Porque lo que mides es la **suma** de las dos cosas: lo que baja el Trp al unirse **más** lo que añade el ligando. Si el ligando añade luz, **tapa parte de la bajada**: verás que baja menos de lo que baja de verdad, y la curva de unión (y la K<sub>D</sub>) saldrá mal. Y si la unión hace **subir** la fluorescencia (pasa a veces, por ejemplo cuando el Trp se mete en un sitio apolar), la luz extra del ligando parecería una unión que no existe. Por eso, **sea cual sea el sentido del cambio**, siempre hay que medir el ligando solo y restarlo.
+- **El problema:** si el ligando **absorbe** la luz con la que excitas o la que emite el Trp, se «come» parte de esa luz por el camino (dibujo de abajo). Llega menos luz al detector y la señal **baja aunque el ligando no se una**.
+- **Qué haces:** repites la valoración con **Trp libre** (en vez de la proteína). El Trp libre no tiene ningún sitio al que el ligando se pueda unir.
+- **Qué ves:** si la señal del Trp libre **no baja** (azul), la bajada de la proteína es por **unión**. Si **también baja** (rojo a trazos), es el filtro interno: el ligando se come la luz, no se une. (También se puede corregir midiendo la absorbancia del ligando a esas λ.)
 
-[[IMG img/emm03/f_filtro.jpg 92%]]
+[[IMG img/emm03/f_filtro.jpg 80%]]
 
-<p class="cap">El efecto de filtro interno: el detector solo ve el centro de la cubeta, y un ligando que absorbe a esas λ hace de «gafas de sol» para la luz que entra y para la que sale.</p>
+<p class="cap">El filtro interno: el detector solo ve el centro de la cubeta, y un ligando que absorbe a esas λ hace de «gafas de sol» para la luz que entra y para la que sale.</p>
 
-**Cómo se escribe en el examen** (es lo que pedía Enero 2026, 2.5): «Haría una valoración de la proteína con el ligando siguiendo la fluorescencia del Trp y sacaría la K<sub>D</sub> de la curva. Controles: el ligando solo, por si emite o dispersa luz; la corrección del filtro interno con las absorbancias o con Trp libre; y la corrección por dilución». Si el ligando tiene algo especial (los nanodiscos dispersan luz y su proteína de andamiaje también tiene Trp), di que ese es el control importante.
+**Cómo se escribe en el examen:** «Haría una valoración de la proteína con el ligando siguiendo la fluorescencia del Trp y sacaría la K<sub>D</sub> de la curva. Como controles, mediría el ligando solo, por si emite o dispersa luz, y repetiría la valoración con Trp libre para descartar el filtro interno». Si el ligando dispersa mucho (los nanodiscos de EX-2), di que el control del ligando solo es el importante.
 
 ### Para ir más allá: ¿se une o solo choca? (apagamiento estático y dinámico) <span class="nx">· no ha caído</span>
 
@@ -320,7 +318,7 @@ Hay una segunda comprobación: como K<sub>SV</sub> = k<sub>q</sub>·τ₀ (τ₀
 
 <p class="cap">Casos 3 y 4: albúmina sola y con eupatorina (verde) unida cerca de un Trp; la proteína GB1 a 0, 4 y 8 M de urea.</p>
 
-3. **Baja la intensidad al añadir un ligando, sin moverse el máximo:** el ligando **apaga** el Trp. Si los controles descartan el filtro interno y la dilución, y la bajada llega a una meseta, está **unido** cerca del Trp. Con Stern-Volmer a varias temperaturas se ve si el apagamiento es por unión (estático).
+3. **Baja la intensidad al añadir un ligando, sin moverse el máximo:** el ligando **apaga** el Trp. Si los dos controles (ligando solo y filtro interno) lo confirman y la bajada llega a una meseta, está **unido** cerca del Trp. Con Stern-Volmer a varias temperaturas se ve si el apagamiento es por unión (estático).
 4. **λmax (o la intensidad) frente a la urea o la temperatura da una sigmoide:** es la **curva de desplegamiento**. El punto medio es la Cm (o la Tm).
 
 **Cómo te lo pueden preguntar:** «¿está plegada la proteína?» (casos 1 y 2: mira el máximo); «¿se une el ligando?» (caso 3, y los controles del filtro interno y del ligando solo); «¿cómo seguiría el desplegamiento?» (caso 4).
