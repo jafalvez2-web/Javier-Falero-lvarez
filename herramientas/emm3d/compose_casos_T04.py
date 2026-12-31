@@ -33,20 +33,21 @@ Iu = np.mean([X.iq(Y, q) for Y in UNF], 0); hu = np.mean([hist(Y)[1] for Y in UN
 def mix(parts):
     Iq = sum(w*sp[k][0]/sp[k][1] for w, k in parts); r = sp[parts[0][1]][2]; Pr = sum(w*sp[k][3]/sp[k][1] for w, k in parts); return Iq, r, Pr
 rows = [
- ('1 · Globular y compacta', [(1, 'lyz')], None, '#d62728', ['x4b_lyz'], 'lisozima'),
- ('2 · Oligómero (trímero)', [(1, 'rsl')], [(1, 'rsla')], '#2e9d5b', ['x4b_rsl_a', 'x4b_rsl'], 'subunidad y trímero de RSL'),
- ('3 · Con un 1 % de agregados', [(0.99, 'lyz'), (0.01, 'agg')], [(1, 'lyz')], '#8b1a1a', ['x4b_lyz', 'x4b_agreg'], 'lisozima y unos pocos agregados'),
- ('4 · Desplegada o desordenada', [(1, 'unf')], [(1, 'lyz')], '#ef6c00', ['x4b_coil'], 'la misma cadena, desplegada'),
- ('5 · Alargada, con dos dominios', [(1, 'cam')], [(1, 'lyz')], '#1f3fd1', ['x4b_cam'], 'calmodulina'),
+ ('1 · Globular y compacta', [(1, 'lyz')], None, '#d62728', [('x4b_lyz', '#d62728', 'lisozima')]),
+ ('2 · Oligómero (trímero)', [(1, 'rsl')], [(1, 'rsla')], '#2e9d5b', [('x4b_rsl_a_g', '#8a8a8a', 'subunidad\n(gris)'), ('x4b_rsl', '#2e9d5b', 'trímero')]),
+ ('3 · Con un 1 % de agregados', [(0.99, 'lyz'), (0.01, 'agg')], [(1, 'lyz')], '#8b1a1a', [('x4b_lyz_g', '#8a8a8a', 'sin agregados\n(gris)'), ('x4b_agreg', '#8b1a1a', 'con agregados')]),
+ ('4 · Desplegada o desordenada', [(1, 'unf')], [(1, 'lyz')], '#ef6c00', [('x4b_lyz_g', '#8a8a8a', 'plegada\n(gris)'), ('x4b_coil', '#ef6c00', 'desplegada')]),
+ ('5 · Alargada, con dos dominios', [(1, 'cam')], [(1, 'lyz')], '#1f3fd1', [('x4b_lyz_g', '#8a8a8a', 'globular\n(gris)'), ('x4b_cam', '#1f3fd1', 'calmodulina')]),
 ]
 CR = {k: union_crop([f'{R}/{k}.png'])[0] for k in ['x4b_lyz', 'x4b_rsl_a', 'x4b_rsl', 'x4b_agreg', 'x4b_coil', 'x4b_cam']}
+CR['x4b_rsl_a_g'] = gray(CR['x4b_rsl_a']); CR['x4b_lyz_g'] = gray(CR['x4b_lyz'])
 REF = '#9e9e9e'
 def draw_row(fig, y0, h, row, first, H):
-    tit, parts, refp, col, ims, cap = row
+    tit, parts, refp, col, ims = row
     cur = mix(parts); ref = mix(refp) if refp else None
     rgs = []
-    xs = [0.06, 0.245, 0.43, 0.615]; w = 0.155
-    names = ['I(q)/c (log)', 'Guinier: ln I frente a q²', 'Kratky: q²·I', 'P(r)']
+    xs = [0.05, 0.225, 0.40, 0.575]; w = 0.145
+    names = ['Perfil I(q)', 'Guinier (ln I)', 'Kratky (q²·I)', 'P(r)']
     for j in range(4):
         ax = fig.add_axes([xs[j], y0 + h*0.22, w, h*0.62])
         for (Iq, r, Pr), c, lw, ls in ([(ref, REF, 1.3, '--')] if ref else []) + [(cur, col, 1.8, '-')]:
@@ -66,10 +67,11 @@ def draw_row(fig, y0, h, row, first, H):
         if first: fig.text(xs[j] + w/2, y0 + h + 0.12/H, names[j], fontsize=9.5, ha='center', fontweight='bold', color='#444')
         if j in (2, 3): ax.set_ylim(bottom=0)
     fig.text(0.07, y0 + h*0.90, tit, fontsize=10.5, fontweight='bold')
-    n = len(ims); W3 = 0.17/n
-    for k, im in enumerate(ims):
-        a2 = fig.add_axes([0.81 + k*W3, y0 + h*0.18, W3, h*0.66]); a2.imshow(CR[im]); a2.axis('off')
-    fig.text(0.895, y0 + h*0.06, cap, fontsize=8.5, ha='center', color=col)
+    n = len(ims); W3 = 0.245/n
+    for k, (im, c2, name) in enumerate(ims):
+        a2 = fig.add_axes([0.755 + k*W3, y0 + h*0.22, W3, h*0.62]); a2.imshow(CR[im]); a2.axis('off')
+        a2.text(0.5, -0.02, name, transform=a2.transAxes, ha='center', va='top', fontsize=8, color=c2, fontweight='bold', linespacing=1.0)
+
 def figure_rows(rs, fn):
     H = 1.9*len(rs) + 0.3; fig = plt.figure(figsize=(7.4, H)); h = 1.9/H
     for i, row in enumerate(rs): draw_row(fig, 1 - 0.3/H - (i + 1)*h, h, row, i == 0, H)

@@ -131,7 +131,7 @@ Siempre los mismos cinco pasos. Las soluciones de los ejercicios van con estos m
 
 ### Qué verás según cómo esté la proteína
 
-Estos son los casos que salen en los ejercicios. En todos, las flechas de arriba son los **patrones** (en kDa) y la línea gris a trazos marca dónde sale el **monómero**, que es la referencia. Debajo de cada pico, la proteína que lo da, todas a la misma escala (cistatina, PDB 3GAX y 1G96; barnasa y barstar, PDB 1BRS).
+Estos son los casos que salen en los ejercicios. En todos, las flechas de arriba son los **patrones** (en kDa) y la línea gris a trazos marca dónde sale el **monómero**, que es la referencia. Cada pico lleva escrito **qué es**, y debajo va la proteína que lo da **con el mismo nombre y el mismo color**, todas a la misma escala (cistatina, PDB 3GAX y 1G96; barnasa y barstar, PDB 1BRS). Así se hace en todas las figuras de «Qué verás» de los apuntes.
 
 [[IMG img/emm02/c2_sec_casos1.jpg 92%]]
 
@@ -149,7 +149,7 @@ Estos son los casos que salen en los ejercicios. En todos, las flechas de arriba
 
 [[IMG img/emm02/c2_sec_casos3.jpg 92%]]
 
-<p class="cap">Casos 5 y 6: A (azul), B (verde) y la mezcla de las dos (gris).</p>
+<p class="cap">Casos 5 y 6: A sola (azul), B sola (verde) y la mezcla de las dos (negro).</p>
 
 5. **Mezcla de A y B que sale antes que cada una:** forman un **complejo**. Si en la mezcla desaparecen los picos de A y B sueltas, todo está unido; si quedan, sobra una de las dos.
 6. **Mezcla de A y B que da los dos picos de siempre:** **no** se unen (o se unen tan poco que el complejo no aguanta la carrera).

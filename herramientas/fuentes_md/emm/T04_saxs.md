@@ -385,9 +385,9 @@ Si **no hay estructura**, se puede construir un modelo «desde cero» (**ab init
 
 ## 10.3 Qué verás según cómo esté la proteína
 
-En el SAXS, cada situación de la proteína deja su huella en **las cuatro gráficas a la vez**. Cada fila es un caso: perfil I(q), Guinier, Kratky y P(r), calculados a partir de estructuras reales del PDB, y a la derecha la molécula. En gris discontinuo va la **referencia** con la que se compara: la lisozima plegada (1LYZ) o, en el caso 2, una sola subunidad.
+En el SAXS, cada situación de la proteína deja su huella en **las cuatro gráficas a la vez**. Cada fila es un caso: perfil I(q), Guinier, Kratky y P(r), calculados a partir de estructuras reales del PDB, y a la derecha la molécula. La curva gris a trazos es la **referencia** con la que se compara, y a la derecha va dibujada también en gris: la lisozima plegada (1LYZ) o, en el caso 2, una sola subunidad. La curva de color es el caso, y su molécula va dibujada en ese mismo color.
 
-[[IMG img/emm04/c4_saxs_casos1.jpg 100%]]
+[[IMG img/emm04/c4_saxs_casos1.jpg 92%]]
 
 <p class="cap">Casos 1–3: lisozima (PDB 1LYZ); lectina RSL, una subunidad y el trímero (PDB 2BT9), a la misma concentración en mg/mL; lisozima con un 1 % de agregados.</p>
 
@@ -395,7 +395,7 @@ En el SAXS, cada situación de la proteína deja su huella en **las cuatro gráf
 2. **Oligómero (trímero):** la **I(0)/c es tres veces mayor** (pesa el triple); la I(q) **cae antes** y el Guinier tiene **más pendiente** (R<sub>G</sub> mayor); la P(r) se va a distancias mayores (D<sub>max</sub> mayor). Sigue siendo compacto: campana en el Kratky.
 3. **Con unos pocos agregados:** la curva **sube a q bajo** y el **Guinier se curva hacia arriba** a la izquierda. El resto de la curva (Kratky) casi no cambia, porque la mayoría de las moléculas siguen bien. El R<sub>G</sub> que sale del Guinier es falso. Si se curvara **hacia abajo**, sería repulsión (muestra muy concentrada, poca sal).
 
-[[IMG img/emm04/c4_saxs_casos2.jpg 100%]]
+[[IMG img/emm04/c4_saxs_casos2.jpg 92%]]
 
 <p class="cap">Casos 4 y 5: la cadena de la lisozima desplegada al azar (misma masa) y la calmodulina (PDB 1CLL), dos dominios unidos por una hélice larga.</p>
 
