@@ -492,3 +492,207 @@ def fig_reversible():
     b.append(sub(200, 214, 'el poro se abre, crece y la vesícula', '#444', 9.2) + sub(200, 227, 'se aplana en la membrana: sale todo', '#444', 9.2))
     b.append(sub(530, 214, 'el poro se abre y se vuelve a cerrar varias', '#444', 9.2) + sub(530, 227, 'veces: la misma vesícula se reutiliza', '#444', 9.2))
     return SVG(700, 236, ''.join(b))
+
+
+# ===== Gráficas redibujadas de las diapositivas 16-22 =====
+from graficas import Graf
+import math as _m
+from dibujos3d import linea as _ln, rotulo as _rt
+
+def _escala(x, y, lv, tv, lh=None, th=None):
+    s = _ln(x, y, x, y - lv, '#333', 1.3) + _rt(x + 4, y - lv / 2 + 3, tv, 8.5, 'start', '#333')
+    if lh:
+        s += _ln(x, y + 8, x + lh, y + 8, '#333', 1.3) + _rt(x + lh / 2, y + 20, th, 8.5, 'middle', '#333')
+    return s
+
+def _tit(x, y, t, col='#222', size=10.5):
+    return _rt(x, y, t, size, 'middle', col, 700)
+
+def fig_cap_corrientes():
+    """Diapositiva 16: corriente capacitativa e iónica con despolarización pequeña y grande."""
+    b = []
+    b.append(_tit(150, 14, 'Despolarización pequeña (de −60 a −50 mV)'))
+    g = Graf(40, 26, 220, 34, 0, 10, -62, -48)
+    g.curva(lambda t: -60 if t < 1 or t > 9 else -50, n=400, color='#222', w=1.6)
+    b.append(g.svg() + _rt(14, 46, 'V', 9, 'end', '#333') + _rt(34, 58, '−60', 8, 'end', '#666') + _rt(34, 32, '−50', 8, 'end', '#666'))
+    h = Graf(40, 72, 220, 70, 0, 10, -1.2, 1.4)
+    h.guia(y=0, x=10, color='#999', dash='3 3')
+    def im(t):
+        v = 0
+        if t >= 1: v += 1.2 * _m.exp(-(t - 1) / 0.12) + (0.18 if t < 9 else 0)
+        if t >= 9: v -= 1.0 * _m.exp(-(t - 9) / 0.12)
+        return v
+    h.curva(im, n=800, color='#6a3d9a', w=1.6)
+    b.append(h.svg())
+    b.append(_rt(34, 84, 'sale', 8, 'end', '#666') + _rt(34, 136, 'entra', 8, 'end', '#666') + _rt(34, 112, 'I', 9, 'end', '#333'))
+    b.append(_rt(70, 80, 'I_c', 9, 'start', '#c0392b', 700) + _rt(150, 98, 'I_i (pequeña)', 9, 'middle', '#1d4a8c') + _rt(250, 140, 'I_c', 9, 'end', '#c0392b', 700))
+    # fórmula
+    b.append(_rt(470, 40, 'I_m = I_i + I_c', 13, 'middle', '#222', 700))
+    b.append(_rt(470, 62, 'corriente iónica + corriente capacitativa', 9, 'middle', '#555'))
+    b.append(_rt(470, 96, 'I_c = C_m · (dV ÷ dt): solo existe', 9.5, 'middle', '#c0392b'))
+    b.append(_rt(470, 110, 'mientras el voltaje está cambiando', 9.5, 'middle', '#c0392b'))
+    # grande
+    b.append(_tit(345, 172, 'Despolarización grande (de −60 a 0 mV)'))
+    G = Graf(40, 186, 270, 30, 0, 10, -62, 2)
+    G.curva(lambda t: -60 if t < 1 else 0, n=400, color='#222', w=1.6)
+    b.append(G.svg() + _rt(34, 196, 'V', 9, 'end', '#333'))
+    H = Graf(40, 228, 270, 110, 0, 10, -1.6, 1.6)
+    H.guia(y=0, x=10, color='#999', dash='3 3')
+    def tot(t):
+        if t < 1: return 0
+        u = t - 1
+        ina = -1.5 * (1 - _m.exp(-u / 0.35)) ** 3 * _m.exp(-u / 1.0)
+        ik = 1.5 * (1 - _m.exp(-u / 1.6)) ** 4
+        ic = 1.5 * _m.exp(-u / 0.08)
+        return ina + ik + ic
+    H.curva(tot, n=900, color='#6a3d9a', w=1.6)
+    b.append(H.svg() + _rt(34, 240, 'sale', 8, 'end', '#666') + _rt(34, 334, 'entra', 8, 'end', '#666'))
+    b.append(_rt(60, 236, 'I_c', 9, 'start', '#c0392b', 700) + _rt(110, 336, 'entra Na⁺', 9, 'start', '#1d4a8c') + _rt(300, 244, 'sale K⁺', 9, 'end', '#1d4a8c'))
+    J = Graf(380, 228, 270, 110, 0, 10, -1.6, 1.6)
+    J.guia(y=0, x=10, color='#999', dash='3 3')
+    J.curva(lambda t: 0 if t < 1 else 1.5 * (1 - _m.exp(-(t - 1) / 1.6)) ** 4, n=600, color='#24774f', w=1.8)
+    J.curva(lambda t: 0 if t < 1 else -1.5 * (1 - _m.exp(-(t - 1) / 0.35)) ** 3 * _m.exp(-(t - 1) / 1.0), n=600, color='#c0392b', w=1.8)
+    b.append(J.svg())
+    b.append(_rt(640, 244, 'I_K (medida con TTX)', 9, 'end', '#24774f', 700) + _rt(640, 330, 'I_Na (medida con TEA)', 9, 'end', '#c0392b', 700))
+    b.append(_rt(345, 360, 'Eje horizontal: tiempo (escala de unos ms). Arriba de cada caso, el voltaje impuesto; debajo, la corriente.', 9, 'middle', '#444'))
+    return SVG(690, 370, ''.join(b).replace('I_c', 'I꜀').replace('I_i', 'Iᵢ').replace('I_m', 'Iₘ').replace('C_m', 'Cₘ').replace('I_K', 'I(K⁺)').replace('I_Na', 'I(Na⁺)'))
+
+def fig_montajes():
+    """Diapositiva 17: los dos montajes de fijación de voltaje."""
+    b = []
+    for k, (tit, amp) in enumerate([('Medición de corrientes transmembrana (pipeta de patch clamp)', False), ('Medición de corrientes de amperometría (electrodo de carbono)', True)]):
+        y = 30 + k * 120
+        b.append(_rt(345, y - 12, tit, 10, 'middle', '#222', 700))
+        b.append(f'<ellipse cx="110" cy="{y+45}" rx="70" ry="45" fill="#cfe8ec" stroke="#2a6f7a" stroke-width="1.4"/>')
+        if not amp:
+            b.append(f'<path d="M178,{y+38} L260,{y+28} L260,{y+62} L178,{y+52} Z" fill="#eef3f8" stroke="#555"/>')
+            x0 = 260
+        else:
+            b.append(f'<circle cx="182" cy="{y+45}" r="8" fill="#fff" stroke="#2a6f7a" stroke-width="1.4"/>')
+            b.append(f'<rect x="200" y="{y+39}" width="70" height="12" fill="#222"/>')
+            for i in range(5):
+                b.append(f'<circle cx="{190+i*3}" cy="{y+35-i*3}" r="1.3" fill="#c0392b"/>')
+            x0 = 270
+        b.append(_ln(x0, y + 45, 330, y + 45, '#333', 1.3))
+        b.append(f'<path d="M330,{y+25} L330,{y+65} L380,{y+45} Z" fill="#fff" stroke="#333" stroke-width="1.3"/>' + _rt(347, y + 49, 'FBA', 9, 'middle', '#333', 700))
+        b.append(_ln(380, y + 45, 430, y + 45, '#333', 1.3) + f'<circle cx="445" cy="{y+45}" r="14" fill="#fff" stroke="#333" stroke-width="1.3"/>' + _rt(445, y + 49, 'I', 11, 'middle', '#333', 700))
+        b.append(f'<path d="M330,{y+45} L320,{y+45} L320,{y+12} L400,{y+12} L400,{y+45}" fill="none" stroke="#333" stroke-width="1"/>')
+        txt = ('mide la corriente que cruza la membrana' if not amp else 'mide la corriente de las moléculas que se oxidan en la punta')
+        b.append(_rt(475, y + 49, txt, 9, 'start', '#444'))
+    return SVG(690, 262, ''.join(b))
+
+def fig_cap_secrecion():
+    """Diapositiva 18 B y C: capacidad y liberación medidas a la vez."""
+    b = []
+    b.append(_tit(170, 14, 'B. Toda la célula (escala de segundos)'))
+    g = Graf(30, 30, 250, 70, 0, 60, -0.1, 1.1)
+    g.curva(lambda t: 1 / (1 + _m.exp(-(t - 28) / 4)), color='#1d4a8c', w=1.8)
+    b.append(g.svg() + _rt(30, 26, 'capacidad de la membrana celular', 9, 'start', '#1d4a8c', 700) + _escala(292, 80, 30, '10 pF'))
+    h = Graf(30, 120, 250, 80, 0, 60, -0.05, 1.1)
+    random.seed(3)
+    h.curva(lambda t: max(0, _m.exp(-((t - 30) / 7) ** 2) + 0.07 * (random.random() - 0.5)) if t > 12 else 0.01 * random.random(), n=400, color='#c0392b', w=1.2)
+    b.append(h.svg() + _rt(30, 128, 'liberación de serotonina', 9, 'start', '#c0392b', 700) + _escala(292, 165, 30, '10 µM', 40, '20 s'))
+    b.append(_tit(520, 14, 'C. Detalle: vesícula a vesícula'))
+    G = Graf(380, 30, 260, 80, 0, 10, -0.1, 4.3)
+    G.curva(lambda t: sum(1 for s in (2.2, 4.8, 7.0, 8.8) if t > s), n=800, color='#1d4a8c', w=1.8)
+    b.append(G.svg() + _rt(380, 26, 'capacidad', 9, 'start', '#1d4a8c', 700) + _escala(652, 95, 22, '100 fF'))
+    H = Graf(380, 130, 260, 60, 0, 10, -0.1, 1.1)
+    H.curva(lambda t: sum((0.9 * _m.exp(-(t - s) / 0.25) if t > s else 0) for s in (2.25, 4.85, 7.05, 8.85)), n=900, color='#c0392b', w=1.4)
+    b.append(H.svg() + _rt(380, 128, 'corriente de amperometría', 9, 'start', '#c0392b', 700) + _escala(652, 185, 22, '100 pA', 20, '2 s'))
+    for s in (2.2, 4.8, 7.0, 8.8):
+        b.append(_ln(G.X(s), 30, G.X(s), 190, '#bbb', 0.8, '2 3'))
+    return SVG(690, 220, ''.join(b))
+
+def fig_poro_diapo():
+    """Diapositivas 19 y 20: el poro de fusión."""
+    b = []
+    # tres estados
+    for k, t in enumerate(['1. Poro cerrado', '2. Poro abierto', '3. Fusión completa']):
+        x = 60 + k * 110
+        b.append(_rt(x, 14, t, 9.5, 'middle', '#222', 700))
+        b.append(_ln(x - 45, 80, x + 45, 80, '#a88a63', 4))
+        if k < 2:
+            b.append(f'<circle cx="{x}" cy="46" r="22" fill="#fdf6e8" stroke="#a88a63" stroke-width="3"/>')
+            b.append(f'<rect x="{x-4}" y="66" width="8" height="18" fill="{"#7fb3c8" if k==0 else "#fff"}" stroke="#4a7d93"/>')
+            for i in range(7):
+                b.append(f'<circle cx="{x-10+(i%4)*7}" cy="{38+(i//4)*10}" r="2.3" fill="#3b3b8f"/>')
+            if k == 1:
+                for i in range(3):
+                    b.append(f'<circle cx="{x-3+i*3}" cy="{90+i*5}" r="2.3" fill="#3b3b8f"/>')
+        else:
+            b.append(f'<path d="M{x-45},80 Q{x-30},80 {x-25},55 Q{x},20 {x+25},55 Q{x+30},80 {x+45},80" fill="#fdf6e8" stroke="#a88a63" stroke-width="3"/>')
+            b.append(f'<rect x="{x-24}" y="78" width="48" height="6" fill="#fff"/>')
+            for i in range(10):
+                b.append(f'<circle cx="{x-18+(i%5)*9}" cy="{88+(i//5)*9}" r="2.3" fill="#3b3b8f"/>')
+    # traza serotonina
+    g = Graf(380, 20, 280, 80, 0, 10, -0.05, 1.1)
+    g.curva(lambda t: 0 if t < 3 else (0.12 + 0.02 * _m.sin(t * 9) if t < 6.3 else 0.12 + 0.95 * _m.exp(-((t - 6.8) / 0.25) ** 2)), n=900, color='#222', w=1.6)
+    b.append(g.svg() + _rt(380, 16, 'liberación de serotonina (amperometría)', 9, 'start', '#222', 700))
+    b.append(_rt(g.X(4.6), g.Y(0.12) + 16, '«pie» (foot)', 9, 'middle', '#a87b14', 700) + _rt(g.X(6.8) + 8, g.Y(1.0), 'fusión completa', 9, 'start', '#c0392b', 700))
+    # diapositiva 20 B
+    b.append(_tit(170, 136, 'Medida del poro con la impedancia'))
+    C = Graf(40, 150, 240, 30, 0, 10, -0.1, 1.1)
+    C.curva(lambda t: 0 if t < 2 else 1 - _m.exp(-(t - 2) / 0.15), n=400, color='#1d4a8c', w=1.8)
+    b.append(C.svg() + _rt(34, 168, 'Cₘ', 9, 'end', '#1d4a8c', 700) + _escala(292, 180, 20, '0,1 pF'))
+    I = Graf(40, 192, 240, 30, 0, 10, -0.1, 1.1)
+    I.curva(lambda t: 0 if t < 2 else _m.exp(-(t - 2) / 0.8) * (1 - _m.exp(-(t - 2) / 0.1)), n=400, color='#c0392b', w=1.8)
+    b.append(I.svg() + _rt(34, 212, 'I', 9, 'end', '#c0392b', 700) + _escala(292, 222, 20, '10 pA', 48, '2 ms'))
+    P = Graf(400, 150, 240, 100, -3, 12, 0, 8)
+    P.ejes('ms', '')
+    P.ticks_x([0, 5, 10])
+    random.seed(5)
+    P.curva(lambda t: (0.15 * random.random()) if t < 0 else (1.2 + 0.35 * t + 0.6 * (random.random() - 0.5)) if t < 2.3 else None, n=300, color='#6a3d9a', w=1.2)
+    P.puntos([(2.3 + i * 0.45, 2.0 + i * 0.27) for i in range(20)], '#555', 1.4)
+    b.append(P.svg())
+    b.append(_rt(P.X(-2.8), P.Y(1.5), 'salto inicial', 8.5, 'start', '#6a3d9a') + _rt(P.X(-2.8), P.Y(0.8), '(≈ 500 pS)', 8.5, 'start', '#6a3d9a'))
+    b.append(_rt(P.X(12), P.Y(7.9), 'diámetro del poro (nm), puntos', 8.5, 'end', '#555') + _rt(P.X(4), P.Y(5.6), 'conductancia del poro', 8.5, 'middle', '#6a3d9a'))
+    for v in (0, 2, 4, 6, 8):
+        b.append(_rt(P.X(12) + 6, P.Y(v) + 3, str(v), 8, 'start', '#555'))
+    return SVG(690, 285, ''.join(b))
+
+def fig_flicker():
+    """Diapositiva 21: fusión con parpadeo y parpadeo aislado."""
+    b = []
+    for k, (tit, completa) in enumerate([('Fusión con parpadeo (termina en fusión completa)', True), ('Parpadeo aislado (fusión reversible)', False)]):
+        x0 = 30 + k * 340
+        b.append(_tit(x0 + 140, 14, tit))
+        g = Graf(x0, 30, 280, 70, 0, 10, -0.05, 1.1)
+        if completa:
+            f = lambda t: 0 if t < 3 else (0.13 + 0.03 * _m.sin(t * 10) if t < 6.5 else 0.13 + 0.9 * _m.exp(-((t - 7) / 0.22) ** 2))
+        else:
+            f = lambda t: (0.14 + 0.04 * _m.sin(t * 9)) if 3 < t < 7.5 else 0
+        g.curva(f, n=900, color='#c0392b', w=1.6)
+        b.append(g.svg() + _rt(x0, 28, 'liberación de serotonina', 9, 'start', '#c0392b', 700))
+        h = Graf(x0, 120, 280, 40, 0, 10, -0.1, 1.1)
+        def s(t, c=completa):
+            if c:
+                if t > 6.5: return 1
+                return 1 if (3 < t < 6.5 and int((t - 3) * 2.3) % 2 == 0) else 0
+            return 1 if (3 < t < 7.5 and int((t - 3) * 2.3) % 2 == 0) else 0
+        h.curva(s, n=1200, color='#1d4a8c', w=1.6)
+        b.append(h.svg() + _rt(x0, 118, 'superficie de la célula (capacidad)', 9, 'start', '#1d4a8c', 700))
+        b.append(_rt(x0 + 140, 182, 'el poro se abre y se cierra varias veces' + (' y al final se dilata' if completa else ' y no llega a dilatarse'), 9, 'middle', '#444'))
+    return SVG(690, 192, ''.join(b))
+
+def fig_beso_escape():
+    """Diapositiva 22: fusión y colapso frente a beso y escape."""
+    b = []
+    estados = ['«Ensamblada»', '«Programada»', '«Montada»', 'Armada', '¡Fuego!', 'Beso… ¡escape!']
+    for i, t in enumerate(estados):
+        x = 70 + i * 105
+        b.append(_ln(x - 50, 120, x + 50, 120, '#a88a63', 4))
+        cy = 100 if i < 4 else 108
+        b.append(f'<circle cx="{x}" cy="{cy}" r="15" fill="#dbe7f7" stroke="#2b5c9e" stroke-width="2"/>')
+        if i >= 3:
+            b.append(f'<rect x="{x-14}" y="{116}" width="8" height="10" fill="#7fb36b"/><rect x="{x+6}" y="{116}" width="8" height="10" fill="#7fb36b"/>')
+        if i == 4:
+            b.append(_rt(x + 22, 140, 'Ca²⁺', 9, 'start', '#c0392b', 700) + f'<circle cx="{x}" cy="{124}" r="3" fill="#c0392b"/>')
+        b.append(_rt(x, 74, t, 9.5, 'middle', '#222', 700))
+        if i < 5:
+            b.append(f'<path d="M{x+20},{100} L{x+82},{100}" stroke="#555" stroke-width="1.2" marker-end="url(#fl17)"/>')
+    b.append('<defs><marker id="fl17" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="#555"/></marker></defs>')
+    b.append('<rect x="320" y="40" width="370" height="100" rx="6" fill="none" stroke="#7fa7c9" stroke-dasharray="4 3"/>' + _rt(505, 34, 'conjunto «fácilmente liberable»', 9.5, 'middle', '#2b5c9e', 700))
+    b.append(_rt(210, 34, 'maduración: adquieren la capacidad de fundirse', 9.5, 'middle', '#555'))
+    b.append(f'<path d="M490,150 Q490,190 300,190 Q70,190 60,140" fill="none" stroke="#9b59b6" stroke-width="3" marker-end="url(#fl17)"/>' + _rt(280, 205, 'fusión y colapso: la vesícula se aplana y se recupera por endocitosis (vesículas recubiertas)', 9, 'middle', '#9b59b6', 700))
+    b.append(f'<path d="M600,130 Q610,175 500,178 Q390,178 385,124" fill="none" stroke="#2e8b57" stroke-width="3" marker-end="url(#fl17)"/>' + _rt(520, 225, 'fusión por «beso y escape»: el poro se cierra y la vesícula', 9, 'middle', '#2e8b57', 700) + _rt(520, 238, 'vuelve sin colapsar, lista para otra vez', 9, 'middle', '#2e8b57', 700))
+    return SVG(700, 248, ''.join(b))
