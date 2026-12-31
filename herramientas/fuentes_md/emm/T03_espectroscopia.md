@@ -201,33 +201,51 @@ Si la curva tiene **dos escalones** con una meseta en medio, la proteína **no**
 
 **¿Es reversible?** Después de desplegar, se vuelve a enfriar (o se diluye la urea) y se mide otra vez el espectro. Si recupera el de la proteína nativa, el desplegamiento es **reversible**. Si no lo recupera, no lo es: lo más frecuente es que la proteína desplegada haya **agregado**. Solo si es reversible tiene sentido calcular una Tm o una ΔG de la curva.
 
-**2) Seguir una unión.** Si un ligando se une **cerca de un Trp**, su fluorescencia cambia (sube, baja o se desplaza). Se valora añadiendo ligando y se representa la intensidad frente a la concentración: sale una **curva de unión** de la que se obtiene la **K<sub>D</sub>**. Es lo que pasaba con los surfactantes y la transferrina (Enero 2026, EX-1).
+**2) Seguir una unión.** La pregunta aquí es: «**¿se une este ligando a mi proteína, y con qué afinidad?**». Si el ligando se une **cerca de un Trp**, le cambia el entorno y la fluorescencia del Trp **cambia**: casi siempre **baja** (el ligando la «apaga»), a veces sube o se desplaza el máximo. El experimento es una **valoración**:
+
+1. Pones la proteína en la cubeta y mides su espectro de emisión.
+2. Añades un poco de ligando, mezclas y vuelves a medir. Repites con cada vez más ligando.
+3. Representas la intensidad frente a la concentración de ligando.
+
+Al principio la señal cambia mucho; cuando ya todas las moléculas de proteína tienen su ligando, deja de cambiar (meseta). Es una **curva de unión**, y la concentración a la que va por la mitad del cambio da la **K<sub>D</sub>**. Es lo que pasaba con los surfactantes y la transferrina (Enero 2026, EX-1).
 
 <div class="examen" markdown="1">
 📌 **Ha salido en examen.** Enero 2026, 1.2: intensidad de fluorescencia del Trp de la apotransferrina frente a la concentración de surfactante (CTAB, TTAB, DTAB y SDS), con su CAC y su CMC (**EX-1**). Enero 2026, 2.5: «¿se podría hacer por fluorimetría?» (**EX-2**). Para practicar: **P1 y P4**.
 </div>
 
-<div class="warn" markdown="1">
-**Controles que siempre te pueden preguntar** (los que se esperan en «¿qué controles haría?»):
+### Los controles: ¿seguro que baja porque se une? <span class="ex">· ha caído en examen</span>
 
-- **Medir el ligando solo**: puede fluorescer él mismo o dispersar luz (micelas, nanodiscos, agregados).
-- **Efecto de filtro interno**: si el ligando absorbe a la λ de excitación o de emisión, «se come» luz y la intensidad baja **sin que haya unión**. Se corrige con las absorbancias o con un control con Trp libre (N-acetil-triptófanamida, NATA). Está dibujado justo debajo.
-- **Concentración de proteína** baja (A < 0,1) para que la señal sea proporcional a la concentración.
-- **Dilución**: corregir la señal por el volumen añadido.
-</div>
+**El problema.** Ves que la fluorescencia **baja** al añadir el ligando y quieres concluir «se une». Pero la fluorescencia puede bajar por motivos que **no tienen nada que ver con la unión**. Un **control** es un experimento extra que haces para **descartar** cada uno de esos motivos. Así que, cuando en el examen te preguntan «¿qué controles haría?», lo que te piden es: **qué cosas te podrían engañar y cómo comprobarías que no están pasando.**
+
+En fluorescencia son siempre las mismas cuatro:
+
+| Lo que te puede engañar | Por qué cambia la señal sin que haya unión | El control |
+|---|---|---|
+| **1. El ligando emite o dispersa luz** | Si el ligando fluoresce a esas λ, o forma partículas (micelas, nanodiscos, agregados) que desvían luz hacia el detector, esa luz se suma a la del Trp. | Medir **el ligando solo** en tampón, a las mismas concentraciones, y restarlo. |
+| **2. El ligando absorbe la luz** (efecto de **filtro interno**) | Si el ligando absorbe a la λ con la que excitas o a la que emite el Trp, se «come» parte de la luz (dibujo de abajo). Llega menos luz al detector y la señal baja aunque no se una. | Medir la **absorbancia del ligando** a esas λ y corregir; o repetir la valoración con **Trp libre** (NATA), que no tiene dónde unirse: si también baja, es filtro interno y no unión. |
+| **3. La dilución** | Cada vez que añades ligando añades volumen: la proteína se diluye y la señal baja un poco. | Corregir por el volumen añadido, o hacer la misma valoración añadiendo **solo tampón**. |
+| **4. Demasiada proteína** | Si la proteína está muy concentrada, ella misma absorbe la luz y la señal deja de ser proporcional. | Trabajar con la proteína diluida (A < 0,1). |
 
 [[IMG img/emm03/f_filtro.jpg 92%]]
 
-<p class="cap">Dibujo propio del efecto de filtro interno: el detector solo ve el centro de la cubeta, y un ligando que absorbe a esas λ hace de «gafas de sol» para la luz que entra y para la que sale.</p>
+<p class="cap">El efecto de filtro interno: el detector solo ve el centro de la cubeta, y un ligando que absorbe a esas λ hace de «gafas de sol» para la luz que entra y para la que sale.</p>
 
-### Apagamiento dinámico y estático (Stern-Volmer)
+**Cómo se escribe en el examen** (es lo que pedía Enero 2026, 2.5): «Haría una valoración de la proteína con el ligando siguiendo la fluorescencia del Trp y sacaría la K<sub>D</sub> de la curva. Controles: el ligando solo, por si emite o dispersa luz; la corrección del filtro interno con las absorbancias o con Trp libre; y la corrección por dilución». Si el ligando tiene algo especial (los nanodiscos dispersan luz y su proteína de andamiaje también tiene Trp), di que ese es el control importante.
 
-Sale en casi todos los papers de «proteína + fármaco» con fluorescencia (como el propuesto P4), así que conviene entenderlo. Cuando un ligando **apaga** (*quench*) la fluorescencia del Trp, puede hacerlo de dos formas:
+### Para ir más allá: ¿se une o solo choca? (apagamiento estático y dinámico) <span class="nx">· no ha caído</span>
 
-- **Apagamiento dinámico (por choques):** el ligando no está unido. El Trp se excita y, **durante los ≈ 10 ns** que dura excitado, el ligando choca con él y le roba la energía. Si sube la temperatura, las moléculas se mueven más, chocan más y **el apagamiento aumenta**.
-- **Apagamiento estático (por unión):** el ligando **ya está unido** a la proteína formando un **complejo** antes de que llegue la luz, y ese complejo no emite. Si sube la temperatura, el complejo se deshace un poco y **el apagamiento disminuye**.
+**Cuándo te hace falta.** No ha salido en ningún examen. Pero sale en casi todos los papers de «proteína + fármaco» con fluorescencia (como el propuesto P4): si en una figura ves **F₀/F frente a la concentración de ligando**, es esto.
 
-Se distinguen con la **gráfica de Stern-Volmer**: se representa **F₀/F** (fluorescencia sin ligando entre fluorescencia con ligando) frente a la concentración de ligando **[Q]**. Sale una recta, **F₀/F = 1 + K<sub>SV</sub>·[Q]**, cuya pendiente es la **constante de Stern-Volmer (K<sub>SV</sub>)**. Se hace a varias temperaturas y se mira **hacia dónde va la pendiente**:
+**El contexto.** Has hecho los controles de arriba y la fluorescencia sigue bajando de verdad: el ligando **apaga** el Trp. Para apagarlo, el ligando tiene que estar tocando al Trp justo cuando este está excitado (unos 10 ns). Eso puede pasar de dos maneras, y **solo una es una unión**:
+
+- **Apagamiento estático (por unión):** el ligando **ya está unido** a la proteína, formando un **complejo**, antes de que llegue la luz, y ese complejo no emite. Es lo que querías demostrar. Si subes la temperatura, el complejo se deshace un poco y **el apagamiento disminuye**.
+- **Apagamiento dinámico (por choques):** el ligando **no** está unido: va suelto por la disolución y, por casualidad, **choca** con el Trp mientras está excitado y le roba la energía. Si subes la temperatura, las moléculas se mueven más, chocan más y **el apagamiento aumenta**.
+
+**Cómo se distinguen: la gráfica de Stern-Volmer.**
+
+1. Llama **F₀** a la fluorescencia sin ligando y **F** a la fluorescencia con cada concentración de ligando **[Q]**. Calcula **F₀/F**: sin ligando vale 1, y cuanto más apaga, más grande.
+2. Representa F₀/F frente a [Q]. Sale una recta, **F₀/F = 1 + K<sub>SV</sub>·[Q]**. Su pendiente, la **constante de Stern-Volmer (K<sub>SV</sub>)**, dice cuánto apaga.
+3. Repite a dos o tres **temperaturas** y mira hacia dónde va la pendiente: si **sube** con la temperatura, es **dinámico** (choques); si **baja**, es **estático** (se une).
 
 [[IMG img/emm03/f_quench.jpg 92%]]
 
@@ -328,16 +346,19 @@ Las gráficas de los dos primeros requisitos:
 📌 **Ha salido en examen.** Protimosina α e histona H1: histogramas de eficiencia de smFRET y fracción unida frente a [H1], requisitos de la muestra y controles (**EX-3**). Para practicar: **P2**.
 </div>
 
-<div class="warn" markdown="1">
-**Requisitos y controles de un experimento de FRET** (se preguntaron en la protimosina):
+### Requisitos y controles de un experimento de FRET <span class="ex">· ha caído en examen</span>
 
-- **Marcaje:** la proteína tiene que llevar **un donador y un aceptor** en posiciones concretas, normalmente **dos Cys** introducidas por mutagénesis (con maleimidas). Hay que **comprobar el marcaje** (espectrometría de masas, Tema 2) y **quitar la sonda libre**.
-- **El marcaje no debe cambiar la proteína:** comprobar que la proteína marcada **se une igual** que la silvestre (actividad, competición con proteína sin marcar, CD).
-- **Pareja de sondas** con buen solapamiento y un **R₀ parecido** a la distancia que esperas medir.
-- **Controles de solo donador y solo aceptor**, para corregir el paso de luz de un canal al otro y la excitación directa del aceptor.
-- **Anisotropía** de las sondas: que giren libremente (si no, la orientación falsea la distancia).
-- Para **smFRET**: concentración **picomolar** (una molécula cada vez en el volumen), tampones **filtrados** y sin impurezas fluorescentes, y superficies tratadas para que la proteína no se pegue.
-</div>
+**El problema** es el mismo que en la fluorescencia del Trp: tú mides la luz del donador y la del aceptor, calculas E y de ahí la distancia. Todo lo que meta **luz que no toca** o cambie la molécula te da una E falsa. Un **requisito** es lo que tiene que cumplir la muestra para que E signifique distancia; el **control** es cómo compruebas que lo cumple. En el examen se contesta así: **requisito → por qué → control**.
+
+| Requisito | Por qué, si no se cumple, E engaña | El control |
+|---|---|---|
+| **1. Cada molécula lleva un donador y un aceptor**, en el sitio elegido (normalmente dos Cys puestas por mutagénesis y marcadas con maleimidas) | Una molécula con solo donador da E = 0 aunque esté compacta; la sonda suelta da luz que no es de la proteína. | **Espectrometría de masas** (Tema 2) para ver que lleva las dos sondas, y **purificar** para quitar la sonda libre. |
+| **2. Las sondas no cambian la proteína** | Le has cambiado dos aminoácidos y le has pegado dos moléculas; si eso cambia cómo se pliega o se une, mides otra cosa. | Comparar la proteína marcada con la silvestre: mismo **CD**, misma **unión** (competición con proteína sin marcar). |
+| **3. Una pareja de sondas adecuada** | El FRET solo mide bien distancias cerca de R₀ (apartado de arriba). | Elegir sondas con buen solapamiento y R₀ parecido a la distancia esperada. |
+| **4. La luz de cada canal es de quien debe** | Parte de la luz del donador se cuela en el canal del aceptor, y el láser excita un poco al aceptor directamente: parece que hay transferencia sin haberla. | Muestras de **solo donador** y **solo aceptor**, para medir esa luz y restarla. |
+| **5. Las sondas giran libremente** | La fórmula de E supone que la orientación de las sondas no importa; si una está rígida, E deja de ser solo distancia. | Medir la **anisotropía** de las sondas: tiene que ser baja. |
+| **6. En smFRET, una molécula cada vez** | Si pasan dos moléculas a la vez por el láser, el destello mezcla dos E. | Concentración **picomolar**, tampones **filtrados** y sin impurezas fluorescentes, y superficies tratadas para que la proteína no se pegue. |
+
 
 ### Qué verás según cómo esté la proteína
 
@@ -357,7 +378,7 @@ Histogramas de **FRET de molécula única**: cuántas moléculas tienen cada efi
 3. **Dos picos:** hay **dos poblaciones**, libre y unida. El **área** de cada pico es la fracción de moléculas en ese estado.
 4. **Fracción unida frente a la concentración de ligando:** una curva de unión; donde vale 0,5 está la **K<sub>D</sub>**.
 
-**Cómo te lo pueden preguntar:** «explique el fundamento y las conclusiones» (casos 1–3: qué significa cada pico); «¿qué afinidad tiene?» (caso 4); «¿qué requisitos y controles?» (los del recuadro de arriba).
+**Cómo te lo pueden preguntar:** «explique el fundamento y las conclusiones» (casos 1–3: qué significa cada pico); «¿qué afinidad tiene?» (caso 4); «¿qué requisitos y controles?» (la tabla de arriba: requisito → por qué → control).
 
 # 5.Actividad óptica: el dicroísmo circular <span class="ex">· ha caído en examen</span>
 
