@@ -1,0 +1,70 @@
+{
+ "nombre": "prueba3d_espectroscopia",
+ "tema": "Tema 3 · Técnicas espectroscópicas",
+ "marca": "Estructura de Macromoléculas · T3",
+ "voz": {
+  "motor": "edge",
+  "voz": "es-ES-AlvaroNeural",
+  "velocidad": "+5%"
+ },
+ "velocidad": "+5%",
+ "escenas": [
+  {
+   "tipo": "tres",
+   "escenario": "fluorimetro",
+   "titulo": "Cómo funciona un fluorímetro",
+   "apartado": "4.2 La fluorescencia del Trp",
+   "beats": [
+    {
+     "texto": "Vamos a ver primero cómo es por dentro el aparato con el que medimos la fluorescencia: el fluorímetro."
+    },
+    {
+     "texto": "Todo empieza en la lámpara, que da luz blanca. Esa luz entra en un monocromador, que la separa en colores y deja pasar solo una longitud de onda. Elegimos 295 nanómetros, porque a esa longitud de onda solo se excita el triptófano."
+    },
+    {
+     "texto": "Esa luz violeta llega a la cubeta, donde está la proteína. Los triptófanos absorben los fotones y pasan al estado excitado."
+    },
+    {
+     "texto": "Unos nanosegundos después vuelven al estado fundamental y emiten luz, con menos energía, es decir, a mayor longitud de onda. Y la emiten en todas las direcciones."
+    },
+    {
+     "texto": "Por eso el detector no se pone enfrente, sino a noventa grados: así no le llega la luz con la que excitamos, solo la que emite la muestra. Antes pasa por un segundo monocromador, el de emisión, que va barriendo las longitudes de onda."
+    },
+    {
+     "texto": "Y lo que sale es el espectro de emisión: la intensidad frente a la longitud de onda, con su máximo hacia 340 nanómetros."
+    }
+   ]
+  },
+  {
+   "tipo": "tres",
+   "escenario": "despliegue",
+   "pdb": "1PGA",
+   "trp": 43,
+   "titulo": "La proteína real detrás de la gráfica",
+   "apartado": "4.3 Lo que dice el máximo",
+   "beats": [
+    {
+     "texto": "Ahora vamos con una proteína de verdad: la GB1, con su estructura real del PDB. En rojo, su hélice alfa; en verde azulado, su lámina beta. Y fuera, el agua."
+    },
+    {
+     "texto": "Tiene un solo triptófano, el 43, que está enterrado en el núcleo hidrofóbico, rodeado de cadenas apolares y lejos del agua. Si lo excitamos, emite mucho y con el máximo hacia 330 nanómetros, hacia el azul."
+    },
+    {
+     "texto": "Fíjate ahora qué pasa cuando la proteína se despliega. La cadena se abre, el triptófano queda expuesto, y el agua llega hasta él."
+    },
+    {
+     "texto": "Mira la gráfica a la vez: el máximo se desplaza hacia 350 nanómetros, hacia el rojo, y la intensidad baja. Es el desplazamiento al rojo, la señal de que el triptófano ha salido al agua."
+    },
+    {
+     "texto": "Con esto montamos la curva de desplegamiento. Vamos añadiendo urea, y en cada concentración medimos dónde está el máximo."
+    },
+    {
+     "texto": "Al principio no cambia nada: la proteína sigue plegada y el máximo se queda en 330. Luego, de golpe, todas las moléculas se despliegan a la vez: eso es la cooperatividad. Y al final, la meseta de la proteína desplegada, a 350."
+    },
+    {
+     "texto": "El punto medio de la sigmoide es la Cm: la concentración de urea a la que la mitad de las moléculas están desplegadas. Esta curva está dibujada para explicar, no es un dato del paper."
+    }
+   ]
+  }
+ ]
+}

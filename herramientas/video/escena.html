@@ -115,6 +115,8 @@ table.pz-t tr:last-child td { font-weight: 800; color: var(--tinta); border-bott
 .mecanismo .cuerpo { left: 20px; right: 20px; top: 96px; bottom: 10px; overflow: hidden; border-radius: 14px; }
 .mecanismo .titulo { font-size: 44px; top: 22px; }
 .mecanismo-lienzo { position: absolute; inset: 0; }
+.tres .cuerpo { left: 20px; right: 20px; top: 96px; bottom: 10px; overflow: hidden; border-radius: 14px; background: radial-gradient(ellipse at 40% 45%, #fffdf7 0%, #f1ecdf 100%); }
+.tres .titulo { font-size: 44px; top: 22px; }
 .mecanismo-leyenda { position: absolute; right: 14px; bottom: 10px; font-size: 15px; font-weight: 700; color: #5b6170; background: rgba(251,250,246,.9); padding: 3px 10px; border-radius: 10px; }
 .mecanismo-leyenda .pf { display: inline-block; width: 22px; height: 22px; line-height: 22px; text-align: center; border-radius: 50%; background: #ffd23f; border: 2px solid #b88a00; color: #7a5a00; font-weight: 800; font-size: 13px; }
 .mecanismo-rotulo { position: absolute; left: 50%; transform: translateX(-50%); bottom: 6px; font-family: "Caveat"; font-weight: 700; font-size: 38px; color: var(--naranja); background: var(--papel); padding: 0 10px; }
@@ -140,6 +142,9 @@ table.pz-t tr:last-child td { font-weight: 800; color: var(--tinta); border-bott
 <div id="marca"></div>
 <script src="node_modules/roughjs/bundled/rough.js"></script>
 <script src="mecanismo.js"></script>
+<script src="node_modules/three/build/three.min.js"></script>
+<script src="pdb/datos.js"></script>
+<script src="tres.js"></script>
 <script>
 "use strict";
 const NS = "http://www.w3.org/2000/svg";
@@ -295,6 +300,7 @@ function construye(esc_, i, cues, beatsIni) {
     pz._ajusta = () => { pz.style.zoom = 1; const h = pz.clientHeight, sh = pz.scrollHeight; if (sh > h + 2) pz.style.zoom = (h / sh * 0.98).toFixed(3); };
     AJUSTES.push(pz._ajusta);
   }
+  else if (esc_.tipo === "tres") { window.construyeTres(esc_, cuerpo, anim, beatsIni); }
   else if (esc_.tipo === "mecanismo") {
     window.construyeMecanismo(esc_, cuerpo, anim, s0, beatsIni, rough);
   }
@@ -404,7 +410,7 @@ window.inicia = function (guion, linea) {
     });
     const { div, anim } = construye(e, i, cues, L.beats.map(b => b.ini - L.ini));
     esc_.appendChild(div);
-    ESTADO.escenas.push({ tipo: e.tipo, div, anim, ini: L.ini, fin: L.fin, beats: L.beats, textos: e.beats.map(b => b.texto), migas: e.beats.map(b => b._miga || ""), carteles: e.beats.map(b => b._banner || null), camara: e.tipo === "mecanismo" ? [] : camara, cuerpo: div.querySelector(".lienzo") || div.querySelector(".cuerpo") });
+    ESTADO.escenas.push({ tipo: e.tipo, div, anim, ini: L.ini, fin: L.fin, beats: L.beats, textos: e.beats.map(b => b.texto), migas: e.beats.map(b => b._miga || ""), carteles: e.beats.map(b => b._banner || null), camara: (e.tipo === "mecanismo" || e.tipo === "tres") ? [] : camara, cuerpo: div.querySelector(".lienzo") || div.querySelector(".cuerpo") });
     decorado(div, i);
   });
   document.querySelectorAll(".trazo path").forEach(p => { const L = p.getTotalLength(); p.dataset.len = L; p.style.strokeDasharray = L; p.style.strokeDashoffset = L; });
