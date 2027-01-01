@@ -444,7 +444,7 @@ window.inicia = function (guion, linea) {
     decorado(div, i);
   });
   document.querySelectorAll(".trazo path").forEach(p => { const L = p.getTotalLength(); p.dataset.len = L; p.style.strokeDasharray = L; p.style.strokeDashoffset = L; });
-  return document.fonts.ready.then(() => { ESTADO.escenas.forEach(E => (E.div.style.display = "block")); AJUSTES.forEach(f => f()); return true; });
+  return Promise.all([document.fonts.ready].concat(window.ESPERAS || [])).then(() => { ESTADO.escenas.forEach(E => (E.div.style.display = "block")); AJUSTES.forEach(f => f()); return true; });
 };
 const suave = x => x <= 0 ? 0 : x >= 1 ? 1 : x * x * (3 - 2 * x);
 function fondoAnimado(t) {

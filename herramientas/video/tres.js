@@ -94,7 +94,7 @@
     const lat = d.lat.map(a => ({ res: a[0], rn: a[1], nm: a[2], v: new THREE.Vector3(a[3], a[4], a[5]).sub(centro) }));
     return { ca, des, ss, num, lat };
   }
-  const COL_SS = { h: new THREE.Color("#e0604f"), e: new THREE.Color("#2fa69a"), c: new THREE.Color("#b9b6c8") };
+  const COL_SS = { h: new THREE.Color("#e0604f"), e: new THREE.Color("#2fa69a"), c: new THREE.Color("#b9b6c8"), n: new THREE.Color("#f2b630") };
   function tubo(pts, ss, radio, u) {
     u = u || 0; const GR = new THREE.Color("#b9b6c8");
     const curva = new THREE.CatmullRomCurve3(pts, false, "catmullrom", 0.5);
@@ -382,6 +382,7 @@
     const L = 19.6; // distancia capilar → detector
     const qs = []; for (let q = 0.005; q <= 0.5; q += 0.005) qs.push(q);
     const Iq = debye(P.ca, qs);
+    const lg = Iq.map(Math.log10), res = lg.map((v, k) => { let m = 0, n = 0; for (let d = -6; d <= 6; d++) { const x = lg[k + d]; if (x !== undefined) { m += x; n++; } } return v - m / n; }); // resalta las oscilaciones (los anillos)
     const et = capaEtiquetas(caja);
     const G = grafica(et.svg, 820, 110, 340, 220, { x: "q (Å⁻¹)", y: "I(q)", x0: 0, x1: 0.5, y0: -3.2, y1: 0.1, marcasX: [0, 0.1, 0.2, 0.3, 0.4, 0.5], marcasY: [0, -1, -2, -3], fmtY: v => "10" + (v ? "⁻" + "⁰¹²³"[-v] : "⁰"), titulo: "Perfil de SAXS: I(q)" });
     G.g.setAttribute("opacity", 0);
@@ -394,7 +395,7 @@
         const rpx = Math.hypot(x - 256, y - 256), rr = rpx / 256 * 6; // en unidades de escena
         const q = 0.45 * rpx / 256; // escala: el borde del detector ≈ 0,45 Å⁻¹
         const k = Math.min(qs.length - 1, Math.max(0, Math.round(q / 0.005) - 1));
-        let v = (Math.log10(Iq[k]) + 3.4) / 3.4; v = Math.pow(Math.max(0, Math.min(1, v)), 1.6) * (rpx < 22 ? 0 : 1) * barrido;
+        let v = (lg[k] + 3.4) / 3.4 + 3.5 * res[k]; v = Math.pow(Math.max(0, Math.min(1, v)), 1.6) * (rpx < 22 ? 0 : 1) * barrido;
         const o = (y * 512 + x) * 4; D[o] = 14 + 241 * Math.min(1, v * 1.6); D[o + 1] = 10 + 245 * Math.max(0, v * 1.5 - .35); D[o + 2] = 30 + 225 * Math.max(0, v * 2 - 1); D[o + 3] = 255;
       }
       g.putImageData(img, 0, 0); tex.needsUpdate = true;
@@ -468,17 +469,17 @@
       // bolas coloreadas por distancia al centro (azul cerca → rojo lejos)
       const pB = entre(lt, B(1), 1.2);
       const rmax = Math.max(...pts.map(v => v.length()));
-      bolas.forEach((m, i) => { m.position.copy(pts[i]); m.scale.setScalar(Math.max(.001, pB)); m.material.color.set("#3f7bff").lerp(new THREE.Color("#ff3b3b"), Math.min(1, pts[i].length() / rmax)); });
+      bolas.forEach((m, i) => { m.position.copy(pts[i]); m.scale.setScalar(Math.max(.001, pB)); { const f = Math.min(1, pts[i].length() / rmax); if (f < .5) m.material.color.set("#2f6fff").lerp(new THREE.Color("#f4f4f4"), f * 2); else m.material.color.set("#f4f4f4").lerp(new THREE.Color("#ff3030"), f * 2 - 1); } });
       matT.opacity = 1 - .65 * pB;
       const pRa = entre(lt, B(1) + 1.5, 1) * (1 - entre(lt, B(3), 1));
       radios.forEach(l => { const v = pts[l.userData.i], d = v.length(); l.scale.y = Math.max(.001, d); l.position.copy(v).multiplyScalar(.5); l.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), v.clone().normalize()); l.material.opacity = .85 * pRa; });
       const pE = entre(lt, B(2), 1.2); esfera.scale.setScalar(rg); esfera.material.opacity = .32 * pE;
-      const dm = dmax(pts), pDm = entre(lt, B(3), 1);
+      const dm = dmax(pts), bDm = (e.pasos || {}).dmax, pDm = bDm === null ? 0 : entre(lt, B(bDm ?? 3), 1);
       dLinea.scale.y = dm.d; dLinea.position.copy(pts[dm.a]).lerp(pts[dm.b], .5); dLinea.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), pts[dm.b].clone().sub(pts[dm.a]).normalize()); dLinea.material.opacity = .9 * pDm;
       // cámara
       const R0 = mezcla(62, 170, u);
       cam.position.set(R0 * Math.sin(lt * .16), 20, R0 * Math.cos(lt * .16)); cam.lookAt(0, 0, 0);
-      const pG = entre(lt, B(bD) - .2, .8); cam.setViewOffset(W, H, 230 * pG, 0, W, H);
+      const pG = e.graficas === false ? 0 : entre(lt, B(bD) - .2, .8); cam.setViewOffset(W, H, 230 * pG, 0, W, H);
       renderer().render(esc, cam);
       [G1, G2].forEach(G => G.g.setAttribute("opacity", pG));
       [ref1, ref2].forEach(r => r.setAttribute("opacity", u > .03 ? .9 : 0));
@@ -494,12 +495,275 @@
     };
   };
 
+
+  // ======================= SAXS genérico: moléculas reales + curvas calculadas =======================
+  // Cada molécula: Cα del PDB (window.MOL). Curvas: Debye sobre los Cα con un factor de forma por residuo.
+  function molPuntos(m) {
+    const cad = window.MOL[m.mol].filter((c, k) => !m.cadenas || m.cadenas.includes(k));
+    const pts = [], ss = [], trozos = [];
+    cad.forEach(c => { const a = pts.length; c.ca.forEach((v, k) => { pts.push(new THREE.Vector3(v[0], v[1], v[2])); ss.push(c.ss[k]); }); trozos.push([a, pts.length]); });
+    const cen = pts.reduce((s, v) => s.add(v), new THREE.Vector3()).multiplyScalar(1 / pts.length); pts.forEach(v => v.sub(cen));
+    return { pts, ss, trozos };
+  }
+  function paseo(n, sem, conf, giro) { // cadena desplegada al azar (3,8 Å entre Cα)
+    const rnd = azar(sem), out = []; let dir = new THREE.Vector3(1, .2, 0).normalize(), p = new THREE.Vector3();
+    for (let i = 0; i < n; i++) { out.push(p.clone()); dir.add(new THREE.Vector3(rnd() - .5, rnd() - .5, rnd() - .5).multiplyScalar(giro)).normalize(); p = p.clone().add(dir.clone().multiplyScalar(3.8)); if (p.length() > conf) dir.add(p.clone().normalize().multiplyScalar(-1.2)).normalize(); }
+    const c = out.reduce((s, v) => s.add(v), new THREE.Vector3()).multiplyScalar(1 / n); out.forEach(v => v.sub(c)); return out;
+  }
+  function copias(base, posiciones, sem) { // varias copias giradas al azar en las posiciones dadas
+    const rnd = azar(sem || 4), out = [], ss = [];
+    posiciones.forEach(p => { const q = new THREE.Quaternion().setFromEuler(new THREE.Euler(rnd() * 6.3, rnd() * 6.3, rnd() * 6.3)); base.pts.forEach((v, k) => { out.push(v.clone().applyQuaternion(q).add(p)); ss.push(base.ss[k]); }); });
+    const c = out.reduce((s, v) => s.add(v), new THREE.Vector3()).multiplyScalar(1 / out.length); out.forEach(v => v.sub(c));
+    return { pts: out, ss, trozos: posiciones.map((_, k) => [k * base.pts.length, (k + 1) * base.pts.length]) };
+  }
+  function construyeMol(m) {
+    let M = molPuntos(m);
+    if (m.tipo === "desplegada") { const w = paseo(M.pts.length, m.sem || 5, m.conf || 80, m.giro || 1.4); M = { pts: w, ss: M.ss.map(() => "c"), trozos: [[0, w.length]] }; }
+    if (m.tipo === "agregado") { const n = m.n || 14, pos = [], rnd = azar(8); for (let k = 0; k < n; k++) { const r = 34 * Math.cbrt(rnd()) * 1.0 + 10, d = new THREE.Vector3(rnd() - .5, rnd() - .5, rnd() - .5).normalize(); pos.push(k ? d.multiplyScalar(r * Math.cbrt(n) / 2) : new THREE.Vector3()); } M = copias(M, pos, 3); }
+    if (m.tipo === "lamina") { const pos = [], n = m.n || 9, lado = Math.round(Math.sqrt(n)); for (let k = 0; k < n; k++) pos.push(new THREE.Vector3((k % lado - (lado - 1) / 2) * 52, (Math.floor(k / lado) - (lado - 1) / 2) * 52, 0)); M = copias(M, pos, 6); }
+    return M;
+  }
+  function radio(M) { return Math.max(...M.pts.map(v => v.length())); }
+  function curvaDe(M, qs, tipo) { // P(q) normalizada (P(0) = 1)
+    const paso = M.pts.length > 900 ? Math.ceil(M.pts.length / 900) : 1, sub = M.pts.filter((_, k) => k % paso === 0);
+    let I = debye(sub, qs);
+    if (tipo === "repulsion") I = I.map((v, k) => v * (1 - .55 * Math.exp(-Math.pow(qs[k] * 45, 2))));
+    return I;
+  }
+  function parDistancias(pts, dr, rmax) {
+    const h = new Array(Math.ceil(rmax / dr) + 1).fill(0);
+    for (let i = 0; i < pts.length; i++) for (let j = i + 1; j < pts.length; j++) { const d = pts[i].distanceTo(pts[j]); const k = Math.floor(d / dr); if (k < h.length) h[k]++; }
+    const sm = h.map((v, k) => (h[k - 1] || 0) * .25 + v * .5 + (h[k + 1] || 0) * .25), mx = Math.max(...sm);
+    return sm.map(v => v / mx);
+  }
+  const SUP = { "-": "⁻", "0": "⁰", "1": "¹", "2": "²", "3": "³", "4": "⁴", "5": "⁵" };
+  const pot10 = v => "10" + String(v).split("").map(c => SUP[c]).join("");
+
+  ESC.galeria = function (e, caja, T) {
+    const B = j => (j === undefined || j === null) ? -1 : T[Math.min(j, T.length - 1)];
+    const esc = new THREE.Scene(), cam = new THREE.PerspectiveCamera(30, W / H, 1, 5000); luces(esc);
+    const G0 = e.grafica, conG = !!G0;
+    const mols = e.mols.map((m, k) => { const M = construyeMol(m); return Object.assign({}, m, { M, R: radio(M), k }); });
+    // colocación en fila, a la misma escala
+    const sep = 14; let x = 0; mols.forEach(m => { m.x = x + m.R; x += 2 * m.R + sep; }); const ancho = x - sep; mols.forEach(m => m.x -= ancho / 2);
+    const alto = Math.max(...mols.map(m => m.R)) * 2;
+    const frac = conG ? 0.52 : 0.92; // parte de la pantalla para las moléculas
+    const dist = Math.max(ancho / frac / (W / H), alto * 1.45) / (2 * Math.tan(15 * Math.PI / 180)) + 30;
+    const et = capaEtiquetas(caja);
+    mols.forEach(m => {
+      m.g = new THREE.Group(); m.g.position.x = m.x; esc.add(m.g);
+      const col = m.color ? new THREE.Color(m.color) : null;
+      m.mats = [];
+      m.M.trozos.forEach(([a, b]) => { if (b - a < 2) return; const mat = new THREE.MeshStandardMaterial({ vertexColors: !col, color: col || 0xffffff, roughness: .45, transparent: true, opacity: 0 }); m.mats.push(mat); const mesh = new THREE.Mesh(tubo(m.M.pts.slice(a, b), m.M.ss.slice(a, b), m.grosor || Math.max(.8, m.R / 30)), mat); m.g.add(mesh); });
+      const rg = radioGiro(m.M.pts).rg; m.rg = rg; m.dm = dmax(m.M.pts);
+      m.esfera = new THREE.Mesh(new THREE.SphereGeometry(rg, 40, 28), new THREE.MeshStandardMaterial({ color: "#ffd23f", transparent: true, opacity: 0, depthWrite: false, roughness: .2 })); m.g.add(m.esfera);
+      const A = m.M.pts[m.dm.a], Bp = m.M.pts[m.dm.b];
+      m.linea = new THREE.Mesh(new THREE.CylinderGeometry(Math.max(.5, m.R / 60), Math.max(.5, m.R / 60), m.dm.d, 10), new THREE.MeshBasicMaterial({ color: "#4fb0ff", transparent: true, opacity: 0 }));
+      m.linea.position.copy(A).lerp(Bp, .5); m.linea.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), Bp.clone().sub(A).normalize()); m.g.add(m.linea);
+    });
+    // pares de átomos para la P(r)
+    let pares = null;
+    if (G0 && G0.modo === "pr" && G0.pares !== undefined) { const m = mols[0], rnd = azar(12); pares = []; for (let k = 0; k < 40; k++) { const i = Math.floor(rnd() * m.M.pts.length), j = Math.floor(rnd() * m.M.pts.length); const l = new THREE.Mesh(new THREE.CylinderGeometry(.35, .35, 1, 6), new THREE.MeshBasicMaterial({ color: "#ffffff", transparent: true, opacity: 0 })); m.g.add(l); pares.push({ l, i, j }); } }
+    // ---------- gráfica ----------
+    let Gr = null, series = [];
+    if (conG) {
+      const modo = G0.modo;
+      const qs = []; const qmax = G0.qmax || (modo === "guinier" ? 0.08 : 0.4); for (let q = 0.004; q <= qmax + 1e-9; q += qmax / 90) qs.push(q);
+      const rango = { iq: [0, qmax, -3.4, 0.2], iqabs: [0, qmax, -3, 1.6], guinier: [0, qmax * qmax, -1.6, 0.3], kratky: [0, qmax, 0, G0.ymax || .0068], kadim: [0, G0.xmax || 8, 0, 2], pr: [0, G0.rmax || 120, 0, 1.15], resta: [0, qmax, -2.2, 1.2] }[modo];
+      const etq = { iq: ["q (Å⁻¹)", "I(q) (log)"], iqabs: ["q (Å⁻¹)", "I(q)/c (log)"], guinier: ["q² (Å⁻²)", "ln I(q)"], kratky: ["q (Å⁻¹)", "q²·I(q)"], kadim: ["q·RG", "(q·RG)²·I/I(0)"], pr: ["r (Å)", "P(r)"], resta: ["q (Å⁻¹)", "I(q) (log)"] }[modo];
+      const mx = { iq: [0, .1, .2, .3, .4].filter(v => v <= qmax + 1e-9), guinier: [0, .002, .004, .006, .008].filter(v => v <= qmax * qmax + 1e-9), kratky: [0, .1, .2, .3, .4], kadim: [0, 2, 4, 6, 8], pr: [0, 20, 40, 60, 80, 100, 120, 140, 160].filter(v => v <= rango[1]) }; mx.iqabs = mx.iq; mx.resta = mx.iq;
+      const my = { iq: [0, -1, -2, -3], iqabs: [1, 0, -1, -2, -3], guinier: [0, -1], kadim: [0, 1, 2], pr: [], kratky: [], resta: [1, 0, -1, -2] };
+      Gr = grafica(et.svg, 800, 96, 360, 330, { x: etq[0], y: etq[1], x0: rango[0], x1: rango[1], y0: rango[2], y1: rango[3], marcasX: mx[modo], marcasY: my[modo], fmtY: (modo === "iq" || modo === "iqabs" || modo === "resta") ? pot10 : undefined, titulo: G0.titulo });
+      Gr.g.setAttribute("opacity", 0);
+      const lnN = v => Math.log(Math.max(v, 1e-9));
+      mols.forEach(m => {
+        if (m.curva === undefined && m.curvas === undefined) return;
+        const P = curvaDe(m.M, qs, m.tipo === "repulsion" ? "repulsion" : null);
+        const masa = m.M.pts.length / (mols[0].M.pts.length), rg = m.rg;
+        let pts;
+        let P0 = null, fM = m.f ?? .01, nM = m.M.pts.length / mols[0].M.pts.length;
+        if (m.mezcla_de) P0 = curvaDe(mols[0].M, qs); // mezcla de la primera molécula con una fracción f (en masa) de esta
+        if (modo === "iq") pts = qs.map((q, k) => [q, Math.log10(P[k])]);
+        if (m.mezcla_de && modo === "iqabs") { const mb = mols[0].M.pts.length / mols[0].M.pts.length; pts = qs.map((q, k) => [q, Math.log10((1 - fM) * P0[k] * mb + fM * nM * P[k])]); }
+        else if (m.mezcla_de && modo === "guinier") { const n0 = (1 - fM) + fM * nM; pts = qs.map((q, k) => [q * q, lnN(((1 - fM) * P0[k] + fM * nM * P[k]) / n0)]); }
+        else
+        if (modo === "iqabs" && !m.mezcla_de) { let I = P.map(v => v * masa * (m.escalaI || 1)); if (m.mezcla) { const Mg = construyeMol(m.mezcla), Pg = curvaDe(Mg, qs), mg = Mg.pts.length / mols[0].M.pts.length; I = I.map((v, k) => (1 - m.mezcla.f) * v + m.mezcla.f * mg * Pg[k]); } pts = qs.map((q, k) => [q, Math.log10(I[k])]); }
+        if (modo === "guinier" && !m.mezcla_de) { let I = P; if (m.mezcla) { const Mg = construyeMol(m.mezcla), Pg = curvaDe(Mg, qs), mg = Mg.pts.length / m.M.pts.length; I = P.map((v, k) => (1 - m.mezcla.f) * v + m.mezcla.f * mg * Pg[k]); I = I.map(v => v / ((1 - m.mezcla.f) + m.mezcla.f * mg)); } pts = qs.map((q, k) => [q * q, lnN(I[k])]); }
+        if (modo === "kratky") pts = qs.map((q, k) => [q, q * q * P[k]]);
+        if (modo === "kadim") { const q2 = []; for (let x = 0.05; x <= rango[1]; x += .08) q2.push(x / rg); const P2 = curvaDe(m.M, q2); pts = q2.map((q, k) => [q * rg, Math.pow(q * rg, 2) * P2[k]]); }
+        if (modo === "pr") { const h = parDistancias(m.M.pts.length > 1200 ? m.M.pts.filter((_, k) => k % 2 === 0) : m.M.pts, 2, rango[1]); pts = h.map((v, k) => [k * 2, v]); }
+        if (modo === "resta") {
+          const rnd = azar(31), Iprot = P.map(v => 2.5 * v), Buf = qs.map(q => 10 * (1 + .25 * Math.exp(-q * 12))), Mu = Buf.map((b, k) => b + Iprot[k]);
+          const Dif = Mu.map((v, k) => Math.max(1e-3, v - Buf[k] + (rnd() - .5) * 0.9 * (qs[k] / qmax) * (1 + qs[k] * 12) * .4));
+          const mk = (arr, col, dash, beat, et) => series.push({ pts: qs.map((q, k) => [q, Math.log10(arr[k])]), col, dash, beat, et });
+          mk(Mu, "#2b2b3a", false, m.curvas[0], "muestra"); mk(Buf, "#c8453a", false, m.curvas[1], "tampón"); mk(Dif, "#2f6fb8", false, m.curvas[2], "diferencia = proteína");
+          return;
+        }
+        series.push({ pts, col: m.colorCurva || m.color || ["#e0761a", "#2f6fb8", "#2f8f5b", "#6b4fbb", "#c8453a"][m.k % 5], dash: !!m.ref, beat: m.curva, et: m.etqCurva, m, rg });
+      });
+      series.forEach(sr => { sr.path = Gr.mk("path", { fill: "none", stroke: sr.col, "stroke-width": sr.dash ? 3 : 4.5, "stroke-dasharray": sr.dash ? "8 6" : "none" }); if (sr.et) sr.tx = Gr.tx(sr.et, { fill: sr.col, "font-size": 15, "font-weight": 800, opacity: 0 }); });
+      // marcas sobre la gráfica
+      (G0.marcas || []).forEach(mk => {
+        mk.n = []; const c = mk.color || "#c8453a";
+        if (mk.x !== undefined) mk.n.push(Gr.mk("line", { x1: Gr.sx(mk.x), x2: Gr.sx(mk.x), y1: 0, y2: Gr.h, stroke: c, "stroke-width": 2.5, "stroke-dasharray": "6 5", opacity: 0 }));
+        if (mk.y !== undefined) mk.n.push(Gr.mk("line", { x1: 0, x2: Gr.w, y1: Gr.sy(mk.y), y2: Gr.sy(mk.y), stroke: c, "stroke-width": 2.5, "stroke-dasharray": "6 5", opacity: 0 }));
+        if (mk.recta) { const [a, b] = mk.recta; mk.n.push(Gr.mk("line", { x1: Gr.sx(a[0]), y1: Gr.sy(a[1]), x2: Gr.sx(b[0]), y2: Gr.sy(b[1]), stroke: c, "stroke-width": 3, opacity: 0 })); }
+        if (mk.zona) mk.n.push(Gr.mk("rect", { x: Gr.sx(mk.zona[0]), y: 0, width: Gr.sx(mk.zona[1]) - Gr.sx(mk.zona[0]), height: Gr.h, fill: c, opacity: 0, "data-op": .14 }));
+        if (mk.punto) mk.n.push(Gr.mk("circle", { cx: Gr.sx(mk.punto[0]), cy: Gr.sy(mk.punto[1]), r: 8, fill: c, opacity: 0 }));
+        if (mk.texto) { const px = mk.tx ?? (mk.x ?? (mk.punto ? mk.punto[0] : rango[0] + (rango[1] - rango[0]) * .5)), py = mk.ty ?? (mk.y ?? (mk.punto ? mk.punto[1] : rango[3] * .9)); mk.n.push(Gr.tx(mk.texto, { x: Math.min(Gr.w - 4, Gr.sx(px) + 8), y: Gr.sy(py) - 10, fill: c, "font-size": 16, "font-weight": 800, opacity: 0, "text-anchor": mk.ancla || "start" })); }
+      });
+    }
+    const info = document.createElement("div"); info.style.cssText = "position:absolute;left:24px;bottom:16px;font:800 22px Nunito;color:#fff;background:rgba(20,24,60,.82);border:2px solid #ffd23f;border-radius:14px;padding:6px 16px;opacity:0;max-width:720px"; caja.appendChild(info);
+    const dur = T.length ? T[T.length - 1] + 8 : 30;
+    return function (lt) {
+      // cámara: fija, un leve balanceo
+      cam.position.set(Math.sin(lt * .1) * dist * .06, dist * .12, dist); cam.lookAt(0, 0, 0);
+      cam.setViewOffset(W, H, conG ? 250 : 0, 0, W, H);
+      mols.forEach(m => {
+        const a = entre(lt, B(m.aparece ?? 0), 1);
+        const fuera = m.desaparece !== undefined ? 1 - entre(lt, B(m.desaparece), .8) : 1;
+        m.mats.forEach(x => x.opacity = a * fuera * (m.tenue ? .35 : 1));
+        m.g.rotation.y = lt * (m.giroV ?? .25) + m.k; m.g.rotation.x = .25 * Math.sin(lt * .2 + m.k);
+        m.g.scale.setScalar(.92 + .08 * a);
+        const pR = m.rgEn !== undefined ? entre(lt, B(m.rgEn), 1) : 0, pD = m.dmaxEn !== undefined ? entre(lt, B(m.dmaxEn), 1) : 0;
+        m.esfera.material.opacity = .28 * pR * fuera; m.linea.material.opacity = .9 * pD * fuera;
+      });
+      if (pares) { const m = mols[0], p0 = entre(lt, B(G0.pares), .6) * (1 - entre(lt, B(G0.pares) + 7, .6)); pares.forEach((p, k) => { const A = m.M.pts[p.i], Bp = m.M.pts[p.j], d = A.distanceTo(Bp); p.l.scale.y = Math.max(.01, d); p.l.position.copy(A).lerp(Bp, .5); p.l.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), Bp.clone().sub(A).normalize()); const f = (lt * 2.2 + k * .37) % 3; p.l.material.opacity = p0 * (f < 1 ? f : f < 2 ? 1 : 3 - f) * .8; }); }
+      renderer().render(esc, cam);
+      // etiquetas de cada molécula
+      mols.forEach(m => {
+        const [x, y] = proyecta(new THREE.Vector3(m.x, -m.R - 4, 0), cam);
+        const a = entre(lt, B(m.aparece ?? 0) + .3, .8) * (m.desaparece !== undefined ? 1 - entre(lt, B(m.desaparece), .8) : 1);
+        let t = m.nombre || m.mol; if (m.rgEn !== undefined && lt >= B(m.rgEn)) t += ` · RG ${m.rg.toFixed(0)} Å`; if (m.dmaxEn !== undefined && lt >= B(m.dmaxEn)) t += ` · Dmax ${m.dm.d.toFixed(0)} Å`;
+        et.pon("m" + m.k, x, Math.min(H - 30, y), t, a, m.color || "#2b2b3a", 0, 18);
+      });
+      if (Gr) {
+        Gr.g.setAttribute("opacity", entre(lt, B(G0.aparece ?? 0), .8));
+        series.forEach(sr => {
+          const p = sr.beat === undefined ? 0 : Math.max(0, Math.min(1, (lt - B(sr.beat)) / (G0.trazo || 2.5)));
+          const n = Math.floor(sr.pts.length * p), vis = [];
+          for (let k = 0; k < n; k++) { const [a, b] = sr.pts[k]; if (b < Gr_y0(G0, sr) - 1e9) continue; vis.push([Gr.sx(Math.min(a, 1e9)), Gr.sy(Math.max(Gr_lim(b, G0.modo, "lo"), Math.min(Gr_lim(b, G0.modo, "hi"), b)))]); }
+          sr.path.setAttribute("d", vis.length > 1 ? camino(vis.filter(v => v[0] <= Gr.w + .5)) : "");
+          if (sr.tx && vis.length) { const v = vis[Math.min(vis.length - 1, Math.floor(vis.length * (sr.m && sr.m.posEt || .35)))]; sr.tx.setAttribute("x", Math.min(Gr.w - 60, v[0] + 6)); sr.tx.setAttribute("y", v[1] - 8); sr.tx.setAttribute("opacity", p > .4 ? 1 : 0); }
+        });
+        (G0.marcas || []).forEach(mk => { const o = entre(lt, B(mk.beat), .8) * (mk.hasta !== undefined ? 1 - entre(lt, B(mk.hasta), .6) : 1); mk.n.forEach(n => n.setAttribute("opacity", o * (+n.getAttribute("data-op") || 1))); });
+      }
+      const inf = (e.info || []).filter(i => lt >= B(i.beat)).pop();
+      info.style.opacity = inf ? entre(lt, B(inf.beat), .6) : 0; if (inf) info.innerHTML = inf.html;
+    };
+  };
+  function Gr_y0() { return -1e12; }
+  function Gr_lim(b, modo, lado) { const r = { iq: [-3.4, .2], iqabs: [-3, 1.6], guinier: [-1.6, .3], kratky: [0, 1], kadim: [0, 2], pr: [0, 1.15], resta: [-2.2, 1.2] }[modo]; return lado === "lo" ? r[0] : (modo === "kratky" ? 1 : r[1]); }
+
+
+  // --- Cristal frente a disolución: todas iguales y ordenadas → girando al azar → la suma da una silueta borrosa ---
+  ESC.cristal = function (e, caja, T) {
+    const B = j => T[Math.min(j, T.length - 1)];
+    const esc = new THREE.Scene(), cam = new THREE.PerspectiveCamera(34, W / H, 1, 3000); luces(esc);
+    const M = molPuntos({ mol: "1LYZ" }), geo = tubo(M.pts, M.ss, 1.1);
+    const rnd = azar(14), copiasM = [];
+    for (let i = 0; i < 4; i++) for (let j = 0; j < 3; j++) for (let k = 0; k < 2; k++) {
+      const m = new THREE.Mesh(geo, new THREE.MeshStandardMaterial({ vertexColors: true, roughness: .45, transparent: true, opacity: 1 }));
+      m.userData = { red: new THREE.Vector3((i - 1.5) * 46, (j - 1) * 46, (k - .5) * 46), azar: new THREE.Vector3((rnd() - .5) * 260, (rnd() - .5) * 150, (rnd() - .5) * 120), e: new THREE.Vector3(rnd() * 6, rnd() * 6, rnd() * 6), v: .5 + rnd() };
+      esc.add(m); copiasM.push(m);
+    }
+    const fant = []; // promedio de orientaciones
+    for (let k = 0; k < 40; k++) { const m = new THREE.Mesh(geo, new THREE.MeshBasicMaterial({ color: "#c9c2ff", transparent: true, opacity: 0, depthWrite: false, blending: THREE.AdditiveBlending })); m.rotation.set(rnd() * 6.3, rnd() * 6.3, rnd() * 6.3); esc.add(m); fant.push(m); }
+    const silueta = new THREE.Mesh(new THREE.SphereGeometry(19, 40, 30), new THREE.MeshStandardMaterial({ color: "#ffd23f", transparent: true, opacity: 0, roughness: .3, depthWrite: false })); silueta.scale.set(1.15, .9, .95); esc.add(silueta);
+    const et = capaEtiquetas(caja);
+    return function (lt) {
+      const pA = entre(lt, B(e.azar ?? 1), 3), pS = entre(lt, B(e.suma ?? 2), 2), pB = entre(lt, B(e.silueta ?? 3), 2);
+      copiasM.forEach(m => { const u = m.userData; m.position.copy(u.red).lerp(u.azar, pA).multiplyScalar(1 - pS); m.rotation.set(u.e.x * pA + lt * u.v * pA, u.e.y * pA + lt * .7 * u.v * pA, u.e.z * pA); m.material.opacity = 1 - pS; m.visible = pS < .99; });
+      fant.forEach((m, k) => { m.material.opacity = .05 * pS * (1 - .6 * pB); m.rotation.y += 0; });
+      silueta.material.opacity = .55 * pB;
+      const d = mezcla(330, 150, pS);
+      cam.position.set(Math.sin(lt * .12) * d * .3, d * .25, d); cam.lookAt(0, 0, 0);
+      renderer().render(esc, cam);
+      et.pon("c1", W / 2, 90, "Cristal: todas en la misma orientación → se ven los átomos", entre(lt, B(0) + .5, .6) * (1 - entre(lt, B(e.azar ?? 1), .6)), "#2f6fb8", 0, 0);
+      et.pon("c2", W / 2, 90, "Disolución: millones girando al azar", entre(lt, B(e.azar ?? 1) + .5, .6) * (1 - entre(lt, B(e.suma ?? 2), .6)), "#6b4fbb", 0, 0);
+      et.pon("c3", W / 2, 90, "La señal se promedia en todas las orientaciones", entre(lt, B(e.suma ?? 2) + .5, .6) * (1 - entre(lt, B(e.silueta ?? 3), .6)), "#c98a00", 0, 0);
+      et.pon("c4", W / 2, 90, "Queda la «silueta» (1–2 nm de resolución)", entre(lt, B(e.silueta ?? 3) + .5, .6), "#c98a00", 0, 0);
+    };
+  };
+
+  // --- Modelado ab initio: bolitas que se quitan y se ponen hasta reproducir la curva; luego encaja la estructura ---
+  ESC.ab_initio = function (e, caja, T) {
+    const B = j => T[Math.min(j, T.length - 1)];
+    const esc = new THREE.Scene(), cam = new THREE.PerspectiveCamera(32, W / H, 1, 3000); luces(esc);
+    const M = molPuntos({ mol: e.mol || "1ANF" });
+    const Rm = radio(M) * .85, paso = 5, bolas = [], rnd = azar(21);
+    for (let x = -Rm; x <= Rm; x += paso) for (let y = -Rm; y <= Rm; y += paso) for (let z = -Rm; z <= Rm; z += paso) {
+      const v = new THREE.Vector3(x, y, z); if (v.length() > Rm) continue;
+      let dmin = 1e9; for (const p of M.pts) { const d = p.distanceToSquared(v); if (d < dmin) dmin = d; }
+      bolas.push({ v, dentro: Math.sqrt(dmin) < 5.2, t: rnd() });
+    }
+    const geoB = new THREE.SphereGeometry(2.4, 10, 8), matB = new THREE.MeshStandardMaterial({ color: "#ff9f43", roughness: .4 });
+    const inst = new THREE.InstancedMesh(geoB, matB, bolas.length); esc.add(inst);
+    const mat = new THREE.MeshStandardMaterial({ vertexColors: true, roughness: .45, transparent: true, opacity: 0 });
+    const est = new THREE.Mesh(tubo(M.pts, M.ss, 1.3), mat); esc.add(est);
+    const env = []; bolas.filter(b => b.dentro).forEach(b => env.push(b));
+    const et = capaEtiquetas(caja);
+    const info = document.createElement("div"); info.style.cssText = "position:absolute;left:24px;bottom:16px;font:800 24px Nunito;color:#fff;background:rgba(20,24,60,.82);border:2px solid #ffd23f;border-radius:14px;padding:6px 16px;opacity:0"; caja.appendChild(info);
+    const dm = new THREE.Object3D();
+    return function (lt) {
+      const pL = entre(lt, B(e.lleno ?? 0) + .5, 1.5), pC = Math.max(0, Math.min(1, (lt - B(e.converge ?? 1)) / 9)), pE = entre(lt, B(e.estructura ?? 3), 2);
+      let k = 0;
+      bolas.forEach((b, i) => {
+        let vis = pL;
+        if (!b.dentro) vis *= (b.t > pC * 1.05 ? 1 : 0) * 1; else vis *= 1;
+        const ruido = pC > 0 && pC < 1 ? (Math.sin(lt * 7 + i) > .85 ? 0 : 1) : 1;
+        const sc = Math.max(.001, vis * ruido * (1 - .55 * pE));
+        dm.position.copy(b.v); dm.scale.setScalar(sc); dm.updateMatrix(); inst.setMatrixAt(i, dm.matrix);
+      });
+      inst.instanceMatrix.needsUpdate = true; matB.transparent = true; matB.opacity = 1 - .72 * pE;
+      mat.opacity = pE;
+      const d = Rm * 5.4; cam.position.set(Math.sin(lt * .2) * d, d * .2, Math.cos(lt * .2) * d); cam.lookAt(0, 0, 0);
+      renderer().render(esc, cam);
+      const chi = pC <= 0 ? 48 : 1 + 47 * Math.pow(1 - pC, 2.2);
+      info.style.opacity = entre(lt, B(e.converge ?? 1), .6); info.innerHTML = pE > .5 ? "La estructura atómica encaja dentro de la envoltura" : `Ajuste de las bolitas a la curva: χ² = ${chi.toFixed(1).replace(".", ",")}`;
+      et.pon("b1", W / 2, 80, "Se empieza con un volumen lleno de «bolitas» (dummy atoms)", entre(lt, B(e.lleno ?? 0) + .8, .6) * (1 - entre(lt, B(e.converge ?? 1), .6)), "#e0761a", 0, 0);
+      et.pon("b2", W / 2, 80, "Se quitan y se ponen al azar hasta que su curva = la experimental", entre(lt, B(e.converge ?? 1) + .3, .6) * (1 - entre(lt, B(e.estructura ?? 3) - .5, .6)), "#e0761a", 0, 0);
+      et.pon("b3", W / 2, 80, "Envoltura: la silueta a baja resolución (~10–20 Å)", entre(lt, B(e.estructura ?? 3) - .4, .6), "#c98a00", 0, 0);
+    };
+  };
+
+  // --- Figura de un paper/examen (imagen) con zoom, recuadros y apuntes que se van acumulando a la derecha ---
+  ESC.figura = function (e, caja, T) {
+    const B = j => T[Math.min(j, T.length - 1)];
+    const marco = document.createElement("div"); marco.style.cssText = `position:absolute;left:14px;top:6px;bottom:8px;width:${e.ancho || 760}px;overflow:hidden;background:#fff;border-radius:14px`; caja.appendChild(marco);
+    const img = document.createElement("img"); (window.ESPERAS = window.ESPERAS || []).push(new Promise(r => { img.onload = r; img.onerror = r; })); img.src = e.imagen; img.style.cssText = "position:absolute;left:0;top:0;transform-origin:0 0"; marco.appendChild(img);
+    const caja2 = document.createElementNS(NS, "svg"); caja2.style.cssText = "position:absolute;inset:0;width:100%;height:100%;overflow:visible"; marco.appendChild(caja2);
+    const rect = document.createElementNS(NS, "rect"); rect.setAttribute("fill", "none"); rect.setAttribute("stroke", "#ff7a1a"); rect.setAttribute("stroke-width", 5); rect.setAttribute("rx", 10); caja2.appendChild(rect);
+    const notas = document.createElement("div"); notas.style.cssText = `position:absolute;left:${(e.ancho || 760) + 30}px;right:10px;top:6px;bottom:8px;display:flex;flex-direction:column;gap:10px;font:700 21px/1.25 Nunito;color:#fff`; caja.appendChild(notas);
+    const items = (e.notas || []).map(n => { const d = document.createElement("div"); d.style.cssText = "background:rgba(255,255,255,.08);border-left:6px solid " + (n.color || "#ffb347") + ";border-radius:10px;padding:8px 12px;opacity:0"; d.innerHTML = n.html; notas.appendChild(d); return { d, n }; });
+    let iw = 0, ih = 0; const MW = e.ancho || 760, MH = H - 14;
+    return function (lt) {
+      if (!iw && img.naturalWidth) { iw = img.naturalWidth; ih = img.naturalHeight; }
+      if (!iw) return false;
+      if (!notas._ok) { let fs = 21; while (notas.scrollHeight > notas.clientHeight + 1 && fs > 13) { fs--; notas.style.fontSize = fs + 'px'; } notas._ok = 1; }
+      const base = Math.min(MW / iw, MH / ih);
+      const focos = e.focos || []; // [{beat, r:[x,y,w,h] en fracción de la imagen, marca:true}]
+      let ant = { r: [0, 0, 1, 1] }, sig = null;
+      focos.forEach(f => { if (lt >= B(f.beat)) ant = f; });
+      const idx = focos.indexOf(ant), prev = idx > 0 ? focos[idx - 1] : { r: [0, 0, 1, 1] };
+      const q = idx >= 0 ? entre(lt, B(ant.beat), 1.2) : 1;
+      const r = prev.r.map((v, k) => mezcla(v, ant.r[k], q));
+      const z = Math.min(MW / (r[2] * iw * base), MH / (r[3] * ih * base));
+      const esc = base * z, ox = -r[0] * iw * esc + (MW - r[2] * iw * esc) / 2, oy = -r[1] * ih * esc + (MH - r[3] * ih * esc) / 2;
+      img.style.width = iw + "px"; img.style.transform = `translate(${ox}px,${oy}px) scale(${esc})`;
+      const mk = ant.marca; rect.setAttribute("opacity", mk ? entre(lt, B(ant.beat) + 1, .5) : 0);
+      if (mk) { const [mx, my, mw, mh] = mk; rect.setAttribute("x", ox + mx * iw * esc); rect.setAttribute("y", oy + my * ih * esc); rect.setAttribute("width", mw * iw * esc); rect.setAttribute("height", mh * ih * esc); }
+      items.forEach(({ d, n }) => { const o = entre(lt, B(n.beat), .6); d.style.opacity = o; d.style.transform = `translateX(${(1 - o) * 30}px)`; });
+      return false;
+    };
+  };
+
   // ---------- integración con escena.html ----------
   window.construyeTres = function (e, cuerpo, anim, beatsIni) {
     const caja = document.createElement("div"); caja.className = "tres-lienzo"; caja.style.cssText = "position:absolute;inset:0"; cuerpo.appendChild(caja);
     const lienzo = document.createElement("canvas"); lienzo.width = W; lienzo.height = H; lienzo.style.cssText = "position:absolute;inset:0;width:100%;height:100%";
     caja.appendChild(lienzo); const g2 = lienzo.getContext("2d");
     const paso = ESC[e.escenario](e, caja, beatsIni);
-    anim.push({ tipo: "fn", fn: lt => { paso(lt); g2.clearRect(0, 0, W, H); g2.drawImage(renderer().domElement, 0, 0); } });
+    anim.push({ tipo: "fn", fn: lt => { const r = paso(lt); g2.clearRect(0, 0, W, H); if (r !== false) g2.drawImage(renderer().domElement, 0, 0); } });
   };
 })();

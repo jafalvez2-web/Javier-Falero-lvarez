@@ -53,11 +53,12 @@ const run = (cmd, a, o = {}) => { const r = spawnSync(cmd, a, { encoding: "utf8"
 const tts = require("./tts.js");
 
 // Texto que se lee: sin marcas de formato
-const limpio = s => s.replace(/\*\*/g, "").replace(/\[(?:verde|morado|naranja|rojo|azul)\]|\[\/\]/g, "");
+const limpio = s => s.replace(/\*\*/g, "").replace(/\s*\|\s*/g, " ").replace(/\[(?:verde|morado|naranja|rojo|azul)\]|\[\/\]/g, "");
 
 async function vocesEscena(voz) { // edge: una escena de un tirón, con tiempos por frase
   const trabajos = guion.escenas.map((e, i) => {
-    const beats = e.beats.map(b => tts.paraLeer(limpio(b.lee || b.texto)));
+    const PROFE = voz.motor === "profe";
+    const beats = e.beats.map(b => PROFE ? tts.paraLeer((b.lee || b.texto).replace(/\[(?:verde|morado|naranja|rojo|azul)\]|\[\/\]/g, "")) : tts.paraLeer(limpio(b.lee || b.texto)));
     const h = crypto.createHash("sha1").update(JSON.stringify([voz, beats])).digest("hex").slice(0, 16);
     return { i, beats, mp3: path.join(TRABAJO, "voz", h + ".mp3"), json: path.join(TRABAJO, "voz", h + ".json") };
   });
@@ -65,7 +66,7 @@ async function vocesEscena(voz) { // edge: una escena de un tirón, con tiempos 
   console.log(`   ${trabajos.length} escenas (${pend.length} nuevas, el resto en caché)`);
   if (pend.length) {
     if (spawnSync("python3", ["-c", "import edge_tts"]).status !== 0) spawnSync("pip", ["install", "-q", "edge-tts"], { stdio: "inherit" });
-    const r = spawnSync("python3", [path.join(AQUI, "tts_edge.py"), voz.voz || "es-ES-AlvaroNeural", voz.velocidad || "+5%"],
+    const r = spawnSync("python3", [path.join(AQUI, voz.motor === "profe" ? "tts_profe.py" : "tts_edge.py"), voz.voz || "es-ES-AlvaroNeural", voz.velocidad || "+5%"],
       { input: JSON.stringify(pend), encoding: "utf8", stdio: ["pipe", "inherit", "inherit"], env: { ...process.env, SSL_CERT_FILE: process.env.SSL_CERT_FILE || "/root/.ccr/ca-bundle.crt" } });
     if (r.status !== 0) throw new Error("La voz (edge) falló");
   }
@@ -94,7 +95,7 @@ async function main() {
   console.log(`Guion: ${guion.escenas.length} escenas, ${guion.escenas.reduce((n, e) => n + e.beats.length, 0)} frases`);
   const PREVIA = flag("--previa");
   console.log(PREVIA ? "1) Previa: sin voz (3,5 s por frase)" : "1) Voz");
-  const POR_ESCENA = !PREVIA && (guion.voz || {}).motor === "edge";
+  const POR_ESCENA = !PREVIA && ["edge", "profe"].includes((guion.voz || {}).motor);
   const trabajos = PREVIA ? [] : POR_ESCENA ? await vocesEscena(guion.voz) : await voces();
 
   console.log("2) Línea temporal y audio");
