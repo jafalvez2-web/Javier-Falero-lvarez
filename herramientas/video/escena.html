@@ -15,6 +15,7 @@
   --rojo: #c8443a; --marcador: #ffe58a;
 }
 * { box-sizing: border-box; margin: 0; padding: 0; }
+#escenario { z-index: 1; }
 html, body { width: 1280px; height: 720px; overflow: hidden; background: var(--papel); }
 body { font-family: "Nunito", sans-serif; color: var(--tinta); }
 #escenario { position: absolute; inset: 0; overflow: hidden;
@@ -132,9 +133,36 @@ table.pz-t tr:last-child td { font-weight: 800; color: var(--tinta); border-bott
 /* SUBTÍTULOS opcionales */
 #sub { position: absolute; left: 140px; right: 140px; bottom: 14px; text-align: center; font-size: 22px; color: #fff; background: rgba(20,22,30,.72); border-radius: 10px; padding: 6px 14px; display: none; }
 #marca { position: absolute; right: 14px; bottom: 8px; font-size: 13px; color: #b9b7ad; }
+
+/* ===== ESTILO «ANIMADO» (guion.estilo = "animado"): fondo oscuro en movimiento, sin hoja de libreta ===== */
+body.animado, body.animado #escenario { background: #0d1030; }
+body.animado #escenario { background-image: none; }
+#fondo { position: absolute; inset: 0; display: none; overflow: hidden; }
+body.animado #fondo { display: block; }
+#fondo .bl { position: absolute; border-radius: 50%; filter: blur(70px); opacity: .55; will-change: transform; }
+#fondo canvas { position: absolute; inset: 0; }
+body.animado .titulo { font-family: "Nunito"; font-weight: 800; font-size: 38px; color: #fff; letter-spacing: .01em; text-shadow: 0 2px 14px rgba(0,0,0,.35); }
+body.animado .titulo svg { top: 42px; }
+body.animado .titulo svg path { stroke: #ffb347 !important; }
+body.animado .tres .cuerpo, body.animado .mecanismo .cuerpo { background: transparent; }
+body.animado .tres .titulo, body.animado .mecanismo .titulo { font-size: 36px; top: 26px; }
+body.animado #marca { color: rgba(255,255,255,.35); }
+body.animado #miga { background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.25); box-shadow: none; backdrop-filter: blur(6px); }
+body.animado #cartel .caja { background: rgba(20,24,60,.85); color: #fff; border-left-color: #ffb347; box-shadow: 0 8px 24px rgba(0,0,0,.35); }
+body.animado #cartel .n { font-family: "Nunito"; font-weight: 800; font-size: 34px; color: #ffb347; }
+body.animado #cartel .t { font-family: "Nunito"; font-weight: 800; font-size: 26px; }
+body.animado .portada .grande, body.animado .seccion .tarjeta h1 { font-family: "Nunito"; font-weight: 800; }
+body.animado .portada .grande { color: #fff; font-size: 70px; }
+body.animado .portada .sub { color: #c9cdf2; }
+body.animado .portada .etiqueta { color: #ffb347; }
+body.animado .seccion .banda { background: linear-gradient(160deg, #ff8a3d, #e0457b); }
+body.animado .seccion .num { font-family: "Nunito"; font-weight: 800; font-size: 260px; top: 200px; }
+body.animado .seccion .tarjeta h1 { font-size: 56px; }
+body.animado .frase, body.animado .frase * { color: #fff; }
 </style>
 </head>
 <body>
+<div id="fondo"><div class="bl" style="width:620px;height:620px;background:#4b3bd6"></div><div class="bl" style="width:520px;height:520px;background:#1f8fb3"></div><div class="bl" style="width:460px;height:460px;background:#b0328f"></div><canvas width="1280" height="720"></canvas></div>
 <div id="escenario"></div>
 <div id="sub"></div>
 <div id="miga"></div>
@@ -379,6 +407,7 @@ function construye(esc_, i, cues, beatsIni) {
 
 /* moléculas decorativas que flotan despacio en el fondo */
 function decorado(div, i) {
+  if (ESTADO.animado) return;
   const svg = nuevoSvg(1280, 720, "rough"); svg.style.zIndex = -1; div.insertBefore(svg, div.firstChild);
   let s = 9301 * (i + 7); const rnd = () => ((s = (s * 16807) % 2147483647) / 2147483647);
   const cols = ["#f08a24", "#6a3fa0", "#2e7d5b", "#2f6fb0"];
@@ -395,7 +424,8 @@ function decorado(div, i) {
 const AJUSTES = [];
 window.inicia = function (guion, linea) {
   const esc_ = document.getElementById("escenario");
-  ESTADO = { escenas: [], linea, subs: !!guion.subtitulos };
+  ESTADO = { escenas: [], linea, subs: !!guion.subtitulos, animado: guion.estilo === "animado" };
+  if (ESTADO.animado) document.body.classList.add("animado");
   document.getElementById("marca").textContent = guion.marca || "";
   guion.escenas.forEach((e, i) => {
     const L = linea.escenas[i];
@@ -417,7 +447,21 @@ window.inicia = function (guion, linea) {
   return document.fonts.ready.then(() => { ESTADO.escenas.forEach(E => (E.div.style.display = "block")); AJUSTES.forEach(f => f()); return true; });
 };
 const suave = x => x <= 0 ? 0 : x >= 1 ? 1 : x * x * (3 - 2 * x);
+function fondoAnimado(t) {
+  const bl = document.querySelectorAll("#fondo .bl");
+  const P = [[.15, .2, .11, .07], [.8, .75, .09, .13], [.7, .1, .07, .05]];
+  bl.forEach((b, k) => { const [x, y, fx, fy] = P[k]; const X = 1280 * (x + .16 * Math.sin(t * fx + k)) - b.offsetWidth / 2, Y = 720 * (y + .16 * Math.cos(t * fy + 2 * k)) - b.offsetHeight / 2; b.style.transform = `translate(${X}px,${Y}px) scale(${1 + .12 * Math.sin(t * .2 + k)})`; });
+  const c = document.querySelector("#fondo canvas"), g = c.getContext("2d"); g.clearRect(0, 0, 1280, 720);
+  let s = 12345; const r = () => ((s = (s * 16807) % 2147483647) / 2147483647);
+  for (let k = 0; k < 70; k++) { // partículas de luz que suben despacio
+    const x0 = r() * 1280, v = 6 + r() * 14, sz = .8 + r() * 2.2, f = r() * 6;
+    const y = ((r() * 720 - v * t) % 760 + 760) % 760 - 20, x = x0 + 18 * Math.sin(t * .3 + f);
+    g.globalAlpha = (.25 + .35 * (0.5 + 0.5 * Math.sin(t * 1.3 + f))) * (sz / 3); g.fillStyle = "#cfd6ff"; g.beginPath(); g.arc(x, y, sz, 0, 7); g.fill();
+  }
+  g.globalAlpha = 1;
+}
 window.situa = function (t) {
+  if (ESTADO.animado) fondoAnimado(t);
   const TR = 0.45;
   ESTADO.escenas.forEach((E, i) => {
     const visible = t >= E.ini - TR && t < E.fin + TR;
