@@ -1,0 +1,1007 @@
+1
+00:00:00,400 --> 00:00:09,920
+Vamos con el tema cuatro: el SAXS. Y te lo voy a explicar como si estuviéramos en clase, despacito, con las moléculas reales delante.
+
+2
+00:00:10,470 --> 00:00:22,142
+Primero entenderemos qué mide la técnica y por qué. Luego aprenderemos a leer cada gráfica. Y al final haremos juntos el examen de enero de 2025 y los siete ejercicios de papers.
+
+3
+00:00:23,392 --> 00:00:31,991
+Empezamos por lo más importante: ¿para qué sirve esto? Porque si entiendes la idea, el resto del tema se ordena solo.
+
+4
+00:00:33,241 --> 00:00:39,448
+Mira estas proteínas. Son estructuras reales del PDB, y están todas dibujadas a la misma escala.
+
+5
+00:00:39,998 --> 00:00:42,523
+La lisozima es una bolita pequeña y compacta.
+
+6
+00:00:43,073 --> 00:00:47,927
+La hemoglobina es un tetrámero, cuatro cadenas, más grande pero también compacta.
+
+7
+00:00:48,477 --> 00:00:56,081
+La calmodulina tiene casi la misma masa que la lisozima, pero fíjate: tiene forma de pesa, dos bolas unidas por una hélice larga.
+
+8
+00:00:56,631 --> 00:01:03,208
+El colágeno es un bastón: tres cadenas enrolladas, largo y delgado. Aquí solo ves un trocito.
+
+9
+00:01:03,758 --> 00:01:19,014
+¿Y por qué nos importa la forma? Porque la forma está ligada a la función. Así que necesitamos técnicas que nos digan qué tamaño y qué forma tiene una macromolécula. Y eso es justo lo que hace el SAXS.
+
+10
+00:01:20,264 --> 00:01:31,025
+La idea del SAXS es muy sencilla. Iluminas con rayos X una disolución de la proteína, sin cristalizarla, y miras cómo se desvía la luz a ángulos muy pequeños.
+
+11
+00:01:31,575 --> 00:01:44,861
+Pero aquí hay una diferencia clave con la cristalografía, que verás en el tema seis. En un cristal, todas las moléculas están ordenadas y en la misma orientación. Por eso, en un cristal se pueden ver los átomos.
+
+12
+00:01:45,411 --> 00:01:53,618
+En disolución, en cambio, hay millones de moléculas, y cada una está girando al azar. ¿Qué pasa entonces con la señal?
+
+13
+00:01:54,468 --> 00:02:01,957
+Pues que la señal de cada orientación se suma con todas las demás. Es como hacer una foto con exposición larga de algo que no para de girar.
+
+14
+00:02:02,507 --> 00:02:15,189
+Y lo que queda es una silueta borrosa, de uno o dos nanómetros de resolución. El SAXS no ve los átomos: ve la forma global de la molécula. Esa es la idea de todo el tema.
+
+15
+00:02:16,439 --> 00:02:32,599
+¿Y dónde encaja frente a otras técnicas? Cubre el hueco entre la microscopía, que ve cosas grandes con poca resolución, y la cristalografía o la RMN, que ven átomos pero tienen sus límites: hay que cristalizar, o la proteína tiene que ser pequeña.
+
+16
+00:02:33,149 --> 00:02:46,215
+A la izquierda, lo que te da: la forma, las dimensiones, como el radio de giro o la distancia máxima, la masa, si la proteína está plegada o desordenada, y la calidad de la muestra. Y no tiene límite de tamaño.
+
+17
+00:02:46,765 --> 00:03:05,983
+A la derecha, lo bueno y lo malo. Lo bueno: la proteína está en disolución, y puedes cambiarle el tampón, añadir un ligando o calentarla. Lo malo: es de baja resolución, y la muestra tiene que ser muy pura. Cualquier agregado se come la señal. Ya verás por qué.
+
+18
+00:03:07,233 --> 00:03:13,760
+Antes de la física, vamos a entender los dos números que más vas a usar: el radio de giro y la distancia máxima.
+
+19
+00:03:15,010 --> 00:03:31,470
+Empecemos con una pregunta muy sencilla. ¿Qué tamaño tiene una proteína? Con una pelota es fácil: mides su radio y ya está. Pero una proteína no es una pelota. Tiene entrantes y salientes. ¿Qué radio le das?
+
+20
+00:03:32,320 --> 00:03:48,569
+La solución es esta. Coges el centro de la molécula. Cada bolita es un carbono alfa: azul si está cerca del centro, rojo si está lejos. Y las líneas blancas son las distancias de cada átomo al centro. Las llamamos r sub i.
+
+21
+00:03:49,119 --> 00:04:10,846
+Ahora elevas cada distancia al cuadrado, haces la media, y sacas la raíz. Eso es el radio de giro. Dicho fácil: lo lejos que están, de media, los átomos del centro. ¿Y por qué al cuadrado? Para que pesen más los átomos alejados, que son los que dicen si la molécula es grande o alargada.
+
+22
+00:04:11,396 --> 00:04:20,241
+La esfera amarilla tiene ese radio. Para la lisozima plegada, unos catorce ångströms. Una proteína globular de quince kilodalton anda por ahí.
+
+23
+00:04:20,791 --> 00:04:33,045
+Y ahora mira lo que pasa si la lisozima se despliega. La cadena se abre, la masa se aleja del centro… y el radio de giro se dispara: de catorce a unos treinta y cinco ångströms.
+
+24
+00:04:33,595 --> 00:04:53,333
+Así que quédate con dos ideas. Cuanto más grande es la molécula, mayor es su radio de giro. Y a igual masa, una molécula alargada o desplegada tiene un radio de giro mayor, porque tiene átomos más lejos del centro. Así se ve por SAXS que una proteína se ha desnaturalizado.
+
+25
+00:04:54,583 --> 00:05:05,989
+El segundo número es la Dmax, la distancia máxima. Es la mayor distancia entre dos átomos de la molécula: la longitud de punta a punta. La ves como una línea azul.
+
+26
+00:05:06,539 --> 00:05:13,890
+Compara la lisozima, ciento veintinueve residuos, con la calmodulina, ciento cuarenta y cuatro. Casi la misma masa.
+
+27
+00:05:14,440 --> 00:05:26,480
+Pero la calmodulina, con su forma de pesa, tiene un radio de giro y una Dmax mucho mayores. El SAXS no solo pesa la proteína: dice cómo está repartida esa masa.
+
+28
+00:05:27,280 --> 00:05:44,414
+Y comparando los dos números sacas la forma. En una esfera maciza, la Dmax es unas dos coma seis veces el radio de giro. Si el cociente anda entre dos coma seis y tres, es globular. Si es mucho mayor, es alargada, tiene varios dominios o está desordenada.
+
+29
+00:05:44,964 --> 00:05:54,938
+Y un truco de examen: si el radio de giro cambia al añadir algo, un ligando, un ion o un desnaturalizante, la proteína ha cambiado de tamaño o de forma.
+
+30
+00:05:56,438 --> 00:06:02,741
+Ahora, un poquito de física. Tranquilo, que solo vamos a ver lo justo para poder leer las gráficas.
+
+31
+00:06:03,991 --> 00:06:11,733
+Cuando los rayos X atraviesan la disolución, ¿qué les pasa? Casi todos pasan rectos, sin tocar nada.
+
+32
+00:06:12,283 --> 00:06:16,543
+Aquí tienes el haz, que viene de un sincrotrón, y el capilar con la proteína.
+
+33
+00:06:17,093 --> 00:06:35,147
+Unos pocos rayos chocan con los electrones de la proteína y salen desviados un ángulo pequeño, que llamamos dos theta. Y sin perder energía, es decir, con la misma longitud de onda. Eso es dispersión elástica. El SAXS es dispersión elástica.
+
+34
+00:06:35,697 --> 00:06:56,085
+Lo que mide el SAXS es cuánta intensidad sale a cada ángulo. ¿Y por qué sirve? Piensa en una linterna: un objeto grande desvía la luz poco, muy cerca del centro; uno pequeño la desvía más, hacia fuera. El tamaño de la molécula se lee en cómo cae la intensidad al alejarse del centro.
+
+35
+00:06:56,885 --> 00:07:02,697
+Cada anillo del detector corresponde a un ángulo, y por tanto a un valor de q. Ahora vemos qué es q.
+
+36
+00:07:03,247 --> 00:07:07,181
+Se promedia cada anillo y sale la curva: intensidad frente a q.
+
+37
+00:07:07,731 --> 00:07:17,963
+Y quédate con el mapa de la curva: a q bajo se ve el tamaño; en la zona media, la forma; y a q alto, los detalles, que casi no se ven porque hay muy poca señal.
+
+38
+00:07:19,213 --> 00:07:36,358
+En vez del ángulo, en SAXS se usa siempre q, que mezcla el ángulo y la longitud de onda: cuatro pi por el seno de theta, entre lambda. ¿Por qué no el ángulo sin más? Porque así, experimentos hechos con distinta longitud de onda caen en la misma escala y se pueden comparar.
+
+39
+00:07:36,908 --> 00:07:53,103
+Ojo con la notación. En muchos papers no la llaman q, sino S o s. Es lo mismo. Y mira siempre las unidades: ångström a la menos uno o nanómetro a la menos uno. Un radio de giro sacado con q en nanómetros sale en nanómetros.
+
+40
+00:07:53,653 --> 00:08:04,982
+Y ahora lo más importante del apartado. q funciona al revés que las distancias. Una zona de la curva con un valor de q informa de distancias de unos dos pi entre q.
+
+41
+00:08:05,532 --> 00:08:16,351
+Hagamos la cuenta. q igual a cero coma cero cinco: dos pi entre cero coma cero cinco, unos ciento veinticinco ångströms. Eso es el tamaño de una proteína entera.
+
+42
+00:08:16,901 --> 00:08:23,554
+Y q igual a cero coma cinco: unos doce ångströms. Eso ya son detalles internos, como una hélice.
+
+43
+00:08:24,104 --> 00:08:34,953
+Por eso, para ver proteínas, que miden decenas de ångströms, hacen falta ángulos muy pequeños. De ahí viene el nombre: dispersión de rayos X a bajo ángulo.
+
+44
+00:08:36,203 --> 00:08:44,141
+¿Y quién desvía los rayos X? Los electrones. Cuantos más electrones tiene un átomo, más dispersa.
+
+45
+00:08:44,691 --> 00:08:58,154
+Pero hay un detalle importante: el agua también tiene electrones. Así que la proteína solo se ve por la diferencia entre su densidad electrónica y la del agua. Eso es el contraste.
+
+46
+00:08:58,704 --> 00:09:13,254
+La proteína tiene algo más de electrones por volumen que el agua. Los ácidos nucleicos, muchos más, por sus fosfatos. Por eso el ADN y el ARN se ven muy bien por SAXS. Te lo preguntarán en el ejercicio tres.
+
+47
+00:09:14,504 --> 00:09:20,133
+Vamos ahora al experimento: cómo se mide de verdad, y qué hay que controlar para fiarse de la curva.
+
+48
+00:09:21,383 --> 00:09:23,257
+El montaje, paso a paso.
+
+49
+00:09:23,807 --> 00:09:32,437
+Un haz de rayos X monocromático, de longitud de onda de un ångström, normalmente de un sincrotrón, atraviesa un capilar con la proteína en disolución.
+
+50
+00:09:32,987 --> 00:09:42,972
+Casi todo el haz pasa recto y se para en una pieza que se llama beam stop. Si no, quemaría el detector. Una pequeña parte se dispersa a ángulos pequeños.
+
+51
+00:09:43,522 --> 00:09:47,955
+Esos rayos llegan a un detector en dos dimensiones, y forman anillos concéntricos.
+
+52
+00:09:48,505 --> 00:10:02,474
+¿Por qué anillos, y no puntos como en un cristal? Porque las moléculas giran al azar, así que la dispersión es igual en todas las direcciones alrededor del haz. Cada anillo es un ángulo, es decir, un valor de q.
+
+53
+00:10:03,274 --> 00:10:11,668
+Se promedia cada anillo, y queda el perfil de SAXS: I de q. Como la intensidad cae miles de veces, el eje y va en escala logarítmica.
+
+54
+00:10:12,218 --> 00:10:27,122
+Esto es exactamente lo que preguntaron en enero de 2025: qué técnica es, y qué hay en cada eje. Abscisa, q, cuatro pi seno de theta entre lambda. Ordenada, la intensidad dispersada, en logaritmo.
+
+55
+00:10:28,373 --> 00:10:36,973
+Ahora, un problema. El agua y las sales del tampón también dispersan los rayos X. ¿Cómo separo la señal de la proteína?
+
+56
+00:10:37,823 --> 00:10:42,428
+Primero mido la muestra: proteína más tampón. Es la curva negra.
+
+57
+00:10:42,978 --> 00:10:54,759
+Luego mido el tampón solo, en el mismo capilar. La roja. Fíjate: las dos son casi iguales. La proteína es solo una pequeña parte de los electrones del capilar.
+
+58
+00:10:55,309 --> 00:11:09,741
+Y resto. Lo que queda, la azul, es la curva de la proteína. Pero mira qué pasa a q alto: como la proteína apenas dispersa ahí, la diferencia entre dos curvas casi iguales es casi todo ruido.
+
+59
+00:11:10,541 --> 00:11:20,852
+Por eso el tampón tiene que ser idéntico: lo ideal es el de la última diálisis o el de la columna. Cualquier diferencia se queda como un error en la curva.
+
+60
+00:11:22,102 --> 00:11:27,499
+Esta ecuación sale en tus apuntes. No hay que saber usarla, solo entender lo que dice.
+
+61
+00:11:28,049 --> 00:11:34,348
+P de r es cuántas parejas de átomos hay a cada distancia dentro de la molécula. Lo veremos en el apartado ocho.
+
+62
+00:11:34,898 --> 00:11:48,195
+Así que la idea es: la curva I de q es la suma de todas las distancias que hay dentro de la molécula, pesadas por cuántas veces aparece cada una. Por eso la curva lleva dentro el tamaño y la forma.
+
+63
+00:11:49,445 --> 00:11:57,702
+Y ahora entenderás por qué la muestra tiene que ser tan pura. La intensidad que dispersa una partícula crece con el cuadrado de su masa.
+
+64
+00:11:58,252 --> 00:12:03,381
+Aquí tienes lisozima suelta, y a la derecha un agregado: cuarenta lisozimas pegadas.
+
+65
+00:12:03,931 --> 00:12:18,527
+Mira la curva. Con solo un uno por ciento de agregados, la intensidad a q bajo se dispara. Un agregado pesa tanto que domina toda la curva a q bajo. Y el radio de giro y la masa que saques serán falsos.
+
+66
+00:12:19,077 --> 00:12:27,359
+Por eso, la muestra tiene que ser monodispersa, una sola especie. Se comprueba antes con exclusión molecular y DLS, del tema dos.
+
+67
+00:12:27,909 --> 00:12:43,929
+Y muchos sincrotrones hacen SEC-SAXS: la muestra pasa por una columna justo antes del haz, se mide una curva cada pocos segundos, y solo se usan las del centro del pico, donde el radio de giro es constante. Lo verás en los ejercicios cuatro y siete.
+
+68
+00:12:45,179 --> 00:12:50,996
+Ya sabemos de dónde sale la curva. Ahora, lo que de verdad te van a pedir: cómo leerla.
+
+69
+00:12:52,246 --> 00:13:01,762
+Estas curvas no están dibujadas a mano: están calculadas a partir de las estructuras del PDB que tienes a la izquierda. Y normalizadas, para ver solo la forma.
+
+70
+00:13:02,312 --> 00:13:06,951
+La lisozima, compacta, cae y hace una pequeña oscilación, un mínimo.
+
+71
+00:13:07,501 --> 00:13:16,147
+El trímero de la lectina RSL, también compacto y muy simétrico, cae antes, porque es más grande, y tiene oscilaciones más marcadas.
+
+72
+00:13:16,697 --> 00:13:21,095
+La calmodulina, alargada, cae antes todavía, y sin mínimo claro.
+
+73
+00:13:21,645 --> 00:13:26,148
+Y la cadena desplegada cae poco a poco, suave, sin ninguna oscilación.
+
+74
+00:13:26,698 --> 00:13:52,863
+Así que tres reglas para leer cualquier I de q. Uno: lo rápido que cae al principio dice el tamaño: cuanto antes cae, más grande. Dos: las oscilaciones son de moléculas compactas, plegadas y rígidas. Una cadena desordenada cae suave. Y tres, el principio de la curva, I de cero, que lo vemos ahora.
+
+75
+00:13:54,113 --> 00:14:04,504
+El principio de la curva, la intensidad extrapolada a q igual a cero, se llama I de cero. Y es proporcional a la concentración de partículas por el cuadrado de su masa.
+
+76
+00:14:05,054 --> 00:14:12,833
+Si la concentración la pones en miligramos por mililitro, queda algo muy fácil: I de cero entre c es proporcional a la masa.
+
+77
+00:14:13,633 --> 00:14:21,153
+Mira: una subunidad de la lectina RSL, y el trímero completo, a la misma concentración en miligramos por mililitro.
+
+78
+00:14:21,703 --> 00:14:33,442
+El trímero tiene una I de cero tres veces mayor. Pesa el triple. Además cae antes, porque es más grande, y tiene oscilaciones más marcadas, porque es muy compacto y simétrico.
+
+79
+00:14:33,992 --> 00:14:51,755
+¿Para qué sirve esto? Para saber el estado de oligomerización. Si tu proteína pasa de monómero a trímero, I de cero entre c se multiplica por tres. Para la masa absoluta hay que calibrar con agua o con una proteína patrón, como la BSA o la lisozima.
+
+80
+00:14:52,305 --> 00:15:05,838
+Y en enero de 2025 lo preguntaron así: con mucho cucurbiturilo, la curva de una lectina sube mucho a q bajo. Subir a q bajo es partículas más grandes y más pesadas. Lo resolvemos al final.
+
+81
+00:15:07,088 --> 00:15:13,619
+Vamos con la primera gráfica que se hace siempre: la de Guinier. De ella salen el radio de giro y la masa.
+
+82
+00:15:14,870 --> 00:15:24,536
+A q muy pequeño, cualquier partícula, tenga la forma que tenga, cumple una ley sencilla: la intensidad cae como una exponencial, que lleva dentro el radio de giro.
+
+83
+00:15:25,086 --> 00:15:32,011
+Una exponencial es difícil de leer a ojo. Así que tomamos logaritmos a los dos lados, y queda esto.
+
+84
+00:15:32,561 --> 00:15:42,892
+¿Lo ves? Es la ecuación de una recta. Si represento logaritmo de I frente a q al cuadrado, me sale una recta: esa es la gráfica de Guinier.
+
+85
+00:15:43,442 --> 00:15:54,722
+De la pendiente sale el radio de giro: la pendiente es menos radio de giro al cuadrado entre tres. Despejando: radio de giro igual a la raíz de menos tres por la pendiente.
+
+86
+00:15:55,272 --> 00:15:59,214
+Y del corte con el eje, el logaritmo de I de cero, que da la masa.
+
+87
+00:15:59,764 --> 00:16:11,965
+Pero ojo: solo vale a q pequeño, donde q por radio de giro es menor que uno coma tres. Fuera de ahí, el radio de giro que sale no es fiable. Esto cae en el ejercicio seis.
+
+88
+00:16:13,215 --> 00:16:19,618
+Vamos a hacerlo con la lisozima real. Calculo su curva y la represento como logaritmo de I frente a q al cuadrado.
+
+89
+00:16:20,168 --> 00:16:24,760
+Fíjate: una recta casi perfecta. Es lo que da una buena muestra.
+
+90
+00:16:25,310 --> 00:16:37,995
+Saco dos puntos de la recta. En q al cuadrado cero coma cero cero cero cuatro, el logaritmo vale menos cero coma cero tres. En cero coma cero cero seis cuatro, vale menos cero coma cuarenta y cinco.
+
+91
+00:16:38,545 --> 00:16:46,754
+La línea verde marca el límite: q por radio de giro igual a uno coma tres. Nuestros puntos están dentro, así que podemos fiarnos.
+
+92
+00:16:48,004 --> 00:17:02,047
+Ahora la cuenta. La pendiente es lo que sube el logaritmo entre lo que avanza q al cuadrado. Menos cero coma cuarenta y cinco menos menos cero coma cero tres, entre cero coma cero cero seis cuatro menos cero coma cero cero cero cuatro.
+
+93
+00:17:02,597 --> 00:17:05,507
+Sale una pendiente de menos setenta ångströms al cuadrado.
+
+94
+00:17:06,057 --> 00:17:11,716
+Radio de giro: raíz de menos tres por menos setenta. Raíz de doscientos diez.
+
+95
+00:17:12,266 --> 00:17:21,661
+Unos catorce coma cinco ångströms. Justo el tamaño de la lisozima que vimos antes. Así se saca el radio de giro en el examen.
+
+96
+00:17:22,461 --> 00:17:33,277
+Y siempre la comprobación: el último q que he usado, cero coma cero ocho, por catorce coma cinco, da uno coma dieciséis. Menor que uno coma tres. Bien.
+
+97
+00:17:34,527 --> 00:17:43,000
+Y ahora lo más útil: la gráfica de Guinier es el primer control de calidad de un SAXS. Porque su forma te dice el estado de la muestra.
+
+98
+00:17:43,550 --> 00:17:49,589
+Si es una recta en toda la zona, la muestra es monodispersa, está bien, y te puedes fiar del radio de giro.
+
+99
+00:17:50,139 --> 00:18:00,965
+Si se curva hacia arriba a q bajo, es decir, sube a la izquierda, hay agregados. Pesan tanto que dominan la señal a q bajo, y el radio de giro sale falso, demasiado grande.
+
+100
+00:18:01,515 --> 00:18:17,455
+Y si se curva hacia abajo a q bajo, es repulsión entre moléculas: la muestra está demasiado concentrada o con poca sal, y las moléculas se mantienen separadas. Hay que diluir o añadir sal. Y el radio de giro sale falso, demasiado pequeño.
+
+101
+00:18:18,005 --> 00:18:38,493
+Resumen: recta, bien; hacia arriba, agregados; hacia abajo, repulsión. En enero de 2025, la curva verde de la lectina subía mucho a q bajo, como una albúmina agregada. Pero no era basura: era un ensamblaje controlado por el cucurbiturilo.
+
+102
+00:18:39,743 --> 00:18:50,117
+Siguiente gráfica: la de Kratky. Todavía no ha caído en examen, pero es la que mejor responde a la pregunta de si una proteína está plegada. Y sale en todos los papers.
+
+103
+00:18:51,367 --> 00:19:02,771
+En la gráfica de Kratky se representa q al cuadrado por I, frente a q. ¿Para qué multiplicar por q al cuadrado? Para amplificar la zona media de la curva, que es donde está la forma.
+
+104
+00:19:03,321 --> 00:19:17,832
+Una proteína plegada y globular, como la lisozima, sube, hace una campana, y vuelve a bajar hacia cero. ¿Por qué baja? Porque una partícula compacta tiene una superficie definida, y su intensidad cae muy deprisa.
+
+105
+00:19:18,382 --> 00:19:22,810
+La calmodulina, con dos dominios unidos por una hélice, tiene dos jorobas.
+
+106
+00:19:23,360 --> 00:19:31,838
+Y la cadena desplegada sube… y se queda en una meseta. No vuelve a bajar. Una cadena flexible cae mucho más despacio.
+
+107
+00:19:32,388 --> 00:19:46,961
+Así que la regla es: campana que baja, plegada. Meseta que no baja, desordenada. Y ojo, que es fácil confundirse: la que sube sin parar es la desplegada, no la compacta.
+
+108
+00:19:48,211 --> 00:19:59,788
+Para comparar proteínas de tamaños distintos, se normaliza: se representa q por radio de giro, al cuadrado, por I entre I de cero, frente a q por radio de giro. Es el Kratky adimensional.
+
+109
+00:20:00,338 --> 00:20:14,458
+Su gran ventaja es que tiene una referencia fija. Una proteína globular y compacta tiene el máximo en raíz de tres, uno coma setenta y tres, con una altura de uno coma uno. Aquí lo tienes marcado.
+
+110
+00:20:15,008 --> 00:20:24,237
+Si el máximo está ahí y la curva cae hacia cero, globular. Si el máximo se va a la derecha y más alto, alargada o con varios dominios.
+
+111
+00:20:24,787 --> 00:20:37,826
+Y si no hay máximo, meseta o subida, desordenada. Esta gráfica sale en los ejercicios uno, dos, tres y siete, así que quédate con ese punto: raíz de tres, uno coma uno.
+
+112
+00:20:38,626 --> 00:20:51,299
+De paso, tus apuntes mencionan el volumen de Porod: a q alto, una partícula compacta cae como q a la menos cuatro, y con eso se estima la masa sin saber la concentración. Solo tienes que saber que existe.
+
+113
+00:20:52,549 --> 00:20:57,848
+La última gráfica: P de r. Es la más intuitiva de todas, ya verás.
+
+114
+00:20:59,098 --> 00:21:06,833
+Imagina que mides todas las distancias entre todas las parejas de átomos de la molécula. Cada línea blanca es una pareja.
+
+115
+00:21:07,383 --> 00:21:17,474
+Y con todas esas distancias haces un histograma: en el eje x la distancia, y en el eje y cuántas parejas hay a esa distancia. Eso es P de r.
+
+116
+00:21:18,024 --> 00:21:26,882
+En la práctica no se miden átomos: se calcula a partir de la curva I de q, con una transformada de Fourier inversa. Lo hace un programa, el GNOM.
+
+117
+00:21:27,432 --> 00:21:49,310
+¿Qué se lee en ella? Primero, la Dmax es donde P de r vuelve a cero: no hay ninguna pareja más alejada. Y el radio de giro también sale de P de r, y tiene que coincidir con el de Guinier. Si no coinciden, algo va mal: agregados o mala resta del tampón.
+
+118
+00:21:50,560 --> 00:21:54,334
+Y lo mejor: la forma de P de r te dice la forma de la molécula.
+
+119
+00:21:54,884 --> 00:21:58,371
+La lisozima, globular, da una campana casi simétrica.
+
+120
+00:21:58,921 --> 00:22:07,069
+La calmodulina, dos jorobas: las distancias dentro de cada dominio y las distancias entre los dos dominios. Y una Dmax mucho mayor.
+
+121
+00:22:07,619 --> 00:22:11,464
+La cadena desplegada, un pico a r pequeño y una cola larguísima.
+
+122
+00:22:12,014 --> 00:22:32,501
+Resumen: campana simétrica, globular. Pico a r pequeño y cola larga, alargada o desordenada. Dos jorobas, varios dominios. Y un detalle: en un bastón, el pico está a r pequeño, que es el grosor, y la cola llega hasta la Dmax, que es la longitud.
+
+123
+00:22:33,751 --> 00:22:39,842
+Y ya lo último de teoría: cómo pasar de la curva a una imagen de la molécula. Hay dos caminos.
+
+124
+00:22:41,092 --> 00:22:53,168
+Primer camino. Si tengo una estructura atómica, de rayos X, de RMN o de AlphaFold, un programa, el CRYSOL, calcula la curva que daría esa estructura, y la compara con la experimental.
+
+125
+00:22:53,718 --> 00:23:07,872
+El ejemplo de tus apuntes: la proteína de unión a maltosa, la MBP. Cerrada, con maltosa, y abierta, sin ella. El radio de giro solo cambia un ångström, pero vamos a ver que la curva lo detecta.
+
+126
+00:23:08,422 --> 00:23:19,284
+La calidad del ajuste se mide con el chi cuadrado. Chi cuadrado cerca de uno: la estructura reproduce los datos, la molécula en disolución es como la estructura.
+
+127
+00:23:19,834 --> 00:23:29,559
+Chi cuadrado mucho mayor que uno: no cuadra. La molécula en disolución tiene otra conformación, otro estado de oligomerización o partes flexibles.
+
+128
+00:23:30,109 --> 00:23:48,042
+Además se miran los residuos, la diferencia entre el dato y el modelo. Tienen que repartirse al azar alrededor de cero. Si forman ondas, el modelo falla. En enero de 2025, la curva celeste era justo esto: el perfil calculado a partir del trímero del cristal.
+
+129
+00:23:49,292 --> 00:24:01,012
+Segundo camino: si no hay estructura, se construye un modelo desde cero, ab initio. Los programas como DAMMIF, DAMMIN o GASBOR empiezan con un volumen lleno de bolitas.
+
+130
+00:24:01,562 --> 00:24:10,432
+Y las van quitando y poniendo al azar, muchas veces, hasta que la curva calculada de las bolitas reproduce la experimental. El chi cuadrado va bajando.
+
+131
+00:24:10,982 --> 00:24:21,300
+Se repite muchas veces y se promedian los modelos. El resultado es una envoltura: la silueta de la molécula a baja resolución, de diez a veinte ångströms.
+
+132
+00:24:21,850 --> 00:24:27,584
+Si luego tienes la estructura atómica, puedes ver si encaja dentro. Aquí encaja la MBP.
+
+133
+00:24:28,134 --> 00:24:44,782
+Pero cuidado: un modelo ab initio es solo una forma posible. Varias formas distintas pueden dar la misma curva. Y si la proteína es flexible, una sola forma no tiene sentido: se usan conjuntos de muchas conformaciones, el método EOM.
+
+134
+00:24:46,032 --> 00:24:55,348
+Con el ajuste de coordenadas también se construyen complejos: colocas las dos proteínas en distintas posiciones, y te quedas con la que mejor reproduce la curva del complejo.
+
+135
+00:24:55,898 --> 00:25:05,548
+Es lo que se hizo con el reloj circadiano de las cianobacterias: la KaiC, un anillo de seis, y la KaiA encajan en la envoltura del SAXS, y se ve dónde se une la KaiA.
+
+136
+00:25:06,098 --> 00:25:14,267
+Y también se ven cambios de conformación, como el de la DNA-PKcs al fosforilarse: la envoltura cambia y la cavidad de la quinasa se mueve.
+
+137
+00:25:15,517 --> 00:25:18,282
+Vamos a recoger todo en una receta para el examen.
+
+138
+00:25:19,532 --> 00:25:26,736
+Cada gráfica responde a una pregunta. El perfil I de q: tamaño, masa, forma, y si hay agregados.
+
+139
+00:25:27,286 --> 00:25:30,466
+Guinier: el radio de giro y la calidad de la muestra.
+
+140
+00:25:31,016 --> 00:25:32,940
+Kratky: si está plegada.
+
+141
+00:25:33,490 --> 00:25:35,761
+P de r: la Dmax y la forma.
+
+142
+00:25:36,311 --> 00:25:40,078
+Y el ajuste a un modelo: si la estructura es la de la disolución.
+
+143
+00:25:41,330 --> 00:25:48,893
+Paso uno: qué técnica es. SAXS, dispersión elástica de rayos X a ángulos pequeños, restando el tampón.
+
+144
+00:25:49,443 --> 00:25:55,952
+Paso dos: los ejes. q, cuatro pi seno de theta entre lambda, y la intensidad en logaritmo.
+
+145
+00:25:56,502 --> 00:26:01,419
+Paso tres: qué información da. Y di siempre que es de baja resolución.
+
+146
+00:26:01,969 --> 00:26:10,154
+Paso cuatro, interpretar. Compara siempre a q bajo, para el tamaño y la masa, y en la zona media, para la forma.
+
+147
+00:26:10,954 --> 00:26:25,955
+Y paso cinco: que cuadre con las otras técnicas. Un apunte: el DLS también mide tamaño, pero el radio hidrodinámico. Para una esfera compacta, el radio de giro entre el hidrodinámico es cero coma setenta y siete.
+
+148
+00:26:27,205 --> 00:26:35,977
+Y así se ve cada caso en las cuatro gráficas a la vez. Globular: oscilación, Guinier recto, campana, y P de r simétrica.
+
+149
+00:26:36,527 --> 00:26:40,591
+Oligómero: I de cero entre c multiplicada, y todo más grande.
+
+150
+00:26:41,141 --> 00:26:47,149
+Con agregados: sube a q bajo y el Guinier se curva hacia arriba. El resto casi no cambia.
+
+151
+00:26:47,699 --> 00:26:55,304
+Desplegada: misma masa, pero sin oscilaciones, radio de giro enorme, meseta en el Kratky y cola larga en la P de r.
+
+152
+00:26:55,854 --> 00:27:00,969
+Y alargada con dos dominios: dos máximos en el Kratky y dos jorobas en la P de r.
+
+153
+00:27:02,219 --> 00:27:13,949
+Y así te lo pueden preguntar. Cada pregunta tiene su gráfica: la muestra, Guinier; plegada, Kratky; la forma, P de r; y el oligómero, I de cero entre c.
+
+154
+00:27:14,499 --> 00:27:25,529
+Y si te piden controles, bastan dos: restar el tampón, exactamente el mismo, y mirar el Guinier antes de dar ningún número.
+
+155
+00:27:26,779 --> 00:27:35,409
+Y ahora, a practicar. Empezamos con la pregunta de SAXS que cayó en enero de 2025. Lo hacemos como lo harías tú en el examen.
+
+156
+00:27:36,659 --> 00:27:50,574
+Te cuento el contexto. Los cucurbiturilos son anillos sintéticos que reconocen lisinas dimetiladas. El grupo de Crowley dimetiló la lisina treinta y cuatro de la lectina RSL, un trímero: esa forma se llama RSL asterisco.
+
+157
+00:27:51,124 --> 00:28:02,876
+Después hicieron un mutante, RSLex asterisco, con una lisina más, la setenta y nueve, que también se dimetila. Así que cada subunidad tiene dos sitios para el Q7.
+
+158
+00:28:03,426 --> 00:28:14,878
+Y esta es la figura. Negro, sin Q7. Amarillo y verde, con cantidades crecientes de Q7. Y celeste, la curva calculada a partir de la estructura del trímero.
+
+159
+00:28:15,428 --> 00:28:27,828
+Las preguntas: uno punto uno, qué técnica es, qué hay en cada eje y qué información da. Y uno punto dos, cuál es la diferencia entre RSL asterisco y RSLex asterisco.
+
+160
+00:28:29,078 --> 00:28:38,488
+Primero, los ejes. El eje x es q, en ångström a la menos uno, de cero coma cero tres a cero coma cinco. Eso ya te dice que es un SAXS.
+
+161
+00:28:39,038 --> 00:28:49,398
+El eje y es la intensidad, en escala logarítmica. El enunciado no lo dice, pero de cinco a diez, probablemente es logaritmo neperiano de I, en unidades arbitrarias.
+
+162
+00:28:49,948 --> 00:29:08,368
+Ahora la forma. La curva cae suave hasta un mínimo hacia cero coma dos, y luego tiene un máximo secundario entre cero coma veinticinco y cero coma tres. ¿Y eso qué significa? Que es una partícula compacta y simétrica: el trímero en propulsor beta.
+
+163
+00:29:08,918 --> 00:29:24,154
+Y la celeste, el modelo, se superpone a los datos negros en las dos proteínas. Sin Q7, RSL asterisco y RSLex asterisco son el trímero del cristal. Es el ajuste a coordenadas del apartado nueve.
+
+164
+00:29:25,404 --> 00:29:32,011
+Vamos a escribir la respuesta de diez. La técnica: SAXS, dispersión de rayos X a bajo ángulo.
+
+165
+00:29:32,561 --> 00:29:44,795
+Un haz monocromático atraviesa la disolución, los electrones lo dispersan de forma elástica, cambia la dirección pero no la energía, se recoge en un detector en dos dimensiones, se promedia en anillos y se resta el tampón.
+
+166
+00:29:45,345 --> 00:29:55,315
+La abscisa: q, cuatro pi seno de theta entre lambda. A q pequeño, distancias grandes, el tamaño global; a q grande, detalles pequeños.
+
+167
+00:29:55,865 --> 00:30:00,341
+La ordenada: la intensidad dispersada a cada q, en escala logarítmica.
+
+168
+00:30:00,891 --> 00:30:19,786
+Y la información. Técnica de baja resolución, en disolución. Da el radio de giro por Guinier, la Dmax por P de r, la masa y el oligómero por I de cero, la forma y la flexibilidad por Kratky y P de r, los agregados, y, comparando con una estructura, si la del cristal es la misma que en disolución.
+
+169
+00:30:20,336 --> 00:30:28,701
+Y cierras con la figura: la celeste se superpone a la negra en las dos proteínas, así que, sin Q7, las dos son el trímero del cristal.
+
+170
+00:30:29,951 --> 00:30:44,298
+Vamos con la uno punto dos. Primero RSL asterisco, a la izquierda. Con Q7, la amarilla y la verde se superponen casi del todo con la negra por debajo de q cero coma dos. Y el mínimo de cero coma dos sigue en su sitio.
+
+171
+00:30:44,848 --> 00:31:01,319
+Ahora RSLex asterisco, a la derecha. La amarilla, con poco Q7, igual que la negra. Pero la verde, con más Q7, sube muchísimo a q bajo: de ocho coma cinco a casi diez. Y el mínimo de cero coma dos desaparece.
+
+172
+00:31:01,869 --> 00:31:19,171
+¿Qué significa subir a q bajo? Más intensidad a ángulos pequeños: partículas más grandes y más pesadas. Aumentan I de cero y el radio de giro. Es como la albúmina agregada del apartado seis, pero aquí depende de cuánto Q7 añades.
+
+173
+00:31:19,721 --> 00:31:32,228
+Y un detalle fino: la verde también está algo más alta a q alto, en las dos proteínas. Eso no es forma: a q alto casi todo es fondo, y el exceso de Q7 libre sube el fondo si no se resta bien.
+
+174
+00:31:33,478 --> 00:31:40,289
+Para entenderlo, tus apuntes lo calculan con las estructuras. A la izquierda, un trímero suelto de RSL.
+
+175
+00:31:40,839 --> 00:31:48,510
+A la derecha, una lámina de nueve trímeros unidos, como los que el Q7 cose en RSLex asterisco. Pesa nueve veces más.
+
+176
+00:31:49,060 --> 00:31:55,726
+Si el Q7 se une pero la proteína sigue siendo un trímero, la curva no cambia. Es RSL asterisco.
+
+177
+00:31:56,276 --> 00:32:10,163
+Pero si una parte de los trímeros se ensambla en partículas grandes, la curva sube a q bajo, y el resto queda casi igual. Es RSLex asterisco con mucho Q7. Justo lo que se ve en la figura del examen.
+
+178
+00:32:11,663 --> 00:32:21,816
+La respuesta de diez. RSL asterisco: al añadir Q7, el perfil apenas cambia. Se superpone al de la proteína libre y al modelo del trímero.
+
+179
+00:32:22,366 --> 00:32:32,212
+El Q7 se une a la lisina treinta y cuatro dimetilada, pero no cambia ni el tamaño ni la forma. Con un solo sitio por subunidad, no puede unir trímeros entre sí en disolución.
+
+180
+00:32:32,762 --> 00:32:45,394
+RSLex asterisco: con poco Q7 tampoco cambia, pero con más, la intensidad sube mucho a q bajo. Aumentan I de cero y el radio de giro: se forman partículas mucho mayores que el trímero.
+
+181
+00:32:45,944 --> 00:32:58,862
+¿Por qué? La mutación añade una segunda lisina dimetilable, así que cada subunidad tiene dos sitios, y el Q7 puede hacer de puente entre trímeros. Se ensamblan en disolución, según la cantidad de Q7.
+
+182
+00:32:59,412 --> 00:33:08,415
+Diferencia: RSL asterisco une Q7 sin oligomerizar; RSLex asterisco forma ensamblajes de orden superior.
+
+183
+00:33:09,215 --> 00:33:17,909
+Y para rematar, propón cómo confirmarlo: la masa por SEC-MALS, el tamaño por DLS, o el radio de giro y la Dmax con Guinier y P de r.
+
+184
+00:33:19,159 --> 00:33:30,040
+Y ahora los siete ejercicios de papers reales. Son como las preguntas de examen, pero con otras proteínas. Vamos uno a uno, leyendo cada figura juntos.
+
+185
+00:33:31,290 --> 00:33:46,051
+Ejercicio uno. La VSG es la proteína que cubre al tripanosoma de la enfermedad del sueño. AlphaFold dice que podría ser dímero o trímero. ¿Qué es en disolución? En el gel, una banda de unos cincuenta kilodalton.
+
+186
+00:33:46,601 --> 00:34:04,719
+Uno punto uno: la exclusión molecular, figura A. El pico grande sale a unos doscientos ochenta kilodalton, y el pequeño a unos cien. ¿Qué es eso? Con cincuenta por subunidad, doscientos ochenta serían cinco o seis subunidades. No cuadra con nada sencillo.
+
+187
+00:34:05,269 --> 00:34:17,679
+¿Y por qué no fiarse? Porque la columna da una masa aparente: compara con proteínas globulares. Una proteína alargada, flexible o glicosilada sale antes, y parece más pesada.
+
+188
+00:34:18,479 --> 00:34:38,240
+Uno punto dos, el SEC-MALS, figura B. Mide la masa absoluta, sin depender de la forma. Da entre ciento veinticuatro y ciento cuarenta y seis. Con cuarenta y cinco o cincuenta por subunidad: un trímero. Y la columna sobrestimaba casi al doble: la proteína no es globular.
+
+189
+00:34:38,790 --> 00:35:04,520
+Uno punto tres, figura C: el SAXS. Intensidad en escala absoluta y logarítmica, frente a q. Tiene un mínimo hacia cero coma trece: estructura definida. Y el recuadro es el Guinier: una recta larga. Muestra monodispersa, sin agregados ni repulsión. De la pendiente, el radio de giro; del corte, I de cero, que cuadra con el trímero.
+
+190
+00:35:05,070 --> 00:35:29,251
+Uno punto cuatro, figura D, el Kratky normalizado. La BSA, gris, es la referencia globular: campana en uno coma siete que vuelve a cero. La Tau, marrón, es la referencia desordenada: sube sin parar. La VSG, negra, está en medio: varios máximos, y no vuelve a cero. Varios dominios, y algo flexible.
+
+191
+00:35:30,051 --> 00:35:42,617
+Y la P de r, figura E: dos máximos, un hombro, y una cola larga hasta una Dmax de ciento sesenta y cinco. Alargada y con varios dominios. Por eso la columna la veía tan pesada.
+
+192
+00:35:43,167 --> 00:36:03,142
+Uno punto cinco: el trímero rígido de AlphaFold da chi cuadrado ciento sesenta y ocho. Pésimo. Pero un conjunto de conformaciones con el dominio C-terminal suelto ajusta muy bien. ¿Qué significa? Que ese dominio se mueve, y un modelo rígido no reproduce el promedio de la disolución.
+
+193
+00:36:04,392 --> 00:36:16,717
+Ejercicio dos. Las toxinas RTX tienen dominios que dentro de la bacteria, sin calcio, están desordenados. Fuera, con calcio, se pliegan en un rollo beta que une un ion en cada vuelta.
+
+194
+00:36:17,267 --> 00:36:35,177
+Dos punto uno. En la figura C: q en nanómetros a la menos uno, en escala logarítmica, e intensidad en logaritmo. Las curvas están desplazadas para verlas. El radio de giro se saca con Guinier, en la zona de q bajo, con q por radio de giro menor que uno coma tres.
+
+195
+00:36:35,727 --> 00:36:48,211
+Dos punto dos, figura D. Sin cationes, en Tris, el radio de giro es tres coma ocho nanómetros: desordenado. Con magnesio, igual: el magnesio no lo pliega.
+
+196
+00:36:49,011 --> 00:37:07,891
+Con calcio, ya a un milimolar, baja a dos nanómetros: se compacta, se pliega. Con estroncio hace falta más: a uno se queda en tres coma uno, y a diez llega a dos coma uno. Y con bario, incluso a diez, solo baja a dos coma siete: plegado parcial.
+
+197
+00:37:08,441 --> 00:37:22,604
+Orden de eficacia: calcio, más que estroncio, más que bario, y mucho más que magnesio. Y en la figura C se ve lo mismo: con calcio y estroncio diez milimolar aparecen oscilaciones, estructura ordenada.
+
+198
+00:37:23,854 --> 00:37:34,328
+Dos punto tres. El Kratky adimensional. Sin cationes, en gris, la curva sube y se queda en meseta: desordenado. Con magnesio, igual.
+
+199
+00:37:34,878 --> 00:37:50,526
+Con calcio y estroncio diez, campana con el máximo hacia dos y altura uno coma dos, que baja: plegado y compacto, cerca de la referencia globular, raíz de tres y uno coma uno. Con bario y estroncio uno, intermedio.
+
+200
+00:37:51,076 --> 00:38:06,369
+Y la P de r. Sin cationes y con magnesio, ancha y con cola hasta quince o dieciséis nanómetros. Con calcio y estroncio, estrecha y casi simétrica, Dmax de nueve o diez: compacta. Las tres gráficas dicen lo mismo.
+
+201
+00:38:07,169 --> 00:38:28,334
+Dos punto cuatro: ¿por qué el calcio? Por el tamaño. Los sitios están hechos para el calcio, ciento catorce picómetros. El estroncio es algo mayor y cabe peor. El bario, demasiado grande. Y el magnesio, demasiado pequeño y muy hidratado. Selectividad por tamaño, con un óptimo en el calcio.
+
+202
+00:38:29,134 --> 00:38:40,389
+Y dos punto cinco: para confirmar que es lámina beta, dicroísmo circular del tema tres. Sin cationes, mínimo a doscientos; con calcio, mínimo a doscientos dieciocho.
+
+203
+00:38:41,639 --> 00:38:56,484
+Ejercicio tres. Los telómeros tienen repeticiones ricas en guanina. Con potasio, cuatro guaninas forman un cuarteto, y varios cuartetos se apilan: un G-cuádruplex. Este es el 2GKU real, veinticuatro nucleótidos.
+
+204
+00:38:57,034 --> 00:39:14,513
+Tres punto uno: ¿por qué se ve tan bien por SAXS algo tan pequeño? Por el contraste. Los ácidos nucleicos tienen muchos fosfatos, con fósforo, zeta quince. Son mucho más densos en electrones que las proteínas, así que dan mucha señal.
+
+205
+00:39:15,063 --> 00:39:27,096
+Fíjate en sus curvas calculadas. Plegado, compacto, con su campana que baja. Y la hebra desplegada, con la meseta. Es justo lo que vas a ver en la figura del paper.
+
+206
+00:39:28,346 --> 00:39:48,022
+Tres punto dos. Figura A, el perfil. Con potasio, negro, y con litio, rojo, la curva es plana al principio y cae a partir de cero coma uno: partícula pequeña y compacta. A pH once coma cinco, azul, cae antes y más despacio: más grande y desordenada.
+
+207
+00:39:48,572 --> 00:40:01,381
+Figura B, el Kratky adimensional. Con potasio y litio, campana con el máximo justo en la referencia globular, raíz de tres y uno coma uno. A pH once coma cinco, meseta: desplegado.
+
+208
+00:40:01,931 --> 00:40:26,691
+Figura C, la P de r. Con potasio, campana estrecha, Dmax unos cuarenta. Con litio, casi igual, algo mayor. A pH once coma cinco, ancha y con cola hasta ochenta y tres. Con potasio, G4 plegado. Con litio, compacto pero no un G4 estable. A pH once coma cinco, desplegado.
+
+209
+00:40:27,491 --> 00:40:50,037
+Tres punto tres. A pH once coma cinco, la Dmax, ochenta y tres, es mayor que una hebra rígida en forma B, setenta y cinco. ¿Cómo puede ser? Porque la hebra está extendida y es flexible: basta con que algunas conformaciones estén muy estiradas para que la Dmax sea grande. Se describe con un conjunto, EOM.
+
+210
+00:40:50,587 --> 00:41:08,557
+Tres punto cuatro. Si pasan de pH once coma cinco a siete con potasio, el radio de giro baja de veinticuatro a doce coma seis. En Guinier, la recta se va aplanando, pero I de cero no cambia, porque la masa es la misma. Y la P de r se va estrechando hacia una campana.
+
+211
+00:41:09,107 --> 00:41:19,975
+Y tres punto cinco: el dicroísmo circular en el UV cercano. El híbrido uno da un máximo hacia doscientos noventa, un hombro a doscientos sesenta y cinco y un mínimo a doscientos cuarenta.
+
+212
+00:41:21,225 --> 00:41:34,191
+Ejercicio cuatro. La transtiretina es un tetrámero que transporta la hormona tiroidea. Si se disocia, los monómeros forman fibras amiloides. Dos fármacos, tafamidis y tolcapona, la estabilizan.
+
+213
+00:41:34,741 --> 00:41:47,962
+Cuatro punto uno. SEC-SAXS: la muestra sale de una columna y se mide una curva cada poco. Así se mide cada especie pura, sin agregados, y eliges la zona buena del pico.
+
+214
+00:41:48,512 --> 00:42:08,436
+Mira los puntos rojos: el radio de giro es constante, veinticuatro coma tres, en todo el pico. Una sola especie. Si hubiera mezcla, bajaría del principio al final. Y los cuadrados negros, el número de subunidades con I de cero y la concentración: cuatro. Tetrámero.
+
+215
+00:42:09,236 --> 00:42:21,599
+Cuatro punto dos. Figuras b y c: los datos frente a cinco estructuras cristalinas, con su chi cuadrado. La mejor, uno te te a, seis coma uno; la peor, once coma seis.
+
+216
+00:42:22,149 --> 00:42:40,078
+¿Por qué solo se distinguen a q alto? Porque las cinco son el mismo tetrámero, con el mismo tamaño y la misma forma, así que coinciden a q bajo. Solo cambian detalles pequeños, lazos y cadenas laterales, que son distancias cortas: q alto.
+
+217
+00:42:41,328 --> 00:42:48,410
+Este es el tetrámero real de la transtiretina, la estructura uno te te a, la que mejor ajustaba. Cuatro subunidades.
+
+218
+00:42:48,960 --> 00:43:03,623
+Su radio de giro, calculado con los carbonos alfa, sale unos veintitrés ångströms, muy cerca de los veinticuatro coma tres del SAXS. Y si se disocia en monómeros, el radio de giro bajaría y la I de cero caería a la cuarta parte.
+
+219
+00:43:04,873 --> 00:43:12,354
+Cuatro punto tres. Incuban la transtiretina con un solo fármaco por tetrámero, en urea ocho molar, y la pasan por SEC-SAXS.
+
+220
+00:43:12,904 --> 00:43:25,788
+Con tafamidis, figura a: en la zona gris el radio de giro se mantiene constante, unos treinta. Sigue siendo un tetrámero, algo expandido. Al final sube, pero ahí hay poca señal.
+
+221
+00:43:26,338 --> 00:43:42,354
+Con tolcapona, figura b: el pico es más ancho, y el radio de giro está siempre por encima de cuarenta y siete, subiendo hasta sesenta. Se ha agregado. Así que, con un fármaco por tetrámero, el tafamidis protege mucho mejor.
+
+222
+00:43:42,904 --> 00:43:52,764
+Y en la figura c, la flecha a q bajo: los datos suben por encima del modelo. Hay una pequeña fracción de agregados incluso en el pico.
+
+223
+00:43:53,314 --> 00:44:16,020
+Cuatro punto cuatro: ¿estabilizan igual? Depende. Con dos fármacos por tetrámero, los dos conservan el tetrámero. Con uno solo, solo el tafamidis. No es consistente decir que estabilizan igual en todas las condiciones. Y cuatro punto cinco: la RMN, o la fluorescencia o el CD frente a la urea.
+
+224
+00:44:17,270 --> 00:44:30,320
+Ejercicio cinco. Un transportador ABC usa ATP para cambiar de forma: abierto hacia dentro, ocluido, y abierto hacia fuera. Lo mezclan con ATP delante del haz y miden el cambio de radio de giro en el tiempo.
+
+225
+00:44:30,870 --> 00:44:44,420
+Cinco punto uno. Cada radio de giro sale de un Guinier de cada curva. ¿Y por qué un sincrotrón? Porque hay que medir cada curva en milisegundos, y solo un sincrotrón da bastantes fotones en tan poco tiempo.
+
+226
+00:44:44,970 --> 00:44:56,006
+Cinco punto dos. Al añadir ATP, el radio de giro baja rápido, unos tres ångströms, en la zona rosa. Luego sube un poco y se queda en menos dos, la zona amarilla.
+
+227
+00:44:56,556 --> 00:45:16,429
+Compara con lo teórico: de abierto hacia dentro a ocluido, menos tres coma nueve. De ocluido a abierto hacia fuera, más uno coma cuatro. En total, menos dos coma cinco. El mínimo es el estado ocluido, y la meseta, el abierto hacia fuera. Se ve el ciclo en tiempo real.
+
+228
+00:45:16,979 --> 00:45:34,213
+Cinco punto tres: ¿es fiable un cambio tan pequeño? Sí, es sistemático y mayor que el error. Y para descartar agregación o disociación, mira I de cero: si se mantiene constante, la masa no cambia, y es un cambio de forma.
+
+229
+00:45:34,763 --> 00:45:50,218
+Y cinco punto cuatro: el modelo abierto, cuarenta y siete coma nueve, es el que cuadra, porque da menos tres coma nueve. El del cristal, más cerrado, solo daría menos cero coma dos. En disolución está más abierto que en el cristal.
+
+230
+00:45:51,718 --> 00:46:03,335
+Ejercicio seis. La CD2AP es una proteína del riñón con zonas desordenadas, y la mutación K301M da síndrome nefrótico. El monómero, setenta y tres kilodalton.
+
+231
+00:46:03,885 --> 00:46:19,380
+Seis punto uno. En la normal, figura B, la masa no es constante a lo largo del pico: baja de seiscientos cincuenta a doscientos. Es una mezcla de oligómeros, de unas tres a nueve subunidades. No es una sola especie.
+
+232
+00:46:19,930 --> 00:46:31,368
+En el mutante, figura B prima, la masa es casi constante, ciento cincuenta o doscientos: dímeros o trímeros, más homogéneos. La mutación reduce la oligomerización.
+
+233
+00:46:32,868 --> 00:46:48,571
+Seis punto dos: calcular el radio de giro de la normal con la figura dos B. Saco dos puntos de la recta: en q al cuadrado cero coma cero doce, el logaritmo vale diez coma treinta y siete; en cero coma cero veintiocho, nueve coma setenta y seis.
+
+234
+00:46:49,821 --> 00:47:04,360
+La pendiente: nueve coma setenta y seis menos diez coma treinta y siete, entre cero coma cero veintiocho menos cero coma cero doce. Menos cero coma sesenta y uno entre cero coma cero dieciséis: unos menos treinta y ocho nanómetros al cuadrado.
+
+235
+00:47:04,910 --> 00:47:13,399
+Radio de giro: raíz de tres por treinta y ocho, raíz de ciento catorce, diez coma siete nanómetros. El valor de los autores.
+
+236
+00:47:13,949 --> 00:47:22,686
+Pero ahora la comprobación. El último punto está en q al cuadrado cero coma cero veintiocho: q es la raíz, cero coma ciento sesenta y siete.
+
+237
+00:47:23,236 --> 00:47:29,018
+Por diez coma siete: uno coma setenta y nueve. Muy por encima de uno coma tres.
+
+238
+00:47:29,818 --> 00:47:33,873
+Ni siquiera el primer punto está del todo dentro: uno coma diecisiete.
+
+239
+00:47:34,423 --> 00:47:46,164
+Así que no han respetado el límite de Guinier que ellos mismos dicen usar. Y el radio de giro que sale no es fiable. En el mutante, peor: q por radio de giro, casi dos.
+
+240
+00:47:47,414 --> 00:48:01,961
+Seis punto tres, la P de r. En los dos casos es asimétrica: un máximo hacia diez, un hombro hacia veinte, y una cola hasta treinta y cinco. Alargada o con dominios separados y flexibles. No globular.
+
+241
+00:48:02,511 --> 00:48:27,788
+Seis punto cuatro. Para una globular de cuatrocientos kilodalton se esperaría un radio de giro de unos cinco nanómetros. Diez coma siete es el doble. ¿Por qué? Puede ser muy extendida y flexible; es una mezcla, y las especies grandes pesan más en el SAXS, porque dispersan con el cuadrado de la masa; puede haber agregados; y el Guinier está mal hecho.
+
+242
+00:48:28,338 --> 00:48:45,299
+Y seis punto cinco, los errores del paper. Guinier fuera de su zona. La P de r sin unidades. Los perfiles en escalas distintas, que no se pueden comparar. Una masa media de algo que cambia tres veces en el pico. Y SAXS sin columna en una muestra heterogénea.
+
+243
+00:48:46,549 --> 00:48:53,770
+Último ejercicio. El dominio uno de la nucleoproteína del virus Yezo, catorce coma tres kilodalton, por SEC-SAXS.
+
+244
+00:48:54,320 --> 00:49:13,102
+Siete punto uno. La figura b es el cromatograma del SEC-SAXS: la intensidad de cada fotograma, en azul, y el radio de giro, en naranja. Se usan los fotogramas del centro del pico porque ahí hay más señal y el radio de giro es constante: una sola especie.
+
+245
+00:49:13,902 --> 00:49:24,264
+Siete punto dos. Radio de giro diecinueve, Dmax sesenta y cinco, masa trece coma ocho. Monómero, sí: cuadra con los catorce coma tres.
+
+246
+00:49:24,814 --> 00:49:40,435
+Pero, ¿globular? Mira el Kratky adimensional, figura d: el máximo está hacia dos coma tres y altura uno coma cuatro, a la derecha y por encima de la referencia globular, y no vuelve a cero. Alargada y algo flexible.
+
+247
+00:49:40,985 --> 00:49:56,674
+Y la P de r, figura e: asimétrica, con cola hasta sesenta y cinco. Dmax entre radio de giro, tres coma cuatro, más que una esfera. Compacta pero alargada. Los autores exageran al llamarla globular.
+
+248
+00:49:57,924 --> 00:50:17,125
+Siete punto tres. El CRYSOL calcula la curva de una estructura que ya tienes, aquí el modelo de AlphaFold, y la compara con los datos. El DAMMIN y el GASBOR son ab initio: no usan ninguna estructura, llenan un volumen con bolitas y las mueven hasta reproducir la curva.
+
+249
+00:50:17,675 --> 00:50:29,980
+Los chi cuadrado: uno coma siete el CRYSOL y uno coma tres el GASBOR. Los dos cerca de uno: AlphaFold reproduce bien la proteína, y el ab initio, hecho para ajustar los datos, algo mejor.
+
+250
+00:50:30,530 --> 00:50:45,112
+Siete punto cuatro. La envoltura mide sesenta y ocho por treinta y uno: alargada. Su longitud cuadra con la Dmax de sesenta y cinco, y el modelo de AlphaFold encaja dentro. Todo coherente, y contradice que sea globular.
+
+251
+00:50:45,912 --> 00:50:55,677
+Y siete punto cinco, un fallo de la figura: la línea azul de los datos no tiene nombre en la leyenda, la escala desperdicia espacio, y se usa s para q sin decirlo.
+
+252
+00:50:56,927 --> 00:51:19,555
+Y con esto terminamos el tema. Si te quedas con una sola idea, que sea esta: el SAXS ve la silueta de la molécula en disolución. El tamaño, con el radio de giro y la Dmax. La masa, con I de cero. La forma, con el Kratky y la P de r. Y antes de dar ningún número, mira el Guinier.
