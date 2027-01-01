@@ -68,14 +68,15 @@
     const yl = tx(ej.y, { x: -50, y: h / 2, "text-anchor": "middle", "font-size": 19, "font-weight": 800 }); yl.setAttribute("transform", `rotate(-90 -50 ${h / 2})`);
     const sx = v => (v - ej.x0) / (ej.x1 - ej.x0) * w, sy = v => h - (v - ej.y0) / (ej.y1 - ej.y0) * h;
     (ej.marcasX || []).forEach(v => { mk("line", { x1: sx(v), y1: h, x2: sx(v), y2: h + 6, stroke: C.tinta, "stroke-width": 2 }); tx(String(v).replace(".", ","), { x: sx(v), y: h + 26, "text-anchor": "middle" }); });
-    (ej.marcasY || []).forEach(v => { mk("line", { x1: -6, y1: sy(v), x2: 0, y2: sy(v), stroke: C.tinta, "stroke-width": 2 }); tx(String(v).replace(".", ","), { x: -10, y: sy(v) + 6, "text-anchor": "end" }); });
+    (ej.marcasY || []).forEach(v => { mk("line", { x1: -6, y1: sy(v), x2: 0, y2: sy(v), stroke: C.tinta, "stroke-width": 2 }); tx(ej.fmtY ? ej.fmtY(v) : String(v).replace(".", ","), { x: -10, y: sy(v) + 6, "text-anchor": "end" }); });
     if (ej.titulo) tx(ej.titulo, { x: w / 2, y: -16, "text-anchor": "middle", "font-size": 21, "font-weight": 800, fill: C.morado });
     return { g, mk, tx, sx, sy, w, h };
   }
   const camino = (pts) => pts.map((p, i) => (i ? "L" : "M") + p[0].toFixed(1) + " " + p[1].toFixed(1)).join(" ");
 
   // ---------- proteína desde window.PDB ----------
-  function proteina(id, sem) {
+  function proteina(id, sem, conf, giro) {
+    conf = conf || 30;
     const d = window.PDB[id];
     const ca = d.ca.map(a => new THREE.Vector3(a[2], a[3], a[4]));
     const centro = ca.reduce((s, v) => s.add(v), new THREE.Vector3()).multiplyScalar(1 / ca.length);
@@ -86,8 +87,8 @@
     const rnd = azar(sem || 7), des = []; let dir = new THREE.Vector3(1, 0.2, 0).normalize(), p = new THREE.Vector3();
     for (let i = 0; i < ca.length; i++) {
       des.push(p.clone());
-      const r = new THREE.Vector3(rnd() - .5, rnd() - .5, rnd() - .5).multiplyScalar(2.6);
-      dir = dir.add(r).normalize(); p = p.clone().add(dir.clone().multiplyScalar(3.8)); if (p.length() > 30) { dir.add(p.clone().normalize().multiplyScalar(-1.2)).normalize(); }
+      const r = new THREE.Vector3(rnd() - .5, rnd() - .5, rnd() - .5).multiplyScalar(giro || 2.6);
+      dir = dir.add(r).normalize(); p = p.clone().add(dir.clone().multiplyScalar(3.8)); if (p.length() > conf) { dir.add(p.clone().normalize().multiplyScalar(-1.2)).normalize(); }
     }
     const cd = des.reduce((s, v) => s.add(v), new THREE.Vector3()).multiplyScalar(1 / des.length); des.forEach(v => v.sub(cd));
     const lat = d.lat.map(a => ({ res: a[0], rn: a[1], nm: a[2], v: new THREE.Vector3(a[3], a[4], a[5]).sub(centro) }));
@@ -102,6 +103,28 @@
     for (let i = 0; i < n; i++) { const k = Math.floor(i / anillo) / seg; const r = Math.min(pts.length - 1, Math.round(k * (pts.length - 1))); const c = COL_SS[ss[r]].clone().lerp(GR, Math.min(1, u * 1.3)); col.push(c.r, c.g, c.b); }
     geo.setAttribute("color", new THREE.Float32BufferAttribute(col, 3));
     return geo;
+  }
+
+  // ---------- bolas y palos (cadenas laterales) y halo luminoso ----------
+  const COL_EL = { C: "#f2b630", N: "#3f6fff", O: "#e0412f", S: "#f2e030" };
+  function palos(atomos, o) { // atomos: [{nm, v}] → THREE.Group con esferas y enlaces (distancia < 1,9 Å)
+    o = o || {}; const g = new THREE.Group(), rA = o.rA || .42, rE = o.rE || .2, mats = {};
+    const matDe = el => mats[el] || (mats[el] = new THREE.MeshStandardMaterial({ color: o.color || COL_EL[el] || "#cccccc", roughness: .3, metalness: .1, emissive: new THREE.Color(o.emisivo || "#000000"), emissiveIntensity: 0 }));
+    atomos.forEach(a => { const m = new THREE.Mesh(new THREE.SphereGeometry(rA * (a.nm[0] === "C" ? 1 : 1.12), 20, 14), matDe(a.nm[0])); m.position.copy(a.v); g.add(m); });
+    const matE = new THREE.MeshStandardMaterial({ color: o.colorEnlace || "#d8d4e6", roughness: .4, emissive: new THREE.Color(o.emisivo || "#000000"), emissiveIntensity: 0 }); mats._e = matE;
+    for (let i = 0; i < atomos.length; i++) for (let j = i + 1; j < atomos.length; j++) {
+      const d = atomos[i].v.distanceTo(atomos[j].v); if (d > 1.9) continue;
+      const c = new THREE.Mesh(new THREE.CylinderGeometry(rE, rE, d, 10), matE);
+      c.position.copy(atomos[i].v).lerp(atomos[j].v, .5);
+      c.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), atomos[j].v.clone().sub(atomos[i].v).normalize()); g.add(c);
+    }
+    g.userData.mats = Object.values(mats); return g;
+  }
+  let TEX_HALO = null;
+  function halo(color, tam) {
+    if (!TEX_HALO) { const c = document.createElement("canvas"); c.width = c.height = 128; const x = c.getContext("2d"); const gr = x.createRadialGradient(64, 64, 0, 64, 64, 64); gr.addColorStop(0, "rgba(255,255,255,1)"); gr.addColorStop(.25, "rgba(255,255,255,.55)"); gr.addColorStop(1, "rgba(255,255,255,0)"); x.fillStyle = gr; x.fillRect(0, 0, 128, 128); TEX_HALO = new THREE.CanvasTexture(c); }
+    const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: TEX_HALO, color, transparent: true, opacity: 0, blending: THREE.AdditiveBlending, depthWrite: false }));
+    sp.scale.set(tam, tam, 1); return sp;
   }
 
   // ===================== ESCENARIOS =====================
@@ -215,12 +238,15 @@
     let malla = new THREE.Mesh(tubo(P.ca, P.ss, 0.9), matTubo); grupo.add(malla);
     // Trp: anillo indol en bolas y palos
     const trp = P.lat.filter(a => a.res === trpRes), caTrp = P.ca[P.num.indexOf(trpRes)].clone();
-    const matTrp = new THREE.MeshStandardMaterial({ color: "#f2c230", emissive: new THREE.Color("#6a5cff"), emissiveIntensity: 0, roughness: .35 });
-    const bolasTrp = trp.map(a => { const m = new THREE.Mesh(new THREE.SphereGeometry(a.nm.startsWith("N") ? .62 : .55, 18, 12), matTrp); grupo.add(m); return { m, off: a.v.clone().sub(caTrp) }; });
+    const gTrp = palos([{ nm: "CA", v: caTrp.clone() }].concat(trp.map(a => ({ nm: a.nm, v: a.v.clone() }))), { rA: .72, rE: .34, emisivo: "#6a5cff" });
+    grupo.add(gTrp);
+    const centroTrp0 = trp.filter(a => /^C[DEHZ]|^NE1/.test(a.nm)).reduce((s, a) => s.add(a.v), new THREE.Vector3()).multiplyScalar(1 / Math.max(1, trp.filter(a => /^C[DEHZ]|^NE1/.test(a.nm)).length));
+    const haloTrp = halo(0x7a6cff, 9); grupo.add(haloTrp);
     const brillo = new THREE.PointLight(0x6a5cff, 0, 30); grupo.add(brillo);
     // núcleo hidrofóbico: otras cadenas laterales apolares en gris
     const apol = ["PHE", "TYR", "LEU", "VAL", "ALA"].map(x => x);
-    const nucleo = P.lat.filter(a => a.res !== trpRes && ["PHE", "TYR", "LEU"].includes(a.rn)).map(a => { const ia = P.num.indexOf(a.res); const m = new THREE.Mesh(new THREE.SphereGeometry(.45, 12, 8), new THREE.MeshStandardMaterial({ color: "#9a97a8", roughness: .6 })); grupo.add(m); return { m, ia, off: a.v.clone().sub(P.ca[ia]) }; });
+    const resNuc = [...new Set(P.lat.filter(a => a.res !== trpRes && ["PHE", "TYR", "LEU", "VAL"].includes(a.rn)).map(a => a.res))];
+    const nucleo = resNuc.map(r => { const ia = P.num.indexOf(r); const g = palos([{ nm: "CA", v: P.ca[ia].clone() }].concat(P.lat.filter(a => a.res === r).map(a => ({ nm: a.nm, v: a.v.clone() }))), { rA: .3, rE: .15, color: "#a9a6bb", colorEnlace: "#a9a6bb" }); grupo.add(g); return { m: g, ia, ca0: P.ca[ia].clone() }; });
     // agua
     const rnd = azar(5), aguas = [];
     for (let k = 0; k < 46; k++) {
@@ -262,13 +288,14 @@
       if (Math.abs(u - uAnt) > 1e-3 || true) { malla.geometry.dispose(); malla.geometry = tubo(pts3, P.ss, 0.9, u); uAnt = u; }
       const ia = P.num.indexOf(trpRes), dT = pts3[ia].clone().sub(caTrp);
       const trpCentro = new THREE.Vector3();
-      bolasTrp.forEach(b => { b.m.position.copy(caTrp).add(b.off).add(dT); trpCentro.add(b.m.position); }); trpCentro.multiplyScalar(1 / bolasTrp.length);
-      nucleo.forEach(n => n.m.position.copy(pts3[n.ia]).add(n.off));
+      gTrp.position.copy(dT); trpCentro.copy(centroTrp0).add(dT);
+      nucleo.forEach(n => n.m.position.copy(pts3[n.ia]).sub(n.ca0));
       // brillo del Trp: color según λ (330 violeta → 350 azul)
       const pExc = entre(lt, B(1), 1);
       const lam = 330 + 20 * u, I = 1 - 0.38 * u;
       const col = new THREE.Color("#6a4cff").lerp(new THREE.Color("#2f8cff"), u);
-      matTrp.emissive.copy(col); matTrp.emissiveIntensity = pExc * (0.55 + 0.35 * Math.sin(lt * 5)) * I;
+      gTrp.userData.mats.forEach(m => { m.emissive.copy(col); m.emissiveIntensity = pExc * (0.35 + 0.25 * Math.sin(lt * 5)) * I; });
+      haloTrp.position.copy(trpCentro); haloTrp.material.color.copy(col); haloTrp.material.opacity = pExc * (0.55 + 0.2 * Math.sin(lt * 5)) * I;
       brillo.color.copy(col); brillo.intensity = pExc * 60 * I; brillo.position.copy(trpCentro);
       // agua: lejos cuando está plegada; las más cercanas rodean al Trp al exponerse
       aguas.forEach((a, k) => {
@@ -277,7 +304,7 @@
         a.rotation.set(lt * .7 + d.f, lt * .5 + k, 0);
       });
       // cámara: la proteína a la izquierda, girando despacio
-      const zoom = mezcla(1, 1.35, entre(lt, B(1), 2) * (1 - entre(lt, B(bD), 2)));
+      const zoom = mezcla(1, 1.7, entre(lt, B(1), 2) * (1 - entre(lt, B(bD), 2)));
       const R0 = mezcla(58, 78, u) / zoom;
       cam.position.set(R0 * Math.sin(lt * 0.18), 10 + 6 * Math.sin(lt * .1), R0 * Math.cos(lt * 0.18));
       cam.lookAt(0, 0, 0); cam.setViewOffset(W, H, 250, 0, W, H); // desplaza la proteína hacia la izquierda
@@ -310,7 +337,160 @@
       { const px = a => proyecta(a.position, cam)[0]; const okA = a => { const [x, y] = proyecta(a.position, cam); return x > 90 && x < 640 && y > 80 && y < H - 60; };
         if (!okA(aguas[this_agua.k])) { let best = 0, bd = 1e9; aguas.forEach((a, k) => { const [x, y] = proyecta(a.position, cam); const d = Math.hypot(x - 520, y - 150); if (okA(a) && d < bd) { bd = d; best = k; } }); this_agua.k = best; } }
       L("agu", aguas[this_agua.k].position, "agua", entre(lt, B(0) + 2, .8), C.rojo, 40, -30);
-      if (nucleo.length) L("nuc", nucleo[0].m.position, "núcleo hidrofóbico", entre(lt, B(1) + 2, .8) * (1 - u), C.gris, -100, 60);
+      if (nucleo.length) L("nuc", nucleo[0].m.position.clone().add(nucleo[0].ca0), "núcleo hidrofóbico", entre(lt, B(1) + 2, .8) * (1 - u), C.gris, -100, 60);
+    };
+  };
+
+
+  // ---------- SAXS: curva de Debye a partir de los Cα (cada Cα = un «residuo» que dispersa) ----------
+  function debye(pts, qs) {
+    const n = pts.length, d = [];
+    for (let i = 0; i < n; i++) for (let j = i + 1; j < n; j++) d.push(pts[i].distanceTo(pts[j]));
+    return qs.map(q => { let s = n; for (const r of d) { const x = q * r; s += 2 * (x < 1e-6 ? 1 : Math.sin(x) / x); } return s / (n * n) * Math.exp(-q * q * 7); }); // factor de forma de cada residuo (suaviza q alto)
+  }
+  function radioGiro(pts) { const c = pts.reduce((s, v) => s.add(v), new THREE.Vector3()).multiplyScalar(1 / pts.length); return { c, rg: Math.sqrt(pts.reduce((s, v) => s + v.distanceToSquared(c), 0) / pts.length) }; }
+  function dmax(pts) { let m = 0, a = 0, b = 0; for (let i = 0; i < pts.length; i++) for (let j = i + 1; j < pts.length; j++) { const d = pts[i].distanceToSquared(pts[j]); if (d > m) { m = d; a = i; b = j; } } return { d: Math.sqrt(m), a, b }; }
+  const luces = esc => { esc.add(new THREE.HemisphereLight(0xffffff, 0x445066, 1.4)); const dl = new THREE.DirectionalLight(0xffffff, 1.7); dl.position.set(20, 30, 40); esc.add(dl); };
+
+  // --- Montaje de SAXS: haz → capilar → beam stop + anillos en el detector 2D → perfil I(q) ---
+  ESC.saxs_montaje = function (e, caja, T) {
+    const esc = new THREE.Scene(), cam = new THREE.PerspectiveCamera(38, W / H, 0.1, 500); luces(esc);
+    const B = j => T[Math.min(j, T.length - 1)];
+    const mat = (c, o) => new THREE.MeshStandardMaterial(Object.assign({ color: c, roughness: .5, metalness: .15 }, o || {}));
+    // fuente (sincrotrón)
+    const fuente = new THREE.Mesh(new THREE.BoxGeometry(5, 3.4, 3.4), mat("#4a5470")); fuente.position.set(-24, 0, 0); esc.add(fuente);
+    const boca = new THREE.Mesh(new THREE.CylinderGeometry(.6, .6, .4, 20), mat("#ffd36b", { emissive: new THREE.Color("#ffb347"), emissiveIntensity: .8 })); boca.rotation.z = Math.PI / 2; boca.position.set(-21.4, 0, 0); esc.add(boca);
+    // capilar
+    const capilar = new THREE.Mesh(new THREE.CylinderGeometry(.9, .9, 9, 28, 1, true), mat("#cfe6ff", { transparent: true, opacity: .28, side: THREE.DoubleSide })); esc.add(capilar);
+    const liquido = new THREE.Mesh(new THREE.CylinderGeometry(.8, .8, 6, 24), mat("#8fc1ff", { transparent: true, opacity: .25 })); liquido.position.y = -1.2; esc.add(liquido);
+    // proteínas girando al azar dentro (mini lisozimas)
+    const P = proteina("1LYZ", 3), rnd = azar(9), minis = [];
+    const geoMini = tubo(P.ca, P.ss, 1.1);
+    for (let k = 0; k < 7; k++) { const m = new THREE.Mesh(geoMini, new THREE.MeshStandardMaterial({ vertexColors: true, roughness: .45 })); m.scale.setScalar(0.022); m.position.set((rnd() - .5) * .9, -3.6 + k * .75, (rnd() - .5) * .9); m.userData = { a: rnd() * 6, b: rnd() * 6, v: .6 + rnd() }; esc.add(m); minis.push(m); }
+    // beam stop y detector
+    const stop = new THREE.Mesh(new THREE.CylinderGeometry(.9, .9, .5, 24), mat("#20242e")); stop.rotation.z = Math.PI / 2; stop.position.set(17, 0, 0); esc.add(stop);
+    const poste = new THREE.Mesh(new THREE.CylinderGeometry(.12, .12, 5, 8), mat("#20242e")); poste.position.set(17, -2.6, 0); esc.add(poste);
+    const lienzo = document.createElement("canvas"); lienzo.width = lienzo.height = 512; const tex = new THREE.CanvasTexture(lienzo);
+    const det = new THREE.Mesh(new THREE.BoxGeometry(.6, 13, 13), [mat("#2a2f3c"), mat("#2a2f3c"), mat("#2a2f3c"), mat("#2a2f3c"), mat("#2a2f3c"), mat("#2a2f3c")]); det.position.set(20, 0, 0); esc.add(det);
+    const pantalla = new THREE.Mesh(new THREE.PlaneGeometry(12, 12), new THREE.MeshBasicMaterial({ map: tex })); pantalla.rotation.y = -Math.PI / 2; pantalla.position.set(19.68, 0, 0); esc.add(pantalla);
+    // haces
+    const haz = (c, r, op) => new THREE.Mesh(new THREE.CylinderGeometry(r, r, 1, 14), new THREE.MeshBasicMaterial({ color: c, transparent: true, opacity: 0, blending: THREE.AdditiveBlending, depthWrite: false }));
+    const hIn = haz("#ffe08a", .32); hIn.rotation.z = Math.PI / 2; esc.add(hIn);
+    const hRecto = haz("#ffe08a", .3); hRecto.rotation.z = Math.PI / 2; esc.add(hRecto);
+    const disp = []; // rayos dispersados: conos a varios ángulos
+    for (let k = 0; k < 36; k++) { const ang = (k % 12) / 12 * Math.PI * 2, th = [0.1, 0.17, 0.26][Math.floor(k / 12)]; const r = haz("#ffcf5a", .06); r.userData = { ang, th }; esc.add(r); disp.push(r); }
+    const L = 19.6; // distancia capilar → detector
+    const qs = []; for (let q = 0.005; q <= 0.5; q += 0.005) qs.push(q);
+    const Iq = debye(P.ca, qs);
+    const et = capaEtiquetas(caja);
+    const G = grafica(et.svg, 820, 110, 340, 220, { x: "q (Å⁻¹)", y: "I(q)", x0: 0, x1: 0.5, y0: -3.2, y1: 0.1, marcasX: [0, 0.1, 0.2, 0.3, 0.4, 0.5], marcasY: [0, -1, -2, -3], fmtY: v => "10" + (v ? "⁻" + "⁰¹²³"[-v] : "⁰"), titulo: "Perfil de SAXS: I(q)" });
+    G.g.setAttribute("opacity", 0);
+    const curva = G.mk("path", { fill: "none", stroke: "#e0761a", "stroke-width": 4 });
+    const zonas = [["q bajo → tamaño", 0.0, 0.06, "#2f6fb8"], ["q medio → forma", 0.06, 0.25, "#2f8f5b"], ["q alto → detalles", 0.25, 0.5, "#8a8a99"]].map(([t, a, b, c]) => {
+      const r = G.mk("rect", { x: G.sx(a), y: 0, width: G.sx(b) - G.sx(a), height: G.h, fill: c, opacity: 0 }); const tt = G.tx(t, { x: (G.sx(a) + G.sx(b)) / 2, y: G.h - 8, "text-anchor": "middle", fill: c, "font-size": 14, opacity: 0 }); if (a === 0) tt.setAttribute("transform", `rotate(-90 ${(G.sx(a) + G.sx(b)) / 2} ${G.h - 8})`), tt.setAttribute("text-anchor", "start"), tt.setAttribute("x", (G.sx(a) + G.sx(b)) / 2 + 5); return { r, tt }; });
+    const pinta = (barrido) => { // anillos en el detector: intensidad según I(q) a cada radio
+      const g = lienzo.getContext("2d"), img = g.createImageData(512, 512), D = img.data;
+      for (let y = 0; y < 512; y++) for (let x = 0; x < 512; x++) {
+        const rpx = Math.hypot(x - 256, y - 256), rr = rpx / 256 * 6; // en unidades de escena
+        const q = 0.45 * rpx / 256; // escala: el borde del detector ≈ 0,45 Å⁻¹
+        const k = Math.min(qs.length - 1, Math.max(0, Math.round(q / 0.005) - 1));
+        let v = (Math.log10(Iq[k]) + 3.4) / 3.4; v = Math.pow(Math.max(0, Math.min(1, v)), 1.6) * (rpx < 22 ? 0 : 1) * barrido;
+        const o = (y * 512 + x) * 4; D[o] = 14 + 241 * Math.min(1, v * 1.6); D[o + 1] = 10 + 245 * Math.max(0, v * 1.5 - .35); D[o + 2] = 30 + 225 * Math.max(0, v * 2 - 1); D[o + 3] = 255;
+      }
+      g.putImageData(img, 0, 0); tex.needsUpdate = true;
+    };
+    let ultimo = -1;
+    return function (lt) {
+      // cámara
+      const pF = entre(lt, B(4), 2.5); // mira el detector de frente
+      const ang = mezcla(0.5 + 0.1 * Math.sin(lt * .12), -1.15, pF), dist = mezcla(36, 30, pF), alt = mezcla(12, 3, pF);
+      const obj = new THREE.Vector3(mezcla(-2, 16, pF), 0, 0);
+      cam.position.set(obj.x + dist * Math.sin(ang), alt, dist * Math.cos(ang)); cam.lookAt(obj);
+      const pG = entre(lt, B(5), .8); cam.setViewOffset(W, H, 250 * pG, 0, W, H);
+      // haz
+      const pIn = entre(lt, B(1) + .3, 1.2); hIn.scale.y = Math.max(.001, 21 * pIn); hIn.position.x = -21.2 + 10.5 * pIn; hIn.material.opacity = .9 * pIn;
+      const pR = entre(lt, B(2), 1.2); hRecto.scale.y = Math.max(.001, 16.6 * pR); hRecto.position.x = 0.3 + 8.3 * pR; hRecto.material.opacity = .85 * pR * (1 - .7 * pF);
+      const pD = entre(lt, B(2) + 1.5, 1.5);
+      disp.forEach((r, k) => { const { ang, th } = r.userData; const dir = new THREE.Vector3(Math.cos(th), Math.sin(th) * Math.cos(ang), Math.sin(th) * Math.sin(ang)); const len = L / Math.cos(th) * pD; r.scale.y = Math.max(.001, len); r.position.copy(dir.clone().multiplyScalar(len / 2)); r.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), dir); r.material.opacity = .5 * pD * (0.7 + 0.3 * Math.sin(lt * 6 + k)) * (1 - .85 * pF); });
+      minis.forEach((m, k) => { const u = m.userData; m.rotation.set(u.a + lt * u.v, u.b + lt * u.v * .7, lt * .3); });
+      const pA = entre(lt, B(3), 2.5); const key = Math.round(pA * 40); if (key !== ultimo) { pinta(pA); ultimo = key; }
+      renderer().render(esc, cam);
+      // gráfica: se construye de q bajo a q alto
+      G.g.setAttribute("opacity", pG);
+      const qa = 0.5 * Math.max(0, Math.min(1, (lt - B(5) - .5) / 3.5)), pts = [];
+      qs.forEach((q, k) => { if (q <= qa) pts.push([G.sx(q), G.sy(Math.max(-3.2, Math.log10(Iq[k])))]); });
+      curva.setAttribute("d", pts.length > 1 ? camino(pts) : "");
+      const pZ = entre(lt, B(6), 1); zonas.forEach((z, k) => { const o = entre(lt, B(6) + k * 1.6, .8); z.r.setAttribute("opacity", .13 * o); z.tt.setAttribute("opacity", o); });
+      const E = (id, v, txt, d, col, dx, dy) => { const [x, y] = proyecta(v, cam); const op = Array.isArray(d) ? entre(lt, d[0], .6) * (1 - entre(lt, d[1], .6)) : entre(lt, d, .6); et.pon(id, x, y, txt, op, col, dx, dy); };
+      E("fu", new THREE.Vector3(-24, 1.8, 0), "Rayos X (sincrotrón, λ ≈ 1 Å)", [B(1), B(4)], "#c98a00", -40, -60);
+      E("ca", new THREE.Vector3(0, 4.5, 0), "Capilar: proteína en disolución", [B(1) + 1.5, B(4)], "#2f6fb8", 30, -50);
+      E("mo", new THREE.Vector3(0, -2.5, 0), "moléculas girando al azar", [B(2) - .5, B(4)], "#6b4fbb", -60, 60);
+      E("st", new THREE.Vector3(17, .9, 0), "Beam stop (para el haz directo)", [B(2) + .6, B(5)], "#2b2b3a", -20, -70);
+      E("di", new THREE.Vector3(10, 1.4, 0), "dispersados a ángulos pequeños (2θ)", [B(2) + 1.6, B(4)], "#c98a00", -30, -90);
+      E("de", new THREE.Vector3(20, 6.5, 0), "Detector 2D: anillos", [B(3), B(5)], "#2f8f5b", 20, -40);
+    };
+  };
+
+  // --- Radio de giro: lisozima real, distancias al centro, esfera RG; se despliega y cambian RG, I(q) y Kratky ---
+  ESC.radio_giro = function (e, caja, T) {
+    const B = j => T[Math.min(j, T.length - 1)];
+    const P = proteina(e.pdb || "1LYZ", 5, 80, 1.4);
+    const esc = new THREE.Scene(), cam = new THREE.PerspectiveCamera(36, W / H, 0.1, 900); luces(esc);
+    const grupo = new THREE.Group(); esc.add(grupo);
+    const matT = new THREE.MeshStandardMaterial({ vertexColors: true, roughness: .45, transparent: true, opacity: 1 });
+    const malla = new THREE.Mesh(tubo(P.ca, P.ss, .7), matT); grupo.add(malla);
+    const bolas = P.ca.map(() => { const m = new THREE.Mesh(new THREE.SphereGeometry(.85, 14, 10), new THREE.MeshStandardMaterial({ roughness: .35 })); grupo.add(m); return m; });
+    const radios = []; for (let i = 0; i < P.ca.length; i += 6) { const l = new THREE.Mesh(new THREE.CylinderGeometry(.12, .12, 1, 6), new THREE.MeshBasicMaterial({ color: "#ffffff", transparent: true, opacity: 0 })); l.userData.i = i; grupo.add(l); radios.push(l); }
+    const centro = new THREE.Mesh(new THREE.SphereGeometry(1.1, 18, 12), new THREE.MeshBasicMaterial({ color: "#ffffff" })); grupo.add(centro);
+    const esfera = new THREE.Mesh(new THREE.SphereGeometry(1, 48, 32), new THREE.MeshStandardMaterial({ color: "#ffd23f", transparent: true, opacity: 0, roughness: .2, depthWrite: false, side: THREE.DoubleSide })); grupo.add(esfera);
+    const dLinea = new THREE.Mesh(new THREE.CylinderGeometry(.35, .35, 1, 10), new THREE.MeshBasicMaterial({ color: "#4fb0ff", transparent: true, opacity: 0 })); grupo.add(dLinea);
+    const et = capaEtiquetas(caja);
+    const qs = []; for (let q = 0.01; q <= 0.4; q += 0.01) qs.push(q);
+    const I0 = debye(P.ca, qs), rg0 = radioGiro(P.ca).rg;
+    const G1 = grafica(et.svg, 830, 92, 320, 150, { x: "q (Å⁻¹)", y: "I(q) log", x0: 0, x1: 0.4, y0: -3, y1: 0.1, marcasX: [0, 0.2, 0.4], marcasY: [0, -1, -2, -3], fmtY: v => "10" + (v ? "⁻" + "⁰¹²³"[-v] : "⁰"), titulo: "Perfil I(q)" });
+    const G2 = grafica(et.svg, 830, 380, 320, 140, { x: "q (Å⁻¹)", y: "q²·I(q)", x0: 0, x1: 0.4, y0: 0, y1: 0.0068, marcasX: [0, 0.2, 0.4], titulo: "Kratky: ¿plegada?" });
+    [G1, G2].forEach(G => G.g.setAttribute("opacity", 0));
+    const ref1 = G1.mk("path", { fill: "none", stroke: "#8a8a99", "stroke-width": 2.5, "stroke-dasharray": "6 5", opacity: 0 }), c1 = G1.mk("path", { fill: "none", stroke: "#e0761a", "stroke-width": 4 });
+    const ref2 = G2.mk("path", { fill: "none", stroke: "#8a8a99", "stroke-width": 2.5, "stroke-dasharray": "6 5", opacity: 0 }), c2 = G2.mk("path", { fill: "none", stroke: "#6b4fbb", "stroke-width": 4 });
+    const tK = G2.tx("", { x: G2.w - 6, y: 18, "text-anchor": "end", fill: "#6b4fbb", "font-size": 18, "font-weight": 800 });
+    const p1 = I => camino(qs.map((q, k) => [G1.sx(q), G1.sy(Math.max(-3, Math.log10(I[k])))]));
+    const p2 = I => camino(qs.map((q, k) => [G2.sx(q), G2.sy(Math.min(0.0068, q * q * I[k]))]));
+    ref1.setAttribute("d", p1(I0)); ref2.setAttribute("d", p2(I0));
+    // caja de datos
+    const info = document.createElement("div"); info.style.cssText = "position:absolute;left:24px;bottom:18px;font:800 26px Nunito;color:#fff;background:rgba(20,24,60,.8);border:2px solid #ffd23f;border-radius:14px;padding:8px 18px;opacity:0"; caja.appendChild(info);
+    let uPrev = -1, Ic = I0;
+    const bD = (e.pasos || {}).despliega ?? 4;
+    return function (lt) {
+      const u = entre(lt, B(bD) + .5, 6);
+      const pts = P.ca.map((v, i) => v.clone().lerp(P.des[i], suave(Math.min(1, Math.max(0, u * 1.2 - (i % 9) * .02)))));
+      const { c, rg } = radioGiro(pts); pts.forEach(v => v.sub(c));
+      if (Math.abs(u - uPrev) > 0.004) { malla.geometry.dispose(); malla.geometry = tubo(pts, P.ss, .7, u); Ic = debye(pts, qs); uPrev = u; }
+      // bolas coloreadas por distancia al centro (azul cerca → rojo lejos)
+      const pB = entre(lt, B(1), 1.2);
+      const rmax = Math.max(...pts.map(v => v.length()));
+      bolas.forEach((m, i) => { m.position.copy(pts[i]); m.scale.setScalar(Math.max(.001, pB)); m.material.color.set("#3f7bff").lerp(new THREE.Color("#ff3b3b"), Math.min(1, pts[i].length() / rmax)); });
+      matT.opacity = 1 - .65 * pB;
+      const pRa = entre(lt, B(1) + 1.5, 1) * (1 - entre(lt, B(3), 1));
+      radios.forEach(l => { const v = pts[l.userData.i], d = v.length(); l.scale.y = Math.max(.001, d); l.position.copy(v).multiplyScalar(.5); l.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), v.clone().normalize()); l.material.opacity = .85 * pRa; });
+      const pE = entre(lt, B(2), 1.2); esfera.scale.setScalar(rg); esfera.material.opacity = .32 * pE;
+      const dm = dmax(pts), pDm = entre(lt, B(3), 1);
+      dLinea.scale.y = dm.d; dLinea.position.copy(pts[dm.a]).lerp(pts[dm.b], .5); dLinea.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), pts[dm.b].clone().sub(pts[dm.a]).normalize()); dLinea.material.opacity = .9 * pDm;
+      // cámara
+      const R0 = mezcla(62, 170, u);
+      cam.position.set(R0 * Math.sin(lt * .16), 20, R0 * Math.cos(lt * .16)); cam.lookAt(0, 0, 0);
+      const pG = entre(lt, B(bD) - .2, .8); cam.setViewOffset(W, H, 230 * pG, 0, W, H);
+      renderer().render(esc, cam);
+      [G1, G2].forEach(G => G.g.setAttribute("opacity", pG));
+      [ref1, ref2].forEach(r => r.setAttribute("opacity", u > .03 ? .9 : 0));
+      c1.setAttribute("d", p1(Ic)); c2.setAttribute("d", p2(Ic));
+      tK.textContent = u < .3 ? "campana que baja" : u > .75 ? "meseta: desplegada" : "";
+      info.style.opacity = entre(lt, B(2), .8);
+      info.innerHTML = `R<sub>G</sub> = ${rg.toFixed(0)} Å` + (pDm > .5 ? ` &nbsp;·&nbsp; <span style="color:#4fb0ff">D<sub>max</sub> = ${dm.d.toFixed(0)} Å</span>` : "");
+      const E = (id, v, txt, op, col, dx, dy) => { const [x, y] = proyecta(v, cam); et.pon(id, x, y, txt, op, col, dx, dy); };
+      E("ce", new THREE.Vector3(), "centro", entre(lt, B(1) + 1.5, .6) * (1 - entre(lt, B(2), .6)), "#2b2b3a", -70, -60);
+      E("rr", pts[radios[3].userData.i].clone().multiplyScalar(.5), "rᵢ (distancia al centro)", entre(lt, B(1) + 2, .6) * (1 - entre(lt, B(2), .6)), "#2b2b3a", 60, 50);
+      E("es", new THREE.Vector3(0, rg, 0), "esfera de radio R_G".replace("R_G", "RG"), pE * (1 - entre(lt, B(bD), .6)), "#c98a00", 40, -40);
+      E("dm", pts[dm.a].clone().lerp(pts[dm.b], .5), "Dmax", pDm * (1 - entre(lt, B(bD), .6)), "#2f6fb8", 50, 50);
     };
   };
 

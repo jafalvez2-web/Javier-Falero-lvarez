@@ -1,0 +1,29 @@
+{
+ "nombre": "prueba3d_saxs",
+ "tema": "Tema 4 · SAXS",
+ "marca": "Estructura de Macromoléculas · T4",
+ "estilo": "animado",
+ "voz": {"motor": "edge", "voz": "es-ES-AlvaroNeural", "velocidad": "+5%"},
+ "escenas": [
+  { "tipo": "tres", "escenario": "saxs_montaje", "titulo": "Cómo se mide un SAXS", "apartado": "4.1 Cómo se mide",
+    "beats": [
+     { "texto": "Vamos a ver cómo es un experimento de SAXS, la dispersión de rayos X a bajo ángulo." },
+     { "texto": "Un haz de rayos X monocromático, de longitud de onda de un ångström, que normalmente viene de un sincrotrón, atraviesa un capilar con la proteína en disolución. Sin cristalizarla." },
+     { "texto": "Casi todo el haz pasa recto y se para en el beam stop. Pero una pequeña parte choca con los electrones de la proteína y sale desviada un ángulo muy pequeño, dos theta, sin perder energía: es dispersión elástica." },
+     { "texto": "Esos rayos dispersados llegan a un detector en dos dimensiones, y ahí van apareciendo anillos." },
+     { "texto": "¿Por qué anillos y no puntos, como en un cristal? Porque en disolución las moléculas giran al azar, en todas las orientaciones, así que la dispersión es igual en todas las direcciones alrededor del haz. Cada anillo corresponde a un ángulo, es decir, a un valor de q." },
+     { "texto": "Se promedia cada anillo, y queda una curva: la intensidad frente a q, el perfil de SAXS. Como la intensidad cae miles de veces, el eje y va en escala logarítmica." },
+     { "texto": "Y esta es la clave para leerla: q funciona al revés que las distancias. A q bajo vemos el tamaño global de la molécula; en la zona media, su forma; y a q alto, los detalles internos, que casi no se ven porque hay muy poca señal." }
+    ] },
+  { "tipo": "tres", "escenario": "radio_giro", "pdb": "1LYZ", "titulo": "El radio de giro, sobre la lisozima real", "apartado": "2.1 El radio de giro",
+    "beats": [
+     { "texto": "Ahora, el número más importante del SAXS: el radio de giro. Lo vemos sobre la lisozima real, la del PDB, 129 residuos." },
+     { "texto": "Cada bolita es un carbono alfa, coloreado de azul si está cerca del centro y de rojo si está lejos. Las líneas blancas son algunas de las distancias al centro, las r sub i." },
+     { "texto": "El radio de giro es la raíz de la media de todas esas distancias al cuadrado. Se usan los cuadrados para que pesen más los átomos lejanos. La esfera amarilla tiene ese radio: unos 14 ångströms para la lisozima plegada." },
+     { "texto": "Y en azul, la Dmax: la mayor distancia entre dos átomos, la molécula de punta a punta. En una proteína globular, la Dmax es unas 2,6 a 3 veces el radio de giro." },
+     { "texto": "Fíjate ahora qué pasa cuando la lisozima se despliega. La cadena se abre, la masa se aleja del centro, y el radio de giro se dispara: pasa de 14 a más de 30 ångströms, más del doble." },
+     { "texto": "Mira el perfil de arriba: la curva cae antes, porque la molécula es más grande, y pierde la pequeña oscilación que tenía la proteína compacta. La gris a trazos es la lisozima plegada, de referencia." },
+     { "texto": "Y abajo, la gráfica de Kratky, q cuadrado por I frente a q. La plegada hace una campana que sube y vuelve a bajar. La desplegada ya no baja: se queda en una meseta. Así se ve por SAXS que una proteína está desordenada." }
+    ] }
+ ]
+}
