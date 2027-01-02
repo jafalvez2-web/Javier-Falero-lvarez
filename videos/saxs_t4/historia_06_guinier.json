@@ -1,0 +1,248 @@
+{
+ "nombre": "saxs_historia_06",
+ "marca": "SAXS · Tema 4 · 6",
+ "voz": {
+  "motor": "clon",
+  "muestra": "audio/voz_muestra.wav",
+  "velocidad_clon": 1.0
+ },
+ "escena": "vacia",
+ "titulo": {
+  "g": "GUINIER",
+  "s": "Radio de giro, I(0) y el primer control de calidad",
+  "tam": 150
+ },
+ "frases": [
+  {
+   "t": "A q muy pequeño, cualquier partícula cumple una ley: la intensidad cae como una *exponencial*.",
+   "pizarra": {
+    "titulo": "LA APROXIMACIÓN DE GUINIER",
+    "lineas": [
+     {
+      "t": "q pequeño:   I(q) = I(0) · e^(−q²·RG²/3)",
+      "en": 0,
+      "c": ""
+     },
+     {
+      "t": "ln I(q) = ln I(0) − (RG²/3) · q²",
+      "en": 1,
+      "c": ""
+     },
+     {
+      "t": "y = b + m·x     (y = ln I,  x = q²)",
+      "en": 2,
+      "c": ""
+     },
+     {
+      "t": "pendiente = −RG²/3   →   RG = √(−3 · pendiente)",
+      "en": 3,
+      "c": "res"
+     },
+     {
+      "t": "corte (q = 0) = ln I(0)   →   la masa",
+      "en": 4,
+      "c": "res"
+     },
+     {
+      "t": "Solo vale si  q · RG < 1,3",
+      "en": 5,
+      "c": "peq"
+     }
+    ]
+   }
+  },
+  {
+   "t": "Tomas logaritmos a los dos lados."
+  },
+  {
+   "t": "Y mira: es una *recta*. Logaritmo de I frente a q al cuadrado."
+  },
+  {
+   "t": "De la *pendiente* sale el radio de giro."
+  },
+  {
+   "t": "Y del corte con el eje, *I de cero*. La masa."
+  },
+  {
+   "t": "Pero solo vale a q pequeño. q por radio de giro, menor que *uno coma tres*."
+  },
+  {
+   "t": "Vamos con la lisozima *real*.",
+   "tres": {
+    "escenario": "galeria",
+    "mols": [
+     {
+      "mol": "1LYZ",
+      "nombre": "Lisozima",
+      "curva": 0
+     }
+    ],
+    "grafica": {
+     "modo": "guinier",
+     "titulo": "Guinier: ln I frente a q²",
+     "aparece": 0,
+     "qmax": 0.095,
+     "marcas": [
+      {
+       "beat": 2,
+       "punto": [
+        0.0004,
+        -0.028
+       ],
+       "texto": "(0,0004; −0,03)",
+       "color": "#c8453a"
+      },
+      {
+       "beat": 2,
+       "punto": [
+        0.0064,
+        -0.449
+       ],
+       "texto": "(0,0064; −0,45)",
+       "color": "#c8453a",
+       "ancla": "end",
+       "tx": 0.0062,
+       "ty": -0.42
+      },
+      {
+       "beat": 3,
+       "x": 0.009,
+       "texto": "q·RG = 1,3",
+       "color": "#2f8f5b",
+       "ty": 0.15,
+       "ancla": "end",
+       "tx": 0.0088
+      }
+     ]
+    }
+   }
+  },
+  {
+   "t": "Una recta casi *perfecta*. Así es una buena muestra."
+  },
+  {
+   "t": "Dos puntos. Cero coma cero cero cero cuatro, menos cero coma cero tres. Y cero coma cero cero seis cuatro, menos cero coma cuarenta y cinco."
+  },
+  {
+   "t": "La línea verde es el límite. Estamos *dentro*."
+  },
+  {
+   "t": "La pendiente: lo que baja el logaritmo, entre lo que avanza q al cuadrado.",
+   "pizarra": {
+    "titulo": "EL RG, PASO A PASO",
+    "lineas": [
+     {
+      "t": "pendiente = (−0,449 − (−0,028)) / (0,0064 − 0,0004)",
+      "en": 0,
+      "c": ""
+     },
+     {
+      "t": "pendiente = −0,421 / 0,0060 = −70 Å²",
+      "en": 1,
+      "c": ""
+     },
+     {
+      "t": "RG = √(−3 · (−70)) = √210",
+      "en": 2,
+      "c": ""
+     },
+     {
+      "t": "RG ≈ 14,5 Å",
+      "en": 3,
+      "c": "res"
+     },
+     {
+      "t": "Comprobación:  0,08 · 14,5 = 1,16 < 1,3  ✓",
+      "en": 4,
+      "c": ""
+     }
+    ]
+   }
+  },
+  {
+   "t": "Sale menos *setenta* ångströms al cuadrado."
+  },
+  {
+   "t": "Radio de giro: raíz de menos tres por menos setenta. Raíz de *doscientos diez*."
+  },
+  {
+   "t": "*Catorce coma cinco* ångströms. La lisozima."
+  },
+  {
+   "t": "Y siempre la comprobación. Uno coma dieciséis. Menor que uno coma tres. *Bien*."
+  },
+  {
+   "t": "Pero fíjate en una cosa. La forma de esta gráfica es tu primer *control de calidad*.",
+   "clima": true,
+   "pausa": 0.7,
+   "tres": {
+    "escenario": "galeria",
+    "mols": [
+     {
+      "mol": "1LYZ",
+      "nombre": "Sueltas",
+      "curva": 1,
+      "etqCurva": "recta: bien",
+      "colorCurva": "#2b2b3a"
+     },
+     {
+      "mol": "1LYZ",
+      "tipo": "agregado",
+      "n": 40,
+      "nombre": "Agregados",
+      "aparece": 2,
+      "color": "#ff7a6b",
+      "curva": 2,
+      "etqCurva": "agregados ↑",
+      "colorCurva": "#c8453a",
+      "mezcla_de": true
+     },
+     {
+      "mol": "1LYZ",
+      "nombre": "Repulsión",
+      "tipo": "repulsion",
+      "aparece": 3,
+      "color": "#4fb0ff",
+      "curva": 3,
+      "etqCurva": "repulsión ↓",
+      "colorCurva": "#2f6fb8"
+     }
+    ],
+    "grafica": {
+     "modo": "guinier",
+     "titulo": "Guinier: tres muestras de lisozima",
+     "aparece": 0,
+     "qmax": 0.095
+    }
+   }
+  },
+  {
+   "t": "Recta: muestra *monodispersa*. Te puedes fiar."
+  },
+  {
+   "t": "Se curva hacia arriba a q bajo: *agregados*. El radio de giro sale demasiado grande."
+  },
+  {
+   "t": "Se curva hacia abajo: *repulsión*. Demasiado concentrada. Hay que diluir o añadir sal."
+  },
+  {
+   "t": "Recta, bien. Arriba, agregados. Abajo, *repulsión*."
+  },
+  {
+   "t": "Eso es la gráfica de *Guinier*.",
+   "plano": "final"
+  }
+ ],
+ "musica": {
+  "archivo": "audio/musica_referencia.wav",
+  "corte": [
+   80.6,
+   82.2
+  ],
+  "fin": 104.6,
+  "bucle": 40,
+  "pulso": 0.4185,
+  "silencio": 1.8,
+  "volumen": 1.7
+ }
+}

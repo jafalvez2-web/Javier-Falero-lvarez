@@ -1,0 +1,154 @@
+{
+ "nombre": "saxs_historia_07",
+ "marca": "SAXS · Tema 4 · 7",
+ "voz": {
+  "motor": "clon",
+  "muestra": "audio/voz_muestra.wav",
+  "velocidad_clon": 1.0
+ },
+ "escena": "vacia",
+ "titulo": {
+  "g": "KRATKY",
+  "s": "¿Plegada o desordenada?",
+  "tam": 150
+ },
+ "frases": [
+  {
+   "t": "¿Está tu proteína *plegada*? La gráfica de Kratky te lo dice. q al cuadrado por I, frente a q.",
+   "tres": {
+    "escenario": "galeria",
+    "mols": [
+     {
+      "mol": "1LYZ",
+      "nombre": "Lisozima",
+      "curva": 1,
+      "etqCurva": "campana"
+     },
+     {
+      "mol": "1CLL",
+      "nombre": "Calmodulina",
+      "curva": 2,
+      "aparece": 2,
+      "etqCurva": "dos jorobas",
+      "posEt": 0.5
+     },
+     {
+      "mol": "1LYZ",
+      "tipo": "desplegada",
+      "nombre": "Desplegada",
+      "curva": 3,
+      "aparece": 3,
+      "etqCurva": "meseta",
+      "color": "#b9b6c8",
+      "colorCurva": "#6b4fbb",
+      "posEt": 0.8
+     }
+    ],
+    "grafica": {
+     "modo": "kratky",
+     "titulo": "Kratky: q²·I(q)",
+     "aparece": 0,
+     "qmax": 0.4,
+     "ymax": 0.0068
+    }
+   }
+  },
+  {
+   "t": "La lisozima, plegada: sube, hace una *campana*, y vuelve a bajar."
+  },
+  {
+   "t": "La calmodulina, con dos dominios: *dos jorobas*."
+  },
+  {
+   "t": "La cadena desplegada sube… y se queda en una *meseta*."
+  },
+  {
+   "t": "Campana que baja: plegada. Meseta: *desordenada*."
+  },
+  {
+   "t": "Pero fíjate en una cosa. Si lo normalizas, tienes el Kratky *adimensional*.",
+   "clima": true,
+   "pausa": 0.7,
+   "tres": {
+    "escenario": "galeria",
+    "mols": [
+     {
+      "mol": "1LYZ",
+      "nombre": "Lisozima",
+      "curva": 0,
+      "etqCurva": "globular"
+     },
+     {
+      "mol": "1CLL",
+      "nombre": "Calmodulina",
+      "curva": 2,
+      "aparece": 2,
+      "etqCurva": "alargada",
+      "posEt": 0.45
+     },
+     {
+      "mol": "1LYZ",
+      "tipo": "desplegada",
+      "nombre": "Desplegada",
+      "curva": 3,
+      "aparece": 3,
+      "etqCurva": "desordenada",
+      "color": "#b9b6c8",
+      "colorCurva": "#6b4fbb",
+      "posEt": 0.85
+     }
+    ],
+    "grafica": {
+     "modo": "kadim",
+     "titulo": "Kratky adimensional",
+     "aparece": 0,
+     "xmax": 8,
+     "marcas": [
+      {
+       "beat": 1,
+       "punto": [
+        1.732,
+        1.104
+       ],
+       "texto": "(√3 ; 1,1) globular",
+       "color": "#c8453a"
+      },
+      {
+       "beat": 1,
+       "x": 1.732,
+       "color": "#c8453a"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "t": "Y una referencia fija: una globular tiene el máximo en *raíz de tres*, con altura *uno coma uno*."
+  },
+  {
+   "t": "Máximo a la derecha y más alto: *alargada*, o con varios dominios."
+  },
+  {
+   "t": "Sin máximo: *desordenada*."
+  },
+  {
+   "t": "Sale en los ejercicios uno, dos, tres y siete. Raíz de tres, *uno coma uno*."
+  },
+  {
+   "t": "Eso es la gráfica de *Kratky*.",
+   "plano": "final"
+  }
+ ],
+ "musica": {
+  "archivo": "audio/musica_referencia.wav",
+  "corte": [
+   80.6,
+   82.2
+  ],
+  "fin": 104.6,
+  "bucle": 40,
+  "pulso": 0.4185,
+  "silencio": 1.8,
+  "volumen": 1.7
+ }
+}

@@ -1,0 +1,131 @@
+{
+ "nombre": "saxs_historia_08",
+ "marca": "SAXS · Tema 4 · 8",
+ "voz": {
+  "motor": "clon",
+  "muestra": "audio/voz_muestra.wav",
+  "velocidad_clon": 1.0
+ },
+ "escena": "vacia",
+ "titulo": {
+  "g": "P(r)",
+  "s": "Un histograma de distancias",
+  "tam": 150
+ },
+ "frases": [
+  {
+   "t": "Ahora mide todas las distancias entre todas las parejas de *átomos*.",
+   "tres": {
+    "escenario": "galeria",
+    "mols": [
+     {
+      "mol": "1LYZ",
+      "nombre": "Lisozima",
+      "curva": 1,
+      "dmaxEn": 3
+     }
+    ],
+    "grafica": {
+     "modo": "pr",
+     "titulo": "P(r) de la lisozima",
+     "aparece": 1,
+     "rmax": 60,
+     "pares": 0,
+     "trazo": 4,
+     "marcas": [
+      {
+       "beat": 3,
+       "x": 44,
+       "texto": "Dmax ≈ 44 Å",
+       "color": "#2f6fb8",
+       "ancla": "end",
+       "ty": 1.05
+      }
+     ]
+    }
+   }
+  },
+  {
+   "t": "Y haz un *histograma*. La distancia, y cuántas parejas hay. Eso es *P de r*."
+  },
+  {
+   "t": "En la práctica sale de la curva, con una transformada de Fourier. Lo hace el programa *GNOM*."
+  },
+  {
+   "t": "Donde P de r vuelve a cero, está la *Dmax*."
+  },
+  {
+   "t": "Y el radio de giro de P de r tiene que coincidir con el de *Guinier*."
+  },
+  {
+   "t": "Pero fíjate en una cosa. La forma de P de r es la forma de la *molécula*.",
+   "clima": true,
+   "pausa": 0.7,
+   "tres": {
+    "escenario": "galeria",
+    "mols": [
+     {
+      "mol": "1LYZ",
+      "nombre": "Lisozima",
+      "curva": 1,
+      "etqCurva": "campana",
+      "posEt": 0.12
+     },
+     {
+      "mol": "1CLL",
+      "nombre": "Calmodulina",
+      "curva": 2,
+      "aparece": 2,
+      "etqCurva": "dos jorobas",
+      "posEt": 0.3
+     },
+     {
+      "mol": "1LYZ",
+      "tipo": "desplegada",
+      "nombre": "Desplegada",
+      "curva": 3,
+      "aparece": 3,
+      "etqCurva": "cola larga",
+      "color": "#b9b6c8",
+      "colorCurva": "#6b4fbb",
+      "posEt": 0.5
+     }
+    ],
+    "grafica": {
+     "modo": "pr",
+     "titulo": "P(r) normalizada",
+     "aparece": 0,
+     "rmax": 120
+    }
+   }
+  },
+  {
+   "t": "Globular: una *campana* simétrica."
+  },
+  {
+   "t": "Dos dominios: *dos jorobas*."
+  },
+  {
+   "t": "Desplegada: un pico pequeño y una *cola* larguísima."
+  },
+  {
+   "t": "En un bastón, el pico es el *grosor*. Y la cola llega a la *longitud*."
+  },
+  {
+   "t": "Eso es *P de r*.",
+   "plano": "final"
+  }
+ ],
+ "musica": {
+  "archivo": "audio/musica_referencia.wav",
+  "corte": [
+   80.6,
+   82.2
+  ],
+  "fin": 104.6,
+  "bucle": 40,
+  "pulso": 0.4185,
+  "silencio": 1.8,
+  "volumen": 1.7
+ }
+}

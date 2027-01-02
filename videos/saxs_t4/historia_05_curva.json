@@ -1,0 +1,176 @@
+{
+ "nombre": "saxs_historia_05",
+ "marca": "SAXS · Tema 4 · 5",
+ "voz": {
+  "motor": "clon",
+  "muestra": "audio/voz_muestra.wav",
+  "velocidad_clon": 1.0
+ },
+ "escena": "vacia",
+ "titulo": {
+  "g": "LA CURVA I(q)",
+  "s": "Tamaño, masa y forma en una sola curva",
+  "tam": 120
+ },
+ "frases": [
+  {
+   "t": "Estas curvas no están dibujadas a mano. Salen de estructuras *reales*.",
+   "tres": {
+    "escenario": "galeria",
+    "mols": [
+     {
+      "mol": "1LYZ",
+      "nombre": "Lisozima",
+      "curva": 1,
+      "etqCurva": "lisozima"
+     },
+     {
+      "mol": "2BT9",
+      "nombre": "Trímero RSL",
+      "curva": 2,
+      "aparece": 2,
+      "etqCurva": "trímero"
+     },
+     {
+      "mol": "1CLL",
+      "nombre": "Calmodulina",
+      "curva": 3,
+      "aparece": 3,
+      "etqCurva": "calmodulina"
+     },
+     {
+      "mol": "1LYZ",
+      "tipo": "desplegada",
+      "nombre": "Desplegada",
+      "curva": 4,
+      "aparece": 4,
+      "etqCurva": "desplegada",
+      "color": "#b9b6c8",
+      "colorCurva": "#6b4fbb"
+     }
+    ],
+    "grafica": {
+     "modo": "iq",
+     "titulo": "I(q) normalizada (log)",
+     "aparece": 0,
+     "qmax": 0.4
+    }
+   }
+  },
+  {
+   "t": "La lisozima. Cae y hace un pequeño *mínimo*."
+  },
+  {
+   "t": "El trímero RSL. Más grande. Cae *antes*. Y oscila más."
+  },
+  {
+   "t": "La calmodulina, alargada. Cae antes todavía. *Sin mínimo* claro."
+  },
+  {
+   "t": "Y la cadena desplegada. Cae *suave*. Sin oscilaciones."
+  },
+  {
+   "t": "Primera regla: cuanto antes cae, más *grande*."
+  },
+  {
+   "t": "Segunda: las oscilaciones son de moléculas *compactas*."
+  },
+  {
+   "t": "Ahora mira el principio de la curva. *I de cero*.",
+   "tres": {
+    "escenario": "galeria",
+    "mols": [
+     {
+      "mol": "2BT9",
+      "cadenas": [
+       0
+      ],
+      "nombre": "1 subunidad",
+      "curva": 2,
+      "etqCurva": "subunidad",
+      "color": "#2fa69a",
+      "colorCurva": "#2f8f5b"
+     },
+     {
+      "mol": "2BT9",
+      "nombre": "Trímero",
+      "curva": 3,
+      "aparece": 2,
+      "etqCurva": "trímero ×3",
+      "colorCurva": "#e0761a"
+     }
+    ],
+    "grafica": {
+     "modo": "iqabs",
+     "titulo": "I(q)/c a la misma concentración (mg/mL)",
+     "aparece": 2,
+     "qmax": 0.4
+    }
+   }
+  },
+  {
+   "t": "Si la concentración va en miligramos por mililitro, *I de cero entre c* es proporcional a la masa."
+  },
+  {
+   "t": "Una subunidad de la lectina. Y el trímero. A la misma concentración."
+  },
+  {
+   "t": "El trímero tiene una I de cero tres veces mayor. Pesa el *triple*."
+  },
+  {
+   "t": "Pero fíjate en una cosa.",
+   "clima": true,
+   "pausa": 0.7,
+   "pizarra": {
+    "titulo": "I(0)/c → LA MASA",
+    "lineas": [
+     {
+      "t": "I(0)/c ∝ masa   (c en mg/mL)",
+      "en": 1,
+      "c": ""
+     },
+     {
+      "t": "monómero → trímero:  I(0)/c × 3",
+      "en": 1,
+      "c": "res"
+     },
+     {
+      "t": "Masa absoluta: calibrar con agua o una proteína patrón (BSA, lisozima)",
+      "en": 2,
+      "c": "peq"
+     },
+     {
+      "t": "Sube a q bajo = partículas más GRANDES y PESADAS",
+      "en": 3,
+      "c": "res"
+     }
+    ]
+   }
+  },
+  {
+   "t": "Así sabes el estado de *oligomerización*. De monómero a trímero, I de cero entre c se multiplica por *tres*."
+  },
+  {
+   "t": "Para la masa exacta, se calibra con agua o con una proteína *patrón*."
+  },
+  {
+   "t": "Y en enero de dos mil veinticinco, la curva de una lectina subía mucho a q bajo. Partículas más *grandes*."
+  },
+  {
+   "t": "Eso es la curva *I de q*.",
+   "plano": "final"
+  }
+ ],
+ "musica": {
+  "archivo": "audio/musica_referencia.wav",
+  "corte": [
+   80.6,
+   82.2
+  ],
+  "fin": 104.6,
+  "bucle": 40,
+  "pulso": 0.4185,
+  "silencio": 1.8,
+  "volumen": 1.7
+ }
+}

@@ -63,9 +63,11 @@
   function ocultaTags() { Object.values(tags).forEach(e => e.style.opacity = 0); }
 
   // planos: el plano activo es el de la última frase con "plano"; T = inicios de las frases desde que empezó el plano
+  const abrePlano = f => f.plano || f.tres || f.pizarra;
+  const nombrePlano = (f, k) => f.plano || (f.tres ? "tres:" + k : "piz:" + k);
   function planoEn(t) {
     let p = null, k0 = 0;
-    G.frases.forEach((f, k) => { if (f.plano && t >= L.frases[k].ini - .35) { p = f.plano; k0 = k; } });
+    G.frases.forEach((f, k) => { if (abrePlano(f) && t >= L.frases[k].ini - .35) { p = nombrePlano(f, k); k0 = k; } });
     const T = L.frases.slice(k0).map(f => f.ini - L.frases[k0].ini + .35);
     return { p, lt: t - L.frases[k0].ini + .35, T, k0 };
   }
@@ -525,21 +527,54 @@
     };
   };
 
+  ESCENAS.vacia = function () {
+    const S = new THREE.Scene(), rnd = azar(3), pg = new THREE.BufferGeometry(), pp = [];
+    for (let k = 0; k < 1800; k++) pp.push((rnd() - .5) * 3000, (rnd() - .5) * 2000, -400 - rnd() * 1500);
+    pg.setAttribute("position", new THREE.Float32BufferAttribute(pp, 3));
+    S.add(new THREE.Points(pg, new THREE.PointsMaterial({ color: 0x6d7cff, size: 2.2, transparent: true, opacity: .5 })));
+    return function (t, P) { ocultaTags(); $("#titulo").style.opacity = 0; cam.fov = 40; cam.position.set(Math.sin(t * .02) * 80, 0, 600); cam.lookAt(0, 0, 0); cam.updateProjectionMatrix();
+      if (P.p === "final") { $("#titulo").style.opacity = entre(P.lt, .2, .6); $("#titulo").style.transform = `scale(${(1.15 - .15 * suave(P.lt / .8)).toFixed(3)})`; }
+      R.render(S, cam); };
+  };
+  // planos genéricos: escenarios 3D/gráficas de tres.js («tres») y pizarra de ecuaciones («pizarra»)
+  const EXTRA = {};
+  function preparaExtras() {
+    const ks = G.frases.map((f, k) => abrePlano(f) ? k : -1).filter(k => k >= 0);
+    ks.forEach((k0, n) => {
+      const f = G.frases[k0], k1 = n + 1 < ks.length ? ks[n + 1] : G.frases.length;
+      const T = L.frases.slice(k0, k1).map(x => x.ini - L.frases[k0].ini + .35);
+      if (f.tres) {
+        const div = document.createElement("div"); div.style.cssText = "position:absolute;inset:0;opacity:0"; $("#tresCapa").appendChild(div);
+        const anim = []; window.construyeTres(Object.assign({ beats: T.map(() => ({})) }, f.tres), div, anim, T);
+        EXTRA["tres:" + k0] = { div, fn: anim[0].fn };
+      } else if (f.pizarra) EXTRA["piz:" + k0] = { piz: f.pizarra };
+    });
+  }
+  function extras(P) {
+    Object.entries(EXTRA).forEach(([k, e]) => { if (e.div) { const on = k === P.p; e.div.style.opacity = on ? 1 : 0; if (on) e.fn(P.lt); } });
+    const pz = $("#pizarra"), e = EXTRA[P.p];
+    if (e && e.piz) {
+      if (pz._k !== P.p) { pz._k = P.p; pz.innerHTML = (e.piz.titulo ? `<div class="tt">${e.piz.titulo}</div>` : "") + e.piz.lineas.map(l => `<div class="l ${l.c || ""}">${l.t}</div>`).join(""); }
+      pz.style.opacity = entre(P.lt, 0, .4);
+      [...pz.querySelectorAll(".l")].forEach((d, j) => { const a = entre(P.lt, P.T[Math.min(e.piz.lineas[j].en || 0, P.T.length - 1)] - .1, .4); d.style.opacity = a; d.style.transform = `translateX(${((1 - a) * 30).toFixed(1)}px)`; });
+    } else pz.style.opacity = 0;
+  }
   window.inicia = function (guion, linea) {
     G = guion; L = linea;
     R = new THREE.WebGLRenderer({ canvas: $("#gl"), antialias: true, preserveDrawingBuffer: true });
     R.setPixelRatio(1); R.setSize(W, H, false); R.setClearColor(0x05070f, 1); R.outputColorSpace = THREE.SRGBColorSpace;
     cam = new THREE.PerspectiveCamera(40, W / H, .5, 6000);
-    ESCENA = ESCENAS[guion.escena]();
+    ESCENA = ESCENAS[guion.escena || "vacia"]();
+    preparaExtras();
     $("#marca").textContent = guion.marca || "";
     if (guion.titulo) { $("#titulo .g").textContent = guion.titulo.g; $("#titulo .s").textContent = guion.titulo.s || ""; if (guion.titulo.tam) $("#titulo .g").style.fontSize = guion.titulo.tam + "px"; }
-    return document.fonts.ready;
+    return Promise.all([document.fonts.ready].concat(window.ESPERAS || []));
   };
   window.situa = function (t) {
     const P = planoEn(t);
-    ESCENA(t, P);
+    ESCENA(t, P); extras(P);
     // fundido a negro entre planos
-    let f = 1; G.frases.forEach((fr, k) => { if (fr.plano && k > 0) { const a = L.frases[k].ini - .35; f = Math.min(f, Math.min(1, Math.abs(t - a) / .3)); } });
+    let f = 1; G.frases.forEach((fr, k) => { if (abrePlano(fr) && k > 0) { const a = L.frases[k].ini - .35; f = Math.min(f, Math.min(1, Math.abs(t - a) / .3)); } });
     $("#gl").style.opacity = f.toFixed(3);
     subtitulos(t); hud(t);
   };

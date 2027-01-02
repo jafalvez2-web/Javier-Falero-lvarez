@@ -1,0 +1,150 @@
+{
+ "nombre": "saxs_historia_04",
+ "marca": "SAXS · Tema 4 · 4",
+ "voz": {
+  "motor": "clon",
+  "muestra": "audio/voz_muestra.wav",
+  "velocidad_clon": 1.0
+ },
+ "escena": "vacia",
+ "titulo": {
+  "g": "AGREGADOS",
+  "s": "La curva lleva dentro todas las distancias",
+  "tam": 150
+ },
+ "frases": [
+  {
+   "t": "Esta ecuación sale en tus apuntes. No hay que usarla. Solo *entenderla*.",
+   "pizarra": {
+    "titulo": "LA CURVA LLEVA DENTRO TODAS LAS DISTANCIAS",
+    "lineas": [
+     {
+      "t": "I(q) = 4π ∫ P(r) · sen(q·r) / (q·r) dr",
+      "en": 0,
+      "c": ""
+     },
+     {
+      "t": "P(r): cuántas parejas de átomos hay a cada distancia r",
+      "en": 1,
+      "c": ""
+     },
+     {
+      "t": "I(q) = la suma de TODAS las distancias de la molécula",
+      "en": 2,
+      "c": "res"
+     }
+    ]
+   }
+  },
+  {
+   "t": "P de r es cuántas parejas de átomos hay a cada *distancia*."
+  },
+  {
+   "t": "Así que la curva es la suma de *todas las distancias* de dentro de la molécula."
+  },
+  {
+   "t": "Por eso lleva dentro el tamaño. Y la *forma*."
+  },
+  {
+   "t": "Ahora, el peor enemigo del SAXS. Los *agregados*.",
+   "tres": {
+    "escenario": "galeria",
+    "mols": [
+     {
+      "mol": "1LYZ",
+      "nombre": "Lisozima suelta",
+      "curva": 2,
+      "etqCurva": "solo lisozima",
+      "posEt": 0.7
+     },
+     {
+      "mol": "1LYZ",
+      "nombre": "Agregado (40 lisozimas)",
+      "tipo": "agregado",
+      "n": 40,
+      "aparece": 1,
+      "color": "#ff7a6b",
+      "curva": 2,
+      "etqCurva": "con 1 % de agregados",
+      "colorCurva": "#c8453a",
+      "posEt": 0.08,
+      "mezcla_de": true
+     }
+    ],
+    "grafica": {
+     "modo": "iqabs",
+     "titulo": "I(q)/c: lisozima con y sin agregados",
+     "aparece": 2,
+     "qmax": 0.2
+    }
+   }
+  },
+  {
+   "t": "A la izquierda, lisozima suelta. A la derecha, cuarenta lisozimas *pegadas*."
+  },
+  {
+   "t": "La intensidad crece con el cuadrado de la masa. Con un *uno por ciento* de agregados… la curva se dispara a q bajo."
+  },
+  {
+   "t": "Y el radio de giro y la masa que saques serán *falsos*."
+  },
+  {
+   "t": "Pero fíjate en una cosa. La muestra tiene que ser *monodispersa*. Una sola especie.",
+   "clima": true,
+   "pausa": 0.7,
+   "pizarra": {
+    "titulo": "CÓMO EVITARLO",
+    "lineas": [
+     {
+      "t": "Muestra monodispersa: UNA sola especie",
+      "en": 0,
+      "c": ""
+     },
+     {
+      "t": "Se comprueba antes con SEC y DLS (tema 2)",
+      "en": 1,
+      "c": ""
+     },
+     {
+      "t": "SEC-SAXS: columna justo antes del haz, una curva cada pocos segundos",
+      "en": 2,
+      "c": ""
+     },
+     {
+      "t": "Solo se usan las del CENTRO del pico, donde RG es constante",
+      "en": 3,
+      "c": "res"
+     }
+    ]
+   }
+  },
+  {
+   "t": "Se comprueba antes. Con exclusión molecular y *DLS*."
+  },
+  {
+   "t": "Y muchos sincrotrones hacen *SEC-SAXS*. La muestra pasa por una columna justo antes del haz."
+  },
+  {
+   "t": "Y solo te quedas con el centro del pico. Donde el radio de giro es *constante*."
+  },
+  {
+   "t": "Lo verás en los ejercicios *cuatro y siete*."
+  },
+  {
+   "t": "Un agregado se come la *señal*.",
+   "plano": "final"
+  }
+ ],
+ "musica": {
+  "archivo": "audio/musica_referencia.wav",
+  "corte": [
+   80.6,
+   82.2
+  ],
+  "fin": 104.6,
+  "bucle": 40,
+  "pulso": 0.4185,
+  "silencio": 1.8,
+  "volumen": 1.7
+ }
+}

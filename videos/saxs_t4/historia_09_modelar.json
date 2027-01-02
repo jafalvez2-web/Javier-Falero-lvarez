@@ -1,0 +1,134 @@
+{
+ "nombre": "saxs_historia_09",
+ "marca": "SAXS · Tema 4 · 9",
+ "voz": {
+  "motor": "clon",
+  "muestra": "audio/voz_muestra.wav",
+  "velocidad_clon": 1.0
+ },
+ "escena": "vacia",
+ "titulo": {
+  "g": "MODELAR",
+  "s": "De la curva a una imagen de la molécula",
+  "tam": 150
+ },
+ "frases": [
+  {
+   "t": "¿Tienes una estructura atómica? El programa *CRYSOL* calcula su curva y la compara con la tuya.",
+   "tres": {
+    "escenario": "galeria",
+    "mols": [
+     {
+      "mol": "1ANF",
+      "nombre": "MBP cerrada (con maltosa)",
+      "curva": 2,
+      "etqCurva": "modelo cerrado: χ² ≈ 1",
+      "colorCurva": "#2f8f5b"
+     },
+     {
+      "mol": "1OMP",
+      "nombre": "MBP abierta",
+      "curva": 3,
+      "aparece": 1,
+      "etqCurva": "modelo abierto: χ² ≫ 1",
+      "colorCurva": "#c8453a",
+      "ref": true,
+      "posEt": 0.6
+     }
+    ],
+    "grafica": {
+     "modo": "iq",
+     "titulo": "Datos de la MBP con maltosa y dos modelos",
+     "aparece": 2,
+     "qmax": 0.3
+    }
+   }
+  },
+  {
+   "t": "La proteína de unión a maltosa. Cerrada, con maltosa. Y *abierta*, sin ella."
+  },
+  {
+   "t": "Chi cuadrado cerca de *uno*: la estructura cuadra."
+  },
+  {
+   "t": "Chi cuadrado mucho mayor: *no cuadra*. En disolución es otra cosa."
+  },
+  {
+   "t": "Y los residuos tienen que repartirse al *azar* alrededor de cero."
+  },
+  {
+   "t": "¿Y sin estructura? Se empieza con un volumen lleno de *bolitas*.",
+   "tres": {
+    "escenario": "ab_initio",
+    "mol": "1ANF",
+    "lleno": 0,
+    "converge": 1,
+    "estructura": 3
+   }
+  },
+  {
+   "t": "Se quitan y se ponen al azar, hasta que la curva *cuadra*. El chi cuadrado baja."
+  },
+  {
+   "t": "Se promedian muchos modelos. Sale una *envoltura*. La silueta."
+  },
+  {
+   "t": "Y si luego tienes la estructura, miras si *encaja* dentro."
+  },
+  {
+   "t": "Pero fíjate en una cosa.",
+   "clima": true,
+   "pausa": 0.7,
+   "pizarra": {
+    "titulo": "CUIDADO",
+    "lineas": [
+     {
+      "t": "Un modelo ab initio es solo UNA forma posible",
+      "en": 1,
+      "c": "res"
+     },
+     {
+      "t": "Varias formas pueden dar la misma curva",
+      "en": 1,
+      "c": ""
+     },
+     {
+      "t": "Proteína flexible  →  conjuntos de conformaciones (EOM)",
+      "en": 2,
+      "c": ""
+     },
+     {
+      "t": "Complejos: KaiC + KaiA encajadas en la envoltura (χ² = 1,0)",
+      "en": 3,
+      "c": ""
+     }
+    ]
+   }
+  },
+  {
+   "t": "Un modelo ab initio es solo una forma *posible*. Varias formas dan la misma curva."
+  },
+  {
+   "t": "Y si la proteína es flexible, se usan *conjuntos* de conformaciones. El método *EOM*."
+  },
+  {
+   "t": "Así se montan hasta *complejos*. Como el reloj circadiano de las cianobacterias."
+  },
+  {
+   "t": "Así se *modela* con SAXS.",
+   "plano": "final"
+  }
+ ],
+ "musica": {
+  "archivo": "audio/musica_referencia.wav",
+  "corte": [
+   80.6,
+   82.2
+  ],
+  "fin": 104.6,
+  "bucle": 40,
+  "pulso": 0.4185,
+  "silencio": 1.8,
+  "volumen": 1.7
+ }
+}

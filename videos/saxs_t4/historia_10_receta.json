@@ -1,0 +1,128 @@
+{
+ "nombre": "saxs_historia_10",
+ "marca": "SAXS · Tema 4 · 10",
+ "voz": {
+  "motor": "clon",
+  "muestra": "audio/voz_muestra.wav",
+  "velocidad_clon": 1.0
+ },
+ "escena": "vacia",
+ "titulo": {
+  "g": "LA RECETA",
+  "s": "Cómo responder un SAXS en el examen",
+  "tam": 150
+ },
+ "frases": [
+  {
+   "t": "Te preguntan un SAXS en el examen. Primero: la *técnica*. Dispersión elástica, a bajo ángulo.",
+   "pizarra": {
+    "titulo": "LA RECETA PARA EL EXAMEN",
+    "lineas": [
+     {
+      "t": "1 · Técnica: dispersión ELÁSTICA de rayos X a bajo ángulo. Se resta el tampón",
+      "en": 0,
+      "c": ""
+     },
+     {
+      "t": "2 · Ejes:  x = q = 4π·sen θ/λ   ·   y = I(q), en log",
+      "en": 1,
+      "c": ""
+     },
+     {
+      "t": "3 · Información: RG, Dmax, masa, forma, plegamiento, agregados",
+      "en": 2,
+      "c": ""
+     },
+     {
+      "t": "4 · Interpretar: ¿sube a q bajo? → más grande · ¿meseta? → desplegada",
+      "en": 3,
+      "c": ""
+     },
+     {
+      "t": "5 · Consistencia: SEC-MALS, DLS, CD, RMN",
+      "en": 4,
+      "c": ""
+     }
+    ]
+   }
+  },
+  {
+   "t": "Segundo: los *ejes*. q abajo. La intensidad arriba, en logaritmo."
+  },
+  {
+   "t": "Tercero: qué te da. Radio de giro, Dmax, *masa* y forma."
+  },
+  {
+   "t": "Cuarto: *interpretar*. ¿Sube a q bajo? Más grande. ¿Pierde oscilaciones? Se despliega."
+  },
+  {
+   "t": "Quinto: compara con otras técnicas. *SEC-MALS*, DLS, dicroísmo."
+  },
+  {
+   "t": "Pero fíjate en una cosa.",
+   "clima": true,
+   "pausa": 0.7,
+   "pizarra": {
+    "titulo": "QUÉ GRÁFICA PARA QUÉ",
+    "lineas": [
+     {
+      "t": "¿La muestra está bien?  →  Guinier",
+      "en": 1,
+      "c": ""
+     },
+     {
+      "t": "¿Está plegada?  →  Kratky",
+      "en": 2,
+      "c": ""
+     },
+     {
+      "t": "¿Qué forma tiene?  →  P(r)",
+      "en": 3,
+      "c": ""
+     },
+     {
+      "t": "¿Monómero u oligómero?  →  I(0)/c",
+      "en": 4,
+      "c": ""
+     },
+     {
+      "t": "Control 1: restar el tampón EXACTO · Control 2: mirar el Guinier",
+      "en": 5,
+      "c": "res"
+     }
+    ]
+   }
+  },
+  {
+   "t": "¿Está la muestra bien? *Guinier*."
+  },
+  {
+   "t": "¿Está plegada? *Kratky*."
+  },
+  {
+   "t": "¿Qué forma tiene? *P de r*."
+  },
+  {
+   "t": "¿Monómero u oligómero? *I de cero entre c*."
+  },
+  {
+   "t": "Y dos controles, siempre. Restar el tampón *exacto*. Y mirar el *Guinier*."
+  },
+  {
+   "t": "Ya sabes *SAXS*.",
+   "plano": "final"
+  }
+ ],
+ "musica": {
+  "archivo": "audio/musica_referencia.wav",
+  "corte": [
+   80.6,
+   82.2
+  ],
+  "fin": 104.6,
+  "bucle": 40,
+  "pulso": 0.4185,
+  "silencio": 1.8,
+  "volumen": 1.7
+ }
+}

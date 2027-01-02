@@ -29,11 +29,18 @@ html, body { margin: 0; width: 1280px; height: 720px; overflow: hidden; backgrou
 #titulo { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; font-family: Anton, sans-serif; color: #fff; opacity: 0; text-align: center; }
 #titulo .g { font-size: 190px; line-height: 1; background: linear-gradient(#ffe9a3, #f3a521 70%, #c46a0f); -webkit-background-clip: text; -webkit-text-fill-color: transparent; filter: drop-shadow(6px 8px 0 #2a1200); }
 #titulo .s { font: 800 34px Nunito, sans-serif; margin-top: 8px; text-shadow: 0 3px 10px #000; }
+#pizarra { position: absolute; left: 90px; right: 90px; top: 28px; height: 420px; background: rgba(12,16,40,.88); border: 3px solid rgba(255,255,255,.85); border-radius: 22px; padding: 26px 40px; box-sizing: border-box; opacity: 0; font: 800 38px Nunito, sans-serif; color: #fff; }
+#pizarra .tt { font: 30px Anton, sans-serif; color: #ffcf5a; letter-spacing: 1px; margin-bottom: 12px; }
+#pizarra .l { margin: 8px 0; line-height: 1.25; transition: none; }
+#pizarra .l.res { color: #111; background: #ffd23f; border-radius: 10px; padding: 2px 14px; display: inline-block; }
+#pizarra .l.peq { font-size: 28px; color: #c9cdf2; }
 </style></head>
 <body>
 <canvas id="gl" width="1280" height="720"></canvas>
 <div id="capa">
   <div id="vineta"></div>
+  <div id="tresCapa" style="position:absolute;left:144px;top:6px;width:1240px;height:614px;transform:scale(.8);transform-origin:0 0"></div>
+  <div id="pizarra"></div>
   <div id="etiquetas"></div>
   <svg id="grafica" viewBox="0 0 520 400"></svg>
   <div id="titulo"><div class="g">SAXS</div><div class="s">La silueta de una proteína, en disolución</div></div>

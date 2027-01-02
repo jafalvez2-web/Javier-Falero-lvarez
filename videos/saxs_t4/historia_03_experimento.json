@@ -1,0 +1,181 @@
+{
+ "nombre": "saxs_historia_03",
+ "marca": "SAXS · Tema 4 · 3",
+ "voz": {
+  "motor": "clon",
+  "muestra": "audio/voz_muestra.wav",
+  "velocidad_clon": 1.0
+ },
+ "escena": "vacia",
+ "titulo": {
+  "g": "EL EXPERIMENTO",
+  "s": "Sincrotrón, q, contraste y restar el tampón",
+  "tam": 120
+ },
+ "frases": [
+  {
+   "t": "Tienes una proteína pura, en un tubito. Y la llevas a un *sincrotrón*.",
+   "tres": {
+    "escenario": "saxs_montaje"
+   }
+  },
+  {
+   "t": "Un haz de rayos X de un ångström atraviesa el *capilar*."
+  },
+  {
+   "t": "Casi todo pasa recto y choca con el *beam stop*. Si no, quemaría el detector."
+  },
+  {
+   "t": "Una pequeña parte se desvía a ángulos pequeños. Y forma *anillos* en el detector."
+  },
+  {
+   "t": "¿Por qué anillos? Porque las moléculas giran al *azar*. Cada anillo es un valor de *q*."
+  },
+  {
+   "t": "Se promedia cada anillo. Y sale el perfil: *I de q*. En logaritmo, porque cae miles de veces."
+  },
+  {
+   "t": "Esto cayó en enero de dos mil veinticinco. Eje x: *q*. Eje y: la *intensidad*, en logaritmo."
+  },
+  {
+   "t": "El eje x no es el ángulo. Es *q*. Cuatro pi por el seno de theta, entre lambda.",
+   "pizarra": {
+    "titulo": "EL EJE X: q",
+    "lineas": [
+     {
+      "t": "q = 4π · sen θ / λ",
+      "en": 0,
+      "c": ""
+     },
+     {
+      "t": "También se llama S o s · mira las unidades: Å⁻¹ o nm⁻¹",
+      "en": 1,
+      "c": "peq"
+     },
+     {
+      "t": "d ≈ 2π / q  →  q pequeño = distancias GRANDES",
+      "en": 2,
+      "c": "res"
+     },
+     {
+      "t": "q = 0,05 Å⁻¹  →  d ≈ 125 Å: la proteína entera",
+      "en": 3,
+      "c": ""
+     },
+     {
+      "t": "q = 0,5 Å⁻¹  →  d ≈ 12 Å: detalles internos",
+      "en": 4,
+      "c": ""
+     }
+    ]
+   }
+  },
+  {
+   "t": "En algunos papers lo llaman *S*. Es lo mismo. Pero mira siempre las *unidades*."
+  },
+  {
+   "t": "Y lo más importante: q funciona *al revés* que las distancias."
+  },
+  {
+   "t": "q igual a cero coma cero cinco: unos ciento veinticinco ångströms. La proteína *entera*."
+  },
+  {
+   "t": "q igual a cero coma cinco: doce ångströms. Ya son *detalles*."
+  },
+  {
+   "t": "Por eso, para ver proteínas, hacen falta ángulos muy pequeños. *Bajo ángulo*."
+  },
+  {
+   "t": "¿Quién desvía los rayos X? Los *electrones*. Cuantos más, más dispersión.",
+   "pizarra": {
+    "titulo": "QUIÉN DISPERSA: LOS ELECTRONES",
+    "lineas": [
+     {
+      "t": "Más electrones (mayor Z)  →  más dispersión",
+      "en": 0,
+      "c": ""
+     },
+     {
+      "t": "El agua también tiene electrones",
+      "en": 1,
+      "c": ""
+     },
+     {
+      "t": "Se ve la DIFERENCIA proteína − agua: el contraste",
+      "en": 2,
+      "c": "res"
+     },
+     {
+      "t": "ADN y ARN: fosfatos (P, Z = 15)  →  se ven muy bien",
+      "en": 3,
+      "c": ""
+     }
+    ]
+   }
+  },
+  {
+   "t": "Pero el agua también tiene electrones."
+  },
+  {
+   "t": "Así que solo ves la *diferencia* entre la proteína y el agua. Eso es el *contraste*."
+  },
+  {
+   "t": "El ADN y el ARN, con sus fosfatos, tienen muchos más. Por eso se ven *muy bien*."
+  },
+  {
+   "t": "Pero fíjate en una cosa. El tampón también *dispersa*.",
+   "clima": true,
+   "pausa": 0.7,
+   "tres": {
+    "escenario": "galeria",
+    "mols": [
+     {
+      "mol": "1LYZ",
+      "nombre": "Proteína (en su tampón)",
+      "curvas": [
+       1,
+       2,
+       3
+      ]
+     }
+    ],
+    "grafica": {
+     "modo": "resta",
+     "titulo": "Muestra − tampón = proteína",
+     "aparece": 1
+    }
+   }
+  },
+  {
+   "t": "Primero mides la muestra. Proteína más tampón. La curva *negra*."
+  },
+  {
+   "t": "Luego, el tampón solo. La *roja*. Casi iguales."
+  },
+  {
+   "t": "Y restas. Lo que queda, la *azul*, es tu proteína."
+  },
+  {
+   "t": "Pero a q alto restas dos curvas casi iguales. Queda casi todo *ruido*."
+  },
+  {
+   "t": "Por eso el tampón tiene que ser *idéntico*. El de la última diálisis."
+  },
+  {
+   "t": "Eso es un experimento de *SAXS*.",
+   "plano": "final"
+  }
+ ],
+ "musica": {
+  "archivo": "audio/musica_referencia.wav",
+  "corte": [
+   80.6,
+   82.2
+  ],
+  "fin": 104.6,
+  "bucle": 40,
+  "pulso": 0.4185,
+  "silencio": 1.8,
+  "volumen": 1.7
+ }
+}

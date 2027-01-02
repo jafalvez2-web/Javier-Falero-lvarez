@@ -34,7 +34,7 @@ def main():
     tmp = tempfile.mkdtemp(); vel = d.get("velocidad_clon", 1.0)
     salida = [np.zeros(int(.5 * RATE), np.int16)]; t = .5; frases = []
     import torch, difflib
-    DI = [(r"ångströms", "angstroms"), (r"ångström", "angstrom"), (r"\bSAXS\b", "sacs"), (r"rayo X", "rayo equis"), (r"\bq\b", "cu"), (r"\bDmax\b", "de max"), (r"\bRG\b", "erre ge"), (r"r sub i", "erre sub i")]
+    DI = [(r"ångströms", "angstroms"), (r"ångström", "angstrom"), (r"\bSAXS\b", "sacs"), (r"rayo X", "rayo equis"), (r"\bq\b", "cu"), (r"\bDmax\b", "de max"), (r"\bRG\b", "erre ge"), (r"r sub i", "erre sub i"), (r"SEC-SAXS", "sec sacs"), (r"SEC-MALS", "sec mals"), (r"\bDLS\b", "de ele ese"), (r"\bCRYSOL\b", "crisol"), (r"\bGNOM\b", "nom"), (r"\bEOM\b", "e o eme"), (r"\bRSL\b", "erre ese ele"), (r"\bI de\b", "i de")]
     norm = lambda x: re.sub(r"[^a-z0-9ñ ]", "", x.lower().replace("á", "a").replace("é", "e").replace("í", "i").replace("ó", "o").replace("ú", "u")).split()
     def pieza(txt, k, v):
         """sintetiza una oración; la repite si la transcripción no coincide (balbuceos, palabras inventadas)"""
