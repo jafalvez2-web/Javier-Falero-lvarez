@@ -42,7 +42,7 @@ def main():
         for a_, b_ in DI: dicho = re.sub(a_, b_, dicho)
         import hashlib
         cdir = d.get("cache") or tmp; os.makedirs(cdir, exist_ok=True)
-        clave = hashlib.md5(f"{dicho}|{v}|{k}|{d['muestra']}".encode()).hexdigest()[:12]
+        clave = hashlib.md5(f"v3|{dicho}|{v}|{k}|{d['muestra']}".encode()).hexdigest()[:12]
         cf = os.path.join(cdir, clave + ".npz")
         if os.path.exists(cf):
             z = np.load(cf, allow_pickle=True); return (1, z["a"], list(z["ws"]))
@@ -54,13 +54,12 @@ def main():
             a, _ = recorta(leer(ruta))
             segs, _ = asr.transcribe(a.astype(np.float32) / 32768, language="es", word_timestamps=True, beam_size=1)
             ws = [w for s_ in segs for w in (s_.words or [])]
-            # XTTS a veces añade palabras inventadas al final: se corta tras la última palabra esperada
-            esp = norm(dicho); nw = [norm(w.word) for w in ws]; j = -1; i2 = 0
-            for q, x in enumerate(nw):
-                if i2 < len(esp) and x and difflib.SequenceMatcher(None, x[0], esp[i2]).ratio() > .6: i2 += 1; j = q
-                if i2 == len(esp): break
-            if j >= 0 and j < len(ws) - 1 and i2 >= len(esp) - 1:
-                cut = min(len(a), int((ws[j].end + .12) * RATE)); a = a[:cut]; ws = ws[:j + 1]
+            # XTTS a veces añade palabras inventadas al final: se corta tras la última aparición de la última palabra esperada
+            esp = norm(dicho)
+            if esp and ws:
+                ult = esp[-1]; js = [q for q, w in enumerate(ws) for x in norm(w.word)[-1:] if difflib.SequenceMatcher(None, x, ult).ratio() > .5 or x.endswith(ult[-4:])]
+                if js and js[-1] < len(ws) - 1:
+                    cut = min(len(a), int((ws[js[-1]].end + .1) * RATE)); a = a[:cut]; ws = ws[:js[-1] + 1]
             oido, esperado = norm(" ".join(w.word for w in ws)), norm(dicho)
             r = difflib.SequenceMatcher(None, oido, esperado).ratio()
             largo = len(a) / RATE / max(1, len(esperado))
