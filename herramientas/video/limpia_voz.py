@@ -33,7 +33,7 @@ def limpia(wav, tiempos, textos, DI=(), asr=None, log=print):
         oido = [(_norm(x.word) or [""])[-1] for x in ws]
         ult = esp[-1]
         js = [k for k, o in enumerate(oido) if o and (difflib.SequenceMatcher(None, o, ult).ratio() > .6 or (len(ult) > 3 and o.endswith(ult[-4:])))]
-        if not js or js[-1] >= len(ws) - 1: continue
+        if not js or js[-1] >= len(ws) - 1 or js[-1] < len(esp) - 2: continue  # la última palabra tiene que estar al final, no en medio
         # solo si lo que sobra son palabras que no están en el guion
         sobra = [o for o in oido[js[-1] + 1:] if o]
         if not sobra or all(o in esp for o in sobra): continue
