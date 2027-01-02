@@ -34,12 +34,18 @@ def main():
     tmp = tempfile.mkdtemp(); vel = d.get("velocidad_clon", 1.0)
     salida = [np.zeros(int(.5 * RATE), np.int16)]; t = .5; frases = []
     import torch, difflib
-    DI = [(r"ångströms", "angstroms"), (r"ångström", "angstrom"), (r"\bSAXS\b", "sacs"), (r"rayo X", "rayo equis"), (r"\bq\b", "cu")]
+    DI = [(r"ångströms", "angstroms"), (r"ångström", "angstrom"), (r"\bSAXS\b", "sacs"), (r"rayo X", "rayo equis"), (r"\bq\b", "cu"), (r"\bDmax\b", "de max"), (r"\bRG\b", "erre ge"), (r"r sub i", "erre sub i")]
     norm = lambda x: re.sub(r"[^a-z0-9ñ ]", "", x.lower().replace("á", "a").replace("é", "e").replace("í", "i").replace("ó", "o").replace("ú", "u")).split()
     def pieza(txt, k, v):
         """sintetiza una oración; la repite si la transcripción no coincide (balbuceos, palabras inventadas)"""
         dicho = txt
         for a_, b_ in DI: dicho = re.sub(a_, b_, dicho)
+        import hashlib
+        cdir = d.get("cache") or tmp; os.makedirs(cdir, exist_ok=True)
+        clave = hashlib.md5(f"{dicho}|{v}|{k}|{d['muestra']}".encode()).hexdigest()[:12]
+        cf = os.path.join(cdir, clave + ".npz")
+        if os.path.exists(cf):
+            z = np.load(cf, allow_pickle=True); return (1, z["a"], list(z["ws"]))
         mejor = None
         for intento in range(5):
             torch.manual_seed(1000 * k + 17 * intento)
@@ -48,12 +54,20 @@ def main():
             a, _ = recorta(leer(ruta))
             segs, _ = asr.transcribe(a.astype(np.float32) / 32768, language="es", word_timestamps=True, beam_size=1)
             ws = [w for s_ in segs for w in (s_.words or [])]
+            # XTTS a veces añade palabras inventadas al final: se corta tras la última palabra esperada
+            esp = norm(dicho); nw = [norm(w.word) for w in ws]; j = -1; i2 = 0
+            for q, x in enumerate(nw):
+                if i2 < len(esp) and x and difflib.SequenceMatcher(None, x[0], esp[i2]).ratio() > .6: i2 += 1; j = q
+                if i2 == len(esp): break
+            if j >= 0 and j < len(ws) - 1 and i2 >= len(esp) - 1:
+                cut = min(len(a), int((ws[j].end + .12) * RATE)); a = a[:cut]; ws = ws[:j + 1]
             oido, esperado = norm(" ".join(w.word for w in ws)), norm(dicho)
             r = difflib.SequenceMatcher(None, oido, esperado).ratio()
             largo = len(a) / RATE / max(1, len(esperado))
             nota = r - (0.3 if len(oido) > len(esperado) + 1 else 0) - (0.3 if largo > 0.9 else 0)
             if not mejor or nota > mejor[0]: mejor = (nota, a, ws)
             if r >= 0.85 and len(oido) <= len(esperado) + 1 and largo <= 0.9: break
+        np.savez(cf, a=mejor[1], ws=np.array([(w.start, w.end, w.word) for w in mejor[2]], dtype=object))
         return mejor
     for k, f in enumerate(d["frases"]):
         bruto = f["t"]; texto = re.sub(r"\s+", " ", re.sub(r"[*|]", "", bruto)).strip()
@@ -62,7 +76,8 @@ def main():
         for j, o in enumerate(oraciones):
             nota, a, ws = pieza(o, 100 * k + j, f.get("velocidad_clon", vel))
             toks = o.split(); dur = len(a) / RATE
-            if len(ws) == len(toks): tiempos = [(w.start, max(.05, w.end - w.start)) for w in ws]
+            ws = [(float(w[0]), float(w[1])) if isinstance(w, (tuple, list, np.ndarray)) else (w.start, w.end) for w in ws]
+            if len(ws) == len(toks): tiempos = [(w0, max(.05, w1 - w0)) for w0, w1 in ws]
             else:
                 L = [len(x) + 2 for x in toks]; tot = sum(L); acc = 0; tiempos = []
                 for x in L: tiempos.append((acc / tot * dur * .95, x / tot * dur * .95)); acc += x

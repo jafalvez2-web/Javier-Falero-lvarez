@@ -13,11 +13,11 @@ const run = (c, a, o) => { const r = spawnSync(c, a, Object.assign({ stdio: "inh
 (async () => {
   // 1) voz (se reutiliza si el texto no ha cambiado)
   const wav = path.join(TRAB, "voz.wav"), tj = path.join(TRAB, "tiempos.json"), firma = path.join(TRAB, "firma.txt");
-  const f = JSON.stringify([guion.voz, guion.frases.map(x => [x.t, x.pausa])]);
+  const f = JSON.stringify([guion.voz, guion.frases.map(x => [x.t, x.pausa]), require("crypto").createHash("md5").update(fs.readFileSync(path.join(AQUI, guion.voz && guion.voz.motor === "clon" ? "tts_clon.py" : "tts_historia.py"))).digest("hex")]);
   if (!fs.existsSync(tj) || !fs.existsSync(firma) || fs.readFileSync(firma, "utf8") !== f) {
     console.log("1) Voz");
     const clon = guion.voz && guion.voz.motor === "clon";
-    const extra = clon ? { muestra: path.resolve(path.dirname(gp), guion.voz.muestra) } : {};
+    const extra = clon ? { muestra: path.resolve(path.dirname(gp), guion.voz.muestra), cache: path.join(TRAB, "..", "clon_cache") } : {};
     run("python3", [path.join(AQUI, clon ? "tts_clon.py" : "tts_historia.py")], { input: JSON.stringify(Object.assign({ frases: guion.frases, wav, json: tj }, guion.voz, extra)), stdio: ["pipe", "inherit", "inherit"], env: Object.assign({}, process.env, { PYTHONPATH: (process.env.PYTHONPATH || "") }) });
     fs.writeFileSync(firma, f);
   }

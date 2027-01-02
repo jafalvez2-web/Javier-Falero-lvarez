@@ -3,7 +3,7 @@
    linea = salida de tts_historia.py: {frases:[{ini, fin, palabras:[{w,t,d,clave}]}], total}. */
 (function () {
   const W = 1280, H = 720;
-  const { tubo, halo, debye, radioGiro, luces, azar, suave, entre, mezcla, molPuntos } = window.TRES;
+  const { tubo, halo, debye, radioGiro, luces, azar, suave, entre, mezcla, molPuntos, construyeMol, dmax } = window.TRES;
   let G, L, R, esc, cam, ESCENA;
   const $ = s => document.querySelector(s);
 
@@ -354,6 +354,177 @@
     };
   };
 
+
+  // =====================================================================================
+  //   ESCENA «saxs_rg»: eres un átomo de la lisozima → radio de giro, despliegue, Dmax, forma
+  // =====================================================================================
+  ESCENAS.saxs_rg = function () {
+    const S = new THREE.Scene(); luces(S); S.add(new THREE.AmbientLight(0x6070a0, .6));
+    const grupos = {}; const gr = n => { const g = new THREE.Group(); g.visible = false; S.add(g); grupos[n] = g; return g; };
+    const rnd = azar(11), V = (x, y, z) => new THREE.Vector3(x, y, z), B = (T, j) => T[Math.min(j, T.length - 1)];
+    const pg = new THREE.BufferGeometry(), pp = []; for (let k = 0; k < 1500; k++) pp.push((rnd() - .5) * 3000, (rnd() - .5) * 2000, -400 - rnd() * 1500);
+    pg.setAttribute("position", new THREE.Float32BufferAttribute(pp, 3));
+    S.add(new THREE.Points(pg, new THREE.PointsMaterial({ color: 0x6d7cff, size: 2.2, transparent: true, opacity: .5 })));
+    const matT = () => new THREE.MeshStandardMaterial({ vertexColors: true, roughness: .4, metalness: .05, transparent: true, opacity: 1 });
+    function molMesh(id, grosor) { const M = molPuntos({ mol: id }), g = new THREE.Group(); M.trozos.forEach(([a, b]) => g.add(new THREE.Mesh(tubo(M.pts.slice(a, b), M.ss.slice(a, b), grosor || 1.25), matT()))); g.userData.M = M; return g; }
+    const opa = (g, o) => g.traverse(m => { if (m.material) { m.material.opacity = o; m.visible = o > .01; } });
+    const esferaT = (r, c, o) => new THREE.Mesh(new THREE.SphereGeometry(r, 48, 32), new THREE.MeshStandardMaterial({ color: c, transparent: true, opacity: o || 0, roughness: .25, depthWrite: false }));
+    const barra = (c, r) => new THREE.Mesh(new THREE.CylinderGeometry(r || .5, r || .5, 1, 12), new THREE.MeshBasicMaterial({ color: c, transparent: true, opacity: 0 }));
+    function entreDos(m, a, b) { const d = b.clone().sub(a), L = d.length(); m.position.copy(a).addScaledVector(d, .5); m.scale.set(1, Math.max(.001, L), 1); m.quaternion.setFromUnitVectors(V(0, 1, 0), d.normalize()); }
+
+    // --- GANCHO: una pelota y luego la lisozima ---
+    const gG = gr("gancho");
+    const pelota = esferaT(16, 0xff8a3d, 1); gG.add(pelota); const radP = barra(0xffffff, .5); gG.add(radP);
+    const lisG = molMesh("1LYZ"); gG.add(lisG);
+
+    // --- GALERÍA: cuatro proteínas a la misma escala ---
+    const gA = gr("galeria");
+    const gal = [["1LYZ", "Lisozima", -150], ["2HHB", "Hemoglobina", -60], ["1CLL", "Calmodulina", 45], ["1CAG", "Colágeno (trozo)", 140]].map(([id, n, x]) => { const m = molMesh(id, id === "1CAG" ? 1.2 : 1.25); m.position.x = x; gA.add(m); return { m, n }; });
+    gal[3].m.rotation.z = 1.2;
+
+    // --- la lisozima átomo a átomo ---
+    const gL = gr("lis");
+    const ML = molPuntos({ mol: "1LYZ" }), N = ML.pts.length, P0 = ML.pts.map(v => v.clone());
+    const RG0 = radioGiro(P0).rg, DM = dmax(P0), YO = DM.a, OTRO = DM.b;
+    let P1 = construyeMol({ mol: "1LYZ", tipo: "desplegada" }).pts; { const r1 = radioGiro(P1).rg; P1 = P1.map(v => v.multiplyScalar(35 / r1)); }
+    const tuboL = new THREE.Mesh(tubo(P0, ML.ss, 1.25), matT()); gL.add(tuboL);
+    const bolas = new THREE.InstancedMesh(new THREE.SphereGeometry(1.5, 14, 10), new THREE.MeshStandardMaterial({ roughness: .35 }), N); gL.add(bolas);
+    const rmax = Math.max(...P0.map(v => v.length()));
+    const colD = P0.map(v => new THREE.Color().setHSL(.62 - .62 * Math.min(1, v.length() / rmax), .85, .55)), blanco = new THREE.Color(0xdde3f5);
+    const cadG = new THREE.BufferGeometry(); cadG.setAttribute("position", new THREE.Float32BufferAttribute(new Array(N * 3).fill(0), 3));
+    const cadena = new THREE.Line(cadG, new THREE.LineBasicMaterial({ color: 0xb9c4e8, transparent: true, opacity: 0 })); gL.add(cadena);
+    const linG = new THREE.BufferGeometry(); linG.setAttribute("position", new THREE.Float32BufferAttribute(new Array(N * 6).fill(0), 3));
+    const lineas = new THREE.LineSegments(linG, new THREE.LineBasicMaterial({ color: 0xffffff, transparent: true, opacity: 0 })); gL.add(lineas);
+    const centro = new THREE.Mesh(new THREE.SphereGeometry(2.2, 20, 14), new THREE.MeshBasicMaterial({ color: 0xffffff })); gL.add(centro);
+    const haloC = halo(0xffffff, 18); gL.add(haloC);
+    const yoH = halo(0xffe27a, 16); gL.add(yoH);
+    const miLinea = barra(0xffd23f, .6); gL.add(miLinea);
+    const esfRG = esferaT(1, 0xffd23f); gL.add(esfRG);
+    const linDM = barra(0x4fb0ff, .8); gL.add(linDM);
+    const dm = new THREE.Object3D();
+    function ponAtomos(P, fCol, escala) {
+      const c = new THREE.Color();
+      for (let k = 0; k < N; k++) { dm.position.copy(P[k]); dm.scale.setScalar(k === YO ? 1.8 * escala : escala); dm.updateMatrix(); bolas.setMatrixAt(k, dm.matrix); c.copy(blanco).lerp(colD[k], fCol); if (k === YO) c.set(0xffe27a); bolas.setColorAt(k, c); }
+      bolas.instanceMatrix.needsUpdate = true; bolas.instanceColor.needsUpdate = true;
+      const a = cadG.attributes.position; P.forEach((v, k) => a.setXYZ(k, v.x, v.y, v.z)); a.needsUpdate = true;
+      const l = linG.attributes.position; P.forEach((v, k) => { l.setXYZ(2 * k, 0, 0, 0); l.setXYZ(2 * k + 1, v.x, v.y, v.z); }); l.needsUpdate = true;
+    }
+    const mezclaP = u => P0.map((v, k) => v.clone().lerp(P1[k], u));
+
+    // --- PESA: lisozima frente a calmodulina ---
+    const gP = gr("pesa");
+    const pes = [["1LYZ", -70], ["1CLL", 60]].map(([id, x]) => { const m = molMesh(id); m.position.x = x; gP.add(m); const M = m.userData.M, r = radioGiro(M.pts).rg, d = dmax(M.pts); const e = esferaT(r, 0xffd23f); e.position.x = x; gP.add(e); const l = barra(0x4fb0ff, .8); gP.add(l); entreDos(l, M.pts[d.a].clone().add(V(x, 0, 0)), M.pts[d.b].clone().add(V(x, 0, 0))); return { m, e, l, x, r, d }; });
+
+    // --- COCIENTE: esfera, lisozima y colágeno ---
+    const gQ = gr("cociente");
+    const esfQ = esferaT(18, 0xffb347, .9); esfQ.position.x = -120; gQ.add(esfQ);
+    const lisQ = molMesh("1LYZ"); gQ.add(lisQ);
+    const colQ = molMesh("1CAG", 1.2); colQ.position.x = 125; colQ.rotation.z = 1.2; gQ.add(colQ);
+
+    return function (t, P) {
+      Object.values(grupos).forEach(g => g.visible = false); ocultaTags(); $("#titulo").style.opacity = 0;
+      const lt = P.lt, T = P.T; cam.fov = 40;
+      switch (P.p) {
+        case "gancho": {
+          gG.visible = true; lisG.rotation.set(.3, lt * .25, 0); pelota.rotation.y = lt * .3;
+          const pM = entre(lt, B(T, 2), 1.2); pelota.material.opacity = 1 - pM; pelota.visible = pM < 1; opa(lisG, pM);
+          radP.material.opacity = entre(lt, B(T, 1) + .6, .4) * (1 - pM); entreDos(radP, V(0, 0, 0), V(16, 0, 0).applyAxisAngle(V(0, 1, 0), -.5));
+          tag("r", V(8, 4, 8), "radio", radP.material.opacity, "");
+          cam.position.set(Math.sin(lt * .1) * 20, 10, mezcla(140, 90, suave(lt / 8))); cam.lookAt(0, 0, 0);
+          break;
+        }
+        case "galeria": {
+          gA.visible = true;
+          gal.forEach((g, k) => { const a = k === 0 ? entre(lt, .2, .6) : entre(lt, B(T, k + 1) - .2, .6); opa(g.m, a); g.m.rotation.y = .4 + lt * .2; tag("g" + k, V(g.m.position.x, -62, 0), g.n, a * (k === 0 ? 1 : 1), k === 3 ? "azul" : "blanco"); });
+          const foco = [0, 0, 1, 2, 3, -1][Math.min(T.findIndex((x, j) => j + 1 >= T.length || lt < T[j + 1]), 5)];
+          const cx = foco < 0 ? 0 : mezcla(0, gal[foco].m.position.x, .35);
+          cam.position.set(cx, 20, 360); cam.lookAt(cx, 0, 0);
+          if (lt > B(T, 5)) tag("f", V(0, 75, 0), "FORMA → FUNCIÓN", entre(lt, B(T, 5) + .5, .5), "");
+          break;
+        }
+        case "atomo": {
+          gL.visible = true; const pT = 1 - entre(lt, .5, 1.5); tuboL.material.opacity = .25 + .75 * pT;
+          ponAtomos(P0, entre(lt, B(T, 4), 1), 1 - pT * .6); cadena.material.opacity = 0; lineas.material.opacity = 0; esfRG.material.opacity = 0; linDM.material.opacity = 0;
+          const pc = entre(lt, B(T, 2), .5); centro.visible = haloC.visible = pc > 0; haloC.material.opacity = pc;
+          yoH.position.copy(P0[YO]); yoH.material.opacity = entre(lt, B(T, 1), .5);
+          miLinea.material.opacity = entre(lt, B(T, 3), .5); entreDos(miLinea, V(0, 0, 0), P0[YO].clone().multiplyScalar(Math.min(1, (lt - B(T, 3)) / .8 + .001)));
+          tag("tu", P0[YO].clone().add(V(0, 5, 0)), "TÚ", entre(lt, B(T, 1), .5));
+          tag("c", V(0, -6, 0), "centro", pc * (1 - entre(lt, B(T, 4), .5)), "blanco");
+          tag("ri", P0[YO].clone().multiplyScalar(.5).add(V(0, 4, 0)), "r i = " + P0[YO].length().toFixed(0) + " Å", miLinea.material.opacity, "azul");
+          const yo = P0[YO].clone(), fc = entre(lt, B(T, 1) - .3, 2.5) * (1 - entre(lt, B(T, 3) + .5, 2));
+          const cA = V(Math.sin(lt * .08) * 30, 20, 95), cB = yo.clone().multiplyScalar(1.6).add(V(10, 8, 20));
+          cam.position.copy(cA.lerp(cB, fc)); cam.lookAt(V(0, 0, 0).lerp(yo, fc * .8));
+          break;
+        }
+        case "lineas": {
+          gL.visible = true; tuboL.material.opacity = .15; ponAtomos(P0, 1, .6); centro.visible = haloC.visible = true; haloC.material.opacity = 1;
+          const pL = entre(lt, .3, 1.5); lineas.material.opacity = .5 * pL * (B(T, 1) < lt && lt < B(T, 2) ? .7 + .3 * Math.sin(lt * 9) : 1);
+          miLinea.material.opacity = 1; entreDos(miLinea, V(0, 0, 0), P0[YO]); yoH.material.opacity = 1; yoH.position.copy(P0[YO]);
+          const pR = entre(lt, B(T, 2), 1.5); esfRG.material.opacity = .3 * pR; esfRG.scale.setScalar(RG0 * suave(pR)); lineas.material.opacity *= 1 - .6 * pR;
+          tag("rg", V(0, RG0 + 4, 0), "RG = 14 Å", entre(lt, B(T, 2) + .8, .5), "");
+          tag("tu", P0[YO].clone().add(V(0, 5, 0)), "TÚ (lejos: pesas más)", entre(lt, B(T, 4), .5) * (1 - entre(lt, B(T, 5), .5)));
+          tag("cu", V(-30, 32, 0), "√( media de r i² )", entre(lt, B(T, 1) + .5, .5) * (1 - entre(lt, B(T, 3), .5)), "azul");
+          cam.position.set(Math.sin(lt * .1) * 95, 25, Math.cos(lt * .1) * 95); cam.lookAt(0, 0, 0);
+          break;
+        }
+        case "despliega": {
+          gL.visible = true; tuboL.material.opacity = 0; tuboL.visible = false;
+          const u = suave(entre(lt, .6, 6)), Pu = mezclaP(u); ponAtomos(Pu, 1, .7); cadena.material.opacity = .8; lineas.material.opacity = 0; miLinea.material.opacity = 1; entreDos(miLinea, V(0, 0, 0), Pu[YO]);
+          yoH.position.copy(Pu[YO]); yoH.material.opacity = 1; centro.visible = true; haloC.material.opacity = 1;
+          const rgU = radioGiro(Pu).rg; esfRG.scale.setScalar(rgU); esfRG.material.opacity = .22;
+          tag("rg", V(0, rgU + 5, 0), "RG = " + rgU.toFixed(0) + " Å", 1, "");
+          tag("tu", Pu[YO].clone().add(V(0, 5, 0)), "TÚ", 1);
+          const d = mezcla(95, 230, u); cam.position.set(Math.sin(lt * .08) * d * .3, 30, d); cam.lookAt(0, 0, 0);
+          if (lt > B(T, 4)) tag("des", V(0, -rgU - 12, 0), "DESNATURALIZADA", entre(lt, B(T, 4) + .4, .4), "rojo");
+          break;
+        }
+        case "dmax": {
+          gL.visible = true; const u = 1 - suave(entre(lt, 0, 1.8)), Pu = mezclaP(u); ponAtomos(Pu, 1, .8); cadena.material.opacity = .5 * u;
+          tuboL.visible = true; tuboL.material.opacity = .35 * (1 - u); lineas.material.opacity = 0; miLinea.material.opacity = 0;
+          const r = radioGiro(Pu).rg; esfRG.scale.setScalar(r); esfRG.material.opacity = .15 * (1 - entre(lt, B(T, 1), .5));
+          yoH.position.copy(Pu[YO]); yoH.material.opacity = 1; centro.visible = false; haloC.material.opacity = 0;
+          const pD = entre(lt, B(T, 1) + .4, 1.5); linDM.material.opacity = pD > 0 ? 1 : 0; entreDos(linDM, Pu[YO], Pu[YO].clone().lerp(Pu[OTRO], Math.max(.001, suave(pD))));
+          tag("tu", Pu[YO].clone().add(V(0, 5, 0)), "TÚ", 1);
+          tag("ot", Pu[OTRO].clone().add(V(0, -6, 0)), "el más lejano", entre(lt, B(T, 1) + 1.5, .4), "azul");
+          tag("dm", Pu[YO].clone().lerp(Pu[OTRO], .5).add(V(0, 8, 0)), "Dmax = 44 Å", entre(lt, B(T, 2) + .4, .4), "azul");
+          cam.position.set(Math.sin(lt * .07 + .4) * 110, 20, Math.cos(lt * .07 + .4) * 110); cam.lookAt(0, 0, 0);
+          break;
+        }
+        case "pesa": {
+          gP.visible = true;
+          pes.forEach((q, k) => { const a = k === 0 ? 1 : entre(lt, .3, .8); opa(q.m, a); q.m.rotation.y = .3 + lt * .15 * (k ? 1 : -1); q.e.rotation.copy(q.m.rotation);
+            const pR = entre(lt, B(T, 2), .8); q.e.material.opacity = .25 * pR; q.e.scale.setScalar(1); q.e.position.x = q.x;
+            q.l.material.opacity = pR; q.l.visible = false; // la línea se recoloca con la rotación
+            tag("n" + k, V(q.x, -58, 0), k ? "Calmodulina · 144 residuos" : "Lisozima · 129 residuos", a, "blanco");
+            tag("v" + k, V(q.x, q.r + 8, 0), `RG ${q.r.toFixed(0)} Å · Dmax ${q.d.d.toFixed(0)} Å`, pR, k ? "rojo" : ""); });
+          cam.position.set(0, 20, 300); cam.lookAt(0, 0, 0);
+          if (lt > B(T, 3)) tag("rep", V(0, 80, 0), "cómo se reparte la masa", entre(lt, B(T, 3) + .5, .5), "azul");
+          break;
+        }
+        case "cociente": {
+          gQ.visible = true; lisQ.rotation.y = lt * .2; colQ.rotation.y = lt * .15; esfQ.material.opacity = .9;
+          const a2 = entre(lt, B(T, 2), .5), a3 = entre(lt, B(T, 3), .5), a4 = entre(lt, B(T, 4), .5);
+          opa(lisQ, .15 + .85 * a3); opa(colQ, .15 + .85 * a4); esfQ.material.opacity = .15 + .75 * a2;
+          tag("q1", V(-120, -40, 0), "esfera: 2,6", a2, "");
+          tag("q2", V(0, -45, 0), "≈ 3 → globular", a3, "blanco");
+          tag("q3", V(125, -62, 0), "≫ 3 → alargada", a4, "rojo");
+          tag("fr", V(0, 65, 0), "Dmax / RG", entre(lt, B(T, 1), .5), "azul");
+          if (lt > B(T, 5)) { lisQ.scale.setScalar(1 + .12 * Math.sin((lt - B(T, 5)) * 5)); tag("lg", V(0, 45, 0), "+ ligando → cambia RG", entre(lt, B(T, 5) + .4, .4), ""); } else lisQ.scale.setScalar(1);
+          cam.position.set(0, 20, 330); cam.lookAt(0, 0, 0);
+          break;
+        }
+        case "final": {
+          gL.visible = true; tuboL.visible = true; tuboL.material.opacity = .3; ponAtomos(P0, 1, .6); cadena.material.opacity = 0; lineas.material.opacity = .15; miLinea.material.opacity = 0; linDM.material.opacity = 0;
+          esfRG.scale.setScalar(RG0); esfRG.material.opacity = .25; centro.visible = true; yoH.material.opacity = 0;
+          cam.position.set(Math.sin(lt * .1) * 120, 15, Math.cos(lt * .1) * 120); cam.lookAt(0, 0, 0);
+          $("#titulo").style.opacity = entre(lt, .2, .6); $("#titulo").style.transform = `scale(${(1.15 - .15 * suave(lt / .8)).toFixed(3)})`;
+          break;
+        }
+      }
+      cam.updateProjectionMatrix(); R.render(S, cam);
+    };
+  };
+
   window.inicia = function (guion, linea) {
     G = guion; L = linea;
     R = new THREE.WebGLRenderer({ canvas: $("#gl"), antialias: true, preserveDrawingBuffer: true });
@@ -361,6 +532,7 @@
     cam = new THREE.PerspectiveCamera(40, W / H, .5, 6000);
     ESCENA = ESCENAS[guion.escena]();
     $("#marca").textContent = guion.marca || "";
+    if (guion.titulo) { $("#titulo .g").textContent = guion.titulo.g; $("#titulo .s").textContent = guion.titulo.s || ""; if (guion.titulo.tam) $("#titulo .g").style.fontSize = guion.titulo.tam + "px"; }
     return document.fonts.ready;
   };
   window.situa = function (t) {

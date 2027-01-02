@@ -1,0 +1,187 @@
+{
+ "nombre": "saxs_historia_rg",
+ "marca": "SAXS · Tema 4 · 2",
+ "voz": {
+  "motor": "clon",
+  "muestra": "audio/voz_muestra.wav",
+  "velocidad_clon": 1.0
+ },
+ "escena": "saxs_rg",
+ "titulo": {
+  "g": "RADIO DE GIRO",
+  "s": "Lo lejos que están, de media, los átomos del centro",
+  "tam": 130
+ },
+ "frases": [
+  {
+   "t": "¿Cuánto mide una *proteína*?",
+   "plano": "gancho"
+  },
+  {
+   "t": "Con una pelota es fácil. Mides su *radio*. Y ya está."
+  },
+  {
+   "t": "Pero una proteína no es una pelota. Tiene *entrantes y salientes*."
+  },
+  {
+   "t": "Mira estas cuatro. Proteínas *reales*. Todas a la *misma escala*.",
+   "plano": "galeria"
+  },
+  {
+   "t": "La lisozima. Una bolita *compacta*."
+  },
+  {
+   "t": "La hemoglobina. Cuatro cadenas. Más *grande*."
+  },
+  {
+   "t": "La calmodulina. Casi la misma masa que la lisozima… pero con forma de *pesa*."
+  },
+  {
+   "t": "Y el colágeno. Un *bastón*. Largo y delgado."
+  },
+  {
+   "t": "¿Por qué importa? Porque la forma va ligada a la *función*."
+  },
+  {
+   "t": "Ahora, entra en la lisozima.",
+   "plano": "atomo",
+   "pausa": 0.7
+  },
+  {
+   "t": "Eres un *átomo*. Un carbono alfa, en la superficie."
+  },
+  {
+   "t": "Ahí está el *centro* de la molécula."
+  },
+  {
+   "t": "Tu distancia al centro: *r sub i*.",
+   "hud": {
+    "et": "r i",
+    "v": "22 Å"
+   }
+  },
+  {
+   "t": "Estás lejos. Por eso te pintan de *rojo*. Los de dentro, de *azul*."
+  },
+  {
+   "t": "Ahora, todos los átomos miden su distancia.",
+   "plano": "lineas"
+  },
+  {
+   "t": "Cada una se eleva al *cuadrado*. Se hace la *media*. Y se saca la *raíz*."
+  },
+  {
+   "t": "Eso es el *radio de giro*.",
+   "hud": {
+    "et": "RG",
+    "v": "14 Å"
+   },
+   "pausa": 0.8
+  },
+  {
+   "t": "Lo lejos que están, de media, los átomos del centro."
+  },
+  {
+   "t": "¿Por qué al cuadrado? Para que pesen más los *lejanos*. Como tú."
+  },
+  {
+   "t": "Catorce ångströms. Lo normal para una proteína globular de *quince kilodalton*."
+  },
+  {
+   "t": "Y ahora… la proteína se *despliega*.",
+   "plano": "despliega",
+   "pausa": 0.8
+  },
+  {
+   "t": "La cadena se abre. Y tú te alejas del centro."
+  },
+  {
+   "t": "El radio de giro se *dispara*. De catorce… a *treinta y cinco*.",
+   "hud": {
+    "et": "RG",
+    "v": "35 Å"
+   }
+  },
+  {
+   "t": "Los mismos átomos. La misma masa. Pero mucho más *grande*."
+  },
+  {
+   "t": "Así ve el SAXS que una proteína se ha *desnaturalizado*.",
+   "pausa": 0.8
+  },
+  {
+   "t": "Vuelve a plegarte. Queda un segundo número.",
+   "plano": "dmax"
+  },
+  {
+   "t": "Busca el átomo más lejano de ti. Al otro extremo."
+  },
+  {
+   "t": "Esa distancia es la *Dmax*. La longitud de punta a punta.",
+   "hud": {
+    "et": "Dmax",
+    "v": "44 Å"
+   }
+  },
+  {
+   "t": "Ahora compara la lisozima con la *calmodulina*.",
+   "plano": "pesa"
+  },
+  {
+   "t": "Ciento veintinueve residuos contra ciento cuarenta y cuatro. Casi la misma *masa*."
+  },
+  {
+   "t": "Pero la calmodulina tiene forma de pesa. Radio de giro y Dmax mucho *mayores*.",
+   "hud": {
+    "et": "RG",
+    "v": "22 Å"
+   }
+  },
+  {
+   "t": "El SAXS no solo pesa la proteína. Te dice cómo está *repartida* la masa.",
+   "pausa": 0.8
+  },
+  {
+   "t": "Pero fíjate en una cosa.",
+   "plano": "cociente",
+   "pausa": 0.7,
+   "clima": true
+  },
+  {
+   "t": "Divide la Dmax entre el radio de giro."
+  },
+  {
+   "t": "En una esfera maciza sale *dos coma seis*.",
+   "hud": {
+    "et": "Dmax/RG",
+    "v": "2,6"
+   }
+  },
+  {
+   "t": "Hasta más o menos tres: *globular*. Como la lisozima."
+  },
+  {
+   "t": "Mucho más: *alargada*, con varios dominios… o desordenada."
+  },
+  {
+   "t": "Y si el radio de giro cambia al añadir un ligando… la proteína ha cambiado de *forma*.",
+   "pausa": 0.9
+  },
+  {
+   "t": "Eso es el *radio de giro*.",
+   "plano": "final"
+  }
+ ],
+ "musica": {
+  "archivo": "audio/musica_referencia.wav",
+  "corte": [
+   80.6,
+   82.2
+  ],
+  "fin": 104.6,
+  "bucle": 40,
+  "pulso": 0.4185,
+  "silencio": 1.8,
+  "volumen": 1.7
+ }
+}
