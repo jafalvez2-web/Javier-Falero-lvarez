@@ -359,6 +359,10 @@ Si **no hay estructura**, se puede construir un modelo «desde cero» (**ab init
 
 # 10.Resumen: cómo leer una figura de SAXS en el examen <span class="bx">· base para el examen</span>
 
+### Fundamento para ponerlo en el examen
+
+> **Fundamento del SAXS.** La **dispersión de rayos X a bajo ángulo** ilumina con rayos X una **disolución** de la macromolécula (sin cristalizar) y mide la **intensidad dispersada de forma elástica** (sin cambio de λ) a ángulos muy pequeños. Los rayos X los dispersan los **electrones**, y la señal procede del **contraste** de densidad electrónica entre la molécula y el disolvente, por lo que se **resta el tampón** medido por separado. Como las moléculas **giran al azar**, la señal se **promedia** en todas las orientaciones y da información de **baja resolución** (tamaño y forma global). Se representa **I(q) frente a q = 4π·senθ/λ** (2θ es el ángulo de dispersión): **q pequeño corresponde a distancias grandes** (d ≈ 2π/q). La intensidad extrapolada a q = 0, **I(0)**, es proporcional a la **concentración (en mg/mL) por la masa**, por lo que **I(0)/c ∝ M** y da el **estado de oligomerización**. La **gráfica de Guinier** (ln I frente a q², válida para q·R<sub>G</sub> < 1,3) es una **recta** cuya **pendiente = −R<sub>G</sub>²/3** da el **radio de giro** y cuyo corte da I(0); si se curva hacia arriba a q bajo, hay **agregados**. La **gráfica de Kratky** (q²·I frente a q) distingue una proteína **plegada** (campana que vuelve a bajar) de una **desordenada** (meseta o subida). La **función de distribución de distancias P(r)** da la **D<sub>max</sub>** y la **forma** (campana simétrica = globular; cola larga = alargada; varias jorobas = dominios). Finalmente, la curva se puede **comparar con estructuras** conocidas (χ²) o usar para construir **modelos ab initio** de baja resolución.
+
 ## 10.1 Lo que te da cada gráfica
 
 | Gráfica | Ejes | Qué te dice |

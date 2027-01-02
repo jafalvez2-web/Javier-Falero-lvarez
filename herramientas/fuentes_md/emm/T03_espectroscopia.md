@@ -71,7 +71,7 @@ El **coeficiente de extinción ε** dice **cuánto absorbe** una sustancia a cad
 
 # 3.Los cromóforos de las proteínas <span class="bx">· base para el examen</span>
 
-Un **cromóforo** es el trozo de la molécula que absorbe la luz. En una proteína hay tres tipos:
+Un **cromóforo** es el trozo de la molécula que absorbe la luz. En una proteína hay tres tipos: el **enlace peptídico** (apartado 3.1), los **aminoácidos aromáticos** (apartado 3.2) y los **grupos prostéticos y ligandos** (apartado 3.3).
 
 ## 3.1 El enlace peptídico (UV lejano, < 240 nm)
 
@@ -120,6 +120,10 @@ La **histidina** no es un cromóforo en las proteínas, salvo cuando forma **rad
 [[IMG img/emm03/t3_gfp.jpg 60%]]
 <p class="cap">GFP (PDB 1EMA): un barril β de 11 hebras con el cromóforo (esferas) protegido en el centro. El cromóforo se forma solo, por ciclación de tres residuos de la propia cadena (Ser-Tyr-Gly).</p>
 
+### Fundamento para ponerlo en el examen
+
+> **Fundamento de la espectroscopia de absorción UV-Vis.** Cuando la luz atraviesa una disolución, las moléculas absorben los fotones cuya energía coincide con una **transición electrónica**, y la luz transmitida disminuye de forma exponencial. La **absorbancia**, A = −log(I/I₀), sigue la **ley de Lambert-Beer**: **A = ε·c·l**, donde **ε** es el **coeficiente de extinción molar** (propio de cada sustancia y de su entorno, y dependiente de λ), **c** la concentración y **l** el camino óptico. En las proteínas absorben el **enlace peptídico** (UV lejano, < 240 nm), los **aromáticos** (Trp y Tyr, máximo a **280 nm**) y los **grupos prostéticos** (como el hemo, en el visible). Midiendo la **A₂₈₀** y con el **ε₂₈₀** calculado a partir del número de Trp, Tyr y cistinas se obtiene la **concentración** de la proteína. La ley solo vale si no hay **dispersión** por agregados (que falsea la absorbancia) y a absorbancias no muy altas, donde la relación es lineal.
+
 # 4.Fluorescencia <span class="ex">· ha caído en examen</span>
 
 ## 4.1 Qué pasa después de absorber: el diagrama de Jablonski
@@ -154,14 +158,14 @@ Los tres aromáticos fluorescen en el UV:
 | Tyr | 303 | 0,14 | 0,20 | 3,2 % |
 | Phe | 282 | 0,04 | 0,08 | 3,9 % |
 
+[[IMG img/emm03/d16.jpg 60%]]
+<p class="cap">El rendimiento cuántico depende del entorno; tabla de λmax, Φ<sub>F</sub>, brillo y abundancia de los aromáticos.</p>
+
 El **brillo** de un fluoróforo es lo que absorbe (ε) por la fracción que reemite (Φ<sub>F</sub>). El Trp brilla **unas 5 veces más que la Tyr** y 14 veces más que la Phe, así que **la fluorescencia de una proteína es, en la práctica, la de sus Trp**. Además, en las proteínas la Tyr suele estar apagada y, si hay Trp cerca, le cede su energía. Truco de laboratorio: excitando a **295 nm** (en vez de a 280) solo se excita el Trp, porque la Tyr ya no absorbe ahí.
 
 Un detalle práctico: la intensidad de fluorescencia **baja al calentar** aunque la proteína no cambie, porque con más temperatura el Trp excitado pierde más energía por choques. Por eso, al seguir un desplegamiento térmico, es mejor fijarse en el **desplazamiento del máximo** (o en el cociente entre la emisión a 350 y a 330 nm) que en la intensidad a una sola longitud de onda.
 
 Que haya **pocos Trp** (1,4 %) es una ventaja: una proteína tiene 1, 2 o pocos más, así que cada uno es un **chivato** de **su zona concreta** de la proteína.
-
-[[IMG img/emm03/d16.jpg 60%]]
-<p class="cap">El rendimiento cuántico depende del entorno; tabla de λmax, Φ<sub>F</sub>, brillo y abundancia de los aromáticos.</p>
 
 ## 4.3 Por qué la fluorescencia del Trp «siente» el plegamiento <span class="ex">· ha caído en examen</span>
 
@@ -185,6 +189,10 @@ En tres frases: **el rendimiento cuántico depende del entorno del residuo**, po
 
 [[IMG img/emm03/d15.jpg 60%]]
 <p class="cap">Espectros de absorción (a–c) y de emisión (e–g) del Trp a pH 2, 7 y 12, con el desplazamiento de Stokes.</p>
+
+### Fundamento para ponerlo en el examen
+
+> **Fundamento de la fluorescencia intrínseca.** Una molécula que absorbe un fotón pasa a un **estado electrónico excitado** (S₁); pierde parte de la energía como calor (relajación vibracional) y vuelve al estado fundamental **emitiendo un fotón de menor energía**, es decir, de **mayor longitud de onda** (**desplazamiento de Stokes**). La fracción de moléculas que emiten es el **rendimiento cuántico (Φ<sub>F</sub>)**, que depende de los caminos no radiativos que compiten con la emisión y, por tanto, del **entorno**. En las proteínas, la fluorescencia procede casi toda del **Trp** (el más brillante; se excita selectivamente a **295 nm** y emite a **330–350 nm**). Su **λ<sub>max</sub>** depende de la **polaridad** del entorno: un Trp **enterrado** en el núcleo hidrofóbico emite hacia el **azul** (~330 nm) y uno **expuesto al agua**, hacia el **rojo** (~350 nm). Su **intensidad** depende de los grupos cercanos que lo **apagan** (*quenching*). Por eso, la fluorescencia del Trp es sensible al **plegamiento**, a los **cambios conformacionales** y a la **unión de ligandos** cerca de él: al desplegarse, el máximo se desplaza al rojo y la intensidad puede subir o bajar.
 
 ## 4.4 Para qué se usa en el examen <span class="ex">· ha caído en examen</span>
 
@@ -349,6 +357,10 @@ Otras sondas que conviene conocer: el **ANS**, que casi no fluoresce en agua y b
 
 **Limitación:** la reconstrucción de la proteína fluorescente es **prácticamente irreversible** y tarda en madurar, así que el BiFC dice **si** dos proteínas se encuentran, pero **no** sirve para medir afinidades ni para seguir la disociación.
 
+### Fundamento para ponerlo en el examen
+
+> **Fundamento de las sondas extrínsecas y del BiFC.** Cuando la proteína no tiene un Trp en la zona de interés, se **une covalentemente un fluoróforo** artificial en un sitio concreto (por ejemplo, una **maleimida** que reacciona con el –SH de una **Cys** única), y su emisión informa del entorno de ese punto. Otras sondas no se unen covalentemente: el **ANS** fluoresce al unirse a **parches hidrofóbicos expuestos** (glóbulos fundidos, intermediarios) y la **tioflavina T**, al unirse a **fibras amiloides**. En el **BiFC** (complementación bimolecular de la fluorescencia), una **proteína fluorescente se divide en dos mitades** no fluorescentes, cada una **fusionada** a una de las dos proteínas estudiadas: si estas **interaccionan**, las mitades se acercan, la proteína fluorescente **se reconstruye y emite**. Así se detecta la interacción en células, pero como la reconstrucción es **prácticamente irreversible**, no sirve para medir afinidades.
+
 ## 4.6 FRET: una regla para medir distancias <span class="ex">· ha caído en examen</span>
 
 Si tienes dos fluoróforos muy cerca, el primero (el **donador**, D) puede pasarle su energía de excitación al segundo (el **aceptor**, A) **sin emitir ningún fotón**: es una transferencia «por resonancia», parecida a cuando haces sonar un diapasón y otro igual que está al lado empieza a vibrar. Entonces, aunque solo excites al donador, **emite el aceptor**. Es la **transferencia de energía de resonancia de Förster (FRET)**.
@@ -397,6 +409,10 @@ Las gráficas de los dos primeros requisitos:
 <div class="examen" markdown="1">
 📌 **Ha salido en examen.** Protimosina α e histona H1: histogramas de eficiencia de smFRET y fracción unida frente a [H1], requisitos de la muestra y controles (**EX-3**). Para practicar: **P2**.
 </div>
+
+### Fundamento para ponerlo en el examen
+
+> **Fundamento del FRET.** La **transferencia de energía de resonancia de Förster** es un proceso **no radiativo** por el que un fluoróforo **donador** excitado cede su energía a un fluoróforo **aceptor** cercano, mediante un acoplamiento entre sus **dipolos**: al excitar solo al donador, su emisión **disminuye** y **aparece la emisión del aceptor**. Requiere: (1) **solapamiento** entre el **espectro de emisión del donador** y el **de absorción del aceptor**; (2) **distancia corta**, menor de ~10 nm; y (3) una **orientación** favorable de los dipolos. La **eficiencia** depende de la **sexta potencia de la distancia**: **E = 1/[1 + (r/R₀)⁶]**, donde **R₀** (radio de Förster, 2–6 nm) es la distancia a la que E = 50 %. Por eso funciona como una **regla espectroscópica** de **2 a 10 nm**, que permite saber si dos moléculas **se unen**, medir **distancias intramoleculares** y seguir **cambios conformacionales** (compactación o expansión). En el **FRET de molécula única (smFRET)**, con una muestra **muy diluida** y un microscopio confocal, se mide la eficiencia de **cada molécula** por separado: el **histograma de eficiencias** muestra un pico por **población** (su posición da la distancia y su área, la fracción de moléculas), lo que permite calcular fracciones unidas y **K<sub>D</sub>** incluso a concentraciones picomolares.
 
 ### Qué verás según cómo esté la proteína
 
@@ -520,6 +536,10 @@ El primer mínimo de la hélice se da a **208–209 nm**; las dos cifras valen.
 📌 **Ha salido en examen.** Enero 2026, 1.2: CD en el UV lejano de la apotransferrina con CTAB (**EX-1**). Protimosina α: fracción plegada por CD a 222 nm (**EX-3**). Colágeno: CD a 225 nm frente a T (**EX-5**). CD y fluorescencia con T<sub>m</sub> distintas (**EX-4**). Para practicar: **P3, P4 y P5**.
 </div>
 
+### Fundamento para ponerlo en el examen
+
+> **Fundamento del dicroísmo circular.** El CD mide la **diferencia de absorción** entre la luz **polarizada circularmente a la izquierda y a la derecha**, **ΔA = A<sub>L</sub> − A<sub>R</sub>**, que solo es distinta de cero en moléculas **quirales** y solo a las longitudes de onda a las que la molécula **absorbe**. Se expresa como **elipticidad (θ)**, en mdeg, o, normalizada por la concentración, el camino óptico y el número de residuos, como **elipticidad molar por residuo** ([θ]). Las proteínas son quirales por sus **Cα** y por sus **estructuras secundarias** ordenadas (la hélice α es dextrógira). En el **UV lejano (190–250 nm)** absorben los **enlaces peptídicos**, y su ordenación en la cadena da un espectro característico de cada **estructura secundaria**: la **hélice α** tiene un máximo a ~190 nm y **dos mínimos a 208 y 222 nm**; la **lámina β**, un mínimo a **~217 nm**; y el **ovillo desordenado**, un mínimo intenso a **~200 nm**. El espectro de una proteína es una combinación de ellos, y por **deconvolución** se estima el porcentaje de cada estructura. Siguiendo la señal a **222 nm** frente a la temperatura o a un desnaturalizante se obtiene la **curva de desnaturalización** y la **T<sub>m</sub>**. La muestra debe ser **pura**, de concentración conocida, sin agregados y en un tampón **transparente** en el UV lejano, restando el blanco.
+
 ### Qué verás según cómo esté la proteína
 
 [[IMG img/emm03/c3_cd_casos1.jpg 92%]]
@@ -578,6 +598,10 @@ Lo mismo pasa con un **grupo prostético** que absorba en el visible, como el **
 - **Medir el tampón solo** (con el ligando, si lo hay) y **restarlo**: es el «Only CTAB» de Enero 2026.
 </div>
 
+### Fundamento para ponerlo en el examen
+
+> **Fundamento del CD en el UV cercano.** Entre **250 y 320 nm** absorben las cadenas laterales **aromáticas** (Trp, Tyr, Phe) y los **puentes disulfuro**. Libres en disolución casi no dan CD, pero en una proteína **plegada** quedan **fijos en un entorno quiral y rígido** y dan bandas finas características. Por eso el espectro en el UV cercano es una **huella de la estructura terciaria**: si la proteína pierde el empaquetamiento (por ejemplo, en un **glóbulo fundido**, que conserva la estructura secundaria), esas bandas **desaparecen** aunque el CD en el UV lejano se mantenga. Del mismo modo, un **grupo prostético** que absorbe en el visible (como el **hemo**) da CD cuando está dentro de la proteína, y su señal informa de su **entorno**.
+
 # 6.Espectroscopia infrarroja (IR) <span class="nx">· no ha caído</span>
 
 ## 6.1 El enlace como un muelle
@@ -629,6 +653,10 @@ Además está la tensión **N–H** (≈ 3290–3300 cm⁻¹ en hélice y lámin
 
 **IR frente a CD:** el CD es mejor para la **hélice α**; el IR es mejor para la **lámina β** y funciona con muestras que el CD no admite (**agregados, fibras amiloides, membranas, sólidos**). El **FTIR-2D** (correlación bidimensional) sirve para ver **en qué orden** cambian las distintas bandas en una transición.
 
+### Fundamento para ponerlo en el examen
+
+> **Fundamento de la espectroscopia infrarroja.** La radiación **infrarroja** excita las **vibraciones de los enlaces** (tensión y deformación); cada enlace vibra, como un muelle, a una frecuencia que depende de su **constante de fuerza** y de las **masas** de los átomos, y solo absorbe si la vibración **cambia el momento dipolar**. Los espectros se expresan en **número de onda (cm⁻¹)**. En las proteínas, la banda más informativa es la **amida I (1600–1700 cm⁻¹)**, debida sobre todo a la **tensión del C=O** del enlace peptídico. Su frecuencia depende de los **puentes de hidrógeno** del C=O y del **acoplamiento** entre enlaces peptídicos vecinos, que son distintos en cada **estructura secundaria**: **hélice α ~1650–1658 cm⁻¹**, **lámina β ~1620–1640 cm⁻¹** (con una banda adicional a ~1688 cm⁻¹ si es antiparalela) y **ovillo ~1675 cm⁻¹**. Por eso da la **estructura secundaria**, sobre todo la **lámina β**, y funciona con muestras que el CD no admite (**agregados, fibras amiloides, membranas, sólidos**). Como el agua absorbe hacia 1640 cm⁻¹, se mide en **D₂O** o en capas muy finas.
+
 # 7.Absorción de rayos X (XAS): solo lo justo <span class="nx">· solo leer</span>
 
 Esta técnica **no ha caído nunca**.
@@ -647,6 +675,10 @@ Un fotón de rayos X con la energía justa **arranca un electrón de una capa in
 <p class="cap">Lo que «ve» el XAS: el entorno del metal. Plastocianina (PDB 1PLC), con el Cu (esfera) unido a His37, Cys84, His87 y Met92. El EXAFS daría cuántos ligandos tiene (N = 4) y a qué distancia está cada uno; el XANES, si el cobre es Cu⁺ o Cu²⁺.</p>
 
 **Pros:** información **local de alta resolución** del entorno del metal, en **cualquier estado** (disolución, polvo, cristales) y permite análisis cinéticos. **Contras:** difícil de interpretar, solo ve el entorno del metal y necesita un **sincrotrón**.
+
+### Fundamento para ponerlo en el examen
+
+> **Fundamento del XAS.** La **espectroscopia de absorción de rayos X** usa rayos X de un **sincrotrón** con la energía justa para **arrancar un electrón de una capa interna** (K, L o M) de un átomo concreto, normalmente el **metal** de una metaloproteína. El **fotoelectrón** sale como una onda que **rebota en los átomos vecinos** y **interfiere** con la onda saliente, lo que modula la absorción. En la región **XANES**, cerca del umbral, la **posición del umbral** da el **estado de oxidación** del metal y el pre-pico, su **geometría** de coordinación. En la región **EXAFS**, a energías mayores, la transformada de Fourier da una distribución radial de la que se obtienen el **número de ligandos**, sus **distancias** al metal con gran precisión y el **desorden**. Da información **local de alta resolución** del entorno del metal en cualquier estado de la muestra (disolución, polvo, cristal).
 
 # 8.Chuleta: qué técnica para qué pregunta
 

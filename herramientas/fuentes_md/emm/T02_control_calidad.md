@@ -72,6 +72,10 @@ Para responder a cada pregunta hay técnicas de **baja resolución** (rápidas y
 
 <p class="cap">Dos proteínas reales de masa parecida (≈ 30 kDa), a la misma escala: la anhidrasa carbónica (azul) es globular; la tropomiosina (roja) es una hélice larguísima. Al girar en el agua, cada una barre la esfera dibujada alrededor (su radio hidrodinámico): la de la tropomiosina es mucho mayor, así que sale antes (pico rojo) y el calibrado le asigna una masa que no tiene.</p>
 
+### Fundamento para ponerlo en el examen
+
+> **Fundamento de la SEC.** La cromatografía de exclusión molecular (filtración en gel) separa las moléculas según su **tamaño** (su **radio hidrodinámico**) al pasar por una columna rellena de **bolitas porosas**. Las moléculas **grandes no entran en los poros**, recorren solo el volumen que hay entre las bolitas y **eluyen antes**; las **pequeñas penetran en los poros**, recorren más volumen y **eluyen después**. Todo lo que no cabe en ningún poro (agregados) sale junto en el **volumen de exclusión (V₀)**, y lo que entra en todos (sales), en el **volumen total (Vt)**. Entre ambos, el **log M** es aproximadamente lineal con el **volumen de elución (Ve)**, así que con una **recta de calibrado** hecha con **patrones** de masa conocida se estima la **masa aparente**. Es una técnica **nativa**: la proteína pasa plegada y con sus subunidades unidas, por lo que informa del **estado de oligomerización** y sirve también para **purificar**. La masa es solo **aparente**: el calibrado supone forma **globular**, y una proteína **alargada o desordenada** eluye antes y su masa se **sobrestima**.
+
 ## 2.2 SDS-PAGE
 
 **Cómo funciona.** Antes de cargar la muestra se calienta con **SDS**, un detergente con carga negativa, y normalmente con **β-mercaptoetanol** o **DTT**, que rompen los **puentes disulfuro**. El SDS **desnaturaliza** la proteína, **separa las subunidades** y las recubre de cargas negativas en una cantidad **proporcional a su longitud**. Así todas tienen la misma carga por unidad de longitud y la misma forma de «churro», y en el gel de poliacrilamida, que actúa como una malla, **solo cuenta el tamaño de la cadena**: las cortas avanzan más hacia el polo +. Comparando con un **marcador** de masas conocidas sale la masa de **cada cadena**.
@@ -81,6 +85,10 @@ Para responder a cada pregunta hay técnicas de **baja resolución** (rápidas y
 La idea clave es que, como desnaturaliza y separa las subunidades, **la SDS-PAGE te da la masa de UNA cadena polipeptídica**, no la del complejo. Además, si en el carril aparece una sola banda, sabes que la muestra está **pura**.
 
 Si se quita el agente reductor (DTT o β-mercaptoetanol), la SDS-PAGE es **no reductora**: los puentes disulfuro **no se rompen**, y dos cadenas unidas por un puente S–S salen juntas, en una banda del doble de masa. Y si además se quita el SDS, el gel es **nativo**: la proteína no se despliega y sus subunidades siguen juntas, así que cada banda es un **oligómero entero**, y los más grandes corren menos.
+
+### Fundamento para ponerlo en el examen
+
+> **Fundamento de la SDS-PAGE.** Es una electroforesis en gel de **poliacrilamida** en condiciones **desnaturalizantes**. La muestra se calienta con **SDS**, un detergente aniónico que **desnaturaliza** la proteína, **separa sus subunidades** y las recubre de **carga negativa proporcional a su longitud**, y con un **agente reductor** (DTT o β-mercaptoetanol) que rompe los **puentes disulfuro**. Así todas las cadenas tienen la misma relación **carga/masa** y una forma parecida, y en el gel, que actúa como un **tamiz**, migran hacia el polo positivo **solo según su tamaño**: las pequeñas avanzan más. Comparando con un **marcador** de masas conocidas se obtiene la **masa de cada cadena polipeptídica** (no la del complejo nativo), y el número de bandas indica la **pureza** de la muestra. Sin reductor (SDS-PAGE **no reductora**) se conservan los puentes disulfuro entre cadenas; sin SDS (gel **nativo**), la proteína mantiene su estructura cuaternaria.
 
 ### Qué verás según cómo esté la proteína
 
@@ -306,6 +314,10 @@ En el ejemplo, el citocromo c (M = 12 235 Da). Debajo de cada pico está el ion 
 - **[2M+H]⁺:** **dos moléculas pegadas** con un protón, al **doble**. Puede ser un **dímero formado en la propia ionización**, no uno real de la disolución, así que el MALDI **no sirve para demostrar que una proteína es un dímero**: para eso, SEC, SEC-MALS o AUC.
 - Picos pequeños **justo a la derecha** del principal: **aductos** de matriz o de sales (Na⁺ +22, K⁺ +38).
 
+### Fundamento para ponerlo en el examen
+
+> **Fundamento de la espectrometría de masas (MALDI-TOF).** La espectrometría de masas mide la relación **masa/carga (m/z)** de **iones en fase gas**: la **fuente** ioniza la muestra, el **analizador** separa los iones según su m/z (en vacío) y el **detector** los cuenta, dando un espectro de **intensidad frente a m/z**. En el **MALDI** (*Matrix-Assisted Laser Desorption Ionization*), la proteína se **cocristaliza con una matriz** orgánica que absorbe la luz de un **láser pulsado**; la matriz se vaporiza, **arrastra a la proteína a la fase gas** (desorción) y le **cede un protón**. Es una ionización **suave**, que no rompe la proteína, y produce sobre todo iones con **una sola carga**, **[M+H]⁺**. Se acopla a un analizador de **tiempo de vuelo (TOF)**: todos los iones se aceleran con el mismo campo y adquieren la **misma energía cinética** (E = ½mv²), así que los de **menor m/z llegan antes** al detector, y el tiempo de vuelo da su m/z. Con una sola carga, el pico principal da directamente la **masa** (m/z = M + 1) con gran precisión. También aparecen **[M+2H]²⁺** a la mitad, **[2M+H]⁺** al doble (que puede formarse en la propia ionización, así que no demuestra un dímero) y **aductos** de sales.
+
 ## 3.6 ESI: la envolvente de cargas y la deconvolución
 
 En el ESI, cada molécula puede llevar un número distinto de protones (10, 11, 12…), así que **la misma proteína sale como un «peine» de picos**: uno por cada estado de carga. A esto se le llama **envolvente de cargas**. Cuantas más cargas, menor m/z, así que **los picos de la izquierda tienen más carga**.
@@ -337,6 +349,10 @@ Para dos picos **vecinos**, j = 1. r₁ es el de **menor** m/z (más cargas).
 [[IMG img/emm02/c2_d36.jpg 80%]]
 
 <p class="cap">Una mezcla de citocromo c y glucagón por ESI. Arriba, el espectro en m/z: los picos 8⁺ a 16⁺ son del citocromo c y los 3⁺ y 4⁺, del glucagón. Abajo, tras deconvolucionar, cada proteína da un solo pico con su masa: el glucagón (péptido de 29 residuos, verde) a 3 483 Da y el citocromo c a 12 355 Da.</p>
+
+### Fundamento para ponerlo en el examen
+
+> **Fundamento del ESI-MS.** En la ionización por **electrospray (ESI)**, la proteína **en disolución** sale por una aguja sometida a **varios kV** y forma un **spray de gotitas cargadas**. Al evaporarse el disolvente, cada gota **encoge** hasta que la **repulsión entre sus cargas supera a la tensión superficial** y se rompe en gotas más pequeñas, hasta liberar iones de la proteína con **muchas cargas**, **[M+zH]<sup>z+</sup>**. Es una ionización **suave** y, como trabaja en líquido, se acopla a una **HPLC (LC-MS)**. Como cada molécula puede llevar un número distinto de protones, la proteína aparece como una **envolvente de cargas**: un pico por cada estado de carga, con **menor m/z cuantas más cargas**. Con **dos picos vecinos** (r₁ < r₂) se plantea un sistema de dos ecuaciones, r·z = M + z·m<sub>p</sub>, y se despejan la carga, **z₁ = (r₂ − m<sub>p</sub>)/(r₂ − r₁)**, y la masa, **M = z₁·(r₁ − m<sub>p</sub>)**. Es la **deconvolución**, que convierte la envolvente en un solo pico con la masa de la proteína.
 
 ### Qué verás según cómo esté la proteína
 
@@ -426,6 +442,10 @@ Un ejemplo son los anticuerpos monoclonales estresados por calor o por congelaci
 <p class="cap">Debajo, lo que hay en cada muestra del anticuerpo (IgG): en el control, anticuerpos sueltos (verde) y la línea base a cero; cuanto más tiempo a 65 °C, más anticuerpos pegados (azul, rojo) y más alta la línea base por encima de 320 nm.</p>
 
 **En la práctica:** si ves absorbancia a 320–350 nm, **centrifuga o filtra** la muestra antes de medir y **no te fíes de la concentración** calculada con A₂₈₀, porque está inflada por la dispersión.
+
+### Fundamento para ponerlo en el examen
+
+> **Fundamento del UV-Vis para detectar agregados.** Una proteína solo **absorbe por debajo de unos 300 nm** (el máximo de 280 nm es de los Trp y las Tyr), de modo que **por encima de 320 nm su absorbancia debería ser nula**. Si hay **agregados**, estas partículas grandes **dispersan la luz**: esa luz no llega al detector y el aparato la registra como una **absorbancia aparente**. El resultado es una **línea base levantada** que crece hacia las longitudes de onda cortas. Por tanto, una **A₃₂₀–₃₄₀ distinta de cero** indica **agregación**, y en ese caso la concentración calculada con la A₂₈₀ está **sobrestimada**: hay que centrifugar o filtrar la muestra.
 
 ## 4.3 Dispersión dinámica de luz (DLS) <span class="ex">· ha caído en examen</span>
 
@@ -623,6 +643,10 @@ Cada problema de la muestra deja una huella reconocible en la curva de autocorre
 
 <p class="cap">Debajo, lo que hay en cada muestra: en el silvestre, solo dímeros de SET sueltos (morado), y por eso todas las repeticiones caen igual; en el A205C, además, una burbuja (o un agregado), que da la curva con hombro.</p>
 
+### Fundamento para ponerlo en el examen
+
+> **Fundamento del DLS.** La **dispersión dinámica de luz** ilumina la muestra con un **láser** y registra en el tiempo la **intensidad de la luz dispersada**. Por el **movimiento browniano** de las partículas, esa intensidad **fluctúa**, y fluctúa **más deprisa cuanto más pequeñas** son las partículas. La **función de autocorrelación** compara la señal consigo misma a tiempos τ crecientes: **decae antes** con partículas **pequeñas** y más tarde con las **grandes**. De su ajuste se obtiene el **coeficiente de difusión D** y, con la **ecuación de Stokes-Einstein**, **D = k<sub>B</sub>T/(6πηr<sub>h</sub>)**, el **radio hidrodinámico r<sub>h</sub>**: el de una esfera que difundiría igual, incluida su capa de agua. El ajuste por **cumulantes** da el tamaño medio (**Z-average**) y el **índice de polidispersión (PDI, de 0 a 1)**, que indica si la muestra es **monodispersa** (PDI bajo) o **polidispersa**; el ajuste a una **distribución** da las distintas poblaciones. Como la intensidad dispersada crece con **d⁶**, en la distribución **por intensidad** los **agregados destacan** aunque sean muy pocos; las distribuciones **en volumen o en número** reflejan mejor cuánta proteína hay en cada población. Es rápida, no invasiva y muy sensible a la **agregación**.
+
 ### Cómo interpretar un DLS en el examen
 
 Siempre los mismos cinco pasos. Las soluciones de los ejercicios van con estos mismos números.
@@ -719,6 +743,10 @@ Si se pone el MALS **a la salida de una SEC (SEC-MALS)**: la SEC **separa** las 
 
 **Por qué es tan útil en el examen:** es la respuesta a casi todos los «¿qué experimento harías para confirmar el estado de oligomerización?». La SEC sola depende de la forma; el SEC-MALS no.
 
+### Fundamento para ponerlo en el examen
+
+> **Fundamento del SEC-MALS.** El **MALS** (dispersión de luz **estática** multiángulo) mide **cuánta luz dispersa** la muestra a varios ángulos. Para partículas del tamaño de una proteína, esa intensidad es **proporcional a la masa molar por la concentración**; midiendo la concentración con un detector de **índice de refracción** o de **UV**, se obtiene la **masa molar absoluta**, **sin patrones y sin suponer ninguna forma**. Acoplado a la salida de una **SEC**, la columna **separa** las especies y el MALS da la **masa de cada pico**. Una **línea de masa plana** sobre un pico indica una especie **homogénea**; una línea **inclinada**, una **mezcla** sin separar (por ejemplo, monómero y dímero en equilibrio). Es la técnica de referencia para determinar el **estado de oligomerización**, porque no depende de la forma como la SEC sola.
+
 ## 4.5 Ultracentrifugación analítica (AUC): solo la idea <span class="nx">· no ha caído</span>
 
 Se centrifuga la muestra a velocidades enormes y se sigue con un sistema óptico **cómo se va al fondo** la proteína. Compiten dos cosas: la **fuerza centrífuga**, que la empuja al fondo, y la **difusión**, que tiende a repartirla por todo el tubo.
@@ -732,6 +760,10 @@ Su ventaja es que trabaja en disolución, sin columna, así que ve los equilibri
 
 [[IMG img/emm02/c2_auc.jpg 82%]]
 <p class="cap">c(s) de una proteína que forma dímeros (aquí, la enolasa). Si monómero y dímero no se interconvierten (negro), salen dos picos: el monómero, más pequeño, sedimenta más despacio (S menor). Si se unen y separan muy rápido (rojo, ⇌), cada molécula pasa parte del tiempo de monómero y parte de dímero y sale un pico ancho en medio.</p>
+
+### Fundamento para ponerlo en el examen
+
+> **Fundamento de la AUC.** La **ultracentrifugación analítica** centrifuga la muestra a velocidades muy altas y sigue con un sistema óptico **cómo sedimenta** la proteína, resultado de la competencia entre la **fuerza centrífuga**, que la lleva al fondo, y la **difusión**, que la reparte por el tubo. En **velocidad de sedimentación** se mide lo rápido que avanza la frontera y se obtiene el **coeficiente de sedimentación (s)**, que depende de la **masa y de la forma**; la distribución **c(s)** da un pico por especie (monómero, dímero, agregados). En **equilibrio de sedimentación**, a menor velocidad, se forma un gradiente estable que depende **solo de la masa** y da la **masa absoluta**. Trabaja **en disolución y sin columna**, por lo que ve los equilibrios de asociación tal como están.
 
 # 5.Chuleta: qué técnica responde a cada pregunta
 

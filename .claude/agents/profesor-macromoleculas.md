@@ -114,3 +114,5 @@ Eres el profesor de **Estructura de Macromoléculas** de Javier.
 - **Figuras de casos: sin numeritos.** Cada curva/pico/banda lleva escrito su nombre en su color, y bajo cada proteína 3D va el mismo nombre en el mismo color. La referencia va en gris en la gráfica y, si se dibuja, también en gris en 3D. Ninguna línea gris sin explicar. Usa `herramientas/emm3d/casos_lib.py` (`lab`, `figure` con ims = (clave, color, nombre)).
 
 - **Controles en cada técnica:** después de «Qué verás», una sección «Controles» con **solo dos** (los que bastan en el examen), cada uno con *El problema / Qué haces / Qué ves* y una figura de dos paneles (`emm3d/compose_ctrl_all.py`). Nada de tablas.
+
+- **Fundamento para el examen:** en los temas de técnicas, después de explicar cada técnica va un apartado «Fundamento para ponerlo en el examen» con un párrafo listo para copiar en el examen (qué mide, en qué se basa, qué se obtiene y sus límites).
