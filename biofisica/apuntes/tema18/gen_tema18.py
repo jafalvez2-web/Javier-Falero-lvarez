@@ -43,10 +43,16 @@ A('''<h3>Células no excitables y células excitables</h3>
 <li><b>Células no excitables:</b> no generan potenciales de acción. <b>El Ca²⁺ proviene de los almacenes intracelulares</b> (el retículo endoplásmico), y <b>suele participar, además del Ca²⁺, otro segundo mensajero</b>.</li>
 <li><b>Células excitables:</b> generan potenciales de acción, como una neurona. La despolarización abre <b>canales de Ca²⁺ voltaje-dependientes</b> y el Ca²⁺ entra <b>desde fuera</b>. Es el <b>acoplamiento excitación-secreción</b>: la excitación eléctrica se acopla a la secreción.</li>
 </ul>
+<p><b>La idea de fondo.</b> En las dos células la orden final de secretar es la misma: <b>subir el Ca²⁺ del citosol</b>, porque es lo que detecta la sinaptotagmina (tema 17). Lo que cambia es de dónde sale ese Ca²⁺. Fuera de la célula hay unas 10 000 veces más Ca²⁺ que en el citosol, y dentro del retículo endoplásmico también hay mucho; basta abrir un canal en cualquiera de las dos membranas para que el Ca²⁺ entre al citosol a favor de su gradiente.</p>
+<ul>
+<li>La célula <b>no excitable</b> abre el canal del <b>retículo</b>, y lo hace con una <b>señal química</b> (un segundo mensajero).</li>
+<li>La célula <b>excitable</b> abre el canal de la <b>membrana plasmática</b>, y lo hace con una <b>señal eléctrica</b> (la despolarización).</li>
+</ul>
 <h3>Secreción en células no excitables</h3>
 <p>Es la cascada de la proteína Gq del tema 14, que da los dos segundos mensajeros:</p>
 ''')
 A(figx(pq(F.fig_no_excitable(), 72), 'Secreción en una célula no excitable.', '''<p><b>Explicación del dibujo de arriba.</b> (1) Arriba, una <b>molécula señal (primer mensajero)</b> se une a su <b>receptor acoplado a proteína G</b>. (2) La <b>proteína G</b> (con GTP) activa la <b>fosfolipasa C</b>. (3) La fosfolipasa C rompe el <b>PIP₂</b> de la membrana en <b>DAG</b>, que se queda en la membrana, e <b>IP₃</b> (segundo mensajero soluble). (4) El IP₃ abre el <b>canal de Ca²⁺ regulado por IP₃</b> del <b>retículo endoplásmico</b> y el Ca²⁺ sale al citosol. (5) El Ca²⁺ (segundo mensajero) <b>activa varias proteínas</b> que dan las <b>respuestas celulares</b>: aquí, la fusión de las vesículas.</p>
+<p><b>Por qué «otro segundo mensajero además del Ca²⁺».</b> Aquí el Ca²⁺ es un segundo mensajero, pero no llega solo: para liberarlo del retículo hace falta <b>antes</b> el IP₃, que es el segundo mensajero que lleva la orden desde la membrana hasta el retículo. Por eso, en estas células, el potencial de membrana no decide nada: decide el primer mensajero que llega al receptor.</p>
 <p>(Ampliación: el DAG activa la proteína quinasa C. Ejemplos de células no excitables: las acinares del páncreas o los mastocitos.)</p>'''))
 
 # =====================================================================================
@@ -85,9 +91,21 @@ A(figx(F.fig_vm_glucosa_num(False), 'Potencial de membrana de una célula β mie
 A('<h2>3.LOS CANALES IÓNICOS DE LA CÉLULA β</h2>\n')
 A('''<h3>El canal de K⁺ regulado por ATP</h3>
 <p>Es el protagonista: el canal de K⁺ regulado por ATP (K-ATP) <b>se cierra cuando aumenta la concentración intracelular de ATP, originando una despolarización</b>.</p>
-<p><b>Por qué despolariza al cerrarse.</b> Con glucosa baja, estos canales están abiertos, sale K⁺ y la membrana está cerca del potencial de equilibrio del K⁺ (hiperpolarizada, unos −70 mV). Si se cierran, baja la permeabilidad al K⁺ y la membrana se aleja de ese potencial: <b>se despolariza</b> (tema 10: el potencial se acerca al del ion más permeable).</p>
+<p><b>Por qué despolariza al cerrarse.</b> Es lo más importante del tema, así que va paso a paso (es el razonamiento del tema 10):</p>
+<ol>
+<li>Dentro de la célula hay mucho K⁺ y fuera poco. Si hay canales de K⁺ abiertos, el K⁺ <b>sale</b> a favor de su gradiente.</li>
+<li>Cada K⁺ que sale se lleva una <b>carga positiva</b>: el interior se queda con cargas negativas de sobra y se vuelve <b>negativo</b>. El K⁺ deja de salir cuando ese interior negativo lo frena: es su potencial de equilibrio, unos −90 mV.</li>
+<li>Con <b>glucosa baja</b>, los canales K-ATP están abiertos: el K⁺ es el ion que más pasa y arrastra el potencial hacia su equilibrio. La membrana queda <b>hiperpolarizada</b>, a unos −70 mV (no llega a −90 porque siempre se cuela algo de Na⁺, que empuja hacia valores positivos).</li>
+<li>Con <b>glucosa alta</b>, el ATP <b>cierra</b> los canales K-ATP. Sale mucho menos K⁺, así que se pierden menos cargas positivas, mientras que la pequeña entrada de cargas positivas sigue igual. El interior se vuelve <b>menos negativo</b>: la membrana <b>se despolariza</b>.</li>
+</ol>
+<p><b>Cómo «mide» la glucosa la célula β.</b> Cuanta más glucosa entra, más metaboliza la célula y <b>más ATP</b> fabrica (y menos ADP le queda). Cuanto más ATP, <b>más canales K-ATP</b> hay cerrados a la vez, así que la despolarización es mayor. Así el canal K-ATP traduce el nivel de glucosa (una señal metabólica) a un voltaje (una señal eléctrica). Es un sensor de glucosa.</p>
 ''')
-A(figx(F.fig_katp_diapo(), 'Registros de un solo canal de K⁺ regulado por ATP (K-ATP).', '''<p><b>Explicación de las gráficas de arriba.</b> Cada traza es la corriente que pasa por el canal (patch clamp de canal único) frente al tiempo: la línea de base es el canal cerrado y cada salto hacia abajo es una apertura. La barra vertical es la amplitud (5 pA o 4 pA) y la horizontal, 2 s.</p>
+A(figx(F.fig_katp_diapo(), 'Registros de un solo canal de K⁺ regulado por ATP (K-ATP).', '''<p><b>Explicación de las gráficas de arriba.</b> Primero, cómo se lee un registro así. Con el patch clamp se aísla un trocito de membrana tan pequeño que solo contiene <b>un canal</b> (o muy pocos), y se mide la corriente que pasa por él frente al tiempo. Un canal solo tiene dos estados, así que la traza solo tiene dos niveles:</p>
+<ul>
+<li><b>Canal cerrado:</b> no pasan iones y la corriente es cero. Es la línea de base, la recta.</li>
+<li><b>Canal abierto:</b> pasan iones y aparece una corriente de unos pocos picoamperios. En estas gráficas cada apertura es un <b>salto hacia abajo</b>, que dura lo que el canal esté abierto.</li>
+</ul>
+<p>Así, una traza muy «llena» de saltos significa que el canal está <b>mucho tiempo abierto</b>; una traza casi recta, que está <b>casi siempre cerrado</b>. La barra vertical es la amplitud (5 pA o 4 pA) y la horizontal, 2 s.</p>
 <ul>
 <li><b>D, parche aislado</b> (el trozo de membrana arrancado, con su cara interna mirando al baño): el canal se abre y se cierra sin parar; cuando se añaden <b>3 mM de ATP</b> por la cara interna, las aperturas desaparecen: el ATP cierra el canal.</li>
 <li><b>E:</b> lo contrario. Con 3 mM de ATP el canal está cerrado; al quitar el ATP empieza a abrirse. El efecto es reversible.</li>
@@ -99,10 +117,12 @@ A('''<p>(Ampliación: el canal K-ATP está formado por Kir6.2, que hace el poro,
 <li><b>Canales de K⁺ activados por Ca²⁺</b> (K-Ca): participan en la <b>repolarización tras los brotes</b> de potenciales de acción; son los que terminan cada ráfaga.</li>
 <li><b>Canales de K⁺ voltaje-dependientes</b>: como en el axón (tema 11), participan en la <b>repolarización de cada potencial de acción</b>. Son del tipo rectificador tardío (<i>delayed rectifier</i>).</li>
 </ul>
+<p><b>No los confundas: cada uno actúa a una escala de tiempo distinta.</b> El canal de K⁺ voltaje-dependiente se abre con la despolarización de <b>cada</b> potencial de acción y lo baja en milisegundos; es el que hace que cada pico sea un pico. El canal K-Ca se abre cuando se ha <b>acumulado Ca²⁺</b> tras muchos potenciales, así que tarda segundos; es el que acaba la <b>ráfaga entera</b>. Los dos sacan K⁺ y por eso los dos repolarizan, pero uno corta cada potencial y el otro corta la ráfaga.</p>
 <h3>Los canales de Ca²⁺ tipo L en el patrón de disparo</h3>
 <ul>
 <li><b>Se activan a −40 mV.</b></li>
-<li>Son los <b>responsables de la despolarización de los potenciales de acción</b>: en la célula β la subida de cada potencial la hace el Ca²⁺, no el Na⁺. Así, cada potencial de acción es a la vez una entrada de Ca²⁺.</li>
+<li>Son los <b>responsables de la despolarización de los potenciales de acción</b>: en la célula β la subida de cada potencial la hace el Ca²⁺, no el Na⁺ como en el axón. El Ca²⁺ es positivo y entra, así que despolariza igual que lo hacía el Na⁺.</li>
+<li>Esto tiene una consecuencia clave: <b>cada potencial de acción es a la vez una entrada de Ca²⁺</b>. La señal eléctrica y la señal que dispara la secreción son la misma cosa, y por eso las ráfagas coinciden con la secreción de insulina.</li>
 <li><b>Son bloqueados por las dihidropiridinas</b>, como la nifedipina.</li>
 </ul>
 ''')
@@ -113,7 +133,9 @@ A(figx(F.fig_nifedipino_diapo(), 'Célula β al subir la glucosa, sin y con nife
 </ul>'''))
 
 A('''<h3>Acoplamiento eléctrico entre células β</h3>
-<p>Las células β de un islote están unidas por <b>sinapsis eléctricas</b> (uniones gap, tema 15). De esta manera <b>el islote puede responder como un todo</b> ante el aumento de glucosa extracelular. Esto explica el <b>carácter pulsátil de la secreción de insulina</b>: todas las células disparan y paran a la vez, así que la insulina sale a pulsos.</p>
+<p>Las células β de un islote están unidas por <b>sinapsis eléctricas</b> (uniones gap, tema 15): poros que comunican el citoplasma de una célula con el de la vecina, por los que pasan iones y, por tanto, corriente.</p>
+<p><b>Por qué las sincroniza.</b> Si una célula empieza una ráfaga y se despolariza, parte de su corriente pasa a las vecinas y las despolariza también; si se repolariza, tira de ellas hacia abajo. Al final todas van al mismo paso. De esta manera <b>el islote puede responder como un todo</b> ante el aumento de glucosa extracelular, como si fuera una sola célula grande.</p>
+<p><b>Por qué la secreción es pulsátil.</b> Como todas las células disparan a la vez, todas secretan a la vez, y como todas paran a la vez (fase silente), todas dejan de secretar a la vez. La insulina no sale de forma continua sino <b>a pulsos</b>, uno por ráfaga. Si cada célula fuera a su aire, unas secretarían mientras otras paran y la salida sería continua.</p>
 ''')
 A(figx(F.fig_islote_dos(), 'Registro simultáneo de dos células β del mismo islote.', '''<p><b>Explicación del dibujo y las gráficas de arriba.</b> A la izquierda, el islote con dos microelectrodos clavados en dos células separadas unos 20 µm. A la derecha, el potencial de membrana de cada una (eje vertical, de −35 a −15 mV; eje horizontal, tiempo, la barra es 30 s). Las dos células hacen <b>las mismas ráfagas, a la vez</b>: empiezan y acaban sincronizadas porque la corriente pasa de una a otra por las uniones gap.</p>'''))
 
@@ -128,6 +150,14 @@ A('''<h3>Activación de las conductancias en la célula β</h3>
 <li><b>Aumento del Ca²⁺ intracelular</b> (entra con cada potencial) → <b>activación de los canales K-Ca</b>.</li>
 <li><b>Repolarización parcial</b>: se acaba la ráfaga… y el ciclo se repite. <b>Si la glucosa es superior a 20 mM, se inhibe el canal K-Ca y el disparo se hace continuo.</b></li>
 </ol>
+<p><b>Por qué se forman ráfagas y no un disparo continuo.</b> Es un ciclo que se reinicia solo, y la clave es que el Ca²⁺ hace de <b>cronómetro</b>:</p>
+<ol>
+<li><b>Fase activa:</b> la membrana está despolarizada y dispara. Con cada potencial entra un poco de Ca²⁺, y el Ca²⁺ del citosol va subiendo poco a poco.</li>
+<li>Cuando el Ca²⁺ ha subido bastante, abre suficientes canales K-Ca. Sale K⁺, la membrana baja por debajo de −40 mV y los canales de Ca²⁺ tipo L dejan de abrirse: <b>se acaba la ráfaga</b>.</li>
+<li><b>Fase silente:</b> sin potenciales no entra Ca²⁺, y las bombas lo van sacando del citosol: el Ca²⁺ baja poco a poco.</li>
+<li>Al bajar el Ca²⁺, los canales K-Ca se cierran. Como los canales K-ATP siguen cerrados (la glucosa sigue alta), la membrana vuelve a despolarizarse hasta −40 mV y <b>empieza otra ráfaga</b>.</li>
+</ol>
+<p><b>Por qué más glucosa alarga la fase activa</b> (razonamiento de los apuntes, no de la diapositiva): con más glucosa hay más ATP y más canales K-ATP cerrados, así que la membrana está más despolarizada y hace falta más Ca²⁺ (y más tiempo) para que los K-Ca consigan bajarla. Por encima de 20 mM los K-Ca ya no actúan, nada corta la ráfaga y el disparo es continuo.</p>
 ''')
 A(figx(pq(F.fig_vm_glucosa_num(True), 80), 'La secuencia sobre la gráfica de la glucosa.', '''<p><b>Explicación de la gráfica de arriba.</b> La diapositiva repite la gráfica de la glucosa del punto 2 (potencial de membrana frente al tiempo); aquí, con la secuencia señalada:</p>
 <ul>
@@ -149,7 +179,7 @@ A(figx(F.fig_calcio_diapo(), 'Ca²⁺ intracelular y potencial de membrana medid
 <li><b>Abajo, el potencial de membrana</b> (de −60 a −40 mV).</li>
 <li>Cada ráfaga de potenciales de acción va acompañada de una subida de Ca²⁺ con <b>forma cuadrada</b>: sube al empezar la ráfaga, se mantiene mientras dura y baja al acabar. Con 11 mM las ráfagas y las subidas de Ca²⁺ son cortas; al pasar a 16,7 mM, hay una subida larga y luego ondas cuadradas <b>más largas</b> que antes.</li>
 </ul>
-<p>Se cierra el círculo: más glucosa → ráfagas más largas → Ca²⁺ alto durante más tiempo → más insulina.</p>'''))
+<p><b>Por qué importa.</b> La célula β no dice «hay mucha glucosa» subiendo más el Ca²⁺, sino <b>manteniéndolo alto durante más tiempo</b>. La altura de cada onda cuadrada es parecida; lo que cambia con la glucosa es su <b>duración</b>. Y como la insulina se libera mientras el Ca²⁺ está alto, más duración es más insulina: más glucosa → ráfagas más largas → Ca²⁺ alto durante más tiempo → más insulina.</p>'''))
 A('''<h3>Esquema del acoplamiento excitación-secreción en la célula β</h3>
 <p>En la célula β se han encontrado las proteínas estudiadas para la secreción (<b>sinaptotagmina, sinaptobrevina, SNAP-25…</b>), así que el modelo actual es <b>idéntico al estudiado en el tema anterior</b>: el Ca²⁺ que entra por los canales tipo L se une a la sinaptotagmina y el complejo SNARE funde el gránulo con la membrana.</p>
 ''')
