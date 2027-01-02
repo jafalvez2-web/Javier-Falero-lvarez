@@ -2,9 +2,9 @@
  "nombre": "saxs_historia_foton",
  "marca": "SAXS · Tema 4",
  "voz": {
-  "voz": "es-GT-AndresNeural",
-  "velocidad": "-2%",
-  "tono": "+0Hz"
+  "motor": "clon",
+  "muestra": "audio/voz_muestra.wav",
+  "velocidad_clon": 1.0
  },
  "escena": "saxs_foton",
  "frases": [

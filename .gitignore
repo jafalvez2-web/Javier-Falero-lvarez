@@ -4,3 +4,4 @@ herramientas/*.html
 herramientas/img/sol_*.jpg
 __pycache__/
 videos/*/audio/musica_referencia.wav
+videos/*/audio/voz_muestra.wav

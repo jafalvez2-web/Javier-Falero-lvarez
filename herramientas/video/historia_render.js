@@ -16,7 +16,9 @@ const run = (c, a, o) => { const r = spawnSync(c, a, Object.assign({ stdio: "inh
   const f = JSON.stringify([guion.voz, guion.frases.map(x => [x.t, x.pausa])]);
   if (!fs.existsSync(tj) || !fs.existsSync(firma) || fs.readFileSync(firma, "utf8") !== f) {
     console.log("1) Voz");
-    run("python3", [path.join(AQUI, "tts_historia.py")], { input: JSON.stringify(Object.assign({ frases: guion.frases, wav, json: tj }, guion.voz)), stdio: ["pipe", "inherit", "inherit"] });
+    const clon = guion.voz && guion.voz.motor === "clon";
+    const extra = clon ? { muestra: path.resolve(path.dirname(gp), guion.voz.muestra) } : {};
+    run("python3", [path.join(AQUI, clon ? "tts_clon.py" : "tts_historia.py")], { input: JSON.stringify(Object.assign({ frases: guion.frases, wav, json: tj }, guion.voz, extra)), stdio: ["pipe", "inherit", "inherit"], env: Object.assign({}, process.env, { PYTHONPATH: (process.env.PYTHONPATH || "") }) });
     fs.writeFileSync(firma, f);
   }
   const linea = JSON.parse(fs.readFileSync(tj)); const total = linea.total;
