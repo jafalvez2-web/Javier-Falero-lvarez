@@ -47,7 +47,7 @@ def main():
         if os.path.exists(cf):
             z = np.load(cf, allow_pickle=True); return (1, z["a"], list(z["ws"]))
         mejor = None
-        for intento in range(5):
+        for intento in range(7):
             torch.manual_seed(1000 * k + 17 * intento)
             ruta = os.path.join(tmp, f"p{k}_{intento}.wav")
             tts.tts_to_file(text=dicho, speaker_wav=d["muestra"], language="es", file_path=ruta, speed=v, temperature=0.55 + 0.05 * intento)
@@ -64,27 +64,25 @@ def main():
             oido, esperado = norm(" ".join(w.word for w in ws)), norm(dicho)
             r = difflib.SequenceMatcher(None, oido, esperado).ratio()
             largo = len(a) / RATE / max(1, len(esperado))
-            nota = r - (0.3 if len(oido) > len(esperado) + 1 else 0) - (0.3 if largo > 0.9 else 0)
+            nota = r - 0.15 * max(0, len(oido) - len(esperado)) - (0.3 if largo > 0.9 else 0)
             if not mejor or nota > mejor[0]: mejor = (nota, a, ws)
-            if r >= 0.85 and len(oido) <= len(esperado) + 1 and largo <= 0.9: break
+            if r >= 0.88 and len(oido) <= len(esperado) and largo <= 0.9: break
         np.savez(cf, a=mejor[1], ws=np.array([(w.start, w.end, w.word) for w in mejor[2]], dtype=object))
         return mejor
     for k, f in enumerate(d["frases"]):
         bruto = f["t"]; texto = re.sub(r"\s+", " ", re.sub(r"[*|]", "", bruto)).strip()
-        oraciones = [o.strip() for o in re.findall(r".+?(?:[.?!…]+(?=\s|$)|$)", texto) if o.strip()]
         trozos, palabras, t0 = [], [], t
-        for j, o in enumerate(oraciones):
-            nota, a, ws = pieza(o, 100 * k + j, f.get("velocidad_clon", vel))
-            toks = o.split(); dur = len(a) / RATE
-            ws = [(float(w[0]), float(w[1])) if isinstance(w, (tuple, list, np.ndarray)) else (w.start, w.end) for w in ws]
-            if len(ws) == len(toks): tiempos = [(w0, max(.05, w1 - w0)) for w0, w1 in ws]
-            else:
-                L = [len(x) + 2 for x in toks]; tot = sum(L); acc = 0; tiempos = []
-                for x in L: tiempos.append((acc / tot * dur * .95, x / tot * dur * .95)); acc += x
-            palabras += [{"w": w, "t": round(t + s0, 3), "d": round(du, 3), "clave": False} for w, (s0, du) in zip(toks, tiempos)]
-            trozos.append(a); t += dur
-            if j < len(oraciones) - 1:
-                pz = {".": .38, "?": .6, "…": .6, "!": .45}.get(o[-1], .3); trozos.append(np.zeros(int(pz * RATE), np.int16)); t += pz
+        # la frase entera de una vez; los puntos internos pasan a comas (XTTS inventa palabras tras oraciones muy cortas)
+        o = re.sub(r"(?<=\w)[.…]+\s+(?=\S)", ", ", texto)
+        nota, a, ws = pieza(o, k, f.get("velocidad_clon", vel))
+        toks = texto.split(); dur = len(a) / RATE
+        ws = [(float(w[0]), float(w[1])) if isinstance(w, (tuple, list, np.ndarray)) else (w.start, w.end) for w in ws]
+        if len(ws) == len(toks): tiempos = [(min(w0, dur - .1), max(.05, min(w1, dur) - w0)) for w0, w1 in ws]
+        else:
+            L = [len(x) + 2 for x in toks]; tot = sum(L); acc = 0; tiempos = []
+            for x in L: tiempos.append((acc / tot * dur * .95, x / tot * dur * .95)); acc += x
+        palabras += [{"w": w, "t": round(t + s0, 3), "d": round(du, 3), "clave": False} for w, (s0, du) in zip(toks, tiempos)]
+        trozos.append(a); t += dur
         frases.append({"ini": round(t0, 3), "fin": round(t, 3), "palabras": palabras, "texto": texto})
         salida += trozos
         fin = texto[-1] if texto[-1] in PAUSA else "."
