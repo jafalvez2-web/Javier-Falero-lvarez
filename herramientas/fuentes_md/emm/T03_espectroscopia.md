@@ -702,7 +702,11 @@ Son como las preguntas del examen: una figura original de un paper, el contexto 
 ##### P1 · CD1d y detergentes: fluorescencia del Trp
 
 <div class="enun" markdown="1">
-La **CD1d** es una proteína del sistema inmunitario que presenta **lípidos**: los aloja en un **surco hidrofóbico** (figura a, con los Trp en rosa y un lípido en azul). En el laboratorio los lípidos se le cargan disueltos en **detergentes**, y un grupo de investigadores quiso saber si los propios detergentes se unen a la proteína. Para ello midieron la **fluorescencia del Trp** de la CD1d (excitando a 285 nm) con concentraciones crecientes de cada detergente. La figura b representa el cambio relativo de fluorescencia, (F − F₀)/F₀, frente a la concentración de detergente; la línea de puntos vertical marca la **CMC** de cada uno (la concentración a partir de la cual el detergente forma micelas), y la curva roja es un ajuste a una curva de unión, con su K<sub>D</sub>.
+**Qué es la CD1d.** Es una proteína de la superficie de algunas células del sistema inmunitario. Su trabajo es **enseñar lípidos** a los linfocitos T para que los reconozcan. Los lleva metidos en un **surco hidrofóbico**, con las colas grasas dentro y la cabeza asomando (figura a: los Trp en rosa y un lípido en azul).
+
+**Por qué hay detergentes.** Cuando se produce la CD1d para estudiarla, sale de las células que la fabrican con el surco **ya ocupado, pero por lípidos cualquiera** de esas células. Para estudiar un lípido concreto hay que **cambiárselo**: se añade el lípido que interesa y se deja que sustituya a los que traía. El problema es que los lípidos **no se disuelven en agua**, así que se añaden **disueltos en un detergente**. Un detergente es una molécula parecida a un lípido, con una cabeza polar y una cola hidrofóbica. Por encima de una concentración llamada **CMC** (concentración micelar crítica), sus moléculas se juntan en **micelas**: bolitas con las colas hacia dentro, donde se disuelve el lípido.
+
+**La pregunta del experimento.** Como los detergentes se parecen a los lípidos, puede que **ellos mismos se metan en el surco** de la CD1d y estorben. Para comprobarlo, un grupo de investigadores midió la **fluorescencia del Trp** de la CD1d (excitando a 285 nm) con concentraciones crecientes de cada detergente. La figura b representa el cambio relativo de fluorescencia, (F − F₀)/F₀, frente a la concentración de detergente; la línea de puntos vertical marca la **CMC** de cada uno (la concentración a partir de la cual el detergente forma micelas), y la curva roja es un ajuste a una curva de unión, con su K<sub>D</sub>.
 </div>
 
 [[IMG img/emm03/pr3_cd1d_itf.jpg 62% fija]]
@@ -719,9 +723,14 @@ La **CD1d** es una proteína del sistema inmunitario que presenta **lípidos**: 
 ##### P2 · SRSF1 y ARN: FRET de molécula única
 
 <div class="enun" markdown="1">
-**SRSF1** es una proteína que se une al ARN. Tiene dos dominios **plegados** de unión a ARN (**RRM1 y RRM2**) y un dominio **desordenado** muy rico en arginina, el **dominio RS**, con mucha carga positiva. Cuando una quinasa fosforila las serinas del dominio RS, la proteína (**pSRSF1**) pasa a tener carga neta **negativa**.
+**Qué es la SRSF1.** Es una proteína que se une al ARN mensajero y ayuda a cortarlo y empalmarlo (*splicing*). Tiene dos partes:
 
-Un grupo de investigadores marcó un ARN de cadena sencilla con un **fluoróforo donador** en un extremo y un **aceptor** en el otro, y midió el **FRET de molécula única** del ARN a 50 pM, solo y con distintas partes de la proteína. Figura: **(c)** histogramas de eficiencia de transferencia del ARN solo y con los dos RRM (RRM12), con el dominio RS, con la SRSF1 completa y con la pSRSF1 (los asteriscos y los recuadros marcan agregados: no hace falta interpretarlos); **(d)** fracción de ARN unido frente a la concentración de SRSF1, con los histogramas de la valoración en el recuadro.
+- dos dominios **plegados** que se unen al ARN, el **RRM1** y el **RRM2** (juntos, **RRM12**);
+- una cola **desordenada**, sin estructura fija, llena de argininas y serinas: el **dominio RS**. Las argininas le dan mucha **carga positiva**, y el ARN es muy **negativo** (por sus fosfatos), así que se atraen.
+
+En la célula, una **quinasa** (una enzima que pone fosfatos) fosforila las serinas del dominio RS. Cada fosfato añade carga negativa, y la proteína fosforilada (**pSRSF1**) pasa a tener carga neta **negativa**. La pregunta es cómo afecta cada parte, y la fosforilación, a la forma en que la proteína agarra el ARN.
+
+**El experimento.** Un ARN de cadena sencilla es flexible: sus dos extremos pueden estar cerca (si el ARN se encoge) o lejos (si se estira). Un grupo de investigadores le puso un **fluoróforo donador** en un extremo y un **aceptor** en el otro, de modo que el FRET dice **lo cerca que están los extremos**. Si una proteína se une al ARN y lo encoge o lo estira, el FRET cambia. Midieron el **FRET de molécula única** del ARN a 50 pM, solo y con distintas partes de la proteína. Figura: **(c)** histogramas de eficiencia de transferencia del ARN solo y con los dos RRM (RRM12), con el dominio RS, con la SRSF1 completa y con la pSRSF1 (los asteriscos y los recuadros marcan agregados: no hace falta interpretarlos); **(d)** fracción de ARN unido frente a la concentración de SRSF1, con los histogramas de la valoración en el recuadro.
 </div>
 
 [[IMG img/emm03/pr3_srsf1_cd.jpg 84% fija]]
@@ -738,7 +747,9 @@ Un grupo de investigadores marcó un ARN de cadena sencilla con un **fluoróforo
 ##### P3 · VP6 de rotavirus: CD y fluorescencia al calentar
 
 <div class="enun" markdown="1">
-La **VP6** forma una de las capas de la cápside del rotavirus. Un grupo de investigadores expresó en bacterias su **dominio de cabeza**, que tiene sobre todo **lámina β**, y lo calentó de 20 a 90 °C. Figura: **(A)** espectros de CD y **(B)** espectros de fluorescencia del Trp a 20 °C, a 90 °C, al volver a enfriar a 20 °C y tras una noche a 4 °C; **(C)** elipticidad a 218 nm (rojo) y fluorescencia a 340 y 355 nm (azul y verde) frente a la temperatura.
+**Qué es la VP6.** El rotavirus (el virus que da diarreas graves en niños) está envuelto en una **cápside**: una cáscara hecha de muchas copias de unas pocas proteínas. La **VP6** es la proteína de una de sus capas. Para estudiarla más fácilmente, un grupo de investigadores fabricó en bacterias solo un trozo de ella, el **dominio de cabeza** (la parte que queda hacia fuera de la capa), que tiene sobre todo **lámina β**.
+
+**El experimento.** Para ver **cómo de estable** es y **cómo se despliega**, lo calentaron de 20 a 90 °C siguiéndolo con dos técnicas a la vez, y después lo volvieron a enfriar para ver si recuperaba su estructura. Figura: **(A)** espectros de CD y **(B)** espectros de fluorescencia del Trp a 20 °C, a 90 °C, al volver a enfriar a 20 °C y tras una noche a 4 °C; **(C)** elipticidad a 218 nm (rojo) y fluorescencia a 340 y 355 nm (azul y verde) frente a la temperatura.
 </div>
 
 [[IMG img/emm03/pr3_vp6_abc.jpg 80% fija]]
@@ -757,7 +768,11 @@ La **VP6** forma una de las capas de la cápside del rotavirus. Un grupo de inve
 ##### P4 · Albúmina y eupatorina: apagamiento, FRET y CD
 
 <div class="enun" markdown="1">
-La **seroalbúmina bovina (BSA)** transporta fármacos en la sangre. Tiene **dos Trp**: uno en la superficie y otro en un bolsillo hidrofóbico donde se unen muchos fármacos. La **eupatorina** es un flavonoide. Un grupo de investigadores excitó la BSA a 280 nm y fue añadiendo eupatorina. Figura: **(A)** espectros de emisión de la BSA sola (a) y con cantidades crecientes de eupatorina (b→i); (j) es la eupatorina sola. **(B)** Representación de Stern-Volmer a tres temperaturas. **(C)** Emisión de la BSA (a) y absorción de la eupatorina (b). **(D)** CD en el UV lejano de la BSA sola y con 1, 4 y 8 eupatorinas por cada BSA.
+**Qué es la albúmina.** La **seroalbúmina** es la proteína más abundante de la sangre y **transporta** muchas moléculas poco solubles, entre ellas fármacos: los lleva pegados y los va soltando. Si un fármaco se une a la albúmina, eso cambia cuánto fármaco libre llega a los tejidos, así que siempre se estudia. Se suele usar la de vaca (**BSA**). Tiene **dos Trp**: uno en la superficie y otro en un bolsillo hidrofóbico donde se unen muchos fármacos.
+
+**La molécula que se estudia.** La **eupatorina** es un **flavonoide**, un compuesto de las plantas que se está estudiando como posible fármaco. Los flavonoides absorben luz en el UV cercano, cerca de donde emite el Trp.
+
+**El experimento.** Para saber si la eupatorina se une a la BSA, un grupo de investigadores excitó la BSA a 280 nm y fue añadiendo eupatorina, midiendo cómo cambiaba la fluorescencia de sus Trp. Figura: **(A)** espectros de emisión de la BSA sola (a) y con cantidades crecientes de eupatorina (b→i); (j) es la eupatorina sola. **(B)** Representación de Stern-Volmer a tres temperaturas. **(C)** Emisión de la BSA (a) y absorción de la eupatorina (b). **(D)** CD en el UV lejano de la BSA sola y con 1, 4 y 8 eupatorinas por cada BSA.
 </div>
 
 [[IMG img/emm03/pr3_bsa.jpg 86% fija]]
@@ -776,7 +791,9 @@ La **seroalbúmina bovina (BSA)** transporta fármacos en la sangre. Tiene **dos
 ##### P5 · Citocromo c: CD en el UV lejano y en el visible
 
 <div class="enun" markdown="1">
-El **citocromo c** es una proteína pequeña, sobre todo de **hélice α**, con un **hemo**. Un grupo de investigadores preparó mutantes que imitan la acetilación de dos lisinas (K8A, K8Q, K53A y K53Q) y midió su CD en **(A)** el UV lejano y **(B)** el visible. Los autores concluyen que las mutaciones tienen «un efecto despreciable sobre el entorno del hemo».
+**Qué es el citocromo c.** Es una proteína pequeña de la mitocondria que **transporta electrones**. Es sobre todo de **hélice α** y lleva un **hemo** (un anillo con un hierro en el centro, el que acepta y cede el electrón). El hemo absorbe en el **visible**, hacia 410 nm, y por eso la proteína es roja.
+
+**Qué se quiere saber.** En la célula, algunas lisinas del citocromo c pueden **acetilarse**: se les pega un grupo acetilo en la cadena lateral, y la lisina **pierde su carga positiva**. Como no es fácil tener la proteína acetilada pura, se fabrican **mutantes que lo imitan**: se cambia la lisina (K) por **glutamina** (Q), que tiene un tamaño parecido pero **sin carga**, o por **alanina** (A), que quita la cadena lateral. Un grupo de investigadores lo hizo con dos lisinas (K8A, K8Q, K53A y K53Q) y quiso comprobar si las mutaciones cambian la estructura. Para ello midió el CD en **(A)** el UV lejano y **(B)** el visible. Los autores concluyen que las mutaciones tienen «un efecto despreciable sobre el entorno del hemo».
 </div>
 
 [[IMG img/emm03/pr3_cyc_cd.jpg 70% fija]]
