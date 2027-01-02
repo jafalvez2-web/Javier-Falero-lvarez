@@ -1,0 +1,206 @@
+{
+ "nombre": "saxs_historia_18",
+ "marca": "SAXS · Tema 4 · 18",
+ "voz": {
+  "motor": "clon",
+  "muestra": "audio/voz_muestra.wav",
+  "velocidad_clon": 1.0
+ },
+ "escena": "vacia",
+ "titulo": {
+  "g": "P7 · YEZO",
+  "s": "¿Globular? Los datos dicen que no",
+  "tam": 150
+ },
+ "frases": [
+  {
+   "t": "Último ejercicio. El dominio uno de la nucleoproteína del virus *Yezo*. Catorce coma tres kilodalton.",
+   "tres": {
+    "escenario": "figura",
+    "imagen": "../../videos/saxs_t4/fig/p042-041.png",
+    "focos": [
+     {
+      "beat": 1,
+      "r": [
+       0,
+       0,
+       0.52,
+       0.5
+      ],
+      "marca": [
+       0.15,
+       0.05,
+       0.22,
+       0.35
+      ]
+     },
+     {
+      "beat": 3,
+      "r": [
+       0,
+       0.5,
+       0.52,
+       0.5
+      ],
+      "marca": null
+     },
+     {
+      "beat": 6,
+      "r": [
+       0.5,
+       0.5,
+       0.5,
+       0.5
+      ],
+      "marca": null
+     }
+    ],
+    "notas": [
+     {
+      "beat": 0,
+      "html": "N-D1 del virus Yezo: 14,3 kDa · SEC-SAXS",
+      "color": "#ffb347"
+     },
+     {
+      "beat": 1,
+      "html": "7.1 Centro del pico: más señal y RG constante → una especie",
+      "color": "#ffb347"
+     },
+     {
+      "beat": 2,
+      "html": "7.2 Masa SAXS 13,8 ≈ 14,3 kDa → <b>monómero</b> ✓",
+      "color": "#8fd18f"
+     },
+     {
+      "beat": 3,
+      "html": "Kratky: máximo (2,3; 1,4), no vuelve a 0 → <b>alargada</b>, algo flexible",
+      "color": "#ff8a7a"
+     },
+     {
+      "beat": 6,
+      "html": "P(r) con cola · Dmax/RG = 3,4 → alargada, no «globular»",
+      "color": "#ffb347"
+     }
+    ],
+    "ancho": 760
+   }
+  },
+  {
+   "t": "El cromatograma del SEC-SAXS. Se usa el *centro* del pico: más señal, y radio de giro constante."
+  },
+  {
+   "t": "Radio de giro diecinueve. Dmax sesenta y cinco. Masa *trece coma ocho*. Monómero."
+  },
+  {
+   "t": "Pero fíjate en una cosa.",
+   "clima": true,
+   "pausa": 0.7
+  },
+  {
+   "t": "El Kratky: máximo en dos coma tres y uno coma cuatro. A la *derecha* y por encima de la globular."
+  },
+  {
+   "t": "Y no vuelve a cero. *Alargada*, algo flexible."
+  },
+  {
+   "t": "La P de r, con cola. Dmax entre radio de giro: *tres coma cuatro*. Los autores exageran al llamarla globular."
+  },
+  {
+   "t": "*CRYSOL* calcula la curva de una estructura que ya tienes. *DAMMIN* y *GASBOR* son ab initio: bolitas.",
+   "tres": {
+    "escenario": "figura",
+    "imagen": "../../videos/saxs_t4/fig/p043-042.png",
+    "focos": [
+     {
+      "beat": 0,
+      "r": [
+       0,
+       0,
+       1,
+       0.5
+      ],
+      "marca": null
+     },
+     {
+      "beat": 1,
+      "r": [
+       0.2,
+       0.25,
+       0.6,
+       0.25
+      ],
+      "marca": null
+     },
+     {
+      "beat": 2,
+      "r": [
+       0,
+       0.5,
+       0.5,
+       0.5
+      ],
+      "marca": null
+     },
+     {
+      "beat": 3,
+      "r": [
+       0,
+       0,
+       1,
+       0.5
+      ],
+      "marca": null
+     }
+    ],
+    "notas": [
+     {
+      "beat": 0,
+      "html": "7.3 CRYSOL: curva de una estructura conocida · DAMMIN/GASBOR: ab initio",
+      "color": "#ffb347"
+     },
+     {
+      "beat": 1,
+      "html": "χ²: CRYSOL 1,7 · GASBOR 1,3 → los dos ≈ 1",
+      "color": "#8fd18f"
+     },
+     {
+      "beat": 2,
+      "html": "7.4 Envoltura 68 × 31 Å ≈ Dmax 65 Å → coherente y alargada",
+      "color": "#4fb0ff"
+     },
+     {
+      "beat": 3,
+      "html": "7.5 Datos sin nombre en la leyenda · escala mal elegida · s = q sin avisar",
+      "color": "#ffb347"
+     }
+    ],
+    "ancho": 640
+   }
+  },
+  {
+   "t": "Chi cuadrado: uno coma siete y uno coma tres. Los dos, cerca de *uno*."
+  },
+  {
+   "t": "La envoltura: sesenta y ocho por treinta y uno. Cuadra con la Dmax. Todo *coherente*. Y alargada."
+  },
+  {
+   "t": "Y un fallo de la figura: los datos sin nombre en la leyenda, y *s* en vez de q sin avisar."
+  },
+  {
+   "t": "Tema cuatro, *terminado*.",
+   "plano": "final"
+  }
+ ],
+ "musica": {
+  "archivo": "audio/musica_referencia.wav",
+  "corte": [
+   80.6,
+   82.2
+  ],
+  "fin": 104.6,
+  "bucle": 40,
+  "pulso": 0.4185,
+  "silencio": 1.8,
+  "volumen": 1.7
+ }
+}

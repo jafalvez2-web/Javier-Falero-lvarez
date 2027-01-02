@@ -1,0 +1,134 @@
+{
+ "nombre": "saxs_historia_16",
+ "marca": "SAXS · Tema 4 · 16",
+ "voz": {
+  "motor": "clon",
+  "muestra": "audio/voz_muestra.wav",
+  "velocidad_clon": 1.0
+ },
+ "escena": "vacia",
+ "titulo": {
+  "g": "P5 · ABC",
+  "s": "Un transportador en movimiento",
+  "tam": 150
+ },
+ "frases": [
+  {
+   "t": "Ejercicio cinco. Un transportador *ABC*. Con ATP cambia de forma.",
+   "tres": {
+    "escenario": "figura",
+    "imagen": "../../videos/saxs_t4/fig/p039-038.png",
+    "focos": [
+     {
+      "beat": 3,
+      "r": [
+       0,
+       0,
+       1,
+       1
+      ],
+      "marca": [
+       0.12,
+       0.12,
+       0.16,
+       0.72
+      ]
+     },
+     {
+      "beat": 5,
+      "r": [
+       0,
+       0,
+       1,
+       1
+      ],
+      "marca": [
+       0.3,
+       0.12,
+       0.65,
+       0.72
+      ]
+     }
+    ],
+    "notas": [
+     {
+      "beat": 0,
+      "html": "IF (47,9 Å) → Occ (44,0 Å) → OF (45,4 Å)",
+      "color": "#ffb347"
+     },
+     {
+      "beat": 2,
+      "html": "5.1 RG de Guinier en cada curva · sincrotrón: curvas en ms",
+      "color": "#ffb347"
+     },
+     {
+      "beat": 3,
+      "html": "Baja a ΔRG ≈ −3 Å (rosa) y se queda en −2 Å (amarillo)",
+      "color": "#ffb347"
+     },
+     {
+      "beat": 5,
+      "html": "Mínimo = ocluido · meseta = abierto hacia fuera",
+      "color": "#8fd18f"
+     },
+     {
+      "beat": 7,
+      "html": "5.3 Control: <b>I(0) constante</b> → misma masa → cambio de conformación",
+      "color": "#4fb0ff"
+     },
+     {
+      "beat": 9,
+      "html": "5.4 Cuadra el IF abierto (47,9 Å): en disolución, más abierto que en el cristal",
+      "color": "#8fd18f"
+     }
+    ],
+    "ancho": 700
+   }
+  },
+  {
+   "t": "Abierto hacia dentro. *Ocluido*. Abierto hacia fuera."
+  },
+  {
+   "t": "Cada radio de giro sale de un *Guinier*. Y hace falta un sincrotrón: curvas en *milisegundos*."
+  },
+  {
+   "t": "Añades ATP. El radio de giro baja rápido, unos *tres* ångströms."
+  },
+  {
+   "t": "Luego sube un poco. Y se queda en menos *dos*."
+  },
+  {
+   "t": "Lo teórico: a ocluido, menos tres coma nueve. A abierto hacia fuera, más uno coma cuatro."
+  },
+  {
+   "t": "El mínimo es el *ocluido*. La meseta, el abierto hacia *fuera*."
+  },
+  {
+   "t": "Pero fíjate en una cosa.",
+   "clima": true,
+   "pausa": 0.7
+  },
+  {
+   "t": "¿Agregación o cambio de forma? Mira *I de cero*. Si no cambia, la masa es la misma."
+  },
+  {
+   "t": "Y cuadra el modelo *abierto*, cuarenta y siete coma nueve. En disolución, más abierto que en el *cristal*."
+  },
+  {
+   "t": "El ciclo, en *tiempo real*.",
+   "plano": "final"
+  }
+ ],
+ "musica": {
+  "archivo": "audio/musica_referencia.wav",
+  "corte": [
+   80.6,
+   82.2
+  ],
+  "fin": 104.6,
+  "bucle": 40,
+  "pulso": 0.4185,
+  "silencio": 1.8,
+  "volumen": 1.7
+ }
+}

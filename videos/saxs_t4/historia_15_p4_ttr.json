@@ -1,0 +1,239 @@
+{
+ "nombre": "saxs_historia_15",
+ "marca": "SAXS · Tema 4 · 15",
+ "voz": {
+  "motor": "clon",
+  "muestra": "audio/voz_muestra.wav",
+  "velocidad_clon": 1.0
+ },
+ "escena": "vacia",
+ "titulo": {
+  "g": "P4 · TTR",
+  "s": "Transtiretina, SEC-SAXS y fármacos",
+  "tam": 150
+ },
+ "frases": [
+  {
+   "t": "Ejercicio cuatro. La *transtiretina*. Un tetrámero. Si se disocia, forma amiloide.",
+   "tres": {
+    "escenario": "figura",
+    "imagen": "../../videos/saxs_t4/fig/p037-036.png",
+    "focos": [
+     {
+      "beat": 2,
+      "r": [
+       0,
+       0,
+       1,
+       0.47
+      ],
+      "marca": null
+     },
+     {
+      "beat": 3,
+      "r": [
+       0.25,
+       0,
+       0.5,
+       0.47
+      ],
+      "marca": [
+       0.36,
+       0.15,
+       0.17,
+       0.16
+      ]
+     },
+     {
+      "beat": 5,
+      "r": [
+       0,
+       0.47,
+       0.5,
+       0.53
+      ],
+      "marca": null
+     },
+     {
+      "beat": 6,
+      "r": [
+       0.5,
+       0.47,
+       0.5,
+       0.53
+      ],
+      "marca": null
+     }
+    ],
+    "notas": [
+     {
+      "beat": 0,
+      "html": "TTR: tetrámero (4 × 14 kDa) · si se disocia → amiloide",
+      "color": "#ffb347"
+     },
+     {
+      "beat": 2,
+      "html": "4.1 SEC-SAXS: cada especie pura, sin agregados",
+      "color": "#ffb347"
+     },
+     {
+      "beat": 3,
+      "html": "RG constante (24,3 Å) → una sola especie · N ≈ 4 → <b>tetrámero</b>",
+      "color": "#8fd18f"
+     },
+     {
+      "beat": 5,
+      "html": "4.2 CRYSOL: 1TTA χ² = 6,1 (mejor) … 3I9P 11,6 (peor)",
+      "color": "#ffb347"
+     },
+     {
+      "beat": 6,
+      "html": "Mismo tamaño y forma → iguales a q bajo; solo difieren detalles → q alto",
+      "color": "#4fb0ff"
+     }
+    ],
+    "ancho": 800
+   }
+  },
+  {
+   "t": "Dos fármacos la estabilizan: *tafamidis* y *tolcapona*."
+  },
+  {
+   "t": "Se mide por *SEC-SAXS*. Cada especie pura, sin agregados."
+  },
+  {
+   "t": "Puntos rojos: radio de giro constante, *veinticuatro coma tres*. Una sola especie."
+  },
+  {
+   "t": "Cuadrados negros: número de subunidades. *Cuatro*. Tetrámero."
+  },
+  {
+   "t": "Figuras b y c: cinco estructuras del cristal. La mejor, chi cuadrado *seis coma uno*. La peor, once coma seis."
+  },
+  {
+   "t": "¿Por qué solo difieren a q alto? Porque son el *mismo* tetrámero."
+  },
+  {
+   "t": "Solo cambian detalles pequeños. Distancias cortas: *q alto*."
+  },
+  {
+   "t": "El tetrámero real. La estructura *uno te te a*.",
+   "tres": {
+    "escenario": "galeria",
+    "mols": [
+     {
+      "mol": "1TTA",
+      "nombre": "TTR (tetrámero, 1TTA)",
+      "rgEn": 1
+     }
+    ]
+   }
+  },
+  {
+   "t": "Su radio de giro, unos *veintitrés* ångströms. Casi lo del SAXS. Disociado, I de cero caería a la *cuarta* parte."
+  },
+  {
+   "t": "Ahora, un fármaco por tetrámero. En urea *ocho molar*.",
+   "tres": {
+    "escenario": "figura",
+    "imagen": "../../videos/saxs_t4/fig/p038-037.png",
+    "focos": [
+     {
+      "beat": 1,
+      "r": [
+       0,
+       0,
+       1,
+       0.36
+      ],
+      "marca": null
+     },
+     {
+      "beat": 2,
+      "r": [
+       0,
+       0.33,
+       1,
+       0.36
+      ],
+      "marca": null
+     },
+     {
+      "beat": 4,
+      "r": [
+       0,
+       0.64,
+       1,
+       0.36
+      ],
+      "marca": null
+     }
+    ],
+    "notas": [
+     {
+      "beat": 0,
+      "html": "4.3 Un fármaco por tetrámero (1:1), urea 8 M",
+      "color": "#ffb347"
+     },
+     {
+      "beat": 1,
+      "html": "Tafamidis: RG ≈ 30 Å constante → sigue siendo tetrámero",
+      "color": "#8fd18f"
+     },
+     {
+      "beat": 2,
+      "html": "Tolcapona: RG > 47 Å y subiendo → <b>agregada</b>",
+      "color": "#ff8a7a"
+     },
+     {
+      "beat": 4,
+      "html": "Flecha a q bajo: datos > modelo → algo de agregados",
+      "color": "#ffb347"
+     },
+     {
+      "beat": 5,
+      "html": "4.4 2:1 → igual · 1:1 → solo tafamidis · 4.5 RMN, SEC-MALS…",
+      "color": "#4fb0ff"
+     }
+    ],
+    "ancho": 640
+   }
+  },
+  {
+   "t": "Con tafamidis: radio de giro constante, unos *treinta*. Sigue siendo tetrámero."
+  },
+  {
+   "t": "Pero fíjate en una cosa.",
+   "clima": true,
+   "pausa": 0.7
+  },
+  {
+   "t": "Con tolcapona, el radio de giro pasa de *cuarenta y siete*, y sube. Se ha *agregado*."
+  },
+  {
+   "t": "Y la flecha a q bajo: los datos suben sobre el modelo. Algo de *agregados*."
+  },
+  {
+   "t": "¿Estabilizan igual? Con dos por tetrámero, sí. Con uno, solo el *tafamidis*."
+  },
+  {
+   "t": "No es consistente decir que son *iguales*."
+  },
+  {
+   "t": "El tafamidis *protege* mejor.",
+   "plano": "final"
+  }
+ ],
+ "musica": {
+  "archivo": "audio/musica_referencia.wav",
+  "corte": [
+   80.6,
+   82.2
+  ],
+  "fin": 104.6,
+  "bucle": 40,
+  "pulso": 0.4185,
+  "silencio": 1.8,
+  "volumen": 1.7
+ }
+}

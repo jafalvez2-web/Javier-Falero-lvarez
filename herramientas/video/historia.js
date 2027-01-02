@@ -554,7 +554,7 @@
     Object.entries(EXTRA).forEach(([k, e]) => { if (e.div) { const on = k === P.p; e.div.style.opacity = on ? 1 : 0; if (on) e.fn(P.lt); } });
     const pz = $("#pizarra"), e = EXTRA[P.p];
     if (e && e.piz) {
-      if (pz._k !== P.p) { pz._k = P.p; pz.innerHTML = (e.piz.titulo ? `<div class="tt">${e.piz.titulo}</div>` : "") + e.piz.lineas.map(l => `<div class="l ${l.c || ""}">${l.t}</div>`).join(""); }
+      if (pz._k !== P.p) { pz._k = P.p; pz.innerHTML = (e.piz.titulo ? `<div class="tt">${e.piz.titulo}</div>` : "") + e.piz.lineas.map(l => `<div class="l ${l.c || ""}">${l.t}</div>`).join(""); let fs = 38; pz.style.fontSize = fs + "px"; while (pz.scrollHeight > pz.clientHeight + 2 && fs > 20) { fs -= 2; pz.style.fontSize = fs + "px"; } }
       pz.style.opacity = entre(P.lt, 0, .4);
       [...pz.querySelectorAll(".l")].forEach((d, j) => { const a = entre(P.lt, P.T[Math.min(e.piz.lineas[j].en || 0, P.T.length - 1)] - .1, .4); d.style.opacity = a; d.style.transform = `translateX(${((1 - a) * 30).toFixed(1)}px)`; });
     } else pz.style.opacity = 0;

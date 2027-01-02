@@ -1,0 +1,219 @@
+{
+ "nombre": "saxs_historia_13",
+ "marca": "SAXS · Tema 4 · 13",
+ "voz": {
+  "motor": "clon",
+  "muestra": "audio/voz_muestra.wav",
+  "velocidad_clon": 1.0
+ },
+ "escena": "vacia",
+ "titulo": {
+  "g": "P2 · RTX",
+  "s": "Plegar una proteína desordenada con calcio",
+  "tam": 150
+ },
+ "frases": [
+  {
+   "t": "Ejercicio dos. Los dominios *RTX*. Dentro de la bacteria, sin calcio, están desordenados.",
+   "tres": {
+    "escenario": "figura",
+    "imagen": "../../videos/saxs_t4/fig/p034-033.png",
+    "focos": [
+     {
+      "beat": 2,
+      "r": [
+       0,
+       0,
+       0.55,
+       1
+      ],
+      "marca": null
+     },
+     {
+      "beat": 4,
+      "r": [
+       0.55,
+       0,
+       0.45,
+       1
+      ],
+      "marca": [
+       0.56,
+       0.78,
+       0.42,
+       0.2
+      ]
+     },
+     {
+      "beat": 6,
+      "r": [
+       0.55,
+       0,
+       0.45,
+       0.72
+      ],
+      "marca": null
+     }
+    ],
+    "notas": [
+     {
+      "beat": 0,
+      "html": "RTX: desordenado sin Ca²⁺ → rollo β con Ca²⁺",
+      "color": "#ffb347"
+     },
+     {
+      "beat": 2,
+      "html": "2.1 Ejes: q (nm⁻¹, log) e I(q) (log) · RG por Guinier, q·RG < 1,3",
+      "color": "#ffb347"
+     },
+     {
+      "beat": 4,
+      "html": "Tris: RG 3,8 nm (desordenado) · Mg²⁺: igual → no pliega",
+      "color": "#ffb347"
+     },
+     {
+      "beat": 6,
+      "html": "Ca²⁺: 2,0 nm (plegado) · Sr²⁺: 3,1 → 2,1 · Ba²⁺: 2,7 (parcial)",
+      "color": "#8fd18f"
+     },
+     {
+      "beat": 8,
+      "html": "Ca²⁺ > Sr²⁺ > Ba²⁺ ≫ Mg²⁺",
+      "color": "#4fb0ff"
+     }
+    ],
+    "ancho": 760
+   }
+  },
+  {
+   "t": "Fuera, con calcio, se pliegan en un *rollo beta*."
+  },
+  {
+   "t": "Figura C. q en nanómetros a la menos uno, en logaritmo. Intensidad en logaritmo."
+  },
+  {
+   "t": "El radio de giro sale de *Guinier*. Con q por radio de giro menor que uno coma tres."
+  },
+  {
+   "t": "Figura D. Sin cationes, radio de giro *tres coma ocho* nanómetros. Desordenado."
+  },
+  {
+   "t": "Con magnesio, igual. El magnesio *no* lo pliega."
+  },
+  {
+   "t": "Con calcio, a un milimolar, baja a *dos* nanómetros. Se pliega."
+  },
+  {
+   "t": "Con estroncio hace falta más. Y con bario solo baja a dos coma siete. Plegado *parcial*."
+  },
+  {
+   "t": "Orden: calcio, estroncio, bario… y muy lejos, *magnesio*."
+  },
+  {
+   "t": "El Kratky adimensional. Sin cationes, y con magnesio: *meseta*. Desordenado.",
+   "tres": {
+    "escenario": "figura",
+    "imagen": "../../videos/saxs_t4/fig/p034-034.png",
+    "focos": [
+     {
+      "beat": 0,
+      "r": [
+       0,
+       0.08,
+       0.21,
+       0.92
+      ],
+      "marca": null
+     },
+     {
+      "beat": 1,
+      "r": [
+       0.2,
+       0.08,
+       0.56,
+       0.92
+      ],
+      "marca": null
+     },
+     {
+      "beat": 2,
+      "r": [
+       0.68,
+       0,
+       0.32,
+       1
+      ],
+      "marca": null
+     }
+    ],
+    "notas": [
+     {
+      "beat": 0,
+      "html": "2.3 Kratky: gris y Mg²⁺ → meseta (desordenado)",
+      "color": "#ffb347"
+     },
+     {
+      "beat": 1,
+      "html": "Ca²⁺ y Sr²⁺ 10 mM → campana que baja (plegado) · Ba²⁺, Sr²⁺ 1 mM → intermedio",
+      "color": "#8fd18f"
+     },
+     {
+      "beat": 2,
+      "html": "P(r): ancha con cola (desordenado) → estrecha y simétrica con Ca²⁺",
+      "color": "#4fb0ff"
+     },
+     {
+      "beat": 4,
+      "html": "2.4 Tamaño del ion: Mg²⁺ 86 · <b>Ca²⁺ 114</b> · Sr²⁺ 132 · Ba²⁺ 149 pm",
+      "color": "#ffb347"
+     },
+     {
+      "beat": 7,
+      "html": "2.5 CD UV lejano: 200 nm (ovillo) → 218 nm (lámina β) con Ca²⁺",
+      "color": "#8fd18f"
+     }
+    ],
+    "ancho": 800
+   }
+  },
+  {
+   "t": "Con calcio y estroncio diez: *campana* que baja. Cerca de raíz de tres y uno coma uno. Plegado."
+  },
+  {
+   "t": "La P de r. Sin cationes, ancha y con cola. Con calcio, *estrecha* y simétrica."
+  },
+  {
+   "t": "Las tres gráficas dicen *lo mismo*."
+  },
+  {
+   "t": "Pero fíjate en una cosa.",
+   "clima": true,
+   "pausa": 0.7
+  },
+  {
+   "t": "¿Por qué el calcio? Por el *tamaño*. Ciento catorce picómetros."
+  },
+  {
+   "t": "El estroncio cabe peor. El bario es demasiado grande. El magnesio, demasiado *pequeño*."
+  },
+  {
+   "t": "Y para confirmar la lámina beta: *dicroísmo circular*. De doscientos a doscientos dieciocho nanómetros con calcio."
+  },
+  {
+   "t": "El calcio *pliega* el RTX.",
+   "plano": "final"
+  }
+ ],
+ "musica": {
+  "archivo": "audio/musica_referencia.wav",
+  "corte": [
+   80.6,
+   82.2
+  ],
+  "fin": 104.6,
+  "bucle": 40,
+  "pulso": 0.4185,
+  "silencio": 1.8,
+  "volumen": 1.7
+ }
+}

@@ -1,0 +1,197 @@
+{
+ "nombre": "saxs_historia_12",
+ "marca": "SAXS · Tema 4 · 12",
+ "voz": {
+  "motor": "clon",
+  "muestra": "audio/voz_muestra.wav",
+  "velocidad_clon": 1.0
+ },
+ "escena": "vacia",
+ "titulo": {
+  "g": "P1 · VSG",
+  "s": "¿Monómero, dímero o trímero?",
+  "tam": 150
+ },
+ "frases": [
+  {
+   "t": "Ejercicio uno. La *VSG* cubre al parásito de la enfermedad del sueño.",
+   "tres": {
+    "escenario": "figura",
+    "imagen": "../../videos/saxs_t4/fig/p032-032.png",
+    "focos": [
+     {
+      "beat": 2,
+      "r": [
+       0,
+       0,
+       0.5,
+       0.47
+      ],
+      "marca": [
+       0.1,
+       0.04,
+       0.2,
+       0.38
+      ]
+     },
+     {
+      "beat": 5,
+      "r": [
+       0.48,
+       0,
+       0.52,
+       0.47
+      ],
+      "marca": [
+       0.62,
+       0.02,
+       0.32,
+       0.2
+      ]
+     },
+     {
+      "beat": 7,
+      "r": [
+       0,
+       0.5,
+       0.53,
+       0.5
+      ],
+      "marca": [
+       0.24,
+       0.53,
+       0.2,
+       0.25
+      ]
+     },
+     {
+      "beat": 9,
+      "r": [
+       0.5,
+       0.5,
+       0.25,
+       0.5
+      ],
+      "marca": null
+     },
+     {
+      "beat": 12,
+      "r": [
+       0.74,
+       0.5,
+       0.26,
+       0.5
+      ],
+      "marca": null
+     }
+    ],
+    "notas": [
+     {
+      "beat": 0,
+      "html": "VSG LiTat 1.3: monómero ≈ 50 kDa (gel). ¿Dímero o trímero?",
+      "color": "#ffb347"
+     },
+     {
+      "beat": 2,
+      "html": "1.1 AGF: pico a ≈ 280 kDa y otro a ≈ 100 kDa → ¿5–6 subunidades?",
+      "color": "#ffb347"
+     },
+     {
+      "beat": 4,
+      "html": "La columna da masa <b>aparente</b>: alargada o glicosilada → parece más pesada",
+      "color": "#ff8a7a"
+     },
+     {
+      "beat": 5,
+      "html": "1.2 SEC-MALS: 124–146 kDa → <b>trímero</b> (3 × 45 ≈ 135)",
+      "color": "#8fd18f"
+     },
+     {
+      "beat": 7,
+      "html": "1.3 SAXS · recuadro = Guinier recto → monodispersa; RG de la pendiente",
+      "color": "#ffb347"
+     },
+     {
+      "beat": 9,
+      "html": "1.4 Kratky: BSA = globular · Tau = IDP · VSG = varios máximos, no vuelve a 0",
+      "color": "#4fb0ff"
+     },
+     {
+      "beat": 12,
+      "html": "P(r): dos máximos + cola hasta Dmax ≈ 165 Å → <b>alargada</b>",
+      "color": "#ffb347"
+     },
+     {
+      "beat": 14,
+      "html": "1.5 χ² = 168 con un modelo rígido; bien con un conjunto → <b>dominio C-terminal flexible</b>",
+      "color": "#8fd18f"
+     }
+    ],
+    "ancho": 800
+   }
+  },
+  {
+   "t": "En el gel, una banda de unos *cincuenta* kilodalton. ¿Qué es en disolución?"
+  },
+  {
+   "t": "Figura A, la exclusión molecular. Un pico a unos *doscientos ochenta* kilodalton."
+  },
+  {
+   "t": "Serían cinco o seis subunidades. No cuadra con *nada*."
+  },
+  {
+   "t": "¿Por qué? La columna da una masa *aparente*. Una proteína alargada o glicosilada sale antes. Y parece más *pesada*."
+  },
+  {
+   "t": "Figura B, el *SEC-MALS*. Masa absoluta. Entre ciento veinticuatro y ciento cuarenta y seis."
+  },
+  {
+   "t": "Con unos cuarenta y cinco por subunidad: un *trímero*."
+  },
+  {
+   "t": "Figura C, el SAXS. Un mínimo hacia cero coma trece: estructura *definida*."
+  },
+  {
+   "t": "Y el recuadro, el Guinier: una recta larga. Muestra *monodispersa*."
+  },
+  {
+   "t": "Pero fíjate en una cosa.",
+   "clima": true,
+   "pausa": 0.7
+  },
+  {
+   "t": "Figura D, el Kratky. La BSA, gris, es la globular. La Tau, marrón, la *desordenada*."
+  },
+  {
+   "t": "La VSG está en medio. Varios máximos, y no vuelve a cero. Varios dominios, algo *flexible*."
+  },
+  {
+   "t": "Figura E, la P de r. Dos máximos y una cola hasta *ciento sesenta y cinco*. Alargada."
+  },
+  {
+   "t": "Por eso la columna la veía tan *pesada*."
+  },
+  {
+   "t": "El trímero rígido de AlphaFold da chi cuadrado *ciento sesenta y ocho*. Pésimo."
+  },
+  {
+   "t": "Con el dominio C-terminal suelto, ajusta muy bien. Ese dominio se *mueve*."
+  },
+  {
+   "t": "Un trímero *alargado* y flexible.",
+   "plano": "final"
+  }
+ ],
+ "musica": {
+  "archivo": "audio/musica_referencia.wav",
+  "corte": [
+   80.6,
+   82.2
+  ],
+  "fin": 104.6,
+  "bucle": 40,
+  "pulso": 0.4185,
+  "silencio": 1.8,
+  "volumen": 1.7
+ }
+}

@@ -1,0 +1,189 @@
+{
+ "nombre": "saxs_historia_14",
+ "marca": "SAXS · Tema 4 · 14",
+ "voz": {
+  "motor": "clon",
+  "muestra": "audio/voz_muestra.wav",
+  "velocidad_clon": 1.0
+ },
+ "escena": "vacia",
+ "titulo": {
+  "g": "P3 · G4",
+  "s": "Un G-cuádruplex por SAXS",
+  "tam": 150
+ },
+ "frases": [
+  {
+   "t": "Ejercicio tres. Los telómeros. Con potasio, cuatro guaninas forman un cuarteto. Y se apilan: un *G-cuádruplex*.",
+   "tres": {
+    "escenario": "galeria",
+    "mols": [
+     {
+      "mol": "2GKU",
+      "nombre": "G4 plegado (K⁺)",
+      "curva": 2,
+      "etqCurva": "plegado",
+      "grosor": 1.5
+     },
+     {
+      "mol": "2GKU",
+      "tipo": "desplegada",
+      "conf": 40,
+      "giro": 1.0,
+      "sem": 3,
+      "nombre": "Hebra desplegada (pH 11,5)",
+      "curva": 2,
+      "etqCurva": "desplegado",
+      "color": "#4fb0ff",
+      "colorCurva": "#2f6fb8",
+      "posEt": 0.8,
+      "grosor": 1.5
+     }
+    ],
+    "grafica": {
+     "modo": "kadim",
+     "titulo": "Kratky adimensional calculado",
+     "aparece": 2,
+     "xmax": 8,
+     "marcas": [
+      {
+       "beat": 2,
+       "punto": [
+        1.732,
+        1.104
+       ],
+       "texto": "(√3 ; 1,1)",
+       "color": "#c8453a"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "t": "¿Por qué se ve tan bien algo tan pequeño? Por el *contraste*. Los fosfatos tienen muchos electrones."
+  },
+  {
+   "t": "Sus curvas calculadas. Plegado: *campana*. Desplegado: *meseta*."
+  },
+  {
+   "t": "Figura A. Con potasio y con litio, plana al principio y cae tarde: *compacta*.",
+   "tres": {
+    "escenario": "figura",
+    "imagen": "../../videos/saxs_t4/fig/p035-035.png",
+    "focos": [
+     {
+      "beat": 0,
+      "r": [
+       0,
+       0,
+       0.36,
+       1
+      ],
+      "marca": null
+     },
+     {
+      "beat": 2,
+      "r": [
+       0.33,
+       0,
+       0.34,
+       1
+      ],
+      "marca": null
+     },
+     {
+      "beat": 3,
+      "r": [
+       0.64,
+       0,
+       0.36,
+       1
+      ],
+      "marca": null
+     }
+    ],
+    "notas": [
+     {
+      "beat": 0,
+      "html": "3.2 (A) K⁺ y Li⁺: compacta · pH 11,5: más grande y desordenada",
+      "color": "#ffb347"
+     },
+     {
+      "beat": 2,
+      "html": "(B) K⁺, Li⁺: campana en (√3; 1,1) · pH 11,5: meseta",
+      "color": "#4fb0ff"
+     },
+     {
+      "beat": 3,
+      "html": "(C) K⁺: Dmax ≈ 40 · Li⁺ ≈ 45 · pH 11,5: cola hasta 83 Å",
+      "color": "#8fd18f"
+     },
+     {
+      "beat": 5,
+      "html": "3.3 Dmax 83 Å > 75 Å (forma B) → hebra extendida y flexible (EOM)",
+      "color": "#ffb347"
+     },
+     {
+      "beat": 8,
+      "html": "3.4 Guinier: pendiente menos negativa, I(0) igual · P(r): se estrecha",
+      "color": "#4fb0ff"
+     },
+     {
+      "beat": 10,
+      "html": "3.5 CD UV cercano: máx. 290, hombro 265, mín. 240 nm",
+      "color": "#8fd18f"
+     }
+    ],
+    "ancho": 820
+   }
+  },
+  {
+   "t": "A pH once coma cinco, cae antes y más despacio: más grande y *desordenada*."
+  },
+  {
+   "t": "Figura B, el Kratky. Con potasio y litio, el máximo justo en *raíz de tres, uno coma uno*. A pH once coma cinco, meseta."
+  },
+  {
+   "t": "Figura C, la P de r. Con potasio, Dmax unos *cuarenta*. A pH once coma cinco, cola hasta *ochenta y tres*."
+  },
+  {
+   "t": "Potasio: G4 plegado. Litio: compacto, pero no estable. pH once coma cinco: *desplegado*."
+  },
+  {
+   "t": "Pero fíjate en una cosa.",
+   "clima": true,
+   "pausa": 0.7
+  },
+  {
+   "t": "Ochenta y tres es más que una hebra rígida en forma B: setenta y cinco."
+  },
+  {
+   "t": "Basta con que algunas conformaciones estén muy *estiradas*. Se describe con un conjunto, *EOM*."
+  },
+  {
+   "t": "De pH once coma cinco a siete, el radio de giro baja de veinticuatro a *doce coma seis*."
+  },
+  {
+   "t": "En Guinier, la recta se aplana. Pero *I de cero* no cambia: misma masa."
+  },
+  {
+   "t": "Y el dicroísmo en el UV cercano: máximo a doscientos noventa, hombro a doscientos sesenta y cinco, *mínimo* a doscientos cuarenta."
+  },
+  {
+   "t": "Un G4 visto por *SAXS*.",
+   "plano": "final"
+  }
+ ],
+ "musica": {
+  "archivo": "audio/musica_referencia.wav",
+  "corte": [
+   80.6,
+   82.2
+  ],
+  "fin": 104.6,
+  "bucle": 40,
+  "pulso": 0.4185,
+  "silencio": 1.8,
+  "volumen": 1.7
+ }
+}

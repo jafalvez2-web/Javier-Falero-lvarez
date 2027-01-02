@@ -1,0 +1,426 @@
+{
+ "nombre": "saxs_historia_11",
+ "marca": "SAXS · Tema 4 · 11",
+ "voz": {
+  "motor": "clon",
+  "muestra": "audio/voz_muestra.wav",
+  "velocidad_clon": 1.0
+ },
+ "escena": "vacia",
+ "titulo": {
+  "g": "EX-1",
+  "s": "Enero 2025: la lectina RSL y el Q7",
+  "tam": 150
+ },
+ "frases": [
+  {
+   "t": "Examen de enero de dos mil veinticinco. Tienes una lectina, la *RSL*. Un trímero.",
+   "tres": {
+    "escenario": "figura",
+    "imagen": "../../videos/saxs_t4/fig/p027-029.png",
+    "focos": [
+     {
+      "beat": 4,
+      "r": [
+       0,
+       0,
+       1,
+       0.78
+      ],
+      "marca": null
+     }
+    ],
+    "notas": [
+     {
+      "beat": 0,
+      "html": "<b>RSL*</b>: trímero con la Lys34 dimetilada → se une a Q7",
+      "color": "#ffb347"
+     },
+     {
+      "beat": 2,
+      "html": "<b>RSLex*</b>: mutante N79K/T82Y → <b>dos</b> lisinas dimetiladas por subunidad",
+      "color": "#4fb0ff"
+     },
+     {
+      "beat": 4,
+      "html": "Negro: sin Q7 · Amarillo y verde: + Q7 · Celeste: modelo del trímero",
+      "color": "#ffb347"
+     },
+     {
+      "beat": 6,
+      "html": "<b>1.1</b> Técnica, ejes e información (1 p) · <b>1.2</b> Diferencia RSL* / RSLex* (0,5 p)",
+      "color": "#8fd18f"
+     }
+    ],
+    "ancho": 760
+   }
+  },
+  {
+   "t": "Le dimetilan la lisina treinta y cuatro. Esa forma se llama *RSL asterisco*. Y se une a un anillo sintético, el *Q7*."
+  },
+  {
+   "t": "Luego hacen un mutante, *RSLex asterisco*. Con una lisina más, la setenta y nueve."
+  },
+  {
+   "t": "Ahora cada subunidad tiene *dos* sitios para el Q7."
+  },
+  {
+   "t": "La figura. Negro, sin Q7. Amarillo y verde, con cada vez más *Q7*."
+  },
+  {
+   "t": "Y celeste, la curva calculada del *trímero* del cristal."
+  },
+  {
+   "t": "Te preguntan dos cosas. Qué técnica es, sus ejes y qué información da."
+  },
+  {
+   "t": "Y la diferencia entre *RSL asterisco* y *RSLex asterisco*."
+  },
+  {
+   "t": "Mira los ejes. Abajo, *q*, en ångström a la menos uno. De cero coma cero tres a cero coma cinco.",
+   "tres": {
+    "escenario": "figura",
+    "imagen": "../../videos/saxs_t4/fig/p027-029.png",
+    "focos": [
+     {
+      "beat": 0,
+      "r": [
+       0,
+       0.55,
+       1,
+       0.25
+      ],
+      "marca": [
+       0.05,
+       0.62,
+       0.9,
+       0.12
+      ]
+     },
+     {
+      "beat": 2,
+      "r": [
+       0,
+       0,
+       0.5,
+       0.78
+      ],
+      "marca": [
+       0,
+       0.02,
+       0.08,
+       0.62
+      ]
+     },
+     {
+      "beat": 3,
+      "r": [
+       0,
+       0,
+       0.5,
+       0.7
+      ],
+      "marca": [
+       0.13,
+       0.3,
+       0.25,
+       0.35
+      ]
+     },
+     {
+      "beat": 5,
+      "r": [
+       0,
+       0,
+       1,
+       0.7
+      ],
+      "marca": null
+     }
+    ],
+    "notas": [
+     {
+      "beat": 0,
+      "html": "Eje x: <b>q (Å⁻¹)</b>, de 0,03 a 0,5 → transferencia de momento",
+      "color": "#ffb347"
+     },
+     {
+      "beat": 2,
+      "html": "Eje y: <b>I(q)</b> en escala log (probablemente ln I)",
+      "color": "#ffb347"
+     },
+     {
+      "beat": 3,
+      "html": "Mínimo a q ≈ 0,2 y máximo hacia 0,25–0,3 → partícula <b>compacta y simétrica</b>",
+      "color": "#8fd18f"
+     },
+     {
+      "beat": 5,
+      "html": "Celeste = negro → <b>en disolución son el trímero del cristal</b>",
+      "color": "#4fb0ff"
+     }
+    ],
+    "ancho": 760
+   }
+  },
+  {
+   "t": "Eso ya te dice que es un *SAXS*."
+  },
+  {
+   "t": "Arriba, la intensidad. En escala *logarítmica*. Probablemente logaritmo neperiano de I."
+  },
+  {
+   "t": "Ahora la forma. Cae suave, hace un *mínimo* hacia cero coma dos. Y luego un máximo pequeño."
+  },
+  {
+   "t": "Eso es una partícula *compacta* y simétrica. El trímero."
+  },
+  {
+   "t": "Y la celeste cae *encima* de la negra. En las dos proteínas."
+  },
+  {
+   "t": "Sin Q7, las dos son el *trímero* del cristal."
+  },
+  {
+   "t": "La respuesta de diez. Técnica: *SAXS*. Dispersión de rayos X a bajo ángulo.",
+   "pizarra": {
+    "titulo": "1.1 · LA RESPUESTA DE 10",
+    "lineas": [
+     {
+      "t": "Técnica: SAXS, dispersión de rayos X a bajo ángulo",
+      "en": 0,
+      "c": ""
+     },
+     {
+      "t": "Haz → disolución → dispersión ELÁSTICA por los electrones → detector 2D → anillos → se resta el tampón",
+      "en": 1,
+      "c": "peq"
+     },
+     {
+      "t": "x: q = 4π·sen θ/λ (Å⁻¹) · y: I(q), en log",
+      "en": 2,
+      "c": ""
+     },
+     {
+      "t": "Información: RG, Dmax, masa (I(0)/c), forma, flexibilidad, agregados, χ²",
+      "en": 3,
+      "c": ""
+     },
+     {
+      "t": "Aquí: celeste sobre negro → sin Q7, las dos son el trímero",
+      "en": 4,
+      "c": "res"
+     }
+    ]
+   }
+  },
+  {
+   "t": "Los electrones desvían el haz de forma *elástica*. Cambia la dirección, no la energía. Detector, anillos, y se resta el tampón."
+  },
+  {
+   "t": "Abscisa: *q*. Cuatro pi seno de theta, entre lambda. Ordenada: la intensidad, en logaritmo."
+  },
+  {
+   "t": "Información: radio de giro, Dmax, *masa*, forma, flexibilidad y agregados."
+  },
+  {
+   "t": "Y cierras con la figura. Sin Q7, las dos son el *trímero*."
+  },
+  {
+   "t": "Ahora la uno punto dos. RSL asterisco, a la izquierda.",
+   "tres": {
+    "escenario": "figura",
+    "imagen": "../../videos/saxs_t4/fig/p027-029.png",
+    "focos": [
+     {
+      "beat": 0,
+      "r": [
+       0,
+       0,
+       0.5,
+       0.7
+      ],
+      "marca": [
+       0.07,
+       0.02,
+       0.43,
+       0.62
+      ]
+     },
+     {
+      "beat": 2,
+      "r": [
+       0.48,
+       0,
+       0.52,
+       0.7
+      ],
+      "marca": [
+       0.5,
+       0.02,
+       0.12,
+       0.35
+      ]
+     },
+     {
+      "beat": 6,
+      "r": [
+       0,
+       0.2,
+       1,
+       0.5
+      ],
+      "marca": null
+     }
+    ],
+    "notas": [
+     {
+      "beat": 0,
+      "html": "<b>RSL*</b>: con Q7 la curva casi no cambia a q bajo y medio; el mínimo sigue",
+      "color": "#ffb347"
+     },
+     {
+      "beat": 2,
+      "html": "<b>RSLex*</b> + mucho Q7: la verde <b>sube mucho a q bajo</b> y pierde el mínimo",
+      "color": "#ff8a7a"
+     },
+     {
+      "beat": 5,
+      "html": "Subir a q bajo = <b>partículas más grandes y pesadas</b> (↑ I(0), ↑ RG)",
+      "color": "#8fd18f"
+     },
+     {
+      "beat": 6,
+      "html": "A q alto: fondo (Q7 libre mal restado), no es información de forma",
+      "color": "#ffb347"
+     }
+    ],
+    "ancho": 760
+   }
+  },
+  {
+   "t": "Con Q7, la amarilla y la verde caen *encima* de la negra. Y el mínimo sigue en su sitio."
+  },
+  {
+   "t": "RSLex asterisco, a la derecha. Con poco Q7, igual."
+  },
+  {
+   "t": "Pero fíjate en una cosa.",
+   "clima": true,
+   "pausa": 0.7
+  },
+  {
+   "t": "La verde, con mucho Q7, *sube muchísimo* a q bajo. Y el mínimo *desaparece*."
+  },
+  {
+   "t": "Subir a q bajo es partículas más *grandes* y más pesadas. Sube I de cero. Sube el radio de giro."
+  },
+  {
+   "t": "Y a q alto, la verde está algo más alta. Eso no es forma. Es *fondo*: Q7 libre mal restado."
+  },
+  {
+   "t": "Compruébalo con estructuras reales. A la izquierda, un trímero *suelto*.",
+   "tres": {
+    "escenario": "galeria",
+    "mols": [
+     {
+      "mol": "2BT9",
+      "nombre": "Trímero de RSL",
+      "curva": 2,
+      "etqCurva": "trímero (RSL* + Q7)",
+      "colorCurva": "#2b2b3a"
+     },
+     {
+      "mol": "2BT9",
+      "tipo": "lamina",
+      "n": 9,
+      "nombre": "Lámina de 9 trímeros",
+      "aparece": 1,
+      "color": "#6fdc8c",
+      "curva": 3,
+      "etqCurva": "+ 10 % de láminas (RSLex* + Q7)",
+      "colorCurva": "#2f8f5b",
+      "mezcla_de": true,
+      "f": 0.1
+     }
+    ],
+    "grafica": {
+     "modo": "iqabs",
+     "titulo": "I(q)/c calculada",
+     "aparece": 2,
+     "qmax": 0.4
+    }
+   }
+  },
+  {
+   "t": "A la derecha, nueve trímeros cosidos por el Q7. Una *lámina*."
+  },
+  {
+   "t": "Si el Q7 se une pero sigue siendo trímero, la curva *no cambia*. RSL asterisco."
+  },
+  {
+   "t": "Si una parte se ensambla, la curva sube a q bajo. Justo lo del *examen*."
+  },
+  {
+   "t": "La respuesta. RSL asterisco: une Q7, pero sigue siendo un *trímero*. Con un solo sitio, no puede unir trímeros.",
+   "pizarra": {
+    "titulo": "1.2 · LA RESPUESTA DE 10",
+    "lineas": [
+     {
+      "t": "RSL*: con Q7 el perfil apenas cambia → une Q7 pero sigue siendo trímero (un sitio: no puede unir trímeros)",
+      "en": 0,
+      "c": ""
+     },
+     {
+      "t": "RSLex*: con mucho Q7 sube a q bajo → ↑ I(0), ↑ RG → partículas mucho mayores",
+      "en": 1,
+      "c": ""
+     },
+     {
+      "t": "N79K añade una 2.ª lisina → el Q7 hace de PUENTE entre trímeros",
+      "en": 2,
+      "c": ""
+     },
+     {
+      "t": "RSL* une Q7 sin oligomerizar · RSLex* forma ensamblajes con Q7",
+      "en": 3,
+      "c": "res"
+     },
+     {
+      "t": "Confirmar: SEC-MALS (masa), DLS (tamaño), Guinier y P(r)",
+      "en": 4,
+      "c": "peq"
+     }
+    ]
+   }
+  },
+  {
+   "t": "RSLex asterisco: con mucho Q7, la curva sube a q bajo. Partículas mucho *mayores*."
+  },
+  {
+   "t": "¿Por qué? La segunda lisina. El Q7 hace de *puente* entre trímeros."
+  },
+  {
+   "t": "RSL asterisco une Q7 sin oligomerizar. RSLex asterisco forma *ensamblajes*."
+  },
+  {
+   "t": "Y para rematar: confírmalo con *SEC-MALS*, DLS, Guinier y P de r."
+  },
+  {
+   "t": "Enero de dos mil veinticinco, *resuelto*.",
+   "plano": "final"
+  }
+ ],
+ "musica": {
+  "archivo": "audio/musica_referencia.wav",
+  "corte": [
+   80.6,
+   82.2
+  ],
+  "fin": 104.6,
+  "bucle": 40,
+  "pulso": 0.4185,
+  "silencio": 1.8,
+  "volumen": 1.7
+ }
+}

@@ -1,0 +1,225 @@
+{
+ "nombre": "saxs_historia_17",
+ "marca": "SAXS · Tema 4 · 17",
+ "voz": {
+  "motor": "clon",
+  "muestra": "audio/voz_muestra.wav",
+  "velocidad_clon": 1.0
+ },
+ "escena": "vacia",
+ "titulo": {
+  "g": "P6 · CD2AP",
+  "s": "Un Guinier mal hecho",
+  "tam": 120
+ },
+ "frases": [
+  {
+   "t": "Ejercicio seis. La *CD2AP*, del riñón. Monómero de setenta y tres kilodalton. La mutación K301M da síndrome nefrótico.",
+   "tres": {
+    "escenario": "figura",
+    "imagen": "../../videos/saxs_t4/fig/p040-039.png",
+    "focos": [
+     {
+      "beat": 1,
+      "r": [
+       0.5,
+       0,
+       0.5,
+       0.5
+      ],
+      "marca": null
+     },
+     {
+      "beat": 3,
+      "r": [
+       0.5,
+       0.5,
+       0.5,
+       0.5
+      ],
+      "marca": null
+     }
+    ],
+    "notas": [
+     {
+      "beat": 0,
+      "html": "CD2AP: monómero 73 kDa · K301M → síndrome nefrótico",
+      "color": "#ffb347"
+     },
+     {
+      "beat": 1,
+      "html": "6.1 WT: masa de 650 → 200 kDa en el pico → <b>mezcla de oligómeros</b>",
+      "color": "#ff8a7a"
+     },
+     {
+      "beat": 3,
+      "html": "K301M: ≈ 150–200 kDa constante → dímeros/trímeros",
+      "color": "#8fd18f"
+     }
+    ],
+    "ancho": 760
+   }
+  },
+  {
+   "t": "En la normal, la masa baja a lo largo del pico. De *seiscientos cincuenta* a doscientos."
+  },
+  {
+   "t": "Es una *mezcla* de oligómeros."
+  },
+  {
+   "t": "En el mutante, casi constante. Dímeros o *trímeros*. La mutación reduce la oligomerización."
+  },
+  {
+   "t": "Calcula el radio de giro. Dos puntos de la recta.",
+   "tres": {
+    "escenario": "figura",
+    "imagen": "../../videos/saxs_t4/fig/p041-040.png",
+    "focos": [
+     {
+      "beat": 0,
+      "r": [
+       0.34,
+       0,
+       0.33,
+       0.5
+      ],
+      "marca": null
+     }
+    ],
+    "notas": [
+     {
+      "beat": 0,
+      "html": "Recta: (0,012; 10,37) y (0,028; 9,76)",
+      "color": "#ffb347"
+     }
+    ],
+    "ancho": 800
+   }
+  },
+  {
+   "t": "Cero coma cero doce, diez coma treinta y siete. Y cero coma cero veintiocho, *nueve coma setenta y seis*."
+  },
+  {
+   "t": "Pendiente: menos cero coma sesenta y uno entre cero coma cero dieciséis. Unos menos *treinta y ocho*.",
+   "pizarra": {
+    "titulo": "6.2 · EL RG Y EL LÍMITE DE GUINIER",
+    "lineas": [
+     {
+      "t": "pendiente = (9,76 − 10,37) / (0,028 − 0,012) = −0,61 / 0,016 ≈ −38 nm²",
+      "en": 0,
+      "c": ""
+     },
+     {
+      "t": "RG = √(3 · 38) = √114 ≈ 10,7 nm",
+      "en": 1,
+      "c": ""
+     },
+     {
+      "t": "q_máx = √0,028 = 0,167 nm⁻¹",
+      "en": 3,
+      "c": ""
+     },
+     {
+      "t": "q_máx · RG = 0,167 · 10,7 = 1,79  ≫  1,3  ✗",
+      "en": 4,
+      "c": ""
+     },
+     {
+      "t": "No respeta el límite de Guinier → el RG NO es fiable",
+      "en": 5,
+      "c": "res"
+     }
+    ]
+   }
+  },
+  {
+   "t": "Radio de giro: raíz de ciento catorce. *Diez coma siete* nanómetros."
+  },
+  {
+   "t": "Pero fíjate en una cosa.",
+   "clima": true,
+   "pausa": 0.7
+  },
+  {
+   "t": "El último punto: q es la raíz de cero coma cero veintiocho. *Cero coma ciento sesenta y siete*."
+  },
+  {
+   "t": "Por diez coma siete: *uno coma setenta y nueve*. Muy por encima de uno coma tres."
+  },
+  {
+   "t": "No han respetado el límite de Guinier. Ese radio de giro *no es fiable*."
+  },
+  {
+   "t": "La P de r: asimétrica, con cola hasta *treinta y cinco*. Alargada y flexible.",
+   "tres": {
+    "escenario": "figura",
+    "imagen": "../../videos/saxs_t4/fig/p041-040.png",
+    "focos": [
+     {
+      "beat": 0,
+      "r": [
+       0.66,
+       0,
+       0.34,
+       1
+      ],
+      "marca": null
+     },
+     {
+      "beat": 3,
+      "r": [
+       0,
+       0,
+       1,
+       1
+      ],
+      "marca": null
+     }
+    ],
+    "notas": [
+     {
+      "beat": 0,
+      "html": "6.3 P(r) asimétrica, cola hasta Dmax ≈ 35 → alargada y flexible",
+      "color": "#ffb347"
+     },
+     {
+      "beat": 1,
+      "html": "6.4 RG 10,7 nm vs ~5 esperado: extendida · mezcla (I ∝ M²) · agregados · Guinier fuera de zona",
+      "color": "#ff8a7a"
+     },
+     {
+      "beat": 3,
+      "html": "6.5 Errores: Guinier fuera de zona · P(r) sin unidades · escalas distintas · «media» sin sentido · sin SEC",
+      "color": "#4fb0ff"
+     }
+    ],
+    "ancho": 800
+   }
+  },
+  {
+   "t": "Diez coma siete es el *doble* de lo esperado para una globular."
+  },
+  {
+   "t": "Extendida. Mezcla, donde las grandes pesan más. Agregados. Y el Guinier *mal hecho*."
+  },
+  {
+   "t": "Los errores del paper. Guinier fuera de zona. P de r sin unidades. Escalas distintas. Y sin *columna*."
+  },
+  {
+   "t": "Mira siempre el *límite* de Guinier.",
+   "plano": "final"
+  }
+ ],
+ "musica": {
+  "archivo": "audio/musica_referencia.wav",
+  "corte": [
+   80.6,
+   82.2
+  ],
+  "fin": 104.6,
+  "bucle": 40,
+  "pulso": 0.4185,
+  "silencio": 1.8,
+  "volumen": 1.7
+ }
+}
