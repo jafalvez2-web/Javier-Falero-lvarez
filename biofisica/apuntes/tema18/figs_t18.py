@@ -212,7 +212,8 @@ def fig_celula_beta(alta):
             b.append(blob(x, y, 7, 6, 'horm', '', sombra_=False))
         b.append(flechita(cx - 92, cy - 38, cx - 66, cy - 10, '#555', 1.3))
     b.append(mito(cx - 40, cy + 4, 34, 16, 'mitocondria: metaboliza la glucosa'))
-    b.append(sub(cx - 40, cy + 48, 'ATP alto' if alta else 'ATP bajo', ROJ if alta else '#1d4a8c', 9.5, 700))
+    b.append(sub(cx - 40, cy - 30, 'metabolismo alto' if alta else 'metabolismo bajo', '#444', 9, 700))
+    b.append(sub(cx - 40, cy + 48, 'ATP alto, MgADP bajo' if alta else 'ATP bajo, MgADP alto', ROJ if alta else '#1d4a8c', 9.5, 700))
     # canal KATP (abajo izquierda)
     kx, ky = cx - 74, cy + ry - 14
     b.append(f'<g transform="rotate(30 {kx} {ky})">' + canalito(kx, ky, 16, 26, 'protK', not alta) + '</g>')
@@ -221,7 +222,7 @@ def fig_celula_beta(alta):
     if not alta:
         b.append(ion(kx - 16, ky + 18, 4.5, 'K') + flechita(kx - 4, ky, kx - 14, ky + 14, '#4b2a86', 1.3))
     else:
-        b.append(flechita(cx - 50, cy + 54, kx + 4, ky - 14, ROJ, 1.4, '3,2'))
+        b.append(flechita(cx - 50, cy + 54, kx + 4, ky - 14, ROJ, 1.4, '3,2') + sub(cx - 74, cy + 76, '−', ROJ, 14, 700))
     # canal de Ca2+ tipo L (abajo derecha)
     lx, ly = cx + 86, cy + ry - 20
     b.append(f'<g transform="rotate(-35 {lx} {ly})">' + canalito(lx, ly, 16, 26, 'protG', alta) + '</g>')
@@ -239,7 +240,7 @@ def fig_celula_beta(alta):
         b.append(f'<path d="M{cx+130},{cy-56} q18,-6 18,12 q-6,14 -20,4" fill="#fdf6e8" stroke="#c99780" stroke-width="2"/>' + puntos(cx + 140, cx + 160, cy - 64, cy - 30, 5, 'Na', 3, 4))
         b.append(sub(cx + 128, cy - 94, 'insulina', ROJ, 9.5, 700))
     # potencial de membrana
-    b.append(sub(cx + 10, cy + 80, 'membrana despolarizada' if alta else 'membrana a −70 mV (hiperpolarizada)', ROJ if alta else '#1d4a8c', 9.5, 700))
+    b.append(sub(cx + 10, cy + 74, 'membrana despolarizada' if alta else 'membrana a −70 mV (hiperpolarizada)', ROJ if alta else '#1d4a8c', 9.5, 700))
     return SVG(340, 300, ''.join(b))
 
 
@@ -349,3 +350,198 @@ def fig_calcio():
     b.append(sub(X0 + 130, y1 - 8, 'glucosa 11 mM', '#c0392b', 9.2, 700) + sub(X0 + 430, y1 - 8, 'glucosa más alta: mesetas más largas', '#c0392b', 9.2, 700))
     b.append(sub(X0 + W / 2, y2 + 98, 'el Ca²⁺ sube en forma de onda cuadrada, a la vez que cada ráfaga de potenciales de acción', '#444', 9.2))
     return SVG(700, 248, ''.join(b))
+
+
+# ====================================================================== figuras redibujadas de las diapositivas
+def _barra(x, y, largo, txt, vertical=False, col='#333'):
+    if vertical:
+        return f'<line x1="{x}" y1="{y}" x2="{x}" y2="{y+largo}" stroke="{col}" stroke-width="1.4"/>' + sub(x - 4, y + largo / 2 + 3, txt, col, 8.5, 400, 'end')
+    return f'<line x1="{x}" y1="{y}" x2="{x+largo}" y2="{y}" stroke="{col}" stroke-width="1.4"/>' + sub(x + largo / 2, y + 12, txt, col, 8.5, 400)
+
+
+def _num(x, y, n, col='#6b45a8'):
+    return f'<circle cx="{x}" cy="{y}" r="8" fill="{col}"/>' + rotulo(x, y + 3.2, str(n), 8.5, 'middle', '#fff', 700)
+
+
+def fig_celula_me():
+    """Diapositiva 4: célula beta al microscopio electrónico."""
+    b = []
+    rnd = random.Random(4)
+    usados = []
+    cont = [(120, 40), (250, 20), (330, 90), (350, 170), (300, 250), (170, 270), (70, 220), (40, 130)]
+    d = 'M' + ' L'.join(f'{x},{y}' for x, y in cont) + ' Z'
+    b.append(f'<path d="{d}" fill="#e9e6e0" stroke="#777" stroke-width="2" stroke-linejoin="round"/>')
+    b.append('<ellipse cx="160" cy="160" rx="82" ry="74" fill="#cfcac2" stroke="#666" stroke-width="1.6"/>')
+    for i in range(260):
+        x, y = rnd.uniform(50, 340), rnd.uniform(30, 260)
+        if ((x - 160) / 90) ** 2 + ((y - 160) / 82) ** 2 < 1:
+            continue
+        inside = all(True for _ in [0])
+        # descarta puntos fuera del contorno aproximado
+        if x + y < 170 or x - y > 250 or y - x > 160 or x + y > 560:
+            continue
+        if any((x-px)**2+(y-py)**2 < 15**2 for px,py in usados):
+            continue
+        usados.append((x,y))
+        r = rnd.uniform(4.5, 7)
+        b.append(f'<circle cx="{x:.0f}" cy="{y:.0f}" r="{r:.1f}" fill="#f7f5f0" stroke="#888" stroke-width=".8"/><circle cx="{x:.0f}" cy="{y:.0f}" r="{r*.55:.1f}" fill="#333"/>')
+    b.append(sub(160, 164, 'núcleo', '#444', 10, 700))
+    b.append(f'<line x1="300" y1="70" x2="420" y2="70" stroke="#555"/>' + sub(426, 74, 'gránulos de secreción (insulina),', '#333', 9.5, 700, 'start') + sub(426, 88, 'de núcleo denso', '#333', 9.5, 400, 'start'))
+    b.append(sub(426, 180, 'célula β pancreática de los', '#333', 9.5, 700, 'start') + sub(426, 194, 'islotes de Langerhans', '#333', 9.5, 700, 'start'))
+    b.append(sub(426, 214, 'secreta insulina en respuesta a', '#333', 9.5, 400, 'start') + sub(426, 228, 'la concentración de glucosa en sangre', '#333', 9.5, 400, 'start'))
+    return SVG(700, 280, ''.join(b))
+
+
+def fig_vm_glucosa_num(numeros=True):
+    """Diapositivas 5 y 10: potencial de membrana con la glucosa (con la secuencia numerada si numeros)."""
+    b = []
+    X0, W = 60, 620
+    def fila(y0, segs):
+        s = ejes(X0, y0, W, 80, 'mV')
+        s += sub(X0 - 6, y0 + 14, '−20', '#444', 8.5, 400, 'end') + sub(X0 - 6, y0 + 74, '−60', '#444', 8.5, 400, 'end')
+        pts = []
+        for (a, bb, tipo, per, fr) in segs:
+            if tipo == 'reposo':
+                pts += [(a, y0 + 72), (bb - 14, y0 + 70), (bb, y0 + 66)]
+            else:
+                pts += rafagas(a, bb, y0 + 66, y0 + 44, y0 + 14, per, fr, 6, int(a), tipo == 'continuo')
+        return s + poli(pts, '#1d4a8c', 1.2)
+    y1, y2 = 38, 164
+    b.append(fila(y1, [(X0, X0 + 120, 'reposo', 0, 0), (X0 + 120, X0 + 420, 'raf', 40, .45), (X0 + 420, X0 + W, 'raf', 40, .8)]))
+    b.append(fila(y2, [(X0, X0 + 200, 'raf', 30, .9), (X0 + 200, X0 + W, 'continuo', 0, 0)]))
+    for x, t, y in ((X0 + 4, '5,6', y1), (X0 + 120, '11,1', y1), (X0 + 420, '16,7', y1), (X0 + 200, '22,2', y2), (X0 + 420, '27,6', y2)):
+        b.append(f'<line x1="{x}" y1="{y-8}" x2="{x}" y2="{y+2}" stroke="#c0392b" stroke-width="1.5"/>' + sub(x + 4, y - 10, t + ' mM', '#c0392b', 8.8, 700, 'start'))
+    b.append(sub(X0 + 4, y1 - 22, 'glucosa (mM)', '#c0392b', 9, 700, 'start'))
+    if numeros:
+        b.append(_num(X0 + 106, y1 + 52, 1) + _num(X0 + 128, y1 + 4, 2) + _num(X0 + 152, y1 + 84, 3) + _num(X0 + 300, y2 + 30, 4))
+    b.append(_barra(X0 + 4, y2 + 100, 50, '1 min'))
+    return SVG(700, 284, ''.join(b))
+
+
+def fig_katp_diapo():
+    """Diapositivas 6 y 7: registros del canal de K+ regulado por ATP."""
+    b = []
+    def traza(x0, y0, w, prob, amp, semilla, n=None):
+        rnd = random.Random(semilla)
+        pts = []
+        for i in range(int(w)):
+            p = prob(i)
+            pts.append((x0 + i, y0 + (amp * rnd.uniform(.5, 1) if rnd.random() < p else 0) + rnd.uniform(-.8, .8)))
+        return poli(pts, '#222', .9)
+    # D: parche aislado, se añade ATP
+    X0, W = 30, 290
+    b.append(sub(X0, 20, 'D', '#222', 11, 700, 'start') + sub(X0 + 120, 20, 'parche aislado', '#222', 9.5, 400))
+    b.append(f'<line x1="{X0+170}" y1="34" x2="{X0+W}" y2="34" stroke="#9a6a08" stroke-width="1.6"/>' + sub(X0 + 232, 29, '3 mM ATP', '#9a6a08', 9, 700))
+    b.append(traza(X0, 46, W, lambda i: .5 if i < 170 else .0, 24, 1))
+    b.append(_barra(X0 - 6, 52, 14, '5 pA', True) + _barra(X0, 90, 20, '2 s'))
+    # E: ATP al principio, se quita
+    b.append(sub(X0, 130, 'E', '#222', 11, 700, 'start'))
+    b.append(f'<line x1="{X0+4}" y1="140" x2="{X0+110}" y2="140" stroke="#9a6a08" stroke-width="1.6"/>' + sub(X0 + 56, 135, '3 mM ATP', '#9a6a08', 9, 700))
+    b.append(traza(X0, 152, W, lambda i: .0 if i < 120 else .55, 26, 2))
+    b.append(_barra(X0 - 6, 158, 14, '5 pA', True) + _barra(X0, 198, 20, '2 s'))
+    # A, B, C: según la glucosa (célula intacta)
+    X1, W1 = 380, 290
+    for k, (let, gl, p) in enumerate((('A', '0 mM de glucosa', .55), ('B', '2 mM de glucosa', .08), ('C', '5 mM de glucosa', .025))):
+        y = 30 + k * 62
+        b.append(sub(X1, y, let, '#222', 11, 700, 'start') + sub(X1 + 16, y, gl, '#222', 9.5, 400, 'start'))
+        b.append(traza(X1, y + 12, W1, lambda i, p=p: p, 18, 10 + k))
+    b.append(sub(X1 + W1 + 8, 46, 'c', '#222', 10, 700, 'start') + sub(X1 + W1 + 8, 64, 'a', '#222', 10, 700, 'start'))
+    b.append(_barra(X1 - 8, 42, 14, '', True) + sub(X1 - 12, 52, '4 pA', '#333', 8.5, 400, 'end'))
+    b.append(sub(350, 232, 'Corriente a través del canal (cada salto hacia abajo es una apertura) frente al tiempo.', '#444', 9.2))
+    return SVG(700, 242, ''.join(b))
+
+
+def fig_islote_dos():
+    """Diapositiva 9: dos células beta del mismo islote registradas a la vez."""
+    b = []
+    rnd = random.Random(9)
+    cx, cy = 110, 150
+    b.append(f'<ellipse cx="{cx}" cy="{cy}" rx="80" ry="62" fill="#f6f3ee" stroke="#333" stroke-width="1.6"/>')
+    for i in range(90):
+        a = rnd.uniform(0, 2 * math.pi); r = math.sqrt(rnd.uniform(0, 1))
+        x, y = cx + 72 * r * math.cos(a), cy + 54 * r * math.sin(a)
+        f = '#333' if rnd.random() < .18 else 'none'
+        b.append(f'<circle cx="{x:.0f}" cy="{y:.0f}" r="6" fill="{f}" stroke="#555" stroke-width=".7"/>')
+    b.append('<line x1="80" y1="40" x2="96" y2="104" stroke="#555" stroke-width="2"/><line x1="140" y1="40" x2="126" y2="104" stroke="#555" stroke-width="2"/>')
+    b.append('<circle cx="80" cy="40" r="3" fill="none" stroke="#555"/><circle cx="140" cy="40" r="3" fill="none" stroke="#555"/>')
+    b.append(sub(110, 26, '(20 µm)', '#222', 9.5, 700))
+    b.append(sub(110, 230, 'islote con dos microelectrodos', '#444', 9, 400))
+    X0, W = 270, 400
+    for k, nombre in enumerate(('célula 1', 'célula 2')):
+        y0 = 24 + k * 110
+        b.append(f'<line x1="{X0-10}" y1="{y0}" x2="{X0-10}" y2="{y0+80}" stroke="#333"/>')
+        b.append(sub(X0 - 14, y0 + 6, '−15 mV', '#444', 8.5, 400, 'end') + sub(X0 - 14, y0 + 80, '−35', '#444', 8.5, 400, 'end'))
+        pts = [(X0, y0 + 76)]
+        for s0 in (30, 165, 300):
+            pts += [(X0 + s0, y0 + 74), (X0 + s0 + 2, y0 + 36)]
+            rn = random.Random(s0 + k)
+            xx = X0 + s0 + 2
+            while xx < X0 + s0 + 56:
+                pts += [(xx + 2, y0 + rn.uniform(2, 14)), (xx + 4, y0 + 36)]
+                xx += 4
+            pts += [(X0 + s0 + 62, y0 + 44), (X0 + s0 + 70, y0 + 76), (X0 + s0 + 135, y0 + 74)]
+        pts = [(x, y) for x, y in pts if x <= X0 + W]
+        b.append(poli(pts, '#1d4a8c', 1.1) + sub(X0 + W, y0 + 4, nombre, '#222', 9, 700, 'end'))
+    b.append(_barra(X0 + 150, 236, 100, '30 s'))
+    return SVG(700, 254, ''.join(b))
+
+
+def fig_nifedipino_diapo():
+    """Diapositiva 8: control y nifedipina, 0-5 min."""
+    b = []
+    X0, W = 70, 600
+    for k, (tit, bloq) in enumerate((('control', False), ('nifedipina', True))):
+        y0 = 26 + k * 110
+        b.append(f'<line x1="{X0}" y1="{y0}" x2="{X0}" y2="{y0+76}" stroke="#333"/>' + sub(X0 - 4, y0 + 6, 'mV', '#444', 8.5, 400, 'end'))
+        b.append(sub(X0 - 6, y0 + 74, '−60', '#444', 8.5, 400, 'end'))
+        b.append(f'<line x1="{X0}" y1="{y0+72}" x2="{X0+W}" y2="{y0+72}" stroke="#999" stroke-dasharray="3,3"/>')
+        if not bloq:
+            pts = [(X0, y0 + 71), (X0 + 100, y0 + 70), (X0 + 160, y0 + 62), (X0 + 170, y0 + 28)]
+            rn = random.Random(2)
+            xx = X0 + 170
+            while xx < X0 + 230:
+                pts += [(xx + 2, y0 + rn.uniform(4, 10)), (xx + 4, y0 + 28)]; xx += 4
+            pts += [(X0 + 232, y0 + 60)]
+            pts += rafagas(X0 + 240, X0 + W, y0 + 60, y0 + 36, y0 + 6, 28, .5, 6, 3)
+        else:
+            pts = [(X0, y0 + 71)] + [(X0 + i * 6, y0 + 71 - 26 * (1 / (1 + math.exp(-(i - 45) / 14)))) for i in range(1, 101)]
+        b.append(poli(pts, '#1d4a8c', 1.2))
+        b.append(sub(X0 + W / 2, y0 + 2, tit, ROJ if bloq else '#222', 10, 700))
+    ya = 236
+    b.append(f'<line x1="{X0}" y1="{ya}" x2="{X0+W}" y2="{ya}" stroke="#333"/>')
+    for i in range(6):
+        x = X0 + i * W / 5
+        b.append(f'<line x1="{x}" y1="{ya}" x2="{x}" y2="{ya-5}" stroke="#333"/>' + sub(x, ya + 13, str(i), '#444', 8.5))
+    b.append(sub(X0 + W / 2, ya + 28, 'tiempo (min)', '#444', 9))
+    return SVG(700, 270, ''.join(b))
+
+
+def fig_calcio_diapo():
+    """Diapositiva 11: Ca2+ intracelular (fluorescencia) y potencial de membrana."""
+    b = []
+    X0, W = 90, 580
+    xg = X0 + 150
+    b.append(f'<path d="M{X0},34 L{xg},34 L{xg},24 L{X0+W},24" fill="none" stroke="#333" stroke-width="1.2"/>')
+    b.append(sub(X0 + 70, 30, '11 mM de glucosa', '#c0392b', 9.5, 700) + sub(xg + 200, 18, '16,7 mM de glucosa', '#c0392b', 9.5, 700))
+    # episodios (inicio, duración)
+    ep = [(X0 + 10, 8), (X0 + 80, 8), (X0 + 180, 10), (X0 + 215, 70)]
+    x = X0 + 310
+    while x < X0 + W - 20:
+        ep.append((x, 30)); x += 54
+    y1, y2 = 50, 150
+    b.append(f'<line x1="{X0-8}" y1="{y1}" x2="{X0-8}" y2="{y1+70}" stroke="#333"/>' + sub(X0 - 12, y1 + 6, '0,8', '#444', 8.5, 400, 'end') + sub(X0 - 12, y1 + 70, '0,6', '#444', 8.5, 400, 'end'))
+    b.append(sub(X0 - 40, y1 + 30, 'F₄₁₀ entre', '#333', 8.5, 700, 'end') + sub(X0 - 40, y1 + 42, 'F₄₈₀', '#333', 8.5, 700, 'end'))
+    pc, pv = [(X0, y1 + 62)], [(X0, y2 + 60)]
+    for (s, d) in ep:
+        pc += [(s, y1 + 62), (s + 3, y1 + 22), (s + d, y1 + 26), (s + d + 10, y1 + 60)]
+        pv += [(s, y2 + 60), (s + 2, y2 + 22)]
+        xx = s + 2
+        rn = random.Random(s)
+        while xx < s + d:
+            pv += [(xx + 1.5, y2 + rn.uniform(4, 12)), (xx + 3, y2 + 22)]; xx += 3
+        pv += [(s + d + 3, y2 + 60)]
+    pc.append((X0 + W, y1 + 60)); pv.append((X0 + W, y2 + 60))
+    b.append(poli(pc, '#1b6f87', 1.6) + poli(pv, '#1d4a8c', 1))
+    b.append(f'<line x1="{X0-8}" y1="{y2}" x2="{X0-8}" y2="{y2+70}" stroke="#333"/>' + sub(X0 - 12, y2 + 24, '−40', '#444', 8.5, 400, 'end') + sub(X0 - 12, y2 + 62, '−60', '#444', 8.5, 400, 'end') + sub(X0 - 40, y2 + 44, 'mV', '#333', 8.5, 700, 'end'))
+    b.append(_barra(X0 + 40, y2 + 90, 80, '1 min'))
+    return SVG(700, 262, ''.join(b))
