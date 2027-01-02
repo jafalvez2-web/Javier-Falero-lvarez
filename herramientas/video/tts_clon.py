@@ -91,6 +91,8 @@ def main():
     salida.append(np.zeros(int(1.5 * RATE), np.int16)); t += 1.5
     w = wave.open(d["wav"], "wb"); w.setnchannels(1); w.setsampwidth(2); w.setframerate(RATE); w.writeframes(np.concatenate(salida).tobytes()); w.close()
     json.dump({"frases": frases, "total": round(t, 3)}, open(d["json"], "w"), ensure_ascii=False)
+    from limpia_voz import limpia
+    limpia(d["wav"], d["json"], [f["t"] for f in d["frases"]], DI, asr)
 
 
 main()
