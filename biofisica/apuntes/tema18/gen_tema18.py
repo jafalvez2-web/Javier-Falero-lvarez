@@ -73,19 +73,42 @@ A('''<h3>Ejemplos representativos</h3>
 A(figx(F.fig_celula_me(), 'Una célula β vista al microscopio electrónico.', '''<p><b>Explicación del dibujo de arriba</b> (redibujado de la foto de la diapositiva). El óvalo grande es el <b>núcleo</b>. Alrededor, el citoplasma está lleno de <b>gránulos de secreción</b>: cada uno tiene un centro oscuro (la insulina empaquetada) rodeado de un halo claro. Son vesículas densas como las del tema 17.</p>'''))
 
 A('''<h3>Modificación del potencial de membrana con la glucosa en plasma</h3>
+<p>Lo que dice la diapositiva:</p>
 <ul>
 <li>Cuando la glucosa <b>supera una concentración umbral, de 5–7 mM</b>, se generan unas <b>ondas de despolarización</b> sobre las que se superponen <b>ráfagas de potenciales de acción</b>.</li>
 <li><b>Según aumenta la glucosa</b>, la célula se mantiene <b>más tiempo en la fase activa</b> de disparo.</li>
-<li>Las <b>ráfagas de potenciales coinciden con la secreción hormonal</b>: cuanta más glucosa, más tiempo disparando y más insulina.</li>
+<li>Las <b>ráfagas de potenciales coinciden con la secreción hormonal</b>.</li>
 </ul>
-''')
-A(figx(F.fig_vm_glucosa_num(False), 'Potencial de membrana de una célula β mientras se sube la glucosa.', '''<p><b>Explicación de la gráfica de arriba.</b> Eje vertical: potencial de membrana, de −60 a −20 mV (hacia arriba, despolarización). Eje horizontal: tiempo (la barra es 1 minuto); la fila de abajo es la continuación de la de arriba. Las marcas rojas indican cuándo se sube la glucosa del baño.</p>
+<p>Dicho así no se entiende nada, así que va por partes y desde cero. (De este tema no hay grabación de clase: todo lo que no está en las diapositivas es explicación de los apuntes.)</p>
+<p><b>1. La base: qué es el potencial de membrana.</b> Es la diferencia de voltaje entre el interior de la célula y el exterior. En reposo el interior es <b>negativo</b>, unos −60 a −70 mV, porque el K⁺ sale por canales de K⁺ abiertos y cada K⁺ que sale se lleva una carga positiva (tema 10). <b>Despolarizar</b> es hacer el interior menos negativo (subir en la gráfica, por ejemplo de −60 a −40 mV); <b>repolarizar</b> es volver hacia el valor negativo (bajar).</p>
+<p><b>2. La base: qué es un potencial de acción.</b> Si la membrana se despolariza hasta un valor llamado <b>umbral</b>, se abren canales voltaje-dependientes y la membrana da un <b>pico</b> rápido hacia arriba y vuelve a bajar en milisegundos: eso es un potencial de acción. En la célula β el umbral está en unos <b>−40 mV</b>, que es donde se abren sus canales de Ca²⁺ tipo L (punto 3 del tema). Cada potencial de acción es una rayita vertical en la gráfica.</p>
+<p><b>3. Qué es una «onda de despolarización».</b> Es una subida <b>lenta</b> del potencial de membrana: la membrana sube desde unos −60 mV hasta una especie de <b>meseta</b> alrededor de −40 mV, se queda ahí unos segundos y luego vuelve a bajar. No es un potencial de acción (dura segundos, no milisegundos); es el «suelo» sobre el que van los potenciales de acción. Como la meseta está en el umbral, mientras dura la membrana dispara un potencial de acción detrás de otro: eso es una <b>ráfaga</b> (o brote) de potenciales de acción «superpuesta» a la onda. Cada onda tiene dos partes:</p>
 <ul>
-<li><b>5,6 mM:</b> por debajo del umbral. La membrana está quieta, cerca de −60 mV: no hay disparo.</li>
-<li><b>11,1 mM:</b> la membrana se despolariza, da una primera ráfaga y luego aparecen las <b>ondas</b>: mesetas despolarizadas con potenciales de acción encima, separadas por fases silentes.</li>
-<li><b>16,7 mM y 22,2 mM:</b> las mesetas (fase activa) se alargan y las fases silentes se acortan.</li>
-<li>Por encima de unos 20 mM (<b>22,2 y 27,6 mM</b>): ya no hay fases silentes; el disparo es <b>continuo</b>.</li>
-</ul>'''))
+<li><b>Fase activa</b> (la meseta): la membrana está despolarizada y dispara la ráfaga.</li>
+<li><b>Fase silente</b> (entre una onda y otra): la membrana ha bajado por debajo del umbral y no dispara nada.</li>
+</ul>
+<p>Así que el potencial de la célula β, con glucosa alta, parece una fila de «almenas»: meseta con picos, valle sin picos, meseta con picos, valle…</p>
+''')
+A(figx(F.fig_vm_glucosa_num(False), 'Potencial de membrana de una célula β mientras se sube la glucosa.', '''<p><b>Explicación de la gráfica de arriba.</b> Es un registro real de una célula β con un microelectrodo mientras se va subiendo la glucosa del baño. Eje vertical: potencial de membrana, de −60 a −20 mV (hacia arriba, despolarización). Eje horizontal: tiempo (la barra es 1 minuto); la fila de abajo es la continuación de la de arriba. Las marcas rojas indican el momento en que se sube la glucosa. Se lee de izquierda a derecha:</p>
+<ol>
+<li><b>5,6 mM</b> (por debajo del umbral): la línea está plana, quieta cerca de −60 mV. Hay poco ATP, los canales K-ATP están abiertos y la membrana no llega al umbral: ni ondas ni picos, no se secreta insulina.</li>
+<li><b>Se sube a 11,1 mM:</b> la línea empieza a subir (la membrana se despolariza, porque el ATP va cerrando los canales K-ATP) y, al llegar a −40 mV, aparecen las <b>ondas</b>: cada una es un escalón hacia arriba (la meseta, fase activa) con unos pocos picos encima (la ráfaga), seguido de una bajada (fase silente). Se repiten de forma regular, unas 2 por minuto.</li>
+<li><b>Se sube a 16,7 mM:</b> las mesetas se hacen <b>más anchas</b> y llevan <b>más picos</b>, y los valles entre ellas se estrechan: la célula pasa más tiempo en fase activa. Se ve en el final de la fila de arriba y el principio de la de abajo.</li>
+<li><b>Se sube a 22,2 mM y luego a 27,6 mM</b> (por encima de unos 20 mM): desaparecen los valles. La línea se queda arriba y los picos van uno tras otro sin parar: <b>disparo continuo</b>. El canal K-Ca ya no consigue cortar las ráfagas.</li>
+</ol>
+<p>En resumen, la gráfica enseña que la célula β «cuenta» la glucosa con el <b>tiempo que pasa disparando</b>: nada con 5,6 mM, ráfagas cortas con 11,1, largas con 16,7 y continuo por encima de 20 mM.</p>'''))
+A('''<p><b>4. Por qué se producen las ondas</b> (se explica despacio en los puntos 3 y 4 del tema; aquí, la idea):</p>
+<ol>
+<li><b>La subida de la onda: la glucosa cierra canales de K⁺.</b> La glucosa entra en la célula β y se metaboliza, y sube el <b>ATP</b>. El ATP <b>cierra el canal de K⁺ regulado por ATP</b> (K-ATP). Sale menos K⁺, se pierden menos cargas positivas y el interior se vuelve menos negativo: la membrana <b>se despolariza</b> hasta el umbral, −40 mV.</li>
+<li><b>Los picos: se abren los canales de Ca²⁺ tipo L.</b> A −40 mV se abren y <b>entra Ca²⁺</b>: cada entrada es un potencial de acción. Cada pico lo baja el <b>canal de K⁺ voltaje-dependiente</b> (rectificador tardío). Como la membrana sigue en la meseta, al acabar un pico arranca otro: ráfaga.</li>
+<li><b>La bajada de la onda: el Ca²⁺ acumulado abre canales de K⁺ activados por Ca²⁺.</b> Con cada pico entra un poco de Ca²⁺ y el Ca²⁺ del citosol se va acumulando. Cuando hay bastante, abre el <b>canal de K⁺ activado por Ca²⁺</b> (K-Ca): sale K⁺, la membrana baja por debajo de −40 mV y se acaba la ráfaga. Empieza la fase silente.</li>
+<li><b>Vuelta a empezar.</b> En la fase silente no entra Ca²⁺ y la célula lo va sacando: el Ca²⁺ baja, los canales K-Ca se cierran y, como el K-ATP sigue cerrado (la glucosa sigue alta), la membrana vuelve a subir al umbral: nueva onda.</li>
+</ol>
+<p>Es decir: la onda sube porque el <b>ATP</b> cierra los canales K-ATP, y baja porque el <b>Ca²⁺</b> abre los canales K-Ca. El Ca²⁺ hace de cronómetro.</p>
+<p><b>5. Por qué hay un umbral de glucosa (5–7 mM).</b> Con poca glucosa se fabrica poco ATP y quedan muchos canales K-ATP abiertos: la membrana se queda negativa, lejos de −40 mV, y no hay ni ondas ni potenciales. Solo a partir de unos 5–7 mM se cierran suficientes canales K-ATP para llevar la membrana hasta el umbral. Esos 5–7 mM es, más o menos, la glucemia normal en ayunas: por encima, la célula β empieza a trabajar.</p>
+<p><b>6. Por qué más glucosa significa más tiempo en fase activa.</b> Con más glucosa hay más ATP y más canales K-ATP cerrados, así que la membrana «empuja» más hacia arriba. Al canal K-Ca le cuesta más bajarla: necesita más Ca²⁺ acumulado, es decir, más picos y más tiempo. Resultado: las mesetas duran más y los valles menos (esto es razonamiento de los apuntes, no está en la diapositiva). Con glucosa muy alta (más de unos 20 mM) el canal K-Ca queda inhibido, nada corta la ráfaga y el disparo se hace <b>continuo</b>.</p>
+<p><b>7. Por qué las ráfagas coinciden con la secreción.</b> Cada pico es una <b>entrada de Ca²⁺</b> por los canales de Ca²⁺ tipo L, y el Ca²⁺ es la señal que funde los gránulos de insulina con la membrana (sinaptotagmina, tema 17). Durante la fase activa entra Ca²⁺ y sale insulina; en la fase silente, no. Por eso: más glucosa → fases activas más largas → más tiempo entrando Ca²⁺ → <b>más insulina</b>.</p>
+''')
 
 # =====================================================================================
 A('<h2>3.LOS CANALES IÓNICOS DE LA CÉLULA β</h2>\n')
@@ -107,7 +130,7 @@ A(figx(F.fig_katp_diapo(), 'Registros de un solo canal de K⁺ regulado por ATP 
 </ul>
 <p>Así, una traza muy «llena» de saltos significa que el canal está <b>mucho tiempo abierto</b>; una traza casi recta, que está <b>casi siempre cerrado</b>. La barra vertical es la amplitud (5 pA o 4 pA) y la horizontal, 2 s.</p>
 <ul>
-<li><b>D, parche aislado</b> (el trozo de membrana arrancado, con su cara interna mirando al baño): el canal se abre y se cierra sin parar; cuando se añaden <b>3 mM de ATP</b> por la cara interna, las aperturas desaparecen: el ATP cierra el canal.</li>
+<li><b>D, parche aislado</b> (configuración <i>inside-out</i> del tema 11: el trozo de membrana se arranca de la célula, y su cara interna, la que daba al citoplasma, queda mirando al baño; así se le puede echar ATP directamente por dentro): el canal se abre y se cierra sin parar; cuando se añaden <b>3 mM de ATP</b> por la cara interna, las aperturas desaparecen: el ATP cierra el canal.</li>
 <li><b>E:</b> lo contrario. Con 3 mM de ATP el canal está cerrado; al quitar el ATP empieza a abrirse. El efecto es reversible.</li>
 <li><b>A, B y C</b> (segunda diapositiva): ahora en la célula intacta, con 0, 2 y 5 mM de glucosa. Las letras «c» y «a» marcan el nivel de canal cerrado y abierto. Con 0 mM el canal se abre mucho; con 2 mM, poco; con 5 mM, casi nada. La célula metaboliza la glucosa, fabrica ATP y el ATP cierra los canales.</li>
 </ul>'''))
@@ -128,16 +151,17 @@ A('''<p>(Ampliación: el canal K-ATP está formado por Kir6.2, que hace el poro,
 ''')
 A(figx(F.fig_nifedipino_diapo(), 'Célula β al subir la glucosa, sin y con nifedipina.', '''<p><b>Explicación de las gráficas de arriba.</b> Eje vertical: potencial de membrana (la línea de puntos es −60 mV; hacia arriba, despolarización). Eje horizontal: tiempo, de 0 a 5 minutos. En los dos casos se sube la glucosa al principio.</p>
 <ul>
-<li><b>Control:</b> la membrana se despolariza poco a poco durante 1,5 minutos y, al llegar al umbral, empieza a disparar: primero una ráfaga larga y luego ráfagas periódicas.</li>
-<li><b>Nifedipina:</b> la membrana se despolariza igual (los canales K-ATP se siguen cerrando), pero <b>no aparece ni un potencial de acción</b>: sin los canales de Ca²⁺ tipo L no hay disparo (ni entrada de Ca²⁺ ni secreción).</li>
-</ul>'''))
+<li><b>Control (arriba):</b> durante el primer minuto y medio la línea sube despacio: es la onda de despolarización, causada por el cierre de los canales K-ATP a medida que sube el ATP. Al llegar al umbral (unos −40 mV) se abren los canales de Ca²⁺ tipo L y aparecen los picos: primero una ráfaga larga y luego ráfagas periódicas, con sus fases silentes, como en la gráfica de la glucosa.</li>
+<li><b>Nifedipina (abajo):</b> la línea sube igual de despacio, porque la nifedipina no toca los canales K-ATP y estos se siguen cerrando. Pero <b>no aparece ni un pico</b>: la membrana llega a la zona del umbral y no pasa nada, porque los canales que deberían abrirse ahí, los de Ca²⁺ tipo L, están bloqueados. La línea se queda como una rampa lisa.</li>
+</ul>
+<p><b>Qué demuestra.</b> Separa las dos cosas que se veían juntas en la onda: la <b>subida lenta</b> la hacen los canales K-ATP (sigue con nifedipina) y los <b>picos</b> los hacen los canales de Ca²⁺ tipo L (desaparecen con nifedipina). Y como sin picos no entra Ca²⁺, con nifedipina la célula β no secreta insulina aunque haya mucha glucosa.</p>'''))
 
 A('''<h3>Acoplamiento eléctrico entre células β</h3>
 <p>Las células β de un islote están unidas por <b>sinapsis eléctricas</b> (uniones gap, tema 15): poros que comunican el citoplasma de una célula con el de la vecina, por los que pasan iones y, por tanto, corriente.</p>
 <p><b>Por qué las sincroniza.</b> Si una célula empieza una ráfaga y se despolariza, parte de su corriente pasa a las vecinas y las despolariza también; si se repolariza, tira de ellas hacia abajo. Al final todas van al mismo paso. De esta manera <b>el islote puede responder como un todo</b> ante el aumento de glucosa extracelular, como si fuera una sola célula grande.</p>
 <p><b>Por qué la secreción es pulsátil.</b> Como todas las células disparan a la vez, todas secretan a la vez, y como todas paran a la vez (fase silente), todas dejan de secretar a la vez. La insulina no sale de forma continua sino <b>a pulsos</b>, uno por ráfaga. Si cada célula fuera a su aire, unas secretarían mientras otras paran y la salida sería continua.</p>
 ''')
-A(figx(F.fig_islote_dos(), 'Registro simultáneo de dos células β del mismo islote.', '''<p><b>Explicación del dibujo y las gráficas de arriba.</b> A la izquierda, el islote con dos microelectrodos clavados en dos células separadas unos 20 µm. A la derecha, el potencial de membrana de cada una (eje vertical, de −35 a −15 mV; eje horizontal, tiempo, la barra es 30 s). Las dos células hacen <b>las mismas ráfagas, a la vez</b>: empiezan y acaban sincronizadas porque la corriente pasa de una a otra por las uniones gap.</p>'''))
+A(figx(F.fig_islote_dos(), 'Registro simultáneo de dos células β del mismo islote.', '''<p><b>Explicación del dibujo y las gráficas de arriba.</b> A la izquierda, el islote con dos microelectrodos clavados en dos células separadas unos 20 µm. A la derecha, el potencial de membrana de cada una (eje vertical, de −35 a −15 mV; eje horizontal, tiempo, la barra es 30 s). Cada registro es una fila de ondas con su ráfaga de picos encima, como en la gráfica de la glucosa. Lo importante es comparar las dos filas en vertical: cada onda de la célula 1 <b>empieza y acaba exactamente a la vez</b> que la de la célula 2, aunque estén a 20 µm y tengan otras células en medio. Si cada célula fuera independiente, sus ondas irían desfasadas (una en meseta mientras la otra en valle). Van a la vez porque la corriente pasa de una a otra por las uniones gap: todo el islote sube y baja como una sola célula.</p>'''))
 
 # =====================================================================================
 A('<h2>4.LA SECUENCIA COMPLETA Y EL CALCIO INTRACELULAR</h2>\n')
@@ -175,7 +199,7 @@ A('''<h3>Modificación del Ca²⁺ intracelular en la célula β</h3>
 ''')
 A(figx(F.fig_calcio_diapo(), 'Ca²⁺ intracelular y potencial de membrana medidos a la vez.', f'''<p><b>Explicación de las gráficas de arriba.</b> Eje horizontal común: tiempo (la barra es 1 minuto). La línea de arriba marca la glucosa: 11 mM y luego 16,7 mM.</p>
 <ul>
-<li><b>Arriba, el Ca²⁺ intracelular</b>, medido con un indicador fluorescente como el cociente {FR('F<sub>410</sub>', 'F<sub>480</sub>')} (la fluorescencia a 410 nm entre la de 480 nm; de 0,6 a 0,8). Cuanto más alto, más Ca²⁺ dentro.</li>
+<li><b>Arriba, el Ca²⁺ intracelular</b>, medido con un indicador fluorescente (una molécula que se mete en la célula, se une al Ca²⁺ y cambia su fluorescencia al unirse, así que la luz que emite indica cuánto Ca²⁺ hay), como el cociente {FR('F<sub>410</sub>', 'F<sub>480</sub>')} (la fluorescencia a 410 nm entre la de 480 nm; de 0,6 a 0,8). Cuanto más alto, más Ca²⁺ dentro.</li>
 <li><b>Abajo, el potencial de membrana</b> (de −60 a −40 mV).</li>
 <li>Cada ráfaga de potenciales de acción va acompañada de una subida de Ca²⁺ con <b>forma cuadrada</b>: sube al empezar la ráfaga, se mantiene mientras dura y baja al acabar. Con 11 mM las ráfagas y las subidas de Ca²⁺ son cortas; al pasar a 16,7 mM, hay una subida larga y luego ondas cuadradas <b>más largas</b> que antes.</li>
 </ul>
