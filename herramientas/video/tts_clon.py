@@ -47,7 +47,7 @@ def main():
         if os.path.exists(cf):
             z = np.load(cf, allow_pickle=True); return (1, z["a"], list(z["ws"]))
         mejor = None
-        for intento in range(7):
+        for intento in range(4):
             torch.manual_seed(1000 * k + 17 * intento)
             ruta = os.path.join(tmp, f"p{k}_{intento}.wav")
             tts.tts_to_file(text=dicho, speaker_wav=d["muestra"], language="es", file_path=ruta, speed=v, temperature=0.55 + 0.05 * intento)
