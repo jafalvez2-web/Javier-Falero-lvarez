@@ -23,11 +23,27 @@ const run = (c, a, o) => { const r = spawnSync(c, a, Object.assign({ stdio: "inh
   console.log(`   duración: ${Math.floor(total / 60)} min ${Math.round(total % 60)} s`);
   // 2) fondo sonoro: un zumbido grave que respira (sin música con derechos), muy por debajo de la voz
   const fondo = path.join(TRAB, "fondo.wav");
+  if (guion.musica) { // pista de música (p. ej. la instrumental separada del vídeo de referencia) con su «corte» en el clímax
+    const mu = guion.musica, src = path.resolve(path.dirname(gp), mu.archivo), kC = guion.frases.findIndex(x => x.clima);
+    const C = kC >= 0 ? linea.frases[kC].ini - .15 : total, B = mu.pulso || .4185; // momento del corte
+    const [d0, d1] = mu.corte; // silencio de la pista original
+    // antes del corte: la pista desde 0 hasta d0; si hace falta más, se repite un tramo de compases enteros
+    const falta = C - d0; let filtro, ins = [];
+    if (falta > 0) { const n = Math.ceil(falta / (16 * B)) * 16 * B, x1 = mu.bucle || 40, sobra = x1 + n + (d0 - x1) - C; ins = [[sobra, x1], [x1 - n, d0]]; }
+    else ins = [[-falta, d0]];
+    const post = total - C + 1;
+    const piezas = [...ins, [d1, Math.min(mu.fin || 104.6, d1 + post)]];
+    const dur = piezas.map(([a, b]) => b - a);
+    filtro = piezas.map(([a, b], k) => `[0]atrim=${a.toFixed(3)}:${b.toFixed(3)},asetpts=PTS-STARTPTS${k === 0 ? ",afade=t=in:d=0.4" : ""}${k === piezas.length - 1 ? ",afade=t=out:st=" + Math.max(0, b - a - 2.5).toFixed(2) + ":d=2.5" : ""}[p${k}]`).join(";");
+    const antes = dur.slice(0, -1).reduce((s, x) => s + x, 0), hueco = Math.max(0, C + (mu.silencio || 1.6) - antes);
+    filtro += `;${piezas.slice(0, -1).map((_, k) => `[p${k}]`).join("")}concat=n=${piezas.length - 1}:v=0:a=1[pre];[pre]apad=whole_dur=${(C).toFixed(3)},atrim=0:${C.toFixed(3)}[pre2];anullsrc=r=44100:cl=stereo,atrim=0:${(mu.silencio || 1.6).toFixed(2)}[sil];[pre2][sil][p${piezas.length - 1}]concat=n=3:v=0:a=1,aresample=24000,pan=mono|c0=.5*c0+.5*c1,volume=${mu.volumen || 0.55}[m]`;
+    run("ffmpeg", ["-v", "error", "-y", "-i", src, "-filter_complex", filtro, "-map", "[m]", "-t", total.toFixed(2), fondo]);
+  } else
   run("ffmpeg", ["-v", "error", "-y", "-f", "lavfi", "-i",
     `aevalsrc='0.5*(0.55+0.45*sin(2*PI*0.06*t))*(0.30*sin(2*PI*55*t)+0.18*sin(2*PI*82.4*t+sin(2*PI*0.2*t))+0.10*sin(2*PI*110.2*t)+0.05*sin(2*PI*164.8*t))':s=24000:d=${total.toFixed(2)}`,
     "-af", "lowpass=f=400,volume=0.22", fondo]);
   const audio = path.join(TRAB, "mezcla.m4a");
-  run("ffmpeg", ["-v", "error", "-y", "-i", wav, "-i", fondo, "-filter_complex", "[0]loudnorm=I=-16:TP=-1.5[v];[v][1]amix=inputs=2:duration=first:normalize=0[a]", "-map", "[a]", "-c:a", "aac", "-b:a", "160k", audio]);
+  run("ffmpeg", ["-v", "error", "-y", "-i", wav, "-i", fondo, "-filter_complex", "[0]loudnorm=I=-15:TP=-1.5,asplit=2[v][vs];[1]aformat=channel_layouts=mono[mm];[mm][vs]sidechaincompress=threshold=0.04:ratio=5:attack=20:release=350[md];[v][md]amix=inputs=2:duration=first:normalize=0[a]", "-map", "[a]", "-c:a", "aac", "-b:a", "160k", audio]);
 
   const lanza = async () => {
     const nv = await chromium.launch({ executablePath: fs.existsSync("/opt/pw-browsers/chromium") ? "/opt/pw-browsers/chromium" : undefined, args: ["--no-sandbox", "--disable-gpu", "--font-render-hinting=none"] });

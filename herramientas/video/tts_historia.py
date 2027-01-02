@@ -53,7 +53,15 @@ async def main():
         claves = set(m.lower() for m in re.findall(r"\*([^*]+)\*", bruto))
         texto = re.sub(r"[*|]", "", bruto).strip()
         texto = re.sub(r"\s+", " ", texto)
-        mp3, pal = await sintetiza(texto, voz, vel, tono, proxy)
+        # entonación de narrador: preguntas más altas, frases cortísimas más lentas y graves, claves algo más graves
+        def hz(v): return int(v.replace("Hz", ""))
+        def pc(v): return int(v.replace("%", ""))
+        nw = len(texto.split()); dT, dV = 0, 0
+        if texto.endswith("?"): dT, dV = +9, -2
+        elif nw <= 3: dT, dV = -5, -10
+        elif claves: dT, dV = -2, -3
+        t_ = f.get("tono", f"{hz(tono) + dT:+d}Hz"); v_ = f.get("velocidad", f"{pc(vel) + dV:+d}%")
+        mp3, pal = await sintetiza(texto, voz, v_, t_, proxy)
         ruta = os.path.join(tmp, f"f{k}.mp3"); open(ruta, "wb").write(mp3)
         audio, corte = recorta(pcm(ruta))
         dur = len(audio) / 2 / RATE

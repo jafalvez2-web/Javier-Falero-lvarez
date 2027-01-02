@@ -1,42 +1,162 @@
 {
  "nombre": "saxs_historia_foton",
  "marca": "SAXS · Tema 4",
- "voz": {"voz": "es-ES-AlvaroNeural", "velocidad": "-5%", "tono": "-4Hz"},
+ "voz": {
+  "voz": "es-GT-AndresNeural",
+  "velocidad": "-2%",
+  "tono": "+0Hz"
+ },
  "escena": "saxs_foton",
  "frases": [
-  {"t": "¿Qué ve un *rayo X* cuando atraviesa una proteína?", "plano": "gancho"},
-  {"t": "Vamos a verlo. | Desde *dentro*."},
-  {"t": "Eres un *fotón*.", "plano": "anillo"},
-  {"t": "Acabas de nacer en un *sincrotrón*. Un anillo enorme."},
-  {"t": "Dentro, los electrones giran casi a la *velocidad de la luz*."},
-  {"t": "Y al curvarse… te *sueltan*.", "pausa": 0.8},
-  {"t": "Tu longitud de onda: *un ångström*.", "plano": "viaje", "hud": {"et": "λ", "v": "1 Å"}},
-  {"t": "El tamaño de un *átomo*."},
-  {"t": "Delante, un tubito de cristal. Un *capilar*.", "plano": "capilar"},
-  {"t": "Dentro, agua. | Y billones de *lisozimas*."},
-  {"t": "No están quietas. *Giran*. Cada una mirando hacia un lado."},
-  {"t": "Casi todos tus compañeros pasan *rectos*.", "plano": "hermanos"},
-  {"t": "No tocan nada. Se estrellan contra un bloque de metal. El *beam stop*."},
-  {"t": "Tú *no*.", "pausa": 0.9},
-  {"t": "Rozas la nube de *electrones* de una lisozima.", "plano": "choque"},
-  {"t": "Y te desvías. Un poquito. *Medio grado*.", "hud": {"et": "2θ", "v": "0,5°"}},
-  {"t": "Pero no pierdes ni una pizca de *energía*. Solo cambias de dirección."},
-  {"t": "Eso es dispersión *elástica*."},
-  {"t": "Sigues recto. Y chocas contra el *detector*.", "plano": "detector"},
-  {"t": "Dejas un punto. | Uno *solo*."},
-  {"t": "Millones de fotones después… los puntos forman *anillos*.", "plano": "anillos"},
-  {"t": "¿Por qué anillos? Porque las lisozimas giran al *azar*."},
-  {"t": "Da igual hacia dónde mires. Todas las direcciones son *iguales*."},
-  {"t": "Cada anillo es un ángulo. Y cada ángulo, un valor de *q*.", "hud": {"et": "q", "v": "0,05 Å⁻¹"}},
-  {"t": "Cerca del centro, q pequeño. Ahí se ve *lo grande*. La proteína entera."},
-  {"t": "Lejos del centro, q grande. Los *detalles*.", "hud": {"et": "q", "v": "0,4 Å⁻¹"}},
-  {"t": "Se promedia cada anillo. Y sale una *curva*.", "plano": "curva"},
-  {"t": "Cae. | Y cuanto más grande es la proteína, *antes* cae."},
-  {"t": "Pero fíjate en una cosa.", "plano": "silueta", "pausa": 0.7},
-  {"t": "Tú nunca viste un átomo. Viste una *silueta*."},
-  {"t": "La forma de la lisozima. Catorce ångströms de *radio de giro*.", "hud": {"et": "RG", "v": "14 Å"}},
-  {"t": "Con esa silueta sabes su *tamaño*, su *masa* y su *forma*."},
-  {"t": "Sin cristalizarla. | *Nunca*.", "pausa": 0.9},
-  {"t": "Eso es el *SAXS*.", "plano": "final"}
- ]
+  {
+   "t": "¿Qué ve un *rayo X* cuando atraviesa una proteína?",
+   "plano": "gancho"
+  },
+  {
+   "t": "Vamos a verlo. | Desde *dentro*."
+  },
+  {
+   "t": "Eres un *fotón*.",
+   "plano": "anillo"
+  },
+  {
+   "t": "Acabas de nacer en un *sincrotrón*. Un anillo enorme."
+  },
+  {
+   "t": "Dentro, los electrones giran casi a la *velocidad de la luz*."
+  },
+  {
+   "t": "Y al curvarse… te *sueltan*.",
+   "pausa": 0.8
+  },
+  {
+   "t": "Tu longitud de onda: *un ångström*.",
+   "plano": "viaje",
+   "hud": {
+    "et": "λ",
+    "v": "1 Å"
+   }
+  },
+  {
+   "t": "El tamaño de un *átomo*."
+  },
+  {
+   "t": "Delante, un tubito de cristal. Un *capilar*.",
+   "plano": "capilar"
+  },
+  {
+   "t": "Dentro, agua. | Y billones de *lisozimas*."
+  },
+  {
+   "t": "No están quietas. *Giran*. Cada una mirando hacia un lado."
+  },
+  {
+   "t": "Casi todos tus compañeros pasan *rectos*.",
+   "plano": "hermanos"
+  },
+  {
+   "t": "No tocan nada. Se estrellan contra un bloque de metal. El *beam stop*."
+  },
+  {
+   "t": "Tú *no*.",
+   "pausa": 0.9
+  },
+  {
+   "t": "Rozas la nube de *electrones* de una lisozima.",
+   "plano": "choque"
+  },
+  {
+   "t": "Y te desvías. Un poquito. *Medio grado*.",
+   "hud": {
+    "et": "2θ",
+    "v": "0,5°"
+   }
+  },
+  {
+   "t": "Pero no pierdes ni una pizca de *energía*. Solo cambias de dirección."
+  },
+  {
+   "t": "Eso es dispersión *elástica*."
+  },
+  {
+   "t": "Sigues recto. Y chocas contra el *detector*.",
+   "plano": "detector"
+  },
+  {
+   "t": "Dejas un punto. | Uno *solo*."
+  },
+  {
+   "t": "Millones de fotones después… los puntos forman *anillos*.",
+   "plano": "anillos"
+  },
+  {
+   "t": "¿Por qué anillos? Porque las lisozimas giran al *azar*."
+  },
+  {
+   "t": "Da igual hacia dónde mires. Todas las direcciones son *iguales*."
+  },
+  {
+   "t": "Cada anillo es un ángulo. Y cada ángulo, un valor de *q*.",
+   "hud": {
+    "et": "q",
+    "v": "0,05 Å⁻¹"
+   }
+  },
+  {
+   "t": "Cerca del centro, q pequeño. Ahí se ve *lo grande*. La proteína entera."
+  },
+  {
+   "t": "Lejos del centro, q grande. Los *detalles*.",
+   "hud": {
+    "et": "q",
+    "v": "0,4 Å⁻¹"
+   }
+  },
+  {
+   "t": "Se promedia cada anillo. Y sale una *curva*.",
+   "plano": "curva"
+  },
+  {
+   "t": "Cae. | Y cuanto más grande es la proteína, *antes* cae."
+  },
+  {
+   "t": "Pero fíjate en una cosa.",
+   "plano": "silueta",
+   "pausa": 0.7,
+   "clima": true
+  },
+  {
+   "t": "Tú nunca viste un átomo. Viste una *silueta*."
+  },
+  {
+   "t": "La forma de la lisozima. Catorce ångströms de *radio de giro*.",
+   "hud": {
+    "et": "RG",
+    "v": "14 Å"
+   }
+  },
+  {
+   "t": "Con esa silueta sabes su *tamaño*, su *masa* y su *forma*."
+  },
+  {
+   "t": "Sin cristalizarla. | *Nunca*.",
+   "pausa": 0.9
+  },
+  {
+   "t": "Eso es el *SAXS*.",
+   "plano": "final"
+  }
+ ],
+ "musica": {
+  "archivo": "audio/musica_referencia.wav",
+  "corte": [
+   80.6,
+   82.2
+  ],
+  "fin": 104.6,
+  "bucle": 40,
+  "pulso": 0.4185,
+  "silencio": 1.8,
+  "volumen": 1.7
+ }
 }
