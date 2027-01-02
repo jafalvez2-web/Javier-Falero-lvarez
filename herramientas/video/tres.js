@@ -759,6 +759,7 @@
   };
 
   // ---------- integración con escena.html ----------
+  window.TRES = { tubo, halo, palos, debye, radioGiro, luces, azar, suave, entre, mezcla, molPuntos, construyeMol, curvaDe, radio, dmax };
   window.construyeTres = function (e, cuerpo, anim, beatsIni) {
     const caja = document.createElement("div"); caja.className = "tres-lienzo"; caja.style.cssText = "position:absolute;inset:0"; cuerpo.appendChild(caja);
     const lienzo = document.createElement("canvas"); lienzo.width = W; lienzo.height = H; lienzo.style.cssText = "position:absolute;inset:0;width:100%;height:100%";
