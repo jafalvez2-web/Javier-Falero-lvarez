@@ -1,0 +1,588 @@
+TEMA 21 : REGULACIÓN DE LA RESPUESTA
+INMUNITARIA (I): POR MOLÉCULAS
+2.º CURSO / PRIMER CUATRIMESTRE
+
+JAVIER FALERO ÁLVAREZ
+
+GRADO EN BIOQUÍMICA · INMUNOLOGÍA
+
+
+
+
+Índice
+
+1   Cómo se limita y se apaga una respuesta...................................................................2
+2   Regulación del complemento......................................................................................3
+3   Regulación por anticuerpos......................................................................................... 8
+4   Regulación de los linfocitos T.....................................................................................10
+5   Regulación bioquímica............................................................................................... 14
+6   Cierre.......................................................................................................................... 16
+
+
+
+
+1
+1. CÓMO SE LIMITA Y SE APAGA UNA RESPUESTA
+
+1.1 La pregunta del tema
+
+En sencillo: el sistema inmunitario tiene que ser capaz de destruir al microbio y, a la vez,
+
+de pararse a tiempo para no destruirnos a nosotros.
+
+La regulación molecular controla la activación y la función de la respuesta inmunitaria:
+
+ajusta su intensidad, su localización y su duración. Se organiza en cuatro bloques. El
+
+complemento tiene reguladores solubles y de membrana que controlan el inicio, las
+
+convertasas y el MAC. Los anticuerpos ejercen una retroalimentación negativa a través del
+
+FcγRIIB, y las redes idiotípicas son un modelo histórico de regulación. Los linfocitos T
+
+equilibran activación e inhibición con la coestimulación, CTLA-4, PD-1 y las citocinas. Y la
+
+señalización intracelular integra las señales mediante cinasas y fosfatasas, reclutadas por
+
+los motivos ITAM e ITIM. El resultado es la tolerancia y la homeostasis: se limita el daño
+
+a los tejidos propios sin perder eficacia defensiva.
+
+
+1.2 Regulación pasiva y regulación activa IMP
+
+En sencillo: una respuesta se apaga sola cuando se acaba el antígeno, pero también hay
+
+frenos que actúan activamente aunque el antígeno siga ahí.
+
+La regulación empieza ya durante la activación y permite recuperar la homeostasis. En la
+
+regulación pasiva, al eliminarse el antígeno disminuyen las señales de activación y de
+
+supervivencia, y la mayoría de los linfocitos efectores mueren: la retirada del estímulo
+
+provoca la contracción de la respuesta. En la regulación activa, los receptores
+
+inhibidores, las citocinas reguladoras y los linfocitos T reguladores (Treg) limitan la
+
+activación y la función efectora. El resultado de ambas es la resolución de la respuesta, la
+
+conservación de la memoria inmunológica y el mantenimiento de la tolerancia.
+
+
+
+
+2
+ Dibujo propio: las dos formas de apagar una respuesta. En la pasiva, al acabarse el antígeno los efectores mueren
+
+por apoptosis y quedan los de memoria; en la activa, las Treg (IL-10, TGF-β) y los receptores inhibidores como PD-1 y
+
+                                          CTLA-4 frenan a los T activados.
+
+
+
+
+2. REGULACIÓN DEL COMPLEMENTO
+
+2.1 Activarse sobre el microbio y apagarse sobre lo propio IMP
+
+En sencillo: el complemento es una cascada que se amplifica sola; si no tuviera frenos,
+
+acabaría pegándose y perforando nuestras propias células.
+
+Recordemos que las vías clásica, de las lectinas y alternativa generan convertasas de
+
+C3, y que el C3b sostiene el circuito de amplificación. Sus funciones efectoras son la
+
+opsonización (C3b), la inflamación (C3a y C5a) y la lisis (C5b-9). Como el C3b puede unirse
+
+a cualquier superficie, la regulación combina la inestabilidad intrínseca de los complejos
+
+enzimáticos con inhibidores solubles y proteínas de membrana que frenan las
+
+convertasas y el MAC. Regular no es apagarlo todo: el objetivo es que la activación sea
+
+intensa sobre el microbio y transitoria sobre lo propio, controlando dónde y cuánto se
+
+amplifica. Los frenos actúan en serie, desde el inicio de la cascada hasta la fase terminal.
+
+
+
+
+3
+Dibujo propio: a la izquierda, sobre el microbio sin reguladores, se forman convertasas C3bBb y poros del MAC; a la
+
+derecha, sobre la célula propia, actúan los frenos en serie: C1-INH en el inicio, CD55 deshace la convertasa, CD46 con
+
+                  el factor I corta el C3b, el factor H compite con el factor B y CD59 impide el poro.
+
+
+
+2.2 Frenar el inicio: el C1-INH
+
+En sencillo: el C1-INH es un cebo que se deja cortar por las proteasas del inicio y se queda
+
+pegado a ellas, inutilizándolas.
+
+El inhibidor de C1 (C1-INH) limita la activación de C1 y de las proteasas de la vía de las
+
+lectinas, evitando que la cascada arranque sin control. Inactiva a C1r y C1s y favorece su
+
+separación de C1q, e inhibe también las MASP, las proteasas asociadas a las lectinas. Así, la
+
+señal inicial no progresa libremente hacia C4 y C2.
+
+
+
+
+4
+2.3 Inactivar C4b y C3b IMP
+
+En sencillo: el factor I es la tijera que corta C4b y C3b, pero solo corta si alguien le sujeta el
+
+sustrato: los cofactores.
+
+Sobre el C4b de las vías clásica y de las lectinas, la C4BP, el CR1 y el CD46 (MCP) actúan
+
+como cofactores del factor I para escindirlo, y CD55 (DAF) y CR1 favorecen además el
+
+decaimiento de los complejos C4b2a. El resultado es menos sustrato capaz de sostener
+
+convertasas. Sobre el C3b y la vía alternativa, el factor H compite con el factor B por el
+
+C3b, y el factor I, con el factor H, el CR1 o el CD46 como cofactores, convierte el C3b en
+
+iC3b, que ya no forma convertasas. Los reguladores de membrana y el factor H favorecen
+
+así la protección de las células propias.
+
+
+2.4 Desmontar las convertasas y conservar la opsonización
+
+En sencillo: primero se deshace la convertasa, luego se rompe el C3b para que no se
+
+vuelva a montar, pero el trozo que queda sigue sirviendo para que el fagocito lo reconozca.
+
+Una vez formadas, las convertasas se apagan en tres pasos. Desmontar: el DAF (CD55) y el
+
+CR1 aceleran el decaimiento de las convertasas C4b2a y C3bBb, y la C4BP y el factor H
+
+cumplen funciones análogas sobre C4b y C3b. Impedir que vuelvan a formarse: el factor
+
+I corta el C3b o el C4b cuando dispone de cofactores (factor H, C4BP, CR1 o CD46).
+
+Conservar la opsonización: el iC3b ya no forma convertasas, pero sigue unido a la
+
+superficie y puede ser reconocido por receptores como CR3 y CR4. No es un apagado total:
+
+hay menos amplificación sobre las células propias, pero el iC3b sigue funcionando como
+
+opsonina.
+
+El CR1 tiene un doble papel: es receptor para el C3b y el C4b y, al mismo tiempo, regulador
+
+y cofactor que favorece el control de las convertasas.
+
+
+
+
+5
+    Dibujo propio: cómo se apaga una convertasa. La C3bBb formada se desmonta por CD55 o CR1 (Bb se suelta); el
+
+    factor I, con un cofactor como CD46, corta el C3b y lo deja como iC3b, que ya no forma convertasas pero sigue
+
+                                   siendo reconocido por el CR3 de los fagocitos.
+
+
+
+2.5 Frenar la fase terminal: que el MAC no perfore lo propio
+
+En sencillo: en el plasma se atrapan los trozos del MAC antes de que se claven en una
+
+membrana, y en nuestra membrana el CD59 impide que se cierre el poro.
+
+Hay tres puntos de control terminal. La vitronectina (la antigua «proteína S») se une al
+
+C5b-7 y a los complejos terminales solubles y evita que se inserten en las membranas. La
+
+clusterina también secuestra complejos C5b-7 y C5b-9 y los mantiene en fase soluble,
+
+limitando el daño a las células vecinas. Y el CD59 (protectina o MIRL), anclado a la
+
+membrana propia por GPI, se une al complejo C5b-8 y bloquea la etapa C8 → C9,
+
+impidiendo el reclutamiento y la polimerización de C9. Sin polimerización de C9 no se
+
+forma un MAC funcional y la célula propia queda protegida de la lisis osmótica.
+
+
+
+
+6
+Dibujo propio: los frenos de la fase terminal. En el plasma, la vitronectina y la clusterina secuestran el C5b-7 soluble;
+
+ en la membrana propia, el CD59 bloquea el paso de C8 a C9 y los C9 no polimerizan; en el microbio, sin CD59, se
+
+                                                     forma el poro.
+
+
+
+2.6 Clínica: la hemoglobinuria paroxística nocturna
+
+En sencillo: si los glóbulos rojos pierden sus escudos CD55 y CD59, el complemento los
+
+rompe.
+
+Los reguladores de membrana (CD46, CD55 y CD59) protegen a las células del huésped
+
+frente a la amplificación y la fase lítica. La pérdida de CD55 y CD59 en los eritrocitos
+
+favorece su hemólisis mediada por el complemento: es la hemoglobinuria paroxística
+
+nocturna (HPN). Ambas proteínas se anclan por GPI, y su ausencia deja al eritrocito sin
+
+freno frente al C3b y al MAC.
+
+
+
+
+7
+3. REGULACIÓN POR ANTICUERPOS
+
+3.1 La IgG producida frena a nuevos linfocitos B IMP
+
+En sencillo: cuando ya hay mucha IgG contra un antígeno, los inmunocomplejos avisan al
+
+linfocito B de que no hace falta producir más.
+
+Es una retroalimentación negativa mediada por el receptor inhibidor FcγRIIB (CD32B).
+
+Sin anticuerpos preformados, el antígeno libre se une al BCR y activa al linfocito B. Pero
+
+cuando ya existe IgG, ocurre en tres pasos. Formar el inmunocomplejo: la IgG secretada
+
+se une al antígeno. Co-ligar los receptores: el BCR reconoce el antígeno y el FcγRIIB
+
+reconoce la región Fc de la IgG unida a él, de modo que ambos receptores quedan juntos
+
+en la misma zona de la membrana. Frenar la señal del BCR: el ITIM del FcγRIIB se fosforila
+
+y recluta SHIP-1, que reduce el PIP3 y con ello la activación del linfocito B. Así, la IgG ya
+
+producida limita la activación adicional de linfocitos B frente al mismo antígeno.
+
+
+
+
+    Dibujo propio: retroalimentación por FcγRIIB. A la izquierda, el antígeno libre se une al BCR y los ITAM de Igα/Igβ
+
+activan Syk; a la derecha, el antígeno unido a IgG co-liga el BCR con el FcγRIIB, cuyo ITIM recluta SHIP-1, que reduce el
+
+                                                PIP3 y frena al linfocito B.
+
+
+
+
+8
+3.2 Redes idiotípicas: anticuerpos contra anticuerpos
+
+En sencillo: la parte variable de un anticuerpo es tan única que otro anticuerpo puede
+
+reconocerla como si fuera un antígeno.
+
+Es el modelo histórico de Jerne: la región variable de una inmunoglobulina también
+
+puede ser reconocida como antígeno. El idiotipo son los determinantes de la región
+
+variable. El modelo clásico tiene tres pasos: un clon B produce un Ac1 con un idiotipo
+
+concreto que reconoce el antígeno; otro clon B puede generar un Ac2 que reconoce el
+
+idiotipo de Ac1 (un anticuerpo anti-idiotipo); y el Ac2 puede tener dos efectos: bloquear
+
+al Ac1 o imitar parcialmente al antígeno, lo que se llama imagen interna. El idiotipo es
+
+real, pero la red de Jerne es un modelo histórico, no el regulador central de la inmunidad.
+
+
+
+
+Dibujo propio: redes idiotípicas. El Ac1 reconoce el antígeno; el Ac2 (anti-idiotipo) reconoce la región variable del Ac1
+
+                                       y puede bloquearlo o imitar al antígeno.
+
+
+
+
+9
+4. REGULACIÓN DE LOS LINFOCITOS T: MOLÉCULAS DE
+
+MEMBRANA Y CITOCINAS
+
+4.1 El antígeno necesita el contexto de la coestimulación
+
+En sencillo: el T necesita dos llaves para arrancar; si solo recibe una, no se activa y puede
+
+quedarse «dormido» (anérgico).
+
+La combinación de señales condiciona la activación del linfocito T virgen. Con B7–CD28 hay
+
+activación productiva: el CD28 refuerza la señal del TCR y aumenta la supervivencia, la IL-2,
+
+la proliferación y la diferenciación del linfocito T. Sin la señal 2 puede aparecer anergia: la
+
+señal del TCR sin coestimulación adecuada puede inducirla, y la coestimulación sin
+
+reconocimiento tampoco activa al clon. La anergia es una falta de respuesta funcional al
+
+antígeno; no equivale a muerte celular ni a agotamiento.
+
+
+4.2 CD40L e ICOS: el T activado refuerza y especializa la respuesta
+
+En sencillo: el T activado devuelve el favor a la APC para que lo estimule mejor, y con ICOS
+
+se especializa en ayudar a los linfocitos B.
+
+El T CD4 activado expresa CD40L, que se une al CD40 de la APC y le envía una señal de
+
+activación: la APC aumenta B7 y otras señales coestimuladoras y favorece así la activación
+
+del CD8, una ayuda que también puede incluir IL-2. El CD28 recibe la coestimulación en el
+
+T; el CD40 recibe la señal de refuerzo en la APC. La coestimulación también especializa la
+
+respuesta: ICOS–ICOSL conecta con PI3K y favorece Bcl-6 y el programa Tfh, y el CXCR5
+
+sitúa a estas células junto a los B. En el centro germinal, ICOS–ICOSL sostiene la
+
+cooperación Tfh–B, y el CD40L–CD40 y la IL-21 aportan ayuda para la supervivencia y la
+
+progresión del clon B. CD27–CD70 y 4-1BB–4-1BBL contribuyen también a sostener la
+
+respuesta T.
+
+
+
+
+10
+4.3 La activación ocurre en oleadas y trae sus propios frenos
+
+En sencillo: el T no pasa de virgen a efector de golpe; y en esas oleadas, a las 24-48 horas,
+
+ya fabrica los receptores que lo frenarán.
+
+En minutos, la señal del TCR activa cinasas, fosfatasas y segundos mensajeros, que activan
+
+o translocan al núcleo factores de transcripción preexistentes como NFAT y NF-κB. En
+
+horas, el T activado induce genes que inician el crecimiento y la entrada en ciclo: c-FOS y
+
+MYC (crecimiento), IL-2 y CD25 (expansión) y CD69, que reduce S1PR1 y retiene
+
+temporalmente al T en el ganglio. Entre horas y días, a las 24-48 h aumentan CD40L,
+
+CTLA-4 y PD-1, y después la proliferación y el cambio de homing: bajan CD62L y CCR7 y
+
+suben VLA-4 y LFA-1, que lo llevan a los tejidos inflamados. La regulación es activa: el
+
+propio programa de activación incluye los frenos que limitan respuestas excesivas.
+
+
+4.4 CTLA-4 y PD-1: dos frenos complementarios IMP
+
+En sencillo: CTLA-4 le quita al T la segunda llave (B7); PD-1 apaga directamente la señal del
+
+TCR desde dentro.
+
+Ambos limitan la activación T, pero con mecanismos y contextos predominantes
+
+diferentes. El CTLA-4 compite con CD28 por CD80/CD86 (B7), con más afinidad, y retira el
+
+B7 de la APC por transendocitosis: el T se lleva las moléculas B7 al interior. Así reduce la
+
+coestimulación disponible; CTLA-4 inhibe, pero no contiene un ITIM: su efecto es limitar la
+
+coestimulación mediada por CD28. El PD-1, al unirse a PD-L1 o PD-L2, recluta fosfatasas
+
+como SHP-2 (a través de sus motivos ITIM e ITSM) y reduce las señales de activación del
+
+TCR y de CD28. El CTLA-4 destaca durante la activación inicial en los órganos linfoides; el
+
+PD-1 cobra relevancia en los tejidos y en las respuestas persistentes.
+
+
+
+
+11
+     Dibujo propio: CTLA-4 y PD-1. A la izquierda, CTLA-4 compite con CD28 por el B7 de la APC y se lo lleva por
+
+  transendocitosis; a la derecha, PD-1 unido a PD-L1 recluta SHP-2, que desfosforila y apaga la señal del TCR y de
+
+                                                       CD28.
+
+
+
+4.5 Las Treg limitan la respuesta
+
+En sencillo: las Treg son linfocitos cuyo trabajo es frenar a los demás.
+
+Las Treg FOXP3⁺, de origen tímico o periférico, limitan la activación mediante CTLA-4, las
+
+citocinas IL-10 y TGF-β y la captación de IL-2 (dejan sin IL-2 a los T vecinos). Favorecen la
+
+tolerancia a lo propio, a los alimentos y a la microbiota. Los receptores inhibidores y las
+
+células reguladoras mantienen la tolerancia y reducen el daño inflamatorio.
+
+
+
+
+12
+4.6 Las citocinas orientan y frenan la respuesta CD4
+
+En sencillo: cada citocina empuja al CD4 hacia un tipo de respuesta y, a la vez, frena las
+
+demás; y la misma citocina puede llevar a destinos distintos según con quién llegue.
+
+Los factores T-bet, GATA-3, RORγt y FOXP3 organizan programas distintos (Th1, Th2, Th17
+
+y Treg); las citocinas inducen estos destinos y regulan los programas alternativos. Para Th1,
+
+la IL-12 y el IFN-γ favorecen T-bet, y el IFN-γ refuerza el programa y activa al macrófago.
+
+Para Th2, la IL-4 favorece STAT6 y GATA-3, y la IL-4, la IL-5 y la IL-13 coordinan la IgE, los
+
+eosinófilos y la expulsión de helmintos. El TGF-β decide según el contexto: con IL-2
+
+favorece Treg, y con señales inflamatorias como la IL-6 puede favorecer Th17; la IL-23
+
+contribuye a mantener y estabilizar el programa Th17, pero no sustituye a las señales
+
+iniciales de polarización.
+
+La red de citocinas también se regula. La IL-10 activa un programa regulador mediante
+
+STAT3 y reduce la producción de citocinas inflamatorias y la activación de las APC, y el TGF-
+
+β contribuye a limitar la respuesta y el daño inflamatorio. La diferenciación depende del
+
+contexto y conserva plasticidad: no es una elección completamente irreversible, y una
+
+infección persistente no obliga a pasar de Th17 a Th1 o Th2.
+
+
+
+
+13
+5. REGULACIÓN BIOQUÍMICA: CINASAS Y FOSFATASAS
+
+5.1 ITAM e ITIM: dos formas de modular la señal IMP
+
+En sencillo: fosforilar una tirosina puede encender la señal o reclutar un freno: depende
+
+de en qué motivo esté esa tirosina.
+
+Los motivos citoplasmáticos de los receptores reclutan enzimas distintas. En el ITAM
+
+(activación), presente en receptores como el TCR, el BCR, el FcγRI y el FcεRI, las cinasas Src
+
+fosforilan el motivo y Syk o ZAP-70 propagan la señal. En el ITIM (inhibición), presente en
+
+el FcγRIIB, el CD22 y los KIR inhibidores, el motivo fosforilado recluta fosfatasas: las SHP-
+
+1/2 actúan sobre proteínas y la SHIP sobre lípidos de señalización. El FcγRIIB recluta sobre
+
+todo SHIP, y el CD22 y los KIR inhibidores reclutan SHP. La célula integra estas señales con
+
+la coestimulación y su contexto: la intensidad y la duración de las señales modulan su
+
+umbral de respuesta.
+
+
+
+
+Dibujo propio: el receptor activador tiene ITAM (dos tirosinas) que, fosforilados por Src, reclutan ZAP-70 o Syk con sus
+
+     dos dominios SH2; el receptor inhibidor tiene ITIM (una tirosina) que recluta las fosfatasas SHP-1/2 o SHIP.
+
+
+
+
+14
+5.2 Los ITAM conectan el reconocimiento con la activación
+
+En sencillo: el ITAM no es una enzima: es un enchufe con dos tirosinas donde se conecta la
+
+cinasa que transmite la señal.
+
+El ITAM tiene la secuencia YxxL/I – x₆₋₈ – YxxL/I: dos tirosinas fosforilables separadas por
+
+6-8 aminoácidos (x es cualquier aminoácido). Suele estar en cadenas asociadas al receptor:
+
+CD3 y ζ en el TCR, Igα/Igβ (CD79a/b) en el BCR, y cadenas señalizadoras en el FcεRI de los
+
+mastocitos y el FcγRI de las células mieloides. La activación sigue cuatro pasos:
+
+reconocimiento (el ligando organiza el complejo receptor), fosforilación (cinasas Src,
+
+como Lck en el T, fosforilan las dos tirosinas), reclutamiento (ZAP-70 en el TCR o Syk en el
+
+BCR y el FcεRI se unen al ITAM con sus dos dominios SH2) y propagación (fosforilan
+
+adaptadores y enzimas). Convergen tres vías en la transcripción: Ca²⁺/calcineurina →
+
+NFAT; DAG/PKC → NF-κB (PKC-θ en el T y PKC-β en el B); y RAS/MAPK → AP-1.
+
+
+5.3 Los ITIM reclutan fosfatasas que atenúan la activación
+
+En sencillo: el ITIM, con una sola tirosina, trae una fosfatasa que borra los fosfatos que la
+
+activación había puesto.
+
+El ITIM tiene la secuencia consenso (I/V/L)xYxx(L/V), con una tirosina por motivo. La
+
+inhibición sigue cuatro pasos: reconocimiento (el receptor inhibidor reconoce su ligando),
+
+fosforilación (cinasas Src fosforilan la tirosina del ITIM), reclutamiento (el motivo
+
+fosforilado recluta SHP o SHIP, según el receptor) y atenuación (las fosfatasas reducen la
+
+señal de las vías activadoras). En las NK, los KIR inhibidores y NKG2A reclutan SHP-1/SHP-
+
+2, que desfosforilan proteínas; el FcγRIIB recluta SHIP-1, que desfosforila lípidos (PIP3); y el
+
+PD-1 contiene ITIM e ITSM y, tras unirse a PD-L1/PD-L2, recluta SHP-2. El freno tiene tres
+
+funciones: menor activación, proliferación y producción de citocinas en los linfocitos;
+
+limitación de la respuesta citotóxica en las NK; y contribución a la tolerancia y a la
+
+protección de los tejidos propios.
+
+
+
+
+15
+6. CIERRE: LA DEFENSA SUPO DETENERSE
+
+En sencillo: el tema en tres frases.
+
+En el complemento, el C1-INH, los factores H e I, CD55 y CD59 limitan la amplificación y la
+
+lisis sobre las células propias. Los linfocitos tienen frenos: CTLA-4, PD-1, FcγRIIB y las Treg
+
+ajustan la coestimulación, la activación y la función. Y las señales están en equilibrio: las
+
+citocinas y los motivos ITAM/ITIM modulan las respuestas, y la contracción final preserva la
+
+memoria. Si todo ha ido bien, la defensa actuó, protegió lo propio, supo detenerse y
+
+conservó memoria.
+
+
+
+
+16
+

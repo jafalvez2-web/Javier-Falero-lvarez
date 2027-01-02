@@ -1,0 +1,169 @@
+# Fuente de "INMUNO T19 (preguntas de examen).pdf"
+T: TEMA 19 : PREGUNTAS DE EXAMEN RESUELTAS
+N: Fuentes: PREGUNTAS POR TEMAS 1 y 2 (PT1, PT2), recopilaciones de preguntas de exámenes anteriores. Este tema no aparece en los exámenes oficiales E19 y F21, y en las notas de PT2 se indica que suele preguntarse en el tipo test. Las respuestas salen de los apuntes del Tema 19 y tienen unas 300-350 palabras. El tercer test (3 de diciembre) tiene 30 preguntas tipo test (5 puntos), emparejamiento (2 puntos) y 3 preguntas de desarrollo por profesor, de las que se eligen 2 (1,5 puntos cada una).
+
+H1: 1. PREGUNTA DE DESARROLLO QUE HA CAÍDO
+H2: 1.1 Propiedades esenciales de la respuesta inmune adaptativa
+X: Ha caído en: PT1 y PT2.
+N: En los apuntes: Tema 19, apartados 1.1, 1.2, 2.3, 3.1 y 3.2. La pregunta también se relaciona con el Tema 1 (introducción).
+P: La respuesta inmune adaptativa la ejecutan los **linfocitos T y B**, y sus moléculas solubles son los **anticuerpos** y las citocinas. Frente a la innata, que responde en minutos u horas con receptores conservados y sin memoria, la adaptativa tarda **días**, pero tiene cuatro propiedades esenciales.
+P: La primera es la **especificidad junto con la diversidad**. Cada linfocito tiene un receptor, el **BCR** o el **TCR**, que reconoce un antígeno concreto: el BCR reconoce el antígeno nativo y el TCR, un péptido presentado en el MHC. El conjunto de clones forma un repertorio **enormemente diverso**, generado antes de la infección. El antígeno no crea el linfocito, sino que **selecciona** el clon preexistente que lo reconoce (**selección clonal**). Ese clon se **expande** y se diferencia en **efectores**: T CD4 que coordinan, T CD8 citotóxicos que inducen la apoptosis de la célula infectada y plasmáticas que producen anticuerpos.
+P: La segunda es la **memoria**. Tras la respuesta quedan **linfocitos de memoria** y **plasmáticas de larga vida**. Si el mismo antígeno vuelve, la respuesta **secundaria** llega **antes**, es **más intensa** y produce anticuerpos de **mayor afinidad** y de otros isotipos. La memoria es **específica**: si tras primar con un antígeno X se inyectan a la vez X y un antígeno nuevo Y, frente a X aparece una respuesta secundaria y frente a Y, una primaria. En esta propiedad se basa la **vacunación**.
+P: La tercera es la **autolimitación**. Cuando el antígeno se elimina, los estímulos de activación desaparecen y la respuesta se **contrae**: la mayoría de los efectores muere por apoptosis y solo persisten las células de memoria. Así el sistema vuelve al equilibrio y no daña los tejidos. Si el antígeno persiste, como en una infección crónica, aparecen receptores inhibidores como **PD-1, TIM-3 y LAG-3** y el CD8 se **agota**.
+P: La cuarta es la **tolerancia** a lo propio. Los clones capaces de reaccionar fuertemente frente a antígenos propios se eliminan o se controlan, de modo que la respuesta distingue lo propio de lo ajeno.
+N: Esquema para dibujar en el examen (para copiarlo a mano junto a la respuesta):
+IMG: inmunologia/herramientas/fuentes/fig_T19/05_memoria_xy.png | | 15
+IMG: inmunologia/herramientas/fuentes/fig_T19/04_agotamiento.png | | 13
+
+H1: 2. PREGUNTAS DE DESARROLLO PROBABLES (NO HAN CAÍDO, PERO SON LO CENTRAL DEL TEMA)
+N: No salen en las recopilaciones, pero son lo que más peso tiene en las diapositivas.
+H2: 2.1 Tipos de inmunización: activa y pasiva, natural y artificial
+N: En los apuntes: Tema 19, apartados 4.3, 4.4 y 4.5.
+P: La **inmunización** consiste en conseguir una protección específica frente a un microorganismo o una toxina. Se clasifica respondiendo a dos preguntas: quién fabrica los efectores y cómo se adquiere la protección.
+P: En la inmunización **activa**, los efectores los fabrica el **propio hospedador**. Un antígeno, procedente de una infección o de una vacuna, activa sus linfocitos T y B, que se expanden y generan efectores y **células de memoria**. Por eso la protección tarda en aparecer, días o semanas, pero puede durar mucho tiempo y deja una **respuesta secundaria** futura. En la inmunización **pasiva** se **transfieren anticuerpos ya formados**. La protección es **inmediata**, porque los anticuerpos neutralizan en cuanto llegan, pero es **transitoria** (semanas o meses), porque se van eliminando y no se generan clones de memoria propios.
+P: La segunda pregunta es la vía de adquisición: **natural** (por infección o por transferencia materna) o **artificial** (por una vacuna, un suero o una inmunoglobulina). Salen cuatro tipos. La **activa natural** es pasar la infección. La **activa artificial** es la **vacunación**: una vacuna imita la infección de forma controlada con un **antígeno**, que define la especificidad, un **adyuvante**, que activa la innata, y un **sistema de liberación**. La **pasiva natural** es la **IgG materna**, que cruza la placenta, y la **IgA del calostro**, que protegen al recién nacido durante sus primeros meses. La **pasiva artificial** es la administración de **sueros, antitoxinas o inmunoglobulinas**.
+P: La pasiva tiene sentido en tres situaciones. En las **inmunodeficiencias**, cuando el individuo no puede generar una respuesta protectora propia. Frente a **toxinas y venenos**, cuando el peligro para la vida es inmediato y neutralizar rápido es lo prioritario. Y en la **postexposición**, cuando el patógeno puede causar una enfermedad grave antes de que madure una respuesta activa. En resumen, la activa se elige cuando podemos anticiparnos y la pasiva cuando necesitamos proteger ya. Las dos son específicas, pero solo la activa construye memoria inmunológica.
+N: Esquema para dibujar en el examen (para copiarlo a mano junto a la respuesta):
+IMG: inmunologia/herramientas/fuentes/fig_T19/06_inmunizacion.png | | 15
+
+H2: 2.2 Las vacunas de ARNm: mecanismo y diseño
+N: En los apuntes: Tema 19, apartados 5.2 y 5.4.
+P: Las **vacunas de ARNm** pertenecen al grupo de vacunas que administran una **instrucción genética**: en lugar del antígeno se inyecta la secuencia que lo codifica, y son las células del hospedador las que lo fabrican. Están aprobadas para la **COVID-19**.
+P: El ARNm va encapsulado en **nanopartículas lipídicas (LNP)**, que lo protegen de la degradación, facilitan su entrada por **endocitosis** y favorecen su liberación al citoplasma. Una misma plataforma activa entonces varias vías inmunitarias. La vía **innata**: en el endosoma, el ARNm se reconoce por **TLR7 y TLR8**, que inducen **interferones tipo I** y citocinas inflamatorias que actúan como un adyuvante propio. La vía **celular**: en el citoplasma, los **ribosomas** traducen el antígeno, y parte de él se degrada en el **proteasoma**; los péptidos entran en la vía del **MHC-I** y activan **linfocitos T CD8⁺** citotóxicos con perforina y granzimas. La vía **humoral**: por la vía del **MHC-II** se activan **T CD4⁺**, que ayudan a los **linfocitos B**; el antígeno expuesto o secretado es reconocido por el BCR, y se producen **anticuerpos**. El ARNm no es solo un antígeno: activa la innata y genera el antígeno dentro de la célula, como un virus, pero sin replicarse.
+P: Para funcionar, el diseño resuelve tres problemas. Primero, **controlar el sensor innato**: las **modificaciones nucleosídicas** reducen el reconocimiento por TLR7/TLR8, evitan una inflamación excesiva y mejoran la traducción. Segundo, **mantener y traducir** el ARNm: el **cap 5′**, las **regiones no traducidas (UTR)**, el **marco de lectura (ORF)** que codifica el antígeno y la **cola poly(A)** aumentan la estabilidad, la vida media y el reconocimiento por el ribosoma. Tercero, **entregarlo al citoplasma** mediante las **LNP**.
+P: Frente a las vacunas de subunidades, que dan sobre todo anticuerpos, el ARNm induce a la vez **anticuerpos y CTL**, y frente a las vacunas de ADN, de primera generación, produce cantidades suficientes de inmunógeno. La secuencia es: detección innata, traducción del antígeno, presentación por MHC-I y MHC-II, y respuesta de CTL, CD4 y anticuerpos.
+N: Esquema para dibujar en el examen (para copiarlo a mano junto a la respuesta):
+IMG: inmunologia/herramientas/fuentes/fig_T19/09_arnm.png | | 16
+
+H2: 2.3 Los adyuvantes y por qué puede fallar una vacuna
+N: En los apuntes: Tema 19, apartados 5.1, 5.3 y 6.2.
+P: Los **adyuvantes** son sustancias que se añaden a una vacuna para **potenciar y modular** la respuesta adaptativa a través de la **inmunidad innata**. Se basan en que el linfocito T virgen necesita, además del reconocimiento del péptido–MHC, una **coestimulación** que solo aporta una APC activada, y en que las APC se activan cuando sus **PRR** detectan señales de peligro. Un antígeno purificado, como un toxoide o una subunidad, apenas activa la innata y da una respuesta débil.
+P: Actúan en tres pasos. **Activan la innata**: imitan señales de **PAMP**, interactúan con PRR y aumentan las citocinas y el reclutamiento local. **Movilizan las APC**: favorecen su activación (CD80/86) y su migración a los ganglios linfáticos. Y **amplifican T y B**: más linfocitos efectores y más memoria. Los clásicos son las **sales de aluminio** (hidróxido y fosfato de aluminio y **alumbre**), las **emulsiones** de aceite en agua con **escualeno** (**MF59 y AS03**) y los **liposomas**. Aportan **más inmunogenicidad**, **mejor respuesta** en poblaciones que responden poco y **ahorro de dosis o de antígeno**.
+P: Aun así, una vacuna puede fallar aunque genere anticuerpos, porque unirse a un antígeno y proteger frente a él son cosas distintas. Hay siete causas: una **cantidad insuficiente** de anticuerpos, que no alcanza el umbral protector; una **duración limitada**, de modo que la memoria no actúa a tiempo; una **baja afinidad o potencia**, con anticuerpos que neutralizan poco; una **función inadecuada**, porque el isotipo o la actividad efectora no son los apropiados; el **escape antigénico**, cuando las mutaciones alteran los epítopos; las **limitaciones del repertorio B**, cuando los precursores capaces de reconocer epítopos protectores son raros o difíciles de madurar; y que **haga falta otra respuesta**, como los T CD8⁺.
+P: El **VIH** reúne varias de ellas: su enorme diversidad (grupos M, N, O y P, subtipos y recombinantes), la variación dentro de cada paciente y los **glicanos** que tapan los epítopos de Env impiden inducir **anticuerpos ampliamente neutralizantes**. La protección vacunal exige una respuesta de calidad, duradera, con cobertura antigénica y con los efectores adecuados.
+N: Esquema para dibujar en el examen (para copiarlo a mano junto a la respuesta):
+IMG: inmunologia/herramientas/fuentes/fig_T19/08_adyuvante.png | | 15
+IMG: inmunologia/herramientas/fuentes/fig_T19/11_escape.png | | 14
+
+H1: 3. PREGUNTAS DE EMPAREJAMIENTO (FORMATO DEL TERCER TEST)
+N: Ejercicios con el nivel de un examen de 2 puntos: descripciones indirectas en vez de nombres, opciones que sobran y opciones que se repiten. Las soluciones están al final del documento.
+H2: 3.1 Vacuna y plataforma
+N: Cada opción puede usarse una vez, varias veces o ninguna.
+OPC: **Opciones:** **a)** Virus vivo atenuado · **b)** Virus inactivado o muerto · **c)** Bacteria muerta o atenuada · **d)** Toxoide · **e)** Conjugada · **f)** Subunidad recombinante · **g)** Vector vírico · **h)** ARNm en nanopartícula lipídica.
+TABH: Enunciado | Opción (escribe la letra)
+TAB: **1.** Triple vírica (sarampión, rubéola, parotiditis) |
+TAB: **2.** Protege frente al tétanos con una toxina que ya no es tóxica |
+TAB: **3.** Polisacárido capsular unido a una proteína para que el B reciba ayuda T |
+TAB: **4.** Antígeno de superficie de la hepatitis B producido en levaduras |
+TAB: **5.** Bacilo de Calmette-Guérin |
+TAB: **6.** Adenovirus humano no replicante que lleva el gen de la espícula |
+TAB: **7.** Se detecta por TLR7/8 en el endosoma y se traduce en el citoplasma |
+TAB: **8.** Vacuna frente a Haemophilus influenzae tipo b |
+TAB: **9.** Vacuna de la rabia |
+TAB: **10.** Partículas de proteína que imitan al virus del papiloma humano |
+H2: 3.2 ¿Activa o pasiva, natural o artificial?
+N: Cada opción puede usarse una vez, varias veces o ninguna.
+OPC: **Opciones:** **a)** Activa natural · **b)** Activa artificial · **c)** Pasiva natural · **d)** Pasiva artificial.
+TABH: Enunciado | Opción (escribe la letra)
+TAB: **1.** Un niño pasa el sarampión y ya no vuelve a tenerlo |
+TAB: **2.** Un recién nacido protegido por la IgG que cruzó la placenta |
+TAB: **3.** Un excursionista mordido por una víbora recibe antiveneno |
+TAB: **4.** Dosis de recuerdo del tétanos |
+TAB: **5.** Un lactante recibe IgA con el calostro |
+TAB: **6.** Inmunoglobulinas intravenosas a un paciente con inmunodeficiencia |
+TAB: **7.** Vacuna de ARNm frente a la COVID-19 |
+TAB: **8.** Gammaglobulina antirrábica justo después de la mordedura |
+TAB: **9.** Deja respuesta secundaria tras una infección natural |
+TAB: **10.** Toxoide diftérico |
+H2: 3.3 ¿Qué pasaría si…?
+N: 10 elementos y 12 opciones: sobran 2. Cada opción se usa una sola vez.
+TABH: Columna A | Columna B
+TAB: **1.** La APC no expresa B7 | **a)** El virus deja de ser reconocido por los anticuerpos de la vacuna
+TAB: **2.** El CD4 no tiene CD40L | **b)** Se reduce la respuesta de interferón tipo I
+TAB: **3.** El CTL no tiene perforina | **c)** La vacuna induce muy poca respuesta adaptativa
+TAB: **4.** El antígeno persiste durante años | **d)** La memoria no llega a actuar a tiempo
+TAB: **5.** Se inyectan a la vez X (ya conocido) e Y (nuevo) | **e)** Hay que vacunar a más proporción de la población
+TAB: **6.** El ARNm lleva nucleósidos modificados | **f)** Aparecen PD-1, TIM-3 y LAG-3
+TAB: **7.** Un antígeno purificado se da sin adyuvante | **g)** Las granzimas apenas llegan al citosol de la diana
+TAB: **8.** La Env del VIH muta | **h)** La DC está peor «licenciada» para activar al CD8
+TAB: **9.** Los anticuerpos protectores caen rápido | **i)** Secundaria frente a X y primaria frente a Y
+TAB: **10.** El patógeno es mucho más transmisible (R₀ alto) | **j)** El T virgen recibe la señal 1 pero no se activa
+TAB:  | **k)** Se pierde la región Fc de todos los anticuerpos
+TAB:  | **l)** El B deja de presentar antígeno en MHC-II
+H2: 3.4 Adyuvante, componente o diseño de la vacuna
+N: Cada opción puede usarse una vez, varias veces o ninguna.
+OPC: **Opciones:** **a)** Sal de aluminio · **b)** Emulsión con escualeno · **c)** Nanopartícula lipídica · **d)** Proteína transportadora · **e)** Cola poly(A) y cap 5′ · **f)** Nucleósidos modificados.
+TABH: Enunciado | Opción (escribe la letra)
+TAB: **1.** El alumbre es un ejemplo |
+TAB: **2.** MF59 y AS03 |
+TAB: **3.** Protege el ARNm y favorece la endocitosis |
+TAB: **4.** Disminuye el reconocimiento por TLR7/8 |
+TAB: **5.** Aumenta la estabilidad y la traducción del transcrito |
+TAB: **6.** Permite que un polisacárido consiga ayuda T |
+TAB: **7.** Adyuvante clásico de los toxoides |
+TAB: **8.** Libera el ARNm al citoplasma |
+H2: 3.5 Concepto y descripción
+N: 10 elementos y 12 opciones: sobran 2. Cada opción se usa una sola vez.
+TABH: Columna A | Columna B
+TAB: **1.** Selección clonal | **a)** Fin de la transmisión natural en todo el mundo (viruela, 1980)
+TAB: **2.** Contracción | **b)** Producción de IFN-γ por la NK
+TAB: **3.** Agotamiento | **c)** Los inmunes cortan las cadenas de contagio
+TAB: **4.** Maduración de la afinidad | **d)** La NK mata a una célula recubierta de IgG
+TAB: **5.** Neutralización | **e)** Bloquear la entrada de un virus solo con el Fab
+TAB: **6.** ADCC | **f)** Pérdida progresiva de funciones por antígeno persistente
+TAB: **7.** Inmunidad de rebaño | **g)** Contagios por caso en una población susceptible
+TAB: **8.** R₀ | **h)** Hipermutación más selección en el centro germinal
+TAB: **9.** Escape antigénico | **i)** Tras eliminar el antígeno muere la mayoría de los efectores
+TAB: **10.** Erradicación | **j)** Mutaciones que cambian los epítopos
+TAB:  | **k)** El antígeno elige un clon que ya existía
+TAB:  | **l)** Cambio de la región constante del anticuerpo
+
+H1: 4. PREGUNTAS TIPO TEST DE PRÁCTICA
+N: Preguntas de práctica basadas en los apuntes del Tema 19, del estilo "¿qué pasaría si…?". Respuesta y explicación debajo de cada una.
+P: **1. ¿Qué es la señal 2 de la activación del T virgen?** a) TCR + péptido–MHC. b) CD28 + B7 (CD80/86). c) IL-12. d) CD40L–CD40. e) IL-2.
+B: **Respuesta: b.** La señal 1 es el reconocimiento y la 3, las citocinas (apuntes 2.1).
+P: **2. ¿Cómo ayuda el CD4 a activar al CD8?** a) Lo mata. b) Le presenta el antígeno. c) Estimula a la APC por CD40L–CD40 y aporta IL-2. d) Produce anticuerpos. e) Le da FasL.
+B: **Respuesta: c.** (apuntes 2.1).
+P: **3. ¿Qué molécula facilita el acceso de las granzimas al citosol de la diana?** a) FasL. b) Perforina. c) FADD. d) PD-1. e) CD95.
+B: **Respuesta: b.** (apuntes 2.2).
+P: **4. ¿Qué receptores aumentan en un CD8 agotado?** a) CD28 y CD40L. b) PD-1, TIM-3 y LAG-3. c) TLR7 y TLR8. d) FcγR. e) CD80 y CD86.
+B: **Respuesta: b.** (apuntes 2.3).
+P: **5. Tras primar con X se inyectan X y un antígeno nuevo Y. ¿Qué ocurre?** a) Primaria frente a los dos. b) Secundaria frente a los dos. c) Secundaria frente a X y primaria frente a Y. d) Tolerancia frente a Y. e) Ninguna respuesta.
+B: **Respuesta: c.** La memoria es específica (apuntes 3.1).
+P: **6. ¿Quién introdujo la vacunación frente a la viruela en 1796?** a) Al-Razi. b) Pasteur. c) Jenner. d) La OMS. e) Koch.
+B: **Respuesta: c.** (apuntes 4.1).
+P: **7. ¿En qué año declaró la OMS erradicada la viruela?** a) 1967. b) 1977. c) 1980. d) 1796. e) 2000.
+B: **Respuesta: c.** El último caso natural fue en 1977 (apuntes 4.1).
+P: **8. ¿Qué característica del microorganismo dificulta que una vacuna funcione?** a) Poca latencia. b) Mucha variación antigénica. c) Poca evasión. d) Ser extracelular. e) Tener pocos antígenos.
+B: **Respuesta: b.** (apuntes 4.2).
+P: **9. La IgG materna que protege al recién nacido es un ejemplo de inmunización:** a) Activa natural. b) Activa artificial. c) Pasiva natural. d) Pasiva artificial. e) Adyuvada.
+B: **Respuesta: c.** (apuntes 4.4).
+P: **10. ¿Qué característica es propia de la inmunización pasiva?** a) Deja memoria. b) Tarda semanas en proteger. c) Protección inmediata y transitoria. d) Necesita adyuvante. e) Activa los linfocitos del receptor.
+B: **Respuesta: c.** (apuntes 4.4).
+P: **11. ¿En cuál de estas situaciones NO está indicada la inmunización pasiva?** a) Inmunodeficiencia. b) Mordedura de serpiente. c) Postexposición a la rabia. d) Prevención a largo plazo en un niño sano. e) Toxina tetánica en una herida sin vacunar.
+B: **Respuesta: d.** Para eso está la activa, que deja memoria (apuntes 4.5).
+P: **12. ¿Qué vacuna está formada por bacterias atenuadas?** a) Toxoide tetánico. b) BCG. c) Hepatitis B. d) Triple vírica. e) ARNm.
+B: **Respuesta: b.** (apuntes 5.2).
+P: **13. ¿Qué vacuna NO induce respuesta CTL?** a) Virus vivo atenuado. b) Vector vírico. c) ARNm. d) Conjugada. e) Ninguna de las anteriores.
+B: **Respuesta: d.** (apuntes 5.2).
+P: **14. ¿Qué plataforma es de primera generación y produce cantidades insuficientes de inmunógeno?** a) ARNm. b) ADN. c) Vector adenovírico. d) Toxoide. e) Subunidad recombinante.
+B: **Respuesta: b.** (apuntes 5.2).
+P: **15. ¿Cuál es un adyuvante de emulsión con escualeno?** a) Alumbre. b) Hidróxido de aluminio. c) MF59. d) Liposoma. e) Toxoide.
+B: **Respuesta: c.** También AS03 (apuntes 5.3).
+P: **16. ¿Cómo actúa un adyuvante?** a) Destruye el antígeno. b) Imita señales de PAMP, activa la innata y moviliza las APC. c) Sustituye al linfocito T. d) Neutraliza toxinas. e) Bloquea los TLR.
+B: **Respuesta: b.** (apuntes 5.3).
+P: **17. ¿Qué receptores detectan el ARNm de la vacuna en el endosoma?** a) TLR4. b) TLR5. c) TLR7 y TLR8. d) NOD2. e) FcRn.
+B: **Respuesta: c.** Inducen IFN tipo I (apuntes 5.4).
+P: **18. ¿Para qué sirven los nucleósidos modificados del ARNm?** a) Para aumentar el reconocimiento por TLR7/8. b) Para reducir la inflamación innata y mejorar la traducción. c) Para que entre en el núcleo. d) Para unirse al MHC. e) Para formar la LNP.
+B: **Respuesta: b.** (apuntes 5.4).
+P: **19. Si aumenta el R₀ de un patógeno, la proporción de inmunes necesaria para la inmunidad de rebaño:** a) Disminuye. b) No cambia. c) Aumenta. d) Se hace cero. e) Depende solo de los anticuerpos.
+B: **Respuesta: c.** (apuntes 6.1).
+P: **20. ¿Qué grupo del VIH-1 causa la epidemia mundial?** a) Grupo N. b) Grupo O. c) Grupo P. d) Grupo M. e) VIH-2.
+B: **Respuesta: d.** (apuntes 6.3).
+
+H1: SOLUCIONES DE LOS EJERCICIOS DE EMPAREJAMIENTO
+P: **3.1 Vacuna y plataforma:** 1-a · 2-d · 3-e · 4-f · 5-c · 6-g · 7-h · 8-e · 9-b · 10-f.
+P: **3.2 ¿Activa o pasiva, natural o artificial?:** 1-a · 2-c · 3-d · 4-b · 5-c · 6-d · 7-b · 8-d · 9-a · 10-b.
+P: **3.3 ¿Qué pasaría si…?:** 1-j · 2-h · 3-g · 4-f · 5-i · 6-b · 7-c · 8-a · 9-d · 10-e. Sobran: k, l.
+P: **3.4 Adyuvante, componente o diseño de la vacuna:** 1-a · 2-b · 3-c · 4-f · 5-e · 6-d · 7-a · 8-c.
+P: **3.5 Concepto y descripción:** 1-k · 2-i · 3-f · 4-h · 5-e · 6-d · 7-c · 8-g · 9-j · 10-a. Sobran: b, l.

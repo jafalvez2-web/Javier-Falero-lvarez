@@ -1,0 +1,86 @@
+CFG: sin_saltos, indice_h1
+# Fuente de "INMUNO T20 (resumen).pdf". Misma numeración y títulos que los apuntes.
+T: TEMA 20 : INMUNIDAD FRENTE A LAS INFECCIONES (RESUMEN)
+N: Lo que hay que saberse tal cual. Los dibujos grandes están en los apuntes completos; aquí van los dos que resumen el tema.
+
+H1: 1. LA IDEA DEL TEMA
+P: **En sencillo:** cada microbio, según dónde viva, necesita un efector.
+H2: 1.1 Control frente a daño
+B: Desenlaces: **sin enfermedad**, **recuperación** o **persistencia**. Controlar ≠ eliminar.
+B: **Persistencia** (latencia, recurrencia) · **inmunosupresión** (oportunistas) · **inmunopatología** (respuesta excesiva). Virulencia = también **evasión**.
+H2: 1.2 Cuatro grupos
+B: **Virus** (intracelulares obligados) · **bacterias** (extra o intracelulares) · **hongos** · **parásitos** (protozoos y helmintos). DALY: diarreas (~80 M), tuberculosis (~55 M); **~15 M muertes/año**.
+H2: 1.3 El nicho decide el efector IMP
+B: **Extracelular** → anticuerpos, complemento, fagocitos · **citosol** → MHC-I → **CTL** · **vesícula** → **Th1 + IFN-γ** activan al macrófago.
+IMG: inmunologia/herramientas/fuentes/fig_T20/01_nicho.png | El nicho decide el efector. | 15
+
+H1: 2. BACTERIAS EXTRACELULARES
+P: **En sencillo:** dañan por inflamación y toxinas; se combaten con anticuerpos.
+H2: 2.1 Daño
+B: **Inflamación local** (ROS, enzimas: abscesos, neumonía) · **exotoxinas** (diftérica, tetánica; **superantígenos → shock tóxico**) · **LPS** → citocinas → **sepsis y shock séptico**.
+H2: 2.2 Innata
+B: Complemento: **C3b** opsoniza, **C3a/C5a** inflaman, **C5b-9** lisa. Fagocito: capturar → activar (TLR) → matar.
+B: **NOX2** → O₂•⁻ → H₂O₂; **MPO → HOCl** · **iNOS**: L-arginina → **NO** · catepsinas, hidrolasas, **pH ↓**.
+H2: 2.3 Adaptativa IMP
+B: **Anticuerpos** = defensa principal: neutralizar toxinas y adhesión, opsonizar (FcR), complemento (IgM, IgG).
+B: **Tfh** → B · **Th17**: **IL-17** (neutrófilos), **IL-22** (epitelio) · **Th1**: IFN-γ.
+H2: 2.4 Evasión IMP
+B: **Evitar reconocimiento** (variar antígenos, ocultar PAMP) · **inactivar células** · **resistir efectores**: **cápsula**, **catalasa/SOD**, **proteína M** de S. pyogenes.
+H2: 2.5 Neisseria gonorrhoeae
+B: **Pili variables** (recombinación de pilina) · **sialilación + factor H** (↓ complemento) · **blebs señuelo** · **IgA1 proteasa** (corta la bisagra).
+H2: 2.6 Neumococo
+B: **> 90 serotipos capsulares**; inmunidad **tipo-específica** → vacunas **multivalentes**. La memoria al serotipo previo persiste.
+
+H1: 3. BACTERIAS INTRACELULARES
+P: **En sencillo:** dentro de la célula mandan el Th1 y el CTL.
+H2: 3.1 Tres nichos IMP
+B: **Vesícula**: Mycobacterium, Brucella, Salmonella → **Th1/IFN-γ** · **citosol**: **Listeria** → MHC-I → **CTL** · **no fagocítica**: Rickettsia (endotelio), Chlamydia (epitelio) → citotoxicidad.
+H2: 3.2 NK, Th1, CTL
+B: **IL-12** (macrófago, DC) → **NK → IFN-γ** → **Th1** (IFN-γ + **CD40L**) → macrófago activado. Citosol → **CTL**.
+H2: 3.3 Evasión
+B: **Bloquear fagolisosoma** (M. tuberculosis, Legionella) · **inactivar ROS/NO** (M. leprae, PGL-1) · **romper el fagosoma** (Listeria, **listeriolisina O**) · **célula a célula** (Listeria).
+H2: 3.4 M. tuberculosis IMP
+B: Frena la **maduración del fagosoma** · resiste ROS con **SodA** y **KatG** · **TLR2** prolongado → ↓ respuesta al IFN-γ y ↓ **MHC-II** → **latencia**.
+
+H1: 4. HONGOS
+P: **En sencillo:** mucosas → Th17; dentro del macrófago → Th1.
+H2: 4.1 Nicho y huésped
+B: **Barrera** (Candida, dermatofitos: neutrófilos, Th17) · **tejido/sangre** (Aspergillus: fagocitos, complemento) · **intrafagocítico** (Histoplasma: inmunidad celular).
+B: **Neutropenia → mohos** · **defecto Th17 → candidiasis mucocutánea crónica** · **defecto T → Cryptococcus, Histoplasma, Pneumocystis**.
+H2: 4.2 Defensa IMP
+B: **Dectin-1 → β-glucanos** · **Dectin-2 → α-mananos** · TLR. **IL-1β/IL-6/IL-23 → Th17** (IL-17, IL-22; con ILC3) · **IL-12 → Th1 → IFN-γ**.
+B: Evasión: **ocultar β-glucanos**, ↓ TNF/IL-12, ↑ IL-10.
+
+H1: 5. PARÁSITOS
+P: **En sencillo:** protozoos → fagocitos y Th1; helmintos → tipo 2.
+H2: 5.1 Diversidad
+B: Protozoos (Plasmodium, Leishmania, Toxoplasma, Trypanosoma, Entamoeba) · helmintos (Ascaris, tenia, Schistosoma, filarias) · ectoparásitos. **~30 %** de la población; **persistentes**.
+H2: 5.2 Innata
+B: Protozoos: fagocitos + **NK/ILC1 (IFN-γ)** · helmintos: **IL-25 → ILC2**; **IL-5 → eosinófilos**; **IL-13 → moco y expulsión**.
+H2: 5.3 Adaptativa IMP
+B: Protozoos: **Th1** (Leishmania) · **anticuerpos** sobre formas extracelulares · CD8 en algunos estadios.
+B: Helmintos: **Th2**: **IL-4 → IgE**, **IL-5 → eosinófilos**, **IL-13 → moco**; **IgE–FcεRI** del mastocito. Objetivos: **dañar, expulsar, reparar**.
+IMG: inmunologia/herramientas/fuentes/fig_T20/06_helmintos.png | La respuesta de tipo 2 frente a un helminto. | 15
+H2: 5.4 Evasión
+B: **Variación antigénica** (tripanosomas africanos, P. falciparum) · **resistir efectores** (Toxoplasma, T. cruzi, L. major, Schistosoma) · **inhibir al huésped** (IL-10, TGF-β, Treg; anergia T) · **desprender antígenos** (Entamoeba).
+
+H1: 6. VIRUS
+P: **En sencillo:** anticuerpos para que no entren; NK y CTL para las ya infectadas; y muchos trucos de evasión.
+H2: 6.1 Intracelulares obligados
+B: **Dependencia** del huésped · **daño celular** (lisis, inflamación) · **latencia** (VIH integrado).
+H2: 6.2 Defensa IMP
+B: **IFN-I** → estado antiviral · **NK** (↓ MHC-I, ↑ estrés) · **IgA secretora** (mucosas), **IgG** (neutraliza, complemento, **ADCC**) · **CTL** (MHC-I, perforina/granzimas).
+H2: 6.3 Evasión
+B: Variación (gripe, rinovirus, VIH) · bloqueo de **TAP** y del MHC-I (VHS, CMV) · **MHC señuelo** (CMV) · homólogos de receptores de citocinas (**poxvirus**) · **IL-10 vírica (EBV)** · agotamiento CTL (VIH) · inhibir complemento (**factor H**, **CD59**) · bloquear TLR/IFN (vaccinia, VHC, VHS, polio).
+H2: 6.4 Gripe A IMP
+B: **8 segmentos de ARN**; **HA y NA**. **Deriva (drift)**: mutaciones puntuales · **cambio (shift)**: **reasortamiento** entre virus de distintos hospedadores (solo gripe A). B y C: deriva.
+H2: 6.5 SARS-CoV-2
+B: Frena el IFN-I: **camuflar ARN (RIG-I/MDA5)**, **↓ producción de IFN**, **↓ respuesta al IFN**. Variantes: **escape parcial**, cuantitativo, seleccionado.
+H2: 6.6 Virus ADN y MHC-I IMP
+B: **ICP47 (VHS) y US6 (CMV) → TAP** · **E3-19K (adenovirus)** retiene en el RE / compite con tapasina; US3 · **US2/US11 (CMV) → ERAD** y proteasoma.
+H2: 6.7 Paradoja NK y HCMV IMP
+B: ↓ MHC-I → escapa del CTL pero **«missing-self»** activa a la NK.
+B: HCMV: **UL18** (señuelo de MHC-I) · **UL40 → HLA-E → CD94/NKG2A** (freno a la NK) · **cmvIL-10 (UL111A)** · redundancia.
+
+H1: 7. CIERRE
+B: **Fuera**: anticuerpos, complemento, fagocitos; Th2 y eosinófilos frente a helmintos. **Dentro**: Th1, IFN-I, NK, CTL. **Hongos**: Th17 en mucosas. **Evasión** → persistencia.

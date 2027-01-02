@@ -1,0 +1,322 @@
+TEMA 17 : SISTEMA INMUNE ASOCIADO A
+MUCOSAS (RESUMEN)
+2.º CURSO / PRIMER CUATRIMESTRE
+
+JAVIER FALERO ÁLVAREZ
+
+GRADO EN BIOQUÍMICA · INMUNOLOGÍA
+
+
+
+
+Lo que hay que saberse tal cual. Los dibujos grandes están en los apuntes completos; aquí van los dos que resumen
+
+el tema.
+
+
+Índice
+
+1     La idea del tema...........................................................................................................2
+2     La mucosa por compartimentos.................................................................................. 2
+3     Inmunidad innata........................................................................................................ 4
+4     Captar el antígeno........................................................................................................ 4
+5     Tres programas adaptativos........................................................................................5
+6     El código postal............................................................................................................5
+7     Los iel........................................................................................................................... 6
+8     LA IgA........................................................................................................................... 6
+9     TOLERANCIA ORAL Y Treg............................................................................................ 8
+10    Las tres ideas............................................................................................................... 8
+
+
+
+
+1
+1. LA IDEA DEL TEMA
+
+En sencillo: proteger superficies permeables sin inflamarlas: responder a patógenos y
+
+tolerar comida y microbiota.
+
+
+1.1 MALT y GALT
+
+    ● MALT en mucosas broncopulmonar, gastrointestinal y genitourinaria, glándulas
+
+       (salivales, lagrimales, mamarias), amígdalas, adenoides y apéndice.
+
+    ● GALT = placas de Peyer + folículos aislados + apéndice + amígdalas y adenoides;
+
+       drena a los ganglios mesentéricos. Las células M llevan el antígeno a las APC.
+
+    ● Intestino: 200-300 m², 50 × 10⁹ linfocitos, 500-1000 especies bacterianas; es donde
+
+       más anticuerpo se produce (IgA).
+
+
+1.2 Responder y tolerar IMP
+
+    ● Tolerar alimentos (sin peligro) · convivir con la microbiota · responder a
+
+       patógenos (solo si hay invasión o daño).
+
+    ● Decide el contexto (dónde, si hay daño, qué señales innatas). La mucosa no busca
+
+       la esterilidad: contiene a los microbios en la luz con inflamación mínima.
+
+
+
+2. LA MUCOSA POR COMPARTIMENTOS
+
+En sencillo: luz → epitelio → lámina propia → GALT; cada célula donde hace falta.
+
+
+2.1 El epitelio
+
+    ● Enterocito (uniones estrechas + PRR) · caliciforme (MUC2) · Paneth (α-defensinas,
+
+       lectinas) · penacho (IL-25) · IEL.
+
+
+
+
+2
+2.2 Lámina propia y GALT
+
+    ● Muestreo: célula M, macrófago CX3CR1⁺, DC migratorias. Efectores: T,
+
+       B/plasmáticas, ILC, mastocitos → IgA, Treg, tolerancia oral.
+
+
+
+
+                             La mucosa intestinal por compartimentos.
+
+
+
+2.3 Excluir sin inflamar IMP
+
+    ● Moco MUC2 (capa interna casi estéril) + péptidos antimicrobianos + IgA (exclusión
+
+       inmune) + uniones estrechas.
+
+
+
+
+3
+3. INMUNIDAD INNATA: RECONOCER SIN
+
+SOBRERREACCIONAR
+
+En sencillo: bacterias en la luz = normal; bacteria al otro lado del epitelio = alarma.
+
+
+3.1 La localización del PAMP IMP
+
+    ● TLR4/TLR5 basolaterales → PAMP luminal: umbral alto. PAMP basolateral o
+
+         citosólico = invasión → respuesta.
+
+    ● Macrófagos intestinales: IL-10 ↑, TLR4 ↓ → fagocitan sin inflamar.
+
+
+3.2 Reconocer no es inflamar
+
+    ● PRR + ILC (rápidas, sin TCR, responden a citocinas) → refuerzan barrera, defensinas,
+
+         reparación, IgA.
+
+    ● Si hay invasión: DC → ganglio mesentérico → Treg (TGF-β, IL-10), Th17 (IL-17, IL-22),
+
+         Th1/Th2.
+
+
+
+4. CAPTAR EL ANTÍGENO
+
+En sencillo: la célula M es la ventanilla de la placa de Peyer; el macrófago coge y la DC
+
+viaja.
+
+
+4.1 Célula M y placa de Peyer
+
+    ● Célula M: transcitosis del microbio entero → cúpula subepitelial → DC de la
+
+         cúpula → presenta al T, favorece IgA y tolerancia.
+
+    ● Captar → decidir → volver.
+
+
+
+
+4
+4.2 CX3CR1⁺ y DC CD103⁺ IMP
+
+    ● Macrófago CX3CR1⁺: residente, prolongaciones transepiteliales, no migra. DC
+
+       CD103⁺: migratoria, fabrica ácido retinoico, CCR7 → ganglio mesentérico.
+
+    ● Transferencia del antígeno: vesículas, contacto directo, fagocitosis de células
+
+       muertas. Con TGF-β + ácido retinoico → Treg.
+
+
+
+5. TRES PROGRAMAS ADAPTATIVOS
+
+En sencillo: IgA para excluir, Th17 para defender, Treg para tolerar; cooperan.
+
+
+5.1 IgA, Th17 y Treg IMP
+
+    ● IgA: Tfh → B (CD40L-CD40, IL-21, TGF-β) → plasmática IgA → luz.
+
+    ● Th17: TGF-β + IL-6 (+ IL-1β, IL-23) → IL-17, IL-22 → neutrófilos, defensinas, mucinas.
+
+    ● Treg: TGF-β + IL-2 + ácido retinoico → TGF-β, IL-10.
+
+
+5.2 La microbiota decide
+
+    ● Clostridium → ácidos grasos de cadena corta → ↑ Treg. También Th1 (IL-12 →
+
+       IFN-γ) y Th2 (IL-4 → IL-4/5/13).
+
+
+
+6. EL CÓDIGO POSTAL
+
+En sencillo: el ácido retinoico escribe la dirección de vuelta al intestino.
+
+
+6.1 Imprinting IMP
+
+    ● Vitamina A → ácido retinoico (DC) → receptores nucleares → ↑ α4β7 + ↑ CCR9.
+
+
+
+
+5
+6.2 Homing y destino IMP
+
+    ● α4β7    ↔ MAdCAM-1 (adhesión firme) · CCR9 ↔ CCL25 (quimiotaxis, intestino
+       delgado).
+
+    ● Lámina propia: CD4 efectores/memoria, plasmáticas IgA. Epitelio: IEL (CD8⁺, Tγδ),
+
+       CD103   ↔ E-cadherina.
+    ● Bloquear α4β7 reduce la entrada de linfocitos en el intestino.
+
+
+
+7. LOS IEL
+
+En sencillo: matan rápido, pegados al epitelio, sin esperar al ganglio.
+
+
+7.1 Infección y estrés IMP
+
+    ● Convencional (TCRαβ, CD8αβ): péptido vírico en MHC-I → perforina/granzimas ±
+
+       Fas.
+
+    ● Tipo innato (CD8αα, TCRγδ): estrés (gliadina…) → MIC-A/B → NKG2D + IL-15 →
+
+       perforina/granzimas, sin TCR.
+
+
+
+8. LA IgA
+
+En sencillo: se fabrica debajo del epitelio y el pIgR la saca a la luz.
+
+
+8.1 Cambio a IgA IMP
+
+    ● T-dependiente (Peyer, ganglio): CD40L-CD40, TGF-β, IL-10, IL-21, ácido retinoico →
+
+       centro germinal → alta afinidad.
+
+    ● T-independiente (lámina propia): TLR, BAFF/APRIL → TACI, TGF-β, ácido retinoico
+
+       → menor afinidad, frente a la microbiota.
+
+    ● CD40L, BAFF y APRIL: familia del TNF en su lado cooperativo y trófico.
+
+
+
+6
+8.2 El pIgR IMP
+
+    ● IgA dimérica + cadena J → pIgR basolateral → endocitosis → transcitosis (sin
+
+       lisosoma) → corte → componente secretor → IgA secretora.
+
+    ● El componente secretor protege de proteasas y retiene en el moco. IL-17 e
+
+       inflamación ↑ pIgR.
+
+    ● IgM + J también usa el pIgR; la IgG usa el FcRn.
+
+
+
+
+                   Transporte de la IgA por el pIgR y estructura real de la IgA secretora.
+
+
+
+8.3 Funciones de la IgA secretora
+
+    ● Bloquea la adhesión, neutraliza toxinas y virus, elimina en el moco, organiza la
+
+       microbiota; sin inflamar.
+
+
+
+
+7
+9. TOLERANCIA ORAL Y Treg
+
+En sencillo: la comida se presenta, pero en calma; salen Treg, no efectores.
+
+
+9.1 Tolerancia oral IMP
+
+    ● Reconocer sin inflamar (barrera intacta, poco peligro, poca coestimulación) →
+
+       ganglio mesentérico: TGF-β + ácido retinoico → pTreg FOXP3⁺; anergia y deleción
+
+       → vuelven (α4β7 + CCR9), IL-10 y TGF-β.
+
+
+9.2 Tipos de Treg
+
+    ● tTreg (timo, antígenos propios) · pTreg/iTreg (periferia, TGF-β + ácido retinoico + IL-
+
+       2; comida y microbiota). Todas FOXP3⁺, dependen de IL-2.
+
+    ● Tr1 (FOXP3⁻, IL-10) · Th3 (TGF-β, tolerancia oral).
+
+
+9.3 Cinco mecanismos de supresión IMP
+
+    ● 1 Citocinas TGF-β, IL-10 (IL-35) · 2 Citólisis (granzimas/perforina) · 3 Consumo de
+
+       IL-2 (CD25) y adenosina · 4 CTLA-4 quita B7 (CD80/86) a la DC y la vuelve
+
+       tolerogénica (consumo de triptófano) · 5 LAG-3 impide que la DC madure.
+
+    ● Mutación de FOXP3 → IPEX. Transferencia de Treg como terapia.
+
+
+
+10. LAS TRES IDEAS
+    ● Barrera primero · código postal (α4β7 + CCR9) · equilibrio (Th17 e IEL frente a
+
+       Treg y tolerancia oral).
+
+
+
+
+8
+

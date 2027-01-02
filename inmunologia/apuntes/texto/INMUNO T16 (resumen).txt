@@ -1,0 +1,351 @@
+TEMA 16 : GENERACIÓN DE LINFOCITOS B
+EFECTORES (RESUMEN)
+2.º CURSO / PRIMER CUATRIMESTRE
+
+JAVIER FALERO ÁLVAREZ
+
+GRADO EN BIOQUÍMICA · INMUNOLOGÍA
+
+
+
+
+Lo que hay que saberse tal cual. Los dibujos grandes están en los apuntes completos; aquí van los dos que resumen
+
+el tema.
+
+
+Índice
+
+1     La idea del tema...........................................................................................................2
+2     Cómo llega el antígeno al B......................................................................................... 3
+3     La activación del B....................................................................................................... 4
+4     Respuestas T-independientes......................................................................................4
+5     Respuestas T-dependientes.........................................................................................5
+6     El centro germinal........................................................................................................ 6
+7     El cambio de isotipo..................................................................................................... 7
+8     Célula plasmática o memoria......................................................................................8
+9     Funciones efectoras..................................................................................................... 8
+
+
+
+
+1
+1. LA IDEA DEL TEMA
+
+En sencillo: reconocer, multiplicarse y elegir: anticuerpo rápido ya o anticuerpo bueno más
+
+tarde, con memoria.
+
+
+1.1 El viaje de un linfocito B
+
+    ● El B virgen (BCR IgM + IgD) reconoce antígeno nativo → selección clonal →
+
+       expansión clonal.
+
+    ● Ruta rápida (extrafolicular): plasmáticas de vida corta, sobre todo IgM, afinidad
+
+       baja.
+
+    ● Centro germinal: hipermutación + selección + cambio de isotipo → plasmáticas
+
+       de larga vida y B de memoria.
+
+
+
+
+                                 Las dos rutas de la respuesta B.
+
+
+
+
+2
+1.2 T-dependiente y T-independiente IMP
+
+    ● TD (proteínas): el B presenta péptido en MHC-II al T, que le da CD40L + citocinas
+
+       → centro germinal, afinidad, isotipo y memoria.
+
+    ● TI (polisacáridos repetidos): sin ayuda T → rápida, casi solo IgM, poco
+
+       refinamiento.
+
+    ● El B reconoce antígeno nativo; el T, un péptido procesado en el MHC.
+
+
+
+2. CÓMO LLEGA EL ANTÍGENO AL B
+
+En sencillo: tiene que llegar intacto al folículo.
+
+
+2.1 En el ganglio
+
+    ● Llega por la linfa aferente al seno subcapsular. Pequeños (<~70 kDa): por
+
+       conductos al folículo. Grandes (partículas, inmunocomplejos): los retienen los
+
+       macrófagos del seno, que casi no los degradan.
+
+    ● Se pasan a las FDC, que guardan el antígeno nativo mucho tiempo (el BCR ve
+
+       epítopos conformacionales).
+
+
+2.2 En el bazo
+
+    ● Zona marginal: macrófagos y B de zona marginal capturan el antígeno de la
+
+       sangre (mejor si lleva C3d, que reconoce CR2/CD21) y lo llevan a las FDC.
+
+
+
+
+3
+3. LA ACTIVACIÓN DEL B
+
+En sencillo: el BCR da la especificidad; el correceptor y los TLR suben el volumen.
+
+
+3.1 BCR, correceptor y TLR
+
+    ● Antígeno multivalente entrecruza BCR; Igα/Igβ (ITAM) llevan la señal.
+
+    ● C3d + CR2/CD19: CD19 amplifica → baja el umbral de activación.
+
+    ● TLR con PAMP: añade el contexto microbiano.
+
+
+3.2 Qué cambia al activarse
+
+    ● Sobrevivir (↑ Bcl-2) · presentar (↑ MHC-II y B7) · escuchar (↑ receptores de
+
+       citocinas) · moverse (↑ CCR7 → hacia la zona T).
+
+
+
+4. RESPUESTAS T-INDEPENDIENTES
+
+En sencillo: azúcares repetidos que activan al B sin el T; respuesta rápida pero pobre.
+
+
+4.1 Quién las hace
+
+    ● B-1 (CD5+ el B-1a): fetales, autorrenovables, IgM natural, sin memoria. B de zona
+
+       marginal: rápidos, IgM frente a antígenos de la sangre.
+
+    ● B-2 foliculares: los de la respuesta TD clásica (lenta, 7-10 días, todos los isotipos y
+
+       memoria).
+
+
+4.2 TI-1 y TI-2 IMP
+
+    ● TI-1 (ej. LPS → TLR4): BCR + TLR. A dosis alta, activación policlonal (mitógeno).
+
+    ● TI-2 (ej. polisacáridos de cápsula): entrecruzamiento masivo del BCR; sin
+
+       actividad mitogénica.
+
+
+
+
+4
+4.3 Vacunas conjugadas
+
+    ● Polisacárido + proteína transportadora: el BCR ve el polisacárido, el B presenta
+
+       un péptido de la proteína al T, que le da CD40L y citocinas → respuesta de calidad
+
+       y memoria frente al polisacárido.
+
+
+
+5. RESPUESTAS T-DEPENDIENTES
+
+En sencillo: el B y el T que ven el mismo antígeno se buscan y se encuentran en el borde
+
+del folículo.
+
+
+5.1 El encuentro en la frontera T-B IMP
+
+    ● B activado: ↑ CCR7, ↓ CXCR5 → hacia la zona T. T activado (TFH): ↓ CCR7, ↑
+
+       CXCR5 → hacia el folículo.
+
+    ● Cooperación cognada: TCR ve péptido:MHC-II del B; el T le da CD40L (→ CD40) +
+
+       citocinas.
+
+
+5.2 La bifurcación
+
+    ● Foco extrafolicular: plasmablastos → IgM temprana. Vuelta al folículo: centro
+
+       germinal (4-7 días).
+
+
+5.3 Los TFH
+
+    ● BCL-6 → ↑ CXCR5. ICOS–ICOS-L estabiliza la cooperación. Dan CD40L + IL-21; más
+
+       ayuda al B que mejor compite.
+
+
+
+
+5
+6. EL CENTRO GERMINAL
+
+En sencillo: sala oscura para equivocarse a propósito, sala clara para quedarse con los
+
+mejores.
+
+
+6.1 Dos zonas IMP
+
+    ● Zona oscura (CXCR4 → CXCL12): centroblastos proliferan y la AID hace
+
+       hipermutación (SHM).
+
+    ● Zona clara (CXCR5 → CXCL13): centrocitos capturan antígeno de las FDC,
+
+       presentan al TFH y reciben CD40L + IL-21. Los que no: apoptosis.
+
+    ● Los seleccionados: otra ronda o salen como plasmáticas o memoria.
+
+
+
+
+                                   El ciclo del centro germinal.
+
+
+
+
+6
+6.2 SHM y maduración de la afinidad IMP
+
+    ● AID: sobre ADN monocatenario, C → U; reparación propensa a error (BER, MMR).
+
+       ~1 mutación/1.000 nt/generación, sobre todo en las CDR.
+
+    ● Maduración = mutación + selección. Dos filtros: capturar antígeno de las FDC y
+
+       recibir ayuda del TFH. La selección es indirecta; AID solo crea diversidad.
+
+
+
+7. EL CAMBIO DE ISOTIPO
+
+En sencillo: se cambia el mango del anticuerpo, no la punta.
+
+
+7.1 Cómo ocurre IMP
+
+    ● Mismo VDJ (misma especificidad), nueva región C (nueva función). Se recombinan
+
+       las regiones S.
+
+    ● Pasos: transcripción germinal de la región S (abre la cromatina) → AID (C → U) →
+
+       roturas de doble cadena en Sμ y la S elegida → NHEJ: el ADN intermedio sale como
+
+       un círculo (irreversible).
+
+
+7.2 Quién lo decide
+
+    ● CD40L–CD40 es necesario; si falta: síndrome de hiper-IgM.
+
+    ● Las citocinas y el tejido orientan el isotipo (no memorizar una tabla rígida). IgD: por
+
+       procesamiento alternativo del ARN, no por cambio.
+
+
+
+
+7
+8. CÉLULA PLASMÁTICA O MEMORIA
+
+En sencillo: para fabricar anticuerpos, el B deja de ser un B.
+
+
+8.1 La cascada plasmática IMP
+
+    ● ↓ BCL-6 y PAX5 → IRF4 → BLIMP-1 (reprime BCL-6 y PAX5; apaga proliferar, mutar
+
+       y cambiar de isotipo) → XBP1 (↑ RE y Golgi).
+
+    ● ↑ CXCR4: las de larga vida se van a la médula ósea.
+
+
+8.2 Membrana o secretada
+
+    ● Mismo transcrito: poli(A) distal + M1/M2 → BCR; poli(A) proximal → secretada
+
+       (cola hidrófila). No cambia ni el VDJ ni el isotipo.
+
+
+8.3 Respuesta secundaria
+
+    ● Menos latencia, más cantidad, más afinidad y más IgG (aunque también hay
+
+       memoria IgM). Memoria humoral = plasmáticas de larga vida + B de memoria.
+
+
+
+9. FUNCIONES EFECTORAS
+
+En sencillo: el Fab agarra; el Fc llama.
+
+
+9.1 Neutralización
+
+    ● Solo el Fab: bloquea la unión del virus o la toxina. IgG en líquidos, IgA en mucosas.
+
+       Ej.: toxoides.
+
+
+9.2 Opsonización
+
+    ● La IgG recubre; el fagocito la agarra con FcγR → fagosoma → fagolisosoma. Con
+
+       C3b, mejor.
+
+
+
+8
+9.3 ADCC
+
+    ● NK con CD16 (FcγRIII), de baja afinidad: solo se activa con muchas IgG juntas →
+
+       perforina + granzimas → apoptosis.
+
+
+9.4 Complemento
+
+    ● IgM e IgG unidas a superficie → C1q → vía clásica: C3b opsoniza, C3a/C5a inflaman,
+
+       MAC lisa.
+
+
+9.5 IgE y mastocito
+
+    ● FcεRI une IgE con alta afinidad (mastocito "armado"); el antígeno entrecruza →
+
+       histamina. Helmintos (con eosinófilos) y alergia.
+
+
+9.6 Cada isotipo
+
+    ● IgM: pentámero, complemento, primaria. IgG: sistémica, todo; FcRn (placenta, vida
+
+       media). IgA: mucosas (pIgR). IgE: mastocitos. IgD: BCR del B virgen.
+
+
+
+
+9
+

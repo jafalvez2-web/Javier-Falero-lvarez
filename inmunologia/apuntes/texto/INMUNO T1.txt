@@ -1,0 +1,606 @@
+TEMA 1 : CÉLULAS DEL SISTEMA INMUNE
+
+1. HISTORIA DE LA INMUNIDAD
+
+Origen del concepto de inmunidad
+
+El término inmunidad procede del latín immunitas que originalmente significaba la
+exención del servicio militar o del pago de impuestos, sin relación biológica. La primera
+observación histórica de memoria inmunitaria la ofreció Tucídides , que señaló que en la
+peste de Atenas ninguno fue atacado jamás una segunda vez con un resultado fatal.
+
+
+
+
+Antes de la vacunación : observaciones empíricas
+
+Antes de la inmunología moderna ya existían prácticas y observaciones empíricas de
+resistencia a enfermedades. Algunos ejemplos son Marco Anneo Lucano en su poema
+Farsalia la resistencia de una tribu norteafricana al veneno de las serpientes. La
+variolización (uso de polvo derivado de las costras de la viruela) fue una práctica histórica
+de protección frente a la viruela, con riesgos importantes, practicada en la India, Imperio
+Otomano y África Oriental.
+
+Al-Razi fue el primero en distinguir clínicamente tres enfermedades que antes se
+confundían la viruela, el sarampión y la varicela.
+
+La variolización se introdujo en Inglaterra por Lady Mary Wortley, que la traje de su
+estancia en el Imperio Otomano. Reducía la gravedad pero podía causar la enfermedad y
+transmitir el virus. Funcionaba pero con mucho riesgo.
+
+
+
+
+1
+Jenner, Balmis y el nacimiento experimental de la vacunación
+
+Edward Jenner demostró protección frente a la viruela mediante la inoculación con
+material de viruela bovina, lo que llamamos cowpox, que lo sacó de una lesión de la ubre
+de una vaca. Este experimento abrió la inmunología como ciencia experimental aplicada a
+la prevención, la práctica pasó a llamarse vacunación.
+
+La Real Expedición Filantrópica de la Vacuna, liderada por Balmis, muestra la dimensión
+poblacional de la inmunología, la vacunación dejó de ser una observación local y pasó a ser
+una estrategia sanitaria internacional.
+
+
+
+
+Pasteur, Koch y la inmunología como ciencia
+
+La teoría germinal vinculó microorganismos, enfermedad e inmunidad. Los
+microorganismos atenuados demostraron que era posible inducir protección sin causar
+enfermedad grave
+
+
+
+
+2.CONCEPTOS BÁSICOS
+
+La inmunología estudia una red dinámica de células y moléculas, surgida por evolución
+para proteger a los organismos multicelulares frente a patógenos y daño. Esta protección
+inmunitaria se basa en reconocer (distinguir lo propio de los microorganismos y células
+alteradas) y responder (activar los mecanismos efectores adecuados para eliminar la
+amenaza). La respuesta inmunitaria neutraliza, elimina o contiene sustancias extrañas, y
+la memoria permite respuestas más rápidas y eficaces tras una nueva exposición.
+
+
+
+
+2
+3.NACIMIENTO INMUNOLOGÍA CELULAR Y HUMORAL
+
+Nacimiento inmunología celular
+
+En esta inmunidad, al microbio lo ataca una célula del sistema inmunitario directamente,
+sobre todo los linfocitos T. Sirve contra los microbios que se meten dentro de nuestras
+células, como los virus. El problema es que el anticuerpo no puede entrar en una célula,
+así que el virus está escondido. ¿Qué se hace entonces? El linfocito T CD8 reconoce que esa
+célula está infectada y la mata entera, con el virus dentro. Es como derribar la casa donde
+se esconde el ladrón. Aquí la imagen sería la de soldados que van cuerpo a cuerpo.
+
+Metchnikoff descubrió la fagocitosis como mecanismo de defensa celular, vio células que
+se comían las partículas extrañas.
+
+Durante el siglo XX se consolida el papel de los linfocitos en la inmunidad específica,
+producen anticuerpos y también son citotóxicos.
+
+Luego tenemos el experimento clásico de transferencia adoptiva de Merrill Chase. Si
+pasas glóbulos blancos , no suero, de una cobaya inmunizada frente a Mycobacterium
+tuberculosis a otra, transfieres la inmunidad. Eso demuestra que hay una inmunidad que va
+en las células. Abrió el estudio de los linfocitos T, macrófagos e hipersensibilidad
+retardada.
+
+
+
+
+Nacimiento inmunología humoral
+
+El otro brazo es el humoral (de humor, líquido como la sangre). La inmunidad humoral es la
+que funciona con anticuerpos: esas proteínas que flotan en la sangre y se pegan a un
+microbio concreto. La fabrican los linfocitos B. Sirve contra los microbios que están fuera
+de nuestras células, sueltos por la sangre o los tejidos, como muchas bacterias, y contra
+los venenos que sueltan (las toxinas). Como el microbio está "a la vista", el anticuerpo
+puede llegar hasta él y pegarse. Pensad en los anticuerpos como misiles que viajan por la
+sangre hasta el enemigo.
+
+
+
+
+3
+Behring y Kitasato demostraron que el suero (parte líquida de la sangre) de un animal
+inmunizado protege frente a la toxina diftérica. Son las antitoxinas, es decir, los
+anticuerpos.
+
+Jules Bordet mezcló suero con glóbulos rojos de otro animal y vio que los glóbulos rojos
+reventaban; eso se llama hemólisis (hemo = sangre, lisis = romper). Y descubrió algo
+curioso. Si calentaba un poco el suero, los anticuerpos seguían ahí y se pegaban a las
+células, pero ya no las rompían. Así que en el suero había otra cosa distinta de los
+anticuerpos, que se estropea con el calor y es la que de verdad hace el agujero. A eso lo
+llamamos complemento, y que produce bacteriolisis.
+
+Kabat identificó que la fracción del suero responsable de todo esto era la
+gammaglobulina.
+
+
+
+
+Inmunología celular y humoral
+
+Hay dos tipos principales de linfocitos. Los linfocitos B son los que fabrican los
+anticuerpos , así que son los de la inmunidad humoral. Los linfocitos T son los de la
+inmunidad celular, algunos matan células infectadas y otros dan órdenes y ayudan al
+resto de células.
+
+La idea importante es que las dos inmunidades no trabajan por separado. Lo de la "B"
+viene de Bruce Glick, que vio que en las gallinas los linfocitos B se forman en un órgano
+llamado bolsa de Fabricio
+
+
+
+
+4
+4.SELECCIÓN CLONAL Y ANTICUERPOS
+
+Selección clonal
+
+La especificidad inmunológica exige explicar cómo se reconocen tantos antígenos distintos.
+
+La explicación actual la propuso Burnet con la selección clonal. Los linfocitos ya existen
+de antes de que llegue el antígeno, y cada uno tiene un receptor distinto. Es el antígeno el
+que selecciona el anticuerpo con el que encaja y ese se multiplica formando un clon.
+
+Tonegawa explicó que la gran variedad de receptores se debe la combinación de piezas de
+genes (recombinación somática de genes de Ig y TCR)
+
+
+
+
+Anticuerpos monoclonales
+
+Cuando os vacunan o pasáis una infección, se activan muchos linfocitos B distintos, y
+cada uno fabrica un anticuerpo diferente: uno se pega a una zona del microbio, otro a otra
+zona… Así que en la sangre tenéis una mezcla de anticuerpos. Para defenderse está genial,
+pero en el laboratorio o como medicamento queremos un solo tipo de anticuerpo,
+siempre idéntico y en grandes cantidades. A eso lo llamamos anticuerpo monoclonal:
+todos vienen de un solo linfocito B y sus copias, es decir, de un solo clon.
+
+¿La dificultad? Si sacas un linfocito B y lo pones en una placa de laboratorio, se muere en
+pocos días. Entonces a Köhler y Milstein se les ocurrió una idea muy buena. Existen unas
+células de cáncer llamadas células de mieloma (un mieloma es un cáncer de las células
+que fabrican anticuerpos) que tienen una "virtud": no mueren nunca en la placa, se
+dividen sin parar. ¿Y si juntamos un linfocito B con una célula de mieloma? Tendríamos
+una célula que fabrica el anticuerpo que queremos (lo aporta el B) y que no se muere
+nunca (lo aporta el mieloma). A esa célula mezcla la llamaron hibridoma, de "híbrido" +
+"mieloma".
+
+
+
+
+5
+Trasplante y tolerancia
+
+Cuando hay un transplante el sistema inmunitario lo reconoce como extraño y lo ataca.
+Medawar lo estudió y descubrió la intolerancia. Si a un ratón recién nacido le pones
+células de otro, de mayor las acepta sin atacarlas, eso es la tolerancia. El sistema inmune
+aprende que es propio al principio de la vida.
+
+
+
+
+4.PRESENTACIÓN DE ANTÍGENOS Y CÉLULAS DENDRÍTICAS
+
+MHC y presentación de antígenos
+
+Cada célula lleva en su superficie unas proteínas que son como su DNI. Estas proteínas se
+llaman MHC y en humanos se llaman HLA. Estas fueron descubiertas por Snell, Benacerraf
+y Dausset.
+
+MHC tiene una función de presentación de antígenos. La célula coge péptidos que tiene
+dentro, os pone en el MHC y los saca a la superficie como un escaparate. Esto se llama
+presentación de antígenos , si la célula está infectada, apareceran trocitos del virus, y el
+linfocito T solo reconoce el antígeno si se lo enseña un MHC.
+
+Este concepto conecta inmunidad, trasplante (explica los rechazos), infección y
+autoinmunidad.
+
+
+
+
+Inmunidad innata y células dendríticas
+
+La inmunidad innata es la defensa rápida con la que nacemos, que reconoce "esto es una
+bacteria" en general. La inmunidad adaptativa es la de los linfocitos T y B, más lenta pero
+muy precisa y con memoria. Beutler y Hoffmann descubrieron cómo se enciende la
+defensa innata: unos receptores (detectores) de las células que avisan cuando detectan
+un microbio.
+
+
+
+
+6
+Steinman descubrió la célula dendrítica, que se llama así porque tiene prolongaciones
+como ramas (dendro = árbol). Su trabajo es capturar el microbio en los tejidos, llevarlo a los
+ganglios y enseñarselo a los linfocitos T para que se activen. Por eso decimos que es el
+puente entre la inmunidad innata y la adaptativa.
+
+
+
+
+5. EL SISTEMA INMUNITARIO
+
+Un patógeno es cualquier microbio que pueda causar una enfermedad. Entonces el
+sistema inmunitario es el conjunto de células y moléculas especializadas en defensa que
+discriminan lo propio de lo extraño, además de vigilar alteraciones celulares.
+
+El S.I primero reconoce microorganismos o células alteradas, activa funciones efectoras
+(siendo el efector el que hace el trabajo de eliminar), regula la respuesta para evitar daño
+excesivo y genera memoria inmunológica.
+
+Además, el S.I hace de barrera en dos direcciones, hacia fuera impide que entren los
+patógenos y hacia dentro contribuye a la vigilancia frente al desarrollo tumoral.
+
+
+
+
+Inmunidad innata y adaptativa
+
+La inmunidad innata es una inmunidad inmediata, rápida que actúa en minutos y horas,
+aunque no es muy precisa. Es la primera línea de defensa, incluyendo barreras epiteliales.
+Actúa fijándose en patrones comunes de microorganismos y daño.
+
+La inmunidad adaptativa se activa cuando la respuesta innata no basta o necesita
+amplificación. Se va adquiriendo con cada infección y vacuna, ya que la entrenan. Es
+específica frente al antígeno y genera memoria de larga duración.
+
+
+
+
+7
+La inmunidad innata actúa en horas, mientras que la adaptativa tarda días. Esto se
+debe porque hay que llevar el patógeno al ganglio, encontrar el linfocito correcto y
+multiplicarlo. Mientras ocurre esto, la innata frena la infección. Por eso actúan juntas.
+
+Hay tres líneas de defensa, la primera son las barreras externas, son tejidos como la piel
+y mucosas.Después pasamos a barreras internas, donde tenemos la segunda línea, que
+son las células de la inmunidad innata como un fagocito por ejemplo. Si la infección no
+acaba aquí se activa la tercera línea, que es la inmunidad adaptativa, donde llegan los
+linfocitos y los anticuerpos específicos, y queda memoria. La primera y segunda línea son
+de la innata y la tercera de la adaptativa.
+
+
+
+
+Elementos básicos del sistema inmune (líneas 2 y 3)
+
+Hay distintas células según el tipo de inmunidad ( se ven a fondo en el tema 2 ). Hay
+elementos no específicos como los fagocitos que son macrófagos y neutrófilos que
+fagocitan a los microbios, están los eosinófilos, basófilos y mastocitos con gránulos con
+sustancias para atacar (sobre todo parásitos), células NK que matan células infectadas, el
+sistema del complemento (el que revienta microbios, Bordet), citoquinas, que son
+pequeñas proteínas que las células usan como mensajes y defensinas que son pequeños
+antibióticos naturales.
+
+También hay elementos específicos como los linfocitos T y B, anticuerpos y citoquinas.
+
+Las NK son linfocitos pero que son NO ESPECÍFICAS. Y las APCs hacen de puente entre
+ambas.
+
+
+
+
+8
+Patógenos, moléculas y células.
+
+La respuesta innata y adaptativa usan moléculas y células distintas según el tipo de
+patógeno. Ya que hay microbios extracelulares, que viven fuera de tus células (sueltos
+por la sangre o los tejidos), como muchas bacterias. Esos están a la vista, así que se pueden
+atacar con anticuerpos, complemento y fagocitos.
+
+Y hay microbios intracelulares, que se meten dentro de tus células, como todos los virus.
+Ahí el anticuerpo no puede entrar, así que la solución es matar la célula infectada con el
+virus dentro. Eso lo hacen las NK (del equipo innato) y los linfocitos T CD8 (del adaptativo).
+
+
+
+
+6. INMUNIDAD INNATA
+
+Componentes inmunidad innata
+
+Tenemos barreras mecánicas y físicas como epitelios y sustancias antimicrobianas. La
+segunda barrera es la barrera celular, las células que detectan, comen y matan al
+microbio, como los fagocitos (sistema mononuclear-fagocítico), células dendríticas, ILC y
+NK, además coordinan la inflamación. La tercera es la barrera inflamatoria: el
+complemento y las sustancias que provocan la inflamación para que los vasos sanguíneos
+se abran y dejen salir más células de defensa desde la sangre hacia el sitio de infección.
+
+
+
+
+9
+Barreras mecánicas y químicas
+
+La piel tiene dos capas. La de fuera es la epidermis, hecha de células muertas rellenas de
+queratina. Como están muertas, un virus no las puede infectar. Además, esas células se
+van cayendo constantemente (descamación), y el microbio que se había pegado se cae
+con ellas. Debajo está la dermis, más gruesa y con un pH ácido, lo que dificulta que
+crezcan las bacterias. Después están los epitelios mucosos , como las mucosas
+conjuntivas, digestiva, respiratoria y urogenital.
+
+El epitelio es la capa de células que recubre la piel y las mucosas. Protege de tres formas.
+La mecánica: sus células están muy pegadas entre sí, como ladrillos con cemento, para
+que el microbio no se cuele. La química: la acidez y las sustancias que matan microbios.
+
+La tercera es la microbiológica, y es la más curiosa. Tenéis millones de bacterias "buenas"
+viviendo en la piel y el intestino, que es lo que se llama microbiota. Esas bacterias os
+protegen porque ocupan el sitio y se comen la comida, así que cuando llega una bacteria
+mala no encuentra dónde instalarse.
+
+Las células del epitelio no son una pared quieta: fabrican sus propios antibióticos. Se
+llaman péptidos antimicrobianos (un péptido es una proteína muy pequeñita, un trocito
+de proteína). El ejemplo de la diapositiva es la psoriasina, que produce la piel y mata muy
+bien a la bacteria E. coli.
+
+La innata junta cuatro cosas: barreras, células, sustancias y la inflamación. Y su gran
+ventaja es que es rápida: frena la infección durante los días que tarda en llegar la
+adaptativa.
+
+
+
+
+10
+Detección del patógeno, PRR, PAMP
+
+Las células del S.I inmune tienen en su superficie receptores que son proteínas que
+funcionan como detectores. Los de la inmunidad innata son PRR, que reconocen los
+PAMP , que son patrones conservados en grupos de microorganismos. Tras el
+reconocimiento se activan mecanismos coordinados de respuesta efectora.
+
+Los principales PAMP son los siguientes. Las bacterias se dividen en dos grupos según
+cómo es su pared, que se ve al teñirlas en el laboratorio: grampositivas y gramnegativas.
+Las gramnegativas tienen en su pared una molécula llamada LPS (lipopolisacárido), y el
+detector que la reconoce se llama TLR4. Las grampositivas tienen otras piezas en la pared
+(peptidoglucano y ácido lipoteicoico), y las reconoce otro detector, el TLR2. También se
+detectan otras cosas: el material genético de virus y bacterias (su ADN o ARN), la
+flagelina (la proteína de la "colita" con la que nadan algunas bacterias) y ciertos azúcares
+de su superficie (las manosas).
+
+Los TLR (siglas en inglés de receptores tipo Toll) son la familia de detectores más famosa. En
+humanos tenemos 10 (del TLR1 al TLR10), y cada uno detecta una pieza distinta.
+
+
+
+
+PRR solubles y complemento
+
+No todos los detectores están pegados a las células: algunos flotan en la sangre, así que si
+un microbio llega a la sangre, lo encuentran enseguida. Son la lisozima (una sustancia que
+rompe la pared de las bacterias; está en las lágrimas y la saliva), la proteína C reactiva o
+PCR, algunas piezas del complemento y una proteína que se pega a los azúcares de los
+microbios (la MBL).
+
+Y el complemento (el que revienta microbios) es especial porque trabaja para los dos
+equipos: puede activarse solo, al tocar el microbio (innato), o cuando un anticuerpo ha
+marcado antes al microbio (adaptativo).
+
+
+
+
+11
+7. INMUNIDAD ADAPTATIVA
+
+Componentes inmunidad adaptativa
+
+Tiene 4 tipos de linfocitos, cada uno con un trabajo:
+
+Linfocitos B fabrican los anticuerpos y generan memoria humoral. Cuando se activan, se
+convierten en células plasmáticas, que son como fábricas de anticuerpos.
+
+Los linfocitos T CD4 son los coordinadores, no matan a nadie, pero dan órdenes a las
+demás células con sus citoquinas. También se les llama cooperadores o helper. TH
+
+Linfocitos TCD8 son los que matan células infectadas por virus o tumorales, citotóxicos.
+TC
+
+Linfocitos T reguladores calman la respuesta cuando ya no hace falta, controlan la
+inflamación y evitan que se ataque lo propio.
+
+
+
+
+12
+Tipos de inmunidad adaptativa
+
+La humoral funciona con anticuerpos frente a microbios extracelulares y toxinas.
+
+La celular funciona con los linfocitos T y la activación de macrófagos y sirve contra los
+microbios intracelulares.
+
+La reguladora, de linfocitos T reguladores, su trabajo es evitar el daño , es decir, que la
+defensa no se pase ni ataque al propio cuerpo (tolerancia).
+
+
+
+
+Especificidad antigénica y repertorio inmunológico
+
+Los linfocitos tienen unos receptores específicos, siendo BCR el del linfocito B y TCR el del
+linfocito T. Estos están ya fabricados antes de que llegue el microbio. El conjunto de
+receptores constituye el repertorio inmunológico.
+
+El BCR reconoce el antígeno nativo (entero); secretado = anticuerpo. El TCR reconoce
+péptidos presentados en el MHC (presentación de antígenos).
+
+
+
+
+13
+Un anticuerpo es una glucoproteína con 2 cadenas polipeptídicas pesadas + 2 ligeras,
+idénticas dos a dos con forma de Y. Estas cadenas están unidas por enlaces de disulfuro.
+
+
+
+
+El sitio de unión al antígeno es en las puntos de los brazos (dos por anticuerpo). Existen
+los anticuerpos de superficie (anclado en la membrana), es el anticuerpo pegado al
+linfocito B, es decir el BCR y los anticuerpos solubles, que es la misma molécula pero
+suelta flotando en la sangre, es lo que secreta el linfocito B cuando se activa.
+
+Según el tipo de linfocito T que sea, tiene su TCR junto a otra proteína al lado. El
+coordinador lleva la CD4 y el citotóxico lleva la CD8. Estas proteínas son correceptores,
+porque ayudan al receptor TCR a hacer su trabajo.
+
+
+
+
+14
+El TCR reconoce el antígeno , el péptido presentado en el MHC de una célula
+presentadora de antígeno (APC).
+
+Hay dos tipos de MHC, y cada uno "habla" con un linfocito distinto:
+
+     ●​ Izquierda: el MHC de clase II (en naranja) presenta el antígeno al TCR del linfocito
+        T CD4. Fijaos en que el CD4 (azul) también se engancha al MHC de clase II, como una
+        mano extra que asegura el agarre.
+     ●​ Derecha: el MHC de clase I (en verde) presenta el antígeno al TCR del linfocito T
+        CD8. Y aquí es el CD8 (rosa) el que se engancha al MHC de clase I.
+
+Esta es la regla que vais a oír en todos los temas: MHC II → CD4 y MHC I → CD8. Un truco
+para recordarlo: 2 × 4 = 8 y 1 × 8 = 8. La clase multiplicada por el CD siempre da 8.
+
+
+
+
+15
+Expansión clonal y memoria
+
+En la semana 0 entra el antígeno X por primera vez. Los linfocitos B vírgenes (naive, que
+nunca han visto su antígeno) que lo reconocen proliferan (expansión clonal) y se
+convierten en células plasmáticas, que fabrican los anticuerpos, y en linfocitos B de
+memoria. Pero la montaña morada es pequeña y tarda en subir: es la respuesta
+primaria, lenta y débil.
+
+En la semana 6 vuelve el antígeno X, y como ya hay memoria, la montaña es mucho más
+rápida y alta: es la respuesta secundaria. A la vez entra el antígeno Y, que es nuevo, y su
+montaña verde es pequeña, una respuesta primaria. Eso demuestra que la memoria es
+específica: el cuerpo solo se acuerda de X.
+
+
+
+
+Entonces, podemos decir que ttoda respuesta adaptativa sigue tres pasos. Primero,
+reconocimiento: la célula dendrítica coge trozos del virus y los lleva al ganglio para
+enseñárselos a los linfocitos. Segundo, activación y expansión: el linfocito que encaja se
+activa y se copia muchas veces; por eso se os hinchan los ganglios del cuello cuando estáis
+malos. Tercero, fase efectora y memoria: los linfocitos van a por el virus, lo eliminan y
+queda la memoria.
+
+
+
+
+16
+Para activar un linfocito no basta con que vea su antígeno. También necesita una segunda
+señal, que se llama coestimulación, y que es como decirle "esto es peligroso de verdad,
+actúa". Es una medida de seguridad para no atacar por error. Y cuando se acaba la
+infección viene la contracción: la mayoría de los linfocitos del ejército mueren, porque ya
+no hacen falta, y solo se quedan los de memoria.
+
+
+
+
+La inmunidad adaptativa combina precisión, diversidad, especialización, memoria y
+tolerancia. Especificidad y diversidad permiten reconocer millones de antígenos.
+Especialización adapta la respuesta al tipo de patógeno. Autolimitación y tolerancia evitan
+daño excesivo
+
+
+
+
+Características inmunidad adaptativa
+
+No está en un solo órgano: los linfocitos viajan por sangre, tejidos y ganglios patrullando.
+
+Además, cada clon (el grupo de copias de un linfocito) tiene un único receptor, distinta a
+la de los demás. Y solo se multiplican los clones que encuentran su antígeno, así que el
+cuerpo no gasta recursos en lo que no necesita.
+
+Antígenos diferentes, induce mecanismos efectores distintos. Además la memoria
+inmunológica mejora respuestas posteriores refinando la afinidad y especificidad.
+
+
+
+
+17
+Innata y adaptativa
+
+Esta es la idea más importante del bloque: los dos equipos se ayudan en las dos
+direcciones. La innata avisa a la adaptativa, y además le dice qué tipo de enemigo es. La
+célula dendrítica detecta con sus detectores si es un virus o una bacteria, y según lo que
+detecta, manda unos mensajes u otros al linfocito, que así sabe cómo tiene que atacar.
+
+Y la adaptativa hace más fuerte a la innata. Los anticuerpos se pegan al microbio y lo
+"marcan", y así los fagocitos se lo comen mucho mejor. Y los linfocitos T CD4 activan a los
+macrófagos para que maten con más fuerza. O sea, es un círculo: cada equipo mejora al
+otro.
+
+La innata es rápida, reconoce patrones generales ("esto es una bacteria") con sus
+detectores PRR, y esos detectores son iguales en todas sus células y los heredáis de
+vuestros padres. Además no tiene memoria. La adaptativa es lenta al principio,
+reconoce cosas concretas con el BCR y el TCR, cada linfocito tiene una llave distinta
+fabricada combinando piezas de genes, y sí tiene memoria.
+
+
+
+
+18
+8.CONCEPTOS IMPORTANTES
+
+Selección clonal y autoinmunidad
+
+Entonces, la teoría de la selección clonal de Burnet tiene tres pasos. Primero, el cuerpo
+genera al azar millones de linfocitos, cada uno con un receptor distinto (el BCR en los B y
+el TCR en los T), y esto ocurre antes de ver ningún antígeno. Segundo, se eliminan o se
+controlan los linfocitos autorreactivos, que son los que reconocen lo propio y atacarían
+vuestro cuerpo. Tercero, cuando llega un antígeno, se activa y prolifera solo el clon cuyo
+receptor lo reconoce (un clon es el conjunto de copias idénticas de un linfocito).
+
+Este principio explica tres cosas a la vez. La especificidad, porque solo responde el clon
+correcto. La memoria, porque tras la proliferación quedan más células que al principio. Y
+la tolerancia, porque los autorreactivos se eliminaron en el segundo paso. Cuando ese
+segundo paso falla, aparece la autoinmunidad.
+
+
+
+
+19
+El sistema inmunitario también puede causar enfermedades. La autoinmunidad es una
+respuesta contra moléculas propias:    🩺 por ejemplo, en la diabetes tipo 1 los linfocitos
+destruyen las células del páncreas que fabrican la insulina. La alergia (y el asma) es una
+respuesta exagerada frente a antígenos comunes e inofensivos, que se llaman
+alérgenos, como el polen o los ácaros. En ella, unas células llamadas mastocitos liberan
+histamina, la sustancia que provoca los estornudos, el picor y los mocos.
+
+El rechazo de injertos es la respuesta contra un tejido alogénico, que significa procedente
+de otra persona. El receptor reconoce como extraño el MHC/HLA del donante (su "DNI"
+celular). Aquí el sistema no se equivoca, porque ese órgano sí es extraño. Por eso los
+trasplantados toman inmunosupresores, medicamentos que bajan las defensas
+
+
+
+
+Inmunodeficiencias
+
+Una inmunodeficiencia es la ausencia o alteración de algún componente del sistema
+inmunitario, y provoca infecciones de repetición. Las primarias son congénitas (de
+nacimiento, por un fallo genético), como IgA selectiva o SCID.
+
+Las secundarias son adquiridas durante la vida: la infección por VIH, que destruye los
+linfocitos T CD4 y provoca el SIDA, o la inmunosupresión por fármacos o quimioterapia.
+Estudiar las inmunodeficiencias ha servido para saber qué función tiene cada componente.
+
+
+
+
+20
+

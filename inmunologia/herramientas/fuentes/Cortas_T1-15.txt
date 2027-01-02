@@ -1,0 +1,311 @@
+# Versiones cortas (unas 150-180 palabras) de las preguntas de desarrollo de los temas 1-15.
+# La clave es el número de la pregunta en el recopilatorio. Las usa preguntas/desarrollo.py.
+
+H2: 1.2
+P: El sistema inmunitario defiende en tres líneas: las **barreras** (piel y mucosas) y las **células innatas** forman la **inmunidad innata**, y los linfocitos y anticuerpos, la **adaptativa**.
+P: La **innata** es inmediata (minutos u horas) pero poco precisa. Reconoce **patrones comunes** de los microbios (**PAMP**) con receptores heredados e iguales en todas sus células (**PRR**, como los TLR) y **no tiene memoria**. La forman las barreras, los fagocitos, las dendríticas, las NK, las ILC, la inflamación y el complemento.
+P: La **adaptativa** tarda días, porque hay que encontrar y multiplicar el linfocito correcto. Reconoce estructuras concretas con el **BCR** y el **TCR**, distintos en cada linfocito, y **deja memoria**. Es humoral (anticuerpos), celular (T) y reguladora (Treg).
+P: Las dos **cooperan**. La innata frena la infección mientras llega la adaptativa y la avisa: la **célula dendrítica** detecta el microbio, lo lleva al ganglio y se lo presenta a los T; es el **puente** entre ambas. A su vez, la adaptativa refuerza a la innata: los **anticuerpos** opsonizan para los fagocitos y activan el complemento, y los **T CD4** activan a los macrófagos.
+
+H2: 1.3
+P: La **teoría de la selección clonal** (Burnet) explica cómo reconocemos tantos antígenos: los linfocitos **existen antes** que el antígeno, cada uno con un receptor distinto, y es el antígeno el que **selecciona** al que encaja, que se multiplica y forma un **clon**.
+P: Tiene tres pasos. Primero, se generan **al azar** millones de linfocitos con receptores distintos (BCR o TCR), combinando piezas de genes. Segundo, se **eliminan los autorreactivos**, los que reconocen lo propio. Tercero, cuando llega el antígeno, **solo prolifera el clon** que lo reconoce.
+P: Así se explican tres propiedades: la **especificidad**, porque solo responde el clon correcto; la **memoria**, porque tras la expansión quedan más células de ese clon y la respuesta secundaria es más rápida e intensa; y la **tolerancia**, porque los autorreactivos se eliminaron. Si ese paso falla aparece la **autoinmunidad**, como en la diabetes tipo 1.
+P: Su aplicación práctica son los **anticuerpos monoclonales**, que proceden de un solo clon de linfocito B fusionado con un mieloma (**hibridoma**).
+
+H2: 2.1
+P: Las **células dendríticas** capturan el antígeno, maduran y migran para presentarlo a los linfocitos T. Hay dos tipos principales: la **clásica (cDC)** y la **plasmacitoide (pDC)**.
+P: La **pDC** sale del precursor común de dendríticas pero es de **origen linfoide**: es **CD11c negativa**, mientras que las mieloides son CD11c positivas.
+P: Su función es **antivírica**. Detecta el material genético de los virus con los **TLR intracelulares** (TLR7 y TLR9 sobre todo) y responde fabricando enormes cantidades de **interferones de tipo I (α y β)**. Estos actúan sobre las células vecinas sanas, que encienden genes que bloquean la replicación del virus: es el **estado antiviral**. Además, el interferón **aumenta el MHC de clase I**, y así los T CD8 reconocen mejor las células infectadas.
+P: Se diferencia de la DC clásica, cuyo papel es **presentar el antígeno a los T vírgenes** para que se activen y se diferencien en efectores. La pDC, en cambio, se dedica a la **defensa temprana frente a virus**: más que presentar, avisa con interferón.
+
+H2: 2.2
+P: Todas las células sanguíneas salen de la **célula madre hematopoyética** de la médula ósea, que da el **progenitor linfoide común** y el **progenitor mieloide común**. Del mieloide sale el progenitor granulocito-macrófago.
+P: De él salen los **granulocitos**: los **neutrófilos**, los más abundantes y fagocíticos (G-CSF); los **eosinófilos**, contra parásitos; los **basófilos**, de la sangre, y los **mastocitos**, de los tejidos, que liberan histamina en las alergias. Y salen los **monocitos**, que pasan a la sangre y en los tejidos se hacen **macrófagos** (M-CSF). Hay además macrófagos residentes de origen fetal, como la microglía o las células de Kupffer.
+P: La mayoría de las **células dendríticas** son mieloides. La **DC clásica** presenta el antígeno a los T vírgenes. La **plasmacitoide** es linfoide y fabrica interferón de tipo I frente a virus. Las **células de Langerhans** son las dendríticas de la piel: capturan el antígeno y lo llevan al ganglio. Las **inflamatorias** proceden de monocitos. Y la **dendrítica folicular**, que no viene de la médula, retiene el antígeno sin procesar para los linfocitos B.
+
+H2: 2.3
+P: Los linfocitos nacen en los **órganos linfoides primarios**: los B en la **médula ósea** y los T en el **timo**. Ya maduros pero **vírgenes**, recirculan por ganglios, bazo y mucosas buscando su antígeno.
+P: El **linfocito en reposo** es pequeño (8-10 µm), con un núcleo redondo de cromatina densa que ocupa casi toda la célula y muy poco citoplasma. Cada uno reconoce **un solo antígeno**, y todo su clon lleva el mismo receptor. Al microscopio no se distinguen, así que se usan los **marcadores CD**: CD3 (T), CD4 y CD8, CD19 (B) y CD56 (NK).
+P: Al encontrar su antígeno se **activa**: crece, gana citoplasma y orgánulos y se convierte en **linfoblasto**, que **prolifera y se diferencia**. Los T se hacen efectores: **citotóxicos CD8**, **cooperadores CD4** y **reguladores**. Los B se hacen **células plasmáticas**, de núcleo excéntrico y mucho retículo, las únicas que secretan anticuerpos.
+P: Algunas copias quedan como **células de memoria**, de vida larga: los T de memoria expresan CD45RO y el receptor de la IL-7, y los B de memoria llevan IgG, IgA o IgE y CD27.
+
+H2: 3.1
+P: El **timo** es un **órgano linfoide primario**, bilobulado, situado en el mediastino anterior, detrás del esternón. Su función es la **maduración y selección de los linfocitos T**. Es máximo hacia los 10 años y después **involuciona** y se llena de grasa.
+P: Una **cápsula** emite **septos** que lo dividen en **lobulillos**. Cada uno tiene una **corteza** oscura, llena de timocitos, y una **médula** más pálida, con pocos linfocitos y los **corpúsculos de Hassall**.
+P: Los precursores llegan de la médula ósea como **dobles negativos** (sin CD4 ni CD8), reordenan el **TCR**, pasan a **dobles positivos** y acaban siendo **CD4 o CD8**. En la corteza, las **células epiteliales corticales** dan IL-7 y hacen la **selección positiva**: sobreviven los que reconocen el MHC propio. En la médula, las **células epiteliales medulares (AIRE)** y las dendríticas hacen la **selección negativa**: eliminan a los que atacan lo propio (**tolerancia central**).
+P: 🩺 En el **síndrome de DiGeorge** (deleción 22q11.2) falta el timo y hay pocos T.
+
+H2: 3.2
+P: El **bazo** es el **órgano linfoide secundario** más grande, en el hipocondrio izquierdo. Su función es **filtrar la sangre**: no tiene linfáticos aferentes, así que el antígeno le llega por la sangre.
+P: La sangre entra por la **arteria esplénica**, que se ramifica en **arterias centrales**. Alrededor de ellas está la **pulpa blanca**, y el resto es la **pulpa roja**.
+P: La **pulpa roja** es la depuradora: sus **macrófagos** retiran los hematíes viejos, los inmunocomplejos y los microbios opsonizados.
+P: La **pulpa blanca** es la parte inmunitaria y se organiza como una diana alrededor de la arteriola central. Esta la rodea la **vaina linfoide periarteriolar (PALS)**, con **linfocitos T**. Junto a ella están los **folículos**, con **linfocitos B** y, si están activos, un **centro germinal**. Todo lo envuelve la **zona marginal**, con B marginales, macrófagos y dendríticas.
+P: La sangre se abre en la zona marginal; allí se captura el antígeno y se lleva a los T de la PALS y a los B de los folículos, que se activan. Es la misma lógica que el ganglio, con zona T y zona B, pero para la sangre.
+
+H2: 3.3
+P: El **ganglio linfático** es un **órgano linfoide secundario** con forma de judía que **filtra la linfa** y sirve de **lugar de encuentro** entre el antígeno y los linfocitos vírgenes. La linfa entra por varios **vasos aferentes**, recorre los **senos** (subcapsular, corticales y medulares), donde macrófagos y dendríticas atrapan antígenos, y sale por un único **eferente** por el hilio.
+P: Tiene tres zonas. La **corteza** es la **zona B**, con **folículos**: los primarios, en reposo, y los secundarios, con un **centro germinal** donde los B proliferan y maduran su afinidad; las **dendríticas foliculares** retienen allí el antígeno. La **paracorteza** es la **zona T**, con las dendríticas que traen el antígeno y las **vénulas de endotelio alto (HEV)**, por donde entran los linfocitos desde la sangre. La **médula** tiene **células plasmáticas**, que sueltan anticuerpos a la linfa, y macrófagos.
+P: Cada célula llega a su zona por **quimiocinas**: los T y las dendríticas tienen **CCR7** y siguen CCL19 y CCL21 a la zona T, y los B tienen **CXCR5** y siguen CXCL13 a los folículos. En una infección el ganglio crece.
+
+H2: 3.4
+P: La **médula ósea** es el tejido blando del interior de los huesos y un **órgano linfoide primario**. La **médula roja** fabrica todas las células de la sangre y es el nicho de las **células madre hematopoyéticas**; la **amarilla** es grasa. En el adulto, la roja está en los huesos axiales (vértebras, esternón, costillas, pelvis) y en las epífisis de los huesos largos.
+P: Sus funciones inmunitarias son tres: allí **maduran los linfocitos B**, se hace su **selección central** frente a lo propio y se alojan **células plasmáticas de vida larga** y linfocitos de memoria. Los precursores T, en cambio, salen y maduran en el timo.
+P: Por dentro es una esponja de **trabéculas** óseas con una malla de **fibras reticulares**, y los **sinusoides**, vasos de pared con huecos, por donde salen a la sangre las células maduras. Entre ellos están las células sanguíneas en maduración y adipocitos.
+P: El **estroma** fabrica los factores que las mantienen: **SCF**, **CXCL12** e **IL-7**. Las células madre se reconocen por ser **CD34+** y llevar **c-Kit (CD117)**, el receptor del SCF.
+
+H2: 4.1
+P: El **macrófago** procede del **monocito**, que sale de la sangre y se transforma en el tejido, aunque también hay macrófagos residentes. Reconoce al microbio con sus **PRR** y lo **fagocita** y destruye en el fagolisosoma. Además inicia la **inflamación** con citocinas, **limpia** células muertas, **presenta antígenos** a los T y **repara** tejidos.
+P: Sus principales citocinas son el **TNF**, que activa el endotelio y en exceso causa shock; la **IL-1**, que produce fiebre; la **IL-6**, que induce las proteínas de fase aguda; la **CXCL8**, que atrae neutrófilos; y la **IL-12**, que activa a las NK y genera Th1.
+P: Hay dos vías de activación que se inhiben entre sí. La **clásica (M1)** la activan los TLR y el **IFN-γ** de los Th1 (y el **CD40L**): produce **NO** con la iNOS y especies reactivas de oxígeno, y **mata microbios**, aunque daña el tejido. La **alternativa (M2)** la activan la **IL-4 y la IL-13** de los Th2: fabrica **IL-10 y TGF-β**, usa la arginasa y se dedica a la **reparación** y la fibrosis.
+
+H2: 4.3
+P: Los **TLR** se llaman así por su parecido con **Toll** de Drosophila. Son **PRR** de membrana que reconocen patrones conservados de los microbios, y los tienen macrófagos, dendríticas, neutrófilos, linfocitos B y epitelios.
+P: Tienen dos partes. Por fuera, un dominio en **herradura** de **repeticiones ricas en leucina**, que decide qué reconoce cada uno. Por dentro, el dominio **TIR**, que se une a las proteínas adaptadoras y transmite la señal.
+P: Según dónde estén, los **de superficie** (1, 2, 4, 5 y 6) reconocen la pared de los microbios: el **TLR4** el **LPS** de las gramnegativas, el **TLR2** (con el 1 o el 6) lipoproteínas y peptidoglucano, y el **TLR5** la **flagelina**. Los **de los endosomas** (3, 7, 8 y 9) reconocen **ácidos nucleicos**: el **TLR3** ARN bicatenario, el **TLR7 y TLR8** ARN monocatenario y el **TLR9** ADN CpG.
+P: La mayoría señaliza por el adaptador **MyD88**, que activa **NF-κB** y la producción de **citocinas inflamatorias**. El TLR3 y el TLR4 usan además **TRIF**, que activa **IRF3** y fabrica **interferones de tipo I**, antivíricos.
+
+H2: 4.4
+P: La **fagocitosis** es la ingestión de partículas grandes, como microbios, por **neutrófilos, macrófagos y dendríticas**. Es **específica**, porque depende de receptores, y necesita **actina**.
+P: El fagocito reconoce al microbio directamente, con el **receptor de manosa**, la **dectina-1** o los **receptores scavenger**, o cuando está **opsonizado**: con **receptores Fc** para la IgG y **receptores de C3b** para el complemento.
+P: Los pasos son: el microbio se **adhiere**, el fagocito lo rodea con **pseudópodos**, se forma el **fagosoma**, que se fusiona con un lisosoma y forma el **fagolisosoma**, y allí el microbio se mata y se digiere.
+P: Para matarlo usa tres armas. Las **especies reactivas de oxígeno (ROS)**, que produce la **oxidasa del fagocito**. El **óxido nítrico**, que fabrica la **iNOS** del macrófago activado y que con el superóxido forma peroxinitrito. Y las **enzimas** lisosomales, como la elastasa de los neutrófilos.
+P: Además, el fagocito activado **presenta el antígeno** a los T y fabrica **citocinas** que inician la inflamación. También retira células apoptóticas, lo que ayuda a resolverla.
+
+H2: 5.1
+P: Los **linfocitos innatos** no reordenan genes, así que no tienen receptor específico de antígeno. Salen del **precursor linfoide común**, que da también los T y los B.
+P: Las **ILC** no son citotóxicas y **reflejan a los T cooperadores**. Las **ILC1** se activan con IL-12, fabrican **IFN-γ** y activan macrófagos frente a microbios intracelulares (como los Th1). Las **ILC2** se activan con IL-25, IL-33 y TSLP y fabrican **IL-5 e IL-13**, que dan moco y eosinófilos frente a helmintos y en la alergia (como los Th2). Las **ILC3** se activan con IL-1β e IL-23 y fabrican **IL-17 e IL-22**, que protegen el epitelio frente a bacterias y hongos extracelulares (como los Th17).
+P: Las **NK** son el equivalente innato de los **T CD8**: son CD56+ CD16+ CD3−, se activan con IL-12 e IL-15 y matan células infectadas o tumorales con **perforina y granzimas**, además de fabricar **IFN-γ**. Su activación depende del balance entre receptores activadores e inhibidores.
+P: Las **iNKT** tienen un **TCR invariante** que reconoce **lípidos** presentados por **CD1d**, y responden rápido con IFN-γ e IL-4.
+
+H2: 5.3
+P: La NK decide si mata según el **balance** entre señales **activadoras** e **inhibidoras**.
+P: Los receptores que **no reconocen el MHC** son activadores: los **NCR** (NKp30, NKp44, NKp46), que ven moléculas tumorales y víricas, y el **CD16**, que reconoce la IgG pegada a una célula y hace **ADCC**.
+P: Los que **reconocen el HLA de clase I** son de dos familias. Los **KIR**: los de cola larga (**L**) tienen **ITIM** y son inhibidores, y los de cola corta (**S**) se unen a DAP12, con ITAM, y son activadores. Y los de tipo **lectina**: **CD94/NKG2A**, inhibidor, que reconoce el HLA-E, y **NKG2D**, activador, que reconoce **MIC-A y MIC-B**, que aparecen en células estresadas o tumorales.
+P: Los **ITAM** activan y los **ITIM** reclutan fosfatasas y frenan, y **el freno domina**. Por eso la célula sana, con su HLA I, no muere. Pero si una célula infectada o tumoral **pierde el HLA I** para escapar de los T CD8 (**propio ausente**), o tiene muchos ligandos de estrés (**propio inducido**), la NK la mata.
+
+H2: 5.4
+P: Las NK son **CD56+ CD16+** y no tienen CD3 ni CD19. Hay dos subpoblaciones principales según la cantidad de CD56.
+P: Las **CD56bright** predominan en los **ganglios**. Tienen poco CD16, no tienen KIR y fabrican muchas **citocinas**, como el IFN-γ, pero matan poco. Las **CD56dim** predominan en la **sangre**: tienen mucho CD16, KIR y perforina, y son muy **citotóxicas**, también por ADCC. Son dos etapas de maduración: las NK pasan de bright a dim y, al madurar, matan más y proliferan menos.
+P: Hay también NK **residentes en tejidos**, como las de la **decidua**, que remodelan los vasos del útero y favorecen la tolerancia al feto.
+P: Frente a los **linfocitos T**, la NK actúa **de inmediato**, mientras que el T tarda días en expandirse. La NK es **inespecífica y no clonal**; el T es **específico y clonal**. La NK no tiene memoria clásica; el T sí. Y el **MHC I propio inhibe a la NK**, mientras que el T necesita el MHC propio para reconocer: por eso la NK mata células sin MHC I y el T, células que presentan un antígeno.
+
+H2: 6.1
+P: El **BCR** es el receptor de antígeno del linfocito B: la misma **inmunoglobulina** que luego se secreta como anticuerpo, pero **anclada en la membrana**. El B virgen lleva a la vez **IgM e IgD**.
+P: Tiene **dos cadenas pesadas y dos ligeras**; sus extremos variables forman el sitio que reconoce el epítopo. Reconoce el antígeno **nativo**, sin procesar y **sin MHC**.
+P: Su cola es tan corta que no puede señalizar, así que se asocia al heterodímero **Igα/Igβ (CD79a/CD79b)**, que lleva los **ITAM**: la inmunoglobulina reconoce e Igα/Igβ transmite la señal.
+P: Cuando el antígeno **agrupa varios BCR**, la cinasa **Lyn** fosforila los ITAM, que reclutan a **Syk**. Syk activa a **BLNK**, que reúne a la **Btk** y a la **PLCγ2**. La PLCγ2 produce **IP3**, que libera calcio y activa **NFAT**, y **DAG**, que activa **NF-κB**; además se activa **AP-1**. El resultado es proliferación y diferenciación.
+P: El **correceptor CD19–CD21–CD81** refuerza la señal: el **CD21** reconoce el **C3d** del complemento pegado al microbio, y el umbral de activación baja muchísimo.
+
+H2: 6.2
+P: La **antigenicidad** es la capacidad de ser reconocido por un anticuerpo o un TCR, y la **inmunogenicidad**, la de **inducir una respuesta**. Todo inmunógeno es antígeno, pero no al revés: el **hapteno** es una molécula pequeña que un anticuerpo reconoce, pero que solo induce respuesta si se une a una **proteína transportadora**.
+P: La inmunogenicidad depende de propiedades de la molécula. La **alteridad**: cuanto más distinta de lo propio, más respuesta. El **tamaño**: las moléculas grandes son mejores inmunógenos. La **complejidad química**: las **proteínas** son mejores que los polímeros repetitivos, y los polisacáridos solos dan respuestas pobres y sin memoria.
+P: Y depende del huésped y de cómo se administra. La **genética**, porque cada persona tiene alelos de **MHC** distintos. La **dosis**, que tiene un óptimo: poca no activa y demasiada da tolerancia. La **vía**: la subcutánea inmuniza mejor que la oral, que tiende a la tolerancia. Y los **adyuvantes**, que activan la inmunidad innata.
+P: Se aplica en las **vacunas conjugadas**: unir un polisacárido a una proteína lo hace timo-dependiente y genera memoria.
+
+H2: 6.3
+P: El anticuerpo se une al antígeno por su **parátopo**, formado por las **CDR** de las cadenas pesada y ligera, a una pequeña zona del antígeno, el **epítopo**. La unión es **no covalente y reversible** (puentes de hidrógeno, fuerzas electrostáticas, de Van der Waals e hidrofóbicas).
+P: La **afinidad** es la fuerza de unión entre **un solo parátopo y un solo epítopo**, y depende de lo bien que encajen. **Mejora durante la respuesta**: en el centro germinal, la **hipermutación somática** y la selección dejan los clones que mejor unen (**maduración de la afinidad**). Por eso los anticuerpos de la respuesta secundaria son más afines.
+P: La **avidez** es la fuerza **total** de un anticuerpo con varios sitios sobre un antígeno con epítopos repetidos. Es mucho mayor que la afinidad, porque si un brazo se suelta, los otros lo mantienen pegado. La **IgG** tiene dos sitios y la **IgM** pentamérica, **diez**.
+P: Por eso la **IgM**, el primer anticuerpo, tiene **baja afinidad pero alta avidez**, y une bien antígenos repetitivos como los polisacáridos bacterianos. La **IgG** de la respuesta secundaria tiene **alta afinidad** en cada brazo.
+
+H2: 6.4
+P: Las inmunoglobulinas se distinguen por tres tipos de determinantes: el **isotipo**, el **alotipo** y el **idiotipo**.
+P: El **isotipo** son las diferencias de la **región constante** que comparten **todos los individuos de la especie**. Lo define la cadena pesada: μ (**IgM**), δ (**IgD**), γ (**IgG**), α (**IgA**) y ε (**IgE**), con subclases; las ligeras pueden ser κ o λ. El isotipo decide la **función**: la IgM activa bien el complemento, la IgG atraviesa la placenta, la IgA protege las mucosas y la IgE arma a los mastocitos. Un linfocito B puede **cambiar de isotipo** manteniendo su región variable.
+P: El **alotipo** son pequeñas diferencias de la **región constante entre individuos** de la misma especie, por los distintos alelos. Se heredan de forma codominante, y quien recibe inmunoglobulinas de otra persona puede fabricar anticuerpos contra ellos.
+P: El **idiotipo** está en la **región variable**, sobre todo en las CDR, y es **propio de cada clon**. Otro anticuerpo puede reconocerlo: es un **antiidiotipo**.
+P: En resumen: el isotipo distingue **clases**, el alotipo **personas** y el idiotipo **clones**.
+
+H2: 7.1
+P: El **TCR** es el receptor de antígeno del linfocito T. Se genera en el timo por **recombinación V(D)J**, así que cada clon tiene uno distinto. A diferencia del BCR, no ve el antígeno libre: reconoce **péptidos presentados en el MHC**, de clase I en los T CD8 y de clase II en los CD4.
+P: Es un **heterodímero** de dos cadenas, **α y β** en la mayoría, unidas por un puente disulfuro. Cada una tiene un dominio **variable** y uno **constante**, un tramo transmembrana y una cola muy corta.
+P: Cada dominio variable tiene tres bucles hipervariables, las **CDR1, CDR2 y CDR3**. La **CDR3**, la más variable, se coloca sobre el **centro del péptido**, y las CDR1 y CDR2 tocan sobre todo las hélices del MHC.
+P: Como su cola es tan corta, no señaliza solo: forma el **complejo TCR** con **CD3** (cadenas γ, δ y ε) y el dímero **ζζ**, que llevan los **ITAM**. El TCR **reconoce** y CD3 y ζ **señalizan**: al reconocer, **Lck** fosforila los ITAM y se une **ZAP-70**, que inicia la cascada.
+
+H2: 7.3
+P: Cuando un T virgen reconoce su péptido-MHC en una APC se forma la **sinapsis inmunológica**, una unión estable con tres capas: **reconocimiento** (TCR y CD4 o CD8), **adhesión** (LFA-1 con ICAM-1) y **coestimulación** (CD28 con B7). Se organiza en anillos: el **c-SMAC** central, con el TCR, y el **p-SMAC** periférico, con LFA-1–ICAM-1; el **CD45** queda fuera.
+P: La señal empieza cuando **Lck**, unida al correceptor, fosforila los **ITAM** de CD3 y ζ. Se une **ZAP-70**, que fosforila las adaptadoras **LAT y SLP-76**, y estas reclutan la **PLCγ1**, que rompe el PIP2 en **IP3 y DAG**.
+P: De ahí salen **tres vías**. El **IP3** libera **calcio**, que activa la **calcineurina**, y esta desfosforila **NFAT**, que entra en el núcleo. El **DAG** activa la **PKCθ**, que activa **NF-κB**. Y el DAG activa también **Ras** y las MAP cinasas, que activan **AP-1**.
+P: Los tres factores, **NFAT, NF-κB y AP-1**, se juntan en el gen de la **IL-2** y de **CD25**. La IL-2 hace proliferar al propio linfocito: es la **expansión clonal**.
+
+H2: 7.4
+P: Hay dos tipos de TCR, los dos heterodímeros con región variable y constante. La decisión se toma en el **timo**: el timocito doble negativo puede reordenar **γ y δ** y hacerse **T γδ**, o reordenar **β**, formar el pre-TCR y después **α**.
+P: El **TCR αβ** lo llevan los **T CD4 y CD8** de la sangre y los órganos linfoides, y reconoce **péptidos en el MHC**. Los **T γδ** son menos del 5 %, abundan en **epitelios y mucosas**, responden de forma rápida, casi innata, la mayoría son CD4− CD8− y reconocen ligandos **no peptídicos** (fosfoantígenos, lípidos) **sin MHC clásico**.
+P: El **TCR y el BCR** se parecen: son específicos, tienen regiones variables y constantes y se generan por **V(D)J**. Pero el **BCR** reconoce **antígenos nativos** de cualquier tipo **sin MHC**, es **bivalente**, se **secreta** como anticuerpo y sufre **hipermutación y cambio de isotipo**. El **TCR** reconoce **péptidos en el MHC**, es **monovalente**, no se secreta y su afinidad **no madura**.
+P: Por eso el anticuerpo ve epítopos de la superficie de la proteína plegada y el T, **péptidos lineales** procesados por la APC.
+
+H2: 8.1
+P: No hay genes para un receptor distinto en cada linfocito, así que el gen de la región variable está **a trozos**: segmentos **V**, **D** (solo en la cadena pesada y en β y δ del TCR) y **J**. Cada linfocito en desarrollo elige **al azar** uno de cada y los empalma, cortando el ADN intermedio. El cambio es **permanente**. En la pesada se une primero **D con J** y después **V con DJ**; la ligera une **V con J**.
+P: Hacen falta las **recombinasas RAG1/RAG2**, que solo están en linfocitos en desarrollo, y las **secuencias señal (RSS)** que flanquean cada segmento: un heptámero, un espaciador de **12 o 23** pb y un nonámero. Se cumple la **regla 12/23**: solo se une una RSS de 12 con una de 23.
+P: El mecanismo: **RAG** junta los dos segmentos y **corta**, y los extremos quedan en **horquilla**; **Ku70/Ku80** y la **ADN-PK** los sujetan; **Artemis** abre las horquillas en un punto al azar (**nucleótidos P**); la **TdT** añade **nucleótidos N** sin molde; y la **ligasa IV** sella. La unión es **imprecisa**, y esa es la gran fuente de diversidad.
+
+H2: 8.2
+P: **RAG1 y RAG2** forman la **recombinasa** que inicia la recombinación V(D)J. Reconocen las **RSS**, juntan dos segmentos según la **regla 12/23** y **cortan el ADN**, dejando los extremos en horquilla. Solo se expresan en **linfocitos en desarrollo**: en el B, en la **pro-B** para la cadena pesada y en la **pre-B pequeña** para la ligera.
+P: La diversidad de los B sale de tres mecanismos. La **diversidad combinatoria**: combinar al azar segmentos **V, D y J** y **emparejar** una pesada con una ligera, lo que da millones de combinaciones.
+P: La **diversidad de unión**, la que más aporta: las uniones son **imprecisas** porque se añaden **nucleótidos P** (al abrir Artemis las horquillas) y **nucleótidos N** (los pone la **TdT** sin molde), y se pierden otros. Todo se concentra en la unión, donde está la **CDR3**, que por eso es la más variable.
+P: Los dos primeros ocurren en la médula, antes de ver el antígeno. El tercero, la **hipermutación somática**, ocurre después, en el **centro germinal**: la **AID** introduce mutaciones puntuales en las regiones V y se seleccionan las que **aumentan la afinidad**.
+
+H2: 8.3
+P: La **AID** es una enzima que solo tienen los **linfocitos B activados del centro germinal**. Convierte **citosinas en uracilos** en el ADN, y al repararse ese error se introducen cambios. Tiene dos funciones.
+P: La primera es la **hipermutación somática**: actúa sobre los genes **V** y deja **mutaciones puntuales**. Las que aumentan la afinidad se seleccionan: es la **maduración de la afinidad**.
+P: La segunda es el **cambio de isotipo**: sustituir la **región constante** de la cadena pesada manteniendo el **mismo VDJ**, es decir, la misma especificidad, para cambiar la **función** del anticuerpo. Solo ocurre tras el estímulo antigénico y lo dirigen las **citocinas de los T** (con **CD40L**). La AID actúa sobre las **regiones S (switch)** que hay delante de cada gen C y provoca **roturas de doble cadena**. Se unen la región **Sμ** y la región S elegida, el ADN intermedio se pierde como un **círculo** y el nuevo gen C queda junto al VDJ. Como el ADN se pierde, es **irreversible**.
+P: No hay que confundirlo con la coexpresión de **IgM e IgD** del B virgen, que se hace por **splicing alternativo**, sin recombinación.
+
+H2: 8.4
+P: El desarrollo del B en la médula va ligado a los reordenamientos. La **pro-B** reordena la **cadena pesada** (primero D-J y después V-DJ) y fabrica la cadena **μ**. La **pre-B grande** expresa el **receptor pre-B** y prolifera. La **pre-B pequeña** reordena la **ligera** (V-J), primero κ y si falla λ. Con la ligera se forma la **IgM** de superficie del **B inmaduro**, que pasa la selección y sale a madurar al bazo como **B maduro IgM+ IgD+**.
+P: El **pre-BCR** es la cadena **μ** unida a una **cadena ligera sustituta** (**VpreB y λ5**) y a **Igα/Igβ**, que señalizan. Sus funciones son: **comprobar** que la pesada es funcional; producir la **exclusión alélica**, deteniendo el reordenamiento del otro cromosoma; hacer **proliferar** a la célula; y permitir después reordenar la **ligera**. Su señal necesita la **Btk**; si falla, en la **agammaglobulinemia ligada al X**, los B se quedan en pre-B y no hay anticuerpos.
+P: El B inmaduro que reconoce lo propio sufre **deleción**, **edición del receptor** o **anergia**: es la **tolerancia central**.
+
+H2: 8.5
+P: Los precursores T llegan al timo y allí reordenan el **TCR** con la misma maquinaria que los B (**RAG, TdT, regla 12/23**). La cadena **β** tiene **V, D y J**, como la pesada, y la **α** solo **V y J**, como la ligera.
+P: El orden es el mismo: primero la cadena con D. La **β** hace las uniones D-J y V-DJ y, si es productiva, sale con la **pTα** formando el **pre-TCR**, que da **exclusión alélica**, proliferación y paso a **doble positivo**. Después la **α** hace una unión V-J.
+P: Los mecanismos son los mismos que en el B **menos la hipermutación**. La **diversidad combinatoria** sale de combinar V, D y J y de emparejar **α con β**. La **diversidad de unión** se debe a los **nucleótidos P y N**; además, los segmentos D del TCR pueden leerse en **tres marcos de lectura**. La **CDR3**, en la unión, es la más variable.
+P: Las diferencias con las inmunoglobulinas: la diversidad potencial del TCR es **mayor**, sobre todo por los muchos segmentos **J de la α**; y el TCR **no sufre hipermutación ni cambio de isotipo**, así que su afinidad no madura.
+
+H2: 8.6
+P: Los precursores llegan al timo sin CD4 ni CD8 y reciben **IL-7** de las células epiteliales. Pasan por tres fases. Los **dobles negativos** reordenan la **β** y forman el **pre-TCR** (o reordenan γ y δ y se hacen T γδ). Los **dobles positivos** (CD4+ CD8+) reordenan la **α**, expresan el TCR αβ y pasan la selección, que supera menos del 5 %. Los **simples positivos** se quedan con CD4 o CD8 y salen.
+P: La **selección positiva** ocurre en la **corteza**, frente a las **células epiteliales corticales**: sobreviven los que reconocen **débilmente el MHC propio**; los que no, mueren. Además decide el linaje: si reconoce **MHC II** queda **CD4**, y si reconoce **MHC I**, **CD8**.
+P: La **selección negativa** ocurre sobre todo en la **médula**, frente a dendríticas y **células epiteliales medulares**, que gracias a **AIRE** fabrican proteínas de otros órganos: los que reconocen lo propio **con fuerza** mueren por apoptosis. Es la **tolerancia central**. Los de afinidad intermedia se hacen **Treg (FoxP3)**.
+P: La regla es: no reconoce, muere; reconoce débil, vive; reconoce fuerte, muere o se hace Treg.
+
+H2: 9.1
+P: La regla general es que **dónde está el antígeno decide la vía**: lo del **citosol** se presenta en **MHC I** a los **T CD8**, y lo captado de fuera, en **MHC II** a los **CD4**.
+P: Esto tiene un problema: para activar a un **CD8 virgen** hace falta una **célula dendrítica**, y si el virus no infecta a las dendríticas, estas solo lo verían desde fuera y lo presentarían a los CD4. Nunca activarían a los CD8, que son los que matan a las células infectadas.
+P: La **presentación cruzada** lo soluciona: la dendrítica (sobre todo la **cDC1**) **ingiere células infectadas o tumorales** y presenta sus antígenos en **MHC I** a los **T CD8 vírgenes**. Es la excepción a la regla: un antígeno de fuera se **cruza** a la vía de clase I.
+P: Los pasos son: la dendrítica **fagocita** la célula o sus restos; el antígeno **sale del fagosoma al citosol**; se degrada en el **proteasoma**; **TAP** lo lleva al retículo y se carga en el **MHC I**; y la dendrítica lo presenta, con **coestimulación**, a un CD8 virgen, que se activa, prolifera y se convierte en **CTL**.
+
+H2: 9.2
+P: El **MHC de clase I** está en **casi todas las células nucleadas** y presenta a los **T CD8** péptidos de proteínas del **citosol**: propias, de virus que se replican dentro o tumorales.
+P: Paso 1, el **proteasoma**. Las proteínas se marcan con **ubiquitina** y se degradan en el proteasoma. El **IFN-γ** lo convierte en **inmunoproteasoma**, que produce péptidos de la longitud justa.
+P: Paso 2, **TAP**. El MHC I se fabrica en el retículo, así que los péptidos tienen que entrar en él: lo hace el transportador **TAP1-TAP2**, que gasta ATP.
+P: Paso 3, la **carga** en el retículo. La cadena α se une a la **β2-microglobulina** y el MHC I vacío entra en el **complejo de carga** (**tapasina** y **calreticulina**); la **ERAP** recorta los péptidos a **8-10 aminoácidos**. Cuando uno encaja, el MHC I se estabiliza y sale.
+P: Paso 4, la **presentación**. Viaja por el **Golgi** a la membrana y lo reconoce el **TCR del CD8**. Si el péptido es vírico o tumoral, el **CTL** mata a la célula.
+P: Algunos virus escapan **bloqueando TAP** o reteniendo el MHC I en el retículo.
+
+H2: 9.3
+P: El **MHC de clase II** solo lo tienen las **APC profesionales**: **dendríticas, macrófagos y linfocitos B**. Presenta a los **T CD4** péptidos de antígenos que están en **vesículas**: microbios fagocitados o proteínas captadas por el BCR.
+P: Paso 1, la **degradación**. El antígeno entra por endocitosis o fagocitosis, la vesícula se **acidifica** y las **catepsinas** lo cortan en péptidos.
+P: Paso 2, la **cadena invariante**. El MHC II se fabrica en el retículo unido a la **cadena invariante (Ii)**, que **tapa el surco** para que no se ocupe antes de tiempo y lo **dirige a los endosomas**.
+P: Paso 3, **CLIP y HLA-DM**. En la vesícula ácida se digiere la cadena invariante y solo queda un trozo en el surco, el **CLIP**. La molécula **HLA-DM** retira el CLIP y deja sitio al **péptido antigénico**.
+P: Paso 4, la **presentación**. El complejo péptido-MHC II, con péptidos de **13-18 aminoácidos**, va a la membrana y lo reconoce el **TCR del CD4**. El CD4 activado ayuda: activa al macrófago o al linfocito B.
+P: A diferencia de la clase I, aquí **no hay proteasoma ni TAP**.
+
+H2: 9.4
+P: El **MHC** (en el humano, **HLA**, en el cromosoma 6) codifica proteínas de membrana que **presentan péptidos a los linfocitos T**, que solo reconocen el antígeno unido a un MHC propio (**restricción por MHC**).
+P: El **MHC de clase I** (**HLA-A, B y C**) tiene una **cadena α** que atraviesa la membrana y la **β2-microglobulina**, que no la atraviesa. Los dominios **α1 y α2** forman el **surco**, que está **cerrado** y aloja péptidos de **8-10 aminoácidos**. El **α3** se une al **CD8**. Está en **casi todas las células nucleadas** y presenta péptidos del citosol a los **T CD8**.
+P: El **MHC de clase II** (**HLA-DR, DP y DQ**) tiene dos cadenas, **α y β**, que atraviesan **las dos** la membrana. El surco lo forman **α1 y β1**, está **abierto** y aloja péptidos de **13-18 aminoácidos**. El **β2** se une al **CD4**. Está en las **APC profesionales** y presenta péptidos de vesículas a los **T CD4**.
+P: El MHC es muy **diverso**: es muy **polimórfico** (muchos alelos), hay varios genes (**poligenia**) y se expresan los alelos de los dos progenitores (**codominancia**). Por eso cada persona presenta péptidos distintos.
+
+H2: 10.1
+P: Las tres vías acaban formando una **convertasa de C3** (**C4b2a** en la clásica y la de las lectinas, **C3bBb** en la alternativa). Cuando se le une **un C3b más**, se convierte en **convertasa de C5**: **C4b2a3b** o **C3b2Bb**.
+P: Esta corta **C5** en **C5a**, que se libera y es un potente mediador de la **inflamación**, y **C5b**, que inicia la **fase terminal**.
+P: La fase terminal **no es proteolítica**: no se corta nada. Las proteínas se van uniendo y, al unirse, **cambian de forma**, lo que permite el paso siguiente.
+P: El **C5b** se une a **C6** y a **C7**. El C7 expone zonas **hidrófobas** y el complejo **C5b67** se **ancla en la membrana** del microbio. Después se une **C8**, que se introduce en la membrana y forma un **poro pequeño**.
+P: El paso decisivo lo da **C9**: entre **10 y 16 moléculas** se polimerizan y forman un **tubo** que atraviesa la membrana, de unos **10 nm**. Es el **complejo de ataque a la membrana (MAC)**.
+P: Por el poro entran **agua e iones** sin control, la célula se hincha y revienta: es la **lisis osmótica**.
+
+H2: 10.2
+P: La **vía alternativa** no necesita anticuerpos ni lectinas: solo **C3b pegado a un microbio**. Ese C3b puede venir de las otras vías, y entonces la alternativa las **amplifica**, o formarse solo en el plasma, y por eso esta vía está **siempre activa** a bajo nivel.
+P: El **C3** se hidroliza espontáneamente y poco a poco (**tick-over**) y genera un goteo de C3b. Si el C3b se forma junto a un microbio, se **pega a su superficie**; si no, se inactiva.
+P: El C3b pegado une el **factor B**, que el **factor D** corta en **Ba**, que se libera, y **Bb**, que se queda. **C3bBb** es la **convertasa de C3**: corta muchas moléculas de C3, y cada C3b nuevo forma otra convertasa. Es un **bucle de amplificación** que cubre al microbio de C3b.
+P: La convertasa es inestable y la **properdina** la estabiliza. Cuando se une otro C3b se forma **C3b2Bb**, la **convertasa de C5**, que da paso al **MAC**.
+P: No ataca a nuestras células porque tienen **proteínas reguladoras** (factor H, DAF, MCP) que inactivan el C3b; los microbios no las tienen.
+
+H2: 10.3
+P: La **vía clásica** empieza con la unión de **C1q** a una superficie, casi siempre a **anticuerpos unidos al antígeno**; por eso es la vía de la **inmunidad humoral**. También puede unirse a la **proteína C reactiva**.
+P: C1q solo se activa si varias de sus cabezas se unen a la vez a regiones **Fc**. Por eso los anticuerpos libres no lo activan. Basta una **IgM**, que es pentamérica, pero hacen falta **al menos dos IgG** muy juntas; así que la IgM activa el complemento mucho mejor.
+P: Al unirse, C1q activa a **C1r**, que activa a **C1s**. C1s corta **C4**: el **C4b** se pega a la superficie. Después corta **C2**, y el **C2a** se queda unido a C4b.
+P: **C4b2a** es la **convertasa de C3**: corta C3 en **C3a**, inflamatorio, y **C3b**, que **opsoniza** al microbio. La señal se amplifica muchísimo.
+P: Cuando se une otro C3b se forma **C4b2a3b**, la **convertasa de C5**, que da paso al **complejo de ataque a la membrana**.
+
+H2: 10.4
+P: La **vía de las lectinas** empieza cuando una lectina de la sangre reconoce **azúcares de la superficie de un microbio**. La principal es la **MBL** (lectina de unión a manosa), que fabrica el hígado y reconoce **manosa**; las **ficolinas** hacen lo mismo con otros azúcares.
+P: La MBL distingue lo microbiano de lo propio por **avidez**: cada cabeza une el azúcar débilmente, y solo se pega con fuerza cuando varias encuentran azúcares con la **distribución típica de las bacterias**.
+P: La MBL circula unida a las proteasas **MASP-1 y MASP-2**, inactivas. Al pegarse al microbio se activa **MASP-2**, que hace el papel de **C1s**: corta **C4** y **C2** y forma **C4b2a**, la misma **convertasa de C3** de la vía clásica.
+P: Desde ahí todo sigue igual: corte de C3, **opsonización** con C3b, **convertasa de C5** y **complejo de ataque a la membrana**.
+P: Como **no necesita anticuerpos**, es una vía de la **inmunidad innata**. Además, la MBL es una **proteína de fase aguda**: la IL-6 hace que el hígado fabrique más durante la infección.
+
+H2: 11.1
+P: Al detectar un microbio con sus PRR, el **macrófago** fabrica citocinas con cuatro funciones: **inflamar** (TNF, IL-1 e IL-6), **activar a las NK** (IL-12), **atraer leucocitos** (CXCL8) y **frenar** la inflamación (IL-10).
+P: El **TNF** activa el **endotelio** para que entren los leucocitos. En cantidad moderada pasa a la sangre y produce fiebre y fase aguda, pero si es masivo causa **shock séptico**: cae la tensión y se forman coágulos.
+P: La **IL-1β** se fabrica inactiva y necesita que la corte la **caspasa-1** (en el inflamasoma); es la responsable de la **fiebre**. La **IL-18** también necesita la caspasa-1.
+P: La **IL-6** hace que el **hígado** fabrique las **proteínas de fase aguda**, como la PCR.
+P: La **IL-12** activa a las **NK** y convierte a los T CD4 en **Th1**, que fabrican **IFN-γ**, y este activa a su vez al macrófago.
+P: La **CXCL8** es una quimiocina que **atrae neutrófilos** al foco.
+P: Y la **IL-10** limita la inflamación para que no se perpetúe.
+
+H2: 11.3
+P: La vía **JAK–STAT** la usan las citocinas de **clase I** (IL-2, IL-4, IL-6, IL-12) y de **clase II** (interferones e IL-10). Sus receptores **no tienen actividad cinasa**, así que llevan enganchada una cinasa, la **JAK**.
+P: La citocina **junta las cadenas** del receptor, y sus **JAK** quedan tan cerca que **se fosforilan entre sí** y se activan. Después fosforilan la **cola del receptor**, que se convierte en punto de anclaje para los **STAT**, que esperan en el citoplasma. Las JAK fosforilan a los STAT, que **se sueltan, se emparejan y entran en el núcleo**, donde encienden los genes de respuesta.
+P: En una frase: el receptor reconoce, la JAK fosforila y el STAT lleva el mensaje al núcleo. Hay varias JAK y varios STAT, y el STAT que se activa decide el programa.
+P: La señal se **regula**: los propios STAT encienden las **SOCS**, que apagan a las JAK, así que la señal fabrica su propio freno. Además, la respuesta depende de que la célula exprese el receptor y de la vida corta de la citocina.
+
+H2: 11.4
+P: Las **citocinas** son proteínas pequeñas que regulan la inmunidad. Se fabrican solo cuando la célula se activa, actúan a **muy baja concentración** y solo responde quien tiene el **receptor**. Su efecto depende del contexto, y lo explican cinco propiedades.
+P: **Pleiotropía**: una citocina tiene **efectos distintos** en células distintas. La **IL-4** hace que el B fabrique IgE y que el T CD4 se haga Th2.
+P: **Redundancia**: **varias citocinas**, el **mismo efecto**. La IL-4 y la IL-13 hacen que el B cambie a IgE; en parte porque comparten piezas del receptor.
+P: **Sinergia**: dos citocinas juntas hacen **más que la suma**. La IL-4 y la IL-5 juntas favorecen mucho más el cambio a IgE.
+P: **Antagonismo**: una **bloquea** a otra. El **IFN-γ** impide el cambio a IgE que induce la IL-4, y frena a los Th2.
+P: **Cascada**: una induce la siguiente. El IFN-γ activa al macrófago, que fabrica **IL-12**, que genera más Th1, que fabrican más IFN-γ.
+P: Además, pueden actuar sobre la misma célula (**autocrina**, como la IL-2), sobre la vecina (**paracrina**) o a distancia por la sangre (**endocrina**, como la IL-6 sobre el hígado).
+
+H2: 11.6
+P: Las **quimiocinas** son citocinas pequeñas que **atraen células** formando un **gradiente**: el leucocito se mueve hacia donde la concentración sube (**quimiotaxis**). Unas son **inflamatorias**, para traer leucocitos al foco, y otras **homeostáticas**, para organizar los ganglios.
+P: Se clasifican por sus primeras **cisteínas** en cuatro familias: **CC, CXC, CX3C y XC**. Llevan una **L** si son la quimiocina y una **R** si son el receptor: la **CXCL8** se une a **CXCR1 y CXCR2**.
+P: Sus receptores son de **siete hélices acoplados a proteína G**. Una quimiocina puede unirse a varios receptores y al revés. Su señal no va al núcleo: **orienta** la célula y **activa sus integrinas**.
+P: En la **extravasación del neutrófilo**, el TNF y la IL-1 activan el endotelio, que expresa **selectinas**; el neutrófilo se pega débilmente y **rueda**. Mientras rueda, detecta la **CXCL8** del endotelio, que **activa sus integrinas (LFA-1)**, que se agarran a **ICAM-1**: se para (**adhesión firme**). Después pasa entre las células endoteliales (**diapédesis**) y sigue el gradiente hasta el foco. Sin receptor de CXCL8, rodaría pero no saldría.
+
+H2: 11.7
+P: La **IL-2** hace que los linfocitos T se **multipliquen y sobrevivan**. Su receptor tiene **tres piezas**: **α (CD25)**, **β** y la **cadena γ común (γc)**. Con β y γc, el receptor es de **afinidad intermedia**, como en los T en reposo y las NK; con las tres, es de **alta afinidad** y basta muy poca IL-2.
+P: Al reconocer su antígeno, el T fabrica **IL-2** y expresa **CD25** a la vez, así que responde a **su propia IL-2** (autocrina) y a la de sus vecinos. La señal va por **JAK–STAT** y produce la **expansión clonal**. Los **Treg** tienen mucho CD25 y, al captar la IL-2, frenan a los demás.
+P: La **γc** forma parte también de los receptores de la **IL-4, IL-7, IL-9, IL-15 e IL-21**. Si falla, fallan todas a la vez.
+P: Eso es la **X-SCID** (inmunodeficiencia combinada grave **ligada al X**, porque el gen está en ese cromosoma). Sin señal de **IL-7** no se forman **linfocitos T**, y sin **IL-15** no hay **NK**. Los B existen, pero no funcionan sin la ayuda de los T. Es una inmunodeficiencia muy grave.
+
+H2: 12.1
+P: El **priming** es la primera activación del **T CD4 virgen**, en un ganglio, sobre una **célula dendrítica**. Se forma la **sinapsis inmunológica**: el TCR reconoce el péptido en el **MHC II** (**señal 1**) y **CD28** se une a **B7** (**señal 2**). El linfocito fabrica **IL-2** y se multiplica. La dendrítica aporta las citocinas que deciden en qué efector se convierte (**señal 3**).
+P: El programa **Th1** aparece frente a **microbios que sobreviven dentro de los fagocitos**, como las micobacterias. La dendrítica y el macrófago fabrican **IL-12**, y las NK, **IFN-γ**. Juntos inducen **T-bet**, que hace que el linfocito fabrique **IFN-γ**. El programa se refuerza solo y frena al Th2.
+P: El **IFN-γ** es su principal arma y produce la **activación clásica del macrófago**: más **especies reactivas de oxígeno** y **óxido nítrico**, mejor fusión de los fagosomas con los lisosomas y mejor presentación, de modo que por fin **destruye los microbios** que antes sobrevivían dentro. El Th1 lo refuerza por contacto con **CD40L**, y el macrófago fabrica más IL-12, que genera más Th1.
+P: En resumen: patógeno intracelular, **IL-12**, **T-bet**, **IFN-γ y CD40L**, **macrófago activado**.
+
+H2: 12.2
+P: Los **T vírgenes** recirculan entre la sangre y los ganglios buscando su antígeno. Entran en el ganglio desde la sangre por las **vénulas de endotelio alto (HEV)**, siguiendo una secuencia de pasos guiada por su **código de homing**.
+P: Primero, la **L-selectina (CD62L)** del linfocito se une débilmente a la **PNAd** de las HEV, y el linfocito **rueda**. Mientras rueda, su receptor **CCR7** detecta las quimiocinas **CCL19 y CCL21** pegadas al endotelio. La señal de CCR7 **activa la integrina LFA-1**, que se une con fuerza a **ICAM-1**: es la **adhesión firme**. Después atraviesa la pared entre dos células endoteliales (**diapédesis**).
+P: Ya dentro, sigue a CCL19 y CCL21 hasta la **zona T** (paracorteza), donde se encuentra con las **células dendríticas**.
+P: Si **no encuentra su antígeno**, vuelve a expresar **S1PR1**, sigue la **S1P** de la linfa y **sale** por el linfático eferente. Si lo encuentra, aumenta **CD69**, que bloquea el S1PR1, y **se queda** para activarse y multiplicarse.
+P: Si rueda pero no se para, falla la activación de las integrinas, como en la **LAD I**.
+
+H2: 12.3
+P: Los **T CD8** se convierten en **CTL**, que **matan células infectadas** por virus y **células tumorales**. El CD8 virgen se activa en el ganglio sobre una **dendrítica** que le presenta el péptido en **MHC I** con coestimulación (a menudo por **presentación cruzada** y con ayuda de un CD4). Se expande con **IL-2** y va al tejido, donde mata **sin necesitar coestimulación**.
+P: Mata de forma **dirigida**: reconoce el péptido en el **MHC I** de la diana, forma una **sinapsis**, orienta sus **gránulos** hacia el contacto y los **libera** sobre esa célula, que muere por **apoptosis**. Después se separa y mata a otra.
+P: La **perforina** abre **poros** en la membrana de la diana y permite que entren las **granzimas**. La **granzima B** activa las **caspasas**, directamente o dañando la **mitocondria**, que libera **citocromo c**.
+P: También mata con **FasL**, que se une a **Fas** de la diana y activa la **caspasa-8** (vía extrínseca): aquí no se introduce nada.
+P: Además, el CTL fabrica **IFN-γ**, que activa a los macrófagos, y **TNF**.
+
+H2: 12.4
+P: Cuando una infección se resuelve, el antígeno desaparece y la población de **CTL se contrae**: la mayoría muere y quedan **células de memoria**, que viven gracias a la IL-7 y la IL-15.
+P: Pero si el **antígeno persiste**, como en algunas **infecciones víricas crónicas** o en los **tumores**, el T CD8 recibe **estimulación repetida** por su TCR y entra en **agotamiento**: sigue vivo, pero va perdiendo función.
+P: Su rasgo principal es que expresa **receptores inhibidores**, sobre todo **PD-1**. PD-1 es un freno normal de los linfocitos activados, pero en el agotamiento se queda **alto de forma permanente**.
+P: Por eso el linfocito pierde poco a poco la capacidad de **proliferar**, de **fabricar citocinas** (IFN-γ) y de **matar**. No consigue eliminar la infección, que se **cronifica**, y en los tumores permite que el tumor escape.
+P: No es solo un fallo: también **limita el daño** al tejido, porque unos CTL que mataran sin parar durante meses lo destruirían.
+P: En resumen: antígeno eliminado → **memoria**; antígeno persistente → **PD-1** y **agotamiento**.
+
+H2: 12.5
+P: El **priming** es la primera activación del **T virgen**, en un ganglio, sobre una **célula dendrítica**. Primero se tocan con moléculas de adhesión (LFA-1–ICAM-1) y, si el TCR reconoce, se forma la **sinapsis**.
+P: La **señal 1** es el **reconocimiento**: el TCR se une al péptido-MHC y da la **especificidad**. La **señal 2** es la **coestimulación**: **CD28** se une a **B7 (CD80/CD86)**, que la dendrítica solo expresa si ha detectado microbios. La **señal 3** son las **citocinas**, que deciden el tipo de efector.
+P: Con la **señal 1 sola**, el linfocito entra en **anergia**: es un mecanismo de tolerancia, porque lo propio se presenta sin B7. Solo con **1 y 2** la activación es productiva.
+P: Con las dos, **NFAT, AP-1 y NF-κB** encienden el gen de la **IL-2**, y el linfocito expresa **CD25** y completa el receptor de alta afinidad. Responde a su propia IL-2 y se multiplica: es la **expansión clonal**. Después, **CTLA-4** y **PD-1** frenan la respuesta.
+P: La **señal 3** decide el destino: **IL-12** da **Th1**, **IL-4** da **Th2**, **IL-6 y TGF-β** dan **Th17**, y **TGF-β con IL-2** dan **Treg**.
+
+H2: 12.6
+P: Los **Th2** son linfocitos T CD4 efectores especializados en la defensa frente a **helmintos**, demasiado grandes para fagocitarlos. Se forman en el priming, y su destino lo decide la **señal 3**.
+P: Los induce la **IL-4**, que activa el factor de transcripción **GATA-3**. Como la IL-4 refuerza GATA-3, el programa se mantiene solo, y además **frena al Th1**; a la inversa, el **IFN-γ** frena al Th2.
+P: Fabrican tres citocinas, cada una con su función. La **IL-4** hace que los **linfocitos B** produzcan **IgE**, que arma a los **mastocitos**. La **IL-5** activa a los **eosinófilos**, que atacan a los gusanos. Y la **IL-13** aumenta el **moco** y el **peristaltismo**, que ayudan a expulsarlos, y activa a los **macrófagos M2**, que reparan el tejido.
+P: El resultado es la defensa frente a helmintos con **IgE, mastocitos, eosinófilos, moco y reparación**.
+P: Pero si esta respuesta se dirige contra antígenos inofensivos, como el **polen**, produce **alergia**: la IgE arma a los mastocitos y, al volver a encontrar el alérgeno, se desencadena la reacción.
+
+H2: 12.8
+P: El **T virgen** tiene que **buscar su antígeno**, que está en los **ganglios**, y el **efector** tiene que actuar en los **tejidos** infectados. Por eso migran a sitios distintos, según su **código de homing**: la combinación de selectina, receptor de quimiocina e integrina que expresan.
+P: El **virgen** lleva el código para **entrar en el ganglio**: la **L-selectina (CD62L)** se une a la **PNAd** de las HEV y produce el rodamiento; **CCR7** detecta **CCL19 y CCL21**, que activan sus integrinas; y **LFA-1** se une a **ICAM-1** y lo para. Si no encuentra su antígeno, sale con **S1PR1** y vuelve a recircular.
+P: Al **activarse** cambia el código: **pierde la L-selectina y CCR7**, así que ya no entra en el ganglio, y gana moléculas para los **tejidos inflamados**: rueda sobre la **E- y P-selectina** del endotelio activado y se adhiere con **VLA-4 a VCAM-1**.
+P: Además, depende de **dónde se activó**: los activados en el intestino adquieren **α4β7**, que se une a **MAdCAM-1**, y los de la piel adquieren **CLA**. Así cada efector vuelve a su tejido.
+P: Después, los de **memoria central** recuperan el patrón del virgen y los de **memoria efectora** mantienen el de los tejidos.

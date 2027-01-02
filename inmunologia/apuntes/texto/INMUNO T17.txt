@@ -1,0 +1,842 @@
+TEMA 17 : SISTEMA INMUNE ASOCIADO A
+MUCOSAS
+2.º CURSO / PRIMER CUATRIMESTRE
+
+JAVIER FALERO ÁLVAREZ
+
+GRADO EN BIOQUÍMICA · INMUNOLOGÍA
+
+
+
+
+Índice
+
+1    La idea del tema...........................................................................................................2
+2    La mucosa intestinal, por compartimentos.................................................................4
+3    La inmunidad innata.................................................................................................... 6
+4    Captar el antígeno........................................................................................................ 8
+5    La respuesta adaptativa............................................................................................. 10
+6    El “código postal”........................................................................................................12
+7    Los linfocitos intraepiteliales.....................................................................................14
+8    LA IgA......................................................................................................................... 15
+9    LA TOLERANCIA ORAL Y LAS Treg.............................................................................. 19
+10   Las tres ideas que cierran el tema............................................................................. 22
+
+
+
+
+1
+1. LA IDEA DEL TEMA: PROTEGER LAS MUCOSAS SIN
+
+INFLAMARLAS
+
+1.1 Las mucosas son la principal frontera con el exterior
+
+📝 Ha caído (PT2): "Explica el GALT".
+En sencillo: las mucosas son superficies finas y permeables que tienen que dejar pasar
+
+cosas (nutrientes, aire, secreciones) y a la vez defenderse. Para eso tienen su propio tejido
+
+linfoide, el MALT, y el más grande de todos está en el intestino.
+
+El MALT (tejido linfoide asociado a mucosas) es el conjunto de células y agregados linfoides
+
+que protegen las mucosas. Se reparte por la mucosa broncopulmonar, la
+
+gastrointestinal y la genitourinaria, y por las glándulas salivales, lagrimales y
+
+mamarias, además de las amígdalas y adenoides y el apéndice. Su reto es que protege
+
+superficies permeables, que deben defenderse sin perder su función fisiológica: un
+
+intestino que se inflamara cada vez que ve una bacteria dejaría de absorber.
+
+La parte intestinal se llama GALT (tejido linfoide asociado al intestino). Lo forman las
+
+placas de Peyer (agregados de folículos linfoides en la pared del intestino delgado), los
+
+folículos linfoides aislados repartidos por la mucosa, el apéndice, y las amígdalas y
+
+adenoides de la entrada del tubo digestivo; su ganglio de drenaje son los ganglios
+
+mesentéricos. En su epitelio hay células M, que transportan el contenido de la luz
+
+intestinal hasta las células presentadoras que tienen justo debajo (apartado 4.1).
+
+El intestino es un reto de escala: tiene unos 200-300 m² de superficie, alberga unos 50 ×
+
+10⁹ linfocitos y convive con 500-1000 especies bacterianas. Es también el lugar del
+
+cuerpo donde más anticuerpos se producen, casi todos de tipo IgA.
+
+
+
+
+2
+1.2 El problema central: responder y tolerar a la vez IMP
+
+En sencillo: el intestino tiene que atacar a los patógenos y, al mismo tiempo, dejar en paz a
+
+la comida y a las bacterias buenas. Lo que decide entre una cosa y otra no es el antígeno
+
+en sí, sino el contexto en el que aparece.
+
+La inmunidad intestinal hace tres cosas a la vez. Tolera los alimentos, que son antígenos
+
+extraños pero llegan sin señales de peligro. Convive con la microbiota, conteniendo a
+
+los comensales sin inflamar. Y responde a los patógenos, activando la inflamación solo
+
+cuando hay invasión o daño. La respuesta depende del contexto: dónde aparece el
+
+antígeno, si hay daño y qué señales innatas acompañan al reconocimiento.
+
+Por eso la mucosa no busca la esterilidad. Su objetivo es mantener la barrera y contener
+
+a los microorganismos en el compartimento correcto (la luz), con una defensa eficiente
+
+y una inflamación mínima en condiciones de homeostasis (equilibrio normal del tejido).
+
+Todo el tema es la explicación de cómo lo consigue: primero separando, luego
+
+reconociendo con cuidado y, solo si hace falta, respondiendo.
+
+
+
+
+3
+2. LA MUCOSA INTESTINAL, POR COMPARTIMENTOS
+
+2.1 El epitelio: barrera y primer vigilante
+
+En sencillo: de fuera hacia dentro hay luz, epitelio, lámina propia y tejido linfoide
+
+organizado. Cada célula está colocada justo donde hace falta para su trabajo: anatomía y
+
+función van juntas.
+
+La mucosa se organiza en compartimentos: luz → epitelio → lámina propia → GALT
+
+(placa de Peyer). El epitelio es la barrera y el primer vigilante, y en él conviven varios tipos
+
+celulares. El enterocito, la célula absortiva, está unido a sus vecinos por uniones
+
+estrechas (tight junctions, que sellan el espacio entre células) y lleva receptores de
+
+reconocimiento de patrones (PRR). La célula caliciforme fabrica la mucina MUC2, el
+
+componente principal de la barrera de moco. La célula de Paneth, en el fondo de las
+
+criptas, secreta α-defensinas y lectinas antimicrobianas. La célula en penacho (tuft)
+
+produce IL-25 y se encarga de una vigilancia rápida, y entre los enterocitos se colocan los
+
+linfocitos intraepiteliales (IEL).
+
+
+2.2 La lámina propia y el GALT: muestrear y responder
+
+En sencillo: debajo del epitelio están las células que recogen muestras de lo que hay en la
+
+luz y las que, si hace falta, responden o calman la respuesta.
+
+Debajo, en la lámina propia y el GALT, se contiene a lo que haya cruzado, se presenta el
+
+antígeno y se organiza la respuesta adaptativa. Unas células se dedican al muestreo y la
+
+presentación: la célula M, los macrófagos CX3CR1⁺ y las células dendríticas (DC)
+
+migratorias, que llevan el antígeno al ganglio mesentérico. Otras son efectoras o
+
+reguladoras: linfocitos T, linfocitos B y células plasmáticas, ILC (células linfoides innatas)
+
+y mastocitos, que producen IgA, generan Treg (linfocitos T reguladores) y mantienen la
+
+tolerancia oral.
+
+
+
+
+4
+Dibujo propio: la mucosa intestinal por compartimentos, con las células del epitelio, la placa de Peyer y las células de
+
+                                                   la lámina propia.
+
+
+
+2.3 La primera solución: excluir sin inflamar IMP
+
+En sencillo: antes de pelear, la mucosa intenta que los microbios ni siquiera toquen el
+
+epitelio. Lo hace con tres "muros": moco, péptidos antimicrobianos e IgA.
+
+Antes de montar una inflamación, la mucosa intenta mantener a los microorganismos
+
+alejados del tejido. La capa de moco, hecha de MUC2 junto con el glucocálix de los
+
+enterocitos, separa físicamente la microbiota del epitelio: es una barrera dinámica que se
+
+renueva sin parar, con una parte pegada al epitelio más densa y casi sin bacterias y otra
+
+externa más laxa donde viven los comensales. Los péptidos antimicrobianos (las
+
+defensinas y las lectinas antimicrobianas de las células de Paneth) se acumulan en ese
+
+moco y limitan el contacto de los microbios con las células. Y la IgA hace la exclusión
+
+inmune: se une a los microbios y a sus toxinas, los neutraliza y bloquea su adherencia al
+
+epitelio (apartado 8).
+
+
+
+
+5
+A estos tres muros se suman las uniones estrechas, que mantienen la integridad
+
+epitelial. Lo importante es la lógica: separar y contener es mucho más barato que
+
+inflamar, y no daña el tejido.
+
+
+
+3. LA INMUNIDAD INNATA: RECONOCER SIN
+
+SOBRERREACCIONAR
+
+3.1 Dónde está el PAMP es parte del mensaje IMP
+
+En sencillo: que haya bacterias en la luz es normal y no alarma a nadie; lo que alarma es
+
+que una bacteria aparezca "dentro", al otro lado del epitelio. Por eso los receptores están
+
+colocados mirando hacia dentro.
+
+En el intestino, la localización del PAMP (patrón molecular asociado a patógenos) es
+
+parte del mensaje inmunológico. Los receptores TLR4 (que reconoce el LPS) y TLR5 (que
+
+reconoce la flagelina) se colocan sobre todo en la cara basolateral del enterocito, la que
+
+mira a la lámina propia, y no en la apical, que mira a la luz. Así un PAMP en la luz no los
+
+activa: el umbral inflamatorio es alto y se evitan respuestas crónicas frente a la
+
+microbiota. En cambio, un PAMP basolateral o en el citosol indica que el microbio ha
+
+cruzado la barrera, es decir, invasión, y entonces sí se activa la respuesta. La invasión
+
+importa más que el PAMP luminal.
+
+Los macrófagos intestinales siguen la misma lógica: producen mucha IL-10 (una citocina
+
+antiinflamatoria) y tienen poco TLR4, de modo que fagocitan con eficacia lo que cruza
+
+con una inflamación mínima.
+
+
+
+
+6
+    Dibujo propio: a la izquierda, la barrera en reposo (moco, defensinas, IgA y TLR basolaterales); a la derecha, una
+
+                      bacteria cruza el epitelio dañado y el PAMP basolateral dispara la respuesta.
+
+
+
+3.2 Reconocer no significa inflamar
+
+En sencillo: el sistema innato del intestino, cuando nota microbios, muchas veces no
+
+inflama, sino que refuerza la barrera. Solo si hay invasión sube un escalón y avisa a la
+
+respuesta adaptativa.
+
+Los PRR del intestino están compartimentalizados y, junto con los circuitos de las ILC,
+
+pueden reforzar la barrera en vez de inflamar: aumentan la integridad epitelial (uniones
+
+estrechas), el control microbiano (defensinas y lectinas antimicrobianas) y la reparación,
+
+y favorecen la exclusión por IgA. Las ILC dan respuestas rápidas sin TCR: no reconocen
+
+antígenos, sino que responden a las citocinas locales produciendo enseguida sus
+
+citocinas efectoras. Los macrófagos y las DC intestinales son los que detectan las señales
+
+microbianas o de daño.
+
+
+
+
+7
+Cuando hay invasión, la respuesta escala. Las DC capturan el antígeno, viajan al ganglio
+
+mesentérico y allí deciden el destino del linfocito T: Treg, que con TGF-β e IL-10
+
+mantienen la tolerancia; Th17, que con IL-17 e IL-22 refuerzan la barrera; o Th1 y Th2 si el
+
+patógeno lo pide. La mucosa se defiende por capas: primero separa y contiene, y solo
+
+cuando hay invasión pasa a las respuestas celulares y adaptativas.
+
+
+
+4. CAPTAR EL ANTÍGENO: CÉLULAS M Y FAGOCITOS DE LA
+
+MUCOSA
+
+4.1 Las células M y la placa de Peyer
+
+En sencillo: la célula M es una "ventanilla" del epitelio: coge microbios enteros de la luz y
+
+los suelta por debajo, donde la esperan las células dendríticas de la placa de Peyer.
+
+Sobre cada placa de Peyer el epitelio forma una cúpula con células M, que no tienen
+
+microvellosidades y tienen un "bolsillo" basal donde se alojan linfocitos y DC. Unas
+
+moléculas de su superficie (lectinas y receptores específicos) facilitan el muestreo de
+
+microorganismos, que la célula M atraviesa por transcitosis (los capta por la cara apical y
+
+los libera por la basal sin destruirlos). Así el antígeno llega intacto a la cúpula subepitelial,
+
+donde lo recogen las DC de la cúpula.
+
+Las DC de la cúpula reciben el antígeno que transportan las células M, lo presentan a los
+
+linfocitos T de la placa de Peyer, favorecen las respuestas mucosas, incluida la
+
+producción de IgA, y, según el contexto, contribuyen a la tolerancia frente a los
+
+antígenos de la comida y de la microbiota. El circuito completo es captar (célula M →
+
+cúpula → DC), decidir (placa de Peyer o ganglio mesentérico: Th17, Treg o B → IgA) y
+
+volver a la lámina propia (apartado 6).
+
+
+
+
+8
+4.2 Macrófagos CX3CR1⁺ y células dendríticas CD103⁺ IMP
+
+En sencillo: en la lámina propia, un macrófago "de guardia" que nunca se mueve asoma
+
+un brazo entre los enterocitos para coger antígeno de la luz y se lo pasa a una célula
+
+dendrítica, que es la que viaja al ganglio a contarlo.
+
+Los fagocitos locales muestrean y las DC migratorias llevan la información al ganglio. El
+
+macrófago CX3CR1⁺ es residente: se queda en la lámina propia, extiende prolongaciones
+
+transepiteliales entre los enterocitos y capta antígenos de la luz, pero no migra. En
+
+cambio, la DC CD103⁺ de la lámina propia es migratoria y es capaz de fabricar ácido
+
+retinoico a partir de la vitamina A. El macrófago le transfiere el antígeno a la DC por
+
+varias vías: en vesículas extracelulares, por contacto directo (le pasa trozos de su
+
+membrana) o porque la DC fagocita células que mueren. También hay DC en el propio
+
+epitelio que no migran.
+
+La DC CD103⁺ cargada de antígeno expresa CCR7 y viaja por la linfa al ganglio
+
+mesentérico para presentarlo a los linfocitos T. Hay dos tipos de DC migratorias, pero lo
+
+que importa es que el microambiente decide el destino del linfocito T: con TGF-β y
+
+ácido retinoico la DC genera Treg y homeostasis intestinal (tolerancia); con señales de
+
+peligro, linfocitos efectores.
+
+
+
+
+9
+ Dibujo propio: dos formas de captar el antígeno. La célula M lo lleva a la cúpula de la placa de Peyer; el macrófago
+
+               CX3CR1⁺ lo coge de la luz y se lo pasa a la DC CD103⁺, que viaja al ganglio mesentérico.
+
+
+
+
+5. LA RESPUESTA ADAPTATIVA: TRES PROGRAMAS QUE
+
+COOPERAN
+
+5.1 IgA, Th17 y Treg IMP
+
+En sencillo: en la placa de Peyer y en el ganglio mesentérico, el antígeno del intestino se
+
+convierte sobre todo en tres cosas: IgA para excluir, Th17 para defender y Treg para
+
+tolerar. No compiten: cooperan.
+
+La respuesta adaptativa intestinal tiene una fase inductora, en el GALT y los ganglios
+
+mesentéricos, donde el antígeno luminal llega por la célula M o las APC (células
+
+presentadoras de antígeno) a los linfocitos T y B vírgenes y los hace diferenciarse, y una
+
+fase efectora, en la que esos linfocitos vuelven a la mucosa y se establecen en la lámina
+
+propia. De la fase inductora salen tres programas dominantes.
+
+
+
+
+10
+El primero es la IgA, que se encarga de la exclusión: el Tfh (T cooperador folicular) ayuda
+
+al linfocito B con CD40L-CD40, IL-21 y TGF-β, el B cambia a IgA, se convierte en célula
+
+plasmática y su IgA acaba en la luz. El segundo son los Th17, que se encargan de la
+
+defensa: se generan con TGF-β + IL-6 (más IL-1β e IL-23) y producen IL-17 e IL-22, que
+
+atraen neutrófilos y hacen que el epitelio fabrique más defensinas y mucinas,
+
+reforzando la barrera. El tercero son las Treg, que se encargan de la tolerancia: se
+
+generan con TGF-β + IL-2 + ácido retinoico y producen TGF-β e IL-10, que regulan la
+
+respuesta. Los tres no compiten entre sí: cooperan para mantener la homeostasis.
+
+
+5.2 La microbiota también decide
+
+En sencillo: las bacterias buenas no son solo inquilinos: fabrican sustancias que empujan
+
+al sistema inmune hacia la calma.
+
+Algunas bacterias comensales, como Clostridium, producen ácidos grasos de cadena
+
+corta (AGCC) a partir de la fibra de la dieta, y estos metabolitos son capaces de
+
+modificar la respuesta inmunitaria: favorecen la expansión de las Treg en la lámina
+
+propia. Junto a los Th17 y las Treg, en el ganglio mesentérico también pueden generarse
+
+Th1 (con IL-12, producen IFN-γ) y Th2 (con IL-4, producen IL-4, IL-5 e IL-13), igual que en
+
+otros órganos.
+
+En la mucosa sana, los Th17 homeostáticos contribuyen a la integridad de la barrera y las
+
+Treg controlan la inflamación y favorecen la respuesta IgA. Si este equilibrio se rompe
+
+hacia el lado inflamatorio frente a la microbiota o los alimentos, aparece una inflamación
+
+excesiva.
+
+
+
+
+11
+ Dibujo propio: la DC CD103⁺ y el T CD4 virgen en el GALT; según las señales salen Treg (tolerancia), Th17 (defensa) o
+
+                                              Tfh → B → IgA (exclusión).
+
+
+
+
+6. EL “CÓDIGO POSTAL”: CÓMO VUELVEN LOS LINFOCITOS
+
+AL INTESTINO
+
+6.1 El ácido retinoico imprime el código IMP
+
+En sencillo: un linfocito que se activa en el intestino no solo aprende a hacer su trabajo,
+
+también aprende la dirección de vuelta. Se la "escribe" la vitamina A de la dieta, convertida
+
+en ácido retinoico.
+
+La activación en el GALT o en el ganglio mesentérico cambia la función del linfocito y
+
+también su destino anatómico. Es el imprinting (impronta): la DC intestinal transforma
+
+una señal de la dieta en un programa de migración. La vitamina A se convierte en ácido
+
+retinoico gracias a una enzima de la DC, y el ácido retinoico actúa sobre unos receptores
+
+nucleares del linfocito que activan un programa de genes. El resultado es que el linfocito
+
+aumenta la integrina α4β7 y el receptor de quimiocinas CCR9: su "código postal"
+
+intestinal.
+
+
+
+12
+6.2 El homing y el destino de los efectores
+
+En sencillo: el linfocito sale a la sangre, da la vuelta al cuerpo y, cuando pasa por los vasos
+
+del intestino, su código postal encaja con las moléculas de esos vasos y sale justo ahí.
+
+El homing (migración dirigida a un tejido) combina una integrina y una quimiocina. La
+
+integrina α4β7 del linfocito se une a MAdCAM-1, una molécula de adhesión del endotelio
+
+de los vasos intestinales, y produce la adhesión firme. El receptor CCR9 responde a la
+
+quimiocina CCL25, que se produce en el intestino delgado, y dirige la salida del vaso
+
+(quimiotaxis). Las plasmáticas IgA usan además otro par quimiocina-receptor que las
+
+lleva a otras mucosas.
+
+Una vez fuera, cada linfocito va a su sitio. En la lámina propia se quedan los CD4
+
+efectores y de memoria y las células plasmáticas IgA. En el epitelio se colocan los IEL,
+
+sobre todo CD8⁺ y T γδ, que se anclan a los enterocitos porque su integrina CD103 se une a
+
+la E-cadherina del epitelio. Como aplicación, bloquear α4β7 reduce la entrada de
+
+linfocitos en la mucosa intestinal, una estrategia para frenar la inflamación intestinal
+
+crónica.
+
+
+
+
+Dibujo propio: el ácido retinoico de la DC hace que el T exprese α4β7 y CCR9; en los vasos de la mucosa, α4β7 se une
+
+ a MAdCAM-1 (estructuras reales en el recuadro) y CCR9 a CCL25, y el linfocito sale a la lámina propia o al epitelio.
+
+
+
+13
+7. LOS LINFOCITOS INTRAEPITELIALES (IEL)
+
+7.1 Dos lógicas: reconocer infección o detectar estrés IMP
+
+En sencillo: los IEL viven pegados a los enterocitos y matan rápido a los que están
+
+infectados o "estresados", sin esperar a que la información llegue al ganglio.
+
+Los IEL usan dos lógicas distintas. La primera es la de la infección y la usa el IEL
+
+convencional, que tiene TCRαβ y CD8αβ: un virus infecta una célula del epitelio, que
+
+expone péptidos víricos en su MHC de clase I; el TCR y el CD8αβ del IEL los reconocen y el
+
+IEL destruye la célula infectada con perforina y granzimas y por la vía de Fas. Es una vía
+
+dependiente del TCR, como la de un linfocito T citotóxico clásico.
+
+La segunda es la del estrés y la usa el IEL de tipo innato (innate-like), que a menudo es
+
+CD8αα o TCRγδ. Las células epiteliales sometidas a estrés (por una infección, un daño,
+
+péptidos tóxicos como los de la gliadina del gluten) expresan MIC-A y MIC-B, y la IL-15 del
+
+epitelio potencia la respuesta. El receptor activador NKG2D del IEL se une a MIC-A/B y el
+
+IEL mata a la célula estresada con perforina y granzimas, sin necesitar el TCR, de forma
+
+parecida a una NK.
+
+En los dos casos la idea es la misma: los IEL no esperan a que la infección llegue al
+
+ganglio. Actúan pegados al epitelio y eliminan rápidamente las células infectadas o las que
+
+muestran señales de estrés.
+
+
+
+
+14
+ Dibujo propio: a la izquierda, el IEL convencional reconoce el péptido vírico en el MHC-I; a la derecha, el IEL de tipo
+
+                        innato reconoce MIC-A/B con NKG2D (estructura real en el recuadro).
+
+
+
+
+8. LA IgA: EXCLUIR SIN INFLAMAR
+
+8.1 El cambio a IgA, con y sin linfocito T IMP
+
+En sencillo: el linfocito B del intestino aprende a fabricar IgA de dos maneras: con la ayuda
+
+de un linfocito T, que da IgA muy buena, o sin ella, que da una IgA más "genérica" para
+
+tener a raya a la microbiota.
+
+El intestino favorece el cambio de isotipo a IgA. En la vía dependiente de linfocitos T,
+
+que ocurre en las placas de Peyer y los ganglios mesentéricos, el Tfh da al B la señal
+
+CD40L-CD40 y las citocinas TGF-β, IL-10, IL-21 y el ácido retinoico; el B pasa por el centro
+
+germinal y sale un plasmablasto IgA⁺ de alta afinidad.
+
+
+
+
+15
+En la vía independiente de linfocitos T, que ocurre en la lámina propia, el B recibe
+
+señales microbianas (por sus TLR), TGF-β y ácido retinoico, y sobre todo BAFF y APRIL,
+
+que producen las DC y el epitelio y que el B recibe por su receptor TACI. Sale un
+
+plasmablasto IgA⁺ de menor afinidad, pero importante frente a la microbiota. BAFF y
+
+APRIL, igual que CD40L, son de la familia del TNF, y muestran su lado cooperativo y
+
+trófico: no todas las señales de esta familia llevan a la inflamación o a la apoptosis; estas
+
+organizan la ayuda por contacto (CD40L) y mantienen la supervivencia de los linfocitos
+
+B (BAFF y APRIL).
+
+
+
+
+ Dibujo propio: cambio a IgA con linfocito T (CD40L-CD40 y citocinas: alta afinidad) y sin linfocito T (BAFF/APRIL por
+
+                                    TACI: menor afinidad, frente a la microbiota).
+
+
+
+
+16
+8.2 El pIgR lleva la IgA hasta la luz IMP
+
+En sencillo: la célula plasmática fabrica la IgA por debajo del epitelio; para sacarla a la luz,
+
+el enterocito la coge por abajo con un receptor, la sube en una vesícula y la suelta por
+
+arriba, dejándole pegado un trozo del receptor que la protege.
+
+La célula plasmática de la lámina propia secreta IgA dimérica, dos unidades unidas por la
+
+cadena J. La cadena J es la señal estructural para el transporte de las inmunoglobulinas
+
+poliméricas: hace que la IgA se una al pIgR (receptor de inmunoglobulinas poliméricas),
+
+que el enterocito expresa en su cara basolateral. El complejo pIgR-IgA entra por
+
+endocitosis en una vesícula y viaja por transcitosis de la cara basal a la apical, sin pasar
+
+por la ruta de los lisosomas, que lo destruiría.
+
+En la membrana apical, el pIgR se corta y la parte que queda unida a la IgA es el
+
+componente secretor. El conjunto es la IgA secretora (SIgA). El componente secretor
+
+protege a la IgA frente a las proteasas de la luz intestinal y favorece su retención en el
+
+moco. La inflamación y la IL-17 aumentan la expresión del pIgR, así que cuando hay
+
+infección el epitelio saca más IgA.
+
+La IgM pentamérica, que también lleva cadena J, usa el mismo camino del pIgR. La IgG, en
+
+cambio, no usa el pIgR, sino el FcRn (receptor Fc neonatal). El epitelio funciona como una
+
+cinta transportadora polarizada para las inmunoglobulinas que llevan cadena J.
+
+
+
+
+17
+ Dibujo propio: transporte de la IgA por el pIgR en tres pasos, y estructura real del núcleo de la IgA secretora (cuatro
+
+                                         Fc, cadena J y componente secretor).
+
+
+
+8.3 Qué hace la IgA secretora
+
+En sencillo: la IgA secretora es un "guardia de tráfico" de la luz intestinal: no mata a nadie,
+
+pero impide que los microbios y las toxinas lleguen al epitelio y los deja atrapados en el
+
+moco.
+
+Las funciones de la IgA secretora son las de la exclusión inmunitaria. Bloquea la
+
+adhesión de los microorganismos al epitelio, neutraliza toxinas y virus, y facilita su
+
+eliminación en el moco y con el tránsito intestinal. Además organiza la microbiota,
+
+ayudando a mantener a los comensales en su sitio. Y lo hace sin inflamar, que es justo lo
+
+que necesita la mucosa.
+
+
+
+
+18
+9. LA TOLERANCIA ORAL Y LAS Treg
+
+9.1 Reconocer un antígeno oral no implica responder IMP
+
+En sencillo: la comida sí se reconoce y sí se presenta a los linfocitos T, pero en un
+
+ambiente tranquilo; por eso lo que sale no son linfocitos que atacan, sino Treg que piden
+
+calma.
+
+La tolerancia oral es la falta de respuesta inflamatoria frente a los antígenos que llegan
+
+por la boca. Tiene tres pasos. Primero, reconocer sin inflamar: el antígeno oral o de la
+
+microbiota es captado (por el macrófago CX3CR1⁺, que se lo pasa a la DC migratoria
+
+CD103⁺) y sí se presenta, pero con la barrera intacta y poca señal de peligro, la DC da
+
+poca coestimulación y crea un contexto tolerogénico.
+
+Segundo, inducir tolerancia: en el ganglio mesentérico, con TGF-β y ácido retinoico, el
+
+T CD4 virgen se convierte en una pTreg FOXP3⁺ (Treg periférica) específica de ese
+
+antígeno. Otros clones específicos se vuelven anérgicos (no responden) o se eliminan
+
+(deleción).
+
+Tercero, volver y regular: las pTreg expresan α4β7 + CCR9, vuelven a la mucosa intestinal
+
+y con IL-10 y TGF-β limitan la respuesta efectora. La microbiota y sus metabolitos
+
+ayudan a mantener este compartimento regulador. Las Treg pueden recircular; los T
+
+efectores pueden quedar anérgicos o eliminarse. La clave del apartado: el antígeno se
+
+muestrea y se presenta activamente; lo que cambia es el contexto que acompaña al
+
+reconocimiento.
+
+
+
+
+19
+     Dibujo propio: tolerancia oral. Captación del antígeno de la comida, inducción de pTreg FOXP3⁺ en el ganglio
+
+                            mesentérico con TGF-β y ácido retinoico, y vuelta a la mucosa.
+
+
+
+9.2 Los tipos de linfocitos T reguladores
+
+En sencillo: hay Treg que nacen ya como tales en el timo y Treg que se "fabrican" en el
+
+intestino a partir de linfocitos T normales; además hay otros T que regulan sin ser Treg
+
+clásicas.
+
+Las Treg frenan la respuesta sin apagar la vigilancia inmunitaria. Todas comparten un
+
+programa FOXP3⁺ que depende de la IL-2. Según su origen hay dos tipos. Las tTreg
+
+(tímicas) se generan durante la selección de los linfocitos T en el timo y se encargan de la
+
+tolerancia frente a los antígenos propios. Las pTreg (periféricas, también llamadas iTreg
+
+o inducidas) se generan en la periferia, sobre todo en el ganglio mesentérico, a partir de T
+
+CD4 vírgenes cuando reciben el antígeno en un contexto tolerogénico con TGF-β y ácido
+
+retinoico (más IL-2); se encargan de la tolerancia frente a los alimentos y la microbiota y
+
+vuelven a la mucosa con α4β7 y CCR9.
+
+
+
+
+20
+Hay además otras poblaciones reguladoras que no son Treg clásicas: los Tr1, que son
+
+FOXP3⁻ y producen mucha IL-10, y los Th3, ligados a la tolerancia oral, que producen
+
+sobre todo TGF-β.
+
+
+9.3 Cómo frenan las Treg IMP
+
+En sencillo: una Treg tiene cinco formas de calmar a los demás: soltar citocinas que
+
+frenan, matar al linfocito agresivo, robarle la comida (la IL-2), "desarmar" a la célula
+
+dendrítica e impedir que madure.
+
+El primer mecanismo son las citocinas inmunosupresoras, sobre todo TGF-β e IL-10 (y
+
+también IL-35). El TGF-β inhibe la activación de los macrófagos inflamatorios, los
+
+neutrófilos y las células endoteliales, y regula la diferenciación de los linfocitos T. La IL-10
+
+inhibe la producción de citocinas inflamatorias y la expresión de moléculas
+
+coestimuladoras y de MHC-II en las DC y los macrófagos. El segundo es la citólisis: la Treg
+
+secreta granzimas y perforina y mata al T efector.
+
+El tercero es la disrupción metabólica. La Treg tiene mucho CD25 (la cadena α del
+
+receptor de la IL-2), así que consume la IL-2 del entorno y deja sin ella a los T efectores,
+
+que la necesitan para proliferar; además, unas enzimas de su superficie producen
+
+adenosina, que bloquea a los T efectores. El cuarto actúa sobre las DC: CTLA-4 de la Treg
+
+reduce la capacidad de las APC de estimular a los linfocitos T (les retira las moléculas B7,
+
+CD80/CD86) y hace que la DC entre en un estado tolerogénico en el que consume
+
+triptófano, un aminoácido que necesitan los T para proliferar. El quinto es LAG-3, que
+
+inhibe la maduración de las DC.
+
+Su importancia se ve cuando faltan: las mutaciones de FOXP3 causan el síndrome IPEX,
+
+una enfermedad autoinmune grave y multiorgánica. Y al revés, la transferencia de Treg se
+
+estudia como tratamiento de enfermedades autoinmunes.
+
+
+
+
+21
+ Dibujo propio: los cinco mecanismos de supresión de las Treg; en el recuadro, la estructura real de CTLA-4 unido a
+
+                                                       B7-1.
+
+
+
+
+10. LAS TRES IDEAS QUE CIERRAN EL TEMA
+
+10.1 Barrera, código postal y equilibrio
+
+En sencillo: si todo va bien, la barrera está intacta, la microbiota está en su sitio, la IgA está
+
+de guardia y las Treg mantienen la calma.
+
+El tema se resume en tres ideas. Barrera primero: el moco, las defensinas y la IgA
+
+mantienen a la microbiota a distancia, y la inmunidad innata solo se alarma cuando el
+
+PAMP aparece al otro lado del epitelio. Código postal: el ácido retinoico hace que los
+
+linfocitos activados en el intestino expresen α4β7 y CCR9, y así vuelven a la mucosa
+
+intestinal. Equilibrio: los Th17 y los IEL responden al peligro, mientras las Treg y la
+
+tolerancia oral evitan una inflamación excesiva frente a la comida y la microbiota.
+
+
+
+22
+

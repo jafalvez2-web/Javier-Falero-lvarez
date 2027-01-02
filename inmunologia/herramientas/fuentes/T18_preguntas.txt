@@ -1,0 +1,165 @@
+# Fuente de "INMUNO T18 (preguntas de examen).pdf"
+T: TEMA 18 : PREGUNTAS DE EXAMEN RESUELTAS
+N: Fuentes: PREGUNTAS POR TEMAS 1 y 2 (PT1, PT2), recopilaciones de preguntas de exámenes anteriores. Este tema no aparece en los exámenes oficiales E19 y F21. Las respuestas salen de los apuntes del Tema 18 y tienen unas 300-350 palabras. El tercer test (3 de diciembre) tiene 30 preguntas tipo test (5 puntos), emparejamiento (2 puntos) y 3 preguntas de desarrollo por profesor, de las que se eligen 2 (1,5 puntos cada una).
+
+H1: 1. PREGUNTA DE DESARROLLO QUE HA CAÍDO
+H2: 1.1 Defina y nombre PRR y PAMP
+X: Ha caído en: PT1 y PT2.
+N: En los apuntes: Tema 18, apartados 2.1 a 2.7. Esta pregunta también se relaciona con el Tema 4 (fagocitos y receptores de la inmunidad innata).
+P: Los **PAMP** (patrones moleculares asociados a patógenos) son estructuras propias de los microorganismos, **conservadas** y **esenciales** para su supervivencia, que no existen en nuestras células. Ejemplos: el **LPS** de las bacterias gramnegativas, la **flagelina**, los **lipopéptidos**, el **peptidoglucano**, los **β-glucanos** de los hongos y los **ácidos nucleicos víricos** (ARN de doble cadena, ADN con motivos CpG). Junto a ellos están los **DAMP**, moléculas propias que aparecen cuando las células se dañan, como el **ATP extracelular** o los **cristales**.
+P: Los **PRR** (receptores de reconocimiento de patrones) son los receptores de la inmunidad innata que reconocen PAMP y DAMP. Están codificados en la línea germinal y tienen poca diversidad, y los expresan macrófagos, DC, neutrófilos y células epiteliales. Se clasifican por su función y su localización. Los **fagocíticos** internalizan al microbio: las **lectinas tipo C** (receptor de manosa, **Dectin-1**, que reconoce β-glucanos), los **receptores scavenger** y los receptores de opsoninas (**FcγR** para la IgG y **CR1/CR3** para el C3b).
+P: Los **señalizadores** activan genes. En la **membrana** están **TLR1/2 y TLR2/6** (lipopéptidos), **TLR4** (LPS) y **TLR5** (flagelina). En los **endosomas**, **TLR3** (ARN de doble cadena), **TLR7/8** (ARN de cadena simple) y **TLR9** (ADN CpG). En el **citosol**, los **NLR** (**NOD1 y NOD2**, que reconocen peptidoglucano, y **NLRP3**, que detecta daño y forma el **inflamasoma**), los **RLR** (**RIG-I y MDA5**, ARN vírico) y los **sensores de ADN** (**cGAS-STING** y **AIM2**). A través de los adaptadores **MyD88 o TRIF** activan **NF-κB**, que enciende el programa inflamatorio (TNF, IL-1β, IL-6, quimiocinas, CD80/86), o **IRF3/IRF7**, que inducen **interferones tipo I** y el estado antiviral.
+P: Por último, los PRR **solubles** circulan en el plasma: las **pentraxinas** (PCR y SAP), las **colectinas** (MBL, SP-A y SP-D) y las **ficolinas**. Se unen a los microbios, los **opsonizan** y activan el **complemento**. La localización del patrón forma parte de la información: dónde aparece la señal decide qué receptor la detecta y qué respuesta se produce.
+N: Esquema para dibujar en el examen (para copiarlo a mano junto a la respuesta):
+IMG: inmunologia/herramientas/fuentes/fig_T18/03_prr.png | | 15
+IMG: inmunologia/herramientas/fuentes/fig_T18/02_fagocitosis.png | | 13
+
+H1: 2. PREGUNTAS DE DESARROLLO PROBABLES (NO HAN CAÍDO, PERO SON LO CENTRAL DEL TEMA)
+N: No salen en las recopilaciones, pero son los procesos con más peso del tema.
+H2: 2.1 La inflamación aguda: mediadores y signos cardinales
+N: En los apuntes: Tema 18, apartados 5.1 a 5.6.
+P: La **inflamación aguda** es la respuesta local que empieza cuando las **células centinela** del tejido, **macrófagos, DC y mastocitos**, reconocen con sus PRR una infección o un daño y liberan mediadores. Su objetivo es **suministrar efectores** al foco (plasma, complemento, neutrófilos y monocitos), **limitar la diseminación** y **recuperar la homeostasis**. Una inflamación local y controlada es protectora; el daño aparece cuando es excesiva, prolongada o generalizada.
+P: Los mediadores son de varios tipos. Las **citocinas TNF, IL-1 e IL-6** y las **quimiocinas** (CXCL8, CCL2) activan el endotelio. La **histamina** de los mastocitos dilata los vasos y los hace más permeables. La **fosfolipasa A₂** libera ácido araquidónico de la membrana: por la **ciclooxigenasa** se forman el **tromboxano A₂** y las **prostaglandinas** (PGE₂, PGI₂), y por la **5-lipooxigenasa**, los **leucotrienos** (LTB₄, que atrae neutrófilos, y LTC₄/D₄/E₄); además, el lyso-PAF da el **PAF**. Las cascadas plasmáticas añaden la **bradicinina** (sistema de contacto), la **fibrina** (coagulación) y la **plasmina** (fibrinólisis).
+P: Estos mediadores explican los **signos cardinales**. La **vasodilatación**, por histamina, óxido nítrico y prostaglandinas, aumenta el flujo y produce **calor y rubor**. El **aumento de la permeabilidad**, por histamina, bradicinina y leucotrienos, deja salir proteínas plasmáticas y produce **edema (tumor)**. La **PGE₂ y la bradicinina** sobre las terminaciones nerviosas producen **dolor**. Además, **TNF-α e IL-1β** activan el endotelio, que expresa **E-selectina, ICAM-1 y VCAM-1**: los neutrófilos **ruedan** sobre las selectinas, se **adhieren** con sus integrinas y **salen** del vaso siguiendo el gradiente de quimiocinas. Por último, el endotelio y los monocitos expresan **factor tisular**, se deposita **fibrina** y se forman microtrombos que **encierran el foco**.
+P: Ya en el tejido, los neutrófilos fagocitan y destruyen a los microbios en el fagolisosoma y pueden liberar **NET**, redes de ADN, histonas y proteínas de los gránulos que los atrapan. La **IL-10** limita la respuesta y, cuando el estímulo desaparece, la inflamación se resuelve y el tejido se repara.
+N: Esquema para dibujar en el examen (para copiarlo a mano junto a la respuesta):
+IMG: inmunologia/herramientas/fuentes/fig_T18/06_inflamacion.png | | 15
+IMG: inmunologia/herramientas/fuentes/fig_T18/08_lipidicos.png | | 13
+
+H2: 2.2 Efectos sistémicos de la inflamación: fase aguda y exceso de TNF-α
+N: En los apuntes: Tema 18, apartados 6.1 a 6.4.
+P: Cuando la inflamación es intensa, las citocinas **TNF-α, IL-1β e IL-6** producidas por los macrófagos del foco pasan a la sangre y actúan sobre órganos distantes, convirtiendo la respuesta local en una **respuesta sistémica** que, en principio, es protectora. Tienen tres órganos diana. En el **cerebro** inducen la síntesis de **PGE₂**, que eleva el punto de ajuste térmico del hipotálamo y produce **fiebre**. En la **médula ósea** aumentan la producción y la salida de leucocitos: **leucocitosis**. Y en el **hígado** desencadenan la **respuesta de fase aguda**.
+P: En la fase aguda, sobre todo la **IL-6**, junto con IL-1 y TNF-α, reprograma al **hepatocito**, que aumenta la síntesis de **reactantes de fase aguda**: la **proteína C reactiva (PCR)**, la **SAP**, la **MBL**, las **ficolinas**, el **fibrinógeno** y la **SAA**. La PCR reconoce la fosfocolina de las membranas microbianas, y la MBL, los azúcares de los microorganismos; las dos actúan como **PRR solubles**: **opsonizan**, favorecen la **fagocitosis** y **activan el complemento** (la PCR por C1q y la MBL por la vía de las lectinas). El aumento de **fibrinógeno** eleva la **velocidad de sedimentación globular**. Por eso la PCR y la VSG se usan en clínica como marcadores de inflamación.
+P: Si el **TNF-α** se produce **en exceso** en toda la circulación, como en una infección grave, la respuesta pasa de protectora a patológica. En el **corazón y los vasos** reduce el rendimiento cardíaco e inhibe la contracción del músculo liso vascular, y junto con la vasodilatación y la fuga de plasma produce **hipotensión**. En el **endotelio** induce un estado **procoagulante**, con factor tisular y **trombos intravasculares**. En los **tejidos** disminuye la lipoproteína lipasa y produce **resistencia a la insulina**: activa la quinasa **JNK**, que fosforila **IRS-1 en serina** y frena la vía **PI3K/Akt**, lo que favorece la **caquexia**. La secuencia final es el **choque séptico**: hipoperfusión, **coagulación intravascular diseminada** y **fallo multiorgánico**.
+N: Esquema para dibujar en el examen (para copiarlo a mano junto a la respuesta):
+IMG: inmunologia/herramientas/fuentes/fig_T18/09_sistemica.png | | 15
+IMG: inmunologia/herramientas/fuentes/fig_T18/10_exceso_tnf.png | | 14
+
+H2: 2.3 Los NLR y el inflamasoma
+N: En los apuntes: Tema 18, apartados 2.3, 2.4 y 2.5.
+P: Los **NLR** son PRR del **citosol** que convierten señales microbianas o de daño en la **oligomerización** de complejos de respuesta. Tienen una estructura modular de tres partes: la región C-terminal **LRR**, rica en leucina, se encarga de **detectar** productos microbianos o perturbaciones del citosol; el dominio central **NACHT** une nucleótidos y permite que varias moléculas se **ensamblen**; y el dominio N-terminal, que puede ser **CARD, PYD o BIR**, conecta el NLR con los adaptadores y **decide la salida**.
+P: Según la subfamilia, la salida es distinta. **NOD1 y NOD2** reconocen fragmentos de **peptidoglucano** y, a través de su CARD, reclutan la quinasa **RIPK2**, que activa **NF-κB** y las MAPK: inducen un programa inflamatorio, pero no forman inflamasoma. **NLRP3** detecta señales de daño, como la **salida de K⁺**, el **ATP extracelular**, los **cristales**, las toxinas y las **ROS**. **NLRC4** reconoce la **flagelina** y los sistemas de secreción bacterianos. Y **AIM2**, que no es un NLR sino un sensor de **ADN** del citosol, también forma un inflamasoma.
+P: El **inflamasoma** de NLRP3 necesita **dos señales**. La **señal 1 o de primado** llega por un **TLR** que activa **NF-κB**: la célula fabrica **pro-IL-1β** y NLRP3, todavía inactivos. La **señal 2 o de activación** (salida de K⁺, ATP, cristales) hace que NLRP3 se oligomerice y que su dominio **PYD** reclute al adaptador **ASC**, que a su vez recluta a la **procaspasa-1**. El complejo activa la **caspasa-1**, que corta la **pro-IL-1β y la pro-IL-18** y las convierte en **IL-1β e IL-18 maduras**, dos de las citocinas más inflamatorias. La caspasa-1 corta también la **gasdermina D**, cuyo fragmento forma **poros** en la membrana por los que salen las citocinas y por los que la célula acaba hinchándose y reventando: es la **piroptosis**, una muerte celular inflamatoria. Separar primado y activación es una forma de seguridad: solo se libera IL-1β cuando hay a la vez un microbio y una señal de daño.
+N: Esquema para dibujar en el examen (para copiarlo a mano junto a la respuesta):
+IMG: inmunologia/herramientas/fuentes/fig_T18/04_inflamasoma.png | | 15
+
+H1: 3. PREGUNTAS DE EMPAREJAMIENTO (FORMATO DEL TERCER TEST)
+N: Ejercicios con el nivel de un examen de 2 puntos: descripciones indirectas en vez de nombres, opciones que sobran y opciones que se repiten. Las soluciones están al final del documento.
+H2: 3.1 Sensor y lo que detecta
+N: 10 elementos y 12 opciones: sobran 2. Cada opción se usa una sola vez.
+TABH: Columna A | Columna B
+TAB: **1.** TLR4 | **a)** Componente de la pared de las gramnegativas, en la superficie celular
+TAB: **2.** TLR5 | **b)** IgE unida al mastocito
+TAB: **3.** TLR3 | **c)** Fragmentos de la pared bacteriana que llegan al citosol
+TAB: **4.** TLR9 | **d)** ARN vírico libre en el citosol
+TAB: **5.** NOD2 | **e)** Polisacárido de la pared de los hongos
+TAB: **6.** NLRP3 | **f)** Fosfocolina de las membranas microbianas, en el plasma
+TAB: **7.** RIG-I | **g)** Péptido presentado en el MHC de clase II
+TAB: **8.** cGAS | **h)** ADN con motivos CpG sin metilar internalizado
+TAB: **9.** Dectin-1 | **i)** Salida de potasio, ATP extracelular y cristales
+TAB: **10.** Proteína C reactiva | **j)** ADN en el citosol que acaba produciendo cGAMP
+TAB:  | **k)** Proteína del "motor" que mueve a muchas bacterias
+TAB:  | **l)** ARN de doble cadena dentro de un endosoma
+H2: 3.2 Mediador inflamatorio y efecto
+N: Cada opción puede usarse una vez, varias veces o ninguna.
+OPC: **Opciones:** **a)** Histamina · **b)** Bradicinina · **c)** PGE₂ · **d)** Tromboxano A₂ · **e)** Leucotrieno B₄ · **f)** Leucotrienos C₄/D₄/E₄ · **g)** PAF · **h)** Plasmina.
+TABH: Enunciado | Opción (escribe la letra)
+TAB: **1.** Sube el termostato del hipotálamo y produce fiebre |
+TAB: **2.** La libera el mastocito y dilata los vasos en segundos |
+TAB: **3.** Sale de la calicreína y produce dolor y permeabilidad |
+TAB: **4.** Producto de la COX que cierra los vasos y agrega plaquetas |
+TAB: **5.** Producto de la 5-LOX que atrae neutrófilos |
+TAB: **6.** Contraen el músculo liso bronquial |
+TAB: **7.** Se forma a partir del lyso-PAF por una acetiltransferasa |
+TAB: **8.** Degrada la fibrina cuando ya no hace falta |
+TAB: **9.** Actúa sobre las terminaciones nerviosas junto a la bradicinina para producir dolor |
+TAB: **10.** Agrega plaquetas y atrae eosinófilos (no sale de la COX ni de la LOX) |
+H2: 3.3 ¿Qué pasaría si…?
+N: 10 elementos y 12 opciones: sobran 2. Cada opción se usa una sola vez.
+TABH: Columna A | Columna B
+TAB: **1.** El macrófago recibe LPS pero no hay señal 2 | **a)** Resistencia a la insulina
+TAB: **2.** Falta la caspasa-1 | **b)** El hígado fabrica menos proteína C reactiva
+TAB: **3.** Falta la oxidasa del fagocito | **c)** Acumula pro-IL-1β, pero no la libera madura
+TAB: **4.** Falta C5aR1 en los neutrófilos | **d)** Baja la fiebre y el dolor
+TAB: **5.** Falta la PAD4 | **e)** El linfocito B no cambia de isotipo
+TAB: **6.** Se bloquea la ciclooxigenasa con un fármaco | **f)** Produce poco IFN-γ y el macrófago no se activa bien frente a micobacterias
+TAB: **7.** Se bloquea la IL-6 | **g)** Fagocita pero mata mal: no produce ROS
+TAB: **8.** Hay muchísimo TNF-α en toda la sangre | **h)** No hay IL-1β madura ni piroptosis
+TAB: **9.** La NK no recibe IL-12 | **i)** No se forma el MAC
+TAB: **10.** La JNK fosforila IRS-1 en serina | **j)** Llegan peor al foco atraídos por el complemento
+TAB:  | **k)** El neutrófilo no puede descondensar la cromatina para hacer NET
+TAB:  | **l)** Hipotensión, trombos y fallo multiorgánico
+H2: 3.4 ¿Innata, adaptativa o las dos?
+N: Cada opción puede usarse una vez, varias veces o ninguna.
+OPC: **Opciones:** **a)** Inmunidad innata · **b)** Inmunidad adaptativa · **c)** Las dos.
+TABH: Enunciado | Opción (escribe la letra)
+TAB: **1.** Responde en minutos u horas con receptores conservados |
+TAB: **2.** Tiene memoria inmunológica |
+TAB: **3.** Usa citocinas como moléculas solubles |
+TAB: **4.** Sus receptores se generan por recombinación y son enormemente diversos |
+TAB: **5.** La ejecutan fagocitos, DC, NK, mastocitos e ILC |
+TAB: **6.** Sus moléculas solubles incluyen el complemento y los péptidos antimicrobianos |
+TAB: **7.** Produce anticuerpos |
+TAB: **8.** Participan el epitelio y el endotelio |
+H2: 3.5 Órgano diana y efecto sistémico
+N: Cada opción puede usarse una vez, varias veces o ninguna.
+OPC: **Opciones:** **a)** Cerebro (hipotálamo) · **b)** Hígado · **c)** Médula ósea · **d)** Endotelio · **e)** Corazón y músculo liso vascular.
+TABH: Enunciado | Opción (escribe la letra)
+TAB: **1.** Fiebre por PGE₂ |
+TAB: **2.** Síntesis de PCR, MBL y fibrinógeno |
+TAB: **3.** Leucocitosis |
+TAB: **4.** Responde sobre todo a la IL-6 fabricando reactantes de fase aguda |
+TAB: **5.** Expresa factor tisular y forma trombos con exceso de TNF-α |
+TAB: **6.** El exceso de TNF-α reduce su contracción y baja la tensión |
+TAB: **7.** Su producto eleva la VSG |
+TAB: **8.** Expresa E-selectina, ICAM-1 y VCAM-1 en la inflamación local |
+
+H1: 4. PREGUNTAS TIPO TEST DE PRÁCTICA
+N: Preguntas de práctica basadas en los apuntes del Tema 18, del estilo "¿qué pasaría si…?". Respuesta y explicación debajo de cada una.
+P: **1. ¿Cuál de estos componentes forma parte de la barrera celular de la inmunidad innata?** a) Moco. b) Complemento. c) Células NK. d) Péptidos antimicrobianos. e) pH ácido.
+B: **Respuesta: c.** Moco, pH y péptidos son barrera mecánica y química; el complemento, barrera inflamatoria (apuntes 1.2).
+P: **2. ¿Qué es un DAMP?** a) Un receptor de la innata. b) Una molécula propia liberada por células dañadas, como el ATP extracelular. c) Un componente de la pared bacteriana. d) Un anticuerpo. e) Una citocina antiinflamatoria.
+B: **Respuesta: b.** Los PAMP son microbianos; los DAMP, señales de daño propio (apuntes 2.1).
+P: **3. ¿Qué receptor reconoce los β-glucanos de los hongos?** a) TLR4. b) TLR9. c) Dectin-1. d) NOD2. e) CR3.
+B: **Respuesta: c.** Es una lectina tipo C fagocítica (apuntes 2.2).
+P: **4. ¿Qué receptor fagocítico reconoce microbios opsonizados por complemento?** a) FcγR. b) CR1/CR3. c) TLR5. d) Receptor de manosa. e) RIG-I.
+B: **Respuesta: b.** El FcγR reconoce la IgG (apuntes 2.2).
+P: **5. ¿Dónde se localiza el TLR9?** a) Membrana plasmática. b) Endosoma. c) Citosol. d) Núcleo. e) Plasma.
+B: **Respuesta: b.** Reconoce ADN CpG del material internalizado, igual que TLR3 y TLR7/8 reconocen ARN (apuntes 2.3).
+P: **6. ¿Qué factores de transcripción encienden el programa antiviral de los PRR?** a) NF-κB y AP-1. b) IRF3 e IRF7. c) STAT6. d) GATA-3. e) FOXP3.
+B: **Respuesta: b.** Inducen IFN-α/β; NF-κB/AP-1 encienden el programa inflamatorio (apuntes 2.4).
+P: **7. ¿Qué dominio de un NLR se encarga de la oligomerización?** a) LRR. b) NACHT. c) CARD. d) TIR. e) PYD.
+B: **Respuesta: b.** LRR detecta; CARD/PYD/BIR deciden la salida (apuntes 2.5).
+P: **8. ¿Qué hace la caspasa-1 del inflamasoma?** a) Fosforila IRS-1. b) Corta pro-IL-1β, pro-IL-18 y gasdermina D. c) Activa NF-κB. d) Produce ROS. e) Fabrica prostaglandinas.
+B: **Respuesta: b.** De ahí salen la IL-1β y la IL-18 maduras y la piroptosis (apuntes 2.5).
+P: **9. ¿Qué PRR soluble activa la vía de las lectinas?** a) PCR. b) SAP. c) MBL. d) SP-D. e) TLR2.
+B: **Respuesta: c.** Igual que las ficolinas, mediante las MASP; la PCR activa C1q (apuntes 2.6).
+P: **10. ¿Qué receptor citosólico de ARN vírico señaliza por MAVS?** a) cGAS. b) RIG-I. c) NOD1. d) TLR3. e) AIM2.
+B: **Respuesta: b.** cGAS reconoce ADN y señaliza por cGAMP y STING (apuntes 2.7).
+P: **11. ¿Qué células destacan por producir interferones tipo I?** a) Mastocitos. b) Neutrófilos. c) Células dendríticas plasmacitoides. d) Linfocitos B. e) Eosinófilos.
+B: **Respuesta: c.** (apuntes 3.1).
+P: **12. ¿Qué circuito activa al macrófago frente a Mycobacterium tuberculosis en la respuesta temprana?** a) IL-4 → mastocito. b) IL-12 → NK → IFN-γ → macrófago. c) IL-10 → Treg. d) IgE → eosinófilo. e) TGF-β → epitelio.
+B: **Respuesta: b.** (apuntes 3.2).
+P: **13. ¿Cuál es la anafilotoxina más potente?** a) C3b. b) C4a. c) C3a. d) C5a. e) C5b.
+B: **Respuesta: d.** Actúa por C5aR1 (CD88) y atrae y activa fagocitos (apuntes 4.2).
+P: **14. ¿Qué mediador produce sobre todo calor y rubor?** a) Los que causan vasodilatación: histamina, NO y prostaglandinas. b) La plasmina. c) La IL-10. d) El fibrinógeno. e) La SAA.
+B: **Respuesta: a.** (apuntes 5.2).
+P: **15. ¿Qué moléculas del endotelio aparecen por acción de TNF-α e IL-1β?** a) E-selectina, ICAM-1 y VCAM-1. b) MHC-I solo. c) CD4. d) FcRn. e) pIgR.
+B: **Respuesta: a.** Permiten el rodamiento y la adhesión de los leucocitos (apuntes 5.2 y 5.3).
+P: **16. ¿Qué enzima participa en la descondensación de la cromatina durante la NETosis?** a) COX-2. b) PAD4. c) Caspasa-1. d) iNOS. e) Plasmina.
+B: **Respuesta: b.** Junto con la MPO y la elastasa (apuntes 5.4).
+P: **17. ¿Qué cascada plasmática genera bradicinina?** a) Coagulación. b) Fibrinólisis. c) Sistema de contacto (calicreína). d) Complemento. e) Vía de las lectinas.
+B: **Respuesta: c.** (apuntes 5.5).
+P: **18. La aspirina bloquea la ciclooxigenasa. ¿Qué mediadores deja de producir?** a) Leucotrienos. b) PAF. c) Prostaglandinas y tromboxano. d) Histamina. e) Bradicinina.
+B: **Respuesta: c.** Por eso baja la fiebre, el dolor y la agregación de plaquetas (apuntes 5.6).
+P: **19. ¿Qué citocina es la principal señal para que el hígado fabrique proteínas de fase aguda?** a) IL-4. b) IL-6. c) IL-10. d) IFN-γ. e) IL-17.
+B: **Respuesta: b.** Junto con IL-1 y TNF-α (apuntes 6.2).
+P: **20. ¿Cómo produce el TNF-α resistencia a la insulina?** a) Destruye el receptor de insulina. b) Activa JNK, que fosforila IRS-1 en serina y frena PI3K/Akt. c) Bloquea GLUT4 directamente. d) Aumenta la lipoproteína lipasa. e) Activa la caspasa-1.
+B: **Respuesta: b.** (apuntes 6.4).
+
+H1: SOLUCIONES DE LOS EJERCICIOS DE EMPAREJAMIENTO
+P: **3.1 Sensor y lo que detecta:** 1-a · 2-k · 3-l · 4-h · 5-c · 6-i · 7-d · 8-j · 9-e · 10-f. Sobran: b, g.
+P: **3.2 Mediador inflamatorio y efecto:** 1-c · 2-a · 3-b · 4-d · 5-e · 6-f · 7-g · 8-h · 9-c · 10-g.
+P: **3.3 ¿Qué pasaría si…?:** 1-c · 2-h · 3-g · 4-j · 5-k · 6-d · 7-b · 8-l · 9-f · 10-a. Sobran: e, i.
+P: **3.4 ¿Innata, adaptativa o las dos?:** 1-a · 2-b · 3-c · 4-b · 5-a · 6-a · 7-b · 8-a.
+P: **3.5 Órgano diana y efecto sistémico:** 1-a · 2-b · 3-c · 4-b · 5-d · 6-e · 7-b · 8-d.

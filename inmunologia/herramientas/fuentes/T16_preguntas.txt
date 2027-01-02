@@ -1,0 +1,179 @@
+# Fuente de "INMUNO T16 (preguntas de examen).pdf"
+T: TEMA 16 : PREGUNTAS DE EXAMEN RESUELTAS
+N: Fuentes: PREGUNTAS POR TEMAS 1 y 2 (PT1, PT2), recopilaciones de preguntas de exámenes anteriores. Este tema no aparece en los exámenes oficiales E19 y F21. Las respuestas salen de los apuntes del Tema 16 y tienen unas 300-350 palabras. El tercer test (3 de diciembre) tiene 30 preguntas tipo test (5 puntos), emparejamiento (2 puntos) y 3 preguntas de desarrollo por profesor, de las que se eligen 2 (1,5 puntos cada una). La AID como enzima y los pasos del cambio de isotipo ya están en las preguntas del Tema 8, así que aquí no se repiten.
+
+H1: 1. PREGUNTAS DE DESARROLLO QUE HAN CAÍDO
+H2: 1.1 Respuesta humoral timo-dependiente y timo-independiente (TI-1 y TI-2)
+X: Ha caído en: PT1 y PT2 (2 veces).
+N: En los apuntes: Tema 16, apartados 1.2, 4.1 a 4.3, 5.1 y 5.2.
+P: La activación del linfocito B depende de la naturaleza del antígeno. Los **antígenos timo-dependientes (TD)** son típicamente **proteínas**. El BCR reconoce el antígeno **nativo**, el linfocito B lo **internaliza**, lo procesa y presenta péptidos en su **MHC de clase II**. Después sube **CCR7** y migra hacia la zona T, mientras que el linfocito T CD4 activado sube **CXCR5** y se acerca al folículo, de modo que ambos se encuentran en la **frontera T-B**. Allí el TCR reconoce el péptido:MHC-II del linfocito B y el linfocito T le aporta **CD40L**, que se une al **CD40**, junto con **citocinas**. Una parte de los linfocitos B forma un **foco extrafolicular** de plasmáticas de vida corta que secretan IgM temprana; la otra forma el **centro germinal**, donde se produce la **maduración de la afinidad**, el **cambio de isotipo** y la **memoria**. Esta respuesta la hacen los **linfocitos B-2 foliculares**, es más lenta (7-10 días) y es la más refinada.
+P: Los **antígenos timo-independientes (TI)** activan al linfocito B **sin la ayuda del linfocito T**. Son **polisacáridos**, lípidos o ácidos nucleicos con **epítopos repetidos**. Los responden sobre todo los **linfocitos B-1**, que producen IgM natural, y los **linfocitos B de la zona marginal** del bazo. La respuesta es **rápida** (unos 3 días) y casi solo de **IgM**, con poca maduración de la afinidad y poca memoria.
+P: Hay dos tipos. Los **TI-1**, como el **LPS** de las gramnegativas, combinan la señal del BCR con la de un **TLR** (el TLR4). A dosis baja solo activan a los linfocitos B específicos, pero a **dosis alta** la señal del TLR domina y activan muchos linfocitos B a la vez, sea cual sea su BCR (**activación policlonal**). Los **TI-2**, como los **polisacáridos de la cápsula** bacteriana, tienen muchísimas copias del mismo epítopo y activan al linfocito B por **entrecruzamiento masivo del BCR**, sin actividad mitogénica. Por eso los polisacáridos solos no dan buena memoria; las **vacunas conjugadas** los unen a una proteína para que el linfocito B presente un péptido al linfocito T y la respuesta se convierta en timo-dependiente.
+N: Esquema para dibujar en el examen (para copiarlo a mano junto a la respuesta):
+IMG: inmunologia/herramientas/fuentes/fig_T16/04_ti1_ti2.png | | 15
+IMG: inmunologia/herramientas/fuentes/fig_T16/06_encuentro_tb.png | | 13
+
+H2: 1.2 Dos señales de activación del linfocito B con antígeno timo-dependiente y timo-independiente
+X: Ha caído en: PT2.
+N: En los apuntes: Tema 16, apartados 3.1, 3.2, 4.2 y 5.1.
+P: El linfocito B necesita dos señales para activarse por completo, y la **primera es siempre la misma**: el **antígeno unido al BCR**. El BCR reconoce el antígeno **nativo**, con su forma tridimensional, y si el antígeno es multivalente **entrecruza** varios BCR. La señal la transmiten al interior las cadenas **Igα e Igβ**, que acompañan al BCR y llevan motivos **ITAM**. Esta primera señal se puede amplificar con el **correceptor**: si el antígeno lleva pegado el fragmento del complemento **C3d**, se une a la vez al BCR y al receptor **CR2 (CD21)**, y el **CD19** de ese complejo amplifica la señal, de modo que **baja el umbral** y hace falta menos antígeno. Al recibirla, el linfocito B sube **Bcl-2** para sobrevivir, **MHC-II y B7** para presentar, los receptores de citocinas y **CCR7** para migrar hacia la zona T.
+P: La **segunda señal** depende del antígeno. Con un **antígeno timo-dependiente**, una proteína, la aporta un **linfocito T cooperador**. El linfocito B internaliza el antígeno y presenta sus péptidos en el **MHC de clase II**; el linfocito T CD4 que reconoce ese péptido le devuelve **CD40L**, que se une al **CD40** del linfocito B, y **citocinas**. Esta segunda señal induce la proliferación, el **centro germinal**, el **cambio de isotipo**, la maduración de la afinidad y la memoria. Es una cooperación **cognada**: el linfocito B y el T reconocen el mismo antígeno, aunque distintos epítopos.
+P: Con un **antígeno timo-independiente**, la segunda señal no la da un linfocito T. En los **TI-1**, como el **LPS**, la da un **receptor innato** del propio linfocito B, el **TLR4**; a dosis alta esta señal domina y la activación se vuelve policlonal. En los **TI-2**, como los polisacáridos de la cápsula, no hay una segunda señal distinta: la fuerza viene del **entrecruzamiento masivo** de muchísimos BCR a la vez, a veces potenciado por **factores de supervivencia** de la familia de BAFF o por el complemento. Sin la ayuda T, la respuesta es rápida pero casi solo de **IgM** y con poca memoria.
+N: Esquema para dibujar en el examen (para copiarlo a mano junto a la respuesta):
+IMG: inmunologia/herramientas/fuentes/fig_T16/03_activacion_b.png | | 14
+
+H2: 1.3 Papel de CD40L en la activación del linfocito B
+X: Ha caído en: PT2.
+N: En los apuntes: Tema 16, apartados 5.1 a 5.3, 6.1, 6.2 y 7.2.
+P: El **CD40L** es una molécula que expresa el **linfocito T CD4 activado** y que se une al **CD40**, presente en el linfocito B. Es la señal central de la **ayuda T** en la respuesta frente a antígenos **timo-dependientes**. Para que actúe, el linfocito B y el T tienen que encontrarse. El linfocito B que ha reconocido una proteína con su BCR la internaliza, presenta sus péptidos en el **MHC de clase II** y sube **CCR7**, de modo que migra hacia la zona T. El linfocito T activado sube **CXCR5** y se acerca al folículo. Se encuentran en la **frontera T-B**, donde el TCR reconoce el péptido:MHC-II y el linfocito T aporta **CD40L** y **citocinas**. Esta interacción es **cognada**, porque los dos reconocen el mismo antígeno.
+P: La señal CD40L-CD40 tiene varios efectos. Primero, induce la **proliferación** del linfocito B y su supervivencia, y permite que parte de los linfocitos formen un foco extrafolicular de plasmáticas que secretan IgM temprana y que otros vuelvan al folículo y formen el **centro germinal**. Segundo, en la **zona clara** del centro germinal es la señal de **selección**: los linfocitos B que capturan más antígeno de las **células dendríticas foliculares** presentan más péptido al **TFH** y reciben más **CD40L e IL-21**, así que sobreviven y proliferan, mientras que los que reciben poca ayuda mueren por apoptosis. Así se produce la **maduración de la afinidad**. Tercero, es **necesaria** para el **cambio de isotipo**: junto con las citocinas, permite que la AID actúe sobre las regiones S y que el linfocito pase de IgM a IgG, IgA o IgE. Las citocinas deciden a qué isotipo, pero sin CD40L el cambio no es eficaz.
+P: La importancia de esta molécula se ve cuando falta. Sin CD40L aparece el **síndrome de hiper-IgM**: el paciente tiene mucha IgM pero casi nada de IgG, IgA e IgE, porque sus linfocitos B no pueden cambiar de isotipo ni formar centros germinales, y por tanto tampoco desarrollan alta afinidad ni memoria. Las respuestas frente a antígenos timo-independientes, que no dependen del linfocito T, se conservan.
+N: Esquema para dibujar en el examen (para copiarlo a mano junto a la respuesta):
+IMG: inmunologia/herramientas/fuentes/fig_T16/06_encuentro_tb.png | | 14
+
+H1: 2. PREGUNTAS DE DESARROLLO PROBABLES (NO HAN CAÍDO, PERO SON LO CENTRAL DEL TEMA)
+N: No salen en las recopilaciones, pero son los procesos con más peso del tema.
+H2: 2.1 El centro germinal y la maduración de la afinidad
+N: En los apuntes: Tema 16, apartados 5.3, 6.1 y 6.2.
+P: El **centro germinal** se forma en el folículo cuando los linfocitos B que han recibido ayuda T en la frontera T-B vuelven a él, en unos **4-7 días**. Funciona como un **ciclo** entre dos zonas. En la **zona oscura**, los **centroblastos**, retenidos allí por **CXCR4** y la quimiocina CXCL12, **proliferan** intensamente. Mientras se dividen, la enzima **AID** introduce **hipermutación somática** en los genes V: actúa sobre el **ADN monocatenario** que aparece al transcribir el gen y convierte **citosina en uracilo**. La reparación de esa lesión es **propensa a error** y deja mutaciones, con una frecuencia de alrededor de una por cada mil nucleótidos y generación, sobre todo en las **CDR**, que contactan con el antígeno. Así cada célula hija tiene un BCR algo distinto: la zona oscura **genera variantes**, pero no las selecciona.
+P: Después los linfocitos bajan CXCR4, suben **CXCR5** y pasan a la **zona clara**, donde se llaman **centrocitos**. Allí la selección tiene **dos filtros**. El primero es **capturar antígeno** de las **células dendríticas foliculares (FDC)**, que lo guardan intacto en forma de inmunocomplejos; los linfocitos con mejor BCR capturan más. El segundo es **recibir ayuda del TFH**: el linfocito B presenta el antígeno capturado como péptido:MHC-II, y el TFH le da **CD40L e IL-21** si la interacción es suficiente. Mejor BCR significa más antígeno, más péptido presentado y más ayuda, y por tanto **supervivencia y proliferación**; los que capturan poco no reciben ayuda y mueren por **apoptosis**.
+P: Los seleccionados **vuelven a la zona oscura** para otra ronda de proliferación y mutación, o **salen** como **células plasmáticas de larga vida** o **linfocitos B de memoria**. Cada ronda enriquece la población en clones de mayor afinidad: eso es la **maduración de la afinidad**, que es **mutación más selección**. La selección es **indirecta**, porque depende de la capacidad de competir por el antígeno y por la ayuda T, y la AID no produce directamente alta afinidad: solo crea la diversidad sobre la que actúa la selección. En el centro germinal también se produce el **cambio de isotipo**.
+N: Esquema para dibujar en el examen (para copiarlo a mano junto a la respuesta):
+IMG: inmunologia/herramientas/fuentes/fig_T16/07_centro_germinal.png | | 14
+
+H2: 2.2 Funciones efectoras de los anticuerpos
+N: En los apuntes: Tema 16, apartados 9.1 a 9.7.
+P: Un anticuerpo tiene dos partes con funciones distintas: la **región variable (Fab)** se une al antígeno y la **región constante (Fc)** decide con qué receptor, célula o sistema soluble se conecta. Por eso, con la misma unión al antígeno, el resultado depende del **isotipo**.
+P: La **neutralización** es una función directa del **Fab**: el anticuerpo se une a la estructura que un virus o una toxina necesitan para unirse a su receptor o entrar en la célula y la bloquea, sin necesidad de receptores Fc ni complemento. La **IgG** neutraliza en los líquidos extracelulares y la **IgA** en las mucosas; así funcionan las vacunas de **toxoides** como la de la difteria o el tétanos.
+P: La **opsonización** consiste en marcar al microbio para el fagocito. La **IgG** lo recubre dejando los Fc hacia fuera; los macrófagos y neutrófilos los reconocen con sus **receptores Fcγ**, cuyo entrecruzamiento activa la fagocitosis, y el microbio se destruye en el **fagolisosoma**. Si además lleva **C3b**, la fagocitosis es más eficaz.
+P: En la **citotoxicidad celular dependiente de anticuerpos (ADCC)**, la IgG se une a una célula infectada o tumoral y la **NK** reconoce los Fc con su receptor **CD16**. Como CD16 tiene baja afinidad por la IgG libre, solo se activa cuando muchas IgG están juntas sobre la diana; entonces la NK libera **perforina y granzimas** y la célula muere por **apoptosis**.
+P: La **IgM y la IgG** unidas a una superficie también activan la **vía clásica del complemento** a través de **C1q**: el **C3b** opsoniza, el **C3a y el C5a** inflaman y el complejo de ataque a la membrana puede lisar la célula.
+P: Por último, la **IgE** se une con alta afinidad al **FcεRI** de los **mastocitos** antes de que llegue el antígeno. Cuando un antígeno multivalente **entrecruza** varias IgE, el mastocito **degranula** y libera **histamina**. Este mecanismo, junto con los eosinófilos, defiende frente a los **helmintos**, pero también es la base de la **alergia**.
+N: Esquema para dibujar en el examen (para copiarlo a mano junto a la respuesta):
+IMG: inmunologia/herramientas/fuentes/fig_T16/12_funciones_efectoras.png | | 15
+
+H1: 3. PREGUNTAS DE EMPAREJAMIENTO (FORMATO DEL TERCER TEST)
+N: Ejercicios con el nivel de un examen de 2 puntos: descripciones indirectas en vez de nombres, opciones que sobran y opciones que se repiten. Las soluciones están al final del documento.
+H2: 3.1 Molécula y lo que hace en la respuesta B
+N: 11 elementos y 13 opciones: sobran 2. Cada opción se usa una sola vez.
+TABH: Columna A | Columna B
+TAB: **1.** CD40L | **a)** Une el fragmento del complemento que lleva pegado el antígeno
+TAB: **2.** CR2 (CD21) | **b)** Mantiene al centroblasto en la zona oscura
+TAB: **3.** CD19 | **c)** Su falta deja mucha IgM y casi nada de los demás isotipos
+TAB: **4.** CXCR5 | **d)** Lleva al linfocito B recién activado hacia la zona T
+TAB: **5.** CCR7 | **e)** Convierte citosinas en uracilos en el ADN monocatenario
+TAB: **6.** CXCR4 | **f)** Amplifica la señal del BCR y baja el umbral de activación
+TAB: **7.** AID | **g)** La sube el T CD4 que se convierte en TFH para ir al folículo
+TAB: **8.** BLIMP-1 | **h)** Apaga el programa del centro germinal y compromete con el destino plasmático
+TAB: **9.** XBP1 | **i)** Amplía el retículo y el Golgi para fabricar y exportar anticuerpo
+TAB: **10.** BCL-6 | **j)** En el T dirige el programa TFH; en el B mantiene el estado del centro germinal
+TAB: **11.** ICOS | **k)** Estabiliza la cooperación entre el TFH y el B al unirse a su ligando en el B
+TAB:  | **l)** Receptor de alta afinidad que arma al mastocito
+TAB:  | **m)** Transporta la IgG a través de la placenta
+H2: 3.2 ¿T-dependiente, TI-1 o TI-2?
+N: Cada opción puede usarse una vez, varias veces o ninguna.
+OPC: **Opciones:** **a)** Timo-dependiente · **b)** Timo-independiente tipo 1 (TI-1) · **c)** Timo-independiente tipo 2 (TI-2) · **d)** Las dos timo-independientes.
+TABH: Enunciado | Opción (escribe la letra)
+TAB: **1.** El LPS de una bacteria gramnegativa |
+TAB: **2.** El polisacárido de la cápsula de un neumococo, solo |
+TAB: **3.** El mismo polisacárido unido a una proteína transportadora |
+TAB: **4.** A dosis alta activa muchos linfocitos B distintos, sea cual sea su BCR |
+TAB: **5.** La respuesta pasa por el centro germinal y deja memoria robusta |
+TAB: **6.** Muchísimas copias del mismo epítopo enganchan muchos BCR a la vez, sin actividad mitogénica |
+TAB: **7.** Respuesta rápida, casi solo IgM y con poca maduración de la afinidad |
+TAB: **8.** El linfocito B necesita presentar un péptido en el MHC-II |
+TAB: **9.** La señal del BCR se suma a la de un receptor innato del propio B |
+TAB: **10.** La forman los linfocitos B-2 foliculares y tarda 7-10 días |
+H2: 3.3 ¿Qué pasaría si…?
+N: 10 elementos y 12 opciones: sobran 2. Cada opción se usa una sola vez.
+TABH: Columna A | Columna B
+TAB: **1.** El antígeno no lleva C3d | **a)** No hay cambio de isotipo: síndrome de hiper-IgM
+TAB: **2.** Falta CD40L | **b)** Hace falta más antígeno para activar al linfocito B
+TAB: **3.** Falta AID | **c)** Los linfocitos B se quedan en el folículo y no se encuentran con el T
+TAB: **4.** El linfocito B activado no puede subir CCR7 | **d)** No hay hipermutación ni cambio de isotipo
+TAB: **5.** El centrocito captura muy poco antígeno de las FDC | **e)** Recibe poca ayuda del TFH y muere por apoptosis
+TAB: **6.** No se induce BLIMP-1 | **f)** El linfocito no deja de ser un B de centro germinal ni se hace plasmático
+TAB: **7.** La célula plasmática usa el sitio de poli(A) distal | **g)** La IgG no llega bien al feto
+TAB: **8.** La NK no tiene CD16 | **h)** La Ig queda anclada como receptor en vez de secretarse
+TAB: **9.** La IgE no puede ser entrecruzada por el antígeno | **i)** No hay ADCC, aunque la NK sigue pudiendo matar por otras vías
+TAB: **10.** Se vacuna a un niño con un polisacárido sin conjugar | **j)** El mastocito armado no degranula
+TAB:  | **k)** Respuesta pobre de IgM, sin buena memoria
+TAB:  | **l)** La IgA no cruza el epitelio de las mucosas
+H2: 3.4 Linfocito B y respuesta
+N: Cada opción puede usarse una vez, varias veces o ninguna.
+OPC: **Opciones:** **a)** B-1 · **b)** B de zona marginal · **c)** B-2 folicular · **d)** Célula plasmática de vida corta · **e)** Célula plasmática de larga vida · **f)** Linfocito B de memoria.
+TABH: Enunciado | Opción (escribe la letra)
+TAB: **1.** Origen fetal, se autorrenueva y fabrica IgM natural |
+TAB: **2.** Captura antígenos de la sangre en el bazo y responde en unos 3 días |
+TAB: **3.** Hace la respuesta con TFH, centro germinal y todos los isotipos |
+TAB: **4.** Sale del foco extrafolicular y secreta IgM temprana |
+TAB: **5.** Se asienta en la médula ósea gracias a CXCR4 y mantiene el anticuerpo basal |
+TAB: **6.** Explica la menor latencia de la respuesta secundaria |
+TAB: **7.** El subtipo más conocido es CD5+ |
+TAB: **8.** Transporta inmunocomplejos con C3d hacia las FDC de la pulpa blanca |
+TAB: **9.** Puede volver a entrar en un centro germinal nuevo y seguir madurando |
+TAB: **10.** Expresa mucho BLIMP-1 y XBP1 y ya no expresa PAX5 (dos opciones posibles) |
+H2: 3.5 Función efectora y lo que la define
+N: 9 elementos y 11 opciones: sobran 2. Cada opción se usa una sola vez.
+TABH: Columna A | Columna B
+TAB: **1.** Neutralización | **a)** La NK reconoce los Fc agrupados con un receptor de baja afinidad
+TAB: **2.** Opsonización | **b)** Basta el Fab; el patógeno sigue ahí pero no puede hacer daño
+TAB: **3.** ADCC | **c)** El fagocito agarra los Fc y encierra al microbio en un fagosoma
+TAB: **4.** Vía clásica del complemento | **d)** C1q se une a los Fc de anticuerpos pegados a una superficie
+TAB: **5.** IgE y mastocito | **e)** El receptor de alta afinidad se carga antes de que llegue el antígeno
+TAB: **6.** IgM | **f)** Pentámero con mucha avidez, domina la primera respuesta
+TAB: **7.** IgG | **g)** Principal isotipo sistémico; el FcRn alarga su vida media
+TAB: **8.** IgA | **h)** Cruza el epitelio con el pIgR y protege la luz con poca inflamación
+TAB: **9.** IgD | **i)** Acompaña a la IgM como receptor del B virgen
+TAB:  | **j)** El T CD8 reconoce el péptido en el MHC de clase I
+TAB:  | **k)** Atraviesa la barrera hematoencefálica para proteger el cerebro
+
+H1: 4. PREGUNTAS TIPO TEST DE PRÁCTICA
+N: Preguntas de práctica basadas en los apuntes del Tema 16, del estilo "¿qué pasaría si…?". Respuesta y explicación debajo de cada una.
+P: **1. ¿Qué reconoce el BCR del linfocito B virgen?** a) Un péptido presentado en el MHC-II. b) El antígeno nativo, con su forma tridimensional. c) Un péptido presentado en el MHC-I. d) Solo antígenos procesados por las FDC. e) Solo polisacáridos.
+B: **Respuesta: b.** El B reconoce antígeno nativo (epítopos conformacionales); el T reconoce péptido en el MHC (apuntes 1.2 y 2.1).
+P: **2. Un antígeno grande, como un inmunocomplejo, llega al seno subcapsular del ganglio. ¿Qué le pasa?** a) Difunde por los conductos hasta el folículo. b) Lo degrada por completo un macrófago. c) Lo retiene un macrófago del seno que casi no lo degrada y lo pasa a las FDC. d) Lo presenta una dendrítica en el MHC-II al B. e) Sale por la linfa eferente.
+B: **Respuesta: c.** Los pequeños van por los conductos; los grandes, por los macrófagos del seno, que conservan la forma nativa (apuntes 2.1).
+P: **3. ¿Por qué un antígeno con C3d activa al linfocito B con menos cantidad?** a) Porque C3d activa un TLR. b) Porque C3d une a la vez el BCR y CR2, y CD19 amplifica la señal. c) Porque C3d sustituye al linfocito T. d) Porque C3d hace que el B secrete IgE. e) Porque C3d bloquea el BCR.
+B: **Respuesta: b.** El correceptor CR2-CD19 baja el umbral de activación (apuntes 3.1).
+P: **4. ¿Qué molécula sube el linfocito B recién activado para migrar hacia la zona T?** a) CXCR5. b) CXCR4. c) CCR7. d) CD19. e) S1PR1.
+B: **Respuesta: c.** CCR7 sigue CCL19 y CCL21 de la zona T; CXCR5 es la del folículo, que baja (apuntes 3.2 y 5.1).
+P: **5. El LPS a dosis muy alta activa linfocitos B con BCR muy distintos. ¿Cómo se llama esto?** a) Selección clonal. b) Activación policlonal. c) Cooperación cognada. d) Maduración de la afinidad. e) Tolerancia.
+B: **Respuesta: b.** A dosis alta domina la señal del TLR4 y el LPS actúa como mitógeno (apuntes 4.2).
+P: **6. ¿Por qué una vacuna con solo el polisacárido de la cápsula protege mal a un niño pequeño?** a) Porque los polisacáridos no se unen al BCR. b) Porque es TI-2: sin ayuda T da casi solo IgM y poca memoria. c) Porque es TI-1 y activa el TLR4. d) Porque los niños no tienen linfocitos B. e) Porque el polisacárido se presenta en el MHC-I.
+B: **Respuesta: b.** Por eso se conjuga con una proteína: el B presenta un péptido de la proteína al T y la respuesta pasa a ser TD (apuntes 4.2 y 4.3).
+P: **7. En una vacuna conjugada, ¿qué reconoce el linfocito T?** a) El polisacárido. b) Un péptido de la proteína transportadora en el MHC-II del B. c) El BCR del linfocito B. d) El C3d. e) El LPS.
+B: **Respuesta: b.** El B ve el polisacárido y el T ve la proteína: reconocimiento encadenado del mismo conjugado (apuntes 4.3).
+P: **8. ¿Qué factor de transcripción dirige el programa TFH?** a) T-bet. b) GATA-3. c) BCL-6. d) BLIMP-1. e) XBP1.
+B: **Respuesta: c.** BCL-6 sube CXCR5. BLIMP-1 hace lo contrario en el B: lo saca del centro germinal (apuntes 5.3 y 8.1).
+P: **9. ¿Qué ocurre en la zona oscura del centro germinal?** a) Los centrocitos compiten por el antígeno de las FDC. b) Los centroblastos proliferan y la AID introduce hipermutación. c) Los linfocitos B presentan al TFH. d) Se secretan los anticuerpos. e) Se forma el foco extrafolicular.
+B: **Respuesta: b.** La zona oscura genera variantes; la clara selecciona (apuntes 6.1).
+P: **10. Un centrocito tiene un BCR que, tras mutar, se une peor al antígeno. ¿Qué le pasa?** a) La AID lo corrige. b) Captura menos antígeno, recibe poca ayuda del TFH y muere por apoptosis. c) Se convierte en célula plasmática de larga vida. d) Cambia de isotipo para compensar. e) Se convierte en TFH.
+B: **Respuesta: b.** La selección es indirecta: depende de competir por el antígeno y por la ayuda T (apuntes 6.2).
+P: **11. ¿Qué afirmación sobre la AID es correcta?** a) Produce directamente anticuerpos de alta afinidad. b) Actúa sobre el ADN bicatenario. c) Crea variantes al convertir C en U; la afinidad la da la selección. d) Solo actúa en la médula ósea. e) También muta el TCR.
+B: **Respuesta: c.** La maduración de la afinidad es mutación más selección (apuntes 6.2).
+P: **12. Tras el cambio de isotipo de IgM a IgE, ¿qué se mantiene?** a) La región constante. b) El VDJ y, por tanto, la especificidad. c) La función efectora. d) El ADN entre Sμ y Sε. e) Nada.
+B: **Respuesta: b.** Cambia la región C y la función; el ADN intermedio se pierde (apuntes 7.1).
+P: **13. Un niño tiene mucha IgM y casi nada de IgG, IgA e IgE, y no forma centros germinales. ¿Qué es lo más probable que le falte?** a) CD19. b) CD40L. c) BLIMP-1. d) CR2. e) FcεRI.
+B: **Respuesta: b.** Es el síndrome de hiper-IgM (apuntes 7.2).
+P: **14. ¿Cómo coexpresa IgM e IgD el linfocito B virgen?** a) Por cambio de isotipo. b) Por hipermutación. c) Por procesamiento alternativo del ARN. d) Por dos reordenamientos VDJ distintos. e) Porque la IgD viene de otro clon.
+B: **Respuesta: c.** No hay recombinación; por eso no es cambio de isotipo (apuntes 7.2).
+P: **15. ¿Qué hace BLIMP-1?** a) Mantiene el estado de centro germinal. b) Reprime BCL-6 y PAX5 y compromete al B con el destino plasmático. c) Amplía el retículo endoplásmico directamente. d) Sube CXCR5. e) Activa la AID.
+B: **Respuesta: b.** Quien amplía el retículo y el Golgi es XBP1 (apuntes 8.1).
+P: **16. ¿Qué decide que una Ig sea BCR o anticuerpo secretado?** a) Un nuevo reordenamiento VDJ. b) El cambio de isotipo. c) El sitio de poliadenilación y el splicing de los exones M1 y M2. d) La AID. e) La hipermutación.
+B: **Respuesta: c.** Poli(A) distal con M1/M2 → membrana; proximal → secretada. No cambian ni especificidad ni isotipo (apuntes 8.2).
+P: **17. ¿Cuál NO es una característica de la respuesta secundaria frente a la primaria?** a) Menos latencia. b) Más cantidad de anticuerpo. c) Más afinidad. d) Más IgG. e) Solo IgM.
+B: **Respuesta: e.** Predomina la IgG, aunque también existe memoria IgM (apuntes 8.3).
+P: **18. ¿Qué función efectora NO necesita la región Fc?** a) Opsonización. b) ADCC. c) Neutralización. d) Activación del complemento. e) Degranulación del mastocito.
+B: **Respuesta: c.** La neutralización es directa del Fab (apuntes 9.2).
+P: **19. ¿Por qué la IgG libre en el plasma no activa continuamente a las NK?** a) Porque la NK no tiene receptores Fc. b) Porque CD16 tiene baja afinidad y solo se activa con muchas IgG agrupadas sobre una diana. c) Porque la IgG libre está unida a C1q. d) Porque las NK solo reconocen IgE. e) Porque la IgG libre no tiene Fc.
+B: **Respuesta: b.** Hace falta el entrecruzamiento de varios CD16 (apuntes 9.4).
+P: **20. Un mastocito lleva IgE unida desde hace días y no ha degranulado. ¿Qué falta?** a) Más IgE libre. b) Un antígeno multivalente que entrecruce varias IgE. c) CD40L. d) C3d. e) La AID.
+B: **Respuesta: b.** La señal clave es el entrecruzamiento del FcεRI, no la IgE libre (apuntes 9.6).
+
+H1: SOLUCIONES DE LOS EJERCICIOS DE EMPAREJAMIENTO
+P: **3.1 Molécula y lo que hace en la respuesta B:** 1-c · 2-a · 3-f · 4-g · 5-d · 6-b · 7-e · 8-h · 9-i · 10-j · 11-k. Sobran: l, m.
+P: **3.2 ¿T-dependiente, TI-1 o TI-2?:** 1-b · 2-c · 3-a · 4-b · 5-a · 6-c · 7-d · 8-a · 9-b · 10-a.
+P: **3.3 ¿Qué pasaría si…?:** 1-b · 2-a · 3-d · 4-c · 5-e · 6-f · 7-h · 8-i · 9-j · 10-k. Sobran: g, l.
+P: **3.4 Linfocito B y respuesta:** 1-a · 2-b · 3-c · 4-d · 5-e · 6-f · 7-a · 8-b · 9-f · 10-d o e.
+P: **3.5 Función efectora y lo que la define:** 1-b · 2-c · 3-a · 4-d · 5-e · 6-f · 7-g · 8-h · 9-i. Sobran: j, k.

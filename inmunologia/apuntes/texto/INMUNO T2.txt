@@ -1,0 +1,621 @@
+TEMA 2 : CÉLULAS DEL SISTEMA INMUNE
+
+1. LOCALIZACIÓN CÉLULAS S.I
+
+El S.I debe ser capaz de advertir la presencia de cualquier agente extraño,que puede
+entrar por vía oral, respiratoria, urogenital y también la piel cuando se rompe. Todos ellos
+están vigilados por el S.I. Para lograrlo, las células del S.I se distribuyen de tres maneras:
+
+-Circulando en sangre y en la linfa: igual que hay circulación sanguínea, hay circulación
+linfática, y por ambas viajan las células inmunitarias.
+
+-Formando grupos en órganos linfoides: en nódulos linfáticos, mucosas, e incluso el
+hueso, cuya médula ósea es un órganos linfoide primario, porque es donde se generan las
+células.
+
+-Dispersas en casi todos los tejidos: prácticamente en cualquier tejido hay células del S.I
+
+
+
+
+2.HEMATOPOYESIS
+
+El proceso por el que se forman todas las células sanguíneas, incluidas las inmunitarias, se
+llama hematopoyesis.
+
+
+
+
+Durante el desarrollo fetal, la hematopoyesis va cambiando de sitio. En las primeras
+semanas ocurre en los islotes sanguíneos del saco vitelino. Al tercer mes ya deja de
+producir células.
+
+
+
+1
+Entonces la producción pasa al hígado y al bazo . A partir de los 4 meses de gestación se
+empiezan a producir en la médula ósea. Mientras la médula sube, el hígado y el bazo
+bajan, esto se denomina el paso de un origen fetal a un origen medular.
+
+En el adulto, la médula ósea es el principal órgano hematopoyético. A partir de los 20
+años, los huesos largos como fémur y tibia dejan de producir casi nada, en cambio las
+vértebras, pelvis, esternón, costillas y cráneo siguen produciendo hasta el
+envejecimiento.
+
+Además, los nódulos linfáticos empiezan a los 4 meses de gestación, suben y una vez
+alcanzan su nivel se mantienen constantes durante toda la vida.
+
+
+
+
+Célula madre hematopoyética
+
+Todo empieza con la célula madre hematopoyética, pluripotente (o multipotente),
+localizada principalmente en la médula ósea y a partir de ellas se generan todas las células
+sanguíneas.
+
+Esta célula madre da lugar al progenitor linfoide común y al progenitor mieloide
+común.
+
+A partir de cada uno se van diferenciando distintos linajes, no solo células inmunitarias, si
+no también otros progenitores como el de megacariocitos/eritrocitos, del que obtenemos
+los eritrocitos y megacariocitos que a su vez dan plaquetas. Es decir, de aquí sale toda
+la sangre.
+
+
+
+
+2
+Línea mieloide
+
+El progenitor mieloide común se diferencia a su vez en otro progenitor, el progenitor
+granulocito-macrófago, de él salen los grandes grupos: por un lado los granulocitos
+(neutrófilos, eosinófilos, basófilos y también los mastocitos o células cebadas).
+
+Del mastocito se dice que su precursor no se conoce del todo bien. Por otro lado, los
+monocitos, que estos se generan en la médula ósea y pasan al torrente sanguíneo, donde
+circulan con ese fenotipo de monocito. Cuando se activan y migran a los tejidos buscando
+células infectadas, se diferencian en macrófagos, aunque también existen macrófagos
+tisulares residentes, que no vienen de monocitos circulantes, se verán más adelante.
+
+Las células dendríticas son la mayoría de origen mieloide, pero hay un subtipo que es de
+origen linfoide, la célula dendrítica plasmocitoide (pDC)
+
+
+la célula dendrítica aparece primero como inmadura. Es inmadura porque todavía no ha
+tenido contacto con el antígeno. Cuando lo capta y lo endocita, madura: cambia su
+morfología y migra para presentar ese antígeno. Esta idea de inmadura → madura la
+vamos a repetir mucho.
+
+
+
+
+3
+Línea linfoide
+
+Del progenitor linfoide derivan los linfocitos T, B y las células NK.
+
+Los linfocitos B se generan y maduran en la médula ósea, en cambio, los precursores de
+los linfocitos T (pre-T) migran desde la médula hasta el timo y allí terminan su
+diferenciación y maduración hacia los distintos tipos de linfocitos T.
+
+Una vez activados (T y B) los B se diferencian en células plasmáticas , que son las que
+producen los anticuerpos, y los T se convierten en linfocitos T activados. Las NK cuando
+encuentran su diana se activan y liberan gránulos. Las NK son linfocitos, pero
+pertenecen a la inmunidad innata, no a la adaptativa como los T y B.
+
+A las NK las llamamos citolíticas y a los linfocitos T CD8 los llamamos citotóxicos, ya que
+estos eliminan células infectadas o tumorales después de que una célula dendrítica les
+haya presentado el antígeno, en cambio, las NK usan otro mecanismo de reconocimiento.
+Sin embargo, las moléculas efectoras con las que matan son muy parecidas.
+
+
+
+
+4
+Citoquinas hematopoyéticas
+
+La diferenciación de las células de la sangre está dirigida por citoquinas
+hematopoyéticas. Las principales son el SCF, el Flt3L, los factores estimuladores de
+colonias (G-CSF, M-CSF y GM-CSF) y la IL-7. Esta es clave para la formación de los
+linfocitos T y B, y la producen las células del estroma de la médula ósea.
+
+La hematopoyesis aumenta durante la inflamación o la infección.
+
+
+
+
+Leucocitos en sangre
+
+Orden de abundancia de los leucocitos en sangre: neutrófilos, linfocitos, monocitos,
+eosinófilos y basófilos.
+
+Los neutrófilos suponen el 50–70 % de los leucocitos y los linfocitos el 20–40 %.
+
+En el COVID-19, muchos pacientes tenían neutrofilia (demasiados neutrófilos), que
+llegaban al 60–80 %. En el VIH, el virus destruye los linfocitos T CD4 y el porcentaje de
+linfocitos baja; por debajo del 20 % "ya es preocupante". Y cuando el médico os pide el
+recuento de estas células en un análisis, es para orientar el diagnóstico: por ejemplo,
+eosinófilos y basófilos altos sugieren infección por parásitos u hongos.
+
+
+
+
+5
+El tamaño de las células se mide en micrómetros (µm).Los mastocitos están entre las
+células más grandes (unos 20–30 µm) y los linfocitos son los más pequeños (unos 8–12
+µm). Además, muchas células aumentan de tamaño al activarse.
+
+
+
+
+3.CÉLULAS FAGOCÍTICAS Y SECRETORAS
+
+Células fagocíticas
+
+Las células fagocíticas son las que fagocitan: se "tragan" al microbio y lo destruyen
+dentro de ellas. Las principales son los macrófagos y los neutrófilos, y las dos vienen del
+progenitor mieloide. También están las células dendríticas.
+
+Fagocitan los patógenos y los destruyen dentro de vesículas llamadas fagolisosomas. Y no
+solo se tragan microbios: también restos de células muertas y células tumorales.
+
+La diferencia entre macrófago y neutrófilo es que el macrófago, además de comer,
+presenta antígenos (enseña trozos del microbio a los linfocitos T). Recordad las tres
+células presentadoras de antígeno: macrófagos, linfocitos B y células dendríticas. La
+célula dendrítica inmadura capta el microbio, madura y entonces se lo presenta a los
+linfocitos T.
+
+
+
+
+6
+Células secretoras
+
+Los granulocitos secretores (eosinófilos, basófilos y mastocitos) proceden del
+progenitor mieloide. Al activarse liberan el contenido de sus gránulos, que contienen
+mediadores inflamatorios como la histamina y las prostaglandinas.
+
+Se activan a través de los anticuerpos. Estas células tienen unos receptores llamados
+receptores Fc que se pegan al tronco del anticuerpo (la región constante).
+
+El eosinófilo mata parásitos, el basófilo actúa contra parásitos y en las alergias, y el
+mastocito libera histamina.
+
+
+
+
+7
+4.GRANULOCITOS
+
+Los granulocitos se distinguen al microscopio por sus gránulos y por la forma de su
+núcleo. Para verlos se usa una tinción, que es teñir las células con colorantes. La de la foto
+es la tinción de Wright-Giemsa. Con ella, los gránulos del eosinófilo se ven rojos y los del
+basófilo, azules. El neutrófilo tiene los gránulos finos y con varios lóbulos y poco teñidos,
+mientras que el eosinófilo (tiene dos lóbulos) y el basófilo los tienen grandes.
+
+Los mastocitos también son granulocitos y se sitúan junto a los vasos sanguíneos.
+
+
+
+
+Neutrófilo
+
+El neutrófilo es el leucocito más abundante de la sangre, se forma en la médula ósea por
+acción del G-CSF y mide 12–15 µm.
+
+Es un leucocito polimorfonuclear, con el núcleo dividido en 3 a 5 lóbulos, y su función
+principal es la fagocitosis, teniéndose que activar primero.
+
+Sus gránulos son de dos tipos. Los específicos (o secundarios) tienen lisozima,
+colagenasa y elastasa, que son enzimas que rompen bacterias y tejidos. Los azurófilos (o
+primarios) tienen defensinas y catelicidinas, que son péptidos antimicrobianos.
+
+
+
+
+8
+Mastocito o célula cebada
+
+El mastocito o célula cebada se localiza en la piel, las mucosas y junto a los vasos
+sanguíneos y los nervios. Mide entre 8-20um
+
+Expresa receptores de alta afinidad para la IgE, siendo útil para participar en la defensa
+frente a helmintos y en las reacciones alérgicas, teniéndose que activar para liberar sus
+gránulos.
+
+Sus gránulos contienen histamina, proteoglucanos, enzimas, TNF y prostaglandinas,
+que aumentan la permeabilidad vascular y el flujo sanguíneo.
+
+
+
+
+Basófilo
+
+Es similar al mastocito pero circula por la sangre, mientras que el mastocito vive en
+tejidos. . Mide unos 10 µm, tiene el núcleo con dos lóbulos, se fabrica en la médula ósea y
+es el leucocito menos abundante (un 1 % de los de la sangre).
+
+Se tiñe con colorantes básicos (azul de metileno) y no es fagocítico. Igual que el
+mastocito, tiene receptores de alta afinidad para la IgE, y cuando se activa libera
+mediadores inflamatorios en la sangre. Por eso participa en las alergias.
+
+
+
+
+9
+Eosinófilo
+
+Mide unos 9–12 µm y tiene el núcleo con dos lóbulos. Está en la sangre, pero también en
+las mucosas de las vías respiratoria, digestiva y genitourinaria. Se fabrica en la médula
+ósea gracias al GM-CSF, y la IL-3 y la IL-5 estimulan su formación y activación.
+
+El eosinófilo se llama así porque se tiñe con la eosina, un colorante ácido que deja sus
+gránulos rojos.
+
+Tiene actividad fagocítica frente a parásitos, y sus gránulos contienen enzimas lesivas
+para la pared del parásito que también pueden dañar los tejidos.
+
+
+
+
+10
+5.SISTEMA MONOCITO-MACRÓFAGO
+
+Monocitos y macrófagos
+
+El monocito es una célula que circula por la sangre. Cuando se activa, sale de la sangre
+y entra en un tejido, y allí se transforma en macrófago (literalmente "gran comedor"). A
+esto lo llamamos sistema monocito-macrofágico, porque es la misma célula en dos fases:
+monocito en la sangre y macrófago en el tejido.
+
+Existen macrófagos residentes propios de cada tejido: la microglía (sistema nervioso
+central), las células de Kupffer (hígado), los macrófagos alveolares (pulmón) y los
+osteoclastos (hueso).
+
+
+
+
+Origen de los macrófagos
+
+Hay dos orígenes distintos. Los macrófagos residentes se forman antes de nacer, a partir
+de células del saco vitelino, el hígado y el bazo del feto, y se quedan en su tejido toda la
+vida. En cambio, los que vienen de monocitos llegan al tejido cuando hay un problema
+(una infección, un tumor) y allí se transforman. Estos también son macrófagos del tejido,
+pero no son residentes, porque han venido "de visita". Todo este proceso lo dirige el
+M-CSF.
+
+
+
+
+11
+Morfología de los fagocitos mononucleares
+
+Los fagocitos mononucleares tienen un solo núcleo. El monocito mide 10–15 µm y su
+núcleo tiene forma de riñón.
+
+Su citoplasma contiene lisosomas, vacuolas fagocíticas y filamentos del citoesqueleto,
+que facilitan la fagocitosis.
+
+Cuando se activa y se convierte en macrófago activado, la célula crece y aparecen
+muchas más vacuolas y vesículas. También explicó el término blasto: el precursor del
+monocito se llama monoblasto, y "blasto" indica una célula grande y joven que se está
+dividiendo. Por último, los monocitos son heterogéneos: hay varios subgrupos, que se
+distinguen por las moléculas de su superficie, como veremos ahora.
+
+
+
+
+Clusters de diferenciación CD
+
+Los clústeres de diferenciación (CD) son moléculas de la superficie celular que se
+numeran por orden de descubrimiento y se identificaron gracias a los anticuerpos
+monoclonales ( los del Tema 1), que se pegan a cada CD concreto.
+
+Sirven para clasificar las células. Por ejemplo, el CD3 identifica a los linfocitos T y el CD19
+a los linfocitos B. Y en los análisis clínicos también sirven para saber el estado de la
+célula: si está activada o en reposo, si es virgen, efectora o de memoria. Por eso a los CD
+también se les llama marcadores de superficie.
+
+
+
+
+12
+Tipos de monocitos
+
+En humanos se distinguen con dos marcadores, CD14 y CD16. Los clásicos tienen mucho
+CD14 y nada de CD16, son la inmensa mayoría (en torno al 90 %) y viven solo un día. Los
+intermedios tienen mucho CD14 y algo de CD16, son pocos (2–8 %) y son los más
+inflamatorios. Los no clásicos tienen poco CD14 y mucho CD16 y son los que más viven
+(hasta 7 días).
+
+Estos CD se ven en el laboratorio con la citometría de flujo.
+
+
+
+
+Funciones de los macrófagos
+
+El macrófago hace de todo. Primero, fagocitosis: se come los microbios y los destruye.
+Segundo, secreta citoquinas y quimioquinas que ponen en marcha la inflamación
+aguda ( "aguda" significa la fase inicial de la infección). Tercero, hace de basurero: se
+come las células muertas y los restos de tejido. Cuarto, es una célula presentadora de
+antígeno para los linfocitos T. Para ello expresa las moléculas MHC de clase I y II ( el
+"escaparate" del Tema 1) y moléculas de coestimulación como la B7, que da la segunda
+señal para activar al linfocito T.
+
+Quinto, repara los tejidos: estimula la formación de vasos sanguíneos y la producción de
+matriz extracelular (el "relleno" que hay entre las células). El profesor adelantó que hay
+dos tipos de macrófago: los M1, más inflamatorios, y los M2, más dedicados a reparar
+tejidos. Esto lo veréis más adelante.
+
+
+
+
+13
+6.CÉLULAS DENDRÍTICAS
+
+La célula dendrítica (DC, en inglés) tiene unas prolongaciones largas, las dendritas. Está
+en los órganos linfoides, en las mucosas y dentro de los órganos. Su función principal, es
+capturar el antígeno, procesarlo y presentárselo a los linfocitos T. Mientras está
+inmadura, captura; cuando lo ha capturado, madura, cambia de forma y viaja para
+presentarlo.
+
+Hay dos tipos principales. La DC clásica (o convencional) presenta el antígeno a los
+linfocitos T vírgenes. Vírgenes o naive son los que tienen su receptor (TCR) pero nunca
+han visto su antígeno. Al activarse, se convierten en efectores de distintos tipos según las
+citoquinas que producen, como los Th1 (producen interferón gamma) o los Th17
+(producen IL-17). La DC plasmacitoide (pDC) es antivírica: produce interferones de tipo
+I (alfa y beta), sustancias que frenan a los virus. Detecta los virus con los receptores TLR3,
+7, 8 y 9, que reconocen su material genético. Las dendríticas capturan también por
+micropinocitosis y macropinocitosis ("beber" pequeños o grandes sorbos de líquido con
+lo que haya dentro).
+
+
+Origen y tipos
+
+Hay varios tipos de dendríticas según su origen. La DC clásica y la pDC salen de un
+precursor común de células dendríticas. Las células de Langerhans, que viven en la
+piel, tienen origen fetal, igual que los macrófagos residentes. Y los monocitos también
+pueden convertirse en dendríticas: a estas se les llama células dendríticas inflamatorias.
+
+En la figura de la diapositiva 33 veis que se distinguen por un marcador, el CD11c. Las
+CD11c positivas son de origen mieloide y las CD11c negativas, de origen linfoide. Hay
+otra, la célula dendrítica folicular, que vive en los órganos linfoides. De ella se sabe muy
+bien lo que hace, pero su origen es poco conocido.
+
+
+
+
+14
+Célula de Langerhans
+
+Las células de Langerhans son las dendríticas de la piel. Capturan el antígeno en la
+epidermis (la capa externa de la piel), atraviesan la dermis y viajan por los vasos
+linfáticos hasta un ganglio linfático. Para capturarlo usan la macropinocitosis, la
+micropinocitosis y los receptores de lectina tipo C, que reconocen azúcares de la
+superficie de los microbios, como la manosa.
+
+Al madurar expresan B7. Presentan el antígeno por el MHC de clase I a los T CD8 y por el
+MHC de clase II a los T CD4.
+
+También pueden pasar el antígeno a otras dendríticas residentes del ganglio, que lo
+presentan. Después, los linfocitos T activados se convierten en efectores y de memoria,
+salen del ganglio y van a eliminar al microbio.
+
+
+
+
+15
+Célula dendrítica folicular
+
+La célula dendrítica folicular (FDC) es un tipo especial. Vive en los centros germinales de
+los ganglios linfáticos, que son las zonas donde los linfocitos B se multiplican muchísimo.
+Por eso la llaman zona oscura: hay tantas células dividiéndose que se ve oscura al
+microscopio. La FDC tiene dendritas muy largas, con aspecto de "rosario" (arrosariadas),
+y no deriva de la médula ósea
+
+Lo importante: la FDC no procesa el antígeno. Solo lo retiene en su superficie, unido a
+anticuerpos (a esa unión antígeno-anticuerpo la llamamos inmunocomplejo). Los
+linfocitos B lo reconocen con su receptor (el BCR) y, con la ayuda de unos linfocitos T
+especiales, los Tfh, se convierten en células plasmáticas (fábricas de anticuerpos) o en
+linfocitos B de memoria. En palabras del profesor, "ese es el concepto de lo que tenéis
+que entender aquí". Además, ayuda a organizar la estructura del folículo. Lo veréis con
+más detalle en el tema de los linfocitos B.
+
+
+
+
+16
+7.LINFOCITOS
+
+Linfocito pequeño en reposo
+
+Entonces, llegamos a los linfocitos T y B. Cuando están en reposo son pequeños, de unos
+8–10 µm, con un núcleo redondo y grande que ocupa casi toda la célula y muy poco
+citoplasma alrededor. Están inactivos, y eso se ve en tres detalles. Su ADN está muy
+apretado; a eso lo llamamos heterocromatina densa, y significa que la célula apenas está
+"leyendo" sus genes. Tienen muy poco citoplasma. Y no tienen retículo endoplásmico
+rugoso (el RER, la "fábrica" de proteínas de la célula), porque todavía no fabrican nada.
+
+Cada linfocito es específico para un solo antígeno: tiene su propio receptor y todos sus
+"hermanos" de clon llevan el mismo. A esto se le llama distribución clonal de los
+receptores.
+
+Al microscopio no se distinguen los tipos de linfocitos, así que se necesita la citometría
+de flujo.
+
+Un linfocito que no encuentra su antígeno (naive) vive unos dos meses. Durante ese
+tiempo recircula (va por la sangre, entra en un ganglio a buscar su antígeno y si no está
+sale y va al siguiente), si lo encuentra se queda hasta convertirse en una célula efectora y
+de memoria. Sobrevive gracias a citoquinas.
+
+La médula ósea y el timo los fabrican en una cantidad constante, pero con la edad hay
+menos vírgenes y más células de memoria. Solo el 2 % de los linfocitos está en la sangre;
+la mayoría (65 %) está en los órganos linfoides.
+
+
+
+
+17
+Linfoblastos
+
+Cuando un linfocito encuentra su antígeno y se activa, cambia mucho. Su ADN se "suelta"
+(deja de estar tan apretado) para poder leer sus genes, y la célula empieza a dividirse y a
+fabricar proteínas, como las citoquinas. Se hace más grande (10–12 µm) y tiene más
+citoplasma, más orgánulos y más ARN (las copias de los genes que se usan para fabricar
+proteínas).
+
+A este linfocito grande y activado lo llamamos linfoblasto o linfocito grande.
+
+
+
+
+Células plasmáticas
+
+Cuando un linfocito B se activa, puede convertirse en célula plasmática, que es la fábrica
+de anticuerpos. Tanto las células plasmáticas y los linfocitos B de memoria producen
+anticuerpos, pero únicamente son las células plasmáticas las que los secretan.
+
+Miden 10-15um y tienen un citoplasma abundante con mucho RE y un aparato de Golgi
+grande junto al núcleo ( dos orgánulos para fabricar y empaquetar proteínas ). Su núcleo
+está desplazado , es excéntrico, con el ADN apretado en forma de radios.
+
+Se originan por proliferación clonal en los órganos linfoides. Algunas migran a la
+médula ósea como células plasmáticas de vida larga
+
+.
+
+
+
+
+    18
+Maduración y migración de los linfocitos
+
+Los linfocitos nacen en los órganos linfoides primarios: los B maduran en la médula ósea
+y los T en el timo. Cuando ya son maduros pero vírgenes, salen a la sangre y van a los
+órganos linfoides secundarios (ganglios, bazo, mucosas), que es donde se encontrarán
+con el antígeno.
+
+
+
+
+Los microbios suelen entrar por la mucosa o por la piel. Desde ahí, el antígeno puede
+llegar a los órganos linfoides por dos caminos. Si el microbio está en un tejido, viaja por la
+linfa hasta el ganglio linfático más cercano. Si ha pasado a la sangre, la sangre lo lleva
+hasta el bazo. Mientras tanto, los linfocitos T y B vírgenes van recirculando por esos
+mismos órganos.
+
+Cuando el linfocito se encuentra con su antígeno en el ganglio o en el bazo, se activa, y ese
+es el inicio de la respuesta inmunitaria adaptativa. Los linfocitos T se convierten en T
+efectores, y los B, en plasmáticas que fabrican anticuerpos. Por último, las células
+efectoras salen a la sangre y los anticuerpos viajan con ella hasta el lugar de la infección,
+que es donde eliminan al microbio
+
+
+
+
+19
+Linfocitos vírgenes, efectores y de memoria
+
+Un linfocito pasa por tres etapas : en la etapa virgen (naive) todavía no ha visto su
+antígeno; cuando lo encuentra, lo reconoce (el T, presentado por una célula dendrítica, y el
+B, directamente). Entonces pasa a la etapa activada o efectora: prolifera y se diferencia.
+El TH cooperador empieza a soltar citoquinas, y el B se convierte en célula plasmática,
+que fabrica anticuerpos. Algunas de esas copias no actúan y se quedan guardadas como
+células de memoria.
+
+
+
+
+Tipos de linfocitos
+
+Dentro de los linfocitos B hay tres tipos. Los B foliculares son los más abundantes, los
+"normales" que están en los folículos de los ganglios. Los B-1 y los B de la zona marginal
+(una zona del bazo) son más "rápidos" y responden sobre todo frente a azúcares de la
+superficie de las bacterias (ampliación).
+
+Dentro de los linfocitos T hay otros tres, que ya conocéis del Tema 1: los T cooperadores
+(TH, los coordinadores), los T citotóxicos (CTL, los que matan) y los T reguladores (los que
+frenan). Y además existen unos linfocitos que pertenecen a la inmunidad innata, los
+linfocitos de la respuesta innata (ILC)
+
+
+
+
+20
+Linfocitos T efectores
+
+Los T citotóxicos son T CD8, y matan las células infectadas liberando gránulos citotóxicos
+
+Los T cooperadores son T CD4 y expresan una molécula llamada CD154, también conocida
+como CD40L. Esta molécula se engancha a su pareja, el CD40, que tienen los linfocitos B y
+los macrófagos ( 🔗 el CD40 del macrófago activado, apartado 5.7), y así les da la orden de
+activarse.
+
+Los T reguladores (Treg) pueden ser CD4 o CD8, y se reconocen porque llevan mucho
+CD25. El CD25 es una parte del receptor de la IL-2 (IL-2R), una citoquina que los linfocitos
+necesitan para multiplicarse.
+
+
+
+
+Linfocitos de memoria
+
+Los linfocitos de memoria son de vida larga.
+
+Los T de memoria expresan CD127 (receptor de la IL-7) y receptores de migración
+(para recircular), como los vírgenes, y CD45RO, como los efectores.
+
+Los B de memoria tienen un BCR de isotipo IgG, IgE o IgA (los vírgenes solo IgM e IgD) y
+expresan CD27.
+
+Un estudio inmunofenotípico caracteriza las subpoblaciones de linfocitos por sus CD,
+mediante citometría de flujo.
+
+Los linfocitos T se identifican por el CD3, los Th por el CD4, los Tc por el CD8, las NK por el
+CD56 y los linfocitos B por el CD19. Los T reguladores se identifican por el CD25 y el
+FoxP3, que es un factor de transcripción intracelular.
+
+
+
+
+21
+8.LINFOCITOS DE LA INMUNIDAD INNATA
+
+Células linfoides innatas (ILC)
+
+Las ILC son linfocitos no convencionales de la inmunidad innata que proceden del
+precursor linfoide común (CLP) de la médula ósea
+
+No reordenan los genes del TCR ni del BCR, así que no tienen receptor específico, y no
+son citotóxicas.
+
+Se clasifican en tres tipos según las citoquinas que producen: ILC1 , ILC2 e ILC3
+
+Participan en la defensa temprana, reconocen células estresadas o infectadas e
+influyen en la respuesta adaptativa.
+
+
+
+
+Natural Killer (NK)
+
+Las NK (del inglés natural killer, "asesinas naturales") son linfocitos grandes con muchos
+gránulos en el citoplasma.   🔗 El profesor las llamó linfocitos citolíticos, para distinguirlas
+de los T CD8 "citotóxicos". Su fenotipo es CD56 positivo, CD3 negativo y CD16 positivo. El
+CD3 negativo es clave: indica que no son linfocitos T y que no tienen receptor
+específico para el antígeno. El CD16 es un receptor Fc: se engancha al tronco de los
+anticuerpos, así que la NK reconoce y mata las células recubiertas de anticuerpos.
+
+Se activan con las citoquinas IL-7, IL-15, IL-12 e IL-18. Para matar, liberan sus gránulos
+(exocitosis), que contienen perforina (hace agujeros en la membrana de la célula diana) y
+granzimas (enzimas que entran por esos agujeros y hacen que la célula se autodestruya).
+Así eliminan, por ejemplo, células infectadas por virus. Además, producen interferón
+gamma y TNF, citoquinas que activan a otras células, como los macrófagos
+
+
+
+
+22
+

@@ -1,0 +1,233 @@
+TEMA 21 : REGULACIÓN POR MOLÉCULAS
+(RESUMEN)
+2.º CURSO / PRIMER CUATRIMESTRE
+
+JAVIER FALERO ÁLVAREZ
+
+GRADO EN BIOQUÍMICA · INMUNOLOGÍA
+
+
+
+
+Lo que hay que saberse tal cual. Los dibujos grandes están en los apuntes completos; aquí van los dos que resumen
+
+el tema.
+
+
+Índice
+
+1     Cómo se apaga una respuesta....................................................................................2
+2     Regulación del complemento......................................................................................2
+3     Regulación por anticuerpos......................................................................................... 4
+4     Regulación de los linfocitos T.......................................................................................5
+5     Cinasas y fosfatasas..................................................................................................... 6
+6     Cierre............................................................................................................................ 6
+
+
+
+
+1
+1. CÓMO SE APAGA UNA RESPUESTA
+
+En sencillo: destruir al microbio y saber parar.
+
+
+1.1 Cuatro bloques
+
+    ● Complemento (reguladores) · anticuerpos (FcγRIIB, idiotipos) · linfocitos T
+
+       (coestimulación, CTLA-4, PD-1, citocinas) · señalización (ITAM/ITIM). Objetivo:
+
+       tolerancia y homeostasis.
+
+
+1.2 Pasiva y activa IMP
+
+    ● Pasiva: se elimina el antígeno → ↓ señales de supervivencia → contracción.
+
+    ● Activa: receptores inhibidores, citocinas reguladoras y Treg. Resultado:
+
+       resolución, memoria, tolerancia.
+
+
+
+2. REGULACIÓN DEL COMPLEMENTO
+
+En sencillo: intenso sobre el microbio, transitorio sobre lo propio.
+
+
+2.1 Idea general IMP
+
+    ● Inestabilidad de los complejos + inhibidores solubles + proteínas de membrana.
+
+       Frenos en serie; regular ≠ apagar todo.
+
+
+
+
+2
+                         Los frenos del complemento sobre la célula propia.
+
+
+
+2.2 Inicio
+
+    ● C1-INH: inactiva C1r/C1s (los separa de C1q) y las MASP.
+
+
+2.3 C4b y C3b IMP
+
+    ● Cofactores del factor I sobre C4b: C4BP, CR1, CD46. CD55 (DAF) y CR1:
+
+       decaimiento de C4b2a.
+
+    ● Factor H compite con el factor B por C3b. Factor I + (H, CR1 o CD46): C3b → iC3b
+
+       (no forma convertasas).
+
+
+2.4 Desmontar y conservar opsonización
+
+    ● Desmontar (DAF, CR1; C4BP y H) → escindir (factor I + cofactor) → iC3b sigue
+
+       siendo opsonina (CR3/CR4). CR1: receptor y regulador.
+
+
+2.5 Fase terminal
+
+    ● Vitronectina (antigua proteína S) y clusterina: secuestran C5b-7 soluble · CD59
+
+       (GPI): bloquea C8 → C9, sin polimerización de C9 no hay poro.
+
+
+
+
+3
+2.6 Clínica
+
+    ● Pérdida de CD55 y CD59 en eritrocitos → hemólisis → HPN.
+
+
+
+3. REGULACIÓN POR ANTICUERPOS
+
+En sencillo: la IgG ya hecha frena a más B.
+
+
+3.1 FcγRIIB IMP
+
+    ● Inmunocomplejo → co-ligar BCR + FcγRIIB (CD32B) → ITIM → SHIP-1 → ↓ PIP3 →
+
+       ↓ activación del B.
+
+
+
+
+                              Retroalimentación negativa por FcγRIIB.
+
+
+
+3.2 Redes idiotípicas
+
+    ● Jerne. Idiotipo = determinantes de la región variable. Ac2 anti-idiotipo: bloquea a
+
+       Ac1 o imita al antígeno (imagen interna). Modelo histórico.
+
+
+
+
+4
+4. REGULACIÓN DE LOS LINFOCITOS T
+
+En sencillo: dos señales, y frenos que llegan solos.
+
+
+4.1 Coestimulación
+
+    ● B7–CD28 → supervivencia, IL-2, proliferación. TCR sin señal 2 → anergia (≠ muerte,
+
+       ≠ agotamiento).
+
+
+4.2 CD40L e ICOS
+
+    ● CD40L–CD40 → APC con más B7 (ayuda al CD8). ICOS–ICOSL → PI3K → Bcl-6 → Tfh
+
+       (CXCR5); IL-21. CD27–CD70, 4-1BB.
+
+
+4.3 Oleadas
+
+    ● Minutos: NFAT, NF-κB · horas: c-FOS, MYC, IL-2, CD25, CD69 (↓ S1PR1) · 24-48 h: ↑
+
+       CD40L, CTLA-4, PD-1 · después ↓ CD62L/CCR7, ↑ VLA-4/LFA-1.
+
+
+4.4 CTLA-4 y PD-1 IMP
+
+    ● CTLA-4: compite con CD28 por CD80/CD86; transendocitosis del B7; sin ITIM;
+
+       activación inicial.
+
+    ● PD-1 + PD-L1/PD-L2: ITIM/ITSM → SHP-2 → ↓ TCR y CD28; tejidos y respuestas
+
+       persistentes.
+
+
+4.5 Treg
+
+    ● FOXP3⁺ tímicas o periféricas: CTLA-4, IL-10, TGF-β, captación de IL-2. Tolerancia a
+
+       lo propio, alimentos, microbiota.
+
+
+
+
+5
+4.6 Citocinas
+
+    ● T-bet (Th1: IL-12, IFN-γ) · GATA-3 (Th2: IL-4, STAT6) · RORγt (Th17) · FOXP3 (Treg).
+
+    ● TGF-β + IL-2 → Treg; TGF-β + IL-6 → Th17; IL-23 lo estabiliza. IL-10 → STAT3 → ↓
+
+       APC. Hay plasticidad.
+
+
+
+5. CINASAS Y FOSFATASAS
+
+En sencillo: el mismo fosfato enciende o frena según el motivo.
+
+
+5.1 ITAM e ITIM IMP
+
+    ● ITAM (TCR, BCR, FcγRI, FcεRI): Src → Syk/ZAP-70. ITIM (FcγRIIB, CD22, KIR): SHP-1/2
+
+       (proteínas) o SHIP (lípidos). La célula integra.
+
+
+5.2 ITAM
+
+    ● YxxL/I–x₆₋₈–YxxL/I (2 Y). CD3/ζ, Igα/Igβ. Lck → ZAP-70 (T); Syk (B, FcεRI) con 2 SH2.
+
+       Ca²⁺→NFAT · PKC→NF-κB · RAS→AP-1.
+
+
+5.3 ITIM
+
+    ● (I/V/L)xYxx(L/V) (1 Y). KIR, NKG2A → SHP-1/2 · FcγRIIB → SHIP-1 (PIP3) · PD-1 (ITIM
+
+       + ITSM) → SHP-2.
+
+
+
+6. CIERRE
+    ● Complemento: C1-INH, H/I, CD55, CD59 · linfocitos: CTLA-4, PD-1, FcγRIIB, Treg ·
+
+       señales: citocinas e ITAM/ITIM; la contracción preserva la memoria.
+
+
+
+
+6
+
